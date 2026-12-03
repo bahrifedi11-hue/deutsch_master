@@ -503,7 +503,10 @@ class _LevelExamRow extends StatelessWidget {
       final review = progress.pendingReview(exam);
       tappable = progress.canTakeLevelExam(exam);
       if (progress.isExamPassed(exam)) {
-        label = 'ناجح · أحسن نتيجة ${best!.percent}%';
+        final percent = progress.bestExamPercent(exam);
+        label = percent == null
+            ? 'ناجح (في نسخة سابقة من التطبيق)'
+            : 'ناجح · أحسن نتيجة $percent%';
         color = AppColors.success;
       } else if (review.isNotEmpty) {
         label =

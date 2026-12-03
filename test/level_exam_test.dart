@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/a0_level_exam.dart';
 import 'package:deutsch_master/data/lessons/a0_family.dart';
@@ -236,6 +238,148 @@ void main() {
         'progress.passed_level_exams': ['A0'],
       });
       expect(c.isLevelUnlocked('A1'), isTrue);
+    });
+  });
+
+  group('أحسن نتيجة والنتائج القديمة', () {
+    /// نتيجة محفوظة بصيغة النسخ القديمة (قبل شرط الأقسام ونقاط الدروس).
+    String oldJson(List<(int, int)> scores, {int minTotal = 70}) => jsonEncode({
+      'scores': [
+        for (var i = 0; i < scores.length; i++)
+          {
+            'kind': ['grammar', 'reading', 'listening'][i],
+            'score': scores[i].$1,
+            'max': scores[i].$2,
+          },
+      ],
+      'finishedAt': '2026-12-03T13:00:00.000',
+      'minTotalPercent': minTotal,
+    });
+
+    // 27/28 = 96% ناجحة، و8/28 = 28% راسبة.
+    const passed96 = [(12, 12), (8, 8), (7, 8)];
+    const failed28 = [(2, 12), (2, 8), (4, 8)];
+
+    test('النجاح والمعدّل من أحسن نتيجة، موش آخر محاولة', () async {
+      final c = await makeController();
+      await c.completeAllLessons('A0');
+      await c.recordExamResult(a0LevelExam, sections(passed96));
+      await c.recordExamResult(a0LevelExam, sections(failed28));
+
+      expect(c.examResult(a0LevelExam.id)!.percent, 28);
+      expect(c.bestExamPercent(a0LevelExam), 96);
+      final s = c.levelStanding(a0);
+      expect(s.passedCount, 1);
+      expect(s.average, 96);
+      expect(s.levelPassed, isTrue);
+      expect(c.isLevelPassed('A0'), isTrue);
+      expect(c.attemptsLeft(a0LevelExam), 3);
+      expect(c.examAttempts(a0LevelExam).failures, 0);
+    });
+
+    test('أحسن نتيجة محفوظة بالصيغة القديمة تتحسب', () async {
+      final c = await makeController({
+        'exams.last_result.a0-level-exam': oldJson(failed28),
+        'exams.best_result.a0-level-exam': oldJson(passed96),
+        'progress.passed_level_exams': ['A0'],
+      });
+      expect(c.isExamPassed(a0LevelExam), isTrue);
+      expect(c.bestExamPercent(a0LevelExam), 96);
+      expect(c.levelStanding(a0).passedCount, 1);
+      expect(c.levelStanding(a0).average, 96);
+    });
+
+    test('أقدم نسخة (آخر محاولة برك، ناجحة) تتحسب بنتيجتها', () async {
+      final c = await makeController({
+        'exams.last_result.a0-level-exam': oldJson(passed96),
+        'progress.passed_level_exams': ['A0'],
+      });
+      expect(c.isExamPassed(a0LevelExam), isTrue);
+      expect(c.bestExamPercent(a0LevelExam), 96);
+      expect(c.levelStanding(a0).average, 96);
+    });
+
+    test('نجح في نسخة قديمة وتمسحت النتيجة بمحاولة أضعف: يقعد ناجح', () async {
+      // هذا اللي محفوظ على الهاتف: آخر محاولة 28%، والمستوى ناجح.
+      final c = await makeController({
+        'progress.completed_lessons': [for (final l in a0.lessons) l.id],
+        'exams.last_result.a0-level-exam': oldJson(failed28),
+        'progress.passed_level_exams': ['A0'],
+      });
+      expect(c.isExamPassed(a0LevelExam), isTrue);
+      // 28% موش «أحسن نتيجة»، والنتيجة الناجحة ما تحفظتش.
+      expect(c.bestExamPercent(a0LevelExam), isNull);
+      final s = c.levelStanding(a0);
+      expect(s.passedCount, 1);
+      expect(s.average, isNull);
+      expect(c.isLevelUnlocked('A1'), isTrue);
+      expect(c.attemptsLeft(a0LevelExam), 3);
+
+      // محاولة راسبة جديدة ما تنقصش محاولة.
+      await c.recordExamResult(a0LevelExam, sections(failed28));
+      expect(c.examAttempts(a0LevelExam).failures, 0);
+      expect(c.isExamPassed(a0LevelExam), isTrue);
+
+      // محاولة ناجحة جديدة تولّي أحسن نتيجة، وتتحفظ.
+      await c.recordExamResult(
+        a0LevelExam,
+        sections(const [(12, 12), (8, 8), (5, 8)]),
+      );
+      expect(c.bestExamPercent(a0LevelExam), 89);
+      expect(c.levelStanding(a0).average, 89);
+      final reloaded = await ProgressController.load(clock: testClock);
+      expect(reloaded.bestExamPercent(a0LevelExam), 89);
+    });
+
+    testWidgets('البطاقة: ناجح 1/1، المعدّل 96%، و«أحسن نتيجة 96%»', (
+      tester,
+    ) async {
+      final progress = await pumpApp(tester);
+      await progress.completeAllLessons('A0');
+      await progress.recordExamResult(a0LevelExam, sections(passed96));
+      await progress.recordExamResult(a0LevelExam, sections(failed28));
+      await tester.tap(find.text('تعلّم').last);
+      await tester.pumpAndSettle();
+
+      await scrollTo(tester, find.byKey(const ValueKey('exams-average')));
+      expect(find.text('المستوى ناجح'), findsOneWidget);
+      Finder stat(String key, String value) => find.descendant(
+        of: find.byKey(ValueKey(key)),
+        matching: find.text(value),
+      );
+      expect(stat('exams-passed', '1 / 1'), findsOneWidget);
+      expect(stat('exams-average', '96%'), findsOneWidget);
+      expect(find.textContaining('28%'), findsNothing);
+      await scrollTo(tester, find.byKey(const ValueKey('level-exam-A0-1')));
+      expect(stat('level-exam-A0-1', 'ناجح · أحسن نتيجة 96%'), findsOneWidget);
+    });
+
+    testWidgets('البطاقة ببيانات الهاتف: ناجح، بلا نسبة غالطة', (tester) async {
+      await pumpApp(tester, {
+        'progress.completed_lessons': [for (final l in a0.lessons) l.id],
+        'exams.last_result.a0-level-exam': oldJson(failed28),
+        'progress.passed_level_exams': ['A0'],
+      });
+      await tester.tap(find.text('تعلّم').last);
+      await tester.pumpAndSettle();
+      await scrollTo(tester, find.byKey(const ValueKey('level-exam-A0-1')));
+
+      expect(find.text('المستوى ناجح'), findsOneWidget);
+      expect(
+        find.descendant(
+          of: find.byKey(const ValueKey('exams-passed')),
+          matching: find.text('1 / 1'),
+        ),
+        findsOneWidget,
+      );
+      expect(find.textContaining('28%'), findsNothing);
+      expect(
+        find.descendant(
+          of: find.byKey(const ValueKey('level-exam-A0-1')),
+          matching: find.text('ناجح (في نسخة سابقة من التطبيق)'),
+        ),
+        findsOneWidget,
+      );
     });
   });
 

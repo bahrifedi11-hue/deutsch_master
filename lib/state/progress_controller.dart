@@ -62,8 +62,8 @@ class LevelExamStanding {
   /// الامتحانات اللي أحسن نتيجة فيها ناجحة (المجموع والأقسام).
   final int passedCount;
 
-  /// معدّل أحسن النتائج في الامتحانات اللي تعدّاها (بالتقريب للأسفل)، ولا
-  /// null كان ما تعدّى حتى واحد.
+  /// معدّل أحسن النتائج المعروفة (بالتقريب للأسفل)، ولا null كان ما فماش
+  /// حتى نتيجة معروفة.
   final int? average;
 
   /// نجح في المستوى: نجح في الامتحانات الجاهزة الكل، والمعدّل ≥ 80%.
@@ -410,7 +410,22 @@ class ProgressController extends ChangeNotifier {
   bool isLevelPassed(String code) => _passedLevels.contains(code);
 
   /// أحسن نتيجة في [exam] ≥ [levelExamPassPercent]%.
-  bool isExamPassed(Exam exam) => bestExamResult(exam.id)?.passed ?? false;
+  ///
+  /// كي المستوى ناجح، امتحاناتو الشاملة الكل تتحسب ناجحة: النسخ القديمة
+  /// كانت تحفظ آخر محاولة برك، فالنجاح ينجم يكون تمسح بمحاولة أضعف من بعد،
+  /// والنجاح في المستوى هو اللي يقعد.
+  bool isExamPassed(Exam exam) =>
+      (bestExamResult(exam.id)?.passed ?? false) ||
+      (exam is LevelExam && isLevelPassed(exam.levelCode));
+
+  /// نسبة أحسن نتيجة في [exam]، ولا null كان ما عندوش نتيجة، ولا كان نجح
+  /// قبل والنتيجة الناجحة ما تحفظتش (النسخ القديمة): المحفوظة وقتها محاولة
+  /// أضعف جات من بعد، وما تتحسبش «أحسن نتيجة».
+  int? bestExamPercent(Exam exam) {
+    final best = bestExamResult(exam.id);
+    if (best == null || (!best.passed && isExamPassed(exam))) return null;
+    return best.percent;
+  }
 
   LevelExamAttempts examAttempts(LevelExam exam) =>
       _examAttempts[exam.id] ?? const LevelExamAttempts();
@@ -437,14 +452,17 @@ class ProgressController extends ChangeNotifier {
   }
 
   LevelExamStanding levelStanding(LevelDefinition level) {
-    final bests = [for (final e in level.levelExams) ?bestExamResult(e.id)];
+    final exams = level.levelExams;
+    final known = [for (final e in exams) ?bestExamPercent(e)];
     return LevelExamStanding(
-      available: level.levelExams.length,
-      taken: bests.length,
-      passedCount: bests.where((r) => r.passed).length,
-      average: bests.isEmpty
+      available: exams.length,
+      taken: exams
+          .where((e) => bestExamResult(e.id) != null || isExamPassed(e))
+          .length,
+      passedCount: exams.where(isExamPassed).length,
+      average: known.isEmpty
           ? null
-          : bests.fold(0, (sum, r) => sum + r.percent) ~/ bests.length,
+          : known.fold(0, (sum, p) => sum + p) ~/ known.length,
     );
   }
 
@@ -458,7 +476,7 @@ class ProgressController extends ChangeNotifier {
       if (open.isEmpty) return null;
       // نجح فيهم الكل لكن المعدّل ناقص: الأضعف.
       open.sort(
-        (a, b) => bestExamResult(a.id)!.percent - bestExamResult(b.id)!.percent,
+        (a, b) => (bestExamPercent(a) ?? 0) - (bestExamPercent(b) ?? 0),
       );
       return open.first;
     }
@@ -485,7 +503,7 @@ class ProgressController extends ChangeNotifier {
   /// ينجح في المستوى.
   Future<void> recordExamResult(Exam exam, ExamResult result) async {
     final previousBest = bestExamResult(exam.id);
-    final wasPassed = previousBest?.passed ?? false;
+    final wasPassed = isExamPassed(exam);
     final best = previousBest == null || result.isBetterThan(previousBest)
         ? result
         : previousBest;
