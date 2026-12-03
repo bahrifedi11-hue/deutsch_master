@@ -27,6 +27,25 @@ Future<ProgressController> pumpApp(
   return controller;
 }
 
+/// يسكرول في قائمة التبويب (للفوق ولا للتحت) حتى يتبنى [finder].
+Future<void> scrollTo(WidgetTester tester, Finder finder) async {
+  final list = find.byType(Scrollable).first;
+  for (final delta in [300.0, -300.0]) {
+    if (finder.evaluate().isNotEmpty) break;
+    try {
+      await tester.scrollUntilVisible(
+        finder,
+        delta,
+        scrollable: list,
+        maxScrolls: 30,
+      );
+    } on StateError {
+      // ما لقاهش في الاتجاه هذا؛ نجرّبو الآخر.
+    }
+  }
+  await tester.pumpAndSettle();
+}
+
 Future<void> tapVisible(WidgetTester tester, Finder finder) async {
   await tester.ensureVisible(finder);
   await tester.pumpAndSettle();

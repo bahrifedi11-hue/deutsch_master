@@ -1,3 +1,4 @@
+import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
 import 'package:deutsch_master/data/lessons/a0_greetings.dart';
 import 'package:deutsch_master/data/lessons/a0_introductions.dart';
@@ -31,7 +32,7 @@ void main() {
     expect(c.statusOf(a0Greetings), LessonStatus.unlocked);
     expect(c.bestScore(a0Alphabet), 80);
     expect(c.nextLesson!.lesson.id, a0Greetings.id);
-    expect(c.levels.first.progressPercent, 33);
+    expect(c.levels.first.progressPercent, 10);
 
     // تحميل جديد من نفس التخزين (كأن التطبيق تسكّر وتحل).
     final reloaded = await ProgressController.load();
@@ -65,21 +66,19 @@ void main() {
     expect(c.bestScore(a0Alphabet), 100);
   });
 
-  test('كمّل A0 كامل يفتح A1 والنسبة 100%', () async {
+  test('دروس A0 الكل = 100%، لكن A1 يستنّى الامتحان الشامل', () async {
     final c = await makeController({
       'progress.completed_lessons': [
-        a0Alphabet.id,
-        a0Greetings.id,
-        a0Introductions.id,
+        for (final l in Course.levels.first.lessons) l.id,
       ],
     });
     expect(c.levels.first.progressPercent, 100);
-    expect(c.levels[1].isUnlocked, isTrue);
+    expect(c.levels[1].isUnlocked, isFalse);
     expect(c.nextLesson, isNull);
   });
 
   test('كل درس فيه 5 أسئلة اختبار', () {
-    for (final lesson in [a0Alphabet, a0Greetings, a0Introductions]) {
+    for (final lesson in Course.levels.first.lessons) {
       expect(lesson.quiz, hasLength(5), reason: lesson.id);
     }
   });

@@ -47,6 +47,7 @@ class ProgressController extends ChangeNotifier {
   }) : _store = store,
        _levels = levels,
        _completed = store.loadCompleted(),
+       _passedLevels = store.loadPassedLevels(),
        _examResults = store.loadExamResults() {
     for (final level in levels) {
       for (final lesson in level.lessons) {
@@ -65,6 +66,7 @@ class ProgressController extends ChangeNotifier {
   final ProgressStore _store;
   final List<LevelDefinition> _levels;
   final Set<String> _completed;
+  final Set<String> _passedLevels;
   final Map<String, int> _bestScores = {};
   final Map<String, ExamResult> _examResults;
   bool _unlockAllExams = false;
@@ -76,8 +78,29 @@ class ProgressController extends ChangeNotifier {
   bool _isLevelComplete(LevelDefinition level) =>
       level.lessons.isNotEmpty && level.lessons.every(isCompleted);
 
+  /// المستوى «تعدّى»: نجح في امتحانو الشامل، ولا (كان ما عندوش امتحان)
+  /// كمّل دروسو.
+  bool _isLevelPassed(LevelDefinition level) => level.levelExam == null
+      ? _isLevelComplete(level)
+      : _passedLevels.contains(level.code);
+
   bool _isLevelUnlocked(int levelIndex) =>
-      levelIndex == 0 || _isLevelComplete(_levels[levelIndex - 1]);
+      levelIndex == 0 || _isLevelPassed(_levels[levelIndex - 1]);
+
+  /// المستويات بالترتيب، بلا تقدّم.
+  List<LevelDefinition> get levelDefinitions => _levels;
+
+  /// المستوى [code] مفتوح في «تعلّم» وفي خريطة المستويات.
+  bool isLevelUnlocked(String code) {
+    final i = _levels.indexWhere((l) => l.code == code);
+    return i != -1 && _isLevelUnlocked(i);
+  }
+
+  /// رمز المستوى اللي قبل [code]، ولا null للمستوى الأول.
+  String? previousLevelCode(String code) {
+    final i = _levels.indexWhere((l) => l.code == code);
+    return i > 0 ? _levels[i - 1].code : null;
+  }
 
   LessonStatus statusOf(Lesson lesson) {
     if (isCompleted(lesson)) return LessonStatus.completed;
@@ -121,7 +144,10 @@ class ProgressController extends ChangeNotifier {
   /// أول درس ما كملش (يعني الدرس اللي وقف فيه الطالب)، ولا null كان كمّل
   /// الدروس المتوفّرة الكل.
   NextLesson? get nextLesson {
-    for (final level in _levels) {
+    for (var l = 0; l < _levels.length; l++) {
+      // دروس مستوى مقفل ما تتقترحش: الامتحان الشامل يجي قبلها.
+      if (!_isLevelUnlocked(l)) return null;
+      final level = _levels[l];
       for (var i = 0; i < level.lessons.length; i++) {
         final lesson = level.lessons[i];
         if (!isCompleted(lesson)) {
@@ -152,6 +178,40 @@ class ProgressController extends ChangeNotifier {
     return false;
   }
 
+  // ── الامتحان الشامل ───────────────────────────────────────────────────
+
+  /// الامتحان الشامل يتفتح كي يكمّل الطالب كل دروس المستوى.
+  bool isLevelExamUnlocked(LevelDefinition level) =>
+      level.levelExam != null && _isLevelComplete(level);
+
+  /// نجح في الامتحان الشامل لـ [code] مرة على الأقل (ما يتنحّاش بمحاولة
+  /// أضعف من بعد).
+  bool isLevelExamPassed(String code) => _passedLevels.contains(code);
+
+  /// الامتحان الشامل اللي يستنّى الطالب: دروسو كملت وما نجحش فيه بعد.
+  LevelExam? get pendingLevelExam {
+    for (final level in _levels) {
+      final exam = level.levelExam;
+      if (exam != null &&
+          isLevelExamUnlocked(level) &&
+          !isLevelExamPassed(level.code)) {
+        return exam;
+      }
+    }
+    return null;
+  }
+
+  /// للمطوّر فقط (debug): يكمّل كل دروس المستوى [code] مرة وحدة، باش نجرّبو
+  /// الامتحان الشامل بسرعة. يتحفظ كيف التقدّم العادي.
+  Future<void> completeAllLessons(String code) async {
+    final level = _levels.where((l) => l.code == code).firstOrNull;
+    if (level == null) return;
+    final added = level.lessons.where((l) => _completed.add(l.id)).length;
+    if (added == 0) return;
+    notifyListeners();
+    await _store.saveCompleted(_completed);
+  }
+
   // ── الامتحانات التدريبية ──────────────────────────────────────────────
 
   /// للمطوّر فقط (debug): يفتح الامتحانات الكل باش نجرّبو. ما يتحفظش.
@@ -163,18 +223,23 @@ class ProgressController extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// امتحانات المستوى تتفتح كي يكمّل الطالب نفس المستوى في «تعلّم».
-  ///
-  /// كي يتزاد امتحان شامل لكل مستوى، القاعدة تتبدّل هنا برك.
+  /// الامتحانات التدريبية لمستوى تتفتح مع المستوى نفسو، يعني بعد النجاح في
+  /// الامتحان الشامل للمستوى اللي قبلو.
   bool isExamLevelUnlocked(String levelCode) =>
-      _unlockAllExams || isLevelCompleted(levelCode);
+      _unlockAllExams || isLevelUnlocked(levelCode);
 
   ExamResult? examResult(String examId) => _examResults[examId];
 
-  Future<void> recordExamResult(String examId, ExamResult result) async {
-    _examResults[examId] = result;
+  /// يحفظ آخر نتيجة. النجاح في امتحان شامل يفتح المستوى اللي بعدو.
+  Future<void> recordExamResult(Exam exam, ExamResult result) async {
+    _examResults[exam.id] = result;
+    final newlyPassed =
+        exam is LevelExam && result.passed && _passedLevels.add(exam.levelCode);
     notifyListeners();
-    await _store.saveExamResult(examId, result);
+    await Future.wait([
+      _store.saveExamResult(exam.id, result),
+      if (newlyPassed) _store.savePassedLevels(_passedLevels),
+    ]);
   }
 
   String? savedWriting(String examId, String taskId) =>

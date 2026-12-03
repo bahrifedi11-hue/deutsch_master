@@ -23,10 +23,14 @@ const examPassPercent = 60;
 
 /// سؤال في امتحان. كل سؤال بنقطة.
 sealed class ExamQuestion {
-  const ExamQuestion({required this.id});
+  const ExamQuestion({required this.id, this.lessonId});
 
   /// فريد داخل الامتحان.
   final String id;
+
+  /// الدرس اللي يقيس السؤال (في امتحان المستوى)، باش نقترحو مراجعتو كي
+  /// يغلط فيه الطالب.
+  final String? lessonId;
 
   bool isCorrect(Object? answer);
 }
@@ -35,6 +39,7 @@ sealed class ExamQuestion {
 class TrueFalseQuestion extends ExamQuestion {
   const TrueFalseQuestion({
     required super.id,
+    super.lessonId,
     required this.statement,
     required this.answer,
   });
@@ -50,6 +55,7 @@ class TrueFalseQuestion extends ExamQuestion {
 class ChoiceQuestion extends ExamQuestion {
   const ChoiceQuestion({
     required super.id,
+    super.lessonId,
     required this.question,
     required this.options,
     required this.answer,
@@ -68,6 +74,7 @@ class ChoiceQuestion extends ExamQuestion {
 // ── الأقسام ─────────────────────────────────────────────────────────────
 
 enum ExamSectionKind {
+  grammar('Grammatik & Wortschatz', 'القواعد والمفردات'),
   listening('Hören', 'الاستماع'),
   reading('Lesen', 'القراءة'),
   writing('Schreiben', 'الكتابة'),
@@ -181,6 +188,32 @@ class ReadingSection extends ExamSection {
   List<ExamQuestion> get questions => [for (final p in parts) ...p.questions];
 }
 
+/// مجموعة أسئلة بلا نص (مثلاً في القواعد والمفردات).
+class QuestionPart {
+  const QuestionPart({
+    required this.title,
+    required this.instruction,
+    required this.questions,
+  });
+
+  final String title;
+  final String instruction;
+  final List<ExamQuestion> questions;
+}
+
+/// القواعد والمفردات: أسئلة قصيرة مباشرة.
+class GrammarSection extends ExamSection {
+  const GrammarSection({required super.timeLimit, required this.parts});
+
+  final List<QuestionPart> parts;
+
+  @override
+  ExamSectionKind get kind => ExamSectionKind.grammar;
+
+  @override
+  List<ExamQuestion> get questions => [for (final p in parts) ...p.questions];
+}
+
 class WritingTask {
   const WritingTask({
     required this.id,
@@ -227,26 +260,61 @@ class SpeakingSection extends ExamSection {
 
 // ── الامتحان ────────────────────────────────────────────────────────────
 
-/// امتحان تدريبي كامل.
-class PracticeExam {
-  const PracticeExam({
-    required this.id,
-    required this.format,
-    required this.levelCode,
-    required this.number,
-    required this.sections,
-  });
+/// امتحان: تدريبي ([PracticeExam]) ولا شامل لمستوى ([LevelExam]).
+sealed class Exam {
+  const Exam({required this.id, required this.sections});
 
   /// مفتاح ثابت في الحفظ؛ ما يتبدّلش بعد النشر.
   final String id;
-  final ExamFormat format;
-  final String levelCode;
-  final int number;
   final List<ExamSection> sections;
 
   /// العنوان بعلامات [[ ]] للمقاطع اللاتينية (يتعرض بـ MixedText).
+  String get title;
+
+  /// النسبة الدنيا في المجموع (0 = ما فماش شرط على المجموع).
+  int get minTotalPercent => 0;
+}
+
+/// امتحان تدريبي على شكل امتحان معروف (ÖSD، Goethe، telc).
+class PracticeExam extends Exam {
+  const PracticeExam({
+    required super.id,
+    required this.format,
+    required this.levelCode,
+    required this.number,
+    required super.sections,
+  });
+
+  final ExamFormat format;
+  final String levelCode;
+  final int number;
+
+  @override
   String get title => examTitle(format, levelCode, number);
 }
+
+/// الامتحان الشامل لمستوى: يتفتح بعد دروس المستوى، والنجاح فيه يفتح المستوى
+/// اللي بعدو.
+class LevelExam extends Exam {
+  const LevelExam({
+    required super.id,
+    required this.levelCode,
+    required super.sections,
+  });
+
+  final String levelCode;
+
+  /// النجاح: [levelExamTotalPercent]% في المجموع و[examPassPercent]% في كل
+  /// قسم.
+  @override
+  int get minTotalPercent => levelExamTotalPercent;
+
+  @override
+  String get title => 'الامتحان الشامل لمستوى [[$levelCode]]';
+}
+
+/// النسبة الدنيا في مجموع الامتحان الشامل.
+const levelExamTotalPercent = 70;
 
 String examTitle(ExamFormat format, String levelCode, int number) =>
     'تدريب بصيغة [[${format.label} $levelCode]] – امتحان $number';
@@ -264,7 +332,8 @@ class SectionScore {
   final int score;
   final int max;
 
-  int get percent => max == 0 ? 0 : (score * 100 / max).round();
+  /// بالتقريب للأسفل، باش النسبة المعروضة ما تفوتش النتيجة الحقيقية.
+  int get percent => max == 0 ? 0 : score * 100 ~/ max;
 
   bool get passed => score * 100 >= examPassPercent * max;
 
@@ -283,21 +352,40 @@ class SectionScore {
 
 /// نتيجة محاولة: نقاط الأقسام اللي تتصحّح.
 class ExamResult {
-  const ExamResult({required this.scores, required this.finishedAt});
+  const ExamResult({
+    required this.scores,
+    required this.finishedAt,
+    this.minTotalPercent = 0,
+    this.weakLessonIds = const [],
+  });
 
   final List<SectionScore> scores;
   final DateTime finishedAt;
 
+  /// شرط المجموع وقت المحاولة (من [Exam.minTotalPercent]).
+  final int minTotalPercent;
+
+  /// الدروس اللي غلط الطالب في أسئلتها (بلا تكرار).
+  final List<String> weakLessonIds;
+
   int get total => scores.fold(0, (sum, s) => sum + s.score);
   int get max => scores.fold(0, (sum, s) => sum + s.max);
-  int get percent => max == 0 ? 0 : (total * 100 / max).round();
 
-  /// النجاح: 60% على الأقل في كل قسم.
-  bool get passed => scores.isNotEmpty && scores.every((s) => s.passed);
+  /// بالتقريب للأسفل: 69.9% تتعرض 69% وما تنجحش.
+  int get percent => max == 0 ? 0 : total * 100 ~/ max;
+
+  /// النجاح: [examPassPercent]% على الأقل في كل قسم، و[minTotalPercent]% في
+  /// المجموع.
+  bool get passed =>
+      scores.isNotEmpty &&
+      scores.every((s) => s.passed) &&
+      total * 100 >= minTotalPercent * max;
 
   Map<String, Object> toJson() => {
     'scores': [for (final s in scores) s.toJson()],
     'finishedAt': finishedAt.toIso8601String(),
+    'minTotalPercent': minTotalPercent,
+    'weakLessonIds': weakLessonIds,
   };
 
   static ExamResult fromJson(Map<String, Object?> json) => ExamResult(
@@ -306,5 +394,36 @@ class ExamResult {
         SectionScore.fromJson((s as Map).cast<String, Object?>()),
     ],
     finishedAt: DateTime.parse(json['finishedAt']! as String),
+    minTotalPercent: (json['minTotalPercent'] as int?) ?? 0,
+    weakLessonIds: [
+      for (final id in (json['weakLessonIds'] as List?) ?? const []) '$id',
+    ],
   );
+}
+
+/// التوجيه بعد الامتحان الشامل، حسب نسبة المجموع.
+enum LevelExamGuidance {
+  /// 90% وأكثر (مع النجاح).
+  excellent('متفوّق'),
+
+  /// من 70 إلى 89% (مع النجاح).
+  passed('ناجح'),
+
+  /// من 50 إلى 69%، ولا مجموع عالي مع قسم تحت [examPassPercent]%.
+  needsReview('يحتاج مراجعة'),
+
+  /// تحت 50%.
+  repeatLevel('يعيد المستوى');
+
+  const LevelExamGuidance(this.label);
+
+  final String label;
+
+  static LevelExamGuidance of(ExamResult result) {
+    if (result.percent < 50) return repeatLevel;
+    // مجموع عالي ما يكفيش كان قسم واحد تحت الحدّ: يراجع قبل ما يتعدّى.
+    if (!result.passed) return needsReview;
+    if (result.percent >= 90) return excellent;
+    return passed;
+  }
 }

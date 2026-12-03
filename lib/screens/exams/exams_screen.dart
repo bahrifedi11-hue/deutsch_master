@@ -167,8 +167,9 @@ class _ExamLevelCard extends StatelessWidget {
             const SizedBox(height: 8),
             if (!unlocked)
               Text(
-                'تُفتح بعد إكمال مستوى ${GermanText.isolate(levelCode)} في '
-                'قسم «تعلّم».',
+                'تُفتح بعد النجاح في الامتحان الشامل لمستوى '
+                '${GermanText.isolate(progress.previousLevelCode(levelCode) ?? levelCode)} '
+                'في «تعلّم».',
                 style: textTheme.bodySmall?.copyWith(color: AppColors.locked),
               )
             else

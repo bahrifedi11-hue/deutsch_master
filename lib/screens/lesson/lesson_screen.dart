@@ -190,7 +190,7 @@ class _SectionView extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(section.title, style: textTheme.headlineSmall),
+        MixedText(section.title, style: textTheme.headlineSmall),
         const SizedBox(height: 14),
         MixedText(
           section.body,

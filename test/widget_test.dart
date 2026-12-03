@@ -41,7 +41,8 @@ void main() {
     await pumpApp(tester, {
       'progress.completed_lessons': [a0Alphabet.id],
     });
-    expect(find.text('33%'), findsOneWidget);
+    // درس من 10.
+    expect(find.text('10%'), findsOneWidget);
     // بطاقة «كمّل» تورّي الدرس الثاني.
     expect(find.text(a0Greetings.titleGerman), findsOneWidget);
   });

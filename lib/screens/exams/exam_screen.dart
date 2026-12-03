@@ -13,19 +13,18 @@ import 'exam_widgets.dart';
 
 enum _Phase { overview, sectionIntro, running, result }
 
-/// امتحان تدريبي: نظرة عامة ← لكل قسم (مقدّمة ← القسم بالـ Timer) ← النتيجة.
+/// امتحان (تدريبي ولا شامل): نظرة عامة ← لكل قسم (مقدّمة ← القسم بالـ Timer) ← النتيجة.
 class ExamScreen extends StatefulWidget {
   const ExamScreen({super.key, required this.exam});
 
-  final PracticeExam exam;
+  final Exam exam;
 
   /// يصنع القارئ الصوتي. التستات تعوّضو بقارئ وهمي.
   static Speaker Function() createSpeaker = TtsSpeaker.new;
 
-  static Future<void> open(BuildContext context, PracticeExam exam) =>
-      Navigator.of(
-        context,
-      ).push(MaterialPageRoute<void>(builder: (_) => ExamScreen(exam: exam)));
+  static Future<void> open(BuildContext context, Exam exam) => Navigator.of(
+    context,
+  ).push(MaterialPageRoute<void>(builder: (_) => ExamScreen(exam: exam)));
 
   @override
   State<ExamScreen> createState() => _ExamScreenState();
@@ -50,7 +49,7 @@ class _ExamScreenState extends State<ExamScreen> {
   Duration _remaining = Duration.zero;
   ExamResult? _result;
 
-  PracticeExam get _exam => widget.exam;
+  Exam get _exam => widget.exam;
   ExamSection get _section => _exam.sections[_sectionIndex];
 
   @override
@@ -152,7 +151,14 @@ class _ExamScreenState extends State<ExamScreen> {
   }
 
   void _finishExam() {
+    final weak = <String>{
+      for (final s in _exam.sections)
+        for (final q in s.questions)
+          if (q.lessonId != null && !q.isCorrect(_answers[q.id])) q.lessonId!,
+    };
     final result = ExamResult(
+      minTotalPercent: _exam.minTotalPercent,
+      weakLessonIds: weak.toList(),
       scores: [
         for (final s in _exam.sections)
           if (s.isScored)
@@ -170,7 +176,7 @@ class _ExamScreenState extends State<ExamScreen> {
       _result = result;
       _phase = _Phase.result;
     });
-    _progress.recordExamResult(_exam.id, result);
+    _progress.recordExamResult(_exam, result);
   }
 
   void _saveWriting() {
@@ -288,9 +294,27 @@ class _ExamScreenState extends State<ExamScreen> {
   Widget _buildOverview() {
     final textTheme = Theme.of(context).textTheme;
     final last = ProgressScope.of(context).examResult(_exam.id);
+    final isLevelExam = _exam is LevelExam;
+    final sections = _exam.sections;
+    final rules = [
+      'لكل قسم وقت محدّد، وعند انتهائه يُسلَّم القسم تلقائياً.',
+      if (sections.any((s) => s is ListeningSection))
+        'في الاستماع يمكنك تشغيل كل تسجيل مرتين فقط.',
+      if (_exam.minTotalPercent > 0)
+        'تنجح إذا حصلت على ${_exam.minTotalPercent}% على الأقل في المجموع، '
+            'و$examPassPercent% على الأقل في كل قسم.'
+      else
+        'تنجح إذا حصلت على $examPassPercent% على الأقل في كل قسم يُصحَّح.',
+      if (isLevelExam) 'إذا نجحت يُفتح المستوى التالي في «تعلّم» و«امتحانات».',
+      if (sections.any((s) => s is WritingSection))
+        'الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.',
+    ];
     return StepLayout(
-      header: 'تدريب غير رسمي',
-      bottom: StepButton(label: 'ابدأ التدريب', onPressed: _startExam),
+      header: isLevelExam ? 'امتحان المستوى' : 'تدريب غير رسمي',
+      bottom: StepButton(
+        label: isLevelExam ? 'ابدأ الامتحان' : 'ابدأ التدريب',
+        onPressed: _startExam,
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -301,8 +325,10 @@ class _ExamScreenState extends State<ExamScreen> {
           ),
           const SizedBox(height: 8),
           Text(
-            'تدريب أصلي على شكل الامتحان وتوزيع أقسامه. ليس امتحاناً رسمياً، '
-            'ولا يرتبط بأي جهة تنظّم الامتحانات.',
+            isLevelExam
+                ? 'يقيس هذا الامتحان ما تعلّمته في دروس المستوى كلها.'
+                : 'تدريب أصلي على شكل الامتحان وتوزيع أقسامه. ليس امتحاناً '
+                      'رسمياً، ولا يرتبط بأي جهة تنظّم الامتحانات.',
             style: textTheme.bodyMedium,
           ),
           const SizedBox(height: 16),
@@ -313,11 +339,7 @@ class _ExamScreenState extends State<ExamScreen> {
             child: Padding(
               padding: const EdgeInsets.all(14),
               child: Text(
-                '• لكل قسم وقت محدّد، وعند انتهائه يُسلَّم القسم تلقائياً.\n'
-                '• في الاستماع يمكنك تشغيل كل تسجيل مرتين فقط.\n'
-                '• تنجح إذا حصلت على $examPassPercent% على الأقل في كل قسم '
-                'يُصحَّح.\n'
-                '• الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.',
+                rules.map((r) => '• $r').join('\n'),
                 style: textTheme.bodyMedium?.copyWith(height: 1.7),
               ),
             ),
@@ -450,6 +472,15 @@ class _ExamScreenState extends State<ExamScreen> {
           ],
         ],
       ],
+      GrammarSection(:final parts) => [
+        for (final part in parts) ...[
+          ExamPartHeader(title: part.title, instruction: part.instruction),
+          for (final q in part.questions) ...[
+            _question(++n, q),
+            const SizedBox(height: 18),
+          ],
+        ],
+      ],
       ReadingSection(:final parts) => [
         for (final part in parts) ...[
           ExamPartHeader(title: part.title, instruction: part.instruction),
@@ -498,6 +529,7 @@ class _ExamScreenState extends State<ExamScreen> {
 }
 
 IconData _iconFor(ExamSectionKind kind) => switch (kind) {
+  ExamSectionKind.grammar => Icons.spellcheck,
   ExamSectionKind.listening => Icons.headphones_outlined,
   ExamSectionKind.reading => Icons.menu_book_outlined,
   ExamSectionKind.writing => Icons.edit_note,
@@ -529,10 +561,11 @@ class _SectionSummaryRow extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Row(
+                Wrap(
+                  spacing: 6,
+                  crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
                     GermanText(s.kind.germanName, style: textTheme.titleMedium),
-                    const SizedBox(width: 6),
                     Text(s.kind.arabicName, style: textTheme.bodySmall),
                   ],
                 ),

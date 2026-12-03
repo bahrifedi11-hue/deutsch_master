@@ -13,6 +13,7 @@ class ProgressStore {
   static const _scorePrefix = 'progress.best_score.';
   static const _examResultPrefix = 'exams.last_result.';
   static const _writingPrefix = 'exams.writing.';
+  static const _passedLevelsKey = 'progress.passed_level_exams';
 
   final SharedPreferences _prefs;
 
@@ -31,6 +32,13 @@ class ProgressStore {
 
   Future<void> saveBestScore(String lessonId, int percent) =>
       _prefs.setInt('$_scorePrefix$lessonId', percent);
+
+  /// رموز المستويات اللي نجح الطالب في امتحانها الشامل (مرة على الأقل).
+  Set<String> loadPassedLevels() =>
+      (_prefs.getStringList(_passedLevelsKey) ?? const []).toSet();
+
+  Future<void> savePassedLevels(Set<String> codes) =>
+      _prefs.setStringList(_passedLevelsKey, codes.toList()..sort());
 
   /// آخر نتيجة في كل امتحان تدريبي، حسب الـ id.
   Map<String, ExamResult> loadExamResults() {

@@ -23,25 +23,6 @@ class FakeSpeaker implements Speaker {
   Future<void> stop() async {}
 }
 
-/// يسكرول في قائمة التبويب (للفوق ولا للتحت) حتى يتبنى [finder].
-Future<void> scrollTo(WidgetTester tester, Finder finder) async {
-  final list = find.byType(Scrollable).first;
-  for (final delta in [300.0, -300.0]) {
-    if (finder.evaluate().isNotEmpty) break;
-    try {
-      await tester.scrollUntilVisible(
-        finder,
-        delta,
-        scrollable: list,
-        maxScrolls: 30,
-      );
-    } on StateError {
-      // ما لقاهش في الاتجاه هذا؛ نجرّبو الآخر.
-    }
-  }
-  await tester.pumpAndSettle();
-}
-
 Future<void> openExamsTab(WidgetTester tester) async {
   await tester.tap(find.text('امتحانات').last);
   await tester.pumpAndSettle();

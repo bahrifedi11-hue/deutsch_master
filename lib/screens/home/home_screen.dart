@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../state/progress_controller.dart';
 import '../../widgets/continue_card.dart';
 import '../../widgets/level_map.dart';
+import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -13,6 +14,7 @@ class HomeScreen extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final next = progress.nextLesson;
+    final exam = progress.pendingLevelExam;
 
     return Scaffold(
       appBar: AppBar(title: const Text('DeutschMaster')),
@@ -21,9 +23,12 @@ class HomeScreen extends StatelessWidget {
         children: [
           ContinueCard(
             next: next,
-            onContinue: next == null
-                ? null
-                : () => LessonScreen.open(context, next.lesson),
+            pendingExam: exam,
+            onContinue: next != null
+                ? () => LessonScreen.open(context, next.lesson)
+                : exam != null
+                ? () => ExamScreen.open(context, exam)
+                : null,
           ),
           const SizedBox(height: 28),
           Text('خريطة المستويات', style: textTheme.titleLarge),

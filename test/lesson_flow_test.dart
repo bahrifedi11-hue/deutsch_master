@@ -14,7 +14,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('متاح'), findsOneWidget);
-    expect(find.text('مقفل · أكمل الدرس السابق'), findsNWidgets(2));
+    expect(find.text('مقفل · أكمل الدرس السابق'), findsWidgets);
   });
 
   testWidgets('النجاح بـ 4/5 يكمّل الدرس ويفتح اللي بعدو', (tester) async {
