@@ -21,6 +21,11 @@ import 'lessons/a0_numbers.dart';
 import 'lessons/a0_pronouns.dart';
 import 'lessons/a0_sein_haben.dart';
 import 'lessons/a0_w_questions.dart';
+import 'lessons/a1_numbers.dart';
+import 'lessons/a1_present_irregular.dart';
+import 'lessons/a1_present_regular.dart';
+import 'lessons/a1_questions.dart';
+import 'lessons/a1_word_order.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -94,6 +99,13 @@ abstract final class Course {
       title: 'مبتدئ',
       description: 'جمل بسيطة عن نفسك وحياتك اليومية',
       targetWeeks: 8,
+      lessons: [
+        a1Numbers,
+        a1PresentRegular,
+        a1PresentIrregular,
+        a1WordOrder,
+        a1Questions,
+      ],
     ),
     LevelDefinition(
       code: 'A2',

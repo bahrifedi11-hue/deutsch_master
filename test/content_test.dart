@@ -27,8 +27,8 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final a0 = Course.levels.first;
 
-  group('محتوى دروس A0', () {
-    for (final lesson in a0.lessons) {
+  group('محتوى الدروس', () {
+    for (final lesson in [for (final l in Course.levels) ...l.lessons]) {
       group(lesson.id, () {
         test('5 تمارين تعلّم متنوّعة، كلها بتفسير', () {
           expect(lesson.exercises, hasLength(5));
@@ -82,10 +82,11 @@ void main() {
           }
         });
 
-        test('30 كلمة، والأسماء بأداتها، والمعاني ما تتكرّرش', () {
-          expect(lesson.words, hasLength(30));
-          expect(lesson.words.map((w) => w.key).toSet(), hasLength(30));
-          expect(lesson.words.map((w) => w.arabic).toSet(), hasLength(30));
+        test('كلمات الدرس (A0: 30، A1: 23)، بأداتها، والمعاني ما تتكرّرش', () {
+          final count = lesson.levelCode == 'A0' ? 30 : 23;
+          expect(lesson.words, hasLength(count));
+          expect(lesson.words.map((w) => w.key).toSet(), hasLength(count));
+          expect(lesson.words.map((w) => w.arabic).toSet(), hasLength(count));
           for (final w in lesson.words) {
             expect(w.example, isNotEmpty);
             expect(w.exampleArabic, isNotEmpty);
@@ -94,6 +95,28 @@ void main() {
         });
       });
     }
+
+    test('كلمة ما تتعاودش بين دروس المستويات الكل', () {
+      String bare(Word w) => w.key;
+      final seen = <String, String>{};
+      for (final level in Course.levels) {
+        for (final lesson in level.lessons) {
+          expect(lesson.levelCode, level.code);
+          for (final w in lesson.words) {
+            final other = seen[bare(w)];
+            expect(other, isNull, reason: '${w.display}: $other و${lesson.id}');
+            seen[bare(w)] = lesson.id;
+          }
+        }
+      }
+    });
+
+    test('معرّفات دروس A1 حسب البرنامج', () {
+      final a1 = Course.levels[1].lessons;
+      for (var i = 0; i < a1.length; i++) {
+        expect(a1[i].id, startsWith('a1-${'${i + 1}'.padLeft(2, '0')}-'));
+      }
+    });
 
     test('A0 فيه 300 كلمة، والمستويات الأخرى هدفها 800', () {
       expect(a0.words, hasLength(300));

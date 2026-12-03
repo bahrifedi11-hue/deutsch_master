@@ -15,7 +15,8 @@ class Word {
   /// كلمة موش اسم (فعل، صفة، عبارة…).
   const Word(this.german, this.arabic, this.example, this.exampleArabic)
     : article = null,
-      plural = null;
+      plural = null,
+      pluralOnly = false;
 
   /// اسم بأداتو وجمعو. [plural] بلا أداة (مثلاً `Bücher`)، ولا null كان
   /// الاسم ما يتجمعش عادةً.
@@ -26,11 +27,25 @@ class Word {
     this.arabic,
     this.example,
     this.exampleArabic,
-  );
+  ) : pluralOnly = false;
+
+  /// اسم يُستعمل في الجمع برك (`die Ferien`، `die Nudeln`): يتعرض بـ`die`،
+  /// وما يتسألش على أداتو (`die` هنا أداة الجمع، موش المؤنّث).
+  const Word.pluralOnly(
+    this.german,
+    this.arabic,
+    this.example,
+    this.exampleArabic,
+  ) : article = Article.die,
+      plural = null,
+      pluralOnly = true;
 
   final String german;
   final Article? article;
   final String? plural;
+
+  /// اسم جمع برك، شوف [Word.pluralOnly].
+  final bool pluralOnly;
   final String arabic;
   final String example;
   final String exampleArabic;
