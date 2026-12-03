@@ -1,0 +1,66 @@
+import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
+import 'package:deutsch_master/data/lessons/a0_greetings.dart';
+import 'package:deutsch_master/widgets/german_text.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+
+import 'helpers.dart';
+
+void main() {
+  testWidgets('الواجهة RTL وفيها الشريط السفلي والصفحة الرئيسية', (
+    tester,
+  ) async {
+    await pumpApp(tester);
+
+    final direction = Directionality.of(
+      tester.element(find.byType(Scaffold).first),
+    );
+    expect(direction, TextDirection.rtl);
+
+    for (final label in ['الرئيسية', 'تعلّم', 'امتحانات', 'حسابي']) {
+      expect(find.text(label), findsOneWidget);
+    }
+    expect(find.text('تابع من حيث توقّفت'), findsOneWidget);
+    // طالب جديد: A0 على 0% والبقية مقفولين.
+    expect(find.text('0%'), findsOneWidget);
+    expect(find.byIcon(Icons.lock_outline), findsWidgets);
+  });
+
+  testWidgets('النص الألماني يتعرض LTR', (tester) async {
+    await pumpApp(tester);
+    final title = tester.widget<Text>(
+      find.descendant(
+        of: find.byType(GermanText),
+        matching: find.text(a0Alphabet.titleGerman),
+      ),
+    );
+    expect(title.textDirection, TextDirection.ltr);
+  });
+
+  testWidgets('النسب في خريطة المستويات من التقدّم المحفوظ', (tester) async {
+    await pumpApp(tester, {
+      'progress.completed_lessons': [a0Alphabet.id],
+    });
+    expect(find.text('33%'), findsOneWidget);
+    // بطاقة «كمّل» تورّي الدرس الثاني.
+    expect(find.text(a0Greetings.titleGerman), findsOneWidget);
+  });
+
+  testWidgets('زرّ «كمّل» يحلّ الدرس اللي وقف فيه الطالب', (tester) async {
+    await pumpApp(tester, {
+      'progress.completed_lessons': [a0Alphabet.id],
+    });
+    await tapVisible(tester, find.text('تابع'));
+    expect(find.text(a0Greetings.titleArabic), findsOneWidget);
+    expect(find.text(a0Greetings.sections.first.title), findsOneWidget);
+  });
+
+  testWidgets('التنقّل لتبويب الامتحانات يعرض عنوانها', (tester) async {
+    await pumpApp(tester);
+    await tester.tap(find.text('امتحانات'));
+    await tester.pumpAndSettle();
+
+    // العنوان يظهر في الـ AppBar وفي الشريط السفلي.
+    expect(find.text('امتحانات'), findsNWidgets(2));
+  });
+}

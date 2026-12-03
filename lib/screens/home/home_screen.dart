@@ -1,0 +1,38 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../state/progress_controller.dart';
+import '../../widgets/continue_card.dart';
+import '../../widgets/level_map.dart';
+import '../lesson/lesson_screen.dart';
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    final progress = ProgressScope.of(context);
+    final next = progress.nextLesson;
+
+    return Scaffold(
+      appBar: AppBar(title: const Text('DeutschMaster')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+        children: [
+          ContinueCard(
+            next: next,
+            onContinue: next == null
+                ? null
+                : () => LessonScreen.open(context, next.lesson),
+          ),
+          const SizedBox(height: 28),
+          Text('خريطة المستويات', style: textTheme.titleLarge),
+          const SizedBox(height: 4),
+          Text('من الصفر حتى C1، خطوة بخطوة', style: textTheme.bodySmall),
+          const SizedBox(height: 12),
+          LevelMap(levels: progress.levels),
+        ],
+      ),
+    );
+  }
+}

@@ -1,0 +1,132 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../state/progress_controller.dart';
+import '../theme/app_colors.dart';
+import 'german_text.dart';
+
+/// بطاقة «كمّل من وين وقفت» في أعلى الصفحة الرئيسية.
+///
+/// إذا كان [next] فارغاً، فالطالب أكمل جميع الدروس المتاحة.
+class ContinueCard extends StatelessWidget {
+  const ContinueCard({super.key, required this.next, this.onContinue});
+
+  final NextLesson? next;
+  final VoidCallback? onContinue;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    final next = this.next;
+
+    return Container(
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        color: AppColors.primary,
+        borderRadius: BorderRadius.circular(24),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              const Icon(Icons.play_circle_outline, color: Colors.white),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  'تابع من حيث توقّفت',
+                  overflow: TextOverflow.ellipsis,
+                  style: textTheme.titleMedium?.copyWith(color: Colors.white),
+                ),
+              ),
+              if (next != null) _LevelBadge(code: next.lesson.levelCode),
+            ],
+          ),
+          const SizedBox(height: 16),
+          if (next == null)
+            Text(
+              'أحسنت! أكملت جميع الدروس المتاحة، وستُضاف دروس جديدة قريباً.',
+              style: textTheme.titleMedium?.copyWith(color: Colors.white),
+            )
+          else ...[
+            Text(
+              'الدرس ${next.number}: ${next.lesson.titleArabic}',
+              style: textTheme.bodyMedium?.copyWith(color: Colors.white70),
+            ),
+            const SizedBox(height: 4),
+            GermanText(
+              next.lesson.titleGerman,
+              style: textTheme.headlineSmall?.copyWith(color: Colors.white),
+            ),
+            const SizedBox(height: 16),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: LinearProgressIndicator(
+                value: next.levelProgress,
+                minHeight: 8,
+                color: AppColors.secondary,
+                backgroundColor: Colors.white24,
+              ),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              'أكملت ${next.completedInLevel} من ${next.totalInLevel} دروس',
+              style: textTheme.bodySmall?.copyWith(color: Colors.white70),
+            ),
+            const SizedBox(height: 16),
+            SizedBox(
+              width: double.infinity,
+              child: FilledButton.icon(
+                onPressed: onContinue,
+                // السهم يتقلب وحدو في RTL، فيشير لقدّام.
+                icon: const Icon(Icons.arrow_forward, size: 22),
+                iconAlignment: IconAlignment.end,
+                label: const Text('تابع'),
+                style: FilledButton.styleFrom(
+                  backgroundColor: Colors.white,
+                  foregroundColor: AppColors.primary,
+                  minimumSize: const Size.fromHeight(54),
+                  elevation: 3,
+                  shadowColor: Colors.black38,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(16),
+                  ),
+                  textStyle: const TextStyle(
+                    fontFamily: 'Tajawal',
+                    fontSize: 18,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _LevelBadge extends StatelessWidget {
+  const _LevelBadge({required this.code});
+
+  final String code;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+      decoration: BoxDecoration(
+        color: Colors.white24,
+        borderRadius: BorderRadius.circular(12),
+      ),
+      child: Text(
+        code,
+        // رمز المستوى لاتيني، فيُعرض من اليسار لليمين.
+        textDirection: TextDirection.ltr,
+        style: const TextStyle(
+          color: Colors.white,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+    );
+  }
+}
