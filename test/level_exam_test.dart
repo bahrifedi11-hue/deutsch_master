@@ -407,6 +407,62 @@ void main() {
       expect(stat('level-exam-A0-1', 'ناجح · أحسن نتيجة 96%'), findsOneWidget);
     });
 
+    /// يحلّ شاشة البداية متاع الامتحان الشامل 1 من «تعلّم»، ويرجّع النص
+    /// متاع النتيجة السابقة.
+    Future<String?> previousResultOnStart(WidgetTester tester) async {
+      await tester.tap(find.text('تعلّم').last);
+      await tester.pumpAndSettle();
+      final row = find.byKey(const ValueKey('level-exam-A0-1'));
+      await scrollTo(tester, row);
+      await tapVisible(tester, row);
+      expect(find.text('ابدأ الامتحان'), findsOneWidget);
+      final text = find.byKey(const ValueKey('exam-previous-result'));
+      await tester.ensureVisible(text);
+      return tester.widget<Text>(text).data;
+    }
+
+    testWidgets('شاشة البداية: نجح قبل ← «ناجح · أحسن نتيجة 96%»', (
+      tester,
+    ) async {
+      final progress = await pumpApp(tester);
+      await progress.completeAllLessons('A0');
+      await progress.recordExamResult(a0LevelExam, sections(passed96));
+      await progress.recordExamResult(a0LevelExam, sections(failed28));
+
+      expect(await previousResultOnStart(tester), 'ناجح · أحسن نتيجة 96%');
+      expect(find.textContaining('28%'), findsNothing);
+      expect(find.textContaining('آخر نتيجة'), findsNothing);
+      // ناجح: ما فماش «المحاولات المتبقية».
+      expect(find.byKey(const ValueKey('exam-attempts-left')), findsNothing);
+    });
+
+    testWidgets('شاشة البداية ببيانات الهاتف: ناجح، بلا 28%', (tester) async {
+      await pumpApp(tester, {
+        'progress.completed_lessons': [for (final l in a0.lessons) l.id],
+        'exams.last_result.a0-level-exam': oldJson(failed28),
+        'progress.passed_level_exams': ['A0'],
+      });
+      expect(
+        await previousResultOnStart(tester),
+        'ناجح (في نسخة سابقة من التطبيق)',
+      );
+      expect(find.textContaining('28%'), findsNothing);
+    });
+
+    testWidgets('شاشة البداية: ما نجحش بعد ← آخر نتيجة والمحاولات', (
+      tester,
+    ) async {
+      final progress = await pumpApp(tester);
+      await progress.completeAllLessons('A0');
+      await progress.recordExamResult(a0LevelExam, sections(failed28));
+
+      expect(
+        await previousResultOnStart(tester),
+        'آخر نتيجة لك: 28% · غير ناجح',
+      );
+      expect(find.byKey(const ValueKey('exam-attempts-left')), findsOneWidget);
+    });
+
     testWidgets('البطاقة ببيانات الهاتف: ناجح، بلا نسبة غالطة', (tester) async {
       await pumpApp(tester, {
         'progress.completed_lessons': [for (final l in a0.lessons) l.id],

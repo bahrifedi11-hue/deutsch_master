@@ -371,11 +371,23 @@ class _ExamScreenState extends State<ExamScreen> {
               style: textTheme.titleSmall?.copyWith(color: AppColors.primary),
             ),
           ],
-          if (last != null) ...[
+          if (exam is LevelExam && progress.isExamPassed(exam)) ...[
+            // نجح قبل: أحسن نتيجة، كيف البطاقة في «تعلّم»، موش آخر محاولة.
+            const SizedBox(height: 12),
+            Text(
+              switch (progress.bestExamPercent(exam)) {
+                null => 'ناجح (في نسخة سابقة من التطبيق)',
+                final percent => 'ناجح · أحسن نتيجة $percent%',
+              },
+              key: const ValueKey('exam-previous-result'),
+              style: textTheme.titleSmall?.copyWith(color: AppColors.success),
+            ),
+          ] else if (last != null) ...[
             const SizedBox(height: 12),
             Text(
               'آخر نتيجة لك: ${last.percent}% · '
               '${last.passed ? 'ناجح' : 'غير ناجح'}',
+              key: const ValueKey('exam-previous-result'),
               style: textTheme.titleSmall?.copyWith(
                 color: last.passed ? AppColors.success : AppColors.error,
               ),

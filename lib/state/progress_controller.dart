@@ -418,8 +418,7 @@ class ProgressController extends ChangeNotifier {
   bool isExamPassed(Exam exam) {
     final best = bestExamResult(exam.id);
     if (best == null) return false;
-    return best.passed ||
-        (exam is LevelExam && isLevelPassed(exam.levelCode));
+    return best.passed || (exam is LevelExam && isLevelPassed(exam.levelCode));
   }
 
   /// نسبة أحسن نتيجة في [exam]، ولا null كان ما عندوش نتيجة، ولا كان نجح
