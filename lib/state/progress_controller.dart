@@ -411,12 +411,16 @@ class ProgressController extends ChangeNotifier {
 
   /// أحسن نتيجة في [exam] ≥ [levelExamPassPercent]%.
   ///
-  /// كي المستوى ناجح، امتحاناتو الشاملة الكل تتحسب ناجحة: النسخ القديمة
+  /// كي المستوى ناجح، الامتحان الشامل اللي تعدّاه يتحسب ناجح: النسخ القديمة
   /// كانت تحفظ آخر محاولة برك، فالنجاح ينجم يكون تمسح بمحاولة أضعف من بعد،
-  /// والنجاح في المستوى هو اللي يقعد.
-  bool isExamPassed(Exam exam) =>
-      (bestExamResult(exam.id)?.passed ?? false) ||
-      (exam is LevelExam && isLevelPassed(exam.levelCode));
+  /// والنجاح في المستوى هو اللي يقعد. الامتحانات اللي ما تعدّاهاش (مثلاً
+  /// اللي تزادو من بعد) ما تتحسبش.
+  bool isExamPassed(Exam exam) {
+    final best = bestExamResult(exam.id);
+    if (best == null) return false;
+    return best.passed ||
+        (exam is LevelExam && isLevelPassed(exam.levelCode));
+  }
 
   /// نسبة أحسن نتيجة في [exam]، ولا null كان ما عندوش نتيجة، ولا كان نجح
   /// قبل والنتيجة الناجحة ما تحفظتش (النسخ القديمة): المحفوظة وقتها محاولة
@@ -456,9 +460,7 @@ class ProgressController extends ChangeNotifier {
     final known = [for (final e in exams) ?bestExamPercent(e)];
     return LevelExamStanding(
       available: exams.length,
-      taken: exams
-          .where((e) => bestExamResult(e.id) != null || isExamPassed(e))
-          .length,
+      taken: exams.where((e) => bestExamResult(e.id) != null).length,
       passedCount: exams.where(isExamPassed).length,
       average: known.isEmpty
           ? null

@@ -14,6 +14,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'exam_test.dart' show answerSection;
 import 'helpers.dart';
+import 'support/exam_words.dart';
 
 /// نتيجة امتحان شامل بنسبة [percent] من 100، ونقاط الدروس [lessons].
 ExamResult levelResult(
@@ -51,6 +52,13 @@ ExamResult sections(List<(int, int)> scores) => ExamResult(
 
 void main() {
   final a0 = Course.levels.first;
+
+  /// ينجح في امتحانات A0 الشاملة من 2 لـ 10 بنسبة [percent].
+  Future<void> passOtherExams(ProgressController c, int percent) async {
+    for (final e in a0.levelExams.skip(1)) {
+      await c.recordExamResult(e, levelResult(percent));
+    }
+  }
 
   group('قاعدة النجاح في امتحان شامل', () {
     test('70% تنجح، و69% ما تنجحش (التقريب للأسفل)', () {
@@ -132,11 +140,22 @@ void main() {
   });
 
   group('المستوى: 10 امتحانات، معدّل 80% ولا امتحان تحت 70%', () {
-    test('عشرة امتحانات في المستوى، والموجود توّا الأول برك', () {
+    test('عشرة امتحانات في المستوى، مرقّمة من 1 لـ 10، بمفاتيح ثابتة', () {
       expect(levelExamsPerLevel, 10);
-      expect(a0.levelExams, [a0LevelExam]);
-      expect(a0LevelExam.number, 1);
-      expect(a0LevelExam.id, 'a0-level-exam');
+      expect(a0.levelExams, hasLength(10));
+      expect(a0.levelExams.first, same(a0LevelExam));
+      expect(a0.levelExams.map((e) => e.number), [
+        for (var n = 1; n <= 10; n++) n,
+      ]);
+      expect(a0.levelExams.map((e) => e.id), [
+        'a0-level-exam',
+        for (var n = 2; n <= 10; n++) 'a0-level-exam-$n',
+      ]);
+      for (final e in a0.levelExams) {
+        expect(e.levelCode, 'A0');
+        expect(e.minTotalPercent, 70);
+        expect(e.minSectionPercent, 60);
+      }
     });
 
     test('الامتحانات مقفولة حتى تكمل الدروس العشرة', () async {
@@ -167,9 +186,18 @@ void main() {
         expect(s.passedCount, 1);
         expect(s.average, 75);
         expect(s.levelPassed, isFalse);
+        // الامتحان الجاي: اللي ما نجحش فيه.
+        expect(c.pendingLevelExam?.number, 2);
+
+        // نجح في العشرة لكن المعدّل 75%: A1 يقعد مقفل.
+        await passOtherExams(c, 75);
+        final all = c.levelStanding(a0);
+        expect(all.passedCount, 10);
+        expect(all.average, 75);
+        expect(all.levelPassed, isFalse);
         expect(c.isLevelUnlocked('A1'), isFalse);
-        // يقدر يعاودو باش يطلّع المعدّل.
-        expect(c.pendingLevelExam?.id, a0LevelExam.id);
+        // يقدر يعاود باش يطلّع المعدّل.
+        expect(c.pendingLevelExam, isNotNull);
         expect(c.canTakeLevelExam(a0LevelExam), isTrue);
       },
     );
@@ -179,8 +207,16 @@ void main() {
       () async {
         final c = await makeController();
         await c.completeAllLessons('A0');
-        await c.recordExamResult(a0LevelExam, levelResult(80));
+        for (final e in a0.levelExams.take(9)) {
+          await c.recordExamResult(e, levelResult(80));
+        }
+        // 9 من 10 برك: المستوى موش ناجح.
+        expect(c.levelStanding(a0).passedCount, 9);
+        expect(c.levelStanding(a0).levelPassed, isFalse);
+        expect(c.isLevelUnlocked('A1'), isFalse);
+        expect(c.pendingLevelExam?.number, 10);
 
+        await c.recordExamResult(a0.levelExams.last, levelResult(80));
         expect(c.levelStanding(a0).levelPassed, isTrue);
         expect(c.isLevelPassed('A0'), isTrue);
         expect(c.isLevelUnlocked('A1'), isTrue);
@@ -193,6 +229,23 @@ void main() {
         expect(reloaded.isLevelUnlocked('A1'), isTrue);
       },
     );
+
+    test('معدّل 80% ما يكفيش كان فما امتحان راسب', () async {
+      final c = await makeController();
+      await c.completeAllLessons('A0');
+      await passOtherExams(c, 95);
+      await c.recordExamResult(a0LevelExam, levelResult(60));
+      final s = c.levelStanding(a0);
+      expect(s.passedCount, 9);
+      expect(s.levelPassed, isFalse);
+      expect(c.isLevelUnlocked('A1'), isFalse);
+      expect(c.pendingLevelExam?.id, a0LevelExam.id);
+
+      await c.recordExamResult(a0LevelExam, levelResult(70));
+      // (95×9 + 70) / 10 = 92.
+      expect(c.levelStanding(a0).average, 92);
+      expect(c.isLevelUnlocked('A1'), isTrue);
+    });
 
     test('قسم تحت 60% يحسب محاولة راسبة، ويقعد A1 مقفل', () async {
       final c = await makeController();
@@ -225,9 +278,12 @@ void main() {
     test('محاولة أضعف بعد النجاح ما تسكّرش A1 وما تمسحش أحسن نتيجة', () async {
       final c = await makeController();
       await c.completeAllLessons('A0');
+      await passOtherExams(c, 90);
       await c.recordExamResult(a0LevelExam, levelResult(95));
+      expect(c.isLevelUnlocked('A1'), isTrue);
       await c.recordExamResult(a0LevelExam, levelResult(20));
       expect(c.isLevelUnlocked('A1'), isTrue);
+      expect(c.levelStanding(a0).average, 90);
       expect(c.examResult(a0LevelExam.id)!.percent, 20);
       expect(c.bestExamResult(a0LevelExam.id)!.percent, 95);
       expect(c.examAttempts(a0LevelExam).failures, 0);
@@ -271,8 +327,6 @@ void main() {
       final s = c.levelStanding(a0);
       expect(s.passedCount, 1);
       expect(s.average, 96);
-      expect(s.levelPassed, isTrue);
-      expect(c.isLevelPassed('A0'), isTrue);
       expect(c.attemptsLeft(a0LevelExam), 3);
       expect(c.examAttempts(a0LevelExam).failures, 0);
     });
@@ -331,7 +385,7 @@ void main() {
       expect(reloaded.bestExamPercent(a0LevelExam), 89);
     });
 
-    testWidgets('البطاقة: ناجح 1/1، المعدّل 96%، و«أحسن نتيجة 96%»', (
+    testWidgets('البطاقة: 1 من 10، المعدّل 96%، و«أحسن نتيجة 96%»', (
       tester,
     ) async {
       final progress = await pumpApp(tester);
@@ -342,12 +396,11 @@ void main() {
       await tester.pumpAndSettle();
 
       await scrollTo(tester, find.byKey(const ValueKey('exams-average')));
-      expect(find.text('المستوى ناجح'), findsOneWidget);
       Finder stat(String key, String value) => find.descendant(
         of: find.byKey(ValueKey(key)),
         matching: find.text(value),
       );
-      expect(stat('exams-passed', '1 / 1'), findsOneWidget);
+      expect(stat('exams-passed', '1 / 10'), findsOneWidget);
       expect(stat('exams-average', '96%'), findsOneWidget);
       expect(find.textContaining('28%'), findsNothing);
       await scrollTo(tester, find.byKey(const ValueKey('level-exam-A0-1')));
@@ -368,7 +421,7 @@ void main() {
       expect(
         find.descendant(
           of: find.byKey(const ValueKey('exams-passed')),
-          matching: find.text('1 / 1'),
+          matching: find.text('1 / 10'),
         ),
         findsOneWidget,
       );
@@ -476,13 +529,99 @@ void main() {
   });
 
   group('المحتوى', () {
-    test('أسئلة الامتحان الشامل مربوطة بدروس A0', () {
-      final lessonIds = {for (final l in a0.lessons) l.id};
-      final questions = [for (final s in a0LevelExam.sections) ...s.questions];
-      expect(questions.map((q) => q.id).toSet(), hasLength(questions.length));
-      for (final q in questions) {
-        expect(lessonIds, contains(q.lessonId), reason: q.id);
+    final lessonIds = {for (final l in a0.lessons) l.id};
+    List<ExamQuestion> questionsOf(LevelExam e) => [
+      for (final s in e.sections) ...s.questions,
+    ];
+
+    for (final exam in a0.levelExams) {
+      group(exam.id, () {
+        test('نفس الهيكل متاع الامتحان 1: 12 قواعد، 8 قراءة، 8 استماع', () {
+          expect(exam.sections.map((s) => s.kind), [
+            ExamSectionKind.grammar,
+            ExamSectionKind.reading,
+            ExamSectionKind.listening,
+          ]);
+          expect(exam.sections.map((s) => s.questions.length), [12, 8, 8]);
+          for (final s in exam.sections) {
+            expect(s.timeLimit, const Duration(minutes: 15));
+          }
+        });
+
+        test('كل سؤال مربوط بدرس من A0، والدروس العشرة الكل فيها سؤالين '
+            'على الأقل', () {
+          final qs = questionsOf(exam);
+          expect(qs.map((q) => q.id).toSet(), hasLength(qs.length));
+          final perLesson = <String, int>{};
+          for (final q in qs) {
+            expect(lessonIds, contains(q.lessonId), reason: q.id);
+            perLesson[q.lessonId!] = (perLesson[q.lessonId!] ?? 0) + 1;
+          }
+          for (final id in lessonIds) {
+            expect(perLesson[id] ?? 0, greaterThanOrEqualTo(2), reason: id);
+          }
+        });
+
+        test('الخيارات ما تتكرّرش، والجواب في بلاصة صحيحة', () {
+          for (final q in questionsOf(exam)) {
+            if (q is! ChoiceQuestion) continue;
+            expect(
+              q.options.toSet(),
+              hasLength(q.options.length),
+              reason: q.id,
+            );
+            expect(q.answer, inInclusiveRange(0, q.options.length - 1));
+          }
+        });
+
+        test('الجواب الصحيح موش ديما في نفس البلاصة', () {
+          final positions = {
+            for (final q in questionsOf(exam).whereType<ChoiceQuestion>())
+              q.answer,
+          };
+          expect(positions.length, greaterThan(1));
+          final tf = questionsOf(exam).whereType<TrueFalseQuestion>();
+          expect(tf.map((q) => q.answer).toSet(), hasLength(2));
+        });
+      });
+    }
+
+    test('كل امتحان مختلف: ما فماش سؤال ولا نص يتعاود', () {
+      final seen = <String, String>{};
+      for (final exam in a0.levelExams) {
+        final texts = <String>[
+          for (final s in exam.sections)
+            if (s is ReadingSection)
+              for (final p in s.parts)
+                for (final t in p.texts) t.body,
+          for (final s in exam.sections)
+            if (s is ListeningSection)
+              for (final p in s.parts)
+                for (final i in p.items) i.lines.map((l) => l.text).join(' '),
+          for (final q in questionsOf(exam))
+            switch (q) {
+              ChoiceQuestion(:final question, :final options) =>
+                '$question | ${options.join(' ; ')}',
+              TrueFalseQuestion(:final statement) => statement,
+            },
+        ];
+        for (final t in texts) {
+          // الأسئلة القصيرة العامة (مثلاً «Was macht die Person?») تنجم
+          // تتعاود مع خيارات مختلفة؛ النص كامل لازم يكون جديد.
+          expect(seen[t], isNull, reason: '«$t» في ${seen[t]} و${exam.id}');
+          seen[t] = exam.id;
+        }
       }
+    });
+
+    test('الامتحانات العشرة يغطّيو الـ 300 كلمة متاع A0', () {
+      final text = a0.levelExams.map(examText).join('\n');
+      final missing = [
+        for (final w in a0.words)
+          if (!containsWord(text, w)) w.display,
+      ];
+      expect(a0.words, hasLength(300));
+      expect(missing, isEmpty);
     });
   });
 
@@ -514,9 +653,7 @@ void main() {
       }
     }
 
-    testWidgets('بطاقة الامتحانات: 10 امتحانات، والباقي «قريباً»', (
-      tester,
-    ) async {
+    testWidgets('بطاقة الامتحانات: 10 امتحانات جاهزة', (tester) async {
       final progress = await pumpApp(tester);
       await progress.completeAllLessons('A0');
       await openLearn(tester);
@@ -525,7 +662,7 @@ void main() {
       expect(
         find.descendant(
           of: find.byKey(const ValueKey('exams-passed')),
-          matching: find.text('0 / 1'),
+          matching: find.text('0 / 10'),
         ),
         findsOneWidget,
       );
@@ -537,18 +674,20 @@ void main() {
         findsOneWidget,
       );
       await scrollTo(tester, find.byKey(const ValueKey('level-exam-A0-10')));
+      expect(find.text('قريباً'), findsNothing);
       expect(
         find.descendant(
           of: find.byKey(const ValueKey('level-exam-A0-10')),
-          matching: find.text('قريباً'),
+          matching: find.text('جاهز · المحاولات المتبقية 3 من 3'),
         ),
         findsOneWidget,
       );
     });
 
-    testWidgets('امتحان كامل صحيح ← متفوّق ويتفتح A1', (tester) async {
+    testWidgets('آخر امتحان كامل صحيح ← متفوّق ويتفتح A1', (tester) async {
       final progress = await pumpApp(tester);
       await progress.completeAllLessons('A0');
+      await passOtherExams(progress, 90);
       await openLearn(tester);
       await runExam(tester, wrong: 0);
 
@@ -561,10 +700,53 @@ void main() {
       expect(
         find.descendant(
           of: find.byKey(const ValueKey('exams-average')),
-          matching: find.text('100%'),
+          // (90×9 + 100) / 10 = 91.
+          matching: find.text('91%'),
         ),
         findsOneWidget,
       );
+    });
+
+    testWidgets('الامتحان 5: الغلطات تتحسب على درسها', (tester) async {
+      final progress = await pumpApp(tester);
+      await progress.completeAllLessons('A0');
+      await openLearn(tester);
+      final exam = a0.levelExams[4];
+      final row = find.byKey(const ValueKey('level-exam-A0-5'));
+      await scrollTo(tester, row);
+      await tapVisible(tester, row);
+      await tapVisible(tester, find.text('ابدأ الامتحان'));
+
+      // غلط في أسئلة العائلة برك.
+      for (final section in exam.sections) {
+        await tapVisible(tester, find.text('ابدأ القسم'));
+        for (final q in section.questions) {
+          final right = q.lessonId != a0Family.id;
+          final key = switch (q) {
+            TrueFalseQuestion(:final answer) =>
+              '${q.id}-${right ? answer : !answer}',
+            ChoiceQuestion(:final answer, :final options) =>
+              '${q.id}-${right ? answer : (answer + 1) % options.length}',
+          };
+          await tapVisible(tester, find.byKey(ValueKey(key)));
+        }
+        await tapVisible(tester, find.text('إنهاء القسم'));
+      }
+
+      final family = [
+        for (final s in exam.sections)
+          ...s.questions.where((q) => q.lessonId == a0Family.id),
+      ];
+      final result = progress.examResult(exam.id)!;
+      final scores = result.lessonScores;
+      expect(scores[a0Family.id]!.correct, 0);
+      expect(scores[a0Family.id]!.total, family.length);
+      for (final e in scores.entries) {
+        if (e.key == a0Family.id) continue;
+        expect(e.value.correct, e.value.total, reason: e.key);
+      }
+      expect(result.weakLessonIds, [a0Family.id]);
+      expect(scores.keys.toSet(), {for (final l in a0.lessons) l.id});
     });
 
     testWidgets('85% مع الاستماع تحت 60% = غير ناجح', (tester) async {

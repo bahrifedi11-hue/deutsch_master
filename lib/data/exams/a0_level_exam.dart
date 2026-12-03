@@ -84,17 +84,17 @@ const a0LevelExam = LevelExam(
           questions: [
             ChoiceQuestion(
               id: 'g8',
-              lessonId: _numbers,
-              question: '12 = …',
-              options: ['zwanzig', 'zwölf', 'zwei'],
-              answer: 1,
+              lessonId: _pronouns,
+              question: 'Meine Schwester heißt Lina. ___ ist zwölf.',
+              options: ['Er', 'Es', 'Sie'],
+              answer: 2,
             ),
             ChoiceQuestion(
               id: 'g9',
-              lessonId: _days,
-              question: 'Nach Freitag kommt …',
-              options: ['Samstag', 'Sonntag', 'Donnerstag'],
-              answer: 0,
+              lessonId: _alphabet,
+              question: 'Man liest ein …',
+              options: ['Brot', 'Buch', 'Bett'],
+              answer: 1,
             ),
             ChoiceQuestion(
               id: 'g10',

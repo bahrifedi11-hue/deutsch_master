@@ -2,6 +2,15 @@ import '../models/exam.dart';
 import '../models/lesson.dart';
 import '../models/word.dart';
 import 'exams/a0_level_exam.dart';
+import 'exams/a0_level_exam_10.dart';
+import 'exams/a0_level_exam_9.dart';
+import 'exams/a0_level_exam_8.dart';
+import 'exams/a0_level_exam_7.dart';
+import 'exams/a0_level_exam_6.dart';
+import 'exams/a0_level_exam_5.dart';
+import 'exams/a0_level_exam_4.dart';
+import 'exams/a0_level_exam_3.dart';
+import 'exams/a0_level_exam_2.dart';
 import 'lessons/a0_alphabet.dart';
 import 'lessons/a0_colors.dart';
 import 'lessons/a0_days_months.dart';
@@ -67,7 +76,18 @@ abstract final class Course {
         a0SeinHaben,
         a0WQuestions,
       ],
-      levelExams: [a0LevelExam],
+      levelExams: [
+        a0LevelExam,
+        a0LevelExam2,
+        a0LevelExam3,
+        a0LevelExam4,
+        a0LevelExam5,
+        a0LevelExam6,
+        a0LevelExam7,
+        a0LevelExam8,
+        a0LevelExam9,
+        a0LevelExam10,
+      ],
     ),
     LevelDefinition(
       code: 'A1',
