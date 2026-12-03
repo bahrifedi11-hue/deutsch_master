@@ -48,7 +48,8 @@ class ProgressController extends ChangeNotifier {
        _levels = levels,
        _completed = store.loadCompleted(),
        _passedLevels = store.loadPassedLevels(),
-       _examResults = store.loadExamResults() {
+       _examResults = store.loadExamResults(),
+       _bestExamResults = store.loadBestExamResults() {
     for (final level in levels) {
       for (final lesson in level.lessons) {
         final score = store.loadBestScore(lesson.id);
@@ -69,6 +70,7 @@ class ProgressController extends ChangeNotifier {
   final Set<String> _passedLevels;
   final Map<String, int> _bestScores = {};
   final Map<String, ExamResult> _examResults;
+  final Map<String, ExamResult> _bestExamResults;
   bool _unlockAllExams = false;
 
   bool isCompleted(Lesson lesson) => _completed.contains(lesson.id);
@@ -228,16 +230,31 @@ class ProgressController extends ChangeNotifier {
   bool isExamLevelUnlocked(String levelCode) =>
       _unlockAllExams || isLevelUnlocked(levelCode);
 
+  /// آخر محاولة.
   ExamResult? examResult(String examId) => _examResults[examId];
 
-  /// يحفظ آخر نتيجة. النجاح في امتحان شامل يفتح المستوى اللي بعدو.
+  /// أحسن محاولة: الناجحة قبل الراسبة، ومن بعد النسبة الأعلى. قبل ما
+  /// تتزاد هاذي، كانت آخر محاولة برك تتحفظ، فنرجعولها كي ما فماش أحسن.
+  ExamResult? bestExamResult(String examId) =>
+      _bestExamResults[examId] ?? _examResults[examId];
+
+  /// يحفظ آخر نتيجة وأحسن نتيجة. النجاح في امتحان شامل يفتح المستوى اللي
+  /// بعدو.
   Future<void> recordExamResult(Exam exam, ExamResult result) async {
+    final previousBest = bestExamResult(exam.id);
+    final best = previousBest == null || result.isBetterThan(previousBest)
+        ? result
+        : previousBest;
+    // يتحفظ كي يتبدّل، ولا كي كان جاي من آخر محاولة (بيانات قديمة).
+    final saveBest = !identical(_bestExamResults[exam.id], best);
     _examResults[exam.id] = result;
+    _bestExamResults[exam.id] = best;
     final newlyPassed =
         exam is LevelExam && result.passed && _passedLevels.add(exam.levelCode);
     notifyListeners();
     await Future.wait([
       _store.saveExamResult(exam.id, result),
+      if (saveBest) _store.saveBestExamResult(exam.id, best),
       if (newlyPassed) _store.savePassedLevels(_passedLevels),
     ]);
   }

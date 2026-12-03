@@ -173,6 +173,32 @@ void main() {
       expect(c.isLevelUnlocked('A1'), isTrue);
       expect(c.examResult(a0LevelExam.id)!.passed, isFalse);
     });
+
+    test('أحسن نتيجة: الناجحة تبقى حتى بعد محاولة أضعف، وتتحفظ', () async {
+      final c = await makeController();
+      await c.recordExamResult(a0LevelExam, levelResult(const [(27, 28)]));
+      await c.recordExamResult(a0LevelExam, levelResult(const [(8, 28)]));
+      expect(c.examResult(a0LevelExam.id)!.percent, 28);
+      expect(c.bestExamResult(a0LevelExam.id)!.percent, 96);
+
+      // 85% راسبة (قسم تحت 60%) ما تغلبش 75% ناجحة.
+      final c2 = await makeController();
+      await c2.recordExamResult(
+        a0LevelExam,
+        levelResult(const [(9, 12), (6, 8), (6, 8)]),
+      );
+      await c2.recordExamResult(
+        a0LevelExam,
+        levelResult(const [(12, 12), (8, 8), (4, 8)]),
+      );
+      expect(c2.bestExamResult(a0LevelExam.id)!.percent, 75);
+      expect(
+        (await ProgressController.load())
+            .bestExamResult(a0LevelExam.id)!
+            .percent,
+        75,
+      );
+    });
   });
 
   group('المحتوى', () {
@@ -252,6 +278,26 @@ void main() {
         find.textContaining('دروس هذا المستوى قيد الإعداد'),
         findsOneWidget,
       );
+    });
+
+    testWidgets('بطاقة الامتحان في «تعلّم» تعرض أحسن نتيجة بعد النجاح', (
+      tester,
+    ) async {
+      final progress = await pumpApp(tester);
+      await progress.completeAllLessons('A0');
+      await progress.recordExamResult(
+        a0LevelExam,
+        levelResult(const [(12, 12), (8, 8), (7, 8)]),
+      );
+      await progress.recordExamResult(
+        a0LevelExam,
+        levelResult(const [(2, 12), (2, 8), (4, 8)]),
+      );
+      await tester.tap(find.text('تعلّم').last);
+      await tester.pumpAndSettle();
+      await scrollTo(tester, find.byKey(const ValueKey('level-exam-A0')));
+      expect(find.text('ناجح · أحسن نتيجة 96%'), findsOneWidget);
+      expect(find.textContaining('28%'), findsNothing);
     });
 
     testWidgets('قسم تحت 60%: يحتاج مراجعة مع الدروس اللي غلط فيها', (

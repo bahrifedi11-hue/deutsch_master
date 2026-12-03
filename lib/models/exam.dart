@@ -74,7 +74,9 @@ class ChoiceQuestion extends ExamQuestion {
 // ── الأقسام ─────────────────────────────────────────────────────────────
 
 enum ExamSectionKind {
-  grammar('Grammatik & Wortschatz', 'القواعد والمفردات'),
+  // مسافات غير قابلة للكسر: الاسم ما يتقسمش على زوز أسطر (حتى وسط قائمة
+  // أقسام)، و«&» ما تقعدش وحدها في آخر السطر. يتعرض بـ`OneLineGermanText`.
+  grammar('Grammatik & Wortschatz', 'القواعد والمفردات'),
   listening('Hören', 'الاستماع'),
   reading('Lesen', 'القراءة'),
   writing('Schreiben', 'الكتابة'),
@@ -380,6 +382,10 @@ class ExamResult {
       scores.isNotEmpty &&
       scores.every((s) => s.passed) &&
       total * 100 >= minTotalPercent * max;
+
+  /// أحسن من [other]: النجاح يغلب الرسوب، ومن بعد النسبة الأعلى.
+  bool isBetterThan(ExamResult other) =>
+      passed != other.passed ? passed : percent > other.percent;
 
   Map<String, Object> toJson() => {
     'scores': [for (final s in scores) s.toJson()],

@@ -3,7 +3,11 @@ import 'package:material_ui/material_ui.dart';
 import '../theme/app_colors.dart';
 
 /// هيكل خطوة في الدرس: عنوان صغير، محتوى يتسكرول، وزرّ تحت.
-class StepLayout extends StatelessWidget {
+///
+/// كي فمّا محتوى مخبّي فوق (طلع تحت شريط العنوان) ولا تحت (قبل الأزرار)،
+/// تبان في الحافة هاذيكا خط رقيق وتدرّج خفيف، باش النص المقصوص يذوب عوض ما
+/// يبان مكسور، والطالب يعرف اللي فمّا ما يتقرا بالسكرول.
+class StepLayout extends StatefulWidget {
   const StepLayout({
     super.key,
     required this.header,
@@ -16,23 +20,77 @@ class StepLayout extends StatelessWidget {
   final Widget bottom;
 
   @override
+  State<StepLayout> createState() => _StepLayoutState();
+}
+
+class _StepLayoutState extends State<StepLayout> {
+  final _hiddenAbove = ValueNotifier(false);
+  final _hiddenBelow = ValueNotifier(false);
+
+  @override
+  void dispose() {
+    _hiddenAbove.dispose();
+    _hiddenBelow.dispose();
+    super.dispose();
+  }
+
+  bool _onMetrics(ScrollMetrics m) {
+    if (m.axis != Axis.vertical) return false;
+    _hiddenAbove.value = m.extentBefore > 0.5;
+    _hiddenBelow.value = m.extentAfter > 0.5;
+    return false;
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Expanded(
-          child: ListView(
-            padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+          child: Stack(
             children: [
-              Text(
-                header,
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                  color: AppColors.primary,
-                  fontWeight: FontWeight.w700,
+              // ScrollMetricsNotification: كي يتبدّل طول المحتوى بلا سكرول
+              // (أول بناء، ولا محتوى يتزاد).
+              NotificationListener<ScrollMetricsNotification>(
+                onNotification: (n) => _onMetrics(n.metrics),
+                child: NotificationListener<ScrollNotification>(
+                  onNotification: (n) => _onMetrics(n.metrics),
+                  child: ListView(
+                    padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+                    children: [
+                      Text(
+                        widget.header,
+                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                          color: AppColors.primary,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      widget.child,
+                    ],
+                  ),
                 ),
               ),
-              const SizedBox(height: 8),
-              child,
+              PositionedDirectional(
+                top: 0,
+                start: 0,
+                end: 0,
+                child: _ScrollEdge(
+                  key: const ValueKey('step-edge-top'),
+                  visible: _hiddenAbove,
+                  atTop: true,
+                ),
+              ),
+              PositionedDirectional(
+                bottom: 0,
+                start: 0,
+                end: 0,
+                child: _ScrollEdge(
+                  key: const ValueKey('step-edge-bottom'),
+                  visible: _hiddenBelow,
+                  atTop: false,
+                ),
+              ),
             ],
           ),
         ),
@@ -40,10 +98,53 @@ class StepLayout extends StatelessWidget {
           top: false,
           child: Padding(
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
-            child: bottom,
+            child: widget.bottom,
           ),
         ),
       ],
+    );
+  }
+}
+
+/// حافة منطقة السكرول: خط رقيق وتدرّج من لون الخلفية، يبانو كي فمّا
+/// محتوى مخبّي من الجهة هاذي. ما يشدّش اللمس.
+class _ScrollEdge extends StatelessWidget {
+  const _ScrollEdge({super.key, required this.visible, required this.atTop});
+
+  final ValueNotifier<bool> visible;
+  final bool atTop;
+
+  static const _fadeHeight = 20.0;
+
+  @override
+  Widget build(BuildContext context) {
+    final line = Container(height: 1, color: AppColors.divider);
+    final fade = Container(
+      height: _fadeHeight,
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          begin: atTop ? Alignment.topCenter : Alignment.bottomCenter,
+          end: atTop ? Alignment.bottomCenter : Alignment.topCenter,
+          colors: [
+            AppColors.background,
+            AppColors.background.withValues(alpha: 0),
+          ],
+        ),
+      ),
+    );
+    return IgnorePointer(
+      child: ValueListenableBuilder(
+        valueListenable: visible,
+        builder: (context, visible, _) => AnimatedOpacity(
+          opacity: visible ? 1 : 0,
+          duration: const Duration(milliseconds: 150),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: atTop ? [line, fade] : [fade, line],
+          ),
+        ),
+      ),
     );
   }
 }

@@ -12,6 +12,7 @@ class ProgressStore {
   static const _completedKey = 'progress.completed_lessons';
   static const _scorePrefix = 'progress.best_score.';
   static const _examResultPrefix = 'exams.last_result.';
+  static const _bestExamResultPrefix = 'exams.best_result.';
   static const _writingPrefix = 'exams.writing.';
   static const _passedLevelsKey = 'progress.passed_level_exams';
 
@@ -40,15 +41,21 @@ class ProgressStore {
   Future<void> savePassedLevels(Set<String> codes) =>
       _prefs.setStringList(_passedLevelsKey, codes.toList()..sort());
 
-  /// آخر نتيجة في كل امتحان تدريبي، حسب الـ id.
-  Map<String, ExamResult> loadExamResults() {
+  /// آخر نتيجة في كل امتحان، حسب الـ id.
+  Map<String, ExamResult> loadExamResults() => _loadResults(_examResultPrefix);
+
+  /// أحسن نتيجة في كل امتحان (شوف [ExamResult.isBetterThan])، حسب الـ id.
+  Map<String, ExamResult> loadBestExamResults() =>
+      _loadResults(_bestExamResultPrefix);
+
+  Map<String, ExamResult> _loadResults(String prefix) {
     final results = <String, ExamResult>{};
     for (final key in _prefs.getKeys()) {
-      if (!key.startsWith(_examResultPrefix)) continue;
+      if (!key.startsWith(prefix)) continue;
       final raw = _prefs.getString(key);
       if (raw == null) continue;
       try {
-        results[key.substring(_examResultPrefix.length)] = ExamResult.fromJson(
+        results[key.substring(prefix.length)] = ExamResult.fromJson(
           (jsonDecode(raw) as Map).cast<String, Object?>(),
         );
       } on Object {
@@ -60,6 +67,9 @@ class ProgressStore {
 
   Future<void> saveExamResult(String examId, ExamResult result) => _prefs
       .setString('$_examResultPrefix$examId', jsonEncode(result.toJson()));
+
+  Future<void> saveBestExamResult(String examId, ExamResult result) => _prefs
+      .setString('$_bestExamResultPrefix$examId', jsonEncode(result.toJson()));
 
   String? loadWriting(String examId, String taskId) =>
       _prefs.getString('$_writingPrefix$examId.$taskId');

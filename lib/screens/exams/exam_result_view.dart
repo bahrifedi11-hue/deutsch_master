@@ -51,9 +51,11 @@ class ExamResultView extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (exam is LevelExam)
-            _LevelVerdict(exam: exam, result: result)
-          else
+          if (exam is LevelExam) ...[
+            _LevelVerdict(exam: exam, result: result),
+            // النصيحة قبل الجدول باش الطالب يقراها من غير ما يسكرول.
+            _Guidance(exam: exam, result: result),
+          ] else
             _PracticeVerdict(result: result),
           const SizedBox(height: 20),
           Card(
@@ -77,7 +79,6 @@ class ExamResultView extends StatelessWidget {
               'و$examPassPercent% على الأقل في كل قسم.',
               style: textTheme.bodySmall,
             ),
-            _Guidance(exam: exam, result: result),
           ] else if (exam.sections.any((s) => !s.isScored)) ...[
             const SizedBox(height: 12),
             Text(
@@ -139,7 +140,7 @@ class ExamResultView extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                GermanText(
+                OneLineGermanText(
                   section.kind.germanName,
                   style: textTheme.titleMedium,
                 ),

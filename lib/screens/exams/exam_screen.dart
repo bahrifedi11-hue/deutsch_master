@@ -382,7 +382,11 @@ class _ExamScreenState extends State<ExamScreen> {
               color: AppColors.locked,
             ),
             const SizedBox(height: 12),
-            GermanText(s.kind.germanName, style: textTheme.headlineSmall),
+            OneLineGermanText(
+              s.kind.germanName,
+              style: textTheme.headlineSmall,
+              alignment: Alignment.center,
+            ),
             Text(s.kind.arabicName, style: textTheme.titleMedium),
             const SizedBox(height: 16),
             Text(
@@ -416,7 +420,11 @@ class _ExamScreenState extends State<ExamScreen> {
           const SizedBox(height: 24),
           Icon(_iconFor(s.kind), size: 64, color: AppColors.primary),
           const SizedBox(height: 12),
-          GermanText(s.kind.germanName, style: textTheme.headlineMedium),
+          OneLineGermanText(
+            s.kind.germanName,
+            style: textTheme.headlineMedium,
+            alignment: Alignment.center,
+          ),
           Text(s.kind.arabicName, style: textTheme.titleMedium),
           const SizedBox(height: 16),
           Text(
@@ -565,7 +573,10 @@ class _SectionSummaryRow extends StatelessWidget {
                   spacing: 6,
                   crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
-                    GermanText(s.kind.germanName, style: textTheme.titleMedium),
+                    OneLineGermanText(
+                      s.kind.germanName,
+                      style: textTheme.titleMedium,
+                    ),
                     Text(s.kind.arabicName, style: textTheme.bodySmall),
                   ],
                 ),

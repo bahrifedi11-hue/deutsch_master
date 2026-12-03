@@ -67,6 +67,30 @@ class GermanText extends StatelessWidget {
   }
 }
 
+/// اسم ألماني قصير (اسم قسم مثلاً) يقعد ديما في سطر واحد: كي ما يدخلش،
+/// يصغر شوية عوض ما يتقسم («Grammatik &» في سطر و«Wortschatz» في سطر).
+class OneLineGermanText extends StatelessWidget {
+  const OneLineGermanText(
+    this.text, {
+    super.key,
+    this.style,
+    this.alignment = AlignmentDirectional.centerStart,
+  });
+
+  final String text;
+  final TextStyle? style;
+  final AlignmentGeometry alignment;
+
+  @override
+  Widget build(BuildContext context) {
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      alignment: alignment,
+      child: GermanText(text, style: style, maxLines: 1),
+    );
+  }
+}
+
 /// نص عربي فيه كلمات ألمانية بين [[ و ]]، مثلاً:
 /// `'لتسأل عن الاسم تقول [[Wie heißt du?]]'`.
 ///

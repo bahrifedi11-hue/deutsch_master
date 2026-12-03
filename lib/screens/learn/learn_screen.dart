@@ -138,6 +138,7 @@ class _UnlockedLevel extends StatelessWidget {
             unlocked: progress.isLevelExamUnlocked(level),
             passed: progress.isLevelExamPassed(level.code),
             last: progress.examResult(exam.id),
+            best: progress.bestExamResult(exam.id),
             done: done,
             total: lessons.length,
           ),
@@ -209,6 +210,7 @@ class _LevelExamTile extends StatelessWidget {
     required this.unlocked,
     required this.passed,
     required this.last,
+    required this.best,
     required this.done,
     required this.total,
   });
@@ -217,6 +219,9 @@ class _LevelExamTile extends StatelessWidget {
   final bool unlocked;
   final bool passed;
   final ExamResult? last;
+
+  /// أحسن محاولة: النجاح يتحسب عليها، موش على آخر محاولة.
+  final ExamResult? best;
   final int done;
   final int total;
 
@@ -224,6 +229,7 @@ class _LevelExamTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final last = this.last;
+    final best = this.best;
 
     final (IconData icon, Color bg, Color fg, String label) = !unlocked
         ? (
@@ -237,7 +243,10 @@ class _LevelExamTile extends StatelessWidget {
             Icons.emoji_events_outlined,
             AppColors.successSoft,
             AppColors.success,
-            'ناجح · آخر نتيجة ${last?.percent ?? 0}%',
+            // بيانات قديمة ما فيهاش أحسن نتيجة ناجحة: «ناجح» برك.
+            best != null && best.passed
+                ? 'ناجح · أحسن نتيجة ${best.percent}%'
+                : 'ناجح',
           )
         : (
             Icons.assignment_outlined,
@@ -339,7 +348,7 @@ class _LessonTile extends StatelessWidget {
         Icons.play_arrow_rounded,
         AppColors.primary,
         Colors.white,
-        bestScore == null ? 'متاح' : 'متاح · آخر محاولة $bestScore%',
+        bestScore == null ? 'متاح' : 'متاح · أحسن نتيجة $bestScore%',
       ),
       LessonStatus.locked => (
         Icons.lock_outline,
