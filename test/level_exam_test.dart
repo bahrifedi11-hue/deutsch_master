@@ -289,11 +289,64 @@ void main() {
       expect(c.examAttempts(a0LevelExam).failures, 0);
     });
 
-    test('النجاح القديم في الامتحان الشامل يخلّي A1 مفتوح', () async {
+    test('النجاح القديم في امتحان واحد ما يفتحش A1: لازم العشرة', () async {
       final c = await makeController({
+        'progress.completed_lessons': [for (final l in a0.lessons) l.id],
+        'exams.last_result.a0-level-exam': jsonEncode(
+          sections(const [(3, 12), (2, 8), (2, 8)]).toJson(),
+        ),
         'progress.passed_level_exams': ['A0'],
       });
+      expect(c.isExamPassed(a0LevelExam), isTrue);
+      expect(c.isLevelPassed('A0'), isFalse);
+      expect(c.isLevelUnlocked('A1'), isFalse);
+      await passOtherExams(c, 90);
       expect(c.isLevelUnlocked('A1'), isTrue);
+    });
+
+    test('9 امتحانات ناجحة بـ 100% والعاشر لا: A1 مقفول', () async {
+      final c = await makeController();
+      await c.completeAllLessons('A0');
+      for (final e in a0.levelExams.take(9)) {
+        await c.recordExamResult(e, levelResult(100));
+      }
+      expect(c.levelStanding(a0).average, 100);
+      expect(c.isLevelUnlocked('A1'), isFalse);
+      expect(c.isExamLevelUnlocked('A1'), isFalse);
+      await c.recordExamResult(a0.levelExams.last, levelResult(100));
+      expect(c.isLevelUnlocked('A1'), isTrue);
+    });
+
+    test('مستوى امتحاناتو مازالت ما تكتبتش: اللي بعدو يقعد مقفول', () async {
+      final c = await makeController();
+      await passOtherExams(c, 100);
+      await c.recordExamResult(a0LevelExam, levelResult(100));
+      expect(c.isLevelUnlocked('A1'), isTrue);
+      final a1 = Course.levels[1];
+      await c.completeAllLessons('A1');
+      expect(a1.lessons.every(c.isCompleted), isTrue);
+      // A1 ما عندوش امتحانات شاملة عشرة: A2 يقعد مقفول حتى بالدروس الكل.
+      if (a1.levelExams.length < levelExamsPerLevel) {
+        expect(c.isLevelPassed('A1'), isFalse);
+        expect(c.isLevelUnlocked('A2'), isFalse);
+      }
+    });
+
+    test('ناقص امتحانات: النجاح في الموجودين الكل ما يكفيش', () {
+      const standing = LevelExamStanding(
+        available: 1,
+        taken: 1,
+        passedCount: 1,
+        average: 100,
+      );
+      expect(standing.levelPassed, isFalse);
+      const full = LevelExamStanding(
+        available: levelExamsPerLevel,
+        taken: levelExamsPerLevel,
+        passedCount: levelExamsPerLevel,
+        average: 80,
+      );
+      expect(full.levelPassed, isTrue);
     });
   });
 
@@ -366,7 +419,8 @@ void main() {
       final s = c.levelStanding(a0);
       expect(s.passedCount, 1);
       expect(s.average, isNull);
-      expect(c.isLevelUnlocked('A1'), isTrue);
+      // امتحان واحد ناجح ما يكفيش: A1 يستنّى الامتحانات العشرة.
+      expect(c.isLevelUnlocked('A1'), isFalse);
       expect(c.attemptsLeft(a0LevelExam), 3);
 
       // محاولة راسبة جديدة ما تنقصش محاولة.
@@ -473,7 +527,7 @@ void main() {
       await tester.pumpAndSettle();
       await scrollTo(tester, find.byKey(const ValueKey('level-exam-A0-1')));
 
-      expect(find.text('المستوى ناجح'), findsOneWidget);
+      expect(find.text('المستوى ناجح'), findsNothing);
       expect(
         find.descendant(
           of: find.byKey(const ValueKey('exams-passed')),

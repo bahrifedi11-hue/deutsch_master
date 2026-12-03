@@ -66,8 +66,8 @@ class LevelDefinition {
   final List<Lesson> lessons;
 
   /// الامتحانات الشاملة الجاهزة (من [levelExamsPerLevel])، بالترتيب. تتفتح
-  /// بعد [lessons] الكل؛ البقية تتعرض «قريباً». كان فارغة، المستوى اللي
-  /// بعدو يتفتح بإكمال الدروس.
+  /// بعد [lessons] الكل؛ البقية تتعرض «قريباً». المستوى اللي بعدو
+  /// ما يتفتحش كان كي ينجح الطالب في الامتحانات العشرة الكل.
   final List<LevelExam> levelExams;
 
   List<Word> get words => [for (final l in lessons) ...l.words];

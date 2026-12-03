@@ -66,9 +66,10 @@ class LevelExamStanding {
   /// حتى نتيجة معروفة.
   final int? average;
 
-  /// نجح في المستوى: نجح في الامتحانات الجاهزة الكل، والمعدّل ≥ 80%.
+  /// نجح في المستوى: امتحاناتو العشرة الكل مكتوبة ونجح فيهم، والمعدّل
+  /// ≥ 80%. مستوى امتحاناتو ناقصة ما يتعدّاش.
   bool get levelPassed =>
-      available > 0 &&
+      available >= levelExamsPerLevel &&
       passedCount == available &&
       (average ?? 0) >= levelAveragePercent;
 }
@@ -320,11 +321,11 @@ class ProgressController extends ChangeNotifier {
   bool _isLevelComplete(LevelDefinition level) =>
       level.lessons.isNotEmpty && level.lessons.every(isCompleted);
 
-  /// المستوى «تعدّى»: نجح في امتحاناتو الشاملة، ولا (كان ما عندوش) كمّل
-  /// دروسو.
-  bool _isLevelPassed(LevelDefinition level) => level.levelExams.isEmpty
-      ? _isLevelComplete(level)
-      : _passedLevels.contains(level.code);
+  /// المستوى «تعدّى»: نجح في امتحاناتو الشاملة العشرة (شوف
+  /// [LevelExamStanding.levelPassed]). مستوى امتحاناتو ناقصة يقعد ما تعدّاش،
+  /// والمستوى اللي بعدو مقفول.
+  bool _isLevelPassed(LevelDefinition level) =>
+      levelStanding(level).levelPassed;
 
   bool _isLevelUnlocked(int levelIndex) =>
       levelIndex == 0 || _isLevelPassed(_levels[levelIndex - 1]);
@@ -407,7 +408,10 @@ class ProgressController extends ChangeNotifier {
       level.levelExams.isNotEmpty && _isLevelComplete(level);
 
   /// نجح في المستوى [code] (ما يتنحّاش بمحاولة أضعف من بعد).
-  bool isLevelPassed(String code) => _passedLevels.contains(code);
+  bool isLevelPassed(String code) {
+    final level = _level(code);
+    return level != null && _isLevelPassed(level);
+  }
 
   /// أحسن نتيجة في [exam] ≥ [levelExamPassPercent]%.
   ///
@@ -418,7 +422,9 @@ class ProgressController extends ChangeNotifier {
   bool isExamPassed(Exam exam) {
     final best = bestExamResult(exam.id);
     if (best == null) return false;
-    return best.passed || (exam is LevelExam && isLevelPassed(exam.levelCode));
+    // نجاح من نسخة قديمة (تمسح بمحاولة أضعف): المستوى تحفظ ناجح وقتها.
+    return best.passed ||
+        (exam is LevelExam && _passedLevels.contains(exam.levelCode));
   }
 
   /// نسبة أحسن نتيجة في [exam]، ولا null كان ما عندوش نتيجة، ولا كان نجح
