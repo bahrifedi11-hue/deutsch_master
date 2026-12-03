@@ -1,9 +1,12 @@
+import 'dart:math';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/lesson_exercises.dart';
 import '../../models/exercise.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
+import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/step_layout.dart';
@@ -29,6 +32,9 @@ class QuizScreen extends StatefulWidget {
     ),
   );
 
+  /// يرتّب الأسئلة في كل محاولة. التستات تنجم تثبّتو.
+  static Random Function() createRandom = Random.new;
+
   @override
   State<QuizScreen> createState() => _QuizScreenState();
 }
@@ -47,12 +53,15 @@ class _QuizScreenState extends State<QuizScreen> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    // الأسئلة تتحدّد مرة وحدة، حسب رقم المحاولة.
-    _questions ??= LessonExercises.quiz(
-      _lesson,
-      _part,
-      ProgressScope.of(context).track(_lesson, _part).attempts,
-    );
+    // الأسئلة تتحدّد مرة وحدة، حسب رقم المحاولة، وترتيبها يتبدّل في كل
+    // محاولة (ضدّ الغش).
+    _questions ??= [
+      ...LessonExercises.quiz(
+        _lesson,
+        _part,
+        ProgressScope.of(context).track(_lesson, _part).attempts,
+      ),
+    ]..shuffle(QuizScreen.createRandom());
   }
 
   void _onAnswered(bool correct) {
@@ -83,40 +92,42 @@ class _QuizScreenState extends State<QuizScreen> {
     final title = _part == LessonPart.grammar
         ? 'اختبار القواعد'
         : 'اختبار المفردات';
-    return Scaffold(
-      appBar: AppBar(
-        leading: IconButton(
-          icon: const Icon(Icons.close),
-          tooltip: 'إغلاق',
-          onPressed: () => Navigator.of(context).pop(),
-        ),
-        title: Text(title),
-        bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(6),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(4),
-              child: LinearProgressIndicator(
-                value: result != null
-                    ? 1
-                    : (_index + 1) / (questions.length + 1),
-                minHeight: 6,
+    return SecureScreen(
+      child: Scaffold(
+        appBar: AppBar(
+          leading: IconButton(
+            icon: const Icon(Icons.close),
+            tooltip: 'إغلاق',
+            onPressed: () => Navigator.of(context).pop(),
+          ),
+          title: Text(title),
+          bottom: PreferredSize(
+            preferredSize: const Size.fromHeight(6),
+            child: Padding(
+              padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(4),
+                child: LinearProgressIndicator(
+                  value: result != null
+                      ? 1
+                      : (_index + 1) / (questions.length + 1),
+                  minHeight: 6,
+                ),
               ),
             ),
           ),
         ),
+        body: result != null
+            ? _QuizResultView(lesson: _lesson, part: _part, result: result)
+            : _index < 0
+            ? _intro(title, questions.length)
+            : ExerciseView(
+                key: ValueKey('quiz-$_index'),
+                exercise: questions[_index],
+                header: '$title · سؤال ${_index + 1} من ${questions.length}',
+                onDone: _onAnswered,
+              ),
       ),
-      body: result != null
-          ? _QuizResultView(lesson: _lesson, part: _part, result: result)
-          : _index < 0
-          ? _intro(title, questions.length)
-          : ExerciseView(
-              key: ValueKey('quiz-$_index'),
-              exercise: questions[_index],
-              header: '$title · سؤال ${_index + 1} من ${questions.length}',
-              onDone: _onAnswered,
-            ),
     );
   }
 

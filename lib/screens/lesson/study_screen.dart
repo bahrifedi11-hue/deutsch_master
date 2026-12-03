@@ -4,6 +4,7 @@ import '../../data/lesson_exercises.dart';
 import '../../models/exercise.dart';
 import '../../models/lesson.dart';
 import '../../models/word.dart';
+import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
@@ -160,89 +161,92 @@ class _StudyScreenState extends State<StudyScreen> {
   Widget build(BuildContext context) {
     final step = widget._steps[_index];
     final buttonLabel = _isLast ? widget.finishLabel : 'التالي';
-    return Scaffold(
-      appBar: AppBar(
-        leading: IconButton(
-          icon: const Icon(Icons.close),
-          tooltip: 'إغلاق',
-          onPressed: () => Navigator.of(context).pop(),
-        ),
-        title: Text(widget.title),
-        bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(6),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(4),
-              child: LinearProgressIndicator(
-                value: _index / widget._steps.length,
-                minHeight: 6,
+    return SecureScreen(
+      child: Scaffold(
+        appBar: AppBar(
+          leading: IconButton(
+            icon: const Icon(Icons.close),
+            tooltip: 'إغلاق',
+            onPressed: () => Navigator.of(context).pop(),
+          ),
+          title: Text(widget.title),
+          bottom: PreferredSize(
+            preferredSize: const Size.fromHeight(6),
+            child: Padding(
+              padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(4),
+                child: LinearProgressIndicator(
+                  value: _index / widget._steps.length,
+                  minHeight: 6,
+                ),
               ),
             ),
           ),
         ),
-      ),
-      body: switch (step) {
-        _SectionStep(:final section, :final number, :final total) => StepLayout(
-          key: ValueKey('study-$_index'),
-          header: 'الشرح · $number من $total',
-          bottom: StepButton(label: buttonLabel, onPressed: _next),
-          child: SectionView(section: section),
-        ),
-        _ExamplesStep(:final examples) => StepLayout(
-          key: ValueKey('study-$_index'),
-          header: 'أمثلة',
-          bottom: StepButton(
-            label: _isLast ? buttonLabel : 'ابدأ التمارين',
-            onPressed: _next,
+        body: switch (step) {
+          _SectionStep(:final section, :final number, :final total) =>
+            StepLayout(
+              key: ValueKey('study-$_index'),
+              header: 'الشرح · $number من $total',
+              bottom: StepButton(label: buttonLabel, onPressed: _next),
+              child: SectionView(section: section),
+            ),
+          _ExamplesStep(:final examples) => StepLayout(
+            key: ValueKey('study-$_index'),
+            header: 'أمثلة',
+            bottom: StepButton(
+              label: _isLast ? buttonLabel : 'ابدأ التمارين',
+              onPressed: _next,
+            ),
+            child: _ExamplesView(examples: examples),
           ),
-          child: _ExamplesView(examples: examples),
-        ),
-        _WordsStep(:final words) => StepLayout(
-          key: ValueKey('study-$_index'),
-          header: 'كلمات الدرس · ${words.length} كلمة',
-          bottom: StepButton(
-            label: _isLast ? buttonLabel : 'ابدأ التمارين',
-            onPressed: _next,
+          _WordsStep(:final words) => StepLayout(
+            key: ValueKey('study-$_index'),
+            header: 'كلمات الدرس · ${words.length} كلمة',
+            bottom: StepButton(
+              label: _isLast ? buttonLabel : 'ابدأ التمارين',
+              onPressed: _next,
+            ),
+            child: _WordsView(words: words),
           ),
-          child: _WordsView(words: words),
-        ),
-        _IntroStep(:final title, :final message) => StepLayout(
-          key: ValueKey('study-$_index'),
-          header: title,
-          bottom: StepButton(label: 'ابدأ', onPressed: _next),
-          child: Column(
-            children: [
-              const SizedBox(height: 32),
-              const CircleAvatar(
-                radius: 44,
-                backgroundColor: AppColors.secondarySoft,
-                child: Icon(
-                  Icons.fitness_center,
-                  size: 40,
-                  color: AppColors.secondary,
+          _IntroStep(:final title, :final message) => StepLayout(
+            key: ValueKey('study-$_index'),
+            header: title,
+            bottom: StepButton(label: 'ابدأ', onPressed: _next),
+            child: Column(
+              children: [
+                const SizedBox(height: 32),
+                const CircleAvatar(
+                  radius: 44,
+                  backgroundColor: AppColors.secondarySoft,
+                  child: Icon(
+                    Icons.fitness_center,
+                    size: 40,
+                    color: AppColors.secondary,
+                  ),
                 ),
-              ),
-              const SizedBox(height: 20),
-              Text(title, style: Theme.of(context).textTheme.headlineSmall),
-              const SizedBox(height: 10),
-              Text(
-                message,
-                textAlign: TextAlign.center,
-                style: Theme.of(context).textTheme.bodyLarge
-                    ?.copyWith(height: 1.6),
-              ),
-            ],
+                const SizedBox(height: 20),
+                Text(title, style: Theme.of(context).textTheme.headlineSmall),
+                const SizedBox(height: 10),
+                Text(
+                  message,
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.bodyLarge
+                      ?.copyWith(height: 1.6),
+                ),
+              ],
+            ),
           ),
-        ),
-        _ExerciseStep(:final exercise, :final header) => ExerciseView(
-          key: ValueKey('study-$_index'),
-          exercise: exercise,
-          header: header,
-          showExplanation: true,
-          onDone: (_) => _next(),
-        ),
-      },
+          _ExerciseStep(:final exercise, :final header) => ExerciseView(
+            key: ValueKey('study-$_index'),
+            exercise: exercise,
+            header: header,
+            showExplanation: true,
+            onDone: (_) => _next(),
+          ),
+        },
+      ),
     );
   }
 }

@@ -21,7 +21,7 @@ const a0LevelExam = LevelExam(
   sections: [
     // ── Grammatik & Wortschatz ──────────────────────────────────────────
     GrammarSection(
-      timeLimit: Duration(minutes: 15),
+      timeLimit: levelExamSectionTime,
       parts: [
         QuestionPart(
           title: 'Teil 1 · Grammatik',
@@ -124,7 +124,7 @@ const a0LevelExam = LevelExam(
 
     // ── Lesen ───────────────────────────────────────────────────────────
     ReadingSection(
-      timeLimit: Duration(minutes: 15),
+      timeLimit: levelExamSectionTime,
       parts: [
         ReadingPart(
           title: 'Teil 1',
@@ -232,7 +232,6 @@ const a0LevelExam = LevelExam(
 
     // ── Hören ───────────────────────────────────────────────────────────
     ListeningSection(
-      timeLimit: Duration(minutes: 15),
       parts: [
         ListeningPart(
           title: 'Teil 1',

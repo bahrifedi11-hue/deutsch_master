@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/lesson_exercises.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
+import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
@@ -33,73 +34,75 @@ class LessonScreen extends StatelessWidget {
     final next = progress.lessonAfter(lesson);
     final nextStatus = next == null ? null : progress.statusOf(next);
 
-    return Scaffold(
-      appBar: AppBar(
-        leading: IconButton(
-          icon: const Icon(Icons.close),
-          tooltip: 'إغلاق الدرس',
-          onPressed: () => Navigator.of(context).pop(),
+    return SecureScreen(
+      child: Scaffold(
+        appBar: AppBar(
+          leading: IconButton(
+            icon: const Icon(Icons.close),
+            tooltip: 'إغلاق الدرس',
+            onPressed: () => Navigator.of(context).pop(),
+          ),
+          title: Text(lesson.titleArabic),
         ),
-        title: Text(lesson.titleArabic),
-      ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-        children: [
-          Text(
-            'الدرس ${progress.lessonNumber(lesson)}',
-            style: textTheme.bodySmall,
-          ),
-          Text(lesson.titleArabic, style: textTheme.headlineSmall),
-          GermanText(
-            lesson.titleGerman,
-            style: textTheme.titleMedium?.copyWith(color: AppColors.primary),
-          ),
-          const SizedBox(height: 16),
-          if (review)
-            const _Banner(
-              key: ValueKey('lesson-review-banner'),
-              icon: Icons.replay,
-              color: AppColors.secondary,
-              background: AppColors.secondarySoft,
-              text:
-                  'مراجعة قبل الامتحان الشامل: أعد الشرح والتمارين واختبار '
-                  'القواعد، ثم كلمات الدرس واختبارها.',
+        body: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+          children: [
+            Text(
+              'الدرس ${progress.lessonNumber(lesson)}',
+              style: textTheme.bodySmall,
             ),
-          if (done) ...[
-            const _Banner(
-              key: ValueKey('lesson-done-banner'),
-              icon: Icons.check_circle,
-              color: AppColors.success,
-              background: AppColors.successSoft,
-              text: 'اكتمل الدرس. يمكنك إعادة أي مرحلة للمراجعة.',
+            Text(lesson.titleArabic, style: textTheme.headlineSmall),
+            GermanText(
+              lesson.titleGerman,
+              style: textTheme.titleMedium?.copyWith(color: AppColors.primary),
             ),
-            if (nextStatus == LessonStatus.unlocked) ...[
-              FilledButton(
-                key: const ValueKey('lesson-next'),
-                onPressed: () => Navigator.of(context).pushReplacement(
-                  MaterialPageRoute<void>(
-                    builder: (_) => LessonScreen(lesson: next!),
-                  ),
-                ),
-                style: FilledButton.styleFrom(
-                  minimumSize: const Size.fromHeight(48),
-                ),
-                child: const Text('الدرس التالي'),
-              ),
-              const SizedBox(height: 12),
-            ] else if (nextStatus == LessonStatus.tomorrow)
+            const SizedBox(height: 16),
+            if (review)
               const _Banner(
-                icon: Icons.bedtime_outlined,
-                color: AppColors.primary,
-                background: AppColors.primarySoft,
+                key: ValueKey('lesson-review-banner'),
+                icon: Icons.replay,
+                color: AppColors.secondary,
+                background: AppColors.secondarySoft,
                 text:
-                    'أكملت درسين جديدين اليوم. الدرس التالي يُفتح غداً، '
-                    'وحتى ذلك الحين راجع كلماتك.',
+                    'مراجعة قبل الامتحان الشامل: أعد الشرح والتمارين واختبار '
+                    'القواعد، ثم كلمات الدرس واختبارها.',
               ),
+            if (done) ...[
+              const _Banner(
+                key: ValueKey('lesson-done-banner'),
+                icon: Icons.check_circle,
+                color: AppColors.success,
+                background: AppColors.successSoft,
+                text: 'اكتمل الدرس. يمكنك إعادة أي مرحلة للمراجعة.',
+              ),
+              if (nextStatus == LessonStatus.unlocked) ...[
+                FilledButton(
+                  key: const ValueKey('lesson-next'),
+                  onPressed: () => Navigator.of(context).pushReplacement(
+                    MaterialPageRoute<void>(
+                      builder: (_) => LessonScreen(lesson: next!),
+                    ),
+                  ),
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size.fromHeight(48),
+                  ),
+                  child: const Text('الدرس التالي'),
+                ),
+                const SizedBox(height: 12),
+              ] else if (nextStatus == LessonStatus.tomorrow)
+                const _Banner(
+                  icon: Icons.bedtime_outlined,
+                  color: AppColors.primary,
+                  background: AppColors.primarySoft,
+                  text:
+                      'أكملت درسين جديدين اليوم. الدرس التالي يُفتح غداً، '
+                      'وحتى ذلك الحين راجع كلماتك.',
+                ),
+            ],
+            for (final part in LessonPart.values)
+              _PartCard(lesson: lesson, part: part, progress: progress),
           ],
-          for (final part in LessonPart.values)
-            _PartCard(lesson: lesson, part: part, progress: progress),
-        ],
+        ),
       ),
     );
   }

@@ -221,6 +221,8 @@ class _ExerciseViewState extends State<ExerciseView> {
           textAlign: TextAlign.center,
           autocorrect: false,
           enableSuggestions: false,
+          // ما فماش نسخ ولا لصق (ضدّ الغش).
+          enableInteractiveSelection: false,
           style: textTheme.headlineSmall,
           onSubmitted: (_) {
             if (_hasAnswer && !_checked) _check();

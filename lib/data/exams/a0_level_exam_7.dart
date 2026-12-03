@@ -8,7 +8,7 @@ const a0LevelExam7 = LevelExam(
   number: 7,
   sections: [
     GrammarSection(
-      timeLimit: Duration(minutes: 15),
+      timeLimit: levelExamSectionTime,
       parts: [
         QuestionPart(
           title: 'Teil 1 · Grammatik',
@@ -111,7 +111,7 @@ const a0LevelExam7 = LevelExam(
       ],
     ),
     ReadingSection(
-      timeLimit: Duration(minutes: 15),
+      timeLimit: levelExamSectionTime,
       parts: [
         ReadingPart(
           title: 'Teil 1',
@@ -212,7 +212,6 @@ const a0LevelExam7 = LevelExam(
       ],
     ),
     ListeningSection(
-      timeLimit: Duration(minutes: 15),
       parts: [
         ListeningPart(
           title: 'Teil 1',

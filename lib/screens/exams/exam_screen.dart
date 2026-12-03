@@ -1,8 +1,10 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
 import '../../models/exam.dart';
+import '../../services/screen_guard.dart';
 import '../../services/speaker.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -22,6 +24,14 @@ class ExamScreen extends StatefulWidget {
   /// يصنع القارئ الصوتي. التستات تعوّضو بقارئ وهمي.
   static Speaker Function() createSpeaker = TtsSpeaker.new;
 
+  /// يرتّب الأسئلة والخيارات في كل محاولة. التستات تنجم تثبّتو.
+  static Random Function() createRandom = Random.new;
+
+  /// الجملة اللي تتعرض قبل كل امتحان على الأدوات الخارجية.
+  static const honestyNote =
+      'لا تستعن بمترجم أو بأيّ أداة خارجية: في الامتحان الرسمي ستكون وحدك، '
+      'والاستعانة بها هنا تخفي عنك نقاط ضعفك وتضرّك يوم الامتحان.';
+
   static Future<void> open(BuildContext context, Exam exam) => Navigator.of(
     context,
   ).push(MaterialPageRoute<void>(builder: (_) => ExamScreen(exam: exam)));
@@ -30,8 +40,17 @@ class ExamScreen extends StatefulWidget {
   State<ExamScreen> createState() => _ExamScreenState();
 }
 
-class _ExamScreenState extends State<ExamScreen> {
+class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
   late final Speaker _speaker = ExamScreen.createSpeaker();
+
+  /// ترتيب هذه المحاولة: الأسئلة داخل كل جزء، والخيارات داخل كل سؤال
+  /// (أرقام الخيارات الأصلية، باش التصحيح يقعد على [ChoiceQuestion.answer]).
+  final Map<Object, List<Object>> _partOrder = {};
+  final Map<String, List<int>> _optionOrder = {};
+
+  /// قدّاش مرّة خرج من التطبيق وسط قسم، وهل هو برّا توّا.
+  int _leaves = 0;
+  bool _away = false;
 
   /// محفوظ هنا باش نجمو نستعملوه في dispose.
   late ProgressController _progress;
@@ -55,6 +74,8 @@ class _ExamScreenState extends State<ExamScreen> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    _shuffle(ExamScreen.createRandom());
     for (final s in _exam.sections) {
       if (s is WritingSection) {
         for (final t in s.tasks) {
@@ -75,8 +96,88 @@ class _ExamScreenState extends State<ExamScreen> {
     _progress = ProgressScope.of(context);
   }
 
+  void _shuffle(Random random) {
+    void options(ExamQuestion q) {
+      if (q is ChoiceQuestion) {
+        _optionOrder[q.id] = [for (var i = 0; i < q.options.length; i++) i]
+          ..shuffle(random);
+      }
+    }
+
+    for (final s in _exam.sections) {
+      switch (s) {
+        case GrammarSection(:final parts):
+          for (final p in parts) {
+            _partOrder[p] = [...p.questions]..shuffle(random);
+          }
+        case ReadingSection(:final parts):
+          for (final p in parts) {
+            _partOrder[p] = [...p.questions]..shuffle(random);
+          }
+        case ListeningSection(:final parts):
+          for (final p in parts) {
+            _partOrder[p] = [...p.items]..shuffle(random);
+          }
+        case WritingSection() || SpeakingSection():
+          break;
+      }
+      s.questions.forEach(options);
+    }
+  }
+
+  List<T> _ordered<T>(Object part, List<T> original) =>
+      _partOrder[part]?.cast<T>() ?? original;
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    switch (state) {
+      case AppLifecycleState.hidden || AppLifecycleState.paused:
+        if (_away || _phase != _Phase.running) return;
+        _away = true;
+        _leaves++;
+        // المرّة الثانية: القسم يتسلّم وحدو، من غير ما يستنّى الرجوع.
+        if (_leaves >= 2) _finishSection(timedOut: false, leftApp: true);
+      case AppLifecycleState.resumed:
+        if (!_away) return;
+        _away = false;
+        if (_leaves == 1) {
+          _showLeaveNotice(
+            'خرجت من التطبيق أثناء القسم',
+            'لا تخرج من التطبيق أثناء الامتحان. إذا خرجت مرّة أخرى، يُسلَّم '
+                'القسم تلقائياً بالإجابات التي أعطيتها.',
+          );
+        } else {
+          _showLeaveNotice(
+            'تم تسليم القسم',
+            'خرجت من التطبيق مرّة ثانية، فسُلِّم القسم تلقائياً.',
+          );
+        }
+      case AppLifecycleState.inactive || AppLifecycleState.detached:
+        break;
+    }
+  }
+
+  void _showLeaveNotice(String title, String message) {
+    if (!mounted) return;
+    showDialog<void>(
+      context: context,
+      builder: (context) => AlertDialog(
+        key: const ValueKey('exam-leave-notice'),
+        title: Text(title),
+        content: Text(message),
+        actions: [
+          FilledButton(
+            onPressed: () => Navigator.of(context).pop(),
+            child: const Text('حسناً'),
+          ),
+        ],
+      ),
+    );
+  }
+
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _timer?.cancel();
     _speaker.stop();
     if (_phase == _Phase.running && _section is WritingSection) {
@@ -132,12 +233,12 @@ class _ExamScreenState extends State<ExamScreen> {
     _finishSection(timedOut: false);
   }
 
-  void _finishSection({required bool timedOut}) {
+  void _finishSection({required bool timedOut, bool leftApp = false}) {
     _timer?.cancel();
     _timer = null;
     _speaker.stop();
     if (_section is WritingSection) _saveWriting();
-    if (timedOut) {
+    if (timedOut && !leftApp) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('انتهى وقت القسم، وتم تسليمه تلقائياً.')),
       );
@@ -261,42 +362,47 @@ class _ExamScreenState extends State<ExamScreen> {
     final inProgress =
         _phase == _Phase.sectionIntro || _phase == _Phase.running;
 
-    return PopScope(
-      canPop: !inProgress,
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) _confirmExit();
-      },
-      child: Scaffold(
-        appBar: AppBar(
-          leading: IconButton(
-            icon: const Icon(Icons.close),
-            tooltip: 'إغلاق',
-            onPressed: () => Navigator.of(context).maybePop(),
-          ),
-          title: MixedText(
-            _exam.title,
-            germanStyle: const TextStyle(),
-            style: Theme.of(context).appBarTheme.titleTextStyle
-                ?.copyWith(fontSize: 16),
-          ),
-          actions: [
-            if (_phase == _Phase.running && _section.timeLimit > Duration.zero)
-              _TimerChip(remaining: _remaining),
-            const SizedBox(width: 12),
-          ],
-        ),
-        body: switch (_phase) {
-          _Phase.overview => _buildOverview(),
-          _Phase.sectionIntro => _buildSectionIntro(),
-          _Phase.running => _buildRunningSection(),
-          _Phase.result => ExamResultView(
-            exam: _exam,
-            result: _result!,
-            onRetry: () => Navigator.of(context).pushReplacement(
-              MaterialPageRoute<void>(builder: (_) => ExamScreen(exam: _exam)),
-            ),
-          ),
+    return SecureScreen(
+      child: PopScope(
+        canPop: !inProgress,
+        onPopInvokedWithResult: (didPop, _) {
+          if (!didPop) _confirmExit();
         },
+        child: Scaffold(
+          appBar: AppBar(
+            leading: IconButton(
+              icon: const Icon(Icons.close),
+              tooltip: 'إغلاق',
+              onPressed: () => Navigator.of(context).maybePop(),
+            ),
+            title: MixedText(
+              _exam.title,
+              germanStyle: const TextStyle(),
+              style: Theme.of(context).appBarTheme.titleTextStyle
+                  ?.copyWith(fontSize: 16),
+            ),
+            actions: [
+              if (_phase == _Phase.running &&
+                  _section.timeLimit > Duration.zero)
+                _TimerChip(remaining: _remaining),
+              const SizedBox(width: 12),
+            ],
+          ),
+          body: switch (_phase) {
+            _Phase.overview => _buildOverview(),
+            _Phase.sectionIntro => _buildSectionIntro(),
+            _Phase.running => _buildRunningSection(),
+            _Phase.result => ExamResultView(
+              exam: _exam,
+              result: _result!,
+              onRetry: () => Navigator.of(context).pushReplacement(
+                MaterialPageRoute<void>(
+                  builder: (_) => ExamScreen(exam: _exam),
+                ),
+              ),
+            ),
+          },
+        ),
       ),
     );
   }
@@ -311,6 +417,9 @@ class _ExamScreenState extends State<ExamScreen> {
     final sections = _exam.sections;
     final rules = [
       'لكل قسم وقت محدّد، وعند انتهائه يُسلَّم القسم تلقائياً.',
+      'لا تخرج من التطبيق أثناء القسم: في المرّة الأولى يظهر لك تنبيه، '
+          'وفي المرّة الثانية يُسلَّم القسم تلقائياً.',
+      'ترتيب الأسئلة والخيارات يتغيّر في كل محاولة.',
       if (sections.any((s) => s is ListeningSection))
         'في الاستماع يمكنك تشغيل كل تسجيل مرتين فقط.',
       if (isLevelExam) ...[
@@ -348,6 +457,28 @@ class _ExamScreenState extends State<ExamScreen> {
                 : 'تدريب أصلي على شكل الامتحان وتوزيع أقسامه. ليس امتحاناً '
                       'رسمياً، ولا يرتبط بأي جهة تنظّم الامتحانات.',
             style: textTheme.bodyMedium,
+          ),
+          const SizedBox(height: 12),
+          Container(
+            key: const ValueKey('exam-honesty-note'),
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: AppColors.primarySoft,
+              borderRadius: BorderRadius.circular(12),
+            ),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Icon(Icons.shield_outlined, color: AppColors.primary),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    ExamScreen.honestyNote,
+                    style: textTheme.bodyMedium,
+                  ),
+                ),
+              ],
+            ),
           ),
           const SizedBox(height: 16),
           for (final s in _exam.sections) _SectionSummaryRow(section: s),
@@ -467,7 +598,7 @@ class _ExamScreenState extends State<ExamScreen> {
           Text(s.kind.arabicName, style: textTheme.titleMedium),
           const SizedBox(height: 16),
           Text(
-            '${s.timeLimit.inMinutes} دقيقة · $count',
+            '${examDurationLabel(s.timeLimit)} · $count',
             style: textTheme.titleMedium?.copyWith(color: AppColors.primary),
           ),
           const SizedBox(height: 12),
@@ -504,7 +635,7 @@ class _ExamScreenState extends State<ExamScreen> {
       ListeningSection(:final parts, :final maxPlays) => [
         for (final part in parts) ...[
           ExamPartHeader(title: part.title, instruction: part.instruction),
-          for (final item in part.items) ...[
+          for (final item in _ordered(part, part.items)) ...[
             ListeningPlayer(
               key: ValueKey('play-${item.id}'),
               playsLeft: maxPlays - (_plays[item.id] ?? 0),
@@ -522,7 +653,7 @@ class _ExamScreenState extends State<ExamScreen> {
       GrammarSection(:final parts) => [
         for (final part in parts) ...[
           ExamPartHeader(title: part.title, instruction: part.instruction),
-          for (final q in part.questions) ...[
+          for (final q in _ordered(part, part.questions)) ...[
             _question(++n, q),
             const SizedBox(height: 18),
           ],
@@ -536,7 +667,7 @@ class _ExamScreenState extends State<ExamScreen> {
             const SizedBox(height: 10),
           ],
           const SizedBox(height: 8),
-          for (final q in part.questions) ...[
+          for (final q in _ordered(part, part.questions)) ...[
             _question(++n, q),
             const SizedBox(height: 18),
           ],
@@ -570,6 +701,7 @@ class _ExamScreenState extends State<ExamScreen> {
   Widget _question(int number, ExamQuestion q) => ExamQuestionView(
     number: number,
     question: q,
+    optionOrder: _optionOrder[q.id],
     selected: _answers[q.id],
     onChanged: (value) => setState(() => _answers[q.id] = value),
   );
@@ -595,8 +727,8 @@ class _SectionSummaryRow extends StatelessWidget {
     final detail = switch (s) {
       SpeakingSection() => 'قريباً',
       WritingSection(:final tasks) =>
-        '${s.timeLimit.inMinutes} دقيقة · ${tasks.length} مهام · بدون تصحيح',
-      _ => '${s.timeLimit.inMinutes} دقيقة · ${s.questions.length} نقاط',
+        '${examDurationLabel(s.timeLimit)} · ${tasks.length} مهام · بدون تصحيح',
+      _ => '${examDurationLabel(s.timeLimit)} · ${s.questions.length} نقاط',
     };
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 6),

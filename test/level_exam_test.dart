@@ -653,9 +653,26 @@ void main() {
             ExamSectionKind.listening,
           ]);
           expect(exam.sections.map((s) => s.questions.length), [12, 8, 8]);
-          for (final s in exam.sections) {
-            expect(s.timeLimit, const Duration(minutes: 15));
+          // القواعد والقراءة 8 دقائق؛ الاستماع على طول التسجيلات.
+          expect(exam.sections[0].timeLimit, const Duration(minutes: 8));
+          expect(exam.sections[1].timeLimit, const Duration(minutes: 8));
+          final listening = exam.sections[2] as ListeningSection;
+          var expected = Duration.zero;
+          for (final p in listening.parts) {
+            for (final item in p.items) {
+              final words = item.lines
+                  .expand((l) => l.text.trim().split(RegExp(r'\s+')))
+                  .length;
+              final audio =
+                  const Duration(milliseconds: 500) * words +
+                  const Duration(milliseconds: 500) * (item.lines.length - 1);
+              expected += audio * 2 + const Duration(seconds: 20);
+            }
           }
+          expect(
+            listening.timeLimit,
+            Duration(seconds: (expected.inMilliseconds / 1000).ceil()),
+          );
         });
 
         test('كل سؤال مربوط بدرس من A0، والدروس العشرة الكل فيها سؤالين '

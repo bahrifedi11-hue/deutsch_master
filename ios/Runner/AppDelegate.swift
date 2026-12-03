@@ -3,6 +3,8 @@ import UIKit
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
+  private let screenGuard = ScreenGuard()
+
   override func application(
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
@@ -12,5 +14,76 @@ import UIKit
 
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "ScreenGuard") {
+      screenGuard.attach(messenger: registrar.messenger())
+    }
+  }
+}
+
+/// iOS ما يسمحش بمنع لقطة الشاشة، أما نجمو نعرفو كي يتسجّل الشاشة
+/// (`isCaptured`) ونغطّيوها، ما دامت شاشة درس ولا امتحان مفتوحة.
+final class ScreenGuard {
+  private var channel: FlutterMethodChannel?
+  private var enabled = false
+  private var cover: UIView?
+
+  func attach(messenger: FlutterBinaryMessenger) {
+    let channel = FlutterMethodChannel(name: "deutsch_master/screen_guard", binaryMessenger: messenger)
+    channel.setMethodCallHandler { [weak self] call, result in
+      guard let self else { return }
+      switch call.method {
+      case "enable":
+        self.enabled = true
+        self.update()
+        result(nil)
+      case "disable":
+        self.enabled = false
+        self.update()
+        result(nil)
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    }
+    self.channel = channel
+    NotificationCenter.default.addObserver(
+      forName: UIScreen.capturedDidChangeNotification, object: nil, queue: .main
+    ) { [weak self] _ in self?.update() }
+  }
+
+  private var window: UIWindow? {
+    UIApplication.shared.connectedScenes
+      .compactMap { $0 as? UIWindowScene }
+      .flatMap { $0.windows }
+      .first { $0.isKeyWindow }
+  }
+
+  private func update() {
+    guard let window else { return }
+    let captured = window.windowScene?.screen.isCaptured ?? false
+    if enabled && captured {
+      if cover == nil {
+        let view = UIView(frame: window.bounds)
+        view.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        view.backgroundColor = .black
+        let label = UILabel()
+        label.text = "تسجيل الشاشة غير مسموح أثناء الدروس والامتحانات."
+        label.textColor = .white
+        label.textAlignment = .center
+        label.numberOfLines = 0
+        label.translatesAutoresizingMaskIntoConstraints = false
+        view.addSubview(label)
+        NSLayoutConstraint.activate([
+          label.centerXAnchor.constraint(equalTo: view.centerXAnchor),
+          label.centerYAnchor.constraint(equalTo: view.centerYAnchor),
+          label.leadingAnchor.constraint(greaterThanOrEqualTo: view.leadingAnchor, constant: 24),
+          label.trailingAnchor.constraint(lessThanOrEqualTo: view.trailingAnchor, constant: -24),
+        ])
+        window.addSubview(view)
+        cover = view
+      }
+    } else {
+      cover?.removeFromSuperview()
+      cover = nil
+    }
   }
 }

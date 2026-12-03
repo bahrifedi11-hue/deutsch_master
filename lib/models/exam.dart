@@ -19,6 +19,18 @@ const examsPerLevel = 10;
 /// النسبة الدنيا للنجاح في كل قسم.
 const examPassPercent = 60;
 
+/// وقت القواعد والمفردات والقراءة في الامتحانات الشاملة للمستويات.
+const levelExamSectionTime = Duration(minutes: 8);
+
+/// الوقت الزايد لكل سؤال في الاستماع (فوق مدّة التسجيلات).
+const listeningTimePerQuestion = Duration(seconds: 20);
+
+/// المدّة التقريبية لكلمة في القارئ الصوتي (سرعة 0.42 في [TtsSpeaker]).
+const listeningTimePerWord = Duration(milliseconds: 500);
+
+/// السكتة بين جملتين في التسجيل (كيف [TtsSpeaker.speakLines]).
+const listeningLinePause = Duration(milliseconds: 500);
+
 // ── الأسئلة ─────────────────────────────────────────────────────────────
 
 /// سؤال في امتحان. كل سؤال بنقطة.
@@ -89,9 +101,12 @@ enum ExamSectionKind {
 }
 
 sealed class ExamSection {
-  const ExamSection({required this.timeLimit});
+  const ExamSection({required this._timeLimit});
 
-  final Duration timeLimit;
+  final Duration? _timeLimit;
+
+  /// الوقت المحدّد للقسم.
+  Duration get timeLimit => _timeLimit ?? Duration.zero;
 
   ExamSectionKind get kind;
 
@@ -117,6 +132,16 @@ class ListeningItem {
   final ExamQuestion question;
 
   String get id => question.id;
+
+  /// مدّة التسجيل التقريبية: الكلمات بسرعة القارئ، والسكتات بين الجمل.
+  Duration get estimatedDuration {
+    var words = 0;
+    for (final l in lines) {
+      words += l.text.split(RegExp(r'\s+')).where((w) => w.isNotEmpty).length;
+    }
+    return listeningTimePerWord * words +
+        listeningLinePause * (lines.length - 1);
+  }
 }
 
 class ListeningPart {
@@ -135,11 +160,28 @@ class ListeningPart {
 }
 
 class ListeningSection extends ExamSection {
+  /// بلا [timeLimit] (في الامتحانات الشاملة)، الوقت يتحسب من التسجيلات:
+  /// كل تسجيل [maxPlays] مرات، زايد [listeningTimePerQuestion] لكل سؤال.
   const ListeningSection({
-    required super.timeLimit,
+    super.timeLimit,
     required this.parts,
     this.maxPlays = 2,
   });
+
+  @override
+  Duration get timeLimit => _timeLimit ?? recordingsTimeLimit;
+
+  /// الوقت المحسوب على طول التسجيلات (بالثواني الكاملة، للأعلى).
+  Duration get recordingsTimeLimit {
+    var total = Duration.zero;
+    for (final p in parts) {
+      for (final i in p.items) {
+        total += i.estimatedDuration * maxPlays + listeningTimePerQuestion;
+      }
+    }
+    final seconds = (total.inMilliseconds / 1000).ceil();
+    return Duration(seconds: seconds);
+  }
 
   final List<ListeningPart> parts;
 

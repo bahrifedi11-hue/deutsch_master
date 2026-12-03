@@ -4,6 +4,15 @@ import '../../models/exam.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 
+/// مدّة القسم بالدقائق (والثواني كان فما).
+String examDurationLabel(Duration d) {
+  final minutes = d.inMinutes;
+  final seconds = d.inSeconds % 60;
+  if (seconds == 0) return '$minutes دقيقة';
+  if (minutes == 0) return '$seconds ثانية';
+  return '$minutes دقيقة و$seconds ثانية';
+}
+
 /// عنوان جزء من القسم (مثلاً «Teil 1») مع التعليمات بالعربية.
 class ExamPartHeader extends StatelessWidget {
   const ExamPartHeader({
@@ -41,12 +50,17 @@ class ExamQuestionView extends StatelessWidget {
     super.key,
     required this.number,
     required this.question,
+    this.optionOrder,
     required this.selected,
     required this.onChanged,
   });
 
   final int number;
   final ExamQuestion question;
+
+  /// ترتيب العرض: أرقام الخيارات الأصلية (null = بالترتيب الأصلي). الجواب
+  /// المختار يقعد رقم الخيار الأصلي.
+  final List<int>? optionOrder;
   final Object? selected;
   final ValueChanged<Object>? onChanged;
 
@@ -84,13 +98,16 @@ class ExamQuestionView extends StatelessWidget {
           ),
           ChoiceQuestion(:final options) => Column(
             children: [
-              for (var i = 0; i < options.length; i++) ...[
+              for (final (i, o)
+                  in (optionOrder ??
+                          [for (var k = 0; k < options.length; k++) k])
+                      .indexed) ...[
                 _AnswerTile(
-                  key: ValueKey('${q.id}-$i'),
+                  key: ValueKey('${q.id}-$o'),
                   letter: String.fromCharCode(0x61 + i),
-                  label: options[i],
-                  selected: selected == i,
-                  onTap: onChanged == null ? null : () => onChanged!(i),
+                  label: options[o],
+                  selected: selected == o,
+                  onTap: onChanged == null ? null : () => onChanged!(o),
                 ),
                 const SizedBox(height: 8),
               ],
@@ -308,6 +325,8 @@ class WritingTaskView extends StatelessWidget {
         const SizedBox(height: 12),
         TextField(
           key: ValueKey('writing-${task.id}'),
+          // ما فماش نسخ ولا لصق (ضدّ الغش).
+          enableInteractiveSelection: false,
           controller: controller,
           textDirection: TextDirection.ltr,
           keyboardType: TextInputType.multiline,
