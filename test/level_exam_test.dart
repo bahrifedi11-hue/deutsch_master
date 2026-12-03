@@ -23,8 +23,28 @@ ExamResult levelResult(
   ],
   finishedAt: DateTime(2026),
   minTotalPercent: levelExamPassPercent,
-  minSectionPercent: 0,
+  minSectionPercent: a0LevelExam.minSectionPercent,
   lessonScores: lessons,
+);
+
+/// نتيجة امتحان شامل من نقاط الأقسام (score, max): القواعد، القراءة،
+/// الاستماع.
+ExamResult sections(List<(int, int)> scores) => ExamResult(
+  scores: [
+    for (var i = 0; i < scores.length; i++)
+      SectionScore(
+        kind: [
+          ExamSectionKind.grammar,
+          ExamSectionKind.reading,
+          ExamSectionKind.listening,
+        ][i],
+        score: scores[i].$1,
+        max: scores[i].$2,
+      ),
+  ],
+  finishedAt: DateTime(2026),
+  minTotalPercent: a0LevelExam.minTotalPercent,
+  minSectionPercent: a0LevelExam.minSectionPercent,
 );
 
 void main() {
@@ -40,27 +60,38 @@ void main() {
         ],
         finishedAt: DateTime(2026),
         minTotalPercent: levelExamPassPercent,
-        minSectionPercent: 0,
+        minSectionPercent: 60,
       );
       expect(r.percent, 69);
       expect(r.passed, isFalse);
     });
 
-    test('الامتحان الشامل ما عندوش شرط 60% في كل قسم', () {
+    test('الامتحان الشامل: 70% في المجموع و60% في كل قسم', () {
       expect(a0LevelExam.minTotalPercent, 70);
-      expect(a0LevelExam.minSectionPercent, 0);
-      final r = ExamResult(
-        scores: const [
-          SectionScore(kind: ExamSectionKind.grammar, score: 12, max: 12),
-          SectionScore(kind: ExamSectionKind.reading, score: 8, max: 8),
-          SectionScore(kind: ExamSectionKind.listening, score: 2, max: 8),
-        ],
-        finishedAt: DateTime(2026),
-        minTotalPercent: 70,
-        minSectionPercent: 0,
-      );
-      expect(r.percent, 78);
+      expect(a0LevelExam.minSectionPercent, 60);
+      // 9/12 = 75%، 6/8 = 75%، 5/8 = 62% ← المجموع 20/28 = 71%.
+      final r = sections(const [(9, 12), (6, 8), (5, 8)]);
+      expect(r.percent, 71);
       expect(r.passed, isTrue);
+    });
+
+    test('مجموع عالي مع قسم تحت 60% = راسب', () {
+      // 12/12، 8/8، 4/8 = 50% ← المجموع 24/28 = 85%.
+      final r = sections(const [(12, 12), (8, 8), (4, 8)]);
+      expect(r.percent, 85);
+      expect(r.passed, isFalse);
+      expect(LevelExamGuidance.of(r), LevelExamGuidance.failed);
+    });
+
+    test('60% بالضبط في قسم تكفي، و59% ما تكفيش', () {
+      expect(sections(const [(60, 100), (100, 100)]).passed, isTrue);
+      expect(sections(const [(59, 100), (100, 100)]).passed, isFalse);
+    });
+
+    test('كل الأقسام فوق 60% لكن المجموع تحت 70% = راسب', () {
+      final r = sections(const [(65, 100), (65, 100), (65, 100)]);
+      expect(r.percent, 65);
+      expect(r.passed, isFalse);
     });
 
     test('التدريبات تقعد بـ 60% في كل قسم', () {
@@ -91,7 +122,7 @@ void main() {
       );
       final back = ExamResult.fromJson(r.toJson());
       expect(back.minTotalPercent, 70);
-      expect(back.minSectionPercent, 0);
+      expect(back.minSectionPercent, 60);
       expect(back.lessonScores[a0Family.id]!.correct, 1);
       expect(back.lessonScores[a0Family.id]!.total, 3);
       expect(back.passed, isTrue);
@@ -160,6 +191,34 @@ void main() {
         expect(reloaded.isLevelUnlocked('A1'), isTrue);
       },
     );
+
+    test('قسم تحت 60% يحسب محاولة راسبة، ويقعد A1 مقفل', () async {
+      final c = await makeController();
+      await c.completeAllLessons('A0');
+      await c.recordExamResult(
+        a0LevelExam,
+        sections(const [(12, 12), (8, 8), (4, 8)]),
+      );
+      expect(c.isExamPassed(a0LevelExam), isFalse);
+      expect(c.attemptsLeft(a0LevelExam), 2);
+      expect(c.levelStanding(a0).passedCount, 0);
+      expect(c.isLevelUnlocked('A1'), isFalse);
+    });
+
+    test('أحسن نتيجة: 75% ناجحة تغلب 85% راسبة بقسم تحت 60%', () async {
+      final c = await makeController();
+      await c.completeAllLessons('A0');
+      await c.recordExamResult(
+        a0LevelExam,
+        sections(const [(9, 12), (6, 8), (6, 8)]),
+      );
+      await c.recordExamResult(
+        a0LevelExam,
+        sections(const [(12, 12), (8, 8), (4, 8)]),
+      );
+      expect(c.bestExamResult(a0LevelExam.id)!.percent, 75);
+      expect(c.isExamPassed(a0LevelExam), isTrue);
+    });
 
     test('محاولة أضعف بعد النجاح ما تسكّرش A1 وما تمسحش أحسن نتيجة', () async {
       final c = await makeController();
@@ -362,6 +421,25 @@ void main() {
         ),
         findsOneWidget,
       );
+    });
+
+    testWidgets('85% مع الاستماع تحت 60% = غير ناجح', (tester) async {
+      final progress = await pumpApp(tester);
+      await progress.completeAllLessons('A0');
+      await openLearn(tester);
+      // الاستماع: 4 من 8 = 50%، والمجموع 24/28 = 85%.
+      await runExam(tester, wrong: 4);
+
+      expect(find.text('غير ناجح'), findsOneWidget);
+      expect(find.text('24 / 28'), findsOneWidget);
+      expect(find.byIcon(Icons.cancel), findsOneWidget);
+      expect(find.byIcon(Icons.check_circle), findsNWidgets(2));
+      expect(
+        tester.widget<Text>(find.byKey(const ValueKey('exam-guidance'))).data,
+        contains('60% في كل قسم'),
+      );
+      expect(progress.isLevelUnlocked('A1'), isFalse);
+      expect(progress.attemptsLeft(a0LevelExam), 2);
     });
 
     testWidgets('الرسوب الثالث يعرض الدروس الضعيفة', (tester) async {

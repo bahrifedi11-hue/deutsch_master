@@ -301,15 +301,17 @@ class PracticeExam extends Exam {
 /// عدد الامتحانات الشاملة في آخر كل مستوى.
 const levelExamsPerLevel = 10;
 
-/// النسبة الدنيا في كل امتحان شامل: تحتها المحاولة راسبة.
+/// النسبة الدنيا في مجموع كل امتحان شامل (زيادة على [examPassPercent]% في
+/// كل قسم): تحتها المحاولة راسبة.
 const levelExamPassPercent = 70;
 
 /// المعدّل الأدنى في الامتحانات الشاملة باش المستوى ينجح.
 const levelAveragePercent = 80;
 
 /// امتحان شامل لمستوى (رقم [number] من [levelExamsPerLevel]): يتفتح بعد
-/// دروس المستوى. المستوى ينجح بمعدّل [levelAveragePercent]% وما فماش
-/// امتحان تحت [levelExamPassPercent]%.
+/// دروس المستوى. الامتحان ينجح بـ [levelExamPassPercent]% في المجموع و
+/// [examPassPercent]% في كل قسم. المستوى ينجح بمعدّل [levelAveragePercent]%
+/// وما فماش امتحان راسب.
 class LevelExam extends Exam {
   const LevelExam({
     required super.id,
@@ -323,9 +325,6 @@ class LevelExam extends Exam {
 
   @override
   int get minTotalPercent => levelExamPassPercent;
-
-  @override
-  int get minSectionPercent => 0;
 
   @override
   String get title => levelExamTitle(levelCode, number);

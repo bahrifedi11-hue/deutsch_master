@@ -79,9 +79,9 @@ class ExamResultView extends StatelessWidget {
             const SizedBox(height: 12),
             Text(
               'النجاح في الامتحان: ${exam.minTotalPercent}% على الأقل في '
-              'المجموع. النجاح في المستوى: معدّل $levelAveragePercent% على '
-              'الأقل في الامتحانات الشاملة، دون امتحان تحت '
-              '$levelExamPassPercent%.',
+              'المجموع و${exam.minSectionPercent}% على الأقل في كل قسم. '
+              'النجاح في المستوى: النجاح في كل الامتحانات الشاملة، بمعدّل '
+              '$levelAveragePercent% على الأقل.',
               style: textTheme.bodySmall,
             ),
           ] else if (exam.sections.any((s) => !s.isScored)) ...[
@@ -297,7 +297,8 @@ class _Guidance extends StatelessWidget {
         'استنفدت المحاولات الثلاث. راجع هذه الدروس (الشرح والتمارين '
             'والاختبارين)، ثم تحصل على $maxExamAttempts محاولات جديدة:',
       LevelExamGuidance.failed =>
-        'تحتاج إلى $levelExamPassPercent% على الأقل. بقيت لك $left من '
+        'تحتاج إلى $levelExamPassPercent% على الأقل في المجموع '
+            'و$examPassPercent% في كل قسم. بقيت لك $left من '
             '$maxExamAttempts محاولات.',
     };
 

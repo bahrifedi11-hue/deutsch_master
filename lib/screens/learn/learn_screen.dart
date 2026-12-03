@@ -385,8 +385,9 @@ class _LevelExamsCard extends StatelessWidget {
               )
             else ...[
               Text(
-                'النجاح في المستوى: معدّل $levelAveragePercent% على الأقل، '
-                'ولا امتحان تحت $levelExamPassPercent%. لكل امتحان '
+                'الامتحان ينجح بـ $levelExamPassPercent% في المجموع '
+                'و$examPassPercent% في كل قسم. المستوى ينجح بالنجاح في كل '
+                'الامتحانات ومعدّل $levelAveragePercent% على الأقل. لكل امتحان '
                 '$maxExamAttempts محاولات.',
                 style: textTheme.bodySmall,
               ),
