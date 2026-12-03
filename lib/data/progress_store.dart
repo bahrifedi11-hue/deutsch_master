@@ -1,11 +1,18 @@
+import 'dart:convert';
+
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة وأحسن نتيجة في كل اختبار.
+import '../models/exam.dart';
+
+/// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة، أحسن نتيجة في كل اختبار،
+/// نتائج الامتحانات التدريبية، ونصوص الكتابة.
 class ProgressStore {
   ProgressStore._(this._prefs);
 
   static const _completedKey = 'progress.completed_lessons';
   static const _scorePrefix = 'progress.best_score.';
+  static const _examResultPrefix = 'exams.last_result.';
+  static const _writingPrefix = 'exams.writing.';
 
   final SharedPreferences _prefs;
 
@@ -24,4 +31,31 @@ class ProgressStore {
 
   Future<void> saveBestScore(String lessonId, int percent) =>
       _prefs.setInt('$_scorePrefix$lessonId', percent);
+
+  /// آخر نتيجة في كل امتحان تدريبي، حسب الـ id.
+  Map<String, ExamResult> loadExamResults() {
+    final results = <String, ExamResult>{};
+    for (final key in _prefs.getKeys()) {
+      if (!key.startsWith(_examResultPrefix)) continue;
+      final raw = _prefs.getString(key);
+      if (raw == null) continue;
+      try {
+        results[key.substring(_examResultPrefix.length)] = ExamResult.fromJson(
+          (jsonDecode(raw) as Map).cast<String, Object?>(),
+        );
+      } on Object {
+        // بيانات قديمة ولا مكسورة: نتجاهلوها.
+      }
+    }
+    return results;
+  }
+
+  Future<void> saveExamResult(String examId, ExamResult result) => _prefs
+      .setString('$_examResultPrefix$examId', jsonEncode(result.toJson()));
+
+  String? loadWriting(String examId, String taskId) =>
+      _prefs.getString('$_writingPrefix$examId.$taskId');
+
+  Future<void> saveWriting(String examId, String taskId, String text) =>
+      _prefs.setString('$_writingPrefix$examId.$taskId', text);
 }

@@ -7,7 +7,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import 'exercise_view.dart';
-import 'step_layout.dart';
+import '../../widgets/step_layout.dart';
 
 /// شاشة الدرس: شرح ← أمثلة ← تمارين ← اختبار قصير ← النتيجة.
 class LessonScreen extends StatefulWidget {

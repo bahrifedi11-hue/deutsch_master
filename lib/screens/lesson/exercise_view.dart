@@ -5,7 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../models/exercise.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
-import 'step_layout.dart';
+import '../../widgets/step_layout.dart';
 
 /// يعرض تمرين واحد: الطالب يجاوب، يضغط «تحقّق»، يشوف النتيجة، ومن بعد
 /// «كمّل» تنادي [onDone] بالنتيجة.

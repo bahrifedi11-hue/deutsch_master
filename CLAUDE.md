@@ -6,8 +6,12 @@
 
 - ما فماش Firebase ولا backend توّا. محتوى الكورس في `lib/data/course.dart` و`lib/data/lessons/`، وتقدّم الطالب يتحفظ على الهاتف بـ`shared_preferences`.
 - A0 فيه 3 دروس كاملين: الحروف والنطق، التحية، والتعارف. بقية المستويات ما فيهمش دروس بعد.
-- التبويبات: الرئيسية وتعلّم (مكتملين)، امتحانات / حسابي (صفحات فارغة فيها العنوان برك).
+- التبويبات: الرئيسية وتعلّم وامتحانات (مكتملين)، حسابي (صفحة فارغة فيها العنوان برك).
 - الدرس: شرح ← أمثلة ← تمارين (اختيار من متعدد، إكمال الفراغ، ترتيب الكلمات) ← اختبار 5 أسئلة. 80% ولا أكثر يكمّل الدرس ويفتح اللي بعدو.
+- الامتحانات: 3 صيغ (ÖSD، Goethe، telc) × المستويات A1–C1 × 10 امتحانات تدريبية. المحتوى الجاهز توّا امتحان واحد: `goethe-a1-01` (Hören، Lesen، Schreiben، وSprechen «قريباً»). البقية تتعرض «قريباً».
+  - امتحانات المستوى تتفتح كي يكمّل الطالب نفس المستوى في «تعلّم» (`ProgressController.isExamLevelUnlocked`). في نسخة debug فما مفتاح «وضع المطوّر» يفتح الكل.
+  - كل قسم عندو Timer ويتسلّم وحدو كي يوفى الوقت. الاستماع بـ`flutter_tts` (de-DE)، مرتين برك لكل تسجيل. الكتابة تتحفظ من غير تصحيح.
+  - النجاح: 60% في كل قسم يتصحّح (الاستماع والقراءة).
 
 ## قواعد أساسية
 
@@ -15,6 +19,7 @@
 - **لغة الواجهة عربية والاتجاه RTL.** `MaterialApp` مضبوط على `locale: Locale('ar')`، فالاتجاه يجي وحدو. استعمل `EdgeInsetsDirectional` و`AlignmentDirectional` و`start/end` بدل `left/right` كي يكون الاتجاه مهم.
 - **كل نص ألماني يتعرض بـ`GermanText`** (`lib/widgets/german_text.dart`)، اللي يفرض LTR باش الترقيم يقعد في بلاصتو («Wie heißt du?»). للنص العربي اللي فيه كلمات ألمانية استعمل `MixedText`، وحطّ الألماني بين `[[` و`]]` في المحتوى.
 - رموز المستويات (A0، B1…) تُعرض بـ`textDirection: TextDirection.ltr`.
+- **الامتحانات تدريبات أصلية**: ما تنقلش حتى نص ولا شعار من امتحان رسمي. الأسماء ديما «تدريب بصيغة …»، موش «امتحان رسمي»، والأسماء والأماكن في المحتوى خيالية.
 - **Material يجي من `package:material_ui/material_ui.dart`** وليس من `package:flutter/material.dart` (نسخة Flutter هذي تفصل Material في package). هو اللي يصدّر `GlobalMaterialLocalizations` كذلك، فما تزيدش `flutter_localizations` (يعمل تعارض في الأسماء).
 - الخط: **Tajawal** (يدعم العربي واللاتيني)، مضمَّن في `assets/fonts/` (أوزان 400/500/700، رخصة OFL). ما يحتاجش إنترنت.
 - الألوان كلها في `lib/theme/app_colors.dart`، والثيم في `lib/theme/app_theme.dart`. ما تكتبش ألوان مباشرة في الـ widgets.
@@ -26,20 +31,23 @@ lib/
   main.dart                 نقطة الدخول: يحمّل التقدّم المحفوظ ومن بعد runApp
   app.dart                  MaterialApp: الثيم، اللغة، RTL
   theme/                    app_colors.dart، app_theme.dart
-  models/                   Level، Lesson، Exercise (sealed)، LessonStatus
+  models/                   Level، Lesson، Exercise (sealed)، LessonStatus، exam.dart (PracticeExam وأقسامو)
   data/course.dart          المستويات ودروسها بالترتيب
   data/lessons/             محتوى كل درس (ملف لكل درس)
+  data/exams/               ExamCatalog + محتوى كل امتحان تدريبي (ملف لكل امتحان)
+  services/speaker.dart     Speaker (واجهة) + TtsSpeaker فوق flutter_tts
   data/progress_store.dart  الحفظ بـ shared_preferences
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
     main_shell.dart         NavigationBar بـ4 تبويبات + IndexedStack
     home/ learn/ lesson/ exams/ profile/
-  widgets/                  ContinueCard، LevelMap، GermanText/MixedText، PlaceholderPage
+  widgets/                  ContinueCard، LevelMap، GermanText/MixedText، StepLayout/StepButton، PlaceholderPage
 ```
 
 - كل شاشة في مجلّدها تحت `screens/`، والـ widgets المشتركة في `widgets/`.
 - الشاشات تقرا التقدّم بـ`ProgressScope.of(context)`.
-- `id` متاع الدرس هو المفتاح في الحفظ: ما تبدّلوش بعد ما يتنشر الدرس، وإلا الطلبة يخسروا تقدّمهم.
+- `id` متاع الدرس والامتحان هو المفتاح في الحفظ: ما تبدّلوش بعد النشر، وإلا الطلبة يخسروا تقدّمهم.
+- في التستات، القارئ الصوتي يتعوّض بـ`ExamScreen.createSpeaker` (شوف `test/exam_test.dart`).
 - كي يتزاد مصدر بيانات حقيقي (Firebase مثلاً)، يتعوّضوا `Course` و`ProgressStore` بطبقة repository، والـ widgets تبقى تاخذ الـ models كمعاملات.
 
 ## الأوامر

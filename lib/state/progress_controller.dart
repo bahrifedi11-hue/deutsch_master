@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/course.dart';
 import '../data/progress_store.dart';
+import '../models/exam.dart';
 import '../models/lesson.dart';
 import '../models/lesson_status.dart';
 import '../models/level.dart';
@@ -45,7 +46,8 @@ class ProgressController extends ChangeNotifier {
     List<LevelDefinition> levels = Course.levels,
   }) : _store = store,
        _levels = levels,
-       _completed = store.loadCompleted() {
+       _completed = store.loadCompleted(),
+       _examResults = store.loadExamResults() {
     for (final level in levels) {
       for (final lesson in level.lessons) {
         final score = store.loadBestScore(lesson.id);
@@ -64,6 +66,8 @@ class ProgressController extends ChangeNotifier {
   final List<LevelDefinition> _levels;
   final Set<String> _completed;
   final Map<String, int> _bestScores = {};
+  final Map<String, ExamResult> _examResults;
+  bool _unlockAllExams = false;
 
   bool isCompleted(Lesson lesson) => _completed.contains(lesson.id);
 
@@ -139,6 +143,45 @@ class ProgressController extends ChangeNotifier {
     final i = all.indexWhere((x) => x.id == lesson.id);
     return i == -1 || i + 1 >= all.length ? null : all[i + 1];
   }
+
+  /// المستوى [code] مكتمل في «تعلّم» (كل دروسو كملت).
+  bool isLevelCompleted(String code) {
+    for (final level in _levels) {
+      if (level.code == code) return _isLevelComplete(level);
+    }
+    return false;
+  }
+
+  // ── الامتحانات التدريبية ──────────────────────────────────────────────
+
+  /// للمطوّر فقط (debug): يفتح الامتحانات الكل باش نجرّبو. ما يتحفظش.
+  bool get unlockAllExams => _unlockAllExams;
+
+  set unlockAllExams(bool value) {
+    if (value == _unlockAllExams) return;
+    _unlockAllExams = value;
+    notifyListeners();
+  }
+
+  /// امتحانات المستوى تتفتح كي يكمّل الطالب نفس المستوى في «تعلّم».
+  ///
+  /// كي يتزاد امتحان شامل لكل مستوى، القاعدة تتبدّل هنا برك.
+  bool isExamLevelUnlocked(String levelCode) =>
+      _unlockAllExams || isLevelCompleted(levelCode);
+
+  ExamResult? examResult(String examId) => _examResults[examId];
+
+  Future<void> recordExamResult(String examId, ExamResult result) async {
+    _examResults[examId] = result;
+    notifyListeners();
+    await _store.saveExamResult(examId, result);
+  }
+
+  String? savedWriting(String examId, String taskId) =>
+      _store.loadWriting(examId, taskId);
+
+  Future<void> saveWriting(String examId, String taskId, String text) =>
+      _store.saveWriting(examId, taskId, text);
 
   /// يسجّل نتيجة الاختبار ويحفظها. الدرس يتحسب مكتمل كان النتيجة ≥ 80%.
   Future<void> recordQuizResult(Lesson lesson, QuizResult result) async {
