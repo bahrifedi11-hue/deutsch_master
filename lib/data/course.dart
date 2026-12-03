@@ -28,6 +28,19 @@ import 'lessons/a1_modal_verbs_2.dart';
 import 'lessons/a1_separable_verbs.dart';
 import 'lessons/a1_time.dart';
 import 'lessons/a1_weather.dart';
+import 'lessons/a1_food.dart';
+import 'lessons/a1_restaurant.dart';
+import 'lessons/a1_shopping.dart';
+import 'lessons/a1_housing.dart';
+import 'lessons/a1_imperative.dart';
+import 'lessons/a1_transport.dart';
+import 'lessons/a1_work.dart';
+import 'lessons/a1_body.dart';
+import 'lessons/a1_doctor.dart';
+import 'lessons/a1_hobbies.dart';
+import 'lessons/a1_communication.dart';
+import 'lessons/a1_celebrations.dart';
+import 'lessons/a1_travel.dart';
 import 'lessons/a1_accusative_pronouns.dart';
 import 'lessons/a1_articles.dart';
 import 'lessons/a1_negation.dart';
@@ -131,6 +144,19 @@ abstract final class Course {
         a1ModalVerbs1,
         a1ModalVerbs2,
         a1Weather,
+        a1Food,
+        a1Restaurant,
+        a1Shopping,
+        a1Housing,
+        a1Imperative,
+        a1Transport,
+        a1Work,
+        a1Body,
+        a1Doctor,
+        a1Hobbies,
+        a1Communication,
+        a1Celebrations,
+        a1Travel,
       ],
     ),
     LevelDefinition(

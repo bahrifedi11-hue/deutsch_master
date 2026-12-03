@@ -1,0 +1,147 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 28 من A1: الهوايات ووقت الفراغ.
+const a1HobbiesWords = <Word>[
+  Word.noun(
+    _das,
+    'Hobby',
+    'Hobbys',
+    'هواية',
+    'Was ist dein Hobby?',
+    'ما هوايتك؟',
+  ),
+  Word.noun(
+    _die,
+    'Freizeit',
+    null,
+    'وقت الفراغ',
+    'In der Freizeit lese ich viel.',
+    'في وقت الفراغ أقرأ كثيراً.',
+  ),
+  Word(
+    'wandern',
+    'يتجوّل مشياً (في الطبيعة)',
+    'Am Sonntag wandern wir im Wald.',
+    'يوم الأحد نتجوّل في الغابة.',
+  ),
+  Word(
+    'fotografieren',
+    'يصوّر',
+    'Sie fotografiert gern Blumen.',
+    'تحبّ تصوير الزهور.',
+  ),
+  Word(
+    'joggen',
+    'يجري (رياضة)',
+    'Ich jogge jeden Morgen im Park.',
+    'أجري كلّ صباح في الحديقة.',
+  ),
+  Word(
+    'angeln',
+    'يصطاد السمك',
+    'Mein Opa angelt am See.',
+    'جدّي يصطاد السمك عند البحيرة.',
+  ),
+  Word(
+    'spazieren gehen',
+    'يتنزّه',
+    'Wir gehen nach dem Essen spazieren.',
+    'نتنزّه بعد الأكل.',
+  ),
+  Word(
+    'Rad fahren',
+    'يركب الدرّاجة',
+    'Im Sommer fahre ich oft Rad.',
+    'في الصيف أركب الدرّاجة كثيراً.',
+  ),
+  Word.noun(
+    _das,
+    'Konzert',
+    'Konzerte',
+    'حفلة موسيقية',
+    'Das Konzert beginnt um 20 Uhr.',
+    'الحفلة تبدأ في الثامنة مساءً.',
+  ),
+  Word.noun(
+    _das,
+    'Theater',
+    'Theater',
+    'مسرح',
+    'Gehen wir heute ins Theater?',
+    'هل نذهب اليوم إلى المسرح؟',
+  ),
+  Word.noun(
+    _die,
+    'Ausstellung',
+    'Ausstellungen',
+    'معرض',
+    'Die Ausstellung ist im Museum.',
+    'المعرض في المتحف.',
+  ),
+  Word.noun(
+    _der,
+    'Verein',
+    'Vereine',
+    'نادٍ / جمعية',
+    'Er spielt Fußball in einem Verein.',
+    'يلعب كرة القدم في نادٍ.',
+  ),
+  Word.noun(
+    _die,
+    'Mannschaft',
+    'Mannschaften',
+    'فريق',
+    'Unsere Mannschaft ist gut.',
+    'فريقنا جيد.',
+  ),
+  Word.noun(
+    _das,
+    'Spiel',
+    'Spiele',
+    'مباراة / لعبة',
+    'Das Spiel ist um drei Uhr.',
+    'المباراة في الساعة الثالثة.',
+  ),
+  Word('gewinnen', 'يفوز', 'Wer gewinnt heute?', 'من يفوز اليوم؟'),
+  Word.noun(
+    _die,
+    'Musik',
+    null,
+    'موسيقى',
+    'Ich höre gern Musik.',
+    'أحبّ سماع الموسيقى.',
+  ),
+  Word.noun(
+    _das,
+    'Kino',
+    'Kinos',
+    'سينما',
+    'Am Freitag gehen wir ins Kino.',
+    'يوم الجمعة نذهب إلى السينما.',
+  ),
+  Word('immer', 'دائماً', 'Er kommt immer zu spät.', 'هو يتأخّر دائماً.'),
+  Word(
+    'oft',
+    'كثيراً / غالباً',
+    'Wir spielen oft Karten.',
+    'نلعب الورق كثيراً.',
+  ),
+  Word(
+    'manchmal',
+    'أحياناً',
+    'Manchmal koche ich am Abend.',
+    'أحياناً أطبخ في المساء.',
+  ),
+  Word(
+    'selten',
+    'نادراً',
+    'Ich gehe selten ins Theater.',
+    'نادراً ما أذهب إلى المسرح.',
+  ),
+  Word('nie', 'أبداً', 'Sie trinkt nie Kaffee.', 'هي لا تشرب القهوة أبداً.'),
+  Word('gern', 'بحبّ (يحبّ أن يفعل)', 'Ich tanze gern.', 'أحبّ الرقص.'),
+];
