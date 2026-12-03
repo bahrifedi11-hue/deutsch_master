@@ -64,6 +64,22 @@ void main() {
           }
         });
 
+        test('الفراغ في الجملة واحد برك', () {
+          for (final e in [
+            ...lesson.exercises,
+            ...lesson.quiz,
+            ...lesson.support,
+          ]) {
+            if (e is FillBlankExercise) {
+              expect(
+                FillBlankExercise.blank.allMatches(e.sentence),
+                hasLength(1),
+                reason: e.sentence,
+              );
+            }
+          }
+        });
+
         test('أجوبة الخيارات موجودة وما تتكرّرش', () {
           for (final e in [
             ...lesson.exercises,

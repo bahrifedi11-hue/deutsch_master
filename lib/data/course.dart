@@ -22,6 +22,12 @@ import 'lessons/a0_pronouns.dart';
 import 'lessons/a0_sein_haben.dart';
 import 'lessons/a0_w_questions.dart';
 import 'lessons/a1_accusative.dart';
+import 'lessons/a1_appointments.dart';
+import 'lessons/a1_modal_verbs_1.dart';
+import 'lessons/a1_modal_verbs_2.dart';
+import 'lessons/a1_separable_verbs.dart';
+import 'lessons/a1_time.dart';
+import 'lessons/a1_weather.dart';
 import 'lessons/a1_accusative_pronouns.dart';
 import 'lessons/a1_articles.dart';
 import 'lessons/a1_negation.dart';
@@ -119,6 +125,12 @@ abstract final class Course {
         a1AccusativePronouns,
         a1Negation,
         a1Possessives,
+        a1Time,
+        a1SeparableVerbs,
+        a1Appointments,
+        a1ModalVerbs1,
+        a1ModalVerbs2,
+        a1Weather,
       ],
     ),
     LevelDefinition(

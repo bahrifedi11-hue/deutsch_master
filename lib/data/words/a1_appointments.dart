@@ -1,0 +1,145 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 15 من A1: المواعيد والتواريخ.
+const a1AppointmentsWords = <Word>[
+  Word.noun(
+    _der,
+    'Termin',
+    'Termine',
+    'موعد',
+    'Ich habe morgen einen Termin.',
+    'عندي موعد غداً.',
+  ),
+  Word.noun(
+    _der,
+    'Kalender',
+    'Kalender',
+    'تقويم / رزنامة',
+    'Ich schreibe den Termin in den Kalender.',
+    'أكتب الموعد في الرزنامة.',
+  ),
+  Word.noun(
+    _das,
+    'Datum',
+    'Daten',
+    'تاريخ (يوم وشهر)',
+    'Welches Datum ist heute?',
+    'ما تاريخ اليوم؟',
+  ),
+  Word.noun(
+    _der,
+    'Herbst',
+    'Herbste',
+    'الخريف',
+    'Im Herbst regnet es oft.',
+    'في الخريف تمطر كثيراً.',
+  ),
+  Word('erste', 'الأوّل', 'Heute ist der erste Mai.', 'اليوم الأوّل من مايو.'),
+  Word(
+    'zweite',
+    'الثاني',
+    'Mein Büro ist im zweiten Stock.',
+    'مكتبي في الطابق الثاني.',
+  ),
+  Word(
+    'dritte',
+    'الثالث',
+    'Am dritten Juni habe ich Geburtstag.',
+    'عيد ميلادي في الثالث من يونيو.',
+  ),
+  Word('letzte', 'الأخير', 'Das ist der letzte Bus.', 'هذه آخر حافلة.'),
+  Word(
+    'nächste',
+    'القادم',
+    'Nächste Woche habe ich Urlaub.',
+    'الأسبوع القادم عندي إجازة.',
+  ),
+  Word('passen', 'يناسب', 'Passt dir Montag?', 'هل يناسبك الاثنين؟'),
+  Word(
+    'absagen',
+    'يلغي',
+    'Ich muss den Termin absagen.',
+    'يجب أن ألغي الموعد.',
+  ),
+  Word(
+    'verschieben',
+    'يؤجّل',
+    'Können wir das Treffen verschieben?',
+    'هل يمكن أن نؤجّل اللقاء؟',
+  ),
+  Word(
+    'vereinbaren',
+    'يتّفق على (موعد)',
+    'Ich möchte einen Termin vereinbaren.',
+    'أريد أن أحدّد موعداً.',
+  ),
+  Word.noun(
+    _die,
+    'Sprechstunde',
+    'Sprechstunden',
+    'ساعات الاستقبال',
+    'Die Sprechstunde ist am Dienstag.',
+    'ساعات الاستقبال يوم الثلاثاء.',
+  ),
+  Word.noun(
+    _der,
+    'Feiertag',
+    'Feiertage',
+    'يوم عطلة رسمية',
+    'Morgen ist ein Feiertag.',
+    'غداً عطلة رسمية.',
+  ),
+  Word.pluralOnly(
+    'Ferien',
+    'العطلة المدرسية',
+    'In den Ferien fahren wir weg.',
+    'في العطلة نسافر.',
+  ),
+  Word.noun(
+    _der,
+    'Anfang',
+    'Anfänge',
+    'بداية',
+    'Am Anfang ist alles neu.',
+    'في البداية كلّ شيء جديد.',
+  ),
+  Word.noun(
+    _das,
+    'Ende',
+    'Enden',
+    'نهاية',
+    'Ende Mai habe ich frei.',
+    'في نهاية مايو أنا في عطلة.',
+  ),
+  Word.noun(
+    _die,
+    'Mitte',
+    null,
+    'منتصف',
+    'Mitte Juli fliegen wir.',
+    'في منتصف يوليو نسافر بالطائرة.',
+  ),
+  Word('übermorgen', 'بعد غد', 'Übermorgen ist Sonntag.', 'بعد غد يوم الأحد.'),
+  Word(
+    'vorgestern',
+    'أوّل أمس',
+    'Vorgestern war ich krank.',
+    'أوّل أمس كنت مريضاً.',
+  ),
+  Word(
+    'täglich',
+    'يومياً',
+    'Der Laden ist täglich geöffnet.',
+    'المحلّ مفتوح يومياً.',
+  ),
+  Word(
+    'einmal',
+    'مرّة واحدة',
+    'Ich gehe einmal pro Woche schwimmen.',
+    'أسبح مرّة واحدة في الأسبوع.',
+  ),
+];

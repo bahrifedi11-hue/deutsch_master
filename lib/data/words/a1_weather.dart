@@ -1,0 +1,117 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 18 من A1: الطقس والفصول.
+const a1WeatherWords = <Word>[
+  Word.noun(
+    _das,
+    'Wetter',
+    null,
+    'الطقس',
+    'Wie ist das Wetter heute?',
+    'كيف الطقس اليوم؟',
+  ),
+  Word.noun(
+    _der,
+    'Regen',
+    null,
+    'المطر',
+    'Ich mag den Regen nicht.',
+    'لا أحبّ المطر.',
+  ),
+  Word('regnen', 'تمطر', 'Es regnet seit gestern.', 'إنها تمطر منذ أمس.'),
+  Word(
+    'schneien',
+    'تثلج',
+    'Im Januar schneit es oft.',
+    'في يناير تثلج كثيراً.',
+  ),
+  Word.noun(
+    _der,
+    'Wind',
+    'Winde',
+    'ريح',
+    'Der Wind ist stark.',
+    'الريح قويّة.',
+  ),
+  Word('windig', 'عاصف', 'Heute ist es windig.', 'الجوّ عاصف اليوم.'),
+  Word('sonnig', 'مشمس', 'Morgen wird es sonnig.', 'غداً سيكون الجوّ مشمساً.'),
+  Word('bewölkt', 'غائم', 'Der Himmel ist bewölkt.', 'السماء غائمة.'),
+  Word.noun(
+    _das,
+    'Gewitter',
+    'Gewitter',
+    'عاصفة رعدية',
+    'Am Abend gibt es ein Gewitter.',
+    'في المساء ستكون عاصفة رعدية.',
+  ),
+  Word.noun(
+    _der,
+    'Nebel',
+    null,
+    'ضباب',
+    'Am Morgen ist Nebel.',
+    'في الصباح ضباب.',
+  ),
+  Word.noun(
+    _die,
+    'Temperatur',
+    'Temperaturen',
+    'درجة الحرارة',
+    'Die Temperatur ist niedrig.',
+    'درجة الحرارة منخفضة.',
+  ),
+  Word.noun(
+    _der,
+    'Grad',
+    'Grad',
+    'درجة',
+    'Es sind 25 Grad.',
+    'الحرارة 25 درجة.',
+  ),
+  Word('warm', 'دافئ', 'Im Mai ist es warm.', 'في مايو الجوّ دافئ.'),
+  Word(
+    'kalt',
+    'بارد',
+    'Im Winter ist es sehr kalt.',
+    'في الشتاء الجوّ بارد جداً.',
+  ),
+  Word('heiß', 'حارّ', 'Im August ist es heiß.', 'في أغسطس الجوّ حارّ.'),
+  Word('kühl', 'منعش / بارد قليلاً', 'Der Abend ist kühl.', 'المساء منعش.'),
+  Word('nass', 'مبلّل', 'Meine Jacke ist nass.', 'سترتي مبلّلة.'),
+  Word('trocken', 'جافّ', 'Der Sommer ist trocken.', 'الصيف جافّ.'),
+  Word.noun(
+    _die,
+    'Jahreszeit',
+    'Jahreszeiten',
+    'فصل من السنة',
+    'Welche Jahreszeit magst du?',
+    'أيّ فصل تحبّ؟',
+  ),
+  Word('scheinen', 'تسطع (الشمس)', 'Die Sonne scheint.', 'الشمس ساطعة.'),
+  Word.noun(
+    _der,
+    'Wetterbericht',
+    'Wetterberichte',
+    'النشرة الجوّية',
+    'Hast du den Wetterbericht gehört?',
+    'هل سمعت النشرة الجوّية؟',
+  ),
+  Word.noun(
+    _das,
+    'Klima',
+    null,
+    'المناخ',
+    'Das Klima hier ist mild.',
+    'المناخ هنا معتدل.',
+  ),
+  Word(
+    'frieren',
+    'يشعر بالبرد',
+    'Ich friere. Mach das Fenster zu!',
+    'أشعر بالبرد. أغلق النافذة!',
+  ),
+];

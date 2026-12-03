@@ -1,0 +1,147 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 17 من A1: القواعد والدوائر الرسمية.
+const a1ModalVerbs2Words = <Word>[
+  Word('müssen', 'يجب', 'Ich muss heute arbeiten.', 'يجب أن أعمل اليوم.'),
+  Word(
+    'dürfen',
+    'يُسمح له',
+    'Darf ich hier sitzen?',
+    'هل يُسمح لي بالجلوس هنا؟',
+  ),
+  Word(
+    'sollen',
+    'يُطلب منه / ينبغي',
+    'Du sollst mehr Wasser trinken.',
+    'ينبغي أن تشرب ماءً أكثر.',
+  ),
+  Word(
+    'man',
+    'المرء (ضمير عامّ)',
+    'Hier darf man nicht parken.',
+    'لا يُسمح بالوقوف هنا.',
+  ),
+  Word.noun(
+    _das,
+    'Amt',
+    'Ämter',
+    'مكتب حكومي',
+    'Ich muss zum Amt.',
+    'يجب أن أذهب إلى المكتب الحكومي.',
+  ),
+  Word.noun(
+    _die,
+    'Behörde',
+    'Behörden',
+    'إدارة رسمية',
+    'Die Behörde ist am Freitag geschlossen.',
+    'الإدارة مغلقة يوم الجمعة.',
+  ),
+  Word(
+    'rauchen',
+    'يدخّن',
+    'Hier darf man nicht rauchen.',
+    'التدخين ممنوع هنا.',
+  ),
+  Word(
+    'parken',
+    'يركن السيارة',
+    'Wo kann ich parken?',
+    'أين أستطيع ركن السيارة؟',
+  ),
+  Word('erlaubt', 'مسموح', 'Fotografieren ist erlaubt.', 'التصوير مسموح.'),
+  Word('verboten', 'ممنوع', 'Rauchen ist verboten.', 'التدخين ممنوع.'),
+  Word.noun(
+    _die,
+    'Regel',
+    'Regeln',
+    'قاعدة',
+    'Das ist eine wichtige Regel.',
+    'هذه قاعدة مهمّة.',
+  ),
+  Word.noun(
+    _das,
+    'Schild',
+    'Schilder',
+    'لافتة',
+    'Was steht auf dem Schild?',
+    'ماذا مكتوب على اللافتة؟',
+  ),
+  Word.noun(
+    _der,
+    'Eingang',
+    'Eingänge',
+    'مدخل',
+    'Der Eingang ist links.',
+    'المدخل على اليسار.',
+  ),
+  Word.noun(
+    _der,
+    'Ausgang',
+    'Ausgänge',
+    'مخرج',
+    'Wo ist der Ausgang?',
+    'أين المخرج؟',
+  ),
+  Word.pluralOnly(
+    'Öffnungszeiten',
+    'مواعيد العمل',
+    'Wie sind die Öffnungszeiten?',
+    'ما مواعيد العمل؟',
+  ),
+  Word(
+    'geöffnet',
+    'مفتوح',
+    'Die Bank ist bis 16 Uhr geöffnet.',
+    'البنك مفتوح حتى الرابعة.',
+  ),
+  Word(
+    'geschlossen',
+    'مغلق',
+    'Am Sonntag ist das Amt geschlossen.',
+    'يوم الأحد المكتب مغلق.',
+  ),
+  Word.noun(_die, 'Ruhe', null, 'هدوء', 'Bitte Ruhe!', 'الهدوء من فضلكم!'),
+  Word.noun(
+    _die,
+    'Wartezeit',
+    'Wartezeiten',
+    'وقت الانتظار',
+    'Die Wartezeit ist eine Stunde.',
+    'وقت الانتظار ساعة.',
+  ),
+  Word.noun(
+    _der,
+    'Schalter',
+    'Schalter',
+    'شبّاك (في مكتب)',
+    'Gehen Sie bitte zu Schalter drei.',
+    'اذهب إلى الشبّاك رقم ثلاثة من فضلك.',
+  ),
+  Word.noun(
+    _die,
+    'Gebühr',
+    'Gebühren',
+    'رسوم',
+    'Die Gebühr kostet 20 Euro.',
+    'الرسوم عشرون يورو.',
+  ),
+  Word(
+    'beantragen',
+    'يقدّم طلباً',
+    'Ich möchte einen Pass beantragen.',
+    'أريد أن أقدّم طلب جواز سفر.',
+  ),
+  Word.noun(
+    _der,
+    'Antrag',
+    'Anträge',
+    'طلب رسمي',
+    'Der Antrag ist fertig.',
+    'الطلب جاهز.',
+  ),
+];
