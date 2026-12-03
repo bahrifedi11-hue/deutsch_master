@@ -1,0 +1,146 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 4: الأعداد من 0 إلى 20، والعمر والثمن ورقم الهاتف.
+const a0NumbersWords = <Word>[
+  Word('null', 'صفر', 'Meine Nummer beginnt mit null.', 'رقمي يبدأ بصفر.'),
+  Word(
+    'eins',
+    'واحد',
+    'Eins plus eins ist zwei.',
+    'واحد زائد واحد يساوي اثنين.',
+  ),
+  Word('zwei', 'اثنان', 'Ich habe zwei Brüder.', 'عندي أخَوان.'),
+  Word('drei', 'ثلاثة', 'Wir sind drei Freunde.', 'نحن ثلاثة أصدقاء.'),
+  Word('vier', 'أربعة', 'Der Tisch hat vier Beine.', 'للطاولة أربع أرجل.'),
+  Word('fünf', 'خمسة', 'Die Hand hat fünf Finger.', 'لليد خمسة أصابع.'),
+  Word('sechs', 'ستة', 'Der Kurs beginnt um sechs.', 'الدورة تبدأ في السادسة.'),
+  Word(
+    'sieben',
+    'سبعة',
+    'Die Woche hat sieben Tage.',
+    'الأسبوع فيه سبعة أيام.',
+  ),
+  Word('acht', 'ثمانية', 'Ich stehe um acht auf.', 'أستيقظ في الثامنة.'),
+  Word('neun', 'تسعة', 'Das kostet neun Euro.', 'هذا ثمنه تسعة يوروهات.'),
+  Word('zehn', 'عشرة', 'Ich zähle bis zehn.', 'أعدّ حتى عشرة.'),
+  Word(
+    'elf',
+    'أحد عشر',
+    'Ein Fußballteam hat elf Spieler.',
+    'فريق كرة القدم فيه أحد عشر لاعباً.',
+  ),
+  Word(
+    'zwölf',
+    'اثنا عشر',
+    'Das Jahr hat zwölf Monate.',
+    'السنة فيها اثنا عشر شهراً.',
+  ),
+  Word(
+    'dreizehn',
+    'ثلاثة عشر',
+    'Mein Bruder ist dreizehn.',
+    'أخي عمره ثلاثة عشر عاماً.',
+  ),
+  Word(
+    'vierzehn',
+    'أربعة عشر',
+    'Wir haben vierzehn Tage Urlaub.',
+    'عندنا أربعة عشر يوماً إجازة.',
+  ),
+  Word(
+    'fünfzehn',
+    'خمسة عشر',
+    'Der Bus kommt in fünfzehn Minuten.',
+    'الحافلة تأتي بعد خمس عشرة دقيقة.',
+  ),
+  Word(
+    'sechzehn',
+    'ستة عشر',
+    'Sie ist sechzehn Jahre alt.',
+    'عمرها ستة عشر عاماً.',
+  ),
+  Word(
+    'siebzehn',
+    'سبعة عشر',
+    'In der Klasse sind siebzehn Schüler.',
+    'في الصفّ سبعة عشر تلميذاً.',
+  ),
+  Word(
+    'achtzehn',
+    'ثمانية عشر',
+    'Mit achtzehn darf man wählen.',
+    'في الثامنة عشرة يحقّ لك التصويت.',
+  ),
+  Word(
+    'neunzehn',
+    'تسعة عشر',
+    'Ich bin neunzehn Jahre alt.',
+    'عمري تسعة عشر عاماً.',
+  ),
+  Word(
+    'zwanzig',
+    'عشرون',
+    'Das Buch kostet zwanzig Euro.',
+    'الكتاب ثمنه عشرون يورو.',
+  ),
+  Word('alt', 'عمره / كبير في السنّ', 'Wie alt bist du?', 'كم عمرك؟'),
+  Word('kosten', 'يكلّف', 'Was kostet das Brot?', 'كم ثمن الخبز؟'),
+  Word(
+    'zählen',
+    'يعدّ',
+    'Kannst du bis zwanzig zählen?',
+    'هل تستطيع العدّ حتى عشرين؟',
+  ),
+  Word.noun(
+    _die,
+    'Zahl',
+    'Zahlen',
+    'العدد',
+    'Sieben ist meine Lieblingszahl.',
+    'سبعة عددي المفضّل.',
+  ),
+  Word.noun(
+    _die,
+    'Nummer',
+    'Nummern',
+    'الرقم',
+    'Welche Nummer hat das Haus?',
+    'ما رقم البيت؟',
+  ),
+  Word.noun(
+    _die,
+    'Telefonnummer',
+    'Telefonnummern',
+    'رقم الهاتف',
+    'Wie ist Ihre Telefonnummer?',
+    'ما رقم هاتف حضرتك؟',
+  ),
+  Word.noun(
+    _das,
+    'Jahr',
+    'Jahre',
+    'السنة',
+    'Ein Jahr hat zwölf Monate.',
+    'السنة فيها اثنا عشر شهراً.',
+  ),
+  Word.noun(
+    _der,
+    'Euro',
+    'Euro',
+    'اليورو',
+    'Das kostet zehn Euro.',
+    'هذا ثمنه عشرة يوروهات.',
+  ),
+  Word.noun(
+    _das,
+    'Handy',
+    'Handys',
+    'الهاتف المحمول',
+    'Mein Handy ist neu.',
+    'هاتفي جديد.',
+  ),
+];

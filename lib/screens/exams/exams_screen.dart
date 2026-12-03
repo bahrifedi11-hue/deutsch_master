@@ -86,10 +86,13 @@ class _DeveloperCard extends StatelessWidget {
       child: SwitchListTile(
         key: const ValueKey('debug-unlock-exams'),
         secondary: const Icon(Icons.bug_report_outlined),
-        title: const Text('وضع المطوّر: فتح كل الامتحانات'),
-        subtitle: const Text('يظهر في نسخة debug فقط، ولا يُحفظ.'),
-        value: progress.unlockAllExams,
-        onChanged: (v) => progress.unlockAllExams = v,
+        title: const Text('وضع المطوّر'),
+        subtitle: const Text(
+          'يفتح كل الامتحانات ويتجاوز حدّ الدرسين في اليوم. يظهر في نسخة '
+          'debug فقط، ولا يُحفظ.',
+        ),
+        value: progress.developerMode,
+        onChanged: (v) => progress.developerMode = v,
       ),
     );
   }

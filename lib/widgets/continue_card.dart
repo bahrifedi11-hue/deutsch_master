@@ -57,7 +57,7 @@ class ContinueCard extends StatelessWidget {
           const SizedBox(height: 16),
           if (next == null && pendingExam != null) ...[
             Text(
-              'أكملت كل دروس المستوى. الامتحان الشامل جاهز:',
+              'أكملت كل دروس المستوى. الامتحان الشامل التالي جاهز:',
               style: textTheme.bodyMedium?.copyWith(color: Colors.white70),
             ),
             const SizedBox(height: 4),
@@ -74,6 +74,12 @@ class ContinueCard extends StatelessWidget {
               style: textTheme.titleMedium?.copyWith(color: Colors.white),
             )
           else ...[
+            if (next.isReview)
+              Text(
+                'مراجعة قبل الامتحان الشامل',
+                key: const ValueKey('continue-review'),
+                style: textTheme.titleSmall?.copyWith(color: Colors.white),
+              ),
             Text(
               'الدرس ${next.number}: ${next.lesson.titleArabic}',
               style: textTheme.bodyMedium?.copyWith(color: Colors.white70),
@@ -99,7 +105,15 @@ class ContinueCard extends StatelessWidget {
               style: textTheme.bodySmall?.copyWith(color: Colors.white70),
             ),
             const SizedBox(height: 16),
-            _ActionButton(label: 'تابع', onPressed: onContinue),
+            if (next.availableToday)
+              _ActionButton(label: 'تابع', onPressed: onContinue)
+            else
+              Text(
+                'أكملت درسين جديدين اليوم، وهو الحدّ اليومي. هذا الدرس يُفتح '
+                'غداً؛ راجع كلماتك في «تعلّم» حتى ذلك الحين.',
+                key: const ValueKey('continue-tomorrow'),
+                style: textTheme.bodyMedium?.copyWith(color: Colors.white),
+              ),
           ],
         ],
       ),

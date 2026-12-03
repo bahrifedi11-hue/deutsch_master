@@ -1,0 +1,213 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../data/course.dart';
+import '../../models/word.dart';
+import '../../state/progress_controller.dart';
+import '../../theme/app_colors.dart';
+import '../../widgets/german_text.dart';
+import '../../widgets/speak_button.dart';
+import '../../widgets/step_layout.dart';
+
+/// المراجعة اليومية بالبطاقات: الكلمة بالألماني، ومن بعد قلب البطاقة
+/// (المعنى، الجمع، المثال)، والطالب يقول تذكّرها ولا لا.
+class ReviewScreen extends StatefulWidget {
+  const ReviewScreen({super.key, required this.level});
+
+  final LevelDefinition level;
+
+  static Future<void> open(BuildContext context, LevelDefinition level) =>
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => ReviewScreen(level: level)),
+      );
+
+  @override
+  State<ReviewScreen> createState() => _ReviewScreenState();
+}
+
+class _ReviewScreenState extends State<ReviewScreen> {
+  List<Word>? _cards;
+  int _index = 0;
+  bool _flipped = false;
+  int _remembered = 0;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // البطاقات تتحدّد مرة وحدة في أول الجلسة.
+    _cards ??= ProgressScope.of(context).dueWords(widget.level);
+  }
+
+  void _answer(bool remembered) {
+    final word = _cards![_index];
+    ProgressScope.of(context).recordWordReview(word, remembered: remembered);
+    setState(() {
+      if (remembered) _remembered++;
+      _index++;
+      _flipped = false;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final cards = _cards!;
+    final finished = _index >= cards.length;
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('المراجعة اليومية'),
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(6),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(4),
+              child: LinearProgressIndicator(
+                value: cards.isEmpty ? 1 : _index / cards.length,
+                minHeight: 6,
+              ),
+            ),
+          ),
+        ),
+      ),
+      body: finished
+          ? _summary(cards.length)
+          : _card(cards[_index], cards.length),
+    );
+  }
+
+  Widget _card(Word word, int total) {
+    final textTheme = Theme.of(context).textTheme;
+    return StepLayout(
+      key: ValueKey('card-$_index'),
+      header: 'بطاقة ${_index + 1} من $total',
+      bottom: !_flipped
+          ? StepButton(
+              label: 'اقلب البطاقة',
+              onPressed: () => setState(() => _flipped = true),
+            )
+          : Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton(
+                    key: const ValueKey('review-forgot'),
+                    onPressed: () => _answer(false),
+                    style: OutlinedButton.styleFrom(
+                      minimumSize: const Size.fromHeight(52),
+                      foregroundColor: AppColors.error,
+                    ),
+                    child: const Text('لم أتذكّر'),
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: FilledButton(
+                    key: const ValueKey('review-remembered'),
+                    onPressed: () => _answer(true),
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size.fromHeight(52),
+                      backgroundColor: AppColors.success,
+                    ),
+                    child: const Text('تذكّرت'),
+                  ),
+                ),
+              ],
+            ),
+      child: Card(
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Column(
+            children: [
+              GermanText(
+                word.display,
+                key: const ValueKey('review-word'),
+                textAlign: TextAlign.center,
+                style: textTheme.headlineMedium?.copyWith(
+                  color: AppColors.primary,
+                ),
+              ),
+              const SizedBox(height: 12),
+              SpeakButton(text: word.display, large: true),
+              if (_flipped) ...[
+                const SizedBox(height: 20),
+                const Divider(color: AppColors.divider),
+                const SizedBox(height: 12),
+                Text(
+                  word.arabic,
+                  key: const ValueKey('review-meaning'),
+                  textAlign: TextAlign.center,
+                  style: textTheme.headlineSmall,
+                ),
+                if (word.isNoun) ...[
+                  const SizedBox(height: 6),
+                  MixedText(
+                    word.hasPlural
+                        ? 'الجمع: [[${word.pluralDisplay}]]'
+                        : 'لا يُجمع عادةً',
+                    textAlign: TextAlign.center,
+                    style: textTheme.bodyMedium,
+                  ),
+                ],
+                const SizedBox(height: 16),
+                GermanText(
+                  word.example,
+                  textAlign: TextAlign.center,
+                  style: textTheme.titleMedium,
+                ),
+                Text(
+                  word.exampleArabic,
+                  textAlign: TextAlign.center,
+                  style: textTheme.bodyMedium?.copyWith(
+                    color: AppColors.textSecondary,
+                  ),
+                ),
+              ] else ...[
+                const SizedBox(height: 20),
+                Text(
+                  'تذكّر المعنى، ثم اقلب البطاقة.',
+                  style: textTheme.bodyMedium,
+                ),
+              ],
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _summary(int total) {
+    final textTheme = Theme.of(context).textTheme;
+    final mastered = ProgressScope.of(context).masteredCount(widget.level);
+    return StepLayout(
+      header: 'انتهت المراجعة',
+      bottom: StepButton(
+        label: 'رجوع',
+        onPressed: () => Navigator.of(context).pop(),
+      ),
+      child: Column(
+        children: [
+          const SizedBox(height: 32),
+          const Icon(
+            Icons.style_outlined,
+            size: 64,
+            color: AppColors.secondary,
+          ),
+          const SizedBox(height: 16),
+          Text(
+            total == 0
+                ? 'لا بطاقات للمراجعة اليوم.'
+                : 'تذكّرت $_remembered من $total كلمة.',
+            key: const ValueKey('review-summary'),
+            textAlign: TextAlign.center,
+            style: textTheme.headlineSmall,
+          ),
+          const SizedBox(height: 8),
+          Text(
+            'مجموع الكلمات المحفوظة: $mastered. الكلمات التي نسيتها تعود '
+            'غداً، والتي تذكّرتها تعود بعد مدة أطول.',
+            textAlign: TextAlign.center,
+            style: textTheme.bodyMedium?.copyWith(height: 1.6),
+          ),
+        ],
+      ),
+    );
+  }
+}

@@ -25,7 +25,9 @@ class HomeScreen extends StatelessWidget {
             next: next,
             pendingExam: exam,
             onContinue: next != null
-                ? () => LessonScreen.open(context, next.lesson)
+                ? (next.availableToday
+                      ? () => LessonScreen.open(context, next.lesson)
+                      : null)
                 : exam != null
                 ? () => ExamScreen.open(context, exam)
                 : null,

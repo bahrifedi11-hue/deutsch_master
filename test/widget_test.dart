@@ -52,8 +52,9 @@ void main() {
       'progress.completed_lessons': [a0Alphabet.id],
     });
     await tapVisible(tester, find.text('تابع'));
-    expect(find.text(a0Greetings.titleArabic), findsOneWidget);
-    expect(find.text(a0Greetings.sections.first.title), findsOneWidget);
+    expect(find.text(a0Greetings.titleArabic), findsWidgets);
+    expect(find.text('الدرس 2'), findsOneWidget);
+    expect(find.byKey(const ValueKey('stage-grammar-study')), findsOneWidget);
   });
 
   testWidgets('التنقّل لتبويب الامتحانات يعرض عنوانها', (tester) async {

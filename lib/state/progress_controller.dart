@@ -1,11 +1,20 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../data/course.dart';
 import '../data/progress_store.dart';
+import '../models/day.dart';
 import '../models/exam.dart';
 import '../models/lesson.dart';
 import '../models/lesson_status.dart';
 import '../models/level.dart';
+import '../models/quiz_track.dart';
+import '../models/word.dart';
+import '../models/word_review.dart';
+
+export '../models/quiz_track.dart'
+    show LessonPart, QuizResult, QuizTrack, maxAttempts;
 
 /// الدرس اللي لازم الطالب يكمّل منو، مع موقعو في المستوى.
 class NextLesson {
@@ -14,6 +23,8 @@ class NextLesson {
     required this.number,
     required this.totalInLevel,
     required this.completedInLevel,
+    this.availableToday = true,
+    this.isReview = false,
   });
 
   final Lesson lesson;
@@ -23,20 +34,43 @@ class NextLesson {
   final int totalInLevel;
   final int completedInLevel;
 
+  /// false كي الطالب وصل للحدّ اليومي: الدرس يتفتح غدوة.
+  final bool availableToday;
+
+  /// درس مكتمل يرجعلو الطالب بعد 3 محاولات راسبة في امتحان شامل.
+  final bool isReview;
+
   double get levelProgress =>
       totalInLevel == 0 ? 0 : completedInLevel / totalInLevel;
 }
 
-/// نتيجة اختبار درس.
-class QuizResult {
-  const QuizResult({required this.correct, required this.total});
+/// وضع الطالب في الامتحانات الشاملة متاع مستوى.
+class LevelExamStanding {
+  const LevelExamStanding({
+    required this.available,
+    required this.taken,
+    required this.passedCount,
+    required this.average,
+  });
 
-  final int correct;
-  final int total;
+  /// الامتحانات الجاهزة (الباقي «قريباً»).
+  final int available;
 
-  int get percent => total == 0 ? 0 : (correct * 100 / total).round();
+  /// الامتحانات اللي عندها محاولة على الأقل.
+  final int taken;
 
-  bool get passed => correct * 100 >= ProgressController.passPercent * total;
+  /// الامتحانات اللي أحسن نتيجة فيها ≥ [levelExamPassPercent]%.
+  final int passedCount;
+
+  /// معدّل أحسن النتائج في الامتحانات اللي تعدّاها (بالتقريب للأسفل)، ولا
+  /// null كان ما تعدّى حتى واحد.
+  final int? average;
+
+  /// نجح في المستوى: نجح في الامتحانات الجاهزة الكل، والمعدّل ≥ 80%.
+  bool get levelPassed =>
+      available > 0 &&
+      passedCount == available &&
+      (average ?? 0) >= levelAveragePercent;
 }
 
 /// يمسك تقدّم الطالب ويحسب منو حالة الدروس والمستويات.
@@ -44,53 +78,256 @@ class ProgressController extends ChangeNotifier {
   ProgressController({
     required ProgressStore store,
     List<LevelDefinition> levels = Course.levels,
+    this.clock = DateTime.now,
   }) : _store = store,
        _levels = levels,
        _completed = store.loadCompleted(),
+       _completedOn = store.loadCompletedOn(),
        _passedLevels = store.loadPassedLevels(),
+       _levelStarts = store.loadLevelStarts(),
        _examResults = store.loadExamResults(),
-       _bestExamResults = store.loadBestExamResults() {
+       _bestExamResults = store.loadBestExamResults(),
+       _examAttempts = store.loadLevelExamAttempts() {
     for (final level in levels) {
       for (final lesson in level.lessons) {
         final score = store.loadBestScore(lesson.id);
-        if (score != null) _bestScores[lesson.id] = score;
+        if (score != null) _legacyScores[lesson.id] = score;
       }
     }
+    store.loadTracks().forEach((key, json) {
+      _tracks[key] = QuizTrack.fromJson(json);
+    });
+    store.loadWordReviews().forEach((key, json) {
+      try {
+        _wordReviews[key] = WordReview.fromJson(json);
+      } on Object {
+        // بيانات مكسورة: الكلمة ترجع جديدة.
+      }
+    });
+    _ensureLevelStarts();
   }
 
-  static Future<ProgressController> load() async =>
-      ProgressController(store: await ProgressStore.open());
+  static Future<ProgressController> load({
+    DateTime Function() clock = DateTime.now,
+  }) async =>
+      ProgressController(store: await ProgressStore.open(), clock: clock);
 
-  /// أقل نسبة باش الدرس يتحسب مكتمل.
-  static const passPercent = 80;
+  /// أقصى عدد دروس جداد تكمل في نهار واحد.
+  static const dailyNewLessons = 2;
+
+  /// أقصى عدد بطاقات في المراجعة اليومية.
+  static const dailyReviewLimit = 20;
 
   final ProgressStore _store;
   final List<LevelDefinition> _levels;
+
+  /// الساعة (تتعوّض في التستات).
+  final DateTime Function() clock;
   final Set<String> _completed;
+  final Map<String, String> _completedOn;
   final Set<String> _passedLevels;
-  final Map<String, int> _bestScores = {};
+  final Map<String, String> _levelStarts;
+  final Map<String, int> _legacyScores = {};
+  final Map<String, QuizTrack> _tracks = {};
   final Map<String, ExamResult> _examResults;
   final Map<String, ExamResult> _bestExamResults;
-  bool _unlockAllExams = false;
+  final Map<String, LevelExamAttempts> _examAttempts;
+  final Map<String, WordReview> _wordReviews = {};
+  bool _developerMode = false;
+
+  Day get today => Day.of(clock());
+
+  // ── وضع المطوّر ───────────────────────────────────────────────────────
+
+  /// للمطوّر فقط (debug): يفتح الامتحانات التدريبية الكل ويفوّت الحدّ
+  /// اليومي. ما يتحفظش.
+  bool get developerMode => _developerMode;
+
+  set developerMode(bool value) {
+    if (value == _developerMode) return;
+    _developerMode = value;
+    notifyListeners();
+  }
+
+  /// للمطوّر فقط (debug): يكمّل كل دروس المستوى [code] مرة وحدة، باش نجرّبو
+  /// الامتحانات الشاملة بسرعة. يتحفظ كيف التقدّم العادي (من غير ما يتحسب
+  /// في الحدّ اليومي).
+  Future<void> completeAllLessons(String code) async {
+    final level = _levels.where((l) => l.code == code).firstOrNull;
+    if (level == null) return;
+    final added = level.lessons.where((l) => _completed.add(l.id)).length;
+    if (added == 0) return;
+    notifyListeners();
+    await _store.saveCompleted(_completed);
+  }
+
+  // ── الدروس ────────────────────────────────────────────────────────────
 
   bool isCompleted(Lesson lesson) => _completed.contains(lesson.id);
 
-  int? bestScore(Lesson lesson) => _bestScores[lesson.id];
+  /// أحسن نسبة في اختبار القواعد (ولا في الاختبار القديم).
+  int? bestScore(Lesson lesson) =>
+      _tracks[_trackKey(lesson, LessonPart.grammar)]?.bestPercent ??
+      _legacyScores[lesson.id];
+
+  static String _trackKey(Lesson lesson, LessonPart part) =>
+      '${lesson.id}.${part.name}';
+
+  /// حالة اختبار [part] في [lesson]. الدروس اللي كملت قبل القاعدة هاذي
+  /// تتحسب ناجحة في الزوز.
+  QuizTrack track(Lesson lesson, LessonPart part) =>
+      _tracks[_trackKey(lesson, part)] ??
+      (isCompleted(lesson)
+          ? QuizTrack.completed(
+              bestPercent: part == LessonPart.grammar
+                  ? _legacyScores[lesson.id]
+                  : null,
+            )
+          : const QuizTrack());
+
+  bool _bothPassed(Lesson lesson) =>
+      track(lesson, LessonPart.grammar).passed &&
+      track(lesson, LessonPart.vocabulary).passed;
+
+  bool _hasStarted(Lesson lesson) =>
+      _tracks.containsKey(_trackKey(lesson, LessonPart.grammar));
+
+  /// الدروس المكتملة اليوم لأول مرة.
+  int get lessonsCompletedToday {
+    final t = '$today';
+    return _completedOn.values.where((d) => d == t).length;
+  }
+
+  /// وصل للحدّ اليومي (درسين جداد)، إلا في وضع المطوّر.
+  bool get dailyLimitReached =>
+      !_developerMode && lessonsCompletedToday >= dailyNewLessons;
+
+  LessonStatus statusOf(Lesson lesson) {
+    if (isCompleted(lesson)) return LessonStatus.completed;
+    for (var l = 0; l < _levels.length; l++) {
+      final lessons = _levels[l].lessons;
+      final i = lessons.indexWhere((x) => x.id == lesson.id);
+      if (i == -1) continue;
+      final unlocked = i == 0
+          ? _isLevelUnlocked(l)
+          : isCompleted(lessons[i - 1]);
+      if (!unlocked) return LessonStatus.locked;
+      // درس بدا فيه يقعد مفتوح؛ الحدّ يمنع كان بداية درس جديد.
+      if (dailyLimitReached && !_hasStarted(lesson)) {
+        return LessonStatus.tomorrow;
+      }
+      return LessonStatus.unlocked;
+    }
+    return LessonStatus.locked;
+  }
+
+  /// درس مكتمل لازم يعاودو (بعد 3 محاولات راسبة في امتحان شامل) وما
+  /// كمّلوش بعد.
+  bool needsReview(Lesson lesson) =>
+      isCompleted(lesson) &&
+      _examAttempts.values.any((a) => a.reviewLessonIds.contains(lesson.id)) &&
+      !_bothPassed(lesson);
+
+  /// كمّل الشرح والتمارين (ولا كلمات الدرس).
+  Future<void> recordStudy(Lesson lesson, LessonPart part) =>
+      _updateTrack(lesson, part, track(lesson, part).afterStudy());
+
+  /// كمّل تمارين الدعم.
+  Future<void> recordSupport(Lesson lesson, LessonPart part) =>
+      _updateTrack(lesson, part, track(lesson, part).afterSupport());
+
+  /// يسجّل محاولة في اختبار [part]. [wrongTopics] النقاط اللي غلط فيها.
+  /// الدرس يكمل كي ينجح في القواعد والمفردات الزوز.
+  Future<void> recordQuizAttempt(
+    Lesson lesson,
+    LessonPart part,
+    QuizResult result, {
+    List<String> wrongTopics = const [],
+  }) => _updateTrack(
+    lesson,
+    part,
+    track(lesson, part).afterAttempt(result, wrongTopics),
+  );
+
+  Future<void> _updateTrack(
+    Lesson lesson,
+    LessonPart part,
+    QuizTrack next,
+  ) async {
+    final key = _trackKey(lesson, part);
+    _tracks[key] = next;
+    final saves = <Future<void>>[_store.saveTrack(key, next.toJson())];
+    if (_bothPassed(lesson) && _completed.add(lesson.id)) {
+      _completedOn[lesson.id] = '$today';
+      saves
+        ..add(_store.saveCompleted(_completed))
+        ..add(_store.saveCompletedOn(_completedOn));
+    }
+    saves.addAll(_resolveReviews());
+    notifyListeners();
+    await Future.wait(saves);
+  }
+
+  /// الدرس اللي الطالب يخدم فيه توّا: أول درس لازم يعاودو للمراجعة، ولا أول
+  /// درس ما كملش، ولا null كان كمّل الدروس المتوفّرة الكل.
+  NextLesson? get nextLesson {
+    for (var l = 0; l < _levels.length; l++) {
+      // دروس مستوى مقفل ما تتقترحش: الامتحانات الشاملة تجي قبلها.
+      if (!_isLevelUnlocked(l)) return null;
+      final level = _levels[l];
+      for (var i = 0; i < level.lessons.length; i++) {
+        final lesson = level.lessons[i];
+        final review = needsReview(lesson);
+        if (!isCompleted(lesson) || review) {
+          return NextLesson(
+            lesson: lesson,
+            number: i + 1,
+            totalInLevel: level.lessons.length,
+            completedInLevel: level.lessons.where(isCompleted).length,
+            availableToday: statusOf(lesson) != LessonStatus.tomorrow,
+            isReview: review,
+          );
+        }
+      }
+    }
+    return null;
+  }
+
+  /// الدرس اللي بعد [lesson] في نفس الكورس (حتى لو في المستوى الجاي).
+  Lesson? lessonAfter(Lesson lesson) {
+    final all = [for (final l in _levels) ...l.lessons];
+    final i = all.indexWhere((x) => x.id == lesson.id);
+    return i == -1 || i + 1 >= all.length ? null : all[i + 1];
+  }
+
+  /// رقم الدرس في مستواه، يبدا من 1.
+  int lessonNumber(Lesson lesson) {
+    for (final level in _levels) {
+      final i = level.lessons.indexWhere((l) => l.id == lesson.id);
+      if (i != -1) return i + 1;
+    }
+    return 0;
+  }
+
+  // ── المستويات ─────────────────────────────────────────────────────────
+
+  /// المستويات بالترتيب، بلا تقدّم.
+  List<LevelDefinition> get levelDefinitions => _levels;
+
+  LevelDefinition? _level(String code) =>
+      _levels.where((l) => l.code == code).firstOrNull;
 
   bool _isLevelComplete(LevelDefinition level) =>
       level.lessons.isNotEmpty && level.lessons.every(isCompleted);
 
-  /// المستوى «تعدّى»: نجح في امتحانو الشامل، ولا (كان ما عندوش امتحان)
-  /// كمّل دروسو.
-  bool _isLevelPassed(LevelDefinition level) => level.levelExam == null
+  /// المستوى «تعدّى»: نجح في امتحاناتو الشاملة، ولا (كان ما عندوش) كمّل
+  /// دروسو.
+  bool _isLevelPassed(LevelDefinition level) => level.levelExams.isEmpty
       ? _isLevelComplete(level)
       : _passedLevels.contains(level.code);
 
   bool _isLevelUnlocked(int levelIndex) =>
       levelIndex == 0 || _isLevelPassed(_levels[levelIndex - 1]);
-
-  /// المستويات بالترتيب، بلا تقدّم.
-  List<LevelDefinition> get levelDefinitions => _levels;
 
   /// المستوى [code] مفتوح في «تعلّم» وفي خريطة المستويات.
   bool isLevelUnlocked(String code) {
@@ -104,18 +341,10 @@ class ProgressController extends ChangeNotifier {
     return i > 0 ? _levels[i - 1].code : null;
   }
 
-  LessonStatus statusOf(Lesson lesson) {
-    if (isCompleted(lesson)) return LessonStatus.completed;
-    for (var l = 0; l < _levels.length; l++) {
-      final lessons = _levels[l].lessons;
-      final i = lessons.indexWhere((x) => x.id == lesson.id);
-      if (i == -1) continue;
-      final unlocked = i == 0
-          ? _isLevelUnlocked(l)
-          : isCompleted(lessons[i - 1]);
-      return unlocked ? LessonStatus.unlocked : LessonStatus.locked;
-    }
-    return LessonStatus.locked;
+  /// المستوى [code] مكتمل في «تعلّم» (كل دروسو كملت).
+  bool isLevelCompleted(String code) {
+    final level = _level(code);
+    return level != null && _isLevelComplete(level);
   }
 
   /// المستويات مع التقدّم الحقيقي، لخريطة المستويات.
@@ -143,92 +372,105 @@ class ProgressController extends ChangeNotifier {
     );
   }
 
-  /// أول درس ما كملش (يعني الدرس اللي وقف فيه الطالب)، ولا null كان كمّل
-  /// الدروس المتوفّرة الكل.
-  NextLesson? get nextLesson {
-    for (var l = 0; l < _levels.length; l++) {
-      // دروس مستوى مقفل ما تتقترحش: الامتحان الشامل يجي قبلها.
-      if (!_isLevelUnlocked(l)) return null;
-      final level = _levels[l];
-      for (var i = 0; i < level.lessons.length; i++) {
-        final lesson = level.lessons[i];
-        if (!isCompleted(lesson)) {
-          return NextLesson(
-            lesson: lesson,
-            number: i + 1,
-            totalInLevel: level.lessons.length,
-            completedInLevel: level.lessons.where(isCompleted).length,
-          );
-        }
-      }
+  /// يحفظ أول يوم في كل مستوى مفتوح ما نجحش فيه بعد، لهدف المدة.
+  List<Future<void>> _ensureLevelStarts() {
+    var changed = false;
+    for (var i = 0; i < _levels.length; i++) {
+      final level = _levels[i];
+      if (level.lessons.isEmpty || !_isLevelUnlocked(i)) continue;
+      if (_isLevelPassed(level)) continue;
+      if (_levelStarts.containsKey(level.code)) continue;
+      _levelStarts[level.code] = '$today';
+      changed = true;
     }
-    return null;
+    if (!changed) return const [];
+    final save = _store.saveLevelStarts(_levelStarts);
+    unawaited(save);
+    return [save];
   }
 
-  /// الدرس اللي بعد [lesson] في نفس الكورس (حتى لو في المستوى الجاي).
-  Lesson? lessonAfter(Lesson lesson) {
-    final all = [for (final l in _levels) ...l.lessons];
-    final i = all.indexWhere((x) => x.id == lesson.id);
-    return i == -1 || i + 1 >= all.length ? null : all[i + 1];
+  /// الأسبوع الحالي في المستوى (من 1)، ولا null كان المستوى مقفل ولا نجح
+  /// فيه ولا ما فيهش دروس.
+  int? levelWeek(LevelDefinition level) {
+    final i = _levels.indexOf(level);
+    if (i == -1 || level.lessons.isEmpty || !_isLevelUnlocked(i)) return null;
+    if (_isLevelPassed(level)) return null;
+    final start = _levelStarts[level.code];
+    if (start == null) return 1;
+    return today.daysSince(Day.parse(start)) ~/ 7 + 1;
   }
 
-  /// المستوى [code] مكتمل في «تعلّم» (كل دروسو كملت).
-  bool isLevelCompleted(String code) {
-    for (final level in _levels) {
-      if (level.code == code) return _isLevelComplete(level);
-    }
-    return false;
-  }
+  // ── الامتحانات الشاملة ────────────────────────────────────────────────
 
-  // ── الامتحان الشامل ───────────────────────────────────────────────────
-
-  /// الامتحان الشامل يتفتح كي يكمّل الطالب كل دروس المستوى.
+  /// الامتحانات الشاملة تتفتح كي يكمّل الطالب كل دروس المستوى.
   bool isLevelExamUnlocked(LevelDefinition level) =>
-      level.levelExam != null && _isLevelComplete(level);
+      level.levelExams.isNotEmpty && _isLevelComplete(level);
 
-  /// نجح في الامتحان الشامل لـ [code] مرة على الأقل (ما يتنحّاش بمحاولة
-  /// أضعف من بعد).
-  bool isLevelExamPassed(String code) => _passedLevels.contains(code);
+  /// نجح في المستوى [code] (ما يتنحّاش بمحاولة أضعف من بعد).
+  bool isLevelPassed(String code) => _passedLevels.contains(code);
 
-  /// الامتحان الشامل اللي يستنّى الطالب: دروسو كملت وما نجحش فيه بعد.
+  /// أحسن نتيجة في [exam] ≥ [levelExamPassPercent]%.
+  bool isExamPassed(Exam exam) => bestExamResult(exam.id)?.passed ?? false;
+
+  LevelExamAttempts examAttempts(LevelExam exam) =>
+      _examAttempts[exam.id] ?? const LevelExamAttempts();
+
+  /// المحاولات الباقية في [exam] (3 كان نجح فيه: المحاولات الجاية تحسّن
+  /// المعدّل برك).
+  int attemptsLeft(LevelExam exam) =>
+      isExamPassed(exam) ? maxExamAttempts : examAttempts(exam).attemptsLeft;
+
+  /// الدروس اللي لازم يعاودهم قبل ما ترجعلو المحاولات في [exam].
+  List<Lesson> pendingReview(LevelExam exam) {
+    final ids = examAttempts(exam).reviewLessonIds;
+    return [
+      for (final lesson in _level(exam.levelCode)?.lessons ?? const <Lesson>[])
+        if (ids.contains(lesson.id) && !_bothPassed(lesson)) lesson,
+    ];
+  }
+
+  bool canTakeLevelExam(LevelExam exam) {
+    final level = _level(exam.levelCode);
+    return level != null &&
+        isLevelExamUnlocked(level) &&
+        (isExamPassed(exam) || examAttempts(exam).attemptsLeft > 0);
+  }
+
+  LevelExamStanding levelStanding(LevelDefinition level) {
+    final bests = [for (final e in level.levelExams) ?bestExamResult(e.id)];
+    return LevelExamStanding(
+      available: level.levelExams.length,
+      taken: bests.length,
+      passedCount: bests.where((r) => r.passed).length,
+      average: bests.isEmpty
+          ? null
+          : bests.fold(0, (sum, r) => sum + r.percent) ~/ bests.length,
+    );
+  }
+
+  /// الامتحان الشامل اللي يستنّى الطالب: دروسو كملت وما نجحش في المستوى بعد.
   LevelExam? get pendingLevelExam {
     for (final level in _levels) {
-      final exam = level.levelExam;
-      if (exam != null &&
-          isLevelExamUnlocked(level) &&
-          !isLevelExamPassed(level.code)) {
-        return exam;
-      }
+      if (!isLevelExamUnlocked(level) || isLevelPassed(level.code)) continue;
+      final open = level.levelExams.where(canTakeLevelExam).toList();
+      final notPassed = open.where((e) => !isExamPassed(e)).firstOrNull;
+      if (notPassed != null) return notPassed;
+      if (open.isEmpty) return null;
+      // نجح فيهم الكل لكن المعدّل ناقص: الأضعف.
+      open.sort(
+        (a, b) => bestExamResult(a.id)!.percent - bestExamResult(b.id)!.percent,
+      );
+      return open.first;
     }
     return null;
   }
 
-  /// للمطوّر فقط (debug): يكمّل كل دروس المستوى [code] مرة وحدة، باش نجرّبو
-  /// الامتحان الشامل بسرعة. يتحفظ كيف التقدّم العادي.
-  Future<void> completeAllLessons(String code) async {
-    final level = _levels.where((l) => l.code == code).firstOrNull;
-    if (level == null) return;
-    final added = level.lessons.where((l) => _completed.add(l.id)).length;
-    if (added == 0) return;
-    notifyListeners();
-    await _store.saveCompleted(_completed);
-  }
-
-  // ── الامتحانات التدريبية ──────────────────────────────────────────────
-
-  /// للمطوّر فقط (debug): يفتح الامتحانات الكل باش نجرّبو. ما يتحفظش.
-  bool get unlockAllExams => _unlockAllExams;
-
-  set unlockAllExams(bool value) {
-    if (value == _unlockAllExams) return;
-    _unlockAllExams = value;
-    notifyListeners();
-  }
+  // ── نتائج الامتحانات ──────────────────────────────────────────────────
 
   /// الامتحانات التدريبية لمستوى تتفتح مع المستوى نفسو، يعني بعد النجاح في
-  /// الامتحان الشامل للمستوى اللي قبلو.
+  /// المستوى اللي قبلو.
   bool isExamLevelUnlocked(String levelCode) =>
-      _unlockAllExams || isLevelUnlocked(levelCode);
+      _developerMode || isLevelUnlocked(levelCode);
 
   /// آخر محاولة.
   ExamResult? examResult(String examId) => _examResults[examId];
@@ -238,10 +480,12 @@ class ProgressController extends ChangeNotifier {
   ExamResult? bestExamResult(String examId) =>
       _bestExamResults[examId] ?? _examResults[examId];
 
-  /// يحفظ آخر نتيجة وأحسن نتيجة. النجاح في امتحان شامل يفتح المستوى اللي
-  /// بعدو.
+  /// يحفظ آخر نتيجة وأحسن نتيجة. في الامتحان الشامل: يحسب المحاولات،
+  /// ويرجّع الطالب للدروس الضعيفة بعد 3 رسوبات، ويفتح المستوى الجاي كي
+  /// ينجح في المستوى.
   Future<void> recordExamResult(Exam exam, ExamResult result) async {
     final previousBest = bestExamResult(exam.id);
+    final wasPassed = previousBest?.passed ?? false;
     final best = previousBest == null || result.isBetterThan(previousBest)
         ? result
         : previousBest;
@@ -249,14 +493,71 @@ class ProgressController extends ChangeNotifier {
     final saveBest = !identical(_bestExamResults[exam.id], best);
     _examResults[exam.id] = result;
     _bestExamResults[exam.id] = best;
-    final newlyPassed =
-        exam is LevelExam && result.passed && _passedLevels.add(exam.levelCode);
-    notifyListeners();
-    await Future.wait([
+    final saves = <Future<void>>[
       _store.saveExamResult(exam.id, result),
       if (saveBest) _store.saveBestExamResult(exam.id, best),
-      if (newlyPassed) _store.savePassedLevels(_passedLevels),
-    ]);
+    ];
+
+    if (exam is LevelExam) {
+      if (!wasPassed && !result.passed) {
+        saves.addAll(_recordFailure(exam, result));
+      }
+      final level = _level(exam.levelCode);
+      if (level != null &&
+          levelStanding(level).levelPassed &&
+          _passedLevels.add(level.code)) {
+        saves
+          ..add(_store.savePassedLevels(_passedLevels))
+          ..addAll(_ensureLevelStarts());
+      }
+    }
+    notifyListeners();
+    await Future.wait(saves);
+  }
+
+  List<Future<void>> _recordFailure(LevelExam exam, ExamResult result) {
+    var attempts = examAttempts(exam).afterFailure(result);
+    final lessons = _level(exam.levelCode)?.lessons ?? const <Lesson>[];
+    if (attempts.failures >= maxExamAttempts &&
+        attempts.reviewLessonIds.isEmpty) {
+      // ما نعرفوش الدروس الضعيفة (نتائج قديمة): يعاود المستوى الكل.
+      attempts = LevelExamAttempts(
+        failures: attempts.failures,
+        reviewLessonIds: [for (final l in lessons) l.id],
+      );
+    }
+    _examAttempts[exam.id] = attempts;
+    final saves = [_store.saveLevelExamAttempts(exam.id, attempts)];
+    // الدروس الضعيفة ترجع من الأول (شرح، تمارين، اختبارات)، لكنها تقعد
+    // مكتملة.
+    for (final lesson in lessons) {
+      if (!attempts.reviewLessonIds.contains(lesson.id)) continue;
+      for (final part in LessonPart.values) {
+        final fresh = QuizTrack(bestPercent: track(lesson, part).bestPercent);
+        final key = _trackKey(lesson, part);
+        _tracks[key] = fresh;
+        saves.add(_store.saveTrack(key, fresh.toJson()));
+      }
+    }
+    return saves;
+  }
+
+  /// كي يكمّل الدروس الضعيفة متاع امتحان، ترجعلو 3 محاولات جداد.
+  List<Future<void>> _resolveReviews() {
+    final saves = <Future<void>>[];
+    for (final level in _levels) {
+      for (final exam in level.levelExams) {
+        final a = examAttempts(exam);
+        if (a.reviewLessonIds.isEmpty || pendingReview(exam).isNotEmpty) {
+          continue;
+        }
+        _examAttempts[exam.id] = const LevelExamAttempts();
+        saves.add(
+          _store.saveLevelExamAttempts(exam.id, const LevelExamAttempts()),
+        );
+      }
+    }
+    return saves;
   }
 
   String? savedWriting(String examId, String taskId) =>
@@ -265,19 +566,54 @@ class ProgressController extends ChangeNotifier {
   Future<void> saveWriting(String examId, String taskId, String text) =>
       _store.saveWriting(examId, taskId, text);
 
-  /// يسجّل نتيجة الاختبار ويحفظها. الدرس يتحسب مكتمل كان النتيجة ≥ 80%.
-  Future<void> recordQuizResult(Lesson lesson, QuizResult result) async {
-    final previousBest = _bestScores[lesson.id];
-    final newBest = previousBest == null || result.percent > previousBest;
-    final newlyCompleted = result.passed && _completed.add(lesson.id);
-    if (!newBest && !newlyCompleted) return;
+  // ── المفردات ──────────────────────────────────────────────────────────
 
-    if (newBest) _bestScores[lesson.id] = result.percent;
+  /// كلمات المستوى اللي تعلّمهم الطالب (نجح في اختبار مفردات درسهم).
+  List<Word> learnedWords(LevelDefinition level) => [
+    for (final lesson in level.lessons)
+      if (track(lesson, LessonPart.vocabulary).passed) ...lesson.words,
+  ];
+
+  WordReview? wordReview(Word word) => _wordReviews[word.key];
+
+  /// الكلمات المحفوظة في المستوى.
+  int masteredCount(LevelDefinition level) =>
+      learnedWords(level)
+          .where((w) => _wordReviews[w.key]?.isMastered ?? false)
+          .length;
+
+  /// بطاقات المراجعة اليوم: الكلمات اللي وقتها جا، ومن بعد الكلمات الجديدة
+  /// (اللي ما تراجعتش قبل)، [dailyReviewLimit] على الأكثر.
+  List<Word> dueWords(LevelDefinition level) {
+    final t = today;
+    final learned = learnedWords(level);
+    final due =
+        [
+          for (final w in learned)
+            if (_wordReviews[w.key]?.isDue(t) ?? false) w,
+        ]..sort(
+          (a, b) =>
+              _wordReviews[a.key]!.due.compareTo(_wordReviews[b.key]!.due),
+        );
+    final fresh = [
+      for (final w in learned)
+        if (!_wordReviews.containsKey(w.key)) w,
+    ];
+    return [...due, ...fresh].take(dailyReviewLimit).toList();
+  }
+
+  /// يسجّل جواب بطاقة: [remembered] يطلّعها لصندوق أعلى، والنسيان يرجّعها
+  /// للأول.
+  Future<void> recordWordReview(Word word, {required bool remembered}) async {
+    final t = today;
+    final current = _wordReviews[word.key] ?? WordReview.fresh(t);
+    _wordReviews[word.key] = remembered
+        ? current.remembered(t)
+        : current.forgotten(t);
     notifyListeners();
-    await Future.wait([
-      if (newBest) _store.saveBestScore(lesson.id, result.percent),
-      if (newlyCompleted) _store.saveCompleted(_completed),
-    ]);
+    await _store.saveWordReviews({
+      for (final e in _wordReviews.entries) e.key: e.value.toJson(),
+    });
   }
 }
 

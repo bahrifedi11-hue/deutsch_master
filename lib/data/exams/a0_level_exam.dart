@@ -13,10 +13,11 @@ const _pronouns = 'a0-08-pronouns';
 const _seinHaben = 'a0-09-sein-haben';
 const _wQuestions = 'a0-10-w-questions';
 
-/// الامتحان الشامل لمستوى A0. محتوى أصلي، والأسماء والأماكن خيالية.
+/// الامتحان الشامل 1 لمستوى A0. محتوى أصلي، والأسماء والأماكن خيالية.
 const a0LevelExam = LevelExam(
   id: 'a0-level-exam',
   levelCode: 'A0',
+  number: 1,
   sections: [
     // ── Grammatik & Wortschatz ──────────────────────────────────────────
     GrammarSection(

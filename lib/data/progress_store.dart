@@ -4,37 +4,89 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/exam.dart';
 
-/// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة، أحسن نتيجة في كل اختبار،
-/// نتائج الامتحانات التدريبية، ونصوص الكتابة.
+/// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة، حالة اختبارات كل درس،
+/// نتائج الامتحانات ومحاولاتها، نصوص الكتابة، ومراجعة الكلمات.
 class ProgressStore {
   ProgressStore._(this._prefs);
 
   static const _completedKey = 'progress.completed_lessons';
+  static const _completedOnKey = 'progress.completed_on';
   static const _scorePrefix = 'progress.best_score.';
+  static const _trackPrefix = 'lesson.track.';
+  static const _levelStartedKey = 'progress.level_started';
   static const _examResultPrefix = 'exams.last_result.';
   static const _bestExamResultPrefix = 'exams.best_result.';
+  static const _levelAttemptsPrefix = 'exams.level_attempts.';
   static const _writingPrefix = 'exams.writing.';
   static const _passedLevelsKey = 'progress.passed_level_exams';
+  static const _wordReviewsKey = 'vocab.reviews';
 
   final SharedPreferences _prefs;
 
   static Future<ProgressStore> open() async =>
       ProgressStore._(await SharedPreferences.getInstance());
 
+  // ── JSON ──────────────────────────────────────────────────────────────
+
+  Map<String, Object?>? _readJson(String key) {
+    final raw = _prefs.getString(key);
+    if (raw == null) return null;
+    try {
+      return (jsonDecode(raw) as Map).cast<String, Object?>();
+    } on Object {
+      // بيانات مكسورة: نتجاهلوها.
+      return null;
+    }
+  }
+
+  Future<void> _writeJson(String key, Object value) =>
+      _prefs.setString(key, jsonEncode(value));
+
+  /// كل المفاتيح اللي تبدا بـ [prefix]، بلا الـ prefix.
+  Map<String, Map<String, Object?>> _readAll(String prefix) => {
+    for (final key in _prefs.getKeys())
+      if (key.startsWith(prefix)) key.substring(prefix.length): ?_readJson(key),
+  };
+
+  // ── الدروس ────────────────────────────────────────────────────────────
+
   Set<String> loadCompleted() =>
       (_prefs.getStringList(_completedKey) ?? const []).toSet();
-
-  /// أحسن نسبة (0–100) في اختبار الدرس، أو null كان ما تعدّاش.
-  int? loadBestScore(String lessonId) =>
-      _prefs.getInt('$_scorePrefix$lessonId');
 
   Future<void> saveCompleted(Set<String> ids) =>
       _prefs.setStringList(_completedKey, ids.toList()..sort());
 
-  Future<void> saveBestScore(String lessonId, int percent) =>
-      _prefs.setInt('$_scorePrefix$lessonId', percent);
+  /// يوم إكمال كل درس (`2026-12-03`)، للحدّ اليومي.
+  Map<String, String> loadCompletedOn() => {
+    for (final e in (_readJson(_completedOnKey) ?? const {}).entries)
+      e.key: '${e.value}',
+  };
 
-  /// رموز المستويات اللي نجح الطالب في امتحانها الشامل (مرة على الأقل).
+  Future<void> saveCompletedOn(Map<String, String> days) =>
+      _writeJson(_completedOnKey, days);
+
+  /// أحسن نسبة (0–100) في اختبار الدرس بالقواعد القديمة، أو null.
+  int? loadBestScore(String lessonId) =>
+      _prefs.getInt('$_scorePrefix$lessonId');
+
+  /// حالة اختبارات الدروس، بالمفتاح `<lessonId>.<part>`.
+  Map<String, Map<String, Object?>> loadTracks() => _readAll(_trackPrefix);
+
+  Future<void> saveTrack(String key, Map<String, Object?> json) =>
+      _writeJson('$_trackPrefix$key', json);
+
+  /// أول يوم في كل مستوى، لهدف المدة.
+  Map<String, String> loadLevelStarts() => {
+    for (final e in (_readJson(_levelStartedKey) ?? const {}).entries)
+      e.key: '${e.value}',
+  };
+
+  Future<void> saveLevelStarts(Map<String, String> days) =>
+      _writeJson(_levelStartedKey, days);
+
+  // ── الامتحانات ────────────────────────────────────────────────────────
+
+  /// رموز المستويات اللي نجح فيها الطالب (ما يتنحّاش).
   Set<String> loadPassedLevels() =>
       (_prefs.getStringList(_passedLevelsKey) ?? const []).toSet();
 
@@ -50,30 +102,43 @@ class ProgressStore {
 
   Map<String, ExamResult> _loadResults(String prefix) {
     final results = <String, ExamResult>{};
-    for (final key in _prefs.getKeys()) {
-      if (!key.startsWith(prefix)) continue;
-      final raw = _prefs.getString(key);
-      if (raw == null) continue;
+    _readAll(prefix).forEach((id, json) {
       try {
-        results[key.substring(prefix.length)] = ExamResult.fromJson(
-          (jsonDecode(raw) as Map).cast<String, Object?>(),
-        );
+        results[id] = ExamResult.fromJson(json);
       } on Object {
         // بيانات قديمة ولا مكسورة: نتجاهلوها.
       }
-    }
+    });
     return results;
   }
 
-  Future<void> saveExamResult(String examId, ExamResult result) => _prefs
-      .setString('$_examResultPrefix$examId', jsonEncode(result.toJson()));
+  Future<void> saveExamResult(String examId, ExamResult result) =>
+      _writeJson('$_examResultPrefix$examId', result.toJson());
 
-  Future<void> saveBestExamResult(String examId, ExamResult result) => _prefs
-      .setString('$_bestExamResultPrefix$examId', jsonEncode(result.toJson()));
+  Future<void> saveBestExamResult(String examId, ExamResult result) =>
+      _writeJson('$_bestExamResultPrefix$examId', result.toJson());
+
+  Map<String, LevelExamAttempts> loadLevelExamAttempts() => {
+    for (final e in _readAll(_levelAttemptsPrefix).entries)
+      e.key: LevelExamAttempts.fromJson(e.value),
+  };
+
+  Future<void> saveLevelExamAttempts(String examId, LevelExamAttempts a) =>
+      _writeJson('$_levelAttemptsPrefix$examId', a.toJson());
 
   String? loadWriting(String examId, String taskId) =>
       _prefs.getString('$_writingPrefix$examId.$taskId');
 
   Future<void> saveWriting(String examId, String taskId, String text) =>
       _prefs.setString('$_writingPrefix$examId.$taskId', text);
+
+  // ── المفردات ──────────────────────────────────────────────────────────
+
+  Map<String, Map<String, Object?>> loadWordReviews() => {
+    for (final e in (_readJson(_wordReviewsKey) ?? const {}).entries)
+      if (e.value is Map) e.key: (e.value! as Map).cast<String, Object?>(),
+  };
+
+  Future<void> saveWordReviews(Map<String, Object> json) =>
+      _writeJson(_wordReviewsKey, json);
 }

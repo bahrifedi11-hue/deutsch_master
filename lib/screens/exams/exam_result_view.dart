@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../models/exam.dart';
-import '../../models/lesson.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
@@ -27,6 +26,8 @@ class ExamResultView extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
     final exam = this.exam;
     final isLevelExam = exam is LevelExam;
+    final canRetry =
+        exam is! LevelExam || ProgressScope.of(context).canTakeLevelExam(exam);
 
     return StepLayout(
       header: 'النتيجة',
@@ -34,11 +35,13 @@ class ExamResultView extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          StepButton(
-            label: isLevelExam ? 'أعد الامتحان' : 'أعد التدريب',
-            onPressed: onRetry,
-          ),
-          const SizedBox(height: 8),
+          if (canRetry) ...[
+            StepButton(
+              label: isLevelExam ? 'أعد الامتحان' : 'أعد التدريب',
+              onPressed: onRetry,
+            ),
+            const SizedBox(height: 8),
+          ],
           OutlinedButton(
             onPressed: () => Navigator.of(context).pop(),
             style: OutlinedButton.styleFrom(
@@ -52,7 +55,7 @@ class ExamResultView extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (exam is LevelExam) ...[
-            _LevelVerdict(exam: exam, result: result),
+            _LevelVerdict(result: result),
             // النصيحة قبل الجدول باش الطالب يقراها من غير ما يسكرول.
             _Guidance(exam: exam, result: result),
           ] else
@@ -75,8 +78,10 @@ class ExamResultView extends StatelessWidget {
           if (exam is LevelExam) ...[
             const SizedBox(height: 12),
             Text(
-              'النجاح: ${exam.minTotalPercent}% على الأقل في المجموع، '
-              'و$examPassPercent% على الأقل في كل قسم.',
+              'النجاح في الامتحان: ${exam.minTotalPercent}% على الأقل في '
+              'المجموع. النجاح في المستوى: معدّل $levelAveragePercent% على '
+              'الأقل في الامتحانات الشاملة، دون امتحان تحت '
+              '$levelExamPassPercent%.',
               style: textTheme.bodySmall,
             ),
           ] else if (exam.sections.any((s) => !s.isScored)) ...[
@@ -100,7 +105,12 @@ class ExamResultView extends StatelessWidget {
 
     final Widget trailing;
     if (score != null) {
-      final color = score.passed ? AppColors.success : AppColors.error;
+      final sectionRule = exam.minSectionPercent > 0;
+      final color = !sectionRule
+          ? AppColors.primary
+          : score.passed
+          ? AppColors.success
+          : AppColors.error;
       trailing = Row(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -116,12 +126,14 @@ class ExamResultView extends StatelessWidget {
             textDirection: TextDirection.ltr,
             style: textTheme.titleMedium?.copyWith(color: color),
           ),
-          const SizedBox(width: 6),
-          Icon(
-            score.passed ? Icons.check_circle : Icons.cancel,
-            color: color,
-            size: 20,
-          ),
+          if (sectionRule) ...[
+            const SizedBox(width: 6),
+            Icon(
+              score.passed ? Icons.check_circle : Icons.cancel,
+              color: color,
+              size: 20,
+            ),
+          ],
         ],
       );
     } else {
@@ -197,12 +209,10 @@ class _PracticeVerdict extends StatelessWidget {
   }
 }
 
-/// العنوان الكبير في الامتحان الشامل: متفوّق / ناجح / يحتاج مراجعة / يعيد
-/// المستوى.
+/// العنوان الكبير في الامتحان الشامل: متفوّق / ناجح / مقبول / غير ناجح.
 class _LevelVerdict extends StatelessWidget {
-  const _LevelVerdict({required this.exam, required this.result});
+  const _LevelVerdict({required this.result});
 
-  final LevelExam exam;
   final ExamResult result;
 
   @override
@@ -218,11 +228,11 @@ class _LevelVerdict extends StatelessWidget {
         Icons.emoji_events_outlined,
         AppColors.success,
       ),
-      LevelExamGuidance.needsReview => (
-        Icons.menu_book_outlined,
+      LevelExamGuidance.acceptable => (
+        Icons.check_circle_outline,
         AppColors.secondary,
       ),
-      LevelExamGuidance.repeatLevel => (Icons.replay, AppColors.error),
+      LevelExamGuidance.failed => (Icons.replay, AppColors.error),
     };
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -252,7 +262,8 @@ class _LevelVerdict extends StatelessWidget {
   }
 }
 
-/// ماذا يفعل الطالب بعد الامتحان الشامل.
+/// ماذا يفعل الطالب بعد امتحان شامل: المحاولات الباقية، وضعو في المستوى،
+/// والدروس اللي يرجعلها بعد 3 رسوبات.
 class _Guidance extends StatelessWidget {
   const _Guidance({required this.exam, required this.result});
 
@@ -263,41 +274,38 @@ class _Guidance extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
-    final level = progress.levelDefinitions
-        .where((l) => l.code == exam.levelCode)
-        .firstOrNull;
-    final lessons = level?.lessons ?? const <Lesson>[];
-    final i = progress.levelDefinitions.indexWhere(
-      (l) => l.code == exam.levelCode,
-    );
-    final nextCode = i != -1 && i + 1 < progress.levelDefinitions.length
-        ? progress.levelDefinitions[i + 1].code
+    final levels = progress.levelDefinitions;
+    final i = levels.indexWhere((l) => l.code == exam.levelCode);
+    final level = i == -1 ? null : levels[i];
+    final nextCode = i != -1 && i + 1 < levels.length
+        ? levels[i + 1].code
         : null;
     final code = GermanText.isolate(exam.levelCode);
+    final standing = level == null ? null : progress.levelStanding(level);
+    final levelPassed = progress.isLevelPassed(exam.levelCode);
+    final review = progress.pendingReview(exam);
+    final left = progress.attemptsLeft(exam);
 
     final guidance = LevelExamGuidance.of(result);
     final String message = switch (guidance) {
-      LevelExamGuidance.excellent =>
-        'نتيجة ممتازة! أتقنت مستوى $code، وأنت جاهز للمستوى التالي.',
-      LevelExamGuidance.passed =>
-        'أحسنت! نجحت في مستوى $code. راجع الأسئلة التي أخطأت فيها متى شئت.',
-      LevelExamGuidance.needsReview =>
-        'أنت قريب من النجاح. راجع هذه الدروس ثم أعد الامتحان:',
-      LevelExamGuidance.repeatLevel =>
-        'ننصحك بإعادة دروس مستوى $code من البداية بهدوء، ثم إعادة الامتحان. '
-            'تقدّمك في الدروس محفوظ.',
+      LevelExamGuidance.excellent => 'نتيجة ممتازة! أتقنت محتوى هذا الامتحان.',
+      LevelExamGuidance.passed => 'أحسنت! نجحت في هذا الامتحان.',
+      LevelExamGuidance.acceptable =>
+        'نجحت في هذا الامتحان، لكن نتيجتك تحت المعدّل المطلوب '
+            '($levelAveragePercent%). يمكنك إعادته لرفع معدّلك.',
+      LevelExamGuidance.failed when review.isNotEmpty =>
+        'استنفدت المحاولات الثلاث. راجع هذه الدروس (الشرح والتمارين '
+            'والاختبارين)، ثم تحصل على $maxExamAttempts محاولات جديدة:',
+      LevelExamGuidance.failed =>
+        'تحتاج إلى $levelExamPassPercent% على الأقل. بقيت لك $left من '
+            '$maxExamAttempts محاولات.',
     };
-
-    // دروس الأسئلة الغالطة، بترتيبها في المستوى.
-    final weak = guidance == LevelExamGuidance.needsReview
-        ? lessons.where((l) => result.weakLessonIds.contains(l.id)).toList()
-        : const <Lesson>[];
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: 16),
-        if (result.passed && nextCode != null)
+        if (levelPassed && nextCode != null)
           Card(
             key: const ValueKey('next-level-unlocked'),
             color: AppColors.successSoft,
@@ -309,8 +317,9 @@ class _Guidance extends StatelessWidget {
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
-                      'فُتح مستوى ${GermanText.isolate(nextCode)} في «تعلّم»، '
-                      'وفُتحت امتحاناته التدريبية في «امتحانات».',
+                      'نجحت في مستوى $code! فُتح مستوى '
+                      '${GermanText.isolate(nextCode)} في «تعلّم»، وفُتحت '
+                      'امتحاناته التدريبية في «امتحانات».',
                       style: textTheme.bodyMedium,
                     ),
                   ),
@@ -319,8 +328,22 @@ class _Guidance extends StatelessWidget {
             ),
           ),
         const SizedBox(height: 8),
-        Text(message, style: textTheme.bodyLarge),
-        for (final lesson in weak) ...[
+        Text(
+          message,
+          key: const ValueKey('exam-guidance'),
+          style: textTheme.bodyLarge,
+        ),
+        if (standing != null && !levelPassed) ...[
+          const SizedBox(height: 8),
+          Text(
+            'في مستوى $code: نجحت في ${standing.passedCount} من '
+            '${standing.available} امتحانات جاهزة، والمعدّل '
+            '${standing.average ?? 0}% (المطلوب $levelAveragePercent%).',
+            key: const ValueKey('level-standing'),
+            style: textTheme.bodyMedium,
+          ),
+        ],
+        for (final lesson in review) ...[
           const SizedBox(height: 8),
           Card(
             key: ValueKey('review-${lesson.id}'),
@@ -331,7 +354,7 @@ class _Guidance extends StatelessWidget {
                 color: AppColors.primary,
               ),
               title: Text(
-                'الدرس ${lessons.indexOf(lesson) + 1}: ${lesson.titleArabic}',
+                'الدرس ${progress.lessonNumber(lesson)}: ${lesson.titleArabic}',
               ),
               subtitle: GermanText(lesson.titleGerman),
               trailing: const Icon(Icons.chevron_right),

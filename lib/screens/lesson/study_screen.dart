@@ -1,0 +1,431 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../data/lesson_exercises.dart';
+import '../../models/exercise.dart';
+import '../../models/lesson.dart';
+import '../../models/word.dart';
+import '../../state/progress_controller.dart';
+import '../../theme/app_colors.dart';
+import '../../widgets/german_text.dart';
+import '../../widgets/speak_button.dart';
+import '../../widgets/step_layout.dart';
+import 'exercise_view.dart';
+
+sealed class _Step {
+  const _Step();
+}
+
+class _SectionStep extends _Step {
+  const _SectionStep(this.section, this.number, this.total);
+  final ExplanationSection section;
+  final int number;
+  final int total;
+}
+
+class _ExamplesStep extends _Step {
+  const _ExamplesStep(this.examples);
+  final List<Phrase> examples;
+}
+
+class _WordsStep extends _Step {
+  const _WordsStep(this.words);
+  final List<Word> words;
+}
+
+class _IntroStep extends _Step {
+  const _IntroStep(this.title, this.message);
+  final String title;
+  final String message;
+}
+
+class _ExerciseStep extends _Step {
+  const _ExerciseStep(this.exercise, this.header);
+  final Exercise exercise;
+  final String header;
+}
+
+/// مرحلة تعلّم في الدرس: الشرح والتمارين، ولا كلمات الدرس وتمارينها، ولا
+/// تمارين الدعم. التمارين الكل بالتفسير بعد كل جواب. في الآخر تتسجّل
+/// المرحلة ويرجع الطالب للدرس.
+class StudyScreen extends StatefulWidget {
+  const StudyScreen._({
+    required this.title,
+    required this._steps,
+    required this.finishLabel,
+    required this.onFinished,
+  });
+
+  final String title;
+  final List<_Step> _steps;
+  final String finishLabel;
+  final Future<void> Function(ProgressController progress) onFinished;
+
+  /// الشرح والتمارين ([LessonPart.grammar]) ولا الكلمات وتمارينها.
+  static Future<void> openStudy(
+    BuildContext context,
+    Lesson lesson,
+    LessonPart part, {
+    bool replace = false,
+  }) {
+    final exercises = LessonExercises.practice(lesson, part);
+    final steps = <_Step>[
+      if (part == LessonPart.grammar) ...[
+        for (var i = 0; i < lesson.sections.length; i++)
+          _SectionStep(lesson.sections[i], i + 1, lesson.sections.length),
+        if (lesson.examples.isNotEmpty) _ExamplesStep(lesson.examples),
+      ] else
+        _WordsStep(lesson.words),
+      for (var i = 0; i < exercises.length; i++)
+        _ExerciseStep(exercises[i], 'تمرين · ${i + 1} من ${exercises.length}'),
+    ];
+    return _open(
+      context,
+      replace: replace,
+      screen: StudyScreen._(
+        title: lesson.titleArabic,
+        steps: steps,
+        finishLabel: part == LessonPart.grammar
+            ? 'انتهيت من الشرح والتمارين'
+            : 'انتهيت من كلمات الدرس',
+        onFinished: (p) => p.recordStudy(lesson, part),
+      ),
+    );
+  }
+
+  /// تمارين الدعم على النقاط اللي غلط فيها في آخر محاولة.
+  static Future<void> openSupport(
+    BuildContext context,
+    Lesson lesson,
+    LessonPart part, {
+    bool replace = false,
+  }) {
+    final topics = ProgressScope.of(context).track(lesson, part).weakTopics;
+    final exercises = LessonExercises.support(lesson, part, topics);
+    return _open(
+      context,
+      replace: replace,
+      screen: StudyScreen._(
+        title: lesson.titleArabic,
+        steps: [
+          _IntroStep(
+            'تمارين الدعم',
+            part == LessonPart.grammar
+                ? 'قبل المحاولة التالية، تدرّب على النقاط التي أخطأت فيها. '
+                      'بعد كل إجابة ستجد شرح القاعدة.'
+                : 'قبل المحاولة التالية، تدرّب على الكلمات التي أخطأت فيها. '
+                      'بعد كل إجابة ستجد المعنى والقاعدة.',
+          ),
+          for (var i = 0; i < exercises.length; i++)
+            _ExerciseStep(
+              exercises[i],
+              'دعم · ${i + 1} من ${exercises.length}',
+            ),
+        ],
+        finishLabel: 'انتهيت من تمارين الدعم',
+        onFinished: (p) => p.recordSupport(lesson, part),
+      ),
+    );
+  }
+
+  static Future<void> _open(
+    BuildContext context, {
+    required bool replace,
+    required Widget screen,
+  }) {
+    final route = MaterialPageRoute<void>(builder: (_) => screen);
+    final navigator = Navigator.of(context);
+    return replace ? navigator.pushReplacement(route) : navigator.push(route);
+  }
+
+  @override
+  State<StudyScreen> createState() => _StudyScreenState();
+}
+
+class _StudyScreenState extends State<StudyScreen> {
+  int _index = 0;
+
+  bool get _isLast => _index == widget._steps.length - 1;
+
+  Future<void> _next() async {
+    if (!_isLast) {
+      setState(() => _index++);
+      return;
+    }
+    final navigator = Navigator.of(context);
+    await widget.onFinished(ProgressScope.of(context));
+    if (mounted) navigator.pop();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final step = widget._steps[_index];
+    final buttonLabel = _isLast ? widget.finishLabel : 'التالي';
+    return Scaffold(
+      appBar: AppBar(
+        leading: IconButton(
+          icon: const Icon(Icons.close),
+          tooltip: 'إغلاق',
+          onPressed: () => Navigator.of(context).pop(),
+        ),
+        title: Text(widget.title),
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(6),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(4),
+              child: LinearProgressIndicator(
+                value: _index / widget._steps.length,
+                minHeight: 6,
+              ),
+            ),
+          ),
+        ),
+      ),
+      body: switch (step) {
+        _SectionStep(:final section, :final number, :final total) => StepLayout(
+          key: ValueKey('study-$_index'),
+          header: 'الشرح · $number من $total',
+          bottom: StepButton(label: buttonLabel, onPressed: _next),
+          child: SectionView(section: section),
+        ),
+        _ExamplesStep(:final examples) => StepLayout(
+          key: ValueKey('study-$_index'),
+          header: 'أمثلة',
+          bottom: StepButton(
+            label: _isLast ? buttonLabel : 'ابدأ التمارين',
+            onPressed: _next,
+          ),
+          child: _ExamplesView(examples: examples),
+        ),
+        _WordsStep(:final words) => StepLayout(
+          key: ValueKey('study-$_index'),
+          header: 'كلمات الدرس · ${words.length} كلمة',
+          bottom: StepButton(
+            label: _isLast ? buttonLabel : 'ابدأ التمارين',
+            onPressed: _next,
+          ),
+          child: _WordsView(words: words),
+        ),
+        _IntroStep(:final title, :final message) => StepLayout(
+          key: ValueKey('study-$_index'),
+          header: title,
+          bottom: StepButton(label: 'ابدأ', onPressed: _next),
+          child: Column(
+            children: [
+              const SizedBox(height: 32),
+              const CircleAvatar(
+                radius: 44,
+                backgroundColor: AppColors.secondarySoft,
+                child: Icon(
+                  Icons.fitness_center,
+                  size: 40,
+                  color: AppColors.secondary,
+                ),
+              ),
+              const SizedBox(height: 20),
+              Text(title, style: Theme.of(context).textTheme.headlineSmall),
+              const SizedBox(height: 10),
+              Text(
+                message,
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.bodyLarge
+                    ?.copyWith(height: 1.6),
+              ),
+            ],
+          ),
+        ),
+        _ExerciseStep(:final exercise, :final header) => ExerciseView(
+          key: ValueKey('study-$_index'),
+          exercise: exercise,
+          header: header,
+          showExplanation: true,
+          onDone: (_) => _next(),
+        ),
+      },
+    );
+  }
+}
+
+/// فقرة من الشرح بجدولها.
+class SectionView extends StatelessWidget {
+  const SectionView({super.key, required this.section});
+
+  final ExplanationSection section;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        MixedText(section.title, style: textTheme.headlineSmall),
+        const SizedBox(height: 14),
+        MixedText(
+          section.body,
+          style: textTheme.bodyLarge?.copyWith(
+            height: 1.7,
+            color: AppColors.textPrimary,
+          ),
+        ),
+        if (section.phrases.isNotEmpty) ...[
+          const SizedBox(height: 18),
+          for (final phrase in section.phrases) ...[
+            _PhraseCard(phrase: phrase),
+            const SizedBox(height: 10),
+          ],
+        ],
+      ],
+    );
+  }
+}
+
+class _ExamplesView extends StatelessWidget {
+  const _ExamplesView({required this.examples});
+
+  final List<Phrase> examples;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          'اقرأ كل جملة بالألمانية، ثم انظر إلى ترجمتها.',
+          style: Theme.of(context).textTheme.bodyMedium,
+        ),
+        const SizedBox(height: 14),
+        for (final phrase in examples) ...[
+          _PhraseCard(phrase: phrase),
+          const SizedBox(height: 10),
+        ],
+      ],
+    );
+  }
+}
+
+class _WordsView extends StatelessWidget {
+  const _WordsView({required this.words});
+
+  final List<Word> words;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          'استمع إلى كل كلمة واقرأ معناها ومثالها. احفظ الأسماء مع أداتها '
+          'وجمعها.',
+          style: Theme.of(context).textTheme.bodyMedium,
+        ),
+        const SizedBox(height: 14),
+        for (final word in words) WordCard(word: word),
+      ],
+    );
+  }
+}
+
+/// بطاقة كلمة: الكلمة بأداتها، الجمع، المعنى، المثال، والصوت.
+class WordCard extends StatelessWidget {
+  const WordCard({super.key, required this.word, this.trailing});
+
+  final Word word;
+
+  /// مثلاً علامة «محفوظة» في قائمة كلمات المستوى.
+  final Widget? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Card(
+      key: ValueKey('word-${word.key}'),
+      margin: const EdgeInsetsDirectional.only(bottom: 10),
+      child: Padding(
+        padding: const EdgeInsetsDirectional.fromSTEB(14, 10, 6, 12),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  GermanText(
+                    word.display,
+                    style: textTheme.titleLarge?.copyWith(
+                      color: AppColors.primary,
+                    ),
+                  ),
+                  if (word.isNoun)
+                    MixedText(
+                      word.hasPlural
+                          ? 'الجمع: [[${word.pluralDisplay}]]'
+                          : 'لا يُجمع عادةً',
+                      style: textTheme.bodySmall,
+                    ),
+                  const SizedBox(height: 4),
+                  Text(word.arabic, style: textTheme.titleMedium),
+                  const SizedBox(height: 6),
+                  GermanText(word.example, style: textTheme.bodyMedium),
+                  Text(
+                    word.exampleArabic,
+                    style: textTheme.bodySmall?.copyWith(
+                      color: AppColors.textSecondary,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            Column(
+              children: [
+                SpeakButton(text: word.display),
+                ?trailing,
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _PhraseCard extends StatelessWidget {
+  const _PhraseCard({required this.phrase});
+
+  final Phrase phrase;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(14),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            GermanText(
+              phrase.german,
+              style: textTheme.titleLarge?.copyWith(color: AppColors.primary),
+            ),
+            if (phrase.hint != null) ...[
+              const SizedBox(height: 2),
+              Text(
+                'النطق: ${phrase.hint}',
+                style: textTheme.bodySmall?.copyWith(
+                  color: AppColors.secondary,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+            ],
+            const SizedBox(height: 6),
+            MixedText(
+              phrase.arabic,
+              style: textTheme.bodyMedium,
+              germanStyle: const TextStyle(fontWeight: FontWeight.w700),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

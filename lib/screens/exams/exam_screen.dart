@@ -151,14 +151,24 @@ class _ExamScreenState extends State<ExamScreen> {
   }
 
   void _finishExam() {
-    final weak = <String>{
-      for (final s in _exam.sections)
-        for (final q in s.questions)
-          if (q.lessonId != null && !q.isCorrect(_answers[q.id])) q.lessonId!,
-    };
+    final weak = <String>{};
+    final lessonScores = <String, LessonScore>{};
+    for (final s in _exam.sections) {
+      for (final q in s.questions) {
+        final id = q.lessonId;
+        if (id == null) continue;
+        final right = q.isCorrect(_answers[q.id]);
+        if (!right) weak.add(id);
+        lessonScores[id] =
+            (lessonScores[id] ?? const LessonScore(0, 0)) +
+            LessonScore(right ? 1 : 0, 1);
+      }
+    }
     final result = ExamResult(
       minTotalPercent: _exam.minTotalPercent,
+      minSectionPercent: _exam.minSectionPercent,
       weakLessonIds: weak.toList(),
+      lessonScores: lessonScores,
       scores: [
         for (final s in _exam.sections)
           if (s.isScored)
@@ -294,18 +304,26 @@ class _ExamScreenState extends State<ExamScreen> {
   Widget _buildOverview() {
     final textTheme = Theme.of(context).textTheme;
     final last = ProgressScope.of(context).examResult(_exam.id);
-    final isLevelExam = _exam is LevelExam;
+    final progress = ProgressScope.of(context);
+    final exam = _exam;
+    final isLevelExam = exam is LevelExam;
+    final canStart = exam is! LevelExam || progress.canTakeLevelExam(exam);
     final sections = _exam.sections;
     final rules = [
       'لكل قسم وقت محدّد، وعند انتهائه يُسلَّم القسم تلقائياً.',
       if (sections.any((s) => s is ListeningSection))
         'في الاستماع يمكنك تشغيل كل تسجيل مرتين فقط.',
-      if (_exam.minTotalPercent > 0)
-        'تنجح إذا حصلت على ${_exam.minTotalPercent}% على الأقل في المجموع، '
-            'و$examPassPercent% على الأقل في كل قسم.'
-      else
+      if (isLevelExam) ...[
+        'تنجح في هذا الامتحان إذا حصلت على $levelExamPassPercent% على الأقل '
+            'في المجموع.',
+        'تنجح في المستوى بمعدّل $levelAveragePercent% على الأقل في الامتحانات '
+            'الشاملة، دون أي امتحان تحت $levelExamPassPercent%. عندها يُفتح '
+            'المستوى التالي في «تعلّم» و«امتحانات».',
+        'لكل امتحان $maxExamAttempts محاولات. بعد $maxExamAttempts محاولات '
+            'غير ناجحة تعود إلى الدروس التي أخطأت فيها، ثم تحصل على '
+            '$maxExamAttempts محاولات جديدة.',
+      ] else
         'تنجح إذا حصلت على $examPassPercent% على الأقل في كل قسم يُصحَّح.',
-      if (isLevelExam) 'إذا نجحت يُفتح المستوى التالي في «تعلّم» و«امتحانات».',
       if (sections.any((s) => s is WritingSection))
         'الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.',
     ];
@@ -313,7 +331,7 @@ class _ExamScreenState extends State<ExamScreen> {
       header: isLevelExam ? 'امتحان المستوى' : 'تدريب غير رسمي',
       bottom: StepButton(
         label: isLevelExam ? 'ابدأ الامتحان' : 'ابدأ التدريب',
-        onPressed: _startExam,
+        onPressed: canStart ? _startExam : null,
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -344,6 +362,15 @@ class _ExamScreenState extends State<ExamScreen> {
               ),
             ),
           ),
+          if (exam is LevelExam && !progress.isExamPassed(exam)) ...[
+            const SizedBox(height: 12),
+            Text(
+              'المحاولات المتبقية: ${progress.attemptsLeft(exam)} من '
+              '$maxExamAttempts',
+              key: const ValueKey('exam-attempts-left'),
+              style: textTheme.titleSmall?.copyWith(color: AppColors.primary),
+            ),
+          ],
           if (last != null) ...[
             const SizedBox(height: 12),
             Text(

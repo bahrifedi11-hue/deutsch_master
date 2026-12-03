@@ -1,0 +1,249 @@
+import 'package:deutsch_master/data/course.dart';
+import 'package:deutsch_master/data/lesson_exercises.dart';
+import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
+import 'package:deutsch_master/data/lessons/a0_pronouns.dart';
+import 'package:deutsch_master/data/vocabulary_exercises.dart';
+import 'package:deutsch_master/models/day.dart';
+import 'package:deutsch_master/models/exercise.dart';
+import 'package:deutsch_master/models/word.dart';
+import 'package:deutsch_master/models/word_review.dart';
+import 'package:deutsch_master/state/progress_controller.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'helpers.dart';
+
+Future<void> passVocabulary(ProgressController c, int lessons) async {
+  for (final lesson in Course.levels.first.lessons.take(lessons)) {
+    await c.recordStudy(lesson, LessonPart.vocabulary);
+    await c.recordQuizAttempt(
+      lesson,
+      LessonPart.vocabulary,
+      const QuizResult(correct: 10, total: 10, passPercent: 70),
+    );
+  }
+}
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  final a0 = Course.levels.first;
+
+  group('محتوى دروس A0', () {
+    for (final lesson in a0.lessons) {
+      group(lesson.id, () {
+        test('5 تمارين تعلّم متنوّعة، كلها بتفسير', () {
+          expect(lesson.exercises, hasLength(5));
+          expect(
+            lesson.exercises.map((e) => e.runtimeType).toSet().length,
+            greaterThanOrEqualTo(3),
+          );
+          for (final e in lesson.exercises) {
+            expect(e.explanation, isNotNull);
+          }
+        });
+
+        test('اختبار 5 أسئلة، كل سؤال مربوط بنقطة', () {
+          expect(lesson.quiz, hasLength(5));
+          for (final q in lesson.quiz) {
+            expect(q.topic, isNotNull);
+          }
+        });
+
+        test('15 تمرين دعم مربوطين بقواعد الدرس، بتفسير', () {
+          expect(lesson.support, hasLength(15));
+          for (final e in lesson.support) {
+            expect(e.topic, isNotNull);
+            expect(e.explanation, isNotNull);
+          }
+          final supportTopics = lesson.support.map((e) => e.topic).toList();
+          for (final q in lesson.quiz) {
+            expect(
+              supportTopics.where((t) => t == q.topic).length,
+              greaterThanOrEqualTo(2),
+              reason: 'نقطة ${q.topic} تحتاج تمرينين دعم على الأقل',
+            );
+          }
+        });
+
+        test('أجوبة الخيارات موجودة وما تتكرّرش', () {
+          for (final e in [
+            ...lesson.exercises,
+            ...lesson.quiz,
+            ...lesson.support,
+          ]) {
+            switch (e) {
+              case MultipleChoiceExercise(:final answer, :final distractors):
+              case FillBlankExercise(:final answer, :final distractors):
+              case ListeningExercise(:final answer, :final distractors):
+                expect(distractors, isNot(contains(answer)), reason: answer);
+                expect(distractors.toSet(), hasLength(distractors.length));
+              case WordOrderExercise() || TypingExercise():
+                break;
+            }
+          }
+        });
+
+        test('30 كلمة، والأسماء بأداتها، والمعاني ما تتكرّرش', () {
+          expect(lesson.words, hasLength(30));
+          expect(lesson.words.map((w) => w.key).toSet(), hasLength(30));
+          expect(lesson.words.map((w) => w.arabic).toSet(), hasLength(30));
+          for (final w in lesson.words) {
+            expect(w.example, isNotEmpty);
+            expect(w.exampleArabic, isNotEmpty);
+            if (w.isNoun) expect(w.display, startsWith(w.article!.name));
+          }
+        });
+      });
+    }
+
+    test('A0 فيه 300 كلمة، والمستويات الأخرى هدفها 800', () {
+      expect(a0.words, hasLength(300));
+      expect(a0.wordTarget, 300);
+      for (final level in Course.levels.skip(1)) {
+        expect(level.wordTarget, greaterThanOrEqualTo(800));
+      }
+    });
+  });
+
+  group('تمارين المفردات', () {
+    test('تمارين متنوّعة على كلمات الدرس، كلها بتفسير', () {
+      final practice = VocabularyExercises.practice(a0Alphabet);
+      expect(practice, hasLength(VocabularyExercises.practiceCount));
+      expect(
+        practice.map((e) => e.runtimeType).toSet(),
+        containsAll([
+          MultipleChoiceExercise,
+          TypingExercise,
+          ListeningExercise,
+        ]),
+      );
+      for (final e in practice) {
+        expect(e.explanation, isNotNull);
+      }
+    });
+
+    test('اختبار 10 أسئلة بنجاح 70%، ويتبدّل مع كل محاولة', () {
+      final q0 = VocabularyExercises.quiz(a0Alphabet, 0);
+      final q1 = VocabularyExercises.quiz(a0Alphabet, 1);
+      expect(q0, hasLength(10));
+      expect(LessonPart.vocabulary.passPercent, 70);
+      expect(
+        q0.map((e) => e.topic).toList(),
+        isNot(q1.map((e) => e.topic).toList()),
+      );
+      // نفس المحاولة = نفس الأسئلة.
+      expect(
+        VocabularyExercises.quiz(a0Alphabet, 0).map((e) => e.topic).toList(),
+        q0.map((e) => e.topic).toList(),
+      );
+    });
+
+    test('الدعم على الكلمات الغالطة برك', () {
+      final keys = [a0Alphabet.words[0].key, a0Alphabet.words[1].key];
+      final support = VocabularyExercises.support(a0Alphabet, keys);
+      expect(support.length, greaterThanOrEqualTo(4));
+      expect(
+        support.where((e) => keys.contains(e.topic)).length,
+        greaterThanOrEqualTo(4),
+      );
+    });
+
+    test('السماع ما فيهوش خيارين ينطقو كيف بعضهم (sie / Sie)', () {
+      for (final lesson in [a0Pronouns, ...a0.lessons]) {
+        for (var attempt = 0; attempt < 5; attempt++) {
+          for (final e in VocabularyExercises.quiz(lesson, attempt)) {
+            if (e is! ListeningExercise) continue;
+            final forms = {
+              for (final o in [e.answer, ...e.distractors])
+                TypingExercise.normalize(o),
+            };
+            expect(forms, hasLength(e.distractors.length + 1));
+          }
+        }
+      }
+    });
+
+    test('الدعم في القواعد على النقاط الغالطة', () {
+      final support = LessonExercises.support(
+        a0Alphabet,
+        LessonPart.grammar,
+        const ['vowel-pairs'],
+      );
+      expect(support.length, greaterThanOrEqualTo(5));
+      expect(support.first.topic, 'vowel-pairs');
+    });
+  });
+
+  group('الكتابة', () {
+    test('تقبل الكتابة بلا أداة وبلا أحرف ألمانية خاصة', () {
+      const e = TypingExercise(prompt: 'p', answer: 'grün');
+      expect(e.accepts('grün'), isTrue);
+      expect(e.accepts(' Gruen '), isTrue);
+      expect(e.accepts('gruen.'), isTrue);
+      expect(e.accepts('grau'), isFalse);
+      const n = TypingExercise(prompt: 'p', answer: 'die Straße');
+      expect(n.accepts('Strasse'), isTrue);
+    });
+
+    test('الكلمة: الأداة والجمع', () {
+      const w = Word.noun(
+        Article.der,
+        'Tisch',
+        'Tische',
+        'طاولة',
+        'Der Tisch ist neu.',
+        'الطاولة جديدة.',
+      );
+      expect(w.display, 'der Tisch');
+      expect(w.pluralDisplay, 'die Tische');
+      expect(w.article!.gender, 'اسم مذكّر');
+    });
+  });
+
+  group('المراجعة بالتكرار المتباعد', () {
+    final today = Day.parse('2026-12-03');
+
+    test('التذكّر يأخّر المراجعة، والنسيان يرجّعها غدوة', () {
+      var r = WordReview.fresh(today);
+      expect(r.isDue(today), isTrue);
+      r = r.remembered(today);
+      expect(r.box, 1);
+      expect(r.due, today.addDays(1));
+      r = r.remembered(today.addDays(1));
+      expect(r.due, today.addDays(3));
+      r = r.remembered(today.addDays(3));
+      expect(r.isMastered, isTrue);
+      r = r.forgotten(today.addDays(7));
+      expect(r.box, 0);
+      expect(r.isMastered, isFalse);
+      expect(r.due, today.addDays(8));
+    });
+
+    test('بطاقات اليوم من كلمات الدروس اللي نجح في مفرداتها برك', () async {
+      final c = await makeController();
+      expect(c.dueWords(a0), isEmpty);
+      await passVocabulary(c, 1);
+      expect(c.learnedWords(a0), hasLength(30));
+      expect(c.dueWords(a0), hasLength(ProgressController.dailyReviewLimit));
+    });
+
+    test('الكلمة المحفوظة: 3 مرات تذكّر على أيام مختلفة، ويتحفظ', () async {
+      final c = await makeController();
+      await passVocabulary(c, 1);
+      final word = a0.lessons.first.words.first;
+      expect(c.masteredCount(a0), 0);
+
+      await c.recordWordReview(word, remembered: true);
+      expect(c.dueWords(a0), isNot(contains(word)));
+      testNow = testNow.add(const Duration(days: 1));
+      expect(c.dueWords(a0).first, word);
+      await c.recordWordReview(word, remembered: true);
+      testNow = testNow.add(const Duration(days: 2));
+      await c.recordWordReview(word, remembered: true);
+      expect(c.masteredCount(a0), 1);
+
+      final reloaded = await ProgressController.load(clock: testClock);
+      expect(reloaded.masteredCount(a0), 1);
+      expect(reloaded.wordReview(word)!.box, 3);
+    });
+  });
+}

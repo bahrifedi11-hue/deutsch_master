@@ -275,6 +275,9 @@ sealed class Exam {
 
   /// النسبة الدنيا في المجموع (0 = ما فماش شرط على المجموع).
   int get minTotalPercent => 0;
+
+  /// النسبة الدنيا في كل قسم يتصحّح (0 = ما فماش شرط على الأقسام).
+  int get minSectionPercent => examPassPercent;
 }
 
 /// امتحان تدريبي على شكل امتحان معروف (ÖSD، Goethe، telc).
@@ -295,28 +298,41 @@ class PracticeExam extends Exam {
   String get title => examTitle(format, levelCode, number);
 }
 
-/// الامتحان الشامل لمستوى: يتفتح بعد دروس المستوى، والنجاح فيه يفتح المستوى
-/// اللي بعدو.
+/// عدد الامتحانات الشاملة في آخر كل مستوى.
+const levelExamsPerLevel = 10;
+
+/// النسبة الدنيا في كل امتحان شامل: تحتها المحاولة راسبة.
+const levelExamPassPercent = 70;
+
+/// المعدّل الأدنى في الامتحانات الشاملة باش المستوى ينجح.
+const levelAveragePercent = 80;
+
+/// امتحان شامل لمستوى (رقم [number] من [levelExamsPerLevel]): يتفتح بعد
+/// دروس المستوى. المستوى ينجح بمعدّل [levelAveragePercent]% وما فماش
+/// امتحان تحت [levelExamPassPercent]%.
 class LevelExam extends Exam {
   const LevelExam({
     required super.id,
     required this.levelCode,
+    required this.number,
     required super.sections,
   });
 
   final String levelCode;
-
-  /// النجاح: [levelExamTotalPercent]% في المجموع و[examPassPercent]% في كل
-  /// قسم.
-  @override
-  int get minTotalPercent => levelExamTotalPercent;
+  final int number;
 
   @override
-  String get title => 'الامتحان الشامل لمستوى [[$levelCode]]';
+  int get minTotalPercent => levelExamPassPercent;
+
+  @override
+  int get minSectionPercent => 0;
+
+  @override
+  String get title => levelExamTitle(levelCode, number);
 }
 
-/// النسبة الدنيا في مجموع الامتحان الشامل.
-const levelExamTotalPercent = 70;
+String levelExamTitle(String levelCode, int number) =>
+    'الامتحان الشامل $number لمستوى [[$levelCode]]';
 
 String examTitle(ExamFormat format, String levelCode, int number) =>
     'تدريب بصيغة [[${format.label} $levelCode]] – امتحان $number';
@@ -337,7 +353,9 @@ class SectionScore {
   /// بالتقريب للأسفل، باش النسبة المعروضة ما تفوتش النتيجة الحقيقية.
   int get percent => max == 0 ? 0 : score * 100 ~/ max;
 
-  bool get passed => score * 100 >= examPassPercent * max;
+  bool get passed => reaches(examPassPercent);
+
+  bool reaches(int minPercent) => score * 100 >= minPercent * max;
 
   Map<String, Object> toJson() => {
     'kind': kind.name,
@@ -352,23 +370,40 @@ class SectionScore {
   );
 }
 
+/// نقاط درس واحد في امتحان شامل.
+class LessonScore {
+  const LessonScore(this.correct, this.total);
+
+  final int correct;
+  final int total;
+
+  LessonScore operator +(LessonScore other) =>
+      LessonScore(correct + other.correct, total + other.total);
+}
+
 /// نتيجة محاولة: نقاط الأقسام اللي تتصحّح.
 class ExamResult {
   const ExamResult({
     required this.scores,
     required this.finishedAt,
     this.minTotalPercent = 0,
+    this.minSectionPercent = examPassPercent,
     this.weakLessonIds = const [],
+    this.lessonScores = const {},
   });
 
   final List<SectionScore> scores;
   final DateTime finishedAt;
 
-  /// شرط المجموع وقت المحاولة (من [Exam.minTotalPercent]).
+  /// شروط النجاح وقت المحاولة (من [Exam]).
   final int minTotalPercent;
+  final int minSectionPercent;
 
   /// الدروس اللي غلط الطالب في أسئلتها (بلا تكرار).
   final List<String> weakLessonIds;
+
+  /// النقاط حسب الدرس (في الامتحان الشامل).
+  final Map<String, LessonScore> lessonScores;
 
   int get total => scores.fold(0, (sum, s) => sum + s.score);
   int get max => scores.fold(0, (sum, s) => sum + s.max);
@@ -376,11 +411,11 @@ class ExamResult {
   /// بالتقريب للأسفل: 69.9% تتعرض 69% وما تنجحش.
   int get percent => max == 0 ? 0 : total * 100 ~/ max;
 
-  /// النجاح: [examPassPercent]% على الأقل في كل قسم، و[minTotalPercent]% في
-  /// المجموع.
+  /// النجاح: [minSectionPercent]% على الأقل في كل قسم، و[minTotalPercent]%
+  /// في المجموع.
   bool get passed =>
       scores.isNotEmpty &&
-      scores.every((s) => s.passed) &&
+      scores.every((s) => s.reaches(minSectionPercent)) &&
       total * 100 >= minTotalPercent * max;
 
   /// أحسن من [other]: النجاح يغلب الرسوب، ومن بعد النسبة الأعلى.
@@ -391,7 +426,12 @@ class ExamResult {
     'scores': [for (final s in scores) s.toJson()],
     'finishedAt': finishedAt.toIso8601String(),
     'minTotalPercent': minTotalPercent,
+    'minSectionPercent': minSectionPercent,
     'weakLessonIds': weakLessonIds,
+    'lessonScores': {
+      for (final e in lessonScores.entries)
+        e.key: [e.value.correct, e.value.total],
+    },
   };
 
   static ExamResult fromJson(Map<String, Object?> json) => ExamResult(
@@ -401,35 +441,117 @@ class ExamResult {
     ],
     finishedAt: DateTime.parse(json['finishedAt']! as String),
     minTotalPercent: (json['minTotalPercent'] as int?) ?? 0,
+    // النتائج القديمة كانت ديما بشرط 60% في كل قسم.
+    minSectionPercent: (json['minSectionPercent'] as int?) ?? examPassPercent,
     weakLessonIds: [
       for (final id in (json['weakLessonIds'] as List?) ?? const []) '$id',
     ],
+    lessonScores: {
+      for (final e in ((json['lessonScores'] as Map?) ?? const {}).entries)
+        '${e.key}': LessonScore(
+          (e.value as List)[0] as int,
+          (e.value as List)[1] as int,
+        ),
+    },
   );
 }
 
-/// التوجيه بعد الامتحان الشامل، حسب نسبة المجموع.
+/// تقييم محاولة في امتحان شامل.
 enum LevelExamGuidance {
-  /// 90% وأكثر (مع النجاح).
+  /// 90% وأكثر.
   excellent('متفوّق'),
 
-  /// من 70 إلى 89% (مع النجاح).
+  /// من 80 إلى 89%.
   passed('ناجح'),
 
-  /// من 50 إلى 69%، ولا مجموع عالي مع قسم تحت [examPassPercent]%.
-  needsReview('يحتاج مراجعة'),
+  /// من 70 إلى 79%: تتحسب، لكنها تحت المعدّل المطلوب.
+  acceptable('مقبول'),
 
-  /// تحت 50%.
-  repeatLevel('يعيد المستوى');
+  /// تحت 70%: محاولة راسبة.
+  failed('غير ناجح');
 
   const LevelExamGuidance(this.label);
 
   final String label;
 
   static LevelExamGuidance of(ExamResult result) {
-    if (result.percent < 50) return repeatLevel;
-    // مجموع عالي ما يكفيش كان قسم واحد تحت الحدّ: يراجع قبل ما يتعدّى.
-    if (!result.passed) return needsReview;
+    if (!result.passed) return failed;
     if (result.percent >= 90) return excellent;
-    return passed;
+    if (result.percent >= levelAveragePercent) return passed;
+    return acceptable;
   }
 }
+
+/// المحاولات في امتحان شامل، بقاعدة الـ 3 محاولات: كي يطيح 3 مرات، يرجع
+/// للدروس الضعيفة ([reviewLessonIds]) برك، وكي يكمّلهم ترجعلو 3 محاولات.
+class LevelExamAttempts {
+  const LevelExamAttempts({
+    this.failures = 0,
+    this.failedScores = const {},
+    this.reviewLessonIds = const [],
+  });
+
+  /// المحاولات الراسبة في الدورة الحالية.
+  final int failures;
+
+  /// نقاط الدروس في المحاولات الراسبة متاع الدورة، مجموعين.
+  final Map<String, LessonScore> failedScores;
+
+  /// الدروس اللي لازم يعاودهم قبل ما ترجعلو المحاولات.
+  final List<String> reviewLessonIds;
+
+  /// الدرس «ضعيف» كان نسبتو في المحاولات الراسبة تحت هذا.
+  static const weakLessonPercent = 70;
+
+  int get attemptsLeft =>
+      failures >= maxExamAttempts ? 0 : maxExamAttempts - failures;
+
+  LevelExamAttempts afterFailure(ExamResult result) {
+    final scores = {...failedScores};
+    result.lessonScores.forEach((id, s) {
+      scores[id] = (scores[id] ?? const LessonScore(0, 0)) + s;
+    });
+    final f = failures + 1;
+    if (f < maxExamAttempts) {
+      return LevelExamAttempts(failures: f, failedScores: scores);
+    }
+    var weak = [
+      for (final e in scores.entries)
+        if (e.value.correct * 100 < weakLessonPercent * e.value.total) e.key,
+    ];
+    if (weak.isEmpty) weak = result.weakLessonIds;
+    return LevelExamAttempts(
+      failures: f,
+      failedScores: scores,
+      reviewLessonIds: weak,
+    );
+  }
+
+  Map<String, Object> toJson() => {
+    'failures': failures,
+    'failedScores': {
+      for (final e in failedScores.entries)
+        e.key: [e.value.correct, e.value.total],
+    },
+    'reviewLessonIds': reviewLessonIds,
+  };
+
+  static LevelExamAttempts fromJson(Map<String, Object?> json) =>
+      LevelExamAttempts(
+        failures: (json['failures'] as int?) ?? 0,
+        failedScores: {
+          for (final e in ((json['failedScores'] as Map?) ?? const {}).entries)
+            '${e.key}': LessonScore(
+              (e.value as List)[0] as int,
+              (e.value as List)[1] as int,
+            ),
+        },
+        reviewLessonIds: [
+          for (final id in (json['reviewLessonIds'] as List?) ?? const [])
+            '$id',
+        ],
+      );
+}
+
+/// عدد المحاولات في كل امتحان شامل.
+const maxExamAttempts = 3;

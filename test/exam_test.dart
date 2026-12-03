@@ -8,21 +8,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'helpers.dart';
 
-class FakeSpeaker implements Speaker {
-  final spoken = <List<String>>[];
-
-  @override
-  Future<bool> isGermanAvailable() async => true;
-
-  @override
-  Future<void> speakLines(List<String> lines, {List<int>? voices}) async {
-    spoken.add(lines);
-  }
-
-  @override
-  Future<void> stop() async {}
-}
-
 Future<void> openExamsTab(WidgetTester tester) async {
   await tester.tap(find.text('امتحانات').last);
   await tester.pumpAndSettle();
@@ -243,7 +228,7 @@ void main() {
     () async {
       final c = await makeController();
       expect(c.isExamLevelUnlocked('A1'), isFalse);
-      c.unlockAllExams = true;
+      c.developerMode = true;
       expect(c.isExamLevelUnlocked('C1'), isTrue);
     },
   );

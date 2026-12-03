@@ -1,16 +1,47 @@
 import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/models/exercise.dart';
-import 'package:deutsch_master/models/lesson.dart';
+import 'package:deutsch_master/screens/lesson/exercise_view.dart';
+import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
+import 'package:deutsch_master/widgets/speak_button.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+/// ساعة ثابتة للتستات: الخميس 3 ديسمبر 2026، منتصف النهار.
+DateTime testNow = DateTime(2026, 12, 3, 12);
+
+DateTime testClock() => testNow;
+
+class FakeSpeaker implements Speaker {
+  final spoken = <List<String>>[];
+
+  @override
+  Future<bool> isGermanAvailable() async => true;
+
+  @override
+  Future<void> speakLines(List<String> lines, {List<int>? voices}) async {
+    spoken.add(lines);
+  }
+
+  @override
+  Future<void> stop() async {}
+}
+
+/// يعوّض القارئ الصوتي متاع أزرار الصوت بقارئ وهمي في التست الحالي.
+FakeSpeaker useFakeSpeakButtons() {
+  final speaker = FakeSpeaker();
+  SpeakButton.createSpeaker = () => speaker;
+  addTearDown(() => SpeakButton.createSpeaker = TtsSpeaker.new);
+  return speaker;
+}
+
 Future<ProgressController> makeController([
   Map<String, Object> saved = const {},
 ]) async {
+  testNow = DateTime(2026, 12, 3, 12);
   SharedPreferences.setMockInitialValues(saved);
-  return ProgressController.load();
+  return ProgressController.load(clock: testClock);
 }
 
 /// يشغّل التطبيق على شاشة بحجم هاتف.
@@ -21,6 +52,7 @@ Future<ProgressController> pumpApp(
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);
+  useFakeSpeakButtons();
   final controller = await makeController(saved);
   await tester.pumpWidget(DeutschMasterApp(progress: controller));
   await tester.pumpAndSettle();
@@ -37,7 +69,7 @@ Future<void> scrollTo(WidgetTester tester, Finder finder) async {
         finder,
         delta,
         scrollable: list,
-        maxScrolls: 30,
+        maxScrolls: 40,
       );
     } on StateError {
       // ما لقاهش في الاتجاه هذا؛ نجرّبو الآخر.
@@ -53,14 +85,21 @@ Future<void> tapVisible(WidgetTester tester, Finder finder) async {
   await tester.pumpAndSettle();
 }
 
-Future<void> answer(
-  WidgetTester tester,
-  Exercise exercise, {
+/// التمرين اللي على الشاشة توّا.
+Exercise currentExercise(WidgetTester tester) =>
+    tester.widget<ExerciseView>(find.byType(ExerciseView)).exercise;
+
+/// يجاوب على التمرين اللي على الشاشة، ويضغط «تحقّق». كان [proceed]، يضغط
+/// «متابعة» زادة.
+Future<void> answerCurrent(
+  WidgetTester tester, {
   required bool correctly,
+  bool proceed = true,
 }) async {
-  switch (exercise) {
+  switch (currentExercise(tester)) {
     case MultipleChoiceExercise(:final answer, :final distractors):
     case FillBlankExercise(:final answer, :final distractors):
+    case ListeningExercise(:final answer, :final distractors):
       final choice = correctly ? answer : distractors.first;
       await tapVisible(tester, find.byKey(ValueKey('option:$choice')));
     case WordOrderExercise(:final words):
@@ -68,26 +107,60 @@ Future<void> answer(
       for (final i in correctly ? order : order.reversed) {
         await tapVisible(tester, find.byKey(ValueKey('bank-$i')));
       }
+    case TypingExercise(:final answer):
+      await tester.enterText(
+        find.byKey(const ValueKey('typing-field')),
+        correctly ? answer : 'xxx',
+      );
+      await tester.pumpAndSettle();
   }
   await tapVisible(tester, find.text('تحقّق'));
-  await tapVisible(tester, find.text('متابعة'));
+  if (proceed) await tapVisible(tester, find.text('متابعة'));
 }
 
-/// يمشي في الدرس كامل من شاشة الدرس، ويجاوب صحيح على [quizCorrect] سؤال.
-Future<void> completeLesson(
-  WidgetTester tester,
-  Lesson lesson, {
-  required int quizCorrect,
-}) async {
-  for (var i = 0; i < lesson.sections.length; i++) {
-    await tapVisible(tester, find.text('التالي'));
+/// يمشي في مرحلة تعلّم (شرح، كلمات، دعم) حتى يرجع لصفحة الدرس، ويجاوب
+/// صحيح على التمارين الكل.
+Future<void> runStudy(WidgetTester tester) async {
+  while (find.byType(ExerciseView).evaluate().isEmpty) {
+    final next = [
+      'التالي',
+      'ابدأ التمارين',
+      'ابدأ',
+    ].map(find.text).firstWhere((f) => f.evaluate().isNotEmpty);
+    await tapVisible(tester, next);
   }
-  await tapVisible(tester, find.text('ابدأ التمارين'));
-  for (final e in lesson.exercises) {
-    await answer(tester, e, correctly: true);
+  while (find.byType(ExerciseView).evaluate().isNotEmpty) {
+    await answerCurrent(tester, correctly: true);
   }
+}
+
+/// يعمل الاختبار من صفحة البداية، ويجاوب صحيح على أوّل [correct] سؤال.
+Future<void> runQuiz(WidgetTester tester, {required int correct}) async {
   await tapVisible(tester, find.text('ابدأ الاختبار'));
-  for (var i = 0; i < lesson.quiz.length; i++) {
-    await answer(tester, lesson.quiz[i], correctly: i < quizCorrect);
+  var i = 0;
+  while (find.byType(ExerciseView).evaluate().isNotEmpty) {
+    await answerCurrent(tester, correctly: i < correct);
+    i++;
   }
+}
+
+Future<void> tapStage(WidgetTester tester, String key) async {
+  final stage = find.byKey(ValueKey(key));
+  await scrollTo(tester, stage);
+  await tapVisible(tester, stage);
+}
+
+/// من صفحة الدرس: القواعد (شرح، تمارين، اختبار) ثم المفردات، والنجاح في
+/// الزوز. يرجع لصفحة الدرس.
+Future<void> completeLessonFromHub(WidgetTester tester) async {
+  await tapStage(tester, 'stage-grammar-study');
+  await runStudy(tester);
+  await tapStage(tester, 'stage-grammar-quiz');
+  await runQuiz(tester, correct: 99);
+  await tapVisible(tester, find.text('رجوع إلى الدرس'));
+  await tapStage(tester, 'stage-vocabulary-study');
+  await runStudy(tester);
+  await tapStage(tester, 'stage-vocabulary-quiz');
+  await runQuiz(tester, correct: 99);
+  await tapVisible(tester, find.text('رجوع إلى الدرس'));
 }

@@ -1,4 +1,5 @@
 import 'exercise.dart';
+import 'word.dart';
 
 /// جملة أو كلمة ألمانية مع ترجمتها، وتلميح نطق اختياري بالحروف العربية.
 class Phrase {
@@ -26,7 +27,11 @@ class ExplanationSection {
   final List<Phrase> phrases;
 }
 
-/// درس كامل: شرح ← أمثلة ← تمارين ← اختبار قصير.
+/// درس كامل:
+///
+/// 1. القواعد: شرح ← أمثلة ← [exercises] (بالتفسير) ← [quiz] (بلا تفسير).
+///    بين محاولة وأخرى، تمارين من [support] على النقاط اللي غلط فيها.
+/// 2. المفردات: [words] ← تمارين ← اختبار (تتولّد من الكلمات).
 class Lesson {
   const Lesson({
     required this.id,
@@ -37,6 +42,8 @@ class Lesson {
     required this.examples,
     required this.exercises,
     required this.quiz,
+    this.support = const [],
+    this.words = const [],
   });
 
   /// معرّف ثابت يُستعمل في حفظ التقدّم؛ ما يتبدّلش بعد النشر.
@@ -46,6 +53,15 @@ class Lesson {
   final String titleGerman;
   final List<ExplanationSection> sections;
   final List<Phrase> examples;
+
+  /// تمارين التعلّم، وكل واحد فيه [Exercise.explanation].
   final List<Exercise> exercises;
+
+  /// اختبار القواعد. كل سؤال فيه [Exercise.topic].
   final List<Exercise> quiz;
+
+  /// تمارين الدعم، بالتفسير وبـ [Exercise.topic] من topics متاع [quiz].
+  final List<Exercise> support;
+
+  final List<Word> words;
 }

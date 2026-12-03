@@ -5,10 +5,11 @@ import 'package:material_ui/material_ui.dart';
 import '../../models/exercise.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/speak_button.dart';
 import '../../widgets/step_layout.dart';
 
-/// يعرض تمرين واحد: الطالب يجاوب، يضغط «تحقّق»، يشوف النتيجة، ومن بعد
-/// «كمّل» تنادي [onDone] بالنتيجة.
+/// يعرض تمرين واحد: الطالب يجاوب، يضغط «تحقّق»، يشوف النتيجة (وكان
+/// [showExplanation] التفسير)، ومن بعد «متابعة» تنادي [onDone] بالنتيجة.
 ///
 /// أعطيه key جديد لكل تمرين باش الحالة تتصفّر.
 class ExerciseView extends StatefulWidget {
@@ -17,6 +18,7 @@ class ExerciseView extends StatefulWidget {
     required this.exercise,
     required this.header,
     required this.onDone,
+    this.showExplanation = false,
   });
 
   final Exercise exercise;
@@ -25,6 +27,9 @@ class ExerciseView extends StatefulWidget {
   final String header;
   final ValueChanged<bool> onDone;
 
+  /// في التمارين: التفسير يطلع بعد الجواب. في الاختبار: لا.
+  final bool showExplanation;
+
   @override
   State<ExerciseView> createState() => _ExerciseViewState();
 }
@@ -32,11 +37,13 @@ class ExerciseView extends StatefulWidget {
 class _ExerciseViewState extends State<ExerciseView> {
   final _random = Random();
 
-  /// الخيارات مخلّطة (اختيار من متعدد / إكمال الفراغ).
+  /// الخيارات مخلّطة (اختيار من متعدد / إكمال الفراغ / السماع).
   late final List<String> _options;
 
   /// ترتيب الكلمات: أرقام الكلمات (في الجملة الصحيحة) مخلّطة.
   late final List<int> _bank;
+
+  final _typed = TextEditingController();
 
   String? _selected;
   final List<int> _picked = [];
@@ -51,12 +58,20 @@ class _ExerciseViewState extends State<ExerciseView> {
     _options = switch (e) {
       MultipleChoiceExercise() => [...e.options]..shuffle(_random),
       FillBlankExercise() => [...e.options]..shuffle(_random),
-      WordOrderExercise() => const [],
+      ListeningExercise() => [...e.options]..shuffle(_random),
+      WordOrderExercise() || TypingExercise() => const [],
     };
     _bank = switch (e) {
       WordOrderExercise() => _shuffledWords(e.words),
       _ => const [],
     };
+    _typed.addListener(() => setState(() {}));
+  }
+
+  @override
+  void dispose() {
+    _typed.dispose();
+    super.dispose();
   }
 
   /// يخلّط الكلمات ويتأكّد إنها ما قعدتش بالترتيب الصحيح.
@@ -72,16 +87,31 @@ class _ExerciseViewState extends State<ExerciseView> {
 
   bool get _hasAnswer => switch (widget.exercise) {
     WordOrderExercise(:final words) => _picked.length == words.length,
+    TypingExercise() => _typed.text.trim().isNotEmpty,
     _ => _selected != null,
+  };
+
+  /// جواب الطالب كنص، باش يتعرض كي يغلط.
+  String get _given => switch (widget.exercise) {
+    WordOrderExercise(:final words) => _picked.map((i) => words[i]).join(' '),
+    FillBlankExercise(:final sentence) => sentence.replaceFirst(
+      FillBlankExercise.blank,
+      _selected ?? '',
+    ),
+    TypingExercise() => _typed.text.trim(),
+    _ => _selected ?? '',
   };
 
   void _check() {
     final correct = switch (widget.exercise) {
       MultipleChoiceExercise(:final answer) => _selected == answer,
       FillBlankExercise(:final answer) => _selected == answer,
+      ListeningExercise(:final answer) => _selected == answer,
       WordOrderExercise(:final words, :final sentence) =>
         _picked.map((i) => words[i]).join(' ') == sentence,
+      final TypingExercise e => e.accepts(_typed.text),
     };
+    FocusScope.of(context).unfocus();
     setState(() => _correct = correct);
   }
 
@@ -94,7 +124,12 @@ class _ExerciseViewState extends State<ExerciseView> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (_checked) ...[
-            _Feedback(correct: _correct!, exercise: widget.exercise),
+            _Feedback(
+              correct: _correct!,
+              exercise: widget.exercise,
+              given: _given,
+              showExplanation: widget.showExplanation,
+            ),
             const SizedBox(height: 12),
           ],
           StepButton(
@@ -111,6 +146,8 @@ class _ExerciseViewState extends State<ExerciseView> {
         final MultipleChoiceExercise e => _buildMultipleChoice(e),
         final FillBlankExercise e => _buildFillBlank(e),
         final WordOrderExercise e => _buildWordOrder(e),
+        final TypingExercise e => _buildTyping(e),
+        final ListeningExercise e => _buildListening(e),
       },
     );
   }
@@ -126,16 +163,86 @@ class _ExerciseViewState extends State<ExerciseView> {
           _GermanPromptBox(text: e.german!),
         ],
         const SizedBox(height: 20),
-        for (final option in _options) ...[
-          _OptionTile(
-            key: ValueKey('option:$option'),
-            label: option,
-            isGerman: e.optionsAreGerman,
-            state: _optionState(option, e.answer),
-            onTap: _checked ? null : () => setState(() => _selected = option),
+        ..._optionTiles(e.answer, isGerman: e.optionsAreGerman),
+      ],
+    );
+  }
+
+  List<Widget> _optionTiles(String answer, {required bool isGerman}) => [
+    for (final option in _options) ...[
+      _OptionTile(
+        key: ValueKey('option:$option'),
+        label: option,
+        isGerman: isGerman,
+        state: _optionState(option, answer),
+        onTap: _checked ? null : () => setState(() => _selected = option),
+      ),
+      const SizedBox(height: 10),
+    ],
+  ];
+
+  Widget _buildListening(ListeningExercise e) {
+    final textTheme = Theme.of(context).textTheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        MixedText(e.prompt, style: textTheme.titleLarge),
+        const SizedBox(height: 20),
+        Center(
+          child: SpeakButton(
+            key: const ValueKey('listen-button'),
+            text: e.audio,
+            large: true,
           ),
-          const SizedBox(height: 10),
-        ],
+        ),
+        const SizedBox(height: 20),
+        ..._optionTiles(e.answer, isGerman: true),
+      ],
+    );
+  }
+
+  Widget _buildTyping(TypingExercise e) {
+    final textTheme = Theme.of(context).textTheme;
+    final borderColor = switch (_correct) {
+      true => AppColors.success,
+      false => AppColors.error,
+      null => AppColors.primary,
+    };
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        MixedText(e.prompt, style: textTheme.titleLarge),
+        const SizedBox(height: 20),
+        TextField(
+          key: const ValueKey('typing-field'),
+          controller: _typed,
+          enabled: !_checked,
+          textDirection: TextDirection.ltr,
+          textAlign: TextAlign.center,
+          autocorrect: false,
+          enableSuggestions: false,
+          style: textTheme.headlineSmall,
+          onSubmitted: (_) {
+            if (_hasAnswer && !_checked) _check();
+          },
+          decoration: InputDecoration(
+            hintText: 'اكتب هنا',
+            hintTextDirection: TextDirection.rtl,
+            filled: true,
+            fillColor: AppColors.surface,
+            border: OutlineInputBorder(borderRadius: BorderRadius.circular(16)),
+            disabledBorder: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(16),
+              borderSide: BorderSide(color: borderColor, width: 1.5),
+            ),
+          ),
+        ),
+        const SizedBox(height: 10),
+        MixedText(
+          'يمكنك كتابة [[ä ö ü ß]] هكذا: [[ae oe ue ss]]',
+          textAlign: TextAlign.center,
+          style: textTheme.bodySmall,
+        ),
       ],
     );
   }
@@ -427,62 +534,103 @@ class _OptionTile extends StatelessWidget {
   }
 }
 
+/// النتيجة تحت التمرين: صحيح ولا غالط، جواب الطالب والجواب الصحيح كي
+/// يغلط، والتفسير (علاش صحيح، ولا وين الغلطة والقاعدة).
 class _Feedback extends StatelessWidget {
-  const _Feedback({required this.correct, required this.exercise});
+  const _Feedback({
+    required this.correct,
+    required this.exercise,
+    required this.given,
+    required this.showExplanation,
+  });
 
   final bool correct;
   final Exercise exercise;
+  final String given;
+  final bool showExplanation;
 
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final color = correct ? AppColors.success : AppColors.error;
+    final explanation = showExplanation ? exercise.explanation : null;
 
-    final Widget? answer = correct
-        ? null
-        : switch (exercise) {
-            MultipleChoiceExercise(:final answer, :final optionsAreGerman) =>
-              optionsAreGerman
-                  ? GermanText(answer, style: textTheme.titleMedium)
-                  : MixedText(answer, style: textTheme.titleMedium),
-            FillBlankExercise(:final sentence, :final answer) => GermanText(
-              sentence.replaceFirst(FillBlankExercise.blank, answer),
-              style: textTheme.titleMedium,
-            ),
-            WordOrderExercise(:final sentence) => GermanText(
-              sentence,
-              style: textTheme.titleMedium,
-            ),
-          };
+    final (String answer, bool german) = switch (exercise) {
+      MultipleChoiceExercise(:final answer, :final optionsAreGerman) => (
+        answer,
+        optionsAreGerman,
+      ),
+      FillBlankExercise(:final sentence, :final answer) => (
+        sentence.replaceFirst(FillBlankExercise.blank, answer),
+        true,
+      ),
+      WordOrderExercise(:final sentence) => (sentence, true),
+      TypingExercise(:final answer) => (answer, true),
+      ListeningExercise(:final answer) => (answer, true),
+    };
+    Widget show(String text) => german
+        ? GermanText(text, style: textTheme.titleMedium)
+        : MixedText(text, style: textTheme.titleMedium);
 
     return Container(
+      key: const ValueKey('exercise-feedback'),
       padding: const EdgeInsets.all(14),
+      constraints: const BoxConstraints(maxHeight: 320),
       decoration: BoxDecoration(
         color: correct ? AppColors.successSoft : AppColors.errorSoft,
         borderRadius: BorderRadius.circular(14),
       ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              Icon(correct ? Icons.check_circle : Icons.cancel, color: color),
-              const SizedBox(width: 8),
-              Expanded(
-                child: Text(
-                  correct ? 'إجابة صحيحة، أحسنت!' : 'إجابة خاطئة',
-                  style: textTheme.titleMedium?.copyWith(color: color),
+      child: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Icon(correct ? Icons.check_circle : Icons.cancel, color: color),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    correct ? 'إجابة صحيحة، أحسنت!' : 'إجابة خاطئة',
+                    style: textTheme.titleMedium?.copyWith(color: color),
+                  ),
                 ),
+              ],
+            ),
+            if (!correct) ...[
+              if (showExplanation && given.isNotEmpty) ...[
+                const SizedBox(height: 6),
+                Text('إجابتك:', style: textTheme.bodySmall),
+                const SizedBox(height: 2),
+                german
+                    ? GermanText(
+                        given,
+                        style: textTheme.titleMedium?.copyWith(
+                          color: AppColors.error,
+                          decoration: TextDecoration.lineThrough,
+                        ),
+                      )
+                    : MixedText(given, style: textTheme.titleMedium),
+              ],
+              const SizedBox(height: 6),
+              Text('الإجابة الصحيحة:', style: textTheme.bodySmall),
+              const SizedBox(height: 2),
+              show(answer),
+            ],
+            if (explanation != null) ...[
+              const SizedBox(height: 10),
+              Text(
+                correct ? 'لماذا؟' : 'القاعدة',
+                style: textTheme.titleSmall?.copyWith(color: color),
+              ),
+              const SizedBox(height: 2),
+              MixedText(
+                explanation,
+                key: const ValueKey('exercise-explanation'),
+                style: textTheme.bodyMedium?.copyWith(height: 1.6),
               ),
             ],
-          ),
-          if (answer != null) ...[
-            const SizedBox(height: 6),
-            Text('الإجابة الصحيحة:', style: textTheme.bodySmall),
-            const SizedBox(height: 2),
-            answer,
           ],
-        ],
+        ),
       ),
     );
   }

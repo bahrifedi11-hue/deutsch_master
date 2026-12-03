@@ -1,80 +1,285 @@
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
+import 'package:deutsch_master/data/lessons/a0_colors.dart';
 import 'package:deutsch_master/data/lessons/a0_greetings.dart';
 import 'package:deutsch_master/data/lessons/a0_introductions.dart';
+import 'package:deutsch_master/data/lessons/a0_numbers.dart';
+import 'package:deutsch_master/models/lesson.dart';
 import 'package:deutsch_master/models/lesson_status.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'helpers.dart';
 
+const grammar = LessonPart.grammar;
+const vocabulary = LessonPart.vocabulary;
+
+QuizResult grammarResult(int correct) =>
+    QuizResult(correct: correct, total: 5, passPercent: grammar.passPercent);
+
+QuizResult vocabResult(int correct) => QuizResult(
+  correct: correct,
+  total: 10,
+  passPercent: vocabulary.passPercent,
+);
+
+/// يكمّل الدرس بالقواعد الجديدة: شرح، اختبار قواعد، كلمات، اختبار مفردات.
+Future<void> completeLesson(ProgressController c, Lesson lesson) async {
+  await c.recordStudy(lesson, grammar);
+  await c.recordQuizAttempt(lesson, grammar, grammarResult(5));
+  await c.recordStudy(lesson, vocabulary);
+  await c.recordQuizAttempt(lesson, vocabulary, vocabResult(10));
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('طالب جديد: الدرس الأول مفتوح والبقية مقفولين', () async {
-    final c = await makeController();
-    expect(c.statusOf(a0Alphabet), LessonStatus.unlocked);
-    expect(c.statusOf(a0Greetings), LessonStatus.locked);
-    expect(c.statusOf(a0Introductions), LessonStatus.locked);
-    expect(c.nextLesson!.lesson.id, a0Alphabet.id);
-    expect(c.levels.first.progress, 0);
-    expect(c.levels.first.isUnlocked, isTrue);
-    expect(c.levels[1].isUnlocked, isFalse);
-  });
-
-  test('80% يكمّل الدرس ويفتح اللي بعدو، ويتحفظ', () async {
-    final c = await makeController();
-    await c.recordQuizResult(
-      a0Alphabet,
-      const QuizResult(correct: 4, total: 5),
-    );
-    expect(c.statusOf(a0Alphabet), LessonStatus.completed);
-    expect(c.statusOf(a0Greetings), LessonStatus.unlocked);
-    expect(c.bestScore(a0Alphabet), 80);
-    expect(c.nextLesson!.lesson.id, a0Greetings.id);
-    expect(c.levels.first.progressPercent, 10);
-
-    // تحميل جديد من نفس التخزين (كأن التطبيق تسكّر وتحل).
-    final reloaded = await ProgressController.load();
-    expect(reloaded.statusOf(a0Alphabet), LessonStatus.completed);
-    expect(reloaded.statusOf(a0Greetings), LessonStatus.unlocked);
-    expect(reloaded.bestScore(a0Alphabet), 80);
-  });
-
-  test('أقل من 80% ما يكمّلش الدرس', () async {
-    final c = await makeController();
-    await c.recordQuizResult(
-      a0Alphabet,
-      const QuizResult(correct: 3, total: 5),
-    );
-    expect(c.statusOf(a0Alphabet), LessonStatus.unlocked);
-    expect(c.statusOf(a0Greetings), LessonStatus.locked);
-    expect(c.bestScore(a0Alphabet), 60);
-  });
-
-  test('نتيجة أضعف ما تمسحش النجاح ولا أحسن نتيجة', () async {
-    final c = await makeController();
-    await c.recordQuizResult(
-      a0Alphabet,
-      const QuizResult(correct: 5, total: 5),
-    );
-    await c.recordQuizResult(
-      a0Alphabet,
-      const QuizResult(correct: 1, total: 5),
-    );
-    expect(c.statusOf(a0Alphabet), LessonStatus.completed);
-    expect(c.bestScore(a0Alphabet), 100);
-  });
-
-  test('دروس A0 الكل = 100%، لكن A1 يستنّى الامتحان الشامل', () async {
-    final c = await makeController({
-      'progress.completed_lessons': [
-        for (final l in Course.levels.first.lessons) l.id,
-      ],
+  group('فتح الدروس', () {
+    test('طالب جديد: الدرس الأول مفتوح والبقية مقفولين', () async {
+      final c = await makeController();
+      expect(c.statusOf(a0Alphabet), LessonStatus.unlocked);
+      expect(c.statusOf(a0Greetings), LessonStatus.locked);
+      expect(c.statusOf(a0Introductions), LessonStatus.locked);
+      expect(c.nextLesson!.lesson.id, a0Alphabet.id);
+      expect(c.levels.first.progress, 0);
+      expect(c.levels.first.isUnlocked, isTrue);
+      expect(c.levels[1].isUnlocked, isFalse);
     });
-    expect(c.levels.first.progressPercent, 100);
-    expect(c.levels[1].isUnlocked, isFalse);
-    expect(c.nextLesson, isNull);
+
+    test('اختبار القواعد يتفتح بعد الشرح والتمارين برك', () async {
+      final c = await makeController();
+      expect(c.track(a0Alphabet, grammar).canTakeQuiz, isFalse);
+      await c.recordStudy(a0Alphabet, grammar);
+      expect(c.track(a0Alphabet, grammar).canTakeQuiz, isTrue);
+      expect(c.track(a0Alphabet, grammar).attemptsLeft, 3);
+    });
+
+    test('النجاح في القواعد برك ما يكمّلش الدرس', () async {
+      final c = await makeController();
+      await c.recordStudy(a0Alphabet, grammar);
+      await c.recordQuizAttempt(a0Alphabet, grammar, grammarResult(4));
+      expect(c.track(a0Alphabet, grammar).passed, isTrue);
+      expect(c.isCompleted(a0Alphabet), isFalse);
+      expect(c.statusOf(a0Greetings), LessonStatus.locked);
+    });
+
+    test(
+      'القواعد ≥80% والمفردات ≥70% يكمّلو الدرس ويفتحو اللي بعدو، ويتحفظ',
+      () async {
+        final c = await makeController();
+        await c.recordStudy(a0Alphabet, grammar);
+        await c.recordQuizAttempt(a0Alphabet, grammar, grammarResult(4));
+        await c.recordStudy(a0Alphabet, vocabulary);
+        await c.recordQuizAttempt(a0Alphabet, vocabulary, vocabResult(7));
+
+        expect(c.isCompleted(a0Alphabet), isTrue);
+        expect(c.statusOf(a0Greetings), LessonStatus.unlocked);
+        expect(c.bestScore(a0Alphabet), 80);
+        expect(c.levels.first.progressPercent, 10);
+
+        // تحميل جديد من نفس التخزين (كأن التطبيق تسكّر وتحل).
+        final reloaded = await ProgressController.load(clock: testClock);
+        expect(reloaded.statusOf(a0Alphabet), LessonStatus.completed);
+        expect(reloaded.statusOf(a0Greetings), LessonStatus.unlocked);
+        expect(reloaded.track(a0Alphabet, vocabulary).bestPercent, 70);
+      },
+    );
+
+    test('أقل من 80% في القواعد ولا أقل من 70% في المفردات = رسوب', () {
+      expect(grammarResult(4).passed, isTrue);
+      expect(grammarResult(3).passed, isFalse);
+      expect(vocabResult(7).passed, isTrue);
+      expect(vocabResult(6).passed, isFalse);
+    });
+
+    test('الدروس اللي كملت قبل القاعدة الجديدة تقعد مكتملة', () async {
+      final c = await makeController({
+        'progress.completed_lessons': [a0Alphabet.id, a0Greetings.id],
+        'progress.best_score.${a0Alphabet.id}': 100,
+      });
+      expect(c.statusOf(a0Alphabet), LessonStatus.completed);
+      expect(c.statusOf(a0Greetings), LessonStatus.completed);
+      expect(c.statusOf(a0Introductions), LessonStatus.unlocked);
+      expect(c.track(a0Alphabet, grammar).passed, isTrue);
+      expect(c.track(a0Alphabet, vocabulary).passed, isTrue);
+      expect(c.bestScore(a0Alphabet), 100);
+    });
+
+    test('دروس A0 الكل = 100%، لكن A1 يستنّى الامتحانات الشاملة', () async {
+      final c = await makeController({
+        'progress.completed_lessons': [
+          for (final l in Course.levels.first.lessons) l.id,
+        ],
+      });
+      expect(c.levels.first.progressPercent, 100);
+      expect(c.levels[1].isUnlocked, isFalse);
+      expect(c.nextLesson, isNull);
+    });
+  });
+
+  group('3 محاولات', () {
+    test('رسوب: تنقص محاولة ولازم تمارين الدعم على النقاط الغالطة', () async {
+      final c = await makeController();
+      await c.recordStudy(a0Alphabet, grammar);
+      await c.recordQuizAttempt(
+        a0Alphabet,
+        grammar,
+        grammarResult(2),
+        wrongTopics: ['vowel-pairs'],
+      );
+      var t = c.track(a0Alphabet, grammar);
+      expect(t.attemptsLeft, 2);
+      expect(t.supportPending, isTrue);
+      expect(t.weakTopics, ['vowel-pairs']);
+      expect(t.canTakeQuiz, isFalse);
+
+      await c.recordSupport(a0Alphabet, grammar);
+      t = c.track(a0Alphabet, grammar);
+      expect(t.supportPending, isFalse);
+      expect(t.canTakeQuiz, isTrue);
+      expect(t.attemptsLeft, 2);
+    });
+
+    test('3 رسوبات: يعاود الشرح والتمارين، ومن بعد 3 محاولات جداد', () async {
+      final c = await makeController();
+      await c.recordStudy(a0Alphabet, grammar);
+      for (var i = 0; i < 3; i++) {
+        await c.recordQuizAttempt(a0Alphabet, grammar, grammarResult(1));
+        if (i < 2) await c.recordSupport(a0Alphabet, grammar);
+      }
+      var t = c.track(a0Alphabet, grammar);
+      expect(t.mustRestudy, isTrue);
+      expect(t.attemptsLeft, 0);
+      expect(t.canTakeQuiz, isFalse);
+      expect(t.supportPending, isFalse);
+
+      await c.recordStudy(a0Alphabet, grammar);
+      t = c.track(a0Alphabet, grammar);
+      expect(t.mustRestudy, isFalse);
+      expect(t.attemptsLeft, 3);
+      expect(t.canTakeQuiz, isTrue);
+    });
+
+    test(
+      '3 رسوبات في المفردات: يعاود الكلمات برك، والقواعد تقعد ناجحة',
+      () async {
+        final c = await makeController();
+        await c.recordStudy(a0Alphabet, grammar);
+        await c.recordQuizAttempt(a0Alphabet, grammar, grammarResult(5));
+        await c.recordStudy(a0Alphabet, vocabulary);
+        for (var i = 0; i < 3; i++) {
+          await c.recordQuizAttempt(
+            a0Alphabet,
+            vocabulary,
+            vocabResult(3),
+            wrongTopics: [a0Alphabet.words.first.key],
+          );
+          if (i < 2) await c.recordSupport(a0Alphabet, vocabulary);
+        }
+        expect(c.track(a0Alphabet, vocabulary).mustRestudy, isTrue);
+        expect(c.track(a0Alphabet, grammar).passed, isTrue);
+        expect(c.track(a0Alphabet, grammar).studied, isTrue);
+
+        await c.recordStudy(a0Alphabet, vocabulary);
+        expect(c.track(a0Alphabet, vocabulary).attemptsLeft, 3);
+      },
+    );
+
+    test('المحاولات تتحفظ', () async {
+      final c = await makeController();
+      await c.recordStudy(a0Alphabet, grammar);
+      await c.recordQuizAttempt(
+        a0Alphabet,
+        grammar,
+        grammarResult(1),
+        wrongTopics: ['consonants'],
+      );
+      final reloaded = await ProgressController.load(clock: testClock);
+      final t = reloaded.track(a0Alphabet, grammar);
+      expect(t.attemptsLeft, 2);
+      expect(t.supportPending, isTrue);
+      expect(t.weakTopics, ['consonants']);
+    });
+
+    test('نتيجة أضعف بعد النجاح ما تمسحش النجاح ولا أحسن نتيجة', () async {
+      final c = await makeController();
+      await completeLesson(c, a0Alphabet);
+      await c.recordQuizAttempt(a0Alphabet, grammar, grammarResult(1));
+      expect(c.isCompleted(a0Alphabet), isTrue);
+      expect(c.track(a0Alphabet, grammar).passed, isTrue);
+      expect(c.bestScore(a0Alphabet), 100);
+    });
+  });
+
+  group('الحدّ اليومي', () {
+    test('درسين جداد في النهار، والثالث يتفتح غدوة', () async {
+      final c = await makeController();
+      await completeLesson(c, a0Alphabet);
+      await completeLesson(c, a0Greetings);
+      expect(c.lessonsCompletedToday, 2);
+      expect(c.dailyLimitReached, isTrue);
+      expect(c.statusOf(a0Introductions), LessonStatus.tomorrow);
+      expect(c.nextLesson!.lesson.id, a0Introductions.id);
+      expect(c.nextLesson!.availableToday, isFalse);
+
+      testNow = testNow.add(const Duration(days: 1));
+      expect(c.lessonsCompletedToday, 0);
+      expect(c.statusOf(a0Introductions), LessonStatus.unlocked);
+      expect(c.nextLesson!.availableToday, isTrue);
+    });
+
+    test('الحدّ يتحسب بعد إعادة التشغيل', () async {
+      final c = await makeController();
+      await completeLesson(c, a0Alphabet);
+      await completeLesson(c, a0Greetings);
+      final reloaded = await ProgressController.load(clock: testClock);
+      expect(reloaded.statusOf(a0Introductions), LessonStatus.tomorrow);
+    });
+
+    test('وضع المطوّر يفوّت الحدّ', () async {
+      final c = await makeController();
+      await completeLesson(c, a0Alphabet);
+      await completeLesson(c, a0Greetings);
+      c.developerMode = true;
+      expect(c.statusOf(a0Introductions), LessonStatus.unlocked);
+      await completeLesson(c, a0Introductions);
+      await completeLesson(c, a0Numbers);
+      expect(c.statusOf(a0Colors), LessonStatus.unlocked);
+      c.developerMode = false;
+      expect(c.statusOf(a0Colors), LessonStatus.tomorrow);
+    });
+
+    test('الدروس القديمة (من غير تاريخ) ما تتحسبش في الحدّ', () async {
+      final c = await makeController({
+        'progress.completed_lessons': [a0Alphabet.id, a0Greetings.id],
+      });
+      expect(c.lessonsCompletedToday, 0);
+      expect(c.statusOf(a0Introductions), LessonStatus.unlocked);
+    });
+  });
+
+  group('هدف المدة', () {
+    test('الأسبوع يتحسب من أول يوم في المستوى', () async {
+      final c = await makeController();
+      final a0 = Course.levels.first;
+      expect(a0.targetWeeks, 3);
+      expect(c.levelWeek(a0), 1);
+
+      testNow = testNow.add(const Duration(days: 7));
+      expect(c.levelWeek(a0), 2);
+      testNow = testNow.add(const Duration(days: 13));
+      expect(c.levelWeek(a0), 3);
+
+      // A1 مقفل: ما عندوش أسبوع.
+      expect(c.levelWeek(Course.levels[1]), isNull);
+    });
+
+    test('أول يوم يتحفظ', () async {
+      await makeController();
+      testNow = testNow.add(const Duration(days: 8));
+      final reloaded = await ProgressController.load(clock: testClock);
+      expect(reloaded.levelWeek(Course.levels.first), 2);
+    });
   });
 
   test('كل درس فيه 5 أسئلة اختبار', () {

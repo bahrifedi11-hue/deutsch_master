@@ -1,5 +1,6 @@
 import '../models/exam.dart';
 import '../models/lesson.dart';
+import '../models/word.dart';
 import 'exams/a0_level_exam.dart';
 import 'lessons/a0_alphabet.dart';
 import 'lessons/a0_colors.dart';
@@ -18,20 +19,31 @@ class LevelDefinition {
     required this.code,
     required this.title,
     required this.description,
+    required this.targetWeeks,
+    this.wordTarget = 800,
     this.lessons = const [],
-    this.levelExam,
+    this.levelExams = const [],
   });
 
   final String code;
   final String title;
   final String description;
 
+  /// المدة المقترحة للمستوى بالأسابيع، تتعرض كهدف في «تعلّم».
+  final int targetWeeks;
+
+  /// عدد الكلمات المطلوب في المستوى (A0: 300، ومن A1 لـ C1: 800 على الأقل).
+  final int wordTarget;
+
   /// دروس المستوى بالترتيب. كل درس يتفتح بعد إكمال اللي قبلو.
   final List<Lesson> lessons;
 
-  /// الامتحان الشامل: يتفتح بعد [lessons] الكل، والنجاح فيه يفتح المستوى
-  /// اللي بعدو. كان null، المستوى اللي بعدو يتفتح بإكمال الدروس.
-  final LevelExam? levelExam;
+  /// الامتحانات الشاملة الجاهزة (من [levelExamsPerLevel])، بالترتيب. تتفتح
+  /// بعد [lessons] الكل؛ البقية تتعرض «قريباً». كان فارغة، المستوى اللي
+  /// بعدو يتفتح بإكمال الدروس.
+  final List<LevelExam> levelExams;
+
+  List<Word> get words => [for (final l in lessons) ...l.words];
 }
 
 /// محتوى الكورس كامل. كي يتزاد backend، هذا يتعوّض بـ repository.
@@ -41,6 +53,8 @@ abstract final class Course {
       code: 'A0',
       title: 'البداية',
       description: 'الحروف والأرقام والتحية وأول جملة عن نفسك',
+      targetWeeks: 3,
+      wordTarget: 300,
       lessons: [
         a0Alphabet,
         a0Greetings,
@@ -53,32 +67,37 @@ abstract final class Course {
         a0SeinHaben,
         a0WQuestions,
       ],
-      levelExam: a0LevelExam,
+      levelExams: [a0LevelExam],
     ),
     LevelDefinition(
       code: 'A1',
       title: 'مبتدئ',
       description: 'جمل بسيطة عن نفسك وحياتك اليومية',
+      targetWeeks: 8,
     ),
     LevelDefinition(
       code: 'A2',
       title: 'أساسي',
       description: 'التسوّق، المواعيد، والحديث عن الماضي',
+      targetWeeks: 10,
     ),
     LevelDefinition(
       code: 'B1',
       title: 'متوسط',
       description: 'العمل، السفر، والتعبير عن رأيك',
+      targetWeeks: 12,
     ),
     LevelDefinition(
       code: 'B2',
       title: 'فوق المتوسط',
       description: 'نقاشات أعمق ونصوص أطول',
+      targetWeeks: 14,
     ),
     LevelDefinition(
       code: 'C1',
       title: 'متقدّم',
       description: 'لغة دقيقة وطليقة في كل المواقف',
+      targetWeeks: 16,
     ),
   ];
 }

@@ -1,6 +1,14 @@
 /// تمرين أو سؤال اختبار. نفس الأنواع تُستعمل في التمارين وفي الاختبار.
 sealed class Exercise {
-  const Exercise();
+  const Exercise({this.explanation, this.topic});
+
+  /// التفسير اللي يطلع بعد الجواب في التمارين (موش في الاختبار): علاش
+  /// الجواب الصحيح صحيح، والقاعدة. بالعربية ويقبل [[ألماني]].
+  final String? explanation;
+
+  /// النقطة اللي يقيسها التمرين (مثلاً `sein`). كي يغلط الطالب في سؤال
+  /// اختبار، تمارين الدعم اللي عندها نفس الـ topic هي اللي تتعطالو.
+  final String? topic;
 }
 
 /// اختيار من متعدد.
@@ -14,6 +22,8 @@ class MultipleChoiceExercise extends Exercise {
     required this.answer,
     required this.distractors,
     this.optionsAreGerman = false,
+    super.explanation,
+    super.topic,
   });
 
   final String prompt;
@@ -32,6 +42,8 @@ class FillBlankExercise extends Exercise {
     required this.translation,
     required this.answer,
     required this.distractors,
+    super.explanation,
+    super.topic,
   }) : assert(sentence != '');
 
   static const blank = '___';
@@ -49,10 +61,68 @@ class FillBlankExercise extends Exercise {
 
 /// ترتيب كلمات الجملة. الكلمات مفصولة بفراغات، والترقيم لاصق بالكلمة.
 class WordOrderExercise extends Exercise {
-  const WordOrderExercise({required this.sentence, required this.translation});
+  const WordOrderExercise({
+    required this.sentence,
+    required this.translation,
+    super.explanation,
+    super.topic,
+  });
 
   final String sentence;
   final String translation;
 
   List<String> get words => sentence.split(' ');
+}
+
+/// كتابة: الطالب يكتب [answer] بالألماني.
+///
+/// التصحيح يسامح في الحروف الكبيرة والصغيرة، وفي كتابة ä/ö/ü/ß كـ
+/// ae/oe/ue/ss (موش كل الهواتف فيها لوحة ألمانية)، وفي أداة الاسم.
+class TypingExercise extends Exercise {
+  const TypingExercise({
+    required this.prompt,
+    required this.answer,
+    super.explanation,
+    super.topic,
+  });
+
+  /// بالعربية، مثلاً «اكتب بالألمانية: كتاب».
+  final String prompt;
+  final String answer;
+
+  bool accepts(String input) => normalize(input) == normalize(answer);
+
+  static String normalize(String text) {
+    var s = text.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+    s = s.replaceFirst(RegExp(r'^(der|die|das) '), '');
+    return s
+        .replaceAll('ä', 'ae')
+        .replaceAll('ö', 'oe')
+        .replaceAll('ü', 'ue')
+        .replaceAll('ß', 'ss')
+        .replaceAll(RegExp(r'[.!?]$'), '');
+  }
+}
+
+/// سماع: الطالب يسمع [audio] (بـ TTS) ويختار اللي سمعو.
+class ListeningExercise extends Exercise {
+  const ListeningExercise({
+    required this.audio,
+    required this.answer,
+    required this.distractors,
+    this.prompt = 'استمع، ثم اختر ما سمعته:',
+    super.explanation,
+    super.topic,
+  });
+
+  final String prompt;
+
+  /// النص الألماني اللي يتقرا.
+  final String audio;
+
+  /// الخيارات بالألماني.
+  final String answer;
+  final List<String> distractors;
+
+  List<String> get options => [answer, ...distractors];
 }
