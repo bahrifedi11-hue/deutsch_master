@@ -21,7 +21,14 @@ import 'lessons/a0_numbers.dart';
 import 'lessons/a0_pronouns.dart';
 import 'lessons/a0_sein_haben.dart';
 import 'lessons/a0_w_questions.dart';
+import 'lessons/a1_accusative.dart';
+import 'lessons/a1_accusative_pronouns.dart';
+import 'lessons/a1_articles.dart';
+import 'lessons/a1_negation.dart';
+import 'lessons/a1_nominative.dart';
 import 'lessons/a1_numbers.dart';
+import 'lessons/a1_plural.dart';
+import 'lessons/a1_possessives.dart';
 import 'lessons/a1_present_irregular.dart';
 import 'lessons/a1_present_regular.dart';
 import 'lessons/a1_questions.dart';
@@ -105,6 +112,13 @@ abstract final class Course {
         a1PresentIrregular,
         a1WordOrder,
         a1Questions,
+        a1Articles,
+        a1Plural,
+        a1Nominative,
+        a1Accusative,
+        a1AccusativePronouns,
+        a1Negation,
+        a1Possessives,
       ],
     ),
     LevelDefinition(
