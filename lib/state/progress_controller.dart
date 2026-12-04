@@ -140,8 +140,8 @@ class ProgressController extends ChangeNotifier {
 
   // ── وضع المطوّر ───────────────────────────────────────────────────────
 
-  /// للمطوّر فقط (debug): يفتح الامتحانات التدريبية الكل ويفوّت الحدّ
-  /// اليومي. ما يتحفظش.
+  /// للمطوّر فقط (debug): يفتح المستويات والامتحانات التدريبية الكل ويفوّت
+  /// الحدّ اليومي. ما يتحفظش، وكي يتطفى ترجع القواعد العادية.
   bool get developerMode => _developerMode;
 
   set developerMode(bool value) {
@@ -209,9 +209,10 @@ class ProgressController extends ChangeNotifier {
       final lessons = _levels[l].lessons;
       final i = lessons.indexWhere((x) => x.id == lesson.id);
       if (i == -1) continue;
-      final unlocked = i == 0
-          ? _isLevelUnlocked(l)
-          : isCompleted(lessons[i - 1]);
+      // درس في مستوى مقفول يقعد مقفول، حتى كان اللي قبلو كمل (مثلاً في
+      // وضع المطوّر).
+      final unlocked =
+          _isLevelUnlocked(l) && (i == 0 || isCompleted(lessons[i - 1]));
       if (!unlocked) return LessonStatus.locked;
       // درس بدا فيه يقعد مفتوح؛ الحدّ يمنع كان بداية درس جديد.
       if (dailyLimitReached && !_hasStarted(lesson)) {
@@ -327,8 +328,13 @@ class ProgressController extends ChangeNotifier {
   bool _isLevelPassed(LevelDefinition level) =>
       levelStanding(level).levelPassed;
 
-  bool _isLevelUnlocked(int levelIndex) =>
+  /// مفتوح بالقواعد العادية: الأول، ولا اللي قبلو تعدّاه.
+  bool _isLevelEarned(int levelIndex) =>
       levelIndex == 0 || _isLevelPassed(_levels[levelIndex - 1]);
+
+  /// مفتوح في الواجهة: كيف [_isLevelEarned]، ولا الكل في وضع المطوّر.
+  bool _isLevelUnlocked(int levelIndex) =>
+      _developerMode || _isLevelEarned(levelIndex);
 
   /// المستوى [code] مفتوح في «تعلّم» وفي خريطة المستويات.
   bool isLevelUnlocked(String code) {
@@ -355,11 +361,12 @@ class ProgressController extends ChangeNotifier {
         code: _levels[i].code,
         title: _levels[i].title,
         description: _levels[i].description,
-        progress: _levels[i].lessons.isEmpty
-            ? 0
-            : _levels[i].lessons.where(isCompleted).length /
-                  _levels[i].lessons.length,
+        completedLessons: _levels[i].lessons.where(isCompleted).length,
+        totalLessons: _levels[i].lessons.length,
+        passedExams: levelStanding(_levels[i]).passedCount,
+        totalExams: levelExamsPerLevel,
         isUnlocked: _isLevelUnlocked(i),
+        isPassed: _isLevelPassed(_levels[i]),
       ),
   ];
 
@@ -373,12 +380,13 @@ class ProgressController extends ChangeNotifier {
     );
   }
 
-  /// يحفظ أول يوم في كل مستوى مفتوح ما نجحش فيه بعد، لهدف المدة.
+  /// يحفظ أول يوم في كل مستوى مفتوح ما نجحش فيه بعد، لهدف المدة. الفتح
+  /// متاع وضع المطوّر ما يتحسبش.
   List<Future<void>> _ensureLevelStarts() {
     var changed = false;
     for (var i = 0; i < _levels.length; i++) {
       final level = _levels[i];
-      if (level.lessons.isEmpty || !_isLevelUnlocked(i)) continue;
+      if (level.lessons.isEmpty || !_isLevelEarned(i)) continue;
       if (_isLevelPassed(level)) continue;
       if (_levelStarts.containsKey(level.code)) continue;
       _levelStarts[level.code] = '$today';
@@ -494,8 +502,7 @@ class ProgressController extends ChangeNotifier {
 
   /// الامتحانات التدريبية لمستوى تتفتح مع المستوى نفسو، يعني بعد النجاح في
   /// المستوى اللي قبلو.
-  bool isExamLevelUnlocked(String levelCode) =>
-      _developerMode || isLevelUnlocked(levelCode);
+  bool isExamLevelUnlocked(String levelCode) => isLevelUnlocked(levelCode);
 
   /// آخر محاولة.
   ExamResult? examResult(String examId) => _examResults[examId];

@@ -164,14 +164,14 @@ class _LevelCard extends StatelessWidget {
                       style: textTheme.titleMedium?.copyWith(color: mutedColor),
                     ),
                   ),
-                  if (unlocked)
+                  if (unlocked && !level.awaitingExams)
                     Text(
                       '${level.progressPercent}%',
                       style: textTheme.titleMedium?.copyWith(
                         color: AppColors.primary,
                       ),
                     )
-                  else
+                  else if (!unlocked)
                     const Icon(
                       Icons.lock_outline,
                       size: 20,
@@ -189,17 +189,29 @@ class _LevelCard extends StatelessWidget {
               ClipRRect(
                 borderRadius: BorderRadius.circular(6),
                 child: LinearProgressIndicator(
-                  value: level.progress,
+                  // المستوى المقفول ما يورّيش تقدّم، حتى كان دروسو كملت.
+                  value: unlocked ? level.progress : 0,
                   minHeight: 6,
                   backgroundColor: unlocked
                       ? AppColors.primarySoft
                       : AppColors.divider,
                 ),
               ),
+              if (level.awaitingExams ||
+                  (!unlocked && level.completedLessons > 0)) ...[
+                const SizedBox(height: 6),
+                Text(
+                  level.countsLabel,
+                  style: textTheme.bodySmall?.copyWith(
+                    color: unlocked ? AppColors.primary : AppColors.locked,
+                    fontWeight: unlocked ? FontWeight.w700 : null,
+                  ),
+                ),
+              ],
               if (!unlocked) ...[
                 const SizedBox(height: 6),
                 Text(
-                  '${level.progressPercent}% · يُفتح بعد إكمال المستوى السابق',
+                  'يُفتح بعد النجاح في امتحانات المستوى السابق',
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.locked,
                     fontSize: 11,

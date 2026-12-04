@@ -114,6 +114,57 @@ void main() {
       expect(c.levels.first.progressPercent, 100);
       expect(c.levels[1].isUnlocked, isFalse);
       expect(c.nextLesson, isNull);
+      // الخريطة تورّي الدروس والامتحانات، موش 100% برك.
+      expect(c.levels.first.awaitingExams, isTrue);
+      expect(c.levels.first.countsLabel, 'الدروس 10/10 · الامتحانات 0/10');
+      expect(c.levels[1].awaitingExams, isFalse);
+    });
+  });
+
+  group('وضع المطوّر يفتح المستويات', () {
+    test('يفتح A1 وما بعدو، وكي يتطفى ترجع القواعد العادية', () async {
+      final c = await makeController();
+      final a1First = Course.levels[1].lessons.first;
+      expect(c.isLevelUnlocked('A1'), isFalse);
+      expect(c.statusOf(a1First), LessonStatus.locked);
+
+      c.developerMode = true;
+      expect(c.isLevelUnlocked('A1'), isTrue);
+      expect(c.isLevelUnlocked('C1'), isTrue);
+      expect(c.levels.every((l) => l.isUnlocked), isTrue);
+      expect(c.statusOf(a1First), LessonStatus.unlocked);
+      expect(c.levelWeek(Course.levels[1]), 1);
+      // التقدّم في A1 يتحفظ كيف العادة.
+      await completeLesson(c, a1First);
+      expect(c.isCompleted(a1First), isTrue);
+
+      c.developerMode = false;
+      expect(c.isLevelUnlocked('A1'), isFalse);
+      expect(c.levels[1].isUnlocked, isFalse);
+      expect(c.statusOf(Course.levels[1].lessons[1]), LessonStatus.locked);
+      expect(c.levelWeek(Course.levels[1]), isNull);
+    });
+
+    test('الفتح ما يتحفظش', () async {
+      final c = await makeController();
+      c.developerMode = true;
+      await completeLesson(c, Course.levels[1].lessons.first);
+
+      final reloaded = await ProgressController.load(clock: testClock);
+      expect(reloaded.developerMode, isFalse);
+      expect(reloaded.isLevelUnlocked('A1'), isFalse);
+      expect(reloaded.isExamLevelUnlocked('A1'), isFalse);
+      // A1 ما بداش رسمياً: ما عندوش أول يوم محفوظ.
+      reloaded.developerMode = true;
+      testNow = testNow.add(const Duration(days: 8));
+      expect(reloaded.levelWeek(Course.levels[1]), 1);
+      // والدرس اللي كمّلو يقعد مكتمل، والمستوى المقفول يورّي العدد.
+      reloaded.developerMode = false;
+      expect(reloaded.isCompleted(Course.levels[1].lessons.first), isTrue);
+      expect(
+        reloaded.levels[1].countsLabel,
+        'الدروس 1/${Course.levels[1].lessons.length} · الامتحانات 0/10',
+      );
     });
   });
 

@@ -1,3 +1,4 @@
+import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
 import 'package:deutsch_master/data/lessons/a0_greetings.dart';
 import 'package:deutsch_master/widgets/german_text.dart';
@@ -45,6 +46,29 @@ void main() {
     expect(find.text('10%'), findsOneWidget);
     // بطاقة «كمّل» تورّي الدرس الثاني.
     expect(find.text(a0Greetings.titleGerman), findsOneWidget);
+  });
+
+  testWidgets('الخريطة: دروس كاملة من غير امتحانات ما تورّيش 100%', (
+    tester,
+  ) async {
+    final a1 = Course.levels[1].lessons;
+    await pumpApp(tester, {
+      'progress.completed_lessons': [
+        for (final l in Course.levels.first.lessons) l.id,
+        // دروس A1 مكتملة (مثلاً بوضع المطوّر) والمستوى مازال مقفول.
+        for (final l in a1) l.id,
+      ],
+    });
+    expect(find.text('100%'), findsNothing);
+    expect(find.text('الدروس 10/10 · الامتحانات 0/10'), findsOneWidget);
+    expect(
+      find.text('الدروس ${a1.length}/${a1.length} · الامتحانات 0/10'),
+      findsOneWidget,
+    );
+    expect(
+      find.text('يُفتح بعد النجاح في امتحانات المستوى السابق'),
+      findsWidgets,
+    );
   });
 
   testWidgets('زرّ «كمّل» يحلّ الدرس اللي وقف فيه الطالب', (tester) async {
