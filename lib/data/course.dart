@@ -70,6 +70,10 @@ import 'lessons/a2_dative_articles.dart';
 import 'lessons/a2_dative_prepositions.dart';
 import 'lessons/a2_dative_pronouns.dart';
 import 'lessons/a2_dative_verbs.dart';
+import 'lessons/a2_accusative_prepositions.dart';
+import 'lessons/a2_two_way_location.dart';
+import 'lessons/a2_two_way_direction.dart';
+import 'lessons/a2_time_prepositions.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -203,6 +207,10 @@ abstract final class Course {
         a2DativePronouns,
         a2DativeVerbs,
         a2DativePrepositions,
+        a2AccusativePrepositions,
+        a2TwoWayLocation,
+        a2TwoWayDirection,
+        a2TimePrepositions,
       ],
     ),
     LevelDefinition(
