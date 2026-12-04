@@ -42,7 +42,7 @@
 
 ### ضدّ الغش
 
-- **حماية الشاشة** في الدروس والاختبارات والامتحانات (`SecureScreen` / `ScreenGuard` في `lib/services/screen_guard.dart`، القناة `deutsch_master/screen_guard`): Android `FLAG_SECURE` في `MainActivity.kt`؛ iOS يغطّي الشاشة كي تتسجّل (`isCaptured`) في `AppDelegate.swift`. الشاشات المتراكبة تتحسب، والحماية تتنحّى مع آخر وحدة.
+- **حماية الشاشة** في الدروس والاختبارات والامتحانات (`SecureScreen` / `ScreenGuard` في `lib/services/screen_guard.dart`، القناة `deutsch_master/screen_guard`): Android `FLAG_SECURE` في `MainActivity.kt`؛ iOS يغطّي الشاشة كي تتسجّل (`isCaptured`) في `AppDelegate.swift`. الشاشات المتراكبة تتحسب، والحماية تتنحّى مع آخر وحدة. تخدم في نسخة **release** برك (`ScreenGuard.enabled = kReleaseMode`): في debug الـ screenshots مسموحة باش نجرّبو.
 - النص ما يتنسخش (حتى `SelectableText` ولا `SelectionArea` في الاختبارات والامتحانات)، وخانات الكتابة بلا نسخ ولصق (`enableInteractiveSelection: false`).
 - الخروج من التطبيق وسط قسم امتحان: أول مرّة تنبيه، والثانية القسم يتسلّم وحدو.
 - ترتيب الأسئلة (داخل كل جزء) والخيارات يتبدّل في كل محاولة (`ExamScreen.createRandom`، `QuizScreen.createRandom`)؛ الجواب يتسجّل برقم الخيار الأصلي، والمفاتيح في الواجهة كذلك (`'${q.id}-$original'`).

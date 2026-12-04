@@ -8,6 +8,7 @@ import 'package:deutsch_master/screens/exams/exam_widgets.dart';
 import 'package:deutsch_master/screens/lesson/quiz_screen.dart';
 import 'package:deutsch_master/services/screen_guard.dart';
 import 'package:deutsch_master/services/speaker.dart';
+import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -15,9 +16,12 @@ import 'exam_test.dart' show openExamsTab, unlockAllAndOpenGoetheA1;
 import 'helpers.dart';
 import 'lesson_flow_test.dart' show openFirstLesson;
 
-/// يسجّل النداءات للكود الأصلي متاع حماية الشاشة.
-List<String> mockScreenGuard() {
+/// يسجّل النداءات للكود الأصلي متاع حماية الشاشة. الحماية تتفعّل كيف
+/// release، إلا كان [release] `false`.
+List<String> mockScreenGuard({bool release = true}) {
   final calls = <String>[];
+  ScreenGuard.enabled = release;
+  addTearDown(() => ScreenGuard.enabled = kReleaseMode);
   final messenger =
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   messenger.setMockMethodCallHandler(ScreenGuard.channel, (call) async {
@@ -92,6 +96,26 @@ void main() {
       await tester.pumpAndSettle();
       expect(ScreenGuard.holders, 0);
       expect(calls, ['enable', 'disable']);
+    });
+
+    test('في debug ما تتفعّلش (الـ screenshots مسموحة)، والعدّ يقعد', () async {
+      // التستات تخدم في debug: القيمة الافتراضية مطفية.
+      expect(kReleaseMode, isFalse);
+      expect(ScreenGuard.enabled, isFalse);
+      final calls = mockScreenGuard(release: false);
+      await ScreenGuard.acquire();
+      expect(ScreenGuard.holders, 1);
+      await ScreenGuard.release();
+      expect(ScreenGuard.holders, 0);
+      expect(calls, isEmpty);
+    });
+
+    testWidgets('في debug: الدرس يتفتح بلا ما يطلب الحماية', (tester) async {
+      final calls = mockScreenGuard(release: false);
+      await pumpApp(tester);
+      await openFirstLesson(tester);
+      expect(ScreenGuard.holders, 1);
+      expect(calls, isEmpty);
     });
 
     testWidgets('في الامتحان', (tester) async {

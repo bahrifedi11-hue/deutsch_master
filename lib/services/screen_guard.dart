@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 
@@ -9,8 +10,14 @@ import 'package:flutter/widgets.dart';
 ///
 /// الشاشات تتراكب (درس ← اختبار)، فنحسبو قدّاش شاشة طالبة الحماية:
 /// تتنحّى كي تتسكّر آخر وحدة.
+///
+/// الحماية تخدم في نسخة release برك ([enabled])؛ في debug وprofile نخلّيو
+/// الـ screenshots باش نجرّبو. العدّ يتحسب في الحالتين.
 abstract final class ScreenGuard {
   static const channel = MethodChannel('deutsch_master/screen_guard');
+
+  /// كان `false` ما نبعثو حتى نداء للكود الأصلي. التستات تبدّلو.
+  static bool enabled = kReleaseMode;
 
   static int _holders = 0;
 
@@ -31,6 +38,7 @@ abstract final class ScreenGuard {
   }
 
   static Future<void> _call(String method) async {
+    if (!enabled) return;
     try {
       await channel.invokeMethod<void>(method);
     } on MissingPluginException {
