@@ -66,6 +66,10 @@ import 'lessons/a1_present_irregular.dart';
 import 'lessons/a1_present_regular.dart';
 import 'lessons/a1_questions.dart';
 import 'lessons/a1_word_order.dart';
+import 'lessons/a2_dative_articles.dart';
+import 'lessons/a2_dative_prepositions.dart';
+import 'lessons/a2_dative_pronouns.dart';
+import 'lessons/a2_dative_verbs.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -194,6 +198,12 @@ abstract final class Course {
       title: 'أساسي',
       description: 'التسوّق، المواعيد، والحديث عن الماضي',
       targetWeeks: 10,
+      lessons: [
+        a2DativeArticles,
+        a2DativePronouns,
+        a2DativeVerbs,
+        a2DativePrepositions,
+      ],
     ),
     LevelDefinition(
       code: 'B1',
