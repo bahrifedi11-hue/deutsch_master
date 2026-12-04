@@ -1,0 +1,137 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+
+/// كلمات الدرس 34 من A1: الحوادث والأخبار الصغيرة.
+const a1PerfectSeinWords = <Word>[
+  Word(
+    'fliegen',
+    'يطير / يسافر بالطائرة',
+    'Wir sind nach Tunis geflogen.',
+    'سافرنا بالطائرة إلى تونس.',
+  ),
+  Word('bleiben', 'يبقى', 'Ich bin zu Hause geblieben.', 'بقيت في البيت.'),
+  Word('passieren', 'يحدث', 'Was ist passiert?', 'ماذا حدث؟'),
+  Word('steigen', 'يصعد', 'Er ist auf den Berg gestiegen.', 'صعد إلى الجبل.'),
+  Word(
+    'springen',
+    'يقفز',
+    'Der Hund ist ins Wasser gesprungen.',
+    'قفز الكلب في الماء.',
+  ),
+  Word(
+    'sterben',
+    'يموت',
+    'Seine Katze ist letztes Jahr gestorben.',
+    'ماتت قطّته السنة الماضية.',
+  ),
+  Word(
+    'geboren',
+    'مولود',
+    'Ich bin 2001 in Sfax geboren.',
+    'وُلدت سنة 2001 في صفاقس.',
+  ),
+  Word(
+    'wachsen',
+    'ينمو / يكبر',
+    'Das Kind ist schnell gewachsen.',
+    'كبر الطفل بسرعة.',
+  ),
+  Word(
+    'landen',
+    'يهبط (طائرة)',
+    'Das Flugzeug ist pünktlich gelandet.',
+    'هبطت الطائرة في موعدها.',
+  ),
+  Word(
+    'starten',
+    'يقلع / ينطلق',
+    'Das Flugzeug startet um zehn.',
+    'الطائرة تقلع في العاشرة.',
+  ),
+  Word.noun(
+    _der,
+    'Flughafen',
+    'Flughäfen',
+    'مطار',
+    'Ich bringe dich zum Flughafen.',
+    'أوصلك إلى المطار.',
+  ),
+  Word.noun(
+    _der,
+    'Unfall',
+    'Unfälle',
+    'حادث',
+    'Auf der Straße war ein Unfall.',
+    'كان في الشارع حادث.',
+  ),
+  Word.noun(
+    _der,
+    'Krankenwagen',
+    'Krankenwagen',
+    'سيارة إسعاف',
+    'Der Krankenwagen ist schnell gekommen.',
+    'جاءت سيارة الإسعاف بسرعة.',
+  ),
+  Word.noun(
+    _die,
+    'Feuerwehr',
+    'Feuerwehren',
+    'الإطفاء',
+    'Die Feuerwehr hat das Feuer gelöscht.',
+    'أطفأ رجال الإطفاء النار.',
+  ),
+  Word.noun(
+    _der,
+    'Notruf',
+    'Notrufe',
+    'رقم الطوارئ',
+    'Der Notruf ist 112.',
+    'رقم الطوارئ 112.',
+  ),
+  Word.noun(
+    _der,
+    'Dieb',
+    'Diebe',
+    'لصّ',
+    'Der Dieb ist weggerannt.',
+    'هرب اللصّ.',
+  ),
+  Word(
+    'retten',
+    'ينقذ',
+    'Der Mann hat das Kind gerettet.',
+    'الرجل أنقذ الطفل.',
+  ),
+  Word(
+    'plötzlich',
+    'فجأة',
+    'Plötzlich ist das Licht ausgegangen.',
+    'فجأة انطفأ الضوء.',
+  ),
+  Word.noun(
+    _die,
+    'Verletzung',
+    'Verletzungen',
+    'إصابة',
+    'Die Verletzung ist nicht schlimm.',
+    'الإصابة ليست خطيرة.',
+  ),
+  Word('rennen', 'يركض', 'Sie ist zum Bus gerannt.', 'ركضت إلى الحافلة.'),
+  Word('stürzen', 'يسقط', 'Er ist vom Fahrrad gestürzt.', 'سقط من الدرّاجة.'),
+  Word(
+    'verletzt',
+    'مصاب',
+    'Zum Glück ist niemand verletzt.',
+    'لحسن الحظ لم يُصب أحد.',
+  ),
+  Word.noun(
+    _der,
+    'Zeuge',
+    'Zeugen',
+    'شاهد',
+    'Der Zeuge spricht mit der Polizei.',
+    'الشاهد يتكلّم مع الشرطة.',
+  ),
+];

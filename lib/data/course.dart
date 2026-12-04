@@ -41,6 +41,10 @@ import 'lessons/a1_hobbies.dart';
 import 'lessons/a1_communication.dart';
 import 'lessons/a1_celebrations.dart';
 import 'lessons/a1_travel.dart';
+import 'lessons/a1_perfect_regular.dart';
+import 'lessons/a1_perfect_irregular.dart';
+import 'lessons/a1_perfect_sein.dart';
+import 'lessons/a1_past_sein_haben.dart';
 import 'lessons/a1_accusative_pronouns.dart';
 import 'lessons/a1_articles.dart';
 import 'lessons/a1_negation.dart';
@@ -157,6 +161,10 @@ abstract final class Course {
         a1Communication,
         a1Celebrations,
         a1Travel,
+        a1PerfectRegular,
+        a1PerfectIrregular,
+        a1PerfectSein,
+        a1PastSeinHaben,
       ],
     ),
     LevelDefinition(
