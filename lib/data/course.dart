@@ -11,6 +11,16 @@ import 'exams/a0_level_exam_5.dart';
 import 'exams/a0_level_exam_4.dart';
 import 'exams/a0_level_exam_3.dart';
 import 'exams/a0_level_exam_2.dart';
+import 'exams/a1_level_exam.dart';
+import 'exams/a1_level_exam_2.dart';
+import 'exams/a1_level_exam_3.dart';
+import 'exams/a1_level_exam_4.dart';
+import 'exams/a1_level_exam_5.dart';
+import 'exams/a1_level_exam_6.dart';
+import 'exams/a1_level_exam_7.dart';
+import 'exams/a1_level_exam_8.dart';
+import 'exams/a1_level_exam_9.dart';
+import 'exams/a1_level_exam_10.dart';
 import 'lessons/a0_alphabet.dart';
 import 'lessons/a0_colors.dart';
 import 'lessons/a0_days_months.dart';
@@ -165,6 +175,18 @@ abstract final class Course {
         a1PerfectIrregular,
         a1PerfectSein,
         a1PastSeinHaben,
+      ],
+      levelExams: [
+        a1LevelExam,
+        a1LevelExam2,
+        a1LevelExam3,
+        a1LevelExam4,
+        a1LevelExam5,
+        a1LevelExam6,
+        a1LevelExam7,
+        a1LevelExam8,
+        a1LevelExam9,
+        a1LevelExam10,
       ],
     ),
     LevelDefinition(

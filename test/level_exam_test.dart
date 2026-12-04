@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/a0_level_exam.dart';
+import 'package:deutsch_master/data/exams/a1_lesson_ids.dart';
 import 'package:deutsch_master/data/lessons/a0_family.dart';
 import 'package:deutsch_master/data/lessons/a0_numbers.dart';
 import 'package:deutsch_master/models/exam.dart';
@@ -325,11 +326,19 @@ void main() {
       final a1 = Course.levels[1];
       await c.completeAllLessons('A1');
       expect(a1.lessons.every(c.isCompleted), isTrue);
-      // A1 ما عندوش امتحانات شاملة عشرة: A2 يقعد مقفول حتى بالدروس الكل.
-      if (a1.levelExams.length < levelExamsPerLevel) {
-        expect(c.isLevelPassed('A1'), isFalse);
-        expect(c.isLevelUnlocked('A2'), isFalse);
+      // الدروس الكل ما تكفيش: A2 يستنّى امتحانات A1 العشرة.
+      expect(c.isLevelUnlocked('A2'), isFalse);
+      for (final e in a1.levelExams) {
+        await c.recordExamResult(e, levelResult(100));
       }
+      expect(c.isLevelPassed('A1'), isTrue);
+      expect(c.isLevelUnlocked('A2'), isTrue);
+      // A2 ما عندوش امتحانات شاملة: B1 يقعد مقفول.
+      final a2 = Course.levels[2];
+      expect(a2.levelExams.length, lessThan(levelExamsPerLevel));
+      await c.completeAllLessons('A2');
+      expect(c.isLevelPassed('A2'), isFalse);
+      expect(c.isLevelUnlocked('B1'), isFalse);
     });
 
     test('ناقص امتحانات: النجاح في الموجودين الكل ما يكفيش', () {
@@ -638,118 +647,150 @@ void main() {
     });
   });
 
-  group('المحتوى', () {
-    final lessonIds = {for (final l in a0.lessons) l.id};
-    List<ExamQuestion> questionsOf(LevelExam e) => [
-      for (final s in e.sections) ...s.questions,
-    ];
+  for (final spec in const [
+    (code: 'A0', counts: [12, 8, 8], grammar: 8, reading: (8, 0), words: 300),
+    (
+      code: 'A1',
+      counts: [30, 20, 20],
+      grammar: 20,
+      reading: (13, 20),
+      words: 805,
+    ),
+  ]) {
+    group('المحتوى ${spec.code}', () {
+      final level = Course.levels.firstWhere((l) => l.code == spec.code);
+      final lessonIds = {for (final l in level.lessons) l.id};
+      List<ExamQuestion> questionsOf(LevelExam e) => [
+        for (final s in e.sections) ...s.questions,
+      ];
 
-    for (final exam in a0.levelExams) {
-      group(exam.id, () {
-        test('نفس الهيكل متاع الامتحان 1: 12 قواعد، 8 قراءة، 8 استماع', () {
-          expect(exam.sections.map((s) => s.kind), [
-            ExamSectionKind.grammar,
-            ExamSectionKind.reading,
-            ExamSectionKind.listening,
-          ]);
-          expect(exam.sections.map((s) => s.questions.length), [12, 8, 8]);
-          // القواعد والقراءة 8 دقائق؛ الاستماع على طول التسجيلات.
-          expect(exam.sections[0].timeLimit, const Duration(minutes: 8));
-          expect(exam.sections[1].timeLimit, const Duration(minutes: 8));
-          final listening = exam.sections[2] as ListeningSection;
-          var expected = Duration.zero;
-          for (final p in listening.parts) {
-            for (final item in p.items) {
-              final words = item.lines
-                  .expand((l) => l.text.trim().split(RegExp(r'\s+')))
-                  .length;
-              final audio =
-                  const Duration(milliseconds: 500) * words +
-                  const Duration(milliseconds: 500) * (item.lines.length - 1);
-              expected += audio * 2 + const Duration(seconds: 20);
-            }
-          }
-          expect(
-            listening.timeLimit,
-            Duration(seconds: (expected.inMilliseconds / 1000).ceil()),
-          );
-        });
-
-        test('كل سؤال مربوط بدرس من A0، والدروس العشرة الكل فيها سؤالين '
-            'على الأقل', () {
-          final qs = questionsOf(exam);
-          expect(qs.map((q) => q.id).toSet(), hasLength(qs.length));
-          final perLesson = <String, int>{};
-          for (final q in qs) {
-            expect(lessonIds, contains(q.lessonId), reason: q.id);
-            perLesson[q.lessonId!] = (perLesson[q.lessonId!] ?? 0) + 1;
-          }
-          for (final id in lessonIds) {
-            expect(perLesson[id] ?? 0, greaterThanOrEqualTo(2), reason: id);
-          }
-        });
-
-        test('الخيارات ما تتكرّرش، والجواب في بلاصة صحيحة', () {
-          for (final q in questionsOf(exam)) {
-            if (q is! ChoiceQuestion) continue;
-            expect(
-              q.options.toSet(),
-              hasLength(q.options.length),
-              reason: q.id,
-            );
-            expect(q.answer, inInclusiveRange(0, q.options.length - 1));
-          }
-        });
-
-        test('الجواب الصحيح موش ديما في نفس البلاصة', () {
-          final positions = {
-            for (final q in questionsOf(exam).whereType<ChoiceQuestion>())
-              q.answer,
-          };
-          expect(positions.length, greaterThan(1));
-          final tf = questionsOf(exam).whereType<TrueFalseQuestion>();
-          expect(tf.map((q) => q.answer).toSet(), hasLength(2));
-        });
+      test('الامتحانات العشرة الكل مكتوبين، بالأرقام والمعرّفات', () {
+        expect(level.levelExams, hasLength(levelExamsPerLevel));
+        final prefix = '${spec.code.toLowerCase()}-level-exam';
+        for (final (i, e) in level.levelExams.indexed) {
+          expect(e.levelCode, spec.code);
+          expect(e.number, i + 1);
+          expect(e.id, i == 0 ? prefix : '$prefix-${i + 1}');
+        }
       });
-    }
 
-    test('كل امتحان مختلف: ما فماش سؤال ولا نص يتعاود', () {
-      final seen = <String, String>{};
-      for (final exam in a0.levelExams) {
-        final texts = <String>[
-          for (final s in exam.sections)
-            if (s is ReadingSection)
-              for (final p in s.parts)
-                for (final t in p.texts) t.body,
-          for (final s in exam.sections)
-            if (s is ListeningSection)
-              for (final p in s.parts)
-                for (final i in p.items) i.lines.map((l) => l.text).join(' '),
-          for (final q in questionsOf(exam))
+      for (final exam in level.levelExams) {
+        group(exam.id, () {
+          test('نفس الهيكل: ${spec.counts.join('/')} سؤال، والوقت', () {
+            expect(exam.sections.map((s) => s.kind), [
+              ExamSectionKind.grammar,
+              ExamSectionKind.reading,
+              ExamSectionKind.listening,
+            ]);
+            expect(exam.sections.map((s) => s.questions.length), spec.counts);
+            // القواعد والقراءة: 8 دقائق لكل 12 سؤال؛ الاستماع على طول
+            // التسجيلات.
+            expect(exam.sections[0].timeLimit, Duration(minutes: spec.grammar));
+            expect(
+              exam.sections[1].timeLimit,
+              Duration(minutes: spec.reading.$1, seconds: spec.reading.$2),
+            );
+            final listening = exam.sections[2] as ListeningSection;
+            var expected = Duration.zero;
+            for (final p in listening.parts) {
+              for (final item in p.items) {
+                final words = item.lines
+                    .expand((l) => l.text.trim().split(RegExp(r'\s+')))
+                    .length;
+                final audio =
+                    const Duration(milliseconds: 500) * words +
+                    const Duration(milliseconds: 500) * (item.lines.length - 1);
+                expected += audio * 2 + const Duration(seconds: 20);
+              }
+            }
+            expect(
+              listening.timeLimit,
+              Duration(seconds: (expected.inMilliseconds / 1000).ceil()),
+            );
+          });
+
+          test('كل سؤال مربوط بدرس من ${spec.code}، والدروس الكل فيها '
+              'سؤالين على الأقل', () {
+            final qs = questionsOf(exam);
+            expect(qs.map((q) => q.id).toSet(), hasLength(qs.length));
+            final perLesson = <String, int>{};
+            for (final q in qs) {
+              expect(lessonIds, contains(q.lessonId), reason: q.id);
+              perLesson[q.lessonId!] = (perLesson[q.lessonId!] ?? 0) + 1;
+            }
+            for (final id in lessonIds) {
+              expect(perLesson[id] ?? 0, greaterThanOrEqualTo(2), reason: id);
+            }
+          });
+
+          test('الخيارات ما تتكرّرش، والجواب في بلاصة صحيحة', () {
+            for (final q in questionsOf(exam)) {
+              if (q is! ChoiceQuestion) continue;
+              expect(
+                q.options.toSet(),
+                hasLength(q.options.length),
+                reason: q.id,
+              );
+              expect(q.answer, inInclusiveRange(0, q.options.length - 1));
+            }
+          });
+
+          test('الجواب الصحيح موش ديما في نفس البلاصة', () {
+            final positions = {
+              for (final q in questionsOf(exam).whereType<ChoiceQuestion>())
+                q.answer,
+            };
+            expect(positions.length, greaterThan(1));
+            final tf = questionsOf(exam).whereType<TrueFalseQuestion>();
+            expect(tf.map((q) => q.answer).toSet(), hasLength(2));
+          });
+        });
+      }
+
+      test('الامتحانات العشرة يغطّيو الـ ${spec.words} كلمة متاع '
+          '${spec.code}', () {
+        final text = level.levelExams.map(examText).join('\n');
+        final missing = [
+          for (final w in level.words)
+            if (!containsWord(text, w)) w.display,
+        ];
+        expect(level.words, hasLength(spec.words));
+        expect(missing, isEmpty);
+      });
+    });
+  }
+
+  test('كل امتحان مختلف: ما فماش سؤال ولا نص يتعاود، حتى بين المستويات', () {
+    final seen = <String, String>{};
+    for (final exam in Course.levels.expand((l) => l.levelExams)) {
+      final texts = <String>[
+        for (final s in exam.sections)
+          if (s is ReadingSection)
+            for (final p in s.parts)
+              for (final t in p.texts) t.body,
+        for (final s in exam.sections)
+          if (s is ListeningSection)
+            for (final p in s.parts)
+              for (final i in p.items) i.lines.map((l) => l.text).join(' '),
+        for (final s in exam.sections)
+          for (final q in s.questions)
             switch (q) {
               ChoiceQuestion(:final question, :final options) =>
                 '$question | ${options.join(' ; ')}',
               TrueFalseQuestion(:final statement) => statement,
             },
-        ];
-        for (final t in texts) {
-          // الأسئلة القصيرة العامة (مثلاً «Was macht die Person?») تنجم
-          // تتعاود مع خيارات مختلفة؛ النص كامل لازم يكون جديد.
-          expect(seen[t], isNull, reason: '«$t» في ${seen[t]} و${exam.id}');
-          seen[t] = exam.id;
-        }
-      }
-    });
-
-    test('الامتحانات العشرة يغطّيو الـ 300 كلمة متاع A0', () {
-      final text = a0.levelExams.map(examText).join('\n');
-      final missing = [
-        for (final w in a0.words)
-          if (!containsWord(text, w)) w.display,
       ];
-      expect(a0.words, hasLength(300));
-      expect(missing, isEmpty);
-    });
+      for (final t in texts) {
+        // الأسئلة القصيرة العامة (مثلاً «Was macht die Person?») تنجم
+        // تتعاود مع خيارات مختلفة؛ النص كامل لازم يكون جديد.
+        expect(seen[t], isNull, reason: '«$t» في ${seen[t]} و${exam.id}');
+        seen[t] = exam.id;
+      }
+    }
+  });
+
+  test('معرّفات A1Lesson هي دروس A1 نفسها، بالترتيب', () {
+    expect(A1Lesson.all, [for (final l in Course.levels[1].lessons) l.id]);
   });
 
   group('الواجهة', () {
