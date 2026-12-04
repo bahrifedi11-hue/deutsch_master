@@ -74,6 +74,10 @@ import 'lessons/a2_accusative_prepositions.dart';
 import 'lessons/a2_two_way_location.dart';
 import 'lessons/a2_two_way_direction.dart';
 import 'lessons/a2_time_prepositions.dart';
+import 'lessons/a2_perfect_separable.dart';
+import 'lessons/a2_perfect_mixed.dart';
+import 'lessons/a2_past_modal_verbs.dart';
+import 'lessons/a2_past_narration.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -211,6 +215,10 @@ abstract final class Course {
         a2TwoWayLocation,
         a2TwoWayDirection,
         a2TimePrepositions,
+        a2PerfectSeparable,
+        a2PerfectMixed,
+        a2PastModalVerbs,
+        a2PastNarration,
       ],
     ),
     LevelDefinition(

@@ -1,0 +1,162 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 11 من A2: الطفولة والتربية.
+const a2PastModalVerbsWords = <Word>[
+  Word(
+    'konnte',
+    'استطاع (Präteritum من können)',
+    'Als Kind konnte ich gut schwimmen.',
+    'في طفولتي كنت أسبح جيّداً.',
+  ),
+  Word(
+    'musste',
+    'اضطرّ / كان عليه (من müssen)',
+    'Ich musste jeden Tag um sieben aufstehen.',
+    'كان عليّ أن أنهض كلّ يوم في السابعة.',
+  ),
+  Word(
+    'wollte',
+    'أراد (من wollen)',
+    'Früher wollte ich Pilot werden.',
+    'في الماضي أردت أن أصبح طيّاراً.',
+  ),
+  Word(
+    'durfte',
+    'سُمح له (من dürfen)',
+    'Am Wochenende durfte ich lange aufbleiben.',
+    'في عطلة نهاية الأسبوع كان يُسمح لي بالسهر.',
+  ),
+  Word(
+    'sollte',
+    'كان ينبغي (من sollen)',
+    'Ich sollte immer mein Zimmer aufräumen.',
+    'كان عليّ دائماً أن أرتّب غرفتي.',
+  ),
+  Word.noun(
+    _die,
+    'Erziehung',
+    null,
+    'التربية',
+    'Die Erziehung war bei uns sehr streng.',
+    'كانت التربية عندنا صارمة جدّاً.',
+  ),
+  Word(
+    'erziehen',
+    'يربّي',
+    'Meine Großmutter hat mich erzogen.',
+    'جدّتي ربّتني.',
+  ),
+  Word(
+    'streng',
+    'صارم',
+    'Mein Vater war streng, aber gerecht.',
+    'كان أبي صارماً لكن عادلاً.',
+  ),
+  Word('frech', 'وقح / مشاغب', 'Sei nicht so frech!', 'لا تكن وقحاً هكذا!'),
+  Word(
+    'brav',
+    'مطيع / مؤدّب',
+    'Die Kinder waren heute sehr brav.',
+    'كان الأطفال اليوم مؤدّبين جدّاً.',
+  ),
+  Word.noun(
+    _der,
+    'Kindergarten',
+    'Kindergärten',
+    'روضة أطفال',
+    'Mit drei Jahren bin ich in den Kindergarten gegangen.',
+    'في الثالثة دخلت روضة الأطفال.',
+  ),
+  Word.noun(
+    _die,
+    'Schulzeit',
+    null,
+    'سنوات الدراسة',
+    'Meine Schulzeit war schön.',
+    'كانت سنوات دراستي جميلة.',
+  ),
+  Word.noun(
+    _der,
+    'Schüler',
+    'Schüler',
+    'تلميذ',
+    'Er war ein guter Schüler.',
+    'كان تلميذاً جيّداً.',
+  ),
+  Word.noun(
+    _die,
+    'Schülerin',
+    'Schülerinnen',
+    'تلميذة',
+    'Die Schülerin hat eine Frage.',
+    'التلميذة عندها سؤال.',
+  ),
+  Word.noun(
+    _die,
+    'Klasse',
+    'Klassen',
+    'صفّ / قسم',
+    'In meiner Klasse waren dreißig Kinder.',
+    'كان في صفّي ثلاثون طفلاً.',
+  ),
+  Word.noun(
+    _der,
+    'Klassenkamerad',
+    'Klassenkameraden',
+    'زميل الصفّ',
+    'Ich treffe noch oft meine Klassenkameraden.',
+    'ما زلت ألتقي زملاء الصفّ كثيراً.',
+  ),
+  Word.noun(
+    _das,
+    'Taschengeld',
+    null,
+    'مصروف الجيب',
+    'Ich habe jede Woche fünf Euro Taschengeld bekommen.',
+    'كنت آخذ خمسة يوروهات مصروفاً كلّ أسبوع.',
+  ),
+  Word(
+    'verbieten',
+    'يمنع',
+    'Meine Mutter hat mir das Handy verboten.',
+    'منعتني أمّي من الهاتف.',
+  ),
+  Word(
+    'erlauben',
+    'يسمح',
+    'Mein Vater hat es mir erlaubt.',
+    'سمح لي أبي بذلك.',
+  ),
+  Word(
+    'schimpfen',
+    'يوبّخ',
+    'Die Lehrerin hat mit uns geschimpft.',
+    'وبّختنا المعلّمة.',
+  ),
+  Word(
+    'aufpassen',
+    'ينتبه / يعتني بـ',
+    'Kannst du auf meinen kleinen Bruder aufpassen?',
+    'هل تستطيع أن تعتني بأخي الصغير؟',
+  ),
+  Word.noun(
+    _das,
+    'Verbot',
+    'Verbote',
+    'منع / حظر',
+    'Zu Hause gab es viele Verbote.',
+    'كانت في البيت أشياء ممنوعة كثيرة.',
+  ),
+  Word.noun(
+    _die,
+    'Strafe',
+    'Strafen',
+    'عقوبة',
+    'Als Strafe durfte ich nicht fernsehen.',
+    'كعقوبة لم يُسمح لي بمشاهدة التلفاز.',
+  ),
+];
