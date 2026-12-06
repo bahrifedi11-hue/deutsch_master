@@ -94,6 +94,7 @@ import 'lessons/a2_hospital.dart';
 import 'lessons/a2_job_search.dart';
 import 'lessons/a2_workplace.dart';
 import 'lessons/a2_travel_planning.dart';
+import 'lessons/a2_travel_problems.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -251,6 +252,7 @@ abstract final class Course {
         a2JobSearch,
         a2Workplace,
         a2TravelPlanning,
+        a2TravelProblems,
       ],
     ),
     LevelDefinition(
