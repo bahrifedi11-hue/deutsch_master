@@ -87,6 +87,7 @@ import 'lessons/a2_weil.dart';
 import 'lessons/a2_dass.dart';
 import 'lessons/a2_wenn.dart';
 import 'lessons/a2_indirect_questions.dart';
+import 'lessons/a2_reflexive_verbs.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -237,6 +238,7 @@ abstract final class Course {
         a2Dass,
         a2Wenn,
         a2IndirectQuestions,
+        a2ReflexiveVerbs,
       ],
     ),
     LevelDefinition(
