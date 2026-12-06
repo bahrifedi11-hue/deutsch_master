@@ -23,15 +23,15 @@ const a2Weil = Lesson(
       phrases: [
         Phrase(
           'Ich bin müde, weil ich viel arbeite.',
-          'weil: الفعل في الآخر',
+          '[[weil]]: الفعل في الآخر',
         ),
         Phrase(
           'Ich bin müde, denn ich arbeite viel.',
-          'denn: الترتيب العادي',
+          '[[denn]]: الترتيب العادي',
         ),
         Phrase(
           'Ich arbeite viel, deshalb bin ich müde.',
-          'deshalb (نتيجة): الفعل بعده مباشرة',
+          '[[deshalb]] (نتيجة): الفعل بعده مباشرة',
         ),
       ],
     ),

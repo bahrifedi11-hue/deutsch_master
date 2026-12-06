@@ -22,7 +22,7 @@ const a2Hospital = Lesson(
           'الشخص الذي يتألّم في Dativ، والعضو هو الفاعل:',
       phrases: [
         Phrase('Mir tut der Rücken weh.', 'ظهري يؤلمني.'),
-        Phrase('Mir tun die Füße weh.', 'قدماي تؤلمانني (جمع: tun).'),
+        Phrase('Mir tun die Füße weh.', 'قدماي تؤلمانني (جمع: [[tun]]).'),
         Phrase('Tut Ihnen das weh?', 'هل يؤلمك هذا؟'),
         Phrase('Dem Kind tut der Bauch weh.', 'بطن الطفل يؤلمه.'),
       ],

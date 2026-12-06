@@ -14,10 +14,10 @@ const a2ReflexiveVerbs = Lesson(
           'الفعل المنعكس يعود على الفاعل نفسه: [[Ich wasche mich.]] '
           '(أغسل نفسي). الضمير يتغيّر مع الفاعل:',
       phrases: [
-        Phrase('ich → mich · du → dich', 'Ich wasche mich. · Du wäschst dich.'),
-        Phrase('er/sie/es → sich', 'Er rasiert sich.'),
-        Phrase('wir → uns · ihr → euch', 'Wir beeilen uns.'),
-        Phrase('sie/Sie → sich', 'Sie ruhen sich aus.'),
+        Phrase('ich → mich · du → dich', '[[Ich wasche mich.]] · [[Du wäschst dich.]]'),
+        Phrase('er/sie/es → sich', '[[Er rasiert sich.]]'),
+        Phrase('wir → uns · ihr → euch', '[[Wir beeilen uns.]]'),
+        Phrase('sie/Sie → sich', '[[Sie ruhen sich aus.]]'),
       ],
     ),
     ExplanationSection(
