@@ -1,0 +1,167 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 35 من A2: الأحلام والخطط المستقبلية.
+const a2FutureWords = <Word>[
+  Word.noun(
+    _der,
+    'Vorsatz',
+    'Vorsätze',
+    'عزم / قرار شخصي',
+    'Mein Vorsatz für das neue Jahr: mehr Sport.',
+    'قراري للعام الجديد: رياضة أكثر.',
+  ),
+  Word(
+    'vorhaben',
+    'ينوي',
+    'Was hast du am Wochenende vor?',
+    'ماذا تنوي أن تفعل في نهاية الأسبوع؟',
+  ),
+  Word.noun(
+    _die,
+    'Absicht',
+    'Absichten',
+    'نيّة',
+    'Ich habe die Absicht, ein Haus zu kaufen.',
+    'لديّ نيّة شراء بيت.',
+  ),
+  Word(
+    'beschließen',
+    'يقرّر',
+    'Wir haben beschlossen, nach Wien zu ziehen.',
+    'قرّرنا أن ننتقل إلى فيينا.',
+  ),
+  Word.noun(
+    _die,
+    'Entscheidung',
+    'Entscheidungen',
+    'قرار',
+    'Das war eine schwere Entscheidung.',
+    'كان ذلك قراراً صعباً.',
+  ),
+  Word(
+    'sich entscheiden',
+    'يختار / يحسم أمره',
+    'Ich kann mich nicht entscheiden.',
+    'لا أستطيع أن أحسم أمري.',
+  ),
+  Word(
+    'träumen',
+    'يحلم',
+    'Ich träume von einer Reise um die Welt.',
+    'أحلم برحلة حول العالم.',
+  ),
+  Word(
+    'verwirklichen',
+    'يحقّق',
+    'Sie will ihren Traum verwirklichen.',
+    'تريد أن تحقّق حلمها.',
+  ),
+  Word.noun(
+    _die,
+    'Karriere',
+    'Karrieren',
+    'مسيرة مهنية',
+    'Er hat eine tolle Karriere gemacht.',
+    'حقّق مسيرة مهنية رائعة.',
+  ),
+  Word(
+    'selbstständig',
+    'مستقلّ (يعمل لحسابه)',
+    'Meine Schwester ist seit einem Jahr selbstständig.',
+    'أختي تعمل لحسابها منذ سنة.',
+  ),
+  Word(
+    'gründen',
+    'يؤسّس',
+    'Er wird eine eigene Firma gründen.',
+    'سيؤسّس شركة خاصّة به.',
+  ),
+  Word.noun(
+    _das,
+    'Unternehmen',
+    'Unternehmen',
+    'شركة / مؤسّسة',
+    'Das Unternehmen hat 50 Mitarbeiter.',
+    'في الشركة خمسون موظّفاً.',
+  ),
+  Word.noun(
+    _die,
+    'Rente',
+    'Renten',
+    'التقاعد / معاش التقاعد',
+    'Mein Opa ist seit zwei Jahren in Rente.',
+    'جدّي متقاعد منذ سنتين.',
+  ),
+  Word(
+    'eines Tages',
+    'يوماً ما',
+    'Eines Tages werde ich ein Restaurant eröffnen.',
+    'يوماً ما سأفتح مطعماً.',
+  ),
+  Word(
+    'irgendwann',
+    'في وقت ما',
+    'Irgendwann möchte ich Kinder haben.',
+    'في وقت ما أريد أن يكون لي أطفال.',
+  ),
+  Word(
+    'bestimmt',
+    'بالتأكيد',
+    'Das wird bestimmt ein schöner Tag.',
+    'سيكون بالتأكيد يوماً جميلاً.',
+  ),
+  Word(
+    'wahrscheinlich',
+    'على الأرجح',
+    'Morgen wird es wahrscheinlich regnen.',
+    'غداً ستمطر على الأرجح.',
+  ),
+  Word(
+    'hoffentlich',
+    'نأمل أن / عسى',
+    'Hoffentlich bestehe ich die Prüfung.',
+    'آمل أن أنجح في الامتحان.',
+  ),
+  Word.noun(
+    _die,
+    'Hoffnung',
+    'Hoffnungen',
+    'أمل',
+    'Ich habe die Hoffnung nicht verloren.',
+    'لم أفقد الأمل.',
+  ),
+  Word.noun(
+    _der,
+    'Schritt',
+    'Schritte',
+    'خطوة',
+    'Der erste Schritt ist immer der schwerste.',
+    'الخطوة الأولى دائماً هي الأصعب.',
+  ),
+  Word.noun(
+    _die,
+    'Herausforderung',
+    'Herausforderungen',
+    'تحدٍّ',
+    'Die neue Stelle ist eine große Herausforderung.',
+    'الوظيفة الجديدة تحدٍّ كبير.',
+  ),
+  Word(
+    'sich vorstellen',
+    'يتخيّل / يعرّف بنفسه',
+    'Ich kann mir gut vorstellen, in Spanien zu leben.',
+    'أستطيع أن أتخيّل جيّداً العيش في إسبانيا.',
+  ),
+  Word.noun(
+    _die,
+    'Veränderung',
+    'Veränderungen',
+    'تغيير',
+    'In meinem Leben gab es viele Veränderungen.',
+    'كانت في حياتي تغييرات كثيرة.',
+  ),
+];
