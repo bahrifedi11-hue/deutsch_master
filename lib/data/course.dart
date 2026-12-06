@@ -92,6 +92,7 @@ import 'lessons/a2_reflexive_prepositions.dart';
 import 'lessons/a2_health.dart';
 import 'lessons/a2_hospital.dart';
 import 'lessons/a2_job_search.dart';
+import 'lessons/a2_workplace.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -247,6 +248,7 @@ abstract final class Course {
         a2Health,
         a2Hospital,
         a2JobSearch,
+        a2Workplace,
       ],
     ),
     LevelDefinition(
