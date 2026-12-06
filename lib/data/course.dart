@@ -79,6 +79,7 @@ import 'lessons/a2_perfect_mixed.dart';
 import 'lessons/a2_past_modal_verbs.dart';
 import 'lessons/a2_past_narration.dart';
 import 'lessons/a2_comparative.dart';
+import 'lessons/a2_superlative.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -221,6 +222,7 @@ abstract final class Course {
         a2PastModalVerbs,
         a2PastNarration,
         a2Comparative,
+        a2Superlative,
       ],
     ),
     LevelDefinition(
