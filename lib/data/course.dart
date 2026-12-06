@@ -97,6 +97,7 @@ import 'lessons/a2_travel_planning.dart';
 import 'lessons/a2_travel_problems.dart';
 import 'lessons/a2_flat_hunting.dart';
 import 'lessons/a2_house_rules.dart';
+import 'lessons/a2_authorities.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -257,6 +258,7 @@ abstract final class Course {
         a2TravelProblems,
         a2FlatHunting,
         a2HouseRules,
+        a2Authorities,
       ],
     ),
     LevelDefinition(
