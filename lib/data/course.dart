@@ -82,6 +82,7 @@ import 'lessons/a2_comparative.dart';
 import 'lessons/a2_superlative.dart';
 import 'lessons/a2_adjective_definite.dart';
 import 'lessons/a2_adjective_indefinite.dart';
+import 'lessons/a2_adjective_no_article.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -227,6 +228,7 @@ abstract final class Course {
         a2Superlative,
         a2AdjectiveDefinite,
         a2AdjectiveIndefinite,
+        a2AdjectiveNoArticle,
       ],
     ),
     LevelDefinition(
