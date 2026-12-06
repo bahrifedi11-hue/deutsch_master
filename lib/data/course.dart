@@ -85,6 +85,7 @@ import 'lessons/a2_adjective_indefinite.dart';
 import 'lessons/a2_adjective_no_article.dart';
 import 'lessons/a2_weil.dart';
 import 'lessons/a2_dass.dart';
+import 'lessons/a2_wenn.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -233,6 +234,7 @@ abstract final class Course {
         a2AdjectiveNoArticle,
         a2Weil,
         a2Dass,
+        a2Wenn,
       ],
     ),
     LevelDefinition(
