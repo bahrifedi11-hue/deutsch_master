@@ -20,10 +20,7 @@ const a2IndirectQuestions = Lesson(
       title: 'سؤال نعم/لا: ob',
       body: 'إذا لم تكن في السؤال أداة استفهام نستعمل [[ob]] (هل):',
       phrases: [
-        Phrase(
-          'Ist das Büro heute geöffnet?',
-          'هل المكتب مفتوح اليوم؟',
-        ),
+        Phrase('Ist das Büro heute geöffnet?', 'هل المكتب مفتوح اليوم؟'),
         Phrase(
           'Ich weiß nicht, ob das Büro heute geöffnet ist.',
           'لا أعرف هل المكتب مفتوح اليوم.',
@@ -60,10 +57,7 @@ const a2IndirectQuestions = Lesson(
       'Mir ist unklar, warum die Rechnung so hoch ist.',
       'ليس واضحاً لي لماذا الفاتورة مرتفعة هكذا.',
     ),
-    Phrase(
-      'Ich frage nach, wann mein Paket ankommt.',
-      'أستفسر متى يصل طردي.',
-    ),
+    Phrase('Ich frage nach, wann mein Paket ankommt.', 'أستفسر متى يصل طردي.'),
   ],
   exercises: [
     FillBlankExercise(
@@ -93,8 +87,7 @@ const a2IndirectQuestions = Lesson(
       explanation: '[[Wie spät ist es?]] ← [[wie spät es ist]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Ich möchte wissen, ___ das Formular kostenlos ist.]]',
+      prompt: 'أكمل: [[Ich möchte wissen, ___ das Formular kostenlos ist.]]',
       answer: 'ob',
       explanation: 'لا أداة استفهام، إذن [[ob]].',
     ),
@@ -163,8 +156,7 @@ const a2IndirectQuestions = Lesson(
       explanation: '[[warum die Hotline besetzt ist]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل بالفعل: [[Ich frage, wann der Techniker ___.]] (kommen)',
+      prompt: 'أكمل بالفعل: [[Ich frage, wann der Techniker ___.]] (kommen)',
       answer: 'kommt',
       topic: 'w-question',
       explanation: '[[wann der Techniker kommt]].',
@@ -219,8 +211,7 @@ const a2IndirectQuestions = Lesson(
       explanation: '[[ob mein Paket schon da ist]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Können Sie mir sagen, ___ ich hier parken darf?]]',
+      prompt: 'أكمل: [[Können Sie mir sagen, ___ ich hier parken darf?]]',
       answer: 'ob',
       topic: 'ob',
       explanation: '[[Darf ich hier parken?]] سؤال نعم/لا: [[ob]].',

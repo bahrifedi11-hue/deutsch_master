@@ -18,8 +18,7 @@ const a2AdjectiveDefinite = Lesson(
     ),
     ExplanationSection(
       title: 'متى -e؟',
-      body:
-          '[[-e]] في Nominativ المفرد كلّه، وفي Akkusativ للمؤنّث والمحايد:',
+      body: '[[-e]] في Nominativ المفرد كلّه، وفي Akkusativ للمؤنّث والمحايد:',
       phrases: [
         Phrase('der große Mann', 'الرجل الطويل (Nominativ)'),
         Phrase('die blonde Frau', 'المرأة الشقراء'),
@@ -40,26 +39,14 @@ const a2AdjectiveDefinite = Lesson(
     ),
   ],
   examples: [
-    Phrase(
-      'Der junge Mann hat einen langen Bart.',
-      'للشابّ لحية طويلة.',
-    ),
+    Phrase('Der junge Mann hat einen langen Bart.', 'للشابّ لحية طويلة.'),
     Phrase(
       'Die schlanke Frau mit den lockigen Haaren ist meine Lehrerin.',
       'المرأة الرشيقة ذات الشعر المجعّد هي معلّمتي.',
     ),
-    Phrase(
-      'Kennst du das hübsche Mädchen?',
-      'هل تعرف البنت الجميلة؟',
-    ),
-    Phrase(
-      'Ich spreche mit dem neuen Kollegen.',
-      'أتحدّث مع الزميل الجديد.',
-    ),
-    Phrase(
-      'Dieser alte Mann ist sehr nett.',
-      'هذا الرجل العجوز لطيف جدّاً.',
-    ),
+    Phrase('Kennst du das hübsche Mädchen?', 'هل تعرف البنت الجميلة؟'),
+    Phrase('Ich spreche mit dem neuen Kollegen.', 'أتحدّث مع الزميل الجديد.'),
+    Phrase('Dieser alte Mann ist sehr nett.', 'هذا الرجل العجوز لطيف جدّاً.'),
   ],
   exercises: [
     FillBlankExercise(

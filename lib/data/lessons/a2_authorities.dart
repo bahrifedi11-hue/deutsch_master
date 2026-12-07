@@ -205,8 +205,7 @@ const a2Authorities = Lesson(
       explanation: '[[Könnten Sie mir bitte helfen?]]',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Würden Sie bitte hier ___?]] (unterschreiben)',
+      prompt: 'أكمل: [[Würden Sie bitte hier ___?]] (unterschreiben)',
       answer: 'unterschreiben',
       topic: 'word-order',
       explanation: 'المصدر في الآخر.',

@@ -18,8 +18,7 @@ const a2Hospital = Lesson(
     ),
     ExplanationSection(
       title: 'wehtun مع Dativ',
-      body:
-          'الشخص الذي يتألّم في Dativ، والعضو هو الفاعل:',
+      body: 'الشخص الذي يتألّم في Dativ، والعضو هو الفاعل:',
       phrases: [
         Phrase('Mir tut der Rücken weh.', 'ظهري يؤلمني.'),
         Phrase('Mir tun die Füße weh.', 'قدماي تؤلمانني (جمع: [[tun]]).'),
@@ -40,18 +39,9 @@ const a2Hospital = Lesson(
       'Ich habe mir beim Fußball das Bein gebrochen.',
       'كسرت ساقي أثناء لعب كرة القدم.',
     ),
-    Phrase(
-      'Mir tut der Hals seit gestern weh.',
-      'حلقي يؤلمني منذ أمس.',
-    ),
-    Phrase(
-      'Sie hat sich in den Finger geschnitten.',
-      'جرحت إصبعها.',
-    ),
-    Phrase(
-      'Wo tut es Ihnen weh?',
-      'أين يؤلمك؟',
-    ),
+    Phrase('Mir tut der Hals seit gestern weh.', 'حلقي يؤلمني منذ أمس.'),
+    Phrase('Sie hat sich in den Finger geschnitten.', 'جرحت إصبعها.'),
+    Phrase('Wo tut es Ihnen weh?', 'أين يؤلمك؟'),
     Phrase(
       'Nach der Operation hat mir der Rücken wehgetan.',
       'بعد العملية آلمني ظهري.',

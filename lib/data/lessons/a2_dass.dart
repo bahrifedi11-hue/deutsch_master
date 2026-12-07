@@ -18,8 +18,7 @@ const a2Dass = Lesson(
     ),
     ExplanationSection(
       title: 'الفعل في الآخر',
-      body:
-          'مثل [[weil]]: الفعل المصرَّف في آخر جملة [[dass]]:',
+      body: 'مثل [[weil]]: الفعل المصرَّف في آخر جملة [[dass]]:',
       phrases: [
         Phrase(
           'Ich glaube, dass Plastik gefährlich ist.',
@@ -95,8 +94,7 @@ const a2Dass = Lesson(
       explanation: '[[dass du bald kommst]]: الفعل في الآخر.',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Er sagt, dass er die Flaschen ___.]] (wegwerfen)',
+      prompt: 'أكمل: [[Er sagt, dass er die Flaschen ___.]] (wegwerfen)',
       answer: 'wegwirft',
       explanation: 'الفعل المنفصل يتّصل في الآخر: [[wegwirft]].',
     ),
@@ -226,8 +224,7 @@ const a2Dass = Lesson(
       explanation: '[[rausbringen]] يتّصل في الآخر: [[rausbringt]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Ich hoffe, dass der Zug pünktlich ___.]] (ankommen)',
+      prompt: 'أكمل: [[Ich hoffe, dass der Zug pünktlich ___.]] (ankommen)',
       answer: 'ankommt',
       topic: 'separable',
       explanation: '[[ankommen]]: [[dass der Zug ankommt]].',

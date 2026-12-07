@@ -6,12 +6,7 @@ const _das = Article.das;
 
 /// كلمات الدرس 19 من A2: البيئة.
 const a2DassWords = <Word>[
-  Word(
-    'dass',
-    'أنّ',
-    'Ich glaube, dass er recht hat.',
-    'أظنّ أنّه على حقّ.',
-  ),
+  Word('dass', 'أنّ', 'Ich glaube, dass er recht hat.', 'أظنّ أنّه على حقّ.'),
   Word.noun(
     _die,
     'Meinung',
@@ -142,12 +137,7 @@ const a2DassWords = <Word>[
     'Ich bringe die Pfandflaschen in den Supermarkt.',
     'أُرجع الزجاجات المسترجعة إلى السوبرماركت.',
   ),
-  Word(
-    'wegwerfen',
-    'يرمي',
-    'Wirf das Papier nicht weg!',
-    'لا ترمِ الورق!',
-  ),
+  Word('wegwerfen', 'يرمي', 'Wirf das Papier nicht weg!', 'لا ترمِ الورق!'),
   Word.noun(
     _der,
     'Biomüll',

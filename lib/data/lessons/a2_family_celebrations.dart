@@ -23,18 +23,9 @@ const a2FamilyCelebrations = Lesson(
           'Wir schenken dem Brautpaar einen Gutschein.',
           'اسمان: Dativ قبل Akkusativ',
         ),
-        Phrase(
-          'Wir schenken ihm einen Gutschein.',
-          'ضمير واسم: الضمير أوّلاً',
-        ),
-        Phrase(
-          'Wir schenken ihn dem Brautpaar.',
-          'ضمير واسم: الضمير أوّلاً',
-        ),
-        Phrase(
-          'Wir schenken ihn ihm.',
-          'ضميران: Akkusativ قبل Dativ',
-        ),
+        Phrase('Wir schenken ihm einen Gutschein.', 'ضمير واسم: الضمير أوّلاً'),
+        Phrase('Wir schenken ihn dem Brautpaar.', 'ضمير واسم: الضمير أوّلاً'),
+        Phrase('Wir schenken ihn ihm.', 'ضميران: Akkusativ قبل Dativ'),
       ],
     ),
     ExplanationSection(
@@ -50,10 +41,7 @@ const a2FamilyCelebrations = Lesson(
       'Die Großeltern schenken dem Baby einen Teddy.',
       'الجدّان يهديان الرضيع دبّاً.',
     ),
-    Phrase(
-      'Ich zeige dir die Fotos von der Hochzeit.',
-      'أُريك صور العرس.',
-    ),
+    Phrase('Ich zeige dir die Fotos von der Hochzeit.', 'أُريك صور العرس.'),
     Phrase(
       'Der Trauzeuge bringt dem Bräutigam die Ringe.',
       'شاهد العقد يحضر الخواتم للعريس.',
@@ -99,8 +87,7 @@ const a2FamilyCelebrations = Lesson(
       explanation: 'ضمير واسم: الضمير [[ihm]] أوّلاً.',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Der Ring? Er hat ___ ihr bei der Verlobung gegeben.]]',
+      prompt: 'أكمل: [[Der Ring? Er hat ___ ihr bei der Verlobung gegeben.]]',
       answer: 'ihn',
       explanation: '[[der Ring]] في Akkusativ: [[ihn]]، قبل [[ihr]].',
     ),
@@ -170,8 +157,7 @@ const a2FamilyCelebrations = Lesson(
       explanation: '[[der Bräutigam]] في Dativ: [[dem]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Ich schicke ___ Schwiegermutter eine Karte.]] (meine)',
+      prompt: 'أكمل: [[Ich schicke ___ Schwiegermutter eine Karte.]] (meine)',
       answer: 'meiner',
       topic: 'two-objects',
       explanation: 'المؤنّث في Dativ: [[meiner]].',

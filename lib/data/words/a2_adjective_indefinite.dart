@@ -21,12 +21,7 @@ const a2AdjectiveIndefiniteWords = <Word>[
     'Ehrlichkeit ist eine wichtige Eigenschaft.',
     'الصدق صفة مهمّة.',
   ),
-  Word(
-    'ehrlich',
-    'صادق',
-    'Sie ist ein ehrlicher Mensch.',
-    'هي إنسانة صادقة.',
-  ),
+  Word('ehrlich', 'صادق', 'Sie ist ein ehrlicher Mensch.', 'هي إنسانة صادقة.'),
   Word(
     'fleißig',
     'مجتهد',
@@ -45,12 +40,7 @@ const a2AdjectiveIndefiniteWords = <Word>[
     'Er erzählt immer lustige Geschichten.',
     'يحكي دائماً قصصاً مضحكة.',
   ),
-  Word(
-    'ernst',
-    'جادّ',
-    'Mein Vater ist ein ernster Mann.',
-    'أبي رجل جادّ.',
-  ),
+  Word('ernst', 'جادّ', 'Mein Vater ist ein ernster Mann.', 'أبي رجل جادّ.'),
   Word(
     'geduldig',
     'صبور',
@@ -93,12 +83,7 @@ const a2AdjectiveIndefiniteWords = <Word>[
     'Er ist zu geizig für ein Geschenk.',
     'هو بخيل جدّاً ولا يشتري هدية.',
   ),
-  Word(
-    'klug',
-    'ذكيّ / حكيم',
-    'Das ist eine kluge Idee.',
-    'هذه فكرة ذكيّة.',
-  ),
+  Word('klug', 'ذكيّ / حكيم', 'Das ist eine kluge Idee.', 'هذه فكرة ذكيّة.'),
   Word(
     'dumm',
     'غبيّ / سخيف',

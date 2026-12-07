@@ -41,18 +41,9 @@ const a2ReflexivePrepositions = Lesson(
     ),
   ],
   examples: [
-    Phrase(
-      'Ich interessiere mich für Musik.',
-      'أهتمّ بالموسيقى.',
-    ),
-    Phrase(
-      'Sie kümmert sich um ihre alte Nachbarin.',
-      'تعتني بجارتها العجوز.',
-    ),
-    Phrase(
-      'Wir freuen uns auf das Fest.',
-      'نحن متشوّقون للحفل.',
-    ),
+    Phrase('Ich interessiere mich für Musik.', 'أهتمّ بالموسيقى.'),
+    Phrase('Sie kümmert sich um ihre alte Nachbarin.', 'تعتني بجارتها العجوز.'),
+    Phrase('Wir freuen uns auf das Fest.', 'نحن متشوّقون للحفل.'),
     Phrase(
       'Erinnerst du dich an den Sommer in Hamburg?',
       'هل تتذكّر الصيف في هامبورغ؟',

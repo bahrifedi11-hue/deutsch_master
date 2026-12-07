@@ -35,18 +35,9 @@ const a2AdjectiveIndefinite = Lesson(
     ),
   ],
   examples: [
-    Phrase(
-      'Mein Bruder ist ein fleißiger Student.',
-      'أخي طالب مجتهد.',
-    ),
-    Phrase(
-      'Sie hat einen lustigen Freund.',
-      'لها صديق مرح.',
-    ),
-    Phrase(
-      'Das ist ein kluges Kind.',
-      'هذا طفل ذكيّ.',
-    ),
+    Phrase('Mein Bruder ist ein fleißiger Student.', 'أخي طالب مجتهد.'),
+    Phrase('Sie hat einen lustigen Freund.', 'لها صديق مرح.'),
+    Phrase('Das ist ein kluges Kind.', 'هذا طفل ذكيّ.'),
     Phrase(
       'Ich arbeite mit einer geduldigen Kollegin.',
       'أعمل مع زميلة صبورة.',

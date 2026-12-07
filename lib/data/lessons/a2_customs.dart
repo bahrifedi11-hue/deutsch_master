@@ -72,7 +72,8 @@ const a2Customs = Lesson(
       explanation: 'مرحلة واحدة في الماضي: [[als]].',
     ),
     MultipleChoiceExercise(
-      prompt: 'أكمل: [[___ Weihnachten war, haben wir immer Plätzchen gebacken.]]',
+      prompt:
+          'أكمل: [[___ Weihnachten war, haben wir immer Plätzchen gebacken.]]',
       answer: 'Wenn',
       distractors: ['Als', 'Wann'],
       optionsAreGerman: true,
@@ -83,7 +84,8 @@ const a2Customs = Lesson(
       translation: 'عندما كنت طفلاً كنت أحبّ الذهاب إلى السوق الموسمية.',
       answer: 'bin',
       distractors: ['ich bin', 'habe'],
-      explanation: 'بعد جملة [[als]]: الفعل [[bin]] أوّلاً، و[[gehen]] مع [[sein]].',
+      explanation:
+          'بعد جملة [[als]]: الفعل [[bin]] أوّلاً، و[[gehen]] مع [[sein]].',
     ),
     WordOrderExercise(
       sentence: 'Wenn ich Zeit habe, besuche ich meine Eltern.',
@@ -91,8 +93,7 @@ const a2Customs = Lesson(
       explanation: 'الحاضر: [[wenn]]، والفعل الرئيسي أوّلاً بعد الفاصلة.',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[___ wir in Berlin angekommen sind, hat es geschneit.]]',
+      prompt: 'أكمل: [[___ wir in Berlin angekommen sind, hat es geschneit.]]',
       answer: 'Als',
       explanation: 'حدث واحد في الماضي: [[als]].',
     ),
@@ -161,8 +162,7 @@ const a2Customs = Lesson(
       explanation: '[[jedes Mal]]: تكرار، إذن [[wenn]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[___ ich im Urlaub bin, schlafe ich lange.]] (الحاضر)',
+      prompt: 'أكمل: [[___ ich im Urlaub bin, schlafe ich lange.]] (الحاضر)',
       answer: 'Wenn',
       topic: 'als-wenn',
       explanation: 'في الحاضر دائماً [[wenn]].',
@@ -174,7 +174,8 @@ const a2Customs = Lesson(
       explanation: 'حدث واحد: [[als]].',
     ),
     FillBlankExercise(
-      sentence: '___ das Zuckerfest war, haben wir immer die Verwandten besucht.',
+      sentence:
+          '___ das Zuckerfest war, haben wir immer die Verwandten besucht.',
       translation: 'كلّما جاء عيد الفطر كنّا نزور الأقارب دائماً.',
       answer: 'Wenn',
       distractors: ['Als', 'Wann'],
@@ -222,8 +223,7 @@ const a2Customs = Lesson(
       explanation: 'بعد جملة [[wenn]]: الفعل [[hat]] أوّلاً.',
     ),
     TypingExercise(
-      prompt:
-          'أكمل بالفعل: [[Als ich klein ___, hatte ich Angst vor dem Feuerwerk.]]',
+      prompt: 'أكمل بالفعل: [[Als ich klein ___, hatte ich Angst vor dem Feuerwerk.]]',
       answer: 'war',
       topic: 'word-order',
       explanation: 'الفعل في آخر جملة [[als]].',

@@ -39,18 +39,12 @@ const a2Future = Lesson(
       'Ich werde eines Tages selbstständig sein.',
       'سأعمل يوماً ما لحسابي.',
     ),
-    Phrase(
-      'Wir werden im Sommer heiraten.',
-      'سنتزوّج في الصيف.',
-    ),
+    Phrase('Wir werden im Sommer heiraten.', 'سنتزوّج في الصيف.'),
     Phrase(
       'Du wirst die Prüfung bestimmt bestehen.',
       'ستنجح في الامتحان بالتأكيد.',
     ),
-    Phrase(
-      'Was wirst du nach dem Kurs machen?',
-      'ماذا ستفعل بعد الدورة؟',
-    ),
+    Phrase('Was wirst du nach dem Kurs machen?', 'ماذا ستفعل بعد الدورة؟'),
     Phrase(
       'Sie ist nicht da. Sie wird wohl noch arbeiten.',
       'هي ليست هنا. لعلّها لا تزال تعمل.',
@@ -206,8 +200,7 @@ const a2Future = Lesson(
       explanation: 'المصدر [[treffen]] في الآخر.',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Wir werden morgen früh ___.]] (aufstehen)',
+      prompt: 'أكمل: [[Wir werden morgen früh ___.]] (aufstehen)',
       answer: 'aufstehen',
       topic: 'word-order',
       explanation: 'المصدر في الآخر، والفعل المنفصل متّصل.',

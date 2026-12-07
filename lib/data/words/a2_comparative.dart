@@ -97,12 +97,7 @@ const a2ComparativeWords = <Word>[
     'Das Dorf ist sicherer als die Stadt.',
     'القرية أكثر أماناً من المدينة.',
   ),
-  Word(
-    'gefährlich',
-    'خطير',
-    'Die Kreuzung ist gefährlich.',
-    'التقاطع خطير.',
-  ),
+  Word('gefährlich', 'خطير', 'Die Kreuzung ist gefährlich.', 'التقاطع خطير.'),
   Word.noun(
     _die,
     'Luft',

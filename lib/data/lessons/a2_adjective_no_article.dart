@@ -10,8 +10,7 @@ const a2AdjectiveNoArticle = Lesson(
   sections: [
     ExplanationSection(
       title: 'الصفة تأخذ نهاية الأداة',
-      body:
-          'إذا لم تكن هناك أداة، تأخذ الصفة نهاية الأداة نفسها:',
+      body: 'إذا لم تكن هناك أداة، تأخذ الصفة نهاية الأداة نفسها:',
       phrases: [
         Phrase('der → guter Zustand', 'حالة جيّدة'),
         Phrase('die → frische Milch', 'حليب طازج'),
@@ -44,14 +43,8 @@ const a2AdjectiveNoArticle = Lesson(
       'Suche gebrauchte Möbel für mein Zimmer.',
       'أبحث عن أثاث مستعمل لغرفتي.',
     ),
-    Phrase(
-      'Ich trinke gern heißen Tee.',
-      'أحبّ شرب الشاي الساخن.',
-    ),
-    Phrase(
-      'Zimmer mit eigenem Bad zu vermieten.',
-      'غرفة بحمّام خاصّ للإيجار.',
-    ),
+    Phrase('Ich trinke gern heißen Tee.', 'أحبّ شرب الشاي الساخن.'),
+    Phrase('Zimmer mit eigenem Bad zu vermieten.', 'غرفة بحمّام خاصّ للإيجار.'),
     Phrase(
       'Hier gibt es günstige Preise und gute Qualität.',
       'هنا أسعار مناسبة وجودة جيّدة.',

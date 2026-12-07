@@ -39,14 +39,8 @@ const a2Comparative = Lesson(
       'In der Großstadt ist das Leben teurer als auf dem Land.',
       'في المدينة الكبيرة الحياة أغلى منها في الريف.',
     ),
-    Phrase(
-      'Auf dem Land ist die Luft besser.',
-      'في الريف الهواء أفضل.',
-    ),
-    Phrase(
-      'Meine Schwester ist älter als ich.',
-      'أختي أكبر منّي.',
-    ),
+    Phrase('Auf dem Land ist die Luft besser.', 'في الريف الهواء أفضل.'),
+    Phrase('Meine Schwester ist älter als ich.', 'أختي أكبر منّي.'),
     Phrase(
       'Der Bus ist nicht so schnell wie die U-Bahn.',
       'الحافلة ليست بسرعة المترو.',

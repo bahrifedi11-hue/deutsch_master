@@ -148,12 +148,7 @@ const a2ReflexivePrepositionsWords = <Word>[
     'Am Mittwoch helfe ich im Seniorenheim.',
     'يوم الأربعاء أساعد في دار المسنّين.',
   ),
-  Word(
-    'worauf',
-    'على ماذا / إلى ماذا',
-    'Worauf wartest du?',
-    'ماذا تنتظر؟',
-  ),
+  Word('worauf', 'على ماذا / إلى ماذا', 'Worauf wartest du?', 'ماذا تنتظر؟'),
   Word(
     'darauf',
     'على ذلك / إليه',

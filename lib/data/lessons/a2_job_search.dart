@@ -42,18 +42,12 @@ const a2JobSearch = Lesson(
     ),
   ],
   examples: [
-    Phrase(
-      'Ich würde gern als Koch arbeiten.',
-      'كنت أودّ العمل طبّاخاً.',
-    ),
+    Phrase('Ich würde gern als Koch arbeiten.', 'كنت أودّ العمل طبّاخاً.'),
     Phrase(
       'Sie hätte gern einen unbefristeten Vertrag.',
       'كانت تودّ عقداً غير محدّد المدّة.',
     ),
-    Phrase(
-      'Wir wären gern flexibler.',
-      'كنّا نودّ أن نكون أكثر مرونة.',
-    ),
+    Phrase('Wir wären gern flexibler.', 'كنّا نودّ أن نكون أكثر مرونة.'),
     Phrase(
       'Würden Sie gern in der Nachtschicht arbeiten?',
       'هل تودّ العمل في الوردية الليلية؟',

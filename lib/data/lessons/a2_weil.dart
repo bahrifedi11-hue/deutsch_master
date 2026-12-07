@@ -71,7 +71,8 @@ const a2Weil = Lesson(
       translation: 'أنا متعب لأنّي نمت قليلاً.',
       answer: 'habe',
       distractors: ['bin', 'hat'],
-      explanation: 'مع [[weil]] يأتي الفعل المصرَّف في الآخر: [[geschlafen habe]].',
+      explanation:
+          'مع [[weil]] يأتي الفعل المصرَّف في الآخر: [[geschlafen habe]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -224,8 +225,7 @@ const a2Weil = Lesson(
       explanation: 'نتيجة، والفعل [[gehen]] بعدها مباشرة.',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Ich habe viel Stress, ___ schlafe ich schlecht.]]',
+      prompt: 'أكمل: [[Ich habe viel Stress, ___ schlafe ich schlecht.]]',
       answer: 'deshalb',
       topic: 'weil-denn-deshalb',
       explanation: 'نتيجة، والفعل بعدها: [[deshalb schlafe ich]].',

@@ -30,14 +30,8 @@ const a2FlatHunting = Lesson(
           'der Makler, den ich angerufen habe',
           'السمسار الذي اتّصلتُ به (Akkusativ)',
         ),
-        Phrase(
-          'die Wohnung, die ich gesehen habe',
-          'الشقّة التي رأيتها',
-        ),
-        Phrase(
-          'das Haus, das wir kaufen',
-          'البيت الذي نشتريه',
-        ),
+        Phrase('die Wohnung, die ich gesehen habe', 'الشقّة التي رأيتها'),
+        Phrase('das Haus, das wir kaufen', 'البيت الذي نشتريه'),
       ],
     ),
     ExplanationSection(
@@ -65,10 +59,7 @@ const a2FlatHunting = Lesson(
       'Die Mieter, die im Erdgeschoss wohnen, haben einen Hund.',
       'المستأجرون الذين يسكنون في الطابق الأرضي لديهم كلب.',
     ),
-    Phrase(
-      'Ich mag Wohnungen, die renoviert sind.',
-      'أحبّ الشقق المجدَّدة.',
-    ),
+    Phrase('Ich mag Wohnungen, die renoviert sind.', 'أحبّ الشقق المجدَّدة.'),
   ],
   exercises: [
     FillBlankExercise(
@@ -228,8 +219,7 @@ const a2FlatHunting = Lesson(
       explanation: 'الفعل المساعد في الآخر: [[gesehen haben]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل بالفعل: [[Das ist die Nachbarin, die oben ___.]] (wohnen)',
+      prompt: 'أكمل بالفعل: [[Das ist die Nachbarin, die oben ___.]] (wohnen)',
       answer: 'wohnt',
       topic: 'verb-end',
       explanation: '[[die oben wohnt]].',

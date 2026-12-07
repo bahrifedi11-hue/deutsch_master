@@ -41,10 +41,7 @@ const a2TravelPlanning = Lesson(
       'Im Sommer fliegen wir nach Marokko.',
       'في الصيف نسافر بالطائرة إلى المغرب.',
     ),
-    Phrase(
-      'Meine Tante wohnt in der Schweiz.',
-      'خالتي تسكن في سويسرا.',
-    ),
+    Phrase('Meine Tante wohnt in der Schweiz.', 'خالتي تسكن في سويسرا.'),
     Phrase(
       'Wir fahren ans Meer und wohnen in einer Ferienwohnung.',
       'نذهب إلى البحر ونسكن في شقّة عطلات.',

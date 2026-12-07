@@ -14,7 +14,10 @@ const a2ReflexiveVerbs = Lesson(
           'الفعل المنعكس يعود على الفاعل نفسه: [[Ich wasche mich.]] '
           '(أغسل نفسي). الضمير يتغيّر مع الفاعل:',
       phrases: [
-        Phrase('ich → mich · du → dich', '[[Ich wasche mich.]] · [[Du wäschst dich.]]'),
+        Phrase(
+          'ich → mich · du → dich',
+          '[[Ich wasche mich.]] · [[Du wäschst dich.]]',
+        ),
         Phrase('er/sie/es → sich', '[[Er rasiert sich.]]'),
         Phrase('wir → uns · ihr → euch', '[[Wir beeilen uns.]]'),
         Phrase('sie/Sie → sich', '[[Sie ruhen sich aus.]]'),
@@ -37,26 +40,11 @@ const a2ReflexiveVerbs = Lesson(
     ),
   ],
   examples: [
-    Phrase(
-      'Ich stehe auf und dusche mich.',
-      'أستيقظ وأستحمّ.',
-    ),
-    Phrase(
-      'Die Kinder putzen sich die Zähne.',
-      'الأطفال يفرشون أسنانهم.',
-    ),
-    Phrase(
-      'Wir müssen uns beeilen.',
-      'يجب أن نستعجل.',
-    ),
-    Phrase(
-      'Ich föhne mir die Haare.',
-      'أجفّف شعري بالمجفّف.',
-    ),
-    Phrase(
-      'Wie fühlen Sie sich heute?',
-      'كيف تشعر اليوم؟',
-    ),
+    Phrase('Ich stehe auf und dusche mich.', 'أستيقظ وأستحمّ.'),
+    Phrase('Die Kinder putzen sich die Zähne.', 'الأطفال يفرشون أسنانهم.'),
+    Phrase('Wir müssen uns beeilen.', 'يجب أن نستعجل.'),
+    Phrase('Ich föhne mir die Haare.', 'أجفّف شعري بالمجفّف.'),
+    Phrase('Wie fühlen Sie sich heute?', 'كيف تشعر اليوم؟'),
   ],
   exercises: [
     FillBlankExercise(
@@ -116,10 +104,7 @@ const a2ReflexiveVerbs = Lesson(
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
       answer: 'Ich wasche mir die Hände.',
-      distractors: [
-        'Ich wasche mich die Hände.',
-        'Ich wasche sich die Hände.',
-      ],
+      distractors: ['Ich wasche mich die Hände.', 'Ich wasche sich die Hände.'],
       optionsAreGerman: true,
       topic: 'dative',
     ),

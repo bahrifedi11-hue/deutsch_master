@@ -66,12 +66,7 @@ const a2CustomsWords = <Word>[
     'Meine Großeltern sind sehr religiös.',
     'جدّاي متديّنان جدّاً.',
   ),
-  Word(
-    'beten',
-    'يصلّي',
-    'Mein Vater betet jeden Tag.',
-    'أبي يصلّي كلّ يوم.',
-  ),
+  Word('beten', 'يصلّي', 'Mein Vater betet jeden Tag.', 'أبي يصلّي كلّ يوم.'),
   Word.noun(
     _das,
     'Gebet',

@@ -42,10 +42,7 @@ const a2Superlative = Lesson(
       'Die Sahara ist die größte Wüste in Afrika.',
       'الصحراء الكبرى أكبر صحراء في أفريقيا.',
     ),
-    Phrase(
-      'Welcher Berg ist am höchsten?',
-      'أيّ جبل هو الأعلى؟',
-    ),
+    Phrase('Welcher Berg ist am höchsten?', 'أيّ جبل هو الأعلى؟'),
     Phrase(
       'Im Juli ist es am heißesten.',
       'في يوليو يكون الجوّ في أشدّ حرارته.',

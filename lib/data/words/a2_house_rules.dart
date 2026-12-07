@@ -82,12 +82,7 @@ const a2HouseRulesWords = <Word>[
     'Das Waschbecken ist verstopft.',
     'المغسلة مسدودة.',
   ),
-  Word(
-    'undicht',
-    'يسرّب',
-    'Das Fenster ist undicht.',
-    'النافذة تسرّب الهواء.',
-  ),
+  Word('undicht', 'يسرّب', 'Das Fenster ist undicht.', 'النافذة تسرّب الهواء.'),
   Word.noun(
     _der,
     'Wasserhahn',

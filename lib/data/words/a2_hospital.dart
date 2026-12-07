@@ -100,18 +100,8 @@ const a2HospitalWords = <Word>[
     'Er hat sechs Wochen einen Gips getragen.',
     'وضع الجبس ستّة أسابيع.',
   ),
-  Word(
-    'gebrochen',
-    'مكسور',
-    'Das Bein ist gebrochen.',
-    'الساق مكسورة.',
-  ),
-  Word(
-    'bluten',
-    'ينزف',
-    'Mein Finger blutet.',
-    'إصبعي ينزف.',
-  ),
+  Word('gebrochen', 'مكسور', 'Das Bein ist gebrochen.', 'الساق مكسورة.'),
+  Word('bluten', 'ينزف', 'Mein Finger blutet.', 'إصبعي ينزف.'),
   Word.noun(
     _die,
     'Allergie',

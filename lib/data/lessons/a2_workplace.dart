@@ -51,14 +51,8 @@ const a2Workplace = Lesson(
       'Wir haben vor, das Projekt im Mai zu beenden.',
       'ننوي إنهاء المشروع في مايو.',
     ),
-    Phrase(
-      'Hast du Zeit, mir kurz zu helfen?',
-      'هل لديك وقت لتساعدني قليلاً؟',
-    ),
-    Phrase(
-      'Er hat angefangen, Englisch zu lernen.',
-      'بدأ يتعلّم الإنجليزية.',
-    ),
+    Phrase('Hast du Zeit, mir kurz zu helfen?', 'هل لديك وقت لتساعدني قليلاً؟'),
+    Phrase('Er hat angefangen, Englisch zu lernen.', 'بدأ يتعلّم الإنجليزية.'),
   ],
   exercises: [
     FillBlankExercise(
@@ -91,8 +85,7 @@ const a2Workplace = Lesson(
       explanation: '[[Es ist wichtig, … zu sein]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Ich habe vor, das Meeting ___.]] (vorbereiten)',
+      prompt: 'أكمل: [[Ich habe vor, das Meeting ___.]] (vorbereiten)',
       answer: 'vorzubereiten',
       explanation: '[[vor]] + [[zu]] + [[bereiten]].',
     ),
@@ -161,8 +154,7 @@ const a2Workplace = Lesson(
       explanation: 'بعد [[zu]] المصدر: [[zu rauchen]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Ich habe keine Lust, heute ___ kochen.]]',
+      prompt: 'أكمل: [[Ich habe keine Lust, heute ___ kochen.]]',
       answer: 'zu',
       topic: 'zu-infinitive',
       explanation: '[[Lust haben, … zu]].',
@@ -214,8 +206,7 @@ const a2Workplace = Lesson(
       explanation: 'بعد [[sollen]] بلا [[zu]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Es ist wichtig, früh ___.]] (anfangen)',
+      prompt: 'أكمل: [[Es ist wichtig, früh ___.]] (anfangen)',
       answer: 'anzufangen',
       topic: 'separable-modal',
       explanation: '[[an]] + [[zu]] + [[fangen]].',

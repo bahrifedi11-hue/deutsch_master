@@ -116,12 +116,7 @@ const a2SuperlativeWords = <Word>[
     'Köln liegt im Westen von Deutschland.',
     'كولونيا في غرب ألمانيا.',
   ),
-  Word(
-    'tief',
-    'عميق',
-    'Der See ist sehr tief.',
-    'البحيرة عميقة جدّاً.',
-  ),
+  Word('tief', 'عميق', 'Der See ist sehr tief.', 'البحيرة عميقة جدّاً.'),
   Word.noun(
     _der,
     'Rekord',
@@ -130,12 +125,7 @@ const a2SuperlativeWords = <Word>[
     'Sie hat einen neuen Rekord aufgestellt.',
     'سجّلت رقماً قياسياً جديداً.',
   ),
-  Word(
-    'berühmt',
-    'مشهور',
-    'Der Turm ist sehr berühmt.',
-    'البرج مشهور جدّاً.',
-  ),
+  Word('berühmt', 'مشهور', 'Der Turm ist sehr berühmt.', 'البرج مشهور جدّاً.'),
   Word.noun(
     _die,
     'Bevölkerung',

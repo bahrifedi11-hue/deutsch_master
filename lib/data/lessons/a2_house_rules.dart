@@ -36,10 +36,7 @@ const a2HouseRules = Lesson(
     ),
   ],
   examples: [
-    Phrase(
-      'Wir lassen den Klempner kommen.',
-      'سنستدعي السبّاك.',
-    ),
+    Phrase('Wir lassen den Klempner kommen.', 'سنستدعي السبّاك.'),
     Phrase(
       'Der Vermieter lässt die Fenster erneuern.',
       'المؤجّر يجعلهم يجدّدون النوافذ.',
@@ -52,10 +49,7 @@ const a2HouseRules = Lesson(
       'Lässt du dein Auto in der Werkstatt reparieren?',
       'هل تصلح سيّارتك في الورشة؟',
     ),
-    Phrase(
-      'Lass die Kinder im Hof spielen!',
-      'دع الأطفال يلعبون في الفناء!',
-    ),
+    Phrase('Lass die Kinder im Hof spielen!', 'دع الأطفال يلعبون في الفناء!'),
   ],
   exercises: [
     FillBlankExercise(
@@ -205,8 +199,7 @@ const a2HouseRules = Lesson(
       explanation: 'في Perfekt مع مصدر آخر: [[lassen]] وليس [[gelassen]].',
     ),
     TypingExercise(
-      prompt:
-          'أكمل: [[Wir lassen den Klempner ___.]] (kommen)',
+      prompt: 'أكمل: [[Wir lassen den Klempner ___.]] (kommen)',
       answer: 'kommen',
       topic: 'meaning',
       explanation: 'المصدر في الآخر: [[kommen]].',

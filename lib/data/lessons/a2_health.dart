@@ -39,10 +39,7 @@ const a2Health = Lesson(
       'Du solltest mehr Obst und Gemüse essen.',
       'عليك أن تأكل فواكه وخضاراً أكثر.',
     ),
-    Phrase(
-      'Sie sollten jeden Tag spazieren gehen.',
-      'عليك أن تتمشّى كلّ يوم.',
-    ),
+    Phrase('Sie sollten jeden Tag spazieren gehen.', 'عليك أن تتمشّى كلّ يوم.'),
     Phrase(
       'Ihr solltet nicht so spät ins Bett gehen.',
       'يجب ألّا تناموا متأخّرين هكذا.',
@@ -51,10 +48,7 @@ const a2Health = Lesson(
       'Was sollte ich tun, wenn ich nicht schlafen kann?',
       'ماذا عليّ أن أفعل إذا لم أستطع النوم؟',
     ),
-    Phrase(
-      'Man sollte fettiges Essen vermeiden.',
-      'يجب تجنّب الأكل الدسم.',
-    ),
+    Phrase('Man sollte fettiges Essen vermeiden.', 'يجب تجنّب الأكل الدسم.'),
   ],
   exercises: [
     FillBlankExercise(

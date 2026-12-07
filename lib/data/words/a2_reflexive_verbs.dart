@@ -60,12 +60,7 @@ const a2ReflexiveVerbsWords = <Word>[
     'Am Wochenende ruhe ich mich aus.',
     'في نهاية الأسبوع أستريح.',
   ),
-  Word(
-    'sich fühlen',
-    'يشعر',
-    'Wie fühlst du dich heute?',
-    'كيف تشعر اليوم؟',
-  ),
+  Word('sich fühlen', 'يشعر', 'Wie fühlst du dich heute?', 'كيف تشعر اليوم؟'),
   Word.noun(
     _die,
     'Zahnbürste',
