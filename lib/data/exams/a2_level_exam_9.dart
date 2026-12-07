@@ -304,7 +304,7 @@ const a2LevelExam9 = LevelExam(
             TrueFalseQuestion(
               id: 'r5',
               lessonId: A2Lesson.houseRules,
-              statement: 'Die Mülltonnen stehen im Keller.',
+              statement: 'Die Mülltonnen findet man im Keller.',
               answer: false,
             ),
           ],
