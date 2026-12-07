@@ -333,12 +333,21 @@ void main() {
       }
       expect(c.isLevelPassed('A1'), isTrue);
       expect(c.isLevelUnlocked('A2'), isTrue);
-      // A2 ما عندوش امتحانات شاملة: B1 يقعد مقفول.
+      // A2: الدروس برك ما يكفيوش، امتحاناتو العشرة يفتحو B1.
       final a2 = Course.levels[2];
-      expect(a2.levelExams.length, lessThan(levelExamsPerLevel));
       await c.completeAllLessons('A2');
-      expect(c.isLevelPassed('A2'), isFalse);
       expect(c.isLevelUnlocked('B1'), isFalse);
+      for (final e in a2.levelExams) {
+        await c.recordExamResult(e, levelResult(100));
+      }
+      expect(c.isLevelPassed('A2'), isTrue);
+      expect(c.isLevelUnlocked('B1'), isTrue);
+      // B1 ما عندوش امتحانات شاملة: B2 يقعد مقفول.
+      final b1 = Course.levels[3];
+      expect(b1.levelExams.length, lessThan(levelExamsPerLevel));
+      await c.completeAllLessons('B1');
+      expect(c.isLevelPassed('B1'), isFalse);
+      expect(c.isLevelUnlocked('B2'), isFalse);
     });
 
     test('ناقص امتحانات: النجاح في الموجودين الكل ما يكفيش', () {
@@ -651,6 +660,13 @@ void main() {
     (code: 'A0', counts: [12, 8, 8], grammar: 8, reading: (8, 0), words: 300),
     (
       code: 'A1',
+      counts: [30, 20, 20],
+      grammar: 20,
+      reading: (13, 20),
+      words: 805,
+    ),
+    (
+      code: 'A2',
       counts: [30, 20, 20],
       grammar: 20,
       reading: (13, 20),
