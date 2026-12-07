@@ -19,6 +19,9 @@ abstract class SpeechRecognizer {
   Future<void> stop();
 }
 
+/// يصنع التعرّف على الكلام (القراءة والنطق). في التستات يتعوّض بتعرّف وهمي.
+SpeechRecognizer Function() createSpeechRecognizer = SttRecognizer.new;
+
 class SttRecognizer implements SpeechRecognizer {
   final _stt = SpeechToText();
   String? _locale;

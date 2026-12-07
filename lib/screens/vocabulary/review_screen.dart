@@ -6,7 +6,9 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
+import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
+import '../../widgets/word_image.dart';
 
 /// المراجعة اليومية بالبطاقات: الكلمة بالألماني، ومن بعد قلب البطاقة
 /// (المعنى، الجمع، المثال)، والطالب يقول تذكّرها ولا لا.
@@ -130,6 +132,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 const SizedBox(height: 20),
                 const Divider(color: AppColors.divider),
                 const SizedBox(height: 12),
+                WordImage(word: word, height: 140),
                 Text(
                   word.arabic,
                   key: const ValueKey('review-meaning'),
@@ -158,6 +161,13 @@ class _ReviewScreenState extends State<ReviewScreen> {
                   style: textTheme.bodyMedium?.copyWith(
                     color: AppColors.textSecondary,
                   ),
+                ),
+                const SizedBox(height: 16),
+                OutlinedButton.icon(
+                  key: const ValueKey('review-pronounce'),
+                  onPressed: () => PronunciationSheet.show(context, word),
+                  icon: const Icon(Icons.mic_none),
+                  label: const Text('تدرّب على النطق'),
                 ),
               ] else ...[
                 const SizedBox(height: 20),

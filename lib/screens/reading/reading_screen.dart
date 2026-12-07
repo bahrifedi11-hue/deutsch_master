@@ -20,9 +20,6 @@ class ReadingScreen extends StatefulWidget {
 
   final ReadingPassage passage;
 
-  /// في التستات يتعوّض بتعرّف وهمي على الكلام.
-  static SpeechRecognizer Function() createRecognizer = SttRecognizer.new;
-
   /// بلاصة شرح الأغلاط بالذكاء الاصطناعي (توّا ما فماش).
   static MistakeExplainer Function() createExplainer = NoMistakeExplainer.new;
 
@@ -94,7 +91,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
   Future<void> _openAloud() async {
     setState(() => _step = _Step.aloud);
     if (_available != null) return;
-    final recognizer = _recognizer ??= ReadingScreen.createRecognizer();
+    final recognizer = _recognizer ??= createSpeechRecognizer();
     final ok = await recognizer.initialize();
     if (mounted) setState(() => _available = ok);
   }

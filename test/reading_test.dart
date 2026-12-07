@@ -2,50 +2,11 @@ import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/models/reading.dart';
 import 'package:deutsch_master/screens/reading/reading_screen.dart';
 import 'package:deutsch_master/services/read_aloud.dart';
-import 'package:deutsch_master/services/speech_recognizer.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'helpers.dart';
-
-/// تعرّف وهمي على الكلام: يرجّع [transcript] كي يبدا يسمع.
-class FakeRecognizer implements SpeechRecognizer {
-  FakeRecognizer({this.available = true, this.transcript = ''});
-
-  final bool available;
-  String transcript;
-  void Function()? _onDone;
-  int starts = 0;
-
-  @override
-  Future<bool> initialize() async => available;
-
-  @override
-  Future<void> start({
-    required void Function(String text) onText,
-    required void Function() onDone,
-  }) async {
-    starts++;
-    _onDone = onDone;
-    // الجلسة الأولى برك تجيب النص؛ اللي بعدها (بعد السكتة) فارغة.
-    if (starts == 1) onText(transcript);
-  }
-
-  @override
-  Future<void> stop() async {
-    final done = _onDone;
-    _onDone = null;
-    done?.call();
-  }
-}
-
-FakeRecognizer useFakeRecognizer({bool available = true, String text = ''}) {
-  final fake = FakeRecognizer(available: available, transcript: text);
-  ReadingScreen.createRecognizer = () => fake;
-  addTearDown(() => ReadingScreen.createRecognizer = SttRecognizer.new);
-  return fake;
-}
 
 /// يفتح [passage] على شاشة بحجم هاتف.
 Future<ProgressController> pumpReading(

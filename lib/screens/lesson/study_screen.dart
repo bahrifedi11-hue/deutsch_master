@@ -9,7 +9,9 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
+import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
+import '../../widgets/word_image.dart';
 import 'exercise_view.dart';
 
 sealed class _Step {
@@ -330,7 +332,8 @@ class _WordsView extends StatelessWidget {
   }
 }
 
-/// بطاقة كلمة: الكلمة بأداتها، الجمع، المعنى، المثال، والصوت.
+/// بطاقة كلمة: الصورة (كان موجودة)، الكلمة بأداتها، الجمع، المعنى، المثال،
+/// والصوت، وزرّ التدرّب على النطق.
 class WordCard extends StatelessWidget {
   const WordCard({super.key, required this.word, this.trailing});
 
@@ -354,6 +357,7 @@ class WordCard extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  WordImage(word: word),
                   GermanText(
                     word.display,
                     style: textTheme.titleLarge?.copyWith(
@@ -383,6 +387,13 @@ class WordCard extends StatelessWidget {
             Column(
               children: [
                 SpeakButton(text: word.display),
+                IconButton(
+                  key: ValueKey('pronounce-${word.key}'),
+                  tooltip: 'تدرّب على النطق',
+                  color: AppColors.primary,
+                  onPressed: () => PronunciationSheet.show(context, word),
+                  icon: const Icon(Icons.mic_none),
+                ),
                 ?trailing,
               ],
             ),
