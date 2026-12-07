@@ -287,7 +287,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
       _result = result;
       _phase = _Phase.result;
     });
-    _progress.recordExamResult(_exam, result);
+    _progress.recordExamResult(_exam, result, answers: _answers);
   }
 
   void _saveWriting() {

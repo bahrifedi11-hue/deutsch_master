@@ -97,6 +97,7 @@ void main() {
       final progress = await pumpApp(tester);
       await tester.tap(find.text('حسابي'));
       await tester.pumpAndSettle();
+      await scrollTo(tester, find.byKey(const ValueKey('plan-edit')));
       expect(find.byKey(const ValueKey('plan-tile')), findsOneWidget);
       await tapKey(tester, 'plan-edit');
       await tapKey(tester, 'goal-travel');
@@ -106,6 +107,7 @@ void main() {
       await tapKey(tester, 'onboarding-next'); // حفظ
       expect(progress.studyPlan!.goal, StudyGoal.travel);
       expect(progress.studyPlan!.dailyMinutes, 60);
+      await scrollTo(tester, find.byKey(const ValueKey('plan-tile')));
       expect(find.byKey(const ValueKey('plan-tile')), findsOneWidget);
       expect(find.textContaining('60 دقيقة'), findsOneWidget);
     });

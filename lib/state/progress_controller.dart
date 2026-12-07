@@ -7,7 +7,10 @@ import '../data/progress_store.dart';
 import '../models/day.dart';
 import '../models/exam.dart';
 import '../models/lesson.dart';
+import '../models/exercise.dart';
 import '../models/lesson_status.dart';
+import '../models/motivation.dart';
+import '../services/reminders.dart';
 import '../models/level.dart';
 import '../models/quiz_track.dart';
 import '../models/placement.dart';
@@ -96,7 +99,9 @@ class ProgressController extends ChangeNotifier {
        _placementResult = store.loadPlacementResult(),
        _placementLevel = store.loadPlacementLevel(),
        _placementSkipped = store.loadPlacementSkipped(),
-       _studyPlan = store.loadStudyPlan() {
+       _studyPlan = store.loadStudyPlan(),
+       _motivation = store.loadMotivation(),
+       _mistakes = store.loadMistakes() {
     for (final level in levels) {
       for (final lesson in level.lessons) {
         final score = store.loadBestScore(lesson.id);
@@ -147,7 +152,12 @@ class ProgressController extends ChangeNotifier {
   String? _placementLevel;
   bool _placementSkipped;
   StudyPlan? _studyPlan;
+  final Motivation _motivation;
+  final Map<String, Mistake> _mistakes;
   bool _developerMode = false;
+
+  /// يجدول التذكيرات (`main` يحطّ [LocalReminders]).
+  ReminderScheduler reminders = NoReminders();
 
   Day get today => Day.of(clock());
 
@@ -254,6 +264,38 @@ class ProgressController extends ChangeNotifier {
   Future<void> recordSupport(Lesson lesson, LessonPart part) =>
       _updateTrack(lesson, part, track(lesson, part).afterSupport());
 
+  /// جواب على تمرين ولا سؤال اختبار: يتحسب في المهارات (تقرير الجمعة)،
+  /// والغالط يدخل دفتر الأخطاء (والصحيح يخرّجو بعد يومين). التمرين
+  /// ([practice]، موش سؤال اختبار) الصحيح يعطي [Xp.exercise] مرّة وحدة.
+  Future<void> recordAnswer(
+    Lesson lesson,
+    LessonPart part,
+    Exercise exercise, {
+    required bool correct,
+    bool practice = true,
+  }) async {
+    final skill = exercise is ListeningExercise
+        ? Skill.listening
+        : part == LessonPart.grammar
+        ? Skill.grammar
+        : Skill.vocabulary;
+    _motivation.tally(today, skill, Tally(correct ? 1 : 0, 1));
+    final mistakesChanged = _noteAnswer(
+      lesson.id,
+      exercise,
+      grammar: part == LessonPart.grammar,
+      correct: correct,
+    );
+    final saves = [
+      ..._activity([
+        if (practice && correct) ('ex:${exerciseKey(exercise)}', Xp.exercise),
+      ]),
+      if (mistakesChanged) _store.saveMistakes(_mistakes),
+    ];
+    notifyListeners();
+    await Future.wait(saves);
+  }
+
   /// يسجّل محاولة في اختبار [part]. [wrongTopics] النقاط اللي غلط فيها.
   /// الدرس يكمل كي ينجح في القواعد والمفردات الزوز.
   Future<void> recordQuizAttempt(
@@ -265,13 +307,15 @@ class ProgressController extends ChangeNotifier {
     lesson,
     part,
     track(lesson, part).afterAttempt(result, wrongTopics),
+    awards: [if (result.passed) ('quiz:${lesson.id}:${part.name}', Xp.quiz)],
   );
 
   Future<void> _updateTrack(
     Lesson lesson,
     LessonPart part,
-    QuizTrack next,
-  ) async {
+    QuizTrack next, {
+    List<(String, int)> awards = const [],
+  }) async {
     final key = _trackKey(lesson, part);
     _tracks[key] = next;
     final saves = <Future<void>>[_store.saveTrack(key, next.toJson())];
@@ -281,6 +325,12 @@ class ProgressController extends ChangeNotifier {
         ..add(_store.saveCompleted(_completed))
         ..add(_store.saveCompletedOn(_completedOn));
     }
+    saves.addAll(
+      _activity([
+        ...awards,
+        if (_bothPassed(lesson)) ('lesson:${lesson.id}', Xp.lesson),
+      ]),
+    );
     saves.addAll(_resolveReviews());
     notifyListeners();
     await Future.wait(saves);
@@ -538,7 +588,14 @@ class ProgressController extends ChangeNotifier {
   /// يحفظ آخر نتيجة وأحسن نتيجة. في الامتحان الشامل: يحسب المحاولات،
   /// ويرجّع الطالب للدروس الضعيفة بعد 3 رسوبات، ويفتح المستوى الجاي كي
   /// ينجح في المستوى.
-  Future<void> recordExamResult(Exam exam, ExamResult result) async {
+  ///
+  /// [answers] أجوبة الطالب (حسب id السؤال): أسئلة القواعد الغالطة في
+  /// الامتحان الشامل تدخل دفتر الأخطاء.
+  Future<void> recordExamResult(
+    Exam exam,
+    ExamResult result, {
+    Map<String, Object> answers = const {},
+  }) async {
     final previousBest = bestExamResult(exam.id);
     final wasPassed = isExamPassed(exam);
     final best = previousBest == null || result.isBetterThan(previousBest)
@@ -553,6 +610,40 @@ class ProgressController extends ChangeNotifier {
       if (saveBest) _store.saveBestExamResult(exam.id, best),
     ];
 
+    for (final s in result.scores) {
+      final skill = switch (s.kind) {
+        ExamSectionKind.grammar => Skill.grammar,
+        ExamSectionKind.reading => Skill.reading,
+        ExamSectionKind.listening => Skill.listening,
+        ExamSectionKind.writing || ExamSectionKind.speaking => null,
+      };
+      if (skill != null) _motivation.tally(today, skill, Tally(s.score, s.max));
+    }
+    if (exam is LevelExam && answers.isNotEmpty) {
+      var changed = false;
+      for (final section in exam.sections.whereType<GrammarSection>()) {
+        for (final part in section.parts) {
+          for (final q in part.questions) {
+            final lessonId = q.lessonId;
+            if (lessonId == null || !answers.containsKey(q.id)) continue;
+            changed |= _noteAnswer(
+              lessonId,
+              _examExercise(part, q),
+              grammar: true,
+              correct: q.isCorrect(answers[q.id]),
+            );
+          }
+        }
+      }
+      if (changed) saves.add(_store.saveMistakes(_mistakes));
+    }
+    saves.addAll(
+      _activity([
+        if (exam is LevelExam && result.passed)
+          ('exam:${exam.id}', Xp.levelExam),
+      ]),
+    );
+
     if (exam is LevelExam) {
       if (!wasPassed && !result.passed) {
         saves.addAll(_recordFailure(exam, result));
@@ -566,6 +657,9 @@ class ProgressController extends ChangeNotifier {
           ..addAll(_ensureLevelStarts());
       }
     }
+    // شارة المستوى بعد ما يتسجّل النجاح فيه.
+    _checkBadges(today);
+    saves.add(_store.saveMotivation(_motivation));
     notifyListeners();
     await Future.wait(saves);
   }
@@ -665,11 +759,231 @@ class ProgressController extends ChangeNotifier {
     _wordReviews[word.key] = remembered
         ? current.remembered(t)
         : current.forgotten(t);
+    _motivation.tally(t, Skill.vocabulary, Tally(remembered ? 1 : 0, 1));
+    final saves = _activity([('review:$t', Xp.review)]);
     notifyListeners();
-    await _store.saveWordReviews({
-      for (final e in _wordReviews.entries) e.key: e.value.toJson(),
-    });
+    await Future.wait([
+      ...saves,
+      _store.saveWordReviews({
+        for (final e in _wordReviews.entries) e.key: e.value.toJson(),
+      }),
+    ]);
   }
+  // ── التحفيز: XP، السلسلة، الشارات ────────────────────────────────────
+
+  int get totalXp => _motivation.totalXp;
+
+  int get xpToday => _motivation.xpOn(today);
+
+  /// الأيام المتتالية بنشاط حقيقي (حتى اليوم ولا البارح).
+  int get streak => _motivation.streak(today);
+
+  /// تعلّم اليوم (نشاط حقيقي، موش فتح التطبيق برك).
+  bool get activeToday => _motivation.isActive(today);
+
+  /// الشارات الكل، بالترتيب.
+  List<Achievement> get achievements =>
+      badgeCatalog([for (final l in _levels) l.code]);
+
+  /// يوم الحصول على [badge]، ولا null.
+  Day? achievedOn(Achievement badge) => switch (_motivation.badges[badge.id]) {
+    final String d => Day.parse(d),
+    null => null,
+  };
+
+  int get earnedBadgeCount =>
+      achievements.where((b) => _motivation.badges.containsKey(b.id)).length;
+
+  /// كلمات الدروس اللي نجح في مفرداتها، في المستويات الكل.
+  int get learnedWordCount =>
+      _levels.fold(0, (sum, l) => sum + learnedWords(l).length);
+
+  /// نشاط حقيقي: اليوم يتحسب في السلسلة، و[awards] تعطي XP (مرّة وحدة
+  /// لكل عنصر، في حدود اليوم)، والشارات الجديدة تتسجّل. أول نشاط في النهار
+  /// يعاود يجدول التذكيرات (تذكيرات اليوم تتلغى).
+  List<Future<void>> _activity(List<(String, int)> awards) {
+    final t = today;
+    final first = _motivation.markActive(t);
+    for (final (key, xp) in awards) {
+      _motivation.award(key, xp, t);
+    }
+    _checkBadges(t);
+    if (first) unawaited(rescheduleReminders());
+    return [_store.saveMotivation(_motivation)];
+  }
+
+  void _checkBadges(Day t) {
+    final streakNow = _motivation.streak(t);
+    final words = learnedWordCount;
+    final earned = <String>{
+      if (_completed.isNotEmpty) 'first-lesson',
+      if (streakNow >= 7) 'streak-7',
+      if (streakNow >= 30) 'streak-30',
+      if (words >= 100) 'words-100',
+      if (words >= 500) 'words-500',
+      if (_readingResults.values.any((r) => r.passed)) 'first-reading',
+      for (final l in _levels)
+        if (_passedLevels.contains(l.code)) 'level-${l.code}',
+    };
+    for (final id in earned) {
+      _motivation.badges.putIfAbsent(id, () => '$t');
+    }
+  }
+
+  // ── دفتر الأخطاء ──────────────────────────────────────────────────────
+
+  /// الأسئلة اللي غلط فيها وما خرجتش بعد، الأقدم الأول.
+  List<Mistake> get mistakes =>
+      _mistakes.values.toList()..sort((a, b) => a.addedOn.compareTo(b.addedOn));
+
+  /// الدرس متاع [mistake]، ولا null (درس تنحّى).
+  Lesson? mistakeLesson(Mistake mistake) => _lessonById(mistake.lessonId);
+
+  /// جواب في تمارين دفتر الأخطاء: الصحيح في يومين مختلفين يخرّج السؤال.
+  Future<void> recordMistakePractice(
+    Mistake mistake, {
+    required bool correct,
+  }) async {
+    final e = mistake.exercise;
+    final skill = e is ListeningExercise
+        ? Skill.listening
+        : mistake.grammar
+        ? Skill.grammar
+        : Skill.vocabulary;
+    _motivation.tally(today, skill, Tally(correct ? 1 : 0, 1));
+    _noteAnswer(
+      mistake.lessonId,
+      e,
+      grammar: mistake.grammar,
+      correct: correct,
+    );
+    final saves = [
+      ..._activity([if (correct) ('ex:${mistake.key}', Xp.exercise)]),
+      _store.saveMistakes(_mistakes),
+    ];
+    notifyListeners();
+    await Future.wait(saves);
+  }
+
+  /// يحدّث الدفتر بجواب. يرجّع true كي تبدّل.
+  bool _noteAnswer(
+    String lessonId,
+    Exercise exercise, {
+    required bool grammar,
+    required bool correct,
+  }) {
+    final key = exerciseKey(exercise);
+    final existing = _mistakes[key];
+    if (correct) {
+      if (existing == null) return false;
+      final next = existing.answered(today, correct: true);
+      if (next == null) {
+        _mistakes.remove(key);
+      } else {
+        _mistakes[key] = next;
+      }
+      return true;
+    }
+    _mistakes[key] =
+        existing?.answered(today, correct: false) ??
+        Mistake(
+          key: key,
+          lessonId: lessonId,
+          grammar: grammar,
+          exercise: exercise,
+          addedOn: today,
+        );
+    return true;
+  }
+
+  /// سؤال قواعد من امتحان شامل، كتمرين اختيار (للدفتر).
+  static Exercise _examExercise(QuestionPart part, ExamQuestion q) =>
+      switch (q) {
+        ChoiceQuestion(:final question, :final options, :final answer) =>
+          MultipleChoiceExercise(
+            prompt: part.instruction,
+            german: question,
+            answer: options[answer],
+            distractors: [
+              for (var i = 0; i < options.length; i++)
+                if (i != answer) options[i],
+            ],
+            optionsAreGerman: true,
+          ),
+        TrueFalseQuestion(:final statement, :final answer) =>
+          MultipleChoiceExercise(
+            prompt: part.instruction,
+            german: statement,
+            answer: answer ? 'richtig' : 'falsch',
+            distractors: [answer ? 'falsch' : 'richtig'],
+            optionsAreGerman: true,
+          ),
+      };
+
+  // ── تقرير الجمعة ──────────────────────────────────────────────────────
+
+  /// الأسبوع اللي يوفى آخر جمعة (اليوم كان جمعة): الدروس، الكلمات
+  /// الجديدة، XP، وأضعف مهارة.
+  WeeklyReport get weeklyReport {
+    final to = lastFriday(today);
+    final from = to.addDays(-6);
+    final lessons = [
+      for (final level in _levels)
+        for (final lesson in level.lessons)
+          if (_completedOn[lesson.id] case final String d
+              when from <= Day.parse(d) && Day.parse(d) <= to)
+            lesson,
+    ];
+    var active = 0;
+    for (var d = from; d <= to; d = d.addDays(1)) {
+      if (_motivation.isActive(d)) active++;
+    }
+    return WeeklyReport(
+      from: from,
+      to: to,
+      lessons: lessons.length,
+      words: lessons.fold(0, (sum, l) => sum + l.words.length),
+      xp: _motivation.xpBetween(from, to),
+      activeDays: active,
+      skills: _motivation.talliesBetween(from, to),
+    );
+  }
+
+  // ── التذكيرات ─────────────────────────────────────────────────────────
+
+  /// شنوّة يستنّى الطالب: درس، ولا بطاقات، ولا دفتر الأخطاء.
+  String _waiting({required bool today}) {
+    final next = nextLesson;
+    if (next != null && (next.availableToday || !today)) {
+      return 'ينتظرك درس «${next.lesson.titleArabic}».';
+    }
+    var cards = 0;
+    for (var i = 0; i < _levels.length; i++) {
+      if (_isLevelUnlocked(i)) cards += dueWords(_levels[i]).length;
+    }
+    if (cards > 0) return 'لديك $cards بطاقة للمراجعة.';
+    if (_mistakes.isNotEmpty) {
+      return 'في دفتر الأخطاء ${_mistakes.length} سؤالاً للمراجعة.';
+    }
+    return 'راجع كلماتك أو اقرأ نصاً.';
+  }
+
+  /// يعاود يجدول تذكيرات الأيام الجاية حسب أيام الدراسة ووقتها.
+  Future<void> rescheduleReminders() {
+    final plan = _studyPlan;
+    if (plan == null) return reminders.schedule(const []);
+    return reminders.schedule(
+      planReminders(
+        plan: plan,
+        now: clock(),
+        activeToday: activeToday,
+        streak: streak,
+        waitingToday: _waiting(today: true),
+        waitingLater: _waiting(today: false),
+      ),
+    );
+  }
+
   // ── القراءة ───────────────────────────────────────────────────────────
 
   Lesson? _lessonById(String id) {
@@ -714,7 +1028,7 @@ class ProgressController extends ChangeNotifier {
   Future<void> saveStudyPlan(StudyPlan plan) async {
     _studyPlan = plan;
     notifyListeners();
-    await _store.saveStudyPlan(plan);
+    await Future.wait([_store.saveStudyPlan(plan), rescheduleReminders()]);
   }
 
   /// قرّر في الاختبار (عداه ولا فوّتو): ما عادش يتعرض عليه في الأول.
@@ -782,11 +1096,22 @@ class ProgressController extends ChangeNotifier {
     ReadingPassage passage,
     ReadingResult result,
   ) async {
+    _motivation.tally(
+      today,
+      Skill.reading,
+      Tally((result.quizPercent + 5) ~/ 10, 10),
+    );
     final previous = _readingResults[passage.id];
-    if (previous != null && !result.isBetterThan(previous)) return;
-    _readingResults[passage.id] = result;
+    final better = previous == null || result.isBetterThan(previous);
+    if (better) _readingResults[passage.id] = result;
+    final saves = _activity([
+      if (result.passed) ('reading:${passage.id}', Xp.reading),
+    ]);
     notifyListeners();
-    await _store.saveReadingResults(_readingResults);
+    await Future.wait([
+      ...saves,
+      if (better) _store.saveReadingResults(_readingResults),
+    ]);
   }
 }
 

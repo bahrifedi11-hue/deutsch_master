@@ -56,12 +56,17 @@ class StudyScreen extends StatefulWidget {
     required this._steps,
     required this.finishLabel,
     required this.onFinished,
+    required this.onAnswer,
   });
 
   final String title;
   final List<_Step> _steps;
   final String finishLabel;
   final Future<void> Function(ProgressController progress) onFinished;
+
+  /// جواب على تمرين (XP، المهارات، دفتر الأخطاء).
+  final void Function(ProgressController progress, Exercise e, bool correct)
+  onAnswer;
 
   /// الشرح والتمارين ([LessonPart.grammar]) ولا الكلمات وتمارينها.
   static Future<void> openStudy(
@@ -91,6 +96,8 @@ class StudyScreen extends StatefulWidget {
             ? 'انتهيت من الشرح والتمارين'
             : 'انتهيت من كلمات الدرس',
         onFinished: (p) => p.recordStudy(lesson, part),
+        onAnswer: (p, e, correct) =>
+            p.recordAnswer(lesson, part, e, correct: correct),
       ),
     );
   }
@@ -126,6 +133,8 @@ class StudyScreen extends StatefulWidget {
         ],
         finishLabel: 'انتهيت من تمارين الدعم',
         onFinished: (p) => p.recordSupport(lesson, part),
+        onAnswer: (p, e, correct) =>
+            p.recordAnswer(lesson, part, e, correct: correct),
       ),
     );
   }
@@ -245,7 +254,10 @@ class _StudyScreenState extends State<StudyScreen> {
             exercise: exercise,
             header: header,
             showExplanation: true,
-            onDone: (_) => _next(),
+            onDone: (correct) {
+              widget.onAnswer(ProgressScope.of(context), exercise, correct);
+              _next();
+            },
           ),
         },
       ),

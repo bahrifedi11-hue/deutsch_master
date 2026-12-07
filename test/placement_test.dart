@@ -236,6 +236,7 @@ void main() {
       await progress.recordPlacement(resultFor('A1'));
       await tester.tap(find.text('حسابي'));
       await tester.pumpAndSettle();
+      await scrollTo(tester, find.byKey(const ValueKey('placement-next-day')));
       expect(find.byKey(const ValueKey('placement-tile')), findsOneWidget);
       expect(find.byKey(const ValueKey('placement-next-day')), findsOneWidget);
     });

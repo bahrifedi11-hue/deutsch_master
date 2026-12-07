@@ -14,6 +14,9 @@ class Day implements Comparable<Day> {
 
   Day addDays(int days) => Day(_utc.year, _utc.month, _utc.day + days);
 
+  /// يوم الأسبوع بـ [DateTime.weekday] (1 = الاثنين).
+  int get weekday => _utc.weekday;
+
   int daysSince(Day other) => _utc.difference(other._utc).inDays;
 
   @override

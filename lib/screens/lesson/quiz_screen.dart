@@ -65,8 +65,15 @@ class _QuizScreenState extends State<QuizScreen> {
   }
 
   void _onAnswered(bool correct) {
-    _answers.add(correct);
     final questions = _questions!;
+    ProgressScope.of(context).recordAnswer(
+      _lesson,
+      _part,
+      questions[_answers.length],
+      correct: correct,
+      practice: false,
+    );
+    _answers.add(correct);
     if (_answers.length < questions.length) {
       setState(() => _index++);
       return;

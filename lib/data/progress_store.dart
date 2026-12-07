@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/exam.dart';
+import '../models/motivation.dart';
 import '../models/placement.dart';
 import '../models/reading.dart';
 import '../models/study_plan.dart';
@@ -28,6 +29,8 @@ class ProgressStore {
   static const _placementLevelKey = 'placement.level';
   static const _placementSkippedKey = 'placement.skipped';
   static const _studyPlanKey = 'onboarding.plan';
+  static const _motivationKey = 'motivation';
+  static const _mistakesKey = 'mistakes';
 
   final SharedPreferences _prefs;
 
@@ -214,4 +217,37 @@ class ProgressStore {
 
   Future<void> saveStudyPlan(StudyPlan plan) =>
       _writeJson(_studyPlanKey, plan.toJson());
+
+  // ── التحفيز ودفتر الأخطاء ─────────────────────────────────────────────
+
+  Motivation loadMotivation() {
+    final json = _readJson(_motivationKey);
+    if (json == null) return Motivation();
+    try {
+      return Motivation.fromJson(json);
+    } on Object {
+      return Motivation();
+    }
+  }
+
+  Future<void> saveMotivation(Motivation motivation) =>
+      _writeJson(_motivationKey, motivation.toJson());
+
+  /// الأسئلة اللي غلط فيها، حسب المفتاح.
+  Map<String, Mistake> loadMistakes() {
+    final mistakes = <String, Mistake>{};
+    (_readJson(_mistakesKey) ?? const {}).forEach((key, json) {
+      try {
+        mistakes[key] = Mistake.fromJson((json! as Map).cast());
+      } on Object {
+        // بيانات مكسورة: نتجاهلوها.
+      }
+    });
+    return mistakes;
+  }
+
+  Future<void> saveMistakes(Map<String, Mistake> mistakes) => _writeJson(
+    _mistakesKey,
+    {for (final e in mistakes.entries) e.key: e.value.toJson()},
+  );
 }
