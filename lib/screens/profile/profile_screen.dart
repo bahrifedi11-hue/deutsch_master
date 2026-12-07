@@ -1,12 +1,19 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../widgets/placeholder_page.dart';
+import '../placement/placement_cards.dart';
 
+/// «حسابي»: إعدادات الطالب ونتائجه.
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const PlaceholderPage(title: 'حسابي');
+    return Scaffold(
+      appBar: AppBar(title: const Text('حسابي')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+        children: const [PlacementTile()],
+      ),
+    );
   }
 }

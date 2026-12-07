@@ -5,6 +5,7 @@ import '../../widgets/continue_card.dart';
 import '../../widgets/level_map.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
+import '../placement/placement_cards.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -21,6 +22,10 @@ class HomeScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
         children: [
+          if (PlacementOfferCard.shouldShow(progress)) ...[
+            const PlacementOfferCard(),
+            const SizedBox(height: 16),
+          ],
           ContinueCard(
             next: next,
             pendingExam: exam,

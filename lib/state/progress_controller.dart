@@ -10,6 +10,7 @@ import '../models/lesson.dart';
 import '../models/lesson_status.dart';
 import '../models/level.dart';
 import '../models/quiz_track.dart';
+import '../models/placement.dart';
 import '../models/reading.dart';
 import '../models/word.dart';
 import '../models/word_review.dart';
@@ -90,7 +91,10 @@ class ProgressController extends ChangeNotifier {
        _examResults = store.loadExamResults(),
        _bestExamResults = store.loadBestExamResults(),
        _examAttempts = store.loadLevelExamAttempts(),
-       _readingResults = store.loadReadingResults() {
+       _readingResults = store.loadReadingResults(),
+       _placementResult = store.loadPlacementResult(),
+       _placementLevel = store.loadPlacementLevel(),
+       _placementSkipped = store.loadPlacementSkipped() {
     for (final level in levels) {
       for (final lesson in level.lessons) {
         final score = store.loadBestScore(lesson.id);
@@ -137,6 +141,9 @@ class ProgressController extends ChangeNotifier {
   final Map<String, LevelExamAttempts> _examAttempts;
   final Map<String, WordReview> _wordReviews = {};
   final Map<String, ReadingResult> _readingResults;
+  PlacementResult? _placementResult;
+  String? _placementLevel;
+  bool _placementSkipped;
   bool _developerMode = false;
 
   Day get today => Day.of(clock());
@@ -214,8 +221,11 @@ class ProgressController extends ChangeNotifier {
       if (i == -1) continue;
       // درس في مستوى مقفول يقعد مقفول، حتى كان اللي قبلو كمل (مثلاً في
       // وضع المطوّر).
+      // مستوى قبل المستوى اللي بدا منو بالاختبار: دروسو مفتوحة الكل
+      // للمراجعة، من غير ترتيب.
       final unlocked =
-          _isLevelUnlocked(l) && (i == 0 || isCompleted(lessons[i - 1]));
+          _isLevelUnlocked(l) &&
+          (i == 0 || l < _placementIndex || isCompleted(lessons[i - 1]));
       if (!unlocked) return LessonStatus.locked;
       // درس بدا فيه يقعد مفتوح؛ الحدّ يمنع كان بداية درس جديد.
       if (dailyLimitReached && !_hasStarted(lesson)) {
@@ -276,7 +286,7 @@ class ProgressController extends ChangeNotifier {
   /// الدرس اللي الطالب يخدم فيه توّا: أول درس لازم يعاودو للمراجعة، ولا أول
   /// درس ما كملش، ولا null كان كمّل الدروس المتوفّرة الكل.
   NextLesson? get nextLesson {
-    for (var l = 0; l < _levels.length; l++) {
+    for (var l = _placementIndex; l < _levels.length; l++) {
       // دروس مستوى مقفل ما تتقترحش: الامتحانات الشاملة تجي قبلها.
       if (!_isLevelUnlocked(l)) return null;
       final level = _levels[l];
@@ -333,7 +343,7 @@ class ProgressController extends ChangeNotifier {
 
   /// مفتوح بالقواعد العادية: الأول، ولا اللي قبلو تعدّاه.
   bool _isLevelEarned(int levelIndex) =>
-      levelIndex == 0 || _isLevelPassed(_levels[levelIndex - 1]);
+      levelIndex <= _placementIndex || _isLevelPassed(_levels[levelIndex - 1]);
 
   /// مفتوح في الواجهة: كيف [_isLevelEarned]، ولا الكل في وضع المطوّر.
   bool _isLevelUnlocked(int levelIndex) =>
@@ -376,7 +386,12 @@ class ProgressController extends ChangeNotifier {
   /// المستوى اللي الطالب يخدم فيه توّا: أول مستوى فيه دروس ما كملوش،
   /// وإلا آخر مستوى فيه دروس.
   LevelDefinition get currentLevel {
-    final withLessons = _levels.where((l) => l.lessons.isNotEmpty);
+    final fromPlacement = _levels
+        .skip(_placementIndex)
+        .where((l) => l.lessons.isNotEmpty);
+    final withLessons = fromPlacement.isNotEmpty
+        ? fromPlacement
+        : _levels.where((l) => l.lessons.isNotEmpty);
     return withLessons.firstWhere(
       (l) => !_isLevelComplete(l),
       orElse: () => withLessons.last,
@@ -390,6 +405,8 @@ class ProgressController extends ChangeNotifier {
     for (var i = 0; i < _levels.length; i++) {
       final level = _levels[i];
       if (level.lessons.isEmpty || !_isLevelEarned(i)) continue;
+      // المستويات اللي قبل المستوى اللي بدا منو بالاختبار: للمراجعة برك.
+      if (i < _placementIndex) continue;
       if (_isLevelPassed(level)) continue;
       if (_levelStarts.containsKey(level.code)) continue;
       _levelStarts[level.code] = '$today';
@@ -669,6 +686,62 @@ class ProgressController extends ChangeNotifier {
     return lesson != null &&
         isLevelUnlocked(passage.levelCode) &&
         isCompleted(lesson);
+  }
+
+  // ── اختبار تحديد المستوى ──────────────────────────────────────────────
+
+  /// آخر نتيجة، ولا null كان ما عداش الاختبار.
+  PlacementResult? get placementResult => _placementResult;
+
+  /// المستوى اللي بدا منو (أعلى نتيجة)، ولا null.
+  String? get placementLevel => _placementLevel;
+
+  /// فوّت الاختبار في الأول.
+  bool get placementSkipped => _placementSkipped;
+
+  /// قرّر في الاختبار (عداه ولا فوّتو): ما عادش يتعرض عليه في الأول.
+  bool get placementDecided => _placementResult != null || _placementSkipped;
+
+  /// رقم المستوى اللي بدا منو بالاختبار (0 كان ما عداش).
+  int get _placementIndex {
+    final code = _placementLevel;
+    if (code == null) return 0;
+    final i = _levels.indexWhere((l) => l.code == code);
+    return i == -1 ? 0 : i;
+  }
+
+  /// أول يوم ينجم يعاود فيه الاختبار، ولا null كان ينجم توّا.
+  Day? get nextPlacementDay {
+    final last = _placementResult?.takenOn;
+    if (last == null) return null;
+    final next = last.addDays(placementRetakeDays);
+    return today.compareTo(next) >= 0 ? null : next;
+  }
+
+  bool get canTakePlacement => nextPlacementDay == null;
+
+  /// يحفظ نتيجة الاختبار. الطالب يبدا من المستوى المقترح، والمستويات اللي
+  /// قبلو تتفتح للمراجعة (دروسها ما تتحسبش مكتملة). نتيجة أضعف من بعد ما
+  /// تقفلش مستوى تفتح.
+  Future<void> recordPlacement(PlacementResult result) async {
+    _placementResult = result;
+    final newIndex = _levels.indexWhere((l) => l.code == result.levelCode);
+    final saves = <Future<void>>[_store.savePlacementResult(result)];
+    if (newIndex > _placementIndex || _placementLevel == null) {
+      _placementLevel = result.levelCode;
+      saves.add(_store.savePlacementLevel(result.levelCode));
+    }
+    saves.addAll(_ensureLevelStarts());
+    notifyListeners();
+    await Future.wait(saves);
+  }
+
+  /// فوّت الاختبار: يبدا من الأول.
+  Future<void> skipPlacement() async {
+    if (_placementSkipped) return;
+    _placementSkipped = true;
+    notifyListeners();
+    await _store.savePlacementSkipped();
   }
 
   /// الدرس اللي يفتح [passage].

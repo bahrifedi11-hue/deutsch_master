@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/exam.dart';
+import '../models/placement.dart';
 import '../models/reading.dart';
 
 /// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة، حالة اختبارات كل درس،
@@ -22,6 +23,9 @@ class ProgressStore {
   static const _passedLevelsKey = 'progress.passed_level_exams';
   static const _wordReviewsKey = 'vocab.reviews';
   static const _readingResultsKey = 'reading.results';
+  static const _placementResultKey = 'placement.result';
+  static const _placementLevelKey = 'placement.level';
+  static const _placementSkippedKey = 'placement.skipped';
 
   final SharedPreferences _prefs;
 
@@ -165,4 +169,32 @@ class ProgressStore {
       _writeJson(_readingResultsKey, {
         for (final e in results.entries) e.key: e.value.toJson(),
       });
+
+  // ── تحديد المستوى ─────────────────────────────────────────────────────
+
+  /// آخر نتيجة في اختبار تحديد المستوى، ولا null.
+  PlacementResult? loadPlacementResult() {
+    final json = _readJson(_placementResultKey);
+    if (json == null) return null;
+    try {
+      return PlacementResult.fromJson(json);
+    } on Object {
+      return null;
+    }
+  }
+
+  Future<void> savePlacementResult(PlacementResult result) =>
+      _writeJson(_placementResultKey, result.toJson());
+
+  /// أعلى مستوى بدا منو بالاختبار (ما يهبطش بمحاولة أضعف).
+  String? loadPlacementLevel() => _prefs.getString(_placementLevelKey);
+
+  Future<void> savePlacementLevel(String code) =>
+      _prefs.setString(_placementLevelKey, code);
+
+  /// فوّت الاختبار وبدا من الأول.
+  bool loadPlacementSkipped() => _prefs.getBool(_placementSkippedKey) ?? false;
+
+  Future<void> savePlacementSkipped() =>
+      _prefs.setBool(_placementSkippedKey, true);
 }
