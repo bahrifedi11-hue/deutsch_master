@@ -22,11 +22,12 @@ class PlacementScreen extends StatefulWidget {
   /// أقصى عدد مرّات سماع تسجيل.
   static const maxPlays = 2;
 
-  static Future<void> open(BuildContext context) => Navigator.of(context).push(
-    MaterialPageRoute<void>(
-      builder: (_) => const SecureScreen(child: PlacementScreen()),
-    ),
+  static Route<void> route() => MaterialPageRoute<void>(
+    builder: (_) => const SecureScreen(child: PlacementScreen()),
   );
+
+  static Future<void> open(BuildContext context) =>
+      Navigator.of(context).push(route());
 
   @override
   State<PlacementScreen> createState() => _PlacementScreenState();

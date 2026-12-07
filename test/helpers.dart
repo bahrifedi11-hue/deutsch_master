@@ -76,11 +76,20 @@ FakeSpeaker useFakeSpeakButtons() {
   return speaker;
 }
 
+/// اختيارات البداية في التستات: الطالب كمّل البداية (Onboarding) إلا كان
+/// التست يبدّلها.
+const testStudyPlanJson =
+    '{"goal":"learning","minutes":20,"days":[1,2,3,4,5],"time":"18:00"}';
+
 Future<ProgressController> makeController([
   Map<String, Object> saved = const {},
+  bool onboarded = true,
 ]) async {
   testNow = DateTime(2026, 12, 3, 12);
-  SharedPreferences.setMockInitialValues(saved);
+  SharedPreferences.setMockInitialValues({
+    if (onboarded) 'onboarding.plan': testStudyPlanJson,
+    ...saved,
+  });
   return ProgressController.load(clock: testClock);
 }
 
@@ -88,12 +97,13 @@ Future<ProgressController> makeController([
 Future<ProgressController> pumpApp(
   WidgetTester tester, [
   Map<String, Object> saved = const {},
+  bool onboarded = true,
 ]) async {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);
   useFakeSpeakButtons();
-  final controller = await makeController(saved);
+  final controller = await makeController(saved, onboarded);
   await tester.pumpWidget(DeutschMasterApp(progress: controller));
   await tester.pumpAndSettle();
   return controller;

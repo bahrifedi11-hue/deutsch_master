@@ -12,6 +12,7 @@ import '../models/level.dart';
 import '../models/quiz_track.dart';
 import '../models/placement.dart';
 import '../models/reading.dart';
+import '../models/study_plan.dart';
 import '../models/word.dart';
 import '../models/word_review.dart';
 
@@ -94,7 +95,8 @@ class ProgressController extends ChangeNotifier {
        _readingResults = store.loadReadingResults(),
        _placementResult = store.loadPlacementResult(),
        _placementLevel = store.loadPlacementLevel(),
-       _placementSkipped = store.loadPlacementSkipped() {
+       _placementSkipped = store.loadPlacementSkipped(),
+       _studyPlan = store.loadStudyPlan() {
     for (final level in levels) {
       for (final lesson in level.lessons) {
         final score = store.loadBestScore(lesson.id);
@@ -144,6 +146,7 @@ class ProgressController extends ChangeNotifier {
   PlacementResult? _placementResult;
   String? _placementLevel;
   bool _placementSkipped;
+  StudyPlan? _studyPlan;
   bool _developerMode = false;
 
   Day get today => Day.of(clock());
@@ -698,6 +701,21 @@ class ProgressController extends ChangeNotifier {
 
   /// فوّت الاختبار في الأول.
   bool get placementSkipped => _placementSkipped;
+
+  // ── البداية (Onboarding) ──────────────────────────────────────────────
+
+  /// اختيارات الطالب (الهدف، الوقت، الأيام)، ولا null.
+  StudyPlan? get studyPlan => _studyPlan;
+
+  /// كمّل البداية. الطالب اللي بدا قبل ما تتزاد (عندو دروس مكتملة) ما
+  /// يتعاودش عليه.
+  bool get onboardingDone => _studyPlan != null || _completed.isNotEmpty;
+
+  Future<void> saveStudyPlan(StudyPlan plan) async {
+    _studyPlan = plan;
+    notifyListeners();
+    await _store.saveStudyPlan(plan);
+  }
 
   /// قرّر في الاختبار (عداه ولا فوّتو): ما عادش يتعرض عليه في الأول.
   bool get placementDecided => _placementResult != null || _placementSkipped;

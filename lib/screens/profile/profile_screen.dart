@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../onboarding/study_plan_tile.dart';
 import '../placement/placement_cards.dart';
 
 /// «حسابي»: إعدادات الطالب ونتائجه.
@@ -12,7 +13,11 @@ class ProfileScreen extends StatelessWidget {
       appBar: AppBar(title: const Text('حسابي')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-        children: const [PlacementTile()],
+        children: const [
+          StudyPlanTile(),
+          SizedBox(height: 12),
+          PlacementTile(),
+        ],
       ),
     );
   }

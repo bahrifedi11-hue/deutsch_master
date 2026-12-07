@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models/exam.dart';
 import '../models/placement.dart';
 import '../models/reading.dart';
+import '../models/study_plan.dart';
 
 /// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة، حالة اختبارات كل درس،
 /// نتائج الامتحانات ومحاولاتها، نصوص الكتابة، ومراجعة الكلمات.
@@ -26,6 +27,7 @@ class ProgressStore {
   static const _placementResultKey = 'placement.result';
   static const _placementLevelKey = 'placement.level';
   static const _placementSkippedKey = 'placement.skipped';
+  static const _studyPlanKey = 'onboarding.plan';
 
   final SharedPreferences _prefs;
 
@@ -197,4 +199,19 @@ class ProgressStore {
 
   Future<void> savePlacementSkipped() =>
       _prefs.setBool(_placementSkippedKey, true);
+
+  // ── البداية ───────────────────────────────────────────────────────────
+
+  StudyPlan? loadStudyPlan() {
+    final json = _readJson(_studyPlanKey);
+    if (json == null) return null;
+    try {
+      return StudyPlan.fromJson(json);
+    } on Object {
+      return null;
+    }
+  }
+
+  Future<void> saveStudyPlan(StudyPlan plan) =>
+      _writeJson(_studyPlanKey, plan.toJson());
 }

@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'screens/main_shell.dart';
+import 'screens/onboarding/onboarding_screen.dart';
 import 'state/progress_controller.dart';
 import 'theme/app_theme.dart';
 
@@ -21,8 +22,18 @@ class DeutschMasterApp extends StatelessWidget {
         locale: const Locale('ar'),
         supportedLocales: const [Locale('ar')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
-        home: const MainShell(),
+        home: const _Home(),
       ),
     );
   }
+}
+
+/// البداية (Onboarding) لطالب جديد، ومن بعد التبويبات.
+class _Home extends StatelessWidget {
+  const _Home();
+
+  @override
+  Widget build(BuildContext context) => ProgressScope.of(context).onboardingDone
+      ? const MainShell()
+      : const OnboardingScreen();
 }
