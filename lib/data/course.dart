@@ -21,6 +21,7 @@ import 'exams/a1_level_exam_7.dart';
 import 'exams/a1_level_exam_8.dart';
 import 'exams/a1_level_exam_9.dart';
 import 'exams/a1_level_exam_10.dart';
+import 'exams/a2_level_exam.dart';
 import 'lessons/a0_alphabet.dart';
 import 'lessons/a0_colors.dart';
 import 'lessons/a0_days_months.dart';
@@ -265,6 +266,9 @@ abstract final class Course {
         a2FamilyCelebrations,
         a2Customs,
         a2Future,
+      ],
+      levelExams: [
+        a2LevelExam,
       ],
     ),
     LevelDefinition(
