@@ -82,6 +82,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   );
 
   Future<void> _next() async {
+    // إذن الإشعارات بعد ما يختار وقت الدراسة (موش قبل، باش يفهم علاش).
+    if (_page == _Page.schedule) {
+      await ProgressScope.of(context).reminders.requestPermission();
+      if (!mounted) return;
+    }
     if (_index < _pages.length - 1) {
       setState(() => _index++);
       return;

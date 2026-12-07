@@ -1,5 +1,6 @@
 import 'package:deutsch_master/models/exam.dart';
 import 'package:deutsch_master/models/study_plan.dart';
+import 'package:deutsch_master/services/reminders.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:deutsch_master/widgets/step_layout.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -82,6 +83,30 @@ void main() {
 
       final reloaded = await ProgressController.load(clock: testClock);
       expect(reloaded.studyPlan!.goalLabel, 'الدراسة في النمسا');
+    });
+
+    testWidgets('إذن الإشعارات يتطلب في الخطوة 4، بعد اختيار الوقت', (
+      tester,
+    ) async {
+      final progress = await pumpApp(tester, const {}, false);
+      final reminders = progress.reminders as NoReminders;
+      // الترحيب، الهدف، الوقت اليومي: ما يتطلبش.
+      await tapKey(tester, 'onboarding-next');
+      expect(reminders.permissionRequests, 0);
+      await tapKey(tester, 'goal-travel');
+      await tapKey(tester, 'onboarding-next');
+      expect(reminders.permissionRequests, 0);
+      await tapKey(tester, 'minutes-20');
+      await tapKey(tester, 'onboarding-next');
+      // الخطوة 4: الأيام والوقت. الإذن ما يتطلبش قبل ما يكمّلها.
+      expect(find.byKey(const ValueKey('onboarding-schedule')), findsOneWidget);
+      expect(find.textContaining('4 من'), findsOneWidget);
+      expect(reminders.permissionRequests, 0);
+      await tapKey(tester, 'onboarding-next');
+      expect(reminders.permissionRequests, 1);
+      expect(find.byKey(const ValueKey('onboarding-start')), findsOneWidget);
+      await tapKey(tester, 'onboarding-a0');
+      expect(reminders.permissionRequests, 1);
     });
 
     testWidgets('البداية ← اختبار تحديد المستوى', (tester) async {

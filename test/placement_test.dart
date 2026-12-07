@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/placement_bank.dart';
 import 'package:deutsch_master/models/day.dart';
+import 'package:deutsch_master/models/exam.dart';
 import 'package:deutsch_master/models/lesson_status.dart';
 import 'package:deutsch_master/models/placement.dart';
 import 'package:deutsch_master/screens/exams/exam_screen.dart';
@@ -42,6 +43,49 @@ void main() {
           expect(n, greaterThanOrEqualTo(10), reason: '$code ${skill.name}');
         }
       }
+    });
+
+    test('كل سؤال في Grammatik & Wortschatz عندو المهارة متاع جزئو', () {
+      final byId = {for (final i in bank) i.id: i};
+      for (final level in placementLevels()) {
+        for (final exam in level.levelExams) {
+          for (final section in exam.sections.whereType<GrammarSection>()) {
+            for (final part in section.parts) {
+              final isGrammar = part.title.contains('Grammatik');
+              final isWords = part.title.contains('Wortschatz');
+              expect(
+                isGrammar != isWords,
+                isTrue,
+                reason: '${exam.id}: «${part.title}»',
+              );
+              final skill = isWords
+                  ? PlacementSkill.wortschatz
+                  : PlacementSkill.grammatik;
+              for (final q in part.questions) {
+                expect(
+                  byId['${exam.id}.${q.id}']!.skill,
+                  skill,
+                  reason: '${exam.id}.${q.id}',
+                );
+              }
+            }
+          }
+        }
+      }
+      // الأمثلة اللي كانت مكتوب عليها «القواعد».
+      for (final prompt in [
+        'Mein Kopf tut weh. Ich habe …',
+        'Orangen haben viel ___ C.',
+      ]) {
+        final item = bank.singleWhere((i) => i.prompt == prompt);
+        expect(item.skill, PlacementSkill.wortschatz, reason: prompt);
+        expect(item.skill.arabicName, isNot('القواعد'));
+      }
+      expect(grammarPartSkill('Teil 1 · Grammatik'), PlacementSkill.grammatik);
+      expect(
+        grammarPartSkill('Teil 2 · Wortschatz'),
+        PlacementSkill.wortschatz,
+      );
     });
 
     test('المعرّفات فريدة والأجوبة صحيحة', () {
@@ -125,6 +169,19 @@ void main() {
       final r = placementResult(['A0', 'A1', 'A2'], answers, Day.of(testNow));
       expect(r.levelCode, 'A1');
       expect(r.percent, 62);
+    });
+
+    test('جملة النتيجة: A0 ما فيهاش مستويات قبلو للمراجعة', () {
+      final codes = [for (final l in Course.levels) l.code];
+      final a0 = placementResultNote('A0', codes);
+      expect(a0, contains('A0'));
+      expect(a0, isNot(contains('للمراجعة')));
+      expect(a0, isNot(contains('قبله')));
+      for (final code in ['A1', 'A2']) {
+        final note = placementResultNote(code, codes);
+        expect(note, contains(code));
+        expect(note, contains('المستويات التي قبله مفتوحة للمراجعة'));
+      }
     });
 
     test('النتيجة تتحفظ وتتقرا', () {
@@ -217,6 +274,13 @@ void main() {
       expect(find.byKey(const ValueKey('placement-level')), findsOneWidget);
       final result = progress.placementResult!;
       expect(find.textContaining(result.levelCode), findsWidgets);
+      await scrollTo(tester, find.byKey(const ValueKey('placement-note')));
+      expect(
+        tester.widget<Text>(find.byKey(const ValueKey('placement-note'))).data,
+        placementResultNote(result.levelCode, [
+          for (final l in Course.levels) l.code,
+        ]),
+      );
       await tapVisible(tester, find.byKey(const ValueKey('placement-done')));
       expect(find.byKey(const ValueKey('placement-offer')), findsNothing);
     });

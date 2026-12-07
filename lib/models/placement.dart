@@ -213,3 +213,13 @@ PlacementResult placementResult(
     takenOn: today,
   );
 }
+
+/// الجملة تحت النتيجة. المستويات اللي قبل [levelCode] تتذكر كان فمّا منها
+/// برك ([levelCodes] بترتيب الكورس): في أول مستوى (A0) ما فمّا شي قبلو.
+String placementResultNote(String levelCode, List<String> levelCodes) {
+  final start = 'تبدأ الآن من \u2066$levelCode\u2069.';
+  final index = levelCodes.indexOf(levelCode);
+  return index > 0
+      ? '$start المستويات التي قبله مفتوحة للمراجعة متى شئت.'
+      : start;
+}

@@ -16,6 +16,14 @@ List<LevelDefinition> placementLevels([
     if (l.levelExams.isNotEmpty && l.words.isNotEmpty) l,
 ];
 
+/// قسم Grammatik & Wortschatz فيه جزئين: «Teil 1 · Grammatik» و«Teil 2 ·
+/// Wortschatz». المهارة تتحدّد من عنوان الجزء (التستات تتثبّت إلّي كل جزء
+/// عندو وحدة من الزوز).
+PlacementSkill grammarPartSkill(String title) =>
+    title.contains(PlacementSkill.wortschatz.germanName)
+    ? PlacementSkill.wortschatz
+    : PlacementSkill.grammatik;
+
 /// نص القراءة الطويل برشا ما يصلحش لاختبار قصير.
 const _maxReadingWords = 130;
 
@@ -43,13 +51,14 @@ List<PlacementItem> _levelItems(LevelDefinition level) {
       switch (section) {
         case GrammarSection(parts: final ps):
           for (final part in ps) {
+            final skill = grammarPartSkill(part.title);
             for (final q in part.questions) {
               final (prompt, options, answer) = parts(q);
               items.add(
                 PlacementItem(
                   id: '${exam.id}.${q.id}',
                   levelCode: code,
-                  skill: PlacementSkill.grammatik,
+                  skill: skill,
                   instruction: part.instruction,
                   prompt: prompt,
                   options: options,

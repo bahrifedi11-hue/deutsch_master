@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../data/course.dart';
 import '../../data/placement_bank.dart';
 import '../../models/placement.dart';
 import '../../services/screen_guard.dart';
@@ -311,8 +312,10 @@ class _PlacementScreenState extends State<PlacementScreen> {
             const SizedBox(height: 12),
           ],
           Text(
-            'تبدأ الآن من ${GermanText.isolate(result.levelCode)}. المستويات '
-            'التي قبله مفتوحة للمراجعة متى شئت.',
+            placementResultNote(result.levelCode, [
+              for (final l in Course.levels) l.code,
+            ]),
+            key: const ValueKey('placement-note'),
             style: textTheme.bodyMedium,
           ),
         ],

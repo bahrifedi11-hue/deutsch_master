@@ -7,8 +7,11 @@ import '../models/motivation.dart';
 
 /// يجدول التذكيرات على الهاتف.
 abstract class ReminderScheduler {
-  /// يلغي التذكيرات القديمة ويجدول [reminders].
+  /// يلغي التذكيرات القديمة ويجدول [reminders]. ما يطلبش الإذن.
   Future<void> schedule(List<PlannedReminder> reminders);
+
+  /// يطلب إذن الإشعارات (في البداية، بعد ما يختار الطالب وقت الدراسة).
+  Future<void> requestPermission();
 }
 
 /// ما يجدول شي (التستات، والمنصّات اللي ما فيهاش إشعارات).
@@ -16,9 +19,17 @@ class NoReminders implements ReminderScheduler {
   /// آخر قائمة (للتستات).
   List<PlannedReminder> last = const [];
 
+  /// قدّاش مرّة تطلب الإذن (للتستات).
+  int permissionRequests = 0;
+
   @override
   Future<void> schedule(List<PlannedReminder> reminders) async {
     last = reminders;
+  }
+
+  @override
+  Future<void> requestPermission() async {
+    permissionRequests++;
   }
 }
 
@@ -41,18 +52,37 @@ class LocalReminders implements ReminderScheduler {
   Future<void> _init() async {
     if (_ready) return;
     tzdata.initializeTimeZones();
+    // الإذن ما يتطلبش وقت التهيئة (حتى في iOS): يتطلب في البداية برك.
     await _plugin.initialize(
       settings: const InitializationSettings(
         android: AndroidInitializationSettings('@mipmap/ic_launcher'),
-        iOS: DarwinInitializationSettings(),
+        iOS: DarwinInitializationSettings(
+          requestAlertPermission: false,
+          requestBadgePermission: false,
+          requestSoundPermission: false,
+        ),
       ),
     );
-    await _plugin
-        .resolvePlatformSpecificImplementation<
-          AndroidFlutterLocalNotificationsPlugin
-        >()
-        ?.requestNotificationsPermission();
     _ready = true;
+  }
+
+  @override
+  Future<void> requestPermission() async {
+    try {
+      await _init();
+      await _plugin
+          .resolvePlatformSpecificImplementation<
+            AndroidFlutterLocalNotificationsPlugin
+          >()
+          ?.requestNotificationsPermission();
+      await _plugin
+          .resolvePlatformSpecificImplementation<
+            IOSFlutterLocalNotificationsPlugin
+          >()
+          ?.requestPermissions(alert: true, badge: true, sound: true);
+    } on Object catch (e) {
+      debugPrint('إذن الإشعارات: $e');
+    }
   }
 
   @override
