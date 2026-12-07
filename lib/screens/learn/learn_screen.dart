@@ -10,6 +10,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
+import '../reading/reading_list_screen.dart';
 import '../vocabulary/vocabulary_screen.dart';
 
 /// تبويب «تعلّم»: المستويات المفتوحة بدروسها ومفرداتها وامتحاناتها
@@ -179,6 +180,10 @@ class _UnlockedLevel extends StatelessWidget {
         else ...[
           _VocabularyTile(level: level, progress: progress),
           const SizedBox(height: 12),
+          if (level.readings.isNotEmpty) ...[
+            _ReadingsTile(level: level, progress: progress),
+            const SizedBox(height: 12),
+          ],
         ],
         for (var i = 0; i < lessons.length; i++) ...[
           _LessonTile(
@@ -241,6 +246,71 @@ class _VocabularyTile extends StatelessWidget {
                           : 'المراجعة اليومية: $due بطاقة',
                       style: textTheme.bodySmall?.copyWith(
                         color: AppColors.primary,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.chevron_right),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// بطاقة القراءة: النصوص الناجحة والنص الجاي.
+class _ReadingsTile extends StatelessWidget {
+  const _ReadingsTile({required this.level, required this.progress});
+
+  final LevelDefinition level;
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    final readings = level.readings;
+    final open = readings.where(progress.isReadingUnlocked).length;
+    final next = readings
+        .where(
+          (r) => progress.isReadingUnlocked(r) && !progress.isReadingPassed(r),
+        )
+        .firstOrNull;
+    return Card(
+      key: ValueKey('readings-${level.code}'),
+      color: AppColors.secondarySoft,
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: () => ReadingListScreen.open(context, level),
+        child: Padding(
+          padding: const EdgeInsets.all(14),
+          child: Row(
+            children: [
+              const CircleAvatar(
+                radius: 22,
+                backgroundColor: AppColors.secondary,
+                child: Icon(Icons.menu_book_outlined, color: Colors.white),
+              ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('القراءة', style: textTheme.titleMedium),
+                    Text(
+                      'نجحت في ${progress.passedReadings(level)} من '
+                      '${readings.length} نصاً',
+                      style: textTheme.bodyMedium,
+                    ),
+                    Text(
+                      next != null
+                          ? 'النص التالي: ${GermanText.isolate(next.title)}'
+                          : open == 0
+                          ? 'تُفتح النصوص بعد إكمال الدروس'
+                          : 'لا نص جديد الآن',
+                      style: textTheme.bodySmall?.copyWith(
                         fontWeight: FontWeight.w700,
                       ),
                     ),

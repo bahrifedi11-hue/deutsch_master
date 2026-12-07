@@ -10,6 +10,7 @@ import '../models/lesson.dart';
 import '../models/lesson_status.dart';
 import '../models/level.dart';
 import '../models/quiz_track.dart';
+import '../models/reading.dart';
 import '../models/word.dart';
 import '../models/word_review.dart';
 
@@ -88,7 +89,8 @@ class ProgressController extends ChangeNotifier {
        _levelStarts = store.loadLevelStarts(),
        _examResults = store.loadExamResults(),
        _bestExamResults = store.loadBestExamResults(),
-       _examAttempts = store.loadLevelExamAttempts() {
+       _examAttempts = store.loadLevelExamAttempts(),
+       _readingResults = store.loadReadingResults() {
     for (final level in levels) {
       for (final lesson in level.lessons) {
         final score = store.loadBestScore(lesson.id);
@@ -134,6 +136,7 @@ class ProgressController extends ChangeNotifier {
   final Map<String, ExamResult> _bestExamResults;
   final Map<String, LevelExamAttempts> _examAttempts;
   final Map<String, WordReview> _wordReviews = {};
+  final Map<String, ReadingResult> _readingResults;
   bool _developerMode = false;
 
   Day get today => Day.of(clock());
@@ -646,6 +649,53 @@ class ProgressController extends ChangeNotifier {
     await _store.saveWordReviews({
       for (final e in _wordReviews.entries) e.key: e.value.toJson(),
     });
+  }
+  // ── القراءة ───────────────────────────────────────────────────────────
+
+  Lesson? _lessonById(String id) {
+    for (final level in _levels) {
+      for (final lesson in level.lessons) {
+        if (lesson.id == id) return lesson;
+      }
+    }
+    return null;
+  }
+
+  /// النص يتفتح كي يكمّل الطالب الدرس متاعو، في مستوى مفتوح. في وضع
+  /// المطوّر الكل مفتوح.
+  bool isReadingUnlocked(ReadingPassage passage) {
+    if (_developerMode) return true;
+    final lesson = _lessonById(passage.afterLessonId);
+    return lesson != null &&
+        isLevelUnlocked(passage.levelCode) &&
+        isCompleted(lesson);
+  }
+
+  /// الدرس اللي يفتح [passage].
+  Lesson? readingLesson(ReadingPassage passage) =>
+      _lessonById(passage.afterLessonId);
+
+  /// أحسن نتيجة في [passage]، ولا null.
+  ReadingResult? readingResult(ReadingPassage passage) =>
+      _readingResults[passage.id];
+
+  bool isReadingPassed(ReadingPassage passage) =>
+      _readingResults[passage.id]?.passed ?? false;
+
+  /// النصوص اللي نجح فيها في [level].
+  int passedReadings(LevelDefinition level) =>
+      level.readings.where(isReadingPassed).length;
+
+  /// يحفظ [result] كان أحسن من اللي قبلو (النص الناجح يقعد ناجح).
+  Future<void> recordReading(
+    ReadingPassage passage,
+    ReadingResult result,
+  ) async {
+    final previous = _readingResults[passage.id];
+    if (previous != null && !result.isBetterThan(previous)) return;
+    _readingResults[passage.id] = result;
+    notifyListeners();
+    await _store.saveReadingResults(_readingResults);
   }
 }
 

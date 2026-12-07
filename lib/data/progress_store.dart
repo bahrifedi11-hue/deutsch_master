@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/exam.dart';
+import '../models/reading.dart';
 
 /// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة، حالة اختبارات كل درس،
 /// نتائج الامتحانات ومحاولاتها، نصوص الكتابة، ومراجعة الكلمات.
@@ -20,6 +21,7 @@ class ProgressStore {
   static const _writingPrefix = 'exams.writing.';
   static const _passedLevelsKey = 'progress.passed_level_exams';
   static const _wordReviewsKey = 'vocab.reviews';
+  static const _readingResultsKey = 'reading.results';
 
   final SharedPreferences _prefs;
 
@@ -141,4 +143,26 @@ class ProgressStore {
 
   Future<void> saveWordReviews(Map<String, Object> json) =>
       _writeJson(_wordReviewsKey, json);
+
+  // ── القراءة ───────────────────────────────────────────────────────────
+
+  /// أحسن نتيجة في كل نص قراءة، حسب الـ id.
+  Map<String, ReadingResult> loadReadingResults() {
+    final results = <String, ReadingResult>{};
+    (_readJson(_readingResultsKey) ?? const {}).forEach((id, json) {
+      try {
+        results[id] = ReadingResult.fromJson(
+          (json! as Map).cast<String, Object?>(),
+        );
+      } on Object {
+        // بيانات مكسورة: نتجاهلوها.
+      }
+    });
+    return results;
+  }
+
+  Future<void> saveReadingResults(Map<String, ReadingResult> results) =>
+      _writeJson(_readingResultsKey, {
+        for (final e in results.entries) e.key: e.value.toJson(),
+      });
 }

@@ -42,6 +42,15 @@
 - A0: **300 كلمة** (30 لكل درس). A1–C1: **800 كلمة على الأقل** لكل مستوى (`LevelDefinition.wordTarget`). في الدرس الواحد، المعنى العربي ما يتكرّرش.
 - قائمة كلمات لكل مستوى، و**مراجعة يومية بالبطاقات** بالتكرار المتباعد (`WordReview`، صناديق Leitner: 1، 2، 4، 8، 16، 32 يوم؛ النسيان يرجّع لغدوة). الكلمة «محفوظة» من الصندوق 3. 20 بطاقة في اليوم على الأكثر، من كلمات الدروس اللي نجح في مفرداتها. الطالب يشوف قدّاش كلمة حفظ.
 
+### القراءة
+
+- نصوص أصلية لكل مستوى (`LevelDefinition.readings`، `ReadingPassage` في `lib/models/reading.dart`، المحتوى في `lib/data/readings/`): A0 عشرة (نص بعد كل درس)، A1 وA2 عشرين لكل واحد. المعرّفات `a0-reading-01` … ما تتبدّلش.
+- النص يتفتح كي يكمّل الدرس `afterLessonId` (`isReadingUnlocked`). النصوص من الأقصر للأطول، كل نص يستعمل كلمات الدروس اللي قبلو برك (ما فيهش أسماء من دروس جاية)، والنصوص مع بعضهم يغطّيو كلمات المستوى الكل (`test/reading_content_test.dart` يتثبّت).
+- المراحل (`ReadingScreen`): يسمع (TTS) ويقرا ← أسئلة فهم بالألماني (3–6؛ اختيار ولا richtig/falsch، النجاح `readingQuizPassPercent` = 70%) ← يقرا النص بصوتو (`speech_to_text` بالألماني، `SpeechRecognizer` في `lib/services/speech_recognizer.dart`)، والتطبيق يقارن (`compareReading` في `read_aloud.dart`) ويلوّن الكلمات الصحيحة والغالطة واللي ما تقالتش. النجاح `readAloudPassPercent` = **90%** (بلاصة وحدة).
+- كان التعرّف على الكلام ما يخدمش على الهاتف (ولا الإذن مرفوض)، يتجاوز القراءة بالصوت والنص يتحسب بالفهم برك.
+- بلاصة لشرح الأغلاط بالذكاء الاصطناعي: `MistakeExplainer` (`NoMistakeExplainer` توّا، الواجهة تورّي «قريباً»). ما فماش API مربوط.
+- أحسن نتيجة تتحفظ (`reading.results`)، ونتيجة أضعف ما تبدّل شي. في التستات `ReadingScreen.createRecognizer` يتعوّض.
+
 ### ضدّ الغش
 
 - **حماية الشاشة** في الدروس والاختبارات والامتحانات (`SecureScreen` / `ScreenGuard` في `lib/services/screen_guard.dart`، القناة `deutsch_master/screen_guard`): Android `FLAG_SECURE` في `MainActivity.kt`؛ iOS يغطّي الشاشة كي تتسجّل (`isCaptured`) في `AppDelegate.swift`. الشاشات المتراكبة تتحسب، والحماية تتنحّى مع آخر وحدة. تخدم في نسخة **release** برك (`ScreenGuard.enabled = kReleaseMode`): في debug الـ screenshots مسموحة باش نجرّبو.
@@ -83,6 +92,7 @@ lib/
   data/lesson_exercises.dart، vocabulary_exercises.dart  تمارين كل جزء (التعلّم، الاختبار، الدعم)
   data/exams/               ExamCatalog + محتوى كل امتحان تدريبي، والامتحانات الشاملة (ملف لكل امتحان)
   services/speaker.dart     Speaker (واجهة) + TtsSpeaker فوق flutter_tts
+  services/                 speech_recognizer (speech_to_text)، read_aloud (المقارنة)، mistake_explainer (بلاصة الذكاء الاصطناعي)
   data/progress_store.dart  الحفظ بـ shared_preferences
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
@@ -90,6 +100,7 @@ lib/
     home/ learn/ exams/ profile/
     lesson/                 lesson_screen (صفحة الدرس بمراحلو)، study_screen (شرح/كلمات/دعم)، quiz_screen
     vocabulary/             قائمة كلمات المستوى والمراجعة بالبطاقات
+    reading/                قائمة نصوص المستوى وشاشة النص (سماع، فهم، قراءة بالصوت)
   widgets/                  ContinueCard، LevelMap، GermanText/MixedText، StepLayout/StepButton، SpeakButton، PlaceholderPage
 ```
 

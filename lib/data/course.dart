@@ -1,6 +1,10 @@
 import '../models/exam.dart';
 import '../models/lesson.dart';
+import '../models/reading.dart';
 import '../models/word.dart';
+import 'readings/a0_readings.dart';
+import 'readings/a1_readings.dart';
+import 'readings/a2_readings.dart';
 import 'exams/a0_level_exam.dart';
 import 'exams/a0_level_exam_10.dart';
 import 'exams/a0_level_exam_9.dart';
@@ -122,6 +126,7 @@ class LevelDefinition {
     this.wordTarget = 800,
     this.lessons = const [],
     this.levelExams = const [],
+    this.readings = const [],
   });
 
   final String code;
@@ -141,6 +146,10 @@ class LevelDefinition {
   /// بعد [lessons] الكل؛ البقية تتعرض «قريباً». المستوى اللي بعدو
   /// ما يتفتحش كان كي ينجح الطالب في الامتحانات العشرة الكل.
   final List<LevelExam> levelExams;
+
+  /// نصوص القراءة، من الأسهل للأصعب. كل نص يتفتح بعد الدرس متاعو
+  /// ([ReadingPassage.afterLessonId]).
+  final List<ReadingPassage> readings;
 
   List<Word> get words => [for (final l in lessons) ...l.words];
 }
@@ -178,6 +187,7 @@ abstract final class Course {
         a0LevelExam9,
         a0LevelExam10,
       ],
+      readings: a0Readings,
     ),
     LevelDefinition(
       code: 'A1',
@@ -233,6 +243,7 @@ abstract final class Course {
         a1LevelExam9,
         a1LevelExam10,
       ],
+      readings: a1Readings,
     ),
     LevelDefinition(
       code: 'A2',
@@ -288,6 +299,7 @@ abstract final class Course {
         a2LevelExam9,
         a2LevelExam10,
       ],
+      readings: a2Readings,
     ),
     LevelDefinition(
       code: 'B1',

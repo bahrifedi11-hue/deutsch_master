@@ -2,6 +2,10 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>يستعمل التطبيق الميكروفون لتقرأ النصوص والكلمات بصوتك ويقيّم نطقك.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>يستعمل التطبيق التعرّف على الكلام ليقارن قراءتك بالنص الألماني.</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>
