@@ -29,6 +29,7 @@ import 'exams/a2_level_exam_5.dart';
 import 'exams/a2_level_exam_6.dart';
 import 'exams/a2_level_exam_7.dart';
 import 'exams/a2_level_exam_8.dart';
+import 'exams/a2_level_exam_9.dart';
 import 'lessons/a0_alphabet.dart';
 import 'lessons/a0_colors.dart';
 import 'lessons/a0_days_months.dart';
@@ -283,6 +284,7 @@ abstract final class Course {
         a2LevelExam6,
         a2LevelExam7,
         a2LevelExam8,
+        a2LevelExam9,
       ],
     ),
     LevelDefinition(
