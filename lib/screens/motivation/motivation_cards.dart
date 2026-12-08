@@ -51,8 +51,11 @@ class MotivationBar extends StatelessWidget {
               color: AppColors.rewardOnDark,
               dark: true,
               value: '${progress.xpToday}',
+              // الجملة تبدا بالعربي باش «XP» والأرقام يقعدو في بلاصتهم
+              // (ما فماش أقواس تتقلب)، والمجموع في سطر وحدو.
               label:
-                  'XP اليوم (من ${Xp.dailyCap}) · المجموع ${progress.totalXp}',
+                  'نقاط XP اليوم من ${Xp.dailyCap}\n'
+                  'المجموع: ${progress.totalXp}',
             ),
           ),
         ],

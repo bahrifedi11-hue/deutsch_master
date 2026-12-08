@@ -21,7 +21,14 @@ class BrandHeader extends StatelessWidget {
     final title = this.title;
     return Stack(
       children: [
-        const PositionedDirectional(top: 0, start: 0, child: FlagRibbon()),
+        // في الرئيسية الشريط أصغر واللوغو تحتو، باش ما يغطّيش «Master».
+        PositionedDirectional(
+          top: 0,
+          start: 0,
+          child: title == null
+              ? const FlagRibbon(width: 120, height: 58)
+              : const FlagRibbon(),
+        ),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 14, 20, 8),
           child: Column(
@@ -29,7 +36,7 @@ class BrandHeader extends StatelessWidget {
             children: [
               if (title == null)
                 const Padding(
-                  padding: EdgeInsets.only(top: 22, bottom: 8),
+                  padding: EdgeInsets.only(top: 40, bottom: 8),
                   child: Center(child: BrandLogo(size: 28)),
                 )
               else ...[
