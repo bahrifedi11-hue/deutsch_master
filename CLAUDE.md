@@ -132,7 +132,7 @@
 lib/
   main.dart                 نقطة الدخول: يحمّل التقدّم المحفوظ ومن بعد runApp
   app.dart                  MaterialApp: الثيم، اللغة، RTL
-  theme/                    app_colors.dart، app_theme.dart
+  theme/                    app_colors.dart (اللوحة والأسماء الدلالية)، app_theme.dart، app_tokens.dart (الزوايا، الظلال، المسافات)
   models/                   Level، Lesson، Exercise (sealed)، LessonStatus، exam.dart (PracticeExam وأقسامو)،
                             quiz_track.dart (3 محاولات)، word.dart، word_review.dart (SRS)، day.dart
   data/course.dart          المستويات ودروسها بالترتيب
@@ -145,12 +145,13 @@ lib/
   data/progress_store.dart  الحفظ بـ shared_preferences
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
-    main_shell.dart         NavigationBar بـ4 تبويبات + IndexedStack
+    main_shell.dart         AppNavBar بـ4 تبويبات + IndexedStack
     home/ learn/ exams/ profile/ placement/ onboarding/ motivation/
     lesson/                 lesson_screen (صفحة الدرس بمراحلو)، study_screen (شرح/كلمات/دعم)، quiz_screen
     vocabulary/             قائمة كلمات المستوى والمراجعة بالبطاقات
     reading/                قائمة نصوص المستوى وشاشة النص (سماع، فهم، قراءة بالصوت)
-  widgets/                  ContinueCard، LevelMap، GermanText/MixedText، StepLayout/StepButton، SpeakButton، PlaceholderPage
+  widgets/                  TabPage/BrandHeader/SectionHeading، AppNavBar، AppCard/CardTitle/IconBubble/ResultBanner، BrandLogo/FlagRibbon،
+                            DevToolsCard، ContinueCard، LevelMap، GermanText/MixedText، StepLayout/StepButton، SpeakButton
 ```
 
 - كل شاشة في مجلّدها تحت `screens/`، والـ widgets المشتركة في `widgets/`.

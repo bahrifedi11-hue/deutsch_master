@@ -89,3 +89,113 @@
 - **الإعدادات**: ما فماش شاشة إعدادات منفصلة؛ «أهدافي ووقتي» في «حسابي» تبدّلت في المرحلة 5.
 - **AI Tutor**: ما فماش شاشة؛ بطاقة «شرح الأخطاء» (قريباً) في القراءة تقعد بالذهبي الفاتح. القواعد في `CLAUDE.md`.
 - التستات: `flutter analyze` نظيف؛ `onboarding_test` (6)، `placement_test` (15)، `motivation_test` (16)، `exam_test` (7)، `lesson_flow_test` (7)، `level_exam_test` (166) ناجحين.
+
+## المرحلة 8: التثبّت والتستات الكاملة
+
+- **الألوان**: ما فماش حتى `Colors.*` ولا `Color(0x…)` برّا `lib/theme/`. الألوان المستعملة الكل من اللوحة: أحمر `#D71920`، أسود `#171717`، ذهبي `#FFC928` وذهبي غامق `#8A6A00` للنص، أبيض، رماديات `#F5F5F5` `#E5E5E5` `#777777`، أحمر فاتح `#FCE8E9`، ذهبي فاتح `#FFF6D9`، والظلال والشفافيات. ما فماش أخضر ولا أزرق ولا فيروزي ولا بنفسجي، حتى في `ColorScheme`.
+- **RTL/LTR**: ما فماش `left/right` في المسافات (`EdgeInsetsDirectional` و`start/end`). اللوغو ورموز المستويات والنص الألماني LTR (`GermanText`، `TextDirection.ltr`). شريط العلم يجي في زاوية البداية ويتقلب وحدو في LTR. الأسهم (`chevron_right`، `arrow_forward`) تتقلب مع الاتجاه.
+- **الشاشات الضيّقة**: اللوغو يصغر وحدو (`FittedBox`)، والشارات تولّي عمود واحد تحت 300 بكسل، والنصوص الطويلة في البطاقات `Expanded`/`Flexible`.
+- `CLAUDE.md`: هيكل `lib/` محدّث (`theme/app_tokens.dart`، المكوّنات الجديدة، `AppNavBar`).
+- **التستات الكاملة ملف بملف**: الـ 13 الكل ناجحين، **790 تست**:
+
+| الملف | التستات |
+|---|---|
+| `anti_cheat_test` | 13 |
+| `content_test` | 495 |
+| `exam_test` | 7 |
+| `lesson_flow_test` | 7 |
+| `level_exam_test` | 166 |
+| `motivation_test` | 16 |
+| `onboarding_test` | 6 |
+| `placement_test` | 15 |
+| `progress_controller_test` | 21 |
+| `pronunciation_test` | 4 |
+| `reading_content_test` | 22 |
+| `reading_test` | 12 |
+| `widget_test` | 6 |
+
+- `flutter analyze`: نظيف.
+- **التشغيل على الهاتف 25028RN03A**: الهاتف متّصل (Android 15)، أما البناء (`assembleDebug` متاع Gradle) توقّف على خاطر الذاكرة ناقصة في الحاسوب (4 GB)، فالتطبيق ما تنصّبش. لازم يتعاود (شوف «مشاكل معروفة»).
+
+---
+
+# التقرير النهائي
+
+## 1. ملخّص نظام التصميم
+
+- **اللوحة والأسماء الدلالية** (`lib/theme/app_colors.dart`): الشاشات تستعمل المعنى موش اللون:
+  - `done` أحمر مع ✓: الدرس المكتمل، النص الناجح، الكلمة المحفوظة، أشرطة التقدّم.
+  - `correct` ذهبي مع ✓: الجواب الصحيح، الاختبار والامتحان الناجح، «تذكّرت».
+  - `wrong` أحمر مع ✗: الجواب الغالط، الراسب، «لم أتذكّر».
+  - `selected` أسود: الاختيار قبل التصحيح (باش ما يتلخبطش مع الغالط).
+  - `reward` ذهبي غامق على الأبيض و`rewardOnDark` ذهبي على الأسود: XP، الشارات، المستوى الناجح.
+  - `locked` رمادي: المقفول وغير المتاح.
+- **القواعد** (`app_tokens.dart`): زوايا 20 للبطاقات، 16 للأزرار، 12 للخانات؛ ظلّ خفيف؛ مسافة الصفحة 20.
+- **الثيم** (`app_theme.dart`): `ColorScheme` كامل باليد، وأزرار حمراء، وSwitch أحمر، وحقول بحدّ أسود، وSnackBar أسود.
+- **المكوّنات**: `TabPage`/`BrandHeader` (اللوغو، شريط العلم في الأعلى برك، والعنوان)، `AppNavBar`، `AppCard` بخمس درجات، `CardTitle`، `SectionHeading`، `IconBubble`، `LevelCodeBadge`، `AppProgressBar`، `ResultBanner`، `DevToolsCard`، `BrandLogo` و`FlagRibbon` مرسومين بالكود.
+- **الأيقونة والاسم**: القبعة والكتاب من اللوغو (من غير الكتيبة)، بـ`flutter_launcher_icons`؛ الاسم «DeutschMaster».
+
+## 2. الملفات المبدّلة
+
+**الكود (`lib/`)**:
+- `lib/screens/exams/exam_result_view.dart`
+- `lib/screens/exams/exam_screen.dart`
+- `lib/screens/exams/exam_widgets.dart`
+- `lib/screens/exams/exams_screen.dart`
+- `lib/screens/home/home_screen.dart`
+- `lib/screens/learn/learn_screen.dart`
+- `lib/screens/lesson/exercise_view.dart`
+- `lib/screens/lesson/lesson_screen.dart`
+- `lib/screens/lesson/quiz_screen.dart`
+- `lib/screens/lesson/study_screen.dart`
+- `lib/screens/main_shell.dart`
+- `lib/screens/motivation/mistakes_screen.dart`
+- `lib/screens/motivation/motivation_cards.dart`
+- `lib/screens/onboarding/onboarding_screen.dart`
+- `lib/screens/onboarding/study_plan_tile.dart`
+- `lib/screens/placement/placement_cards.dart`
+- `lib/screens/placement/placement_screen.dart`
+- `lib/screens/profile/profile_screen.dart`
+- `lib/screens/reading/reading_list_screen.dart`
+- `lib/screens/reading/reading_screen.dart`
+- `lib/screens/vocabulary/review_screen.dart`
+- `lib/screens/vocabulary/vocabulary_screen.dart`
+- `lib/theme/app_colors.dart`
+- `lib/theme/app_theme.dart`
+- `lib/theme/app_tokens.dart`
+- `lib/widgets/app_card.dart`
+- `lib/widgets/app_nav_bar.dart`
+- `lib/widgets/brand.dart`
+- `lib/widgets/continue_card.dart`
+- `lib/widgets/dev_tools_card.dart`
+- `lib/widgets/level_map.dart`
+- `lib/widgets/pronunciation_sheet.dart`
+- `lib/widgets/speak_button.dart`
+- `lib/widgets/tab_page.dart`
+
+**البقية**: `pubspec.yaml` و`pubspec.lock` (`flutter_launcher_icons` في dev_dependencies)، `assets/icon/` (صور الأيقونة)، أيقونات Android (`android/app/src/main/res/mipmap-*`، `drawable-*`، `mipmap-anydpi-v26`، `values/colors.xml`) وiOS (`AppIcon.appiconset`، `project.pbxproj`)، `AndroidManifest.xml` و`Info.plist` (الاسم)، `CLAUDE.md`، و`docs/design/` (الوثيقة والصور والتقرير).
+
+## 3. الشاشات اللي تبدّلت
+
+التبويبات الأربعة (الرئيسية، تعلّم، امتحانات، حسابي) والشريط السفلي؛ صفحة الدرس، الشرح والتمارين، الاختبارات ونتائجها؛ المفردات والمراجعة بالبطاقات والنطق؛ قائمة النصوص وشاشة القراءة؛ الامتحانات (الاستماع، القراءة، الكتابة، العدّاد) ونتائجها؛ البداية (Onboarding)؛ اختبار تحديد المستوى؛ دفتر الأخطاء.
+
+## 4. اللي ما تبدّلش ولا مازال
+
+- **ما تبناش** (حسب الطلب): Speaking، AI Tutor، Writing وListening كشاشات مستقلة، الإعدادات المنفصلة، الـ Leaderboard. قواعدهم في `CLAUDE.md` (قسم «الهوية البصرية»).
+- **باب براندنبورغ**: ما تحطّش (ما فماش صورة منفصلة ليه).
+- شريط العلم على البطاقات (كيف صورة الامتحانات) ما تحطّش، حسب الطلب.
+- بعض الشاشات الداخلية (الدرس، الامتحان) تستعمل `Card` العادي متاع الثيم (أبيض، حدّ رمادي، ظلّ خفيف) موش `AppCard`؛ الشكل قريب برشا.
+- `PlaceholderPage` ما عادش مستعمل في حتى بلاصة؛ تخلّى كيف ما هو.
+
+## 5. نتائج البناء والتستات
+
+- `flutter analyze`: نظيف.
+- التستات: 13 ملف، 790 تست، الكل ناجحين (الجدول فوق). في كل مرحلة تعدّاو التستات اللي تمسّ الشاشات المبدّلة، والكل في المرحلة 8.
+- البناء على الهاتف: ما كملش (الذاكرة).
+
+## 6. مشاكل معروفة
+
+- **الحاسوب فيه 4 GB برك**: التستات الطويلة والبناء بـ Gradle تتوقّف كي الذاكرة تنقص. التطبيق ما تجرّبش على الهاتف بعد؛ لازم `flutter run -d 9b010059305330363400eccb3df6c0` بعد ما تتسكّر البرامج الثقيلة (Chrome…).
+- **ما شفتش التصميم على شاشة حقيقية**: التستات تتثبّت من السلوك موش من الشكل، فالمسافات والأحجام (اللوغو، شريط العلم، الشارات) لازم تتراجع على الهاتف.
+- **رمادي النص `#777777`** (من الوثيقة) تباينو مع الأبيض 4.48:1، تحت 4.5 بشوية؛ للنص الصغير ينجم يتغمّق شوية كان لزم.
+- صورة اللوغو مولّدة بالذكاء الاصطناعي: فيها «A0 - C1» وباب براندنبورغ صغار في الأيقونة؛ في الحجم الصغير يبانو كتفاصيل موش مقروءة، أما القبعة والكتاب يتقراو.
