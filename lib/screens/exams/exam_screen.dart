@@ -770,13 +770,14 @@ class _TimerChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final urgent = remaining < const Duration(minutes: 1);
-    final color = urgent ? AppColors.wrong : AppColors.primary;
+    // عادي: أسود. آخر دقيقة: أحمر.
+    final color = urgent ? AppColors.red : AppColors.black;
     final m = remaining.inMinutes.toString().padLeft(2, '0');
     final s = (remaining.inSeconds % 60).toString().padLeft(2, '0');
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
       decoration: BoxDecoration(
-        color: urgent ? AppColors.wrongSoft : AppColors.primarySoft,
+        color: urgent ? AppColors.redSoft : AppColors.lightGray,
         borderRadius: BorderRadius.circular(12),
       ),
       child: Row(

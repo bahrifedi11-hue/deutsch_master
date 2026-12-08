@@ -4,6 +4,7 @@ import '../../models/exam.dart';
 import '../../models/study_plan.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/brand.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/step_layout.dart';
 import '../placement/placement_screen.dart';
@@ -172,12 +173,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: 16),
-        const Icon(
-          Icons.waving_hand_outlined,
-          size: 64,
-          color: AppColors.reward,
-        ),
-        const SizedBox(height: 16),
+        const Center(child: BrandLogo(size: 30)),
+        const SizedBox(height: 24),
         Text(
           'أهلاً بك في DeutschMaster!',
           textAlign: TextAlign.center,

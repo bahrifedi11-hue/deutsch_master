@@ -92,8 +92,8 @@ class LessonScreen extends StatelessWidget {
               ] else if (nextStatus == LessonStatus.tomorrow)
                 const _Banner(
                   icon: Icons.bedtime_outlined,
-                  color: AppColors.primary,
-                  background: AppColors.primarySoft,
+                  color: AppColors.locked,
+                  background: AppColors.lockedSurface,
                   text:
                       'أكملت درسين جديدين اليوم. الدرس التالي يُفتح غداً، '
                       'وحتى ذلك الحين راجع كلماتك.',

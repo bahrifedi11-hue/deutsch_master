@@ -107,7 +107,7 @@ class ExamResultView extends StatelessWidget {
     if (score != null) {
       final sectionRule = exam.minSectionPercent > 0;
       final color = !sectionRule
-          ? AppColors.primary
+          ? AppColors.textPrimary
           : score.passed
           ? AppColors.correct
           : AppColors.wrong;
@@ -391,7 +391,10 @@ class _TotalRow extends StatelessWidget {
           Text(
             '${result.percent}%',
             textDirection: TextDirection.ltr,
-            style: textTheme.titleLarge?.copyWith(color: AppColors.primary),
+            // ناجح ذهبي، راسب أحمر.
+            style: textTheme.titleLarge?.copyWith(
+              color: result.passed ? AppColors.correct : AppColors.wrong,
+            ),
           ),
         ],
       ),
