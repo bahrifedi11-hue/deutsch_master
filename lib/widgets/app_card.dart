@@ -172,3 +172,40 @@ class AppProgressBar extends StatelessWidget {
     );
   }
 }
+
+/// عنوان داخل البطاقة: أيقونة حمراء، والعنوان بالأسود، وسطر صغير تحتو.
+class CardTitle extends StatelessWidget {
+  const CardTitle({
+    super.key,
+    required this.icon,
+    required this.title,
+    this.subtitle,
+    this.trailing,
+  });
+
+  final IconData icon;
+  final String title;
+  final String? subtitle;
+  final Widget? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Row(
+      children: [
+        Icon(icon, color: AppColors.red, size: 30),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(title, style: textTheme.titleLarge),
+              if (subtitle != null) Text(subtitle!, style: textTheme.bodySmall),
+            ],
+          ),
+        ),
+        ?trailing,
+      ],
+    );
+  }
+}

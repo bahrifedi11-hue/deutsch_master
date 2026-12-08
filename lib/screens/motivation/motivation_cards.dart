@@ -4,6 +4,7 @@ import '../../models/day.dart';
 import '../../models/motivation.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 
 import '../reading/reading_list_screen.dart';
@@ -125,60 +126,69 @@ class WeeklyReportCard extends StatelessWidget {
     final progress = ProgressScope.of(context);
     final report = progress.weeklyReport;
     final weakest = report.weakestSkill;
-    return Card(
+    return AppCard(
       key: const ValueKey('weekly-report'),
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text('تقرير الجمعة', style: textTheme.titleMedium),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          CardTitle(
+            icon: Icons.calendar_month_outlined,
+            title: 'تقرير الجمعة',
+            subtitle:
+                'من ${_shortDate(report.from)} إلى ${_shortDate(report.to)}',
+          ),
+          const SizedBox(height: 12),
+          if (report.isEmpty)
             Text(
-              'من ${_shortDate(report.from)} إلى ${_shortDate(report.to)}',
-              style: textTheme.bodySmall,
-            ),
-            const SizedBox(height: 10),
-            if (report.isEmpty)
+              'لا يوجد نشاط في هذا الأسبوع. ابدأ اليوم!',
+              style: textTheme.bodyMedium,
+            )
+          else ...[
+            _row(context, 'الدروس المكتملة', '${report.lessons}'),
+            _row(context, 'الكلمات الجديدة', '${report.words}'),
+            _row(context, 'نقاط XP', '${report.xp}', reward: true),
+            _row(context, 'أيام التعلّم', '${report.activeDays} من 7'),
+            const SizedBox(height: 8),
+            if (weakest != null) ...[
               Text(
-                'لا يوجد نشاط في هذا الأسبوع. ابدأ اليوم!',
-                style: textTheme.bodyMedium,
-              )
-            else ...[
-              _row('الدروس المكتملة', '${report.lessons}'),
-              _row('الكلمات الجديدة', '${report.words}'),
-              _row('نقاط XP', '${report.xp}'),
-              _row('أيام التعلّم', '${report.activeDays} من 7'),
-              const SizedBox(height: 8),
-              if (weakest != null) ...[
-                Text(
-                  'أضعف مهارة: ${weakest.label} '
-                  '(${report.skills[weakest]!.percent}%)',
-                  key: const ValueKey('weekly-weakest'),
-                  style: textTheme.bodyLarge,
+                'أضعف مهارة: ${weakest.label} '
+                '(${report.skills[weakest]!.percent}%)',
+                key: const ValueKey('weekly-weakest'),
+                style: textTheme.bodyLarge,
+              ),
+              const SizedBox(height: 6),
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: OutlinedButton(
+                  key: const ValueKey('weekly-suggestion'),
+                  onPressed: () => _suggest(context, weakest),
+                  child: Text(_suggestionLabel(weakest)),
                 ),
-                const SizedBox(height: 6),
-                Align(
-                  alignment: AlignmentDirectional.centerStart,
-                  child: OutlinedButton(
-                    key: const ValueKey('weekly-suggestion'),
-                    onPressed: () => _suggest(context, weakest),
-                    child: Text(_suggestionLabel(weakest)),
-                  ),
-                ),
-              ],
+              ),
             ],
           ],
-        ),
+        ],
       ),
     );
   }
 
-  static Widget _row(String label, String value) => Padding(
-    padding: const EdgeInsets.symmetric(vertical: 2),
+  static Widget _row(
+    BuildContext context,
+    String label,
+    String value, {
+    bool reward = false,
+  }) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 3),
     child: Row(
       children: [
         Expanded(child: Text(label)),
-        Text(value, textDirection: TextDirection.ltr),
+        Text(
+          value,
+          textDirection: TextDirection.ltr,
+          style: Theme.of(context).textTheme.titleMedium?.copyWith(
+            color: reward ? AppColors.reward : AppColors.textPrimary,
+          ),
+        ),
       ],
     ),
   );
@@ -203,86 +213,147 @@ class WeeklyReportCard extends StatelessWidget {
   }
 }
 
-/// في «حسابي»: الشارات (المحصّلة ملوّنة).
+/// في «حسابي»: الشارات في عمودين. المحصّلة بالأحمر والذهبي، والمقفولة
+/// بالرمادي مع قفل.
 class BadgesCard extends StatelessWidget {
   const BadgesCard({super.key});
 
   static IconData _icon(AchievementIcon icon) => switch (icon) {
-    AchievementIcon.lesson => Icons.school,
+    AchievementIcon.lesson => Icons.play_arrow_rounded,
     AchievementIcon.streak => Icons.local_fire_department,
-    AchievementIcon.words => Icons.translate,
+    AchievementIcon.words => Icons.menu_book_outlined,
     AchievementIcon.level => Icons.workspace_premium,
-    AchievementIcon.reading => Icons.auto_stories,
+    AchievementIcon.reading => Icons.description_outlined,
   };
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final badges = progress.achievements;
-    return Card(
+    return AppCard(
       key: const ValueKey('badges'),
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(
-              'الشارات (${progress.earnedBadgeCount} من ${badges.length})',
-              style: textTheme.titleMedium,
-            ),
-            const SizedBox(height: 10),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                for (final b in badges)
-                  _BadgeChip(
-                    key: ValueKey('badge-${b.id}'),
-                    badge: b,
-                    icon: _icon(b.icon),
-                    on: progress.achievedOn(b),
-                  ),
-              ],
-            ),
-          ],
-        ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          CardTitle(
+            icon: Icons.emoji_events_outlined,
+            title: 'الشارات (${progress.earnedBadgeCount} من ${badges.length})',
+          ),
+          const SizedBox(height: 14),
+          LayoutBuilder(
+            builder: (context, constraints) {
+              // عمودين، ولا عمود واحد في الشاشات الضيّقة برشا.
+              final columns = constraints.maxWidth >= 300 ? 2 : 1;
+              const gap = 10.0;
+              final width =
+                  (constraints.maxWidth - gap * (columns - 1)) / columns;
+              return Wrap(
+                spacing: gap,
+                runSpacing: gap,
+                children: [
+                  for (final (i, b) in badges.indexed)
+                    SizedBox(
+                      width: width,
+                      child: _BadgeTile(
+                        key: ValueKey('badge-${b.id}'),
+                        badge: b,
+                        icon: _icon(b.icon),
+                        on: progress.achievedOn(b),
+                        // الأحمر والذهبي بالتداول.
+                        gold: i.isEven,
+                      ),
+                    ),
+                ],
+              );
+            },
+          ),
+        ],
       ),
     );
   }
 }
 
-class _BadgeChip extends StatelessWidget {
-  const _BadgeChip({
+class _BadgeTile extends StatelessWidget {
+  const _BadgeTile({
     super.key,
     required this.badge,
     required this.icon,
     required this.on,
+    required this.gold,
   });
 
   final Achievement badge;
   final IconData icon;
   final Day? on;
+  final bool gold;
 
   @override
   Widget build(BuildContext context) {
     final earned = on != null;
+    final (Color bg, Color fg) = !earned
+        ? (AppColors.neutralGray, AppColors.locked)
+        : gold
+        ? (AppColors.gold, AppColors.black)
+        : (AppColors.red, AppColors.white);
+    // شارة المستوى: رمز المستوى عوض الأيقونة.
+    final level = badge.id.startsWith('level-')
+        ? badge.id.substring('level-'.length)
+        : null;
     return Tooltip(
       message: earned
           ? '${badge.description} (${_shortDate(on!)})'
           : badge.description,
-      child: Chip(
-        avatar: Icon(
-          earned ? icon : Icons.lock_outline,
-          size: 18,
-          color: earned ? AppColors.reward : AppColors.locked,
+      child: Container(
+        height: 48,
+        decoration: BoxDecoration(
+          color: earned ? AppColors.surface : AppColors.lightGray,
+          borderRadius: AppRadius.tileAll,
+          border: Border.all(color: AppColors.divider),
         ),
-        backgroundColor: earned ? AppColors.goldSoft : AppColors.lockedSurface,
-        label: Text(
-          badge.title,
-          style: TextStyle(
-            color: earned ? AppColors.textPrimary : AppColors.textSecondary,
-          ),
+        clipBehavior: Clip.antiAlias,
+        child: Row(
+          children: [
+            Container(
+              width: 52,
+              color: bg,
+              alignment: Alignment.center,
+              child: level != null
+                  ? Text(
+                      level,
+                      textDirection: TextDirection.ltr,
+                      style: TextStyle(
+                        color: fg,
+                        fontWeight: FontWeight.w700,
+                        fontSize: 18,
+                      ),
+                    )
+                  : Icon(icon, color: fg, size: 24),
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Text(
+                badge.title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  fontWeight: FontWeight.w700,
+                  color: earned
+                      ? AppColors.textPrimary
+                      : AppColors.textSecondary,
+                ),
+              ),
+            ),
+            if (!earned)
+              const Padding(
+                padding: EdgeInsetsDirectional.only(end: 10),
+                child: Icon(
+                  Icons.lock_outline,
+                  size: 20,
+                  color: AppColors.locked,
+                  semanticLabel: 'مقفل',
+                ),
+              ),
+          ],
         ),
       ),
     );
@@ -296,16 +367,14 @@ class MistakesTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final count = ProgressScope.of(context).mistakes.length;
-    return Card(
-      child: ListTile(
-        key: const ValueKey('mistakes-tile'),
-        leading: const Icon(Icons.edit_note, color: AppColors.wrong),
-        title: const Text('دفتر الأخطاء'),
-        subtitle: Text(
-          count == 0 ? 'لا توجد أخطاء الآن' : '$count سؤالاً للمراجعة',
-        ),
-        trailing: const Icon(Icons.chevron_left),
-        onTap: () => MistakesScreen.open(context),
+    return AppCard(
+      key: const ValueKey('mistakes-tile'),
+      onTap: () => MistakesScreen.open(context),
+      child: CardTitle(
+        icon: Icons.edit_note,
+        title: 'دفتر الأخطاء',
+        subtitle: count == 0 ? 'لا توجد أخطاء الآن' : '$count سؤالاً للمراجعة',
+        trailing: const Icon(Icons.chevron_right),
       ),
     );
   }

@@ -74,42 +74,40 @@ class PlacementTile extends StatelessWidget {
     final progress = ProgressScope.of(context);
     final result = progress.placementResult;
     final next = progress.nextPlacementDay;
-    return Card(
+    return AppCard(
       key: const ValueKey('placement-tile'),
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text('اختبار تحديد المستوى', style: textTheme.titleMedium),
-            const SizedBox(height: 4),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          const CardTitle(
+            icon: Icons.quiz_outlined,
+            title: 'اختبار تحديد المستوى',
+          ),
+          const SizedBox(height: 10),
+          Text(
+            result == null
+                ? 'لم تجرّب الاختبار بعد.'
+                : 'آخر نتيجة: ${GermanText.isolate(result.levelCode)} '
+                      '(${result.percent}%) في ${_date(result.takenOn)}',
+            style: textTheme.bodyMedium,
+          ),
+          const SizedBox(height: 8),
+          if (next != null)
             Text(
-              result == null
-                  ? 'لم تجرّب الاختبار بعد.'
-                  : 'آخر نتيجة: ${GermanText.isolate(result.levelCode)} '
-                        '(${result.percent}%) في ${_date(result.takenOn)}',
-              style: textTheme.bodyMedium,
-            ),
-            const SizedBox(height: 8),
-            if (next != null)
-              Text(
-                'يمكنك إعادة الاختبار ابتداءً من ${_date(next)}.',
-                key: const ValueKey('placement-next-day'),
-                style: textTheme.bodySmall,
-              )
-            else
-              Align(
-                alignment: AlignmentDirectional.centerStart,
-                child: OutlinedButton(
-                  key: const ValueKey('placement-tile-start'),
-                  onPressed: () => PlacementScreen.open(context),
-                  child: Text(
-                    result == null ? 'ابدأ الاختبار' : 'أعد الاختبار',
-                  ),
-                ),
+              'يمكنك إعادة الاختبار ابتداءً من ${_date(next)}.',
+              key: const ValueKey('placement-next-day'),
+              style: textTheme.bodySmall,
+            )
+          else
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: OutlinedButton(
+                key: const ValueKey('placement-tile-start'),
+                onPressed: () => PlacementScreen.open(context),
+                child: Text(result == null ? 'ابدأ الاختبار' : 'أعد الاختبار'),
               ),
-          ],
-        ),
+            ),
+        ],
       ),
     );
   }
