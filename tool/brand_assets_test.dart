@@ -605,6 +605,86 @@ const goldBScale = 0.51;
 /// أبعد نقطة في الرسمة على المحورين (بعد التحويل): نصّ العرض ونصّ الطول.
 Offset logoHalfExtent(double scale) => Offset(316 * scale, (966 - 581) * scale);
 
+/// B2: الإطار على حدود الجزء الظاهر (72dp)، بزوايا مدوّرة برشا باش يقعد
+/// كامل حتى في الدائرة: أبعد نقطة فيه على [goldB2Reach] من الوسط (الدائرة
+/// الظاهرة نصّ قطرها 341). الشعار أكبر، ومحطوط بالحساب ([fitLogo]).
+const goldB2Reach = 335.0;
+const goldB2Flat = 70.0; // الجزء المستقيم من كل جنب، من الوسط.
+const goldB2Radius = goldB2Reach - goldB2Flat * math.sqrt2;
+const goldB2Half = goldB2Flat + goldB2Radius;
+const goldB2Thickness = 40.0;
+final goldB2Outer = centered(goldB2Half, goldB2Radius);
+
+/// أقلّ فراغ بين الشعار والإطار من الداخل.
+const goldB2Gap = 16.0;
+
+/// نقاط حدود الشعار 1b (بإحداثيات الرسم): القبعة، الشرّابة، الكتاب بحوافو،
+/// وأطراف خطوط العلم.
+const logoOutline = <Offset>[
+  Offset(512, 196), // راس القبعة
+  Offset(204, 330), Offset(820, 330), // طرفين اللوح
+  Offset(770, 576), Offset(714, 576), // الشرّابة
+  Offset(207, 525), Offset(817, 525), // فوق الكتاب (مع الحدّ)
+  Offset(196, 816), Offset(828, 816), // تحت الكتاب مع الحواف
+  Offset(512, 836), // وسط الكتاب من تحت
+  Offset(196, 856), Offset(828, 856), // أطراف الخطوط
+  Offset(196, 966), Offset(828, 966),
+  Offset(512, 966),
+];
+
+/// النقطة [p] (من الوسط) داخل مربّع مدوّر نصّو [half] وزاويتو [radius]،
+/// بفراغ [gap].
+bool insideRRect(Offset p, double half, double radius, double gap) {
+  final x = p.dx.abs(), y = p.dy.abs();
+  if (x > half - gap || y > half - gap) return false;
+  final flat = half - radius;
+  if (x <= flat || y <= flat) return true;
+  return (Offset(x, y) - Offset(flat, flat)).distance <= radius - gap;
+}
+
+/// أكبر حجم للشعار (والمركز متاعو) اللي يدخل كامل داخل الإطار.
+({double scale, double centerY}) fitLogo({
+  required double half,
+  required double radius,
+  required double gap,
+}) {
+  var best = (scale: 0.0, centerY: 581.0);
+  for (var cy = 520.0; cy <= 660; cy += 1) {
+    for (var k = 0.40; k <= 0.90; k += 0.002) {
+      final fits = logoOutline.every(
+        (p) => insideRRect(
+          Offset((p.dx - 512) * k, (p.dy - cy) * k),
+          half,
+          radius,
+          gap,
+        ),
+      );
+      if (!fits) break;
+      final better =
+          k > best.scale + 1e-9 ||
+          ((k - best.scale).abs() < 1e-9 &&
+              (cy - 581).abs() < (best.centerY - 581).abs());
+      if (better) best = (scale: k, centerY: cy);
+    }
+  }
+  return best;
+}
+
+final goldB2Fit = fitLogo(
+  half: goldB2Half - goldB2Thickness,
+  radius: goldB2Radius - goldB2Thickness,
+  gap: goldB2Gap,
+);
+
+/// B2 بالخلفية [bg].
+void paintGoldB2(Canvas c, {Color bg = AppColors.white}) {
+  paintIcon(
+    c,
+    mark1b(bg: bg, scale: goldB2Fit.scale, centerY: goldB2Fit.centerY),
+  );
+  paintGoldBorder(c, goldB2Outer, goldB2Thickness);
+}
+
 /// الشعار 1b بالخلفية [bg] والإطار (A ولا B).
 void paintGold(Canvas c, {required bool inner, Color bg = AppColors.white}) {
   paintIcon(c, mark1b(bg: bg, scale: inner ? goldBScale : goldAScale));
@@ -858,6 +938,41 @@ void main() {
         'gold B: corner ${bCorner.round()} / safe ${safeRadius.round()}, '
         'logo ${bHalf.dy.round()} / inner ${(goldBHalf - goldBThickness).round()}',
       );
+      // B2: الإطار كامل داخل الدائرة الظاهرة، والشعار داخلو بفراغ.
+      final b2Reach = (goldB2Half - goldB2Radius) * math.sqrt2 + goldB2Radius;
+      expect(b2Reach, lessThanOrEqualTo(visibleHalf - 5));
+      expect(goldB2Fit.scale, greaterThan(goldBScale));
+      for (final p in logoOutline) {
+        expect(
+          insideRRect(
+            Offset(
+              (p.dx - 512) * goldB2Fit.scale,
+              (p.dy - goldB2Fit.centerY) * goldB2Fit.scale,
+            ),
+            goldB2Half - goldB2Thickness,
+            goldB2Radius - goldB2Thickness,
+            goldB2Gap - 0.01,
+          ),
+          isTrue,
+        );
+      }
+      // ignore: avoid_print
+      print(
+        'gold B2: ring ${b2Reach.round()} / visible ${visibleHalf.round()}, '
+        'half ${goldB2Half.round()}, radius ${goldB2Radius.round()}; '
+        'logo scale ${goldB2Fit.scale.toStringAsFixed(3)} '
+        '(B ${goldBScale.toStringAsFixed(2)}, 1b 0.62), '
+        'centerY ${goldB2Fit.centerY.round()}',
+      );
+      await save(
+        await draw(s, s, (c) {
+          c.scale(s / visibleSize);
+          c.translate(-(s - visibleSize) / 2, -(s - visibleSize) / 2);
+          paintGoldB2(c);
+        }),
+        'docs/design/icons/icon_gold_b2.png',
+      );
+
       // الصورة كيف تبان (الجزء الظاهر، مربّع).
       for (final (inner, name) in [(false, 'a'), (true, 'b')]) {
         await save(
@@ -872,8 +987,8 @@ void main() {
 
       // ── المقارنة: سطر لكل نسخة (1، 1b، 1c، 1d) ──
       // المنطقة الآمنة، دائرة، مربّع مدوّر، وصغار (96 و64 و48) على الغامق.
-      // ومن بعد A وB: دائرة، مربّع مدوّر، squircle، كبار وفي 48.
-      const w = 1240.0, rowH = 300.0, h = rowH * 6;
+      // ومن بعد A وB وB2: دائرة، مربّع مدوّر، squircle، كبار وفي 48.
+      const w = 1240.0, rowH = 300.0, h = rowH * 7;
       final rows = <List<ui.Image>>[];
       for (final st in [white1, white1b, white1c]) {
         rows.add([
@@ -914,8 +1029,12 @@ void main() {
         await preview1d(48, circle: true),
       ]);
       final goldRows = <List<ui.Image>>[];
-      for (final inner in [false, true]) {
-        void painter(Canvas c) => paintGold(c, inner: inner);
+      final goldPainters = <void Function(Canvas)>[
+        (c) => paintGold(c, inner: false),
+        (c) => paintGold(c, inner: true),
+        paintGoldB2,
+      ];
+      for (final painter in goldPainters) {
         goldRows.add([
           for (final shape in IconShape.values)
             await previewShape(painter, 180, shape, guide: false),
@@ -953,7 +1072,9 @@ void main() {
           }
           drawLine(
             c,
-            [(r == 0 ? 'A' : 'B', AppColors.white)],
+            [
+              (const ['A', 'B', 'B2'][r], AppColors.white),
+            ],
             top: top + 70,
             fontSize: 72,
             centerX: 1110,
