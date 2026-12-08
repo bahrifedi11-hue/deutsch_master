@@ -7,6 +7,7 @@ import '../theme/app_colors.dart';
 import 'app_card.dart';
 import 'german_text.dart';
 import 'speak_button.dart';
+import 'speech_problem.dart';
 
 /// النطق الممتاز: النسبة اللي من فوقها نقولو «ممتاز».
 const pronunciationGoodPercent = 90;
@@ -32,7 +33,12 @@ class PronunciationSheet extends StatefulWidget {
 
 class _PronunciationSheetState extends State<PronunciationSheet> {
   late final SpeechRecognizer _recognizer = createSpeechRecognizer();
-  bool? _available;
+
+  /// null: يتجهّز.
+  SpeechStatus? _status;
+
+  /// آخر استماع توقّف لأنو ما جا حتى كلام.
+  bool _noResponse = false;
 
   /// 0: الكلمة، 1: جملة المثال، 2: الخلاصة.
   int _stage = 0;
@@ -49,9 +55,12 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
   }
 
   Future<void> _init() async {
-    final ok = await _recognizer.initialize();
-    if (mounted) setState(() => _available = ok);
+    if (_status != null) setState(() => _status = null);
+    final status = await _recognizer.initialize();
+    if (mounted) setState(() => _status = status);
   }
+
+  void _close() => Navigator.of(context).pop();
 
   @override
   void dispose() {
@@ -62,6 +71,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
   Future<void> _start() async {
     setState(() {
       _listening = true;
+      _noResponse = false;
       _heard = '';
       _results[_stage] = null;
     });
@@ -73,11 +83,15 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
     );
   }
 
-  void _done() {
+  void _done([SpeechEnd end = SpeechEnd.finished]) {
     if (!mounted || !_listening) return;
     setState(() {
       _listening = false;
-      _results[_stage] = compareReading(_targets[_stage], _heard);
+      if (end == SpeechEnd.noResponse && _heard.trim().isEmpty) {
+        _noResponse = true;
+      } else {
+        _results[_stage] = compareReading(_targets[_stage], _heard);
+      }
     });
   }
 
@@ -100,20 +114,26 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
             children: [
               Text('تدرّب على النطق', style: textTheme.titleLarge),
               const SizedBox(height: 12),
-              ...switch (_available) {
+              ...switch (_status) {
                 null => [const Center(child: CircularProgressIndicator())],
-                false => [
-                  Text(
-                    'التعرّف على الكلام بالألمانية لا يعمل على هذا الهاتف، أو '
-                    'لم تسمح باستعمال الميكروفون. يمكنك الاستماع إلى الكلمة '
-                    'وتكرارها بصوتك.',
+                SpeechStatus.ready =>
+                  _stage < 2 ? _practice(context) : _summary(context),
+                final problem => [
+                  SpeechProblemCard(
                     key: const ValueKey('pronunciation-unavailable'),
-                    style: textTheme.bodyMedium,
+                    text: speechProblemText(problem),
+                    onRetry: _init,
+                    onSkip: _close,
+                    skipLabel: 'إغلاق',
                   ),
                   const SizedBox(height: 12),
+                  Text(
+                    'يمكنك الآن الاستماع إلى الكلمة وتكرارها بصوتك.',
+                    style: textTheme.bodySmall,
+                  ),
+                  const SizedBox(height: 8),
                   Center(child: SpeakButton(text: widget.word.display)),
                 ],
-                true => _stage < 2 ? _practice(context) : _summary(context),
               },
             ],
           ),
@@ -169,6 +189,14 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
           onPressed: _stop,
           icon: const Icon(Icons.stop),
           label: const Text('انتهيت'),
+        ),
+      ] else if (_noResponse) ...[
+        SpeechProblemCard(
+          key: const ValueKey('pronunciation-no-response'),
+          text: speechNoResponseText,
+          onRetry: _start,
+          onSkip: _close,
+          skipLabel: 'إغلاق',
         ),
       ] else ...[
         if (result != null) ...[
@@ -253,7 +281,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
           Expanded(
             child: FilledButton(
               key: const ValueKey('pronunciation-close'),
-              onPressed: () => Navigator.of(context).pop(),
+              onPressed: _close,
               child: const Text('إغلاق'),
             ),
           ),

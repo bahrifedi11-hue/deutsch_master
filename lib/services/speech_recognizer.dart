@@ -2,71 +2,178 @@ import 'dart:async';
 
 import 'package:speech_to_text/speech_to_text.dart';
 
+/// حالة التعرّف على الكلام بعد التجهيز.
+enum SpeechStatus {
+  /// يخدم، والألماني موجود.
+  ready,
+
+  /// الطالب ما سمحش بالميكروفون.
+  noPermission,
+
+  /// ما فماش خدمة تعرّف على الكلام في الهاتف (مثلاً تطبيق Google ناقص).
+  noService,
+
+  /// الخدمة موجودة أما الألماني موش مثبّت فيها.
+  noGerman,
+
+  /// الخدمة ما جاوبتش في الوقت ([GuardedRecognizer.setupTimeout]).
+  noResponse,
+}
+
+/// علاش توفات جلسة الاستماع.
+enum SpeechEnd {
+  /// توفات عادي: سكت، ولا [SpeechRecognizer.stop]، ولا غلطة.
+  finished,
+
+  /// ما جا حتى كلام في [GuardedRecognizer.responseTimeout]: الجلسة وقفت.
+  noResponse,
+}
+
 /// يسمع الطالب ويكتب اللي قالو بالألماني. مفصول على speech_to_text باش
 /// التستات تعوّضو.
 abstract class SpeechRecognizer {
-  /// يجهّز التعرّف على الكلام ويطلب إذن الميكروفون. يرجع false كان
-  /// ما يخدمش على الهاتف (ما فماش خدمة، الإذن مرفوض، ولا الألماني ناقص).
-  Future<bool> initialize();
+  /// يجهّز التعرّف على الكلام ويطلب إذن الميكروفون.
+  Future<SpeechStatus> initialize();
 
   /// يبدا يسمع. [onText] يجيه كل اللي تفهم في الجلسة هاذي (يتبدّل وهو
-  /// يحكي)، و[onDone] كي توفى الجلسة (سكت برشا، ولا [stop]، ولا غلطة).
+  /// يحكي)، و[onDone] مرّة وحدة كي توفى الجلسة.
   Future<void> start({
     required void Function(String text) onText,
-    required void Function() onDone,
+    required void Function(SpeechEnd end) onDone,
   });
 
   Future<void> stop();
 }
 
-/// يصنع التعرّف على الكلام (القراءة والنطق). في التستات يتعوّض بتعرّف وهمي.
-SpeechRecognizer Function() createSpeechRecognizer = SttRecognizer.new;
+/// يصنع التعرّف على الكلام (القراءة والنطق)، بالحدود متاع
+/// [GuardedRecognizer]. في التستات يتعوّض بتعرّف وهمي.
+SpeechRecognizer Function() createSpeechRecognizer = defaultSpeechRecognizer;
 
-class SttRecognizer implements SpeechRecognizer {
-  final _stt = SpeechToText();
-  String? _locale;
-  void Function()? _onDone;
+SpeechRecognizer defaultSpeechRecognizer() =>
+    GuardedRecognizer(SttRecognizer());
 
-  void _finish() {
-    final done = _onDone;
-    _onDone = null;
-    done?.call();
-  }
+/// يحطّ حدود وقت على أي [SpeechRecognizer]، باش الشاشة ما تقعدش تستنّى
+/// للأبد كي خدمة الهاتف ما تجاوبش (صار في Redmi بـ Android 15).
+class GuardedRecognizer implements SpeechRecognizer {
+  GuardedRecognizer(this._inner);
+
+  final SpeechRecognizer _inner;
+
+  /// أقصى وقت للتجهيز (الإذن، الخدمة، اللغات).
+  static Duration setupTimeout = const Duration(seconds: 10);
+
+  /// أقصى وقت من بداية الاستماع لأوّل كلمة تتفهم.
+  static Duration responseTimeout = const Duration(seconds: 10);
+
+  /// الحدّ لـ [stop]: كان الخدمة علقت، ما نستنّاوهاش.
+  static const _stopTimeout = Duration(seconds: 2);
 
   @override
-  Future<bool> initialize() async {
+  Future<SpeechStatus> initialize() async {
     try {
-      final ok = await _stt.initialize(
-        onError: (_) => _finish(),
-        onStatus: (status) {
-          if (status == SpeechToText.doneStatus ||
-              status == SpeechToText.notListeningStatus) {
-            _finish();
-          }
-        },
+      return await _inner.initialize().timeout(
+        setupTimeout,
+        onTimeout: () => SpeechStatus.noResponse,
       );
-      if (!ok) return false;
-      final locales = await _stt.locales();
-      final german = locales
-          .where((l) => l.localeId.toLowerCase().startsWith('de'))
-          .toList();
-      if (german.isEmpty) return false;
-      _locale = german
-          .firstWhere(
-            (l) => l.localeId.replaceAll('-', '_') == 'de_DE',
-            orElse: () => german.first,
-          )
-          .localeId;
-      return true;
     } on Object {
-      return false;
+      return SpeechStatus.noService;
     }
   }
 
   @override
   Future<void> start({
     required void Function(String text) onText,
-    required void Function() onDone,
+    required void Function(SpeechEnd end) onDone,
+  }) async {
+    var ended = false;
+    Timer? timer;
+    void end(SpeechEnd reason) {
+      if (ended) return;
+      ended = true;
+      timer?.cancel();
+      onDone(reason);
+    }
+
+    timer = Timer(responseTimeout, () {
+      unawaited(stop());
+      end(SpeechEnd.noResponse);
+    });
+    try {
+      await _inner.start(
+        onText: (text) {
+          if (ended) return;
+          if (text.trim().isNotEmpty) timer?.cancel();
+          onText(text);
+        },
+        onDone: (_) => end(SpeechEnd.finished),
+      );
+    } on Object {
+      end(SpeechEnd.finished);
+    }
+  }
+
+  @override
+  Future<void> stop() async {
+    try {
+      await _inner.stop().timeout(_stopTimeout);
+    } on Object {
+      // ما يهمّش: الجلسة موش خدّامة ولا الخدمة علقت.
+    }
+  }
+}
+
+/// التعرّف على الكلام في الهاتف (speech_to_text).
+class SttRecognizer implements SpeechRecognizer {
+  final _stt = SpeechToText();
+  String? _locale;
+  void Function(SpeechEnd end)? _onDone;
+
+  void _finish() {
+    final done = _onDone;
+    _onDone = null;
+    done?.call(SpeechEnd.finished);
+  }
+
+  @override
+  Future<SpeechStatus> initialize() async {
+    final ok = await _stt.initialize(
+      onError: (_) => _finish(),
+      onStatus: (status) {
+        if (status == SpeechToText.doneStatus ||
+            status == SpeechToText.notListeningStatus) {
+          _finish();
+        }
+      },
+    );
+    if (!ok) {
+      return await _stt.hasPermission
+          ? SpeechStatus.noService
+          : SpeechStatus.noPermission;
+    }
+    final locales = await _stt.locales();
+    if (locales.isEmpty) {
+      // بعض الخدمات ما تعطيش قائمة اللغات: نجرّبو الألماني، وكان ما خدمش
+      // حدّ الاستماع يوقّف ويورّي رسالة.
+      _locale = 'de_DE';
+      return SpeechStatus.ready;
+    }
+    final german = locales
+        .where((l) => l.localeId.toLowerCase().startsWith('de'))
+        .toList();
+    if (german.isEmpty) return SpeechStatus.noGerman;
+    _locale = german
+        .firstWhere(
+          (l) => l.localeId.replaceAll('-', '_') == 'de_DE',
+          orElse: () => german.first,
+        )
+        .localeId;
+    return SpeechStatus.ready;
+  }
+
+  @override
+  Future<void> start({
+    required void Function(String text) onText,
+    required void Function(SpeechEnd end) onDone,
   }) async {
     _onDone = onDone;
     try {

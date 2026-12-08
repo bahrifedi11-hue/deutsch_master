@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-/// ألوان DeutschMaster: أسود + أحمر ألماني + ذهبي + أبيض (`docs/design/brief.md`).
+/// ألوان Deutsch Master: أسود + أحمر ألماني + ذهبي + أبيض (`docs/design/brief.md`).
 ///
 /// ما فماش أخضر ولا أزرق ولا فيروزي ولا بنفسجي. الشاشات تستعمل الأسماء
 /// الدلالية (تحت)، موش اللوحة مباشرة كان ما لزمش.
@@ -17,6 +17,7 @@ abstract final class AppColors {
   static const white = Color(0xFFFFFFFF);
   static const lightGray = Color(0xFFF5F5F5);
   static const neutralGray = Color(0xFFE5E5E5);
+
   /// رمادي النص: أغمق شوية من `#777777` متاع الوثيقة باش التباين مع
   /// الأبيض يوصل 4.7:1 (المطلوب 4.5:1).
   static const textGray = Color(0xFF737373);

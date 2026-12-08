@@ -1,6 +1,7 @@
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
 import 'package:deutsch_master/data/lessons/a0_greetings.dart';
+import 'package:deutsch_master/widgets/brand.dart';
 import 'package:deutsch_master/widgets/german_text.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -91,5 +92,18 @@ void main() {
 
     // العنوان يظهر في الـ AppBar وفي الشريط السفلي.
     expect(find.text('امتحانات'), findsNWidgets(2));
+  });
+
+  testWidgets('اللوغو مكتوب «Deutsch Master» كيف اسم التطبيق', (tester) async {
+    await pumpApp(tester);
+    final logo = find.byType(BrandLogo);
+    expect(logo, findsWidgets);
+    final texts = tester
+        .widgetList<RichText>(
+          find.descendant(of: logo.first, matching: find.byType(RichText)),
+        )
+        .map((t) => t.text.toPlainText());
+    expect(texts, contains('Deutsch Master'));
+    expect(find.bySemanticsLabel('Deutsch Master'), findsWidgets);
   });
 }

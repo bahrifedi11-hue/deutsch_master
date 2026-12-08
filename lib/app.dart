@@ -15,7 +15,7 @@ class DeutschMasterApp extends StatelessWidget {
     return ProgressScope(
       controller: progress,
       child: MaterialApp(
-        title: 'DeutschMaster',
+        title: 'Deutsch Master',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light,
         // العربية هي لغة الواجهة، فالاتجاه من اليمين لليسار تلقائياً.

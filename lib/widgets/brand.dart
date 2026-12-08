@@ -4,8 +4,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
 
-/// لوغو DeutschMaster مرسوم بالكود: القبعة، والكتيبة «Deutsch» بالأسود
-/// و«Master» بالأحمر، وتحتها خط ذهبي.
+/// لوغو «Deutsch Master» مرسوم بالكود: القبعة، والكتيبة «Deutsch» بالأسود
+/// و«Master» بالأحمر (بمسافة، كيف اسم التطبيق على الهاتف)، وتحتها خط ذهبي.
 class BrandLogo extends StatelessWidget {
   const BrandLogo({super.key, this.size = 22});
 
@@ -25,7 +25,7 @@ class BrandLogo extends StatelessWidget {
     return FittedBox(
       fit: BoxFit.scaleDown,
       child: Semantics(
-        label: 'DeutschMaster',
+        label: 'Deutsch Master',
         excludeSemantics: true,
         child: Directionality(
           // الاسم لاتيني: من اليسار لليمين حتى في الواجهة العربية.
@@ -48,7 +48,7 @@ class BrandLogo extends StatelessWidget {
                       TextSpan(
                         children: [
                           TextSpan(
-                            text: 'Deutsch',
+                            text: 'Deutsch ',
                             style: style.copyWith(color: AppColors.black),
                           ),
                           TextSpan(

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
@@ -31,20 +33,24 @@ class FakeSpeaker implements Speaker {
 
 /// تعرّف وهمي على الكلام: يرجّع [transcript] كي يبدا يسمع.
 class FakeRecognizer implements SpeechRecognizer {
-  FakeRecognizer({this.available = true, this.transcript = ''});
+  FakeRecognizer({this.status = SpeechStatus.ready, this.transcript = ''});
 
-  final bool available;
+  SpeechStatus status;
   String transcript;
-  void Function()? _onDone;
+  void Function(SpeechEnd end)? _onDone;
   int starts = 0;
+  int initializations = 0;
 
   @override
-  Future<bool> initialize() async => available;
+  Future<SpeechStatus> initialize() async {
+    initializations++;
+    return status;
+  }
 
   @override
   Future<void> start({
     required void Function(String text) onText,
-    required void Function() onDone,
+    required void Function(SpeechEnd end) onDone,
   }) async {
     starts++;
     _onDone = onDone;
@@ -56,16 +62,55 @@ class FakeRecognizer implements SpeechRecognizer {
   Future<void> stop() async {
     final done = _onDone;
     _onDone = null;
-    done?.call();
+    done?.call(SpeechEnd.finished);
   }
 }
 
-/// يعوّض التعرّف على الكلام بتعرّف وهمي في التست الحالي.
-FakeRecognizer useFakeRecognizer({bool available = true, String text = ''}) {
-  final fake = FakeRecognizer(available: available, transcript: text);
+/// يعوّض التعرّف على الكلام بتعرّف وهمي في التست الحالي. [available]
+/// false = ما فماش خدمة؛ [status] يحدّد السبب بالضبط.
+FakeRecognizer useFakeRecognizer({
+  bool available = true,
+  SpeechStatus? status,
+  String text = '',
+}) {
+  final fake = FakeRecognizer(
+    status: status ?? (available ? SpeechStatus.ready : SpeechStatus.noService),
+    transcript: text,
+  );
   createSpeechRecognizer = () => fake;
-  addTearDown(() => createSpeechRecognizer = SttRecognizer.new);
+  addTearDown(() => createSpeechRecognizer = defaultSpeechRecognizer);
   return fake;
+}
+
+/// خدمة تعرّف ما تجاوبش أبداً (كيف اللي صار في Redmi): التجهيز يقعد
+/// يستنّى ولا ([setupHangs] false) الاستماع ما يجيب حتى كلمة.
+class SilentRecognizer implements SpeechRecognizer {
+  SilentRecognizer({this.setupHangs = true});
+
+  final bool setupHangs;
+  int stops = 0;
+
+  @override
+  Future<SpeechStatus> initialize() => setupHangs
+      ? Completer<SpeechStatus>().future
+      : Future.value(SpeechStatus.ready);
+
+  @override
+  Future<void> start({
+    required void Function(String text) onText,
+    required void Function(SpeechEnd end) onDone,
+  }) async {}
+
+  @override
+  Future<void> stop() async => stops++;
+}
+
+/// يحطّ [SilentRecognizer] وراء الحدود الحقيقية متاع [GuardedRecognizer].
+SilentRecognizer useSilentRecognizer({bool setupHangs = true}) {
+  final silent = SilentRecognizer(setupHangs: setupHangs);
+  createSpeechRecognizer = () => GuardedRecognizer(silent);
+  addTearDown(() => createSpeechRecognizer = defaultSpeechRecognizer);
+  return silent;
 }
 
 /// يعوّض القارئ الصوتي متاع أزرار الصوت بقارئ وهمي في التست الحالي.

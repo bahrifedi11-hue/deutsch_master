@@ -10,6 +10,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
+import '../../widgets/speech_problem.dart';
 import '../../widgets/step_layout.dart';
 
 enum _Step { read, quiz, aloud, result }
@@ -48,8 +49,13 @@ class _ReadingScreenState extends State<ReadingScreen> {
   // القراءة بالصوت.
   SpeechRecognizer? _recognizer;
   late final MistakeExplainer _explainer = ReadingScreen.createExplainer();
-  bool? _available;
+
+  /// null: يتجهّز.
+  SpeechStatus? _status;
   bool _listening = false;
+
+  /// آخر استماع توقّف لأنو ما جا حتى كلام.
+  bool _noResponse = false;
   final List<String> _segments = [];
   String _current = '';
   ReadAloudResult? _aloud;
@@ -91,15 +97,21 @@ class _ReadingScreenState extends State<ReadingScreen> {
 
   Future<void> _openAloud() async {
     setState(() => _step = _Step.aloud);
-    if (_available != null) return;
+    if (_status == SpeechStatus.ready) return;
+    await _initSpeech();
+  }
+
+  Future<void> _initSpeech() async {
+    setState(() => _status = null);
     final recognizer = _recognizer ??= createSpeechRecognizer();
-    final ok = await recognizer.initialize();
-    if (mounted) setState(() => _available = ok);
+    final status = await recognizer.initialize();
+    if (mounted) setState(() => _status = status);
   }
 
   Future<void> _startListening() async {
     setState(() {
       _listening = true;
+      _noResponse = false;
       _aloud = null;
       _explanation = null;
       _segments.clear();
@@ -113,11 +125,24 @@ class _ReadingScreenState extends State<ReadingScreen> {
       onText: (text) {
         if (mounted) setState(() => _current = text);
       },
-      onDone: () {
-        if (!mounted) return;
+      onDone: (end) {
+        if (!mounted || !_listening) return;
+        if (end == SpeechEnd.noResponse) {
+          // ما جا حتى كلام في الوقت: كان ما سمعنا شي، نورّيو رسالة؛ وإلا
+          // نكمّلو باللي سمعناه كأنو ضغط «انتهيت».
+          if (_segments.isEmpty && _current.trim().isEmpty) {
+            setState(() {
+              _listening = false;
+              _noResponse = true;
+            });
+          } else {
+            _stopListening();
+          }
+          return;
+        }
         // الجلسة توفات (سكت شوية): نكمّلو نسمعو حتى يضغط «انتهيت».
         _commitSegment();
-        if (_listening) _listenSession();
+        _listenSession();
       },
     );
   }
@@ -284,30 +309,55 @@ class _ReadingScreenState extends State<ReadingScreen> {
     final textTheme = Theme.of(context).textTheme;
     final aloud = _aloud;
 
-    if (_available == null) {
+    final status = _status;
+    if (status == null) {
       return const Center(child: CircularProgressIndicator());
     }
 
-    if (_available == false) {
+    final skip = StepButton(
+      key: const ValueKey('reading-skip-aloud'),
+      label: 'تجاوز القراءة بالصوت',
+      onPressed: () => _finish(skipped: true),
+    );
+    final skipNote = Text(
+      'إذا تجاوزت هذه الخطوة، يُحسب النص بنتيجة أسئلة الفهم.',
+      style: textTheme.bodySmall,
+    );
+
+    if (status != SpeechStatus.ready) {
       return StepLayout(
         header: 'اقرأ بصوتك',
-        bottom: StepButton(
-          key: const ValueKey('reading-skip-aloud'),
-          label: 'تجاوز القراءة بالصوت',
-          onPressed: () => _finish(skipped: true),
-        ),
-        child: Card(
-          color: AppColors.goldSoft,
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Text(
-              'التعرّف على الكلام بالألمانية لا يعمل على هذا الهاتف، أو لم '
-              'تسمح باستعمال الميكروفون. يمكنك تجاوز هذه الخطوة، وسيُحسب '
-              'النص بنتيجة أسئلة الفهم.',
+        bottom: skip,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SpeechProblemCard(
               key: const ValueKey('reading-stt-unavailable'),
-              style: textTheme.bodyMedium,
+              text: speechProblemText(status),
+              onRetry: _initSpeech,
             ),
-          ),
+            const SizedBox(height: 12),
+            skipNote,
+          ],
+        ),
+      );
+    }
+
+    if (_noResponse) {
+      return StepLayout(
+        header: 'اقرأ بصوتك',
+        bottom: skip,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SpeechProblemCard(
+              key: const ValueKey('reading-no-response'),
+              text: speechNoResponseText,
+              onRetry: _startListening,
+            ),
+            const SizedBox(height: 12),
+            skipNote,
+          ],
         ),
       );
     }

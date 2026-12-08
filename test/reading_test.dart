@@ -207,6 +207,56 @@ void main() {
       expect(result.readAloudSkipped, isTrue);
       expect(result.passed, isTrue);
     });
+
+    testWidgets('التجهيز يعلق: بعد 10 ثواني رسالة، ويتجاوز', (tester) async {
+      useSilentRecognizer();
+      final progress = await pumpReading(tester, passage);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-quiz')));
+      await answerQuiz(tester, passage, wrong: 0);
+      final toAloud = find.byKey(const ValueKey('reading-to-aloud'));
+      await tester.ensureVisible(toAloud);
+      await tester.pumpAndSettle();
+      await tester.tap(toAloud);
+      await tester.pump();
+      expect(find.byType(CircularProgressIndicator), findsOneWidget);
+
+      await tester.pump(const Duration(seconds: 11));
+      await tester.pump();
+      expect(
+        find.byKey(const ValueKey('reading-stt-unavailable')),
+        findsOneWidget,
+      );
+      expect(find.textContaining('لا تستجيب'), findsOneWidget);
+      await tapVisible(
+        tester,
+        find.byKey(const ValueKey('reading-skip-aloud')),
+      );
+      expect(progress.readingResult(passage)!.readAloudSkipped, isTrue);
+    });
+
+    testWidgets('الاستماع ما يجيب حتى كلمة: يوقف بعد 10 ثواني برسالة', (
+      tester,
+    ) async {
+      final silent = useSilentRecognizer(setupHangs: false);
+      final progress = await pumpReading(tester, passage);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-quiz')));
+      await answerQuiz(tester, passage, wrong: 0);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-aloud')));
+      await tapVisible(tester, find.byKey(const ValueKey('reading-start')));
+      expect(find.byKey(const ValueKey('reading-stop')), findsOneWidget);
+
+      await tester.pump(const Duration(seconds: 11));
+      await tester.pump();
+      expect(find.byKey(const ValueKey('reading-stop')), findsNothing);
+      expect(find.byKey(const ValueKey('reading-no-response')), findsOneWidget);
+      expect(find.textContaining('10 ثوانٍ'), findsOneWidget);
+      expect(silent.stops, greaterThan(0));
+      await tapVisible(
+        tester,
+        find.byKey(const ValueKey('reading-skip-aloud')),
+      );
+      expect(progress.readingResult(passage)!.readAloudSkipped, isTrue);
+    });
   });
 
   testWidgets('بطاقة القراءة في «تعلّم» تفتح قائمة النصوص', (tester) async {

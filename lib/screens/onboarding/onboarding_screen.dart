@@ -177,7 +177,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         const Center(child: BrandLogo(size: 30)),
         const SizedBox(height: 24),
         Text(
-          'أهلاً بك في DeutschMaster!',
+          'أهلاً بك في Deutsch Master!',
           textAlign: TextAlign.center,
           style: textTheme.headlineSmall,
         ),
