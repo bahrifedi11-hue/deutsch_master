@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/course.dart';
 import '../../data/exams/exam_catalog.dart';
 import '../../models/exam.dart';
+import '../../widgets/tab_page.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
@@ -26,49 +27,47 @@ class _ExamsScreenState extends State<ExamsScreen> {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
 
-    return Scaffold(
-      appBar: AppBar(title: const Text('امتحانات')),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-        children: [
-          SegmentedButton<ExamFormat>(
-            segments: [
-              for (final f in ExamFormat.values)
-                ButtonSegment(
-                  value: f,
-                  label: Text(
-                    f.label,
-                    key: ValueKey('format-${f.name}'),
-                    textDirection: TextDirection.ltr,
-                  ),
+    return TabPage(
+      title: 'امتحانات',
+      icon: Icons.assignment_outlined,
+      children: [
+        SegmentedButton<ExamFormat>(
+          segments: [
+            for (final f in ExamFormat.values)
+              ButtonSegment(
+                value: f,
+                label: Text(
+                  f.label,
+                  key: ValueKey('format-${f.name}'),
+                  textDirection: TextDirection.ltr,
                 ),
-            ],
-            selected: {_format},
-            showSelectedIcon: false,
-            onSelectionChanged: (s) => setState(() => _format = s.first),
+              ),
+          ],
+          selected: {_format},
+          showSelectedIcon: false,
+          onSelectionChanged: (s) => setState(() => _format = s.first),
+        ),
+        const SizedBox(height: 12),
+        Text(
+          'تدريبات أصلية على شكل امتحانات اللغة المعروفة. ليست امتحانات '
+          'رسمية، ولا ترتبط بأي جهة تنظّم الامتحانات.',
+          style: textTheme.bodySmall,
+        ),
+        if (kDebugMode) ...[
+          const SizedBox(height: 12),
+          _DeveloperCard(progress: progress),
+        ],
+        const SizedBox(height: 16),
+        for (final code in examLevelCodes) ...[
+          _ExamLevelCard(
+            format: _format,
+            levelCode: code,
+            unlocked: progress.isExamLevelUnlocked(code),
+            progress: progress,
           ),
           const SizedBox(height: 12),
-          Text(
-            'تدريبات أصلية على شكل امتحانات اللغة المعروفة. ليست امتحانات '
-            'رسمية، ولا ترتبط بأي جهة تنظّم الامتحانات.',
-            style: textTheme.bodySmall,
-          ),
-          if (kDebugMode) ...[
-            const SizedBox(height: 12),
-            _DeveloperCard(progress: progress),
-          ],
-          const SizedBox(height: 16),
-          for (final code in examLevelCodes) ...[
-            _ExamLevelCard(
-              format: _format,
-              levelCode: code,
-              unlocked: progress.isExamLevelUnlocked(code),
-              progress: progress,
-            ),
-            const SizedBox(height: 12),
-          ],
         ],
-      ),
+      ],
     );
   }
 }

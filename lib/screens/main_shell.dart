@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../widgets/app_nav_bar.dart';
 import 'exams/exams_screen.dart';
 import 'home/home_screen.dart';
 import 'learn/learn_screen.dart';
@@ -23,36 +24,38 @@ class _MainShellState extends State<MainShell> {
     ProfileScreen(),
   ];
 
+  static const _items = [
+    AppNavItem(
+      icon: Icons.home_outlined,
+      selectedIcon: Icons.home,
+      label: 'الرئيسية',
+    ),
+    AppNavItem(
+      icon: Icons.menu_book_outlined,
+      selectedIcon: Icons.menu_book,
+      label: 'تعلّم',
+    ),
+    AppNavItem(
+      icon: Icons.assignment_outlined,
+      selectedIcon: Icons.assignment,
+      label: 'امتحانات',
+    ),
+    AppNavItem(
+      icon: Icons.person_outline,
+      selectedIcon: Icons.person,
+      label: 'حسابي',
+    ),
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       // IndexedStack يحافظ على حالة كل تبويب عند التنقّل.
       body: IndexedStack(index: _index, children: _pages),
-      bottomNavigationBar: NavigationBar(
+      bottomNavigationBar: AppNavBar(
+        items: _items,
         selectedIndex: _index,
-        onDestinationSelected: (i) => setState(() => _index = i),
-        destinations: const [
-          NavigationDestination(
-            icon: Icon(Icons.home_outlined),
-            selectedIcon: Icon(Icons.home),
-            label: 'الرئيسية',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.menu_book_outlined),
-            selectedIcon: Icon(Icons.menu_book),
-            label: 'تعلّم',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.assignment_outlined),
-            selectedIcon: Icon(Icons.assignment),
-            label: 'امتحانات',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.person_outline),
-            selectedIcon: Icon(Icons.person),
-            label: 'حسابي',
-          ),
-        ],
+        onSelected: (i) => setState(() => _index = i),
       ),
     );
   }

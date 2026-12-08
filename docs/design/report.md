@@ -27,3 +27,13 @@
 - الذهبي على الأبيض: `goldDeep` `#8A6A00` (تباين 5:1 تقريباً). `#FFC928` على الأسود وفي التعبئة برك.
 - الاختيار قبل التصحيح ولّى أسود (في التمارين، الامتحانات، اختبار المستوى، القراءة) عوض الأحمر.
 - التستات: `flutter analyze` نظيف؛ `widget_test` (6) و`lesson_flow_test` (7) ناجحين.
+
+## المرحلة 3: المكوّنات المشتركة والتنقّل والهوية
+
+- `lib/widgets/brand.dart`: `BrandLogo` مرسوم بالكود (قبعة سوداء بجسم أحمر وذهبي وشرّابة ذهبية، «Deutsch» بالأسود و«Master» بالأحمر، خط ذهبي منحني تحتهم؛ يصغر وحدو كان البلاصة ما تكفّيش)، و`FlagRibbon` (شريط العلم في زاوية البداية).
+- `lib/widgets/tab_page.dart`: `TabPage` و`BrandHeader` لأعلى التبويبات الأربعة: الرئيسية باللوغو في الوسط، والبقية باللوغو وعنوان بأيقونة حمراء وخط أحمر وذهبي. شريط العلم هنا برك.
+- `lib/widgets/app_nav_bar.dart`: الشريط السفلي الجديد (أبيض، المختار في خانة حمراء مدوّرة بأيقونة ونص أبيض)، في `main_shell.dart` بنفس منطق التنقّل.
+- `lib/widgets/app_card.dart`: `AppCard` (`CardTone`: أبيض، أسود، أحمر فاتح، ذهبي فاتح، مقفول)، `IconBubble`، `LevelCodeBadge`، `AppProgressBar`.
+- أيقونة التطبيق: القبعة والكتاب مقصوصين من `logo.jpeg` (من غير الكتيبة وخطوط العلم) في `assets/icon/`، ومولّدة بـ`flutter_launcher_icons` (Android بأيقونة متكيّفة خلفيتها `#171717`، وiOS). اسم التطبيق «DeutschMaster» في `AndroidManifest.xml` و`Info.plist`.
+- `CLAUDE.md`: قواعد المكوّنات، وقواعد شاشات Writing وSpeaking وAI Tutor وListening كي يتبناو.
+- التستات: `flutter analyze` نظيف؛ `widget_test` (6) و`onboarding_test` (6) و`motivation_test` (16) ناجحين. تصلّحت مشكلة عرض اللوغو في الشاشات الضيّقة اللي بانت في التستات.

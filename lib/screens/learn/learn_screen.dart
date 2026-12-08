@@ -5,6 +5,7 @@ import '../../data/course.dart';
 import '../../models/exam.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
+import '../../widgets/tab_page.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
@@ -22,27 +23,25 @@ class LearnScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final progress = ProgressScope.of(context);
 
-    return Scaffold(
-      appBar: AppBar(title: const Text('تعلّم')),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-        children: [
-          if (kDebugMode) ...[
-            _DeveloperCard(progress: progress),
-            const SizedBox(height: 16),
-          ],
-          for (final level in progress.levelDefinitions)
-            if (progress.isLevelUnlocked(level.code))
-              _UnlockedLevel(level: level, progress: progress)
-            else ...[
-              _LockedLevel(
-                level: level,
-                previousCode: progress.previousLevelCode(level.code),
-              ),
-              const SizedBox(height: 12),
-            ],
+    return TabPage(
+      title: 'تعلّم',
+      icon: Icons.menu_book,
+      children: [
+        if (kDebugMode) ...[
+          _DeveloperCard(progress: progress),
+          const SizedBox(height: 16),
         ],
-      ),
+        for (final level in progress.levelDefinitions)
+          if (progress.isLevelUnlocked(level.code))
+            _UnlockedLevel(level: level, progress: progress)
+          else ...[
+            _LockedLevel(
+              level: level,
+              previousCode: progress.previousLevelCode(level.code),
+            ),
+            const SizedBox(height: 12),
+          ],
+      ],
     );
   }
 }

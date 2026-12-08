@@ -1,0 +1,174 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../theme/app_colors.dart';
+import '../theme/app_tokens.dart';
+
+/// نوع البطاقة.
+enum CardTone {
+  /// بيضاء بظلّ خفيف (العادية).
+  white,
+
+  /// سوداء مميّزة (البطاقة الرئيسية، أدوات المطوّر، XP).
+  dark,
+
+  /// حمراء فاتحة (المفردات، التقدّم والإكمال).
+  red,
+
+  /// ذهبية فاتحة (القراءة، المكافآت).
+  gold,
+
+  /// رمادية (مقفولة ولا غير متاحة).
+  locked,
+}
+
+/// بطاقة بالهوية الجديدة: زوايا مدوّرة وظلّ خفيف. كان [onTap] موجود
+/// تولّي تتنزل.
+class AppCard extends StatelessWidget {
+  const AppCard({
+    super.key,
+    required this.child,
+    this.tone = CardTone.white,
+    this.onTap,
+    this.padding = AppSpacing.card,
+  });
+
+  final Widget child;
+  final CardTone tone;
+  final VoidCallback? onTap;
+  final EdgeInsetsGeometry padding;
+
+  static Color background(CardTone tone) => switch (tone) {
+    CardTone.white => AppColors.surface,
+    CardTone.dark => AppColors.darkCard,
+    CardTone.red => AppColors.redSoft,
+    CardTone.gold => AppColors.goldSoft,
+    CardTone.locked => AppColors.lockedSurface,
+  };
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = tone == CardTone.dark;
+    final content = Padding(padding: padding, child: child);
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        borderRadius: AppRadius.cardAll,
+        boxShadow: switch (tone) {
+          CardTone.locked => null,
+          CardTone.dark => AppShadows.raised,
+          _ => AppShadows.card,
+        },
+      ),
+      child: Material(
+        color: background(tone),
+        shape: RoundedRectangleBorder(
+          borderRadius: AppRadius.cardAll,
+          side: dark
+              ? BorderSide.none
+              : const BorderSide(color: AppColors.divider),
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: dark
+            ? DefaultTextStyle.merge(
+                style: const TextStyle(color: AppColors.onDark),
+                child: IconTheme.merge(
+                  data: const IconThemeData(color: AppColors.onDark),
+                  child: _tappable(content),
+                ),
+              )
+            : _tappable(content),
+      ),
+    );
+  }
+
+  Widget _tappable(Widget content) =>
+      onTap == null ? content : InkWell(onTap: onTap, child: content);
+}
+
+/// أيقونة في دائرة ملوّنة (في رأس البطاقات وسطور الدروس).
+class IconBubble extends StatelessWidget {
+  const IconBubble({
+    super.key,
+    required this.icon,
+    this.background = AppColors.red,
+    this.foreground = AppColors.white,
+    this.size = 44,
+    this.semanticLabel,
+  });
+
+  final IconData icon;
+  final Color background;
+  final Color foreground;
+  final double size;
+  final String? semanticLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: size,
+      height: size,
+      decoration: BoxDecoration(color: background, shape: BoxShape.circle),
+      alignment: Alignment.center,
+      child: Icon(
+        icon,
+        color: foreground,
+        size: size * 0.52,
+        semanticLabel: semanticLabel,
+      ),
+    );
+  }
+}
+
+/// شارة رمز المستوى (A0، B1…): ذهبية على الأسود، ولا حمراء على الأبيض.
+class LevelCodeBadge extends StatelessWidget {
+  const LevelCodeBadge({super.key, required this.code, this.onDark = false});
+
+  final String code;
+  final bool onDark;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+      decoration: BoxDecoration(
+        color: onDark ? AppColors.gold : AppColors.red,
+        borderRadius: BorderRadius.circular(AppRadius.pill),
+      ),
+      child: Text(
+        code,
+        // رمز المستوى لاتيني، فيُعرض من اليسار لليمين.
+        textDirection: TextDirection.ltr,
+        style: TextStyle(
+          fontWeight: FontWeight.w700,
+          color: onDark ? AppColors.black : AppColors.white,
+        ),
+      ),
+    );
+  }
+}
+
+/// شريط تقدّم أحمر بزوايا مدوّرة.
+class AppProgressBar extends StatelessWidget {
+  const AppProgressBar({
+    super.key,
+    required this.value,
+    this.height = 8,
+    this.onDark = false,
+  });
+
+  final double value;
+  final double height;
+  final bool onDark;
+
+  @override
+  Widget build(BuildContext context) {
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(height),
+      child: LinearProgressIndicator(
+        value: value,
+        minHeight: height,
+        color: AppColors.red,
+        backgroundColor: onDark ? AppColors.onDarkFaint : AppColors.neutralGray,
+      ),
+    );
+  }
+}
