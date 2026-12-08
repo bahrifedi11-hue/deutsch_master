@@ -4,6 +4,7 @@ import '../../data/course.dart';
 import '../../models/reading.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import 'reading_screen.dart';
 
@@ -31,29 +32,27 @@ class ReadingListScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
         children: [
-          Card(
-            color: AppColors.primarySoft,
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    'نجحت في ${progress.passedReadings(level)} من '
-                    '${readings.length} نصاً',
-                    key: const ValueKey('readings-passed'),
-                    style: textTheme.titleLarge,
-                  ),
-                  const SizedBox(height: 4),
-                  Text(
-                    'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم '
-                    '($readingQuizPassPercent% للنجاح)، ثم اقرأه بصوتك '
-                    '($readAloudPassPercent% للنجاح). يُفتح كل نص بعد إكمال '
-                    'الدرس الذي يسبقه.',
-                    style: textTheme.bodySmall,
-                  ),
-                ],
-              ),
+          // القراءة لونها ذهبي.
+          AppCard(
+            tone: CardTone.gold,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(
+                  'نجحت في ${progress.passedReadings(level)} من '
+                  '${readings.length} نصاً',
+                  key: const ValueKey('readings-passed'),
+                  style: textTheme.titleLarge,
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم '
+                  '($readingQuizPassPercent% للنجاح)، ثم اقرأه بصوتك '
+                  '($readAloudPassPercent% للنجاح). يُفتح كل نص بعد إكمال '
+                  'الدرس الذي يسبقه.',
+                  style: textTheme.bodySmall,
+                ),
+              ],
             ),
           ),
           const SizedBox(height: 16),
@@ -104,52 +103,51 @@ class _ReadingTile extends StatelessWidget {
       status = 'الفهم: ${result.quizPercent}% · $aloud';
     }
 
-    return Card(
+    return AppCard(
       key: ValueKey('reading-${passage.id}'),
-      color: unlocked ? AppColors.surface : AppColors.lockedSurface,
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: unlocked ? () => ReadingScreen.open(context, passage) : null,
-        child: Padding(
-          padding: const EdgeInsets.all(14),
-          child: Row(
-            children: [
-              CircleAvatar(
-                radius: 20,
-                backgroundColor: passed
-                    ? AppColors.done
-                    : unlocked
-                    ? AppColors.primary
-                    : AppColors.locked,
-                child: passed
-                    ? const Icon(Icons.check, color: AppColors.white)
-                    : unlocked
-                    ? Text(
-                        '$number',
-                        style: const TextStyle(color: AppColors.white),
-                      )
-                    : const Icon(Icons.lock_outline, color: AppColors.white),
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    GermanText(passage.title, style: textTheme.titleMedium),
-                    Text(passage.titleArabic, style: textTheme.bodyMedium),
-                    Text(
-                      status,
-                      style: textTheme.bodySmall?.copyWith(
-                        color: passed ? AppColors.done : null,
-                      ),
+      tone: unlocked ? CardTone.white : CardTone.locked,
+      onTap: unlocked ? () => ReadingScreen.open(context, passage) : null,
+      child: Row(
+        children: [
+          // الناجح ✓ أحمر، المفتوح رقمو في دائرة حمراء، المقفول رمادي.
+          CircleAvatar(
+            radius: 22,
+            backgroundColor: passed
+                ? AppColors.doneSoft
+                : unlocked
+                ? AppColors.red
+                : AppColors.neutralGray,
+            child: passed
+                ? const Icon(Icons.check, color: AppColors.done)
+                : unlocked
+                ? Text(
+                    '$number',
+                    style: const TextStyle(
+                      color: AppColors.white,
+                      fontWeight: FontWeight.w700,
                     ),
-                  ],
-                ),
-              ),
-              if (unlocked) const Icon(Icons.chevron_right),
-            ],
+                  )
+                : const Icon(Icons.lock_outline, color: AppColors.locked),
           ),
-        ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                GermanText(passage.title, style: textTheme.titleMedium),
+                Text(passage.titleArabic, style: textTheme.bodyMedium),
+                Text(
+                  status,
+                  style: textTheme.bodySmall?.copyWith(
+                    color: passed ? AppColors.done : null,
+                    fontWeight: passed ? FontWeight.w700 : null,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          if (unlocked) const Icon(Icons.chevron_right),
+        ],
       ),
     );
   }

@@ -4,6 +4,7 @@ import '../../data/course.dart';
 import '../../models/word.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/pronunciation_sheet.dart';
@@ -89,95 +90,106 @@ class _ReviewScreenState extends State<ReviewScreen> {
           : Row(
               children: [
                 Expanded(
-                  child: OutlinedButton(
+                  // نسيت: أحمر مع ✗. تذكّرت: ذهبي مع ✓.
+                  child: OutlinedButton.icon(
                     key: const ValueKey('review-forgot'),
                     onPressed: () => _answer(false),
                     style: OutlinedButton.styleFrom(
                       minimumSize: const Size.fromHeight(52),
                       foregroundColor: AppColors.wrong,
+                      side: const BorderSide(
+                        color: AppColors.wrong,
+                        width: 1.5,
+                      ),
                     ),
-                    child: const Text('لم أتذكّر'),
+                    icon: const Icon(Icons.close),
+                    label: const Text('لم أتذكّر'),
                   ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
-                  child: FilledButton(
+                  child: FilledButton.icon(
                     key: const ValueKey('review-remembered'),
                     onPressed: () => _answer(true),
                     style: FilledButton.styleFrom(
                       minimumSize: const Size.fromHeight(52),
-                      backgroundColor: AppColors.correct,
+                      backgroundColor: AppColors.gold,
+                      foregroundColor: AppColors.black,
                     ),
-                    child: const Text('تذكّرت'),
+                    icon: const Icon(Icons.check),
+                    label: const Text('تذكّرت'),
                   ),
                 ),
               ],
             ),
-      child: Card(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            children: [
-              GermanText(
-                word.display,
-                key: const ValueKey('review-word'),
-                textAlign: TextAlign.center,
-                style: textTheme.headlineMedium?.copyWith(
-                  color: AppColors.primary,
-                ),
+      child: AppCard(
+        padding: const EdgeInsets.all(24),
+        child: Column(
+          children: [
+            GermanText(
+              word.display,
+              key: const ValueKey('review-word'),
+              textAlign: TextAlign.center,
+              style: textTheme.headlineMedium?.copyWith(
+                color: AppColors.textPrimary,
+                fontWeight: FontWeight.w700,
               ),
+            ),
+            const SizedBox(height: 12),
+            SpeakButton(text: word.display, large: true),
+            if (_flipped) ...[
+              const SizedBox(height: 20),
+              const Divider(color: AppColors.divider),
               const SizedBox(height: 12),
-              SpeakButton(text: word.display, large: true),
-              if (_flipped) ...[
-                const SizedBox(height: 20),
-                const Divider(color: AppColors.divider),
-                const SizedBox(height: 12),
-                WordImage(word: word, height: 140),
-                Text(
-                  word.arabic,
-                  key: const ValueKey('review-meaning'),
+              WordImage(word: word, height: 140),
+              Text(
+                word.arabic,
+                key: const ValueKey('review-meaning'),
+                textAlign: TextAlign.center,
+                style: textTheme.headlineSmall,
+              ),
+              if (word.isNoun) ...[
+                const SizedBox(height: 6),
+                MixedText(
+                  word.hasPlural
+                      ? 'الجمع: [[${word.pluralDisplay}]]'
+                      : 'لا يُجمع عادةً',
                   textAlign: TextAlign.center,
-                  style: textTheme.headlineSmall,
-                ),
-                if (word.isNoun) ...[
-                  const SizedBox(height: 6),
-                  MixedText(
-                    word.hasPlural
-                        ? 'الجمع: [[${word.pluralDisplay}]]'
-                        : 'لا يُجمع عادةً',
-                    textAlign: TextAlign.center,
-                    style: textTheme.bodyMedium,
-                  ),
-                ],
-                const SizedBox(height: 16),
-                GermanText(
-                  word.example,
-                  textAlign: TextAlign.center,
-                  style: textTheme.titleMedium,
-                ),
-                Text(
-                  word.exampleArabic,
-                  textAlign: TextAlign.center,
-                  style: textTheme.bodyMedium?.copyWith(
-                    color: AppColors.textSecondary,
-                  ),
-                ),
-                const SizedBox(height: 16),
-                OutlinedButton.icon(
-                  key: const ValueKey('review-pronounce'),
-                  onPressed: () => PronunciationSheet.show(context, word),
-                  icon: const Icon(Icons.mic_none),
-                  label: const Text('تدرّب على النطق'),
-                ),
-              ] else ...[
-                const SizedBox(height: 20),
-                Text(
-                  'تذكّر المعنى، ثم اقلب البطاقة.',
                   style: textTheme.bodyMedium,
                 ),
               ],
+              const SizedBox(height: 16),
+              GermanText(
+                word.example,
+                textAlign: TextAlign.center,
+                style: textTheme.titleMedium,
+              ),
+              Text(
+                word.exampleArabic,
+                textAlign: TextAlign.center,
+                style: textTheme.bodyMedium?.copyWith(
+                  color: AppColors.textSecondary,
+                ),
+              ),
+              const SizedBox(height: 16),
+              OutlinedButton.icon(
+                key: const ValueKey('review-pronounce'),
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: AppColors.red,
+                  side: const BorderSide(color: AppColors.red),
+                ),
+                onPressed: () => PronunciationSheet.show(context, word),
+                icon: const Icon(Icons.mic_none),
+                label: const Text('تدرّب على النطق'),
+              ),
+            ] else ...[
+              const SizedBox(height: 20),
+              Text(
+                'تذكّر المعنى، ثم اقلب البطاقة.',
+                style: textTheme.bodyMedium,
+              ),
             ],
-          ),
+          ],
         ),
       ),
     );

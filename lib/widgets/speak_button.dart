@@ -58,7 +58,8 @@ class _SpeakButtonState extends State<SpeakButton> {
         onPressed: _play,
         padding: const EdgeInsets.all(18),
         style: IconButton.styleFrom(
-          backgroundColor: AppColors.primary,
+          // أزرار الصوت سوداء، وكي يخدم الصوت أحمر.
+          backgroundColor: _playing ? AppColors.red : AppColors.black,
           foregroundColor: AppColors.white,
         ),
         icon: icon,
@@ -67,7 +68,7 @@ class _SpeakButtonState extends State<SpeakButton> {
     return IconButton(
       tooltip: 'استمع',
       onPressed: _play,
-      color: AppColors.primary,
+      color: _playing ? AppColors.red : AppColors.black,
       icon: icon,
     );
   }

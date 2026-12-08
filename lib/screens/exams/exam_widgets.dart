@@ -2,6 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../models/exam.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 
 /// مدّة القسم بالدقائق (والثواني كان فما).
@@ -198,11 +200,15 @@ class ListeningPlayer extends StatelessWidget {
   const ListeningPlayer({
     super.key,
     required this.playsLeft,
+    this.maxPlays = 2,
     required this.isPlaying,
     required this.onPlay,
   });
 
   final int playsLeft;
+
+  /// قدّاش مرّة يتسمع التسجيل في المجموع.
+  final int maxPlays;
   final bool isPlaying;
 
   /// null كان ما يجمش يشغّل توّا (تسجيل آخر يخدم، ولا كمّل المرّات).
@@ -216,11 +222,15 @@ class ListeningPlayer extends StatelessWidget {
         : playsLeft == 0
         ? 'استمعت إليه مرتين'
         : 'استمع';
+    // مشغّل الصوت: الزرّ أسود، وأحمر وقت التشغيل؛ المرّات الباقية نقاط
+    // ذهبية.
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
       decoration: BoxDecoration(
-        color: AppColors.goldSoft,
-        borderRadius: BorderRadius.circular(14),
+        color: AppColors.surface,
+        borderRadius: AppRadius.tileAll,
+        border: Border.all(color: AppColors.divider),
+        boxShadow: AppShadows.card,
       ),
       child: Row(
         children: [
@@ -229,12 +239,33 @@ class ListeningPlayer extends StatelessWidget {
               alignment: AlignmentDirectional.centerStart,
               child: FilledButton.icon(
                 onPressed: onPlay,
-                icon: Icon(isPlaying ? Icons.graphic_eq : Icons.volume_up),
+                style: FilledButton.styleFrom(
+                  backgroundColor: isPlaying ? AppColors.red : AppColors.black,
+                  foregroundColor: AppColors.white,
+                  disabledBackgroundColor: isPlaying
+                      ? AppColors.red
+                      : AppColors.neutralGray,
+                  disabledForegroundColor: isPlaying
+                      ? AppColors.white
+                      : AppColors.textGray,
+                ),
+                icon: Icon(isPlaying ? Icons.graphic_eq : Icons.play_arrow),
                 label: Text(label, overflow: TextOverflow.ellipsis),
               ),
             ),
           ),
           const SizedBox(width: 8),
+          for (var i = 0; i < maxPlays; i++)
+            Container(
+              width: 10,
+              height: 10,
+              margin: const EdgeInsetsDirectional.only(end: 4),
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: i < playsLeft ? AppColors.gold : AppColors.neutralGray,
+              ),
+            ),
+          const SizedBox(width: 4),
           Text(
             'المتبقي: $playsLeft',
             style: textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
@@ -308,18 +339,15 @@ class WritingTaskView extends StatelessWidget {
         const SizedBox(height: 4),
         MixedText(task.instruction, style: textTheme.bodyMedium),
         const SizedBox(height: 12),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(14),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                GermanText(task.prompt, style: textTheme.bodyLarge),
-                const SizedBox(height: 8),
-                for (final p in task.points)
-                  GermanText('•  $p', style: textTheme.bodyLarge),
-              ],
-            ),
+        AppCard(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              GermanText(task.prompt, style: textTheme.bodyLarge),
+              const SizedBox(height: 8),
+              for (final p in task.points)
+                GermanText('•  $p', style: textTheme.bodyLarge),
+            ],
           ),
         ),
         const SizedBox(height: 12),
@@ -337,17 +365,24 @@ class WritingTaskView extends StatelessWidget {
             hintTextDirection: TextDirection.ltr,
             filled: true,
             fillColor: AppColors.surface,
-            border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
           ),
         ),
         const SizedBox(height: 6),
         ValueListenableBuilder(
           valueListenable: controller,
-          builder: (context, value, _) => Text(
-            'عدد الكلمات: ${countWords(value.text)} (المطلوب نحو '
-            '${task.targetWords} كلمة)',
-            style: textTheme.bodySmall,
-          ),
+          builder: (context, value, _) {
+            final count = countWords(value.text);
+            // كي يوصل للعدد المطلوب يولّي ذهبي.
+            final reached = count >= task.targetWords;
+            return Text(
+              'عدد الكلمات: $count (المطلوب نحو '
+              '${task.targetWords} كلمة)',
+              style: textTheme.bodySmall?.copyWith(
+                color: reached ? AppColors.reward : null,
+                fontWeight: reached ? FontWeight.w700 : null,
+              ),
+            );
+          },
         ),
       ],
     );

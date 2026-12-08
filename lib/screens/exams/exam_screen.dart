@@ -639,6 +639,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
             ListeningPlayer(
               key: ValueKey('play-${item.id}'),
               playsLeft: maxPlays - (_plays[item.id] ?? 0),
+              maxPlays: maxPlays,
               isPlaying: _playingId == item.id,
               onPlay: _playingId != null || (_plays[item.id] ?? 0) >= maxPlays
                   ? null

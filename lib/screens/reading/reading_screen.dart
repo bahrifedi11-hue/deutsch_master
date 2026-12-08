@@ -7,6 +7,7 @@ import '../../services/screen_guard.dart';
 import '../../services/speech_recognizer.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/step_layout.dart';
@@ -185,7 +186,8 @@ class _ReadingScreenState extends State<ReadingScreen> {
   Widget _passageText(BuildContext context) => GermanText(
     passage.text,
     key: const ValueKey('reading-text'),
-    style: Theme.of(context).textTheme.bodyLarge?.copyWith(height: 1.6),
+    style: Theme.of(context).textTheme.bodyLarge
+        ?.copyWith(fontSize: 18, height: 1.7),
   );
 
   Widget _buildRead(BuildContext context) {
@@ -204,14 +206,17 @@ class _ReadingScreenState extends State<ReadingScreen> {
           const SizedBox(height: 12),
           Center(child: SpeakButton(text: passage.text, large: true)),
           const SizedBox(height: 16),
-          _passageText(context),
+          // مساحة القراءة: بيضاء والنص الألماني بالأسود.
+          AppCard(
+            padding: const EdgeInsets.all(18),
+            child: _passageText(context),
+          ),
         ],
       ),
     );
   }
 
   Widget _buildQuiz(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final questions = passage.questions;
     final allAnswered = _answers.length == questions.length;
     final passed = _checked && _quizPercent >= readingQuizPassPercent;
@@ -261,20 +266,14 @@ class _ReadingScreenState extends State<ReadingScreen> {
             const SizedBox(height: 12),
           ],
           if (_checked)
-            Card(
-              color: passed ? AppColors.correctSoft : AppColors.wrongSoft,
-              child: Padding(
-                padding: const EdgeInsets.all(14),
-                child: Text(
-                  passed
-                      ? 'أحسنت! أجبت عن $_quizPercent% من الأسئلة إجابة صحيحة.'
-                      : 'نتيجتك $_quizPercent%، وتحتاج إلى '
-                            '$readingQuizPassPercent% على الأقل. اقرأ النص مرّة '
-                            'أخرى ثم أعد المحاولة.',
-                  key: const ValueKey('reading-quiz-result'),
-                  style: textTheme.bodyMedium,
-                ),
-              ),
+            ResultBanner(
+              good: passed,
+              textKey: const ValueKey('reading-quiz-result'),
+              text: passed
+                  ? 'أحسنت! أجبت عن $_quizPercent% من الأسئلة إجابة صحيحة.'
+                  : 'نتيجتك $_quizPercent%، وتحتاج إلى '
+                        '$readingQuizPassPercent% على الأقل. اقرأ النص مرّة '
+                        'أخرى ثم أعد المحاولة.',
             ),
         ],
       ),
@@ -357,25 +356,19 @@ class _ReadingScreenState extends State<ReadingScreen> {
           const SizedBox(height: 12),
           if (_listening)
             const Center(
-              child: Icon(Icons.mic, size: 40, color: AppColors.wrong),
+              child: Icon(Icons.mic, size: 40, color: AppColors.red),
             ),
           if (aloud == null)
             _passageText(context)
           else ...[
-            Card(
-              color: passed ? AppColors.correctSoft : AppColors.wrongSoft,
-              child: Padding(
-                padding: const EdgeInsets.all(14),
-                child: Text(
-                  passed
-                      ? 'ممتاز! قرأت ${aloud.percent}% من الكلمات قراءة صحيحة.'
-                      : 'قرأت ${aloud.percent}% من الكلمات قراءة صحيحة، '
-                            'وتحتاج إلى $readAloudPassPercent%. الكلمات '
-                            'الملوّنة بالأحمر خاطئة، والمشطوبة لم تُسمع.',
-                  key: const ValueKey('reading-aloud-result'),
-                  style: textTheme.bodyMedium,
-                ),
-              ),
+            ResultBanner(
+              good: passed,
+              textKey: const ValueKey('reading-aloud-result'),
+              text: passed
+                  ? 'ممتاز! قرأت ${aloud.percent}% من الكلمات قراءة صحيحة.'
+                  : 'قرأت ${aloud.percent}% من الكلمات قراءة صحيحة، '
+                        'وتحتاج إلى $readAloudPassPercent%. الكلمات '
+                        'الملوّنة بالأحمر خاطئة، والمشطوبة لم تُسمع.',
             ),
             const SizedBox(height: 12),
             _ColoredPassage(text: passage.text, result: aloud),

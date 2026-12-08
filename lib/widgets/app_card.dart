@@ -209,3 +209,50 @@ class CardTitle extends StatelessWidget {
     );
   }
 }
+
+/// نتيجة قصيرة: ذهبي مع ✓ كان ناجح، وأحمر مع ✗ كان لا.
+class ResultBanner extends StatelessWidget {
+  const ResultBanner({
+    super.key,
+    required this.good,
+    required this.text,
+    this.textKey,
+  });
+
+  final bool good;
+  final String text;
+
+  /// مفتاح النص (للتستات).
+  final Key? textKey;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: good ? AppColors.correctSoft : AppColors.wrongSoft,
+        borderRadius: AppRadius.tileAll,
+        border: Border.all(
+          color: good ? AppColors.correctBorder : AppColors.wrong,
+        ),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(
+            good ? Icons.check_circle : Icons.cancel,
+            color: good ? AppColors.correct : AppColors.wrong,
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              text,
+              key: textKey,
+              style: Theme.of(context).textTheme.bodyMedium,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

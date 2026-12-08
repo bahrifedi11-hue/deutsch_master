@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/course.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../lesson/study_screen.dart';
 import 'review_screen.dart';
@@ -33,39 +35,45 @@ class VocabularyScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
         children: [
-          Card(
-            color: AppColors.primarySoft,
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    'حفظت $mastered من $total كلمة',
-                    key: const ValueKey('vocab-mastered'),
-                    style: textTheme.titleLarge,
+          AppCard(
+            tone: CardTone.dark,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(
+                  'حفظت $mastered من $total كلمة',
+                  key: const ValueKey('vocab-mastered'),
+                  style: textTheme.titleLarge?.copyWith(
+                    color: AppColors.rewardOnDark,
                   ),
-                  const SizedBox(height: 4),
-                  Text(
-                    'تعلّمت ${learned.length} كلمة في الدروس. الكلمة تُحسب '
-                    'محفوظة بعد أن تتذكّرها في المراجعة ثلاث مرات متتالية.',
-                    style: textTheme.bodySmall,
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  'تعلّمت ${learned.length} كلمة في الدروس. الكلمة تُحسب '
+                  'محفوظة بعد أن تتذكّرها في المراجعة ثلاث مرات متتالية.',
+                  style: textTheme.bodySmall?.copyWith(
+                    color: AppColors.onDarkMuted,
                   ),
-                  const SizedBox(height: 12),
-                  FilledButton.icon(
-                    key: const ValueKey('start-review'),
-                    onPressed: due.isEmpty
-                        ? null
-                        : () => ReviewScreen.open(context, level),
-                    icon: const Icon(Icons.style_outlined),
-                    label: Text(
-                      due.isEmpty
-                          ? 'لا مراجعة اليوم'
-                          : 'المراجعة اليومية · ${due.length} بطاقة',
-                    ),
+                ),
+                const SizedBox(height: 12),
+                FilledButton.icon(
+                  key: const ValueKey('start-review'),
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size.fromHeight(50),
+                    disabledBackgroundColor: AppColors.onDarkFaint,
+                    disabledForegroundColor: AppColors.onDarkMuted,
                   ),
-                ],
-              ),
+                  onPressed: due.isEmpty
+                      ? null
+                      : () => ReviewScreen.open(context, level),
+                  icon: const Icon(Icons.style_outlined),
+                  label: Text(
+                    due.isEmpty
+                        ? 'لا مراجعة اليوم'
+                        : 'المراجعة اليومية · ${due.length} بطاقة',
+                  ),
+                ),
+              ],
             ),
           ),
           const SizedBox(height: 16),
@@ -74,6 +82,15 @@ class VocabularyScreen extends StatelessWidget {
               padding: const EdgeInsets.only(top: 8, bottom: 8),
               child: Row(
                 children: [
+                  Container(
+                    width: 4,
+                    height: 22,
+                    margin: const EdgeInsetsDirectional.only(end: 10),
+                    decoration: BoxDecoration(
+                      color: AppColors.red,
+                      borderRadius: BorderRadius.circular(AppRadius.pill),
+                    ),
+                  ),
                   Expanded(
                     child: Text(
                       'الدرس ${progress.lessonNumber(lesson)}: '

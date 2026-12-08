@@ -4,6 +4,7 @@ import '../models/word.dart';
 import '../services/read_aloud.dart';
 import '../services/speech_recognizer.dart';
 import '../theme/app_colors.dart';
+import 'app_card.dart';
 import 'german_text.dart';
 import 'speak_button.dart';
 
@@ -155,7 +156,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
       ),
       const SizedBox(height: 12),
       if (_listening) ...[
-        const Icon(Icons.mic, size: 40, color: AppColors.wrong),
+        const Icon(Icons.mic, size: 40, color: AppColors.red),
         if (_heard.isNotEmpty)
           GermanText(
             _heard,
@@ -171,21 +172,15 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
         ),
       ] else ...[
         if (result != null) ...[
-          Card(
-            color: good ? AppColors.correctSoft : AppColors.wrongSoft,
-            child: Padding(
-              padding: const EdgeInsets.all(12),
-              child: Text(
-                result.transcript.isEmpty
-                    ? 'لم أسمع شيئاً. اقترب من الميكروفون وحاول مرّة أخرى.'
-                    : good
-                    ? 'ممتاز! النطق ${result.percent}%.'
-                    : 'النطق ${result.percent}%. الكلمات الحمراء خاطئة، '
-                          'والمشطوبة لم تُسمع.',
-                key: ValueKey('pronunciation-result-$_stage'),
-                style: textTheme.bodyMedium,
-              ),
-            ),
+          ResultBanner(
+            good: good,
+            textKey: ValueKey('pronunciation-result-$_stage'),
+            text: result.transcript.isEmpty
+                ? 'لم أسمع شيئاً. اقترب من الميكروفون وحاول مرّة أخرى.'
+                : good
+                ? 'ممتاز! النطق ${result.percent}%.'
+                : 'النطق ${result.percent}%. الكلمات الحمراء خاطئة، '
+                      'والمشطوبة لم تُسمع.',
           ),
           if (result.transcript.isNotEmpty)
             Text.rich(

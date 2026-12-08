@@ -7,6 +7,7 @@ import '../../models/word.dart';
 import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/pronunciation_sheet.dart';
@@ -357,11 +358,11 @@ class WordCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    return Card(
+    return Padding(
       key: ValueKey('word-${word.key}'),
-      margin: const EdgeInsetsDirectional.only(bottom: 10),
-      child: Padding(
-        padding: const EdgeInsetsDirectional.fromSTEB(14, 10, 6, 12),
+      padding: const EdgeInsetsDirectional.only(bottom: 10),
+      child: AppCard(
+        padding: const EdgeInsetsDirectional.fromSTEB(16, 12, 6, 14),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -373,7 +374,7 @@ class WordCard extends StatelessWidget {
                   GermanText(
                     word.display,
                     style: textTheme.titleLarge?.copyWith(
-                      color: AppColors.primary,
+                      color: AppColors.textPrimary,
                     ),
                   ),
                   if (word.isNoun)
@@ -402,7 +403,8 @@ class WordCard extends StatelessWidget {
                 IconButton(
                   key: ValueKey('pronounce-${word.key}'),
                   tooltip: 'تدرّب على النطق',
-                  color: AppColors.primary,
+                  // التسجيل بالأحمر.
+                  color: AppColors.red,
                   onPressed: () => PronunciationSheet.show(context, word),
                   icon: const Icon(Icons.mic_none),
                 ),
@@ -424,34 +426,31 @@ class _PhraseCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(14),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            GermanText(
-              phrase.german,
-              style: textTheme.titleLarge?.copyWith(color: AppColors.primary),
-            ),
-            if (phrase.hint != null) ...[
-              const SizedBox(height: 2),
-              Text(
-                'النطق: ${phrase.hint}',
-                style: textTheme.bodySmall?.copyWith(
-                  color: AppColors.reward,
-                  fontWeight: FontWeight.w700,
-                ),
+    return AppCard(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          GermanText(
+            phrase.german,
+            style: textTheme.titleLarge?.copyWith(color: AppColors.textPrimary),
+          ),
+          if (phrase.hint != null) ...[
+            const SizedBox(height: 2),
+            Text(
+              'النطق: ${phrase.hint}',
+              style: textTheme.bodySmall?.copyWith(
+                color: AppColors.reward,
+                fontWeight: FontWeight.w700,
               ),
-            ],
-            const SizedBox(height: 6),
-            MixedText(
-              phrase.arabic,
-              style: textTheme.bodyMedium,
-              germanStyle: const TextStyle(fontWeight: FontWeight.w700),
             ),
           ],
-        ),
+          const SizedBox(height: 6),
+          MixedText(
+            phrase.arabic,
+            style: textTheme.bodyMedium,
+            germanStyle: const TextStyle(fontWeight: FontWeight.w700),
+          ),
+        ],
       ),
     );
   }
