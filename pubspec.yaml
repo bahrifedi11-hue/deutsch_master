@@ -103,13 +103,14 @@ flutter:
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
 
-# أيقونة التطبيق: القبعة والكتاب من اللوغو (docs/design/logo.jpeg)، من غير
-# الكتيبة باش تتقرا في الحجم الصغير. بعد أي تبديل:
+# أيقونة التطبيق (النسخة 1b في docs/design/icons): القبعة والكتاب وخطوط العلم
+# على الأبيض، من غير كتيبة. الصور تتولّد بالكود، ومن بعد:
+#   flutter test tool/brand_assets_test.dart
 #   dart run flutter_launcher_icons
 flutter_launcher_icons:
   android: true
   ios: true
   image_path: assets/icon/icon.png
-  adaptive_icon_background: "#171717"
+  adaptive_icon_background: "#FFFFFF"
   adaptive_icon_foreground: assets/icon/icon_foreground.png
   remove_alpha_ios: true
