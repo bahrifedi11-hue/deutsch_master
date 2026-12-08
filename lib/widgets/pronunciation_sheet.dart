@@ -155,7 +155,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
       ),
       const SizedBox(height: 12),
       if (_listening) ...[
-        const Icon(Icons.mic, size: 40, color: AppColors.error),
+        const Icon(Icons.mic, size: 40, color: AppColors.wrong),
         if (_heard.isNotEmpty)
           GermanText(
             _heard,
@@ -172,7 +172,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
       ] else ...[
         if (result != null) ...[
           Card(
-            color: good ? AppColors.successSoft : AppColors.errorSoft,
+            color: good ? AppColors.correctSoft : AppColors.wrongSoft,
             child: Padding(
               padding: const EdgeInsets.all(12),
               child: Text(
@@ -297,9 +297,9 @@ class ColoredReading extends StatelessWidget {
         TextSpan(
           text: m.group(0),
           style: switch (word?.status) {
-            ReadWordStatus.correct => const TextStyle(color: AppColors.success),
+            ReadWordStatus.correct => const TextStyle(color: AppColors.correct),
             ReadWordStatus.wrong => const TextStyle(
-              color: AppColors.error,
+              color: AppColors.wrong,
               fontWeight: FontWeight.w700,
               decoration: TextDecoration.underline,
             ),

@@ -59,7 +59,7 @@ class _SpeakButtonState extends State<SpeakButton> {
         padding: const EdgeInsets.all(18),
         style: IconButton.styleFrom(
           backgroundColor: AppColors.primary,
-          foregroundColor: Colors.white,
+          foregroundColor: AppColors.white,
         ),
         icon: icon,
       );

@@ -262,7 +262,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
           ],
           if (_checked)
             Card(
-              color: passed ? AppColors.successSoft : AppColors.errorSoft,
+              color: passed ? AppColors.correctSoft : AppColors.wrongSoft,
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Text(
@@ -298,7 +298,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
           onPressed: () => _finish(skipped: true),
         ),
         child: Card(
-          color: AppColors.secondarySoft,
+          color: AppColors.goldSoft,
           child: Padding(
             padding: const EdgeInsets.all(16),
             child: Text(
@@ -357,13 +357,13 @@ class _ReadingScreenState extends State<ReadingScreen> {
           const SizedBox(height: 12),
           if (_listening)
             const Center(
-              child: Icon(Icons.mic, size: 40, color: AppColors.error),
+              child: Icon(Icons.mic, size: 40, color: AppColors.wrong),
             ),
           if (aloud == null)
             _passageText(context)
           else ...[
             Card(
-              color: passed ? AppColors.successSoft : AppColors.errorSoft,
+              color: passed ? AppColors.correctSoft : AppColors.wrongSoft,
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Text(
@@ -438,7 +438,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
           Icon(
             result.passed ? Icons.emoji_events_outlined : Icons.refresh,
             size: 64,
-            color: result.passed ? AppColors.success : AppColors.secondary,
+            color: result.passed ? AppColors.correct : AppColors.wrong,
           ),
           const SizedBox(height: 12),
           Text(
@@ -544,14 +544,14 @@ class _OptionButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final color = switch (state) {
-      true => AppColors.success,
-      false => AppColors.error,
-      null => selected ? AppColors.primary : AppColors.divider,
+      true => AppColors.correct,
+      false => AppColors.wrong,
+      null => selected ? AppColors.selected : AppColors.divider,
     };
     final fill = switch (state) {
-      true => AppColors.successSoft,
-      false => AppColors.errorSoft,
-      null => selected ? AppColors.primarySoft : AppColors.surface,
+      true => AppColors.correctSoft,
+      false => AppColors.wrongSoft,
+      null => selected ? AppColors.selectedSoft : AppColors.surface,
     };
     return Material(
       color: fill,
@@ -598,9 +598,9 @@ class _ColoredPassage extends StatelessWidget {
         TextSpan(
           text: m.group(0),
           style: switch (word?.status) {
-            ReadWordStatus.correct => const TextStyle(color: AppColors.success),
+            ReadWordStatus.correct => const TextStyle(color: AppColors.correct),
             ReadWordStatus.wrong => const TextStyle(
-              color: AppColors.error,
+              color: AppColors.wrong,
               fontWeight: FontWeight.w700,
               decoration: TextDecoration.underline,
             ),
@@ -642,7 +642,7 @@ class _ExplainCard extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
     return Card(
       key: const ValueKey('reading-explain'),
-      color: AppColors.secondarySoft,
+      color: AppColors.goldSoft,
       child: Padding(
         padding: const EdgeInsets.all(14),
         child: Column(

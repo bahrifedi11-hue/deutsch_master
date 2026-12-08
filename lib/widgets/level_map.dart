@@ -58,14 +58,14 @@ class _LevelNode extends StatelessWidget {
                 Expanded(
                   child: Container(
                     width: 3,
-                    color: isFirst ? Colors.transparent : lineColor,
+                    color: isFirst ? AppColors.transparent : lineColor,
                   ),
                 ),
                 _LevelCircle(level: level, size: _nodeSize),
                 Expanded(
                   child: Container(
                     width: 3,
-                    color: isLast ? Colors.transparent : AppColors.divider,
+                    color: isLast ? AppColors.transparent : AppColors.divider,
                   ),
                 ),
               ],
@@ -124,7 +124,7 @@ class _LevelCircle extends StatelessWidget {
               style: TextStyle(
                 fontWeight: FontWeight.w700,
                 fontSize: 15,
-                color: unlocked ? Colors.white : AppColors.locked,
+                color: unlocked ? AppColors.white : AppColors.locked,
               ),
             ),
           ),

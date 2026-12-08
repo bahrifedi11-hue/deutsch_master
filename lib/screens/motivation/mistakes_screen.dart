@@ -125,7 +125,7 @@ class _MistakesPracticeState extends State<_MistakesPractice> {
                   const Icon(
                     Icons.check_circle_outline,
                     size: 64,
-                    color: AppColors.success,
+                    color: AppColors.correct,
                   ),
                   const SizedBox(height: 12),
                   Text(

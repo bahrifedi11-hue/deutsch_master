@@ -1,22 +1,74 @@
 import 'package:material_ui/material_ui.dart';
 
-/// لوحة ألوان هادئة: أخضر مائل للرمادي مع خلفية رملية فاتحة.
+/// ألوان DeutschMaster: أسود + أحمر ألماني + ذهبي + أبيض (`docs/design/brief.md`).
+///
+/// ما فماش أخضر ولا أزرق ولا فيروزي ولا بنفسجي. الشاشات تستعمل الأسماء
+/// الدلالية (تحت)، موش اللوحة مباشرة كان ما لزمش.
 abstract final class AppColors {
-  static const primary = Color(0xFF4F7C77); // أخضر بحري هادئ
-  static const primarySoft = Color(0xFFDCE8E5);
-  static const secondary = Color(0xFFC9A77C); // رملي دافئ
-  static const secondarySoft = Color(0xFFF3EADF);
-  static const background = Color(0xFFF7F5F0);
-  static const surface = Color(0xFFFFFFFF);
-  static const textPrimary = Color(0xFF2E3A39);
-  static const textSecondary = Color(0xFF6E7B79);
-  static const locked = Color(0xFFB8BFBD);
-  static const lockedSurface = Color(0xFFEDEDEA);
-  static const divider = Color(0xFFE4E1D9);
+  // ── اللوحة الرسمية ──
+  static const red = Color(0xFFD71920);
+  static const black = Color(0xFF171717);
 
-  // ألوان النتيجة في التمارين.
-  static const success = Color(0xFF3F8F5F);
-  static const successSoft = Color(0xFFE1F1E6);
-  static const error = Color(0xFFC0564B);
-  static const errorSoft = Color(0xFFF8E3E0);
+  /// الذهبي الرسمي: على الخلفيات السوداء وفي التعبئة (شارات، أيقونات).
+  static const gold = Color(0xFFFFC928);
+
+  /// ذهبي أغمق للنص والأيقونات على الأبيض (تباين 5:1 مع الأبيض).
+  static const goldDeep = Color(0xFF8A6A00);
+  static const white = Color(0xFFFFFFFF);
+  static const lightGray = Color(0xFFF5F5F5);
+  static const neutralGray = Color(0xFFE5E5E5);
+  static const textGray = Color(0xFF777777);
+
+  /// خلفية حمراء فاتحة (النجاح والإكمال، حسب الوثيقة).
+  static const redSoft = Color(0xFFFCE8E9);
+
+  /// خلفية ذهبية فاتحة (القراءة، الشارات، الجواب الصحيح).
+  static const goldSoft = Color(0xFFFFF6D9);
+
+  // ── الأسماء الدلالية ──
+  static const primary = red;
+  static const primarySoft = redSoft;
+  static const background = white;
+  static const surface = white;
+  static const textPrimary = black;
+  static const textSecondary = textGray;
+  static const divider = neutralGray;
+
+  /// المقفول وغير المتاح: رمادي محايد.
+  static const locked = textGray;
+  static const lockedSurface = lightGray;
+
+  /// المكتمل والتقدّم (درس كمل، نص نجح، شريط التقدّم): أحمر مع ✓.
+  static const done = red;
+  static const doneSoft = redSoft;
+
+  /// الجواب الصحيح في التمارين والاختبارات: ذهبي مع ✓.
+  static const correct = goldDeep;
+  static const correctSoft = goldSoft;
+  static const correctBorder = gold;
+
+  /// الجواب الغالط: أحمر مع ✗.
+  static const wrong = red;
+  static const wrongSoft = redSoft;
+
+  /// الاختيار قبل التصحيح: أسود (موش أحمر، باش ما يتلخبطش مع الغالط).
+  static const selected = black;
+  static const selectedSoft = lightGray;
+
+  /// الذهبي للـ XP والمكافآت والإنجازات: على الأبيض [goldDeep]، على
+  /// الأسود [gold].
+  static const reward = goldDeep;
+  static const rewardOnDark = gold;
+
+  /// البطاقات المميّزة السوداء ونصوصها.
+  static const darkCard = black;
+  static const onDark = white;
+  static const onDarkMuted = Color(0xB3FFFFFF);
+  static const onDarkFaint = Color(0x33FFFFFF);
+  static const onPrimary = white;
+
+  /// ظلّ البطاقات الخفيف.
+  static const shadow = Color(0x14000000);
+  static const shadowStrong = Color(0x29000000);
+  static const transparent = Color(0x00000000);
 }

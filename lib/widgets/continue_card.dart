@@ -39,13 +39,15 @@ class ContinueCard extends StatelessWidget {
         children: [
           Row(
             children: [
-              const Icon(Icons.play_circle_outline, color: Colors.white),
+              const Icon(Icons.play_circle_outline, color: AppColors.white),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   'تابع من حيث توقّفت',
                   overflow: TextOverflow.ellipsis,
-                  style: textTheme.titleMedium?.copyWith(color: Colors.white),
+                  style: textTheme.titleMedium?.copyWith(
+                    color: AppColors.white,
+                  ),
                 ),
               ),
               if (next != null)
@@ -58,12 +60,14 @@ class ContinueCard extends StatelessWidget {
           if (next == null && pendingExam != null) ...[
             Text(
               'أكملت كل دروس المستوى. الامتحان الشامل التالي جاهز:',
-              style: textTheme.bodyMedium?.copyWith(color: Colors.white70),
+              style: textTheme.bodyMedium?.copyWith(
+                color: AppColors.onDarkMuted,
+              ),
             ),
             const SizedBox(height: 4),
             MixedText(
               pendingExam!.title,
-              style: textTheme.titleLarge?.copyWith(color: Colors.white),
+              style: textTheme.titleLarge?.copyWith(color: AppColors.white),
               germanStyle: const TextStyle(),
             ),
             const SizedBox(height: 16),
@@ -71,23 +75,25 @@ class ContinueCard extends StatelessWidget {
           ] else if (next == null)
             Text(
               'أحسنت! أكملت جميع الدروس المتاحة، وستُضاف دروس جديدة قريباً.',
-              style: textTheme.titleMedium?.copyWith(color: Colors.white),
+              style: textTheme.titleMedium?.copyWith(color: AppColors.white),
             )
           else ...[
             if (next.isReview)
               Text(
                 'مراجعة قبل الامتحان الشامل',
                 key: const ValueKey('continue-review'),
-                style: textTheme.titleSmall?.copyWith(color: Colors.white),
+                style: textTheme.titleSmall?.copyWith(color: AppColors.white),
               ),
             Text(
               'الدرس ${next.number}: ${next.lesson.titleArabic}',
-              style: textTheme.bodyMedium?.copyWith(color: Colors.white70),
+              style: textTheme.bodyMedium?.copyWith(
+                color: AppColors.onDarkMuted,
+              ),
             ),
             const SizedBox(height: 4),
             GermanText(
               next.lesson.titleGerman,
-              style: textTheme.headlineSmall?.copyWith(color: Colors.white),
+              style: textTheme.headlineSmall?.copyWith(color: AppColors.white),
             ),
             const SizedBox(height: 16),
             ClipRRect(
@@ -95,14 +101,16 @@ class ContinueCard extends StatelessWidget {
               child: LinearProgressIndicator(
                 value: next.levelProgress,
                 minHeight: 8,
-                color: AppColors.secondary,
-                backgroundColor: Colors.white24,
+                color: AppColors.gold,
+                backgroundColor: AppColors.onDarkFaint,
               ),
             ),
             const SizedBox(height: 8),
             Text(
               'أكملت ${next.completedInLevel} من ${next.totalInLevel} دروس',
-              style: textTheme.bodySmall?.copyWith(color: Colors.white70),
+              style: textTheme.bodySmall?.copyWith(
+                color: AppColors.onDarkMuted,
+              ),
             ),
             const SizedBox(height: 16),
             if (next.availableToday)
@@ -112,7 +120,7 @@ class ContinueCard extends StatelessWidget {
                 'أكملت درسين جديدين اليوم، وهو الحدّ اليومي. هذا الدرس يُفتح '
                 'غداً؛ راجع كلماتك في «تعلّم» حتى ذلك الحين.',
                 key: const ValueKey('continue-tomorrow'),
-                style: textTheme.bodyMedium?.copyWith(color: Colors.white),
+                style: textTheme.bodyMedium?.copyWith(color: AppColors.white),
               ),
           ],
         ],
@@ -139,11 +147,11 @@ class _ActionButton extends StatelessWidget {
         iconAlignment: IconAlignment.end,
         label: Text(label),
         style: FilledButton.styleFrom(
-          backgroundColor: Colors.white,
+          backgroundColor: AppColors.white,
           foregroundColor: AppColors.primary,
           minimumSize: const Size.fromHeight(54),
           elevation: 3,
-          shadowColor: Colors.black38,
+          shadowColor: AppColors.shadowStrong,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(16),
           ),
@@ -168,7 +176,7 @@ class _LevelBadge extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
       decoration: BoxDecoration(
-        color: Colors.white24,
+        color: AppColors.onDarkFaint,
         borderRadius: BorderRadius.circular(12),
       ),
       child: Text(
@@ -176,7 +184,7 @@ class _LevelBadge extends StatelessWidget {
         // رمز المستوى لاتيني، فيُعرض من اليسار لليمين.
         textDirection: TextDirection.ltr,
         style: const TextStyle(
-          color: Colors.white,
+          color: AppColors.white,
           fontWeight: FontWeight.w700,
         ),
       ),

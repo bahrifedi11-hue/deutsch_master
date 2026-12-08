@@ -61,8 +61,8 @@ class LessonScreen extends StatelessWidget {
               const _Banner(
                 key: ValueKey('lesson-review-banner'),
                 icon: Icons.replay,
-                color: AppColors.secondary,
-                background: AppColors.secondarySoft,
+                color: AppColors.reward,
+                background: AppColors.goldSoft,
                 text:
                     'مراجعة قبل الامتحان الشامل: أعد الشرح والتمارين واختبار '
                     'القواعد، ثم كلمات الدرس واختبارها.',
@@ -71,8 +71,8 @@ class LessonScreen extends StatelessWidget {
               const _Banner(
                 key: ValueKey('lesson-done-banner'),
                 icon: Icons.check_circle,
-                color: AppColors.success,
-                background: AppColors.successSoft,
+                color: AppColors.done,
+                background: AppColors.doneSoft,
                 text: 'اكتمل الدرس. يمكنك إعادة أي مرحلة للمراجعة.',
               ),
               if (nextStatus == LessonStatus.unlocked) ...[
@@ -206,8 +206,8 @@ class _PartCard extends StatelessWidget {
             _Banner(
               key: ValueKey('restudy-$name'),
               icon: Icons.replay,
-              color: AppColors.error,
-              background: AppColors.errorSoft,
+              color: AppColors.wrong,
+              background: AppColors.wrongSoft,
               text: grammar
                   ? 'استنفدت المحاولات الثلاث. أعد الشرح والتمارين لتحصل على '
                         '$maxAttempts محاولات جديدة.'
@@ -276,11 +276,11 @@ class _StageTile extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
     final enabled = onTap != null;
     final (Color bg, Color fg, IconData shown) = done
-        ? (AppColors.successSoft, AppColors.success, Icons.check)
+        ? (AppColors.doneSoft, AppColors.done, Icons.check)
         : !enabled
         ? (AppColors.lockedSurface, AppColors.locked, Icons.lock_outline)
         : highlight
-        ? (AppColors.primary, Colors.white, icon)
+        ? (AppColors.primary, AppColors.white, icon)
         : (AppColors.primarySoft, AppColors.primary, icon);
     return Card(
       color: enabled ? AppColors.surface : AppColors.lockedSurface,

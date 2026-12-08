@@ -92,7 +92,7 @@ class VocabularyScreen extends StatelessWidget {
                 trailing: (progress.wordReview(word)?.isMastered ?? false)
                     ? const Icon(
                         Icons.verified,
-                        color: AppColors.success,
+                        color: AppColors.done,
                         semanticLabel: 'محفوظة',
                       )
                     : null,

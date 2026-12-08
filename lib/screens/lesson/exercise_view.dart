@@ -204,9 +204,9 @@ class _ExerciseViewState extends State<ExerciseView> {
   Widget _buildTyping(TypingExercise e) {
     final textTheme = Theme.of(context).textTheme;
     final borderColor = switch (_correct) {
-      true => AppColors.success,
-      false => AppColors.error,
-      null => AppColors.primary,
+      true => AppColors.correct,
+      false => AppColors.wrong,
+      null => AppColors.selected,
     };
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -261,9 +261,9 @@ class _ExerciseViewState extends State<ExerciseView> {
   Widget _buildFillBlank(FillBlankExercise e) {
     final textTheme = Theme.of(context).textTheme;
     final blankColor = switch (_correct) {
-      true => AppColors.success,
-      false => AppColors.error,
-      null => AppColors.primary,
+      true => AppColors.correct,
+      false => AppColors.wrong,
+      null => AppColors.selected,
     };
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -333,8 +333,8 @@ class _ExerciseViewState extends State<ExerciseView> {
     final textTheme = Theme.of(context).textTheme;
     final words = e.words;
     final borderColor = switch (_correct) {
-      true => AppColors.success,
-      false => AppColors.error,
+      true => AppColors.correct,
+      false => AppColors.wrong,
       null => AppColors.divider,
     };
     return Column(
@@ -402,14 +402,14 @@ class _GermanPromptBox extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 18, horizontal: 16),
       decoration: BoxDecoration(
-        color: AppColors.primarySoft,
+        color: AppColors.lightGray,
         borderRadius: BorderRadius.circular(16),
       ),
       child: GermanText(
         text,
         textAlign: TextAlign.center,
         style: Theme.of(context).textTheme.headlineSmall
-            ?.copyWith(color: AppColors.primary),
+            ?.copyWith(color: AppColors.black),
       ),
     );
   }
@@ -448,11 +448,11 @@ class _WordChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Material(
-      color: selected ? AppColors.primarySoft : AppColors.surface,
+      color: selected ? AppColors.selectedSoft : AppColors.surface,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12),
         side: BorderSide(
-          color: selected ? AppColors.primary : AppColors.divider,
+          color: selected ? AppColors.selected : AppColors.divider,
           width: 1.5,
         ),
       ),
@@ -492,18 +492,18 @@ class _OptionTile extends StatelessWidget {
     final (Color bg, Color border, IconData? icon) = switch (state) {
       _OptionState.idle => (AppColors.surface, AppColors.divider, null),
       _OptionState.selected => (
-        AppColors.primarySoft,
-        AppColors.primary,
+        AppColors.selectedSoft,
+        AppColors.selected,
         Icons.radio_button_checked,
       ),
       _OptionState.correct => (
-        AppColors.successSoft,
-        AppColors.success,
+        AppColors.correctSoft,
+        AppColors.correctBorder,
         Icons.check_circle,
       ),
       _OptionState.wrong => (
-        AppColors.errorSoft,
-        AppColors.error,
+        AppColors.wrongSoft,
+        AppColors.wrong,
         Icons.cancel,
       ),
     };
@@ -513,7 +513,10 @@ class _OptionTile extends StatelessWidget {
       color: bg,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(14),
-        side: BorderSide(color: border, width: 1.5),
+        side: BorderSide(
+          color: border,
+          width: state == _OptionState.idle ? 1.5 : 2,
+        ),
       ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
@@ -527,7 +530,13 @@ class _OptionTile extends StatelessWidget {
                     ? GermanText(label, style: style)
                     : MixedText(label, style: style),
               ),
-              if (icon != null) Icon(icon, color: border),
+              if (icon != null)
+                Icon(
+                  icon,
+                  color: state == _OptionState.correct
+                      ? AppColors.correct
+                      : border,
+                ),
             ],
           ),
         ),
@@ -554,7 +563,7 @@ class _Feedback extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    final color = correct ? AppColors.success : AppColors.error;
+    final color = correct ? AppColors.correct : AppColors.wrong;
     final explanation = showExplanation ? exercise.explanation : null;
 
     final (String answer, bool german) = switch (exercise) {
@@ -579,7 +588,7 @@ class _Feedback extends StatelessWidget {
       padding: const EdgeInsets.all(14),
       constraints: const BoxConstraints(maxHeight: 320),
       decoration: BoxDecoration(
-        color: correct ? AppColors.successSoft : AppColors.errorSoft,
+        color: correct ? AppColors.correctSoft : AppColors.wrongSoft,
         borderRadius: BorderRadius.circular(14),
       ),
       child: SingleChildScrollView(
@@ -607,7 +616,7 @@ class _Feedback extends StatelessWidget {
                     ? GermanText(
                         given,
                         style: textTheme.titleMedium?.copyWith(
-                          color: AppColors.error,
+                          color: AppColors.wrong,
                           decoration: TextDecoration.lineThrough,
                         ),
                       )

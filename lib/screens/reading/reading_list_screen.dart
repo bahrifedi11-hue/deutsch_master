@@ -117,18 +117,18 @@ class _ReadingTile extends StatelessWidget {
               CircleAvatar(
                 radius: 20,
                 backgroundColor: passed
-                    ? AppColors.success
+                    ? AppColors.done
                     : unlocked
                     ? AppColors.primary
                     : AppColors.locked,
                 child: passed
-                    ? const Icon(Icons.check, color: Colors.white)
+                    ? const Icon(Icons.check, color: AppColors.white)
                     : unlocked
                     ? Text(
                         '$number',
-                        style: const TextStyle(color: Colors.white),
+                        style: const TextStyle(color: AppColors.white),
                       )
-                    : const Icon(Icons.lock_outline, color: Colors.white),
+                    : const Icon(Icons.lock_outline, color: AppColors.white),
               ),
               const SizedBox(width: 14),
               Expanded(
@@ -140,7 +140,7 @@ class _ReadingTile extends StatelessWidget {
                     Text(
                       status,
                       style: textTheme.bodySmall?.copyWith(
-                        color: passed ? AppColors.success : null,
+                        color: passed ? AppColors.done : null,
                       ),
                     ),
                   ],

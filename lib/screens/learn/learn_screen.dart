@@ -58,7 +58,7 @@ class _DeveloperCard extends StatelessWidget {
     final code = progress.currentLevel.code;
     final done = progress.currentLevel.lessons.every(progress.isCompleted);
     return Card(
-      color: AppColors.secondarySoft,
+      color: AppColors.goldSoft,
       child: Column(
         children: [
           SwitchListTile(
@@ -139,7 +139,7 @@ class _UnlockedLevel extends StatelessWidget {
               const Icon(
                 Icons.flag_outlined,
                 size: 18,
-                color: AppColors.secondary,
+                color: AppColors.reward,
               ),
               const SizedBox(width: 6),
               Expanded(
@@ -150,7 +150,7 @@ class _UnlockedLevel extends StatelessWidget {
                             '${weeksLabel(level.targetWeeks)}',
                   key: ValueKey('level-week-${level.code}'),
                   style: textTheme.bodyMedium?.copyWith(
-                    color: AppColors.secondary,
+                    color: AppColors.reward,
                     fontWeight: FontWeight.w700,
                   ),
                 ),
@@ -227,7 +227,7 @@ class _VocabularyTile extends StatelessWidget {
               const CircleAvatar(
                 radius: 22,
                 backgroundColor: AppColors.primary,
-                child: Icon(Icons.style_outlined, color: Colors.white),
+                child: Icon(Icons.style_outlined, color: AppColors.white),
               ),
               const SizedBox(width: 14),
               Expanded(
@@ -280,7 +280,7 @@ class _ReadingsTile extends StatelessWidget {
         .firstOrNull;
     return Card(
       key: ValueKey('readings-${level.code}'),
-      color: AppColors.secondarySoft,
+      color: AppColors.goldSoft,
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: () => ReadingListScreen.open(context, level),
@@ -290,8 +290,8 @@ class _ReadingsTile extends StatelessWidget {
             children: [
               const CircleAvatar(
                 radius: 22,
-                backgroundColor: AppColors.secondary,
-                child: Icon(Icons.menu_book_outlined, color: Colors.white),
+                backgroundColor: AppColors.gold,
+                child: Icon(Icons.menu_book_outlined, color: AppColors.black),
               ),
               const SizedBox(width: 14),
               Expanded(
@@ -408,7 +408,7 @@ class _LevelExamsCard extends StatelessWidget {
 
     return Card(
       key: ValueKey('level-exams-${level.code}'),
-      color: unlocked ? AppColors.secondarySoft : AppColors.lockedSurface,
+      color: unlocked ? AppColors.goldSoft : AppColors.lockedSurface,
       child: Padding(
         padding: const EdgeInsets.all(14),
         child: Column(
@@ -423,9 +423,9 @@ class _LevelExamsCard extends StatelessWidget {
                       ? Icons.assignment_outlined
                       : Icons.lock_outline,
                   color: levelPassed
-                      ? AppColors.success
+                      ? AppColors.reward
                       : unlocked
-                      ? AppColors.secondary
+                      ? AppColors.reward
                       : AppColors.locked,
                 ),
                 const SizedBox(width: 10),
@@ -441,7 +441,7 @@ class _LevelExamsCard extends StatelessWidget {
                   Text(
                     'المستوى ناجح',
                     style: textTheme.bodySmall?.copyWith(
-                      color: AppColors.success,
+                      color: AppColors.reward,
                       fontWeight: FontWeight.w700,
                     ),
                   ),
@@ -529,7 +529,7 @@ class _Stat extends StatelessWidget {
             value,
             textDirection: TextDirection.ltr,
             style: textTheme.titleMedium?.copyWith(
-              color: good ? AppColors.success : AppColors.primary,
+              color: good ? AppColors.correct : AppColors.primary,
             ),
           ),
           Text(label, style: textTheme.bodySmall),
@@ -577,12 +577,12 @@ class _LevelExamRow extends StatelessWidget {
         label = percent == null
             ? 'ناجح (في نسخة سابقة من التطبيق)'
             : 'ناجح · أحسن نتيجة $percent%';
-        color = AppColors.success;
+        color = AppColors.correct;
       } else if (review.isNotEmpty) {
         label =
             'راجع أولاً: '
             '${review.map((l) => 'الدرس ${progress.lessonNumber(l)}').join('، ')}';
-        color = AppColors.error;
+        color = AppColors.wrong;
       } else {
         final left = progress.attemptsLeft(exam);
         label = best == null
@@ -594,7 +594,7 @@ class _LevelExamRow extends StatelessWidget {
 
     return Material(
       key: ValueKey('level-exam-$levelCode-$number'),
-      color: Colors.transparent,
+      color: AppColors.transparent,
       child: InkWell(
         borderRadius: BorderRadius.circular(10),
         onTap: tappable ? () => ExamScreen.open(context, exam!) : null,
@@ -663,32 +663,32 @@ class _LessonTile extends StatelessWidget {
     ) = review
         ? (
             Icons.replay,
-            AppColors.secondary,
-            Colors.white,
+            AppColors.gold,
+            AppColors.black,
             'مراجعة مطلوبة للامتحان الشامل',
-            AppColors.error,
+            AppColors.wrong,
           )
         : switch (status) {
             LessonStatus.completed => (
               Icons.check,
-              AppColors.successSoft,
-              AppColors.success,
+              AppColors.doneSoft,
+              AppColors.done,
               bestScore == null ? 'مكتمل' : 'مكتمل · $bestScore%',
-              AppColors.success,
+              AppColors.done,
             ),
             LessonStatus.unlocked => (
               Icons.play_arrow_rounded,
               AppColors.primary,
-              Colors.white,
+              AppColors.white,
               'متاح',
               AppColors.primary,
             ),
             LessonStatus.tomorrow => (
               Icons.bedtime_outlined,
               AppColors.lockedSurface,
-              AppColors.secondary,
+              AppColors.reward,
               'يُفتح غداً · درسان جديدان في اليوم',
-              AppColors.secondary,
+              AppColors.locked,
             ),
             LessonStatus.locked => (
               Icons.lock_outline,

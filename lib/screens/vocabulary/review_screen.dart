@@ -94,7 +94,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                     onPressed: () => _answer(false),
                     style: OutlinedButton.styleFrom(
                       minimumSize: const Size.fromHeight(52),
-                      foregroundColor: AppColors.error,
+                      foregroundColor: AppColors.wrong,
                     ),
                     child: const Text('لم أتذكّر'),
                   ),
@@ -106,7 +106,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                     onPressed: () => _answer(true),
                     style: FilledButton.styleFrom(
                       minimumSize: const Size.fromHeight(52),
-                      backgroundColor: AppColors.success,
+                      backgroundColor: AppColors.correct,
                     ),
                     child: const Text('تذكّرت'),
                   ),
@@ -195,11 +195,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
       child: Column(
         children: [
           const SizedBox(height: 32),
-          const Icon(
-            Icons.style_outlined,
-            size: 64,
-            color: AppColors.secondary,
-          ),
+          const Icon(Icons.style_outlined, size: 64, color: AppColors.reward),
           const SizedBox(height: 16),
           Text(
             total == 0

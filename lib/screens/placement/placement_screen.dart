@@ -284,7 +284,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
           const Icon(
             Icons.emoji_events_outlined,
             size: 64,
-            color: AppColors.secondary,
+            color: AppColors.reward,
           ),
           const SizedBox(height: 8),
           Text(
@@ -342,10 +342,10 @@ class _Option extends StatelessWidget {
   Widget build(BuildContext context) {
     final style = Theme.of(context).textTheme.bodyLarge;
     return Material(
-      color: selected ? AppColors.primarySoft : AppColors.surface,
+      color: selected ? AppColors.selectedSoft : AppColors.surface,
       shape: RoundedRectangleBorder(
         side: BorderSide(
-          color: selected ? AppColors.primary : AppColors.divider,
+          color: selected ? AppColors.selected : AppColors.divider,
           width: selected ? 2 : 1,
         ),
         borderRadius: BorderRadius.circular(12),

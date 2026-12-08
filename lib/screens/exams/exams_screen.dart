@@ -82,7 +82,7 @@ class _DeveloperCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
-      color: AppColors.secondarySoft,
+      color: AppColors.goldSoft,
       child: SwitchListTile(
         key: const ValueKey('debug-unlock-exams'),
         secondary: const Icon(Icons.bug_report_outlined),
@@ -220,13 +220,13 @@ class _ExamTile extends StatelessWidget {
 
     final (Color bg, Color fg, String caption) = switch ((exam, result)) {
       (null, _) => (AppColors.lockedSurface, AppColors.locked, 'قريباً'),
-      (_, null) => (AppColors.primarySoft, AppColors.primary, 'جاهز'),
+      (_, null) => (AppColors.selectedSoft, AppColors.selected, 'جاهز'),
       (_, final r?) when r.passed => (
-        AppColors.successSoft,
-        AppColors.success,
+        AppColors.correctSoft,
+        AppColors.correct,
         '${r.percent}%',
       ),
-      (_, final r?) => (AppColors.errorSoft, AppColors.error, '${r.percent}%'),
+      (_, final r?) => (AppColors.wrongSoft, AppColors.wrong, '${r.percent}%'),
     };
 
     return Material(

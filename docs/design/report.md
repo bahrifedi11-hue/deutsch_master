@@ -17,3 +17,13 @@
   - البقية: `onboarding_screen`، `placement_screen`، `mistakes_screen`.
 - **غير موجود**: شاشة Speaking (قسم Sprechen «قريباً»)، وAI Tutor، والإعدادات المنفصلة، والـ Leaderboard. ما تتبناش في المهمّة هذي؛ قواعدها تتسجّل في `CLAUDE.md`.
 - **التستات**: 13 ملف في `test/`. يعتمدو على النصوص والمفاتيح (`ValueKey`) وبعض الأيقونات (`Icons.lock_outline`، `Icons.check_circle`، `Icons.cancel`)، موش على الألوان.
+
+## المرحلة 2: نظام التصميم والألوان
+
+- `lib/theme/app_colors.dart`: اللوحة الرسمية (أحمر، أسود، ذهبي، أبيض، رماديات) والأسماء الدلالية: `done` (المكتمل، أحمر)، `correct` (الجواب الصحيح، ذهبي)، `wrong` (الغالط، أحمر)، `selected` (الاختيار قبل التصحيح، أسود)، `reward` (الإنجازات، ذهبي غامق)، `locked`، `darkCard`/`onDark`. تنحّاو `success` و`secondary` و`error` القدام باش كل استعمال يتقرّر حسب معناه.
+- `lib/theme/app_tokens.dart`: الزوايا (`AppRadius`)، المسافات، الظلال، وزخارف البطاقات.
+- `lib/theme/app_theme.dart`: `ColorScheme` كامل باليد (الافتراضي فيه بنفسجي وفيروزي)، والأزرار، والـ Switch، والـ SegmentedButton، والـ Chips، والحقول، والـ SnackBar، والحوارات، والتقدّم.
+- كل `Colors.white` و`Colors.white70`… في الشاشات تبدّلو بأسماء من `AppColors`.
+- الذهبي على الأبيض: `goldDeep` `#8A6A00` (تباين 5:1 تقريباً). `#FFC928` على الأسود وفي التعبئة برك.
+- الاختيار قبل التصحيح ولّى أسود (في التمارين، الامتحانات، اختبار المستوى، القراءة) عوض الأحمر.
+- التستات: `flutter analyze` نظيف؛ `widget_test` (6) و`lesson_flow_test` (7) ناجحين.

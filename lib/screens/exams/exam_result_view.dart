@@ -109,8 +109,8 @@ class ExamResultView extends StatelessWidget {
       final color = !sectionRule
           ? AppColors.primary
           : score.passed
-          ? AppColors.success
-          : AppColors.error;
+          ? AppColors.correct
+          : AppColors.wrong;
       trailing = Row(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -177,14 +177,14 @@ class _PracticeVerdict extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final passed = result.passed;
-    final color = passed ? AppColors.success : AppColors.error;
+    final color = passed ? AppColors.correct : AppColors.wrong;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Icon(
           passed ? Icons.emoji_events_outlined : Icons.refresh,
           size: 64,
-          color: passed ? AppColors.secondary : AppColors.error,
+          color: passed ? AppColors.reward : AppColors.wrong,
         ),
         const SizedBox(height: 8),
         Text(
@@ -222,17 +222,17 @@ class _LevelVerdict extends StatelessWidget {
     final (IconData icon, Color color) = switch (guidance) {
       LevelExamGuidance.excellent => (
         Icons.workspace_premium,
-        AppColors.secondary,
+        AppColors.reward,
       ),
       LevelExamGuidance.passed => (
         Icons.emoji_events_outlined,
-        AppColors.success,
+        AppColors.correct,
       ),
       LevelExamGuidance.acceptable => (
         Icons.check_circle_outline,
-        AppColors.secondary,
+        AppColors.reward,
       ),
-      LevelExamGuidance.failed => (Icons.replay, AppColors.error),
+      LevelExamGuidance.failed => (Icons.replay, AppColors.wrong),
     };
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -245,7 +245,7 @@ class _LevelVerdict extends StatelessWidget {
           textAlign: TextAlign.center,
           style: textTheme.headlineMedium?.copyWith(
             color: guidance == LevelExamGuidance.excellent
-                ? AppColors.success
+                ? AppColors.correct
                 : color,
             fontWeight: FontWeight.w700,
           ),
@@ -309,12 +309,12 @@ class _Guidance extends StatelessWidget {
         if (levelPassed && nextCode != null)
           Card(
             key: const ValueKey('next-level-unlocked'),
-            color: AppColors.successSoft,
+            color: AppColors.goldSoft,
             child: Padding(
               padding: const EdgeInsets.all(14),
               child: Row(
                 children: [
-                  const Icon(Icons.lock_open, color: AppColors.success),
+                  const Icon(Icons.lock_open, color: AppColors.reward),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(

@@ -175,7 +175,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         const Icon(
           Icons.waving_hand_outlined,
           size: 64,
-          color: AppColors.secondary,
+          color: AppColors.reward,
         ),
         const SizedBox(height: 16),
         Text(
@@ -313,7 +313,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             padding: const EdgeInsets.only(top: 8),
             child: Text(
               'اختر يوماً واحداً على الأقل.',
-              style: textTheme.bodySmall?.copyWith(color: AppColors.error),
+              style: textTheme.bodySmall?.copyWith(color: AppColors.wrong),
             ),
           ),
         const SizedBox(height: 20),

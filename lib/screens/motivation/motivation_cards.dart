@@ -29,7 +29,7 @@ class MotivationBar extends StatelessWidget {
             key: const ValueKey('home-streak'),
             icon: Icons.local_fire_department,
             color: progress.activeToday
-                ? AppColors.secondary
+                ? AppColors.reward
                 : AppColors.textSecondary,
             value: '$streak',
             label: streak == 0
@@ -258,11 +258,9 @@ class _BadgeChip extends StatelessWidget {
         avatar: Icon(
           earned ? icon : Icons.lock_outline,
           size: 18,
-          color: earned ? AppColors.secondary : AppColors.locked,
+          color: earned ? AppColors.reward : AppColors.locked,
         ),
-        backgroundColor: earned
-            ? AppColors.secondarySoft
-            : AppColors.lockedSurface,
+        backgroundColor: earned ? AppColors.goldSoft : AppColors.lockedSurface,
         label: Text(
           badge.title,
           style: TextStyle(
@@ -284,7 +282,7 @@ class MistakesTile extends StatelessWidget {
     return Card(
       child: ListTile(
         key: const ValueKey('mistakes-tile'),
-        leading: const Icon(Icons.edit_note, color: AppColors.error),
+        leading: const Icon(Icons.edit_note, color: AppColors.wrong),
         title: const Text('دفتر الأخطاء'),
         subtitle: Text(
           count == 0 ? 'لا توجد أخطاء الآن' : '$count سؤالاً للمراجعة',

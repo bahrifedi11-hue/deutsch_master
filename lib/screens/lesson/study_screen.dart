@@ -230,11 +230,11 @@ class _StudyScreenState extends State<StudyScreen> {
                 const SizedBox(height: 32),
                 const CircleAvatar(
                   radius: 44,
-                  backgroundColor: AppColors.secondarySoft,
+                  backgroundColor: AppColors.goldSoft,
                   child: Icon(
                     Icons.fitness_center,
                     size: 40,
-                    color: AppColors.secondary,
+                    color: AppColors.reward,
                   ),
                 ),
                 const SizedBox(height: 20),
@@ -439,7 +439,7 @@ class _PhraseCard extends StatelessWidget {
               Text(
                 'النطق: ${phrase.hint}',
                 style: textTheme.bodySmall?.copyWith(
-                  color: AppColors.secondary,
+                  color: AppColors.reward,
                   fontWeight: FontWeight.w700,
                 ),
               ),

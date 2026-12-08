@@ -20,7 +20,7 @@ class PlacementOfferCard extends StatelessWidget {
     final progress = ProgressScope.of(context);
     return Card(
       key: const ValueKey('placement-offer'),
-      color: AppColors.secondarySoft,
+      color: AppColors.goldSoft,
       child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(

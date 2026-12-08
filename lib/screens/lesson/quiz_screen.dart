@@ -153,12 +153,8 @@ class _QuizScreenState extends State<QuizScreen> {
           const SizedBox(height: 32),
           const CircleAvatar(
             radius: 44,
-            backgroundColor: AppColors.secondarySoft,
-            child: Icon(
-              Icons.quiz_outlined,
-              size: 44,
-              color: AppColors.secondary,
-            ),
+            backgroundColor: AppColors.goldSoft,
+            child: Icon(Icons.quiz_outlined, size: 44, color: AppColors.reward),
           ),
           const SizedBox(height: 20),
           Text(title, style: textTheme.headlineSmall),
@@ -200,7 +196,7 @@ class _QuizResultView extends StatelessWidget {
     final progress = ProgressScope.of(context);
     final track = progress.track(lesson, part);
     final passed = result.passed;
-    final color = passed ? AppColors.success : AppColors.error;
+    final color = passed ? AppColors.correct : AppColors.wrong;
     final lessonDone =
         progress.isCompleted(lesson) && !progress.needsReview(lesson);
     final next = progress.lessonAfter(lesson);
@@ -278,7 +274,7 @@ class _QuizResultView extends StatelessWidget {
           Icon(
             passed ? Icons.emoji_events_outlined : Icons.refresh,
             size: 72,
-            color: passed ? AppColors.secondary : AppColors.error,
+            color: passed ? AppColors.reward : AppColors.wrong,
           ),
           const SizedBox(height: 12),
           Text(

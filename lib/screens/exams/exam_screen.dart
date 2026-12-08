@@ -484,7 +484,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
           for (final s in _exam.sections) _SectionSummaryRow(section: s),
           const SizedBox(height: 16),
           Card(
-            color: AppColors.secondarySoft,
+            color: AppColors.goldSoft,
             child: Padding(
               padding: const EdgeInsets.all(14),
               child: Text(
@@ -511,7 +511,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
                 final percent => 'ناجح · أحسن نتيجة $percent%',
               },
               key: const ValueKey('exam-previous-result'),
-              style: textTheme.titleSmall?.copyWith(color: AppColors.success),
+              style: textTheme.titleSmall?.copyWith(color: AppColors.correct),
             ),
           ] else if (last != null) ...[
             const SizedBox(height: 12),
@@ -520,7 +520,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
               '${last.passed ? 'ناجح' : 'غير ناجح'}',
               key: const ValueKey('exam-previous-result'),
               style: textTheme.titleSmall?.copyWith(
-                color: last.passed ? AppColors.success : AppColors.error,
+                color: last.passed ? AppColors.correct : AppColors.wrong,
               ),
             ),
           ],
@@ -562,7 +562,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
             Text(
               'قريباً',
               style: textTheme.headlineMedium?.copyWith(
-                color: AppColors.secondary,
+                color: AppColors.reward,
                 fontWeight: FontWeight.w700,
               ),
             ),
@@ -769,13 +769,13 @@ class _TimerChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final urgent = remaining < const Duration(minutes: 1);
-    final color = urgent ? AppColors.error : AppColors.primary;
+    final color = urgent ? AppColors.wrong : AppColors.primary;
     final m = remaining.inMinutes.toString().padLeft(2, '0');
     final s = (remaining.inSeconds % 60).toString().padLeft(2, '0');
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
       decoration: BoxDecoration(
-        color: urgent ? AppColors.errorSoft : AppColors.primarySoft,
+        color: urgent ? AppColors.wrongSoft : AppColors.primarySoft,
         borderRadius: BorderRadius.circular(12),
       ),
       child: Row(
@@ -809,12 +809,12 @@ class _Warning extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: AppColors.errorSoft,
+        color: AppColors.wrongSoft,
         borderRadius: BorderRadius.circular(12),
       ),
       child: Row(
         children: [
-          const Icon(Icons.warning_amber_rounded, color: AppColors.error),
+          const Icon(Icons.warning_amber_rounded, color: AppColors.wrong),
           const SizedBox(width: 8),
           Expanded(
             child: Text(message, style: Theme.of(context).textTheme.bodySmall),

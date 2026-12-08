@@ -139,11 +139,11 @@ class _AnswerTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     return Material(
-      color: selected ? AppColors.primarySoft : AppColors.surface,
+      color: selected ? AppColors.selectedSoft : AppColors.surface,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12),
         side: BorderSide(
-          color: selected ? AppColors.primary : AppColors.divider,
+          color: selected ? AppColors.selected : AppColors.divider,
           width: 1.5,
         ),
       ),
@@ -163,13 +163,13 @@ class _AnswerTile extends StatelessWidget {
                 CircleAvatar(
                   radius: 13,
                   backgroundColor: selected
-                      ? AppColors.primary
-                      : AppColors.primarySoft,
+                      ? AppColors.selected
+                      : AppColors.neutralGray,
                   child: Text(
                     letter!,
                     style: TextStyle(
                       fontWeight: FontWeight.w700,
-                      color: selected ? Colors.white : AppColors.primary,
+                      color: selected ? AppColors.white : AppColors.black,
                     ),
                   ),
                 ),
@@ -219,7 +219,7 @@ class ListeningPlayer extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
       decoration: BoxDecoration(
-        color: AppColors.secondarySoft,
+        color: AppColors.goldSoft,
         borderRadius: BorderRadius.circular(14),
       ),
       child: Row(
@@ -264,7 +264,7 @@ class ReadingTextCard extends StatelessWidget {
               GermanText(
                 text.heading!,
                 style: textTheme.titleSmall?.copyWith(
-                  color: AppColors.secondary,
+                  color: AppColors.reward,
                   fontWeight: FontWeight.w700,
                 ),
               ),
