@@ -4,8 +4,9 @@
 //   dart run flutter_launcher_icons
 //   dart run flutter_native_splash:create
 //
-// يكتب: assets/icon/ (الأيقونة المختارة 1b)، assets/splash/، و
-// docs/design/icons/ (الاقتراحات وcompare.png).
+// يكتب: assets/icon/ (الأيقونة المختارة: 1b بالإطار الذهبي B)،
+// assets/splash/، docs/design/icons/ (الاقتراحات وcompare.png)، و
+// docs/play_store/ (أيقونة 512 وfeature graphic).
 import 'dart:io';
 import 'dart:math' as math;
 import 'dart:ui' as ui;
@@ -674,15 +675,87 @@ void main() {
         )..addFont(Future.value(ByteData.sublistView(bytes)))).load();
       }
 
-      // ── الأيقونة المختارة 1b ──
+      // ── الأيقونة المختارة: 1b بالإطار الذهبي B ──
       expect(maxDistance(mark1b()), lessThanOrEqualTo(safeRadius));
-      // الطبقة الأمامية لـ Android (الكل في المنطقة الآمنة).
-      await save(await render(mark1b()), 'assets/icon/icon_foreground.png');
-      // iOS وAndroid القديم: الصورة الكاملة (مربّع بزوايا مدوّرة)، فالرسمة
-      // أكبر.
+      // الطبقة الأمامية لـ Android: الشعار والإطار على شفّاف، الكل في
+      // المنطقة الآمنة (الخلفية بيضاء في الإعدادات).
       await save(
-        await render(mark1b(bg: AppColors.white, scale: 0.80)),
+        await draw(
+          s,
+          s,
+          (c) => paintGold(c, inner: true, bg: AppColors.transparent),
+        ),
+        'assets/icon/icon_foreground.png',
+      );
+      // iOS وAndroid القديم وGoogle Play: الجزء الظاهر كيف يبان في الهاتف
+      // (مربّع أبيض، المنصّة تدوّر الزوايا).
+      void visibleB(Canvas c, double size) {
+        c.scale(size / visibleSize);
+        c.translate(-(s - visibleSize) / 2, -(s - visibleSize) / 2);
+        paintGold(c, inner: true);
+      }
+
+      await save(
+        await draw(s, s, (c) => visibleB(c, s)),
         'assets/icon/icon.png',
+      );
+      Directory('docs/play_store').createSync(recursive: true);
+      await save(
+        await draw(512, 512, (c) => visibleB(c, 512)),
+        'docs/play_store/icon_512.png',
+      );
+      // Google Play feature graphic: 1024×500، الأيقونة على اليسار، والاسم
+      // والجملة على اليمين، وخطوط العلم تحت.
+      await save(
+        await draw(1024, 500, (c) {
+          c.drawRect(
+            const Rect.fromLTWH(0, 0, 1024, 500),
+            Paint()..color = AppColors.white,
+          );
+          // خطوط العلم على عرض الصورة، في الأسفل.
+          const flag = [AppColors.black, AppColors.red, AppColors.gold];
+          for (var i = 0; i < 3; i++) {
+            c.drawRect(
+              Rect.fromLTWH(0, 458.0 + i * 14, 1024, 14),
+              Paint()..color = flag[i],
+            );
+          }
+          // الأيقونة (كيف تبان على الهاتف) بظلّ خفيف.
+          const box = Rect.fromLTWH(84, 78, 300, 300);
+          final rr = RRect.fromRectAndRadius(box, const Radius.circular(69));
+          c.drawRRect(
+            rr.shift(const Offset(0, 10)),
+            Paint()
+              ..color = shadowInk.withValues(alpha: 0.18)
+              ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 18),
+          );
+          c.save();
+          c.clipRRect(rr);
+          c.translate(box.left, box.top);
+          visibleB(c, box.width);
+          c.restore();
+          // الاسم والجملة، في وسط الجزء اليمين.
+          const cx = 712.0;
+          drawLine(c, brandParts, top: 130, fontSize: 84, centerX: cx);
+          drawLine(
+            c,
+            [('تعلّم الألمانية بالعربية', AppColors.black)],
+            top: 250,
+            fontSize: 46,
+            centerX: cx,
+            dir: TextDirection.rtl,
+          );
+          drawLine(
+            c,
+            levelsParts,
+            top: 322,
+            fontSize: 40,
+            centerX: cx,
+            weight: FontWeight.w500,
+            dir: TextDirection.rtl,
+          );
+        }),
+        'docs/play_store/feature_graphic.png',
       );
       await save(
         await render(mark1b(bg: AppColors.white)),
