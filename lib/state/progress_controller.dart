@@ -1,11 +1,11 @@
-import '../l10n/arabic_count.dart';
-
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:material_ui/material_ui.dart';
 
 import '../data/course.dart';
 import '../data/progress_store.dart';
+import '../l10n/arabic_count.dart';
 import '../models/day.dart';
 import '../models/exam.dart';
 import '../models/lesson.dart';
@@ -170,7 +170,8 @@ class ProgressController extends ChangeNotifier {
   bool get developerMode => _developerMode;
 
   set developerMode(bool value) {
-    if (value == _developerMode) return;
+    // في نسخة release ما يتشعلش أبداً، حتى كان زرّ تسرّب للواجهة.
+    if (kReleaseMode || value == _developerMode) return;
     _developerMode = value;
     notifyListeners();
   }
@@ -179,6 +180,7 @@ class ProgressController extends ChangeNotifier {
   /// الامتحانات الشاملة بسرعة. يتحفظ كيف التقدّم العادي (من غير ما يتحسب
   /// في الحدّ اليومي).
   Future<void> completeAllLessons(String code) async {
+    if (kReleaseMode) return;
     final level = _levels.where((l) => l.code == code).firstOrNull;
     if (level == null) return;
     final added = level.lessons.where((l) => _completed.add(l.id)).length;

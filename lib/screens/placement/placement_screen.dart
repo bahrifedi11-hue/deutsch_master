@@ -1,11 +1,10 @@
-import '../../l10n/arabic_count.dart';
-
 import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/course.dart';
 import '../../data/placement_bank.dart';
+import '../../l10n/arabic_count.dart';
 import '../../models/placement.dart';
 import '../../services/screen_guard.dart';
 import '../../services/speaker.dart';

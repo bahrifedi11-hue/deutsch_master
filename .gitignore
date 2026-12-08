@@ -46,3 +46,7 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# مفتاح الرفع لـ Google Play (ما يدخلش لـ git، حتى من android/.gitignore).
+android/key.properties
+android/upload-keystore.jks

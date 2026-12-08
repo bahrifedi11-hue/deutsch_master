@@ -2,10 +2,9 @@
 /// وخطة التذكيرات. كل شي هنا حسابات بلا واجهة، والحفظ في `ProgressStore`.
 library;
 
-import '../l10n/arabic_count.dart';
-
 import 'dart:math';
 
+import '../l10n/arabic_count.dart';
 import 'day.dart';
 import 'exercise.dart';
 import 'study_plan.dart';

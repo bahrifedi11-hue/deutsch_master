@@ -1,10 +1,9 @@
-import '../../l10n/arabic_count.dart';
-
 import 'dart:async';
 import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../models/exam.dart';
 import '../../services/screen_guard.dart';
 import '../../services/speaker.dart';

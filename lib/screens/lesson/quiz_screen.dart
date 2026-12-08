@@ -1,10 +1,9 @@
-import '../../l10n/arabic_count.dart';
-
 import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/lesson_exercises.dart';
+import '../../l10n/arabic_count.dart';
 import '../../models/exercise.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';

@@ -163,6 +163,15 @@ lib/
 - في التستات، القارئ الصوتي يتعوّض بـ`ExamScreen.createSpeaker` و`SpeakButton.createSpeaker` (شوف `test/helpers.dart`)، والوقت بـ`clock` متاع `ProgressController` (`testNow`).
 - كي يتزاد مصدر بيانات حقيقي (Firebase مثلاً)، يتعوّضوا `Course` و`ProgressStore` بطبقة repository، والـ widgets تبقى تاخذ الـ models كمعاملات.
 
+## النشر على Google Play
+
+- `flutter build appbundle --release` يعطي `build/app/outputs/bundle/release/app-release.aab`.
+- التوقيع: `android/key.properties` (كلمة السر، الاسم المستعار `upload`، مسار الـ keystore) و`android/upload-keystore.jks`. الزوز **ما يدخلوش لـ git** (`.gitignore`)، وكلمة السر ما تتكتبش في حتى ملف آخر. بلا `key.properties` نسخة release تتوقّع بمفتاح debug (ما تنفعش للمتجر).
+- `targetSdk = 36` (شرط Google Play من 31 أوت 2026)، `compileSdk = 37`. رقم النسخة من `version:` في `pubspec.yaml` (`1.0.0+1`): الرقم بعد `+` لازم يكبر في كل رفع.
+- وضع المطوّر وزرّ «إكمال» يظهرو في debug برك (`kDebugMode`)، و`ProgressController` يتجاهلهم في release (`kReleaseMode`).
+- بطاقة المتجر في `docs/play_store/`: الاسم والوصف (`listing.md`)، سياسة الخصوصية، أجوبة Data safety، `icon_512.png` و`feature_graphic.png` (من `tool/brand_assets_test.dart`). ما تتذكرش أسماء Goethe ولا ÖSD ولا telc في البطاقة.
+- كي تتزاد ميزة تجمع بيانات (حسابات، مزامنة، تحليلات، إعلانات): حدّث `privacy_policy.md` و`data_safety.md` قبل النشر.
+
 ## الأوامر
 
 ```sh
