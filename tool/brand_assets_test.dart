@@ -7,6 +7,7 @@
 // يكتب: assets/icon/ (الأيقونة المختارة 1b)، assets/splash/، و
 // docs/design/icons/ (الاقتراحات وcompare.png).
 import 'dart:io';
+import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:deutsch_master/theme/app_colors.dart';
@@ -471,6 +472,198 @@ Future<ui.Image> preview1d(double size, {required bool circle}) =>
       paint1d(c);
     });
 
+// ── الإطار الذهبي (اقتراحات A وB) ──
+
+// درجات الذهبي المعدني (لمعة وظلّ حول #FFC928).
+const goldHighlight = Color(0xFFFFF1C4);
+const goldLight = Color(0xFFFFDE73);
+const goldShade = Color(0xFFC99A1E);
+const goldDark = Color(0xFF8E6512);
+const goldEdge = Color(0xFF7A560F);
+const shadowInk = Color(0xFF171717);
+
+/// الجزء الظاهر من الطبقة في Android: 72dp من 108dp، في الوسط.
+const visibleSize = s * 72 / 108;
+const visibleHalf = visibleSize / 2;
+
+/// إطار ذهبي معدني: حلقة بين [outer] و[outer] منقوص منها [t]، بلمعة
+/// مايلة، حافّة فوقانية مضوّية، حافّة داخلية في الظلّ، وظلّ خفيف على
+/// الأبيض باش يبان طالع شوية.
+void paintGoldBorder(Canvas c, RRect outer, double t) {
+  final inner = outer.deflate(t);
+  final b = outer.outerRect;
+
+  // ظلّ خفيف داخل الإطار (العمق).
+  c.save();
+  c.clipRRect(inner);
+  c.drawRRect(
+    inner.shift(const Offset(0, 3)),
+    Paint()
+      ..isAntiAlias = true
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = t * 0.35
+      ..color = shadowInk.withValues(alpha: 0.16)
+      ..maskFilter = MaskFilter.blur(BlurStyle.normal, t * 0.22),
+  );
+  c.restore();
+
+  // الحلقة: تدرّج مايل بانعكاسات.
+  c.drawDRRect(
+    outer,
+    inner,
+    Paint()
+      ..isAntiAlias = true
+      ..shader = ui.Gradient.linear(
+        b.topLeft,
+        b.bottomRight,
+        const [
+          goldLight,
+          AppColors.gold,
+          goldShade,
+          goldLight,
+          goldHighlight,
+          AppColors.gold,
+          goldShade,
+          goldDark,
+        ],
+        const [0, 0.18, 0.34, 0.47, 0.52, 0.64, 0.82, 1],
+      ),
+  );
+
+  // الحجم: الحافّة الخارجية مضوّية من فوق، والداخلية في الظلّ من فوق.
+  final bevel = Paint()
+    ..isAntiAlias = true
+    ..style = PaintingStyle.stroke
+    ..strokeWidth = t * 0.2;
+  c.drawRRect(
+    outer.deflate(t * 0.12),
+    bevel
+      ..shader = ui.Gradient.linear(b.topCenter, b.bottomCenter, [
+        goldHighlight.withValues(alpha: 0.85),
+        goldHighlight.withValues(alpha: 0),
+      ]),
+  );
+  c.drawRRect(
+    inner.inflate(t * 0.12),
+    bevel
+      ..shader = ui.Gradient.linear(b.topCenter, b.bottomCenter, [
+        goldDark.withValues(alpha: 0.75),
+        goldDark.withValues(alpha: 0.15),
+      ]),
+  );
+  // خطّ لمعة رقيق في الوسط.
+  c.drawRRect(
+    outer.deflate(t * 0.42),
+    Paint()
+      ..isAntiAlias = true
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = t * 0.07
+      ..shader = ui.Gradient.linear(
+        b.topLeft,
+        b.bottomRight,
+        [
+          goldHighlight.withValues(alpha: 0.9),
+          goldHighlight.withValues(alpha: 0.1),
+          goldHighlight.withValues(alpha: 0.8),
+          goldHighlight.withValues(alpha: 0.05),
+        ],
+        const [0, 0.35, 0.52, 1],
+      ),
+  );
+  // حواف رقيقة باش الإطار يبان واضح حتى في الصغير.
+  final edge = Paint()
+    ..isAntiAlias = true
+    ..style = PaintingStyle.stroke
+    ..strokeWidth = 2.5
+    ..color = goldEdge.withValues(alpha: 0.8);
+  c.drawRRect(outer.deflate(1.25), edge);
+  c.drawRRect(inner.inflate(1.25), edge);
+}
+
+RRect centered(double half, double radius) => RRect.fromRectAndRadius(
+  Rect.fromCenter(
+    center: const Offset(s / 2, s / 2),
+    width: half * 2,
+    height: half * 2,
+  ),
+  Radius.circular(radius),
+);
+
+/// A: الإطار على حافّة الجزء الظاهر، والشعار كيف 1b بالضبط.
+const goldAThickness = 44.0;
+final goldAOuter = centered(visibleHalf, visibleSize * 0.23);
+const goldAScale = 0.62;
+
+/// B: الإطار كامل داخل المنطقة الآمنة (يقعد كامل في كل شكل)، والشعار
+/// أصغر شوية باش يدخل داخلو، بنفس النِّسب.
+const goldBThickness = 34.0;
+const goldBHalf = 255.0, goldBRadius = 120.0;
+final goldBOuter = centered(goldBHalf, goldBRadius);
+const goldBScale = 0.51;
+
+/// أبعد نقطة في الرسمة على المحورين (بعد التحويل): نصّ العرض ونصّ الطول.
+Offset logoHalfExtent(double scale) => Offset(316 * scale, (966 - 581) * scale);
+
+/// الشعار 1b بالخلفية [bg] والإطار (A ولا B).
+void paintGold(Canvas c, {required bool inner, Color bg = AppColors.white}) {
+  paintIcon(c, mark1b(bg: bg, scale: inner ? goldBScale : goldAScale));
+  paintGoldBorder(
+    c,
+    inner ? goldBOuter : goldAOuter,
+    inner ? goldBThickness : goldAThickness,
+  );
+}
+
+enum IconShape { circle, rounded, squircle }
+
+/// شكل الماسك متاع الـ launcher في مربّع [size].
+Path shapePath(IconShape shape, double size) {
+  final rect = Rect.fromLTWH(0, 0, size, size);
+  switch (shape) {
+    case IconShape.circle:
+      return Path()..addOval(rect);
+    case IconShape.rounded:
+      return Path()
+        ..addRRect(RRect.fromRectAndRadius(rect, Radius.circular(size * 0.23)));
+    case IconShape.squircle:
+      // superellipse |x|^5 + |y|^5 = 1.
+      final p = Path();
+      const n = 5.0, steps = 240;
+      final r = size / 2;
+      for (var i = 0; i <= steps; i++) {
+        final a = i / steps * 2 * math.pi;
+        final cx = math.cos(a), sy = math.sin(a);
+        final x = r + r * cx.sign * math.pow(cx.abs(), 2 / n);
+        final y = r + r * sy.sign * math.pow(sy.abs(), 2 / n);
+        i == 0 ? p.moveTo(x, y) : p.lineTo(x, y);
+      }
+      return p..close();
+  }
+}
+
+/// معاينة Android: الجزء الظاهر (72dp) في الشكل [shape].
+Future<ui.Image> previewShape(
+  void Function(Canvas) painter,
+  double size,
+  IconShape shape, {
+  bool guide = false,
+}) => draw(size, size, (c) {
+  c.clipPath(shapePath(shape, size));
+  c.scale(size / visibleSize);
+  c.translate(-(s - visibleSize) / 2, -(s - visibleSize) / 2);
+  painter(c);
+  if (guide) {
+    c.drawCircle(
+      const Offset(s / 2, s / 2),
+      safeRadius,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 4
+        ..color = AppColors.red.withValues(alpha: 0.6),
+    );
+  }
+});
+
 void main() {
   testWidgets('brand assets', (tester) async {
     await tester.runAsync(() async {
@@ -575,9 +768,39 @@ void main() {
       }
       await save(await draw(s, s, paint1d), 'docs/design/icons/icon_1d.png');
 
+      // ── اقتراحات الإطار الذهبي A وB ──
+      // A: الإطار على حافّة الجزء الظاهر، والشعار ما يمسّوش.
+      final aHalf = logoHalfExtent(goldAScale);
+      expect(aHalf.dy, lessThan(visibleHalf - goldAThickness - 30));
+      // B: زوايا الإطار داخل المنطقة الآمنة.
+      final bCorner = (goldBHalf - goldBRadius) * math.sqrt2 + goldBRadius;
+      expect(bCorner, lessThanOrEqualTo(safeRadius));
+      // والشعار داخل الإطار بفراغ.
+      final bHalf = logoHalfExtent(goldBScale);
+      expect(bHalf.dy, lessThan(goldBHalf - goldBThickness - 20));
+      // ignore: avoid_print
+      print(
+        'gold A: logo ${aHalf.dy.round()} / inner '
+        '${(visibleHalf - goldAThickness).round()}; '
+        'gold B: corner ${bCorner.round()} / safe ${safeRadius.round()}, '
+        'logo ${bHalf.dy.round()} / inner ${(goldBHalf - goldBThickness).round()}',
+      );
+      // الصورة كيف تبان (الجزء الظاهر، مربّع).
+      for (final (inner, name) in [(false, 'a'), (true, 'b')]) {
+        await save(
+          await draw(s, s, (c) {
+            c.scale(s / visibleSize);
+            c.translate(-(s - visibleSize) / 2, -(s - visibleSize) / 2);
+            paintGold(c, inner: inner);
+          }),
+          'docs/design/icons/icon_gold_$name.png',
+        );
+      }
+
       // ── المقارنة: سطر لكل نسخة (1، 1b، 1c، 1d) ──
       // المنطقة الآمنة، دائرة، مربّع مدوّر، وصغار (96 و64 و48) على الغامق.
-      const w = 1240.0, rowH = 300.0, h = rowH * 4;
+      // ومن بعد A وB: دائرة، مربّع مدوّر، squircle، كبار وفي 48.
+      const w = 1240.0, rowH = 300.0, h = rowH * 6;
       final rows = <List<ui.Image>>[];
       for (final st in [white1, white1b, white1c]) {
         rows.add([
@@ -617,6 +840,16 @@ void main() {
         await preview1d(64, circle: false),
         await preview1d(48, circle: true),
       ]);
+      final goldRows = <List<ui.Image>>[];
+      for (final inner in [false, true]) {
+        void painter(Canvas c) => paintGold(c, inner: inner);
+        goldRows.add([
+          for (final shape in IconShape.values)
+            await previewShape(painter, 180, shape, guide: false),
+          for (final shape in IconShape.values)
+            await previewShape(painter, 48, shape),
+        ]);
+      }
       final sheet = await draw(w, h, (c) {
         c.drawRect(
           const Rect.fromLTWH(0, 0, w / 2, h),
@@ -633,6 +866,25 @@ void main() {
             final y = r * rowH + 40 + (220 - img.height) / 2;
             c.drawImage(img, Offset(xs[i], y), Paint());
           }
+        }
+        const gx = [25.0, 220.0, 415.0, 700.0, 790.0, 880.0];
+        for (var r = 0; r < goldRows.length; r++) {
+          final top = (rows.length + r) * rowH + 40;
+          for (var i = 0; i < 6; i++) {
+            final img = goldRows[r][i];
+            c.drawImage(
+              img,
+              Offset(gx[i], top + (220 - img.height) / 2),
+              Paint(),
+            );
+          }
+          drawLine(
+            c,
+            [(r == 0 ? 'A' : 'B', AppColors.white)],
+            top: top + 70,
+            fontSize: 72,
+            centerX: 1110,
+          );
         }
       });
       await save(sheet, 'docs/design/icons/compare.png');
