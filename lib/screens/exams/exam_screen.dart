@@ -375,11 +375,15 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
               tooltip: 'إغلاق',
               onPressed: () => Navigator.of(context).maybePop(),
             ),
-            title: MixedText(
-              _exam.title,
-              germanStyle: const TextStyle(),
-              style: Theme.of(context).appBarTheme.titleTextStyle
-                  ?.copyWith(fontSize: 16),
+            // يصغر باش يدخل كامل جنب العدّاد، عوض ما يتقصّ.
+            title: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: MixedText(
+                _exam.title,
+                germanStyle: const TextStyle(),
+                style: Theme.of(context).appBarTheme.titleTextStyle
+                    ?.copyWith(fontSize: 16),
+              ),
             ),
             actions: [
               if (_phase == _Phase.running &&

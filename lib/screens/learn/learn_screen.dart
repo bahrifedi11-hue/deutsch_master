@@ -460,28 +460,37 @@ class _LevelExamsCard extends StatelessWidget {
               style: textTheme.bodySmall,
             ),
             const SizedBox(height: 10),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                _Stat(
-                  key: const ValueKey('exams-passed'),
-                  label: 'نجحت في',
-                  value: '${standing.passedCount} / ${standing.available}',
-                ),
-                _Stat(
-                  key: const ValueKey('exams-average'),
-                  label: 'المعدّل',
-                  value: average == null ? '—' : '$average%',
-                  good: average != null && average >= levelAveragePercent,
-                ),
-                if (attemptsLeft != null)
-                  _Stat(
-                    key: const ValueKey('exams-attempts'),
-                    label: 'المحاولات المتبقية',
-                    value: '$attemptsLeft / $maxExamAttempts',
+            // الخانات بنفس العرض والطول، تعبّي البطاقة (موش ملصوقين في جهة).
+            IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                spacing: 8,
+                children: [
+                  Expanded(
+                    child: _Stat(
+                      key: const ValueKey('exams-passed'),
+                      label: 'نجحت في',
+                      value: '${standing.passedCount} / ${standing.available}',
+                    ),
                   ),
-              ],
+                  Expanded(
+                    child: _Stat(
+                      key: const ValueKey('exams-average'),
+                      label: 'المعدّل',
+                      value: average == null ? '—' : '$average%',
+                      good: average != null && average >= levelAveragePercent,
+                    ),
+                  ),
+                  if (attemptsLeft != null)
+                    Expanded(
+                      child: _Stat(
+                        key: const ValueKey('exams-attempts'),
+                        label: 'المحاولات المتبقية',
+                        value: '$attemptsLeft / $maxExamAttempts',
+                      ),
+                    ),
+                ],
+              ),
             ),
           ],
           const SizedBox(height: 10),
@@ -521,6 +530,7 @@ class _Stat extends StatelessWidget {
         borderRadius: AppRadius.tileAll,
       ),
       child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Text(
             value,
@@ -529,7 +539,7 @@ class _Stat extends StatelessWidget {
               color: good ? AppColors.reward : AppColors.textPrimary,
             ),
           ),
-          Text(label, style: textTheme.bodySmall),
+          Text(label, textAlign: TextAlign.center, style: textTheme.bodySmall),
         ],
       ),
     );

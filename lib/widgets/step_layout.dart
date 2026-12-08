@@ -26,9 +26,15 @@ class StepLayout extends StatefulWidget {
 class _StepLayoutState extends State<StepLayout> {
   final _hiddenAbove = ValueNotifier(false);
   final _hiddenBelow = ValueNotifier(false);
+  final _scroll = ScrollController();
+
+  // آخر طول للمنطقة، وهل كان آخر المحتوى ظاهر.
+  double? _lastViewport;
+  bool _sawEnd = true;
 
   @override
   void dispose() {
+    _scroll.dispose();
     _hiddenAbove.dispose();
     _hiddenBelow.dispose();
     super.dispose();
@@ -36,6 +42,21 @@ class _StepLayoutState extends State<StepLayout> {
 
   bool _onMetrics(ScrollMetrics m) {
     if (m.axis != Axis.vertical) return false;
+    // كي المنطقة تصغر (مثلاً التفسير يطلع تحت بعد «تحقّق») والطالب كان
+    // يشوف آخر المحتوى، نسكروليو للآخر باش ما يتغطّاش (الجواب الصحيح).
+    final last = _lastViewport;
+    if (last != null && m.viewportDimension < last - 0.5 && _sawEnd) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!_scroll.hasClients) return;
+        _scroll.animateTo(
+          _scroll.position.maxScrollExtent,
+          duration: const Duration(milliseconds: 250),
+          curve: Curves.easeOut,
+        );
+      });
+    }
+    _lastViewport = m.viewportDimension;
+    _sawEnd = m.extentAfter < 0.5;
     _hiddenAbove.value = m.extentBefore > 0.5;
     _hiddenBelow.value = m.extentAfter > 0.5;
     return false;
@@ -56,6 +77,7 @@ class _StepLayoutState extends State<StepLayout> {
                 child: NotificationListener<ScrollNotification>(
                   onNotification: (n) => _onMetrics(n.metrics),
                   child: ListView(
+                    controller: _scroll,
                     padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
                     children: [
                       Text(

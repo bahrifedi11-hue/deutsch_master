@@ -530,13 +530,17 @@ class _OptionTile extends StatelessWidget {
                     ? GermanText(label, style: style)
                     : MixedText(label, style: style),
               ),
-              if (icon != null)
+              // مسافة بين النصّ والأيقونة: النصّ الألماني يبدا من اليسار، فبلاش
+              // المسافة يلصق في ✓/✗.
+              if (icon != null) ...[
+                const SizedBox(width: 12),
                 Icon(
                   icon,
                   color: state == _OptionState.correct
                       ? AppColors.correct
                       : border,
                 ),
+              ],
             ],
           ),
         ),

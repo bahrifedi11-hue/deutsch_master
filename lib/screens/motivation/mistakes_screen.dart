@@ -40,7 +40,13 @@ class MistakesScreen extends StatelessWidget {
               ),
             )
           : ListView(
-              padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+              // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
+              padding: EdgeInsets.fromLTRB(
+                20,
+                8,
+                20,
+                24 + MediaQuery.paddingOf(context).bottom,
+              ),
               children: [
                 Text(
                   'كل سؤال يخرج من الدفتر بعد إجابتين صحيحتين في يومين '

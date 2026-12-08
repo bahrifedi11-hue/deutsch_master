@@ -33,7 +33,13 @@ class VocabularyScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text('مفردات ${GermanText.isolate(level.code)}')),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+        // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
+        padding: EdgeInsets.fromLTRB(
+          20,
+          8,
+          20,
+          24 + MediaQuery.paddingOf(context).bottom,
+        ),
         children: [
           AppCard(
             tone: CardTone.dark,
