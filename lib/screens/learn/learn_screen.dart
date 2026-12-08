@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../data/course.dart';
 import '../../models/exam.dart';
 import '../../models/lesson.dart';
@@ -93,14 +94,6 @@ class _DeveloperCard extends StatelessWidget {
   }
 }
 
-/// «أسبوع» بالعربية حسب العدد.
-String weeksLabel(int n) => switch (n) {
-  1 => 'أسبوع واحد',
-  2 => 'أسبوعان',
-  >= 3 && <= 10 => '$n أسابيع',
-  _ => '$n أسبوعاً',
-};
-
 class _UnlockedLevel extends StatelessWidget {
   const _UnlockedLevel({required this.level, required this.progress});
 
@@ -164,7 +157,7 @@ class _UnlockedLevel extends StatelessWidget {
                   week <= level.targetWeeks
                       ? 'الأسبوع $week من ${level.targetWeeks}'
                       : 'الأسبوع $week · المدة المقترحة '
-                            '${weeksLabel(level.targetWeeks)}',
+                            '${countOf(level.targetWeeks, Nouns.week)}',
                   key: ValueKey('level-week-${level.code}'),
                   style: textTheme.bodyMedium?.copyWith(
                     color: AppColors.red,
@@ -243,11 +236,13 @@ class _VocabularyTile extends StatelessWidget {
                 Text('المفردات', style: textTheme.titleMedium),
                 Text(
                   'حفظت ${progress.masteredCount(level)} من '
-                  '${level.words.length} كلمة',
+                  '${countOf(level.words.length, Nouns.word, oblique: true)}',
                   style: textTheme.bodyMedium,
                 ),
                 Text(
-                  due == 0 ? 'لا مراجعة اليوم' : 'المراجعة اليومية: $due بطاقة',
+                  due == 0
+                      ? 'لا مراجعة اليوم'
+                      : 'المراجعة اليومية: ${countOf(due, Nouns.card)}',
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.primary,
                     fontWeight: FontWeight.w700,
@@ -299,7 +294,7 @@ class _ReadingsTile extends StatelessWidget {
                 Text('القراءة', style: textTheme.titleMedium),
                 Text(
                   'نجحت في ${progress.passedReadings(level)} من '
-                  '${readings.length} نصاً',
+                  '${countOf(readings.length, Nouns.text, oblique: true)}',
                   style: textTheme.bodyMedium,
                 ),
                 Text(
@@ -456,7 +451,7 @@ class _LevelExamsCard extends StatelessWidget {
               'الامتحان ينجح بـ $levelExamPassPercent% في المجموع '
               'و$examPassPercent% في كل قسم. المستوى ينجح بالنجاح في كل '
               'الامتحانات ومعدّل $levelAveragePercent% على الأقل. لكل امتحان '
-              '$maxExamAttempts محاولات.',
+              '${countOf(maxExamAttempts, Nouns.attempt)}.',
               style: textTheme.bodySmall,
             ),
             const SizedBox(height: 10),

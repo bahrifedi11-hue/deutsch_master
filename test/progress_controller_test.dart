@@ -287,6 +287,24 @@ void main() {
       expect(reloaded.statusOf(a0Introductions), LessonStatus.tomorrow);
     });
 
+    test('يفتح الامتحانات الشاملة قبل ما تكمل الدروس', () async {
+      final c = await makeController();
+      final a0 = Course.levels[0];
+      final a1 = Course.levels[1];
+      expect(c.isLevelExamUnlocked(a0), isFalse);
+      expect(c.canTakeLevelExam(a1.levelExams.first), isFalse);
+
+      c.developerMode = true;
+      expect(c.isLevelExamUnlocked(a0), isTrue);
+      expect(c.isLevelExamUnlocked(a1), isTrue);
+      expect(c.canTakeLevelExam(a1.levelExams.first), isTrue);
+      // الرئيسية ما تقترحش امتحان دروسو ما كملتش.
+      expect(c.pendingLevelExam, isNull);
+
+      c.developerMode = false;
+      expect(c.isLevelExamUnlocked(a0), isFalse);
+    });
+
     test('وضع المطوّر يفوّت الحدّ', () async {
       final c = await makeController();
       await completeLesson(c, a0Alphabet);

@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../models/exam.dart';
 import '../../models/study_plan.dart';
 import '../../state/progress_controller.dart';
@@ -261,7 +262,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           _ChoiceTile(
             key: ValueKey('minutes-$m'),
             icon: Icons.timer_outlined,
-            label: '$m دقيقة',
+            label: countOf(m, Nouns.minute),
             subtitle: switch (m) {
               10 => 'خفيف',
               20 => 'متوسّط',

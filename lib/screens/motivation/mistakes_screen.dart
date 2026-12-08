@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../models/motivation.dart';
 import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
@@ -80,7 +81,7 @@ class MistakesScreen extends StatelessWidget {
                             'درس',
                       ),
                       subtitle: Text(
-                        '${e.value.length} سؤال · '
+                        '${countOf(e.value.length, Nouns.question)} · '
                         '${e.value.where((m) => m.correctDays.isNotEmpty).length}'
                         ' في الطريق للخروج',
                       ),

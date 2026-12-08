@@ -1,3 +1,5 @@
+import '../../l10n/arabic_count.dart';
+
 import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
@@ -160,7 +162,7 @@ class _QuizScreenState extends State<QuizScreen> {
           Text(title, style: textTheme.headlineSmall),
           const SizedBox(height: 10),
           Text(
-            '$total أسئلة بدون تفسير أثناء الاختبار.\n'
+            '${countOf(total, Nouns.question)} بدون تفسير أثناء الاختبار.\n'
             'تحتاج إلى ${_part.passPercent}% على الأقل ($needed من $total).',
             textAlign: TextAlign.center,
             style: textTheme.bodyLarge?.copyWith(height: 1.6),
@@ -233,7 +235,7 @@ class _QuizResultView extends StatelessWidget {
     } else if (track.supportPending) {
       message =
           'تحتاج إلى ${part.passPercent}% على الأقل. بقيت لك '
-          '${track.attemptsLeft} من $maxAttempts محاولات. قبل المحاولة '
+          '${track.attemptsLeft} من ${countOf(maxAttempts, Nouns.attempt, oblique: true)}. قبل المحاولة '
           'التالية، أكمل تمارين الدعم على ما أخطأت فيه.';
       buttons = [
         StepButton(
@@ -246,9 +248,9 @@ class _QuizResultView extends StatelessWidget {
     } else {
       message = part == LessonPart.grammar
           ? 'استنفدت المحاولات الثلاث. أعد الشرح والتمارين، وستحصل على '
-                '$maxAttempts محاولات جديدة.'
+                '${countOf(maxAttempts, Nouns.attempt, oblique: true)} جديدة.'
           : 'استنفدت المحاولات الثلاث. أعد كلمات الدرس وتمارينها، وستحصل '
-                'على $maxAttempts محاولات جديدة.';
+                'على ${countOf(maxAttempts, Nouns.attempt, oblique: true)} جديدة.';
       buttons = [
         StepButton(
           label: part == LessonPart.grammar ? 'أعد الدرس' : 'أعد كلمات الدرس',
@@ -287,7 +289,7 @@ class _QuizResultView extends StatelessWidget {
             ),
           ),
           Text(
-            '${result.correct} إجابات صحيحة من ${result.total}',
+            '${countOf(result.correct, Nouns.correctAnswer)} من ${result.total}',
             style: textTheme.titleMedium,
           ),
           const SizedBox(height: 20),

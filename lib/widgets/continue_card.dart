@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../l10n/arabic_count.dart';
 import '../models/exam.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_colors.dart';
@@ -102,7 +103,8 @@ class ContinueCard extends StatelessWidget {
             AppProgressBar(value: next.levelProgress, onDark: true),
             const SizedBox(height: 8),
             Text(
-              'أكملت ${next.completedInLevel} من ${next.totalInLevel} دروس',
+              'أكملت ${next.completedInLevel} من '
+              '${countOf(next.totalInLevel, Nouns.lesson, oblique: true)}',
               style: textTheme.bodySmall?.copyWith(color: muted),
             ),
             const SizedBox(height: 16),

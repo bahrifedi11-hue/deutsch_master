@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../data/course.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -47,7 +48,7 @@ class VocabularyScreen extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(
-                  'حفظت $mastered من $total كلمة',
+                  'حفظت $mastered من ${countOf(total, Nouns.word, oblique: true)}',
                   key: const ValueKey('vocab-mastered'),
                   style: textTheme.titleLarge?.copyWith(
                     color: AppColors.rewardOnDark,
@@ -55,7 +56,7 @@ class VocabularyScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  'تعلّمت ${learned.length} كلمة في الدروس. الكلمة تُحسب '
+                  'تعلّمت ${countOf(learned.length, Nouns.word, oblique: true)} في الدروس. الكلمة تُحسب '
                   'محفوظة بعد أن تتذكّرها في المراجعة ثلاث مرات متتالية.',
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.onDarkMuted,
@@ -76,7 +77,7 @@ class VocabularyScreen extends StatelessWidget {
                   label: Text(
                     due.isEmpty
                         ? 'لا مراجعة اليوم'
-                        : 'المراجعة اليومية · ${due.length} بطاقة',
+                        : 'المراجعة اليومية · ${countOf(due.length, Nouns.card)}',
                   ),
                 ),
               ],

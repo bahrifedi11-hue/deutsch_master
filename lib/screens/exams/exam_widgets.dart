@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../models/exam.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
@@ -10,9 +11,9 @@ import '../../widgets/german_text.dart';
 String examDurationLabel(Duration d) {
   final minutes = d.inMinutes;
   final seconds = d.inSeconds % 60;
-  if (seconds == 0) return '$minutes دقيقة';
-  if (minutes == 0) return '$seconds ثانية';
-  return '$minutes دقيقة و$seconds ثانية';
+  if (seconds == 0) return countOf(minutes, Nouns.minute);
+  if (minutes == 0) return countOf(seconds, Nouns.second);
+  return '${countOf(minutes, Nouns.minute)} و${countOf(seconds, Nouns.second)}';
 }
 
 /// عنوان جزء من القسم (مثلاً «Teil 1») مع التعليمات بالعربية.
@@ -376,7 +377,7 @@ class WritingTaskView extends StatelessWidget {
             final reached = count >= task.targetWords;
             return Text(
               'عدد الكلمات: $count (المطلوب نحو '
-              '${task.targetWords} كلمة)',
+              '${countOf(task.targetWords, Nouns.word)})',
               style: textTheme.bodySmall?.copyWith(
                 color: reached ? AppColors.reward : null,
                 fontWeight: reached ? FontWeight.w700 : null,

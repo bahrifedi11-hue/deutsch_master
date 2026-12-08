@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../data/lesson_exercises.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
@@ -190,7 +191,7 @@ class _PartCard extends StatelessWidget {
           : 'يُفتح بعد كلمات الدرس وتمارينها';
     } else {
       quizLabel =
-          '$quizCount أسئلة · النجاح بـ ${part.passPercent}% · المحاولات '
+          '${countOf(quizCount, Nouns.question)} · النجاح بـ ${part.passPercent}% · المحاولات '
           'المتبقية: ${track.attemptsLeft} من $maxAttempts';
     }
 
@@ -202,7 +203,7 @@ class _PartCard extends StatelessWidget {
           Text(
             grammar
                 ? '1. القواعد'
-                : '2. المفردات (${lesson.words.length} كلمة)',
+                : '2. المفردات (${countOf(lesson.words.length, Nouns.word)})',
             style: textTheme.titleLarge?.copyWith(
               color: open ? null : AppColors.locked,
             ),
@@ -216,16 +217,16 @@ class _PartCard extends StatelessWidget {
               background: AppColors.wrongSoft,
               text: grammar
                   ? 'استنفدت المحاولات الثلاث. أعد الشرح والتمارين لتحصل على '
-                        '$maxAttempts محاولات جديدة.'
+                        '${countOf(maxAttempts, Nouns.attempt, oblique: true)} جديدة.'
                   : 'استنفدت المحاولات الثلاث. أعد كلمات الدرس لتحصل على '
-                        '$maxAttempts محاولات جديدة.',
+                        '${countOf(maxAttempts, Nouns.attempt, oblique: true)} جديدة.',
             ),
           _StageTile(
             key: ValueKey('stage-$name-study'),
             icon: grammar ? Icons.menu_book_outlined : Icons.translate,
             title: grammar ? 'الشرح والتمارين' : 'كلمات الدرس وتمارينها',
             subtitle: grammar
-                ? 'شرح وأمثلة، ثم ${lesson.exercises.length} تمارين مع '
+                ? 'شرح وأمثلة، ثم ${countOf(lesson.exercises.length, Nouns.exercise)} مع '
                       'التفسير بعد كل إجابة'
                 : 'الكلمات بالصوت والمثال، ثم تمارين مع التفسير',
             done: track.studied || track.passed,

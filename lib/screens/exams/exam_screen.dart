@@ -1,3 +1,5 @@
+import '../../l10n/arabic_count.dart';
+
 import 'dart:async';
 import 'dart:math';
 
@@ -432,9 +434,9 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
         'تنجح في المستوى إذا نجحت في كل الامتحانات الشاملة بمعدّل '
             '$levelAveragePercent% على الأقل. عندها يُفتح '
             'المستوى التالي في «تعلّم» و«امتحانات».',
-        'لكل امتحان $maxExamAttempts محاولات. بعد $maxExamAttempts محاولات '
-            'غير ناجحة تعود إلى الدروس التي أخطأت فيها، ثم تحصل على '
-            '$maxExamAttempts محاولات جديدة.',
+        'لكل امتحان ${countOf(maxExamAttempts, Nouns.attempt)}. بعد '
+            '${countOf(maxExamAttempts, Nouns.attempt)} غير ناجحة تعود إلى الدروس التي أخطأت فيها، ثم تحصل على '
+            '${countOf(maxExamAttempts, Nouns.attempt, oblique: true)} جديدة.',
       ] else
         'تنجح إذا حصلت على $examPassPercent% على الأقل في كل قسم يُصحَّح.',
       if (sections.any((s) => s is WritingSection))
@@ -582,8 +584,8 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     }
 
     final count = switch (s) {
-      WritingSection(:final tasks) => '${tasks.length} مهام كتابة',
-      _ => '${s.questions.length} أسئلة',
+      WritingSection(:final tasks) => countOf(tasks.length, Nouns.writingTask),
+      _ => countOf(s.questions.length, Nouns.question),
     };
     return StepLayout(
       key: ValueKey('intro-$_sectionIndex'),
@@ -609,7 +611,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
           if (s is ListeningSection) ...[
             Text(
               'اضغط «استمع» لتسمع التسجيل بصوت ألماني. يمكنك سماع كل تسجيل '
-              '${s.maxPlays == 2 ? 'مرتين' : '${s.maxPlays} مرات'} فقط.',
+              '${countOf(s.maxPlays, Nouns.time, oblique: true)} فقط.',
               textAlign: TextAlign.center,
               style: textTheme.bodyMedium,
             ),
@@ -732,8 +734,9 @@ class _SectionSummaryRow extends StatelessWidget {
     final detail = switch (s) {
       SpeakingSection() => 'قريباً',
       WritingSection(:final tasks) =>
-        '${examDurationLabel(s.timeLimit)} · ${tasks.length} مهام · بدون تصحيح',
-      _ => '${examDurationLabel(s.timeLimit)} · ${s.questions.length} نقاط',
+        '${examDurationLabel(s.timeLimit)} · ${countOf(tasks.length, Nouns.task)} · بدون تصحيح',
+      _ =>
+        '${examDurationLabel(s.timeLimit)} · ${countOf(s.questions.length, Nouns.point)}',
     };
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 6),

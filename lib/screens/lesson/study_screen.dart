@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../data/lesson_exercises.dart';
 import '../../models/exercise.dart';
 import '../../models/lesson.dart';
@@ -215,7 +216,7 @@ class _StudyScreenState extends State<StudyScreen> {
           ),
           _WordsStep(:final words) => StepLayout(
             key: ValueKey('study-$_index'),
-            header: 'كلمات الدرس · ${words.length} كلمة',
+            header: 'كلمات الدرس · ${countOf(words.length, Nouns.word)}',
             bottom: StepButton(
               label: _isLast ? buttonLabel : 'ابدأ التمارين',
               onPressed: _next,

@@ -317,10 +317,10 @@ void main() {
     });
 
     test('عرض المدّة', () {
-      expect(examDurationLabel(const Duration(minutes: 8)), '8 دقيقة');
+      expect(examDurationLabel(const Duration(minutes: 8)), '8 دقائق');
       expect(
         examDurationLabel(const Duration(minutes: 5, seconds: 7)),
-        '5 دقيقة و7 ثانية',
+        '5 دقائق و7 ثوانٍ',
       );
       expect(examDurationLabel(const Duration(seconds: 40)), '40 ثانية');
     });

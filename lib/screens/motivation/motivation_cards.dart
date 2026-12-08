@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../models/day.dart';
 import '../../models/motivation.dart';
 import '../../state/progress_controller.dart';
@@ -39,7 +40,7 @@ class MotivationBar extends StatelessWidget {
               label: streak == 0
                   ? 'ابدأ سلسلتك اليوم'
                   : progress.activeToday
-                  ? 'أيام متتالية'
+                  ? countedForm(streak, Nouns.consecutiveDay)
                   : 'تعلّم اليوم حتى لا تنقطع',
             ),
           ),
@@ -376,7 +377,9 @@ class MistakesTile extends StatelessWidget {
       child: CardTitle(
         icon: Icons.edit_note,
         title: 'دفتر الأخطاء',
-        subtitle: count == 0 ? 'لا توجد أخطاء الآن' : '$count سؤالاً للمراجعة',
+        subtitle: count == 0
+            ? 'لا توجد أخطاء الآن'
+            : '${countOf(count, Nouns.question)} للمراجعة',
         trailing: const Icon(Icons.chevron_right),
       ),
     );

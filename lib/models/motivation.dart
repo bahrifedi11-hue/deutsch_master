@@ -2,6 +2,8 @@
 /// وخطة التذكيرات. كل شي هنا حسابات بلا واجهة، والحفظ في `ProgressStore`.
 library;
 
+import '../l10n/arabic_count.dart';
+
 import 'dart:math';
 
 import 'day.dart';
@@ -527,7 +529,8 @@ List<PlannedReminder> planReminders({
             id: d * 3 + 2,
             at: at,
             title: 'سلسلتك في خطر',
-            body: 'تعلّمت $streak أيام متتالية. $waiting حتى لا تنقطع السلسلة.',
+            body:
+                'تعلّمت ${countOf(streak, Nouns.consecutiveDay, oblique: true)}. $waiting حتى لا تنقطع السلسلة.',
           ),
         );
       }

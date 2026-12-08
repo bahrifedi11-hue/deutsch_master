@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../data/course.dart';
 import '../../models/reading.dart';
 import '../../state/progress_controller.dart';
@@ -46,7 +47,7 @@ class ReadingListScreen extends StatelessWidget {
               children: [
                 Text(
                   'نجحت في ${progress.passedReadings(level)} من '
-                  '${readings.length} نصاً',
+                  '${countOf(readings.length, Nouns.text, oblique: true)}',
                   key: const ValueKey('readings-passed'),
                   style: textTheme.titleLarge,
                 ),
@@ -101,7 +102,7 @@ class _ReadingTile extends StatelessWidget {
           ? 'مقفل'
           : 'يُفتح بعد الدرس ${progress.lessonNumber(lesson)}';
     } else if (result == null) {
-      status = '${passage.wordCount} كلمة';
+      status = countOf(passage.wordCount, Nouns.word);
     } else {
       final aloud = result.readAloudSkipped
           ? 'القراءة بالصوت: تُجووزت'

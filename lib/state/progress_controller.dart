@@ -1,3 +1,5 @@
+import '../l10n/arabic_count.dart';
+
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
@@ -484,9 +486,11 @@ class ProgressController extends ChangeNotifier {
 
   // ── الامتحانات الشاملة ────────────────────────────────────────────────
 
-  /// الامتحانات الشاملة تتفتح كي يكمّل الطالب كل دروس المستوى.
+  /// الامتحانات الشاملة تتفتح كي يكمّل الطالب كل دروس المستوى. في وضع
+  /// المطوّر تتفتح امتحانات كل المستويات حتى قبل الدروس.
   bool isLevelExamUnlocked(LevelDefinition level) =>
-      level.levelExams.isNotEmpty && _isLevelComplete(level);
+      level.levelExams.isNotEmpty &&
+      (_developerMode || _isLevelComplete(level));
 
   /// نجح في المستوى [code] (ما يتنحّاش بمحاولة أضعف من بعد).
   bool isLevelPassed(String code) {
@@ -557,7 +561,13 @@ class ProgressController extends ChangeNotifier {
   /// الامتحان الشامل اللي يستنّى الطالب: دروسو كملت وما نجحش في المستوى بعد.
   LevelExam? get pendingLevelExam {
     for (final level in _levels) {
-      if (!isLevelExamUnlocked(level) || isLevelPassed(level.code)) continue;
+      // بالقواعد العادية، حتى في وضع المطوّر: الرئيسية ما تقترحش امتحان
+      // دروسو ما كملتش.
+      if (level.levelExams.isEmpty ||
+          !_isLevelComplete(level) ||
+          isLevelPassed(level.code)) {
+        continue;
+      }
       final open = level.levelExams.where(canTakeLevelExam).toList();
       final notPassed = open.where((e) => !isExamPassed(e)).firstOrNull;
       if (notPassed != null) return notPassed;
@@ -961,9 +971,9 @@ class ProgressController extends ChangeNotifier {
     for (var i = 0; i < _levels.length; i++) {
       if (_isLevelUnlocked(i)) cards += dueWords(_levels[i]).length;
     }
-    if (cards > 0) return 'لديك $cards بطاقة للمراجعة.';
+    if (cards > 0) return 'لديك ${countOf(cards, Nouns.card)} للمراجعة.';
     if (_mistakes.isNotEmpty) {
-      return 'في دفتر الأخطاء ${_mistakes.length} سؤالاً للمراجعة.';
+      return 'في دفتر الأخطاء ${countOf(_mistakes.length, Nouns.question)} للمراجعة.';
     }
     return 'راجع كلماتك أو اقرأ نصاً.';
   }

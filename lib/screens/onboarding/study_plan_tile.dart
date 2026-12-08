@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../state/progress_controller.dart';
 import '../../widgets/app_card.dart';
 import 'onboarding_screen.dart';
@@ -24,7 +25,7 @@ class StudyPlanTile extends StatelessWidget {
           else ...[
             Text('الهدف: ${plan.goalLabel}', style: textTheme.bodyMedium),
             Text(
-              'كل يوم: ${plan.dailyMinutes} دقيقة',
+              'كل يوم: ${countOf(plan.dailyMinutes, Nouns.minute)}',
               style: textTheme.bodyMedium,
             ),
             Text('الأيام: ${plan.daysLabel}', style: textTheme.bodyMedium),

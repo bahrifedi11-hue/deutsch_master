@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../models/exam.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -295,11 +296,12 @@ class _Guidance extends StatelessWidget {
             '($levelAveragePercent%). يمكنك إعادته لرفع معدّلك.',
       LevelExamGuidance.failed when review.isNotEmpty =>
         'استنفدت المحاولات الثلاث. راجع هذه الدروس (الشرح والتمارين '
-            'والاختبارين)، ثم تحصل على $maxExamAttempts محاولات جديدة:',
+            'والاختبارين)، ثم تحصل على '
+            '${countOf(maxExamAttempts, Nouns.attempt, oblique: true)} جديدة:',
       LevelExamGuidance.failed =>
         'تحتاج إلى $levelExamPassPercent% على الأقل في المجموع '
             'و$examPassPercent% في كل قسم. بقيت لك $left من '
-            '$maxExamAttempts محاولات.',
+            '${countOf(maxExamAttempts, Nouns.attempt, oblique: true)}.',
     };
 
     return Column(
@@ -338,7 +340,7 @@ class _Guidance extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             'في مستوى $code: نجحت في ${standing.passedCount} من '
-            '${standing.available} امتحانات جاهزة، والمعدّل '
+            '${countOf(standing.available, Nouns.readyExam, oblique: true)}، والمعدّل '
             '${standing.average ?? 0}% (المطلوب $levelAveragePercent%).',
             key: const ValueKey('level-standing'),
             style: textTheme.bodyMedium,

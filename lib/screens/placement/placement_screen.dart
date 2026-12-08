@@ -1,3 +1,5 @@
+import '../../l10n/arabic_count.dart';
+
 import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
@@ -166,7 +168,8 @@ class _PlacementScreenState extends State<PlacementScreen> {
           ),
           const SizedBox(height: 12),
           Text(
-            'هل تعرف شيئاً من الألمانية؟ أجب عن $placementQuestionCount سؤالاً '
+            'هل تعرف شيئاً من الألمانية؟ أجب عن '
+            '${countOf(placementQuestionCount, Nouns.question, oblique: true)} '
             'في القواعد والمفردات والقراءة والاستماع (نحو 20 دقيقة).',
             style: textTheme.bodyLarge,
           ),
@@ -181,7 +184,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
           Text(
             'في النهاية تعرف مستواك وتبدأ منه. المستويات التي قبله تبقى '
             'مفتوحة للمراجعة، لكن دروسها لا تُحسب مكتملة. يمكنك إعادة الاختبار '
-            'مرّة كل $placementRetakeDays يوماً.',
+            'مرّة كل ${countOf(placementRetakeDays, Nouns.day, oblique: true)}.',
             style: textTheme.bodyMedium,
           ),
           const SizedBox(height: 10),

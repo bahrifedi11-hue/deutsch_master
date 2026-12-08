@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/arabic_count.dart';
 import '../../data/course.dart';
 import '../../models/word.dart';
 import '../../state/progress_controller.dart';
@@ -212,7 +213,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
           Text(
             total == 0
                 ? 'لا بطاقات للمراجعة اليوم.'
-                : 'تذكّرت $_remembered من $total كلمة.',
+                : 'تذكّرت $_remembered من ${countOf(total, Nouns.word, oblique: true)}.',
             key: const ValueKey('review-summary'),
             textAlign: TextAlign.center,
             style: textTheme.headlineSmall,
