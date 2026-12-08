@@ -17,7 +17,9 @@ abstract final class AppColors {
   static const white = Color(0xFFFFFFFF);
   static const lightGray = Color(0xFFF5F5F5);
   static const neutralGray = Color(0xFFE5E5E5);
-  static const textGray = Color(0xFF777777);
+  /// رمادي النص: أغمق شوية من `#777777` متاع الوثيقة باش التباين مع
+  /// الأبيض يوصل 4.7:1 (المطلوب 4.5:1).
+  static const textGray = Color(0xFF737373);
 
   /// خلفية حمراء فاتحة (النجاح والإكمال، حسب الوثيقة).
   static const redSoft = Color(0xFFFCE8E9);
