@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../widgets/tab_page.dart';
 import '../../state/progress_controller.dart';
 import '../../widgets/continue_card.dart';
 import '../../widgets/level_map.dart';
+import '../../widgets/tab_page.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
 import '../motivation/motivation_cards.dart';
@@ -14,7 +14,6 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final next = progress.nextLesson;
     final exam = progress.pendingLevelExam;
@@ -38,11 +37,13 @@ class HomeScreen extends StatelessWidget {
               ? () => ExamScreen.open(context, exam)
               : null,
         ),
-        const SizedBox(height: 28),
-        Text('خريطة المستويات', style: textTheme.titleLarge),
-        const SizedBox(height: 4),
-        Text('من الصفر حتى C1، خطوة بخطوة', style: textTheme.bodySmall),
-        const SizedBox(height: 12),
+        const SizedBox(height: 32),
+        const SectionHeading(
+          title: 'خريطة المستويات',
+          subtitle: 'من الصفر حتى C1، خطوة بخطوة',
+          icon: Icons.map_outlined,
+        ),
+        const SizedBox(height: 14),
         LevelMap(levels: progress.levels),
       ],
     );

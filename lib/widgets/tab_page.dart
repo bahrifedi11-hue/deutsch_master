@@ -128,3 +128,53 @@ class TabPage extends StatelessWidget {
     );
   }
 }
+
+/// عنوان قسم داخل الصفحة: خط أحمر عمودي في البداية، والعنوان بالأسود،
+/// وأيقونة حمراء، وسطر صغير تحتو.
+class SectionHeading extends StatelessWidget {
+  const SectionHeading({
+    super.key,
+    required this.title,
+    this.subtitle,
+    this.icon,
+  });
+
+  final String title;
+  final String? subtitle;
+  final IconData? icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            Container(
+              width: 4,
+              height: 26,
+              decoration: BoxDecoration(
+                color: AppColors.red,
+                borderRadius: BorderRadius.circular(AppRadius.pill),
+              ),
+            ),
+            const SizedBox(width: 10),
+            Flexible(child: Text(title, style: textTheme.titleLarge)),
+            if (icon != null) ...[
+              const SizedBox(width: 10),
+              Icon(icon, color: AppColors.red, size: 26),
+            ],
+          ],
+        ),
+        if (subtitle != null) ...[
+          const SizedBox(height: 4),
+          Padding(
+            padding: const EdgeInsetsDirectional.only(start: 14),
+            child: Text(subtitle!, style: textTheme.bodySmall),
+          ),
+        ],
+      ],
+    );
+  }
+}

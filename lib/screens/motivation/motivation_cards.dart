@@ -4,6 +4,7 @@ import '../../models/day.dart';
 import '../../models/motivation.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/app_card.dart';
 
 import '../reading/reading_list_screen.dart';
 import '../vocabulary/review_screen.dart';
@@ -14,7 +15,8 @@ String _shortDate(Day day) {
   return '$d/$m';
 }
 
-/// في الرئيسية: السلسلة ونقاط اليوم.
+/// في الرئيسية: السلسلة (بطاقة بيضاء بلهب أحمر) ونقاط اليوم (بطاقة سوداء
+/// بأرقام ذهبية).
 class MotivationBar extends StatelessWidget {
   const MotivationBar({super.key});
 
@@ -22,34 +24,38 @@ class MotivationBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final progress = ProgressScope.of(context);
     final streak = progress.streak;
-    return Row(
-      children: [
-        Expanded(
-          child: _Stat(
-            key: const ValueKey('home-streak'),
-            icon: Icons.local_fire_department,
-            color: progress.activeToday
-                ? AppColors.reward
-                : AppColors.textSecondary,
-            value: '$streak',
-            label: streak == 0
-                ? 'ابدأ سلسلتك اليوم'
-                : progress.activeToday
-                ? 'أيام متتالية'
-                : 'تعلّم اليوم حتى لا تنقطع',
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Expanded(
+            child: _Stat(
+              key: const ValueKey('home-streak'),
+              icon: Icons.local_fire_department,
+              // اللهب يشعل كي يتعلّم اليوم.
+              color: progress.activeToday ? AppColors.red : AppColors.locked,
+              value: '$streak',
+              label: streak == 0
+                  ? 'ابدأ سلسلتك اليوم'
+                  : progress.activeToday
+                  ? 'أيام متتالية'
+                  : 'تعلّم اليوم حتى لا تنقطع',
+            ),
           ),
-        ),
-        const SizedBox(width: 12),
-        Expanded(
-          child: _Stat(
-            key: const ValueKey('home-xp'),
-            icon: Icons.bolt,
-            color: AppColors.primary,
-            value: '${progress.xpToday}',
-            label: 'XP اليوم (من ${Xp.dailyCap}) · المجموع ${progress.totalXp}',
+          const SizedBox(width: 12),
+          Expanded(
+            child: _Stat(
+              key: const ValueKey('home-xp'),
+              icon: Icons.bolt,
+              color: AppColors.rewardOnDark,
+              dark: true,
+              value: '${progress.xpToday}',
+              label:
+                  'XP اليوم (من ${Xp.dailyCap}) · المجموع ${progress.totalXp}',
+            ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }
@@ -61,38 +67,49 @@ class _Stat extends StatelessWidget {
     required this.color,
     required this.value,
     required this.label,
+    this.dark = false,
   });
 
   final IconData icon;
   final Color color;
   final String value;
   final String label;
+  final bool dark;
 
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-        child: Row(
-          children: [
-            Icon(icon, color: color, size: 30),
-            const SizedBox(width: 8),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    value,
-                    textDirection: TextDirection.ltr,
-                    style: textTheme.titleLarge?.copyWith(color: color),
+    return AppCard(
+      tone: dark ? CardTone.dark : CardTone.white,
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+      child: Row(
+        children: [
+          Icon(icon, color: color, size: 34),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  value,
+                  textDirection: TextDirection.ltr,
+                  style: textTheme.headlineSmall?.copyWith(
+                    color: color == AppColors.locked
+                        ? AppColors.textPrimary
+                        : color,
                   ),
-                  Text(label, style: textTheme.bodySmall),
-                ],
-              ),
+                ),
+                Text(
+                  label,
+                  style: textTheme.bodySmall?.copyWith(
+                    color: dark ? AppColors.onDarkMuted : null,
+                  ),
+                ),
+              ],
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }

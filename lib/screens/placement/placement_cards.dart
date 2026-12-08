@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../models/day.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import 'placement_screen.dart';
 
@@ -18,33 +19,41 @@ class PlacementOfferCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
-    return Card(
+    return AppCard(
       key: const ValueKey('placement-offer'),
-      color: AppColors.goldSoft,
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text('هل تعرف شيئاً من الألمانية؟', style: textTheme.titleMedium),
-            const SizedBox(height: 4),
-            Text(
-              'اختبار تحديد المستوى يقترح عليك المستوى المناسب لتبدأ منه.',
-              style: textTheme.bodyMedium,
-            ),
-            const SizedBox(height: 12),
-            FilledButton(
-              key: const ValueKey('placement-offer-start'),
-              onPressed: () => PlacementScreen.open(context),
-              child: const Text('اختبار تحديد المستوى'),
-            ),
-            TextButton(
-              key: const ValueKey('placement-offer-skip'),
-              onPressed: progress.skipPlacement,
-              child: Text('أبدأ من ${GermanText.isolate('A0')}'),
-            ),
-          ],
-        ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              const IconBubble(icon: Icons.quiz_outlined),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Text(
+                  'هل تعرف شيئاً من الألمانية؟',
+                  style: textTheme.titleMedium,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(
+            'اختبار تحديد المستوى يقترح عليك المستوى المناسب لتبدأ منه.',
+            style: textTheme.bodyMedium,
+          ),
+          const SizedBox(height: 12),
+          FilledButton(
+            key: const ValueKey('placement-offer-start'),
+            onPressed: () => PlacementScreen.open(context),
+            child: const Text('اختبار تحديد المستوى'),
+          ),
+          TextButton(
+            key: const ValueKey('placement-offer-skip'),
+            onPressed: progress.skipPlacement,
+            style: TextButton.styleFrom(foregroundColor: AppColors.black),
+            child: Text('أبدأ من ${GermanText.isolate('A0')}'),
+          ),
+        ],
       ),
     );
   }

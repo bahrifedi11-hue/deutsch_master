@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../models/level.dart';
 import '../theme/app_colors.dart';
+import 'app_card.dart';
 
 /// خريطة المستويات: مسار عمودي يربط بين المستويات بالترتيب.
 class LevelMap extends StatelessWidget {
@@ -104,10 +105,11 @@ class _LevelCircle extends StatelessWidget {
             child: CircularProgressIndicator(
               value: unlocked ? level.progress : 0,
               strokeWidth: 4,
-              color: AppColors.primary,
+              color: AppColors.red,
+              // حلقة المستوى ذهبية، والتقدّم فوقها بالأحمر.
               backgroundColor: unlocked
-                  ? AppColors.primarySoft
-                  : AppColors.lockedSurface,
+                  ? AppColors.gold
+                  : AppColors.neutralGray,
             ),
           ),
           Container(
@@ -146,81 +148,67 @@ class _LevelCard extends StatelessWidget {
     final unlocked = level.isUnlocked;
     final mutedColor = unlocked ? null : AppColors.locked;
 
-    return Card(
-      color: unlocked ? AppColors.surface : AppColors.lockedSurface,
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: unlocked ? onTap : null,
-        child: Padding(
-          padding: const EdgeInsets.all(14),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+    return AppCard(
+      tone: unlocked ? CardTone.white : CardTone.locked,
+      onTap: unlocked ? onTap : null,
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
             children: [
-              Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      level.title,
-                      style: textTheme.titleMedium?.copyWith(color: mutedColor),
-                    ),
-                  ),
-                  if (unlocked && !level.awaitingExams)
-                    Text(
-                      '${level.progressPercent}%',
-                      style: textTheme.titleMedium?.copyWith(
-                        color: AppColors.primary,
-                      ),
-                    )
-                  else if (!unlocked)
-                    const Icon(
-                      Icons.lock_outline,
-                      size: 20,
-                      color: AppColors.locked,
-                      semanticLabel: 'مقفل',
-                    ),
-                ],
-              ),
-              const SizedBox(height: 4),
-              Text(
-                level.description,
-                style: textTheme.bodySmall?.copyWith(color: mutedColor),
-              ),
-              const SizedBox(height: 10),
-              ClipRRect(
-                borderRadius: BorderRadius.circular(6),
-                child: LinearProgressIndicator(
-                  // المستوى المقفول ما يورّيش تقدّم، حتى كان دروسو كملت.
-                  value: unlocked ? level.progress : 0,
-                  minHeight: 6,
-                  backgroundColor: unlocked
-                      ? AppColors.primarySoft
-                      : AppColors.divider,
+              Expanded(
+                child: Text(
+                  level.title,
+                  style: textTheme.titleMedium?.copyWith(color: mutedColor),
                 ),
               ),
-              if (level.awaitingExams ||
-                  (!unlocked && level.completedLessons > 0)) ...[
-                const SizedBox(height: 6),
+              if (unlocked && !level.awaitingExams)
                 Text(
-                  level.countsLabel,
-                  style: textTheme.bodySmall?.copyWith(
-                    color: unlocked ? AppColors.primary : AppColors.locked,
-                    fontWeight: unlocked ? FontWeight.w700 : null,
+                  '${level.progressPercent}%',
+                  style: textTheme.titleMedium?.copyWith(
+                    color: AppColors.primary,
                   ),
+                )
+              else if (!unlocked)
+                const Icon(
+                  Icons.lock_outline,
+                  size: 20,
+                  color: AppColors.locked,
+                  semanticLabel: 'مقفل',
                 ),
-              ],
-              if (!unlocked) ...[
-                const SizedBox(height: 6),
-                Text(
-                  'يُفتح بعد النجاح في امتحانات المستوى السابق',
-                  style: textTheme.bodySmall?.copyWith(
-                    color: AppColors.locked,
-                    fontSize: 11,
-                  ),
-                ),
-              ],
             ],
           ),
-        ),
+          const SizedBox(height: 4),
+          Text(
+            level.description,
+            style: textTheme.bodySmall?.copyWith(color: mutedColor),
+          ),
+          const SizedBox(height: 10),
+          // المستوى المقفول ما يورّيش تقدّم، حتى كان دروسو كملت.
+          AppProgressBar(value: unlocked ? level.progress : 0),
+          if (level.awaitingExams ||
+              (!unlocked && level.completedLessons > 0)) ...[
+            const SizedBox(height: 6),
+            Text(
+              level.countsLabel,
+              style: textTheme.bodySmall?.copyWith(
+                color: unlocked ? AppColors.primary : AppColors.locked,
+                fontWeight: unlocked ? FontWeight.w700 : null,
+              ),
+            ),
+          ],
+          if (!unlocked) ...[
+            const SizedBox(height: 6),
+            Text(
+              'يُفتح بعد النجاح في امتحانات المستوى السابق',
+              style: textTheme.bodySmall?.copyWith(
+                color: AppColors.locked,
+                fontSize: 11,
+              ),
+            ),
+          ],
+        ],
       ),
     );
   }
