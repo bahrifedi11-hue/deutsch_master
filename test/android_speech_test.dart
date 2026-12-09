@@ -1,0 +1,200 @@
+import 'dart:async';
+
+import 'package:deutsch_master/services/android_speech.dart';
+import 'package:deutsch_master/services/speech_recognizer.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:speech_to_text/speech_to_text.dart';
+
+import 'helpers.dart';
+
+/// يجمع اللي يرجّعو [SpeechRecognizer.start].
+class Session {
+  final texts = <String>[];
+  final ends = <SpeechEnd>[];
+
+  Future<void> start(SpeechRecognizer r) =>
+      r.start(onText: texts.add, onDone: ends.add);
+}
+
+void main() {
+  test('speech_to_text: de-DE ومن غير onDevice', () {
+    final o = SttRecognizer.listenOptions;
+    expect(SttRecognizer.localeId, 'de-DE');
+    expect(o.localeId, 'de-DE');
+    expect(o.onDevice, isFalse);
+    expect(o.partialResults, isTrue);
+    expect(o.listenMode, ListenMode.dictation);
+  });
+
+  test('الخدمة الافتراضية متاع Google', () {
+    expect(
+      const SpeechInfo(
+        defaultService: 'com.google.android.tts/x.GoogleTTSRecognitionService',
+      ).defaultIsGoogle,
+      isTrue,
+    );
+    expect(
+      const SpeechInfo(defaultService: 'com.miui.voiceassist/x.Service')
+          .defaultIsGoogle,
+      isFalse,
+    );
+    expect(const SpeechInfo().defaultIsGoogle, isTrue);
+  });
+
+  test('الخدمة الافتراضية تخدم: نستعملوها، والنافذة ما تتحلّش', () async {
+    final native = FakeNativeSpeech(dialogText: 'falsch');
+    final stt = FakeRecognizer(transcript: 'Hallo');
+    final r = FallbackRecognizer(native: native, stt: () => stt);
+    expect(await r.initialize(), SpeechStatus.ready);
+    expect(r.engine, 'stream');
+
+    final s = Session();
+    await s.start(r);
+    await r.stop();
+    expect(s.texts, ['Hallo']);
+    expect(s.ends, [SpeechEnd.finished]);
+    expect(native.dialogs, 0);
+  });
+
+  test('الافتراضية موش متاع Google: محرّك تطبيق Google مباشرة', () async {
+    final native = FakeNativeSpeech(
+      defaultService: 'com.miui.voiceassist/x.Service',
+      googleService: true,
+      googleText: 'Guten Tag',
+    );
+    var sttUsed = false;
+    final r = FallbackRecognizer(
+      native: native,
+      stt: () {
+        sttUsed = true;
+        return FakeRecognizer();
+      },
+    );
+    expect(await r.initialize(), SpeechStatus.ready);
+    expect(sttUsed, isFalse);
+
+    final s = Session();
+    await s.start(r);
+    expect(native.googleStarts, 1);
+    expect(s.texts, ['Guten Tag']);
+    expect(s.ends, [SpeechEnd.finished]);
+  });
+
+  test('الافتراضية موش متاع Google وتطبيق Google ناقص: الافتراضية', () async {
+    final native = FakeNativeSpeech(
+      defaultService: 'com.miui.voiceassist/x.Service',
+    );
+    var sttUsed = false;
+    final r = FallbackRecognizer(
+      native: native,
+      stt: () {
+        sttUsed = true;
+        return FakeRecognizer();
+      },
+    );
+    expect(await r.initialize(), SpeechStatus.ready);
+    expect(sttUsed, isTrue);
+  });
+
+  testWidgets('التجهيز ما يجاوبش (Redmi): نافذة Google بالنص الكامل', (
+    tester,
+  ) async {
+    final native = FakeNativeSpeech(dialogText: 'Ich heiße Anna');
+    final r = FallbackRecognizer(native: native, stt: () => SilentRecognizer());
+    SpeechStatus? status;
+    unawaited(r.initialize().then((s) => status = s));
+    await tester.pump(const Duration(seconds: 11));
+    expect(status, SpeechStatus.ready);
+    expect(r.engine, 'dialog');
+
+    final s = Session();
+    unawaited(s.start(r));
+    await tester.pump();
+    expect(native.dialogs, 1);
+    expect(s.texts, ['Ich heiße Anna']);
+    expect(s.ends, [SpeechEnd.complete]);
+  });
+
+  testWidgets('الجلسة توفى من غير حتى كلمة: النافذة، والجلسات الجاية كذلك', (
+    tester,
+  ) async {
+    final native = FakeNativeSpeech(dialogText: 'Danke');
+    final r = FallbackRecognizer(
+      native: native,
+      stt: () => SilentRecognizer(setupHangs: false),
+    );
+    unawaited(r.initialize());
+    await tester.pump();
+    expect(r.engine, 'stream');
+
+    final s = Session();
+    unawaited(s.start(r));
+    await tester.pump(const Duration(seconds: 11));
+    expect(native.dialogs, 1);
+    expect(s.texts, ['Danke']);
+    expect(s.ends, [SpeechEnd.complete]);
+    expect(r.engine, 'dialog');
+
+    unawaited(s.start(r));
+    await tester.pump();
+    expect(native.dialogs, 2);
+  });
+
+  test('الطالب وقّف بيدو: ما تتحلّش النافذة', () async {
+    final native = FakeNativeSpeech(dialogText: 'x');
+    final r = FallbackRecognizer(
+      native: native,
+      stt: () => FakeRecognizer(transcript: ''),
+    );
+    await r.initialize();
+    final s = Session();
+    await s.start(r);
+    await r.stop();
+    expect(native.dialogs, 0);
+    expect(s.ends, [SpeechEnd.finished]);
+  });
+
+  test('النافذة تتسكّر بلا كلام: «ما جا حتى كلام»', () async {
+    final native = FakeNativeSpeech();
+    final r = FallbackRecognizer(
+      native: native,
+      stt: () => FakeRecognizer(status: SpeechStatus.noService),
+    );
+    expect(await r.initialize(), SpeechStatus.ready);
+    final s = Session();
+    await s.start(r);
+    expect(s.texts, isEmpty);
+    expect(s.ends, [SpeechEnd.noResponse]);
+  });
+
+  test('الميكروفون مرفوض ولا ما فماش نافذة: السبب يرجع كيف ما هو', () async {
+    final refused = FallbackRecognizer(
+      native: FakeNativeSpeech(dialogText: 'x'),
+      stt: () => FakeRecognizer(status: SpeechStatus.noPermission),
+    );
+    expect(await refused.initialize(), SpeechStatus.noPermission);
+
+    final noDialog = FallbackRecognizer(
+      native: FakeNativeSpeech(dialogAvailable: false),
+      stt: () => FakeRecognizer(status: SpeechStatus.noService),
+    );
+    expect(await noDialog.initialize(), SpeechStatus.noService);
+  });
+
+  testWidgets('القناة ما تجاوبش: نكمّلو بالافتراضية', (tester) async {
+    final r = FallbackRecognizer(
+      native: _HangingNative(),
+      stt: () => FakeRecognizer(),
+    );
+    SpeechStatus? status;
+    unawaited(r.initialize().then((s) => status = s));
+    await tester.pump(const Duration(seconds: 4));
+    expect(status, SpeechStatus.ready);
+    expect(r.engine, 'stream');
+  });
+}
+
+class _HangingNative extends FakeNativeSpeech {
+  @override
+  Future<SpeechInfo> info() => Completer<SpeechInfo>().future;
+}

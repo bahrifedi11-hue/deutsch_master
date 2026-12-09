@@ -257,6 +257,34 @@ void main() {
       );
       expect(progress.readingResult(passage)!.readAloudSkipped, isTrue);
     });
+
+    testWidgets('الخدمة ما تجاوبش: نافذة Google بالنص، والنتيجة منو', (
+      tester,
+    ) async {
+      final native = useFallbackRecognizer(
+        stt: SilentRecognizer.new,
+        native: FakeNativeSpeech(dialogText: passage.text),
+      );
+      final progress = await pumpReading(tester, passage);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-quiz')));
+      await answerQuiz(tester, passage, wrong: 0);
+      final toAloud = find.byKey(const ValueKey('reading-to-aloud'));
+      await tester.ensureVisible(toAloud);
+      await tester.pumpAndSettle();
+      await tester.tap(toAloud);
+      await tester.pump(const Duration(seconds: 11));
+      await tester.pumpAndSettle();
+      expect(
+        find.byKey(const ValueKey('reading-stt-unavailable')),
+        findsNothing,
+      );
+
+      await tapVisible(tester, find.byKey(const ValueKey('reading-start')));
+      expect(native.dialogs, 1);
+      expect(find.byKey(const ValueKey('reading-colored')), findsOneWidget);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-finish')));
+      expect(progress.readingResult(passage)!.readAloudPercent, 100);
+    });
   });
 
   testWidgets('بطاقة القراءة في «تعلّم» تفتح قائمة النصوص', (tester) async {

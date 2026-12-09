@@ -1,6 +1,9 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:speech_to_text/speech_to_text.dart';
+
+import 'android_speech.dart';
 
 /// حالة التعرّف على الكلام بعد التجهيز.
 enum SpeechStatus {
@@ -27,6 +30,9 @@ enum SpeechEnd {
 
   /// ما جا حتى كلام في [GuardedRecognizer.responseTimeout]: الجلسة وقفت.
   noResponse,
+
+  /// النص الكامل جا مرّة وحدة (نافذة Google): ما نعاودوش نسمعو.
+  complete,
 }
 
 /// يسمع الطالب ويكتب اللي قالو بالألماني. مفصول على speech_to_text باش
@@ -50,7 +56,9 @@ abstract class SpeechRecognizer {
 SpeechRecognizer Function() createSpeechRecognizer = defaultSpeechRecognizer;
 
 SpeechRecognizer defaultSpeechRecognizer() =>
-    GuardedRecognizer(SttRecognizer());
+    defaultTargetPlatform == TargetPlatform.android
+    ? FallbackRecognizer(native: MethodChannelSpeech(), stt: SttRecognizer.new)
+    : GuardedRecognizer(SttRecognizer());
 
 /// يحطّ حدود وقت على أي [SpeechRecognizer]، باش الشاشة ما تقعدش تستنّى
 /// للأبد كي خدمة الهاتف ما تجاوبش (صار في Redmi بـ Android 15).
@@ -122,10 +130,28 @@ class GuardedRecognizer implements SpeechRecognizer {
   }
 }
 
-/// التعرّف على الكلام في الهاتف (speech_to_text).
+/// التعرّف على الكلام في الهاتف (speech_to_text)، بالخدمة الافتراضية.
+///
+/// ما نسألوش على قائمة اللغات (`locales()`): في Android 13+ كي الهاتف ما
+/// عندوش تعرّف «على الجهاز»، speech_to_text 7.5 ما يرجّع حتى جواب، والتجهيز
+/// يقعد يستنّى (صار في Redmi بـ Android 15). نطلبو الألماني `de-DE` مباشرة،
+/// من غير `onDevice`.
 class SttRecognizer implements SpeechRecognizer {
+  /// اللغة اللي نطلبوها ديما.
+  static const localeId = 'de-DE';
+
+  /// خيارات الاستماع: الألماني، بالنتائج الجزئية، ومن غير onDevice.
+  static SpeechListenOptions get listenOptions => SpeechListenOptions(
+    localeId: localeId,
+    onDevice: false,
+    partialResults: true,
+    cancelOnError: true,
+    listenMode: ListenMode.dictation,
+    pauseFor: const Duration(seconds: 5),
+    listenFor: const Duration(minutes: 5),
+  );
+
   final _stt = SpeechToText();
-  String? _locale;
   void Function(SpeechEnd end)? _onDone;
 
   void _finish() {
@@ -150,23 +176,6 @@ class SttRecognizer implements SpeechRecognizer {
           ? SpeechStatus.noService
           : SpeechStatus.noPermission;
     }
-    final locales = await _stt.locales();
-    if (locales.isEmpty) {
-      // بعض الخدمات ما تعطيش قائمة اللغات: نجرّبو الألماني، وكان ما خدمش
-      // حدّ الاستماع يوقّف ويورّي رسالة.
-      _locale = 'de_DE';
-      return SpeechStatus.ready;
-    }
-    final german = locales
-        .where((l) => l.localeId.toLowerCase().startsWith('de'))
-        .toList();
-    if (german.isEmpty) return SpeechStatus.noGerman;
-    _locale = german
-        .firstWhere(
-          (l) => l.localeId.replaceAll('-', '_') == 'de_DE',
-          orElse: () => german.first,
-        )
-        .localeId;
     return SpeechStatus.ready;
   }
 
@@ -179,14 +188,7 @@ class SttRecognizer implements SpeechRecognizer {
     try {
       await _stt.listen(
         onResult: (r) => onText(r.recognizedWords),
-        listenOptions: SpeechListenOptions(
-          localeId: _locale,
-          partialResults: true,
-          cancelOnError: true,
-          listenMode: ListenMode.dictation,
-          pauseFor: const Duration(seconds: 5),
-          listenFor: const Duration(minutes: 5),
-        ),
+        listenOptions: listenOptions,
       );
     } on Object {
       _finish();

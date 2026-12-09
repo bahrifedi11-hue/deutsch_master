@@ -127,6 +127,11 @@ class _ReadingScreenState extends State<ReadingScreen> {
       },
       onDone: (end) {
         if (!mounted || !_listening) return;
+        if (end == SpeechEnd.complete) {
+          // نافذة Google رجّعت النص الكامل: نصحّحو بيه.
+          _stopListening();
+          return;
+        }
         if (end == SpeechEnd.noResponse) {
           // ما جا حتى كلام في الوقت: كان ما سمعنا شي، نورّيو رسالة؛ وإلا
           // نكمّلو باللي سمعناه كأنو ضغط «انتهيت».

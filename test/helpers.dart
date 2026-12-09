@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
+import 'package:deutsch_master/services/android_speech.dart';
 import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/services/speech_recognizer.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
@@ -258,4 +259,62 @@ Future<void> completeLessonFromHub(WidgetTester tester) async {
   await tapStage(tester, 'stage-vocabulary-quiz');
   await runQuiz(tester, correct: 99);
   await tapVisible(tester, find.text('رجوع إلى الدرس'));
+}
+
+/// [NativeSpeech] وهمي: [dialogText] هو اللي ترجّعو نافذة Google.
+class FakeNativeSpeech implements NativeSpeech {
+  FakeNativeSpeech({
+    this.defaultService = 'com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService',
+    this.googleService = false,
+    this.dialogAvailable = true,
+    this.dialogText,
+    this.googleText = '',
+  });
+
+  String? defaultService;
+  bool googleService;
+  bool dialogAvailable;
+  String? dialogText;
+  String googleText;
+  int dialogs = 0;
+  int googleStarts = 0;
+
+  @override
+  Future<SpeechInfo> info() async => SpeechInfo(
+    defaultService: defaultService,
+    googleService: googleService,
+    dialog: dialogAvailable,
+  );
+
+  @override
+  Future<bool> startGoogle({
+    required void Function(String text) onText,
+    required void Function() onEnd,
+  }) async {
+    if (!googleService) return false;
+    googleStarts++;
+    onText(googleText);
+    onEnd();
+    return true;
+  }
+
+  @override
+  Future<void> stopGoogle() async {}
+
+  @override
+  Future<String?> dialog() async {
+    dialogs++;
+    return dialogText;
+  }
+}
+
+/// يحطّ [FallbackRecognizer] بخدمة [stt] و[native] وهميين.
+FakeNativeSpeech useFallbackRecognizer({
+  required SpeechRecognizer Function() stt,
+  FakeNativeSpeech? native,
+}) {
+  final fake = native ?? FakeNativeSpeech();
+  createSpeechRecognizer = () => FallbackRecognizer(native: fake, stt: stt);
+  addTearDown(() => createSpeechRecognizer = defaultSpeechRecognizer);
+  return fake;
 }

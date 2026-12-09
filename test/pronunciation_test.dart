@@ -175,6 +175,29 @@ void main() {
     });
   });
 
+  testWidgets('الخدمة ما تجاوبش (Redmi): نافذة Google، والنسبة من النص', (
+    tester,
+  ) async {
+    final native = useFallbackRecognizer(
+      stt: SilentRecognizer.new,
+      native: FakeNativeSpeech(dialogText: word.display),
+    );
+    await pumpHost(tester, PronunciationSheet(word: word), settle: false);
+    await tester.pump(const Duration(seconds: 11));
+    await tester.pumpAndSettle();
+    expect(
+      find.byKey(const ValueKey('pronunciation-unavailable')),
+      findsNothing,
+    );
+
+    await tapVisible(
+      tester,
+      find.byKey(const ValueKey('pronunciation-record')),
+    );
+    expect(native.dialogs, 1);
+    expect(find.textContaining('ممتاز! النطق 100%'), findsOneWidget);
+  });
+
   test('الكلام يجي قبل 10 ثواني: الحدّ ما يوقّفش الاستماع', () async {
     final ends = <SpeechEnd>[];
     final fake = FakeRecognizer(transcript: 'Hallo');

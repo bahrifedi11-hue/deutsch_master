@@ -74,6 +74,7 @@
 - **صورة الكلمة** (`WordImage`): للأسماء برك، وتتعرض كان عندها رابط برك (`WordImage.urlFor`، توّا null للكل؛ الصور تجي من بعد من السيرفر). الكلمات الأخرى تقعد بجملة المثال.
 - التعرّف على الكلام يتصنع بـ`createSpeechRecognizer` (القراءة والنطق)؛ في التستات `useFakeRecognizer` في `test/helpers.dart`.
 - **حدود الوقت** (`GuardedRecognizer` حول `SttRecognizer`): التجهيز 10 ثواني على الأكثر، والاستماع يوقف كان ما جا حتى كلام في 10 ثواني (صار في Redmi بـ Android 15: الشاشة تقعد تدور). `initialize` يرجّع السبب (`SpeechStatus`: الإذن، ما فماش خدمة، الألماني ناقص، ما تجاوبش)، و`SpeechProblemCard` (`lib/widgets/speech_problem.dart`) يورّي شنوّة يعمل الطالب مع «حاول مرّة أخرى» والتجاوز. في التستات `useSilentRecognizer` (خدمة ما تجاوبش). الـ`queries` متاع `RecognitionService` في `AndroidManifest.xml` (Android 11+).
+- **Android** (`FallbackRecognizer` في `lib/services/android_speech.dart`، والكود الأصلي `SpeechBridge.kt` على القناة `deutsch_master/speech`): speech_to_text بـ`de-DE` ومن غير `onDevice`، وما نسألوش `locales()` (في Android 13+ بلا تعرّف على الجهاز ما يرجّع حتى جواب: هذا سبب Redmi). كان الخدمة الافتراضية موش متاع Google وتطبيق Google (`com.google.android.googlequicksearchbox`) موجود، نستعملو محرّكو مباشرة. كان التجهيز ما جاوبش ولا الجلسة توفات من غير حتى كلمة: نافذة Google العادية (`ACTION_RECOGNIZE_SPEECH`)، والنص اللي ترجّعو يتصحّح (`SpeechEnd.complete`). في التستات `useFallbackRecognizer` و`FakeNativeSpeech`.
 
 ### القراءة
 
