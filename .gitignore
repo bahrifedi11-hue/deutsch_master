@@ -50,3 +50,6 @@ app.*.map.json
 # مفتاح الرفع لـ Google Play (ما يدخلش لـ git، حتى من android/.gitignore).
 android/key.properties
 android/upload-keystore.jks
+
+# ملفات Kotlin المؤقتة (جلسات المترجم).
+android/.kotlin/
