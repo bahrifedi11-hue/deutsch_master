@@ -1,8 +1,10 @@
 import 'dart:async';
 
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../models/reading.dart';
+import '../../services/android_speech.dart';
 import '../../services/mistake_explainer.dart';
 import '../../services/read_aloud.dart';
 import '../../services/screen_guard.dart';
@@ -62,6 +64,10 @@ class _ReadingScreenState extends State<ReadingScreen> {
 
   /// التسجيل وقف قبل آخر النص: يكمّل من أوّل كلمة ما تسمعتش.
   bool _paused = false;
+
+  /// الميكروفون يسمع بالحق في الجلسة الحالية («اقرأ الآن»). بين جلسة
+  /// وجلسة المحرّك يتعاود يبدا، والكلام في الوقت هاذاك يضيع.
+  bool _micReady = false;
 
   /// القراءة جملة بجملة (null قبل ما يبدا).
   SentenceReading? _reading;
@@ -146,12 +152,30 @@ class _ReadingScreenState extends State<ReadingScreen> {
     await _listenSession();
   }
 
+  /// الميكروفون جاهز: الإشارة «اقرأ الآن» (لون واهتزاز خفيف).
+  void _markReady() {
+    if (!mounted || !_listening || _micReady) return;
+    setState(() => _micReady = true);
+    unawaited(HapticFeedback.mediumImpact());
+  }
+
+  /// نافذة Google مفتوحة (الحل البديل): هي اللي تسمع.
+  bool get _inDialog => switch (_recognizer) {
+    FallbackRecognizer(engine: 'dialog') => true,
+    _ => false,
+  };
+
   Future<void> _listenSession() async {
     var heard = false;
+    if (mounted) setState(() => _micReady = false);
     await _recognizer!.start(
+      onReady: _markReady,
       onText: (text) {
         if (!mounted || !_listening) return;
-        if (text.trim().isNotEmpty) heard = true;
+        if (text.trim().isNotEmpty) {
+          heard = true;
+          _markReady();
+        }
         setState(() => _reading!.hear(text));
         if (_reading!.done) _complete();
       },
@@ -438,7 +462,10 @@ class _ReadingScreenState extends State<ReadingScreen> {
     final passed = aloud != null && aloud.percent >= readAloudPassPercent;
     final reading = _reading;
     final Widget bottom;
-    if (_listening) {
+    if (_listening && _inDialog) {
+      // النافذة فوق الشاشة: زرّ «توقّف» تحتها ما يخدمش.
+      bottom = const SizedBox.shrink();
+    } else if (_listening) {
       bottom = StepButton(
         key: const ValueKey('reading-stop'),
         label: 'توقّف',
@@ -481,7 +508,27 @@ class _ReadingScreenState extends State<ReadingScreen> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (aloud == null) ...[
-            if (_paused)
+            if (reading != null && reading.retrying)
+              Text.rich(
+                key: const ValueKey('reading-retry'),
+                TextSpan(
+                  children: [
+                    const TextSpan(
+                      text: 'قبل النتيجة: هذه الكلمات لم تُسمع في بداية '
+                          'الجملة لأنّ الميكروفون كان يبدأ من جديد. أعد '
+                          'قراءتها: ',
+                    ),
+                    TextSpan(
+                      text: GermanText.isolate(
+                        reading.retryWords.map((i) => reading.tokens[i]).join(' '),
+                      ),
+                      style: const TextStyle(fontWeight: FontWeight.w700),
+                    ),
+                  ],
+                ),
+                style: textTheme.bodyMedium,
+              )
+            else if (_paused)
               Text.rich(
                 key: const ValueKey('reading-paused'),
                 TextSpan(
@@ -509,7 +556,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
                           'صحيحة.',
                 style: textTheme.bodyMedium,
               ),
-            if (reading != null && !reading.done) ...[
+            if (reading != null && !reading.done && !reading.retrying) ...[
               const SizedBox(height: 6),
               Text(
                 'الجملة ${reading.current + 1} من ${reading.sentences.length}',
@@ -518,10 +565,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
               ),
             ],
             const SizedBox(height: 12),
-            if (_listening)
-              const Center(
-                child: Icon(Icons.mic, size: 40, color: AppColors.red),
-              ),
+            if (_listening) _MicSignal(ready: _micReady, dialog: _inDialog),
             if (reading == null)
               _passageText(context)
             else
@@ -530,7 +574,11 @@ class _ReadingScreenState extends State<ReadingScreen> {
                 text: passage.text,
                 result: reading.result,
                 sentence: reading.currentSentence,
-                resumeAt: _paused ? reading.resumeAt : null,
+                marked: reading.retrying
+                    ? reading.retryWords.toSet()
+                    : _paused
+                    ? {reading.resumeAt}
+                    : const {},
               ),
           ] else ...[
             ResultBanner(
@@ -747,19 +795,69 @@ class _OptionButton extends StatelessWidget {
 /// ما وصلهاش الطالب بلا لون. [sentence] (الجملة الحالية) مظلّلة، و[resumeAt]
 /// (الكلمة اللي يكمّل منها) بالخط العريض. الفواصل بين الكلمات (والفقرات)
 /// تقعد كيف هي في النص.
+/// إشارة الميكروفون: رمادي «انتظر…» وهو يتعاود يبدا، وأحمر «اقرأ الآن»
+/// كي يسمع بالحق.
+class _MicSignal extends StatelessWidget {
+  const _MicSignal({required this.ready, required this.dialog});
+
+  final bool ready;
+  final bool dialog;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    final (key, label, color, surface) = dialog
+        ? (
+            'reading-dialog',
+            'تكلّم في نافذة Google',
+            AppColors.red,
+            AppColors.primarySoft,
+          )
+        : ready
+        ? ('reading-now', 'اقرأ الآن', AppColors.red, AppColors.primarySoft)
+        : ('reading-wait', 'انتظر…', AppColors.locked, AppColors.lockedSurface);
+    return Center(
+      key: ValueKey(key),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 200),
+        padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 20, 8),
+        decoration: BoxDecoration(
+          color: surface,
+          borderRadius: BorderRadius.circular(24),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.mic, size: 32, color: color),
+            const SizedBox(width: 8),
+            Flexible(
+              child: Text(
+                label,
+                style: textTheme.titleMedium?.copyWith(color: color),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 class _ColoredPassage extends StatelessWidget {
   const _ColoredPassage({
     super.key,
     required this.text,
     required this.result,
     this.sentence,
-    this.resumeAt,
+    this.marked = const {},
   });
 
   final String text;
   final ReadAloudResult result;
   final ReadingSentence? sentence;
-  final int? resumeAt;
+
+  /// كلمات بالغليظ ومسطّرة: وين يكمّل الطالب، ولا الكلمات اللي يعاودها.
+  final Set<int> marked;
 
   @override
   Widget build(BuildContext context) {
@@ -803,7 +901,7 @@ class _ColoredPassage extends StatelessWidget {
           style: status
               .merge(inSentence(k) ? highlight : null)
               .merge(
-                k == resumeAt
+                marked.contains(k)
                     ? const TextStyle(
                         fontWeight: FontWeight.w700,
                         decoration: TextDecoration.underline,

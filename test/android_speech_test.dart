@@ -232,6 +232,126 @@ void main() {
     expect(status, SpeechStatus.ready);
     expect(r.engine, 'stream');
   });
+
+  readyTests();
+}
+
+/// محرّك جلستو توفى طول بغلطة (كيف ERROR_BUSY بعد التثبيت).
+class _ErrorRecognizer implements SpeechRecognizer {
+  int starts = 0;
+
+  @override
+  Future<SpeechStatus> initialize() async => SpeechStatus.ready;
+
+  @override
+  Future<void> start({
+    required void Function(String text) onText,
+    required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
+  }) async {
+    starts++;
+    onDone(SpeechEnd.finished);
+  }
+
+  @override
+  Future<void> stop() async {}
+}
+
+/// محرّك ساكت يسجّل وقتاش وقف، وقبل ولا بعد النافذة.
+class _OrderedSilent extends SilentRecognizer {
+  _OrderedSilent(this.log) : super(setupHangs: false);
+
+  final List<String> log;
+
+  @override
+  Future<void> stop() async {
+    log.add('stop');
+    await super.stop();
+  }
+}
+
+class _LoggingNative extends FakeNativeSpeech {
+  _LoggingNative(this.log) : super(dialogText: 'Auf dem Tisch');
+
+  final List<String> log;
+
+  @override
+  Future<String?> dialog() {
+    log.add('dialog');
+    return super.dialog();
+  }
+}
+
+void readyTests() {
+  testWidgets('غلطات سريعة (موش «ما جاوبش»): النافذة ما تتحلّش', (
+    tester,
+  ) async {
+    final native = FakeNativeSpeech(dialogText: 'x');
+    final engine = _ErrorRecognizer();
+    final r = FallbackRecognizer(native: native, stt: () => engine);
+    await r.initialize();
+    final s = Session();
+    for (var i = 0; i < 5; i++) {
+      await s.start(r);
+      await tester.pump(const Duration(seconds: 1));
+    }
+    expect(engine.starts, 5);
+    expect(native.dialogs, 0);
+    expect(r.engine, 'stream');
+  });
+
+  testWidgets('قبل النافذة: المحرّك يوقف بالكامل والميكروفون يتسيّب', (
+    tester,
+  ) async {
+    final log = <String>[];
+    final native = _LoggingNative(log);
+    final r = FallbackRecognizer(
+      native: native,
+      stt: () => _OrderedSilent(log),
+    );
+    unawaited(r.initialize());
+    await tester.pump();
+
+    final s = Session();
+    unawaited(s.start(r));
+    await tester.pump(const Duration(seconds: 11));
+    log.clear();
+    unawaited(s.start(r));
+    // الحدّ متاع 10 ثواني: المحرّك يوقف، والنافذة مازالت.
+    await tester.pump(const Duration(seconds: 10));
+    await tester.pump();
+    expect(log, contains('stop'));
+    expect(log, isNot(contains('dialog')));
+    // بعد ما الميكروفون يتسيّب: النافذة.
+    await tester.pump(FallbackRecognizer.micReleaseDelay);
+    await tester.pump();
+    expect(log.last, 'dialog');
+    expect(log.indexOf('stop'), lessThan(log.indexOf('dialog')));
+    expect(s.texts, ['Auf dem Tisch']);
+  });
+
+  test('«اقرأ الآن»: إشارة الجاهزية تعدّي من كل الطبقات', () async {
+    var ready = 0;
+    final r = FallbackRecognizer(
+      native: FakeNativeSpeech(),
+      stt: () => FakeRecognizer(transcript: 'Hallo'),
+    );
+    await r.initialize();
+    await r.start(onText: (_) {}, onDone: (_) {}, onReady: () => ready++);
+    expect(ready, 1);
+
+    final google = FallbackRecognizer(
+      native: FakeNativeSpeech(
+        defaultService: 'com.miui.voiceassist/x.Service',
+        googleService: true,
+        googleText: 'Hallo',
+      ),
+      stt: FakeRecognizer.new,
+    );
+    await google.initialize();
+    await google.start(onText: (_) {}, onDone: (_) {}, onReady: () => ready++);
+    expect(ready, 2);
+  });
 }
 
 class _HangingNative extends FakeNativeSpeech {

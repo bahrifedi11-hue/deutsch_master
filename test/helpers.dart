@@ -52,9 +52,11 @@ class FakeRecognizer implements SpeechRecognizer {
   Future<void> start({
     required void Function(String text) onText,
     required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
   }) async {
     starts++;
     _onDone = onDone;
+    onReady?.call();
     // الجلسة الأولى برك تجيب النص؛ اللي بعدها (بعد السكتة) فارغة.
     if (starts == 1) onText(transcript);
   }
@@ -100,6 +102,7 @@ class SilentRecognizer implements SpeechRecognizer {
   Future<void> start({
     required void Function(String text) onText,
     required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
   }) async {}
 
   @override
@@ -293,9 +296,11 @@ class FakeNativeSpeech implements NativeSpeech {
   Future<bool> startGoogle({
     required void Function(String text) onText,
     required void Function() onEnd,
+    void Function()? onReady,
   }) async {
     if (!googleService) return false;
     googleStarts++;
+    onReady?.call();
     onText(googleText);
     onEnd();
     return true;

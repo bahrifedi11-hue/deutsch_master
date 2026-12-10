@@ -42,10 +42,12 @@ abstract class SpeechRecognizer {
   Future<SpeechStatus> initialize();
 
   /// يبدا يسمع. [onText] يجيه كل اللي تفهم في الجلسة هاذي (يتبدّل وهو
-  /// يحكي)، و[onDone] مرّة وحدة كي توفى الجلسة.
+  /// يحكي)، و[onDone] مرّة وحدة كي توفى الجلسة. [onReady] مرّة وحدة كي
+  /// الميكروفون يبدا يسمع بالحق (قبلها الكلام يضيع): «اقرأ الآن».
   Future<void> start({
     required void Function(String text) onText,
     required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
   });
 
   Future<void> stop();
@@ -92,8 +94,10 @@ class GuardedRecognizer implements SpeechRecognizer {
   Future<void> start({
     required void Function(String text) onText,
     required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
   }) async {
     var ended = false;
+    var timedOut = false;
     Timer? timer;
     void end(SpeechEnd reason) {
       if (ended) return;
@@ -102,8 +106,11 @@ class GuardedRecognizer implements SpeechRecognizer {
       onDone(reason);
     }
 
-    timer = Timer(responseTimeout, () {
-      unawaited(stop());
+    timer = Timer(responseTimeout, () async {
+      // نستنّاو المحرّك يوقف ويسيّب الميكروفون قبل ما نقولو «توفات»: اللي
+      // بعدنا (نافذة Google مثلاً) يلقى الميكروفون فارغ.
+      timedOut = true;
+      await stop();
       end(SpeechEnd.noResponse);
     });
     try {
@@ -113,7 +120,12 @@ class GuardedRecognizer implements SpeechRecognizer {
           if (text.trim().isNotEmpty) timer?.cancel();
           onText(text);
         },
-        onDone: (_) => end(SpeechEnd.finished),
+        onDone: (_) {
+          if (!timedOut) end(SpeechEnd.finished);
+        },
+        onReady: () {
+          if (!ended) onReady?.call();
+        },
       );
     } on Object {
       end(SpeechEnd.finished);
@@ -186,11 +198,20 @@ class SttRecognizer implements SpeechRecognizer {
   Future<void> start({
     required void Function(String text) onText,
     required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
   }) async {
     _onDone = onDone;
+    var ready = false;
     try {
       await _stt.listen(
         onResult: (r) => onText(r.recognizedWords),
+        // مستوى الصوت يجي كي الميكروفون يبدا يسمع بالحق (الحالة
+        // «listening» متاع speech_to_text تجي قبل).
+        onSoundLevelChange: (_) {
+          if (ready) return;
+          ready = true;
+          onReady?.call();
+        },
         listenOptions: listenOptions,
       );
     } on Object {

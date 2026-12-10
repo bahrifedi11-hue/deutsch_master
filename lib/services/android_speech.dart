@@ -33,10 +33,12 @@ class SpeechInfo {
 abstract class NativeSpeech {
   Future<SpeechInfo> info();
 
-  /// يبدا محرّك تطبيق Google مباشرة. false كان موش موجود.
+  /// يبدا محرّك تطبيق Google مباشرة. false كان موش موجود. [onReady] كي
+  /// الميكروفون يبدا يسمع (`onReadyForSpeech`).
   Future<bool> startGoogle({
     required void Function(String text) onText,
     required void Function() onEnd,
+    void Function()? onReady,
   });
 
   Future<void> stopGoogle();
@@ -57,9 +59,14 @@ class MethodChannelSpeech implements NativeSpeech {
 
   void Function(String text)? _onText;
   void Function()? _onEnd;
+  void Function()? _onReady;
 
   Future<void> _onCall(MethodCall call) async {
     switch (call.method) {
+      case 'ready':
+        final ready = _onReady;
+        _onReady = null;
+        ready?.call();
       case 'partial' || 'final':
         if (call.arguments is String) _onText?.call(call.arguments as String);
       case 'end':
@@ -83,9 +90,11 @@ class MethodChannelSpeech implements NativeSpeech {
   Future<bool> startGoogle({
     required void Function(String text) onText,
     required void Function() onEnd,
+    void Function()? onReady,
   }) async {
     _onText = onText;
     _onEnd = onEnd;
+    _onReady = onReady;
     return await _channel.invokeMethod<bool>('startGoogle', _language) ?? false;
   }
 
@@ -113,10 +122,12 @@ class GoogleDirectRecognizer implements SpeechRecognizer {
   Future<void> start({
     required void Function(String text) onText,
     required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
   }) async {
     final ok = await _native.startGoogle(
       onText: onText,
       onEnd: () => onDone(SpeechEnd.finished),
+      onReady: onReady,
     );
     if (!ok) onDone(SpeechEnd.finished);
   }
@@ -130,9 +141,11 @@ class GoogleDirectRecognizer implements SpeechRecognizer {
 ///    محرّك تطبيق Google مباشرة كي الافتراضية موش متاع Google وهو موجود.
 /// 2. كان ما خدمش: نافذة Google العادية، والنص اللي ترجّعو يتصحّح
 ///    ([SpeechEnd.complete]). النافذة تتسكّر مع أوّل سكتة، فهي حلّ بديل برك:
-///    كي التجهيز ما جاوبش، ولا [emptySessionsBeforeDialog] جلسات متتالية من
-///    غير حتى كلمة والمحرّك عمرو ما سمع شي (كيف Redmi). المحرّك اللي خدم
-///    مرّة يقعد هو: سكتة الطالب (يقرا، يتنفّس) موش عطل.
+///    كي التجهيز ما جاوبش، ولا [emptySessionsBeforeDialog] جلسات متتالية
+///    ما جاوب فيهم المحرّك بحتى كلمة في الوقت ([SpeechEnd.noResponse]؛ جلسة
+///    توفات بسرعة بغلطة ما تتحسبش) والمحرّك عمرو ما سمع شي (كيف Redmi).
+///    المحرّك اللي خدم مرّة يقعد هو: سكتة الطالب موش عطل. قبل النافذة،
+///    المحرّك يوقف بالكامل ويسيّب الميكروفون ([micReleaseDelay]).
 ///
 /// المحرّك في 1 محطوط داخل [GuardedRecognizer] (حدود الوقت)، أما النافذة
 /// لا: الطالب يحكي فيها قدّ ما يحب.
@@ -189,10 +202,14 @@ class FallbackRecognizer implements SpeechRecognizer {
     return status;
   }
 
+  /// بعد ما المحرّك يوقف، قبل النافذة: الهاتف يسيّب الميكروفون.
+  static Duration micReleaseDelay = const Duration(milliseconds: 500);
+
   @override
   Future<void> start({
     required void Function(String text) onText,
     required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
   }) async {
     _stopped = false;
     final stream = _stream;
@@ -205,23 +222,52 @@ class FallbackRecognizer implements SpeechRecognizer {
         if (text.trim().isNotEmpty) heard = true;
         onText(text);
       },
+      onReady: onReady,
       onDone: (end) {
         if (heard) {
           _engineWorked = true;
+          _emptySessions = 0;
+        } else if (end != SpeechEnd.noResponse) {
+          // الجلسة توفات بسرعة (غلطة، ولا الميكروفون مازال يتحلّ): موش
+          // دليل اللي المحرّك ما يخدمش.
           _emptySessions = 0;
         } else if (!_stopped &&
             _dialogAvailable &&
             !_engineWorked &&
             ++_emptySessions >= emptySessionsBeforeDialog) {
-          // المحرّك ما فهم حتى كلمة من الأوّل: نكمّلو بالنافذة، الجلسة هاذي
-          // والجايين.
+          // المحرّك ما جاوب بحتى كلمة في الوقت، مرّتين: نكمّلو بالنافذة،
+          // الجلسة هاذي والجايين.
           _useDialog = true;
-          unawaited(_startDialog(onText, onDone));
+          unawaited(_switchToDialog(stream, onText, onDone));
           return;
         }
         onDone(end);
       },
     );
+  }
+
+  /// يوقّف المحرّك بالكامل ويستنّى الميكروفون يتسيّب، ومن بعد النافذة.
+  /// قبل، النافذة كانت تتحلّ والمحرّك مازال شادّ الميكروفون: «Didn't catch
+  /// that».
+  Future<void> _switchToDialog(
+    SpeechRecognizer stream,
+    void Function(String text) onText,
+    void Function(SpeechEnd end) onDone,
+  ) async {
+    await stream.stop();
+    try {
+      await native.stopGoogle();
+    } on Object {
+      // ما فماش محرّك Google مباشر.
+    }
+    if (micReleaseDelay > Duration.zero) {
+      await Future<void>.delayed(micReleaseDelay);
+    }
+    if (_stopped) {
+      onDone(SpeechEnd.finished);
+      return;
+    }
+    await _startDialog(onText, onDone);
   }
 
   Future<void> _startDialog(

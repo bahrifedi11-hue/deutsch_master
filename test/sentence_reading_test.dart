@@ -124,13 +124,15 @@ void main() {
       expect(result.total, 15);
     });
 
-    test('كلمة غالطة في آخر الجملة: تتحسب كي يكمّل يقرا', () {
-      final r = SentenceReading(text)..hear('das haus ist in der stat');
-      expect(r.current, 0, reason: 'التعرّف ينجم يصلّحها');
-      r.hear('das haus ist in der stat es ist');
+    test('كلمة غالطة في آخر الجملة: تتحسب غالطة، وتتثبّت مع الجلسة', () {
+      final r = SentenceReading(text)
+        ..hear('das haus ist in der katze es ist');
       expect(r.current, 1);
       expect(r.result.words[5].status, ReadWordStatus.wrong);
-      expect(r.result.words[5].heard, 'stat');
+      expect(r.result.words[5].heard, 'katze');
+      r.endSession();
+      expect(r.result.words[5].status, ReadWordStatus.wrong);
+      expect(r.resumeWord, 'groß');
     });
 
     test('الجلسة توفات في آخر الجملة: الجملة الجاية من أوّلها', () {
@@ -164,6 +166,143 @@ void main() {
         expect(r.done, isTrue, reason: passage.id);
         expect(r.result.percent, 100, reason: passage.id);
       }
+    });
+  });
+
+  group('المقارنة المتسامحة', () {
+    test('كبير ولا صغير، ß وss، الـ umlauts، وحرف ناقص (käs = Käse)', () {
+      bool same(String a, String b) =>
+          sameWord(normalizeWord(a), normalizeWord(b));
+      expect(same('Käse', 'käs'), isTrue);
+      expect(same('Straße', 'strasse'), isTrue);
+      expect(same('Tür', 'Tur'), isTrue);
+      expect(same('Brötchen', 'brotchen'), isTrue);
+      expect(same('SCHÖN', 'schön'), isTrue);
+      expect(same('Kartoffel', 'Kartoffeln'), isTrue);
+      expect(same('Wohnzimmer', 'Wohnzimmern'), isTrue);
+      // كلمات أخرى: ما تتقبلش.
+      expect(same('Hund', 'Hand'), isFalse, reason: 'حرف مبدّل في كلمة قصيرة');
+      expect(same('der', 'den'), isFalse);
+      expect(same('dem', 'den'), isFalse);
+      expect(same('Tisch', 'eine'), isFalse);
+    });
+
+    test('«käs» في القراءة تتحسب صحيحة', () {
+      final r = SentenceReading('Ich esse Käse.')..hear('ich esse käs');
+      expect(r.done, isTrue);
+      expect(r.result.percent, 100);
+    });
+  });
+
+  group('المحاذاة مع النص الكل اللي باقي', () {
+    const text =
+        'Wir sind zu Hause. Die Küche ist klein. Das Wetter ist gut. '
+        'Auf dem Tisch liegt ein Buch. Morgen fahren wir in die Stadt. '
+        'Dort kaufen wir eine Lampe.';
+    int at(SentenceReading r, String word) => r.tokens.indexOf(word);
+
+    test('قرا قدّام: الكلام يتحسب لجملو، موش لكلمات الجملة الحالية', () {
+      final r = SentenceReading(text)
+        ..hear('wir sind zu hause die küche ist klein das wetter ist gut')
+        ..endSession();
+      expect(r.current, 3);
+      // الجملة 4 ما تسمعتش كاملة، والطالب كمّل يقرا الجمل اللي بعدها.
+      r.hear(
+        'liegt ein buch morgen fahren wir in die stadt dort kaufen wir eine',
+      );
+      final words = r.result.words;
+      expect(words[at(r, 'Buch.')].status, ReadWordStatus.correct);
+      expect(words[at(r, 'fahren')].status, ReadWordStatus.correct);
+      expect(words[at(r, 'eine')].status, ReadWordStatus.correct);
+      // موش «Tisch ← eine» ولا «Buch ← fahren».
+      for (final w in words) {
+        expect(w.status, isNot(ReadWordStatus.wrong), reason: w.text);
+      }
+      expect(r.current, 5, reason: 'الجمل تتعدّى وحدها');
+    });
+
+    test('جملة متخطّية كاملة: كلماتها ما تسمعتش، والجملة الجاية صحيحة', () {
+      final r = SentenceReading(text)
+        ..hear('wir sind zu hause die küche ist klein das wetter ist gut')
+        ..endSession()
+        ..hear('morgen fahren wir in die stadt')
+        ..endSession();
+      final words = r.result.words;
+      for (final w in ['Auf', 'dem', 'Tisch', 'liegt', 'ein', 'Buch.']) {
+        expect(words[at(r, w)].status, ReadWordStatus.missed, reason: w);
+      }
+      expect(words[at(r, 'Morgen')].status, ReadWordStatus.correct);
+      expect(r.retrying, isFalse, reason: 'أكثر من 5 كلمات: موش تأخير');
+    });
+  });
+
+  group('الكلمات في أوّل الجلسة اللي ما تسمعتش (الميكروفون يتعاود يبدا)', () {
+    const text =
+        'Das Wetter ist gut. Auf dem Tisch liegt ein Buch. Wir lesen gern.';
+    int at(SentenceReading r, String word) => r.tokens.indexOf(word);
+
+    test('ما تتحسبش ناقصة: يعاودها قبل النتيجة، والنتيجة 100%', () {
+      final r = SentenceReading(text)
+        ..hear('das wetter ist gut')
+        ..endSession()
+        // «Auf dem» ضاعو والمحرّك يتعاود يبدا.
+        ..hear('tisch liegt ein buch wir lesen gern');
+      final words = r.result.words;
+      expect(words[at(r, 'Auf')].status, ReadWordStatus.pending);
+      expect(words[at(r, 'dem')].status, ReadWordStatus.pending);
+      expect(r.done, isFalse);
+      expect(r.retrying, isTrue);
+      expect([for (final i in r.retryWords) r.tokens[i]], ['Auf', 'dem']);
+      expect(r.current, 1, reason: 'الجملة متاع الكلمات تتظلّل');
+
+      r
+        ..endSession()
+        ..hear('auf dem tisch');
+      expect(r.done, isTrue);
+      expect(r.result.percent, 100);
+    });
+
+    test('جلسة بلا كلام ما تستعملش الفرصة؛ ومن بعد اللي ما قالهاش ناقصة', () {
+      final r = SentenceReading(text)
+        ..hear('das wetter ist gut')
+        ..endSession()
+        ..hear('tisch liegt ein buch wir lesen gern')
+        ..endSession()
+        ..endSession(); // جلسة فارغة
+      expect(r.retrying, isTrue);
+      r
+        ..hear('hallo')
+        ..endSession();
+      expect(r.done, isTrue);
+      final words = r.result.words;
+      expect(words[at(r, 'Auf')].status, ReadWordStatus.wrong);
+      expect(words[at(r, 'Auf')].heard, 'hallo');
+      expect(words[at(r, 'dem')].status, ReadWordStatus.missed);
+      expect(r.result.percent, 11 * 100 ~/ 13);
+    });
+
+    test('يعاود الجملة من أوّلها والمحرّك يضيّع «Auf dem» مرّة أخرى', () {
+      final r = SentenceReading(text)
+        ..hear('das wetter ist gut')
+        ..endSession()
+        ..hear('tisch liegt ein buch wir lesen gern')
+        ..endSession()
+        ..hear('tisch liegt ein buch');
+      expect(r.done, isTrue);
+      final words = r.result.words;
+      expect(words[at(r, 'Auf')].status, ReadWordStatus.missed);
+      expect(words[at(r, 'dem')].status, ReadWordStatus.missed);
+      expect(words[at(r, 'Tisch')].status, ReadWordStatus.correct);
+    });
+
+    test('في أوّل القراءة كذلك (الميكروفون مازال ما بداش)', () {
+      final r = SentenceReading(text)..hear('wetter ist gut');
+      expect(r.result.words[0].status, ReadWordStatus.pending);
+      r
+        ..hear('wetter ist gut auf dem tisch liegt ein buch wir lesen gern')
+        ..endSession();
+      expect(r.retrying, isTrue);
+      expect([for (final i in r.retryWords) r.tokens[i]], ['Das']);
     });
   });
 }

@@ -16,7 +16,7 @@ import io.flutter.plugin.common.MethodChannel
  * بدائل التعرّف على الكلام لما speech_to_text ما يخدمش (القناة
  * deutsch_master/speech، NativeSpeech في Dart):
  * - info: الخدمة الافتراضية، خدمة تطبيق Google كان موجودة، ونافذة Google.
- * - startGoogle / stopGoogle: محرّك تطبيق Google مباشرة (partial / final / end).
+ * - startGoogle / stopGoogle: محرّك تطبيق Google مباشرة (ready / partial / final / end).
  * - dialog: نافذة Google العادية (ACTION_RECOGNIZE_SPEECH)، ترجّع النص.
  */
 class SpeechBridge(
@@ -109,7 +109,10 @@ class SpeechBridge(
         channel.invokeMethod("end", error)
     }
 
-    override fun onReadyForSpeech(params: Bundle?) {}
+    /** الميكروفون يسمع بالحق: الطالب ينجم يقرا («اقرأ الآن»). */
+    override fun onReadyForSpeech(params: Bundle?) {
+        channel.invokeMethod("ready", null)
+    }
     override fun onBeginningOfSpeech() {}
     override fun onRmsChanged(rmsdB: Float) {}
     override fun onBufferReceived(buffer: ByteArray?) {}
@@ -123,6 +126,10 @@ class SpeechBridge(
             result.error("unavailable", "No speech recognition activity", null)
             return
         }
+        // المحرّك المباشر يسيّب الميكروفون قبل النافذة.
+        recognizer?.cancel()
+        recognizer?.destroy()
+        recognizer = null
         pendingDialog?.success(null)
         pendingDialog = result
         activity.startActivityForResult(

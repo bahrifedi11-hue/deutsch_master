@@ -1,8 +1,11 @@
+import 'dart:async';
+
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/models/reading.dart';
 import 'package:deutsch_master/screens/reading/reading_screen.dart';
 import 'package:deutsch_master/services/read_aloud.dart';
 import 'package:deutsch_master/services/sentence_reading.dart';
+import 'package:deutsch_master/services/speech_recognizer.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -265,6 +268,63 @@ void main() {
       expect(progress.readingResult(passage)!.readAloudPercent, 100);
     });
 
+    testWidgets('«انتظر…» وهو يتعاود يبدا، ومن بعد «اقرأ الآن»', (
+      tester,
+    ) async {
+      final engine = _ManualRecognizer();
+      createSpeechRecognizer = () => engine;
+      addTearDown(() => createSpeechRecognizer = defaultSpeechRecognizer);
+      await pumpReading(tester, passage);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-quiz')));
+      await answerQuiz(tester, passage, wrong: 0);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-aloud')));
+      await tapVisible(tester, find.byKey(const ValueKey('reading-start')));
+
+      expect(find.byKey(const ValueKey('reading-wait')), findsOneWidget);
+      expect(find.byKey(const ValueKey('reading-now')), findsNothing);
+      engine.onReady!();
+      await tester.pump();
+      expect(find.byKey(const ValueKey('reading-now')), findsOneWidget);
+      expect(find.text('اقرأ الآن'), findsOneWidget);
+
+      // الجلسة توفات (سكتة): المحرّك يتعاود يبدا، «انتظر…» من جديد.
+      engine.onText!('Das Haus');
+      engine.onDone!(SpeechEnd.finished);
+      await tester.pump();
+      expect(engine.starts, 2);
+      expect(find.byKey(const ValueKey('reading-wait')), findsOneWidget);
+      // أوّل كلمة مسموعة تكفي كإشارة.
+      engine.onText!('ist');
+      await tester.pump();
+      expect(find.byKey(const ValueKey('reading-now')), findsOneWidget);
+    });
+
+    testWidgets('نافذة Google مفتوحة: ما فماش زرّ «توقّف» تحتها', (
+      tester,
+    ) async {
+      final native = _PendingDialogNative();
+      useFallbackRecognizer(stt: SilentRecognizer.new, native: native);
+      await pumpReading(tester, passage);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-quiz')));
+      await answerQuiz(tester, passage, wrong: 0);
+      final toAloud = find.byKey(const ValueKey('reading-to-aloud'));
+      await tester.ensureVisible(toAloud);
+      await tester.pumpAndSettle();
+      await tester.tap(toAloud);
+      await tester.pump(const Duration(seconds: 11));
+      await tester.pumpAndSettle();
+
+      await tapVisible(tester, find.byKey(const ValueKey('reading-start')));
+      expect(native.dialogs, 1);
+      expect(find.byKey(const ValueKey('reading-dialog')), findsOneWidget);
+      expect(find.byKey(const ValueKey('reading-stop')), findsNothing);
+
+      // النافذة تتسكّر بلا كلام («Didn't catch that»): رسالة، موش تعليق.
+      native.pending!.complete(null);
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('reading-no-response')), findsOneWidget);
+    });
+
     testWidgets('التعرّف على الكلام ما يخدمش: يتجاوز', (tester) async {
       useFakeRecognizer(available: false);
       final progress = await pumpReading(tester, passage);
@@ -373,4 +433,41 @@ void main() {
     expect(find.byKey(const ValueKey('readings-passed')), findsOneWidget);
     expect(find.byKey(ValueKey('reading-${passage.id}')), findsOneWidget);
   });
+}
+
+/// تعرّف التست يتحكّم فيه: يحفظ الـ callbacks متاع آخر جلسة.
+class _ManualRecognizer implements SpeechRecognizer {
+  int starts = 0;
+  void Function(String text)? onText;
+  void Function(SpeechEnd end)? onDone;
+  void Function()? onReady;
+
+  @override
+  Future<SpeechStatus> initialize() async => SpeechStatus.ready;
+
+  @override
+  Future<void> start({
+    required void Function(String text) onText,
+    required void Function(SpeechEnd end) onDone,
+    void Function()? onReady,
+  }) async {
+    starts++;
+    this.onText = onText;
+    this.onDone = onDone;
+    this.onReady = onReady;
+  }
+
+  @override
+  Future<void> stop() async {}
+}
+
+/// نافذة Google تقعد مفتوحة حتى التست يسكّرها.
+class _PendingDialogNative extends FakeNativeSpeech {
+  Completer<String?>? pending;
+
+  @override
+  Future<String?> dialog() {
+    dialogs++;
+    return (pending = Completer<String?>()).future;
+  }
 }
