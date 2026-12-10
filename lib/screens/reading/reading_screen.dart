@@ -176,8 +176,16 @@ class _ReadingScreenState extends State<ReadingScreen> {
           heard = true;
           _markReady();
         }
-        setState(() => _reading!.hear(text));
-        if (_reading!.done) _complete();
+        final reading = _reading!;
+        setState(() => reading.hear(text));
+        if (reading.done) {
+          _complete();
+        } else if (reading.needsNewSession) {
+          // الجملة ما نجحتش (يعاودها من أوّلها ولا يتخطّاها)، ولا يعاود
+          // كلمات ضاعت في أوّلها: الكلام اللي بعد موش ليها.
+          setState(reading.endSession);
+          _pause();
+        }
       },
       onDone: (end) {
         if (!mounted || !_listening) return;
@@ -185,6 +193,10 @@ class _ReadingScreenState extends State<ReadingScreen> {
         setState(reading.endSession);
         if (reading.done) {
           _complete();
+          return;
+        }
+        if (reading.failure != null) {
+          _pause();
           return;
         }
         _emptySessions = heard ? 0 : _emptySessions + 1;
@@ -207,6 +219,13 @@ class _ReadingScreenState extends State<ReadingScreen> {
         }
       },
     );
+  }
+
+  /// الطالب تخطّى الجملة الحالية: تتحسب خاطئة، ونكمّلو بالجملة التالية.
+  void _skipSentence() {
+    final reading = _reading!;
+    setState(reading.skipSentence);
+    if (reading.done) _complete();
   }
 
   void _pause() {
@@ -475,7 +494,9 @@ class _ReadingScreenState extends State<ReadingScreen> {
     } else if (_paused) {
       bottom = StepButton(
         key: const ValueKey('reading-resume'),
-        label: 'تابع من حيث توقّفت',
+        label: reading?.failure != null
+            ? 'أعد قراءة الجملة'
+            : 'تابع من حيث توقّفت',
         icon: Icons.mic,
         onPressed: _resume,
       );
@@ -528,6 +549,15 @@ class _ReadingScreenState extends State<ReadingScreen> {
                 ),
                 style: textTheme.bodyMedium,
               )
+            else if (reading?.failure case final failure?)
+              Text(
+                'لم تنجح الجملة ${failure.sentence + 1}: قرأت '
+                '${failure.percent}% من كلماتها قراءة صحيحة، وتحتاج إلى '
+                '$readAloudPassPercent%. أعد قراءتها من أوّلها، أو تخطَّها '
+                'فتُحسب خاطئة.',
+                key: const ValueKey('reading-sentence-failed'),
+                style: textTheme.bodyMedium,
+              )
             else if (_paused)
               Text.rich(
                 key: const ValueKey('reading-paused'),
@@ -550,7 +580,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
               Text(
                 _listening
                     ? 'أستمع إليك… اقرأ الجملة المظلّلة بصوت واضح. عندما '
-                          'تُسمع كلّها ننتقل إلى الجملة التالية.'
+                          'تقرؤها قراءة صحيحة ننتقل إلى الجملة التالية.'
                     : 'اضغط «ابدأ القراءة» واقرأ النص جملةً جملةً بصوت '
                           'واضح. تحتاج إلى $readAloudPassPercent% من الكلمات '
                           'صحيحة.',
@@ -563,6 +593,16 @@ class _ReadingScreenState extends State<ReadingScreen> {
                 key: const ValueKey('reading-sentence-progress'),
                 style: textTheme.bodySmall,
               ),
+              if ((_listening && !_inDialog) || _paused)
+                Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: TextButton.icon(
+                    key: const ValueKey('reading-skip-sentence'),
+                    onPressed: _skipSentence,
+                    icon: const Icon(Icons.skip_next),
+                    label: const Text('تخطَّ الجملة'),
+                  ),
+                ),
             ],
             const SizedBox(height: 12),
             if (_listening) _MicSignal(ready: _micReady, dialog: _inDialog),

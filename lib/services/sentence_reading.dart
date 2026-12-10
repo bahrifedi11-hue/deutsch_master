@@ -1,13 +1,15 @@
-/// القراءة بالصوت جملة بجملة: الجملة الحالية تتلوّن، وكي تتسمع نتعدّاو
-/// وحدنا للجملة الجاية. كل جلسة تتحاذى مع النص الكل اللي باقي (موش مع
-/// الجملة الحالية برك)، فالطالب اللي قرا قدّام تتحسبلو كلماتو في جملها.
-/// كي يوقف التسجيل وسط جملة، نكمّلو من أوّل كلمة ما تسمعتش، والكلمات اللي
-/// ما وصلهاش الطالب ما تتحسبش.
+/// القراءة بالصوت جملة بجملة: الجملة الحالية تتلوّن، والكلام يتقارن معاها
+/// برك (موش مع الجمل الجاية). نتعدّاو للجملة الجاية كي الحالية تنجح
+/// ([SentenceReading.passPercent] من كلماتها صحيحة)، ولا كي الطالب يتخطّاها
+/// ([SentenceReading.skipSentence]: تتحسب غالطة). الجملة اللي ما نجحتش
+/// يعاودها من أوّلها. الجمل اللي ما وصلهاش الطالب ما تتحسبش.
 ///
-/// الكلمات في أوّل جلسة اللي ما تسمعتش (الميكروفون مازال يتعاود يبدا)
-/// ما تتحسبش ناقصة: الطالب يعاودها مرّة قبل النتيجة.
+/// كي يوقف التسجيل وسط جملة، نكمّلو من أوّل كلمة ما تسمعتش. الكلمات في أوّل
+/// جلسة اللي ما تسمعتش (الميكروفون مازال يتعاود يبدا) ما تتحسبش ناقصة:
+/// الطالب يعاودها مرّة قبل ما الجملة تتحسب.
 library;
 
+import '../models/reading.dart';
 import 'read_aloud.dart';
 
 /// جملة من النص: الكلمات من [start] لـ[end] (موش داخلة) في [readingTokens].
@@ -80,17 +82,23 @@ List<ReadingSentence> splitSentences(List<String> tokens) {
   return sentences;
 }
 
+/// جملة ما نجحتش: رقمها والنسبة.
+class SentenceFailure {
+  const SentenceFailure(this.sentence, this.percent);
+
+  final int sentence;
+  final int percent;
+}
+
 /// حالة القراءة بالصوت متاع نص كامل.
 class SentenceReading {
-  SentenceReading(this.text) : tokens = readingTokens(text) {
+  SentenceReading(this.text, {this.passPercent = readAloudPassPercent})
+    : tokens = readingTokens(text) {
     keys = tokens.map(normalizeWord).toList();
     sentences = splitSentences(tokens);
-    _status = [
-      for (final k in keys) k.isEmpty ? null : ReadWordStatus.pending,
-    ];
+    _status = [for (final k in keys) k.isEmpty ? null : ReadWordStatus.pending];
     _heard = List.filled(tokens.length, null);
-    _base = _readableFrom(0);
-    _first = _base;
+    _resumeAt = sentences.isEmpty ? 0 : _sentenceStart(0);
   }
 
   /// أقصى عدد كلمات في أوّل جلسة يعاودهم الطالب: أكثر من هكا موش تأخير
@@ -102,17 +110,22 @@ class SentenceReading {
 
   final String text;
   final List<String> tokens;
+
+  /// النسبة اللي تنجح بيها الجملة.
+  final int passPercent;
   late final List<String> keys;
   late final List<ReadingSentence> sentences;
 
   late final List<ReadWordStatus?> _status;
   late final List<String?> _heard;
 
-  /// أوّل كلمة تتقرا ما وصلهاش الطالب ([tokens].length كي وصل للآخر).
-  late int _base;
-  late final int _first;
+  int _current = 0;
 
-  /// كلمات ما تسمعتش في أوّل جلسة: يعاودهم في الآخر.
+  /// أوّل كلمة تتقرا ما وصلهاش الطالب في الجملة الحالية (آخر الجملة كي
+  /// وصل للآخر).
+  late int _resumeAt;
+
+  /// كلمات من الجملة الحالية ما تسمعتش في أوّل جلسة: يعاودهم قبل النتيجة.
   final Set<int> _retry = {};
 
   /// الكلمات اللي يعاودهم توّا (فارغة: القراءة العادية).
@@ -121,13 +134,24 @@ class SentenceReading {
   /// قال حاجة بعد ما بدا يعاود المجموعة (الفرصة تستعملت).
   bool _retryHeard = false;
 
+  /// الجملة الحالية ما نجحتش في آخر محاولة، وكلماتها كيف تسمعت.
+  SentenceFailure? _failure;
+  Map<int, (ReadWordStatus, String?)> _failedWords = {};
+
+  /// الجمل اللي تخطّاها.
+  final Set<int> _skipped = {};
+
   /// الجلسة الحالية: كل اللي تسمع فيها، وقدّاش منو تستعمل قبل.
   String _sessionText = '';
   int _sessionOffset = 0;
+  int _sessionWords = 0;
+
+  /// باقي الجلسة ما يتحسبش (الجملة ما نجحتش: يعاودها في جلسة جديدة).
+  bool _ignoreSession = false;
   final List<String> _transcripts = [];
 
-  /// نتيجة الجلسة الحالية (موش ثابتة: التعرّف يبدّل)، والكلمات في أوّلها
-  /// اللي ما تسمعتش.
+  /// نتيجة الجلسة الحالية في الجملة الحالية (موش ثابتة: التعرّف يبدّل)،
+  /// والكلمات في أوّلها اللي ما تسمعتش.
   Map<int, (ReadWordStatus, String?)> _live = {};
   Set<int> _liveLeading = {};
 
@@ -139,44 +163,39 @@ class SentenceReading {
     return i;
   }
 
-  int _sentenceOf(int token) {
-    for (var s = 0; s < sentences.length; s++) {
-      if (sentences[s].contains(token)) return s;
-    }
-    return sentences.length - 1;
-  }
+  int _sentenceStart(int s) => _readableFrom(sentences[s].start);
 
-  /// الطالب يعاود الكلمات اللي ما تسمعتش في أوّل الجمل.
+  /// كلمات الجملة [s] اللي تتقرا.
+  List<int> _readable(int s) => [
+    for (var i = sentences[s].start; i < sentences[s].end; i++)
+      if (keys[i].isNotEmpty) i,
+  ];
+
+  /// الطالب يعاود الكلمات اللي ما تسمعتش في أوّل الجملة.
   bool get retrying => _retryGroup.isNotEmpty;
 
   /// الكلمات اللي يعاودها توّا (أرقامها في [tokens]).
   List<int> get retryWords => _retryGroup;
 
-  bool get done => _base >= tokens.length && _retry.isEmpty && !retrying;
-
-  /// وين وصل الطالب: أوّل كلمة ما تسمعتش.
-  int get _position {
-    if (retrying) return _retryGroup.first;
-    for (var i = _base; i < tokens.length; i++) {
-      // الكلمات اللي يعاودها في الآخر: الطالب فاتها.
-      if (keys[i].isEmpty || _liveLeading.contains(i)) continue;
-      final live = _live[i];
-      if (live == null || live.$1 == ReadWordStatus.pending) return i;
-    }
-    return tokens.length;
-  }
+  bool get done => _current >= sentences.length;
 
   /// رقم الجملة الحالية (من 0).
-  int get current {
-    if (done) return sentences.length;
-    final p = _position;
-    return p >= tokens.length ? sentences.length - 1 : _sentenceOf(p);
-  }
+  int get current => _current;
 
-  ReadingSentence? get currentSentence => done ? null : sentences[current];
+  ReadingSentence? get currentSentence => done ? null : sentences[_current];
+
+  /// الكلام اللي باقي في الجلسة الحالية ما يتحسبش (الجملة ما نجحتش، ولا
+  /// الطالب يعاود كلمات): لازم جلسة جديدة.
+  bool get needsNewSession => _ignoreSession;
+
+  /// الجملة الحالية ما نجحتش في آخر محاولة: يعاودها ولا يتخطّاها.
+  SentenceFailure? get failure => _failure;
+
+  /// الجمل اللي تخطّاها الطالب.
+  Set<int> get skipped => _skipped;
 
   /// أوّل كلمة ما تسمعتش (رقمها في [tokens]).
-  int get resumeAt => retrying ? _retryGroup.first : _base;
+  int get resumeAt => retrying ? _retryGroup.first : _resumeAt;
 
   /// الكلمة اللي يكمّل منها الطالب.
   String? get resumeWord =>
@@ -184,42 +203,43 @@ class SentenceReading {
 
   /// الطالب في أوّل جملة (موش في وسطها).
   bool get atSentenceStart =>
-      !done &&
-      (retrying ||
-          _base >= tokens.length ||
-          _readableFrom(sentences[_sentenceOf(_base)].start) == _base);
+      !done && (retrying || _resumeAt == _sentenceStart(_current));
 
   /// الطالب قرا حاجة (تتحسب).
   bool get started =>
-      _base > _first ||
-      _live.values.any((w) => w.$1 != ReadWordStatus.pending) ||
+      _current > 0 ||
+      _failure != null ||
       _retry.isNotEmpty ||
+      _live.values.any((w) => w.$1 != ReadWordStatus.pending) ||
       _status.any((s) => s != null && s != ReadWordStatus.pending);
 
   /// [sessionText]: كل اللي تفهم في الجلسة الحالية (يكبر وهو يقرا).
   void hear(String sessionText) {
     _sessionText = sessionText;
     final said = spokenWords(sessionText);
+    _sessionWords = said.length;
     _live = {};
     _liveLeading = {};
-    while (!done) {
+    while (!done && !_ignoreSession) {
       final rest = _sessionOffset < said.length
           ? said.sublist(_sessionOffset)
           : const <String>[];
+      if (rest.isNotEmpty) _clearFailure();
       final finished = retrying ? _hearRetry(rest) : _hearMain(rest);
       if (!finished) return;
-      _sessionOffset = said.length;
     }
   }
 
-  /// القراءة العادية: المسموع مع النص الكل اللي باقي. true كي وصل للآخر.
+  /// يقارن [rest] مع اللي باقي من الجملة الحالية. true كي الجملة توفات
+  /// (نجحت، ولا ما نجحتش، ولا بدا يعاود الكلمات الضايعة).
   bool _hearMain(List<String> rest) {
+    final s = sentences[_current];
     final target = [
-      for (var i = _base; i < tokens.length; i++)
+      for (var i = _resumeAt; i < s.end; i++)
         if (keys[i].isNotEmpty) i,
     ];
     if (target.isEmpty) {
-      _nextRetryGroup();
+      _endOfSentence();
       return true;
     }
     final a = alignReached([for (final i in target) keys[i]], rest);
@@ -229,34 +249,40 @@ class SentenceReading {
     };
     // الكلمات في أوّل الجلسة اللي ما تسمعتش قبل أوّل كلمة مسموعة.
     final leading = <int>{};
-    for (var k = 0; k < a.reached; k++) {
-      if (a.status[k] != ReadWordStatus.missed) break;
-      leading.add(target[k]);
+    if (_sessionOffset == 0) {
+      for (var k = 0; k < a.reached; k++) {
+        if (a.status[k] != ReadWordStatus.missed) break;
+        leading.add(target[k]);
+      }
     }
-    final reachedAny = a.status.take(a.reached).any(
-      (s) => s != ReadWordStatus.missed,
-    );
-    _liveLeading = reachedAny && leading.length <= maxRetryWords
-        ? leading
-        : {};
+    final reachedAny = a.status
+        .take(a.reached)
+        .any((s) => s != ReadWordStatus.missed);
+    _liveLeading = reachedAny && leading.length <= maxRetryWords ? leading : {};
     for (final i in _liveLeading) {
       _live[i] = (ReadWordStatus.pending, null);
     }
-    // وصل لآخر النص وآخر كلمة صحيحة (التعرّف موش باش يبدّلها).
-    final finished =
-        a.reached == target.length && a.status.last == ReadWordStatus.correct;
-    if (finished) _commitMain();
-    return finished;
+    if (!_complete(a, target.length, rest.length)) return false;
+    _sessionOffset += a.used;
+    _commitMain();
+    return true;
   }
+
+  /// وصل لآخر [n] كلمة، وآخر كلمة صحيحة (التعرّف موش باش يبدّلها) ولا
+  /// كمّل يقرا بعدها.
+  bool _complete(ReachAlignment a, int n, int said) =>
+      a.reached == n &&
+      (a.status.last == ReadWordStatus.correct || said - a.used >= 2);
 
   /// يعاود كلمات ما تسمعتش. true كي كمّل المجموعة.
   bool _hearRetry(List<String> rest) {
     if (rest.isNotEmpty) _retryHeard = true;
     final group = _retryGroup;
+    final end = sentences[_current].end;
     final context = <int>[];
     for (
       var i = group.last + 1;
-      i < tokens.length && context.length < _retryContext;
+      i < end && context.length < _retryContext;
       i++
     ) {
       if (keys[i].isNotEmpty) context.add(i);
@@ -264,15 +290,13 @@ class SentenceReading {
     final target = [...group, ...context];
     final a = alignReached([for (final i in target) keys[i]], rest);
     _live = {
-      for (var k = 0; k < group.length; k++) group[k]: (a.status[k], a.heard[k]),
+      for (var k = 0; k < group.length; k++)
+        group[k]: (a.status[k], a.heard[k]),
     };
-    // المجموعة كملت: آخر كلمة منها صحيحة، ولا قرا بعدها.
-    final finished =
-        a.reached > group.length ||
-        (a.reached == group.length &&
-            a.status[group.length - 1] == ReadWordStatus.correct);
-    if (finished) _commitRetry();
-    return finished;
+    if (!_complete(a, target.length, rest.length)) return false;
+    _sessionOffset += a.used;
+    _commitRetry();
+    return true;
   }
 
   /// الجلسة توفات (سكت، ولا التسجيل وقف): الكلمات اللي وصلها تتثبّت،
@@ -282,7 +306,14 @@ class SentenceReading {
     if (heardSomething) _transcripts.add(_sessionText.trim());
     _sessionText = '';
     _sessionOffset = 0;
-    if (done) return;
+    _sessionWords = 0;
+    final ignored = _ignoreSession;
+    _ignoreSession = false;
+    if (done || ignored) {
+      _live = {};
+      _liveLeading = {};
+      return;
+    }
     if (retrying) {
       // فرصة وحدة: اللي ما قالهاش تتحسب ناقصة. الجلسة اللي ما قال فيها حتى
       // شي للمجموعة هاذي ما تحسبش.
@@ -292,16 +323,36 @@ class SentenceReading {
     }
     _live = {};
     _liveLeading = {};
+    // الجملة توفات مع آخر الجلسة: الجلسة الجاية جديدة، موش متجاهلة.
+    _ignoreSession = false;
+  }
+
+  /// يتخطّى الجملة الحالية: كلماتها تتحسب غالطة، والكلام اللي تسمع لحدّ
+  /// توّا في الجلسة ما يتحسبش للجملة الجاية.
+  void skipSentence() {
+    if (done) return;
+    for (final i in _readable(_current)) {
+      _status[i] = ReadWordStatus.missed;
+      _heard[i] = null;
+    }
+    _skipped.add(_current);
+    _sessionOffset = _sessionWords;
+    _ignoreSession = false;
+    _live = {};
+    _liveLeading = {};
+    _advance();
   }
 
   void _commitMain() {
     final reached = {
       for (final e in _live.entries)
-        if (e.value.$1 != ReadWordStatus.pending || _liveLeading.contains(e.key))
+        if (e.value.$1 != ReadWordStatus.pending ||
+            _liveLeading.contains(e.key))
           e.key: e.value,
     };
+    _live = {};
     if (reached.isEmpty) return;
-    var last = _base;
+    var last = _resumeAt;
     reached.forEach((i, w) {
       if (_liveLeading.contains(i)) {
         _retry.add(i);
@@ -311,10 +362,13 @@ class SentenceReading {
       }
       if (i > last) last = i;
     });
-    _base = _readableFrom(last + 1);
-    _live = {};
     _liveLeading = {};
-    if (_base >= tokens.length) _nextRetryGroup();
+    _resumeAt = _readableFrom(last + 1);
+    final end = sentences[_current].end;
+    if (_resumeAt >= end) {
+      _resumeAt = end;
+      _endOfSentence();
+    }
   }
 
   void _commitRetry() {
@@ -328,23 +382,68 @@ class SentenceReading {
       _retry.remove(i);
     }
     _live = {};
-    _nextRetryGroup();
+    _endOfSentence();
   }
 
-  /// أوّل مجموعة كلمات متتالية من [_retry].
-  void _nextRetryGroup() {
+  /// الطالب وصل لآخر الجملة: يعاود الكلمات الضايعة، ولا الجملة تتحسب.
+  void _endOfSentence() {
     _retryHeard = false;
-    if (_retry.isEmpty) {
-      _retryGroup = const [];
+    if (_retry.isNotEmpty) {
+      final sorted = _retry.toList()..sort();
+      final group = [sorted.first];
+      for (final i in sorted.skip(1)) {
+        if (_readableFrom(group.last + 1) != i) break;
+        group.add(i);
+      }
+      _retryGroup = group;
+      // يعاودهم في جلسة جديدة: الكلام اللي بعد في الجلسة هاذي موش ليهم.
+      _ignoreSession = true;
       return;
     }
-    final sorted = _retry.toList()..sort();
-    final group = [sorted.first];
-    for (final i in sorted.skip(1)) {
-      if (_readableFrom(group.last + 1) != i) break;
-      group.add(i);
+    _retryGroup = const [];
+    final words = _readable(_current);
+    final correct = words
+        .where((i) => _status[i] == ReadWordStatus.correct)
+        .length;
+    final percent = words.isEmpty ? 100 : correct * 100 ~/ words.length;
+    if (percent >= passPercent) {
+      _advance();
+      return;
     }
-    _retryGroup = group;
+    // ما نجحتش: يعاودها من أوّلها في جلسة جديدة. كلماتها تقعد ظاهرة كيف
+    // تسمعت لحدّ ما يبدا يعاود.
+    _failure = SentenceFailure(_current, percent);
+    _failedWords = {for (final i in words) i: (_status[i]!, _heard[i])};
+    for (final i in words) {
+      _status[i] = ReadWordStatus.pending;
+      _heard[i] = null;
+    }
+    _resumeAt = _sentenceStart(_current);
+    _ignoreSession = true;
+  }
+
+  void _clearFailure() {
+    _failure = null;
+    _failedWords = {};
+  }
+
+  void _advance() {
+    _clearFailure();
+    _retry.clear();
+    _retryGroup = const [];
+    _retryHeard = false;
+    _current++;
+    if (!done) _resumeAt = _sentenceStart(_current);
+  }
+
+  (ReadWordStatus?, String?) _word(int i) {
+    final live = _live[i];
+    if (live != null && live.$1 != ReadWordStatus.pending) return live;
+    final status = _status[i];
+    if (status != null && status != ReadWordStatus.pending) {
+      return (status, _heard[i]);
+    }
+    return _failedWords[i] ?? live ?? (status, _heard[i]);
   }
 
   /// النتيجة حتى توّا. النسبة النهائية كي [done]: قبل، الكلمات اللي ما
@@ -356,11 +455,7 @@ class SentenceReading {
     ].join(' '),
     words: [
       for (var i = 0; i < tokens.length; i++)
-        ReadWord(
-          tokens[i],
-          _live[i]?.$1 ?? _status[i],
-          heard: _live[i]?.$2 ?? _heard[i],
-        ),
+        ReadWord(tokens[i], _word(i).$1, heard: _word(i).$2),
     ],
   );
 }

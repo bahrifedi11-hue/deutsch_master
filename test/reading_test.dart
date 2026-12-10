@@ -178,7 +178,7 @@ void main() {
       expect(find.byKey(const ValueKey('reading-colored')), findsNothing);
       expect(find.byKey(const ValueKey('reading-paused')), findsOneWidget);
 
-      // يكمّل من «ist» بأغلاط (كلمة من 4): راسب.
+      // يكمّل بأغلاط (كلمة من 4): الجملة الأولى ما نجحتش، ما نتعدّاوش.
       recognizer
         ..transcript = [
           for (var i = 2; i < tokens.length; i++)
@@ -186,6 +186,21 @@ void main() {
         ].join(' ')
         ..starts = 0;
       await tapVisible(tester, find.byKey(const ValueKey('reading-resume')));
+      expect(
+        find.byKey(const ValueKey('reading-sentence-failed')),
+        findsOneWidget,
+      );
+      expect(find.text('الجملة 1 من $sentences'), findsOneWidget);
+      expect(find.text('أعد قراءة الجملة'), findsOneWidget);
+      expect(find.byKey(const ValueKey('reading-colored')), findsNothing);
+
+      // يتخطّى الجمل الكل: تتحسب خاطئة، والنتيجة راسبة.
+      for (var s = 0; s < sentences; s++) {
+        await tapVisible(
+          tester,
+          find.byKey(const ValueKey('reading-skip-sentence')),
+        );
+      }
       expect(find.byKey(const ValueKey('reading-colored')), findsOneWidget);
       expect(find.byKey(const ValueKey('reading-explain')), findsOneWidget);
       expect(find.byKey(const ValueKey('reading-retry-aloud')), findsOneWidget);

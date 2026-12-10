@@ -139,7 +139,10 @@ List<String> readingTokens(String text) =>
 
 /// الكلمات المسموعة للمقارنة ([normalizeWord])، من غير الفارغة.
 List<String> spokenWords(String spoken) =>
-    readingTokens(spoken).map(normalizeWord).where((w) => w.isNotEmpty).toList();
+    readingTokens(spoken)
+        .map(normalizeWord)
+        .where((w) => w.isNotEmpty)
+        .toList();
 
 /// محاذاة كلمات من النص ([WordAlignment.status] لكل وحدة) مع المسموع.
 class WordAlignment {
@@ -180,9 +183,8 @@ WordAlignment alignWords(
   return _backtrack(target, said, cost, n, end);
 }
 
-/// المسموع يغطّي أوّل النص [target] برك (الطالب مازال يقرا): يتحاذى مع
-/// النص الكل اللي باقي، موش مع جملة وحدة، باش الكلام متاع الجمل الجاية
-/// يتحسب لجملو. [ReachAlignment.reached] كلمات من الأوّل وصلها الطالب؛
+/// المسموع يغطّي أوّل [target] برك (الطالب مازال يقرا الجملة)، ولا يكمّل
+/// بعدها (الجملة الجاية).[ReachAlignment.reached] كلمات من الأوّل وصلها الطالب؛
 /// اللي بعدهم [ReadWordStatus.pending].
 ReachAlignment alignReached(List<String> target, List<String> said) {
   final n = target.length;
@@ -224,10 +226,15 @@ ReachAlignment alignReached(List<String> target, List<String> said) {
   final heard = List<String?>.filled(n, null);
   var i = reached;
   var j = m;
+  int? used;
   while (i > 0) {
-    if (j > 0 &&
-        score[i][j] ==
-            score[i - 1][j - 1] + (match[i - 1][j - 1] ? 2 : -1)) {
+    // كلام زايد في الآخر قبل المقابلة كي يتساواو: الكلمة تتقابل مع أقرب
+    // كلمة مسموعة («… gut. Wir … gut»)، والكلام اللي بعدها للجملة الجاية.
+    if (j > 0 && score[i][j] == score[i][j - 1] - 1) {
+      j--;
+    } else if (j > 0 &&
+        score[i][j] == score[i - 1][j - 1] + (match[i - 1][j - 1] ? 2 : -1)) {
+      used ??= j;
       final ok = match[i - 1][j - 1];
       status[i - 1] = ok ? ReadWordStatus.correct : ReadWordStatus.wrong;
       if (!ok) heard[i - 1] = said[j - 1];
@@ -240,18 +247,22 @@ ReachAlignment alignReached(List<String> target, List<String> said) {
       i--;
     }
   }
-  return ReachAlignment(status, heard, reached);
+  return ReachAlignment(status, heard, reached, used ?? 0);
 }
 
 /// نتيجة [alignReached].
 class ReachAlignment {
-  const ReachAlignment(this.status, this.heard, this.reached);
+  const ReachAlignment(this.status, this.heard, this.reached, this.used);
 
   final List<ReadWordStatus> status;
   final List<String?> heard;
 
   /// قدّاش كلمة من أوّل النص وصلها الطالب.
   final int reached;
+
+  /// قدّاش كلمة مسموعة (من الأوّل) لحدّ آخر كلمة تقابلت مع النص: اللي
+  /// بعدها كلام بعد [target] (الجملة الجاية).
+  final int used;
 }
 
 List<List<int>> _costTable(List<String> target, List<String> said) {
