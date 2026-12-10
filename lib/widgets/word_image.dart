@@ -1,42 +1,40 @@
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../data/word_images.dart';
 import '../models/word.dart';
-import '../theme/app_colors.dart';
 
-/// بلاصة صورة الكلمة. الصور تجي من بعد من السيرفر: [urlFor] يرجّع رابط
-/// الصورة ولا null، وتوّا ما فماش حتى صورة. الصورة تتعرض كان موجودة برك،
-/// وللأسماء برك (الكلمات اللي تتصوّر)؛ البقية تقعد بجملة المثال.
+/// صورة الكلمة: إيموجي من Microsoft Fluent Emoji (الستيل Flat، ترخيص MIT)،
+/// مضمّنة في التطبيق (تخدم من غير إنترنت). برك للكلمات اللي صورتها تورّي
+/// المعنى من غير شرح ([wordImages])؛ البقية تقعد بجملة المثال.
 class WordImage extends StatelessWidget {
-  const WordImage({super.key, required this.word, this.height = 120});
+  const WordImage({super.key, required this.word, this.height = 96});
 
   final Word word;
   final double height;
 
-  /// يتبدّل كي تتزاد الصور (من السيرفر) ولا في التستات.
-  static String? Function(Word word) urlFor = (_) => null;
+  /// مسار الصورة، ولا null كان الكلمة ما عندهاش.
+  static String? assetFor(Word word) {
+    final name = wordImages[word.key];
+    return name == null ? null : 'assets/word_images/$name.svg';
+  }
 
-  /// الكلمة تنجم يكون عندها صورة.
-  static bool isPicturable(Word word) => word.isNoun;
+  /// الكلمة عندها صورة.
+  static bool isPicturable(Word word) => assetFor(word) != null;
 
   @override
   Widget build(BuildContext context) {
-    final url = isPicturable(word) ? urlFor(word) : null;
-    if (url == null) return const SizedBox.shrink();
+    final asset = assetFor(word);
+    if (asset == null) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(12),
-        child: ColoredBox(
-          color: AppColors.primarySoft,
-          child: Image.network(
-            url,
-            key: ValueKey('word-image-${word.key}'),
-            height: height,
-            fit: BoxFit.cover,
-            semanticLabel: word.arabic,
-            // صورة ما تحمّلتش (ما فماش إنترنت مثلاً): ما نورّيو شي.
-            errorBuilder: (_, _, _) => const SizedBox.shrink(),
-          ),
+      child: Center(
+        child: SvgPicture.asset(
+          asset,
+          key: ValueKey('word-image-${word.key}'),
+          height: height,
+          width: height,
+          semanticsLabel: word.arabic,
         ),
       ),
     );

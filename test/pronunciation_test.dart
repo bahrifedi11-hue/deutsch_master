@@ -210,7 +210,8 @@ void main() {
     expect(ends, [SpeechEnd.finished]);
   });
 
-  testWidgets('الصورة تتعرض كان موجودة برك، وللأسماء برك', (tester) async {
+  testWidgets('الصورة تتعرض كان الكلمة عندها صورة برك', (tester) async {
+    // «gehen» ما عندهاش صورة (🚶 لـ «spazieren gehen»).
     const verb = Word('gehen', 'يذهب', 'Ich gehe.', 'أذهب.');
     await pumpHost(
       tester,
@@ -221,20 +222,8 @@ void main() {
         ],
       ),
     );
-    expect(find.byType(Image), findsNothing);
-
-    WordImage.urlFor = (_) => 'https://example.invalid/x.png';
-    addTearDown(() => WordImage.urlFor = (_) => null);
-    await pumpHost(
-      tester,
-      Column(
-        children: [
-          WordImage(word: word),
-          const WordImage(word: verb),
-        ],
-      ),
-    );
+    expect(word.key, 'das Buch');
     expect(find.byKey(ValueKey('word-image-${word.key}')), findsOneWidget);
-    expect(find.byType(Image), findsOneWidget);
+    expect(find.byKey(const ValueKey('word-image-gehen')), findsNothing);
   });
 }

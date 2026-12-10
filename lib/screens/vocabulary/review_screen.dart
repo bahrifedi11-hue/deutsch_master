@@ -142,7 +142,8 @@ class _ReviewScreenState extends State<ReviewScreen> {
               const SizedBox(height: 20),
               const Divider(color: AppColors.divider),
               const SizedBox(height: 12),
-              WordImage(word: word, height: 140),
+              // بعد القلب برك: الصورة قبل تعطي المعنى.
+              WordImage(word: word, height: 112),
               Text(
                 word.arabic,
                 key: const ValueKey('review-meaning'),

@@ -1,6 +1,6 @@
 level	lesson	word	arabic	category	emoji	glyph
 A0	a0-01-alphabet	das Buch	الكتاب	image	Closed book	📕
-A0	a0-01-alphabet	das Wasser	الماء	concrete		
+A0	a0-01-alphabet	das Wasser	الماء	image	Droplet	💧
 A0	a0-01-alphabet	die Schule	المدرسة	image	School	🏫
 A0	a0-01-alphabet	das Haus	البيت	image	House	🏠
 A0	a0-01-alphabet	der Fisch	السمكة	image	Fish	🐟
@@ -137,15 +137,15 @@ A0	a0-05-colors	die Farbe	اللون	none
 A0	a0-05-colors	die Lieblingsfarbe	اللون المفضّل	none		
 A0	a0-05-colors	der Himmel	السماء	concrete		
 A0	a0-05-colors	die Sonne	الشمس	image	Sun	☀️
-A0	a0-05-colors	das Meer	البحر	concrete		
+A0	a0-05-colors	das Meer	البحر	image	Water wave	🌊
 A0	a0-05-colors	der Baum	الشجرة	image	Deciduous tree	🌳
 A0	a0-05-colors	die Blume	الزهرة	image	Blossom	🌼
 A0	a0-05-colors	die Rose	الوردة	image	Rose	🌹
 A0	a0-05-colors	die Tomate	حبّة الطماطم	image	Tomato	🍅
 A0	a0-05-colors	die Banane	الموزة	image	Banana	🍌
-A0	a0-05-colors	der Schnee	الثلج	concrete		
+A0	a0-05-colors	der Schnee	الثلج	image	Snowflake	❄️
 A0	a0-05-colors	das Kleid	الفستان	image	Dress	👗
-A0	a0-05-colors	die Tasche	الحقيبة	concrete		
+A0	a0-05-colors	die Tasche	الحقيبة	image	Handbag	👜
 A0	a0-05-colors	der Stift	القلم	image	Pen	🖊️
 A0	a0-05-colors	das Gras	العشب	concrete		
 A0	a0-05-colors	die Wolke	الغيمة	image	Cloud	☁️
@@ -262,7 +262,7 @@ A0	a0-09-sein-haben	das Fahrrad	الدرّاجة	image	Bicycle	🚲
 A0	a0-09-sein-haben	die Wohnung	الشقّة	concrete		
 A0	a0-09-sein-haben	das Zimmer	الغرفة	concrete		
 A0	a0-09-sein-haben	der Garten	الحديقة	concrete		
-A0	a0-09-sein-haben	das Geld	المال	concrete		
+A0	a0-09-sein-haben	das Geld	المال	image	Money bag	💰
 A0	a0-09-sein-haben	der Arzt	الطبيب	image	Man health worker	👨‍⚕️
 A0	a0-09-sein-haben	die Ärztin	الطبيبة	image	Woman health worker	👩‍⚕️
 A0	a0-09-sein-haben	der Schlüssel	المفتاح	image	Key	🔑
@@ -296,7 +296,7 @@ A0	a0-10-w-questions	die Bank	البنك	image	Bank	🏦
 A0	a0-10-w-questions	die Apotheke	الصيدلية	concrete		
 A0	a0-10-w-questions	das Krankenhaus	المستشفى	image	Hospital	🏥
 A0	a0-10-w-questions	der Kurs	الدورة	none		
-A0	a0-10-w-questions	der Film	الفيلم	concrete		
+A0	a0-10-w-questions	der Film	الفيلم	image	Clapper board	🎬
 A0	a0-10-w-questions	die Antwort	الجواب	none		
 A0	a0-10-w-questions	der Weg	الطريق	concrete		
 A1	a1-01-numbers	dreißig	ثلاثون	none		
@@ -417,7 +417,7 @@ A1	a1-05-questions	doch	بلى	none
 A1	a1-06-articles	die Lampe	مصباح	concrete		
 A1	a1-06-articles	der Schrank	خزانة	concrete		
 A1	a1-06-articles	das Regal	رفّ	concrete		
-A1	a1-06-articles	das Sofa	أريكة	concrete		
+A1	a1-06-articles	das Sofa	أريكة	image	Couch and lamp	🛋️
 A1	a1-06-articles	der Sessel	كرسيّ بذراعين	concrete		
 A1	a1-06-articles	der Teppich	سجّادة	concrete		
 A1	a1-06-articles	das Bild	صورة / لوحة	image	Framed picture	🖼️
@@ -438,9 +438,9 @@ A1	a1-06-articles	der Rucksack	حقيبة ظهر	image	Backpack	🎒
 A1	a1-06-articles	der Koffer	حقيبة سفر	image	Luggage	🧳
 A1	a1-06-articles	die Sache	شيء / غرض	none		
 A1	a1-07-plural	die Kleidung	ملابس	concrete		
-A1	a1-07-plural	die Hose	سروال	concrete		
+A1	a1-07-plural	die Hose	سروال	image	Jeans	👖
 A1	a1-07-plural	das Hemd	قميص	concrete		
-A1	a1-07-plural	die Bluse	بلوزة	concrete		
+A1	a1-07-plural	die Bluse	بلوزة	image	Womans clothes	👚
 A1	a1-07-plural	der Pullover	كنزة صوف	concrete		
 A1	a1-07-plural	die Jacke	سترة	concrete		
 A1	a1-07-plural	der Mantel	معطف	image	Coat	🧥
@@ -449,7 +449,7 @@ A1	a1-07-plural	das T-Shirt	قميص قصير الأكمام	image	T-shirt	👕
 A1	a1-07-plural	der Schuh	حذاء	image	Mans shoe	👞
 A1	a1-07-plural	der Stiefel	جزمة	image	Womans boot	👢
 A1	a1-07-plural	die Socke	جورب	image	Socks	🧦
-A1	a1-07-plural	der Hut	قبّعة	concrete		
+A1	a1-07-plural	der Hut	قبّعة	image	Top hat	🎩
 A1	a1-07-plural	die Mütze	طاقية صوف	concrete		
 A1	a1-07-plural	der Schal	وشاح	image	Scarf	🧣
 A1	a1-07-plural	der Handschuh	قفّاز	image	Gloves	🧤
@@ -513,7 +513,7 @@ A1	a1-10-accusative-pronouns	der Gast	ضيف	concrete
 A1	a1-10-accusative-pronouns	der Partner	شريك	concrete		
 A1	a1-10-accusative-pronouns	die Partnerin	شريكة	concrete		
 A1	a1-10-accusative-pronouns	die Hochzeit	حفل زفاف	image	Wedding	💒
-A1	a1-10-accusative-pronouns	die Party	حفلة	concrete		
+A1	a1-10-accusative-pronouns	die Party	حفلة	image	Party popper	🎉
 A1	a1-10-accusative-pronouns	die Einladung	دعوة	none		
 A1	a1-10-accusative-pronouns	einladen	يدعو	none		
 A1	a1-10-accusative-pronouns	kennen	يعرف (شخصاً أو مكاناً)	none		
@@ -678,7 +678,7 @@ A1	a1-17-modal-verbs-2	parken	يركن السيارة	concrete
 A1	a1-17-modal-verbs-2	erlaubt	مسموح	none		
 A1	a1-17-modal-verbs-2	verboten	ممنوع	image	Prohibited	🚫
 A1	a1-17-modal-verbs-2	die Regel	قاعدة	none		
-A1	a1-17-modal-verbs-2	das Schild	لافتة	concrete		
+A1	a1-17-modal-verbs-2	das Schild	لافتة	image	Placard	🪧
 A1	a1-17-modal-verbs-2	der Eingang	مدخل	none		
 A1	a1-17-modal-verbs-2	der Ausgang	مخرج	none		
 A1	a1-17-modal-verbs-2	die Öffnungszeiten	مواعيد العمل	none		
@@ -694,7 +694,7 @@ A1	a1-18-weather	das Wetter	الطقس	none
 A1	a1-18-weather	der Regen	المطر	image	Cloud with rain	🌧️
 A1	a1-18-weather	regnen	تمطر	concrete		
 A1	a1-18-weather	schneien	تثلج	image	Cloud with snow	🌨️
-A1	a1-18-weather	der Wind	ريح	concrete		
+A1	a1-18-weather	der Wind	ريح	image	Wind face	🌬️
 A1	a1-18-weather	windig	عاصف	concrete		
 A1	a1-18-weather	sonnig	مشمس	concrete		
 A1	a1-18-weather	bewölkt	غائم	concrete		
@@ -704,7 +704,7 @@ A1	a1-18-weather	die Temperatur	درجة الحرارة	none
 A1	a1-18-weather	der Grad	درجة	none		
 A1	a1-18-weather	warm	دافئ	concrete		
 A1	a1-18-weather	kalt	بارد	concrete		
-A1	a1-18-weather	heiß	حارّ	concrete		
+A1	a1-18-weather	heiß	حارّ	image	Hot face	🥵
 A1	a1-18-weather	kühl	منعش / بارد قليلاً	concrete		
 A1	a1-18-weather	nass	مبلّل	concrete		
 A1	a1-18-weather	trocken	جافّ	concrete		
@@ -746,23 +746,23 @@ A1	a1-20-restaurant	die Kellnerin	نادلة	concrete
 A1	a1-20-restaurant	die Vorspeise	مقبّلات	concrete		
 A1	a1-20-restaurant	die Hauptspeise	الطبق الرئيسي	concrete		
 A1	a1-20-restaurant	der Nachtisch	حلوى (بعد الأكل)	concrete		
-A1	a1-20-restaurant	das Getränk	مشروب	concrete		
+A1	a1-20-restaurant	das Getränk	مشروب	image	Cup with straw	🥤
 A1	a1-20-restaurant	der Kaffee	قهوة	image	Hot beverage	☕
 A1	a1-20-restaurant	der Tee	شاي	image	Teacup without handle	🍵
-A1	a1-20-restaurant	der Saft	عصير	concrete		
+A1	a1-20-restaurant	der Saft	عصير	image	Beverage box	🧃
 A1	a1-20-restaurant	das Glas	كأس	image	Tumbler glass	🥃
 A1	a1-20-restaurant	die Tasse	فنجان	concrete		
 A1	a1-20-restaurant	der Teller	صحن	concrete		
 A1	a1-20-restaurant	die Gabel	شوكة	concrete		
 A1	a1-20-restaurant	das Messer	سكّين	image	Kitchen knife	🔪
 A1	a1-20-restaurant	der Löffel	ملعقة	image	Spoon	🥄
-A1	a1-20-restaurant	scharf	حارّ (فيه فلفل) / حادّ	concrete		
+A1	a1-20-restaurant	scharf	حارّ (فيه فلفل) / حادّ	image	Hot pepper	🌶️
 A1	a1-20-restaurant	süß	حلو	none		
 A1	a1-20-restaurant	satt	شبعان	none		
 A1	a1-21-shopping	der Markt	سوق	concrete		
 A1	a1-21-shopping	die Bäckerei	مخبزة	concrete		
 A1	a1-21-shopping	die Metzgerei	ملحمة (محلّ الجزّار)	concrete		
-A1	a1-21-shopping	das Geschäft	محلّ	concrete		
+A1	a1-21-shopping	das Geschäft	محلّ	image	Convenience store	🏪
 A1	a1-21-shopping	die Kasse	صندوق الدفع	concrete		
 A1	a1-21-shopping	das Angebot	عرض / تخفيض	none		
 A1	a1-21-shopping	der Preis	سعر	none		
@@ -776,7 +776,7 @@ A1	a1-21-shopping	die Packung	علبة (كرتون)	concrete
 A1	a1-21-shopping	die Dose	علبة (معدنية)	image	Canned food	🥫
 A1	a1-21-shopping	das Stück	قطعة	none		
 A1	a1-21-shopping	das Gramm	غرام	none		
-A1	a1-21-shopping	die Tüte	كيس	concrete		
+A1	a1-21-shopping	die Tüte	كيس	image	Shopping bags	🛍️
 A1	a1-21-shopping	dieser	هذا	none		
 A1	a1-21-shopping	der Kunde	زبون	concrete		
 A1	a1-21-shopping	die Kundin	زبونة	concrete		
@@ -816,7 +816,7 @@ A1	a1-23-imperative	der Park	حديقة عامّة	concrete
 A1	a1-23-imperative	der Platz	ساحة	concrete		
 A1	a1-23-imperative	das Museum	متحف	concrete		
 A1	a1-23-imperative	die Bibliothek	مكتبة عامّة	concrete		
-A1	a1-23-imperative	die Brücke	جسر	concrete		
+A1	a1-23-imperative	die Brücke	جسر	image	Bridge at night	🌉
 A1	a1-23-imperative	das Zentrum	وسط المدينة	none		
 A1	a1-23-imperative	der Stadtplan	خريطة المدينة	concrete		
 A1	a1-23-imperative	die Richtung	اتّجاه	none		
@@ -827,7 +827,7 @@ A1	a1-23-imperative	neben	بجانب	none
 A1	a1-23-imperative	zwischen	بين	none		
 A1	a1-23-imperative	bis zur	حتى (المكان)	none		
 A1	a1-23-imperative	entlang	على طول	none		
-A1	a1-23-imperative	die Polizei	الشرطة	concrete		
+A1	a1-23-imperative	die Polizei	الشرطة	image	Police officer	👮
 A1	a1-24-transport	die U-Bahn	المترو	image	Metro	🚇
 A1	a1-24-transport	die S-Bahn	قطار الضواحي	concrete		
 A1	a1-24-transport	die Straßenbahn	الترامواي	image	Tram	🚊
@@ -889,7 +889,7 @@ A1	a1-26-body	die Nase	أنف	image	Nose	👃
 A1	a1-26-body	der Mund	فم	image	Mouth	👄
 A1	a1-26-body	das Gesicht	وجه	concrete		
 A1	a1-26-body	das Haar	شعر	concrete		
-A1	a1-26-body	der Finger	إصبع	concrete		
+A1	a1-26-body	der Finger	إصبع	image	Index pointing up	☝️
 A1	a1-26-body	das Knie	ركبة	concrete		
 A1	a1-26-body	die Schulter	كتف	concrete		
 A1	a1-26-body	das Herz	قلب	image	Anatomical heart	🫀
@@ -925,11 +925,11 @@ A1	a1-28-hobbies	die Freizeit	وقت الفراغ	none
 A1	a1-28-hobbies	wandern	يتجوّل مشياً (في الطبيعة)	concrete		
 A1	a1-28-hobbies	fotografieren	يصوّر	concrete		
 A1	a1-28-hobbies	joggen	يجري (رياضة)	image	Person running	🏃
-A1	a1-28-hobbies	angeln	يصطاد السمك	concrete		
+A1	a1-28-hobbies	angeln	يصطاد السمك	image	Fishing pole	🎣
 A1	a1-28-hobbies	spazieren gehen	يتنزّه	image	Person walking	🚶
 A1	a1-28-hobbies	Rad fahren	يركب الدرّاجة	image	Person biking	🚴
 A1	a1-28-hobbies	das Konzert	حفلة موسيقية	concrete		
-A1	a1-28-hobbies	das Theater	مسرح	concrete		
+A1	a1-28-hobbies	das Theater	مسرح	image	Performing arts	🎭
 A1	a1-28-hobbies	die Ausstellung	معرض	concrete		
 A1	a1-28-hobbies	der Verein	نادٍ / جمعية	none		
 A1	a1-28-hobbies	die Mannschaft	فريق	concrete		
@@ -1000,7 +1000,7 @@ A1	a1-31-travel	die Rezeption	الاستقبال	concrete
 A1	a1-31-travel	die Übernachtung	مبيت ليلة	none		
 A1	a1-31-travel	buchen	يحجز (رحلة/فندقاً)	none		
 A1	a1-31-travel	reservieren	يحجز (مكاناً)	none		
-A1	a1-31-travel	das Gepäck	أمتعة	concrete		
+A1	a1-31-travel	das Gepäck	أمتعة	image	Luggage	🧳
 A1	a1-31-travel	der Strand	شاطئ	image	Beach with umbrella	🏖️
 A1	a1-31-travel	der Berg	جبل	image	Mountain	⛰️
 A1	a1-31-travel	der See	بحيرة	concrete		
@@ -1011,7 +1011,7 @@ A1	a1-31-travel	die Sehenswürdigkeit	معلم سياحي	none
 A1	a1-31-travel	besichtigen	يزور (معلماً)	none		
 A1	a1-31-travel	packen	يحزم (الأمتعة)	none		
 A1	a1-31-travel	inklusive	شاملاً	none		
-A1	a1-31-travel	die Landkarte	خريطة	concrete		
+A1	a1-31-travel	die Landkarte	خريطة	image	World map	🗺️
 A1	a1-32-perfect-regular	spülen	يغسل الأواني	concrete		
 A1	a1-32-perfect-regular	bügeln	يكوي (ملابس)	concrete		
 A1	a1-32-perfect-regular	staubsaugen	ينظّف بالمكنسة الكهربائية	concrete		
@@ -1020,14 +1020,14 @@ A1	a1-32-perfect-regular	gießen	يسقي (النباتات)	concrete
 A1	a1-32-perfect-regular	füttern	يطعم (حيواناً)	concrete		
 A1	a1-32-perfect-regular	erledigen	ينجز	none		
 A1	a1-32-perfect-regular	der Haushalt	أعمال البيت	none		
-A1	a1-32-perfect-regular	der Müll	قمامة	concrete		
+A1	a1-32-perfect-regular	der Müll	قمامة	image	Wastebasket	🗑️
 A1	a1-32-perfect-regular	das Geschirr	أواني	concrete		
 A1	a1-32-perfect-regular	die Wäsche	غسيل (ملابس)	concrete		
 A1	a1-32-perfect-regular	der Staubsauger	مكنسة كهربائية	concrete		
 A1	a1-32-perfect-regular	der Besen	مكنسة	image	Broom	🧹
 A1	a1-32-perfect-regular	der Eimer	دلو	image	Bucket	🪣
 A1	a1-32-perfect-regular	die Pflanze	نبتة	image	Potted plant	🪴
-A1	a1-32-perfect-regular	das Werkzeug	أداة (عمل)	concrete		
+A1	a1-32-perfect-regular	das Werkzeug	أداة (عمل)	image	Toolbox	🧰
 A1	a1-32-perfect-regular	die Ordnung	ترتيب / نظام	none		
 A1	a1-32-perfect-regular	ordentlich	مرتّب	none		
 A1	a1-32-perfect-regular	fertig	جاهز / منتهٍ	none		
@@ -1053,7 +1053,7 @@ A1	a1-33-perfect-irregular	die Natur	الطبيعة	none
 A1	a1-33-perfect-irregular	neulich	مؤخّراً	none		
 A1	a1-33-perfect-irregular	vorher	قبل ذلك	none		
 A1	a1-33-perfect-irregular	die Wanderung	جولة مشياً	none		
-A1	a1-33-perfect-irregular	die Insel	جزيرة	concrete		
+A1	a1-33-perfect-irregular	die Insel	جزيرة	image	Desert island	🏝️
 A1	a1-33-perfect-irregular	vor zwei Tagen	قبل يومين	none		
 A1	a1-33-perfect-irregular	das Abenteuer	مغامرة	none		
 A1	a1-33-perfect-irregular	die Aussicht	منظر (من فوق)	none		
@@ -1071,7 +1071,7 @@ A1	a1-34-perfect-sein	starten	يقلع / ينطلق	none
 A1	a1-34-perfect-sein	der Flughafen	مطار	concrete		
 A1	a1-34-perfect-sein	der Unfall	حادث	concrete		
 A1	a1-34-perfect-sein	der Krankenwagen	سيارة إسعاف	image	Ambulance	🚑
-A1	a1-34-perfect-sein	die Feuerwehr	الإطفاء	concrete		
+A1	a1-34-perfect-sein	die Feuerwehr	الإطفاء	image	Fire engine	🚒
 A1	a1-34-perfect-sein	der Notruf	رقم الطوارئ	none		
 A1	a1-34-perfect-sein	der Dieb	لصّ	concrete		
 A1	a1-34-perfect-sein	retten	ينقذ	none		
@@ -1114,7 +1114,7 @@ A2	a2-01-dative-articles	der Gutschein	قسيمة شراء	none
 A2	a2-01-dative-articles	die Schokolade	شوكولاتة	image	Chocolate bar	🍫
 A2	a2-01-dative-articles	der Blumenstrauß	باقة ورد	image	Bouquet	💐
 A2	a2-01-dative-articles	die Karte	بطاقة	none		
-A2	a2-01-dative-articles	das Spielzeug	لعبة (للأطفال)	concrete		
+A2	a2-01-dative-articles	das Spielzeug	لعبة (للأطفال)	image	Teddy bear	🧸
 A2	a2-01-dative-articles	die Puppe	دمية	concrete		
 A2	a2-01-dative-articles	der Schmuck	حُليّ / مجوهرات	concrete		
 A2	a2-01-dative-articles	einpacken	يُغلّف / يحزم	none		
@@ -1171,8 +1171,8 @@ A2	a2-03-dative-verbs	unhöflich	غير مهذّب	none
 A2	a2-03-dative-verbs	freundlich	لطيف / ودود	none		
 A2	a2-03-dative-verbs	die Bitte	طلب / رجاء	none		
 A2	a2-03-dative-verbs	der Gefallen	معروف / خدمة	none		
-A2	a2-03-dative-verbs	der Zettel	ورقة صغيرة	concrete		
-A2	a2-03-dative-verbs	klingeln	يرنّ الجرس	concrete		
+A2	a2-03-dative-verbs	der Zettel	ورقة صغيرة	image	Memo	📝
+A2	a2-03-dative-verbs	klingeln	يرنّ الجرس	image	Bell	🔔
 A2	a2-04-dative-prepositions	mit	مع / بواسطة	none		
 A2	a2-04-dative-prepositions	bei	عند / لدى	none		
 A2	a2-04-dative-prepositions	zu	إلى	none		
@@ -1183,14 +1183,14 @@ A2	a2-04-dative-prepositions	die Fußgängerzone	منطقة المشاة	concret
 A2	a2-04-dative-prepositions	der Fußgänger	ماشٍ / راجل	concrete		
 A2	a2-04-dative-prepositions	der Radweg	طريق الدرّاجات	concrete		
 A2	a2-04-dative-prepositions	der Bürgersteig	رصيف	concrete		
-A2	a2-04-dative-prepositions	das Einkaufszentrum	مركز تجاري	concrete		
+A2	a2-04-dative-prepositions	das Einkaufszentrum	مركز تجاري	image	Department store	🏬
 A2	a2-04-dative-prepositions	die Tankstelle	محطّة وقود	image	Fuel pump	⛽
 A2	a2-04-dative-prepositions	der Parkplatz	موقف سيّارات	image	P button	🅿️
 A2	a2-04-dative-prepositions	die Werkstatt	ورشة	concrete		
 A2	a2-04-dative-prepositions	der Kiosk	كشك	concrete		
 A2	a2-04-dative-prepositions	die Reinigung	مصبغة / تنظيف	concrete		
 A2	a2-04-dative-prepositions	das Schwimmbad	مسبح	concrete		
-A2	a2-04-dative-prepositions	der Spielplatz	ملعب أطفال	concrete		
+A2	a2-04-dative-prepositions	der Spielplatz	ملعب أطفال	image	Playground slide	🛝
 A2	a2-04-dative-prepositions	das Stadion	ملعب (رياضي كبير)	image	Stadium	🏟️
 A2	a2-04-dative-prepositions	zu Fuß	مشياً على الأقدام	none		
 A2	a2-04-dative-prepositions	unterwegs	في الطريق	none		
@@ -1257,7 +1257,7 @@ A2	a2-07-two-way-direction	der Hammer	مطرقة	image	Hammer	🔨
 A2	a2-07-two-way-direction	der Nagel	مسمار	concrete		
 A2	a2-07-two-way-direction	die Bohrmaschine	مثقاب	concrete		
 A2	a2-07-two-way-direction	die Leiter	سُلّم (متنقّل)	image	Ladder	🪜
-A2	a2-07-two-way-direction	die Schraube	برغي	concrete		
+A2	a2-07-two-way-direction	die Schraube	برغي	image	Nut and bolt	🔩
 A2	a2-07-two-way-direction	aufbauen	يركّب	none		
 A2	a2-07-two-way-direction	abbauen	يفكّك	none		
 A2	a2-07-two-way-direction	die Glühbirne	مصباح كهربائي (لمبة)	image	Light bulb	💡
@@ -1385,7 +1385,7 @@ A2	a2-13-comparative	weniger	أقلّ	none
 A2	a2-13-comparative	besser	أفضل	none		
 A2	a2-13-comparative	die Großstadt	مدينة كبيرة	concrete		
 A2	a2-13-comparative	die Kleinstadt	مدينة صغيرة	concrete		
-A2	a2-13-comparative	die Landschaft	منظر طبيعي	concrete		
+A2	a2-13-comparative	die Landschaft	منظر طبيعي	image	National park	🏞️
 A2	a2-13-comparative	der Einwohner	ساكن / نسمة	none		
 A2	a2-13-comparative	die Umgebung	المحيط / الضواحي	none		
 A2	a2-13-comparative	der Verkehr	حركة المرور	concrete		
@@ -1525,7 +1525,7 @@ A2	a2-19-dass	die Umwelt	البيئة	none
 A2	a2-19-dass	der Umweltschutz	حماية البيئة	none		
 A2	a2-19-dass	schützen	يحمي	none		
 A2	a2-19-dass	die Energie	طاقة	none		
-A2	a2-19-dass	der Strom	الكهرباء	concrete		
+A2	a2-19-dass	der Strom	الكهرباء	image	High voltage	⚡
 A2	a2-19-dass	sparen	يوفّر / يدّخر	none		
 A2	a2-19-dass	trennen	يفرز / يفصل	none		
 A2	a2-19-dass	das Plastik	بلاستيك	concrete		
@@ -1537,7 +1537,7 @@ A2	a2-19-dass	die Mülltrennung	فرز النفايات	none
 A2	a2-19-dass	umweltfreundlich	صديق للبيئة	none		
 A2	a2-19-dass	der Abfall	فضلات / نفايات	concrete		
 A2	a2-19-dass	die Pfandflasche	زجاجة مسترجعة (برهن)	concrete		
-A2	a2-19-dass	wegwerfen	يرمي	concrete		
+A2	a2-19-dass	wegwerfen	يرمي	image	Litter in bin sign	🚮
 A2	a2-19-dass	der Biomüll	النفايات العضوية	concrete		
 A2	a2-19-dass	überzeugt	مقتنع	none		
 A2	a2-19-dass	behaupten	يدّعي / يزعم	none		
@@ -1593,7 +1593,7 @@ A2	a2-22-reflexive-verbs	sich anziehen	يرتدي ملابسه	concrete
 A2	a2-22-reflexive-verbs	sich ausziehen	يخلع ملابسه	concrete		
 A2	a2-22-reflexive-verbs	sich kämmen	يمشّط شعره	concrete		
 A2	a2-22-reflexive-verbs	sich rasieren	يحلق (ذقنه)	concrete		
-A2	a2-22-reflexive-verbs	sich schminken	تضع مساحيق التجميل	concrete		
+A2	a2-22-reflexive-verbs	sich schminken	تضع مساحيق التجميل	image	Lipstick	💄
 A2	a2-22-reflexive-verbs	sich beeilen	يستعجل	none		
 A2	a2-22-reflexive-verbs	sich ausruhen	يستريح	none		
 A2	a2-22-reflexive-verbs	sich fühlen	يشعر	none		
@@ -1768,7 +1768,7 @@ A2	a2-29-travel-problems	erstatten	يُرجع (المال)	none
 A2	a2-29-travel-problems	die Reiseversicherung	تأمين السفر	none		
 A2	a2-29-travel-problems	stornieren	يلغي (حجزاً)	none		
 A2	a2-29-travel-problems	der Anschluss	الرحلة الموالية (للتواصل)	none		
-A2	a2-29-travel-problems	der Zoll	الجمارك	image	Customs	🛃
+A2	a2-29-travel-problems	der Zoll	الجمارك	concrete		
 A2	a2-29-travel-problems	die Handtasche	حقيبة يد	image	Handbag	👜
 A2	a2-29-travel-problems	der Ersatz	بديل	none		
 A2	a2-30-flat-hunting	der Mietvertrag	عقد الإيجار	none		
@@ -1793,7 +1793,7 @@ A2	a2-30-flat-hunting	das Haustier	حيوان أليف	none
 A2	a2-30-flat-hunting	die Lage	الموقع	none		
 A2	a2-30-flat-hunting	die Kündigung	إشعار الفسخ	none		
 A2	a2-30-flat-hunting	die Garage	مرآب	concrete		
-A2	a2-30-flat-hunting	das Hochhaus	عمارة عالية	concrete		
+A2	a2-30-flat-hunting	das Hochhaus	عمارة عالية	image	Office building	🏢
 A2	a2-31-house-rules	die Hausordnung	نظام البيت (العمارة)	none		
 A2	a2-31-house-rules	die Mittagsruhe	وقت الهدوء بعد الظهر	none		
 A2	a2-31-house-rules	die Nachtruhe	وقت الهدوء الليلي	none		
@@ -1805,7 +1805,7 @@ A2	a2-31-house-rules	der Elektriker	كهربائي	concrete
 A2	a2-31-house-rules	tropfen	يقطر	concrete		
 A2	a2-31-house-rules	verstopft	مسدود	concrete		
 A2	a2-31-house-rules	undicht	يسرّب	concrete		
-A2	a2-31-house-rules	der Wasserhahn	حنفية	concrete		
+A2	a2-31-house-rules	der Wasserhahn	حنفية	image	Potable water	🚰
 A2	a2-31-house-rules	die Klingel	جرس الباب	concrete		
 A2	a2-31-house-rules	das Schloss	قفل	image	Locked	🔒
 A2	a2-31-house-rules	der Schimmel	عفن	concrete		
@@ -1867,21 +1867,21 @@ A2	a2-34-customs	der Brauch	عادة (تقليد)	none
 A2	a2-34-customs	die Sitte	عُرف	none		
 A2	a2-34-customs	das Feuerwerk	ألعاب نارية	image	Fireworks	🎆
 A2	a2-34-customs	der Karneval	الكرنفال	concrete		
-A2	a2-34-customs	die Laterne	فانوس	concrete		
+A2	a2-34-customs	die Laterne	فانوس	image	Red paper lantern	🏮
 A2	a2-34-customs	fasten	يصوم	none		
 A2	a2-34-customs	das Fastenbrechen	الإفطار	none		
 A2	a2-34-customs	religiös	ديني / متديّن	none		
 A2	a2-34-customs	beten	يصلّي	concrete		
 A2	a2-34-customs	das Gebet	صلاة	none		
 A2	a2-34-customs	die Süßigkeit	حلوى	image	Candy	🍬
-A2	a2-34-customs	das Lamm	خروف	concrete		
+A2	a2-34-customs	das Lamm	خروف	image	Ewe	🐑
 A2	a2-34-customs	die Verwandtschaft	العائلة الممتدّة (الأقارب جميعاً)	none		
 A2	a2-34-customs	die Gastfreundschaft	كرم الضيافة	none		
 A2	a2-34-customs	der Gastgeber	المُضيف	concrete		
 A2	a2-34-customs	die Gastgeberin	المُضيفة	concrete		
 A2	a2-34-customs	der Muttertag	عيد الأمّ	none		
 A2	a2-34-customs	das Volksfest	مهرجان شعبي	none		
-A2	a2-34-customs	der Jahrmarkt	سوق موسمية (مع ألعاب)	concrete		
+A2	a2-34-customs	der Jahrmarkt	سوق موسمية (مع ألعاب)	image	Ferris wheel	🎡
 A2	a2-34-customs	das Kostüm	زيّ تنكّري	concrete		
 A2	a2-34-customs	jedes Mal	في كلّ مرّة	none		
 A2	a2-34-customs	festlich	احتفالي	none		

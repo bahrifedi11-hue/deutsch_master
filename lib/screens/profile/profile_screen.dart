@@ -4,6 +4,7 @@ import '../../widgets/tab_page.dart';
 import '../motivation/motivation_cards.dart';
 import '../onboarding/study_plan_tile.dart';
 import '../placement/placement_cards.dart';
+import 'about_screen.dart';
 
 /// «حسابي»: إعدادات الطالب ونتائجه.
 class ProfileScreen extends StatelessWidget {
@@ -24,6 +25,8 @@ class ProfileScreen extends StatelessWidget {
         StudyPlanTile(),
         SizedBox(height: 12),
         PlacementTile(),
+        SizedBox(height: 12),
+        AboutTile(),
       ],
     );
   }
