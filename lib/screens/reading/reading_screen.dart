@@ -553,7 +553,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
               Text(
                 'لم تنجح الجملة ${failure.sentence + 1}: قرأت '
                 '${failure.percent}% من كلماتها قراءة صحيحة، وتحتاج إلى '
-                '$readAloudPassPercent%. أعد قراءتها من أوّلها، أو تخطَّها '
+                '$readAloudSentencePassPercent%. أعد قراءتها من أوّلها، أو تخطَّها '
                 'فتُحسب خاطئة.',
                 key: const ValueKey('reading-sentence-failed'),
                 style: textTheme.bodyMedium,

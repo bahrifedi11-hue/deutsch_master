@@ -92,7 +92,7 @@ class SentenceFailure {
 
 /// حالة القراءة بالصوت متاع نص كامل.
 class SentenceReading {
-  SentenceReading(this.text, {this.passPercent = readAloudPassPercent})
+  SentenceReading(this.text, {this.passPercent = readAloudSentencePassPercent})
     : tokens = readingTokens(text) {
     keys = tokens.map(normalizeWord).toList();
     sentences = splitSentences(tokens);

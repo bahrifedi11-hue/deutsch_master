@@ -6,6 +6,10 @@ library;
 /// بلاصة وحدة باش تتبدّل بسهولة.
 const readAloudPassPercent = 90;
 
+/// النجاح في جملة وحدة في القراءة بالصوت (باش نتعدّاو للجملة الجاية): أقل
+/// من النص الكل، لأنو في جملة قصيرة غلطة وحدة تنقّص برشا.
+const readAloudSentencePassPercent = 80;
+
 /// النجاح في أسئلة الفهم.
 const readingQuizPassPercent = 70;
 

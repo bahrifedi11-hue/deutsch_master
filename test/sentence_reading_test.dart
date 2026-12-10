@@ -1,4 +1,5 @@
 import 'package:deutsch_master/data/course.dart';
+import 'package:deutsch_master/models/reading.dart';
 import 'package:deutsch_master/services/read_aloud.dart';
 import 'package:deutsch_master/services/sentence_reading.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -156,13 +157,36 @@ void main() {
     const text =
         'Das Haus ist in der Stadt. Es ist groß und schön. Die Tür ist neu.';
 
-    test('كلمة غالطة (5 من 6): الجملة ما نجحتش، والكلام اللي بعدها ما '
-        'يتحسبش', () {
+    test('الجملة تنجح بـ80%، والنص الكل يلزمو 90%', () {
+      // كلمة غالطة من 6 (83%) ومن 5 (80%): الجملتين ينجحو.
       final r = SentenceReading(text)
-        ..hear('das haus ist in der katze es ist groß und schön');
+        ..hear('das haus ist in der katze es ist groß und alt die tür ist neu');
+      expect(r.failure, isNull);
+      expect(r.done, isTrue);
+      expect(r.result.words[5].status, ReadWordStatus.wrong);
+      expect(r.result.words[10].status, ReadWordStatus.wrong);
+      // والنص الكل يلزمو 90%: 13 من 15 = 86%.
+      expect(r.result.percent, 13 * 100 ~/ 15);
+      expect(r.result.percent, lessThan(readAloudPassPercent));
+    });
+
+    test('كلمة غالطة من 4 (75%): ما نجحتش', () {
+      final r = SentenceReading(text)
+        ..hear(
+          'das haus ist in der stadt es ist groß und schön die tür ist alt',
+        )
+        ..endSession();
+      expect(r.current, 2);
+      expect(r.failure!.percent, 75);
+    });
+
+    test('زوز كلمات غالطين من 6 (66%): الجملة ما نجحتش، والكلام اللي بعدها '
+        'ما يتحسبش', () {
+      final r = SentenceReading(text)
+        ..hear('das haus ist in die katze es ist groß und schön');
       expect(r.current, 0, reason: 'ما نتعدّاوش للجملة الجاية');
       expect(r.failure!.sentence, 0);
-      expect(r.failure!.percent, 5 * 100 ~/ 6);
+      expect(r.failure!.percent, 4 * 100 ~/ 6);
       expect(r.needsNewSession, isTrue);
       // الكلمات تقعد ظاهرة كيف تسمعت باش يشوف الغلطة.
       expect(r.result.words[5].status, ReadWordStatus.wrong);
@@ -172,8 +196,9 @@ void main() {
         expect(r.result.words[i].status, ReadWordStatus.pending);
       }
 
-      // كلام زايد في نفس الجلسة ما يبدّل شي.
-      r.hear('das haus ist in der katze es ist groß und schön die tür ist neu');
+      // الطالب كمّل يقرا: الكلام في نفس الجلسة ما يبدّل شي، والجملة
+      // الجاية يعاودها من بعد.
+      r.hear('das haus ist in die katze es ist groß und schön die tür ist neu');
       expect(r.current, 0);
       r.endSession();
       expect(r.resumeWord, 'Das', reason: 'يعاود من أوّل الجملة');
@@ -187,14 +212,20 @@ void main() {
       r.hear('das haus ist in der stadt');
       expect(r.current, 1);
       expect(r.result.words[5].status, ReadWordStatus.correct);
+      expect(
+        r.result.words[6].status,
+        ReadWordStatus.pending,
+        reason: 'الجملة الجاية تتقرا من جديد',
+      );
     });
 
-    test('كلمة ناقصة وسط الجملة: ما نجحتش', () {
+    test('زوز كلمات ناقصين وسط الجملة: ما نجحتش', () {
       final r = SentenceReading(text)
-        ..hear('das haus ist der stadt')
+        ..hear('das haus der stadt')
         ..endSession();
       expect(r.current, 0);
-      expect(r.failure!.percent, 5 * 100 ~/ 6);
+      expect(r.failure!.percent, 4 * 100 ~/ 6);
+      expect(r.result.words[2].status, ReadWordStatus.missed);
       expect(r.result.words[3].status, ReadWordStatus.missed);
     });
 
@@ -224,7 +255,7 @@ void main() {
 
     test('الجملة المتخطّاة تتحسب غالطة، ونكمّلو بالجاية', () {
       final r = SentenceReading(text)
-        ..hear('das haus ist in der katze')
+        ..hear('das haus ist in die katze')
         ..endSession();
       expect(r.failure, isNotNull);
       r.skipSentence();

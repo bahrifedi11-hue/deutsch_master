@@ -178,11 +178,11 @@ void main() {
       expect(find.byKey(const ValueKey('reading-colored')), findsNothing);
       expect(find.byKey(const ValueKey('reading-paused')), findsOneWidget);
 
-      // يكمّل بأغلاط (كلمة من 4): الجملة الأولى ما نجحتش، ما نتعدّاوش.
+      // يكمّل بأغلاط (كلمة من 2): الجملة الأولى ما نجحتش، ما نتعدّاوش.
       recognizer
         ..transcript = [
           for (var i = 2; i < tokens.length; i++)
-            i % 4 == 0 && i < tokens.length - 1 ? 'xx' : tokens[i],
+            i % 2 == 0 && i < tokens.length - 1 ? 'xx' : tokens[i],
         ].join(' ')
         ..starts = 0;
       await tapVisible(tester, find.byKey(const ValueKey('reading-resume')));
