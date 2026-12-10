@@ -140,6 +140,9 @@ class SttRecognizer implements SpeechRecognizer {
   /// اللغة اللي نطلبوها ديما.
   static const localeId = 'de-DE';
 
+  /// السكتة اللي توقّف الجلسة: الطالب يقرا ويوقف شوية بين الكلمات.
+  static const pauseFor = Duration(seconds: 8);
+
   /// خيارات الاستماع: الألماني، بالنتائج الجزئية، ومن غير onDevice.
   static SpeechListenOptions get listenOptions => SpeechListenOptions(
     localeId: localeId,
@@ -147,7 +150,7 @@ class SttRecognizer implements SpeechRecognizer {
     partialResults: true,
     cancelOnError: true,
     listenMode: ListenMode.dictation,
-    pauseFor: const Duration(seconds: 5),
+    pauseFor: pauseFor,
     listenFor: const Duration(minutes: 5),
   );
 

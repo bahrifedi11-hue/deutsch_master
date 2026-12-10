@@ -1,9 +1,12 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../models/reading.dart';
 import '../../services/mistake_explainer.dart';
 import '../../services/read_aloud.dart';
 import '../../services/screen_guard.dart';
+import '../../services/sentence_reading.dart';
 import '../../services/speech_recognizer.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -54,10 +57,20 @@ class _ReadingScreenState extends State<ReadingScreen> {
   SpeechStatus? _status;
   bool _listening = false;
 
-  /// آخر استماع توقّف لأنو ما جا حتى كلام.
+  /// آخر استماع توقّف لأنو ما جا حتى كلام، والطالب ما بداش.
   bool _noResponse = false;
-  final List<String> _segments = [];
-  String _current = '';
+
+  /// التسجيل وقف قبل آخر النص: يكمّل من أوّل كلمة ما تسمعتش.
+  bool _paused = false;
+
+  /// القراءة جملة بجملة (null قبل ما يبدا).
+  SentenceReading? _reading;
+
+  /// جلسات متتالية توفات من غير حتى كلمة (المحرّك يتعاود وحدو).
+  int _emptySessions = 0;
+  static const _maxEmptySessions = 3;
+
+  /// النتيجة النهائية، كي يكمّل النص الكل.
   ReadAloudResult? _aloud;
   bool _skipped = false;
   String? _explanation;
@@ -108,63 +121,100 @@ class _ReadingScreenState extends State<ReadingScreen> {
     if (mounted) setState(() => _status = status);
   }
 
+  /// يبدا القراءة من أوّل النص.
   Future<void> _startListening() async {
     setState(() {
-      _listening = true;
-      _noResponse = false;
+      _reading = SentenceReading(passage.text);
       _aloud = null;
       _explanation = null;
-      _segments.clear();
-      _current = '';
+      _paused = false;
+      _noResponse = false;
+      _emptySessions = 0;
+      _listening = true;
+    });
+    await _listenSession();
+  }
+
+  /// يكمّل من أوّل كلمة ما تسمعتش.
+  Future<void> _resume() async {
+    setState(() {
+      _paused = false;
+      _noResponse = false;
+      _emptySessions = 0;
+      _listening = true;
     });
     await _listenSession();
   }
 
   Future<void> _listenSession() async {
+    var heard = false;
     await _recognizer!.start(
       onText: (text) {
-        if (mounted) setState(() => _current = text);
+        if (!mounted || !_listening) return;
+        if (text.trim().isNotEmpty) heard = true;
+        setState(() => _reading!.hear(text));
+        if (_reading!.done) _complete();
       },
       onDone: (end) {
         if (!mounted || !_listening) return;
-        if (end == SpeechEnd.complete) {
-          // نافذة Google رجّعت النص الكامل: نصحّحو بيه.
-          _stopListening();
+        final reading = _reading!;
+        setState(reading.endSession);
+        if (reading.done) {
+          _complete();
           return;
         }
-        if (end == SpeechEnd.noResponse) {
-          // ما جا حتى كلام في الوقت: كان ما سمعنا شي، نورّيو رسالة؛ وإلا
-          // نكمّلو باللي سمعناه كأنو ضغط «انتهيت».
-          if (_segments.isEmpty && _current.trim().isEmpty) {
+        _emptySessions = heard ? 0 : _emptySessions + 1;
+        switch (end) {
+          case SpeechEnd.finished when _emptySessions < _maxEmptySessions:
+            // سكت شوية: نكمّلو نسمعو من وين وقف.
+            _listenSession();
+          case SpeechEnd.complete when heard && reading.atSentenceStart:
+            // نافذة Google رجّعت جملة كاملة: نفتحوها للجملة الجاية وحدنا.
+            _listenSession();
+          case SpeechEnd.noResponse when !reading.started:
+            // ما جا حتى كلام والطالب ما بداش: رسالة.
             setState(() {
               _listening = false;
               _noResponse = true;
             });
-          } else {
-            _stopListening();
-          }
-          return;
+          default:
+            // التسجيل وقف وسط النص: «تابع من حيث توقّفت».
+            _pause();
         }
-        // الجلسة توفات (سكت شوية): نكمّلو نسمعو حتى يضغط «انتهيت».
-        _commitSegment();
-        _listenSession();
       },
     );
   }
 
-  void _commitSegment() {
-    if (_current.trim().isNotEmpty) _segments.add(_current.trim());
-    _current = '';
+  void _pause() {
+    setState(() {
+      _listening = false;
+      _paused = true;
+    });
+    unawaited(_recognizer?.stop());
   }
 
+  /// الطالب ضغط «توقّف»: الكلمات اللي وصلها تتثبّت.
   Future<void> _stopListening() async {
     setState(() => _listening = false);
     await _recognizer?.stop();
     if (!mounted) return;
+    final reading = _reading!;
+    setState(reading.endSession);
+    if (reading.done) {
+      _complete();
+    } else {
+      setState(() => _paused = true);
+    }
+  }
+
+  /// النص كمل: النتيجة النهائية.
+  void _complete() {
     setState(() {
-      _commitSegment();
-      _aloud = compareReading(passage.text, _segments.join(' '));
+      _listening = false;
+      _paused = false;
+      _aloud = _reading!.result;
     });
+    unawaited(_recognizer?.stop());
   }
 
   Future<void> _explain() async {
@@ -295,6 +345,24 @@ class _ReadingScreenState extends State<ReadingScreen> {
             ),
             const SizedBox(height: 12),
           ],
+          if (!passed) ...[
+            // الطالب يعرف من الأوّل اللي القراءة بالصوت تجي بعد الأسئلة.
+            Row(
+              key: const ValueKey('reading-aloud-hint'),
+              children: [
+                const Icon(Icons.mic, color: AppColors.red),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    'بعد أسئلة الفهم تقرأ النص بصوتك. تصل إلى هذه الخطوة '
+                    'عندما تحصل على $readingQuizPassPercent% على الأقل.',
+                    style: Theme.of(context).textTheme.bodyMedium,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 12),
+          ],
           if (_checked)
             ResultBanner(
               good: passed,
@@ -368,17 +436,27 @@ class _ReadingScreenState extends State<ReadingScreen> {
     }
 
     final passed = aloud != null && aloud.percent >= readAloudPassPercent;
+    final reading = _reading;
     final Widget bottom;
     if (_listening) {
       bottom = StepButton(
         key: const ValueKey('reading-stop'),
-        label: 'انتهيت',
+        label: 'توقّف',
+        icon: Icons.stop,
         onPressed: _stopListening,
+      );
+    } else if (_paused) {
+      bottom = StepButton(
+        key: const ValueKey('reading-resume'),
+        label: 'تابع من حيث توقّفت',
+        icon: Icons.mic,
+        onPressed: _resume,
       );
     } else if (aloud == null) {
       bottom = StepButton(
         key: const ValueKey('reading-start'),
         label: 'ابدأ القراءة',
+        icon: Icons.mic,
         onPressed: _startListening,
       );
     } else if (passed) {
@@ -391,6 +469,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
       bottom = StepButton(
         key: const ValueKey('reading-retry-aloud'),
         label: 'أعد القراءة',
+        icon: Icons.mic,
         onPressed: _startListening,
       );
     }
@@ -401,21 +480,59 @@ class _ReadingScreenState extends State<ReadingScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            _listening
-                ? 'أستمع إليك… اقرأ النص كلّه بصوت واضح، ثم اضغط «انتهيت».'
-                : 'اضغط «ابدأ القراءة» واقرأ النص كلّه بصوت واضح. تحتاج إلى '
-                      '$readAloudPassPercent% من الكلمات صحيحة.',
-            style: textTheme.bodyMedium,
-          ),
-          const SizedBox(height: 12),
-          if (_listening)
-            const Center(
-              child: Icon(Icons.mic, size: 40, color: AppColors.red),
-            ),
-          if (aloud == null)
-            _passageText(context)
-          else ...[
+          if (aloud == null) ...[
+            if (_paused)
+              Text.rich(
+                key: const ValueKey('reading-paused'),
+                TextSpan(
+                  children: [
+                    const TextSpan(
+                      text: 'توقّف التسجيل قبل نهاية النص. تابع القراءة من '
+                          'كلمة ',
+                    ),
+                    TextSpan(
+                      text: GermanText.isolate(reading!.resumeWord ?? ''),
+                      style: const TextStyle(fontWeight: FontWeight.w700),
+                    ),
+                    const TextSpan(text: '.'),
+                  ],
+                ),
+                style: textTheme.bodyMedium,
+              )
+            else
+              Text(
+                _listening
+                    ? 'أستمع إليك… اقرأ الجملة المظلّلة بصوت واضح. عندما '
+                          'تُسمع كلّها ننتقل إلى الجملة التالية.'
+                    : 'اضغط «ابدأ القراءة» واقرأ النص جملةً جملةً بصوت '
+                          'واضح. تحتاج إلى $readAloudPassPercent% من الكلمات '
+                          'صحيحة.',
+                style: textTheme.bodyMedium,
+              ),
+            if (reading != null && !reading.done) ...[
+              const SizedBox(height: 6),
+              Text(
+                'الجملة ${reading.current + 1} من ${reading.sentences.length}',
+                key: const ValueKey('reading-sentence-progress'),
+                style: textTheme.bodySmall,
+              ),
+            ],
+            const SizedBox(height: 12),
+            if (_listening)
+              const Center(
+                child: Icon(Icons.mic, size: 40, color: AppColors.red),
+              ),
+            if (reading == null)
+              _passageText(context)
+            else
+              _ColoredPassage(
+                key: const ValueKey('reading-live'),
+                text: passage.text,
+                result: reading.result,
+                sentence: reading.currentSentence,
+                resumeAt: _paused ? reading.resumeAt : null,
+              ),
+          ] else ...[
             ResultBanner(
               good: passed,
               textKey: const ValueKey('reading-aloud-result'),
@@ -426,7 +543,11 @@ class _ReadingScreenState extends State<ReadingScreen> {
                         'الملوّنة بالأحمر خاطئة، والمشطوبة لم تُسمع.',
             ),
             const SizedBox(height: 12),
-            _ColoredPassage(text: passage.text, result: aloud),
+            _ColoredPassage(
+              key: const ValueKey('reading-colored'),
+              text: passage.text,
+              result: aloud,
+            ),
             if (aloud.mistakes.isNotEmpty) ...[
               const SizedBox(height: 16),
               Text('الأخطاء', style: textTheme.titleMedium),
@@ -622,52 +743,80 @@ class _OptionButton extends StatelessWidget {
   }
 }
 
-/// النص بألوان القراءة: الأخضر صحيح، الأحمر غالط، والمشطوب ما تسمعش.
-/// الفواصل بين الكلمات (والفقرات) تقعد كيف هي في النص.
+/// النص بألوان القراءة: الذهبي صحيح، الأحمر غالط، والمشطوب ما تسمعش؛ اللي
+/// ما وصلهاش الطالب بلا لون. [sentence] (الجملة الحالية) مظلّلة، و[resumeAt]
+/// (الكلمة اللي يكمّل منها) بالخط العريض. الفواصل بين الكلمات (والفقرات)
+/// تقعد كيف هي في النص.
 class _ColoredPassage extends StatelessWidget {
-  const _ColoredPassage({required this.text, required this.result});
+  const _ColoredPassage({
+    super.key,
+    required this.text,
+    required this.result,
+    this.sentence,
+    this.resumeAt,
+  });
 
   final String text;
   final ReadAloudResult result;
+  final ReadingSentence? sentence;
+  final int? resumeAt;
 
   @override
   Widget build(BuildContext context) {
     final base = Theme.of(context).textTheme.bodyLarge?.copyWith(height: 1.6);
+    final sentence = this.sentence;
+    bool inSentence(int k) =>
+        sentence != null && k >= sentence.start && k < sentence.end;
+    // الجملة الحالية: الأحمر الفاتح (الحالة النشطة في الهوية).
+    const highlight = TextStyle(backgroundColor: AppColors.primarySoft);
+
     final spans = <InlineSpan>[];
     var last = 0;
     var k = 0;
     for (final m in RegExp(r'\S+').allMatches(text)) {
       if (m.start > last) {
-        spans.add(TextSpan(text: text.substring(last, m.start)));
+        // الفراغ بين كلمتين من نفس الجملة مظلّل كذلك.
+        spans.add(
+          TextSpan(
+            text: text.substring(last, m.start),
+            style: inSentence(k) && inSentence(k - 1) ? highlight : null,
+          ),
+        );
       }
       final word = k < result.words.length ? result.words[k] : null;
-      k++;
+      final status = switch (word?.status) {
+        ReadWordStatus.correct => const TextStyle(color: AppColors.correct),
+        ReadWordStatus.wrong => const TextStyle(
+          color: AppColors.wrong,
+          fontWeight: FontWeight.w700,
+          decoration: TextDecoration.underline,
+        ),
+        ReadWordStatus.missed => const TextStyle(
+          color: AppColors.textSecondary,
+          decoration: TextDecoration.lineThrough,
+        ),
+        ReadWordStatus.pending || null => const TextStyle(),
+      };
       spans.add(
         TextSpan(
           text: m.group(0),
-          style: switch (word?.status) {
-            ReadWordStatus.correct => const TextStyle(color: AppColors.correct),
-            ReadWordStatus.wrong => const TextStyle(
-              color: AppColors.wrong,
-              fontWeight: FontWeight.w700,
-              decoration: TextDecoration.underline,
-            ),
-            ReadWordStatus.missed => const TextStyle(
-              color: AppColors.textSecondary,
-              decoration: TextDecoration.lineThrough,
-            ),
-            null => null,
-          },
+          style: status
+              .merge(inSentence(k) ? highlight : null)
+              .merge(
+                k == resumeAt
+                    ? const TextStyle(
+                        fontWeight: FontWeight.w700,
+                        decoration: TextDecoration.underline,
+                      )
+                    : null,
+              ),
         ),
       );
+      k++;
       last = m.end;
     }
     if (last < text.length) spans.add(TextSpan(text: text.substring(last)));
-    return GermanText.rich(
-      TextSpan(children: spans),
-      key: const ValueKey('reading-colored'),
-      style: base,
-    );
+    return GermanText.rich(TextSpan(children: spans), style: base);
   }
 }
 

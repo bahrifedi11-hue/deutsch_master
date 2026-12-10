@@ -173,25 +173,39 @@ class _ScrollEdge extends StatelessWidget {
 
 /// الزرّ الرئيسي تحت كل خطوة.
 class StepButton extends StatelessWidget {
-  const StepButton({super.key, required this.label, required this.onPressed});
+  const StepButton({
+    super.key,
+    required this.label,
+    required this.onPressed,
+    this.icon,
+  });
 
   final String label;
   final VoidCallback? onPressed;
 
+  /// أيقونة قبل النص (مثلاً الميكروفون في القراءة بالصوت).
+  final IconData? icon;
+
   @override
   Widget build(BuildContext context) {
-    return FilledButton(
-      onPressed: onPressed,
-      style: FilledButton.styleFrom(
-        minimumSize: const Size.fromHeight(52),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-        textStyle: const TextStyle(
-          fontFamily: 'Tajawal',
-          fontSize: 17,
-          fontWeight: FontWeight.w700,
-        ),
+    final style = FilledButton.styleFrom(
+      minimumSize: const Size.fromHeight(52),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+      textStyle: const TextStyle(
+        fontFamily: 'Tajawal',
+        fontSize: 17,
+        fontWeight: FontWeight.w700,
       ),
-      child: Text(label),
+    );
+    final icon = this.icon;
+    if (icon == null) {
+      return FilledButton(onPressed: onPressed, style: style, child: Text(label));
+    }
+    return FilledButton.icon(
+      onPressed: onPressed,
+      style: style,
+      icon: Icon(icon, size: 24),
+      label: Text(label),
     );
   }
 }

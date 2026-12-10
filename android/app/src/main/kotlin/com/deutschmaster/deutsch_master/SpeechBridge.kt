@@ -26,6 +26,9 @@ class SpeechBridge(
     companion object {
         const val GOOGLE_APP = "com.google.android.googlequicksearchbox"
         const val DIALOG_REQUEST = 4711
+
+        /** السكتة اللي تسكّر الجلسة: الطالب يقرا ويوقف شوية بين الكلمات. */
+        const val SILENCE_MILLIS = 5000L
     }
 
     private var recognizer: SpeechRecognizer? = null
@@ -68,6 +71,9 @@ class SpeechBridge(
             putExtra(RecognizerIntent.EXTRA_LANGUAGE, language)
             putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, language)
             putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 1)
+            // يخلّي الطالب يوقف شوية وهو يقرا من غير ما تتسكّر الجلسة.
+            putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, SILENCE_MILLIS)
+            putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, SILENCE_MILLIS)
         }
 
     // ── محرّك تطبيق Google مباشرة ────────────────────────────────────────
@@ -122,8 +128,6 @@ class SpeechBridge(
         activity.startActivityForResult(
             speechIntent(language).apply {
                 putExtra(RecognizerIntent.EXTRA_PROMPT, "Deutsch")
-                // يخلّي الطالب يوقف شوية وهو يقرا من غير ما تتسكّر النافذة.
-                putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 3000)
             },
             DIALOG_REQUEST,
         )

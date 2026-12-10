@@ -115,7 +115,7 @@ void main() {
     expect(s.ends, [SpeechEnd.complete]);
   });
 
-  testWidgets('الجلسة توفى من غير حتى كلمة: النافذة، والجلسات الجاية كذلك', (
+  testWidgets('المحرّك عمرو ما سمع شي: جلستين فارغتين، ومن بعد النافذة', (
     tester,
   ) async {
     final native = FakeNativeSpeech(dialogText: 'Danke');
@@ -127,17 +127,57 @@ void main() {
     await tester.pump();
     expect(r.engine, 'stream');
 
+    // الجلسة الفارغة الأولى: ترجع كيف ما هي (الطالب ينجم يكون سكت برك).
     final s = Session();
+    unawaited(s.start(r));
+    await tester.pump(const Duration(seconds: 11));
+    expect(native.dialogs, 0);
+    expect(s.ends, [SpeechEnd.noResponse]);
+    expect(r.engine, 'stream');
+
+    // الثانية: المحرّك ما يخدمش، النافذة، والجلسات الجاية كذلك.
     unawaited(s.start(r));
     await tester.pump(const Duration(seconds: 11));
     expect(native.dialogs, 1);
     expect(s.texts, ['Danke']);
-    expect(s.ends, [SpeechEnd.complete]);
+    expect(s.ends, [SpeechEnd.noResponse, SpeechEnd.complete]);
     expect(r.engine, 'dialog');
 
     unawaited(s.start(r));
     await tester.pump();
     expect(native.dialogs, 2);
+  });
+
+  testWidgets('المحرّك خدم مرّة: السكتات ما تحلّش النافذة أبداً', (
+    tester,
+  ) async {
+    final native = FakeNativeSpeech(dialogText: 'x');
+    // الجلسة الأولى تجيب «Hallo»، اللي بعدها فارغة (الطالب ساكت).
+    final r = FallbackRecognizer(
+      native: native,
+      stt: () => FakeRecognizer(transcript: 'Hallo'),
+    );
+    unawaited(r.initialize());
+    await tester.pump();
+
+    final s = Session();
+    unawaited(s.start(r));
+    await tester.pump();
+    await r.stop();
+    expect(s.texts, ['Hallo']);
+
+    for (var i = 0; i < 3; i++) {
+      unawaited(s.start(r));
+      await tester.pump(const Duration(seconds: 11));
+    }
+    expect(native.dialogs, 0);
+    expect(r.engine, 'stream');
+    expect(s.ends.length, 4);
+  });
+
+  test('السكتة أطول: speech_to_text يستنّى 8 ثواني', () {
+    expect(SttRecognizer.pauseFor, const Duration(seconds: 8));
+    expect(SttRecognizer.listenOptions.pauseFor, SttRecognizer.pauseFor);
   });
 
   test('الطالب وقّف بيدو: ما تتحلّش النافذة', () async {

@@ -2,7 +2,14 @@
 /// في النص صحيحة، ولا غالطة (قال حاجة أخرى)، ولا ما قالهاش.
 library;
 
-enum ReadWordStatus { correct, wrong, missed }
+enum ReadWordStatus {
+  correct,
+  wrong,
+  missed,
+
+  /// الطالب ما وصلهاش بعد (القراءة جملة بجملة): ما تتحسبش.
+  pending,
+}
 
 /// كلمة من النص كيف تتعرض، مع حالتها. الرموز وحدها (`–`) ما تتحسبش.
 class ReadWord {
@@ -17,7 +24,7 @@ class ReadWord {
   /// اللي سمعو التطبيق في بلاصتها كي تكون غالطة.
   final String? heard;
 
-  bool get counts => status != null;
+  bool get counts => status != null && status != ReadWordStatus.pending;
 }
 
 class ReadAloudResult {
@@ -103,24 +110,37 @@ int _editDistance(String a, String b) {
   return prev[b.length];
 }
 
-/// يقارن [spoken] مع [target] كلمة بكلمة (محاذاة بأقل عدد تعديلات).
-ReadAloudResult compareReading(String target, String spoken) {
-  final shown = target
-      .split(RegExp(r'\s+'))
-      .where((w) => w.isNotEmpty)
-      .toList();
-  final keys = shown.map(normalizeWord).toList();
-  final scored = [
-    for (var i = 0; i < shown.length; i++)
-      if (keys[i].isNotEmpty) i,
-  ];
-  final said = spoken
-      .split(RegExp(r'\s+'))
-      .map(normalizeWord)
-      .where((w) => w.isNotEmpty)
-      .toList();
+/// كلمات النص كيف تتعرض (مفصولة بالفراغات، بالترقيم).
+List<String> readingTokens(String text) =>
+    text.split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
 
-  final n = scored.length;
+/// الكلمات المسموعة للمقارنة ([normalizeWord])، من غير الفارغة.
+List<String> spokenWords(String spoken) =>
+    readingTokens(spoken).map(normalizeWord).where((w) => w.isNotEmpty).toList();
+
+/// محاذاة كلمات من النص ([WordAlignment.status] لكل وحدة) مع المسموع.
+class WordAlignment {
+  const WordAlignment(this.status, this.heard, this.used);
+
+  /// correct ولا wrong (تقابلت مع كلمة مسموعة) ولا missed.
+  final List<ReadWordStatus> status;
+
+  /// المسموع في بلاصة الكلمة الغالطة.
+  final List<String?> heard;
+
+  /// قدّاش كلمة مسموعة (من الأوّل) تستعملت في المحاذاة.
+  final int used;
+}
+
+/// يحاذي [target] (كلمات مسوّاة) مع [said] بأقل عدد تعديلات. كي يكون
+/// [prefix]، [said] تنجم تكمّل بكلام بعد [target] (الجملة الجاية): الكلمات
+/// المسموعة في الآخر ما تتحسبش زايدة.
+WordAlignment alignWords(
+  List<String> target,
+  List<String> said, {
+  bool prefix = false,
+}) {
+  final n = target.length;
   final m = said.length;
   // cost[i][j]: أقل تكلفة لمحاذاة أول i كلمة من النص مع أول j كلمة مسموعة.
   final cost = List.generate(n + 1, (_) => List<int>.filled(m + 1, 0));
@@ -132,7 +152,7 @@ ReadAloudResult compareReading(String target, String spoken) {
   }
   for (var i = 1; i <= n; i++) {
     for (var j = 1; j <= m; j++) {
-      final match = _close(keys[scored[i - 1]], said[j - 1]);
+      final match = _close(target[i - 1], said[j - 1]);
       cost[i][j] = [
         cost[i - 1][j - 1] + (match ? 0 : 1),
         cost[i - 1][j] + 1, // كلمة ما تقالتش
@@ -141,17 +161,25 @@ ReadAloudResult compareReading(String target, String spoken) {
     }
   }
 
-  final status = <int, ReadWordStatus>{};
-  final heard = <int, String>{};
+  // في [prefix]: أحسن طول من المسموع؛ كي يتساواو، الأطول (كلمة غالطة في
+  // آخر الجملة تتحسب غالطة، موش «ما تقالتش» وكلمة زايدة).
+  var end = m;
+  if (prefix) {
+    for (var j = m - 1; j >= 0; j--) {
+      if (cost[n][j] < cost[n][end]) end = j;
+    }
+  }
+
+  final status = List.filled(n, ReadWordStatus.missed);
+  final heard = List<String?>.filled(n, null);
   var i = n;
-  var j = m;
+  var j = end;
   while (i > 0) {
-    final index = scored[i - 1];
     if (j > 0) {
-      final match = _close(keys[index], said[j - 1]);
+      final match = _close(target[i - 1], said[j - 1]);
       if (cost[i][j] == cost[i - 1][j - 1] + (match ? 0 : 1)) {
-        status[index] = match ? ReadWordStatus.correct : ReadWordStatus.wrong;
-        if (!match) heard[index] = said[j - 1];
+        status[i - 1] = match ? ReadWordStatus.correct : ReadWordStatus.wrong;
+        if (!match) heard[i - 1] = said[j - 1];
         i--;
         j--;
         continue;
@@ -161,10 +189,27 @@ ReadAloudResult compareReading(String target, String spoken) {
         continue;
       }
     }
-    status[index] = ReadWordStatus.missed;
+    status[i - 1] = ReadWordStatus.missed;
     i--;
   }
+  return WordAlignment(status, heard, end);
+}
 
+/// يقارن [spoken] مع [target] كلمة بكلمة (محاذاة بأقل عدد تعديلات).
+ReadAloudResult compareReading(String target, String spoken) {
+  final shown = readingTokens(target);
+  final keys = shown.map(normalizeWord).toList();
+  final scored = [
+    for (var i = 0; i < shown.length; i++)
+      if (keys[i].isNotEmpty) i,
+  ];
+  final a = alignWords([for (final i in scored) keys[i]], spokenWords(spoken));
+  final status = <int, ReadWordStatus>{};
+  final heard = <int, String?>{};
+  for (var k = 0; k < scored.length; k++) {
+    status[scored[k]] = a.status[k];
+    heard[scored[k]] = a.heard[k];
+  }
   return ReadAloudResult(
     transcript: spoken.trim(),
     words: [

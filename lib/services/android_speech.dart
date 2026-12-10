@@ -128,8 +128,11 @@ class GoogleDirectRecognizer implements SpeechRecognizer {
 /// التعرّف على الكلام في Android، بالترتيب:
 /// 1. الخدمة الافتراضية بـ speech_to_text (`de-DE`، من غير onDevice)؛ ولا
 ///    محرّك تطبيق Google مباشرة كي الافتراضية موش متاع Google وهو موجود.
-/// 2. كان ما خدمش (التجهيز ما جاوبش، ولا الجلسة توفات من غير حتى كلمة):
-///    نافذة Google العادية، والنص اللي ترجّعو يتصحّح ([SpeechEnd.complete]).
+/// 2. كان ما خدمش: نافذة Google العادية، والنص اللي ترجّعو يتصحّح
+///    ([SpeechEnd.complete]). النافذة تتسكّر مع أوّل سكتة، فهي حلّ بديل برك:
+///    كي التجهيز ما جاوبش، ولا [emptySessionsBeforeDialog] جلسات متتالية من
+///    غير حتى كلمة والمحرّك عمرو ما سمع شي (كيف Redmi). المحرّك اللي خدم
+///    مرّة يقعد هو: سكتة الطالب (يقرا، يتنفّس) موش عطل.
 ///
 /// المحرّك في 1 محطوط داخل [GuardedRecognizer] (حدود الوقت)، أما النافذة
 /// لا: الطالب يحكي فيها قدّ ما يحب.
@@ -141,10 +144,15 @@ class FallbackRecognizer implements SpeechRecognizer {
 
   static const _infoTimeout = Duration(seconds: 3);
 
+  /// الجلسات الفارغة المتتالية قبل النافذة، كي المحرّك عمرو ما سمع شي.
+  static const emptySessionsBeforeDialog = 2;
+
   SpeechRecognizer? _stream;
   var _dialogAvailable = false;
   var _useDialog = false;
   var _stopped = false;
+  var _engineWorked = false;
+  var _emptySessions = 0;
 
   /// المحرّك المستعمل (للتستات والتشخيص).
   String get engine => _useDialog
@@ -198,8 +206,15 @@ class FallbackRecognizer implements SpeechRecognizer {
         onText(text);
       },
       onDone: (end) {
-        if (!heard && !_stopped && _dialogAvailable) {
-          // الخدمة ما فهمت حتى كلمة: نكمّلو بالنافذة، الجلسة هاذي والجايين.
+        if (heard) {
+          _engineWorked = true;
+          _emptySessions = 0;
+        } else if (!_stopped &&
+            _dialogAvailable &&
+            !_engineWorked &&
+            ++_emptySessions >= emptySessionsBeforeDialog) {
+          // المحرّك ما فهم حتى كلمة من الأوّل: نكمّلو بالنافذة، الجلسة هاذي
+          // والجايين.
           _useDialog = true;
           unawaited(_startDialog(onText, onDone));
           return;

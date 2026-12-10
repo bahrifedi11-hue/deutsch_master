@@ -277,6 +277,9 @@ class FakeNativeSpeech implements NativeSpeech {
   String? dialogText;
   String googleText;
   int dialogs = 0;
+
+  /// النصوص اللي ترجّعها النافذة بالترتيب؛ كي تفرغ، [dialogText].
+  final List<String?> dialogQueue = [];
   int googleStarts = 0;
 
   @override
@@ -304,7 +307,7 @@ class FakeNativeSpeech implements NativeSpeech {
   @override
   Future<String?> dialog() async {
     dialogs++;
-    return dialogText;
+    return dialogQueue.isNotEmpty ? dialogQueue.removeAt(0) : dialogText;
   }
 }
 

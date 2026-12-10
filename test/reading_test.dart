@@ -2,6 +2,7 @@ import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/models/reading.dart';
 import 'package:deutsch_master/screens/reading/reading_screen.dart';
 import 'package:deutsch_master/services/read_aloud.dart';
+import 'package:deutsch_master/services/sentence_reading.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -146,9 +147,13 @@ void main() {
   });
 
   group('شاشة القراءة', () {
-    testWidgets('الاستماع، الفهم، والقراءة بالصوت حتى النجاح', (tester) async {
+    testWidgets('الاستماع، الفهم، والقراءة بالصوت جملة بجملة حتى النجاح', (
+      tester,
+    ) async {
       final recognizer = useFakeRecognizer(text: 'Das Haus');
       final progress = await pumpReading(tester, passage);
+      final tokens = readingTokens(passage.text);
+      final sentences = splitSentences(tokens).length;
 
       expect(find.byKey(const ValueKey('reading-text')), findsOneWidget);
       await tapVisible(tester, find.byKey(const ValueKey('reading-to-quiz')));
@@ -163,14 +168,26 @@ void main() {
       await answerQuiz(tester, passage, wrong: 1);
       await tapVisible(tester, find.byKey(const ValueKey('reading-to-aloud')));
 
-      // قراءة ناقصة: راسب.
+      // وقف وسط الجملة الأولى: ما فماش نتيجة، يكمّل من وين وقف.
       await tapVisible(tester, find.byKey(const ValueKey('reading-start')));
+      expect(find.text('الجملة 1 من $sentences'), findsOneWidget);
       await tapVisible(tester, find.byKey(const ValueKey('reading-stop')));
+      expect(find.byKey(const ValueKey('reading-colored')), findsNothing);
+      expect(find.byKey(const ValueKey('reading-paused')), findsOneWidget);
+
+      // يكمّل من «ist» بأغلاط (كلمة من 4): راسب.
+      recognizer
+        ..transcript = [
+          for (var i = 2; i < tokens.length; i++)
+            i % 4 == 0 && i < tokens.length - 1 ? 'xx' : tokens[i],
+        ].join(' ')
+        ..starts = 0;
+      await tapVisible(tester, find.byKey(const ValueKey('reading-resume')));
       expect(find.byKey(const ValueKey('reading-colored')), findsOneWidget);
       expect(find.byKey(const ValueKey('reading-explain')), findsOneWidget);
       expect(find.byKey(const ValueKey('reading-retry-aloud')), findsOneWidget);
 
-      // قراءة كاملة: ناجح.
+      // قراءة كاملة من الأوّل: ناجح، والنص يكمل وحدو.
       recognizer
         ..transcript = passage.text
         ..starts = 0;
@@ -178,7 +195,6 @@ void main() {
         tester,
         find.byKey(const ValueKey('reading-retry-aloud')),
       );
-      await tapVisible(tester, find.byKey(const ValueKey('reading-stop')));
       await tapVisible(tester, find.byKey(const ValueKey('reading-finish')));
 
       expect(find.text('نجحت في هذا النص!'), findsOneWidget);
@@ -186,6 +202,67 @@ void main() {
       expect(result.quizPercent, 75);
       expect(result.readAloudPercent, 100);
       expect(result.passed, isTrue);
+    });
+
+    testWidgets('الميكروفون ظاهر: تنبيه في الأسئلة، وزرّ البداية بأيقونة', (
+      tester,
+    ) async {
+      useFakeRecognizer();
+      await pumpReading(tester, passage);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-quiz')));
+
+      // قبل النجاح: الطالب يعرف اللي القراءة بالصوت تجي بعد الأسئلة.
+      expect(find.byKey(const ValueKey('reading-aloud-hint')), findsOneWidget);
+      await answerQuiz(tester, passage, wrong: 0);
+      expect(find.byKey(const ValueKey('reading-aloud-hint')), findsNothing);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-aloud')));
+
+      // زرّ البداية فيه الميكروفون قبل ما يبدا الاستماع.
+      Finder icon(String key, IconData data) => find.descendant(
+        of: find.byKey(ValueKey(key)),
+        matching: find.byIcon(data),
+      );
+      expect(icon('reading-start', Icons.mic), findsOneWidget);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-start')));
+      expect(icon('reading-stop', Icons.stop), findsOneWidget);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-stop')));
+      expect(icon('reading-resume', Icons.mic), findsOneWidget);
+    });
+
+    testWidgets('نافذة Google: الجملة الكاملة تتعدّى وحدها، والمقطوعة تكمّل', (
+      tester,
+    ) async {
+      final tokens = readingTokens(passage.text);
+      final sentences = splitSentences(tokens);
+      String part(int from, int to) => tokens.sublist(from, to).join(' ');
+      final second = sentences[1];
+      final native = FakeNativeSpeech();
+      native.dialogQueue.addAll([
+        part(0, sentences[0].end), // الجملة الأولى كاملة
+        part(second.start, second.start + 2), // النافذة تتسكّر وسط الثانية
+        part(second.start + 2, tokens.length), // الباقي
+      ]);
+      useFallbackRecognizer(stt: SilentRecognizer.new, native: native);
+      final progress = await pumpReading(tester, passage);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-to-quiz')));
+      await answerQuiz(tester, passage, wrong: 0);
+      final toAloud = find.byKey(const ValueKey('reading-to-aloud'));
+      await tester.ensureVisible(toAloud);
+      await tester.pumpAndSettle();
+      await tester.tap(toAloud);
+      await tester.pump(const Duration(seconds: 11));
+      await tester.pumpAndSettle();
+
+      await tapVisible(tester, find.byKey(const ValueKey('reading-start')));
+      expect(native.dialogs, 2, reason: 'الجملة الأولى كملت: الثانية وحدها');
+      expect(find.byKey(const ValueKey('reading-resume')), findsOneWidget);
+      expect(find.text('الجملة 2 من ${sentences.length}'), findsOneWidget);
+
+      await tapVisible(tester, find.byKey(const ValueKey('reading-resume')));
+      expect(native.dialogs, 3);
+      expect(find.byKey(const ValueKey('reading-colored')), findsOneWidget);
+      await tapVisible(tester, find.byKey(const ValueKey('reading-finish')));
+      expect(progress.readingResult(passage)!.readAloudPercent, 100);
     });
 
     testWidgets('التعرّف على الكلام ما يخدمش: يتجاوز', (tester) async {

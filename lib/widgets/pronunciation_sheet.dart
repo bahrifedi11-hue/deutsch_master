@@ -330,7 +330,7 @@ class ColoredReading extends StatelessWidget {
               color: AppColors.textSecondary,
               decoration: TextDecoration.lineThrough,
             ),
-            null => null,
+            ReadWordStatus.pending || null => null,
           },
         ),
       );
