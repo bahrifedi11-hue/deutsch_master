@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import '../models/exercise.dart';
+import '../models/exercise_key.dart';
 import '../models/lesson.dart';
 import '../models/word.dart';
 
@@ -86,6 +87,18 @@ abstract final class VocabularyExercises {
     return result;
   }
 
+  /// كل تمرين ممكن لكل كلمة (كل الأنواع، بلا تفسير)، بمفاتيحهم الثابتة.
+  /// يتستعمل لتحويل مفاتيح دفتر الأخطاء القديمة: المفتاح القديم ما يتبدّلش
+  /// مع الخيارات الغالطة، فيكفي تمرين واحد لكل كلمة ونوع.
+  static List<Exercise> allVariants(Lesson lesson) {
+    final random = Random(_seed(lesson.id));
+    return [
+      for (final w in lesson.words)
+        for (final kind in _Kind.values)
+          _build(lesson, w, kind, random, explain: false),
+    ];
+  }
+
   // ── التوليد ──────────────────────────────────────────────────────────
 
   /// hash ثابت (String.hashCode موش مضمون يبقى نفسو).
@@ -106,7 +119,7 @@ abstract final class VocabularyExercises {
     }
     if (k == _Kind.plural && !w.hasPlural) k = _Kind.meaningToGerman;
     final e = explain ? _explanation(w, k) : null;
-    return switch (k) {
+    final exercise = switch (k) {
       _Kind.meaningToArabic => MultipleChoiceExercise(
         prompt: 'ما معنى هذه الكلمة؟',
         german: w.display,
@@ -172,6 +185,8 @@ abstract final class VocabularyExercises {
         topic: w.key,
       ),
     };
+    assignExerciseKey(exercise, '${lesson.id}/word/${w.key}/${k.key}');
+    return exercise;
   }
 
   /// خيارين غالطين من [pool]، مختلفين على [answer] وعلى بعضهم.
@@ -226,11 +241,16 @@ abstract final class VocabularyExercises {
   }
 }
 
+/// أنواع تمارين المفردات. [key] جزء من مفتاح التمرين المحفوظ: ما يتبدّلش.
 enum _Kind {
-  meaningToArabic,
-  article,
-  typing,
-  meaningToGerman,
-  plural,
-  listening,
+  meaningToArabic('meaning'),
+  article('article'),
+  typing('typing'),
+  meaningToGerman('translate'),
+  plural('plural'),
+  listening('listening');
+
+  const _Kind(this.key);
+
+  final String key;
 }

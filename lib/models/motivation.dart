@@ -9,6 +9,8 @@ import 'day.dart';
 import 'exercise.dart';
 import 'study_plan.dart';
 
+export 'exercise_key.dart' show exerciseKey;
+
 // ── XP ──────────────────────────────────────────────────────────────────
 
 /// قدّاش XP يعطي كل نشاط. نفس العنصر (درس، تمرين، اختبار…) يعطي مرّة وحدة.
@@ -290,6 +292,16 @@ class Mistake {
     );
   }
 
+  /// نفس الغلطة بمفتاح جديد (تحويل المفاتيح القديمة).
+  Mistake rekeyed(String newKey) => Mistake(
+    key: newKey,
+    lessonId: lessonId,
+    grammar: grammar,
+    exercise: exercise,
+    addedOn: addedOn,
+    correctDays: correctDays,
+  );
+
   Map<String, Object?> toJson() => {
     'key': key,
     'lesson': lessonId,
@@ -299,15 +311,6 @@ class Mistake {
     'correct': correctDays,
   };
 }
-
-/// مفتاح ثابت للتمرين من محتواه (نفس التمرين = نفس المفتاح).
-String exerciseKey(Exercise e) => switch (e) {
-  MultipleChoiceExercise() => 'mc|${e.prompt}|${e.german ?? ''}|${e.answer}',
-  FillBlankExercise() => 'fill|${e.sentence}|${e.answer}',
-  WordOrderExercise() => 'order|${e.sentence}',
-  TypingExercise() => 'type|${e.prompt}|${e.answer}',
-  ListeningExercise() => 'listen|${e.audio}|${e.answer}',
-};
 
 Map<String, Object?> exerciseToJson(Exercise e) => {
   'explanation': e.explanation,

@@ -4,12 +4,14 @@ import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:material_ui/material_ui.dart';
 
 import '../data/course.dart';
+import '../data/exercise_keys.dart';
 import '../data/progress_store.dart';
 import '../l10n/arabic_count.dart';
 import '../models/day.dart';
 import '../models/exam.dart';
 import '../models/lesson.dart';
 import '../models/exercise.dart';
+import '../models/exercise_key.dart';
 import '../models/lesson_status.dart';
 import '../models/motivation.dart';
 import '../services/reminders.dart';
@@ -121,6 +123,42 @@ class ProgressController extends ChangeNotifier {
       }
     });
     _ensureLevelStarts();
+    ExerciseKeys.register(levels);
+    _migrateExerciseKeys();
+  }
+
+  /// يحوّل مفاتيح التمارين القديمة (من النص العربي) في دفتر الأخطاء وفي
+  /// XP التمارين للمفاتيح الثابتة. الغلطة اللي ما لقيناش تمرينها (المحتوى
+  /// تبدّل) تقعد بمفتاحها القديم مع [unmatchedLegacyKeyPrefix]. ما يخدم
+  /// شي كان ما فماش مفاتيح قديمة.
+  void _migrateExerciseKeys() {
+    const xpPrefix = 'ex:';
+    final oldMistakes = [..._mistakes.keys.where(isLegacyExerciseKey)];
+    final oldXp = [
+      for (final k in _motivation.xpKeys)
+        if (k.startsWith(xpPrefix) &&
+            isLegacyExerciseKey(k.substring(xpPrefix.length)))
+          k,
+    ];
+    if (oldMistakes.isEmpty && oldXp.isEmpty) return;
+    final map = ExerciseKeys.legacyMap(_levels);
+    String convert(String old) => map[old] ?? '$unmatchedLegacyKeyPrefix$old';
+    for (final old in oldMistakes) {
+      final mistake = _mistakes.remove(old)!;
+      final key = convert(old);
+      _mistakes.putIfAbsent(key, () => mistake.rekeyed(key));
+    }
+    for (final old in oldXp) {
+      _motivation.xpKeys
+        ..remove(old)
+        ..add('$xpPrefix${convert(old.substring(xpPrefix.length))}');
+    }
+    unawaited(
+      Future.wait([
+        if (oldMistakes.isNotEmpty) _store.saveMistakes(_mistakes),
+        if (oldXp.isNotEmpty) _store.saveMotivation(_motivation),
+      ]),
+    );
   }
 
   static Future<ProgressController> load({
@@ -640,7 +678,7 @@ class ProgressController extends ChangeNotifier {
             if (lessonId == null || !answers.containsKey(q.id)) continue;
             changed |= _noteAnswer(
               lessonId,
-              _examExercise(part, q),
+              ExerciseKeys.examExercise(exam, part, q),
               grammar: true,
               correct: q.isCorrect(answers[q.id]),
             );
@@ -866,6 +904,7 @@ class ProgressController extends ChangeNotifier {
     _noteAnswer(
       mistake.lessonId,
       e,
+      key: mistake.key,
       grammar: mistake.grammar,
       correct: correct,
     );
@@ -877,14 +916,16 @@ class ProgressController extends ChangeNotifier {
     await Future.wait(saves);
   }
 
-  /// يحدّث الدفتر بجواب. يرجّع true كي تبدّل.
+  /// يحدّث الدفتر بجواب. يرجّع true كي تبدّل. [key] مفتاح التمرين كان
+  /// معروف (تمرين من الدفتر)، وإلا [exerciseKey].
   bool _noteAnswer(
     String lessonId,
     Exercise exercise, {
+    String? key,
     required bool grammar,
     required bool correct,
   }) {
-    final key = exerciseKey(exercise);
+    key ??= exerciseKey(exercise);
     final existing = _mistakes[key];
     if (correct) {
       if (existing == null) return false;
@@ -907,30 +948,6 @@ class ProgressController extends ChangeNotifier {
         );
     return true;
   }
-
-  /// سؤال قواعد من امتحان شامل، كتمرين اختيار (للدفتر).
-  static Exercise _examExercise(QuestionPart part, ExamQuestion q) =>
-      switch (q) {
-        ChoiceQuestion(:final question, :final options, :final answer) =>
-          MultipleChoiceExercise(
-            prompt: part.instruction,
-            german: question,
-            answer: options[answer],
-            distractors: [
-              for (var i = 0; i < options.length; i++)
-                if (i != answer) options[i],
-            ],
-            optionsAreGerman: true,
-          ),
-        TrueFalseQuestion(:final statement, :final answer) =>
-          MultipleChoiceExercise(
-            prompt: part.instruction,
-            german: statement,
-            answer: answer ? 'richtig' : 'falsch',
-            distractors: [answer ? 'falsch' : 'richtig'],
-            optionsAreGerman: true,
-          ),
-      };
 
   // ── تقرير الجمعة ──────────────────────────────────────────────────────
 
