@@ -31,6 +31,11 @@ dependencies:
   flutter:
     sdk: flutter
   material_ui: ^1.1.0
+  # الترجمة (gen-l10n): ملفات ARB في lib/l10n/arb. GlobalMaterialLocalizations
+  # يجي من material_ui، موش من flutter_localizations (شوف CLAUDE.md).
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
@@ -59,6 +64,8 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+  # يولّد lib/l10n/generated من lib/l10n/arb (l10n.yaml) مع flutter pub get.
+  generate: true
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

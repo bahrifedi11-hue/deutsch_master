@@ -111,7 +111,9 @@
 - **كل نص ألماني يتعرض بـ`GermanText`** (`lib/widgets/german_text.dart`)، اللي يفرض LTR باش الترقيم يقعد في بلاصتو («Wie heißt du?»). للنص العربي اللي فيه كلمات ألمانية استعمل `MixedText`، وحطّ الألماني بين `[[` و`]]` في المحتوى.
 - رموز المستويات (A0، B1…) تُعرض بـ`textDirection: TextDirection.ltr`.
 - **الامتحانات تدريبات أصلية**: ما تنقلش حتى نص ولا شعار من امتحان رسمي. الأسماء ديما «تدريب بصيغة …»، موش «امتحان رسمي»، والأسماء والأماكن في المحتوى خيالية.
-- **Material يجي من `package:material_ui/material_ui.dart`** وليس من `package:flutter/material.dart` (نسخة Flutter هذي تفصل Material في package). هو اللي يصدّر `GlobalMaterialLocalizations` كذلك، فما تزيدش `flutter_localizations` (يعمل تعارض في الأسماء).
+- **Material يجي من `package:material_ui/material_ui.dart`** وليس من `package:flutter/material.dart` (نسخة Flutter هذي تفصل Material في package).
+- **الترجمة بـ gen-l10n**: `flutter_localizations` و`intl` في `pubspec.yaml` (`generate: true`)، والإعداد في `l10n.yaml`. نصوص الواجهة في `lib/l10n/arb/app_<lang>.arb` (العربي `app_ar.arb` هو المصدر)، والكود يتولّد في `lib/l10n/generated/` مع `flutter pub get` (ولا `flutter gen-l10n`) ويدخل لـ git. في الـwidgets `context.l10n.…` (`lib/l10n/l10n.dart`)، ومن غير context `lookupAppLocalizations(locale)`.
+  - `MaterialApp.localizationsDelegates` = `appLocalizationsDelegates` (في `l10n.dart`). **ما تستعملش `AppLocalizations.localizationsDelegates` المولّدة ولا `import 'package:flutter_localizations/…'`**: فيهم `GlobalMaterialLocalizations` متاع الـSDK (مبني على `flutter/material.dart`)، وwidgets متاع `material_ui` يلزمهم النسخة متاع `material_ui`، والزوز في نفس الملف يعملو تعارض في الأسماء. `test/l10n_test.dart` يتثبّت.
 - الخط: **Tajawal** (يدعم العربي واللاتيني)، مضمَّن في `assets/fonts/` (أوزان 400/500/700، رخصة OFL). ما يحتاجش إنترنت.
 - الألوان كلها في `lib/theme/app_colors.dart`، والثيم في `lib/theme/app_theme.dart`، والزوايا والظلال والمسافات في `lib/theme/app_tokens.dart`. ما تكتبش ألوان مباشرة في الـ widgets (حتى `Colors.white`).
 

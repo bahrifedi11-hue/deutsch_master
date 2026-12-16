@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'l10n/l10n.dart';
 import 'screens/main_shell.dart';
 import 'screens/onboarding/onboarding_screen.dart';
 import 'state/progress_controller.dart';
@@ -20,8 +21,8 @@ class DeutschMasterApp extends StatelessWidget {
         theme: AppTheme.light,
         // العربية هي لغة الواجهة، فالاتجاه من اليمين لليسار تلقائياً.
         locale: const Locale('ar'),
-        supportedLocales: const [Locale('ar')],
-        localizationsDelegates: GlobalMaterialLocalizations.delegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        localizationsDelegates: appLocalizationsDelegates,
         home: const _Home(),
       ),
     );
