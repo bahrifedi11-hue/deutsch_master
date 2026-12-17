@@ -1853,7 +1853,7 @@ abstract class AppLocalizations {
   /// No description provided for @levelExamsLocked.
   ///
   /// In ar, this message translates to:
-  /// **'مقفلة · أكمل الدروس كلها أولاً ({done} / {total})'**
+  /// **'مقفلة · أكمل الدروس كلها أولاً ({done}/{total})'**
   String levelExamsLocked(int done, int total);
 
   /// No description provided for @levelExamsRules.

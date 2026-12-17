@@ -194,7 +194,7 @@ class WeeklyReportCard extends StatelessWidget {
         Expanded(child: Text(label)),
         Text(
           value,
-          textDirection: TextDirection.ltr,
+          // بالاتجاه متاع اللغة: القيمة تنجّم تكون «1 من 7».
           style: Theme.of(context).textTheme.titleMedium?.copyWith(
             color: reward ? AppColors.reward : AppColors.textPrimary,
           ),

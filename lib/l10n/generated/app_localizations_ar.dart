@@ -1346,7 +1346,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String levelExamsLocked(int done, int total) {
-    return 'مقفلة · أكمل الدروس كلها أولاً ($done / $total)';
+    return 'مقفلة · أكمل الدروس كلها أولاً ($done/$total)';
   }
 
   @override

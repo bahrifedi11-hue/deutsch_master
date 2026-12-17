@@ -1179,7 +1179,7 @@
   },
   "levelExamsTitle": "الامتحانات الشاملة",
   "levelPassed": "المستوى ناجح",
-  "levelExamsLocked": "مقفلة · أكمل الدروس كلها أولاً ({done} / {total})",
+  "levelExamsLocked": "مقفلة · أكمل الدروس كلها أولاً ({done}/{total})",
   "@levelExamsLocked": {
     "placeholders": {
       "done": {
