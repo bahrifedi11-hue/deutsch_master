@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/l10n.dart';
 import '../../state/progress_controller.dart';
 import '../../widgets/continue_card.dart';
 import '../../widgets/level_map.dart';
@@ -38,9 +39,9 @@ class HomeScreen extends StatelessWidget {
               : null,
         ),
         const SizedBox(height: 32),
-        const SectionHeading(
-          title: 'خريطة المستويات',
-          subtitle: 'من الصفر حتى C1، خطوة بخطوة',
+        SectionHeading(
+          title: context.l10n.homeLevelMapTitle,
+          subtitle: context.l10n.homeLevelMapSubtitle,
           icon: Icons.map_outlined,
         ),
         const SizedBox(height: 14),

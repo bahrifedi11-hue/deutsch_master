@@ -1,13 +1,12 @@
 /// جزء الدرس اللي عندو اختبار: القواعد ولا المفردات.
 enum LessonPart {
-  grammar(80, 'القواعد'),
-  vocabulary(70, 'المفردات');
+  grammar(80),
+  vocabulary(70);
 
-  const LessonPart(this.passPercent, this.arabicName);
+  const LessonPart(this.passPercent);
 
   /// أقل نسبة للنجاح في اختبار الجزء.
   final int passPercent;
-  final String arabicName;
 }
 
 /// عدد المحاولات في كل دورة (اختبار درس ولا امتحان شامل).

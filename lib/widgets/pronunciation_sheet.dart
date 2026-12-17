@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../l10n/l10n.dart';
 import '../models/word.dart';
 import '../services/read_aloud.dart';
 import '../services/speech_recognizer.dart';
@@ -112,7 +113,10 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text('تدرّب على النطق', style: textTheme.titleLarge),
+              Text(
+                context.l10n.pronunciationPractice,
+                style: textTheme.titleLarge,
+              ),
               const SizedBox(height: 12),
               ...switch (_status) {
                 null => [const Center(child: CircularProgressIndicator())],
@@ -121,14 +125,14 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
                 final problem => [
                   SpeechProblemCard(
                     key: const ValueKey('pronunciation-unavailable'),
-                    text: speechProblemText(problem),
+                    text: speechProblemText(context.l10n, problem),
                     onRetry: _init,
                     onSkip: _close,
-                    skipLabel: 'إغلاق',
+                    skipLabel: context.l10n.close,
                   ),
                   const SizedBox(height: 12),
                   Text(
-                    'يمكنك الآن الاستماع إلى الكلمة وتكرارها بصوتك.',
+                    context.l10n.pronunciationListenOnly,
                     style: textTheme.bodySmall,
                   ),
                   const SizedBox(height: 8),
@@ -150,8 +154,8 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
     return [
       Text(
         _stage == 0
-            ? '١. استمع إلى الكلمة ثم انطقها.'
-            : '٢. استمع إلى جملة المثال ثم انطقها.',
+            ? context.l10n.pronunciationStepWord
+            : context.l10n.pronunciationStepSentence,
         style: textTheme.bodyMedium,
       ),
       const SizedBox(height: 12),
@@ -188,15 +192,15 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
           key: const ValueKey('pronunciation-stop'),
           onPressed: _stop,
           icon: const Icon(Icons.stop),
-          label: const Text('انتهيت'),
+          label: Text(context.l10n.finished),
         ),
       ] else if (_noResponse) ...[
         SpeechProblemCard(
           key: const ValueKey('pronunciation-no-response'),
-          text: speechNoResponseText,
+          text: speechNoResponseText(context.l10n),
           onRetry: _start,
           onSkip: _close,
-          skipLabel: 'إغلاق',
+          skipLabel: context.l10n.close,
         ),
       ] else ...[
         if (result != null) ...[
@@ -204,18 +208,20 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
             good: good,
             textKey: ValueKey('pronunciation-result-$_stage'),
             text: result.transcript.isEmpty
-                ? 'لم أسمع شيئاً. اقترب من الميكروفون وحاول مرّة أخرى.'
+                ? context.l10n.pronunciationNothingHeard
                 : good
-                ? 'ممتاز! النطق ${result.percent}%.'
-                : 'النطق ${result.percent}%. الكلمات الحمراء خاطئة، '
-                      'والمشطوبة لم تُسمع.',
+                ? context.l10n.pronunciationExcellent(result.percent)
+                : context.l10n.pronunciationScore(result.percent),
           ),
           if (result.transcript.isNotEmpty)
             Text.rich(
               TextSpan(
                 children: [
-                  const TextSpan(text: 'سمعتُ: '),
-                  TextSpan(text: GermanText.isolate(result.transcript)),
+                  TextSpan(
+                    text: context.l10n.pronunciationHeard(
+                      GermanText.isolate(result.transcript),
+                    ),
+                  ),
                 ],
               ),
               style: textTheme.bodySmall,
@@ -229,7 +235,11 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
                 key: const ValueKey('pronunciation-record'),
                 onPressed: _start,
                 icon: const Icon(Icons.mic_none),
-                label: Text(result == null ? 'انطق' : 'أعد'),
+                label: Text(
+                  result == null
+                      ? context.l10n.pronunciationSpeak
+                      : context.l10n.pronunciationAgain,
+                ),
               ),
             ),
             if (result != null) ...[
@@ -238,7 +248,11 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
                 child: FilledButton(
                   key: const ValueKey('pronunciation-next'),
                   onPressed: () => setState(() => _stage++),
-                  child: Text(_stage == 0 ? 'إلى الجملة' : 'النتيجة'),
+                  child: Text(
+                    _stage == 0
+                        ? context.l10n.pronunciationToSentence
+                        : context.l10n.result,
+                  ),
                 ),
               ),
             ],
@@ -254,15 +268,15 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
     final sentence = _results[1]!.percent;
     return [
       Text(
-        'نطق الكلمة: $word% · نطق الجملة: $sentence%',
+        context.l10n.pronunciationSummary(word, sentence),
         key: const ValueKey('pronunciation-summary'),
         style: textTheme.titleMedium,
       ),
       const SizedBox(height: 6),
       Text(
         word >= pronunciationGoodPercent && sentence >= pronunciationGoodPercent
-            ? 'نطق ممتاز!'
-            : 'استمع مرّة أخرى وكرّر بصوت واضح حتى تتحسّن النتيجة.',
+            ? context.l10n.pronunciationAllGood
+            : context.l10n.pronunciationTryAgain,
         style: textTheme.bodyMedium,
       ),
       const SizedBox(height: 12),
@@ -274,7 +288,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
                 _stage = 0;
                 _results[0] = _results[1] = null;
               }),
-              child: const Text('من جديد'),
+              child: Text(context.l10n.pronunciationRestart),
             ),
           ),
           const SizedBox(width: 12),
@@ -282,7 +296,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
             child: FilledButton(
               key: const ValueKey('pronunciation-close'),
               onPressed: _close,
-              child: const Text('إغلاق'),
+              child: Text(context.l10n.close),
             ),
           ),
         ],

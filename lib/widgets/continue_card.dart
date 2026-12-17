@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../l10n/arabic_count.dart';
+import '../l10n/l10n.dart';
 import '../models/exam.dart';
 import '../state/progress_controller.dart';
 import '../theme/app_colors.dart';
@@ -30,6 +30,7 @@ class ContinueCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     final next = this.next;
     const onDark = AppColors.onDark;
     const muted = AppColors.onDarkMuted;
@@ -50,7 +51,7 @@ class ContinueCard extends StatelessWidget {
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
-                  'تابع من حيث توقّفت',
+                  l10n.continueTitle,
                   overflow: TextOverflow.ellipsis,
                   style: textTheme.titleMedium?.copyWith(color: onDark),
                 ),
@@ -64,34 +65,34 @@ class ContinueCard extends StatelessWidget {
           const SizedBox(height: 16),
           if (next == null && pendingExam != null) ...[
             Text(
-              'أكملت كل دروس المستوى. الامتحان الشامل التالي جاهز:',
+              l10n.continueExamReady,
               style: textTheme.bodyMedium?.copyWith(color: muted),
             ),
             const SizedBox(height: 4),
             MixedText(
-              pendingExam!.title,
+              l10n.examTitle(pendingExam!),
               style: textTheme.titleLarge?.copyWith(color: onDark),
               // رمز المستوى في العنوان بالذهبي.
               germanStyle: const TextStyle(color: AppColors.rewardOnDark),
             ),
             const SizedBox(height: 16),
-            _ActionButton(label: 'ابدأ الامتحان', onPressed: onContinue),
+            _ActionButton(label: l10n.continueStartExam, onPressed: onContinue),
           ] else if (next == null)
             Text(
-              'أحسنت! أكملت جميع الدروس المتاحة، وستُضاف دروس جديدة قريباً.',
+              l10n.continueAllDone,
               style: textTheme.titleMedium?.copyWith(color: onDark),
             )
           else ...[
             if (next.isReview)
               Text(
-                'مراجعة قبل الامتحان الشامل',
+                l10n.continueReview,
                 key: const ValueKey('continue-review'),
                 style: textTheme.titleSmall?.copyWith(
                   color: AppColors.rewardOnDark,
                 ),
               ),
             Text(
-              'الدرس ${next.number}: ${next.lesson.titleArabic}',
+              l10n.continueLesson(next.number, next.lesson.titleArabic),
               style: textTheme.bodyMedium?.copyWith(color: muted),
             ),
             const SizedBox(height: 4),
@@ -103,17 +104,18 @@ class ContinueCard extends StatelessWidget {
             AppProgressBar(value: next.levelProgress, onDark: true),
             const SizedBox(height: 8),
             Text(
-              'أكملت ${next.completedInLevel} من '
-              '${countOf(next.totalInLevel, Nouns.lesson, oblique: true)}',
+              l10n.continueProgress(
+                next.completedInLevel,
+                l10n.countLessonsOblique(next.totalInLevel),
+              ),
               style: textTheme.bodySmall?.copyWith(color: muted),
             ),
             const SizedBox(height: 16),
             if (next.availableToday)
-              _ActionButton(label: 'تابع', onPressed: onContinue)
+              _ActionButton(label: l10n.continueAction, onPressed: onContinue)
             else
               Text(
-                'أكملت درسين جديدين اليوم، وهو الحدّ اليومي. هذا الدرس يُفتح '
-                'غداً؛ راجع كلماتك في «تعلّم» حتى ذلك الحين.',
+                l10n.continueTomorrow,
                 key: const ValueKey('continue-tomorrow'),
                 style: textTheme.bodyMedium?.copyWith(color: onDark),
               ),

@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
 import '../../state/progress_controller.dart';
 import '../../widgets/app_card.dart';
 import 'onboarding_screen.dart';
@@ -12,28 +12,30 @@ class StudyPlanTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     final plan = ProgressScope.of(context).studyPlan;
     return AppCard(
       key: const ValueKey('plan-tile'),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const CardTitle(icon: Icons.schedule, title: 'أهدافي ووقتي'),
+          CardTitle(icon: Icons.schedule, title: l10n.planTitle),
           const SizedBox(height: 10),
           if (plan == null)
-            Text('لم تحدّد أهدافك بعد.', style: textTheme.bodyMedium)
+            Text(l10n.planEmpty, style: textTheme.bodyMedium)
           else ...[
-            Text('الهدف: ${plan.goalLabel}', style: textTheme.bodyMedium),
+            Text(l10n.planGoalLine(l10n.planGoal(plan)), style: textTheme.bodyMedium),
             Text(
-              'كل يوم: ${countOf(plan.dailyMinutes, Nouns.minute)}',
+              l10n.planMinutesLine(l10n.countMinutes(plan.dailyMinutes)),
               style: textTheme.bodyMedium,
             ),
-            Text('الأيام: ${plan.daysLabel}', style: textTheme.bodyMedium),
+            Text(l10n.planDaysLine(l10n.planDays(plan)), style: textTheme.bodyMedium),
             Text.rich(
               TextSpan(
                 children: [
-                  const TextSpan(text: 'الوقت: '),
-                  TextSpan(text: '\u2066${plan.timeLabel}\u2069'),
+                  TextSpan(
+                    text: l10n.planTimeLine('\u2066${plan.timeLabel}\u2069'),
+                  ),
                 ],
               ),
               style: textTheme.bodyMedium,
@@ -46,7 +48,7 @@ class StudyPlanTile extends StatelessWidget {
               key: const ValueKey('plan-edit'),
               onPressed: () => OnboardingScreen.edit(context),
               icon: const Icon(Icons.edit_outlined),
-              label: const Text('تعديل'),
+              label: Text(l10n.planEdit),
             ),
           ),
         ],

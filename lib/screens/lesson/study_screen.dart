@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
 import '../../data/lesson_exercises.dart';
+import '../../l10n/l10n.dart';
 import '../../models/exercise.dart';
 import '../../models/lesson.dart';
 import '../../models/word.dart';
@@ -86,7 +86,10 @@ class StudyScreen extends StatefulWidget {
       ] else
         _WordsStep(lesson.words),
       for (var i = 0; i < exercises.length; i++)
-        _ExerciseStep(exercises[i], 'تمرين · ${i + 1} من ${exercises.length}'),
+        _ExerciseStep(
+          exercises[i],
+          context.l10n.exerciseOf(i + 1, exercises.length),
+        ),
     ];
     return _open(
       context,
@@ -95,8 +98,8 @@ class StudyScreen extends StatefulWidget {
         title: lesson.titleArabic,
         steps: steps,
         finishLabel: part == LessonPart.grammar
-            ? 'انتهيت من الشرح والتمارين'
-            : 'انتهيت من كلمات الدرس',
+            ? context.l10n.studyFinishGrammar
+            : context.l10n.studyFinishVocabulary,
         onFinished: (p) => p.recordStudy(lesson, part),
         onAnswer: (p, e, correct) =>
             p.recordAnswer(lesson, part, e, correct: correct),
@@ -120,20 +123,18 @@ class StudyScreen extends StatefulWidget {
         title: lesson.titleArabic,
         steps: [
           _IntroStep(
-            'تمارين الدعم',
+            context.l10n.stageSupport,
             part == LessonPart.grammar
-                ? 'قبل المحاولة التالية، تدرّب على النقاط التي أخطأت فيها. '
-                      'بعد كل إجابة ستجد شرح القاعدة.'
-                : 'قبل المحاولة التالية، تدرّب على الكلمات التي أخطأت فيها. '
-                      'بعد كل إجابة ستجد المعنى والقاعدة.',
+                ? context.l10n.supportIntroGrammar
+                : context.l10n.supportIntroVocabulary,
           ),
           for (var i = 0; i < exercises.length; i++)
             _ExerciseStep(
               exercises[i],
-              'دعم · ${i + 1} من ${exercises.length}',
+              context.l10n.supportOf(i + 1, exercises.length),
             ),
         ],
-        finishLabel: 'انتهيت من تمارين الدعم',
+        finishLabel: context.l10n.supportFinish,
         onFinished: (p) => p.recordSupport(lesson, part),
         onAnswer: (p, e, correct) =>
             p.recordAnswer(lesson, part, e, correct: correct),
@@ -173,13 +174,14 @@ class _StudyScreenState extends State<StudyScreen> {
   @override
   Widget build(BuildContext context) {
     final step = widget._steps[_index];
-    final buttonLabel = _isLast ? widget.finishLabel : 'التالي';
+    final l10n = context.l10n;
+    final buttonLabel = _isLast ? widget.finishLabel : l10n.next;
     return SecureScreen(
       child: Scaffold(
         appBar: AppBar(
           leading: IconButton(
             icon: const Icon(Icons.close),
-            tooltip: 'إغلاق',
+            tooltip: l10n.close,
             onPressed: () => Navigator.of(context).pop(),
           ),
           title: Text(widget.title),
@@ -201,24 +203,24 @@ class _StudyScreenState extends State<StudyScreen> {
           _SectionStep(:final section, :final number, :final total) =>
             StepLayout(
               key: ValueKey('study-$_index'),
-              header: 'الشرح · $number من $total',
+              header: l10n.explanationOf(number, total),
               bottom: StepButton(label: buttonLabel, onPressed: _next),
               child: SectionView(section: section),
             ),
           _ExamplesStep(:final examples) => StepLayout(
             key: ValueKey('study-$_index'),
-            header: 'أمثلة',
+            header: l10n.examples,
             bottom: StepButton(
-              label: _isLast ? buttonLabel : 'ابدأ التمارين',
+              label: _isLast ? buttonLabel : l10n.startExercises,
               onPressed: _next,
             ),
             child: _ExamplesView(examples: examples),
           ),
           _WordsStep(:final words) => StepLayout(
             key: ValueKey('study-$_index'),
-            header: 'كلمات الدرس · ${countOf(words.length, Nouns.word)}',
+            header: l10n.lessonWords(l10n.countWords(words.length)),
             bottom: StepButton(
-              label: _isLast ? buttonLabel : 'ابدأ التمارين',
+              label: _isLast ? buttonLabel : l10n.startExercises,
               onPressed: _next,
             ),
             child: _WordsView(words: words),
@@ -226,7 +228,7 @@ class _StudyScreenState extends State<StudyScreen> {
           _IntroStep(:final title, :final message) => StepLayout(
             key: ValueKey('study-$_index'),
             header: title,
-            bottom: StepButton(label: 'ابدأ', onPressed: _next),
+            bottom: StepButton(label: l10n.start, onPressed: _next),
             child: Column(
               children: [
                 const SizedBox(height: 32),
@@ -311,7 +313,7 @@ class _ExamplesView extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Text(
-          'اقرأ كل جملة بالألمانية، ثم انظر إلى ترجمتها.',
+          context.l10n.examplesIntro,
           style: Theme.of(context).textTheme.bodyMedium,
         ),
         const SizedBox(height: 14),
@@ -335,8 +337,7 @@ class _WordsView extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Text(
-          'استمع إلى كل كلمة واقرأ معناها ومثالها. احفظ الأسماء مع أداتها '
-          'وجمعها.',
+          context.l10n.wordsIntro,
           style: Theme.of(context).textTheme.bodyMedium,
         ),
         const SizedBox(height: 14),
@@ -381,8 +382,8 @@ class WordCard extends StatelessWidget {
                   if (word.isNoun)
                     MixedText(
                       word.hasPlural
-                          ? 'الجمع: [[${word.pluralDisplay}]]'
-                          : 'لا يُجمع عادةً',
+                          ? context.l10n.wordPlural('[[${word.pluralDisplay}]]')
+                          : context.l10n.wordNoPlural,
                       style: textTheme.bodySmall,
                     ),
                   const SizedBox(height: 4),
@@ -403,7 +404,7 @@ class WordCard extends StatelessWidget {
                 SpeakButton(text: word.display),
                 IconButton(
                   key: ValueKey('pronounce-${word.key}'),
-                  tooltip: 'تدرّب على النطق',
+                  tooltip: context.l10n.pronunciationPractice,
                   // التسجيل بالأحمر.
                   color: AppColors.red,
                   onPressed: () => PronunciationSheet.show(context, word),
@@ -438,7 +439,7 @@ class _PhraseCard extends StatelessWidget {
           if (phrase.hint != null) ...[
             const SizedBox(height: 2),
             Text(
-              'النطق: ${phrase.hint}',
+              context.l10n.pronunciationHint(phrase.hint!),
               style: textTheme.bodySmall?.copyWith(
                 color: AppColors.reward,
                 fontWeight: FontWeight.w700,

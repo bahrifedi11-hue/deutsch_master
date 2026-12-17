@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../l10n/arabic_count.dart';
+import '../l10n/l10n.dart';
 import '../services/speech_recognizer.dart';
 import '../theme/app_colors.dart';
 import 'app_card.dart';
@@ -11,33 +11,19 @@ final _deutsch = GermanText.isolate('Deutsch');
 final _play = GermanText.isolate('Play');
 
 /// شنوّة يعمل الطالب كي التعرّف على الكلام ما يخدمش، حسب السبب.
-String speechProblemText(SpeechStatus status) => switch (status) {
-  SpeechStatus.noPermission =>
-    'لم تسمح باستعمال الميكروفون. افتح إعدادات الهاتف، ثم التطبيقات، ثم '
-        'هذا التطبيق، ثم الأذونات، واسمح بالميكروفون، ثم حاول مرّة أخرى.',
-  SpeechStatus.noService =>
-    'لا توجد على هذا الهاتف خدمة للتعرّف على الكلام. ثبّت تطبيق $_google '
-        'أو حدّثه من متجر $_play، ثم حاول مرّة أخرى.',
-  SpeechStatus.noGerman =>
-    'اللغة الألمانية غير مثبّتة في خدمة التعرّف على الكلام. افتح إعدادات '
-        'تطبيق $_google، ثم الصوت، وأضف اللغة الألمانية ($_deutsch)، ثم '
-        'حاول مرّة أخرى.',
-  SpeechStatus.noResponse =>
-    'خدمة التعرّف على الكلام لا تستجيب على هذا الهاتف. تأكّد من أنّ تطبيق '
-        '$_google مثبّت ومحدّث، ومن اتصالك بالإنترنت، ثم حاول مرّة أخرى.',
-  SpeechStatus.ready => '',
-};
+String speechProblemText(AppLocalizations l10n, SpeechStatus status) =>
+    switch (status) {
+      SpeechStatus.noPermission => l10n.speechNoPermission,
+      SpeechStatus.noService => l10n.speechNoService(_google, _play),
+      SpeechStatus.noGerman => l10n.speechNoGerman(_google, _deutsch),
+      SpeechStatus.noResponse => l10n.speechServiceNoResponse(_google),
+      SpeechStatus.ready => '',
+    };
 
 /// الرسالة كي ما جا حتى كلام في وقت الاستماع.
-String get speechNoResponseText {
-  final wait = countOf(
-    GuardedRecognizer.responseTimeout.inSeconds,
-    Nouns.second,
-    oblique: true,
-  );
-  return 'لم يصل أي صوت خلال $wait. تكلّم بصوت واضح قريباً من الميكروفون، '
-      'وتأكّد من اتصالك بالإنترنت، ثم حاول مرّة أخرى.';
-}
+String speechNoResponseText(AppLocalizations l10n) => l10n.speechNoSound(
+  l10n.countSecondsOblique(GuardedRecognizer.responseTimeout.inSeconds),
+);
 
 /// بطاقة المشكل: السبب وشنوّة يعمل، و«حاول مرّة أخرى»، و[skipLabel] كان
 /// الشاشة ما عندهاش زرّ تجاوز متاعها.
@@ -85,7 +71,7 @@ class SpeechProblemCard extends StatelessWidget {
                   key: const ValueKey('speech-retry'),
                   onPressed: onRetry,
                   icon: const Icon(Icons.refresh),
-                  label: const Text('حاول مرّة أخرى'),
+                  label: Text(context.l10n.speechRetry),
                 ),
               ),
               if (onSkip != null) ...[

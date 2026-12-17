@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
 import '../../data/course.dart';
+import '../../l10n/l10n.dart';
 import '../../models/exam.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
@@ -28,7 +28,7 @@ class LearnScreen extends StatelessWidget {
     final progress = ProgressScope.of(context);
 
     return TabPage(
-      title: 'تعلّم',
+      title: context.l10n.navLearn,
       icon: Icons.menu_book,
       children: [
         if (kDebugMode) ...[
@@ -64,9 +64,8 @@ class _DeveloperCard extends StatelessWidget {
       rows: [
         DevToolRow(
           icon: Icons.settings_outlined,
-          title: 'وضع المطوّر',
-          subtitle:
-              'يتجاوز حدّ الدرسين في اليوم ويفتح كل الامتحانات التدريبية.',
+          title: context.l10n.devModeTitle,
+          subtitle: context.l10n.devModeSubtitle,
           trailing: Switch(
             key: const ValueKey('debug-developer-mode'),
             value: progress.developerMode,
@@ -75,8 +74,8 @@ class _DeveloperCard extends StatelessWidget {
         ),
         DevToolRow(
           icon: Icons.done_all,
-          title: 'إكمال كل دروس ${GermanText.isolate(code)}',
-          subtitle: 'يظهر في نسخة debug فقط، ويُحفظ كتقدّم عادي.',
+          title: context.l10n.devCompleteTitle(GermanText.isolate(code)),
+          subtitle: context.l10n.devCompleteSubtitle,
           trailing: FilledButton(
             key: const ValueKey('debug-complete-lessons'),
             style: FilledButton.styleFrom(
@@ -86,7 +85,7 @@ class _DeveloperCard extends StatelessWidget {
               disabledForegroundColor: AppColors.onDarkMuted,
             ),
             onPressed: done ? null : () => progress.completeAllLessons(code),
-            child: const Text('إكمال'),
+            child: Text(context.l10n.devComplete),
           ),
         ),
       ],
@@ -155,9 +154,11 @@ class _UnlockedLevel extends StatelessWidget {
               Expanded(
                 child: Text(
                   week <= level.targetWeeks
-                      ? 'الأسبوع $week من ${level.targetWeeks}'
-                      : 'الأسبوع $week · المدة المقترحة '
-                            '${countOf(level.targetWeeks, Nouns.week)}',
+                      ? context.l10n.weekOf(week, level.targetWeeks)
+                      : context.l10n.weekOver(
+                          week,
+                          context.l10n.countWeeks(level.targetWeeks),
+                        ),
                   key: ValueKey('level-week-${level.code}'),
                   style: textTheme.bodyMedium?.copyWith(
                     color: AppColors.red,
@@ -168,8 +169,9 @@ class _UnlockedLevel extends StatelessWidget {
             ],
           ),
           Text(
-            'درسان جديدان في اليوم على الأكثر'
-            '${progress.lessonsCompletedToday > 0 ? ' · أكملت اليوم ${progress.lessonsCompletedToday}' : ''}',
+            progress.lessonsCompletedToday > 0
+                ? context.l10n.dailyLimitDone(progress.lessonsCompletedToday)
+                : context.l10n.dailyLimit,
             style: textTheme.bodySmall,
           ),
         ],
@@ -178,9 +180,7 @@ class _UnlockedLevel extends StatelessWidget {
           AppCard(
             tone: CardTone.red,
             child: Text(
-              'دروس هذا المستوى قيد الإعداد، وستُضاف قريباً. ويمكنك الآن '
-              'التدرّب على امتحانات ${GermanText.isolate(level.code)} في '
-              'تبويب «امتحانات».',
+              context.l10n.lessonsComingSoon(GermanText.isolate(level.code)),
               style: textTheme.bodyMedium,
             ),
           )
@@ -233,16 +233,18 @@ class _VocabularyTile extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('المفردات', style: textTheme.titleMedium),
+                Text(context.l10n.skillVocabulary, style: textTheme.titleMedium),
                 Text(
-                  'حفظت ${progress.masteredCount(level)} من '
-                  '${countOf(level.words.length, Nouns.word, oblique: true)}',
+                  context.l10n.vocabularyMastered(
+                    progress.masteredCount(level),
+                    context.l10n.countWordsOblique(level.words.length),
+                  ),
                   style: textTheme.bodyMedium,
                 ),
                 Text(
                   due == 0
-                      ? 'لا مراجعة اليوم'
-                      : 'المراجعة اليومية: ${countOf(due, Nouns.card)}',
+                      ? context.l10n.noReviewToday
+                      : context.l10n.dailyReviewColon(context.l10n.countCards(due)),
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.primary,
                     fontWeight: FontWeight.w700,
@@ -291,18 +293,20 @@ class _ReadingsTile extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('القراءة', style: textTheme.titleMedium),
+                Text(context.l10n.skillReading, style: textTheme.titleMedium),
                 Text(
-                  'نجحت في ${progress.passedReadings(level)} من '
-                  '${countOf(readings.length, Nouns.text, oblique: true)}',
+                  context.l10n.readingsPassed(
+                    progress.passedReadings(level),
+                    context.l10n.countTextsOblique(readings.length),
+                  ),
                   style: textTheme.bodyMedium,
                 ),
                 Text(
                   next != null
-                      ? 'النص التالي: ${GermanText.isolate(next.title)}'
+                      ? context.l10n.readingNext(GermanText.isolate(next.title))
                       : open == 0
-                      ? 'تُفتح النصوص بعد إكمال الدروس'
-                      : 'لا نص جديد الآن',
+                      ? context.l10n.readingsAfterLessons
+                      : context.l10n.readingNoneNew,
                   style: textTheme.bodySmall?.copyWith(
                     fontWeight: FontWeight.w700,
                   ),
@@ -349,8 +353,9 @@ class _LockedLevel extends StatelessWidget {
                 ),
                 if (previousCode != null)
                   Text(
-                    'يُفتح بعد النجاح في الامتحانات الشاملة لمستوى '
-                    '${GermanText.isolate(previousCode!)}',
+                    context.l10n.levelUnlocksAfter(
+                      GermanText.isolate(previousCode!),
+                    ),
                     style: textTheme.bodySmall?.copyWith(
                       color: AppColors.locked,
                     ),
@@ -358,10 +363,10 @@ class _LockedLevel extends StatelessWidget {
               ],
             ),
           ),
-          const Icon(
+          Icon(
             Icons.lock_outline,
             color: AppColors.locked,
-            semanticLabel: 'مقفل',
+            semanticLabel: context.l10n.locked,
           ),
         ],
       ),
@@ -424,7 +429,7 @@ class _LevelExamsCard extends StatelessWidget {
               const SizedBox(width: 10),
               Expanded(
                 child: Text(
-                  'الامتحانات الشاملة',
+                  context.l10n.levelExamsTitle,
                   style: textTheme.titleMedium?.copyWith(
                     color: unlocked ? null : AppColors.locked,
                   ),
@@ -432,7 +437,7 @@ class _LevelExamsCard extends StatelessWidget {
               ),
               if (levelPassed)
                 Text(
-                  'المستوى ناجح',
+                  context.l10n.levelPassed,
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.reward,
                     fontWeight: FontWeight.w700,
@@ -443,15 +448,17 @@ class _LevelExamsCard extends StatelessWidget {
           const SizedBox(height: 6),
           if (!unlocked)
             Text(
-              'مقفلة · أكمل الدروس كلها أولاً ($done / ${level.lessons.length})',
+              context.l10n.levelExamsLocked(done, level.lessons.length),
               style: textTheme.bodySmall?.copyWith(color: AppColors.locked),
             )
           else ...[
             Text(
-              'الامتحان ينجح بـ $levelExamPassPercent% في المجموع '
-              'و$examPassPercent% في كل قسم. المستوى ينجح بالنجاح في كل '
-              'الامتحانات ومعدّل $levelAveragePercent% على الأقل. لكل امتحان '
-              '${countOf(maxExamAttempts, Nouns.attempt)}.',
+              context.l10n.levelExamsRules(
+                levelExamPassPercent,
+                examPassPercent,
+                levelAveragePercent,
+                context.l10n.countAttempts(maxExamAttempts),
+              ),
               style: textTheme.bodySmall,
             ),
             const SizedBox(height: 10),
@@ -464,14 +471,14 @@ class _LevelExamsCard extends StatelessWidget {
                   Expanded(
                     child: _Stat(
                       key: const ValueKey('exams-passed'),
-                      label: 'نجحت في',
+                      label: context.l10n.examsPassedLabel,
                       value: '${standing.passedCount} / ${standing.available}',
                     ),
                   ),
                   Expanded(
                     child: _Stat(
                       key: const ValueKey('exams-average'),
-                      label: 'المعدّل',
+                      label: context.l10n.averageLabel,
                       value: average == null ? '—' : '$average%',
                       good: average != null && average >= levelAveragePercent,
                     ),
@@ -480,7 +487,7 @@ class _LevelExamsCard extends StatelessWidget {
                     Expanded(
                       child: _Stat(
                         key: const ValueKey('exams-attempts'),
-                        label: 'المحاولات المتبقية',
+                        label: context.l10n.attemptsLeftLabel,
                         value: '$attemptsLeft / $maxExamAttempts',
                       ),
                     ),
@@ -565,10 +572,10 @@ class _LevelExamRow extends StatelessWidget {
     Color color = AppColors.primary;
     var tappable = false;
     if (exam == null) {
-      label = 'قريباً';
+      label = context.l10n.comingSoon;
       color = AppColors.locked;
     } else if (!unlocked) {
-      label = 'مقفل';
+      label = context.l10n.locked;
       color = AppColors.locked;
     } else {
       final best = progress.bestExamResult(exam.id);
@@ -577,20 +584,25 @@ class _LevelExamRow extends StatelessWidget {
       if (progress.isExamPassed(exam)) {
         final percent = progress.bestExamPercent(exam);
         label = percent == null
-            ? 'ناجح (في نسخة سابقة من التطبيق)'
-            : 'ناجح · أحسن نتيجة $percent%';
+            ? context.l10n.examPassedEarlierVersion
+            : context.l10n.quizPassedBest(percent);
         color = AppColors.correct;
       } else if (review.isNotEmpty) {
-        label =
-            'راجع أولاً: '
-            '${review.map((l) => 'الدرس ${progress.lessonNumber(l)}').join('، ')}';
+        label = context.l10n.reviewFirst(
+          review
+              .map((l) => context.l10n.lessonNumber(progress.lessonNumber(l)))
+              .join(context.l10n.listSeparator),
+        );
         color = AppColors.wrong;
       } else {
         final left = progress.attemptsLeft(exam);
         label = best == null
-            ? 'جاهز · المحاولات المتبقية $left من $maxExamAttempts'
-            : 'آخر محاولة ${progress.examResult(exam.id)!.percent}% · '
-                  'المحاولات المتبقية $left من $maxExamAttempts';
+            ? context.l10n.examReady(left, maxExamAttempts)
+            : context.l10n.examLastAttempt(
+                progress.examResult(exam.id)!.percent,
+                left,
+                maxExamAttempts,
+              );
       }
     }
 
@@ -667,7 +679,7 @@ class _LessonTile extends StatelessWidget {
             Icons.replay,
             AppColors.gold,
             AppColors.black,
-            'مراجعة مطلوبة للامتحان الشامل',
+            context.l10n.lessonReviewNeeded,
             AppColors.wrong,
           )
         : switch (status) {
@@ -675,28 +687,30 @@ class _LessonTile extends StatelessWidget {
               Icons.check,
               AppColors.doneSoft,
               AppColors.done,
-              bestScore == null ? 'مكتمل' : 'مكتمل · $bestScore%',
+              bestScore == null
+                  ? context.l10n.lessonCompleted
+                  : context.l10n.lessonCompletedScore(bestScore!),
               AppColors.done,
             ),
             LessonStatus.unlocked => (
               Icons.play_arrow_rounded,
               AppColors.primary,
               AppColors.white,
-              'متاح',
+              context.l10n.lessonAvailable,
               AppColors.primary,
             ),
             LessonStatus.tomorrow => (
               Icons.bedtime_outlined,
               AppColors.lockedSurface,
               AppColors.locked,
-              'يُفتح غداً · درسان جديدان في اليوم',
+              context.l10n.lessonTomorrow,
               AppColors.locked,
             ),
             LessonStatus.locked => (
               Icons.lock_outline,
               AppColors.lockedSurface,
               AppColors.locked,
-              'مقفل · أكمل الدرس السابق',
+              context.l10n.lessonLocked,
               AppColors.locked,
             ),
           };
@@ -714,7 +728,7 @@ class _LessonTile extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'الدرس $number: ${lesson.titleArabic}',
+                  context.l10n.continueLesson(number, lesson.titleArabic),
                   style: textTheme.titleMedium?.copyWith(color: muted),
                 ),
                 const SizedBox(height: 2),

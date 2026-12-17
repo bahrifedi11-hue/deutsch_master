@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/l10n.dart';
 import '../../models/exercise.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
@@ -133,7 +134,7 @@ class _ExerciseViewState extends State<ExerciseView> {
             const SizedBox(height: 12),
           ],
           StepButton(
-            label: _checked ? 'متابعة' : 'تحقّق',
+            label: _checked ? context.l10n.proceed : context.l10n.check,
             onPressed: !_hasAnswer
                 ? null
                 : _checked
@@ -228,8 +229,9 @@ class _ExerciseViewState extends State<ExerciseView> {
             if (_hasAnswer && !_checked) _check();
           },
           decoration: InputDecoration(
-            hintText: 'اكتب هنا',
-            hintTextDirection: TextDirection.rtl,
+            hintText: context.l10n.typeHere,
+            // التلميح بلغة الشرح (والكتابة بالألماني).
+            hintTextDirection: Directionality.of(context),
             filled: true,
             fillColor: AppColors.surface,
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(16)),
@@ -241,7 +243,7 @@ class _ExerciseViewState extends State<ExerciseView> {
         ),
         const SizedBox(height: 10),
         MixedText(
-          'يمكنك كتابة [[ä ö ü ß]] هكذا: [[ae oe ue ss]]',
+          context.l10n.umlautHint('[[ä ö ü ß]]', '[[ae oe ue ss]]'),
           textAlign: TextAlign.center,
           style: textTheme.bodySmall,
         ),
@@ -268,7 +270,7 @@ class _ExerciseViewState extends State<ExerciseView> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('أكمل الفراغ:', style: textTheme.titleLarge),
+        Text(context.l10n.fillBlankPrompt, style: textTheme.titleLarge),
         const SizedBox(height: 16),
         Container(
           padding: const EdgeInsets.all(18),
@@ -340,7 +342,7 @@ class _ExerciseViewState extends State<ExerciseView> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('رتّب الكلمات لتكوين الجملة:', style: textTheme.titleLarge),
+        Text(context.l10n.wordOrderPrompt, style: textTheme.titleLarge),
         const SizedBox(height: 8),
         MixedText(
           e.translation,
@@ -605,7 +607,9 @@ class _Feedback extends StatelessWidget {
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
-                    correct ? 'إجابة صحيحة، أحسنت!' : 'إجابة خاطئة',
+                    correct
+                        ? context.l10n.answerCorrect
+                        : context.l10n.answerWrong,
                     style: textTheme.titleMedium?.copyWith(color: color),
                   ),
                 ),
@@ -614,7 +618,7 @@ class _Feedback extends StatelessWidget {
             if (!correct) ...[
               if (showExplanation && given.isNotEmpty) ...[
                 const SizedBox(height: 6),
-                Text('إجابتك:', style: textTheme.bodySmall),
+                Text(context.l10n.yourAnswer, style: textTheme.bodySmall),
                 const SizedBox(height: 2),
                 german
                     ? GermanText(
@@ -627,14 +631,14 @@ class _Feedback extends StatelessWidget {
                     : MixedText(given, style: textTheme.titleMedium),
               ],
               const SizedBox(height: 6),
-              Text('الإجابة الصحيحة:', style: textTheme.bodySmall),
+              Text(context.l10n.correctAnswer, style: textTheme.bodySmall),
               const SizedBox(height: 2),
               show(answer),
             ],
             if (explanation != null) ...[
               const SizedBox(height: 10),
               Text(
-                correct ? 'لماذا؟' : 'القاعدة',
+                correct ? context.l10n.why : context.l10n.rule,
                 style: textTheme.titleSmall?.copyWith(color: color),
               ),
               const SizedBox(height: 2),

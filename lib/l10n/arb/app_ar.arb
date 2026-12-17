@@ -1,13 +1,1910 @@
 {
   "@@locale": "ar",
   "appTitle": "Deutsch Master",
-  "@appTitle": {"description": "اسم التطبيق (ما يتترجمش)."},
-
+  "@appTitle": {
+    "description": "اسم التطبيق (ما يتترجمش)."
+  },
   "languageTitle": "لغة الشرح",
-  "@languageTitle": {"description": "عنوان بطاقة اللغة في «حسابي»."},
+  "@languageTitle": {
+    "description": "عنوان بطاقة اللغة في «حسابي»."
+  },
   "languageQuestion": "بأيّ لغة تريد الشرح؟",
   "languageNote": "الألمانية هي اللغة التي تتعلّمها دائماً. يمكنك تغيير لغة الشرح لاحقاً من «حسابي».",
   "languageChange": "تغيير",
   "languageInTranslation": "قيد الترجمة (وضع المطوّر)",
-  "@languageInTranslation": {"description": "لغة ترجمتها ما كملتش، تتختار في وضع المطوّر برك."}
+  "@languageInTranslation": {
+    "description": "لغة ترجمتها ما كملتش، تتختار في وضع المطوّر برك."
+  },
+  "countQuestions": "{count, plural, zero{{count} أسئلة} =1{سؤال واحد} =2{سؤالان} few{{count} أسئلة} many{{count} سؤالاً} other{{count} سؤال}}",
+  "@countQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countQuestionsOblique": "{count, plural, zero{{count} أسئلة} =1{سؤال واحد} =2{سؤالين} few{{count} أسئلة} many{{count} سؤالاً} other{{count} سؤال}}",
+  "@countQuestionsOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countMinutes": "{count, plural, zero{{count} دقائق} =1{دقيقة واحدة} =2{دقيقتان} few{{count} دقائق} many{{count} دقيقة} other{{count} دقيقة}}",
+  "@countMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countSeconds": "{count, plural, zero{{count} ثوانٍ} =1{ثانية واحدة} =2{ثانيتان} few{{count} ثوانٍ} many{{count} ثانية} other{{count} ثانية}}",
+  "@countSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countPoints": "{count, plural, zero{{count} نقاط} =1{نقطة واحدة} =2{نقطتان} few{{count} نقاط} many{{count} نقطة} other{{count} نقطة}}",
+  "@countPoints": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countWords": "{count, plural, zero{{count} كلمات} =1{كلمة واحدة} =2{كلمتان} few{{count} كلمات} many{{count} كلمة} other{{count} كلمة}}",
+  "@countWords": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countWordsOblique": "{count, plural, zero{{count} كلمات} =1{كلمة واحدة} =2{كلمتين} few{{count} كلمات} many{{count} كلمة} other{{count} كلمة}}",
+  "@countWordsOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countCards": "{count, plural, zero{{count} بطاقات} =1{بطاقة واحدة} =2{بطاقتان} few{{count} بطاقات} many{{count} بطاقة} other{{count} بطاقة}}",
+  "@countCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countTextsOblique": "{count, plural, zero{{count} نصوص} =1{نص واحد} =2{نصين} few{{count} نصوص} many{{count} نصاً} other{{count} نص}}",
+  "@countTextsOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countLessonsOblique": "{count, plural, zero{{count} دروس} =1{درس واحد} =2{درسين} few{{count} دروس} many{{count} درساً} other{{count} درس}}",
+  "@countLessonsOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countExercises": "{count, plural, zero{{count} تمارين} =1{تمرين واحد} =2{تمرينان} few{{count} تمارين} many{{count} تمريناً} other{{count} تمرين}}",
+  "@countExercises": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countAttempts": "{count, plural, zero{{count} محاولات} =1{محاولة واحدة} =2{محاولتان} few{{count} محاولات} many{{count} محاولة} other{{count} محاولة}}",
+  "@countAttempts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countAttemptsOblique": "{count, plural, zero{{count} محاولات} =1{محاولة واحدة} =2{محاولتين} few{{count} محاولات} many{{count} محاولة} other{{count} محاولة}}",
+  "@countAttemptsOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countDaysOblique": "{count, plural, zero{{count} أيام} =1{يوم واحد} =2{يومين} few{{count} أيام} many{{count} يوماً} other{{count} يوم}}",
+  "@countDaysOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countWeeks": "{count, plural, zero{{count} أسابيع} =1{أسبوع واحد} =2{أسبوعان} few{{count} أسابيع} many{{count} أسبوعاً} other{{count} أسبوع}}",
+  "@countWeeks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countTimesOblique": "{count, plural, zero{{count} مرات} =1{مرة واحدة} =2{مرتين} few{{count} مرات} many{{count} مرة} other{{count} مرة}}",
+  "@countTimesOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countTasks": "{count, plural, zero{{count} مهام} =1{مهمة واحدة} =2{مهمتان} few{{count} مهام} many{{count} مهمة} other{{count} مهمة}}",
+  "@countTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countWritingTasks": "{count, plural, zero{{count} مهام كتابة} =1{مهمة كتابة واحدة} =2{مهمتا كتابة} few{{count} مهام كتابة} many{{count} مهمة كتابة} other{{count} مهمة كتابة}}",
+  "@countWritingTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countReadyExamsOblique": "{count, plural, zero{{count} امتحانات جاهزة} =1{امتحان جاهز واحد} =2{امتحانين جاهزين} few{{count} امتحانات جاهزة} many{{count} امتحاناً جاهزاً} other{{count} امتحان جاهز}}",
+  "@countReadyExamsOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countConsecutiveDaysOblique": "{count, plural, zero{{count} أيام متتالية} =1{يوم متتالٍ واحد} =2{يومين متتاليين} few{{count} أيام متتالية} many{{count} يوماً متتالياً} other{{count} يوم متتالٍ}}",
+  "@countConsecutiveDaysOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "بعد حرف جرّ ولا مفعول: «سؤالين»."
+  },
+  "countConsecutiveDaysWord": "{count, plural, zero{أيام متتالية} =1{يوم متتالٍ} =2{يومان متتاليان} few{أيام متتالية} many{يوماً متتالياً} other{يوم متتالٍ}}",
+  "@countConsecutiveDaysWord": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "الاسم برك بعد العدد (العدد مكتوب وحدو)."
+  },
+  "countCorrectAnswers": "{count, plural, zero{{count} إجابات صحيحة} =1{إجابة صحيحة واحدة} =2{إجابتان صحيحتان} few{{count} إجابات صحيحة} many{{count} إجابة صحيحة} other{{count} إجابة صحيحة}}",
+  "@countCorrectAnswers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "navHome": "الرئيسية",
+  "navLearn": "تعلّم",
+  "navExams": "امتحانات",
+  "navProfile": "حسابي",
+  "homeLevelMapTitle": "خريطة المستويات",
+  "homeLevelMapSubtitle": "من الصفر حتى C1، خطوة بخطوة",
+  "speakFailed": "تعذّر تشغيل الصوت على هذا الهاتف.",
+  "speakListen": "استمع",
+  "locked": "مقفل",
+  "levelUnlocksAfterPrevious": "يُفتح بعد النجاح في امتحانات المستوى السابق",
+  "aboutTitle": "حول التطبيق",
+  "aboutOpen": "عرض",
+  "aboutDescription": "تعلّم اللغة الألمانية من المستوى A0 إلى C1، للناطقين بالعربية.",
+  "@aboutDescription": {
+    "description": "«للناطقين بـ…» حسب لغة الشرح."
+  },
+  "aboutImagesTitle": "الصور والتراخيص",
+  "aboutFluentEmojiCredit": "صور المفردات: Fluent Emoji © Microsoft Corporation، بترخيص MIT.",
+  "@aboutFluentEmojiCredit": {
+    "description": "سطر الترخيص: الاسم و© Microsoft Corporation وMIT يقعدو كيف ما هوما."
+  },
+  "aboutLicenses": "نصوص التراخيص",
+  "continueTitle": "تابع من حيث توقّفت",
+  "continueExamReady": "أكملت كل دروس المستوى. الامتحان الشامل التالي جاهز:",
+  "continueStartExam": "ابدأ الامتحان",
+  "continueAllDone": "أحسنت! أكملت جميع الدروس المتاحة، وستُضاف دروس جديدة قريباً.",
+  "continueReview": "مراجعة قبل الامتحان الشامل",
+  "continueLesson": "الدرس {number}: {title}",
+  "@continueLesson": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "continueProgress": "أكملت {done} من {total}",
+  "@continueProgress": {
+    "description": "{total}: countLessonsOblique.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "continueAction": "تابع",
+  "continueTomorrow": "أكملت درسين جديدين اليوم، وهو الحدّ اليومي. هذا الدرس يُفتح غداً؛ راجع كلماتك في «تعلّم» حتى ذلك الحين.",
+  "speechNoPermission": "لم تسمح باستعمال الميكروفون. افتح إعدادات الهاتف، ثم التطبيقات، ثم هذا التطبيق، ثم الأذونات، واسمح بالميكروفون، ثم حاول مرّة أخرى.",
+  "speechNoService": "لا توجد على هذا الهاتف خدمة للتعرّف على الكلام. ثبّت تطبيق {google} أو حدّثه من متجر {play}، ثم حاول مرّة أخرى.",
+  "@speechNoService": {
+    "placeholders": {
+      "google": {
+        "type": "String",
+        "example": "Google"
+      },
+      "play": {
+        "type": "String",
+        "example": "Play"
+      }
+    }
+  },
+  "speechNoGerman": "اللغة الألمانية غير مثبّتة في خدمة التعرّف على الكلام. افتح إعدادات تطبيق {google}، ثم الصوت، وأضف اللغة الألمانية ({deutsch})، ثم حاول مرّة أخرى.",
+  "@speechNoGerman": {
+    "placeholders": {
+      "google": {
+        "type": "String",
+        "example": "Google"
+      },
+      "deutsch": {
+        "type": "String",
+        "example": "Deutsch"
+      }
+    }
+  },
+  "speechServiceNoResponse": "خدمة التعرّف على الكلام لا تستجيب على هذا الهاتف. تأكّد من أنّ تطبيق {google} مثبّت ومحدّث، ومن اتصالك بالإنترنت، ثم حاول مرّة أخرى.",
+  "@speechServiceNoResponse": {
+    "placeholders": {
+      "google": {
+        "type": "String",
+        "example": "Google"
+      }
+    }
+  },
+  "speechNoSound": "لم يصل أي صوت خلال {wait}. تكلّم بصوت واضح قريباً من الميكروفون، وتأكّد من اتصالك بالإنترنت، ثم حاول مرّة أخرى.",
+  "@speechNoSound": {
+    "placeholders": {
+      "wait": {
+        "type": "String",
+        "example": "10 ثوانٍ"
+      }
+    }
+  },
+  "speechRetry": "حاول مرّة أخرى",
+  "countSecondsOblique": "{count, plural, zero{{count} ثوانٍ} =1{ثانية واحدة} =2{ثانيتين} few{{count} ثوانٍ} many{{count} ثانية} other{{count} ثانية}}",
+  "@countSecondsOblique": {
+    "description": "بعد حرف جرّ ولا مفعول: «ثانيتين».",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "back": "رجوع",
+  "save": "حفظ",
+  "next": "التالي",
+  "stepOf": "{step} من {total}",
+  "@stepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "listSeparator": "، ",
+  "@listSeparator": {
+    "description": "بين عناصر قائمة («الاثنين، الأربعاء»)."
+  },
+  "goalStudy": "الدراسة",
+  "goalWork": "العمل",
+  "goalExam": "امتحان لغة",
+  "goalTravel": "السفر",
+  "goalLearning": "التعلّم فقط",
+  "goalStudyIn": "الدراسة في {country}",
+  "@goalStudyIn": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "goalExamFormat": "امتحان {format}",
+  "@goalExamFormat": {
+    "placeholders": {
+      "format": {
+        "type": "String",
+        "example": "Goethe"
+      }
+    }
+  },
+  "countryGermany": "ألمانيا",
+  "countryAustria": "النمسا",
+  "countrySwitzerland": "سويسرا",
+  "weekdayMonday": "الاثنين",
+  "weekdayTuesday": "الثلاثاء",
+  "weekdayWednesday": "الأربعاء",
+  "weekdayThursday": "الخميس",
+  "weekdayFriday": "الجمعة",
+  "weekdaySaturday": "السبت",
+  "weekdaySunday": "الأحد",
+  "planTitle": "أهدافي ووقتي",
+  "planEmpty": "لم تحدّد أهدافك بعد.",
+  "planGoalLine": "الهدف: {goal}",
+  "@planGoalLine": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "planMinutesLine": "كل يوم: {minutes}",
+  "@planMinutesLine": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "planDaysLine": "الأيام: {days}",
+  "@planDaysLine": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "planTimeLine": "الوقت: {time}",
+  "@planTimeLine": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "planEdit": "تعديل",
+  "onboardingTitle": "مرحباً",
+  "onboardingStep": "الخطوة {step} من {total}",
+  "@onboardingStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "placementTestName": "اختبار تحديد المستوى",
+  "onboardingStartA0": "أبدأ من الصفر ({level})",
+  "@onboardingStartA0": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "A0"
+      }
+    }
+  },
+  "onboardingWelcomeTitle": "أهلاً بك في Deutsch Master!",
+  "onboardingWelcomeBody": "تتعلّم الألمانية هنا خطوة بخطوة، من الصفر حتى {level}: دروس قصيرة، ومفردات بالصوت، ونصوص للقراءة، وامتحانات.",
+  "@onboardingWelcomeBody": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "C1"
+      }
+    }
+  },
+  "onboardingWelcomeNote": "أجب عن أسئلة قليلة حتى نجهّز لك خطّتك.",
+  "onboardingGoalQuestion": "لماذا تتعلّم الألمانية؟",
+  "onboardingMinutesQuestion": "كم دقيقة تريد أن تتعلّم كل يوم؟",
+  "minutesLight": "خفيف",
+  "minutesMedium": "متوسّط",
+  "minutesSerious": "جادّ",
+  "minutesIntense": "مكثّف",
+  "onboardingScheduleQuestion": "متى تتعلّم؟",
+  "onboardingScheduleNote": "اختر أيام الدراسة ووقتها. نذكّرك في هذه الأيام وهذا الوقت.",
+  "onboardingPickDay": "اختر يوماً واحداً على الأقل.",
+  "onboardingStudyTime": "وقت الدراسة",
+  "onboardingStartQuestion": "من أين تبدأ؟",
+  "onboardingStartBody": "إذا كنت تعرف شيئاً من الألمانية، فاختبار تحديد المستوى ({questions}، نحو {minutes}) يقترح عليك المستوى المناسب. وإذا كنت مبتدئاً، فابدأ من الصفر.",
+  "@onboardingStartBody": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingStartNote": "يمكنك تغيير أهدافك ووقتك لاحقاً من «حسابي».",
+  "skillGrammar": "القواعد",
+  "skillVocabulary": "المفردات",
+  "skillReading": "القراءة",
+  "skillListening": "الاستماع",
+  "badgeFirstLessonTitle": "أول درس",
+  "badgeFirstLessonDescription": "أكملت أول درس.",
+  "badgeStreak7Title": "أسبوع متواصل",
+  "badgeStreak7Description": "تعلّمت 7 أيام متتالية.",
+  "badgeStreak30Title": "شهر متواصل",
+  "badgeStreak30Description": "تعلّمت 30 يوماً متتالية.",
+  "badgeWords100Title": "100 كلمة",
+  "badgeWords100Description": "تعلّمت 100 كلمة.",
+  "badgeWords500Title": "500 كلمة",
+  "badgeWords500Description": "تعلّمت 500 كلمة.",
+  "badgeFirstReadingTitle": "أول نص",
+  "badgeFirstReadingDescription": "قرأت أول نص ونجحت فيه.",
+  "badgeLevelTitle": "مستوى {level}",
+  "@badgeLevelTitle": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "A1"
+      }
+    }
+  },
+  "badgeLevelDescription": "نجحت في مستوى {level}.",
+  "@badgeLevelDescription": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "A1"
+      }
+    }
+  },
+  "reminderStudyTitle": "حان وقت الألمانية",
+  "reminderLaterTitle": "لم تتعلّم اليوم بعد",
+  "reminderLaterBody": "ما زال هناك وقت. {waiting}",
+  "@reminderLaterBody": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStreakTitle": "سلسلتك في خطر",
+  "reminderStreakBody": "تعلّمت {days}. {waiting} حتى لا تنقطع السلسلة.",
+  "@reminderStreakBody": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderChannelName": "تذكيرات الدراسة",
+  "reminderChannelDescription": "تذكير في وقت الدراسة وحين تقترب السلسلة من الانقطاع",
+  "waitingLesson": "ينتظرك درس «{lesson}».",
+  "@waitingLesson": {
+    "placeholders": {
+      "lesson": {
+        "type": "String"
+      }
+    }
+  },
+  "waitingCards": "لديك {cards} للمراجعة.",
+  "@waitingCards": {
+    "placeholders": {
+      "cards": {
+        "type": "String"
+      }
+    }
+  },
+  "waitingMistakes": "في دفتر الأخطاء {questions} للمراجعة.",
+  "@waitingMistakes": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      }
+    }
+  },
+  "waitingAnything": "راجع كلماتك أو اقرأ نصاً.",
+  "streakStart": "ابدأ سلسلتك اليوم",
+  "streakKeep": "تعلّم اليوم حتى لا تنقطع",
+  "xpToday": "نقاط XP اليوم من {cap}\nالمجموع: {total}",
+  "@xpToday": {
+    "description": "الجملة تبدا بكلمة من اللغة (موش XP) باش الأرقام يقعدو في بلاصتهم.",
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "weeklyTitle": "تقرير الجمعة",
+  "weeklyRange": "من {from} إلى {to}",
+  "@weeklyRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "weeklyEmpty": "لا يوجد نشاط في هذا الأسبوع. ابدأ اليوم!",
+  "weeklyLessons": "الدروس المكتملة",
+  "weeklyWords": "الكلمات الجديدة",
+  "weeklyXp": "نقاط XP",
+  "weeklyActiveDays": "أيام التعلّم",
+  "weeklyActiveDaysValue": "{days} من {total}",
+  "@weeklyActiveDaysValue": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "weeklyWeakest": "أضعف مهارة: {skill} ({percent}%)",
+  "@weeklyWeakest": {
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "suggestGrammar": "تدرّب على أخطاء القواعد",
+  "suggestVocabulary": "راجع بطاقات الكلمات",
+  "suggestReading": "اقرأ نصاً",
+  "suggestListening": "تدرّب على الاستماع في دفتر الأخطاء",
+  "badgesTitle": "الشارات ({earned} من {total})",
+  "@badgesTitle": {
+    "placeholders": {
+      "earned": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeEarnedOn": "{description} ({date})",
+  "@badgeEarnedOn": {
+    "placeholders": {
+      "description": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "mistakesTitle": "دفتر الأخطاء",
+  "mistakesNone": "لا توجد أخطاء الآن",
+  "mistakesToReview": "{questions} للمراجعة",
+  "@mistakesToReview": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      }
+    }
+  },
+  "mistakesEmpty": "لا توجد أخطاء الآن. كل سؤال تخطئ فيه يُسجَّل هنا حتى تجيب عنه إجابة صحيحة في يومين مختلفين.",
+  "mistakesRule": "كل سؤال يخرج من الدفتر بعد إجابتين صحيحتين في يومين مختلفين.",
+  "mistakesPractice": "تدرّب على الأخطاء ({count})",
+  "@mistakesPractice": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonFallback": "درس",
+  "mistakesLessonLine": "{questions} · {leaving} في الطريق للخروج",
+  "@mistakesLessonLine": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      },
+      "leaving": {
+        "type": "int"
+      }
+    }
+  },
+  "mistakesPracticeTitle": "تمارين الأخطاء",
+  "finished": "انتهيت",
+  "mistakesBack": "رجوع إلى الدفتر",
+  "mistakesSummary": "أجبت إجابة صحيحة عن {correct} من {total}.",
+  "@mistakesSummary": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "mistakesCleared": "الأسئلة التي أجبت عنها صحيحاً في يومين مختلفين خرجت من الدفتر.",
+  "questionOf": "سؤال {number} من {total}",
+  "@questionOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "levelCounts": "الدروس {lessons}/{totalLessons} · الامتحانات {exams}/{totalExams}",
+  "@levelCounts": {
+    "placeholders": {
+      "lessons": {
+        "type": "int"
+      },
+      "totalLessons": {
+        "type": "int"
+      },
+      "exams": {
+        "type": "int"
+      },
+      "totalExams": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonClose": "إغلاق الدرس",
+  "lessonNumber": "الدرس {number}",
+  "@lessonNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonReviewBanner": "مراجعة قبل الامتحان الشامل: أعد الشرح والتمارين واختبار القواعد، ثم كلمات الدرس واختبارها.",
+  "lessonDoneBanner": "اكتمل الدرس. يمكنك إعادة أي مرحلة للمراجعة.",
+  "lessonNext": "الدرس التالي",
+  "lessonNextTomorrow": "أكملت درسين جديدين اليوم. الدرس التالي يُفتح غداً، وحتى ذلك الحين راجع كلماتك.",
+  "quizAfterGrammar": "يُفتح بعد النجاح في اختبار القواعد",
+  "quizPassed": "ناجح",
+  "quizPassedBest": "ناجح · أحسن نتيجة {percent}%",
+  "@quizPassedBest": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "attemptsLeft": "المحاولات المتبقية: {left} من {total}",
+  "@attemptsLeft": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quizSupportFirst": "المحاولات المتبقية: {left} من {total} · أكمل تمارين الدعم أولاً",
+  "@quizSupportFirst": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quizAfterGrammarStudy": "يُفتح بعد الشرح والتمارين",
+  "quizAfterVocabularyStudy": "يُفتح بعد كلمات الدرس وتمارينها",
+  "quizInfo": "{questions} · النجاح بـ {percent}% · المحاولات المتبقية: {left} من {total}",
+  "@quizInfo": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonPartGrammar": "1. القواعد",
+  "lessonPartVocabulary": "2. المفردات ({words})",
+  "@lessonPartVocabulary": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "restudyGrammar": "استنفدت المحاولات الثلاث. أعد الشرح والتمارين لتحصل على {attempts} جديدة.",
+  "@restudyGrammar": {
+    "placeholders": {
+      "attempts": {
+        "type": "String"
+      }
+    }
+  },
+  "restudyVocabulary": "استنفدت المحاولات الثلاث. أعد كلمات الدرس لتحصل على {attempts} جديدة.",
+  "@restudyVocabulary": {
+    "placeholders": {
+      "attempts": {
+        "type": "String"
+      }
+    }
+  },
+  "stageGrammarStudy": "الشرح والتمارين",
+  "stageVocabularyStudy": "كلمات الدرس وتمارينها",
+  "stageGrammarStudyInfo": "شرح وأمثلة، ثم {exercises} مع التفسير بعد كل إجابة",
+  "@stageGrammarStudyInfo": {
+    "placeholders": {
+      "exercises": {
+        "type": "String"
+      }
+    }
+  },
+  "stageVocabularyStudyInfo": "الكلمات بالصوت والمثال، ثم تمارين مع التفسير",
+  "stageSupport": "تمارين الدعم",
+  "stageSupportInfo": "على ما أخطأت فيه، قبل المحاولة التالية",
+  "grammarQuiz": "اختبار القواعد",
+  "vocabularyQuiz": "اختبار المفردات",
+  "close": "إغلاق",
+  "quizHeader": "{title} · سؤال {number} من {total}",
+  "@quizHeader": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quizStart": "ابدأ الاختبار",
+  "quizIntro": "{questions} بدون تفسير أثناء الاختبار.\nتحتاج إلى {percent}% على الأقل ({needed} من {total}).",
+  "@quizIntro": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      },
+      "needed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "backToLesson": "رجوع إلى الدرس",
+  "quizLessonDone": "أحسنت! اكتمل الدرس.",
+  "quizGrammarPassed": "أحسنت! نجحت في القواعد. انتقل الآن إلى مفردات الدرس.",
+  "quizVocabularyPassed": "أحسنت! نجحت في المفردات.",
+  "quizFailedSupport": "تحتاج إلى {percent}% على الأقل. بقيت لك {left} من {attempts}. قبل المحاولة التالية، أكمل تمارين الدعم على ما أخطأت فيه.",
+  "@quizFailedSupport": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      },
+      "attempts": {
+        "type": "String"
+      }
+    }
+  },
+  "quizRestudyGrammar": "استنفدت المحاولات الثلاث. أعد الشرح والتمارين، وستحصل على {attempts} جديدة.",
+  "@quizRestudyGrammar": {
+    "placeholders": {
+      "attempts": {
+        "type": "String"
+      }
+    }
+  },
+  "quizRestudyVocabulary": "استنفدت المحاولات الثلاث. أعد كلمات الدرس وتمارينها، وستحصل على {attempts} جديدة.",
+  "@quizRestudyVocabulary": {
+    "placeholders": {
+      "attempts": {
+        "type": "String"
+      }
+    }
+  },
+  "quizRedoLesson": "أعد الدرس",
+  "quizRedoWords": "أعد كلمات الدرس",
+  "result": "النتيجة",
+  "correctOf": "{correct} من {total}",
+  "@correctOf": {
+    "placeholders": {
+      "correct": {
+        "type": "String"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quizDailyLimit": "أكملت درسين جديدين اليوم، وهو الحدّ اليومي. الدرس التالي يُفتح غداً.",
+  "exerciseOf": "تمرين · {number} من {total}",
+  "@exerciseOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "studyFinishGrammar": "انتهيت من الشرح والتمارين",
+  "studyFinishVocabulary": "انتهيت من كلمات الدرس",
+  "supportIntroGrammar": "قبل المحاولة التالية، تدرّب على النقاط التي أخطأت فيها. بعد كل إجابة ستجد شرح القاعدة.",
+  "supportIntroVocabulary": "قبل المحاولة التالية، تدرّب على الكلمات التي أخطأت فيها. بعد كل إجابة ستجد المعنى والقاعدة.",
+  "supportOf": "دعم · {number} من {total}",
+  "@supportOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "supportFinish": "انتهيت من تمارين الدعم",
+  "explanationOf": "الشرح · {number} من {total}",
+  "@explanationOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examples": "أمثلة",
+  "startExercises": "ابدأ التمارين",
+  "lessonWords": "كلمات الدرس · {words}",
+  "@lessonWords": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "start": "ابدأ",
+  "examplesIntro": "اقرأ كل جملة بالألمانية، ثم انظر إلى ترجمتها.",
+  "wordsIntro": "استمع إلى كل كلمة واقرأ معناها ومثالها. احفظ الأسماء مع أداتها وجمعها.",
+  "wordPlural": "الجمع: {plural}",
+  "@wordPlural": {
+    "description": "{plural} ألماني بين [[ و]] (MixedText).",
+    "placeholders": {
+      "plural": {
+        "type": "String"
+      }
+    }
+  },
+  "wordNoPlural": "لا يُجمع عادةً",
+  "pronunciationPractice": "تدرّب على النطق",
+  "pronunciationHint": "النطق: {hint}",
+  "@pronunciationHint": {
+    "placeholders": {
+      "hint": {
+        "type": "String"
+      }
+    }
+  },
+  "check": "تحقّق",
+  "typeHere": "اكتب هنا",
+  "umlautHint": "يمكنك كتابة {letters} هكذا: {replacements}",
+  "@umlautHint": {
+    "description": "الحروف الألمانية بين [[ و]] (MixedText).",
+    "placeholders": {
+      "letters": {
+        "type": "String"
+      },
+      "replacements": {
+        "type": "String"
+      }
+    }
+  },
+  "fillBlankPrompt": "أكمل الفراغ:",
+  "wordOrderPrompt": "رتّب الكلمات لتكوين الجملة:",
+  "answerCorrect": "إجابة صحيحة، أحسنت!",
+  "answerWrong": "إجابة خاطئة",
+  "yourAnswer": "إجابتك:",
+  "correctAnswer": "الإجابة الصحيحة:",
+  "why": "لماذا؟",
+  "rule": "القاعدة",
+  "proceed": "متابعة",
+  "dailyReview": "المراجعة اليومية",
+  "cardOf": "بطاقة {number} من {total}",
+  "@cardOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "flipCard": "اقلب البطاقة",
+  "forgot": "لم أتذكّر",
+  "remembered": "تذكّرت",
+  "reviewHint": "تذكّر المعنى، ثم اقلب البطاقة.",
+  "reviewFinished": "انتهت المراجعة",
+  "reviewNoCards": "لا بطاقات للمراجعة اليوم.",
+  "reviewSummary": "تذكّرت {remembered} من {words}.",
+  "@reviewSummary": {
+    "placeholders": {
+      "remembered": {
+        "type": "int"
+      },
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewMastered": "مجموع الكلمات المحفوظة: {mastered}. الكلمات التي نسيتها تعود غداً، والتي تذكّرتها تعود بعد مدة أطول.",
+  "@reviewMastered": {
+    "placeholders": {
+      "mastered": {
+        "type": "int"
+      }
+    }
+  },
+  "vocabularyTitle": "مفردات {level}",
+  "@vocabularyTitle": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "A1"
+      }
+    }
+  },
+  "vocabularyMastered": "حفظت {mastered} من {words}",
+  "@vocabularyMastered": {
+    "placeholders": {
+      "mastered": {
+        "type": "int"
+      },
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabularyLearned": "تعلّمت {words} في الدروس. الكلمة تُحسب محفوظة بعد أن تتذكّرها في المراجعة ثلاث مرات متتالية.",
+  "@vocabularyLearned": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "noReviewToday": "لا مراجعة اليوم",
+  "dailyReviewCards": "المراجعة اليومية · {cards}",
+  "@dailyReviewCards": {
+    "placeholders": {
+      "cards": {
+        "type": "String"
+      }
+    }
+  },
+  "notStudiedYet": "لم تُدرس بعد",
+  "mastered": "محفوظة",
+  "pronunciationListenOnly": "يمكنك الآن الاستماع إلى الكلمة وتكرارها بصوتك.",
+  "pronunciationStepWord": "١. استمع إلى الكلمة ثم انطقها.",
+  "pronunciationStepSentence": "٢. استمع إلى جملة المثال ثم انطقها.",
+  "pronunciationNothingHeard": "لم أسمع شيئاً. اقترب من الميكروفون وحاول مرّة أخرى.",
+  "pronunciationExcellent": "ممتاز! النطق {percent}%.",
+  "@pronunciationExcellent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "pronunciationScore": "النطق {percent}%. الكلمات الحمراء خاطئة، والمشطوبة لم تُسمع.",
+  "@pronunciationScore": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "pronunciationHeard": "سمعتُ: {heard}",
+  "@pronunciationHeard": {
+    "placeholders": {
+      "heard": {
+        "type": "String"
+      }
+    }
+  },
+  "pronunciationSpeak": "انطق",
+  "pronunciationAgain": "أعد",
+  "pronunciationToSentence": "إلى الجملة",
+  "pronunciationSummary": "نطق الكلمة: {word}% · نطق الجملة: {sentence}%",
+  "@pronunciationSummary": {
+    "placeholders": {
+      "word": {
+        "type": "int"
+      },
+      "sentence": {
+        "type": "int"
+      }
+    }
+  },
+  "pronunciationAllGood": "نطق ممتاز!",
+  "pronunciationTryAgain": "استمع مرّة أخرى وكرّر بصوت واضح حتى تتحسّن النتيجة.",
+  "pronunciationRestart": "من جديد",
+  "devModeTitle": "وضع المطوّر",
+  "devModeSubtitle": "يتجاوز حدّ الدرسين في اليوم ويفتح كل الامتحانات التدريبية.",
+  "devCompleteTitle": "إكمال كل دروس {level}",
+  "@devCompleteTitle": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "A1"
+      }
+    }
+  },
+  "devCompleteSubtitle": "يظهر في نسخة debug فقط، ويُحفظ كتقدّم عادي.",
+  "devComplete": "إكمال",
+  "weekOf": "الأسبوع {week} من {total}",
+  "@weekOf": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "weekOver": "الأسبوع {week} · المدة المقترحة {weeks}",
+  "@weekOver": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      },
+      "weeks": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyLimit": "درسان جديدان في اليوم على الأكثر",
+  "dailyLimitDone": "درسان جديدان في اليوم على الأكثر · أكملت اليوم {done}",
+  "@dailyLimitDone": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonsComingSoon": "دروس هذا المستوى قيد الإعداد، وستُضاف قريباً. ويمكنك الآن التدرّب على امتحانات {level} في تبويب «امتحانات».",
+  "@lessonsComingSoon": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "B1"
+      }
+    }
+  },
+  "dailyReviewColon": "المراجعة اليومية: {cards}",
+  "@dailyReviewColon": {
+    "placeholders": {
+      "cards": {
+        "type": "String"
+      }
+    }
+  },
+  "readingsPassed": "نجحت في {passed} من {texts}",
+  "@readingsPassed": {
+    "placeholders": {
+      "passed": {
+        "type": "int"
+      },
+      "texts": {
+        "type": "String"
+      }
+    }
+  },
+  "readingNext": "النص التالي: {title}",
+  "@readingNext": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "readingsAfterLessons": "تُفتح النصوص بعد إكمال الدروس",
+  "readingNoneNew": "لا نص جديد الآن",
+  "levelUnlocksAfter": "يُفتح بعد النجاح في الامتحانات الشاملة لمستوى {level}",
+  "@levelUnlocksAfter": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "A0"
+      }
+    }
+  },
+  "levelExamsTitle": "الامتحانات الشاملة",
+  "levelPassed": "المستوى ناجح",
+  "levelExamsLocked": "مقفلة · أكمل الدروس كلها أولاً ({done} / {total})",
+  "@levelExamsLocked": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "levelExamsRules": "الامتحان ينجح بـ {examPercent}% في المجموع و{sectionPercent}% في كل قسم. المستوى ينجح بالنجاح في كل الامتحانات ومعدّل {averagePercent}% على الأقل. لكل امتحان {attempts}.",
+  "@levelExamsRules": {
+    "placeholders": {
+      "examPercent": {
+        "type": "int"
+      },
+      "sectionPercent": {
+        "type": "int"
+      },
+      "averagePercent": {
+        "type": "int"
+      },
+      "attempts": {
+        "type": "String"
+      }
+    }
+  },
+  "examsPassedLabel": "نجحت في",
+  "averageLabel": "المعدّل",
+  "attemptsLeftLabel": "المحاولات المتبقية",
+  "comingSoon": "قريباً",
+  "examPassedEarlierVersion": "ناجح (في نسخة سابقة من التطبيق)",
+  "reviewFirst": "راجع أولاً: {lessons}",
+  "@reviewFirst": {
+    "placeholders": {
+      "lessons": {
+        "type": "String"
+      }
+    }
+  },
+  "examReady": "جاهز · المحاولات المتبقية {left} من {total}",
+  "@examReady": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examLastAttempt": "آخر محاولة {percent}% · المحاولات المتبقية {left} من {total}",
+  "@examLastAttempt": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonReviewNeeded": "مراجعة مطلوبة للامتحان الشامل",
+  "lessonCompleted": "مكتمل",
+  "lessonCompletedScore": "مكتمل · {percent}%",
+  "@lessonCompletedScore": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonAvailable": "متاح",
+  "lessonTomorrow": "يُفتح غداً · درسان جديدان في اليوم",
+  "lessonLocked": "مقفل · أكمل الدرس السابق",
+  "readingTitle": "القراءة {level}",
+  "@readingTitle": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "A1"
+      }
+    }
+  },
+  "readingIntro": "استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ({quizPercent}% للنجاح)، ثم اقرأه بصوتك ({aloudPercent}% للنجاح). يُفتح كل نص بعد إكمال الدرس الذي يسبقه.",
+  "@readingIntro": {
+    "placeholders": {
+      "quizPercent": {
+        "type": "int"
+      },
+      "aloudPercent": {
+        "type": "int"
+      }
+    }
+  },
+  "readingAfterLesson": "يُفتح بعد الدرس {number}",
+  "@readingAfterLesson": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "readAloudSkipped": "القراءة بالصوت: تُجووزت",
+  "readAloudPercent": "القراءة بالصوت: {percent}%",
+  "@readAloudPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "readingStatus": "الفهم: {quizPercent}% · {aloud}",
+  "@readingStatus": {
+    "placeholders": {
+      "quizPercent": {
+        "type": "int"
+      },
+      "aloud": {
+        "type": "String"
+      }
+    }
+  },
+  "readingListenRead": "استمع واقرأ",
+  "readingToQuiz": "إلى أسئلة الفهم",
+  "readingToAloud": "إلى القراءة بصوتك",
+  "tryAgain": "أعد المحاولة",
+  "readingQuestions": "أسئلة الفهم",
+  "readingText": "النص",
+  "readingAloudHint": "بعد أسئلة الفهم تقرأ النص بصوتك. تصل إلى هذه الخطوة عندما تحصل على {percent}% على الأقل.",
+  "@readingAloudHint": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "readingQuizPassed": "أحسنت! أجبت عن {percent}% من الأسئلة إجابة صحيحة.",
+  "@readingQuizPassed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "readingQuizFailed": "نتيجتك {percent}%، وتحتاج إلى {needed}% على الأقل. اقرأ النص مرّة أخرى ثم أعد المحاولة.",
+  "@readingQuizFailed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "needed": {
+        "type": "int"
+      }
+    }
+  },
+  "readingSkipAloud": "تجاوز القراءة بالصوت",
+  "readingSkipNote": "إذا تجاوزت هذه الخطوة، يُحسب النص بنتيجة أسئلة الفهم.",
+  "readingAloudTitle": "اقرأ بصوتك",
+  "stop": "توقّف",
+  "readingRedoSentence": "أعد قراءة الجملة",
+  "readingStart": "ابدأ القراءة",
+  "finish": "إنهاء",
+  "readingAgain": "أعد القراءة",
+  "readingRetryWords": "قبل النتيجة: هذه الكلمات لم تُسمع في بداية الجملة لأنّ الميكروفون كان يبدأ من جديد. أعد قراءتها: {words}",
+  "@readingRetryWords": {
+    "description": "{words} بخطّ عريض.",
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "readingSentenceFailed": "لم تنجح الجملة {number}: قرأت {percent}% من كلماتها قراءة صحيحة، وتحتاج إلى {needed}%. أعد قراءتها من أوّلها، أو تخطَّها فتُحسب خاطئة.",
+  "@readingSentenceFailed": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      },
+      "needed": {
+        "type": "int"
+      }
+    }
+  },
+  "readingPaused": "توقّف التسجيل قبل نهاية النص. تابع القراءة من كلمة {word}.",
+  "@readingPaused": {
+    "description": "{word} بخطّ عريض.",
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "readingListening": "أستمع إليك… اقرأ الجملة المظلّلة بصوت واضح. عندما تقرؤها قراءة صحيحة ننتقل إلى الجملة التالية.",
+  "readingInstructions": "اضغط «{button}» واقرأ النص جملةً جملةً بصوت واضح. تحتاج إلى {percent}% من الكلمات صحيحة.",
+  "@readingInstructions": {
+    "placeholders": {
+      "button": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "sentenceOf": "الجملة {number} من {total}",
+  "@sentenceOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "readingSkipSentence": "تخطَّ الجملة",
+  "readingAloudPassed": "ممتاز! قرأت {percent}% من الكلمات قراءة صحيحة.",
+  "@readingAloudPassed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "readingAloudFailed": "قرأت {percent}% من الكلمات قراءة صحيحة، وتحتاج إلى {needed}%. الكلمات الملوّنة بالأحمر خاطئة، والمشطوبة لم تُسمع.",
+  "@readingAloudFailed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "needed": {
+        "type": "int"
+      }
+    }
+  },
+  "mistakes": "الأخطاء",
+  "notHeard": "لم تُسمع",
+  "readingBackToTexts": "العودة إلى النصوص",
+  "readingPassed": "نجحت في هذا النص!",
+  "readingNotPassed": "لم تنجح في هذا النص بعد.",
+  "readingQuizPercent": "أسئلة الفهم: {percent}%",
+  "@readingQuizPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "trueOrFalse": "صحيح أم خطأ؟",
+  "readingSpeakInDialog": "تكلّم في نافذة Google",
+  "readingNow": "اقرأ الآن",
+  "readingWait": "انتظر…",
+  "explainMistakesTitle": "شرح الأخطاء",
+  "explainMistakesSoon": "قريباً: شرح لكل خطأ في النطق بمساعدة الذكاء الاصطناعي.",
+  "explainMistakes": "اشرح أخطائي",
+  "sectionGrammar": "القواعد والمفردات",
+  "sectionListening": "الاستماع",
+  "sectionReading": "القراءة",
+  "sectionWriting": "الكتابة",
+  "sectionSpeaking": "المحادثة",
+  "levelExamTitle": "الامتحان الشامل {number} لمستوى {level}",
+  "@levelExamTitle": {
+    "description": "{level}: الرمز بين [[ و]] (MixedText).",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "level": {
+        "type": "String",
+        "example": "[[A1]]"
+      }
+    }
+  },
+  "practiceExamTitle": "تدريب بصيغة {format} – امتحان {number}",
+  "@practiceExamTitle": {
+    "description": "«تدريب بصيغة…»، موش «امتحان رسمي». {format}: «[[Goethe A1]]».",
+    "placeholders": {
+      "format": {
+        "type": "String",
+        "example": "[[Goethe A1]]"
+      },
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "guidanceExcellent": "متفوّق",
+  "guidancePassed": "ناجح",
+  "guidanceAcceptable": "مقبول",
+  "guidanceFailed": "غير ناجح",
+  "durationMinutesSeconds": "{minutes} و{seconds}",
+  "@durationMinutesSeconds": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      },
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "trueLabel": "صحيح",
+  "falseLabel": "خطأ",
+  "playing": "جارٍ التشغيل…",
+  "playedTwice": "استمعت إليه مرتين",
+  "playsLeft": "المتبقي: {left}",
+  "@playsLeft": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      }
+    }
+  },
+  "writingWordCount": "عدد الكلمات: {count} (المطلوب نحو {target})",
+  "@writingWordCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "examsDisclaimer": "تدريبات أصلية على شكل امتحانات اللغة المعروفة. ليست امتحانات رسمية، ولا ترتبط بأي جهة تنظّم الامتحانات.",
+  "devModeExamsSubtitle": "يفتح كل الامتحانات ويتجاوز حدّ الدرسين في اليوم. يظهر في نسخة debug فقط، ولا يُحفظ.",
+  "examsPassedOf": "نجحت في {passed} من {total}",
+  "@examsPassedOf": {
+    "placeholders": {
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceExamsLocked": "تُفتح بعد النجاح في الامتحان الشامل لمستوى {level} في «تعلّم».",
+  "@practiceExamsLocked": {
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "A0"
+      }
+    }
+  },
+  "ready": "جاهز",
+  "practiceExamComingSoon": "هذا التدريب قيد الإعداد، وسيُضاف قريباً.",
+  "examHonestyNote": "لا تستعن بمترجم أو بأيّ أداة خارجية: في الامتحان الرسمي ستكون وحدك، والاستعانة بها هنا تخفي عنك نقاط ضعفك وتضرّك يوم الامتحان.",
+  "examLeftTitle": "خرجت من التطبيق أثناء القسم",
+  "examLeftMessage": "لا تخرج من التطبيق أثناء الامتحان. إذا خرجت مرّة أخرى، يُسلَّم القسم تلقائياً بالإجابات التي أعطيتها.",
+  "examSubmittedTitle": "تم تسليم القسم",
+  "examSubmittedMessage": "خرجت من التطبيق مرّة ثانية، فسُلِّم القسم تلقائياً.",
+  "ok": "حسناً",
+  "examFinishSectionQuestion": "إنهاء القسم؟",
+  "examUnanswered": "لم تُجب عن {count} من الأسئلة. لن تستطيع الرجوع إلى هذا القسم بعد إنهائه.",
+  "@examUnanswered": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examFinishSection": "إنهاء القسم",
+  "examTimeUp": "انتهى وقت القسم، وتم تسليمه تلقائياً.",
+  "cancel": "إلغاء",
+  "examExitQuestion": "الخروج من التدريب؟",
+  "examExitMessage": "ستفقد إجاباتك في هذه المحاولة.",
+  "exit": "خروج",
+  "examRuleTime": "لكل قسم وقت محدّد، وعند انتهائه يُسلَّم القسم تلقائياً.",
+  "examRuleLeave": "لا تخرج من التطبيق أثناء القسم: في المرّة الأولى يظهر لك تنبيه، وفي المرّة الثانية يُسلَّم القسم تلقائياً.",
+  "examRuleShuffle": "ترتيب الأسئلة والخيارات يتغيّر في كل محاولة.",
+  "examRuleListening": "في الاستماع يمكنك تشغيل كل تسجيل مرتين فقط.",
+  "examRulePassExam": "تنجح في هذا الامتحان إذا حصلت على {examPercent}% على الأقل في المجموع و{sectionPercent}% على الأقل في كل قسم.",
+  "@examRulePassExam": {
+    "placeholders": {
+      "examPercent": {
+        "type": "int"
+      },
+      "sectionPercent": {
+        "type": "int"
+      }
+    }
+  },
+  "examRulePassLevel": "تنجح في المستوى إذا نجحت في كل الامتحانات الشاملة بمعدّل {percent}% على الأقل. عندها يُفتح المستوى التالي في «تعلّم» و«امتحانات».",
+  "@examRulePassLevel": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examRuleAttempts": "لكل امتحان {attempts}. بعد {attempts} غير ناجحة تعود إلى الدروس التي أخطأت فيها، ثم تحصل على {attemptsOblique} جديدة.",
+  "@examRuleAttempts": {
+    "placeholders": {
+      "attempts": {
+        "type": "String"
+      },
+      "attemptsOblique": {
+        "type": "String"
+      }
+    }
+  },
+  "examRulePassPractice": "تنجح إذا حصلت على {percent}% على الأقل في كل قسم يُصحَّح.",
+  "@examRulePassPractice": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examRuleWriting": "الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.",
+  "levelExamHeader": "امتحان المستوى",
+  "practiceHeader": "تدريب غير رسمي",
+  "practiceStart": "ابدأ التدريب",
+  "levelExamDescription": "يقيس هذا الامتحان ما تعلّمته في دروس المستوى كلها.",
+  "practiceDescription": "تدريب أصلي على شكل الامتحان وتوزيع أقسامه. ليس امتحاناً رسمياً، ولا يرتبط بأي جهة تنظّم الامتحانات.",
+  "examLastResult": "آخر نتيجة لك: {percent}% · {status}",
+  "@examLastResult": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionOf": "القسم {number} من {total}",
+  "@sectionOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "showResult": "عرض النتيجة",
+  "nextSection": "القسم التالي",
+  "speakingComingSoon": "قسم المحادثة قيد الإعداد، ولا يدخل في النتيجة حالياً.",
+  "startSection": "ابدأ القسم",
+  "sectionInfo": "{duration} · {count}",
+  "@sectionInfo": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "writingSectionInfo": "{duration} · {tasks} · بدون تصحيح",
+  "@writingSectionInfo": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      },
+      "tasks": {
+        "type": "String"
+      }
+    }
+  },
+  "listeningIntro": "اضغط «{button}» لتسمع التسجيل بصوت ألماني. يمكنك سماع كل تسجيل {times} فقط.",
+  "@listeningIntro": {
+    "placeholders": {
+      "button": {
+        "type": "String"
+      },
+      "times": {
+        "type": "String"
+      }
+    }
+  },
+  "noGermanVoice": "لم نجد صوتاً ألمانياً على هاتفك. ثبّت اللغة الألمانية من إعدادات «تحويل النص إلى كلام» في الهاتف ثم ارجع.",
+  "writingIntro": "اكتب بالألمانية. يُحفظ نصّك على هاتفك، ولا يُصحَّح حالياً.",
+  "sectionHeader": "{section} · القسم {number} من {total}",
+  "@sectionHeader": {
+    "placeholders": {
+      "section": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examRetry": "أعد الامتحان",
+  "practiceRetry": "أعد التدريب",
+  "backToExams": "رجوع إلى الامتحانات",
+  "levelExamResultRules": "النجاح في الامتحان: {examPercent}% على الأقل في المجموع و{sectionPercent}% على الأقل في كل قسم. النجاح في المستوى: النجاح في كل الامتحانات الشاملة، بمعدّل {averagePercent}% على الأقل.",
+  "@levelExamResultRules": {
+    "placeholders": {
+      "examPercent": {
+        "type": "int"
+      },
+      "sectionPercent": {
+        "type": "int"
+      },
+      "averagePercent": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceUnscoredNote": "الكتابة محفوظة على هاتفك ولا تُصحَّح حالياً، والمحادثة قريباً؛ لذلك لا تدخلان في المجموع.",
+  "savedUnscored": "محفوظة\nبدون تصحيح",
+  "notPassedYet": "غير ناجح بعد",
+  "practicePassedNote": "حصلت على {percent}% أو أكثر في كل قسم.",
+  "@practicePassedNote": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceFailedNote": "تحتاج إلى {percent}% على الأقل في كل قسم للنجاح.",
+  "@practiceFailedNote": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "guidanceExcellentMessage": "نتيجة ممتازة! أتقنت محتوى هذا الامتحان.",
+  "guidancePassedMessage": "أحسنت! نجحت في هذا الامتحان.",
+  "guidanceAcceptableMessage": "نجحت في هذا الامتحان، لكن نتيجتك تحت المعدّل المطلوب ({percent}%). يمكنك إعادته لرفع معدّلك.",
+  "@guidanceAcceptableMessage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "guidanceReviewMessage": "استنفدت المحاولات الثلاث. راجع هذه الدروس (الشرح والتمارين والاختبارين)، ثم تحصل على {attempts} جديدة:",
+  "@guidanceReviewMessage": {
+    "placeholders": {
+      "attempts": {
+        "type": "String"
+      }
+    }
+  },
+  "guidanceFailedMessage": "تحتاج إلى {examPercent}% على الأقل في المجموع و{sectionPercent}% في كل قسم. بقيت لك {left} من {attempts}.",
+  "@guidanceFailedMessage": {
+    "placeholders": {
+      "examPercent": {
+        "type": "int"
+      },
+      "sectionPercent": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      },
+      "attempts": {
+        "type": "String"
+      }
+    }
+  },
+  "nextLevelUnlocked": "نجحت في مستوى {level}! فُتح مستوى {next} في «تعلّم»، وفُتحت امتحاناته التدريبية في «امتحانات».",
+  "@nextLevelUnlocked": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "next": {
+        "type": "String"
+      }
+    }
+  },
+  "levelStanding": "في مستوى {level}: نجحت في {passed} من {exams}، والمعدّل {average}% (المطلوب {required}%).",
+  "@levelStanding": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "exams": {
+        "type": "String"
+      },
+      "average": {
+        "type": "int"
+      },
+      "required": {
+        "type": "int"
+      }
+    }
+  },
+  "total": "المجموع",
+  "placementNote": "تبدأ الآن من {level}.",
+  "@placementNote": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "placementNoteWithReview": "تبدأ الآن من {level}. المستويات التي قبله مفتوحة للمراجعة متى شئت.",
+  "@placementNoteWithReview": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "placementAppBar": "تحديد المستوى",
+  "placementTitle": "اختبار تحديد المستوى",
+  "placementStart": "ابدأ الاختبار",
+  "placementRetake": "أعد الاختبار",
+  "placementSkip": "أتخطّى الاختبار وأبدأ من {level}",
+  "@placementSkip": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "placementIntro": "هل تعرف شيئاً من الألمانية؟ أجب عن {questions} في القواعد والمفردات والقراءة والاستماع (نحو 20 دقيقة).",
+  "@placementIntro": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      }
+    }
+  },
+  "placementAdaptive": "يبدأ الاختبار من مستوى {level}: إذا أجبت إجابة صحيحة صارت الأسئلة أصعب، وإذا أخطأت صارت أسهل. لا تظهر الإجابات الصحيحة أثناء الاختبار.",
+  "@placementAdaptive": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "placementOutcome": "في النهاية تعرف مستواك وتبدأ منه. المستويات التي قبله تبقى مفتوحة للمراجعة، لكن دروسها لا تُحسب مكتملة. يمكنك إعادة الاختبار مرّة كل {days}.",
+  "@placementOutcome": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "placementHonesty": "أجب وحدك ومن غير مساعدة، حتى يكون المستوى مناسباً لك.",
+  "placementQuestionHeader": "السؤال {number} من {total} · {skill}",
+  "@placementQuestionHeader": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "skill": {
+        "type": "String"
+      }
+    }
+  },
+  "placementPlaysLeft": "يمكنك الاستماع مرّتين ({left} متبقية).",
+  "@placementPlaysLeft": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      }
+    }
+  },
+  "placementStartLearning": "ابدأ التعلّم",
+  "placementYourLevel": "مستواك {level}",
+  "@placementYourLevel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "placementPercent": "أجبت إجابة صحيحة عن {percent}% من الأسئلة.",
+  "@placementPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "placementOfferTitle": "هل تعرف شيئاً من الألمانية؟",
+  "placementOfferBody": "اختبار تحديد المستوى يقترح عليك المستوى المناسب لتبدأ منه.",
+  "placementStartFrom": "أبدأ من {level}",
+  "@placementStartFrom": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "placementNotTaken": "لم تجرّب الاختبار بعد.",
+  "placementLastResult": "آخر نتيجة: {level} ({percent}%) في {date}",
+  "@placementLastResult": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "placementRetakeFrom": "يمكنك إعادة الاختبار ابتداءً من {date}.",
+  "@placementRetakeFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  }
 }

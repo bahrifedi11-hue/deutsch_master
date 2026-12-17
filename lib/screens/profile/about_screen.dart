@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../services/licenses.dart';
+import '../../l10n/l10n.dart';
 import '../../widgets/app_card.dart';
 
 /// اسم التطبيق كيف يتعرض (بمسافة، كيف على الهاتف).
@@ -17,7 +17,7 @@ class AboutTile extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const CardTitle(icon: Icons.info_outline, title: 'حول التطبيق'),
+          CardTitle(icon: Icons.info_outline, title: context.l10n.aboutTitle),
           const SizedBox(height: 8),
           Align(
             alignment: AlignmentDirectional.centerStart,
@@ -25,7 +25,7 @@ class AboutTile extends StatelessWidget {
               key: const ValueKey('about-open'),
               onPressed: () => AboutScreen.open(context),
               icon: const Icon(Icons.chevron_left),
-              label: const Text('عرض'),
+              label: Text(context.l10n.aboutOpen),
             ),
           ),
         ],
@@ -46,7 +46,7 @@ class AboutScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('حول التطبيق')),
+      appBar: AppBar(title: Text(context.l10n.aboutTitle)),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -62,8 +62,7 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'تعلّم اللغة الألمانية من المستوى A0 إلى C1، للناطقين '
-                  'بالعربية.',
+                  context.l10n.aboutDescription,
                   textAlign: TextAlign.center,
                   style: textTheme.bodyMedium,
                 ),
@@ -75,13 +74,13 @@ class AboutScreen extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                const CardTitle(
+                CardTitle(
                   icon: Icons.image_outlined,
-                  title: 'الصور والتراخيص',
+                  title: context.l10n.aboutImagesTitle,
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  fluentEmojiCredit,
+                  context.l10n.aboutFluentEmojiCredit,
                   key: const ValueKey('about-fluent-credit'),
                   style: textTheme.bodyMedium,
                 ),
@@ -95,7 +94,7 @@ class AboutScreen extends StatelessWidget {
                       applicationName: _appName,
                     ),
                     icon: const Icon(Icons.description_outlined),
-                    label: const Text('نصوص التراخيص'),
+                    label: Text(context.l10n.aboutLicenses),
                   ),
                 ),
               ],

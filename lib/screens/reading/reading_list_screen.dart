@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
 import '../../data/course.dart';
+import '../../l10n/l10n.dart';
 import '../../models/reading.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -29,7 +29,9 @@ class ReadingListScreen extends StatelessWidget {
     final readings = level.readings;
 
     return Scaffold(
-      appBar: AppBar(title: Text('القراءة ${GermanText.isolate(level.code)}')),
+      appBar: AppBar(
+        title: Text(context.l10n.readingTitle(GermanText.isolate(level.code))),
+      ),
       body: ListView(
         // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
         padding: EdgeInsets.fromLTRB(
@@ -46,17 +48,19 @@ class ReadingListScreen extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(
-                  'نجحت في ${progress.passedReadings(level)} من '
-                  '${countOf(readings.length, Nouns.text, oblique: true)}',
+                  context.l10n.readingsPassed(
+                    progress.passedReadings(level),
+                    context.l10n.countTextsOblique(readings.length),
+                  ),
                   key: const ValueKey('readings-passed'),
                   style: textTheme.titleLarge,
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم '
-                  '($readingQuizPassPercent% للنجاح)، ثم اقرأه بصوتك '
-                  '($readAloudPassPercent% للنجاح). يُفتح كل نص بعد إكمال '
-                  'الدرس الذي يسبقه.',
+                  context.l10n.readingIntro(
+                    readingQuizPassPercent,
+                    readAloudPassPercent,
+                  ),
                   style: textTheme.bodySmall,
                 ),
               ],
@@ -99,15 +103,15 @@ class _ReadingTile extends StatelessWidget {
     final String status;
     if (!unlocked) {
       status = lesson == null
-          ? 'مقفل'
-          : 'يُفتح بعد الدرس ${progress.lessonNumber(lesson)}';
+          ? context.l10n.locked
+          : context.l10n.readingAfterLesson(progress.lessonNumber(lesson));
     } else if (result == null) {
-      status = countOf(passage.wordCount, Nouns.word);
+      status = context.l10n.countWords(passage.wordCount);
     } else {
       final aloud = result.readAloudSkipped
-          ? 'القراءة بالصوت: تُجووزت'
-          : 'القراءة بالصوت: ${result.readAloudPercent ?? 0}%';
-      status = 'الفهم: ${result.quizPercent}% · $aloud';
+          ? context.l10n.readAloudSkipped
+          : context.l10n.readAloudPercent(result.readAloudPercent ?? 0);
+      status = context.l10n.readingStatus(result.quizPercent, aloud);
     }
 
     return AppCard(

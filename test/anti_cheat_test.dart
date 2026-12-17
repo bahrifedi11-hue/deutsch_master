@@ -156,7 +156,7 @@ void main() {
     await tapVisible(tester, find.byKey(const ValueKey('debug-unlock-exams')));
     await tapVisible(tester, find.byKey(const ValueKey('exam-goethe-A1-1')));
     expect(find.byKey(const ValueKey('exam-honesty-note')), findsOneWidget);
-    expect(find.text(ExamScreen.honestyNote), findsOneWidget);
+    expect(find.text(arL10n.examHonestyNote), findsOneWidget);
   });
 
   testWidgets('الخروج من التطبيق: تنبيه أول مرّة، والثانية القسم يتسلّم', (
@@ -317,12 +317,15 @@ void main() {
     });
 
     test('عرض المدّة', () {
-      expect(examDurationLabel(const Duration(minutes: 8)), '8 دقائق');
+      expect(examDurationLabel(arL10n, const Duration(minutes: 8)), '8 دقائق');
       expect(
-        examDurationLabel(const Duration(minutes: 5, seconds: 7)),
+        examDurationLabel(arL10n, const Duration(minutes: 5, seconds: 7)),
         '5 دقائق و7 ثوانٍ',
       );
-      expect(examDurationLabel(const Duration(seconds: 40)), '40 ثانية');
+      expect(
+        examDurationLabel(arL10n, const Duration(seconds: 40)),
+        '40 ثانية',
+      );
     });
   });
 }

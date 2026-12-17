@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
 import '../../data/course.dart';
+import '../../l10n/l10n.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
@@ -32,7 +32,9 @@ class VocabularyScreen extends StatelessWidget {
     final total = level.words.length;
 
     return Scaffold(
-      appBar: AppBar(title: Text('مفردات ${GermanText.isolate(level.code)}')),
+      appBar: AppBar(
+        title: Text(context.l10n.vocabularyTitle(GermanText.isolate(level.code))),
+      ),
       body: ListView(
         // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
         padding: EdgeInsets.fromLTRB(
@@ -48,7 +50,10 @@ class VocabularyScreen extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(
-                  'حفظت $mastered من ${countOf(total, Nouns.word, oblique: true)}',
+                  context.l10n.vocabularyMastered(
+                    mastered,
+                    context.l10n.countWordsOblique(total),
+                  ),
                   key: const ValueKey('vocab-mastered'),
                   style: textTheme.titleLarge?.copyWith(
                     color: AppColors.rewardOnDark,
@@ -56,8 +61,9 @@ class VocabularyScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  'تعلّمت ${countOf(learned.length, Nouns.word, oblique: true)} في الدروس. الكلمة تُحسب '
-                  'محفوظة بعد أن تتذكّرها في المراجعة ثلاث مرات متتالية.',
+                  context.l10n.vocabularyLearned(
+                    context.l10n.countWordsOblique(learned.length),
+                  ),
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.onDarkMuted,
                   ),
@@ -76,8 +82,10 @@ class VocabularyScreen extends StatelessWidget {
                   icon: const Icon(Icons.style_outlined),
                   label: Text(
                     due.isEmpty
-                        ? 'لا مراجعة اليوم'
-                        : 'المراجعة اليومية · ${countOf(due.length, Nouns.card)}',
+                        ? context.l10n.noReviewToday
+                        : context.l10n.dailyReviewCards(
+                            context.l10n.countCards(due.length),
+                          ),
                   ),
                 ),
               ],
@@ -100,13 +108,15 @@ class VocabularyScreen extends StatelessWidget {
                   ),
                   Expanded(
                     child: Text(
-                      'الدرس ${progress.lessonNumber(lesson)}: '
-                      '${lesson.titleArabic}',
+                      context.l10n.continueLesson(
+                        progress.lessonNumber(lesson),
+                        lesson.titleArabic,
+                      ),
                       style: textTheme.titleMedium,
                     ),
                   ),
                   if (!progress.track(lesson, LessonPart.vocabulary).passed)
-                    Text('لم تُدرس بعد', style: textTheme.bodySmall),
+                    Text(context.l10n.notStudiedYet, style: textTheme.bodySmall),
                 ],
               ),
             ),
@@ -114,10 +124,10 @@ class VocabularyScreen extends StatelessWidget {
               WordCard(
                 word: word,
                 trailing: (progress.wordReview(word)?.isMastered ?? false)
-                    ? const Icon(
+                    ? Icon(
                         Icons.verified,
                         color: AppColors.done,
-                        semanticLabel: 'محفوظة',
+                        semanticLabel: context.l10n.mastered,
                       )
                     : null,
               ),

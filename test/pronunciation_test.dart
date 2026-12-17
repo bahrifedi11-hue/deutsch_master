@@ -1,4 +1,5 @@
 import 'package:deutsch_master/data/course.dart';
+import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/word.dart';
 import 'package:deutsch_master/screens/lesson/study_screen.dart';
 import 'package:deutsch_master/services/speech_recognizer.dart';
@@ -21,7 +22,7 @@ Future<void> pumpHost(
   await tester.pumpWidget(
     MaterialApp(
       locale: const Locale('ar'),
-      localizationsDelegates: GlobalMaterialLocalizations.delegates,
+      localizationsDelegates: appLocalizationsDelegates,
       supportedLocales: const [Locale('ar')],
       home: Scaffold(body: child),
     ),

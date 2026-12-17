@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
 import '../../models/exam.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -30,15 +30,16 @@ class ExamResultView extends StatelessWidget {
     final canRetry =
         exam is! LevelExam || ProgressScope.of(context).canTakeLevelExam(exam);
 
+    final l10n = context.l10n;
     return StepLayout(
-      header: 'النتيجة',
+      header: l10n.result,
       bottom: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (canRetry) ...[
             StepButton(
-              label: isLevelExam ? 'أعد الامتحان' : 'أعد التدريب',
+              label: isLevelExam ? l10n.examRetry : l10n.practiceRetry,
               onPressed: onRetry,
             ),
             const SizedBox(height: 8),
@@ -48,7 +49,7 @@ class ExamResultView extends StatelessWidget {
             style: OutlinedButton.styleFrom(
               minimumSize: const Size.fromHeight(48),
             ),
-            child: Text(isLevelExam ? 'رجوع' : 'رجوع إلى الامتحانات'),
+            child: Text(isLevelExam ? l10n.back : l10n.backToExams),
           ),
         ],
       ),
@@ -79,17 +80,17 @@ class ExamResultView extends StatelessWidget {
           if (exam is LevelExam) ...[
             const SizedBox(height: 12),
             Text(
-              'النجاح في الامتحان: ${exam.minTotalPercent}% على الأقل في '
-              'المجموع و${exam.minSectionPercent}% على الأقل في كل قسم. '
-              'النجاح في المستوى: النجاح في كل الامتحانات الشاملة، بمعدّل '
-              '$levelAveragePercent% على الأقل.',
+              l10n.levelExamResultRules(
+                exam.minTotalPercent,
+                exam.minSectionPercent,
+                levelAveragePercent,
+              ),
               style: textTheme.bodySmall,
             ),
           ] else if (exam.sections.any((s) => !s.isScored)) ...[
             const SizedBox(height: 12),
             Text(
-              'الكتابة محفوظة على هاتفك ولا تُصحَّح حالياً، والمحادثة قريباً؛ '
-              'لذلك لا تدخلان في المجموع.',
+              l10n.practiceUnscoredNote,
               style: textTheme.bodySmall,
             ),
           ],
@@ -139,7 +140,9 @@ class ExamResultView extends StatelessWidget {
       );
     } else {
       trailing = Text(
-        section is SpeakingSection ? 'قريباً' : 'محفوظة\nبدون تصحيح',
+        section is SpeakingSection
+            ? context.l10n.comingSoon
+            : context.l10n.savedUnscored,
         textAlign: TextAlign.end,
         style: textTheme.bodySmall,
       );
@@ -157,7 +160,10 @@ class ExamResultView extends StatelessWidget {
                   section.kind.germanName,
                   style: textTheme.titleMedium,
                 ),
-                Text(section.kind.arabicName, style: textTheme.bodySmall),
+                Text(
+                  context.l10n.sectionKind(section.kind),
+                  style: textTheme.bodySmall,
+                ),
               ],
             ),
           ),
@@ -189,7 +195,7 @@ class _PracticeVerdict extends StatelessWidget {
         ),
         const SizedBox(height: 8),
         Text(
-          passed ? 'ناجح' : 'غير ناجح بعد',
+          passed ? context.l10n.quizPassed : context.l10n.notPassedYet,
           key: const ValueKey('exam-verdict'),
           textAlign: TextAlign.center,
           style: textTheme.headlineMedium?.copyWith(
@@ -200,8 +206,8 @@ class _PracticeVerdict extends StatelessWidget {
         const SizedBox(height: 4),
         Text(
           passed
-              ? 'حصلت على $examPassPercent% أو أكثر في كل قسم.'
-              : 'تحتاج إلى $examPassPercent% على الأقل في كل قسم للنجاح.',
+              ? context.l10n.practicePassedNote(examPassPercent)
+              : context.l10n.practiceFailedNote(examPassPercent),
           textAlign: TextAlign.center,
           style: textTheme.bodyMedium,
         ),
@@ -241,7 +247,7 @@ class _LevelVerdict extends StatelessWidget {
         Icon(icon, size: 64, color: color),
         const SizedBox(height: 8),
         Text(
-          guidance.label,
+          context.l10n.guidance(guidance),
           key: const ValueKey('exam-verdict'),
           textAlign: TextAlign.center,
           style: textTheme.headlineMedium?.copyWith(
@@ -288,20 +294,21 @@ class _Guidance extends StatelessWidget {
     final left = progress.attemptsLeft(exam);
 
     final guidance = LevelExamGuidance.of(result);
+    final l10n = context.l10n;
     final String message = switch (guidance) {
-      LevelExamGuidance.excellent => 'نتيجة ممتازة! أتقنت محتوى هذا الامتحان.',
-      LevelExamGuidance.passed => 'أحسنت! نجحت في هذا الامتحان.',
-      LevelExamGuidance.acceptable =>
-        'نجحت في هذا الامتحان، لكن نتيجتك تحت المعدّل المطلوب '
-            '($levelAveragePercent%). يمكنك إعادته لرفع معدّلك.',
+      LevelExamGuidance.excellent => l10n.guidanceExcellentMessage,
+      LevelExamGuidance.passed => l10n.guidancePassedMessage,
+      LevelExamGuidance.acceptable => l10n.guidanceAcceptableMessage(
+        levelAveragePercent,
+      ),
       LevelExamGuidance.failed when review.isNotEmpty =>
-        'استنفدت المحاولات الثلاث. راجع هذه الدروس (الشرح والتمارين '
-            'والاختبارين)، ثم تحصل على '
-            '${countOf(maxExamAttempts, Nouns.attempt, oblique: true)} جديدة:',
-      LevelExamGuidance.failed =>
-        'تحتاج إلى $levelExamPassPercent% على الأقل في المجموع '
-            'و$examPassPercent% في كل قسم. بقيت لك $left من '
-            '${countOf(maxExamAttempts, Nouns.attempt, oblique: true)}.',
+        l10n.guidanceReviewMessage(l10n.countAttemptsOblique(maxExamAttempts)),
+      LevelExamGuidance.failed => l10n.guidanceFailedMessage(
+        levelExamPassPercent,
+        examPassPercent,
+        left,
+        l10n.countAttemptsOblique(maxExamAttempts),
+      ),
     };
 
     return Column(
@@ -320,9 +327,7 @@ class _Guidance extends StatelessWidget {
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
-                      'نجحت في مستوى $code! فُتح مستوى '
-                      '${GermanText.isolate(nextCode)} في «تعلّم»، وفُتحت '
-                      'امتحاناته التدريبية في «امتحانات».',
+                      l10n.nextLevelUnlocked(code, GermanText.isolate(nextCode)),
                       style: textTheme.bodyMedium,
                     ),
                   ),
@@ -339,9 +344,13 @@ class _Guidance extends StatelessWidget {
         if (standing != null && !levelPassed) ...[
           const SizedBox(height: 8),
           Text(
-            'في مستوى $code: نجحت في ${standing.passedCount} من '
-            '${countOf(standing.available, Nouns.readyExam, oblique: true)}، والمعدّل '
-            '${standing.average ?? 0}% (المطلوب $levelAveragePercent%).',
+            l10n.levelStanding(
+              code,
+              standing.passedCount,
+              l10n.countReadyExamsOblique(standing.available),
+              standing.average ?? 0,
+              levelAveragePercent,
+            ),
             key: const ValueKey('level-standing'),
             style: textTheme.bodyMedium,
           ),
@@ -357,7 +366,10 @@ class _Guidance extends StatelessWidget {
                 color: AppColors.primary,
               ),
               title: Text(
-                'الدرس ${progress.lessonNumber(lesson)}: ${lesson.titleArabic}',
+                l10n.continueLesson(
+                  progress.lessonNumber(lesson),
+                  lesson.titleArabic,
+                ),
               ),
               subtitle: GermanText(lesson.titleGerman),
               trailing: const Icon(Icons.chevron_right),
@@ -382,7 +394,9 @@ class _TotalRow extends StatelessWidget {
       padding: const EdgeInsets.symmetric(vertical: 14),
       child: Row(
         children: [
-          Expanded(child: Text('المجموع', style: textTheme.titleMedium)),
+          Expanded(
+            child: Text(context.l10n.total, style: textTheme.titleMedium),
+          ),
           Text(
             '${result.total} / ${result.max}',
             key: const ValueKey('score-total'),

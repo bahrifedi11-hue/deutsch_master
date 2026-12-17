@@ -31,7 +31,7 @@
 - تتفتح كي تكمل دروس المستوى الكل. فيها Grammatik & Wortschatz وLesen وHören.
 - **النجاح في امتحان**: **70% في المجموع و60% في كل قسم** (الاثنين لازم؛ 85% مع قسم تحت 60% = راسب). **النجاح في المستوى**: ينجح في **الامتحانات العشرة الكل** والمعدّل (أحسن نتيجة في كل امتحان) ≥ **80%** (`LevelExamStanding.levelPassed`، يتحسب من النتائج). مستوى امتحاناتو العشرة مازالت ما تكتبتش ما يتعدّاش، واللي بعدو يقعد مقفول حتى كان كمّل الدروس الكل. امتحان نجح فيه في نسخة قديمة وتمسحت نتيجتو بمحاولة أضعف يقعد ناجح (`progress.passed_level_exams`)، أما المستوى يستنّى العشرة.
 - النجاح في المستوى يفتح اللي بعدو في «تعلّم» والخريطة و«امتحانات» (`isLevelUnlocked`).
-- **خريطة المستويات**: المستوى المقفول ما يورّيش نسبة. كي الدروس كملت وما نجحش في المستوى، تورّي «الدروس 35/35 · الامتحانات 3/10» (`Level.countsLabel`) بدل 100%. ما يتنحّاش بمحاولة أضعف، لأنو يتحسب من أحسن النتائج.
+- **خريطة المستويات**: المستوى المقفول ما يورّيش نسبة. كي الدروس كملت وما نجحش في المستوى، تورّي «الدروس 35/35 · الامتحانات 3/10» (`levelCounts` في ARB) بدل 100%. ما يتنحّاش بمحاولة أضعف، لأنو يتحسب من أحسن النتائج.
 - **3 محاولات** لكل امتحان (`LevelExamAttempts`). بعد 3 رسوبات، التطبيق يحدّد الدروس الضعيفة من الأجوبة (`ExamQuestion.lessonId`، الدرس تحت 70% في مجموع المحاولات الراسبة) ويرجّعو ليهم برك (شرح، تمارين، اختبارين؛ يقعدو مكتملين). كي يكمّلهم ترجعلو 3 محاولات جداد. الامتحان الناجح يتعاود بلا حدّ لتحسين المعدّل.
 - التقييم (`LevelExamGuidance`): 90%+ متفوّق، 80–89% ناجح، 70–79% مقبول، وغير ناجح كي المجموع تحت 70% ولا قسم تحت 60%. النسب تتقرّب للأسفل (69.5% = 69%).
 - بطاقة الامتحانات في «تعلّم» تعرض: قدّاش نجح، المعدّل، المحاولات المتبقية، وقائمة الـ10.
@@ -53,7 +53,7 @@
 
 - يتعرض على الطالب الجديد في الرئيسية (`PlacementOfferCard`: ما قرّرش بعد وما كمّلش حتى درس)، وينجم يتخطّاه ويبدا من A0 (`skipPlacement`). في «حسابي» آخر نتيجة وإعادة الاختبار.
 - 40 سؤال (`placementQuestionCount`) يتكيّفو (`PlacementSession` في `lib/models/placement.dart`): يبدا من A1، الصحيح يطلّع مستوى والغالط يهبّط، والمهارات تتداول: Grammatik وWortschatz وLesen وHören. الأسئلة من المحتوى الموجود (`placementBank` في `lib/data/placement_bank.dart`): القواعد والقراءة والاستماع من الامتحانات الشاملة، والمفردات (معنى الكلمة) من كلمات المستوى ومن جزء Wortschatz في الامتحانات. قسم Grammatik & Wortschatz يتقسم بعنوان الجزء («Teil 1 · Grammatik» / «Teil 2 · Wortschatz»، `grammarPartSkill`)؛ كل جزء جديد لازم عنوانو فيه وحدة من الزوز (التستات تتثبّت). المستويات اللي ما عندهاش امتحانات شاملة ما تدخلش (توّا A0–A2، فأعلى نتيجة A2).
-- النتيجة (`placementResult`): المستوى اللي بعد آخر مستوى «متقَن» (70% من 3 أسئلة على الأقل)، مع النسبة في المجموع وفي كل مهارة: «مستواك A2». الجملة تحتها (`placementResultNote`) ما تذكرش «المستويات التي قبله» كي النتيجة A0.
+- النتيجة (`placementResult`): المستوى اللي بعد آخر مستوى «متقَن» (70% من 3 أسئلة على الأقل)، مع النسبة في المجموع وفي كل مهارة: «مستواك A2». الجملة تحتها (`placementResultNote(l10n, …)`) ما تذكرش «المستويات التي قبله» كي النتيجة A0.
 - الطالب يبدا من المستوى هذا (`placement.level`، أعلى نتيجة: نتيجة أضعف من بعد ما تقفلش). المستويات اللي قبلو تتفتح للمراجعة (دروسها الكل مفتوحة من غير ترتيب) وما تتحسبش مكتملة؛ `currentLevel` و`nextLesson` يبداو من المستوى المقترح.
 - يتعاود مرّة كل 30 يوم (`placementRetakeDays`، `nextPlacementDay`).
 
@@ -73,7 +73,7 @@
 
 - في كل بطاقة كلمة في الدروس (`WordCard`) وفي المراجعة بالبطاقات بعد القلب: زرّ «تدرّب على النطق» (`PronunciationSheet` في `lib/widgets/pronunciation_sheet.dart`). يسمع الكلمة وينطقها، ومن بعد جملة المثال؛ التعرّف على الكلام على الهاتف يعطي نسبة ويلوّن الكلمات الغالطة (`compareReading`). ما يقفل حتى حاجة. كان التعرّف ما يخدمش، يسمع برك.
 - **صورة الكلمة** (`WordImage`، في بطاقة الكلمة وفي المراجعة بعد القلب برك): إيموجي من Microsoft Fluent Emoji (Flat، SVG، MIT) مضمّنة في `assets/word_images/` بـ`flutter_svg`. الخريطة `wordImages` في `lib/data/word_images.dart` (مفتاح الكلمة ← الملف): 301 كلمة، أسماء وأفعال وصفات، برك كي الصورة تورّي المعنى من غير شرح وما تتلخبطش مع كلمة أخرى (التصنيف في `docs/vocab_images.md` و`docs/vocab_images.tsv`). الكلمات المحسوسة اللي ما عندهاش إيموجي في `docs/vocab_ai_images.tsv` (تتولّد من بعد بالذكاء الاصطناعي)؛ البقية تقعد بجملة المثال. `test/word_images_test.dart` يتثبّت اللي الخريطة والملفات والـTSV متّفقين.
-- **حول التطبيق** (`AboutScreen` في `lib/screens/profile/about_screen.dart`، من «حسابي»): سطر ترخيص Fluent Emoji (`fluentEmojiCredit`) وصفحة التراخيص؛ نصّ MIT في `assets/licenses/` يتسجّل في `LicenseRegistry` (`registerLicenses` في `main`).
+- **حول التطبيق** (`AboutScreen` في `lib/screens/profile/about_screen.dart`، من «حسابي»): سطر ترخيص Fluent Emoji (`aboutFluentEmojiCredit` في ARB) وصفحة التراخيص؛ نصّ MIT في `assets/licenses/` يتسجّل في `LicenseRegistry` (`registerLicenses` في `main`).
 - التعرّف على الكلام يتصنع بـ`createSpeechRecognizer` (القراءة والنطق)؛ في التستات `useFakeRecognizer` في `test/helpers.dart`.
 - **حدود الوقت** (`GuardedRecognizer` حول `SttRecognizer`): التجهيز 10 ثواني على الأكثر، والاستماع يوقف كان ما جا حتى كلام في 10 ثواني (صار في Redmi بـ Android 15: الشاشة تقعد تدور). `initialize` يرجّع السبب (`SpeechStatus`: الإذن، ما فماش خدمة، الألماني ناقص، ما تجاوبش)، و`SpeechProblemCard` (`lib/widgets/speech_problem.dart`) يورّي شنوّة يعمل الطالب مع «حاول مرّة أخرى» والتجاوز. في التستات `useSilentRecognizer` (خدمة ما تجاوبش). الـ`queries` متاع `RecognitionService` في `AndroidManifest.xml` (Android 11+).
 - **Android** (`FallbackRecognizer` في `lib/services/android_speech.dart`، والكود الأصلي `SpeechBridge.kt` على القناة `deutsch_master/speech`): speech_to_text بـ`de-DE` ومن غير `onDevice`، وما نسألوش `locales()` (في Android 13+ بلا تعرّف على الجهاز ما يرجّع حتى جواب: هذا سبب Redmi). كان الخدمة الافتراضية موش متاع Google وتطبيق Google (`com.google.android.googlequicksearchbox`) موجود، نستعملو محرّكو مباشرة. النافذة تتسكّر مع أوّل سكتة، فهي حلّ بديل برك: كان التجهيز ما جاوبش، ولا جلستين متتاليتين ما جاوب فيهم المحرّك بحتى كلمة في 10 ثواني (`SpeechEnd.noResponse`؛ جلسة توفات بسرعة بغلطة ما تتحسبش) والمحرّك عمرو ما سمع شي (`FallbackRecognizer.emptySessionsBeforeDialog`): نافذة Google العادية (`ACTION_RECOGNIZE_SPEECH`)، والنص اللي ترجّعو يتصحّح (`SpeechEnd.complete`). قبل النافذة المحرّك يوقف بالكامل (`GuardedRecognizer` يستنّى `stop`، والمحرّك المباشر يتسكّر في `startDialog`) ونستنّاو الميكروفون يتسيّب (`FallbackRecognizer.micReleaseDelay`)؛ وإلا النافذة تقول «Didn't catch that». النافذة مفتوحة: ما فماش زرّ «توقّف» تحتها. المحرّك اللي خدم مرّة يقعد هو (سكتة الطالب موش عطل). السكتة اللي تسكّر الجلسة: 8 ثواني في speech_to_text (`SttRecognizer.pauseFor`) و5 في محرّك Google والنافذة (`SpeechBridge.SILENCE_MILLIS`). في التستات `useFallbackRecognizer` و`FakeNativeSpeech`.
@@ -95,7 +95,7 @@
 - النص ما يتنسخش (حتى `SelectableText` ولا `SelectionArea` في الاختبارات والامتحانات)، وخانات الكتابة بلا نسخ ولصق (`enableInteractiveSelection: false`).
 - الخروج من التطبيق وسط قسم امتحان: أول مرّة تنبيه، والثانية القسم يتسلّم وحدو.
 - ترتيب الأسئلة (داخل كل جزء) والخيارات يتبدّل في كل محاولة (`ExamScreen.createRandom`، `QuizScreen.createRandom`)؛ الجواب يتسجّل برقم الخيار الأصلي، والمفاتيح في الواجهة كذلك (`'${q.id}-$original'`).
-- قبل كل امتحان جملة على الأدوات الخارجية (`ExamScreen.honestyNote`).
+- قبل كل امتحان جملة على الأدوات الخارجية (`examHonestyNote` في ARB).
 
 ### الامتحانات التدريبية
 
@@ -106,14 +106,14 @@
 
 ## قواعد أساسية
 
-- **كل نص يشوفو الطالب (الواجهة ومحتوى الدروس) بالعربية الفصحى البسيطة**، موش باللهجة.
-- **العدد مع الاسم** ديما بـ`countOf(n, Nouns.…)` (`lib/l10n/arabic_count.dart`): 1 «سؤال واحد»، 2 «سؤالان» (`oblique: true` بعد حرف جرّ: «سؤالين»)، 3–10 بالجمع «3 أسئلة»، 11–99 بالمفرد المنصوب «15 سؤالاً»، وبعد 100 حسب آخر رقمين (805 كلمات). ما تكتبش `$n دقيقة` باليد؛ اسم جديد يتزاد في `Nouns`.
-- **لغة الواجهة عربية والاتجاه RTL.** `MaterialApp` مضبوط على `locale: Locale('ar')`، فالاتجاه يجي وحدو. استعمل `EdgeInsetsDirectional` و`AlignmentDirectional` و`start/end` بدل `left/right` كي يكون الاتجاه مهم.
+- **كل نص يشوفو الطالب بلغة الشرح اللي اختارها؛ المصدر بالعربية الفصحى البسيطة**، موش باللهجة. نصوص الواجهة في `app_ar.arb` (ما تكتبش نص واجهة مباشرة في الـwidgets). محتوى الدروس والكلمات والنصوص والامتحانات (وقوالب `vocabulary_exercises.dart`، `Article.gender`) مازال بالعربي في الكود: يتترجم في مرحلة المحتوى.
+- **العدد مع الاسم** ديما برسالة ICU plural في ARB: `l10n.countQuestions(n)`، `countQuestionsOblique` بعد حرف جرّ («سؤالين»)، `countConsecutiveDaysWord` للمعدود بلا رقم. بالعربي (فئات CLDR): 1 «سؤال واحد»، 2 «سؤالان»، 3–10 بالجمع «3 أسئلة»، 11–99 بالمفرد المنصوب «15 سؤالاً»، وبعد 100 حسب آخر رقمين (805 كلمات). ما تكتبش `$n دقيقة` باليد؛ اسم جديد = رسالة `countX` جديدة (`test/arabic_count_test.dart`).
+- **الاتجاه يتبع لغة الشرح** (العربية RTL، الفرنسية LTR): `MaterialApp.locale` = `progress.language.locale`، فالاتجاه يجي وحدو؛ ما تكتبش `TextDirection.rtl` باليد (الألماني ورموز المستويات LTR). استعمل `EdgeInsetsDirectional` و`AlignmentDirectional` و`start/end` بدل `left/right` كي يكون الاتجاه مهم.
 - **كل نص ألماني يتعرض بـ`GermanText`** (`lib/widgets/german_text.dart`)، اللي يفرض LTR باش الترقيم يقعد في بلاصتو («Wie heißt du?»). للنص العربي اللي فيه كلمات ألمانية استعمل `MixedText`، وحطّ الألماني بين `[[` و`]]` في المحتوى.
 - رموز المستويات (A0، B1…) تُعرض بـ`textDirection: TextDirection.ltr`.
 - **الامتحانات تدريبات أصلية**: ما تنقلش حتى نص ولا شعار من امتحان رسمي. الأسماء ديما «تدريب بصيغة …»، موش «امتحان رسمي»، والأسماء والأماكن في المحتوى خيالية.
 - **Material يجي من `package:material_ui/material_ui.dart`** وليس من `package:flutter/material.dart` (نسخة Flutter هذي تفصل Material في package).
-- **الترجمة بـ gen-l10n**: `flutter_localizations` و`intl` في `pubspec.yaml` (`generate: true`)، والإعداد في `l10n.yaml`. نصوص الواجهة في `lib/l10n/arb/app_<lang>.arb` (العربي `app_ar.arb` هو المصدر)، والكود يتولّد في `lib/l10n/generated/` مع `flutter pub get` (ولا `flutter gen-l10n`) ويدخل لـ git. في الـwidgets `context.l10n.…` (`lib/l10n/l10n.dart`)، ومن غير context `lookupAppLocalizations(locale)`.
+- **الترجمة بـ gen-l10n**: `flutter_localizations` و`intl` في `pubspec.yaml` (`generate: true`)، والإعداد في `l10n.yaml`. نصوص الواجهة في `lib/l10n/arb/app_<lang>.arb` (العربي `app_ar.arb` هو المصدر)، والكود يتولّد في `lib/l10n/generated/` مع `flutter pub get` (ولا `flutter gen-l10n`) ويدخل لـ git. في الـwidgets `context.l10n.…` (`lib/l10n/l10n.dart`)، ومن غير context `lookupAppLocalizations(locale)`؛ الـmodels ما فيهاش نصوص: أسماء الـenums (الهدف، الأيام، المهارات، الشارات، أقسام الامتحان، التقييم، عنوان الامتحان) في `lib/l10n/labels.dart` (`l10n.planGoal(plan)`، `l10n.examTitle(exam)`…). كلمة بالخط العريض وسط جملة: `spanWithBold`. التذكيرات تاخذ `l10n` واسم القناة (`ReminderChannel`) من لغة الشرح. لغة ما تتفتحش (`available: true`) قبل ما يكون ملفها فيه نصوص `app_ar.arb` الكل (`test/l10n_test.dart`)؛ الناقص يرجع للعربي. `app_fr.arb` توّا هيكل برك.
   - `MaterialApp.localizationsDelegates` = `appLocalizationsDelegates` (في `l10n.dart`). **ما تستعملش `AppLocalizations.localizationsDelegates` المولّدة ولا `import 'package:flutter_localizations/…'`**: فيهم `GlobalMaterialLocalizations` متاع الـSDK (مبني على `flutter/material.dart`)، وwidgets متاع `material_ui` يلزمهم النسخة متاع `material_ui`، والزوز في نفس الملف يعملو تعارض في الأسماء. `test/l10n_test.dart` يتثبّت.
 - الخط: **Tajawal** (يدعم العربي واللاتيني)، مضمَّن في `assets/fonts/` (أوزان 400/500/700، رخصة OFL). ما يحتاجش إنترنت.
 - الألوان كلها في `lib/theme/app_colors.dart`، والثيم في `lib/theme/app_theme.dart`، والزوايا والظلال والمسافات في `lib/theme/app_tokens.dart`. ما تكتبش ألوان مباشرة في الـ widgets (حتى `Colors.white`).
@@ -142,7 +142,7 @@
 lib/
   main.dart                 نقطة الدخول: يحمّل التقدّم المحفوظ ومن بعد runApp
   app.dart                  MaterialApp: الثيم، اللغة، RTL
-  l10n/arabic_count.dart    countOf: العدد والمعدود بالعربي (Nouns)
+  l10n/                     l10n.dart (context.l10n، الـdelegates)، labels.dart (أسماء الـenums)، arb/ (النصوص)، generated/
   theme/                    app_colors.dart (اللوحة والأسماء الدلالية)، app_theme.dart، app_tokens.dart (الزوايا، الظلال، المسافات)
   models/                   Level، Lesson، Exercise (sealed)، LessonStatus، exam.dart (PracticeExam وأقسامو)،
                             quiz_track.dart (3 محاولات)، word.dart، word_review.dart (SRS)، day.dart

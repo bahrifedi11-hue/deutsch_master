@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
 import '../../l10n/l10n.dart';
 import '../../models/app_language.dart';
 import '../../models/exam.dart';
+import '../../models/placement.dart' show placementQuestionCount;
 import '../../models/study_plan.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -132,24 +132,25 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = context.l10n;
     final back = _index > 0
         ? IconButton(
-            tooltip: 'رجوع',
+            tooltip: l10n.back,
             onPressed: () => setState(() => _index--),
             icon: const BackButtonIcon(),
           )
         : null;
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.editing ? 'أهدافي ووقتي' : 'مرحباً'),
+        title: Text(widget.editing ? l10n.planTitle : l10n.onboardingTitle),
         leading: widget.editing && _index == 0 ? null : back,
         automaticallyImplyLeading: widget.editing && _index == 0,
       ),
       body: StepLayout(
         key: ValueKey('onboarding-${_page.name}'),
         header: widget.editing
-            ? '${_index + 1} من ${_pages.length}'
-            : 'الخطوة ${_index + 1} من ${_pages.length}',
+            ? l10n.stepOf(_index + 1, _pages.length)
+            : l10n.onboardingStep(_index + 1, _pages.length),
         bottom: _page == _Page.start
             ? Column(
                 mainAxisSize: MainAxisSize.min,
@@ -157,7 +158,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 children: [
                   StepButton(
                     key: const ValueKey('onboarding-placement'),
-                    label: 'اختبار تحديد المستوى',
+                    label: l10n.placementTestName,
                     onPressed: () => _finish(placement: true),
                   ),
                   const SizedBox(height: 8),
@@ -167,15 +168,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     style: OutlinedButton.styleFrom(
                       minimumSize: const Size.fromHeight(48),
                     ),
-                    child: Text('أبدأ من الصفر (${GermanText.isolate('A0')})'),
+                    child: Text(l10n.onboardingStartA0(GermanText.isolate('A0'))),
                   ),
                 ],
               )
             : StepButton(
                 key: const ValueKey('onboarding-next'),
                 label: widget.editing && _index == _pages.length - 1
-                    ? 'حفظ'
-                    : 'التالي',
+                    ? l10n.save
+                    : l10n.next,
                 onPressed: _valid ? _next : null,
               ),
         child: switch (_page) {
@@ -207,6 +208,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
   Widget _welcome(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -214,20 +216,19 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         const Center(child: BrandLogo(size: 30)),
         const SizedBox(height: 24),
         Text(
-          'أهلاً بك في Deutsch Master!',
+          l10n.onboardingWelcomeTitle,
           textAlign: TextAlign.center,
           style: textTheme.headlineSmall,
         ),
         const SizedBox(height: 12),
         Text(
-          'تتعلّم الألمانية هنا خطوة بخطوة، من الصفر حتى ${GermanText.isolate('C1')}: '
-          'دروس قصيرة، ومفردات بالصوت، ونصوص للقراءة، وامتحانات.',
+          l10n.onboardingWelcomeBody(GermanText.isolate('C1')),
           textAlign: TextAlign.center,
           style: textTheme.bodyLarge,
         ),
         const SizedBox(height: 12),
         Text(
-          'أجب عن أسئلة قليلة حتى نجهّز لك خطّتك.',
+          l10n.onboardingWelcomeNote,
           textAlign: TextAlign.center,
           style: textTheme.bodyMedium,
         ),
@@ -248,13 +249,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('لماذا تتعلّم الألمانية؟', style: textTheme.titleLarge),
+        Text(context.l10n.onboardingGoalQuestion, style: textTheme.titleLarge),
         const SizedBox(height: 12),
         for (final goal in StudyGoal.values) ...[
           _ChoiceTile(
             key: ValueKey('goal-${goal.name}'),
             icon: _goalIcon(goal),
-            label: goal.label,
+            label: context.l10n.studyGoal(goal),
             selected: _goal == goal,
             onTap: () => setState(() => _goal = goal),
           ),
@@ -264,7 +265,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 for (final c in StudyCountry.values)
                   ChoiceChip(
                     key: ValueKey('country-${c.name}'),
-                    label: Text(c.label),
+                    label: Text(context.l10n.studyCountry(c)),
                     selected: _country == c,
                     onSelected: (_) => setState(() => _country = c),
                   ),
@@ -293,18 +294,21 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('كم دقيقة تريد أن تتعلّم كل يوم؟', style: textTheme.titleLarge),
+        Text(
+          context.l10n.onboardingMinutesQuestion,
+          style: textTheme.titleLarge,
+        ),
         const SizedBox(height: 12),
         for (final m in dailyMinuteOptions) ...[
           _ChoiceTile(
             key: ValueKey('minutes-$m'),
             icon: Icons.timer_outlined,
-            label: countOf(m, Nouns.minute),
+            label: context.l10n.countMinutes(m),
             subtitle: switch (m) {
-              10 => 'خفيف',
-              20 => 'متوسّط',
-              30 => 'جادّ',
-              _ => 'مكثّف',
+              10 => context.l10n.minutesLight,
+              20 => context.l10n.minutesMedium,
+              30 => context.l10n.minutesSerious,
+              _ => context.l10n.minutesIntense,
             },
             selected: _minutes == m,
             onTap: () => setState(() => _minutes = m),
@@ -317,13 +321,14 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
   Widget _schedulePage(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('متى تتعلّم؟', style: textTheme.titleLarge),
+        Text(l10n.onboardingScheduleQuestion, style: textTheme.titleLarge),
         const SizedBox(height: 4),
         Text(
-          'اختر أيام الدراسة ووقتها. نذكّرك في هذه الأيام وهذا الوقت.',
+          l10n.onboardingScheduleNote,
           style: textTheme.bodyMedium,
         ),
         const SizedBox(height: 12),
@@ -331,10 +336,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           spacing: 8,
           runSpacing: 8,
           children: [
-            for (final d in weekdayNames.keys)
+            for (final d in weekdays)
               FilterChip(
                 key: ValueKey('day-$d'),
-                label: Text(weekdayNames[d]!),
+                label: Text(l10n.weekday(d)),
                 selected: _days.contains(d),
                 onSelected: (on) => setState(() {
                   _days = {..._days};
@@ -347,7 +352,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           Padding(
             padding: const EdgeInsets.only(top: 8),
             child: Text(
-              'اختر يوماً واحداً على الأقل.',
+              l10n.onboardingPickDay,
               style: textTheme.bodySmall?.copyWith(color: AppColors.wrong),
             ),
           ),
@@ -356,7 +361,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           child: ListTile(
             key: const ValueKey('study-time'),
             leading: const Icon(Icons.schedule),
-            title: const Text('وقت الدراسة'),
+            title: Text(l10n.onboardingStudyTime),
             trailing: Text(
               '${_time.hour.toString().padLeft(2, '0')}:'
               '${_time.minute.toString().padLeft(2, '0')}',
@@ -378,20 +383,22 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
   Widget _startPage(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('من أين تبدأ؟', style: textTheme.titleLarge),
+        Text(l10n.onboardingStartQuestion, style: textTheme.titleLarge),
         const SizedBox(height: 12),
         Text(
-          'إذا كنت تعرف شيئاً من الألمانية، فاختبار تحديد المستوى '
-          '(40 سؤالاً، نحو 20 دقيقة) يقترح عليك المستوى المناسب. وإذا كنت '
-          'مبتدئاً، فابدأ من الصفر.',
+          l10n.onboardingStartBody(
+            l10n.countQuestions(placementQuestionCount),
+            l10n.countMinutes(20),
+          ),
           style: textTheme.bodyLarge,
         ),
         const SizedBox(height: 12),
         Text(
-          'يمكنك تغيير أهدافك ووقتك لاحقاً من «حسابي».',
+          l10n.onboardingStartNote,
           style: textTheme.bodySmall,
         ),
       ],

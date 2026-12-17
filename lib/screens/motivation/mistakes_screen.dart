@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
 import '../../models/motivation.dart';
 import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
@@ -26,14 +26,13 @@ class MistakesScreen extends StatelessWidget {
       byLesson.putIfAbsent(m.lessonId, () => []).add(m);
     }
     return Scaffold(
-      appBar: AppBar(title: const Text('دفتر الأخطاء')),
+      appBar: AppBar(title: Text(context.l10n.mistakesTitle)),
       body: mistakes.isEmpty
           ? Center(
               child: Padding(
                 padding: const EdgeInsets.all(32),
                 child: Text(
-                  'لا توجد أخطاء الآن. كل سؤال تخطئ فيه يُسجَّل هنا حتى تجيب '
-                  'عنه إجابة صحيحة في يومين مختلفين.',
+                  context.l10n.mistakesEmpty,
                   key: const ValueKey('mistakes-empty'),
                   textAlign: TextAlign.center,
                   style: textTheme.bodyLarge,
@@ -50,8 +49,7 @@ class MistakesScreen extends StatelessWidget {
               ),
               children: [
                 Text(
-                  'كل سؤال يخرج من الدفتر بعد إجابتين صحيحتين في يومين '
-                  'مختلفين.',
+                  context.l10n.mistakesRule,
                   style: textTheme.bodyMedium,
                 ),
                 const SizedBox(height: 12),
@@ -65,7 +63,7 @@ class MistakesScreen extends StatelessWidget {
                     ),
                   ),
                   icon: const Icon(Icons.replay),
-                  label: Text('تدرّب على الأخطاء (${mistakes.length})'),
+                  label: Text(context.l10n.mistakesPractice(mistakes.length)),
                 ),
                 const SizedBox(height: 16),
                 for (final e in byLesson.entries)
@@ -78,12 +76,13 @@ class MistakesScreen extends StatelessWidget {
                       ),
                       title: Text(
                         progress.mistakeLesson(e.value.first)?.titleArabic ??
-                            'درس',
+                            context.l10n.lessonFallback,
                       ),
                       subtitle: Text(
-                        '${countOf(e.value.length, Nouns.question)} · '
-                        '${e.value.where((m) => m.correctDays.isNotEmpty).length}'
-                        ' في الطريق للخروج',
+                        context.l10n.mistakesLessonLine(
+                          context.l10n.countQuestions(e.value.length),
+                          e.value.where((m) => m.correctDays.isNotEmpty).length,
+                        ),
                       ),
                     ),
                   ),
@@ -112,7 +111,7 @@ class _MistakesPracticeState extends State<_MistakesPractice> {
     final done = _index >= total;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('تمارين الأخطاء'),
+        title: Text(context.l10n.mistakesPracticeTitle),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(6),
           child: LinearProgressIndicator(value: _index / total, minHeight: 6),
@@ -120,10 +119,10 @@ class _MistakesPracticeState extends State<_MistakesPractice> {
       ),
       body: done
           ? StepLayout(
-              header: 'انتهيت',
+              header: context.l10n.finished,
               bottom: StepButton(
                 key: const ValueKey('mistakes-done'),
-                label: 'رجوع إلى الدفتر',
+                label: context.l10n.mistakesBack,
                 onPressed: () => Navigator.of(context).pop(),
               ),
               child: Column(
@@ -136,14 +135,13 @@ class _MistakesPracticeState extends State<_MistakesPractice> {
                   ),
                   const SizedBox(height: 12),
                   Text(
-                    'أجبت إجابة صحيحة عن $_correct من $total.',
+                    context.l10n.mistakesSummary(_correct, total),
                     key: const ValueKey('mistakes-summary'),
                     style: Theme.of(context).textTheme.titleMedium,
                   ),
                   const SizedBox(height: 8),
-                  const Text(
-                    'الأسئلة التي أجبت عنها صحيحاً في يومين مختلفين خرجت من '
-                    'الدفتر.',
+                  Text(
+                    context.l10n.mistakesCleared,
                     textAlign: TextAlign.center,
                   ),
                 ],
@@ -152,7 +150,7 @@ class _MistakesPracticeState extends State<_MistakesPractice> {
           : ExerciseView(
               key: ValueKey('mistake-$_index'),
               exercise: widget.mistakes[_index].exercise,
-              header: 'سؤال ${_index + 1} من $total',
+              header: context.l10n.questionOf(_index + 1, total),
               showExplanation: true,
               onDone: (correct) {
                 ProgressScope.of(context).recordMistakePractice(

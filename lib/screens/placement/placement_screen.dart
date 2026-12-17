@@ -4,7 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../data/course.dart';
 import '../../data/placement_bank.dart';
-import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
 import '../../models/placement.dart';
 import '../../services/screen_guard.dart';
 import '../../services/speaker.dart';
@@ -107,7 +107,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
     final result = _result;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('تحديد المستوى'),
+        title: Text(context.l10n.placementAppBar),
         bottom: session == null || result != null
             ? null
             : PreferredSize(
@@ -134,15 +134,16 @@ class _PlacementScreenState extends State<PlacementScreen> {
   Widget _buildIntro(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
+    final l10n = context.l10n;
     return StepLayout(
-      header: 'اختبار تحديد المستوى',
+      header: l10n.placementTitle,
       bottom: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           StepButton(
             key: const ValueKey('placement-start'),
-            label: 'ابدأ الاختبار',
+            label: l10n.placementStart,
             onPressed: _start,
           ),
           if (!progress.placementDecided) ...[
@@ -151,7 +152,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
               key: const ValueKey('placement-skip'),
               onPressed: _skip,
               child: Text(
-                'أتخطّى الاختبار وأبدأ من ${GermanText.isolate('A0')}',
+                l10n.placementSkip(GermanText.isolate('A0')),
               ),
             ),
           ],
@@ -167,28 +168,24 @@ class _PlacementScreenState extends State<PlacementScreen> {
           ),
           const SizedBox(height: 12),
           Text(
-            'هل تعرف شيئاً من الألمانية؟ أجب عن '
-            '${countOf(placementQuestionCount, Nouns.question, oblique: true)} '
-            'في القواعد والمفردات والقراءة والاستماع (نحو 20 دقيقة).',
+            l10n.placementIntro(
+              l10n.countQuestionsOblique(placementQuestionCount),
+            ),
             style: textTheme.bodyLarge,
           ),
           const SizedBox(height: 10),
           Text(
-            'يبدأ الاختبار من مستوى ${GermanText.isolate(placementStartLevel)}: '
-            'إذا أجبت إجابة صحيحة صارت الأسئلة أصعب، وإذا أخطأت صارت أسهل. '
-            'لا تظهر الإجابات الصحيحة أثناء الاختبار.',
+            l10n.placementAdaptive(GermanText.isolate(placementStartLevel)),
             style: textTheme.bodyMedium,
           ),
           const SizedBox(height: 10),
           Text(
-            'في النهاية تعرف مستواك وتبدأ منه. المستويات التي قبله تبقى '
-            'مفتوحة للمراجعة، لكن دروسها لا تُحسب مكتملة. يمكنك إعادة الاختبار '
-            'مرّة كل ${countOf(placementRetakeDays, Nouns.day, oblique: true)}.',
+            l10n.placementOutcome(l10n.countDaysOblique(placementRetakeDays)),
             style: textTheme.bodyMedium,
           ),
           const SizedBox(height: 10),
           Text(
-            'أجب وحدك ومن غير مساعدة، حتى يكون المستوى مناسباً لك.',
+            l10n.placementHonesty,
             style: textTheme.bodySmall,
           ),
         ],
@@ -202,12 +199,14 @@ class _PlacementScreenState extends State<PlacementScreen> {
     final listening = item.listening;
     return StepLayout(
       key: ValueKey('placement-q${session.answered}'),
-      header:
-          'السؤال ${session.answered + 1} من ${session.questionCount} · '
-          '${item.skill.arabicName}',
+      header: context.l10n.placementQuestionHeader(
+        session.answered + 1,
+        session.questionCount,
+        context.l10n.placementSkill(item.skill),
+      ),
       bottom: StepButton(
         key: const ValueKey('placement-next'),
-        label: 'التالي',
+        label: context.l10n.next,
         onPressed: _selected == null ? null : _next,
       ),
       child: Column(
@@ -231,7 +230,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
             Center(
               child: IconButton.filled(
                 key: const ValueKey('placement-play'),
-                tooltip: 'استمع',
+                tooltip: context.l10n.speakListen,
                 onPressed: _plays >= PlacementScreen.maxPlays || _playing
                     ? null
                     : () => _play(item),
@@ -243,7 +242,9 @@ class _PlacementScreenState extends State<PlacementScreen> {
               ),
             ),
             Text(
-              'يمكنك الاستماع مرّتين (${PlacementScreen.maxPlays - _plays} متبقية).',
+              context.l10n.placementPlaysLeft(
+                PlacementScreen.maxPlays - _plays,
+              ),
               textAlign: TextAlign.center,
               style: textTheme.bodySmall,
             ),
@@ -273,11 +274,12 @@ class _PlacementScreenState extends State<PlacementScreen> {
 
   Widget _buildResult(BuildContext context, PlacementResult result) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     return StepLayout(
-      header: 'النتيجة',
+      header: l10n.result,
       bottom: StepButton(
         key: const ValueKey('placement-done'),
-        label: 'ابدأ التعلّم',
+        label: l10n.placementStartLearning,
         onPressed: () => Navigator.of(context).pop(),
       ),
       child: Column(
@@ -290,13 +292,13 @@ class _PlacementScreenState extends State<PlacementScreen> {
           ),
           const SizedBox(height: 8),
           Text(
-            'مستواك ${GermanText.isolate(result.levelCode)}',
+            l10n.placementYourLevel(GermanText.isolate(result.levelCode)),
             key: const ValueKey('placement-level'),
             textAlign: TextAlign.center,
             style: textTheme.headlineMedium?.copyWith(color: AppColors.primary),
           ),
           Text(
-            'أجبت إجابة صحيحة عن ${result.percent}% من الأسئلة.',
+            l10n.placementPercent(result.percent),
             key: const ValueKey('placement-percent'),
             textAlign: TextAlign.center,
             style: textTheme.titleMedium,
@@ -305,7 +307,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
           for (final e in result.skillPercents.entries) ...[
             Row(
               children: [
-                Expanded(child: Text(e.key.arabicName)),
+                Expanded(child: Text(l10n.placementSkill(e.key))),
                 Text('${e.value}%', textDirection: TextDirection.ltr),
               ],
             ),
@@ -314,7 +316,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
             const SizedBox(height: 12),
           ],
           Text(
-            placementResultNote(result.levelCode, [
+            placementResultNote(l10n, result.levelCode, [
               for (final l in Course.levels) l.code,
             ]),
             key: const ValueKey('placement-note'),

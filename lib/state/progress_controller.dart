@@ -6,7 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../data/course.dart';
 import '../data/exercise_keys.dart';
 import '../data/progress_store.dart';
-import '../l10n/arabic_count.dart';
+import '../l10n/l10n.dart';
 import '../models/day.dart';
 import '../models/app_language.dart';
 import '../models/exam.dart';
@@ -984,35 +984,42 @@ class ProgressController extends ChangeNotifier {
   // ── التذكيرات ─────────────────────────────────────────────────────────
 
   /// شنوّة يستنّى الطالب: درس، ولا بطاقات، ولا دفتر الأخطاء.
-  String _waiting({required bool today}) {
+  String _waiting(AppLocalizations l10n, {required bool today}) {
     final next = nextLesson;
     if (next != null && (next.availableToday || !today)) {
-      return 'ينتظرك درس «${next.lesson.titleArabic}».';
+      return l10n.waitingLesson(next.lesson.titleArabic);
     }
     var cards = 0;
     for (var i = 0; i < _levels.length; i++) {
       if (_isLevelUnlocked(i)) cards += dueWords(_levels[i]).length;
     }
-    if (cards > 0) return 'لديك ${countOf(cards, Nouns.card)} للمراجعة.';
+    if (cards > 0) return l10n.waitingCards(l10n.countCards(cards));
     if (_mistakes.isNotEmpty) {
-      return 'في دفتر الأخطاء ${countOf(_mistakes.length, Nouns.question)} للمراجعة.';
+      return l10n.waitingMistakes(l10n.countQuestions(_mistakes.length));
     }
-    return 'راجع كلماتك أو اقرأ نصاً.';
+    return l10n.waitingAnything;
   }
 
   /// يعاود يجدول تذكيرات الأيام الجاية حسب أيام الدراسة ووقتها.
   Future<void> rescheduleReminders() {
     final plan = _studyPlan;
-    if (plan == null) return reminders.schedule(const []);
+    final l10n = lookupAppLocalizations(language.locale);
+    final channel = ReminderChannel(
+      name: l10n.reminderChannelName,
+      description: l10n.reminderChannelDescription,
+    );
+    if (plan == null) return reminders.schedule(const [], channel);
     return reminders.schedule(
       planReminders(
+        l10n: l10n,
         plan: plan,
         now: clock(),
         activeToday: activeToday,
         streak: streak,
-        waitingToday: _waiting(today: true),
-        waitingLater: _waiting(today: false),
+        waitingToday: _waiting(l10n, today: true),
+        waitingLater: _waiting(l10n, today: false),
       ),
+      channel,
     );
   }
 

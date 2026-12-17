@@ -5,6 +5,7 @@ import 'package:deutsch_master/data/lessons/a0_greetings.dart';
 import 'package:deutsch_master/data/lessons/a0_introductions.dart';
 import 'package:deutsch_master/data/lessons/a0_numbers.dart';
 import 'package:deutsch_master/models/lesson.dart';
+import 'package:deutsch_master/models/level.dart';
 import 'package:deutsch_master/models/lesson_status.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -30,6 +31,14 @@ Future<void> completeLesson(ProgressController c, Lesson lesson) async {
   await c.recordStudy(lesson, vocabulary);
   await c.recordQuizAttempt(lesson, vocabulary, vocabResult(10));
 }
+
+/// «الدروس 35/35 · الامتحانات 3/10» كيف خريطة المستويات.
+String counts(Level l) => arL10n.levelCounts(
+  l.completedLessons,
+  l.totalLessons,
+  l.passedExams,
+  l.totalExams,
+);
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -116,7 +125,7 @@ void main() {
       expect(c.nextLesson, isNull);
       // الخريطة تورّي الدروس والامتحانات، موش 100% برك.
       expect(c.levels.first.awaitingExams, isTrue);
-      expect(c.levels.first.countsLabel, 'الدروس 10/10 · الامتحانات 0/10');
+      expect(counts(c.levels.first), 'الدروس 10/10 · الامتحانات 0/10');
       expect(c.levels[1].awaitingExams, isFalse);
     });
   });
@@ -162,7 +171,7 @@ void main() {
       reloaded.developerMode = false;
       expect(reloaded.isCompleted(Course.levels[1].lessons.first), isTrue);
       expect(
-        reloaded.levels[1].countsLabel,
+        counts(reloaded.levels[1]),
         'الدروس 1/${Course.levels[1].lessons.length} · الامتحانات 0/10',
       );
     });

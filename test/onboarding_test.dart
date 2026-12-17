@@ -1,3 +1,4 @@
+import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/exam.dart';
 import 'package:deutsch_master/models/study_plan.dart';
 import 'package:deutsch_master/services/reminders.dart';
@@ -48,8 +49,8 @@ void main() {
       expect(back.country, isNull);
       expect(back.days, {1, 3});
       expect(back.timeLabel, '07:05');
-      expect(back.goalLabel, 'امتحان Goethe');
-      expect(back.daysLabel, 'الاثنين، الأربعاء');
+      expect(arL10n.planGoal(back), 'امتحان Goethe');
+      expect(arL10n.planDays(back), 'الاثنين، الأربعاء');
     });
 
     test('الطالب القديم (عندو دروس) ما يتعاودش عليه', () async {
@@ -83,7 +84,7 @@ void main() {
       expect(find.byKey(const ValueKey('placement-offer')), findsNothing);
 
       final reloaded = await ProgressController.load(clock: testClock);
-      expect(reloaded.studyPlan!.goalLabel, 'الدراسة في النمسا');
+      expect(arL10n.planGoal(reloaded.studyPlan!), 'الدراسة في النمسا');
     });
 
     testWidgets('إذن الإشعارات يتطلب في الخطوة 5، بعد اختيار الوقت', (

@@ -282,6 +282,7 @@ void main() {
       int streak = 0,
       DateTime? at,
     }) => planReminders(
+      l10n: arL10n,
       plan: plan,
       now: at ?? now,
       activeToday: activeToday,

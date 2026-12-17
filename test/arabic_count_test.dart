@@ -1,29 +1,32 @@
-import 'package:deutsch_master/l10n/arabic_count.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'helpers.dart';
+
+/// العدد مع الاسم: رسائل ICU في `app_ar.arb` (`countX`، `countXOblique`،
+/// `countXWord`)، بقواعد الجمع العربية في CLDR.
 void main() {
   test('العدد والمعدود', () {
-    const q = Nouns.question;
-    expect(countOf(0, q), '0 أسئلة');
-    expect(countOf(1, q), 'سؤال واحد');
-    expect(countOf(1, Nouns.minute), 'دقيقة واحدة');
-    expect(countOf(2, q), 'سؤالان');
-    expect(countOf(2, q, oblique: true), 'سؤالين');
-    expect(countOf(3, q), '3 أسئلة');
-    expect(countOf(10, q), '10 أسئلة');
-    expect(countOf(11, q), '11 سؤالاً');
-    expect(countOf(15, q), '15 سؤالاً');
-    expect(countOf(12, Nouns.point), '12 نقطة');
-    expect(countOf(99, Nouns.word), '99 كلمة');
-    expect(countOf(100, Nouns.word), '100 كلمة');
-    expect(countOf(102, q), '102 سؤال');
-    expect(countOf(805, Nouns.word), '805 كلمات');
-    expect(countOf(820, q), '820 سؤالاً');
-    expect(countOf(3, Nouns.minute), '3 دقائق');
-    const d = Nouns.consecutiveDay;
-    expect(countedForm(1, d), 'يوم متتالٍ');
-    expect(countedForm(2, d), 'يومان متتاليان');
-    expect(countedForm(7, d), 'أيام متتالية');
-    expect(countedForm(30, d), 'يوماً متتالياً');
+    final l = arL10n;
+    expect(l.countQuestions(0), '0 أسئلة');
+    expect(l.countQuestions(1), 'سؤال واحد');
+    expect(l.countMinutes(1), 'دقيقة واحدة');
+    expect(l.countQuestions(2), 'سؤالان');
+    expect(l.countQuestionsOblique(2), 'سؤالين');
+    expect(l.countQuestions(3), '3 أسئلة');
+    expect(l.countQuestions(10), '10 أسئلة');
+    expect(l.countQuestions(11), '11 سؤالاً');
+    expect(l.countQuestions(15), '15 سؤالاً');
+    expect(l.countPoints(12), '12 نقطة');
+    expect(l.countWords(99), '99 كلمة');
+    expect(l.countWords(100), '100 كلمة');
+    expect(l.countQuestions(102), '102 سؤال');
+    expect(l.countWords(805), '805 كلمات');
+    expect(l.countQuestions(820), '820 سؤالاً');
+    expect(l.countMinutes(3), '3 دقائق');
+    expect(l.countSecondsOblique(7), '7 ثوانٍ');
+    expect(l.countConsecutiveDaysWord(1), 'يوم متتالٍ');
+    expect(l.countConsecutiveDaysWord(2), 'يومان متتاليان');
+    expect(l.countConsecutiveDaysWord(7), 'أيام متتالية');
+    expect(l.countConsecutiveDaysWord(30), 'يوماً متتالياً');
   });
 }

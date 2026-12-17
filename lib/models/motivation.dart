@@ -4,7 +4,7 @@ library;
 
 import 'dart:math';
 
-import '../l10n/arabic_count.dart';
+import '../l10n/generated/app_localizations.dart';
 import 'day.dart';
 import 'exercise.dart';
 import 'study_plan.dart';
@@ -26,17 +26,8 @@ abstract final class Xp {
   static const dailyCap = 300;
 }
 
-/// المهارات في تقرير الجمعة.
-enum Skill {
-  grammar('القواعد'),
-  vocabulary('المفردات'),
-  reading('القراءة'),
-  listening('الاستماع');
-
-  const Skill(this.label);
-
-  final String label;
-}
+/// المهارات في تقرير الجمعة. الأسماء في `ModelLabels.skill`.
+enum Skill { grammar, vocabulary, reading, listening }
 
 /// إجابات صحيحة من مجموع.
 class Tally {
@@ -175,61 +166,29 @@ class Motivation {
 
 enum AchievementIcon { lesson, streak, words, level, reading }
 
+/// شارة. العنوان والوصف بلغة الشرح في `ModelLabels.badgeTitle` و
+/// `badgeDescription` (من [id]).
 class Achievement {
-  const Achievement(this.id, this.title, this.description, this.icon);
+  const Achievement(this.id, this.icon, {this.levelCode});
 
   final String id;
-  final String title;
-  final String description;
   final AchievementIcon icon;
+
+  /// شارة المستوى: رمزو (A1…).
+  final String? levelCode;
 }
 
 /// الشارات الكل: أول درس، سلسلة 7 و30 يوم، 100 و500 كلمة، كل مستوى
 /// مكتمل، وأول نص مقروء.
 List<Achievement> badgeCatalog(List<String> levelCodes) => [
-  const Achievement(
-    'first-lesson',
-    'أول درس',
-    'أكملت أول درس.',
-    AchievementIcon.lesson,
-  ),
-  const Achievement(
-    'streak-7',
-    'أسبوع متواصل',
-    'تعلّمت 7 أيام متتالية.',
-    AchievementIcon.streak,
-  ),
-  const Achievement(
-    'streak-30',
-    'شهر متواصل',
-    'تعلّمت 30 يوماً متتالية.',
-    AchievementIcon.streak,
-  ),
-  const Achievement(
-    'words-100',
-    '100 كلمة',
-    'تعلّمت 100 كلمة.',
-    AchievementIcon.words,
-  ),
-  const Achievement(
-    'words-500',
-    '500 كلمة',
-    'تعلّمت 500 كلمة.',
-    AchievementIcon.words,
-  ),
-  const Achievement(
-    'first-reading',
-    'أول نص',
-    'قرأت أول نص ونجحت فيه.',
-    AchievementIcon.reading,
-  ),
+  const Achievement('first-lesson', AchievementIcon.lesson),
+  const Achievement('streak-7', AchievementIcon.streak),
+  const Achievement('streak-30', AchievementIcon.streak),
+  const Achievement('words-100', AchievementIcon.words),
+  const Achievement('words-500', AchievementIcon.words),
+  const Achievement('first-reading', AchievementIcon.reading),
   for (final code in levelCodes)
-    Achievement(
-      'level-$code',
-      'مستوى \u2066$code\u2069',
-      'نجحت في مستوى \u2066$code\u2069.',
-      AchievementIcon.level,
-    ),
+    Achievement('level-$code', AchievementIcon.level, levelCode: code),
 ];
 
 // ── دفتر الأخطاء ────────────────────────────────────────────────────────
@@ -460,6 +419,14 @@ class PlannedReminder {
   String toString() => '$at $title: $body';
 }
 
+/// قناة الإشعارات (Android): الاسم والوصف في إعدادات الهاتف، بلغة الشرح.
+class ReminderChannel {
+  const ReminderChannel({required this.name, required this.description});
+
+  final String name;
+  final String description;
+}
+
 /// كم يوم نجدولو التذكيرات قدّام (تتعاود جدولتها كي يحلّ التطبيق).
 const reminderDaysAhead = 7;
 
@@ -477,6 +444,7 @@ const reminderStreakHour = 21;
 /// كل تذكير يقول شنوّة يستنّاه ([waitingToday] اليوم، [waitingLater] من بعد).
 /// النشاط في النهار يلغي التذكيرات متاعو (تتعاود الجدولة).
 List<PlannedReminder> planReminders({
+  required AppLocalizations l10n,
   required StudyPlan plan,
   required DateTime now,
   required bool activeToday,
@@ -504,7 +472,7 @@ List<PlannedReminder> planReminders({
           PlannedReminder(
             id: d * 3,
             at: first,
-            title: 'حان وقت الألمانية',
+            title: l10n.reminderStudyTitle,
             body: waiting,
           ),
         )
@@ -512,8 +480,8 @@ List<PlannedReminder> planReminders({
           PlannedReminder(
             id: d * 3 + 1,
             at: second,
-            title: 'لم تتعلّم اليوم بعد',
-            body: 'ما زال هناك وقت. $waiting',
+            title: l10n.reminderLaterTitle,
+            body: l10n.reminderLaterBody(waiting),
           ),
         );
     }
@@ -530,9 +498,11 @@ List<PlannedReminder> planReminders({
           PlannedReminder(
             id: d * 3 + 2,
             at: at,
-            title: 'سلسلتك في خطر',
-            body:
-                'تعلّمت ${countOf(streak, Nouns.consecutiveDay, oblique: true)}. $waiting حتى لا تنقطع السلسلة.',
+            title: l10n.reminderStreakTitle,
+            body: l10n.reminderStreakBody(
+              l10n.countConsecutiveDaysOblique(streak),
+              waiting,
+            ),
           ),
         );
       }

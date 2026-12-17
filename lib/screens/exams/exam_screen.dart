@@ -3,7 +3,7 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
 import '../../models/exam.dart';
 import '../../services/screen_guard.dart';
 import '../../services/speaker.dart';
@@ -27,11 +27,6 @@ class ExamScreen extends StatefulWidget {
 
   /// يرتّب الأسئلة والخيارات في كل محاولة. التستات تنجم تثبّتو.
   static Random Function() createRandom = Random.new;
-
-  /// الجملة اللي تتعرض قبل كل امتحان على الأدوات الخارجية.
-  static const honestyNote =
-      'لا تستعن بمترجم أو بأيّ أداة خارجية: في الامتحان الرسمي ستكون وحدك، '
-      'والاستعانة بها هنا تخفي عنك نقاط ضعفك وتضرّك يوم الامتحان.';
 
   static Future<void> open(BuildContext context, Exam exam) => Navigator.of(
     context,
@@ -143,14 +138,13 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
         _away = false;
         if (_leaves == 1) {
           _showLeaveNotice(
-            'خرجت من التطبيق أثناء القسم',
-            'لا تخرج من التطبيق أثناء الامتحان. إذا خرجت مرّة أخرى، يُسلَّم '
-                'القسم تلقائياً بالإجابات التي أعطيتها.',
+            context.l10n.examLeftTitle,
+            context.l10n.examLeftMessage,
           );
         } else {
           _showLeaveNotice(
-            'تم تسليم القسم',
-            'خرجت من التطبيق مرّة ثانية، فسُلِّم القسم تلقائياً.',
+            context.l10n.examSubmittedTitle,
+            context.l10n.examSubmittedMessage,
           );
         }
       case AppLifecycleState.inactive || AppLifecycleState.detached:
@@ -169,7 +163,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
         actions: [
           FilledButton(
             onPressed: () => Navigator.of(context).pop(),
-            child: const Text('حسناً'),
+            child: Text(context.l10n.ok),
           ),
         ],
       ),
@@ -223,11 +217,9 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
         .length;
     if (unanswered > 0) {
       final ok = await _confirm(
-        title: 'إنهاء القسم؟',
-        message:
-            'لم تُجب عن $unanswered من الأسئلة. لن تستطيع الرجوع إلى هذا '
-            'القسم بعد إنهائه.',
-        confirmLabel: 'إنهاء القسم',
+        title: context.l10n.examFinishSectionQuestion,
+        message: context.l10n.examUnanswered(unanswered),
+        confirmLabel: context.l10n.examFinishSection,
       );
       if (!ok || !mounted) return;
     }
@@ -241,7 +233,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     if (_section is WritingSection) _saveWriting();
     if (timedOut && !leftApp) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('انتهى وقت القسم، وتم تسليمه تلقائياً.')),
+        SnackBar(content: Text(context.l10n.examTimeUp)),
       );
     }
     setState(() {
@@ -312,7 +304,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     } on Object {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('تعذّر تشغيل الصوت على هذا الهاتف.')),
+          SnackBar(content: Text(context.l10n.speakFailed)),
         );
       }
     } finally {
@@ -335,7 +327,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
         actions: [
           TextButton(
             onPressed: () => Navigator.of(context).pop(false),
-            child: const Text('إلغاء'),
+            child: Text(context.l10n.cancel),
           ),
           FilledButton(
             onPressed: () => Navigator.of(context).pop(true),
@@ -349,9 +341,9 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
 
   Future<void> _confirmExit() async {
     final ok = await _confirm(
-      title: 'الخروج من التدريب؟',
-      message: 'ستفقد إجاباتك في هذه المحاولة.',
-      confirmLabel: 'خروج',
+      title: context.l10n.examExitQuestion,
+      message: context.l10n.examExitMessage,
+      confirmLabel: context.l10n.exit,
     );
     if (ok && mounted) Navigator.of(context).pop();
   }
@@ -373,14 +365,14 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
           appBar: AppBar(
             leading: IconButton(
               icon: const Icon(Icons.close),
-              tooltip: 'إغلاق',
+              tooltip: context.l10n.close,
               onPressed: () => Navigator.of(context).maybePop(),
             ),
             // يصغر باش يدخل كامل جنب العدّاد، عوض ما يتقصّ.
             title: FittedBox(
               fit: BoxFit.scaleDown,
               child: MixedText(
-                _exam.title,
+                context.l10n.examTitle(_exam),
                 germanStyle: const TextStyle(),
                 style: Theme.of(context).appBarTheme.titleTextStyle
                     ?.copyWith(fontSize: 16),
@@ -414,6 +406,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
 
   Widget _buildOverview() {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     final last = ProgressScope.of(context).examResult(_exam.id);
     final progress = ProgressScope.of(context);
     final exam = _exam;
@@ -421,46 +414,38 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     final canStart = exam is! LevelExam || progress.canTakeLevelExam(exam);
     final sections = _exam.sections;
     final rules = [
-      'لكل قسم وقت محدّد، وعند انتهائه يُسلَّم القسم تلقائياً.',
-      'لا تخرج من التطبيق أثناء القسم: في المرّة الأولى يظهر لك تنبيه، '
-          'وفي المرّة الثانية يُسلَّم القسم تلقائياً.',
-      'ترتيب الأسئلة والخيارات يتغيّر في كل محاولة.',
-      if (sections.any((s) => s is ListeningSection))
-        'في الاستماع يمكنك تشغيل كل تسجيل مرتين فقط.',
+      l10n.examRuleTime,
+      l10n.examRuleLeave,
+      l10n.examRuleShuffle,
+      if (sections.any((s) => s is ListeningSection)) l10n.examRuleListening,
       if (isLevelExam) ...[
-        'تنجح في هذا الامتحان إذا حصلت على $levelExamPassPercent% على الأقل '
-            'في المجموع و$examPassPercent% على الأقل في كل قسم.',
-        'تنجح في المستوى إذا نجحت في كل الامتحانات الشاملة بمعدّل '
-            '$levelAveragePercent% على الأقل. عندها يُفتح '
-            'المستوى التالي في «تعلّم» و«امتحانات».',
-        'لكل امتحان ${countOf(maxExamAttempts, Nouns.attempt)}. بعد '
-            '${countOf(maxExamAttempts, Nouns.attempt)} غير ناجحة تعود إلى الدروس التي أخطأت فيها، ثم تحصل على '
-            '${countOf(maxExamAttempts, Nouns.attempt, oblique: true)} جديدة.',
+        l10n.examRulePassExam(levelExamPassPercent, examPassPercent),
+        l10n.examRulePassLevel(levelAveragePercent),
+        l10n.examRuleAttempts(
+          l10n.countAttempts(maxExamAttempts),
+          l10n.countAttemptsOblique(maxExamAttempts),
+        ),
       ] else
-        'تنجح إذا حصلت على $examPassPercent% على الأقل في كل قسم يُصحَّح.',
-      if (sections.any((s) => s is WritingSection))
-        'الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.',
+        l10n.examRulePassPractice(examPassPercent),
+      if (sections.any((s) => s is WritingSection)) l10n.examRuleWriting,
     ];
     return StepLayout(
-      header: isLevelExam ? 'امتحان المستوى' : 'تدريب غير رسمي',
+      header: isLevelExam ? l10n.levelExamHeader : l10n.practiceHeader,
       bottom: StepButton(
-        label: isLevelExam ? 'ابدأ الامتحان' : 'ابدأ التدريب',
+        label: isLevelExam ? l10n.continueStartExam : l10n.practiceStart,
         onPressed: canStart ? _startExam : null,
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           MixedText(
-            _exam.title,
+            l10n.examTitle(_exam),
             style: textTheme.headlineSmall,
             germanStyle: const TextStyle(color: AppColors.primary),
           ),
           const SizedBox(height: 8),
           Text(
-            isLevelExam
-                ? 'يقيس هذا الامتحان ما تعلّمته في دروس المستوى كلها.'
-                : 'تدريب أصلي على شكل الامتحان وتوزيع أقسامه. ليس امتحاناً '
-                      'رسمياً، ولا يرتبط بأي جهة تنظّم الامتحانات.',
+            isLevelExam ? l10n.levelExamDescription : l10n.practiceDescription,
             style: textTheme.bodyMedium,
           ),
           const SizedBox(height: 12),
@@ -478,7 +463,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
-                    ExamScreen.honestyNote,
+                    l10n.examHonestyNote,
                     style: textTheme.bodyMedium,
                   ),
                 ),
@@ -501,8 +486,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
           if (exam is LevelExam && !progress.isExamPassed(exam)) ...[
             const SizedBox(height: 12),
             Text(
-              'المحاولات المتبقية: ${progress.attemptsLeft(exam)} من '
-              '$maxExamAttempts',
+              l10n.attemptsLeft(progress.attemptsLeft(exam), maxExamAttempts),
               key: const ValueKey('exam-attempts-left'),
               style: textTheme.titleSmall?.copyWith(color: AppColors.primary),
             ),
@@ -512,8 +496,8 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
             const SizedBox(height: 12),
             Text(
               switch (progress.bestExamPercent(exam)) {
-                null => 'ناجح (في نسخة سابقة من التطبيق)',
-                final percent => 'ناجح · أحسن نتيجة $percent%',
+                null => l10n.examPassedEarlierVersion,
+                final percent => l10n.quizPassedBest(percent),
               },
               key: const ValueKey('exam-previous-result'),
               style: textTheme.titleSmall?.copyWith(color: AppColors.correct),
@@ -521,8 +505,10 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
           ] else if (last != null) ...[
             const SizedBox(height: 12),
             Text(
-              'آخر نتيجة لك: ${last.percent}% · '
-              '${last.passed ? 'ناجح' : 'غير ناجح'}',
+              l10n.examLastResult(
+                last.percent,
+                last.passed ? l10n.guidancePassed : l10n.guidanceFailed,
+              ),
               key: const ValueKey('exam-previous-result'),
               style: textTheme.titleSmall?.copyWith(
                 color: last.passed ? AppColors.correct : AppColors.wrong,
@@ -536,16 +522,17 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
 
   Widget _buildSectionIntro() {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     final s = _section;
     final isLast = _sectionIndex == _exam.sections.length - 1;
-    final header = 'القسم ${_sectionIndex + 1} من ${_exam.sections.length}';
+    final header = l10n.sectionOf(_sectionIndex + 1, _exam.sections.length);
 
     if (s is SpeakingSection) {
       return StepLayout(
         key: ValueKey('intro-$_sectionIndex'),
         header: header,
         bottom: StepButton(
-          label: isLast ? 'عرض النتيجة' : 'القسم التالي',
+          label: isLast ? l10n.showResult : l10n.nextSection,
           onPressed: () => _finishSection(timedOut: false),
         ),
         child: Column(
@@ -562,10 +549,10 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
               style: textTheme.headlineSmall,
               alignment: Alignment.center,
             ),
-            Text(s.kind.arabicName, style: textTheme.titleMedium),
+            Text(l10n.sectionKind(s.kind), style: textTheme.titleMedium),
             const SizedBox(height: 16),
             Text(
-              'قريباً',
+              l10n.comingSoon,
               style: textTheme.headlineMedium?.copyWith(
                 color: AppColors.reward,
                 fontWeight: FontWeight.w700,
@@ -573,7 +560,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
             ),
             const SizedBox(height: 8),
             Text(
-              'قسم المحادثة قيد الإعداد، ولا يدخل في النتيجة حالياً.',
+              l10n.speakingComingSoon,
               textAlign: TextAlign.center,
               style: textTheme.bodyMedium,
             ),
@@ -583,13 +570,13 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     }
 
     final count = switch (s) {
-      WritingSection(:final tasks) => countOf(tasks.length, Nouns.writingTask),
-      _ => countOf(s.questions.length, Nouns.question),
+      WritingSection(:final tasks) => l10n.countWritingTasks(tasks.length),
+      _ => l10n.countQuestions(s.questions.length),
     };
     return StepLayout(
       key: ValueKey('intro-$_sectionIndex'),
       header: header,
-      bottom: StepButton(label: 'ابدأ القسم', onPressed: _startSection),
+      bottom: StepButton(label: l10n.startSection, onPressed: _startSection),
       child: Column(
         children: [
           const SizedBox(height: 24),
@@ -600,31 +587,32 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
             style: textTheme.headlineMedium,
             alignment: Alignment.center,
           ),
-          Text(s.kind.arabicName, style: textTheme.titleMedium),
+          Text(l10n.sectionKind(s.kind), style: textTheme.titleMedium),
           const SizedBox(height: 16),
           Text(
-            '${examDurationLabel(s.timeLimit)} · $count',
+            l10n.sectionInfo(examDurationLabel(l10n, s.timeLimit), count),
             style: textTheme.titleMedium?.copyWith(color: AppColors.primary),
           ),
           const SizedBox(height: 12),
           if (s is ListeningSection) ...[
             Text(
-              'اضغط «استمع» لتسمع التسجيل بصوت ألماني. يمكنك سماع كل تسجيل '
-              '${countOf(s.maxPlays, Nouns.time, oblique: true)} فقط.',
+              l10n.listeningIntro(
+                l10n.speakListen,
+                l10n.countTimesOblique(s.maxPlays),
+              ),
               textAlign: TextAlign.center,
               style: textTheme.bodyMedium,
             ),
             if (_germanVoiceAvailable == false) ...[
               const SizedBox(height: 12),
               _Warning(
-                'لم نجد صوتاً ألمانياً على هاتفك. ثبّت اللغة الألمانية من '
-                'إعدادات «تحويل النص إلى كلام» في الهاتف ثم ارجع.',
+                l10n.noGermanVoice,
               ),
             ],
           ],
           if (s is WritingSection)
             Text(
-              'اكتب بالألمانية. يُحفظ نصّك على هاتفك، ولا يُصحَّح حالياً.',
+              l10n.writingIntro,
               textAlign: TextAlign.center,
               style: textTheme.bodyMedium,
             ),
@@ -690,11 +678,13 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
 
     return StepLayout(
       key: ValueKey('section-$_sectionIndex'),
-      header:
-          '${s.kind.arabicName} · القسم ${_sectionIndex + 1} من '
-          '${_exam.sections.length}',
+      header: context.l10n.sectionHeader(
+        context.l10n.sectionKind(s.kind),
+        _sectionIndex + 1,
+        _exam.sections.length,
+      ),
       bottom: StepButton(
-        label: 'إنهاء القسم',
+        label: context.l10n.examFinishSection,
         onPressed: _confirmFinishSection,
       ),
       child: Column(
@@ -730,12 +720,17 @@ class _SectionSummaryRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final s = section;
+    final l10n = context.l10n;
     final detail = switch (s) {
-      SpeakingSection() => 'قريباً',
-      WritingSection(:final tasks) =>
-        '${examDurationLabel(s.timeLimit)} · ${countOf(tasks.length, Nouns.task)} · بدون تصحيح',
-      _ =>
-        '${examDurationLabel(s.timeLimit)} · ${countOf(s.questions.length, Nouns.point)}',
+      SpeakingSection() => l10n.comingSoon,
+      WritingSection(:final tasks) => l10n.writingSectionInfo(
+        examDurationLabel(l10n, s.timeLimit),
+        l10n.countTasks(tasks.length),
+      ),
+      _ => l10n.sectionInfo(
+        examDurationLabel(l10n, s.timeLimit),
+        l10n.countPoints(s.questions.length),
+      ),
     };
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 6),
@@ -755,7 +750,7 @@ class _SectionSummaryRow extends StatelessWidget {
                       s.kind.germanName,
                       style: textTheme.titleMedium,
                     ),
-                    Text(s.kind.arabicName, style: textTheme.bodySmall),
+                    Text(context.l10n.sectionKind(s.kind), style: textTheme.bodySmall),
                   ],
                 ),
                 Text(detail, style: textTheme.bodyMedium),

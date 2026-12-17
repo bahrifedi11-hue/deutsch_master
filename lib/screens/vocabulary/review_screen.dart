@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
 import '../../data/course.dart';
+import '../../l10n/l10n.dart';
 import '../../models/word.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -57,7 +57,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
     final finished = _index >= cards.length;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('المراجعة اليومية'),
+        title: Text(context.l10n.dailyReview),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(6),
           child: Padding(
@@ -82,10 +82,10 @@ class _ReviewScreenState extends State<ReviewScreen> {
     final textTheme = Theme.of(context).textTheme;
     return StepLayout(
       key: ValueKey('card-$_index'),
-      header: 'بطاقة ${_index + 1} من $total',
+      header: context.l10n.cardOf(_index + 1, total),
       bottom: !_flipped
           ? StepButton(
-              label: 'اقلب البطاقة',
+              label: context.l10n.flipCard,
               onPressed: () => setState(() => _flipped = true),
             )
           : Row(
@@ -104,7 +104,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                       ),
                     ),
                     icon: const Icon(Icons.close),
-                    label: const Text('لم أتذكّر'),
+                    label: Text(context.l10n.forgot),
                   ),
                 ),
                 const SizedBox(width: 12),
@@ -118,7 +118,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                       foregroundColor: AppColors.black,
                     ),
                     icon: const Icon(Icons.check),
-                    label: const Text('تذكّرت'),
+                    label: Text(context.l10n.remembered),
                   ),
                 ),
               ],
@@ -154,8 +154,8 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 const SizedBox(height: 6),
                 MixedText(
                   word.hasPlural
-                      ? 'الجمع: [[${word.pluralDisplay}]]'
-                      : 'لا يُجمع عادةً',
+                      ? context.l10n.wordPlural('[[${word.pluralDisplay}]]')
+                      : context.l10n.wordNoPlural,
                   textAlign: TextAlign.center,
                   style: textTheme.bodyMedium,
                 ),
@@ -182,12 +182,12 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 ),
                 onPressed: () => PronunciationSheet.show(context, word),
                 icon: const Icon(Icons.mic_none),
-                label: const Text('تدرّب على النطق'),
+                label: Text(context.l10n.pronunciationPractice),
               ),
             ] else ...[
               const SizedBox(height: 20),
               Text(
-                'تذكّر المعنى، ثم اقلب البطاقة.',
+                context.l10n.reviewHint,
                 style: textTheme.bodyMedium,
               ),
             ],
@@ -201,9 +201,9 @@ class _ReviewScreenState extends State<ReviewScreen> {
     final textTheme = Theme.of(context).textTheme;
     final mastered = ProgressScope.of(context).masteredCount(widget.level);
     return StepLayout(
-      header: 'انتهت المراجعة',
+      header: context.l10n.reviewFinished,
       bottom: StepButton(
-        label: 'رجوع',
+        label: context.l10n.back,
         onPressed: () => Navigator.of(context).pop(),
       ),
       child: Column(
@@ -213,16 +213,18 @@ class _ReviewScreenState extends State<ReviewScreen> {
           const SizedBox(height: 16),
           Text(
             total == 0
-                ? 'لا بطاقات للمراجعة اليوم.'
-                : 'تذكّرت $_remembered من ${countOf(total, Nouns.word, oblique: true)}.',
+                ? context.l10n.reviewNoCards
+                : context.l10n.reviewSummary(
+                    _remembered,
+                    context.l10n.countWordsOblique(total),
+                  ),
             key: const ValueKey('review-summary'),
             textAlign: TextAlign.center,
             style: textTheme.headlineSmall,
           ),
           const SizedBox(height: 8),
           Text(
-            'مجموع الكلمات المحفوظة: $mastered. الكلمات التي نسيتها تعود '
-            'غداً، والتي تذكّرتها تعود بعد مدة أطول.',
+            context.l10n.reviewMastered(mastered),
             textAlign: TextAlign.center,
             style: textTheme.bodyMedium?.copyWith(height: 1.6),
           ),

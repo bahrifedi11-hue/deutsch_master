@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:deutsch_master/app.dart';
+import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
 import 'package:deutsch_master/services/android_speech.dart';
@@ -124,6 +125,9 @@ FakeSpeaker useFakeSpeakButtons() {
   addTearDown(() => SpeakButton.createSpeaker = TtsSpeaker.new);
   return speaker;
 }
+
+/// نصوص الواجهة بالعربي، للتستات اللي تحسب نص من غير widget.
+final AppLocalizations arL10n = lookupAppLocalizations(const Locale('ar'));
 
 /// اختيارات البداية في التستات: الطالب كمّل البداية (Onboarding) إلا كان
 /// التست يبدّلها.

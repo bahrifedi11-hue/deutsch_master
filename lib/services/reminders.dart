@@ -7,8 +7,12 @@ import '../models/motivation.dart';
 
 /// يجدول التذكيرات على الهاتف.
 abstract class ReminderScheduler {
-  /// يلغي التذكيرات القديمة ويجدول [reminders]. ما يطلبش الإذن.
-  Future<void> schedule(List<PlannedReminder> reminders);
+  /// يلغي التذكيرات القديمة ويجدول [reminders] في [channel] (اسم القناة
+  /// في إعدادات Android، بلغة الشرح). ما يطلبش الإذن.
+  Future<void> schedule(
+    List<PlannedReminder> reminders,
+    ReminderChannel channel,
+  );
 
   /// يطلب إذن الإشعارات (في البداية، بعد ما يختار الطالب وقت الدراسة).
   Future<void> requestPermission();
@@ -22,9 +26,16 @@ class NoReminders implements ReminderScheduler {
   /// قدّاش مرّة تطلب الإذن (للتستات).
   int permissionRequests = 0;
 
+  /// آخر قناة (للتستات).
+  ReminderChannel? lastChannel;
+
   @override
-  Future<void> schedule(List<PlannedReminder> reminders) async {
+  Future<void> schedule(
+    List<PlannedReminder> reminders,
+    ReminderChannel channel,
+  ) async {
     last = reminders;
+    lastChannel = channel;
   }
 
   @override
@@ -39,15 +50,19 @@ class LocalReminders implements ReminderScheduler {
   final _plugin = FlutterLocalNotificationsPlugin();
   bool _ready = false;
 
-  static const _details = NotificationDetails(
-    android: AndroidNotificationDetails(
-      'daily_reminders',
-      'تذكيرات الدراسة',
-      channelDescription: 'تذكير في وقت الدراسة وحين تقترب السلسلة من الانقطاع',
-      importance: Importance.defaultImportance,
-    ),
-    iOS: DarwinNotificationDetails(),
-  );
+  /// معرّف القناة في Android: ما يتبدّلش (الاسم يتبدّل مع اللغة).
+  static const _channelId = 'daily_reminders';
+
+  static NotificationDetails _details(ReminderChannel channel) =>
+      NotificationDetails(
+        android: AndroidNotificationDetails(
+          _channelId,
+          channel.name,
+          channelDescription: channel.description,
+          importance: Importance.defaultImportance,
+        ),
+        iOS: const DarwinNotificationDetails(),
+      );
 
   Future<void> _init() async {
     if (_ready) return;
@@ -86,7 +101,10 @@ class LocalReminders implements ReminderScheduler {
   }
 
   @override
-  Future<void> schedule(List<PlannedReminder> reminders) async {
+  Future<void> schedule(
+    List<PlannedReminder> reminders,
+    ReminderChannel channel,
+  ) async {
     try {
       await _init();
       await _plugin.cancelAll();
@@ -94,7 +112,7 @@ class LocalReminders implements ReminderScheduler {
         await _plugin.zonedSchedule(
           id: r.id,
           scheduledDate: tz.TZDateTime.from(r.at, tz.UTC),
-          notificationDetails: _details,
+          notificationDetails: _details(channel),
           androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
           title: r.title,
           body: r.body,

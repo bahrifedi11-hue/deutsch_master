@@ -4,42 +4,17 @@ library;
 
 import 'exam.dart';
 
-enum StudyGoal {
-  study('الدراسة'),
-  work('العمل'),
-  exam('امتحان لغة'),
-  travel('السفر'),
-  learning('التعلّم فقط');
-
-  const StudyGoal(this.label);
-
-  final String label;
-}
+/// الهدف. الأسماء بلغة الشرح في `ModelLabels` (`lib/l10n/labels.dart`).
+enum StudyGoal { study, work, exam, travel, learning }
 
 /// بلاد الدراسة.
-enum StudyCountry {
-  germany('ألمانيا'),
-  austria('النمسا'),
-  switzerland('سويسرا');
-
-  const StudyCountry(this.label);
-
-  final String label;
-}
+enum StudyCountry { germany, austria, switzerland }
 
 /// الوقت اليومي بالدقائق.
 const dailyMinuteOptions = [10, 20, 30, 60];
 
-/// أيام الأسبوع بالعربي، بـ [DateTime.weekday] (1 = الاثنين).
-const weekdayNames = {
-  1: 'الاثنين',
-  2: 'الثلاثاء',
-  3: 'الأربعاء',
-  4: 'الخميس',
-  5: 'الجمعة',
-  6: 'السبت',
-  7: 'الأحد',
-};
+/// أيام الأسبوع بالترتيب، بـ [DateTime.weekday] (1 = الاثنين).
+const weekdays = [1, 2, 3, 4, 5, 6, 7];
 
 class StudyPlan {
   const StudyPlan({
@@ -90,17 +65,6 @@ class StudyPlan {
   /// `18:30`.
   String get timeLabel =>
       '${hour.toString().padLeft(2, '0')}:${minute.toString().padLeft(2, '0')}';
-
-  /// الهدف بالتفصيل: «الدراسة في النمسا»، «امتحان Goethe».
-  String get goalLabel => switch (goal) {
-    StudyGoal.study when country != null => 'الدراسة في ${country!.label}',
-    StudyGoal.exam when examFormat != null => 'امتحان ${examFormat!.label}',
-    _ => goal.label,
-  };
-
-  /// الأيام بالترتيب وبالعربي.
-  String get daysLabel =>
-      [for (final d in days.toList()..sort()) weekdayNames[d]].join('، ');
 
   Map<String, Object?> toJson() => {
     'goal': goal.name,

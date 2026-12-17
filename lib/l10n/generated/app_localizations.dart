@@ -6,6 +6,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_ar.dart';
+import 'app_localizations_fr.dart';
 
 // ignore_for_file: type=lint
 
@@ -92,7 +93,10 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('ar')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('ar'),
+    Locale('fr'),
+  ];
 
   /// اسم التطبيق (ما يتترجمش).
   ///
@@ -129,6 +133,2726 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'قيد الترجمة (وضع المطوّر)'**
   String get languageInTranslation;
+
+  /// No description provided for @countQuestions.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} أسئلة} =1{سؤال واحد} =2{سؤالان} few{{count} أسئلة} many{{count} سؤالاً} other{{count} سؤال}}'**
+  String countQuestions(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} أسئلة} =1{سؤال واحد} =2{سؤالين} few{{count} أسئلة} many{{count} سؤالاً} other{{count} سؤال}}'**
+  String countQuestionsOblique(int count);
+
+  /// No description provided for @countMinutes.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} دقائق} =1{دقيقة واحدة} =2{دقيقتان} few{{count} دقائق} many{{count} دقيقة} other{{count} دقيقة}}'**
+  String countMinutes(int count);
+
+  /// No description provided for @countSeconds.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} ثوانٍ} =1{ثانية واحدة} =2{ثانيتان} few{{count} ثوانٍ} many{{count} ثانية} other{{count} ثانية}}'**
+  String countSeconds(int count);
+
+  /// No description provided for @countPoints.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} نقاط} =1{نقطة واحدة} =2{نقطتان} few{{count} نقاط} many{{count} نقطة} other{{count} نقطة}}'**
+  String countPoints(int count);
+
+  /// No description provided for @countWords.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} كلمات} =1{كلمة واحدة} =2{كلمتان} few{{count} كلمات} many{{count} كلمة} other{{count} كلمة}}'**
+  String countWords(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} كلمات} =1{كلمة واحدة} =2{كلمتين} few{{count} كلمات} many{{count} كلمة} other{{count} كلمة}}'**
+  String countWordsOblique(int count);
+
+  /// No description provided for @countCards.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} بطاقات} =1{بطاقة واحدة} =2{بطاقتان} few{{count} بطاقات} many{{count} بطاقة} other{{count} بطاقة}}'**
+  String countCards(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} نصوص} =1{نص واحد} =2{نصين} few{{count} نصوص} many{{count} نصاً} other{{count} نص}}'**
+  String countTextsOblique(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} دروس} =1{درس واحد} =2{درسين} few{{count} دروس} many{{count} درساً} other{{count} درس}}'**
+  String countLessonsOblique(int count);
+
+  /// No description provided for @countExercises.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} تمارين} =1{تمرين واحد} =2{تمرينان} few{{count} تمارين} many{{count} تمريناً} other{{count} تمرين}}'**
+  String countExercises(int count);
+
+  /// No description provided for @countAttempts.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} محاولات} =1{محاولة واحدة} =2{محاولتان} few{{count} محاولات} many{{count} محاولة} other{{count} محاولة}}'**
+  String countAttempts(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} محاولات} =1{محاولة واحدة} =2{محاولتين} few{{count} محاولات} many{{count} محاولة} other{{count} محاولة}}'**
+  String countAttemptsOblique(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} أيام} =1{يوم واحد} =2{يومين} few{{count} أيام} many{{count} يوماً} other{{count} يوم}}'**
+  String countDaysOblique(int count);
+
+  /// No description provided for @countWeeks.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} أسابيع} =1{أسبوع واحد} =2{أسبوعان} few{{count} أسابيع} many{{count} أسبوعاً} other{{count} أسبوع}}'**
+  String countWeeks(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} مرات} =1{مرة واحدة} =2{مرتين} few{{count} مرات} many{{count} مرة} other{{count} مرة}}'**
+  String countTimesOblique(int count);
+
+  /// No description provided for @countTasks.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} مهام} =1{مهمة واحدة} =2{مهمتان} few{{count} مهام} many{{count} مهمة} other{{count} مهمة}}'**
+  String countTasks(int count);
+
+  /// No description provided for @countWritingTasks.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} مهام كتابة} =1{مهمة كتابة واحدة} =2{مهمتا كتابة} few{{count} مهام كتابة} many{{count} مهمة كتابة} other{{count} مهمة كتابة}}'**
+  String countWritingTasks(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} امتحانات جاهزة} =1{امتحان جاهز واحد} =2{امتحانين جاهزين} few{{count} امتحانات جاهزة} many{{count} امتحاناً جاهزاً} other{{count} امتحان جاهز}}'**
+  String countReadyExamsOblique(int count);
+
+  /// بعد حرف جرّ ولا مفعول: «سؤالين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} أيام متتالية} =1{يوم متتالٍ واحد} =2{يومين متتاليين} few{{count} أيام متتالية} many{{count} يوماً متتالياً} other{{count} يوم متتالٍ}}'**
+  String countConsecutiveDaysOblique(int count);
+
+  /// الاسم برك بعد العدد (العدد مكتوب وحدو).
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{أيام متتالية} =1{يوم متتالٍ} =2{يومان متتاليان} few{أيام متتالية} many{يوماً متتالياً} other{يوم متتالٍ}}'**
+  String countConsecutiveDaysWord(int count);
+
+  /// No description provided for @countCorrectAnswers.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} إجابات صحيحة} =1{إجابة صحيحة واحدة} =2{إجابتان صحيحتان} few{{count} إجابات صحيحة} many{{count} إجابة صحيحة} other{{count} إجابة صحيحة}}'**
+  String countCorrectAnswers(int count);
+
+  /// No description provided for @navHome.
+  ///
+  /// In ar, this message translates to:
+  /// **'الرئيسية'**
+  String get navHome;
+
+  /// No description provided for @navLearn.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّم'**
+  String get navLearn;
+
+  /// No description provided for @navExams.
+  ///
+  /// In ar, this message translates to:
+  /// **'امتحانات'**
+  String get navExams;
+
+  /// No description provided for @navProfile.
+  ///
+  /// In ar, this message translates to:
+  /// **'حسابي'**
+  String get navProfile;
+
+  /// No description provided for @homeLevelMapTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'خريطة المستويات'**
+  String get homeLevelMapTitle;
+
+  /// No description provided for @homeLevelMapSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'من الصفر حتى C1، خطوة بخطوة'**
+  String get homeLevelMapSubtitle;
+
+  /// No description provided for @speakFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تشغيل الصوت على هذا الهاتف.'**
+  String get speakFailed;
+
+  /// No description provided for @speakListen.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع'**
+  String get speakListen;
+
+  /// No description provided for @locked.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقفل'**
+  String get locked;
+
+  /// No description provided for @levelUnlocksAfterPrevious.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح بعد النجاح في امتحانات المستوى السابق'**
+  String get levelUnlocksAfterPrevious;
+
+  /// No description provided for @aboutTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حول التطبيق'**
+  String get aboutTitle;
+
+  /// No description provided for @aboutOpen.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض'**
+  String get aboutOpen;
+
+  /// «للناطقين بـ…» حسب لغة الشرح.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّم اللغة الألمانية من المستوى A0 إلى C1، للناطقين بالعربية.'**
+  String get aboutDescription;
+
+  /// No description provided for @aboutImagesTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الصور والتراخيص'**
+  String get aboutImagesTitle;
+
+  /// سطر الترخيص: الاسم و© Microsoft Corporation وMIT يقعدو كيف ما هوما.
+  ///
+  /// In ar, this message translates to:
+  /// **'صور المفردات: Fluent Emoji © Microsoft Corporation، بترخيص MIT.'**
+  String get aboutFluentEmojiCredit;
+
+  /// No description provided for @aboutLicenses.
+  ///
+  /// In ar, this message translates to:
+  /// **'نصوص التراخيص'**
+  String get aboutLicenses;
+
+  /// No description provided for @continueTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تابع من حيث توقّفت'**
+  String get continueTitle;
+
+  /// No description provided for @continueExamReady.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت كل دروس المستوى. الامتحان الشامل التالي جاهز:'**
+  String get continueExamReady;
+
+  /// No description provided for @continueStartExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ الامتحان'**
+  String get continueStartExam;
+
+  /// No description provided for @continueAllDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! أكملت جميع الدروس المتاحة، وستُضاف دروس جديدة قريباً.'**
+  String get continueAllDone;
+
+  /// No description provided for @continueReview.
+  ///
+  /// In ar, this message translates to:
+  /// **'مراجعة قبل الامتحان الشامل'**
+  String get continueReview;
+
+  /// No description provided for @continueLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدرس {number}: {title}'**
+  String continueLesson(int number, String title);
+
+  /// {total}: countLessonsOblique.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت {done} من {total}'**
+  String continueProgress(int done, String total);
+
+  /// No description provided for @continueAction.
+  ///
+  /// In ar, this message translates to:
+  /// **'تابع'**
+  String get continueAction;
+
+  /// No description provided for @continueTomorrow.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت درسين جديدين اليوم، وهو الحدّ اليومي. هذا الدرس يُفتح غداً؛ راجع كلماتك في «تعلّم» حتى ذلك الحين.'**
+  String get continueTomorrow;
+
+  /// No description provided for @speechNoPermission.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تسمح باستعمال الميكروفون. افتح إعدادات الهاتف، ثم التطبيقات، ثم هذا التطبيق، ثم الأذونات، واسمح بالميكروفون، ثم حاول مرّة أخرى.'**
+  String get speechNoPermission;
+
+  /// No description provided for @speechNoService.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد على هذا الهاتف خدمة للتعرّف على الكلام. ثبّت تطبيق {google} أو حدّثه من متجر {play}، ثم حاول مرّة أخرى.'**
+  String speechNoService(String google, String play);
+
+  /// No description provided for @speechNoGerman.
+  ///
+  /// In ar, this message translates to:
+  /// **'اللغة الألمانية غير مثبّتة في خدمة التعرّف على الكلام. افتح إعدادات تطبيق {google}، ثم الصوت، وأضف اللغة الألمانية ({deutsch})، ثم حاول مرّة أخرى.'**
+  String speechNoGerman(String google, String deutsch);
+
+  /// No description provided for @speechServiceNoResponse.
+  ///
+  /// In ar, this message translates to:
+  /// **'خدمة التعرّف على الكلام لا تستجيب على هذا الهاتف. تأكّد من أنّ تطبيق {google} مثبّت ومحدّث، ومن اتصالك بالإنترنت، ثم حاول مرّة أخرى.'**
+  String speechServiceNoResponse(String google);
+
+  /// No description provided for @speechNoSound.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يصل أي صوت خلال {wait}. تكلّم بصوت واضح قريباً من الميكروفون، وتأكّد من اتصالك بالإنترنت، ثم حاول مرّة أخرى.'**
+  String speechNoSound(String wait);
+
+  /// No description provided for @speechRetry.
+  ///
+  /// In ar, this message translates to:
+  /// **'حاول مرّة أخرى'**
+  String get speechRetry;
+
+  /// بعد حرف جرّ ولا مفعول: «ثانيتين».
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} ثوانٍ} =1{ثانية واحدة} =2{ثانيتين} few{{count} ثوانٍ} many{{count} ثانية} other{{count} ثانية}}'**
+  String countSecondsOblique(int count);
+
+  /// No description provided for @back.
+  ///
+  /// In ar, this message translates to:
+  /// **'رجوع'**
+  String get back;
+
+  /// No description provided for @save.
+  ///
+  /// In ar, this message translates to:
+  /// **'حفظ'**
+  String get save;
+
+  /// No description provided for @next.
+  ///
+  /// In ar, this message translates to:
+  /// **'التالي'**
+  String get next;
+
+  /// No description provided for @stepOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'{step} من {total}'**
+  String stepOf(int step, int total);
+
+  /// بين عناصر قائمة («الاثنين، الأربعاء»).
+  ///
+  /// In ar, this message translates to:
+  /// **'، '**
+  String get listSeparator;
+
+  /// No description provided for @goalStudy.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدراسة'**
+  String get goalStudy;
+
+  /// No description provided for @goalWork.
+  ///
+  /// In ar, this message translates to:
+  /// **'العمل'**
+  String get goalWork;
+
+  /// No description provided for @goalExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'امتحان لغة'**
+  String get goalExam;
+
+  /// No description provided for @goalTravel.
+  ///
+  /// In ar, this message translates to:
+  /// **'السفر'**
+  String get goalTravel;
+
+  /// No description provided for @goalLearning.
+  ///
+  /// In ar, this message translates to:
+  /// **'التعلّم فقط'**
+  String get goalLearning;
+
+  /// No description provided for @goalStudyIn.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدراسة في {country}'**
+  String goalStudyIn(String country);
+
+  /// No description provided for @goalExamFormat.
+  ///
+  /// In ar, this message translates to:
+  /// **'امتحان {format}'**
+  String goalExamFormat(String format);
+
+  /// No description provided for @countryGermany.
+  ///
+  /// In ar, this message translates to:
+  /// **'ألمانيا'**
+  String get countryGermany;
+
+  /// No description provided for @countryAustria.
+  ///
+  /// In ar, this message translates to:
+  /// **'النمسا'**
+  String get countryAustria;
+
+  /// No description provided for @countrySwitzerland.
+  ///
+  /// In ar, this message translates to:
+  /// **'سويسرا'**
+  String get countrySwitzerland;
+
+  /// No description provided for @weekdayMonday.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاثنين'**
+  String get weekdayMonday;
+
+  /// No description provided for @weekdayTuesday.
+  ///
+  /// In ar, this message translates to:
+  /// **'الثلاثاء'**
+  String get weekdayTuesday;
+
+  /// No description provided for @weekdayWednesday.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأربعاء'**
+  String get weekdayWednesday;
+
+  /// No description provided for @weekdayThursday.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخميس'**
+  String get weekdayThursday;
+
+  /// No description provided for @weekdayFriday.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجمعة'**
+  String get weekdayFriday;
+
+  /// No description provided for @weekdaySaturday.
+  ///
+  /// In ar, this message translates to:
+  /// **'السبت'**
+  String get weekdaySaturday;
+
+  /// No description provided for @weekdaySunday.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأحد'**
+  String get weekdaySunday;
+
+  /// No description provided for @planTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'أهدافي ووقتي'**
+  String get planTitle;
+
+  /// No description provided for @planEmpty.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تحدّد أهدافك بعد.'**
+  String get planEmpty;
+
+  /// No description provided for @planGoalLine.
+  ///
+  /// In ar, this message translates to:
+  /// **'الهدف: {goal}'**
+  String planGoalLine(String goal);
+
+  /// No description provided for @planMinutesLine.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل يوم: {minutes}'**
+  String planMinutesLine(String minutes);
+
+  /// No description provided for @planDaysLine.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأيام: {days}'**
+  String planDaysLine(String days);
+
+  /// No description provided for @planTimeLine.
+  ///
+  /// In ar, this message translates to:
+  /// **'الوقت: {time}'**
+  String planTimeLine(String time);
+
+  /// No description provided for @planEdit.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل'**
+  String get planEdit;
+
+  /// No description provided for @onboardingTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرحباً'**
+  String get onboardingTitle;
+
+  /// No description provided for @onboardingStep.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخطوة {step} من {total}'**
+  String onboardingStep(int step, int total);
+
+  /// No description provided for @placementTestName.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختبار تحديد المستوى'**
+  String get placementTestName;
+
+  /// No description provided for @onboardingStartA0.
+  ///
+  /// In ar, this message translates to:
+  /// **'أبدأ من الصفر ({level})'**
+  String onboardingStartA0(String level);
+
+  /// No description provided for @onboardingWelcomeTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'أهلاً بك في Deutsch Master!'**
+  String get onboardingWelcomeTitle;
+
+  /// No description provided for @onboardingWelcomeBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'تتعلّم الألمانية هنا خطوة بخطوة، من الصفر حتى {level}: دروس قصيرة، ومفردات بالصوت، ونصوص للقراءة، وامتحانات.'**
+  String onboardingWelcomeBody(String level);
+
+  /// No description provided for @onboardingWelcomeNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجب عن أسئلة قليلة حتى نجهّز لك خطّتك.'**
+  String get onboardingWelcomeNote;
+
+  /// No description provided for @onboardingGoalQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'لماذا تتعلّم الألمانية؟'**
+  String get onboardingGoalQuestion;
+
+  /// No description provided for @onboardingMinutesQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'كم دقيقة تريد أن تتعلّم كل يوم؟'**
+  String get onboardingMinutesQuestion;
+
+  /// No description provided for @minutesLight.
+  ///
+  /// In ar, this message translates to:
+  /// **'خفيف'**
+  String get minutesLight;
+
+  /// No description provided for @minutesMedium.
+  ///
+  /// In ar, this message translates to:
+  /// **'متوسّط'**
+  String get minutesMedium;
+
+  /// No description provided for @minutesSerious.
+  ///
+  /// In ar, this message translates to:
+  /// **'جادّ'**
+  String get minutesSerious;
+
+  /// No description provided for @minutesIntense.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكثّف'**
+  String get minutesIntense;
+
+  /// No description provided for @onboardingScheduleQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'متى تتعلّم؟'**
+  String get onboardingScheduleQuestion;
+
+  /// No description provided for @onboardingScheduleNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر أيام الدراسة ووقتها. نذكّرك في هذه الأيام وهذا الوقت.'**
+  String get onboardingScheduleNote;
+
+  /// No description provided for @onboardingPickDay.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر يوماً واحداً على الأقل.'**
+  String get onboardingPickDay;
+
+  /// No description provided for @onboardingStudyTime.
+  ///
+  /// In ar, this message translates to:
+  /// **'وقت الدراسة'**
+  String get onboardingStudyTime;
+
+  /// No description provided for @onboardingStartQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'من أين تبدأ؟'**
+  String get onboardingStartQuestion;
+
+  /// No description provided for @onboardingStartBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'إذا كنت تعرف شيئاً من الألمانية، فاختبار تحديد المستوى ({questions}، نحو {minutes}) يقترح عليك المستوى المناسب. وإذا كنت مبتدئاً، فابدأ من الصفر.'**
+  String onboardingStartBody(String questions, String minutes);
+
+  /// No description provided for @onboardingStartNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكنك تغيير أهدافك ووقتك لاحقاً من «حسابي».'**
+  String get onboardingStartNote;
+
+  /// No description provided for @skillGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'القواعد'**
+  String get skillGrammar;
+
+  /// No description provided for @skillVocabulary.
+  ///
+  /// In ar, this message translates to:
+  /// **'المفردات'**
+  String get skillVocabulary;
+
+  /// No description provided for @skillReading.
+  ///
+  /// In ar, this message translates to:
+  /// **'القراءة'**
+  String get skillReading;
+
+  /// No description provided for @skillListening.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاستماع'**
+  String get skillListening;
+
+  /// No description provided for @badgeFirstLessonTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'أول درس'**
+  String get badgeFirstLessonTitle;
+
+  /// No description provided for @badgeFirstLessonDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت أول درس.'**
+  String get badgeFirstLessonDescription;
+
+  /// No description provided for @badgeStreak7Title.
+  ///
+  /// In ar, this message translates to:
+  /// **'أسبوع متواصل'**
+  String get badgeStreak7Title;
+
+  /// No description provided for @badgeStreak7Description.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت 7 أيام متتالية.'**
+  String get badgeStreak7Description;
+
+  /// No description provided for @badgeStreak30Title.
+  ///
+  /// In ar, this message translates to:
+  /// **'شهر متواصل'**
+  String get badgeStreak30Title;
+
+  /// No description provided for @badgeStreak30Description.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت 30 يوماً متتالية.'**
+  String get badgeStreak30Description;
+
+  /// No description provided for @badgeWords100Title.
+  ///
+  /// In ar, this message translates to:
+  /// **'100 كلمة'**
+  String get badgeWords100Title;
+
+  /// No description provided for @badgeWords100Description.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت 100 كلمة.'**
+  String get badgeWords100Description;
+
+  /// No description provided for @badgeWords500Title.
+  ///
+  /// In ar, this message translates to:
+  /// **'500 كلمة'**
+  String get badgeWords500Title;
+
+  /// No description provided for @badgeWords500Description.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت 500 كلمة.'**
+  String get badgeWords500Description;
+
+  /// No description provided for @badgeFirstReadingTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'أول نص'**
+  String get badgeFirstReadingTitle;
+
+  /// No description provided for @badgeFirstReadingDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'قرأت أول نص ونجحت فيه.'**
+  String get badgeFirstReadingDescription;
+
+  /// No description provided for @badgeLevelTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'مستوى {level}'**
+  String badgeLevelTitle(String level);
+
+  /// No description provided for @badgeLevelDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'نجحت في مستوى {level}.'**
+  String badgeLevelDescription(String level);
+
+  /// No description provided for @reminderStudyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حان وقت الألمانية'**
+  String get reminderStudyTitle;
+
+  /// No description provided for @reminderLaterTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تتعلّم اليوم بعد'**
+  String get reminderLaterTitle;
+
+  /// No description provided for @reminderLaterBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما زال هناك وقت. {waiting}'**
+  String reminderLaterBody(String waiting);
+
+  /// No description provided for @reminderStreakTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سلسلتك في خطر'**
+  String get reminderStreakTitle;
+
+  /// No description provided for @reminderStreakBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت {days}. {waiting} حتى لا تنقطع السلسلة.'**
+  String reminderStreakBody(String days, String waiting);
+
+  /// No description provided for @reminderChannelName.
+  ///
+  /// In ar, this message translates to:
+  /// **'تذكيرات الدراسة'**
+  String get reminderChannelName;
+
+  /// No description provided for @reminderChannelDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'تذكير في وقت الدراسة وحين تقترب السلسلة من الانقطاع'**
+  String get reminderChannelDescription;
+
+  /// No description provided for @waitingLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'ينتظرك درس «{lesson}».'**
+  String waitingLesson(String lesson);
+
+  /// No description provided for @waitingCards.
+  ///
+  /// In ar, this message translates to:
+  /// **'لديك {cards} للمراجعة.'**
+  String waitingCards(String cards);
+
+  /// No description provided for @waitingMistakes.
+  ///
+  /// In ar, this message translates to:
+  /// **'في دفتر الأخطاء {questions} للمراجعة.'**
+  String waitingMistakes(String questions);
+
+  /// No description provided for @waitingAnything.
+  ///
+  /// In ar, this message translates to:
+  /// **'راجع كلماتك أو اقرأ نصاً.'**
+  String get waitingAnything;
+
+  /// No description provided for @streakStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ سلسلتك اليوم'**
+  String get streakStart;
+
+  /// No description provided for @streakKeep.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّم اليوم حتى لا تنقطع'**
+  String get streakKeep;
+
+  /// الجملة تبدا بكلمة من اللغة (موش XP) باش الأرقام يقعدو في بلاصتهم.
+  ///
+  /// In ar, this message translates to:
+  /// **'نقاط XP اليوم من {cap}\nالمجموع: {total}'**
+  String xpToday(int cap, int total);
+
+  /// No description provided for @weeklyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقرير الجمعة'**
+  String get weeklyTitle;
+
+  /// No description provided for @weeklyRange.
+  ///
+  /// In ar, this message translates to:
+  /// **'من {from} إلى {to}'**
+  String weeklyRange(String from, String to);
+
+  /// No description provided for @weeklyEmpty.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يوجد نشاط في هذا الأسبوع. ابدأ اليوم!'**
+  String get weeklyEmpty;
+
+  /// No description provided for @weeklyLessons.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدروس المكتملة'**
+  String get weeklyLessons;
+
+  /// No description provided for @weeklyWords.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكلمات الجديدة'**
+  String get weeklyWords;
+
+  /// No description provided for @weeklyXp.
+  ///
+  /// In ar, this message translates to:
+  /// **'نقاط XP'**
+  String get weeklyXp;
+
+  /// No description provided for @weeklyActiveDays.
+  ///
+  /// In ar, this message translates to:
+  /// **'أيام التعلّم'**
+  String get weeklyActiveDays;
+
+  /// No description provided for @weeklyActiveDaysValue.
+  ///
+  /// In ar, this message translates to:
+  /// **'{days} من {total}'**
+  String weeklyActiveDaysValue(int days, int total);
+
+  /// No description provided for @weeklyWeakest.
+  ///
+  /// In ar, this message translates to:
+  /// **'أضعف مهارة: {skill} ({percent}%)'**
+  String weeklyWeakest(String skill, int percent);
+
+  /// No description provided for @suggestGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدرّب على أخطاء القواعد'**
+  String get suggestGrammar;
+
+  /// No description provided for @suggestVocabulary.
+  ///
+  /// In ar, this message translates to:
+  /// **'راجع بطاقات الكلمات'**
+  String get suggestVocabulary;
+
+  /// No description provided for @suggestReading.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقرأ نصاً'**
+  String get suggestReading;
+
+  /// No description provided for @suggestListening.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدرّب على الاستماع في دفتر الأخطاء'**
+  String get suggestListening;
+
+  /// No description provided for @badgesTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشارات ({earned} من {total})'**
+  String badgesTitle(int earned, int total);
+
+  /// No description provided for @badgeEarnedOn.
+  ///
+  /// In ar, this message translates to:
+  /// **'{description} ({date})'**
+  String badgeEarnedOn(String description, String date);
+
+  /// No description provided for @mistakesTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'دفتر الأخطاء'**
+  String get mistakesTitle;
+
+  /// No description provided for @mistakesNone.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد أخطاء الآن'**
+  String get mistakesNone;
+
+  /// No description provided for @mistakesToReview.
+  ///
+  /// In ar, this message translates to:
+  /// **'{questions} للمراجعة'**
+  String mistakesToReview(String questions);
+
+  /// No description provided for @mistakesEmpty.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد أخطاء الآن. كل سؤال تخطئ فيه يُسجَّل هنا حتى تجيب عنه إجابة صحيحة في يومين مختلفين.'**
+  String get mistakesEmpty;
+
+  /// No description provided for @mistakesRule.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل سؤال يخرج من الدفتر بعد إجابتين صحيحتين في يومين مختلفين.'**
+  String get mistakesRule;
+
+  /// No description provided for @mistakesPractice.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدرّب على الأخطاء ({count})'**
+  String mistakesPractice(int count);
+
+  /// No description provided for @lessonFallback.
+  ///
+  /// In ar, this message translates to:
+  /// **'درس'**
+  String get lessonFallback;
+
+  /// No description provided for @mistakesLessonLine.
+  ///
+  /// In ar, this message translates to:
+  /// **'{questions} · {leaving} في الطريق للخروج'**
+  String mistakesLessonLine(String questions, int leaving);
+
+  /// No description provided for @mistakesPracticeTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمارين الأخطاء'**
+  String get mistakesPracticeTitle;
+
+  /// No description provided for @finished.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهيت'**
+  String get finished;
+
+  /// No description provided for @mistakesBack.
+  ///
+  /// In ar, this message translates to:
+  /// **'رجوع إلى الدفتر'**
+  String get mistakesBack;
+
+  /// No description provided for @mistakesSummary.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجبت إجابة صحيحة عن {correct} من {total}.'**
+  String mistakesSummary(int correct, int total);
+
+  /// No description provided for @mistakesCleared.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأسئلة التي أجبت عنها صحيحاً في يومين مختلفين خرجت من الدفتر.'**
+  String get mistakesCleared;
+
+  /// No description provided for @questionOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'سؤال {number} من {total}'**
+  String questionOf(int number, int total);
+
+  /// No description provided for @levelCounts.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدروس {lessons}/{totalLessons} · الامتحانات {exams}/{totalExams}'**
+  String levelCounts(int lessons, int totalLessons, int exams, int totalExams);
+
+  /// No description provided for @lessonClose.
+  ///
+  /// In ar, this message translates to:
+  /// **'إغلاق الدرس'**
+  String get lessonClose;
+
+  /// No description provided for @lessonNumber.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدرس {number}'**
+  String lessonNumber(int number);
+
+  /// No description provided for @lessonReviewBanner.
+  ///
+  /// In ar, this message translates to:
+  /// **'مراجعة قبل الامتحان الشامل: أعد الشرح والتمارين واختبار القواعد، ثم كلمات الدرس واختبارها.'**
+  String get lessonReviewBanner;
+
+  /// No description provided for @lessonDoneBanner.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتمل الدرس. يمكنك إعادة أي مرحلة للمراجعة.'**
+  String get lessonDoneBanner;
+
+  /// No description provided for @lessonNext.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدرس التالي'**
+  String get lessonNext;
+
+  /// No description provided for @lessonNextTomorrow.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت درسين جديدين اليوم. الدرس التالي يُفتح غداً، وحتى ذلك الحين راجع كلماتك.'**
+  String get lessonNextTomorrow;
+
+  /// No description provided for @quizAfterGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح بعد النجاح في اختبار القواعد'**
+  String get quizAfterGrammar;
+
+  /// No description provided for @quizPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'ناجح'**
+  String get quizPassed;
+
+  /// No description provided for @quizPassedBest.
+  ///
+  /// In ar, this message translates to:
+  /// **'ناجح · أحسن نتيجة {percent}%'**
+  String quizPassedBest(int percent);
+
+  /// No description provided for @attemptsLeft.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحاولات المتبقية: {left} من {total}'**
+  String attemptsLeft(int left, int total);
+
+  /// No description provided for @quizSupportFirst.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحاولات المتبقية: {left} من {total} · أكمل تمارين الدعم أولاً'**
+  String quizSupportFirst(int left, int total);
+
+  /// No description provided for @quizAfterGrammarStudy.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح بعد الشرح والتمارين'**
+  String get quizAfterGrammarStudy;
+
+  /// No description provided for @quizAfterVocabularyStudy.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح بعد كلمات الدرس وتمارينها'**
+  String get quizAfterVocabularyStudy;
+
+  /// No description provided for @quizInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'{questions} · النجاح بـ {percent}% · المحاولات المتبقية: {left} من {total}'**
+  String quizInfo(String questions, int percent, int left, int total);
+
+  /// No description provided for @lessonPartGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'1. القواعد'**
+  String get lessonPartGrammar;
+
+  /// No description provided for @lessonPartVocabulary.
+  ///
+  /// In ar, this message translates to:
+  /// **'2. المفردات ({words})'**
+  String lessonPartVocabulary(String words);
+
+  /// No description provided for @restudyGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'استنفدت المحاولات الثلاث. أعد الشرح والتمارين لتحصل على {attempts} جديدة.'**
+  String restudyGrammar(String attempts);
+
+  /// No description provided for @restudyVocabulary.
+  ///
+  /// In ar, this message translates to:
+  /// **'استنفدت المحاولات الثلاث. أعد كلمات الدرس لتحصل على {attempts} جديدة.'**
+  String restudyVocabulary(String attempts);
+
+  /// No description provided for @stageGrammarStudy.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشرح والتمارين'**
+  String get stageGrammarStudy;
+
+  /// No description provided for @stageVocabularyStudy.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمات الدرس وتمارينها'**
+  String get stageVocabularyStudy;
+
+  /// No description provided for @stageGrammarStudyInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'شرح وأمثلة، ثم {exercises} مع التفسير بعد كل إجابة'**
+  String stageGrammarStudyInfo(String exercises);
+
+  /// No description provided for @stageVocabularyStudyInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكلمات بالصوت والمثال، ثم تمارين مع التفسير'**
+  String get stageVocabularyStudyInfo;
+
+  /// No description provided for @stageSupport.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمارين الدعم'**
+  String get stageSupport;
+
+  /// No description provided for @stageSupportInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'على ما أخطأت فيه، قبل المحاولة التالية'**
+  String get stageSupportInfo;
+
+  /// No description provided for @grammarQuiz.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختبار القواعد'**
+  String get grammarQuiz;
+
+  /// No description provided for @vocabularyQuiz.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختبار المفردات'**
+  String get vocabularyQuiz;
+
+  /// No description provided for @close.
+  ///
+  /// In ar, this message translates to:
+  /// **'إغلاق'**
+  String get close;
+
+  /// No description provided for @quizHeader.
+  ///
+  /// In ar, this message translates to:
+  /// **'{title} · سؤال {number} من {total}'**
+  String quizHeader(String title, int number, int total);
+
+  /// No description provided for @quizStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ الاختبار'**
+  String get quizStart;
+
+  /// No description provided for @quizIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'{questions} بدون تفسير أثناء الاختبار.\nتحتاج إلى {percent}% على الأقل ({needed} من {total}).'**
+  String quizIntro(String questions, int percent, int needed, int total);
+
+  /// No description provided for @backToLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'رجوع إلى الدرس'**
+  String get backToLesson;
+
+  /// No description provided for @quizLessonDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! اكتمل الدرس.'**
+  String get quizLessonDone;
+
+  /// No description provided for @quizGrammarPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! نجحت في القواعد. انتقل الآن إلى مفردات الدرس.'**
+  String get quizGrammarPassed;
+
+  /// No description provided for @quizVocabularyPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! نجحت في المفردات.'**
+  String get quizVocabularyPassed;
+
+  /// No description provided for @quizFailedSupport.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحتاج إلى {percent}% على الأقل. بقيت لك {left} من {attempts}. قبل المحاولة التالية، أكمل تمارين الدعم على ما أخطأت فيه.'**
+  String quizFailedSupport(int percent, int left, String attempts);
+
+  /// No description provided for @quizRestudyGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'استنفدت المحاولات الثلاث. أعد الشرح والتمارين، وستحصل على {attempts} جديدة.'**
+  String quizRestudyGrammar(String attempts);
+
+  /// No description provided for @quizRestudyVocabulary.
+  ///
+  /// In ar, this message translates to:
+  /// **'استنفدت المحاولات الثلاث. أعد كلمات الدرس وتمارينها، وستحصل على {attempts} جديدة.'**
+  String quizRestudyVocabulary(String attempts);
+
+  /// No description provided for @quizRedoLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد الدرس'**
+  String get quizRedoLesson;
+
+  /// No description provided for @quizRedoWords.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد كلمات الدرس'**
+  String get quizRedoWords;
+
+  /// No description provided for @result.
+  ///
+  /// In ar, this message translates to:
+  /// **'النتيجة'**
+  String get result;
+
+  /// No description provided for @correctOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'{correct} من {total}'**
+  String correctOf(String correct, int total);
+
+  /// No description provided for @quizDailyLimit.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت درسين جديدين اليوم، وهو الحدّ اليومي. الدرس التالي يُفتح غداً.'**
+  String get quizDailyLimit;
+
+  /// No description provided for @exerciseOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمرين · {number} من {total}'**
+  String exerciseOf(int number, int total);
+
+  /// No description provided for @studyFinishGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهيت من الشرح والتمارين'**
+  String get studyFinishGrammar;
+
+  /// No description provided for @studyFinishVocabulary.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهيت من كلمات الدرس'**
+  String get studyFinishVocabulary;
+
+  /// No description provided for @supportIntroGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'قبل المحاولة التالية، تدرّب على النقاط التي أخطأت فيها. بعد كل إجابة ستجد شرح القاعدة.'**
+  String get supportIntroGrammar;
+
+  /// No description provided for @supportIntroVocabulary.
+  ///
+  /// In ar, this message translates to:
+  /// **'قبل المحاولة التالية، تدرّب على الكلمات التي أخطأت فيها. بعد كل إجابة ستجد المعنى والقاعدة.'**
+  String get supportIntroVocabulary;
+
+  /// No description provided for @supportOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'دعم · {number} من {total}'**
+  String supportOf(int number, int total);
+
+  /// No description provided for @supportFinish.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهيت من تمارين الدعم'**
+  String get supportFinish;
+
+  /// No description provided for @explanationOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشرح · {number} من {total}'**
+  String explanationOf(int number, int total);
+
+  /// No description provided for @examples.
+  ///
+  /// In ar, this message translates to:
+  /// **'أمثلة'**
+  String get examples;
+
+  /// No description provided for @startExercises.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ التمارين'**
+  String get startExercises;
+
+  /// No description provided for @lessonWords.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمات الدرس · {words}'**
+  String lessonWords(String words);
+
+  /// No description provided for @start.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ'**
+  String get start;
+
+  /// No description provided for @examplesIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقرأ كل جملة بالألمانية، ثم انظر إلى ترجمتها.'**
+  String get examplesIntro;
+
+  /// No description provided for @wordsIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى كل كلمة واقرأ معناها ومثالها. احفظ الأسماء مع أداتها وجمعها.'**
+  String get wordsIntro;
+
+  /// {plural} ألماني بين [[ و]] (MixedText).
+  ///
+  /// In ar, this message translates to:
+  /// **'الجمع: {plural}'**
+  String wordPlural(String plural);
+
+  /// No description provided for @wordNoPlural.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يُجمع عادةً'**
+  String get wordNoPlural;
+
+  /// No description provided for @pronunciationPractice.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدرّب على النطق'**
+  String get pronunciationPractice;
+
+  /// No description provided for @pronunciationHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'النطق: {hint}'**
+  String pronunciationHint(String hint);
+
+  /// No description provided for @check.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحقّق'**
+  String get check;
+
+  /// No description provided for @typeHere.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب هنا'**
+  String get typeHere;
+
+  /// الحروف الألمانية بين [[ و]] (MixedText).
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكنك كتابة {letters} هكذا: {replacements}'**
+  String umlautHint(String letters, String replacements);
+
+  /// No description provided for @fillBlankPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكمل الفراغ:'**
+  String get fillBlankPrompt;
+
+  /// No description provided for @wordOrderPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'رتّب الكلمات لتكوين الجملة:'**
+  String get wordOrderPrompt;
+
+  /// No description provided for @answerCorrect.
+  ///
+  /// In ar, this message translates to:
+  /// **'إجابة صحيحة، أحسنت!'**
+  String get answerCorrect;
+
+  /// No description provided for @answerWrong.
+  ///
+  /// In ar, this message translates to:
+  /// **'إجابة خاطئة'**
+  String get answerWrong;
+
+  /// No description provided for @yourAnswer.
+  ///
+  /// In ar, this message translates to:
+  /// **'إجابتك:'**
+  String get yourAnswer;
+
+  /// No description provided for @correctAnswer.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإجابة الصحيحة:'**
+  String get correctAnswer;
+
+  /// No description provided for @why.
+  ///
+  /// In ar, this message translates to:
+  /// **'لماذا؟'**
+  String get why;
+
+  /// No description provided for @rule.
+  ///
+  /// In ar, this message translates to:
+  /// **'القاعدة'**
+  String get rule;
+
+  /// No description provided for @proceed.
+  ///
+  /// In ar, this message translates to:
+  /// **'متابعة'**
+  String get proceed;
+
+  /// No description provided for @dailyReview.
+  ///
+  /// In ar, this message translates to:
+  /// **'المراجعة اليومية'**
+  String get dailyReview;
+
+  /// No description provided for @cardOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'بطاقة {number} من {total}'**
+  String cardOf(int number, int total);
+
+  /// No description provided for @flipCard.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقلب البطاقة'**
+  String get flipCard;
+
+  /// No description provided for @forgot.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم أتذكّر'**
+  String get forgot;
+
+  /// No description provided for @remembered.
+  ///
+  /// In ar, this message translates to:
+  /// **'تذكّرت'**
+  String get remembered;
+
+  /// No description provided for @reviewHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'تذكّر المعنى، ثم اقلب البطاقة.'**
+  String get reviewHint;
+
+  /// No description provided for @reviewFinished.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهت المراجعة'**
+  String get reviewFinished;
+
+  /// No description provided for @reviewNoCards.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا بطاقات للمراجعة اليوم.'**
+  String get reviewNoCards;
+
+  /// No description provided for @reviewSummary.
+  ///
+  /// In ar, this message translates to:
+  /// **'تذكّرت {remembered} من {words}.'**
+  String reviewSummary(int remembered, String words);
+
+  /// No description provided for @reviewMastered.
+  ///
+  /// In ar, this message translates to:
+  /// **'مجموع الكلمات المحفوظة: {mastered}. الكلمات التي نسيتها تعود غداً، والتي تذكّرتها تعود بعد مدة أطول.'**
+  String reviewMastered(int mastered);
+
+  /// No description provided for @vocabularyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'مفردات {level}'**
+  String vocabularyTitle(String level);
+
+  /// No description provided for @vocabularyMastered.
+  ///
+  /// In ar, this message translates to:
+  /// **'حفظت {mastered} من {words}'**
+  String vocabularyMastered(int mastered, String words);
+
+  /// No description provided for @vocabularyLearned.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت {words} في الدروس. الكلمة تُحسب محفوظة بعد أن تتذكّرها في المراجعة ثلاث مرات متتالية.'**
+  String vocabularyLearned(String words);
+
+  /// No description provided for @noReviewToday.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا مراجعة اليوم'**
+  String get noReviewToday;
+
+  /// No description provided for @dailyReviewCards.
+  ///
+  /// In ar, this message translates to:
+  /// **'المراجعة اليومية · {cards}'**
+  String dailyReviewCards(String cards);
+
+  /// No description provided for @notStudiedYet.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تُدرس بعد'**
+  String get notStudiedYet;
+
+  /// No description provided for @mastered.
+  ///
+  /// In ar, this message translates to:
+  /// **'محفوظة'**
+  String get mastered;
+
+  /// No description provided for @pronunciationListenOnly.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكنك الآن الاستماع إلى الكلمة وتكرارها بصوتك.'**
+  String get pronunciationListenOnly;
+
+  /// No description provided for @pronunciationStepWord.
+  ///
+  /// In ar, this message translates to:
+  /// **'١. استمع إلى الكلمة ثم انطقها.'**
+  String get pronunciationStepWord;
+
+  /// No description provided for @pronunciationStepSentence.
+  ///
+  /// In ar, this message translates to:
+  /// **'٢. استمع إلى جملة المثال ثم انطقها.'**
+  String get pronunciationStepSentence;
+
+  /// No description provided for @pronunciationNothingHeard.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم أسمع شيئاً. اقترب من الميكروفون وحاول مرّة أخرى.'**
+  String get pronunciationNothingHeard;
+
+  /// No description provided for @pronunciationExcellent.
+  ///
+  /// In ar, this message translates to:
+  /// **'ممتاز! النطق {percent}%.'**
+  String pronunciationExcellent(int percent);
+
+  /// No description provided for @pronunciationScore.
+  ///
+  /// In ar, this message translates to:
+  /// **'النطق {percent}%. الكلمات الحمراء خاطئة، والمشطوبة لم تُسمع.'**
+  String pronunciationScore(int percent);
+
+  /// No description provided for @pronunciationHeard.
+  ///
+  /// In ar, this message translates to:
+  /// **'سمعتُ: {heard}'**
+  String pronunciationHeard(String heard);
+
+  /// No description provided for @pronunciationSpeak.
+  ///
+  /// In ar, this message translates to:
+  /// **'انطق'**
+  String get pronunciationSpeak;
+
+  /// No description provided for @pronunciationAgain.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد'**
+  String get pronunciationAgain;
+
+  /// No description provided for @pronunciationToSentence.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى الجملة'**
+  String get pronunciationToSentence;
+
+  /// No description provided for @pronunciationSummary.
+  ///
+  /// In ar, this message translates to:
+  /// **'نطق الكلمة: {word}% · نطق الجملة: {sentence}%'**
+  String pronunciationSummary(int word, int sentence);
+
+  /// No description provided for @pronunciationAllGood.
+  ///
+  /// In ar, this message translates to:
+  /// **'نطق ممتاز!'**
+  String get pronunciationAllGood;
+
+  /// No description provided for @pronunciationTryAgain.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع مرّة أخرى وكرّر بصوت واضح حتى تتحسّن النتيجة.'**
+  String get pronunciationTryAgain;
+
+  /// No description provided for @pronunciationRestart.
+  ///
+  /// In ar, this message translates to:
+  /// **'من جديد'**
+  String get pronunciationRestart;
+
+  /// No description provided for @devModeTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'وضع المطوّر'**
+  String get devModeTitle;
+
+  /// No description provided for @devModeSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'يتجاوز حدّ الدرسين في اليوم ويفتح كل الامتحانات التدريبية.'**
+  String get devModeSubtitle;
+
+  /// No description provided for @devCompleteTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'إكمال كل دروس {level}'**
+  String devCompleteTitle(String level);
+
+  /// No description provided for @devCompleteSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر في نسخة debug فقط، ويُحفظ كتقدّم عادي.'**
+  String get devCompleteSubtitle;
+
+  /// No description provided for @devComplete.
+  ///
+  /// In ar, this message translates to:
+  /// **'إكمال'**
+  String get devComplete;
+
+  /// No description provided for @weekOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأسبوع {week} من {total}'**
+  String weekOf(int week, int total);
+
+  /// No description provided for @weekOver.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأسبوع {week} · المدة المقترحة {weeks}'**
+  String weekOver(int week, String weeks);
+
+  /// No description provided for @dailyLimit.
+  ///
+  /// In ar, this message translates to:
+  /// **'درسان جديدان في اليوم على الأكثر'**
+  String get dailyLimit;
+
+  /// No description provided for @dailyLimitDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'درسان جديدان في اليوم على الأكثر · أكملت اليوم {done}'**
+  String dailyLimitDone(int done);
+
+  /// No description provided for @lessonsComingSoon.
+  ///
+  /// In ar, this message translates to:
+  /// **'دروس هذا المستوى قيد الإعداد، وستُضاف قريباً. ويمكنك الآن التدرّب على امتحانات {level} في تبويب «امتحانات».'**
+  String lessonsComingSoon(String level);
+
+  /// No description provided for @dailyReviewColon.
+  ///
+  /// In ar, this message translates to:
+  /// **'المراجعة اليومية: {cards}'**
+  String dailyReviewColon(String cards);
+
+  /// No description provided for @readingsPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'نجحت في {passed} من {texts}'**
+  String readingsPassed(int passed, String texts);
+
+  /// No description provided for @readingNext.
+  ///
+  /// In ar, this message translates to:
+  /// **'النص التالي: {title}'**
+  String readingNext(String title);
+
+  /// No description provided for @readingsAfterLessons.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُفتح النصوص بعد إكمال الدروس'**
+  String get readingsAfterLessons;
+
+  /// No description provided for @readingNoneNew.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا نص جديد الآن'**
+  String get readingNoneNew;
+
+  /// No description provided for @levelUnlocksAfter.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح بعد النجاح في الامتحانات الشاملة لمستوى {level}'**
+  String levelUnlocksAfter(String level);
+
+  /// No description provided for @levelExamsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الامتحانات الشاملة'**
+  String get levelExamsTitle;
+
+  /// No description provided for @levelPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'المستوى ناجح'**
+  String get levelPassed;
+
+  /// No description provided for @levelExamsLocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقفلة · أكمل الدروس كلها أولاً ({done} / {total})'**
+  String levelExamsLocked(int done, int total);
+
+  /// No description provided for @levelExamsRules.
+  ///
+  /// In ar, this message translates to:
+  /// **'الامتحان ينجح بـ {examPercent}% في المجموع و{sectionPercent}% في كل قسم. المستوى ينجح بالنجاح في كل الامتحانات ومعدّل {averagePercent}% على الأقل. لكل امتحان {attempts}.'**
+  String levelExamsRules(
+    int examPercent,
+    int sectionPercent,
+    int averagePercent,
+    String attempts,
+  );
+
+  /// No description provided for @examsPassedLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'نجحت في'**
+  String get examsPassedLabel;
+
+  /// No description provided for @averageLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'المعدّل'**
+  String get averageLabel;
+
+  /// No description provided for @attemptsLeftLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحاولات المتبقية'**
+  String get attemptsLeftLabel;
+
+  /// No description provided for @comingSoon.
+  ///
+  /// In ar, this message translates to:
+  /// **'قريباً'**
+  String get comingSoon;
+
+  /// No description provided for @examPassedEarlierVersion.
+  ///
+  /// In ar, this message translates to:
+  /// **'ناجح (في نسخة سابقة من التطبيق)'**
+  String get examPassedEarlierVersion;
+
+  /// No description provided for @reviewFirst.
+  ///
+  /// In ar, this message translates to:
+  /// **'راجع أولاً: {lessons}'**
+  String reviewFirst(String lessons);
+
+  /// No description provided for @examReady.
+  ///
+  /// In ar, this message translates to:
+  /// **'جاهز · المحاولات المتبقية {left} من {total}'**
+  String examReady(int left, int total);
+
+  /// No description provided for @examLastAttempt.
+  ///
+  /// In ar, this message translates to:
+  /// **'آخر محاولة {percent}% · المحاولات المتبقية {left} من {total}'**
+  String examLastAttempt(int percent, int left, int total);
+
+  /// No description provided for @lessonReviewNeeded.
+  ///
+  /// In ar, this message translates to:
+  /// **'مراجعة مطلوبة للامتحان الشامل'**
+  String get lessonReviewNeeded;
+
+  /// No description provided for @lessonCompleted.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكتمل'**
+  String get lessonCompleted;
+
+  /// No description provided for @lessonCompletedScore.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكتمل · {percent}%'**
+  String lessonCompletedScore(int percent);
+
+  /// No description provided for @lessonAvailable.
+  ///
+  /// In ar, this message translates to:
+  /// **'متاح'**
+  String get lessonAvailable;
+
+  /// No description provided for @lessonTomorrow.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح غداً · درسان جديدان في اليوم'**
+  String get lessonTomorrow;
+
+  /// No description provided for @lessonLocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقفل · أكمل الدرس السابق'**
+  String get lessonLocked;
+
+  /// No description provided for @readingTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'القراءة {level}'**
+  String readingTitle(String level);
+
+  /// No description provided for @readingIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ({quizPercent}% للنجاح)، ثم اقرأه بصوتك ({aloudPercent}% للنجاح). يُفتح كل نص بعد إكمال الدرس الذي يسبقه.'**
+  String readingIntro(int quizPercent, int aloudPercent);
+
+  /// No description provided for @readingAfterLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح بعد الدرس {number}'**
+  String readingAfterLesson(int number);
+
+  /// No description provided for @readAloudSkipped.
+  ///
+  /// In ar, this message translates to:
+  /// **'القراءة بالصوت: تُجووزت'**
+  String get readAloudSkipped;
+
+  /// No description provided for @readAloudPercent.
+  ///
+  /// In ar, this message translates to:
+  /// **'القراءة بالصوت: {percent}%'**
+  String readAloudPercent(int percent);
+
+  /// No description provided for @readingStatus.
+  ///
+  /// In ar, this message translates to:
+  /// **'الفهم: {quizPercent}% · {aloud}'**
+  String readingStatus(int quizPercent, String aloud);
+
+  /// No description provided for @readingListenRead.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع واقرأ'**
+  String get readingListenRead;
+
+  /// No description provided for @readingToQuiz.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى أسئلة الفهم'**
+  String get readingToQuiz;
+
+  /// No description provided for @readingToAloud.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى القراءة بصوتك'**
+  String get readingToAloud;
+
+  /// No description provided for @tryAgain.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد المحاولة'**
+  String get tryAgain;
+
+  /// No description provided for @readingQuestions.
+  ///
+  /// In ar, this message translates to:
+  /// **'أسئلة الفهم'**
+  String get readingQuestions;
+
+  /// No description provided for @readingText.
+  ///
+  /// In ar, this message translates to:
+  /// **'النص'**
+  String get readingText;
+
+  /// No description provided for @readingAloudHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'بعد أسئلة الفهم تقرأ النص بصوتك. تصل إلى هذه الخطوة عندما تحصل على {percent}% على الأقل.'**
+  String readingAloudHint(int percent);
+
+  /// No description provided for @readingQuizPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! أجبت عن {percent}% من الأسئلة إجابة صحيحة.'**
+  String readingQuizPassed(int percent);
+
+  /// No description provided for @readingQuizFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'نتيجتك {percent}%، وتحتاج إلى {needed}% على الأقل. اقرأ النص مرّة أخرى ثم أعد المحاولة.'**
+  String readingQuizFailed(int percent, int needed);
+
+  /// No description provided for @readingSkipAloud.
+  ///
+  /// In ar, this message translates to:
+  /// **'تجاوز القراءة بالصوت'**
+  String get readingSkipAloud;
+
+  /// No description provided for @readingSkipNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'إذا تجاوزت هذه الخطوة، يُحسب النص بنتيجة أسئلة الفهم.'**
+  String get readingSkipNote;
+
+  /// No description provided for @readingAloudTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقرأ بصوتك'**
+  String get readingAloudTitle;
+
+  /// No description provided for @stop.
+  ///
+  /// In ar, this message translates to:
+  /// **'توقّف'**
+  String get stop;
+
+  /// No description provided for @readingRedoSentence.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد قراءة الجملة'**
+  String get readingRedoSentence;
+
+  /// No description provided for @readingStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ القراءة'**
+  String get readingStart;
+
+  /// No description provided for @finish.
+  ///
+  /// In ar, this message translates to:
+  /// **'إنهاء'**
+  String get finish;
+
+  /// No description provided for @readingAgain.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد القراءة'**
+  String get readingAgain;
+
+  /// {words} بخطّ عريض.
+  ///
+  /// In ar, this message translates to:
+  /// **'قبل النتيجة: هذه الكلمات لم تُسمع في بداية الجملة لأنّ الميكروفون كان يبدأ من جديد. أعد قراءتها: {words}'**
+  String readingRetryWords(String words);
+
+  /// No description provided for @readingSentenceFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تنجح الجملة {number}: قرأت {percent}% من كلماتها قراءة صحيحة، وتحتاج إلى {needed}%. أعد قراءتها من أوّلها، أو تخطَّها فتُحسب خاطئة.'**
+  String readingSentenceFailed(int number, int percent, int needed);
+
+  /// {word} بخطّ عريض.
+  ///
+  /// In ar, this message translates to:
+  /// **'توقّف التسجيل قبل نهاية النص. تابع القراءة من كلمة {word}.'**
+  String readingPaused(String word);
+
+  /// No description provided for @readingListening.
+  ///
+  /// In ar, this message translates to:
+  /// **'أستمع إليك… اقرأ الجملة المظلّلة بصوت واضح. عندما تقرؤها قراءة صحيحة ننتقل إلى الجملة التالية.'**
+  String get readingListening;
+
+  /// No description provided for @readingInstructions.
+  ///
+  /// In ar, this message translates to:
+  /// **'اضغط «{button}» واقرأ النص جملةً جملةً بصوت واضح. تحتاج إلى {percent}% من الكلمات صحيحة.'**
+  String readingInstructions(String button, int percent);
+
+  /// No description provided for @sentenceOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجملة {number} من {total}'**
+  String sentenceOf(int number, int total);
+
+  /// No description provided for @readingSkipSentence.
+  ///
+  /// In ar, this message translates to:
+  /// **'تخطَّ الجملة'**
+  String get readingSkipSentence;
+
+  /// No description provided for @readingAloudPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'ممتاز! قرأت {percent}% من الكلمات قراءة صحيحة.'**
+  String readingAloudPassed(int percent);
+
+  /// No description provided for @readingAloudFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'قرأت {percent}% من الكلمات قراءة صحيحة، وتحتاج إلى {needed}%. الكلمات الملوّنة بالأحمر خاطئة، والمشطوبة لم تُسمع.'**
+  String readingAloudFailed(int percent, int needed);
+
+  /// No description provided for @mistakes.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأخطاء'**
+  String get mistakes;
+
+  /// No description provided for @notHeard.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تُسمع'**
+  String get notHeard;
+
+  /// No description provided for @readingBackToTexts.
+  ///
+  /// In ar, this message translates to:
+  /// **'العودة إلى النصوص'**
+  String get readingBackToTexts;
+
+  /// No description provided for @readingPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'نجحت في هذا النص!'**
+  String get readingPassed;
+
+  /// No description provided for @readingNotPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تنجح في هذا النص بعد.'**
+  String get readingNotPassed;
+
+  /// No description provided for @readingQuizPercent.
+  ///
+  /// In ar, this message translates to:
+  /// **'أسئلة الفهم: {percent}%'**
+  String readingQuizPercent(int percent);
+
+  /// No description provided for @trueOrFalse.
+  ///
+  /// In ar, this message translates to:
+  /// **'صحيح أم خطأ؟'**
+  String get trueOrFalse;
+
+  /// No description provided for @readingSpeakInDialog.
+  ///
+  /// In ar, this message translates to:
+  /// **'تكلّم في نافذة Google'**
+  String get readingSpeakInDialog;
+
+  /// No description provided for @readingNow.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقرأ الآن'**
+  String get readingNow;
+
+  /// No description provided for @readingWait.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتظر…'**
+  String get readingWait;
+
+  /// No description provided for @explainMistakesTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'شرح الأخطاء'**
+  String get explainMistakesTitle;
+
+  /// No description provided for @explainMistakesSoon.
+  ///
+  /// In ar, this message translates to:
+  /// **'قريباً: شرح لكل خطأ في النطق بمساعدة الذكاء الاصطناعي.'**
+  String get explainMistakesSoon;
+
+  /// No description provided for @explainMistakes.
+  ///
+  /// In ar, this message translates to:
+  /// **'اشرح أخطائي'**
+  String get explainMistakes;
+
+  /// No description provided for @sectionGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'القواعد والمفردات'**
+  String get sectionGrammar;
+
+  /// No description provided for @sectionListening.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاستماع'**
+  String get sectionListening;
+
+  /// No description provided for @sectionReading.
+  ///
+  /// In ar, this message translates to:
+  /// **'القراءة'**
+  String get sectionReading;
+
+  /// No description provided for @sectionWriting.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكتابة'**
+  String get sectionWriting;
+
+  /// No description provided for @sectionSpeaking.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحادثة'**
+  String get sectionSpeaking;
+
+  /// {level}: الرمز بين [[ و]] (MixedText).
+  ///
+  /// In ar, this message translates to:
+  /// **'الامتحان الشامل {number} لمستوى {level}'**
+  String levelExamTitle(int number, String level);
+
+  /// «تدريب بصيغة…»، موش «امتحان رسمي». {format}: «[[Goethe A1]]».
+  ///
+  /// In ar, this message translates to:
+  /// **'تدريب بصيغة {format} – امتحان {number}'**
+  String practiceExamTitle(String format, int number);
+
+  /// No description provided for @guidanceExcellent.
+  ///
+  /// In ar, this message translates to:
+  /// **'متفوّق'**
+  String get guidanceExcellent;
+
+  /// No description provided for @guidancePassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'ناجح'**
+  String get guidancePassed;
+
+  /// No description provided for @guidanceAcceptable.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقبول'**
+  String get guidanceAcceptable;
+
+  /// No description provided for @guidanceFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'غير ناجح'**
+  String get guidanceFailed;
+
+  /// No description provided for @durationMinutesSeconds.
+  ///
+  /// In ar, this message translates to:
+  /// **'{minutes} و{seconds}'**
+  String durationMinutesSeconds(String minutes, String seconds);
+
+  /// No description provided for @trueLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'صحيح'**
+  String get trueLabel;
+
+  /// No description provided for @falseLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'خطأ'**
+  String get falseLabel;
+
+  /// No description provided for @playing.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ التشغيل…'**
+  String get playing;
+
+  /// No description provided for @playedTwice.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمعت إليه مرتين'**
+  String get playedTwice;
+
+  /// No description provided for @playsLeft.
+  ///
+  /// In ar, this message translates to:
+  /// **'المتبقي: {left}'**
+  String playsLeft(int left);
+
+  /// No description provided for @writingWordCount.
+  ///
+  /// In ar, this message translates to:
+  /// **'عدد الكلمات: {count} (المطلوب نحو {target})'**
+  String writingWordCount(int count, String target);
+
+  /// No description provided for @examsDisclaimer.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدريبات أصلية على شكل امتحانات اللغة المعروفة. ليست امتحانات رسمية، ولا ترتبط بأي جهة تنظّم الامتحانات.'**
+  String get examsDisclaimer;
+
+  /// No description provided for @devModeExamsSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'يفتح كل الامتحانات ويتجاوز حدّ الدرسين في اليوم. يظهر في نسخة debug فقط، ولا يُحفظ.'**
+  String get devModeExamsSubtitle;
+
+  /// No description provided for @examsPassedOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'نجحت في {passed} من {total}'**
+  String examsPassedOf(int passed, int total);
+
+  /// No description provided for @practiceExamsLocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُفتح بعد النجاح في الامتحان الشامل لمستوى {level} في «تعلّم».'**
+  String practiceExamsLocked(String level);
+
+  /// No description provided for @ready.
+  ///
+  /// In ar, this message translates to:
+  /// **'جاهز'**
+  String get ready;
+
+  /// No description provided for @practiceExamComingSoon.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا التدريب قيد الإعداد، وسيُضاف قريباً.'**
+  String get practiceExamComingSoon;
+
+  /// No description provided for @examHonestyNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا تستعن بمترجم أو بأيّ أداة خارجية: في الامتحان الرسمي ستكون وحدك، والاستعانة بها هنا تخفي عنك نقاط ضعفك وتضرّك يوم الامتحان.'**
+  String get examHonestyNote;
+
+  /// No description provided for @examLeftTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'خرجت من التطبيق أثناء القسم'**
+  String get examLeftTitle;
+
+  /// No description provided for @examLeftMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا تخرج من التطبيق أثناء الامتحان. إذا خرجت مرّة أخرى، يُسلَّم القسم تلقائياً بالإجابات التي أعطيتها.'**
+  String get examLeftMessage;
+
+  /// No description provided for @examSubmittedTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم تسليم القسم'**
+  String get examSubmittedTitle;
+
+  /// No description provided for @examSubmittedMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'خرجت من التطبيق مرّة ثانية، فسُلِّم القسم تلقائياً.'**
+  String get examSubmittedMessage;
+
+  /// No description provided for @ok.
+  ///
+  /// In ar, this message translates to:
+  /// **'حسناً'**
+  String get ok;
+
+  /// No description provided for @examFinishSectionQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'إنهاء القسم؟'**
+  String get examFinishSectionQuestion;
+
+  /// No description provided for @examUnanswered.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تُجب عن {count} من الأسئلة. لن تستطيع الرجوع إلى هذا القسم بعد إنهائه.'**
+  String examUnanswered(int count);
+
+  /// No description provided for @examFinishSection.
+  ///
+  /// In ar, this message translates to:
+  /// **'إنهاء القسم'**
+  String get examFinishSection;
+
+  /// No description provided for @examTimeUp.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهى وقت القسم، وتم تسليمه تلقائياً.'**
+  String get examTimeUp;
+
+  /// No description provided for @cancel.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلغاء'**
+  String get cancel;
+
+  /// No description provided for @examExitQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخروج من التدريب؟'**
+  String get examExitQuestion;
+
+  /// No description provided for @examExitMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'ستفقد إجاباتك في هذه المحاولة.'**
+  String get examExitMessage;
+
+  /// No description provided for @exit.
+  ///
+  /// In ar, this message translates to:
+  /// **'خروج'**
+  String get exit;
+
+  /// No description provided for @examRuleTime.
+  ///
+  /// In ar, this message translates to:
+  /// **'لكل قسم وقت محدّد، وعند انتهائه يُسلَّم القسم تلقائياً.'**
+  String get examRuleTime;
+
+  /// No description provided for @examRuleLeave.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا تخرج من التطبيق أثناء القسم: في المرّة الأولى يظهر لك تنبيه، وفي المرّة الثانية يُسلَّم القسم تلقائياً.'**
+  String get examRuleLeave;
+
+  /// No description provided for @examRuleShuffle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ترتيب الأسئلة والخيارات يتغيّر في كل محاولة.'**
+  String get examRuleShuffle;
+
+  /// No description provided for @examRuleListening.
+  ///
+  /// In ar, this message translates to:
+  /// **'في الاستماع يمكنك تشغيل كل تسجيل مرتين فقط.'**
+  String get examRuleListening;
+
+  /// No description provided for @examRulePassExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'تنجح في هذا الامتحان إذا حصلت على {examPercent}% على الأقل في المجموع و{sectionPercent}% على الأقل في كل قسم.'**
+  String examRulePassExam(int examPercent, int sectionPercent);
+
+  /// No description provided for @examRulePassLevel.
+  ///
+  /// In ar, this message translates to:
+  /// **'تنجح في المستوى إذا نجحت في كل الامتحانات الشاملة بمعدّل {percent}% على الأقل. عندها يُفتح المستوى التالي في «تعلّم» و«امتحانات».'**
+  String examRulePassLevel(int percent);
+
+  /// No description provided for @examRuleAttempts.
+  ///
+  /// In ar, this message translates to:
+  /// **'لكل امتحان {attempts}. بعد {attempts} غير ناجحة تعود إلى الدروس التي أخطأت فيها، ثم تحصل على {attemptsOblique} جديدة.'**
+  String examRuleAttempts(String attempts, String attemptsOblique);
+
+  /// No description provided for @examRulePassPractice.
+  ///
+  /// In ar, this message translates to:
+  /// **'تنجح إذا حصلت على {percent}% على الأقل في كل قسم يُصحَّح.'**
+  String examRulePassPractice(int percent);
+
+  /// No description provided for @examRuleWriting.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.'**
+  String get examRuleWriting;
+
+  /// No description provided for @levelExamHeader.
+  ///
+  /// In ar, this message translates to:
+  /// **'امتحان المستوى'**
+  String get levelExamHeader;
+
+  /// No description provided for @practiceHeader.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدريب غير رسمي'**
+  String get practiceHeader;
+
+  /// No description provided for @practiceStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ التدريب'**
+  String get practiceStart;
+
+  /// No description provided for @levelExamDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'يقيس هذا الامتحان ما تعلّمته في دروس المستوى كلها.'**
+  String get levelExamDescription;
+
+  /// No description provided for @practiceDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدريب أصلي على شكل الامتحان وتوزيع أقسامه. ليس امتحاناً رسمياً، ولا يرتبط بأي جهة تنظّم الامتحانات.'**
+  String get practiceDescription;
+
+  /// No description provided for @examLastResult.
+  ///
+  /// In ar, this message translates to:
+  /// **'آخر نتيجة لك: {percent}% · {status}'**
+  String examLastResult(int percent, String status);
+
+  /// No description provided for @sectionOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'القسم {number} من {total}'**
+  String sectionOf(int number, int total);
+
+  /// No description provided for @showResult.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض النتيجة'**
+  String get showResult;
+
+  /// No description provided for @nextSection.
+  ///
+  /// In ar, this message translates to:
+  /// **'القسم التالي'**
+  String get nextSection;
+
+  /// No description provided for @speakingComingSoon.
+  ///
+  /// In ar, this message translates to:
+  /// **'قسم المحادثة قيد الإعداد، ولا يدخل في النتيجة حالياً.'**
+  String get speakingComingSoon;
+
+  /// No description provided for @startSection.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ القسم'**
+  String get startSection;
+
+  /// No description provided for @sectionInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'{duration} · {count}'**
+  String sectionInfo(String duration, String count);
+
+  /// No description provided for @writingSectionInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'{duration} · {tasks} · بدون تصحيح'**
+  String writingSectionInfo(String duration, String tasks);
+
+  /// No description provided for @listeningIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'اضغط «{button}» لتسمع التسجيل بصوت ألماني. يمكنك سماع كل تسجيل {times} فقط.'**
+  String listeningIntro(String button, String times);
+
+  /// No description provided for @noGermanVoice.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم نجد صوتاً ألمانياً على هاتفك. ثبّت اللغة الألمانية من إعدادات «تحويل النص إلى كلام» في الهاتف ثم ارجع.'**
+  String get noGermanVoice;
+
+  /// No description provided for @writingIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب بالألمانية. يُحفظ نصّك على هاتفك، ولا يُصحَّح حالياً.'**
+  String get writingIntro;
+
+  /// No description provided for @sectionHeader.
+  ///
+  /// In ar, this message translates to:
+  /// **'{section} · القسم {number} من {total}'**
+  String sectionHeader(String section, int number, int total);
+
+  /// No description provided for @examRetry.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد الامتحان'**
+  String get examRetry;
+
+  /// No description provided for @practiceRetry.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد التدريب'**
+  String get practiceRetry;
+
+  /// No description provided for @backToExams.
+  ///
+  /// In ar, this message translates to:
+  /// **'رجوع إلى الامتحانات'**
+  String get backToExams;
+
+  /// No description provided for @levelExamResultRules.
+  ///
+  /// In ar, this message translates to:
+  /// **'النجاح في الامتحان: {examPercent}% على الأقل في المجموع و{sectionPercent}% على الأقل في كل قسم. النجاح في المستوى: النجاح في كل الامتحانات الشاملة، بمعدّل {averagePercent}% على الأقل.'**
+  String levelExamResultRules(
+    int examPercent,
+    int sectionPercent,
+    int averagePercent,
+  );
+
+  /// No description provided for @practiceUnscoredNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكتابة محفوظة على هاتفك ولا تُصحَّح حالياً، والمحادثة قريباً؛ لذلك لا تدخلان في المجموع.'**
+  String get practiceUnscoredNote;
+
+  /// No description provided for @savedUnscored.
+  ///
+  /// In ar, this message translates to:
+  /// **'محفوظة\nبدون تصحيح'**
+  String get savedUnscored;
+
+  /// No description provided for @notPassedYet.
+  ///
+  /// In ar, this message translates to:
+  /// **'غير ناجح بعد'**
+  String get notPassedYet;
+
+  /// No description provided for @practicePassedNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'حصلت على {percent}% أو أكثر في كل قسم.'**
+  String practicePassedNote(int percent);
+
+  /// No description provided for @practiceFailedNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحتاج إلى {percent}% على الأقل في كل قسم للنجاح.'**
+  String practiceFailedNote(int percent);
+
+  /// No description provided for @guidanceExcellentMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'نتيجة ممتازة! أتقنت محتوى هذا الامتحان.'**
+  String get guidanceExcellentMessage;
+
+  /// No description provided for @guidancePassedMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! نجحت في هذا الامتحان.'**
+  String get guidancePassedMessage;
+
+  /// No description provided for @guidanceAcceptableMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'نجحت في هذا الامتحان، لكن نتيجتك تحت المعدّل المطلوب ({percent}%). يمكنك إعادته لرفع معدّلك.'**
+  String guidanceAcceptableMessage(int percent);
+
+  /// No description provided for @guidanceReviewMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'استنفدت المحاولات الثلاث. راجع هذه الدروس (الشرح والتمارين والاختبارين)، ثم تحصل على {attempts} جديدة:'**
+  String guidanceReviewMessage(String attempts);
+
+  /// No description provided for @guidanceFailedMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحتاج إلى {examPercent}% على الأقل في المجموع و{sectionPercent}% في كل قسم. بقيت لك {left} من {attempts}.'**
+  String guidanceFailedMessage(
+    int examPercent,
+    int sectionPercent,
+    int left,
+    String attempts,
+  );
+
+  /// No description provided for @nextLevelUnlocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'نجحت في مستوى {level}! فُتح مستوى {next} في «تعلّم»، وفُتحت امتحاناته التدريبية في «امتحانات».'**
+  String nextLevelUnlocked(String level, String next);
+
+  /// No description provided for @levelStanding.
+  ///
+  /// In ar, this message translates to:
+  /// **'في مستوى {level}: نجحت في {passed} من {exams}، والمعدّل {average}% (المطلوب {required}%).'**
+  String levelStanding(
+    String level,
+    int passed,
+    String exams,
+    int average,
+    int required,
+  );
+
+  /// No description provided for @total.
+  ///
+  /// In ar, this message translates to:
+  /// **'المجموع'**
+  String get total;
+
+  /// No description provided for @placementNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'تبدأ الآن من {level}.'**
+  String placementNote(String level);
+
+  /// No description provided for @placementNoteWithReview.
+  ///
+  /// In ar, this message translates to:
+  /// **'تبدأ الآن من {level}. المستويات التي قبله مفتوحة للمراجعة متى شئت.'**
+  String placementNoteWithReview(String level);
+
+  /// No description provided for @placementAppBar.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحديد المستوى'**
+  String get placementAppBar;
+
+  /// No description provided for @placementTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختبار تحديد المستوى'**
+  String get placementTitle;
+
+  /// No description provided for @placementStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ الاختبار'**
+  String get placementStart;
+
+  /// No description provided for @placementRetake.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد الاختبار'**
+  String get placementRetake;
+
+  /// No description provided for @placementSkip.
+  ///
+  /// In ar, this message translates to:
+  /// **'أتخطّى الاختبار وأبدأ من {level}'**
+  String placementSkip(String level);
+
+  /// No description provided for @placementIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل تعرف شيئاً من الألمانية؟ أجب عن {questions} في القواعد والمفردات والقراءة والاستماع (نحو 20 دقيقة).'**
+  String placementIntro(String questions);
+
+  /// No description provided for @placementAdaptive.
+  ///
+  /// In ar, this message translates to:
+  /// **'يبدأ الاختبار من مستوى {level}: إذا أجبت إجابة صحيحة صارت الأسئلة أصعب، وإذا أخطأت صارت أسهل. لا تظهر الإجابات الصحيحة أثناء الاختبار.'**
+  String placementAdaptive(String level);
+
+  /// No description provided for @placementOutcome.
+  ///
+  /// In ar, this message translates to:
+  /// **'في النهاية تعرف مستواك وتبدأ منه. المستويات التي قبله تبقى مفتوحة للمراجعة، لكن دروسها لا تُحسب مكتملة. يمكنك إعادة الاختبار مرّة كل {days}.'**
+  String placementOutcome(String days);
+
+  /// No description provided for @placementHonesty.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجب وحدك ومن غير مساعدة، حتى يكون المستوى مناسباً لك.'**
+  String get placementHonesty;
+
+  /// No description provided for @placementQuestionHeader.
+  ///
+  /// In ar, this message translates to:
+  /// **'السؤال {number} من {total} · {skill}'**
+  String placementQuestionHeader(int number, int total, String skill);
+
+  /// No description provided for @placementPlaysLeft.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكنك الاستماع مرّتين ({left} متبقية).'**
+  String placementPlaysLeft(int left);
+
+  /// No description provided for @placementStartLearning.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ التعلّم'**
+  String get placementStartLearning;
+
+  /// No description provided for @placementYourLevel.
+  ///
+  /// In ar, this message translates to:
+  /// **'مستواك {level}'**
+  String placementYourLevel(String level);
+
+  /// No description provided for @placementPercent.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجبت إجابة صحيحة عن {percent}% من الأسئلة.'**
+  String placementPercent(int percent);
+
+  /// No description provided for @placementOfferTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل تعرف شيئاً من الألمانية؟'**
+  String get placementOfferTitle;
+
+  /// No description provided for @placementOfferBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختبار تحديد المستوى يقترح عليك المستوى المناسب لتبدأ منه.'**
+  String get placementOfferBody;
+
+  /// No description provided for @placementStartFrom.
+  ///
+  /// In ar, this message translates to:
+  /// **'أبدأ من {level}'**
+  String placementStartFrom(String level);
+
+  /// No description provided for @placementNotTaken.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تجرّب الاختبار بعد.'**
+  String get placementNotTaken;
+
+  /// No description provided for @placementLastResult.
+  ///
+  /// In ar, this message translates to:
+  /// **'آخر نتيجة: {level} ({percent}%) في {date}'**
+  String placementLastResult(String level, int percent, String date);
+
+  /// No description provided for @placementRetakeFrom.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكنك إعادة الاختبار ابتداءً من {date}.'**
+  String placementRetakeFrom(String date);
 }
 
 class _AppLocalizationsDelegate
@@ -142,7 +2866,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['ar'].contains(locale.languageCode);
+      <String>['ar', 'fr'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -153,6 +2877,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
   switch (locale.languageCode) {
     case 'ar':
       return AppLocalizationsAr();
+    case 'fr':
+      return AppLocalizationsFr();
   }
 
   throw FlutterError(

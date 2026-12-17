@@ -1,3 +1,4 @@
+import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/services/reminders.dart';
@@ -122,6 +123,41 @@ void main() {
       // يتسكّر بعد الاختيار.
       expect(find.text('بأيّ لغة تريد الشرح؟'), findsNothing);
       expect(progress.languageChosen, isTrue);
+    });
+
+    testWidgets('الاتجاه يتبع اللغة: الفرنسية LTR في كل التبويبات', (
+      tester,
+    ) async {
+      final progress = await pumpApp(tester);
+      final shell = find.byType(Scaffold).first;
+      expect(Directionality.of(tester.element(shell)), TextDirection.rtl);
+
+      // الفرنسية مازالت ما كملتش: تتختار في وضع المطوّر برك.
+      progress.developerMode = true;
+      progress.setLanguage(AppLanguage.french);
+      await tester.pumpAndSettle();
+      expect(progress.language, AppLanguage.french);
+
+      final fr = lookupAppLocalizations(const Locale('fr'));
+      for (final tab in [fr.navLearn, fr.navExams, fr.navProfile, fr.navHome]) {
+        await tester.tap(find.text(tab).last);
+        await tester.pumpAndSettle();
+        expect(
+          Directionality.of(tester.element(find.byType(Scaffold).first)),
+          TextDirection.ltr,
+          reason: tab,
+        );
+        // ما فماش overflow ولا غلطة في البناء بالاتجاه الآخر.
+        expect(tester.takeException(), isNull, reason: tab);
+      }
+
+      // كي يتطفى وضع المطوّر ترجع العربية.
+      progress.developerMode = false;
+      await tester.pumpAndSettle();
+      expect(
+        Directionality.of(tester.element(find.byType(Scaffold).first)),
+        TextDirection.rtl,
+      );
     });
   });
 }

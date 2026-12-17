@@ -5,6 +5,7 @@ library;
 
 import 'dart:math';
 
+import '../l10n/generated/app_localizations.dart';
 import 'day.dart';
 import 'exam.dart';
 
@@ -23,16 +24,16 @@ const placementMinAnswers = 3;
 /// المستوى اللي يبدا منو الاختبار.
 const placementStartLevel = 'A1';
 
+/// الاسم بلغة الشرح في `ExamLabels.placementSkill`.
 enum PlacementSkill {
-  grammatik('Grammatik', 'القواعد'),
-  wortschatz('Wortschatz', 'المفردات'),
-  lesen('Lesen', 'القراءة'),
-  hoeren('Hören', 'الاستماع');
+  grammatik('Grammatik'),
+  wortschatz('Wortschatz'),
+  lesen('Lesen'),
+  hoeren('Hören');
 
-  const PlacementSkill(this.germanName, this.arabicName);
+  const PlacementSkill(this.germanName);
 
   final String germanName;
-  final String arabicName;
 }
 
 /// سؤال في الاختبار، مأخوذ من محتوى مستوى موجود.
@@ -216,10 +217,13 @@ PlacementResult placementResult(
 
 /// الجملة تحت النتيجة. المستويات اللي قبل [levelCode] تتذكر كان فمّا منها
 /// برك ([levelCodes] بترتيب الكورس): في أول مستوى (A0) ما فمّا شي قبلو.
-String placementResultNote(String levelCode, List<String> levelCodes) {
-  final start = 'تبدأ الآن من \u2066$levelCode\u2069.';
-  final index = levelCodes.indexOf(levelCode);
-  return index > 0
-      ? '$start المستويات التي قبله مفتوحة للمراجعة متى شئت.'
-      : start;
+String placementResultNote(
+  AppLocalizations l10n,
+  String levelCode,
+  List<String> levelCodes,
+) {
+  final level = '\u2066$levelCode\u2069';
+  return levelCodes.indexOf(levelCode) > 0
+      ? l10n.placementNoteWithReview(level)
+      : l10n.placementNote(level);
 }

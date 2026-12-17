@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:deutsch_master/l10n/l10n.dart';
+import 'package:deutsch_master/models/app_language.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -57,6 +58,38 @@ void main() {
             key,
       ];
       expect(missing, isEmpty);
+    });
+
+    test('كل لغة شرح عندها ملف ARB، والمتاحة مترجمة كاملة', () {
+      Set<String> keys(String code) {
+        final file = File('lib/l10n/arb/app_$code.arb');
+        expect(file.existsSync(), isTrue, reason: file.path);
+        final arb = jsonDecode(file.readAsStringSync()) as Map<String, Object?>;
+        return {
+          for (final k in arb.keys)
+            if (!k.startsWith('@')) k,
+        };
+      }
+
+      final template = keys('ar');
+      for (final language in AppLanguage.values) {
+        final translated = keys(language.code);
+        expect(
+          AppLocalizations.supportedLocales,
+          contains(language.locale),
+          reason: language.code,
+        );
+        // نص زايد ما عندوش أصل في العربي: غلطة في الاسم.
+        expect(translated.difference(template), isEmpty, reason: language.code);
+        // اللغة ما تتفتحش للطلبة قبل ما تكمل ترجمتها (الناقص يرجع للعربي).
+        if (language.available) {
+          expect(
+            template.difference(translated),
+            isEmpty,
+            reason: '${language.code} متاحة وترجمتها ناقصة',
+          );
+        }
+      }
     });
   });
 }

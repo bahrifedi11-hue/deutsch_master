@@ -44,8 +44,4 @@ class Level {
   bool get awaitingExams =>
       totalLessons > 0 && completedLessons == totalLessons && !isPassed;
 
-  /// «الدروس 35/35 · الامتحانات 3/10».
-  String get countsLabel =>
-      'الدروس $completedLessons/$totalLessons · '
-      'الامتحانات $passedExams/$totalExams';
 }

@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
 import '../../data/lesson_exercises.dart';
+import '../../l10n/l10n.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
 import '../../services/screen_guard.dart';
@@ -29,6 +29,7 @@ class LessonScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     final progress = ProgressScope.of(context);
     final review = progress.needsReview(lesson);
     final done = progress.isCompleted(lesson) && !review;
@@ -40,7 +41,7 @@ class LessonScreen extends StatelessWidget {
         appBar: AppBar(
           leading: IconButton(
             icon: const Icon(Icons.close),
-            tooltip: 'إغلاق الدرس',
+            tooltip: l10n.lessonClose,
             onPressed: () => Navigator.of(context).pop(),
           ),
           title: Text(lesson.titleArabic),
@@ -55,7 +56,7 @@ class LessonScreen extends StatelessWidget {
           ),
           children: [
             Text(
-              'الدرس ${progress.lessonNumber(lesson)}',
+              l10n.lessonNumber(progress.lessonNumber(lesson)),
               style: textTheme.bodySmall,
             ),
             Text(lesson.titleArabic, style: textTheme.headlineSmall),
@@ -65,22 +66,20 @@ class LessonScreen extends StatelessWidget {
             ),
             const SizedBox(height: 16),
             if (review)
-              const _Banner(
-                key: ValueKey('lesson-review-banner'),
+              _Banner(
+                key: const ValueKey('lesson-review-banner'),
                 icon: Icons.replay,
                 color: AppColors.reward,
                 background: AppColors.goldSoft,
-                text:
-                    'مراجعة قبل الامتحان الشامل: أعد الشرح والتمارين واختبار '
-                    'القواعد، ثم كلمات الدرس واختبارها.',
+                text: l10n.lessonReviewBanner,
               ),
             if (done) ...[
-              const _Banner(
-                key: ValueKey('lesson-done-banner'),
+              _Banner(
+                key: const ValueKey('lesson-done-banner'),
                 icon: Icons.check_circle,
                 color: AppColors.done,
                 background: AppColors.doneSoft,
-                text: 'اكتمل الدرس. يمكنك إعادة أي مرحلة للمراجعة.',
+                text: l10n.lessonDoneBanner,
               ),
               if (nextStatus == LessonStatus.unlocked) ...[
                 FilledButton(
@@ -93,17 +92,15 @@ class LessonScreen extends StatelessWidget {
                   style: FilledButton.styleFrom(
                     minimumSize: const Size.fromHeight(48),
                   ),
-                  child: const Text('الدرس التالي'),
+                  child: Text(l10n.lessonNext),
                 ),
                 const SizedBox(height: 12),
               ] else if (nextStatus == LessonStatus.tomorrow)
-                const _Banner(
+                _Banner(
                   icon: Icons.bedtime_outlined,
                   color: AppColors.locked,
                   background: AppColors.lockedSurface,
-                  text:
-                      'أكملت درسين جديدين اليوم. الدرس التالي يُفتح غداً، '
-                      'وحتى ذلك الحين راجع كلماتك.',
+                  text: l10n.lessonNextTomorrow,
                 ),
             ],
             for (final part in LessonPart.values)
@@ -165,6 +162,7 @@ class _PartCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     final track = progress.track(lesson, part);
     final grammar = part == LessonPart.grammar;
     // المفردات تتفتح بعد النجاح في القواعد.
@@ -174,25 +172,26 @@ class _PartCard extends StatelessWidget {
 
     final String quizLabel;
     if (!open) {
-      quizLabel = 'يُفتح بعد النجاح في اختبار القواعد';
+      quizLabel = l10n.quizAfterGrammar;
     } else if (track.passed) {
       quizLabel = track.bestPercent == null
-          ? 'ناجح'
-          : 'ناجح · أحسن نتيجة ${track.bestPercent}%';
+          ? l10n.quizPassed
+          : l10n.quizPassedBest(track.bestPercent!);
     } else if (track.mustRestudy) {
-      quizLabel = 'المحاولات المتبقية: 0 من $maxAttempts';
+      quizLabel = l10n.attemptsLeft(0, maxAttempts);
     } else if (track.supportPending) {
-      quizLabel =
-          'المحاولات المتبقية: ${track.attemptsLeft} من $maxAttempts · أكمل '
-          'تمارين الدعم أولاً';
+      quizLabel = l10n.quizSupportFirst(track.attemptsLeft, maxAttempts);
     } else if (!track.studied) {
       quizLabel = grammar
-          ? 'يُفتح بعد الشرح والتمارين'
-          : 'يُفتح بعد كلمات الدرس وتمارينها';
+          ? l10n.quizAfterGrammarStudy
+          : l10n.quizAfterVocabularyStudy;
     } else {
-      quizLabel =
-          '${countOf(quizCount, Nouns.question)} · النجاح بـ ${part.passPercent}% · المحاولات '
-          'المتبقية: ${track.attemptsLeft} من $maxAttempts';
+      quizLabel = l10n.quizInfo(
+        l10n.countQuestions(quizCount),
+        part.passPercent,
+        track.attemptsLeft,
+        maxAttempts,
+      );
     }
 
     return Padding(
@@ -202,8 +201,10 @@ class _PartCard extends StatelessWidget {
         children: [
           Text(
             grammar
-                ? '1. القواعد'
-                : '2. المفردات (${countOf(lesson.words.length, Nouns.word)})',
+                ? l10n.lessonPartGrammar
+                : l10n.lessonPartVocabulary(
+                    l10n.countWords(lesson.words.length),
+                  ),
             style: textTheme.titleLarge?.copyWith(
               color: open ? null : AppColors.locked,
             ),
@@ -216,19 +217,22 @@ class _PartCard extends StatelessWidget {
               color: AppColors.wrong,
               background: AppColors.wrongSoft,
               text: grammar
-                  ? 'استنفدت المحاولات الثلاث. أعد الشرح والتمارين لتحصل على '
-                        '${countOf(maxAttempts, Nouns.attempt, oblique: true)} جديدة.'
-                  : 'استنفدت المحاولات الثلاث. أعد كلمات الدرس لتحصل على '
-                        '${countOf(maxAttempts, Nouns.attempt, oblique: true)} جديدة.',
+                  ? l10n.restudyGrammar(l10n.countAttemptsOblique(maxAttempts))
+                  : l10n.restudyVocabulary(
+                      l10n.countAttemptsOblique(maxAttempts),
+                    ),
             ),
           _StageTile(
             key: ValueKey('stage-$name-study'),
             icon: grammar ? Icons.menu_book_outlined : Icons.translate,
-            title: grammar ? 'الشرح والتمارين' : 'كلمات الدرس وتمارينها',
+            title: grammar
+                ? l10n.stageGrammarStudy
+                : l10n.stageVocabularyStudy,
             subtitle: grammar
-                ? 'شرح وأمثلة، ثم ${countOf(lesson.exercises.length, Nouns.exercise)} مع '
-                      'التفسير بعد كل إجابة'
-                : 'الكلمات بالصوت والمثال، ثم تمارين مع التفسير',
+                ? l10n.stageGrammarStudyInfo(
+                    l10n.countExercises(lesson.exercises.length),
+                  )
+                : l10n.stageVocabularyStudyInfo,
             done: track.studied || track.passed,
             onTap: open
                 ? () => StudyScreen.openStudy(context, lesson, part)
@@ -238,15 +242,15 @@ class _PartCard extends StatelessWidget {
             _StageTile(
               key: ValueKey('stage-$name-support'),
               icon: Icons.fitness_center,
-              title: 'تمارين الدعم',
-              subtitle: 'على ما أخطأت فيه، قبل المحاولة التالية',
+              title: l10n.stageSupport,
+              subtitle: l10n.stageSupportInfo,
               highlight: true,
               onTap: () => StudyScreen.openSupport(context, lesson, part),
             ),
           _StageTile(
             key: ValueKey('stage-$name-quiz'),
             icon: Icons.quiz_outlined,
-            title: grammar ? 'اختبار القواعد' : 'اختبار المفردات',
+            title: grammar ? l10n.grammarQuiz : l10n.vocabularyQuiz,
             subtitle: quizLabel,
             done: track.passed,
             highlight: open && track.canTakeQuiz && !track.passed,

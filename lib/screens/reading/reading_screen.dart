@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/l10n.dart';
 import '../../models/reading.dart';
 import '../../services/android_speech.dart';
 import '../../services/mistake_explainer.dart';
@@ -316,10 +317,10 @@ class _ReadingScreenState extends State<ReadingScreen> {
   Widget _buildRead(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     return StepLayout(
-      header: 'استمع واقرأ',
+      header: context.l10n.readingListenRead,
       bottom: StepButton(
         key: const ValueKey('reading-to-quiz'),
-        label: 'إلى أسئلة الفهم',
+        label: context.l10n.readingToQuiz,
         onPressed: () => setState(() => _step = _Step.quiz),
       ),
       child: Column(
@@ -348,32 +349,32 @@ class _ReadingScreenState extends State<ReadingScreen> {
     if (!_checked) {
       bottom = StepButton(
         key: const ValueKey('reading-check'),
-        label: 'تحقّق',
+        label: context.l10n.check,
         onPressed: allAnswered ? _checkQuiz : null,
       );
     } else if (passed) {
       bottom = StepButton(
         key: const ValueKey('reading-to-aloud'),
-        label: 'إلى القراءة بصوتك',
+        label: context.l10n.readingToAloud,
         onPressed: _openAloud,
       );
     } else {
       bottom = StepButton(
         key: const ValueKey('reading-retry-quiz'),
-        label: 'أعد المحاولة',
+        label: context.l10n.tryAgain,
         onPressed: _retryQuiz,
       );
     }
 
     return StepLayout(
-      header: 'أسئلة الفهم',
+      header: context.l10n.readingQuestions,
       bottom: bottom,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           ExpansionTile(
             tilePadding: EdgeInsets.zero,
-            title: const Text('النص'),
+            title: Text(context.l10n.readingText),
             children: [_passageText(context), const SizedBox(height: 12)],
           ),
           for (var i = 0; i < questions.length; i++) ...[
@@ -397,8 +398,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
-                    'بعد أسئلة الفهم تقرأ النص بصوتك. تصل إلى هذه الخطوة '
-                    'عندما تحصل على $readingQuizPassPercent% على الأقل.',
+                    context.l10n.readingAloudHint(readingQuizPassPercent),
                     style: Theme.of(context).textTheme.bodyMedium,
                   ),
                 ),
@@ -411,10 +411,11 @@ class _ReadingScreenState extends State<ReadingScreen> {
               good: passed,
               textKey: const ValueKey('reading-quiz-result'),
               text: passed
-                  ? 'أحسنت! أجبت عن $_quizPercent% من الأسئلة إجابة صحيحة.'
-                  : 'نتيجتك $_quizPercent%، وتحتاج إلى '
-                        '$readingQuizPassPercent% على الأقل. اقرأ النص مرّة '
-                        'أخرى ثم أعد المحاولة.',
+                  ? context.l10n.readingQuizPassed(_quizPercent)
+                  : context.l10n.readingQuizFailed(
+                      _quizPercent,
+                      readingQuizPassPercent,
+                    ),
             ),
         ],
       ),
@@ -432,24 +433,24 @@ class _ReadingScreenState extends State<ReadingScreen> {
 
     final skip = StepButton(
       key: const ValueKey('reading-skip-aloud'),
-      label: 'تجاوز القراءة بالصوت',
+      label: context.l10n.readingSkipAloud,
       onPressed: () => _finish(skipped: true),
     );
     final skipNote = Text(
-      'إذا تجاوزت هذه الخطوة، يُحسب النص بنتيجة أسئلة الفهم.',
+      context.l10n.readingSkipNote,
       style: textTheme.bodySmall,
     );
 
     if (status != SpeechStatus.ready) {
       return StepLayout(
-        header: 'اقرأ بصوتك',
+        header: context.l10n.readingAloudTitle,
         bottom: skip,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             SpeechProblemCard(
               key: const ValueKey('reading-stt-unavailable'),
-              text: speechProblemText(status),
+              text: speechProblemText(context.l10n, status),
               onRetry: _initSpeech,
             ),
             const SizedBox(height: 12),
@@ -461,14 +462,14 @@ class _ReadingScreenState extends State<ReadingScreen> {
 
     if (_noResponse) {
       return StepLayout(
-        header: 'اقرأ بصوتك',
+        header: context.l10n.readingAloudTitle,
         bottom: skip,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             SpeechProblemCard(
               key: const ValueKey('reading-no-response'),
-              text: speechNoResponseText,
+              text: speechNoResponseText(context.l10n),
               onRetry: _startListening,
             ),
             const SizedBox(height: 12),
@@ -487,7 +488,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
     } else if (_listening) {
       bottom = StepButton(
         key: const ValueKey('reading-stop'),
-        label: 'توقّف',
+        label: context.l10n.stop,
         icon: Icons.stop,
         onPressed: _stopListening,
       );
@@ -495,35 +496,35 @@ class _ReadingScreenState extends State<ReadingScreen> {
       bottom = StepButton(
         key: const ValueKey('reading-resume'),
         label: reading?.failure != null
-            ? 'أعد قراءة الجملة'
-            : 'تابع من حيث توقّفت',
+            ? context.l10n.readingRedoSentence
+            : context.l10n.continueTitle,
         icon: Icons.mic,
         onPressed: _resume,
       );
     } else if (aloud == null) {
       bottom = StepButton(
         key: const ValueKey('reading-start'),
-        label: 'ابدأ القراءة',
+        label: context.l10n.readingStart,
         icon: Icons.mic,
         onPressed: _startListening,
       );
     } else if (passed) {
       bottom = StepButton(
         key: const ValueKey('reading-finish'),
-        label: 'إنهاء',
+        label: context.l10n.finish,
         onPressed: _finish,
       );
     } else {
       bottom = StepButton(
         key: const ValueKey('reading-retry-aloud'),
-        label: 'أعد القراءة',
+        label: context.l10n.readingAgain,
         icon: Icons.mic,
         onPressed: _startListening,
       );
     }
 
     return StepLayout(
-      header: 'اقرأ بصوتك',
+      header: context.l10n.readingAloudTitle,
       bottom: bottom,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -532,64 +533,50 @@ class _ReadingScreenState extends State<ReadingScreen> {
             if (reading != null && reading.retrying)
               Text.rich(
                 key: const ValueKey('reading-retry'),
-                TextSpan(
-                  children: [
-                    const TextSpan(
-                      text: 'قبل النتيجة: هذه الكلمات لم تُسمع في بداية '
-                          'الجملة لأنّ الميكروفون كان يبدأ من جديد. أعد '
-                          'قراءتها: ',
-                    ),
-                    TextSpan(
-                      text: GermanText.isolate(
-                        reading.retryWords.map((i) => reading.tokens[i]).join(' '),
-                      ),
-                      style: const TextStyle(fontWeight: FontWeight.w700),
-                    ),
-                  ],
+                spanWithBold(
+                  context.l10n.readingRetryWords,
+                  GermanText.isolate(
+                    reading.retryWords.map((i) => reading.tokens[i]).join(' '),
+                  ),
                 ),
                 style: textTheme.bodyMedium,
               )
             else if (reading?.failure case final failure?)
               Text(
-                'لم تنجح الجملة ${failure.sentence + 1}: قرأت '
-                '${failure.percent}% من كلماتها قراءة صحيحة، وتحتاج إلى '
-                '$readAloudSentencePassPercent%. أعد قراءتها من أوّلها، أو تخطَّها '
-                'فتُحسب خاطئة.',
+                context.l10n.readingSentenceFailed(
+                  failure.sentence + 1,
+                  failure.percent,
+                  readAloudSentencePassPercent,
+                ),
                 key: const ValueKey('reading-sentence-failed'),
                 style: textTheme.bodyMedium,
               )
             else if (_paused)
               Text.rich(
                 key: const ValueKey('reading-paused'),
-                TextSpan(
-                  children: [
-                    const TextSpan(
-                      text: 'توقّف التسجيل قبل نهاية النص. تابع القراءة من '
-                          'كلمة ',
-                    ),
-                    TextSpan(
-                      text: GermanText.isolate(reading!.resumeWord ?? ''),
-                      style: const TextStyle(fontWeight: FontWeight.w700),
-                    ),
-                    const TextSpan(text: '.'),
-                  ],
+                spanWithBold(
+                  context.l10n.readingPaused,
+                  GermanText.isolate(reading!.resumeWord ?? ''),
                 ),
                 style: textTheme.bodyMedium,
               )
             else
               Text(
                 _listening
-                    ? 'أستمع إليك… اقرأ الجملة المظلّلة بصوت واضح. عندما '
-                          'تقرؤها قراءة صحيحة ننتقل إلى الجملة التالية.'
-                    : 'اضغط «ابدأ القراءة» واقرأ النص جملةً جملةً بصوت '
-                          'واضح. تحتاج إلى $readAloudPassPercent% من الكلمات '
-                          'صحيحة.',
+                    ? context.l10n.readingListening
+                    : context.l10n.readingInstructions(
+                        context.l10n.readingStart,
+                        readAloudPassPercent,
+                      ),
                 style: textTheme.bodyMedium,
               ),
             if (reading != null && !reading.done && !reading.retrying) ...[
               const SizedBox(height: 6),
               Text(
-                'الجملة ${reading.current + 1} من ${reading.sentences.length}',
+                context.l10n.sentenceOf(
+                  reading.current + 1,
+                  reading.sentences.length,
+                ),
                 key: const ValueKey('reading-sentence-progress'),
                 style: textTheme.bodySmall,
               ),
@@ -600,7 +587,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
                     key: const ValueKey('reading-skip-sentence'),
                     onPressed: _skipSentence,
                     icon: const Icon(Icons.skip_next),
-                    label: const Text('تخطَّ الجملة'),
+                    label: Text(context.l10n.readingSkipSentence),
                   ),
                 ),
             ],
@@ -625,10 +612,11 @@ class _ReadingScreenState extends State<ReadingScreen> {
               good: passed,
               textKey: const ValueKey('reading-aloud-result'),
               text: passed
-                  ? 'ممتاز! قرأت ${aloud.percent}% من الكلمات قراءة صحيحة.'
-                  : 'قرأت ${aloud.percent}% من الكلمات قراءة صحيحة، '
-                        'وتحتاج إلى $readAloudPassPercent%. الكلمات '
-                        'الملوّنة بالأحمر خاطئة، والمشطوبة لم تُسمع.',
+                  ? context.l10n.readingAloudPassed(aloud.percent)
+                  : context.l10n.readingAloudFailed(
+                      aloud.percent,
+                      readAloudPassPercent,
+                    ),
             ),
             const SizedBox(height: 12),
             _ColoredPassage(
@@ -638,7 +626,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
             ),
             if (aloud.mistakes.isNotEmpty) ...[
               const SizedBox(height: 16),
-              Text('الأخطاء', style: textTheme.titleMedium),
+              Text(context.l10n.mistakes, style: textTheme.titleMedium),
               const SizedBox(height: 6),
               for (final w in aloud.mistakes.take(20))
                 Padding(
@@ -649,15 +637,13 @@ class _ReadingScreenState extends State<ReadingScreen> {
                       const SizedBox(width: 8),
                       Expanded(
                         child: w.status == ReadWordStatus.missed
-                            ? Text('لم تُسمع', style: textTheme.bodySmall)
-                            : Text.rich(
-                                TextSpan(
-                                  children: [
-                                    const TextSpan(text: 'سمعتُ: '),
-                                    TextSpan(
-                                      text: GermanText.isolate(w.heard ?? ''),
-                                    ),
-                                  ],
+                            ? Text(
+                                context.l10n.notHeard,
+                                style: textTheme.bodySmall,
+                              )
+                            : Text(
+                                context.l10n.pronunciationHeard(
+                                  GermanText.isolate(w.heard ?? ''),
                                 ),
                                 style: textTheme.bodySmall,
                               ),
@@ -683,10 +669,10 @@ class _ReadingScreenState extends State<ReadingScreen> {
     final textTheme = Theme.of(context).textTheme;
     final result = _result;
     return StepLayout(
-      header: 'النتيجة',
+      header: context.l10n.result,
       bottom: StepButton(
         key: const ValueKey('reading-done'),
-        label: 'العودة إلى النصوص',
+        label: context.l10n.readingBackToTexts,
         onPressed: () => Navigator.of(context).pop(),
       ),
       child: Column(
@@ -699,20 +685,22 @@ class _ReadingScreenState extends State<ReadingScreen> {
           ),
           const SizedBox(height: 12),
           Text(
-            result.passed ? 'نجحت في هذا النص!' : 'لم تنجح في هذا النص بعد.',
+            result.passed
+                ? context.l10n.readingPassed
+                : context.l10n.readingNotPassed,
             key: const ValueKey('reading-final'),
             textAlign: TextAlign.center,
             style: textTheme.titleLarge,
           ),
           const SizedBox(height: 16),
           Text(
-            'أسئلة الفهم: ${result.quizPercent}%',
+            context.l10n.readingQuizPercent(result.quizPercent),
             style: textTheme.bodyLarge,
           ),
           Text(
             result.readAloudSkipped
-                ? 'القراءة بالصوت: تُجووزت'
-                : 'القراءة بالصوت: ${result.readAloudPercent ?? 0}%',
+                ? context.l10n.readAloudSkipped
+                : context.l10n.readAloudPercent(result.readAloudPercent ?? 0),
             style: textTheme.bodyLarge,
           ),
         ],
@@ -755,7 +743,7 @@ class _QuestionCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             if (question is ReadingTrueFalse)
-              Text('صحيح أم خطأ؟', style: textTheme.bodySmall),
+              Text(context.l10n.trueOrFalse, style: textTheme.bodySmall),
             GermanText(prompt, style: textTheme.titleMedium),
             const SizedBox(height: 8),
             for (var o = 0; o < options.length; o++)
@@ -849,13 +837,23 @@ class _MicSignal extends StatelessWidget {
     final (key, label, color, surface) = dialog
         ? (
             'reading-dialog',
-            'تكلّم في نافذة Google',
+            context.l10n.readingSpeakInDialog,
             AppColors.red,
             AppColors.primarySoft,
           )
         : ready
-        ? ('reading-now', 'اقرأ الآن', AppColors.red, AppColors.primarySoft)
-        : ('reading-wait', 'انتظر…', AppColors.locked, AppColors.lockedSurface);
+        ? (
+            'reading-now',
+            context.l10n.readingNow,
+            AppColors.red,
+            AppColors.primarySoft,
+          )
+        : (
+            'reading-wait',
+            context.l10n.readingWait,
+            AppColors.locked,
+            AppColors.lockedSurface,
+          );
     return Center(
       key: ValueKey(key),
       child: AnimatedContainer(
@@ -988,14 +986,17 @@ class _ExplainCard extends StatelessWidget {
                 const Icon(Icons.auto_awesome_outlined),
                 const SizedBox(width: 8),
                 Expanded(
-                  child: Text('شرح الأخطاء', style: textTheme.titleMedium),
+                  child: Text(
+                    context.l10n.explainMistakesTitle,
+                    style: textTheme.titleMedium,
+                  ),
                 ),
               ],
             ),
             const SizedBox(height: 6),
             if (!available)
               Text(
-                'قريباً: شرح لكل خطأ في النطق بمساعدة الذكاء الاصطناعي.',
+                context.l10n.explainMistakesSoon,
                 style: textTheme.bodySmall,
               )
             else if (loading)
@@ -1007,7 +1008,7 @@ class _ExplainCard extends StatelessWidget {
                 alignment: AlignmentDirectional.centerStart,
                 child: TextButton(
                   onPressed: onExplain,
-                  child: const Text('اشرح أخطائي'),
+                  child: Text(context.l10n.explainMistakes),
                 ),
               ),
           ],

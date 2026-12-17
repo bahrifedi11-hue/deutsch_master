@@ -1,3 +1,4 @@
+import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/data/exams/goethe_a1_01.dart';
 import 'package:deutsch_master/models/exam.dart';
 import 'package:deutsch_master/screens/exams/exam_screen.dart';
@@ -210,7 +211,7 @@ void main() {
   });
 
   test('الامتحان التدريبي: الأسماء «تدريب بصيغة» والأقسام الأربعة', () {
-    expect(goetheA1Exam01.title, startsWith('تدريب بصيغة'));
+    expect(arL10n.examTitle(goetheA1Exam01), startsWith('تدريب بصيغة'));
     expect(goetheA1Exam01.sections.map((s) => s.kind), [
       ExamSectionKind.listening,
       ExamSectionKind.reading,

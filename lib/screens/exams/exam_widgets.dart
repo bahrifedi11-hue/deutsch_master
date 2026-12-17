@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
 import '../../models/exam.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
@@ -8,12 +8,15 @@ import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 
 /// مدّة القسم بالدقائق (والثواني كان فما).
-String examDurationLabel(Duration d) {
+String examDurationLabel(AppLocalizations l10n, Duration d) {
   final minutes = d.inMinutes;
   final seconds = d.inSeconds % 60;
-  if (seconds == 0) return countOf(minutes, Nouns.minute);
-  if (minutes == 0) return countOf(seconds, Nouns.second);
-  return '${countOf(minutes, Nouns.minute)} و${countOf(seconds, Nouns.second)}';
+  if (seconds == 0) return l10n.countMinutes(minutes);
+  if (minutes == 0) return l10n.countSeconds(seconds);
+  return l10n.durationMinutesSeconds(
+    l10n.countMinutes(minutes),
+    l10n.countSeconds(seconds),
+  );
 }
 
 /// عنوان جزء من القسم (مثلاً «Teil 1») مع التعليمات بالعربية.
@@ -90,7 +93,7 @@ class ExamQuestionView extends StatelessWidget {
                   child: _AnswerTile(
                     key: ValueKey('${q.id}-$value'),
                     label: value ? 'Richtig' : 'Falsch',
-                    caption: value ? 'صحيح' : 'خطأ',
+                    caption: value ? context.l10n.trueLabel : context.l10n.falseLabel,
                     selected: selected == value,
                     onTap: onChanged == null ? null : () => onChanged!(value),
                   ),
@@ -219,10 +222,10 @@ class ListeningPlayer extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final label = isPlaying
-        ? 'جارٍ التشغيل…'
+        ? context.l10n.playing
         : playsLeft == 0
-        ? 'استمعت إليه مرتين'
-        : 'استمع';
+        ? context.l10n.playedTwice
+        : context.l10n.speakListen;
     // مشغّل الصوت: الزرّ أسود، وأحمر وقت التشغيل؛ المرّات الباقية نقاط
     // ذهبية.
     return Container(
@@ -268,7 +271,7 @@ class ListeningPlayer extends StatelessWidget {
             ),
           const SizedBox(width: 4),
           Text(
-            'المتبقي: $playsLeft',
+            context.l10n.playsLeft(playsLeft),
             style: textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
           ),
         ],
@@ -376,8 +379,10 @@ class WritingTaskView extends StatelessWidget {
             // كي يوصل للعدد المطلوب يولّي ذهبي.
             final reached = count >= task.targetWords;
             return Text(
-              'عدد الكلمات: $count (المطلوب نحو '
-              '${countOf(task.targetWords, Nouns.word)})',
+              context.l10n.writingWordCount(
+                count,
+                context.l10n.countWords(task.targetWords),
+              ),
               style: textTheme.bodySmall?.copyWith(
                 color: reached ? AppColors.reward : null,
                 fontWeight: reached ? FontWeight.w700 : null,

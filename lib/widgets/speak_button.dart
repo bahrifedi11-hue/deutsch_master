@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../l10n/l10n.dart';
 import '../services/speaker.dart';
 import '../theme/app_colors.dart';
 
@@ -38,7 +39,7 @@ class _SpeakButtonState extends State<SpeakButton> {
     } on Object {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('تعذّر تشغيل الصوت على هذا الهاتف.')),
+          SnackBar(content: Text(context.l10n.speakFailed)),
         );
       }
     } finally {
@@ -54,7 +55,7 @@ class _SpeakButtonState extends State<SpeakButton> {
     );
     if (widget.large) {
       return IconButton.filled(
-        tooltip: 'استمع',
+        tooltip: context.l10n.speakListen,
         onPressed: _play,
         padding: const EdgeInsets.all(18),
         style: IconButton.styleFrom(
@@ -66,7 +67,7 @@ class _SpeakButtonState extends State<SpeakButton> {
       );
     }
     return IconButton(
-      tooltip: 'استمع',
+      tooltip: context.l10n.speakListen,
       onPressed: _play,
       color: _playing ? AppColors.red : AppColors.black,
       icon: icon,

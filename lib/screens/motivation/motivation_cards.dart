@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
 import '../../models/day.dart';
 import '../../models/motivation.dart';
 import '../../state/progress_controller.dart';
@@ -38,10 +38,10 @@ class MotivationBar extends StatelessWidget {
               color: progress.activeToday ? AppColors.red : AppColors.locked,
               value: '$streak',
               label: streak == 0
-                  ? 'ابدأ سلسلتك اليوم'
+                  ? context.l10n.streakStart
                   : progress.activeToday
-                  ? countedForm(streak, Nouns.consecutiveDay)
-                  : 'تعلّم اليوم حتى لا تنقطع',
+                  ? context.l10n.countConsecutiveDaysWord(streak)
+                  : context.l10n.streakKeep,
             ),
           ),
           const SizedBox(width: 12),
@@ -54,9 +54,7 @@ class MotivationBar extends StatelessWidget {
               value: '${progress.xpToday}',
               // الجملة تبدا بالعربي باش «XP» والأرقام يقعدو في بلاصتهم
               // (ما فماش أقواس تتقلب)، والمجموع في سطر وحدو.
-              label:
-                  'نقاط XP اليوم من ${Xp.dailyCap}\n'
-                  'المجموع: ${progress.totalXp}',
+              label: context.l10n.xpToday(Xp.dailyCap, progress.totalXp),
             ),
           ),
         ],
@@ -137,26 +135,34 @@ class WeeklyReportCard extends StatelessWidget {
         children: [
           CardTitle(
             icon: Icons.calendar_month_outlined,
-            title: 'تقرير الجمعة',
-            subtitle:
-                'من ${_shortDate(report.from)} إلى ${_shortDate(report.to)}',
+            title: context.l10n.weeklyTitle,
+            subtitle: context.l10n.weeklyRange(
+              _shortDate(report.from),
+              _shortDate(report.to),
+            ),
           ),
           const SizedBox(height: 12),
           if (report.isEmpty)
             Text(
-              'لا يوجد نشاط في هذا الأسبوع. ابدأ اليوم!',
+              context.l10n.weeklyEmpty,
               style: textTheme.bodyMedium,
             )
           else ...[
-            _row(context, 'الدروس المكتملة', '${report.lessons}'),
-            _row(context, 'الكلمات الجديدة', '${report.words}'),
-            _row(context, 'نقاط XP', '${report.xp}', reward: true),
-            _row(context, 'أيام التعلّم', '${report.activeDays} من 7'),
+            _row(context, context.l10n.weeklyLessons, '${report.lessons}'),
+            _row(context, context.l10n.weeklyWords, '${report.words}'),
+            _row(context, context.l10n.weeklyXp, '${report.xp}', reward: true),
+            _row(
+              context,
+              context.l10n.weeklyActiveDays,
+              context.l10n.weeklyActiveDaysValue(report.activeDays, 7),
+            ),
             const SizedBox(height: 8),
             if (weakest != null) ...[
               Text(
-                'أضعف مهارة: ${weakest.label} '
-                '(${report.skills[weakest]!.percent}%)',
+                context.l10n.weeklyWeakest(
+                  context.l10n.skill(weakest),
+                  report.skills[weakest]!.percent,
+                ),
                 key: const ValueKey('weekly-weakest'),
                 style: textTheme.bodyLarge,
               ),
@@ -166,7 +172,7 @@ class WeeklyReportCard extends StatelessWidget {
                 child: OutlinedButton(
                   key: const ValueKey('weekly-suggestion'),
                   onPressed: () => _suggest(context, weakest),
-                  child: Text(_suggestionLabel(weakest)),
+                  child: Text(_suggestionLabel(context.l10n, weakest)),
                 ),
               ),
             ],
@@ -197,12 +203,13 @@ class WeeklyReportCard extends StatelessWidget {
     ),
   );
 
-  static String _suggestionLabel(Skill skill) => switch (skill) {
-    Skill.grammar => 'تدرّب على أخطاء القواعد',
-    Skill.vocabulary => 'راجع بطاقات الكلمات',
-    Skill.reading => 'اقرأ نصاً',
-    Skill.listening => 'تدرّب على الاستماع في دفتر الأخطاء',
-  };
+  static String _suggestionLabel(AppLocalizations l10n, Skill skill) =>
+      switch (skill) {
+        Skill.grammar => l10n.suggestGrammar,
+        Skill.vocabulary => l10n.suggestVocabulary,
+        Skill.reading => l10n.suggestReading,
+        Skill.listening => l10n.suggestListening,
+      };
 
   static void _suggest(BuildContext context, Skill skill) {
     final level = ProgressScope.of(context).currentLevel;
@@ -241,7 +248,10 @@ class BadgesCard extends StatelessWidget {
         children: [
           CardTitle(
             icon: Icons.emoji_events_outlined,
-            title: 'الشارات (${progress.earnedBadgeCount} من ${badges.length})',
+            title: context.l10n.badgesTitle(
+              progress.earnedBadgeCount,
+              badges.length,
+            ),
           ),
           const SizedBox(height: 14),
           LayoutBuilder(
@@ -305,8 +315,11 @@ class _BadgeTile extends StatelessWidget {
         : null;
     return Tooltip(
       message: earned
-          ? '${badge.description} (${_shortDate(on!)})'
-          : badge.description,
+          ? context.l10n.badgeEarnedOn(
+              context.l10n.badgeDescription(badge),
+              _shortDate(on!),
+            )
+          : context.l10n.badgeDescription(badge),
       child: Container(
         height: 48,
         decoration: BoxDecoration(
@@ -336,7 +349,7 @@ class _BadgeTile extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Text(
-                badge.title,
+                context.l10n.badgeTitle(badge),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
@@ -348,13 +361,13 @@ class _BadgeTile extends StatelessWidget {
               ),
             ),
             if (!earned)
-              const Padding(
-                padding: EdgeInsetsDirectional.only(end: 10),
+              Padding(
+                padding: const EdgeInsetsDirectional.only(end: 10),
                 child: Icon(
                   Icons.lock_outline,
                   size: 20,
                   color: AppColors.locked,
-                  semanticLabel: 'مقفل',
+                  semanticLabel: context.l10n.locked,
                 ),
               ),
           ],
@@ -376,10 +389,10 @@ class MistakesTile extends StatelessWidget {
       onTap: () => MistakesScreen.open(context),
       child: CardTitle(
         icon: Icons.edit_note,
-        title: 'دفتر الأخطاء',
+        title: context.l10n.mistakesTitle,
         subtitle: count == 0
-            ? 'لا توجد أخطاء الآن'
-            : '${countOf(count, Nouns.question)} للمراجعة',
+            ? context.l10n.mistakesNone
+            : context.l10n.mistakesToReview(context.l10n.countQuestions(count)),
         trailing: const Icon(Icons.chevron_right),
       ),
     );

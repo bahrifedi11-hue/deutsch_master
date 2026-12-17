@@ -88,16 +88,15 @@ class ChoiceQuestion extends ExamQuestion {
 enum ExamSectionKind {
   // مسافات غير قابلة للكسر: الاسم ما يتقسمش على زوز أسطر (حتى وسط قائمة
   // أقسام)، و«&» ما تقعدش وحدها في آخر السطر. يتعرض بـ`OneLineGermanText`.
-  grammar('Grammatik & Wortschatz', 'القواعد والمفردات'),
-  listening('Hören', 'الاستماع'),
-  reading('Lesen', 'القراءة'),
-  writing('Schreiben', 'الكتابة'),
-  speaking('Sprechen', 'المحادثة');
+  grammar('Grammatik & Wortschatz'),
+  listening('Hören'),
+  reading('Lesen'),
+  writing('Schreiben'),
+  speaking('Sprechen');
 
-  const ExamSectionKind(this.germanName, this.arabicName);
+  const ExamSectionKind(this.germanName);
 
   final String germanName;
-  final String arabicName;
 }
 
 sealed class ExamSection {
@@ -312,8 +311,8 @@ sealed class Exam {
   final String id;
   final List<ExamSection> sections;
 
-  /// العنوان بعلامات [[ ]] للمقاطع اللاتينية (يتعرض بـ MixedText).
-  String get title;
+  /// العنوان بلغة الشرح في `ModelLabels.examTitle` (بعلامات [[ ]]
+  /// للمقاطع اللاتينية، يتعرض بـ MixedText).
 
   /// النسبة الدنيا في المجموع (0 = ما فماش شرط على المجموع).
   int get minTotalPercent => 0;
@@ -336,8 +335,6 @@ class PracticeExam extends Exam {
   final String levelCode;
   final int number;
 
-  @override
-  String get title => examTitle(format, levelCode, number);
 }
 
 /// عدد الامتحانات الشاملة في آخر كل مستوى.
@@ -367,16 +364,7 @@ class LevelExam extends Exam {
 
   @override
   int get minTotalPercent => levelExamPassPercent;
-
-  @override
-  String get title => levelExamTitle(levelCode, number);
 }
-
-String levelExamTitle(String levelCode, int number) =>
-    'الامتحان الشامل $number لمستوى [[$levelCode]]';
-
-String examTitle(ExamFormat format, String levelCode, int number) =>
-    'تدريب بصيغة [[${format.label} $levelCode]] – امتحان $number';
 
 // ── النتيجة ─────────────────────────────────────────────────────────────
 
@@ -500,20 +488,16 @@ class ExamResult {
 /// تقييم محاولة في امتحان شامل.
 enum LevelExamGuidance {
   /// 90% وأكثر.
-  excellent('متفوّق'),
+  excellent,
 
   /// من 80 إلى 89%.
-  passed('ناجح'),
+  passed,
 
   /// من 70 إلى 79%: تتحسب، لكنها تحت المعدّل المطلوب.
-  acceptable('مقبول'),
+  acceptable,
 
   /// تحت 70%: محاولة راسبة.
-  failed('غير ناجح');
-
-  const LevelExamGuidance(this.label);
-
-  final String label;
+  failed;
 
   static LevelExamGuidance of(ExamResult result) {
     if (!result.passed) return failed;

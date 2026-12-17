@@ -1,10 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-/// السطر اللي يتعرض في «حول التطبيق» لصور المفردات.
-const fluentEmojiCredit =
-    'صور المفردات: Fluent Emoji © Microsoft Corporation، بترخيص MIT.';
-
 /// اسم الترخيص في صفحة التراخيص.
 const fluentEmojiPackage = 'Fluent Emoji (Microsoft)';
 

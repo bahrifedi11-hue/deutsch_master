@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/l10n.dart';
 import '../../models/day.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -30,7 +31,7 @@ class PlacementOfferCard extends StatelessWidget {
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
-                  'هل تعرف شيئاً من الألمانية؟',
+                  context.l10n.placementOfferTitle,
                   style: textTheme.titleMedium,
                 ),
               ),
@@ -38,20 +39,20 @@ class PlacementOfferCard extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Text(
-            'اختبار تحديد المستوى يقترح عليك المستوى المناسب لتبدأ منه.',
+            context.l10n.placementOfferBody,
             style: textTheme.bodyMedium,
           ),
           const SizedBox(height: 12),
           FilledButton(
             key: const ValueKey('placement-offer-start'),
             onPressed: () => PlacementScreen.open(context),
-            child: const Text('اختبار تحديد المستوى'),
+            child: Text(context.l10n.placementTitle),
           ),
           TextButton(
             key: const ValueKey('placement-offer-skip'),
             onPressed: progress.skipPlacement,
             style: TextButton.styleFrom(foregroundColor: AppColors.black),
-            child: Text('أبدأ من ${GermanText.isolate('A0')}'),
+            child: Text(context.l10n.placementStartFrom(GermanText.isolate('A0'))),
           ),
         ],
       ),
@@ -79,22 +80,25 @@ class PlacementTile extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const CardTitle(
+          CardTitle(
             icon: Icons.quiz_outlined,
-            title: 'اختبار تحديد المستوى',
+            title: context.l10n.placementTitle,
           ),
           const SizedBox(height: 10),
           Text(
             result == null
-                ? 'لم تجرّب الاختبار بعد.'
-                : 'آخر نتيجة: ${GermanText.isolate(result.levelCode)} '
-                      '(${result.percent}%) في ${_date(result.takenOn)}',
+                ? context.l10n.placementNotTaken
+                : context.l10n.placementLastResult(
+                    GermanText.isolate(result.levelCode),
+                    result.percent,
+                    _date(result.takenOn),
+                  ),
             style: textTheme.bodyMedium,
           ),
           const SizedBox(height: 8),
           if (next != null)
             Text(
-              'يمكنك إعادة الاختبار ابتداءً من ${_date(next)}.',
+              context.l10n.placementRetakeFrom(_date(next)),
               key: const ValueKey('placement-next-day'),
               style: textTheme.bodySmall,
             )
@@ -104,7 +108,11 @@ class PlacementTile extends StatelessWidget {
               child: OutlinedButton(
                 key: const ValueKey('placement-tile-start'),
                 onPressed: () => PlacementScreen.open(context),
-                child: Text(result == null ? 'ابدأ الاختبار' : 'أعد الاختبار'),
+                child: Text(
+                  result == null
+                      ? context.l10n.placementStart
+                      : context.l10n.placementRetake,
+                ),
               ),
             ),
         ],

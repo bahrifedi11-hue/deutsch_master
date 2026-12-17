@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../l10n/l10n.dart';
 import '../models/level.dart';
 import '../theme/app_colors.dart';
 import 'app_card.dart';
@@ -171,11 +172,11 @@ class _LevelCard extends StatelessWidget {
                   ),
                 )
               else if (!unlocked)
-                const Icon(
+                Icon(
                   Icons.lock_outline,
                   size: 20,
                   color: AppColors.locked,
-                  semanticLabel: 'مقفل',
+                  semanticLabel: context.l10n.locked,
                 ),
             ],
           ),
@@ -191,7 +192,12 @@ class _LevelCard extends StatelessWidget {
               (!unlocked && level.completedLessons > 0)) ...[
             const SizedBox(height: 6),
             Text(
-              level.countsLabel,
+              context.l10n.levelCounts(
+                level.completedLessons,
+                level.totalLessons,
+                level.passedExams,
+                level.totalExams,
+              ),
               style: textTheme.bodySmall?.copyWith(
                 color: unlocked ? AppColors.primary : AppColors.locked,
                 fontWeight: unlocked ? FontWeight.w700 : null,
@@ -201,7 +207,7 @@ class _LevelCard extends StatelessWidget {
           if (!unlocked) ...[
             const SizedBox(height: 6),
             Text(
-              'يُفتح بعد النجاح في امتحانات المستوى السابق',
+              context.l10n.levelUnlocksAfterPrevious,
               style: textTheme.bodySmall?.copyWith(
                 color: AppColors.locked,
                 fontSize: 11,

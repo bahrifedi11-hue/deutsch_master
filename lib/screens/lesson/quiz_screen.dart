@@ -3,7 +3,7 @@ import 'dart:math';
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/lesson_exercises.dart';
-import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
 import '../../models/exercise.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
@@ -97,15 +97,16 @@ class _QuizScreenState extends State<QuizScreen> {
   Widget build(BuildContext context) {
     final questions = _questions!;
     final result = _result;
+    final l10n = context.l10n;
     final title = _part == LessonPart.grammar
-        ? 'اختبار القواعد'
-        : 'اختبار المفردات';
+        ? l10n.grammarQuiz
+        : l10n.vocabularyQuiz;
     return SecureScreen(
       child: Scaffold(
         appBar: AppBar(
           leading: IconButton(
             icon: const Icon(Icons.close),
-            tooltip: 'إغلاق',
+            tooltip: l10n.close,
             onPressed: () => Navigator.of(context).pop(),
           ),
           title: Text(title),
@@ -132,7 +133,7 @@ class _QuizScreenState extends State<QuizScreen> {
             : ExerciseView(
                 key: ValueKey('quiz-$_index'),
                 exercise: questions[_index],
-                header: '$title · سؤال ${_index + 1} من ${questions.length}',
+                header: l10n.quizHeader(title, _index + 1, questions.length),
                 onDone: _onAnswered,
               ),
       ),
@@ -141,12 +142,13 @@ class _QuizScreenState extends State<QuizScreen> {
 
   Widget _intro(String title, int total) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     final track = ProgressScope.of(context).track(_lesson, _part);
     final needed = (total * _part.passPercent / 100).ceil();
     return StepLayout(
       header: title,
       bottom: StepButton(
-        label: 'ابدأ الاختبار',
+        label: l10n.quizStart,
         onPressed: () => setState(() => _index = 0),
       ),
       child: Column(
@@ -161,15 +163,19 @@ class _QuizScreenState extends State<QuizScreen> {
           Text(title, style: textTheme.headlineSmall),
           const SizedBox(height: 10),
           Text(
-            '${countOf(total, Nouns.question)} بدون تفسير أثناء الاختبار.\n'
-            'تحتاج إلى ${_part.passPercent}% على الأقل ($needed من $total).',
+            l10n.quizIntro(
+              l10n.countQuestions(total),
+              _part.passPercent,
+              needed,
+              total,
+            ),
             textAlign: TextAlign.center,
             style: textTheme.bodyLarge?.copyWith(height: 1.6),
           ),
           if (!track.passed) ...[
             const SizedBox(height: 12),
             Text(
-              'المحاولات المتبقية: ${track.attemptsLeft} من $maxAttempts',
+              l10n.attemptsLeft(track.attemptsLeft, maxAttempts),
               key: const ValueKey('quiz-attempts-left'),
               style: textTheme.titleMedium?.copyWith(color: AppColors.primary),
             ),
@@ -194,6 +200,7 @@ class _QuizResultView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
     final progress = ProgressScope.of(context);
     final track = progress.track(lesson, part);
     final passed = result.passed;
@@ -208,21 +215,21 @@ class _QuizResultView extends StatelessWidget {
     final back = OutlinedButton(
       onPressed: () => Navigator.of(context).pop(),
       style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48)),
-      child: const Text('رجوع إلى الدرس'),
+      child: Text(l10n.backToLesson),
     );
 
     if (passed) {
       if (lessonDone) {
-        message = 'أحسنت! اكتمل الدرس.';
+        message = l10n.quizLessonDone;
       } else if (part == LessonPart.grammar) {
-        message = 'أحسنت! نجحت في القواعد. انتقل الآن إلى مفردات الدرس.';
+        message = l10n.quizGrammarPassed;
       } else {
-        message = 'أحسنت! نجحت في المفردات.';
+        message = l10n.quizVocabularyPassed;
       }
       buttons = [
         if (lessonDone && nextStatus == LessonStatus.unlocked)
           StepButton(
-            label: 'الدرس التالي',
+            label: l10n.lessonNext,
             onPressed: () => Navigator.of(context).pushReplacement(
               MaterialPageRoute<void>(
                 builder: (_) => LessonScreen(lesson: next!),
@@ -232,13 +239,14 @@ class _QuizResultView extends StatelessWidget {
         back,
       ];
     } else if (track.supportPending) {
-      message =
-          'تحتاج إلى ${part.passPercent}% على الأقل. بقيت لك '
-          '${track.attemptsLeft} من ${countOf(maxAttempts, Nouns.attempt, oblique: true)}. قبل المحاولة '
-          'التالية، أكمل تمارين الدعم على ما أخطأت فيه.';
+      message = l10n.quizFailedSupport(
+        part.passPercent,
+        track.attemptsLeft,
+        l10n.countAttemptsOblique(maxAttempts),
+      );
       buttons = [
         StepButton(
-          label: 'تمارين الدعم',
+          label: l10n.stageSupport,
           onPressed: () =>
               StudyScreen.openSupport(context, lesson, part, replace: true),
         ),
@@ -246,13 +254,13 @@ class _QuizResultView extends StatelessWidget {
       ];
     } else {
       message = part == LessonPart.grammar
-          ? 'استنفدت المحاولات الثلاث. أعد الشرح والتمارين، وستحصل على '
-                '${countOf(maxAttempts, Nouns.attempt, oblique: true)} جديدة.'
-          : 'استنفدت المحاولات الثلاث. أعد كلمات الدرس وتمارينها، وستحصل '
-                'على ${countOf(maxAttempts, Nouns.attempt, oblique: true)} جديدة.';
+          ? l10n.quizRestudyGrammar(l10n.countAttemptsOblique(maxAttempts))
+          : l10n.quizRestudyVocabulary(l10n.countAttemptsOblique(maxAttempts));
       buttons = [
         StepButton(
-          label: part == LessonPart.grammar ? 'أعد الدرس' : 'أعد كلمات الدرس',
+          label: part == LessonPart.grammar
+              ? l10n.quizRedoLesson
+              : l10n.quizRedoWords,
           onPressed: () =>
               StudyScreen.openStudy(context, lesson, part, replace: true),
         ),
@@ -261,7 +269,7 @@ class _QuizResultView extends StatelessWidget {
     }
 
     return StepLayout(
-      header: 'النتيجة',
+      header: l10n.result,
       bottom: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -288,7 +296,10 @@ class _QuizResultView extends StatelessWidget {
             ),
           ),
           Text(
-            '${countOf(result.correct, Nouns.correctAnswer)} من ${result.total}',
+            l10n.correctOf(
+              l10n.countCorrectAnswers(result.correct),
+              result.total,
+            ),
             style: textTheme.titleMedium,
           ),
           const SizedBox(height: 20),
@@ -301,8 +312,7 @@ class _QuizResultView extends StatelessWidget {
           if (passed && lessonDone && nextStatus == LessonStatus.tomorrow) ...[
             const SizedBox(height: 12),
             Text(
-              'أكملت درسين جديدين اليوم، وهو الحدّ اليومي. الدرس التالي يُفتح '
-              'غداً.',
+              l10n.quizDailyLimit,
               key: const ValueKey('daily-limit-message'),
               textAlign: TextAlign.center,
               style: textTheme.bodyMedium,

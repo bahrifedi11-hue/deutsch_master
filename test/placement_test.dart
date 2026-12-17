@@ -79,7 +79,6 @@ void main() {
       ]) {
         final item = bank.singleWhere((i) => i.prompt == prompt);
         expect(item.skill, PlacementSkill.wortschatz, reason: prompt);
-        expect(item.skill.arabicName, isNot('القواعد'));
       }
       expect(grammarPartSkill('Teil 1 · Grammatik'), PlacementSkill.grammatik);
       expect(
@@ -173,12 +172,12 @@ void main() {
 
     test('جملة النتيجة: A0 ما فيهاش مستويات قبلو للمراجعة', () {
       final codes = [for (final l in Course.levels) l.code];
-      final a0 = placementResultNote('A0', codes);
+      final a0 = placementResultNote(arL10n, 'A0', codes);
       expect(a0, contains('A0'));
       expect(a0, isNot(contains('للمراجعة')));
       expect(a0, isNot(contains('قبله')));
       for (final code in ['A1', 'A2']) {
-        final note = placementResultNote(code, codes);
+        final note = placementResultNote(arL10n, code, codes);
         expect(note, contains(code));
         expect(note, contains('المستويات التي قبله مفتوحة للمراجعة'));
       }
@@ -277,7 +276,7 @@ void main() {
       await scrollTo(tester, find.byKey(const ValueKey('placement-note')));
       expect(
         tester.widget<Text>(find.byKey(const ValueKey('placement-note'))).data,
-        placementResultNote(result.levelCode, [
+        placementResultNote(arL10n, result.levelCode, [
           for (final l in Course.levels) l.code,
         ]),
       );

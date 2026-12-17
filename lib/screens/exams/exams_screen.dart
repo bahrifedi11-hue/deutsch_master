@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../data/course.dart';
 import '../../data/exams/exam_catalog.dart';
+import '../../l10n/l10n.dart';
 import '../../models/exam.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -31,7 +32,7 @@ class _ExamsScreenState extends State<ExamsScreen> {
     final progress = ProgressScope.of(context);
 
     return TabPage(
-      title: 'امتحانات',
+      title: context.l10n.navExams,
       icon: Icons.assignment_outlined,
       children: [
         SegmentedButton<ExamFormat>(
@@ -56,8 +57,7 @@ class _ExamsScreenState extends State<ExamsScreen> {
         ),
         const SizedBox(height: 12),
         Text(
-          'تدريبات أصلية على شكل امتحانات اللغة المعروفة. ليست امتحانات '
-          'رسمية، ولا ترتبط بأي جهة تنظّم الامتحانات.',
+          context.l10n.examsDisclaimer,
           style: textTheme.bodySmall,
         ),
         if (kDebugMode) ...[
@@ -91,10 +91,8 @@ class _DeveloperCard extends StatelessWidget {
       rows: [
         DevToolRow(
           icon: Icons.settings_outlined,
-          title: 'وضع المطوّر',
-          subtitle:
-              'يفتح كل الامتحانات ويتجاوز حدّ الدرسين في اليوم. يظهر في نسخة '
-              'debug فقط، ولا يُحفظ.',
+          title: context.l10n.devModeTitle,
+          subtitle: context.l10n.devModeExamsSubtitle,
           trailing: Switch(
             key: const ValueKey('debug-unlock-exams'),
             value: progress.developerMode,
@@ -164,23 +162,25 @@ class _ExamLevelCard extends StatelessWidget {
               ),
               if (unlocked)
                 Text(
-                  'نجحت في $passedCount من $examsPerLevel',
+                  context.l10n.examsPassedOf(passedCount, examsPerLevel),
                   style: textTheme.bodySmall,
                 )
               else
-                const Icon(
+                Icon(
                   Icons.lock_outline,
                   color: AppColors.locked,
-                  semanticLabel: 'مقفل',
+                  semanticLabel: context.l10n.locked,
                 ),
             ],
           ),
           const SizedBox(height: 8),
           if (!unlocked)
             Text(
-              'تُفتح بعد النجاح في الامتحان الشامل لمستوى '
-              '${GermanText.isolate(progress.previousLevelCode(levelCode) ?? levelCode)} '
-              'في «تعلّم».',
+              context.l10n.practiceExamsLocked(
+                GermanText.isolate(
+                  progress.previousLevelCode(levelCode) ?? levelCode,
+                ),
+              ),
               style: textTheme.bodySmall?.copyWith(color: AppColors.locked),
             )
           else
@@ -238,14 +238,14 @@ class _ExamTile extends StatelessWidget {
         AppColors.locked,
         AppColors.divider,
         null,
-        'قريباً',
+        context.l10n.comingSoon,
       ),
       (_, null) => (
         AppColors.surface,
         AppColors.red,
         AppColors.red,
         null,
-        'جاهز',
+        context.l10n.ready,
       ),
       (_, final r?) when r.passed => (
         AppColors.correctSoft,
@@ -276,8 +276,8 @@ class _ExamTile extends StatelessWidget {
             ScaffoldMessenger.of(context)
               ..hideCurrentSnackBar()
               ..showSnackBar(
-                const SnackBar(
-                  content: Text('هذا التدريب قيد الإعداد، وسيُضاف قريباً.'),
+                SnackBar(
+                  content: Text(context.l10n.practiceExamComingSoon),
                 ),
               );
           } else {

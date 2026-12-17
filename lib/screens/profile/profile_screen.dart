@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../l10n/l10n.dart';
 import '../../widgets/tab_page.dart';
 import '../motivation/motivation_cards.dart';
 import '../onboarding/study_plan_tile.dart';
@@ -14,7 +15,7 @@ class ProfileScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return TabPage(
-      title: 'حسابي',
+      title: context.l10n.navProfile,
       icon: Icons.person_outline,
       children: const [
         WeeklyReportCard(),

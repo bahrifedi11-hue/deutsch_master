@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../l10n/l10n.dart';
 import '../widgets/app_nav_bar.dart';
 import 'exams/exams_screen.dart';
 import 'home/home_screen.dart';
@@ -24,26 +25,26 @@ class _MainShellState extends State<MainShell> {
     ProfileScreen(),
   ];
 
-  static const _items = [
+  static List<AppNavItem> _items(AppLocalizations l10n) => [
     AppNavItem(
       icon: Icons.home_outlined,
       selectedIcon: Icons.home,
-      label: 'الرئيسية',
+      label: l10n.navHome,
     ),
     AppNavItem(
       icon: Icons.menu_book_outlined,
       selectedIcon: Icons.menu_book,
-      label: 'تعلّم',
+      label: l10n.navLearn,
     ),
     AppNavItem(
       icon: Icons.assignment_outlined,
       selectedIcon: Icons.assignment,
-      label: 'امتحانات',
+      label: l10n.navExams,
     ),
     AppNavItem(
       icon: Icons.person_outline,
       selectedIcon: Icons.person,
-      label: 'حسابي',
+      label: l10n.navProfile,
     ),
   ];
 
@@ -53,7 +54,7 @@ class _MainShellState extends State<MainShell> {
       // IndexedStack يحافظ على حالة كل تبويب عند التنقّل.
       body: IndexedStack(index: _index, children: _pages),
       bottomNavigationBar: AppNavBar(
-        items: _items,
+        items: _items(context.l10n),
         selectedIndex: _index,
         onSelected: (i) => setState(() => _index = i),
       ),
