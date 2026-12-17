@@ -31,6 +31,7 @@ class ProgressStore {
   static const _studyPlanKey = 'onboarding.plan';
   static const _motivationKey = 'motivation';
   static const _mistakesKey = 'mistakes';
+  static const _languageKey = 'settings.explanationLanguage';
 
   final SharedPreferences _prefs;
 
@@ -217,6 +218,13 @@ class ProgressStore {
 
   Future<void> saveStudyPlan(StudyPlan plan) =>
       _writeJson(_studyPlanKey, plan.toJson());
+
+  // ── لغة الشرح ─────────────────────────────────────────────────────────
+
+  /// رمز لغة الشرح ([AppLanguage.code])، ولا null كان ما اختارش بعد.
+  String? loadLanguage() => _prefs.getString(_languageKey);
+
+  Future<void> saveLanguage(String code) => _prefs.setString(_languageKey, code);
 
   // ── التحفيز ودفتر الأخطاء ─────────────────────────────────────────────
 

@@ -15,15 +15,19 @@ class DeutschMasterApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return ProgressScope(
       controller: progress,
-      child: MaterialApp(
-        title: 'Deutsch Master',
-        debugShowCheckedModeBanner: false,
-        theme: AppTheme.light,
-        // العربية هي لغة الواجهة، فالاتجاه من اليمين لليسار تلقائياً.
-        locale: const Locale('ar'),
-        supportedLocales: AppLocalizations.supportedLocales,
-        localizationsDelegates: appLocalizationsDelegates,
-        home: const _Home(),
+      // لغة الشرح تتبدّل من البداية ولا من «حسابي»: التطبيق يتعاود يتبنى.
+      child: ListenableBuilder(
+        listenable: progress,
+        builder: (context, _) => MaterialApp(
+          title: 'Deutsch Master',
+          debugShowCheckedModeBanner: false,
+          theme: AppTheme.light,
+          // لغة الشرح المختارة؛ الاتجاه (RTL/LTR) يجي منها وحدو.
+          locale: progress.language.locale,
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: appLocalizationsDelegates,
+          home: const _Home(),
+        ),
       ),
     );
   }

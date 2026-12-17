@@ -1,18 +1,21 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/arabic_count.dart';
+import '../../l10n/l10n.dart';
+import '../../models/app_language.dart';
 import '../../models/exam.dart';
 import '../../models/study_plan.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/language_options.dart';
 import '../../widgets/step_layout.dart';
 import '../placement/placement_screen.dart';
 
-enum _Page { welcome, goal, minutes, schedule, start }
+enum _Page { language, welcome, goal, minutes, schedule, start }
 
-/// البداية: ترحيب، الهدف، الوقت اليومي، أيام الدراسة ووقتها، ومن بعد
+/// البداية: لغة الشرح، ترحيب، الهدف، الوقت اليومي، أيام الدراسة ووقتها، ومن بعد
 /// اختبار تحديد المستوى ولا البداية من A0. في التعديل (من «حسابي») تتعرض
 /// الاختيارات برك.
 class OnboardingScreen extends StatefulWidget {
@@ -50,7 +53,19 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     super.didChangeDependencies();
     if (_loaded) return;
     _loaded = true;
-    final plan = ProgressScope.of(context).studyPlan;
+    final progress = ProgressScope.of(context);
+    // الاختيار الأوّل من لغات الهاتف (كان فيهم لغة متاحة).
+    if (!widget.editing && !progress.languageChosen) {
+      final device = AppLanguage.fromDevice(
+        View.of(context).platformDispatcher.locales,
+      );
+      if (device != progress.language) {
+        WidgetsBinding.instance.addPostFrameCallback(
+          (_) => progress.setLanguage(device),
+        );
+      }
+    }
+    final plan = progress.studyPlan;
     if (plan != null) {
       _goal = plan.goal;
       _country = plan.country;
@@ -64,7 +79,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   _Page get _page => _pages[_index];
 
   bool get _valid => switch (_page) {
-    _Page.welcome || _Page.start => true,
+    _Page.language || _Page.welcome || _Page.start => true,
     _Page.goal =>
       _goal != null &&
           (_goal != StudyGoal.study || _country != null) &&
@@ -84,9 +99,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   );
 
   Future<void> _next() async {
+    final progress = ProgressScope.of(context);
+    // اللغة المعروضة (العربية ولا لغة الهاتف) تتحفظ كاختيار.
+    if (_page == _Page.language && !progress.languageChosen) {
+      await progress.setLanguage(progress.language);
+      if (!mounted) return;
+    }
     // إذن الإشعارات بعد ما يختار وقت الدراسة (موش قبل، باش يفهم علاش).
     if (_page == _Page.schedule) {
-      await ProgressScope.of(context).reminders.requestPermission();
+      await progress.reminders.requestPermission();
       if (!mounted) return;
     }
     if (_index < _pages.length - 1) {
@@ -158,6 +179,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 onPressed: _valid ? _next : null,
               ),
         child: switch (_page) {
+          _Page.language => _languagePage(context),
           _Page.welcome => _welcome(context),
           _Page.goal => _goalPage(context),
           _Page.minutes => _minutesPage(context),
@@ -165,6 +187,21 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           _Page.start => _startPage(context),
         },
       ),
+    );
+  }
+
+  Widget _languagePage(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(l10n.languageQuestion, style: textTheme.titleLarge),
+        const SizedBox(height: 4),
+        Text(l10n.languageNote, style: textTheme.bodyMedium),
+        const SizedBox(height: 12),
+        const LanguageOptions(),
+      ],
     );
   }
 

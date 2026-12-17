@@ -11,4 +11,20 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get appTitle => 'Deutsch Master';
+
+  @override
+  String get languageTitle => 'لغة الشرح';
+
+  @override
+  String get languageQuestion => 'بأيّ لغة تريد الشرح؟';
+
+  @override
+  String get languageNote =>
+      'الألمانية هي اللغة التي تتعلّمها دائماً. يمكنك تغيير لغة الشرح لاحقاً من «حسابي».';
+
+  @override
+  String get languageChange => 'تغيير';
+
+  @override
+  String get languageInTranslation => 'قيد الترجمة (وضع المطوّر)';
 }

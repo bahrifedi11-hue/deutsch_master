@@ -5,6 +5,7 @@ import '../motivation/motivation_cards.dart';
 import '../onboarding/study_plan_tile.dart';
 import '../placement/placement_cards.dart';
 import 'about_screen.dart';
+import 'language_tile.dart';
 
 /// «حسابي»: إعدادات الطالب ونتائجه.
 class ProfileScreen extends StatelessWidget {
@@ -23,6 +24,8 @@ class ProfileScreen extends StatelessWidget {
         MistakesTile(),
         SizedBox(height: 12),
         StudyPlanTile(),
+        SizedBox(height: 12),
+        LanguageTile(),
         SizedBox(height: 12),
         PlacementTile(),
         SizedBox(height: 12),

@@ -8,6 +8,7 @@ import '../data/exercise_keys.dart';
 import '../data/progress_store.dart';
 import '../l10n/arabic_count.dart';
 import '../models/day.dart';
+import '../models/app_language.dart';
 import '../models/exam.dart';
 import '../models/lesson.dart';
 import '../models/exercise.dart';
@@ -104,6 +105,7 @@ class ProgressController extends ChangeNotifier {
        _placementLevel = store.loadPlacementLevel(),
        _placementSkipped = store.loadPlacementSkipped(),
        _studyPlan = store.loadStudyPlan(),
+       _language = AppLanguage.fromCode(store.loadLanguage()),
        _motivation = store.loadMotivation(),
        _mistakes = store.loadMistakes() {
     for (final level in levels) {
@@ -192,6 +194,7 @@ class ProgressController extends ChangeNotifier {
   String? _placementLevel;
   bool _placementSkipped;
   StudyPlan? _studyPlan;
+  AppLanguage? _language;
   final Motivation _motivation;
   final Map<String, Mistake> _mistakes;
   bool _developerMode = false;
@@ -1058,6 +1061,32 @@ class ProgressController extends ChangeNotifier {
     _studyPlan = plan;
     notifyListeners();
     await Future.wait([_store.saveStudyPlan(plan), rescheduleReminders()]);
+  }
+
+  // ── لغة الشرح ─────────────────────────────────────────────────────────
+
+  /// لغة الشرح (الواجهة). الطالب اللي ما اختارش بعد (ولا الطالب القديم)
+  /// بالعربية. لغة ترجمتها ما كملتش ما تتستعملش، كان في وضع المطوّر
+  /// (باش نشوفو الترجمة وهي تتكتب).
+  AppLanguage get language {
+    final chosen = _language;
+    if (chosen != null && (chosen.available || _developerMode)) return chosen;
+    return AppLanguage.arabic;
+  }
+
+  /// اختار لغة الشرح (في البداية ولا من «حسابي»).
+  bool get languageChosen => _language != null;
+
+  /// يبدّل لغة الشرح: الواجهة تتعاود تتبنى بالاتجاه متاعها، والتذكيرات
+  /// تتجدول من جديد بنصوصها.
+  Future<void> setLanguage(AppLanguage language) async {
+    if (!language.available && !_developerMode) return;
+    _language = language;
+    notifyListeners();
+    await Future.wait([
+      _store.saveLanguage(language.code),
+      rescheduleReminders(),
+    ]);
   }
 
   /// قرّر في الاختبار (عداه ولا فوّتو): ما عادش يتعرض عليه في الأول.

@@ -1,5 +1,13 @@
 {
   "@@locale": "ar",
   "appTitle": "Deutsch Master",
-  "@appTitle": {"description": "اسم التطبيق (ما يتترجمش)."}
+  "@appTitle": {"description": "اسم التطبيق (ما يتترجمش)."},
+
+  "languageTitle": "لغة الشرح",
+  "@languageTitle": {"description": "عنوان بطاقة اللغة في «حسابي»."},
+  "languageQuestion": "بأيّ لغة تريد الشرح؟",
+  "languageNote": "الألمانية هي اللغة التي تتعلّمها دائماً. يمكنك تغيير لغة الشرح لاحقاً من «حسابي».",
+  "languageChange": "تغيير",
+  "languageInTranslation": "قيد الترجمة (وضع المطوّر)",
+  "@languageInTranslation": {"description": "لغة ترجمتها ما كملتش، تتختار في وضع المطوّر برك."}
 }

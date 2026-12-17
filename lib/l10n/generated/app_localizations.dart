@@ -99,6 +99,36 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'Deutsch Master'**
   String get appTitle;
+
+  /// عنوان بطاقة اللغة في «حسابي».
+  ///
+  /// In ar, this message translates to:
+  /// **'لغة الشرح'**
+  String get languageTitle;
+
+  /// No description provided for @languageQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'بأيّ لغة تريد الشرح؟'**
+  String get languageQuestion;
+
+  /// No description provided for @languageNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'الألمانية هي اللغة التي تتعلّمها دائماً. يمكنك تغيير لغة الشرح لاحقاً من «حسابي».'**
+  String get languageNote;
+
+  /// No description provided for @languageChange.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيير'**
+  String get languageChange;
+
+  /// لغة ترجمتها ما كملتش، تتختار في وضع المطوّر برك.
+  ///
+  /// In ar, this message translates to:
+  /// **'قيد الترجمة (وضع المطوّر)'**
+  String get languageInTranslation;
 }
 
 class _AppLocalizationsDelegate

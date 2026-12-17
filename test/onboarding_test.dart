@@ -11,9 +11,10 @@ import 'helpers.dart';
 Future<void> tapKey(WidgetTester tester, String key) =>
     tapVisible(tester, find.byKey(ValueKey(key)));
 
-/// الترحيب ← الهدف (الدراسة في النمسا) ← 30 دقيقة ← الأيام.
+/// لغة الشرح ← الترحيب ← الهدف (الدراسة في النمسا) ← 30 دقيقة ← الأيام.
 Future<void> fillPlan(WidgetTester tester) async {
-  await tapKey(tester, 'onboarding-next');
+  await tapKey(tester, 'onboarding-next'); // اللغة
+  await tapKey(tester, 'onboarding-next'); // الترحيب
   await tapKey(tester, 'goal-study');
   // الدراسة تحتاج البلاد.
   expect(
@@ -67,7 +68,7 @@ void main() {
       tester,
     ) async {
       final progress = await pumpApp(tester, const {}, false);
-      expect(find.byKey(const ValueKey('onboarding-welcome')), findsOneWidget);
+      expect(find.byKey(const ValueKey('onboarding-language')), findsOneWidget);
       await fillPlan(tester);
       await tapKey(tester, 'onboarding-a0');
 
@@ -85,12 +86,13 @@ void main() {
       expect(reloaded.studyPlan!.goalLabel, 'الدراسة في النمسا');
     });
 
-    testWidgets('إذن الإشعارات يتطلب في الخطوة 4، بعد اختيار الوقت', (
+    testWidgets('إذن الإشعارات يتطلب في الخطوة 5، بعد اختيار الوقت', (
       tester,
     ) async {
       final progress = await pumpApp(tester, const {}, false);
       final reminders = progress.reminders as NoReminders;
-      // الترحيب، الهدف، الوقت اليومي: ما يتطلبش.
+      // اللغة، الترحيب، الهدف، الوقت اليومي: ما يتطلبش.
+      await tapKey(tester, 'onboarding-next');
       await tapKey(tester, 'onboarding-next');
       expect(reminders.permissionRequests, 0);
       await tapKey(tester, 'goal-travel');
@@ -98,9 +100,9 @@ void main() {
       expect(reminders.permissionRequests, 0);
       await tapKey(tester, 'minutes-20');
       await tapKey(tester, 'onboarding-next');
-      // الخطوة 4: الأيام والوقت. الإذن ما يتطلبش قبل ما يكمّلها.
+      // الخطوة 5: الأيام والوقت. الإذن ما يتطلبش قبل ما يكمّلها.
       expect(find.byKey(const ValueKey('onboarding-schedule')), findsOneWidget);
-      expect(find.textContaining('4 من'), findsOneWidget);
+      expect(find.textContaining('5 من'), findsOneWidget);
       expect(reminders.permissionRequests, 0);
       await tapKey(tester, 'onboarding-next');
       expect(reminders.permissionRequests, 1);
