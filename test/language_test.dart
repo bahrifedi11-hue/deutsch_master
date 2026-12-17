@@ -1,5 +1,3 @@
-import 'dart:ui' show Locale;
-
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/services/reminders.dart';

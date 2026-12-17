@@ -45,7 +45,7 @@
 ### البداية (Onboarding)
 
 - الطالب الجديد (ما عندوش `onboarding.plan` وما كمّل حتى درس) يشوف `OnboardingScreen` بدل التبويبات (`ProgressController.onboardingDone`): لغة الشرح ← ترحيب ← الهدف (الدراسة في ألمانيا/النمسا/سويسرا، العمل، امتحان ÖSD/Goethe/telc، السفر، التعلّم فقط) ← الوقت اليومي (10/20/30/60 دقيقة) ← أيام الدراسة ووقتها ← اختبار تحديد المستوى ولا A0.
-- الاختيارات في `StudyPlan` (`lib/models/study_plan.dart`)، تتبدّل من «حسابي» (`StudyPlanTile`، نفس الشاشة بـ`editing: true`، من غير الترحيب والبداية). (من غير لغة الشرح زادة). الأيام بـ`DateTime.weekday`.
+- الاختيارات في `StudyPlan` (`lib/models/study_plan.dart`)، تتبدّل من «حسابي» (`StudyPlanTile`، نفس الشاشة بـ`editing: true`، من غير لغة الشرح والترحيب والبداية). الأيام بـ`DateTime.weekday`.
 - **لغة الشرح** (`AppLanguage` في `lib/models/app_language.dart`؛ `ProgressController.language`/`setLanguage`، تتحفظ تحت `settings.explanationLanguage` بالرمز `ar`/`fr` اللي ما يتبدّلش): أوّل خطوة في البداية (`LanguageOptions` في `lib/widgets/language_options.dart`)، وتتبدّل من «حسابي» (`LanguageTile`). كل لغة باسمها بلغتها؛ اللي ترجمتها ما كملتش (`available: false`، توّا الفرنسية) مقفولة بـ«قريباً» بلغتها، وتتختار في وضع المطوّر برك (باش نشوفو الترجمة). الاختيار يتطبّق في الحين (`MaterialApp.locale`، والاتجاه معاه) ويعاود يجدول التذكيرات. الطالب اللي ما اختارش (والقديم) بالعربية؛ الاختيار الأوّل من لغات الهاتف كان فيهم لغة متاحة.
 - في التستات `makeController`/`pumpApp` يحطّو خطة جاهزة (`testStudyPlanJson`)؛ `onboarded: false` باش تبان البداية.
 
