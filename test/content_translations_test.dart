@@ -129,6 +129,8 @@ void main() {
       'a0-01-alphabet',
       'a0-02-greetings',
       'a0-03-introductions',
+      'a0-04-numbers',
+      'a0-05-colors',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     for (final id in frenchLessons) {

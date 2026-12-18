@@ -1,0 +1,670 @@
+{
+  "a0-05-colors/title": {
+    "text": "Les couleurs",
+    "source": "9f6582f6"
+  },
+  "a0-05-colors/sections/0/title": {
+    "text": "Les couleurs de base",
+    "source": "a56a6486"
+  },
+  "a0-05-colors/sections/0/body": {
+    "text": "« Couleur » se dit [[die Farbe]], et au pluriel [[die Farben]]. Voici les couleurs les plus courantes :",
+    "source": "bc331d5e"
+  },
+  "a0-05-colors/sections/0/phrases/0/translation": {
+    "text": "rouge",
+    "source": "bf3c6b8e"
+  },
+  "a0-05-colors/sections/0/phrases/0/hint": {
+    "text": "rôt",
+    "source": "38dfb3b9"
+  },
+  "a0-05-colors/sections/0/phrases/1/translation": {
+    "text": "bleu",
+    "source": "60953282"
+  },
+  "a0-05-colors/sections/0/phrases/1/hint": {
+    "text": "blaou",
+    "source": "d792eff4"
+  },
+  "a0-05-colors/sections/0/phrases/2/translation": {
+    "text": "jaune",
+    "source": "0cb8e9f2"
+  },
+  "a0-05-colors/sections/0/phrases/2/hint": {
+    "text": "guèlp",
+    "source": "17bd0315"
+  },
+  "a0-05-colors/sections/0/phrases/3/translation": {
+    "text": "vert",
+    "source": "6b3d8def"
+  },
+  "a0-05-colors/sections/0/phrases/3/hint": {
+    "text": "grun",
+    "source": "cca3732e"
+  },
+  "a0-05-colors/sections/0/phrases/4/translation": {
+    "text": "noir",
+    "source": "0fe002e9"
+  },
+  "a0-05-colors/sections/0/phrases/4/hint": {
+    "text": "chvarts",
+    "source": "87cbc552"
+  },
+  "a0-05-colors/sections/0/phrases/5/translation": {
+    "text": "blanc",
+    "source": "c509d559"
+  },
+  "a0-05-colors/sections/0/phrases/5/hint": {
+    "text": "vaïss",
+    "source": "c985e9e0"
+  },
+  "a0-05-colors/sections/1/title": {
+    "text": "D’autres couleurs",
+    "source": "debcc9e4"
+  },
+  "a0-05-colors/sections/1/body": {
+    "text": "Voici d’autres couleurs utiles. Remarque que [[lila]], [[rosa]] et [[orange]] ne changent jamais.",
+    "source": "b5e5d098"
+  },
+  "a0-05-colors/sections/1/phrases/0/translation": {
+    "text": "marron",
+    "source": "0108c1cf"
+  },
+  "a0-05-colors/sections/1/phrases/0/hint": {
+    "text": "braoun",
+    "source": "ff78bc35"
+  },
+  "a0-05-colors/sections/1/phrases/1/translation": {
+    "text": "gris",
+    "source": "7429656f"
+  },
+  "a0-05-colors/sections/1/phrases/1/hint": {
+    "text": "graou",
+    "source": "cc8061b8"
+  },
+  "a0-05-colors/sections/1/phrases/2/translation": {
+    "text": "orange",
+    "source": "e180a524"
+  },
+  "a0-05-colors/sections/1/phrases/2/hint": {
+    "text": "oranje",
+    "source": "2018138f"
+  },
+  "a0-05-colors/sections/1/phrases/3/translation": {
+    "text": "violet",
+    "source": "c0eb8f6e"
+  },
+  "a0-05-colors/sections/1/phrases/3/hint": {
+    "text": "lila",
+    "source": "97370e5f"
+  },
+  "a0-05-colors/sections/1/phrases/4/translation": {
+    "text": "rose",
+    "source": "29db9a8d"
+  },
+  "a0-05-colors/sections/1/phrases/4/hint": {
+    "text": "roza",
+    "source": "63178cf4"
+  },
+  "a0-05-colors/sections/1/phrases/5/translation": {
+    "text": "bleu clair · bleu foncé",
+    "source": "6a3b5664"
+  },
+  "a0-05-colors/sections/2/title": {
+    "text": "De quelle couleur est-il ?",
+    "source": "ad96aa3c"
+  },
+  "a0-05-colors/sections/2/body": {
+    "text": "Pour demander la couleur d’une chose, on dit [[Welche Farbe hat …?]], et on répond avec le verbe [[ist]] : [[Das Auto ist rot.]]\nQuand la couleur vient après [[ist]], elle ne change jamais (contrairement au français : « rouge, rouges »). C’est la forme la plus simple pour commencer.",
+    "source": "852bab4b"
+  },
+  "a0-05-colors/sections/2/phrases/0/translation": {
+    "text": "De quelle couleur est la voiture ?",
+    "source": "8b50f625"
+  },
+  "a0-05-colors/sections/2/phrases/1/translation": {
+    "text": "La voiture est rouge.",
+    "source": "2354c098"
+  },
+  "a0-05-colors/sections/2/phrases/2/translation": {
+    "text": "Ma couleur préférée, c’est le bleu.",
+    "source": "88ba3fd0"
+  },
+  "a0-05-colors/examples/0/translation": {
+    "text": "Le ciel est bleu.",
+    "source": "bf25fdd2"
+  },
+  "a0-05-colors/examples/1/translation": {
+    "text": "La banane est jaune.",
+    "source": "7f03ec95"
+  },
+  "a0-05-colors/examples/2/translation": {
+    "text": "L’herbe est verte.",
+    "source": "748c482e"
+  },
+  "a0-05-colors/examples/3/translation": {
+    "text": "Le sac est noir.",
+    "source": "b6534932"
+  },
+  "a0-05-colors/examples/4/translation": {
+    "text": "La table est marron.",
+    "source": "1bb8f927"
+  },
+  "a0-05-colors/examples/5/translation": {
+    "text": "De quelle couleur est ton portable ?",
+    "source": "81eafeab"
+  },
+  "a0-05-colors/examples/6/translation": {
+    "text": "Mon portable est blanc.",
+    "source": "aa13e711"
+  },
+  "a0-05-colors/examples/7/translation": {
+    "text": "Ma couleur préférée, c’est le vert.",
+    "source": "c8a774ef"
+  },
+  "a0-05-colors/exercises/0/explanation": {
+    "text": "[[gelb]] = jaune, comme les bananes et le soleil. [[grün]], c’est vert, et [[grau]], gris.",
+    "source": "3a7fa022"
+  },
+  "a0-05-colors/exercises/0/prompt": {
+    "text": "Que veut dire cette couleur ?",
+    "source": "0f8abe67"
+  },
+  "a0-05-colors/exercises/0/answer": {
+    "text": "jaune",
+    "source": "0cb8e9f2"
+  },
+  "a0-05-colors/exercises/0/distractors/0": {
+    "text": "vert",
+    "source": "6b3d8def"
+  },
+  "a0-05-colors/exercises/0/distractors/1": {
+    "text": "gris",
+    "source": "7429656f"
+  },
+  "a0-05-colors/exercises/1/explanation": {
+    "text": "Noir = [[schwarz]], et son contraire, blanc = [[weiß]]. [[braun]] = marron.",
+    "source": "b82d1d07"
+  },
+  "a0-05-colors/exercises/1/prompt": {
+    "text": "Comment dit-on « noir » en allemand ?",
+    "source": "fb383698"
+  },
+  "a0-05-colors/exercises/2/explanation": {
+    "text": "Une tomate est rouge = [[rot]]. Après [[ist]], la couleur ne change pas : [[Die Tomate ist rot.]]",
+    "source": "5b0544f4"
+  },
+  "a0-05-colors/exercises/2/translation": {
+    "text": "La tomate est rouge.",
+    "source": "8b0be746"
+  },
+  "a0-05-colors/exercises/3/explanation": {
+    "text": "On demande la couleur avec [[Welche Farbe hat …?]] : d’abord [[Welche Farbe]], puis le verbe [[hat]], puis la chose.",
+    "source": "38daade1"
+  },
+  "a0-05-colors/exercises/3/translation": {
+    "text": "De quelle couleur est la voiture ?",
+    "source": "8b50f625"
+  },
+  "a0-05-colors/exercises/4/explanation": {
+    "text": "Vert = [[grün]], avec un [[ü]]. Si tu n’as pas de [[ü]] sur ton clavier, écris [[ue]] : [[gruen]].",
+    "source": "c14a5a8e"
+  },
+  "a0-05-colors/exercises/4/prompt": {
+    "text": "Écris en allemand : « vert »",
+    "source": "f4b1415a"
+  },
+  "a0-05-colors/quiz/0/prompt": {
+    "text": "Que veut dire cette couleur ?",
+    "source": "0f8abe67"
+  },
+  "a0-05-colors/quiz/0/answer": {
+    "text": "gris",
+    "source": "7429656f"
+  },
+  "a0-05-colors/quiz/0/distractors/0": {
+    "text": "vert",
+    "source": "6b3d8def"
+  },
+  "a0-05-colors/quiz/0/distractors/1": {
+    "text": "marron",
+    "source": "0108c1cf"
+  },
+  "a0-05-colors/quiz/1/prompt": {
+    "text": "De quelle couleur est la neige, en général ?",
+    "source": "c3bf3158"
+  },
+  "a0-05-colors/quiz/2/translation": {
+    "text": "Le ciel est bleu.",
+    "source": "bf25fdd2"
+  },
+  "a0-05-colors/quiz/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "a0-05-colors/quiz/3/answer": {
+    "text": "Ma couleur préférée, c’est le vert.",
+    "source": "c8a774ef"
+  },
+  "a0-05-colors/quiz/3/distractors/0": {
+    "text": "Ma voiture est verte.",
+    "source": "1c8cc825"
+  },
+  "a0-05-colors/quiz/3/distractors/1": {
+    "text": "Je n’aime pas le vert.",
+    "source": "7f931502"
+  },
+  "a0-05-colors/quiz/4/translation": {
+    "text": "Le sac est noir.",
+    "source": "b6534932"
+  },
+  "a0-05-colors/support/0/explanation": {
+    "text": "[[rot]] = rouge, comme [[die Tomate]] (la tomate).",
+    "source": "35c4e75b"
+  },
+  "a0-05-colors/support/0/prompt": {
+    "text": "Que veut dire cette couleur ?",
+    "source": "0f8abe67"
+  },
+  "a0-05-colors/support/0/answer": {
+    "text": "rouge",
+    "source": "bf3c6b8e"
+  },
+  "a0-05-colors/support/0/distractors/0": {
+    "text": "bleu",
+    "source": "60953282"
+  },
+  "a0-05-colors/support/0/distractors/1": {
+    "text": "jaune",
+    "source": "0cb8e9f2"
+  },
+  "a0-05-colors/support/1/explanation": {
+    "text": "Bleu = [[blau]], comme le ciel et la mer. Ne le confonds pas avec [[braun]] (marron) et [[grau]] (gris).",
+    "source": "6062acb0"
+  },
+  "a0-05-colors/support/1/prompt": {
+    "text": "Comment dit-on « bleu » en allemand ?",
+    "source": "93ea6179"
+  },
+  "a0-05-colors/support/2/explanation": {
+    "text": "La banane est jaune = [[gelb]].",
+    "source": "ce4434e0"
+  },
+  "a0-05-colors/support/2/translation": {
+    "text": "La banane est jaune.",
+    "source": "7f03ec95"
+  },
+  "a0-05-colors/support/3/explanation": {
+    "text": "L’herbe est verte = [[grün]].",
+    "source": "f56185c3"
+  },
+  "a0-05-colors/support/3/translation": {
+    "text": "L’herbe est verte.",
+    "source": "748c482e"
+  },
+  "a0-05-colors/support/4/explanation": {
+    "text": "La nuit est noire = [[schwarz]], et son contraire est [[weiß]] (blanc).",
+    "source": "733c5650"
+  },
+  "a0-05-colors/support/4/prompt": {
+    "text": "De quelle couleur est la nuit ?",
+    "source": "38a2411d"
+  },
+  "a0-05-colors/support/5/explanation": {
+    "text": "[[braun]] = marron, comme le café et le chocolat.",
+    "source": "8c31851e"
+  },
+  "a0-05-colors/support/5/prompt": {
+    "text": "Que veut dire cette couleur ?",
+    "source": "0f8abe67"
+  },
+  "a0-05-colors/support/5/answer": {
+    "text": "marron",
+    "source": "0108c1cf"
+  },
+  "a0-05-colors/support/5/distractors/0": {
+    "text": "bleu",
+    "source": "60953282"
+  },
+  "a0-05-colors/support/5/distractors/1": {
+    "text": "gris",
+    "source": "7429656f"
+  },
+  "a0-05-colors/support/6/explanation": {
+    "text": "[[rosa]] = rose. [[lila]], c’est violet.",
+    "source": "309db227"
+  },
+  "a0-05-colors/support/6/prompt": {
+    "text": "Que veut dire cette couleur ?",
+    "source": "0f8abe67"
+  },
+  "a0-05-colors/support/6/answer": {
+    "text": "rose",
+    "source": "29db9a8d"
+  },
+  "a0-05-colors/support/6/distractors/0": {
+    "text": "rouge",
+    "source": "bf3c6b8e"
+  },
+  "a0-05-colors/support/6/distractors/1": {
+    "text": "violet",
+    "source": "c0eb8f6e"
+  },
+  "a0-05-colors/support/7/explanation": {
+    "text": "Gris = [[grau]], comme une souris ou les nuages avant la pluie.",
+    "source": "0cb877f3"
+  },
+  "a0-05-colors/support/7/translation": {
+    "text": "La souris est grise.",
+    "source": "734e3349"
+  },
+  "a0-05-colors/support/8/explanation": {
+    "text": "Orange = [[orange]], comme le fruit [[die Orange]].",
+    "source": "c040ebda"
+  },
+  "a0-05-colors/support/8/prompt": {
+    "text": "Comment dit-on « orange » (la couleur) en allemand ?",
+    "source": "6d72a3a3"
+  },
+  "a0-05-colors/support/9/explanation": {
+    "text": "Violet = [[lila]]. Comme [[rosa]] et [[orange]], il ne change jamais de forme.",
+    "source": "45cb8276"
+  },
+  "a0-05-colors/support/9/prompt": {
+    "text": "Comment dit-on « violet » en allemand ?",
+    "source": "68ab042d"
+  },
+  "a0-05-colors/support/10/explanation": {
+    "text": "La question ne change pas : [[Welche Farbe hat …?]], avec le verbe [[hat]]. Dans la réponse, on utilise [[ist]] : [[Der Ball ist rot.]]",
+    "source": "3b9a5aea"
+  },
+  "a0-05-colors/support/10/translation": {
+    "text": "De quelle couleur est le ballon ?",
+    "source": "98ae6406"
+  },
+  "a0-05-colors/support/11/explanation": {
+    "text": "Pour décrire une couleur : [[ist]] + la couleur : [[Das Auto ist blau.]] Après [[ist]], la couleur reste telle quelle.",
+    "source": "9f5be5a8"
+  },
+  "a0-05-colors/support/11/translation": {
+    "text": "La voiture est bleue.",
+    "source": "70317fd4"
+  },
+  "a0-05-colors/support/12/explanation": {
+    "text": "[[die Lieblingsfarbe]] = la couleur préférée ([[Liebling]] = préféré + [[Farbe]] = couleur).",
+    "source": "51f9a655"
+  },
+  "a0-05-colors/support/12/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "a0-05-colors/support/12/answer": {
+    "text": "Ma couleur préférée, c’est le rouge.",
+    "source": "1589beac"
+  },
+  "a0-05-colors/support/12/distractors/0": {
+    "text": "Ma voiture est rouge.",
+    "source": "ce24249e"
+  },
+  "a0-05-colors/support/12/distractors/1": {
+    "text": "Je n’aime pas le rouge.",
+    "source": "47d97f1c"
+  },
+  "a0-05-colors/support/13/explanation": {
+    "text": "Le sujet [[Der Himmel]], puis [[ist]], puis la couleur [[blau]].",
+    "source": "7e00d508"
+  },
+  "a0-05-colors/support/13/translation": {
+    "text": "Le ciel est bleu.",
+    "source": "bf25fdd2"
+  },
+  "a0-05-colors/support/14/explanation": {
+    "text": "[[Welche Farbe]] au début, puis le verbe [[hat]], puis [[die Tür]].",
+    "source": "5c6f4016"
+  },
+  "a0-05-colors/support/14/translation": {
+    "text": "De quelle couleur est la porte ?",
+    "source": "82a50c4b"
+  },
+  "word/rot/meaning": {
+    "text": "rouge",
+    "source": "bf3c6b8e"
+  },
+  "word/rot/exampleTranslation": {
+    "text": "La rose est rouge.",
+    "source": "4fd6de1b"
+  },
+  "word/blau/meaning": {
+    "text": "bleu",
+    "source": "60953282"
+  },
+  "word/blau/exampleTranslation": {
+    "text": "La mer est bleue.",
+    "source": "adb91ad6"
+  },
+  "word/gelb/meaning": {
+    "text": "jaune",
+    "source": "0cb8e9f2"
+  },
+  "word/gelb/exampleTranslation": {
+    "text": "Le soleil est jaune.",
+    "source": "1e867a40"
+  },
+  "word/grün/meaning": {
+    "text": "vert",
+    "source": "6b3d8def"
+  },
+  "word/grün/exampleTranslation": {
+    "text": "L’arbre est vert.",
+    "source": "a6efcf78"
+  },
+  "word/schwarz/meaning": {
+    "text": "noir",
+    "source": "0fe002e9"
+  },
+  "word/schwarz/exampleTranslation": {
+    "text": "Mon manteau est noir.",
+    "source": "3f93112e"
+  },
+  "word/weiß/meaning": {
+    "text": "blanc",
+    "source": "c509d559"
+  },
+  "word/weiß/exampleTranslation": {
+    "text": "La neige est blanche.",
+    "source": "9bdf934b"
+  },
+  "word/grau/meaning": {
+    "text": "gris",
+    "source": "7429656f"
+  },
+  "word/grau/exampleTranslation": {
+    "text": "Le nuage est gris.",
+    "source": "a6850fa4"
+  },
+  "word/braun/meaning": {
+    "text": "marron",
+    "source": "0108c1cf"
+  },
+  "word/braun/exampleTranslation": {
+    "text": "La table est marron.",
+    "source": "1bb8f927"
+  },
+  "word/rosa/meaning": {
+    "text": "rose (la couleur)",
+    "source": "29db9a8d"
+  },
+  "word/rosa/exampleTranslation": {
+    "text": "La robe est rose.",
+    "source": "d87b6990"
+  },
+  "word/lila/meaning": {
+    "text": "violet",
+    "source": "c0eb8f6e"
+  },
+  "word/lila/exampleTranslation": {
+    "text": "La fleur est violette.",
+    "source": "0add4f3d"
+  },
+  "word/orange/meaning": {
+    "text": "orange (la couleur)",
+    "source": "e180a524"
+  },
+  "word/orange/exampleTranslation": {
+    "text": "Le jus est orange.",
+    "source": "dc77af34"
+  },
+  "word/hell/meaning": {
+    "text": "clair, lumineux",
+    "source": "b09abb4a"
+  },
+  "word/hell/exampleTranslation": {
+    "text": "La pièce est lumineuse.",
+    "source": "105ed625"
+  },
+  "word/dunkel/meaning": {
+    "text": "foncé, sombre",
+    "source": "91e6cc6b"
+  },
+  "word/dunkel/exampleTranslation": {
+    "text": "La nuit est sombre.",
+    "source": "9f2a6eeb"
+  },
+  "word/bunt/meaning": {
+    "text": "coloré, multicolore",
+    "source": "d313f82a"
+  },
+  "word/bunt/exampleTranslation": {
+    "text": "L’écharpe est multicolore.",
+    "source": "c590ad8d"
+  },
+  "word/die Farbe/meaning": {
+    "text": "la couleur",
+    "source": "2d9c2d9a"
+  },
+  "word/die Farbe/exampleTranslation": {
+    "text": "De quelle couleur est ta voiture ?",
+    "source": "a2d7caa8"
+  },
+  "word/die Lieblingsfarbe/meaning": {
+    "text": "la couleur préférée",
+    "source": "b4c028d3"
+  },
+  "word/die Lieblingsfarbe/exampleTranslation": {
+    "text": "Ma couleur préférée, c’est le bleu.",
+    "source": "657e7a99"
+  },
+  "word/der Himmel/meaning": {
+    "text": "le ciel",
+    "source": "7de87334"
+  },
+  "word/der Himmel/exampleTranslation": {
+    "text": "Le ciel est gris aujourd’hui.",
+    "source": "c30f689f"
+  },
+  "word/die Sonne/meaning": {
+    "text": "le soleil",
+    "source": "3ecc4a6a"
+  },
+  "word/die Sonne/exampleTranslation": {
+    "text": "Le soleil brille.",
+    "source": "59a71c07"
+  },
+  "word/das Meer/meaning": {
+    "text": "la mer",
+    "source": "847ae739"
+  },
+  "word/das Meer/exampleTranslation": {
+    "text": "La mer est chaude.",
+    "source": "0c800577"
+  },
+  "word/der Baum/meaning": {
+    "text": "l’arbre",
+    "source": "0049bf35"
+  },
+  "word/der Baum/exampleTranslation": {
+    "text": "L’arbre est haut.",
+    "source": "3bd39a2e"
+  },
+  "word/die Blume/meaning": {
+    "text": "la fleur",
+    "source": "7dcd8ed7"
+  },
+  "word/die Blume/exampleTranslation": {
+    "text": "La fleur sent bon.",
+    "source": "49542ba2"
+  },
+  "word/die Rose/meaning": {
+    "text": "la rose (la fleur)",
+    "source": "009cfb29"
+  },
+  "word/die Rose/exampleTranslation": {
+    "text": "Je t’offre une rose.",
+    "source": "051a1894"
+  },
+  "word/die Tomate/meaning": {
+    "text": "la tomate",
+    "source": "6e16f9cc"
+  },
+  "word/die Tomate/exampleTranslation": {
+    "text": "La tomate est rouge.",
+    "source": "10f4d19e"
+  },
+  "word/die Banane/meaning": {
+    "text": "la banane",
+    "source": "73c9ff6f"
+  },
+  "word/die Banane/exampleTranslation": {
+    "text": "La banane est jaune.",
+    "source": "7f03ec95"
+  },
+  "word/der Schnee/meaning": {
+    "text": "la neige",
+    "source": "6f9b78a5"
+  },
+  "word/der Schnee/exampleTranslation": {
+    "text": "La neige est froide.",
+    "source": "73bf33fe"
+  },
+  "word/das Kleid/meaning": {
+    "text": "la robe",
+    "source": "3124e7e2"
+  },
+  "word/das Kleid/exampleTranslation": {
+    "text": "La robe est belle.",
+    "source": "96ada9c4"
+  },
+  "word/die Tasche/meaning": {
+    "text": "le sac",
+    "source": "0d113785"
+  },
+  "word/die Tasche/exampleTranslation": {
+    "text": "Le sac est noir.",
+    "source": "b6534932"
+  },
+  "word/der Stift/meaning": {
+    "text": "le stylo",
+    "source": "69f1636d"
+  },
+  "word/der Stift/exampleTranslation": {
+    "text": "Le stylo est bleu.",
+    "source": "89dad932"
+  },
+  "word/das Gras/meaning": {
+    "text": "l’herbe",
+    "source": "6a36759e"
+  },
+  "word/das Gras/exampleTranslation": {
+    "text": "L’herbe est verte.",
+    "source": "748c482e"
+  },
+  "word/die Wolke/meaning": {
+    "text": "le nuage",
+    "source": "cfaef925"
+  },
+  "word/die Wolke/exampleTranslation": {
+    "text": "Le nuage est blanc.",
+    "source": "ef0da6da"
+  }
+}

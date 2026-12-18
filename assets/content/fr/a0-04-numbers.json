@@ -1,0 +1,658 @@
+{
+  "a0-04-numbers/title": {
+    "text": "Les nombres de 0 à 20",
+    "source": "22127306"
+  },
+  "a0-04-numbers/sections/0/title": {
+    "text": "De 0 à 10",
+    "source": "d7f16451"
+  },
+  "a0-04-numbers/sections/0/body": {
+    "text": "Tu utilises ces nombres tous les jours : pour un numéro de téléphone, un prix, un âge, l’heure. Apprends-les bien, car tous les autres nombres sont construits à partir d’eux.",
+    "source": "4eac92d6"
+  },
+  "a0-04-numbers/sections/0/phrases/0/translation": {
+    "text": "zéro",
+    "source": "9649b60f"
+  },
+  "a0-04-numbers/sections/0/phrases/0/hint": {
+    "text": "noul",
+    "source": "04044492"
+  },
+  "a0-04-numbers/sections/0/phrases/1/translation": {
+    "text": "un",
+    "source": "c5b4e44b"
+  },
+  "a0-04-numbers/sections/0/phrases/1/hint": {
+    "text": "aïnss",
+    "source": "9657bba2"
+  },
+  "a0-04-numbers/sections/0/phrases/2/translation": {
+    "text": "deux",
+    "source": "7c5e3000"
+  },
+  "a0-04-numbers/sections/0/phrases/2/hint": {
+    "text": "tsvaï",
+    "source": "9a7ff57a"
+  },
+  "a0-04-numbers/sections/0/phrases/3/translation": {
+    "text": "trois",
+    "source": "15da40ca"
+  },
+  "a0-04-numbers/sections/0/phrases/3/hint": {
+    "text": "draï",
+    "source": "96dbaba1"
+  },
+  "a0-04-numbers/sections/0/phrases/4/translation": {
+    "text": "quatre",
+    "source": "82da3427"
+  },
+  "a0-04-numbers/sections/0/phrases/4/hint": {
+    "text": "fir",
+    "source": "fa893fc3"
+  },
+  "a0-04-numbers/sections/0/phrases/5/translation": {
+    "text": "cinq",
+    "source": "15c572e3"
+  },
+  "a0-04-numbers/sections/0/phrases/5/hint": {
+    "text": "funf",
+    "source": "df6ab273"
+  },
+  "a0-04-numbers/sections/0/phrases/6/translation": {
+    "text": "six",
+    "source": "e014c915"
+  },
+  "a0-04-numbers/sections/0/phrases/6/hint": {
+    "text": "zèks",
+    "source": "dc189e66"
+  },
+  "a0-04-numbers/sections/0/phrases/7/translation": {
+    "text": "sept",
+    "source": "e6833184"
+  },
+  "a0-04-numbers/sections/0/phrases/7/hint": {
+    "text": "zibeun",
+    "source": "8e8cbdcf"
+  },
+  "a0-04-numbers/sections/0/phrases/8/translation": {
+    "text": "huit",
+    "source": "80593bcc"
+  },
+  "a0-04-numbers/sections/0/phrases/8/hint": {
+    "text": "akht",
+    "source": "3d3bc3b3"
+  },
+  "a0-04-numbers/sections/0/phrases/9/translation": {
+    "text": "neuf",
+    "source": "ea218362"
+  },
+  "a0-04-numbers/sections/0/phrases/9/hint": {
+    "text": "noïn",
+    "source": "f886ba6f"
+  },
+  "a0-04-numbers/sections/0/phrases/10/translation": {
+    "text": "dix",
+    "source": "ca7c8476"
+  },
+  "a0-04-numbers/sections/0/phrases/10/hint": {
+    "text": "tséne",
+    "source": "8d4c5b72"
+  },
+  "a0-04-numbers/sections/1/title": {
+    "text": "De 11 à 20",
+    "source": "b2acaf54"
+  },
+  "a0-04-numbers/sections/1/body": {
+    "text": "11 et 12 ont un nom à part. De 13 à 19, on dit d’abord l’unité, puis [[zehn]] : [[drei + zehn = dreizehn]].\nAttention à trois nombres qui changent un peu : [[sechzehn]] (sans s), [[siebzehn]] (sans en) et [[zwanzig]] pour vingt.",
+    "source": "532c3717"
+  },
+  "a0-04-numbers/sections/1/phrases/0/translation": {
+    "text": "onze",
+    "source": "00e5777a"
+  },
+  "a0-04-numbers/sections/1/phrases/0/hint": {
+    "text": "èlf",
+    "source": "d3b22e75"
+  },
+  "a0-04-numbers/sections/1/phrases/1/translation": {
+    "text": "douze",
+    "source": "02aa38e5"
+  },
+  "a0-04-numbers/sections/1/phrases/1/hint": {
+    "text": "tsveulf",
+    "source": "5f3c1d52"
+  },
+  "a0-04-numbers/sections/1/phrases/2/translation": {
+    "text": "treize",
+    "source": "c999f3da"
+  },
+  "a0-04-numbers/sections/1/phrases/3/translation": {
+    "text": "quatorze",
+    "source": "f9409301"
+  },
+  "a0-04-numbers/sections/1/phrases/4/translation": {
+    "text": "quinze",
+    "source": "fead695d"
+  },
+  "a0-04-numbers/sections/1/phrases/5/translation": {
+    "text": "seize",
+    "source": "aca36bdb"
+  },
+  "a0-04-numbers/sections/1/phrases/6/translation": {
+    "text": "dix-sept",
+    "source": "a094db10"
+  },
+  "a0-04-numbers/sections/1/phrases/7/translation": {
+    "text": "dix-huit",
+    "source": "da956288"
+  },
+  "a0-04-numbers/sections/1/phrases/8/translation": {
+    "text": "dix-neuf",
+    "source": "fb926e42"
+  },
+  "a0-04-numbers/sections/1/phrases/9/translation": {
+    "text": "vingt",
+    "source": "a291ae67"
+  },
+  "a0-04-numbers/sections/1/phrases/9/hint": {
+    "text": "tsvanntsich",
+    "source": "abc29a6a"
+  },
+  "a0-04-numbers/sections/2/title": {
+    "text": "Quel âge as-tu ? Quel est ton numéro ?",
+    "source": "d8db1712"
+  },
+  "a0-04-numbers/sections/2/body": {
+    "text": "Pour demander l’âge, on dit [[Wie alt bist du?]] et on répond [[Ich bin … Jahre alt.]]\nLes numéros de téléphone se lisent en général chiffre par chiffre. Beaucoup d’Allemands disent [[zwo]] au lieu de [[zwei]] au téléphone, pour ne pas le confondre avec [[drei]].",
+    "source": "b87c08e1"
+  },
+  "a0-04-numbers/sections/2/phrases/0/translation": {
+    "text": "Quel âge as-tu ?",
+    "source": "f6ff7b5e"
+  },
+  "a0-04-numbers/sections/2/phrases/1/translation": {
+    "text": "J’ai vingt ans.",
+    "source": "d4cdcec3"
+  },
+  "a0-04-numbers/sections/2/phrases/2/translation": {
+    "text": "Quel est ton numéro de téléphone ?",
+    "source": "e9f435b8"
+  },
+  "a0-04-numbers/sections/2/phrases/3/translation": {
+    "text": "zéro, un, sept, quatre…",
+    "source": "356b4b5e"
+  },
+  "a0-04-numbers/examples/0/translation": {
+    "text": "J’ai dix-huit ans.",
+    "source": "7ff21e28"
+  },
+  "a0-04-numbers/examples/1/translation": {
+    "text": "Mon frère a douze ans.",
+    "source": "7fa47c6b"
+  },
+  "a0-04-numbers/examples/2/translation": {
+    "text": "Ça coûte cinq euros.",
+    "source": "4d431025"
+  },
+  "a0-04-numbers/examples/3/translation": {
+    "text": "J’ai deux enfants.",
+    "source": "e94feb65"
+  },
+  "a0-04-numbers/examples/4/translation": {
+    "text": "La chambre numéro onze, s’il vous plaît.",
+    "source": "04075d5c"
+  },
+  "a0-04-numbers/examples/5/translation": {
+    "text": "Le bus numéro sept arrive.",
+    "source": "af3ad9fc"
+  },
+  "a0-04-numbers/examples/6/translation": {
+    "text": "Quel âge a Lara ? – Seize ans.",
+    "source": "76778a21"
+  },
+  "a0-04-numbers/examples/7/translation": {
+    "text": "Dix plus dix font vingt.",
+    "source": "26a71448"
+  },
+  "a0-04-numbers/exercises/0/explanation": {
+    "text": "[[fünfzehn]] = [[fünf]] (5) + [[zehn]] (10) = 15. De 13 à 19, on dit d’abord l’unité, puis [[zehn]].",
+    "source": "c561576a"
+  },
+  "a0-04-numbers/exercises/0/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a0-04-numbers/exercises/1/explanation": {
+    "text": "7 = [[sieben]]. [[siebzehn]], c’est 17, et [[sechs]], c’est 6.",
+    "source": "baf47ddc"
+  },
+  "a0-04-numbers/exercises/1/prompt": {
+    "text": "Comment écrit-on 7 en allemand ?",
+    "source": "fa8a2008"
+  },
+  "a0-04-numbers/exercises/2/explanation": {
+    "text": "Après [[vier]] (4) vient [[fünf]] (5). Remarque le [[ü]] de [[fünf]].",
+    "source": "af0155be"
+  },
+  "a0-04-numbers/exercises/2/translation": {
+    "text": "un, deux, trois, quatre, cinq",
+    "source": "ba0c37e3"
+  },
+  "a0-04-numbers/exercises/3/explanation": {
+    "text": "Pour l’âge, l’allemand dit : [[Ich bin]] + le nombre + [[Jahre alt]]. On utilise [[sein]] (être), pas « avoir » comme en français.",
+    "source": "6373ff15"
+  },
+  "a0-04-numbers/exercises/3/translation": {
+    "text": "J’ai vingt ans.",
+    "source": "d4cdcec3"
+  },
+  "a0-04-numbers/exercises/4/explanation": {
+    "text": "3 = [[drei]], qui se prononce « draï », car [[ei]] se prononce « aï ».",
+    "source": "f38ce57d"
+  },
+  "a0-04-numbers/exercises/4/prompt": {
+    "text": "Écris le nombre 3 en allemand.",
+    "source": "6764a77f"
+  },
+  "a0-04-numbers/quiz/0/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a0-04-numbers/quiz/1/prompt": {
+    "text": "Quelle est la bonne orthographe de 16 ?",
+    "source": "827adbc6"
+  },
+  "a0-04-numbers/quiz/2/translation": {
+    "text": "dix, onze, douze, treize",
+    "source": "ed908d84"
+  },
+  "a0-04-numbers/quiz/3/prompt": {
+    "text": "Que demande cette personne ?",
+    "source": "07c05178"
+  },
+  "a0-04-numbers/quiz/3/answer": {
+    "text": "Quel âge as-tu ?",
+    "source": "f6ff7b5e"
+  },
+  "a0-04-numbers/quiz/3/distractors/0": {
+    "text": "Quel est ton numéro de téléphone ?",
+    "source": "e9f435b8"
+  },
+  "a0-04-numbers/quiz/3/distractors/1": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a0-04-numbers/quiz/4/translation": {
+    "text": "Ça coûte neuf euros.",
+    "source": "a9476c80"
+  },
+  "a0-04-numbers/support/0/explanation": {
+    "text": "[[acht]] = 8. 18, c’est [[achtzehn]].",
+    "source": "7fffe527"
+  },
+  "a0-04-numbers/support/0/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a0-04-numbers/support/1/explanation": {
+    "text": "0 = [[null]], avec deux [[l]]. [[nein]] veut dire « non ».",
+    "source": "a2941a65"
+  },
+  "a0-04-numbers/support/1/prompt": {
+    "text": "Comment écrit-on 0 en allemand ?",
+    "source": "1ec7aa4d"
+  },
+  "a0-04-numbers/support/2/explanation": {
+    "text": "Entre [[sieben]] (7) et [[neun]] (9), il y a [[acht]] (8).",
+    "source": "8c833a00"
+  },
+  "a0-04-numbers/support/2/translation": {
+    "text": "six, sept, huit, neuf",
+    "source": "fbcf06c6"
+  },
+  "a0-04-numbers/support/3/explanation": {
+    "text": "Deux frères : deux = [[zwei]]. [[zwölf]], c’est 12.",
+    "source": "8aca2c88"
+  },
+  "a0-04-numbers/support/3/translation": {
+    "text": "J’ai deux frères.",
+    "source": "7acd224c"
+  },
+  "a0-04-numbers/support/4/explanation": {
+    "text": "[[neun]] = 9, qui se prononce « noïn », car [[eu]] se prononce « oï ».",
+    "source": "1882e2b4"
+  },
+  "a0-04-numbers/support/4/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a0-04-numbers/support/5/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a0-04-numbers/support/6/explanation": {
+    "text": "Pour 17, on enlève [[-en]] de [[sieben]] : [[siebzehn]]. De même, pour 16, on enlève le [[s]] de [[sechs]] : [[sechzehn]]. [[siebzig]], c’est 70.",
+    "source": "fe030702"
+  },
+  "a0-04-numbers/support/6/prompt": {
+    "text": "Quelle est la bonne orthographe de 17 ?",
+    "source": "136928f1"
+  },
+  "a0-04-numbers/support/7/explanation": {
+    "text": "11 et 12 ont un nom à part : [[elf]] et [[zwölf]]. Ils ne se forment pas avec [[zehn]].",
+    "source": "124cb5fa"
+  },
+  "a0-04-numbers/support/7/prompt": {
+    "text": "Comment écrit-on 11 en allemand ?",
+    "source": "3e1bdbff"
+  },
+  "a0-04-numbers/support/8/explanation": {
+    "text": "20 = [[zwanzig]], qui vient après [[neunzehn]] (19).",
+    "source": "a84f718b"
+  },
+  "a0-04-numbers/support/8/translation": {
+    "text": "dix-huit, dix-neuf, vingt",
+    "source": "51aa00b5"
+  },
+  "a0-04-numbers/support/9/explanation": {
+    "text": "14 = [[vier]] + [[zehn]] = [[vierzehn]]. [[vierzig]], c’est 40.",
+    "source": "24f81fe2"
+  },
+  "a0-04-numbers/support/9/translation": {
+    "text": "Il a quatorze ans.",
+    "source": "dcc94c78"
+  },
+  "a0-04-numbers/support/10/explanation": {
+    "text": "Pour demander l’âge : [[Wie alt bist du?]], avec le verbe [[sein]] et non [[haben]].",
+    "source": "37392edd"
+  },
+  "a0-04-numbers/support/10/prompt": {
+    "text": "Comment demandes-tu son âge à ton ami ?",
+    "source": "3a13a7b4"
+  },
+  "a0-04-numbers/support/11/explanation": {
+    "text": "En allemand, l’âge se dit avec [[sein]] : [[Ich bin … Jahre alt]], et non avec [[haben]] comme le « j’ai » du français.",
+    "source": "9c34c8b3"
+  },
+  "a0-04-numbers/support/11/translation": {
+    "text": "J’ai dix-neuf ans.",
+    "source": "4ec474b4"
+  },
+  "a0-04-numbers/support/12/explanation": {
+    "text": "[[die Telefonnummer]] = le numéro de téléphone. On le lit en général chiffre par chiffre : [[null, eins, sieben …]]",
+    "source": "51954049"
+  },
+  "a0-04-numbers/support/12/prompt": {
+    "text": "Que veut dire cette question ?",
+    "source": "3fa24ea1"
+  },
+  "a0-04-numbers/support/12/answer": {
+    "text": "Quel est ton numéro de téléphone ?",
+    "source": "e9f435b8"
+  },
+  "a0-04-numbers/support/12/distractors/0": {
+    "text": "Quel âge as-tu ?",
+    "source": "f6ff7b5e"
+  },
+  "a0-04-numbers/support/12/distractors/1": {
+    "text": "Quelle est ton adresse ?",
+    "source": "74ec3a20"
+  },
+  "a0-04-numbers/support/13/explanation": {
+    "text": "Le sujet [[Meine Tochter]], puis [[ist]], puis le nombre, puis [[Jahre alt]].",
+    "source": "722b8a56"
+  },
+  "a0-04-numbers/support/13/translation": {
+    "text": "Ma fille a huit ans.",
+    "source": "97f47c4b"
+  },
+  "a0-04-numbers/support/14/explanation": {
+    "text": "[[Wie alt]] au début, puis le verbe [[sind]] (avec [[Sie]]), puis [[Sie]].",
+    "source": "33da99a0"
+  },
+  "a0-04-numbers/support/14/translation": {
+    "text": "Quel âge avez-vous ?",
+    "source": "6be4dacc"
+  },
+  "word/null/meaning": {
+    "text": "zéro",
+    "source": "9649b60f"
+  },
+  "word/null/exampleTranslation": {
+    "text": "Mon numéro commence par zéro.",
+    "source": "1f8dafe3"
+  },
+  "word/eins/meaning": {
+    "text": "un",
+    "source": "c5b4e44b"
+  },
+  "word/eins/exampleTranslation": {
+    "text": "Un plus un font deux.",
+    "source": "f13a4939"
+  },
+  "word/zwei/meaning": {
+    "text": "deux",
+    "source": "7c5e3000"
+  },
+  "word/zwei/exampleTranslation": {
+    "text": "J’ai deux frères.",
+    "source": "7acd224c"
+  },
+  "word/drei/meaning": {
+    "text": "trois",
+    "source": "15da40ca"
+  },
+  "word/drei/exampleTranslation": {
+    "text": "Nous sommes trois amis.",
+    "source": "0a5bc7b9"
+  },
+  "word/vier/meaning": {
+    "text": "quatre",
+    "source": "82da3427"
+  },
+  "word/vier/exampleTranslation": {
+    "text": "La table a quatre pieds.",
+    "source": "7f9e1c88"
+  },
+  "word/fünf/meaning": {
+    "text": "cinq",
+    "source": "15c572e3"
+  },
+  "word/fünf/exampleTranslation": {
+    "text": "La main a cinq doigts.",
+    "source": "49791b09"
+  },
+  "word/sechs/meaning": {
+    "text": "six",
+    "source": "e014c915"
+  },
+  "word/sechs/exampleTranslation": {
+    "text": "Le cours commence à six heures.",
+    "source": "a99c58cd"
+  },
+  "word/sieben/meaning": {
+    "text": "sept",
+    "source": "e6833184"
+  },
+  "word/sieben/exampleTranslation": {
+    "text": "La semaine a sept jours.",
+    "source": "e48804d0"
+  },
+  "word/acht/meaning": {
+    "text": "huit",
+    "source": "80593bcc"
+  },
+  "word/acht/exampleTranslation": {
+    "text": "Je me lève à huit heures.",
+    "source": "9bb8845c"
+  },
+  "word/neun/meaning": {
+    "text": "neuf",
+    "source": "ea218362"
+  },
+  "word/neun/exampleTranslation": {
+    "text": "Ça coûte neuf euros.",
+    "source": "a9476c80"
+  },
+  "word/zehn/meaning": {
+    "text": "dix",
+    "source": "ca7c8476"
+  },
+  "word/zehn/exampleTranslation": {
+    "text": "Je compte jusqu’à dix.",
+    "source": "e5e9cb1c"
+  },
+  "word/elf/meaning": {
+    "text": "onze",
+    "source": "00e5777a"
+  },
+  "word/elf/exampleTranslation": {
+    "text": "Une équipe de foot a onze joueurs.",
+    "source": "ad7ded78"
+  },
+  "word/zwölf/meaning": {
+    "text": "douze",
+    "source": "02aa38e5"
+  },
+  "word/zwölf/exampleTranslation": {
+    "text": "L’année a douze mois.",
+    "source": "4d5b19fe"
+  },
+  "word/dreizehn/meaning": {
+    "text": "treize",
+    "source": "c999f3da"
+  },
+  "word/dreizehn/exampleTranslation": {
+    "text": "Mon frère a treize ans.",
+    "source": "44e5a069"
+  },
+  "word/vierzehn/meaning": {
+    "text": "quatorze",
+    "source": "f9409301"
+  },
+  "word/vierzehn/exampleTranslation": {
+    "text": "Nous avons quatorze jours de vacances.",
+    "source": "089c4e2e"
+  },
+  "word/fünfzehn/meaning": {
+    "text": "quinze",
+    "source": "fead695d"
+  },
+  "word/fünfzehn/exampleTranslation": {
+    "text": "Le bus arrive dans quinze minutes.",
+    "source": "a5086c22"
+  },
+  "word/sechzehn/meaning": {
+    "text": "seize",
+    "source": "aca36bdb"
+  },
+  "word/sechzehn/exampleTranslation": {
+    "text": "Elle a seize ans.",
+    "source": "25d5a797"
+  },
+  "word/siebzehn/meaning": {
+    "text": "dix-sept",
+    "source": "a094db10"
+  },
+  "word/siebzehn/exampleTranslation": {
+    "text": "Il y a dix-sept élèves dans la classe.",
+    "source": "db05eea3"
+  },
+  "word/achtzehn/meaning": {
+    "text": "dix-huit",
+    "source": "da956288"
+  },
+  "word/achtzehn/exampleTranslation": {
+    "text": "À dix-huit ans, on a le droit de voter.",
+    "source": "161fef8a"
+  },
+  "word/neunzehn/meaning": {
+    "text": "dix-neuf",
+    "source": "fb926e42"
+  },
+  "word/neunzehn/exampleTranslation": {
+    "text": "J’ai dix-neuf ans.",
+    "source": "4ec474b4"
+  },
+  "word/zwanzig/meaning": {
+    "text": "vingt",
+    "source": "a291ae67"
+  },
+  "word/zwanzig/exampleTranslation": {
+    "text": "Le livre coûte vingt euros.",
+    "source": "127f02f2"
+  },
+  "word/alt/meaning": {
+    "text": "âgé / vieux",
+    "source": "f3f2479d"
+  },
+  "word/alt/exampleTranslation": {
+    "text": "Quel âge as-tu ?",
+    "source": "f6ff7b5e"
+  },
+  "word/kosten/meaning": {
+    "text": "coûter",
+    "source": "104b61a7"
+  },
+  "word/kosten/exampleTranslation": {
+    "text": "Combien coûte le pain ?",
+    "source": "4cdb66e6"
+  },
+  "word/zählen/meaning": {
+    "text": "compter",
+    "source": "ae1362fe"
+  },
+  "word/zählen/exampleTranslation": {
+    "text": "Tu sais compter jusqu’à vingt ?",
+    "source": "0f233e04"
+  },
+  "word/die Zahl/meaning": {
+    "text": "le nombre",
+    "source": "ebc4891a"
+  },
+  "word/die Zahl/exampleTranslation": {
+    "text": "Sept est mon nombre préféré.",
+    "source": "52fef231"
+  },
+  "word/die Nummer/meaning": {
+    "text": "le numéro",
+    "source": "93c42f97"
+  },
+  "word/die Nummer/exampleTranslation": {
+    "text": "Quel est le numéro de la maison ?",
+    "source": "f92e5174"
+  },
+  "word/die Telefonnummer/meaning": {
+    "text": "le numéro de téléphone",
+    "source": "6cea04d0"
+  },
+  "word/die Telefonnummer/exampleTranslation": {
+    "text": "Quel est votre numéro de téléphone ?",
+    "source": "e7f78dda"
+  },
+  "word/das Jahr/meaning": {
+    "text": "l’année, l’an",
+    "source": "17a9a038"
+  },
+  "word/das Jahr/exampleTranslation": {
+    "text": "L’année a douze mois.",
+    "source": "4d5b19fe"
+  },
+  "word/der Euro/meaning": {
+    "text": "l’euro",
+    "source": "0807c971"
+  },
+  "word/der Euro/exampleTranslation": {
+    "text": "Ça coûte dix euros.",
+    "source": "927e5b6c"
+  },
+  "word/das Handy/meaning": {
+    "text": "le téléphone portable",
+    "source": "75c27ebb"
+  },
+  "word/das Handy/exampleTranslation": {
+    "text": "Mon portable est neuf.",
+    "source": "ccc7f86c"
+  }
+}
