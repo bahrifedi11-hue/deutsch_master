@@ -9,6 +9,7 @@ import 'package:deutsch_master/data/exercise_keys.dart';
 import 'package:deutsch_master/data/vocabulary_exercises.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
+import 'package:deutsch_master/models/exam.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
@@ -188,5 +189,22 @@ void main() {
       expect(c.isTranslated('a0-01-alphabet'), isFalse);
       expect(c.levelDefinitions.first.lessons.first.title, 'الحروف والنطق');
     });
+  });
+
+  // بالترجمة الحقيقية (assets/content/fr): A0 مترجم كامل.
+  test('A0 بالفرنسية: الدروس والامتحانات الشاملة الكل تتفتح', () async {
+    final c = await makeController();
+    c.developerMode = true;
+    await c.setLanguage(AppLanguage.french);
+    final a0 = c.levelDefinitions.first;
+    for (final l in a0.lessons) {
+      expect(c.isTranslated(l.id), isTrue, reason: l.id);
+    }
+    for (final e in a0.levelExams) {
+      expect(c.isTranslated(e.id), isTrue, reason: e.id);
+      final grammar = c.localizedExam(e).sections.whereType<GrammarSection>();
+      expect(grammar.first.parts.first.instruction, startsWith('Choisis'));
+    }
+    c.developerMode = false;
   });
 }
