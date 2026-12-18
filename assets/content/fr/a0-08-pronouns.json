@@ -1,0 +1,630 @@
+{
+  "a0-08-pronouns/title": {
+    "text": "Les pronoms personnels",
+    "source": "c8ec78aa"
+  },
+  "a0-08-pronouns/sections/0/title": {
+    "text": "Le singulier",
+    "source": "457015b3"
+  },
+  "a0-08-pronouns/sections/0/body": {
+    "text": "Les pronoms remplacent les noms. Remarque que [[ich]] s’écrit avec une minuscule, sauf en début de phrase.",
+    "source": "e657749a"
+  },
+  "a0-08-pronouns/sections/0/phrases/0/translation": {
+    "text": "je",
+    "source": "3155506a"
+  },
+  "a0-08-pronouns/sections/0/phrases/0/hint": {
+    "text": "ich (ch doux)",
+    "source": "084ace09"
+  },
+  "a0-08-pronouns/sections/0/phrases/1/translation": {
+    "text": "tu (familier)",
+    "source": "e6de6634"
+  },
+  "a0-08-pronouns/sections/0/phrases/1/hint": {
+    "text": "dou",
+    "source": "3a6c72c1"
+  },
+  "a0-08-pronouns/sections/0/phrases/2/translation": {
+    "text": "il",
+    "source": "a5840e48"
+  },
+  "a0-08-pronouns/sections/0/phrases/2/hint": {
+    "text": "èr",
+    "source": "0b4ad2c2"
+  },
+  "a0-08-pronouns/sections/0/phrases/3/translation": {
+    "text": "elle",
+    "source": "a784116e"
+  },
+  "a0-08-pronouns/sections/0/phrases/3/hint": {
+    "text": "zi",
+    "source": "e0e6b8b8"
+  },
+  "a0-08-pronouns/sections/0/phrases/4/translation": {
+    "text": "il / elle (pour le neutre)",
+    "source": "b3e87adb"
+  },
+  "a0-08-pronouns/sections/0/phrases/4/hint": {
+    "text": "èss",
+    "source": "c4f1994b"
+  },
+  "a0-08-pronouns/sections/1/title": {
+    "text": "Le pluriel et la forme de politesse",
+    "source": "6f14108c"
+  },
+  "a0-08-pronouns/sections/1/body": {
+    "text": "Au pluriel, [[wir]] veut dire « nous ».\nAttention : [[sie]] avec une minuscule peut vouloir dire « elle » ou « ils / elles », alors que [[Sie]] avec une majuscule, c’est le « vous » de politesse, pour une ou plusieurs personnes.",
+    "source": "972a7a34"
+  },
+  "a0-08-pronouns/sections/1/phrases/0/translation": {
+    "text": "nous",
+    "source": "0854ccf6"
+  },
+  "a0-08-pronouns/sections/1/phrases/0/hint": {
+    "text": "vir",
+    "source": "47c43ccf"
+  },
+  "a0-08-pronouns/sections/1/phrases/1/translation": {
+    "text": "vous (plusieurs personnes, familier)",
+    "source": "f0936b5f"
+  },
+  "a0-08-pronouns/sections/1/phrases/1/hint": {
+    "text": "ir",
+    "source": "0b4ad2c2"
+  },
+  "a0-08-pronouns/sections/1/phrases/2/translation": {
+    "text": "ils / elles",
+    "source": "12321faf"
+  },
+  "a0-08-pronouns/sections/1/phrases/2/hint": {
+    "text": "zi",
+    "source": "e0e6b8b8"
+  },
+  "a0-08-pronouns/sections/1/phrases/3/translation": {
+    "text": "vous (politesse)",
+    "source": "b04f098b"
+  },
+  "a0-08-pronouns/sections/1/phrases/3/hint": {
+    "text": "zi",
+    "source": "e0e6b8b8"
+  },
+  "a0-08-pronouns/sections/2/title": {
+    "text": "Le pronom change la fin du verbe",
+    "source": "b81e7d06"
+  },
+  "a0-08-pronouns/sections/2/body": {
+    "text": "Comme tu l’as vu dans la leçon « Se présenter », la fin du verbe change avec chaque pronom. Voici le verbe [[wohnen]] (habiter) avec tous les pronoms :",
+    "source": "14dcb416"
+  },
+  "a0-08-pronouns/sections/2/phrases/0/translation": {
+    "text": "j’habite · tu habites",
+    "source": "d1a27a53"
+  },
+  "a0-08-pronouns/sections/2/phrases/1/translation": {
+    "text": "il / elle habite",
+    "source": "90596f1b"
+  },
+  "a0-08-pronouns/sections/2/phrases/2/translation": {
+    "text": "nous habitons · vous habitez",
+    "source": "88f0ace7"
+  },
+  "a0-08-pronouns/sections/2/phrases/3/translation": {
+    "text": "ils habitent / vous habitez (politesse)",
+    "source": "37112b83"
+  },
+  "a0-08-pronouns/examples/0/translation": {
+    "text": "J’habite à Hambourg.",
+    "source": "578377c0"
+  },
+  "a0-08-pronouns/examples/1/translation": {
+    "text": "Tu viens de Syrie.",
+    "source": "e4193b67"
+  },
+  "a0-08-pronouns/examples/2/translation": {
+    "text": "Il s’appelle Youssef.",
+    "source": "8344c1de"
+  },
+  "a0-08-pronouns/examples/3/translation": {
+    "text": "Elle s’appelle Mona.",
+    "source": "3ae8ab81"
+  },
+  "a0-08-pronouns/examples/4/translation": {
+    "text": "Nous apprenons l’allemand.",
+    "source": "37ef153f"
+  },
+  "a0-08-pronouns/examples/5/translation": {
+    "text": "Vous habitez à Cologne.",
+    "source": "bb9089da"
+  },
+  "a0-08-pronouns/examples/6/translation": {
+    "text": "Ils viennent du Maroc.",
+    "source": "75413af3"
+  },
+  "a0-08-pronouns/examples/7/translation": {
+    "text": "D’où venez-vous, monsieur Weber ?",
+    "source": "8fe4b8dd"
+  },
+  "a0-08-pronouns/exercises/0/explanation": {
+    "text": "[[wir]] = nous. [[ihr]] = vous (entre amis), et [[sie]] (minuscule, avec un verbe au pluriel) = ils.",
+    "source": "8b1f69f9"
+  },
+  "a0-08-pronouns/exercises/0/prompt": {
+    "text": "Que veut dire ce pronom ?",
+    "source": "ae7cbbf0"
+  },
+  "a0-08-pronouns/exercises/0/answer": {
+    "text": "nous",
+    "source": "0854ccf6"
+  },
+  "a0-08-pronouns/exercises/0/distractors/0": {
+    "text": "vous",
+    "source": "ddd9771f"
+  },
+  "a0-08-pronouns/exercises/0/distractors/1": {
+    "text": "ils",
+    "source": "a284098f"
+  },
+  "a0-08-pronouns/exercises/1/explanation": {
+    "text": "Ahmed est un homme, donc on utilise [[er]] (il). [[sie]] = elle, et [[es]] sert pour les noms neutres comme [[das Kind]].",
+    "source": "38596e27"
+  },
+  "a0-08-pronouns/exercises/1/prompt": {
+    "text": "Tu parles de ton ami Ahmed. Quel pronom utilises-tu ?",
+    "source": "82922eb5"
+  },
+  "a0-08-pronouns/exercises/2/explanation": {
+    "text": "Le verbe [[lernen]] finit par [[-en]] : c’est la terminaison de [[wir]]. Avec [[ich]], on dit [[lerne]], et avec [[du]], [[lernst]].",
+    "source": "b8f18dd0"
+  },
+  "a0-08-pronouns/exercises/2/translation": {
+    "text": "Nous apprenons l’allemand.",
+    "source": "37ef153f"
+  },
+  "a0-08-pronouns/exercises/3/explanation": {
+    "text": "Ici, [[Sie]] = elle : le verbe [[heißt]], qui finit par [[-t]], montre que c’est un singulier. L’ordre : le pronom, puis le verbe, puis le prénom.",
+    "source": "6c32f589"
+  },
+  "a0-08-pronouns/exercises/3/translation": {
+    "text": "Elle s’appelle Mona.",
+    "source": "3ae8ab81"
+  },
+  "a0-08-pronouns/exercises/4/explanation": {
+    "text": "Il = [[er]], et le verbe finit par [[-t]] : [[er kommt]]. Ici, il prend une majuscule parce qu’il est en début de phrase.",
+    "source": "0d72a067"
+  },
+  "a0-08-pronouns/exercises/4/prompt": {
+    "text": "Écris le bon pronom : [[___ kommt aus Jordanien.]] (Il vient de Jordanie.)",
+    "source": "30fb1af2"
+  },
+  "a0-08-pronouns/quiz/0/prompt": {
+    "text": "Que veut dire ce pronom ?",
+    "source": "ae7cbbf0"
+  },
+  "a0-08-pronouns/quiz/0/answer": {
+    "text": "vous (entre amis)",
+    "source": "ddd9771f"
+  },
+  "a0-08-pronouns/quiz/0/distractors/0": {
+    "text": "nous",
+    "source": "0854ccf6"
+  },
+  "a0-08-pronouns/quiz/0/distractors/1": {
+    "text": "il",
+    "source": "a5840e48"
+  },
+  "a0-08-pronouns/quiz/1/prompt": {
+    "text": "Tu parles poliment à ton chef au travail. Quel pronom utilises-tu ?",
+    "source": "2acbba8b"
+  },
+  "a0-08-pronouns/quiz/2/translation": {
+    "text": "Tu habites à Berlin.",
+    "source": "6864f968"
+  },
+  "a0-08-pronouns/quiz/3/translation": {
+    "text": "Il habite à Vienne.",
+    "source": "be44dff8"
+  },
+  "a0-08-pronouns/quiz/4/translation": {
+    "text": "Nous venons de Tunisie.",
+    "source": "8c6de0f6"
+  },
+  "a0-08-pronouns/support/0/explanation": {
+    "text": "[[ich]] = je. Il s’écrit avec une minuscule, sauf en début de phrase.",
+    "source": "cd063ca1"
+  },
+  "a0-08-pronouns/support/0/prompt": {
+    "text": "Que veut dire ce pronom ?",
+    "source": "ae7cbbf0"
+  },
+  "a0-08-pronouns/support/0/answer": {
+    "text": "je",
+    "source": "3155506a"
+  },
+  "a0-08-pronouns/support/0/distractors/0": {
+    "text": "tu",
+    "source": "26553f19"
+  },
+  "a0-08-pronouns/support/0/distractors/1": {
+    "text": "il",
+    "source": "a5840e48"
+  },
+  "a0-08-pronouns/support/1/explanation": {
+    "text": "Pour un féminin singulier, on utilise [[sie]] (elle) : [[Salma ist nett. Sie wohnt in Bonn.]]",
+    "source": "8fd15442"
+  },
+  "a0-08-pronouns/support/1/prompt": {
+    "text": "Tu parles de ton amie Salma. Quel pronom utilises-tu ?",
+    "source": "cf3ecc86"
+  },
+  "a0-08-pronouns/support/2/explanation": {
+    "text": "[[das Kind]] est neutre ([[das]]), et le pronom neutre est [[es]] : [[Das Kind spielt. Es ist klein.]]",
+    "source": "0a80b6f2"
+  },
+  "a0-08-pronouns/support/2/prompt": {
+    "text": "Quel pronom remplace [[das Kind]] ?",
+    "source": "263d2302"
+  },
+  "a0-08-pronouns/support/3/explanation": {
+    "text": "Le verbe [[bist]] va seulement avec [[du]] (tu).",
+    "source": "636bcb43"
+  },
+  "a0-08-pronouns/support/3/translation": {
+    "text": "Tu es mon ami.",
+    "source": "730a3614"
+  },
+  "a0-08-pronouns/support/4/explanation": {
+    "text": "[[mein Bruder]] est masculin, donc on le remplace par [[er]] (il).",
+    "source": "4c43a574"
+  },
+  "a0-08-pronouns/support/4/translation": {
+    "text": "Mon frère est professeur. Il travaille à Bonn.",
+    "source": "34c0f150"
+  },
+  "a0-08-pronouns/support/5/explanation": {
+    "text": "Pour parler à plusieurs personnes de façon familière, on utilise [[ihr]] (vous).",
+    "source": "482ed0fc"
+  },
+  "a0-08-pronouns/support/5/prompt": {
+    "text": "Tu parles à deux amis en même temps. Quel pronom utilises-tu ?",
+    "source": "8a02344d"
+  },
+  "a0-08-pronouns/support/6/explanation": {
+    "text": "[[Sie]] avec une majuscule = vous (politesse). [[sie]] avec une minuscule = elle ou ils.",
+    "source": "cd7678f6"
+  },
+  "a0-08-pronouns/support/6/prompt": {
+    "text": "Quelle est la différence entre [[sie]] et [[Sie]] ?",
+    "source": "7cd67e46"
+  },
+  "a0-08-pronouns/support/6/answer": {
+    "text": "[[Sie]] avec une majuscule sert à vouvoyer",
+    "source": "e2d1e0f7"
+  },
+  "a0-08-pronouns/support/6/distractors/0": {
+    "text": "Il n’y a aucune différence",
+    "source": "48679d68"
+  },
+  "a0-08-pronouns/support/6/distractors/1": {
+    "text": "[[sie]] avec une minuscule sert à vouvoyer",
+    "source": "31b8667e"
+  },
+  "a0-08-pronouns/support/7/explanation": {
+    "text": "Avec [[Frau]] ou [[Herr]], on vouvoie avec [[Sie]], et le verbe finit par [[-en]] : [[kommen Sie]].",
+    "source": "5a768f38"
+  },
+  "a0-08-pronouns/support/7/translation": {
+    "text": "Madame Müller, d’où venez-vous ?",
+    "source": "aa8bcfd5"
+  },
+  "a0-08-pronouns/support/8/explanation": {
+    "text": "Deux personnes dont on parle = ils = [[sie]], qui s’écrit [[Sie]] en début de phrase. Le verbe [[wohnen]] a la terminaison du pluriel, [[-en]].",
+    "source": "dd6f5166"
+  },
+  "a0-08-pronouns/support/8/translation": {
+    "text": "Lisa et Tom ? Ils habitent à Hambourg.",
+    "source": "81a9a497"
+  },
+  "a0-08-pronouns/support/9/explanation": {
+    "text": "[[wir]] = nous, et le verbe [[sind]] vient de [[sein]] (être).",
+    "source": "67dacc92"
+  },
+  "a0-08-pronouns/support/9/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "a0-08-pronouns/support/9/answer": {
+    "text": "Nous sommes amis.",
+    "source": "09da74ea"
+  },
+  "a0-08-pronouns/support/9/distractors/0": {
+    "text": "Vous êtes amis.",
+    "source": "492c52e3"
+  },
+  "a0-08-pronouns/support/9/distractors/1": {
+    "text": "Ils sont amis.",
+    "source": "06a65773"
+  },
+  "a0-08-pronouns/support/10/explanation": {
+    "text": "Avec [[er]], [[sie]] (elle) et [[es]], le verbe finit par [[-t]] : [[sie lernt]].",
+    "source": "89b903e7"
+  },
+  "a0-08-pronouns/support/10/translation": {
+    "text": "Elle apprend l’allemand.",
+    "source": "86800b56"
+  },
+  "a0-08-pronouns/support/11/explanation": {
+    "text": "Avec [[ihr]], le verbe finit aussi par [[-t]] : [[ihr wohnt]], comme [[er wohnt]].",
+    "source": "77965a53"
+  },
+  "a0-08-pronouns/support/11/translation": {
+    "text": "Vous habitez à Berlin.",
+    "source": "298b7ed0"
+  },
+  "a0-08-pronouns/support/12/explanation": {
+    "text": "Avec [[ich]], le verbe finit par [[-e]] : [[ich trinke]].",
+    "source": "908c7fd1"
+  },
+  "a0-08-pronouns/support/12/translation": {
+    "text": "Je bois du thé.",
+    "source": "ef4680d7"
+  },
+  "a0-08-pronouns/support/13/explanation": {
+    "text": "Avec [[du]], le verbe finit par [[-st]] : [[du spielst]].",
+    "source": "4e7b8074"
+  },
+  "a0-08-pronouns/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a0-08-pronouns/support/14/explanation": {
+    "text": "Le pronom [[Ihr]], puis le verbe [[lernt]] (terminaison [[-t]]), puis [[Deutsch]].",
+    "source": "ffa5bc95"
+  },
+  "a0-08-pronouns/support/14/translation": {
+    "text": "Vous apprenez l’allemand.",
+    "source": "9792a46f"
+  },
+  "word/ich/meaning": {
+    "text": "je",
+    "source": "3155506a"
+  },
+  "word/ich/exampleTranslation": {
+    "text": "Je suis Leila.",
+    "source": "e9d0c6a7"
+  },
+  "word/du/meaning": {
+    "text": "tu",
+    "source": "4df577bc"
+  },
+  "word/du/exampleTranslation": {
+    "text": "Tu es gentil.",
+    "source": "3592ec40"
+  },
+  "word/er/meaning": {
+    "text": "il",
+    "source": "a5840e48"
+  },
+  "word/er/exampleTranslation": {
+    "text": "C’est mon professeur.",
+    "source": "49c71bf7"
+  },
+  "word/sie/meaning": {
+    "text": "elle / ils, elles",
+    "source": "de32edd7"
+  },
+  "word/sie/exampleTranslation": {
+    "text": "Elle habite à Bonn.",
+    "source": "567f9eeb"
+  },
+  "word/es/meaning": {
+    "text": "il / elle (neutre)",
+    "source": "f3fa0245"
+  },
+  "word/es/exampleTranslation": {
+    "text": "L’enfant est petit. Il a deux ans.",
+    "source": "03344eb0"
+  },
+  "word/wir/meaning": {
+    "text": "nous",
+    "source": "0854ccf6"
+  },
+  "word/wir/exampleTranslation": {
+    "text": "Nous apprenons ensemble.",
+    "source": "56500b7c"
+  },
+  "word/ihr/meaning": {
+    "text": "vous (entre amis)",
+    "source": "ddd9771f"
+  },
+  "word/ihr/exampleTranslation": {
+    "text": "Vous êtes mes amis.",
+    "source": "89454851"
+  },
+  "word/Sie/meaning": {
+    "text": "vous (politesse)",
+    "source": "10629541"
+  },
+  "word/Sie/exampleTranslation": {
+    "text": "D’où venez-vous ?",
+    "source": "87b7b50e"
+  },
+  "word/lernen/meaning": {
+    "text": "apprendre",
+    "source": "2d178c52"
+  },
+  "word/lernen/exampleTranslation": {
+    "text": "Nous apprenons l’allemand.",
+    "source": "374fbc84"
+  },
+  "word/machen/meaning": {
+    "text": "faire",
+    "source": "43234db6"
+  },
+  "word/machen/exampleTranslation": {
+    "text": "Qu’est-ce que tu fais ?",
+    "source": "09619416"
+  },
+  "word/spielen/meaning": {
+    "text": "jouer",
+    "source": "7217eccc"
+  },
+  "word/spielen/exampleTranslation": {
+    "text": "Les enfants jouent dans le jardin.",
+    "source": "89bc312e"
+  },
+  "word/trinken/meaning": {
+    "text": "boire",
+    "source": "af193689"
+  },
+  "word/trinken/exampleTranslation": {
+    "text": "Je bois du café.",
+    "source": "f24af9f6"
+  },
+  "word/essen/meaning": {
+    "text": "manger",
+    "source": "243c379e"
+  },
+  "word/essen/exampleTranslation": {
+    "text": "Nous mangeons du riz.",
+    "source": "18dacf6c"
+  },
+  "word/arbeiten/meaning": {
+    "text": "travailler",
+    "source": "b6010d46"
+  },
+  "word/arbeiten/exampleTranslation": {
+    "text": "Il travaille dans une banque.",
+    "source": "e7f171d7"
+  },
+  "word/schreiben/meaning": {
+    "text": "écrire",
+    "source": "0ec7a018"
+  },
+  "word/schreiben/exampleTranslation": {
+    "text": "Elle écrit une lettre.",
+    "source": "cf93d6a7"
+  },
+  "word/lesen/meaning": {
+    "text": "lire",
+    "source": "bd5b0303"
+  },
+  "word/lesen/exampleTranslation": {
+    "text": "Je lis un livre.",
+    "source": "fa74fe5d"
+  },
+  "word/hören/meaning": {
+    "text": "entendre, écouter",
+    "source": "2e17383a"
+  },
+  "word/hören/exampleTranslation": {
+    "text": "Tu écoutes de la musique ?",
+    "source": "9c9e371f"
+  },
+  "word/gehen/meaning": {
+    "text": "aller (à pied), marcher",
+    "source": "9b1a3f7f"
+  },
+  "word/gehen/exampleTranslation": {
+    "text": "Je rentre à la maison.",
+    "source": "a0e4a385"
+  },
+  "word/kochen/meaning": {
+    "text": "cuisiner",
+    "source": "0c6dcd25"
+  },
+  "word/kochen/exampleTranslation": {
+    "text": "Aujourd’hui, c’est mon père qui cuisine.",
+    "source": "06a15fb7"
+  },
+  "word/schlafen/meaning": {
+    "text": "dormir",
+    "source": "7f55fe02"
+  },
+  "word/schlafen/exampleTranslation": {
+    "text": "Je dors huit heures.",
+    "source": "82061458"
+  },
+  "word/fragen/meaning": {
+    "text": "demander, poser une question",
+    "source": "7bb0e95f"
+  },
+  "word/fragen/exampleTranslation": {
+    "text": "Je peux te demander quelque chose ?",
+    "source": "4e684a79"
+  },
+  "word/antworten/meaning": {
+    "text": "répondre",
+    "source": "121f3c95"
+  },
+  "word/antworten/exampleTranslation": {
+    "text": "Réponds, s’il te plaît !",
+    "source": "40f4ebad"
+  },
+  "word/verstehen/meaning": {
+    "text": "comprendre",
+    "source": "b4daecbe"
+  },
+  "word/verstehen/exampleTranslation": {
+    "text": "Je ne comprends pas ça.",
+    "source": "cfbfecff"
+  },
+  "word/kaufen/meaning": {
+    "text": "acheter",
+    "source": "c36e26e4"
+  },
+  "word/kaufen/exampleTranslation": {
+    "text": "Nous achetons du pain.",
+    "source": "191a4dde"
+  },
+  "word/fahren/meaning": {
+    "text": "aller (en véhicule), conduire",
+    "source": "79803bc6"
+  },
+  "word/fahren/exampleTranslation": {
+    "text": "Je vais à Berlin.",
+    "source": "3e16f30f"
+  },
+  "word/singen/meaning": {
+    "text": "chanter",
+    "source": "b2ae4762"
+  },
+  "word/singen/exampleTranslation": {
+    "text": "Elle chante très bien.",
+    "source": "b718cd23"
+  },
+  "word/die Leute/meaning": {
+    "text": "les gens",
+    "source": "17516a42"
+  },
+  "word/die Leute/exampleTranslation": {
+    "text": "Les gens sont gentils ici.",
+    "source": "c98c605a"
+  },
+  "word/der Lehrer/meaning": {
+    "text": "le professeur",
+    "source": "d2dd2a3d"
+  },
+  "word/der Lehrer/exampleTranslation": {
+    "text": "Le professeur explique la règle.",
+    "source": "a2994667"
+  },
+  "word/die Lehrerin/meaning": {
+    "text": "la professeure",
+    "source": "8df242e2"
+  },
+  "word/die Lehrerin/exampleTranslation": {
+    "text": "La professeure est sympathique.",
+    "source": "b510d1b5"
+  },
+  "word/der Mensch/meaning": {
+    "text": "l’être humain",
+    "source": "9482e1de"
+  },
+  "word/der Mensch/exampleTranslation": {
+    "text": "Chaque être humain est différent.",
+    "source": "a8dd491a"
+  }
+}

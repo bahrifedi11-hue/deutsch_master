@@ -133,6 +133,8 @@ void main() {
       'a0-05-colors',
       'a0-06-days-months',
       'a0-07-family',
+      'a0-08-pronouns',
+      'a0-09-sein-haben',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     for (final id in frenchLessons) {
