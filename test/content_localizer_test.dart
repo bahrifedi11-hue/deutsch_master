@@ -205,6 +205,7 @@ void main() {
       final grammar = c.localizedExam(e).sections.whereType<GrammarSection>();
       expect(grammar.first.parts.first.instruction, startsWith('Choisis'));
     }
+    expect(a0.readings.first.titleTranslation, 'La maison');
     c.developerMode = false;
   });
 }

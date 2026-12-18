@@ -153,6 +153,17 @@ void main() {
       });
     }
 
+    test('الفرنسية: عناوين نصوص القراءة في A0 مترجمة', () {
+      final keys = [
+        for (final r in Course.levels.first.readings)
+          '${r.id}/titleTranslation',
+      ];
+      expect(keys, hasLength(10));
+      for (final k in keys) {
+        expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
+      }
+    });
+
     for (final id in frenchLessons) {
       test('الفرنسية: $id مترجم كامل (الشرح والتمارين والكلمات)', () {
         final lesson = Course.levels
