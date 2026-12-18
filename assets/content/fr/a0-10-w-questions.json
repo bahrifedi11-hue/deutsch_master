@@ -1,0 +1,638 @@
+{
+  "a0-10-w-questions/title": {
+    "text": "Les questions simples",
+    "source": "4e25155f"
+  },
+  "a0-10-w-questions/sections/0/title": {
+    "text": "Les mots interrogatifs",
+    "source": "7176d70e"
+  },
+  "a0-10-w-questions/sections/0/body": {
+    "text": "En allemand, la plupart des mots interrogatifs commencent par [[W]] : on les appelle les [[W-Fragen]]. Attention : [[W]] se prononce [v], et [[wer]] veut dire « qui », pas « où » (comme le « where » anglais).",
+    "source": "e1cccc7b"
+  },
+  "a0-10-w-questions/sections/0/phrases/0/translation": {
+    "text": "qui ?",
+    "source": "0c419b96"
+  },
+  "a0-10-w-questions/sections/0/phrases/0/hint": {
+    "text": "vèr",
+    "source": "47c43ccf"
+  },
+  "a0-10-w-questions/sections/0/phrases/1/translation": {
+    "text": "quoi ? / que ?",
+    "source": "a8a413cf"
+  },
+  "a0-10-w-questions/sections/0/phrases/1/hint": {
+    "text": "vass",
+    "source": "e388e8ff"
+  },
+  "a0-10-w-questions/sections/0/phrases/2/translation": {
+    "text": "où ?",
+    "source": "543d03e9"
+  },
+  "a0-10-w-questions/sections/0/phrases/2/hint": {
+    "text": "vô",
+    "source": "cf763cfa"
+  },
+  "a0-10-w-questions/sections/0/phrases/3/translation": {
+    "text": "d’où ?",
+    "source": "83a84f74"
+  },
+  "a0-10-w-questions/sections/0/phrases/3/hint": {
+    "text": "vôhèr",
+    "source": "f1369816"
+  },
+  "a0-10-w-questions/sections/0/phrases/4/translation": {
+    "text": "quand ?",
+    "source": "e433079a"
+  },
+  "a0-10-w-questions/sections/0/phrases/4/hint": {
+    "text": "vann",
+    "source": "008ce83d"
+  },
+  "a0-10-w-questions/sections/0/phrases/5/translation": {
+    "text": "comment ?",
+    "source": "8118fe6d"
+  },
+  "a0-10-w-questions/sections/0/phrases/5/hint": {
+    "text": "vi",
+    "source": "cd7639d4"
+  },
+  "a0-10-w-questions/sections/0/phrases/6/translation": {
+    "text": "combien ? (prix, quantité)",
+    "source": "b3f4365f"
+  },
+  "a0-10-w-questions/sections/0/phrases/6/hint": {
+    "text": "vi fil",
+    "source": "412815bc"
+  },
+  "a0-10-w-questions/sections/1/title": {
+    "text": "L’ordre des mots dans la question",
+    "source": "c1bbfa9d"
+  },
+  "a0-10-w-questions/sections/1/body": {
+    "text": "L’ordre ne change pas : d’abord le mot interrogatif, puis le verbe, puis le sujet :\n[[Wo wohnst du?]] = où + habites + tu ?\nLe verbe est toujours en deuxième position.",
+    "source": "5069be34"
+  },
+  "a0-10-w-questions/sections/1/phrases/0/translation": {
+    "text": "Où habites-tu ?",
+    "source": "206e120d"
+  },
+  "a0-10-w-questions/sections/1/phrases/1/translation": {
+    "text": "Qu’est-ce que tu fais ?",
+    "source": "09619416"
+  },
+  "a0-10-w-questions/sections/1/phrases/2/translation": {
+    "text": "Quand arrive le train ?",
+    "source": "38e1df53"
+  },
+  "a0-10-w-questions/sections/2/title": {
+    "text": "Des questions de tous les jours",
+    "source": "dfe026eb"
+  },
+  "a0-10-w-questions/sections/2/body": {
+    "text": "Voici des questions toutes prêtes pour la vie quotidienne. Pense à dire [[bitte]] (s’il vous plaît) pour être poli.",
+    "source": "548bf15b"
+  },
+  "a0-10-w-questions/sections/2/phrases/0/translation": {
+    "text": "Combien ça coûte ?",
+    "source": "b89879ff"
+  },
+  "a0-10-w-questions/sections/2/phrases/1/translation": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a0-10-w-questions/sections/2/phrases/2/translation": {
+    "text": "Qui est-ce ?",
+    "source": "15793ab4"
+  },
+  "a0-10-w-questions/sections/2/phrases/3/translation": {
+    "text": "Qu’est-ce que c’est ?",
+    "source": "ab3a7c66"
+  },
+  "a0-10-w-questions/examples/0/translation": {
+    "text": "Qui est-ce ? – C’est monsieur Klein.",
+    "source": "3bf1913d"
+  },
+  "a0-10-w-questions/examples/1/translation": {
+    "text": "Qu’est-ce que c’est ? – C’est un livre.",
+    "source": "678c0b9d"
+  },
+  "a0-10-w-questions/examples/2/translation": {
+    "text": "Où est la gare ?",
+    "source": "a9ff201c"
+  },
+  "a0-10-w-questions/examples/3/translation": {
+    "text": "D’où vient Ali ?",
+    "source": "c2117073"
+  },
+  "a0-10-w-questions/examples/4/translation": {
+    "text": "Quand commence le cours ?",
+    "source": "d8a0590c"
+  },
+  "a0-10-w-questions/examples/5/translation": {
+    "text": "Comment s’appelle ta sœur ?",
+    "source": "b86a73fc"
+  },
+  "a0-10-w-questions/examples/6/translation": {
+    "text": "Combien coûte le café ?",
+    "source": "5bdd637f"
+  },
+  "a0-10-w-questions/examples/7/translation": {
+    "text": "Qu’est-ce que tu apprends ? – J’apprends l’allemand.",
+    "source": "461a2358"
+  },
+  "a0-10-w-questions/exercises/0/explanation": {
+    "text": "[[Wann?]] = quand ?, pour demander le moment. [[Wo?]] = où ?, et [[Wie?]] = comment ?",
+    "source": "82033083"
+  },
+  "a0-10-w-questions/exercises/0/prompt": {
+    "text": "Que veut dire ce mot interrogatif ?",
+    "source": "755c1bb4"
+  },
+  "a0-10-w-questions/exercises/0/answer": {
+    "text": "quand ?",
+    "source": "e433079a"
+  },
+  "a0-10-w-questions/exercises/0/distractors/0": {
+    "text": "où ?",
+    "source": "543d03e9"
+  },
+  "a0-10-w-questions/exercises/0/distractors/1": {
+    "text": "comment ?",
+    "source": "8118fe6d"
+  },
+  "a0-10-w-questions/exercises/1/explanation": {
+    "text": "Pour demander un lieu, on utilise [[Wo]] : [[Wo ist der Bahnhof?]] [[Wer]] veut dire « qui », et [[Wann]], « quand ».",
+    "source": "319cc5a9"
+  },
+  "a0-10-w-questions/exercises/1/prompt": {
+    "text": "Tu veux savoir où est la gare. Par quel mot commences-tu la question ?",
+    "source": "53ff36eb"
+  },
+  "a0-10-w-questions/exercises/2/explanation": {
+    "text": "Pour demander un prix ou une quantité, on utilise [[Wie viel]] : [[Wie viel kostet das?]] Ce sont deux mots séparés.",
+    "source": "e1952be1"
+  },
+  "a0-10-w-questions/exercises/2/translation": {
+    "text": "Combien ça coûte ?",
+    "source": "b89879ff"
+  },
+  "a0-10-w-questions/exercises/3/explanation": {
+    "text": "Dans une question en [[W]] : le mot interrogatif d’abord, puis le verbe, puis le sujet : [[Wo]] + [[wohnst]] + [[du]].",
+    "source": "0180d4a2"
+  },
+  "a0-10-w-questions/exercises/3/translation": {
+    "text": "Où habites-tu ?",
+    "source": "206e120d"
+  },
+  "a0-10-w-questions/exercises/4/explanation": {
+    "text": "Pour demander une personne, on utilise [[Wer]] (qui). Pour une chose, on utilise [[Was]] (quoi / que).",
+    "source": "64aaf7b2"
+  },
+  "a0-10-w-questions/exercises/4/prompt": {
+    "text": "Écris le mot interrogatif : [[___ ist das? – Das ist mein Bruder.]] (Qui est-ce ?)",
+    "source": "9a851ab2"
+  },
+  "a0-10-w-questions/quiz/0/prompt": {
+    "text": "Que veut dire ce mot interrogatif ?",
+    "source": "755c1bb4"
+  },
+  "a0-10-w-questions/quiz/0/answer": {
+    "text": "qui ?",
+    "source": "0c419b96"
+  },
+  "a0-10-w-questions/quiz/0/distractors/0": {
+    "text": "où ?",
+    "source": "543d03e9"
+  },
+  "a0-10-w-questions/quiz/0/distractors/1": {
+    "text": "quoi ?",
+    "source": "6364659a"
+  },
+  "a0-10-w-questions/quiz/1/translation": {
+    "text": "D’où viens-tu ? – Du Maroc.",
+    "source": "4ca4e3ad"
+  },
+  "a0-10-w-questions/quiz/2/translation": {
+    "text": "Qu’est-ce que c’est ? – C’est un stylo.",
+    "source": "8566e4e4"
+  },
+  "a0-10-w-questions/quiz/3/prompt": {
+    "text": "Quelle question est dans le bon ordre ?",
+    "source": "b93f9f1f"
+  },
+  "a0-10-w-questions/quiz/4/translation": {
+    "text": "Comment s’appelle ta mère ?",
+    "source": "6610bb88"
+  },
+  "a0-10-w-questions/support/0/explanation": {
+    "text": "[[Warum?]] = pourquoi ? On répond souvent avec [[weil]] (parce que).",
+    "source": "835c2501"
+  },
+  "a0-10-w-questions/support/0/prompt": {
+    "text": "Que veut dire ce mot interrogatif ?",
+    "source": "755c1bb4"
+  },
+  "a0-10-w-questions/support/0/answer": {
+    "text": "pourquoi ?",
+    "source": "7290f7b3"
+  },
+  "a0-10-w-questions/support/0/distractors/0": {
+    "text": "quand ?",
+    "source": "e433079a"
+  },
+  "a0-10-w-questions/support/0/distractors/1": {
+    "text": "combien ?",
+    "source": "bb1f4a0a"
+  },
+  "a0-10-w-questions/support/1/explanation": {
+    "text": "Trois mots pour le lieu : [[Wo?]] = où ? [[Woher?]] = d’où ? [[Wohin?]] = où (vers où) ?",
+    "source": "f5ca963a"
+  },
+  "a0-10-w-questions/support/1/prompt": {
+    "text": "Que veut dire ce mot interrogatif ?",
+    "source": "755c1bb4"
+  },
+  "a0-10-w-questions/support/1/answer": {
+    "text": "où (vers où) ?",
+    "source": "f08c6fe3"
+  },
+  "a0-10-w-questions/support/1/distractors/0": {
+    "text": "d’où ?",
+    "source": "83a84f74"
+  },
+  "a0-10-w-questions/support/1/distractors/1": {
+    "text": "où ?",
+    "source": "543d03e9"
+  },
+  "a0-10-w-questions/support/2/explanation": {
+    "text": "On demande le nom avec [[Wie]] : [[Wie heißt du?]] (mot à mot : « comment t’appelles-tu ? »), et pas avec [[Was]].",
+    "source": "cd5448ec"
+  },
+  "a0-10-w-questions/support/2/translation": {
+    "text": "Comment tu t’appelles ? – Je m’appelle Sami.",
+    "source": "67b4cf5e"
+  },
+  "a0-10-w-questions/support/3/explanation": {
+    "text": "[[Was]] = quoi / que, pour demander une chose ou une action.",
+    "source": "88721df8"
+  },
+  "a0-10-w-questions/support/3/translation": {
+    "text": "Qu’est-ce que tu fais ? – J’apprends.",
+    "source": "18e3de58"
+  },
+  "a0-10-w-questions/support/4/explanation": {
+    "text": "La réponse [[Nach Hause]] (à la maison) indique une direction : la question se pose donc avec [[Wohin]].",
+    "source": "c0c2670b"
+  },
+  "a0-10-w-questions/support/4/translation": {
+    "text": "Où vas-tu ? – À la maison.",
+    "source": "2c7dbf17"
+  },
+  "a0-10-w-questions/support/5/explanation": {
+    "text": "La réponse est un moment ([[Am Montag]]) : la question se pose donc avec [[Wann]] (quand).",
+    "source": "1e671ca6"
+  },
+  "a0-10-w-questions/support/5/translation": {
+    "text": "Le cours, c’est quand ? – Lundi.",
+    "source": "8b67050e"
+  },
+  "a0-10-w-questions/support/6/explanation": {
+    "text": "Dans une question en [[W]], le verbe vient juste après le mot interrogatif : [[Wo wohnt …?]]",
+    "source": "75dc66dc"
+  },
+  "a0-10-w-questions/support/6/prompt": {
+    "text": "Quelle question est dans le bon ordre ?",
+    "source": "b93f9f1f"
+  },
+  "a0-10-w-questions/support/7/explanation": {
+    "text": "L’ordre : le mot interrogatif [[Was]], puis le verbe [[trinkst]], puis le sujet [[du]].",
+    "source": "9fcbcdc6"
+  },
+  "a0-10-w-questions/support/7/prompt": {
+    "text": "Quelle question est dans le bon ordre ?",
+    "source": "b93f9f1f"
+  },
+  "a0-10-w-questions/support/8/explanation": {
+    "text": "[[Woher]], puis le verbe [[kommt]], puis le sujet [[dein Lehrer]].",
+    "source": "a0dfe201"
+  },
+  "a0-10-w-questions/support/8/translation": {
+    "text": "D’où vient ton professeur ?",
+    "source": "b8c3f52e"
+  },
+  "a0-10-w-questions/support/9/explanation": {
+    "text": "[[Wann]], puis le verbe [[beginnt]], puis le sujet [[der Film]].",
+    "source": "ca018b88"
+  },
+  "a0-10-w-questions/support/9/translation": {
+    "text": "Quand commence le film ?",
+    "source": "8a2ce935"
+  },
+  "a0-10-w-questions/support/10/explanation": {
+    "text": "[[Wie alt]] compte comme un seul mot interrogatif, puis vient le verbe [[ist]], puis le sujet.",
+    "source": "8fa0d33d"
+  },
+  "a0-10-w-questions/support/10/translation": {
+    "text": "Quel âge a ta sœur ?",
+    "source": "c154dd89"
+  },
+  "a0-10-w-questions/support/11/explanation": {
+    "text": "Pour le prix, on dit : [[Wie viel kostet …?]] (combien coûte… ?).",
+    "source": "c88a6a67"
+  },
+  "a0-10-w-questions/support/11/prompt": {
+    "text": "Comment demandes-tu le prix de quelque chose ?",
+    "source": "6177e2f4"
+  },
+  "a0-10-w-questions/support/12/explanation": {
+    "text": "[[Wie spät ist es?]] est la question toute faite pour l’heure (mot à mot : « à quel point est-il tard ? »).",
+    "source": "f53742ca"
+  },
+  "a0-10-w-questions/support/12/prompt": {
+    "text": "Que veut dire cette question ?",
+    "source": "3fa24ea1"
+  },
+  "a0-10-w-questions/support/12/answer": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a0-10-w-questions/support/12/distractors/0": {
+    "text": "Quand viens-tu ?",
+    "source": "f3ce7df2"
+  },
+  "a0-10-w-questions/support/12/distractors/1": {
+    "text": "Quel âge as-tu ?",
+    "source": "f6ff7b5e"
+  },
+  "a0-10-w-questions/support/13/explanation": {
+    "text": "[[Was ist das?]] pour les choses, et [[Wer ist das?]] pour les personnes.",
+    "source": "ea738f68"
+  },
+  "a0-10-w-questions/support/13/prompt": {
+    "text": "Que veut dire cette question ?",
+    "source": "3fa24ea1"
+  },
+  "a0-10-w-questions/support/13/answer": {
+    "text": "Qu’est-ce que c’est ?",
+    "source": "ab3a7c66"
+  },
+  "a0-10-w-questions/support/13/distractors/0": {
+    "text": "Qui est-ce ?",
+    "source": "bba6e4b9"
+  },
+  "a0-10-w-questions/support/13/distractors/1": {
+    "text": "Où est-ce ?",
+    "source": "6a9d2248"
+  },
+  "a0-10-w-questions/support/14/explanation": {
+    "text": "Pour demander un lieu, on utilise [[wo]]. Après la virgule, il s’écrit avec une minuscule.",
+    "source": "b158c9e4"
+  },
+  "a0-10-w-questions/support/14/translation": {
+    "text": "Excusez-moi, où sont les toilettes ?",
+    "source": "d0ed0126"
+  },
+  "word/wer/meaning": {
+    "text": "qui",
+    "source": "63ca4b47"
+  },
+  "word/wer/exampleTranslation": {
+    "text": "Qui est-ce ?",
+    "source": "bba6e4b9"
+  },
+  "word/was/meaning": {
+    "text": "quoi, que",
+    "source": "45ead485"
+  },
+  "word/was/exampleTranslation": {
+    "text": "Qu’est-ce que c’est ?",
+    "source": "ab3a7c66"
+  },
+  "word/wo/meaning": {
+    "text": "où",
+    "source": "28b27a1c"
+  },
+  "word/wo/exampleTranslation": {
+    "text": "Où sont les toilettes ?",
+    "source": "75ac9f51"
+  },
+  "word/wohin/meaning": {
+    "text": "où (vers où)",
+    "source": "ae11d6c2"
+  },
+  "word/wohin/exampleTranslation": {
+    "text": "Où pars-tu en voyage ?",
+    "source": "087ce360"
+  },
+  "word/wann/meaning": {
+    "text": "quand",
+    "source": "6393dba3"
+  },
+  "word/wann/exampleTranslation": {
+    "text": "Quand viens-tu ?",
+    "source": "f3ce7df2"
+  },
+  "word/wie/meaning": {
+    "text": "comment",
+    "source": "72861ff8"
+  },
+  "word/wie/exampleTranslation": {
+    "text": "Comment vas-tu ?",
+    "source": "c88233f6"
+  },
+  "word/warum/meaning": {
+    "text": "pourquoi",
+    "source": "9d979812"
+  },
+  "word/warum/exampleTranslation": {
+    "text": "Pourquoi apprends-tu l’allemand ?",
+    "source": "f19f6ce5"
+  },
+  "word/wie viel/meaning": {
+    "text": "combien",
+    "source": "b1017fad"
+  },
+  "word/wie viel/exampleTranslation": {
+    "text": "Combien ça coûte ?",
+    "source": "b89879ff"
+  },
+  "word/welcher/meaning": {
+    "text": "quel",
+    "source": "17b25f59"
+  },
+  "word/welcher/exampleTranslation": {
+    "text": "Quel bus va à la gare ?",
+    "source": "194d9e9f"
+  },
+  "word/richtig/meaning": {
+    "text": "juste, correct",
+    "source": "547e5a51"
+  },
+  "word/richtig/exampleTranslation": {
+    "text": "C’est juste !",
+    "source": "2d660b93"
+  },
+  "word/falsch/meaning": {
+    "text": "faux",
+    "source": "fece8a95"
+  },
+  "word/falsch/exampleTranslation": {
+    "text": "La réponse est fausse.",
+    "source": "9487660b"
+  },
+  "word/weit/meaning": {
+    "text": "loin",
+    "source": "5c05e21c"
+  },
+  "word/weit/exampleTranslation": {
+    "text": "C’est loin ?",
+    "source": "3b9ca7d7"
+  },
+  "word/nah/meaning": {
+    "text": "près, proche",
+    "source": "9b4a0dd2"
+  },
+  "word/nah/exampleTranslation": {
+    "text": "Le parc est tout près.",
+    "source": "09363a8d"
+  },
+  "word/links/meaning": {
+    "text": "à gauche",
+    "source": "d39718ef"
+  },
+  "word/links/exampleTranslation": {
+    "text": "La gare est à gauche.",
+    "source": "ff659550"
+  },
+  "word/rechts/meaning": {
+    "text": "à droite",
+    "source": "7ffbaa82"
+  },
+  "word/rechts/exampleTranslation": {
+    "text": "La banque est à droite.",
+    "source": "33778a8b"
+  },
+  "word/geradeaus/meaning": {
+    "text": "tout droit",
+    "source": "cdae5632"
+  },
+  "word/geradeaus/exampleTranslation": {
+    "text": "Va tout droit !",
+    "source": "69d23939"
+  },
+  "word/spät/meaning": {
+    "text": "tard",
+    "source": "2ccb38b3"
+  },
+  "word/spät/exampleTranslation": {
+    "text": "Il est tard.",
+    "source": "727d30dd"
+  },
+  "word/früh/meaning": {
+    "text": "tôt",
+    "source": "7a896236"
+  },
+  "word/früh/exampleTranslation": {
+    "text": "Je me lève tôt.",
+    "source": "ce19ca83"
+  },
+  "word/beginnen/meaning": {
+    "text": "commencer",
+    "source": "e687ad2e"
+  },
+  "word/beginnen/exampleTranslation": {
+    "text": "Quand commence le cours ?",
+    "source": "b90e568c"
+  },
+  "word/der Bahnhof/meaning": {
+    "text": "la gare",
+    "source": "f95378b0"
+  },
+  "word/der Bahnhof/exampleTranslation": {
+    "text": "La gare n’est pas loin.",
+    "source": "ad622f8d"
+  },
+  "word/der Bus/meaning": {
+    "text": "le bus",
+    "source": "d895a9e7"
+  },
+  "word/der Bus/exampleTranslation": {
+    "text": "Le bus arrive à huit heures.",
+    "source": "7c4297e0"
+  },
+  "word/die Toilette/meaning": {
+    "text": "les toilettes",
+    "source": "eae26997"
+  },
+  "word/die Toilette/exampleTranslation": {
+    "text": "Les toilettes sont là-bas.",
+    "source": "60a44805"
+  },
+  "word/der Supermarkt/meaning": {
+    "text": "le supermarché",
+    "source": "21845edc"
+  },
+  "word/der Supermarkt/exampleTranslation": {
+    "text": "Le supermarché est à côté de la banque.",
+    "source": "e6d5389d"
+  },
+  "word/die Bank/meaning": {
+    "text": "la banque",
+    "source": "d1e2635a"
+  },
+  "word/die Bank/exampleTranslation": {
+    "text": "La banque est fermée aujourd’hui.",
+    "source": "2b1e355a"
+  },
+  "word/die Apotheke/meaning": {
+    "text": "la pharmacie",
+    "source": "61d939c5"
+  },
+  "word/die Apotheke/exampleTranslation": {
+    "text": "Où est la pharmacie ?",
+    "source": "c0eeae99"
+  },
+  "word/das Krankenhaus/meaning": {
+    "text": "l’hôpital",
+    "source": "7de34fe0"
+  },
+  "word/das Krankenhaus/exampleTranslation": {
+    "text": "L’hôpital est grand.",
+    "source": "3e42aa72"
+  },
+  "word/der Kurs/meaning": {
+    "text": "le cours",
+    "source": "1119c6f9"
+  },
+  "word/der Kurs/exampleTranslation": {
+    "text": "Le cours commence lundi.",
+    "source": "695d118c"
+  },
+  "word/der Film/meaning": {
+    "text": "le film",
+    "source": "9d48bacb"
+  },
+  "word/der Film/exampleTranslation": {
+    "text": "Le film est passionnant.",
+    "source": "27edfda7"
+  },
+  "word/die Antwort/meaning": {
+    "text": "la réponse",
+    "source": "2917bffd"
+  },
+  "word/die Antwort/exampleTranslation": {
+    "text": "La réponse est juste.",
+    "source": "0d37f9b3"
+  },
+  "word/der Weg/meaning": {
+    "text": "le chemin",
+    "source": "9de6e4c7"
+  },
+  "word/der Weg/exampleTranslation": {
+    "text": "C’est bien le chemin de la gare ?",
+    "source": "fe4bf80e"
+  }
+}

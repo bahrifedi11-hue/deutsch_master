@@ -135,6 +135,7 @@ void main() {
       'a0-07-family',
       'a0-08-pronouns',
       'a0-09-sein-haben',
+      'a0-10-w-questions',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     for (final id in frenchLessons) {
