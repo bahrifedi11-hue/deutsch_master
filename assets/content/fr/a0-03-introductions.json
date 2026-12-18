@@ -1,0 +1,618 @@
+{
+  "a0-03-introductions/title": {
+    "text": "Se présenter",
+    "source": "2bad2e84"
+  },
+  "a0-03-introductions/sections/0/title": {
+    "text": "Comment tu t’appelles ?",
+    "source": "c0898039"
+  },
+  "a0-03-introductions/sections/0/body": {
+    "text": "Pour demander son nom à quelqu’un, tu dis [[Wie heißt du?]] (familier) ou [[Wie heißen Sie?]] (formel).\nTu peux répondre de trois façons, toutes correctes :",
+    "source": "6cc0e501"
+  },
+  "a0-03-introductions/sections/0/phrases/0/translation": {
+    "text": "Je m’appelle Amira.",
+    "source": "d143b70a"
+  },
+  "a0-03-introductions/sections/0/phrases/1/translation": {
+    "text": "Je suis Amira.",
+    "source": "e1a54428"
+  },
+  "a0-03-introductions/sections/0/phrases/2/translation": {
+    "text": "Mon nom est Amira. (plus formel)",
+    "source": "27f2987e"
+  },
+  "a0-03-introductions/sections/1/title": {
+    "text": "D’où viens-tu ?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/sections/1/body": {
+    "text": "Tu demandes [[Woher kommst du?]] (familier) ou [[Woher kommen Sie?]] (formel), et tu réponds [[Ich komme aus …]].\nLa plupart des noms de pays s’emploient sans article, mais quelques-uns en ont un, par exemple [[aus dem Irak]], [[aus dem Libanon]] et [[aus der Türkei]].",
+    "source": "0940f849"
+  },
+  "a0-03-introductions/sections/1/phrases/0/translation": {
+    "text": "Je viens de Tunisie.",
+    "source": "a4ccd6b2"
+  },
+  "a0-03-introductions/sections/1/phrases/1/translation": {
+    "text": "Je viens du Maroc.",
+    "source": "ea0a9ec8"
+  },
+  "a0-03-introductions/sections/1/phrases/2/translation": {
+    "text": "Je viens d’Égypte.",
+    "source": "b89d4f2b"
+  },
+  "a0-03-introductions/sections/1/phrases/3/translation": {
+    "text": "Je viens de Syrie.",
+    "source": "2e3121ee"
+  },
+  "a0-03-introductions/sections/2/title": {
+    "text": "Où habites-tu ? Quelles langues parles-tu ?",
+    "source": "ffe5ca79"
+  },
+  "a0-03-introductions/sections/2/body": {
+    "text": "[[Wo wohnst du?]] veut dire : où habites-tu ? Tu réponds [[Ich wohne in …]]. Pour dire quelles langues tu parles, tu utilises le verbe [[sprechen]].",
+    "source": "4b7ad1a8"
+  },
+  "a0-03-introductions/sections/2/phrases/0/translation": {
+    "text": "J’habite à Berlin.",
+    "source": "64964f77"
+  },
+  "a0-03-introductions/sections/2/phrases/1/translation": {
+    "text": "Je parle arabe.",
+    "source": "1999cb91"
+  },
+  "a0-03-introductions/sections/2/phrases/2/translation": {
+    "text": "Je parle un peu allemand.",
+    "source": "cca24073"
+  },
+  "a0-03-introductions/sections/3/title": {
+    "text": "La conjugaison",
+    "source": "07a47b0e"
+  },
+  "a0-03-introductions/sections/3/body": {
+    "text": "En allemand, la fin du verbe change selon le pronom : avec [[ich]], il finit par [[-e]], avec [[du]] par [[-st]] et avec [[Sie]] par [[-en]]. Observe :",
+    "source": "39e62610"
+  },
+  "a0-03-introductions/sections/3/phrases/0/translation": {
+    "text": "je viens / tu viens (d’un pays)",
+    "source": "836950b9"
+  },
+  "a0-03-introductions/sections/3/phrases/1/translation": {
+    "text": "j’habite / tu habites",
+    "source": "cdc048e1"
+  },
+  "a0-03-introductions/sections/3/phrases/2/translation": {
+    "text": "je m’appelle / tu t’appelles",
+    "source": "8916d7b1"
+  },
+  "a0-03-introductions/sections/4/title": {
+    "text": "Enchanté !",
+    "source": "802d0a12"
+  },
+  "a0-03-introductions/sections/4/body": {
+    "text": "Pour finir, tu dis [[Freut mich!]], qui veut dire « enchanté », ou, plus chaleureux, [[Schön, dich kennenzulernen!]] (ravi de faire ta connaissance).",
+    "source": "3ec0578b"
+  },
+  "a0-03-introductions/examples/0/translation": {
+    "text": "Salut ! Comment tu t’appelles ?",
+    "source": "cece37ff"
+  },
+  "a0-03-introductions/examples/1/translation": {
+    "text": "Je m’appelle Karim. Et toi ?",
+    "source": "8fb43768"
+  },
+  "a0-03-introductions/examples/2/translation": {
+    "text": "Moi, c’est Lina. Enchantée !",
+    "source": "d93cb4d2"
+  },
+  "a0-03-introductions/examples/3/translation": {
+    "text": "D’où viens-tu ?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/examples/4/translation": {
+    "text": "Je viens de Tunisie.",
+    "source": "a4ccd6b2"
+  },
+  "a0-03-introductions/examples/5/translation": {
+    "text": "Où habites-tu ?",
+    "source": "206e120d"
+  },
+  "a0-03-introductions/examples/6/translation": {
+    "text": "J’habite à Munich.",
+    "source": "661ff67a"
+  },
+  "a0-03-introductions/examples/7/translation": {
+    "text": "Bonjour ! Comment vous appelez-vous ?",
+    "source": "7cc6da31"
+  },
+  "a0-03-introductions/examples/8/translation": {
+    "text": "Je m’appelle Yasmine Haddad.",
+    "source": "fc7a39fb"
+  },
+  "a0-03-introductions/examples/9/translation": {
+    "text": "Je parle arabe et français.",
+    "source": "27e26245"
+  },
+  "a0-03-introductions/exercises/0/explanation": {
+    "text": "[[Wie heißt du?]] mot à mot : « comment t’appelles-tu ? ». Le verbe [[heißen]] veut dire « s’appeler », et on répond : [[Ich heiße …]]",
+    "source": "fc17bd42"
+  },
+  "a0-03-introductions/exercises/0/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "a0-03-introductions/exercises/0/answer": {
+    "text": "Comment tu t’appelles ?",
+    "source": "c0898039"
+  },
+  "a0-03-introductions/exercises/0/distractors/0": {
+    "text": "D’où viens-tu ?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/exercises/0/distractors/1": {
+    "text": "Ça va ?",
+    "source": "ab819a02"
+  },
+  "a0-03-introductions/exercises/1/explanation": {
+    "text": "Avec [[ich]], le verbe finit par [[-e]] : [[ich heiße]]. [[heißt]] va avec [[du]], et [[heißen]] avec [[wir]] et [[Sie]].",
+    "source": "73ced242"
+  },
+  "a0-03-introductions/exercises/1/translation": {
+    "text": "Je m’appelle Amira.",
+    "source": "d143b70a"
+  },
+  "a0-03-introductions/exercises/2/explanation": {
+    "text": "Avec une personne âgée ou un inconnu, on vouvoie avec [[Sie]], et le verbe finit par [[-en]] : [[Woher kommen Sie?]]. [[Woher]] veut dire « d’où ».",
+    "source": "3433649e"
+  },
+  "a0-03-introductions/exercises/2/prompt": {
+    "text": "Tu veux demander poliment à un monsieur âgé de quel pays il vient. Que dis-tu ?",
+    "source": "2b2d71d2"
+  },
+  "a0-03-introductions/exercises/3/explanation": {
+    "text": "L’ordre : le sujet [[Ich]], puis le verbe [[komme]], puis [[aus]] (de), puis le nom du pays.",
+    "source": "1fa53241"
+  },
+  "a0-03-introductions/exercises/3/translation": {
+    "text": "Je viens de Tunisie.",
+    "source": "a4ccd6b2"
+  },
+  "a0-03-introductions/exercises/4/explanation": {
+    "text": "Le verbe [[wohnen]] veut dire « habiter ». Avec [[ich]], on enlève [[-en]] et on ajoute [[-e]] : [[ich wohne]].",
+    "source": "a094d5a4"
+  },
+  "a0-03-introductions/exercises/4/prompt": {
+    "text": "Écris le bon verbe : [[Ich ___ in Hamburg.]] (J’habite à Hambourg.)",
+    "source": "47ec9237"
+  },
+  "a0-03-introductions/quiz/0/translation": {
+    "text": "D’où viens-tu ?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/quiz/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "a0-03-introductions/quiz/1/answer": {
+    "text": "J’habite à Berlin.",
+    "source": "64964f77"
+  },
+  "a0-03-introductions/quiz/1/distractors/0": {
+    "text": "Je viens de Berlin.",
+    "source": "c199196b"
+  },
+  "a0-03-introductions/quiz/1/distractors/1": {
+    "text": "Je travaille à Berlin.",
+    "source": "467db3dd"
+  },
+  "a0-03-introductions/quiz/2/prompt": {
+    "text": "Comment dit-on « enchanté » en allemand ?",
+    "source": "434c9fd1"
+  },
+  "a0-03-introductions/quiz/3/translation": {
+    "text": "Je m’appelle Karim.",
+    "source": "655175e0"
+  },
+  "a0-03-introductions/quiz/4/translation": {
+    "text": "Comment vous appelez-vous ?",
+    "source": "143be101"
+  },
+  "a0-03-introductions/support/0/explanation": {
+    "text": "Avec [[Sie]] (vouvoiement), le verbe finit par [[-en]] : [[Wie heißen Sie?]]",
+    "source": "9d15e8e3"
+  },
+  "a0-03-introductions/support/0/translation": {
+    "text": "Comment vous appelez-vous ?",
+    "source": "143be101"
+  },
+  "a0-03-introductions/support/1/explanation": {
+    "text": "[[Mein Name ist …]] = mon nom est…, c’est la même chose que [[Ich heiße …]].",
+    "source": "7bb04233"
+  },
+  "a0-03-introductions/support/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "a0-03-introductions/support/1/answer": {
+    "text": "Je m’appelle Lina.",
+    "source": "23fecb4a"
+  },
+  "a0-03-introductions/support/1/distractors/0": {
+    "text": "Je viens de chez Lina.",
+    "source": "9a78ab41"
+  },
+  "a0-03-introductions/support/1/distractors/1": {
+    "text": "J’habite avec Lina.",
+    "source": "56d62ce1"
+  },
+  "a0-03-introductions/support/2/explanation": {
+    "text": "Après les présentations, on dit [[Freut mich!]], c’est-à-dire « enchanté » ou « ravi de te connaître ».",
+    "source": "3004f945"
+  },
+  "a0-03-introductions/support/2/prompt": {
+    "text": "Quelqu’un te dit : [[Ich heiße Jonas.]] Que dis-tu après t’être présenté ?",
+    "source": "73cc25ab"
+  },
+  "a0-03-introductions/support/3/explanation": {
+    "text": "Le sujet [[Ich]], puis le verbe [[heiße]], puis le prénom.",
+    "source": "f962f56b"
+  },
+  "a0-03-introductions/support/3/translation": {
+    "text": "Je m’appelle Omar.",
+    "source": "f71f8c20"
+  },
+  "a0-03-introductions/support/4/explanation": {
+    "text": "Pour le pays d’où l’on vient, on utilise [[aus]] : [[Ich komme aus …]]. [[in]] sert pour l’endroit où l’on habite.",
+    "source": "6ff1a155"
+  },
+  "a0-03-introductions/support/4/translation": {
+    "text": "Je viens d’Algérie.",
+    "source": "9cfe9e77"
+  },
+  "a0-03-introductions/support/5/explanation": {
+    "text": "[[Woher]] = d’où, et [[Wo]] = où (l’endroit où l’on est). Pour demander le pays, on dit donc : [[Woher kommst du?]]",
+    "source": "2a4228b4"
+  },
+  "a0-03-introductions/support/5/prompt": {
+    "text": "Comment demandes-tu à un ami de quel pays il vient ?",
+    "source": "a0569283"
+  },
+  "a0-03-introductions/support/6/explanation": {
+    "text": "[[kommen aus]] = venir de, être originaire de. Pour dire où l’on habite, on utilise [[wohnen in]].",
+    "source": "d7e332c7"
+  },
+  "a0-03-introductions/support/6/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "a0-03-introductions/support/6/answer": {
+    "text": "Elle vient de Syrie.",
+    "source": "890a12ca"
+  },
+  "a0-03-introductions/support/6/distractors/0": {
+    "text": "Elle habite en Syrie.",
+    "source": "6350f4da"
+  },
+  "a0-03-introductions/support/6/distractors/1": {
+    "text": "Elle part en voyage en Syrie.",
+    "source": "93456f72"
+  },
+  "a0-03-introductions/support/7/explanation": {
+    "text": "La question commence par [[Woher]], puis le verbe [[kommen]], puis le sujet [[Sie]].",
+    "source": "42f9c65a"
+  },
+  "a0-03-introductions/support/7/translation": {
+    "text": "D’où venez-vous ?",
+    "source": "87b7b50e"
+  },
+  "a0-03-introductions/support/8/explanation": {
+    "text": "Avec [[wohnen]], on met [[in]] devant le nom de la ville : [[Ich wohne in München.]]",
+    "source": "99032168"
+  },
+  "a0-03-introductions/support/8/translation": {
+    "text": "J’habite à Munich.",
+    "source": "661ff67a"
+  },
+  "a0-03-introductions/support/9/explanation": {
+    "text": "[[Wo]] = où, et [[wohnst]] vient du verbe [[wohnen]] (habiter).",
+    "source": "a776c937"
+  },
+  "a0-03-introductions/support/9/prompt": {
+    "text": "Que veut dire cette question ?",
+    "source": "3fa24ea1"
+  },
+  "a0-03-introductions/support/9/answer": {
+    "text": "Où habites-tu ?",
+    "source": "206e120d"
+  },
+  "a0-03-introductions/support/9/distractors/0": {
+    "text": "D’où viens-tu ?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/support/9/distractors/1": {
+    "text": "Comment tu t’appelles ?",
+    "source": "c0898039"
+  },
+  "a0-03-introductions/support/10/explanation": {
+    "text": "Le sujet [[Wir]], puis le verbe [[wohnen]] (avec [[wir]], il garde [[-en]]), puis [[in Köln]].",
+    "source": "dfcd4ab5"
+  },
+  "a0-03-introductions/support/10/translation": {
+    "text": "Nous habitons à Cologne.",
+    "source": "5c4c0c5f"
+  },
+  "a0-03-introductions/support/11/explanation": {
+    "text": "Avec [[du]], le verbe finit par [[-st]] : [[du kommst]].",
+    "source": "a0348391"
+  },
+  "a0-03-introductions/support/11/translation": {
+    "text": "Tu viens du Maroc.",
+    "source": "a0427669"
+  },
+  "a0-03-introductions/support/12/explanation": {
+    "text": "Avec [[du]] : [[wohn-]] + [[-st]] = [[wohnst]].",
+    "source": "bf319669"
+  },
+  "a0-03-introductions/support/12/translation": {
+    "text": "Où habites-tu ?",
+    "source": "206e120d"
+  },
+  "a0-03-introductions/support/13/explanation": {
+    "text": "Avec [[ich]], le verbe finit par [[-e]] : [[ich spreche]]. [[-st]] va avec [[du]], et [[-en]] avec [[wir]] et [[Sie]].",
+    "source": "d4e38ad9"
+  },
+  "a0-03-introductions/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a0-03-introductions/support/14/explanation": {
+    "text": "La conjugaison : [[ich komme]], [[du kommst]], [[Sie kommen]]. La terminaison de [[du]] est [[-st]].",
+    "source": "95107ad7"
+  },
+  "a0-03-introductions/support/14/prompt": {
+    "text": "Quelle terminaison du verbe va avec [[du]] ?",
+    "source": "68cf2e92"
+  },
+  "word/heißen/meaning": {
+    "text": "s’appeler",
+    "source": "c8f93ed9"
+  },
+  "word/heißen/exampleTranslation": {
+    "text": "Comment vous appelez-vous ?",
+    "source": "143be101"
+  },
+  "word/kommen/meaning": {
+    "text": "venir",
+    "source": "4112b832"
+  },
+  "word/kommen/exampleTranslation": {
+    "text": "Je viens d’Égypte.",
+    "source": "b89d4f2b"
+  },
+  "word/wohnen/meaning": {
+    "text": "habiter",
+    "source": "d3d93da8"
+  },
+  "word/wohnen/exampleTranslation": {
+    "text": "Nous habitons à Vienne.",
+    "source": "91d05b07"
+  },
+  "word/sprechen/meaning": {
+    "text": "parler",
+    "source": "d9eb18a9"
+  },
+  "word/sprechen/exampleTranslation": {
+    "text": "Je parle arabe.",
+    "source": "d2117cdd"
+  },
+  "word/studieren/meaning": {
+    "text": "faire des études (à l’université)",
+    "source": "a1f23a25"
+  },
+  "word/studieren/exampleTranslation": {
+    "text": "J’étudie la médecine.",
+    "source": "e836a57c"
+  },
+  "word/Freut mich!/meaning": {
+    "text": "enchanté !",
+    "source": "802d0a12"
+  },
+  "word/Freut mich!/exampleTranslation": {
+    "text": "Je suis Lea. – Enchanté !",
+    "source": "52db2484"
+  },
+  "word/woher/meaning": {
+    "text": "d’où",
+    "source": "473ff769"
+  },
+  "word/woher/exampleTranslation": {
+    "text": "D’où viens-tu ?",
+    "source": "dca21d52"
+  },
+  "word/aus/meaning": {
+    "text": "de (un pays)",
+    "source": "cbb76e73"
+  },
+  "word/aus/exampleTranslation": {
+    "text": "Je viens d’Algérie.",
+    "source": "9cfe9e77"
+  },
+  "word/in/meaning": {
+    "text": "dans, à, en",
+    "source": "20143d38"
+  },
+  "word/in/exampleTranslation": {
+    "text": "Elle habite à Hambourg.",
+    "source": "84664e48"
+  },
+  "word/Deutsch/meaning": {
+    "text": "l’allemand (la langue)",
+    "source": "499451c3"
+  },
+  "word/Deutsch/exampleTranslation": {
+    "text": "Tu parles allemand ?",
+    "source": "8f27eb52"
+  },
+  "word/Arabisch/meaning": {
+    "text": "l’arabe (la langue)",
+    "source": "85a16fc3"
+  },
+  "word/Arabisch/exampleTranslation": {
+    "text": "L’arabe est ma langue maternelle.",
+    "source": "caad73be"
+  },
+  "word/Englisch/meaning": {
+    "text": "l’anglais (la langue)",
+    "source": "d1253e83"
+  },
+  "word/Englisch/exampleTranslation": {
+    "text": "Il parle bien anglais.",
+    "source": "714886f5"
+  },
+  "word/Französisch/meaning": {
+    "text": "le français (la langue)",
+    "source": "dc90fe90"
+  },
+  "word/Französisch/exampleTranslation": {
+    "text": "Elle apprend le français.",
+    "source": "61329d97"
+  },
+  "word/Deutschland/meaning": {
+    "text": "l’Allemagne",
+    "source": "3901eb6f"
+  },
+  "word/Deutschland/exampleTranslation": {
+    "text": "J’habite en Allemagne.",
+    "source": "1ecd3427"
+  },
+  "word/Österreich/meaning": {
+    "text": "l’Autriche",
+    "source": "72abc404"
+  },
+  "word/Österreich/exampleTranslation": {
+    "text": "Vienne est en Autriche.",
+    "source": "81094e0b"
+  },
+  "word/Tunesien/meaning": {
+    "text": "la Tunisie",
+    "source": "17761288"
+  },
+  "word/Tunesien/exampleTranslation": {
+    "text": "Je viens de Tunisie.",
+    "source": "a4ccd6b2"
+  },
+  "word/Marokko/meaning": {
+    "text": "le Maroc",
+    "source": "b674f3d6"
+  },
+  "word/Marokko/exampleTranslation": {
+    "text": "Rabat est au Maroc.",
+    "source": "04d0f2ca"
+  },
+  "word/Ägypten/meaning": {
+    "text": "l’Égypte",
+    "source": "964c8dc7"
+  },
+  "word/Ägypten/exampleTranslation": {
+    "text": "Le Caire est en Égypte.",
+    "source": "7a914c00"
+  },
+  "word/Syrien/meaning": {
+    "text": "la Syrie",
+    "source": "25c31314"
+  },
+  "word/Syrien/exampleTranslation": {
+    "text": "Il vient de Syrie.",
+    "source": "5600690c"
+  },
+  "word/die Schweiz/meaning": {
+    "text": "la Suisse",
+    "source": "4813b8f1"
+  },
+  "word/die Schweiz/exampleTranslation": {
+    "text": "Zurich est en Suisse.",
+    "source": "092d5801"
+  },
+  "word/der Name/meaning": {
+    "text": "le nom",
+    "source": "0b6da84f"
+  },
+  "word/der Name/exampleTranslation": {
+    "text": "Je m’appelle Sami.",
+    "source": "5e135541"
+  },
+  "word/die Heimat/meaning": {
+    "text": "le pays d’origine",
+    "source": "27a371ea"
+  },
+  "word/die Heimat/exampleTranslation": {
+    "text": "Mon pays, c’est la Tunisie.",
+    "source": "485a594c"
+  },
+  "word/die Sprache/meaning": {
+    "text": "la langue",
+    "source": "d9380e01"
+  },
+  "word/die Sprache/exampleTranslation": {
+    "text": "L’allemand est une belle langue.",
+    "source": "2bced250"
+  },
+  "word/der Mann/meaning": {
+    "text": "l’homme",
+    "source": "ec948a33"
+  },
+  "word/der Mann/exampleTranslation": {
+    "text": "L’homme s’appelle Peter.",
+    "source": "ecf13fbf"
+  },
+  "word/der Nachbar/meaning": {
+    "text": "le voisin",
+    "source": "5c5d8407"
+  },
+  "word/der Nachbar/exampleTranslation": {
+    "text": "Mon voisin vient de Pologne.",
+    "source": "48d2fbda"
+  },
+  "word/die Nachbarin/meaning": {
+    "text": "la voisine",
+    "source": "2e6cb32c"
+  },
+  "word/die Nachbarin/exampleTranslation": {
+    "text": "La voisine est très gentille.",
+    "source": "c961e72c"
+  },
+  "word/die Adresse/meaning": {
+    "text": "l’adresse",
+    "source": "faf939d2"
+  },
+  "word/die Adresse/exampleTranslation": {
+    "text": "Quelle est ton adresse ?",
+    "source": "74ec3a20"
+  },
+  "word/das Dorf/meaning": {
+    "text": "le village",
+    "source": "3ff601ad"
+  },
+  "word/das Dorf/exampleTranslation": {
+    "text": "J’habite dans un village.",
+    "source": "dcfa4cad"
+  },
+  "word/der Student/meaning": {
+    "text": "l’étudiant",
+    "source": "57d5e857"
+  },
+  "word/der Student/exampleTranslation": {
+    "text": "Je suis étudiant.",
+    "source": "b26d6c1c"
+  },
+  "word/die Studentin/meaning": {
+    "text": "l’étudiante",
+    "source": "b08a0865"
+  },
+  "word/die Studentin/exampleTranslation": {
+    "text": "Elle est étudiante.",
+    "source": "fd952d4a"
+  }
+}

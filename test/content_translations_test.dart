@@ -124,22 +124,32 @@ void main() {
       });
     }
 
-    test('الفرنسية: الدرس الأوّل مترجم كامل (مثال للمترجمين)', () {
-      final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
-      final lesson = Course.levels.first.lessons.first;
-      final keys = courseStrings([
-        LevelDefinition(
-          code: 'X',
-          title: '',
-          description: '',
-          targetWeeks: 1,
-          lessons: [lesson],
-        ),
-      ]).keys;
-      expect(keys, isNotEmpty);
-      for (final k in keys) {
-        expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
-      }
-    });
+    // الدروس اللي ترجمتها كملت: ما ترجعش ناقصة (نص عربي تبدّل = ترجمة قديمة).
+    const frenchLessons = [
+      'a0-01-alphabet',
+      'a0-02-greetings',
+      'a0-03-introductions',
+    ];
+    final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
+    for (final id in frenchLessons) {
+      test('الفرنسية: $id مترجم كامل (الشرح والتمارين والكلمات)', () {
+        final lesson = Course.levels
+            .expand((l) => l.lessons)
+            .firstWhere((l) => l.id == id);
+        final keys = courseStrings([
+          LevelDefinition(
+            code: 'X',
+            title: '',
+            description: '',
+            targetWeeks: 1,
+            lessons: [lesson],
+          ),
+        ]).keys;
+        expect(keys, isNotEmpty);
+        for (final k in keys) {
+          expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
+        }
+      });
+    }
   });
 }

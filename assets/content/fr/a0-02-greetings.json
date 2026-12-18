@@ -1,0 +1,630 @@
+{
+  "a0-02-greetings/title": {
+    "text": "Les salutations",
+    "source": "d98741f0"
+  },
+  "a0-02-greetings/sections/0/title": {
+    "text": "Saluer selon le moment de la journée",
+    "source": "4c19929a"
+  },
+  "a0-02-greetings/sections/0/body": {
+    "text": "En Allemagne, on ne salue pas de la même façon le matin et le soir. Le mot [[Guten]] veut dire « bon » :",
+    "source": "ab6d8e20"
+  },
+  "a0-02-greetings/sections/0/phrases/0/translation": {
+    "text": "Bonjour (le matin, jusqu’à 11 h environ)",
+    "source": "0bdcb91a"
+  },
+  "a0-02-greetings/sections/0/phrases/1/translation": {
+    "text": "Bonjour (dans la journée, un peu formel)",
+    "source": "cfa87b03"
+  },
+  "a0-02-greetings/sections/0/phrases/2/translation": {
+    "text": "Bonsoir (à partir de 18 h environ)",
+    "source": "cd5fa588"
+  },
+  "a0-02-greetings/sections/0/phrases/3/translation": {
+    "text": "Bonne nuit (seulement avant d’aller dormir)",
+    "source": "cd5398da"
+  },
+  "a0-02-greetings/sections/1/title": {
+    "text": "Formel ou familier ?",
+    "source": "1e4f513b"
+  },
+  "a0-02-greetings/sections/1/body": {
+    "text": "Avec tes amis, ta famille et les gens de ton âge, tu dis [[Hallo!]] (salut). Dans le sud (Bavière, Autriche), tu entendras aussi [[Servus!]] et [[Grüß Gott!]].\nAvec les gens que tu ne connais pas, au travail ou dans l’administration, dis plutôt [[Guten Tag!]].\nComme en français, l’allemand a deux façons de dire « tu » : [[du]] (tu) entre proches, et [[Sie]] (vous) pour vouvoyer. [[Sie]] prend toujours une majuscule.",
+    "source": "9db7a958"
+  },
+  "a0-02-greetings/sections/2/title": {
+    "text": "Comment ça va ?",
+    "source": "c88233f6"
+  },
+  "a0-02-greetings/sections/2/body": {
+    "text": "Pour demander comment va quelqu’un et répondre :",
+    "source": "d94f6d6e"
+  },
+  "a0-02-greetings/sections/2/phrases/0/translation": {
+    "text": "Comment allez-vous ? (formel)",
+    "source": "55b7fa60"
+  },
+  "a0-02-greetings/sections/2/phrases/1/translation": {
+    "text": "Comment ça va ? (familier)",
+    "source": "6a7413da"
+  },
+  "a0-02-greetings/sections/2/phrases/2/translation": {
+    "text": "Bien, merci !",
+    "source": "d100e382"
+  },
+  "a0-02-greetings/sections/2/phrases/3/translation": {
+    "text": "Très bien !",
+    "source": "1d7f6b58"
+  },
+  "a0-02-greetings/sections/2/phrases/4/translation": {
+    "text": "Ça va, comme ci comme ça.",
+    "source": "79a3efeb"
+  },
+  "a0-02-greetings/sections/2/phrases/5/translation": {
+    "text": "Pas très bien.",
+    "source": "c297222f"
+  },
+  "a0-02-greetings/sections/2/phrases/6/translation": {
+    "text": "Et toi ? / Et vous ?",
+    "source": "38b14641"
+  },
+  "a0-02-greetings/sections/3/title": {
+    "text": "Dire au revoir",
+    "source": "04801bef"
+  },
+  "a0-02-greetings/sections/3/body": {
+    "text": "Quand tu pars, tu dis :",
+    "source": "787ca92b"
+  },
+  "a0-02-greetings/sections/3/phrases/0/translation": {
+    "text": "Au revoir (formel)",
+    "source": "19b6d083"
+  },
+  "a0-02-greetings/sections/3/phrases/1/translation": {
+    "text": "Salut, ciao (familier)",
+    "source": "62a792bc"
+  },
+  "a0-02-greetings/sections/3/phrases/2/translation": {
+    "text": "À plus tard",
+    "source": "80eaaa8b"
+  },
+  "a0-02-greetings/sections/3/phrases/3/translation": {
+    "text": "À demain",
+    "source": "3204d1b0"
+  },
+  "a0-02-greetings/sections/3/phrases/4/translation": {
+    "text": "À bientôt",
+    "source": "5efe7ef4"
+  },
+  "a0-02-greetings/examples/0/translation": {
+    "text": "Bonjour, madame Müller !",
+    "source": "c2d832a0"
+  },
+  "a0-02-greetings/examples/1/translation": {
+    "text": "Salut Sami ! Ça va ?",
+    "source": "d1ff1f05"
+  },
+  "a0-02-greetings/examples/2/translation": {
+    "text": "Bien, merci ! Et toi ?",
+    "source": "0bd4a096"
+  },
+  "a0-02-greetings/examples/3/translation": {
+    "text": "Bonjour ! Comment allez-vous ?",
+    "source": "82dfbe06"
+  },
+  "a0-02-greetings/examples/4/translation": {
+    "text": "Très bien, merci ! Et vous ?",
+    "source": "ebef634c"
+  },
+  "a0-02-greetings/examples/5/translation": {
+    "text": "Bonsoir !",
+    "source": "879cd011"
+  },
+  "a0-02-greetings/examples/6/translation": {
+    "text": "Salut, à demain !",
+    "source": "a2d5edea"
+  },
+  "a0-02-greetings/examples/7/translation": {
+    "text": "Au revoir, monsieur Schmidt !",
+    "source": "6bcf9ce8"
+  },
+  "a0-02-greetings/examples/8/translation": {
+    "text": "Bonne nuit !",
+    "source": "1f797eec"
+  },
+  "a0-02-greetings/exercises/0/explanation": {
+    "text": "Le matin, on dit [[Guten Morgen!]], dans la journée [[Guten Tag!]] et le soir [[Guten Abend!]]. [[Gute Nacht!]] se dit seulement avant d’aller dormir.",
+    "source": "1c330cec"
+  },
+  "a0-02-greetings/exercises/0/prompt": {
+    "text": "Il est 8 h du matin et tu entres dans un bureau. Que dis-tu ?",
+    "source": "cbfed10c"
+  },
+  "a0-02-greetings/exercises/1/explanation": {
+    "text": "[[Tschüss!]] est un au revoir familier, pour les amis et la famille. Avec des inconnus ou au travail, on dit [[Auf Wiedersehen!]].",
+    "source": "5f58b731"
+  },
+  "a0-02-greetings/exercises/1/prompt": {
+    "text": "Que veut dire cette expression ?",
+    "source": "7507232d"
+  },
+  "a0-02-greetings/exercises/1/answer": {
+    "text": "Salut, au revoir (familier)",
+    "source": "62a792bc"
+  },
+  "a0-02-greetings/exercises/1/distractors/0": {
+    "text": "Bonjour",
+    "source": "759f828a"
+  },
+  "a0-02-greetings/exercises/1/distractors/1": {
+    "text": "Merci",
+    "source": "30b32393"
+  },
+  "a0-02-greetings/exercises/2/explanation": {
+    "text": "Pour vouvoyer, on dit [[Wie geht es Ihnen?]], car [[Ihnen]] est la forme de politesse de [[Sie]]. Avec un ami, on dit [[Wie geht es dir?]]. [[du]] ne va pas à cet endroit de la phrase.",
+    "source": "a053f396"
+  },
+  "a0-02-greetings/exercises/2/translation": {
+    "text": "Comment allez-vous ? (formel)",
+    "source": "55b7fa60"
+  },
+  "a0-02-greetings/exercises/3/explanation": {
+    "text": "La réponse habituelle : [[Gut, danke!]], puis on retourne la question avec [[Und dir?]] (et toi ?). Avec quelqu’un qu’on vouvoie, on dit [[Und Ihnen?]].",
+    "source": "73a91936"
+  },
+  "a0-02-greetings/exercises/3/translation": {
+    "text": "Bien, merci ! Et toi ?",
+    "source": "0bd4a096"
+  },
+  "a0-02-greetings/exercises/4/explanation": {
+    "text": "« Merci » se dit [[danke]], et « merci beaucoup » [[danke schön]]. Pour répondre, on dit [[bitte]] (de rien).",
+    "source": "0e992359"
+  },
+  "a0-02-greetings/exercises/4/prompt": {
+    "text": "Écris en allemand : « merci »",
+    "source": "f11df206"
+  },
+  "a0-02-greetings/quiz/0/prompt": {
+    "text": "Pour dire au revoir poliment à ton professeur, tu dis :",
+    "source": "4347ea90"
+  },
+  "a0-02-greetings/quiz/1/prompt": {
+    "text": "Quand dit-on [[Gute Nacht!]] ?",
+    "source": "a845b589"
+  },
+  "a0-02-greetings/quiz/1/answer": {
+    "text": "Avant d’aller dormir",
+    "source": "009046e5"
+  },
+  "a0-02-greetings/quiz/1/distractors/0": {
+    "text": "Quand on rencontre quelqu’un le soir",
+    "source": "5d6be44f"
+  },
+  "a0-02-greetings/quiz/1/distractors/1": {
+    "text": "Le matin",
+    "source": "45bed1d5"
+  },
+  "a0-02-greetings/quiz/2/translation": {
+    "text": "Bonsoir !",
+    "source": "879cd011"
+  },
+  "a0-02-greetings/quiz/3/prompt": {
+    "text": "Que veut dire cette expression ?",
+    "source": "7507232d"
+  },
+  "a0-02-greetings/quiz/3/answer": {
+    "text": "Comment ça va ?",
+    "source": "ab819a02"
+  },
+  "a0-02-greetings/quiz/3/distractors/0": {
+    "text": "Comment tu t’appelles ?",
+    "source": "c0898039"
+  },
+  "a0-02-greetings/quiz/3/distractors/1": {
+    "text": "D’où viens-tu ?",
+    "source": "dca21d52"
+  },
+  "a0-02-greetings/quiz/4/translation": {
+    "text": "Comment allez-vous ? (formel)",
+    "source": "55b7fa60"
+  },
+  "a0-02-greetings/support/0/explanation": {
+    "text": "Le soir, quand on rencontre quelqu’un, on dit [[Guten Abend!]]. [[Gute Nacht!]] sert à se quitter avant d’aller dormir.",
+    "source": "b4ca06b4"
+  },
+  "a0-02-greetings/support/0/prompt": {
+    "text": "Il est 19 h et tu croises ton voisin. Que dis-tu ?",
+    "source": "097fc64e"
+  },
+  "a0-02-greetings/support/1/explanation": {
+    "text": "[[Guten Tag!]] est une salutation polie de la journée, à peu près de midi jusqu’au soir. [[Tag]] veut dire « jour ».",
+    "source": "4d6aab2a"
+  },
+  "a0-02-greetings/support/1/prompt": {
+    "text": "Que veut dire cette salutation ?",
+    "source": "0dc7411e"
+  },
+  "a0-02-greetings/support/1/answer": {
+    "text": "Bonjour (dans la journée)",
+    "source": "ad72bacc"
+  },
+  "a0-02-greetings/support/1/distractors/0": {
+    "text": "Bonne nuit",
+    "source": "881688c5"
+  },
+  "a0-02-greetings/support/1/distractors/1": {
+    "text": "Bonjour (le matin)",
+    "source": "1fc34da6"
+  },
+  "a0-02-greetings/support/2/explanation": {
+    "text": "Avant d’aller dormir, on dit [[Gute Nacht!]]. Attention : [[Gute]] sans [[n]], car [[Nacht]] est féminin, alors qu’on dit [[Guten Morgen]] et [[Guten Abend]] avec [[n]].",
+    "source": "f0af6740"
+  },
+  "a0-02-greetings/support/2/translation": {
+    "text": "Bonne nuit ! Dors bien.",
+    "source": "b9de08dd"
+  },
+  "a0-02-greetings/support/3/explanation": {
+    "text": "On dit [[Guten Morgen]], [[Guten Tag]] et [[Guten Abend]] avec [[Guten]], mais [[Gute Nacht]] avec [[Gute]]. Apprends chaque salutation en entier.",
+    "source": "3ef75309"
+  },
+  "a0-02-greetings/support/3/translation": {
+    "text": "Bonjour, madame Weber !",
+    "source": "13a95b51"
+  },
+  "a0-02-greetings/support/4/explanation": {
+    "text": "[[der Morgen]] veut dire « le matin » : [[Guten Morgen!]] est donc la salutation du matin.",
+    "source": "db4c02a9"
+  },
+  "a0-02-greetings/support/4/prompt": {
+    "text": "Quand dit-on [[Guten Morgen!]] ?",
+    "source": "e5f57ca9"
+  },
+  "a0-02-greetings/support/4/answer": {
+    "text": "Le matin",
+    "source": "45bed1d5"
+  },
+  "a0-02-greetings/support/4/distractors/0": {
+    "text": "Le soir",
+    "source": "3469d291"
+  },
+  "a0-02-greetings/support/4/distractors/1": {
+    "text": "Avant d’aller dormir",
+    "source": "009046e5"
+  },
+  "a0-02-greetings/support/5/explanation": {
+    "text": "Avec les amis, on dit [[Tschüss!]] (familier). [[Auf Wiedersehen!]] est pour les situations formelles, et [[Guten Tag!]] sert à dire bonjour, pas au revoir.",
+    "source": "b0cee2fd"
+  },
+  "a0-02-greetings/support/5/prompt": {
+    "text": "Tu quittes ton ami après l’école. Que dis-tu ?",
+    "source": "42956594"
+  },
+  "a0-02-greetings/support/6/explanation": {
+    "text": "Avec un médecin, un directeur ou quelqu’un que tu connais peu, on vouvoie avec [[Ihnen]] : [[Wie geht es Ihnen?]]",
+    "source": "aaccb5e8"
+  },
+  "a0-02-greetings/support/6/prompt": {
+    "text": "Tu demandes à ton médecin comment il va. Que dis-tu ?",
+    "source": "c155a00d"
+  },
+  "a0-02-greetings/support/7/explanation": {
+    "text": "Avec un ami, on dit [[Und dir?]] ; avec quelqu’un qu’on vouvoie, [[Und Ihnen?]]. [[du]] ne va pas dans cette question.",
+    "source": "bc82a7b6"
+  },
+  "a0-02-greetings/support/7/translation": {
+    "text": "Et toi ? – Bien aussi, merci. (à un ami)",
+    "source": "1663189d"
+  },
+  "a0-02-greetings/support/8/explanation": {
+    "text": "[[Guten Tag!]] est la salutation polie de la journée. [[Hallo!]] est familier, et [[Tschüss!]] sert à dire au revoir, pas bonjour.",
+    "source": "2a99762d"
+  },
+  "a0-02-greetings/support/8/prompt": {
+    "text": "Quelle salutation polie dit-on en arrivant, dans la journée ?",
+    "source": "00ba2bd4"
+  },
+  "a0-02-greetings/support/9/explanation": {
+    "text": "Pour un au revoir poli : [[Auf Wiedersehen]], puis le nom de la personne avec [[Frau]] (madame) ou [[Herr]] (monsieur).",
+    "source": "77e60f68"
+  },
+  "a0-02-greetings/support/9/translation": {
+    "text": "Au revoir, madame Schmidt !",
+    "source": "b80ef16f"
+  },
+  "a0-02-greetings/support/10/explanation": {
+    "text": "[[Es geht.]] veut dire « ça va, comme ci comme ça ». [[Sehr gut!]] = très bien, et [[Schlecht.]] = mal.",
+    "source": "c5a42b71"
+  },
+  "a0-02-greetings/support/10/prompt": {
+    "text": "Que veut dire cette réponse ?",
+    "source": "c61382cc"
+  },
+  "a0-02-greetings/support/10/answer": {
+    "text": "Comme ci comme ça",
+    "source": "0c30af67"
+  },
+  "a0-02-greetings/support/10/distractors/0": {
+    "text": "Très bien",
+    "source": "56495e69"
+  },
+  "a0-02-greetings/support/10/distractors/1": {
+    "text": "Très mal",
+    "source": "6be5e571"
+  },
+  "a0-02-greetings/support/11/explanation": {
+    "text": "On dit [[Mir geht es gut]] (mot à mot : « ça va bien pour moi »). [[schlecht]] est le contraire de [[gut]].",
+    "source": "928ca5f2"
+  },
+  "a0-02-greetings/support/11/prompt": {
+    "text": "Comment dit-on « je vais bien, merci » en allemand ?",
+    "source": "8b359429"
+  },
+  "a0-02-greetings/support/12/explanation": {
+    "text": "La question ne change pas : [[Wie geht es dir?]] — le verbe [[geht]] finit par [[-t]], car le sujet est [[es]].",
+    "source": "7bf0ac17"
+  },
+  "a0-02-greetings/support/12/translation": {
+    "text": "Comment ça va ?",
+    "source": "c88233f6"
+  },
+  "a0-02-greetings/support/13/explanation": {
+    "text": "La deuxième phrase, [[Ich bin krank]] (je suis malade), montre que ça ne va pas : [[schlecht]].",
+    "source": "2ef2250c"
+  },
+  "a0-02-greetings/support/13/translation": {
+    "text": "Je ne vais pas bien. Je suis malade.",
+    "source": "e5421ba3"
+  },
+  "a0-02-greetings/support/14/explanation": {
+    "text": "La question commence par le mot interrogatif [[Wie]], puis le verbe [[geht]], puis [[es]], puis [[dir]].",
+    "source": "76307ca7"
+  },
+  "a0-02-greetings/support/14/translation": {
+    "text": "Comment vas-tu ?",
+    "source": "c88233f6"
+  },
+  "word/Hallo!/meaning": {
+    "text": "salut",
+    "source": "759f828a"
+  },
+  "word/Hallo!/exampleTranslation": {
+    "text": "Salut Anna !",
+    "source": "8a33511f"
+  },
+  "word/Guten Morgen!/meaning": {
+    "text": "bonjour (le matin)",
+    "source": "1fc34da6"
+  },
+  "word/Guten Morgen!/exampleTranslation": {
+    "text": "Bonjour, monsieur Braun !",
+    "source": "be058f58"
+  },
+  "word/Guten Tag!/meaning": {
+    "text": "bonjour (dans la journée)",
+    "source": "ad72bacc"
+  },
+  "word/Guten Tag!/exampleTranslation": {
+    "text": "Bonjour, madame Weber !",
+    "source": "9246734b"
+  },
+  "word/Guten Abend!/meaning": {
+    "text": "bonsoir",
+    "source": "12927e6a"
+  },
+  "word/Guten Abend!/exampleTranslation": {
+    "text": "Bonsoir ! Comment allez-vous ?",
+    "source": "8bc7404e"
+  },
+  "word/Gute Nacht!/meaning": {
+    "text": "bonne nuit",
+    "source": "881688c5"
+  },
+  "word/Gute Nacht!/exampleTranslation": {
+    "text": "Bonne nuit, maman !",
+    "source": "1a564ce6"
+  },
+  "word/Tschüss!/meaning": {
+    "text": "salut, au revoir (familier)",
+    "source": "62a792bc"
+  },
+  "word/Tschüss!/exampleTranslation": {
+    "text": "Salut, à demain !",
+    "source": "2b579c3a"
+  },
+  "word/Auf Wiedersehen!/meaning": {
+    "text": "au revoir (formel)",
+    "source": "19b6d083"
+  },
+  "word/Auf Wiedersehen!/exampleTranslation": {
+    "text": "Au revoir, monsieur Klein !",
+    "source": "deafdc91"
+  },
+  "word/Bis später!/meaning": {
+    "text": "à plus tard",
+    "source": "80eaaa8b"
+  },
+  "word/Bis später!/exampleTranslation": {
+    "text": "J’y vais. À plus tard !",
+    "source": "f33fd8d7"
+  },
+  "word/Bis morgen!/meaning": {
+    "text": "à demain",
+    "source": "47c2a8dc"
+  },
+  "word/Bis morgen!/exampleTranslation": {
+    "text": "À demain à l’école !",
+    "source": "96144588"
+  },
+  "word/danke/meaning": {
+    "text": "merci",
+    "source": "30b32393"
+  },
+  "word/danke/exampleTranslation": {
+    "text": "Merci pour le thé !",
+    "source": "a8df3214"
+  },
+  "word/bitte/meaning": {
+    "text": "s’il te plaît / de rien",
+    "source": "a72b1545"
+  },
+  "word/bitte/exampleTranslation": {
+    "text": "De l’eau, s’il te plaît.",
+    "source": "6aa0680f"
+  },
+  "word/Entschuldigung!/meaning": {
+    "text": "pardon, excusez-moi",
+    "source": "f64c9c28"
+  },
+  "word/Entschuldigung!/exampleTranslation": {
+    "text": "Excusez-moi, où est la gare ?",
+    "source": "46475811"
+  },
+  "word/ja/meaning": {
+    "text": "oui",
+    "source": "a1fd98ef"
+  },
+  "word/ja/exampleTranslation": {
+    "text": "Oui, c’est vrai.",
+    "source": "b7efef06"
+  },
+  "word/nein/meaning": {
+    "text": "non",
+    "source": "8c6bcccd"
+  },
+  "word/nein/exampleTranslation": {
+    "text": "Non, merci.",
+    "source": "eb2df389"
+  },
+  "word/gut/meaning": {
+    "text": "bon / bien",
+    "source": "86acecb2"
+  },
+  "word/gut/exampleTranslation": {
+    "text": "Je vais bien.",
+    "source": "cbd16bfe"
+  },
+  "word/schlecht/meaning": {
+    "text": "mauvais / mal",
+    "source": "a105065f"
+  },
+  "word/schlecht/exampleTranslation": {
+    "text": "Je ne vais pas bien aujourd’hui.",
+    "source": "ed00ad66"
+  },
+  "word/sehr/meaning": {
+    "text": "très",
+    "source": "eed81ef9"
+  },
+  "word/sehr/exampleTranslation": {
+    "text": "C’est très bien !",
+    "source": "c720afff"
+  },
+  "word/auch/meaning": {
+    "text": "aussi",
+    "source": "d2177d6c"
+  },
+  "word/auch/exampleTranslation": {
+    "text": "Moi aussi, je vais bien.",
+    "source": "adaa4889"
+  },
+  "word/und/meaning": {
+    "text": "et",
+    "source": "81d49e94"
+  },
+  "word/und/exampleTranslation": {
+    "text": "Bien, merci. Et toi ?",
+    "source": "1ed9feb1"
+  },
+  "word/Willkommen!/meaning": {
+    "text": "bienvenue",
+    "source": "4460d568"
+  },
+  "word/Willkommen!/exampleTranslation": {
+    "text": "Bienvenue à Berlin !",
+    "source": "ed021438"
+  },
+  "word/Wie geht's?/meaning": {
+    "text": "ça va ?",
+    "source": "ab819a02"
+  },
+  "word/Wie geht's?/exampleTranslation": {
+    "text": "Salut Tim, ça va ?",
+    "source": "4ae9805a"
+  },
+  "word/Es geht./meaning": {
+    "text": "comme ci comme ça",
+    "source": "0c30af67"
+  },
+  "word/Es geht./exampleTranslation": {
+    "text": "Comment vas-tu ? – Comme ci comme ça.",
+    "source": "d070f4b1"
+  },
+  "word/der Morgen/meaning": {
+    "text": "le matin",
+    "source": "ed12aba8"
+  },
+  "word/der Morgen/exampleTranslation": {
+    "text": "Le matin est froid.",
+    "source": "25a1ce27"
+  },
+  "word/der Abend/meaning": {
+    "text": "le soir",
+    "source": "7d751f3c"
+  },
+  "word/der Abend/exampleTranslation": {
+    "text": "Le soir est calme.",
+    "source": "125d744c"
+  },
+  "word/die Nacht/meaning": {
+    "text": "la nuit",
+    "source": "05f7f0d6"
+  },
+  "word/die Nacht/exampleTranslation": {
+    "text": "La nuit est longue.",
+    "source": "ea3cea26"
+  },
+  "word/der Herr/meaning": {
+    "text": "le monsieur",
+    "source": "938f25cc"
+  },
+  "word/der Herr/exampleTranslation": {
+    "text": "Monsieur Braun est professeur.",
+    "source": "d7d64cee"
+  },
+  "word/die Frau/meaning": {
+    "text": "la femme / madame",
+    "source": "f894bd59"
+  },
+  "word/die Frau/exampleTranslation": {
+    "text": "Madame Weber habite ici.",
+    "source": "47b66711"
+  },
+  "word/der Freund/meaning": {
+    "text": "l’ami",
+    "source": "dd97c17b"
+  },
+  "word/der Freund/exampleTranslation": {
+    "text": "C’est mon ami Ali.",
+    "source": "a74dd1d0"
+  },
+  "word/die Freundin/meaning": {
+    "text": "l’amie",
+    "source": "81cb7490"
+  },
+  "word/die Freundin/exampleTranslation": {
+    "text": "Mon amie s’appelle Lea.",
+    "source": "2ee86aca"
+  },
+  "word/der Gruß/meaning": {
+    "text": "le salut, la salutation",
+    "source": "8e60a054"
+  },
+  "word/der Gruß/exampleTranslation": {
+    "text": "Salutations à ta famille !",
+    "source": "7c582a0c"
+  }
+}

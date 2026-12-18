@@ -1,6 +1,8 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:deutsch_master/app.dart';
+import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
@@ -329,4 +331,17 @@ FakeNativeSpeech useFallbackRecognizer({
   createSpeechRecognizer = () => FallbackRecognizer(native: fake, stt: stt);
   addTearDown(() => createSpeechRecognizer = defaultSpeechRecognizer);
   return fake;
+}
+
+/// ترجمة فرنسية فيها الدرس الأوّل (`a0-01-alphabet`) برك: الدروس الأخرى
+/// «ما تترجمتش»، مهما تقدّمت الترجمة في `assets/content/fr/`.
+ContentTranslations alphabetOnlyFrench() => ContentTranslations.parse([
+  File('assets/content/fr/a0-01-alphabet.json').readAsStringSync(),
+]);
+
+/// `ProgressController.loadContent` يرجّع [alphabetOnlyFrench] في التست هذا.
+void useAlphabetOnlyFrench() {
+  final old = ProgressController.loadContent;
+  ProgressController.loadContent = (_) async => alphabetOnlyFrench();
+  addTearDown(() => ProgressController.loadContent = old);
 }

@@ -37,6 +37,8 @@ Future<void> toFrench(WidgetTester tester, ProgressController c) async {
 }
 
 void main() {
+  setUp(useAlphabetOnlyFrench);
+
   testWidgets('في «تعلّم»: الدرس المترجم يتفتح، والناقص «قيد الترجمة»', (
     tester,
   ) async {

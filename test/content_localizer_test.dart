@@ -1,5 +1,4 @@
 // ContentLocalizer: المحتوى بلغة الشرح، من ملفات assets/content/<lang>/.
-import 'dart:io';
 
 import 'package:deutsch_master/content/content_localizer.dart';
 import 'package:deutsch_master/content/content_strings.dart';
@@ -18,10 +17,8 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'helpers.dart';
 
-ContentTranslations _french() => ContentTranslations.parse([
-  for (final f in Directory('assets/content/fr').listSync().whereType<File>())
-    if (f.path.endsWith('.json')) f.readAsStringSync(),
-]);
+/// الدرس الأوّل برك مترجم (باش التستات ما تتبدّلش كي الترجمة تتقدّم).
+ContentTranslations _french() => alphabetOnlyFrench();
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -143,6 +140,8 @@ void main() {
   });
 
   group('ProgressController بلغة الشرح', () {
+    setUp(useAlphabetOnlyFrench);
+
     test('العربية: المحتوى من الكود كيف ما هو', () async {
       final c = await makeController();
       expect(c.levelDefinitions.first.lessons.first.title, 'الحروف والنطق');
