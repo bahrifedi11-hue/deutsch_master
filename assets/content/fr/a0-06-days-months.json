@@ -1,0 +1,630 @@
+{
+  "a0-06-days-months/title": {
+    "text": "Les jours de la semaine et les mois",
+    "source": "677192bd"
+  },
+  "a0-06-days-months/sections/0/title": {
+    "text": "Les jours de la semaine",
+    "source": "65db17d6"
+  },
+  "a0-06-days-months/sections/0/body": {
+    "text": "En Allemagne, la semaine commence le lundi. Presque tous les jours finissent par [[-tag]] (jour), sauf [[Mittwoch]] (« le milieu de la semaine »).",
+    "source": "06abcb74"
+  },
+  "a0-06-days-months/sections/0/phrases/0/translation": {
+    "text": "lundi",
+    "source": "9f0df522"
+  },
+  "a0-06-days-months/sections/0/phrases/0/hint": {
+    "text": "môntak",
+    "source": "069d21b2"
+  },
+  "a0-06-days-months/sections/0/phrases/1/translation": {
+    "text": "mardi",
+    "source": "fa6a7f73"
+  },
+  "a0-06-days-months/sections/0/phrases/1/hint": {
+    "text": "dinnstak",
+    "source": "0cf922f6"
+  },
+  "a0-06-days-months/sections/0/phrases/2/translation": {
+    "text": "mercredi",
+    "source": "c09e2dce"
+  },
+  "a0-06-days-months/sections/0/phrases/2/hint": {
+    "text": "mitvokh",
+    "source": "19e56683"
+  },
+  "a0-06-days-months/sections/0/phrases/3/translation": {
+    "text": "jeudi",
+    "source": "2348014b"
+  },
+  "a0-06-days-months/sections/0/phrases/3/hint": {
+    "text": "donneurstak",
+    "source": "76e3f9bf"
+  },
+  "a0-06-days-months/sections/0/phrases/4/translation": {
+    "text": "vendredi",
+    "source": "6f5b7dd7"
+  },
+  "a0-06-days-months/sections/0/phrases/4/hint": {
+    "text": "fraïtak",
+    "source": "734c05cd"
+  },
+  "a0-06-days-months/sections/0/phrases/5/translation": {
+    "text": "samedi",
+    "source": "fea3555a"
+  },
+  "a0-06-days-months/sections/0/phrases/5/hint": {
+    "text": "zammstak",
+    "source": "e2eb916e"
+  },
+  "a0-06-days-months/sections/0/phrases/6/translation": {
+    "text": "dimanche",
+    "source": "b2079542"
+  },
+  "a0-06-days-months/sections/0/phrases/6/hint": {
+    "text": "zonntak",
+    "source": "a681a12e"
+  },
+  "a0-06-days-months/sections/1/title": {
+    "text": "Les mois",
+    "source": "c46070d7"
+  },
+  "a0-06-days-months/sections/1/body": {
+    "text": "Les noms des mois ressemblent beaucoup au français : ils sont faciles à retenir.",
+    "source": "2508e868"
+  },
+  "a0-06-days-months/sections/1/phrases/0/translation": {
+    "text": "janvier · février · mars",
+    "source": "6dfcab59"
+  },
+  "a0-06-days-months/sections/1/phrases/1/translation": {
+    "text": "avril · mai · juin",
+    "source": "53b7ef8b"
+  },
+  "a0-06-days-months/sections/1/phrases/2/translation": {
+    "text": "juillet · août · septembre",
+    "source": "8d53e0b4"
+  },
+  "a0-06-days-months/sections/1/phrases/3/translation": {
+    "text": "octobre · novembre · décembre",
+    "source": "f14cf28f"
+  },
+  "a0-06-days-months/sections/2/title": {
+    "text": "[[am]] et [[im]]",
+    "source": "dd9db796"
+  },
+  "a0-06-days-months/sections/2/body": {
+    "text": "Avec les jours, on utilise [[am]] : [[am Montag]] (lundi).\nAvec les mois, on utilise [[im]] : [[im Mai]] (en mai).\n[[das Wochenende]], c’est le week-end (samedi et dimanche).",
+    "source": "91335876"
+  },
+  "a0-06-days-months/sections/2/phrases/0/translation": {
+    "text": "On est quel jour ?",
+    "source": "96fb63a3"
+  },
+  "a0-06-days-months/sections/2/phrases/1/translation": {
+    "text": "Aujourd’hui, on est vendredi.",
+    "source": "dc4fa432"
+  },
+  "a0-06-days-months/sections/2/phrases/2/translation": {
+    "text": "Le lundi, je travaille.",
+    "source": "8f8354a1"
+  },
+  "a0-06-days-months/sections/2/phrases/3/translation": {
+    "text": "Mon anniversaire est en mai.",
+    "source": "352aba5a"
+  },
+  "a0-06-days-months/examples/0/translation": {
+    "text": "Aujourd’hui, on est mercredi.",
+    "source": "52b70a4d"
+  },
+  "a0-06-days-months/examples/1/translation": {
+    "text": "Demain, c’est jeudi.",
+    "source": "56044428"
+  },
+  "a0-06-days-months/examples/2/translation": {
+    "text": "Samedi, je joue au foot.",
+    "source": "6ff81b27"
+  },
+  "a0-06-days-months/examples/3/translation": {
+    "text": "Le dimanche, la banque est fermée.",
+    "source": "a71d3907"
+  },
+  "a0-06-days-months/examples/4/translation": {
+    "text": "En juillet, il fait chaud.",
+    "source": "04d64b91"
+  },
+  "a0-06-days-months/examples/5/translation": {
+    "text": "En décembre, il fait froid.",
+    "source": "47cc32fe"
+  },
+  "a0-06-days-months/examples/6/translation": {
+    "text": "Bon week-end !",
+    "source": "4b42224b"
+  },
+  "a0-06-days-months/examples/7/translation": {
+    "text": "C’est quand, ton anniversaire ? – En mars.",
+    "source": "51e1904a"
+  },
+  "a0-06-days-months/exercises/0/explanation": {
+    "text": "[[Donnerstag]] = jeudi. L’ordre des jours : [[Montag]], [[Dienstag]], [[Mittwoch]], [[Donnerstag]], [[Freitag]], [[Samstag]], [[Sonntag]].",
+    "source": "f1998ead"
+  },
+  "a0-06-days-months/exercises/0/prompt": {
+    "text": "Quel jour est-ce ?",
+    "source": "36399f48"
+  },
+  "a0-06-days-months/exercises/0/answer": {
+    "text": "jeudi",
+    "source": "2348014b"
+  },
+  "a0-06-days-months/exercises/0/distractors/0": {
+    "text": "mardi",
+    "source": "fa6a7f73"
+  },
+  "a0-06-days-months/exercises/0/distractors/1": {
+    "text": "dimanche",
+    "source": "b2079542"
+  },
+  "a0-06-days-months/exercises/1/explanation": {
+    "text": "Après [[Montag]] (lundi) vient [[Dienstag]] (mardi). [[Mittwoch]] (mercredi) veut dire mot à mot « milieu de la semaine ».",
+    "source": "0b90eba4"
+  },
+  "a0-06-days-months/exercises/1/prompt": {
+    "text": "Quel jour vient après [[Montag]] ?",
+    "source": "498dc5eb"
+  },
+  "a0-06-days-months/exercises/2/explanation": {
+    "text": "Avec les mois, on utilise [[im]] : [[im Mai]]. Avec les jours, [[am]] : [[am Montag]]. [[um]] sert pour l’heure.",
+    "source": "69e27822"
+  },
+  "a0-06-days-months/exercises/2/translation": {
+    "text": "Mon anniversaire est en mai.",
+    "source": "352aba5a"
+  },
+  "a0-06-days-months/exercises/3/explanation": {
+    "text": "[[Heute]] (aujourd’hui), puis le verbe [[ist]], puis le jour. Le verbe est toujours en deuxième position dans la phrase.",
+    "source": "185d7a4f"
+  },
+  "a0-06-days-months/exercises/3/translation": {
+    "text": "Aujourd’hui, on est vendredi.",
+    "source": "dc4fa432"
+  },
+  "a0-06-days-months/exercises/4/explanation": {
+    "text": "Dimanche = [[Sonntag]] (de [[Sonne]] = soleil). Tous les jours finissent par [[-tag]] sauf [[Mittwoch]], et ils sont tous masculins : [[der Sonntag]].",
+    "source": "59f1e7cc"
+  },
+  "a0-06-days-months/exercises/4/prompt": {
+    "text": "Écris en allemand (sans l’article) : « dimanche »",
+    "source": "b814df95"
+  },
+  "a0-06-days-months/quiz/0/prompt": {
+    "text": "Comment dit-on « mercredi » en allemand ?",
+    "source": "31c66f9d"
+  },
+  "a0-06-days-months/quiz/1/translation": {
+    "text": "Le dimanche, je suis en congé.",
+    "source": "07403c4b"
+  },
+  "a0-06-days-months/quiz/2/prompt": {
+    "text": "Quel mois vient après [[Juni]] ?",
+    "source": "9cc0c0b4"
+  },
+  "a0-06-days-months/quiz/3/prompt": {
+    "text": "Que veut dire ce mot ?",
+    "source": "4bfd5b57"
+  },
+  "a0-06-days-months/quiz/3/answer": {
+    "text": "le week-end",
+    "source": "29a4f4e9"
+  },
+  "a0-06-days-months/quiz/3/distractors/0": {
+    "text": "la semaine prochaine",
+    "source": "7bd63cec"
+  },
+  "a0-06-days-months/quiz/3/distractors/1": {
+    "text": "le jour de travail",
+    "source": "f91ad0cb"
+  },
+  "a0-06-days-months/quiz/4/translation": {
+    "text": "En décembre, il fait froid.",
+    "source": "47cc32fe"
+  },
+  "a0-06-days-months/support/0/explanation": {
+    "text": "[[Samstag]] = samedi. [[Sonntag]] = dimanche, et [[Freitag]] = vendredi.",
+    "source": "76fe74c2"
+  },
+  "a0-06-days-months/support/0/prompt": {
+    "text": "Quel jour est-ce ?",
+    "source": "36399f48"
+  },
+  "a0-06-days-months/support/0/answer": {
+    "text": "samedi",
+    "source": "fea3555a"
+  },
+  "a0-06-days-months/support/0/distractors/0": {
+    "text": "dimanche",
+    "source": "b2079542"
+  },
+  "a0-06-days-months/support/0/distractors/1": {
+    "text": "vendredi",
+    "source": "6f5b7dd7"
+  },
+  "a0-06-days-months/support/1/explanation": {
+    "text": "L’ordre : [[Donnerstag]] (jeudi), puis [[Freitag]] (vendredi), puis [[Samstag]] (samedi).",
+    "source": "a3c35188"
+  },
+  "a0-06-days-months/support/1/prompt": {
+    "text": "Quel jour vient avant [[Freitag]] ?",
+    "source": "a0e5db43"
+  },
+  "a0-06-days-months/support/2/explanation": {
+    "text": "Mercredi = [[Mittwoch]], avec deux [[tt]]. C’est le seul jour qui ne finit pas par [[-tag]].",
+    "source": "b9da3577"
+  },
+  "a0-06-days-months/support/2/translation": {
+    "text": "lundi, mardi, mercredi, jeudi",
+    "source": "a31dd0fb"
+  },
+  "a0-06-days-months/support/3/explanation": {
+    "text": "[[das Wochenende]] = le week-end : [[Samstag]] et [[Sonntag]]. ([[Woche]] = semaine, [[Ende]] = fin.)",
+    "source": "b1c05cc9"
+  },
+  "a0-06-days-months/support/3/prompt": {
+    "text": "Que veut dire [[das Wochenende]] ?",
+    "source": "5ab77dd5"
+  },
+  "a0-06-days-months/support/3/answer": {
+    "text": "samedi et dimanche",
+    "source": "d46ef758"
+  },
+  "a0-06-days-months/support/3/distractors/0": {
+    "text": "du lundi au vendredi",
+    "source": "8ebd6b41"
+  },
+  "a0-06-days-months/support/3/distractors/1": {
+    "text": "seulement le vendredi",
+    "source": "696ef903"
+  },
+  "a0-06-days-months/support/4/explanation": {
+    "text": "[[Morgen]] (demain) d’abord, puis le verbe [[ist]] en deuxième position, puis le jour.",
+    "source": "06004141"
+  },
+  "a0-06-days-months/support/4/translation": {
+    "text": "Demain, c’est lundi.",
+    "source": "fdcee443"
+  },
+  "a0-06-days-months/support/5/explanation": {
+    "text": "L’ordre : [[Januar]], [[Februar]], [[März]], [[April]], [[Mai]]…",
+    "source": "b84aca8e"
+  },
+  "a0-06-days-months/support/5/prompt": {
+    "text": "Quel mois vient après [[März]] ?",
+    "source": "3eba1e96"
+  },
+  "a0-06-days-months/support/6/explanation": {
+    "text": "Les noms des mois ressemblent au français : [[Oktober]] = octobre.",
+    "source": "571f3d99"
+  },
+  "a0-06-days-months/support/6/prompt": {
+    "text": "Quel mois est-ce ?",
+    "source": "9b0b40f7"
+  },
+  "a0-06-days-months/support/6/answer": {
+    "text": "octobre",
+    "source": "885974c8"
+  },
+  "a0-06-days-months/support/6/distractors/0": {
+    "text": "août",
+    "source": "74e5b4d3"
+  },
+  "a0-06-days-months/support/6/distractors/1": {
+    "text": "décembre",
+    "source": "88e5837b"
+  },
+  "a0-06-days-months/support/7/explanation": {
+    "text": "Février = [[Februar]], le deuxième mois de l’année.",
+    "source": "a2c06598"
+  },
+  "a0-06-days-months/support/7/translation": {
+    "text": "janvier, février, mars",
+    "source": "77c06d55"
+  },
+  "a0-06-days-months/support/8/explanation": {
+    "text": "Août = [[August]]. [[Juli]] = juillet, et [[September]] = septembre.",
+    "source": "eb60bd3b"
+  },
+  "a0-06-days-months/support/8/prompt": {
+    "text": "Comment dit-on « août » en allemand ?",
+    "source": "bc8468ca"
+  },
+  "a0-06-days-months/support/9/explanation": {
+    "text": "L’année, [[das Jahr]], a [[zwölf Monate]] (douze mois). Le pluriel de [[der Monat]] est [[die Monate]].",
+    "source": "494046d3"
+  },
+  "a0-06-days-months/support/9/prompt": {
+    "text": "Combien de mois y a-t-il dans une année ?",
+    "source": "82c74c6c"
+  },
+  "a0-06-days-months/support/10/explanation": {
+    "text": "Avec les jours de la semaine, on utilise [[am]] : [[am Montag]].",
+    "source": "540a2d3f"
+  },
+  "a0-06-days-months/support/10/translation": {
+    "text": "Lundi, je vais à l’école.",
+    "source": "ecac5f23"
+  },
+  "a0-06-days-months/support/11/explanation": {
+    "text": "Avec les mois, on utilise [[im]] : [[im April]].",
+    "source": "60dc632a"
+  },
+  "a0-06-days-months/support/11/translation": {
+    "text": "Mon anniversaire est en avril.",
+    "source": "458c697e"
+  },
+  "a0-06-days-months/support/12/explanation": {
+    "text": "Le jour avec [[am]], le mois avec [[im]]. Donc : [[am Freitag]] et [[im Juni]].",
+    "source": "4f9e81dc"
+  },
+  "a0-06-days-months/support/12/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a0-06-days-months/support/13/explanation": {
+    "text": "Les saisons, comme les mois, vont avec [[im]] : [[im Sommer]], [[im Winter]].",
+    "source": "7861e055"
+  },
+  "a0-06-days-months/support/13/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a0-06-days-months/support/14/explanation": {
+    "text": "Quand on commence par le moment, [[Am Samstag]], le verbe [[habe]] vient en deuxième position, puis le sujet [[ich]].",
+    "source": "ceb5df77"
+  },
+  "a0-06-days-months/support/14/translation": {
+    "text": "Samedi, j’ai le temps.",
+    "source": "a36dbd64"
+  },
+  "word/der Montag/meaning": {
+    "text": "lundi",
+    "source": "9f0df522"
+  },
+  "word/der Montag/exampleTranslation": {
+    "text": "Le lundi, je travaille.",
+    "source": "8f8354a1"
+  },
+  "word/der Dienstag/meaning": {
+    "text": "mardi",
+    "source": "fa6a7f73"
+  },
+  "word/der Dienstag/exampleTranslation": {
+    "text": "Le mardi, j’apprends l’allemand.",
+    "source": "0673ce78"
+  },
+  "word/der Mittwoch/meaning": {
+    "text": "mercredi",
+    "source": "c09e2dce"
+  },
+  "word/der Mittwoch/exampleTranslation": {
+    "text": "Le mercredi, je vais nager.",
+    "source": "618bf963"
+  },
+  "word/der Donnerstag/meaning": {
+    "text": "jeudi",
+    "source": "2348014b"
+  },
+  "word/der Donnerstag/exampleTranslation": {
+    "text": "Jeudi, mon oncle vient.",
+    "source": "53ad1d36"
+  },
+  "word/der Freitag/meaning": {
+    "text": "vendredi",
+    "source": "6f5b7dd7"
+  },
+  "word/der Freitag/exampleTranslation": {
+    "text": "Le vendredi, je rends visite à ma grand-mère.",
+    "source": "8c373246"
+  },
+  "word/der Samstag/meaning": {
+    "text": "samedi",
+    "source": "fea3555a"
+  },
+  "word/der Samstag/exampleTranslation": {
+    "text": "Le samedi, je fais les courses.",
+    "source": "3b276afc"
+  },
+  "word/der Sonntag/meaning": {
+    "text": "dimanche",
+    "source": "b2079542"
+  },
+  "word/der Sonntag/exampleTranslation": {
+    "text": "Le dimanche, je fais la grasse matinée.",
+    "source": "345a93aa"
+  },
+  "word/der Januar/meaning": {
+    "text": "janvier",
+    "source": "b82f76b8"
+  },
+  "word/der Januar/exampleTranslation": {
+    "text": "En janvier, il fait froid.",
+    "source": "a083e401"
+  },
+  "word/der Februar/meaning": {
+    "text": "février",
+    "source": "f4ee81b9"
+  },
+  "word/der Februar/exampleTranslation": {
+    "text": "Février est un mois court.",
+    "source": "76e3728c"
+  },
+  "word/der März/meaning": {
+    "text": "mars",
+    "source": "baf442c4"
+  },
+  "word/der März/exampleTranslation": {
+    "text": "En mars, le printemps commence.",
+    "source": "c21505b3"
+  },
+  "word/der April/meaning": {
+    "text": "avril",
+    "source": "38ec11dd"
+  },
+  "word/der April/exampleTranslation": {
+    "text": "En avril, il pleut beaucoup.",
+    "source": "f9d4c7b0"
+  },
+  "word/der Mai/meaning": {
+    "text": "mai",
+    "source": "0a024640"
+  },
+  "word/der Mai/exampleTranslation": {
+    "text": "En mai, les fleurs s’ouvrent.",
+    "source": "0c771a47"
+  },
+  "word/der Juni/meaning": {
+    "text": "juin",
+    "source": "d468f18a"
+  },
+  "word/der Juni/exampleTranslation": {
+    "text": "En juin, l’école se termine.",
+    "source": "d7b00741"
+  },
+  "word/der Juli/meaning": {
+    "text": "juillet",
+    "source": "73e9b08c"
+  },
+  "word/der Juli/exampleTranslation": {
+    "text": "En juillet, nous partons à la mer.",
+    "source": "7812de95"
+  },
+  "word/der August/meaning": {
+    "text": "août",
+    "source": "74e5b4d3"
+  },
+  "word/der August/exampleTranslation": {
+    "text": "En août, il fait chaud.",
+    "source": "9a9b0f4a"
+  },
+  "word/der September/meaning": {
+    "text": "septembre",
+    "source": "90ffa307"
+  },
+  "word/der September/exampleTranslation": {
+    "text": "En septembre, l’école recommence.",
+    "source": "20432ec8"
+  },
+  "word/der Oktober/meaning": {
+    "text": "octobre",
+    "source": "885974c8"
+  },
+  "word/der Oktober/exampleTranslation": {
+    "text": "En octobre, les feuilles tombent.",
+    "source": "30394774"
+  },
+  "word/der November/meaning": {
+    "text": "novembre",
+    "source": "7a7e7444"
+  },
+  "word/der November/exampleTranslation": {
+    "text": "En novembre, le temps est souvent gris.",
+    "source": "8e48171b"
+  },
+  "word/der Dezember/meaning": {
+    "text": "décembre",
+    "source": "88e5837b"
+  },
+  "word/der Dezember/exampleTranslation": {
+    "text": "En décembre, il neige.",
+    "source": "20d80c4f"
+  },
+  "word/der Tag/meaning": {
+    "text": "le jour, la journée",
+    "source": "fc067c64"
+  },
+  "word/der Tag/exampleTranslation": {
+    "text": "La journée est longue aujourd’hui.",
+    "source": "0b82f4f0"
+  },
+  "word/die Woche/meaning": {
+    "text": "la semaine",
+    "source": "0fc05cbf"
+  },
+  "word/die Woche/exampleTranslation": {
+    "text": "La semaine a sept jours.",
+    "source": "e48804d0"
+  },
+  "word/der Monat/meaning": {
+    "text": "le mois",
+    "source": "1a73358a"
+  },
+  "word/der Monat/exampleTranslation": {
+    "text": "Le mois a trente jours.",
+    "source": "f457f73a"
+  },
+  "word/das Wochenende/meaning": {
+    "text": "le week-end",
+    "source": "29a4f4e9"
+  },
+  "word/das Wochenende/exampleTranslation": {
+    "text": "Le week-end, je suis libre.",
+    "source": "23b22c12"
+  },
+  "word/der Geburtstag/meaning": {
+    "text": "l’anniversaire",
+    "source": "c1de8380"
+  },
+  "word/der Geburtstag/exampleTranslation": {
+    "text": "C’est quand, ton anniversaire ?",
+    "source": "677f0e61"
+  },
+  "word/der Frühling/meaning": {
+    "text": "le printemps",
+    "source": "cf29b69e"
+  },
+  "word/der Frühling/exampleTranslation": {
+    "text": "Au printemps, il fait beau.",
+    "source": "f39c8fb6"
+  },
+  "word/der Sommer/meaning": {
+    "text": "l’été",
+    "source": "b61191a7"
+  },
+  "word/der Sommer/exampleTranslation": {
+    "text": "En été, il fait chaud.",
+    "source": "aaf3cc1b"
+  },
+  "word/der Winter/meaning": {
+    "text": "l’hiver",
+    "source": "cd08374d"
+  },
+  "word/der Winter/exampleTranslation": {
+    "text": "En hiver, il fait froid.",
+    "source": "8fd8cb70"
+  },
+  "word/heute/meaning": {
+    "text": "aujourd’hui",
+    "source": "f69ac5e7"
+  },
+  "word/heute/exampleTranslation": {
+    "text": "Aujourd’hui, on est mercredi.",
+    "source": "51a95dc2"
+  },
+  "word/morgen/meaning": {
+    "text": "demain",
+    "source": "6b083a63"
+  },
+  "word/morgen/exampleTranslation": {
+    "text": "Demain, c’est jeudi.",
+    "source": "2fa56c73"
+  },
+  "word/gestern/meaning": {
+    "text": "hier",
+    "source": "97722af3"
+  },
+  "word/gestern/exampleTranslation": {
+    "text": "Hier, c’était mardi.",
+    "source": "958b33bb"
+  }
+}

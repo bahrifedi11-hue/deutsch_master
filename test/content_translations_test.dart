@@ -131,6 +131,8 @@ void main() {
       'a0-03-introductions',
       'a0-04-numbers',
       'a0-05-colors',
+      'a0-06-days-months',
+      'a0-07-family',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     for (final id in frenchLessons) {

@@ -1,0 +1,622 @@
+{
+  "a0-07-family/title": {
+    "text": "La famille",
+    "source": "d0dd9c6b"
+  },
+  "a0-07-family/sections/0/title": {
+    "text": "Les membres de la famille",
+    "source": "509fd359"
+  },
+  "a0-07-family/sections/0/body": {
+    "text": "En allemand, chaque nom a un article : [[der]] pour le masculin, [[die]] pour le féminin et [[das]] pour le neutre. Apprends toujours le nom avec son article.",
+    "source": "073aff40"
+  },
+  "a0-07-family/sections/0/phrases/0/translation": {
+    "text": "le père",
+    "source": "86331ff4"
+  },
+  "a0-07-family/sections/0/phrases/1/translation": {
+    "text": "la mère",
+    "source": "7f33c086"
+  },
+  "a0-07-family/sections/0/phrases/2/translation": {
+    "text": "les parents (pluriel)",
+    "source": "efafa491"
+  },
+  "a0-07-family/sections/0/phrases/3/translation": {
+    "text": "le frère",
+    "source": "84331cce"
+  },
+  "a0-07-family/sections/0/phrases/4/translation": {
+    "text": "la sœur",
+    "source": "76840e98"
+  },
+  "a0-07-family/sections/0/phrases/5/translation": {
+    "text": "le fils · la fille",
+    "source": "32ce448b"
+  },
+  "a0-07-family/sections/0/phrases/6/translation": {
+    "text": "l’enfant · les enfants",
+    "source": "02fa0364"
+  },
+  "a0-07-family/sections/1/title": {
+    "text": "La grande famille",
+    "source": "b19e7966"
+  },
+  "a0-07-family/sections/1/body": {
+    "text": "[[Groß]] veut dire « grand » : comme en français, le grand-père est littéralement le « grand père ».",
+    "source": "60c96730"
+  },
+  "a0-07-family/sections/1/phrases/0/translation": {
+    "text": "le grand-père · papi",
+    "source": "a91545b5"
+  },
+  "a0-07-family/sections/1/phrases/1/translation": {
+    "text": "la grand-mère · mamie",
+    "source": "355fc575"
+  },
+  "a0-07-family/sections/1/phrases/2/translation": {
+    "text": "l’oncle · la tante",
+    "source": "a6753f44"
+  },
+  "a0-07-family/sections/1/phrases/3/translation": {
+    "text": "le mari · l’épouse",
+    "source": "05ac13eb"
+  },
+  "a0-07-family/sections/2/title": {
+    "text": "[[mein]] et [[meine]]",
+    "source": "ad9a96d3"
+  },
+  "a0-07-family/sections/2/body": {
+    "text": "Pour dire « mon père » ou « ma mère », tu utilises [[mein]] avec le masculin et le neutre, et [[meine]] avec le féminin et le pluriel :\n[[mein Vater]], [[mein Kind]], [[meine Mutter]], [[meine Eltern]].\nAvec [[du]], tu dis [[dein]] et [[deine]] de la même façon.",
+    "source": "335be329"
+  },
+  "a0-07-family/sections/2/phrases/0/translation": {
+    "text": "C’est mon frère.",
+    "source": "3befad9e"
+  },
+  "a0-07-family/sections/2/phrases/1/translation": {
+    "text": "C’est ma sœur.",
+    "source": "224fe991"
+  },
+  "a0-07-family/sections/2/phrases/2/translation": {
+    "text": "Tu as des frères et sœurs ?",
+    "source": "3e93cae7"
+  },
+  "a0-07-family/examples/0/translation": {
+    "text": "Voici ma famille.",
+    "source": "c3878b23"
+  },
+  "a0-07-family/examples/1/translation": {
+    "text": "Mon père s’appelle Omar.",
+    "source": "75aef77b"
+  },
+  "a0-07-family/examples/2/translation": {
+    "text": "Ma mère est professeure.",
+    "source": "e8fd76f4"
+  },
+  "a0-07-family/examples/3/translation": {
+    "text": "J’ai un frère et une sœur.",
+    "source": "4bb13008"
+  },
+  "a0-07-family/examples/4/translation": {
+    "text": "Mes parents habitent en Tunisie.",
+    "source": "27b22816"
+  },
+  "a0-07-family/examples/5/translation": {
+    "text": "Comment s’appelle ton fils ?",
+    "source": "f895713f"
+  },
+  "a0-07-family/examples/6/translation": {
+    "text": "Ma grand-mère a soixante-dix ans.",
+    "source": "b861a943"
+  },
+  "a0-07-family/examples/7/translation": {
+    "text": "C’est ta tante ?",
+    "source": "55699328"
+  },
+  "a0-07-family/exercises/0/explanation": {
+    "text": "[[die Schwester]] = la sœur, et [[der Bruder]] = le frère. [[die Mutter]], c’est la mère, et [[die Tochter]], la fille.",
+    "source": "2719973d"
+  },
+  "a0-07-family/exercises/0/prompt": {
+    "text": "Que veut dire ce mot ?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/exercises/0/answer": {
+    "text": "la sœur",
+    "source": "76840e98"
+  },
+  "a0-07-family/exercises/0/distractors/0": {
+    "text": "la mère",
+    "source": "7f33c086"
+  },
+  "a0-07-family/exercises/0/distractors/1": {
+    "text": "la fille",
+    "source": "80e13840"
+  },
+  "a0-07-family/exercises/1/explanation": {
+    "text": "Le grand-père = [[der Großvater]] ([[groß]] = grand + [[Vater]] = père). Dans la vie de tous les jours, on dit [[der Opa]]. [[der Onkel]], c’est l’oncle.",
+    "source": "a17fd31b"
+  },
+  "a0-07-family/exercises/1/prompt": {
+    "text": "Comment dit-on « le grand-père » en allemand ?",
+    "source": "e7422da1"
+  },
+  "a0-07-family/exercises/2/explanation": {
+    "text": "[[Mutter]] est féminin ([[die Mutter]]), donc on dit [[meine]] avec [[-e]]. Avec un masculin, on dit [[mein]] : [[mein Vater]].",
+    "source": "8e9ee1ca"
+  },
+  "a0-07-family/exercises/2/translation": {
+    "text": "C’est ma mère.",
+    "source": "541586a5"
+  },
+  "a0-07-family/exercises/3/explanation": {
+    "text": "[[Das ist …]] = c’est… / voici… . [[Vater]] est masculin ([[der Vater]]), donc [[mein]] sans [[-e]].",
+    "source": "a543dbb6"
+  },
+  "a0-07-family/exercises/3/translation": {
+    "text": "C’est mon père.",
+    "source": "4efe8fc4"
+  },
+  "a0-07-family/exercises/4/explanation": {
+    "text": "La mère = [[die Mutter]] : avec une majuscule, car c’est un nom, et avec deux [[tt]].",
+    "source": "c650a60b"
+  },
+  "a0-07-family/exercises/4/prompt": {
+    "text": "Écris en allemand (sans l’article) : « la mère »",
+    "source": "a8413351"
+  },
+  "a0-07-family/quiz/0/prompt": {
+    "text": "Que veut dire ce mot ?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/quiz/0/answer": {
+    "text": "les parents",
+    "source": "0750a6f3"
+  },
+  "a0-07-family/quiz/0/distractors/0": {
+    "text": "les enfants",
+    "source": "aa6a0edf"
+  },
+  "a0-07-family/quiz/0/distractors/1": {
+    "text": "les grands-parents",
+    "source": "131e43fd"
+  },
+  "a0-07-family/quiz/1/translation": {
+    "text": "C’est mon frère.",
+    "source": "3befad9e"
+  },
+  "a0-07-family/quiz/2/prompt": {
+    "text": "Le fils de ton père et de ta mère, c’est :",
+    "source": "3e2b21ba"
+  },
+  "a0-07-family/quiz/3/prompt": {
+    "text": "Que demande cette personne ?",
+    "source": "07c05178"
+  },
+  "a0-07-family/quiz/3/answer": {
+    "text": "Tu as des frères et sœurs ?",
+    "source": "3e93cae7"
+  },
+  "a0-07-family/quiz/3/distractors/0": {
+    "text": "Tu as des enfants ?",
+    "source": "8ff05902"
+  },
+  "a0-07-family/quiz/3/distractors/1": {
+    "text": "Où habite ta famille ?",
+    "source": "36b5482a"
+  },
+  "a0-07-family/quiz/4/translation": {
+    "text": "Mes parents habitent à Berlin.",
+    "source": "70847f77"
+  },
+  "a0-07-family/support/0/explanation": {
+    "text": "[[der Sohn]] = le fils, et [[die Tochter]] = la fille. Ensemble : [[die Kinder]] (les enfants).",
+    "source": "c933522a"
+  },
+  "a0-07-family/support/0/prompt": {
+    "text": "Que veut dire ce mot ?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/support/0/answer": {
+    "text": "le fils",
+    "source": "e176cb8f"
+  },
+  "a0-07-family/support/0/distractors/0": {
+    "text": "le frère",
+    "source": "84331cce"
+  },
+  "a0-07-family/support/0/distractors/1": {
+    "text": "le grand-père",
+    "source": "95426e72"
+  },
+  "a0-07-family/support/1/explanation": {
+    "text": "Le père = [[der Vater]], la mère = [[die Mutter]], et les deux ensemble : [[die Eltern]] (les parents).",
+    "source": "57f19516"
+  },
+  "a0-07-family/support/1/prompt": {
+    "text": "Comment dit-on « le père » en allemand ?",
+    "source": "2c6b0e3b"
+  },
+  "a0-07-family/support/2/explanation": {
+    "text": "[[die Geschwister]] est un seul mot pour « les frères et sœurs ». La question : [[Hast du Geschwister?]]",
+    "source": "c2e4ce9f"
+  },
+  "a0-07-family/support/2/prompt": {
+    "text": "Que veut dire ce mot ?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/support/2/answer": {
+    "text": "les frères et sœurs",
+    "source": "6e2a92ee"
+  },
+  "a0-07-family/support/2/distractors/0": {
+    "text": "les fils",
+    "source": "3bbde38d"
+  },
+  "a0-07-family/support/2/distractors/1": {
+    "text": "les cousins",
+    "source": "fd56dc99"
+  },
+  "a0-07-family/support/3/explanation": {
+    "text": "Le père et la mère ensemble = [[die Eltern]]. Ce mot est toujours au pluriel.",
+    "source": "59c11a32"
+  },
+  "a0-07-family/support/3/translation": {
+    "text": "Mon père et ma mère sont mes parents.",
+    "source": "ecf84bcd"
+  },
+  "a0-07-family/support/4/explanation": {
+    "text": "La fille de tes parents, c’est ta sœur = [[die Schwester]]. [[die Tante]], c’est la tante, et [[die Oma]], la grand-mère.",
+    "source": "cd34004f"
+  },
+  "a0-07-family/support/4/prompt": {
+    "text": "La fille de ton père et de ta mère, c’est :",
+    "source": "d25d5c0b"
+  },
+  "a0-07-family/support/5/explanation": {
+    "text": "[[die Tante]] = la tante, et [[der Onkel]] = l’oncle. Comme en français, l’allemand ne fait pas de différence entre le côté du père et celui de la mère.",
+    "source": "c909a3dd"
+  },
+  "a0-07-family/support/5/prompt": {
+    "text": "Que veut dire ce mot ?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/support/5/answer": {
+    "text": "la tante",
+    "source": "e90a5749"
+  },
+  "a0-07-family/support/5/distractors/0": {
+    "text": "la grand-mère",
+    "source": "934fc595"
+  },
+  "a0-07-family/support/5/distractors/1": {
+    "text": "la sœur",
+    "source": "76840e98"
+  },
+  "a0-07-family/support/6/explanation": {
+    "text": "La grand-mère = [[die Großmutter]] (ou [[die Oma]]). L’article est [[die]], car [[Mutter]] est féminin.",
+    "source": "0dcb2f1d"
+  },
+  "a0-07-family/support/6/prompt": {
+    "text": "Comment dit-on « la grand-mère » en allemand ?",
+    "source": "f3ff056c"
+  },
+  "a0-07-family/support/7/explanation": {
+    "text": "Le frère du père ou de la mère = [[der Onkel]].",
+    "source": "b94ec6b2"
+  },
+  "a0-07-family/support/7/translation": {
+    "text": "Le frère de mon père est mon oncle.",
+    "source": "cbb2c216"
+  },
+  "a0-07-family/support/8/explanation": {
+    "text": "[[die Großeltern]] = le grand-père et la grand-mère ensemble ([[groß]] + [[Eltern]]).",
+    "source": "049988f6"
+  },
+  "a0-07-family/support/8/prompt": {
+    "text": "Que veut dire ce mot ?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/support/8/answer": {
+    "text": "les grands-parents",
+    "source": "131e43fd"
+  },
+  "a0-07-family/support/8/distractors/0": {
+    "text": "les parents",
+    "source": "0750a6f3"
+  },
+  "a0-07-family/support/8/distractors/1": {
+    "text": "les oncles",
+    "source": "5795f312"
+  },
+  "a0-07-family/support/9/explanation": {
+    "text": "[[Schwester]] est féminin ([[die]]), donc [[meine]].",
+    "source": "de02ffc9"
+  },
+  "a0-07-family/support/9/translation": {
+    "text": "C’est ma sœur.",
+    "source": "224fe991"
+  },
+  "a0-07-family/support/10/explanation": {
+    "text": "[[Opa]] est masculin ([[der Opa]]), donc [[mein]] sans [[-e]].",
+    "source": "f3367664"
+  },
+  "a0-07-family/support/10/translation": {
+    "text": "C’est mon grand-père.",
+    "source": "cb88048a"
+  },
+  "a0-07-family/support/11/explanation": {
+    "text": "Avec le pluriel, on utilise [[meine]] : [[meine Kinder]], [[meine Eltern]].",
+    "source": "f3eb0d84"
+  },
+  "a0-07-family/support/11/translation": {
+    "text": "Mes enfants sont petits.",
+    "source": "df3b56cf"
+  },
+  "a0-07-family/support/12/explanation": {
+    "text": "Comme [[mein]] : [[dein]] avec le masculin, [[deine]] avec le féminin et le pluriel. Donc [[dein Vater]] et [[deine Mutter]].",
+    "source": "e7f6fff2"
+  },
+  "a0-07-family/support/12/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a0-07-family/support/13/explanation": {
+    "text": "[[die Tochter]] est féminin, donc [[meine Tochter]].",
+    "source": "8147de68"
+  },
+  "a0-07-family/support/13/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a0-07-family/support/14/explanation": {
+    "text": "[[Das ist]], puis [[meine Familie]]. [[Familie]] est féminin ([[die Familie]]), donc on dit [[meine]].",
+    "source": "195553ba"
+  },
+  "a0-07-family/support/14/translation": {
+    "text": "Voici ma famille.",
+    "source": "c3878b23"
+  },
+  "word/die Familie/meaning": {
+    "text": "la famille",
+    "source": "d0dd9c6b"
+  },
+  "word/die Familie/exampleTranslation": {
+    "text": "Ma famille est grande.",
+    "source": "f518764e"
+  },
+  "word/der Vater/meaning": {
+    "text": "le père",
+    "source": "86331ff4"
+  },
+  "word/der Vater/exampleTranslation": {
+    "text": "Mon père est médecin.",
+    "source": "a75a5817"
+  },
+  "word/die Mutter/meaning": {
+    "text": "la mère",
+    "source": "7f33c086"
+  },
+  "word/die Mutter/exampleTranslation": {
+    "text": "Ma mère aime cuisiner.",
+    "source": "62b4083b"
+  },
+  "word/die Eltern/meaning": {
+    "text": "les parents",
+    "source": "0750a6f3"
+  },
+  "word/die Eltern/exampleTranslation": {
+    "text": "Mes parents habitent en Tunisie.",
+    "source": "27b22816"
+  },
+  "word/der Bruder/meaning": {
+    "text": "le frère",
+    "source": "84331cce"
+  },
+  "word/der Bruder/exampleTranslation": {
+    "text": "Mon frère a douze ans.",
+    "source": "03adc7da"
+  },
+  "word/die Schwester/meaning": {
+    "text": "la sœur",
+    "source": "76840e98"
+  },
+  "word/die Schwester/exampleTranslation": {
+    "text": "Ma sœur fait des études à l’université.",
+    "source": "7bd1434e"
+  },
+  "word/die Geschwister/meaning": {
+    "text": "les frères et sœurs",
+    "source": "6e2a92ee"
+  },
+  "word/die Geschwister/exampleTranslation": {
+    "text": "Tu as des frères et sœurs ?",
+    "source": "3e93cae7"
+  },
+  "word/der Sohn/meaning": {
+    "text": "le fils",
+    "source": "e176cb8f"
+  },
+  "word/der Sohn/exampleTranslation": {
+    "text": "Son fils s’appelle Yassine.",
+    "source": "bd4cd82f"
+  },
+  "word/die Tochter/meaning": {
+    "text": "la fille (de quelqu’un)",
+    "source": "fe4debd4"
+  },
+  "word/die Tochter/exampleTranslation": {
+    "text": "Sa fille a cinq ans.",
+    "source": "66f63833"
+  },
+  "word/das Kind/meaning": {
+    "text": "l’enfant",
+    "source": "4cb0e66b"
+  },
+  "word/das Kind/exampleTranslation": {
+    "text": "L’enfant joue.",
+    "source": "d1f0640a"
+  },
+  "word/das Baby/meaning": {
+    "text": "le bébé",
+    "source": "bf7ccff8"
+  },
+  "word/das Baby/exampleTranslation": {
+    "text": "Le bébé dort beaucoup.",
+    "source": "59324aa1"
+  },
+  "word/der Großvater/meaning": {
+    "text": "le grand-père",
+    "source": "95426e72"
+  },
+  "word/der Großvater/exampleTranslation": {
+    "text": "Mon grand-père a quatre-vingts ans.",
+    "source": "2f9daa41"
+  },
+  "word/die Großmutter/meaning": {
+    "text": "la grand-mère",
+    "source": "934fc595"
+  },
+  "word/die Großmutter/exampleTranslation": {
+    "text": "Ma grand-mère raconte des histoires.",
+    "source": "0b45d2d0"
+  },
+  "word/die Großeltern/meaning": {
+    "text": "les grands-parents",
+    "source": "131e43fd"
+  },
+  "word/die Großeltern/exampleTranslation": {
+    "text": "Mes grands-parents habitent à la campagne.",
+    "source": "f11604fe"
+  },
+  "word/der Onkel/meaning": {
+    "text": "l’oncle",
+    "source": "75f2644b"
+  },
+  "word/der Onkel/exampleTranslation": {
+    "text": "Mon oncle habite à Paris.",
+    "source": "450b52dd"
+  },
+  "word/die Tante/meaning": {
+    "text": "la tante",
+    "source": "e90a5749"
+  },
+  "word/die Tante/exampleTranslation": {
+    "text": "Ma tante est professeure.",
+    "source": "3986f24d"
+  },
+  "word/der Cousin/meaning": {
+    "text": "le cousin",
+    "source": "bede3283"
+  },
+  "word/der Cousin/exampleTranslation": {
+    "text": "Mon cousin joue au foot.",
+    "source": "260a3bcc"
+  },
+  "word/die Cousine/meaning": {
+    "text": "la cousine",
+    "source": "6f0a3173"
+  },
+  "word/die Cousine/exampleTranslation": {
+    "text": "Ma cousine s’appelle Nour.",
+    "source": "8905ae42"
+  },
+  "word/der Neffe/meaning": {
+    "text": "le neveu",
+    "source": "c3c8c020"
+  },
+  "word/der Neffe/exampleTranslation": {
+    "text": "Mon neveu a trois ans.",
+    "source": "c3515381"
+  },
+  "word/die Nichte/meaning": {
+    "text": "la nièce",
+    "source": "38406918"
+  },
+  "word/die Nichte/exampleTranslation": {
+    "text": "Ma nièce va à l’école.",
+    "source": "da3c43bc"
+  },
+  "word/der Ehemann/meaning": {
+    "text": "le mari",
+    "source": "51be4c32"
+  },
+  "word/der Ehemann/exampleTranslation": {
+    "text": "Son mari est gentil.",
+    "source": "4f6fbb9e"
+  },
+  "word/die Ehefrau/meaning": {
+    "text": "l’épouse",
+    "source": "268a00d5"
+  },
+  "word/die Ehefrau/exampleTranslation": {
+    "text": "Sa femme vient de Jordanie.",
+    "source": "e5b54bff"
+  },
+  "word/der Junge/meaning": {
+    "text": "le garçon",
+    "source": "1345e6dc"
+  },
+  "word/der Junge/exampleTranslation": {
+    "text": "Le garçon a dix ans.",
+    "source": "bd35ce3c"
+  },
+  "word/das Mädchen/meaning": {
+    "text": "la jeune fille, la fillette",
+    "source": "33a883d3"
+  },
+  "word/das Mädchen/exampleTranslation": {
+    "text": "La fillette lit un livre.",
+    "source": "b35a5916"
+  },
+  "word/der Enkel/meaning": {
+    "text": "le petit-fils",
+    "source": "e857c096"
+  },
+  "word/der Enkel/exampleTranslation": {
+    "text": "Le grand-père joue avec son petit-fils.",
+    "source": "18f2de37"
+  },
+  "word/die Enkelin/meaning": {
+    "text": "la petite-fille",
+    "source": "cb3e69d9"
+  },
+  "word/die Enkelin/exampleTranslation": {
+    "text": "La petite-fille rend visite à sa grand-mère.",
+    "source": "52629f2b"
+  },
+  "word/das Foto/meaning": {
+    "text": "la photo",
+    "source": "068c6997"
+  },
+  "word/das Foto/exampleTranslation": {
+    "text": "Voici une photo de ma famille.",
+    "source": "ac4441f8"
+  },
+  "word/verheiratet/meaning": {
+    "text": "marié",
+    "source": "1d19de34"
+  },
+  "word/verheiratet/exampleTranslation": {
+    "text": "Je suis marié.",
+    "source": "aa2e86d3"
+  },
+  "word/ledig/meaning": {
+    "text": "célibataire",
+    "source": "7743ca8d"
+  },
+  "word/ledig/exampleTranslation": {
+    "text": "Mon frère est célibataire.",
+    "source": "91cf9a7b"
+  },
+  "word/zusammen/meaning": {
+    "text": "ensemble",
+    "source": "f547eabd"
+  },
+  "word/zusammen/exampleTranslation": {
+    "text": "Nous mangeons ensemble.",
+    "source": "5a388fb8"
+  }
+}
