@@ -28,9 +28,13 @@ class ExamScreen extends StatefulWidget {
   /// يرتّب الأسئلة والخيارات في كل محاولة. التستات تنجم تثبّتو.
   static Random Function() createRandom = Random.new;
 
-  static Future<void> open(BuildContext context, Exam exam) => Navigator.of(
-    context,
-  ).push(MaterialPageRoute<void>(builder: (_) => ExamScreen(exam: exam)));
+  /// يفتح [exam] بلغة الشرح (`ProgressController.localizedExam`).
+  static Future<void> open(BuildContext context, Exam exam) {
+    final localized = ProgressScope.of(context).localizedExam(exam);
+    return Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => ExamScreen(exam: localized)),
+    );
+  }
 
   @override
   State<ExamScreen> createState() => _ExamScreenState();

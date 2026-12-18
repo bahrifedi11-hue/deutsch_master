@@ -1,7 +1,6 @@
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:material_ui/material_ui.dart';
 
-import '../../data/course.dart';
 import '../../data/exams/exam_catalog.dart';
 import '../../l10n/l10n.dart';
 import '../../models/exam.dart';
@@ -117,7 +116,7 @@ class _ExamLevelCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    final title = Course.levels
+    final title = progress.levelDefinitions
         .where((l) => l.code == levelCode)
         .map((l) => l.title)
         .firstOrNull;

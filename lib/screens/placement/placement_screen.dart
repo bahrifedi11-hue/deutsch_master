@@ -2,7 +2,6 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
-import '../../data/course.dart';
 import '../../data/placement_bank.dart';
 import '../../l10n/l10n.dart';
 import '../../models/placement.dart';
@@ -50,10 +49,11 @@ class _PlacementScreenState extends State<PlacementScreen> {
   }
 
   void _start() {
+    final levels = ProgressScope.of(context).levelDefinitions;
     setState(() {
       _session = PlacementSession(
-        levelCodes: [for (final l in placementLevels()) l.code],
-        bank: placementBank(),
+        levelCodes: [for (final l in placementLevels(levels)) l.code],
+        bank: placementBank(levels),
         random: PlacementScreen.createRandom(),
       );
     });
@@ -312,7 +312,8 @@ class _PlacementScreenState extends State<PlacementScreen> {
           ],
           Text(
             placementResultNote(l10n, result.levelCode, [
-              for (final l in Course.levels) l.code,
+              for (final l in ProgressScope.of(context).levelDefinitions)
+                l.code,
             ]),
             key: const ValueKey('placement-note'),
             style: textTheme.bodyMedium,

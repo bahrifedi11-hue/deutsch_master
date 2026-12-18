@@ -1,0 +1,96 @@
+import '../data/course.dart';
+import '../models/exam.dart';
+import 'content_translations.dart';
+import 'content_walker.dart';
+
+/// المحتوى بلغة شرح: المستويات بنصوصها المترجمة، والدروس والامتحانات
+/// اللي ترجمتها ناقصة.
+class LocalizedContent {
+  const LocalizedContent({
+    required this.levels,
+    required this.practiceExams,
+    this.untranslated = const {},
+  });
+
+  /// المحتوى بلغة المصدر، بلا تبديل.
+  LocalizedContent.source(this.levels, this.practiceExams)
+    : untranslated = const {};
+
+  final List<LevelDefinition> levels;
+
+  /// الامتحانات التدريبية بالمعرّف.
+  final Map<String, Exam> practiceExams;
+
+  /// معرّفات الدروس والامتحانات اللي فيها نص واحد على الأقل ما تترجمش
+  /// (ولا ترجمتو قديمة). هاذم ما يتعرضوش بنص لغة: يتقفلو «قيد الترجمة».
+  final Set<String> untranslated;
+
+  bool isTranslated(String id) => !untranslated.contains(id);
+}
+
+/// يعوّض نصوص المحتوى بالترجمة ([ContentTranslations]).
+///
+/// - **الدرس** (شرحو وتمارينو وكلماتو) **والامتحان** (تعليماتو وخياراتو):
+///   كان نص واحد ناقص، يتسجّل في [LocalizedContent.untranslated] ونصوصو
+///   تقعد بلغة المصدر (الواجهة تقفلو).
+/// - **أسماء المستويات وعناوين النصوص**: الناقص يقعد بلغة المصدر.
+class ContentLocalizer {
+  const ContentLocalizer(this.translations);
+
+  final ContentTranslations translations;
+
+  LocalizedContent localize(
+    List<LevelDefinition> levels, {
+    List<PracticeExam> practiceExams = const [],
+  }) {
+    final untranslated = <String>{};
+    final missing = <String>{};
+    String translate(String key, String text) {
+      final t = translations.lookup(key, text);
+      if (t == null) missing.add(key);
+      return t ?? text;
+    }
+
+    final walker = ContentWalker(translate);
+
+    /// [build] بالترجمة، ولا [original] كان نص واحد ناقص.
+    T complete<T>(String id, T original, T Function() build) {
+      missing.clear();
+      final result = build();
+      if (missing.isEmpty) return result;
+      untranslated.add(id);
+      return original;
+    }
+
+    final localizedLevels = [
+      for (final level in levels)
+        LevelDefinition(
+          code: level.code,
+          title: translate('level/${level.code}/title', level.title),
+          description: translate(
+            'level/${level.code}/description',
+            level.description,
+          ),
+          targetWeeks: level.targetWeeks,
+          wordTarget: level.wordTarget,
+          lessons: [
+            for (final l in level.lessons)
+              complete(l.id, l, () => walker.lesson(l)),
+          ],
+          levelExams: [
+            for (final e in level.levelExams)
+              complete(e.id, e, () => walker.levelExam(e)),
+          ],
+          readings: [for (final r in level.readings) walker.reading(r)],
+        ),
+    ];
+    return LocalizedContent(
+      levels: localizedLevels,
+      practiceExams: {
+        for (final e in practiceExams)
+          e.id: complete<Exam>(e.id, e, () => walker.practiceExam(e)),
+      },
+      untranslated: untranslated,
+    );
+  }
+}

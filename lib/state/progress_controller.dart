@@ -1,9 +1,13 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart' show kReleaseMode;
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:material_ui/material_ui.dart';
 
+import '../content/content_localizer.dart';
+import '../content/content_translations.dart';
 import '../data/course.dart';
+import '../data/exams/exam_catalog.dart';
 import '../data/exercise_keys.dart';
 import '../data/progress_store.dart';
 import '../l10n/l10n.dart';
@@ -92,7 +96,10 @@ class ProgressController extends ChangeNotifier {
     List<LevelDefinition> levels = Course.levels,
     this.clock = DateTime.now,
   }) : _store = store,
-       _levels = levels,
+       _sourceLevels = levels,
+       _content = LocalizedContent.source(levels, {
+         for (final e in ExamCatalog.all) e.id: e,
+       }),
        _completed = store.loadCompleted(),
        _completedOn = store.loadCompletedOn(),
        _passedLevels = store.loadPassedLevels(),
@@ -165,8 +172,19 @@ class ProgressController extends ChangeNotifier {
 
   static Future<ProgressController> load({
     DateTime Function() clock = DateTime.now,
-  }) async =>
-      ProgressController(store: await ProgressStore.open(), clock: clock);
+  }) async {
+    final controller = ProgressController(
+      store: await ProgressStore.open(),
+      clock: clock,
+    );
+    await controller.refreshContent();
+    return controller;
+  }
+
+  /// يحمّل ترجمة المحتوى للغة [code] (من الـ assets؛ التستات تنجم تبدّلو).
+  static Future<ContentTranslations> Function(String code) loadContent = (
+    code,
+  ) => ContentTranslations.load(rootBundle, code);
 
   /// أقصى عدد دروس جداد تكمل في نهار واحد.
   static const dailyNewLessons = 2;
@@ -175,7 +193,16 @@ class ProgressController extends ChangeNotifier {
   static const dailyReviewLimit = 20;
 
   final ProgressStore _store;
-  final List<LevelDefinition> _levels;
+
+  /// المحتوى بلغة المصدر (العربية)، كيف تكتب في الكود.
+  final List<LevelDefinition> _sourceLevels;
+
+  /// المحتوى بلغة الشرح ([refreshContent]).
+  LocalizedContent _content;
+  AppLanguage _contentLanguage = AppLanguage.arabic;
+  int _contentRequest = 0;
+
+  List<LevelDefinition> get _levels => _content.levels;
 
   /// الساعة (تتعوّض في التستات).
   final DateTime Function() clock;
@@ -215,6 +242,8 @@ class ProgressController extends ChangeNotifier {
     if (kReleaseMode || value == _developerMode) return;
     _developerMode = value;
     notifyListeners();
+    // اللغة المقفولة تتستعمل في وضع المطوّر برك: المحتوى يتبعها.
+    unawaited(refreshContent());
   }
 
   /// للمطوّر فقط (debug): يكمّل كل دروس المستوى [code] مرة وحدة، باش نجرّبو
@@ -424,8 +453,50 @@ class ProgressController extends ChangeNotifier {
 
   // ── المستويات ─────────────────────────────────────────────────────────
 
-  /// المستويات بالترتيب، بلا تقدّم.
+  /// المستويات بالترتيب، بلا تقدّم، بلغة الشرح ([refreshContent]).
   List<LevelDefinition> get levelDefinitions => _levels;
+
+  // ── المحتوى بلغة الشرح ───────────────────────────────────────────────
+
+  /// يعوّض نصوص المحتوى بترجمة [language] (`ContentLocalizer`). العربية
+  /// لغة المصدر: المحتوى كيف ما هو. كي تتبدّل اللغة مرتين بسرعة، آخر
+  /// اختيار يربح.
+  Future<void> refreshContent() async {
+    final lang = language;
+    final request = ++_contentRequest;
+    if (lang == _contentLanguage) return;
+    var translations = ContentTranslations.empty;
+    if (lang != AppLanguage.arabic) {
+      try {
+        translations = await loadContent(lang.code);
+      } on Object catch (e) {
+        debugPrint('ترجمة المحتوى ($lang) ما تحمّلتش: $e');
+      }
+    }
+    if (request != _contentRequest) return;
+    _contentLanguage = lang;
+    final practice = ExamCatalog.all;
+    _content = lang == AppLanguage.arabic
+        ? LocalizedContent.source(_sourceLevels, {
+            for (final e in practice) e.id: e,
+          })
+        : ContentLocalizer(translations)
+              .localize(_sourceLevels, practiceExams: practice);
+    ExerciseKeys.register(_levels);
+    notifyListeners();
+  }
+
+  /// الدرس ولا الامتحان [id] مترجم كامل للغة الشرح (العربية ديما).
+  bool isTranslated(String id) => _content.isTranslated(id);
+
+  /// [exam] بلغة الشرح (الامتحانات التدريبية من `ExamCatalog` بالعربية).
+  Exam localizedExam(Exam exam) =>
+      _content.practiceExams[exam.id] ??
+      _levels
+          .expand((l) => l.levelExams)
+          .where((e) => e.id == exam.id)
+          .firstOrNull ??
+      exam;
 
   LevelDefinition? _level(String code) =>
       _levels.where((l) => l.code == code).firstOrNull;
@@ -1093,6 +1164,7 @@ class ProgressController extends ChangeNotifier {
     await Future.wait([
       _store.saveLanguage(language.code),
       rescheduleReminders(),
+      refreshContent(),
     ]);
   }
 
