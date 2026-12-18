@@ -206,6 +206,9 @@ void main() {
       expect(grammar.first.parts.first.instruction, startsWith('Choisis'));
     }
     expect(a0.readings.first.titleTranslation, 'La maison');
+    expect(a0.title, 'Les débuts');
+    // A1 مازال ما تترجمش: اسمو بالعربية.
+    expect(c.levelDefinitions[1].title, Course.levels[1].title);
     c.developerMode = false;
   });
 }

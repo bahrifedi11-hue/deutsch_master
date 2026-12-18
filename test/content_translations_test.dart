@@ -153,6 +153,12 @@ void main() {
       });
     }
 
+    test('الفرنسية: اسم المستوى A0 ووصفو مترجمين', () {
+      for (final k in ['level/A0/title', 'level/A0/description']) {
+        expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
+      }
+    });
+
     test('الفرنسية: عناوين نصوص القراءة في A0 مترجمة', () {
       final keys = [
         for (final r in Course.levels.first.readings)
