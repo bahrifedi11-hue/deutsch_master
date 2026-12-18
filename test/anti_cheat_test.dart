@@ -250,6 +250,77 @@ void main() {
     expect(q1.join() != q2.join() || o1.join() != o2.join(), isTrue);
   });
 
+  testWidgets('الجواب الصحيح يتحسب صحيح مهما كانت بلاصتو (a/b/c)', (
+    tester,
+  ) async {
+    final reading = goetheA1Exam01.sections[1] as ReadingSection;
+    final choices = reading.questions.whereType<ChoiceQuestion>().toList();
+
+    /// الحرف (a، b، c…) اللي قدّام الخيار الصحيح متاع كل سؤال اختيار
+    /// (الأجزاء في Column: الأسئلة الكل مبنية حتى اللي برّا الشاشة).
+    List<String> correctLetters() => [
+      for (final q in choices)
+        tester
+            .widget<Text>(
+              find.descendant(
+                of: find.byKey(ValueKey('${q.id}-${q.answer}')),
+                matching: find.byWidgetPredicate(
+                  (w) => w is Text && RegExp(r'^[a-f]$').hasMatch(w.data ?? ''),
+                ),
+              ),
+            )
+            .data!,
+    ];
+
+    Future<List<String>> attempt(int seed, {required int wrong}) async {
+      ExamScreen.createRandom = () => Random(seed);
+      await tapVisible(tester, find.byKey(const ValueKey('exam-goethe-A1-1')));
+      await tapVisible(tester, find.text('ابدأ التدريب'));
+      // Hören بلا أجوبة.
+      await tapVisible(tester, find.text('ابدأ القسم'));
+      await tapVisible(tester, find.text('إنهاء القسم'));
+      await tapVisible(tester, find.text('إنهاء القسم').last);
+      // Lesen: الصحيح بالرقم الأصلي، وين ما كان على الشاشة.
+      await tapVisible(tester, find.text('ابدأ القسم'));
+      final letters = <String>[];
+      for (final (i, q) in reading.questions.indexed) {
+        final right = i >= wrong;
+        final key = switch (q) {
+          TrueFalseQuestion(:final answer) =>
+            '${q.id}-${right ? answer : !answer}',
+          ChoiceQuestion(:final answer, :final options) =>
+            '${q.id}-${right ? answer : (answer + 1) % options.length}',
+        };
+        await tapVisible(tester, find.byKey(ValueKey(key)));
+      }
+      letters.addAll(correctLetters());
+      await tapVisible(tester, find.text('إنهاء القسم'));
+      await tapVisible(tester, find.text('ابدأ القسم'));
+      await tapVisible(tester, find.text('إنهاء القسم'));
+      await tapVisible(tester, find.text('عرض النتيجة'));
+      final max = reading.questions.length;
+      expect(
+        find.text('${max - wrong} / $max'),
+        findsOneWidget,
+        reason: 'seed $seed',
+      );
+      await tapVisible(tester, find.text('رجوع إلى الامتحانات'));
+      return letters;
+    }
+
+    await pumpApp(tester);
+    await openExamsTab(tester);
+    await tapVisible(tester, find.byKey(const ValueKey('debug-unlock-exams')));
+    final first = await attempt(1, wrong: 0);
+    // نلقاو بذرة الجواب الصحيح فيها بحرف آخر في سؤال واحد على الأقل.
+    var seed = 2;
+    var other = await attempt(seed, wrong: 1);
+    while (other.join() == first.join() && seed < 6) {
+      other = await attempt(++seed, wrong: 1);
+    }
+    expect(other, isNot(first));
+  });
+
   testWidgets('ترتيب أسئلة اختبار الدرس يتبدّل في كل محاولة', (tester) async {
     // بذرتين يعطيو أول سؤال مختلف.
     List<Object> order(int seed) => [...a0Alphabet.quiz]..shuffle(Random(seed));
