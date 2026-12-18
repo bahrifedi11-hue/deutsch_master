@@ -13,6 +13,7 @@ import '../../widgets/app_card.dart';
 import '../../widgets/dev_tools_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/tab_page.dart';
+import '../../widgets/translation_gate.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
 import '../reading/reading_list_screen.dart';
@@ -582,6 +583,10 @@ class _LevelExamRow extends StatelessWidget {
     } else if (!unlocked) {
       label = context.l10n.locked;
       color = AppColors.locked;
+    } else if (!progress.isTranslated(exam.id)) {
+      label = context.l10n.inTranslation;
+      color = AppColors.locked;
+      tappable = true; // التنبيه «لم يُترجم بعد» في ExamScreen.open.
     } else {
       final best = progress.bestExamResult(exam.id);
       final review = progress.pendingReview(exam);
@@ -669,8 +674,12 @@ class _LessonTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    // الدرس اللي ما تترجمش للغة الشرح ما يتعرضش بنص لغة.
+    final translated = ProgressScope.of(context).isTranslated(lesson.id);
     final locked =
-        status == LessonStatus.locked || status == LessonStatus.tomorrow;
+        !translated ||
+        status == LessonStatus.locked ||
+        status == LessonStatus.tomorrow;
     final muted = locked ? AppColors.locked : null;
 
     final (
@@ -679,7 +688,15 @@ class _LessonTile extends StatelessWidget {
       Color iconFg,
       String label,
       Color labelColor,
-    ) = review
+    ) = !translated
+        ? (
+            Icons.translate,
+            AppColors.lockedSurface,
+            AppColors.locked,
+            context.l10n.inTranslation,
+            AppColors.locked,
+          )
+        : review
         ? (
             Icons.replay,
             AppColors.gold,
@@ -723,7 +740,11 @@ class _LessonTile extends StatelessWidget {
     return AppCard(
       key: ValueKey('lesson-${lesson.id}'),
       tone: locked ? CardTone.locked : CardTone.white,
-      onTap: locked ? null : () => LessonScreen.open(context, lesson),
+      onTap: !translated
+          ? () => ensureTranslated(context, lesson.id)
+          : locked
+          ? null
+          : () => LessonScreen.open(context, lesson),
       child: Row(
         children: [
           IconBubble(icon: icon, background: iconBg, foreground: iconFg),

@@ -77,7 +77,7 @@ class StudyScreen extends StatefulWidget {
     LessonPart part, {
     bool replace = false,
   }) {
-    final exercises = LessonExercises.practice(lesson, part);
+    final exercises = LessonExercises.practice(lesson, part, context.l10n);
     final steps = <_Step>[
       if (part == LessonPart.grammar) ...[
         for (var i = 0; i < lesson.sections.length; i++)
@@ -115,7 +115,12 @@ class StudyScreen extends StatefulWidget {
     bool replace = false,
   }) {
     final topics = ProgressScope.of(context).track(lesson, part).weakTopics;
-    final exercises = LessonExercises.support(lesson, part, topics);
+    final exercises = LessonExercises.support(
+      lesson,
+      part,
+      topics,
+      context.l10n,
+    );
     return _open(
       context,
       replace: replace,

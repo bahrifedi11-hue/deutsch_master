@@ -2853,6 +2853,125 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'يمكنك إعادة الاختبار ابتداءً من {date}.'**
   String placementRetakeFrom(String date);
+
+  /// No description provided for @contentNotTranslated.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا الجزء لم يُترجم بعد إلى لغة الشرح التي اخترتها. يمكنك متابعته بالعربية من «حسابي».'**
+  String get contentNotTranslated;
+
+  /// No description provided for @inTranslation.
+  ///
+  /// In ar, this message translates to:
+  /// **'قيد الترجمة إلى لغتك'**
+  String get inTranslation;
+
+  /// No description provided for @articleGenderDer.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسم مذكّر'**
+  String get articleGenderDer;
+
+  /// No description provided for @articleGenderDie.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسم مؤنّث'**
+  String get articleGenderDie;
+
+  /// No description provided for @articleGenderDas.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسم محايد'**
+  String get articleGenderDas;
+
+  /// No description provided for @vocabMeaningPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما معنى هذه الكلمة؟'**
+  String get vocabMeaningPrompt;
+
+  /// No description provided for @vocabTranslatePrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'كيف تقول «{meaning}» بالألمانية؟'**
+  String vocabTranslatePrompt(String meaning);
+
+  /// No description provided for @vocabArticlePrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما أداة هذا الاسم؟'**
+  String get vocabArticlePrompt;
+
+  /// No description provided for @vocabPluralPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما جمع هذا الاسم؟'**
+  String get vocabPluralPrompt;
+
+  /// No description provided for @vocabTypeNounPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب بالألمانية (بدون الأداة): «{meaning}»'**
+  String vocabTypeNounPrompt(String meaning);
+
+  /// No description provided for @vocabTypePrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب بالألمانية: «{meaning}»'**
+  String vocabTypePrompt(String meaning);
+
+  /// No description provided for @vocabListeningPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع، ثم اختر ما سمعته:'**
+  String get vocabListeningPrompt;
+
+  /// No description provided for @vocabExample.
+  ///
+  /// In ar, this message translates to:
+  /// **'مثال: [[{example}]] — {translation}'**
+  String vocabExample(String example, String translation);
+
+  /// No description provided for @vocabMeans.
+  ///
+  /// In ar, this message translates to:
+  /// **'[[{word}]] تعني «{meaning}».'**
+  String vocabMeans(String word, String meaning);
+
+  /// No description provided for @vocabArticleExplanation.
+  ///
+  /// In ar, this message translates to:
+  /// **'[[{word}]] {gender}، لذلك أداته [[{article}]]: [[{display}]]. احفظ كل اسم مع أداته، لأن الجنس في الألمانية لا يُعرف دائماً من المعنى.'**
+  String vocabArticleExplanation(
+    String word,
+    String gender,
+    String article,
+    String display,
+  );
+
+  /// No description provided for @vocabPluralExplanation.
+  ///
+  /// In ar, this message translates to:
+  /// **'جمع [[{display}]] هو [[{plural}]]. أداة الجمع دائماً [[die]]، أما نهاية الجمع فتختلف من اسم لآخر، لذلك تُحفظ مع الاسم.'**
+  String vocabPluralExplanation(String display, String plural);
+
+  /// No description provided for @vocabTypingNounExplanation.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُكتب [[{word}]] بحرف كبير في أولها، لأن كل الأسماء في الألمانية تبدأ بحرف كبير. ومع أداته: [[{display}]].'**
+  String vocabTypingNounExplanation(String word, String display);
+
+  /// No description provided for @vocabTypingExplanation.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُكتب [[{word}]] وتعني «{meaning}».'**
+  String vocabTypingExplanation(String word, String meaning);
+
+  /// No description provided for @placementChooseMeaning.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر المعنى الصحيح.'**
+  String get placementChooseMeaning;
 }
 
 class _AppLocalizationsDelegate

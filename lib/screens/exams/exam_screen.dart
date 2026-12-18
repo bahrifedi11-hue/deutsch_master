@@ -11,6 +11,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/step_layout.dart';
+import '../../widgets/translation_gate.dart';
 import 'exam_result_view.dart';
 import 'exam_widgets.dart';
 
@@ -28,10 +29,12 @@ class ExamScreen extends StatefulWidget {
   /// يرتّب الأسئلة والخيارات في كل محاولة. التستات تنجم تثبّتو.
   static Random Function() createRandom = Random.new;
 
-  /// يفتح [exam] بلغة الشرح (`ProgressController.localizedExam`).
-  static Future<void> open(BuildContext context, Exam exam) {
+  /// يفتح [exam] بلغة الشرح (`ProgressController.localizedExam`)، كان
+  /// مترجم (وإلا تنبيه، شوف [ensureTranslated]).
+  static Future<void> open(BuildContext context, Exam exam) async {
+    if (!ensureTranslated(context, exam.id)) return;
     final localized = ProgressScope.of(context).localizedExam(exam);
-    return Navigator.of(context).push(
+    await Navigator.of(context).push(
       MaterialPageRoute<void>(builder: (_) => ExamScreen(exam: localized)),
     );
   }

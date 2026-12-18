@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import '../l10n/generated/app_localizations.dart';
+import '../l10n/labels.dart';
 import '../models/exercise.dart';
 import '../models/exercise_key.dart';
 import '../models/lesson.dart';
@@ -10,7 +12,8 @@ import '../models/word.dart';
 /// الغالطة في الاختبار ترجع في تمارين الدعم.
 ///
 /// التوليد ثابت (نفس الدرس ونفس المحاولة = نفس التمارين)، والتستات تعتمد
-/// عليه.
+/// عليه. نصوص الأسئلة والتفسير من ARB بلغة الشرح ([l10n])، والمعاني من
+/// الكلمات (مترجمة كان الدرس مترجم).
 abstract final class VocabularyExercises {
   /// عدد تمارين التعلّم بعد قائمة الكلمات.
   static const practiceCount = 15;
@@ -22,12 +25,13 @@ abstract final class VocabularyExercises {
   static const minSupport = 5;
 
   /// تمارين التعلّم، بالتفسير.
-  static List<Exercise> practice(Lesson lesson) {
+  static List<Exercise> practice(Lesson lesson, AppLocalizations l10n) {
     final random = Random(_seed(lesson.id));
     final words = [...lesson.words]..shuffle(random);
     return [
       for (var i = 0; i < min(practiceCount, words.length); i++)
         _build(
+          l10n,
           lesson,
           words[i],
           _Kind.values[i % _Kind.values.length],
@@ -38,12 +42,17 @@ abstract final class VocabularyExercises {
   }
 
   /// اختبار المفردات رقم [attempt] (من 0): كل محاولة كلمات وأنواع مختلفة.
-  static List<Exercise> quiz(Lesson lesson, int attempt) {
+  static List<Exercise> quiz(
+    Lesson lesson,
+    int attempt,
+    AppLocalizations l10n,
+  ) {
     final random = Random(_seed(lesson.id) + 7919 * (attempt + 1));
     final words = [...lesson.words]..shuffle(random);
     return [
       for (var i = 0; i < min(quizCount, words.length); i++)
         _build(
+          l10n,
           lesson,
           words[i],
           _Kind.values[random.nextInt(_Kind.values.length)],
@@ -55,7 +64,11 @@ abstract final class VocabularyExercises {
 
   /// تمارين دعم على الكلمات [wordKeys] (اللي غلط فيها)، زوز لكل كلمة،
   /// بالتفسير. كان قلال، تتكمّل بكلمات أخرى من الدرس.
-  static List<Exercise> support(Lesson lesson, List<String> wordKeys) {
+  static List<Exercise> support(
+    Lesson lesson,
+    List<String> wordKeys,
+    AppLocalizations l10n,
+  ) {
     final random = Random(_seed(lesson.id) + wordKeys.length);
     final weak = [
       for (final w in lesson.words)
@@ -69,13 +82,14 @@ abstract final class VocabularyExercises {
     for (final w in weak) {
       final kinds = [..._Kind.values]..shuffle(random);
       result
-        ..add(_build(lesson, w, kinds[0], random, explain: true))
-        ..add(_build(lesson, w, kinds[1], random, explain: true));
+        ..add(_build(l10n, lesson, w, kinds[0], random, explain: true))
+        ..add(_build(l10n, lesson, w, kinds[1], random, explain: true));
     }
     for (final w in others) {
       if (result.length >= minSupport) break;
       result.add(
         _build(
+          l10n,
           lesson,
           w,
           _Kind.values[result.length % 6],
@@ -89,13 +103,14 @@ abstract final class VocabularyExercises {
 
   /// كل تمرين ممكن لكل كلمة (كل الأنواع، بلا تفسير)، بمفاتيحهم الثابتة.
   /// يتستعمل لتحويل مفاتيح دفتر الأخطاء القديمة: المفتاح القديم ما يتبدّلش
-  /// مع الخيارات الغالطة، فيكفي تمرين واحد لكل كلمة ونوع.
-  static List<Exercise> allVariants(Lesson lesson) {
+  /// مع الخيارات الغالطة، فيكفي تمرين واحد لكل كلمة ونوع. المفاتيح القديمة
+  /// تتبنات من النص العربي: [l10n] يلزم يكون العربية.
+  static List<Exercise> allVariants(Lesson lesson, AppLocalizations l10n) {
     final random = Random(_seed(lesson.id));
     return [
       for (final w in lesson.words)
         for (final kind in _Kind.values)
-          _build(lesson, w, kind, random, explain: false),
+          _build(l10n, lesson, w, kind, random, explain: false),
     ];
   }
 
@@ -106,6 +121,7 @@ abstract final class VocabularyExercises {
       text.codeUnits.fold(17, (h, c) => (h * 31 + c) & 0x7fffffff);
 
   static Exercise _build(
+    AppLocalizations l10n,
     Lesson lesson,
     Word w,
     _Kind kind,
@@ -118,10 +134,10 @@ abstract final class VocabularyExercises {
       k = _Kind.meaningToArabic;
     }
     if (k == _Kind.plural && !w.hasPlural) k = _Kind.meaningToGerman;
-    final e = explain ? _explanation(w, k) : null;
+    final e = explain ? _explanation(l10n, w, k) : null;
     final exercise = switch (k) {
       _Kind.meaningToArabic => MultipleChoiceExercise(
-        prompt: 'ما معنى هذه الكلمة؟',
+        prompt: l10n.vocabMeaningPrompt,
         german: w.display,
         answer: w.meaning,
         distractors: _pick(
@@ -133,7 +149,7 @@ abstract final class VocabularyExercises {
         topic: w.key,
       ),
       _Kind.meaningToGerman => MultipleChoiceExercise(
-        prompt: 'كيف تقول «${w.meaning}» بالألمانية؟',
+        prompt: l10n.vocabTranslatePrompt(w.meaning),
         answer: w.display,
         distractors: _pick(
           [for (final o in lesson.words) o.display],
@@ -145,7 +161,7 @@ abstract final class VocabularyExercises {
         topic: w.key,
       ),
       _Kind.article => MultipleChoiceExercise(
-        prompt: 'ما أداة هذا الاسم؟',
+        prompt: l10n.vocabArticlePrompt,
         german: w.german,
         answer: w.article!.name,
         distractors: [
@@ -157,7 +173,7 @@ abstract final class VocabularyExercises {
         topic: w.key,
       ),
       _Kind.plural => MultipleChoiceExercise(
-        prompt: 'ما جمع هذا الاسم؟',
+        prompt: l10n.vocabPluralPrompt,
         german: w.display,
         answer: w.pluralDisplay!,
         distractors: _wrongPlurals(w, random),
@@ -167,13 +183,14 @@ abstract final class VocabularyExercises {
       ),
       _Kind.typing => TypingExercise(
         prompt: w.isNoun
-            ? 'اكتب بالألمانية (بدون الأداة): «${w.meaning}»'
-            : 'اكتب بالألمانية: «${w.meaning}»',
+            ? l10n.vocabTypeNounPrompt(w.meaning)
+            : l10n.vocabTypePrompt(w.meaning),
         answer: w.german,
         explanation: e,
         topic: w.key,
       ),
       _Kind.listening => ListeningExercise(
+        prompt: l10n.vocabListeningPrompt,
         audio: w.display,
         answer: w.display,
         distractors: _pick(
@@ -218,25 +235,23 @@ abstract final class VocabularyExercises {
     return [for (final p in list.take(2)) 'die $p'];
   }
 
-  static String _explanation(Word w, _Kind kind) {
-    final example = 'مثال: [[${w.example}]] — ${w.exampleTranslation}';
+  static String _explanation(AppLocalizations l10n, Word w, _Kind kind) {
+    final example = l10n.vocabExample(w.example, w.exampleTranslation);
     return switch (kind) {
       _Kind.meaningToArabic ||
       _Kind.meaningToGerman ||
-      _Kind.listening => '[[${w.display}]] تعني «${w.meaning}».\n$example',
-      _Kind.article =>
-        '[[${w.german}]] ${w.article!.gender}، لذلك أداته [[${w.article!.name}]]: '
-            '[[${w.display}]]. احفظ كل اسم مع أداته، لأن الجنس في الألمانية '
-            'لا يُعرف دائماً من المعنى.',
-      _Kind.plural =>
-        'جمع [[${w.display}]] هو [[${w.pluralDisplay}]]. أداة الجمع دائماً '
-            '[[die]]، أما نهاية الجمع فتختلف من اسم لآخر، لذلك تُحفظ مع الاسم.',
+      _Kind.listening => '${l10n.vocabMeans(w.display, w.meaning)}\n$example',
+      _Kind.article => l10n.vocabArticleExplanation(
+        w.german,
+        l10n.articleGender(w.article!),
+        w.article!.name,
+        w.display,
+      ),
+      _Kind.plural => l10n.vocabPluralExplanation(w.display, w.pluralDisplay!),
       _Kind.typing =>
         w.isNoun
-            ? 'تُكتب [[${w.german}]] بحرف كبير في أولها، لأن كل الأسماء في '
-                  'الألمانية تبدأ بحرف كبير. ومع أداته: [[${w.display}]].\n'
-                  '$example'
-            : 'تُكتب [[${w.german}]] وتعني «${w.meaning}».\n$example',
+            ? '${l10n.vocabTypingNounExplanation(w.german, w.display)}\n$example'
+            : '${l10n.vocabTypingExplanation(w.german, w.meaning)}\n$example',
     };
   }
 }

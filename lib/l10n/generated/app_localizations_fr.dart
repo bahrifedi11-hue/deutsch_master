@@ -1937,4 +1937,86 @@ class AppLocalizationsFr extends AppLocalizations {
   String placementRetakeFrom(String date) {
     return 'Tu pourras refaire le test à partir du $date.';
   }
+
+  @override
+  String get contentNotTranslated =>
+      'Cette partie n’est pas encore traduite dans ta langue d’explication. Tu peux la suivre en arabe en changeant de langue dans « Mon compte ».';
+
+  @override
+  String get inTranslation => 'Traduction en cours';
+
+  @override
+  String get articleGenderDer => 'nom masculin';
+
+  @override
+  String get articleGenderDie => 'nom féminin';
+
+  @override
+  String get articleGenderDas => 'nom neutre';
+
+  @override
+  String get vocabMeaningPrompt => 'Que signifie ce mot ?';
+
+  @override
+  String vocabTranslatePrompt(String meaning) {
+    return 'Comment dit-on « $meaning » en allemand ?';
+  }
+
+  @override
+  String get vocabArticlePrompt => 'Quel est l’article de ce nom ?';
+
+  @override
+  String get vocabPluralPrompt => 'Quel est le pluriel de ce nom ?';
+
+  @override
+  String vocabTypeNounPrompt(String meaning) {
+    return 'Écris en allemand (sans l’article) : « $meaning »';
+  }
+
+  @override
+  String vocabTypePrompt(String meaning) {
+    return 'Écris en allemand : « $meaning »';
+  }
+
+  @override
+  String get vocabListeningPrompt =>
+      'Écoute, puis choisis ce que tu as entendu :';
+
+  @override
+  String vocabExample(String example, String translation) {
+    return 'Exemple : [[$example]] — $translation';
+  }
+
+  @override
+  String vocabMeans(String word, String meaning) {
+    return '[[$word]] signifie « $meaning ».';
+  }
+
+  @override
+  String vocabArticleExplanation(
+    String word,
+    String gender,
+    String article,
+    String display,
+  ) {
+    return '[[$word]] est un $gender, son article est donc [[$article]] : [[$display]]. Apprends chaque nom avec son article : en allemand, le genre ne se devine pas toujours d’après le sens.';
+  }
+
+  @override
+  String vocabPluralExplanation(String display, String plural) {
+    return 'Le pluriel de [[$display]] est [[$plural]]. L’article du pluriel est toujours [[die]], mais la terminaison change d’un nom à l’autre : apprends-la avec le nom.';
+  }
+
+  @override
+  String vocabTypingNounExplanation(String word, String display) {
+    return '[[$word]] s’écrit avec une majuscule, car en allemand tous les noms commencent par une majuscule. Avec son article : [[$display]].';
+  }
+
+  @override
+  String vocabTypingExplanation(String word, String meaning) {
+    return '[[$word]] s’écrit ainsi et signifie « $meaning ».';
+  }
+
+  @override
+  String get placementChooseMeaning => 'Choisis le bon sens.';
 }

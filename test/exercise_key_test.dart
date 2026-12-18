@@ -68,11 +68,11 @@ void main() {
       for (final lesson in [a0Greetings, a1Hobbies]) {
         final legacyByKey = <String, String>{};
         for (final list in [
-          VocabularyExercises.practice(lesson),
-          VocabularyExercises.quiz(lesson, 0),
-          VocabularyExercises.quiz(lesson, 1),
-          VocabularyExercises.quiz(lesson, 2),
-          VocabularyExercises.support(lesson, [lesson.words.first.key]),
+          VocabularyExercises.practice(lesson, arL10n),
+          VocabularyExercises.quiz(lesson, 0, arL10n),
+          VocabularyExercises.quiz(lesson, 1, arL10n),
+          VocabularyExercises.quiz(lesson, 2, arL10n),
+          VocabularyExercises.support(lesson, [lesson.words.first.key], arL10n),
         ]) {
           for (final e in list) {
             final key = exerciseKey(e);
@@ -110,7 +110,7 @@ void main() {
         map[legacyExerciseKey(a0Alphabet.exercises.first)],
         '${a0Alphabet.id}/exercises/0',
       );
-      final vocab = VocabularyExercises.quiz(a0Greetings, 1).first;
+      final vocab = VocabularyExercises.quiz(a0Greetings, 1, arL10n).first;
       expect(map[legacyExerciseKey(vocab)], exerciseKey(vocab));
       final (exam, part, q) = _firstExamQuestion();
       final examExercise = ExerciseKeys.examExercise(exam, part, q);
@@ -120,7 +120,11 @@ void main() {
 
   group('تحويل البيانات القديمة', () {
     final grammarExercise = a1Hobbies.quiz[2];
-    final vocabExercise = VocabularyExercises.quiz(a0Greetings, 0).first;
+    final vocabExercise = VocabularyExercises.quiz(
+      a0Greetings,
+      0,
+      arL10n,
+    ).first;
     final (exam, part, q) = _firstExamQuestion();
     final examExercise = ExerciseKeys.examExercise(exam, part, q);
     const unknown = MultipleChoiceExercise(

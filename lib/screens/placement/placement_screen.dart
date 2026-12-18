@@ -11,6 +11,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/step_layout.dart';
+import '../../widgets/translation_gate.dart';
 import '../exams/exam_screen.dart';
 
 /// اختبار تحديد المستوى: مقدّمة، 40 سؤال يتكيّفو، ومن بعد «مستواك …».
@@ -49,11 +50,21 @@ class _PlacementScreenState extends State<PlacementScreen> {
   }
 
   void _start() {
-    final levels = ProgressScope.of(context).levelDefinitions;
+    final progress = ProgressScope.of(context);
+    final levels = progress.levelDefinitions;
+    // الأسئلة من دروس وامتحانات المستويات الكل: يلزمهم مترجمين.
+    for (final level in placementLevels(levels)) {
+      for (final id in [
+        for (final l in level.lessons) l.id,
+        for (final e in level.levelExams) e.id,
+      ]) {
+        if (!ensureTranslated(context, id)) return;
+      }
+    }
     setState(() {
       _session = PlacementSession(
         levelCodes: [for (final l in placementLevels(levels)) l.code],
-        bank: placementBank(levels),
+        bank: placementBank(context.l10n, levels),
         random: PlacementScreen.createRandom(),
       );
     });

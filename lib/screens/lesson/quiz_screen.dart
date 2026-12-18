@@ -61,6 +61,7 @@ class _QuizScreenState extends State<QuizScreen> {
         _lesson,
         _part,
         ProgressScope.of(context).track(_lesson, _part).attempts,
+        context.l10n,
       ),
     ]..shuffle(QuizScreen.createRandom());
   }
@@ -230,11 +231,7 @@ class _QuizResultView extends StatelessWidget {
         if (lessonDone && nextStatus == LessonStatus.unlocked)
           StepButton(
             label: l10n.lessonNext,
-            onPressed: () => Navigator.of(context).pushReplacement(
-              MaterialPageRoute<void>(
-                builder: (_) => LessonScreen(lesson: next!),
-              ),
-            ),
+            onPressed: () => LessonScreen.replaceWith(context, next!),
           ),
         back,
       ];

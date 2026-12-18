@@ -17,7 +17,7 @@ import 'helpers.dart';
 
 PlacementSession newSession([int seed = 1]) => PlacementSession(
   levelCodes: [for (final l in placementLevels()) l.code],
-  bank: placementBank(),
+  bank: placementBank(arL10n),
   random: Random(seed),
 );
 
@@ -30,7 +30,7 @@ PlacementResult resultFor(String level) => PlacementResult(
 
 void main() {
   group('بنك الأسئلة', () {
-    final bank = placementBank();
+    final bank = placementBank(arL10n);
 
     test('أسئلة في كل مستوى وكل مهارة، من محتوى المستويات', () {
       final codes = [for (final l in placementLevels()) l.code];
@@ -152,7 +152,7 @@ void main() {
     });
 
     test('أتقن A0 وما أتقنش A1 = يبدا من A1', () {
-      final bank = placementBank();
+      final bank = placementBank(arL10n);
       PlacementAnswer a(String level, bool correct) {
         final item = bank.firstWhere((i) => i.levelCode == level);
         return PlacementAnswer(

@@ -8,6 +8,7 @@ import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/translation_gate.dart';
 import 'quiz_screen.dart';
 import 'study_screen.dart';
 
@@ -22,9 +23,22 @@ class LessonScreen extends StatelessWidget {
 
   final Lesson lesson;
 
-  static Future<void> open(BuildContext context, Lesson lesson) => Navigator.of(
-    context,
-  ).push(MaterialPageRoute<void>(builder: (_) => LessonScreen(lesson: lesson)));
+  /// يفتح [lesson]، كان مترجم للغة الشرح (وإلا تنبيه، شوف
+  /// [ensureTranslated]).
+  static Future<void> open(BuildContext context, Lesson lesson) async {
+    if (!ensureTranslated(context, lesson.id)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => LessonScreen(lesson: lesson)),
+    );
+  }
+
+  /// يفتح [lesson] بلاصة الشاشة الحالية («الدرس التالي»).
+  static void replaceWith(BuildContext context, Lesson lesson) {
+    if (!ensureTranslated(context, lesson.id)) return;
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(builder: (_) => LessonScreen(lesson: lesson)),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -84,11 +98,7 @@ class LessonScreen extends StatelessWidget {
               if (nextStatus == LessonStatus.unlocked) ...[
                 FilledButton(
                   key: const ValueKey('lesson-next'),
-                  onPressed: () => Navigator.of(context).pushReplacement(
-                    MaterialPageRoute<void>(
-                      builder: (_) => LessonScreen(lesson: next!),
-                    ),
-                  ),
+                  onPressed: () => LessonScreen.replaceWith(context, next!),
                   style: FilledButton.styleFrom(
                     minimumSize: const Size.fromHeight(48),
                   ),
@@ -167,7 +177,12 @@ class _PartCard extends StatelessWidget {
     final grammar = part == LessonPart.grammar;
     // المفردات تتفتح بعد النجاح في القواعد.
     final open = grammar || progress.track(lesson, LessonPart.grammar).passed;
-    final quizCount = LessonExercises.quiz(lesson, part, 0).length;
+    final quizCount = LessonExercises.quiz(
+      lesson,
+      part,
+      0,
+      context.l10n,
+    ).length;
     final name = part.name;
 
     final String quizLabel;

@@ -1,3 +1,6 @@
+import 'package:flutter/widgets.dart' show Locale;
+
+import '../l10n/generated/app_localizations.dart';
 import '../models/exam.dart';
 import '../models/exercise.dart';
 import '../models/exercise_key.dart';
@@ -7,6 +10,9 @@ import 'vocabulary_exercises.dart';
 /// المفاتيح الثابتة لتمارين الكورس (شوف `exercise_key.dart`)، وتحويل
 /// المفاتيح القديمة المحفوظة.
 abstract final class ExerciseKeys {
+  /// المفاتيح القديمة تبنات من النص العربي (لغة المصدر).
+  static final _sourceL10n = lookupAppLocalizations(const Locale('ar'));
+
   /// يسجّل مفاتيح تمارين الدروس الكل. تمارين المفردات تاخو مفاتيحها كي
   /// تتولّد، وأسئلة الامتحانات في [examExercise].
   static void register(List<LevelDefinition> levels) {
@@ -57,7 +63,7 @@ abstract final class ExerciseKeys {
           ...lesson.exercises,
           ...lesson.quiz,
           ...lesson.support,
-          ...VocabularyExercises.allVariants(lesson),
+          ...VocabularyExercises.allVariants(lesson, _sourceL10n),
         ].forEach(add);
       }
       for (final exam in level.levelExams) {

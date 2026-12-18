@@ -857,9 +857,15 @@ class ProgressController extends ChangeNotifier {
 
   /// بطاقات المراجعة اليوم: الكلمات اللي وقتها جا، ومن بعد الكلمات الجديدة
   /// (اللي ما تراجعتش قبل)، [dailyReviewLimit] على الأكثر.
+  /// كلمات درس ما تترجمش للغة الشرح ما تدخلش (معانيها مازالت بالعربية).
   List<Word> dueWords(LevelDefinition level) {
     final t = today;
-    final learned = learnedWords(level);
+    final learned = [
+      for (final lesson in level.lessons)
+        if (isTranslated(lesson.id) &&
+            track(lesson, LessonPart.vocabulary).passed)
+          ...lesson.words,
+    ];
     final due =
         [
           for (final w in learned)

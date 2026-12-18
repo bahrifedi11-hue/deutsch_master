@@ -6,9 +6,17 @@ import '../models/exam.dart';
 import '../models/motivation.dart';
 import '../models/placement.dart';
 import '../models/study_plan.dart';
+import '../models/word.dart';
 import 'generated/app_localizations.dart';
 
 extension ModelLabels on AppLocalizations {
+  /// وصف جنس الاسم («اسم مذكّر»)، في تفسير تمرين الأداة.
+  String articleGender(Article article) => switch (article) {
+    Article.der => articleGenderDer,
+    Article.die => articleGenderDie,
+    Article.das => articleGenderDas,
+  };
+
   String studyGoal(StudyGoal goal) => switch (goal) {
     StudyGoal.study => goalStudy,
     StudyGoal.work => goalWork,

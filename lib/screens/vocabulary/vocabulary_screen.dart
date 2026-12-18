@@ -117,7 +117,11 @@ class VocabularyScreen extends StatelessWidget {
                       style: textTheme.titleMedium,
                     ),
                   ),
-                  if (!progress.track(lesson, LessonPart.vocabulary).passed)
+                  if (!progress.isTranslated(lesson.id))
+                    Text(context.l10n.inTranslation, style: textTheme.bodySmall)
+                  else if (!progress
+                      .track(lesson, LessonPart.vocabulary)
+                      .passed)
                     Text(
                       context.l10n.notStudiedYet,
                       style: textTheme.bodySmall,
@@ -125,17 +129,19 @@ class VocabularyScreen extends StatelessWidget {
                 ],
               ),
             ),
-            for (final word in lesson.words)
-              WordCard(
-                word: word,
-                trailing: (progress.wordReview(word)?.isMastered ?? false)
-                    ? Icon(
-                        Icons.verified,
-                        color: AppColors.done,
-                        semanticLabel: context.l10n.mastered,
-                      )
-                    : null,
-              ),
+            // كلمات درس ما تترجمش: المعاني مازالت بالعربية، ما تتعرضش.
+            if (progress.isTranslated(lesson.id))
+              for (final word in lesson.words)
+                WordCard(
+                  word: word,
+                  trailing: (progress.wordReview(word)?.isMastered ?? false)
+                      ? Icon(
+                          Icons.verified,
+                          color: AppColors.done,
+                          semanticLabel: context.l10n.mastered,
+                        )
+                      : null,
+                ),
           ],
         ],
       ),

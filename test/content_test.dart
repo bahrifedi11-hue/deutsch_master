@@ -4,6 +4,7 @@ import 'package:deutsch_master/data/lesson_exercises.dart';
 import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
 import 'package:deutsch_master/data/lessons/a0_pronouns.dart';
 import 'package:deutsch_master/data/vocabulary_exercises.dart';
+import 'package:deutsch_master/l10n/labels.dart';
 import 'package:deutsch_master/models/day.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/models/word.dart';
@@ -159,7 +160,7 @@ void main() {
 
   group('تمارين المفردات', () {
     test('تمارين متنوّعة على كلمات الدرس، كلها بتفسير', () {
-      final practice = VocabularyExercises.practice(a0Alphabet);
+      final practice = VocabularyExercises.practice(a0Alphabet, arL10n);
       expect(practice, hasLength(VocabularyExercises.practiceCount));
       expect(
         practice.map((e) => e.runtimeType).toSet(),
@@ -175,8 +176,8 @@ void main() {
     });
 
     test('اختبار 10 أسئلة بنجاح 70%، ويتبدّل مع كل محاولة', () {
-      final q0 = VocabularyExercises.quiz(a0Alphabet, 0);
-      final q1 = VocabularyExercises.quiz(a0Alphabet, 1);
+      final q0 = VocabularyExercises.quiz(a0Alphabet, 0, arL10n);
+      final q1 = VocabularyExercises.quiz(a0Alphabet, 1, arL10n);
       expect(q0, hasLength(10));
       expect(LessonPart.vocabulary.passPercent, 70);
       expect(
@@ -185,14 +186,18 @@ void main() {
       );
       // نفس المحاولة = نفس الأسئلة.
       expect(
-        VocabularyExercises.quiz(a0Alphabet, 0).map((e) => e.topic).toList(),
+        VocabularyExercises.quiz(
+          a0Alphabet,
+          0,
+          arL10n,
+        ).map((e) => e.topic).toList(),
         q0.map((e) => e.topic).toList(),
       );
     });
 
     test('الدعم على الكلمات الغالطة برك', () {
       final keys = [a0Alphabet.words[0].key, a0Alphabet.words[1].key];
-      final support = VocabularyExercises.support(a0Alphabet, keys);
+      final support = VocabularyExercises.support(a0Alphabet, keys, arL10n);
       expect(support.length, greaterThanOrEqualTo(4));
       expect(
         support.where((e) => keys.contains(e.topic)).length,
@@ -203,7 +208,7 @@ void main() {
     test('السماع ما فيهوش خيارين ينطقو كيف بعضهم (sie / Sie)', () {
       for (final lesson in [a0Pronouns, ...a0.lessons]) {
         for (var attempt = 0; attempt < 5; attempt++) {
-          for (final e in VocabularyExercises.quiz(lesson, attempt)) {
+          for (final e in VocabularyExercises.quiz(lesson, attempt, arL10n)) {
             if (e is! ListeningExercise) continue;
             final forms = {
               for (final o in [e.answer, ...e.distractors])
@@ -220,6 +225,7 @@ void main() {
         a0Alphabet,
         LessonPart.grammar,
         const ['vowel-pairs'],
+        arL10n,
       );
       expect(support.length, greaterThanOrEqualTo(5));
       expect(support.first.topic, 'vowel-pairs');
@@ -248,7 +254,7 @@ void main() {
       );
       expect(w.display, 'der Tisch');
       expect(w.pluralDisplay, 'die Tische');
-      expect(w.article!.gender, 'اسم مذكّر');
+      expect(arL10n.articleGender(w.article!), 'اسم مذكّر');
     });
   });
 

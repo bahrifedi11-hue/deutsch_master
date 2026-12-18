@@ -1997,4 +1997,85 @@ class AppLocalizationsAr extends AppLocalizations {
   String placementRetakeFrom(String date) {
     return 'يمكنك إعادة الاختبار ابتداءً من $date.';
   }
+
+  @override
+  String get contentNotTranslated =>
+      'هذا الجزء لم يُترجم بعد إلى لغة الشرح التي اخترتها. يمكنك متابعته بالعربية من «حسابي».';
+
+  @override
+  String get inTranslation => 'قيد الترجمة إلى لغتك';
+
+  @override
+  String get articleGenderDer => 'اسم مذكّر';
+
+  @override
+  String get articleGenderDie => 'اسم مؤنّث';
+
+  @override
+  String get articleGenderDas => 'اسم محايد';
+
+  @override
+  String get vocabMeaningPrompt => 'ما معنى هذه الكلمة؟';
+
+  @override
+  String vocabTranslatePrompt(String meaning) {
+    return 'كيف تقول «$meaning» بالألمانية؟';
+  }
+
+  @override
+  String get vocabArticlePrompt => 'ما أداة هذا الاسم؟';
+
+  @override
+  String get vocabPluralPrompt => 'ما جمع هذا الاسم؟';
+
+  @override
+  String vocabTypeNounPrompt(String meaning) {
+    return 'اكتب بالألمانية (بدون الأداة): «$meaning»';
+  }
+
+  @override
+  String vocabTypePrompt(String meaning) {
+    return 'اكتب بالألمانية: «$meaning»';
+  }
+
+  @override
+  String get vocabListeningPrompt => 'استمع، ثم اختر ما سمعته:';
+
+  @override
+  String vocabExample(String example, String translation) {
+    return 'مثال: [[$example]] — $translation';
+  }
+
+  @override
+  String vocabMeans(String word, String meaning) {
+    return '[[$word]] تعني «$meaning».';
+  }
+
+  @override
+  String vocabArticleExplanation(
+    String word,
+    String gender,
+    String article,
+    String display,
+  ) {
+    return '[[$word]] $gender، لذلك أداته [[$article]]: [[$display]]. احفظ كل اسم مع أداته، لأن الجنس في الألمانية لا يُعرف دائماً من المعنى.';
+  }
+
+  @override
+  String vocabPluralExplanation(String display, String plural) {
+    return 'جمع [[$display]] هو [[$plural]]. أداة الجمع دائماً [[die]]، أما نهاية الجمع فتختلف من اسم لآخر، لذلك تُحفظ مع الاسم.';
+  }
+
+  @override
+  String vocabTypingNounExplanation(String word, String display) {
+    return 'تُكتب [[$word]] بحرف كبير في أولها، لأن كل الأسماء في الألمانية تبدأ بحرف كبير. ومع أداته: [[$display]].';
+  }
+
+  @override
+  String vocabTypingExplanation(String word, String meaning) {
+    return 'تُكتب [[$word]] وتعني «$meaning».';
+  }
+
+  @override
+  String get placementChooseMeaning => 'اختر المعنى الصحيح.';
 }

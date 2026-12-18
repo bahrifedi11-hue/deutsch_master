@@ -1,12 +1,17 @@
+import '../l10n/generated/app_localizations.dart';
 import '../models/exam.dart';
 import '../models/placement.dart';
 import 'course.dart';
 
 /// أسئلة اختبار تحديد المستوى، من محتوى المستويات الموجودة: القواعد والقراءة
-/// والاستماع من الامتحانات الشاملة، والمفردات من كلمات المستوى.
-List<PlacementItem> placementBank([
+/// والاستماع من الامتحانات الشاملة، والمفردات من كلمات المستوى. تعليمة
+/// أسئلة المفردات بلغة الشرح ([l10n]).
+List<PlacementItem> placementBank(
+  AppLocalizations l10n, [
   List<LevelDefinition> levels = Course.levels,
-]) => [for (final level in placementLevels(levels)) ..._levelItems(level)];
+]) => [
+  for (final level in placementLevels(levels)) ..._levelItems(level, l10n),
+];
 
 /// المستويات اللي عندها امتحانات شاملة (منها تتولّد الأسئلة).
 List<LevelDefinition> placementLevels([
@@ -29,7 +34,7 @@ const _maxReadingWords = 130;
 
 const _trueFalse = ['richtig', 'falsch'];
 
-List<PlacementItem> _levelItems(LevelDefinition level) {
+List<PlacementItem> _levelItems(LevelDefinition level, AppLocalizations l10n) {
   final code = level.code;
   final items = <PlacementItem>[];
 
@@ -132,7 +137,7 @@ List<PlacementItem> _levelItems(LevelDefinition level) {
         id: '$code.word.${word.key}',
         levelCode: code,
         skill: PlacementSkill.wortschatz,
-        instruction: 'اختر المعنى الصحيح.',
+        instruction: l10n.placementChooseMeaning,
         prompt: word.display,
         options: options,
         optionsAreGerman: false,

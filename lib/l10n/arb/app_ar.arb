@@ -1906,5 +1906,111 @@
         "type": "String"
       }
     }
-  }
+  },
+  "contentNotTranslated": "هذا الجزء لم يُترجم بعد إلى لغة الشرح التي اخترتها. يمكنك متابعته بالعربية من «حسابي».",
+  "inTranslation": "قيد الترجمة إلى لغتك",
+  "articleGenderDer": "اسم مذكّر",
+  "articleGenderDie": "اسم مؤنّث",
+  "articleGenderDas": "اسم محايد",
+  "vocabMeaningPrompt": "ما معنى هذه الكلمة؟",
+  "vocabTranslatePrompt": "كيف تقول «{meaning}» بالألمانية؟",
+  "@vocabTranslatePrompt": {
+    "placeholders": {
+      "meaning": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabArticlePrompt": "ما أداة هذا الاسم؟",
+  "vocabPluralPrompt": "ما جمع هذا الاسم؟",
+  "vocabTypeNounPrompt": "اكتب بالألمانية (بدون الأداة): «{meaning}»",
+  "@vocabTypeNounPrompt": {
+    "placeholders": {
+      "meaning": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabTypePrompt": "اكتب بالألمانية: «{meaning}»",
+  "@vocabTypePrompt": {
+    "placeholders": {
+      "meaning": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabListeningPrompt": "استمع، ثم اختر ما سمعته:",
+  "vocabExample": "مثال: [[{example}]] — {translation}",
+  "@vocabExample": {
+    "placeholders": {
+      "example": {
+        "type": "String"
+      },
+      "translation": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabMeans": "[[{word}]] تعني «{meaning}».",
+  "@vocabMeans": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      },
+      "meaning": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabArticleExplanation": "[[{word}]] {gender}، لذلك أداته [[{article}]]: [[{display}]]. احفظ كل اسم مع أداته، لأن الجنس في الألمانية لا يُعرف دائماً من المعنى.",
+  "@vocabArticleExplanation": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      },
+      "gender": {
+        "type": "String"
+      },
+      "article": {
+        "type": "String"
+      },
+      "display": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabPluralExplanation": "جمع [[{display}]] هو [[{plural}]]. أداة الجمع دائماً [[die]]، أما نهاية الجمع فتختلف من اسم لآخر، لذلك تُحفظ مع الاسم.",
+  "@vocabPluralExplanation": {
+    "placeholders": {
+      "display": {
+        "type": "String"
+      },
+      "plural": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabTypingNounExplanation": "تُكتب [[{word}]] بحرف كبير في أولها، لأن كل الأسماء في الألمانية تبدأ بحرف كبير. ومع أداته: [[{display}]].",
+  "@vocabTypingNounExplanation": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      },
+      "display": {
+        "type": "String"
+      }
+    }
+  },
+  "vocabTypingExplanation": "تُكتب [[{word}]] وتعني «{meaning}».",
+  "@vocabTypingExplanation": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      },
+      "meaning": {
+        "type": "String"
+      }
+    }
+  },
+  "placementChooseMeaning": "اختر المعنى الصحيح."
 }

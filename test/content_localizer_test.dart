@@ -7,10 +7,13 @@ import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/exam_catalog.dart';
 import 'package:deutsch_master/data/exercise_keys.dart';
+import 'package:deutsch_master/data/vocabulary_exercises.dart';
+import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/exercise.dart';
-import 'package:deutsch_master/models/exercise_key.dart';
+import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
+import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'helpers.dart';
@@ -103,6 +106,32 @@ void main() {
         expect(exerciseKey(fr.quiz[i]), exerciseKey(e));
       }
       expect(exerciseKey(fr.support.last), '${alphabet.id}/support/14');
+    });
+
+    test('تمارين المفردات بالفرنسية: القوالب من ARB والمعاني مترجمة', () {
+      final l10n = lookupAppLocalizations(const Locale('fr'));
+      final all = [
+        ...VocabularyExercises.practice(fr, l10n),
+        for (var a = 0; a < 3; a++) ...VocabularyExercises.quiz(fr, a, l10n),
+      ];
+      final arabic = RegExp('[\u0600-\u06FF]');
+      for (final e in all) {
+        final json = exerciseToJson(e).toString();
+        expect(arabic.hasMatch(json), isFalse, reason: json);
+      }
+      expect(
+        all.map((e) => exerciseToJson(e)['prompt']),
+        containsAll([l10n.vocabMeaningPrompt, l10n.vocabArticlePrompt]),
+      );
+      // نفس المفاتيح بالعربية والفرنسية (الدفتر وXP).
+      final ar = VocabularyExercises.practice(alphabet, arL10n);
+      expect(
+        [
+          for (final e in VocabularyExercises.practice(fr, l10n))
+            exerciseKey(e),
+        ],
+        [for (final e in ar) exerciseKey(e)],
+      );
     });
 
     test('بلا ترجمة: الكل ناقص، والمحتوى كيف ما هو', () {

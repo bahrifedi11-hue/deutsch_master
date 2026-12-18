@@ -1,14 +1,5 @@
-/// أداة الاسم.
-enum Article {
-  der('اسم مذكّر'),
-  die('اسم مؤنّث'),
-  das('اسم محايد');
-
-  const Article(this.gender);
-
-  /// وصف الجنس بالعربية، للتفسير.
-  final String gender;
-}
+/// أداة الاسم. وصف الجنس للتفسير بلغة الشرح: `l10n.articleGender`.
+enum Article { der, die, das }
 
 /// كلمة من مفردات درس: الكلمة، الأداة والجمع كان اسم، المعنى، وجملة مثال.
 class Word {
