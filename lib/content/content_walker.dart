@@ -1,0 +1,257 @@
+import '../data/course.dart';
+import '../models/exam.dart';
+import '../models/exercise.dart';
+import '../models/lesson.dart';
+import '../models/reading.dart';
+import '../models/word.dart';
+
+/// تحويل نص من المحتوى: [key] مفتاحو الثابت و[text] النص بلغة المصدر.
+typedef ContentText = String Function(String key, String text);
+
+final _arabic = RegExp('[\u0600-\u06FF]');
+
+/// النص [text] بلغة المصدر (فيه حرف عربي): الألماني ما يتترجمش.
+bool isSourceText(String text) => _arabic.hasMatch(text);
+
+/// يمرّ على المحتوى ويبني نسخة منو، كل نص بلغة المصدر يتعدّى على [text]
+/// بمفتاحو. نفس المرور يجمع النصوص للمترجم (`courseStrings`) ويعوّضها
+/// بالترجمة (`ContentLocalizer`)، فالمفاتيح ديما نفسها:
+///
+/// - `<lessonId>/title`، `<lessonId>/sections/<i>/title|body`،
+///   `<lessonId>/sections/<i>/phrases/<j>/translation|hint`،
+///   `<lessonId>/examples/<j>/translation|hint`
+/// - `<lessonId>/exercises|quiz|support/<i>/<field>` (نفس مفاتيح الدفتر،
+///   `exercise_key.dart`)؛ الخيارات `answer` و`distractors/<j>`
+/// - `word/<Word.key>/meaning|exampleTranslation`
+/// - `<readingId>/titleTranslation`
+/// - `<examId>/<section>/<part>/title|instruction`،
+///   `<examId>/<section>/<part>/<questionId>/question|options/<j>|statement`،
+///   `<examId>/writing/<taskId>/title|instruction|prompt|points/<j>`
+/// - `level/<code>/title|description`
+///
+/// المسار بالرقم: تمرين جديد يتزاد في آخر القائمة، كيف مفاتيح الدفتر.
+class ContentWalker {
+  const ContentWalker(this.text);
+
+  final ContentText text;
+
+  String _s(String key, String value) =>
+      isSourceText(value) ? text(key, value) : value;
+
+  String? _o(String key, String? value) =>
+      value == null ? null : _s(key, value);
+
+  List<String> _l(String prefix, List<String> values) => [
+    for (var i = 0; i < values.length; i++) _s('$prefix/$i', values[i]),
+  ];
+
+  // ── المستويات والدروس ────────────────────────────────────────────────
+
+  LevelDefinition level(LevelDefinition l) => LevelDefinition(
+    code: l.code,
+    title: _s('level/${l.code}/title', l.title),
+    description: _s('level/${l.code}/description', l.description),
+    targetWeeks: l.targetWeeks,
+    wordTarget: l.wordTarget,
+    lessons: [for (final x in l.lessons) lesson(x)],
+    levelExams: [for (final e in l.levelExams) levelExam(e)],
+    readings: [for (final r in l.readings) reading(r)],
+  );
+
+  Lesson lesson(Lesson l) {
+    final id = l.id;
+    List<Exercise> group(String name, List<Exercise> items) => [
+      for (final (i, e) in items.indexed) exercise('$id/$name/$i', e),
+    ];
+    return Lesson(
+      id: id,
+      levelCode: l.levelCode,
+      title: _s('$id/title', l.title),
+      titleGerman: l.titleGerman,
+      sections: [
+        for (final (i, s) in l.sections.indexed)
+          ExplanationSection(
+            title: _s('$id/sections/$i/title', s.title),
+            body: _s('$id/sections/$i/body', s.body),
+            phrases: _phrases('$id/sections/$i/phrases', s.phrases),
+          ),
+      ],
+      examples: _phrases('$id/examples', l.examples),
+      exercises: group('exercises', l.exercises),
+      quiz: group('quiz', l.quiz),
+      support: group('support', l.support),
+      words: [for (final w in l.words) word(w)],
+    );
+  }
+
+  List<Phrase> _phrases(String prefix, List<Phrase> phrases) => [
+    for (final (i, p) in phrases.indexed)
+      Phrase(
+        p.german,
+        _s('$prefix/$i/translation', p.translation),
+        hint: _o('$prefix/$i/hint', p.hint),
+      ),
+  ];
+
+  Exercise exercise(String key, Exercise e) {
+    final explanation = _o('$key/explanation', e.explanation);
+    return switch (e) {
+      MultipleChoiceExercise() => MultipleChoiceExercise(
+        prompt: _s('$key/prompt', e.prompt),
+        german: e.german,
+        answer: _s('$key/answer', e.answer),
+        distractors: _l('$key/distractors', e.distractors),
+        optionsAreGerman: e.optionsAreGerman,
+        explanation: explanation,
+        topic: e.topic,
+      ),
+      FillBlankExercise() => FillBlankExercise(
+        sentence: e.sentence,
+        translation: _s('$key/translation', e.translation),
+        answer: _s('$key/answer', e.answer),
+        distractors: _l('$key/distractors', e.distractors),
+        explanation: explanation,
+        topic: e.topic,
+      ),
+      WordOrderExercise() => WordOrderExercise(
+        sentence: e.sentence,
+        translation: _s('$key/translation', e.translation),
+        explanation: explanation,
+        topic: e.topic,
+      ),
+      TypingExercise() => TypingExercise(
+        prompt: _s('$key/prompt', e.prompt),
+        answer: e.answer,
+        explanation: explanation,
+        topic: e.topic,
+      ),
+      ListeningExercise() => ListeningExercise(
+        audio: e.audio,
+        prompt: _s('$key/prompt', e.prompt),
+        answer: _s('$key/answer', e.answer),
+        distractors: _l('$key/distractors', e.distractors),
+        explanation: explanation,
+        topic: e.topic,
+      ),
+    };
+  }
+
+  Word word(Word w) => w.withTranslation(
+    meaning: _s('word/${w.key}/meaning', w.meaning),
+    exampleTranslation: _s(
+      'word/${w.key}/exampleTranslation',
+      w.exampleTranslation,
+    ),
+  );
+
+  ReadingPassage reading(ReadingPassage r) => ReadingPassage(
+    id: r.id,
+    levelCode: r.levelCode,
+    afterLessonId: r.afterLessonId,
+    title: r.title,
+    titleTranslation: _s('${r.id}/titleTranslation', r.titleTranslation),
+    text: r.text,
+    questions: r.questions,
+  );
+
+  // ── الامتحانات ───────────────────────────────────────────────────────
+
+  LevelExam levelExam(LevelExam e) => LevelExam(
+    id: e.id,
+    levelCode: e.levelCode,
+    number: e.number,
+    sections: _sections(e),
+  );
+
+  PracticeExam practiceExam(PracticeExam e) => PracticeExam(
+    id: e.id,
+    format: e.format,
+    levelCode: e.levelCode,
+    number: e.number,
+    sections: _sections(e),
+  );
+
+  Exam exam(Exam e) => switch (e) {
+    LevelExam() => levelExam(e),
+    PracticeExam() => practiceExam(e),
+  };
+
+  List<ExamSection> _sections(Exam exam) => [
+    for (final s in exam.sections) _section('${exam.id}/${s.kind.name}', s),
+  ];
+
+  ExamQuestion _question(String key, ExamQuestion q) => switch (q) {
+    ChoiceQuestion() => ChoiceQuestion(
+      id: q.id,
+      lessonId: q.lessonId,
+      question: _s('$key/${q.id}/question', q.question),
+      options: _l('$key/${q.id}/options', q.options),
+      answer: q.answer,
+    ),
+    TrueFalseQuestion() => TrueFalseQuestion(
+      id: q.id,
+      lessonId: q.lessonId,
+      statement: _s('$key/${q.id}/statement', q.statement),
+      answer: q.answer,
+    ),
+  };
+
+  ExamSection _section(String key, ExamSection s) => switch (s) {
+    GrammarSection(:final parts) => GrammarSection(
+      timeLimit: s.fixedTimeLimit,
+      parts: [
+        for (final (i, p) in parts.indexed)
+          QuestionPart(
+            title: _s('$key/$i/title', p.title),
+            instruction: _s('$key/$i/instruction', p.instruction),
+            questions: [for (final q in p.questions) _question('$key/$i', q)],
+          ),
+      ],
+    ),
+    ReadingSection(:final parts) => ReadingSection(
+      timeLimit: s.fixedTimeLimit,
+      parts: [
+        for (final (i, p) in parts.indexed)
+          ReadingPart(
+            title: _s('$key/$i/title', p.title),
+            instruction: _s('$key/$i/instruction', p.instruction),
+            texts: p.texts,
+            questions: [for (final q in p.questions) _question('$key/$i', q)],
+          ),
+      ],
+    ),
+    ListeningSection(:final parts) => ListeningSection(
+      timeLimit: s.fixedTimeLimit,
+      maxPlays: s.maxPlays,
+      parts: [
+        for (final (i, p) in parts.indexed)
+          ListeningPart(
+            title: _s('$key/$i/title', p.title),
+            instruction: _s('$key/$i/instruction', p.instruction),
+            items: [
+              for (final item in p.items)
+                ListeningItem(
+                  lines: item.lines,
+                  question: _question('$key/$i', item.question),
+                ),
+            ],
+          ),
+      ],
+    ),
+    WritingSection(:final tasks) => WritingSection(
+      timeLimit: s.fixedTimeLimit,
+      tasks: [
+        for (final t in tasks)
+          WritingTask(
+            id: t.id,
+            title: _s('$key/${t.id}/title', t.title),
+            instruction: _s('$key/${t.id}/instruction', t.instruction),
+            prompt: _s('$key/${t.id}/prompt', t.prompt),
+            points: _l('$key/${t.id}/points', t.points),
+            targetWords: t.targetWords,
+          ),
+      ],
+    ),
+    SpeakingSection() => s,
+  };
+}

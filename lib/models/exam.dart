@@ -107,6 +107,9 @@ sealed class ExamSection {
   /// الوقت المحدّد للقسم.
   Duration get timeLimit => _timeLimit ?? Duration.zero;
 
+  /// الوقت كيف تكتب في المحتوى (null = يتحسب، شوف [ListeningSection]).
+  Duration? get fixedTimeLimit => _timeLimit;
+
   ExamSectionKind get kind;
 
   /// أسئلة القسم اللي تتصحّح آلياً (فارغة للكتابة والمحادثة).

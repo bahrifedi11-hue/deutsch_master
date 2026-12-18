@@ -40,6 +40,30 @@ class Word {
       plural = null,
       pluralOnly = true;
 
+  const Word._(
+    this.german,
+    this.article,
+    this.plural,
+    this.pluralOnly,
+    this.meaning,
+    this.example,
+    this.exampleTranslation,
+  );
+
+  /// نفس الكلمة بمعنى وترجمة مثال بلغة أخرى (`ContentLocalizer`).
+  Word withTranslation({
+    required String meaning,
+    required String exampleTranslation,
+  }) => Word._(
+    german,
+    article,
+    plural,
+    pluralOnly,
+    meaning,
+    example,
+    exampleTranslation,
+  );
+
   final String german;
   final Article? article;
   final String? plural;
