@@ -13,32 +13,29 @@ class AppLocalizationsFr extends AppLocalizations {
   String get appTitle => 'Deutsch Master';
 
   @override
-  String get languageTitle => 'لغة الشرح';
+  String get languageTitle => 'Langue des explications';
 
   @override
-  String get languageQuestion => 'بأيّ لغة تريد الشرح؟';
+  String get languageQuestion =>
+      'Dans quelle langue veux-tu les explications ?';
 
   @override
   String get languageNote =>
-      'الألمانية هي اللغة التي تتعلّمها دائماً. يمكنك تغيير لغة الشرح لاحقاً من «حسابي».';
+      'Tu apprends toujours l’allemand. Tu pourras changer la langue des explications plus tard dans « Mon compte ».';
 
   @override
-  String get languageChange => 'تغيير';
+  String get languageChange => 'Changer';
 
   @override
-  String get languageInTranslation => 'قيد الترجمة (وضع المطوّر)';
+  String get languageInTranslation => 'Traduction en cours (mode développeur)';
 
   @override
   String countQuestions(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count سؤال',
-      many: '$count سؤالاً',
-      few: '$count أسئلة',
-      two: 'سؤالان',
-      one: 'سؤال واحد',
-      zero: '$count أسئلة',
+      other: '$count questions',
+      one: '$count question',
     );
     return '$_temp0';
   }
@@ -48,12 +45,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count سؤال',
-      many: '$count سؤالاً',
-      few: '$count أسئلة',
-      two: 'سؤالين',
-      one: 'سؤال واحد',
-      zero: '$count أسئلة',
+      other: '$count questions',
+      one: '$count question',
     );
     return '$_temp0';
   }
@@ -63,12 +56,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count دقيقة',
-      many: '$count دقيقة',
-      few: '$count دقائق',
-      two: 'دقيقتان',
-      one: 'دقيقة واحدة',
-      zero: '$count دقائق',
+      other: '$count minutes',
+      one: '$count minute',
     );
     return '$_temp0';
   }
@@ -78,12 +67,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count ثانية',
-      many: '$count ثانية',
-      few: '$count ثوانٍ',
-      two: 'ثانيتان',
-      one: 'ثانية واحدة',
-      zero: '$count ثوانٍ',
+      other: '$count secondes',
+      one: '$count seconde',
     );
     return '$_temp0';
   }
@@ -93,12 +78,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count نقطة',
-      many: '$count نقطة',
-      few: '$count نقاط',
-      two: 'نقطتان',
-      one: 'نقطة واحدة',
-      zero: '$count نقاط',
+      other: '$count points',
+      one: '$count point',
     );
     return '$_temp0';
   }
@@ -108,12 +89,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count كلمة',
-      many: '$count كلمة',
-      few: '$count كلمات',
-      two: 'كلمتان',
-      one: 'كلمة واحدة',
-      zero: '$count كلمات',
+      other: '$count mots',
+      one: '$count mot',
     );
     return '$_temp0';
   }
@@ -123,12 +100,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count كلمة',
-      many: '$count كلمة',
-      few: '$count كلمات',
-      two: 'كلمتين',
-      one: 'كلمة واحدة',
-      zero: '$count كلمات',
+      other: '$count mots',
+      one: '$count mot',
     );
     return '$_temp0';
   }
@@ -138,12 +111,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count بطاقة',
-      many: '$count بطاقة',
-      few: '$count بطاقات',
-      two: 'بطاقتان',
-      one: 'بطاقة واحدة',
-      zero: '$count بطاقات',
+      other: '$count cartes',
+      one: '$count carte',
     );
     return '$_temp0';
   }
@@ -153,12 +122,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count نص',
-      many: '$count نصاً',
-      few: '$count نصوص',
-      two: 'نصين',
-      one: 'نص واحد',
-      zero: '$count نصوص',
+      other: '$count textes',
+      one: '$count texte',
     );
     return '$_temp0';
   }
@@ -168,12 +133,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count درس',
-      many: '$count درساً',
-      few: '$count دروس',
-      two: 'درسين',
-      one: 'درس واحد',
-      zero: '$count دروس',
+      other: '$count leçons',
+      one: '$count leçon',
     );
     return '$_temp0';
   }
@@ -183,12 +144,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count تمرين',
-      many: '$count تمريناً',
-      few: '$count تمارين',
-      two: 'تمرينان',
-      one: 'تمرين واحد',
-      zero: '$count تمارين',
+      other: '$count exercices',
+      one: '$count exercice',
     );
     return '$_temp0';
   }
@@ -198,12 +155,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count محاولة',
-      many: '$count محاولة',
-      few: '$count محاولات',
-      two: 'محاولتان',
-      one: 'محاولة واحدة',
-      zero: '$count محاولات',
+      other: '$count essais',
+      one: '$count essai',
     );
     return '$_temp0';
   }
@@ -213,12 +166,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count محاولة',
-      many: '$count محاولة',
-      few: '$count محاولات',
-      two: 'محاولتين',
-      one: 'محاولة واحدة',
-      zero: '$count محاولات',
+      other: '$count essais',
+      one: '$count essai',
     );
     return '$_temp0';
   }
@@ -228,12 +177,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count يوم',
-      many: '$count يوماً',
-      few: '$count أيام',
-      two: 'يومين',
-      one: 'يوم واحد',
-      zero: '$count أيام',
+      other: '$count jours',
+      one: '$count jour',
     );
     return '$_temp0';
   }
@@ -243,12 +188,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count أسبوع',
-      many: '$count أسبوعاً',
-      few: '$count أسابيع',
-      two: 'أسبوعان',
-      one: 'أسبوع واحد',
-      zero: '$count أسابيع',
+      other: '$count semaines',
+      one: '$count semaine',
     );
     return '$_temp0';
   }
@@ -258,12 +199,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count مرة',
-      many: '$count مرة',
-      few: '$count مرات',
-      two: 'مرتين',
-      one: 'مرة واحدة',
-      zero: '$count مرات',
+      other: '$count fois',
+      one: '$count fois',
     );
     return '$_temp0';
   }
@@ -273,12 +210,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count مهمة',
-      many: '$count مهمة',
-      few: '$count مهام',
-      two: 'مهمتان',
-      one: 'مهمة واحدة',
-      zero: '$count مهام',
+      other: '$count tâches',
+      one: '$count tâche',
     );
     return '$_temp0';
   }
@@ -288,12 +221,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count مهمة كتابة',
-      many: '$count مهمة كتابة',
-      few: '$count مهام كتابة',
-      two: 'مهمتا كتابة',
-      one: 'مهمة كتابة واحدة',
-      zero: '$count مهام كتابة',
+      other: '$count tâches d’écriture',
+      one: '$count tâche d’écriture',
     );
     return '$_temp0';
   }
@@ -303,12 +232,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count امتحان جاهز',
-      many: '$count امتحاناً جاهزاً',
-      few: '$count امتحانات جاهزة',
-      two: 'امتحانين جاهزين',
-      one: 'امتحان جاهز واحد',
-      zero: '$count امتحانات جاهزة',
+      other: '$count examens disponibles',
+      one: '$count examen disponible',
     );
     return '$_temp0';
   }
@@ -318,12 +243,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count يوم متتالٍ',
-      many: '$count يوماً متتالياً',
-      few: '$count أيام متتالية',
-      two: 'يومين متتاليين',
-      one: 'يوم متتالٍ واحد',
-      zero: '$count أيام متتالية',
+      other: '$count jours d’affilée',
+      one: '$count jour d’affilée',
     );
     return '$_temp0';
   }
@@ -333,12 +254,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'يوم متتالٍ',
-      many: 'يوماً متتالياً',
-      few: 'أيام متتالية',
-      two: 'يومان متتاليان',
-      one: 'يوم متتالٍ',
-      zero: 'أيام متتالية',
+      other: 'jours d’affilée',
+      one: 'jour d’affilée',
     );
     return '$_temp0';
   }
@@ -348,475 +265,470 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count إجابة صحيحة',
-      many: '$count إجابة صحيحة',
-      few: '$count إجابات صحيحة',
-      two: 'إجابتان صحيحتان',
-      one: 'إجابة صحيحة واحدة',
-      zero: '$count إجابات صحيحة',
+      other: '$count bonnes réponses',
+      one: '$count bonne réponse',
     );
     return '$_temp0';
   }
 
   @override
-  String get navHome => 'الرئيسية';
+  String get navHome => 'Accueil';
 
   @override
-  String get navLearn => 'تعلّم';
+  String get navLearn => 'Apprendre';
 
   @override
-  String get navExams => 'امتحانات';
+  String get navExams => 'Examens';
 
   @override
-  String get navProfile => 'حسابي';
+  String get navProfile => 'Mon compte';
 
   @override
-  String get homeLevelMapTitle => 'خريطة المستويات';
+  String get homeLevelMapTitle => 'Carte des niveaux';
 
   @override
-  String get homeLevelMapSubtitle => 'من الصفر حتى C1، خطوة بخطوة';
+  String get homeLevelMapSubtitle => 'De zéro jusqu’au C1, pas à pas';
 
   @override
-  String get speakFailed => 'تعذّر تشغيل الصوت على هذا الهاتف.';
+  String get speakFailed => 'Impossible de lire le son sur ce téléphone.';
 
   @override
-  String get speakListen => 'استمع';
+  String get speakListen => 'Écouter';
 
   @override
-  String get locked => 'مقفل';
+  String get locked => 'Verrouillé';
 
   @override
   String get levelUnlocksAfterPrevious =>
-      'يُفتح بعد النجاح في امتحانات المستوى السابق';
+      'Se débloque après la réussite aux examens du niveau précédent';
 
   @override
-  String get aboutTitle => 'حول التطبيق';
+  String get aboutTitle => 'À propos';
 
   @override
-  String get aboutOpen => 'عرض';
+  String get aboutOpen => 'Voir';
 
   @override
-  String get aboutDescription =>
-      'تعلّم اللغة الألمانية من المستوى A0 إلى C1، للناطقين بالعربية.';
+  String get aboutDescription => 'Apprends l’allemand du niveau A0 au C1.';
 
   @override
-  String get aboutImagesTitle => 'الصور والتراخيص';
+  String get aboutImagesTitle => 'Images et licences';
 
   @override
   String get aboutFluentEmojiCredit =>
-      'صور المفردات: Fluent Emoji © Microsoft Corporation، بترخيص MIT.';
+      'Images du vocabulaire : Fluent Emoji © Microsoft Corporation, sous licence MIT.';
 
   @override
-  String get aboutLicenses => 'نصوص التراخيص';
+  String get aboutLicenses => 'Textes des licences';
 
   @override
-  String get continueTitle => 'تابع من حيث توقّفت';
+  String get continueTitle => 'Reprendre là où tu t’es arrêté';
 
   @override
   String get continueExamReady =>
-      'أكملت كل دروس المستوى. الامتحان الشامل التالي جاهز:';
+      'Tu as terminé toutes les leçons du niveau. Le prochain examen de niveau est prêt :';
 
   @override
-  String get continueStartExam => 'ابدأ الامتحان';
+  String get continueStartExam => 'Commencer l’examen';
 
   @override
   String get continueAllDone =>
-      'أحسنت! أكملت جميع الدروس المتاحة، وستُضاف دروس جديدة قريباً.';
+      'Bravo ! Tu as terminé toutes les leçons disponibles. De nouvelles leçons arrivent bientôt.';
 
   @override
-  String get continueReview => 'مراجعة قبل الامتحان الشامل';
+  String get continueReview => 'Révision avant l’examen de niveau';
 
   @override
   String continueLesson(int number, String title) {
-    return 'الدرس $number: $title';
+    return 'Leçon $number : $title';
   }
 
   @override
   String continueProgress(int done, String total) {
-    return 'أكملت $done من $total';
+    return '$done sur $total terminées';
   }
 
   @override
-  String get continueAction => 'تابع';
+  String get continueAction => 'Continuer';
 
   @override
   String get continueTomorrow =>
-      'أكملت درسين جديدين اليوم، وهو الحدّ اليومي. هذا الدرس يُفتح غداً؛ راجع كلماتك في «تعلّم» حتى ذلك الحين.';
+      'Tu as terminé deux nouvelles leçons aujourd’hui, c’est la limite quotidienne. Cette leçon se débloque demain ; d’ici là, révise tes mots dans « Apprendre ».';
 
   @override
   String get speechNoPermission =>
-      'لم تسمح باستعمال الميكروفون. افتح إعدادات الهاتف، ثم التطبيقات، ثم هذا التطبيق، ثم الأذونات، واسمح بالميكروفون، ثم حاول مرّة أخرى.';
+      'Tu n’as pas autorisé le micro. Ouvre les réglages du téléphone, puis Applications, puis cette application, puis Autorisations, autorise le micro et réessaie.';
 
   @override
   String speechNoService(String google, String play) {
-    return 'لا توجد على هذا الهاتف خدمة للتعرّف على الكلام. ثبّت تطبيق $google أو حدّثه من متجر $play، ثم حاول مرّة أخرى.';
+    return 'Ce téléphone n’a pas de service de reconnaissance vocale. Installe ou mets à jour l’application $google depuis le $play, puis réessaie.';
   }
 
   @override
   String speechNoGerman(String google, String deutsch) {
-    return 'اللغة الألمانية غير مثبّتة في خدمة التعرّف على الكلام. افتح إعدادات تطبيق $google، ثم الصوت، وأضف اللغة الألمانية ($deutsch)، ثم حاول مرّة أخرى.';
+    return 'L’allemand n’est pas installé dans le service de reconnaissance vocale. Ouvre les réglages de l’application $google, puis Voix, ajoute l’allemand ($deutsch) et réessaie.';
   }
 
   @override
   String speechServiceNoResponse(String google) {
-    return 'خدمة التعرّف على الكلام لا تستجيب على هذا الهاتف. تأكّد من أنّ تطبيق $google مثبّت ومحدّث، ومن اتصالك بالإنترنت، ثم حاول مرّة أخرى.';
+    return 'Le service de reconnaissance vocale ne répond pas sur ce téléphone. Vérifie que l’application $google est installée et à jour, et que tu es connecté à Internet, puis réessaie.';
   }
 
   @override
   String speechNoSound(String wait) {
-    return 'لم يصل أي صوت خلال $wait. تكلّم بصوت واضح قريباً من الميكروفون، وتأكّد من اتصالك بالإنترنت، ثم حاول مرّة أخرى.';
+    return 'Aucun son n’est arrivé en $wait. Parle clairement, près du micro, vérifie ta connexion Internet et réessaie.';
   }
 
   @override
-  String get speechRetry => 'حاول مرّة أخرى';
+  String get speechRetry => 'Réessayer';
 
   @override
   String countSecondsOblique(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count ثانية',
-      many: '$count ثانية',
-      few: '$count ثوانٍ',
-      two: 'ثانيتين',
-      one: 'ثانية واحدة',
-      zero: '$count ثوانٍ',
+      other: '$count secondes',
+      one: '$count seconde',
     );
     return '$_temp0';
   }
 
   @override
-  String get back => 'رجوع';
+  String get back => 'Retour';
 
   @override
-  String get save => 'حفظ';
+  String get save => 'Enregistrer';
 
   @override
-  String get next => 'التالي';
+  String get next => 'Suivant';
 
   @override
   String stepOf(int step, int total) {
-    return '$step من $total';
+    return '$step sur $total';
   }
 
   @override
-  String get listSeparator => '، ';
+  String get listSeparator => ', ';
 
   @override
-  String get goalStudy => 'الدراسة';
+  String get goalStudy => 'Les études';
 
   @override
-  String get goalWork => 'العمل';
+  String get goalWork => 'Le travail';
 
   @override
-  String get goalExam => 'امتحان لغة';
+  String get goalExam => 'Un examen de langue';
 
   @override
-  String get goalTravel => 'السفر';
+  String get goalTravel => 'Les voyages';
 
   @override
-  String get goalLearning => 'التعلّم فقط';
+  String get goalLearning => 'Juste pour apprendre';
 
   @override
   String goalStudyIn(String country) {
-    return 'الدراسة في $country';
+    return 'Étudier en $country';
   }
 
   @override
   String goalExamFormat(String format) {
-    return 'امتحان $format';
+    return 'Examen $format';
   }
 
   @override
-  String get countryGermany => 'ألمانيا';
+  String get countryGermany => 'Allemagne';
 
   @override
-  String get countryAustria => 'النمسا';
+  String get countryAustria => 'Autriche';
 
   @override
-  String get countrySwitzerland => 'سويسرا';
+  String get countrySwitzerland => 'Suisse';
 
   @override
-  String get weekdayMonday => 'الاثنين';
+  String get weekdayMonday => 'lundi';
 
   @override
-  String get weekdayTuesday => 'الثلاثاء';
+  String get weekdayTuesday => 'mardi';
 
   @override
-  String get weekdayWednesday => 'الأربعاء';
+  String get weekdayWednesday => 'mercredi';
 
   @override
-  String get weekdayThursday => 'الخميس';
+  String get weekdayThursday => 'jeudi';
 
   @override
-  String get weekdayFriday => 'الجمعة';
+  String get weekdayFriday => 'vendredi';
 
   @override
-  String get weekdaySaturday => 'السبت';
+  String get weekdaySaturday => 'samedi';
 
   @override
-  String get weekdaySunday => 'الأحد';
+  String get weekdaySunday => 'dimanche';
 
   @override
-  String get planTitle => 'أهدافي ووقتي';
+  String get planTitle => 'Mes objectifs et mon temps';
 
   @override
-  String get planEmpty => 'لم تحدّد أهدافك بعد.';
+  String get planEmpty => 'Tu n’as pas encore défini tes objectifs.';
 
   @override
   String planGoalLine(String goal) {
-    return 'الهدف: $goal';
+    return 'Objectif : $goal';
   }
 
   @override
   String planMinutesLine(String minutes) {
-    return 'كل يوم: $minutes';
+    return 'Chaque jour : $minutes';
   }
 
   @override
   String planDaysLine(String days) {
-    return 'الأيام: $days';
+    return 'Jours : $days';
   }
 
   @override
   String planTimeLine(String time) {
-    return 'الوقت: $time';
+    return 'Heure : $time';
   }
 
   @override
-  String get planEdit => 'تعديل';
+  String get planEdit => 'Modifier';
 
   @override
-  String get onboardingTitle => 'مرحباً';
+  String get onboardingTitle => 'Bienvenue';
 
   @override
   String onboardingStep(int step, int total) {
-    return 'الخطوة $step من $total';
+    return 'Étape $step sur $total';
   }
 
   @override
-  String get placementTestName => 'اختبار تحديد المستوى';
+  String get placementTestName => 'Test de niveau';
 
   @override
   String onboardingStartA0(String level) {
-    return 'أبدأ من الصفر ($level)';
+    return 'Je commence à zéro ($level)';
   }
 
   @override
-  String get onboardingWelcomeTitle => 'أهلاً بك في Deutsch Master!';
+  String get onboardingWelcomeTitle => 'Bienvenue sur Deutsch Master !';
 
   @override
   String onboardingWelcomeBody(String level) {
-    return 'تتعلّم الألمانية هنا خطوة بخطوة، من الصفر حتى $level: دروس قصيرة، ومفردات بالصوت، ونصوص للقراءة، وامتحانات.';
+    return 'Ici, tu apprends l’allemand pas à pas, de zéro jusqu’au $level : des leçons courtes, du vocabulaire avec le son, des textes à lire et des examens.';
   }
 
   @override
-  String get onboardingWelcomeNote => 'أجب عن أسئلة قليلة حتى نجهّز لك خطّتك.';
+  String get onboardingWelcomeNote =>
+      'Réponds à quelques questions pour que nous préparions ton plan.';
 
   @override
-  String get onboardingGoalQuestion => 'لماذا تتعلّم الألمانية؟';
+  String get onboardingGoalQuestion => 'Pourquoi apprends-tu l’allemand ?';
 
   @override
-  String get onboardingMinutesQuestion => 'كم دقيقة تريد أن تتعلّم كل يوم؟';
+  String get onboardingMinutesQuestion =>
+      'Combien de minutes veux-tu apprendre chaque jour ?';
 
   @override
-  String get minutesLight => 'خفيف';
+  String get minutesLight => 'Léger';
 
   @override
-  String get minutesMedium => 'متوسّط';
+  String get minutesMedium => 'Moyen';
 
   @override
-  String get minutesSerious => 'جادّ';
+  String get minutesSerious => 'Sérieux';
 
   @override
-  String get minutesIntense => 'مكثّف';
+  String get minutesIntense => 'Intensif';
 
   @override
-  String get onboardingScheduleQuestion => 'متى تتعلّم؟';
+  String get onboardingScheduleQuestion => 'Quand apprends-tu ?';
 
   @override
   String get onboardingScheduleNote =>
-      'اختر أيام الدراسة ووقتها. نذكّرك في هذه الأيام وهذا الوقت.';
+      'Choisis tes jours et ton heure d’étude. Nous te le rappellerons ces jours-là, à cette heure-là.';
 
   @override
-  String get onboardingPickDay => 'اختر يوماً واحداً على الأقل.';
+  String get onboardingPickDay => 'Choisis au moins un jour.';
 
   @override
-  String get onboardingStudyTime => 'وقت الدراسة';
+  String get onboardingStudyTime => 'Heure d’étude';
 
   @override
-  String get onboardingStartQuestion => 'من أين تبدأ؟';
+  String get onboardingStartQuestion => 'Par où commencer ?';
 
   @override
   String onboardingStartBody(String questions, String minutes) {
-    return 'إذا كنت تعرف شيئاً من الألمانية، فاختبار تحديد المستوى ($questions، نحو $minutes) يقترح عليك المستوى المناسب. وإذا كنت مبتدئاً، فابدأ من الصفر.';
+    return 'Si tu connais déjà un peu d’allemand, le test de niveau ($questions, environ $minutes) te propose le niveau qui te convient. Si tu débutes, commence à zéro.';
   }
 
   @override
   String get onboardingStartNote =>
-      'يمكنك تغيير أهدافك ووقتك لاحقاً من «حسابي».';
+      'Tu pourras changer tes objectifs et ton temps plus tard dans « Mon compte ».';
 
   @override
-  String get skillGrammar => 'القواعد';
+  String get skillGrammar => 'Grammaire';
 
   @override
-  String get skillVocabulary => 'المفردات';
+  String get skillVocabulary => 'Vocabulaire';
 
   @override
-  String get skillReading => 'القراءة';
+  String get skillReading => 'Lecture';
 
   @override
-  String get skillListening => 'الاستماع';
+  String get skillListening => 'Écoute';
 
   @override
-  String get badgeFirstLessonTitle => 'أول درس';
+  String get badgeFirstLessonTitle => 'Première leçon';
 
   @override
-  String get badgeFirstLessonDescription => 'أكملت أول درس.';
+  String get badgeFirstLessonDescription => 'Tu as terminé ta première leçon.';
 
   @override
-  String get badgeStreak7Title => 'أسبوع متواصل';
+  String get badgeStreak7Title => 'Une semaine d’affilée';
 
   @override
-  String get badgeStreak7Description => 'تعلّمت 7 أيام متتالية.';
+  String get badgeStreak7Description => 'Tu as appris 7 jours d’affilée.';
 
   @override
-  String get badgeStreak30Title => 'شهر متواصل';
+  String get badgeStreak30Title => 'Un mois d’affilée';
 
   @override
-  String get badgeStreak30Description => 'تعلّمت 30 يوماً متتالية.';
+  String get badgeStreak30Description => 'Tu as appris 30 jours d’affilée.';
 
   @override
-  String get badgeWords100Title => '100 كلمة';
+  String get badgeWords100Title => '100 mots';
 
   @override
-  String get badgeWords100Description => 'تعلّمت 100 كلمة.';
+  String get badgeWords100Description => 'Tu as appris 100 mots.';
 
   @override
-  String get badgeWords500Title => '500 كلمة';
+  String get badgeWords500Title => '500 mots';
 
   @override
-  String get badgeWords500Description => 'تعلّمت 500 كلمة.';
+  String get badgeWords500Description => 'Tu as appris 500 mots.';
 
   @override
-  String get badgeFirstReadingTitle => 'أول نص';
+  String get badgeFirstReadingTitle => 'Premier texte';
 
   @override
-  String get badgeFirstReadingDescription => 'قرأت أول نص ونجحت فيه.';
+  String get badgeFirstReadingDescription =>
+      'Tu as lu et réussi ton premier texte.';
 
   @override
   String badgeLevelTitle(String level) {
-    return 'مستوى $level';
+    return 'Niveau $level';
   }
 
   @override
   String badgeLevelDescription(String level) {
-    return 'نجحت في مستوى $level.';
+    return 'Tu as réussi le niveau $level.';
   }
 
   @override
-  String get reminderStudyTitle => 'حان وقت الألمانية';
+  String get reminderStudyTitle => 'C’est l’heure de l’allemand';
 
   @override
-  String get reminderLaterTitle => 'لم تتعلّم اليوم بعد';
+  String get reminderLaterTitle => 'Tu n’as pas encore appris aujourd’hui';
 
   @override
   String reminderLaterBody(String waiting) {
-    return 'ما زال هناك وقت. $waiting';
+    return 'Il est encore temps. $waiting';
   }
 
   @override
-  String get reminderStreakTitle => 'سلسلتك في خطر';
+  String get reminderStreakTitle => 'Ta série est en danger';
 
   @override
   String reminderStreakBody(String days, String waiting) {
-    return 'تعلّمت $days. $waiting حتى لا تنقطع السلسلة.';
+    return 'Tu as appris $days. $waiting pour ne pas casser ta série.';
   }
 
   @override
-  String get reminderChannelName => 'تذكيرات الدراسة';
+  String get reminderChannelName => 'Rappels d’étude';
 
   @override
   String get reminderChannelDescription =>
-      'تذكير في وقت الدراسة وحين تقترب السلسلة من الانقطاع';
+      'Un rappel à l’heure d’étude et quand ta série risque de s’arrêter';
 
   @override
   String waitingLesson(String lesson) {
-    return 'ينتظرك درس «$lesson».';
+    return 'La leçon « $lesson » t’attend.';
   }
 
   @override
   String waitingCards(String cards) {
-    return 'لديك $cards للمراجعة.';
+    return 'Tu as $cards à réviser.';
   }
 
   @override
   String waitingMistakes(String questions) {
-    return 'في دفتر الأخطاء $questions للمراجعة.';
+    return 'Ton carnet d’erreurs contient $questions à revoir.';
   }
 
   @override
-  String get waitingAnything => 'راجع كلماتك أو اقرأ نصاً.';
+  String get waitingAnything => 'Révise tes mots ou lis un texte.';
 
   @override
-  String get streakStart => 'ابدأ سلسلتك اليوم';
+  String get streakStart => 'Commence ta série aujourd’hui';
 
   @override
-  String get streakKeep => 'تعلّم اليوم حتى لا تنقطع';
+  String get streakKeep => 'Apprends aujourd’hui pour ne pas la casser';
 
   @override
   String xpToday(int cap, int total) {
-    return 'نقاط XP اليوم من $cap\nالمجموع: $total';
+    return 'Points XP aujourd’hui sur $cap\nTotal : $total';
   }
 
   @override
-  String get weeklyTitle => 'تقرير الجمعة';
+  String get weeklyTitle => 'Bilan du vendredi';
 
   @override
   String weeklyRange(String from, String to) {
-    return 'من $from إلى $to';
+    return 'Du $from au $to';
   }
 
   @override
-  String get weeklyEmpty => 'لا يوجد نشاط في هذا الأسبوع. ابدأ اليوم!';
+  String get weeklyEmpty =>
+      'Aucune activité cette semaine. Commence aujourd’hui !';
 
   @override
-  String get weeklyLessons => 'الدروس المكتملة';
+  String get weeklyLessons => 'Leçons terminées';
 
   @override
-  String get weeklyWords => 'الكلمات الجديدة';
+  String get weeklyWords => 'Nouveaux mots';
 
   @override
-  String get weeklyXp => 'نقاط XP';
+  String get weeklyXp => 'Points XP';
 
   @override
-  String get weeklyActiveDays => 'أيام التعلّم';
+  String get weeklyActiveDays => 'Jours d’apprentissage';
 
   @override
   String weeklyActiveDaysValue(int days, int total) {
-    return '$days من $total';
+    return '$days sur $total';
   }
 
   @override
   String weeklyWeakest(String skill, int percent) {
-    return 'أضعف مهارة: $skill ($percent%)';
+    return 'Compétence la plus faible : $skill ($percent %)';
   }
 
   @override
-  String get suggestGrammar => 'تدرّب على أخطاء القواعد';
+  String get suggestGrammar => 'Travaille tes erreurs de grammaire';
 
   @override
-  String get suggestVocabulary => 'راجع بطاقات الكلمات';
+  String get suggestVocabulary => 'Révise les cartes de mots';
 
   @override
-  String get suggestReading => 'اقرأ نصاً';
+  String get suggestReading => 'Lis un texte';
 
   @override
-  String get suggestListening => 'تدرّب على الاستماع في دفتر الأخطاء';
+  String get suggestListening => 'Entraîne ton écoute dans le carnet d’erreurs';
 
   @override
   String badgesTitle(int earned, int total) {
-    return 'الشارات ($earned من $total)';
+    return 'Badges ($earned sur $total)';
   }
 
   @override
@@ -825,528 +737,537 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String get mistakesTitle => 'دفتر الأخطاء';
+  String get mistakesTitle => 'Carnet d’erreurs';
 
   @override
-  String get mistakesNone => 'لا توجد أخطاء الآن';
+  String get mistakesNone => 'Aucune erreur pour l’instant';
 
   @override
   String mistakesToReview(String questions) {
-    return '$questions للمراجعة';
+    return '$questions à revoir';
   }
 
   @override
   String get mistakesEmpty =>
-      'لا توجد أخطاء الآن. كل سؤال تخطئ فيه يُسجَّل هنا حتى تجيب عنه إجابة صحيحة في يومين مختلفين.';
+      'Aucune erreur pour l’instant. Chaque question ratée est notée ici jusqu’à ce que tu y répondes correctement deux jours différents.';
 
   @override
   String get mistakesRule =>
-      'كل سؤال يخرج من الدفتر بعد إجابتين صحيحتين في يومين مختلفين.';
+      'Une question sort du carnet après deux bonnes réponses, deux jours différents.';
 
   @override
   String mistakesPractice(int count) {
-    return 'تدرّب على الأخطاء ($count)';
+    return 'Travailler mes erreurs ($count)';
   }
 
   @override
-  String get lessonFallback => 'درس';
+  String get lessonFallback => 'Leçon';
 
   @override
   String mistakesLessonLine(String questions, int leaving) {
-    return '$questions · $leaving في الطريق للخروج';
+    return '$questions · $leaving bientôt sorties';
   }
 
   @override
-  String get mistakesPracticeTitle => 'تمارين الأخطاء';
+  String get mistakesPracticeTitle => 'Exercices sur mes erreurs';
 
   @override
-  String get finished => 'انتهيت';
+  String get finished => 'J’ai fini';
 
   @override
-  String get mistakesBack => 'رجوع إلى الدفتر';
+  String get mistakesBack => 'Retour au carnet';
 
   @override
   String mistakesSummary(int correct, int total) {
-    return 'أجبت إجابة صحيحة عن $correct من $total.';
+    return 'Tu as bien répondu à $correct sur $total.';
   }
 
   @override
   String get mistakesCleared =>
-      'الأسئلة التي أجبت عنها صحيحاً في يومين مختلفين خرجت من الدفتر.';
+      'Les questions réussies deux jours différents sont sorties du carnet.';
 
   @override
   String questionOf(int number, int total) {
-    return 'سؤال $number من $total';
+    return 'Question $number sur $total';
   }
 
   @override
   String levelCounts(int lessons, int totalLessons, int exams, int totalExams) {
-    return 'الدروس $lessons/$totalLessons · الامتحانات $exams/$totalExams';
+    return 'Leçons $lessons/$totalLessons · Examens $exams/$totalExams';
   }
 
   @override
-  String get lessonClose => 'إغلاق الدرس';
+  String get lessonClose => 'Fermer la leçon';
 
   @override
   String lessonNumber(int number) {
-    return 'الدرس $number';
+    return 'Leçon $number';
   }
 
   @override
   String get lessonReviewBanner =>
-      'مراجعة قبل الامتحان الشامل: أعد الشرح والتمارين واختبار القواعد، ثم كلمات الدرس واختبارها.';
+      'Révision avant l’examen de niveau : refais l’explication, les exercices et le test de grammaire, puis les mots de la leçon et leur test.';
 
   @override
-  String get lessonDoneBanner => 'اكتمل الدرس. يمكنك إعادة أي مرحلة للمراجعة.';
+  String get lessonDoneBanner =>
+      'Leçon terminée. Tu peux refaire n’importe quelle étape pour réviser.';
 
   @override
-  String get lessonNext => 'الدرس التالي';
+  String get lessonNext => 'Leçon suivante';
 
   @override
   String get lessonNextTomorrow =>
-      'أكملت درسين جديدين اليوم. الدرس التالي يُفتح غداً، وحتى ذلك الحين راجع كلماتك.';
+      'Tu as terminé deux nouvelles leçons aujourd’hui. La leçon suivante se débloque demain ; d’ici là, révise tes mots.';
 
   @override
-  String get quizAfterGrammar => 'يُفتح بعد النجاح في اختبار القواعد';
+  String get quizAfterGrammar =>
+      'Se débloque après la réussite au test de grammaire';
 
   @override
-  String get quizPassed => 'ناجح';
+  String get quizPassed => 'Réussi';
 
   @override
   String quizPassedBest(int percent) {
-    return 'ناجح · أحسن نتيجة $percent%';
+    return 'Réussi · meilleur score $percent %';
   }
 
   @override
   String attemptsLeft(int left, int total) {
-    return 'المحاولات المتبقية: $left من $total';
+    return 'Essais restants : $left sur $total';
   }
 
   @override
   String quizSupportFirst(int left, int total) {
-    return 'المحاولات المتبقية: $left من $total · أكمل تمارين الدعم أولاً';
+    return 'Essais restants : $left sur $total · termine d’abord les exercices de soutien';
   }
 
   @override
-  String get quizAfterGrammarStudy => 'يُفتح بعد الشرح والتمارين';
+  String get quizAfterGrammarStudy =>
+      'Se débloque après l’explication et les exercices';
 
   @override
-  String get quizAfterVocabularyStudy => 'يُفتح بعد كلمات الدرس وتمارينها';
+  String get quizAfterVocabularyStudy =>
+      'Se débloque après les mots de la leçon et leurs exercices';
 
   @override
   String quizInfo(String questions, int percent, int left, int total) {
-    return '$questions · النجاح بـ $percent% · المحاولات المتبقية: $left من $total';
+    return '$questions · réussite à $percent % · essais restants : $left sur $total';
   }
 
   @override
-  String get lessonPartGrammar => '1. القواعد';
+  String get lessonPartGrammar => '1. Grammaire';
 
   @override
   String lessonPartVocabulary(String words) {
-    return '2. المفردات ($words)';
+    return '2. Vocabulaire ($words)';
   }
 
   @override
   String restudyGrammar(String attempts) {
-    return 'استنفدت المحاولات الثلاث. أعد الشرح والتمارين لتحصل على $attempts جديدة.';
+    return 'Tu as utilisé tes trois essais. Refais l’explication et les exercices pour obtenir $attempts de plus.';
   }
 
   @override
   String restudyVocabulary(String attempts) {
-    return 'استنفدت المحاولات الثلاث. أعد كلمات الدرس لتحصل على $attempts جديدة.';
+    return 'Tu as utilisé tes trois essais. Refais les mots de la leçon pour obtenir $attempts de plus.';
   }
 
   @override
-  String get stageGrammarStudy => 'الشرح والتمارين';
+  String get stageGrammarStudy => 'Explication et exercices';
 
   @override
-  String get stageVocabularyStudy => 'كلمات الدرس وتمارينها';
+  String get stageVocabularyStudy => 'Mots de la leçon et exercices';
 
   @override
   String stageGrammarStudyInfo(String exercises) {
-    return 'شرح وأمثلة، ثم $exercises مع التفسير بعد كل إجابة';
+    return 'Explication et exemples, puis $exercises avec une correction après chaque réponse';
   }
 
   @override
   String get stageVocabularyStudyInfo =>
-      'الكلمات بالصوت والمثال، ثم تمارين مع التفسير';
+      'Les mots avec le son et un exemple, puis des exercices corrigés';
 
   @override
-  String get stageSupport => 'تمارين الدعم';
+  String get stageSupport => 'Exercices de soutien';
 
   @override
-  String get stageSupportInfo => 'على ما أخطأت فيه، قبل المحاولة التالية';
+  String get stageSupportInfo =>
+      'Sur ce que tu as raté, avant le prochain essai';
 
   @override
-  String get grammarQuiz => 'اختبار القواعد';
+  String get grammarQuiz => 'Test de grammaire';
 
   @override
-  String get vocabularyQuiz => 'اختبار المفردات';
+  String get vocabularyQuiz => 'Test de vocabulaire';
 
   @override
-  String get close => 'إغلاق';
+  String get close => 'Fermer';
 
   @override
   String quizHeader(String title, int number, int total) {
-    return '$title · سؤال $number من $total';
+    return '$title · question $number sur $total';
   }
 
   @override
-  String get quizStart => 'ابدأ الاختبار';
+  String get quizStart => 'Commencer le test';
 
   @override
   String quizIntro(String questions, int percent, int needed, int total) {
-    return '$questions بدون تفسير أثناء الاختبار.\nتحتاج إلى $percent% على الأقل ($needed من $total).';
+    return '$questions, sans correction pendant le test.\nIl te faut au moins $percent % ($needed sur $total).';
   }
 
   @override
-  String get backToLesson => 'رجوع إلى الدرس';
+  String get backToLesson => 'Retour à la leçon';
 
   @override
-  String get quizLessonDone => 'أحسنت! اكتمل الدرس.';
+  String get quizLessonDone => 'Bravo ! Leçon terminée.';
 
   @override
   String get quizGrammarPassed =>
-      'أحسنت! نجحت في القواعد. انتقل الآن إلى مفردات الدرس.';
+      'Bravo ! Tu as réussi la grammaire. Passe maintenant au vocabulaire de la leçon.';
 
   @override
-  String get quizVocabularyPassed => 'أحسنت! نجحت في المفردات.';
+  String get quizVocabularyPassed => 'Bravo ! Tu as réussi le vocabulaire.';
 
   @override
   String quizFailedSupport(int percent, int left, String attempts) {
-    return 'تحتاج إلى $percent% على الأقل. بقيت لك $left من $attempts. قبل المحاولة التالية، أكمل تمارين الدعم على ما أخطأت فيه.';
+    return 'Il te faut au moins $percent %. Il te reste $left sur $attempts. Avant le prochain essai, fais les exercices de soutien sur ce que tu as raté.';
   }
 
   @override
   String quizRestudyGrammar(String attempts) {
-    return 'استنفدت المحاولات الثلاث. أعد الشرح والتمارين، وستحصل على $attempts جديدة.';
+    return 'Tu as utilisé tes trois essais. Refais l’explication et les exercices, et tu obtiendras $attempts de plus.';
   }
 
   @override
   String quizRestudyVocabulary(String attempts) {
-    return 'استنفدت المحاولات الثلاث. أعد كلمات الدرس وتمارينها، وستحصل على $attempts جديدة.';
+    return 'Tu as utilisé tes trois essais. Refais les mots de la leçon et leurs exercices, et tu obtiendras $attempts de plus.';
   }
 
   @override
-  String get quizRedoLesson => 'أعد الدرس';
+  String get quizRedoLesson => 'Refaire la leçon';
 
   @override
-  String get quizRedoWords => 'أعد كلمات الدرس';
+  String get quizRedoWords => 'Refaire les mots de la leçon';
 
   @override
-  String get result => 'النتيجة';
+  String get result => 'Résultat';
 
   @override
   String correctOf(String correct, int total) {
-    return '$correct من $total';
+    return '$correct sur $total';
   }
 
   @override
   String get quizDailyLimit =>
-      'أكملت درسين جديدين اليوم، وهو الحدّ اليومي. الدرس التالي يُفتح غداً.';
+      'Tu as terminé deux nouvelles leçons aujourd’hui, c’est la limite quotidienne. La leçon suivante se débloque demain.';
 
   @override
   String exerciseOf(int number, int total) {
-    return 'تمرين · $number من $total';
+    return 'Exercice · $number sur $total';
   }
 
   @override
-  String get studyFinishGrammar => 'انتهيت من الشرح والتمارين';
+  String get studyFinishGrammar => 'J’ai fini l’explication et les exercices';
 
   @override
-  String get studyFinishVocabulary => 'انتهيت من كلمات الدرس';
+  String get studyFinishVocabulary => 'J’ai fini les mots de la leçon';
 
   @override
   String get supportIntroGrammar =>
-      'قبل المحاولة التالية، تدرّب على النقاط التي أخطأت فيها. بعد كل إجابة ستجد شرح القاعدة.';
+      'Avant le prochain essai, entraîne-toi sur les points que tu as ratés. Après chaque réponse, tu verras l’explication de la règle.';
 
   @override
   String get supportIntroVocabulary =>
-      'قبل المحاولة التالية، تدرّب على الكلمات التي أخطأت فيها. بعد كل إجابة ستجد المعنى والقاعدة.';
+      'Avant le prochain essai, entraîne-toi sur les mots que tu as ratés. Après chaque réponse, tu verras le sens et la règle.';
 
   @override
   String supportOf(int number, int total) {
-    return 'دعم · $number من $total';
+    return 'Soutien · $number sur $total';
   }
 
   @override
-  String get supportFinish => 'انتهيت من تمارين الدعم';
+  String get supportFinish => 'J’ai fini les exercices de soutien';
 
   @override
   String explanationOf(int number, int total) {
-    return 'الشرح · $number من $total';
+    return 'Explication · $number sur $total';
   }
 
   @override
-  String get examples => 'أمثلة';
+  String get examples => 'Exemples';
 
   @override
-  String get startExercises => 'ابدأ التمارين';
+  String get startExercises => 'Commencer les exercices';
 
   @override
   String lessonWords(String words) {
-    return 'كلمات الدرس · $words';
+    return 'Mots de la leçon · $words';
   }
 
   @override
-  String get start => 'ابدأ';
+  String get start => 'Commencer';
 
   @override
-  String get examplesIntro => 'اقرأ كل جملة بالألمانية، ثم انظر إلى ترجمتها.';
+  String get examplesIntro =>
+      'Lis chaque phrase en allemand, puis regarde sa traduction.';
 
   @override
   String get wordsIntro =>
-      'استمع إلى كل كلمة واقرأ معناها ومثالها. احفظ الأسماء مع أداتها وجمعها.';
+      'Écoute chaque mot, lis son sens et son exemple. Retiens les noms avec leur article et leur pluriel.';
 
   @override
   String wordPlural(String plural) {
-    return 'الجمع: $plural';
+    return 'Pluriel : $plural';
   }
 
   @override
-  String get wordNoPlural => 'لا يُجمع عادةً';
+  String get wordNoPlural => 'Généralement pas de pluriel';
 
   @override
-  String get pronunciationPractice => 'تدرّب على النطق';
+  String get pronunciationPractice => 'S’entraîner à la prononciation';
 
   @override
   String pronunciationHint(String hint) {
-    return 'النطق: $hint';
+    return 'Prononciation : $hint';
   }
 
   @override
-  String get check => 'تحقّق';
+  String get check => 'Vérifier';
 
   @override
-  String get typeHere => 'اكتب هنا';
+  String get typeHere => 'Écris ici';
 
   @override
   String umlautHint(String letters, String replacements) {
-    return 'يمكنك كتابة $letters هكذا: $replacements';
+    return 'Tu peux écrire $letters comme ceci : $replacements';
   }
 
   @override
-  String get fillBlankPrompt => 'أكمل الفراغ:';
+  String get fillBlankPrompt => 'Complète le trou :';
 
   @override
-  String get wordOrderPrompt => 'رتّب الكلمات لتكوين الجملة:';
+  String get wordOrderPrompt =>
+      'Remets les mots dans l’ordre pour former la phrase :';
 
   @override
-  String get answerCorrect => 'إجابة صحيحة، أحسنت!';
+  String get answerCorrect => 'Bonne réponse, bravo !';
 
   @override
-  String get answerWrong => 'إجابة خاطئة';
+  String get answerWrong => 'Mauvaise réponse';
 
   @override
-  String get yourAnswer => 'إجابتك:';
+  String get yourAnswer => 'Ta réponse :';
 
   @override
-  String get correctAnswer => 'الإجابة الصحيحة:';
+  String get correctAnswer => 'La bonne réponse :';
 
   @override
-  String get why => 'لماذا؟';
+  String get why => 'Pourquoi ?';
 
   @override
-  String get rule => 'القاعدة';
+  String get rule => 'La règle';
 
   @override
-  String get proceed => 'متابعة';
+  String get proceed => 'Continuer';
 
   @override
-  String get dailyReview => 'المراجعة اليومية';
+  String get dailyReview => 'Révision du jour';
 
   @override
   String cardOf(int number, int total) {
-    return 'بطاقة $number من $total';
+    return 'Carte $number sur $total';
   }
 
   @override
-  String get flipCard => 'اقلب البطاقة';
+  String get flipCard => 'Retourner la carte';
 
   @override
-  String get forgot => 'لم أتذكّر';
+  String get forgot => 'J’avais oublié';
 
   @override
-  String get remembered => 'تذكّرت';
+  String get remembered => 'Je m’en souvenais';
 
   @override
-  String get reviewHint => 'تذكّر المعنى، ثم اقلب البطاقة.';
+  String get reviewHint => 'Rappelle-toi le sens, puis retourne la carte.';
 
   @override
-  String get reviewFinished => 'انتهت المراجعة';
+  String get reviewFinished => 'Révision terminée';
 
   @override
-  String get reviewNoCards => 'لا بطاقات للمراجعة اليوم.';
+  String get reviewNoCards => 'Aucune carte à réviser aujourd’hui.';
 
   @override
   String reviewSummary(int remembered, String words) {
-    return 'تذكّرت $remembered من $words.';
+    return 'Tu te souvenais de $remembered sur $words.';
   }
 
   @override
   String reviewMastered(int mastered) {
-    return 'مجموع الكلمات المحفوظة: $mastered. الكلمات التي نسيتها تعود غداً، والتي تذكّرتها تعود بعد مدة أطول.';
+    return 'Total des mots retenus : $mastered. Les mots oubliés reviennent demain, ceux dont tu te souvenais reviennent plus tard.';
   }
 
   @override
   String vocabularyTitle(String level) {
-    return 'مفردات $level';
+    return 'Vocabulaire $level';
   }
 
   @override
   String vocabularyMastered(int mastered, String words) {
-    return 'حفظت $mastered من $words';
+    return '$mastered retenus sur $words';
   }
 
   @override
   String vocabularyLearned(String words) {
-    return 'تعلّمت $words في الدروس. الكلمة تُحسب محفوظة بعد أن تتذكّرها في المراجعة ثلاث مرات متتالية.';
+    return 'Tu as appris $words dans les leçons. Un mot compte comme retenu quand tu t’en souviens trois fois de suite en révision.';
   }
 
   @override
-  String get noReviewToday => 'لا مراجعة اليوم';
+  String get noReviewToday => 'Pas de révision aujourd’hui';
 
   @override
   String dailyReviewCards(String cards) {
-    return 'المراجعة اليومية · $cards';
+    return 'Révision du jour · $cards';
   }
 
   @override
-  String get notStudiedYet => 'لم تُدرس بعد';
+  String get notStudiedYet => 'Pas encore étudié';
 
   @override
-  String get mastered => 'محفوظة';
+  String get mastered => 'Retenu';
 
   @override
   String get pronunciationListenOnly =>
-      'يمكنك الآن الاستماع إلى الكلمة وتكرارها بصوتك.';
+      'Tu peux maintenant écouter le mot et le répéter à voix haute.';
 
   @override
-  String get pronunciationStepWord => '١. استمع إلى الكلمة ثم انطقها.';
+  String get pronunciationStepWord => '1. Écoute le mot, puis prononce-le.';
 
   @override
-  String get pronunciationStepSentence => '٢. استمع إلى جملة المثال ثم انطقها.';
+  String get pronunciationStepSentence =>
+      '2. Écoute la phrase d’exemple, puis prononce-la.';
 
   @override
   String get pronunciationNothingHeard =>
-      'لم أسمع شيئاً. اقترب من الميكروفون وحاول مرّة أخرى.';
+      'Je n’ai rien entendu. Approche-toi du micro et réessaie.';
 
   @override
   String pronunciationExcellent(int percent) {
-    return 'ممتاز! النطق $percent%.';
+    return 'Excellent ! Prononciation : $percent %.';
   }
 
   @override
   String pronunciationScore(int percent) {
-    return 'النطق $percent%. الكلمات الحمراء خاطئة، والمشطوبة لم تُسمع.';
+    return 'Prononciation : $percent %. Les mots en rouge sont faux, les mots barrés n’ont pas été entendus.';
   }
 
   @override
   String pronunciationHeard(String heard) {
-    return 'سمعتُ: $heard';
+    return 'J’ai entendu : $heard';
   }
 
   @override
-  String get pronunciationSpeak => 'انطق';
+  String get pronunciationSpeak => 'Prononcer';
 
   @override
-  String get pronunciationAgain => 'أعد';
+  String get pronunciationAgain => 'Recommencer';
 
   @override
-  String get pronunciationToSentence => 'إلى الجملة';
+  String get pronunciationToSentence => 'Passer à la phrase';
 
   @override
   String pronunciationSummary(int word, int sentence) {
-    return 'نطق الكلمة: $word% · نطق الجملة: $sentence%';
+    return 'Mot : $word % · Phrase : $sentence %';
   }
 
   @override
-  String get pronunciationAllGood => 'نطق ممتاز!';
+  String get pronunciationAllGood => 'Excellente prononciation !';
 
   @override
   String get pronunciationTryAgain =>
-      'استمع مرّة أخرى وكرّر بصوت واضح حتى تتحسّن النتيجة.';
+      'Écoute encore et répète clairement pour améliorer ton score.';
 
   @override
-  String get pronunciationRestart => 'من جديد';
+  String get pronunciationRestart => 'Recommencer depuis le début';
 
   @override
-  String get devModeTitle => 'وضع المطوّر';
+  String get devModeTitle => 'Mode développeur';
 
   @override
   String get devModeSubtitle =>
-      'يتجاوز حدّ الدرسين في اليوم ويفتح كل الامتحانات التدريبية.';
+      'Ignore la limite de deux leçons par jour et débloque tous les examens d’entraînement.';
 
   @override
   String devCompleteTitle(String level) {
-    return 'إكمال كل دروس $level';
+    return 'Terminer toutes les leçons de $level';
   }
 
   @override
   String get devCompleteSubtitle =>
-      'يظهر في نسخة debug فقط، ويُحفظ كتقدّم عادي.';
+      'Visible seulement dans la version debug ; enregistré comme une progression normale.';
 
   @override
-  String get devComplete => 'إكمال';
+  String get devComplete => 'Terminer';
 
   @override
   String weekOf(int week, int total) {
-    return 'الأسبوع $week من $total';
+    return 'Semaine $week sur $total';
   }
 
   @override
   String weekOver(int week, String weeks) {
-    return 'الأسبوع $week · المدة المقترحة $weeks';
+    return 'Semaine $week · durée conseillée : $weeks';
   }
 
   @override
-  String get dailyLimit => 'درسان جديدان في اليوم على الأكثر';
+  String get dailyLimit => 'Deux nouvelles leçons par jour au maximum';
 
   @override
   String dailyLimitDone(int done) {
-    return 'درسان جديدان في اليوم على الأكثر · أكملت اليوم $done';
+    return 'Deux nouvelles leçons par jour au maximum · aujourd’hui : $done';
   }
 
   @override
   String lessonsComingSoon(String level) {
-    return 'دروس هذا المستوى قيد الإعداد، وستُضاف قريباً. ويمكنك الآن التدرّب على امتحانات $level في تبويب «امتحانات».';
+    return 'Les leçons de ce niveau sont en préparation et arrivent bientôt. Tu peux déjà t’entraîner aux examens $level dans l’onglet « Examens ».';
   }
 
   @override
   String dailyReviewColon(String cards) {
-    return 'المراجعة اليومية: $cards';
+    return 'Révision du jour : $cards';
   }
 
   @override
   String readingsPassed(int passed, String texts) {
-    return 'نجحت في $passed من $texts';
+    return '$passed réussis sur $texts';
   }
 
   @override
   String readingNext(String title) {
-    return 'النص التالي: $title';
+    return 'Texte suivant : $title';
   }
 
   @override
-  String get readingsAfterLessons => 'تُفتح النصوص بعد إكمال الدروس';
+  String get readingsAfterLessons =>
+      'Les textes se débloquent quand tu termines les leçons';
 
   @override
-  String get readingNoneNew => 'لا نص جديد الآن';
+  String get readingNoneNew => 'Pas de nouveau texte pour l’instant';
 
   @override
   String levelUnlocksAfter(String level) {
-    return 'يُفتح بعد النجاح في الامتحانات الشاملة لمستوى $level';
+    return 'Se débloque après la réussite aux examens du niveau $level';
   }
 
   @override
-  String get levelExamsTitle => 'الامتحانات الشاملة';
+  String get levelExamsTitle => 'Examens de niveau';
 
   @override
-  String get levelPassed => 'المستوى ناجح';
+  String get levelPassed => 'Niveau réussi';
 
   @override
   String levelExamsLocked(int done, int total) {
-    return 'مقفلة · أكمل الدروس كلها أولاً ($done/$total)';
+    return 'Verrouillés · termine d’abord toutes les leçons ($done/$total)';
   }
 
   @override
@@ -1356,441 +1277,454 @@ class AppLocalizationsFr extends AppLocalizations {
     int averagePercent,
     String attempts,
   ) {
-    return 'الامتحان ينجح بـ $examPercent% في المجموع و$sectionPercent% في كل قسم. المستوى ينجح بالنجاح في كل الامتحانات ومعدّل $averagePercent% على الأقل. لكل امتحان $attempts.';
+    return 'Un examen est réussi avec $examPercent % au total et $sectionPercent % dans chaque partie. Le niveau est réussi quand tous les examens sont réussis avec une moyenne d’au moins $averagePercent %. Chaque examen : $attempts.';
   }
 
   @override
-  String get examsPassedLabel => 'نجحت في';
+  String get examsPassedLabel => 'Réussis';
 
   @override
-  String get averageLabel => 'المعدّل';
+  String get averageLabel => 'Moyenne';
 
   @override
-  String get attemptsLeftLabel => 'المحاولات المتبقية';
+  String get attemptsLeftLabel => 'Essais restants';
 
   @override
-  String get comingSoon => 'قريباً';
+  String get comingSoon => 'Bientôt disponible';
 
   @override
-  String get examPassedEarlierVersion => 'ناجح (في نسخة سابقة من التطبيق)';
+  String get examPassedEarlierVersion =>
+      'Réussi (dans une version précédente de l’application)';
 
   @override
   String reviewFirst(String lessons) {
-    return 'راجع أولاً: $lessons';
+    return 'Révise d’abord : $lessons';
   }
 
   @override
   String examReady(int left, int total) {
-    return 'جاهز · المحاولات المتبقية $left من $total';
+    return 'Prêt · essais restants : $left sur $total';
   }
 
   @override
   String examLastAttempt(int percent, int left, int total) {
-    return 'آخر محاولة $percent% · المحاولات المتبقية $left من $total';
+    return 'Dernier essai $percent % · essais restants : $left sur $total';
   }
 
   @override
-  String get lessonReviewNeeded => 'مراجعة مطلوبة للامتحان الشامل';
+  String get lessonReviewNeeded =>
+      'Révision nécessaire pour l’examen de niveau';
 
   @override
-  String get lessonCompleted => 'مكتمل';
+  String get lessonCompleted => 'Terminée';
 
   @override
   String lessonCompletedScore(int percent) {
-    return 'مكتمل · $percent%';
+    return 'Terminée · $percent %';
   }
 
   @override
-  String get lessonAvailable => 'متاح';
+  String get lessonAvailable => 'Disponible';
 
   @override
-  String get lessonTomorrow => 'يُفتح غداً · درسان جديدان في اليوم';
+  String get lessonTomorrow =>
+      'Se débloque demain · deux nouvelles leçons par jour';
 
   @override
-  String get lessonLocked => 'مقفل · أكمل الدرس السابق';
+  String get lessonLocked => 'Verrouillée · termine la leçon précédente';
 
   @override
   String readingTitle(String level) {
-    return 'القراءة $level';
+    return 'Lecture $level';
   }
 
   @override
   String readingIntro(int quizPercent, int aloudPercent) {
-    return 'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ($quizPercent% للنجاح)، ثم اقرأه بصوتك ($aloudPercent% للنجاح). يُفتح كل نص بعد إكمال الدرس الذي يسبقه.';
+    return 'Écoute et lis le texte, réponds aux questions de compréhension ($quizPercent % pour réussir), puis lis-le à voix haute ($aloudPercent % pour réussir). Chaque texte se débloque après la leçon qui le précède.';
   }
 
   @override
   String readingAfterLesson(int number) {
-    return 'يُفتح بعد الدرس $number';
+    return 'Se débloque après la leçon $number';
   }
 
   @override
-  String get readAloudSkipped => 'القراءة بالصوت: تُجووزت';
+  String get readAloudSkipped => 'Lecture à voix haute : passée';
 
   @override
   String readAloudPercent(int percent) {
-    return 'القراءة بالصوت: $percent%';
+    return 'Lecture à voix haute : $percent %';
   }
 
   @override
   String readingStatus(int quizPercent, String aloud) {
-    return 'الفهم: $quizPercent% · $aloud';
+    return 'Compréhension : $quizPercent % · $aloud';
   }
 
   @override
-  String get readingListenRead => 'استمع واقرأ';
+  String get readingListenRead => 'Écoute et lis';
 
   @override
-  String get readingToQuiz => 'إلى أسئلة الفهم';
+  String get readingToQuiz => 'Aux questions de compréhension';
 
   @override
-  String get readingToAloud => 'إلى القراءة بصوتك';
+  String get readingToAloud => 'À la lecture à voix haute';
 
   @override
-  String get tryAgain => 'أعد المحاولة';
+  String get tryAgain => 'Réessayer';
 
   @override
-  String get readingQuestions => 'أسئلة الفهم';
+  String get readingQuestions => 'Questions de compréhension';
 
   @override
-  String get readingText => 'النص';
+  String get readingText => 'Le texte';
 
   @override
   String readingAloudHint(int percent) {
-    return 'بعد أسئلة الفهم تقرأ النص بصوتك. تصل إلى هذه الخطوة عندما تحصل على $percent% على الأقل.';
+    return 'Après les questions de compréhension, tu lis le texte à voix haute. Tu arrives à cette étape avec au moins $percent %.';
   }
 
   @override
   String readingQuizPassed(int percent) {
-    return 'أحسنت! أجبت عن $percent% من الأسئلة إجابة صحيحة.';
+    return 'Bravo ! Tu as bien répondu à $percent % des questions.';
   }
 
   @override
   String readingQuizFailed(int percent, int needed) {
-    return 'نتيجتك $percent%، وتحتاج إلى $needed% على الأقل. اقرأ النص مرّة أخرى ثم أعد المحاولة.';
+    return 'Ton score est de $percent %, il te faut au moins $needed %. Relis le texte, puis réessaie.';
   }
 
   @override
-  String get readingSkipAloud => 'تجاوز القراءة بالصوت';
+  String get readingSkipAloud => 'Passer la lecture à voix haute';
 
   @override
   String get readingSkipNote =>
-      'إذا تجاوزت هذه الخطوة، يُحسب النص بنتيجة أسئلة الفهم.';
+      'Si tu passes cette étape, le texte compte avec le score des questions de compréhension.';
 
   @override
-  String get readingAloudTitle => 'اقرأ بصوتك';
+  String get readingAloudTitle => 'Lis à voix haute';
 
   @override
-  String get stop => 'توقّف';
+  String get stop => 'Arrêter';
 
   @override
-  String get readingRedoSentence => 'أعد قراءة الجملة';
+  String get readingRedoSentence => 'Relire la phrase';
 
   @override
-  String get readingStart => 'ابدأ القراءة';
+  String get readingStart => 'Commencer la lecture';
 
   @override
-  String get finish => 'إنهاء';
+  String get finish => 'Terminer';
 
   @override
-  String get readingAgain => 'أعد القراءة';
+  String get readingAgain => 'Relire';
 
   @override
   String readingRetryWords(String words) {
-    return 'قبل النتيجة: هذه الكلمات لم تُسمع في بداية الجملة لأنّ الميكروفون كان يبدأ من جديد. أعد قراءتها: $words';
+    return 'Avant le résultat : ces mots n’ont pas été entendus au début de la phrase, car le micro redémarrait. Relis-les : $words';
   }
 
   @override
   String readingSentenceFailed(int number, int percent, int needed) {
-    return 'لم تنجح الجملة $number: قرأت $percent% من كلماتها قراءة صحيحة، وتحتاج إلى $needed%. أعد قراءتها من أوّلها، أو تخطَّها فتُحسب خاطئة.';
+    return 'Phrase $number non réussie : tu as bien lu $percent % de ses mots, il en faut $needed %. Relis-la depuis le début, ou passe-la (elle comptera comme fausse).';
   }
 
   @override
   String readingPaused(String word) {
-    return 'توقّف التسجيل قبل نهاية النص. تابع القراءة من كلمة $word.';
+    return 'L’enregistrement s’est arrêté avant la fin du texte. Reprends la lecture au mot $word.';
   }
 
   @override
   String get readingListening =>
-      'أستمع إليك… اقرأ الجملة المظلّلة بصوت واضح. عندما تقرؤها قراءة صحيحة ننتقل إلى الجملة التالية.';
+      'Je t’écoute… Lis la phrase surlignée d’une voix claire. Quand elle est bien lue, on passe à la suivante.';
 
   @override
   String readingInstructions(String button, int percent) {
-    return 'اضغط «$button» واقرأ النص جملةً جملةً بصوت واضح. تحتاج إلى $percent% من الكلمات صحيحة.';
+    return 'Appuie sur « $button » et lis le texte phrase par phrase, d’une voix claire. Il te faut $percent % de mots justes.';
   }
 
   @override
   String sentenceOf(int number, int total) {
-    return 'الجملة $number من $total';
+    return 'Phrase $number sur $total';
   }
 
   @override
-  String get readingSkipSentence => 'تخطَّ الجملة';
+  String get readingSkipSentence => 'Passer la phrase';
 
   @override
   String readingAloudPassed(int percent) {
-    return 'ممتاز! قرأت $percent% من الكلمات قراءة صحيحة.';
+    return 'Excellent ! Tu as bien lu $percent % des mots.';
   }
 
   @override
   String readingAloudFailed(int percent, int needed) {
-    return 'قرأت $percent% من الكلمات قراءة صحيحة، وتحتاج إلى $needed%. الكلمات الملوّنة بالأحمر خاطئة، والمشطوبة لم تُسمع.';
+    return 'Tu as bien lu $percent % des mots, il en faut $needed %. Les mots en rouge sont faux, les mots barrés n’ont pas été entendus.';
   }
 
   @override
-  String get mistakes => 'الأخطاء';
+  String get mistakes => 'Erreurs';
 
   @override
-  String get notHeard => 'لم تُسمع';
+  String get notHeard => 'Non entendu';
 
   @override
-  String get readingBackToTexts => 'العودة إلى النصوص';
+  String get readingBackToTexts => 'Retour aux textes';
 
   @override
-  String get readingPassed => 'نجحت في هذا النص!';
+  String get readingPassed => 'Tu as réussi ce texte !';
 
   @override
-  String get readingNotPassed => 'لم تنجح في هذا النص بعد.';
+  String get readingNotPassed => 'Tu n’as pas encore réussi ce texte.';
 
   @override
   String readingQuizPercent(int percent) {
-    return 'أسئلة الفهم: $percent%';
+    return 'Questions de compréhension : $percent %';
   }
 
   @override
-  String get trueOrFalse => 'صحيح أم خطأ؟';
+  String get trueOrFalse => 'Vrai ou faux ?';
 
   @override
-  String get readingSpeakInDialog => 'تكلّم في نافذة Google';
+  String get readingSpeakInDialog => 'Parle dans la fenêtre Google';
 
   @override
-  String get readingNow => 'اقرأ الآن';
+  String get readingNow => 'Lis maintenant';
 
   @override
-  String get readingWait => 'انتظر…';
+  String get readingWait => 'Attends…';
 
   @override
-  String get explainMistakesTitle => 'شرح الأخطاء';
+  String get explainMistakesTitle => 'Explication des erreurs';
 
   @override
   String get explainMistakesSoon =>
-      'قريباً: شرح لكل خطأ في النطق بمساعدة الذكاء الاصطناعي.';
+      'Bientôt : une explication de chaque erreur de prononciation, avec l’aide de l’intelligence artificielle.';
 
   @override
-  String get explainMistakes => 'اشرح أخطائي';
+  String get explainMistakes => 'Explique mes erreurs';
 
   @override
-  String get sectionGrammar => 'القواعد والمفردات';
+  String get sectionGrammar => 'Grammaire et vocabulaire';
 
   @override
-  String get sectionListening => 'الاستماع';
+  String get sectionListening => 'Écoute';
 
   @override
-  String get sectionReading => 'القراءة';
+  String get sectionReading => 'Lecture';
 
   @override
-  String get sectionWriting => 'الكتابة';
+  String get sectionWriting => 'Écriture';
 
   @override
-  String get sectionSpeaking => 'المحادثة';
+  String get sectionSpeaking => 'Expression orale';
 
   @override
   String levelExamTitle(int number, String level) {
-    return 'الامتحان الشامل $number لمستوى $level';
+    return 'Examen de niveau $number – $level';
   }
 
   @override
   String practiceExamTitle(String format, int number) {
-    return 'تدريب بصيغة $format – امتحان $number';
+    return 'Entraînement au format $format – examen $number';
   }
 
   @override
-  String get guidanceExcellent => 'متفوّق';
+  String get guidanceExcellent => 'Excellent';
 
   @override
-  String get guidancePassed => 'ناجح';
+  String get guidancePassed => 'Réussi';
 
   @override
-  String get guidanceAcceptable => 'مقبول';
+  String get guidanceAcceptable => 'Passable';
 
   @override
-  String get guidanceFailed => 'غير ناجح';
+  String get guidanceFailed => 'Non réussi';
 
   @override
   String durationMinutesSeconds(String minutes, String seconds) {
-    return '$minutes و$seconds';
+    return '$minutes et $seconds';
   }
 
   @override
-  String get trueLabel => 'صحيح';
+  String get trueLabel => 'Vrai';
 
   @override
-  String get falseLabel => 'خطأ';
+  String get falseLabel => 'Faux';
 
   @override
-  String get playing => 'جارٍ التشغيل…';
+  String get playing => 'Lecture en cours…';
 
   @override
-  String get playedTwice => 'استمعت إليه مرتين';
+  String get playedTwice => 'Écouté deux fois';
 
   @override
   String playsLeft(int left) {
-    return 'المتبقي: $left';
+    return 'Restant : $left';
   }
 
   @override
   String writingWordCount(int count, String target) {
-    return 'عدد الكلمات: $count (المطلوب نحو $target)';
+    return 'Nombre de mots : $count (environ $target attendus)';
   }
 
   @override
   String get examsDisclaimer =>
-      'تدريبات أصلية على شكل امتحانات اللغة المعروفة. ليست امتحانات رسمية، ولا ترتبط بأي جهة تنظّم الامتحانات.';
+      'Des entraînements originaux au format des examens de langue connus. Ce ne sont pas des examens officiels, et ils ne sont liés à aucun organisme d’examen.';
 
   @override
   String get devModeExamsSubtitle =>
-      'يفتح كل الامتحانات ويتجاوز حدّ الدرسين في اليوم. يظهر في نسخة debug فقط، ولا يُحفظ.';
+      'Débloque tous les examens et ignore la limite de deux leçons par jour. Visible seulement dans la version debug, non enregistré.';
 
   @override
   String examsPassedOf(int passed, int total) {
-    return 'نجحت في $passed من $total';
+    return '$passed réussis sur $total';
   }
 
   @override
   String practiceExamsLocked(String level) {
-    return 'تُفتح بعد النجاح في الامتحان الشامل لمستوى $level في «تعلّم».';
+    return 'Se débloquent après la réussite à l’examen de niveau $level dans « Apprendre ».';
   }
 
   @override
-  String get ready => 'جاهز';
+  String get ready => 'Prêt';
 
   @override
   String get practiceExamComingSoon =>
-      'هذا التدريب قيد الإعداد، وسيُضاف قريباً.';
+      'Cet entraînement est en préparation et arrive bientôt.';
 
   @override
   String get examHonestyNote =>
-      'لا تستعن بمترجم أو بأيّ أداة خارجية: في الامتحان الرسمي ستكون وحدك، والاستعانة بها هنا تخفي عنك نقاط ضعفك وتضرّك يوم الامتحان.';
+      'N’utilise ni traducteur ni aucun autre outil : à l’examen officiel, tu seras seul. Ici, ils te cacheraient tes points faibles et te pénaliseraient le jour de l’examen.';
 
   @override
-  String get examLeftTitle => 'خرجت من التطبيق أثناء القسم';
+  String get examLeftTitle => 'Tu as quitté l’application pendant la partie';
 
   @override
   String get examLeftMessage =>
-      'لا تخرج من التطبيق أثناء الامتحان. إذا خرجت مرّة أخرى، يُسلَّم القسم تلقائياً بالإجابات التي أعطيتها.';
+      'Ne quitte pas l’application pendant l’examen. Si tu la quittes encore une fois, la partie sera remise automatiquement avec tes réponses.';
 
   @override
-  String get examSubmittedTitle => 'تم تسليم القسم';
+  String get examSubmittedTitle => 'Partie remise';
 
   @override
   String get examSubmittedMessage =>
-      'خرجت من التطبيق مرّة ثانية، فسُلِّم القسم تلقائياً.';
+      'Tu as quitté l’application une deuxième fois : la partie a été remise automatiquement.';
 
   @override
-  String get ok => 'حسناً';
+  String get ok => 'OK';
 
   @override
-  String get examFinishSectionQuestion => 'إنهاء القسم؟';
+  String get examFinishSectionQuestion => 'Terminer la partie ?';
 
   @override
   String examUnanswered(int count) {
-    return 'لم تُجب عن $count من الأسئلة. لن تستطيع الرجوع إلى هذا القسم بعد إنهائه.';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Tu n’as pas répondu à $count questions.',
+      one: 'Tu n’as pas répondu à $count question.',
+    );
+    return '$_temp0 Tu ne pourras plus revenir à cette partie une fois terminée.';
   }
 
   @override
-  String get examFinishSection => 'إنهاء القسم';
+  String get examFinishSection => 'Terminer la partie';
 
   @override
-  String get examTimeUp => 'انتهى وقت القسم، وتم تسليمه تلقائياً.';
+  String get examTimeUp =>
+      'Le temps de la partie est écoulé : elle a été remise automatiquement.';
 
   @override
-  String get cancel => 'إلغاء';
+  String get cancel => 'Annuler';
 
   @override
-  String get examExitQuestion => 'الخروج من التدريب؟';
+  String get examExitQuestion => 'Quitter l’entraînement ?';
 
   @override
-  String get examExitMessage => 'ستفقد إجاباتك في هذه المحاولة.';
+  String get examExitMessage => 'Tu perdras tes réponses de cet essai.';
 
   @override
-  String get exit => 'خروج';
+  String get exit => 'Quitter';
 
   @override
   String get examRuleTime =>
-      'لكل قسم وقت محدّد، وعند انتهائه يُسلَّم القسم تلقائياً.';
+      'Chaque partie a un temps limité ; à la fin, elle est remise automatiquement.';
 
   @override
   String get examRuleLeave =>
-      'لا تخرج من التطبيق أثناء القسم: في المرّة الأولى يظهر لك تنبيه، وفي المرّة الثانية يُسلَّم القسم تلقائياً.';
+      'Ne quitte pas l’application pendant une partie : la première fois, tu reçois un avertissement ; la deuxième fois, la partie est remise automatiquement.';
 
   @override
-  String get examRuleShuffle => 'ترتيب الأسئلة والخيارات يتغيّر في كل محاولة.';
+  String get examRuleShuffle =>
+      'L’ordre des questions et des réponses change à chaque essai.';
 
   @override
-  String get examRuleListening => 'في الاستماع يمكنك تشغيل كل تسجيل مرتين فقط.';
+  String get examRuleListening =>
+      'En écoute, tu peux lancer chaque enregistrement deux fois seulement.';
 
   @override
   String examRulePassExam(int examPercent, int sectionPercent) {
-    return 'تنجح في هذا الامتحان إذا حصلت على $examPercent% على الأقل في المجموع و$sectionPercent% على الأقل في كل قسم.';
+    return 'Tu réussis cet examen avec au moins $examPercent % au total et au moins $sectionPercent % dans chaque partie.';
   }
 
   @override
   String examRulePassLevel(int percent) {
-    return 'تنجح في المستوى إذا نجحت في كل الامتحانات الشاملة بمعدّل $percent% على الأقل. عندها يُفتح المستوى التالي في «تعلّم» و«امتحانات».';
+    return 'Tu réussis le niveau quand tu as réussi tous les examens de niveau avec une moyenne d’au moins $percent %. Le niveau suivant se débloque alors dans « Apprendre » et « Examens ».';
   }
 
   @override
   String examRuleAttempts(String attempts, String attemptsOblique) {
-    return 'لكل امتحان $attempts. بعد $attempts غير ناجحة تعود إلى الدروس التي أخطأت فيها، ثم تحصل على $attemptsOblique جديدة.';
+    return 'Chaque examen : $attempts. Après $attempts sans réussite, tu retournes aux leçons où tu as fait des erreurs, puis tu obtiens $attemptsOblique de plus.';
   }
 
   @override
   String examRulePassPractice(int percent) {
-    return 'تنجح إذا حصلت على $percent% على الأقل في كل قسم يُصحَّح.';
+    return 'Tu réussis avec au moins $percent % dans chaque partie corrigée.';
   }
 
   @override
-  String get examRuleWriting => 'الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.';
+  String get examRuleWriting =>
+      'L’écriture est enregistrée sur ton téléphone et n’est pas encore corrigée.';
 
   @override
-  String get levelExamHeader => 'امتحان المستوى';
+  String get levelExamHeader => 'Examen de niveau';
 
   @override
-  String get practiceHeader => 'تدريب غير رسمي';
+  String get practiceHeader => 'Entraînement non officiel';
 
   @override
-  String get practiceStart => 'ابدأ التدريب';
+  String get practiceStart => 'Commencer l’entraînement';
 
   @override
   String get levelExamDescription =>
-      'يقيس هذا الامتحان ما تعلّمته في دروس المستوى كلها.';
+      'Cet examen vérifie ce que tu as appris dans toutes les leçons du niveau.';
 
   @override
   String get practiceDescription =>
-      'تدريب أصلي على شكل الامتحان وتوزيع أقسامه. ليس امتحاناً رسمياً، ولا يرتبط بأي جهة تنظّم الامتحانات.';
+      'Un entraînement original au format de l’examen et à la répartition de ses parties. Ce n’est pas un examen officiel, et il n’est lié à aucun organisme d’examen.';
 
   @override
   String examLastResult(int percent, String status) {
-    return 'آخر نتيجة لك: $percent% · $status';
+    return 'Ton dernier résultat : $percent % · $status';
   }
 
   @override
   String sectionOf(int number, int total) {
-    return 'القسم $number من $total';
+    return 'Partie $number sur $total';
   }
 
   @override
-  String get showResult => 'عرض النتيجة';
+  String get showResult => 'Voir le résultat';
 
   @override
-  String get nextSection => 'القسم التالي';
+  String get nextSection => 'Partie suivante';
 
   @override
   String get speakingComingSoon =>
-      'قسم المحادثة قيد الإعداد، ولا يدخل في النتيجة حالياً.';
+      'La partie expression orale est en préparation et ne compte pas encore dans le résultat.';
 
   @override
-  String get startSection => 'ابدأ القسم';
+  String get startSection => 'Commencer la partie';
 
   @override
   String sectionInfo(String duration, String count) {
@@ -1799,35 +1733,35 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String writingSectionInfo(String duration, String tasks) {
-    return '$duration · $tasks · بدون تصحيح';
+    return '$duration · $tasks · sans correction';
   }
 
   @override
   String listeningIntro(String button, String times) {
-    return 'اضغط «$button» لتسمع التسجيل بصوت ألماني. يمكنك سماع كل تسجيل $times فقط.';
+    return 'Appuie sur « $button » pour écouter l’enregistrement avec une voix allemande. Tu peux écouter chaque enregistrement $times seulement.';
   }
 
   @override
   String get noGermanVoice =>
-      'لم نجد صوتاً ألمانياً على هاتفك. ثبّت اللغة الألمانية من إعدادات «تحويل النص إلى كلام» في الهاتف ثم ارجع.';
+      'Aucune voix allemande n’a été trouvée sur ton téléphone. Installe l’allemand dans les réglages « Synthèse vocale » du téléphone, puis reviens.';
 
   @override
   String get writingIntro =>
-      'اكتب بالألمانية. يُحفظ نصّك على هاتفك، ولا يُصحَّح حالياً.';
+      'Écris en allemand. Ton texte est enregistré sur ton téléphone et n’est pas encore corrigé.';
 
   @override
   String sectionHeader(String section, int number, int total) {
-    return '$section · القسم $number من $total';
+    return '$section · partie $number sur $total';
   }
 
   @override
-  String get examRetry => 'أعد الامتحان';
+  String get examRetry => 'Refaire l’examen';
 
   @override
-  String get practiceRetry => 'أعد التدريب';
+  String get practiceRetry => 'Refaire l’entraînement';
 
   @override
-  String get backToExams => 'رجوع إلى الامتحانات';
+  String get backToExams => 'Retour aux examens';
 
   @override
   String levelExamResultRules(
@@ -1835,44 +1769,44 @@ class AppLocalizationsFr extends AppLocalizations {
     int sectionPercent,
     int averagePercent,
   ) {
-    return 'النجاح في الامتحان: $examPercent% على الأقل في المجموع و$sectionPercent% على الأقل في كل قسم. النجاح في المستوى: النجاح في كل الامتحانات الشاملة، بمعدّل $averagePercent% على الأقل.';
+    return 'Réussite à l’examen : au moins $examPercent % au total et au moins $sectionPercent % dans chaque partie. Réussite au niveau : tous les examens de niveau réussis, avec une moyenne d’au moins $averagePercent %.';
   }
 
   @override
   String get practiceUnscoredNote =>
-      'الكتابة محفوظة على هاتفك ولا تُصحَّح حالياً، والمحادثة قريباً؛ لذلك لا تدخلان في المجموع.';
+      'L’écriture est enregistrée sur ton téléphone et n’est pas encore corrigée, et l’expression orale arrive bientôt ; elles ne comptent donc pas dans le total.';
 
   @override
-  String get savedUnscored => 'محفوظة\nبدون تصحيح';
+  String get savedUnscored => 'Enregistrée\nsans correction';
 
   @override
-  String get notPassedYet => 'غير ناجح بعد';
+  String get notPassedYet => 'Pas encore réussi';
 
   @override
   String practicePassedNote(int percent) {
-    return 'حصلت على $percent% أو أكثر في كل قسم.';
+    return 'Tu as obtenu au moins $percent % dans chaque partie.';
   }
 
   @override
   String practiceFailedNote(int percent) {
-    return 'تحتاج إلى $percent% على الأقل في كل قسم للنجاح.';
+    return 'Il te faut au moins $percent % dans chaque partie pour réussir.';
   }
 
   @override
   String get guidanceExcellentMessage =>
-      'نتيجة ممتازة! أتقنت محتوى هذا الامتحان.';
+      'Excellent résultat ! Tu maîtrises le contenu de cet examen.';
 
   @override
-  String get guidancePassedMessage => 'أحسنت! نجحت في هذا الامتحان.';
+  String get guidancePassedMessage => 'Bravo ! Tu as réussi cet examen.';
 
   @override
   String guidanceAcceptableMessage(int percent) {
-    return 'نجحت في هذا الامتحان، لكن نتيجتك تحت المعدّل المطلوب ($percent%). يمكنك إعادته لرفع معدّلك.';
+    return 'Tu as réussi cet examen, mais ton score est sous la moyenne demandée ($percent %). Tu peux le refaire pour monter ta moyenne.';
   }
 
   @override
   String guidanceReviewMessage(String attempts) {
-    return 'استنفدت المحاولات الثلاث. راجع هذه الدروس (الشرح والتمارين والاختبارين)، ثم تحصل على $attempts جديدة:';
+    return 'Tu as utilisé tes trois essais. Révise ces leçons (explication, exercices et les deux tests), puis tu obtiendras $attempts de plus :';
   }
 
   @override
@@ -1882,12 +1816,12 @@ class AppLocalizationsFr extends AppLocalizations {
     int left,
     String attempts,
   ) {
-    return 'تحتاج إلى $examPercent% على الأقل في المجموع و$sectionPercent% في كل قسم. بقيت لك $left من $attempts.';
+    return 'Il te faut au moins $examPercent % au total et $sectionPercent % dans chaque partie. Il te reste $left sur $attempts.';
   }
 
   @override
   String nextLevelUnlocked(String level, String next) {
-    return 'نجحت في مستوى $level! فُتح مستوى $next في «تعلّم»، وفُتحت امتحاناته التدريبية في «امتحانات».';
+    return 'Tu as réussi le niveau $level ! Le niveau $next est débloqué dans « Apprendre », et ses examens d’entraînement dans « Examens ».';
   }
 
   @override
@@ -1898,103 +1832,109 @@ class AppLocalizationsFr extends AppLocalizations {
     int average,
     int required,
   ) {
-    return 'في مستوى $level: نجحت في $passed من $exams، والمعدّل $average% (المطلوب $required%).';
+    return 'Niveau $level : $passed réussis sur $exams, moyenne $average % (il faut $required %).';
   }
 
   @override
-  String get total => 'المجموع';
+  String get total => 'Total';
 
   @override
   String placementNote(String level) {
-    return 'تبدأ الآن من $level.';
+    return 'Tu commences maintenant au niveau $level.';
   }
 
   @override
   String placementNoteWithReview(String level) {
-    return 'تبدأ الآن من $level. المستويات التي قبله مفتوحة للمراجعة متى شئت.';
+    return 'Tu commences maintenant au niveau $level. Les niveaux précédents restent ouverts pour réviser quand tu veux.';
   }
 
   @override
-  String get placementAppBar => 'تحديد المستوى';
+  String get placementAppBar => 'Test de niveau';
 
   @override
-  String get placementTitle => 'اختبار تحديد المستوى';
+  String get placementTitle => 'Test de niveau';
 
   @override
-  String get placementStart => 'ابدأ الاختبار';
+  String get placementStart => 'Commencer le test';
 
   @override
-  String get placementRetake => 'أعد الاختبار';
+  String get placementRetake => 'Refaire le test';
 
   @override
   String placementSkip(String level) {
-    return 'أتخطّى الاختبار وأبدأ من $level';
+    return 'Passer le test et commencer au niveau $level';
   }
 
   @override
   String placementIntro(String questions) {
-    return 'هل تعرف شيئاً من الألمانية؟ أجب عن $questions في القواعد والمفردات والقراءة والاستماع (نحو 20 دقيقة).';
+    return 'Tu connais déjà un peu d’allemand ? Réponds à $questions de grammaire, de vocabulaire, de lecture et d’écoute (environ 20 minutes).';
   }
 
   @override
   String placementAdaptive(String level) {
-    return 'يبدأ الاختبار من مستوى $level: إذا أجبت إجابة صحيحة صارت الأسئلة أصعب، وإذا أخطأت صارت أسهل. لا تظهر الإجابات الصحيحة أثناء الاختبار.';
+    return 'Le test commence au niveau $level : après une bonne réponse, les questions deviennent plus difficiles ; après une erreur, plus faciles. Les bonnes réponses ne s’affichent pas pendant le test.';
   }
 
   @override
   String placementOutcome(String days) {
-    return 'في النهاية تعرف مستواك وتبدأ منه. المستويات التي قبله تبقى مفتوحة للمراجعة، لكن دروسها لا تُحسب مكتملة. يمكنك إعادة الاختبار مرّة كل $days.';
+    return 'À la fin, tu connais ton niveau et tu commences là. Les niveaux précédents restent ouverts pour réviser, mais leurs leçons ne comptent pas comme terminées. Tu peux refaire le test une fois tous les $days.';
   }
 
   @override
   String get placementHonesty =>
-      'أجب وحدك ومن غير مساعدة، حتى يكون المستوى مناسباً لك.';
+      'Réponds seul et sans aide, pour que le niveau te corresponde vraiment.';
 
   @override
   String placementQuestionHeader(int number, int total, String skill) {
-    return 'السؤال $number من $total · $skill';
+    return 'Question $number sur $total · $skill';
   }
 
   @override
   String placementPlaysLeft(int left) {
-    return 'يمكنك الاستماع مرّتين ($left متبقية).';
+    String _temp0 = intl.Intl.pluralLogic(
+      left,
+      locale: localeName,
+      other: '$left écoutes restantes',
+      one: '$left écoute restante',
+    );
+    return 'Tu peux écouter deux fois ($_temp0).';
   }
 
   @override
-  String get placementStartLearning => 'ابدأ التعلّم';
+  String get placementStartLearning => 'Commencer à apprendre';
 
   @override
   String placementYourLevel(String level) {
-    return 'مستواك $level';
+    return 'Ton niveau : $level';
   }
 
   @override
   String placementPercent(int percent) {
-    return 'أجبت إجابة صحيحة عن $percent% من الأسئلة.';
+    return 'Tu as bien répondu à $percent % des questions.';
   }
 
   @override
-  String get placementOfferTitle => 'هل تعرف شيئاً من الألمانية؟';
+  String get placementOfferTitle => 'Tu connais déjà un peu d’allemand ?';
 
   @override
   String get placementOfferBody =>
-      'اختبار تحديد المستوى يقترح عليك المستوى المناسب لتبدأ منه.';
+      'Le test de niveau te propose le niveau qui te convient pour commencer.';
 
   @override
   String placementStartFrom(String level) {
-    return 'أبدأ من $level';
+    return 'Commencer au niveau $level';
   }
 
   @override
-  String get placementNotTaken => 'لم تجرّب الاختبار بعد.';
+  String get placementNotTaken => 'Tu n’as pas encore fait le test.';
 
   @override
   String placementLastResult(String level, int percent, String date) {
-    return 'آخر نتيجة: $level ($percent%) في $date';
+    return 'Dernier résultat : $level ($percent %) le $date';
   }
 
   @override
   String placementRetakeFrom(String date) {
-    return 'يمكنك إعادة الاختبار ابتداءً من $date.';
+    return 'Tu pourras refaire le test à partir du $date.';
   }
 }

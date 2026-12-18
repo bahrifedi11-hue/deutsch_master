@@ -91,4 +91,25 @@ void main() {
       }
     });
   });
+
+  test('الفرنسية: نصوص الواجهة كاملة والجمع بقواعد الفرنسي', () {
+    final fr = lookupAppLocalizations(const Locale('fr'));
+    expect(fr.navProfile, 'Mon compte');
+    // في الفرنسي 0 و1 مفرد، والباقي جمع.
+    expect(fr.countQuestions(0), '0 question');
+    expect(fr.countQuestions(1), '1 question');
+    expect(fr.countQuestions(2), '2 questions');
+    expect(fr.countWords(805), '805 mots');
+    expect(
+      fr.examUnanswered(1),
+      startsWith('Tu n’as pas répondu à 1 question.'),
+    );
+    expect(
+      fr.examUnanswered(3),
+      startsWith('Tu n’as pas répondu à 3 questions.'),
+    );
+    // الفرنسية مازالت مقفولة للطلبة («Bientôt disponible»).
+    expect(AppLanguage.french.available, isFalse);
+    expect(fr.comingSoon, 'Bientôt disponible');
+  });
 }
