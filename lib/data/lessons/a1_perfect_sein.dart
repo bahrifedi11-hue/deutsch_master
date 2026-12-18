@@ -5,7 +5,7 @@ import '../words/a1_perfect_sein.dart';
 const a1PerfectSein = Lesson(
   id: 'a1-34-perfect-sein',
   levelCode: 'A1',
-  titleArabic: 'الماضي التام (3): مع sein',
+  title: 'الماضي التام (3): مع sein',
   titleGerman: 'Perfekt mit sein',
   sections: [
     ExplanationSection(

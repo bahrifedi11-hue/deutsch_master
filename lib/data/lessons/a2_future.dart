@@ -5,7 +5,7 @@ import '../words/a2_future.dart';
 const a2Future = Lesson(
   id: 'a2-35-future',
   levelCode: 'A2',
-  titleArabic: 'المستقبل: Futur I',
+  title: 'المستقبل: Futur I',
   titleGerman: 'Zukunftspläne: Futur I',
   sections: [
     ExplanationSection(

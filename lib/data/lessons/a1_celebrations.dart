@@ -5,7 +5,7 @@ import '../words/a1_celebrations.dart';
 const a1Celebrations = Lesson(
   id: 'a1-30-celebrations',
   levelCode: 'A1',
-  titleArabic: 'الأعياد والتهاني',
+  title: 'الأعياد والتهاني',
   titleGerman: 'Feste und Glückwünsche',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a1_work.dart';
 const a1Work = Lesson(
   id: 'a1-25-work',
   levelCode: 'A1',
-  titleArabic: 'العمل والمهن',
+  title: 'العمل والمهن',
   titleGerman: 'Arbeit und Beruf',
   sections: [
     ExplanationSection(

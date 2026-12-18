@@ -5,7 +5,7 @@ import '../words/a2_comparative.dart';
 const a2Comparative = Lesson(
   id: 'a2-13-comparative',
   levelCode: 'A2',
-  titleArabic: 'صيغة المقارنة',
+  title: 'صيغة المقارنة',
   titleGerman: 'Komparativ',
   sections: [
     ExplanationSection(

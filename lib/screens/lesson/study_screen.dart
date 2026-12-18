@@ -95,7 +95,7 @@ class StudyScreen extends StatefulWidget {
       context,
       replace: replace,
       screen: StudyScreen._(
-        title: lesson.titleArabic,
+        title: lesson.title,
         steps: steps,
         finishLabel: part == LessonPart.grammar
             ? context.l10n.studyFinishGrammar
@@ -120,7 +120,7 @@ class StudyScreen extends StatefulWidget {
       context,
       replace: replace,
       screen: StudyScreen._(
-        title: lesson.titleArabic,
+        title: lesson.title,
         steps: [
           _IntroStep(
             context.l10n.stageSupport,
@@ -387,11 +387,11 @@ class WordCard extends StatelessWidget {
                       style: textTheme.bodySmall,
                     ),
                   const SizedBox(height: 4),
-                  Text(word.arabic, style: textTheme.titleMedium),
+                  Text(word.meaning, style: textTheme.titleMedium),
                   const SizedBox(height: 6),
                   GermanText(word.example, style: textTheme.bodyMedium),
                   Text(
-                    word.exampleArabic,
+                    word.exampleTranslation,
                     style: textTheme.bodySmall?.copyWith(
                       color: AppColors.textSecondary,
                     ),
@@ -448,7 +448,7 @@ class _PhraseCard extends StatelessWidget {
           ],
           const SizedBox(height: 6),
           MixedText(
-            phrase.arabic,
+            phrase.translation,
             style: textTheme.bodyMedium,
             germanStyle: const TextStyle(fontWeight: FontWeight.w700),
           ),

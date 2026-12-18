@@ -5,7 +5,7 @@ import '../words/a2_dass.dart';
 const a2Dass = Lesson(
   id: 'a2-19-dass',
   levelCode: 'A2',
-  titleArabic: 'الرأي: dass',
+  title: 'الرأي: dass',
   titleGerman: 'Nebensätze mit dass',
   sections: [
     ExplanationSection(

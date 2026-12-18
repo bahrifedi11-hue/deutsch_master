@@ -5,7 +5,7 @@ import '../words/a2_job_search.dart';
 const a2JobSearch = Lesson(
   id: 'a2-26-job-search',
   levelCode: 'A2',
-  titleArabic: 'البحث عن عمل: الأمنيات',
+  title: 'البحث عن عمل: الأمنيات',
   titleGerman: 'Arbeitssuche: Wünsche mit würde, hätte, wäre',
   sections: [
     ExplanationSection(

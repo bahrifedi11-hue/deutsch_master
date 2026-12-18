@@ -5,7 +5,7 @@ import '../words/a1_travel.dart';
 const a1Travel = Lesson(
   id: 'a1-31-travel',
   levelCode: 'A1',
-  titleArabic: 'السفر والفندق',
+  title: 'السفر والفندق',
   titleGerman: 'Reisen und Hotel',
   sections: [
     ExplanationSection(

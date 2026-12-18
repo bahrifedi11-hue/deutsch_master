@@ -13,7 +13,7 @@ enum Article {
 /// كلمة من مفردات درس: الكلمة، الأداة والجمع كان اسم، المعنى، وجملة مثال.
 class Word {
   /// كلمة موش اسم (فعل، صفة، عبارة…).
-  const Word(this.german, this.arabic, this.example, this.exampleArabic)
+  const Word(this.german, this.meaning, this.example, this.exampleTranslation)
     : article = null,
       plural = null,
       pluralOnly = false;
@@ -24,18 +24,18 @@ class Word {
     this.article,
     this.german,
     this.plural,
-    this.arabic,
+    this.meaning,
     this.example,
-    this.exampleArabic,
+    this.exampleTranslation,
   ) : pluralOnly = false;
 
   /// اسم يُستعمل في الجمع برك (`die Ferien`، `die Nudeln`): يتعرض بـ`die`،
   /// وما يتسألش على أداتو (`die` هنا أداة الجمع، موش المؤنّث).
   const Word.pluralOnly(
     this.german,
-    this.arabic,
+    this.meaning,
     this.example,
-    this.exampleArabic,
+    this.exampleTranslation,
   ) : article = Article.die,
       plural = null,
       pluralOnly = true;
@@ -46,9 +46,13 @@ class Word {
 
   /// اسم جمع برك، شوف [Word.pluralOnly].
   final bool pluralOnly;
-  final String arabic;
+
+  /// المعنى بلغة المصدر (العربية)؛ اللغات الأخرى من ملفات المحتوى.
+  final String meaning;
   final String example;
-  final String exampleArabic;
+
+  /// ترجمة [example] بلغة المصدر.
+  final String exampleTranslation;
 
   bool get isNoun => article != null;
 

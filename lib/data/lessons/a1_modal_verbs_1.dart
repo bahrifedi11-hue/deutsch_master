@@ -5,7 +5,7 @@ import '../words/a1_modal_verbs_1.dart';
 const a1ModalVerbs1 = Lesson(
   id: 'a1-16-modal-verbs-1',
   levelCode: 'A1',
-  titleArabic: 'الأفعال المساعدة (1): können، wollen، möchten',
+  title: 'الأفعال المساعدة (1): können، wollen، möchten',
   titleGerman: 'Modalverben 1',
   sections: [
     ExplanationSection(

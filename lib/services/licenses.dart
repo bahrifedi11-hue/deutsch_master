@@ -8,7 +8,9 @@ const fluentEmojiPackage = 'Fluent Emoji (Microsoft)';
 /// التراخيص ([showLicensePage]).
 void registerLicenses() {
   LicenseRegistry.addLicense(() async* {
-    final text = await rootBundle.loadString('assets/licenses/fluent_emoji.txt');
+    final text = await rootBundle.loadString(
+      'assets/licenses/fluent_emoji.txt',
+    );
     yield LicenseEntryWithLineBreaks(const [fluentEmojiPackage], text);
   });
 }

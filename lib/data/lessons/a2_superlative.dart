@@ -5,7 +5,7 @@ import '../words/a2_superlative.dart';
 const a2Superlative = Lesson(
   id: 'a2-14-superlative',
   levelCode: 'A2',
-  titleArabic: 'صيغة التفضيل',
+  title: 'صيغة التفضيل',
   titleGerman: 'Superlativ',
   sections: [
     ExplanationSection(

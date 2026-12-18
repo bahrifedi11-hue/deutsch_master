@@ -334,7 +334,6 @@ class PracticeExam extends Exam {
   final ExamFormat format;
   final String levelCode;
   final int number;
-
 }
 
 /// عدد الامتحانات الشاملة في آخر كل مستوى.

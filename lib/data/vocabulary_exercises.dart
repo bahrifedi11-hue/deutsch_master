@@ -123,17 +123,17 @@ abstract final class VocabularyExercises {
       _Kind.meaningToArabic => MultipleChoiceExercise(
         prompt: 'ما معنى هذه الكلمة؟',
         german: w.display,
-        answer: w.arabic,
+        answer: w.meaning,
         distractors: _pick(
-          [for (final o in lesson.words) o.arabic],
-          w.arabic,
+          [for (final o in lesson.words) o.meaning],
+          w.meaning,
           random,
         ),
         explanation: e,
         topic: w.key,
       ),
       _Kind.meaningToGerman => MultipleChoiceExercise(
-        prompt: 'كيف تقول «${w.arabic}» بالألمانية؟',
+        prompt: 'كيف تقول «${w.meaning}» بالألمانية؟',
         answer: w.display,
         distractors: _pick(
           [for (final o in lesson.words) o.display],
@@ -167,8 +167,8 @@ abstract final class VocabularyExercises {
       ),
       _Kind.typing => TypingExercise(
         prompt: w.isNoun
-            ? 'اكتب بالألمانية (بدون الأداة): «${w.arabic}»'
-            : 'اكتب بالألمانية: «${w.arabic}»',
+            ? 'اكتب بالألمانية (بدون الأداة): «${w.meaning}»'
+            : 'اكتب بالألمانية: «${w.meaning}»',
         answer: w.german,
         explanation: e,
         topic: w.key,
@@ -219,11 +219,11 @@ abstract final class VocabularyExercises {
   }
 
   static String _explanation(Word w, _Kind kind) {
-    final example = 'مثال: [[${w.example}]] — ${w.exampleArabic}';
+    final example = 'مثال: [[${w.example}]] — ${w.exampleTranslation}';
     return switch (kind) {
       _Kind.meaningToArabic ||
       _Kind.meaningToGerman ||
-      _Kind.listening => '[[${w.display}]] تعني «${w.arabic}».\n$example',
+      _Kind.listening => '[[${w.display}]] تعني «${w.meaning}».\n$example',
       _Kind.article =>
         '[[${w.german}]] ${w.article!.gender}، لذلك أداته [[${w.article!.name}]]: '
             '[[${w.display}]]. احفظ كل اسم مع أداته، لأن الجنس في الألمانية '
@@ -236,7 +236,7 @@ abstract final class VocabularyExercises {
             ? 'تُكتب [[${w.german}]] بحرف كبير في أولها، لأن كل الأسماء في '
                   'الألمانية تبدأ بحرف كبير. ومع أداته: [[${w.display}]].\n'
                   '$example'
-            : 'تُكتب [[${w.german}]] وتعني «${w.arabic}».\n$example',
+            : 'تُكتب [[${w.german}]] وتعني «${w.meaning}».\n$example',
     };
   }
 }

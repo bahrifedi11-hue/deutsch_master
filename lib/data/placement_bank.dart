@@ -121,12 +121,12 @@ List<PlacementItem> _levelItems(LevelDefinition level) {
     final word = words[i];
     final wrong = <String>[];
     for (final step in [7, 13, 19, 29, 31]) {
-      final other = words[(i + step) % words.length].arabic;
-      if (other != word.arabic && !wrong.contains(other)) wrong.add(other);
+      final other = words[(i + step) % words.length].meaning;
+      if (other != word.meaning && !wrong.contains(other)) wrong.add(other);
       if (wrong.length == 2) break;
     }
     final answer = i % 3;
-    final options = [...wrong]..insert(answer, word.arabic);
+    final options = [...wrong]..insert(answer, word.meaning);
     items.add(
       PlacementItem(
         id: '$code.word.${word.key}',

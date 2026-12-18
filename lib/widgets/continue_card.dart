@@ -92,7 +92,7 @@ class ContinueCard extends StatelessWidget {
                 ),
               ),
             Text(
-              l10n.continueLesson(next.number, next.lesson.titleArabic),
+              l10n.continueLesson(next.number, next.lesson.title),
               style: textTheme.bodyMedium?.copyWith(color: muted),
             ),
             const SizedBox(height: 4),

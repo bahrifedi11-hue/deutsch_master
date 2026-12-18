@@ -5,7 +5,7 @@ import '../words/a2_health.dart';
 const a2Health = Lesson(
   id: 'a2-24-health',
   levelCode: 'A2',
-  titleArabic: 'الصحّة: النصيحة بـ sollte',
+  title: 'الصحّة: النصيحة بـ sollte',
   titleGerman: 'Gesundheit: Ratschläge mit sollte',
   sections: [
     ExplanationSection(

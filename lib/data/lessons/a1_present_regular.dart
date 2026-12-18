@@ -5,7 +5,7 @@ import '../words/a1_present_regular.dart';
 const a1PresentRegular = Lesson(
   id: 'a1-02-present-regular',
   levelCode: 'A1',
-  titleArabic: 'المضارع: الأفعال المنتظمة',
+  title: 'المضارع: الأفعال المنتظمة',
   titleGerman: 'Präsens: regelmäßige Verben',
   sections: [
     ExplanationSection(

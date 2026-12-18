@@ -44,7 +44,7 @@ class LessonScreen extends StatelessWidget {
             tooltip: l10n.lessonClose,
             onPressed: () => Navigator.of(context).pop(),
           ),
-          title: Text(lesson.titleArabic),
+          title: Text(lesson.title),
         ),
         body: ListView(
           // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
@@ -59,7 +59,7 @@ class LessonScreen extends StatelessWidget {
               l10n.lessonNumber(progress.lessonNumber(lesson)),
               style: textTheme.bodySmall,
             ),
-            Text(lesson.titleArabic, style: textTheme.headlineSmall),
+            Text(lesson.title, style: textTheme.headlineSmall),
             GermanText(
               lesson.titleGerman,
               style: textTheme.titleMedium?.copyWith(color: AppColors.primary),
@@ -225,9 +225,7 @@ class _PartCard extends StatelessWidget {
           _StageTile(
             key: ValueKey('stage-$name-study'),
             icon: grammar ? Icons.menu_book_outlined : Icons.translate,
-            title: grammar
-                ? l10n.stageGrammarStudy
-                : l10n.stageVocabularyStudy,
+            title: grammar ? l10n.stageGrammarStudy : l10n.stageVocabularyStudy,
             subtitle: grammar
                 ? l10n.stageGrammarStudyInfo(
                     l10n.countExercises(lesson.exercises.length),

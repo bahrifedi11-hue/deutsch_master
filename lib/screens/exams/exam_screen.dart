@@ -232,9 +232,8 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     _speaker.stop();
     if (_section is WritingSection) _saveWriting();
     if (timedOut && !leftApp) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(context.l10n.examTimeUp)),
-      );
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(context.l10n.examTimeUp)));
     }
     setState(() {
       _playingId = null;
@@ -303,9 +302,8 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
       );
     } on Object {
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(context.l10n.speakFailed)),
-        );
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(context.l10n.speakFailed)));
       }
     } finally {
       if (mounted && _playingId == item.id) {
@@ -605,9 +603,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
             ),
             if (_germanVoiceAvailable == false) ...[
               const SizedBox(height: 12),
-              _Warning(
-                l10n.noGermanVoice,
-              ),
+              _Warning(l10n.noGermanVoice),
             ],
           ],
           if (s is WritingSection)
@@ -750,7 +746,10 @@ class _SectionSummaryRow extends StatelessWidget {
                       s.kind.germanName,
                       style: textTheme.titleMedium,
                     ),
-                    Text(context.l10n.sectionKind(s.kind), style: textTheme.bodySmall),
+                    Text(
+                      context.l10n.sectionKind(s.kind),
+                      style: textTheme.bodySmall,
+                    ),
                   ],
                 ),
                 Text(detail, style: textTheme.bodyMedium),

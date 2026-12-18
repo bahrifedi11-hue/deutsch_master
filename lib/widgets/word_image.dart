@@ -34,7 +34,7 @@ class WordImage extends StatelessWidget {
           key: ValueKey('word-image-${word.key}'),
           height: height,
           width: height,
-          semanticsLabel: word.arabic,
+          semanticsLabel: word.meaning,
         ),
       ),
     );

@@ -93,7 +93,9 @@ class ExamQuestionView extends StatelessWidget {
                   child: _AnswerTile(
                     key: ValueKey('${q.id}-$value'),
                     label: value ? 'Richtig' : 'Falsch',
-                    caption: value ? context.l10n.trueLabel : context.l10n.falseLabel,
+                    caption: value
+                        ? context.l10n.trueLabel
+                        : context.l10n.falseLabel,
                     selected: selected == value,
                     onTap: onChanged == null ? null : () => onChanged!(value),
                   ),

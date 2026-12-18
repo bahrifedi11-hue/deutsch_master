@@ -5,7 +5,7 @@ import '../words/a1_separable_verbs.dart';
 const a1SeparableVerbs = Lesson(
   id: 'a1-14-separable-verbs',
   levelCode: 'A1',
-  titleArabic: 'يومي العادي: الأفعال المنفصلة',
+  title: 'يومي العادي: الأفعال المنفصلة',
   titleGerman: 'Tagesablauf: trennbare Verben',
   sections: [
     ExplanationSection(

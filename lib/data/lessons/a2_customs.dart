@@ -5,7 +5,7 @@ import '../words/a2_customs.dart';
 const a2Customs = Lesson(
   id: 'a2-34-customs',
   levelCode: 'A2',
-  titleArabic: 'العادات والذكريات: als و wenn',
+  title: 'العادات والذكريات: als و wenn',
   titleGerman: 'Bräuche: als und wenn',
   sections: [
     ExplanationSection(

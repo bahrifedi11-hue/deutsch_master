@@ -5,7 +5,7 @@ import '../words/a2_perfect_mixed.dart';
 const a2PerfectMixed = Lesson(
   id: 'a2-10-perfect-mixed',
   levelCode: 'A2',
-  titleArabic: 'الماضي التامّ: الأفعال المختلطة و -ieren',
+  title: 'الماضي التامّ: الأفعال المختلطة و -ieren',
   titleGerman: 'Perfekt: Mischverben und Verben auf -ieren',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a1_numbers.dart';
 const a1Numbers = Lesson(
   id: 'a1-01-numbers',
   levelCode: 'A1',
-  titleArabic: 'الأرقام من 21 إلى مليون',
+  title: 'الأرقام من 21 إلى مليون',
   titleGerman: 'Zahlen ab 21',
   sections: [
     ExplanationSection(

@@ -38,10 +38,7 @@ class PlacementOfferCard extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 8),
-          Text(
-            context.l10n.placementOfferBody,
-            style: textTheme.bodyMedium,
-          ),
+          Text(context.l10n.placementOfferBody, style: textTheme.bodyMedium),
           const SizedBox(height: 12),
           FilledButton(
             key: const ValueKey('placement-offer-start'),
@@ -52,7 +49,9 @@ class PlacementOfferCard extends StatelessWidget {
             key: const ValueKey('placement-offer-skip'),
             onPressed: progress.skipPlacement,
             style: TextButton.styleFrom(foregroundColor: AppColors.black),
-            child: Text(context.l10n.placementStartFrom(GermanText.isolate('A0'))),
+            child: Text(
+              context.l10n.placementStartFrom(GermanText.isolate('A0')),
+            ),
           ),
         ],
       ),

@@ -80,7 +80,7 @@ void main() {
       'progress.completed_lessons': [a0Alphabet.id],
     });
     await tapVisible(tester, find.text('تابع'));
-    expect(find.text(a0Greetings.titleArabic), findsWidgets);
+    expect(find.text(a0Greetings.title), findsWidgets);
     expect(find.text('الدرس 2'), findsOneWidget);
     expect(find.byKey(const ValueKey('stage-grammar-study')), findsOneWidget);
   });

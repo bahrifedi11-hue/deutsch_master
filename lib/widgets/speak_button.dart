@@ -38,9 +38,8 @@ class _SpeakButtonState extends State<SpeakButton> {
       await speaker.speakLines([widget.text]);
     } on Object {
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(context.l10n.speakFailed)),
-        );
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(context.l10n.speakFailed)));
       }
     } finally {
       if (mounted) setState(() => _playing = false);

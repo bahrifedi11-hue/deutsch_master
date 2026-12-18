@@ -5,7 +5,7 @@ import '../words/a2_travel_planning.dart';
 const a2TravelPlanning = Lesson(
   id: 'a2-28-travel-planning',
   levelCode: 'A2',
-  titleArabic: 'التخطيط للسفر: إلى أين؟ وأين؟',
+  title: 'التخطيط للسفر: إلى أين؟ وأين؟',
   titleGerman: 'Reiseplanung: Wohin? und Wo?',
   sections: [
     ExplanationSection(

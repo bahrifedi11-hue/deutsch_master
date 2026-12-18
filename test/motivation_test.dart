@@ -262,7 +262,7 @@ void main() {
         (r) => Day.of(r.at) == Day.of(testNow),
       );
       expect(today, hasLength(2));
-      expect(today.first.body, contains(a0Alphabet.titleArabic));
+      expect(today.first.body, contains(a0Alphabet.title));
 
       await c.recordStudy(a0Alphabet, grammar);
       await Future<void>.delayed(Duration.zero);

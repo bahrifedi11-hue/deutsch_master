@@ -5,7 +5,7 @@ import '../words/a2_two_way_direction.dart';
 const a2TwoWayDirection = Lesson(
   id: 'a2-07-two-way-direction',
   levelCode: 'A2',
-  titleArabic: 'حروف الجرّ المزدوجة: إلى أين؟',
+  title: 'حروف الجرّ المزدوجة: إلى أين؟',
   titleGerman: 'Wechselpräpositionen: Wohin?',
   sections: [
     ExplanationSection(

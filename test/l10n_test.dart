@@ -45,12 +45,11 @@ void main() {
 
     test('الكود المولّد متّفق مع ملفات ARB', () {
       // كي يتبدّل ARB لازم `flutter gen-l10n` (ولا flutter pub get).
-      final arb =
-          jsonDecode(File('lib/l10n/arb/app_ar.arb').readAsStringSync())
-              as Map<String, Object?>;
-      final generated = File(
-        'lib/l10n/generated/app_localizations.dart',
-      ).readAsStringSync();
+      final arb = jsonDecode(
+        File('lib/l10n/arb/app_ar.arb').readAsStringSync(),
+      ) as Map<String, Object?>;
+      final generated = File('lib/l10n/generated/app_localizations.dart')
+          .readAsStringSync();
       final missing = [
         for (final key in arb.keys)
           if (!key.startsWith('@') &&

@@ -5,7 +5,7 @@ import '../words/a1_weather.dart';
 const a1Weather = Lesson(
   id: 'a1-18-weather',
   levelCode: 'A1',
-  titleArabic: 'الطقس والفصول',
+  title: 'الطقس والفصول',
   titleGerman: 'Das Wetter',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a2_accusative_prepositions.dart';
 const a2AccusativePrepositions = Lesson(
   id: 'a2-05-accusative-prepositions',
   levelCode: 'A2',
-  titleArabic: 'حروف الجرّ مع Akkusativ',
+  title: 'حروف الجرّ مع Akkusativ',
   titleGerman: 'Präpositionen mit Akkusativ',
   sections: [
     ExplanationSection(

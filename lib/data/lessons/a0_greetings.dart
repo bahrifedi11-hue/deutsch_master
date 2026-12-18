@@ -5,7 +5,7 @@ import '../words/a0_greetings.dart';
 const a0Greetings = Lesson(
   id: 'a0-02-greetings',
   levelCode: 'A0',
-  titleArabic: 'التحية',
+  title: 'التحية',
   titleGerman: 'Begrüßung',
   sections: [
     ExplanationSection(

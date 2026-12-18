@@ -5,7 +5,7 @@ import '../words/a1_articles.dart';
 const a1Articles = Lesson(
   id: 'a1-06-articles',
   levelCode: 'A1',
-  titleArabic: 'أدوات التعريف والتنكير',
+  title: 'أدوات التعريف والتنكير',
   titleGerman: 'der, die, das, ein, eine',
   sections: [
     ExplanationSection(

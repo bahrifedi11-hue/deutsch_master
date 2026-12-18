@@ -151,9 +151,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
             TextButton(
               key: const ValueKey('placement-skip'),
               onPressed: _skip,
-              child: Text(
-                l10n.placementSkip(GermanText.isolate('A0')),
-              ),
+              child: Text(l10n.placementSkip(GermanText.isolate('A0'))),
             ),
           ],
         ],
@@ -184,10 +182,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
             style: textTheme.bodyMedium,
           ),
           const SizedBox(height: 10),
-          Text(
-            l10n.placementHonesty,
-            style: textTheme.bodySmall,
-          ),
+          Text(l10n.placementHonesty, style: textTheme.bodySmall),
         ],
       ),
     );

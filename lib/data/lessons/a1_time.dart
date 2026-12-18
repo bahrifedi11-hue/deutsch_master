@@ -5,7 +5,7 @@ import '../words/a1_time.dart';
 const a1Time = Lesson(
   id: 'a1-13-time',
   levelCode: 'A1',
-  titleArabic: 'الساعة',
+  title: 'الساعة',
   titleGerman: 'Die Uhrzeit',
   sections: [
     ExplanationSection(

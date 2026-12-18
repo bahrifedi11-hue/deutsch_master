@@ -5,7 +5,7 @@ import '../words/a1_word_order.dart';
 const a1WordOrder = Lesson(
   id: 'a1-04-word-order',
   levelCode: 'A1',
-  titleArabic: 'ترتيب الجملة: الفعل في المكان الثاني',
+  title: 'ترتيب الجملة: الفعل في المكان الثاني',
   titleGerman: 'Satzbau: Verb an Position 2',
   sections: [
     ExplanationSection(

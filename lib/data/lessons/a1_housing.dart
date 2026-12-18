@@ -5,7 +5,7 @@ import '../words/a1_housing.dart';
 const a1Housing = Lesson(
   id: 'a1-22-housing',
   levelCode: 'A1',
-  titleArabic: 'السكن',
+  title: 'السكن',
   titleGerman: 'Wohnen',
   sections: [
     ExplanationSection(

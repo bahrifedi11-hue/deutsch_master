@@ -233,7 +233,10 @@ class _VocabularyTile extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(context.l10n.skillVocabulary, style: textTheme.titleMedium),
+                Text(
+                  context.l10n.skillVocabulary,
+                  style: textTheme.titleMedium,
+                ),
                 Text(
                   context.l10n.vocabularyMastered(
                     progress.masteredCount(level),
@@ -244,7 +247,9 @@ class _VocabularyTile extends StatelessWidget {
                 Text(
                   due == 0
                       ? context.l10n.noReviewToday
-                      : context.l10n.dailyReviewColon(context.l10n.countCards(due)),
+                      : context.l10n.dailyReviewColon(
+                          context.l10n.countCards(due),
+                        ),
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.primary,
                     fontWeight: FontWeight.w700,
@@ -728,7 +733,7 @@ class _LessonTile extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  context.l10n.continueLesson(number, lesson.titleArabic),
+                  context.l10n.continueLesson(number, lesson.title),
                   style: textTheme.titleMedium?.copyWith(color: muted),
                 ),
                 const SizedBox(height: 2),

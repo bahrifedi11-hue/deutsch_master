@@ -5,7 +5,7 @@ import '../words/a0_w_questions.dart';
 const a0WQuestions = Lesson(
   id: 'a0-10-w-questions',
   levelCode: 'A0',
-  titleArabic: 'الأسئلة البسيطة',
+  title: 'الأسئلة البسيطة',
   titleGerman: 'W-Fragen',
   sections: [
     ExplanationSection(

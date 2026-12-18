@@ -90,7 +90,7 @@ void main() {
     expect(progress.statusOf(a0Greetings), LessonStatus.unlocked);
 
     await tapVisible(tester, find.text('الدرس التالي'));
-    expect(find.text(a0Greetings.titleArabic), findsWidgets);
+    expect(find.text(a0Greetings.title), findsWidgets);
   });
 
   testWidgets('رسوب ← تمارين الدعم ← محاولة ثانية', (tester) async {

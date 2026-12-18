@@ -76,7 +76,7 @@ void main() {
           expect(r.id, startsWith('${level.code.toLowerCase()}-reading-'));
           expect(lessonIds, contains(r.afterLessonId), reason: r.id);
           expect(r.title.trim(), isNotEmpty);
-          expect(r.titleArabic.trim(), isNotEmpty);
+          expect(r.titleTranslation.trim(), isNotEmpty);
         }
       });
 

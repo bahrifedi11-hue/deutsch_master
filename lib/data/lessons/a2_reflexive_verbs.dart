@@ -5,7 +5,7 @@ import '../words/a2_reflexive_verbs.dart';
 const a2ReflexiveVerbs = Lesson(
   id: 'a2-22-reflexive-verbs',
   levelCode: 'A2',
-  titleArabic: 'الأفعال المنعكسة',
+  title: 'الأفعال المنعكسة',
   titleGerman: 'Reflexive Verben',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a1_present_irregular.dart';
 const a1PresentIrregular = Lesson(
   id: 'a1-03-present-irregular',
   levelCode: 'A1',
-  titleArabic: 'المضارع: تغيّر حرف العلّة',
+  title: 'المضارع: تغيّر حرف العلّة',
   titleGerman: 'Präsens: Vokalwechsel',
   sections: [
     ExplanationSection(

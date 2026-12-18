@@ -5,7 +5,7 @@ import '../words/a2_two_way_location.dart';
 const a2TwoWayLocation = Lesson(
   id: 'a2-06-two-way-location',
   levelCode: 'A2',
-  titleArabic: 'حروف الجرّ المزدوجة: أين؟',
+  title: 'حروف الجرّ المزدوجة: أين؟',
   titleGerman: 'Wechselpräpositionen: Wo?',
   sections: [
     ExplanationSection(

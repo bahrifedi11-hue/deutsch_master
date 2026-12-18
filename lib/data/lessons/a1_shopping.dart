@@ -5,7 +5,7 @@ import '../words/a1_shopping.dart';
 const a1Shopping = Lesson(
   id: 'a1-21-shopping',
   levelCode: 'A1',
-  titleArabic: 'التسوّق',
+  title: 'التسوّق',
   titleGerman: 'Einkaufen',
   sections: [
     ExplanationSection(

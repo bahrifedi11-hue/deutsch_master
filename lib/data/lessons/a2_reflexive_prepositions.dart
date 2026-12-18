@@ -5,7 +5,7 @@ import '../words/a2_reflexive_prepositions.dart';
 const a2ReflexivePrepositions = Lesson(
   id: 'a2-23-reflexive-prepositions',
   levelCode: 'A2',
-  titleArabic: 'أفعال منعكسة مع حروف جر',
+  title: 'أفعال منعكسة مع حروف جر',
   titleGerman: 'Reflexive Verben mit Präposition',
   sections: [
     ExplanationSection(

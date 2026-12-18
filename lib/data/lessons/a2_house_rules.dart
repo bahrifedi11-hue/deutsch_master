@@ -5,7 +5,7 @@ import '../words/a2_house_rules.dart';
 const a2HouseRules = Lesson(
   id: 'a2-31-house-rules',
   levelCode: 'A2',
-  titleArabic: 'نظام البيت والإصلاحات: lassen',
+  title: 'نظام البيت والإصلاحات: lassen',
   titleGerman: 'Hausordnung und Reparaturen: lassen',
   sections: [
     ExplanationSection(

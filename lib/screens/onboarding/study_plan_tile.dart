@@ -24,12 +24,18 @@ class StudyPlanTile extends StatelessWidget {
           if (plan == null)
             Text(l10n.planEmpty, style: textTheme.bodyMedium)
           else ...[
-            Text(l10n.planGoalLine(l10n.planGoal(plan)), style: textTheme.bodyMedium),
+            Text(
+              l10n.planGoalLine(l10n.planGoal(plan)),
+              style: textTheme.bodyMedium,
+            ),
             Text(
               l10n.planMinutesLine(l10n.countMinutes(plan.dailyMinutes)),
               style: textTheme.bodyMedium,
             ),
-            Text(l10n.planDaysLine(l10n.planDays(plan)), style: textTheme.bodyMedium),
+            Text(
+              l10n.planDaysLine(l10n.planDays(plan)),
+              style: textTheme.bodyMedium,
+            ),
             Text.rich(
               TextSpan(
                 children: [

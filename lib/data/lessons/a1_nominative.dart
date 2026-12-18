@@ -5,7 +5,7 @@ import '../words/a1_nominative.dart';
 const a1Nominative = Lesson(
   id: 'a1-08-nominative',
   levelCode: 'A1',
-  titleArabic: 'الحالة الأولى والصفة بعد sein',
+  title: 'الحالة الأولى والصفة بعد sein',
   titleGerman: 'Nominativ',
   sections: [
     ExplanationSection(

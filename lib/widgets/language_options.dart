@@ -79,10 +79,7 @@ class _LanguageTile extends StatelessWidget {
           color: enabled ? AppColors.primary : AppColors.locked,
         ),
         // الاسم بلغتو وباتجاهها («Français» LTR حتى في واجهة عربية).
-        title: Text(
-          language.nativeName,
-          textDirection: language.direction,
-        ),
+        title: Text(language.nativeName, textDirection: language.direction),
         subtitle: subtitle == null
             ? null
             : Text(

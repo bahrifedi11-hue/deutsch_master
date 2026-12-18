@@ -5,7 +5,7 @@ import '../words/a2_past_modal_verbs.dart';
 const a2PastModalVerbs = Lesson(
   id: 'a2-11-past-modal-verbs',
   levelCode: 'A2',
-  titleArabic: 'الماضي البسيط للأفعال المساعدة',
+  title: 'الماضي البسيط للأفعال المساعدة',
   titleGerman: 'Präteritum der Modalverben',
   sections: [
     ExplanationSection(

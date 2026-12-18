@@ -3,10 +3,12 @@ import 'word.dart';
 
 /// جملة أو كلمة ألمانية مع ترجمتها، وتلميح نطق اختياري بالحروف العربية.
 class Phrase {
-  const Phrase(this.german, this.arabic, {this.hint});
+  const Phrase(this.german, this.translation, {this.hint});
 
   final String german;
-  final String arabic;
+
+  /// الترجمة بلغة المصدر (العربية).
+  final String translation;
   final String? hint;
 }
 
@@ -36,7 +38,7 @@ class Lesson {
   const Lesson({
     required this.id,
     required this.levelCode,
-    required this.titleArabic,
+    required this.title,
     required this.titleGerman,
     required this.sections,
     required this.examples,
@@ -49,7 +51,9 @@ class Lesson {
   /// معرّف ثابت يُستعمل في حفظ التقدّم؛ ما يتبدّلش بعد النشر.
   final String id;
   final String levelCode;
-  final String titleArabic;
+
+  /// العنوان بلغة المصدر (العربية)، و[titleGerman] بالألماني.
+  final String title;
   final String titleGerman;
   final List<ExplanationSection> sections;
   final List<Phrase> examples;

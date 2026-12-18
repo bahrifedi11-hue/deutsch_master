@@ -5,7 +5,7 @@ import '../words/a1_questions.dart';
 const a1Questions = Lesson(
   id: 'a1-05-questions',
   levelCode: 'A1',
-  titleArabic: 'الأسئلة ولغة الصف',
+  title: 'الأسئلة ولغة الصف',
   titleGerman: 'Fragen im Kurs',
   sections: [
     ExplanationSection(

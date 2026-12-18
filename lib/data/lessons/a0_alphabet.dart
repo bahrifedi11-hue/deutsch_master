@@ -5,7 +5,7 @@ import '../words/a0_alphabet.dart';
 const a0Alphabet = Lesson(
   id: 'a0-01-alphabet',
   levelCode: 'A0',
-  titleArabic: 'الحروف والنطق',
+  title: 'الحروف والنطق',
   titleGerman: 'Das Alphabet',
   sections: [
     ExplanationSection(

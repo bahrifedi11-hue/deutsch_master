@@ -5,7 +5,7 @@ import '../words/a0_numbers.dart';
 const a0Numbers = Lesson(
   id: 'a0-04-numbers',
   levelCode: 'A0',
-  titleArabic: 'الأرقام من 0 إلى 20',
+  title: 'الأرقام من 0 إلى 20',
   titleGerman: 'Zahlen 0–20',
   sections: [
     ExplanationSection(

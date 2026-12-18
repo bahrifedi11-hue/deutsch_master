@@ -5,7 +5,7 @@ import '../words/a2_dative_articles.dart';
 const a2DativeArticles = Lesson(
   id: 'a2-01-dative-articles',
   levelCode: 'A2',
-  titleArabic: 'حالة Dativ: الأدوات',
+  title: 'حالة Dativ: الأدوات',
   titleGerman: 'Dativ: Artikel',
   sections: [
     ExplanationSection(

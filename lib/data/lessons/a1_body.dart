@@ -5,7 +5,7 @@ import '../words/a1_body.dart';
 const a1Body = Lesson(
   id: 'a1-26-body',
   levelCode: 'A1',
-  titleArabic: 'الجسم',
+  title: 'الجسم',
   titleGerman: 'Der Körper',
   sections: [
     ExplanationSection(

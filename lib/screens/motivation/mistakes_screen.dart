@@ -48,10 +48,7 @@ class MistakesScreen extends StatelessWidget {
                 24 + MediaQuery.paddingOf(context).bottom,
               ),
               children: [
-                Text(
-                  context.l10n.mistakesRule,
-                  style: textTheme.bodyMedium,
-                ),
+                Text(context.l10n.mistakesRule, style: textTheme.bodyMedium),
                 const SizedBox(height: 12),
                 FilledButton.icon(
                   key: const ValueKey('mistakes-practice'),
@@ -75,7 +72,7 @@ class MistakesScreen extends StatelessWidget {
                         color: AppColors.primary,
                       ),
                       title: Text(
-                        progress.mistakeLesson(e.value.first)?.titleArabic ??
+                        progress.mistakeLesson(e.value.first)?.title ??
                             context.l10n.lessonFallback,
                       ),
                       subtitle: Text(

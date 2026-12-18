@@ -5,7 +5,7 @@ import '../words/a1_negation.dart';
 const a1Negation = Lesson(
   id: 'a1-11-negation',
   levelCode: 'A1',
-  titleArabic: 'النفي',
+  title: 'النفي',
   titleGerman: 'nicht und kein',
   sections: [
     ExplanationSection(

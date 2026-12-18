@@ -5,7 +5,7 @@ import '../words/a2_dative_pronouns.dart';
 const a2DativePronouns = Lesson(
   id: 'a2-02-dative-pronouns',
   levelCode: 'A2',
-  titleArabic: 'ضمائر Dativ',
+  title: 'ضمائر Dativ',
   titleGerman: 'Personalpronomen im Dativ',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a1_plural.dart';
 const a1Plural = Lesson(
   id: 'a1-07-plural',
   levelCode: 'A1',
-  titleArabic: 'الجمع',
+  title: 'الجمع',
   titleGerman: 'Plural',
   sections: [
     ExplanationSection(

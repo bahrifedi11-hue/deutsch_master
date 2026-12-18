@@ -5,7 +5,7 @@ import '../words/a2_hospital.dart';
 const a2Hospital = Lesson(
   id: 'a2-25-hospital',
   levelCode: 'A2',
-  titleArabic: 'في المستشفى: Dativ مع الجسم',
+  title: 'في المستشفى: Dativ مع الجسم',
   titleGerman: 'Im Krankenhaus: Dativ beim Körper',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a1_doctor.dart';
 const a1Doctor = Lesson(
   id: 'a1-27-doctor',
   levelCode: 'A1',
-  titleArabic: 'عند الطبيب',
+  title: 'عند الطبيب',
   titleGerman: 'Beim Arzt',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a2_family_celebrations.dart';
 const a2FamilyCelebrations = Lesson(
   id: 'a2-33-family-celebrations',
   levelCode: 'A2',
-  titleArabic: 'أعياد العائلة: المفعولان',
+  title: 'أعياد العائلة: المفعولان',
   titleGerman: 'Familienfeste: Dativ und Akkusativ',
   sections: [
     ExplanationSection(

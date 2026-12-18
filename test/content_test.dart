@@ -104,10 +104,10 @@ void main() {
           final count = lesson.levelCode == 'A0' ? 30 : 23;
           expect(lesson.words, hasLength(count));
           expect(lesson.words.map((w) => w.key).toSet(), hasLength(count));
-          expect(lesson.words.map((w) => w.arabic).toSet(), hasLength(count));
+          expect(lesson.words.map((w) => w.meaning).toSet(), hasLength(count));
           for (final w in lesson.words) {
             expect(w.example, isNotEmpty);
-            expect(w.exampleArabic, isNotEmpty);
+            expect(w.exampleTranslation, isNotEmpty);
             if (w.isNoun) expect(w.display, startsWith(w.article!.name));
           }
         });

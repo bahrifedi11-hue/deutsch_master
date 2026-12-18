@@ -5,7 +5,7 @@ import '../words/a2_travel_problems.dart';
 const a2TravelProblems = Lesson(
   id: 'a2-29-travel-problems',
   levelCode: 'A2',
-  titleArabic: 'مشاكل في الطريق: deshalb و trotzdem',
+  title: 'مشاكل في الطريق: deshalb و trotzdem',
   titleGerman: 'Probleme unterwegs: deshalb und trotzdem',
   sections: [
     ExplanationSection(

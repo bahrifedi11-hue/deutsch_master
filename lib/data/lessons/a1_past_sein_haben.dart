@@ -5,7 +5,7 @@ import '../words/a1_past_sein_haben.dart';
 const a1PastSeinHaben = Lesson(
   id: 'a1-35-past-sein-haben',
   levelCode: 'A1',
-  titleArabic: 'الماضي: war و hatte',
+  title: 'الماضي: war و hatte',
   titleGerman: 'Präteritum von sein und haben',
   sections: [
     ExplanationSection(

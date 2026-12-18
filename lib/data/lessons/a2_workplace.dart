@@ -5,7 +5,7 @@ import '../words/a2_workplace.dart';
 const a2Workplace = Lesson(
   id: 'a2-27-workplace',
   levelCode: 'A2',
-  titleArabic: 'في مكان العمل: zu + المصدر',
+  title: 'في مكان العمل: zu + المصدر',
   titleGerman: 'Am Arbeitsplatz: Infinitiv mit zu',
   sections: [
     ExplanationSection(

@@ -56,10 +56,7 @@ class _ExamsScreenState extends State<ExamsScreen> {
           onSelectionChanged: (s) => setState(() => _format = s.first),
         ),
         const SizedBox(height: 12),
-        Text(
-          context.l10n.examsDisclaimer,
-          style: textTheme.bodySmall,
-        ),
+        Text(context.l10n.examsDisclaimer, style: textTheme.bodySmall),
         if (kDebugMode) ...[
           const SizedBox(height: 12),
           _DeveloperCard(progress: progress),
@@ -276,9 +273,7 @@ class _ExamTile extends StatelessWidget {
             ScaffoldMessenger.of(context)
               ..hideCurrentSnackBar()
               ..showSnackBar(
-                SnackBar(
-                  content: Text(context.l10n.practiceExamComingSoon),
-                ),
+                SnackBar(content: Text(context.l10n.practiceExamComingSoon)),
               );
           } else {
             ExamScreen.open(context, exam);

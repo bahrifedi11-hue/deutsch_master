@@ -5,7 +5,7 @@ import '../words/a2_flat_hunting.dart';
 const a2FlatHunting = Lesson(
   id: 'a2-30-flat-hunting',
   levelCode: 'A2',
-  titleArabic: 'البحث عن شقة: الجملة الموصولة',
+  title: 'البحث عن شقة: الجملة الموصولة',
   titleGerman: 'Wohnungssuche: Relativsätze',
   sections: [
     ExplanationSection(

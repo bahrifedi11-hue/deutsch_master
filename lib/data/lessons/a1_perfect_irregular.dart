@@ -5,7 +5,7 @@ import '../words/a1_perfect_irregular.dart';
 const a1PerfectIrregular = Lesson(
   id: 'a1-33-perfect-irregular',
   levelCode: 'A1',
-  titleArabic: 'الماضي التام (2): أفعال غير منتظمة',
+  title: 'الماضي التام (2): أفعال غير منتظمة',
   titleGerman: 'Perfekt: unregelmäßige Verben',
   sections: [
     ExplanationSection(

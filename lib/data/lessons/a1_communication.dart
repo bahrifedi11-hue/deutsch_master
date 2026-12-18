@@ -5,7 +5,7 @@ import '../words/a1_communication.dart';
 const a1Communication = Lesson(
   id: 'a1-29-communication',
   levelCode: 'A1',
-  titleArabic: 'الهاتف والإنترنت',
+  title: 'الهاتف والإنترنت',
   titleGerman: 'Telefon und Internet',
   sections: [
     ExplanationSection(

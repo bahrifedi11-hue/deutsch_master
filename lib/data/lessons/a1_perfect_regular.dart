@@ -5,7 +5,7 @@ import '../words/a1_perfect_regular.dart';
 const a1PerfectRegular = Lesson(
   id: 'a1-32-perfect-regular',
   levelCode: 'A1',
-  titleArabic: 'الماضي التام (1): مع haben',
+  title: 'الماضي التام (1): مع haben',
   titleGerman: 'Perfekt mit haben',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a1_hobbies.dart';
 const a1Hobbies = Lesson(
   id: 'a1-28-hobbies',
   levelCode: 'A1',
-  titleArabic: 'الهوايات ووقت الفراغ',
+  title: 'الهوايات ووقت الفراغ',
   titleGerman: 'Hobbys und Freizeit',
   sections: [
     ExplanationSection(

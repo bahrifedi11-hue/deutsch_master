@@ -5,7 +5,7 @@ import '../words/a0_introductions.dart';
 const a0Introductions = Lesson(
   id: 'a0-03-introductions',
   levelCode: 'A0',
-  titleArabic: 'التعارف',
+  title: 'التعارف',
   titleGerman: 'Wie heißt du?',
   sections: [
     ExplanationSection(

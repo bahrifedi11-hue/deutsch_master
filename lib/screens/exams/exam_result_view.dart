@@ -89,10 +89,7 @@ class ExamResultView extends StatelessWidget {
             ),
           ] else if (exam.sections.any((s) => !s.isScored)) ...[
             const SizedBox(height: 12),
-            Text(
-              l10n.practiceUnscoredNote,
-              style: textTheme.bodySmall,
-            ),
+            Text(l10n.practiceUnscoredNote, style: textTheme.bodySmall),
           ],
         ],
       ),
@@ -327,7 +324,10 @@ class _Guidance extends StatelessWidget {
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
-                      l10n.nextLevelUnlocked(code, GermanText.isolate(nextCode)),
+                      l10n.nextLevelUnlocked(
+                        code,
+                        GermanText.isolate(nextCode),
+                      ),
                       style: textTheme.bodyMedium,
                     ),
                   ),
@@ -368,7 +368,7 @@ class _Guidance extends StatelessWidget {
               title: Text(
                 l10n.continueLesson(
                   progress.lessonNumber(lesson),
-                  lesson.titleArabic,
+                  lesson.title,
                 ),
               ),
               subtitle: GermanText(lesson.titleGerman),

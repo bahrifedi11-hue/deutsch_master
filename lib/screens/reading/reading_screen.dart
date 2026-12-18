@@ -326,7 +326,7 @@ class _ReadingScreenState extends State<ReadingScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(passage.titleArabic, style: textTheme.titleMedium),
+          Text(passage.titleTranslation, style: textTheme.titleMedium),
           const SizedBox(height: 12),
           Center(child: SpeakButton(text: passage.text, large: true)),
           const SizedBox(height: 16),
@@ -995,10 +995,7 @@ class _ExplainCard extends StatelessWidget {
             ),
             const SizedBox(height: 6),
             if (!available)
-              Text(
-                context.l10n.explainMistakesSoon,
-                style: textTheme.bodySmall,
-              )
+              Text(context.l10n.explainMistakesSoon, style: textTheme.bodySmall)
             else if (loading)
               const Center(child: CircularProgressIndicator())
             else if (explanation != null)

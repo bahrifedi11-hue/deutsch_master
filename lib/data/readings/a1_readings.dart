@@ -8,7 +8,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-02-present-regular',
     title: 'Rechnen mit dem Großvater',
-    titleArabic: 'الحساب مع الجدّ',
+    titleTranslation: 'الحساب مع الجدّ',
     text:
         'Lea ist acht Jahre alt. Heute besucht sie ihren Großvater. Er erklärt '
         'ihr Zahlen. „Wir üben zusammen“, sagt er. „Wie viel ist dreißig plus '
@@ -51,7 +51,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-04-word-order',
     title: 'Ein Samstag im Garten',
-    titleArabic: 'سبت في الحديقة',
+    titleTranslation: 'سبت في الحديقة',
     text:
         'Am Samstag treffen wir uns bei Mia im Garten: Mia, Jonas und ich. '
         'Zuerst backen wir Brot. Mia sagt: „Ich empfehle frische Milch und viel '
@@ -95,7 +95,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-06-articles',
     title: 'Im Deutschkurs und zu Hause',
-    titleArabic: 'في درس الألمانية وفي البيت',
+    titleTranslation: 'في درس الألمانية وفي البيت',
     text:
         'Montag im Deutschkurs. Die Lehrerin, Frau Sommer, schreibt ein Wort '
         'an die Tafel: „Wohnung“. „Was bedeutet das?“, fragt sie. Ahmed nimmt '
@@ -142,7 +142,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-07-plural',
     title: 'Ein Koffer für den Winter',
-    titleArabic: 'حقيبة للشتاء',
+    titleTranslation: 'حقيبة للشتاء',
     text:
         'Nora fährt im Dezember zu ihrer Tante. Die Tante wohnt in einem Dorf '
         'in Österreich, und dort ist es im Winter sehr kalt. Was braucht Nora? '
@@ -181,7 +181,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-09-accusative',
     title: 'Ein Paket für Tunis',
-    titleArabic: 'طرد إلى تونس',
+    titleTranslation: 'طرد إلى تونس',
     text:
         'Herr Demir geht zur Post. Er möchte ein Paket an seine Schwester in '
         'Tunis schicken. Im Paket sind viele Sachen: ein Buch, ein Handy, '
@@ -231,7 +231,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-11-negation',
     title: 'Die Einladung',
-    titleArabic: 'الدعوة',
+    titleTranslation: 'الدعوة',
     text:
         'Sara und Tom möchten heiraten. Sie lieben sich seit drei Jahren. Ihre '
         'Beziehung ist sehr gut. Im Juni ist die Hochzeit, und vorher machen '
@@ -277,7 +277,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-13-time',
     title: 'Ein Formular am Morgen',
-    titleArabic: 'استمارة في الصباح',
+    titleTranslation: 'استمارة في الصباح',
     text:
         'Nadia ist neu in der Stadt. Sie muss eine Anmeldung machen, und '
         'zwar am Dienstag um halb neun am Vormittag. Ihr Wecker klingelt '
@@ -322,7 +322,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-14-separable-verbs',
     title: 'Mein Tagesablauf',
-    titleArabic: 'يومي',
+    titleTranslation: 'يومي',
     text:
         'Ich heiße Karim, und das ist mein Alltag. Mein Tagesablauf ist immer '
         'gleich. Um sechs Uhr muss ich aufwachen, aber ich möchte nicht '
@@ -369,7 +369,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-16-modal-verbs-1',
     title: 'Ein neuer Plan im Herbst',
-    titleArabic: 'خطة جديدة في الخريف',
+    titleTranslation: 'خطة جديدة في الخريف',
     text:
         'Es ist Anfang September, und bald kommt der Herbst. Die Ferien sind '
         'zu Ende. Lukas schaut in seinen Kalender und denkt: „Ich möchte etwas '
@@ -424,7 +424,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-18-weather',
     title: 'Ein Tag beim Amt',
-    titleArabic: 'يوم في الإدارة',
+    titleTranslation: 'يوم في الإدارة',
     text:
         'Heute muss Amira zum Amt. Sie will einen neuen Pass beantragen. Am '
         'Morgen hört sie den Wetterbericht im Radio: „Heute ist es bewölkt und '
@@ -470,7 +470,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-20-restaurant',
     title: 'Familie Nasser isst gern',
-    titleArabic: 'عائلة ناصر تحبّ الأكل',
+    titleTranslation: 'عائلة ناصر تحبّ الأكل',
     text:
         'Familie Nasser isst gern und viel. Zum Frühstück gibt es immer '
         'Brötchen mit Butter und Marmelade, ein Ei und Obst. Der Vater trinkt '
@@ -521,7 +521,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-21-shopping',
     title: 'Einkaufen am Samstag',
-    titleArabic: 'التسوّق يوم السبت',
+    titleTranslation: 'التسوّق يوم السبت',
     text:
         'Jeden Samstag geht Frau Yilmaz einkaufen. Zuerst geht sie auf den '
         'Markt. Dort ist das Obst frisch, und der Preis ist gut. Sie kauft ein '
@@ -571,7 +571,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-23-imperative',
     title: 'Eine Wohnung im Zentrum',
-    titleArabic: 'شقّة في وسط المدينة',
+    titleTranslation: 'شقّة في وسط المدينة',
     text:
         'Malik will umziehen. Er liest eine Anzeige: „Wohnung zu mieten, 60 '
         'Quadratmeter, im dritten Stock, mit Aufzug und Balkon. Küche, Bad, '
@@ -630,7 +630,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-25-work',
     title: 'Im Zug zur Arbeit',
-    titleArabic: 'في القطار إلى العمل',
+    titleTranslation: 'في القطار إلى العمل',
     text:
         'Jeden Morgen um sieben steht Jana am Bahnhof auf Gleis vier. Sie hat '
         'eine Fahrkarte für den ganzen Monat. Sie schaut auf den Fahrplan: Die '
@@ -681,7 +681,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-27-doctor',
     title: 'Ein Morgen in der Praxis',
-    titleArabic: 'صباح في العيادة',
+    titleTranslation: 'صباح في العيادة',
     text:
         'Yusuf fühlt sich seit drei Tagen nicht gut. Er hat Kopfschmerzen und '
         'Fieber, und der Hals tut weh. Auch der Rücken und die Schulter können '
@@ -734,7 +734,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-28-hobbies',
     title: 'Was machst du in deiner Freizeit?',
-    titleArabic: 'ماذا تفعل في وقت فراغك؟',
+    titleTranslation: 'ماذا تفعل في وقت فراغك؟',
     text:
         'In unserem Deutschkurs sprechen wir heute über Freizeit. Die '
         'Lehrerin fragt jeden: „Was ist dein Hobby? Was machst du gern?“\n\n'
@@ -784,7 +784,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-30-celebrations',
     title: 'Eine Überraschung für Rosa',
-    titleArabic: 'مفاجأة للجدّة',
+    titleTranslation: 'مفاجأة للجدّة',
     text:
         'Bald hat Großmutter Rosa Geburtstag. Sie wird achtzig! Ihre Enkelin Lina '
         'möchte eine Feier machen, aber Rosa soll nichts wissen. Es soll eine '
@@ -842,7 +842,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-32-perfect-regular',
     title: 'Vor dem Urlaub',
-    titleArabic: 'قبل العطلة',
+    titleTranslation: 'قبل العطلة',
     text:
         'Familie Schuster plant eine Reise. Im Sommer wollen sie Urlaub machen, '
         'aber nicht im Ausland. Sie wollen an einen See in den Bergen fahren. '
@@ -903,7 +903,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-34-perfect-sein',
     title: 'Ein Ausflug mit Abenteuer',
-    titleArabic: 'رحلة فيها مغامرة',
+    titleTranslation: 'رحلة فيها مغامرة',
     text:
         'Neulich hat die Kinder von Frau Weber einen Ausflug gemacht. Vorher haben alle '
         'gesagt: „Wir möchten etwas erleben!“ Zuerst sind sie in den Zoo '
@@ -955,7 +955,7 @@ const a1Readings = <ReadingPassage>[
     levelCode: 'A1',
     afterLessonId: 'a1-35-past-sein-haben',
     title: 'Mein Lebenslauf',
-    titleArabic: 'سيرتي الذاتية',
+    titleTranslation: 'سيرتي الذاتية',
     text:
         'Ich heiße Samira Haddad und bin dreißig Jahre alt. Ich schreibe eine '
         'Bewerbung für eine Stelle als Krankenpflegerin. Dafür brauche ich '

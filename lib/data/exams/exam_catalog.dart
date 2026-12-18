@@ -5,6 +5,9 @@ import 'goethe_a1_01.dart';
 abstract final class ExamCatalog {
   static const _exams = <PracticeExam>[goetheA1Exam01];
 
+  /// الامتحانات الجاهزة الكل.
+  static List<PracticeExam> get all => _exams;
+
   /// الامتحان رقم [number] (من 1 لـ [examsPerLevel])، ولا null كان مازال
   /// ما تكتبش.
   static PracticeExam? find(ExamFormat format, String levelCode, int number) {

@@ -5,7 +5,7 @@ import '../words/a1_possessives.dart';
 const a1Possessives = Lesson(
   id: 'a1-12-possessives',
   levelCode: 'A1',
-  titleArabic: 'أدوات الملكية والبيانات الشخصية',
+  title: 'أدوات الملكية والبيانات الشخصية',
   titleGerman: 'Possessivartikel',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a1_appointments.dart';
 const a1Appointments = Lesson(
   id: 'a1-15-appointments',
   levelCode: 'A1',
-  titleArabic: 'المواعيد والتواريخ',
+  title: 'المواعيد والتواريخ',
   titleGerman: 'Termine und Datum',
   sections: [
     ExplanationSection(

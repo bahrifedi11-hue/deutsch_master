@@ -5,7 +5,7 @@ import '../words/a1_restaurant.dart';
 const a1Restaurant = Lesson(
   id: 'a1-20-restaurant',
   levelCode: 'A1',
-  titleArabic: 'في المطعم والمقهى',
+  title: 'في المطعم والمقهى',
   titleGerman: 'Im Restaurant',
   sections: [
     ExplanationSection(

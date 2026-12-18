@@ -146,7 +146,7 @@ class _ReadingTile extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 GermanText(passage.title, style: textTheme.titleMedium),
-                Text(passage.titleArabic, style: textTheme.bodyMedium),
+                Text(passage.titleTranslation, style: textTheme.bodyMedium),
                 Text(
                   status,
                   style: textTheme.bodySmall?.copyWith(

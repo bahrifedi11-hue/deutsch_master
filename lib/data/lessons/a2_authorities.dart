@@ -5,7 +5,7 @@ import '../words/a2_authorities.dart';
 const a2Authorities = Lesson(
   id: 'a2-32-authorities',
   levelCode: 'A2',
-  titleArabic: 'في الإدارة: الطلب المهذّب',
+  title: 'في الإدارة: الطلب المهذّب',
   titleGerman: 'Auf dem Amt: höfliche Bitten',
   sections: [
     ExplanationSection(

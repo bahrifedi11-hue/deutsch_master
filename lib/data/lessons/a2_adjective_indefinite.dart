@@ -5,7 +5,7 @@ import '../words/a2_adjective_indefinite.dart';
 const a2AdjectiveIndefinite = Lesson(
   id: 'a2-16-adjective-indefinite',
   levelCode: 'A2',
-  titleArabic: 'نهايات الصفة بعد ein/kein/mein',
+  title: 'نهايات الصفة بعد ein/kein/mein',
   titleGerman: 'Adjektivdeklination: unbestimmter Artikel',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a2_time_prepositions.dart';
 const a2TimePrepositions = Lesson(
   id: 'a2-08-time-prepositions',
   levelCode: 'A2',
-  titleArabic: 'حروف الجرّ الزمنية',
+  title: 'حروف الجرّ الزمنية',
   titleGerman: 'Temporale Präpositionen',
   sections: [
     ExplanationSection(

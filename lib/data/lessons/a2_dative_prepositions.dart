@@ -5,7 +5,7 @@ import '../words/a2_dative_prepositions.dart';
 const a2DativePrepositions = Lesson(
   id: 'a2-04-dative-prepositions',
   levelCode: 'A2',
-  titleArabic: 'حروف الجرّ مع Dativ',
+  title: 'حروف الجرّ مع Dativ',
   titleGerman: 'Präpositionen mit Dativ',
   sections: [
     ExplanationSection(

@@ -46,9 +46,9 @@ extension ModelLabels on AppLocalizations {
   };
 
   /// أيام الدراسة بالترتيب.
-  String planDays(StudyPlan plan) => [
-    for (final d in plan.days.toList()..sort()) weekday(d),
-  ].join(listSeparator);
+  String planDays(StudyPlan plan) =>
+      [for (final d in plan.days.toList()..sort()) weekday(d)]
+          .join(listSeparator);
 }
 
 extension MotivationLabels on AppLocalizations {

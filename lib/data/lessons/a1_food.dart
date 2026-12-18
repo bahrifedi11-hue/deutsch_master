@@ -5,7 +5,7 @@ import '../words/a1_food.dart';
 const a1Food = Lesson(
   id: 'a1-19-food',
   levelCode: 'A1',
-  titleArabic: 'الأكل والشرب',
+  title: 'الأكل والشرب',
   titleGerman: 'Essen und Trinken',
   sections: [
     ExplanationSection(

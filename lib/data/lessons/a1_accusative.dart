@@ -5,7 +5,7 @@ import '../words/a1_accusative.dart';
 const a1Accusative = Lesson(
   id: 'a1-09-accusative',
   levelCode: 'A1',
-  titleArabic: 'الحالة الثانية: المفعول به',
+  title: 'الحالة الثانية: المفعول به',
   titleGerman: 'Akkusativ',
   sections: [
     ExplanationSection(

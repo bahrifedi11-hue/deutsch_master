@@ -5,7 +5,7 @@ import '../words/a0_pronouns.dart';
 const a0Pronouns = Lesson(
   id: 'a0-08-pronouns',
   levelCode: 'A0',
-  titleArabic: 'الضمائر الشخصية',
+  title: 'الضمائر الشخصية',
   titleGerman: 'Personalpronomen',
   sections: [
     ExplanationSection(

@@ -5,7 +5,7 @@ import '../words/a2_wenn.dart';
 const a2Wenn = Lesson(
   id: 'a2-20-wenn',
   levelCode: 'A2',
-  titleArabic: 'الشرط: wenn',
+  title: 'الشرط: wenn',
   titleGerman: 'Nebensätze mit wenn',
   sections: [
     ExplanationSection(

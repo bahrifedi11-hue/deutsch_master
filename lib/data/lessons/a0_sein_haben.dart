@@ -5,7 +5,7 @@ import '../words/a0_sein_haben.dart';
 const a0SeinHaben = Lesson(
   id: 'a0-09-sein-haben',
   levelCode: 'A0',
-  titleArabic: 'فعلا الكينونة والملكية',
+  title: 'فعلا الكينونة والملكية',
   titleGerman: 'sein und haben',
   sections: [
     ExplanationSection(

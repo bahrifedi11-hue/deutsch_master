@@ -168,7 +168,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     style: OutlinedButton.styleFrom(
                       minimumSize: const Size.fromHeight(48),
                     ),
-                    child: Text(l10n.onboardingStartA0(GermanText.isolate('A0'))),
+                    child: Text(
+                      l10n.onboardingStartA0(GermanText.isolate('A0')),
+                    ),
                   ),
                 ],
               )
@@ -327,10 +329,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       children: [
         Text(l10n.onboardingScheduleQuestion, style: textTheme.titleLarge),
         const SizedBox(height: 4),
-        Text(
-          l10n.onboardingScheduleNote,
-          style: textTheme.bodyMedium,
-        ),
+        Text(l10n.onboardingScheduleNote, style: textTheme.bodyMedium),
         const SizedBox(height: 12),
         Wrap(
           spacing: 8,
@@ -397,10 +396,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           style: textTheme.bodyLarge,
         ),
         const SizedBox(height: 12),
-        Text(
-          l10n.onboardingStartNote,
-          style: textTheme.bodySmall,
-        ),
+        Text(l10n.onboardingStartNote, style: textTheme.bodySmall),
       ],
     );
   }

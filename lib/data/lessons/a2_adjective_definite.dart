@@ -5,7 +5,7 @@ import '../words/a2_adjective_definite.dart';
 const a2AdjectiveDefinite = Lesson(
   id: 'a2-15-adjective-definite',
   levelCode: 'A2',
-  titleArabic: 'نهايات الصفة بعد der/die/das',
+  title: 'نهايات الصفة بعد der/die/das',
   titleGerman: 'Adjektivdeklination: bestimmter Artikel',
   sections: [
     ExplanationSection(

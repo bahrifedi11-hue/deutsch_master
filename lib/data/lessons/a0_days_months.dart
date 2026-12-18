@@ -5,7 +5,7 @@ import '../words/a0_days_months.dart';
 const a0DaysMonths = Lesson(
   id: 'a0-06-days-months',
   levelCode: 'A0',
-  titleArabic: 'أيام الأسبوع والشهور',
+  title: 'أيام الأسبوع والشهور',
   titleGerman: 'Wochentage und Monate',
   sections: [
     ExplanationSection(

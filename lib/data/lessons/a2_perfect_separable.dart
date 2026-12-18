@@ -5,7 +5,7 @@ import '../words/a2_perfect_separable.dart';
 const a2PerfectSeparable = Lesson(
   id: 'a2-09-perfect-separable',
   levelCode: 'A2',
-  titleArabic: 'الماضي التامّ: الأفعال المنفصلة وغير المنفصلة',
+  title: 'الماضي التامّ: الأفعال المنفصلة وغير المنفصلة',
   titleGerman: 'Perfekt: trennbare und untrennbare Verben',
   sections: [
     ExplanationSection(

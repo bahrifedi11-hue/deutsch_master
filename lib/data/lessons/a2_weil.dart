@@ -5,7 +5,7 @@ import '../words/a2_weil.dart';
 const a2Weil = Lesson(
   id: 'a2-18-weil',
   levelCode: 'A2',
-  titleArabic: 'السبب: weil',
+  title: 'السبب: weil',
   titleGerman: 'Nebensätze mit weil',
   sections: [
     ExplanationSection(

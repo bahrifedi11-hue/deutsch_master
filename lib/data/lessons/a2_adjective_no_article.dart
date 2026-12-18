@@ -5,7 +5,7 @@ import '../words/a2_adjective_no_article.dart';
 const a2AdjectiveNoArticle = Lesson(
   id: 'a2-17-adjective-no-article',
   levelCode: 'A2',
-  titleArabic: 'الصفة بلا أداة',
+  title: 'الصفة بلا أداة',
   titleGerman: 'Adjektive ohne Artikel',
   sections: [
     ExplanationSection(

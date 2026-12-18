@@ -5,7 +5,7 @@ import '../words/a2_indirect_questions.dart';
 const a2IndirectQuestions = Lesson(
   id: 'a2-21-indirect-questions',
   levelCode: 'A2',
-  titleArabic: 'الأسئلة غير المباشرة',
+  title: 'الأسئلة غير المباشرة',
   titleGerman: 'Indirekte Fragen',
   sections: [
     ExplanationSection(

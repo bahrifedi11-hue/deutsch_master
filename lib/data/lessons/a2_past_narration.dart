@@ -5,7 +5,7 @@ import '../words/a2_past_narration.dart';
 const a2PastNarration = Lesson(
   id: 'a2-12-past-narration',
   levelCode: 'A2',
-  titleArabic: 'السرد في الماضي',
+  title: 'السرد في الماضي',
   titleGerman: 'Erzählen in der Vergangenheit',
   sections: [
     ExplanationSection(

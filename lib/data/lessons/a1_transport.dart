@@ -5,7 +5,7 @@ import '../words/a1_transport.dart';
 const a1Transport = Lesson(
   id: 'a1-24-transport',
   levelCode: 'A1',
-  titleArabic: 'المواصلات',
+  title: 'المواصلات',
   titleGerman: 'Verkehrsmittel',
   sections: [
     ExplanationSection(

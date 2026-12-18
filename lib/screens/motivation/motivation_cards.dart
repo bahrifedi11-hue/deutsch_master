@@ -143,10 +143,7 @@ class WeeklyReportCard extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           if (report.isEmpty)
-            Text(
-              context.l10n.weeklyEmpty,
-              style: textTheme.bodyMedium,
-            )
+            Text(context.l10n.weeklyEmpty, style: textTheme.bodyMedium)
           else ...[
             _row(context, context.l10n.weeklyLessons, '${report.lessons}'),
             _row(context, context.l10n.weeklyWords, '${report.words}'),

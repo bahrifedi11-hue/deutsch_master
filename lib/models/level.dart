@@ -43,5 +43,4 @@ class Level {
   /// تغلّط، فنورّيو الدروس والامتحانات.
   bool get awaitingExams =>
       totalLessons > 0 && completedLessons == totalLessons && !isPassed;
-
 }

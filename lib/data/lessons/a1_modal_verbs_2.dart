@@ -5,7 +5,7 @@ import '../words/a1_modal_verbs_2.dart';
 const a1ModalVerbs2 = Lesson(
   id: 'a1-17-modal-verbs-2',
   levelCode: 'A1',
-  titleArabic: 'الأفعال المساعدة (2): müssen، dürfen، sollen',
+  title: 'الأفعال المساعدة (2): müssen، dürfen، sollen',
   titleGerman: 'Modalverben 2',
   sections: [
     ExplanationSection(

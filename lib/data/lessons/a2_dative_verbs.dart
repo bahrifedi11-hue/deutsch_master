@@ -5,7 +5,7 @@ import '../words/a2_dative_verbs.dart';
 const a2DativeVerbs = Lesson(
   id: 'a2-03-dative-verbs',
   levelCode: 'A2',
-  titleArabic: 'أفعال تأخذ Dativ',
+  title: 'أفعال تأخذ Dativ',
   titleGerman: 'Verben mit Dativ',
   sections: [
     ExplanationSection(

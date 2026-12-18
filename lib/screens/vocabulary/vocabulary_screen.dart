@@ -33,7 +33,9 @@ class VocabularyScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(context.l10n.vocabularyTitle(GermanText.isolate(level.code))),
+        title: Text(
+          context.l10n.vocabularyTitle(GermanText.isolate(level.code)),
+        ),
       ),
       body: ListView(
         // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
@@ -110,13 +112,16 @@ class VocabularyScreen extends StatelessWidget {
                     child: Text(
                       context.l10n.continueLesson(
                         progress.lessonNumber(lesson),
-                        lesson.titleArabic,
+                        lesson.title,
                       ),
                       style: textTheme.titleMedium,
                     ),
                   ),
                   if (!progress.track(lesson, LessonPart.vocabulary).passed)
-                    Text(context.l10n.notStudiedYet, style: textTheme.bodySmall),
+                    Text(
+                      context.l10n.notStudiedYet,
+                      style: textTheme.bodySmall,
+                    ),
                 ],
               ),
             ),

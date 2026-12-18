@@ -5,7 +5,7 @@ import '../words/a0_family.dart';
 const a0Family = Lesson(
   id: 'a0-07-family',
   levelCode: 'A0',
-  titleArabic: 'العائلة',
+  title: 'العائلة',
   titleGerman: 'Die Familie',
   sections: [
     ExplanationSection(

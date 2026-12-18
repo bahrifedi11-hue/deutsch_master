@@ -224,7 +224,8 @@ class ProgressStore {
   /// رمز لغة الشرح ([AppLanguage.code])، ولا null كان ما اختارش بعد.
   String? loadLanguage() => _prefs.getString(_languageKey);
 
-  Future<void> saveLanguage(String code) => _prefs.setString(_languageKey, code);
+  Future<void> saveLanguage(String code) =>
+      _prefs.setString(_languageKey, code);
 
   // ── التحفيز ودفتر الأخطاء ─────────────────────────────────────────────
 

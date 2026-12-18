@@ -8,7 +8,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-01-alphabet',
     title: 'Das Haus',
-    titleArabic: 'البيت',
+    titleTranslation: 'البيت',
     text:
         'Das Haus ist in der Stadt. Es ist groß und schön. Die Tür ist neu, '
         'und das Fenster ist klein. Auf dem Tisch liegen ein Buch, eine '
@@ -37,7 +37,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-02-greetings',
     title: 'Guten Morgen, Frau Weber!',
-    titleArabic: 'صباح الخير يا سيدة فيبر!',
+    titleTranslation: 'صباح الخير يا سيدة فيبر!',
     text:
         '„Guten Morgen, Frau Weber!“, sagt Herr Kaya. „Guten Morgen, Herr '
         'Kaya! Wie geht\'s?“ – „Danke, sehr gut. Und Ihnen?“ – „Es geht.“\n\n'
@@ -72,7 +72,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-03-introductions',
     title: 'Neu im Dorf',
-    titleArabic: 'جديد في القرية',
+    titleTranslation: 'جديد في القرية',
     text:
         'Hallo! Mein Name ist Samir. Ich komme aus Tunesien, meine Heimat ist '
         'Sfax. Jetzt wohne ich in Deutschland, in einem Dorf. Ich bin Student '
@@ -109,7 +109,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-04-numbers',
     title: 'Ein Handy für Mira',
-    titleArabic: 'هاتف لميرا',
+    titleTranslation: 'هاتف لميرا',
     text:
         'Mira ist zwölf Jahre alt. Sie möchte ein Handy. Ihr Freund Ben ist '
         'sechzehn, er hat schon eins. Im Laden kostet ein Handy neunzehn Euro, '
@@ -144,7 +144,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-05-colors',
     title: 'Die Farben am Meer',
-    titleArabic: 'الألوان على البحر',
+    titleTranslation: 'الألوان على البحر',
     text:
         'Heute ist der Himmel blau und hell. Die Sonne ist gelb, eine Wolke ist '
         'weiß, eine Wolke ist grau. Das Meer ist blau und grün. Am Meer steht '
@@ -177,7 +177,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-06-days-months',
     title: 'Ein Jahr mit Jonas',
-    titleArabic: 'سنة مع يوناس',
+    titleTranslation: 'سنة مع يوناس',
     text:
         'Jonas zählt: Ein Jahr hat zwölf Monate. Im Januar und im '
         'Februar ist Winter, und es gibt Schnee. Im März, im April und im Mai '
@@ -210,7 +210,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-07-family',
     title: 'Das Foto von Familie Haddad',
-    titleArabic: 'صورة عائلة حدّاد',
+    titleTranslation: 'صورة عائلة حدّاد',
     text:
         'Hier ist ein Foto von Familie Haddad. Vorne sitzen die Großeltern: '
         'der Großvater und die Großmutter. Sie haben einen Enkel und eine '
@@ -247,7 +247,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-08-pronouns',
     title: 'Der Deutschkurs',
-    titleArabic: 'درس الألمانية',
+    titleTranslation: 'درس الألمانية',
     text:
         'Ich heiße Yasmin, und ich lerne Deutsch. Du lernst auch Deutsch? Toll! '
         'Unsere Lehrerin heißt Frau Lang. Sie ist sehr nett. Er, Herr Roth, '
@@ -284,7 +284,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-09-sein-haben',
     title: 'Ein schlechter Tag für Paul',
-    titleArabic: 'يوم سيّئ لبول',
+    titleTranslation: 'يوم سيّئ لبول',
     text:
         'Paul ist heute müde und krank. Er hat Kopfweh, sein Kopf ist heiß. Er '
         'geht zum Arzt. Die Ärztin ist sehr nett. Sie sagt: „Sie sind nicht '
@@ -318,7 +318,7 @@ const a0Readings = <ReadingPassage>[
     levelCode: 'A0',
     afterLessonId: 'a0-10-w-questions',
     title: 'Wo ist der Bahnhof?',
-    titleArabic: 'أين محطة القطار؟',
+    titleTranslation: 'أين محطة القطار؟',
     text:
         'Omar ist neu in der Stadt. Er hat viele Fragen. Wer hilft? Was ist '
         'wo? Er fragt eine Frau: „Entschuldigung, wo ist der Bahnhof?“ – „Der '

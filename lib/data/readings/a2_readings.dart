@@ -8,7 +8,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-02-dative-pronouns',
     title: 'Geschenke für Oma und Opa',
-    titleArabic: 'هدايا للجدّة والجدّ',
+    titleTranslation: 'هدايا للجدّة والجدّ',
     text:
         'Nächsten Sonntag besuchen Lena und ihr Bruder Felix ihre Großeltern. '
         'Oma und Opa feiern ein großes Fest, und die beiden möchten ihnen etwas '
@@ -67,7 +67,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-04-dative-prepositions',
     title: 'Gute Nachbarschaft',
-    titleArabic: 'جيرة طيّبة',
+    titleTranslation: 'جيرة طيّبة',
     text:
         'Karim hat zwei Mitbewohner. Sie wohnen zusammen in einer Wohnung im Stadtteil '
         'Lindenau. Die Gegend ist schön: In der Nähe gibt es eine '
@@ -122,7 +122,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-06-two-way-location',
     title: 'Sport und Ordnung',
-    titleArabic: 'رياضة ونظام',
+    titleTranslation: 'رياضة ونظام',
     text:
         'Tarek ist Sportler. Er spielt Fußball in einer Mannschaft, und sein '
         'Trainer ist streng. Dreimal in der Woche ist Training. Tarek will fit '
@@ -176,7 +176,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-07-two-way-direction',
     title: 'Der Umzug',
-    titleArabic: 'الانتقال',
+    titleTranslation: 'الانتقال',
     text:
         'Familie Aydin hat eine neue Wohnung. Am Samstag ist der Umzug. Der '
         'Vater hat einen Transporter gemietet. Freunde und Nachbarn kommen als '
@@ -238,7 +238,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-09-perfect-separable',
     title: 'Kurs am Abend, Arbeit am Tag',
-    titleArabic: 'درس في المساء وعمل في النهار',
+    titleTranslation: 'درس في المساء وعمل في النهار',
     text:
         'Mona arbeitet in der Abteilung für Kunden bei einer großen Firma. '
         'Jeden Morgen hat sie viel zu tun. Heute hat sie zuerst eine Akte '
@@ -296,7 +296,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-11-past-modal-verbs',
     title: 'Früher und heute',
-    titleArabic: 'في الماضي واليوم',
+    titleTranslation: 'في الماضي واليوم',
     text:
         'Herr Klein ist Journalist. Er schreibt Artikel für eine Zeitschrift '
         'und macht auch Sendungen für einen Sender im Radio. Heute hat er einen '
@@ -351,7 +351,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-13-comparative',
     title: 'Ein Neuanfang in Deutschland',
-    titleArabic: 'بداية جديدة في ألمانيا',
+    titleTranslation: 'بداية جديدة في ألمانيا',
     text:
         'Rami ist in Aleppo geboren. Dort wollte er auch aufwachsen und alt werden. Vor zehn Jahren musste er seine '
         'Heimat verlassen. Er sagt: „Es gab dort keine Chance für junge Leute.“ '
@@ -412,7 +412,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-14-superlative',
     title: 'Das große Quiz',
-    titleArabic: 'المسابقة الكبيرة',
+    titleTranslation: 'المسابقة الكبيرة',
     text:
         'Jeden Freitag gibt es im Fernsehen ein Quiz über die Welt. Heute '
         'spielen zwei Kandidaten: Nora aus Hamburg und Ahmed aus München. Wer '
@@ -464,7 +464,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-16-adjective-indefinite',
     title: 'Wer ist das?',
-    titleArabic: 'من هذا؟',
+    titleTranslation: 'من هذا؟',
     text:
         'In der Pause spielen die Kollegen von Lisa ein Spiel. Eine Person '
         'muss jemanden beschreiben, und die anderen müssen die Person '
@@ -527,7 +527,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-18-weil',
     title: 'Ein Fahrrad für Jonas',
-    titleArabic: 'درّاجة ليوناس',
+    titleTranslation: 'درّاجة ليوناس',
     text:
         'Jonas braucht ein neues Fahrrad, weil sein altes kaputt ist. Ein neues '
         'Fahrrad ist teuer, deshalb sucht er ein gebrauchtes. Er liest eine '
@@ -587,7 +587,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-20-wenn',
     title: 'Sparen für die Umwelt und für das Konto',
-    titleArabic: 'التوفير للبيئة وللحساب',
+    titleTranslation: 'التوفير للبيئة وللحساب',
     text:
         'Lea und Omar wohnen seit einem Jahr zusammen. Sie haben oft eine '
         'andere Meinung. Lea meint, dass jeder Mensch die Umwelt schützen '
@@ -651,7 +651,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-21-indirect-questions',
     title: 'Eine lange Warteschleife',
-    titleArabic: 'انتظار طويل على الهاتف',
+    titleTranslation: 'انتظار طويل على الهاتف',
     text:
         'Herr Said hat ein neues Handy gekauft. Aber es gibt ein Problem: Das '
         'Internet funktioniert nicht. Er liest die Anleitung, aber vieles ist '
@@ -715,7 +715,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-23-reflexive-prepositions',
     title: 'Ein voller Samstag',
-    titleArabic: 'سبت مزدحم',
+    titleTranslation: 'سبت مزدحم',
     text:
         'Am Samstag wacht Paul spät auf. Er muss sich beeilen, denn um zehn hat '
         'er eine Verabredung. Zuerst will er sich duschen. Aber die Dusche ist '
@@ -776,7 +776,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-25-hospital',
     title: 'Gesund leben – und ein Unfall',
-    titleArabic: 'العيش بصحّة – وحادث',
+    titleTranslation: 'العيش بصحّة – وحادث',
     text:
         'Herr Becker ist 55 Jahre alt. Beim Arzt hat er gehört: „Ihr Blutdruck '
         'ist zu hoch, und Sie haben Übergewicht. Sie müssen an Ihre Gesundheit '
@@ -843,7 +843,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-27-workplace',
     title: 'Der neue Job',
-    titleArabic: 'الوظيفة الجديدة',
+    titleTranslation: 'الوظيفة الجديدة',
     text:
         'Amira war ein Jahr beim Jobcenter gemeldet. Sie hatte nur einen '
         'Minijob in einem Café. Sie wollte eine richtige Arbeit. Jeden Tag hat '
@@ -904,7 +904,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-28-travel-planning',
     title: 'Wohin im Sommer?',
-    titleArabic: 'إلى أين في الصيف؟',
+    titleTranslation: 'إلى أين في الصيف؟',
     text:
         'Familie Weber möchte im Sommer verreisen. Aber wohin? Jeder hat ein '
         'anderes Reiseziel. Der Vater möchte an die Ostsee. Die Mutter möchte '
@@ -963,7 +963,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-30-flat-hunting',
     title: 'Pech auf der Reise, Glück bei der Wohnung',
-    titleArabic: 'سوء حظّ في السفر، وحظّ في الشقّة',
+    titleTranslation: 'سوء حظّ في السفر، وحظّ في الشقّة',
     text:
         'Yasmin wohnt seit zwei Jahren in einer Wohngemeinschaft. Jetzt sucht '
         'sie eine eigene Wohnung in Hamburg. Am Freitag hat sie eine '
@@ -1029,7 +1029,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-32-authorities',
     title: 'Ärger im Haus, Termine beim Amt',
-    titleArabic: 'مشاكل في البيت ومواعيد في الإدارة',
+    titleTranslation: 'مشاكل في البيت ومواعيد في الإدارة',
     text:
         'Yasmin wohnt jetzt seit drei Monaten in ihrer neuen Wohnung. Im '
         'Treppenhaus hängt die Hausordnung. Dort steht: „Mittagsruhe von 13 '
@@ -1096,7 +1096,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-34-customs',
     title: 'Ein Jahr voller Feste',
-    titleArabic: 'سنة مليئة بالأعياد',
+    titleTranslation: 'سنة مليئة بالأعياد',
     text:
         'In der Familie von Leila und Jan gibt es viele Feste. Leila kommt aus '
         'Marokko, Jan aus Köln. Im Januar war die Geburt von ihrem ersten Kind, '
@@ -1167,7 +1167,7 @@ const a2Readings = <ReadingPassage>[
     levelCode: 'A2',
     afterLessonId: 'a2-35-future',
     title: 'Pläne für die Zukunft',
-    titleArabic: 'خطط للمستقبل',
+    titleTranslation: 'خطط للمستقبل',
     text:
         'Es ist der 31. Dezember. Karim sitzt mit seinen Freunden zusammen. '
         'Jeder erzählt von seinem Vorsatz für das neue Jahr. Was haben sie '

@@ -47,7 +47,7 @@ class ReadingPassage {
     required this.levelCode,
     required this.afterLessonId,
     required this.title,
-    required this.titleArabic,
+    required this.titleTranslation,
     required this.text,
     required this.questions,
   });
@@ -59,7 +59,9 @@ class ReadingPassage {
 
   /// العنوان بالألماني.
   final String title;
-  final String titleArabic;
+
+  /// ترجمة [title] بلغة المصدر (العربية).
+  final String titleTranslation;
 
   /// النص بالألماني؛ الفقرات مفصولة بسطر فارغ.
   final String text;

@@ -5,7 +5,7 @@ import '../words/a1_accusative_pronouns.dart';
 const a1AccusativePronouns = Lesson(
   id: 'a1-10-accusative-pronouns',
   levelCode: 'A1',
-  titleArabic: 'ضمائر المفعول به',
+  title: 'ضمائر المفعول به',
   titleGerman: 'mich, dich, ihn …',
   sections: [
     ExplanationSection(

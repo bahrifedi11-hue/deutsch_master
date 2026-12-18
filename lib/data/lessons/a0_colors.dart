@@ -5,7 +5,7 @@ import '../words/a0_colors.dart';
 const a0Colors = Lesson(
   id: 'a0-05-colors',
   levelCode: 'A0',
-  titleArabic: 'الألوان',
+  title: 'الألوان',
   titleGerman: 'Farben',
   sections: [
     ExplanationSection(

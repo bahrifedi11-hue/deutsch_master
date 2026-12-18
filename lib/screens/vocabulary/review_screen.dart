@@ -145,7 +145,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
               // بعد القلب برك: الصورة قبل تعطي المعنى.
               WordImage(word: word, height: 112),
               Text(
-                word.arabic,
+                word.meaning,
                 key: const ValueKey('review-meaning'),
                 textAlign: TextAlign.center,
                 style: textTheme.headlineSmall,
@@ -167,7 +167,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                 style: textTheme.titleMedium,
               ),
               Text(
-                word.exampleArabic,
+                word.exampleTranslation,
                 textAlign: TextAlign.center,
                 style: textTheme.bodyMedium?.copyWith(
                   color: AppColors.textSecondary,
@@ -186,10 +186,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
               ),
             ] else ...[
               const SizedBox(height: 20),
-              Text(
-                context.l10n.reviewHint,
-                style: textTheme.bodyMedium,
-              ),
+              Text(context.l10n.reviewHint, style: textTheme.bodyMedium),
             ],
           ],
         ),

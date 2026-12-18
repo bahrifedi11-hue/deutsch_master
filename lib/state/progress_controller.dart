@@ -987,7 +987,7 @@ class ProgressController extends ChangeNotifier {
   String _waiting(AppLocalizations l10n, {required bool today}) {
     final next = nextLesson;
     if (next != null && (next.availableToday || !today)) {
-      return l10n.waitingLesson(next.lesson.titleArabic);
+      return l10n.waitingLesson(next.lesson.title);
     }
     var cards = 0;
     for (var i = 0; i < _levels.length; i++) {

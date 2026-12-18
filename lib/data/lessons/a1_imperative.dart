@@ -5,7 +5,7 @@ import '../words/a1_imperative.dart';
 const a1Imperative = Lesson(
   id: 'a1-23-imperative',
   levelCode: 'A1',
-  titleArabic: 'في المدينة: الأمر',
+  title: 'في المدينة: الأمر',
   titleGerman: 'In der Stadt: Imperativ',
   sections: [
     ExplanationSection(
