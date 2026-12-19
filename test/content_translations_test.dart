@@ -177,6 +177,8 @@ void main() {
       'a2-04-dative-prepositions',
       'a2-05-accusative-prepositions',
       'a2-06-two-way-location',
+      'a2-07-two-way-direction',
+      'a2-08-time-prepositions',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).
