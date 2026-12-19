@@ -154,6 +154,8 @@ void main() {
       'a1-16-modal-verbs-1',
       'a1-17-modal-verbs-2',
       'a1-18-weather',
+      'a1-19-food',
+      'a1-20-restaurant',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

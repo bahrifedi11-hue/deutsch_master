@@ -2,5 +2,497 @@
   "a1-20-restaurant/title": {
     "text": "Au restaurant et au café",
     "source": "c54b58a4"
+  },
+  "a1-20-restaurant/sections/0/title": {
+    "text": "Commander",
+    "source": "8e6d663d"
+  },
+  "a1-20-restaurant/sections/0/body": {
+    "text": "Pour commander poliment, on utilise une de ces expressions, avec le nom à l’accusatif :\n[[Ich nehme einen Salat.]] · [[Ich möchte einen Tee.]] · [[Ich hätte gern eine Suppe.]]\n[[Ich hätte gern]] est une formule toute faite, très polie : apprends-la telle quelle.",
+    "source": "649b640f"
+  },
+  "a1-20-restaurant/sections/0/phrases/0/translation": {
+    "text": "Que voulez-vous boire ?",
+    "source": "a7a6cdc0"
+  },
+  "a1-20-restaurant/sections/0/phrases/1/translation": {
+    "text": "Un verre d’eau, s’il vous plaît.",
+    "source": "685675a1"
+  },
+  "a1-20-restaurant/sections/0/phrases/2/translation": {
+    "text": "Je prends le poulet.",
+    "source": "95d52e2b"
+  },
+  "a1-20-restaurant/sections/0/phrases/3/translation": {
+    "text": "J’aimerais un café.",
+    "source": "b1d0928b"
+  },
+  "a1-20-restaurant/sections/1/title": {
+    "text": "Poser des questions sur un plat",
+    "source": "d5b29dea"
+  },
+  "a1-20-restaurant/sections/1/body": {
+    "text": "Avant de commander, tu peux demander :",
+    "source": "9e1bc4c0"
+  },
+  "a1-20-restaurant/sections/1/phrases/0/translation": {
+    "text": "Qu’est-ce que c’est ?",
+    "source": "ab3a7c66"
+  },
+  "a1-20-restaurant/sections/1/phrases/1/translation": {
+    "text": "C’est épicé ?",
+    "source": "e33e2425"
+  },
+  "a1-20-restaurant/sections/1/phrases/2/translation": {
+    "text": "Il y a de la viande dedans ?",
+    "source": "23ca05e6"
+  },
+  "a1-20-restaurant/sections/1/phrases/3/translation": {
+    "text": "Il y a de l’alcool dedans ?",
+    "source": "65e186c5"
+  },
+  "a1-20-restaurant/sections/2/title": {
+    "text": "Payer",
+    "source": "107c6f01"
+  },
+  "a1-20-restaurant/sections/2/body": {
+    "text": "On demande l’addition : [[Die Rechnung, bitte.]] ou [[Ich möchte bezahlen.]]\nLe serveur demande : [[Zusammen oder getrennt?]] (Ensemble ou séparément ?)\nEn Allemagne, le pourboire est d’environ 10 % : si l’addition est de 18 euros, tu dis [[Zwanzig, bitte.]] ou [[Stimmt so.]] (Gardez la monnaie.)",
+    "source": "ba8af46c"
+  },
+  "a1-20-restaurant/examples/0/translation": {
+    "text": "La carte, s’il vous plaît.",
+    "source": "26d5bcdb"
+  },
+  "a1-20-restaurant/examples/1/translation": {
+    "text": "En entrée, je prends une salade.",
+    "source": "90b779c4"
+  },
+  "a1-20-restaurant/examples/2/translation": {
+    "text": "J’aimerais une tasse de thé.",
+    "source": "dddd430d"
+  },
+  "a1-20-restaurant/examples/3/translation": {
+    "text": "La soupe est épicée ?",
+    "source": "923fd066"
+  },
+  "a1-20-restaurant/examples/4/translation": {
+    "text": "Ensemble ou séparément ? – Séparément, s’il vous plaît.",
+    "source": "deb7c231"
+  },
+  "a1-20-restaurant/examples/5/translation": {
+    "text": "Ça fait 18 euros. – Vingt, gardez la monnaie.",
+    "source": "3a985093"
+  },
+  "a1-20-restaurant/exercises/0/explanation": {
+    "text": "[[Ich hätte gern …]] est une formule polie pour commander.",
+    "source": "aa2f2a72"
+  },
+  "a1-20-restaurant/exercises/0/prompt": {
+    "text": "Tu veux commander un café poliment. Que dis-tu ?",
+    "source": "2d8d0b27"
+  },
+  "a1-20-restaurant/exercises/1/explanation": {
+    "text": "[[der Salat]] est masculin et c’est le COD de [[nehmen]] : [[einen Salat]].",
+    "source": "63eb319d"
+  },
+  "a1-20-restaurant/exercises/1/translation": {
+    "text": "Je prends une salade.",
+    "source": "53539b09"
+  },
+  "a1-20-restaurant/exercises/2/explanation": {
+    "text": "[[die Rechnung]] = l’addition.",
+    "source": "42246d63"
+  },
+  "a1-20-restaurant/exercises/2/prompt": {
+    "text": "Tu as fini de manger et tu veux payer. Que dis-tu ?",
+    "source": "2297dc93"
+  },
+  "a1-20-restaurant/exercises/3/explanation": {
+    "text": "[[zusammen]] = ensemble, et [[getrennt]] = séparément.",
+    "source": "f6c6c0ca"
+  },
+  "a1-20-restaurant/exercises/3/prompt": {
+    "text": "Que veut dire la question du serveur ?",
+    "source": "ccd3f82a"
+  },
+  "a1-20-restaurant/exercises/3/answer": {
+    "text": "Vous payez ensemble ou séparément ?",
+    "source": "eb4f9ee6"
+  },
+  "a1-20-restaurant/exercises/3/distractors/0": {
+    "text": "Vous voulez une entrée ?",
+    "source": "a1bd79af"
+  },
+  "a1-20-restaurant/exercises/3/distractors/1": {
+    "text": "Le repas est bon ?",
+    "source": "d084918c"
+  },
+  "a1-20-restaurant/exercises/4/explanation": {
+    "text": "Une question toute faite pour savoir ce qu’il y a dans un plat.",
+    "source": "18125a09"
+  },
+  "a1-20-restaurant/exercises/4/translation": {
+    "text": "Il y a de la viande dedans ?",
+    "source": "23ca05e6"
+  },
+  "a1-20-restaurant/quiz/0/translation": {
+    "text": "J’aimerais une soupe.",
+    "source": "c0d3a778"
+  },
+  "a1-20-restaurant/quiz/1/translation": {
+    "text": "En plat principal, je prends le poulet.",
+    "source": "873e3991"
+  },
+  "a1-20-restaurant/quiz/2/prompt": {
+    "text": "Tu veux savoir si le plat est pimenté. Que demandes-tu ?",
+    "source": "ae83d9cc"
+  },
+  "a1-20-restaurant/quiz/3/prompt": {
+    "text": "L’addition est de 9 euros. Tu donnes 10 euros et tu laisses le reste en pourboire. Que dis-tu ?",
+    "source": "b1b4873d"
+  },
+  "a1-20-restaurant/quiz/4/translation": {
+    "text": "Je voudrais payer, s’il vous plaît.",
+    "source": "aebc1e36"
+  },
+  "a1-20-restaurant/support/0/explanation": {
+    "text": "L’eau se sert dans un verre : [[ein Glas Wasser]].",
+    "source": "83dfb6d6"
+  },
+  "a1-20-restaurant/support/0/translation": {
+    "text": "Un verre d’eau, s’il vous plaît.",
+    "source": "685675a1"
+  },
+  "a1-20-restaurant/support/1/explanation": {
+    "text": "[[der Tee]] est masculin et c’est le COD : [[einen Tee]].",
+    "source": "2d5925b4"
+  },
+  "a1-20-restaurant/support/1/translation": {
+    "text": "J’aimerais un thé.",
+    "source": "0346ac19"
+  },
+  "a1-20-restaurant/support/2/explanation": {
+    "text": "[[Ich nehme …, bitte.]] est une commande polie.",
+    "source": "8091a9ee"
+  },
+  "a1-20-restaurant/support/2/prompt": {
+    "text": "Quelle commande est polie ?",
+    "source": "94705c48"
+  },
+  "a1-20-restaurant/support/3/explanation": {
+    "text": "[[Ich hätte gern]] + ce que tu commandes.",
+    "source": "900665af"
+  },
+  "a1-20-restaurant/support/3/translation": {
+    "text": "J’aimerais une tasse de café.",
+    "source": "dfe6e594"
+  },
+  "a1-20-restaurant/support/4/explanation": {
+    "text": "Après [[möchten]], l’infinitif va à la fin : [[trinken]].",
+    "source": "a2fc342f"
+  },
+  "a1-20-restaurant/support/4/prompt": {
+    "text": "Complète : [[Was möchten Sie ___?]] (Que voulez-vous boire ?)",
+    "source": "6600a609"
+  },
+  "a1-20-restaurant/support/5/explanation": {
+    "text": "[[Was ist das?]] = Qu’est-ce que c’est ?",
+    "source": "3deb44b1"
+  },
+  "a1-20-restaurant/support/5/prompt": {
+    "text": "Tu ne connais pas un plat de la carte. Que demandes-tu ?",
+    "source": "be206486"
+  },
+  "a1-20-restaurant/support/6/explanation": {
+    "text": "[[Ist da … drin?]] = Il y a … dedans ?",
+    "source": "96345fc0"
+  },
+  "a1-20-restaurant/support/6/translation": {
+    "text": "Il y a de l’alcool dedans ?",
+    "source": "65e186c5"
+  },
+  "a1-20-restaurant/support/7/explanation": {
+    "text": "[[scharf]] = épicé. [[heiß]] veut dire « très chaud » (température).",
+    "source": "d7b46f98"
+  },
+  "a1-20-restaurant/support/7/prompt": {
+    "text": "Que veut dire [[scharf]] pour un plat ?",
+    "source": "c50a267c"
+  },
+  "a1-20-restaurant/support/7/answer": {
+    "text": "épicé (avec du piment)",
+    "source": "c4929c40"
+  },
+  "a1-20-restaurant/support/7/distractors/0": {
+    "text": "sucré",
+    "source": "6db2a9a2"
+  },
+  "a1-20-restaurant/support/7/distractors/1": {
+    "text": "froid",
+    "source": "2f48777a"
+  },
+  "a1-20-restaurant/support/8/explanation": {
+    "text": "Question oui / non : [[Ist]] en premier.",
+    "source": "922931fd"
+  },
+  "a1-20-restaurant/support/8/translation": {
+    "text": "La soupe est épicée ?",
+    "source": "923fd066"
+  },
+  "a1-20-restaurant/support/9/explanation": {
+    "text": "[[Ist da Fleisch drin?]] = Il y a de la viande dedans ?",
+    "source": "d6a8dde4"
+  },
+  "a1-20-restaurant/support/9/prompt": {
+    "text": "Complète : [[Ist da ___ drin?]] (viande)",
+    "source": "df12cdde"
+  },
+  "a1-20-restaurant/support/10/explanation": {
+    "text": "[[getrennt]] = chacun paie sa part.",
+    "source": "3fdc0ca6"
+  },
+  "a1-20-restaurant/support/10/translation": {
+    "text": "Ensemble ou séparément ?",
+    "source": "e1eba709"
+  },
+  "a1-20-restaurant/support/11/explanation": {
+    "text": "[[das Trinkgeld]] = l’argent en plus que l’on donne au serveur.",
+    "source": "5432e671"
+  },
+  "a1-20-restaurant/support/11/prompt": {
+    "text": "Que veut dire [[das Trinkgeld]] ?",
+    "source": "5a8cbdbd"
+  },
+  "a1-20-restaurant/support/11/answer": {
+    "text": "le pourboire",
+    "source": "5111ee7e"
+  },
+  "a1-20-restaurant/support/11/distractors/0": {
+    "text": "la boisson",
+    "source": "6015707d"
+  },
+  "a1-20-restaurant/support/11/distractors/1": {
+    "text": "l’addition",
+    "source": "6c073ffa"
+  },
+  "a1-20-restaurant/support/12/explanation": {
+    "text": "[[Das macht …]] = Ça fait …",
+    "source": "4b3369b4"
+  },
+  "a1-20-restaurant/support/12/prompt": {
+    "text": "Le serveur dit : [[Das macht 14 Euro.]] Que veut-il dire ?",
+    "source": "141b3c8d"
+  },
+  "a1-20-restaurant/support/12/answer": {
+    "text": "Ça fait 14 euros.",
+    "source": "e07c5523"
+  },
+  "a1-20-restaurant/support/12/distractors/0": {
+    "text": "Le repas arrive dans 14 minutes.",
+    "source": "9f7f705a"
+  },
+  "a1-20-restaurant/support/12/distractors/1": {
+    "text": "C’est la table numéro 14.",
+    "source": "319fe31d"
+  },
+  "a1-20-restaurant/support/13/explanation": {
+    "text": "[[die Rechnung]] = l’addition.",
+    "source": "42246d63"
+  },
+  "a1-20-restaurant/support/13/translation": {
+    "text": "L’addition, s’il vous plaît !",
+    "source": "84322d6f"
+  },
+  "a1-20-restaurant/support/14/explanation": {
+    "text": "[[Stimmt so.]] = Gardez la monnaie.",
+    "source": "77231add"
+  },
+  "a1-20-restaurant/support/14/prompt": {
+    "text": "Écris : « gardez la monnaie » (expression de deux mots)",
+    "source": "57873f2b"
+  },
+  "word/das Restaurant/meaning": {
+    "text": "le restaurant",
+    "source": "3de21c93"
+  },
+  "word/das Restaurant/exampleTranslation": {
+    "text": "Le restaurant est plein.",
+    "source": "dd5fb2a2"
+  },
+  "word/das Café/meaning": {
+    "text": "le café (le lieu)",
+    "source": "3cc1daf6"
+  },
+  "word/das Café/exampleTranslation": {
+    "text": "On se retrouve au café.",
+    "source": "b6ab17f1"
+  },
+  "word/die Speisekarte/meaning": {
+    "text": "la carte (du restaurant)",
+    "source": "04e043f1"
+  },
+  "word/die Speisekarte/exampleTranslation": {
+    "text": "La carte, s’il vous plaît.",
+    "source": "26d5bcdb"
+  },
+  "word/die Rechnung/meaning": {
+    "text": "l’addition, la facture",
+    "source": "386b848d"
+  },
+  "word/die Rechnung/exampleTranslation": {
+    "text": "L’addition, s’il vous plaît !",
+    "source": "84322d6f"
+  },
+  "word/das Trinkgeld/meaning": {
+    "text": "le pourboire",
+    "source": "5111ee7e"
+  },
+  "word/das Trinkgeld/exampleTranslation": {
+    "text": "Je donne deux euros de pourboire.",
+    "source": "eea30010"
+  },
+  "word/der Kellner/meaning": {
+    "text": "le serveur",
+    "source": "abb5be3b"
+  },
+  "word/der Kellner/exampleTranslation": {
+    "text": "Le serveur apporte le repas.",
+    "source": "ece0bcd5"
+  },
+  "word/die Kellnerin/meaning": {
+    "text": "la serveuse",
+    "source": "d14a66d0"
+  },
+  "word/die Kellnerin/exampleTranslation": {
+    "text": "La serveuse est très gentille.",
+    "source": "8a697c90"
+  },
+  "word/die Vorspeise/meaning": {
+    "text": "l’entrée (plat)",
+    "source": "f3f48000"
+  },
+  "word/die Vorspeise/exampleTranslation": {
+    "text": "En entrée, je prends une soupe.",
+    "source": "7a432a16"
+  },
+  "word/die Hauptspeise/meaning": {
+    "text": "le plat principal",
+    "source": "0f040bf1"
+  },
+  "word/die Hauptspeise/exampleTranslation": {
+    "text": "Le plat principal est du poisson avec du riz.",
+    "source": "0ee14c02"
+  },
+  "word/der Nachtisch/meaning": {
+    "text": "le dessert",
+    "source": "03bd277d"
+  },
+  "word/der Nachtisch/exampleTranslation": {
+    "text": "En dessert, il y a de la glace.",
+    "source": "f2ada16c"
+  },
+  "word/das Getränk/meaning": {
+    "text": "la boisson",
+    "source": "6015707d"
+  },
+  "word/das Getränk/exampleTranslation": {
+    "text": "Quelles boissons avez-vous ?",
+    "source": "50031b99"
+  },
+  "word/der Kaffee/meaning": {
+    "text": "le café (la boisson)",
+    "source": "ca0fa0f0"
+  },
+  "word/der Kaffee/exampleTranslation": {
+    "text": "Un café, s’il vous plaît.",
+    "source": "a7de0210"
+  },
+  "word/der Tee/meaning": {
+    "text": "le thé",
+    "source": "8e2f235f"
+  },
+  "word/der Tee/exampleTranslation": {
+    "text": "Je bois du thé à la menthe.",
+    "source": "ed41fc76"
+  },
+  "word/der Saft/meaning": {
+    "text": "le jus",
+    "source": "5db25029"
+  },
+  "word/der Saft/exampleTranslation": {
+    "text": "Le jus est frais.",
+    "source": "8e9f0541"
+  },
+  "word/das Glas/meaning": {
+    "text": "le verre",
+    "source": "d3914b6d"
+  },
+  "word/das Glas/exampleTranslation": {
+    "text": "Un verre d’eau, s’il vous plaît.",
+    "source": "685675a1"
+  },
+  "word/die Tasse/meaning": {
+    "text": "la tasse",
+    "source": "ca4551ee"
+  },
+  "word/die Tasse/exampleTranslation": {
+    "text": "Une tasse de thé, s’il vous plaît.",
+    "source": "c5017e90"
+  },
+  "word/der Teller/meaning": {
+    "text": "l’assiette",
+    "source": "66fd4a76"
+  },
+  "word/der Teller/exampleTranslation": {
+    "text": "L’assiette est vide.",
+    "source": "a1748d86"
+  },
+  "word/die Gabel/meaning": {
+    "text": "la fourchette",
+    "source": "c1c7a0b3"
+  },
+  "word/die Gabel/exampleTranslation": {
+    "text": "J’ai besoin d’une fourchette.",
+    "source": "af3a70ec"
+  },
+  "word/das Messer/meaning": {
+    "text": "le couteau",
+    "source": "273294aa"
+  },
+  "word/das Messer/exampleTranslation": {
+    "text": "Le couteau est tranchant.",
+    "source": "b43a0d03"
+  },
+  "word/der Löffel/meaning": {
+    "text": "la cuillère",
+    "source": "2d7de571"
+  },
+  "word/der Löffel/exampleTranslation": {
+    "text": "La soupe se mange à la cuillère.",
+    "source": "ccc8925b"
+  },
+  "word/scharf/meaning": {
+    "text": "épicé / tranchant",
+    "source": "304f210e"
+  },
+  "word/scharf/exampleTranslation": {
+    "text": "Le plat est épicé ?",
+    "source": "1a37071d"
+  },
+  "word/süß/meaning": {
+    "text": "sucré",
+    "source": "6db2a9a2"
+  },
+  "word/süß/exampleTranslation": {
+    "text": "Le gâteau est très sucré.",
+    "source": "321dbf31"
+  },
+  "word/satt/meaning": {
+    "text": "rassasié",
+    "source": "6ed702e4"
+  },
+  "word/satt/exampleTranslation": {
+    "text": "Merci, je n’ai plus faim.",
+    "source": "107ec45b"
   }
 }

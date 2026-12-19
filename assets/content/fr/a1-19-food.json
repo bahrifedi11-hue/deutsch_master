@@ -2,5 +2,441 @@
   "a1-19-food/title": {
     "text": "Manger et boire",
     "source": "dc4e1ffd"
+  },
+  "a1-19-food/sections/0/title": {
+    "text": "mögen : aimer",
+    "source": "fb84cae3"
+  },
+  "a1-19-food/sections/0/body": {
+    "text": "[[mögen]] est un verbe irrégulier, suivi d’un COD à l’accusatif : [[Ich mag Käse.]] [[Ich mag keinen Fisch.]]",
+    "source": "ff62ebfa"
+  },
+  "a1-19-food/sections/0/phrases/0/translation": {
+    "text": "j’aime · tu aimes · il aime",
+    "source": "c629f290"
+  },
+  "a1-19-food/sections/0/phrases/1/translation": {
+    "text": "nous aimons · vous aimez · ils aiment",
+    "source": "1dc96cd6"
+  },
+  "a1-19-food/sections/1/body": {
+    "text": "Avec un autre verbe, on utilise [[gern]] (volontiers), puis [[lieber]] pour une préférence et [[am liebsten]] pour ce qu’on aime le plus :\n[[Ich esse gern Obst, lieber Gemüse, am liebsten Suppe.]]\nEt [[nicht gern]] = ne pas aimer : [[Ich koche nicht gern.]]",
+    "source": "3a3daa2e"
+  },
+  "a1-19-food/sections/1/phrases/0/translation": {
+    "text": "J’aime boire du thé.",
+    "source": "56780518"
+  },
+  "a1-19-food/sections/1/phrases/1/translation": {
+    "text": "Je préfère boire du jus.",
+    "source": "9c1fefd9"
+  },
+  "a1-19-food/sections/1/phrases/2/translation": {
+    "text": "Ce que je préfère boire, c’est de l’eau.",
+    "source": "ed090928"
+  },
+  "a1-19-food/sections/2/title": {
+    "text": "Ce que je mange et ce que je ne mange pas",
+    "source": "4abad220"
+  },
+  "a1-19-food/sections/2/body": {
+    "text": "Pour parler de ton alimentation :\n[[Ich esse kein Schweinefleisch.]] · [[Ich esse vegetarisch.]] · [[Ich trinke keinen Alkohol.]]\nRemarque : on met [[kein]] parce que le nom n’a pas d’article.",
+    "source": "7b3e0030"
+  },
+  "a1-19-food/examples/0/translation": {
+    "text": "Qu’est-ce que tu manges au petit-déjeuner ?",
+    "source": "65d1acbc"
+  },
+  "a1-19-food/examples/1/translation": {
+    "text": "Je mange un petit pain avec du beurre et de la confiture.",
+    "source": "1242652d"
+  },
+  "a1-19-food/examples/2/translation": {
+    "text": "Tu aimes les pâtes ? – Oui, beaucoup !",
+    "source": "dfc6a649"
+  },
+  "a1-19-food/examples/3/translation": {
+    "text": "Je préfère le poulet au bœuf.",
+    "source": "a8336c1b"
+  },
+  "a1-19-food/examples/4/translation": {
+    "text": "Au dîner, il y a de la soupe et de la salade.",
+    "source": "6a25bedc"
+  },
+  "a1-19-food/examples/5/translation": {
+    "text": "Il ne mange pas de viande. Il est végétarien.",
+    "source": "e1460ba0"
+  },
+  "a1-19-food/exercises/0/explanation": {
+    "text": "[[mögen]] avec [[ich]] : [[mag]], sans terminaison.",
+    "source": "5b132511"
+  },
+  "a1-19-food/exercises/0/translation": {
+    "text": "Je n’aime pas le poisson.",
+    "source": "bd60cc38"
+  },
+  "a1-19-food/exercises/1/explanation": {
+    "text": "[[mögen]] avec [[du]] : [[magst]].",
+    "source": "49da2f7d"
+  },
+  "a1-19-food/exercises/1/translation": {
+    "text": "Tu aimes les pommes de terre ?",
+    "source": "393f3134"
+  },
+  "a1-19-food/exercises/2/explanation": {
+    "text": "[[am liebsten]] = ce que j’aime le plus, puis le verbe [[trinke]] en deuxième position.",
+    "source": "4ef9286c"
+  },
+  "a1-19-food/exercises/2/prompt": {
+    "text": "Ta boisson préférée est le thé. Que dis-tu ?",
+    "source": "5d70a6c5"
+  },
+  "a1-19-food/exercises/3/explanation": {
+    "text": "On nie un nom sans article avec [[kein]]. [[das Schweinefleisch]] est neutre : [[kein]].",
+    "source": "d0796758"
+  },
+  "a1-19-food/exercises/3/translation": {
+    "text": "Je ne mange pas de porc.",
+    "source": "af62f37f"
+  },
+  "a1-19-food/exercises/4/explanation": {
+    "text": "[[gern]] se place après le verbe : [[Ich esse gern …]]",
+    "source": "9d33c90f"
+  },
+  "a1-19-food/exercises/4/translation": {
+    "text": "J’aime manger des fruits.",
+    "source": "8d1b59b3"
+  },
+  "a1-19-food/quiz/0/translation": {
+    "text": "Nous aimons la salade.",
+    "source": "69ad83ac"
+  },
+  "a1-19-food/quiz/1/translation": {
+    "text": "Il n’aime pas la soupe.",
+    "source": "0a77292b"
+  },
+  "a1-19-food/quiz/2/translation": {
+    "text": "J’aime bien le thé, mais je préfère le café.",
+    "source": "0a44bcdb"
+  },
+  "a1-19-food/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-19-food/quiz/4/translation": {
+    "text": "Elle ne mange pas de viande. Elle est végétarienne.",
+    "source": "8eff0a78"
+  },
+  "a1-19-food/support/0/explanation": {
+    "text": "[[mögen]] avec [[ihr]] : [[mögt]].",
+    "source": "90273844"
+  },
+  "a1-19-food/support/0/translation": {
+    "text": "Vous aimez les pâtes, non ?",
+    "source": "5b7c458d"
+  },
+  "a1-19-food/support/1/explanation": {
+    "text": "Avec [[er/sie/es]], pas de terminaison : [[sie mag]].",
+    "source": "5ddb5f76"
+  },
+  "a1-19-food/support/1/prompt": {
+    "text": "Choisis la bonne forme : [[sie]] (elle) + [[mögen]]",
+    "source": "8db240a9"
+  },
+  "a1-19-food/support/2/explanation": {
+    "text": "[[mögen]] prend l’accusatif, et [[der Salat]] est masculin : [[den Salat]].",
+    "source": "170222e2"
+  },
+  "a1-19-food/support/2/translation": {
+    "text": "J’aime la salade.",
+    "source": "60f26631"
+  },
+  "a1-19-food/support/3/explanation": {
+    "text": "Question oui / non : d’abord [[Magst]], puis [[du]].",
+    "source": "08d58fab"
+  },
+  "a1-19-food/support/3/translation": {
+    "text": "Tu aimes les œufs au petit-déjeuner ?",
+    "source": "321abd33"
+  },
+  "a1-19-food/support/4/prompt": {
+    "text": "Écris [[mögen]] avec [[du]]",
+    "source": "22f7d3fa"
+  },
+  "a1-19-food/support/5/explanation": {
+    "text": "[[gern]] j’aime, [[lieber]] je préfère, [[am liebsten]] ce que j’aime le plus.",
+    "source": "e6fcb1ef"
+  },
+  "a1-19-food/support/5/prompt": {
+    "text": "Range du moins fort au plus fort :",
+    "source": "c531d705"
+  },
+  "a1-19-food/support/6/explanation": {
+    "text": "Pour demander le plat préféré, on utilise [[am liebsten]].",
+    "source": "aa0b8980"
+  },
+  "a1-19-food/support/6/translation": {
+    "text": "Qu’est-ce que tu préfères manger ? – De la pizza !",
+    "source": "c246af6c"
+  },
+  "a1-19-food/support/7/explanation": {
+    "text": "[[lieber]] se place après le verbe, comme [[gern]].",
+    "source": "11b21b18"
+  },
+  "a1-19-food/support/7/translation": {
+    "text": "Je préfère boire de l’eau.",
+    "source": "05dabba8"
+  },
+  "a1-19-food/support/8/explanation": {
+    "text": "[[nicht gern]] = ne pas aimer.",
+    "source": "df8c9bca"
+  },
+  "a1-19-food/support/8/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-19-food/support/8/answer": {
+    "text": "Je n’aime pas manger du poisson.",
+    "source": "a799fc32"
+  },
+  "a1-19-food/support/8/distractors/0": {
+    "text": "Je ne mange jamais de poisson.",
+    "source": "97d546d2"
+  },
+  "a1-19-food/support/8/distractors/1": {
+    "text": "J’aime beaucoup le poisson.",
+    "source": "a40c65f6"
+  },
+  "a1-19-food/support/9/explanation": {
+    "text": "[[gern]] se place après le verbe : [[Ich trinke gern Saft.]]",
+    "source": "bad21f08"
+  },
+  "a1-19-food/support/9/prompt": {
+    "text": "Complète : [[Ich trinke ___ Saft.]] (j’aime)",
+    "source": "e0875e2a"
+  },
+  "a1-19-food/support/10/explanation": {
+    "text": "[[vegetarisch]] = végétarien.",
+    "source": "c5e1a4cc"
+  },
+  "a1-19-food/support/10/prompt": {
+    "text": "Tu ne manges pas de viande. Que dis-tu ?",
+    "source": "426d1af7"
+  },
+  "a1-19-food/support/11/explanation": {
+    "text": "[[der Kaffee]] est masculin et c’est le COD : [[keinen Kaffee]].",
+    "source": "0db4d3e1"
+  },
+  "a1-19-food/support/11/translation": {
+    "text": "Je ne bois pas de café.",
+    "source": "73d0579c"
+  },
+  "a1-19-food/support/12/explanation": {
+    "text": "[[der Zucker]] est masculin : [[keinen Zucker]].",
+    "source": "777444e3"
+  },
+  "a1-19-food/support/12/translation": {
+    "text": "Nous ne mangeons pas de sucre.",
+    "source": "a3f31a3a"
+  },
+  "a1-19-food/support/13/explanation": {
+    "text": "On nie le pluriel [[Eier]] avec [[keine]].",
+    "source": "327f29bf"
+  },
+  "a1-19-food/support/13/translation": {
+    "text": "Mon père ne mange pas d’œufs.",
+    "source": "20bf0c95"
+  },
+  "a1-19-food/support/14/explanation": {
+    "text": "[[das Schweinefleisch]] est neutre : [[kein]].",
+    "source": "99b8ea7a"
+  },
+  "a1-19-food/support/14/prompt": {
+    "text": "Complète : [[Ich esse ___ Schweinefleisch.]]",
+    "source": "c7e4c52e"
+  },
+  "word/mögen/meaning": {
+    "text": "aimer (un plat, une chose)",
+    "source": "9f4962ce"
+  },
+  "word/mögen/exampleTranslation": {
+    "text": "J’aime le fromage.",
+    "source": "dd63b3fe"
+  },
+  "word/das Frühstück/meaning": {
+    "text": "le petit-déjeuner",
+    "source": "8627a2f9"
+  },
+  "word/das Frühstück/exampleTranslation": {
+    "text": "Le petit-déjeuner est à sept heures.",
+    "source": "569e9617"
+  },
+  "word/das Mittagessen/meaning": {
+    "text": "le déjeuner",
+    "source": "41a0f0ac"
+  },
+  "word/das Mittagessen/exampleTranslation": {
+    "text": "Au déjeuner, il y a du poisson.",
+    "source": "b10f0d26"
+  },
+  "word/das Abendessen/meaning": {
+    "text": "le dîner",
+    "source": "f7448acc"
+  },
+  "word/das Abendessen/exampleTranslation": {
+    "text": "Le dîner est prêt.",
+    "source": "33eee627"
+  },
+  "word/das Brötchen/meaning": {
+    "text": "le petit pain",
+    "source": "8af61a06"
+  },
+  "word/das Brötchen/exampleTranslation": {
+    "text": "J’achète quatre petits pains.",
+    "source": "35465d31"
+  },
+  "word/das Ei/meaning": {
+    "text": "l’œuf",
+    "source": "d24e5feb"
+  },
+  "word/das Ei/exampleTranslation": {
+    "text": "Je mange un œuf au petit-déjeuner.",
+    "source": "08a751ec"
+  },
+  "word/das Obst/meaning": {
+    "text": "les fruits",
+    "source": "b0afc2db"
+  },
+  "word/das Obst/exampleTranslation": {
+    "text": "Les fruits sont bons pour la santé.",
+    "source": "40c2a603"
+  },
+  "word/das Gemüse/meaning": {
+    "text": "les légumes",
+    "source": "296742bc"
+  },
+  "word/das Gemüse/exampleTranslation": {
+    "text": "Nous achetons les légumes au marché.",
+    "source": "6e168fa1"
+  },
+  "word/das Fleisch/meaning": {
+    "text": "la viande",
+    "source": "9b541725"
+  },
+  "word/das Fleisch/exampleTranslation": {
+    "text": "Tu manges de la viande ?",
+    "source": "d8a0b70f"
+  },
+  "word/das Hähnchen/meaning": {
+    "text": "le poulet",
+    "source": "f898c0fd"
+  },
+  "word/das Hähnchen/exampleTranslation": {
+    "text": "Aujourd’hui, il y a du poulet avec du riz.",
+    "source": "3cd7f14e"
+  },
+  "word/das Rindfleisch/meaning": {
+    "text": "le bœuf",
+    "source": "3fe6de8f"
+  },
+  "word/das Rindfleisch/exampleTranslation": {
+    "text": "Le bœuf est cher.",
+    "source": "7a93a69d"
+  },
+  "word/das Schweinefleisch/meaning": {
+    "text": "le porc",
+    "source": "509819a8"
+  },
+  "word/das Schweinefleisch/exampleTranslation": {
+    "text": "Je ne mange pas de porc.",
+    "source": "af62f37f"
+  },
+  "word/der Reis/meaning": {
+    "text": "le riz",
+    "source": "1b0fc41d"
+  },
+  "word/der Reis/exampleTranslation": {
+    "text": "Le riz est encore chaud.",
+    "source": "22532126"
+  },
+  "word/die Nudeln/meaning": {
+    "text": "les pâtes",
+    "source": "53f9cf02"
+  },
+  "word/die Nudeln/exampleTranslation": {
+    "text": "Les enfants aiment les pâtes.",
+    "source": "4616e422"
+  },
+  "word/die Kartoffel/meaning": {
+    "text": "la pomme de terre",
+    "source": "8dc39ccd"
+  },
+  "word/die Kartoffel/exampleTranslation": {
+    "text": "J’épluche les pommes de terre.",
+    "source": "5fb6ffbc"
+  },
+  "word/der Salat/meaning": {
+    "text": "la salade",
+    "source": "1d1cb2e7"
+  },
+  "word/der Salat/exampleTranslation": {
+    "text": "La salade est fraîche.",
+    "source": "2c89f44a"
+  },
+  "word/die Suppe/meaning": {
+    "text": "la soupe",
+    "source": "469b1c7d"
+  },
+  "word/die Suppe/exampleTranslation": {
+    "text": "En hiver, j’aime la soupe.",
+    "source": "5eeaff3a"
+  },
+  "word/die Butter/meaning": {
+    "text": "le beurre",
+    "source": "4098d389"
+  },
+  "word/die Butter/exampleTranslation": {
+    "text": "Du pain avec du beurre, s’il vous plaît.",
+    "source": "b7f26ec1"
+  },
+  "word/die Marmelade/meaning": {
+    "text": "la confiture",
+    "source": "0c967974"
+  },
+  "word/die Marmelade/exampleTranslation": {
+    "text": "C’est de la confiture de fraises.",
+    "source": "7ec3067a"
+  },
+  "word/der Zucker/meaning": {
+    "text": "le sucre",
+    "source": "895049bd"
+  },
+  "word/der Zucker/exampleTranslation": {
+    "text": "Tu bois ton thé avec du sucre ?",
+    "source": "5e829ade"
+  },
+  "word/das Salz/meaning": {
+    "text": "le sel",
+    "source": "7e8f5e8d"
+  },
+  "word/das Salz/exampleTranslation": {
+    "text": "La soupe a besoin de sel.",
+    "source": "b7f84a05"
+  },
+  "word/am liebsten/meaning": {
+    "text": "de préférence (par-dessus tout)",
+    "source": "aaae3c03"
+  },
+  "word/am liebsten/exampleTranslation": {
+    "text": "Ce que je préfère manger, c’est le couscous.",
+    "source": "7af05f2a"
+  },
+  "word/vegetarisch/meaning": {
+    "text": "végétarien",
+    "source": "7e0001fa"
+  },
+  "word/vegetarisch/exampleTranslation": {
+    "text": "Ma sœur est végétarienne.",
+    "source": "e1ca093d"
   }
 }
