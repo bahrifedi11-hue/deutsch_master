@@ -2,5 +2,421 @@
   "a2-06-two-way-location/title": {
     "text": "Les prépositions mixtes : où est-ce ? (wo)",
     "source": "8c3354d8"
+  },
+  "a2-06-two-way-location/sections/0/title": {
+    "text": "Neuf prépositions à double cas",
+    "source": "de996958"
+  },
+  "a2-06-two-way-location/sections/0/body": {
+    "text": "Ces prépositions prennent le datif ou l’accusatif. Dans cette leçon : un lieu sans mouvement, avec la question [[Wo?]] (où ?) → datif.",
+    "source": "2e6ed3a7"
+  },
+  "a2-06-two-way-location/sections/0/phrases/0/translation": {
+    "text": "à, contre (le mur)",
+    "source": "fbd371c3"
+  },
+  "a2-06-two-way-location/sections/0/phrases/1/translation": {
+    "text": "sur (une surface)",
+    "source": "bd367245"
+  },
+  "a2-06-two-way-location/sections/0/phrases/2/translation": {
+    "text": "derrière",
+    "source": "24cd1eb4"
+  },
+  "a2-06-two-way-location/sections/0/phrases/3/translation": {
+    "text": "dans",
+    "source": "20143d38"
+  },
+  "a2-06-two-way-location/sections/0/phrases/4/translation": {
+    "text": "à côté de",
+    "source": "4e715553"
+  },
+  "a2-06-two-way-location/sections/0/phrases/5/translation": {
+    "text": "au-dessus de",
+    "source": "ae1c0705"
+  },
+  "a2-06-two-way-location/sections/0/phrases/6/translation": {
+    "text": "sous",
+    "source": "ff70e296"
+  },
+  "a2-06-two-way-location/sections/0/phrases/7/translation": {
+    "text": "devant",
+    "source": "e7e69f05"
+  },
+  "a2-06-two-way-location/sections/0/phrases/8/translation": {
+    "text": "entre",
+    "source": "085bcd95"
+  },
+  "a2-06-two-way-location/sections/1/title": {
+    "text": "Les verbes de position",
+    "source": "00f7132b"
+  },
+  "a2-06-two-way-location/sections/1/body": {
+    "text": "Ce sont tous des verbes sans mouvement, avec [[Wo?]] et le datif. En français, on dit souvent simplement « être » :\n[[stehen]] : la chose est debout (une bouteille, une lampe, une armoire).\n[[liegen]] : la chose est couchée, à plat (un livre, un téléphone).\n[[hängen]] : elle est accrochée (un tableau, une veste).\n[[sitzen]] : être assis, et [[stecken]] : être enfoncé dans quelque chose (une clé).\nLes contractions : [[an dem → am]], [[in dem → im]].",
+    "source": "94d4abc8"
+  },
+  "a2-06-two-way-location/examples/0/translation": {
+    "text": "Où est mon portable ? – Il est sur le bureau.",
+    "source": "097fcdd8"
+  },
+  "a2-06-two-way-location/examples/1/translation": {
+    "text": "Le miroir est accroché au mur, au-dessus du lavabo.",
+    "source": "7d5a33ef"
+  },
+  "a2-06-two-way-location/examples/2/translation": {
+    "text": "Le chat est assis derrière le rideau.",
+    "source": "e7f30915"
+  },
+  "a2-06-two-way-location/examples/3/translation": {
+    "text": "La commode est entre le lit et la fenêtre.",
+    "source": "e3e91ae4"
+  },
+  "a2-06-two-way-location/examples/4/translation": {
+    "text": "La clé est dans la serrure.",
+    "source": "123ac52c"
+  },
+  "a2-06-two-way-location/exercises/0/translation": {
+    "text": "Le livre est sur la table.",
+    "source": "d5d7d739"
+  },
+  "a2-06-two-way-location/exercises/1/explanation": {
+    "text": "Le tableau est accroché : [[Das Bild hängt an der Wand.]]",
+    "source": "c6aea71c"
+  },
+  "a2-06-two-way-location/exercises/1/prompt": {
+    "text": "Le tableau est au mur. Quel verbe utilise-t-on ?",
+    "source": "ce3d7261"
+  },
+  "a2-06-two-way-location/exercises/2/explanation": {
+    "text": "La bouteille est debout : [[stehen]].",
+    "source": "1144518d"
+  },
+  "a2-06-two-way-location/exercises/2/translation": {
+    "text": "La bouteille est dans le réfrigérateur.",
+    "source": "703b60a0"
+  },
+  "a2-06-two-way-location/exercises/3/explanation": {
+    "text": "[[unter dem Bett]] : un lieu sans mouvement → datif.",
+    "source": "0bc9f78c"
+  },
+  "a2-06-two-way-location/exercises/3/translation": {
+    "text": "Les chaussures sont sous le lit.",
+    "source": "ba21b932"
+  },
+  "a2-06-two-way-location/exercises/4/prompt": {
+    "text": "Complète avec la contraction : [[Die Jacke hängt ___ Haken.]] (an + dem)",
+    "source": "8d1f4e01"
+  },
+  "a2-06-two-way-location/quiz/0/translation": {
+    "text": "Le tapis est devant le canapé.",
+    "source": "54ea12e3"
+  },
+  "a2-06-two-way-location/quiz/1/translation": {
+    "text": "La lampe est accrochée au-dessus de la table.",
+    "source": "6939010e"
+  },
+  "a2-06-two-way-location/quiz/2/prompt": {
+    "text": "Où est la clé ? Quelle phrase est correcte ?",
+    "source": "665456d1"
+  },
+  "a2-06-two-way-location/quiz/3/translation": {
+    "text": "Le portable est sur la table de nuit.",
+    "source": "90ed581b"
+  },
+  "a2-06-two-way-location/quiz/4/translation": {
+    "text": "Papi est assis dans le fauteuil et il lit.",
+    "source": "52830182"
+  },
+  "a2-06-two-way-location/support/0/translation": {
+    "text": "Les enfants jouent dans le jardin.",
+    "source": "89bc312e"
+  },
+  "a2-06-two-way-location/support/1/explanation": {
+    "text": "Un lieu sans mouvement : [[vor dem Haus]].",
+    "source": "e1b0b7db"
+  },
+  "a2-06-two-way-location/support/1/prompt": {
+    "text": "Complète : [[Das Auto steht ___ Haus.]] (devant)",
+    "source": "94ed9ef7"
+  },
+  "a2-06-two-way-location/support/2/explanation": {
+    "text": "[[die Kommode]] est féminin, au datif : [[der Kommode]].",
+    "source": "ae389a54"
+  },
+  "a2-06-two-way-location/support/2/translation": {
+    "text": "La prise est derrière la commode.",
+    "source": "b4795a7b"
+  },
+  "a2-06-two-way-location/support/3/prompt": {
+    "text": "Complète avec la contraction : [[Die Milch ist ___ Kühlschrank.]] (in + dem)",
+    "source": "d13f035f"
+  },
+  "a2-06-two-way-location/support/4/explanation": {
+    "text": "[[zwischen]] + datif pour les deux noms.",
+    "source": "c300cda2"
+  },
+  "a2-06-two-way-location/support/4/translation": {
+    "text": "Le bureau est entre le lit et la fenêtre.",
+    "source": "d709b28b"
+  },
+  "a2-06-two-way-location/support/5/explanation": {
+    "text": "Le pluriel au datif : [[den Betten]].",
+    "source": "a58ca4e4"
+  },
+  "a2-06-two-way-location/support/5/translation": {
+    "text": "Les chaussettes sont sous les lits.",
+    "source": "b59ccd45"
+  },
+  "a2-06-two-way-location/support/6/explanation": {
+    "text": "[[das Dach]] est neutre : [[auf dem Dach]].",
+    "source": "9f716f21"
+  },
+  "a2-06-two-way-location/support/6/translation": {
+    "text": "Où est l’oiseau ? – Il est sur le toit.",
+    "source": "91afacda"
+  },
+  "a2-06-two-way-location/support/7/explanation": {
+    "text": "Accroché : [[hängen]].",
+    "source": "5929af75"
+  },
+  "a2-06-two-way-location/support/7/translation": {
+    "text": "Le tableau est accroché au-dessus du canapé.",
+    "source": "88f2237d"
+  },
+  "a2-06-two-way-location/support/8/explanation": {
+    "text": "Une chose couchée, à plat : [[liegen]].",
+    "source": "8182627a"
+  },
+  "a2-06-two-way-location/support/8/prompt": {
+    "text": "Le livre est à plat sur la table. Quel verbe utilise-t-on ?",
+    "source": "0748a71b"
+  },
+  "a2-06-two-way-location/support/9/explanation": {
+    "text": "L’armoire est debout : [[stehen]].",
+    "source": "9b74f748"
+  },
+  "a2-06-two-way-location/support/9/translation": {
+    "text": "L’armoire est à côté de la porte.",
+    "source": "1febbc07"
+  },
+  "a2-06-two-way-location/support/10/explanation": {
+    "text": "Enfoncé dans quelque chose : [[stecken → steckt]].",
+    "source": "7e8d5bca"
+  },
+  "a2-06-two-way-location/support/10/prompt": {
+    "text": "Complète : [[Der Schlüssel ___ in der Tür.]] (stecken)",
+    "source": "05fe98f6"
+  },
+  "a2-06-two-way-location/support/11/explanation": {
+    "text": "Le journal est à plat : [[liegt]], et [[auf dem Boden]] est au datif.",
+    "source": "7245944b"
+  },
+  "a2-06-two-way-location/support/11/translation": {
+    "text": "Le journal est par terre.",
+    "source": "f795f2fb"
+  },
+  "a2-06-two-way-location/support/12/explanation": {
+    "text": "Le pluriel : [[die Kinder sitzen]].",
+    "source": "bb01ad28"
+  },
+  "a2-06-two-way-location/support/12/translation": {
+    "text": "Les enfants sont assis à table et ils mangent.",
+    "source": "a94a1953"
+  },
+  "a2-06-two-way-location/support/13/prompt": {
+    "text": "La lampe est sur le bureau. Que dis-tu ?",
+    "source": "cf96440a"
+  },
+  "a2-06-two-way-location/support/14/explanation": {
+    "text": "Elle est accrochée : [[hängt]].",
+    "source": "157db1f5"
+  },
+  "a2-06-two-way-location/support/14/translation": {
+    "text": "Ma veste est accrochée au crochet dans le couloir.",
+    "source": "a2656345"
+  },
+  "word/stehen/meaning": {
+    "text": "être debout, se trouver",
+    "source": "1ea49762"
+  },
+  "word/stehen/exampleTranslation": {
+    "text": "La lampe est à côté du lit.",
+    "source": "a6884eea"
+  },
+  "word/liegen/meaning": {
+    "text": "être couché, être posé",
+    "source": "76c32888"
+  },
+  "word/liegen/exampleTranslation": {
+    "text": "Le portable est sur la table.",
+    "source": "902e1b0a"
+  },
+  "word/hängen/meaning": {
+    "text": "être accroché, accrocher",
+    "source": "7c6509db"
+  },
+  "word/hängen/exampleTranslation": {
+    "text": "Le tableau est accroché au mur.",
+    "source": "58066c60"
+  },
+  "word/sitzen/meaning": {
+    "text": "être assis",
+    "source": "faaa9d06"
+  },
+  "word/sitzen/exampleTranslation": {
+    "text": "Le chat est assis sous la chaise.",
+    "source": "a3574522"
+  },
+  "word/stecken/meaning": {
+    "text": "être enfoncé (dans)",
+    "source": "a6972703"
+  },
+  "word/stecken/exampleTranslation": {
+    "text": "La clé est dans la porte.",
+    "source": "bf459cb3"
+  },
+  "word/an/meaning": {
+    "text": "à, contre",
+    "source": "1666e514"
+  },
+  "word/an/exampleTranslation": {
+    "text": "Le calendrier est accroché à la porte.",
+    "source": "adf40cf6"
+  },
+  "word/auf/meaning": {
+    "text": "sur",
+    "source": "a5533ddd"
+  },
+  "word/auf/exampleTranslation": {
+    "text": "Les livres sont sur l’étagère.",
+    "source": "2baafffa"
+  },
+  "word/hinter/meaning": {
+    "text": "derrière",
+    "source": "24cd1eb4"
+  },
+  "word/hinter/exampleTranslation": {
+    "text": "Le jardin est derrière la maison.",
+    "source": "6d6d33f8"
+  },
+  "word/über/meaning": {
+    "text": "au-dessus de",
+    "source": "42138c5d"
+  },
+  "word/über/exampleTranslation": {
+    "text": "Une lampe est accrochée au-dessus du canapé.",
+    "source": "4a4c8e19"
+  },
+  "word/unter/meaning": {
+    "text": "sous",
+    "source": "ff70e296"
+  },
+  "word/unter/exampleTranslation": {
+    "text": "Les chaussures sont sous le lit.",
+    "source": "ba21b932"
+  },
+  "word/der Schreibtisch/meaning": {
+    "text": "le bureau (le meuble)",
+    "source": "4ccef745"
+  },
+  "word/der Schreibtisch/exampleTranslation": {
+    "text": "L’ordinateur est sur le bureau.",
+    "source": "4661302f"
+  },
+  "word/die Kommode/meaning": {
+    "text": "la commode",
+    "source": "05f07a42"
+  },
+  "word/die Kommode/exampleTranslation": {
+    "text": "Les chaussettes sont dans la commode.",
+    "source": "90183dac"
+  },
+  "word/der Nachttisch/meaning": {
+    "text": "la table de nuit",
+    "source": "766cefb8"
+  },
+  "word/der Nachttisch/exampleTranslation": {
+    "text": "Le réveil est sur la table de nuit.",
+    "source": "1ad11029"
+  },
+  "word/die Wand/meaning": {
+    "text": "le mur",
+    "source": "d290b234"
+  },
+  "word/die Wand/exampleTranslation": {
+    "text": "Les murs sont blancs.",
+    "source": "d81c23de"
+  },
+  "word/der Boden/meaning": {
+    "text": "le sol",
+    "source": "61b8d119"
+  },
+  "word/der Boden/exampleTranslation": {
+    "text": "Les jouets sont par terre.",
+    "source": "886e3c47"
+  },
+  "word/das Dach/meaning": {
+    "text": "le toit",
+    "source": "0b05d1aa"
+  },
+  "word/das Dach/exampleTranslation": {
+    "text": "Il y a un oiseau sur le toit.",
+    "source": "47ad548d"
+  },
+  "word/der Vorhang/meaning": {
+    "text": "le rideau",
+    "source": "c64f062b"
+  },
+  "word/der Vorhang/exampleTranslation": {
+    "text": "Les rideaux sont bleus.",
+    "source": "99f78c18"
+  },
+  "word/die Schublade/meaning": {
+    "text": "le tiroir",
+    "source": "4378cd5b"
+  },
+  "word/die Schublade/exampleTranslation": {
+    "text": "Les ciseaux sont dans le tiroir.",
+    "source": "9a91e294"
+  },
+  "word/der Haken/meaning": {
+    "text": "le crochet",
+    "source": "90f23a99"
+  },
+  "word/der Haken/exampleTranslation": {
+    "text": "La veste est accrochée au crochet.",
+    "source": "2d3f0f05"
+  },
+  "word/die Steckdose/meaning": {
+    "text": "la prise (électrique)",
+    "source": "fd54847c"
+  },
+  "word/die Steckdose/exampleTranslation": {
+    "text": "La prise est derrière l’armoire.",
+    "source": "a1153823"
+  },
+  "word/oben/meaning": {
+    "text": "en haut",
+    "source": "75a53e1d"
+  },
+  "word/oben/exampleTranslation": {
+    "text": "La chambre est en haut.",
+    "source": "de30e751"
+  },
+  "word/unten/meaning": {
+    "text": "en bas",
+    "source": "6785152b"
+  },
+  "word/unten/exampleTranslation": {
+    "text": "La cuisine est en bas.",
+    "source": "4b85c892"
+  },
+  "word/der Hocker/meaning": {
+    "text": "le tabouret",
+    "source": "58419894"
+  },
+  "word/der Hocker/exampleTranslation": {
+    "text": "Il y a un tabouret dans la cuisine.",
+    "source": "21560ed9"
   }
 }

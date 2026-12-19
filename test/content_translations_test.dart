@@ -175,6 +175,8 @@ void main() {
       'a2-02-dative-pronouns',
       'a2-03-dative-verbs',
       'a2-04-dative-prepositions',
+      'a2-05-accusative-prepositions',
+      'a2-06-two-way-location',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

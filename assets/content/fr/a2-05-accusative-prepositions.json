@@ -2,5 +2,413 @@
   "a2-05-accusative-prepositions/title": {
     "text": "Les prépositions avec l’accusatif",
     "source": "1c9457e7"
+  },
+  "a2-05-accusative-prepositions/sections/0/title": {
+    "text": "Toujours avec l’accusatif",
+    "source": "f1052ae6"
+  },
+  "a2-05-accusative-prepositions/sections/0/body": {
+    "text": "Ces prépositions prennent toujours l’accusatif. Le changement se voit seulement au masculin : [[der → den]], [[ein → einen]].",
+    "source": "b8ccc57b"
+  },
+  "a2-05-accusative-prepositions/sections/0/phrases/0/translation": {
+    "text": "à travers",
+    "source": "1831b4c5"
+  },
+  "a2-05-accusative-prepositions/sections/0/phrases/1/translation": {
+    "text": "pour",
+    "source": "8fe622d7"
+  },
+  "a2-05-accusative-prepositions/sections/0/phrases/2/translation": {
+    "text": "contre",
+    "source": "e4e77188"
+  },
+  "a2-05-accusative-prepositions/sections/0/phrases/3/translation": {
+    "text": "sans",
+    "source": "8848c5f2"
+  },
+  "a2-05-accusative-prepositions/sections/0/phrases/4/translation": {
+    "text": "autour de",
+    "source": "6c83240a"
+  },
+  "a2-05-accusative-prepositions/sections/0/phrases/5/translation": {
+    "text": "jusqu’à",
+    "source": "a7f2319c"
+  },
+  "a2-05-accusative-prepositions/sections/0/phrases/6/translation": {
+    "text": "le long de (après le nom)",
+    "source": "7f9256c9"
+  },
+  "a2-05-accusative-prepositions/sections/1/title": {
+    "text": "Les pronoms et les contractions",
+    "source": "02865b79"
+  },
+  "a2-05-accusative-prepositions/sections/1/body": {
+    "text": "Avec les pronoms : [[für mich, ohne dich, gegen ihn]].\nLes contractions à l’oral : [[durch das → durchs]], [[für das → fürs]], [[um das → ums]].",
+    "source": "b3b433b8"
+  },
+  "a2-05-accusative-prepositions/examples/0/translation": {
+    "text": "Dimanche, nous jouons contre le premier du classement.",
+    "source": "ed2b7f1f"
+  },
+  "a2-05-accusative-prepositions/examples/1/translation": {
+    "text": "Je n’aime pas m’entraîner sans mon entraîneur.",
+    "source": "5ccd5380"
+  },
+  "a2-05-accusative-prepositions/examples/2/translation": {
+    "text": "Nous faisons deux fois le tour du lac en courant.",
+    "source": "27b22328"
+  },
+  "a2-05-accusative-prepositions/examples/3/translation": {
+    "text": "Le cadeau est pour le joueur qui porte le numéro dix.",
+    "source": "2b770668"
+  },
+  "a2-05-accusative-prepositions/examples/4/translation": {
+    "text": "Les spectateurs entrent dans le stade par la porte.",
+    "source": "c5050e92"
+  },
+  "a2-05-accusative-prepositions/exercises/0/explanation": {
+    "text": "[[gegen]] avec l’accusatif : [[der Verein → den Verein]].",
+    "source": "3c48a1ef"
+  },
+  "a2-05-accusative-prepositions/exercises/0/translation": {
+    "text": "Aujourd’hui, nous jouons contre le club de Bonn.",
+    "source": "42525e74"
+  },
+  "a2-05-accusative-prepositions/exercises/1/explanation": {
+    "text": "[[durch, für, gegen, ohne, um]] prennent l’accusatif ; [[mit]] et [[bei]] prennent le datif.",
+    "source": "766f9439"
+  },
+  "a2-05-accusative-prepositions/exercises/1/prompt": {
+    "text": "Quelle préposition prend l’accusatif ?",
+    "source": "b61efab5"
+  },
+  "a2-05-accusative-prepositions/exercises/2/translation": {
+    "text": "L’entraînement est trop dur pour moi.",
+    "source": "07c5b2b1"
+  },
+  "a2-05-accusative-prepositions/exercises/3/explanation": {
+    "text": "[[durch den Park]] : [[der Park]] est à l’accusatif.",
+    "source": "6dac7b63"
+  },
+  "a2-05-accusative-prepositions/exercises/3/translation": {
+    "text": "Tous les matins, nous courons dans le parc.",
+    "source": "51f7ea5b"
+  },
+  "a2-05-accusative-prepositions/exercises/4/explanation": {
+    "text": "[[das Handy]] est neutre et ne change pas à l’accusatif : [[ohne mein Handy]].",
+    "source": "bb19b776"
+  },
+  "a2-05-accusative-prepositions/exercises/4/prompt": {
+    "text": "Complète : [[Ich gehe nie ohne ___ Handy aus dem Haus.]] (mein)",
+    "source": "f4377f9b"
+  },
+  "a2-05-accusative-prepositions/quiz/0/translation": {
+    "text": "Les fleurs sont pour l’entraîneur.",
+    "source": "32708a3b"
+  },
+  "a2-05-accusative-prepositions/quiz/1/translation": {
+    "text": "Sans l’équipe, je ne peux pas gagner.",
+    "source": "eca99471"
+  },
+  "a2-05-accusative-prepositions/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-05-accusative-prepositions/quiz/3/translation": {
+    "text": "Tu joues contre moi ou avec moi ?",
+    "source": "08e478d4"
+  },
+  "a2-05-accusative-prepositions/quiz/4/translation": {
+    "text": "Le cadeau est pour lui. C’est son anniversaire aujourd’hui.",
+    "source": "0365e5ec"
+  },
+  "a2-05-accusative-prepositions/support/0/translation": {
+    "text": "Nous marchons à travers la forêt.",
+    "source": "c381bdfb"
+  },
+  "a2-05-accusative-prepositions/support/1/explanation": {
+    "text": "« autour de » : [[um]] + accusatif.",
+    "source": "63752cfe"
+  },
+  "a2-05-accusative-prepositions/support/1/prompt": {
+    "text": "Complète : [[Wir sitzen ___ den Tisch.]] (autour de)",
+    "source": "dd2ca3b5"
+  },
+  "a2-05-accusative-prepositions/support/2/explanation": {
+    "text": "Avec les aliments, pas d’article : [[ohne Zucker]].",
+    "source": "4af45843"
+  },
+  "a2-05-accusative-prepositions/support/2/translation": {
+    "text": "Je bois le café sans sucre.",
+    "source": "61e2fe89"
+  },
+  "a2-05-accusative-prepositions/support/3/explanation": {
+    "text": "[[der Verein]] est masculin, et après [[für]] : [[unseren]].",
+    "source": "26323116"
+  },
+  "a2-05-accusative-prepositions/support/3/prompt": {
+    "text": "Complète : [[Das Tor ist für ___ Fußballverein.]] (unser)",
+    "source": "b895fbd7"
+  },
+  "a2-05-accusative-prepositions/support/4/explanation": {
+    "text": "[[um das Haus]] : le neutre ne change pas à l’accusatif.",
+    "source": "107952b3"
+  },
+  "a2-05-accusative-prepositions/support/4/translation": {
+    "text": "Les enfants courent autour de la maison.",
+    "source": "d7a0bd97"
+  },
+  "a2-05-accusative-prepositions/support/5/explanation": {
+    "text": "[[mit]] avec le datif : [[dem Fahrrad]].",
+    "source": "1acd8f80"
+  },
+  "a2-05-accusative-prepositions/support/5/translation": {
+    "text": "Je vais à l’entraînement à vélo.",
+    "source": "800f7ed9"
+  },
+  "a2-05-accusative-prepositions/support/6/explanation": {
+    "text": "[[seit]] avec le datif ; [[für]] et [[durch]] avec l’accusatif.",
+    "source": "16c16af8"
+  },
+  "a2-05-accusative-prepositions/support/6/prompt": {
+    "text": "Quelle préposition prend le datif ?",
+    "source": "0c830a58"
+  },
+  "a2-05-accusative-prepositions/support/7/explanation": {
+    "text": "[[nach]] avec le datif : [[dem Spiel]].",
+    "source": "f29dde2d"
+  },
+  "a2-05-accusative-prepositions/support/7/translation": {
+    "text": "Après le match, nous allons une heure au café.",
+    "source": "d35d2185"
+  },
+  "a2-05-accusative-prepositions/support/8/explanation": {
+    "text": "[[gegen]] + accusatif, et le féminin ne change pas : [[die]].",
+    "source": "5215b251"
+  },
+  "a2-05-accusative-prepositions/support/8/prompt": {
+    "text": "Complète : [[Wir spielen gegen ___ Mannschaft aus Kiel.]]",
+    "source": "5f7a831b"
+  },
+  "a2-05-accusative-prepositions/support/9/explanation": {
+    "text": "[[ohne den]] (Akkusativ) et [[mit dem]] (Dativ).",
+    "source": "76c3b4c2"
+  },
+  "a2-05-accusative-prepositions/support/9/translation": {
+    "text": "Sans l’entraîneur, nous y allons en bus.",
+    "source": "1d89b99f"
+  },
+  "a2-05-accusative-prepositions/support/10/translation": {
+    "text": "J’ai un cadeau pour toi, Lisa !",
+    "source": "5e577ec4"
+  },
+  "a2-05-accusative-prepositions/support/11/explanation": {
+    "text": "[[ihr → euch]] à l’accusatif.",
+    "source": "47ed60e1"
+  },
+  "a2-05-accusative-prepositions/support/11/prompt": {
+    "text": "Complète : [[Ohne ___ gehe ich nicht ins Stadion.]] (sans vous)",
+    "source": "71b3424f"
+  },
+  "a2-05-accusative-prepositions/support/12/explanation": {
+    "text": "[[sie]] reste [[sie]] à l’accusatif.",
+    "source": "a77594e4"
+  },
+  "a2-05-accusative-prepositions/support/12/translation": {
+    "text": "Les supporters sont pour elle. C’est la meilleure.",
+    "source": "984f2953"
+  },
+  "a2-05-accusative-prepositions/support/13/prompt": {
+    "text": "Complète : [[Wir spielen heute gegen ___.]] (contre vous, ihr)",
+    "source": "670b7fc2"
+  },
+  "a2-05-accusative-prepositions/support/14/translation": {
+    "text": "L’entraînement sans toi est ennuyeux, Paul.",
+    "source": "ed92382b"
+  },
+  "word/durch/meaning": {
+    "text": "à travers, par",
+    "source": "5cca688b"
+  },
+  "word/durch/exampleTranslation": {
+    "text": "Tous les matins, nous courons dans le parc.",
+    "source": "51f7ea5b"
+  },
+  "word/gegen/meaning": {
+    "text": "contre",
+    "source": "e4e77188"
+  },
+  "word/gegen/exampleTranslation": {
+    "text": "Samedi, nous jouons contre Hamm.",
+    "source": "f93fc1fd"
+  },
+  "word/ohne/meaning": {
+    "text": "sans",
+    "source": "8848c5f2"
+  },
+  "word/ohne/exampleTranslation": {
+    "text": "Sans entraînement, on ne gagne pas.",
+    "source": "733a6fab"
+  },
+  "word/der Sportler/meaning": {
+    "text": "le sportif",
+    "source": "9210f745"
+  },
+  "word/der Sportler/exampleTranslation": {
+    "text": "Le sportif s’entraîne tous les jours.",
+    "source": "2948eb9f"
+  },
+  "word/die Sportlerin/meaning": {
+    "text": "la sportive",
+    "source": "a331038a"
+  },
+  "word/die Sportlerin/exampleTranslation": {
+    "text": "La sportive est très rapide.",
+    "source": "439b5c9f"
+  },
+  "word/das Training/meaning": {
+    "text": "l’entraînement",
+    "source": "ce4b6c56"
+  },
+  "word/das Training/exampleTranslation": {
+    "text": "L’entraînement commence à six heures.",
+    "source": "fcfe0d3d"
+  },
+  "word/trainieren/meaning": {
+    "text": "s’entraîner",
+    "source": "ab0d4dac"
+  },
+  "word/trainieren/exampleTranslation": {
+    "text": "Je m’entraîne trois fois par semaine.",
+    "source": "7eb83ba3"
+  },
+  "word/das Fitnessstudio/meaning": {
+    "text": "la salle de sport",
+    "source": "ab68a650"
+  },
+  "word/das Fitnessstudio/exampleTranslation": {
+    "text": "Après le travail, je vais à la salle de sport.",
+    "source": "d0395ec1"
+  },
+  "word/der Fußball/meaning": {
+    "text": "le football",
+    "source": "8b00432f"
+  },
+  "word/der Fußball/exampleTranslation": {
+    "text": "Mon fils aime jouer au football.",
+    "source": "5188eb46"
+  },
+  "word/das Tor/meaning": {
+    "text": "le but",
+    "source": "434f6aac"
+  },
+  "word/das Tor/exampleTranslation": {
+    "text": "Il a marqué deux buts.",
+    "source": "b96f1a28"
+  },
+  "word/der Spieler/meaning": {
+    "text": "le joueur",
+    "source": "ee188572"
+  },
+  "word/der Spieler/exampleTranslation": {
+    "text": "Le joueur est blessé.",
+    "source": "9095ae70"
+  },
+  "word/der Trainer/meaning": {
+    "text": "l’entraîneur",
+    "source": "8ed8cb17"
+  },
+  "word/der Trainer/exampleTranslation": {
+    "text": "L’entraîneur est content de l’équipe.",
+    "source": "91dcbbf4"
+  },
+  "word/das Turnier/meaning": {
+    "text": "le tournoi",
+    "source": "a98a813a"
+  },
+  "word/das Turnier/exampleTranslation": {
+    "text": "En juin, il y a un tournoi pour les enfants.",
+    "source": "4c3330c1"
+  },
+  "word/die Niederlage/meaning": {
+    "text": "la défaite",
+    "source": "97391ec1"
+  },
+  "word/die Niederlage/exampleTranslation": {
+    "text": "Après la défaite, tout le monde était triste.",
+    "source": "599802cc"
+  },
+  "word/der Sieg/meaning": {
+    "text": "la victoire",
+    "source": "c7864c30"
+  },
+  "word/der Sieg/exampleTranslation": {
+    "text": "Nous fêtons la victoire.",
+    "source": "3bcb466d"
+  },
+  "word/der Punkt/meaning": {
+    "text": "le point",
+    "source": "0a699efb"
+  },
+  "word/der Punkt/exampleTranslation": {
+    "text": "Notre équipe a trois points.",
+    "source": "384cae83"
+  },
+  "word/das Rennen/meaning": {
+    "text": "la course",
+    "source": "2011a87e"
+  },
+  "word/das Rennen/exampleTranslation": {
+    "text": "Elle a gagné la course.",
+    "source": "a79e0c2d"
+  },
+  "word/die Halle/meaning": {
+    "text": "la salle, le gymnase",
+    "source": "1bb65a43"
+  },
+  "word/die Halle/exampleTranslation": {
+    "text": "En hiver, nous jouons au gymnase.",
+    "source": "327080a2"
+  },
+  "word/das Tennis/meaning": {
+    "text": "le tennis",
+    "source": "d5a0d04d"
+  },
+  "word/das Tennis/exampleTranslation": {
+    "text": "Tu aimes jouer au tennis ?",
+    "source": "f84ab590"
+  },
+  "word/das Yoga/meaning": {
+    "text": "le yoga",
+    "source": "bf46c16c"
+  },
+  "word/das Yoga/exampleTranslation": {
+    "text": "Le yoga est bon contre le stress.",
+    "source": "22cd66ec"
+  },
+  "word/fit/meaning": {
+    "text": "en forme",
+    "source": "33fcda7c"
+  },
+  "word/fit/exampleTranslation": {
+    "text": "Je voudrais rester en forme.",
+    "source": "e6640641"
+  },
+  "word/die Bewegung/meaning": {
+    "text": "le mouvement, l’exercice",
+    "source": "ad5e4cae"
+  },
+  "word/die Bewegung/exampleTranslation": {
+    "text": "Le mouvement est important pour le corps.",
+    "source": "1b9b0d20"
+  },
+  "word/der Zuschauer/meaning": {
+    "text": "le spectateur",
+    "source": "6dc3a30b"
+  },
+  "word/der Zuschauer/exampleTranslation": {
+    "text": "Il y avait beaucoup de spectateurs au stade.",
+    "source": "ef68ebde"
   }
 }

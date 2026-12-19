@@ -2,5 +2,421 @@
   "a2-07-two-way-direction/title": {
     "text": "Les prépositions mixtes : vers où ? (wohin)",
     "source": "8e0a12f0"
+  },
+  "a2-07-two-way-direction/sections/0/body": {
+    "text": "Les neuf mêmes prépositions ([[an, auf, hinter, in, neben, über, unter, vor, zwischen]]) prennent l’accusatif quand il y a un mouvement vers un lieu. La question est [[Wohin?]] (vers où ?) :\n[[Wo liegt das Buch? – Auf dem Tisch.]] (Dativ)\n[[Wohin legst du das Buch? – Auf den Tisch.]] (Akkusativ)",
+    "source": "50fea2ac"
+  },
+  "a2-07-two-way-direction/sections/1/title": {
+    "text": "Verbes de mouvement et verbes de position",
+    "source": "44bbf2df"
+  },
+  "a2-07-two-way-direction/sections/1/body": {
+    "text": "Chaque verbe de mouvement correspond à un verbe de position. Les verbes de mouvement sont réguliers et ont un COD :",
+    "source": "48635693"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/0/translation": {
+    "text": "mettre debout → être debout",
+    "source": "e99a7ccc"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/1/translation": {
+    "text": "poser à plat → être à plat",
+    "source": "6c0387ca"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/2/translation": {
+    "text": "accrocher → être accroché",
+    "source": "47288e82"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/3/translation": {
+    "text": "asseoir → être assis",
+    "source": "1d5d4c17"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/4/translation": {
+    "text": "enfoncer → être enfoncé",
+    "source": "bf593db7"
+  },
+  "a2-07-two-way-direction/sections/2/title": {
+    "text": "Les contractions",
+    "source": "3589067e"
+  },
+  "a2-07-two-way-direction/sections/2/body": {
+    "text": "[[an das → ans]], [[in das → ins]] : [[Ich gehe ins Bett.]]",
+    "source": "fad639bd"
+  },
+  "a2-07-two-way-direction/examples/0/translation": {
+    "text": "Où est-ce qu’on met le canapé ? – Devant la fenêtre.",
+    "source": "194e6271"
+  },
+  "a2-07-two-way-direction/examples/1/translation": {
+    "text": "J’accroche le tableau au mur.",
+    "source": "3e15c458"
+  },
+  "a2-07-two-way-direction/examples/2/translation": {
+    "text": "Mets les livres dans le carton, s’il te plaît !",
+    "source": "31e6da3e"
+  },
+  "a2-07-two-way-direction/examples/3/translation": {
+    "text": "Elle assoit l’enfant sur le tabouret.",
+    "source": "da491379"
+  },
+  "a2-07-two-way-direction/examples/4/translation": {
+    "text": "Nous portons les caisses dans la cuisine.",
+    "source": "cd40af0f"
+  },
+  "a2-07-two-way-direction/exercises/0/explanation": {
+    "text": "Un mouvement vers un lieu ([[Wohin?]]) → accusatif : [[den Tisch]].",
+    "source": "0975b3f9"
+  },
+  "a2-07-two-way-direction/exercises/0/translation": {
+    "text": "Je pose le portable sur la table.",
+    "source": "1704dd81"
+  },
+  "a2-07-two-way-direction/exercises/1/explanation": {
+    "text": "[[legen]] (poser à plat) → [[liegen]] (être à plat).",
+    "source": "feb236dd"
+  },
+  "a2-07-two-way-direction/exercises/1/prompt": {
+    "text": "Quel verbe de mouvement correspond à [[liegen]] ?",
+    "source": "0effa54b"
+  },
+  "a2-07-two-way-direction/exercises/2/explanation": {
+    "text": "On déplace l’armoire et elle reste debout : [[stellen]] + accusatif.",
+    "source": "eac0a45f"
+  },
+  "a2-07-two-way-direction/exercises/2/translation": {
+    "text": "Nous mettons l’armoire contre le mur.",
+    "source": "1e385228"
+  },
+  "a2-07-two-way-direction/exercises/3/explanation": {
+    "text": "Un mouvement : [[über den Tisch]] (Akkusativ).",
+    "source": "32b17538"
+  },
+  "a2-07-two-way-direction/exercises/3/translation": {
+    "text": "J’accroche la lampe au-dessus de la table.",
+    "source": "2d7c9b29"
+  },
+  "a2-07-two-way-direction/exercises/4/prompt": {
+    "text": "Complète avec la contraction : [[Die Kinder gehen ___ Bett.]] (in + das)",
+    "source": "e581c8d3"
+  },
+  "a2-07-two-way-direction/quiz/0/translation": {
+    "text": "Mets les bouteilles au réfrigérateur, s’il te plaît !",
+    "source": "017f4f08"
+  },
+  "a2-07-two-way-direction/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-07-two-way-direction/quiz/2/translation": {
+    "text": "Nous portons les cartons à la cave.",
+    "source": "1c4c1942"
+  },
+  "a2-07-two-way-direction/quiz/3/translation": {
+    "text": "Je pose le livre sur l’étagère.",
+    "source": "d5d7a2e3"
+  },
+  "a2-07-two-way-direction/quiz/4/translation": {
+    "text": "La mère assoit le bébé sur le canapé.",
+    "source": "e1af1e04"
+  },
+  "a2-07-two-way-direction/support/0/explanation": {
+    "text": "[[Wohin?]] → accusatif, et le féminin [[die]] ne change pas.",
+    "source": "3e4ed03e"
+  },
+  "a2-07-two-way-direction/support/0/translation": {
+    "text": "Où est-ce que tu mets la clé ? – Sur la commode.",
+    "source": "aea4fa5e"
+  },
+  "a2-07-two-way-direction/support/1/explanation": {
+    "text": "[[Wohin?]] (mouvement) → accusatif ; [[Wo?]] → datif.",
+    "source": "a1fcce06"
+  },
+  "a2-07-two-way-direction/support/1/prompt": {
+    "text": "Quelle question va avec l’accusatif ?",
+    "source": "fe51ac7c"
+  },
+  "a2-07-two-way-direction/support/2/explanation": {
+    "text": "[[liegt]], sans mouvement → datif : [[vor dem Sofa]].",
+    "source": "79c5af3d"
+  },
+  "a2-07-two-way-direction/support/2/translation": {
+    "text": "Le tapis est maintenant devant le canapé.",
+    "source": "727f0f4a"
+  },
+  "a2-07-two-way-direction/support/3/explanation": {
+    "text": "Un mouvement → accusatif : [[an die Wand]].",
+    "source": "c7cc9d12"
+  },
+  "a2-07-two-way-direction/support/3/prompt": {
+    "text": "Complète : [[Ich stelle die Leiter an ___ Wand.]]",
+    "source": "ff064431"
+  },
+  "a2-07-two-way-direction/support/4/explanation": {
+    "text": "Un mouvement : [[in das (ins) Wohnzimmer]].",
+    "source": "68d4c636"
+  },
+  "a2-07-two-way-direction/support/4/translation": {
+    "text": "Nous portons le canapé dans le salon.",
+    "source": "d1805139"
+  },
+  "a2-07-two-way-direction/support/5/explanation": {
+    "text": "[[stehen]], sans mouvement → datif : [[in der Küche]].",
+    "source": "74615f89"
+  },
+  "a2-07-two-way-direction/support/5/translation": {
+    "text": "Les caisses sont déjà dans la cuisine.",
+    "source": "d471058f"
+  },
+  "a2-07-two-way-direction/support/6/explanation": {
+    "text": "Un mouvement → accusatif : [[der Haken → den Haken]].",
+    "source": "3ede3d97"
+  },
+  "a2-07-two-way-direction/support/6/translation": {
+    "text": "Accroche la veste au crochet, s’il te plaît !",
+    "source": "a1fe4231"
+  },
+  "a2-07-two-way-direction/support/7/explanation": {
+    "text": "On met une chose debout : [[stellen → stellt]].",
+    "source": "d175403f"
+  },
+  "a2-07-two-way-direction/support/7/translation": {
+    "text": "Il met la lampe sur le bureau.",
+    "source": "c5f661b0"
+  },
+  "a2-07-two-way-direction/support/8/explanation": {
+    "text": "[[setzen]] (asseoir) → [[sitzen]] (être assis).",
+    "source": "caf77999"
+  },
+  "a2-07-two-way-direction/support/8/prompt": {
+    "text": "Quel verbe de mouvement correspond à [[sitzen]] ?",
+    "source": "a5544bea"
+  },
+  "a2-07-two-way-direction/support/9/explanation": {
+    "text": "Un lieu sans mouvement, avec le datif : [[liegt]].",
+    "source": "d9575173"
+  },
+  "a2-07-two-way-direction/support/9/translation": {
+    "text": "L’ordinateur portable est maintenant sur le lit.",
+    "source": "7c46dc49"
+  },
+  "a2-07-two-way-direction/support/10/explanation": {
+    "text": "[[hängen]] sert pour le mouvement et pour la position : [[ich hänge]].",
+    "source": "52255259"
+  },
+  "a2-07-two-way-direction/support/10/prompt": {
+    "text": "Complète : [[Ich ___ das Bild über das Sofa.]] (j’accroche)",
+    "source": "58db775b"
+  },
+  "a2-07-two-way-direction/support/11/translation": {
+    "text": "Elle met les livres dans le carton.",
+    "source": "0d53285b"
+  },
+  "a2-07-two-way-direction/support/12/explanation": {
+    "text": "Un mouvement : [[stellen]].",
+    "source": "3c8758d9"
+  },
+  "a2-07-two-way-direction/support/12/translation": {
+    "text": "Nous mettons la table entre les fenêtres.",
+    "source": "811559aa"
+  },
+  "a2-07-two-way-direction/support/13/explanation": {
+    "text": "Un mouvement : [[stecken]] + [[in die]] (Akkusativ).",
+    "source": "b0af965d"
+  },
+  "a2-07-two-way-direction/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-07-two-way-direction/support/14/explanation": {
+    "text": "Sans mouvement, avec le datif : [[sitzt]].",
+    "source": "cf83c221"
+  },
+  "a2-07-two-way-direction/support/14/translation": {
+    "text": "L’enfant est maintenant assis sur la chaise.",
+    "source": "f2508a6e"
+  },
+  "word/setzen/meaning": {
+    "text": "asseoir",
+    "source": "efa27d31"
+  },
+  "word/setzen/exampleTranslation": {
+    "text": "J’assois le bébé sur la chaise.",
+    "source": "3db49cff"
+  },
+  "word/der Umzug/meaning": {
+    "text": "le déménagement",
+    "source": "ec33f85e"
+  },
+  "word/der Umzug/exampleTranslation": {
+    "text": "Le déménagement est samedi.",
+    "source": "f7196e31"
+  },
+  "word/der Karton/meaning": {
+    "text": "le carton",
+    "source": "84fc5981"
+  },
+  "word/der Karton/exampleTranslation": {
+    "text": "Les livres sont déjà dans le carton.",
+    "source": "2b261b56"
+  },
+  "word/der Transporter/meaning": {
+    "text": "la camionnette",
+    "source": "14d9c677"
+  },
+  "word/der Transporter/exampleTranslation": {
+    "text": "Nous louons une camionnette pour le déménagement.",
+    "source": "3bbdd650"
+  },
+  "word/schieben/meaning": {
+    "text": "pousser",
+    "source": "e9f217e4"
+  },
+  "word/schieben/exampleTranslation": {
+    "text": "Nous poussons le lit contre le mur.",
+    "source": "ef06971d"
+  },
+  "word/die Möbel/meaning": {
+    "text": "les meubles",
+    "source": "6a259fc9"
+  },
+  "word/die Möbel/exampleTranslation": {
+    "text": "Les meubles arrivent demain.",
+    "source": "8c427736"
+  },
+  "word/das Möbelstück/meaning": {
+    "text": "le meuble (un seul)",
+    "source": "61596385"
+  },
+  "word/das Möbelstück/exampleTranslation": {
+    "text": "Le canapé est notre plus grand meuble.",
+    "source": "c9e2d556"
+  },
+  "word/einrichten/meaning": {
+    "text": "aménager, meubler",
+    "source": "bcaab5d4"
+  },
+  "word/einrichten/exampleTranslation": {
+    "text": "Nous aménageons la chambre des enfants.",
+    "source": "910fc090"
+  },
+  "word/die Einrichtung/meaning": {
+    "text": "l’aménagement, la décoration",
+    "source": "245c36c0"
+  },
+  "word/die Einrichtung/exampleTranslation": {
+    "text": "La décoration est moderne.",
+    "source": "816dc497"
+  },
+  "word/streichen/meaning": {
+    "text": "peindre (un mur)",
+    "source": "114752bd"
+  },
+  "word/streichen/exampleTranslation": {
+    "text": "Nous peignons les murs en jaune.",
+    "source": "719e7b94"
+  },
+  "word/der Pinsel/meaning": {
+    "text": "le pinceau",
+    "source": "43ab6797"
+  },
+  "word/der Pinsel/exampleTranslation": {
+    "text": "Donne-moi le pinceau, s’il te plaît !",
+    "source": "c19bd52e"
+  },
+  "word/der Hammer/meaning": {
+    "text": "le marteau",
+    "source": "9c3f841d"
+  },
+  "word/der Hammer/exampleTranslation": {
+    "text": "Où est le marteau ?",
+    "source": "e244dfb9"
+  },
+  "word/der Nagel/meaning": {
+    "text": "le clou",
+    "source": "c014c1b2"
+  },
+  "word/der Nagel/exampleTranslation": {
+    "text": "Je plante un clou dans le mur.",
+    "source": "9265b1be"
+  },
+  "word/die Bohrmaschine/meaning": {
+    "text": "la perceuse",
+    "source": "320b6ee0"
+  },
+  "word/die Bohrmaschine/exampleTranslation": {
+    "text": "Tu peux me prêter ta perceuse ?",
+    "source": "6d537ef5"
+  },
+  "word/die Leiter/meaning": {
+    "text": "l’échelle",
+    "source": "e902e635"
+  },
+  "word/die Leiter/exampleTranslation": {
+    "text": "Je mets l’échelle contre le mur.",
+    "source": "0d603bd2"
+  },
+  "word/die Schraube/meaning": {
+    "text": "la vis",
+    "source": "beb5aa77"
+  },
+  "word/die Schraube/exampleTranslation": {
+    "text": "Il manque une vis.",
+    "source": "b32479e1"
+  },
+  "word/aufbauen/meaning": {
+    "text": "monter (un meuble)",
+    "source": "c22fee77"
+  },
+  "word/aufbauen/exampleTranslation": {
+    "text": "Nous montons l’armoire dans la chambre.",
+    "source": "43ca5ab1"
+  },
+  "word/abbauen/meaning": {
+    "text": "démonter",
+    "source": "31b8ca52"
+  },
+  "word/abbauen/exampleTranslation": {
+    "text": "Avant le déménagement, nous démontons le lit.",
+    "source": "1b7c731d"
+  },
+  "word/die Glühbirne/meaning": {
+    "text": "l’ampoule",
+    "source": "ec918bc0"
+  },
+  "word/die Glühbirne/exampleTranslation": {
+    "text": "L’ampoule de la cuisine est grillée.",
+    "source": "58dcf5c5"
+  },
+  "word/das Licht/meaning": {
+    "text": "la lumière",
+    "source": "d992090d"
+  },
+  "word/das Licht/exampleTranslation": {
+    "text": "Allume la lumière, s’il te plaît !",
+    "source": "29b5dc6f"
+  },
+  "word/der Helfer/meaning": {
+    "text": "l’aide (une personne)",
+    "source": "63058f69"
+  },
+  "word/der Helfer/exampleTranslation": {
+    "text": "Pour le déménagement, nous avons besoin de quatre personnes pour nous aider.",
+    "source": "8ba5491f"
+  },
+  "word/vorsichtig/meaning": {
+    "text": "prudent, avec précaution",
+    "source": "54506dc7"
+  },
+  "word/vorsichtig/exampleTranslation": {
+    "text": "Porte les verres avec précaution, s’il te plaît !",
+    "source": "44d83d0d"
+  },
+  "word/die Kiste/meaning": {
+    "text": "la caisse",
+    "source": "ba2212b2"
+  },
+  "word/die Kiste/exampleTranslation": {
+    "text": "La caisse est très lourde.",
+    "source": "f724e4e2"
   }
 }

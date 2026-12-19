@@ -2,5 +2,429 @@
   "a2-08-time-prepositions/title": {
     "text": "Les prépositions de temps",
     "source": "3e9f0972"
+  },
+  "a2-08-time-prepositions/sections/0/title": {
+    "text": "am, im, um",
+    "source": "96e1359f"
+  },
+  "a2-08-time-prepositions/sections/0/body": {
+    "text": "Trois prépositions pour le temps :",
+    "source": "c933453f"
+  },
+  "a2-08-time-prepositions/sections/0/phrases/0/translation": {
+    "text": "les jours, les dates et les moments de la journée",
+    "source": "fc9298d5"
+  },
+  "a2-08-time-prepositions/sections/0/phrases/1/translation": {
+    "text": "les mois et les saisons",
+    "source": "d7be0865"
+  },
+  "a2-08-time-prepositions/sections/0/phrases/2/translation": {
+    "text": "l’heure",
+    "source": "740ba301"
+  },
+  "a2-08-time-prepositions/sections/1/title": {
+    "text": "vor, nach, seit + datif",
+    "source": "84dfba84"
+  },
+  "a2-08-time-prepositions/sections/1/body": {
+    "text": "[[vor]] : avant ([[vor dem Kurs]]) ou il y a, dans le passé ([[vor zwei Jahren]]).\n[[nach]] : après ([[nach der Arbeit]]).\n[[seit]] : depuis. La chose continue encore et le verbe est au présent : [[Ich lerne seit einem Jahr Deutsch.]]",
+    "source": "1a320bb3"
+  },
+  "a2-08-time-prepositions/sections/2/title": {
+    "text": "in, ab, von … bis, für",
+    "source": "51cf5499"
+  },
+  "a2-08-time-prepositions/sections/2/body": {
+    "text": "[[in]] + datif : dans, pour le futur : [[in zwei Wochen]].\n[[ab]] : à partir de : [[ab Montag]], [[ab nächster Woche]].\n[[von … bis]] : de … à : [[von 9 bis 12 Uhr]].\n[[für]] + accusatif : une durée prévue : [[für drei Monate]].",
+    "source": "98c6413e"
+  },
+  "a2-08-time-prepositions/examples/0/translation": {
+    "text": "Le cours commence lundi à dix-huit heures.",
+    "source": "feb65f67"
+  },
+  "a2-08-time-prepositions/examples/1/translation": {
+    "text": "Je suis une formation depuis un an.",
+    "source": "09de4f56"
+  },
+  "a2-08-time-prepositions/examples/2/translation": {
+    "text": "L’examen est dans trois semaines.",
+    "source": "14e4caa9"
+  },
+  "a2-08-time-prepositions/examples/3/translation": {
+    "text": "Il y a deux ans, j’ai suivi un cours pour débutants.",
+    "source": "401e178e"
+  },
+  "a2-08-time-prepositions/examples/4/translation": {
+    "text": "Les cours ont lieu du lundi au jeudi.",
+    "source": "afb7e522"
+  },
+  "a2-08-time-prepositions/exercises/0/explanation": {
+    "text": "Les mois vont avec [[im]] : [[im Oktober]].",
+    "source": "c71df128"
+  },
+  "a2-08-time-prepositions/exercises/0/translation": {
+    "text": "Le cours commence en octobre.",
+    "source": "0298cdb7"
+  },
+  "a2-08-time-prepositions/exercises/1/explanation": {
+    "text": "Cela continue encore : [[seit]].",
+    "source": "095409d1"
+  },
+  "a2-08-time-prepositions/exercises/1/prompt": {
+    "text": "Complète : [[Ich lerne ___ drei Monaten Deutsch.]] (et je continue)",
+    "source": "057c41a6"
+  },
+  "a2-08-time-prepositions/exercises/2/explanation": {
+    "text": "L’heure va avec [[um]].",
+    "source": "df03083e"
+  },
+  "a2-08-time-prepositions/exercises/2/translation": {
+    "text": "Nous nous retrouvons à sept heures et demie.",
+    "source": "9cb2d3c5"
+  },
+  "a2-08-time-prepositions/exercises/3/explanation": {
+    "text": "[[nach]] + datif : [[nach dem Unterricht]], puis le verbe en deuxième position.",
+    "source": "7e17ace8"
+  },
+  "a2-08-time-prepositions/exercises/3/translation": {
+    "text": "Après le cours, je vais à la bibliothèque.",
+    "source": "b30ba9d4"
+  },
+  "a2-08-time-prepositions/exercises/4/explanation": {
+    "text": "Après une certaine durée, dans le futur : [[in zwei Wochen]].",
+    "source": "649c6edf"
+  },
+  "a2-08-time-prepositions/exercises/4/prompt": {
+    "text": "Complète : [[Die Prüfung ist ___ zwei Wochen.]] (dans deux semaines)",
+    "source": "5c70cacb"
+  },
+  "a2-08-time-prepositions/quiz/0/translation": {
+    "text": "Le nouveau semestre commence le 1er septembre.",
+    "source": "b7a5f56c"
+  },
+  "a2-08-time-prepositions/quiz/1/translation": {
+    "text": "En hiver, il y a un cours pour les élèves avancés.",
+    "source": "90b3a3ea"
+  },
+  "a2-08-time-prepositions/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-08-time-prepositions/quiz/3/translation": {
+    "text": "Elle enseigne depuis dix ans à l’université populaire.",
+    "source": "5a45dcd0"
+  },
+  "a2-08-time-prepositions/quiz/4/translation": {
+    "text": "Le cours est du lundi au vendredi.",
+    "source": "1a8ac917"
+  },
+  "a2-08-time-prepositions/support/0/explanation": {
+    "text": "L’heure : [[um]].",
+    "source": "829eaa59"
+  },
+  "a2-08-time-prepositions/support/0/translation": {
+    "text": "Le cours finit à midi.",
+    "source": "7d8b91af"
+  },
+  "a2-08-time-prepositions/support/1/explanation": {
+    "text": "Les jours et le week-end : [[am]].",
+    "source": "2d87aba9"
+  },
+  "a2-08-time-prepositions/support/1/prompt": {
+    "text": "Complète : [[Wir haben ___ Wochenende frei.]]",
+    "source": "ee75dcd0"
+  },
+  "a2-08-time-prepositions/support/2/explanation": {
+    "text": "Les mois : [[im]].",
+    "source": "be3b56a7"
+  },
+  "a2-08-time-prepositions/support/2/translation": {
+    "text": "Les cours recommencent en janvier.",
+    "source": "eff55877"
+  },
+  "a2-08-time-prepositions/support/3/explanation": {
+    "text": "Les moments de la journée : [[am Morgen, am Abend]] (mais [[in der Nacht]]).",
+    "source": "3b98e805"
+  },
+  "a2-08-time-prepositions/support/3/prompt": {
+    "text": "Complète : [[Ich lerne immer ___ Abend.]]",
+    "source": "313ee126"
+  },
+  "a2-08-time-prepositions/support/4/explanation": {
+    "text": "[[am Dienstag]] et [[um neun Uhr]].",
+    "source": "14664f3e"
+  },
+  "a2-08-time-prepositions/support/4/translation": {
+    "text": "Mardi, j’ai cours à neuf heures.",
+    "source": "103f71ef"
+  },
+  "a2-08-time-prepositions/support/5/explanation": {
+    "text": "Un événement fini, dans le passé : [[vor einer Woche]].",
+    "source": "1cca60b9"
+  },
+  "a2-08-time-prepositions/support/5/translation": {
+    "text": "Je me suis inscrit il y a une semaine.",
+    "source": "2cff3c85"
+  },
+  "a2-08-time-prepositions/support/6/explanation": {
+    "text": "[[in]] + une durée : dans le futur.",
+    "source": "882a6ed3"
+  },
+  "a2-08-time-prepositions/support/6/prompt": {
+    "text": "Que veut dire [[in einem Monat]] ?",
+    "source": "f3381751"
+  },
+  "a2-08-time-prepositions/support/6/answer": {
+    "text": "dans un mois",
+    "source": "4f0762b6"
+  },
+  "a2-08-time-prepositions/support/6/distractors/0": {
+    "text": "il y a un mois",
+    "source": "f21d2d5a"
+  },
+  "a2-08-time-prepositions/support/6/distractors/1": {
+    "text": "depuis un mois",
+    "source": "29a6613b"
+  },
+  "a2-08-time-prepositions/support/7/explanation": {
+    "text": "Nous y habitons encore : [[seit]].",
+    "source": "fc273efb"
+  },
+  "a2-08-time-prepositions/support/7/translation": {
+    "text": "Nous habitons à Cologne depuis 2019.",
+    "source": "7122e81e"
+  },
+  "a2-08-time-prepositions/support/8/explanation": {
+    "text": "Dans le futur : [[in zwei Wochen]].",
+    "source": "6ad9c0f7"
+  },
+  "a2-08-time-prepositions/support/8/prompt": {
+    "text": "Complète : [[Das Zertifikat bekommen Sie ___ zwei Wochen.]]",
+    "source": "aa9f3fab"
+  },
+  "a2-08-time-prepositions/support/9/explanation": {
+    "text": "[[seit]] + datif + présent.",
+    "source": "22ac2e1b"
+  },
+  "a2-08-time-prepositions/support/9/translation": {
+    "text": "Je suis un cours depuis un an.",
+    "source": "99440c58"
+  },
+  "a2-08-time-prepositions/support/10/explanation": {
+    "text": "Un début dans le futur, qui continue ensuite : [[ab]].",
+    "source": "1785e2c2"
+  },
+  "a2-08-time-prepositions/support/10/translation": {
+    "text": "À partir de la semaine prochaine, le cours commence à neuf heures.",
+    "source": "508a675f"
+  },
+  "a2-08-time-prepositions/support/11/explanation": {
+    "text": "Une durée prévue : [[für]] + accusatif.",
+    "source": "edd9b475"
+  },
+  "a2-08-time-prepositions/support/11/prompt": {
+    "text": "Complète : [[Ich fahre ___ drei Wochen nach Spanien.]] (durée prévue)",
+    "source": "b8def11e"
+  },
+  "a2-08-time-prepositions/support/12/translation": {
+    "text": "Les heures de consultation sont de dix heures à midi.",
+    "source": "08a6c9fb"
+  },
+  "a2-08-time-prepositions/support/13/explanation": {
+    "text": "[[ab Montag]] : à partir de lundi.",
+    "source": "d4e29a80"
+  },
+  "a2-08-time-prepositions/support/13/prompt": {
+    "text": "Complète : [[___ Montag bin ich im Urlaub.]] (à partir de)",
+    "source": "59abcf10"
+  },
+  "a2-08-time-prepositions/support/14/translation": {
+    "text": "Le cours dure de mai à juillet.",
+    "source": "144adc02"
+  },
+  "word/die Volkshochschule/meaning": {
+    "text": "l’université populaire (cours pour adultes)",
+    "source": "c26a725d"
+  },
+  "word/die Volkshochschule/exampleTranslation": {
+    "text": "Je suis un cours à l’université populaire.",
+    "source": "28292dc2"
+  },
+  "word/die Weiterbildung/meaning": {
+    "text": "la formation continue",
+    "source": "a663c06a"
+  },
+  "word/die Weiterbildung/exampleTranslation": {
+    "text": "L’entreprise paie la formation continue.",
+    "source": "63e5c013"
+  },
+  "word/der Teilnehmer/meaning": {
+    "text": "le participant",
+    "source": "eab12ed1"
+  },
+  "word/der Teilnehmer/exampleTranslation": {
+    "text": "Le cours a douze participants.",
+    "source": "624ab0ef"
+  },
+  "word/die Teilnehmerin/meaning": {
+    "text": "la participante",
+    "source": "bbaeb4a6"
+  },
+  "word/die Teilnehmerin/exampleTranslation": {
+    "text": "Chaque participante reçoit un livre.",
+    "source": "ba0eb573"
+  },
+  "word/teilnehmen/meaning": {
+    "text": "participer",
+    "source": "a6bee0cc"
+  },
+  "word/teilnehmen/exampleTranslation": {
+    "text": "Je voudrais participer au cours.",
+    "source": "3f583913"
+  },
+  "word/anmelden/meaning": {
+    "text": "inscrire",
+    "source": "e95ff400"
+  },
+  "word/anmelden/exampleTranslation": {
+    "text": "J’inscris mon fils au cours.",
+    "source": "3570bfe2"
+  },
+  "word/abmelden/meaning": {
+    "text": "désinscrire",
+    "source": "71701773"
+  },
+  "word/abmelden/exampleTranslation": {
+    "text": "Vous devez désinscrire l’enfant avant vendredi.",
+    "source": "4a43cdd3"
+  },
+  "word/das Semester/meaning": {
+    "text": "le semestre (universitaire)",
+    "source": "df8c01aa"
+  },
+  "word/das Semester/exampleTranslation": {
+    "text": "Le semestre commence en octobre.",
+    "source": "4fe9c177"
+  },
+  "word/die Lektion/meaning": {
+    "text": "la leçon (dans un livre)",
+    "source": "cecf880d"
+  },
+  "word/die Lektion/exampleTranslation": {
+    "text": "Aujourd’hui, nous étudions la leçon cinq.",
+    "source": "817f3b64"
+  },
+  "word/das Thema/meaning": {
+    "text": "le thème, le sujet",
+    "source": "50e91686"
+  },
+  "word/das Thema/exampleTranslation": {
+    "text": "Le thème d’aujourd’hui est la santé.",
+    "source": "f9417d02"
+  },
+  "word/der Unterricht/meaning": {
+    "text": "le cours, l’enseignement",
+    "source": "266bffe5"
+  },
+  "word/der Unterricht/exampleTranslation": {
+    "text": "Le cours commence à huit heures.",
+    "source": "50f8995f"
+  },
+  "word/unterrichten/meaning": {
+    "text": "enseigner",
+    "source": "dc380033"
+  },
+  "word/unterrichten/exampleTranslation": {
+    "text": "Madame Lang enseigne l’allemand.",
+    "source": "86d80ded"
+  },
+  "word/die Note/meaning": {
+    "text": "la note",
+    "source": "81e8a053"
+  },
+  "word/die Note/exampleTranslation": {
+    "text": "Il a eu une bonne note.",
+    "source": "bbba2995"
+  },
+  "word/bestehen/meaning": {
+    "text": "réussir (un examen)",
+    "source": "f8b63e50"
+  },
+  "word/bestehen/exampleTranslation": {
+    "text": "J’ai réussi l’examen.",
+    "source": "06cc09ee"
+  },
+  "word/durchfallen/meaning": {
+    "text": "échouer (à un examen)",
+    "source": "99018ffc"
+  },
+  "word/durchfallen/exampleTranslation": {
+    "text": "Personne n’a échoué.",
+    "source": "186a4b9c"
+  },
+  "word/das Zertifikat/meaning": {
+    "text": "le certificat",
+    "source": "cb21b5fa"
+  },
+  "word/das Zertifikat/exampleTranslation": {
+    "text": "Après le cours, vous recevez un certificat.",
+    "source": "30f9fd6b"
+  },
+  "word/der Kursleiter/meaning": {
+    "text": "le professeur (du cours)",
+    "source": "e0843bfa"
+  },
+  "word/der Kursleiter/exampleTranslation": {
+    "text": "Le professeur du cours explique très bien.",
+    "source": "6be9d3d8"
+  },
+  "word/der Anfänger/meaning": {
+    "text": "le débutant",
+    "source": "91a14026"
+  },
+  "word/der Anfänger/exampleTranslation": {
+    "text": "Le cours est pour débutants.",
+    "source": "f63844c2"
+  },
+  "word/fortgeschritten/meaning": {
+    "text": "avancé (niveau)",
+    "source": "202b7b54"
+  },
+  "word/fortgeschritten/exampleTranslation": {
+    "text": "Elle a déjà un niveau avancé.",
+    "source": "04fa8f73"
+  },
+  "word/regelmäßig/meaning": {
+    "text": "régulièrement",
+    "source": "1e30ba5a"
+  },
+  "word/regelmäßig/exampleTranslation": {
+    "text": "J’apprends régulièrement, tous les soirs.",
+    "source": "48dd6a10"
+  },
+  "word/das Halbjahr/meaning": {
+    "text": "le semestre, six mois",
+    "source": "b6850390"
+  },
+  "word/das Halbjahr/exampleTranslation": {
+    "text": "Le cours dure six mois.",
+    "source": "73612d86"
+  },
+  "word/jährlich/meaning": {
+    "text": "par an, annuel",
+    "source": "f042adbc"
+  },
+  "word/jährlich/exampleTranslation": {
+    "text": "On paie les frais une fois par an.",
+    "source": "61abeed3"
+  },
+  "word/monatlich/meaning": {
+    "text": "par mois, mensuel",
+    "source": "26640694"
+  },
+  "word/monatlich/exampleTranslation": {
+    "text": "Le cours coûte 40 euros par mois.",
+    "source": "03e4d5fd"
   }
 }
