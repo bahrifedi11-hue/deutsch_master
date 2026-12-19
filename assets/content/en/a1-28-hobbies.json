@@ -1,10 +1,450 @@
 {
+  "a1-28-hobbies/title": {
+    "text": "Hobbies and free time",
+    "source": "f39942d4"
+  },
+  "a1-28-hobbies/sections/0/title": {
+    "text": "gern and nicht gern",
+    "source": "a6ec21d0"
+  },
+  "a1-28-hobbies/sections/0/body": {
+    "text": "[[gern]] after the verb means “I like doing”: [[Ich wandere gern.]]\n[[nicht gern]] = don’t like doing: [[Ich jogge nicht gern.]]\nThe question: [[Was machst du gern in der Freizeit?]]",
+    "source": "ad64d2ea"
+  },
+  "a1-28-hobbies/sections/1/title": {
+    "text": "How often?",
+    "source": "2df7ee40"
+  },
+  "a1-28-hobbies/sections/1/body": {
+    "text": "Frequency words from most to least:\n[[immer]] > [[oft]] > [[manchmal]] > [[selten]] > [[nie]]\nThey come after the verb: [[Ich gehe oft ins Kino.]] or at the start of the sentence, followed by the verb: [[Manchmal angle ich am See.]]",
+    "source": "6e2e4999"
+  },
+  "a1-28-hobbies/sections/2/title": {
+    "text": "Inviting and replying",
+    "source": "de091cd0"
+  },
+  "a1-28-hobbies/sections/2/body": {
+    "text": "You invite a friend, or reply to an invitation:",
+    "source": "c509f99d"
+  },
+  "a1-28-hobbies/sections/2/phrases/0/translation": {
+    "text": "Do you feel like going to the cinema?",
+    "source": "6cc7dc3a"
+  },
+  "a1-28-hobbies/sections/2/phrases/1/translation": {
+    "text": "Are you coming along?",
+    "source": "4cd2ea40"
+  },
+  "a1-28-hobbies/sections/2/phrases/2/translation": {
+    "text": "Shall we go hiking on Saturday?",
+    "source": "88569201"
+  },
+  "a1-28-hobbies/sections/2/phrases/3/translation": {
+    "text": "Good idea! / With pleasure!",
+    "source": "b4c10286"
+  },
+  "a1-28-hobbies/sections/2/phrases/4/translation": {
+    "text": "Unfortunately I can’t, I have to work.",
+    "source": "acb7900a"
+  },
+  "a1-28-hobbies/examples/0/translation": {
+    "text": "What do you like doing in your free time?",
+    "source": "fbda4820"
+  },
+  "a1-28-hobbies/examples/1/translation": {
+    "text": "I like taking photos, and I often cycle.",
+    "source": "7f7e5102"
+  },
+  "a1-28-hobbies/examples/2/translation": {
+    "text": "My brother plays football in a club.",
+    "source": "bb54c516"
+  },
+  "a1-28-hobbies/examples/3/translation": {
+    "text": "We rarely go to concerts.",
+    "source": "48ff6001"
+  },
+  "a1-28-hobbies/examples/4/translation": {
+    "text": "Do you feel like going to the exhibition? – Good idea!",
+    "source": "18c35cbc"
+  },
+  "a1-28-hobbies/examples/5/translation": {
+    "text": "Our team never wins!",
+    "source": "b62a0194"
+  },
+  "a1-28-hobbies/exercises/0/explanation": {
+    "text": "[[gern]] comes straight after the verb.",
+    "source": "0fcb23c8"
+  },
+  "a1-28-hobbies/exercises/0/translation": {
+    "text": "I like hiking in the mountains.",
+    "source": "2249193e"
+  },
+  "a1-28-hobbies/exercises/1/explanation": {
+    "text": "[[immer]] always, [[oft]] often, [[manchmal]] sometimes, [[selten]] rarely, [[nie]] never.",
+    "source": "499f4415"
+  },
+  "a1-28-hobbies/exercises/1/prompt": {
+    "text": "Put in order from most to least:",
+    "source": "89b1f7bb"
+  },
+  "a1-28-hobbies/exercises/2/explanation": {
+    "text": "After [[Manchmal]] at the start, the verb comes second, then the subject.",
+    "source": "67947af6"
+  },
+  "a1-28-hobbies/exercises/2/translation": {
+    "text": "Sometimes I go to the cinema.",
+    "source": "0478dc20"
+  },
+  "a1-28-hobbies/exercises/3/explanation": {
+    "text": "[[Leider kann ich nicht.]] = Unfortunately I can’t.",
+    "source": "7c0272fa"
+  },
+  "a1-28-hobbies/exercises/3/prompt": {
+    "text": "Your friend invites you to a party, and you can’t go. What do you say?",
+    "source": "85ad25ef"
+  },
+  "a1-28-hobbies/exercises/4/explanation": {
+    "text": "A fixed phrase: [[Hast du Lust auf …?]]",
+    "source": "f084ab6f"
+  },
+  "a1-28-hobbies/exercises/4/translation": {
+    "text": "Do you feel like going to the theatre?",
+    "source": "47805467"
+  },
   "a1-28-hobbies/quiz/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-28-hobbies/quiz/1/translation": {
+    "text": "She likes playing the guitar. That is her hobby.",
+    "source": "d5427124"
+  },
+  "a1-28-hobbies/quiz/2/translation": {
+    "text": "He never drinks coffee, he doesn’t like it.",
+    "source": "8d3c4688"
+  },
+  "a1-28-hobbies/quiz/3/translation": {
+    "text": "We often go cycling at the weekend.",
+    "source": "a83032d3"
+  },
+  "a1-28-hobbies/quiz/4/prompt": {
+    "text": "How do you invite a friend to go hiking on Saturday?",
+    "source": "bb470e12"
+  },
+  "a1-28-hobbies/support/0/explanation": {
+    "text": "[[gern]] comes after the verb: [[Wir hören gern Musik.]]",
+    "source": "e48773a2"
+  },
+  "a1-28-hobbies/support/0/translation": {
+    "text": "We like listening to music.",
+    "source": "dba040be"
+  },
+  "a1-28-hobbies/support/1/explanation": {
+    "text": "[[gern]] comes after the verb [[angelt]].",
+    "source": "62998258"
+  },
+  "a1-28-hobbies/support/1/translation": {
+    "text": "My father likes fishing.",
+    "source": "9131099b"
+  },
+  "a1-28-hobbies/support/2/explanation": {
+    "text": "[[nicht gern]] = don’t like doing.",
+    "source": "df8c9bca"
+  },
   "a1-28-hobbies/support/2/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
+  },
+  "a1-28-hobbies/support/2/answer": {
+    "text": "I don’t like taking photos.",
+    "source": "d793edd1"
+  },
+  "a1-28-hobbies/support/2/distractors/0": {
+    "text": "I never take photos.",
+    "source": "87564504"
+  },
+  "a1-28-hobbies/support/2/distractors/1": {
+    "text": "I like taking photos a lot.",
+    "source": "755ba105"
+  },
+  "a1-28-hobbies/support/3/explanation": {
+    "text": "[[Was machst du gern?]] = What do you like doing?",
+    "source": "a29e1665"
+  },
+  "a1-28-hobbies/support/3/prompt": {
+    "text": "Complete: [[Was machst du ___ in der Freizeit?]]",
+    "source": "3601cebb"
+  },
+  "a1-28-hobbies/support/4/explanation": {
+    "text": "The question: [[Tanzt du gern?]]",
+    "source": "95d0ac0b"
+  },
+  "a1-28-hobbies/support/4/translation": {
+    "text": "Do you like dancing? – Yes, very much!",
+    "source": "2c0c7121"
+  },
+  "a1-28-hobbies/support/5/explanation": {
+    "text": "[[selten]] = rarely.",
+    "source": "2df50904"
+  },
+  "a1-28-hobbies/support/5/prompt": {
+    "text": "What does [[selten]] mean?",
+    "source": "167f1904"
+  },
+  "a1-28-hobbies/support/5/answer": {
+    "text": "rarely",
+    "source": "977754d4"
+  },
+  "a1-28-hobbies/support/5/distractors/0": {
+    "text": "always",
+    "source": "d8394014"
+  },
+  "a1-28-hobbies/support/5/distractors/1": {
+    "text": "sometimes",
+    "source": "b9c2d1ff"
+  },
+  "a1-28-hobbies/support/6/explanation": {
+    "text": "[[immer]] = always.",
+    "source": "18aed6c3"
+  },
+  "a1-28-hobbies/support/6/translation": {
+    "text": "He is always on time, never late.",
+    "source": "0ae16cc9"
+  },
+  "a1-28-hobbies/support/7/explanation": {
+    "text": "After [[Selten]] the verb comes second: [[gehen wir]].",
+    "source": "a8d578e4"
+  },
+  "a1-28-hobbies/support/7/translation": {
+    "text": "We rarely go to concerts.",
+    "source": "48ff6001"
+  },
+  "a1-28-hobbies/support/8/prompt": {
+    "text": "Which word is more than [[manchmal]] and less than [[immer]]?",
+    "source": "95803798"
+  },
+  "a1-28-hobbies/support/9/explanation": {
+    "text": "[[manchmal]] = sometimes.",
+    "source": "01a31ab9"
+  },
+  "a1-28-hobbies/support/9/prompt": {
+    "text": "Write in German: sometimes",
+    "source": "5f528ce6"
+  },
+  "a1-28-hobbies/support/10/translation": {
+    "text": "We are going to the cinema. Are you coming along?",
+    "source": "d478869b"
+  },
+  "a1-28-hobbies/support/11/explanation": {
+    "text": "[[Gute Idee!]] = Good idea!",
+    "source": "5afe8843"
+  },
+  "a1-28-hobbies/support/11/prompt": {
+    "text": "You are happy to accept the invitation. What do you say?",
+    "source": "c39732e7"
+  },
+  "a1-28-hobbies/support/12/translation": {
+    "text": "Do you feel like playing a game?",
+    "source": "f317a0e8"
+  },
+  "a1-28-hobbies/support/13/explanation": {
+    "text": "A suggestion: [[Wollen wir …?]]",
+    "source": "6364b00e"
+  },
+  "a1-28-hobbies/support/13/translation": {
+    "text": "Shall we go jogging on Sunday?",
+    "source": "cff31351"
+  },
+  "a1-28-hobbies/support/14/explanation": {
+    "text": "[[Leider kann ich nicht.]] = Unfortunately I can’t.",
+    "source": "7c0272fa"
+  },
+  "a1-28-hobbies/support/14/prompt": {
+    "text": "Complete: [[___ kann ich nicht.]] (unfortunately)",
+    "source": "39fd3fcd"
+  },
+  "word/das Hobby/meaning": {
+    "text": "the hobby",
+    "source": "6f8ec02d"
+  },
+  "word/das Hobby/exampleTranslation": {
+    "text": "What is your hobby?",
+    "source": "f0fe7e0a"
+  },
+  "word/die Freizeit/meaning": {
+    "text": "the free time",
+    "source": "2928a081"
+  },
+  "word/die Freizeit/exampleTranslation": {
+    "text": "In my free time I read a lot.",
+    "source": "1f70bcc0"
+  },
+  "word/wandern/meaning": {
+    "text": "to hike",
+    "source": "ba7cddd6"
+  },
+  "word/wandern/exampleTranslation": {
+    "text": "On Sunday we are hiking in the forest.",
+    "source": "2824156e"
+  },
+  "word/fotografieren/meaning": {
+    "text": "to take photos",
+    "source": "4c945381"
+  },
+  "word/fotografieren/exampleTranslation": {
+    "text": "She likes taking photos of flowers.",
+    "source": "f4ab882c"
+  },
+  "word/joggen/meaning": {
+    "text": "to jog",
+    "source": "2fd1196d"
+  },
+  "word/joggen/exampleTranslation": {
+    "text": "I jog in the park every morning.",
+    "source": "efebe540"
+  },
+  "word/angeln/meaning": {
+    "text": "to fish",
+    "source": "b943bc1f"
+  },
+  "word/angeln/exampleTranslation": {
+    "text": "My grandpa fishes at the lake.",
+    "source": "8f8c83a0"
+  },
+  "word/spazieren gehen/meaning": {
+    "text": "to go for a walk",
+    "source": "1f704d6b"
+  },
+  "word/spazieren gehen/exampleTranslation": {
+    "text": "We go for a walk after the meal.",
+    "source": "6baf33a9"
+  },
+  "word/Rad fahren/meaning": {
+    "text": "to cycle",
+    "source": "f7facf15"
+  },
+  "word/Rad fahren/exampleTranslation": {
+    "text": "In summer I often cycle.",
+    "source": "281f6560"
+  },
+  "word/das Konzert/meaning": {
+    "text": "the concert",
+    "source": "a61ff8c8"
+  },
+  "word/das Konzert/exampleTranslation": {
+    "text": "The concert starts at 8 p.m.",
+    "source": "1589b620"
+  },
+  "word/das Theater/meaning": {
+    "text": "the theatre",
+    "source": "430ae782"
+  },
+  "word/das Theater/exampleTranslation": {
+    "text": "Shall we go to the theatre today?",
+    "source": "00edf003"
+  },
+  "word/die Ausstellung/meaning": {
+    "text": "the exhibition",
+    "source": "822e46c5"
+  },
+  "word/die Ausstellung/exampleTranslation": {
+    "text": "The exhibition is in the museum.",
+    "source": "91ef46cb"
+  },
+  "word/der Verein/meaning": {
+    "text": "the club",
+    "source": "146ea3fa"
+  },
+  "word/der Verein/exampleTranslation": {
+    "text": "He plays football in a club.",
+    "source": "60e40c28"
+  },
+  "word/die Mannschaft/meaning": {
+    "text": "the team",
+    "source": "83d7d990"
+  },
+  "word/die Mannschaft/exampleTranslation": {
+    "text": "Our team is good.",
+    "source": "b6b1444a"
+  },
+  "word/das Spiel/meaning": {
+    "text": "the match, the game",
+    "source": "cdf300b3"
+  },
+  "word/das Spiel/exampleTranslation": {
+    "text": "The match is at three o’clock.",
+    "source": "5e3d3a87"
+  },
+  "word/gewinnen/meaning": {
+    "text": "to win",
+    "source": "d9ff9e5b"
+  },
+  "word/gewinnen/exampleTranslation": {
+    "text": "Who will win today?",
+    "source": "05b6de23"
+  },
+  "word/die Musik/meaning": {
+    "text": "the music",
+    "source": "f2f27a5d"
+  },
+  "word/die Musik/exampleTranslation": {
+    "text": "I like listening to music.",
+    "source": "e670e8f4"
+  },
+  "word/das Kino/meaning": {
+    "text": "the cinema",
+    "source": "bf6e8f6f"
+  },
+  "word/das Kino/exampleTranslation": {
+    "text": "On Friday we are going to the cinema.",
+    "source": "3723b654"
+  },
+  "word/immer/meaning": {
+    "text": "always",
+    "source": "d8394014"
+  },
+  "word/immer/exampleTranslation": {
+    "text": "He always comes too late.",
+    "source": "ef426d42"
+  },
+  "word/oft/meaning": {
+    "text": "often",
+    "source": "819cee53"
+  },
+  "word/oft/exampleTranslation": {
+    "text": "We often play cards.",
+    "source": "882f6c63"
+  },
+  "word/manchmal/meaning": {
+    "text": "sometimes",
+    "source": "b9c2d1ff"
+  },
+  "word/manchmal/exampleTranslation": {
+    "text": "Sometimes I cook in the evening.",
+    "source": "5b5f9785"
+  },
+  "word/selten/meaning": {
+    "text": "rarely",
+    "source": "977754d4"
+  },
+  "word/selten/exampleTranslation": {
+    "text": "I rarely go to the theatre.",
+    "source": "933b1867"
+  },
+  "word/nie/meaning": {
+    "text": "never",
+    "source": "bbb92d9c"
+  },
+  "word/nie/exampleTranslation": {
+    "text": "She never drinks coffee.",
+    "source": "22cea0a9"
+  },
+  "word/gern/meaning": {
+    "text": "gladly (to like doing)",
+    "source": "7893863e"
+  },
+  "word/gern/exampleTranslation": {
+    "text": "I like dancing.",
+    "source": "14e4ace6"
   }
 }

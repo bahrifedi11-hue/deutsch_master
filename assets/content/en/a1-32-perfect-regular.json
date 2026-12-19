@@ -1,6 +1,418 @@
 {
+  "a1-32-perfect-regular/title": {
+    "text": "The perfect (1): with haben",
+    "source": "76529cf9"
+  },
+  "a1-32-perfect-regular/sections/0/title": {
+    "text": "What is the Perfekt?",
+    "source": "eb3bb2ff"
+  },
+  "a1-32-perfect-regular/sections/0/body": {
+    "text": "The [[Perfekt]] is the past tense we use in everyday speech. It has two parts:\n[[haben]] in second position, and the past participle ([[Partizip II]]) at the end of the sentence:\n[[Ich habe die Wohnung geputzt.]] = I cleaned the flat.",
+    "source": "028b11f5"
+  },
+  "a1-32-perfect-regular/sections/0/phrases/0/translation": {
+    "text": "I did",
+    "source": "9e4f154b"
+  },
+  "a1-32-perfect-regular/sections/0/phrases/1/translation": {
+    "text": "you did",
+    "source": "9d4f13b8"
+  },
+  "a1-32-perfect-regular/sections/0/phrases/2/translation": {
+    "text": "he / she did",
+    "source": "e428bda6"
+  },
+  "a1-32-perfect-regular/sections/0/phrases/3/translation": {
+    "text": "we did",
+    "source": "a271699b"
+  },
+  "a1-32-perfect-regular/sections/1/title": {
+    "text": "Regular verbs: ge- … -t",
+    "source": "7a54a373"
+  },
+  "a1-32-perfect-regular/sections/1/body": {
+    "text": "We take the stem and add [[ge-]] at the start and [[-t]] at the end:\n[[putzen → geputzt]] · [[spülen → gespült]] · [[kaufen → gekauft]]\nIf the stem ends in [[t]] or [[d]] we add [[-et]]: [[arbeiten → gearbeitet]]",
+    "source": "b3d21cd3"
+  },
+  "a1-32-perfect-regular/sections/2/title": {
+    "text": "Without ge-",
+    "source": "bcbbddee"
+  },
+  "a1-32-perfect-regular/sections/2/body": {
+    "text": "Verbs ending in [[-ieren]]: [[reparieren → repariert]] · [[telefonieren → telefoniert]]\nAnd verbs that start with [[be-]], [[ver-]] or [[er-]]: [[erledigen → erledigt]] · [[bezahlen → bezahlt]]",
+    "source": "4e514fc6"
+  },
+  "a1-32-perfect-regular/sections/3/title": {
+    "text": "Separable verbs: ge in the middle",
+    "source": "f3374caa"
+  },
+  "a1-32-perfect-regular/sections/3/body": {
+    "text": "[[ge]] goes between the prefix and the stem: [[aufräumen → aufgeräumt]] · [[einkaufen → eingekauft]] · [[wegbringen]] → [[Ich habe den Müll weggebracht.]]",
+    "source": "fc15d131"
+  },
+  "a1-32-perfect-regular/examples/0/translation": {
+    "text": "Yesterday I did the washing-up and the ironing.",
+    "source": "c346c077"
+  },
+  "a1-32-perfect-regular/examples/1/translation": {
+    "text": "Have you watered the flowers?",
+    "source": "0e93ecc0"
+  },
+  "a1-32-perfect-regular/examples/2/translation": {
+    "text": "My brother has repaired the bicycle.",
+    "source": "2f85eb47"
+  },
+  "a1-32-perfect-regular/examples/3/translation": {
+    "text": "We went shopping on Saturday.",
+    "source": "21dacfb3"
+  },
+  "a1-32-perfect-regular/examples/4/translation": {
+    "text": "She has done everything.",
+    "source": "5b7c68c4"
+  },
+  "a1-32-perfect-regular/examples/5/translation": {
+    "text": "Have you tidied up the room? (plural)",
+    "source": "23858d04"
+  },
+  "a1-32-perfect-regular/exercises/0/explanation": {
+    "text": "[[Perfekt]]: [[haben]] in second position, so [[ich habe]].",
+    "source": "7f092d66"
+  },
+  "a1-32-perfect-regular/exercises/0/translation": {
+    "text": "I cleaned the kitchen.",
+    "source": "a30c3565"
+  },
+  "a1-32-perfect-regular/exercises/1/explanation": {
+    "text": "Regular: [[ge-]] + [[spül]] + [[-t]].",
+    "source": "1b993e10"
+  },
+  "a1-32-perfect-regular/exercises/1/prompt": {
+    "text": "What is the past participle of [[spülen]]?",
+    "source": "8c59838e"
+  },
+  "a1-32-perfect-regular/exercises/2/explanation": {
+    "text": "Verbs ending in [[-ieren]] have no [[ge-]]: [[repariert]].",
+    "source": "e41d4366"
+  },
+  "a1-32-perfect-regular/exercises/2/translation": {
+    "text": "The mechanic has repaired the car.",
+    "source": "341fff75"
+  },
+  "a1-32-perfect-regular/exercises/3/explanation": {
+    "text": "[[haben]] second, and [[eingekauft]] at the end.",
+    "source": "3c8042aa"
+  },
+  "a1-32-perfect-regular/exercises/3/translation": {
+    "text": "We went shopping yesterday.",
+    "source": "d2cffea4"
+  },
+  "a1-32-perfect-regular/exercises/4/explanation": {
+    "text": "A separable verb: [[ge]] in the middle: [[auf-ge-räumt]].",
+    "source": "73c26523"
+  },
+  "a1-32-perfect-regular/exercises/4/prompt": {
+    "text": "Write the past participle of [[aufräumen]]",
+    "source": "26198c74"
+  },
+  "a1-32-perfect-regular/quiz/0/translation": {
+    "text": "He has taken out the rubbish.",
+    "source": "1346eca3"
+  },
+  "a1-32-perfect-regular/quiz/1/translation": {
+    "text": "Have you ironed the laundry?",
+    "source": "99ba3ed8"
+  },
+  "a1-32-perfect-regular/quiz/2/prompt": {
+    "text": "What is the past participle of [[füttern]]?",
+    "source": "a39945e5"
+  },
+  "a1-32-perfect-regular/quiz/3/translation": {
+    "text": "I have done all the tasks.",
+    "source": "204e57d3"
+  },
+  "a1-32-perfect-regular/quiz/4/translation": {
+    "text": "Have you been shopping yet?",
+    "source": "f666d9e0"
+  },
+  "a1-32-perfect-regular/support/0/translation": {
+    "text": "We have cleaned the bathroom.",
+    "source": "4d953f1a"
+  },
+  "a1-32-perfect-regular/support/1/explanation": {
+    "text": "[[ihr habt]], and in a question [[Habt]] comes first.",
+    "source": "d478c651"
+  },
+  "a1-32-perfect-regular/support/1/translation": {
+    "text": "Have you watered the plants? (plural)",
+    "source": "c08d6cb9"
+  },
+  "a1-32-perfect-regular/support/2/explanation": {
+    "text": "The past participle is at the end of the sentence.",
+    "source": "c1f80be4"
+  },
   "a1-32-perfect-regular/support/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-32-perfect-regular/support/3/explanation": {
+    "text": "[[hat]] second, and [[repariert]] at the end.",
+    "source": "4c923db2"
+  },
+  "a1-32-perfect-regular/support/3/translation": {
+    "text": "My father has repaired the table.",
+    "source": "b70e83a6"
+  },
+  "a1-32-perfect-regular/support/4/prompt": {
+    "text": "Complete: [[Du ___ gespült.]]",
+    "source": "9098e693"
+  },
+  "a1-32-perfect-regular/support/5/prompt": {
+    "text": "What is the past participle of [[putzen]]?",
+    "source": "108e68e7"
+  },
+  "a1-32-perfect-regular/support/6/explanation": {
+    "text": "The stem ends in [[t]], so we add [[-et]]: [[gearbeitet]].",
+    "source": "d8dac17a"
+  },
+  "a1-32-perfect-regular/support/6/translation": {
+    "text": "I worked until eight o’clock.",
+    "source": "da660436"
+  },
+  "a1-32-perfect-regular/support/7/prompt": {
+    "text": "Write the past participle of [[kaufen]]",
+    "source": "520ad37c"
+  },
+  "a1-32-perfect-regular/support/8/translation": {
+    "text": "Have you ironed the laundry?",
+    "source": "99ba3ed8"
+  },
+  "a1-32-perfect-regular/support/9/explanation": {
+    "text": "[[gießen]] is irregular: [[gegossen]]. Most verbs are regular with [[-t]].",
+    "source": "2d95d6dd"
+  },
+  "a1-32-perfect-regular/support/9/prompt": {
+    "text": "What is the past participle of [[gießen]]? (irregular, learn it)",
+    "source": "a618c19f"
+  },
+  "a1-32-perfect-regular/support/10/explanation": {
+    "text": "[[-ieren]] without [[ge-]].",
+    "source": "47f5b250"
+  },
+  "a1-32-perfect-regular/support/10/prompt": {
+    "text": "Which past participle is correct?",
+    "source": "5780e139"
+  },
+  "a1-32-perfect-regular/support/11/explanation": {
+    "text": "[[be-]] at the start: no [[ge-]].",
+    "source": "96cd73e0"
+  },
+  "a1-32-perfect-regular/support/11/translation": {
+    "text": "We have paid the bill.",
+    "source": "41dfb571"
+  },
+  "a1-32-perfect-regular/support/12/explanation": {
+    "text": "Separable: [[auf-ge-räumt]].",
+    "source": "160b1b2d"
+  },
+  "a1-32-perfect-regular/support/12/translation": {
+    "text": "He has tidied up his room.",
+    "source": "80848163"
+  },
+  "a1-32-perfect-regular/support/13/prompt": {
+    "text": "Write the past participle of [[reparieren]]",
+    "source": "d9152687"
+  },
+  "a1-32-perfect-regular/support/14/explanation": {
+    "text": "[[weg-ge-bracht]] at the end.",
+    "source": "c4191e6a"
+  },
+  "a1-32-perfect-regular/support/14/translation": {
+    "text": "Have you taken out the rubbish?",
+    "source": "89f6e22f"
+  },
+  "word/spülen/meaning": {
+    "text": "to do the washing-up",
+    "source": "4b3588b5"
+  },
+  "word/spülen/exampleTranslation": {
+    "text": "I did the washing-up yesterday.",
+    "source": "edfc6f76"
+  },
+  "word/bügeln/meaning": {
+    "text": "to iron",
+    "source": "a2d30d06"
+  },
+  "word/bügeln/exampleTranslation": {
+    "text": "He is ironing his shirt.",
+    "source": "96336a35"
+  },
+  "word/staubsaugen/meaning": {
+    "text": "to vacuum",
+    "source": "135ee7a4"
+  },
+  "word/staubsaugen/exampleTranslation": {
+    "text": "On Saturday I do the vacuuming.",
+    "source": "ab6841e3"
+  },
+  "word/reparieren/meaning": {
+    "text": "to repair",
+    "source": "60a9f873"
+  },
+  "word/reparieren/exampleTranslation": {
+    "text": "Dad has repaired the lamp.",
+    "source": "a09478be"
+  },
+  "word/gießen/meaning": {
+    "text": "to water (plants)",
+    "source": "f00df2bf"
+  },
+  "word/gießen/exampleTranslation": {
+    "text": "Can you water the flowers?",
+    "source": "cbd23d76"
+  },
+  "word/füttern/meaning": {
+    "text": "to feed",
+    "source": "5f9e87c7"
+  },
+  "word/füttern/exampleTranslation": {
+    "text": "The children are feeding the cat.",
+    "source": "cbf9652f"
+  },
+  "word/erledigen/meaning": {
+    "text": "to get done, to deal with",
+    "source": "2894dff3"
+  },
+  "word/erledigen/exampleTranslation": {
+    "text": "I have done everything.",
+    "source": "5b7c68c4"
+  },
+  "word/der Haushalt/meaning": {
+    "text": "the housework, the household",
+    "source": "d7c5653a"
+  },
+  "word/der Haushalt/exampleTranslation": {
+    "text": "We share the housework.",
+    "source": "8ddd4bf6"
+  },
+  "word/der Müll/meaning": {
+    "text": "the rubbish",
+    "source": "95295ddc"
+  },
+  "word/der Müll/exampleTranslation": {
+    "text": "The rubbish bin is full.",
+    "source": "0572f4e4"
+  },
+  "word/das Geschirr/meaning": {
+    "text": "the dishes",
+    "source": "9d5e2430"
+  },
+  "word/das Geschirr/exampleTranslation": {
+    "text": "The dishes are still dirty.",
+    "source": "6ef560a0"
+  },
+  "word/die Wäsche/meaning": {
+    "text": "the laundry",
+    "source": "8169e302"
+  },
+  "word/die Wäsche/exampleTranslation": {
+    "text": "The laundry is dry.",
+    "source": "5ec1ea0d"
+  },
+  "word/der Staubsauger/meaning": {
+    "text": "the vacuum cleaner",
+    "source": "a7d8330e"
+  },
+  "word/der Staubsauger/exampleTranslation": {
+    "text": "The vacuum cleaner is loud.",
+    "source": "611fec39"
+  },
+  "word/der Besen/meaning": {
+    "text": "the broom",
+    "source": "a0909fca"
+  },
+  "word/der Besen/exampleTranslation": {
+    "text": "The broom is in the corner.",
+    "source": "9b3c1167"
+  },
+  "word/der Eimer/meaning": {
+    "text": "the bucket",
+    "source": "e799cda4"
+  },
+  "word/der Eimer/exampleTranslation": {
+    "text": "There is water in the bucket.",
+    "source": "bc51015b"
+  },
+  "word/die Pflanze/meaning": {
+    "text": "the plant",
+    "source": "f9270e03"
+  },
+  "word/die Pflanze/exampleTranslation": {
+    "text": "The plant needs light.",
+    "source": "f92c4bb2"
+  },
+  "word/das Werkzeug/meaning": {
+    "text": "the tool, the tools",
+    "source": "9acafb46"
+  },
+  "word/das Werkzeug/exampleTranslation": {
+    "text": "The tools are in the cellar.",
+    "source": "1d44349c"
+  },
+  "word/die Ordnung/meaning": {
+    "text": "the order, the tidiness",
+    "source": "866edd9c"
+  },
+  "word/die Ordnung/exampleTranslation": {
+    "text": "His room is never tidy.",
+    "source": "80004e69"
+  },
+  "word/ordentlich/meaning": {
+    "text": "tidy",
+    "source": "fdaa1634"
+  },
+  "word/ordentlich/exampleTranslation": {
+    "text": "Her desk is always tidy.",
+    "source": "6854ca0c"
+  },
+  "word/fertig/meaning": {
+    "text": "ready, finished",
+    "source": "f16ae5d8"
+  },
+  "word/fertig/exampleTranslation": {
+    "text": "Are you ready?",
+    "source": "a7e08f44"
+  },
+  "word/sauber machen/meaning": {
+    "text": "to clean",
+    "source": "7b716279"
+  },
+  "word/sauber machen/exampleTranslation": {
+    "text": "We have cleaned the bathroom.",
+    "source": "4d953f1a"
+  },
+  "word/wegbringen/meaning": {
+    "text": "to take out, to take away",
+    "source": "8c6ed258"
+  },
+  "word/wegbringen/exampleTranslation": {
+    "text": "Can you take out the rubbish, please?",
+    "source": "970e9f5d"
+  },
+  "word/die Hilfe/meaning": {
+    "text": "the help",
+    "source": "102358be"
+  },
+  "word/die Hilfe/exampleTranslation": {
+    "text": "Thank you for your help!",
+    "source": "02fa4c04"
+  },
+  "word/der Dreck/meaning": {
+    "text": "the dirt",
+    "source": "35db713b"
+  },
+  "word/der Dreck/exampleTranslation": {
+    "text": "The shoes are covered in dirt.",
+    "source": "754c9bf7"
   }
 }

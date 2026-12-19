@@ -1,6 +1,402 @@
 {
+  "a1-26-body/title": {
+    "text": "The body",
+    "source": "8857d1da"
+  },
+  "a1-26-body/sections/0/title": {
+    "text": "Singular and plural",
+    "source": "06419051"
+  },
+  "a1-26-body/sections/0/body": {
+    "text": "Many parts of the body come in pairs, so learn the plural with the noun:\n[[der Fuß / die Füße]] · [[die Hand / die Hände]] · [[der Zahn / die Zähne]]\n[[das Auge / die Augen]] · [[das Ohr / die Ohren]] · [[das Bein / die Beine]]\nSome don’t change: [[der Finger / die Finger]] · [[das Knie / die Knie]]\nAnd [[die Haare]] is usually plural.",
+    "source": "dfeffa30"
+  },
+  "a1-26-body/sections/1/title": {
+    "text": "Describing with haben and sein",
+    "source": "66a1f7fe"
+  },
+  "a1-26-body/sections/1/body": {
+    "text": "With [[haben]] the adjective comes before the noun and has an ending (a fixed phrase): [[Sie hat lange Haare.]] [[Er hat blaue Augen.]]\nWith [[sein]] the adjective is at the end without an ending: [[Ihre Haare sind lang.]] [[Seine Augen sind blau.]]\nWatch the verb: [[Haare]] and [[Augen]] are plural, so we say [[sind]].",
+    "source": "0567a49e"
+  },
+  "a1-26-body/sections/2/title": {
+    "text": "Possessives",
+    "source": "2d53af56"
+  },
+  "a1-26-body/sections/2/body": {
+    "text": "With parts of the body we use a possessive: [[Mein Rücken ist müde.]] [[Ihre Hände sind kalt.]]\n[[mein/dein/sein]] with [[der]] and [[das]], and [[meine/deine/seine]] with [[die]] and the plural.",
+    "source": "ad98d430"
+  },
+  "a1-26-body/examples/0/translation": {
+    "text": "He has brown eyes and short hair.",
+    "source": "dc9f8648"
+  },
+  "a1-26-body/examples/1/translation": {
+    "text": "My feet are tired.",
+    "source": "34d3ac80"
+  },
+  "a1-26-body/examples/2/translation": {
+    "text": "The child has two new teeth.",
+    "source": "55758c05"
+  },
+  "a1-26-body/examples/3/translation": {
+    "text": "Her skin is very fair.",
+    "source": "6091b0d0"
+  },
+  "a1-26-body/examples/4/translation": {
+    "text": "My knee is swollen.",
+    "source": "226a1ab1"
+  },
+  "a1-26-body/examples/5/translation": {
+    "text": "He is strong, but his back is weak.",
+    "source": "706622a4"
+  },
+  "a1-26-body/exercises/0/explanation": {
+    "text": "An irregular plural with an umlaut: [[die Füße]].",
+    "source": "296da424"
+  },
+  "a1-26-body/exercises/0/prompt": {
+    "text": "What is the plural of [[der Fuß]]?",
+    "source": "203596c6"
+  },
+  "a1-26-body/exercises/1/explanation": {
+    "text": "[[Augen]] is plural, so the verb is [[sind]].",
+    "source": "03c63dee"
+  },
+  "a1-26-body/exercises/1/translation": {
+    "text": "His eyes are green.",
+    "source": "08ce5986"
+  },
+  "a1-26-body/exercises/2/explanation": {
+    "text": "The adjective before the noun: [[haben]] → [[Sie hat lange Haare.]]",
+    "source": "d619a455"
+  },
+  "a1-26-body/exercises/2/translation": {
+    "text": "She has long hair.",
+    "source": "9ca6d784"
+  },
+  "a1-26-body/exercises/3/explanation": {
+    "text": "[[die Hand]] is feminine: [[meine Hand]].",
+    "source": "14b790e7"
+  },
+  "a1-26-body/exercises/3/translation": {
+    "text": "My hand is cold.",
+    "source": "b0075ca6"
+  },
+  "a1-26-body/exercises/4/explanation": {
+    "text": "[[der Rücken]] is masculine: [[mein Rücken]].",
+    "source": "63aca922"
+  },
+  "a1-26-body/exercises/4/translation": {
+    "text": "My back hurts.",
+    "source": "a0ad8fa3"
+  },
+  "a1-26-body/quiz/0/prompt": {
+    "text": "What is the plural of [[der Zahn]]?",
+    "source": "110309c6"
+  },
+  "a1-26-body/quiz/1/prompt": {
+    "text": "What is the plural of [[das Knie]]?",
+    "source": "ca024bdf"
+  },
+  "a1-26-body/quiz/2/translation": {
+    "text": "The hair is blond.",
+    "source": "a8f46260"
+  },
+  "a1-26-body/quiz/3/translation": {
+    "text": "He has blue eyes.",
+    "source": "30626541"
+  },
+  "a1-26-body/quiz/4/translation": {
+    "text": "What is your face like?",
+    "source": "d331ead8"
+  },
+  "a1-26-body/support/0/translation": {
+    "text": "I wash my hands.",
+    "source": "38475989"
+  },
+  "a1-26-body/support/1/prompt": {
+    "text": "What is the plural of [[das Auge]]?",
+    "source": "cb1343d2"
+  },
+  "a1-26-body/support/2/explanation": {
+    "text": "[[der Finger / die Finger]] does not change.",
+    "source": "d4210908"
+  },
+  "a1-26-body/support/2/prompt": {
+    "text": "Which noun has the same form in the singular and plural?",
+    "source": "cc0b5f5b"
+  },
+  "a1-26-body/support/3/prompt": {
+    "text": "Write the plural of [[der Mund]] (without the article)",
+    "source": "f9f07cfa"
+  },
+  "a1-26-body/support/4/translation": {
+    "text": "A human being has two legs.",
+    "source": "a06f2ce3"
+  },
+  "a1-26-body/support/5/explanation": {
+    "text": "[[Haare]] is plural: [[sind]].",
+    "source": "773445bd"
+  },
   "a1-26-body/support/5/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-26-body/support/6/explanation": {
+    "text": "The adjective before the noun: [[haben]].",
+    "source": "3f98e93b"
+  },
+  "a1-26-body/support/6/translation": {
+    "text": "The baby has a round face.",
+    "source": "3c423efb"
+  },
+  "a1-26-body/support/7/explanation": {
+    "text": "[[die Nase]] is singular, and the adjective is at the end: [[ist]].",
+    "source": "cfc10677"
+  },
+  "a1-26-body/support/7/translation": {
+    "text": "His nose is small.",
+    "source": "fe66f958"
+  },
+  "a1-26-body/support/8/explanation": {
+    "text": "[[hat]] + adjective + noun.",
+    "source": "1514dc0e"
+  },
+  "a1-26-body/support/8/translation": {
+    "text": "My sister has blond hair.",
+    "source": "bc5b047d"
+  },
+  "a1-26-body/support/9/explanation": {
+    "text": "The adjective alone after [[sein]]: [[Er ist stark.]]",
+    "source": "771849a4"
+  },
+  "a1-26-body/support/9/prompt": {
+    "text": "Complete: [[Er ___ stark.]] (He is strong)",
+    "source": "3a9400f9"
+  },
+  "a1-26-body/support/10/explanation": {
+    "text": "The plural: [[meine]].",
+    "source": "6b63b918"
+  },
+  "a1-26-body/support/10/translation": {
+    "text": "My feet are cold.",
+    "source": "455ae244"
+  },
+  "a1-26-body/support/11/explanation": {
+    "text": "[[der Bauch]] is masculine and the subject: [[dein]].",
+    "source": "5727efd1"
+  },
+  "a1-26-body/support/11/translation": {
+    "text": "Is your tummy full?",
+    "source": "9c0e20ea"
+  },
+  "a1-26-body/support/12/explanation": {
+    "text": "Feminine: [[ihre]].",
+    "source": "57fdb1bd"
+  },
+  "a1-26-body/support/12/prompt": {
+    "text": "Which phrase is correct with [[die Schulter]]?",
+    "source": "7325c2a2"
+  },
+  "a1-26-body/support/13/explanation": {
+    "text": "[[das Herz]] is neuter: [[sein]].",
+    "source": "eb0ef299"
+  },
+  "a1-26-body/support/13/translation": {
+    "text": "His heart is strong.",
+    "source": "32357184"
+  },
+  "a1-26-body/support/14/explanation": {
+    "text": "[[das Ohr]] is neuter: [[mein]].",
+    "source": "9bbcfdb1"
+  },
+  "a1-26-body/support/14/prompt": {
+    "text": "Complete: [[___ Ohr tut weh.]] (my ear)",
+    "source": "8577b1e0"
+  },
+  "word/der Körper/meaning": {
+    "text": "the body",
+    "source": "9b8ba332"
+  },
+  "word/der Körper/exampleTranslation": {
+    "text": "Sport is good for the body.",
+    "source": "28ee7ab5"
+  },
+  "word/der Hals/meaning": {
+    "text": "the neck, the throat",
+    "source": "e31280c4"
+  },
+  "word/der Hals/exampleTranslation": {
+    "text": "My throat is red.",
+    "source": "8646e740"
+  },
+  "word/der Bauch/meaning": {
+    "text": "the stomach, the tummy",
+    "source": "bd31962f"
+  },
+  "word/der Bauch/exampleTranslation": {
+    "text": "My tummy is full.",
+    "source": "f4760bf6"
+  },
+  "word/der Rücken/meaning": {
+    "text": "the back",
+    "source": "03be3d7e"
+  },
+  "word/der Rücken/exampleTranslation": {
+    "text": "My back is tired.",
+    "source": "d12188be"
+  },
+  "word/der Arm/meaning": {
+    "text": "the arm",
+    "source": "d3c92300"
+  },
+  "word/der Arm/exampleTranslation": {
+    "text": "He has strong arms.",
+    "source": "6a6aa048"
+  },
+  "word/die Hand/meaning": {
+    "text": "the hand",
+    "source": "d8e3e5cb"
+  },
+  "word/die Hand/exampleTranslation": {
+    "text": "Wash your hands!",
+    "source": "ebfd9ed6"
+  },
+  "word/das Bein/meaning": {
+    "text": "the leg",
+    "source": "ae677542"
+  },
+  "word/das Bein/exampleTranslation": {
+    "text": "The horse has long legs.",
+    "source": "e91dcaa6"
+  },
+  "word/der Fuß/meaning": {
+    "text": "the foot",
+    "source": "4dd2cd01"
+  },
+  "word/der Fuß/exampleTranslation": {
+    "text": "My feet are cold.",
+    "source": "455ae244"
+  },
+  "word/das Auge/meaning": {
+    "text": "the eye",
+    "source": "109ae062"
+  },
+  "word/das Auge/exampleTranslation": {
+    "text": "She has green eyes.",
+    "source": "b9c1d5fb"
+  },
+  "word/das Ohr/meaning": {
+    "text": "the ear",
+    "source": "e7ff1b53"
+  },
+  "word/das Ohr/exampleTranslation": {
+    "text": "The dog has big ears.",
+    "source": "126557d1"
+  },
+  "word/der Zahn/meaning": {
+    "text": "the tooth",
+    "source": "99772d75"
+  },
+  "word/der Zahn/exampleTranslation": {
+    "text": "I brush my teeth twice a day.",
+    "source": "9fcfa3bf"
+  },
+  "word/die Nase/meaning": {
+    "text": "the nose",
+    "source": "e7529d55"
+  },
+  "word/die Nase/exampleTranslation": {
+    "text": "His nose is small.",
+    "source": "fe66f958"
+  },
+  "word/der Mund/meaning": {
+    "text": "the mouth",
+    "source": "1f143ba5"
+  },
+  "word/der Mund/exampleTranslation": {
+    "text": "Please open your mouth.",
+    "source": "933208df"
+  },
+  "word/das Gesicht/meaning": {
+    "text": "the face",
+    "source": "28b726bc"
+  },
+  "word/das Gesicht/exampleTranslation": {
+    "text": "The baby has a round face.",
+    "source": "3c423efb"
+  },
+  "word/das Haar/meaning": {
+    "text": "the hair",
+    "source": "0d794449"
+  },
+  "word/das Haar/exampleTranslation": {
+    "text": "My hair is short.",
+    "source": "cab6c4a8"
+  },
+  "word/der Finger/meaning": {
+    "text": "the finger",
+    "source": "0808b32a"
+  },
+  "word/der Finger/exampleTranslation": {
+    "text": "The hand has five fingers.",
+    "source": "e3617453"
+  },
+  "word/das Knie/meaning": {
+    "text": "the knee",
+    "source": "4e056159"
+  },
+  "word/das Knie/exampleTranslation": {
+    "text": "My knee is swollen.",
+    "source": "226a1ab1"
+  },
+  "word/die Schulter/meaning": {
+    "text": "the shoulder",
+    "source": "d5d96121"
+  },
+  "word/die Schulter/exampleTranslation": {
+    "text": "He carries the bag on his shoulder.",
+    "source": "15d47184"
+  },
+  "word/das Herz/meaning": {
+    "text": "the heart",
+    "source": "8745bcf7"
+  },
+  "word/das Herz/exampleTranslation": {
+    "text": "The heart is a muscle.",
+    "source": "ac37032c"
+  },
+  "word/die Haut/meaning": {
+    "text": "the skin",
+    "source": "19092fe8"
+  },
+  "word/die Haut/exampleTranslation": {
+    "text": "The sun is not good for the skin.",
+    "source": "9fe7ab92"
+  },
+  "word/blond/meaning": {
+    "text": "blond",
+    "source": "d8ad9910"
+  },
+  "word/blond/exampleTranslation": {
+    "text": "The girl has blond hair.",
+    "source": "cddcb2bc"
+  },
+  "word/stark/meaning": {
+    "text": "strong",
+    "source": "36ed53d2"
+  },
+  "word/stark/exampleTranslation": {
+    "text": "My grandpa is still strong.",
+    "source": "3510389a"
+  },
+  "word/schwach/meaning": {
+    "text": "weak",
+    "source": "d48e0975"
+  },
+  "word/schwach/exampleTranslation": {
+    "text": "After the flu I feel weak.",
+    "source": "a6cd0ac8"
   }
 }

@@ -1,14 +1,466 @@
 {
+  "a1-25-work/title": {
+    "text": "Work and jobs",
+    "source": "71391c5b"
+  },
+  "a1-25-work/sections/0/title": {
+    "text": "Jobs without an article",
+    "source": "bc168159"
+  },
+  "a1-25-work/sections/0/body": {
+    "text": "With [[sein]] we name a job without an article: [[Ich bin Ingenieurin.]] [[Er ist Koch.]]\nThe question is: [[Was sind Sie von Beruf?]] or [[Was machst du beruflich?]]",
+    "source": "5fba4f63"
+  },
+  "a1-25-work/sections/1/title": {
+    "text": "The feminine with -in",
+    "source": "d31ec718"
+  },
+  "a1-25-work/sections/1/body": {
+    "text": "We add [[-in]] for the feminine, and [[-innen]] for its plural:\n[[der Verkäufer → die Verkäuferin]] · [[der Ingenieur → die Ingenieurin]]\nSometimes there is an umlaut: [[der Koch → die Köchin]] · [[der Arzt → die Ärztin]]",
+    "source": "60139b7a"
+  },
+  "a1-25-work/sections/2/title": {
+    "text": "als: as",
+    "source": "8be471cd"
+  },
+  "a1-25-work/sections/2/body": {
+    "text": "With [[arbeiten]] we use [[als]] + the job without an article: [[Ich arbeite als Fahrer.]] [[Sie arbeitet als Krankenpflegerin.]]",
+    "source": "fd676745"
+  },
+  "a1-25-work/sections/3/title": {
+    "text": "Where and when?",
+    "source": "cbfcf4f2"
+  },
+  "a1-25-work/sections/3/body": {
+    "text": "The place and time of work in fixed phrases:",
+    "source": "72b1e714"
+  },
+  "a1-25-work/sections/3/phrases/0/translation": {
+    "text": "I work for a company.",
+    "source": "8992d127"
+  },
+  "a1-25-work/sections/3/phrases/1/translation": {
+    "text": "I work in an office.",
+    "source": "0260c30b"
+  },
+  "a1-25-work/sections/3/phrases/2/translation": {
+    "text": "I work from eight to four.",
+    "source": "3d513c6b"
+  },
+  "a1-25-work/sections/3/phrases/3/translation": {
+    "text": "I work part-time.",
+    "source": "c608e6ec"
+  },
+  "a1-25-work/sections/3/phrases/4/translation": {
+    "text": "I am unemployed.",
+    "source": "7bf671e2"
+  },
+  "a1-25-work/examples/0/translation": {
+    "text": "What is your job? – I’m a mechanic.",
+    "source": "57084e1d"
+  },
+  "a1-25-work/examples/1/translation": {
+    "text": "My sister is a sales assistant.",
+    "source": "c6ec0c80"
+  },
+  "a1-25-work/examples/2/translation": {
+    "text": "He works as a cook in a restaurant.",
+    "source": "92e94814"
+  },
+  "a1-25-work/examples/3/translation": {
+    "text": "I’m training as a hairdresser.",
+    "source": "72c2eb9d"
+  },
+  "a1-25-work/examples/4/translation": {
+    "text": "She works full-time, from nine to five.",
+    "source": "f23ad2f4"
+  },
+  "a1-25-work/examples/5/translation": {
+    "text": "How much do you earn?",
+    "source": "baa89ba3"
+  },
+  "a1-25-work/exercises/0/explanation": {
+    "text": "A job with [[sein]] has no article: [[Ich bin Ingenieur.]]",
+    "source": "33a65400"
+  },
   "a1-25-work/exercises/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-25-work/exercises/1/explanation": {
+    "text": "[[der Koch → die Köchin]], with an umlaut.",
+    "source": "ee90bec4"
+  },
+  "a1-25-work/exercises/1/translation": {
+    "text": "She is a cook by profession.",
+    "source": "a20a62d1"
+  },
+  "a1-25-work/exercises/2/explanation": {
+    "text": "[[arbeiten als]] + the job.",
+    "source": "06ef64f6"
+  },
+  "a1-25-work/exercises/2/translation": {
+    "text": "My brother works as a mechanic.",
+    "source": "484e66d8"
+  },
+  "a1-25-work/exercises/3/explanation": {
+    "text": "The fixed question: [[Was sind Sie von Beruf?]]",
+    "source": "7a79c44b"
+  },
+  "a1-25-work/exercises/3/prompt": {
+    "text": "How do you politely ask someone about their job?",
+    "source": "a76993b5"
+  },
+  "a1-25-work/exercises/4/explanation": {
+    "text": "[[von … bis …]] = from … to …",
+    "source": "6f45ebbe"
+  },
+  "a1-25-work/exercises/4/translation": {
+    "text": "I work from eight to four.",
+    "source": "3d513c6b"
+  },
+  "a1-25-work/quiz/0/translation": {
+    "text": "Mr Weber is a driver.",
+    "source": "36375ecb"
+  },
+  "a1-25-work/quiz/1/translation": {
+    "text": "Mrs Lind is a sales assistant.",
+    "source": "d5b2f01e"
+  },
+  "a1-25-work/quiz/2/prompt": {
+    "text": "What is the feminine of [[der Koch]]?",
+    "source": "d4a6bd02"
+  },
+  "a1-25-work/quiz/3/translation": {
+    "text": "I work as a nurse in the hospital.",
+    "source": "ea368e9a"
   },
   "a1-25-work/quiz/4/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
   },
+  "a1-25-work/quiz/4/answer": {
+    "text": "I work part-time for a company.",
+    "source": "35b304e1"
+  },
+  "a1-25-work/quiz/4/distractors/0": {
+    "text": "I work full-time in an office.",
+    "source": "2d00dc32"
+  },
+  "a1-25-work/quiz/4/distractors/1": {
+    "text": "I’m looking for work in a company.",
+    "source": "a1432835"
+  },
+  "a1-25-work/support/0/explanation": {
+    "text": "A job after [[ist]] has no article.",
+    "source": "779407dd"
+  },
   "a1-25-work/support/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-25-work/support/1/explanation": {
+    "text": "[[Was bist du von Beruf?]] with [[sein]].",
+    "source": "f547dbef"
+  },
+  "a1-25-work/support/1/translation": {
+    "text": "What is your job?",
+    "source": "fb473da4"
+  },
+  "a1-25-work/support/2/explanation": {
+    "text": "[[Was]] first, then [[sind]], then [[Sie]].",
+    "source": "d86351bb"
+  },
+  "a1-25-work/support/2/translation": {
+    "text": "What is your job?",
+    "source": "3c1f4981"
+  },
+  "a1-25-work/support/3/explanation": {
+    "text": "No article: [[Er ist Mechaniker.]]",
+    "source": "9b0cabc5"
+  },
+  "a1-25-work/support/3/prompt": {
+    "text": "Complete: [[Er ist ___.]] (a mechanic)",
+    "source": "7e266481"
+  },
+  "a1-25-work/support/4/explanation": {
+    "text": "[[-los]] = without, like “-less”: [[arbeitslos]] = without work.",
+    "source": "b5e9a572"
+  },
+  "a1-25-work/support/4/prompt": {
+    "text": "What does [[arbeitslos]] mean?",
+    "source": "83903795"
+  },
+  "a1-25-work/support/4/answer": {
+    "text": "unemployed",
+    "source": "e0804fe7"
+  },
+  "a1-25-work/support/4/distractors/0": {
+    "text": "works a lot",
+    "source": "1ba51faa"
+  },
+  "a1-25-work/support/4/distractors/1": {
+    "text": "on holiday",
+    "source": "d7c63f6c"
+  },
+  "a1-25-work/support/5/translation": {
+    "text": "The boss’s name is Mrs Brandt.",
+    "source": "ad12222e"
+  },
+  "a1-25-work/support/6/explanation": {
+    "text": "[[-in]] → [[-innen]] in the plural.",
+    "source": "96ad9024"
+  },
+  "a1-25-work/support/6/prompt": {
+    "text": "What is the plural of [[die Ingenieurin]]?",
+    "source": "a7cfdcc1"
+  },
+  "a1-25-work/support/7/explanation": {
+    "text": "We add [[-in]]: [[Krankenpflegerin]].",
+    "source": "fc4d8575"
+  },
+  "a1-25-work/support/7/prompt": {
+    "text": "Write the feminine of [[Krankenpfleger]]",
+    "source": "1030bfd2"
+  },
+  "a1-25-work/support/8/explanation": {
+    "text": "One woman: [[Ingenieurin]].",
+    "source": "76982ffb"
+  },
+  "a1-25-work/support/8/translation": {
+    "text": "My aunt is an engineer.",
+    "source": "00733d3e"
+  },
+  "a1-25-work/support/9/explanation": {
+    "text": "We drop [[-in]]: [[der Verkäufer]].",
+    "source": "9a736565"
+  },
+  "a1-25-work/support/9/prompt": {
+    "text": "What is the masculine of [[die Verkäuferin]]?",
+    "source": "1d7f784b"
+  },
+  "a1-25-work/support/10/explanation": {
+    "text": "For an employer: [[bei einer Firma]].",
+    "source": "fccac365"
+  },
+  "a1-25-work/support/10/translation": {
+    "text": "She works for a company in Bremen.",
+    "source": "85a63b2c"
+  },
+  "a1-25-work/support/11/explanation": {
+    "text": "[[als]] + the job without an article.",
+    "source": "bde5a96a"
+  },
+  "a1-25-work/support/11/translation": {
+    "text": "He works as a hairdresser.",
+    "source": "5d24a15d"
+  },
+  "a1-25-work/support/12/explanation": {
+    "text": "[[Vollzeit]] = full-time.",
+    "source": "ba64ba14"
+  },
+  "a1-25-work/support/12/prompt": {
+    "text": "You work 40 hours a week. What do you say?",
+    "source": "2e50e512"
+  },
+  "a1-25-work/support/13/explanation": {
+    "text": "[[arbeiten als]] + the job.",
+    "source": "06ef64f6"
+  },
+  "a1-25-work/support/13/prompt": {
+    "text": "Complete: [[Ich arbeite ___ Koch.]] (as)",
+    "source": "2952710c"
+  },
+  "a1-25-work/support/14/explanation": {
+    "text": "[[von … bis …]] = from … to …",
+    "source": "6f45ebbe"
+  },
+  "a1-25-work/support/14/translation": {
+    "text": "We work from nine to five.",
+    "source": "d45d8322"
+  },
+  "word/der Beruf/meaning": {
+    "text": "the job, the profession",
+    "source": "eb61fd03"
+  },
+  "word/der Beruf/exampleTranslation": {
+    "text": "What is your job?",
+    "source": "fb473da4"
+  },
+  "word/die Arbeit/meaning": {
+    "text": "the work",
+    "source": "27573809"
+  },
+  "word/die Arbeit/exampleTranslation": {
+    "text": "Work starts at eight.",
+    "source": "910c54e5"
+  },
+  "word/die Firma/meaning": {
+    "text": "the company",
+    "source": "6b26f8bd"
+  },
+  "word/die Firma/exampleTranslation": {
+    "text": "The company is in Hamburg.",
+    "source": "fc3a8d2d"
+  },
+  "word/das Büro/meaning": {
+    "text": "the office",
+    "source": "9ae7a68d"
+  },
+  "word/das Büro/exampleTranslation": {
+    "text": "My office is on the third floor.",
+    "source": "8bac4688"
+  },
+  "word/der Chef/meaning": {
+    "text": "the boss (male)",
+    "source": "e818c4e6"
+  },
+  "word/der Chef/exampleTranslation": {
+    "text": "The boss isn’t here today.",
+    "source": "6f015627"
+  },
+  "word/die Chefin/meaning": {
+    "text": "the boss (female)",
+    "source": "55296749"
+  },
+  "word/die Chefin/exampleTranslation": {
+    "text": "My boss is very friendly.",
+    "source": "ed79de95"
+  },
+  "word/der Ingenieur/meaning": {
+    "text": "the engineer (male)",
+    "source": "00be0cec"
+  },
+  "word/der Ingenieur/exampleTranslation": {
+    "text": "He is an engineer at a car company.",
+    "source": "144b57c1"
+  },
+  "word/die Ingenieurin/meaning": {
+    "text": "the engineer (female)",
+    "source": "492b272f"
+  },
+  "word/die Ingenieurin/exampleTranslation": {
+    "text": "My aunt is an engineer.",
+    "source": "00733d3e"
+  },
+  "word/der Krankenpfleger/meaning": {
+    "text": "the nurse (male)",
+    "source": "544a521e"
+  },
+  "word/der Krankenpfleger/exampleTranslation": {
+    "text": "The nurse works at night.",
+    "source": "5344368d"
+  },
+  "word/die Krankenpflegerin/meaning": {
+    "text": "the nurse (female)",
+    "source": "70796181"
+  },
+  "word/die Krankenpflegerin/exampleTranslation": {
+    "text": "She works as a nurse.",
+    "source": "2721d339"
+  },
+  "word/der Verkäufer/meaning": {
+    "text": "the sales assistant (male)",
+    "source": "1345abf5"
+  },
+  "word/der Verkäufer/exampleTranslation": {
+    "text": "The sales assistant is helping me.",
+    "source": "77864f18"
+  },
+  "word/die Verkäuferin/meaning": {
+    "text": "the sales assistant (female)",
+    "source": "c6801b5a"
+  },
+  "word/die Verkäuferin/exampleTranslation": {
+    "text": "The sales assistant is young.",
+    "source": "479219ac"
+  },
+  "word/der Koch/meaning": {
+    "text": "the cook (male)",
+    "source": "22120d11"
+  },
+  "word/der Koch/exampleTranslation": {
+    "text": "The cook is from Italy.",
+    "source": "6ffd4f99"
+  },
+  "word/die Köchin/meaning": {
+    "text": "the cook (female)",
+    "source": "dc8bfa66"
+  },
+  "word/die Köchin/exampleTranslation": {
+    "text": "My mother is a good cook.",
+    "source": "a7183c61"
+  },
+  "word/der Fahrer/meaning": {
+    "text": "the driver",
+    "source": "04470738"
+  },
+  "word/der Fahrer/exampleTranslation": {
+    "text": "The driver is waiting in front of the hotel.",
+    "source": "e19b60cc"
+  },
+  "word/der Friseur/meaning": {
+    "text": "the hairdresser",
+    "source": "91cc3d33"
+  },
+  "word/der Friseur/exampleTranslation": {
+    "text": "I’m going to the hairdresser’s today.",
+    "source": "889cec50"
+  },
+  "word/der Mechaniker/meaning": {
+    "text": "the mechanic",
+    "source": "154fbf26"
+  },
+  "word/der Mechaniker/exampleTranslation": {
+    "text": "The mechanic is repairing the car.",
+    "source": "3c4f9f9b"
+  },
+  "word/die Ausbildung/meaning": {
+    "text": "the (vocational) training",
+    "source": "64425e04"
+  },
+  "word/die Ausbildung/exampleTranslation": {
+    "text": "He is training as a cook.",
+    "source": "876e58b3"
+  },
+  "word/arbeitslos/meaning": {
+    "text": "unemployed",
+    "source": "e0804fe7"
+  },
+  "word/arbeitslos/exampleTranslation": {
+    "text": "My neighbour has been unemployed since May.",
+    "source": "518a27fa"
+  },
+  "word/verdienen/meaning": {
+    "text": "to earn",
+    "source": "782815a7"
+  },
+  "word/verdienen/exampleTranslation": {
+    "text": "She earns good money.",
+    "source": "cb04f2be"
+  },
+  "word/Vollzeit/meaning": {
+    "text": "full-time",
+    "source": "259003c8"
+  },
+  "word/Vollzeit/exampleTranslation": {
+    "text": "I work full-time.",
+    "source": "c0a276c3"
+  },
+  "word/Teilzeit/meaning": {
+    "text": "part-time",
+    "source": "ec502121"
+  },
+  "word/Teilzeit/exampleTranslation": {
+    "text": "My wife works part-time.",
+    "source": "1d6d82a9"
+  },
+  "word/als/meaning": {
+    "text": "as (a job or role)",
+    "source": "e31cbd57"
+  },
+  "word/als/exampleTranslation": {
+    "text": "I work as a driver.",
+    "source": "ba21c2c2"
   }
 }

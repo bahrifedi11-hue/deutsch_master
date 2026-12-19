@@ -1,10 +1,458 @@
 {
+  "a1-31-travel/title": {
+    "text": "Travel and hotels",
+    "source": "1ac58045"
+  },
+  "a1-31-travel/sections/0/title": {
+    "text": "Booking a hotel",
+    "source": "b7860abc"
+  },
+  "a1-31-travel/sections/0/body": {
+    "text": "Fixed phrases at reception:",
+    "source": "208c7f87"
+  },
+  "a1-31-travel/sections/0/phrases/0/translation": {
+    "text": "I’d like to book a double room.",
+    "source": "37223aa2"
+  },
+  "a1-31-travel/sections/0/phrases/1/translation": {
+    "text": "For two nights, please.",
+    "source": "dd8eb9df"
+  },
+  "a1-31-travel/sections/0/phrases/2/translation": {
+    "text": "How much is one night?",
+    "source": "0057cdea"
+  },
+  "a1-31-travel/sections/0/phrases/3/translation": {
+    "text": "Is breakfast included?",
+    "source": "45fc28b2"
+  },
+  "a1-31-travel/sections/0/phrases/4/translation": {
+    "text": "Do you still have a room free?",
+    "source": "b3635899"
+  },
+  "a1-31-travel/sections/1/title": {
+    "text": "Where to? nach and in die",
+    "source": "8e5da4b5"
+  },
+  "a1-31-travel/sections/1/body": {
+    "text": "For cities, and for countries without an article, we say [[nach]]: [[nach Wien]], [[nach Spanien]], [[nach Tunesien]].\nFor countries with an article we say [[in die]] (a fixed phrase): [[in die Türkei]], [[in die Schweiz]], [[in die USA]].\nThe question: [[Wohin fährst du in den Urlaub?]]",
+    "source": "22339f39"
+  },
+  "a1-31-travel/sections/2/title": {
+    "text": "Where? Fixed phrases",
+    "source": "86da304b"
+  },
+  "a1-31-travel/sections/2/body": {
+    "text": "To describe where you spend your holiday:",
+    "source": "0be12a6e"
+  },
+  "a1-31-travel/sections/2/phrases/0/translation": {
+    "text": "at the seaside",
+    "source": "6498e313"
+  },
+  "a1-31-travel/sections/2/phrases/1/translation": {
+    "text": "at the lake",
+    "source": "d1281cd0"
+  },
+  "a1-31-travel/sections/2/phrases/2/translation": {
+    "text": "in the mountains",
+    "source": "87937c34"
+  },
+  "a1-31-travel/sections/2/phrases/3/translation": {
+    "text": "in the countryside",
+    "source": "103e92b2"
+  },
+  "a1-31-travel/sections/2/phrases/4/translation": {
+    "text": "abroad",
+    "source": "9fc1ed84"
+  },
+  "a1-31-travel/examples/0/translation": {
+    "text": "Where are you going on holiday? – To Italy.",
+    "source": "0058b43d"
+  },
+  "a1-31-travel/examples/1/translation": {
+    "text": "We are going on holiday in the mountains.",
+    "source": "39bc6747"
+  },
+  "a1-31-travel/examples/2/translation": {
+    "text": "I’d like a single room for three nights.",
+    "source": "db9bf014"
+  },
+  "a1-31-travel/examples/3/translation": {
+    "text": "Is breakfast included? – Yes, of course.",
+    "source": "6520613a"
+  },
+  "a1-31-travel/examples/4/translation": {
+    "text": "Many tourists visit the old town.",
+    "source": "e368cecf"
+  },
+  "a1-31-travel/examples/5/translation": {
+    "text": "In the summer we are going to Turkey.",
+    "source": "6bb2cd6b"
+  },
+  "a1-31-travel/exercises/0/explanation": {
+    "text": "[[inklusive]] = included in the price.",
+    "source": "8dffa8fa"
+  },
+  "a1-31-travel/exercises/0/prompt": {
+    "text": "You want to know whether breakfast is in the price. What do you ask?",
+    "source": "79094f4c"
+  },
+  "a1-31-travel/exercises/1/explanation": {
+    "text": "A country without an article: [[nach Österreich]].",
+    "source": "c5a330ff"
+  },
+  "a1-31-travel/exercises/1/translation": {
+    "text": "We are going to Austria.",
+    "source": "b697a924"
+  },
+  "a1-31-travel/exercises/2/explanation": {
+    "text": "[[die Türkei]] has an article: [[in die Türkei]].",
+    "source": "17807932"
+  },
+  "a1-31-travel/exercises/2/translation": {
+    "text": "She is flying to Turkey.",
+    "source": "94c6c29b"
+  },
+  "a1-31-travel/exercises/3/explanation": {
+    "text": "A fixed phrase: [[in den Bergen]].",
+    "source": "47816dea"
+  },
+  "a1-31-travel/exercises/3/translation": {
+    "text": "On holiday we go hiking in the mountains.",
+    "source": "fd0dfa1e"
+  },
+  "a1-31-travel/exercises/4/explanation": {
+    "text": "[[möchte]] second, and [[reservieren]] at the end.",
+    "source": "90c5cc69"
+  },
+  "a1-31-travel/exercises/4/translation": {
+    "text": "I’d like to book a room.",
+    "source": "07f558d1"
+  },
+  "a1-31-travel/quiz/0/translation": {
+    "text": "I’d like a single room for two nights.",
+    "source": "f6b9932b"
+  },
+  "a1-31-travel/quiz/1/prompt": {
+    "text": "You ask whether the hotel has a free room. What do you say?",
+    "source": "d4f49ec4"
+  },
+  "a1-31-travel/quiz/2/translation": {
+    "text": "In May we are flying to Madrid.",
+    "source": "c0fd274b"
+  },
+  "a1-31-travel/quiz/3/translation": {
+    "text": "My uncle is going to Switzerland.",
+    "source": "30750b89"
+  },
+  "a1-31-travel/quiz/4/translation": {
+    "text": "In the summer we lie by the sea.",
+    "source": "f338c63b"
+  },
+  "a1-31-travel/support/0/explanation": {
+    "text": "[[die Übernachtung]] = a night’s stay.",
+    "source": "9ce75c51"
+  },
+  "a1-31-travel/support/0/translation": {
+    "text": "How much is one night’s stay?",
+    "source": "6d0cad11"
+  },
+  "a1-31-travel/support/1/explanation": {
+    "text": "[[das Doppelzimmer]] is for two people.",
+    "source": "2dbb8c67"
+  },
+  "a1-31-travel/support/1/prompt": {
+    "text": "You and your wife want a room. What do you book?",
+    "source": "06a10d36"
+  },
+  "a1-31-travel/support/2/explanation": {
+    "text": "A yes/no question: [[Ist]] first.",
+    "source": "922931fd"
+  },
+  "a1-31-travel/support/2/translation": {
+    "text": "Is breakfast included?",
+    "source": "45fc28b2"
+  },
+  "a1-31-travel/support/3/explanation": {
+    "text": "The infinitive comes at the end after [[möchte]]: [[reservieren]].",
+    "source": "9bdce6be"
+  },
+  "a1-31-travel/support/3/prompt": {
+    "text": "Complete: [[Ich möchte ein Zimmer ___.]] (book)",
+    "source": "2ce7d595"
+  },
+  "a1-31-travel/support/4/explanation": {
+    "text": "[[die Rezeption]] = the reception desk.",
+    "source": "7d76d911"
+  },
+  "a1-31-travel/support/4/translation": {
+    "text": "The key is at reception.",
+    "source": "89828db7"
+  },
+  "a1-31-travel/support/5/explanation": {
+    "text": "Tunisia has no article: [[nach Tunesien]].",
+    "source": "c153d51b"
+  },
   "a1-31-travel/support/5/prompt": {
     "text": "Which phrase is correct?",
     "source": "db4af771"
   },
+  "a1-31-travel/support/6/explanation": {
+    "text": "[[die USA]] has an article: [[in die USA]].",
+    "source": "04211976"
+  },
   "a1-31-travel/support/6/prompt": {
     "text": "Which phrase is correct?",
     "source": "db4af771"
+  },
+  "a1-31-travel/support/7/explanation": {
+    "text": "Direction: [[Wohin?]]",
+    "source": "ba21e0d5"
+  },
+  "a1-31-travel/support/7/translation": {
+    "text": "Where are you going on holiday?",
+    "source": "9741947f"
+  },
+  "a1-31-travel/support/8/explanation": {
+    "text": "A city: [[nach Berlin]].",
+    "source": "db4c9983"
+  },
+  "a1-31-travel/support/8/prompt": {
+    "text": "Complete: [[Wir fahren ___ Berlin.]]",
+    "source": "970bddbe"
+  },
+  "a1-31-travel/support/9/explanation": {
+    "text": "Egypt has no article: [[nach Ägypten]].",
+    "source": "62345c47"
+  },
+  "a1-31-travel/support/9/translation": {
+    "text": "In winter we are flying to Egypt.",
+    "source": "df0c8768"
+  },
+  "a1-31-travel/support/10/explanation": {
+    "text": "A fixed phrase: [[auf dem Land]].",
+    "source": "69b1a0a2"
+  },
+  "a1-31-travel/support/10/translation": {
+    "text": "My grandparents live in the countryside.",
+    "source": "933c5378"
+  },
+  "a1-31-travel/support/11/explanation": {
+    "text": "[[am See]] = at the lake.",
+    "source": "4f92e8c6"
+  },
+  "a1-31-travel/support/11/prompt": {
+    "text": "How do you say “at the lake”?",
+    "source": "b7b13161"
+  },
+  "a1-31-travel/support/12/explanation": {
+    "text": "[[im Ausland]] = abroad.",
+    "source": "5435d095"
+  },
+  "a1-31-travel/support/12/translation": {
+    "text": "She has been working abroad for two years.",
+    "source": "fc44ca2b"
+  },
+  "a1-31-travel/support/13/explanation": {
+    "text": "[[am Strand]] = on the beach.",
+    "source": "5597838a"
+  },
+  "a1-31-travel/support/13/translation": {
+    "text": "The children are playing on the beach.",
+    "source": "9537432a"
+  },
+  "a1-31-travel/support/14/explanation": {
+    "text": "[[am Meer]] = at the seaside.",
+    "source": "dc76cadb"
+  },
+  "a1-31-travel/support/14/prompt": {
+    "text": "Complete: [[Wir machen Urlaub ___ Meer.]]",
+    "source": "7b132cda"
+  },
+  "word/der Urlaub/meaning": {
+    "text": "the holiday",
+    "source": "969d8da1"
+  },
+  "word/der Urlaub/exampleTranslation": {
+    "text": "In August we are on holiday.",
+    "source": "f03db4c3"
+  },
+  "word/die Reise/meaning": {
+    "text": "the journey, the trip",
+    "source": "1541c75e"
+  },
+  "word/die Reise/exampleTranslation": {
+    "text": "The journey takes three hours.",
+    "source": "ecaef118"
+  },
+  "word/das Hotel/meaning": {
+    "text": "the hotel",
+    "source": "a8eccff6"
+  },
+  "word/das Hotel/exampleTranslation": {
+    "text": "The hotel is by the sea.",
+    "source": "4f0ee49d"
+  },
+  "word/die Pension/meaning": {
+    "text": "the guest house",
+    "source": "585fdf66"
+  },
+  "word/die Pension/exampleTranslation": {
+    "text": "The guest house is small and cheap.",
+    "source": "431d5842"
+  },
+  "word/die Jugendherberge/meaning": {
+    "text": "the youth hostel",
+    "source": "aa41075d"
+  },
+  "word/die Jugendherberge/exampleTranslation": {
+    "text": "We are staying at the youth hostel.",
+    "source": "4891ae95"
+  },
+  "word/das Doppelzimmer/meaning": {
+    "text": "the double room",
+    "source": "fb395858"
+  },
+  "word/das Doppelzimmer/exampleTranslation": {
+    "text": "A double room costs 90 euros.",
+    "source": "216aa64a"
+  },
+  "word/das Einzelzimmer/meaning": {
+    "text": "the single room",
+    "source": "2712129b"
+  },
+  "word/das Einzelzimmer/exampleTranslation": {
+    "text": "I need a single room.",
+    "source": "c93cd7be"
+  },
+  "word/die Rezeption/meaning": {
+    "text": "the reception",
+    "source": "9ff33b04"
+  },
+  "word/die Rezeption/exampleTranslation": {
+    "text": "The key is at reception.",
+    "source": "89828db7"
+  },
+  "word/die Übernachtung/meaning": {
+    "text": "the overnight stay",
+    "source": "bdd515f6"
+  },
+  "word/die Übernachtung/exampleTranslation": {
+    "text": "An overnight stay costs 60 euros.",
+    "source": "6c9d991b"
+  },
+  "word/buchen/meaning": {
+    "text": "to book (a trip, a hotel)",
+    "source": "cda4778b"
+  },
+  "word/buchen/exampleTranslation": {
+    "text": "I’m booking the trip online.",
+    "source": "7b957181"
+  },
+  "word/reservieren/meaning": {
+    "text": "to reserve (a place)",
+    "source": "9741d589"
+  },
+  "word/reservieren/exampleTranslation": {
+    "text": "I’d like to reserve a table.",
+    "source": "55f1c628"
+  },
+  "word/das Gepäck/meaning": {
+    "text": "the luggage",
+    "source": "2d643240"
+  },
+  "word/das Gepäck/exampleTranslation": {
+    "text": "Where can I leave my luggage?",
+    "source": "34cc385a"
+  },
+  "word/der Strand/meaning": {
+    "text": "the beach",
+    "source": "f4e9d237"
+  },
+  "word/der Strand/exampleTranslation": {
+    "text": "The children are playing on the beach.",
+    "source": "9537432a"
+  },
+  "word/der Berg/meaning": {
+    "text": "the mountain",
+    "source": "6889752c"
+  },
+  "word/der Berg/exampleTranslation": {
+    "text": "The mountain is very high.",
+    "source": "964c0a77"
+  },
+  "word/der See/meaning": {
+    "text": "the lake",
+    "source": "ce9c5015"
+  },
+  "word/der See/exampleTranslation": {
+    "text": "We swim in the lake.",
+    "source": "b7b32dbf"
+  },
+  "word/das Ausland/meaning": {
+    "text": "foreign countries, abroad",
+    "source": "38361072"
+  },
+  "word/das Ausland/exampleTranslation": {
+    "text": "She works abroad.",
+    "source": "2152f143"
+  },
+  "word/die Grenze/meaning": {
+    "text": "the border",
+    "source": "82e6dc1f"
+  },
+  "word/die Grenze/exampleTranslation": {
+    "text": "At the border we show our passports.",
+    "source": "09081e96"
+  },
+  "word/der Tourist/meaning": {
+    "text": "the tourist",
+    "source": "ff47aaf0"
+  },
+  "word/der Tourist/exampleTranslation": {
+    "text": "Many tourists come in the summer.",
+    "source": "e3ef527e"
+  },
+  "word/die Sehenswürdigkeit/meaning": {
+    "text": "the sight (to visit)",
+    "source": "92c789ee"
+  },
+  "word/die Sehenswürdigkeit/exampleTranslation": {
+    "text": "The cathedral is one of the sights.",
+    "source": "8de698ac"
+  },
+  "word/besichtigen/meaning": {
+    "text": "to visit (a sight)",
+    "source": "5b053fc8"
+  },
+  "word/besichtigen/exampleTranslation": {
+    "text": "We are visiting the castle.",
+    "source": "bf4803dd"
+  },
+  "word/packen/meaning": {
+    "text": "to pack",
+    "source": "9bf2f397"
+  },
+  "word/packen/exampleTranslation": {
+    "text": "I’m packing my suitcase.",
+    "source": "3c1de953"
+  },
+  "word/inklusive/meaning": {
+    "text": "included",
+    "source": "3c0e5f1e"
+  },
+  "word/inklusive/exampleTranslation": {
+    "text": "Breakfast is included.",
+    "source": "64fad35a"
+  },
+  "word/die Landkarte/meaning": {
+    "text": "the map",
+    "source": "ec462dfd"
+  },
+  "word/die Landkarte/exampleTranslation": {
+    "text": "The lake is blue on the map.",
+    "source": "2dfcd4cf"
   }
 }

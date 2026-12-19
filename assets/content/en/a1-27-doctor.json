@@ -1,10 +1,458 @@
 {
+  "a1-27-doctor/title": {
+    "text": "At the doctor’s",
+    "source": "7fc0cd12"
+  },
+  "a1-27-doctor/sections/0/title": {
+    "text": "What hurts?",
+    "source": "14245676"
+  },
+  "a1-27-doctor/sections/0/body": {
+    "text": "We talk about pain in two ways:\n1. [[Ich habe …]]: [[Ich habe Kopfschmerzen.]] · [[Ich habe Fieber.]] · [[Ich habe eine Erkältung.]]\n2. [[wehtun]] (a separable verb): [[Mein Bauch tut weh.]]\nIn the plural: [[Meine Füße tun weh.]]",
+    "source": "9cc83c87"
+  },
+  "a1-27-doctor/sections/0/phrases/0/translation": {
+    "text": "My throat hurts.",
+    "source": "d5a8770d"
+  },
+  "a1-27-doctor/sections/0/phrases/1/translation": {
+    "text": "My eyes hurt.",
+    "source": "66a8259f"
+  },
+  "a1-27-doctor/sections/0/phrases/2/translation": {
+    "text": "I have a cough and a runny nose.",
+    "source": "45e9e826"
+  },
+  "a1-27-doctor/sections/1/title": {
+    "text": "The doctor’s questions",
+    "source": "57343b65"
+  },
+  "a1-27-doctor/sections/1/body": {
+    "text": "Fixed phrases that a doctor says:",
+    "source": "bca7c492"
+  },
+  "a1-27-doctor/sections/1/phrases/0/translation": {
+    "text": "What’s the matter?",
+    "source": "e2bcfb53"
+  },
+  "a1-27-doctor/sections/1/phrases/1/translation": {
+    "text": "Where does it hurt?",
+    "source": "e5551d15"
+  },
+  "a1-27-doctor/sections/1/phrases/2/translation": {
+    "text": "How long have you had a fever?",
+    "source": "12abf1b9"
+  },
+  "a1-27-doctor/sections/1/phrases/3/translation": {
+    "text": "For three days.",
+    "source": "c69cc596"
+  },
+  "a1-27-doctor/sections/2/title": {
+    "text": "Advice: sollen and the imperative",
+    "source": "61e22eaa"
+  },
+  "a1-27-doctor/sections/2/body": {
+    "text": "A doctor gives advice with the imperative: [[Nehmen Sie die Tabletten dreimal täglich.]]\nYou report it with [[sollen]]: [[Ich soll im Bett bleiben.]] [[Sie sollen viel trinken.]]",
+    "source": "66d039c9"
+  },
+  "a1-27-doctor/sections/3/title": {
+    "text": "Calling in sick",
+    "source": "f5457547"
+  },
+  "a1-27-doctor/sections/3/body": {
+    "text": "You phone work: [[Ich bin krank. Ich kann heute nicht arbeiten.]] and bring [[die Krankmeldung]] (the sick note).\nTo someone who is ill we say: [[Gute Besserung!]]",
+    "source": "87632bed"
+  },
+  "a1-27-doctor/examples/0/translation": {
+    "text": "What’s the matter? – I have stomach ache.",
+    "source": "30fe2041"
+  },
+  "a1-27-doctor/examples/1/translation": {
+    "text": "How long has your back been hurting?",
+    "source": "dc17e59c"
+  },
+  "a1-27-doctor/examples/2/translation": {
+    "text": "The doctor is examining me.",
+    "source": "566d0e5e"
+  },
+  "a1-27-doctor/examples/3/translation": {
+    "text": "She is prescribing me a medicine.",
+    "source": "51c1397c"
+  },
+  "a1-27-doctor/examples/4/translation": {
+    "text": "I’m supposed to stay at home for two days.",
+    "source": "64ead7aa"
+  },
+  "a1-27-doctor/examples/5/translation": {
+    "text": "Your insurance card, please.",
+    "source": "5cb826de"
+  },
+  "a1-27-doctor/exercises/0/explanation": {
+    "text": "[[wehtun]] is a separable verb: [[tut … weh]].",
+    "source": "15367b4c"
+  },
+  "a1-27-doctor/exercises/0/prompt": {
+    "text": "Complete: [[Mein Kopf tut ___.]] (My head hurts)",
+    "source": "06caafcf"
+  },
+  "a1-27-doctor/exercises/1/explanation": {
+    "text": "[[Beine]] is plural, so we say [[tun]].",
+    "source": "dc9c2d56"
+  },
+  "a1-27-doctor/exercises/1/translation": {
+    "text": "My legs hurt.",
+    "source": "a4ecdb7b"
+  },
+  "a1-27-doctor/exercises/2/explanation": {
+    "text": "A fixed question at the doctor’s.",
+    "source": "f6e0feb4"
+  },
+  "a1-27-doctor/exercises/2/prompt": {
+    "text": "What does [[Was fehlt Ihnen?]] mean?",
+    "source": "6f501467"
+  },
+  "a1-27-doctor/exercises/2/answer": {
+    "text": "What’s the matter?",
+    "source": "e2bcfb53"
+  },
+  "a1-27-doctor/exercises/2/distractors/0": {
+    "text": "What would you like to buy?",
+    "source": "8f0c54ad"
+  },
+  "a1-27-doctor/exercises/2/distractors/1": {
+    "text": "What is missing at home?",
+    "source": "14d6dd56"
+  },
+  "a1-27-doctor/exercises/3/explanation": {
+    "text": "We report the doctor’s advice with [[sollen]]: [[ich soll]].",
+    "source": "e483ab82"
+  },
+  "a1-27-doctor/exercises/3/translation": {
+    "text": "The doctor says I should drink a lot of water.",
+    "source": "dac9fa1c"
+  },
+  "a1-27-doctor/exercises/4/explanation": {
+    "text": "[[Gute Besserung!]] = Get well soon!",
+    "source": "7b27fc34"
+  },
+  "a1-27-doctor/exercises/4/prompt": {
+    "text": "Your friend is ill. What do you say to them?",
+    "source": "54faaeb2"
+  },
+  "a1-27-doctor/quiz/0/translation": {
+    "text": "I have a headache.",
+    "source": "abd152d1"
+  },
+  "a1-27-doctor/quiz/1/translation": {
+    "text": "My ears hurt.",
+    "source": "c753baca"
+  },
+  "a1-27-doctor/quiz/2/prompt": {
+    "text": "The doctor wants to know how long you have been ill. What do they ask?",
+    "source": "e47b7f9c"
+  },
+  "a1-27-doctor/quiz/3/translation": {
+    "text": "We are supposed to stay in bed (the doctor said so).",
+    "source": "cee8bab7"
+  },
+  "a1-27-doctor/quiz/4/translation": {
+    "text": "Take the tablets three times a day.",
+    "source": "ebc97312"
+  },
+  "a1-27-doctor/support/0/explanation": {
+    "text": "[[Fieber]] with [[haben]]: [[Ich habe Fieber.]]",
+    "source": "38470698"
+  },
   "a1-27-doctor/support/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-27-doctor/support/1/explanation": {
+    "text": "[[der Bauch]] is singular: [[tut … weh]].",
+    "source": "d1c16738"
+  },
+  "a1-27-doctor/support/1/translation": {
+    "text": "My stomach hurts.",
+    "source": "32f1b336"
+  },
+  "a1-27-doctor/support/2/explanation": {
+    "text": "The plural: [[tun … weh]].",
+    "source": "b3ebefd1"
+  },
+  "a1-27-doctor/support/2/translation": {
+    "text": "My feet hurt.",
+    "source": "51f65838"
+  },
+  "a1-27-doctor/support/3/prompt": {
+    "text": "Complete: [[Mein Hals tut ___.]]",
+    "source": "c6e83a0a"
+  },
+  "a1-27-doctor/support/4/explanation": {
+    "text": "[[die Erkältung]] = a cold.",
+    "source": "2502fc9c"
+  },
+  "a1-27-doctor/support/4/translation": {
+    "text": "I have a cold. I have a cough and a runny nose.",
+    "source": "02824fd7"
+  },
+  "a1-27-doctor/support/5/explanation": {
+    "text": "[[Seit wann …?]] = since when, how long?",
+    "source": "6ede35be"
+  },
+  "a1-27-doctor/support/5/translation": {
+    "text": "How long have you had a cough?",
+    "source": "a06ed50a"
+  },
+  "a1-27-doctor/support/6/explanation": {
+    "text": "[[Wo?]] = where, so the answer is a place.",
+    "source": "c654b5e4"
+  },
+  "a1-27-doctor/support/6/prompt": {
+    "text": "The doctor asks: [[Wo tut es weh?]] What do you answer?",
+    "source": "33c35041"
+  },
+  "a1-27-doctor/support/7/explanation": {
+    "text": "A fixed phrase: [[Was fehlt Ihnen?]]",
+    "source": "51f82c0a"
+  },
+  "a1-27-doctor/support/7/translation": {
+    "text": "What’s the matter?",
+    "source": "e2bcfb53"
+  },
+  "a1-27-doctor/support/8/explanation": {
+    "text": "[[seit]] + time: [[Seit gestern.]]",
+    "source": "f6076da1"
+  },
+  "a1-27-doctor/support/8/prompt": {
+    "text": "The doctor asks: [[Seit wann haben Sie Fieber?]] What do you answer?",
+    "source": "f7b8ef3b"
+  },
+  "a1-27-doctor/support/9/explanation": {
+    "text": "[[Wo tut es weh?]] = Where does it hurt?",
+    "source": "1f26d1ee"
+  },
+  "a1-27-doctor/support/9/prompt": {
+    "text": "Complete: [[___ tut es weh?]] (where)",
+    "source": "2698269c"
+  },
+  "a1-27-doctor/support/10/explanation": {
+    "text": "[[sollen]] with [[du]]: [[sollst]].",
+    "source": "d81d8d83"
+  },
+  "a1-27-doctor/support/10/translation": {
+    "text": "You shouldn’t smoke (the doctor said so).",
+    "source": "4c08e0e5"
+  },
+  "a1-27-doctor/support/11/explanation": {
+    "text": "The imperative with [[Sie]]: the verb first.",
+    "source": "57c19dd5"
+  },
+  "a1-27-doctor/support/11/prompt": {
+    "text": "Which advice from the doctor is correct?",
+    "source": "ede6b00f"
+  },
+  "a1-27-doctor/support/12/explanation": {
+    "text": "[[er soll]] without an ending.",
+    "source": "98dbc7fc"
+  },
+  "a1-27-doctor/support/12/translation": {
+    "text": "He should take the tablets after meals.",
+    "source": "39912455"
+  },
+  "a1-27-doctor/support/13/explanation": {
+    "text": "[[soll]] second, and the infinitive [[trinken]] at the end.",
+    "source": "41c45a2b"
+  },
+  "a1-27-doctor/support/13/translation": {
+    "text": "I should drink a lot of tea.",
+    "source": "a4d24cfb"
+  },
+  "a1-27-doctor/support/14/prompt": {
+    "text": "Complete: [[Ihr ___ zu Hause bleiben.]] (sollen)",
+    "source": "da306edf"
+  },
+  "word/die Schmerzen/meaning": {
+    "text": "the pain",
+    "source": "b2401cc9"
+  },
+  "word/die Schmerzen/exampleTranslation": {
+    "text": "Are you in pain?",
+    "source": "3279e3f6"
+  },
+  "word/die Kopfschmerzen/meaning": {
+    "text": "the headache",
+    "source": "5c569bd9"
+  },
+  "word/die Kopfschmerzen/exampleTranslation": {
+    "text": "I have a headache.",
+    "source": "abd152d1"
+  },
+  "word/die Bauchschmerzen/meaning": {
+    "text": "the stomach ache",
+    "source": "ffd342ce"
+  },
+  "word/die Bauchschmerzen/exampleTranslation": {
+    "text": "The child has stomach ache.",
+    "source": "be41b287"
+  },
+  "word/das Fieber/meaning": {
+    "text": "the fever",
+    "source": "1de42524"
+  },
+  "word/das Fieber/exampleTranslation": {
+    "text": "He has a fever of 39 degrees.",
+    "source": "3c006a1a"
+  },
+  "word/die Erkältung/meaning": {
+    "text": "the cold (illness)",
+    "source": "03c8f66c"
+  },
+  "word/die Erkältung/exampleTranslation": {
+    "text": "I have a cold.",
+    "source": "0f3348aa"
+  },
+  "word/der Husten/meaning": {
+    "text": "the cough",
+    "source": "0c397f1b"
+  },
+  "word/der Husten/exampleTranslation": {
+    "text": "The cough is bad.",
+    "source": "1c103ab4"
+  },
+  "word/der Schnupfen/meaning": {
+    "text": "the runny nose",
+    "source": "b99adf9d"
+  },
+  "word/der Schnupfen/exampleTranslation": {
+    "text": "In winter I often have a runny nose.",
+    "source": "19f57043"
+  },
+  "word/die Grippe/meaning": {
+    "text": "the flu",
+    "source": "f07b5bf3"
+  },
+  "word/die Grippe/exampleTranslation": {
+    "text": "She is in bed with flu.",
+    "source": "c92db23a"
+  },
+  "word/die Praxis/meaning": {
+    "text": "the (doctor’s) surgery",
+    "source": "c433ffbe"
+  },
+  "word/die Praxis/exampleTranslation": {
+    "text": "The surgery opens at eight.",
+    "source": "4d8b000c"
+  },
+  "word/das Rezept/meaning": {
+    "text": "the prescription",
+    "source": "cd7f5031"
+  },
+  "word/das Rezept/exampleTranslation": {
+    "text": "The doctor gives me a prescription.",
+    "source": "c4c25e14"
+  },
+  "word/die Tablette/meaning": {
+    "text": "the tablet",
+    "source": "a231b6cf"
+  },
+  "word/die Tablette/exampleTranslation": {
+    "text": "Take one tablet after meals.",
+    "source": "17130429"
+  },
+  "word/das Medikament/meaning": {
+    "text": "the medicine",
+    "source": "7cf90cbf"
+  },
+  "word/das Medikament/exampleTranslation": {
+    "text": "The medicine works well.",
+    "source": "2a9d8248"
+  },
+  "word/die Versicherungskarte/meaning": {
+    "text": "the insurance card",
+    "source": "9c323cd2"
+  },
+  "word/die Versicherungskarte/exampleTranslation": {
+    "text": "Your insurance card, please.",
+    "source": "5cb826de"
+  },
+  "word/die Krankenversicherung/meaning": {
+    "text": "the health insurance",
+    "source": "b8e5f2b9"
+  },
+  "word/die Krankenversicherung/exampleTranslation": {
+    "text": "The health insurance pays for that.",
+    "source": "79247e3d"
+  },
+  "word/der Zahnarzt/meaning": {
+    "text": "the dentist",
+    "source": "3f969c00"
+  },
+  "word/der Zahnarzt/exampleTranslation": {
+    "text": "I have an appointment at the dentist’s tomorrow.",
+    "source": "5c5f33b0"
+  },
+  "word/der Notfall/meaning": {
+    "text": "the emergency",
+    "source": "baf61589"
+  },
+  "word/der Notfall/exampleTranslation": {
+    "text": "This is an emergency!",
+    "source": "0ec01eca"
+  },
+  "word/die Krankmeldung/meaning": {
+    "text": "the sick note",
+    "source": "1d545c6d"
+  },
+  "word/die Krankmeldung/exampleTranslation": {
+    "text": "I’m taking the sick note to work.",
+    "source": "0cd6bdb3"
+  },
+  "word/wehtun/meaning": {
+    "text": "to hurt",
+    "source": "c6636649"
+  },
   "word/wehtun/exampleTranslation": {
     "text": "My head hurts.",
     "source": "6f71bdc7"
+  },
+  "word/untersuchen/meaning": {
+    "text": "to examine",
+    "source": "a4cdbec8"
+  },
+  "word/untersuchen/exampleTranslation": {
+    "text": "The doctor is examining the child.",
+    "source": "6e71fbb8"
+  },
+  "word/verschreiben/meaning": {
+    "text": "to prescribe",
+    "source": "2369c3c4"
+  },
+  "word/verschreiben/exampleTranslation": {
+    "text": "The doctor prescribes a medicine.",
+    "source": "70e7e657"
+  },
+  "word/seit/meaning": {
+    "text": "since, for (a period)",
+    "source": "04ff3130"
+  },
+  "word/seit/exampleTranslation": {
+    "text": "I have had a fever for two days.",
+    "source": "c8cc72eb"
+  },
+  "word/dreimal/meaning": {
+    "text": "three times",
+    "source": "d4d8c54f"
+  },
+  "word/dreimal/exampleTranslation": {
+    "text": "Take this three times a day.",
+    "source": "44bb49b3"
+  },
+  "word/Gute Besserung!/meaning": {
+    "text": "get well soon!",
+    "source": "e03c5836"
+  },
+  "word/Gute Besserung!/exampleTranslation": {
+    "text": "You’re ill? Get well soon!",
+    "source": "ce44b035"
   }
 }

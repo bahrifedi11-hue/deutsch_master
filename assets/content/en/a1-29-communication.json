@@ -1,6 +1,450 @@
 {
+  "a1-29-communication/title": {
+    "text": "Phone and internet",
+    "source": "ee5ab8c1"
+  },
+  "a1-29-communication/sections/0/title": {
+    "text": "On the phone",
+    "source": "5973a256"
+  },
+  "a1-29-communication/sections/0/body": {
+    "text": "Fixed phrases for a phone call:",
+    "source": "01ca9cf2"
+  },
+  "a1-29-communication/sections/0/phrases/0/translation": {
+    "text": "This is Sami Nasser.",
+    "source": "8f9626f1"
+  },
+  "a1-29-communication/sections/0/phrases/1/translation": {
+    "text": "May I speak to Mrs Roth, please?",
+    "source": "04278d6b"
+  },
+  "a1-29-communication/sections/0/phrases/2/translation": {
+    "text": "One moment, please.",
+    "source": "0c8bbb6c"
+  },
+  "a1-29-communication/sections/0/phrases/3/translation": {
+    "text": "Unfortunately she isn’t here.",
+    "source": "ba5584a3"
+  },
+  "a1-29-communication/sections/0/phrases/4/translation": {
+    "text": "The line is busy.",
+    "source": "0cbbdbe6"
+  },
+  "a1-29-communication/sections/1/title": {
+    "text": "Separable verbs",
+    "source": "0e4e9cb1"
+  },
+  "a1-29-communication/sections/1/body": {
+    "text": "[[zurückrufen]] and [[herunterladen]] are separable verbs:\n[[Ich rufe dich morgen zurück.]] · [[Lade die App herunter!]]\nAfter a modal verb they stay together at the end: [[Ich kann dich später zurückrufen.]]",
+    "source": "3a2a905d"
+  },
+  "a1-29-communication/sections/2/title": {
+    "text": "Email",
+    "source": "d59e71ee"
+  },
+  "a1-29-communication/sections/2/body": {
+    "text": "A message to a friend starts with [[Liebe Sara,]] (to a woman) or [[Lieber Tom,]] (to a man) and ends with [[Viele Grüße]].\nA formal message starts with [[Sehr geehrte Damen und Herren,]] or [[Sehr geehrte Frau Roth,]] / [[Sehr geehrter Herr Klein,]] and ends with [[Mit freundlichen Grüßen]].",
+    "source": "7e8c31a1"
+  },
+  "a1-29-communication/examples/0/translation": {
+    "text": "Hello, this is Mira. Is Jonas there?",
+    "source": "631b71bd"
+  },
+  "a1-29-communication/examples/1/translation": {
+    "text": "He isn’t here. He’ll call you back later.",
+    "source": "7043a841"
+  },
+  "a1-29-communication/examples/2/translation": {
+    "text": "My battery is empty. Do you have a charger?",
+    "source": "d0621e85"
+  },
+  "a1-29-communication/examples/3/translation": {
+    "text": "I can’t reach you.",
+    "source": "8c03f7a0"
+  },
+  "a1-29-communication/examples/4/translation": {
+    "text": "Please save the file and print it.",
+    "source": "0101ab36"
+  },
+  "a1-29-communication/examples/5/translation": {
+    "text": "Dear Mrs Roth, thank you very much for your message.",
+    "source": "1e891229"
+  },
+  "a1-29-communication/exercises/0/explanation": {
+    "text": "A fixed phrase: [[Kann ich bitte … sprechen?]]",
+    "source": "b25ffaa8"
+  },
+  "a1-29-communication/exercises/0/prompt": {
+    "text": "You phone and want to speak to Mr Klein. What do you say?",
+    "source": "ea9db149"
+  },
+  "a1-29-communication/exercises/1/explanation": {
+    "text": "[[zurückrufen]]: the prefix [[zurück]] is at the end.",
+    "source": "30eaaa0d"
+  },
+  "a1-29-communication/exercises/1/translation": {
+    "text": "I’ll call you back tomorrow.",
+    "source": "a08d2bc5"
+  },
+  "a1-29-communication/exercises/2/explanation": {
+    "text": "The imperative of [[herunterladen]]: [[Lade … herunter!]]",
+    "source": "a6fdd681"
+  },
+  "a1-29-communication/exercises/2/translation": {
+    "text": "Download the app!",
+    "source": "a60aac5d"
+  },
+  "a1-29-communication/exercises/3/explanation": {
+    "text": "The formal opening: [[Sehr geehrte Damen und Herren,]]",
+    "source": "65cc7411"
+  },
+  "a1-29-communication/exercises/3/prompt": {
+    "text": "You are writing a formal letter to a company where you don’t know anyone. How do you start?",
+    "source": "77c8fe16"
+  },
+  "a1-29-communication/exercises/4/explanation": {
+    "text": "The formal ending: [[Mit freundlichen Grüßen]].",
+    "source": "d9ecd0c5"
+  },
+  "a1-29-communication/exercises/4/translation": {
+    "text": "Yours sincerely",
+    "source": "7d4520e6"
+  },
+  "a1-29-communication/quiz/0/prompt": {
+    "text": "The secretary says that the boss is not there. What does she say?",
+    "source": "c7971fa9"
+  },
+  "a1-29-communication/quiz/1/translation": {
+    "text": "One moment, please. I’ll put you through.",
+    "source": "d7e60c79"
+  },
+  "a1-29-communication/quiz/2/translation": {
+    "text": "Can you call me back this evening?",
+    "source": "83f2dedc"
+  },
+  "a1-29-communication/quiz/3/translation": {
+    "text": "I’m downloading the file.",
+    "source": "caaf5045"
+  },
+  "a1-29-communication/quiz/4/prompt": {
+    "text": "You are writing to your friend Lina. How do you start?",
+    "source": "cccf1ccc"
+  },
+  "a1-29-communication/support/0/explanation": {
+    "text": "On the phone: [[Hier ist …]]",
+    "source": "42385c68"
+  },
+  "a1-29-communication/support/0/translation": {
+    "text": "This is Karim Saleh.",
+    "source": "991a4784"
+  },
+  "a1-29-communication/support/1/explanation": {
+    "text": "[[besetzt]] = busy.",
+    "source": "d86227b7"
+  },
+  "a1-29-communication/support/1/prompt": {
+    "text": "What does [[Die Leitung ist besetzt.]] mean?",
+    "source": "3a87e36e"
+  },
+  "a1-29-communication/support/1/answer": {
+    "text": "The line is busy.",
+    "source": "0cbbdbe6"
+  },
+  "a1-29-communication/support/1/distractors/0": {
+    "text": "The battery is empty.",
+    "source": "aa2463f3"
+  },
+  "a1-29-communication/support/1/distractors/1": {
+    "text": "The internet is slow.",
+    "source": "198f9f94"
+  },
+  "a1-29-communication/support/2/explanation": {
+    "text": "[[Kann]] first, and [[sprechen]] at the end.",
+    "source": "2de3cbcc"
+  },
+  "a1-29-communication/support/2/translation": {
+    "text": "May I speak to Mrs Roth, please?",
+    "source": "04278d6b"
+  },
+  "a1-29-communication/support/3/explanation": {
+    "text": "[[nicht da]] = not here.",
+    "source": "82661d98"
+  },
+  "a1-29-communication/support/3/translation": {
+    "text": "Unfortunately she isn’t here.",
+    "source": "ba5584a3"
+  },
+  "a1-29-communication/support/4/prompt": {
+    "text": "Complete: [[Einen ___, bitte.]] (moment)",
+    "source": "1d5225df"
+  },
+  "a1-29-communication/support/5/explanation": {
+    "text": "The prefix [[zurück]] is at the end of the sentence.",
+    "source": "ac94bd33"
+  },
   "a1-29-communication/support/5/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-29-communication/support/6/explanation": {
+    "text": "After [[muss]] the whole verb comes at the end: [[herunterladen]].",
+    "source": "4d8150d3"
+  },
+  "a1-29-communication/support/6/translation": {
+    "text": "I have to download the app.",
+    "source": "22598f30"
+  },
+  "a1-29-communication/support/7/explanation": {
+    "text": "The imperative: [[Rufen Sie … zurück!]]",
+    "source": "8aece223"
+  },
+  "a1-29-communication/support/7/translation": {
+    "text": "Please call me back!",
+    "source": "1ae9608b"
+  },
+  "a1-29-communication/support/8/prompt": {
+    "text": "Complete: [[Lade das Foto ___!]] (download)",
+    "source": "c90ca3e6"
+  },
+  "a1-29-communication/support/9/explanation": {
+    "text": "[[zurück]] = back, and [[rufen]] = to call.",
+    "source": "2acc7a25"
+  },
+  "a1-29-communication/support/9/prompt": {
+    "text": "What does [[zurückrufen]] mean?",
+    "source": "6f67fcc1"
+  },
+  "a1-29-communication/support/9/answer": {
+    "text": "to call back",
+    "source": "d3a7a1c2"
+  },
+  "a1-29-communication/support/9/distractors/0": {
+    "text": "to delete a message",
+    "source": "78ca2fd4"
+  },
+  "a1-29-communication/support/9/distractors/1": {
+    "text": "to send a message",
+    "source": "a6c6ff6e"
+  },
+  "a1-29-communication/support/10/explanation": {
+    "text": "To a man: [[Lieber]], and to a woman: [[Liebe]].",
+    "source": "0ca31c96"
+  },
+  "a1-29-communication/support/10/translation": {
+    "text": "Dear Tom,",
+    "source": "ec10aa83"
+  },
+  "a1-29-communication/support/11/explanation": {
+    "text": "An informal ending: [[Viele Grüße]].",
+    "source": "fda77dc5"
+  },
+  "a1-29-communication/support/11/prompt": {
+    "text": "How do you end a message to a friend?",
+    "source": "cbc768bf"
+  },
+  "a1-29-communication/support/12/explanation": {
+    "text": "To a man: [[Sehr geehrter Herr …]]",
+    "source": "32e2f18d"
+  },
+  "a1-29-communication/support/12/translation": {
+    "text": "Dear Mr Klein, (formal)",
+    "source": "737bfe52"
+  },
+  "a1-29-communication/support/13/explanation": {
+    "text": "The formal ending: [[Mit freundlichen Grüßen]].",
+    "source": "d9ecd0c5"
+  },
+  "a1-29-communication/support/13/prompt": {
+    "text": "How do you end a formal letter?",
+    "source": "a2ac1424"
+  },
+  "a1-29-communication/support/14/prompt": {
+    "text": "Complete: [[Sehr geehrte Damen und ___,]]",
+    "source": "328dfe9e"
+  },
+  "word/die Nachricht/meaning": {
+    "text": "the message",
+    "source": "160b6368"
+  },
+  "word/die Nachricht/exampleTranslation": {
+    "text": "I’m writing you a message.",
+    "source": "e81643b2"
+  },
+  "word/der Anruf/meaning": {
+    "text": "the (phone) call",
+    "source": "6969df66"
+  },
+  "word/der Anruf/exampleTranslation": {
+    "text": "Thank you for your call.",
+    "source": "133259a5"
+  },
+  "word/das Internet/meaning": {
+    "text": "the internet",
+    "source": "ce4e590d"
+  },
+  "word/das Internet/exampleTranslation": {
+    "text": "The internet is slow today.",
+    "source": "656650e4"
+  },
+  "word/das Passwort/meaning": {
+    "text": "the password",
+    "source": "1742e50b"
+  },
+  "word/das Passwort/exampleTranslation": {
+    "text": "What is the password?",
+    "source": "cdc1d68b"
+  },
+  "word/die Webseite/meaning": {
+    "text": "the website",
+    "source": "7bdd726c"
+  },
+  "word/die Webseite/exampleTranslation": {
+    "text": "The information is on the website.",
+    "source": "24642f44"
+  },
+  "word/der Laptop/meaning": {
+    "text": "the laptop",
+    "source": "5655c5b6"
+  },
+  "word/der Laptop/exampleTranslation": {
+    "text": "My laptop is new.",
+    "source": "b09b2230"
+  },
+  "word/das Tablet/meaning": {
+    "text": "the tablet",
+    "source": "e7bc8272"
+  },
+  "word/das Tablet/exampleTranslation": {
+    "text": "The child is playing on the tablet.",
+    "source": "dd937589"
+  },
+  "word/die App/meaning": {
+    "text": "the app",
+    "source": "022d547a"
+  },
+  "word/die App/exampleTranslation": {
+    "text": "The app is free.",
+    "source": "9c8ef187"
+  },
+  "word/der Akku/meaning": {
+    "text": "the battery",
+    "source": "98730746"
+  },
+  "word/der Akku/exampleTranslation": {
+    "text": "My battery is empty.",
+    "source": "8b5779bd"
+  },
+  "word/das Ladegerät/meaning": {
+    "text": "the charger",
+    "source": "231afa78"
+  },
+  "word/das Ladegerät/exampleTranslation": {
+    "text": "Do you have a charger?",
+    "source": "c6ae815f"
+  },
+  "word/herunterladen/meaning": {
+    "text": "to download",
+    "source": "70df88f2"
+  },
+  "word/herunterladen/exampleTranslation": {
+    "text": "Download the app!",
+    "source": "a60aac5d"
+  },
+  "word/senden/meaning": {
+    "text": "to send",
+    "source": "e302b011"
+  },
+  "word/senden/exampleTranslation": {
+    "text": "I’ll send you the photo.",
+    "source": "49b51d78"
+  },
+  "word/erreichen/meaning": {
+    "text": "to reach (someone)",
+    "source": "44f7d5a1"
+  },
+  "word/erreichen/exampleTranslation": {
+    "text": "I can’t reach him.",
+    "source": "2c0deddc"
+  },
+  "word/besetzt/meaning": {
+    "text": "busy (line)",
+    "source": "9578629f"
+  },
+  "word/besetzt/exampleTranslation": {
+    "text": "The line is busy.",
+    "source": "0cbbdbe6"
+  },
+  "word/zurückrufen/meaning": {
+    "text": "to call back",
+    "source": "d3a7a1c2"
+  },
+  "word/zurückrufen/exampleTranslation": {
+    "text": "I’ll call you back tomorrow.",
+    "source": "a08d2bc5"
+  },
+  "word/laden/meaning": {
+    "text": "to charge",
+    "source": "87896756"
+  },
+  "word/laden/exampleTranslation": {
+    "text": "I have to charge my mobile phone.",
+    "source": "1099e8a1"
+  },
+  "word/löschen/meaning": {
+    "text": "to delete",
+    "source": "1796760b"
+  },
+  "word/löschen/exampleTranslation": {
+    "text": "Please delete the message.",
+    "source": "89d43ad6"
+  },
+  "word/speichern/meaning": {
+    "text": "to save (a file)",
+    "source": "a1d0369a"
+  },
+  "word/speichern/exampleTranslation": {
+    "text": "Save the file.",
+    "source": "b820ecc6"
+  },
+  "word/drucken/meaning": {
+    "text": "to print",
+    "source": "156ddb50"
+  },
+  "word/drucken/exampleTranslation": {
+    "text": "Can you print the ticket?",
+    "source": "796654c3"
+  },
+  "word/online/meaning": {
+    "text": "online",
+    "source": "9d351b8f"
+  },
+  "word/online/exampleTranslation": {
+    "text": "I often shop online.",
+    "source": "0e9c92d8"
+  },
+  "word/der Moment/meaning": {
+    "text": "the moment",
+    "source": "436dae7c"
+  },
+  "word/der Moment/exampleTranslation": {
+    "text": "One moment, please.",
+    "source": "0c8bbb6c"
+  },
+  "word/Sehr geehrte Damen und Herren/meaning": {
+    "text": "Dear Sir or Madam",
+    "source": "75ce3ff6"
+  },
+  "word/Sehr geehrte Damen und Herren/exampleTranslation": {
+    "text": "Dear Sir or Madam, I have a question.",
+    "source": "777abecd"
+  },
+  "word/Mit freundlichen Grüßen/meaning": {
+    "text": "Yours sincerely",
+    "source": "7d4520e6"
+  },
+  "word/Mit freundlichen Grüßen/exampleTranslation": {
+    "text": "Yours sincerely, Lina Haddad",
+    "source": "b4aa3366"
   }
 }

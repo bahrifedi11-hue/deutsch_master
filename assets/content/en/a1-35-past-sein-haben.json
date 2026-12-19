@@ -1,10 +1,446 @@
 {
+  "a1-35-past-sein-haben/title": {
+    "text": "The past: war and hatte",
+    "source": "53b1103c"
+  },
+  "a1-35-past-sein-haben/sections/0/title": {
+    "text": "sein in the past: war",
+    "source": "76763b35"
+  },
+  "a1-35-past-sein-haben/sections/0/body": {
+    "text": "With [[sein]] we normally use the [[Präteritum]] instead of the [[Perfekt]]:\n[[Gestern war ich müde.]] is easier than [[Gestern bin ich müde gewesen.]]",
+    "source": "b43f4630"
+  },
+  "a1-35-past-sein-haben/sections/0/phrases/0/translation": {
+    "text": "I was · you were · he / she was",
+    "source": "ec75f8a1"
+  },
+  "a1-35-past-sein-haben/sections/0/phrases/1/translation": {
+    "text": "we were · you were (plural) · they were",
+    "source": "97af5388"
+  },
+  "a1-35-past-sein-haben/sections/1/title": {
+    "text": "haben in the past: hatte",
+    "source": "ec6eabce"
+  },
+  "a1-35-past-sein-haben/sections/1/body": {
+    "text": "The same goes for [[haben]]: [[Früher hatte ich keinen Computer.]]",
+    "source": "4d14405e"
+  },
+  "a1-35-past-sein-haben/sections/1/phrases/0/translation": {
+    "text": "I had · you had · he / she had",
+    "source": "cfe3e8bf"
+  },
+  "a1-35-past-sein-haben/sections/1/phrases/1/translation": {
+    "text": "we had · you had (plural) · they had",
+    "source": "aab07df2"
+  },
+  "a1-35-past-sein-haben/sections/2/title": {
+    "text": "seit and vor",
+    "source": "33af362e"
+  },
+  "a1-35-past-sein-haben/sections/2/body": {
+    "text": "[[seit]] is for something that started in the past and is still going on, with the verb in the present: [[Ich wohne seit zwei Jahren hier.]]\n[[vor]] is for something that is over, like “ago”: [[Vor drei Jahren war ich in Wien.]]",
+    "source": "35094822"
+  },
+  "a1-35-past-sein-haben/sections/3/title": {
+    "text": "The CV",
+    "source": "f96e6b32"
+  },
+  "a1-35-past-sein-haben/sections/3/body": {
+    "text": "Sentences for talking about your life:",
+    "source": "7a2ffd64"
+  },
+  "a1-35-past-sein-haben/sections/3/phrases/0/translation": {
+    "text": "As a child I was very quiet.",
+    "source": "5bf1ec8f"
+  },
+  "a1-35-past-sein-haben/sections/3/phrases/1/translation": {
+    "text": "From 2008 to 2014 I was at primary school.",
+    "source": "b5a553ca"
+  },
+  "a1-35-past-sein-haben/sections/3/phrases/2/translation": {
+    "text": "I finished my studies in 2023.",
+    "source": "4a88f427"
+  },
+  "a1-35-past-sein-haben/sections/3/phrases/3/translation": {
+    "text": "I have two years of experience as a sales assistant.",
+    "source": "2896ef25"
+  },
+  "a1-35-past-sein-haben/examples/0/translation": {
+    "text": "Where were you yesterday?",
+    "source": "faf2770c"
+  },
+  "a1-35-past-sein-haben/examples/1/translation": {
+    "text": "We had no time.",
+    "source": "1f4ab457"
+  },
+  "a1-35-past-sein-haben/examples/2/translation": {
+    "text": "My parents were still young then.",
+    "source": "b21ebd55"
+  },
+  "a1-35-past-sein-haben/examples/3/translation": {
+    "text": "Did you have a nice holiday? (plural)",
+    "source": "2aecc57b"
+  },
+  "a1-35-past-sein-haben/examples/4/translation": {
+    "text": "I have been learning German for six months.",
+    "source": "45abb0a9"
+  },
+  "a1-35-past-sein-haben/examples/5/translation": {
+    "text": "A year ago I didn’t have a job yet.",
+    "source": "d888e721"
+  },
+  "a1-35-past-sein-haben/exercises/0/explanation": {
+    "text": "[[sein]] in the past with [[ich]]: [[war]].",
+    "source": "130846ba"
+  },
+  "a1-35-past-sein-haben/exercises/0/translation": {
+    "text": "Yesterday I was ill.",
+    "source": "0f7bc14d"
+  },
+  "a1-35-past-sein-haben/exercises/1/explanation": {
+    "text": "[[haben]] in the past with [[wir]]: [[hatten]].",
+    "source": "37185ab7"
+  },
+  "a1-35-past-sein-haben/exercises/1/translation": {
+    "text": "We used to have a dog.",
+    "source": "1bb87652"
+  },
+  "a1-35-past-sein-haben/exercises/2/explanation": {
+    "text": "[[du warst]] (as in the present: [[-st]]).",
+    "source": "bd4cd67b"
+  },
+  "a1-35-past-sein-haben/exercises/2/prompt": {
+    "text": "Which form is correct with [[du]]?",
+    "source": "75e0b118"
+  },
+  "a1-35-past-sein-haben/exercises/3/explanation": {
+    "text": "Still going on: [[seit]] + the present tense.",
+    "source": "9fa055ac"
+  },
+  "a1-35-past-sein-haben/exercises/3/prompt": {
+    "text": "You have lived here for three years and still do. What do you say?",
+    "source": "bda29372"
+  },
+  "a1-35-past-sein-haben/exercises/4/explanation": {
+    "text": "After [[Als Kind]] the verb [[hatte]] comes second.",
+    "source": "3f33ec30"
+  },
+  "a1-35-past-sein-haben/exercises/4/translation": {
+    "text": "As a child I had many dreams.",
+    "source": "4c0d1819"
+  },
+  "a1-35-past-sein-haben/quiz/0/translation": {
+    "text": "Where were you at the weekend? (plural)",
+    "source": "2fb498d5"
+  },
+  "a1-35-past-sein-haben/quiz/1/translation": {
+    "text": "My grandparents were very poor.",
+    "source": "a48a9e7f"
+  },
+  "a1-35-past-sein-haben/quiz/2/translation": {
+    "text": "Did you have time yesterday?",
+    "source": "3e98ee30"
+  },
+  "a1-35-past-sein-haben/quiz/3/translation": {
+    "text": "She didn’t have a job then.",
+    "source": "273fa006"
+  },
+  "a1-35-past-sein-haben/quiz/4/translation": {
+    "text": "I have been learning German for a year.",
+    "source": "bd58e1e0"
+  },
+  "a1-35-past-sein-haben/support/0/explanation": {
+    "text": "[[das Wetter]] is singular: [[war]].",
+    "source": "8f9c9296"
+  },
+  "a1-35-past-sein-haben/support/0/translation": {
+    "text": "The weather was nice yesterday.",
+    "source": "bc6d9303"
+  },
+  "a1-35-past-sein-haben/support/1/prompt": {
+    "text": "What is the correct form with [[wir]]?",
+    "source": "d5aa52b8"
+  },
+  "a1-35-past-sein-haben/support/2/prompt": {
+    "text": "Complete: [[Wo ___ du gestern?]] (were)",
+    "source": "4f462b8b"
+  },
+  "a1-35-past-sein-haben/support/3/explanation": {
+    "text": "[[Damals]], then [[war]], then [[ich]].",
+    "source": "e2840719"
+  },
+  "a1-35-past-sein-haben/support/3/translation": {
+    "text": "At that time I was twelve years old.",
+    "source": "b28653b2"
+  },
+  "a1-35-past-sein-haben/support/4/explanation": {
+    "text": "With [[Sie]]: [[waren]].",
+    "source": "7379a728"
+  },
+  "a1-35-past-sein-haben/support/4/translation": {
+    "text": "Mr Klein, where were you on holiday?",
+    "source": "266f4bec"
+  },
+  "a1-35-past-sein-haben/support/5/translation": {
+    "text": "You were very lucky! (plural)",
+    "source": "579efec2"
+  },
+  "a1-35-past-sein-haben/support/6/explanation": {
+    "text": "The verb comes second, and it is [[er hatte]].",
+    "source": "6882ae34"
+  },
   "a1-35-past-sein-haben/support/6/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-35-past-sein-haben/support/7/prompt": {
+    "text": "Complete: [[Ich ___ gestern Kopfschmerzen.]] (had)",
+    "source": "e7e80b3e"
+  },
+  "a1-35-past-sein-haben/support/8/translation": {
+    "text": "We had no time.",
+    "source": "1f4ab457"
+  },
+  "a1-35-past-sein-haben/support/9/prompt": {
+    "text": "What is the correct form with [[du]]?",
+    "source": "039f331b"
+  },
+  "a1-35-past-sein-haben/support/10/explanation": {
+    "text": "It is over: [[vor]].",
+    "source": "0db7d887"
+  },
+  "a1-35-past-sein-haben/support/10/translation": {
+    "text": "Two years ago I was in Berlin.",
+    "source": "dfc92d93"
+  },
+  "a1-35-past-sein-haben/support/11/explanation": {
+    "text": "[[seit]] = since, and the work is still going on.",
+    "source": "8706a5e9"
+  },
   "a1-35-past-sein-haben/support/11/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
+  },
+  "a1-35-past-sein-haben/support/11/answer": {
+    "text": "She has worked here since May (and still does).",
+    "source": "276f6687"
+  },
+  "a1-35-past-sein-haben/support/11/distractors/0": {
+    "text": "She only worked here in May.",
+    "source": "7100f0ab"
+  },
+  "a1-35-past-sein-haben/support/11/distractors/1": {
+    "text": "She is going to work here in May.",
+    "source": "910b31c4"
+  },
+  "a1-35-past-sein-haben/support/12/explanation": {
+    "text": "Still going on: [[seit]].",
+    "source": "0c82ecc2"
+  },
+  "a1-35-past-sein-haben/support/12/translation": {
+    "text": "We have lived in Graz since 2020.",
+    "source": "96e7a39f"
+  },
+  "a1-35-past-sein-haben/support/13/explanation": {
+    "text": "[[Vor drei Tagen]], then the verb [[hatte]].",
+    "source": "59324316"
+  },
+  "a1-35-past-sein-haben/support/13/translation": {
+    "text": "It was my birthday three days ago.",
+    "source": "400ed7b7"
+  },
+  "a1-35-past-sein-haben/support/14/explanation": {
+    "text": "[[seit]] + a starting point, still going on.",
+    "source": "906484de"
+  },
+  "a1-35-past-sein-haben/support/14/prompt": {
+    "text": "Complete: [[Ich lerne ___ März Deutsch.]] (since)",
+    "source": "2da5210c"
+  },
+  "word/war/meaning": {
+    "text": "was (sein in the past)",
+    "source": "ebd0184c"
+  },
+  "word/war/exampleTranslation": {
+    "text": "As a child I was often ill.",
+    "source": "f0411dd2"
+  },
+  "word/hatte/meaning": {
+    "text": "had (haben in the past)",
+    "source": "05e93134"
+  },
+  "word/hatte/exampleTranslation": {
+    "text": "I didn’t use to have a computer.",
+    "source": "9f595da7"
+  },
+  "word/der Lebenslauf/meaning": {
+    "text": "the CV",
+    "source": "b92c9e12"
+  },
+  "word/der Lebenslauf/exampleTranslation": {
+    "text": "Send us your CV.",
+    "source": "c0f8f2e2"
+  },
+  "word/die Kindheit/meaning": {
+    "text": "the childhood",
+    "source": "d070a385"
+  },
+  "word/die Kindheit/exampleTranslation": {
+    "text": "My childhood was happy.",
+    "source": "aef6edea"
+  },
+  "word/die Jugend/meaning": {
+    "text": "the youth",
+    "source": "55763b53"
+  },
+  "word/die Jugend/exampleTranslation": {
+    "text": "In my youth I did a lot of sport.",
+    "source": "aebf9a75"
+  },
+  "word/das Studium/meaning": {
+    "text": "the (university) studies",
+    "source": "e85178a0"
+  },
+  "word/das Studium/exampleTranslation": {
+    "text": "The degree course takes five years.",
+    "source": "959d2757"
+  },
+  "word/der Abschluss/meaning": {
+    "text": "the degree, the qualification",
+    "source": "2e71c94f"
+  },
+  "word/der Abschluss/exampleTranslation": {
+    "text": "She has a degree in computer science.",
+    "source": "67bea559"
+  },
+  "word/das Zeugnis/meaning": {
+    "text": "the (school) report, the certificate",
+    "source": "27dfb80f"
+  },
+  "word/das Zeugnis/exampleTranslation": {
+    "text": "My school report was very good.",
+    "source": "191311d1"
+  },
+  "word/die Erfahrung/meaning": {
+    "text": "the experience (at work)",
+    "source": "01853173"
+  },
+  "word/die Erfahrung/exampleTranslation": {
+    "text": "I have three years of experience.",
+    "source": "021ecfd7"
+  },
+  "word/die Bewerbung/meaning": {
+    "text": "the job application",
+    "source": "1d03a6eb"
+  },
+  "word/die Bewerbung/exampleTranslation": {
+    "text": "I’m writing a job application.",
+    "source": "57092ff4"
+  },
+  "word/das Praktikum/meaning": {
+    "text": "the internship",
+    "source": "1bbe30cb"
+  },
+  "word/das Praktikum/exampleTranslation": {
+    "text": "He is doing an internship at a bank.",
+    "source": "82573920"
+  },
+  "word/die Universität/meaning": {
+    "text": "the university",
+    "source": "db640cce"
+  },
+  "word/die Universität/exampleTranslation": {
+    "text": "She studies at the University of Tunis.",
+    "source": "0e0d84b5"
+  },
+  "word/das Gymnasium/meaning": {
+    "text": "the secondary school",
+    "source": "c3e6de02"
+  },
+  "word/das Gymnasium/exampleTranslation": {
+    "text": "My brother goes to secondary school.",
+    "source": "64c698a9"
+  },
+  "word/die Grundschule/meaning": {
+    "text": "the primary school",
+    "source": "fb9f9274"
+  },
+  "word/die Grundschule/exampleTranslation": {
+    "text": "The primary school is next to the church.",
+    "source": "1a3f1efe"
+  },
+  "word/früher/meaning": {
+    "text": "in the past, formerly",
+    "source": "2fa58da7"
+  },
+  "word/früher/exampleTranslation": {
+    "text": "We used to live in Sousse.",
+    "source": "24a05c21"
+  },
+  "word/damals/meaning": {
+    "text": "at that time, then",
+    "source": "064b4b39"
+  },
+  "word/damals/exampleTranslation": {
+    "text": "At that time I was ten years old.",
+    "source": "344348a4"
+  },
+  "word/die Vergangenheit/meaning": {
+    "text": "the past",
+    "source": "c52e7213"
+  },
+  "word/die Vergangenheit/exampleTranslation": {
+    "text": "That is in the past.",
+    "source": "a48946a5"
+  },
+  "word/die Zukunft/meaning": {
+    "text": "the future",
+    "source": "285c2726"
+  },
+  "word/die Zukunft/exampleTranslation": {
+    "text": "What are you planning for the future?",
+    "source": "9288fed7"
+  },
+  "word/die Erinnerung/meaning": {
+    "text": "the memory",
+    "source": "8843fb38"
+  },
+  "word/die Erinnerung/exampleTranslation": {
+    "text": "I have happy memories of school.",
+    "source": "814ccf3b"
+  },
+  "word/die Stelle/meaning": {
+    "text": "the job, the position",
+    "source": "8b80c516"
+  },
+  "word/die Stelle/exampleTranslation": {
+    "text": "I’m looking for a new job.",
+    "source": "cd0d66b3"
+  },
+  "word/das Ziel/meaning": {
+    "text": "the goal",
+    "source": "1d7456f2"
+  },
+  "word/das Ziel/exampleTranslation": {
+    "text": "My goal is the B1 certificate.",
+    "source": "165a321d"
+  },
+  "word/der Traum/meaning": {
+    "text": "the dream",
+    "source": "72b2b181"
+  },
+  "word/der Traum/exampleTranslation": {
+    "text": "My dream is to have my own café.",
+    "source": "667774ee"
+  },
+  "word/das Leben/meaning": {
+    "text": "the life",
+    "source": "2639f5db"
+  },
+  "word/das Leben/exampleTranslation": {
+    "text": "Life in the city is expensive.",
+    "source": "9fbb4be4"
   }
 }
