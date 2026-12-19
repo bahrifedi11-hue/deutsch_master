@@ -2,5 +2,485 @@
   "a1-18-weather/title": {
     "text": "La météo et les saisons",
     "source": "db1239ee"
+  },
+  "a1-18-weather/sections/0/title": {
+    "text": "La météo avec es",
+    "source": "f59f9fc1"
+  },
+  "a1-18-weather/sections/0/body": {
+    "text": "Pour parler du temps qu’il fait, on utilise [[es]] comme sujet. Comme le « il » de « il pleut », il ne remplace rien : [[Es regnet.]] (Il pleut.), [[Es schneit.]], [[Es ist kalt.]]\nOn n’oublie jamais [[es]] : [[Heute regnet es.]] (et pas [[Heute regnet.]])",
+    "source": "f6d79b56"
+  },
+  "a1-18-weather/sections/0/phrases/0/translation": {
+    "text": "Il pleut.",
+    "source": "3051ebec"
+  },
+  "a1-18-weather/sections/0/phrases/1/translation": {
+    "text": "Il neige.",
+    "source": "be548a14"
+  },
+  "a1-18-weather/sections/0/phrases/2/translation": {
+    "text": "Il y a du vent.",
+    "source": "9fef1abd"
+  },
+  "a1-18-weather/sections/0/phrases/3/translation": {
+    "text": "Il fait très chaud.",
+    "source": "cf575a3d"
+  },
+  "a1-18-weather/sections/1/title": {
+    "text": "Quel temps fait-il ?",
+    "source": "05f8e53e"
+  },
+  "a1-18-weather/sections/1/body": {
+    "text": "On demande : [[Wie ist das Wetter?]] et on répond : [[Es ist sonnig und warm.]]\nPour la température : [[Wie viel Grad sind es?]] – [[Es sind 25 Grad.]] (remarque le [[sind]] avec les nombres). Et sous zéro : [[minus fünf Grad]].",
+    "source": "2840ccef"
+  },
+  "a1-18-weather/sections/2/title": {
+    "text": "Un adjectif à partir d’un nom : -ig",
+    "source": "a9677063"
+  },
+  "a1-18-weather/sections/2/body": {
+    "text": "On forme beaucoup d’adjectifs pour la météo en ajoutant [[-ig]] au nom :",
+    "source": "0d2a6eba"
+  },
+  "a1-18-weather/sections/2/phrases/0/translation": {
+    "text": "le soleil → ensoleillé",
+    "source": "3e128a73"
+  },
+  "a1-18-weather/sections/2/phrases/1/translation": {
+    "text": "le vent → venteux",
+    "source": "d05cdaf5"
+  },
+  "a1-18-weather/sections/2/phrases/2/translation": {
+    "text": "le brouillard → brumeux",
+    "source": "5dd6c1de"
+  },
+  "a1-18-weather/sections/2/phrases/3/translation": {
+    "text": "la pluie → pluvieux (exception)",
+    "source": "aa42a1d6"
+  },
+  "a1-18-weather/sections/3/title": {
+    "text": "Les saisons",
+    "source": "5d2cb674"
+  },
+  "a1-18-weather/sections/3/body": {
+    "text": "Les saisons sont toutes au masculin, et on utilise [[im]] avec elles : [[im Frühling]], [[im Sommer]], [[im Herbst]], [[im Winter]].\n[[Im Herbst ist es oft windig.]]",
+    "source": "edb450fb"
+  },
+  "a1-18-weather/examples/0/translation": {
+    "text": "Aujourd’hui, le soleil brille.",
+    "source": "5277ff1d"
+  },
+  "a1-18-weather/examples/1/translation": {
+    "text": "Demain, il va pleuvoir toute la journée.",
+    "source": "d396a2dc"
+  },
+  "a1-18-weather/examples/2/translation": {
+    "text": "Il fait seulement trois degrés. J’ai froid !",
+    "source": "df4723f9"
+  },
+  "a1-18-weather/examples/3/translation": {
+    "text": "En été, ici, il fait chaud et sec.",
+    "source": "83d21b12"
+  },
+  "a1-18-weather/examples/4/translation": {
+    "text": "D’après la météo, il va y avoir un orage.",
+    "source": "d1ed2deb"
+  },
+  "a1-18-weather/examples/5/translation": {
+    "text": "Quelle saison préfères-tu ?",
+    "source": "8b56be78"
+  },
+  "a1-18-weather/exercises/0/explanation": {
+    "text": "Avec les verbes de météo, le sujet est toujours [[es]] : [[Heute regnet es.]]",
+    "source": "e098e071"
+  },
+  "a1-18-weather/exercises/0/translation": {
+    "text": "Aujourd’hui, il pleut.",
+    "source": "db1993e2"
+  },
+  "a1-18-weather/exercises/1/explanation": {
+    "text": "On ajoute [[-ig]] : [[Sonne → sonnig]].",
+    "source": "33edbb67"
+  },
+  "a1-18-weather/exercises/1/prompt": {
+    "text": "Quel est l’adjectif de [[die Sonne]] ?",
+    "source": "1fa74347"
+  },
+  "a1-18-weather/exercises/2/explanation": {
+    "text": "Avec un nombre de degrés, on dit [[Es sind … Grad]].",
+    "source": "3b812840"
+  },
+  "a1-18-weather/exercises/2/translation": {
+    "text": "Il fait 30 degrés.",
+    "source": "9f72f536"
+  },
+  "a1-18-weather/exercises/3/explanation": {
+    "text": "[[das Wetter]] = le temps (météo). [[Wie ist das Wetter?]]",
+    "source": "6d30c339"
+  },
+  "a1-18-weather/exercises/3/prompt": {
+    "text": "Que veut dire cette question ?",
+    "source": "7f2df9ba"
+  },
+  "a1-18-weather/exercises/3/answer": {
+    "text": "Quel temps fait-il à Hambourg ?",
+    "source": "240c66fa"
+  },
+  "a1-18-weather/exercises/3/distractors/0": {
+    "text": "Quelle heure est-il à Hambourg ?",
+    "source": "4b551284"
+  },
+  "a1-18-weather/exercises/3/distractors/1": {
+    "text": "Où est Hambourg ?",
+    "source": "60cbecae"
+  },
+  "a1-18-weather/exercises/4/explanation": {
+    "text": "D’abord [[Im Winter]], puis le verbe [[schneit]], puis [[es]].",
+    "source": "608b490c"
+  },
+  "a1-18-weather/exercises/4/translation": {
+    "text": "En hiver, il neige souvent.",
+    "source": "9977a8f0"
+  },
+  "a1-18-weather/quiz/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-18-weather/quiz/1/translation": {
+    "text": "Il y a du vent aujourd’hui. J’ai besoin d’un bonnet.",
+    "source": "f93714c7"
+  },
+  "a1-18-weather/quiz/2/translation": {
+    "text": "Combien de degrés fait-il ? – Dix degrés.",
+    "source": "0759d6fc"
+  },
+  "a1-18-weather/quiz/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-18-weather/quiz/3/answer": {
+    "text": "Le ciel est nuageux et il fait frais.",
+    "source": "be37caca"
+  },
+  "a1-18-weather/quiz/3/distractors/0": {
+    "text": "Il y a du soleil et il fait très chaud.",
+    "source": "63ddea93"
+  },
+  "a1-18-weather/quiz/3/distractors/1": {
+    "text": "Il pleut et il neige.",
+    "source": "34521649"
+  },
+  "a1-18-weather/quiz/4/translation": {
+    "text": "Il fait très chaud aujourd’hui.",
+    "source": "26d3d621"
+  },
+  "a1-18-weather/support/0/explanation": {
+    "text": "Les verbes de météo s’utilisent avec [[es]] : [[schneit es]].",
+    "source": "544c20d7"
+  },
+  "a1-18-weather/support/0/translation": {
+    "text": "En janvier, il neige à Berlin.",
+    "source": "765ecf1a"
+  },
+  "a1-18-weather/support/1/explanation": {
+    "text": "On n’enlève jamais [[es]] avec les verbes de météo.",
+    "source": "1f4348b8"
+  },
+  "a1-18-weather/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-18-weather/support/2/explanation": {
+    "text": "Après [[Hoffentlich]], on met le verbe [[regnet]], puis [[es]].",
+    "source": "edc8e5a9"
+  },
+  "a1-18-weather/support/2/translation": {
+    "text": "J’espère qu’il ne va pas pleuvoir demain.",
+    "source": "efff18bc"
+  },
+  "a1-18-weather/support/3/explanation": {
+    "text": "[[Es regnet.]] – le sujet est [[es]], et le verbe [[regnen]].",
+    "source": "e029bdf1"
+  },
+  "a1-18-weather/support/3/prompt": {
+    "text": "Écris : « il pleut »",
+    "source": "54c6521f"
+  },
+  "a1-18-weather/support/4/explanation": {
+    "text": "On décrit le temps avec [[Es ist …]]",
+    "source": "7cd48333"
+  },
+  "a1-18-weather/support/4/translation": {
+    "text": "Il fait froid aujourd’hui.",
+    "source": "ae115f77"
+  },
+  "a1-18-weather/support/5/explanation": {
+    "text": "[[Nebel]] + [[-ig]] = [[neblig]] (le [[e]] disparaît).",
+    "source": "12c282d1"
+  },
+  "a1-18-weather/support/5/prompt": {
+    "text": "Quel est l’adjectif de [[der Nebel]] ?",
+    "source": "e4c777eb"
+  },
+  "a1-18-weather/support/6/explanation": {
+    "text": "Après [[ist]], il faut un adjectif : [[sonnig]].",
+    "source": "b171fa10"
+  },
+  "a1-18-weather/support/6/translation": {
+    "text": "À la plage, il y a du soleil aujourd’hui.",
+    "source": "eace281f"
+  },
+  "a1-18-weather/support/7/prompt": {
+    "text": "De quel nom vient l’adjectif [[windig]] ?",
+    "source": "6a5f1d9d"
+  },
+  "a1-18-weather/support/8/prompt": {
+    "text": "Écris l’adjectif « venteux »",
+    "source": "516f9b5b"
+  },
+  "a1-18-weather/support/9/explanation": {
+    "text": "[[bewölkt]] (nuageux) vient de [[die Wolke]], mais avec une autre forme.",
+    "source": "6632fe57"
+  },
+  "a1-18-weather/support/9/prompt": {
+    "text": "Quel adjectif n’est pas formé avec [[-ig]] ?",
+    "source": "d0111629"
+  },
+  "a1-18-weather/support/10/explanation": {
+    "text": "[[Wie ist das Wetter?]] = Quel temps fait-il ?",
+    "source": "1eb5f98e"
+  },
+  "a1-18-weather/support/10/prompt": {
+    "text": "Comment demandes-tu le temps qu’il fait ?",
+    "source": "3ee08121"
+  },
+  "a1-18-weather/support/11/explanation": {
+    "text": "[[Grad]] ne change pas après un nombre : [[fünf Grad]].",
+    "source": "d0afcb95"
+  },
+  "a1-18-weather/support/11/translation": {
+    "text": "Il fait moins cinq degrés.",
+    "source": "9c5a6871"
+  },
+  "a1-18-weather/support/12/explanation": {
+    "text": "[[scheinen]] = briller, et [[warm]] = chaud (agréable).",
+    "source": "cb32ce81"
+  },
+  "a1-18-weather/support/12/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-18-weather/support/12/answer": {
+    "text": "Le soleil brille et il fait bon.",
+    "source": "cc9e929d"
+  },
+  "a1-18-weather/support/12/distractors/0": {
+    "text": "Il n’y a pas de soleil et il fait froid.",
+    "source": "6e94c75d"
+  },
+  "a1-18-weather/support/12/distractors/1": {
+    "text": "Il pleut et il fait bon.",
+    "source": "ef96de6a"
+  },
+  "a1-18-weather/support/13/explanation": {
+    "text": "Pour demander la température : [[Wie viel Grad sind es?]]",
+    "source": "60d1f24d"
+  },
+  "a1-18-weather/support/13/translation": {
+    "text": "Combien de degrés fait-il aujourd’hui ?",
+    "source": "091c0dee"
+  },
+  "a1-18-weather/support/14/explanation": {
+    "text": "[[Wie]], puis [[ist]], puis [[das Wetter]].",
+    "source": "d6497d81"
+  },
+  "a1-18-weather/support/14/translation": {
+    "text": "Quel temps fait-il à Tunis ?",
+    "source": "ba2d0450"
+  },
+  "word/das Wetter/meaning": {
+    "text": "le temps, la météo",
+    "source": "fb3af366"
+  },
+  "word/das Wetter/exampleTranslation": {
+    "text": "Quel temps fait-il aujourd’hui ?",
+    "source": "74d8b25c"
+  },
+  "word/der Regen/meaning": {
+    "text": "la pluie",
+    "source": "5aa74205"
+  },
+  "word/der Regen/exampleTranslation": {
+    "text": "Je n’aime pas la pluie.",
+    "source": "b2bd47b5"
+  },
+  "word/regnen/meaning": {
+    "text": "pleuvoir",
+    "source": "37fcac23"
+  },
+  "word/regnen/exampleTranslation": {
+    "text": "Il pleut depuis hier.",
+    "source": "884cdbe7"
+  },
+  "word/schneien/meaning": {
+    "text": "neiger",
+    "source": "28e49e6b"
+  },
+  "word/schneien/exampleTranslation": {
+    "text": "En janvier, il neige souvent.",
+    "source": "9e13a39b"
+  },
+  "word/der Wind/meaning": {
+    "text": "le vent",
+    "source": "97876d12"
+  },
+  "word/der Wind/exampleTranslation": {
+    "text": "Le vent est fort.",
+    "source": "15d4b218"
+  },
+  "word/windig/meaning": {
+    "text": "venteux",
+    "source": "3788f9ca"
+  },
+  "word/windig/exampleTranslation": {
+    "text": "Il y a du vent aujourd’hui.",
+    "source": "6a26de2b"
+  },
+  "word/sonnig/meaning": {
+    "text": "ensoleillé",
+    "source": "29f2dbbc"
+  },
+  "word/sonnig/exampleTranslation": {
+    "text": "Demain, il y aura du soleil.",
+    "source": "a664b3fe"
+  },
+  "word/bewölkt/meaning": {
+    "text": "nuageux",
+    "source": "9b90556e"
+  },
+  "word/bewölkt/exampleTranslation": {
+    "text": "Le ciel est nuageux.",
+    "source": "16a7e84a"
+  },
+  "word/das Gewitter/meaning": {
+    "text": "l’orage",
+    "source": "273ead1a"
+  },
+  "word/das Gewitter/exampleTranslation": {
+    "text": "Ce soir, il va y avoir un orage.",
+    "source": "3f3601ef"
+  },
+  "word/der Nebel/meaning": {
+    "text": "le brouillard",
+    "source": "829ddf9a"
+  },
+  "word/der Nebel/exampleTranslation": {
+    "text": "Le matin, il y a du brouillard.",
+    "source": "7ae84ffe"
+  },
+  "word/die Temperatur/meaning": {
+    "text": "la température",
+    "source": "f5c26e9d"
+  },
+  "word/die Temperatur/exampleTranslation": {
+    "text": "La température est basse.",
+    "source": "751c2d3f"
+  },
+  "word/der Grad/meaning": {
+    "text": "le degré",
+    "source": "f6295afc"
+  },
+  "word/der Grad/exampleTranslation": {
+    "text": "Il fait 25 degrés.",
+    "source": "9ed4936c"
+  },
+  "word/warm/meaning": {
+    "text": "chaud (agréable)",
+    "source": "f4aa7ec9"
+  },
+  "word/warm/exampleTranslation": {
+    "text": "En mai, il fait bon.",
+    "source": "1122f3ba"
+  },
+  "word/kalt/meaning": {
+    "text": "froid",
+    "source": "2f48777a"
+  },
+  "word/kalt/exampleTranslation": {
+    "text": "En hiver, il fait très froid.",
+    "source": "b4027fe8"
+  },
+  "word/heiß/meaning": {
+    "text": "très chaud",
+    "source": "e98ffc9a"
+  },
+  "word/heiß/exampleTranslation": {
+    "text": "En août, il fait très chaud.",
+    "source": "f1d41aae"
+  },
+  "word/kühl/meaning": {
+    "text": "frais",
+    "source": "fd518c02"
+  },
+  "word/kühl/exampleTranslation": {
+    "text": "La soirée est fraîche.",
+    "source": "910b774c"
+  },
+  "word/nass/meaning": {
+    "text": "mouillé",
+    "source": "0c0313b9"
+  },
+  "word/nass/exampleTranslation": {
+    "text": "Ma veste est mouillée.",
+    "source": "90294b33"
+  },
+  "word/trocken/meaning": {
+    "text": "sec",
+    "source": "8b86c960"
+  },
+  "word/trocken/exampleTranslation": {
+    "text": "L’été est sec.",
+    "source": "2666550a"
+  },
+  "word/die Jahreszeit/meaning": {
+    "text": "la saison",
+    "source": "77a8628b"
+  },
+  "word/die Jahreszeit/exampleTranslation": {
+    "text": "Quelle saison aimes-tu ?",
+    "source": "308556d3"
+  },
+  "word/scheinen/meaning": {
+    "text": "briller (le soleil)",
+    "source": "89f546de"
+  },
+  "word/scheinen/exampleTranslation": {
+    "text": "Le soleil brille.",
+    "source": "3d97f087"
+  },
+  "word/der Wetterbericht/meaning": {
+    "text": "le bulletin météo",
+    "source": "856c79f9"
+  },
+  "word/der Wetterbericht/exampleTranslation": {
+    "text": "Tu as entendu le bulletin météo ?",
+    "source": "40205041"
+  },
+  "word/das Klima/meaning": {
+    "text": "le climat",
+    "source": "9e9048c3"
+  },
+  "word/das Klima/exampleTranslation": {
+    "text": "Le climat est doux ici.",
+    "source": "870de4fc"
+  },
+  "word/frieren/meaning": {
+    "text": "avoir froid",
+    "source": "b28f295c"
+  },
+  "word/frieren/exampleTranslation": {
+    "text": "J’ai froid. Ferme la fenêtre !",
+    "source": "9bd4ef3b"
   }
 }

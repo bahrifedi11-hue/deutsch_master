@@ -2,5 +2,497 @@
   "a1-17-modal-verbs-2/title": {
     "text": "Les verbes de modalité (2) : müssen, dürfen, sollen",
     "source": "2a08c609"
+  },
+  "a1-17-modal-verbs-2/sections/0/title": {
+    "text": "müssen : devoir",
+    "source": "362aa757"
+  },
+  "a1-17-modal-verbs-2/sections/0/body": {
+    "text": "[[müssen]] exprime une obligation : [[Ich muss heute arbeiten.]]\nTrès important : [[nicht müssen]] veut dire « ne pas être obligé », et pas « être interdit » : [[Du musst nicht kommen.]] = Tu n’es pas obligé de venir.",
+    "source": "4fb3ebd1"
+  },
+  "a1-17-modal-verbs-2/sections/0/phrases/0/translation": {
+    "text": "je dois · tu dois · il doit",
+    "source": "e5d72299"
+  },
+  "a1-17-modal-verbs-2/sections/0/phrases/1/translation": {
+    "text": "nous devons · vous devez · ils doivent",
+    "source": "70477865"
+  },
+  "a1-17-modal-verbs-2/sections/1/title": {
+    "text": "dürfen : avoir le droit",
+    "source": "48a50d4a"
+  },
+  "a1-17-modal-verbs-2/sections/1/body": {
+    "text": "[[dürfen]] exprime la permission : [[Darf ich hier parken?]] = Est-ce que j’ai le droit de me garer ici ?\nEt [[nicht dürfen]] = c’est interdit : [[Hier darf man nicht rauchen.]]",
+    "source": "506c8ee7"
+  },
+  "a1-17-modal-verbs-2/sections/1/phrases/0/translation": {
+    "text": "j’ai le droit · tu as le droit · il a le droit",
+    "source": "86a86d9c"
+  },
+  "a1-17-modal-verbs-2/sections/1/phrases/1/translation": {
+    "text": "nous avons le droit · vous avez le droit · ils ont le droit",
+    "source": "9da4849d"
+  },
+  "a1-17-modal-verbs-2/sections/2/title": {
+    "text": "sollen : la demande de quelqu’un d’autre",
+    "source": "6214ce3b"
+  },
+  "a1-17-modal-verbs-2/sections/2/body": {
+    "text": "[[sollen]] exprime un conseil ou une consigne donnés par quelqu’un d’autre : [[Der Arzt sagt, ich soll viel trinken.]]\nDans une question, on demande l’avis de l’autre : [[Soll ich das Fenster aufmachen?]] (Tu veux que j’ouvre la fenêtre ?)",
+    "source": "05dc5f8a"
+  },
+  "a1-17-modal-verbs-2/sections/2/phrases/0/translation": {
+    "text": "je dois · tu dois · il doit (quelqu’un le demande)",
+    "source": "ca2eba3e"
+  },
+  "a1-17-modal-verbs-2/sections/2/phrases/1/translation": {
+    "text": "nous devons · vous devez · ils doivent",
+    "source": "a8a76c66"
+  },
+  "a1-17-modal-verbs-2/sections/3/title": {
+    "text": "man : « on »",
+    "source": "583903b9"
+  },
+  "a1-17-modal-verbs-2/sections/3/body": {
+    "text": "[[man]] veut dire « on » ou « les gens ». Il se conjugue comme [[er]] : [[Hier darf man parken.]] · [[Im Amt muss man warten.]]",
+    "source": "5dfd4c08"
+  },
+  "a1-17-modal-verbs-2/examples/0/translation": {
+    "text": "Dans l’administration, il faut souvent attendre longtemps.",
+    "source": "d4006528"
+  },
+  "a1-17-modal-verbs-2/examples/1/translation": {
+    "text": "Ici, il est interdit de se garer.",
+    "source": "eef1afc1"
+  },
+  "a1-17-modal-verbs-2/examples/2/translation": {
+    "text": "Tu dois signer le formulaire.",
+    "source": "ae2de65c"
+  },
+  "a1-17-modal-verbs-2/examples/3/translation": {
+    "text": "Tu n’es pas obligé d’attendre. Je viendrai seul.",
+    "source": "e6f1f2fb"
+  },
+  "a1-17-modal-verbs-2/examples/4/translation": {
+    "text": "La médecin dit que je dois rester au lit.",
+    "source": "df75d676"
+  },
+  "a1-17-modal-verbs-2/examples/5/translation": {
+    "text": "Est-ce que je peux vous demander quelque chose ?",
+    "source": "73c5c472"
+  },
+  "a1-17-modal-verbs-2/exercises/0/explanation": {
+    "text": "[[müssen]] avec [[ich]] : [[muss]], sans terminaison.",
+    "source": "8a8c0cef"
+  },
+  "a1-17-modal-verbs-2/exercises/0/translation": {
+    "text": "Demain, je dois me lever tôt.",
+    "source": "3e22ff2e"
+  },
+  "a1-17-modal-verbs-2/exercises/1/explanation": {
+    "text": "[[nicht müssen]] = ne pas être obligé. « Interdit » se dit [[nicht dürfen]].",
+    "source": "c8f41e17"
+  },
+  "a1-17-modal-verbs-2/exercises/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-17-modal-verbs-2/exercises/1/answer": {
+    "text": "Tu n’es pas obligé de cuisiner aujourd’hui.",
+    "source": "108e2c86"
+  },
+  "a1-17-modal-verbs-2/exercises/1/distractors/0": {
+    "text": "Tu n’as pas le droit de cuisiner aujourd’hui.",
+    "source": "3fcb1f29"
+  },
+  "a1-17-modal-verbs-2/exercises/1/distractors/1": {
+    "text": "Tu dois cuisiner aujourd’hui.",
+    "source": "3dd6bd6f"
+  },
+  "a1-17-modal-verbs-2/exercises/2/explanation": {
+    "text": "« Interdit » = [[nicht dürfen]]. Et [[man]] se conjugue comme [[er]] : [[darf]].",
+    "source": "6a307931"
+  },
+  "a1-17-modal-verbs-2/exercises/2/translation": {
+    "text": "Ici, il est interdit de fumer.",
+    "source": "3e932801"
+  },
+  "a1-17-modal-verbs-2/exercises/3/explanation": {
+    "text": "C’est le conseil de quelqu’un d’autre (le médecin) : [[sollen]] → [[ich soll]].",
+    "source": "8f67fcfb"
+  },
+  "a1-17-modal-verbs-2/exercises/3/translation": {
+    "text": "Le médecin dit que je dois beaucoup dormir.",
+    "source": "66c95a5d"
+  },
+  "a1-17-modal-verbs-2/exercises/4/explanation": {
+    "text": "Pour demander la permission : [[Darf ich …]], avec l’infinitif [[parken]] à la fin.",
+    "source": "4e9e8302"
+  },
+  "a1-17-modal-verbs-2/exercises/4/translation": {
+    "text": "J’ai le droit de me garer ici ?",
+    "source": "27c6f56f"
+  },
+  "a1-17-modal-verbs-2/quiz/0/translation": {
+    "text": "Nous devons remplir le formulaire.",
+    "source": "fcf4623c"
+  },
+  "a1-17-modal-verbs-2/quiz/1/prompt": {
+    "text": "Tu n’es pas obligé de venir samedi. Quelle phrase est correcte ?",
+    "source": "35a9f072"
+  },
+  "a1-17-modal-verbs-2/quiz/2/prompt": {
+    "text": "À la porte du musée, un panneau interdit les photos. Que veut-il dire ?",
+    "source": "d7303df7"
+  },
+  "a1-17-modal-verbs-2/quiz/3/translation": {
+    "text": "Ma mère dit que je dois ranger ma chambre.",
+    "source": "d3cebc85"
+  },
+  "a1-17-modal-verbs-2/quiz/4/translation": {
+    "text": "Au cinéma, il faut rester silencieux.",
+    "source": "71a21de3"
+  },
+  "a1-17-modal-verbs-2/support/0/explanation": {
+    "text": "[[müssen]] avec [[du]] : [[musst]].",
+    "source": "dae234ca"
+  },
+  "a1-17-modal-verbs-2/support/0/translation": {
+    "text": "Tu dois travailler aujourd’hui ?",
+    "source": "c00eeb50"
+  },
+  "a1-17-modal-verbs-2/support/1/explanation": {
+    "text": "[[nicht müssen]] = ne pas être obligé.",
+    "source": "7e37f773"
+  },
+  "a1-17-modal-verbs-2/support/1/prompt": {
+    "text": "Que veut dire [[Sie müssen nicht warten.]] ?",
+    "source": "b02a669a"
+  },
+  "a1-17-modal-verbs-2/support/1/answer": {
+    "text": "Vous n’êtes pas obligé d’attendre.",
+    "source": "8675c2fd"
+  },
+  "a1-17-modal-verbs-2/support/1/distractors/0": {
+    "text": "Vous n’avez pas le droit d’attendre.",
+    "source": "f8826f1c"
+  },
+  "a1-17-modal-verbs-2/support/1/distractors/1": {
+    "text": "Vous devez attendre.",
+    "source": "b932512e"
+  },
+  "a1-17-modal-verbs-2/support/2/explanation": {
+    "text": "[[müssen]] en deuxième position, et [[bezahlen]] à la fin.",
+    "source": "52bc6317"
+  },
+  "a1-17-modal-verbs-2/support/2/translation": {
+    "text": "Nous devons payer les frais.",
+    "source": "d4b2d94e"
+  },
+  "a1-17-modal-verbs-2/support/3/explanation": {
+    "text": "[[er muss]], sans terminaison.",
+    "source": "07c4c642"
+  },
+  "a1-17-modal-verbs-2/support/3/prompt": {
+    "text": "Écris [[müssen]] avec [[er]]",
+    "source": "5715edd3"
+  },
+  "a1-17-modal-verbs-2/support/4/explanation": {
+    "text": "Les enfants, c’est un pluriel ([[sie]]) : [[dürfen]].",
+    "source": "89728c1e"
+  },
+  "a1-17-modal-verbs-2/support/4/translation": {
+    "text": "Les enfants n’ont pas le droit de jouer ici.",
+    "source": "7f762d88"
+  },
+  "a1-17-modal-verbs-2/support/5/explanation": {
+    "text": "[[dürfen]] = avoir le droit.",
+    "source": "dc34266b"
+  },
+  "a1-17-modal-verbs-2/support/5/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-17-modal-verbs-2/support/5/answer": {
+    "text": "Vous avez le droit de vous garer ici.",
+    "source": "e6a71838"
+  },
+  "a1-17-modal-verbs-2/support/5/distractors/0": {
+    "text": "Vous devez vous garer ici.",
+    "source": "40556243"
+  },
+  "a1-17-modal-verbs-2/support/5/distractors/1": {
+    "text": "Vous n’êtes pas obligé de vous garer ici.",
+    "source": "cd82394e"
+  },
+  "a1-17-modal-verbs-2/support/6/explanation": {
+    "text": "On demande la permission avec [[Darf ich …?]]",
+    "source": "ac2a100d"
+  },
+  "a1-17-modal-verbs-2/support/6/translation": {
+    "text": "Je peux ouvrir la fenêtre ? – Oui, je t’en prie.",
+    "source": "d015024e"
+  },
+  "a1-17-modal-verbs-2/support/7/explanation": {
+    "text": "[[du darfst]] : la voyelle est [[a]] au singulier.",
+    "source": "ab408a13"
+  },
+  "a1-17-modal-verbs-2/support/7/prompt": {
+    "text": "Écris [[dürfen]] avec [[du]]",
+    "source": "69de93e6"
+  },
+  "a1-17-modal-verbs-2/support/8/explanation": {
+    "text": "C’est une consigne de la professeure : [[wir sollen]].",
+    "source": "65da248c"
+  },
+  "a1-17-modal-verbs-2/support/8/translation": {
+    "text": "La professeure dit que nous devons faire l’exercice.",
+    "source": "e96f0571"
+  },
+  "a1-17-modal-verbs-2/support/9/explanation": {
+    "text": "Pour demander ce que l’autre souhaite, on dit [[Soll ich …?]]",
+    "source": "93f25ce0"
+  },
+  "a1-17-modal-verbs-2/support/9/prompt": {
+    "text": "Tu demandes à ton ami : tu veux que j’apporte du pain ?",
+    "source": "9f32144f"
+  },
+  "a1-17-modal-verbs-2/support/10/explanation": {
+    "text": "[[du sollst]], car c’est le médecin qui le demande.",
+    "source": "dcc6a1f5"
+  },
+  "a1-17-modal-verbs-2/support/10/translation": {
+    "text": "Le médecin dit que tu dois prendre les comprimés.",
+    "source": "9f47b9e6"
+  },
+  "a1-17-modal-verbs-2/support/11/explanation": {
+    "text": "[[man]] se conjugue comme [[er]] : [[man kann]].",
+    "source": "0742be19"
+  },
+  "a1-17-modal-verbs-2/support/11/translation": {
+    "text": "Ici, on peut bien manger.",
+    "source": "66934251"
+  },
+  "a1-17-modal-verbs-2/support/12/explanation": {
+    "text": "[[man]] est un pronom général (« on »), et pas [[der Mann]] (l’homme).",
+    "source": "96dd3fd1"
+  },
+  "a1-17-modal-verbs-2/support/12/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-17-modal-verbs-2/support/12/answer": {
+    "text": "On n’a pas le droit de manger au musée.",
+    "source": "801da712"
+  },
+  "a1-17-modal-verbs-2/support/12/distractors/0": {
+    "text": "L’homme ne mange pas au musée.",
+    "source": "d96f205c"
+  },
+  "a1-17-modal-verbs-2/support/12/distractors/1": {
+    "text": "On n’est pas obligé de manger au musée.",
+    "source": "d72f0d87"
+  },
+  "a1-17-modal-verbs-2/support/13/explanation": {
+    "text": "[[man]] s’écrit avec une minuscule et un seul [[n]].",
+    "source": "603ca908"
+  },
+  "a1-17-modal-verbs-2/support/13/translation": {
+    "text": "Dans l’administration, il faut prendre un numéro.",
+    "source": "013527f1"
+  },
+  "a1-17-modal-verbs-2/support/14/explanation": {
+    "text": "[[man]] pour une question générale : [[Wie schreibt man das?]]",
+    "source": "c55de55e"
+  },
+  "a1-17-modal-verbs-2/support/14/prompt": {
+    "text": "Complète : [[Wie schreibt ___ das?]] (Comment ça s’écrit ?)",
+    "source": "bc456a91"
+  },
+  "word/müssen/meaning": {
+    "text": "devoir (obligation)",
+    "source": "15dae2ae"
+  },
+  "word/müssen/exampleTranslation": {
+    "text": "Je dois travailler aujourd’hui.",
+    "source": "28867f63"
+  },
+  "word/dürfen/meaning": {
+    "text": "avoir le droit de",
+    "source": "ad2e99df"
+  },
+  "word/dürfen/exampleTranslation": {
+    "text": "Je peux m’asseoir ici ?",
+    "source": "1bd71857"
+  },
+  "word/sollen/meaning": {
+    "text": "devoir (conseil, consigne)",
+    "source": "34075a43"
+  },
+  "word/sollen/exampleTranslation": {
+    "text": "Tu dois boire plus d’eau.",
+    "source": "d3e58462"
+  },
+  "word/man/meaning": {
+    "text": "on",
+    "source": "7b238f66"
+  },
+  "word/man/exampleTranslation": {
+    "text": "On n’a pas le droit de se garer ici.",
+    "source": "5066ed5d"
+  },
+  "word/das Amt/meaning": {
+    "text": "le bureau, le service public",
+    "source": "d6f88b80"
+  },
+  "word/das Amt/exampleTranslation": {
+    "text": "Je dois aller dans un service public.",
+    "source": "16b4d252"
+  },
+  "word/die Behörde/meaning": {
+    "text": "l’administration",
+    "source": "e88b657a"
+  },
+  "word/die Behörde/exampleTranslation": {
+    "text": "L’administration est fermée le vendredi.",
+    "source": "4219d2b9"
+  },
+  "word/rauchen/meaning": {
+    "text": "fumer",
+    "source": "08221c9c"
+  },
+  "word/rauchen/exampleTranslation": {
+    "text": "Ici, il est interdit de fumer.",
+    "source": "3e932801"
+  },
+  "word/parken/meaning": {
+    "text": "se garer",
+    "source": "609c7d19"
+  },
+  "word/parken/exampleTranslation": {
+    "text": "Où est-ce que je peux me garer ?",
+    "source": "ff2f5721"
+  },
+  "word/erlaubt/meaning": {
+    "text": "autorisé",
+    "source": "da18e052"
+  },
+  "word/erlaubt/exampleTranslation": {
+    "text": "Les photos sont autorisées.",
+    "source": "91af85be"
+  },
+  "word/verboten/meaning": {
+    "text": "interdit",
+    "source": "679914c8"
+  },
+  "word/verboten/exampleTranslation": {
+    "text": "Il est interdit de fumer.",
+    "source": "4bfd75b5"
+  },
+  "word/die Regel/meaning": {
+    "text": "la règle",
+    "source": "5b0a2d9a"
+  },
+  "word/die Regel/exampleTranslation": {
+    "text": "C’est une règle importante.",
+    "source": "780d50e9"
+  },
+  "word/das Schild/meaning": {
+    "text": "le panneau",
+    "source": "c049d12a"
+  },
+  "word/das Schild/exampleTranslation": {
+    "text": "Qu’est-ce qui est écrit sur le panneau ?",
+    "source": "87f54366"
+  },
+  "word/der Eingang/meaning": {
+    "text": "l’entrée",
+    "source": "e6ea86c5"
+  },
+  "word/der Eingang/exampleTranslation": {
+    "text": "L’entrée est à gauche.",
+    "source": "230c0331"
+  },
+  "word/der Ausgang/meaning": {
+    "text": "la sortie",
+    "source": "a6df044e"
+  },
+  "word/der Ausgang/exampleTranslation": {
+    "text": "Où est la sortie ?",
+    "source": "44a4c0f2"
+  },
+  "word/die Öffnungszeiten/meaning": {
+    "text": "les horaires d’ouverture",
+    "source": "64a816fe"
+  },
+  "word/die Öffnungszeiten/exampleTranslation": {
+    "text": "Quels sont les horaires d’ouverture ?",
+    "source": "9b4d2d46"
+  },
+  "word/geöffnet/meaning": {
+    "text": "ouvert",
+    "source": "81e86d4d"
+  },
+  "word/geöffnet/exampleTranslation": {
+    "text": "La banque est ouverte jusqu’à quatre heures.",
+    "source": "d4720c85"
+  },
+  "word/geschlossen/meaning": {
+    "text": "fermé",
+    "source": "138757bf"
+  },
+  "word/geschlossen/exampleTranslation": {
+    "text": "Le dimanche, le bureau est fermé.",
+    "source": "797ae784"
+  },
+  "word/die Ruhe/meaning": {
+    "text": "le calme, le silence",
+    "source": "e6c89a1a"
+  },
+  "word/die Ruhe/exampleTranslation": {
+    "text": "Silence, s’il vous plaît !",
+    "source": "e729585d"
+  },
+  "word/die Wartezeit/meaning": {
+    "text": "le temps d’attente",
+    "source": "80f85381"
+  },
+  "word/die Wartezeit/exampleTranslation": {
+    "text": "Le temps d’attente est d’une heure.",
+    "source": "7ac0d9c3"
+  },
+  "word/der Schalter/meaning": {
+    "text": "le guichet",
+    "source": "52c2fe8c"
+  },
+  "word/der Schalter/exampleTranslation": {
+    "text": "Allez au guichet trois, s’il vous plaît.",
+    "source": "cb5ed3ea"
+  },
+  "word/die Gebühr/meaning": {
+    "text": "les frais",
+    "source": "3e755268"
+  },
+  "word/die Gebühr/exampleTranslation": {
+    "text": "Les frais sont de vingt euros.",
+    "source": "7a2b743c"
+  },
+  "word/beantragen/meaning": {
+    "text": "faire une demande de",
+    "source": "d69ae861"
+  },
+  "word/beantragen/exampleTranslation": {
+    "text": "Je voudrais faire une demande de passeport.",
+    "source": "90064684"
+  },
+  "word/der Antrag/meaning": {
+    "text": "la demande (officielle)",
+    "source": "de37a254"
+  },
+  "word/der Antrag/exampleTranslation": {
+    "text": "La demande est prête.",
+    "source": "69ee20de"
   }
 }
