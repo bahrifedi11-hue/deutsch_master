@@ -2,5 +2,441 @@
   "a1-34-perfect-sein/title": {
     "text": "Le parfait (3) : avec sein",
     "source": "1ed9c3c2"
+  },
+  "a1-34-perfect-sein/sections/0/title": {
+    "text": "Quand utiliser sein et non haben ?",
+    "source": "57fb0057"
+  },
+  "a1-34-perfect-sein/sections/0/body": {
+    "text": "On utilise [[sein]] avec :\n1. les verbes de déplacement d’un lieu à un autre : [[Ich bin nach Hause gegangen.]]\n2. les verbes de changement d’état : [[Das Kind ist gewachsen.]]\n3. et aussi : [[bleiben]], [[passieren]] et [[werden]].\nTous les autres verbes prennent [[haben]].",
+    "source": "91699c10"
+  },
+  "a1-34-perfect-sein/sections/0/phrases/0/translation": {
+    "text": "je suis allé(e)",
+    "source": "cfdfac13"
+  },
+  "a1-34-perfect-sein/sections/0/phrases/1/translation": {
+    "text": "tu es allé(e) (en véhicule)",
+    "source": "b78fbd51"
+  },
+  "a1-34-perfect-sein/sections/0/phrases/2/translation": {
+    "text": "il est venu",
+    "source": "c0e1c54f"
+  },
+  "a1-34-perfect-sein/sections/0/phrases/3/translation": {
+    "text": "nous avons pris l’avion",
+    "source": "cfd9b6bc"
+  },
+  "a1-34-perfect-sein/sections/1/title": {
+    "text": "Des verbes importants",
+    "source": "48506aae"
+  },
+  "a1-34-perfect-sein/sections/1/body": {
+    "text": "Apprends le participe passé avec [[ist]] :",
+    "source": "cc03c1b1"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/0/translation": {
+    "text": "aller (à pied)",
+    "source": "1d7a2781"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/1/translation": {
+    "text": "aller (en véhicule)",
+    "source": "a1165944"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/2/translation": {
+    "text": "venir",
+    "source": "c0e1c54f"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/3/translation": {
+    "text": "voler, aller en avion",
+    "source": "6b30e18e"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/4/translation": {
+    "text": "se lever",
+    "source": "8ed27d5c"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/5/translation": {
+    "text": "déménager",
+    "source": "586b50bf"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/6/translation": {
+    "text": "rester",
+    "source": "54f63019"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/7/translation": {
+    "text": "se passer, arriver",
+    "source": "cbbecd52"
+  },
+  "a1-34-perfect-sein/sections/1/phrases/8/translation": {
+    "text": "devenir",
+    "source": "08cb91d4"
+  },
+  "a1-34-perfect-sein/sections/2/body": {
+    "text": "La naissance se dit avec [[sein]] : [[Ich bin 2001 in Sfax geboren.]] [[Wann bist du geboren?]]",
+    "source": "bf33859d"
+  },
+  "a1-34-perfect-sein/examples/0/translation": {
+    "text": "Qu’est-ce qui s’est passé ? – Un homme est tombé de vélo.",
+    "source": "722e4050"
+  },
+  "a1-34-perfect-sein/examples/1/translation": {
+    "text": "L’ambulance est venue tout de suite.",
+    "source": "6345d5c3"
+  },
+  "a1-34-perfect-sein/examples/2/translation": {
+    "text": "Aujourd’hui, je me suis levé à six heures.",
+    "source": "d228fd2c"
+  },
+  "a1-34-perfect-sein/examples/3/translation": {
+    "text": "L’année dernière, nous avons déménagé à Berlin.",
+    "source": "ca8028fd"
+  },
+  "a1-34-perfect-sein/examples/4/translation": {
+    "text": "Elle est tombée malade et elle est restée à la maison.",
+    "source": "6f8135b1"
+  },
+  "a1-34-perfect-sein/examples/5/translation": {
+    "text": "Où es-tu né ?",
+    "source": "1fd64ab2"
+  },
+  "a1-34-perfect-sein/exercises/0/explanation": {
+    "text": "[[gehen]] est un déplacement d’un lieu à un autre : [[sein]].",
+    "source": "1e1bb085"
+  },
+  "a1-34-perfect-sein/exercises/0/translation": {
+    "text": "Je suis rentré à la maison.",
+    "source": "7144a1d8"
+  },
+  "a1-34-perfect-sein/exercises/1/explanation": {
+    "text": "[[fliegen]] est un déplacement : [[sind … geflogen]].",
+    "source": "71fc8a5b"
+  },
+  "a1-34-perfect-sein/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-34-perfect-sein/exercises/2/explanation": {
+    "text": "[[passieren]] s’utilise avec [[sein]] : [[ist passiert]].",
+    "source": "2625a9ea"
+  },
+  "a1-34-perfect-sein/exercises/2/translation": {
+    "text": "Qu’est-ce qui s’est passé ?",
+    "source": "ea9efbdf"
+  },
+  "a1-34-perfect-sein/exercises/3/prompt": {
+    "text": "Complète : [[Er ist um sieben Uhr ___.]] (il s’est levé, aufstehen)",
+    "source": "a068e21b"
+  },
+  "a1-34-perfect-sein/exercises/4/explanation": {
+    "text": "La naissance : [[bin … geboren]].",
+    "source": "10c10555"
+  },
+  "a1-34-perfect-sein/exercises/4/translation": {
+    "text": "Je suis né à Tunis.",
+    "source": "2f5ce5d6"
+  },
+  "a1-34-perfect-sein/quiz/0/translation": {
+    "text": "Le voleur s’est vite enfui.",
+    "source": "7103eaea"
+  },
+  "a1-34-perfect-sein/quiz/1/translation": {
+    "text": "Les pompiers ont sauvé la famille.",
+    "source": "9752bd95"
+  },
+  "a1-34-perfect-sein/quiz/2/prompt": {
+    "text": "Quel est le participe passé de [[bleiben]] ?",
+    "source": "4b141c4c"
+  },
+  "a1-34-perfect-sein/quiz/3/translation": {
+    "text": "L’avion a atterri à quatorze heures.",
+    "source": "600e296d"
+  },
+  "a1-34-perfect-sein/quiz/4/translation": {
+    "text": "Quand es-tu né ?",
+    "source": "b3059fdb"
+  },
+  "a1-34-perfect-sein/support/0/explanation": {
+    "text": "[[fahren]] est un déplacement : [[wir sind]].",
+    "source": "d4603450"
+  },
+  "a1-34-perfect-sein/support/0/translation": {
+    "text": "Nous y sommes allés en train.",
+    "source": "eed04b44"
+  },
+  "a1-34-perfect-sein/support/1/explanation": {
+    "text": "[[sehen]] n’est pas un déplacement : [[haben]].",
+    "source": "c961c602"
+  },
+  "a1-34-perfect-sein/support/1/translation": {
+    "text": "J’ai vu un accident.",
+    "source": "079cef79"
+  },
+  "a1-34-perfect-sein/support/2/explanation": {
+    "text": "[[kommen]] est un déplacement : [[ist gekommen]].",
+    "source": "e38bf31e"
+  },
+  "a1-34-perfect-sein/support/2/prompt": {
+    "text": "Quel verbe prend [[sein]] au parfait ?",
+    "source": "146d5557"
+  },
+  "a1-34-perfect-sein/support/3/explanation": {
+    "text": "[[werden]] est un changement d’état : [[ist geworden]].",
+    "source": "7260f9ea"
+  },
+  "a1-34-perfect-sein/support/3/translation": {
+    "text": "Elle est tombée malade.",
+    "source": "a3968f5d"
+  },
+  "a1-34-perfect-sein/support/4/explanation": {
+    "text": "[[ist]] en deuxième position, et [[gekommen]] à la fin.",
+    "source": "96df8b6c"
+  },
+  "a1-34-perfect-sein/support/4/translation": {
+    "text": "L’ambulance est vite arrivée.",
+    "source": "fdc5de3a"
+  },
+  "a1-34-perfect-sein/support/5/prompt": {
+    "text": "Quel est le participe passé de [[gehen]] ?",
+    "source": "61b8ec4a"
+  },
+  "a1-34-perfect-sein/support/6/explanation": {
+    "text": "[[stürzen]] est régulier : [[gestürzt]].",
+    "source": "cccd3b37"
+  },
+  "a1-34-perfect-sein/support/6/translation": {
+    "text": "Il est tombé de vélo.",
+    "source": "1242a7df"
+  },
+  "a1-34-perfect-sein/support/7/prompt": {
+    "text": "Écris le participe passé de [[kommen]]",
+    "source": "f0bb43bf"
+  },
+  "a1-34-perfect-sein/support/8/explanation": {
+    "text": "Verbe à particule : [[um-ge-zogen]].",
+    "source": "f0567845"
+  },
+  "a1-34-perfect-sein/support/8/translation": {
+    "text": "Nous avons déménagé l’année dernière.",
+    "source": "88721127"
+  },
+  "a1-34-perfect-sein/support/9/explanation": {
+    "text": "Les verbes en [[-ieren]] n’ont pas de [[ge-]] : [[passiert]].",
+    "source": "9752a375"
+  },
+  "a1-34-perfect-sein/support/9/prompt": {
+    "text": "Quel est le participe passé de [[passieren]] ?",
+    "source": "30a1c271"
+  },
+  "a1-34-perfect-sein/support/10/explanation": {
+    "text": "La naissance se dit avec [[sein]] : [[ist geboren]].",
+    "source": "2e717e7a"
+  },
+  "a1-34-perfect-sein/support/10/translation": {
+    "text": "Ma sœur est née en 2010.",
+    "source": "fe8780da"
+  },
+  "a1-34-perfect-sein/support/11/prompt": {
+    "text": "Comment demandes-tu à ton ami où il est né ?",
+    "source": "5352295e"
+  },
+  "a1-34-perfect-sein/support/12/translation": {
+    "text": "Nous sommes nés en Algérie.",
+    "source": "0a8e68d3"
+  },
+  "a1-34-perfect-sein/support/13/prompt": {
+    "text": "Complète : [[Ich ___ 1999 geboren.]]",
+    "source": "b6b5357a"
+  },
+  "a1-34-perfect-sein/support/14/explanation": {
+    "text": "Au pluriel : [[sind … geboren]].",
+    "source": "4e4650ea"
+  },
+  "a1-34-perfect-sein/support/14/translation": {
+    "text": "Quand vos enfants sont-ils nés ?",
+    "source": "3b7edfa7"
+  },
+  "word/fliegen/meaning": {
+    "text": "voler, aller en avion",
+    "source": "bc5f9b9e"
+  },
+  "word/fliegen/exampleTranslation": {
+    "text": "Nous sommes allés à Tunis en avion.",
+    "source": "df1e139d"
+  },
+  "word/bleiben/meaning": {
+    "text": "rester",
+    "source": "258a2cc3"
+  },
+  "word/bleiben/exampleTranslation": {
+    "text": "Je suis resté à la maison.",
+    "source": "7f0f1781"
+  },
+  "word/passieren/meaning": {
+    "text": "se passer, arriver",
+    "source": "51f2f895"
+  },
+  "word/passieren/exampleTranslation": {
+    "text": "Qu’est-ce qui s’est passé ?",
+    "source": "ea9efbdf"
+  },
+  "word/steigen/meaning": {
+    "text": "monter",
+    "source": "d0582ef7"
+  },
+  "word/steigen/exampleTranslation": {
+    "text": "Il est monté sur la montagne.",
+    "source": "346e3bf9"
+  },
+  "word/springen/meaning": {
+    "text": "sauter",
+    "source": "f90ce6a1"
+  },
+  "word/springen/exampleTranslation": {
+    "text": "Le chien a sauté dans l’eau.",
+    "source": "bb537a7a"
+  },
+  "word/sterben/meaning": {
+    "text": "mourir",
+    "source": "0a940f9f"
+  },
+  "word/sterben/exampleTranslation": {
+    "text": "Son chat est mort l’année dernière.",
+    "source": "9851b5e8"
+  },
+  "word/geboren/meaning": {
+    "text": "né",
+    "source": "a393c7e7"
+  },
+  "word/geboren/exampleTranslation": {
+    "text": "Je suis né en 2001 à Sfax.",
+    "source": "1099e5a1"
+  },
+  "word/wachsen/meaning": {
+    "text": "grandir, pousser",
+    "source": "51ae184d"
+  },
+  "word/wachsen/exampleTranslation": {
+    "text": "L’enfant a vite grandi.",
+    "source": "9c526fe8"
+  },
+  "word/landen/meaning": {
+    "text": "atterrir",
+    "source": "7558defc"
+  },
+  "word/landen/exampleTranslation": {
+    "text": "L’avion a atterri à l’heure.",
+    "source": "613d990b"
+  },
+  "word/starten/meaning": {
+    "text": "décoller, démarrer",
+    "source": "d00ca50d"
+  },
+  "word/starten/exampleTranslation": {
+    "text": "L’avion décolle à dix heures.",
+    "source": "ed5581df"
+  },
+  "word/der Flughafen/meaning": {
+    "text": "l’aéroport",
+    "source": "856ebe28"
+  },
+  "word/der Flughafen/exampleTranslation": {
+    "text": "Je t’emmène à l’aéroport.",
+    "source": "414419d0"
+  },
+  "word/der Unfall/meaning": {
+    "text": "l’accident",
+    "source": "ffa90e2b"
+  },
+  "word/der Unfall/exampleTranslation": {
+    "text": "Il y avait un accident dans la rue.",
+    "source": "b2445051"
+  },
+  "word/der Krankenwagen/meaning": {
+    "text": "l’ambulance",
+    "source": "38d88b78"
+  },
+  "word/der Krankenwagen/exampleTranslation": {
+    "text": "L’ambulance est vite arrivée.",
+    "source": "fdc5de3a"
+  },
+  "word/die Feuerwehr/meaning": {
+    "text": "les pompiers",
+    "source": "1bcbad87"
+  },
+  "word/die Feuerwehr/exampleTranslation": {
+    "text": "Les pompiers ont éteint le feu.",
+    "source": "8ba74800"
+  },
+  "word/der Notruf/meaning": {
+    "text": "le numéro d’urgence",
+    "source": "8caf3ce1"
+  },
+  "word/der Notruf/exampleTranslation": {
+    "text": "Le numéro d’urgence est le 112.",
+    "source": "7a2843d1"
+  },
+  "word/der Dieb/meaning": {
+    "text": "le voleur",
+    "source": "4eb9b4a1"
+  },
+  "word/der Dieb/exampleTranslation": {
+    "text": "Le voleur s’est enfui.",
+    "source": "7ed81a14"
+  },
+  "word/retten/meaning": {
+    "text": "sauver",
+    "source": "389c51e2"
+  },
+  "word/retten/exampleTranslation": {
+    "text": "L’homme a sauvé l’enfant.",
+    "source": "e04e52e4"
+  },
+  "word/plötzlich/meaning": {
+    "text": "soudain, tout à coup",
+    "source": "f9143d71"
+  },
+  "word/plötzlich/exampleTranslation": {
+    "text": "Tout à coup, la lumière s’est éteinte.",
+    "source": "eff6dbad"
+  },
+  "word/die Verletzung/meaning": {
+    "text": "la blessure",
+    "source": "feeba21b"
+  },
+  "word/die Verletzung/exampleTranslation": {
+    "text": "La blessure n’est pas grave.",
+    "source": "1f1c56d2"
+  },
+  "word/rennen/meaning": {
+    "text": "courir",
+    "source": "5b6e6863"
+  },
+  "word/rennen/exampleTranslation": {
+    "text": "Elle a couru jusqu’au bus.",
+    "source": "af02c0b2"
+  },
+  "word/stürzen/meaning": {
+    "text": "tomber, faire une chute",
+    "source": "b5c8b5ed"
+  },
+  "word/stürzen/exampleTranslation": {
+    "text": "Il est tombé de vélo.",
+    "source": "1242a7df"
+  },
+  "word/verletzt/meaning": {
+    "text": "blessé",
+    "source": "42d81799"
+  },
+  "word/verletzt/exampleTranslation": {
+    "text": "Heureusement, personne n’est blessé.",
+    "source": "e05bf232"
+  },
+  "word/der Zeuge/meaning": {
+    "text": "le témoin",
+    "source": "86444a3d"
+  },
+  "word/der Zeuge/exampleTranslation": {
+    "text": "Le témoin parle avec la police.",
+    "source": "257c89bd"
   }
 }

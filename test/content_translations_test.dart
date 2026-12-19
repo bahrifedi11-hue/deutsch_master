@@ -168,6 +168,9 @@ void main() {
       'a1-30-celebrations',
       'a1-31-travel',
       'a1-32-perfect-regular',
+      'a1-33-perfect-irregular',
+      'a1-34-perfect-sein',
+      'a1-35-past-sein-haben',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

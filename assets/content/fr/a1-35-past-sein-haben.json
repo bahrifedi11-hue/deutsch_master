@@ -2,5 +2,445 @@
   "a1-35-past-sein-haben/title": {
     "text": "Le passé : war et hatte",
     "source": "53b1103c"
+  },
+  "a1-35-past-sein-haben/sections/0/title": {
+    "text": "sein au passé : war",
+    "source": "76763b35"
+  },
+  "a1-35-past-sein-haben/sections/0/body": {
+    "text": "Avec [[sein]], on utilise en général le [[Präteritum]] et non le [[Perfekt]] :\n[[Gestern war ich müde.]] est plus simple que [[Gestern bin ich müde gewesen.]]",
+    "source": "b43f4630"
+  },
+  "a1-35-past-sein-haben/sections/0/phrases/0/translation": {
+    "text": "j’étais · tu étais · il / elle était",
+    "source": "ec75f8a1"
+  },
+  "a1-35-past-sein-haben/sections/0/phrases/1/translation": {
+    "text": "nous étions · vous étiez · ils / elles étaient",
+    "source": "97af5388"
+  },
+  "a1-35-past-sein-haben/sections/1/title": {
+    "text": "haben au passé : hatte",
+    "source": "ec6eabce"
+  },
+  "a1-35-past-sein-haben/sections/1/body": {
+    "text": "C’est pareil avec [[haben]] : [[Früher hatte ich keinen Computer.]]",
+    "source": "4d14405e"
+  },
+  "a1-35-past-sein-haben/sections/1/phrases/0/translation": {
+    "text": "j’avais · tu avais · il / elle avait",
+    "source": "cfe3e8bf"
+  },
+  "a1-35-past-sein-haben/sections/1/phrases/1/translation": {
+    "text": "nous avions · vous aviez · ils / elles avaient",
+    "source": "aab07df2"
+  },
+  "a1-35-past-sein-haben/sections/2/title": {
+    "text": "seit et vor",
+    "source": "33af362e"
+  },
+  "a1-35-past-sein-haben/sections/2/body": {
+    "text": "[[seit]] : quelque chose a commencé dans le passé et continue maintenant. Le verbe est au présent : [[Ich wohne seit zwei Jahren hier.]]\n[[vor]] : quelque chose est fini, dans le passé : [[Vor drei Jahren war ich in Wien.]]",
+    "source": "35094822"
+  },
+  "a1-35-past-sein-haben/sections/3/title": {
+    "text": "Le CV",
+    "source": "f96e6b32"
+  },
+  "a1-35-past-sein-haben/sections/3/body": {
+    "text": "Des phrases pour raconter ta vie :",
+    "source": "7a2ffd64"
+  },
+  "a1-35-past-sein-haben/sections/3/phrases/0/translation": {
+    "text": "Enfant, j’étais très calme.",
+    "source": "5bf1ec8f"
+  },
+  "a1-35-past-sein-haben/sections/3/phrases/1/translation": {
+    "text": "De 2008 à 2014, j’étais à l’école primaire.",
+    "source": "b5a553ca"
+  },
+  "a1-35-past-sein-haben/sections/3/phrases/2/translation": {
+    "text": "J’ai terminé mes études en 2023.",
+    "source": "4a88f427"
+  },
+  "a1-35-past-sein-haben/sections/3/phrases/3/translation": {
+    "text": "J’ai deux ans d’expérience comme vendeur.",
+    "source": "2896ef25"
+  },
+  "a1-35-past-sein-haben/examples/0/translation": {
+    "text": "Où étais-tu hier ?",
+    "source": "faf2770c"
+  },
+  "a1-35-past-sein-haben/examples/1/translation": {
+    "text": "Nous n’avions pas le temps.",
+    "source": "1f4ab457"
+  },
+  "a1-35-past-sein-haben/examples/2/translation": {
+    "text": "À cette époque, mes parents étaient encore jeunes.",
+    "source": "b21ebd55"
+  },
+  "a1-35-past-sein-haben/examples/3/translation": {
+    "text": "Vous avez passé de belles vacances ?",
+    "source": "2aecc57b"
+  },
+  "a1-35-past-sein-haben/examples/4/translation": {
+    "text": "J’apprends l’allemand depuis six mois.",
+    "source": "45abb0a9"
+  },
+  "a1-35-past-sein-haben/examples/5/translation": {
+    "text": "Il y a un an, je n’avais pas encore de travail.",
+    "source": "d888e721"
+  },
+  "a1-35-past-sein-haben/exercises/0/explanation": {
+    "text": "[[sein]] au passé avec [[ich]] : [[war]].",
+    "source": "130846ba"
+  },
+  "a1-35-past-sein-haben/exercises/0/translation": {
+    "text": "Hier, j’étais malade.",
+    "source": "0f7bc14d"
+  },
+  "a1-35-past-sein-haben/exercises/1/explanation": {
+    "text": "[[haben]] au passé avec [[wir]] : [[hatten]].",
+    "source": "37185ab7"
+  },
+  "a1-35-past-sein-haben/exercises/1/translation": {
+    "text": "Avant, nous avions un chien.",
+    "source": "1bb87652"
+  },
+  "a1-35-past-sein-haben/exercises/2/explanation": {
+    "text": "[[du warst]] (comme au présent : [[-st]]).",
+    "source": "bd4cd67b"
+  },
+  "a1-35-past-sein-haben/exercises/2/prompt": {
+    "text": "Quelle forme est correcte avec [[du]] ?",
+    "source": "75e0b118"
+  },
+  "a1-35-past-sein-haben/exercises/3/explanation": {
+    "text": "Cela continue encore maintenant : [[seit]] + le présent.",
+    "source": "9fa055ac"
+  },
+  "a1-35-past-sein-haben/exercises/3/prompt": {
+    "text": "Tu habites ici depuis trois ans, et c’est encore vrai. Que dis-tu ?",
+    "source": "bda29372"
+  },
+  "a1-35-past-sein-haben/exercises/4/explanation": {
+    "text": "Après [[Als Kind]], le verbe [[hatte]] est en deuxième position.",
+    "source": "3f33ec30"
+  },
+  "a1-35-past-sein-haben/exercises/4/translation": {
+    "text": "Enfant, j’avais beaucoup de rêves.",
+    "source": "4c0d1819"
+  },
+  "a1-35-past-sein-haben/quiz/0/translation": {
+    "text": "Où étiez-vous ce week-end ?",
+    "source": "2fb498d5"
+  },
+  "a1-35-past-sein-haben/quiz/1/translation": {
+    "text": "Mes grands-parents étaient très pauvres.",
+    "source": "a48a9e7f"
+  },
+  "a1-35-past-sein-haben/quiz/2/translation": {
+    "text": "Tu avais le temps hier ?",
+    "source": "3e98ee30"
+  },
+  "a1-35-past-sein-haben/quiz/3/translation": {
+    "text": "À cette époque, elle n’avait pas de travail.",
+    "source": "273fa006"
+  },
+  "a1-35-past-sein-haben/quiz/4/translation": {
+    "text": "J’apprends l’allemand depuis un an.",
+    "source": "bd58e1e0"
+  },
+  "a1-35-past-sein-haben/support/0/explanation": {
+    "text": "[[das Wetter]] est au singulier : [[war]].",
+    "source": "8f9c9296"
+  },
+  "a1-35-past-sein-haben/support/0/translation": {
+    "text": "Hier, il faisait beau.",
+    "source": "bc6d9303"
+  },
+  "a1-35-past-sein-haben/support/1/prompt": {
+    "text": "Quelle est la bonne forme avec [[wir]] ?",
+    "source": "d5aa52b8"
+  },
+  "a1-35-past-sein-haben/support/2/prompt": {
+    "text": "Complète : [[Wo ___ du gestern?]] (tu étais)",
+    "source": "4f462b8b"
+  },
+  "a1-35-past-sein-haben/support/3/explanation": {
+    "text": "[[Damals]], puis [[war]], puis [[ich]].",
+    "source": "e2840719"
+  },
+  "a1-35-past-sein-haben/support/3/translation": {
+    "text": "À cette époque, j’avais douze ans.",
+    "source": "b28653b2"
+  },
+  "a1-35-past-sein-haben/support/4/explanation": {
+    "text": "Avec [[Sie]] : [[waren]].",
+    "source": "7379a728"
+  },
+  "a1-35-past-sein-haben/support/4/translation": {
+    "text": "Monsieur Klein, où étiez-vous en vacances ?",
+    "source": "266f4bec"
+  },
+  "a1-35-past-sein-haben/support/5/translation": {
+    "text": "Vous avez eu beaucoup de chance !",
+    "source": "579efec2"
+  },
+  "a1-35-past-sein-haben/support/6/explanation": {
+    "text": "Le verbe en deuxième position, et [[er hatte]].",
+    "source": "6882ae34"
+  },
+  "a1-35-past-sein-haben/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-35-past-sein-haben/support/7/prompt": {
+    "text": "Complète : [[Ich ___ gestern Kopfschmerzen.]] (j’avais)",
+    "source": "e7e80b3e"
+  },
+  "a1-35-past-sein-haben/support/8/translation": {
+    "text": "Nous n’avions pas le temps.",
+    "source": "1f4ab457"
+  },
+  "a1-35-past-sein-haben/support/9/prompt": {
+    "text": "Quelle est la bonne forme avec [[du]] ?",
+    "source": "039f331b"
+  },
+  "a1-35-past-sein-haben/support/10/explanation": {
+    "text": "C’est fini, dans le passé : [[vor]].",
+    "source": "0db7d887"
+  },
+  "a1-35-past-sein-haben/support/10/translation": {
+    "text": "Il y a deux ans, j’étais à Berlin.",
+    "source": "dfc92d93"
+  },
+  "a1-35-past-sein-haben/support/11/explanation": {
+    "text": "[[seit]] = depuis, et le travail continue.",
+    "source": "8706a5e9"
+  },
+  "a1-35-past-sein-haben/support/11/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-35-past-sein-haben/support/11/answer": {
+    "text": "Elle travaille ici depuis mai (et encore maintenant).",
+    "source": "276f6687"
+  },
+  "a1-35-past-sein-haben/support/11/distractors/0": {
+    "text": "Elle a travaillé ici seulement en mai.",
+    "source": "7100f0ab"
+  },
+  "a1-35-past-sein-haben/support/11/distractors/1": {
+    "text": "Elle va travailler ici en mai.",
+    "source": "910b31c4"
+  },
+  "a1-35-past-sein-haben/support/12/explanation": {
+    "text": "Cela continue : [[seit]].",
+    "source": "0c82ecc2"
+  },
+  "a1-35-past-sein-haben/support/12/translation": {
+    "text": "Nous habitons à Graz depuis 2020.",
+    "source": "96e7a39f"
+  },
+  "a1-35-past-sein-haben/support/13/explanation": {
+    "text": "[[Vor drei Tagen]], puis le verbe [[hatte]].",
+    "source": "59324316"
+  },
+  "a1-35-past-sein-haben/support/13/translation": {
+    "text": "Il y a trois jours, c’était mon anniversaire.",
+    "source": "400ed7b7"
+  },
+  "a1-35-past-sein-haben/support/14/explanation": {
+    "text": "[[seit]] + le début d’une chose qui continue.",
+    "source": "906484de"
+  },
+  "a1-35-past-sein-haben/support/14/prompt": {
+    "text": "Complète : [[Ich lerne ___ März Deutsch.]] (depuis)",
+    "source": "2da5210c"
+  },
+  "word/war/meaning": {
+    "text": "était (sein au passé)",
+    "source": "ebd0184c"
+  },
+  "word/war/exampleTranslation": {
+    "text": "Enfant, j’étais souvent malade.",
+    "source": "f0411dd2"
+  },
+  "word/hatte/meaning": {
+    "text": "avait (haben au passé)",
+    "source": "05e93134"
+  },
+  "word/hatte/exampleTranslation": {
+    "text": "Avant, je n’avais pas d’ordinateur.",
+    "source": "9f595da7"
+  },
+  "word/der Lebenslauf/meaning": {
+    "text": "le CV",
+    "source": "b92c9e12"
+  },
+  "word/der Lebenslauf/exampleTranslation": {
+    "text": "Envoyez-nous votre CV.",
+    "source": "c0f8f2e2"
+  },
+  "word/die Kindheit/meaning": {
+    "text": "l’enfance",
+    "source": "d070a385"
+  },
+  "word/die Kindheit/exampleTranslation": {
+    "text": "Mon enfance était belle.",
+    "source": "aef6edea"
+  },
+  "word/die Jugend/meaning": {
+    "text": "la jeunesse",
+    "source": "55763b53"
+  },
+  "word/die Jugend/exampleTranslation": {
+    "text": "Dans ma jeunesse, j’ai fait beaucoup de sport.",
+    "source": "aebf9a75"
+  },
+  "word/das Studium/meaning": {
+    "text": "les études (à l’université)",
+    "source": "e85178a0"
+  },
+  "word/das Studium/exampleTranslation": {
+    "text": "Les études durent cinq ans.",
+    "source": "959d2757"
+  },
+  "word/der Abschluss/meaning": {
+    "text": "le diplôme",
+    "source": "2e71c94f"
+  },
+  "word/der Abschluss/exampleTranslation": {
+    "text": "Elle a un diplôme en informatique.",
+    "source": "67bea559"
+  },
+  "word/das Zeugnis/meaning": {
+    "text": "le bulletin, le certificat",
+    "source": "27dfb80f"
+  },
+  "word/das Zeugnis/exampleTranslation": {
+    "text": "Mon bulletin était très bon.",
+    "source": "191311d1"
+  },
+  "word/die Erfahrung/meaning": {
+    "text": "l’expérience",
+    "source": "01853173"
+  },
+  "word/die Erfahrung/exampleTranslation": {
+    "text": "J’ai trois ans d’expérience.",
+    "source": "021ecfd7"
+  },
+  "word/die Bewerbung/meaning": {
+    "text": "la candidature",
+    "source": "1d03a6eb"
+  },
+  "word/die Bewerbung/exampleTranslation": {
+    "text": "J’écris une candidature.",
+    "source": "57092ff4"
+  },
+  "word/das Praktikum/meaning": {
+    "text": "le stage",
+    "source": "1bbe30cb"
+  },
+  "word/das Praktikum/exampleTranslation": {
+    "text": "Il fait un stage dans une banque.",
+    "source": "82573920"
+  },
+  "word/die Universität/meaning": {
+    "text": "l’université",
+    "source": "db640cce"
+  },
+  "word/die Universität/exampleTranslation": {
+    "text": "Elle étudie à l’université de Tunis.",
+    "source": "0e0d84b5"
+  },
+  "word/das Gymnasium/meaning": {
+    "text": "le lycée",
+    "source": "c3e6de02"
+  },
+  "word/das Gymnasium/exampleTranslation": {
+    "text": "Mon frère va au lycée.",
+    "source": "64c698a9"
+  },
+  "word/die Grundschule/meaning": {
+    "text": "l’école primaire",
+    "source": "fb9f9274"
+  },
+  "word/die Grundschule/exampleTranslation": {
+    "text": "L’école primaire est à côté de l’église.",
+    "source": "1a3f1efe"
+  },
+  "word/früher/meaning": {
+    "text": "avant, autrefois",
+    "source": "2fa58da7"
+  },
+  "word/früher/exampleTranslation": {
+    "text": "Avant, nous habitions à Sousse.",
+    "source": "24a05c21"
+  },
+  "word/damals/meaning": {
+    "text": "à cette époque",
+    "source": "064b4b39"
+  },
+  "word/damals/exampleTranslation": {
+    "text": "À cette époque, j’avais dix ans.",
+    "source": "344348a4"
+  },
+  "word/die Vergangenheit/meaning": {
+    "text": "le passé",
+    "source": "c52e7213"
+  },
+  "word/die Vergangenheit/exampleTranslation": {
+    "text": "C’est du passé.",
+    "source": "a48946a5"
+  },
+  "word/die Zukunft/meaning": {
+    "text": "l’avenir",
+    "source": "285c2726"
+  },
+  "word/die Zukunft/exampleTranslation": {
+    "text": "Qu’est-ce que tu prévois pour l’avenir ?",
+    "source": "9288fed7"
+  },
+  "word/die Erinnerung/meaning": {
+    "text": "le souvenir",
+    "source": "8843fb38"
+  },
+  "word/die Erinnerung/exampleTranslation": {
+    "text": "J’ai de beaux souvenirs de l’école.",
+    "source": "814ccf3b"
+  },
+  "word/die Stelle/meaning": {
+    "text": "l’emploi, le poste",
+    "source": "8b80c516"
+  },
+  "word/die Stelle/exampleTranslation": {
+    "text": "Je cherche un nouvel emploi.",
+    "source": "cd0d66b3"
+  },
+  "word/das Ziel/meaning": {
+    "text": "le but, l’objectif",
+    "source": "1d7456f2"
+  },
+  "word/das Ziel/exampleTranslation": {
+    "text": "Mon but est le certificat B1.",
+    "source": "165a321d"
+  },
+  "word/der Traum/meaning": {
+    "text": "le rêve",
+    "source": "72b2b181"
+  },
+  "word/der Traum/exampleTranslation": {
+    "text": "Mon rêve, c’est d’avoir mon propre café.",
+    "source": "667774ee"
+  },
+  "word/das Leben/meaning": {
+    "text": "la vie",
+    "source": "2639f5db"
+  },
+  "word/das Leben/exampleTranslation": {
+    "text": "La vie en ville est chère.",
+    "source": "9fbb4be4"
   }
 }

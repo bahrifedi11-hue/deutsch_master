@@ -2,5 +2,437 @@
   "a1-33-perfect-irregular/title": {
     "text": "Le parfait (2) : les verbes irréguliers",
     "source": "a2c4d1bb"
+  },
+  "a1-33-perfect-irregular/sections/0/body": {
+    "text": "Le participe passé des verbes irréguliers se termine par [[-en]], et la voyelle change souvent. Il n’y a pas de règle : apprends-le avec le verbe.",
+    "source": "ac20a852"
+  },
+  "a1-33-perfect-irregular/sections/0/phrases/0/translation": {
+    "text": "manger → mangé",
+    "source": "477d4039"
+  },
+  "a1-33-perfect-irregular/sections/0/phrases/1/translation": {
+    "text": "boire → bu",
+    "source": "9aa30606"
+  },
+  "a1-33-perfect-irregular/sections/0/phrases/2/translation": {
+    "text": "voir → vu",
+    "source": "10341fb9"
+  },
+  "a1-33-perfect-irregular/sections/0/phrases/3/translation": {
+    "text": "lire → lu",
+    "source": "16bbc8e4"
+  },
+  "a1-33-perfect-irregular/sections/0/phrases/4/translation": {
+    "text": "écrire → écrit",
+    "source": "12dbffbf"
+  },
+  "a1-33-perfect-irregular/sections/0/phrases/5/translation": {
+    "text": "parler → parlé",
+    "source": "5fdd71e6"
+  },
+  "a1-33-perfect-irregular/sections/0/phrases/6/translation": {
+    "text": "prendre → pris",
+    "source": "b391d88e"
+  },
+  "a1-33-perfect-irregular/sections/0/phrases/7/translation": {
+    "text": "rencontrer → rencontré",
+    "source": "66b52c8e"
+  },
+  "a1-33-perfect-irregular/sections/1/title": {
+    "text": "Quand ? Les mots du passé",
+    "source": "653b2f5c"
+  },
+  "a1-33-perfect-irregular/sections/1/body": {
+    "text": "[[gestern]] (hier), [[letzte Woche]] (la semaine dernière), [[letztes Jahr]] (l’année dernière), [[vor zwei Tagen]] (il y a deux jours), [[neulich]] (récemment).\nSi la phrase commence par un de ces mots, [[haben]] vient juste après : [[Gestern habe ich einen Film gesehen.]]",
+    "source": "143741c5"
+  },
+  "a1-33-perfect-irregular/examples/0/translation": {
+    "text": "Le week-end, nous avons fait une excursion.",
+    "source": "c01c124f"
+  },
+  "a1-33-perfect-irregular/examples/1/translation": {
+    "text": "Au zoo, les enfants ont vu beaucoup d’animaux.",
+    "source": "144bf62f"
+  },
+  "a1-33-perfect-irregular/examples/2/translation": {
+    "text": "Nous avons mangé au bord de la rivière et bu du thé.",
+    "source": "c76b6d68"
+  },
+  "a1-33-perfect-irregular/examples/3/translation": {
+    "text": "La semaine dernière, j’ai lu un livre.",
+    "source": "efc6446a"
+  },
+  "a1-33-perfect-irregular/examples/4/translation": {
+    "text": "Récemment, j’ai rencontré ma professeure.",
+    "source": "347fadcf"
+  },
+  "a1-33-perfect-irregular/examples/5/translation": {
+    "text": "Tu lui as écrit un message ?",
+    "source": "22fc2c3b"
+  },
+  "a1-33-perfect-irregular/exercises/0/explanation": {
+    "text": "[[essen]] est irrégulier : [[gegessen]].",
+    "source": "f943a67d"
+  },
+  "a1-33-perfect-irregular/exercises/0/prompt": {
+    "text": "Quel est le participe passé de [[essen]] ?",
+    "source": "aa8ea59b"
+  },
+  "a1-33-perfect-irregular/exercises/1/translation": {
+    "text": "Dans la forêt, nous avons vu beaucoup d’oiseaux.",
+    "source": "adeb65c2"
+  },
+  "a1-33-perfect-irregular/exercises/2/explanation": {
+    "text": "Après [[Gestern]] en première position, on met [[habe]], puis [[ich]].",
+    "source": "c2df084d"
+  },
+  "a1-33-perfect-irregular/exercises/2/translation": {
+    "text": "Hier, j’ai bu du thé.",
+    "source": "9bfdb82c"
+  },
+  "a1-33-perfect-irregular/exercises/3/prompt": {
+    "text": "Écris le participe passé de [[schreiben]]",
+    "source": "d411c05b"
+  },
+  "a1-33-perfect-irregular/exercises/4/explanation": {
+    "text": "Le moment d’abord, puis [[habe]], puis [[ich]], et [[getroffen]] à la fin.",
+    "source": "2f4575c5"
+  },
+  "a1-33-perfect-irregular/exercises/4/translation": {
+    "text": "La semaine dernière, j’ai rencontré Lina.",
+    "source": "311c573e"
+  },
+  "a1-33-perfect-irregular/quiz/0/prompt": {
+    "text": "Quel est le participe passé de [[nehmen]] ?",
+    "source": "36b4586c"
+  },
+  "a1-33-perfect-irregular/quiz/1/translation": {
+    "text": "Tu as déjà lu l’histoire ?",
+    "source": "30c45433"
+  },
+  "a1-33-perfect-irregular/quiz/2/translation": {
+    "text": "Il a parlé avec le chef.",
+    "source": "87b00f78"
+  },
+  "a1-33-perfect-irregular/quiz/3/translation": {
+    "text": "Il y a deux jours, nous avons fait un pique-nique.",
+    "source": "099bc8cc"
+  },
+  "a1-33-perfect-irregular/quiz/4/prompt": {
+    "text": "Que veut dire [[letztes Jahr]] ?",
+    "source": "8b76dbe9"
+  },
+  "a1-33-perfect-irregular/quiz/4/answer": {
+    "text": "l’année dernière",
+    "source": "ae75843d"
+  },
+  "a1-33-perfect-irregular/quiz/4/distractors/0": {
+    "text": "l’année prochaine",
+    "source": "024ab97e"
+  },
+  "a1-33-perfect-irregular/quiz/4/distractors/1": {
+    "text": "le dernier jour de l’année",
+    "source": "45e31228"
+  },
+  "a1-33-perfect-irregular/support/0/translation": {
+    "text": "Les enfants ont bu du jus.",
+    "source": "5f762378"
+  },
+  "a1-33-perfect-irregular/support/1/prompt": {
+    "text": "Quel est le participe passé de [[treffen]] ?",
+    "source": "3eddcd47"
+  },
+  "a1-33-perfect-irregular/support/2/prompt": {
+    "text": "Écris le participe passé de [[sehen]]",
+    "source": "0d451b0b"
+  },
+  "a1-33-perfect-irregular/support/3/translation": {
+    "text": "Elle a pris un morceau de gâteau.",
+    "source": "869b4781"
+  },
+  "a1-33-perfect-irregular/support/4/explanation": {
+    "text": "[[gegessen]] est à la fin.",
+    "source": "5711d502"
+  },
+  "a1-33-perfect-irregular/support/4/translation": {
+    "text": "Nous avons mangé à la ferme.",
+    "source": "88a420ff"
+  },
+  "a1-33-perfect-irregular/support/5/explanation": {
+    "text": "[[machen]] est régulier : [[gemacht]]. Les autres sont irréguliers.",
+    "source": "2e951c91"
+  },
+  "a1-33-perfect-irregular/support/5/prompt": {
+    "text": "Quel participe passé se termine par [[-t]] et non par [[-en]] ?",
+    "source": "2f5f87db"
+  },
+  "a1-33-perfect-irregular/support/6/prompt": {
+    "text": "Écris le participe passé de [[lesen]]",
+    "source": "b920dd9f"
+  },
+  "a1-33-perfect-irregular/support/7/translation": {
+    "text": "Je t’ai écrit un e-mail.",
+    "source": "f3f0060a"
+  },
+  "a1-33-perfect-irregular/support/8/explanation": {
+    "text": "Après le moment, le verbe est en deuxième position : [[habe ich]].",
+    "source": "fd22f26e"
+  },
+  "a1-33-perfect-irregular/support/8/translation": {
+    "text": "L’année dernière, j’ai lu beaucoup de livres.",
+    "source": "58e18f27"
+  },
+  "a1-33-perfect-irregular/support/9/explanation": {
+    "text": "Le moment, puis [[hat]], puis le sujet, et le participe passé à la fin.",
+    "source": "e8f75f40"
+  },
+  "a1-33-perfect-irregular/support/9/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-33-perfect-irregular/support/10/explanation": {
+    "text": "[[vor]] + une durée = il y a.",
+    "source": "c0b0a2eb"
+  },
+  "a1-33-perfect-irregular/support/10/prompt": {
+    "text": "Que veut dire [[vor zwei Tagen]] ?",
+    "source": "98e38ba8"
+  },
+  "a1-33-perfect-irregular/support/10/answer": {
+    "text": "il y a deux jours",
+    "source": "a655e859"
+  },
+  "a1-33-perfect-irregular/support/10/distractors/0": {
+    "text": "dans deux jours",
+    "source": "a0973695"
+  },
+  "a1-33-perfect-irregular/support/10/distractors/1": {
+    "text": "depuis deux jours",
+    "source": "5072f218"
+  },
+  "a1-33-perfect-irregular/support/11/explanation": {
+    "text": "[[Neulich]] d’abord, puis [[haben]].",
+    "source": "d90ccb2c"
+  },
+  "a1-33-perfect-irregular/support/11/translation": {
+    "text": "Récemment, nous avons fait une excursion.",
+    "source": "3376611a"
+  },
+  "a1-33-perfect-irregular/support/12/prompt": {
+    "text": "Complète : [[___ Woche habe ich Oma besucht.]] (la semaine dernière)",
+    "source": "be19c18c"
+  },
+  "a1-33-perfect-irregular/support/13/explanation": {
+    "text": "Le passé : [[Gestern]].",
+    "source": "6c1eafd1"
+  },
+  "a1-33-perfect-irregular/support/13/translation": {
+    "text": "Hier, j’ai vu un cheval.",
+    "source": "287e17e5"
+  },
+  "a1-33-perfect-irregular/support/14/explanation": {
+    "text": "[[neulich]] = il y a peu de temps.",
+    "source": "61f94fc0"
+  },
+  "a1-33-perfect-irregular/support/14/prompt": {
+    "text": "Que veut dire [[neulich]] ?",
+    "source": "a81fd443"
+  },
+  "a1-33-perfect-irregular/support/14/answer": {
+    "text": "récemment",
+    "source": "41149a3d"
+  },
+  "a1-33-perfect-irregular/support/14/distractors/0": {
+    "text": "toujours",
+    "source": "d8394014"
+  },
+  "a1-33-perfect-irregular/support/14/distractors/1": {
+    "text": "demain",
+    "source": "6b083a63"
+  },
+  "word/erleben/meaning": {
+    "text": "vivre (une expérience)",
+    "source": "965707b7"
+  },
+  "word/erleben/exampleTranslation": {
+    "text": "Nous avons vécu beaucoup de choses.",
+    "source": "ca8d79c4"
+  },
+  "word/das Erlebnis/meaning": {
+    "text": "l’expérience vécue",
+    "source": "15ccf8e3"
+  },
+  "word/das Erlebnis/exampleTranslation": {
+    "text": "C’était une belle expérience.",
+    "source": "598efc66"
+  },
+  "word/die Geschichte/meaning": {
+    "text": "l’histoire",
+    "source": "c656ffd0"
+  },
+  "word/die Geschichte/exampleTranslation": {
+    "text": "Papi raconte une histoire.",
+    "source": "16e909c9"
+  },
+  "word/der Ausflug/meaning": {
+    "text": "l’excursion",
+    "source": "76e553af"
+  },
+  "word/der Ausflug/exampleTranslation": {
+    "text": "Dimanche, nous faisons une excursion.",
+    "source": "b6f08aff"
+  },
+  "word/das Picknick/meaning": {
+    "text": "le pique-nique",
+    "source": "88eb344c"
+  },
+  "word/das Picknick/exampleTranslation": {
+    "text": "Nous avons fait un pique-nique dans le parc.",
+    "source": "5f93dc92"
+  },
+  "word/der Zoo/meaning": {
+    "text": "le zoo",
+    "source": "d6b1e954"
+  },
+  "word/der Zoo/exampleTranslation": {
+    "text": "Les enfants adorent le zoo.",
+    "source": "0deeb508"
+  },
+  "word/das Tier/meaning": {
+    "text": "l’animal",
+    "source": "ebb8f56a"
+  },
+  "word/das Tier/exampleTranslation": {
+    "text": "Quel animal aimes-tu ?",
+    "source": "840757fa"
+  },
+  "word/der Vogel/meaning": {
+    "text": "l’oiseau",
+    "source": "dbb3e7c8"
+  },
+  "word/der Vogel/exampleTranslation": {
+    "text": "L’oiseau chante.",
+    "source": "c61bcf85"
+  },
+  "word/das Pferd/meaning": {
+    "text": "le cheval",
+    "source": "ef69a787"
+  },
+  "word/das Pferd/exampleTranslation": {
+    "text": "Elle aime monter à cheval.",
+    "source": "e7882d94"
+  },
+  "word/die Kuh/meaning": {
+    "text": "la vache",
+    "source": "34b97dea"
+  },
+  "word/die Kuh/exampleTranslation": {
+    "text": "La vache donne du lait.",
+    "source": "a0012ccc"
+  },
+  "word/der Bauernhof/meaning": {
+    "text": "la ferme",
+    "source": "595ecf7e"
+  },
+  "word/der Bauernhof/exampleTranslation": {
+    "text": "Mon oncle a une ferme.",
+    "source": "08866227"
+  },
+  "word/der Wald/meaning": {
+    "text": "la forêt",
+    "source": "9acad691"
+  },
+  "word/der Wald/exampleTranslation": {
+    "text": "La forêt est verte et calme.",
+    "source": "b7271c88"
+  },
+  "word/der Fluss/meaning": {
+    "text": "la rivière, le fleuve",
+    "source": "8dd27bc9"
+  },
+  "word/der Fluss/exampleTranslation": {
+    "text": "La rivière est large.",
+    "source": "a6197870"
+  },
+  "word/das Feld/meaning": {
+    "text": "le champ",
+    "source": "a8f15ad0"
+  },
+  "word/das Feld/exampleTranslation": {
+    "text": "Du blé pousse dans le champ.",
+    "source": "7af1b978"
+  },
+  "word/die Natur/meaning": {
+    "text": "la nature",
+    "source": "e39a4143"
+  },
+  "word/die Natur/exampleTranslation": {
+    "text": "J’aime être dans la nature.",
+    "source": "9a86f619"
+  },
+  "word/neulich/meaning": {
+    "text": "récemment",
+    "source": "41149a3d"
+  },
+  "word/neulich/exampleTranslation": {
+    "text": "Récemment, j’ai rencontré Sara.",
+    "source": "6201879e"
+  },
+  "word/vorher/meaning": {
+    "text": "avant (cela)",
+    "source": "74dec4b0"
+  },
+  "word/vorher/exampleTranslation": {
+    "text": "Avant, nous avons mangé.",
+    "source": "f2fc2cd4"
+  },
+  "word/die Wanderung/meaning": {
+    "text": "la randonnée",
+    "source": "43610ba2"
+  },
+  "word/die Wanderung/exampleTranslation": {
+    "text": "La randonnée a duré quatre heures.",
+    "source": "cbff686b"
+  },
+  "word/die Insel/meaning": {
+    "text": "l’île",
+    "source": "daacb6e4"
+  },
+  "word/die Insel/exampleTranslation": {
+    "text": "Djerba est une île.",
+    "source": "1da0f134"
+  },
+  "word/vor zwei Tagen/meaning": {
+    "text": "il y a deux jours",
+    "source": "a655e859"
+  },
+  "word/vor zwei Tagen/exampleTranslation": {
+    "text": "Je l’ai vu il y a deux jours.",
+    "source": "2a16951a"
+  },
+  "word/das Abenteuer/meaning": {
+    "text": "l’aventure",
+    "source": "8457a036"
+  },
+  "word/das Abenteuer/exampleTranslation": {
+    "text": "Le voyage était une aventure.",
+    "source": "72ae4322"
+  },
+  "word/die Aussicht/meaning": {
+    "text": "la vue (d’en haut)",
+    "source": "3c50bf11"
+  },
+  "word/die Aussicht/exampleTranslation": {
+    "text": "De la montagne, on a une vue magnifique.",
+    "source": "f8c918a4"
+  },
+  "word/wunderbar/meaning": {
+    "text": "merveilleux",
+    "source": "3498ec52"
+  },
+  "word/wunderbar/exampleTranslation": {
+    "text": "Le temps était merveilleux.",
+    "source": "6e3f201a"
   }
 }
