@@ -2,5 +2,477 @@
   "a1-12-possessives/title": {
     "text": "Les possessifs et les informations personnelles",
     "source": "a8ba062e"
+  },
+  "a1-12-possessives/sections/0/title": {
+    "text": "À chaque pronom son possessif",
+    "source": "bb62869a"
+  },
+  "a1-12-possessives/sections/0/body": {
+    "text": "Comme en français, le possessif se place devant le nom. Voici un possessif pour chaque pronom :",
+    "source": "9bf4d4bc"
+  },
+  "a1-12-possessives/sections/0/phrases/0/translation": {
+    "text": "mon passeport",
+    "source": "c5427f50"
+  },
+  "a1-12-possessives/sections/0/phrases/1/translation": {
+    "text": "ton passeport",
+    "source": "ce428d7b"
+  },
+  "a1-12-possessives/sections/0/phrases/2/translation": {
+    "text": "son passeport (à lui)",
+    "source": "d24293c7"
+  },
+  "a1-12-possessives/sections/0/phrases/3/translation": {
+    "text": "son passeport (à elle)",
+    "source": "54a881de"
+  },
+  "a1-12-possessives/sections/0/phrases/4/translation": {
+    "text": "notre passeport",
+    "source": "5b2a2219"
+  },
+  "a1-12-possessives/sections/0/phrases/5/translation": {
+    "text": "votre passeport (à plusieurs)",
+    "source": "f5101039"
+  },
+  "a1-12-possessives/sections/0/phrases/6/translation": {
+    "text": "leur passeport",
+    "source": "16a774ad"
+  },
+  "a1-12-possessives/sections/0/phrases/7/translation": {
+    "text": "votre passeport (politesse)",
+    "source": "d5b79505"
+  },
+  "a1-12-possessives/sections/1/title": {
+    "text": "Les mêmes terminaisons que ein",
+    "source": "74730a53"
+  },
+  "a1-12-possessives/sections/1/body": {
+    "text": "Le possessif prend les mêmes terminaisons que [[ein]] : rien au masculin et au neutre, [[-e]] au féminin et au pluriel :\n[[mein Pass]], [[mein Visum]], [[meine Adresse]], [[meine Papiere]].\nÀ l’accusatif, le masculin prend [[-en]] : [[Ich brauche Ihren Ausweis.]]\nAttention : [[euer]] perd un [[e]] quand on ajoute une terminaison : [[eure Papiere]].",
+    "source": "23b7f712"
+  },
+  "a1-12-possessives/sections/2/title": {
+    "text": "sein ou ihr ?",
+    "source": "9241e881"
+  },
+  "a1-12-possessives/sections/2/body": {
+    "text": "Le possessif dépend du propriétaire, et pas seulement de la chose comme en français :\n[[Ali und sein Pass]] (le propriétaire est un homme) · [[Sara und ihr Pass]] (c’est une femme).\n[[Sara und ihre Tochter]] : [[ihr]] car Sara est une femme, et [[-e]] car [[Tochter]] est féminin.",
+    "source": "897d48d7"
+  },
+  "a1-12-possessives/sections/3/title": {
+    "text": "Dans un formulaire",
+    "source": "0ad86409"
+  },
+  "a1-12-possessives/sections/3/body": {
+    "text": "Dans les administrations, on entend des questions courtes avec [[Ihr]] :",
+    "source": "c4390808"
+  },
+  "a1-12-possessives/sections/3/phrases/0/translation": {
+    "text": "Votre prénom ?",
+    "source": "9dc624f9"
+  },
+  "a1-12-possessives/sections/3/phrases/1/translation": {
+    "text": "Votre nom de famille ?",
+    "source": "6b61f59b"
+  },
+  "a1-12-possessives/sections/3/phrases/2/translation": {
+    "text": "Votre date de naissance ?",
+    "source": "d2cd7a25"
+  },
+  "a1-12-possessives/sections/3/phrases/3/translation": {
+    "text": "Votre nationalité ?",
+    "source": "6672f953"
+  },
+  "a1-12-possessives/sections/3/phrases/4/translation": {
+    "text": "Signez ici, s’il vous plaît.",
+    "source": "cffa8248"
+  },
+  "a1-12-possessives/examples/0/translation": {
+    "text": "Quel est votre nom de famille ?",
+    "source": "018e7fbe"
+  },
+  "a1-12-possessives/examples/1/translation": {
+    "text": "Mon lieu de naissance est Tunis.",
+    "source": "e6289805"
+  },
+  "a1-12-possessives/examples/2/translation": {
+    "text": "C’est notre formulaire.",
+    "source": "fd2e63d1"
+  },
+  "a1-12-possessives/examples/3/translation": {
+    "text": "Lara cherche son passeport.",
+    "source": "6ffb480c"
+  },
+  "a1-12-possessives/examples/4/translation": {
+    "text": "Ali remplit son formulaire d’inscription.",
+    "source": "a7f8b71f"
+  },
+  "a1-12-possessives/examples/5/translation": {
+    "text": "Vous avez vos papiers ?",
+    "source": "aab9fbf6"
+  },
+  "a1-12-possessives/exercises/0/explanation": {
+    "text": "La question s’adresse à [[du]] : le possessif est [[dein]].",
+    "source": "72d8bee2"
+  },
+  "a1-12-possessives/exercises/0/translation": {
+    "text": "Comment tu t’appelles ? – Je m’appelle Sami.",
+    "source": "67b4cf5e"
+  },
+  "a1-12-possessives/exercises/1/explanation": {
+    "text": "[[die Adresse]] est féminin : on ajoute [[-e]] : [[meine Adresse]].",
+    "source": "61421dc5"
+  },
+  "a1-12-possessives/exercises/1/translation": {
+    "text": "C’est mon adresse.",
+    "source": "cd06e492"
+  },
+  "a1-12-possessives/exercises/2/explanation": {
+    "text": "La propriétaire est une femme : [[ihr]]. [[der Pass]] est masculin et c’est le COD : [[ihren]].",
+    "source": "690bc479"
+  },
+  "a1-12-possessives/exercises/2/prompt": {
+    "text": "Sara cherche son passeport. Quelle phrase est correcte ?",
+    "source": "9dc08558"
+  },
+  "a1-12-possessives/exercises/3/explanation": {
+    "text": "On vouvoie monsieur Klein ([[Sie]]) : le possessif est [[Ihr]], avec une majuscule.",
+    "source": "2a60f9b9"
+  },
+  "a1-12-possessives/exercises/3/translation": {
+    "text": "Monsieur Klein, c’est votre carte d’identité ?",
+    "source": "0e967316"
+  },
+  "a1-12-possessives/exercises/4/explanation": {
+    "text": "[[ausfüllen]] est un verbe à particule séparable : [[füllen]] vient après [[Bitte]], et [[aus]] à la fin.",
+    "source": "5bc39c09"
+  },
+  "a1-12-possessives/exercises/4/translation": {
+    "text": "Remplissez le formulaire, s’il vous plaît.",
+    "source": "77882209"
+  },
+  "a1-12-possessives/quiz/0/translation": {
+    "text": "Nous habitons à Bonn. Notre appartement est grand.",
+    "source": "14905869"
+  },
+  "a1-12-possessives/quiz/1/translation": {
+    "text": "Les enfants, où sont vos cahiers ?",
+    "source": "01f062b1"
+  },
+  "a1-12-possessives/quiz/2/translation": {
+    "text": "J’ai besoin de votre passeport.",
+    "source": "5e5aa68c"
+  },
+  "a1-12-possessives/quiz/3/prompt": {
+    "text": "Ali et sa sœur : qu’est-ce qui est correct ?",
+    "source": "f189a4c7"
+  },
+  "a1-12-possessives/quiz/4/translation": {
+    "text": "Lina appelle son père.",
+    "source": "54292f02"
+  },
+  "a1-12-possessives/support/0/explanation": {
+    "text": "[[wir → unser]], et [[ihr → euer]].",
+    "source": "da8ca3d1"
+  },
+  "a1-12-possessives/support/0/prompt": {
+    "text": "Quel est le possessif de [[wir]] ?",
+    "source": "e8d208d0"
+  },
+  "a1-12-possessives/support/1/explanation": {
+    "text": "[[ihr]] (vous à plusieurs) → [[euer]]. [[das Auto]] est neutre, donc sans terminaison : [[euer Auto]].",
+    "source": "04452246"
+  },
+  "a1-12-possessives/support/1/translation": {
+    "text": "Les enfants, c’est votre voiture ?",
+    "source": "676607f1"
+  },
+  "a1-12-possessives/support/2/explanation": {
+    "text": "On la vouvoie avec [[Sie]] : le possessif est [[Ihre]], avec une majuscule.",
+    "source": "19b95ccf"
+  },
+  "a1-12-possessives/support/2/translation": {
+    "text": "Madame Roth, quel est votre numéro de téléphone ?",
+    "source": "36e54c40"
+  },
+  "a1-12-possessives/support/3/explanation": {
+    "text": "[[wir]] → [[unser]], et [[der Lehrer]] est masculin : [[unser Lehrer]].",
+    "source": "490b80f4"
+  },
+  "a1-12-possessives/support/3/translation": {
+    "text": "Notre professeur vient de Vienne.",
+    "source": "183aa3a2"
+  },
+  "a1-12-possessives/support/4/explanation": {
+    "text": "[[du]] → [[dein]], et [[der Vorname]] est masculin : [[dein Vorname]].",
+    "source": "4772a74b"
+  },
+  "a1-12-possessives/support/4/prompt": {
+    "text": "Écris : « ton prénom » (pour [[du]])",
+    "source": "c926f69d"
+  },
+  "a1-12-possessives/support/5/explanation": {
+    "text": "Le pluriel prend [[-e]] : [[meine Papiere]].",
+    "source": "68425c74"
+  },
+  "a1-12-possessives/support/5/translation": {
+    "text": "Ce sont mes papiers.",
+    "source": "0cc769be"
+  },
+  "a1-12-possessives/support/6/explanation": {
+    "text": "[[der Ausweis]] est masculin et c’est le COD : on ajoute [[-en]] : [[Ihren Ausweis]].",
+    "source": "91219591"
+  },
+  "a1-12-possessives/support/6/translation": {
+    "text": "Montrez votre carte d’identité, s’il vous plaît.",
+    "source": "292a0963"
+  },
+  "a1-12-possessives/support/7/explanation": {
+    "text": "[[das Visum]] est neutre et c’est le sujet : [[mein Visum]], sans terminaison.",
+    "source": "9384d9f2"
+  },
+  "a1-12-possessives/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-12-possessives/support/8/explanation": {
+    "text": "[[der Schlüssel]] est masculin et c’est le COD : [[meinen]].",
+    "source": "d599a21c"
+  },
+  "a1-12-possessives/support/8/translation": {
+    "text": "J’oublie souvent ma clé.",
+    "source": "939e6eb5"
+  },
+  "a1-12-possessives/support/9/explanation": {
+    "text": "[[die Unterschrift]] est féminin : [[deine]].",
+    "source": "bb8c7b3b"
+  },
+  "a1-12-possessives/support/9/prompt": {
+    "text": "Complète : [[Wo ist ___ Unterschrift?]] (ta signature, pour [[du]])",
+    "source": "5c676072"
+  },
+  "a1-12-possessives/support/10/explanation": {
+    "text": "Le propriétaire est un homme → [[sein]]. [[die Brille]] est féminin → [[seine]].",
+    "source": "15d1a88f"
+  },
+  "a1-12-possessives/support/10/translation": {
+    "text": "Monsieur Bauer cherche ses lunettes.",
+    "source": "c8fea443"
+  },
+  "a1-12-possessives/support/11/explanation": {
+    "text": "La propriétaire est une femme → [[ihr]]. [[der Garten]] est masculin et c’est le COD → [[ihren]].",
+    "source": "91a86eca"
+  },
+  "a1-12-possessives/support/11/translation": {
+    "text": "Ma mère aime son jardin.",
+    "source": "1272589b"
+  },
+  "a1-12-possessives/support/12/explanation": {
+    "text": "La propriétaire est Sara → [[ihr]]. [[der Bruder]] est masculin et c’est le sujet → pas de terminaison.",
+    "source": "66bcbcbb"
+  },
+  "a1-12-possessives/support/12/prompt": {
+    "text": "Sara et son frère : qu’est-ce qui est correct ?",
+    "source": "0b90a590"
+  },
+  "a1-12-possessives/support/13/explanation": {
+    "text": "Le propriétaire est Tom → [[sein]], et [[die Frau]] → [[seine]].",
+    "source": "f5535ae4"
+  },
+  "a1-12-possessives/support/13/translation": {
+    "text": "Tom et sa femme habitent à Graz.",
+    "source": "ca613f37"
+  },
+  "a1-12-possessives/support/14/explanation": {
+    "text": "Le propriétaire est [[das Kind]] → [[sein]]. [[der Ball]] est masculin et c’est le COD → [[seinen]].",
+    "source": "a420b577"
+  },
+  "a1-12-possessives/support/14/prompt": {
+    "text": "Complète : [[Das Kind sucht ___ Ball.]] (son ballon)",
+    "source": "a7540444"
+  },
+  "word/unser/meaning": {
+    "text": "notre",
+    "source": "34e988f0"
+  },
+  "word/unser/exampleTranslation": {
+    "text": "Notre maison est petite.",
+    "source": "95a2f22f"
+  },
+  "word/euer/meaning": {
+    "text": "votre (à plusieurs)",
+    "source": "5d0a0724"
+  },
+  "word/euer/exampleTranslation": {
+    "text": "C’est votre voiture ?",
+    "source": "626b1d81"
+  },
+  "word/der Vorname/meaning": {
+    "text": "le prénom",
+    "source": "977b0c30"
+  },
+  "word/der Vorname/exampleTranslation": {
+    "text": "Mon prénom est Sami.",
+    "source": "95e7b150"
+  },
+  "word/der Nachname/meaning": {
+    "text": "le nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "word/der Nachname/exampleTranslation": {
+    "text": "Quel est votre nom de famille ?",
+    "source": "018e7fbe"
+  },
+  "word/das Geburtsdatum/meaning": {
+    "text": "la date de naissance",
+    "source": "94e23000"
+  },
+  "word/das Geburtsdatum/exampleTranslation": {
+    "text": "Écrivez votre date de naissance ici.",
+    "source": "a1cf4375"
+  },
+  "word/der Geburtsort/meaning": {
+    "text": "le lieu de naissance",
+    "source": "2ab93d5f"
+  },
+  "word/der Geburtsort/exampleTranslation": {
+    "text": "Mon lieu de naissance est Sousse.",
+    "source": "7c75fc9c"
+  },
+  "word/das Alter/meaning": {
+    "text": "l’âge",
+    "source": "f20cc6f7"
+  },
+  "word/das Alter/exampleTranslation": {
+    "text": "Âge : 25 ans.",
+    "source": "1ced61c9"
+  },
+  "word/der Familienstand/meaning": {
+    "text": "la situation de famille",
+    "source": "8e3bbee0"
+  },
+  "word/der Familienstand/exampleTranslation": {
+    "text": "Situation de famille : célibataire.",
+    "source": "87eb0ae4"
+  },
+  "word/die Staatsangehörigkeit/meaning": {
+    "text": "la nationalité",
+    "source": "d16ace33"
+  },
+  "word/die Staatsangehörigkeit/exampleTranslation": {
+    "text": "Quelle est votre nationalité ?",
+    "source": "80545d20"
+  },
+  "word/der Wohnort/meaning": {
+    "text": "le lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "word/der Wohnort/exampleTranslation": {
+    "text": "Mon lieu de résidence est Hambourg.",
+    "source": "15dfdef9"
+  },
+  "word/die E-Mail/meaning": {
+    "text": "l’e-mail",
+    "source": "e43104ae"
+  },
+  "word/die E-Mail/exampleTranslation": {
+    "text": "Je t’écris un e-mail.",
+    "source": "9fc0b66e"
+  },
+  "word/das Formular/meaning": {
+    "text": "le formulaire",
+    "source": "34b823e4"
+  },
+  "word/das Formular/exampleTranslation": {
+    "text": "Le formulaire a trois pages.",
+    "source": "6f96e6cd"
+  },
+  "word/ausfüllen/meaning": {
+    "text": "remplir (un formulaire)",
+    "source": "7249a928"
+  },
+  "word/ausfüllen/exampleTranslation": {
+    "text": "Remplissez le formulaire, s’il vous plaît.",
+    "source": "77882209"
+  },
+  "word/unterschreiben/meaning": {
+    "text": "signer",
+    "source": "669b0335"
+  },
+  "word/unterschreiben/exampleTranslation": {
+    "text": "Signez ici, s’il vous plaît.",
+    "source": "cffa8248"
+  },
+  "word/die Unterschrift/meaning": {
+    "text": "la signature",
+    "source": "db970d25"
+  },
+  "word/die Unterschrift/exampleTranslation": {
+    "text": "Il manque votre signature ici.",
+    "source": "9a01cefb"
+  },
+  "word/männlich/meaning": {
+    "text": "masculin (sexe)",
+    "source": "43065c62"
+  },
+  "word/männlich/exampleTranslation": {
+    "text": "Sexe : masculin.",
+    "source": "ef3eb034"
+  },
+  "word/weiblich/meaning": {
+    "text": "féminin (sexe)",
+    "source": "faf29a4c"
+  },
+  "word/weiblich/exampleTranslation": {
+    "text": "Sexe : féminin.",
+    "source": "98387bf6"
+  },
+  "word/geschieden/meaning": {
+    "text": "divorcé",
+    "source": "9dce6166"
+  },
+  "word/geschieden/exampleTranslation": {
+    "text": "Ma tante est divorcée.",
+    "source": "d24468b4"
+  },
+  "word/der Ausweis/meaning": {
+    "text": "la carte d’identité",
+    "source": "47d2e7ac"
+  },
+  "word/der Ausweis/exampleTranslation": {
+    "text": "Montrez votre carte d’identité, s’il vous plaît.",
+    "source": "292a0963"
+  },
+  "word/der Pass/meaning": {
+    "text": "le passeport",
+    "source": "66636015"
+  },
+  "word/der Pass/exampleTranslation": {
+    "text": "Mon passeport est encore valable.",
+    "source": "35307072"
+  },
+  "word/das Visum/meaning": {
+    "text": "le visa",
+    "source": "14236995"
+  },
+  "word/das Visum/exampleTranslation": {
+    "text": "J’ai besoin d’un visa.",
+    "source": "58bb0782"
+  },
+  "word/die Anmeldung/meaning": {
+    "text": "l’inscription",
+    "source": "939c9808"
+  },
+  "word/die Anmeldung/exampleTranslation": {
+    "text": "L’inscription se fait à la mairie.",
+    "source": "36f75d1f"
+  },
+  "word/die Papiere/meaning": {
+    "text": "les papiers",
+    "source": "d53ffcb9"
+  },
+  "word/die Papiere/exampleTranslation": {
+    "text": "Vos papiers sont-ils complets ?",
+    "source": "f189c6dc"
   }
 }

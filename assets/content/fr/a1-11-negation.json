@@ -2,5 +2,469 @@
   "a1-11-negation/title": {
     "text": "La négation",
     "source": "4a8c1c0f"
+  },
+  "a1-11-negation/sections/0/title": {
+    "text": "kein : la négation du nom indéfini",
+    "source": "c30d1573"
+  },
+  "a1-11-negation/sections/0/body": {
+    "text": "Si le nom a un article indéfini ([[ein, eine]]) ou pas d’article, on met [[kein]]. [[kein]] prend exactement les mêmes terminaisons que [[ein]] :",
+    "source": "dd0bc58d"
+  },
+  "a1-11-negation/sections/0/phrases/0/translation": {
+    "text": "pas de plan",
+    "source": "39f338ed"
+  },
+  "a1-11-negation/sections/0/phrases/1/translation": {
+    "text": "pas de solution",
+    "source": "9d998607"
+  },
+  "a1-11-negation/sections/0/phrases/2/translation": {
+    "text": "pas de problème",
+    "source": "06a7cbc7"
+  },
+  "a1-11-negation/sections/0/phrases/3/translation": {
+    "text": "pas le temps",
+    "source": "47a4eb8f"
+  },
+  "a1-11-negation/sections/0/phrases/4/translation": {
+    "text": "pas de soucis (pluriel)",
+    "source": "fe2c52cd"
+  },
+  "a1-11-negation/sections/0/phrases/5/translation": {
+    "text": "Masculin à l’accusatif : keinen",
+    "source": "2c6b23e2"
+  },
+  "a1-11-negation/sections/1/title": {
+    "text": "nicht : la négation de tout le reste",
+    "source": "8ab78b33"
+  },
+  "a1-11-negation/sections/1/body": {
+    "text": "Avec [[nicht]], on nie un verbe ([[Ich komme nicht.]]), un adjectif ([[Das ist nicht teuer.]]) ou un nom défini ([[Das ist nicht mein Problem.]]).\nLa place de [[nicht]] : à la fin d’une phrase simple, ou juste devant l’adjectif, l’adverbe ou le lieu que l’on nie : [[Ich wohne nicht in Berlin.]]",
+    "source": "26695c04"
+  },
+  "a1-11-negation/sections/2/title": {
+    "text": "D’autres mots négatifs et leur contraire",
+    "source": "970ee459"
+  },
+  "a1-11-negation/sections/2/body": {
+    "text": "Apprends-les par paires :",
+    "source": "b63deff0"
+  },
+  "a1-11-negation/sections/2/phrases/0/translation": {
+    "text": "quelque chose ↔ rien",
+    "source": "d12ea3e9"
+  },
+  "a1-11-negation/sections/2/phrases/1/translation": {
+    "text": "quelqu’un ↔ personne",
+    "source": "819732d5"
+  },
+  "a1-11-negation/sections/2/phrases/2/translation": {
+    "text": "déjà ↔ pas encore",
+    "source": "8ccb5de6"
+  },
+  "a1-11-negation/sections/2/phrases/3/translation": {
+    "text": "encore ↔ ne … plus",
+    "source": "ed73f48a"
+  },
+  "a1-11-negation/sections/2/phrases/4/translation": {
+    "text": "toujours ↔ jamais",
+    "source": "127ed631"
+  },
+  "a1-11-negation/examples/0/translation": {
+    "text": "Je n’ai pas envie.",
+    "source": "fa4f075a"
+  },
+  "a1-11-negation/examples/1/translation": {
+    "text": "Ce n’est pas un problème.",
+    "source": "8a0df4dc"
+  },
+  "a1-11-negation/examples/2/translation": {
+    "text": "Le film n’est pas intéressant.",
+    "source": "44437dac"
+  },
+  "a1-11-negation/examples/3/translation": {
+    "text": "Il y a quelqu’un ? – Non, personne.",
+    "source": "e463a09e"
+  },
+  "a1-11-negation/examples/4/translation": {
+    "text": "Tu as déjà fini ? – Non, pas encore.",
+    "source": "75b1eab8"
+  },
+  "a1-11-negation/examples/5/translation": {
+    "text": "Il ne fume plus.",
+    "source": "a1f5fa62"
+  },
+  "a1-11-negation/exercises/0/explanation": {
+    "text": "[[Zeit]] est un nom sans article : on le nie avec [[kein]]. Il est féminin ([[die Zeit]]) : [[keine]].",
+    "source": "09eef117"
+  },
+  "a1-11-negation/exercises/0/translation": {
+    "text": "Je n’ai pas le temps.",
+    "source": "4f5bca12"
+  },
+  "a1-11-negation/exercises/1/explanation": {
+    "text": "On nie l’adjectif [[teuer]] avec [[nicht]], qui se place juste devant.",
+    "source": "4859713e"
+  },
+  "a1-11-negation/exercises/1/translation": {
+    "text": "L’hôtel n’est pas cher.",
+    "source": "75a8f1ff"
+  },
+  "a1-11-negation/exercises/2/explanation": {
+    "text": "[[der Plan]] est masculin et c’est le COD de [[haben]] : [[kein]] devient [[keinen]], comme [[ein]] → [[einen]].",
+    "source": "ef94044a"
+  },
+  "a1-11-negation/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-11-negation/exercises/3/explanation": {
+    "text": "[[jemand]] = quelqu’un, et [[niemand]] = personne. [[nichts]] est le contraire de [[etwas]].",
+    "source": "f698498c"
+  },
+  "a1-11-negation/exercises/3/prompt": {
+    "text": "Quel est le contraire de [[jemand]] ?",
+    "source": "55c17d08"
+  },
+  "a1-11-negation/exercises/4/explanation": {
+    "text": "[[nicht mehr]] = ne … plus. Il se place devant le lieu que l’on nie.",
+    "source": "92ddd295"
+  },
+  "a1-11-negation/exercises/4/translation": {
+    "text": "Il n’habite plus à Cologne.",
+    "source": "828150c7"
+  },
+  "a1-11-negation/quiz/0/translation": {
+    "text": "Nous n’avons pas d’enfants.",
+    "source": "5b8d8435"
+  },
+  "a1-11-negation/quiz/1/translation": {
+    "text": "Ce n’est pas un problème.",
+    "source": "8a0df4dc"
+  },
+  "a1-11-negation/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-11-negation/quiz/3/translation": {
+    "text": "Le plat n’est pas épicé.",
+    "source": "b9d15607"
+  },
+  "a1-11-negation/quiz/4/translation": {
+    "text": "Tu as déjà mangé ? – Non, pas encore.",
+    "source": "b3f91087"
+  },
+  "a1-11-negation/support/0/explanation": {
+    "text": "[[Sorgen]] est un pluriel sans article : on le nie avec [[keine]].",
+    "source": "ee1985e6"
+  },
+  "a1-11-negation/support/0/translation": {
+    "text": "Ne t’inquiète pas !",
+    "source": "7cc89393"
+  },
+  "a1-11-negation/support/1/explanation": {
+    "text": "[[der Bruder]] est masculin et c’est le COD : [[keinen Bruder]].",
+    "source": "45f04d85"
+  },
+  "a1-11-negation/support/1/translation": {
+    "text": "Je n’ai pas de frère.",
+    "source": "765441ab"
+  },
+  "a1-11-negation/support/2/explanation": {
+    "text": "[[das Auto]] est neutre : [[kein Auto]] (il ne change pas à l’accusatif).",
+    "source": "5c2db6e6"
+  },
+  "a1-11-negation/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-11-negation/support/3/explanation": {
+    "text": "[[die Lust]] est féminin : [[keine Lust]].",
+    "source": "c4c1939b"
+  },
+  "a1-11-negation/support/3/translation": {
+    "text": "Aujourd’hui, je n’ai pas envie.",
+    "source": "4570fa14"
+  },
+  "a1-11-negation/support/4/prompt": {
+    "text": "Complète : [[Das ist ___ Lösung.]] (ce n’est pas une solution)",
+    "source": "839e45ef"
+  },
+  "a1-11-negation/support/5/explanation": {
+    "text": "On nie un lieu avec [[nicht]], qui se place juste devant : [[nicht in Berlin]].",
+    "source": "0071344f"
+  },
+  "a1-11-negation/support/5/translation": {
+    "text": "Je n’habite pas à Berlin.",
+    "source": "183450c5"
+  },
+  "a1-11-negation/support/6/explanation": {
+    "text": "Avec un possessif ([[mein]]), on utilise [[nicht]], car le nom n’est pas indéfini.",
+    "source": "51ed0cf0"
+  },
+  "a1-11-negation/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-11-negation/support/7/explanation": {
+    "text": "On nie le verbe avec [[nicht]] à la fin de la phrase.",
+    "source": "59e9aecb"
+  },
+  "a1-11-negation/support/7/translation": {
+    "text": "Elle ne vient pas aujourd’hui.",
+    "source": "1fa393c5"
+  },
+  "a1-11-negation/support/8/explanation": {
+    "text": "[[nicht]] se place devant l’adjectif [[pünktlich]].",
+    "source": "e084588f"
+  },
+  "a1-11-negation/support/8/translation": {
+    "text": "Le bus n’est pas à l’heure.",
+    "source": "05f9e5db"
+  },
+  "a1-11-negation/support/9/explanation": {
+    "text": "On nie le verbe [[stimmt]] avec [[nicht]] à la fin.",
+    "source": "937b8505"
+  },
+  "a1-11-negation/support/9/prompt": {
+    "text": "Écris le mot de négation : [[Das stimmt ___.]] (ce n’est pas vrai)",
+    "source": "bff7dd54"
+  },
+  "a1-11-negation/support/10/explanation": {
+    "text": "[[nichts]] = rien, le contraire de [[etwas]].",
+    "source": "9aaf0197"
+  },
+  "a1-11-negation/support/10/translation": {
+    "text": "Je n’entends rien. C’est très calme.",
+    "source": "11d4a04a"
+  },
+  "a1-11-negation/support/11/explanation": {
+    "text": "[[niemand]] = personne, pour les gens.",
+    "source": "776c1eb2"
+  },
+  "a1-11-negation/support/11/translation": {
+    "text": "Il n’y a personne au bureau. Tout le monde est à la maison.",
+    "source": "3efa3bd5"
+  },
+  "a1-11-negation/support/12/explanation": {
+    "text": "[[nicht mehr]] = ne … plus. [[noch nicht]] veut dire « pas encore ».",
+    "source": "58543e28"
+  },
+  "a1-11-negation/support/12/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-11-negation/support/12/answer": {
+    "text": "Je ne fume plus.",
+    "source": "bea88d76"
+  },
+  "a1-11-negation/support/12/distractors/0": {
+    "text": "Je ne fume pas encore.",
+    "source": "023b3811"
+  },
+  "a1-11-negation/support/12/distractors/1": {
+    "text": "Je fume un peu.",
+    "source": "b3d188ef"
+  },
+  "a1-11-negation/support/13/explanation": {
+    "text": "[[etwas]] = quelque chose, et [[nichts]] = rien.",
+    "source": "81d37497"
+  },
+  "a1-11-negation/support/13/prompt": {
+    "text": "Quel est le contraire de [[etwas]] ?",
+    "source": "1008928f"
+  },
+  "a1-11-negation/support/14/explanation": {
+    "text": "[[noch nicht]] = pas encore. Il se place devant l’adjectif [[fertig]].",
+    "source": "e9294dfd"
+  },
+  "a1-11-negation/support/14/translation": {
+    "text": "Je n’ai pas encore fini.",
+    "source": "6f2a2597"
+  },
+  "word/nicht/meaning": {
+    "text": "ne … pas",
+    "source": "f7fc717f"
+  },
+  "word/nicht/exampleTranslation": {
+    "text": "Je ne viens pas aujourd’hui.",
+    "source": "a626ff34"
+  },
+  "word/nichts/meaning": {
+    "text": "rien",
+    "source": "e5693e9f"
+  },
+  "word/nichts/exampleTranslation": {
+    "text": "Je ne comprends rien.",
+    "source": "485f41a0"
+  },
+  "word/niemand/meaning": {
+    "text": "personne",
+    "source": "da83be4c"
+  },
+  "word/niemand/exampleTranslation": {
+    "text": "Il n’y a personne à la maison.",
+    "source": "6d84bb58"
+  },
+  "word/jemand/meaning": {
+    "text": "quelqu’un",
+    "source": "d32de47f"
+  },
+  "word/jemand/exampleTranslation": {
+    "text": "Il y a quelqu’un ?",
+    "source": "4540f61d"
+  },
+  "word/etwas/meaning": {
+    "text": "quelque chose",
+    "source": "50d804bc"
+  },
+  "word/etwas/exampleTranslation": {
+    "text": "Tu veux boire quelque chose ?",
+    "source": "89d517d1"
+  },
+  "word/alles/meaning": {
+    "text": "tout",
+    "source": "a2774ae2"
+  },
+  "word/alles/exampleTranslation": {
+    "text": "Tout va bien.",
+    "source": "a42752d6"
+  },
+  "word/viel/meaning": {
+    "text": "beaucoup",
+    "source": "eca03694"
+  },
+  "word/viel/exampleTranslation": {
+    "text": "J’ai beaucoup de travail.",
+    "source": "49e21084"
+  },
+  "word/wenig/meaning": {
+    "text": "peu",
+    "source": "5bf96bc5"
+  },
+  "word/wenig/exampleTranslation": {
+    "text": "Nous avons peu de temps.",
+    "source": "dd63c190"
+  },
+  "word/nur/meaning": {
+    "text": "seulement",
+    "source": "2750398d"
+  },
+  "word/nur/exampleTranslation": {
+    "text": "J’ai seulement cinq euros.",
+    "source": "202825ec"
+  },
+  "word/noch nicht/meaning": {
+    "text": "pas encore",
+    "source": "17503d88"
+  },
+  "word/noch nicht/exampleTranslation": {
+    "text": "Je n’ai pas encore fini.",
+    "source": "6f2a2597"
+  },
+  "word/nicht mehr/meaning": {
+    "text": "ne … plus",
+    "source": "e98d0843"
+  },
+  "word/nicht mehr/exampleTranslation": {
+    "text": "Il n’habite plus ici.",
+    "source": "6850acb8"
+  },
+  "word/das Problem/meaning": {
+    "text": "le problème",
+    "source": "a32ae411"
+  },
+  "word/das Problem/exampleTranslation": {
+    "text": "Ce n’est pas un problème.",
+    "source": "8a0df4dc"
+  },
+  "word/die Lösung/meaning": {
+    "text": "la solution",
+    "source": "66b29e9d"
+  },
+  "word/die Lösung/exampleTranslation": {
+    "text": "Nous allons trouver une solution.",
+    "source": "b46613ab"
+  },
+  "word/der Spaß/meaning": {
+    "text": "le plaisir, l’amusement",
+    "source": "980daf79"
+  },
+  "word/der Spaß/exampleTranslation": {
+    "text": "C’est amusant d’apprendre l’allemand.",
+    "source": "f705748e"
+  },
+  "word/die Sorge/meaning": {
+    "text": "le souci, l’inquiétude",
+    "source": "c2676387"
+  },
+  "word/die Sorge/exampleTranslation": {
+    "text": "Ne t’inquiète pas !",
+    "source": "7cc89393"
+  },
+  "word/das Glück/meaning": {
+    "text": "la chance, le bonheur",
+    "source": "8b0f536e"
+  },
+  "word/das Glück/exampleTranslation": {
+    "text": "Bonne chance pour l’examen !",
+    "source": "1c24674c"
+  },
+  "word/der Plan/meaning": {
+    "text": "le plan, le projet",
+    "source": "d9110b2b"
+  },
+  "word/der Plan/exampleTranslation": {
+    "text": "Tu as un plan ?",
+    "source": "6d020e04"
+  },
+  "word/der Wunsch/meaning": {
+    "text": "le souhait",
+    "source": "2a87a072"
+  },
+  "word/der Wunsch/exampleTranslation": {
+    "text": "Mon souhait, c’est un chien.",
+    "source": "d44b06ae"
+  },
+  "word/die Lust/meaning": {
+    "text": "l’envie (de faire quelque chose)",
+    "source": "6ca18768"
+  },
+  "word/die Lust/exampleTranslation": {
+    "text": "Je n’ai pas envie.",
+    "source": "fa4f075a"
+  },
+  "word/egal/meaning": {
+    "text": "égal (peu importe)",
+    "source": "a1d78539"
+  },
+  "word/egal/exampleTranslation": {
+    "text": "Ça m’est égal.",
+    "source": "2c12944d"
+  },
+  "word/genug/meaning": {
+    "text": "assez",
+    "source": "0132c518"
+  },
+  "word/genug/exampleTranslation": {
+    "text": "Nous avons assez de pain.",
+    "source": "9284b543"
+  },
+  "word/die Ahnung/meaning": {
+    "text": "l’idée (savoir)",
+    "source": "0cd563ae"
+  },
+  "word/die Ahnung/exampleTranslation": {
+    "text": "Aucune idée !",
+    "source": "9ea88b5e"
+  },
+  "word/stimmen/meaning": {
+    "text": "être exact, être vrai",
+    "source": "7bd77d1d"
+  },
+  "word/stimmen/exampleTranslation": {
+    "text": "Ce n’est pas vrai.",
+    "source": "bb1b53c4"
   }
 }
