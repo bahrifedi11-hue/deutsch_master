@@ -2,5 +2,453 @@
   "a1-23-imperative/title": {
     "text": "En ville : l’impératif",
     "source": "d26fd546"
+  },
+  "a1-23-imperative/sections/0/title": {
+    "text": "L’impératif avec Sie",
+    "source": "48a5b5a1"
+  },
+  "a1-23-imperative/sections/0/body": {
+    "text": "Pour vouvoyer : d’abord le verbe, puis [[Sie]], comme dans une question, mais avec un point d’exclamation ou un point :\n[[Gehen Sie geradeaus!]] · [[Nehmen Sie den Bus!]]\nOn ajoute [[bitte]] pour être poli : [[Warten Sie bitte hier.]]",
+    "source": "fecece60"
+  },
+  "a1-23-imperative/sections/1/title": {
+    "text": "L’impératif avec du",
+    "source": "0fe3aa65"
+  },
+  "a1-23-imperative/sections/1/body": {
+    "text": "On prend la forme [[du]] du présent et on enlève [[du]] et [[-st]] :\n[[du kommst → Komm!]] · [[du gehst → Geh!]] · [[du wartest → Warte!]]\nLe changement [[e → i/ie]] reste : [[du nimmst → Nimm!]] · [[du siehst → Sieh!]]\nMais [[a → ä]] disparaît : [[du läufst → Lauf!]] · [[du fährst → Fahr!]]",
+    "source": "1cca1ff0"
+  },
+  "a1-23-imperative/sections/2/title": {
+    "text": "L’impératif avec ihr",
+    "source": "43b4e84b"
+  },
+  "a1-23-imperative/sections/2/body": {
+    "text": "Exactement comme au présent, mais sans [[ihr]] : [[ihr kommt → Kommt!]] · [[ihr wartet → Wartet!]]",
+    "source": "45271b69"
+  },
+  "a1-23-imperative/sections/3/title": {
+    "text": "Les verbes à particule et sein",
+    "source": "56c72cf2"
+  },
+  "a1-23-imperative/sections/3/body": {
+    "text": "La particule va à la fin : [[Biegen Sie links ab!]] · [[Steig hier aus!]]\n[[sein]] est irrégulier : [[Sei leise!]] (du) · [[Seid pünktlich!]] (ihr) · [[Seien Sie vorsichtig!]] (Sie)",
+    "source": "dc690955"
+  },
+  "a1-23-imperative/sections/4/title": {
+    "text": "Indiquer le chemin",
+    "source": "065ced69"
+  },
+  "a1-23-imperative/sections/4/body": {
+    "text": "Des expressions toutes faites pour indiquer le chemin :",
+    "source": "e910f6ee"
+  },
+  "a1-23-imperative/sections/4/phrases/0/translation": {
+    "text": "Allez tout droit.",
+    "source": "47f14b27"
+  },
+  "a1-23-imperative/sections/4/phrases/1/translation": {
+    "text": "Tournez à droite.",
+    "source": "b331a881"
+  },
+  "a1-23-imperative/sections/4/phrases/2/translation": {
+    "text": "Allez jusqu’au feu.",
+    "source": "8dc3c066"
+  },
+  "a1-23-imperative/sections/4/phrases/3/translation": {
+    "text": "La poste est à côté de la banque.",
+    "source": "b45715ed"
+  },
+  "a1-23-imperative/sections/4/phrases/4/translation": {
+    "text": "Le musée est en face du parc.",
+    "source": "b6c98750"
+  },
+  "a1-23-imperative/sections/4/phrases/5/translation": {
+    "text": "La pharmacie est au coin de la rue.",
+    "source": "fe3a5b4a"
+  },
+  "a1-23-imperative/examples/0/translation": {
+    "text": "Excusez-moi, où est la mairie ?",
+    "source": "b906c6b5"
+  },
+  "a1-23-imperative/examples/1/translation": {
+    "text": "Ici, allez tout droit, puis à gauche.",
+    "source": "279896ad"
+  },
+  "a1-23-imperative/examples/2/translation": {
+    "text": "Prends la deuxième rue à droite !",
+    "source": "fa780008"
+  },
+  "a1-23-imperative/examples/3/translation": {
+    "text": "Traversez le pont.",
+    "source": "fac53f7c"
+  },
+  "a1-23-imperative/examples/4/translation": {
+    "text": "Les enfants, attendez au feu !",
+    "source": "739c9d62"
+  },
+  "a1-23-imperative/examples/5/translation": {
+    "text": "Sois à l’heure, s’il te plaît !",
+    "source": "6f8f1909"
+  },
+  "a1-23-imperative/exercises/0/explanation": {
+    "text": "Avec [[Sie]] : d’abord le verbe, puis [[Sie]].",
+    "source": "e16c27d5"
+  },
+  "a1-23-imperative/exercises/0/prompt": {
+    "text": "Quel impératif est correct avec [[Sie]] ?",
+    "source": "e6790ff0"
+  },
+  "a1-23-imperative/exercises/1/explanation": {
+    "text": "[[du nimmst]] → on enlève [[du]] et [[-st]] : [[Nimm!]] (le changement [[e → i]] reste).",
+    "source": "abd4402a"
+  },
+  "a1-23-imperative/exercises/1/translation": {
+    "text": "Prends la première rue à gauche !",
+    "source": "ad3170b6"
+  },
+  "a1-23-imperative/exercises/2/explanation": {
+    "text": "[[abbiegen]] est un verbe à particule séparable : la particule [[ab]] est à la fin.",
+    "source": "a94b2adc"
+  },
+  "a1-23-imperative/exercises/2/translation": {
+    "text": "Tournez à droite au carrefour !",
+    "source": "83a8b2f3"
+  },
+  "a1-23-imperative/exercises/3/explanation": {
+    "text": "[[sein]] est irrégulier à l’impératif : [[Sei!]] avec [[du]].",
+    "source": "52d0ad28"
+  },
+  "a1-23-imperative/exercises/3/prompt": {
+    "text": "Tu dis à ton ami : ne fais pas de bruit !",
+    "source": "c61e71b0"
+  },
+  "a1-23-imperative/exercises/4/explanation": {
+    "text": "[[neben]] = à côté de. Apprends [[neben der Post]] comme une expression toute faite.",
+    "source": "45f68470"
+  },
+  "a1-23-imperative/exercises/4/translation": {
+    "text": "La banque est à côté de la poste.",
+    "source": "ad045fed"
+  },
+  "a1-23-imperative/quiz/0/translation": {
+    "text": "Attendez ici, s’il vous plaît !",
+    "source": "046b4199"
+  },
+  "a1-23-imperative/quiz/1/translation": {
+    "text": "Cours vite, le bus arrive !",
+    "source": "338db188"
+  },
+  "a1-23-imperative/quiz/2/translation": {
+    "text": "Regarde ! La mosquée est là.",
+    "source": "61a75ca7"
+  },
+  "a1-23-imperative/quiz/3/prompt": {
+    "text": "Tu dis à un groupe d’enfants : venez !",
+    "source": "ce90f408"
+  },
+  "a1-23-imperative/quiz/4/translation": {
+    "text": "Descendez à la mairie !",
+    "source": "928385f7"
+  },
+  "a1-23-imperative/support/0/explanation": {
+    "text": "D’abord le verbe [[Nehmen]], puis [[Sie]].",
+    "source": "bb6b2024"
+  },
+  "a1-23-imperative/support/0/translation": {
+    "text": "Prenez le bus, s’il vous plaît !",
+    "source": "2bc36cf4"
+  },
+  "a1-23-imperative/support/1/explanation": {
+    "text": "Avec [[Sie]] : d’abord l’infinitif, puis [[Sie]].",
+    "source": "bea3215c"
+  },
+  "a1-23-imperative/support/1/prompt": {
+    "text": "Quel impératif est correct ?",
+    "source": "112c4c88"
+  },
+  "a1-23-imperative/support/2/explanation": {
+    "text": "[[sein]] avec [[Sie]] à l’impératif : [[Seien Sie …!]]",
+    "source": "d2039e6f"
+  },
+  "a1-23-imperative/support/2/translation": {
+    "text": "Soyez prudent, s’il vous plaît !",
+    "source": "0174e30c"
+  },
+  "a1-23-imperative/support/3/prompt": {
+    "text": "Complète : [[___ Sie geradeaus!]] (allez)",
+    "source": "b2cabd3e"
+  },
+  "a1-23-imperative/support/4/explanation": {
+    "text": "[[entlang]] = le long de.",
+    "source": "70d256fe"
+  },
+  "a1-23-imperative/support/4/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-23-imperative/support/4/answer": {
+    "text": "Suivez la rue.",
+    "source": "c10af38f"
+  },
+  "a1-23-imperative/support/4/distractors/0": {
+    "text": "Traversez la rue.",
+    "source": "d0ea2445"
+  },
+  "a1-23-imperative/support/4/distractors/1": {
+    "text": "Tournez dans la rue.",
+    "source": "08099881"
+  },
+  "a1-23-imperative/support/5/explanation": {
+    "text": "[[du sprichst]] → [[Sprich!]] ([[e → i]] reste).",
+    "source": "0ae14787"
+  },
+  "a1-23-imperative/support/5/translation": {
+    "text": "Parle lentement, s’il te plaît !",
+    "source": "bcd0c925"
+  },
+  "a1-23-imperative/support/6/explanation": {
+    "text": "Le radical se termine par [[t]] : on ajoute un [[e]] : [[Warte!]]",
+    "source": "354ce70f"
+  },
+  "a1-23-imperative/support/6/translation": {
+    "text": "Attends au feu !",
+    "source": "9743802a"
+  },
+  "a1-23-imperative/support/7/explanation": {
+    "text": "Le changement [[a → ä]] disparaît à l’impératif : [[Fahr!]]",
+    "source": "0a8632c0"
+  },
+  "a1-23-imperative/support/7/prompt": {
+    "text": "Quel est l’impératif de [[fahren]] avec [[du]] ?",
+    "source": "668a05e8"
+  },
+  "a1-23-imperative/support/8/prompt": {
+    "text": "Écris l’impératif de [[kommen]] avec [[du]]",
+    "source": "4bed9e12"
+  },
+  "a1-23-imperative/support/9/prompt": {
+    "text": "Quel impératif est correct ?",
+    "source": "112c4c88"
+  },
+  "a1-23-imperative/support/10/explanation": {
+    "text": "[[sein]] avec [[ihr]] : [[Seid!]]",
+    "source": "49ef9484"
+  },
+  "a1-23-imperative/support/10/translation": {
+    "text": "Les enfants, ne faites pas de bruit !",
+    "source": "3da8c0d6"
+  },
+  "a1-23-imperative/support/11/explanation": {
+    "text": "[[aussteigen]] : la particule [[aus]] est à la fin.",
+    "source": "561bc96e"
+  },
+  "a1-23-imperative/support/11/translation": {
+    "text": "Descends à l’arrêt !",
+    "source": "dc4f8a44"
+  },
+  "a1-23-imperative/support/12/explanation": {
+    "text": "Avec [[ihr]] : comme au présent, sans le pronom : [[Wartet!]]",
+    "source": "2b627dd5"
+  },
+  "a1-23-imperative/support/12/prompt": {
+    "text": "Quel impératif est correct avec [[ihr]] ?",
+    "source": "73ccab1e"
+  },
+  "a1-23-imperative/support/13/explanation": {
+    "text": "[[Biegen]] en premier, et [[ab]] à la fin.",
+    "source": "ba71582d"
+  },
+  "a1-23-imperative/support/13/translation": {
+    "text": "Tournez à gauche à l’église !",
+    "source": "71162574"
+  },
+  "a1-23-imperative/support/14/prompt": {
+    "text": "Complète : [[Ruf mich morgen ___!]] (appelle-moi)",
+    "source": "478a42d8"
+  },
+  "word/die Haltestelle/meaning": {
+    "text": "l’arrêt (de bus)",
+    "source": "7d169cb8"
+  },
+  "word/die Haltestelle/exampleTranslation": {
+    "text": "L’arrêt est là-bas.",
+    "source": "193cae07"
+  },
+  "word/die Ampel/meaning": {
+    "text": "le feu (de circulation)",
+    "source": "2d10078a"
+  },
+  "word/die Ampel/exampleTranslation": {
+    "text": "Le feu est rouge.",
+    "source": "6de6d005"
+  },
+  "word/die Kreuzung/meaning": {
+    "text": "le carrefour",
+    "source": "6903a56c"
+  },
+  "word/die Kreuzung/exampleTranslation": {
+    "text": "Au carrefour, allez à gauche.",
+    "source": "2446dd62"
+  },
+  "word/die Ecke/meaning": {
+    "text": "le coin",
+    "source": "c7c90feb"
+  },
+  "word/die Ecke/exampleTranslation": {
+    "text": "La pharmacie est au coin de la rue.",
+    "source": "fe3a5b4a"
+  },
+  "word/das Rathaus/meaning": {
+    "text": "la mairie",
+    "source": "bcd40066"
+  },
+  "word/das Rathaus/exampleTranslation": {
+    "text": "La mairie est vieille et belle.",
+    "source": "79d9bc74"
+  },
+  "word/die Kirche/meaning": {
+    "text": "l’église",
+    "source": "3d5cf73f"
+  },
+  "word/die Kirche/exampleTranslation": {
+    "text": "À côté de l’église, il y a un café.",
+    "source": "d65fcb7c"
+  },
+  "word/die Moschee/meaning": {
+    "text": "la mosquée",
+    "source": "530a7a23"
+  },
+  "word/die Moschee/exampleTranslation": {
+    "text": "La mosquée est dans la Bergstraße.",
+    "source": "3b49cee5"
+  },
+  "word/der Park/meaning": {
+    "text": "le parc",
+    "source": "7c03540d"
+  },
+  "word/der Park/exampleTranslation": {
+    "text": "Nous nous promenons dans le parc.",
+    "source": "8d563549"
+  },
+  "word/der Platz/meaning": {
+    "text": "la place",
+    "source": "8cfac515"
+  },
+  "word/der Platz/exampleTranslation": {
+    "text": "Sur la place, il y a un marché.",
+    "source": "bcfe1a4f"
+  },
+  "word/das Museum/meaning": {
+    "text": "le musée",
+    "source": "f0045cb0"
+  },
+  "word/das Museum/exampleTranslation": {
+    "text": "Le musée est fermé le lundi.",
+    "source": "cc0e0c90"
+  },
+  "word/die Bibliothek/meaning": {
+    "text": "la bibliothèque",
+    "source": "890e6c7f"
+  },
+  "word/die Bibliothek/exampleTranslation": {
+    "text": "À la bibliothèque, c’est calme.",
+    "source": "0fea17d8"
+  },
+  "word/die Brücke/meaning": {
+    "text": "le pont",
+    "source": "438a6d13"
+  },
+  "word/die Brücke/exampleTranslation": {
+    "text": "Passez sur le pont.",
+    "source": "fac53f7c"
+  },
+  "word/das Zentrum/meaning": {
+    "text": "le centre-ville",
+    "source": "76bdccb0"
+  },
+  "word/das Zentrum/exampleTranslation": {
+    "text": "L’hôtel est dans le centre-ville.",
+    "source": "c1f9976e"
+  },
+  "word/der Stadtplan/meaning": {
+    "text": "le plan de la ville",
+    "source": "6cf5df6f"
+  },
+  "word/der Stadtplan/exampleTranslation": {
+    "text": "Tu as un plan de la ville ?",
+    "source": "51456808"
+  },
+  "word/die Richtung/meaning": {
+    "text": "la direction",
+    "source": "a3b70c49"
+  },
+  "word/die Richtung/exampleTranslation": {
+    "text": "C’est la bonne direction ?",
+    "source": "e7282604"
+  },
+  "word/abbiegen/meaning": {
+    "text": "tourner",
+    "source": "6379f1a5"
+  },
+  "word/abbiegen/exampleTranslation": {
+    "text": "Tournez à droite.",
+    "source": "b331a881"
+  },
+  "word/überqueren/meaning": {
+    "text": "traverser",
+    "source": "405e3ca2"
+  },
+  "word/überqueren/exampleTranslation": {
+    "text": "Traversez la rue.",
+    "source": "d0ea2445"
+  },
+  "word/gegenüber/meaning": {
+    "text": "en face de",
+    "source": "f43c79f4"
+  },
+  "word/gegenüber/exampleTranslation": {
+    "text": "La banque est en face de la gare.",
+    "source": "4192be88"
+  },
+  "word/neben/meaning": {
+    "text": "à côté de",
+    "source": "4e715553"
+  },
+  "word/neben/exampleTranslation": {
+    "text": "La poste est à côté de la banque.",
+    "source": "b45715ed"
+  },
+  "word/zwischen/meaning": {
+    "text": "entre",
+    "source": "085bcd95"
+  },
+  "word/zwischen/exampleTranslation": {
+    "text": "Le café est entre l’église et le musée.",
+    "source": "a990198e"
+  },
+  "word/bis zur/meaning": {
+    "text": "jusqu’à (un lieu)",
+    "source": "da42b619"
+  },
+  "word/bis zur/exampleTranslation": {
+    "text": "Allez jusqu’au feu.",
+    "source": "8dc3c066"
+  },
+  "word/entlang/meaning": {
+    "text": "le long de",
+    "source": "ab22dd3e"
+  },
+  "word/entlang/exampleTranslation": {
+    "text": "Suivez la rue.",
+    "source": "c10af38f"
+  },
+  "word/die Polizei/meaning": {
+    "text": "la police",
+    "source": "24ab8964"
+  },
+  "word/die Polizei/exampleTranslation": {
+    "text": "Appelle la police !",
+    "source": "7d02bafe"
   }
 }
