@@ -181,6 +181,8 @@ void main() {
       'a2-08-time-prepositions',
       'a2-09-perfect-separable',
       'a2-10-perfect-mixed',
+      'a2-11-past-modal-verbs',
+      'a2-12-past-narration',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).
