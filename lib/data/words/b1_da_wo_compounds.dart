@@ -1,0 +1,143 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 24 من B1: الإعلام والإنترنت.
+const b1DaWoCompoundsWords = <Word>[
+  Word(
+    'darüber',
+    'عن ذلك',
+    'Das ist ein Geheimnis. Sprich bitte nicht darüber!',
+    'هذا سرّ. لا تتحدّث عن ذلك من فضلك!',
+  ),
+  Word(
+    'worüber',
+    'عن ماذا',
+    'Worüber lacht ihr so laut?',
+    'عن ماذا تضحكون بصوت عالٍ هكذا؟',
+  ),
+  Word.noun(
+    _die,
+    'Mediathek',
+    'Mediatheken',
+    'مكتبة برامج على الإنترنت',
+    'Die Sendung kannst du in der Mediathek sehen.',
+    'يمكنك مشاهدة الحلقة في مكتبة البرامج على الإنترنت.',
+  ),
+  Word.noun(
+    _die,
+    'Schlagzeile',
+    'Schlagzeilen',
+    'عنوان رئيسي (في صحيفة)',
+    'Die Schlagzeile steht ganz oben auf der ersten Seite.',
+    'العنوان الرئيسي في أعلى الصفحة الأولى.',
+  ),
+  Word.noun(
+    _das,
+    'Interview',
+    'Interviews',
+    'مقابلة صحفية',
+    'Die Sängerin gibt heute ein Interview.',
+    'تُجري المغنّية اليوم مقابلة صحفية.',
+  ),
+  Word.noun(
+    _der,
+    'Blog',
+    'Blogs',
+    'مدوّنة',
+    'In ihrem Blog schreibt sie über das Kochen.',
+    'تكتب في مدوّنتها عن الطبخ.',
+  ),
+  Word(
+    'streamen',
+    'يشاهد بالبثّ عبر الإنترنت',
+    'Am Abend streamen wir oft eine Serie.',
+    'كثيراً ما نشاهد مسلسلاً عبر الإنترنت مساءً.',
+  ),
+  Word.noun(
+    _der,
+    'Podcast',
+    'Podcasts',
+    'بودكاست',
+    'Beim Kochen höre ich einen Podcast.',
+    'أسمع بودكاست وأنا أطبخ.',
+  ),
+  Word.noun(
+    _der,
+    'Beitrag',
+    'Beiträge',
+    'مساهمة / منشور',
+    'Dein Beitrag im Forum hat mir geholfen.',
+    'ساعدني منشورك في المنتدى.',
+  ),
+  Word(
+    'posten',
+    'ينشر (على الإنترنت)',
+    'Sie postet jeden Tag ein Foto.',
+    'تنشر صورة كلّ يوم.',
+  ),
+  Word.noun(
+    _der,
+    'Kommentar',
+    'Kommentare',
+    'تعليق',
+    'Unter dem Video stehen viele Kommentare.',
+    'توجد تعليقات كثيرة تحت الفيديو.',
+  ),
+  Word(
+    'recherchieren',
+    'يبحث عن معلومات',
+    'Für das Referat muss ich noch recherchieren.',
+    'ما زال عليّ أن أبحث عن معلومات للعرض.',
+  ),
+  Word.noun(
+    _die,
+    'Quelle',
+    'Quellen',
+    'مصدر',
+    'Aus welcher Quelle hast du diese Information?',
+    'من أيّ مصدر أخذت هذه المعلومة؟',
+  ),
+  Word.noun(
+    _die,
+    'Falschmeldung',
+    'Falschmeldungen',
+    'خبر كاذب',
+    'Die Falschmeldung wurde tausendmal geteilt.',
+    'شُورك الخبر الكاذب ألف مرّة.',
+  ),
+  Word.noun(
+    _das,
+    'Netzwerk',
+    'Netzwerke',
+    'شبكة',
+    'In sozialen Netzwerken lernt man neue Leute kennen.',
+    'يتعرّف المرء على ناس جدد في الشبكات الاجتماعية.',
+  ),
+  Word.noun(
+    _die,
+    'Recherche',
+    'Recherchen',
+    'بحث عن معلومات',
+    'Die Recherche für den Artikel dauerte eine Woche.',
+    'استغرق البحث عن معلومات للمقال أسبوعاً.',
+  ),
+  Word.noun(
+    _die,
+    'Reichweite',
+    null,
+    'عدد من يصلهم المحتوى',
+    'Ihr Kanal hat eine große Reichweite.',
+    'تصل قناتها إلى عدد كبير من الناس.',
+  ),
+  Word.noun(
+    _das,
+    'Abonnement',
+    'Abonnements',
+    'اشتراك',
+    'Ich habe mein Abonnement gekündigt.',
+    'ألغيت اشتراكي.',
+  ),
+];

@@ -11,7 +11,7 @@ const b1OhneStatt = Lesson(
     ExplanationSection(
       title: 'ohne … zu: من دون أن',
       body:
-          'نذكر شيئاً كان متوقَّعاً ولم يحدث. الفاعل نفسه في الجزأين:\n'
+          'نذكر شيئاً كان متوقَّعاً ولم يحدث. الفاعل نفسه في الجزأين.\n'
           'لا نستعمل [[nicht]] مع [[ohne]]: النفي موجود في الكلمة نفسها.',
       phrases: [
         Phrase(
@@ -23,7 +23,7 @@ const b1OhneStatt = Lesson(
     ExplanationSection(
       title: 'statt … zu: بدلاً من أن',
       body:
-          'نفعل شيئاً مكان شيء آخر:\n'
+          'نفعل شيئاً مكان شيء آخر.\n'
           'يمكن أيضاً قول [[anstatt … zu]] بنفس المعنى.',
       phrases: [
         Phrase(

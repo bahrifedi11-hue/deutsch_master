@@ -116,12 +116,15 @@ import 'lessons/a2_family_celebrations.dart';
 import 'lessons/a2_customs.dart';
 import 'lessons/a2_future.dart';
 import 'lessons/b1_adjective_endings.dart';
+import 'lessons/b1_adjectives_prep.dart';
 import 'lessons/b1_consequence.dart';
+import 'lessons/b1_da_wo_compounds.dart';
 import 'lessons/b1_genitive.dart';
 import 'lessons/b1_genitive_or_von.dart';
 import 'lessons/b1_genitive_prepositions.dart';
 import 'lessons/b1_je_desto.dart';
 import 'lessons/b1_n_declension.dart';
+import 'lessons/b1_noun_verb.dart';
 import 'lessons/b1_obwohl.dart';
 import 'lessons/b1_ohne_statt.dart';
 import 'lessons/b1_passive_modal.dart';
@@ -136,6 +139,8 @@ import 'lessons/b1_purpose.dart';
 import 'lessons/b1_state_passive.dart';
 import 'lessons/b1_time_clauses.dart';
 import 'lessons/b1_two_part_connectors.dart';
+import 'lessons/b1_verbs_prep_acc.dart';
+import 'lessons/b1_verbs_prep_dat.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -350,6 +355,11 @@ abstract final class Course {
         b1Consequence,
         b1TwoPartConnectors,
         b1JeDesto,
+        b1VerbsPrepAcc,
+        b1VerbsPrepDat,
+        b1DaWoCompounds,
+        b1AdjectivesPrep,
+        b1NounVerb,
       ],
     ),
     LevelDefinition(

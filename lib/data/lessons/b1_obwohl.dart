@@ -43,7 +43,7 @@ const b1Obwohl = Lesson(
       body:
           '[[obwohl]] تأتي مع المعلومة التي نتوقّع أن تمنع شيئاً، '
           'و[[trotzdem]] مع النتيجة غير المتوقّعة. و[[trotz]] يأتي بعدها '
-          'اسم في Genitiv:\n'
+          'اسم في Genitiv.\n'
           'وعكس [[obwohl]] هو [[weil]]: السبب الذي يفسّر النتيجة.',
       phrases: [
         Phrase('obwohl es regnet', 'رغم أنّها تمطر (جملة)'),

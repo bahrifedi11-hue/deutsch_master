@@ -12,7 +12,7 @@ const b1PassiveModal = Lesson(
       title: 'الشكل',
       body:
           'الفعل المساعد في المكان الثاني، وفي الآخر Partizip II + '
-          '[[werden]]:\n'
+          '[[werden]].\n'
           '[[werden]] هنا مصدر لا يتغيّر. الفعل المساعد وحده يتصرّف.',
       phrases: [
         Phrase('Der Müll muss getrennt werden.', 'يجب فرز القمامة.'),

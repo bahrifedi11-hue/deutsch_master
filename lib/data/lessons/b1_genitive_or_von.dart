@@ -25,7 +25,7 @@ const b1GenitiveOrVon = Lesson(
     ExplanationSection(
       title: 'متى تكون von ضرورية؟',
       body:
-          'حين لا توجد أداة ولا صفة تُظهر حالة Genitiv، نستعمل [[von]]:\n'
+          'حين لا توجد أداة ولا صفة تُظهر حالة Genitiv، نستعمل [[von]].\n'
           'مع أسماء المدن الاثنان ممكنان: [[die Geschichte von Berlin]] أو '
           '[[die Geschichte Berlins]].',
       phrases: [

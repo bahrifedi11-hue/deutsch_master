@@ -12,7 +12,7 @@ const b1PassivePresent = Lesson(
       title: 'الشكل',
       body:
           'نصرّف [[werden]] في المكان الثاني، ونضع Partizip II في آخر '
-          'الجملة:\n'
+          'الجملة.\n'
           'تذكّر: [[ich werde, du wirst, er/sie/es wird, wir werden, ihr '
           'werdet, sie werden]].',
       phrases: [

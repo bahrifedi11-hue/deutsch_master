@@ -11,7 +11,7 @@ const b1PassivePast = Lesson(
     ExplanationSection(
       title: 'Präteritum: في الأخبار المكتوبة',
       body:
-          'نستعمل [[wurde]] مع Partizip II:\n'
+          'نستعمل [[wurde]] مع Partizip II.\n'
           'التصريف: [[ich wurde, du wurdest, er wurde, wir wurden, ihr '
           'wurdet, sie wurden]].',
       phrases: [
