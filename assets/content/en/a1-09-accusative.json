@@ -1,14 +1,434 @@
 {
+  "a1-09-accusative/title": {
+    "text": "The accusative: the direct object",
+    "source": "d36f1933"
+  },
+  "a1-09-accusative/sections/0/title": {
+    "text": "What is the direct object?",
+    "source": "e2ffb22b"
+  },
+  "a1-09-accusative/sections/0/body": {
+    "text": "The direct object is the thing or person that the action is done to: [[Ich schicke einen Brief.]] (I send what? A letter.)\nWe ask for it with [[Was?]] for things and [[Wen?]] for people: [[Was schickst du?]] — [[Wen besuchst du?]]",
+    "source": "2942826d"
+  },
+  "a1-09-accusative/sections/1/title": {
+    "text": "Only the masculine changes",
+    "source": "194ac70d"
+  },
+  "a1-09-accusative/sections/1/body": {
+    "text": "In the accusative (Akkusativ) only the masculine changes: [[der → den]], [[ein → einen]].\nFeminine, neuter and plural stay as they are.",
+    "source": "2e61c347"
+  },
+  "a1-09-accusative/sections/1/phrases/0/translation": {
+    "text": "I’m sending the letter.",
+    "source": "a9789a4a"
+  },
+  "a1-09-accusative/sections/1/phrases/1/translation": {
+    "text": "I’m sending a letter.",
+    "source": "920a74c2"
+  },
+  "a1-09-accusative/sections/1/phrases/2/translation": {
+    "text": "no change",
+    "source": "cbaa4230"
+  },
+  "a1-09-accusative/sections/1/phrases/3/translation": {
+    "text": "no change",
+    "source": "cbaa4230"
+  },
+  "a1-09-accusative/sections/1/phrases/4/translation": {
+    "text": "no change",
+    "source": "cbaa4230"
+  },
+  "a1-09-accusative/sections/2/title": {
+    "text": "Verbs with the accusative",
+    "source": "2c762ae9"
+  },
+  "a1-09-accusative/sections/2/body": {
+    "text": "Most verbs with a direct object take the accusative, for example: [[haben, brauchen, suchen, finden, bekommen, bestellen, schicken, verlieren]].\nThe expression [[es gibt]] (there is) also takes the accusative: [[Hier gibt es einen Briefkasten.]]",
+    "source": "fdbeaad2"
+  },
+  "a1-09-accusative/examples/0/translation": {
+    "text": "I need an envelope.",
+    "source": "b21da5b2"
+  },
+  "a1-09-accusative/examples/1/translation": {
+    "text": "He is getting a parcel.",
+    "source": "4b8b1366"
+  },
+  "a1-09-accusative/examples/2/translation": {
+    "text": "We are looking for the letterbox.",
+    "source": "62d473a6"
+  },
+  "a1-09-accusative/examples/3/translation": {
+    "text": "Do you have a stamp?",
+    "source": "a9961667"
+  },
+  "a1-09-accusative/examples/4/translation": {
+    "text": "Is there a letterbox here?",
+    "source": "8236027e"
+  },
+  "a1-09-accusative/examples/5/translation": {
+    "text": "Who are you visiting on Sunday?",
+    "source": "96dba971"
+  },
+  "a1-09-accusative/exercises/0/explanation": {
+    "text": "[[der Brief]] is masculine and is the direct object, so [[ein]] becomes [[einen]].",
+    "source": "a9081958"
+  },
+  "a1-09-accusative/exercises/0/translation": {
+    "text": "I’m writing a letter.",
+    "source": "0101147f"
+  },
+  "a1-09-accusative/exercises/1/explanation": {
+    "text": "[[die Postkarte]] is feminine, and feminine does not change: [[eine]].",
+    "source": "d5377f23"
+  },
+  "a1-09-accusative/exercises/1/translation": {
+    "text": "He is sending a postcard.",
+    "source": "d0de76f6"
+  },
+  "a1-09-accusative/exercises/2/explanation": {
+    "text": "[[der Briefkasten]] is the direct object of [[suchen]], so the article becomes [[den]].",
+    "source": "4c3af6a8"
+  },
   "a1-09-accusative/exercises/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-09-accusative/exercises/3/explanation": {
+    "text": "We ask about a person as direct object with [[Wen]]. [[Wer]] is for the subject.",
+    "source": "b4994f73"
+  },
+  "a1-09-accusative/exercises/3/translation": {
+    "text": "Who are you visiting today? – My aunt.",
+    "source": "cb944523"
+  },
+  "a1-09-accusative/exercises/4/translation": {
+    "text": "There is a letterbox here.",
+    "source": "41cb96d0"
+  },
+  "a1-09-accusative/quiz/0/translation": {
+    "text": "We are ordering a computer.",
+    "source": "4b25dc09"
   },
   "a1-09-accusative/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-09-accusative/quiz/2/translation": {
+    "text": "She is getting a parcel.",
+    "source": "620fd18b"
+  },
+  "a1-09-accusative/quiz/3/translation": {
+    "text": "Who do you see? – The postman.",
+    "source": "8009a32d"
+  },
+  "a1-09-accusative/quiz/4/translation": {
+    "text": "Is there a post office here?",
+    "source": "535755e7"
+  },
+  "a1-09-accusative/support/0/explanation": {
+    "text": "[[der Umschlag]] is masculine and a direct object: [[einen Umschlag]].",
+    "source": "38be8b6c"
+  },
+  "a1-09-accusative/support/0/translation": {
+    "text": "I need an envelope.",
+    "source": "b21da5b2"
+  },
+  "a1-09-accusative/support/1/explanation": {
+    "text": "[[der Bus]] is masculine and the direct object of [[sehen]]: [[den Bus]].",
+    "source": "f16033c7"
+  },
+  "a1-09-accusative/support/1/translation": {
+    "text": "Do you see the bus?",
+    "source": "b9159956"
+  },
+  "a1-09-accusative/support/2/explanation": {
+    "text": "[[der Mann]] is the subject (who is sending?), and [[den Brief]] is the direct object (what is he sending?).",
+    "source": "f4e93d75"
+  },
+  "a1-09-accusative/support/2/prompt": {
+    "text": "Which word is the direct object?",
+    "source": "f315acb6"
+  },
+  "a1-09-accusative/support/3/explanation": {
+    "text": "[[haben]] takes the accusative: [[einen Bruder]].",
+    "source": "bdb8ae8f"
+  },
+  "a1-09-accusative/support/3/translation": {
+    "text": "I have a brother.",
+    "source": "426c2124"
+  },
+  "a1-09-accusative/support/4/explanation": {
+    "text": "[[der Pullover]] is masculine and a direct object: [[einen Pullover]].",
+    "source": "02be65ee"
+  },
+  "a1-09-accusative/support/4/prompt": {
+    "text": "Complete: [[Er kauft ___ Pullover.]] (indefinite article)",
+    "source": "852aa6d1"
+  },
+  "a1-09-accusative/support/5/explanation": {
+    "text": "[[die Briefmarke]] is feminine, and feminine does not change in the accusative.",
+    "source": "3d41799f"
+  },
+  "a1-09-accusative/support/5/translation": {
+    "text": "I’m sticking the stamp on the letter.",
+    "source": "9f53dcc1"
+  },
+  "a1-09-accusative/support/6/explanation": {
+    "text": "[[das Päckchen]] is neuter, and neuter does not change in the accusative.",
+    "source": "707e6dd6"
+  },
+  "a1-09-accusative/support/6/translation": {
+    "text": "We are sending the small parcel.",
+    "source": "dbccb271"
+  },
+  "a1-09-accusative/support/7/explanation": {
+    "text": "The plural does not change in the accusative: [[die Briefe]].",
+    "source": "382cedac"
+  },
   "a1-09-accusative/support/7/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-09-accusative/support/8/explanation": {
+    "text": "Only the masculine changes: [[Ich suche den Laden.]] [[die Post]] and [[das Hotel]] stay as they are.",
+    "source": "c17d56ae"
+  },
+  "a1-09-accusative/support/8/prompt": {
+    "text": "Which noun changes its article when it becomes a direct object?",
+    "source": "516740de"
+  },
+  "a1-09-accusative/support/9/explanation": {
+    "text": "[[die Briefmarke]] is feminine, so [[eine]] stays.",
+    "source": "f3021393"
+  },
+  "a1-09-accusative/support/9/translation": {
+    "text": "Do you have a stamp?",
+    "source": "a9961667"
+  },
+  "a1-09-accusative/support/10/explanation": {
+    "text": "We ask about a thing with [[Was]].",
+    "source": "89655821"
+  },
+  "a1-09-accusative/support/10/translation": {
+    "text": "What are you ordering? – A pizza.",
+    "source": "b5c4417d"
+  },
+  "a1-09-accusative/support/11/explanation": {
+    "text": "The postman is the subject here (he is the one who comes), so we ask with [[Wer]], not [[Wen]].",
+    "source": "774d6b54"
+  },
+  "a1-09-accusative/support/11/translation": {
+    "text": "Who is coming today? – The postman.",
+    "source": "8c5457d5"
+  },
+  "a1-09-accusative/support/12/explanation": {
+    "text": "The father is a person and a direct object, so we ask with [[Wen]].",
+    "source": "d7fdd002"
+  },
+  "a1-09-accusative/support/12/prompt": {
+    "text": "Which question fits the answer: [[Ich rufe meinen Vater an.]]",
+    "source": "3a9506eb"
+  },
+  "a1-09-accusative/support/13/explanation": {
+    "text": "[[Wen]] for a person as direct object, then the verb [[triffst]].",
+    "source": "e6f30522"
+  },
+  "a1-09-accusative/support/13/translation": {
+    "text": "Who are you meeting today?",
+    "source": "9fb3c4c9"
+  },
+  "a1-09-accusative/support/14/explanation": {
+    "text": "The person you love is the direct object, so we say [[Wen liebst du?]]",
+    "source": "c1190ef3"
+  },
+  "a1-09-accusative/support/14/prompt": {
+    "text": "Write the question word: [[___ liebst du?]] (Who do you love?)",
+    "source": "148dcce0"
+  },
+  "word/der Brief/meaning": {
+    "text": "the letter",
+    "source": "160b6368"
+  },
+  "word/der Brief/exampleTranslation": {
+    "text": "I’m writing a letter.",
+    "source": "0101147f"
+  },
+  "word/die Briefmarke/meaning": {
+    "text": "the stamp",
+    "source": "219f9d10"
+  },
+  "word/die Briefmarke/exampleTranslation": {
+    "text": "I need a stamp.",
+    "source": "17e4d38d"
+  },
+  "word/das Paket/meaning": {
+    "text": "the parcel",
+    "source": "0da3b752"
+  },
+  "word/das Paket/exampleTranslation": {
+    "text": "The parcel is heavy.",
+    "source": "70732794"
+  },
+  "word/der Umschlag/meaning": {
+    "text": "the envelope",
+    "source": "54b7ece8"
+  },
+  "word/der Umschlag/exampleTranslation": {
+    "text": "The letter is in the envelope.",
+    "source": "59888778"
+  },
+  "word/die Post/meaning": {
+    "text": "the post, the post office",
+    "source": "7f05e70c"
+  },
+  "word/die Post/exampleTranslation": {
+    "text": "The post office is open until 6 p.m.",
+    "source": "05b57329"
+  },
+  "word/der Briefkasten/meaning": {
+    "text": "the letterbox",
+    "source": "b75fcc7b"
+  },
+  "word/der Briefkasten/exampleTranslation": {
+    "text": "The letterbox is on the corner.",
+    "source": "28baf498"
+  },
+  "word/die Postkarte/meaning": {
+    "text": "the postcard",
+    "source": "626be4fa"
+  },
+  "word/die Postkarte/exampleTranslation": {
+    "text": "We are sending a postcard from Vienna.",
+    "source": "65c74c03"
+  },
+  "word/das Päckchen/meaning": {
+    "text": "the small parcel",
+    "source": "dd7328a3"
+  },
+  "word/das Päckchen/exampleTranslation": {
+    "text": "The small parcel is coming tomorrow.",
+    "source": "7212f5b8"
+  },
+  "word/der Absender/meaning": {
+    "text": "the sender",
+    "source": "29900add"
+  },
+  "word/der Absender/exampleTranslation": {
+    "text": "The sender is at the top left.",
+    "source": "95f75f63"
+  },
+  "word/der Empfänger/meaning": {
+    "text": "the recipient",
+    "source": "983a160e"
+  },
+  "word/der Empfänger/exampleTranslation": {
+    "text": "Who is the recipient?",
+    "source": "63dd1413"
+  },
+  "word/die Postleitzahl/meaning": {
+    "text": "the postcode",
+    "source": "e8c6bad4"
+  },
+  "word/die Postleitzahl/exampleTranslation": {
+    "text": "What is the postcode?",
+    "source": "ce3b3f60"
+  },
+  "word/die Hausnummer/meaning": {
+    "text": "the house number",
+    "source": "4ce497ec"
+  },
+  "word/die Hausnummer/exampleTranslation": {
+    "text": "The house number is twelve.",
+    "source": "6478adf8"
+  },
+  "word/bekommen/meaning": {
+    "text": "to get, to receive",
+    "source": "4be2a7c5"
+  },
+  "word/bekommen/exampleTranslation": {
+    "text": "I’m getting a letter.",
+    "source": "085272ad"
+  },
+  "word/bestellen/meaning": {
+    "text": "to order",
+    "source": "09469a8e"
+  },
+  "word/bestellen/exampleTranslation": {
+    "text": "He is ordering a table online.",
+    "source": "6ac1f94d"
+  },
+  "word/schicken/meaning": {
+    "text": "to send",
+    "source": "e302b011"
+  },
+  "word/schicken/exampleTranslation": {
+    "text": "We are sending a parcel to Tunis.",
+    "source": "afe0c366"
+  },
+  "word/verlieren/meaning": {
+    "text": "to lose",
+    "source": "f5305f43"
+  },
+  "word/verlieren/exampleTranslation": {
+    "text": "I often lose my key.",
+    "source": "4c3cb55a"
+  },
+  "word/abgeben/meaning": {
+    "text": "to hand in",
+    "source": "0f04c65a"
+  },
+  "word/abgeben/exampleTranslation": {
+    "text": "I’m handing in the parcel at the post office.",
+    "source": "bb90ce09"
+  },
+  "word/liefern/meaning": {
+    "text": "to deliver",
+    "source": "bcb2e3d7"
+  },
+  "word/liefern/exampleTranslation": {
+    "text": "The company delivers tomorrow.",
+    "source": "58a0ed74"
+  },
+  "word/kleben/meaning": {
+    "text": "to stick",
+    "source": "7788c153"
+  },
+  "word/kleben/exampleTranslation": {
+    "text": "I’m sticking the stamp on the letter.",
+    "source": "9f53dcc1"
+  },
+  "word/wiegen/meaning": {
+    "text": "to weigh",
+    "source": "c41f41db"
+  },
+  "word/wiegen/exampleTranslation": {
+    "text": "The parcel weighs two kilos.",
+    "source": "9e4283d9"
+  },
+  "word/es gibt/meaning": {
+    "text": "there is, there are",
+    "source": "85664d76"
+  },
+  "word/es gibt/exampleTranslation": {
+    "text": "There is a letterbox here.",
+    "source": "41cb96d0"
+  },
+  "word/wen/meaning": {
+    "text": "who(m) (direct object)",
+    "source": "77bab1ca"
+  },
+  "word/wen/exampleTranslation": {
+    "text": "Who are you visiting?",
+    "source": "95f02f66"
+  },
+  "word/das Ding/meaning": {
+    "text": "the thing",
+    "source": "6f401999"
+  },
+  "word/das Ding/exampleTranslation": {
+    "text": "What kind of thing is that?",
+    "source": "5ba6a01c"
   }
 }

@@ -1,26 +1,466 @@
 {
+  "a1-13-time/title": {
+    "text": "Telling the time",
+    "source": "740ba301"
+  },
   "a1-13-time/sections/0/title": {
     "text": "What time is it?",
     "source": "8740e150"
+  },
+  "a1-13-time/sections/0/body": {
+    "text": "We ask: [[Wie spät ist es?]] or [[Wie viel Uhr ist es?]]\nAnd we answer: [[Es ist …]]",
+    "source": "8a3d3861"
+  },
+  "a1-13-time/sections/1/title": {
+    "text": "The official form (24 hours)",
+    "source": "e5572499"
+  },
+  "a1-13-time/sections/1/body": {
+    "text": "At stations, for appointments and on the radio we say the hour, then [[Uhr]], then the minutes, and we count up to 24:",
+    "source": "68f07a9b"
+  },
+  "a1-13-time/sections/1/phrases/0/translation": {
+    "text": "eight o’clock",
+    "source": "495f6c67"
+  },
+  "a1-13-time/sections/1/phrases/1/translation": {
+    "text": "half past two in the afternoon",
+    "source": "41f9310c"
+  },
+  "a1-13-time/sections/1/phrases/2/translation": {
+    "text": "a quarter past eight in the evening",
+    "source": "ab34eb45"
+  },
+  "a1-13-time/sections/2/title": {
+    "text": "The everyday form",
+    "source": "4a85d020"
+  },
+  "a1-13-time/sections/2/body": {
+    "text": "In everyday speech we count up to 12 and use [[nach]] (past), [[vor]] (to) and [[Viertel]] (quarter):",
+    "source": "9653cc52"
+  },
+  "a1-13-time/sections/2/phrases/0/translation": {
+    "text": "ten past eight",
+    "source": "996013b2"
+  },
+  "a1-13-time/sections/2/phrases/1/translation": {
+    "text": "a quarter past three",
+    "source": "5446d45b"
+  },
+  "a1-13-time/sections/2/phrases/2/translation": {
+    "text": "a quarter to four",
+    "source": "390aff6f"
+  },
+  "a1-13-time/sections/2/phrases/3/translation": {
+    "text": "five to twelve",
+    "source": "1e1dd9bc"
+  },
+  "a1-13-time/sections/3/title": {
+    "text": "Watch out: halb",
+    "source": "5bd84082"
+  },
+  "a1-13-time/sections/3/body": {
+    "text": "[[halb drei]] = 2:30, not 3:30! It means “halfway to three”.\nSo we always name the next hour: [[halb acht]] = 7:30.",
+    "source": "138b38f3"
+  },
+  "a1-13-time/sections/3/phrases/0/translation": {
+    "text": "half past two",
+    "source": "bac42be5"
+  },
+  "a1-13-time/sections/3/phrases/1/translation": {
+    "text": "half past seven",
+    "source": "dd76b720"
+  },
+  "a1-13-time/sections/3/phrases/2/translation": {
+    "text": "half past twelve",
+    "source": "08a956c8"
+  },
+  "a1-13-time/sections/4/title": {
+    "text": "At what time? um",
+    "source": "e0b89611"
+  },
+  "a1-13-time/sections/4/body": {
+    "text": "We ask when something happens with [[Um wie viel Uhr …?]] and answer with [[um]]: [[Um wie viel Uhr beginnt der Kurs? – Um neun.]]\nFor a period of time: [[von … bis]]: [[von neun bis zwölf]].",
+    "source": "c20819fe"
+  },
+  "a1-13-time/examples/0/translation": {
+    "text": "What time is it? – It is half past six.",
+    "source": "ed8891e1"
+  },
+  "a1-13-time/examples/1/translation": {
+    "text": "The train leaves at 5:45 p.m.",
+    "source": "bca7adfa"
+  },
+  "a1-13-time/examples/2/translation": {
+    "text": "I get up at a quarter past six.",
+    "source": "70fe9c06"
+  },
+  "a1-13-time/examples/3/translation": {
+    "text": "The break lasts twenty minutes.",
+    "source": "fa067355"
+  },
+  "a1-13-time/examples/4/translation": {
+    "text": "The doctor is there from eight to twelve.",
+    "source": "ce16e97a"
+  },
+  "a1-13-time/examples/5/translation": {
+    "text": "Please be on time!",
+    "source": "6f8f1909"
+  },
+  "a1-13-time/exercises/0/explanation": {
+    "text": "[[halb fünf]] = halfway to five, that is, 4:30.",
+    "source": "88fc2548"
   },
   "a1-13-time/exercises/0/prompt": {
     "text": "What time is it?",
     "source": "8740e150"
   },
+  "a1-13-time/exercises/1/explanation": {
+    "text": "15 minutes after nine = a quarter past nine: [[Viertel nach neun]].",
+    "source": "68e2e72c"
+  },
+  "a1-13-time/exercises/1/prompt": {
+    "text": "How do you say 9:15 in everyday speech?",
+    "source": "bf292517"
+  },
+  "a1-13-time/exercises/2/explanation": {
+    "text": "With clock times we use [[um]]: [[um acht Uhr]].",
+    "source": "d0fe7007"
+  },
+  "a1-13-time/exercises/2/translation": {
+    "text": "The film starts at eight o’clock.",
+    "source": "bdf01ab9"
+  },
+  "a1-13-time/exercises/3/explanation": {
+    "text": "The official form: the hour ([[achtzehn]]), then [[Uhr]], then the minutes ([[zwanzig]]).",
+    "source": "07896b4a"
+  },
+  "a1-13-time/exercises/3/prompt": {
+    "text": "What time is it?",
+    "source": "546c39e7"
+  },
+  "a1-13-time/exercises/4/explanation": {
+    "text": "[[Wie spät ist es?]] is the most common question about the time.",
+    "source": "04d04ea8"
+  },
+  "a1-13-time/exercises/4/translation": {
+    "text": "What time is it now?",
+    "source": "ef814bd3"
+  },
+  "a1-13-time/quiz/0/prompt": {
+    "text": "What time is it?",
+    "source": "546c39e7"
+  },
+  "a1-13-time/quiz/1/prompt": {
+    "text": "How do you say 6:45 in everyday speech?",
+    "source": "f01742f9"
+  },
   "a1-13-time/quiz/2/prompt": {
     "text": "What time is it?",
     "source": "8740e150"
+  },
+  "a1-13-time/quiz/3/prompt": {
+    "text": "How do you say 1:30?",
+    "source": "5ac4f596"
+  },
+  "a1-13-time/quiz/4/translation": {
+    "text": "What time does the bus come?",
+    "source": "b089ba3d"
+  },
+  "a1-13-time/support/0/explanation": {
+    "text": "[[dreizehn Uhr]] = 13, then [[fünfundvierzig]] = 45 minutes.",
+    "source": "98ee15fc"
+  },
+  "a1-13-time/support/0/prompt": {
+    "text": "What time is it?",
+    "source": "546c39e7"
+  },
+  "a1-13-time/support/1/explanation": {
+    "text": "The hour, then [[Uhr]], then the minutes: [[neunzehn Uhr fünf]].",
+    "source": "e467567d"
+  },
+  "a1-13-time/support/1/prompt": {
+    "text": "How does a radio presenter say 19:05?",
+    "source": "9097ed88"
+  },
+  "a1-13-time/support/2/explanation": {
+    "text": "In the official form [[Uhr]] comes between the hour and the minutes.",
+    "source": "8014cca9"
+  },
+  "a1-13-time/support/2/translation": {
+    "text": "The train leaves at half past ten.",
+    "source": "8f1c7756"
+  },
+  "a1-13-time/support/3/prompt": {
+    "text": "Write the time 7:00 in German: [[sieben ___]]",
+    "source": "30844fa0"
+  },
+  "a1-13-time/support/4/explanation": {
+    "text": "[[nach]] = past: twenty minutes past three = 3:20.",
+    "source": "6656e042"
   },
   "a1-13-time/support/4/prompt": {
     "text": "What time is it?",
     "source": "8740e150"
   },
+  "a1-13-time/support/5/explanation": {
+    "text": "[[vor]] = to: ten minutes to eight = 7:50.",
+    "source": "6deca0b4"
+  },
   "a1-13-time/support/5/prompt": {
     "text": "What time is it?",
     "source": "8740e150"
   },
+  "a1-13-time/support/6/explanation": {
+    "text": "1:45 = a quarter to two: [[Viertel vor zwei]].",
+    "source": "d7d687e2"
+  },
+  "a1-13-time/support/6/translation": {
+    "text": "It is a quarter to two.",
+    "source": "1d426ab6"
+  },
+  "a1-13-time/support/7/explanation": {
+    "text": "A quarter past four: [[Viertel nach vier]].",
+    "source": "874eaf1c"
+  },
+  "a1-13-time/support/7/prompt": {
+    "text": "Complete: 4:15 = [[Viertel ___ vier]]",
+    "source": "d9cbe6b0"
+  },
+  "a1-13-time/support/8/explanation": {
+    "text": "[[halb neun]] = halfway to nine = 8:30.",
+    "source": "68478941"
+  },
   "a1-13-time/support/8/prompt": {
     "text": "What time is it?",
     "source": "8740e150"
+  },
+  "a1-13-time/support/9/explanation": {
+    "text": "We name the next hour: 5:30 = [[halb sechs]].",
+    "source": "6c86fb67"
+  },
+  "a1-13-time/support/9/prompt": {
+    "text": "How do you say 5:30?",
+    "source": "8086bbe2"
+  },
+  "a1-13-time/support/10/explanation": {
+    "text": "12:30 = halfway to one: [[halb eins]].",
+    "source": "1abab51f"
+  },
+  "a1-13-time/support/10/translation": {
+    "text": "We eat at half past twelve.",
+    "source": "bbd04812"
+  },
+  "a1-13-time/support/11/prompt": {
+    "text": "Write 9:30 in everyday speech: [[halb ___]]",
+    "source": "600964c7"
+  },
+  "a1-13-time/support/12/explanation": {
+    "text": "With clock times we always use [[um]].",
+    "source": "acc1d44d"
+  },
+  "a1-13-time/support/12/translation": {
+    "text": "I get up at six.",
+    "source": "20157073"
+  },
+  "a1-13-time/support/13/explanation": {
+    "text": "The answer starts with [[Um]], so the question is about a time: [[Um wie viel Uhr …?]]",
+    "source": "6dd243ae"
+  },
+  "a1-13-time/support/13/prompt": {
+    "text": "Which question fits the answer: [[Um zehn.]]",
+    "source": "732f358b"
+  },
+  "a1-13-time/support/14/explanation": {
+    "text": "[[von … bis]] for the start and the end.",
+    "source": "d8781d99"
+  },
+  "a1-13-time/support/14/translation": {
+    "text": "The course is from nine to twelve.",
+    "source": "3e86608d"
+  },
+  "word/die Uhrzeit/meaning": {
+    "text": "the time (on the clock)",
+    "source": "c6cc3e60"
+  },
+  "word/die Uhrzeit/exampleTranslation": {
+    "text": "What is the time?",
+    "source": "8740e150"
+  },
+  "word/die Stunde/meaning": {
+    "text": "the hour",
+    "source": "c6f093d2"
+  },
+  "word/die Stunde/exampleTranslation": {
+    "text": "The film is two hours long.",
+    "source": "a46f242b"
+  },
+  "word/die Minute/meaning": {
+    "text": "the minute",
+    "source": "e4e7b9dc"
+  },
+  "word/die Minute/exampleTranslation": {
+    "text": "I’m coming in five minutes.",
+    "source": "ea1348c1"
+  },
+  "word/die Sekunde/meaning": {
+    "text": "the second",
+    "source": "4bdab686"
+  },
+  "word/die Sekunde/exampleTranslation": {
+    "text": "Wait a second!",
+    "source": "d853b29c"
+  },
+  "word/halb/meaning": {
+    "text": "half (in clock times)",
+    "source": "9b7df181"
+  },
+  "word/halb/exampleTranslation": {
+    "text": "It is half past two.",
+    "source": "1bcbba67"
+  },
+  "word/das Viertel/meaning": {
+    "text": "the quarter",
+    "source": "4de8fa85"
+  },
+  "word/das Viertel/exampleTranslation": {
+    "text": "It is a quarter past eight.",
+    "source": "36862f14"
+  },
+  "word/nach/meaning": {
+    "text": "past, after (time)",
+    "source": "2d2f8e99"
+  },
+  "word/nach/exampleTranslation": {
+    "text": "It is ten past four.",
+    "source": "e516ddfa"
+  },
+  "word/vor/meaning": {
+    "text": "to, before (time)",
+    "source": "ded40f45"
+  },
+  "word/vor/exampleTranslation": {
+    "text": "It is five to twelve.",
+    "source": "44e25663"
+  },
+  "word/um/meaning": {
+    "text": "at (a clock time)",
+    "source": "53a08d8c"
+  },
+  "word/um/exampleTranslation": {
+    "text": "The course starts at nine.",
+    "source": "aaa1df56"
+  },
+  "word/der Vormittag/meaning": {
+    "text": "the morning (before noon)",
+    "source": "a5a52c0e"
+  },
+  "word/der Vormittag/exampleTranslation": {
+    "text": "In the morning I work.",
+    "source": "a8a6f54f"
+  },
+  "word/der Mittag/meaning": {
+    "text": "the noon, the midday",
+    "source": "412906c6"
+  },
+  "word/der Mittag/exampleTranslation": {
+    "text": "At midday I eat soup.",
+    "source": "30a35210"
+  },
+  "word/der Nachmittag/meaning": {
+    "text": "the afternoon",
+    "source": "109aaf62"
+  },
+  "word/der Nachmittag/exampleTranslation": {
+    "text": "In the afternoon I go for a walk.",
+    "source": "a9c003e4"
+  },
+  "word/die Mitternacht/meaning": {
+    "text": "the midnight",
+    "source": "4d35652e"
+  },
+  "word/die Mitternacht/exampleTranslation": {
+    "text": "At midnight I’m asleep.",
+    "source": "2be3ea40"
+  },
+  "word/der Wecker/meaning": {
+    "text": "the alarm clock",
+    "source": "1bece51e"
+  },
+  "word/der Wecker/exampleTranslation": {
+    "text": "The alarm clock rings at six.",
+    "source": "cd83869b"
+  },
+  "word/pünktlich/meaning": {
+    "text": "on time, punctual",
+    "source": "725c4dad"
+  },
+  "word/pünktlich/exampleTranslation": {
+    "text": "The train is on time.",
+    "source": "ce64cac7"
+  },
+  "word/die Verspätung/meaning": {
+    "text": "the delay",
+    "source": "c7234678"
+  },
+  "word/die Verspätung/exampleTranslation": {
+    "text": "The bus is ten minutes late.",
+    "source": "fa8b2a10"
+  },
+  "word/dauern/meaning": {
+    "text": "to last, to take (time)",
+    "source": "ce89c6f7"
+  },
+  "word/dauern/exampleTranslation": {
+    "text": "How long is the course?",
+    "source": "ca040217"
+  },
+  "word/bis/meaning": {
+    "text": "until",
+    "source": "4518045e"
+  },
+  "word/bis/exampleTranslation": {
+    "text": "I work until five.",
+    "source": "6126217c"
+  },
+  "word/ab/meaning": {
+    "text": "from … on",
+    "source": "304ef642"
+  },
+  "word/ab/exampleTranslation": {
+    "text": "The café is open from eight o’clock.",
+    "source": "688b3593"
+  },
+  "word/von/meaning": {
+    "text": "from",
+    "source": "79de3838"
+  },
+  "word/von/exampleTranslation": {
+    "text": "The course is from nine to twelve.",
+    "source": "3e86608d"
+  },
+  "word/die Dauer/meaning": {
+    "text": "the duration",
+    "source": "90827703"
+  },
+  "word/die Dauer/exampleTranslation": {
+    "text": "The duration is one hour.",
+    "source": "2632b074"
+  },
+  "word/morgens/meaning": {
+    "text": "in the mornings",
+    "source": "e35fd4e5"
+  },
+  "word/morgens/exampleTranslation": {
+    "text": "In the mornings I drink tea.",
+    "source": "f67b1f5d"
+  },
+  "word/abends/meaning": {
+    "text": "in the evenings",
+    "source": "3dbd1c34"
+  },
+  "word/abends/exampleTranslation": {
+    "text": "In the evenings I read.",
+    "source": "86d52aa6"
   }
 }

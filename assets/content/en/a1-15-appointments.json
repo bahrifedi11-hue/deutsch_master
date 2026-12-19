@@ -1,4 +1,120 @@
 {
+  "a1-15-appointments/title": {
+    "text": "Appointments and dates",
+    "source": "ce70cc8f"
+  },
+  "a1-15-appointments/sections/0/title": {
+    "text": "um, am and im",
+    "source": "af6aac07"
+  },
+  "a1-15-appointments/sections/0/body": {
+    "text": "Each kind of time has its own preposition:\n[[um]] + clock time: [[um 10 Uhr]].\n[[am]] + day, date or part of the day: [[am Montag]], [[am 3. Mai]], [[am Abend]]. But: [[in der Nacht]].\n[[im]] + month or season: [[im Mai]], [[im Herbst]].\nFor a period: [[von … bis]], and for a start: [[ab]] ([[ab Montag]]).",
+    "source": "d8bfd920"
+  },
+  "a1-15-appointments/sections/0/phrases/0/translation": {
+    "text": "at half past eight",
+    "source": "d5d227f5"
+  },
+  "a1-15-appointments/sections/0/phrases/1/translation": {
+    "text": "on Friday",
+    "source": "6c3ffd41"
+  },
+  "a1-15-appointments/sections/0/phrases/2/translation": {
+    "text": "at the weekend",
+    "source": "a486fe68"
+  },
+  "a1-15-appointments/sections/0/phrases/3/translation": {
+    "text": "in August",
+    "source": "3a7e1d22"
+  },
+  "a1-15-appointments/sections/0/phrases/4/translation": {
+    "text": "in winter",
+    "source": "7b7006a0"
+  },
+  "a1-15-appointments/sections/1/title": {
+    "text": "Ordinal numbers for dates",
+    "source": "4d4d37a7"
+  },
+  "a1-15-appointments/sections/1/body": {
+    "text": "From 1 to 19 we add [[-te]], and from 20 up [[-ste]]: [[der vierte]], [[der zwanzigste]].\nThree are irregular: [[der erste]] (1), [[der dritte]] (3), [[der siebte]] (7).\nWe write an ordinal number with a full stop: [[der 3. Mai]] = [[der dritte Mai]].\nWith [[am]] the ending becomes [[-en]]: [[am ersten Mai]], [[am zwanzigsten Juli]].",
+    "source": "029cbb17"
+  },
+  "a1-15-appointments/sections/1/phrases/0/translation": {
+    "text": "Today is the second of March.",
+    "source": "682b8ae1"
+  },
+  "a1-15-appointments/sections/1/phrases/1/translation": {
+    "text": "My birthday is on the seventh of June.",
+    "source": "14050f53"
+  },
+  "a1-15-appointments/sections/1/phrases/2/translation": {
+    "text": "What is the date today?",
+    "source": "ae13ae74"
+  },
+  "a1-15-appointments/sections/2/title": {
+    "text": "Making an appointment",
+    "source": "f212c554"
+  },
+  "a1-15-appointments/sections/2/body": {
+    "text": "Useful sentences on the phone or at the doctor’s:",
+    "source": "43c1671e"
+  },
+  "a1-15-appointments/sections/2/phrases/0/translation": {
+    "text": "I’d like to make an appointment.",
+    "source": "cd7cef25"
+  },
+  "a1-15-appointments/sections/2/phrases/1/translation": {
+    "text": "Do you have time on Friday?",
+    "source": "7c4cf940"
+  },
+  "a1-15-appointments/sections/2/phrases/2/translation": {
+    "text": "Is ten o’clock all right?",
+    "source": "1690d8c2"
+  },
+  "a1-15-appointments/sections/2/phrases/3/translation": {
+    "text": "That suits me well.",
+    "source": "e20fc5f0"
+  },
+  "a1-15-appointments/sections/2/phrases/4/translation": {
+    "text": "Unfortunately not. I don’t have time.",
+    "source": "94ea8a6c"
+  },
+  "a1-15-appointments/sections/2/phrases/5/translation": {
+    "text": "I have to cancel the appointment.",
+    "source": "e98d8a84"
+  },
+  "a1-15-appointments/examples/0/translation": {
+    "text": "The course starts on the first of September.",
+    "source": "bfdebab8"
+  },
+  "a1-15-appointments/examples/1/translation": {
+    "text": "In autumn I’m on holiday.",
+    "source": "4715ebd8"
+  },
+  "a1-15-appointments/examples/2/translation": {
+    "text": "Do you have time on Tuesday at nine?",
+    "source": "c402fae5"
+  },
+  "a1-15-appointments/examples/3/translation": {
+    "text": "The surgery is open from eight o’clock.",
+    "source": "636ba62c"
+  },
+  "a1-15-appointments/examples/4/translation": {
+    "text": "Can we postpone the appointment?",
+    "source": "094b97d8"
+  },
+  "a1-15-appointments/examples/5/translation": {
+    "text": "Next week suits me well.",
+    "source": "ede52b90"
+  },
+  "a1-15-appointments/exercises/0/explanation": {
+    "text": "With the days of the week we use [[am]]: [[am Samstag]].",
+    "source": "6ea80f27"
+  },
+  "a1-15-appointments/exercises/0/translation": {
+    "text": "We are meeting on Saturday.",
+    "source": "5cb9874c"
+  },
   "a1-15-appointments/exercises/1/explanation": {
     "text": "With months we use [[im]]: [[im April]].",
     "source": "60dc632a"
@@ -7,8 +123,352 @@
     "text": "My birthday is in April.",
     "source": "458c697e"
   },
+  "a1-15-appointments/exercises/2/explanation": {
+    "text": "3. = [[dritte]] (irregular), and with [[am]] the ending becomes [[-en]]: [[am dritten]].",
+    "source": "00fd1949"
+  },
+  "a1-15-appointments/exercises/2/prompt": {
+    "text": "How do you read: [[am 3. Mai]]?",
+    "source": "cda86ea8"
+  },
+  "a1-15-appointments/exercises/3/explanation": {
+    "text": "[[passen]] = to suit: [[Das passt gut.]]",
+    "source": "8b2d668d"
+  },
+  "a1-15-appointments/exercises/3/prompt": {
+    "text": "The appointment suits you. What do you say?",
+    "source": "1167b530"
+  },
+  "a1-15-appointments/exercises/4/explanation": {
+    "text": "[[möchte]] in second position, and the infinitive [[vereinbaren]] at the end.",
+    "source": "f598330b"
+  },
+  "a1-15-appointments/exercises/4/translation": {
+    "text": "I’d like to make an appointment.",
+    "source": "cd7cef25"
+  },
+  "a1-15-appointments/quiz/0/translation": {
+    "text": "The party is on Friday at eight o’clock.",
+    "source": "6fd2492d"
+  },
+  "a1-15-appointments/quiz/1/translation": {
+    "text": "In winter it is cold.",
+    "source": "5cb7cebc"
+  },
+  "a1-15-appointments/quiz/2/prompt": {
+    "text": "How do you read: [[der 20. Juli]]?",
+    "source": "5ac26ca3"
+  },
+  "a1-15-appointments/quiz/3/translation": {
+    "text": "My birthday is on the first of January.",
+    "source": "d72dcf51"
+  },
+  "a1-15-appointments/quiz/4/prompt": {
+    "text": "You can’t come to the appointment. What do you say?",
+    "source": "b1b7a8f9"
+  },
+  "a1-15-appointments/support/0/explanation": {
+    "text": "With clock times: [[um]].",
+    "source": "22510b02"
+  },
+  "a1-15-appointments/support/0/translation": {
+    "text": "The train leaves at 9:15.",
+    "source": "d822ea20"
+  },
+  "a1-15-appointments/support/1/explanation": {
+    "text": "With seasons: [[im]].",
+    "source": "fb9c663d"
+  },
+  "a1-15-appointments/support/1/translation": {
+    "text": "In the summer we are going to Italy.",
+    "source": "8be150a5"
+  },
+  "a1-15-appointments/support/2/explanation": {
+    "text": "With parts of the day: [[am Morgen, am Abend]]. But: [[in der Nacht]].",
+    "source": "8f874693"
+  },
+  "a1-15-appointments/support/2/translation": {
+    "text": "I study in the evening.",
+    "source": "dc106ee4"
+  },
+  "a1-15-appointments/support/3/explanation": {
+    "text": "[[Nacht]] is an exception: [[in der Nacht]].",
+    "source": "6375a019"
+  },
   "a1-15-appointments/support/3/prompt": {
     "text": "Which phrase is correct?",
     "source": "db4af771"
+  },
+  "a1-15-appointments/support/4/explanation": {
+    "text": "[[ab]] = from … on: [[ab Montag]].",
+    "source": "d9bd805d"
+  },
+  "a1-15-appointments/support/4/prompt": {
+    "text": "Complete: [[Die Praxis ist ___ Montag geöffnet.]] (from … on)",
+    "source": "f466654b"
+  },
+  "a1-15-appointments/support/5/explanation": {
+    "text": "7 is irregular: [[der siebte]].",
+    "source": "65d11898"
+  },
+  "a1-15-appointments/support/5/prompt": {
+    "text": "What is the ordinal number for 7?",
+    "source": "3158a301"
+  },
+  "a1-15-appointments/support/6/explanation": {
+    "text": "4 + [[-te]] = [[vierte]], and with [[am]]: [[am vierten]].",
+    "source": "a3502ba1"
+  },
+  "a1-15-appointments/support/6/prompt": {
+    "text": "How do you read: [[am 4. Oktober]]?",
+    "source": "e4b5b496"
+  },
+  "a1-15-appointments/support/7/explanation": {
+    "text": "3 is irregular: [[dritte]]. After [[der]] (without [[am]]) the ending is [[-e]].",
+    "source": "0acf7039"
+  },
+  "a1-15-appointments/support/7/translation": {
+    "text": "Today is the third of June.",
+    "source": "6a2f4893"
+  },
+  "a1-15-appointments/support/8/explanation": {
+    "text": "1 is irregular: [[der erste]].",
+    "source": "9c3f8423"
+  },
+  "a1-15-appointments/support/8/prompt": {
+    "text": "Write the ordinal number for 1 after [[der]]: [[der ___ Mai]]",
+    "source": "9ec77792"
+  },
+  "a1-15-appointments/support/9/explanation": {
+    "text": "From 20 up, [[-ste]]: [[einunddreißigste]].",
+    "source": "0329e351"
+  },
+  "a1-15-appointments/support/9/prompt": {
+    "text": "How do you read: [[der 31. Dezember]]?",
+    "source": "44627811"
+  },
+  "a1-15-appointments/support/10/explanation": {
+    "text": "[[Haben Sie … Zeit?]] = Do you have time …?",
+    "source": "feb1cba9"
+  },
+  "a1-15-appointments/support/10/prompt": {
+    "text": "You want to ask the doctor about a suitable time on Wednesday. What do you say?",
+    "source": "ab1c769d"
+  },
+  "a1-15-appointments/support/11/explanation": {
+    "text": "[[Das passt gut.]] = That suits me well.",
+    "source": "d1990b36"
+  },
+  "a1-15-appointments/support/11/translation": {
+    "text": "Is ten o’clock all right? – Yes, that suits me well.",
+    "source": "151afbb8"
+  },
+  "a1-15-appointments/support/12/explanation": {
+    "text": "[[verschieben]] = to postpone (to another time). [[absagen]] means to cancel.",
+    "source": "654f2098"
+  },
+  "a1-15-appointments/support/12/translation": {
+    "text": "Can we postpone the appointment to Friday?",
+    "source": "1f96befe"
+  },
+  "a1-15-appointments/support/13/explanation": {
+    "text": "After [[Leider]] comes the verb [[habe]], then [[ich]].",
+    "source": "38508c46"
+  },
+  "a1-15-appointments/support/13/translation": {
+    "text": "Unfortunately I don’t have time on Monday.",
+    "source": "1b29c0fb"
+  },
+  "a1-15-appointments/support/14/explanation": {
+    "text": "[[absagen]] = to cancel, and after [[muss]] the infinitive comes at the end.",
+    "source": "ab7f691d"
+  },
+  "a1-15-appointments/support/14/prompt": {
+    "text": "Complete with the word for “cancel”: [[Ich muss den Termin ___.]]",
+    "source": "6d9556e9"
+  },
+  "word/der Termin/meaning": {
+    "text": "the appointment",
+    "source": "7c2ace98"
+  },
+  "word/der Termin/exampleTranslation": {
+    "text": "I have an appointment tomorrow.",
+    "source": "be66bf38"
+  },
+  "word/der Kalender/meaning": {
+    "text": "the calendar",
+    "source": "4280fb85"
+  },
+  "word/der Kalender/exampleTranslation": {
+    "text": "I’m writing the appointment in the calendar.",
+    "source": "347ce6a4"
+  },
+  "word/das Datum/meaning": {
+    "text": "the date",
+    "source": "8cc2c42d"
+  },
+  "word/das Datum/exampleTranslation": {
+    "text": "What is the date today?",
+    "source": "ae13ae74"
+  },
+  "word/der Herbst/meaning": {
+    "text": "autumn",
+    "source": "6b09a13d"
+  },
+  "word/der Herbst/exampleTranslation": {
+    "text": "In autumn it often rains.",
+    "source": "4cfcb378"
+  },
+  "word/erste/meaning": {
+    "text": "first",
+    "source": "f0e3d2da"
+  },
+  "word/erste/exampleTranslation": {
+    "text": "Today is the first of May.",
+    "source": "70bec104"
+  },
+  "word/zweite/meaning": {
+    "text": "second",
+    "source": "6f064579"
+  },
+  "word/zweite/exampleTranslation": {
+    "text": "My office is on the second floor.",
+    "source": "ed3404f8"
+  },
+  "word/dritte/meaning": {
+    "text": "third",
+    "source": "5c5e582d"
+  },
+  "word/dritte/exampleTranslation": {
+    "text": "My birthday is on the third of June.",
+    "source": "e9415626"
+  },
+  "word/letzte/meaning": {
+    "text": "last",
+    "source": "661514ba"
+  },
+  "word/letzte/exampleTranslation": {
+    "text": "That is the last bus.",
+    "source": "26f19838"
+  },
+  "word/nächste/meaning": {
+    "text": "next",
+    "source": "9c8b50b4"
+  },
+  "word/nächste/exampleTranslation": {
+    "text": "Next week I’m on holiday.",
+    "source": "7a22b49d"
+  },
+  "word/passen/meaning": {
+    "text": "to suit, to fit",
+    "source": "3e237851"
+  },
+  "word/passen/exampleTranslation": {
+    "text": "Does Monday suit you?",
+    "source": "d2df7ada"
+  },
+  "word/absagen/meaning": {
+    "text": "to cancel",
+    "source": "9c2d230a"
+  },
+  "word/absagen/exampleTranslation": {
+    "text": "I have to cancel the appointment.",
+    "source": "e98d8a84"
+  },
+  "word/verschieben/meaning": {
+    "text": "to postpone",
+    "source": "6a50c53d"
+  },
+  "word/verschieben/exampleTranslation": {
+    "text": "Can we postpone the meeting?",
+    "source": "a23012dd"
+  },
+  "word/vereinbaren/meaning": {
+    "text": "to arrange (an appointment)",
+    "source": "48e64b3b"
+  },
+  "word/vereinbaren/exampleTranslation": {
+    "text": "I’d like to make an appointment.",
+    "source": "cd7cef25"
+  },
+  "word/die Sprechstunde/meaning": {
+    "text": "the consultation hours",
+    "source": "ca4495fe"
+  },
+  "word/die Sprechstunde/exampleTranslation": {
+    "text": "The consultation hours are on Tuesday.",
+    "source": "50561026"
+  },
+  "word/der Feiertag/meaning": {
+    "text": "the public holiday",
+    "source": "ab74b3b1"
+  },
+  "word/der Feiertag/exampleTranslation": {
+    "text": "Tomorrow is a public holiday.",
+    "source": "6534c6cb"
+  },
+  "word/die Ferien/meaning": {
+    "text": "the (school) holidays",
+    "source": "345672f2"
+  },
+  "word/die Ferien/exampleTranslation": {
+    "text": "In the holidays we go away.",
+    "source": "4c73e088"
+  },
+  "word/der Anfang/meaning": {
+    "text": "the beginning",
+    "source": "9611a3a5"
+  },
+  "word/der Anfang/exampleTranslation": {
+    "text": "At the beginning everything is new.",
+    "source": "bbd76c3a"
+  },
+  "word/das Ende/meaning": {
+    "text": "the end",
+    "source": "aebc0ddb"
+  },
+  "word/das Ende/exampleTranslation": {
+    "text": "At the end of May I have time off.",
+    "source": "6666b771"
+  },
+  "word/die Mitte/meaning": {
+    "text": "the middle",
+    "source": "8095992f"
+  },
+  "word/die Mitte/exampleTranslation": {
+    "text": "We are flying in the middle of July.",
+    "source": "0b399b27"
+  },
+  "word/übermorgen/meaning": {
+    "text": "the day after tomorrow",
+    "source": "f87ab1f2"
+  },
+  "word/übermorgen/exampleTranslation": {
+    "text": "The day after tomorrow is Sunday.",
+    "source": "730fced5"
+  },
+  "word/vorgestern/meaning": {
+    "text": "the day before yesterday",
+    "source": "2bc729e0"
+  },
+  "word/vorgestern/exampleTranslation": {
+    "text": "The day before yesterday I was ill.",
+    "source": "e543a2c4"
+  },
+  "word/täglich/meaning": {
+    "text": "daily, every day",
+    "source": "8a9a7833"
+  },
+  "word/täglich/exampleTranslation": {
+    "text": "The shop is open every day.",
+    "source": "f88aee0d"
+  },
+  "word/einmal/meaning": {
+    "text": "once",
+    "source": "4480750e"
+  },
+  "word/einmal/exampleTranslation": {
+    "text": "I go swimming once a week.",
+    "source": "b8ad2838"
   }
 }

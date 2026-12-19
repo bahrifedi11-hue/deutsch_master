@@ -1,18 +1,470 @@
 {
+  "a1-11-negation/title": {
+    "text": "Negation",
+    "source": "4a8c1c0f"
+  },
+  "a1-11-negation/sections/0/title": {
+    "text": "kein: negating an indefinite noun",
+    "source": "c30d1573"
+  },
+  "a1-11-negation/sections/0/body": {
+    "text": "If the noun is indefinite ([[ein, eine]]) or has no article, we negate it with [[kein]]. The endings of [[kein]] are exactly like those of [[ein]]:",
+    "source": "dd0bc58d"
+  },
+  "a1-11-negation/sections/0/phrases/0/translation": {
+    "text": "no plan",
+    "source": "39f338ed"
+  },
+  "a1-11-negation/sections/0/phrases/1/translation": {
+    "text": "no solution",
+    "source": "9d998607"
+  },
+  "a1-11-negation/sections/0/phrases/2/translation": {
+    "text": "no problem",
+    "source": "06a7cbc7"
+  },
+  "a1-11-negation/sections/0/phrases/3/translation": {
+    "text": "no time",
+    "source": "47a4eb8f"
+  },
+  "a1-11-negation/sections/0/phrases/4/translation": {
+    "text": "no worries (plural)",
+    "source": "fe2c52cd"
+  },
+  "a1-11-negation/sections/0/phrases/5/translation": {
+    "text": "Masculine in the accusative: keinen",
+    "source": "2c6b23e2"
+  },
+  "a1-11-negation/sections/1/title": {
+    "text": "nicht: negating everything else",
+    "source": "8ab78b33"
+  },
+  "a1-11-negation/sections/1/body": {
+    "text": "With [[nicht]] we negate the verb ([[Ich komme nicht.]]), an adjective ([[Das ist nicht teuer.]]) and a definite noun ([[Das ist nicht mein Problem.]]).\nPosition of [[nicht]]: at the end of a simple sentence, or before the adjective, adverb or place that we are negating: [[Ich wohne nicht in Berlin.]]",
+    "source": "26695c04"
+  },
+  "a1-11-negation/sections/2/title": {
+    "text": "Other negative words and their opposites",
+    "source": "970ee459"
+  },
+  "a1-11-negation/sections/2/body": {
+    "text": "Learn them in pairs:",
+    "source": "b63deff0"
+  },
+  "a1-11-negation/sections/2/phrases/0/translation": {
+    "text": "something ↔ nothing",
+    "source": "d12ea3e9"
+  },
+  "a1-11-negation/sections/2/phrases/1/translation": {
+    "text": "someone ↔ no one",
+    "source": "819732d5"
+  },
+  "a1-11-negation/sections/2/phrases/2/translation": {
+    "text": "already ↔ not yet",
+    "source": "8ccb5de6"
+  },
+  "a1-11-negation/sections/2/phrases/3/translation": {
+    "text": "still ↔ no longer",
+    "source": "ed73f48a"
+  },
+  "a1-11-negation/sections/2/phrases/4/translation": {
+    "text": "always ↔ never",
+    "source": "127ed631"
+  },
+  "a1-11-negation/examples/0/translation": {
+    "text": "I don’t feel like it.",
+    "source": "fa4f075a"
+  },
+  "a1-11-negation/examples/1/translation": {
+    "text": "That’s no problem.",
+    "source": "8a0df4dc"
+  },
+  "a1-11-negation/examples/2/translation": {
+    "text": "The film is not interesting.",
+    "source": "44437dac"
+  },
+  "a1-11-negation/examples/3/translation": {
+    "text": "Is anyone there? – No, no one.",
+    "source": "e463a09e"
+  },
+  "a1-11-negation/examples/4/translation": {
+    "text": "Are you finished yet? – No, not yet.",
+    "source": "75b1eab8"
+  },
+  "a1-11-negation/examples/5/translation": {
+    "text": "He doesn’t smoke any more.",
+    "source": "a1f5fa62"
+  },
+  "a1-11-negation/exercises/0/explanation": {
+    "text": "[[Zeit]] is a noun without an article, so we negate it with [[kein]]. It is feminine ([[die Zeit]]): [[keine]].",
+    "source": "09eef117"
+  },
+  "a1-11-negation/exercises/0/translation": {
+    "text": "I don’t have time.",
+    "source": "4f5bca12"
+  },
+  "a1-11-negation/exercises/1/explanation": {
+    "text": "We negate the adjective [[teuer]] with [[nicht]], which comes before it.",
+    "source": "4859713e"
+  },
+  "a1-11-negation/exercises/1/translation": {
+    "text": "The hotel is not expensive.",
+    "source": "75a8f1ff"
+  },
+  "a1-11-negation/exercises/2/explanation": {
+    "text": "[[der Plan]] is masculine and the direct object of [[haben]], so [[kein]] becomes [[keinen]], just as [[ein]] → [[einen]].",
+    "source": "ef94044a"
+  },
   "a1-11-negation/exercises/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-11-negation/exercises/3/explanation": {
+    "text": "[[jemand]] = someone, and [[niemand]] = no one. [[nichts]] is the opposite of [[etwas]].",
+    "source": "f698498c"
+  },
+  "a1-11-negation/exercises/3/prompt": {
+    "text": "What is the opposite of [[jemand]]?",
+    "source": "55c17d08"
+  },
+  "a1-11-negation/exercises/4/explanation": {
+    "text": "[[nicht mehr]] = no longer, and it comes before the place we are negating.",
+    "source": "92ddd295"
+  },
+  "a1-11-negation/exercises/4/translation": {
+    "text": "He doesn’t live in Cologne any more.",
+    "source": "828150c7"
+  },
+  "a1-11-negation/quiz/0/translation": {
+    "text": "We don’t have any children.",
+    "source": "5b8d8435"
+  },
+  "a1-11-negation/quiz/1/translation": {
+    "text": "That’s no problem.",
+    "source": "8a0df4dc"
   },
   "a1-11-negation/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-11-negation/quiz/3/translation": {
+    "text": "The food is not spicy.",
+    "source": "b9d15607"
+  },
+  "a1-11-negation/quiz/4/translation": {
+    "text": "Have you eaten yet? – No, not yet.",
+    "source": "b3f91087"
+  },
+  "a1-11-negation/support/0/explanation": {
+    "text": "[[Sorgen]] is plural without an article, so we negate it with [[keine]].",
+    "source": "ee1985e6"
+  },
+  "a1-11-negation/support/0/translation": {
+    "text": "Don’t worry!",
+    "source": "7cc89393"
+  },
+  "a1-11-negation/support/1/explanation": {
+    "text": "[[der Bruder]] is masculine and a direct object: [[keinen Bruder]].",
+    "source": "45f04d85"
+  },
+  "a1-11-negation/support/1/translation": {
+    "text": "I don’t have a brother.",
+    "source": "765441ab"
+  },
+  "a1-11-negation/support/2/explanation": {
+    "text": "[[das Auto]] is neuter: [[kein Auto]] (no change in the accusative).",
+    "source": "5c2db6e6"
+  },
   "a1-11-negation/support/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-11-negation/support/3/explanation": {
+    "text": "[[die Lust]] is feminine: [[keine Lust]].",
+    "source": "c4c1939b"
+  },
+  "a1-11-negation/support/3/translation": {
+    "text": "I don’t feel like it today.",
+    "source": "4570fa14"
+  },
+  "a1-11-negation/support/4/prompt": {
+    "text": "Complete: [[Das ist ___ Lösung.]] (not a solution)",
+    "source": "839e45ef"
+  },
+  "a1-11-negation/support/5/explanation": {
+    "text": "We negate a place with [[nicht]], which comes before it: [[nicht in Berlin]].",
+    "source": "0071344f"
+  },
+  "a1-11-negation/support/5/translation": {
+    "text": "I don’t live in Berlin.",
+    "source": "183450c5"
+  },
+  "a1-11-negation/support/6/explanation": {
+    "text": "With a possessive ([[mein]]) we use [[nicht]], because the noun is not indefinite.",
+    "source": "51ed0cf0"
+  },
   "a1-11-negation/support/6/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-11-negation/support/7/explanation": {
+    "text": "We negate the verb with [[nicht]] at the end of the sentence.",
+    "source": "59e9aecb"
+  },
+  "a1-11-negation/support/7/translation": {
+    "text": "She’s not coming today.",
+    "source": "1fa393c5"
+  },
+  "a1-11-negation/support/8/explanation": {
+    "text": "[[nicht]] comes before the adjective [[pünktlich]].",
+    "source": "e084588f"
+  },
+  "a1-11-negation/support/8/translation": {
+    "text": "The bus is not on time.",
+    "source": "05f9e5db"
+  },
+  "a1-11-negation/support/9/explanation": {
+    "text": "We negate the verb [[stimmt]] with [[nicht]] at the end.",
+    "source": "937b8505"
+  },
+  "a1-11-negation/support/9/prompt": {
+    "text": "Write the negative word: [[Das stimmt ___.]] (That’s not right)",
+    "source": "bff7dd54"
+  },
+  "a1-11-negation/support/10/explanation": {
+    "text": "[[nichts]] = nothing, the opposite of [[etwas]].",
+    "source": "9aaf0197"
+  },
+  "a1-11-negation/support/10/translation": {
+    "text": "I can’t hear anything. It’s very quiet.",
+    "source": "11d4a04a"
+  },
+  "a1-11-negation/support/11/explanation": {
+    "text": "[[niemand]] = no one, for people.",
+    "source": "776c1eb2"
+  },
+  "a1-11-negation/support/11/translation": {
+    "text": "No one is in the office. Everyone is at home.",
+    "source": "3efa3bd5"
+  },
+  "a1-11-negation/support/12/explanation": {
+    "text": "[[nicht mehr]] = no longer. [[noch nicht]] means “not yet”.",
+    "source": "58543e28"
+  },
+  "a1-11-negation/support/12/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "a1-11-negation/support/12/answer": {
+    "text": "I don’t smoke any more.",
+    "source": "bea88d76"
+  },
+  "a1-11-negation/support/12/distractors/0": {
+    "text": "I haven’t smoked yet.",
+    "source": "023b3811"
+  },
+  "a1-11-negation/support/12/distractors/1": {
+    "text": "I smoke a little.",
+    "source": "b3d188ef"
+  },
+  "a1-11-negation/support/13/explanation": {
+    "text": "[[etwas]] = something, and [[nichts]] = nothing.",
+    "source": "81d37497"
+  },
+  "a1-11-negation/support/13/prompt": {
+    "text": "What is the opposite of [[etwas]]?",
+    "source": "1008928f"
+  },
+  "a1-11-negation/support/14/explanation": {
+    "text": "[[noch nicht]] = not yet, and it comes before the adjective [[fertig]].",
+    "source": "e9294dfd"
+  },
+  "a1-11-negation/support/14/translation": {
+    "text": "I’m not finished yet.",
+    "source": "6f2a2597"
+  },
+  "word/nicht/meaning": {
+    "text": "not",
+    "source": "f7fc717f"
+  },
+  "word/nicht/exampleTranslation": {
+    "text": "I’m not coming today.",
+    "source": "a626ff34"
+  },
+  "word/nichts/meaning": {
+    "text": "nothing",
+    "source": "e5693e9f"
+  },
+  "word/nichts/exampleTranslation": {
+    "text": "I don’t understand anything.",
+    "source": "485f41a0"
+  },
+  "word/niemand/meaning": {
+    "text": "no one",
+    "source": "da83be4c"
+  },
+  "word/niemand/exampleTranslation": {
+    "text": "No one is at home.",
+    "source": "6d84bb58"
+  },
+  "word/jemand/meaning": {
+    "text": "someone",
+    "source": "d32de47f"
+  },
+  "word/jemand/exampleTranslation": {
+    "text": "Is anyone there?",
+    "source": "4540f61d"
+  },
+  "word/etwas/meaning": {
+    "text": "something",
+    "source": "50d804bc"
+  },
+  "word/etwas/exampleTranslation": {
+    "text": "Would you like something to drink?",
+    "source": "89d517d1"
+  },
+  "word/alles/meaning": {
+    "text": "everything",
+    "source": "a2774ae2"
+  },
+  "word/alles/exampleTranslation": {
+    "text": "Everything is fine.",
+    "source": "a42752d6"
+  },
+  "word/viel/meaning": {
+    "text": "much, a lot",
+    "source": "eca03694"
+  },
+  "word/viel/exampleTranslation": {
+    "text": "I have a lot of work.",
+    "source": "49e21084"
+  },
+  "word/wenig/meaning": {
+    "text": "little, not much",
+    "source": "5bf96bc5"
+  },
+  "word/wenig/exampleTranslation": {
+    "text": "We have little time.",
+    "source": "dd63c190"
+  },
+  "word/nur/meaning": {
+    "text": "only",
+    "source": "2750398d"
+  },
+  "word/nur/exampleTranslation": {
+    "text": "I only have five euros.",
+    "source": "202825ec"
+  },
+  "word/noch nicht/meaning": {
+    "text": "not yet",
+    "source": "17503d88"
+  },
+  "word/noch nicht/exampleTranslation": {
+    "text": "I’m not finished yet.",
+    "source": "6f2a2597"
+  },
+  "word/nicht mehr/meaning": {
+    "text": "no longer",
+    "source": "e98d0843"
+  },
+  "word/nicht mehr/exampleTranslation": {
+    "text": "He doesn’t live here any more.",
+    "source": "6850acb8"
+  },
+  "word/das Problem/meaning": {
+    "text": "the problem",
+    "source": "a32ae411"
+  },
+  "word/das Problem/exampleTranslation": {
+    "text": "That’s no problem.",
+    "source": "8a0df4dc"
+  },
+  "word/die Lösung/meaning": {
+    "text": "the solution",
+    "source": "66b29e9d"
+  },
+  "word/die Lösung/exampleTranslation": {
+    "text": "We’ll find a solution.",
+    "source": "b46613ab"
+  },
+  "word/der Spaß/meaning": {
+    "text": "the fun",
+    "source": "980daf79"
+  },
+  "word/der Spaß/exampleTranslation": {
+    "text": "Learning German is fun.",
+    "source": "f705748e"
+  },
+  "word/die Sorge/meaning": {
+    "text": "the worry",
+    "source": "c2676387"
+  },
+  "word/die Sorge/exampleTranslation": {
+    "text": "Don’t worry!",
+    "source": "7cc89393"
+  },
+  "word/das Glück/meaning": {
+    "text": "the luck, the happiness",
+    "source": "8b0f536e"
+  },
+  "word/das Glück/exampleTranslation": {
+    "text": "Good luck in the exam!",
+    "source": "1c24674c"
+  },
+  "word/der Plan/meaning": {
+    "text": "the plan",
+    "source": "d9110b2b"
+  },
+  "word/der Plan/exampleTranslation": {
+    "text": "Do you have a plan?",
+    "source": "6d020e04"
+  },
+  "word/der Wunsch/meaning": {
+    "text": "the wish",
+    "source": "2a87a072"
+  },
+  "word/der Wunsch/exampleTranslation": {
+    "text": "My wish is a dog.",
+    "source": "d44b06ae"
+  },
+  "word/die Lust/meaning": {
+    "text": "the desire (to do something)",
+    "source": "6ca18768"
+  },
+  "word/die Lust/exampleTranslation": {
+    "text": "I don’t feel like it.",
+    "source": "fa4f075a"
+  },
+  "word/egal/meaning": {
+    "text": "all the same, not important",
+    "source": "a1d78539"
+  },
+  "word/egal/exampleTranslation": {
+    "text": "I don’t mind.",
+    "source": "2c12944d"
+  },
+  "word/genug/meaning": {
+    "text": "enough",
+    "source": "0132c518"
+  },
+  "word/genug/exampleTranslation": {
+    "text": "We have enough bread.",
+    "source": "9284b543"
+  },
+  "word/die Ahnung/meaning": {
+    "text": "the idea, the clue",
+    "source": "0cd563ae"
+  },
+  "word/die Ahnung/exampleTranslation": {
+    "text": "No idea!",
+    "source": "9ea88b5e"
+  },
+  "word/stimmen/meaning": {
+    "text": "to be right, to be true",
+    "source": "7bd77d1d"
+  },
+  "word/stimmen/exampleTranslation": {
+    "text": "That’s not right.",
+    "source": "bb1b53c4"
   }
 }

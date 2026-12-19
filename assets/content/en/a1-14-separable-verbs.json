@@ -1,30 +1,434 @@
 {
+  "a1-14-separable-verbs/title": {
+    "text": "My everyday life: separable verbs",
+    "source": "7453519e"
+  },
+  "a1-14-separable-verbs/sections/0/title": {
+    "text": "A verb with a prefix",
+    "source": "40a0e4d3"
+  },
+  "a1-14-separable-verbs/sections/0/body": {
+    "text": "Some verbs start with a prefix such as [[auf-]] or [[an-]]: [[aufstehen]] = [[auf]] + [[stehen]].\nIn a sentence the prefix splits off and goes to the end, while the conjugated verb stays in second position:\n[[Ich stehe um sieben Uhr auf.]]",
+    "source": "bdd15fc8"
+  },
+  "a1-14-separable-verbs/sections/0/phrases/0/translation": {
+    "text": "I get up.",
+    "source": "b9cf3dc1"
+  },
+  "a1-14-separable-verbs/sections/0/phrases/1/translation": {
+    "text": "He calls me.",
+    "source": "485c4193"
+  },
+  "a1-14-separable-verbs/sections/0/phrases/2/translation": {
+    "text": "We are going shopping today.",
+    "source": "50e22e0f"
+  },
+  "a1-14-separable-verbs/sections/1/title": {
+    "text": "Like a pair of brackets",
+    "source": "2f990f4d"
+  },
+  "a1-14-separable-verbs/sections/1/body": {
+    "text": "The verb in second position and the prefix at the end wrap around the rest of the sentence:\n[[Ich | rufe | heute Abend meine Mutter | an.]]\nIn a yes/no question the verb comes first, and the prefix stays at the end: [[Kommst du mit?]]",
+    "source": "7f87d907"
+  },
+  "a1-14-separable-verbs/sections/2/title": {
+    "text": "Separable prefixes",
+    "source": "a13a5537"
+  },
+  "a1-14-separable-verbs/sections/2/body": {
+    "text": "The most common ones are: [[an-, auf-, aus-, ein-, mit-, fern-, zu-, zurück-, ab-, los-, vor-]].\nWhen you speak, the stress is on the prefix: [[ANrufen]], [[EINkaufen]].",
+    "source": "0f0a8d30"
+  },
+  "a1-14-separable-verbs/sections/3/title": {
+    "text": "Prefixes that never separate",
+    "source": "fd5472ba"
+  },
+  "a1-14-separable-verbs/sections/3/body": {
+    "text": "The prefixes [[be-, ver-, er-]] never separate: [[Ich bekomme einen Brief.]] [[Ich verstehe dich.]] [[Er erklärt die Regel.]]",
+    "source": "d92424ff"
+  },
+  "a1-14-separable-verbs/examples/0/translation": {
+    "text": "At seven I get up.",
+    "source": "6aa8d3f6"
+  },
+  "a1-14-separable-verbs/examples/1/translation": {
+    "text": "Then I have breakfast and a shower.",
+    "source": "0a27b554"
+  },
+  "a1-14-separable-verbs/examples/2/translation": {
+    "text": "Work starts at nine.",
+    "source": "25e5fa79"
+  },
+  "a1-14-separable-verbs/examples/3/translation": {
+    "text": "After work I go shopping.",
+    "source": "cd9eee5d"
+  },
+  "a1-14-separable-verbs/examples/4/translation": {
+    "text": "In the evenings I watch TV.",
+    "source": "5c9ef8a5"
+  },
+  "a1-14-separable-verbs/examples/5/translation": {
+    "text": "At eleven I fall asleep.",
+    "source": "2737c70c"
+  },
+  "a1-14-separable-verbs/exercises/0/explanation": {
+    "text": "The prefix [[auf]] goes to the end of the sentence: [[Ich stehe um sechs auf.]]",
+    "source": "f815358d"
+  },
   "a1-14-separable-verbs/exercises/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-14-separable-verbs/exercises/1/explanation": {
+    "text": "[[rufe]] second, and [[an]] at the end.",
+    "source": "2d19a3f2"
+  },
+  "a1-14-separable-verbs/exercises/1/translation": {
+    "text": "I’m calling my mother.",
+    "source": "c576425e"
+  },
+  "a1-14-separable-verbs/exercises/2/explanation": {
+    "text": "[[anfangen]]: [[fängt … an]]. The prefix [[an]] is at the end.",
+    "source": "a3322faf"
   },
   "a1-14-separable-verbs/exercises/2/translation": {
     "text": "When does the film start?",
     "source": "8a2ce935"
   },
+  "a1-14-separable-verbs/exercises/3/explanation": {
+    "text": "In second position we need the verb without its prefix, conjugated for [[er]]: [[schaltet]].",
+    "source": "1d241692"
+  },
+  "a1-14-separable-verbs/exercises/3/translation": {
+    "text": "He switches off the light.",
+    "source": "91bc4f85"
+  },
+  "a1-14-separable-verbs/exercises/4/explanation": {
+    "text": "The prefix [[ver-]] never separates: [[Ich verstehe.]]",
+    "source": "0ef41c2b"
+  },
+  "a1-14-separable-verbs/exercises/4/prompt": {
+    "text": "Which verb does not separate?",
+    "source": "2d4ddb46"
+  },
+  "a1-14-separable-verbs/quiz/0/translation": {
+    "text": "We go shopping on Saturday.",
+    "source": "b377c8fc"
+  },
   "a1-14-separable-verbs/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-14-separable-verbs/quiz/2/translation": {
+    "text": "You always fall asleep late.",
+    "source": "ecef8202"
   },
   "a1-14-separable-verbs/quiz/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-14-separable-verbs/quiz/4/translation": {
+    "text": "Can you open the door, please?",
+    "source": "3e852b01"
+  },
+  "a1-14-separable-verbs/support/0/explanation": {
+    "text": "[[aufhören]]: [[hört]] second, and [[auf]] at the end.",
+    "source": "bf8b6d4e"
+  },
+  "a1-14-separable-verbs/support/0/translation": {
+    "text": "The course ends at twelve.",
+    "source": "d515202c"
+  },
+  "a1-14-separable-verbs/support/1/explanation": {
+    "text": "[[abholen]]: [[hole … ab]], with the prefix at the end of the sentence.",
+    "source": "28a91708"
+  },
   "a1-14-separable-verbs/support/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-14-separable-verbs/support/2/explanation": {
+    "text": "[[zurückkommen]] = to come back: [[kommst … zurück]].",
+    "source": "6e4fdffa"
+  },
+  "a1-14-separable-verbs/support/2/translation": {
+    "text": "When are you coming back?",
+    "source": "225fed71"
+  },
+  "a1-14-separable-verbs/support/3/translation": {
+    "text": "In the evenings we watch TV.",
+    "source": "d834afe3"
+  },
+  "a1-14-separable-verbs/support/4/explanation": {
+    "text": "[[aufräumen]]: the prefix [[auf]] at the end.",
+    "source": "55b13807"
+  },
+  "a1-14-separable-verbs/support/4/prompt": {
+    "text": "Complete with the prefix: [[Räum bitte dein Zimmer ___!]] (Tidy up)",
+    "source": "2b8c33c6"
+  },
+  "a1-14-separable-verbs/support/5/explanation": {
+    "text": "We conjugate the main part [[kommen]] with [[der Zug]] ([[er]]): [[kommt]], and [[an]] at the end.",
+    "source": "0ae000d3"
+  },
+  "a1-14-separable-verbs/support/5/translation": {
+    "text": "The train arrives at ten.",
+    "source": "aff9e613"
+  },
+  "a1-14-separable-verbs/support/6/explanation": {
+    "text": "[[vorbereiten]]: the stem [[bereit-]] ends in [[t]], so with [[sie]] (she): [[bereitet]].",
+    "source": "fc8b067f"
+  },
+  "a1-14-separable-verbs/support/6/translation": {
+    "text": "She is preparing breakfast.",
+    "source": "73ae1701"
+  },
+  "a1-14-separable-verbs/support/7/explanation": {
+    "text": "[[fangen]] changes with [[du]]: [[a → ä]], and the prefix separates: [[du fängst an]].",
+    "source": "ea0ec205"
+  },
+  "a1-14-separable-verbs/support/7/prompt": {
+    "text": "Choose the correct form: [[du]] + [[anfangen]]",
+    "source": "31d03e3f"
+  },
+  "a1-14-separable-verbs/support/8/explanation": {
+    "text": "[[stehst]] with [[du]] after [[Wann]], and [[auf]] at the end.",
+    "source": "1ce907d5"
+  },
+  "a1-14-separable-verbs/support/8/translation": {
+    "text": "When are you getting up tomorrow?",
+    "source": "6592db49"
+  },
+  "a1-14-separable-verbs/support/9/explanation": {
+    "text": "[[rufen]] with [[er]]: [[ruft]], and [[an]] at the end.",
+    "source": "05749310"
+  },
+  "a1-14-separable-verbs/support/9/prompt": {
+    "text": "Complete: [[Er ___ seine Freundin an.]] ([[anrufen]])",
+    "source": "b4e9ac03"
+  },
+  "a1-14-separable-verbs/support/10/explanation": {
+    "text": "[[ver-]] does not separate: [[Ich verstehe …]]",
+    "source": "83c44188"
   },
   "a1-14-separable-verbs/support/10/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-14-separable-verbs/support/11/explanation": {
+    "text": "[[ein-]] separates: [[Ich schlafe ein.]] [[be-]] and [[er-]] do not.",
+    "source": "99e08273"
+  },
+  "a1-14-separable-verbs/support/11/prompt": {
+    "text": "Which verb separates?",
+    "source": "17b8ae48"
+  },
+  "a1-14-separable-verbs/support/12/explanation": {
+    "text": "[[erklären]] does not separate: [[sie erklärt]].",
+    "source": "eb57ed3d"
+  },
+  "a1-14-separable-verbs/support/12/translation": {
+    "text": "The teacher is explaining the task.",
+    "source": "9aebde21"
+  },
+  "a1-14-separable-verbs/support/13/explanation": {
+    "text": "[[be-]] does not separate: [[bezahlen → wir bezahlen]].",
+    "source": "1a8a60c8"
+  },
+  "a1-14-separable-verbs/support/13/translation": {
+    "text": "We are paying the bill.",
+    "source": "6b71f344"
+  },
+  "a1-14-separable-verbs/support/14/explanation": {
+    "text": "[[bekommen]] does not separate: [[ich bekomme]].",
+    "source": "9dcc2003"
+  },
+  "a1-14-separable-verbs/support/14/prompt": {
+    "text": "Complete: [[Ich ___ einen Brief.]] ([[bekommen]])",
+    "source": "47f51a28"
+  },
+  "word/aufstehen/meaning": {
+    "text": "to get up",
+    "source": "b8712af8"
+  },
+  "word/aufstehen/exampleTranslation": {
+    "text": "I get up at six o’clock.",
+    "source": "7fad7895"
+  },
+  "word/aufwachen/meaning": {
+    "text": "to wake up",
+    "source": "266c98b1"
+  },
+  "word/aufwachen/exampleTranslation": {
+    "text": "The baby wakes up early.",
+    "source": "cca11380"
+  },
+  "word/frühstücken/meaning": {
+    "text": "to have breakfast",
+    "source": "d3e19233"
+  },
+  "word/frühstücken/exampleTranslation": {
+    "text": "We have breakfast together.",
+    "source": "64c51cf9"
+  },
+  "word/anfangen/meaning": {
+    "text": "to start",
+    "source": "e687ad2e"
+  },
+  "word/anfangen/exampleTranslation": {
+    "text": "The lesson starts at eight.",
+    "source": "152b4a4a"
+  },
+  "word/aufhören/meaning": {
+    "text": "to stop, to end",
+    "source": "7b301db8"
+  },
+  "word/aufhören/exampleTranslation": {
+    "text": "Work ends at five.",
+    "source": "8c15778c"
+  },
+  "word/einkaufen/meaning": {
+    "text": "to go shopping",
+    "source": "c1d90389"
+  },
   "word/einkaufen/exampleTranslation": {
     "text": "On Saturday I go shopping.",
     "source": "3b276afc"
+  },
+  "word/aufräumen/meaning": {
+    "text": "to tidy up",
+    "source": "716647b9"
+  },
+  "word/aufräumen/exampleTranslation": {
+    "text": "Please tidy up your room!",
+    "source": "134ded2c"
+  },
+  "word/anrufen/meaning": {
+    "text": "to call, to phone",
+    "source": "46c198d3"
+  },
+  "word/anrufen/exampleTranslation": {
+    "text": "I’m calling my mother.",
+    "source": "c576425e"
+  },
+  "word/fernsehen/meaning": {
+    "text": "to watch TV",
+    "source": "e37be6a0"
+  },
+  "word/fernsehen/exampleTranslation": {
+    "text": "In the evenings we watch TV.",
+    "source": "d834afe3"
+  },
+  "word/ausgehen/meaning": {
+    "text": "to go out",
+    "source": "8338f10b"
+  },
+  "word/ausgehen/exampleTranslation": {
+    "text": "On Friday we are going out.",
+    "source": "2723d845"
+  },
+  "word/mitkommen/meaning": {
+    "text": "to come along",
+    "source": "de70ca2b"
+  },
+  "word/mitkommen/exampleTranslation": {
+    "text": "Are you coming along?",
+    "source": "4cd2ea40"
+  },
+  "word/zurückkommen/meaning": {
+    "text": "to come back",
+    "source": "7c835ff9"
+  },
+  "word/zurückkommen/exampleTranslation": {
+    "text": "He is coming back at seven.",
+    "source": "90f00bc8"
+  },
+  "word/einschlafen/meaning": {
+    "text": "to fall asleep",
+    "source": "7916518b"
+  },
+  "word/einschlafen/exampleTranslation": {
+    "text": "I fall asleep quickly.",
+    "source": "fdcb4325"
+  },
+  "word/duschen/meaning": {
+    "text": "to have a shower",
+    "source": "e5e178c6"
+  },
+  "word/duschen/exampleTranslation": {
+    "text": "I have a shower every morning.",
+    "source": "50de24d8"
+  },
+  "word/abholen/meaning": {
+    "text": "to pick up, to collect",
+    "source": "580550e9"
+  },
+  "word/abholen/exampleTranslation": {
+    "text": "I’ll pick you up from the station.",
+    "source": "2baf84f1"
+  },
+  "word/losgehen/meaning": {
+    "text": "to set off",
+    "source": "672af442"
+  },
+  "word/losgehen/exampleTranslation": {
+    "text": "When are we setting off?",
+    "source": "5de09ddb"
+  },
+  "word/vorbereiten/meaning": {
+    "text": "to prepare",
+    "source": "cd5f7b4e"
+  },
+  "word/vorbereiten/exampleTranslation": {
+    "text": "She is preparing the food.",
+    "source": "3d64494a"
+  },
+  "word/zumachen/meaning": {
+    "text": "to close",
+    "source": "08f85e56"
+  },
+  "word/zumachen/exampleTranslation": {
+    "text": "Please close the window!",
+    "source": "a83ee250"
+  },
+  "word/aufmachen/meaning": {
+    "text": "to open",
+    "source": "c8b531bd"
+  },
+  "word/aufmachen/exampleTranslation": {
+    "text": "Will you open the door?",
+    "source": "c77bb33b"
+  },
+  "word/ausschalten/meaning": {
+    "text": "to switch off",
+    "source": "35c804fb"
+  },
+  "word/ausschalten/exampleTranslation": {
+    "text": "Switch off the light!",
+    "source": "bf81862a"
+  },
+  "word/einschalten/meaning": {
+    "text": "to switch on",
+    "source": "22b35e43"
+  },
+  "word/einschalten/exampleTranslation": {
+    "text": "He is switching on the computer.",
+    "source": "59504a03"
+  },
+  "word/der Alltag/meaning": {
+    "text": "the everyday life",
+    "source": "64780cdd"
+  },
+  "word/der Alltag/exampleTranslation": {
+    "text": "My everyday life is quiet.",
+    "source": "d34e3ce6"
+  },
+  "word/der Tagesablauf/meaning": {
+    "text": "the daily routine",
+    "source": "e4043006"
+  },
+  "word/der Tagesablauf/exampleTranslation": {
+    "text": "Describe your daily routine.",
+    "source": "0dd40cc2"
   }
 }

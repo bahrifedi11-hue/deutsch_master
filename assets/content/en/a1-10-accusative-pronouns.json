@@ -1,10 +1,454 @@
 {
+  "a1-10-accusative-pronouns/title": {
+    "text": "Object pronouns",
+    "source": "1eedec5c"
+  },
+  "a1-10-accusative-pronouns/sections/0/title": {
+    "text": "Accusative pronouns",
+    "source": "bc32ca86"
+  },
+  "a1-10-accusative-pronouns/sections/0/body": {
+    "text": "When a pronoun is the direct object it changes its form, just as “I” becomes “me” in English:",
+    "source": "af0cb7f6"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/0/translation": {
+    "text": "I → me",
+    "source": "34c04aa4"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/1/translation": {
+    "text": "you → you",
+    "source": "62a5eef4"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/2/translation": {
+    "text": "he → him",
+    "source": "5ea5e8a8"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/3/translation": {
+    "text": "she → her",
+    "source": "fab2bcd5"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/4/translation": {
+    "text": "it → it (neuter)",
+    "source": "2392645d"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/5/translation": {
+    "text": "we → us",
+    "source": "79c488da"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/6/translation": {
+    "text": "you (plural) → you",
+    "source": "8ee95116"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/7/translation": {
+    "text": "they → them / you (formal)",
+    "source": "96588dd1"
+  },
+  "a1-10-accusative-pronouns/sections/1/title": {
+    "text": "ihn, sie and es follow the gender of the noun",
+    "source": "de9b04af"
+  },
+  "a1-10-accusative-pronouns/sections/1/body": {
+    "text": "As with the subject, we choose the pronoun by the article of the noun. Only the masculine changes: [[er → ihn]].\n[[Der Kollege? Ich kenne ihn.]] · [[Die Party? Ich finde sie toll.]] · [[Das Geschenk? Ich mag es.]]",
+    "source": "99560fc1"
+  },
+  "a1-10-accusative-pronouns/sections/2/body": {
+    "text": "After [[für]] (for) we always use the accusative: [[für mich]], [[für dich]], [[für ihn]], [[für den Gast]].",
+    "source": "aac8aeaf"
+  },
+  "a1-10-accusative-pronouns/sections/2/phrases/0/translation": {
+    "text": "This is for you.",
+    "source": "108c11b5"
+  },
+  "a1-10-accusative-pronouns/sections/2/phrases/1/translation": {
+    "text": "I’m cooking for you. (plural)",
+    "source": "6e785664"
+  },
+  "a1-10-accusative-pronouns/sections/2/phrases/2/translation": {
+    "text": "The coffee is for the guest.",
+    "source": "732520a7"
+  },
+  "a1-10-accusative-pronouns/examples/0/translation": {
+    "text": "Please call me!",
+    "source": "fbe584b4"
+  },
+  "a1-10-accusative-pronouns/examples/1/translation": {
+    "text": "I miss you.",
+    "source": "3bfb85f5"
+  },
+  "a1-10-accusative-pronouns/examples/2/translation": {
+    "text": "Do you know Mr Roth? – Yes, I know him.",
+    "source": "76d329e8"
+  },
+  "a1-10-accusative-pronouns/examples/3/translation": {
+    "text": "We are inviting you to the wedding. (plural)",
+    "source": "ef8089f6"
+  },
+  "a1-10-accusative-pronouns/examples/4/translation": {
+    "text": "Are you visiting us at the weekend?",
+    "source": "94ece110"
+  },
+  "a1-10-accusative-pronouns/examples/5/translation": {
+    "text": "The present is for her.",
+    "source": "3177c992"
+  },
+  "a1-10-accusative-pronouns/exercises/0/explanation": {
+    "text": "[[du]] in the accusative becomes [[dich]]: [[Ich liebe dich.]]",
+    "source": "95ad7141"
+  },
+  "a1-10-accusative-pronouns/exercises/0/translation": {
+    "text": "I love you.",
+    "source": "54dcd681"
+  },
+  "a1-10-accusative-pronouns/exercises/1/explanation": {
+    "text": "[[der Kollege]] is masculine and the direct object here, so we say [[ihn]], not [[er]].",
+    "source": "30fce5f8"
+  },
+  "a1-10-accusative-pronouns/exercises/1/translation": {
+    "text": "The colleague is nice. I like him.",
+    "source": "40375aac"
+  },
+  "a1-10-accusative-pronouns/exercises/2/explanation": {
+    "text": "[[wir]] in the accusative becomes [[uns]].",
+    "source": "46651dcd"
+  },
   "a1-10-accusative-pronouns/exercises/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-10-accusative-pronouns/exercises/3/explanation": {
+    "text": "After [[für]] we use the accusative: [[für mich]].",
+    "source": "a60cafb5"
+  },
+  "a1-10-accusative-pronouns/exercises/3/translation": {
+    "text": "The flowers are for me.",
+    "source": "a5c41fcc"
+  },
+  "a1-10-accusative-pronouns/exercises/4/explanation": {
+    "text": "[[euch]] is the direct object, and the prefix [[ein]] goes to the end of the sentence.",
+    "source": "b1cf061d"
+  },
+  "a1-10-accusative-pronouns/exercises/4/translation": {
+    "text": "I’m inviting you to the party. (plural)",
+    "source": "8a20cd5c"
+  },
+  "a1-10-accusative-pronouns/quiz/0/translation": {
+    "text": "Where are you? I can’t see you.",
+    "source": "1407e058"
+  },
+  "a1-10-accusative-pronouns/quiz/1/translation": {
+    "text": "Do you know us? – No, we don’t know you.",
+    "source": "ec4bb283"
+  },
+  "a1-10-accusative-pronouns/quiz/2/translation": {
+    "text": "The invitation is beautiful. I think it’s great.",
+    "source": "bc305fc1"
+  },
+  "a1-10-accusative-pronouns/quiz/3/prompt": {
+    "text": "Complete: [[Wo ist der Gast? Ich suche ___.]]",
+    "source": "8657e92d"
+  },
+  "a1-10-accusative-pronouns/quiz/4/translation": {
+    "text": "The cake is for the guests.",
+    "source": "b3b15111"
+  },
+  "a1-10-accusative-pronouns/support/0/explanation": {
+    "text": "[[ich]] in the accusative: [[mich]].",
+    "source": "131a335a"
+  },
+  "a1-10-accusative-pronouns/support/0/translation": {
+    "text": "Call me tomorrow!",
+    "source": "2ae200da"
+  },
+  "a1-10-accusative-pronouns/support/1/explanation": {
+    "text": "[[ihr]] (you, plural) in the accusative: [[euch]].",
+    "source": "ec40f952"
+  },
+  "a1-10-accusative-pronouns/support/1/translation": {
+    "text": "Children, I miss you!",
+    "source": "b4eeed1a"
+  },
+  "a1-10-accusative-pronouns/support/2/explanation": {
+    "text": "[[wir → uns]], and [[ihr → euch]].",
+    "source": "6d24a08e"
+  },
+  "a1-10-accusative-pronouns/support/2/prompt": {
+    "text": "What is the accusative of the pronoun [[wir]]?",
+    "source": "42fa8a24"
+  },
+  "a1-10-accusative-pronouns/support/3/explanation": {
+    "text": "[[dich]] is the direct object of [[kennenlernen]].",
+    "source": "2b448b77"
+  },
+  "a1-10-accusative-pronouns/support/3/translation": {
+    "text": "I’d like to get to know you.",
+    "source": "767b12ad"
+  },
+  "a1-10-accusative-pronouns/support/4/explanation": {
+    "text": "[[Ich liebe dich.]] — [[du]] becomes [[dich]].",
+    "source": "3c920b11"
+  },
+  "a1-10-accusative-pronouns/support/4/prompt": {
+    "text": "Write: “I love you” ([[lieben]])",
+    "source": "8d9df85a"
+  },
+  "a1-10-accusative-pronouns/support/5/explanation": {
+    "text": "[[das Geschenk]] is neuter, so the pronoun is [[es]].",
+    "source": "416f1781"
+  },
+  "a1-10-accusative-pronouns/support/5/translation": {
+    "text": "The present is great. I like it.",
+    "source": "b6683be3"
+  },
+  "a1-10-accusative-pronouns/support/6/explanation": {
+    "text": "A man and a direct object: [[er → ihn]].",
+    "source": "8cae4fef"
+  },
+  "a1-10-accusative-pronouns/support/6/translation": {
+    "text": "Mr Weber? Yes, I know him.",
+    "source": "b4e0bd12"
+  },
+  "a1-10-accusative-pronouns/support/7/explanation": {
+    "text": "The plural in the accusative: [[sie]].",
+    "source": "ae6fc6ff"
+  },
+  "a1-10-accusative-pronouns/support/7/translation": {
+    "text": "My guests are arriving at six. I’m picking them up.",
+    "source": "b0b50793"
+  },
+  "a1-10-accusative-pronouns/support/8/explanation": {
+    "text": "[[der Rucksack]] is masculine and a direct object: [[ihn]].",
+    "source": "1c286315"
+  },
+  "a1-10-accusative-pronouns/support/8/prompt": {
+    "text": "Complete: [[Wo ist mein Rucksack? Ich finde ___ nicht.]]",
+    "source": "f794b179"
+  },
+  "a1-10-accusative-pronouns/support/9/explanation": {
+    "text": "The feminine does not change: [[sie → sie]].",
+    "source": "bc33ac90"
+  },
+  "a1-10-accusative-pronouns/support/9/prompt": {
+    "text": "Write the pronoun: [[Die Kollegin ist nett. Ich mag ___.]]",
+    "source": "fb03a6b4"
+  },
+  "a1-10-accusative-pronouns/support/10/explanation": {
+    "text": "The accusative comes after [[für]], and the feminine does not change: [[für meine Freundin]].",
+    "source": "3a68d593"
+  },
+  "a1-10-accusative-pronouns/support/10/translation": {
+    "text": "I’m buying flowers for my friend.",
+    "source": "b3c089ba"
+  },
+  "a1-10-accusative-pronouns/support/11/explanation": {
+    "text": "[[der Gast]] after [[für]] becomes [[den Gast]].",
+    "source": "ee97c313"
+  },
+  "a1-10-accusative-pronouns/support/11/translation": {
+    "text": "The tea is for the guest.",
+    "source": "ea248de4"
+  },
+  "a1-10-accusative-pronouns/support/12/explanation": {
+    "text": "The accusative comes after [[für]]: [[ihr → euch]].",
+    "source": "86e1c019"
+  },
   "a1-10-accusative-pronouns/support/12/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-10-accusative-pronouns/support/13/explanation": {
+    "text": "[[für dich]]: the pronoun after [[für]] is in the accusative.",
+    "source": "16e7f011"
+  },
+  "a1-10-accusative-pronouns/support/13/translation": {
+    "text": "I’m cooking for you today.",
+    "source": "71ca0776"
+  },
+  "a1-10-accusative-pronouns/support/14/prompt": {
+    "text": "Complete: [[Das Buch ist für ___.]] (for him)",
+    "source": "7c12b655"
+  },
+  "word/der Kollege/meaning": {
+    "text": "the colleague (male)",
+    "source": "9fbbcd47"
+  },
+  "word/der Kollege/exampleTranslation": {
+    "text": "My colleague’s name is Jonas.",
+    "source": "7162e7af"
+  },
+  "word/die Kollegin/meaning": {
+    "text": "the colleague (female)",
+    "source": "d04409ec"
+  },
+  "word/die Kollegin/exampleTranslation": {
+    "text": "My colleague is from Poland.",
+    "source": "b348ac1c"
+  },
+  "word/der Bekannte/meaning": {
+    "text": "the acquaintance",
+    "source": "9076938a"
+  },
+  "word/der Bekannte/exampleTranslation": {
+    "text": "He is an acquaintance of mine.",
+    "source": "a41cc596"
+  },
+  "word/der Gast/meaning": {
+    "text": "the guest",
+    "source": "012a942a"
+  },
+  "word/der Gast/exampleTranslation": {
+    "text": "Guests are coming this evening.",
+    "source": "28bb1048"
+  },
+  "word/der Partner/meaning": {
+    "text": "the partner (male)",
+    "source": "c6fd0205"
+  },
+  "word/der Partner/exampleTranslation": {
+    "text": "My partner likes cooking.",
+    "source": "867dbd13"
+  },
+  "word/die Partnerin/meaning": {
+    "text": "the partner (female)",
+    "source": "6bdc8dca"
+  },
+  "word/die Partnerin/exampleTranslation": {
+    "text": "His partner is a doctor.",
+    "source": "37f3520a"
+  },
+  "word/die Hochzeit/meaning": {
+    "text": "the wedding",
+    "source": "11ea7510"
+  },
+  "word/die Hochzeit/exampleTranslation": {
+    "text": "The wedding is in June.",
+    "source": "18bf185c"
+  },
+  "word/die Party/meaning": {
+    "text": "the party",
+    "source": "f17de3c6"
+  },
+  "word/die Party/exampleTranslation": {
+    "text": "Are you coming to the party?",
+    "source": "30763490"
+  },
+  "word/die Einladung/meaning": {
+    "text": "the invitation",
+    "source": "76c73dad"
+  },
+  "word/die Einladung/exampleTranslation": {
+    "text": "Thank you for the invitation!",
+    "source": "a11523c2"
+  },
+  "word/einladen/meaning": {
+    "text": "to invite",
+    "source": "1ff6bdb9"
+  },
+  "word/einladen/exampleTranslation": {
+    "text": "I’m inviting you to dinner.",
+    "source": "df21a9b8"
+  },
+  "word/kennen/meaning": {
+    "text": "to know (a person or place)",
+    "source": "cced8e90"
+  },
+  "word/kennen/exampleTranslation": {
+    "text": "Do you know my brother?",
+    "source": "c5800b55"
+  },
+  "word/kennenlernen/meaning": {
+    "text": "to get to know",
+    "source": "3a6421e4"
+  },
+  "word/kennenlernen/exampleTranslation": {
+    "text": "I’d like to get to know you.",
+    "source": "00ca8611"
+  },
+  "word/lieben/meaning": {
+    "text": "to love",
+    "source": "25366a03"
+  },
+  "word/lieben/exampleTranslation": {
+    "text": "I love you.",
+    "source": "54dcd681"
+  },
+  "word/vermissen/meaning": {
+    "text": "to miss",
+    "source": "6b980c36"
+  },
+  "word/vermissen/exampleTranslation": {
+    "text": "I miss my family.",
+    "source": "827c7a6a"
+  },
+  "word/heiraten/meaning": {
+    "text": "to marry, to get married",
+    "source": "967edd81"
+  },
+  "word/heiraten/exampleTranslation": {
+    "text": "They are getting married in the summer.",
+    "source": "2f4617d7"
+  },
+  "word/der Besuch/meaning": {
+    "text": "the visit",
+    "source": "e7fa53a5"
+  },
+  "word/der Besuch/exampleTranslation": {
+    "text": "Thank you for your visit!",
+    "source": "2d9c8dc1"
+  },
+  "word/die Beziehung/meaning": {
+    "text": "the relationship",
+    "source": "ba70586a"
+  },
+  "word/die Beziehung/exampleTranslation": {
+    "text": "They have a good relationship.",
+    "source": "a0da50c0"
+  },
+  "word/die Gruppe/meaning": {
+    "text": "the group",
+    "source": "e282ce84"
+  },
+  "word/die Gruppe/exampleTranslation": {
+    "text": "We learn in a group.",
+    "source": "5a99baf2"
+  },
+  "word/allein/meaning": {
+    "text": "alone",
+    "source": "4cea71e2"
+  },
+  "word/allein/exampleTranslation": {
+    "text": "He lives alone.",
+    "source": "85882b0f"
+  },
+  "word/zu zweit/meaning": {
+    "text": "as a pair, in twos",
+    "source": "4b354dae"
+  },
+  "word/zu zweit/exampleTranslation": {
+    "text": "There are two of us travelling together.",
+    "source": "4560b9b4"
+  },
+  "word/für/meaning": {
+    "text": "for",
+    "source": "eaf75f2e"
+  },
+  "word/für/exampleTranslation": {
+    "text": "The present is for you.",
+    "source": "d3e95a4d"
+  },
+  "word/uns/meaning": {
+    "text": "us",
+    "source": "aaa8233a"
+  },
+  "word/uns/exampleTranslation": {
+    "text": "Are you visiting us tomorrow?",
+    "source": "4018f4f3"
+  },
+  "word/euch/meaning": {
+    "text": "you (plural, object)",
+    "source": "17f4c10d"
+  },
+  "word/euch/exampleTranslation": {
+    "text": "I’m inviting you.",
+    "source": "35b95d95"
   }
 }

@@ -1,14 +1,490 @@
 {
+  "a1-16-modal-verbs-1/title": {
+    "text": "Modal verbs (1): können, wollen, möchten",
+    "source": "032e0254"
+  },
+  "a1-16-modal-verbs-1/sections/0/title": {
+    "text": "Two verbs in one sentence",
+    "source": "43c76be4"
+  },
+  "a1-16-modal-verbs-1/sections/0/body": {
+    "text": "The modal verb is conjugated and comes second, and the main verb is an infinitive at the end of the sentence:\n[[Ich | kann | gut | schwimmen.]]\n[[Wir | wollen | am Samstag | Fußball spielen.]]",
+    "source": "2fb079a1"
+  },
+  "a1-16-modal-verbs-1/sections/1/title": {
+    "text": "The forms",
+    "source": "7f62d222"
+  },
+  "a1-16-modal-verbs-1/sections/1/body": {
+    "text": "With [[ich]] and [[er/sie/es]] there is no ending, and the vowel changes in the singular:",
+    "source": "dc42122b"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/0/translation": {
+    "text": "I can · you can · he can",
+    "source": "d7200767"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/1/translation": {
+    "text": "we can · you can (plural) · they can",
+    "source": "05fe31fd"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/2/translation": {
+    "text": "I want · you want · he wants",
+    "source": "a2d1ee38"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/3/translation": {
+    "text": "we want · you want (plural) · they want",
+    "source": "3057097e"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/4/translation": {
+    "text": "I would like · you would like · he would like",
+    "source": "5bc3fd5b"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/5/translation": {
+    "text": "we would like · you would like (plural) · they would like",
+    "source": "975c5879"
+  },
+  "a1-16-modal-verbs-1/sections/2/title": {
+    "text": "The meaning",
+    "source": "0b229789"
+  },
+  "a1-16-modal-verbs-1/sections/2/body": {
+    "text": "[[können]]: ability or possibility: [[Ich kann Gitarre spielen.]]\n[[wollen]]: a strong wish or intention: [[Ich will Deutsch lernen.]]\n[[möchten]]: a polite wish: [[Ich möchte etwas trinken.]]\n[[möchten]] can also be used with just a noun: [[Ich möchte einen Tee.]]",
+    "source": "d3293abd"
+  },
+  "a1-16-modal-verbs-1/examples/0/translation": {
+    "text": "Can you drive a car?",
+    "source": "6736da67"
+  },
+  "a1-16-modal-verbs-1/examples/1/translation": {
+    "text": "I can play the piano a little.",
+    "source": "2970d248"
+  },
+  "a1-16-modal-verbs-1/examples/2/translation": {
+    "text": "He wants to study in Berlin next year.",
+    "source": "ccacc4c1"
+  },
+  "a1-16-modal-verbs-1/examples/3/translation": {
+    "text": "Would you like a coffee?",
+    "source": "0003acf0"
+  },
+  "a1-16-modal-verbs-1/examples/4/translation": {
+    "text": "We can’t come today.",
+    "source": "7e7d30b6"
+  },
+  "a1-16-modal-verbs-1/examples/5/translation": {
+    "text": "She would like to learn to draw.",
+    "source": "d40840eb"
+  },
+  "a1-16-modal-verbs-1/exercises/0/explanation": {
+    "text": "The modal verb [[kann]] is second, and the infinitive [[schwimmen]] is at the end of the sentence.",
+    "source": "2dfe4181"
+  },
   "a1-16-modal-verbs-1/exercises/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-16-modal-verbs-1/exercises/1/explanation": {
+    "text": "With [[er]] there is no ending: [[er kann]].",
+    "source": "f88d4ca6"
+  },
+  "a1-16-modal-verbs-1/exercises/1/translation": {
+    "text": "He can draw very well.",
+    "source": "40ec2b31"
+  },
+  "a1-16-modal-verbs-1/exercises/2/explanation": {
+    "text": "With [[du]]: [[möchtest]]. [[möchten]] is used with just a noun for a polite offer or request.",
+    "source": "52b5acb6"
+  },
+  "a1-16-modal-verbs-1/exercises/2/translation": {
+    "text": "Would you like a piece of cake?",
+    "source": "aa680358"
+  },
+  "a1-16-modal-verbs-1/exercises/3/explanation": {
+    "text": "[[wollen]] second, and [[wandern]] at the end.",
+    "source": "a5beed4b"
+  },
+  "a1-16-modal-verbs-1/exercises/3/translation": {
+    "text": "We want to go hiking on Sunday.",
+    "source": "67bd955b"
+  },
+  "a1-16-modal-verbs-1/exercises/4/explanation": {
+    "text": "[[möchten]] is for a polite request. [[wollen]] is strong and can sound impolite.",
+    "source": "c22a1b0a"
+  },
+  "a1-16-modal-verbs-1/exercises/4/prompt": {
+    "text": "You want to order politely in a café. What do you say?",
+    "source": "3bf1e712"
+  },
+  "a1-16-modal-verbs-1/quiz/0/translation": {
+    "text": "Can you translate this, please?",
+    "source": "5ee660de"
   },
   "a1-16-modal-verbs-1/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-16-modal-verbs-1/quiz/2/translation": {
+    "text": "You can speak German well. (plural)",
+    "source": "e2bda1cd"
+  },
+  "a1-16-modal-verbs-1/quiz/3/translation": {
+    "text": "I want to go to Canada next year.",
+    "source": "a6340dcd"
+  },
+  "a1-16-modal-verbs-1/quiz/4/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "a1-16-modal-verbs-1/quiz/4/answer": {
+    "text": "Unfortunately I can’t come.",
+    "source": "3c42d0dc"
+  },
+  "a1-16-modal-verbs-1/quiz/4/distractors/0": {
+    "text": "Unfortunately I don’t want to come.",
+    "source": "10cee01b"
+  },
+  "a1-16-modal-verbs-1/quiz/4/distractors/1": {
+    "text": "Unfortunately I wouldn’t like to come.",
+    "source": "eefa36d4"
+  },
+  "a1-16-modal-verbs-1/support/0/explanation": {
+    "text": "[[möchten]] second, and the infinitive [[essen]] at the end.",
+    "source": "6e2a6624"
+  },
   "a1-16-modal-verbs-1/support/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-16-modal-verbs-1/support/1/explanation": {
+    "text": "[[kann]] second, and [[spielen]] at the end.",
+    "source": "c3e42c4d"
+  },
+  "a1-16-modal-verbs-1/support/1/translation": {
+    "text": "I can play the guitar a little.",
+    "source": "ca738a45"
+  },
+  "a1-16-modal-verbs-1/support/2/explanation": {
+    "text": "After a modal verb the whole infinitive comes at the end, and a separable verb does not split: [[aufstehen]].",
+    "source": "64972b85"
+  },
+  "a1-16-modal-verbs-1/support/2/translation": {
+    "text": "Tomorrow I want to get up early.",
+    "source": "75b50723"
+  },
+  "a1-16-modal-verbs-1/support/3/explanation": {
+    "text": "The modal verb is in second position, and the infinitive is at the end of the sentence.",
+    "source": "1a465384"
+  },
+  "a1-16-modal-verbs-1/support/3/prompt": {
+    "text": "Where does the infinitive go in a sentence with a modal verb?",
+    "source": "91312d36"
+  },
+  "a1-16-modal-verbs-1/support/3/answer": {
+    "text": "At the end of the sentence",
+    "source": "e6672595"
+  },
+  "a1-16-modal-verbs-1/support/3/distractors/0": {
+    "text": "In second position",
+    "source": "71c06ee0"
+  },
+  "a1-16-modal-verbs-1/support/3/distractors/1": {
+    "text": "At the beginning of the sentence",
+    "source": "249751d9"
+  },
+  "a1-16-modal-verbs-1/support/4/explanation": {
+    "text": "[[Auto fahren]] = to drive a car, and the infinitive is at the end.",
+    "source": "265a0836"
+  },
+  "a1-16-modal-verbs-1/support/4/prompt": {
+    "text": "Complete with the infinitive: [[Kannst du Auto ___?]] (drive)",
+    "source": "c55b098a"
+  },
+  "a1-16-modal-verbs-1/support/5/explanation": {
+    "text": "[[können]] with [[du]]: [[kannst]].",
+    "source": "7ce6b7e9"
+  },
+  "a1-16-modal-verbs-1/support/5/translation": {
+    "text": "You can sing well.",
+    "source": "f2e9a0c5"
+  },
+  "a1-16-modal-verbs-1/support/6/explanation": {
+    "text": "[[möchten]] with [[sie]] (she): [[möchte]] without [[-t]].",
+    "source": "99fa2690"
+  },
+  "a1-16-modal-verbs-1/support/6/translation": {
+    "text": "She would like a coffee.",
+    "source": "70b80a13"
+  },
+  "a1-16-modal-verbs-1/support/7/explanation": {
+    "text": "In the plural the original vowel comes back: [[wir wollen]].",
+    "source": "daf2060f"
+  },
+  "a1-16-modal-verbs-1/support/7/prompt": {
+    "text": "Choose the correct form: [[wir]] + [[wollen]]",
+    "source": "c724b98d"
+  },
+  "a1-16-modal-verbs-1/support/8/explanation": {
+    "text": "With [[er]] there is no ending: [[er kann]].",
+    "source": "f88d4ca6"
+  },
+  "a1-16-modal-verbs-1/support/8/prompt": {
+    "text": "Choose the correct form: [[er]] + [[können]]",
+    "source": "55d32730"
+  },
+  "a1-16-modal-verbs-1/support/9/explanation": {
+    "text": "[[du willst]]: the vowel is [[i]] in the singular.",
+    "source": "7b6c0df8"
+  },
+  "a1-16-modal-verbs-1/support/9/prompt": {
+    "text": "Write [[wollen]] with [[du]]",
+    "source": "d0533f5b"
+  },
+  "a1-16-modal-verbs-1/support/10/explanation": {
+    "text": "This is about ability: [[können]].",
+    "source": "a9f1ebd6"
+  },
+  "a1-16-modal-verbs-1/support/10/translation": {
+    "text": "I can’t swim. I never learnt it.",
+    "source": "4e203746"
+  },
+  "a1-16-modal-verbs-1/support/11/explanation": {
+    "text": "[[wollen]] = to want (a strong intention).",
+    "source": "a2236a8d"
+  },
+  "a1-16-modal-verbs-1/support/11/prompt": {
+    "text": "What does [[wollen]] mean?",
+    "source": "4d3b4f46"
+  },
+  "a1-16-modal-verbs-1/support/11/answer": {
+    "text": "to want",
+    "source": "6c93a61b"
+  },
+  "a1-16-modal-verbs-1/support/11/distractors/0": {
+    "text": "can",
+    "source": "ac5c7090"
+  },
+  "a1-16-modal-verbs-1/support/11/distractors/1": {
+    "text": "must",
+    "source": "15dae2ae"
+  },
+  "a1-16-modal-verbs-1/support/12/explanation": {
+    "text": "[[möchten]] is for a polite offer or request.",
+    "source": "28f88bbb"
+  },
+  "a1-16-modal-verbs-1/support/12/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "a1-16-modal-verbs-1/support/12/answer": {
+    "text": "Would you like something to drink?",
+    "source": "141c0074"
+  },
+  "a1-16-modal-verbs-1/support/12/distractors/0": {
+    "text": "Can you drink something?",
+    "source": "80f4877c"
+  },
+  "a1-16-modal-verbs-1/support/12/distractors/1": {
+    "text": "Do you have to drink something?",
+    "source": "8c478ce1"
+  },
+  "a1-16-modal-verbs-1/support/13/explanation": {
+    "text": "[[können]] is also for possibility: [[Hier kann man …]]",
+    "source": "4ca60ac6"
+  },
+  "a1-16-modal-verbs-1/support/13/translation": {
+    "text": "You can eat well here. The restaurant is great.",
+    "source": "33ace52b"
+  },
+  "a1-16-modal-verbs-1/support/14/explanation": {
+    "text": "[[will]] = I want, and [[schlafen]] at the end.",
+    "source": "e2d10809"
+  },
+  "a1-16-modal-verbs-1/support/14/translation": {
+    "text": "I don’t want to sleep now.",
+    "source": "eddc73a9"
+  },
+  "word/können/meaning": {
+    "text": "can, to be able to",
+    "source": "ac5c7090"
+  },
+  "word/können/exampleTranslation": {
+    "text": "I can cook well.",
+    "source": "795d92b6"
+  },
+  "word/wollen/meaning": {
+    "text": "to want",
+    "source": "6c93a61b"
+  },
+  "word/wollen/exampleTranslation": {
+    "text": "He wants to become a doctor.",
+    "source": "fc56d2b1"
+  },
+  "word/möchten/meaning": {
+    "text": "would like",
+    "source": "41fe4248"
+  },
+  "word/möchten/exampleTranslation": {
+    "text": "I would like a tea.",
+    "source": "2e687a03"
+  },
+  "word/schwimmen/meaning": {
+    "text": "to swim",
+    "source": "1cfd6da0"
+  },
+  "word/schwimmen/exampleTranslation": {
+    "text": "Can you swim?",
+    "source": "65abde65"
+  },
+  "word/zeichnen/meaning": {
+    "text": "to draw",
+    "source": "e202ae7e"
+  },
+  "word/zeichnen/exampleTranslation": {
+    "text": "My daughter draws animals.",
+    "source": "596a572e"
+  },
+  "word/reiten/meaning": {
+    "text": "to ride (a horse)",
+    "source": "b358c69f"
+  },
+  "word/reiten/exampleTranslation": {
+    "text": "She can ride well.",
+    "source": "3e761bc0"
+  },
+  "word/nähen/meaning": {
+    "text": "to sew",
+    "source": "8584aaaa"
+  },
+  "word/nähen/exampleTranslation": {
+    "text": "Grandma is sewing a blouse.",
+    "source": "18ba469c"
+  },
+  "word/stricken/meaning": {
+    "text": "to knit",
+    "source": "e4105b9e"
+  },
+  "word/stricken/exampleTranslation": {
+    "text": "I’m knitting a scarf.",
+    "source": "e314dda0"
+  },
+  "word/programmieren/meaning": {
+    "text": "to program",
+    "source": "efed7cd7"
+  },
+  "word/programmieren/exampleTranslation": {
+    "text": "He can program.",
+    "source": "3cf82d5c"
+  },
+  "word/übersetzen/meaning": {
+    "text": "to translate",
+    "source": "7a4b24c9"
+  },
+  "word/übersetzen/exampleTranslation": {
+    "text": "Can you translate this?",
+    "source": "6549c374"
+  },
+  "word/die Gitarre/meaning": {
+    "text": "the guitar",
+    "source": "e26a4484"
+  },
+  "word/die Gitarre/exampleTranslation": {
+    "text": "I play the guitar.",
+    "source": "6a408e70"
+  },
+  "word/das Klavier/meaning": {
+    "text": "the piano",
+    "source": "8e752d29"
+  },
+  "word/das Klavier/exampleTranslation": {
+    "text": "She plays the piano.",
+    "source": "a476484a"
+  },
+  "word/das Instrument/meaning": {
+    "text": "the (musical) instrument",
+    "source": "3a04ae09"
+  },
+  "word/das Instrument/exampleTranslation": {
+    "text": "Do you play an instrument?",
+    "source": "5429c3b4"
+  },
+  "word/der Führerschein/meaning": {
+    "text": "the driving licence",
+    "source": "7f42e69f"
+  },
+  "word/der Führerschein/exampleTranslation": {
+    "text": "I’m getting my driving licence.",
+    "source": "26de51b2"
+  },
+  "word/die Fähigkeit/meaning": {
+    "text": "the ability, the skill",
+    "source": "f5fc5a41"
+  },
+  "word/die Fähigkeit/exampleTranslation": {
+    "text": "That is an important skill.",
+    "source": "6dc98fcd"
+  },
+  "word/ein bisschen/meaning": {
+    "text": "a little, a bit",
+    "source": "9a823230"
+  },
+  "word/ein bisschen/exampleTranslation": {
+    "text": "I speak a little German.",
+    "source": "ff6c547c"
+  },
+  "word/ziemlich/meaning": {
+    "text": "quite, rather",
+    "source": "081c43ea"
+  },
+  "word/ziemlich/exampleTranslation": {
+    "text": "That is quite difficult.",
+    "source": "3f858c93"
+  },
+  "word/besonders/meaning": {
+    "text": "especially",
+    "source": "8d73a588"
+  },
+  "word/besonders/exampleTranslation": {
+    "text": "I like fruit, especially apples.",
+    "source": "9ebaf0ee"
+  },
+  "word/perfekt/meaning": {
+    "text": "perfect, perfectly",
+    "source": "2760b88b"
+  },
+  "word/perfekt/exampleTranslation": {
+    "text": "He speaks perfect English.",
+    "source": "02518195"
+  },
+  "word/schnell/meaning": {
+    "text": "fast, quickly",
+    "source": "9193c2f7"
+  },
+  "word/schnell/exampleTranslation": {
+    "text": "She learns quickly.",
+    "source": "f832054b"
+  },
+  "word/lieber/meaning": {
+    "text": "rather, preferably",
+    "source": "fd0e6d6d"
+  },
+  "word/lieber/exampleTranslation": {
+    "text": "I prefer to drink tea.",
+    "source": "7095a54a"
+  },
+  "word/gar nicht/meaning": {
+    "text": "not at all",
+    "source": "e8c9ec01"
+  },
+  "word/gar nicht/exampleTranslation": {
+    "text": "I can’t sing at all.",
+    "source": "f3ef184d"
+  },
+  "word/probieren/meaning": {
+    "text": "to try",
+    "source": "b54706eb"
+  },
+  "word/probieren/exampleTranslation": {
+    "text": "Try the cake!",
+    "source": "e2837e53"
   }
 }
