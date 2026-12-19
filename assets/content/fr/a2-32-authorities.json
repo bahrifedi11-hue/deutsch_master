@@ -2,5 +2,441 @@
   "a2-32-authorities/title": {
     "text": "À l’administration : demander poliment",
     "source": "a7de62bf"
+  },
+  "a2-32-authorities/sections/0/title": {
+    "text": "Könnten Sie …? et Würden Sie …?",
+    "source": "b858d550"
+  },
+  "a2-32-authorities/sections/0/body": {
+    "text": "Ces deux formes sont plus polies que [[Können Sie …?]], et l’infinitif est à la fin :\n[[Könnten Sie mir bitte das Formular erklären?]]\n[[Würden Sie bitte langsamer sprechen?]]",
+    "source": "bb009b3d"
+  },
+  "a2-32-authorities/sections/1/title": {
+    "text": "Ich hätte gern … et Dürfte ich …?",
+    "source": "be3a8e1f"
+  },
+  "a2-32-authorities/sections/1/body": {
+    "text": "Pour demander poliment une chose ou une permission :",
+    "source": "541d2244"
+  },
+  "a2-32-authorities/sections/1/phrases/0/translation": {
+    "text": "très direct, peut sembler impoli",
+    "source": "b2cddb95"
+  },
+  "a2-32-authorities/sections/1/phrases/1/translation": {
+    "text": "poli : je voudrais un rendez-vous",
+    "source": "17ff5d28"
+  },
+  "a2-32-authorities/sections/1/phrases/2/translation": {
+    "text": "Est-ce que je pourrais vous poser une petite question ?",
+    "source": "4c7917a2"
+  },
+  "a2-32-authorities/sections/1/phrases/3/translation": {
+    "text": "Est-ce que je pourrais avoir un stylo, s’il vous plaît ?",
+    "source": "99fe722e"
+  },
+  "a2-32-authorities/sections/2/title": {
+    "text": "La conjugaison",
+    "source": "7f62d222"
+  },
+  "a2-32-authorities/sections/2/body": {
+    "text": "ich könnte, du könntest, er könnte, wir könnten, Sie könnten\nich dürfte, Sie dürften\nEn général, on ajoute [[bitte]] et, à la fin, [[Vielen Dank!]]",
+    "source": "f2109a49"
+  },
+  "a2-32-authorities/examples/0/translation": {
+    "text": "Pourriez-vous me dire où est le bureau des citoyens ?",
+    "source": "aa64fc4f"
+  },
+  "a2-32-authorities/examples/1/translation": {
+    "text": "Je voudrais un rendez-vous pour le renouvellement.",
+    "source": "a1ad8bb0"
+  },
+  "a2-32-authorities/examples/2/translation": {
+    "text": "Pourriez-vous certifier la copie, s’il vous plaît ?",
+    "source": "a0af2067"
+  },
+  "a2-32-authorities/examples/3/translation": {
+    "text": "Est-ce que je pourrais emporter le formulaire à la maison ?",
+    "source": "a9021dfc"
+  },
+  "a2-32-authorities/examples/4/translation": {
+    "text": "Pourriez-vous répéter cela encore une fois, s’il vous plaît ?",
+    "source": "5e88110d"
+  },
+  "a2-32-authorities/exercises/0/explanation": {
+    "text": "La demande polie avec [[Sie]] : [[Könnten]].",
+    "source": "f34d270c"
+  },
+  "a2-32-authorities/exercises/0/translation": {
+    "text": "Pourriez-vous m’aider, s’il vous plaît ?",
+    "source": "f8ec2e00"
+  },
+  "a2-32-authorities/exercises/1/explanation": {
+    "text": "[[Ich hätte gern …]] et non [[Ich will …]].",
+    "source": "0f3fec75"
+  },
+  "a2-32-authorities/exercises/1/prompt": {
+    "text": "Quelle demande est la plus polie ?",
+    "source": "dfa39c24"
+  },
+  "a2-32-authorities/exercises/2/explanation": {
+    "text": "L’infinitif est à la fin.",
+    "source": "04e2272c"
+  },
+  "a2-32-authorities/exercises/2/translation": {
+    "text": "Pourriez-vous parler plus lentement, s’il vous plaît ?",
+    "source": "48f6c3f3"
+  },
+  "a2-32-authorities/exercises/3/explanation": {
+    "text": "[[Könnten]] en premier, et l’infinitif [[erklären]] à la fin.",
+    "source": "86e9803c"
+  },
+  "a2-32-authorities/exercises/3/translation": {
+    "text": "Pourriez-vous m’expliquer le formulaire ?",
+    "source": "f6bf7d8c"
+  },
+  "a2-32-authorities/exercises/4/explanation": {
+    "text": "Pour demander une permission : [[Dürfte ich …?]]",
+    "source": "c727fabb"
+  },
+  "a2-32-authorities/exercises/4/prompt": {
+    "text": "Complète : [[___ ich kurz etwas fragen?]] (demander poliment une permission)",
+    "source": "690cc545"
+  },
+  "a2-32-authorities/quiz/0/translation": {
+    "text": "Pourriez-vous me donner un numéro d’attente, s’il vous plaît ?",
+    "source": "8ea15e98"
+  },
+  "a2-32-authorities/quiz/1/translation": {
+    "text": "Je voudrais un rendez-vous lundi.",
+    "source": "c4910d0d"
+  },
+  "a2-32-authorities/quiz/2/prompt": {
+    "text": "Complète avec la forme la plus polie : [[___ ich hier warten?]]",
+    "source": "ad020638"
+  },
+  "a2-32-authorities/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-32-authorities/quiz/4/translation": {
+    "text": "Pourriez-vous me donner l’adresse, s’il vous plaît ?",
+    "source": "d1cb7e01"
+  },
+  "a2-32-authorities/support/0/explanation": {
+    "text": "Avec [[Sie]] : [[Würden]].",
+    "source": "2f65410a"
+  },
+  "a2-32-authorities/support/0/translation": {
+    "text": "Pourriez-vous épeler, s’il vous plaît ?",
+    "source": "748d4105"
+  },
+  "a2-32-authorities/support/1/explanation": {
+    "text": "Le Konjunktiv II rend la demande plus polie.",
+    "source": "31a6dc0e"
+  },
+  "a2-32-authorities/support/1/prompt": {
+    "text": "Pourquoi dit-on [[Könnten Sie …?]] et non [[Können Sie …?]] ?",
+    "source": "b31a459b"
+  },
+  "a2-32-authorities/support/1/answer": {
+    "text": "parce que c’est plus poli",
+    "source": "c0748534"
+  },
+  "a2-32-authorities/support/1/distractors/0": {
+    "text": "parce que c’est au passé",
+    "source": "f60f0925"
+  },
+  "a2-32-authorities/support/1/distractors/1": {
+    "text": "parce que c’est seulement pour le pluriel",
+    "source": "d6368d46"
+  },
+  "a2-32-authorities/support/2/explanation": {
+    "text": "Avec un autre verbe à l’infinitif : [[würde gern]].",
+    "source": "ca0e19ec"
+  },
+  "a2-32-authorities/support/2/translation": {
+    "text": "Je voudrais renouveler mon titre de séjour.",
+    "source": "aa9633c3"
+  },
+  "a2-32-authorities/support/3/prompt": {
+    "text": "Complète : [[Ich ___ gern eine Bescheinigung.]] (haben)",
+    "source": "0ef2018f"
+  },
+  "a2-32-authorities/support/4/explanation": {
+    "text": "[[Dürfte ich …?]] pour demander une permission.",
+    "source": "b034896b"
+  },
+  "a2-32-authorities/support/4/translation": {
+    "text": "Est-ce que je pourrais ouvrir la fenêtre ?",
+    "source": "87c86c27"
+  },
+  "a2-32-authorities/support/5/explanation": {
+    "text": "Avec [[du]] : [[Könntest]].",
+    "source": "159f379f"
+  },
+  "a2-32-authorities/support/5/translation": {
+    "text": "Tu pourrais m’aider un instant, s’il te plaît ?",
+    "source": "e316f9d3"
+  },
+  "a2-32-authorities/support/6/prompt": {
+    "text": "Quelle forme utilise-t-on pour demander poliment une permission ?",
+    "source": "c14768a4"
+  },
+  "a2-32-authorities/support/7/explanation": {
+    "text": "[[möchte]] est plus poli que [[will]].",
+    "source": "c58b5d37"
+  },
+  "a2-32-authorities/support/7/translation": {
+    "text": "Bonjour, je voudrais voir madame Schulz.",
+    "source": "0dc99aab"
+  },
+  "a2-32-authorities/support/8/explanation": {
+    "text": "L’infinitif est à la fin.",
+    "source": "04e2272c"
+  },
+  "a2-32-authorities/support/8/translation": {
+    "text": "Pourriez-vous m’envoyer les formulaires, s’il vous plaît ?",
+    "source": "763f2071"
+  },
+  "a2-32-authorities/support/9/prompt": {
+    "text": "Où se place l’infinitif dans [[Könnten Sie …?]] ?",
+    "source": "eeebfb3b"
+  },
+  "a2-32-authorities/support/9/answer": {
+    "text": "à la fin de la phrase",
+    "source": "e6672595"
+  },
+  "a2-32-authorities/support/9/distractors/0": {
+    "text": "juste après [[Sie]]",
+    "source": "18bad6bb"
+  },
+  "a2-32-authorities/support/9/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "a2-32-authorities/support/10/explanation": {
+    "text": "L’infinitif est à la fin.",
+    "source": "04e2272c"
+  },
+  "a2-32-authorities/support/10/prompt": {
+    "text": "Complète : [[Würden Sie bitte hier ___?]] (unterschreiben)",
+    "source": "468230f9"
+  },
+  "a2-32-authorities/support/11/explanation": {
+    "text": "[[Würden Sie …]], et l’infinitif [[geben]] à la fin.",
+    "source": "ecbdb8b0"
+  },
+  "a2-32-authorities/support/11/translation": {
+    "text": "Pourriez-vous me donner un rendez-vous, s’il vous plaît ?",
+    "source": "f911cc22"
+  },
+  "a2-32-authorities/support/12/explanation": {
+    "text": "L’infinitif [[stellen]] est à la fin.",
+    "source": "c403a1d3"
+  },
+  "a2-32-authorities/support/12/translation": {
+    "text": "Est-ce que je pourrais vous poser une question ?",
+    "source": "50564d28"
+  },
+  "a2-32-authorities/support/13/explanation": {
+    "text": "L’infinitif [[wiederholen]] est à la fin.",
+    "source": "1b26148a"
+  },
+  "a2-32-authorities/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-32-authorities/support/14/explanation": {
+    "text": "L’infinitif est à la fin.",
+    "source": "04e2272c"
+  },
+  "a2-32-authorities/support/14/translation": {
+    "text": "Pourriez-vous certifier la copie, s’il vous plaît ?",
+    "source": "a0af2067"
+  },
+  "word/könnten/meaning": {
+    "text": "pourriez (politesse)",
+    "source": "150ff5e0"
+  },
+  "word/könnten/exampleTranslation": {
+    "text": "Pourriez-vous m’aider, s’il vous plaît ?",
+    "source": "f8ec2e00"
+  },
+  "word/das Bürgeramt/meaning": {
+    "text": "le bureau des citoyens (mairie)",
+    "source": "bac02e3b"
+  },
+  "word/das Bürgeramt/exampleTranslation": {
+    "text": "Au bureau des citoyens, je déclare ma nouvelle adresse.",
+    "source": "4a2f4246"
+  },
+  "word/die Ausländerbehörde/meaning": {
+    "text": "le service des étrangers",
+    "source": "f6ef2e84"
+  },
+  "word/die Ausländerbehörde/exampleTranslation": {
+    "text": "J’ai rendez-vous au service des étrangers.",
+    "source": "e0a7f647"
+  },
+  "word/die Aufenthaltserlaubnis/meaning": {
+    "text": "le titre de séjour",
+    "source": "7e427279"
+  },
+  "word/die Aufenthaltserlaubnis/exampleTranslation": {
+    "text": "Mon titre de séjour est valable deux ans.",
+    "source": "8514392c"
+  },
+  "word/verlängern/meaning": {
+    "text": "prolonger, renouveler",
+    "source": "1182fb10"
+  },
+  "word/verlängern/exampleTranslation": {
+    "text": "Je dois renouveler mon passeport.",
+    "source": "bf0e3e86"
+  },
+  "word/die Verlängerung/meaning": {
+    "text": "la prolongation, le renouvellement",
+    "source": "74d16b30"
+  },
+  "word/die Verlängerung/exampleTranslation": {
+    "text": "Pour le renouvellement, vous avez besoin d’une photo.",
+    "source": "d9048229"
+  },
+  "word/die Bescheinigung/meaning": {
+    "text": "l’attestation",
+    "source": "b1088e13"
+  },
+  "word/die Bescheinigung/exampleTranslation": {
+    "text": "J’ai besoin d’une attestation de mon employeur.",
+    "source": "3ce4d11a"
+  },
+  "word/der Nachweis/meaning": {
+    "text": "le justificatif",
+    "source": "7b141c54"
+  },
+  "word/der Nachweis/exampleTranslation": {
+    "text": "Apportez un justificatif de vos revenus, s’il vous plaît.",
+    "source": "3ce1aa33"
+  },
+  "word/beglaubigen/meaning": {
+    "text": "certifier (un document)",
+    "source": "234e9d88"
+  },
+  "word/beglaubigen/exampleTranslation": {
+    "text": "La copie doit être certifiée.",
+    "source": "53819e48"
+  },
+  "word/die Wartenummer/meaning": {
+    "text": "le numéro d’attente",
+    "source": "2c7858b3"
+  },
+  "word/die Wartenummer/exampleTranslation": {
+    "text": "Prenez un numéro d’attente, s’il vous plaît.",
+    "source": "6bf5cbbd"
+  },
+  "word/der Sachbearbeiter/meaning": {
+    "text": "l’agent chargé du dossier",
+    "source": "bf015aec"
+  },
+  "word/der Sachbearbeiter/exampleTranslation": {
+    "text": "L’agent chargé du dossier vérifie mes documents.",
+    "source": "0419e22a"
+  },
+  "word/die Sachbearbeiterin/meaning": {
+    "text": "l’agente chargée du dossier",
+    "source": "1baeeb62"
+  },
+  "word/die Sachbearbeiterin/exampleTranslation": {
+    "text": "L’agente chargée du dossier était très aimable.",
+    "source": "9c3f5e85"
+  },
+  "word/das Dokument/meaning": {
+    "text": "le document",
+    "source": "c5daaa5e"
+  },
+  "word/das Dokument/exampleTranslation": {
+    "text": "Avez-vous tous les documents avec vous ?",
+    "source": "3cdea189"
+  },
+  "word/gültig/meaning": {
+    "text": "valable",
+    "source": "37023d61"
+  },
+  "word/gültig/exampleTranslation": {
+    "text": "Votre carte d’identité est-elle encore valable ?",
+    "source": "89656598"
+  },
+  "word/abgelaufen/meaning": {
+    "text": "périmé, expiré",
+    "source": "53f2ff4f"
+  },
+  "word/abgelaufen/exampleTranslation": {
+    "text": "Mon visa est expiré.",
+    "source": "65eaabf8"
+  },
+  "word/die Geburtsurkunde/meaning": {
+    "text": "l’acte de naissance",
+    "source": "5d57eb5e"
+  },
+  "word/die Geburtsurkunde/exampleTranslation": {
+    "text": "Pour l’inscription, j’ai besoin de l’acte de naissance.",
+    "source": "a3eac853"
+  },
+  "word/die Steuer/meaning": {
+    "text": "l’impôt",
+    "source": "0515cc70"
+  },
+  "word/die Steuer/exampleTranslation": {
+    "text": "Chaque salarié paie des impôts.",
+    "source": "dd6e63fa"
+  },
+  "word/das Finanzamt/meaning": {
+    "text": "le centre des impôts",
+    "source": "b60df40d"
+  },
+  "word/das Finanzamt/exampleTranslation": {
+    "text": "Le centre des impôts m’a envoyé une lettre.",
+    "source": "18416b02"
+  },
+  "word/der Wohnsitz/meaning": {
+    "text": "le domicile",
+    "source": "f0b89879"
+  },
+  "word/der Wohnsitz/exampleTranslation": {
+    "text": "Mon domicile est à Leipzig.",
+    "source": "788e2c3e"
+  },
+  "word/einreichen/meaning": {
+    "text": "déposer (un dossier)",
+    "source": "5bf5bb78"
+  },
+  "word/einreichen/exampleTranslation": {
+    "text": "Vous devez déposer la demande avant fin mai.",
+    "source": "d675a719"
+  },
+  "word/der Bescheid/meaning": {
+    "text": "la décision officielle (écrite)",
+    "source": "71328cca"
+  },
+  "word/der Bescheid/exampleTranslation": {
+    "text": "Vous recevrez la décision par la poste.",
+    "source": "02b8fe69"
+  },
+  "word/das Passfoto/meaning": {
+    "text": "la photo d’identité",
+    "source": "7e142a1f"
+  },
+  "word/das Passfoto/exampleTranslation": {
+    "text": "Apportez deux photos d’identité, s’il vous plaît.",
+    "source": "041c0abb"
+  },
+  "word/persönlich/meaning": {
+    "text": "en personne",
+    "source": "1cdcfe96"
+  },
+  "word/persönlich/exampleTranslation": {
+    "text": "Vous devez venir en personne.",
+    "source": "cefc3bd9"
   }
 }

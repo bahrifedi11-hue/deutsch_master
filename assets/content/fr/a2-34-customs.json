@@ -2,5 +2,441 @@
   "a2-34-customs/title": {
     "text": "Coutumes et souvenirs : als et wenn",
     "source": "ab3e6a78"
+  },
+  "a2-34-customs/sections/0/title": {
+    "text": "als : une seule fois dans le passé",
+    "source": "ffa07785"
+  },
+  "a2-34-customs/sections/0/body": {
+    "text": "[[als]] (quand) pour un événement qui a eu lieu une seule fois, ou pour une période unique du passé :\n[[Als ich zehn war, haben wir in Tunis gewohnt.]]\n[[Als wir in Berlin angekommen sind, war es kalt.]]",
+    "source": "426fdffd"
+  },
+  "a2-34-customs/sections/1/title": {
+    "text": "wenn : chaque fois, ou au présent et au futur",
+    "source": "23950dbd"
+  },
+  "a2-34-customs/sections/1/body": {
+    "text": "[[wenn]] pour un événement qui se répète dans le passé, ou pour le présent et le futur :",
+    "source": "8fb15296"
+  },
+  "a2-34-customs/sections/1/phrases/0/translation": {
+    "text": "Pendant le ramadan, nous mangions toujours ensemble. (répétition dans le passé)",
+    "source": "7d26eca1"
+  },
+  "a2-34-customs/sections/1/phrases/1/translation": {
+    "text": "Quand j’ai le temps, je rends visite à ma grand-mère. (présent)",
+    "source": "458b7243"
+  },
+  "a2-34-customs/sections/1/phrases/2/translation": {
+    "text": "une seule fois : [[als]] · chaque fois : [[wenn]]",
+    "source": "cfc50a5e"
+  },
+  "a2-34-customs/sections/2/title": {
+    "text": "L’ordre des mots",
+    "source": "f391cf2f"
+  },
+  "a2-34-customs/sections/2/body": {
+    "text": "Le verbe est à la fin de la phrase avec [[als]] ou [[wenn]]. Si on commence par elle, le verbe principal vient en premier après la virgule :\n[[Als ich klein war, habe ich Karneval geliebt.]]",
+    "source": "90a31b7f"
+  },
+  "a2-34-customs/examples/0/translation": {
+    "text": "Quand j’avais cinq ans, j’ai jeûné pour la première fois.",
+    "source": "91fdb5ae"
+  },
+  "a2-34-customs/examples/1/translation": {
+    "text": "Quand c’était la fête, nous recevions toujours de nouveaux vêtements.",
+    "source": "a0db9a20"
+  },
+  "a2-34-customs/examples/2/translation": {
+    "text": "Quand nous sommes arrivés en Allemagne, tout était étranger.",
+    "source": "a4ab3815"
+  },
+  "a2-34-customs/examples/3/translation": {
+    "text": "À la Saint-Sylvestre, il y a un feu d’artifice.",
+    "source": "8c935ed0"
+  },
+  "a2-34-customs/examples/4/translation": {
+    "text": "Chaque fois que j’étais chez ma grand-mère, il y avait des bonbons.",
+    "source": "8681f14c"
+  },
+  "a2-34-customs/exercises/0/explanation": {
+    "text": "Une période unique du passé : [[als]].",
+    "source": "0da5a2d1"
+  },
+  "a2-34-customs/exercises/0/translation": {
+    "text": "Quand j’avais douze ans, nous avons déménagé à Hambourg.",
+    "source": "8ea46865"
+  },
+  "a2-34-customs/exercises/1/explanation": {
+    "text": "Chaque fois (répétition dans le passé) : [[wenn]].",
+    "source": "2f86c44a"
+  },
+  "a2-34-customs/exercises/1/prompt": {
+    "text": "Complète : [[___ Weihnachten war, haben wir immer Plätzchen gebacken.]]",
+    "source": "aa3d2977"
+  },
+  "a2-34-customs/exercises/2/explanation": {
+    "text": "Après la phrase avec [[als]], le verbe [[bin]] vient en premier, et [[gehen]] va avec [[sein]].",
+    "source": "4fde66e0"
+  },
+  "a2-34-customs/exercises/2/translation": {
+    "text": "Quand j’étais enfant, j’aimais aller à la fête foraine.",
+    "source": "a834b144"
+  },
+  "a2-34-customs/exercises/3/explanation": {
+    "text": "Au présent : [[wenn]], et le verbe principal en premier après la virgule.",
+    "source": "919fd4f3"
+  },
+  "a2-34-customs/exercises/3/translation": {
+    "text": "Quand j’ai le temps, je rends visite à mes parents.",
+    "source": "6fa780b6"
+  },
+  "a2-34-customs/exercises/4/explanation": {
+    "text": "Un seul événement dans le passé : [[als]].",
+    "source": "294fc957"
+  },
+  "a2-34-customs/exercises/4/prompt": {
+    "text": "Complète : [[___ wir in Berlin angekommen sind, hat es geschneit.]]",
+    "source": "21a101b6"
+  },
+  "a2-34-customs/quiz/0/translation": {
+    "text": "Quand ma sœur s’est mariée, il y avait 200 invités.",
+    "source": "6dcfb518"
+  },
+  "a2-34-customs/quiz/1/translation": {
+    "text": "Quand nous rendions visite à mamie, elle faisait toujours un gâteau.",
+    "source": "3ff10a6a"
+  },
+  "a2-34-customs/quiz/2/translation": {
+    "text": "Quand tu viendras demain, apporte du pain, s’il te plaît.",
+    "source": "b7da9010"
+  },
+  "a2-34-customs/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-34-customs/quiz/4/translation": {
+    "text": "Quand je suis arrivé en Allemagne, j’avais vingt ans.",
+    "source": "a7faa1b9"
+  },
+  "a2-34-customs/support/0/explanation": {
+    "text": "Une seule fois dans le passé : [[als]].",
+    "source": "68423885"
+  },
+  "a2-34-customs/support/0/translation": {
+    "text": "Quand j’ai fêté le carnaval pour la première fois, j’avais six ans.",
+    "source": "f8b62133"
+  },
+  "a2-34-customs/support/1/prompt": {
+    "text": "Quand utilise-t-on [[als]] ?",
+    "source": "e1b9c50e"
+  },
+  "a2-34-customs/support/1/answer": {
+    "text": "pour un seul événement ou une période unique du passé",
+    "source": "89a2d605"
+  },
+  "a2-34-customs/support/1/distractors/0": {
+    "text": "pour un événement qui se répète",
+    "source": "1d56608a"
+  },
+  "a2-34-customs/support/1/distractors/1": {
+    "text": "pour le futur",
+    "source": "a62d3e56"
+  },
+  "a2-34-customs/support/2/explanation": {
+    "text": "[[jedes Mal]] indique une répétition : c’est donc [[wenn]].",
+    "source": "73589433"
+  },
+  "a2-34-customs/support/2/translation": {
+    "text": "Chaque fois qu’il neigeait, nous jouions dehors.",
+    "source": "69753535"
+  },
+  "a2-34-customs/support/3/explanation": {
+    "text": "Au présent, toujours [[wenn]].",
+    "source": "43eba882"
+  },
+  "a2-34-customs/support/3/prompt": {
+    "text": "Complète : [[___ ich im Urlaub bin, schlafe ich lange.]] (présent)",
+    "source": "dcac422f"
+  },
+  "a2-34-customs/support/4/explanation": {
+    "text": "Un seul événement : [[als]].",
+    "source": "4500ad42"
+  },
+  "a2-34-customs/support/4/translation": {
+    "text": "Quand mon fils est né, j’étais très heureux.",
+    "source": "cbdc4893"
+  },
+  "a2-34-customs/support/5/explanation": {
+    "text": "Chaque année (répétition) : [[wenn]].",
+    "source": "5cbe5145"
+  },
+  "a2-34-customs/support/5/translation": {
+    "text": "Pour l’Aïd el-Fitr, nous rendions toujours visite à la famille.",
+    "source": "caf9e72a"
+  },
+  "a2-34-customs/support/6/explanation": {
+    "text": "Un seul événement, avec une date précise : [[als]].",
+    "source": "8408516a"
+  },
+  "a2-34-customs/support/6/prompt": {
+    "text": "Complète : [[___ wir 2015 umgezogen sind, war ich traurig.]]",
+    "source": "3b34dc59"
+  },
+  "a2-34-customs/support/7/explanation": {
+    "text": "Au présent : [[wenn]].",
+    "source": "912c2832"
+  },
+  "a2-34-customs/support/7/translation": {
+    "text": "Quand je suis nerveux, je bois du thé.",
+    "source": "f7d6c421"
+  },
+  "a2-34-customs/support/8/explanation": {
+    "text": "Le verbe est à la fin de la phrase avec [[als]] : [[war]].",
+    "source": "1cedb5d7"
+  },
+  "a2-34-customs/support/8/translation": {
+    "text": "Quand j’étais au Caire, j’ai appris l’arabe.",
+    "source": "8dc35327"
+  },
+  "a2-34-customs/support/9/prompt": {
+    "text": "Qu’est-ce qui vient après la virgule si la phrase commence par [[als]] ?",
+    "source": "12e620da"
+  },
+  "a2-34-customs/support/9/answer": {
+    "text": "le verbe principal conjugué",
+    "source": "723f2680"
+  },
+  "a2-34-customs/support/9/distractors/0": {
+    "text": "le sujet",
+    "source": "a07226d4"
+  },
+  "a2-34-customs/support/9/distractors/1": {
+    "text": "l’infinitif",
+    "source": "039dee3e"
+  },
+  "a2-34-customs/support/10/explanation": {
+    "text": "Après la phrase avec [[wenn]], le verbe [[hat]] vient en premier.",
+    "source": "c863681c"
+  },
+  "a2-34-customs/support/10/translation": {
+    "text": "Quand il y avait des invités, ma mère cuisinait toujours beaucoup.",
+    "source": "863500f5"
+  },
+  "a2-34-customs/support/11/explanation": {
+    "text": "Le verbe est à la fin de la phrase avec [[als]].",
+    "source": "dbea805d"
+  },
+  "a2-34-customs/support/11/prompt": {
+    "text": "Complète avec le verbe : [[Als ich klein ___, hatte ich Angst vor dem Feuerwerk.]]",
+    "source": "b5bff203"
+  },
+  "a2-34-customs/support/12/explanation": {
+    "text": "[[…, ist die ganze Familie gekommen]] : le verbe en premier.",
+    "source": "4d8086c4"
+  },
+  "a2-34-customs/support/12/translation": {
+    "text": "Pour la rupture du jeûne, toute la famille venait.",
+    "source": "db9a8f71"
+  },
+  "a2-34-customs/support/13/explanation": {
+    "text": "L’auxiliaire est à la fin : [[geheiratet haben]].",
+    "source": "bdc16cc5"
+  },
+  "a2-34-customs/support/13/translation": {
+    "text": "Quand nous nous sommes mariés, j’avais 25 ans.",
+    "source": "55bc0bf0"
+  },
+  "a2-34-customs/support/14/explanation": {
+    "text": "Le verbe est à la fin de la phrase avec [[wenn]], puis [[feiere ich]].",
+    "source": "6590473e"
+  },
+  "a2-34-customs/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "word/der Brauch/meaning": {
+    "text": "la coutume",
+    "source": "475e554e"
+  },
+  "word/der Brauch/exampleTranslation": {
+    "text": "C’est une vieille coutume dans notre village.",
+    "source": "099276d9"
+  },
+  "word/die Sitte/meaning": {
+    "text": "les mœurs, l’usage",
+    "source": "52e450e7"
+  },
+  "word/die Sitte/exampleTranslation": {
+    "text": "Autres pays, autres mœurs.",
+    "source": "f5510b35"
+  },
+  "word/das Feuerwerk/meaning": {
+    "text": "le feu d’artifice",
+    "source": "3b14d5a4"
+  },
+  "word/das Feuerwerk/exampleTranslation": {
+    "text": "À la Saint-Sylvestre, il y a un grand feu d’artifice.",
+    "source": "75689077"
+  },
+  "word/der Karneval/meaning": {
+    "text": "le carnaval",
+    "source": "971e9513"
+  },
+  "word/der Karneval/exampleTranslation": {
+    "text": "À Cologne, on fête le carnaval dans la rue.",
+    "source": "b34fe9c5"
+  },
+  "word/die Laterne/meaning": {
+    "text": "la lanterne",
+    "source": "cce77d21"
+  },
+  "word/die Laterne/exampleTranslation": {
+    "text": "En novembre, les enfants marchent dans les rues avec des lanternes.",
+    "source": "9581d2b3"
+  },
+  "word/fasten/meaning": {
+    "text": "jeûner",
+    "source": "2f593c52"
+  },
+  "word/fasten/exampleTranslation": {
+    "text": "Pendant le ramadan, beaucoup de musulmans jeûnent.",
+    "source": "1f52ab10"
+  },
+  "word/das Fastenbrechen/meaning": {
+    "text": "la rupture du jeûne",
+    "source": "5b0cf01f"
+  },
+  "word/das Fastenbrechen/exampleTranslation": {
+    "text": "Pour la rupture du jeûne, nous mangeons d’abord des dattes.",
+    "source": "22d4c698"
+  },
+  "word/religiös/meaning": {
+    "text": "religieux",
+    "source": "52dd4409"
+  },
+  "word/religiös/exampleTranslation": {
+    "text": "Mes grands-parents sont très religieux.",
+    "source": "778d00cd"
+  },
+  "word/beten/meaning": {
+    "text": "prier",
+    "source": "0e30e899"
+  },
+  "word/beten/exampleTranslation": {
+    "text": "Mon père prie tous les jours.",
+    "source": "9c67eb6e"
+  },
+  "word/das Gebet/meaning": {
+    "text": "la prière",
+    "source": "2612e5bd"
+  },
+  "word/das Gebet/exampleTranslation": {
+    "text": "Après la prière, nous mangeons ensemble.",
+    "source": "d0b96df6"
+  },
+  "word/die Süßigkeit/meaning": {
+    "text": "la sucrerie, le bonbon",
+    "source": "3f0162f8"
+  },
+  "word/die Süßigkeit/exampleTranslation": {
+    "text": "Pour la fête, les enfants reçoivent des bonbons.",
+    "source": "5c9af526"
+  },
+  "word/das Lamm/meaning": {
+    "text": "l’agneau",
+    "source": "d5e1867b"
+  },
+  "word/das Lamm/exampleTranslation": {
+    "text": "Pour l’Aïd el-Adha, on mange de l’agneau.",
+    "source": "2856a794"
+  },
+  "word/die Verwandtschaft/meaning": {
+    "text": "la famille (toute la parenté)",
+    "source": "4bbab001"
+  },
+  "word/die Verwandtschaft/exampleTranslation": {
+    "text": "Toute la famille vient à la fête.",
+    "source": "4b386169"
+  },
+  "word/die Gastfreundschaft/meaning": {
+    "text": "l’hospitalité",
+    "source": "89189aa9"
+  },
+  "word/die Gastfreundschaft/exampleTranslation": {
+    "text": "Merci pour votre hospitalité !",
+    "source": "18a32663"
+  },
+  "word/der Gastgeber/meaning": {
+    "text": "l’hôte (celui qui invite)",
+    "source": "1adc01e0"
+  },
+  "word/der Gastgeber/exampleTranslation": {
+    "text": "L’hôte accueille tout le monde à la porte.",
+    "source": "dd35eae3"
+  },
+  "word/die Gastgeberin/meaning": {
+    "text": "l’hôtesse (celle qui invite)",
+    "source": "8841bc13"
+  },
+  "word/die Gastgeberin/exampleTranslation": {
+    "text": "L’hôtesse a beaucoup cuisiné.",
+    "source": "419aa47e"
+  },
+  "word/der Muttertag/meaning": {
+    "text": "la fête des Mères",
+    "source": "27e6e13d"
+  },
+  "word/der Muttertag/exampleTranslation": {
+    "text": "Pour la fête des Mères, j’offre des fleurs à ma mère.",
+    "source": "e66a8c9d"
+  },
+  "word/das Volksfest/meaning": {
+    "text": "la fête populaire",
+    "source": "7776443a"
+  },
+  "word/das Volksfest/exampleTranslation": {
+    "text": "La fête populaire dure deux semaines.",
+    "source": "47d496f5"
+  },
+  "word/der Jahrmarkt/meaning": {
+    "text": "la fête foraine",
+    "source": "1e239f7e"
+  },
+  "word/der Jahrmarkt/exampleTranslation": {
+    "text": "À la fête foraine, nous faisons du manège.",
+    "source": "b7f54494"
+  },
+  "word/das Kostüm/meaning": {
+    "text": "le costume, le déguisement",
+    "source": "aed383c5"
+  },
+  "word/das Kostüm/exampleTranslation": {
+    "text": "Pour le carnaval, mon fils porte un costume de pirate.",
+    "source": "e2ae0974"
+  },
+  "word/jedes Mal/meaning": {
+    "text": "chaque fois",
+    "source": "99874321"
+  },
+  "word/jedes Mal/exampleTranslation": {
+    "text": "Chaque fois que je lui rends visite, elle cuisine pour moi.",
+    "source": "45a84118"
+  },
+  "word/festlich/meaning": {
+    "text": "de fête, festif",
+    "source": "42ab9cac"
+  },
+  "word/festlich/exampleTranslation": {
+    "text": "La table est décorée pour la fête.",
+    "source": "1934b961"
+  },
+  "word/die Familienfeier/meaning": {
+    "text": "la fête de famille",
+    "source": "15435c13"
+  },
+  "word/die Familienfeier/exampleTranslation": {
+    "text": "Dimanche, nous avons une fête de famille.",
+    "source": "13cff70d"
   }
 }

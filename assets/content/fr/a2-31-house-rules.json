@@ -2,5 +2,473 @@
   "a2-31-house-rules/title": {
     "text": "Le règlement de l’immeuble et les réparations : lassen",
     "source": "5dec04b7"
+  },
+  "a2-31-house-rules/sections/0/title": {
+    "text": "lassen + infinitif",
+    "source": "8837c055"
+  },
+  "a2-31-house-rules/sections/0/body": {
+    "text": "Avec [[lassen]], une autre personne fait le travail pour nous, comme avec « faire » + infinitif en français. L’infinitif est à la fin :\n[[Ich repariere die Heizung.]] (je le répare moi-même)\n[[Ich lasse die Heizung reparieren.]] (je fais réparer le chauffage)",
+    "source": "35cd2830"
+  },
+  "a2-31-house-rules/sections/1/title": {
+    "text": "La conjugaison",
+    "source": "7f62d222"
+  },
+  "a2-31-house-rules/sections/1/body": {
+    "text": "Le [[a]] de [[lassen]] devient [[ä]] avec [[du]] et [[er]] :",
+    "source": "4ea33cbe"
+  },
+  "a2-31-house-rules/sections/1/phrases/0/translation": {
+    "text": "singulier",
+    "source": "457015b3"
+  },
+  "a2-31-house-rules/sections/1/phrases/1/translation": {
+    "text": "pluriel",
+    "source": "47c7fe34"
+  },
+  "a2-31-house-rules/sections/1/phrases/2/translation": {
+    "text": "au parfait : [[haben]] + deux infinitifs à la fin",
+    "source": "698184ad"
+  },
+  "a2-31-house-rules/sections/2/title": {
+    "text": "lassen au sens de « laisser »",
+    "source": "09ae68cf"
+  },
+  "a2-31-house-rules/sections/2/body": {
+    "text": "[[Lass mich bitte schlafen!]] (laisse-moi dormir, s’il te plaît !)\n[[Ich lasse das Fahrrad im Hof.]] (je laisse le vélo dans la cour)\n[[Lässt du mich mal sehen?]] (tu me laisses voir ?)",
+    "source": "58d8dd7b"
+  },
+  "a2-31-house-rules/examples/0/translation": {
+    "text": "Nous faisons venir le plombier.",
+    "source": "1e7d5ed9"
+  },
+  "a2-31-house-rules/examples/1/translation": {
+    "text": "Le propriétaire fait remplacer les fenêtres.",
+    "source": "da3f17b9"
+  },
+  "a2-31-house-rules/examples/2/translation": {
+    "text": "Je me suis fait couper les cheveux.",
+    "source": "cd26001f"
+  },
+  "a2-31-house-rules/examples/3/translation": {
+    "text": "Tu fais réparer ta voiture au garage ?",
+    "source": "a501a2f6"
+  },
+  "a2-31-house-rules/examples/4/translation": {
+    "text": "Laisse les enfants jouer dans la cour !",
+    "source": "8701075d"
+  },
+  "a2-31-house-rules/exercises/0/explanation": {
+    "text": "Avec [[ich]] : [[lasse]].",
+    "source": "222c6e84"
+  },
+  "a2-31-house-rules/exercises/0/translation": {
+    "text": "Je fais réparer la machine à laver.",
+    "source": "ffa7faaf"
+  },
+  "a2-31-house-rules/exercises/1/explanation": {
+    "text": "Avec [[er]] : [[lässt]], avec [[ä]].",
+    "source": "85c097ce"
+  },
+  "a2-31-house-rules/exercises/1/prompt": {
+    "text": "Complète : [[Er ___ das Schloss austauschen.]]",
+    "source": "db4a9aa2"
+  },
+  "a2-31-house-rules/exercises/2/explanation": {
+    "text": "Après [[lassen]], l’infinitif sans [[zu]].",
+    "source": "5fe36d57"
+  },
+  "a2-31-house-rules/exercises/2/translation": {
+    "text": "Nous faisons réparer le chauffage.",
+    "source": "117a6194"
+  },
+  "a2-31-house-rules/exercises/3/explanation": {
+    "text": "Au parfait : [[reparieren lassen]] à la fin.",
+    "source": "9e3da67c"
+  },
+  "a2-31-house-rules/exercises/3/translation": {
+    "text": "J’ai fait réparer la sonnette.",
+    "source": "bc80c5cd"
+  },
+  "a2-31-house-rules/exercises/4/explanation": {
+    "text": "L’impératif de [[lassen]] avec [[du]] : [[Lass!]]",
+    "source": "69e4cd97"
+  },
+  "a2-31-house-rules/exercises/4/prompt": {
+    "text": "Complète : [[___ mich bitte in Ruhe!]] (impératif avec du)",
+    "source": "65dec495"
+  },
+  "a2-31-house-rules/quiz/0/translation": {
+    "text": "Tu laisses toujours ton vélo dans la cour.",
+    "source": "0a0136f2"
+  },
+  "a2-31-house-rules/quiz/1/translation": {
+    "text": "Vous faites venir l’électricien, non ?",
+    "source": "e2cfc67e"
+  },
+  "a2-31-house-rules/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-31-house-rules/quiz/3/prompt": {
+    "text": "Que veut dire [[Ich lasse meine Haare schneiden.]] ?",
+    "source": "b5f559f3"
+  },
+  "a2-31-house-rules/quiz/3/answer": {
+    "text": "une autre personne me coupe les cheveux",
+    "source": "14d375cf"
+  },
+  "a2-31-house-rules/quiz/3/distractors/0": {
+    "text": "je me coupe les cheveux moi-même",
+    "source": "5a92a108"
+  },
+  "a2-31-house-rules/quiz/3/distractors/1": {
+    "text": "je ne me coupe pas les cheveux",
+    "source": "c00b64bf"
+  },
+  "a2-31-house-rules/quiz/4/translation": {
+    "text": "Nous avons fait réparer le robinet.",
+    "source": "d2c794b9"
+  },
+  "a2-31-house-rules/support/0/explanation": {
+    "text": "Avec [[sie]] (elle) : [[lässt]].",
+    "source": "1d2493e8"
+  },
+  "a2-31-house-rules/support/0/translation": {
+    "text": "Elle fait laver sa voiture.",
+    "source": "99caae72"
+  },
+  "a2-31-house-rules/support/1/explanation": {
+    "text": "[[du lässt]], [[er lässt]].",
+    "source": "30129843"
+  },
+  "a2-31-house-rules/support/1/prompt": {
+    "text": "Avec quels pronoms [[lassen]] prend-il un [[ä]] ?",
+    "source": "c665d441"
+  },
+  "a2-31-house-rules/support/1/answer": {
+    "text": "avec [[du]] et [[er/sie/es]]",
+    "source": "6c30e620"
+  },
+  "a2-31-house-rules/support/1/distractors/0": {
+    "text": "avec [[wir]] et [[ihr]]",
+    "source": "43243770"
+  },
+  "a2-31-house-rules/support/1/distractors/1": {
+    "text": "avec tous les pronoms",
+    "source": "21b38699"
+  },
+  "a2-31-house-rules/support/2/explanation": {
+    "text": "Avec [[wir]] : [[lassen]].",
+    "source": "ac423cac"
+  },
+  "a2-31-house-rules/support/2/translation": {
+    "text": "Aujourd’hui, nous laissons les enfants jouer plus longtemps.",
+    "source": "bda0a361"
+  },
+  "a2-31-house-rules/support/3/explanation": {
+    "text": "Avec [[du]] : [[lässt]].",
+    "source": "75c7a9b8"
+  },
+  "a2-31-house-rules/support/3/prompt": {
+    "text": "Complète : [[___ du die Tür offen?]] (lassen)",
+    "source": "84767bf8"
+  },
+  "a2-31-house-rules/support/4/explanation": {
+    "text": "[[er lässt]] + l’infinitif à la fin.",
+    "source": "f677da63"
+  },
+  "a2-31-house-rules/support/4/translation": {
+    "text": "Le gardien fait vider les poubelles.",
+    "source": "8708e627"
+  },
+  "a2-31-house-rules/support/5/explanation": {
+    "text": "Avec [[ich]] : [[lasse]].",
+    "source": "222c6e84"
+  },
+  "a2-31-house-rules/support/5/translation": {
+    "text": "Je laisse ma clé chez le voisin.",
+    "source": "28bca41d"
+  },
+  "a2-31-house-rules/support/6/explanation": {
+    "text": "Avec [[Sie]] : [[lassen]].",
+    "source": "b54781e7"
+  },
+  "a2-31-house-rules/support/6/prompt": {
+    "text": "Complète : [[Herr Berg, ___ Sie bitte die Fenster prüfen?]]",
+    "source": "15836f8a"
+  },
+  "a2-31-house-rules/support/7/explanation": {
+    "text": "Après [[lassen]], l’infinitif sans [[zu]].",
+    "source": "5fe36d57"
+  },
+  "a2-31-house-rules/support/7/translation": {
+    "text": "Le propriétaire fait rénover la salle de bains.",
+    "source": "34d8aa7e"
+  },
+  "a2-31-house-rules/support/8/explanation": {
+    "text": "[[lassen]] + infinitif : c’est quelqu’un d’autre qui fait le travail.",
+    "source": "6432647f"
+  },
+  "a2-31-house-rules/support/8/prompt": {
+    "text": "Quelle est la différence entre [[Ich putze.]] et [[Ich lasse putzen.]] ?",
+    "source": "ef451b6c"
+  },
+  "a2-31-house-rules/support/8/answer": {
+    "text": "dans la deuxième phrase, une autre personne fait le ménage",
+    "source": "ecac922e"
+  },
+  "a2-31-house-rules/support/8/distractors/0": {
+    "text": "il n’y a pas de différence",
+    "source": "c022ba75"
+  },
+  "a2-31-house-rules/support/8/distractors/1": {
+    "text": "la deuxième phrase est au passé",
+    "source": "0acc5327"
+  },
+  "a2-31-house-rules/support/9/explanation": {
+    "text": "Au parfait, avec un autre infinitif : [[lassen]] et non [[gelassen]].",
+    "source": "20fe763a"
+  },
+  "a2-31-house-rules/support/9/translation": {
+    "text": "J’ai fait changer la serrure.",
+    "source": "77e4d4d2"
+  },
+  "a2-31-house-rules/support/10/explanation": {
+    "text": "L’infinitif est à la fin : [[kommen]].",
+    "source": "7751f45b"
+  },
+  "a2-31-house-rules/support/10/prompt": {
+    "text": "Complète : [[Wir lassen den Klempner ___.]] (kommen)",
+    "source": "fcc66315"
+  },
+  "a2-31-house-rules/support/11/explanation": {
+    "text": "[[lassen]] au sens de « laisser faire ».",
+    "source": "74c5c690"
+  },
+  "a2-31-house-rules/support/11/translation": {
+    "text": "Laisse-moi travailler tranquillement, s’il te plaît !",
+    "source": "5ae8617d"
+  },
+  "a2-31-house-rules/support/12/explanation": {
+    "text": "[[prüfen lassen]] à la fin.",
+    "source": "5876b969"
+  },
+  "a2-31-house-rules/support/12/translation": {
+    "text": "Tu as déjà fait vérifier le chauffage ?",
+    "source": "9aca3f5a"
+  },
+  "a2-31-house-rules/support/13/explanation": {
+    "text": "[[lassen]] au sens de « laisser ».",
+    "source": "db9044f1"
+  },
+  "a2-31-house-rules/support/13/prompt": {
+    "text": "Que veut dire [[Lass das Licht an!]] ?",
+    "source": "9e7a80f8"
+  },
+  "a2-31-house-rules/support/13/answer": {
+    "text": "Laisse la lumière allumée !",
+    "source": "8073d662"
+  },
+  "a2-31-house-rules/support/13/distractors/0": {
+    "text": "Éteins la lumière !",
+    "source": "bf81862a"
+  },
+  "a2-31-house-rules/support/13/distractors/1": {
+    "text": "Répare la lumière !",
+    "source": "f3f7f202"
+  },
+  "a2-31-house-rules/support/14/explanation": {
+    "text": "Après [[lassen]], l’infinitif.",
+    "source": "dac52590"
+  },
+  "a2-31-house-rules/support/14/translation": {
+    "text": "Nous faisons réparer le toit.",
+    "source": "467ed4b0"
+  },
+  "word/die Hausordnung/meaning": {
+    "text": "le règlement de l’immeuble",
+    "source": "bb564fbd"
+  },
+  "word/die Hausordnung/exampleTranslation": {
+    "text": "Le règlement est affiché dans la cage d’escalier.",
+    "source": "a0298fc9"
+  },
+  "word/die Mittagsruhe/meaning": {
+    "text": "le repos de midi (heures calmes)",
+    "source": "992a4815"
+  },
+  "word/die Mittagsruhe/exampleTranslation": {
+    "text": "Le repos de midi est de treize à quinze heures.",
+    "source": "464730bf"
+  },
+  "word/die Nachtruhe/meaning": {
+    "text": "le repos de nuit (heures calmes)",
+    "source": "ce92f378"
+  },
+  "word/die Nachtruhe/exampleTranslation": {
+    "text": "À partir de vingt-deux heures, on ne fait plus de bruit.",
+    "source": "cdf48baa"
+  },
+  "word/der Hausmeister/meaning": {
+    "text": "le gardien (d’immeuble)",
+    "source": "a6ee469b"
+  },
+  "word/der Hausmeister/exampleTranslation": {
+    "text": "Le gardien répare la porte.",
+    "source": "a4d71cba"
+  },
+  "word/die Reparatur/meaning": {
+    "text": "la réparation",
+    "source": "66c113e1"
+  },
+  "word/die Reparatur/exampleTranslation": {
+    "text": "La réparation coûte 80 euros.",
+    "source": "28f118a8"
+  },
+  "word/der Handwerker/meaning": {
+    "text": "l’artisan",
+    "source": "2d10faf9"
+  },
+  "word/der Handwerker/exampleTranslation": {
+    "text": "Demain, un artisan vient chez nous.",
+    "source": "d0b4c44c"
+  },
+  "word/der Klempner/meaning": {
+    "text": "le plombier",
+    "source": "e63a9ee7"
+  },
+  "word/der Klempner/exampleTranslation": {
+    "text": "Nous faisons venir le plombier.",
+    "source": "1e7d5ed9"
+  },
+  "word/der Elektriker/meaning": {
+    "text": "l’électricien",
+    "source": "b20a4126"
+  },
+  "word/der Elektriker/exampleTranslation": {
+    "text": "L’électricien vérifie les prises.",
+    "source": "7fac62ae"
+  },
+  "word/tropfen/meaning": {
+    "text": "goutter",
+    "source": "9157497f"
+  },
+  "word/tropfen/exampleTranslation": {
+    "text": "Le robinet goutte toute la nuit.",
+    "source": "588ece81"
+  },
+  "word/verstopft/meaning": {
+    "text": "bouché",
+    "source": "bb2fb5b7"
+  },
+  "word/verstopft/exampleTranslation": {
+    "text": "Le lavabo est bouché.",
+    "source": "4b74f067"
+  },
+  "word/undicht/meaning": {
+    "text": "qui fuit, mal isolé",
+    "source": "da91ff8a"
+  },
+  "word/undicht/exampleTranslation": {
+    "text": "La fenêtre n’est pas étanche.",
+    "source": "7cf8f57f"
+  },
+  "word/der Wasserhahn/meaning": {
+    "text": "le robinet",
+    "source": "bddf94ff"
+  },
+  "word/der Wasserhahn/exampleTranslation": {
+    "text": "Ferme le robinet, s’il te plaît.",
+    "source": "0ac9827a"
+  },
+  "word/die Klingel/meaning": {
+    "text": "la sonnette",
+    "source": "32af713c"
+  },
+  "word/die Klingel/exampleTranslation": {
+    "text": "La sonnette ne marche pas.",
+    "source": "67af7067"
+  },
+  "word/das Schloss/meaning": {
+    "text": "la serrure",
+    "source": "adff0f2d"
+  },
+  "word/das Schloss/exampleTranslation": {
+    "text": "Je fais changer la serrure.",
+    "source": "497df948"
+  },
+  "word/der Schimmel/meaning": {
+    "text": "la moisissure",
+    "source": "9322e25f"
+  },
+  "word/der Schimmel/exampleTranslation": {
+    "text": "Dans la salle de bains, il y a de la moisissure au mur.",
+    "source": "2b46da67"
+  },
+  "word/heizen/meaning": {
+    "text": "chauffer",
+    "source": "38a5bd69"
+  },
+  "word/heizen/exampleTranslation": {
+    "text": "En hiver, nous chauffons beaucoup.",
+    "source": "08777136"
+  },
+  "word/lüften/meaning": {
+    "text": "aérer",
+    "source": "f567eee2"
+  },
+  "word/lüften/exampleTranslation": {
+    "text": "Aérez la chambre tous les jours, s’il vous plaît.",
+    "source": "d219fb7c"
+  },
+  "word/der Hof/meaning": {
+    "text": "la cour",
+    "source": "00d1eb2e"
+  },
+  "word/der Hof/exampleTranslation": {
+    "text": "Les vélos sont dans la cour.",
+    "source": "e4ae3307"
+  },
+  "word/die Mülltonne/meaning": {
+    "text": "la poubelle (grande, dehors)",
+    "source": "ca382dee"
+  },
+  "word/die Mülltonne/exampleTranslation": {
+    "text": "Les poubelles sont dans la cour.",
+    "source": "835d4a20"
+  },
+  "word/rücksichtsvoll/meaning": {
+    "text": "respectueux (des autres)",
+    "source": "be178303"
+  },
+  "word/rücksichtsvoll/exampleTranslation": {
+    "text": "Soyez respectueux et ne faites pas de bruit, s’il vous plaît.",
+    "source": "d9a96faf"
+  },
+  "word/stören/meaning": {
+    "text": "déranger",
+    "source": "0619313b"
+  },
+  "word/stören/exampleTranslation": {
+    "text": "La musique forte dérange les voisins.",
+    "source": "bcb0b54b"
+  },
+  "word/die Störung/meaning": {
+    "text": "la panne, le dérangement",
+    "source": "151a3f06"
+  },
+  "word/die Störung/exampleTranslation": {
+    "text": "Il y a une panne d’Internet.",
+    "source": "2932c385"
+  },
+  "word/kaputtgehen/meaning": {
+    "text": "tomber en panne, se casser",
+    "source": "e3df3aa2"
+  },
+  "word/kaputtgehen/exampleTranslation": {
+    "text": "La machine à laver est encore tombée en panne.",
+    "source": "bbc46fca"
   }
 }

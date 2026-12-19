@@ -195,6 +195,8 @@ void main() {
       'a2-22-reflexive-verbs',
       'a2-23-reflexive-prepositions',
       'a2-24-health',
+      'a2-25-hospital',
+      'a2-26-job-search',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

@@ -2,5 +2,421 @@
   "a2-26-job-search/title": {
     "text": "Chercher un emploi : exprimer ses souhaits",
     "source": "1e1852cd"
+  },
+  "a2-26-job-search/sections/0/title": {
+    "text": "würde gern + infinitif",
+    "source": "7127bc02"
+  },
+  "a2-26-job-search/sections/0/body": {
+    "text": "Pour un souhait, on utilise [[würde gern]], avec l’infinitif à la fin :\n[[Ich würde gern im Büro arbeiten.]] (j’aimerais travailler dans un bureau)\n[[Würdest du gern im Ausland leben?]]",
+    "source": "a4a8b475"
+  },
+  "a2-26-job-search/sections/1/title": {
+    "text": "hätte gern et wäre gern",
+    "source": "270019ff"
+  },
+  "a2-26-job-search/sections/1/body": {
+    "text": "Avec [[haben]] et [[sein]], on utilise directement leur propre forme :\n[[Ich hätte gern eine feste Stelle.]] (j’aimerais avoir un emploi stable)\n[[Ich wäre gern Krankenpfleger.]] (j’aimerais être infirmier)",
+    "source": "58962428"
+  },
+  "a2-26-job-search/sections/2/title": {
+    "text": "La conjugaison",
+    "source": "7f62d222"
+  },
+  "a2-26-job-search/sections/2/body": {
+    "text": "Les trois formes :",
+    "source": "b978612d"
+  },
+  "a2-26-job-search/sections/2/phrases/0/translation": {
+    "text": "avec un autre verbe à l’infinitif",
+    "source": "12f84a8b"
+  },
+  "a2-26-job-search/sections/2/phrases/1/translation": {
+    "text": "à la place de [[haben]]",
+    "source": "057821ad"
+  },
+  "a2-26-job-search/sections/2/phrases/2/translation": {
+    "text": "à la place de [[sein]]",
+    "source": "047b2464"
+  },
+  "a2-26-job-search/examples/0/translation": {
+    "text": "J’aimerais travailler comme cuisinier.",
+    "source": "2094f898"
+  },
+  "a2-26-job-search/examples/1/translation": {
+    "text": "Elle aimerait avoir un contrat à durée indéterminée.",
+    "source": "47e499c8"
+  },
+  "a2-26-job-search/examples/2/translation": {
+    "text": "Nous aimerions être plus flexibles.",
+    "source": "d76c5bca"
+  },
+  "a2-26-job-search/examples/3/translation": {
+    "text": "Aimeriez-vous travailler dans l’équipe de nuit ?",
+    "source": "68edec4e"
+  },
+  "a2-26-job-search/examples/4/translation": {
+    "text": "J’aimerais postuler à cet emploi.",
+    "source": "0782b4f9"
+  },
+  "a2-26-job-search/exercises/0/explanation": {
+    "text": "Avec un autre verbe ([[arbeiten]]) : [[würde gern]] + infinitif.",
+    "source": "2bd8f297"
+  },
+  "a2-26-job-search/exercises/0/translation": {
+    "text": "J’aimerais travailler dans un hôpital.",
+    "source": "7ca64e0f"
+  },
+  "a2-26-job-search/exercises/1/explanation": {
+    "text": "À la place de [[haben]] : [[hätte gern]].",
+    "source": "9370cd93"
+  },
+  "a2-26-job-search/exercises/1/prompt": {
+    "text": "Complète : [[Ich ___ gern mehr Geld.]]",
+    "source": "e18f774a"
+  },
+  "a2-26-job-search/exercises/2/explanation": {
+    "text": "À la place de [[sein]] : [[wäre gern]].",
+    "source": "462b789f"
+  },
+  "a2-26-job-search/exercises/2/translation": {
+    "text": "Il aimerait être professeur.",
+    "source": "0d054d3e"
+  },
+  "a2-26-job-search/exercises/3/explanation": {
+    "text": "[[würde]] en deuxième position, et l’infinitif à la fin.",
+    "source": "8aa96eab"
+  },
+  "a2-26-job-search/exercises/3/translation": {
+    "text": "J’aimerais travailler à l’étranger.",
+    "source": "82fd1d20"
+  },
+  "a2-26-job-search/exercises/4/explanation": {
+    "text": "Avec [[du]] : [[hättest]].",
+    "source": "cccb316a"
+  },
+  "a2-26-job-search/exercises/4/prompt": {
+    "text": "Complète : [[___ du gern einen Minijob?]] (haben)",
+    "source": "a5685872"
+  },
+  "a2-26-job-search/quiz/0/translation": {
+    "text": "Nous aimerions travailler à temps partiel.",
+    "source": "01ee08a6"
+  },
+  "a2-26-job-search/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-26-job-search/quiz/2/translation": {
+    "text": "J’aimerais avoir un emploi stable.",
+    "source": "f23d4f5f"
+  },
+  "a2-26-job-search/quiz/3/translation": {
+    "text": "Tu aimerais travailler à ton compte ?",
+    "source": "b361d0dc"
+  },
+  "a2-26-job-search/quiz/4/translation": {
+    "text": "J’aimerais avoir plus d’expérience professionnelle.",
+    "source": "c48d184a"
+  },
+  "a2-26-job-search/support/0/explanation": {
+    "text": "Avec [[Sie]] : [[würden]].",
+    "source": "9bced6ea"
+  },
+  "a2-26-job-search/support/0/translation": {
+    "text": "Aimeriez-vous travailler chez nous ?",
+    "source": "c35ef622"
+  },
+  "a2-26-job-search/support/1/prompt": {
+    "text": "Quand utilise-t-on [[würde gern]] ?",
+    "source": "31666c95"
+  },
+  "a2-26-job-search/support/1/answer": {
+    "text": "avec un autre verbe à l’infinitif, pour un souhait",
+    "source": "886c6ec1"
+  },
+  "a2-26-job-search/support/1/distractors/0": {
+    "text": "seulement à la place de [[haben]]",
+    "source": "081908cf"
+  },
+  "a2-26-job-search/support/1/distractors/1": {
+    "text": "pour le passé",
+    "source": "69e5b303"
+  },
+  "a2-26-job-search/support/2/explanation": {
+    "text": "Avec [[du]] : [[würdest]].",
+    "source": "2b634619"
+  },
+  "a2-26-job-search/support/2/translation": {
+    "text": "Tu aimerais étudier la médecine, non ?",
+    "source": "72a5a9f9"
+  },
+  "a2-26-job-search/support/3/explanation": {
+    "text": "Avec [[ihr]] : [[würdet]].",
+    "source": "ad44ad52"
+  },
+  "a2-26-job-search/support/3/prompt": {
+    "text": "Complète : [[Ihr ___ gern mehr Urlaub machen.]] (werden)",
+    "source": "70ccc120"
+  },
+  "a2-26-job-search/support/4/explanation": {
+    "text": "Dans la question : [[Würdest]] en premier, et l’infinitif à la fin.",
+    "source": "7d035097"
+  },
+  "a2-26-job-search/support/4/translation": {
+    "text": "Tu aimerais habiter à Berlin ?",
+    "source": "b2c9af1e"
+  },
+  "a2-26-job-search/support/5/explanation": {
+    "text": "Après [[würde]], l’infinitif est à la fin.",
+    "source": "058d0e39"
+  },
+  "a2-26-job-search/support/5/translation": {
+    "text": "J’aimerais travailler avec des enfants.",
+    "source": "0b79b232"
+  },
+  "a2-26-job-search/support/6/explanation": {
+    "text": "Avec [[sie]] (elle) : [[würde]].",
+    "source": "d541e0dc"
+  },
+  "a2-26-job-search/support/6/prompt": {
+    "text": "Complète : [[Meine Schwester ___ gern als Friseurin arbeiten.]]",
+    "source": "cf8e7d25"
+  },
+  "a2-26-job-search/support/7/explanation": {
+    "text": "À la place de [[haben]], avec [[wir]] : [[hätten]].",
+    "source": "25f88b2c"
+  },
+  "a2-26-job-search/support/7/translation": {
+    "text": "Nous aimerions avoir un plus grand bureau.",
+    "source": "e1d9ccd7"
+  },
+  "a2-26-job-search/support/8/prompt": {
+    "text": "Quelle forme remplace [[sein]] pour un souhait ?",
+    "source": "e5f47279"
+  },
+  "a2-26-job-search/support/9/translation": {
+    "text": "J’aimerais avoir déjà fini ma formation.",
+    "source": "b01971b8"
+  },
+  "a2-26-job-search/support/10/explanation": {
+    "text": "Avec [[er]] : [[hätte]].",
+    "source": "425f41ab"
+  },
+  "a2-26-job-search/support/10/prompt": {
+    "text": "Complète : [[Er ___ gern eine Schicht am Morgen.]] (haben)",
+    "source": "766b3d9f"
+  },
+  "a2-26-job-search/support/11/explanation": {
+    "text": "[[wäre gern]] + le métier.",
+    "source": "5cfdba81"
+  },
+  "a2-26-job-search/support/11/translation": {
+    "text": "Elle aimerait être infirmière.",
+    "source": "edf4852b"
+  },
+  "a2-26-job-search/support/12/explanation": {
+    "text": "Avec [[ihr]] : [[wärt]].",
+    "source": "39ea79e1"
+  },
+  "a2-26-job-search/support/12/translation": {
+    "text": "Vous aimeriez être plus longtemps en vacances, non ?",
+    "source": "1bd95f5d"
+  },
+  "a2-26-job-search/support/13/prompt": {
+    "text": "Complète : [[___ Sie gern einen Termin?]]",
+    "source": "eea9ba64"
+  },
+  "a2-26-job-search/support/14/explanation": {
+    "text": "Le pluriel : [[hätten]].",
+    "source": "84baa704"
+  },
+  "a2-26-job-search/support/14/translation": {
+    "text": "Les enfants aimeraient avoir un chien.",
+    "source": "e218eb74"
+  },
+  "word/würde/meaning": {
+    "text": "-rais (pour un souhait)",
+    "source": "be7efc37"
+  },
+  "word/würde/exampleTranslation": {
+    "text": "J’aimerais travailler dans un hôtel.",
+    "source": "0ee0d695"
+  },
+  "word/hätte/meaning": {
+    "text": "aurais (pour un souhait)",
+    "source": "b6061a97"
+  },
+  "word/hätte/exampleTranslation": {
+    "text": "J’aimerais avoir plus de temps libre.",
+    "source": "eea9ba48"
+  },
+  "word/sich bewerben/meaning": {
+    "text": "postuler",
+    "source": "fc6d098b"
+  },
+  "word/sich bewerben/exampleTranslation": {
+    "text": "Je postule comme vendeuse.",
+    "source": "4c8e8edd"
+  },
+  "word/die Stellenanzeige/meaning": {
+    "text": "l’offre d’emploi",
+    "source": "fe88c069"
+  },
+  "word/die Stellenanzeige/exampleTranslation": {
+    "text": "Je lis les offres d’emploi tous les jours.",
+    "source": "32cbddd2"
+  },
+  "word/der Arbeitgeber/meaning": {
+    "text": "l’employeur",
+    "source": "32b0c61c"
+  },
+  "word/der Arbeitgeber/exampleTranslation": {
+    "text": "Mon employeur paie à temps.",
+    "source": "29afbae9"
+  },
+  "word/der Arbeitnehmer/meaning": {
+    "text": "le salarié",
+    "source": "1e1789e0"
+  },
+  "word/der Arbeitnehmer/exampleTranslation": {
+    "text": "Les salariés ont droit à des congés.",
+    "source": "25c7972e"
+  },
+  "word/das Vorstellungsgespräch/meaning": {
+    "text": "l’entretien d’embauche",
+    "source": "edfd4f99"
+  },
+  "word/das Vorstellungsgespräch/exampleTranslation": {
+    "text": "Demain, j’ai un entretien d’embauche.",
+    "source": "4bd79815"
+  },
+  "word/die Voraussetzung/meaning": {
+    "text": "la condition (requise)",
+    "source": "b5a33087"
+  },
+  "word/die Voraussetzung/exampleTranslation": {
+    "text": "De bonnes connaissances en allemand sont une condition.",
+    "source": "8036f8f7"
+  },
+  "word/die Kenntnisse/meaning": {
+    "text": "les connaissances",
+    "source": "e0c05b1d"
+  },
+  "word/die Kenntnisse/exampleTranslation": {
+    "text": "Vous avez de bonnes connaissances en informatique.",
+    "source": "ea8afb4c"
+  },
+  "word/die Qualifikation/meaning": {
+    "text": "la qualification",
+    "source": "9217571c"
+  },
+  "word/die Qualifikation/exampleTranslation": {
+    "text": "Quelles qualifications avez-vous ?",
+    "source": "11d38479"
+  },
+  "word/die Berufserfahrung/meaning": {
+    "text": "l’expérience professionnelle",
+    "source": "eaee3df4"
+  },
+  "word/die Berufserfahrung/exampleTranslation": {
+    "text": "J’ai trois ans d’expérience professionnelle.",
+    "source": "689f4fd8"
+  },
+  "word/das Anschreiben/meaning": {
+    "text": "la lettre de motivation",
+    "source": "3f5a1916"
+  },
+  "word/das Anschreiben/exampleTranslation": {
+    "text": "Dans la lettre de motivation, vous expliquez pourquoi vous voulez cet emploi.",
+    "source": "1c5f6848"
+  },
+  "word/das Jobcenter/meaning": {
+    "text": "l’agence pour l’emploi",
+    "source": "ebff1df5"
+  },
+  "word/das Jobcenter/exampleTranslation": {
+    "text": "J’ai rendez-vous à l’agence pour l’emploi.",
+    "source": "426c018a"
+  },
+  "word/der Job/meaning": {
+    "text": "le job, le travail",
+    "source": "379fb376"
+  },
+  "word/der Job/exampleTranslation": {
+    "text": "Il cherche un nouveau travail.",
+    "source": "638d05d8"
+  },
+  "word/der Minijob/meaning": {
+    "text": "le mini-job (petit emploi)",
+    "source": "86b49818"
+  },
+  "word/der Minijob/exampleTranslation": {
+    "text": "À côté de mes études, j’ai un mini-job.",
+    "source": "ca679808"
+  },
+  "word/befristet/meaning": {
+    "text": "à durée déterminée",
+    "source": "39cdc7e0"
+  },
+  "word/befristet/exampleTranslation": {
+    "text": "Le contrat est à durée déterminée, pour un an.",
+    "source": "0536a391"
+  },
+  "word/unbefristet/meaning": {
+    "text": "à durée indéterminée",
+    "source": "4d35b054"
+  },
+  "word/unbefristet/exampleTranslation": {
+    "text": "J’aimerais avoir un contrat à durée indéterminée.",
+    "source": "96204884"
+  },
+  "word/die Probezeit/meaning": {
+    "text": "la période d’essai",
+    "source": "2514f9a5"
+  },
+  "word/die Probezeit/exampleTranslation": {
+    "text": "La période d’essai dure six mois.",
+    "source": "b1fc5899"
+  },
+  "word/der Arbeitsvertrag/meaning": {
+    "text": "le contrat de travail",
+    "source": "a0be29c8"
+  },
+  "word/der Arbeitsvertrag/exampleTranslation": {
+    "text": "Lisez bien le contrat de travail.",
+    "source": "a3f27f01"
+  },
+  "word/die Schicht/meaning": {
+    "text": "l’équipe (de jour, de nuit)",
+    "source": "240cc73d"
+  },
+  "word/die Schicht/exampleTranslation": {
+    "text": "Cette semaine, je travaille dans l’équipe de nuit.",
+    "source": "9fd2ef68"
+  },
+  "word/flexibel/meaning": {
+    "text": "flexible",
+    "source": "f31a5f17"
+  },
+  "word/flexibel/exampleTranslation": {
+    "text": "Les horaires de travail sont flexibles.",
+    "source": "eba8641a"
+  },
+  "word/einstellen/meaning": {
+    "text": "embaucher",
+    "source": "027e80df"
+  },
+  "word/einstellen/exampleTranslation": {
+    "text": "L’entreprise embauche dix nouveaux employés.",
+    "source": "e3b919f8"
+  },
+  "word/kündigen/meaning": {
+    "text": "démissionner, résilier",
+    "source": "497ce82e"
+  },
+  "word/kündigen/exampleTranslation": {
+    "text": "Elle a démissionné de son emploi.",
+    "source": "94fdbbc4"
   }
 }

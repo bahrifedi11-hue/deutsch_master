@@ -2,5 +2,425 @@
   "a2-35-future/title": {
     "text": "L’avenir : le futur I",
     "source": "28f79fcf"
+  },
+  "a2-35-future/sections/0/title": {
+    "text": "werden + infinitif",
+    "source": "730d087c"
+  },
+  "a2-35-future/sections/0/body": {
+    "text": "Le futur : [[werden]] conjugué en deuxième position, et l’infinitif à la fin :\n[[Ich werde nächstes Jahr eine Firma gründen.]]",
+    "source": "ce26264c"
+  },
+  "a2-35-future/sections/0/phrases/0/translation": {
+    "text": "singulier",
+    "source": "457015b3"
+  },
+  "a2-35-future/sections/0/phrases/1/translation": {
+    "text": "pluriel",
+    "source": "47c7fe34"
+  },
+  "a2-35-future/sections/1/title": {
+    "text": "Quand l’utilise-t-on ?",
+    "source": "c067c048"
+  },
+  "a2-35-future/sections/1/body": {
+    "text": "Pour un projet ou une promesse : [[Ich werde dich jeden Tag anrufen.]]\nPour une prévision : [[Morgen wird es regnen.]]\nPour une supposition au présent, avec [[wohl]] : [[Er wird wohl zu Hause sein.]] (il est sans doute à la maison)",
+    "source": "5016ad4f"
+  },
+  "a2-35-future/sections/2/title": {
+    "text": "Le présent suffit souvent",
+    "source": "8bf8b289"
+  },
+  "a2-35-future/sections/2/body": {
+    "text": "Avec un mot de temps qui indique le futur, on utilise en général le présent :\n[[Nächste Woche fange ich an.]] (je commence la semaine prochaine)\n[[Morgen fahre ich nach Bonn.]]",
+    "source": "66c3cccd"
+  },
+  "a2-35-future/examples/0/translation": {
+    "text": "Un jour, je serai indépendant.",
+    "source": "7e675180"
+  },
+  "a2-35-future/examples/1/translation": {
+    "text": "Nous nous marierons cet été.",
+    "source": "fd3bc939"
+  },
+  "a2-35-future/examples/2/translation": {
+    "text": "Tu vas sûrement réussir l’examen.",
+    "source": "3caa869c"
+  },
+  "a2-35-future/examples/3/translation": {
+    "text": "Que feras-tu après le cours ?",
+    "source": "934c901d"
+  },
+  "a2-35-future/examples/4/translation": {
+    "text": "Elle n’est pas là. Elle travaille sans doute encore.",
+    "source": "1f90eee5"
+  },
+  "a2-35-future/exercises/0/explanation": {
+    "text": "Avec [[ich]] : [[werde]].",
+    "source": "21698d6b"
+  },
+  "a2-35-future/exercises/0/translation": {
+    "text": "L’année prochaine, j’irai au Canada en avion.",
+    "source": "c6c22f10"
+  },
+  "a2-35-future/exercises/1/explanation": {
+    "text": "Avec [[er]] : [[wird]].",
+    "source": "0aee2f5b"
+  },
+  "a2-35-future/exercises/1/prompt": {
+    "text": "Complète : [[Er ___ eine eigene Firma gründen.]]",
+    "source": "2b3f9823"
+  },
+  "a2-35-future/exercises/2/explanation": {
+    "text": "L’infinitif est à la fin, et le verbe à particule s’écrit en un seul mot : [[umziehen]].",
+    "source": "f975f117"
+  },
+  "a2-35-future/exercises/2/translation": {
+    "text": "Nous déménagerons en mai.",
+    "source": "b8d81824"
+  },
+  "a2-35-future/exercises/3/explanation": {
+    "text": "Une prévision : [[wird … regnen]].",
+    "source": "ae0d036b"
+  },
+  "a2-35-future/exercises/3/translation": {
+    "text": "Demain, il va probablement pleuvoir.",
+    "source": "5d11ec63"
+  },
+  "a2-35-future/exercises/4/explanation": {
+    "text": "Avec [[du]] : [[wirst]].",
+    "source": "2478b25c"
+  },
+  "a2-35-future/exercises/4/prompt": {
+    "text": "Complète : [[Du ___ das schaffen!]] (werden)",
+    "source": "5a60698c"
+  },
+  "a2-35-future/quiz/0/translation": {
+    "text": "Vous allez sûrement bien vous amuser.",
+    "source": "859268b1"
+  },
+  "a2-35-future/quiz/1/translation": {
+    "text": "Mes parents prendront leur retraite l’année prochaine.",
+    "source": "7213e09e"
+  },
+  "a2-35-future/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-35-future/quiz/3/translation": {
+    "text": "Un jour, nous achèterons une maison.",
+    "source": "d065c3db"
+  },
+  "a2-35-future/quiz/4/translation": {
+    "text": "Que feras-tu après tes études ?",
+    "source": "d19605f0"
+  },
+  "a2-35-future/support/0/explanation": {
+    "text": "Avec [[sie]] (elle) : [[wird]].",
+    "source": "2072db63"
+  },
+  "a2-35-future/support/0/translation": {
+    "text": "Demain, elle commencera son nouvel emploi.",
+    "source": "56ec82e5"
+  },
+  "a2-35-future/support/1/explanation": {
+    "text": "[[du wirst]], une forme irrégulière.",
+    "source": "e4b956dd"
+  },
+  "a2-35-future/support/1/prompt": {
+    "text": "Quelle est la forme de [[werden]] avec [[du]] ?",
+    "source": "b6a2c575"
+  },
+  "a2-35-future/support/2/explanation": {
+    "text": "Avec [[wir]] : [[werden]].",
+    "source": "8d5de2ed"
+  },
+  "a2-35-future/support/2/translation": {
+    "text": "Nous vous rendrons visite cet été.",
+    "source": "c48d05d2"
+  },
+  "a2-35-future/support/3/prompt": {
+    "text": "Complète : [[Ich ___ mehr Deutsch sprechen.]] (werden)",
+    "source": "e387afb8"
+  },
+  "a2-35-future/support/4/explanation": {
+    "text": "Une supposition : [[wird wohl … sein]].",
+    "source": "ccbc5714"
+  },
+  "a2-35-future/support/4/translation": {
+    "text": "Il est sans doute encore au bureau.",
+    "source": "f3ad6754"
+  },
+  "a2-35-future/support/5/explanation": {
+    "text": "Avec [[ihr]] : [[werdet]].",
+    "source": "970335da"
+  },
+  "a2-35-future/support/5/translation": {
+    "text": "Vous reviendrez l’année prochaine ?",
+    "source": "bb6751ec"
+  },
+  "a2-35-future/support/6/explanation": {
+    "text": "Avec [[Sie]] : [[werden]].",
+    "source": "5b34ff32"
+  },
+  "a2-35-future/support/6/prompt": {
+    "text": "Complète : [[Frau Schmidt, ___ Sie an der Feier teilnehmen?]]",
+    "source": "3ae1c1ec"
+  },
+  "a2-35-future/support/7/explanation": {
+    "text": "L’infinitif est à la fin.",
+    "source": "04e2272c"
+  },
+  "a2-35-future/support/7/translation": {
+    "text": "Le mois prochain, je suivrai un cours.",
+    "source": "7c819e5d"
+  },
+  "a2-35-future/support/8/prompt": {
+    "text": "Où se place l’infinitif au Futur I ?",
+    "source": "194b2d8d"
+  },
+  "a2-35-future/support/8/answer": {
+    "text": "à la fin de la phrase",
+    "source": "e6672595"
+  },
+  "a2-35-future/support/8/distractors/0": {
+    "text": "juste après [[werden]]",
+    "source": "16871f4b"
+  },
+  "a2-35-future/support/8/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "a2-35-future/support/9/explanation": {
+    "text": "L’infinitif [[treffen]] est à la fin.",
+    "source": "52c64dbe"
+  },
+  "a2-35-future/support/9/translation": {
+    "text": "Il prendra bientôt une décision.",
+    "source": "d76dc69c"
+  },
+  "a2-35-future/support/10/explanation": {
+    "text": "L’infinitif est à la fin, et le verbe à particule s’écrit en un seul mot.",
+    "source": "aace5582"
+  },
+  "a2-35-future/support/10/prompt": {
+    "text": "Complète : [[Wir werden morgen früh ___.]] (aufstehen)",
+    "source": "d94a329e"
+  },
+  "a2-35-future/support/11/explanation": {
+    "text": "Le mot de temps d’abord, puis [[werde ich]], et l’infinitif à la fin.",
+    "source": "7f0807e6"
+  },
+  "a2-35-future/support/11/translation": {
+    "text": "L’année prochaine, je serai indépendant.",
+    "source": "cf1c8617"
+  },
+  "a2-35-future/support/12/explanation": {
+    "text": "Dans la phrase avec [[dass]], [[wird]] est à la fin, après l’infinitif.",
+    "source": "2a72a08b"
+  },
+  "a2-35-future/support/12/translation": {
+    "text": "Je crois qu’il va neiger demain.",
+    "source": "80f6b5e9"
+  },
+  "a2-35-future/support/13/explanation": {
+    "text": "Après [[hoffentlich]], le verbe vient en premier : [[wirst du]].",
+    "source": "8ef312d1"
+  },
+  "a2-35-future/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-35-future/support/14/explanation": {
+    "text": "L’infinitif est à la fin.",
+    "source": "04e2272c"
+  },
+  "a2-35-future/support/14/translation": {
+    "text": "Dans dix ans, nous vivrons dans une maison au bord de la mer.",
+    "source": "0a440ab9"
+  },
+  "word/der Vorsatz/meaning": {
+    "text": "la résolution",
+    "source": "705f80ff"
+  },
+  "word/der Vorsatz/exampleTranslation": {
+    "text": "Ma résolution pour la nouvelle année : plus de sport.",
+    "source": "37234236"
+  },
+  "word/vorhaben/meaning": {
+    "text": "avoir prévu",
+    "source": "ee5ea04f"
+  },
+  "word/vorhaben/exampleTranslation": {
+    "text": "Qu’est-ce que tu as prévu ce week-end ?",
+    "source": "3b5422de"
+  },
+  "word/die Absicht/meaning": {
+    "text": "l’intention",
+    "source": "b8c3b154"
+  },
+  "word/die Absicht/exampleTranslation": {
+    "text": "J’ai l’intention d’acheter une maison.",
+    "source": "01afb177"
+  },
+  "word/beschließen/meaning": {
+    "text": "décider",
+    "source": "fc1f5da7"
+  },
+  "word/beschließen/exampleTranslation": {
+    "text": "Nous avons décidé de déménager à Vienne.",
+    "source": "f8c5f9ce"
+  },
+  "word/die Entscheidung/meaning": {
+    "text": "la décision",
+    "source": "df14afe3"
+  },
+  "word/die Entscheidung/exampleTranslation": {
+    "text": "C’était une décision difficile.",
+    "source": "c5b9f2c6"
+  },
+  "word/sich entscheiden/meaning": {
+    "text": "se décider, choisir",
+    "source": "61b3b348"
+  },
+  "word/sich entscheiden/exampleTranslation": {
+    "text": "Je n’arrive pas à me décider.",
+    "source": "7395451c"
+  },
+  "word/träumen/meaning": {
+    "text": "rêver",
+    "source": "8130a1d6"
+  },
+  "word/träumen/exampleTranslation": {
+    "text": "Je rêve d’un voyage autour du monde.",
+    "source": "0c45b884"
+  },
+  "word/verwirklichen/meaning": {
+    "text": "réaliser (un rêve)",
+    "source": "069e9c17"
+  },
+  "word/verwirklichen/exampleTranslation": {
+    "text": "Elle veut réaliser son rêve.",
+    "source": "8b07ec8a"
+  },
+  "word/die Karriere/meaning": {
+    "text": "la carrière",
+    "source": "fd419706"
+  },
+  "word/die Karriere/exampleTranslation": {
+    "text": "Il a fait une belle carrière.",
+    "source": "04c9c13b"
+  },
+  "word/selbstständig/meaning": {
+    "text": "indépendant, à son compte",
+    "source": "f4a3e3da"
+  },
+  "word/selbstständig/exampleTranslation": {
+    "text": "Ma sœur est à son compte depuis un an.",
+    "source": "543ee6fa"
+  },
+  "word/gründen/meaning": {
+    "text": "fonder, créer",
+    "source": "663eb49c"
+  },
+  "word/gründen/exampleTranslation": {
+    "text": "Il va créer sa propre entreprise.",
+    "source": "2eb1be7a"
+  },
+  "word/das Unternehmen/meaning": {
+    "text": "l’entreprise",
+    "source": "5d9a10d7"
+  },
+  "word/das Unternehmen/exampleTranslation": {
+    "text": "L’entreprise a 50 employés.",
+    "source": "d5de7e43"
+  },
+  "word/die Rente/meaning": {
+    "text": "la retraite",
+    "source": "b719bcd0"
+  },
+  "word/die Rente/exampleTranslation": {
+    "text": "Papi est à la retraite depuis deux ans.",
+    "source": "8fa60b76"
+  },
+  "word/eines Tages/meaning": {
+    "text": "un jour (futur)",
+    "source": "9738e70f"
+  },
+  "word/eines Tages/exampleTranslation": {
+    "text": "Un jour, j’ouvrirai un restaurant.",
+    "source": "6f714649"
+  },
+  "word/irgendwann/meaning": {
+    "text": "un jour ou l’autre",
+    "source": "95db6d7b"
+  },
+  "word/irgendwann/exampleTranslation": {
+    "text": "Un jour ou l’autre, je voudrais avoir des enfants.",
+    "source": "1a2d14a0"
+  },
+  "word/bestimmt/meaning": {
+    "text": "sûrement",
+    "source": "21261900"
+  },
+  "word/bestimmt/exampleTranslation": {
+    "text": "Ce sera sûrement une belle journée.",
+    "source": "acfaab4e"
+  },
+  "word/wahrscheinlich/meaning": {
+    "text": "probablement",
+    "source": "e0379682"
+  },
+  "word/wahrscheinlich/exampleTranslation": {
+    "text": "Demain, il va probablement pleuvoir.",
+    "source": "5d11ec63"
+  },
+  "word/hoffentlich/meaning": {
+    "text": "espérons que",
+    "source": "98ba6901"
+  },
+  "word/hoffentlich/exampleTranslation": {
+    "text": "J’espère réussir l’examen.",
+    "source": "31e1704e"
+  },
+  "word/die Hoffnung/meaning": {
+    "text": "l’espoir",
+    "source": "aa761a73"
+  },
+  "word/die Hoffnung/exampleTranslation": {
+    "text": "Je n’ai pas perdu l’espoir.",
+    "source": "f993754b"
+  },
+  "word/der Schritt/meaning": {
+    "text": "le pas, l’étape",
+    "source": "2c68a7d8"
+  },
+  "word/der Schritt/exampleTranslation": {
+    "text": "Le premier pas est toujours le plus difficile.",
+    "source": "da4539d6"
+  },
+  "word/die Herausforderung/meaning": {
+    "text": "le défi",
+    "source": "eb2c6d65"
+  },
+  "word/die Herausforderung/exampleTranslation": {
+    "text": "Le nouvel emploi est un grand défi.",
+    "source": "180abf20"
+  },
+  "word/sich vorstellen/meaning": {
+    "text": "s’imaginer ; se présenter",
+    "source": "6061b22e"
+  },
+  "word/sich vorstellen/exampleTranslation": {
+    "text": "Je peux très bien m’imaginer vivre en Espagne.",
+    "source": "f7f2deef"
+  },
+  "word/die Veränderung/meaning": {
+    "text": "le changement",
+    "source": "e79fce96"
+  },
+  "word/die Veränderung/exampleTranslation": {
+    "text": "Il y a eu beaucoup de changements dans ma vie.",
+    "source": "70fae47e"
   }
 }

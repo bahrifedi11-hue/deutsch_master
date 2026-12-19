@@ -2,5 +2,429 @@
   "a2-28-travel-planning/title": {
     "text": "Préparer un voyage : wohin ? et wo ?",
     "source": "842bd10d"
+  },
+  "a2-28-travel-planning/sections/0/title": {
+    "text": "Les villes et les pays sans article",
+    "source": "1a4ba1aa"
+  },
+  "a2-28-travel-planning/sections/0/body": {
+    "text": "La plupart des villes et des pays n’ont pas d’article en allemand :\nVers où ? [[nach]] : [[nach Spanien]], [[nach Berlin]]\nOù ? [[in]] : [[in Spanien]], [[in Berlin]]",
+    "source": "bf9f84bf"
+  },
+  "a2-28-travel-planning/sections/1/title": {
+    "text": "Les pays avec un article",
+    "source": "28172c57"
+  },
+  "a2-28-travel-planning/sections/1/body": {
+    "text": "Quelques pays ont un article : [[die Türkei]], [[die Schweiz]], [[die USA]]. Avec eux, on utilise [[in]] : l’accusatif pour la direction et le datif pour le lieu :",
+    "source": "bcd6a5d1"
+  },
+  "a2-28-travel-planning/sections/1/phrases/0/translation": {
+    "text": "aller en Turquie / être en Turquie",
+    "source": "30c9f939"
+  },
+  "a2-28-travel-planning/sections/1/phrases/1/translation": {
+    "text": "aller en Suisse / être en Suisse",
+    "source": "9cf7acd1"
+  },
+  "a2-28-travel-planning/sections/1/phrases/2/translation": {
+    "text": "aller aux États-Unis / être aux États-Unis",
+    "source": "911ddc75"
+  },
+  "a2-28-travel-planning/sections/2/title": {
+    "text": "La mer, les îles et les montagnes",
+    "source": "354cb228"
+  },
+  "a2-28-travel-planning/sections/2/body": {
+    "text": "L’eau : [[an]] : [[ans Meer]] / [[am Meer]], [[an die Ostsee]] / [[an der Ostsee]].\nLes îles : [[auf]] : [[auf eine Insel]] / [[auf der Insel]].\nLes montagnes : [[in die Berge]] / [[in den Bergen]].",
+    "source": "e09f7d7d"
+  },
+  "a2-28-travel-planning/examples/0/translation": {
+    "text": "En été, nous allons au Maroc en avion.",
+    "source": "fdf4dc4d"
+  },
+  "a2-28-travel-planning/examples/1/translation": {
+    "text": "Ma tante habite en Suisse.",
+    "source": "cab9882d"
+  },
+  "a2-28-travel-planning/examples/2/translation": {
+    "text": "Nous allons à la mer et nous logeons dans un appartement de vacances.",
+    "source": "362dc1e1"
+  },
+  "a2-28-travel-planning/examples/3/translation": {
+    "text": "L’année dernière, nous étions sur une île en Grèce.",
+    "source": "beb2277a"
+  },
+  "a2-28-travel-planning/examples/4/translation": {
+    "text": "En hiver, beaucoup de gens vont à la montagne.",
+    "source": "b4fd90c2"
+  },
+  "a2-28-travel-planning/exercises/0/explanation": {
+    "text": "Un pays sans article, vers où ? [[nach]].",
+    "source": "4c0e1363"
+  },
+  "a2-28-travel-planning/exercises/0/translation": {
+    "text": "En mai, nous allons en Italie en avion.",
+    "source": "555ecbec"
+  },
+  "a2-28-travel-planning/exercises/1/explanation": {
+    "text": "Où ? Et le pays a un article : [[in der Türkei]].",
+    "source": "9242742a"
+  },
+  "a2-28-travel-planning/exercises/1/prompt": {
+    "text": "Complète : [[Wir machen Urlaub ___ Türkei.]]",
+    "source": "e42a6621"
+  },
+  "a2-28-travel-planning/exercises/2/explanation": {
+    "text": "L’eau, vers où ? [[an die Ostsee]].",
+    "source": "c1cedfb7"
+  },
+  "a2-28-travel-planning/exercises/2/translation": {
+    "text": "En août, nous allons au bord de la mer Baltique.",
+    "source": "b40ea323"
+  },
+  "a2-28-travel-planning/exercises/3/explanation": {
+    "text": "Une île, où ? [[auf einer Insel]].",
+    "source": "07ddc1f0"
+  },
+  "a2-28-travel-planning/exercises/3/translation": {
+    "text": "Nous logeons une semaine sur une île.",
+    "source": "aab21525"
+  },
+  "a2-28-travel-planning/exercises/4/prompt": {
+    "text": "Complète : [[Wir fahren ___ Meer.]] (an + das)",
+    "source": "3a4cddba"
+  },
+  "a2-28-travel-planning/quiz/0/translation": {
+    "text": "Mon frère vit au Canada depuis deux ans.",
+    "source": "bf813e83"
+  },
+  "a2-28-travel-planning/quiz/1/translation": {
+    "text": "La semaine prochaine, nous allons en Suisse en avion.",
+    "source": "e7fdae9c"
+  },
+  "a2-28-travel-planning/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-28-travel-planning/quiz/3/translation": {
+    "text": "Pendant les vacances, nous étions à la mer.",
+    "source": "92b6f5ba"
+  },
+  "a2-28-travel-planning/quiz/4/translation": {
+    "text": "Nous voudrions aller sur une île.",
+    "source": "e94ba5af"
+  },
+  "a2-28-travel-planning/support/0/explanation": {
+    "text": "Un pays sans article, vers où ? [[nach]].",
+    "source": "4c0e1363"
+  },
+  "a2-28-travel-planning/support/0/translation": {
+    "text": "En été, nous partons en France.",
+    "source": "d7b69046"
+  },
+  "a2-28-travel-planning/support/1/explanation": {
+    "text": "[[in die Türkei]], mais [[nach Spanien]].",
+    "source": "ab9facf4"
+  },
+  "a2-28-travel-planning/support/1/prompt": {
+    "text": "Quand dit-on [[in die]] avec un pays ?",
+    "source": "3f2e2b24"
+  },
+  "a2-28-travel-planning/support/1/answer": {
+    "text": "quand le pays a un article et qu’on y va",
+    "source": "e151e8c9"
+  },
+  "a2-28-travel-planning/support/1/distractors/0": {
+    "text": "avec tous les pays",
+    "source": "ab69d277"
+  },
+  "a2-28-travel-planning/support/1/distractors/1": {
+    "text": "quand on y est déjà",
+    "source": "a223f3cd"
+  },
+  "a2-28-travel-planning/support/2/explanation": {
+    "text": "Où ? Le datif : [[in der Türkei]].",
+    "source": "75978a73"
+  },
+  "a2-28-travel-planning/support/2/translation": {
+    "text": "Mes parents habitent en Turquie.",
+    "source": "c90495ac"
+  },
+  "a2-28-travel-planning/support/3/explanation": {
+    "text": "Une ville sans article, vers où ? [[nach]].",
+    "source": "b366c16b"
+  },
+  "a2-28-travel-planning/support/3/prompt": {
+    "text": "Complète : [[Der Flug ___ Tunis ist schon ausgebucht.]]",
+    "source": "e586c12e"
+  },
+  "a2-28-travel-planning/support/4/explanation": {
+    "text": "[[die USA]] est un pluriel : [[in die USA]].",
+    "source": "9203ff7f"
+  },
+  "a2-28-travel-planning/support/4/translation": {
+    "text": "L’année prochaine, nous allons aux États-Unis en avion.",
+    "source": "480339d2"
+  },
+  "a2-28-travel-planning/support/5/explanation": {
+    "text": "Où ? Un pays sans article : [[in]].",
+    "source": "618e40ae"
+  },
+  "a2-28-travel-planning/support/5/translation": {
+    "text": "Pendant les vacances, je reste en Allemagne.",
+    "source": "0413bf99"
+  },
+  "a2-28-travel-planning/support/6/explanation": {
+    "text": "Où ? Le pluriel au datif : [[in den USA]].",
+    "source": "55efe78a"
+  },
+  "a2-28-travel-planning/support/6/prompt": {
+    "text": "Complète : [[Wie lange warst du ___ USA?]]",
+    "source": "8f59ba0a"
+  },
+  "a2-28-travel-planning/support/7/explanation": {
+    "text": "L’eau, où ? [[am See]].",
+    "source": "c6cd187e"
+  },
+  "a2-28-travel-planning/support/7/translation": {
+    "text": "Le camping est juste au bord du lac.",
+    "source": "ee95a7a2"
+  },
+  "a2-28-travel-planning/support/8/prompt": {
+    "text": "Quelle préposition utilise-t-on avec une île ?",
+    "source": "9e5aeee4"
+  },
+  "a2-28-travel-planning/support/9/explanation": {
+    "text": "Les montagnes, vers où ? [[in die Berge]].",
+    "source": "91c8d5fb"
+  },
+  "a2-28-travel-planning/support/9/translation": {
+    "text": "Ce week-end, nous allons à la montagne.",
+    "source": "f229090f"
+  },
+  "a2-28-travel-planning/support/10/explanation": {
+    "text": "L’eau, où ? [[an der Ostsee]].",
+    "source": "5a549878"
+  },
+  "a2-28-travel-planning/support/10/prompt": {
+    "text": "Complète : [[Wir haben zwei Wochen ___ der Ostsee gewohnt.]]",
+    "source": "73328d89"
+  },
+  "a2-28-travel-planning/support/11/explanation": {
+    "text": "[[an das → ans]] pour la direction.",
+    "source": "37813ada"
+  },
+  "a2-28-travel-planning/support/11/translation": {
+    "text": "En été, nous allons à la mer.",
+    "source": "62834e59"
+  },
+  "a2-28-travel-planning/support/12/explanation": {
+    "text": "Où ? Le datif : [[auf der Insel]].",
+    "source": "40a3f665"
+  },
+  "a2-28-travel-planning/support/12/translation": {
+    "text": "Il n’y a pas de voitures sur l’île.",
+    "source": "0cc0c916"
+  },
+  "a2-28-travel-planning/support/13/explanation": {
+    "text": "Où ? [[in den Bergen]].",
+    "source": "807dac8e"
+  },
+  "a2-28-travel-planning/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-28-travel-planning/support/14/explanation": {
+    "text": "L’eau, vers où ? [[an die Nordsee]].",
+    "source": "eb338f48"
+  },
+  "a2-28-travel-planning/support/14/translation": {
+    "text": "Demain, nous allons au bord de la mer du Nord.",
+    "source": "b7234284"
+  },
+  "word/das Reisebüro/meaning": {
+    "text": "l’agence de voyages",
+    "source": "63c4c825"
+  },
+  "word/das Reisebüro/exampleTranslation": {
+    "text": "Nous avons réservé le voyage à l’agence de voyages.",
+    "source": "99995aef"
+  },
+  "word/das Reiseziel/meaning": {
+    "text": "la destination",
+    "source": "7712be45"
+  },
+  "word/das Reiseziel/exampleTranslation": {
+    "text": "Quelle est ta destination cet été ?",
+    "source": "9cd6de6c"
+  },
+  "word/die Pauschalreise/meaning": {
+    "text": "le voyage organisé (tout compris)",
+    "source": "3d0b712f"
+  },
+  "word/die Pauschalreise/exampleTranslation": {
+    "text": "Un voyage organisé est souvent moins cher.",
+    "source": "c9359cac"
+  },
+  "word/der Flug/meaning": {
+    "text": "le vol",
+    "source": "dc81a6da"
+  },
+  "word/der Flug/exampleTranslation": {
+    "text": "Le vol pour Tunis dure deux heures.",
+    "source": "bb94cbbc"
+  },
+  "word/der Hinflug/meaning": {
+    "text": "le vol aller",
+    "source": "42eb8c4c"
+  },
+  "word/der Hinflug/exampleTranslation": {
+    "text": "Le vol aller est lundi.",
+    "source": "fc740087"
+  },
+  "word/der Rückflug/meaning": {
+    "text": "le vol retour",
+    "source": "a9cafa0d"
+  },
+  "word/der Rückflug/exampleTranslation": {
+    "text": "Le vol retour avait du retard.",
+    "source": "0f9d45b9"
+  },
+  "word/das Ticket/meaning": {
+    "text": "le billet",
+    "source": "042fcc5b"
+  },
+  "word/das Ticket/exampleTranslation": {
+    "text": "J’ai acheté les billets en ligne.",
+    "source": "60486aae"
+  },
+  "word/die Bordkarte/meaning": {
+    "text": "la carte d’embarquement",
+    "source": "c22ccd9f"
+  },
+  "word/die Bordkarte/exampleTranslation": {
+    "text": "Montrez votre carte d’embarquement, s’il vous plaît.",
+    "source": "07416551"
+  },
+  "word/der Reisepass/meaning": {
+    "text": "le passeport",
+    "source": "9731624d"
+  },
+  "word/der Reisepass/exampleTranslation": {
+    "text": "Mon passeport est encore valable cinq ans.",
+    "source": "95d888ed"
+  },
+  "word/die Halbpension/meaning": {
+    "text": "la demi-pension",
+    "source": "c01feadf"
+  },
+  "word/die Halbpension/exampleTranslation": {
+    "text": "Nous avons une chambre avec demi-pension.",
+    "source": "aeaf7594"
+  },
+  "word/die Vollpension/meaning": {
+    "text": "la pension complète",
+    "source": "e252477f"
+  },
+  "word/die Vollpension/exampleTranslation": {
+    "text": "Avec la pension complète, les repas sont compris.",
+    "source": "a29dd0b1"
+  },
+  "word/die Unterkunft/meaning": {
+    "text": "le logement (en voyage)",
+    "source": "3cdbd72f"
+  },
+  "word/die Unterkunft/exampleTranslation": {
+    "text": "Nous cherchons encore un logement à Vienne.",
+    "source": "837d6208"
+  },
+  "word/die Ferienwohnung/meaning": {
+    "text": "l’appartement de vacances",
+    "source": "55aefded"
+  },
+  "word/die Ferienwohnung/exampleTranslation": {
+    "text": "L’appartement de vacances a deux chambres.",
+    "source": "4b48d2e8"
+  },
+  "word/der Campingplatz/meaning": {
+    "text": "le camping (le terrain)",
+    "source": "c815637a"
+  },
+  "word/der Campingplatz/exampleTranslation": {
+    "text": "Le camping est juste au bord du lac.",
+    "source": "ee95a7a2"
+  },
+  "word/das Zelt/meaning": {
+    "text": "la tente",
+    "source": "924a3799"
+  },
+  "word/das Zelt/exampleTranslation": {
+    "text": "Nous dormons sous la tente.",
+    "source": "7d86fe51"
+  },
+  "word/die Kreuzfahrt/meaning": {
+    "text": "la croisière",
+    "source": "ed1040b1"
+  },
+  "word/die Kreuzfahrt/exampleTranslation": {
+    "text": "Mes parents font une croisière.",
+    "source": "681a010c"
+  },
+  "word/die Türkei/meaning": {
+    "text": "la Turquie",
+    "source": "83eb6246"
+  },
+  "word/die Türkei/exampleTranslation": {
+    "text": "Nous allons en Turquie en avion.",
+    "source": "7e658eaa"
+  },
+  "word/die Ostsee/meaning": {
+    "text": "la mer Baltique",
+    "source": "86c1bee7"
+  },
+  "word/die Ostsee/exampleTranslation": {
+    "text": "En août, nous allons au bord de la mer Baltique.",
+    "source": "b40ea323"
+  },
+  "word/der Reiseführer/meaning": {
+    "text": "le guide (de voyage)",
+    "source": "5f62b4ca"
+  },
+  "word/der Reiseführer/exampleTranslation": {
+    "text": "Il y a beaucoup de conseils dans le guide.",
+    "source": "8fe3ecc7"
+  },
+  "word/der Aufenthalt/meaning": {
+    "text": "le séjour",
+    "source": "809a0352"
+  },
+  "word/der Aufenthalt/exampleTranslation": {
+    "text": "Nous vous souhaitons un bon séjour !",
+    "source": "9e3bc174"
+  },
+  "word/die Saison/meaning": {
+    "text": "la saison",
+    "source": "badac7b5"
+  },
+  "word/die Saison/exampleTranslation": {
+    "text": "En pleine saison, les hôtels sont chers.",
+    "source": "c567b22e"
+  },
+  "word/verreisen/meaning": {
+    "text": "partir en voyage",
+    "source": "2208306d"
+  },
+  "word/verreisen/exampleTranslation": {
+    "text": "Cet été, nous ne partons pas en voyage.",
+    "source": "e9810b6a"
+  },
+  "word/die Buchung/meaning": {
+    "text": "la réservation",
+    "source": "bcb24d3c"
+  },
+  "word/die Buchung/exampleTranslation": {
+    "text": "Votre réservation est confirmée.",
+    "source": "be8b31fc"
   }
 }

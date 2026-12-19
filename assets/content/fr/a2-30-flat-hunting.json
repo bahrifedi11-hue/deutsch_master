@@ -2,5 +2,433 @@
   "a2-30-flat-hunting/title": {
     "text": "Chercher un appartement : la proposition relative",
     "source": "600c08ac"
+  },
+  "a2-30-flat-hunting/sections/0/title": {
+    "text": "Le pronom relatif",
+    "source": "e0feb257"
+  },
+  "a2-30-flat-hunting/sections/0/body": {
+    "text": "La proposition relative décrit un nom (qui / que). Le pronom relatif est comme l’article : der, die, das, et [[die]] au pluriel. Il prend le genre du nom :\n[[Das ist die Wohnung, die mir gefällt.]] (qui me plaît)\n[[Das ist der Makler, der sehr nett ist.]]",
+    "source": "ffeb9b94"
+  },
+  "a2-30-flat-hunting/sections/1/title": {
+    "text": "Nominatif ou accusatif ?",
+    "source": "3c4efc09"
+  },
+  "a2-30-flat-hunting/sections/1/body": {
+    "text": "Le cas du pronom dépend de son rôle dans sa propre phrase. S’il est sujet (« qui »), c’est le nominatif ; s’il est COD (« que »), c’est l’accusatif. Seul le masculin change : [[den]] :",
+    "source": "1ed31531"
+  },
+  "a2-30-flat-hunting/sections/1/phrases/0/translation": {
+    "text": "l’agent immobilier qui m’a appelé (nominatif)",
+    "source": "f2fcd05c"
+  },
+  "a2-30-flat-hunting/sections/1/phrases/1/translation": {
+    "text": "l’agent immobilier que j’ai appelé (accusatif)",
+    "source": "91b1d089"
+  },
+  "a2-30-flat-hunting/sections/1/phrases/2/translation": {
+    "text": "l’appartement que j’ai vu",
+    "source": "9c1d94a6"
+  },
+  "a2-30-flat-hunting/sections/1/phrases/3/translation": {
+    "text": "la maison que nous achetons",
+    "source": "3c1216f4"
+  },
+  "a2-30-flat-hunting/sections/2/title": {
+    "text": "Le verbe à la fin",
+    "source": "697e0f01"
+  },
+  "a2-30-flat-hunting/sections/2/body": {
+    "text": "Le verbe conjugué est à la fin de la relative, et il y a une virgule avant le pronom :\n[[Ich suche eine Wohnung, die einen Balkon hat.]]\n[[Die Wohnung, die wir besichtigt haben, ist zu teuer.]]",
+    "source": "79a68c85"
+  },
+  "a2-30-flat-hunting/examples/0/translation": {
+    "text": "Nous cherchons un appartement qui est bien situé, au centre.",
+    "source": "54ddebc8"
+  },
+  "a2-30-flat-hunting/examples/1/translation": {
+    "text": "Le propriétaire que nous avons rencontré était très aimable.",
+    "source": "ec97c480"
+  },
+  "a2-30-flat-hunting/examples/2/translation": {
+    "text": "C’est la chambre que je voudrais louer.",
+    "source": "6efbf02a"
+  },
+  "a2-30-flat-hunting/examples/3/translation": {
+    "text": "Les locataires qui habitent au rez-de-chaussée ont un chien.",
+    "source": "f164fbb2"
+  },
+  "a2-30-flat-hunting/examples/4/translation": {
+    "text": "J’aime les appartements qui sont rénovés.",
+    "source": "fed9370d"
+  },
+  "a2-30-flat-hunting/exercises/0/explanation": {
+    "text": "[[die Wohnung]] est féminin, et c’est le sujet : [[die]].",
+    "source": "76ab2a44"
+  },
+  "a2-30-flat-hunting/exercises/0/translation": {
+    "text": "C’est l’appartement qui me plaît.",
+    "source": "34626ffb"
+  },
+  "a2-30-flat-hunting/exercises/1/explanation": {
+    "text": "[[ich]] est le sujet, et l’agent immobilier est le COD : l’accusatif masculin [[den]].",
+    "source": "b8248b80"
+  },
+  "a2-30-flat-hunting/exercises/1/prompt": {
+    "text": "Complète : [[Der Makler, ___ ich angerufen habe, ist nicht da.]]",
+    "source": "25c815a1"
+  },
+  "a2-30-flat-hunting/exercises/2/explanation": {
+    "text": "Le verbe est à la fin de la relative.",
+    "source": "bf11d898"
+  },
+  "a2-30-flat-hunting/exercises/2/translation": {
+    "text": "Nous cherchons une maison qui a un jardin.",
+    "source": "be8739ef"
+  },
+  "a2-30-flat-hunting/exercises/3/translation": {
+    "text": "C’est le voisin qui fait toujours du bruit.",
+    "source": "abf250a2"
+  },
+  "a2-30-flat-hunting/exercises/4/explanation": {
+    "text": "Le pluriel : [[die]].",
+    "source": "87a5726a"
+  },
+  "a2-30-flat-hunting/exercises/4/prompt": {
+    "text": "Complète : [[Die Leute, ___ hier wohnen, sind nett.]]",
+    "source": "1f9506bb"
+  },
+  "a2-30-flat-hunting/quiz/0/translation": {
+    "text": "C’est le contrat de location que je dois signer.",
+    "source": "fe41f8bf"
+  },
+  "a2-30-flat-hunting/quiz/1/translation": {
+    "text": "Je connais une femme qui loue un appartement.",
+    "source": "aaeb51df"
+  },
+  "a2-30-flat-hunting/quiz/2/translation": {
+    "text": "La maison que nous avons visitée est un immeuble ancien.",
+    "source": "b5ab6e24"
+  },
+  "a2-30-flat-hunting/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-30-flat-hunting/quiz/4/translation": {
+    "text": "L’agent immobilier que je connais est très gentil.",
+    "source": "ff6916b0"
+  },
+  "a2-30-flat-hunting/support/0/explanation": {
+    "text": "C’est un masculin, et c’est le sujet : [[der]].",
+    "source": "b2b3f412"
+  },
+  "a2-30-flat-hunting/support/0/translation": {
+    "text": "Le locataire qui habite en bas a un chien.",
+    "source": "746eed84"
+  },
+  "a2-30-flat-hunting/support/1/prompt": {
+    "text": "Quand le pronom relatif est-il [[den]] ?",
+    "source": "e85f33aa"
+  },
+  "a2-30-flat-hunting/support/1/answer": {
+    "text": "avec un masculin, quand il est COD dans sa phrase",
+    "source": "85ad8f00"
+  },
+  "a2-30-flat-hunting/support/1/distractors/0": {
+    "text": "toujours avec le pluriel",
+    "source": "c032a49e"
+  },
+  "a2-30-flat-hunting/support/1/distractors/1": {
+    "text": "avec un féminin",
+    "source": "b0bffa16"
+  },
+  "a2-30-flat-hunting/support/2/explanation": {
+    "text": "[[das Zimmer]] est neutre : [[das]].",
+    "source": "f9935ea1"
+  },
+  "a2-30-flat-hunting/support/2/translation": {
+    "text": "C’est la chambre qui est libre.",
+    "source": "a58f295c"
+  },
+  "a2-30-flat-hunting/support/3/explanation": {
+    "text": "C’est un masculin et un COD ([[ich]] est le sujet) : [[den]].",
+    "source": "9ccfe065"
+  },
+  "a2-30-flat-hunting/support/3/prompt": {
+    "text": "Complète : [[Der Kühlschrank, ___ ich gekauft habe, ist kaputt.]]",
+    "source": "1b4d7631"
+  },
+  "a2-30-flat-hunting/support/4/explanation": {
+    "text": "[[die Küche]] est féminin : [[die]] au nominatif et à l’accusatif.",
+    "source": "81f46571"
+  },
+  "a2-30-flat-hunting/support/4/translation": {
+    "text": "La cuisine que nous avons est petite.",
+    "source": "4a3c0dd5"
+  },
+  "a2-30-flat-hunting/support/5/explanation": {
+    "text": "Le pluriel : [[die]].",
+    "source": "87a5726a"
+  },
+  "a2-30-flat-hunting/support/5/translation": {
+    "text": "Où sont les clés qui étaient sur la table ?",
+    "source": "e4669a66"
+  },
+  "a2-30-flat-hunting/support/6/explanation": {
+    "text": "C’est lui qui répare (le sujet) : [[der]].",
+    "source": "3a105500"
+  },
+  "a2-30-flat-hunting/support/6/prompt": {
+    "text": "Complète : [[Das ist der Hausmeister, ___ alles repariert.]]",
+    "source": "ff37ab4a"
+  },
+  "a2-30-flat-hunting/support/7/explanation": {
+    "text": "[[du]] est le sujet, et l’agent immobilier est le COD : [[den]].",
+    "source": "0ae0fbce"
+  },
+  "a2-30-flat-hunting/support/7/translation": {
+    "text": "Comment s’appelle l’agent immobilier que tu as rencontré ?",
+    "source": "70484b51"
+  },
+  "a2-30-flat-hunting/support/8/explanation": {
+    "text": "Le verbe [[hat]] est à la fin de la relative.",
+    "source": "37e8defb"
+  },
+  "a2-30-flat-hunting/support/8/translation": {
+    "text": "Je cherche un appartement qui a un balcon.",
+    "source": "e0499d78"
+  },
+  "a2-30-flat-hunting/support/9/prompt": {
+    "text": "Où se place le verbe conjugué dans la proposition relative ?",
+    "source": "a7ddd559"
+  },
+  "a2-30-flat-hunting/support/9/answer": {
+    "text": "à la fin",
+    "source": "0769a92e"
+  },
+  "a2-30-flat-hunting/support/9/distractors/0": {
+    "text": "après le pronom relatif",
+    "source": "5d22273b"
+  },
+  "a2-30-flat-hunting/support/9/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "a2-30-flat-hunting/support/10/explanation": {
+    "text": "L’auxiliaire est à la fin : [[gesehen haben]].",
+    "source": "08f07356"
+  },
+  "a2-30-flat-hunting/support/10/translation": {
+    "text": "L’appartement que nous avons vu est trop petit.",
+    "source": "9a73ed2c"
+  },
+  "a2-30-flat-hunting/support/11/prompt": {
+    "text": "Complète avec le verbe : [[Das ist die Nachbarin, die oben ___.]] (wohnen)",
+    "source": "662f2984"
+  },
+  "a2-30-flat-hunting/support/12/translation": {
+    "text": "J’ai un ami qui habite à Hambourg.",
+    "source": "09bd3702"
+  },
+  "a2-30-flat-hunting/support/13/explanation": {
+    "text": "Le verbe de modalité conjugué est à la fin.",
+    "source": "9f9bc6f6"
+  },
+  "a2-30-flat-hunting/support/13/translation": {
+    "text": "C’est une chambre qu’on peut louer.",
+    "source": "afe6bc08"
+  },
+  "a2-30-flat-hunting/support/14/explanation": {
+    "text": "[[der dort steht]] : le verbe est à la fin.",
+    "source": "7c46008f"
+  },
+  "a2-30-flat-hunting/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "word/der Mietvertrag/meaning": {
+    "text": "le contrat de location",
+    "source": "ed2b2272"
+  },
+  "word/der Mietvertrag/exampleTranslation": {
+    "text": "Demain, je signe le contrat de location.",
+    "source": "2a46158e"
+  },
+  "word/die Kaution/meaning": {
+    "text": "la caution",
+    "source": "4e903c1a"
+  },
+  "word/die Kaution/exampleTranslation": {
+    "text": "La caution est de trois mois de loyer.",
+    "source": "1da64e52"
+  },
+  "word/die Kaltmiete/meaning": {
+    "text": "le loyer sans les charges",
+    "source": "364814d1"
+  },
+  "word/die Kaltmiete/exampleTranslation": {
+    "text": "Le loyer sans les charges est de 600 euros.",
+    "source": "cb9149b3"
+  },
+  "word/die Warmmiete/meaning": {
+    "text": "le loyer avec les charges",
+    "source": "583d1a0e"
+  },
+  "word/die Warmmiete/exampleTranslation": {
+    "text": "Avec le chauffage, le loyer est de 750 euros.",
+    "source": "3b723622"
+  },
+  "word/der Makler/meaning": {
+    "text": "l’agent immobilier",
+    "source": "b4be93d2"
+  },
+  "word/der Makler/exampleTranslation": {
+    "text": "L’agent immobilier nous montre l’appartement.",
+    "source": "559a457e"
+  },
+  "word/die Provision/meaning": {
+    "text": "la commission",
+    "source": "8e7e921b"
+  },
+  "word/die Provision/exampleTranslation": {
+    "text": "Pour cet appartement, on ne paie pas de commission.",
+    "source": "3093a5d9"
+  },
+  "word/die Besichtigung/meaning": {
+    "text": "la visite (d’un logement)",
+    "source": "9d512b02"
+  },
+  "word/die Besichtigung/exampleTranslation": {
+    "text": "La visite est samedi à dix heures.",
+    "source": "eb79f58e"
+  },
+  "word/der Mieter/meaning": {
+    "text": "le locataire",
+    "source": "62036d42"
+  },
+  "word/der Mieter/exampleTranslation": {
+    "text": "Le nouveau locataire emménage en mai.",
+    "source": "e2ceb671"
+  },
+  "word/die Mieterin/meaning": {
+    "text": "la locataire",
+    "source": "e5d7e445"
+  },
+  "word/die Mieterin/exampleTranslation": {
+    "text": "La locataire du troisième étage est très gentille.",
+    "source": "b96b45ff"
+  },
+  "word/der Altbau/meaning": {
+    "text": "l’immeuble ancien",
+    "source": "4e94919d"
+  },
+  "word/der Altbau/exampleTranslation": {
+    "text": "L’appartement est dans un bel immeuble ancien.",
+    "source": "e5012288"
+  },
+  "word/der Neubau/meaning": {
+    "text": "l’immeuble neuf",
+    "source": "18a6486d"
+  },
+  "word/der Neubau/exampleTranslation": {
+    "text": "Dans l’immeuble neuf, il y a un ascenseur.",
+    "source": "b9598649"
+  },
+  "word/die Einbauküche/meaning": {
+    "text": "la cuisine équipée",
+    "source": "16effef2"
+  },
+  "word/die Einbauküche/exampleTranslation": {
+    "text": "L’appartement a une cuisine équipée.",
+    "source": "040e7427"
+  },
+  "word/die Heizung/meaning": {
+    "text": "le chauffage",
+    "source": "4c7ab0c9"
+  },
+  "word/die Heizung/exampleTranslation": {
+    "text": "Le chauffage ne marche pas.",
+    "source": "b5c9925f"
+  },
+  "word/renoviert/meaning": {
+    "text": "rénové",
+    "source": "6321d819"
+  },
+  "word/renoviert/exampleTranslation": {
+    "text": "La cuisine vient d’être rénovée.",
+    "source": "78bc621a"
+  },
+  "word/zentral/meaning": {
+    "text": "central, au centre",
+    "source": "1f8e8caf"
+  },
+  "word/zentral/exampleTranslation": {
+    "text": "L’appartement est très central.",
+    "source": "6e70e3c1"
+  },
+  "word/das Erdgeschoss/meaning": {
+    "text": "le rez-de-chaussée",
+    "source": "1f43e965"
+  },
+  "word/das Erdgeschoss/exampleTranslation": {
+    "text": "Nous habitons au rez-de-chaussée.",
+    "source": "69f0498b"
+  },
+  "word/die Etage/meaning": {
+    "text": "l’étage",
+    "source": "ac48ffc2"
+  },
+  "word/die Etage/exampleTranslation": {
+    "text": "À quel étage habites-tu ?",
+    "source": "613bfbf4"
+  },
+  "word/die Wohngemeinschaft/meaning": {
+    "text": "la colocation",
+    "source": "7f38f3e2"
+  },
+  "word/die Wohngemeinschaft/exampleTranslation": {
+    "text": "J’habite en colocation avec trois étudiants.",
+    "source": "f893e2a1"
+  },
+  "word/das Haustier/meaning": {
+    "text": "l’animal domestique",
+    "source": "8d6de917"
+  },
+  "word/das Haustier/exampleTranslation": {
+    "text": "Les animaux domestiques sont interdits dans l’appartement.",
+    "source": "7f7ee55a"
+  },
+  "word/die Lage/meaning": {
+    "text": "la situation, l’emplacement",
+    "source": "682bfa76"
+  },
+  "word/die Lage/exampleTranslation": {
+    "text": "L’emplacement est super : la gare est tout près.",
+    "source": "65bae51a"
+  },
+  "word/die Kündigung/meaning": {
+    "text": "la résiliation, le préavis",
+    "source": "a096c234"
+  },
+  "word/die Kündigung/exampleTranslation": {
+    "text": "La résiliation doit être faite par écrit.",
+    "source": "e528b93c"
+  },
+  "word/die Garage/meaning": {
+    "text": "le garage (pour la voiture)",
+    "source": "2f35887e"
+  },
+  "word/die Garage/exampleTranslation": {
+    "text": "La voiture est au garage.",
+    "source": "f30bd1d6"
+  },
+  "word/das Hochhaus/meaning": {
+    "text": "la tour (d’habitation)",
+    "source": "17f4d0c0"
+  },
+  "word/das Hochhaus/exampleTranslation": {
+    "text": "Elle habite au dixième étage d’une tour.",
+    "source": "b34f2332"
   }
 }

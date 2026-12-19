@@ -2,5 +2,425 @@
   "a2-29-travel-problems/title": {
     "text": "Problèmes en route : deshalb et trotzdem",
     "source": "76bea023"
+  },
+  "a2-29-travel-problems/sections/0/title": {
+    "text": "Une conséquence attendue ou inattendue ?",
+    "source": "1d47db28"
+  },
+  "a2-29-travel-problems/sections/0/body": {
+    "text": "[[deshalb]] (c’est pourquoi) : la conséquence qu’on attend.\n[[trotzdem]] (malgré tout) : la conséquence qu’on n’attend pas.",
+    "source": "c48a605f"
+  },
+  "a2-29-travel-problems/sections/0/phrases/0/translation": {
+    "text": "Le train est annulé, c’est pourquoi nous prenons le bus.",
+    "source": "9150cef4"
+  },
+  "a2-29-travel-problems/sections/0/phrases/1/translation": {
+    "text": "Il y a eu une panne ; malgré tout, nous sommes arrivés à l’heure.",
+    "source": "ccb463f3"
+  },
+  "a2-29-travel-problems/sections/1/title": {
+    "text": "Suivi directement du verbe",
+    "source": "accb7d10"
+  },
+  "a2-29-travel-problems/sections/1/body": {
+    "text": "Les deux mots sont en première position dans la deuxième phrase. Le verbe conjugué vient juste après, puis le sujet :\n[[…, trotzdem fahren wir los.]]\nIls peuvent aussi venir après un point : [[Es regnet. Trotzdem gehen wir spazieren.]]",
+    "source": "126cba2e"
+  },
+  "a2-29-travel-problems/sections/2/title": {
+    "text": "La différence avec weil",
+    "source": "6115a945"
+  },
+  "a2-29-travel-problems/sections/2/body": {
+    "text": "[[weil]] donne la raison et envoie le verbe à la fin :\n[[Wir nehmen den Bus, weil der Zug ausgefallen ist.]]\n[[deshalb]] donne la conséquence : [[Der Zug ist ausgefallen, deshalb nehmen wir den Bus.]]",
+    "source": "703cdecc"
+  },
+  "a2-29-travel-problems/examples/0/translation": {
+    "text": "Les pilotes font grève, c’est pourquoi notre vol est annulé.",
+    "source": "13a71b34"
+  },
+  "a2-29-travel-problems/examples/1/translation": {
+    "text": "Ma valise est perdue ; malgré tout, je suis de bonne humeur.",
+    "source": "7cb9344b"
+  },
+  "a2-29-travel-problems/examples/2/translation": {
+    "text": "Il y a des travaux, c’est pourquoi nous devons prendre la déviation.",
+    "source": "372c86d4"
+  },
+  "a2-29-travel-problems/examples/3/translation": {
+    "text": "Le train avait du retard. Malgré tout, j’ai eu ma correspondance.",
+    "source": "75d6c111"
+  },
+  "a2-29-travel-problems/examples/4/translation": {
+    "text": "J’avais une assurance voyage, c’est pourquoi on m’a remboursé.",
+    "source": "bfd78064"
+  },
+  "a2-29-travel-problems/exercises/0/explanation": {
+    "text": "Une conséquence attendue : [[deshalb]].",
+    "source": "c4e8594f"
+  },
+  "a2-29-travel-problems/exercises/0/translation": {
+    "text": "Le bus ne vient pas, c’est pourquoi nous prenons un taxi.",
+    "source": "a949b0e7"
+  },
+  "a2-29-travel-problems/exercises/1/explanation": {
+    "text": "Une conséquence inattendue : [[trotzdem]].",
+    "source": "19475179"
+  },
+  "a2-29-travel-problems/exercises/1/prompt": {
+    "text": "Complète : [[Das Wetter war schlecht, ___ war der Urlaub schön.]]",
+    "source": "1c165ea8"
+  },
+  "a2-29-travel-problems/exercises/2/explanation": {
+    "text": "Après [[trotzdem]], le verbe vient tout de suite.",
+    "source": "e85d063f"
+  },
+  "a2-29-travel-problems/exercises/2/translation": {
+    "text": "Nous avons eu une panne ; malgré tout, nous étions à l’heure.",
+    "source": "8f108fa4"
+  },
+  "a2-29-travel-problems/exercises/3/explanation": {
+    "text": "[[trotzdem gehen wir]] : le verbe, puis le sujet.",
+    "source": "7d6050cd"
+  },
+  "a2-29-travel-problems/exercises/3/translation": {
+    "text": "Il pleut ; malgré tout, nous allons nous promener.",
+    "source": "7cfe34c6"
+  },
+  "a2-29-travel-problems/exercises/4/explanation": {
+    "text": "Une conséquence attendue : [[deshalb]].",
+    "source": "c4e8594f"
+  },
+  "a2-29-travel-problems/exercises/4/prompt": {
+    "text": "Complète : [[Der Flug ist storniert, ___ bekommen wir das Geld zurück.]] (c’est pourquoi)",
+    "source": "4f9a02d0"
+  },
+  "a2-29-travel-problems/quiz/0/translation": {
+    "text": "Il y a une grève, c’est pourquoi les trains ne circulent pas.",
+    "source": "8145f5fe"
+  },
+  "a2-29-travel-problems/quiz/1/translation": {
+    "text": "J’étais malade ; malgré tout, je suis allé au travail.",
+    "source": "085f1bbc"
+  },
+  "a2-29-travel-problems/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-29-travel-problems/quiz/3/translation": {
+    "text": "La valise a disparu ; malgré tout, je reste calme.",
+    "source": "4713ccfb"
+  },
+  "a2-29-travel-problems/quiz/4/translation": {
+    "text": "Nous sommes en retard parce que le train avait du retard.",
+    "source": "cbbb67f5"
+  },
+  "a2-29-travel-problems/support/0/explanation": {
+    "text": "Une conséquence attendue : [[deshalb]].",
+    "source": "c4e8594f"
+  },
+  "a2-29-travel-problems/support/0/translation": {
+    "text": "La route est barrée, c’est pourquoi nous prenons la déviation.",
+    "source": "34bed11d"
+  },
+  "a2-29-travel-problems/support/1/explanation": {
+    "text": "Une conséquence qu’on n’attend pas.",
+    "source": "7d74e8fa"
+  },
+  "a2-29-travel-problems/support/1/prompt": {
+    "text": "Que veut dire [[trotzdem]] ?",
+    "source": "4544d6ba"
+  },
+  "a2-29-travel-problems/support/1/answer": {
+    "text": "malgré tout",
+    "source": "cfdafd7d"
+  },
+  "a2-29-travel-problems/support/1/distractors/0": {
+    "text": "c’est pourquoi",
+    "source": "a23625c5"
+  },
+  "a2-29-travel-problems/support/1/distractors/1": {
+    "text": "parce que",
+    "source": "99195fa8"
+  },
+  "a2-29-travel-problems/support/2/explanation": {
+    "text": "C’est inattendu : [[trotzdem]].",
+    "source": "680440d5"
+  },
+  "a2-29-travel-problems/support/2/translation": {
+    "text": "L’hôtel était cher ; malgré tout, la chambre était sale.",
+    "source": "9ab7fc5f"
+  },
+  "a2-29-travel-problems/support/3/explanation": {
+    "text": "[[deshalb]] pour une conséquence attendue.",
+    "source": "1fb2b1bd"
+  },
+  "a2-29-travel-problems/support/3/prompt": {
+    "text": "Complète : [[Ich habe den Anschluss verpasst, ___ komme ich später.]] (c’est pourquoi)",
+    "source": "67b57c64"
+  },
+  "a2-29-travel-problems/support/4/explanation": {
+    "text": "C’est inattendu : [[trotzdem]].",
+    "source": "680440d5"
+  },
+  "a2-29-travel-problems/support/4/translation": {
+    "text": "Il faisait froid ; malgré tout, nous avons nagé.",
+    "source": "b53b3af7"
+  },
+  "a2-29-travel-problems/support/5/explanation": {
+    "text": "Une conséquence attendue : [[deshalb]].",
+    "source": "c4e8594f"
+  },
+  "a2-29-travel-problems/support/5/translation": {
+    "text": "Je n’avais pas d’assurance, c’est pourquoi j’ai dû tout payer.",
+    "source": "76d62156"
+  },
+  "a2-29-travel-problems/support/6/explanation": {
+    "text": "Peu d’argent, mais des vacances quand même : c’est inattendu.",
+    "source": "2d8d5644"
+  },
+  "a2-29-travel-problems/support/6/prompt": {
+    "text": "Complète : [[Wir haben wenig Geld, ___ machen wir Urlaub.]]",
+    "source": "4ecdcc13"
+  },
+  "a2-29-travel-problems/support/7/explanation": {
+    "text": "Après [[deshalb]], le verbe vient tout de suite, et [[fahren]] va avec [[sein]].",
+    "source": "4c644fcc"
+  },
+  "a2-29-travel-problems/support/7/translation": {
+    "text": "Le pneu était à plat, c’est pourquoi nous sommes allés au garage.",
+    "source": "b3c74302"
+  },
+  "a2-29-travel-problems/support/8/prompt": {
+    "text": "Qu’est-ce qui vient juste après [[trotzdem]] ?",
+    "source": "e4dc72a1"
+  },
+  "a2-29-travel-problems/support/8/answer": {
+    "text": "le verbe conjugué",
+    "source": "7ade669e"
+  },
+  "a2-29-travel-problems/support/8/distractors/0": {
+    "text": "le sujet",
+    "source": "a07226d4"
+  },
+  "a2-29-travel-problems/support/8/distractors/1": {
+    "text": "l’infinitif",
+    "source": "039dee3e"
+  },
+  "a2-29-travel-problems/support/9/explanation": {
+    "text": "Le verbe [[war]] est à la fin : c’est donc [[weil]].",
+    "source": "c5ac31a8"
+  },
+  "a2-29-travel-problems/support/9/translation": {
+    "text": "Nous nous sommes plaints parce que la chambre était trop bruyante.",
+    "source": "5d1ecc1b"
+  },
+  "a2-29-travel-problems/support/10/prompt": {
+    "text": "Complète avec le verbe : [[Es gab einen Stau, trotzdem ___ wir pünktlich.]] (sein, au passé)",
+    "source": "4bc24eaf"
+  },
+  "a2-29-travel-problems/support/11/translation": {
+    "text": "Le vol est annulé, c’est pourquoi nous restons à l’hôtel.",
+    "source": "f1cdd904"
+  },
+  "a2-29-travel-problems/support/12/explanation": {
+    "text": "Après un point : [[Deshalb kann ich …]].",
+    "source": "07ab04fc"
+  },
+  "a2-29-travel-problems/support/12/translation": {
+    "text": "Mon passeport est périmé. C’est pourquoi je ne peux pas prendre l’avion.",
+    "source": "34912b03"
+  },
+  "a2-29-travel-problems/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-29-travel-problems/support/14/translation": {
+    "text": "La valise n’est pas arrivée, c’est pourquoi je vais au bureau des objets trouvés.",
+    "source": "805eb535"
+  },
+  "word/trotzdem/meaning": {
+    "text": "malgré tout, quand même",
+    "source": "cfdafd7d"
+  },
+  "word/trotzdem/exampleTranslation": {
+    "text": "Il a plu ; malgré tout, l’excursion était belle.",
+    "source": "d7d90592"
+  },
+  "word/die Panne/meaning": {
+    "text": "la panne",
+    "source": "ae889877"
+  },
+  "word/die Panne/exampleTranslation": {
+    "text": "Nous avons eu une panne sur l’autoroute.",
+    "source": "3827564c"
+  },
+  "word/der Reifen/meaning": {
+    "text": "le pneu",
+    "source": "10aaf61f"
+  },
+  "word/der Reifen/exampleTranslation": {
+    "text": "Le pneu est à plat.",
+    "source": "3e3874fc"
+  },
+  "word/die Autobahn/meaning": {
+    "text": "l’autoroute",
+    "source": "ab4143cb"
+  },
+  "word/die Autobahn/exampleTranslation": {
+    "text": "Il y a un embouteillage sur l’autoroute.",
+    "source": "8d5a9031"
+  },
+  "word/die Umleitung/meaning": {
+    "text": "la déviation",
+    "source": "c23f9f38"
+  },
+  "word/die Umleitung/exampleTranslation": {
+    "text": "À cause des travaux, il y a une déviation.",
+    "source": "febe1fea"
+  },
+  "word/die Baustelle/meaning": {
+    "text": "le chantier, les travaux",
+    "source": "ae02e393"
+  },
+  "word/die Baustelle/exampleTranslation": {
+    "text": "Il y a un chantier devant notre maison.",
+    "source": "7116d836"
+  },
+  "word/ausfallen/meaning": {
+    "text": "être annulé, supprimé",
+    "source": "9f54c7b2"
+  },
+  "word/ausfallen/exampleTranslation": {
+    "text": "Aujourd’hui, le train a été supprimé.",
+    "source": "696a0d2e"
+  },
+  "word/der Streik/meaning": {
+    "text": "la grève",
+    "source": "0e7a26b6"
+  },
+  "word/der Streik/exampleTranslation": {
+    "text": "À cause de la grève, il n’y a pas de bus.",
+    "source": "d5d05cf4"
+  },
+  "word/streiken/meaning": {
+    "text": "faire grève",
+    "source": "c63f9358"
+  },
+  "word/streiken/exampleTranslation": {
+    "text": "Les pilotes font grève demain.",
+    "source": "188d7297"
+  },
+  "word/das Fundbüro/meaning": {
+    "text": "le bureau des objets trouvés",
+    "source": "e37b5577"
+  },
+  "word/das Fundbüro/exampleTranslation": {
+    "text": "Je demande mon sac au bureau des objets trouvés.",
+    "source": "f7d5eece"
+  },
+  "word/verloren/meaning": {
+    "text": "perdu",
+    "source": "4ff2e4d1"
+  },
+  "word/verloren/exampleTranslation": {
+    "text": "J’ai perdu ma clé.",
+    "source": "b9631e28"
+  },
+  "word/der Schaden/meaning": {
+    "text": "le dégât, le dommage",
+    "source": "dd4f18cb"
+  },
+  "word/der Schaden/exampleTranslation": {
+    "text": "La valise est abîmée.",
+    "source": "e596ace4"
+  },
+  "word/sich beschweren/meaning": {
+    "text": "se plaindre",
+    "source": "739c262b"
+  },
+  "word/sich beschweren/exampleTranslation": {
+    "text": "Je me plains de la chambre auprès de l’hôtel.",
+    "source": "30276afb"
+  },
+  "word/die Entschädigung/meaning": {
+    "text": "l’indemnisation",
+    "source": "e763b6d0"
+  },
+  "word/die Entschädigung/exampleTranslation": {
+    "text": "Pour le retard, vous recevez une indemnisation.",
+    "source": "b8db0600"
+  },
+  "word/das Pech/meaning": {
+    "text": "la malchance",
+    "source": "620a30d3"
+  },
+  "word/das Pech/exampleTranslation": {
+    "text": "Pas de chance ! Le bus vient de partir.",
+    "source": "3d74c2d7"
+  },
+  "word/ärgerlich/meaning": {
+    "text": "agaçant, énervant",
+    "source": "f07d72ca"
+  },
+  "word/ärgerlich/exampleTranslation": {
+    "text": "Le retard est très agaçant.",
+    "source": "df9fc367"
+  },
+  "word/erstatten/meaning": {
+    "text": "rembourser",
+    "source": "9a9a32ef"
+  },
+  "word/erstatten/exampleTranslation": {
+    "text": "La compagnie de chemin de fer vous rembourse le prix.",
+    "source": "b8a1e21d"
+  },
+  "word/die Reiseversicherung/meaning": {
+    "text": "l’assurance voyage",
+    "source": "23c44e5c"
+  },
+  "word/die Reiseversicherung/exampleTranslation": {
+    "text": "Heureusement, j’avais une assurance voyage.",
+    "source": "676bbcb1"
+  },
+  "word/stornieren/meaning": {
+    "text": "annuler (une réservation)",
+    "source": "a4924759"
+  },
+  "word/stornieren/exampleTranslation": {
+    "text": "Je voudrais annuler ma réservation.",
+    "source": "d899484e"
+  },
+  "word/der Anschluss/meaning": {
+    "text": "la correspondance (train, avion)",
+    "source": "0bf326f1"
+  },
+  "word/der Anschluss/exampleTranslation": {
+    "text": "À cause du retard, j’ai raté ma correspondance.",
+    "source": "b4d71474"
+  },
+  "word/der Zoll/meaning": {
+    "text": "la douane",
+    "source": "fcd39c01"
+  },
+  "word/der Zoll/exampleTranslation": {
+    "text": "À la douane, nous devons ouvrir la valise.",
+    "source": "084d2463"
+  },
+  "word/die Handtasche/meaning": {
+    "text": "le sac à main",
+    "source": "34adddc5"
+  },
+  "word/die Handtasche/exampleTranslation": {
+    "text": "Mon passeport était dans mon sac à main.",
+    "source": "25625dc7"
+  },
+  "word/der Ersatz/meaning": {
+    "text": "le remplacement",
+    "source": "61de97ae"
+  },
+  "word/der Ersatz/exampleTranslation": {
+    "text": "Un bus circule en remplacement.",
+    "source": "fa0dd6d7"
   }
 }

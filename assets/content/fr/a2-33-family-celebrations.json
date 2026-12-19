@@ -2,5 +2,437 @@
   "a2-33-family-celebrations/title": {
     "text": "Les fêtes de famille : les deux compléments",
     "source": "4e09a9e1"
+  },
+  "a2-33-family-celebrations/sections/0/title": {
+    "text": "La personne et la chose",
+    "source": "d1fcc8bd"
+  },
+  "a2-33-family-celebrations/sections/0/body": {
+    "text": "Avec geben, schenken, schicken, zeigen, bringen et überreichen, il y a deux compléments : la personne au datif (à qui ?) et la chose à l’accusatif (quoi ?) :\n[[Wir schenken dem Brautpaar einen Gutschein.]]",
+    "source": "0c119d1b"
+  },
+  "a2-33-family-celebrations/sections/1/title": {
+    "text": "L’ordre des mots",
+    "source": "b810cd69"
+  },
+  "a2-33-family-celebrations/sections/1/body": {
+    "text": "La règle dépend du type des deux compléments :",
+    "source": "6698522a"
+  },
+  "a2-33-family-celebrations/sections/1/phrases/0/translation": {
+    "text": "deux noms : le datif avant l’accusatif",
+    "source": "10fec584"
+  },
+  "a2-33-family-celebrations/sections/1/phrases/1/translation": {
+    "text": "un pronom et un nom : le pronom en premier",
+    "source": "36d66438"
+  },
+  "a2-33-family-celebrations/sections/1/phrases/2/translation": {
+    "text": "un pronom et un nom : le pronom en premier",
+    "source": "36d66438"
+  },
+  "a2-33-family-celebrations/sections/1/phrases/3/translation": {
+    "text": "deux pronoms : l’accusatif avant le datif",
+    "source": "2f4cf334"
+  },
+  "a2-33-family-celebrations/sections/2/title": {
+    "text": "Rappel : les pronoms",
+    "source": "a95d3c29"
+  },
+  "a2-33-family-celebrations/sections/2/body": {
+    "text": "Akkusativ : ihn, sie, es, sie\nDativ : ihm, ihr, ihm, ihnen\n[[Zeig mir das Foto!]] → [[Zeig es mir!]]",
+    "source": "92ba1580"
+  },
+  "a2-33-family-celebrations/examples/0/translation": {
+    "text": "Les grands-parents offrent un ours en peluche au bébé.",
+    "source": "dc182f68"
+  },
+  "a2-33-family-celebrations/examples/1/translation": {
+    "text": "Je te montre les photos du mariage.",
+    "source": "3c5a0218"
+  },
+  "a2-33-family-celebrations/examples/2/translation": {
+    "text": "Le témoin apporte les alliances au marié.",
+    "source": "6533dc6b"
+  },
+  "a2-33-family-celebrations/examples/3/translation": {
+    "text": "Tu as l’invitation ? – Oui, Lisa me l’a envoyée.",
+    "source": "8d46908f"
+  },
+  "a2-33-family-celebrations/examples/4/translation": {
+    "text": "Nous la leur remettons après la cérémonie.",
+    "source": "a00993e3"
+  },
+  "a2-33-family-celebrations/exercises/0/explanation": {
+    "text": "La personne est au datif : [[das Brautpaar → dem Brautpaar]].",
+    "source": "a0d7c9ff"
+  },
+  "a2-33-family-celebrations/exercises/0/translation": {
+    "text": "Nous offrons une machine à café aux mariés.",
+    "source": "cd520fe9"
+  },
+  "a2-33-family-celebrations/exercises/1/explanation": {
+    "text": "Deux noms : le datif ([[meiner Schwester]]) avant l’accusatif.",
+    "source": "6426627f"
+  },
+  "a2-33-family-celebrations/exercises/1/prompt": {
+    "text": "Quel ordre est correct ?",
+    "source": "c0f8f288"
+  },
+  "a2-33-family-celebrations/exercises/2/explanation": {
+    "text": "Deux pronoms : l’accusatif ([[es]] pour [[das Foto]]) avant le datif ([[dir]]).",
+    "source": "22816d8d"
+  },
+  "a2-33-family-celebrations/exercises/2/translation": {
+    "text": "La photo ? Je te la montre demain.",
+    "source": "d7fab37b"
+  },
+  "a2-33-family-celebrations/exercises/3/explanation": {
+    "text": "Un pronom et un nom : le pronom [[ihm]] en premier.",
+    "source": "92c93ad6"
+  },
+  "a2-33-family-celebrations/exercises/3/translation": {
+    "text": "Nous lui offrons un bon d’achat.",
+    "source": "a26ba9a9"
+  },
+  "a2-33-family-celebrations/exercises/4/explanation": {
+    "text": "[[der Ring]] à l’accusatif : [[ihn]], avant [[ihr]].",
+    "source": "56980374"
+  },
+  "a2-33-family-celebrations/exercises/4/prompt": {
+    "text": "Complète : [[Der Ring? Er hat ___ ihr bei der Verlobung gegeben.]]",
+    "source": "5c736cd5"
+  },
+  "a2-33-family-celebrations/quiz/0/translation": {
+    "text": "Le photographe envoie les photos aux invités.",
+    "source": "065446e7"
+  },
+  "a2-33-family-celebrations/quiz/1/translation": {
+    "text": "J’apporte un morceau de gâteau à ma grand-mère.",
+    "source": "544bb4ee"
+  },
+  "a2-33-family-celebrations/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-33-family-celebrations/quiz/3/translation": {
+    "text": "L’invitation ? Je vous l’envoie aujourd’hui.",
+    "source": "86b609fc"
+  },
+  "a2-33-family-celebrations/quiz/4/translation": {
+    "text": "Je te le rends demain.",
+    "source": "86d212f9"
+  },
+  "a2-33-family-celebrations/support/0/explanation": {
+    "text": "Le pluriel au datif : [[den Gästen]].",
+    "source": "dcf78a64"
+  },
+  "a2-33-family-celebrations/support/0/translation": {
+    "text": "Elle montre la robe de mariée aux invités.",
+    "source": "b8a534b8"
+  },
+  "a2-33-family-celebrations/support/1/explanation": {
+    "text": "La personne qui reçoit le cadeau est au datif.",
+    "source": "e3173070"
+  },
+  "a2-33-family-celebrations/support/1/prompt": {
+    "text": "Dans [[Ich schenke dem Kind einen Ball.]], qu’est-ce qui est au datif ?",
+    "source": "f0c26ddb"
+  },
+  "a2-33-family-celebrations/support/2/explanation": {
+    "text": "[[der Bräutigam]] au datif : [[dem]].",
+    "source": "c2f207ed"
+  },
+  "a2-33-family-celebrations/support/2/translation": {
+    "text": "Nous remettons les alliances au marié.",
+    "source": "10c507cc"
+  },
+  "a2-33-family-celebrations/support/3/explanation": {
+    "text": "Le féminin au datif : [[meiner]].",
+    "source": "205114a0"
+  },
+  "a2-33-family-celebrations/support/3/prompt": {
+    "text": "Complète : [[Ich schicke ___ Schwiegermutter eine Karte.]] (meine)",
+    "source": "6af45405"
+  },
+  "a2-33-family-celebrations/support/4/explanation": {
+    "text": "Deux noms : le datif [[dem Enkel]] avant l’accusatif.",
+    "source": "d0967979"
+  },
+  "a2-33-family-celebrations/support/4/translation": {
+    "text": "Papi donne un cadeau à son petit-fils.",
+    "source": "9c3d097a"
+  },
+  "a2-33-family-celebrations/support/5/explanation": {
+    "text": "La chose est à l’accusatif : [[eine Reise]].",
+    "source": "0e98eefe"
+  },
+  "a2-33-family-celebrations/support/5/translation": {
+    "text": "Nous offrons un voyage à nos parents.",
+    "source": "e5712781"
+  },
+  "a2-33-family-celebrations/support/6/explanation": {
+    "text": "La personne est au datif, au féminin : [[ihrer Freundin]].",
+    "source": "f3913e8c"
+  },
+  "a2-33-family-celebrations/support/6/prompt": {
+    "text": "Complète : [[Die Braut zeigt ___ Freundin den Ring.]]",
+    "source": "8be74bd5"
+  },
+  "a2-33-family-celebrations/support/7/explanation": {
+    "text": "Deux pronoms : l’accusatif ([[ihn]]) avant le datif.",
+    "source": "df99005a"
+  },
+  "a2-33-family-celebrations/support/7/translation": {
+    "text": "Le gâteau est pour mamie. Je le lui apporte.",
+    "source": "9afe77ce"
+  },
+  "a2-33-family-celebrations/support/8/prompt": {
+    "text": "Quel est l’ordre avec deux pronoms ?",
+    "source": "7a0b4628"
+  },
+  "a2-33-family-celebrations/support/8/answer": {
+    "text": "l’accusatif avant le datif",
+    "source": "18c179b0"
+  },
+  "a2-33-family-celebrations/support/8/distractors/0": {
+    "text": "le datif avant l’accusatif",
+    "source": "57f717de"
+  },
+  "a2-33-family-celebrations/support/8/distractors/1": {
+    "text": "l’ordre n’est pas important",
+    "source": "aa0cd004"
+  },
+  "a2-33-family-celebrations/support/9/explanation": {
+    "text": "Le pronom de la personne est au datif : [[ihm]], avant le nom.",
+    "source": "430612e5"
+  },
+  "a2-33-family-celebrations/support/9/translation": {
+    "text": "Je lui offre une montre.",
+    "source": "49e61224"
+  },
+  "a2-33-family-celebrations/support/10/explanation": {
+    "text": "[[die Fotos]] à l’accusatif : [[sie]], avant [[euch]].",
+    "source": "88ebd914"
+  },
+  "a2-33-family-celebrations/support/10/prompt": {
+    "text": "Complète : [[Die Fotos? Ich schicke ___ euch morgen.]]",
+    "source": "0ee8e7e1"
+  },
+  "a2-33-family-celebrations/support/11/explanation": {
+    "text": "[[es]] (Akkusativ) avant [[ihnen]] (Dativ).",
+    "source": "c63f617e"
+  },
+  "a2-33-family-celebrations/support/11/translation": {
+    "text": "Nous le leur donnons après la fête.",
+    "source": "f266cc4b"
+  },
+  "a2-33-family-celebrations/support/12/explanation": {
+    "text": "La personne est au datif : [[mir]].",
+    "source": "fd07c69b"
+  },
+  "a2-33-family-celebrations/support/12/translation": {
+    "text": "Montre-moi la vidéo, s’il te plaît !",
+    "source": "f10238dc"
+  },
+  "a2-33-family-celebrations/support/13/explanation": {
+    "text": "Un pronom et un nom : le pronom [[ihn]] en premier.",
+    "source": "92d84987"
+  },
+  "a2-33-family-celebrations/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-33-family-celebrations/support/14/explanation": {
+    "text": "[[das Brautkleid]] à l’accusatif : [[es]].",
+    "source": "03bb243a"
+  },
+  "a2-33-family-celebrations/support/14/translation": {
+    "text": "La robe de mariée ? C’est sa mère qui la lui a offerte.",
+    "source": "a084a487"
+  },
+  "word/die Geburt/meaning": {
+    "text": "la naissance",
+    "source": "57c9531e"
+  },
+  "word/die Geburt/exampleTranslation": {
+    "text": "Toutes nos félicitations pour la naissance de votre fille !",
+    "source": "0261af32"
+  },
+  "word/die Verlobung/meaning": {
+    "text": "les fiançailles",
+    "source": "fd324320"
+  },
+  "word/die Verlobung/exampleTranslation": {
+    "text": "Nous fêtons les fiançailles en petit comité.",
+    "source": "427a4260"
+  },
+  "word/sich verloben/meaning": {
+    "text": "se fiancer",
+    "source": "c18b670a"
+  },
+  "word/sich verloben/exampleTranslation": {
+    "text": "Mon frère s’est fiancé avec Sara.",
+    "source": "559554e2"
+  },
+  "word/das Brautpaar/meaning": {
+    "text": "les mariés",
+    "source": "7248774f"
+  },
+  "word/das Brautpaar/exampleTranslation": {
+    "text": "Les mariés dansent en premier.",
+    "source": "38df6d27"
+  },
+  "word/die Braut/meaning": {
+    "text": "la mariée",
+    "source": "63c4d825"
+  },
+  "word/die Braut/exampleTranslation": {
+    "text": "La mariée est magnifique.",
+    "source": "e78d4b9b"
+  },
+  "word/der Bräutigam/meaning": {
+    "text": "le marié",
+    "source": "3d6bc01f"
+  },
+  "word/der Bräutigam/exampleTranslation": {
+    "text": "Le marié est très nerveux.",
+    "source": "40057d9b"
+  },
+  "word/das Jubiläum/meaning": {
+    "text": "l’anniversaire (d’une entreprise…)",
+    "source": "9bf5fd47"
+  },
+  "word/das Jubiläum/exampleTranslation": {
+    "text": "L’entreprise fête ses 50 ans.",
+    "source": "06d3dacf"
+  },
+  "word/der Hochzeitstag/meaning": {
+    "text": "l’anniversaire de mariage",
+    "source": "9dca67ba"
+  },
+  "word/der Hochzeitstag/exampleTranslation": {
+    "text": "Aujourd’hui, c’est notre dixième anniversaire de mariage.",
+    "source": "6b6bc2e2"
+  },
+  "word/die Verwandten/meaning": {
+    "text": "les membres de la famille",
+    "source": "fd56dc99"
+  },
+  "word/die Verwandten/exampleTranslation": {
+    "text": "Toute la famille vient au mariage.",
+    "source": "2d6baba9"
+  },
+  "word/der Schwiegervater/meaning": {
+    "text": "le beau-père (père du conjoint)",
+    "source": "60379f57"
+  },
+  "word/der Schwiegervater/exampleTranslation": {
+    "text": "Mon beau-père cuisine très bien.",
+    "source": "2df2df94"
+  },
+  "word/die Schwiegermutter/meaning": {
+    "text": "la belle-mère (mère du conjoint)",
+    "source": "92f32ab8"
+  },
+  "word/die Schwiegermutter/exampleTranslation": {
+    "text": "Ma belle-mère nous rend visite dimanche.",
+    "source": "9d9ff2af"
+  },
+  "word/der Schwager/meaning": {
+    "text": "le beau-frère",
+    "source": "370bc0d1"
+  },
+  "word/der Schwager/exampleTranslation": {
+    "text": "Mon beau-frère habite à Graz.",
+    "source": "e7aa35f3"
+  },
+  "word/die Schwägerin/meaning": {
+    "text": "la belle-sœur",
+    "source": "7fab661e"
+  },
+  "word/die Schwägerin/exampleTranslation": {
+    "text": "Ma belle-sœur aide à faire la cuisine.",
+    "source": "d77b7d5e"
+  },
+  "word/die Gästeliste/meaning": {
+    "text": "la liste des invités",
+    "source": "30a57c5e"
+  },
+  "word/die Gästeliste/exampleTranslation": {
+    "text": "Il y a 120 noms sur la liste des invités.",
+    "source": "f9c9cf08"
+  },
+  "word/der Saal/meaning": {
+    "text": "la salle (de fête)",
+    "source": "1bb65a43"
+  },
+  "word/der Saal/exampleTranslation": {
+    "text": "Nous avons loué une grande salle.",
+    "source": "37235fb0"
+  },
+  "word/das Buffet/meaning": {
+    "text": "le buffet",
+    "source": "4d112d45"
+  },
+  "word/das Buffet/exampleTranslation": {
+    "text": "Le buffet est ouvert !",
+    "source": "40f95cae"
+  },
+  "word/das Brautkleid/meaning": {
+    "text": "la robe de mariée",
+    "source": "d7223e3e"
+  },
+  "word/das Brautkleid/exampleTranslation": {
+    "text": "La robe de mariée était un cadeau de sa mère.",
+    "source": "52b4753a"
+  },
+  "word/der Fotograf/meaning": {
+    "text": "le photographe",
+    "source": "393e73cc"
+  },
+  "word/der Fotograf/exampleTranslation": {
+    "text": "Le photographe prend une photo de toute la famille.",
+    "source": "de82c6ca"
+  },
+  "word/die Rede/meaning": {
+    "text": "le discours",
+    "source": "92489ba2"
+  },
+  "word/die Rede/exampleTranslation": {
+    "text": "Le père de la mariée fait un discours.",
+    "source": "eeb25301"
+  },
+  "word/anstoßen/meaning": {
+    "text": "trinquer",
+    "source": "9dc945d9"
+  },
+  "word/anstoßen/exampleTranslation": {
+    "text": "Trinquons aux mariés !",
+    "source": "aee08d66"
+  },
+  "word/die Zeremonie/meaning": {
+    "text": "la cérémonie",
+    "source": "d6a41076"
+  },
+  "word/die Zeremonie/exampleTranslation": {
+    "text": "La cérémonie commence à quatorze heures.",
+    "source": "edc66a93"
+  },
+  "word/der Trauzeuge/meaning": {
+    "text": "le témoin (de mariage)",
+    "source": "6d19436a"
+  },
+  "word/der Trauzeuge/exampleTranslation": {
+    "text": "Mon meilleur ami est mon témoin.",
+    "source": "3f0a64f7"
+  },
+  "word/überreichen/meaning": {
+    "text": "remettre (officiellement)",
+    "source": "4384319b"
+  },
+  "word/überreichen/exampleTranslation": {
+    "text": "Nous remettons le cadeau aux mariés.",
+    "source": "f8ed9ffd"
   }
 }

@@ -2,5 +2,417 @@
   "a2-27-workplace/title": {
     "text": "Au travail : zu + infinitif",
     "source": "6caed1fd"
+  },
+  "a2-27-workplace/sections/0/title": {
+    "text": "zu + infinitif à la fin",
+    "source": "9fd4e1a0"
+  },
+  "a2-27-workplace/sections/0/body": {
+    "text": "Après certains verbes et certaines expressions, on met une virgule, puis [[zu]] + l’infinitif à la fin de la phrase :\n[[Ich versuche, pünktlich zu sein.]] (j’essaie d’être à l’heure)",
+    "source": "5e0c0451"
+  },
+  "a2-27-workplace/sections/0/phrases/0/translation": {
+    "text": "essayer de",
+    "source": "d9a6b4e2"
+  },
+  "a2-27-workplace/sections/0/phrases/1/translation": {
+    "text": "oublier de",
+    "source": "c90c9448"
+  },
+  "a2-27-workplace/sections/0/phrases/2/translation": {
+    "text": "commencer à / arrêter de",
+    "source": "07bfff8e"
+  },
+  "a2-27-workplace/sections/0/phrases/3/translation": {
+    "text": "avoir l’intention de",
+    "source": "24f5bf63"
+  },
+  "a2-27-workplace/sections/0/phrases/4/translation": {
+    "text": "avoir envie / le temps de",
+    "source": "4ad8c2a1"
+  },
+  "a2-27-workplace/sections/0/phrases/5/translation": {
+    "text": "il est important / difficile de",
+    "source": "28a2ed8d"
+  },
+  "a2-27-workplace/sections/1/title": {
+    "text": "Avec un verbe à particule",
+    "source": "32878ee9"
+  },
+  "a2-27-workplace/sections/1/body": {
+    "text": "[[zu]] se place entre la particule et le verbe, et on écrit tout en un seul mot :\n[[anrufen → anzurufen]] : [[Vergiss nicht, die Kollegen anzurufen.]]\n[[vorbereiten → vorzubereiten]].",
+    "source": "d1da44d6"
+  },
+  "a2-27-workplace/sections/2/title": {
+    "text": "Pas de zu après les verbes de modalité",
+    "source": "321ebdef"
+  },
+  "a2-27-workplace/sections/2/body": {
+    "text": "Après können, müssen, wollen, dürfen, sollen et möchten, on n’utilise pas [[zu]] :\n[[Ich muss arbeiten.]] mais [[Ich habe keine Lust zu arbeiten.]]",
+    "source": "3350fc45"
+  },
+  "a2-27-workplace/examples/0/translation": {
+    "text": "J’ai oublié d’envoyer l’e-mail.",
+    "source": "74b9ecde"
+  },
+  "a2-27-workplace/examples/1/translation": {
+    "text": "Il est important de respecter le délai.",
+    "source": "413c47d8"
+  },
+  "a2-27-workplace/examples/2/translation": {
+    "text": "Nous avons l’intention de finir le projet en mai.",
+    "source": "9300274a"
+  },
+  "a2-27-workplace/examples/3/translation": {
+    "text": "Tu as le temps de m’aider un instant ?",
+    "source": "52b10306"
+  },
+  "a2-27-workplace/examples/4/translation": {
+    "text": "Il a commencé à apprendre l’anglais.",
+    "source": "49036e76"
+  },
+  "a2-27-workplace/exercises/0/explanation": {
+    "text": "Après [[versuchen]] : [[zu]] + infinitif.",
+    "source": "660144c3"
+  },
+  "a2-27-workplace/exercises/0/translation": {
+    "text": "J’essaie de partir plus tôt aujourd’hui.",
+    "source": "77be5738"
+  },
+  "a2-27-workplace/exercises/1/explanation": {
+    "text": "Avec un verbe à particule : [[anzurufen]], en un seul mot.",
+    "source": "b8e84866"
+  },
+  "a2-27-workplace/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-27-workplace/exercises/2/explanation": {
+    "text": "Après [[müssen]], pas de [[zu]].",
+    "source": "f97899e7"
+  },
+  "a2-27-workplace/exercises/2/translation": {
+    "text": "Aujourd’hui, je dois travailler longtemps.",
+    "source": "fa1b8828"
+  },
+  "a2-27-workplace/exercises/3/translation": {
+    "text": "Il est important d’être à l’heure.",
+    "source": "a5a543b4"
+  },
+  "a2-27-workplace/exercises/4/prompt": {
+    "text": "Complète : [[Ich habe vor, das Meeting ___.]] (vorbereiten)",
+    "source": "0ea1f840"
+  },
+  "a2-27-workplace/quiz/0/translation": {
+    "text": "Tu as envie d’aller au cinéma avec nous ?",
+    "source": "e739499f"
+  },
+  "a2-27-workplace/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-27-workplace/quiz/2/translation": {
+    "text": "Il a oublié de fermer la porte.",
+    "source": "1a22efdc"
+  },
+  "a2-27-workplace/quiz/3/translation": {
+    "text": "Nous pouvons travailler ensemble demain.",
+    "source": "2b9a334f"
+  },
+  "a2-27-workplace/quiz/4/translation": {
+    "text": "J’essaie de faire plus de sport.",
+    "source": "2ef387bf"
+  },
+  "a2-27-workplace/support/0/translation": {
+    "text": "Il est difficile de trouver un appartement.",
+    "source": "4d060231"
+  },
+  "a2-27-workplace/support/1/prompt": {
+    "text": "Où se place [[zu]] + l’infinitif ?",
+    "source": "ab2cafa1"
+  },
+  "a2-27-workplace/support/1/answer": {
+    "text": "à la fin de la phrase, après la virgule",
+    "source": "6a65c4ad"
+  },
+  "a2-27-workplace/support/1/distractors/0": {
+    "text": "juste après le premier verbe",
+    "source": "17b94a8b"
+  },
+  "a2-27-workplace/support/1/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "a2-27-workplace/support/2/explanation": {
+    "text": "Après [[zu]], l’infinitif : [[zu rauchen]].",
+    "source": "940515ce"
+  },
+  "a2-27-workplace/support/2/translation": {
+    "text": "Elle a arrêté de fumer des cigarettes.",
+    "source": "816231cb"
+  },
+  "a2-27-workplace/support/3/prompt": {
+    "text": "Complète : [[Ich habe keine Lust, heute ___ kochen.]]",
+    "source": "6e06f827"
+  },
+  "a2-27-workplace/support/4/translation": {
+    "text": "Nous commençons à planifier le projet.",
+    "source": "ddd79c6e"
+  },
+  "a2-27-workplace/support/5/translation": {
+    "text": "N’oublie pas d’acheter du pain !",
+    "source": "8e4d06f2"
+  },
+  "a2-27-workplace/support/6/explanation": {
+    "text": "[[einhalten]] est séparable : [[einzuhalten]].",
+    "source": "6f3dc9bb"
+  },
+  "a2-27-workplace/support/6/prompt": {
+    "text": "Complète : [[Ich versuche, ___]]",
+    "source": "eff13b53"
+  },
+  "a2-27-workplace/support/7/translation": {
+    "text": "J’ai l’intention de me lever tôt demain.",
+    "source": "8d0274a2"
+  },
+  "a2-27-workplace/support/8/explanation": {
+    "text": "[[Ich muss gehen.]], sans [[zu]].",
+    "source": "d3736c7d"
+  },
+  "a2-27-workplace/support/8/prompt": {
+    "text": "Après quels verbes n’utilise-t-on pas [[zu]] ?",
+    "source": "b7f74ba5"
+  },
+  "a2-27-workplace/support/8/answer": {
+    "text": "après [[müssen]] et [[können]]",
+    "source": "86d524f2"
+  },
+  "a2-27-workplace/support/8/distractors/0": {
+    "text": "après [[versuchen]]",
+    "source": "74fbe7a6"
+  },
+  "a2-27-workplace/support/8/distractors/1": {
+    "text": "après [[vergessen]]",
+    "source": "61d67117"
+  },
+  "a2-27-workplace/support/9/explanation": {
+    "text": "Après [[sollen]], pas de [[zu]].",
+    "source": "8ea25825"
+  },
+  "a2-27-workplace/support/9/translation": {
+    "text": "Tu dois appeler la collègue.",
+    "source": "8f881393"
+  },
+  "a2-27-workplace/support/10/prompt": {
+    "text": "Complète : [[Es ist wichtig, früh ___.]] (anfangen)",
+    "source": "6d66de39"
+  },
+  "a2-27-workplace/support/11/explanation": {
+    "text": "Après [[möchte]], l’infinitif sans [[zu]].",
+    "source": "e1700941"
+  },
+  "a2-27-workplace/support/11/translation": {
+    "text": "Aujourd’hui, je voudrais rentrer plus tôt à la maison.",
+    "source": "766ebb7c"
+  },
+  "a2-27-workplace/support/12/translation": {
+    "text": "Tu as le temps de venir me chercher à la gare ?",
+    "source": "925dbf70"
+  },
+  "a2-27-workplace/support/13/explanation": {
+    "text": "Après [[müssen]], pas de [[zu]].",
+    "source": "f97899e7"
+  },
+  "a2-27-workplace/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-27-workplace/support/14/translation": {
+    "text": "Il a oublié d’allumer l’imprimante.",
+    "source": "b1a2c9ae"
+  },
+  "word/der Arbeitsplatz/meaning": {
+    "text": "le poste de travail",
+    "source": "f2de2d53"
+  },
+  "word/der Arbeitsplatz/exampleTranslation": {
+    "text": "Mon poste de travail est juste à côté de la fenêtre.",
+    "source": "8587df6a"
+  },
+  "word/der Mitarbeiter/meaning": {
+    "text": "l’employé",
+    "source": "ef45a10e"
+  },
+  "word/der Mitarbeiter/exampleTranslation": {
+    "text": "L’entreprise a 200 employés.",
+    "source": "07614f68"
+  },
+  "word/die Mitarbeiterin/meaning": {
+    "text": "l’employée",
+    "source": "c35a6f11"
+  },
+  "word/die Mitarbeiterin/exampleTranslation": {
+    "text": "La nouvelle employée s’appelle madame Yilmaz.",
+    "source": "04d67a3b"
+  },
+  "word/das Team/meaning": {
+    "text": "l’équipe",
+    "source": "83d7d990"
+  },
+  "word/das Team/exampleTranslation": {
+    "text": "Notre équipe compte six personnes.",
+    "source": "53c00cd3"
+  },
+  "word/das Projekt/meaning": {
+    "text": "le projet",
+    "source": "6f15881a"
+  },
+  "word/das Projekt/exampleTranslation": {
+    "text": "Le projet doit être fini en mai.",
+    "source": "c2d43774"
+  },
+  "word/das Meeting/meaning": {
+    "text": "la réunion",
+    "source": "1875ed86"
+  },
+  "word/das Meeting/exampleTranslation": {
+    "text": "La réunion commence à dix heures.",
+    "source": "62533c8e"
+  },
+  "word/die Präsentation/meaning": {
+    "text": "la présentation",
+    "source": "58718983"
+  },
+  "word/die Präsentation/exampleTranslation": {
+    "text": "Je prépare une présentation.",
+    "source": "a24201d0"
+  },
+  "word/präsentieren/meaning": {
+    "text": "présenter",
+    "source": "5cde2ad6"
+  },
+  "word/präsentieren/exampleTranslation": {
+    "text": "Demain, je présente nos résultats.",
+    "source": "1146eadc"
+  },
+  "word/der Auftrag/meaning": {
+    "text": "la commande, la mission",
+    "source": "4d8cab8d"
+  },
+  "word/der Auftrag/exampleTranslation": {
+    "text": "Nous avons reçu une grosse commande.",
+    "source": "9ecb3835"
+  },
+  "word/die Verantwortung/meaning": {
+    "text": "la responsabilité",
+    "source": "66cd9c9a"
+  },
+  "word/die Verantwortung/exampleTranslation": {
+    "text": "Elle a beaucoup de responsabilités dans l’équipe.",
+    "source": "d5a19e47"
+  },
+  "word/verantwortlich/meaning": {
+    "text": "responsable",
+    "source": "bcf69bee"
+  },
+  "word/verantwortlich/exampleTranslation": {
+    "text": "Qui est responsable du projet ?",
+    "source": "b6f5cec5"
+  },
+  "word/die Pflicht/meaning": {
+    "text": "l’obligation, le devoir",
+    "source": "b634c8e5"
+  },
+  "word/die Pflicht/exampleTranslation": {
+    "text": "Ici, la ponctualité est une obligation.",
+    "source": "ec086cff"
+  },
+  "word/organisieren/meaning": {
+    "text": "organiser",
+    "source": "7f7168c5"
+  },
+  "word/organisieren/exampleTranslation": {
+    "text": "J’organise la fête de Noël.",
+    "source": "e28c95c5"
+  },
+  "word/planen/meaning": {
+    "text": "planifier",
+    "source": "95e1c966"
+  },
+  "word/planen/exampleTranslation": {
+    "text": "Nous planifions le prochain projet.",
+    "source": "f7d03d8c"
+  },
+  "word/die Dienstreise/meaning": {
+    "text": "le voyage d’affaires",
+    "source": "dcd68641"
+  },
+  "word/die Dienstreise/exampleTranslation": {
+    "text": "La semaine prochaine, je suis en voyage d’affaires à Munich.",
+    "source": "9a06717e"
+  },
+  "word/die Zusammenarbeit/meaning": {
+    "text": "la collaboration",
+    "source": "a4de02af"
+  },
+  "word/die Zusammenarbeit/exampleTranslation": {
+    "text": "Merci beaucoup pour la bonne collaboration !",
+    "source": "511743a5"
+  },
+  "word/zusammenarbeiten/meaning": {
+    "text": "travailler ensemble",
+    "source": "27fe9af4"
+  },
+  "word/zusammenarbeiten/exampleTranslation": {
+    "text": "Nous aimons travailler ensemble.",
+    "source": "2d60df44"
+  },
+  "word/versuchen/meaning": {
+    "text": "essayer",
+    "source": "96885378"
+  },
+  "word/versuchen/exampleTranslation": {
+    "text": "J’essaie d’être à l’heure.",
+    "source": "965d4a6d"
+  },
+  "word/die Mittagspause/meaning": {
+    "text": "la pause de midi",
+    "source": "e1ca54b2"
+  },
+  "word/die Mittagspause/exampleTranslation": {
+    "text": "Pendant la pause de midi, nous allons à la cantine.",
+    "source": "a0028564"
+  },
+  "word/die Frist/meaning": {
+    "text": "le délai",
+    "source": "78c580d4"
+  },
+  "word/die Frist/exampleTranslation": {
+    "text": "Le délai se termine vendredi.",
+    "source": "ca1ae0ad"
+  },
+  "word/der Erfolg/meaning": {
+    "text": "le succès",
+    "source": "d1faa37c"
+  },
+  "word/der Erfolg/exampleTranslation": {
+    "text": "Le projet a été un grand succès.",
+    "source": "ac330cd7"
+  },
+  "word/erfolgreich/meaning": {
+    "text": "réussi, couronné de succès",
+    "source": "f39fc6e4"
+  },
+  "word/erfolgreich/exampleTranslation": {
+    "text": "La présentation était très réussie.",
+    "source": "05c56fd1"
+  },
+  "word/der Betrieb/meaning": {
+    "text": "l’entreprise, l’établissement",
+    "source": "a3d905a2"
+  },
+  "word/der Betrieb/exampleTranslation": {
+    "text": "Il travaille dans une petite entreprise.",
+    "source": "7f9e128a"
   }
 }

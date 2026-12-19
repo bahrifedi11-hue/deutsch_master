@@ -2,5 +2,425 @@
   "a2-25-hospital/title": {
     "text": "À l’hôpital : le datif et le corps",
     "source": "61a3b167"
+  },
+  "a2-25-hospital/sections/0/title": {
+    "text": "Le pronom au datif avec une partie du corps",
+    "source": "de4e776a"
+  },
+  "a2-25-hospital/sections/0/body": {
+    "text": "En allemand, on ne dit pas en général « mon bras ». Comme en français (« je me suis cassé le bras »), on utilise le pronom réfléchi au datif et l’article :\n[[Ich habe mir den Arm gebrochen.]] (je me suis cassé le bras)\n[[Er hat sich am Knie verletzt.]] (il s’est blessé au genou)",
+    "source": "bf8cabc1"
+  },
+  "a2-25-hospital/sections/1/title": {
+    "text": "wehtun avec le datif",
+    "source": "f0d3a725"
+  },
+  "a2-25-hospital/sections/1/body": {
+    "text": "La personne qui a mal est au datif, et la partie du corps est le sujet :",
+    "source": "e1747948"
+  },
+  "a2-25-hospital/sections/1/phrases/0/translation": {
+    "text": "J’ai mal au dos.",
+    "source": "a0ad8fa3"
+  },
+  "a2-25-hospital/sections/1/phrases/1/translation": {
+    "text": "J’ai mal aux pieds. (pluriel : [[tun]])",
+    "source": "7be5de17"
+  },
+  "a2-25-hospital/sections/1/phrases/2/translation": {
+    "text": "Ça vous fait mal ?",
+    "source": "267c3bbc"
+  },
+  "a2-25-hospital/sections/1/phrases/3/translation": {
+    "text": "L’enfant a mal au ventre.",
+    "source": "5690eb45"
+  },
+  "a2-25-hospital/sections/2/title": {
+    "text": "La douleur au passé",
+    "source": "7b83ee32"
+  },
+  "a2-25-hospital/sections/2/body": {
+    "text": "[[wehtun]] est un verbe à particule séparable. Au parfait : [[wehgetan]], avec [[haben]] :\n[[Mir hat der Bauch wehgetan.]]\n[[Hat dir der Kopf wehgetan?]]",
+    "source": "d0024b11"
+  },
+  "a2-25-hospital/examples/0/translation": {
+    "text": "Je me suis cassé la jambe au football.",
+    "source": "fb79f504"
+  },
+  "a2-25-hospital/examples/1/translation": {
+    "text": "J’ai mal à la gorge depuis hier.",
+    "source": "4c22392a"
+  },
+  "a2-25-hospital/examples/2/translation": {
+    "text": "Elle s’est coupée au doigt.",
+    "source": "d9dfff4f"
+  },
+  "a2-25-hospital/examples/3/translation": {
+    "text": "Où avez-vous mal ?",
+    "source": "e5551d15"
+  },
+  "a2-25-hospital/examples/4/translation": {
+    "text": "Après l’opération, j’ai eu mal au dos.",
+    "source": "21ad6528"
+  },
+  "a2-25-hospital/exercises/0/explanation": {
+    "text": "Avec une partie du corps, le pronom est au datif : [[mir]].",
+    "source": "e56b82de"
+  },
+  "a2-25-hospital/exercises/0/translation": {
+    "text": "Je me suis cassé le bras.",
+    "source": "71201481"
+  },
+  "a2-25-hospital/exercises/1/prompt": {
+    "text": "Complète : [[___ tut der Kopf weh.]] (moi)",
+    "source": "9bb72cc2"
+  },
+  "a2-25-hospital/exercises/2/explanation": {
+    "text": "Le sujet [[die Augen]] est au pluriel : [[tun]].",
+    "source": "c95d662a"
+  },
+  "a2-25-hospital/exercises/2/translation": {
+    "text": "J’ai mal aux yeux.",
+    "source": "66a8259f"
+  },
+  "a2-25-hospital/exercises/3/translation": {
+    "text": "Il s’est blessé au genou.",
+    "source": "fd9137df"
+  },
+  "a2-25-hospital/exercises/4/explanation": {
+    "text": "Le parfait de [[wehtun]] : [[wehgetan]].",
+    "source": "30fd0893"
+  },
+  "a2-25-hospital/exercises/4/prompt": {
+    "text": "Complète : [[Gestern hat mir der Bauch ___.]]",
+    "source": "087cf1df"
+  },
+  "a2-25-hospital/quiz/0/translation": {
+    "text": "Tu t’es blessé à la main ?",
+    "source": "5ddddf1d"
+  },
+  "a2-25-hospital/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-25-hospital/quiz/2/translation": {
+    "text": "Vous avez mal au dos, madame Klein ?",
+    "source": "ea427980"
+  },
+  "a2-25-hospital/quiz/3/translation": {
+    "text": "L’enfant a mal aux dents.",
+    "source": "5507f83f"
+  },
+  "a2-25-hospital/quiz/4/translation": {
+    "text": "J’ai eu mal à la tête.",
+    "source": "f1c967d2"
+  },
+  "a2-25-hospital/support/0/explanation": {
+    "text": "Avec [[er]], le pronom réfléchi est [[sich]].",
+    "source": "72e118ab"
+  },
+  "a2-25-hospital/support/0/translation": {
+    "text": "Il s’est cassé le pied.",
+    "source": "245b1139"
+  },
+  "a2-25-hospital/support/1/explanation": {
+    "text": "Le pronom est au datif, [[mir]], et la partie du corps prend l’article : [[den Arm]].",
+    "source": "ed7de672"
+  },
+  "a2-25-hospital/support/1/prompt": {
+    "text": "Comment dit-on « je me suis cassé le bras » en allemand ?",
+    "source": "085a3029"
+  },
+  "a2-25-hospital/support/2/translation": {
+    "text": "Nous nous sommes blessés en faisant du sport.",
+    "source": "c219a02c"
+  },
+  "a2-25-hospital/support/3/explanation": {
+    "text": "Avec une partie du corps : [[mir]].",
+    "source": "06fa928f"
+  },
+  "a2-25-hospital/support/3/prompt": {
+    "text": "Complète : [[Ich habe ___ in den Finger geschnitten.]]",
+    "source": "e11095e1"
+  },
+  "a2-25-hospital/support/4/explanation": {
+    "text": "[[sich wehtun]] : [[dir]] avec [[du]].",
+    "source": "501cc560"
+  },
+  "a2-25-hospital/support/4/translation": {
+    "text": "Tu t’es fait mal ?",
+    "source": "199bfd3d"
+  },
+  "a2-25-hospital/support/5/explanation": {
+    "text": "[[das Kind]] (il) : [[sich]].",
+    "source": "36993b32"
+  },
+  "a2-25-hospital/support/5/translation": {
+    "text": "L’enfant s’est blessé à la tête.",
+    "source": "8ee02b6c"
+  },
+  "a2-25-hospital/support/6/explanation": {
+    "text": "Avec un autre complément ([[das Knie]]) : [[dir]].",
+    "source": "d49c9dd1"
+  },
+  "a2-25-hospital/support/6/prompt": {
+    "text": "Complète : [[Du hast ___ das Knie verletzt.]]",
+    "source": "e2ce7126"
+  },
+  "a2-25-hospital/support/7/explanation": {
+    "text": "[[er]] au datif : [[ihm]].",
+    "source": "77179279"
+  },
+  "a2-25-hospital/support/7/translation": {
+    "text": "Il a mal à la gorge.",
+    "source": "1835a9b2"
+  },
+  "a2-25-hospital/support/8/explanation": {
+    "text": "[[Mir tun die Füße weh.]] mais [[Mir tut der Fuß weh.]]",
+    "source": "70a79739"
+  },
+  "a2-25-hospital/support/8/prompt": {
+    "text": "Quand dit-on [[tun]] et non [[tut]] avec [[weh]] ?",
+    "source": "1baddc15"
+  },
+  "a2-25-hospital/support/8/answer": {
+    "text": "quand la partie du corps est au pluriel",
+    "source": "73495180"
+  },
+  "a2-25-hospital/support/8/distractors/0": {
+    "text": "avec [[ich]]",
+    "source": "d068a464"
+  },
+  "a2-25-hospital/support/8/distractors/1": {
+    "text": "dans une question",
+    "source": "f620bed5"
+  },
+  "a2-25-hospital/support/9/explanation": {
+    "text": "[[das Ohr]] est au singulier : [[tut]].",
+    "source": "026c5de9"
+  },
+  "a2-25-hospital/support/9/translation": {
+    "text": "J’ai mal à l’oreille.",
+    "source": "53bc1c9d"
+  },
+  "a2-25-hospital/support/10/explanation": {
+    "text": "[[du]] au datif : [[dir]].",
+    "source": "ab30c474"
+  },
+  "a2-25-hospital/support/10/prompt": {
+    "text": "Complète : [[Wo tut es ___ weh?]] (toi, avec du)",
+    "source": "66d86ddd"
+  },
+  "a2-25-hospital/support/11/explanation": {
+    "text": "La personne est au datif : [[meiner Mutter]].",
+    "source": "ee681ba2"
+  },
+  "a2-25-hospital/support/11/translation": {
+    "text": "Ma mère a mal au dos.",
+    "source": "67558d09"
+  },
+  "a2-25-hospital/support/12/translation": {
+    "text": "Tu as eu longtemps mal au bras ?",
+    "source": "e532f6cc"
+  },
+  "a2-25-hospital/support/13/explanation": {
+    "text": "Avec [[haben]], et [[ge]] entre [[weh]] et [[tan]].",
+    "source": "03d0711b"
+  },
+  "a2-25-hospital/support/13/prompt": {
+    "text": "Quel est le parfait de [[wehtun]] ?",
+    "source": "04d65c4a"
+  },
+  "a2-25-hospital/support/14/explanation": {
+    "text": "Le sujet [[die Beine]] est au pluriel, et [[wehtun]] va avec [[haben]] : [[haben … wehgetan]].",
+    "source": "a4f5acf0"
+  },
+  "a2-25-hospital/support/14/translation": {
+    "text": "Après la randonnée, nous avons eu mal aux jambes.",
+    "source": "13ed6be4"
+  },
+  "word/die Notaufnahme/meaning": {
+    "text": "les urgences",
+    "source": "85f65593"
+  },
+  "word/die Notaufnahme/exampleTranslation": {
+    "text": "Nous avons dû aller aux urgences en pleine nuit.",
+    "source": "92f87f84"
+  },
+  "word/die Station/meaning": {
+    "text": "le service (d’un hôpital)",
+    "source": "128e7094"
+  },
+  "word/die Station/exampleTranslation": {
+    "text": "Ma grand-mère est au service 4.",
+    "source": "31fa8951"
+  },
+  "word/der Patient/meaning": {
+    "text": "le patient",
+    "source": "24467ec5"
+  },
+  "word/der Patient/exampleTranslation": {
+    "text": "Le patient attend le médecin.",
+    "source": "32281286"
+  },
+  "word/die Patientin/meaning": {
+    "text": "la patiente",
+    "source": "2a3c9b0a"
+  },
+  "word/die Patientin/exampleTranslation": {
+    "text": "La patiente a de fortes douleurs.",
+    "source": "b7c4dd6f"
+  },
+  "word/die Operation/meaning": {
+    "text": "l’opération",
+    "source": "28093e0e"
+  },
+  "word/die Operation/exampleTranslation": {
+    "text": "L’opération a duré deux heures.",
+    "source": "2b605574"
+  },
+  "word/operieren/meaning": {
+    "text": "opérer",
+    "source": "a7910b4b"
+  },
+  "word/operieren/exampleTranslation": {
+    "text": "Le médecin m’a opéré du genou.",
+    "source": "c4cb70a6"
+  },
+  "word/die Spritze/meaning": {
+    "text": "la piqûre",
+    "source": "0ac3aff9"
+  },
+  "word/die Spritze/exampleTranslation": {
+    "text": "L’infirmière me fait une piqûre.",
+    "source": "b8e9169e"
+  },
+  "word/der Verband/meaning": {
+    "text": "le bandage",
+    "source": "aef1bad6"
+  },
+  "word/der Verband/exampleTranslation": {
+    "text": "J’ai un bandage au bras.",
+    "source": "0d385a6a"
+  },
+  "word/die Wunde/meaning": {
+    "text": "la plaie",
+    "source": "1d58647d"
+  },
+  "word/die Wunde/exampleTranslation": {
+    "text": "La plaie doit rester propre.",
+    "source": "dd497311"
+  },
+  "word/die Salbe/meaning": {
+    "text": "la pommade",
+    "source": "e1095ec6"
+  },
+  "word/die Salbe/exampleTranslation": {
+    "text": "Cette pommade aide contre la douleur.",
+    "source": "ac70e43b"
+  },
+  "word/das Pflaster/meaning": {
+    "text": "le pansement (adhésif)",
+    "source": "b6831e8c"
+  },
+  "word/das Pflaster/exampleTranslation": {
+    "text": "Tu as un pansement pour moi ?",
+    "source": "1a219381"
+  },
+  "word/der Gips/meaning": {
+    "text": "le plâtre",
+    "source": "578a0600"
+  },
+  "word/der Gips/exampleTranslation": {
+    "text": "Il a porté un plâtre pendant six semaines.",
+    "source": "9f3b2e9d"
+  },
+  "word/gebrochen/meaning": {
+    "text": "cassé (un os)",
+    "source": "e3645ce0"
+  },
+  "word/gebrochen/exampleTranslation": {
+    "text": "La jambe est cassée.",
+    "source": "93506bde"
+  },
+  "word/bluten/meaning": {
+    "text": "saigner",
+    "source": "79790d61"
+  },
+  "word/bluten/exampleTranslation": {
+    "text": "Mon doigt saigne.",
+    "source": "2c978367"
+  },
+  "word/die Allergie/meaning": {
+    "text": "l’allergie",
+    "source": "d90a8ba3"
+  },
+  "word/die Allergie/exampleTranslation": {
+    "text": "J’ai une allergie aux noix.",
+    "source": "b11b263d"
+  },
+  "word/allergisch/meaning": {
+    "text": "allergique",
+    "source": "2a0658b8"
+  },
+  "word/allergisch/exampleTranslation": {
+    "text": "Êtes-vous allergique à quelque chose ?",
+    "source": "90b35e41"
+  },
+  "word/die Untersuchung/meaning": {
+    "text": "l’examen (médical)",
+    "source": "1cb38cf5"
+  },
+  "word/die Untersuchung/exampleTranslation": {
+    "text": "L’examen ne fait pas mal.",
+    "source": "b01eeb63"
+  },
+  "word/das Röntgenbild/meaning": {
+    "text": "la radio(graphie)",
+    "source": "23103a62"
+  },
+  "word/das Röntgenbild/exampleTranslation": {
+    "text": "On voit la fracture sur la radio.",
+    "source": "9d24424f"
+  },
+  "word/röntgen/meaning": {
+    "text": "radiographier",
+    "source": "51ea72d8"
+  },
+  "word/röntgen/exampleTranslation": {
+    "text": "Nous devons faire une radio de votre bras.",
+    "source": "605be302"
+  },
+  "word/die Besuchszeit/meaning": {
+    "text": "les heures de visite",
+    "source": "1edf22bf"
+  },
+  "word/die Besuchszeit/exampleTranslation": {
+    "text": "Les heures de visite sont de quatorze à dix-neuf heures.",
+    "source": "72fdda9d"
+  },
+  "word/entlassen/meaning": {
+    "text": "laisser sortir (de l’hôpital)",
+    "source": "407e03fe"
+  },
+  "word/entlassen/exampleTranslation": {
+    "text": "Demain, je sors de l’hôpital.",
+    "source": "4a0899db"
+  },
+  "word/die Behandlung/meaning": {
+    "text": "le traitement",
+    "source": "2fb5181a"
+  },
+  "word/die Behandlung/exampleTranslation": {
+    "text": "Le traitement dure trois semaines.",
+    "source": "eba384de"
+  },
+  "word/behandeln/meaning": {
+    "text": "soigner, traiter",
+    "source": "9283d8e1"
+  },
+  "word/behandeln/exampleTranslation": {
+    "text": "Quel médecin vous a soigné ?",
+    "source": "4e691351"
   }
 }
