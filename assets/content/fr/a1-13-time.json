@@ -2,5 +2,465 @@
   "a1-13-time/title": {
     "text": "L’heure",
     "source": "740ba301"
+  },
+  "a1-13-time/sections/0/title": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a1-13-time/sections/0/body": {
+    "text": "On demande : [[Wie spät ist es?]] ou [[Wie viel Uhr ist es?]]\nEt on répond : [[Es ist …]]",
+    "source": "8a3d3861"
+  },
+  "a1-13-time/sections/1/title": {
+    "text": "La forme officielle (24 heures)",
+    "source": "e5572499"
+  },
+  "a1-13-time/sections/1/body": {
+    "text": "Dans les gares, pour les rendez-vous et à la radio, on dit l’heure, puis [[Uhr]], puis les minutes, et on compte jusqu’à 24 :",
+    "source": "68f07a9b"
+  },
+  "a1-13-time/sections/1/phrases/0/translation": {
+    "text": "huit heures",
+    "source": "495f6c67"
+  },
+  "a1-13-time/sections/1/phrases/1/translation": {
+    "text": "quatorze heures trente",
+    "source": "41f9310c"
+  },
+  "a1-13-time/sections/1/phrases/2/translation": {
+    "text": "vingt heures quinze",
+    "source": "ab34eb45"
+  },
+  "a1-13-time/sections/2/title": {
+    "text": "La forme de tous les jours",
+    "source": "4a85d020"
+  },
+  "a1-13-time/sections/2/body": {
+    "text": "Au quotidien, on compte jusqu’à 12 et on utilise [[nach]] (après), [[vor]] (avant) et [[Viertel]] (quart) :",
+    "source": "9653cc52"
+  },
+  "a1-13-time/sections/2/phrases/0/translation": {
+    "text": "huit heures dix",
+    "source": "996013b2"
+  },
+  "a1-13-time/sections/2/phrases/1/translation": {
+    "text": "trois heures et quart",
+    "source": "5446d45b"
+  },
+  "a1-13-time/sections/2/phrases/2/translation": {
+    "text": "quatre heures moins le quart",
+    "source": "390aff6f"
+  },
+  "a1-13-time/sections/2/phrases/3/translation": {
+    "text": "midi moins cinq",
+    "source": "1e1dd9bc"
+  },
+  "a1-13-time/sections/3/title": {
+    "text": "Attention à halb",
+    "source": "5bd84082"
+  },
+  "a1-13-time/sections/3/body": {
+    "text": "[[halb drei]] = 2 h 30, et pas 3 h 30 ! Cela veut dire « à mi-chemin vers trois heures ».\nOn nomme donc toujours l’heure qui vient : [[halb acht]] = 7 h 30.",
+    "source": "138b38f3"
+  },
+  "a1-13-time/sections/3/phrases/0/translation": {
+    "text": "deux heures et demie",
+    "source": "bac42be5"
+  },
+  "a1-13-time/sections/3/phrases/1/translation": {
+    "text": "sept heures et demie",
+    "source": "dd76b720"
+  },
+  "a1-13-time/sections/3/phrases/2/translation": {
+    "text": "midi et demi",
+    "source": "08a956c8"
+  },
+  "a1-13-time/sections/4/title": {
+    "text": "À quelle heure ? um",
+    "source": "e0b89611"
+  },
+  "a1-13-time/sections/4/body": {
+    "text": "Pour demander le moment, on dit [[Um wie viel Uhr …?]], et on répond avec [[um]] : [[Um wie viel Uhr beginnt der Kurs? – Um neun.]]\nPour une durée : [[von … bis]] : [[von neun bis zwölf]].",
+    "source": "c20819fe"
+  },
+  "a1-13-time/examples/0/translation": {
+    "text": "Quelle heure est-il ? – Six heures et demie.",
+    "source": "ed8891e1"
+  },
+  "a1-13-time/examples/1/translation": {
+    "text": "Le train part à 17 h 45.",
+    "source": "bca7adfa"
+  },
+  "a1-13-time/examples/2/translation": {
+    "text": "Je me lève à six heures et quart.",
+    "source": "70fe9c06"
+  },
+  "a1-13-time/examples/3/translation": {
+    "text": "La pause dure vingt minutes.",
+    "source": "fa067355"
+  },
+  "a1-13-time/examples/4/translation": {
+    "text": "Le médecin est là de huit heures à midi.",
+    "source": "ce16e97a"
+  },
+  "a1-13-time/examples/5/translation": {
+    "text": "Sois à l’heure, s’il te plaît !",
+    "source": "6f8f1909"
+  },
+  "a1-13-time/exercises/0/explanation": {
+    "text": "[[halb fünf]] = à mi-chemin vers cinq heures, donc 4 h 30.",
+    "source": "88fc2548"
+  },
+  "a1-13-time/exercises/0/prompt": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a1-13-time/exercises/1/explanation": {
+    "text": "15 minutes après neuf heures = un quart après neuf heures : [[Viertel nach neun]].",
+    "source": "68e2e72c"
+  },
+  "a1-13-time/exercises/1/prompt": {
+    "text": "Comment dit-on 9 h 15 au quotidien ?",
+    "source": "bf292517"
+  },
+  "a1-13-time/exercises/2/explanation": {
+    "text": "Avec l’heure, on utilise [[um]] : [[um acht Uhr]].",
+    "source": "d0fe7007"
+  },
+  "a1-13-time/exercises/2/translation": {
+    "text": "Le film commence à huit heures.",
+    "source": "bdf01ab9"
+  },
+  "a1-13-time/exercises/3/explanation": {
+    "text": "La forme officielle : l’heure ([[achtzehn]]), puis [[Uhr]], puis les minutes ([[zwanzig]]).",
+    "source": "07896b4a"
+  },
+  "a1-13-time/exercises/3/prompt": {
+    "text": "Quelle heure est-ce ?",
+    "source": "546c39e7"
+  },
+  "a1-13-time/exercises/4/explanation": {
+    "text": "[[Wie spät ist es?]] est la question la plus courante pour demander l’heure.",
+    "source": "04d04ea8"
+  },
+  "a1-13-time/exercises/4/translation": {
+    "text": "Quelle heure est-il maintenant ?",
+    "source": "ef814bd3"
+  },
+  "a1-13-time/quiz/0/prompt": {
+    "text": "Quelle heure est-ce ?",
+    "source": "546c39e7"
+  },
+  "a1-13-time/quiz/1/prompt": {
+    "text": "Comment dit-on 6 h 45 au quotidien ?",
+    "source": "f01742f9"
+  },
+  "a1-13-time/quiz/2/prompt": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a1-13-time/quiz/3/prompt": {
+    "text": "Comment dit-on 1 h 30 ?",
+    "source": "5ac4f596"
+  },
+  "a1-13-time/quiz/4/translation": {
+    "text": "À quelle heure arrive le bus ?",
+    "source": "b089ba3d"
+  },
+  "a1-13-time/support/0/explanation": {
+    "text": "[[dreizehn Uhr]] = 13 heures, puis [[fünfundvierzig]] = 45 minutes.",
+    "source": "98ee15fc"
+  },
+  "a1-13-time/support/0/prompt": {
+    "text": "Quelle heure est-ce ?",
+    "source": "546c39e7"
+  },
+  "a1-13-time/support/1/explanation": {
+    "text": "L’heure, puis [[Uhr]], puis les minutes : [[neunzehn Uhr fünf]].",
+    "source": "e467567d"
+  },
+  "a1-13-time/support/1/prompt": {
+    "text": "Comment dit-on 19 h 05 à la radio ?",
+    "source": "9097ed88"
+  },
+  "a1-13-time/support/2/explanation": {
+    "text": "Dans la forme officielle, [[Uhr]] se place entre l’heure et les minutes.",
+    "source": "8014cca9"
+  },
+  "a1-13-time/support/2/translation": {
+    "text": "Le train part à dix heures trente.",
+    "source": "8f1c7756"
+  },
+  "a1-13-time/support/3/prompt": {
+    "text": "Écris 7 h 00 en allemand : [[sieben ___]]",
+    "source": "30844fa0"
+  },
+  "a1-13-time/support/4/explanation": {
+    "text": "[[nach]] = après : vingt minutes après trois heures = 3 h 20.",
+    "source": "6656e042"
+  },
+  "a1-13-time/support/4/prompt": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a1-13-time/support/5/explanation": {
+    "text": "[[vor]] = avant : dix minutes avant huit heures = 7 h 50.",
+    "source": "6deca0b4"
+  },
+  "a1-13-time/support/5/prompt": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a1-13-time/support/6/explanation": {
+    "text": "1 h 45 = un quart avant deux heures : [[Viertel vor zwei]].",
+    "source": "d7d687e2"
+  },
+  "a1-13-time/support/6/translation": {
+    "text": "Il est deux heures moins le quart.",
+    "source": "1d426ab6"
+  },
+  "a1-13-time/support/7/explanation": {
+    "text": "Un quart après quatre heures : [[Viertel nach vier]].",
+    "source": "874eaf1c"
+  },
+  "a1-13-time/support/7/prompt": {
+    "text": "Complète : 4 h 15 = [[Viertel ___ vier]]",
+    "source": "d9cbe6b0"
+  },
+  "a1-13-time/support/8/explanation": {
+    "text": "[[halb neun]] = à mi-chemin vers neuf heures = 8 h 30.",
+    "source": "68478941"
+  },
+  "a1-13-time/support/8/prompt": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "a1-13-time/support/9/explanation": {
+    "text": "On nomme l’heure qui vient : 5 h 30 = [[halb sechs]].",
+    "source": "6c86fb67"
+  },
+  "a1-13-time/support/9/prompt": {
+    "text": "Comment dit-on 5 h 30 ?",
+    "source": "8086bbe2"
+  },
+  "a1-13-time/support/10/explanation": {
+    "text": "12 h 30 = à mi-chemin vers une heure : [[halb eins]].",
+    "source": "1abab51f"
+  },
+  "a1-13-time/support/10/translation": {
+    "text": "Nous mangeons à midi et demi.",
+    "source": "bbd04812"
+  },
+  "a1-13-time/support/11/prompt": {
+    "text": "Écris 9 h 30 comme au quotidien : [[halb ___]]",
+    "source": "600964c7"
+  },
+  "a1-13-time/support/12/explanation": {
+    "text": "Avec l’heure, toujours [[um]].",
+    "source": "acc1d44d"
+  },
+  "a1-13-time/support/12/translation": {
+    "text": "Je me lève à six heures.",
+    "source": "20157073"
+  },
+  "a1-13-time/support/13/explanation": {
+    "text": "La réponse commence par [[Um]] : on demande donc l’heure d’un événement : [[Um wie viel Uhr …?]]",
+    "source": "6dd243ae"
+  },
+  "a1-13-time/support/13/prompt": {
+    "text": "Quelle question correspond à la réponse : [[Um zehn.]]",
+    "source": "732f358b"
+  },
+  "a1-13-time/support/14/explanation": {
+    "text": "[[von … bis]] pour le début et la fin.",
+    "source": "d8781d99"
+  },
+  "a1-13-time/support/14/translation": {
+    "text": "Le cours est de neuf heures à midi.",
+    "source": "3e86608d"
+  },
+  "word/die Uhrzeit/meaning": {
+    "text": "l’heure (sur l’horloge)",
+    "source": "c6cc3e60"
+  },
+  "word/die Uhrzeit/exampleTranslation": {
+    "text": "Quelle heure est-il ?",
+    "source": "8740e150"
+  },
+  "word/die Stunde/meaning": {
+    "text": "l’heure (durée)",
+    "source": "c6f093d2"
+  },
+  "word/die Stunde/exampleTranslation": {
+    "text": "Le film dure deux heures.",
+    "source": "a46f242b"
+  },
+  "word/die Minute/meaning": {
+    "text": "la minute",
+    "source": "e4e7b9dc"
+  },
+  "word/die Minute/exampleTranslation": {
+    "text": "J’arrive dans cinq minutes.",
+    "source": "ea1348c1"
+  },
+  "word/die Sekunde/meaning": {
+    "text": "la seconde",
+    "source": "4bdab686"
+  },
+  "word/die Sekunde/exampleTranslation": {
+    "text": "Attends une seconde !",
+    "source": "d853b29c"
+  },
+  "word/halb/meaning": {
+    "text": "demi (pour l’heure)",
+    "source": "9b7df181"
+  },
+  "word/halb/exampleTranslation": {
+    "text": "Il est deux heures et demie.",
+    "source": "1bcbba67"
+  },
+  "word/das Viertel/meaning": {
+    "text": "le quart",
+    "source": "4de8fa85"
+  },
+  "word/das Viertel/exampleTranslation": {
+    "text": "Il est huit heures et quart.",
+    "source": "36862f14"
+  },
+  "word/nach/meaning": {
+    "text": "après (pour l’heure)",
+    "source": "2d2f8e99"
+  },
+  "word/nach/exampleTranslation": {
+    "text": "Il est quatre heures dix.",
+    "source": "e516ddfa"
+  },
+  "word/vor/meaning": {
+    "text": "avant (pour l’heure)",
+    "source": "ded40f45"
+  },
+  "word/vor/exampleTranslation": {
+    "text": "Il est midi moins cinq.",
+    "source": "44e25663"
+  },
+  "word/um/meaning": {
+    "text": "à (+ heure)",
+    "source": "53a08d8c"
+  },
+  "word/um/exampleTranslation": {
+    "text": "Le cours commence à neuf heures.",
+    "source": "aaa1df56"
+  },
+  "word/der Vormittag/meaning": {
+    "text": "la matinée",
+    "source": "a5a52c0e"
+  },
+  "word/der Vormittag/exampleTranslation": {
+    "text": "Le matin, je travaille.",
+    "source": "a8a6f54f"
+  },
+  "word/der Mittag/meaning": {
+    "text": "le midi",
+    "source": "412906c6"
+  },
+  "word/der Mittag/exampleTranslation": {
+    "text": "À midi, je mange de la soupe.",
+    "source": "30a35210"
+  },
+  "word/der Nachmittag/meaning": {
+    "text": "l’après-midi",
+    "source": "109aaf62"
+  },
+  "word/der Nachmittag/exampleTranslation": {
+    "text": "L’après-midi, je me promène.",
+    "source": "a9c003e4"
+  },
+  "word/die Mitternacht/meaning": {
+    "text": "minuit",
+    "source": "4d35652e"
+  },
+  "word/die Mitternacht/exampleTranslation": {
+    "text": "À minuit, je dors.",
+    "source": "2be3ea40"
+  },
+  "word/der Wecker/meaning": {
+    "text": "le réveil",
+    "source": "1bece51e"
+  },
+  "word/der Wecker/exampleTranslation": {
+    "text": "Le réveil sonne à six heures.",
+    "source": "cd83869b"
+  },
+  "word/pünktlich/meaning": {
+    "text": "à l’heure, ponctuel",
+    "source": "725c4dad"
+  },
+  "word/pünktlich/exampleTranslation": {
+    "text": "Le train est à l’heure.",
+    "source": "ce64cac7"
+  },
+  "word/die Verspätung/meaning": {
+    "text": "le retard",
+    "source": "c7234678"
+  },
+  "word/die Verspätung/exampleTranslation": {
+    "text": "Le bus a dix minutes de retard.",
+    "source": "fa8b2a10"
+  },
+  "word/dauern/meaning": {
+    "text": "durer",
+    "source": "ce89c6f7"
+  },
+  "word/dauern/exampleTranslation": {
+    "text": "Combien de temps dure le cours ?",
+    "source": "ca040217"
+  },
+  "word/bis/meaning": {
+    "text": "jusqu’à",
+    "source": "4518045e"
+  },
+  "word/bis/exampleTranslation": {
+    "text": "Je travaille jusqu’à cinq heures.",
+    "source": "6126217c"
+  },
+  "word/ab/meaning": {
+    "text": "à partir de",
+    "source": "304ef642"
+  },
+  "word/ab/exampleTranslation": {
+    "text": "Le café est ouvert à partir de huit heures.",
+    "source": "688b3593"
+  },
+  "word/von/meaning": {
+    "text": "de (début)",
+    "source": "79de3838"
+  },
+  "word/von/exampleTranslation": {
+    "text": "Le cours est de neuf heures à midi.",
+    "source": "3e86608d"
+  },
+  "word/die Dauer/meaning": {
+    "text": "la durée",
+    "source": "90827703"
+  },
+  "word/die Dauer/exampleTranslation": {
+    "text": "La durée est d’une heure.",
+    "source": "2632b074"
+  },
+  "word/morgens/meaning": {
+    "text": "le matin (chaque matin)",
+    "source": "e35fd4e5"
+  },
+  "word/morgens/exampleTranslation": {
+    "text": "Le matin, je bois du thé.",
+    "source": "f67b1f5d"
+  },
+  "word/abends/meaning": {
+    "text": "le soir (chaque soir)",
+    "source": "3dbd1c34"
+  },
+  "word/abends/exampleTranslation": {
+    "text": "Le soir, je lis.",
+    "source": "86d52aa6"
   }
 }

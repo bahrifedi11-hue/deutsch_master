@@ -148,6 +148,8 @@ void main() {
       'a1-10-accusative-pronouns',
       'a1-11-negation',
       'a1-12-possessives',
+      'a1-13-time',
+      'a1-14-separable-verbs',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

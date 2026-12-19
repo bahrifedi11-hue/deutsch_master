@@ -2,5 +2,433 @@
   "a1-14-separable-verbs/title": {
     "text": "Ma journée : les verbes à particule séparable",
     "source": "7453519e"
+  },
+  "a1-14-separable-verbs/sections/0/title": {
+    "text": "Un verbe avec une particule",
+    "source": "40a0e4d3"
+  },
+  "a1-14-separable-verbs/sections/0/body": {
+    "text": "Certains verbes commencent par une particule comme [[auf-]] ou [[an-]] : [[aufstehen]] = [[auf]] + [[stehen]].\nDans la phrase, la particule se sépare et va tout à la fin ; le verbe conjugué reste en deuxième position :\n[[Ich stehe um sieben Uhr auf.]]",
+    "source": "bdd15fc8"
+  },
+  "a1-14-separable-verbs/sections/0/phrases/0/translation": {
+    "text": "Je me lève.",
+    "source": "b9cf3dc1"
+  },
+  "a1-14-separable-verbs/sections/0/phrases/1/translation": {
+    "text": "Il m’appelle.",
+    "source": "485c4193"
+  },
+  "a1-14-separable-verbs/sections/0/phrases/2/translation": {
+    "text": "Nous faisons les courses aujourd’hui.",
+    "source": "50e22e0f"
+  },
+  "a1-14-separable-verbs/sections/1/title": {
+    "text": "Comme des parenthèses",
+    "source": "2f990f4d"
+  },
+  "a1-14-separable-verbs/sections/1/body": {
+    "text": "Le verbe en deuxième position et la particule à la fin entourent le reste de la phrase :\n[[Ich | rufe | heute Abend meine Mutter | an.]]\nDans une question oui / non, le verbe vient en premier et la particule reste à la fin : [[Kommst du mit?]]",
+    "source": "7f87d907"
+  },
+  "a1-14-separable-verbs/sections/2/title": {
+    "text": "Les particules séparables",
+    "source": "a13a5537"
+  },
+  "a1-14-separable-verbs/sections/2/body": {
+    "text": "Les plus courantes : [[an-, auf-, aus-, ein-, mit-, fern-, zu-, zurück-, ab-, los-, vor-]].\nÀ l’oral, on accentue la particule : [[ANrufen]], [[EINkaufen]].",
+    "source": "0f0a8d30"
+  },
+  "a1-14-separable-verbs/sections/3/title": {
+    "text": "Les préfixes qui ne se séparent pas",
+    "source": "fd5472ba"
+  },
+  "a1-14-separable-verbs/sections/3/body": {
+    "text": "Les préfixes [[be-, ver-, er-]] ne se séparent jamais : [[Ich bekomme einen Brief.]] [[Ich verstehe dich.]] [[Er erklärt die Regel.]]",
+    "source": "d92424ff"
+  },
+  "a1-14-separable-verbs/examples/0/translation": {
+    "text": "Je me lève à sept heures.",
+    "source": "6aa8d3f6"
+  },
+  "a1-14-separable-verbs/examples/1/translation": {
+    "text": "Ensuite, je prends mon petit-déjeuner et je me douche.",
+    "source": "0a27b554"
+  },
+  "a1-14-separable-verbs/examples/2/translation": {
+    "text": "Le travail commence à neuf heures.",
+    "source": "25e5fa79"
+  },
+  "a1-14-separable-verbs/examples/3/translation": {
+    "text": "Après le travail, je fais les courses.",
+    "source": "cd9eee5d"
+  },
+  "a1-14-separable-verbs/examples/4/translation": {
+    "text": "Le soir, je regarde la télé.",
+    "source": "5c9ef8a5"
+  },
+  "a1-14-separable-verbs/examples/5/translation": {
+    "text": "À onze heures, je m’endors.",
+    "source": "2737c70c"
+  },
+  "a1-14-separable-verbs/exercises/0/explanation": {
+    "text": "La particule [[auf]] va à la fin de la phrase : [[Ich stehe um sechs auf.]]",
+    "source": "f815358d"
+  },
+  "a1-14-separable-verbs/exercises/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-14-separable-verbs/exercises/1/explanation": {
+    "text": "[[rufe]] en deuxième position, et [[an]] à la fin.",
+    "source": "2d19a3f2"
+  },
+  "a1-14-separable-verbs/exercises/1/translation": {
+    "text": "J’appelle ma mère.",
+    "source": "c576425e"
+  },
+  "a1-14-separable-verbs/exercises/2/explanation": {
+    "text": "[[anfangen]] : [[fängt … an]]. La particule [[an]] est à la fin.",
+    "source": "a3322faf"
+  },
+  "a1-14-separable-verbs/exercises/2/translation": {
+    "text": "Quand commence le film ?",
+    "source": "8a2ce935"
+  },
+  "a1-14-separable-verbs/exercises/3/explanation": {
+    "text": "En deuxième position, on met le verbe sans la particule, conjugué avec [[er]] : [[schaltet]].",
+    "source": "1d241692"
+  },
+  "a1-14-separable-verbs/exercises/3/translation": {
+    "text": "Il éteint la lumière.",
+    "source": "91bc4f85"
+  },
+  "a1-14-separable-verbs/exercises/4/explanation": {
+    "text": "Le préfixe [[ver-]] ne se sépare jamais : [[Ich verstehe.]]",
+    "source": "0ef41c2b"
+  },
+  "a1-14-separable-verbs/exercises/4/prompt": {
+    "text": "Quel verbe ne se sépare pas ?",
+    "source": "2d4ddb46"
+  },
+  "a1-14-separable-verbs/quiz/0/translation": {
+    "text": "Nous faisons les courses le samedi.",
+    "source": "b377c8fc"
+  },
+  "a1-14-separable-verbs/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-14-separable-verbs/quiz/2/translation": {
+    "text": "Tu t’endors toujours tard.",
+    "source": "ecef8202"
+  },
+  "a1-14-separable-verbs/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-14-separable-verbs/quiz/4/translation": {
+    "text": "Tu ouvres la porte, s’il te plaît ?",
+    "source": "3e852b01"
+  },
+  "a1-14-separable-verbs/support/0/explanation": {
+    "text": "[[aufhören]] : [[hört]] en deuxième position, et [[auf]] à la fin.",
+    "source": "bf8b6d4e"
+  },
+  "a1-14-separable-verbs/support/0/translation": {
+    "text": "Le cours se termine à midi.",
+    "source": "d515202c"
+  },
+  "a1-14-separable-verbs/support/1/explanation": {
+    "text": "[[abholen]] : [[hole … ab]], avec la particule à la fin de la phrase.",
+    "source": "28a91708"
+  },
+  "a1-14-separable-verbs/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-14-separable-verbs/support/2/explanation": {
+    "text": "[[zurückkommen]] = revenir : [[kommst … zurück]].",
+    "source": "6e4fdffa"
+  },
+  "a1-14-separable-verbs/support/2/translation": {
+    "text": "Quand reviens-tu ?",
+    "source": "225fed71"
+  },
+  "a1-14-separable-verbs/support/3/translation": {
+    "text": "Le soir, nous regardons la télé.",
+    "source": "d834afe3"
+  },
+  "a1-14-separable-verbs/support/4/explanation": {
+    "text": "[[aufräumen]] : la particule [[auf]] est à la fin.",
+    "source": "55b13807"
+  },
+  "a1-14-separable-verbs/support/4/prompt": {
+    "text": "Complète avec la particule : [[Räum bitte dein Zimmer ___!]] (range)",
+    "source": "2b8c33c6"
+  },
+  "a1-14-separable-verbs/support/5/explanation": {
+    "text": "On conjugue la partie de base [[kommen]] avec [[der Zug]] ([[er]]) : [[kommt]], et [[an]] à la fin.",
+    "source": "0ae000d3"
+  },
+  "a1-14-separable-verbs/support/5/translation": {
+    "text": "Le train arrive à dix heures.",
+    "source": "aff9e613"
+  },
+  "a1-14-separable-verbs/support/6/explanation": {
+    "text": "[[vorbereiten]] : le radical [[bereit-]] se termine par [[t]], donc avec [[sie]] (elle) : [[bereitet]].",
+    "source": "fc8b067f"
+  },
+  "a1-14-separable-verbs/support/6/translation": {
+    "text": "Elle prépare le petit-déjeuner.",
+    "source": "73ae1701"
+  },
+  "a1-14-separable-verbs/support/7/explanation": {
+    "text": "[[fangen]] change avec [[du]] : [[a → ä]], et la particule est séparée : [[du fängst an]].",
+    "source": "ea0ec205"
+  },
+  "a1-14-separable-verbs/support/7/prompt": {
+    "text": "Choisis la bonne forme : [[du]] + [[anfangen]]",
+    "source": "31d03e3f"
+  },
+  "a1-14-separable-verbs/support/8/explanation": {
+    "text": "[[stehst]] avec [[du]] après [[Wann]], et [[auf]] à la fin.",
+    "source": "1ce907d5"
+  },
+  "a1-14-separable-verbs/support/8/translation": {
+    "text": "Quand te lèves-tu demain ?",
+    "source": "6592db49"
+  },
+  "a1-14-separable-verbs/support/9/explanation": {
+    "text": "[[rufen]] avec [[er]] : [[ruft]], et [[an]] à la fin.",
+    "source": "05749310"
+  },
+  "a1-14-separable-verbs/support/9/prompt": {
+    "text": "Complète : [[Er ___ seine Freundin an.]] ([[anrufen]])",
+    "source": "b4e9ac03"
+  },
+  "a1-14-separable-verbs/support/10/explanation": {
+    "text": "[[ver-]] ne se sépare pas : [[Ich verstehe …]]",
+    "source": "83c44188"
+  },
+  "a1-14-separable-verbs/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-14-separable-verbs/support/11/explanation": {
+    "text": "[[ein-]] se sépare : [[Ich schlafe ein.]] Mais [[be-]] et [[er-]] ne se séparent pas.",
+    "source": "99e08273"
+  },
+  "a1-14-separable-verbs/support/11/prompt": {
+    "text": "Quel verbe se sépare ?",
+    "source": "17b8ae48"
+  },
+  "a1-14-separable-verbs/support/12/explanation": {
+    "text": "[[erklären]] ne se sépare pas : [[sie erklärt]].",
+    "source": "eb57ed3d"
+  },
+  "a1-14-separable-verbs/support/12/translation": {
+    "text": "La professeure explique l’exercice.",
+    "source": "9aebde21"
+  },
+  "a1-14-separable-verbs/support/13/explanation": {
+    "text": "[[be-]] ne se sépare pas : [[bezahlen → wir bezahlen]].",
+    "source": "1a8a60c8"
+  },
+  "a1-14-separable-verbs/support/13/translation": {
+    "text": "Nous payons l’addition.",
+    "source": "6b71f344"
+  },
+  "a1-14-separable-verbs/support/14/explanation": {
+    "text": "[[bekommen]] ne se sépare pas : [[ich bekomme]].",
+    "source": "9dcc2003"
+  },
+  "a1-14-separable-verbs/support/14/prompt": {
+    "text": "Complète : [[Ich ___ einen Brief.]] ([[bekommen]])",
+    "source": "47f51a28"
+  },
+  "word/aufstehen/meaning": {
+    "text": "se lever",
+    "source": "b8712af8"
+  },
+  "word/aufstehen/exampleTranslation": {
+    "text": "Je me lève à six heures.",
+    "source": "7fad7895"
+  },
+  "word/aufwachen/meaning": {
+    "text": "se réveiller",
+    "source": "266c98b1"
+  },
+  "word/aufwachen/exampleTranslation": {
+    "text": "Le bébé se réveille tôt.",
+    "source": "cca11380"
+  },
+  "word/frühstücken/meaning": {
+    "text": "prendre le petit-déjeuner",
+    "source": "d3e19233"
+  },
+  "word/frühstücken/exampleTranslation": {
+    "text": "Nous prenons le petit-déjeuner ensemble.",
+    "source": "64c51cf9"
+  },
+  "word/anfangen/meaning": {
+    "text": "commencer",
+    "source": "e687ad2e"
+  },
+  "word/anfangen/exampleTranslation": {
+    "text": "Le cours commence à huit heures.",
+    "source": "152b4a4a"
+  },
+  "word/aufhören/meaning": {
+    "text": "arrêter, se terminer",
+    "source": "7b301db8"
+  },
+  "word/aufhören/exampleTranslation": {
+    "text": "Le travail se termine à cinq heures.",
+    "source": "8c15778c"
+  },
+  "word/einkaufen/meaning": {
+    "text": "faire les courses",
+    "source": "c1d90389"
+  },
+  "word/einkaufen/exampleTranslation": {
+    "text": "Le samedi, je fais les courses.",
+    "source": "3b276afc"
+  },
+  "word/aufräumen/meaning": {
+    "text": "ranger",
+    "source": "716647b9"
+  },
+  "word/aufräumen/exampleTranslation": {
+    "text": "Range ta chambre, s’il te plaît !",
+    "source": "134ded2c"
+  },
+  "word/anrufen/meaning": {
+    "text": "appeler (au téléphone)",
+    "source": "46c198d3"
+  },
+  "word/anrufen/exampleTranslation": {
+    "text": "J’appelle ma mère.",
+    "source": "c576425e"
+  },
+  "word/fernsehen/meaning": {
+    "text": "regarder la télé",
+    "source": "e37be6a0"
+  },
+  "word/fernsehen/exampleTranslation": {
+    "text": "Le soir, nous regardons la télé.",
+    "source": "d834afe3"
+  },
+  "word/ausgehen/meaning": {
+    "text": "sortir (le soir)",
+    "source": "8338f10b"
+  },
+  "word/ausgehen/exampleTranslation": {
+    "text": "Le vendredi, nous sortons.",
+    "source": "2723d845"
+  },
+  "word/mitkommen/meaning": {
+    "text": "venir avec",
+    "source": "de70ca2b"
+  },
+  "word/mitkommen/exampleTranslation": {
+    "text": "Tu viens avec nous ?",
+    "source": "4cd2ea40"
+  },
+  "word/zurückkommen/meaning": {
+    "text": "revenir",
+    "source": "7c835ff9"
+  },
+  "word/zurückkommen/exampleTranslation": {
+    "text": "Il revient à sept heures.",
+    "source": "90f00bc8"
+  },
+  "word/einschlafen/meaning": {
+    "text": "s’endormir",
+    "source": "7916518b"
+  },
+  "word/einschlafen/exampleTranslation": {
+    "text": "Je m’endors vite.",
+    "source": "fdcb4325"
+  },
+  "word/duschen/meaning": {
+    "text": "se doucher",
+    "source": "e5e178c6"
+  },
+  "word/duschen/exampleTranslation": {
+    "text": "Je me douche tous les matins.",
+    "source": "50de24d8"
+  },
+  "word/abholen/meaning": {
+    "text": "aller chercher (quelqu’un)",
+    "source": "580550e9"
+  },
+  "word/abholen/exampleTranslation": {
+    "text": "Je viens te chercher à la gare.",
+    "source": "2baf84f1"
+  },
+  "word/losgehen/meaning": {
+    "text": "partir, se mettre en route",
+    "source": "672af442"
+  },
+  "word/losgehen/exampleTranslation": {
+    "text": "Quand est-ce qu’on part ?",
+    "source": "5de09ddb"
+  },
+  "word/vorbereiten/meaning": {
+    "text": "préparer",
+    "source": "cd5f7b4e"
+  },
+  "word/vorbereiten/exampleTranslation": {
+    "text": "Elle prépare le repas.",
+    "source": "3d64494a"
+  },
+  "word/zumachen/meaning": {
+    "text": "fermer",
+    "source": "08f85e56"
+  },
+  "word/zumachen/exampleTranslation": {
+    "text": "Ferme la fenêtre, s’il te plaît !",
+    "source": "a83ee250"
+  },
+  "word/aufmachen/meaning": {
+    "text": "ouvrir",
+    "source": "c8b531bd"
+  },
+  "word/aufmachen/exampleTranslation": {
+    "text": "Tu ouvres la porte ?",
+    "source": "c77bb33b"
+  },
+  "word/ausschalten/meaning": {
+    "text": "éteindre",
+    "source": "35c804fb"
+  },
+  "word/ausschalten/exampleTranslation": {
+    "text": "Éteins la lumière !",
+    "source": "bf81862a"
+  },
+  "word/einschalten/meaning": {
+    "text": "allumer",
+    "source": "22b35e43"
+  },
+  "word/einschalten/exampleTranslation": {
+    "text": "Il allume l’ordinateur.",
+    "source": "59504a03"
+  },
+  "word/der Alltag/meaning": {
+    "text": "le quotidien",
+    "source": "64780cdd"
+  },
+  "word/der Alltag/exampleTranslation": {
+    "text": "Mon quotidien est calme.",
+    "source": "d34e3ce6"
+  },
+  "word/der Tagesablauf/meaning": {
+    "text": "le déroulement de la journée",
+    "source": "e4043006"
+  },
+  "word/der Tagesablauf/exampleTranslation": {
+    "text": "Décris ta journée.",
+    "source": "0dd40cc2"
   }
 }
