@@ -207,15 +207,15 @@ void main() {
     }
     expect(a0.readings.first.titleTranslation, 'La maison');
     expect(a0.title, 'Les débuts');
-    // A1: الاسم وعناوين الدروس مترجمين، والمحتوى مازال مقفول.
-    final a1 = c.levelDefinitions[1];
-    expect(a1.title, 'Débutant');
-    expect(a1.lessons.first.title, 'Les nombres de 21 à un million');
+    // A2: الاسم وعناوين الدروس مترجمين، والمحتوى مازال مقفول.
+    final a2 = c.levelDefinitions[2];
+    expect(a2.title, 'Élémentaire');
+    expect(a2.lessons.first.title, 'Le datif : les articles');
     expect(
-      a1.lessons.first.sections.first.title,
-      Course.levels[1].lessons.first.sections.first.title,
+      a2.lessons.first.sections.first.title,
+      Course.levels[2].lessons.first.sections.first.title,
     );
-    expect(c.isTranslated(a1.lessons.first.id), isFalse);
+    expect(c.isTranslated(a2.lessons.first.id), isFalse);
     c.developerMode = false;
   });
 }

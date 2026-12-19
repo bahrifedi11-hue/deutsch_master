@@ -20,13 +20,13 @@ import 'helpers.dart';
 final fr = lookupAppLocalizations(const Locale('fr'));
 final _arabic = RegExp(r'[\u0600-\u06FF]');
 
-/// التطبيق بالفرنسية، والطالب بدا من A1 (دروسو عناوينها مترجمة برك).
+/// التطبيق بالفرنسية، والطالب بدا من A2 (دروسو عناوينها مترجمة برك).
 Future<ProgressController> pumpFrench(
   WidgetTester tester, {
   double width = 360,
   double textScale = 1,
 }) async {
-  final c = await pumpApp(tester, {'placement.level': 'A1'});
+  final c = await pumpApp(tester, {'placement.level': 'A2'});
   tester.view.physicalSize = Size(width * 3, 2400);
   tester.platformDispatcher.textScaleFactorTestValue = textScale;
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
@@ -129,13 +129,13 @@ void main() {
     tester,
   ) async {
     final c = await pumpFrench(tester);
-    expect(c.nextLesson!.lesson.id, 'a1-01-numbers');
+    expect(c.nextLesson!.lesson.id, 'a2-01-dative-articles');
     final card = find.byType(ContinueCard);
     Finder inCard(Finder f) => find.descendant(of: card, matching: f);
     expect(inCard(find.text(fr.inTranslation)), findsOneWidget);
     expect(inCard(find.byType(FilledButton)), findsNothing);
     expect(
-      inCard(find.textContaining('Les nombres de 21 à un million')),
+      inCard(find.textContaining('Le datif : les articles')),
       findsOneWidget,
     );
     await tester.tap(card);
@@ -154,8 +154,10 @@ void main() {
       expect(_arabic.hasMatch('${level.title}${level.description}'), isFalse);
       for (final l in level.lessons) {
         expect(_arabic.hasMatch(l.title), isFalse, reason: l.id);
-        // العنوان برك: محتوى A1 وA2 يقعد مقفول.
-        expect(c.isTranslated(l.id), level.code == 'A0', reason: l.id);
+        // العنوان برك: محتوى A2 يقعد مقفول.
+        if (level.code == 'A2') {
+          expect(c.isTranslated(l.id), isFalse, reason: l.id);
+        }
       }
     }
     for (final tab in [fr.navHome, fr.navLearn, fr.navExams]) {

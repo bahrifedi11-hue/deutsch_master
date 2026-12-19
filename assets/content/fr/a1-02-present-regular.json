@@ -2,5 +2,473 @@
   "a1-02-present-regular/title": {
     "text": "Le présent : les verbes réguliers",
     "source": "86aea5f0"
+  },
+  "a1-02-present-regular/sections/0/title": {
+    "text": "Le radical et la terminaison",
+    "source": "da03b59d"
+  },
+  "a1-02-present-regular/sections/0/body": {
+    "text": "L’infinitif allemand se termine par [[-en]] : [[suchen]]. On enlève [[-en]], il reste le radical [[such-]], puis on ajoute une terminaison selon le pronom.\nRemarque : avec [[wir]], [[sie]] (ils / elles) et [[Sie]] (vous de politesse), le verbe est identique à l’infinitif.",
+    "source": "fb4af351"
+  },
+  "a1-02-present-regular/sections/0/phrases/0/translation": {
+    "text": "je cherche",
+    "source": "7fe119d5"
+  },
+  "a1-02-present-regular/sections/0/phrases/1/translation": {
+    "text": "tu cherches",
+    "source": "75e9894f"
+  },
+  "a1-02-present-regular/sections/0/phrases/2/translation": {
+    "text": "il / elle cherche",
+    "source": "0624338d"
+  },
+  "a1-02-present-regular/sections/0/phrases/3/translation": {
+    "text": "nous cherchons",
+    "source": "078e54b3"
+  },
+  "a1-02-present-regular/sections/0/phrases/4/translation": {
+    "text": "vous cherchez (à plusieurs)",
+    "source": "d3fa7d3f"
+  },
+  "a1-02-present-regular/sections/0/phrases/5/translation": {
+    "text": "ils cherchent / vous cherchez (politesse)",
+    "source": "f6e9123f"
+  },
+  "a1-02-present-regular/sections/1/title": {
+    "text": "Le radical se termine par t ou d",
+    "source": "27b3f790"
+  },
+  "a1-02-present-regular/sections/1/body": {
+    "text": "Si le radical se termine par [[t]] ou [[d]], on ajoute un [[e]] avant [[-st]] et [[-t]] pour pouvoir prononcer : [[warten → du wartest, er wartet]], [[finden → du findest, er findet]].",
+    "source": "ff0c9c5e"
+  },
+  "a1-02-present-regular/sections/1/phrases/0/translation": {
+    "text": "tu attends",
+    "source": "728ba0b7"
+  },
+  "a1-02-present-regular/sections/1/phrases/1/translation": {
+    "text": "il attend",
+    "source": "b1f146f1"
+  },
+  "a1-02-present-regular/sections/1/phrases/2/translation": {
+    "text": "vous trouvez",
+    "source": "8da2e940"
+  },
+  "a1-02-present-regular/sections/2/title": {
+    "text": "Le radical se termine par s, ß ou z",
+    "source": "31023717"
+  },
+  "a1-02-present-regular/sections/2/body": {
+    "text": "Si le radical se termine par [[s]], [[ß]] ou [[z]], on ajoute seulement [[-t]] avec [[du]], car on entend déjà le son [[s]] : [[du tanzt]], [[du reist]]. La forme est donc la même qu’avec [[er]].",
+    "source": "ebd6cdcc"
+  },
+  "a1-02-present-regular/sections/2/phrases/0/translation": {
+    "text": "tu danses",
+    "source": "eafc4d6e"
+  },
+  "a1-02-present-regular/sections/2/phrases/1/translation": {
+    "text": "tu voyages",
+    "source": "51d09e14"
+  },
+  "a1-02-present-regular/sections/2/phrases/2/translation": {
+    "text": "tu nettoies",
+    "source": "28bbb51e"
+  },
+  "a1-02-present-regular/sections/3/title": {
+    "text": "Le présent pour parler du futur proche",
+    "source": "46a322ba"
+  },
+  "a1-02-present-regular/sections/3/body": {
+    "text": "On utilise aussi le présent pour le futur quand un mot de temps l’indique : [[Morgen besuche ich Oma.]] = Demain, je vais voir mamie.",
+    "source": "c0fc91a4"
+  },
+  "a1-02-present-regular/examples/0/translation": {
+    "text": "Je cherche mes lunettes.",
+    "source": "c2de0086"
+  },
+  "a1-02-present-regular/examples/1/translation": {
+    "text": "Tu attends depuis longtemps.",
+    "source": "86270254"
+  },
+  "a1-02-present-regular/examples/2/translation": {
+    "text": "Elle explique l’exercice.",
+    "source": "0502c49b"
+  },
+  "a1-02-present-regular/examples/3/translation": {
+    "text": "Demain, nous allons voir notre tante.",
+    "source": "81cd485e"
+  },
+  "a1-02-present-regular/examples/4/translation": {
+    "text": "Vous aimez danser.",
+    "source": "1dcd6513"
+  },
+  "a1-02-present-regular/examples/5/translation": {
+    "text": "Tu voyages beaucoup ?",
+    "source": "031fd354"
+  },
+  "a1-02-present-regular/exercises/0/explanation": {
+    "text": "Avec [[wir]], la terminaison est [[-en]], comme à l’infinitif : [[wir suchen]].",
+    "source": "62021ac8"
+  },
+  "a1-02-present-regular/exercises/0/translation": {
+    "text": "Nous cherchons un appartement.",
+    "source": "80776b4f"
+  },
+  "a1-02-present-regular/exercises/1/explanation": {
+    "text": "Le radical [[wart-]] se termine par [[t]] : on ajoute un [[e]] avant la terminaison : [[er wartet]].",
+    "source": "d205ae0a"
+  },
+  "a1-02-present-regular/exercises/1/prompt": {
+    "text": "Choisis la bonne forme : [[er]] + [[warten]]",
+    "source": "57056f04"
+  },
+  "a1-02-present-regular/exercises/2/explanation": {
+    "text": "Le radical [[tanz-]] se termine par [[z]] : avec [[du]], on ajoute seulement [[-t]] : [[du tanzt]].",
+    "source": "2f488c98"
+  },
+  "a1-02-present-regular/exercises/2/translation": {
+    "text": "Tu danses très bien.",
+    "source": "78d45d5b"
+  },
+  "a1-02-present-regular/exercises/3/explanation": {
+    "text": "Le présent exprime le futur avec un mot de temps comme [[morgen]]. La phrase commence par [[Morgen]] : le verbe vient donc en deuxième, puis [[ich]].",
+    "source": "0e24711c"
+  },
+  "a1-02-present-regular/exercises/3/translation": {
+    "text": "Demain, je vais voir ma grand-mère.",
+    "source": "b44385d1"
+  },
+  "a1-02-present-regular/exercises/4/explanation": {
+    "text": "Avec [[ich]], la terminaison est [[-e]] : [[sag-]] + [[e]] = [[ich sage]].",
+    "source": "a2ac800d"
+  },
+  "a1-02-present-regular/exercises/4/prompt": {
+    "text": "Écris le verbe [[sagen]] avec [[ich]] : « je dis »",
+    "source": "07be4f48"
+  },
+  "a1-02-present-regular/quiz/0/translation": {
+    "text": "Vous vous entraînez en allemand.",
+    "source": "6385adff"
+  },
+  "a1-02-present-regular/quiz/1/prompt": {
+    "text": "Choisis la bonne forme : [[sie]] (elle) + [[erzählen]]",
+    "source": "7db2906c"
+  },
+  "a1-02-present-regular/quiz/2/translation": {
+    "text": "Il ne trouve pas sa clé.",
+    "source": "a763418c"
+  },
+  "a1-02-present-regular/quiz/3/translation": {
+    "text": "Où pars-tu en voyage cet été ?",
+    "source": "a60d1ca5"
+  },
+  "a1-02-present-regular/quiz/4/translation": {
+    "text": "Les enfants peignent un tableau.",
+    "source": "a7d75454"
+  },
+  "a1-02-present-regular/support/0/explanation": {
+    "text": "Avec [[ich]], la terminaison est [[-e]] : [[ich übe]].",
+    "source": "0bab10b2"
+  },
+  "a1-02-present-regular/support/0/translation": {
+    "text": "Je m’entraîne tous les jours.",
+    "source": "a21f6935"
+  },
+  "a1-02-present-regular/support/1/explanation": {
+    "text": "Avec [[du]], la terminaison est [[-st]] : [[du brauchst]].",
+    "source": "6ccbe602"
+  },
+  "a1-02-present-regular/support/1/prompt": {
+    "text": "Choisis la bonne forme : [[du]] + [[brauchen]]",
+    "source": "67018be3"
+  },
+  "a1-02-present-regular/support/2/explanation": {
+    "text": "Avec le [[Sie]] de politesse, le verbe est comme à l’infinitif : [[Sie sagen]], comme avec [[wir]] et [[sie]] (ils / elles).",
+    "source": "a15b53b5"
+  },
+  "a1-02-present-regular/support/2/translation": {
+    "text": "Monsieur Weber, que dites-vous ?",
+    "source": "0d38bd94"
+  },
+  "a1-02-present-regular/support/3/explanation": {
+    "text": "Avec [[er]] ([[mein Bruder]]), la terminaison est [[-t]] : [[holt]].",
+    "source": "bb07419f"
+  },
+  "a1-02-present-regular/support/3/translation": {
+    "text": "Mon frère va chercher le pain.",
+    "source": "b8b30580"
+  },
+  "a1-02-present-regular/support/4/explanation": {
+    "text": "Avec [[wir]], le verbe est comme à l’infinitif : [[wir bauen]].",
+    "source": "a02fb145"
+  },
+  "a1-02-present-regular/support/4/prompt": {
+    "text": "Écris : « nous construisons » ([[bauen]])",
+    "source": "521b549a"
+  },
+  "a1-02-present-regular/support/5/explanation": {
+    "text": "Le radical [[wart-]] se termine par [[t]] : on ajoute un [[e]] : [[du wartest]].",
+    "source": "400074bf"
+  },
+  "a1-02-present-regular/support/5/prompt": {
+    "text": "Choisis la bonne forme : [[du]] + [[warten]]",
+    "source": "2146f03c"
+  },
+  "a1-02-present-regular/support/6/explanation": {
+    "text": "Le radical [[find-]] se termine par [[d]] : avec [[ihr]], on dit [[findet]].",
+    "source": "c217fec8"
+  },
+  "a1-02-present-regular/support/6/translation": {
+    "text": "Vous ne trouvez pas le chemin.",
+    "source": "0bc642ca"
+  },
+  "a1-02-present-regular/support/7/explanation": {
+    "text": "Avec [[sie]] (elle) : [[wart-]] + [[e]] + [[t]] = [[wartet]].",
+    "source": "7d136739"
+  },
+  "a1-02-present-regular/support/7/translation": {
+    "text": "Elle attend son amie.",
+    "source": "144f92d3"
+  },
+  "a1-02-present-regular/support/8/explanation": {
+    "text": "Le radical se termine par [[d]] : on ajoute un [[e]] : [[du findest]].",
+    "source": "eb993ab4"
+  },
+  "a1-02-present-regular/support/8/prompt": {
+    "text": "Écris : « tu trouves » ([[finden]])",
+    "source": "b6983914"
+  },
+  "a1-02-present-regular/support/9/explanation": {
+    "text": "Question oui / non : le verbe vient en premier. [[warten]] avec [[du]] : [[wartest]].",
+    "source": "009475ef"
+  },
+  "a1-02-present-regular/support/9/translation": {
+    "text": "Tu attends depuis longtemps ?",
+    "source": "851b0386"
+  },
+  "a1-02-present-regular/support/10/explanation": {
+    "text": "Le radical [[putz-]] se termine par [[z]] : avec [[du]], on ajoute seulement [[-t]] : [[du putzt]].",
+    "source": "9cc9306c"
+  },
+  "a1-02-present-regular/support/10/prompt": {
+    "text": "Choisis la bonne forme : [[du]] + [[putzen]]",
+    "source": "e8bbbfcf"
+  },
+  "a1-02-present-regular/support/11/explanation": {
+    "text": "Après [[z]], on n’ajoute pas de [[s]] : [[du tanzt]].",
+    "source": "6876eb86"
+  },
+  "a1-02-present-regular/support/11/translation": {
+    "text": "Tu aimes danser, non ?",
+    "source": "f36b8ac1"
+  },
+  "a1-02-present-regular/support/12/explanation": {
+    "text": "Le radical [[heiß-]] se termine par [[ß]] : on dit [[du heißt]] et pas [[heißst]].",
+    "source": "8cc40535"
+  },
+  "a1-02-present-regular/support/12/translation": {
+    "text": "Comment tu t’appelles ?",
+    "source": "c0898039"
+  },
+  "a1-02-present-regular/support/13/explanation": {
+    "text": "Le radical [[reis-]] se termine par [[s]] : [[du reist]].",
+    "source": "50461557"
+  },
+  "a1-02-present-regular/support/13/prompt": {
+    "text": "Écris : « tu voyages » ([[reisen]])",
+    "source": "3bd13a5a"
+  },
+  "a1-02-present-regular/support/14/explanation": {
+    "text": "Avec [[du]] et un radical en [[s]] : [[du reist]].",
+    "source": "0c30e6af"
+  },
+  "a1-02-present-regular/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "word/brauchen/meaning": {
+    "text": "avoir besoin de",
+    "source": "e8639d06"
+  },
+  "word/brauchen/exampleTranslation": {
+    "text": "J’ai besoin d’un stylo.",
+    "source": "6220bad1"
+  },
+  "word/suchen/meaning": {
+    "text": "chercher",
+    "source": "0017b948"
+  },
+  "word/suchen/exampleTranslation": {
+    "text": "Nous cherchons un appartement.",
+    "source": "f434a73a"
+  },
+  "word/finden/meaning": {
+    "text": "trouver",
+    "source": "18dae767"
+  },
+  "word/finden/exampleTranslation": {
+    "text": "Il ne trouve pas sa clé.",
+    "source": "a3a8a487"
+  },
+  "word/warten/meaning": {
+    "text": "attendre",
+    "source": "f33e7494"
+  },
+  "word/warten/exampleTranslation": {
+    "text": "Tu attends le bus.",
+    "source": "cafe6ddb"
+  },
+  "word/tanzen/meaning": {
+    "text": "danser",
+    "source": "fcbd6c91"
+  },
+  "word/tanzen/exampleTranslation": {
+    "text": "Elle danse très bien.",
+    "source": "ef2ffb40"
+  },
+  "word/reisen/meaning": {
+    "text": "voyager",
+    "source": "8cb39f6f"
+  },
+  "word/reisen/exampleTranslation": {
+    "text": "En été, nous partons en Espagne.",
+    "source": "3cc3f162"
+  },
+  "word/lachen/meaning": {
+    "text": "rire",
+    "source": "6e0cba93"
+  },
+  "word/lachen/exampleTranslation": {
+    "text": "Le bébé rit.",
+    "source": "dfdf424c"
+  },
+  "word/weinen/meaning": {
+    "text": "pleurer",
+    "source": "e7387ffd"
+  },
+  "word/weinen/exampleTranslation": {
+    "text": "Pourquoi pleures-tu ?",
+    "source": "3b19e042"
+  },
+  "word/zeigen/meaning": {
+    "text": "montrer",
+    "source": "6c05d662"
+  },
+  "word/zeigen/exampleTranslation": {
+    "text": "Je te montre ma chambre.",
+    "source": "fae07d84"
+  },
+  "word/sagen/meaning": {
+    "text": "dire",
+    "source": "1b1a718d"
+  },
+  "word/sagen/exampleTranslation": {
+    "text": "Qu’est-ce que tu dis ?",
+    "source": "a0a43d85"
+  },
+  "word/glauben/meaning": {
+    "text": "croire, penser",
+    "source": "8c282855"
+  },
+  "word/glauben/exampleTranslation": {
+    "text": "Je crois qu’il vient aujourd’hui.",
+    "source": "0961cb55"
+  },
+  "word/hoffen/meaning": {
+    "text": "espérer",
+    "source": "dc1656c0"
+  },
+  "word/hoffen/exampleTranslation": {
+    "text": "Nous espérons qu’il ne va pas pleuvoir.",
+    "source": "d182b6ef"
+  },
+  "word/wünschen/meaning": {
+    "text": "souhaiter",
+    "source": "688aee2d"
+  },
+  "word/wünschen/exampleTranslation": {
+    "text": "Je te souhaite bonne chance.",
+    "source": "6b05cf73"
+  },
+  "word/bauen/meaning": {
+    "text": "construire",
+    "source": "c5b4f272"
+  },
+  "word/bauen/exampleTranslation": {
+    "text": "Mon voisin construit une maison.",
+    "source": "df681cf9"
+  },
+  "word/malen/meaning": {
+    "text": "peindre",
+    "source": "6685f2e9"
+  },
+  "word/malen/exampleTranslation": {
+    "text": "Les enfants peignent un tableau.",
+    "source": "a7d75454"
+  },
+  "word/putzen/meaning": {
+    "text": "nettoyer",
+    "source": "7b716279"
+  },
+  "word/putzen/exampleTranslation": {
+    "text": "Le samedi, tu nettoies la salle de bains.",
+    "source": "6faad497"
+  },
+  "word/holen/meaning": {
+    "text": "aller chercher",
+    "source": "df563af1"
+  },
+  "word/holen/exampleTranslation": {
+    "text": "Je vais chercher du pain à la boulangerie.",
+    "source": "8f48333b"
+  },
+  "word/legen/meaning": {
+    "text": "poser (à plat)",
+    "source": "9eec3c79"
+  },
+  "word/legen/exampleTranslation": {
+    "text": "Il pose le livre sur la table.",
+    "source": "2e1d32b5"
+  },
+  "word/stellen/meaning": {
+    "text": "poser (debout)",
+    "source": "a60127d2"
+  },
+  "word/stellen/exampleTranslation": {
+    "text": "Je mets la bouteille au réfrigérateur.",
+    "source": "33be70c0"
+  },
+  "word/besuchen/meaning": {
+    "text": "rendre visite à",
+    "source": "bc69dad2"
+  },
+  "word/besuchen/exampleTranslation": {
+    "text": "Le dimanche, nous rendons visite à notre grand-mère.",
+    "source": "20351b80"
+  },
+  "word/erklären/meaning": {
+    "text": "expliquer",
+    "source": "b2193b42"
+  },
+  "word/erklären/exampleTranslation": {
+    "text": "La professeure explique la règle.",
+    "source": "c2d28087"
+  },
+  "word/erzählen/meaning": {
+    "text": "raconter",
+    "source": "b3184946"
+  },
+  "word/erzählen/exampleTranslation": {
+    "text": "Mon père raconte une histoire.",
+    "source": "2d874369"
+  },
+  "word/üben/meaning": {
+    "text": "s’entraîner",
+    "source": "5a6e0850"
+  },
+  "word/üben/exampleTranslation": {
+    "text": "Je m’entraîne en allemand tous les jours.",
+    "source": "a39b88a1"
   }
 }

@@ -2,5 +2,513 @@
   "a1-01-numbers/title": {
     "text": "Les nombres de 21 à un million",
     "source": "c1811237"
+  },
+  "a1-01-numbers/sections/0/title": {
+    "text": "Les dizaines",
+    "source": "dae2ba42"
+  },
+  "a1-01-numbers/sections/0/body": {
+    "text": "Les dizaines se terminent par [[-zig]] : [[vierzig]], [[fünfzig]], [[achtzig]], [[neunzig]].\nAttention à trois nombres : [[dreißig]] se termine par [[-ßig]], [[sechzig]] perd le [[s]] et [[siebzig]] perd le [[en]].",
+    "source": "d5d7e877"
+  },
+  "a1-01-numbers/sections/0/phrases/0/translation": {
+    "text": "vingt",
+    "source": "a291ae67"
+  },
+  "a1-01-numbers/sections/0/phrases/1/translation": {
+    "text": "trente",
+    "source": "19c96de3"
+  },
+  "a1-01-numbers/sections/0/phrases/1/hint": {
+    "text": "draïssich",
+    "source": "eee258f7"
+  },
+  "a1-01-numbers/sections/0/phrases/2/translation": {
+    "text": "quarante",
+    "source": "2a707d7e"
+  },
+  "a1-01-numbers/sections/0/phrases/3/translation": {
+    "text": "cinquante",
+    "source": "0a04a072"
+  },
+  "a1-01-numbers/sections/0/phrases/4/translation": {
+    "text": "soixante",
+    "source": "ffcfb940"
+  },
+  "a1-01-numbers/sections/0/phrases/5/translation": {
+    "text": "soixante-dix",
+    "source": "8c551249"
+  },
+  "a1-01-numbers/sections/0/phrases/6/translation": {
+    "text": "quatre-vingts",
+    "source": "a2b2c94e"
+  },
+  "a1-01-numbers/sections/0/phrases/7/translation": {
+    "text": "quatre-vingt-dix",
+    "source": "939efecb"
+  },
+  "a1-01-numbers/sections/1/title": {
+    "text": "De 21 à 99 : les unités d’abord",
+    "source": "16ee4468"
+  },
+  "a1-01-numbers/sections/1/body": {
+    "text": "On dit d’abord les unités, puis [[und]], puis les dizaines, et on écrit tout en un seul mot : [[einundzwanzig]] = vingt et un.\nAvec 1, on dit [[ein]] et pas [[eins]] : [[einunddreißig]].",
+    "source": "bc191bfb"
+  },
+  "a1-01-numbers/sections/1/phrases/0/translation": {
+    "text": "vingt et un",
+    "source": "02915ee6"
+  },
+  "a1-01-numbers/sections/1/phrases/1/translation": {
+    "text": "trente-quatre",
+    "source": "0114921e"
+  },
+  "a1-01-numbers/sections/1/phrases/2/translation": {
+    "text": "cinquante-huit",
+    "source": "fb18d11a"
+  },
+  "a1-01-numbers/sections/1/phrases/3/translation": {
+    "text": "quatre-vingt-dix-neuf",
+    "source": "bc8d8bf1"
+  },
+  "a1-01-numbers/sections/2/title": {
+    "text": "Les centaines et les milliers",
+    "source": "262d94f7"
+  },
+  "a1-01-numbers/sections/2/body": {
+    "text": "[[hundert]] = cent, [[tausend]] = mille. On met le nombre devant et on écrit tout en un seul mot : [[dreihundert]] = 300.\nEnsuite, on ajoute le reste comme tu l’as appris : 365 = [[dreihundertfünfundsechzig]].\nMais [[die Million]] s’écrit séparément : [[zwei Millionen]].",
+    "source": "4cd9fa6e"
+  },
+  "a1-01-numbers/sections/2/phrases/0/translation": {
+    "text": "cent",
+    "source": "789380ea"
+  },
+  "a1-01-numbers/sections/2/phrases/1/translation": {
+    "text": "deux cent cinquante",
+    "source": "b4af8e01"
+  },
+  "a1-01-numbers/sections/2/phrases/2/translation": {
+    "text": "mille",
+    "source": "03bcbbdb"
+  },
+  "a1-01-numbers/sections/2/phrases/3/translation": {
+    "text": "deux mille vingt-six",
+    "source": "83773ba1"
+  },
+  "a1-01-numbers/sections/3/title": {
+    "text": "Le calcul",
+    "source": "6c073ffa"
+  },
+  "a1-01-numbers/sections/3/body": {
+    "text": "L’addition : [[plus]], la soustraction : [[minus]], la multiplication : [[mal]], et le résultat avec [[ist]] : [[Drei mal vier ist zwölf.]]",
+    "source": "5b0de2e3"
+  },
+  "a1-01-numbers/sections/3/phrases/0/translation": {
+    "text": "Deux plus trois égale cinq.",
+    "source": "95fe51e4"
+  },
+  "a1-01-numbers/sections/3/phrases/1/translation": {
+    "text": "Dix moins quatre égale six.",
+    "source": "6cb1e135"
+  },
+  "a1-01-numbers/sections/3/phrases/2/translation": {
+    "text": "Trois fois quatre égale douze.",
+    "source": "7a59e9ba"
+  },
+  "a1-01-numbers/examples/0/translation": {
+    "text": "Ma mère a quarante-deux ans.",
+    "source": "8f8183ab"
+  },
+  "a1-01-numbers/examples/1/translation": {
+    "text": "Ça coûte vingt-cinq euros.",
+    "source": "56b79efe"
+  },
+  "a1-01-numbers/examples/2/translation": {
+    "text": "J’habite dans la chambre 112.",
+    "source": "32a77139"
+  },
+  "a1-01-numbers/examples/3/translation": {
+    "text": "La ville a trois mille habitants.",
+    "source": "98e3068e"
+  },
+  "a1-01-numbers/examples/4/translation": {
+    "text": "Vingt fois cinq égale cent.",
+    "source": "9a8b6d50"
+  },
+  "a1-01-numbers/examples/5/translation": {
+    "text": "Il y a combien d’élèves dans le cours ? – Environ trente.",
+    "source": "17eee4f8"
+  },
+  "a1-01-numbers/exercises/0/explanation": {
+    "text": "On lit d’abord les unités : [[sieben]] (7) [[und]] [[vierzig]] (40) = 47. Et pas 74, car en allemand les unités viennent avant les dizaines.",
+    "source": "0064f2b7"
+  },
+  "a1-01-numbers/exercises/0/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/exercises/1/explanation": {
+    "text": "30 = [[dreißig]] avec [[ß]] : c’est la seule dizaine qui ne se termine pas par [[-zig]]. [[dreizehn]], c’est 13.",
+    "source": "bca2d413"
+  },
+  "a1-01-numbers/exercises/1/translation": {
+    "text": "dix, vingt, trente, quarante",
+    "source": "87622ae5"
+  },
+  "a1-01-numbers/exercises/2/explanation": {
+    "text": "D’abord les unités, puis [[und]], puis les dizaines : [[einundzwanzig]]. Avec 1, on dit [[ein]] et pas [[eins]].",
+    "source": "d750c5cd"
+  },
+  "a1-01-numbers/exercises/2/prompt": {
+    "text": "Comment écrit-on 21 en allemand ?",
+    "source": "2226d4aa"
+  },
+  "a1-01-numbers/exercises/3/explanation": {
+    "text": "La multiplication se dit avec [[mal]], et le résultat vient après [[ist]] : [[Drei mal vier ist zwölf.]]",
+    "source": "83d9f841"
+  },
+  "a1-01-numbers/exercises/3/translation": {
+    "text": "Trois fois quatre égale douze.",
+    "source": "7a59e9ba"
+  },
+  "a1-01-numbers/exercises/4/explanation": {
+    "text": "100 = [[hundert]], et 200 = [[zweihundert]].",
+    "source": "c4a10dd8"
+  },
+  "a1-01-numbers/exercises/4/prompt": {
+    "text": "Écris en allemand : 100",
+    "source": "8f1956e3"
+  },
+  "a1-01-numbers/quiz/0/prompt": {
+    "text": "Comment écrit-on correctement 60 ?",
+    "source": "064ba0d7"
+  },
+  "a1-01-numbers/quiz/1/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/quiz/2/translation": {
+    "text": "Mon père a cinquante et un ans.",
+    "source": "b538d50e"
+  },
+  "a1-01-numbers/quiz/3/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/quiz/4/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-01-numbers/quiz/4/answer": {
+    "text": "Neuf moins trois égale six.",
+    "source": "c493fc6e"
+  },
+  "a1-01-numbers/quiz/4/distractors/0": {
+    "text": "Neuf plus trois égale douze.",
+    "source": "40a0ba64"
+  },
+  "a1-01-numbers/quiz/4/distractors/1": {
+    "text": "Neuf fois trois égale vingt-sept.",
+    "source": "5f0d6001"
+  },
+  "a1-01-numbers/support/0/explanation": {
+    "text": "Dans 70, [[sieben]] perd le [[en]] : [[siebzig]]. [[siebzehn]], c’est 17.",
+    "source": "b7d39507"
+  },
+  "a1-01-numbers/support/0/prompt": {
+    "text": "Comment écrit-on correctement 70 ?",
+    "source": "a41a0cf6"
+  },
+  "a1-01-numbers/support/1/explanation": {
+    "text": "[[-zig]] indique une dizaine : [[neunzig]] = 90, et [[neunzehn]] = 19.",
+    "source": "74cf8b37"
+  },
+  "a1-01-numbers/support/1/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/support/2/explanation": {
+    "text": "60 = [[sechzig]] : [[sechs]] perd le [[s]], comme dans [[sechzehn]].",
+    "source": "b7e6859f"
+  },
+  "a1-01-numbers/support/2/translation": {
+    "text": "quarante, cinquante, soixante, soixante-dix",
+    "source": "c4e99be6"
+  },
+  "a1-01-numbers/support/3/explanation": {
+    "text": "30 = [[dreißig]] avec [[ß]] (tu peux aussi écrire [[dreissig]]). C’est la seule dizaine sans [[-zig]].",
+    "source": "6cac060a"
+  },
+  "a1-01-numbers/support/3/prompt": {
+    "text": "Écris en allemand : 30",
+    "source": "bcc50e73"
+  },
+  "a1-01-numbers/support/4/explanation": {
+    "text": "Les unités d’abord : [[fünf]] (5) [[und]] [[sechzig]] (60) = 65.",
+    "source": "90167582"
+  },
+  "a1-01-numbers/support/4/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/support/5/explanation": {
+    "text": "32 = [[zwei]] + [[und]] + [[dreißig]]. [[dreiundzwanzig]], c’est 23.",
+    "source": "205a2b2c"
+  },
+  "a1-01-numbers/support/5/prompt": {
+    "text": "Comment écrit-on 32 en allemand ?",
+    "source": "b0ca77b6"
+  },
+  "a1-01-numbers/support/6/explanation": {
+    "text": "Avec 1 dans les nombres composés, on dit [[ein]] : [[einunddreißig]].",
+    "source": "b54b6982"
+  },
+  "a1-01-numbers/support/6/translation": {
+    "text": "Ça coûte trente et un euros.",
+    "source": "015f9436"
+  },
+  "a1-01-numbers/support/7/explanation": {
+    "text": "78 s’écrit en un seul mot : [[achtundsiebzig]]. Et pour l’âge : [[… ist … Jahre alt]].",
+    "source": "bd5ef697"
+  },
+  "a1-01-numbers/support/7/translation": {
+    "text": "Ma grand-mère a soixante-dix-huit ans.",
+    "source": "33c3fdb1"
+  },
+  "a1-01-numbers/support/8/prompt": {
+    "text": "Quel est ce nombre ?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/support/9/explanation": {
+    "text": "Le nombre se place devant [[hundert]] : [[dreihundert]]. [[hundertdrei]], c’est 103.",
+    "source": "fbcda3eb"
+  },
+  "a1-01-numbers/support/9/prompt": {
+    "text": "Comment écrit-on 300 en allemand ?",
+    "source": "65631ece"
+  },
+  "a1-01-numbers/support/10/explanation": {
+    "text": "À partir de deux, on met le pluriel : [[vier Millionen]], mais [[eine Million]] au singulier.",
+    "source": "551cc2cf"
+  },
+  "a1-01-numbers/support/10/translation": {
+    "text": "Berlin a environ quatre millions d’habitants.",
+    "source": "de2e5577"
+  },
+  "a1-01-numbers/support/11/explanation": {
+    "text": "1000 = [[tausend]], et 2000 = [[zweitausend]].",
+    "source": "951f3374"
+  },
+  "a1-01-numbers/support/11/prompt": {
+    "text": "Écris en allemand : 1000",
+    "source": "17e3ae29"
+  },
+  "a1-01-numbers/support/12/explanation": {
+    "text": "L’addition se dit avec [[plus]] : 2 + 2 = 4.",
+    "source": "08f57526"
+  },
+  "a1-01-numbers/support/12/translation": {
+    "text": "Deux plus deux égale quatre.",
+    "source": "8ace5310"
+  },
+  "a1-01-numbers/support/13/explanation": {
+    "text": "La multiplication se dit avec [[mal]], et le résultat vient après [[ist]].",
+    "source": "df461106"
+  },
+  "a1-01-numbers/support/13/prompt": {
+    "text": "Comment dit-on : 5 × 6 = 30 ?",
+    "source": "381e0b55"
+  },
+  "a1-01-numbers/support/14/explanation": {
+    "text": "La soustraction se dit avec [[minus]], puis viennent [[ist]] et le résultat.",
+    "source": "5de58efd"
+  },
+  "a1-01-numbers/support/14/translation": {
+    "text": "Vingt moins cinq égale quinze.",
+    "source": "64531538"
+  },
+  "word/dreißig/meaning": {
+    "text": "trente",
+    "source": "19c96de3"
+  },
+  "word/dreißig/exampleTranslation": {
+    "text": "Le mois a trente jours.",
+    "source": "f457f73a"
+  },
+  "word/vierzig/meaning": {
+    "text": "quarante",
+    "source": "2a707d7e"
+  },
+  "word/vierzig/exampleTranslation": {
+    "text": "Mon oncle a quarante ans.",
+    "source": "752dfc15"
+  },
+  "word/fünfzig/meaning": {
+    "text": "cinquante",
+    "source": "0a04a072"
+  },
+  "word/fünfzig/exampleTranslation": {
+    "text": "La veste coûte cinquante euros.",
+    "source": "c0c9fa85"
+  },
+  "word/sechzig/meaning": {
+    "text": "soixante",
+    "source": "ffcfb940"
+  },
+  "word/sechzig/exampleTranslation": {
+    "text": "Une heure a soixante minutes.",
+    "source": "b7bc2621"
+  },
+  "word/siebzig/meaning": {
+    "text": "soixante-dix",
+    "source": "8c551249"
+  },
+  "word/siebzig/exampleTranslation": {
+    "text": "Mon grand-père a soixante-dix ans.",
+    "source": "e36e830a"
+  },
+  "word/achtzig/meaning": {
+    "text": "quatre-vingts",
+    "source": "a2b2c94e"
+  },
+  "word/achtzig/exampleTranslation": {
+    "text": "Le cours a quatre-vingts pages.",
+    "source": "d50fa03e"
+  },
+  "word/neunzig/meaning": {
+    "text": "quatre-vingt-dix",
+    "source": "939efecb"
+  },
+  "word/neunzig/exampleTranslation": {
+    "text": "Le match dure quatre-vingt-dix minutes.",
+    "source": "914bb2e0"
+  },
+  "word/hundert/meaning": {
+    "text": "cent",
+    "source": "789380ea"
+  },
+  "word/hundert/exampleTranslation": {
+    "text": "Le téléphone coûte cent euros.",
+    "source": "1825d677"
+  },
+  "word/tausend/meaning": {
+    "text": "mille",
+    "source": "03bcbbdb"
+  },
+  "word/tausend/exampleTranslation": {
+    "text": "Mille personnes habitent dans notre village.",
+    "source": "5003dc97"
+  },
+  "word/die Million/meaning": {
+    "text": "le million",
+    "source": "e84c70ab"
+  },
+  "word/die Million/exampleTranslation": {
+    "text": "La ville a un million d’habitants.",
+    "source": "150e5a49"
+  },
+  "word/die Hälfte/meaning": {
+    "text": "la moitié",
+    "source": "92099ba7"
+  },
+  "word/die Hälfte/exampleTranslation": {
+    "text": "La moitié de dix, c’est cinq.",
+    "source": "3c3abca6"
+  },
+  "word/plus/meaning": {
+    "text": "plus (+)",
+    "source": "5d2b8621"
+  },
+  "word/plus/exampleTranslation": {
+    "text": "Trois plus quatre égale sept.",
+    "source": "857a5cbc"
+  },
+  "word/minus/meaning": {
+    "text": "moins (−)",
+    "source": "7e76552f"
+  },
+  "word/minus/exampleTranslation": {
+    "text": "Dix moins deux égale huit.",
+    "source": "50b0188d"
+  },
+  "word/mal/meaning": {
+    "text": "fois (×)",
+    "source": "723ce9a1"
+  },
+  "word/mal/exampleTranslation": {
+    "text": "Deux fois cinq égale dix.",
+    "source": "b5927499"
+  },
+  "word/rechnen/meaning": {
+    "text": "calculer",
+    "source": "4b7377e8"
+  },
+  "word/rechnen/exampleTranslation": {
+    "text": "Mon fils aime calculer.",
+    "source": "0ad8adf9"
+  },
+  "word/ungefähr/meaning": {
+    "text": "environ",
+    "source": "896c42c9"
+  },
+  "word/ungefähr/exampleTranslation": {
+    "text": "Le trajet dure environ vingt minutes.",
+    "source": "96ac30ed"
+  },
+  "word/genau/meaning": {
+    "text": "exactement",
+    "source": "d32035da"
+  },
+  "word/genau/exampleTranslation": {
+    "text": "Ça coûte exactement dix euros.",
+    "source": "52a79634"
+  },
+  "word/wie viele/meaning": {
+    "text": "combien de (ce qui se compte)",
+    "source": "eed91dfa"
+  },
+  "word/wie viele/exampleTranslation": {
+    "text": "Combien d’enfants as-tu ?",
+    "source": "cf4995fe"
+  },
+  "word/die Menge/meaning": {
+    "text": "la quantité",
+    "source": "38ddd8bf"
+  },
+  "word/die Menge/exampleTranslation": {
+    "text": "C’est une grande quantité.",
+    "source": "5130080a"
+  },
+  "word/das Prozent/meaning": {
+    "text": "le pour cent (%)",
+    "source": "c0d9bbca"
+  },
+  "word/das Prozent/exampleTranslation": {
+    "text": "Aujourd’hui, il y a vingt pour cent de réduction.",
+    "source": "fdef7b06"
+  },
+  "word/der Cent/meaning": {
+    "text": "le centime",
+    "source": "c8782309"
+  },
+  "word/der Cent/exampleTranslation": {
+    "text": "Un euro, c’est cent centimes.",
+    "source": "4a4df98b"
+  },
+  "word/das Ergebnis/meaning": {
+    "text": "le résultat",
+    "source": "07e6b83c"
+  },
+  "word/das Ergebnis/exampleTranslation": {
+    "text": "Le résultat est juste.",
+    "source": "48b1c9ef"
+  },
+  "word/der Rest/meaning": {
+    "text": "le reste",
+    "source": "23da3a24"
+  },
+  "word/der Rest/exampleTranslation": {
+    "text": "Je paie le reste demain.",
+    "source": "288f4109"
   }
 }
