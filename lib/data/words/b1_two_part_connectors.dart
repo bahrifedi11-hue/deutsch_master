@@ -1,0 +1,143 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 20 من B1: المسرح والفنون.
+const b1TwoPartConnectorsWords = <Word>[
+  Word(
+    'sowohl … als auch',
+    'هذا وذاك معاً',
+    'Sie mag sowohl Theater als auch Kino.',
+    'تحبّ المسرح والسينما معاً.',
+  ),
+  Word(
+    'weder … noch',
+    'لا هذا ولا ذاك',
+    'Ich kenne weder den Film noch das Buch.',
+    'لا أعرف الفيلم ولا الكتاب.',
+  ),
+  Word(
+    'entweder … oder',
+    'إمّا … أو',
+    'Wir treffen uns entweder heute oder morgen.',
+    'نلتقي إمّا اليوم أو غداً.',
+  ),
+  Word(
+    'nicht nur … sondern auch',
+    'ليس فقط … بل أيضاً',
+    'Er ist nicht nur nett, sondern auch hilfsbereit.',
+    'ليس لطيفاً فقط، بل يحبّ المساعدة أيضاً.',
+  ),
+  Word(
+    'zwar … aber',
+    'صحيح أنّ … لكن',
+    'Das Bild ist zwar alt, aber nicht wertvoll.',
+    'صحيح أنّ اللوحة قديمة، لكنّها ليست ثمينة.',
+  ),
+  Word.noun(
+    _die,
+    'Aufführung',
+    'Aufführungen',
+    'عرض (مسرحي)',
+    'Die Aufführung dauerte fast drei Stunden.',
+    'استمرّ العرض نحو ثلاث ساعات.',
+  ),
+  Word.noun(
+    _die,
+    'Bühne',
+    'Bühnen',
+    'خشبة المسرح',
+    'Am Ende standen alle auf der Bühne.',
+    'في النهاية وقف الجميع على خشبة المسرح.',
+  ),
+  Word.noun(
+    _der,
+    'Schauspieler',
+    'Schauspieler',
+    'ممثّل',
+    'Der Schauspieler hat seinen Text vergessen.',
+    'نسي الممثّل نصّه.',
+  ),
+  Word.noun(
+    _die,
+    'Schauspielerin',
+    'Schauspielerinnen',
+    'ممثّلة',
+    'Die Schauspielerin spielt eine alte Königin.',
+    'تؤدّي الممثّلة دور ملكة عجوز.',
+  ),
+  Word.noun(
+    _das,
+    'Publikum',
+    null,
+    'جمهور',
+    'Das Publikum lachte laut.',
+    'ضحك الجمهور بصوت عالٍ.',
+  ),
+  Word.noun(
+    _der,
+    'Applaus',
+    null,
+    'تصفيق',
+    'Nach dem Konzert gab es langen Applaus.',
+    'كان هناك تصفيق طويل بعد الحفل.',
+  ),
+  Word.noun(
+    _das,
+    'Gemälde',
+    'Gemälde',
+    'لوحة مرسومة',
+    'Das Gemälde wurde für eine Million verkauft.',
+    'بيعت اللوحة بمليون.',
+  ),
+  Word.noun(
+    _der,
+    'Künstler',
+    'Künstler',
+    'فنّان',
+    'Der Künstler arbeitet in einer alten Fabrik.',
+    'يعمل الفنّان في مصنع قديم.',
+  ),
+  Word.noun(
+    _die,
+    'Künstlerin',
+    'Künstlerinnen',
+    'فنّانة',
+    'Die Künstlerin zeigt ihre Bilder in Köln.',
+    'تعرض الفنّانة لوحاتها في كولونيا.',
+  ),
+  Word.noun(
+    _die,
+    'Oper',
+    'Opern',
+    'أوبرا',
+    'Wir hatten Karten für die Oper.',
+    'كانت عندنا تذاكر للأوبرا.',
+  ),
+  Word.noun(
+    _das,
+    'Orchester',
+    'Orchester',
+    'فرقة موسيقية كبيرة',
+    'Im Orchester spielen achtzig Musiker.',
+    'يعزف في الفرقة الموسيقية ثمانون موسيقياً.',
+  ),
+  Word.noun(
+    _die,
+    'Premiere',
+    'Premieren',
+    'العرض الأوّل',
+    'Zur Premiere kamen viele Journalisten.',
+    'حضر صحفيون كثيرون العرض الأوّل.',
+  ),
+  Word.noun(
+    _das,
+    'Theaterstück',
+    'Theaterstücke',
+    'مسرحية',
+    'Das Theaterstück handelt von zwei Schwestern.',
+    'تحكي المسرحية عن أختين.',
+  ),
+];

@@ -93,7 +93,12 @@ class TypingExercise extends Exercise {
   bool accepts(String input) => normalize(input) == normalize(answer);
 
   static String normalize(String text) {
-    var s = text.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+    // «sowohl … als auch» تتكتب بلا النقاط زادة.
+    var s = text
+        .replaceAll(RegExp(r'…|\.\.\.'), ' ')
+        .trim()
+        .toLowerCase()
+        .replaceAll(RegExp(r'\s+'), ' ');
     s = s.replaceFirst(RegExp(r'^(der|die|das) '), '');
     return s
         .replaceAll('ä', 'ae')

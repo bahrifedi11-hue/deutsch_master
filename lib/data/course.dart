@@ -116,10 +116,14 @@ import 'lessons/a2_family_celebrations.dart';
 import 'lessons/a2_customs.dart';
 import 'lessons/a2_future.dart';
 import 'lessons/b1_adjective_endings.dart';
+import 'lessons/b1_consequence.dart';
 import 'lessons/b1_genitive.dart';
 import 'lessons/b1_genitive_or_von.dart';
 import 'lessons/b1_genitive_prepositions.dart';
+import 'lessons/b1_je_desto.dart';
 import 'lessons/b1_n_declension.dart';
+import 'lessons/b1_obwohl.dart';
+import 'lessons/b1_ohne_statt.dart';
 import 'lessons/b1_passive_modal.dart';
 import 'lessons/b1_passive_past.dart';
 import 'lessons/b1_passive_present.dart';
@@ -128,8 +132,10 @@ import 'lessons/b1_past_irregular.dart';
 import 'lessons/b1_past_mixed.dart';
 import 'lessons/b1_past_perfect.dart';
 import 'lessons/b1_past_regular.dart';
+import 'lessons/b1_purpose.dart';
 import 'lessons/b1_state_passive.dart';
 import 'lessons/b1_time_clauses.dart';
+import 'lessons/b1_two_part_connectors.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -338,6 +344,12 @@ abstract final class Course {
         b1PassiveModal,
         b1StatePassive,
         b1PassiveProcesses,
+        b1Obwohl,
+        b1Purpose,
+        b1OhneStatt,
+        b1Consequence,
+        b1TwoPartConnectors,
+        b1JeDesto,
       ],
     ),
     LevelDefinition(

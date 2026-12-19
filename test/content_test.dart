@@ -253,6 +253,9 @@ void main() {
       expect(e.accepts('grau'), isFalse);
       const n = TypingExercise(prompt: 'p', answer: 'die Straße');
       expect(n.accepts('Strasse'), isTrue);
+      const c = TypingExercise(prompt: 'p', answer: 'weder … noch');
+      expect(c.accepts('weder noch'), isTrue);
+      expect(c.accepts('weder...noch'), isTrue);
     });
 
     test('الكلمة: الأداة والجمع', () {

@@ -73,7 +73,12 @@ void main() {
       expect(
         [
           for (final w in written[i].words)
-            w.hasPlural ? '${w.display} / ${w.pluralDisplay}' : w.display,
+            if (w.hasPlural)
+              '${w.display} / ${w.pluralDisplay}'
+            else if (w.pluralOnly)
+              '${w.display} (Pl.)'
+            else
+              w.display,
         ],
         lessons[i + 1],
         reason: ids[i],

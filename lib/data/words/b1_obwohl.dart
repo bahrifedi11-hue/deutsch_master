@@ -1,0 +1,143 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 16 من B1: الرياضة والمنافسة.
+const b1ObwohlWords = <Word>[
+  Word(
+    'obwohl',
+    'رغم أنّ',
+    'Obwohl es kalt ist, trägt er keine Jacke.',
+    'لا يلبس سترة رغم أنّ الجوّ بارد.',
+  ),
+  Word.noun(
+    _der,
+    'Muskel',
+    'Muskeln',
+    'عضلة',
+    'Nach dem Training tun mir alle Muskeln weh.',
+    'تؤلمني كلّ عضلاتي بعد التمرين.',
+  ),
+  Word.noun(
+    _die,
+    'Ausdauer',
+    null,
+    'قدرة على التحمّل',
+    'Beim Schwimmen braucht man viel Ausdauer.',
+    'تحتاج السباحة إلى قدرة كبيرة على التحمّل.',
+  ),
+  Word.noun(
+    _die,
+    'Kraft',
+    'Kräfte',
+    'قوّة',
+    'Am Ende hatte ich keine Kraft mehr.',
+    'في النهاية لم تبقَ لي قوّة.',
+  ),
+  Word(
+    'sich dehnen',
+    'يمطّ عضلاته',
+    'Nach dem Laufen dehne ich mich zehn Minuten.',
+    'أمطّ عضلاتي عشر دقائق بعد الركض.',
+  ),
+  Word.noun(
+    _der,
+    'Muskelkater',
+    null,
+    'ألم العضلات بعد الرياضة',
+    'Gestern war ich klettern, heute habe ich Muskelkater.',
+    'تسلّقت أمس، واليوم عضلاتي تؤلمني.',
+  ),
+  Word.noun(
+    _der,
+    'Wettkampf',
+    'Wettkämpfe',
+    'منافسة رياضية',
+    'Der Wettkampf findet am Samstag statt.',
+    'تُقام المنافسة يوم السبت.',
+  ),
+  Word.noun(
+    _der,
+    'Pokal',
+    'Pokale',
+    'كأس (جائزة)',
+    'Die Mannschaft hat den Pokal gewonnen.',
+    'فاز الفريق بالكأس.',
+  ),
+  Word(
+    'siegen',
+    'ينتصر',
+    'Unsere Mannschaft siegte mit 3:1.',
+    'انتصر فريقنا 3–1.',
+  ),
+  Word.noun(
+    _das,
+    'Unentschieden',
+    'Unentschieden',
+    'تعادل',
+    'Das Spiel endete mit einem Unentschieden.',
+    'انتهت المباراة بالتعادل.',
+  ),
+  Word.noun(
+    _der,
+    'Schiedsrichter',
+    'Schiedsrichter',
+    'حكم (في مباراة)',
+    'Der Schiedsrichter zeigte die rote Karte.',
+    'أشهر الحكم البطاقة الحمراء.',
+  ),
+  Word(
+    'antreten',
+    'يخوض (منافسة)',
+    'Sie tritt gegen die beste Spielerin an.',
+    'تخوض المباراة ضدّ أفضل لاعبة.',
+  ),
+  Word.noun(
+    _die,
+    'Meisterschaft',
+    'Meisterschaften',
+    'بطولة',
+    'Die Meisterschaft dauert zwei Wochen.',
+    'تستمرّ البطولة أسبوعين.',
+  ),
+  Word.noun(
+    _die,
+    'Bestzeit',
+    'Bestzeiten',
+    'أفضل زمن',
+    'Er lief die 100 Meter in neuer Bestzeit.',
+    'ركض 100 متر في أفضل زمن جديد له.',
+  ),
+  Word.noun(
+    _die,
+    'Medaille',
+    'Medaillen',
+    'ميدالية',
+    'Für den zweiten Platz gibt es eine silberne Medaille.',
+    'للمركز الثاني ميدالية فضّية.',
+  ),
+  Word.noun(
+    _der,
+    'Gegner',
+    'Gegner',
+    'خصم',
+    'Der Gegner war stärker als wir.',
+    'كان الخصم أقوى منّا.',
+  ),
+  Word.noun(
+    _die,
+    'Müdigkeit',
+    null,
+    'تعب / نعاس',
+    'Gegen die Müdigkeit hilft frische Luft.',
+    'يساعد الهواء النقيّ على طرد التعب.',
+  ),
+  Word(
+    'durchhalten',
+    'يصمد حتى النهاية',
+    'Halte durch, es sind nur noch zwei Kilometer!',
+    'اصمد، لم يبقَ إلّا كيلومتران!',
+  ),
+];
