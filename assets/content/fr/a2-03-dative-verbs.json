@@ -2,5 +2,445 @@
   "a2-03-dative-verbs/title": {
     "text": "Les verbes suivis du datif",
     "source": "3b573184"
+  },
+  "a2-03-dative-verbs/sections/0/title": {
+    "text": "Les verbes avec le datif seul",
+    "source": "d54e3683"
+  },
+  "a2-03-dative-verbs/sections/0/body": {
+    "text": "Certains verbes prennent le datif, même quand le français utilise un COD : [[Ich helfe dem Mann.]] (j’aide l’homme), et non [[den Mann]]. Apprends-les avec [[mir]] :",
+    "source": "4fe2931a"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/0/translation": {
+    "text": "aider",
+    "source": "d3900b24"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/1/translation": {
+    "text": "remercier",
+    "source": "c1ff0435"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/2/translation": {
+    "text": "appartenir à",
+    "source": "b79e7209"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/3/translation": {
+    "text": "plaire (au goût)",
+    "source": "8d82c39b"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/4/translation": {
+    "text": "manquer à",
+    "source": "b52aa968"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/5/translation": {
+    "text": "écouter (quelqu’un)",
+    "source": "5baa25dc"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/6/translation": {
+    "text": "faire confiance, suivre, croiser",
+    "source": "7931e640"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/7/translation": {
+    "text": "être d’accord, contredire",
+    "source": "b47f892d"
+  },
+  "a2-03-dative-verbs/sections/1/title": {
+    "text": "leidtun et fehlen",
+    "source": "e8165fc7"
+  },
+  "a2-03-dative-verbs/sections/1/body": {
+    "text": "Dans [[Es tut mir leid.]] (je suis désolé), la personne est au datif. C’est pareil chez le médecin : [[Was fehlt Ihnen?]] (qu’est-ce que vous avez ?)\nAvec [[fehlen]], la chose qui manque est le sujet, comme en français : [[Mir fehlen zwei Euro.]] (il me manque deux euros)",
+    "source": "c9e84820"
+  },
+  "a2-03-dative-verbs/examples/0/translation": {
+    "text": "Tu peux me rendre un service ? Aide-moi à porter, s’il te plaît.",
+    "source": "24d16eb2"
+  },
+  "a2-03-dative-verbs/examples/1/translation": {
+    "text": "À qui est la clé ? – Elle est au gardien.",
+    "source": "ef49f07b"
+  },
+  "a2-03-dative-verbs/examples/2/translation": {
+    "text": "Je remercie mes voisins pour leur aide.",
+    "source": "25622677"
+  },
+  "a2-03-dative-verbs/examples/3/translation": {
+    "text": "Je suis désolé, hier il y avait trop de bruit.",
+    "source": "2aafe250"
+  },
+  "a2-03-dative-verbs/examples/4/translation": {
+    "text": "Tu aimes la soupe ? – Oui, beaucoup !",
+    "source": "c591a0f5"
+  },
+  "a2-03-dative-verbs/exercises/0/explanation": {
+    "text": "[[helfen]] prend le datif : [[die Nachbarin → der Nachbarin]].",
+    "source": "3b5da2b6"
+  },
+  "a2-03-dative-verbs/exercises/0/translation": {
+    "text": "J’aide la voisine.",
+    "source": "8fa224c3"
+  },
+  "a2-03-dative-verbs/exercises/1/explanation": {
+    "text": "[[danken]] avec le datif : [[Ich danke dir.]] Mais [[besuchen]] et [[fragen]] prennent l’accusatif.",
+    "source": "8c2e5a10"
+  },
+  "a2-03-dative-verbs/exercises/1/prompt": {
+    "text": "Quel verbe prend le datif ?",
+    "source": "e902c07e"
+  },
+  "a2-03-dative-verbs/exercises/2/explanation": {
+    "text": "[[gehören]] avec le datif : [[mir]].",
+    "source": "1b3e585e"
+  },
+  "a2-03-dative-verbs/exercises/2/translation": {
+    "text": "Le vélo est à moi.",
+    "source": "f02fa05f"
+  },
+  "a2-03-dative-verbs/exercises/3/explanation": {
+    "text": "[[leidtun]] : [[tut … leid]], et la personne, [[mir]], est au datif.",
+    "source": "9a2aea20"
+  },
+  "a2-03-dative-verbs/exercises/3/translation": {
+    "text": "Je suis vraiment désolé.",
+    "source": "3d6e3bc7"
+  },
+  "a2-03-dative-verbs/exercises/4/explanation": {
+    "text": "[[zuhören]] avec le datif : [[Hör mir zu!]]",
+    "source": "201308c2"
+  },
+  "a2-03-dative-verbs/exercises/4/prompt": {
+    "text": "Complète : [[Hör ___ bitte zu!]] (moi)",
+    "source": "b4a9dc4c"
+  },
+  "a2-03-dative-verbs/quiz/0/translation": {
+    "text": "Nous remercions le gardien pour la réparation.",
+    "source": "fbe6df50"
+  },
+  "a2-03-dative-verbs/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-03-dative-verbs/quiz/2/translation": {
+    "text": "Excusez-moi, je peux vous aider ?",
+    "source": "c03e80f8"
+  },
+  "a2-03-dative-verbs/quiz/3/translation": {
+    "text": "Il me manque encore deux assiettes pour la fête.",
+    "source": "251d1bc2"
+  },
+  "a2-03-dative-verbs/quiz/4/prompt": {
+    "text": "Tu es en retard à un rendez-vous. Que dis-tu ?",
+    "source": "a9f278c2"
+  },
+  "a2-03-dative-verbs/support/0/explanation": {
+    "text": "[[schmecken]] avec le datif, au pluriel : [[den Kindern]].",
+    "source": "492be139"
+  },
+  "a2-03-dative-verbs/support/0/translation": {
+    "text": "Les enfants aiment le gâteau.",
+    "source": "e3fd0fee"
+  },
+  "a2-03-dative-verbs/support/1/explanation": {
+    "text": "[[besuchen]] avec l’accusatif : [[Ich besuche den Opa.]]",
+    "source": "78651df2"
+  },
+  "a2-03-dative-verbs/support/1/prompt": {
+    "text": "Quel verbe prend l’accusatif et non le datif ?",
+    "source": "876c079f"
+  },
+  "a2-03-dative-verbs/support/2/explanation": {
+    "text": "[[zustimmen]] avec le datif : [[dir]].",
+    "source": "5af5e477"
+  },
+  "a2-03-dative-verbs/support/2/translation": {
+    "text": "Je suis d’accord avec toi. C’est une bonne idée.",
+    "source": "2ce7cfe8"
+  },
+  "a2-03-dative-verbs/support/3/explanation": {
+    "text": "[[gehören]] avec le datif, et [[die Frau]] est féminin : [[der Frau]].",
+    "source": "4cb15908"
+  },
+  "a2-03-dative-verbs/support/3/prompt": {
+    "text": "Complète : [[Wem gehört die Tasche? – Sie gehört ___ Frau dort.]]",
+    "source": "173c493b"
+  },
+  "a2-03-dative-verbs/support/4/explanation": {
+    "text": "[[begegnen]] avec le datif : [[dem Nachbarn]].",
+    "source": "a2374bb0"
+  },
+  "a2-03-dative-verbs/support/4/translation": {
+    "text": "J’ai croisé le voisin dans la cage d’escalier.",
+    "source": "e824b5b8"
+  },
+  "a2-03-dative-verbs/support/5/explanation": {
+    "text": "[[folgen]] avec le datif, et [[der Weg]] est masculin : [[dem Weg]].",
+    "source": "832addc4"
+  },
+  "a2-03-dative-verbs/support/5/translation": {
+    "text": "Suivez le chemin jusqu’à l’église.",
+    "source": "7f7d4182"
+  },
+  "a2-03-dative-verbs/support/6/explanation": {
+    "text": "[[zuhören]] avec le datif : [[der Lehrerin]].",
+    "source": "eafc5b73"
+  },
+  "a2-03-dative-verbs/support/6/translation": {
+    "text": "Les enfants écoutent bien la professeure.",
+    "source": "e37ac27b"
+  },
+  "a2-03-dative-verbs/support/7/explanation": {
+    "text": "[[widersprechen]] avec le datif : [[meinem Chef]].",
+    "source": "7aa59066"
+  },
+  "a2-03-dative-verbs/support/7/prompt": {
+    "text": "Comment dis-tu : « Je contredis mon chef » ?",
+    "source": "bc84e2c4"
+  },
+  "a2-03-dative-verbs/support/8/explanation": {
+    "text": "La question chez le médecin : [[Was fehlt Ihnen?]]",
+    "source": "33698f46"
+  },
+  "a2-03-dative-verbs/support/8/translation": {
+    "text": "Qu’est-ce que vous avez ? – J’ai mal à la tête.",
+    "source": "0edc2824"
+  },
+  "a2-03-dative-verbs/support/9/explanation": {
+    "text": "Avec [[fehlen]], la personne qui sent le manque est au datif ([[mir]]).",
+    "source": "0da39406"
+  },
+  "a2-03-dative-verbs/support/9/prompt": {
+    "text": "Que veut dire [[Du fehlst mir.]] ?",
+    "source": "8252b008"
+  },
+  "a2-03-dative-verbs/support/9/answer": {
+    "text": "Tu me manques.",
+    "source": "a034c064"
+  },
+  "a2-03-dative-verbs/support/9/distractors/0": {
+    "text": "Il te manque des choses.",
+    "source": "e9903ee8"
+  },
+  "a2-03-dative-verbs/support/9/distractors/1": {
+    "text": "Tu as tort.",
+    "source": "a94d8d26"
+  },
+  "a2-03-dative-verbs/support/10/explanation": {
+    "text": "[[leidtun]] avec le datif : [[tut mir leid]].",
+    "source": "bedeb170"
+  },
+  "a2-03-dative-verbs/support/10/translation": {
+    "text": "J’ai de la peine pour ce pauvre homme.",
+    "source": "b71da56c"
+  },
+  "a2-03-dative-verbs/support/11/explanation": {
+    "text": "[[Es tut uns leid.]] : le sujet est [[es]].",
+    "source": "d1026525"
+  },
+  "a2-03-dative-verbs/support/11/prompt": {
+    "text": "Complète : [[Es ___ uns leid, wir kommen zu spät.]]",
+    "source": "60e3f3b8"
+  },
+  "a2-03-dative-verbs/support/12/explanation": {
+    "text": "La chose qui manque est le sujet : [[ein Stuhl]], et la personne est [[mir]].",
+    "source": "981bbb8c"
+  },
+  "a2-03-dative-verbs/support/12/translation": {
+    "text": "Il me manque encore une chaise.",
+    "source": "41b9734d"
+  },
+  "a2-03-dative-verbs/support/13/explanation": {
+    "text": "Le sujet est [[meine Familie]] (singulier) : [[fehlt]].",
+    "source": "37245401"
+  },
+  "a2-03-dative-verbs/support/13/translation": {
+    "text": "Ma famille me manque beaucoup.",
+    "source": "8533ab88"
+  },
+  "a2-03-dative-verbs/support/14/translation": {
+    "text": "Je suis désolé, madame Berger.",
+    "source": "0cc81890"
+  },
+  "word/danken/meaning": {
+    "text": "remercier",
+    "source": "c1ff0435"
+  },
+  "word/danken/exampleTranslation": {
+    "text": "Je te remercie pour ton aide.",
+    "source": "b4bac625"
+  },
+  "word/gehören/meaning": {
+    "text": "appartenir à, être à",
+    "source": "2ad1631e"
+  },
+  "word/gehören/exampleTranslation": {
+    "text": "À qui est le vélo dans la cour ?",
+    "source": "63c1c1ba"
+  },
+  "word/schmecken/meaning": {
+    "text": "avoir bon goût, plaire",
+    "source": "3a5ad8ee"
+  },
+  "word/schmecken/exampleTranslation": {
+    "text": "J’aime beaucoup le gâteau.",
+    "source": "618f12c5"
+  },
+  "word/fehlen/meaning": {
+    "text": "manquer",
+    "source": "83f37971"
+  },
+  "word/fehlen/exampleTranslation": {
+    "text": "Il me manque encore une chaise.",
+    "source": "41b9734d"
+  },
+  "word/zuhören/meaning": {
+    "text": "écouter (quelqu’un)",
+    "source": "726591f6"
+  },
+  "word/zuhören/exampleTranslation": {
+    "text": "Écoute-moi, s’il te plaît !",
+    "source": "bfb262dc"
+  },
+  "word/vertrauen/meaning": {
+    "text": "faire confiance à",
+    "source": "25808ad9"
+  },
+  "word/vertrauen/exampleTranslation": {
+    "text": "Je fais confiance à ma voisine.",
+    "source": "0652c219"
+  },
+  "word/folgen/meaning": {
+    "text": "suivre",
+    "source": "24191e07"
+  },
+  "word/folgen/exampleTranslation": {
+    "text": "Suivez-moi, s’il vous plaît !",
+    "source": "3f36c1c2"
+  },
+  "word/begegnen/meaning": {
+    "text": "croiser, rencontrer par hasard",
+    "source": "791c4e59"
+  },
+  "word/begegnen/exampleTranslation": {
+    "text": "Je l’ai croisé dans la cage d’escalier.",
+    "source": "2d6aeb06"
+  },
+  "word/zustimmen/meaning": {
+    "text": "être d’accord avec",
+    "source": "865b8aeb"
+  },
+  "word/zustimmen/exampleTranslation": {
+    "text": "Là, je suis d’accord avec toi.",
+    "source": "6db8864f"
+  },
+  "word/widersprechen/meaning": {
+    "text": "contredire",
+    "source": "aa2bbb40"
+  },
+  "word/widersprechen/exampleTranslation": {
+    "text": "Malheureusement, je dois vous contredire.",
+    "source": "b554a66c"
+  },
+  "word/leidtun/meaning": {
+    "text": "être désolé",
+    "source": "6adf22a0"
+  },
+  "word/leidtun/exampleTranslation": {
+    "text": "Je suis désolé, je n’ai pas le temps.",
+    "source": "026dc2e9"
+  },
+  "word/die Nachbarschaft/meaning": {
+    "text": "le voisinage, le quartier",
+    "source": "808ff077"
+  },
+  "word/die Nachbarschaft/exampleTranslation": {
+    "text": "Dans notre quartier, il y a beaucoup de familles.",
+    "source": "4db6442e"
+  },
+  "word/das Treppenhaus/meaning": {
+    "text": "la cage d’escalier",
+    "source": "2e70b7d2"
+  },
+  "word/das Treppenhaus/exampleTranslation": {
+    "text": "Dans la cage d’escalier, la lumière est en panne.",
+    "source": "8157a058"
+  },
+  "word/der Mitbewohner/meaning": {
+    "text": "le colocataire",
+    "source": "97ff0025"
+  },
+  "word/der Mitbewohner/exampleTranslation": {
+    "text": "Aujourd’hui, mon colocataire fait la cuisine.",
+    "source": "c6d377b3"
+  },
+  "word/der Lärm/meaning": {
+    "text": "le bruit",
+    "source": "99dda3ac"
+  },
+  "word/der Lärm/exampleTranslation": {
+    "text": "Le bruit de la rue me dérange.",
+    "source": "48b1cd99"
+  },
+  "word/hilfsbereit/meaning": {
+    "text": "serviable",
+    "source": "1cbeaf67"
+  },
+  "word/hilfsbereit/exampleTranslation": {
+    "text": "Nos voisins sont très serviables.",
+    "source": "ad568676"
+  },
+  "word/höflich/meaning": {
+    "text": "poli",
+    "source": "78072e0d"
+  },
+  "word/höflich/exampleTranslation": {
+    "text": "Le jeune homme est toujours poli.",
+    "source": "64e20417"
+  },
+  "word/unhöflich/meaning": {
+    "text": "impoli",
+    "source": "efc5c3b9"
+  },
+  "word/unhöflich/exampleTranslation": {
+    "text": "C’était très impoli de sa part.",
+    "source": "47a3a2d8"
+  },
+  "word/freundlich/meaning": {
+    "text": "aimable, gentil",
+    "source": "34b31ae7"
+  },
+  "word/freundlich/exampleTranslation": {
+    "text": "La femme du troisième étage est très aimable.",
+    "source": "b5006acd"
+  },
+  "word/die Bitte/meaning": {
+    "text": "la demande",
+    "source": "c9935071"
+  },
+  "word/die Bitte/exampleTranslation": {
+    "text": "J’ai une demande à vous faire.",
+    "source": "09c08948"
+  },
+  "word/der Gefallen/meaning": {
+    "text": "le service (rendu)",
+    "source": "a4d826b9"
+  },
+  "word/der Gefallen/exampleTranslation": {
+    "text": "Tu peux me rendre un service ?",
+    "source": "4cf5ce9b"
+  },
+  "word/der Zettel/meaning": {
+    "text": "le petit papier, le mot",
+    "source": "669b9a6f"
+  },
+  "word/der Zettel/exampleTranslation": {
+    "text": "J’écris un mot au voisin.",
+    "source": "c96a7872"
+  },
+  "word/klingeln/meaning": {
+    "text": "sonner (à la porte)",
+    "source": "059875b6"
+  },
+  "word/klingeln/exampleTranslation": {
+    "text": "On sonne. Qui est-ce ?",
+    "source": "d3144031"
   }
 }

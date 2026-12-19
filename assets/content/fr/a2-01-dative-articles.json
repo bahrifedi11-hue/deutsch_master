@@ -2,5 +2,433 @@
   "a2-01-dative-articles/title": {
     "text": "Le datif : les articles",
     "source": "9c0a3cd3"
+  },
+  "a2-01-dative-articles/sections/0/title": {
+    "text": "Qu’est-ce que le datif ?",
+    "source": "aacfed5c"
+  },
+  "a2-01-dative-articles/sections/0/body": {
+    "text": "Dans la phrase [[Ich gebe dem Kind ein Buch.]], il y a deux compléments : le livre est le COD (Akkusativ), et l’enfant est celui qui le reçoit. C’est le COI (complément d’objet indirect), et son cas est le [[Dativ]].\nLa question est [[Wem?]] (à qui ?) : [[Wem gibst du das Buch? – Dem Kind.]]",
+    "source": "a12e50c1"
+  },
+  "a2-01-dative-articles/sections/1/title": {
+    "text": "Les articles au datif",
+    "source": "e96e1651"
+  },
+  "a2-01-dative-articles/sections/1/body": {
+    "text": "Voici comment l’article change au datif. Au pluriel, on ajoute [[-n]] à la fin du nom, sauf s’il se termine déjà par [[-n]] ou [[-s]].",
+    "source": "2eac132c"
+  },
+  "a2-01-dative-articles/sections/1/phrases/0/translation": {
+    "text": "masculin",
+    "source": "b586ad36"
+  },
+  "a2-01-dative-articles/sections/1/phrases/1/translation": {
+    "text": "féminin",
+    "source": "bd53ecef"
+  },
+  "a2-01-dative-articles/sections/1/phrases/2/translation": {
+    "text": "neutre",
+    "source": "7feb8e1f"
+  },
+  "a2-01-dative-articles/sections/1/phrases/3/translation": {
+    "text": "pluriel + n",
+    "source": "e1974bf3"
+  },
+  "a2-01-dative-articles/sections/2/title": {
+    "text": "einem, einer, meinem",
+    "source": "a4533291"
+  },
+  "a2-01-dative-articles/sections/2/body": {
+    "text": "L’article indéfini, la négation et les possessifs ont les mêmes terminaisons : [[-em]] au masculin et au neutre, [[-er]] au féminin et [[-en]] au pluriel.",
+    "source": "112a35ed"
+  },
+  "a2-01-dative-articles/sections/2/phrases/0/translation": {
+    "text": "article indéfini",
+    "source": "95c3c418"
+  },
+  "a2-01-dative-articles/sections/2/phrases/1/translation": {
+    "text": "négation",
+    "source": "4a8c1c0f"
+  },
+  "a2-01-dative-articles/sections/2/phrases/2/translation": {
+    "text": "possessif",
+    "source": "8a81af6e"
+  },
+  "a2-01-dative-articles/examples/0/translation": {
+    "text": "J’offre un bouquet de fleurs à mamie.",
+    "source": "343a4884"
+  },
+  "a2-01-dative-articles/examples/1/translation": {
+    "text": "Papi raconte une histoire aux enfants.",
+    "source": "b7ede3bc"
+  },
+  "a2-01-dative-articles/examples/2/translation": {
+    "text": "À qui est le bracelet ? – À ma sœur.",
+    "source": "24af895a"
+  },
+  "a2-01-dative-articles/examples/3/translation": {
+    "text": "Nous donnons un bon d’achat au professeur.",
+    "source": "f16d191a"
+  },
+  "a2-01-dative-articles/examples/4/translation": {
+    "text": "Je prête ma voiture à un ami.",
+    "source": "624a9f05"
+  },
+  "a2-01-dative-articles/exercises/0/explanation": {
+    "text": "[[der Mann]] est masculin, et c’est lui qui reçoit : datif → [[dem Mann]].",
+    "source": "89509a90"
+  },
+  "a2-01-dative-articles/exercises/0/translation": {
+    "text": "Je donne la clé à l’homme.",
+    "source": "3cea3007"
+  },
+  "a2-01-dative-articles/exercises/1/explanation": {
+    "text": "Le féminin au datif : [[die → der]] : [[der Frau]].",
+    "source": "1ae2579c"
+  },
+  "a2-01-dative-articles/exercises/1/prompt": {
+    "text": "Quel est l’article de [[die Frau]] au datif ?",
+    "source": "0e046c8a"
+  },
+  "a2-01-dative-articles/exercises/2/explanation": {
+    "text": "Au datif pluriel, on ajoute [[-n]] à la fin du nom : [[den Kindern]].",
+    "source": "cd195e0b"
+  },
+  "a2-01-dative-articles/exercises/2/translation": {
+    "text": "Papi raconte une histoire aux enfants.",
+    "source": "b7ede3bc"
+  },
+  "a2-01-dative-articles/exercises/3/explanation": {
+    "text": "La mère reçoit le cadeau : [[meiner Mutter]] (Dativ), et le collier est [[eine Kette]] (Akkusativ).",
+    "source": "c214e84c"
+  },
+  "a2-01-dative-articles/exercises/3/translation": {
+    "text": "J’offre un collier à ma mère.",
+    "source": "688e0f35"
+  },
+  "a2-01-dative-articles/exercises/4/explanation": {
+    "text": "[[der Freund]] est masculin, au datif : [[einem Freund]].",
+    "source": "58da99db"
+  },
+  "a2-01-dative-articles/exercises/4/prompt": {
+    "text": "Complète avec un article indéfini : [[Ich leihe ___ Freund mein Rad.]]",
+    "source": "9710a4b0"
+  },
+  "a2-01-dative-articles/quiz/0/translation": {
+    "text": "Nous offrons un bon d’achat à la professeure.",
+    "source": "c824b728"
+  },
+  "a2-01-dative-articles/quiz/1/translation": {
+    "text": "Le jouet est à l’enfant.",
+    "source": "d55071fc"
+  },
+  "a2-01-dative-articles/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-01-dative-articles/quiz/3/translation": {
+    "text": "Il montre les photos à papi.",
+    "source": "15e1a6a8"
+  },
+  "a2-01-dative-articles/quiz/4/translation": {
+    "text": "À qui est la poupée ? – À ma fille.",
+    "source": "04c41abc"
+  },
+  "a2-01-dative-articles/support/0/explanation": {
+    "text": "[[der Nachbar]] est masculin : [[dem Nachbarn]] (et [[Nachbar]] prend un [[-n]]).",
+    "source": "f243283f"
+  },
+  "a2-01-dative-articles/support/0/translation": {
+    "text": "J’aide le voisin.",
+    "source": "6be076b6"
+  },
+  "a2-01-dative-articles/support/1/explanation": {
+    "text": "Au datif, le neutre est comme le masculin : [[dem Baby]].",
+    "source": "c854fb35"
+  },
+  "a2-01-dative-articles/support/1/prompt": {
+    "text": "Quel est l’article de [[das Baby]] au datif ?",
+    "source": "94c96032"
+  },
+  "a2-01-dative-articles/support/2/explanation": {
+    "text": "[[die Oma]] est féminin : [[der Oma]].",
+    "source": "e4129230"
+  },
+  "a2-01-dative-articles/support/2/translation": {
+    "text": "Donne le bouquet de fleurs à mamie, s’il te plaît !",
+    "source": "4c147856"
+  },
+  "a2-01-dative-articles/support/3/explanation": {
+    "text": "Le masculin au datif : [[dem Mann]].",
+    "source": "f5a22c7b"
+  },
+  "a2-01-dative-articles/support/3/prompt": {
+    "text": "Complète : [[Ich gebe ___ Mann das Geld.]] (der Mann)",
+    "source": "b5d7bdfd"
+  },
+  "a2-01-dative-articles/support/4/explanation": {
+    "text": "[[der Frau]] est au datif (à qui ?) et [[einen Tee]] à l’accusatif (quoi ?).",
+    "source": "782d3f2d"
+  },
+  "a2-01-dative-articles/support/4/translation": {
+    "text": "Le serveur apporte un thé à la femme.",
+    "source": "192044ec"
+  },
+  "a2-01-dative-articles/support/5/explanation": {
+    "text": "[[die Studenten]] se termine déjà par [[-n]], on n’ajoute donc rien : [[den Studenten]].",
+    "source": "aa1a717e"
+  },
+  "a2-01-dative-articles/support/5/translation": {
+    "text": "La professeure aide les étudiants.",
+    "source": "42909649"
+  },
+  "a2-01-dative-articles/support/6/prompt": {
+    "text": "Quelle forme est correcte au datif pluriel ?",
+    "source": "c24c8dff"
+  },
+  "a2-01-dative-articles/support/7/explanation": {
+    "text": "Le pluriel au datif : [[den Großeltern]].",
+    "source": "7d953e3c"
+  },
+  "a2-01-dative-articles/support/7/translation": {
+    "text": "Nous écrivons une carte aux grands-parents.",
+    "source": "f9ea3331"
+  },
+  "a2-01-dative-articles/support/8/prompt": {
+    "text": "Écris le datif pluriel de [[die Kinder]] (avec l’article)",
+    "source": "dda88f19"
+  },
+  "a2-01-dative-articles/support/9/explanation": {
+    "text": "Après [[den]] au pluriel : [[Kindern]].",
+    "source": "bbafb395"
+  },
+  "a2-01-dative-articles/support/9/translation": {
+    "text": "Elle donne les billets aux enfants.",
+    "source": "04b0e52a"
+  },
+  "a2-01-dative-articles/support/10/explanation": {
+    "text": "[[die Freundin]] est féminin : [[meiner Freundin]].",
+    "source": "90373289"
+  },
+  "a2-01-dative-articles/support/10/translation": {
+    "text": "J’achète un parfum pour mon amie.",
+    "source": "e4b4060e"
+  },
+  "a2-01-dative-articles/support/11/explanation": {
+    "text": "[[der Kollege]] est masculin : [[einem Kollegen]].",
+    "source": "368ad855"
+  },
+  "a2-01-dative-articles/support/11/prompt": {
+    "text": "Quelle forme est correcte ? [[Er leiht ___ Kollegen sein Auto.]]",
+    "source": "eb7afead"
+  },
+  "a2-01-dative-articles/support/12/explanation": {
+    "text": "Le pluriel : [[unseren Eltern]].",
+    "source": "3d7764f2"
+  },
+  "a2-01-dative-articles/support/12/translation": {
+    "text": "Nous remercions nos parents pour tout.",
+    "source": "3ba8ffa3"
+  },
+  "a2-01-dative-articles/support/13/explanation": {
+    "text": "[[von]] + datif, et [[der Bruder]] est masculin : [[meinem Bruder]].",
+    "source": "6164c78b"
+  },
+  "a2-01-dative-articles/support/13/prompt": {
+    "text": "Complète : [[Das Geschenk ist von ___ Bruder.]] (mein)",
+    "source": "2c8cc3d9"
+  },
+  "a2-01-dative-articles/support/14/explanation": {
+    "text": "[[ihrem Sohn]] est au datif et [[die Puppe]] à l’accusatif.",
+    "source": "babcbe14"
+  },
+  "a2-01-dative-articles/support/14/translation": {
+    "text": "Elle montre la poupée à son fils.",
+    "source": "86603259"
+  },
+  "word/leihen/meaning": {
+    "text": "prêter",
+    "source": "1928bc45"
+  },
+  "word/leihen/exampleTranslation": {
+    "text": "Je prête mon vélo au voisin.",
+    "source": "97435775"
+  },
+  "word/zurückgeben/meaning": {
+    "text": "rendre (un objet)",
+    "source": "0cef65b3"
+  },
+  "word/zurückgeben/exampleTranslation": {
+    "text": "Demain, je rends le livre à la professeure.",
+    "source": "5bfd6d32"
+  },
+  "word/der Ring/meaning": {
+    "text": "la bague",
+    "source": "99acd436"
+  },
+  "word/der Ring/exampleTranslation": {
+    "text": "Il offre une bague à sa femme.",
+    "source": "45d08af1"
+  },
+  "word/die Kette/meaning": {
+    "text": "le collier, la chaîne",
+    "source": "97633ab0"
+  },
+  "word/die Kette/exampleTranslation": {
+    "text": "Le collier est à ma mère.",
+    "source": "73333cdf"
+  },
+  "word/das Armband/meaning": {
+    "text": "le bracelet",
+    "source": "19ec4e2b"
+  },
+  "word/das Armband/exampleTranslation": {
+    "text": "Le bracelet est en argent.",
+    "source": "37c4dcfd"
+  },
+  "word/das Parfüm/meaning": {
+    "text": "le parfum",
+    "source": "4f5606f0"
+  },
+  "word/das Parfüm/exampleTranslation": {
+    "text": "J’achète un parfum pour ma sœur.",
+    "source": "c828948f"
+  },
+  "word/der Gutschein/meaning": {
+    "text": "le bon d’achat",
+    "source": "29741342"
+  },
+  "word/der Gutschein/exampleTranslation": {
+    "text": "Nous offrons un bon d’achat au professeur.",
+    "source": "1958eaed"
+  },
+  "word/die Schokolade/meaning": {
+    "text": "le chocolat",
+    "source": "6e066d68"
+  },
+  "word/die Schokolade/exampleTranslation": {
+    "text": "Les enfants aiment le chocolat.",
+    "source": "514685c6"
+  },
+  "word/der Blumenstrauß/meaning": {
+    "text": "le bouquet de fleurs",
+    "source": "ae7acd47"
+  },
+  "word/der Blumenstrauß/exampleTranslation": {
+    "text": "Le bouquet de fleurs est pour mamie.",
+    "source": "439fabd9"
+  },
+  "word/die Karte/meaning": {
+    "text": "la carte",
+    "source": "6dbcc3e5"
+  },
+  "word/die Karte/exampleTranslation": {
+    "text": "J’écris une carte au collègue.",
+    "source": "d4895bd6"
+  },
+  "word/das Spielzeug/meaning": {
+    "text": "le jouet, les jouets",
+    "source": "aa69175d"
+  },
+  "word/das Spielzeug/exampleTranslation": {
+    "text": "Le jouet est sous le lit.",
+    "source": "7da2cfaf"
+  },
+  "word/die Puppe/meaning": {
+    "text": "la poupée",
+    "source": "d5b0a306"
+  },
+  "word/die Puppe/exampleTranslation": {
+    "text": "La fille joue avec la poupée.",
+    "source": "a331db0b"
+  },
+  "word/der Schmuck/meaning": {
+    "text": "les bijoux",
+    "source": "acbcc276"
+  },
+  "word/der Schmuck/exampleTranslation": {
+    "text": "Elle ne porte pas de bijoux.",
+    "source": "3ec35839"
+  },
+  "word/einpacken/meaning": {
+    "text": "emballer",
+    "source": "176ca06c"
+  },
+  "word/einpacken/exampleTranslation": {
+    "text": "Pouvez-vous m’emballer le cadeau ?",
+    "source": "9d260d35"
+  },
+  "word/auspacken/meaning": {
+    "text": "déballer",
+    "source": "94e3c54c"
+  },
+  "word/auspacken/exampleTranslation": {
+    "text": "L’enfant déballe tout de suite le cadeau.",
+    "source": "5bcb726d"
+  },
+  "word/das Geschenkpapier/meaning": {
+    "text": "le papier cadeau",
+    "source": "dd6b5896"
+  },
+  "word/das Geschenkpapier/exampleTranslation": {
+    "text": "Tu as encore du papier cadeau ?",
+    "source": "179b556c"
+  },
+  "word/der Dank/meaning": {
+    "text": "le remerciement",
+    "source": "e03dda8e"
+  },
+  "word/der Dank/exampleTranslation": {
+    "text": "Merci beaucoup pour les fleurs !",
+    "source": "2e9cef39"
+  },
+  "word/die Freude/meaning": {
+    "text": "la joie",
+    "source": "0255200b"
+  },
+  "word/die Freude/exampleTranslation": {
+    "text": "Le cadeau fait très plaisir à mamie.",
+    "source": "b48f252c"
+  },
+  "word/das Andenken/meaning": {
+    "text": "le souvenir (objet)",
+    "source": "b5f168e5"
+  },
+  "word/das Andenken/exampleTranslation": {
+    "text": "Le tableau est un souvenir du voyage.",
+    "source": "b479051e"
+  },
+  "word/die Oma/meaning": {
+    "text": "mamie, la grand-mère",
+    "source": "3f0d6cbd"
+  },
+  "word/die Oma/exampleTranslation": {
+    "text": "Dimanche, nous rendons visite à mamie.",
+    "source": "4334baed"
+  },
+  "word/der Opa/meaning": {
+    "text": "papi, le grand-père",
+    "source": "c0001d3a"
+  },
+  "word/der Opa/exampleTranslation": {
+    "text": "Papi raconte une histoire aux enfants.",
+    "source": "b7ede3bc"
+  },
+  "word/die Schleife/meaning": {
+    "text": "le nœud, le ruban",
+    "source": "6addf026"
+  },
+  "word/die Schleife/exampleTranslation": {
+    "text": "Il y a un nœud rouge sur le paquet.",
+    "source": "2f936fb0"
+  },
+  "word/wem/meaning": {
+    "text": "à qui (Dativ)",
+    "source": "093e3e7a"
+  },
+  "word/wem/exampleTranslation": {
+    "text": "À qui offres-tu les fleurs ?",
+    "source": "47153170"
   }
 }

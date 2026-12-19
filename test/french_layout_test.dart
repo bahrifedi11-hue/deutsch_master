@@ -20,12 +20,13 @@ import 'helpers.dart';
 final fr = lookupAppLocalizations(const Locale('fr'));
 final _arabic = RegExp(r'[\u0600-\u06FF]');
 
-/// التطبيق بالفرنسية، والطالب بدا من A2 (دروسو عناوينها مترجمة برك).
+/// التطبيق بالفرنسية، والطالب بدا من A2 (بلا ترجمة محتوى: [useUntranslatedA2]).
 Future<ProgressController> pumpFrench(
   WidgetTester tester, {
   double width = 360,
   double textScale = 1,
 }) async {
+  useUntranslatedA2();
   final c = await pumpApp(tester, {'placement.level': 'A2'});
   tester.view.physicalSize = Size(width * 3, 2400);
   tester.platformDispatcher.textScaleFactorTestValue = textScale;

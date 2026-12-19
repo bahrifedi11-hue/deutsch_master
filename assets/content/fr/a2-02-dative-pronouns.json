@@ -2,5 +2,445 @@
   "a2-02-dative-pronouns/title": {
     "text": "Les pronoms au datif",
     "source": "7a66052f"
+  },
+  "a2-02-dative-pronouns/sections/0/title": {
+    "text": "Les pronoms au datif",
+    "source": "8f507e00"
+  },
+  "a2-02-dative-pronouns/sections/0/body": {
+    "text": "Quand la personne est au datif, on utilise ces pronoms. Attention : [[ihr]] veut dire « lui » (à elle), et [[euch]] est le même qu’à l’accusatif.",
+    "source": "d6b0b1d9"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/0/translation": {
+    "text": "me, à moi",
+    "source": "c16ff1d3"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/1/translation": {
+    "text": "te, à toi",
+    "source": "c86ffcd8"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/2/translation": {
+    "text": "lui, à lui",
+    "source": "cc700324"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/3/translation": {
+    "text": "lui, à elle",
+    "source": "0acebce9"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/4/translation": {
+    "text": "nous, à nous",
+    "source": "84ebb6ee"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/5/translation": {
+    "text": "vous, à vous (plusieurs)",
+    "source": "350811a2"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/6/translation": {
+    "text": "leur, à eux / à elles",
+    "source": "4cd2f666"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/7/translation": {
+    "text": "vous, à vous (politesse)",
+    "source": "4e5d5cb8"
+  },
+  "a2-02-dative-pronouns/sections/1/title": {
+    "text": "gefallen, stehen et passen",
+    "source": "b5571524"
+  },
+  "a2-02-dative-pronouns/sections/1/body": {
+    "text": "Avec ces verbes, la personne est au datif et la chose est le sujet. Le verbe s’accorde donc avec la chose, comme avec « plaire » en français : [[Die Schuhe gefallen mir.]] (les chaussures me plaisent)",
+    "source": "5358c7fd"
+  },
+  "a2-02-dative-pronouns/sections/1/phrases/0/translation": {
+    "text": "La robe me plaît.",
+    "source": "9c4b80e0"
+  },
+  "a2-02-dative-pronouns/sections/1/phrases/1/translation": {
+    "text": "La couleur te va bien.",
+    "source": "372a4ea6"
+  },
+  "a2-02-dative-pronouns/sections/1/phrases/2/translation": {
+    "text": "Le pantalon n’est pas à sa taille.",
+    "source": "7efdb791"
+  },
+  "a2-02-dative-pronouns/examples/0/translation": {
+    "text": "La cravate te plaît ?",
+    "source": "c795cd3c"
+  },
+  "a2-02-dative-pronouns/examples/1/translation": {
+    "text": "Les boucles d’oreilles lui plaisent beaucoup.",
+    "source": "da24f09e"
+  },
+  "a2-02-dative-pronouns/examples/2/translation": {
+    "text": "Tu peux m’aider ? La veste est trop serrée.",
+    "source": "e0af8675"
+  },
+  "a2-02-dative-pronouns/examples/3/translation": {
+    "text": "Le tissu nous plaît, mais pas le motif.",
+    "source": "fae998fd"
+  },
+  "a2-02-dative-pronouns/examples/4/translation": {
+    "text": "La couleur me va ? – Oui, très bien.",
+    "source": "808f64d3"
+  },
+  "a2-02-dative-pronouns/exercises/0/explanation": {
+    "text": "[[gefallen]] avec le datif : [[ich → mir]].",
+    "source": "16a2fe54"
+  },
+  "a2-02-dative-pronouns/exercises/0/translation": {
+    "text": "La chemise me plaît.",
+    "source": "51720a3e"
+  },
+  "a2-02-dative-pronouns/exercises/1/explanation": {
+    "text": "[[er → ihm]] au datif, et [[ihn]] à l’accusatif.",
+    "source": "7d54cd0d"
+  },
+  "a2-02-dative-pronouns/exercises/1/prompt": {
+    "text": "Quel est le pronom de [[er]] au datif ?",
+    "source": "4aad9b76"
+  },
+  "a2-02-dative-pronouns/exercises/2/explanation": {
+    "text": "Le sujet est [[die Schuhe]] (pluriel), donc le verbe est [[gefallen]].",
+    "source": "b712bac1"
+  },
+  "a2-02-dative-pronouns/exercises/2/translation": {
+    "text": "Les chaussures ne me plaisent pas.",
+    "source": "e78830c0"
+  },
+  "a2-02-dative-pronouns/exercises/3/explanation": {
+    "text": "[[stehen]] au sens de « aller bien » prend le datif : [[dir]].",
+    "source": "0ba14c70"
+  },
+  "a2-02-dative-pronouns/exercises/3/translation": {
+    "text": "Les lunettes de soleil te vont bien.",
+    "source": "678715d1"
+  },
+  "a2-02-dative-pronouns/exercises/4/explanation": {
+    "text": "[[sie → ihr]] au datif.",
+    "source": "b69339cc"
+  },
+  "a2-02-dative-pronouns/exercises/4/prompt": {
+    "text": "Complète : [[Wie gefällt ___ der Rock?]] (à elle)",
+    "source": "9a1343f0"
+  },
+  "a2-02-dative-pronouns/quiz/0/translation": {
+    "text": "Tu peux nous aider ? Nous ne trouvons pas la caisse.",
+    "source": "7a9b0aa8"
+  },
+  "a2-02-dative-pronouns/quiz/1/translation": {
+    "text": "Les enfants sont tristes. Le jeu ne leur plaît pas.",
+    "source": "499fc056"
+  },
+  "a2-02-dative-pronouns/quiz/2/prompt": {
+    "text": "Tu poses poliment une question à une femme que tu ne connais pas. Que dis-tu ?",
+    "source": "af9da991"
+  },
+  "a2-02-dative-pronouns/quiz/3/translation": {
+    "text": "Les boucles d’oreilles te vont très bien.",
+    "source": "611b793d"
+  },
+  "a2-02-dative-pronouns/quiz/4/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-02-dative-pronouns/support/0/explanation": {
+    "text": "[[du → dir]] au datif.",
+    "source": "7512e6e8"
+  },
+  "a2-02-dative-pronouns/support/0/translation": {
+    "text": "Je te donne le livre.",
+    "source": "d64df2e2"
+  },
+  "a2-02-dative-pronouns/support/1/explanation": {
+    "text": "[[wir → uns]] à l’accusatif et au datif.",
+    "source": "d91bde30"
+  },
+  "a2-02-dative-pronouns/support/1/prompt": {
+    "text": "Quel est le pronom de [[wir]] au datif ?",
+    "source": "e55f238f"
+  },
+  "a2-02-dative-pronouns/support/2/explanation": {
+    "text": "[[sie]] (pluriel) → [[ihnen]] au datif.",
+    "source": "fef775bd"
+  },
+  "a2-02-dative-pronouns/support/2/translation": {
+    "text": "Mes parents viennent. Je leur montre l’appartement.",
+    "source": "fe9f583a"
+  },
+  "a2-02-dative-pronouns/support/3/prompt": {
+    "text": "Écris le pronom de [[ich]] au datif",
+    "source": "69592c34"
+  },
+  "a2-02-dative-pronouns/support/4/explanation": {
+    "text": "La politesse : [[Sie → Ihnen]], avec une majuscule.",
+    "source": "aea16b1e"
+  },
+  "a2-02-dative-pronouns/support/4/translation": {
+    "text": "Monsieur Weber, je peux vous aider ?",
+    "source": "01c9f719"
+  },
+  "a2-02-dative-pronouns/support/5/explanation": {
+    "text": "[[sie → ihr]] au datif.",
+    "source": "b69339cc"
+  },
+  "a2-02-dative-pronouns/support/5/translation": {
+    "text": "Je lui offre un collier.",
+    "source": "28f2b006"
+  },
+  "a2-02-dative-pronouns/support/6/explanation": {
+    "text": "[[ihr → euch]] au datif.",
+    "source": "d82c6fc6"
+  },
+  "a2-02-dative-pronouns/support/6/translation": {
+    "text": "Les enfants, je vous explique la règle encore une fois.",
+    "source": "97ddb952"
+  },
+  "a2-02-dative-pronouns/support/7/explanation": {
+    "text": "Le sujet est [[die Krawatte]] (singulier) : [[gefällt]].",
+    "source": "4d1f969b"
+  },
+  "a2-02-dative-pronouns/support/7/translation": {
+    "text": "La cravate ne me plaît pas.",
+    "source": "7a7a7314"
+  },
+  "a2-02-dative-pronouns/support/8/explanation": {
+    "text": "[[passen]] avec le datif : [[mir]].",
+    "source": "dc8b2436"
+  },
+  "a2-02-dative-pronouns/support/8/prompt": {
+    "text": "Comment dis-tu : « Le pantalon n’est pas à ma taille » ?",
+    "source": "70789233"
+  },
+  "a2-02-dative-pronouns/support/9/explanation": {
+    "text": "[[gefallen]] avec le datif : [[dir]].",
+    "source": "4f508d6f"
+  },
+  "a2-02-dative-pronouns/support/9/translation": {
+    "text": "Les bottes te plaisent ?",
+    "source": "5a807838"
+  },
+  "a2-02-dative-pronouns/support/10/explanation": {
+    "text": "Le sujet est [[die Farben]], au pluriel : [[stehen]].",
+    "source": "abc62a4c"
+  },
+  "a2-02-dative-pronouns/support/10/prompt": {
+    "text": "Complète avec le verbe : [[Die Farben ___ ihm gut.]] (vont bien, stehen)",
+    "source": "20688a2d"
+  },
+  "a2-02-dative-pronouns/support/11/explanation": {
+    "text": "Question oui / non : le verbe d’abord, puis [[Ihnen]] (Dativ).",
+    "source": "4a80fe59"
+  },
+  "a2-02-dative-pronouns/support/11/translation": {
+    "text": "La robe vous plaît ?",
+    "source": "3987847a"
+  },
+  "a2-02-dative-pronouns/support/12/explanation": {
+    "text": "Le sujet est [[der Anzug]], au singulier : [[steht]].",
+    "source": "c90aebd4"
+  },
+  "a2-02-dative-pronouns/support/12/translation": {
+    "text": "Le costume lui va très bien.",
+    "source": "90e946bf"
+  },
+  "a2-02-dative-pronouns/support/13/explanation": {
+    "text": "La chose qui plaît est le sujet, et la personne est au datif : [[uns]].",
+    "source": "1ad36d69"
+  },
+  "a2-02-dative-pronouns/support/13/prompt": {
+    "text": "Quel est le sujet dans [[Das Muster gefällt uns.]] ?",
+    "source": "670fe686"
+  },
+  "a2-02-dative-pronouns/support/14/explanation": {
+    "text": "Le sujet est [[die neuen Schuhe]], au pluriel : [[gefallen]].",
+    "source": "c56ce534"
+  },
+  "a2-02-dative-pronouns/support/14/translation": {
+    "text": "Les nouvelles chaussures vous plaisent ?",
+    "source": "2697ebd0"
+  },
+  "word/mir/meaning": {
+    "text": "me, à moi (Dativ)",
+    "source": "1ffd1572"
+  },
+  "word/mir/exampleTranslation": {
+    "text": "La chemise me plaît.",
+    "source": "51720a3e"
+  },
+  "word/dir/meaning": {
+    "text": "te, à toi (Dativ)",
+    "source": "f9c2b4ee"
+  },
+  "word/dir/exampleTranslation": {
+    "text": "La couleur te va ?",
+    "source": "b576f7a0"
+  },
+  "word/ihm/meaning": {
+    "text": "lui, à lui (Dativ)",
+    "source": "84d4f6b5"
+  },
+  "word/ihm/exampleTranslation": {
+    "text": "Je l’aide volontiers.",
+    "source": "5df52a2f"
+  },
+  "word/ihnen/meaning": {
+    "text": "leur, à eux (Dativ)",
+    "source": "0948f44b"
+  },
+  "word/ihnen/exampleTranslation": {
+    "text": "Les chaussures ne leur plaisent pas.",
+    "source": "4f6bbb12"
+  },
+  "word/gefallen/meaning": {
+    "text": "plaire",
+    "source": "d4c6cb09"
+  },
+  "word/gefallen/exampleTranslation": {
+    "text": "Ma nouvelle robe te plaît ?",
+    "source": "fe9cbe7a"
+  },
+  "word/anziehen/meaning": {
+    "text": "mettre (un vêtement)",
+    "source": "7d195899"
+  },
+  "word/anziehen/exampleTranslation": {
+    "text": "Aujourd’hui, je mets la veste bleue.",
+    "source": "30d1c07b"
+  },
+  "word/der Geschmack/meaning": {
+    "text": "le goût",
+    "source": "21add40a"
+  },
+  "word/der Geschmack/exampleTranslation": {
+    "text": "Elle a bon goût.",
+    "source": "f4d65f8b"
+  },
+  "word/die Mode/meaning": {
+    "text": "la mode",
+    "source": "e515688b"
+  },
+  "word/die Mode/exampleTranslation": {
+    "text": "La mode change chaque année.",
+    "source": "6210314d"
+  },
+  "word/elegant/meaning": {
+    "text": "élégant",
+    "source": "48d3c68f"
+  },
+  "word/elegant/exampleTranslation": {
+    "text": "Le costume est très élégant.",
+    "source": "3c6fcd5b"
+  },
+  "word/sportlich/meaning": {
+    "text": "sportif, de sport",
+    "source": "9210f745"
+  },
+  "word/sportlich/exampleTranslation": {
+    "text": "Le week-end, je porte des vêtements de sport.",
+    "source": "a4c7d3af"
+  },
+  "word/altmodisch/meaning": {
+    "text": "démodé",
+    "source": "27a89dbb"
+  },
+  "word/altmodisch/exampleTranslation": {
+    "text": "Le chemisier est un peu démodé.",
+    "source": "9fbc395c"
+  },
+  "word/kariert/meaning": {
+    "text": "à carreaux",
+    "source": "2661b105"
+  },
+  "word/kariert/exampleTranslation": {
+    "text": "Il porte une chemise à carreaux.",
+    "source": "be25c471"
+  },
+  "word/gestreift/meaning": {
+    "text": "rayé, à rayures",
+    "source": "5166b557"
+  },
+  "word/gestreift/exampleTranslation": {
+    "text": "Le pull est à rayures bleues et blanches.",
+    "source": "e1aef1be"
+  },
+  "word/das Muster/meaning": {
+    "text": "le motif",
+    "source": "7cead314"
+  },
+  "word/das Muster/exampleTranslation": {
+    "text": "Le motif ne me plaît pas.",
+    "source": "f835fd95"
+  },
+  "word/der Stoff/meaning": {
+    "text": "le tissu",
+    "source": "af21001d"
+  },
+  "word/der Stoff/exampleTranslation": {
+    "text": "Le tissu est doux.",
+    "source": "35b157f2"
+  },
+  "word/die Baumwolle/meaning": {
+    "text": "le coton",
+    "source": "d1892540"
+  },
+  "word/die Baumwolle/exampleTranslation": {
+    "text": "Le T-shirt est en coton.",
+    "source": "fd2e1f2c"
+  },
+  "word/die Wolle/meaning": {
+    "text": "la laine",
+    "source": "2821a759"
+  },
+  "word/die Wolle/exampleTranslation": {
+    "text": "En hiver, je porte des chaussettes en laine.",
+    "source": "be471443"
+  },
+  "word/das Leder/meaning": {
+    "text": "le cuir",
+    "source": "37dfb251"
+  },
+  "word/das Leder/exampleTranslation": {
+    "text": "La veste est en cuir.",
+    "source": "8b7a8cc5"
+  },
+  "word/die Seide/meaning": {
+    "text": "la soie",
+    "source": "8fad75d9"
+  },
+  "word/die Seide/exampleTranslation": {
+    "text": "Le foulard est en soie.",
+    "source": "750e0d89"
+  },
+  "word/der Ohrring/meaning": {
+    "text": "la boucle d’oreille",
+    "source": "22bbdbc8"
+  },
+  "word/der Ohrring/exampleTranslation": {
+    "text": "Les boucles d’oreilles te vont bien.",
+    "source": "7947096d"
+  },
+  "word/die Krawatte/meaning": {
+    "text": "la cravate",
+    "source": "8603e543"
+  },
+  "word/die Krawatte/exampleTranslation": {
+    "text": "Avec le costume, il porte une cravate.",
+    "source": "3fff1470"
+  },
+  "word/die Sonnenbrille/meaning": {
+    "text": "les lunettes de soleil",
+    "source": "6314c5bc"
+  },
+  "word/die Sonnenbrille/exampleTranslation": {
+    "text": "En été, j’ai besoin de lunettes de soleil.",
+    "source": "73a983ba"
+  },
+  "word/die Umkleidekabine/meaning": {
+    "text": "la cabine d’essayage",
+    "source": "71b082db"
+  },
+  "word/die Umkleidekabine/exampleTranslation": {
+    "text": "La cabine d’essayage est là-bas, au fond.",
+    "source": "fa2f3d81"
   }
 }

@@ -345,3 +345,22 @@ void useAlphabetOnlyFrench() {
   ProgressController.loadContent = (_) async => alphabetOnlyFrench();
   addTearDown(() => ProgressController.loadContent = old);
 }
+
+/// الترجمة الحقيقية، أمّا محتوى A2 (الدروس والامتحانات) «ما تترجمش»: تقعد
+/// العناوين برك. باش التستات ما تتبدّلش كي الترجمة تتقدّم.
+void useUntranslatedA2() {
+  final old = ProgressController.loadContent;
+  ProgressController.loadContent = (language) async {
+    final all = (await old(language)).entries;
+    return ContentTranslations({
+      for (final e in all.entries)
+        if (!e.key.startsWith('a2-') || _isTitle(e.key)) e.key: e.value,
+    });
+  };
+  addTearDown(() => ProgressController.loadContent = old);
+}
+
+/// `<id>/title` متاع درس، ولا عنوان نص قراءة.
+bool _isTitle(String key) =>
+    key.split('/').length == 2 &&
+    (key.endsWith('/title') || key.endsWith('/titleTranslation'));

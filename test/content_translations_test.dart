@@ -171,6 +171,10 @@ void main() {
       'a1-33-perfect-irregular',
       'a1-34-perfect-sein',
       'a1-35-past-sein-haben',
+      'a2-01-dative-articles',
+      'a2-02-dative-pronouns',
+      'a2-03-dative-verbs',
+      'a2-04-dative-prepositions',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

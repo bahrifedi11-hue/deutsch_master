@@ -193,6 +193,7 @@ void main() {
 
   // بالترجمة الحقيقية (assets/content/fr): A0 مترجم كامل.
   test('A0 بالفرنسية: الدروس والامتحانات الشاملة الكل تتفتح', () async {
+    useUntranslatedA2();
     final c = await makeController();
     c.developerMode = true;
     await c.setLanguage(AppLanguage.french);
@@ -207,7 +208,7 @@ void main() {
     }
     expect(a0.readings.first.titleTranslation, 'La maison');
     expect(a0.title, 'Les débuts');
-    // A2: الاسم وعناوين الدروس مترجمين، والمحتوى مازال مقفول.
+    // مستوى عناوينو برك مترجمة (A2 هنا): المحتوى يقعد مقفول.
     final a2 = c.levelDefinitions[2];
     expect(a2.title, 'Élémentaire');
     expect(a2.lessons.first.title, 'Le datif : les articles');

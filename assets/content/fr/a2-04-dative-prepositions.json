@@ -2,5 +2,433 @@
   "a2-04-dative-prepositions/title": {
     "text": "Les prépositions avec le datif",
     "source": "376c776a"
+  },
+  "a2-04-dative-prepositions/sections/0/title": {
+    "text": "Toujours avec le datif",
+    "source": "dae6fb8f"
+  },
+  "a2-04-dative-prepositions/sections/0/body": {
+    "text": "Ces prépositions prennent toujours le datif, quel que soit le verbe :",
+    "source": "f5710f33"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/0/translation": {
+    "text": "de (l’intérieur)",
+    "source": "93602b4a"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/1/translation": {
+    "text": "chez",
+    "source": "346f66a0"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/2/translation": {
+    "text": "en, avec",
+    "source": "dfe2867e"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/3/translation": {
+    "text": "après",
+    "source": "4a8911c3"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/4/translation": {
+    "text": "depuis",
+    "source": "04ff3130"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/5/translation": {
+    "text": "de",
+    "source": "79de3838"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/6/translation": {
+    "text": "à, chez (vers)",
+    "source": "dbb23b0d"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/7/translation": {
+    "text": "en face de",
+    "source": "f43c79f4"
+  },
+  "a2-04-dative-prepositions/sections/0/phrases/8/translation": {
+    "text": "sauf",
+    "source": "0ffb6c69"
+  },
+  "a2-04-dative-prepositions/sections/1/title": {
+    "text": "Les contractions",
+    "source": "3589067e"
+  },
+  "a2-04-dative-prepositions/sections/1/body": {
+    "text": "Dans la langue de tous les jours, la préposition se combine avec l’article, comme « à + le = au » en français :",
+    "source": "955fa92b"
+  },
+  "a2-04-dative-prepositions/sections/2/title": {
+    "text": "zu ou nach ?",
+    "source": "b873b672"
+  },
+  "a2-04-dative-prepositions/sections/2/body": {
+    "text": "[[zu]] pour les personnes et les lieux de la ville : [[zum Arzt, zur Bank]].\n[[nach]] pour les villes et les pays sans article : [[nach Berlin]], et aussi [[nach Hause]] (à la maison, quand on y va). Mais [[zu Hause]] veut dire qu’on est déjà à la maison.",
+    "source": "e5d73e3b"
+  },
+  "a2-04-dative-prepositions/examples/0/translation": {
+    "text": "Je vais au centre commercial à vélo.",
+    "source": "4d7e448a"
+  },
+  "a2-04-dative-prepositions/examples/1/translation": {
+    "text": "Nous habitons dans ce quartier depuis un mois.",
+    "source": "f3f01352"
+  },
+  "a2-04-dative-prepositions/examples/2/translation": {
+    "text": "Après le travail, je vais au pressing.",
+    "source": "0cb572ac"
+  },
+  "a2-04-dative-prepositions/examples/3/translation": {
+    "text": "La station-service est en face du parking.",
+    "source": "3e45174a"
+  },
+  "a2-04-dative-prepositions/examples/4/translation": {
+    "text": "Tu viens de la piscine ? – Non, du garage.",
+    "source": "17d725a8"
+  },
+  "a2-04-dative-prepositions/exercises/0/explanation": {
+    "text": "[[mit]] prend toujours le datif : [[der Bus → dem Bus]].",
+    "source": "d292d4a4"
+  },
+  "a2-04-dative-prepositions/exercises/0/translation": {
+    "text": "J’y vais en bus.",
+    "source": "19f6f0c8"
+  },
+  "a2-04-dative-prepositions/exercises/1/prompt": {
+    "text": "Quelle est la bonne contraction de [[zu der Post]] ?",
+    "source": "085e972e"
+  },
+  "a2-04-dative-prepositions/exercises/2/explanation": {
+    "text": "Pour une durée qui continue encore : [[seit]] + datif.",
+    "source": "e27b104c"
+  },
+  "a2-04-dative-prepositions/exercises/2/translation": {
+    "text": "Nous habitons ici depuis deux ans.",
+    "source": "f85efd49"
+  },
+  "a2-04-dative-prepositions/exercises/3/explanation": {
+    "text": "[[nach dem Kurs]] (après) et [[nach Hause]] (à la maison) ; le verbe est en deuxième position.",
+    "source": "959e6525"
+  },
+  "a2-04-dative-prepositions/exercises/3/translation": {
+    "text": "Après le cours, je rentre à la maison.",
+    "source": "1d4f6878"
+  },
+  "a2-04-dative-prepositions/exercises/4/prompt": {
+    "text": "Complète avec la contraction : [[Ich gehe heute ___ Arzt.]] (zu + dem)",
+    "source": "84b6282d"
+  },
+  "a2-04-dative-prepositions/quiz/0/translation": {
+    "text": "L’enfant joue avec ses amis à l’aire de jeux.",
+    "source": "dcc107df"
+  },
+  "a2-04-dative-prepositions/quiz/1/translation": {
+    "text": "Je viens juste du garage.",
+    "source": "56509a88"
+  },
+  "a2-04-dative-prepositions/quiz/2/prompt": {
+    "text": "Complète : [[Ich bin heute Abend ___ meiner Freundin.]] (chez)",
+    "source": "e06b092f"
+  },
+  "a2-04-dative-prepositions/quiz/3/translation": {
+    "text": "Comment est-ce que je vais à la gare ?",
+    "source": "3f5df733"
+  },
+  "a2-04-dative-prepositions/quiz/4/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-04-dative-prepositions/support/0/explanation": {
+    "text": "[[gegenüber]] avec le datif, et [[der Kiosk]] : [[dem Kiosk]].",
+    "source": "df877db6"
+  },
+  "a2-04-dative-prepositions/support/0/translation": {
+    "text": "En face du kiosque, il y a une banque.",
+    "source": "26aeb1dc"
+  },
+  "a2-04-dative-prepositions/support/1/explanation": {
+    "text": "[[aus, bei, mit, nach, seit, von, zu]] prennent le datif. Mais [[für]] et [[ohne]] prennent l’accusatif.",
+    "source": "c2bdc6c8"
+  },
+  "a2-04-dative-prepositions/support/1/prompt": {
+    "text": "Quelle préposition prend toujours le datif ?",
+    "source": "772c63b3"
+  },
+  "a2-04-dative-prepositions/support/2/explanation": {
+    "text": "[[mit]] + datif pluriel : [[den Kindern]].",
+    "source": "6f82d3b1"
+  },
+  "a2-04-dative-prepositions/support/2/translation": {
+    "text": "Nous allons à la piscine avec les enfants.",
+    "source": "c677724b"
+  },
+  "a2-04-dative-prepositions/support/3/explanation": {
+    "text": "[[von]] + datif, et [[die Oma]] est féminin : [[meiner Oma]].",
+    "source": "081ceb20"
+  },
+  "a2-04-dative-prepositions/support/3/prompt": {
+    "text": "Complète : [[Ich bekomme eine Karte von ___ Oma.]]",
+    "source": "9d02a7f2"
+  },
+  "a2-04-dative-prepositions/support/4/explanation": {
+    "text": "[[seit einer Woche]] et [[mit dem Rad]] : les deux sont au datif.",
+    "source": "050d22b6"
+  },
+  "a2-04-dative-prepositions/support/4/translation": {
+    "text": "Depuis une semaine, j’y vais à vélo.",
+    "source": "65c71723"
+  },
+  "a2-04-dative-prepositions/support/5/explanation": {
+    "text": "[[außer]] avec le datif : [[dem Chef]].",
+    "source": "462c1ae1"
+  },
+  "a2-04-dative-prepositions/support/5/translation": {
+    "text": "Sauf le chef, tout le monde est au bureau.",
+    "source": "6a2176b9"
+  },
+  "a2-04-dative-prepositions/support/6/explanation": {
+    "text": "[[nach]] (après) avec le datif : [[die Arbeit → der Arbeit]].",
+    "source": "8760b4a6"
+  },
+  "a2-04-dative-prepositions/support/6/translation": {
+    "text": "Après le travail, je bois un thé.",
+    "source": "bb6e67ca"
+  },
+  "a2-04-dative-prepositions/support/7/explanation": {
+    "text": "Habiter chez quelqu’un : [[bei]].",
+    "source": "6f750fad"
+  },
+  "a2-04-dative-prepositions/support/7/prompt": {
+    "text": "Complète : [[Er wohnt noch ___ seinen Eltern.]] (chez)",
+    "source": "c0eb8cb9"
+  },
+  "a2-04-dative-prepositions/support/8/explanation": {
+    "text": "[[die Reinigung]] est féminin : [[zu der → zur]].",
+    "source": "54768a2a"
+  },
+  "a2-04-dative-prepositions/support/8/translation": {
+    "text": "J’apporte le manteau au pressing.",
+    "source": "a9a33d69"
+  },
+  "a2-04-dative-prepositions/support/9/prompt": {
+    "text": "Quelle est la bonne contraction de [[bei dem Arzt]] ?",
+    "source": "06258683"
+  },
+  "a2-04-dative-prepositions/support/10/explanation": {
+    "text": "Être à la maison : [[zu Hause]] ; aller à la maison : [[nach Hause]].",
+    "source": "fbe4e852"
+  },
+  "a2-04-dative-prepositions/support/10/translation": {
+    "text": "Le soir, je suis toujours à la maison.",
+    "source": "f47044b7"
+  },
+  "a2-04-dative-prepositions/support/11/prompt": {
+    "text": "Complète : [[Ich komme gerade ___ Markt.]] (von + dem)",
+    "source": "d99d6d2f"
+  },
+  "a2-04-dative-prepositions/support/12/explanation": {
+    "text": "Un pays sans article : [[nach Tunesien]].",
+    "source": "35522b1a"
+  },
+  "a2-04-dative-prepositions/support/12/translation": {
+    "text": "En été, nous allons en Tunisie.",
+    "source": "2fa36357"
+  },
+  "a2-04-dative-prepositions/support/13/explanation": {
+    "text": "[[das Stadion]] est neutre : [[zu dem → zum]].",
+    "source": "723a0c3a"
+  },
+  "a2-04-dative-prepositions/support/13/translation": {
+    "text": "Tu vas au stade aujourd’hui ?",
+    "source": "8acd4223"
+  },
+  "a2-04-dative-prepositions/support/14/explanation": {
+    "text": "Aller à la maison : [[nach Hause]].",
+    "source": "27c7ca8f"
+  },
+  "a2-04-dative-prepositions/support/14/translation": {
+    "text": "Après l’entraînement, je rentre directement à la maison.",
+    "source": "e03d83b3"
+  },
+  "word/mit/meaning": {
+    "text": "avec, en (bus, train…)",
+    "source": "e44a80c8"
+  },
+  "word/mit/exampleTranslation": {
+    "text": "Je vais au travail en bus.",
+    "source": "136d9f84"
+  },
+  "word/bei/meaning": {
+    "text": "chez",
+    "source": "ff30460d"
+  },
+  "word/bei/exampleTranslation": {
+    "text": "Il habite encore chez ses parents.",
+    "source": "3d56c4f9"
+  },
+  "word/zu/meaning": {
+    "text": "à, vers",
+    "source": "dbb23b0d"
+  },
+  "word/zu/exampleTranslation": {
+    "text": "Je vais chez le boulanger.",
+    "source": "0dbedeb3"
+  },
+  "word/außer/meaning": {
+    "text": "sauf, à part",
+    "source": "fa94a7d2"
+  },
+  "word/außer/exampleTranslation": {
+    "text": "À part moi, il n’y avait personne.",
+    "source": "1247d952"
+  },
+  "word/der Stadtteil/meaning": {
+    "text": "le quartier (de la ville)",
+    "source": "6ff5a064"
+  },
+  "word/der Stadtteil/exampleTranslation": {
+    "text": "Dans quel quartier habites-tu ?",
+    "source": "9a0e598b"
+  },
+  "word/die Gegend/meaning": {
+    "text": "le coin, la région",
+    "source": "c87f0595"
+  },
+  "word/die Gegend/exampleTranslation": {
+    "text": "Le coin est calme et vert.",
+    "source": "6efc62fc"
+  },
+  "word/die Fußgängerzone/meaning": {
+    "text": "la zone piétonne",
+    "source": "65f11e73"
+  },
+  "word/die Fußgängerzone/exampleTranslation": {
+    "text": "Il y a beaucoup de magasins dans la zone piétonne.",
+    "source": "2b768eb9"
+  },
+  "word/der Fußgänger/meaning": {
+    "text": "le piéton",
+    "source": "aa848e90"
+  },
+  "word/der Fußgänger/exampleTranslation": {
+    "text": "Le feu est vert pour les piétons.",
+    "source": "8a829662"
+  },
+  "word/der Radweg/meaning": {
+    "text": "la piste cyclable",
+    "source": "c7d129eb"
+  },
+  "word/der Radweg/exampleTranslation": {
+    "text": "Roule sur la piste cyclable, s’il te plaît !",
+    "source": "0e9a96a2"
+  },
+  "word/der Bürgersteig/meaning": {
+    "text": "le trottoir",
+    "source": "08243de4"
+  },
+  "word/der Bürgersteig/exampleTranslation": {
+    "text": "Les enfants marchent sur le trottoir.",
+    "source": "41ddfd4b"
+  },
+  "word/das Einkaufszentrum/meaning": {
+    "text": "le centre commercial",
+    "source": "c83d4e89"
+  },
+  "word/das Einkaufszentrum/exampleTranslation": {
+    "text": "On se retrouve au centre commercial.",
+    "source": "9fa342ea"
+  },
+  "word/die Tankstelle/meaning": {
+    "text": "la station-service",
+    "source": "98293da6"
+  },
+  "word/die Tankstelle/exampleTranslation": {
+    "text": "La station-service est juste au coin de la rue.",
+    "source": "99079bdb"
+  },
+  "word/der Parkplatz/meaning": {
+    "text": "le parking",
+    "source": "ac76c73c"
+  },
+  "word/der Parkplatz/exampleTranslation": {
+    "text": "Derrière la maison, il y a un parking.",
+    "source": "43150034"
+  },
+  "word/die Werkstatt/meaning": {
+    "text": "le garage (réparation)",
+    "source": "98741a68"
+  },
+  "word/die Werkstatt/exampleTranslation": {
+    "text": "Ma voiture est au garage.",
+    "source": "cce13a82"
+  },
+  "word/der Kiosk/meaning": {
+    "text": "le kiosque",
+    "source": "53f43af9"
+  },
+  "word/der Kiosk/exampleTranslation": {
+    "text": "J’achète un journal au kiosque.",
+    "source": "80701ff7"
+  },
+  "word/die Reinigung/meaning": {
+    "text": "le pressing",
+    "source": "be0ea0fc"
+  },
+  "word/die Reinigung/exampleTranslation": {
+    "text": "J’apporte le costume au pressing.",
+    "source": "b5ac772a"
+  },
+  "word/das Schwimmbad/meaning": {
+    "text": "la piscine",
+    "source": "22fc3e55"
+  },
+  "word/das Schwimmbad/exampleTranslation": {
+    "text": "En été, nous allons souvent à la piscine.",
+    "source": "aab1cf57"
+  },
+  "word/der Spielplatz/meaning": {
+    "text": "l’aire de jeux",
+    "source": "e394dba1"
+  },
+  "word/der Spielplatz/exampleTranslation": {
+    "text": "Les enfants jouent à l’aire de jeux.",
+    "source": "7dcbcfed"
+  },
+  "word/das Stadion/meaning": {
+    "text": "le stade",
+    "source": "384951d6"
+  },
+  "word/das Stadion/exampleTranslation": {
+    "text": "Le stade est au nord de la ville.",
+    "source": "d8015bd6"
+  },
+  "word/zu Fuß/meaning": {
+    "text": "à pied",
+    "source": "60431f81"
+  },
+  "word/zu Fuß/exampleTranslation": {
+    "text": "Je vais à l’école à pied.",
+    "source": "8137ce08"
+  },
+  "word/unterwegs/meaning": {
+    "text": "en route",
+    "source": "eed3f516"
+  },
+  "word/unterwegs/exampleTranslation": {
+    "text": "Je suis déjà en route.",
+    "source": "5aa1bfa3"
+  },
+  "word/die Nähe/meaning": {
+    "text": "la proximité",
+    "source": "db90892d"
+  },
+  "word/die Nähe/exampleTranslation": {
+    "text": "Il y a une pharmacie près d’ici ?",
+    "source": "d213c6ba"
+  },
+  "word/vorbeikommen/meaning": {
+    "text": "passer (voir quelqu’un)",
+    "source": "6ac87360"
+  },
+  "word/vorbeikommen/exampleTranslation": {
+    "text": "Tu peux passer chez moi ce soir ?",
+    "source": "d99ed6ed"
   }
 }
