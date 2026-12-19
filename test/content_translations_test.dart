@@ -174,7 +174,11 @@ void main() {
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).
-    final frenchExams = [for (final e in Course.levels.first.levelExams) e.id];
+    final frenchLevels = Course.levels.take(2).toList(); // A0 وA1
+    final frenchExams = [
+      for (final l in frenchLevels)
+        for (final e in l.levelExams) e.id,
+    ];
     for (final id in frenchExams) {
       test('الفرنسية: $id مترجم كامل', () {
         final keys = [
@@ -194,12 +198,12 @@ void main() {
       }
     });
 
-    test('الفرنسية: عناوين نصوص القراءة في A0 مترجمة', () {
+    test('الفرنسية: عناوين نصوص القراءة في A0 وA1 مترجمة', () {
       final keys = [
-        for (final r in Course.levels.first.readings)
-          '${r.id}/titleTranslation',
+        for (final l in frenchLevels)
+          for (final r in l.readings) '${r.id}/titleTranslation',
       ];
-      expect(keys, hasLength(10));
+      expect(keys, hasLength(30));
       for (final k in keys) {
         expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
       }
