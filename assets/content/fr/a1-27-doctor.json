@@ -2,5 +2,457 @@
   "a1-27-doctor/title": {
     "text": "Chez le médecin",
     "source": "7fc0cd12"
+  },
+  "a1-27-doctor/sections/0/title": {
+    "text": "Où as-tu mal ?",
+    "source": "14245676"
+  },
+  "a1-27-doctor/sections/0/body": {
+    "text": "On peut parler de la douleur de deux façons :\n1. [[Ich habe …]] : [[Ich habe Kopfschmerzen.]] · [[Ich habe Fieber.]] · [[Ich habe eine Erkältung.]]\n2. [[wehtun]] (verbe à particule séparable) : [[Mein Bauch tut weh.]]\nAu pluriel : [[Meine Füße tun weh.]]",
+    "source": "9cc83c87"
+  },
+  "a1-27-doctor/sections/0/phrases/0/translation": {
+    "text": "J’ai mal à la gorge.",
+    "source": "d5a8770d"
+  },
+  "a1-27-doctor/sections/0/phrases/1/translation": {
+    "text": "J’ai mal aux yeux.",
+    "source": "66a8259f"
+  },
+  "a1-27-doctor/sections/0/phrases/2/translation": {
+    "text": "J’ai de la toux et un rhume.",
+    "source": "45e9e826"
+  },
+  "a1-27-doctor/sections/1/title": {
+    "text": "Les questions du médecin",
+    "source": "57343b65"
+  },
+  "a1-27-doctor/sections/1/body": {
+    "text": "Des expressions toutes faites que dit le médecin :",
+    "source": "bca7c492"
+  },
+  "a1-27-doctor/sections/1/phrases/0/translation": {
+    "text": "Qu’est-ce que vous avez ?",
+    "source": "e2bcfb53"
+  },
+  "a1-27-doctor/sections/1/phrases/1/translation": {
+    "text": "Où avez-vous mal ?",
+    "source": "e5551d15"
+  },
+  "a1-27-doctor/sections/1/phrases/2/translation": {
+    "text": "Depuis quand avez-vous de la fièvre ?",
+    "source": "12abf1b9"
+  },
+  "a1-27-doctor/sections/1/phrases/3/translation": {
+    "text": "Depuis trois jours.",
+    "source": "c69cc596"
+  },
+  "a1-27-doctor/sections/2/title": {
+    "text": "Le conseil : sollen et l’impératif",
+    "source": "61e22eaa"
+  },
+  "a1-27-doctor/sections/2/body": {
+    "text": "Le médecin donne un conseil à l’impératif : [[Nehmen Sie die Tabletten dreimal täglich.]]\nEt tu rapportes ses paroles avec [[sollen]] : [[Ich soll im Bett bleiben.]] [[Sie sollen viel trinken.]]",
+    "source": "66d039c9"
+  },
+  "a1-27-doctor/sections/3/title": {
+    "text": "Prévenir qu’on est malade",
+    "source": "f5457547"
+  },
+  "a1-27-doctor/sections/3/body": {
+    "text": "Tu appelles ton travail : [[Ich bin krank. Ich kann heute nicht arbeiten.]] et tu apportes l’arrêt maladie, [[die Krankmeldung]].\nÀ une personne malade, on dit : [[Gute Besserung!]]",
+    "source": "87632bed"
+  },
+  "a1-27-doctor/examples/0/translation": {
+    "text": "Qu’est-ce que vous avez ? – J’ai mal au ventre.",
+    "source": "30fe2041"
+  },
+  "a1-27-doctor/examples/1/translation": {
+    "text": "Depuis quand as-tu mal au dos ?",
+    "source": "dc17e59c"
+  },
+  "a1-27-doctor/examples/2/translation": {
+    "text": "La médecin m’examine.",
+    "source": "566d0e5e"
+  },
+  "a1-27-doctor/examples/3/translation": {
+    "text": "Elle me prescrit un médicament.",
+    "source": "51c1397c"
+  },
+  "a1-27-doctor/examples/4/translation": {
+    "text": "Je dois rester deux jours à la maison. (conseil du médecin)",
+    "source": "64ead7aa"
+  },
+  "a1-27-doctor/examples/5/translation": {
+    "text": "Votre carte d’assurance, s’il vous plaît.",
+    "source": "5cb826de"
+  },
+  "a1-27-doctor/exercises/0/explanation": {
+    "text": "[[wehtun]] est un verbe à particule séparable : [[tut … weh]].",
+    "source": "15367b4c"
+  },
+  "a1-27-doctor/exercises/0/prompt": {
+    "text": "Complète : [[Mein Kopf tut ___.]] (j’ai mal à la tête)",
+    "source": "06caafcf"
+  },
+  "a1-27-doctor/exercises/1/explanation": {
+    "text": "[[Beine]] est un pluriel : on dit [[tun]].",
+    "source": "dc9c2d56"
+  },
+  "a1-27-doctor/exercises/1/translation": {
+    "text": "J’ai mal aux jambes.",
+    "source": "a4ecdb7b"
+  },
+  "a1-27-doctor/exercises/2/explanation": {
+    "text": "Une question toute faite chez le médecin.",
+    "source": "f6e0feb4"
+  },
+  "a1-27-doctor/exercises/2/prompt": {
+    "text": "Que veut dire [[Was fehlt Ihnen?]]",
+    "source": "6f501467"
+  },
+  "a1-27-doctor/exercises/2/answer": {
+    "text": "Qu’est-ce que vous avez ?",
+    "source": "e2bcfb53"
+  },
+  "a1-27-doctor/exercises/2/distractors/0": {
+    "text": "Qu’est-ce que vous voulez acheter ?",
+    "source": "8f0c54ad"
+  },
+  "a1-27-doctor/exercises/2/distractors/1": {
+    "text": "Qu’est-ce qui manque à la maison ?",
+    "source": "14d6dd56"
+  },
+  "a1-27-doctor/exercises/3/explanation": {
+    "text": "On rapporte le conseil du médecin avec [[sollen]] : [[ich soll]].",
+    "source": "e483ab82"
+  },
+  "a1-27-doctor/exercises/3/translation": {
+    "text": "Le médecin dit que je dois boire beaucoup d’eau.",
+    "source": "dac9fa1c"
+  },
+  "a1-27-doctor/exercises/4/explanation": {
+    "text": "[[Gute Besserung!]] = Bon rétablissement !",
+    "source": "7b27fc34"
+  },
+  "a1-27-doctor/exercises/4/prompt": {
+    "text": "Ton ami est malade. Que lui dis-tu ?",
+    "source": "54faaeb2"
+  },
+  "a1-27-doctor/quiz/0/translation": {
+    "text": "J’ai mal à la tête.",
+    "source": "abd152d1"
+  },
+  "a1-27-doctor/quiz/1/translation": {
+    "text": "J’ai mal aux oreilles.",
+    "source": "c753baca"
+  },
+  "a1-27-doctor/quiz/2/prompt": {
+    "text": "Le médecin veut savoir depuis quand tu es malade. Que demande-t-il ?",
+    "source": "e47b7f9c"
+  },
+  "a1-27-doctor/quiz/3/translation": {
+    "text": "Nous devons rester au lit. (conseil du médecin)",
+    "source": "cee8bab7"
+  },
+  "a1-27-doctor/quiz/4/translation": {
+    "text": "Prenez les comprimés trois fois par jour.",
+    "source": "ebc97312"
+  },
+  "a1-27-doctor/support/0/explanation": {
+    "text": "[[Fieber]] s’utilise avec [[haben]] : [[Ich habe Fieber.]]",
+    "source": "38470698"
+  },
+  "a1-27-doctor/support/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-27-doctor/support/1/explanation": {
+    "text": "[[der Bauch]] est au singulier : [[tut … weh]].",
+    "source": "d1c16738"
+  },
+  "a1-27-doctor/support/1/translation": {
+    "text": "J’ai mal au ventre.",
+    "source": "32f1b336"
+  },
+  "a1-27-doctor/support/2/explanation": {
+    "text": "Au pluriel : [[tun … weh]].",
+    "source": "b3ebefd1"
+  },
+  "a1-27-doctor/support/2/translation": {
+    "text": "J’ai mal aux pieds.",
+    "source": "51f65838"
+  },
+  "a1-27-doctor/support/3/prompt": {
+    "text": "Complète : [[Mein Hals tut ___.]]",
+    "source": "c6e83a0a"
+  },
+  "a1-27-doctor/support/4/explanation": {
+    "text": "[[die Erkältung]] = le rhume, le coup de froid.",
+    "source": "2502fc9c"
+  },
+  "a1-27-doctor/support/4/translation": {
+    "text": "J’ai pris froid. Je tousse et j’ai le nez qui coule.",
+    "source": "02824fd7"
+  },
+  "a1-27-doctor/support/5/explanation": {
+    "text": "[[Seit wann …?]] = depuis quand ?",
+    "source": "6ede35be"
+  },
+  "a1-27-doctor/support/5/translation": {
+    "text": "Depuis quand toussez-vous ?",
+    "source": "a06ed50a"
+  },
+  "a1-27-doctor/support/6/explanation": {
+    "text": "[[Wo?]] = où : la réponse est donc un endroit.",
+    "source": "c654b5e4"
+  },
+  "a1-27-doctor/support/6/prompt": {
+    "text": "Le médecin demande : [[Wo tut es weh?]] Que réponds-tu ?",
+    "source": "33c35041"
+  },
+  "a1-27-doctor/support/7/explanation": {
+    "text": "Une expression toute faite : [[Was fehlt Ihnen?]]",
+    "source": "51f82c0a"
+  },
+  "a1-27-doctor/support/7/translation": {
+    "text": "Qu’est-ce que vous avez ?",
+    "source": "e2bcfb53"
+  },
+  "a1-27-doctor/support/8/explanation": {
+    "text": "[[seit]] + un moment : [[Seit gestern.]]",
+    "source": "f6076da1"
+  },
+  "a1-27-doctor/support/8/prompt": {
+    "text": "Le médecin demande : [[Seit wann haben Sie Fieber?]] Que réponds-tu ?",
+    "source": "f7b8ef3b"
+  },
+  "a1-27-doctor/support/9/explanation": {
+    "text": "[[Wo tut es weh?]] = Où avez-vous mal ?",
+    "source": "1f26d1ee"
+  },
+  "a1-27-doctor/support/9/prompt": {
+    "text": "Complète : [[___ tut es weh?]] (où)",
+    "source": "2698269c"
+  },
+  "a1-27-doctor/support/10/explanation": {
+    "text": "[[sollen]] avec [[du]] : [[sollst]].",
+    "source": "d81d8d83"
+  },
+  "a1-27-doctor/support/10/translation": {
+    "text": "Tu ne dois pas fumer. (conseil du médecin)",
+    "source": "4c08e0e5"
+  },
+  "a1-27-doctor/support/11/explanation": {
+    "text": "L’impératif avec [[Sie]] : le verbe en premier.",
+    "source": "57c19dd5"
+  },
+  "a1-27-doctor/support/11/prompt": {
+    "text": "Quel conseil du médecin est correct ?",
+    "source": "ede6b00f"
+  },
+  "a1-27-doctor/support/12/explanation": {
+    "text": "[[er soll]], sans terminaison.",
+    "source": "98dbc7fc"
+  },
+  "a1-27-doctor/support/12/translation": {
+    "text": "Il doit prendre les comprimés après le repas.",
+    "source": "39912455"
+  },
+  "a1-27-doctor/support/13/explanation": {
+    "text": "[[soll]] en deuxième position, et l’infinitif [[trinken]] à la fin.",
+    "source": "41c45a2b"
+  },
+  "a1-27-doctor/support/13/translation": {
+    "text": "Je dois boire beaucoup de thé.",
+    "source": "a4d24cfb"
+  },
+  "a1-27-doctor/support/14/prompt": {
+    "text": "Complète : [[Ihr ___ zu Hause bleiben.]] (sollen)",
+    "source": "da306edf"
+  },
+  "word/die Schmerzen/meaning": {
+    "text": "les douleurs",
+    "source": "b2401cc9"
+  },
+  "word/die Schmerzen/exampleTranslation": {
+    "text": "Avez-vous des douleurs ?",
+    "source": "3279e3f6"
+  },
+  "word/die Kopfschmerzen/meaning": {
+    "text": "le mal de tête",
+    "source": "5c569bd9"
+  },
+  "word/die Kopfschmerzen/exampleTranslation": {
+    "text": "J’ai mal à la tête.",
+    "source": "abd152d1"
+  },
+  "word/die Bauchschmerzen/meaning": {
+    "text": "le mal de ventre",
+    "source": "ffd342ce"
+  },
+  "word/die Bauchschmerzen/exampleTranslation": {
+    "text": "L’enfant a mal au ventre.",
+    "source": "be41b287"
+  },
+  "word/das Fieber/meaning": {
+    "text": "la fièvre",
+    "source": "1de42524"
+  },
+  "word/das Fieber/exampleTranslation": {
+    "text": "Il a 39 de fièvre.",
+    "source": "3c006a1a"
+  },
+  "word/die Erkältung/meaning": {
+    "text": "le coup de froid",
+    "source": "03c8f66c"
+  },
+  "word/die Erkältung/exampleTranslation": {
+    "text": "J’ai pris froid.",
+    "source": "0f3348aa"
+  },
+  "word/der Husten/meaning": {
+    "text": "la toux",
+    "source": "0c397f1b"
+  },
+  "word/der Husten/exampleTranslation": {
+    "text": "La toux est forte.",
+    "source": "1c103ab4"
+  },
+  "word/der Schnupfen/meaning": {
+    "text": "le rhume",
+    "source": "b99adf9d"
+  },
+  "word/der Schnupfen/exampleTranslation": {
+    "text": "En hiver, j’ai souvent un rhume.",
+    "source": "19f57043"
+  },
+  "word/die Grippe/meaning": {
+    "text": "la grippe",
+    "source": "f07b5bf3"
+  },
+  "word/die Grippe/exampleTranslation": {
+    "text": "Elle est au lit avec la grippe.",
+    "source": "c92db23a"
+  },
+  "word/die Praxis/meaning": {
+    "text": "le cabinet (du médecin)",
+    "source": "c433ffbe"
+  },
+  "word/die Praxis/exampleTranslation": {
+    "text": "Le cabinet ouvre à huit heures.",
+    "source": "4d8b000c"
+  },
+  "word/das Rezept/meaning": {
+    "text": "l’ordonnance",
+    "source": "cd7f5031"
+  },
+  "word/das Rezept/exampleTranslation": {
+    "text": "Le médecin me donne une ordonnance.",
+    "source": "c4c25e14"
+  },
+  "word/die Tablette/meaning": {
+    "text": "le comprimé",
+    "source": "a231b6cf"
+  },
+  "word/die Tablette/exampleTranslation": {
+    "text": "Prenez un comprimé après le repas.",
+    "source": "17130429"
+  },
+  "word/das Medikament/meaning": {
+    "text": "le médicament",
+    "source": "7cf90cbf"
+  },
+  "word/das Medikament/exampleTranslation": {
+    "text": "Le médicament fait beaucoup de bien.",
+    "source": "2a9d8248"
+  },
+  "word/die Versicherungskarte/meaning": {
+    "text": "la carte d’assurance",
+    "source": "9c323cd2"
+  },
+  "word/die Versicherungskarte/exampleTranslation": {
+    "text": "Votre carte d’assurance, s’il vous plaît.",
+    "source": "5cb826de"
+  },
+  "word/die Krankenversicherung/meaning": {
+    "text": "l’assurance maladie",
+    "source": "b8e5f2b9"
+  },
+  "word/die Krankenversicherung/exampleTranslation": {
+    "text": "L’assurance maladie paie ça.",
+    "source": "79247e3d"
+  },
+  "word/der Zahnarzt/meaning": {
+    "text": "le dentiste",
+    "source": "3f969c00"
+  },
+  "word/der Zahnarzt/exampleTranslation": {
+    "text": "Demain, j’ai rendez-vous chez le dentiste.",
+    "source": "5c5f33b0"
+  },
+  "word/der Notfall/meaning": {
+    "text": "l’urgence",
+    "source": "baf61589"
+  },
+  "word/der Notfall/exampleTranslation": {
+    "text": "C’est une urgence !",
+    "source": "0ec01eca"
+  },
+  "word/die Krankmeldung/meaning": {
+    "text": "l’arrêt maladie",
+    "source": "1d545c6d"
+  },
+  "word/die Krankmeldung/exampleTranslation": {
+    "text": "J’apporte l’arrêt maladie au travail.",
+    "source": "0cd6bdb3"
+  },
+  "word/wehtun/meaning": {
+    "text": "faire mal",
+    "source": "c6636649"
+  },
+  "word/wehtun/exampleTranslation": {
+    "text": "J’ai mal à la tête.",
+    "source": "6f71bdc7"
+  },
+  "word/untersuchen/meaning": {
+    "text": "examiner",
+    "source": "a4cdbec8"
+  },
+  "word/untersuchen/exampleTranslation": {
+    "text": "La médecin examine l’enfant.",
+    "source": "6e71fbb8"
+  },
+  "word/verschreiben/meaning": {
+    "text": "prescrire",
+    "source": "2369c3c4"
+  },
+  "word/verschreiben/exampleTranslation": {
+    "text": "Le médecin prescrit un médicament.",
+    "source": "70e7e657"
+  },
+  "word/seit/meaning": {
+    "text": "depuis",
+    "source": "04ff3130"
+  },
+  "word/seit/exampleTranslation": {
+    "text": "J’ai de la fièvre depuis deux jours.",
+    "source": "c8cc72eb"
+  },
+  "word/dreimal/meaning": {
+    "text": "trois fois",
+    "source": "d4d8c54f"
+  },
+  "word/dreimal/exampleTranslation": {
+    "text": "Prenez ça trois fois par jour.",
+    "source": "44bb49b3"
+  },
+  "word/Gute Besserung!/meaning": {
+    "text": "Bon rétablissement !",
+    "source": "e03c5836"
+  },
+  "word/Gute Besserung!/exampleTranslation": {
+    "text": "Tu es malade ? Bon rétablissement !",
+    "source": "ce44b035"
   }
 }

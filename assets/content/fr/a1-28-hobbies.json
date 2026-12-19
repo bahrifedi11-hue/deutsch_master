@@ -2,5 +2,449 @@
   "a1-28-hobbies/title": {
     "text": "Les loisirs et le temps libre",
     "source": "f39942d4"
+  },
+  "a1-28-hobbies/sections/0/title": {
+    "text": "gern et nicht gern",
+    "source": "a6ec21d0"
+  },
+  "a1-28-hobbies/sections/0/body": {
+    "text": "[[gern]] après le verbe veut dire « aimer faire quelque chose » : [[Ich wandere gern.]]\nEt [[nicht gern]] = ne pas aimer faire : [[Ich jogge nicht gern.]]\nPour demander : [[Was machst du gern in der Freizeit?]]",
+    "source": "ad64d2ea"
+  },
+  "a1-28-hobbies/sections/1/title": {
+    "text": "Combien de fois ?",
+    "source": "2df7ee40"
+  },
+  "a1-28-hobbies/sections/1/body": {
+    "text": "Les mots de fréquence, du plus au moins :\n[[immer]] > [[oft]] > [[manchmal]] > [[selten]] > [[nie]]\nIls viennent après le verbe : [[Ich gehe oft ins Kino.]] ou au début de la phrase, suivis du verbe : [[Manchmal angle ich am See.]]",
+    "source": "6e2e4999"
+  },
+  "a1-28-hobbies/sections/2/title": {
+    "text": "Inviter et répondre",
+    "source": "de091cd0"
+  },
+  "a1-28-hobbies/sections/2/body": {
+    "text": "Tu invites un ami, ou tu réponds à une invitation :",
+    "source": "c509f99d"
+  },
+  "a1-28-hobbies/sections/2/phrases/0/translation": {
+    "text": "Tu as envie d’aller au cinéma ?",
+    "source": "6cc7dc3a"
+  },
+  "a1-28-hobbies/sections/2/phrases/1/translation": {
+    "text": "Tu viens avec nous ?",
+    "source": "4cd2ea40"
+  },
+  "a1-28-hobbies/sections/2/phrases/2/translation": {
+    "text": "On fait une randonnée samedi ?",
+    "source": "88569201"
+  },
+  "a1-28-hobbies/sections/2/phrases/3/translation": {
+    "text": "Bonne idée ! / Avec plaisir !",
+    "source": "b4c10286"
+  },
+  "a1-28-hobbies/sections/2/phrases/4/translation": {
+    "text": "Malheureusement je ne peux pas, je dois travailler.",
+    "source": "acb7900a"
+  },
+  "a1-28-hobbies/examples/0/translation": {
+    "text": "Qu’est-ce que tu aimes faire pendant ton temps libre ?",
+    "source": "fbda4820"
+  },
+  "a1-28-hobbies/examples/1/translation": {
+    "text": "J’aime faire des photos et je fais souvent du vélo.",
+    "source": "7f7e5102"
+  },
+  "a1-28-hobbies/examples/2/translation": {
+    "text": "Mon frère joue au foot dans un club.",
+    "source": "bb54c516"
+  },
+  "a1-28-hobbies/examples/3/translation": {
+    "text": "Nous allons rarement à des fêtes.",
+    "source": "48ff6001"
+  },
+  "a1-28-hobbies/examples/4/translation": {
+    "text": "Tu as envie d’aller voir l’exposition ? – Bonne idée !",
+    "source": "18c35cbc"
+  },
+  "a1-28-hobbies/examples/5/translation": {
+    "text": "Notre équipe ne gagne jamais !",
+    "source": "b62a0194"
+  },
+  "a1-28-hobbies/exercises/0/explanation": {
+    "text": "[[gern]] se place juste après le verbe.",
+    "source": "0fcb23c8"
+  },
+  "a1-28-hobbies/exercises/0/translation": {
+    "text": "J’aime faire des randonnées en montagne.",
+    "source": "2249193e"
+  },
+  "a1-28-hobbies/exercises/1/explanation": {
+    "text": "[[immer]] toujours, [[oft]] souvent, [[manchmal]] parfois, [[selten]] rarement, [[nie]] jamais.",
+    "source": "499f4415"
+  },
+  "a1-28-hobbies/exercises/1/prompt": {
+    "text": "Range du plus fréquent au moins fréquent :",
+    "source": "89b1f7bb"
+  },
+  "a1-28-hobbies/exercises/2/explanation": {
+    "text": "Après [[Manchmal]] en première position, on met le verbe, puis le sujet.",
+    "source": "67947af6"
+  },
+  "a1-28-hobbies/exercises/2/translation": {
+    "text": "Parfois, je vais au cinéma.",
+    "source": "0478dc20"
+  },
+  "a1-28-hobbies/exercises/3/explanation": {
+    "text": "[[Leider kann ich nicht.]] = Malheureusement, je ne peux pas.",
+    "source": "7c0272fa"
+  },
+  "a1-28-hobbies/exercises/3/prompt": {
+    "text": "Ton ami t’invite à une fête, mais tu ne peux pas. Que dis-tu ?",
+    "source": "85ad25ef"
+  },
+  "a1-28-hobbies/exercises/4/explanation": {
+    "text": "Une expression toute faite : [[Hast du Lust auf …?]]",
+    "source": "f084ab6f"
+  },
+  "a1-28-hobbies/exercises/4/translation": {
+    "text": "Tu as envie d’aller au théâtre ?",
+    "source": "47805467"
+  },
+  "a1-28-hobbies/quiz/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-28-hobbies/quiz/1/translation": {
+    "text": "Elle aime jouer de la guitare. C’est son hobby.",
+    "source": "d5427124"
+  },
+  "a1-28-hobbies/quiz/2/translation": {
+    "text": "Il ne boit jamais de café, il n’aime pas ça.",
+    "source": "8d3c4688"
+  },
+  "a1-28-hobbies/quiz/3/translation": {
+    "text": "Le week-end, nous faisons souvent du vélo.",
+    "source": "a83032d3"
+  },
+  "a1-28-hobbies/quiz/4/prompt": {
+    "text": "Comment invites-tu un ami à faire une randonnée samedi ?",
+    "source": "bb470e12"
+  },
+  "a1-28-hobbies/support/0/explanation": {
+    "text": "[[gern]] après le verbe : [[Wir hören gern Musik.]]",
+    "source": "e48773a2"
+  },
+  "a1-28-hobbies/support/0/translation": {
+    "text": "Nous aimons écouter de la musique.",
+    "source": "dba040be"
+  },
+  "a1-28-hobbies/support/1/explanation": {
+    "text": "[[gern]] vient après le verbe [[angelt]].",
+    "source": "62998258"
+  },
+  "a1-28-hobbies/support/1/translation": {
+    "text": "Mon père aime pêcher.",
+    "source": "9131099b"
+  },
+  "a1-28-hobbies/support/2/explanation": {
+    "text": "[[nicht gern]] = ne pas aimer faire.",
+    "source": "df8c9bca"
+  },
+  "a1-28-hobbies/support/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-28-hobbies/support/2/answer": {
+    "text": "Je n’aime pas faire des photos.",
+    "source": "d793edd1"
+  },
+  "a1-28-hobbies/support/2/distractors/0": {
+    "text": "Je ne fais jamais de photos.",
+    "source": "87564504"
+  },
+  "a1-28-hobbies/support/2/distractors/1": {
+    "text": "J’aime beaucoup faire des photos.",
+    "source": "755ba105"
+  },
+  "a1-28-hobbies/support/3/explanation": {
+    "text": "[[Was machst du gern?]] = Qu’est-ce que tu aimes faire ?",
+    "source": "a29e1665"
+  },
+  "a1-28-hobbies/support/3/prompt": {
+    "text": "Complète : [[Was machst du ___ in der Freizeit?]]",
+    "source": "3601cebb"
+  },
+  "a1-28-hobbies/support/4/explanation": {
+    "text": "La question : [[Tanzt du gern?]]",
+    "source": "95d0ac0b"
+  },
+  "a1-28-hobbies/support/4/translation": {
+    "text": "Tu aimes danser ? – Oui, beaucoup !",
+    "source": "2c0c7121"
+  },
+  "a1-28-hobbies/support/5/explanation": {
+    "text": "[[selten]] = rarement.",
+    "source": "2df50904"
+  },
+  "a1-28-hobbies/support/5/prompt": {
+    "text": "Que veut dire [[selten]] ?",
+    "source": "167f1904"
+  },
+  "a1-28-hobbies/support/5/answer": {
+    "text": "rarement",
+    "source": "977754d4"
+  },
+  "a1-28-hobbies/support/5/distractors/0": {
+    "text": "toujours",
+    "source": "d8394014"
+  },
+  "a1-28-hobbies/support/5/distractors/1": {
+    "text": "parfois",
+    "source": "b9c2d1ff"
+  },
+  "a1-28-hobbies/support/6/explanation": {
+    "text": "[[immer]] = toujours.",
+    "source": "18aed6c3"
+  },
+  "a1-28-hobbies/support/6/translation": {
+    "text": "Il est toujours à l’heure, il n’est jamais en retard.",
+    "source": "0ae16cc9"
+  },
+  "a1-28-hobbies/support/7/explanation": {
+    "text": "Après [[Selten]], le verbe est en deuxième position : [[gehen wir]].",
+    "source": "a8d578e4"
+  },
+  "a1-28-hobbies/support/7/translation": {
+    "text": "Nous allons rarement à des fêtes.",
+    "source": "48ff6001"
+  },
+  "a1-28-hobbies/support/8/prompt": {
+    "text": "Quel mot indique plus que [[manchmal]], mais moins que [[immer]] ?",
+    "source": "95803798"
+  },
+  "a1-28-hobbies/support/9/explanation": {
+    "text": "[[manchmal]] = parfois.",
+    "source": "01a31ab9"
+  },
+  "a1-28-hobbies/support/9/prompt": {
+    "text": "Écris en allemand : parfois",
+    "source": "5f528ce6"
+  },
+  "a1-28-hobbies/support/10/translation": {
+    "text": "Nous allons au cinéma. Tu viens avec nous ?",
+    "source": "d478869b"
+  },
+  "a1-28-hobbies/support/11/explanation": {
+    "text": "[[Gute Idee!]] = Bonne idée !",
+    "source": "5afe8843"
+  },
+  "a1-28-hobbies/support/11/prompt": {
+    "text": "Tu acceptes l’invitation avec plaisir. Que dis-tu ?",
+    "source": "c39732e7"
+  },
+  "a1-28-hobbies/support/12/translation": {
+    "text": "Tu as envie de jouer ?",
+    "source": "f317a0e8"
+  },
+  "a1-28-hobbies/support/13/explanation": {
+    "text": "Pour proposer : [[Wollen wir …?]]",
+    "source": "6364b00e"
+  },
+  "a1-28-hobbies/support/13/translation": {
+    "text": "On va courir dimanche ?",
+    "source": "cff31351"
+  },
+  "a1-28-hobbies/support/14/explanation": {
+    "text": "[[Leider kann ich nicht.]] = Malheureusement, je ne peux pas.",
+    "source": "7c0272fa"
+  },
+  "a1-28-hobbies/support/14/prompt": {
+    "text": "Complète : [[___ kann ich nicht.]] (malheureusement)",
+    "source": "39fd3fcd"
+  },
+  "word/das Hobby/meaning": {
+    "text": "le hobby, le loisir",
+    "source": "6f8ec02d"
+  },
+  "word/das Hobby/exampleTranslation": {
+    "text": "Quel est ton hobby ?",
+    "source": "f0fe7e0a"
+  },
+  "word/die Freizeit/meaning": {
+    "text": "le temps libre",
+    "source": "2928a081"
+  },
+  "word/die Freizeit/exampleTranslation": {
+    "text": "Pendant mon temps libre, je lis beaucoup.",
+    "source": "1f70bcc0"
+  },
+  "word/wandern/meaning": {
+    "text": "faire une randonnée",
+    "source": "ba7cddd6"
+  },
+  "word/wandern/exampleTranslation": {
+    "text": "Dimanche, nous faisons une randonnée en forêt.",
+    "source": "2824156e"
+  },
+  "word/fotografieren/meaning": {
+    "text": "photographier",
+    "source": "4c945381"
+  },
+  "word/fotografieren/exampleTranslation": {
+    "text": "Elle aime photographier des fleurs.",
+    "source": "f4ab882c"
+  },
+  "word/joggen/meaning": {
+    "text": "faire du jogging",
+    "source": "2fd1196d"
+  },
+  "word/joggen/exampleTranslation": {
+    "text": "Je fais du jogging tous les matins dans le parc.",
+    "source": "efebe540"
+  },
+  "word/angeln/meaning": {
+    "text": "pêcher",
+    "source": "b943bc1f"
+  },
+  "word/angeln/exampleTranslation": {
+    "text": "Mon grand-père pêche au bord du lac.",
+    "source": "8f8c83a0"
+  },
+  "word/spazieren gehen/meaning": {
+    "text": "se promener",
+    "source": "1f704d6b"
+  },
+  "word/spazieren gehen/exampleTranslation": {
+    "text": "Après le repas, nous nous promenons.",
+    "source": "6baf33a9"
+  },
+  "word/Rad fahren/meaning": {
+    "text": "faire du vélo",
+    "source": "f7facf15"
+  },
+  "word/Rad fahren/exampleTranslation": {
+    "text": "En été, je fais souvent du vélo.",
+    "source": "281f6560"
+  },
+  "word/das Konzert/meaning": {
+    "text": "le concert",
+    "source": "a61ff8c8"
+  },
+  "word/das Konzert/exampleTranslation": {
+    "text": "Le concert commence à vingt heures.",
+    "source": "1589b620"
+  },
+  "word/das Theater/meaning": {
+    "text": "le théâtre",
+    "source": "430ae782"
+  },
+  "word/das Theater/exampleTranslation": {
+    "text": "On va au théâtre aujourd’hui ?",
+    "source": "00edf003"
+  },
+  "word/die Ausstellung/meaning": {
+    "text": "l’exposition",
+    "source": "822e46c5"
+  },
+  "word/die Ausstellung/exampleTranslation": {
+    "text": "L’exposition est au musée.",
+    "source": "91ef46cb"
+  },
+  "word/der Verein/meaning": {
+    "text": "le club, l’association",
+    "source": "146ea3fa"
+  },
+  "word/der Verein/exampleTranslation": {
+    "text": "Il joue au foot dans un club.",
+    "source": "60e40c28"
+  },
+  "word/die Mannschaft/meaning": {
+    "text": "l’équipe",
+    "source": "83d7d990"
+  },
+  "word/die Mannschaft/exampleTranslation": {
+    "text": "Notre équipe est bonne.",
+    "source": "b6b1444a"
+  },
+  "word/das Spiel/meaning": {
+    "text": "le match, le jeu",
+    "source": "cdf300b3"
+  },
+  "word/das Spiel/exampleTranslation": {
+    "text": "Le match est à trois heures.",
+    "source": "5e3d3a87"
+  },
+  "word/gewinnen/meaning": {
+    "text": "gagner",
+    "source": "d9ff9e5b"
+  },
+  "word/gewinnen/exampleTranslation": {
+    "text": "Qui gagne aujourd’hui ?",
+    "source": "05b6de23"
+  },
+  "word/die Musik/meaning": {
+    "text": "la musique",
+    "source": "f2f27a5d"
+  },
+  "word/die Musik/exampleTranslation": {
+    "text": "J’aime écouter de la musique.",
+    "source": "e670e8f4"
+  },
+  "word/das Kino/meaning": {
+    "text": "le cinéma",
+    "source": "bf6e8f6f"
+  },
+  "word/das Kino/exampleTranslation": {
+    "text": "Vendredi, nous allons au cinéma.",
+    "source": "3723b654"
+  },
+  "word/immer/meaning": {
+    "text": "toujours",
+    "source": "d8394014"
+  },
+  "word/immer/exampleTranslation": {
+    "text": "Il est toujours en retard.",
+    "source": "ef426d42"
+  },
+  "word/oft/meaning": {
+    "text": "souvent",
+    "source": "819cee53"
+  },
+  "word/oft/exampleTranslation": {
+    "text": "Nous jouons souvent aux cartes.",
+    "source": "882f6c63"
+  },
+  "word/manchmal/meaning": {
+    "text": "parfois",
+    "source": "b9c2d1ff"
+  },
+  "word/manchmal/exampleTranslation": {
+    "text": "Parfois, je cuisine le soir.",
+    "source": "5b5f9785"
+  },
+  "word/selten/meaning": {
+    "text": "rarement",
+    "source": "977754d4"
+  },
+  "word/selten/exampleTranslation": {
+    "text": "Je vais rarement au théâtre.",
+    "source": "933b1867"
+  },
+  "word/nie/meaning": {
+    "text": "jamais",
+    "source": "bbb92d9c"
+  },
+  "word/nie/exampleTranslation": {
+    "text": "Elle ne boit jamais de café.",
+    "source": "22cea0a9"
+  },
+  "word/gern/meaning": {
+    "text": "volontiers (aimer faire)",
+    "source": "7893863e"
+  },
+  "word/gern/exampleTranslation": {
+    "text": "J’aime danser.",
+    "source": "14e4ace6"
   }
 }
