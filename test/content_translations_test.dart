@@ -197,10 +197,19 @@ void main() {
       'a2-24-health',
       'a2-25-hospital',
       'a2-26-job-search',
+      'a2-27-workplace',
+      'a2-28-travel-planning',
+      'a2-29-travel-problems',
+      'a2-30-flat-hunting',
+      'a2-31-house-rules',
+      'a2-32-authorities',
+      'a2-33-family-celebrations',
+      'a2-34-customs',
+      'a2-35-future',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).
-    final frenchLevels = Course.levels.take(2).toList(); // A0 وA1
+    final frenchLevels = Course.levels.take(3).toList(); // A0 وA1 وA2
     final frenchExams = [
       for (final l in frenchLevels)
         for (final e in l.levelExams) e.id,
@@ -224,12 +233,12 @@ void main() {
       }
     });
 
-    test('الفرنسية: عناوين نصوص القراءة في A0 وA1 مترجمة', () {
+    test('الفرنسية: عناوين نصوص القراءة في A0 وA1 وA2 مترجمة', () {
       final keys = [
         for (final l in frenchLevels)
           for (final r in l.readings) '${r.id}/titleTranslation',
       ];
-      expect(keys, hasLength(30));
+      expect(keys, hasLength(50));
       for (final k in keys) {
         expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
       }
