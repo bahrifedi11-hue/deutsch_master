@@ -1,6 +1,438 @@
 {
+  "a2-15-adjective-definite/title": {
+    "text": "Adjective endings after der/die/das",
+    "source": "0211997a"
+  },
+  "a2-15-adjective-definite/sections/0/title": {
+    "text": "The adjective before the noun",
+    "source": "c0dde99f"
+  },
+  "a2-15-adjective-definite/sections/0/body": {
+    "text": "When the adjective comes after the verb, it does not change: [[Der Mann ist groß.]]\nBut before a noun it takes an ending. After [[der/die/das]] the ending is only ever [[-e]] or [[-en]]:\n[[der große Mann]], [[den großen Mann]].",
+    "source": "9b56d36e"
+  },
+  "a2-15-adjective-definite/sections/1/title": {
+    "text": "When is it -e?",
+    "source": "53bde252"
+  },
+  "a2-15-adjective-definite/sections/1/body": {
+    "text": "[[-e]] in the whole nominative singular, and in the accusative for feminine and neuter:",
+    "source": "9c660e8e"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/0/translation": {
+    "text": "the tall man (nominative)",
+    "source": "d2965495"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/1/translation": {
+    "text": "the blond woman",
+    "source": "1b81b5b4"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/2/translation": {
+    "text": "the small child",
+    "source": "f42b253c"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/3/translation": {
+    "text": "I see the blond woman. (accusative)",
+    "source": "726e8d54"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/4/translation": {
+    "text": "I see the small child. (accusative)",
+    "source": "459d4a84"
+  },
+  "a2-15-adjective-definite/sections/2/title": {
+    "text": "Everywhere else: -en",
+    "source": "bb9b07b3"
+  },
+  "a2-15-adjective-definite/sections/2/body": {
+    "text": "The masculine accusative, the whole dative and the whole plural:\n[[Ich kenne den großen Mann.]]\n[[mit dem kleinen Kind]], [[mit der blonden Frau]]\n[[die jungen Leute]].\n[[dieser]] and [[welcher]] work like [[der]]: [[dieser junge Mann]], [[Welche neue Frisur?]]",
+    "source": "2fbba34b"
+  },
+  "a2-15-adjective-definite/examples/0/translation": {
+    "text": "The young man has a long beard.",
+    "source": "9ee930fd"
+  },
+  "a2-15-adjective-definite/examples/1/translation": {
+    "text": "The slim woman with the curly hair is my teacher.",
+    "source": "1e203ccb"
+  },
+  "a2-15-adjective-definite/examples/2/translation": {
+    "text": "Do you know the pretty girl?",
+    "source": "241cd1e9"
+  },
+  "a2-15-adjective-definite/examples/3/translation": {
+    "text": "I’m talking to the new colleague.",
+    "source": "23717215"
+  },
+  "a2-15-adjective-definite/examples/4/translation": {
+    "text": "This old man is very nice.",
+    "source": "6712febf"
+  },
+  "a2-15-adjective-definite/exercises/0/explanation": {
+    "text": "Nominative singular after [[der]]: [[-e]].",
+    "source": "030d2233"
+  },
+  "a2-15-adjective-definite/exercises/0/translation": {
+    "text": "The tall man is my neighbour.",
+    "source": "2d032fda"
+  },
+  "a2-15-adjective-definite/exercises/1/explanation": {
+    "text": "The masculine accusative ([[den]]): [[-en]].",
+    "source": "de953a39"
+  },
+  "a2-15-adjective-definite/exercises/1/prompt": {
+    "text": "Complete: [[Ich kenne den ___ Mann.]]",
+    "source": "5863c6cc"
+  },
+  "a2-15-adjective-definite/exercises/2/explanation": {
+    "text": "After [[mit]] (dative): always [[-en]].",
+    "source": "d64709cb"
+  },
+  "a2-15-adjective-definite/exercises/2/translation": {
+    "text": "I live with the nice woman.",
+    "source": "d9ba9a2a"
+  },
+  "a2-15-adjective-definite/exercises/3/explanation": {
+    "text": "Feminine nominative: [[die blonde Frau]].",
+    "source": "f08b22f2"
+  },
+  "a2-15-adjective-definite/exercises/3/translation": {
+    "text": "The blond woman wears glasses.",
+    "source": "f23e2f1c"
+  },
+  "a2-15-adjective-definite/exercises/4/explanation": {
+    "text": "The neuter accusative is like the nominative: [[das kleine Kind]].",
+    "source": "4ce3530d"
+  },
+  "a2-15-adjective-definite/exercises/4/prompt": {
+    "text": "Complete: [[Siehst du das ___ Kind?]] (klein)",
+    "source": "e1d523ee"
+  },
+  "a2-15-adjective-definite/quiz/0/translation": {
+    "text": "The little girl is called Mia.",
+    "source": "20ace0ef"
+  },
+  "a2-15-adjective-definite/quiz/1/translation": {
+    "text": "I like the new hairstyle.",
+    "source": "9993a485"
+  },
+  "a2-15-adjective-definite/quiz/2/translation": {
+    "text": "We are looking for the tall man with the bald head.",
+    "source": "5fd297c6"
+  },
   "a2-15-adjective-definite/quiz/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-15-adjective-definite/quiz/4/translation": {
+    "text": "The young people over there are students.",
+    "source": "a56cac39"
+  },
+  "a2-15-adjective-definite/support/0/explanation": {
+    "text": "Feminine nominative: [[-e]].",
+    "source": "7d0981a0"
+  },
+  "a2-15-adjective-definite/support/0/translation": {
+    "text": "The slim woman is my aunt.",
+    "source": "1ac5891a"
+  },
+  "a2-15-adjective-definite/support/1/explanation": {
+    "text": "Only five places have [[-e]], and all the others have [[-en]].",
+    "source": "a750567e"
+  },
+  "a2-15-adjective-definite/support/1/prompt": {
+    "text": "When does the adjective end in [[-e]] after [[der/die/das]]?",
+    "source": "76d43c1e"
+  },
+  "a2-15-adjective-definite/support/1/answer": {
+    "text": "in the nominative singular, and in the feminine and neuter accusative",
+    "source": "16234782"
+  },
+  "a2-15-adjective-definite/support/1/distractors/0": {
+    "text": "in the whole plural",
+    "source": "269aba4c"
+  },
+  "a2-15-adjective-definite/support/1/distractors/1": {
+    "text": "after [[mit]] and other dative prepositions",
+    "source": "f2d0baa3"
+  },
+  "a2-15-adjective-definite/support/2/explanation": {
+    "text": "Neuter nominative: [[das alte Haus]].",
+    "source": "ddbf0295"
+  },
+  "a2-15-adjective-definite/support/2/translation": {
+    "text": "The old house belongs to my grandpa.",
+    "source": "eaa2fbb8"
+  },
+  "a2-15-adjective-definite/support/3/explanation": {
+    "text": "The feminine accusative is like the nominative: [[die blaue Jacke]].",
+    "source": "23032fa2"
+  },
+  "a2-15-adjective-definite/support/3/prompt": {
+    "text": "Complete: [[Ich nehme die ___ Jacke.]] (blau)",
+    "source": "23c7e218"
+  },
+  "a2-15-adjective-definite/support/4/explanation": {
+    "text": "Masculine nominative: [[der alte Mann]].",
+    "source": "45d4541a"
+  },
+  "a2-15-adjective-definite/support/4/translation": {
+    "text": "The old man has a white beard.",
+    "source": "cef2822a"
+  },
+  "a2-15-adjective-definite/support/5/explanation": {
+    "text": "[[dieser]] works like [[der]]: [[-e]] in the nominative.",
+    "source": "dadb50c6"
+  },
+  "a2-15-adjective-definite/support/5/translation": {
+    "text": "This attractive actor is very famous.",
+    "source": "17e95f0b"
+  },
+  "a2-15-adjective-definite/support/6/explanation": {
+    "text": "Neuter accusative: [[das rote Kleid]].",
+    "source": "f208280b"
+  },
+  "a2-15-adjective-definite/support/6/prompt": {
+    "text": "Complete: [[Ich finde das ___ Kleid schön.]]",
+    "source": "205c13e2"
+  },
+  "a2-15-adjective-definite/support/7/explanation": {
+    "text": "Masculine accusative: [[den neuen Lehrer]].",
+    "source": "91fc280f"
+  },
+  "a2-15-adjective-definite/support/7/translation": {
+    "text": "Do you know the new teacher?",
+    "source": "4ec23a36"
+  },
+  "a2-15-adjective-definite/support/8/explanation": {
+    "text": "In the dative it is always [[-en]].",
+    "source": "2efd8f73"
+  },
+  "a2-15-adjective-definite/support/8/prompt": {
+    "text": "Which form is correct?",
+    "source": "493bbdc4"
+  },
+  "a2-15-adjective-definite/support/9/explanation": {
+    "text": "In the plural after [[die]]: [[-en]].",
+    "source": "d775bb9b"
+  },
+  "a2-15-adjective-definite/support/9/translation": {
+    "text": "The small children are playing in the park.",
+    "source": "662e5b5b"
+  },
+  "a2-15-adjective-definite/support/10/explanation": {
+    "text": "Dative plural: [[mit den lockigen Haaren]].",
+    "source": "537c37c1"
+  },
+  "a2-15-adjective-definite/support/10/prompt": {
+    "text": "Complete: [[Das Mädchen mit den ___ Haaren]] (lockig)",
+    "source": "e0416d40"
+  },
+  "a2-15-adjective-definite/support/11/translation": {
+    "text": "I’m helping the old woman.",
+    "source": "aafa0d33"
+  },
+  "a2-15-adjective-definite/support/12/translation": {
+    "text": "He is talking to the young policeman.",
+    "source": "72e69bc0"
+  },
+  "a2-15-adjective-definite/support/13/explanation": {
+    "text": "The plural: [[-en]].",
+    "source": "328d29b4"
+  },
+  "a2-15-adjective-definite/support/13/prompt": {
+    "text": "Complete: [[Wir besuchen die ___ Großeltern.]]",
+    "source": "b9b71e5d"
+  },
+  "a2-15-adjective-definite/support/14/explanation": {
+    "text": "[[welchen]] works like [[den]]: [[-en]].",
+    "source": "b14e595c"
+  },
+  "a2-15-adjective-definite/support/14/translation": {
+    "text": "Which tall man do you mean?",
+    "source": "2d8aac4d"
+  },
+  "word/aussehen/meaning": {
+    "text": "to look (tired, good …)",
+    "source": "65e2f4a3"
+  },
+  "word/aussehen/exampleTranslation": {
+    "text": "You look very tired today.",
+    "source": "e71191c1"
+  },
+  "word/das Aussehen/meaning": {
+    "text": "the appearance",
+    "source": "fa27b918"
+  },
+  "word/das Aussehen/exampleTranslation": {
+    "text": "Appearance is not so important.",
+    "source": "e0ef600d"
+  },
+  "word/hübsch/meaning": {
+    "text": "pretty",
+    "source": "f11c1155"
+  },
+  "word/hübsch/exampleTranslation": {
+    "text": "The pretty woman is my cousin.",
+    "source": "5874e42f"
+  },
+  "word/attraktiv/meaning": {
+    "text": "attractive",
+    "source": "bef23faa"
+  },
+  "word/attraktiv/exampleTranslation": {
+    "text": "The attractive actor is from Vienna.",
+    "source": "9a1794cd"
+  },
+  "word/schlank/meaning": {
+    "text": "slim",
+    "source": "a6b4d54c"
+  },
+  "word/schlank/exampleTranslation": {
+    "text": "The slim woman is wearing a red dress.",
+    "source": "7d9fd904"
+  },
+  "word/lockig/meaning": {
+    "text": "curly (hair)",
+    "source": "c763acb6"
+  },
+  "word/lockig/exampleTranslation": {
+    "text": "The girl with the curly hair is called Lina.",
+    "source": "af25dd3e"
+  },
+  "word/glatt/meaning": {
+    "text": "straight (hair), smooth",
+    "source": "4146963d"
+  },
+  "word/glatt/exampleTranslation": {
+    "text": "She has long, straight hair.",
+    "source": "22c2afac"
+  },
+  "word/der Bart/meaning": {
+    "text": "the beard",
+    "source": "0bdc64ab"
+  },
+  "word/der Bart/exampleTranslation": {
+    "text": "The man with the long beard is my uncle.",
+    "source": "d464f65e"
+  },
+  "word/die Glatze/meaning": {
+    "text": "the bald head",
+    "source": "d7825073"
+  },
+  "word/die Glatze/exampleTranslation": {
+    "text": "My grandpa is bald.",
+    "source": "30fd6847"
+  },
+  "word/die Frisur/meaning": {
+    "text": "the hairstyle",
+    "source": "f5f08baa"
+  },
+  "word/die Frisur/exampleTranslation": {
+    "text": "The new hairstyle suits you.",
+    "source": "dd0d8cb7"
+  },
+  "word/die Figur/meaning": {
+    "text": "the figure",
+    "source": "bb7d3090"
+  },
+  "word/die Figur/exampleTranslation": {
+    "text": "He has an athletic figure.",
+    "source": "9c923f71"
+  },
+  "word/jung/meaning": {
+    "text": "young",
+    "source": "0d373a5c"
+  },
+  "word/jung/exampleTranslation": {
+    "text": "The young man is waiting for the bus.",
+    "source": "dcf545ef"
+  },
+  "word/mittelgroß/meaning": {
+    "text": "of medium height",
+    "source": "29824057"
+  },
+  "word/mittelgroß/exampleTranslation": {
+    "text": "The thief was of medium height and slim.",
+    "source": "5d730be8"
+  },
+  "word/die Stirn/meaning": {
+    "text": "the forehead",
+    "source": "46a4d2ea"
+  },
+  "word/die Stirn/exampleTranslation": {
+    "text": "He has a high forehead.",
+    "source": "f35db727"
+  },
+  "word/die Lippe/meaning": {
+    "text": "the lip",
+    "source": "9f49e8f8"
+  },
+  "word/die Lippe/exampleTranslation": {
+    "text": "My lips are dry in winter.",
+    "source": "0348b80d"
+  },
+  "word/die Wange/meaning": {
+    "text": "the cheek",
+    "source": "7e3bf840"
+  },
+  "word/die Wange/exampleTranslation": {
+    "text": "The baby has red cheeks.",
+    "source": "a1d5dca6"
+  },
+  "word/das Kinn/meaning": {
+    "text": "the chin",
+    "source": "7f975915"
+  },
+  "word/das Kinn/exampleTranslation": {
+    "text": "He has a small scar on his chin.",
+    "source": "40604e10"
+  },
+  "word/die Augenbraue/meaning": {
+    "text": "the eyebrow",
+    "source": "352c8b63"
+  },
+  "word/die Augenbraue/exampleTranslation": {
+    "text": "She has dark eyebrows.",
+    "source": "6f69e5d6"
+  },
+  "word/der Zopf/meaning": {
+    "text": "the plait",
+    "source": "24466e42"
+  },
+  "word/der Zopf/exampleTranslation": {
+    "text": "The little girl has two plaits.",
+    "source": "181bf551"
+  },
+  "word/die Tätowierung/meaning": {
+    "text": "the tattoo",
+    "source": "848d40ca"
+  },
+  "word/die Tätowierung/exampleTranslation": {
+    "text": "The tattoo on his arm is new.",
+    "source": "88c91078"
+  },
+  "word/ähnlich/meaning": {
+    "text": "similar",
+    "source": "09b29bde"
+  },
+  "word/ähnlich/exampleTranslation": {
+    "text": "You are very like your mother.",
+    "source": "3b74be50"
+  },
+  "word/erkennen/meaning": {
+    "text": "to recognise",
+    "source": "3a6421e4"
+  },
+  "word/erkennen/exampleTranslation": {
+    "text": "I didn’t recognise you with your new glasses.",
+    "source": "686f3080"
+  },
+  "word/beschreiben/meaning": {
+    "text": "to describe",
+    "source": "fe06f5e3"
+  },
+  "word/beschreiben/exampleTranslation": {
+    "text": "Can you describe the man?",
+    "source": "7f72be9a"
   }
 }

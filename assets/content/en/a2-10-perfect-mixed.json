@@ -1,10 +1,410 @@
 {
+  "a2-10-perfect-mixed/title": {
+    "text": "The perfect: mixed verbs and -ieren",
+    "source": "391e3d9c"
+  },
+  "a2-10-perfect-mixed/sections/0/title": {
+    "text": "Mixed verbs",
+    "source": "88e66a5a"
+  },
+  "a2-10-perfect-mixed/sections/0/body": {
+    "text": "They have [[ge-]] and the ending [[-t]] like regular verbs, but their stem changes as in irregular verbs. Learn them:",
+    "source": "92e80404"
+  },
+  "a2-10-perfect-mixed/sections/0/phrases/0/translation": {
+    "text": "brought",
+    "source": "963c15b2"
+  },
+  "a2-10-perfect-mixed/sections/0/phrases/1/translation": {
+    "text": "thought",
+    "source": "c3d4212a"
+  },
+  "a2-10-perfect-mixed/sections/0/phrases/2/translation": {
+    "text": "known (a person)",
+    "source": "23475e26"
+  },
+  "a2-10-perfect-mixed/sections/0/phrases/3/translation": {
+    "text": "named",
+    "source": "843deb52"
+  },
+  "a2-10-perfect-mixed/sections/0/phrases/4/translation": {
+    "text": "burned",
+    "source": "ed1c5491"
+  },
+  "a2-10-perfect-mixed/sections/0/phrases/5/translation": {
+    "text": "known (a fact)",
+    "source": "bf8dbfc6"
+  },
+  "a2-10-perfect-mixed/sections/1/title": {
+    "text": "Verbs in -ieren",
+    "source": "095a431d"
+  },
+  "a2-10-perfect-mixed/sections/1/body": {
+    "text": "Verbs ending in [[-ieren]] take [[-t]] without [[ge-]], and go with [[haben]]:",
+    "source": "e93dbeb3"
+  },
+  "a2-10-perfect-mixed/sections/1/phrases/0/translation": {
+    "text": "talked on the phone",
+    "source": "b2505073"
+  },
+  "a2-10-perfect-mixed/sections/1/phrases/1/translation": {
+    "text": "discussed",
+    "source": "2eeca1fa"
+  },
+  "a2-10-perfect-mixed/sections/1/phrases/2/translation": {
+    "text": "informed",
+    "source": "c06cef8c"
+  },
+  "a2-10-perfect-mixed/sections/1/phrases/3/translation": {
+    "text": "worked (a device)",
+    "source": "1ac742f9"
+  },
+  "a2-10-perfect-mixed/examples/0/translation": {
+    "text": "Did you know that the programme isn’t on today?",
+    "source": "1d1b2afb"
+  },
+  "a2-10-perfect-mixed/examples/1/translation": {
+    "text": "The journalist did not mention the name.",
+    "source": "9eab313b"
+  },
+  "a2-10-perfect-mixed/examples/2/translation": {
+    "text": "We discussed the article for a long time.",
+    "source": "f13dcf3f"
+  },
+  "a2-10-perfect-mixed/examples/3/translation": {
+    "text": "I have brought you a magazine.",
+    "source": "bb9b58c5"
+  },
+  "a2-10-perfect-mixed/examples/4/translation": {
+    "text": "The television didn’t work yesterday.",
+    "source": "98c688bd"
+  },
+  "a2-10-perfect-mixed/exercises/0/explanation": {
+    "text": "A mixed verb: [[denken → gedacht]].",
+    "source": "b3da7fbc"
+  },
+  "a2-10-perfect-mixed/exercises/0/translation": {
+    "text": "I thought of my family.",
+    "source": "a8f15117"
+  },
+  "a2-10-perfect-mixed/exercises/1/explanation": {
+    "text": "[[-ieren]] without [[ge-]]: [[telefoniert]].",
+    "source": "361e894b"
+  },
+  "a2-10-perfect-mixed/exercises/1/prompt": {
+    "text": "What is the past participle of [[telefonieren]]?",
+    "source": "1fad9bf3"
+  },
+  "a2-10-perfect-mixed/exercises/2/translation": {
+    "text": "Did you know that? – No, that was new to me.",
+    "source": "452a4442"
+  },
+  "a2-10-perfect-mixed/exercises/3/explanation": {
+    "text": "[[berichten]] (with the prefix [[be-]]): [[berichtet]] without [[ge-]].",
+    "source": "8acdd7c4"
+  },
+  "a2-10-perfect-mixed/exercises/3/translation": {
+    "text": "The journalist reported on the fire.",
+    "source": "2554ad93"
+  },
+  "a2-10-perfect-mixed/exercises/4/explanation": {
+    "text": "A mixed verb: [[gebracht]].",
+    "source": "62e263ab"
+  },
+  "a2-10-perfect-mixed/exercises/4/prompt": {
+    "text": "Write the past participle of [[bringen]]",
+    "source": "c8d40c8f"
+  },
+  "a2-10-perfect-mixed/quiz/0/translation": {
+    "text": "The children brought flowers.",
+    "source": "34040b69"
+  },
+  "a2-10-perfect-mixed/quiz/1/translation": {
+    "text": "I didn’t know the man.",
+    "source": "5265b49d"
+  },
   "a2-10-perfect-mixed/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-10-perfect-mixed/quiz/3/translation": {
+    "text": "We discussed the advertisement.",
+    "source": "951ff920"
+  },
+  "a2-10-perfect-mixed/quiz/4/translation": {
+    "text": "Did the internet work yesterday?",
+    "source": "7fa9c953"
+  },
+  "a2-10-perfect-mixed/support/0/translation": {
+    "text": "He named his son Ali.",
+    "source": "6cdbf2a1"
+  },
+  "a2-10-perfect-mixed/support/1/explanation": {
+    "text": "Mixed: [[gedacht]].",
+    "source": "a705e583"
+  },
+  "a2-10-perfect-mixed/support/1/prompt": {
+    "text": "What is the past participle of [[denken]]?",
+    "source": "9fc1f65e"
+  },
+  "a2-10-perfect-mixed/support/2/translation": {
+    "text": "I didn’t know that. Thanks for the information!",
+    "source": "f5f6662f"
+  },
+  "a2-10-perfect-mixed/support/3/explanation": {
+    "text": "Mixed: [[gekannt]].",
+    "source": "1c6eee8f"
+  },
+  "a2-10-perfect-mixed/support/3/prompt": {
+    "text": "Write the past participle of [[kennen]]",
+    "source": "616203fb"
+  },
+  "a2-10-perfect-mixed/support/4/translation": {
+    "text": "The postman brought the parcel.",
+    "source": "07f5e8f6"
+  },
+  "a2-10-perfect-mixed/support/5/translation": {
+    "text": "There was a fire in the forest. The fire brigade came.",
+    "source": "f9f8bf4b"
+  },
+  "a2-10-perfect-mixed/support/6/explanation": {
+    "text": "Like [[bringen → gebracht]]: [[ge-]], [[-t]] and a new stem.",
+    "source": "a7f7a52a"
+  },
+  "a2-10-perfect-mixed/support/6/prompt": {
+    "text": "What do all mixed verbs have in common?",
+    "source": "ac94d93b"
+  },
+  "a2-10-perfect-mixed/support/6/answer": {
+    "text": "ge- and -t with a change in the stem",
+    "source": "b0ad320a"
+  },
+  "a2-10-perfect-mixed/support/6/distractors/0": {
+    "text": "never any ge-",
+    "source": "fb420c03"
+  },
+  "a2-10-perfect-mixed/support/6/distractors/1": {
+    "text": "they always end in -en",
+    "source": "950de7af"
+  },
   "a2-10-perfect-mixed/support/7/explanation": {
     "text": "[[-ieren]] without [[ge-]].",
     "source": "47f5b250"
+  },
+  "a2-10-perfect-mixed/support/7/translation": {
+    "text": "I talked to customer service on the phone.",
+    "source": "3779656c"
+  },
+  "a2-10-perfect-mixed/support/8/prompt": {
+    "text": "Which form is correct?",
+    "source": "493bbdc4"
+  },
+  "a2-10-perfect-mixed/support/9/translation": {
+    "text": "Many people commented on the report.",
+    "source": "ee184f4b"
+  },
+  "a2-10-perfect-mixed/support/10/prompt": {
+    "text": "Write the past participle of [[studieren]]",
+    "source": "a1211b85"
+  },
+  "a2-10-perfect-mixed/support/11/translation": {
+    "text": "We discussed the series for a long time.",
+    "source": "fcfd65ee"
+  },
+  "a2-10-perfect-mixed/support/12/translation": {
+    "text": "The newspaper kept us well informed.",
+    "source": "21c40609"
+  },
+  "a2-10-perfect-mixed/support/13/prompt": {
+    "text": "Which auxiliary verb does [[telefonieren]] take in the perfect?",
+    "source": "27ec6b5c"
+  },
+  "a2-10-perfect-mixed/support/14/translation": {
+    "text": "The mechanic has repaired the car.",
+    "source": "38d9c0cf"
+  },
+  "word/bringen/meaning": {
+    "text": "to bring",
+    "source": "29628c85"
+  },
+  "word/bringen/exampleTranslation": {
+    "text": "The postman has brought a parcel.",
+    "source": "34959801"
+  },
+  "word/denken/meaning": {
+    "text": "to think",
+    "source": "36f827fa"
+  },
+  "word/denken/exampleTranslation": {
+    "text": "I thought of you.",
+    "source": "0ba21b05"
+  },
+  "word/nennen/meaning": {
+    "text": "to name, to mention",
+    "source": "1f7cae43"
+  },
+  "word/nennen/exampleTranslation": {
+    "text": "The reporter didn’t mention any names.",
+    "source": "c18b89be"
+  },
+  "word/brennen/meaning": {
+    "text": "to burn",
+    "source": "2b5af075"
+  },
+  "word/brennen/exampleTranslation": {
+    "text": "A house was on fire in the old town.",
+    "source": "1fda7947"
+  },
+  "word/telefonieren/meaning": {
+    "text": "to talk on the phone",
+    "source": "4f5a370e"
+  },
+  "word/telefonieren/exampleTranslation": {
+    "text": "I talked to my sister on the phone for a long time.",
+    "source": "7ca4a343"
+  },
+  "word/informieren/meaning": {
+    "text": "to inform",
+    "source": "026663a1"
+  },
+  "word/informieren/exampleTranslation": {
+    "text": "The newspaper gives information about the weather.",
+    "source": "d3ee57c6"
+  },
+  "word/diskutieren/meaning": {
+    "text": "to discuss",
+    "source": "5eb3d2e5"
+  },
+  "word/diskutieren/exampleTranslation": {
+    "text": "We discussed the film.",
+    "source": "714920eb"
+  },
+  "word/funktionieren/meaning": {
+    "text": "to work (a device)",
+    "source": "4cd9db20"
+  },
+  "word/funktionieren/exampleTranslation": {
+    "text": "The television doesn’t work.",
+    "source": "668cf93e"
+  },
+  "word/kommentieren/meaning": {
+    "text": "to comment on",
+    "source": "3c40eef8"
+  },
+  "word/kommentieren/exampleTranslation": {
+    "text": "Many people have commented on the video.",
+    "source": "3f3b57df"
+  },
+  "word/die Medien/meaning": {
+    "text": "the media",
+    "source": "297a1f5f"
+  },
+  "word/die Medien/exampleTranslation": {
+    "text": "The media are reporting on the election.",
+    "source": "2145cb36"
+  },
+  "word/das Fernsehen/meaning": {
+    "text": "the television (broadcasting)",
+    "source": "04992823"
+  },
+  "word/das Fernsehen/exampleTranslation": {
+    "text": "What’s on television today?",
+    "source": "dc6a9a7c"
+  },
+  "word/die Sendung/meaning": {
+    "text": "the (TV or radio) programme",
+    "source": "771aa957"
+  },
+  "word/die Sendung/exampleTranslation": {
+    "text": "The programme starts at eight.",
+    "source": "b1cd40aa"
+  },
+  "word/das Programm/meaning": {
+    "text": "the channel, the schedule",
+    "source": "09230c23"
+  },
+  "word/das Programm/exampleTranslation": {
+    "text": "There is a crime film on channel one.",
+    "source": "81fabe88"
+  },
+  "word/die Werbung/meaning": {
+    "text": "the advertising, the advert",
+    "source": "7e42cdbc"
+  },
+  "word/die Werbung/exampleTranslation": {
+    "text": "There is too much advertising on television.",
+    "source": "b2003e60"
+  },
+  "word/der Bericht/meaning": {
+    "text": "the report",
+    "source": "8ce59997"
+  },
+  "word/der Bericht/exampleTranslation": {
+    "text": "I saw a report about Tunisia.",
+    "source": "0c5a173b"
+  },
+  "word/die Zeitschrift/meaning": {
+    "text": "the magazine",
+    "source": "bd8bb0fb"
+  },
+  "word/die Zeitschrift/exampleTranslation": {
+    "text": "She reads a magazine every week.",
+    "source": "63c0e997"
+  },
+  "word/der Artikel/meaning": {
+    "text": "the article",
+    "source": "bf6ed01c"
+  },
+  "word/der Artikel/exampleTranslation": {
+    "text": "Have you read the article about Berlin?",
+    "source": "826d6583"
+  },
+  "word/der Journalist/meaning": {
+    "text": "the journalist (male)",
+    "source": "daeddad8"
+  },
+  "word/der Journalist/exampleTranslation": {
+    "text": "The journalist asked a lot of questions.",
+    "source": "46194de7"
+  },
+  "word/die Journalistin/meaning": {
+    "text": "the journalist (female)",
+    "source": "8273740b"
+  },
+  "word/die Journalistin/exampleTranslation": {
+    "text": "My cousin is a journalist.",
+    "source": "d7920244"
+  },
+  "word/aktuell/meaning": {
+    "text": "current, up to date",
+    "source": "f49c5d11"
+  },
+  "word/aktuell/exampleTranslation": {
+    "text": "You will find the latest news here.",
+    "source": "7fbb7914"
+  },
+  "word/die Serie/meaning": {
+    "text": "the series",
+    "source": "baf3c093"
+  },
+  "word/die Serie/exampleTranslation": {
+    "text": "I watch a series in the evening.",
+    "source": "e1804f05"
+  },
+  "word/der Sender/meaning": {
+    "text": "the (radio or TV) station",
+    "source": "ffe5645b"
+  },
+  "word/der Sender/exampleTranslation": {
+    "text": "Which station do you listen to in the car?",
+    "source": "d117d02b"
+  },
+  "word/das Video/meaning": {
+    "text": "the video",
+    "source": "d8a549bb"
+  },
+  "word/das Video/exampleTranslation": {
+    "text": "The video has a million clicks.",
+    "source": "02151a46"
   }
 }

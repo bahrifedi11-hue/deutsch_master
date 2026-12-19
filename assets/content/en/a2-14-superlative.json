@@ -1,6 +1,398 @@
 {
+  "a2-14-superlative/title": {
+    "text": "The superlative",
+    "source": "5c6bf23c"
+  },
+  "a2-14-superlative/sections/0/body": {
+    "text": "After the verb we use [[am]] + adjective + [[-sten]]:\n[[Der Nil ist am längsten.]] (The Nile is the longest)\nAfter [[-d, -t, -s, -ß, -z]] we add an [[e]]: [[am ältesten]], [[am heißesten]].",
+    "source": "45edd2bc"
+  },
+  "a2-14-superlative/sections/1/title": {
+    "text": "Before a noun: der/die/das … -ste",
+    "source": "8d31e8a1"
+  },
+  "a2-14-superlative/sections/1/body": {
+    "text": "Before a noun we use the article, and the adjective ends in [[-ste]] (or [[-sten]] in the other cases):\n[[der höchste Berg]], [[die größte Wüste]], [[das kälteste Land]]\n[[in der größten Stadt]].",
+    "source": "4358e58a"
+  },
+  "a2-14-superlative/sections/2/title": {
+    "text": "Irregular forms",
+    "source": "125fa94d"
+  },
+  "a2-14-superlative/sections/2/body": {
+    "text": "Learn these:",
+    "source": "a3b5109b"
+  },
+  "a2-14-superlative/sections/2/phrases/0/translation": {
+    "text": "good, better, best",
+    "source": "7f0a5b75"
+  },
+  "a2-14-superlative/sections/2/phrases/1/translation": {
+    "text": "much, more, most",
+    "source": "f6c2d8f2"
+  },
+  "a2-14-superlative/sections/2/phrases/2/translation": {
+    "text": "like, prefer, like best",
+    "source": "da17168d"
+  },
+  "a2-14-superlative/sections/2/phrases/3/translation": {
+    "text": "high, higher, highest",
+    "source": "291a82e0"
+  },
+  "a2-14-superlative/sections/2/phrases/4/translation": {
+    "text": "near, nearer, nearest",
+    "source": "3e901acc"
+  },
+  "a2-14-superlative/sections/2/phrases/5/translation": {
+    "text": "big, bigger, biggest",
+    "source": "3aaa7e47"
+  },
+  "a2-14-superlative/examples/0/translation": {
+    "text": "The Sahara is the biggest desert in Africa.",
+    "source": "96f7dc0b"
+  },
+  "a2-14-superlative/examples/1/translation": {
+    "text": "Which mountain is the highest?",
+    "source": "bd593dad"
+  },
+  "a2-14-superlative/examples/2/translation": {
+    "text": "It is hottest in July.",
+    "source": "4a3218ae"
+  },
+  "a2-14-superlative/examples/3/translation": {
+    "text": "The Pacific is the deepest ocean in the world.",
+    "source": "b049557e"
+  },
+  "a2-14-superlative/examples/4/translation": {
+    "text": "What I like best is travelling to the coast.",
+    "source": "36cd42c4"
+  },
+  "a2-14-superlative/exercises/0/translation": {
+    "text": "The Nile is the longest.",
+    "source": "4c8ddba7"
+  },
+  "a2-14-superlative/exercises/1/explanation": {
+    "text": "Irregular: [[gut → am besten]].",
+    "source": "5ffcfbea"
+  },
+  "a2-14-superlative/exercises/1/prompt": {
+    "text": "What is the superlative of [[gut]]?",
+    "source": "9d3c7643"
+  },
+  "a2-14-superlative/exercises/2/explanation": {
+    "text": "Before a noun in the nominative: [[der größte Kontinent]].",
+    "source": "e3dad311"
+  },
+  "a2-14-superlative/exercises/2/translation": {
+    "text": "Asia is the biggest continent.",
+    "source": "6d6332a4"
+  },
+  "a2-14-superlative/exercises/3/explanation": {
+    "text": "[[kalt → am kältesten]] (with an [[e]] after [[-t]]).",
+    "source": "6ab71e02"
+  },
+  "a2-14-superlative/exercises/3/translation": {
+    "text": "It is coldest in winter.",
+    "source": "1af02d64"
+  },
+  "a2-14-superlative/exercises/4/prompt": {
+    "text": "Complete: [[Welcher Berg ist am ___?]] (hoch)",
+    "source": "ad3c25ea"
+  },
+  "a2-14-superlative/quiz/0/translation": {
+    "text": "August is the hottest time here.",
+    "source": "05f471c3"
+  },
+  "a2-14-superlative/quiz/1/translation": {
+    "text": "Which of you is the oldest?",
+    "source": "ac9742f9"
+  },
+  "a2-14-superlative/quiz/2/prompt": {
+    "text": "What is the superlative of [[viel]]?",
+    "source": "f19834af"
+  },
+  "a2-14-superlative/quiz/3/translation": {
+    "text": "The Zugspitze is the highest mountain in Germany.",
+    "source": "d03a0548"
+  },
+  "a2-14-superlative/quiz/4/translation": {
+    "text": "Tokyo is one of the biggest cities in the world.",
+    "source": "41bc14df"
+  },
+  "a2-14-superlative/support/0/translation": {
+    "text": "The plane is the fastest.",
+    "source": "ef5ef01c"
+  },
+  "a2-14-superlative/support/1/explanation": {
+    "text": "Like [[am ältesten]], [[am heißesten]].",
+    "source": "cb6767c6"
+  },
+  "a2-14-superlative/support/1/prompt": {
+    "text": "When do we add an [[e]] before [[-sten]]?",
+    "source": "ddff2373"
+  },
+  "a2-14-superlative/support/1/answer": {
+    "text": "after [[-d, -t, -s, -ß, -z]]",
+    "source": "426e38a1"
+  },
   "a2-14-superlative/support/1/distractors/0": {
     "text": "always",
     "source": "d8394014"
+  },
+  "a2-14-superlative/support/1/distractors/1": {
+    "text": "after every vowel",
+    "source": "ebe3e6e7"
+  },
+  "a2-14-superlative/support/2/translation": {
+    "text": "This lake is the deepest.",
+    "source": "e9c641c5"
+  },
+  "a2-14-superlative/support/3/prompt": {
+    "text": "Complete: [[Im Januar ist es am ___.]] (kalt)",
+    "source": "611adfde"
+  },
+  "a2-14-superlative/support/4/explanation": {
+    "text": "[[am höchsten]] after the verb.",
+    "source": "faf7c4ab"
+  },
+  "a2-14-superlative/support/4/translation": {
+    "text": "The tower in Dubai is the highest.",
+    "source": "d1fb0159"
+  },
+  "a2-14-superlative/support/5/translation": {
+    "text": "What I like eating best is couscous.",
+    "source": "45d96267"
+  },
+  "a2-14-superlative/support/6/prompt": {
+    "text": "What is the superlative of [[nah]]?",
+    "source": "8a700ae8"
+  },
+  "a2-14-superlative/support/7/translation": {
+    "text": "Who has the most points?",
+    "source": "46537601"
+  },
+  "a2-14-superlative/support/8/prompt": {
+    "text": "Write the superlative of [[gut]] (with am)",
+    "source": "9e7d0542"
+  },
+  "a2-14-superlative/support/9/translation": {
+    "text": "This hotel is the best.",
+    "source": "2c55496e"
+  },
+  "a2-14-superlative/support/10/explanation": {
+    "text": "In the nominative: [[die größte Wüste]].",
+    "source": "2ee9abd8"
+  },
+  "a2-14-superlative/support/10/translation": {
+    "text": "The Sahara is the biggest desert in Africa.",
+    "source": "96f7dc0b"
+  },
+  "a2-14-superlative/support/11/explanation": {
+    "text": "Before a noun there is no [[am]]: [[der längste Fluss]].",
+    "source": "7a820c7b"
+  },
+  "a2-14-superlative/support/11/prompt": {
+    "text": "Which form is correct?",
+    "source": "493bbdc4"
+  },
+  "a2-14-superlative/support/12/explanation": {
+    "text": "After [[in der]] (dative): [[-sten]].",
+    "source": "7580e8dd"
+  },
+  "a2-14-superlative/support/12/translation": {
+    "text": "We live in the smallest town in the country.",
+    "source": "75da39a7"
+  },
+  "a2-14-superlative/support/13/prompt": {
+    "text": "Complete: [[Das ist das ___ Haus im Dorf.]] (alt)",
+    "source": "d92dd6cc"
+  },
+  "a2-14-superlative/support/14/translation": {
+    "text": "Berlin is the biggest city in Germany.",
+    "source": "3df4b73e"
+  },
+  "word/am meisten/meaning": {
+    "text": "(the) most",
+    "source": "f6c2d8f2"
+  },
+  "word/am meisten/exampleTranslation": {
+    "text": "Who has read the most?",
+    "source": "c31247b4"
+  },
+  "word/der Kontinent/meaning": {
+    "text": "the continent",
+    "source": "79e03b59"
+  },
+  "word/der Kontinent/exampleTranslation": {
+    "text": "Asia is the biggest continent.",
+    "source": "6d6332a4"
+  },
+  "word/die Welt/meaning": {
+    "text": "the world",
+    "source": "5fea0768"
+  },
+  "word/die Welt/exampleTranslation": {
+    "text": "He wants to travel around the world.",
+    "source": "b87865bf"
+  },
+  "word/die Erde/meaning": {
+    "text": "the earth",
+    "source": "88ecf856"
+  },
+  "word/die Erde/exampleTranslation": {
+    "text": "The earth goes round the sun.",
+    "source": "893fa4e2"
+  },
+  "word/die Wüste/meaning": {
+    "text": "the desert",
+    "source": "aa94d578"
+  },
+  "word/die Wüste/exampleTranslation": {
+    "text": "The Sahara is the biggest desert in Africa.",
+    "source": "96f7dc0b"
+  },
+  "word/der Ozean/meaning": {
+    "text": "the ocean",
+    "source": "07d34b1e"
+  },
+  "word/der Ozean/exampleTranslation": {
+    "text": "The Pacific is the biggest ocean.",
+    "source": "d94eb791"
+  },
+  "word/das Gebirge/meaning": {
+    "text": "the mountain range",
+    "source": "b230f78e"
+  },
+  "word/das Gebirge/exampleTranslation": {
+    "text": "In winter there is snow in the Atlas Mountains.",
+    "source": "a2d1f538"
+  },
+  "word/der Gipfel/meaning": {
+    "text": "the summit, the peak",
+    "source": "1d79255d"
+  },
+  "word/der Gipfel/exampleTranslation": {
+    "text": "You can see the sea from the summit.",
+    "source": "b5fa1bf0"
+  },
+  "word/das Tal/meaning": {
+    "text": "the valley",
+    "source": "ae116c4e"
+  },
+  "word/das Tal/exampleTranslation": {
+    "text": "The village is in a valley.",
+    "source": "cde256ed"
+  },
+  "word/die Küste/meaning": {
+    "text": "the coast",
+    "source": "9dfb8b6f"
+  },
+  "word/die Küste/exampleTranslation": {
+    "text": "It is hot on the coast in summer.",
+    "source": "d1030acc"
+  },
+  "word/der Norden/meaning": {
+    "text": "the north",
+    "source": "b3998923"
+  },
+  "word/der Norden/exampleTranslation": {
+    "text": "Hamburg is in the north.",
+    "source": "5a92066f"
+  },
+  "word/der Süden/meaning": {
+    "text": "the south",
+    "source": "36722623"
+  },
+  "word/der Süden/exampleTranslation": {
+    "text": "It is warmer in the south.",
+    "source": "f7640bf2"
+  },
+  "word/der Osten/meaning": {
+    "text": "the east",
+    "source": "eb945c65"
+  },
+  "word/der Osten/exampleTranslation": {
+    "text": "The sun rises in the east.",
+    "source": "314ca263"
+  },
+  "word/der Westen/meaning": {
+    "text": "the west",
+    "source": "9571bfdc"
+  },
+  "word/der Westen/exampleTranslation": {
+    "text": "Cologne is in the west of Germany.",
+    "source": "925d2ea3"
+  },
+  "word/tief/meaning": {
+    "text": "deep",
+    "source": "54ed3da8"
+  },
+  "word/tief/exampleTranslation": {
+    "text": "The lake is very deep.",
+    "source": "e4701c09"
+  },
+  "word/der Rekord/meaning": {
+    "text": "the record",
+    "source": "14ffb5f2"
+  },
+  "word/der Rekord/exampleTranslation": {
+    "text": "She has set a new record.",
+    "source": "c3e13356"
+  },
+  "word/berühmt/meaning": {
+    "text": "famous",
+    "source": "9fb4fda9"
+  },
+  "word/berühmt/exampleTranslation": {
+    "text": "The tower is very famous.",
+    "source": "b4e8b9e2"
+  },
+  "word/die Bevölkerung/meaning": {
+    "text": "the population",
+    "source": "ef2d72f8"
+  },
+  "word/die Bevölkerung/exampleTranslation": {
+    "text": "The population grows every year.",
+    "source": "76150131"
+  },
+  "word/der Kilometer/meaning": {
+    "text": "the kilometre",
+    "source": "740b8999"
+  },
+  "word/der Kilometer/exampleTranslation": {
+    "text": "It is 200 kilometres to the coast.",
+    "source": "47cdbe55"
+  },
+  "word/der Meter/meaning": {
+    "text": "the metre",
+    "source": "bf95180e"
+  },
+  "word/der Meter/exampleTranslation": {
+    "text": "The tower is 300 metres high.",
+    "source": "a0b62116"
+  },
+  "word/die Fläche/meaning": {
+    "text": "the area (size)",
+    "source": "f8eb8803"
+  },
+  "word/die Fläche/exampleTranslation": {
+    "text": "Russia has the largest area.",
+    "source": "a264774d"
+  },
+  "word/der Teil/meaning": {
+    "text": "the part",
+    "source": "d29c5248"
+  },
+  "word/der Teil/exampleTranslation": {
+    "text": "Part of the city is on the river.",
+    "source": "acd95b0f"
+  },
+  "word/Europa/meaning": {
+    "text": "Europe",
+    "source": "325edfc2"
+  },
+  "word/Europa/exampleTranslation": {
+    "text": "The Volga is the longest river in Europe.",
+    "source": "568c7bc6"
   }
 }

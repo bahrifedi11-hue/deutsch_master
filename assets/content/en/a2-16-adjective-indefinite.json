@@ -1,6 +1,414 @@
 {
+  "a2-16-adjective-indefinite/title": {
+    "text": "Adjective endings after ein/kein/mein",
+    "source": "43cbeff1"
+  },
+  "a2-16-adjective-indefinite/sections/0/title": {
+    "text": "The adjective shows the gender",
+    "source": "60fd65aa"
+  },
+  "a2-16-adjective-indefinite/sections/0/body": {
+    "text": "The article [[ein]] does not show the difference between masculine and neuter, so the adjective shows it with the ending of [[der]] or [[das]]:\n[[ein netter Mann]] (der), [[ein kleines Kind]] (das), [[eine nette Frau]] (die).\n[[kein]] and [[mein/dein/sein…]] work like [[ein]].",
+    "source": "5bbc9b7d"
+  },
+  "a2-16-adjective-indefinite/sections/1/title": {
+    "text": "Nominative and accusative",
+    "source": "2d623860"
+  },
+  "a2-16-adjective-indefinite/sections/1/body": {
+    "text": "Only the masculine changes in the accusative:",
+    "source": "8d7301f2"
+  },
+  "a2-16-adjective-indefinite/sections/1/phrases/0/translation": {
+    "text": "a nice man",
+    "source": "5b5810fc"
+  },
+  "a2-16-adjective-indefinite/sections/1/phrases/1/translation": {
+    "text": "a nice woman",
+    "source": "3e3d235b"
+  },
+  "a2-16-adjective-indefinite/sections/1/phrases/2/translation": {
+    "text": "a small child",
+    "source": "8210dc4c"
+  },
+  "a2-16-adjective-indefinite/sections/2/title": {
+    "text": "Dative and plural: -en",
+    "source": "cd1e5283"
+  },
+  "a2-16-adjective-indefinite/sections/2/body": {
+    "text": "In the whole dative, and in the plural after [[kein]] or [[mein]], it is [[-en]]:\n[[mit einem netten Mann]], [[mit einer netten Frau]]\n[[meine neuen Freunde]], [[keine guten Ideen]].",
+    "source": "07839e4f"
+  },
+  "a2-16-adjective-indefinite/examples/0/translation": {
+    "text": "My brother is a hard-working student.",
+    "source": "1ef84a37"
+  },
+  "a2-16-adjective-indefinite/examples/1/translation": {
+    "text": "She has a funny friend.",
+    "source": "c486859d"
+  },
+  "a2-16-adjective-indefinite/examples/2/translation": {
+    "text": "That is a clever child.",
+    "source": "f92c4053"
+  },
+  "a2-16-adjective-indefinite/examples/3/translation": {
+    "text": "I work with a patient colleague.",
+    "source": "032f18ea"
+  },
+  "a2-16-adjective-indefinite/examples/4/translation": {
+    "text": "My new neighbours are very likeable.",
+    "source": "4a713f6c"
+  },
+  "a2-16-adjective-indefinite/exercises/0/explanation": {
+    "text": "[[der Mensch]]: after [[ein]] in the nominative: [[-er]].",
+    "source": "7a9476ac"
+  },
+  "a2-16-adjective-indefinite/exercises/0/translation": {
+    "text": "He is an honest person.",
+    "source": "58db2b21"
+  },
+  "a2-16-adjective-indefinite/exercises/1/explanation": {
+    "text": "[[das Kind]]: after [[ein]]: [[-es]].",
+    "source": "c38522c6"
+  },
+  "a2-16-adjective-indefinite/exercises/1/prompt": {
+    "text": "Complete: [[Das ist ein ___ Kind.]] (neugierig)",
+    "source": "71012bb2"
+  },
+  "a2-16-adjective-indefinite/exercises/2/explanation": {
+    "text": "Masculine accusative: [[einen …-en]].",
+    "source": "146a32aa"
+  },
+  "a2-16-adjective-indefinite/exercises/2/translation": {
+    "text": "We are looking for a reliable babysitter.",
+    "source": "fde8b765"
+  },
+  "a2-16-adjective-indefinite/exercises/3/explanation": {
+    "text": "The feminine: [[eine kreative Frau]].",
+    "source": "4a7f06e7"
+  },
+  "a2-16-adjective-indefinite/exercises/3/translation": {
+    "text": "She is a very creative woman.",
+    "source": "9d94a7e7"
+  },
+  "a2-16-adjective-indefinite/exercises/4/explanation": {
+    "text": "Dative: always [[-en]].",
+    "source": "d44d69d0"
+  },
+  "a2-16-adjective-indefinite/exercises/4/prompt": {
+    "text": "Complete: [[Ich spreche mit meinem ___ Onkel.]] (lustig)",
+    "source": "5d4bb4e1"
+  },
+  "a2-16-adjective-indefinite/quiz/0/translation": {
+    "text": "My father is a serious man.",
+    "source": "cd452dcb"
+  },
+  "a2-16-adjective-indefinite/quiz/1/translation": {
+    "text": "It was a fun evening.",
+    "source": "1d267a53"
+  },
   "a2-16-adjective-indefinite/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-16-adjective-indefinite/quiz/3/translation": {
+    "text": "She lives with a shy friend.",
+    "source": "dfbf1b46"
+  },
+  "a2-16-adjective-indefinite/quiz/4/translation": {
+    "text": "These are my new colleagues.",
+    "source": "830d2825"
+  },
+  "a2-16-adjective-indefinite/support/0/translation": {
+    "text": "This is an interesting book.",
+    "source": "0b41b1e6"
+  },
+  "a2-16-adjective-indefinite/support/1/explanation": {
+    "text": "[[-er]] comes from [[der]], and [[-es]] from [[das]].",
+    "source": "7a05c756"
+  },
+  "a2-16-adjective-indefinite/support/1/prompt": {
+    "text": "Why do we say [[ein netter Mann]] but [[ein nettes Kind]]?",
+    "source": "4e7fa579"
+  },
+  "a2-16-adjective-indefinite/support/1/answer": {
+    "text": "because [[ein]] does not show the gender, so the adjective shows it",
+    "source": "4b292251"
+  },
+  "a2-16-adjective-indefinite/support/1/distractors/0": {
+    "text": "because Kind is plural",
+    "source": "28149de7"
+  },
+  "a2-16-adjective-indefinite/support/1/distractors/1": {
+    "text": "because the adjective comes after the verb",
+    "source": "8bd21794"
+  },
+  "a2-16-adjective-indefinite/support/2/explanation": {
+    "text": "The feminine: [[eine offene Person]].",
+    "source": "3b4a2c52"
+  },
+  "a2-16-adjective-indefinite/support/2/translation": {
+    "text": "She is an open person.",
+    "source": "633c8de7"
+  },
+  "a2-16-adjective-indefinite/support/3/explanation": {
+    "text": "Masculine nominative: [[ein frecher Junge]].",
+    "source": "c8e54c0a"
+  },
+  "a2-16-adjective-indefinite/support/3/prompt": {
+    "text": "Complete: [[Er ist ein ___ Junge.]] (frech)",
+    "source": "1fbfba29"
+  },
+  "a2-16-adjective-indefinite/support/4/explanation": {
+    "text": "[[das Geschenk]] in the accusative: [[ein großzügiges]].",
+    "source": "98f8ecc1"
+  },
+  "a2-16-adjective-indefinite/support/4/translation": {
+    "text": "I got a generous present.",
+    "source": "db3f8656"
+  },
+  "a2-16-adjective-indefinite/support/5/explanation": {
+    "text": "Masculine accusative after [[keinen]]: [[-en]].",
+    "source": "ead91015"
+  },
+  "a2-16-adjective-indefinite/support/5/translation": {
+    "text": "He doesn’t have an easy character.",
+    "source": "907e160d"
+  },
+  "a2-16-adjective-indefinite/support/6/prompt": {
+    "text": "Complete: [[Mein Sohn ist ein ___ Schüler.]]",
+    "source": "f77a597d"
+  },
+  "a2-16-adjective-indefinite/support/7/translation": {
+    "text": "I’m talking on the phone to my big brother.",
+    "source": "cb64c043"
+  },
+  "a2-16-adjective-indefinite/support/8/prompt": {
+    "text": "Which form is correct?",
+    "source": "493bbdc4"
+  },
+  "a2-16-adjective-indefinite/support/9/explanation": {
+    "text": "The plural after [[keine]]: [[-en]].",
+    "source": "61861168"
+  },
+  "a2-16-adjective-indefinite/support/9/translation": {
+    "text": "He has no good ideas.",
+    "source": "9b240365"
+  },
+  "a2-16-adjective-indefinite/support/10/explanation": {
+    "text": "The plural after [[meine]]: [[-en]].",
+    "source": "188fa036"
+  },
+  "a2-16-adjective-indefinite/support/10/prompt": {
+    "text": "Complete: [[Meine ___ Freunde kommen heute.]] (alt)",
+    "source": "2e5d1e45"
+  },
+  "a2-16-adjective-indefinite/support/11/translation": {
+    "text": "She is playing with her little brother.",
+    "source": "0b5a7086"
+  },
+  "a2-16-adjective-indefinite/support/12/translation": {
+    "text": "We are talking to a patient teacher.",
+    "source": "6a10e5cf"
+  },
+  "a2-16-adjective-indefinite/support/13/explanation": {
+    "text": "The plural after [[seine]]: [[-en]].",
+    "source": "cabaf7b0"
+  },
+  "a2-16-adjective-indefinite/support/13/prompt": {
+    "text": "Complete: [[Das sind seine ___ Stärken.]]",
+    "source": "79ba92c0"
+  },
+  "a2-16-adjective-indefinite/support/14/explanation": {
+    "text": "After [[bei]] (dative): [[einer netten Familie]].",
+    "source": "47e511ae"
+  },
+  "a2-16-adjective-indefinite/support/14/translation": {
+    "text": "She lives with a nice family.",
+    "source": "6ac90980"
+  },
+  "word/der Charakter/meaning": {
+    "text": "the character",
+    "source": "adb4dfff"
+  },
+  "word/der Charakter/exampleTranslation": {
+    "text": "My brother has a calm character.",
+    "source": "272f4e76"
+  },
+  "word/die Eigenschaft/meaning": {
+    "text": "the quality, the characteristic",
+    "source": "7cf17e4c"
+  },
+  "word/die Eigenschaft/exampleTranslation": {
+    "text": "Honesty is an important quality.",
+    "source": "281fd58f"
+  },
+  "word/ehrlich/meaning": {
+    "text": "honest",
+    "source": "70a6232d"
+  },
+  "word/ehrlich/exampleTranslation": {
+    "text": "She is an honest person.",
+    "source": "5abf7785"
+  },
+  "word/fleißig/meaning": {
+    "text": "hard-working",
+    "source": "21b2a5b4"
+  },
+  "word/fleißig/exampleTranslation": {
+    "text": "Karim is a hard-working pupil.",
+    "source": "0ccae72e"
+  },
+  "word/faul/meaning": {
+    "text": "lazy",
+    "source": "aff5b0d0"
+  },
+  "word/faul/exampleTranslation": {
+    "text": "On Sundays I’m a bit lazy.",
+    "source": "c4645100"
+  },
+  "word/lustig/meaning": {
+    "text": "funny, cheerful",
+    "source": "278e62eb"
+  },
+  "word/lustig/exampleTranslation": {
+    "text": "He always tells funny stories.",
+    "source": "edc1f699"
+  },
+  "word/ernst/meaning": {
+    "text": "serious",
+    "source": "ec04491b"
+  },
+  "word/ernst/exampleTranslation": {
+    "text": "My father is a serious man.",
+    "source": "cd452dcb"
+  },
+  "word/geduldig/meaning": {
+    "text": "patient",
+    "source": "58c1ec5c"
+  },
+  "word/geduldig/exampleTranslation": {
+    "text": "A teacher has to be patient.",
+    "source": "81d408c3"
+  },
+  "word/ungeduldig/meaning": {
+    "text": "impatient",
+    "source": "96977d1f"
+  },
+  "word/ungeduldig/exampleTranslation": {
+    "text": "Wait a moment! Don’t be so impatient!",
+    "source": "10ab5d14"
+  },
+  "word/neugierig/meaning": {
+    "text": "curious",
+    "source": "39bbb888"
+  },
+  "word/neugierig/exampleTranslation": {
+    "text": "Children are very curious.",
+    "source": "11262d32"
+  },
+  "word/schüchtern/meaning": {
+    "text": "shy",
+    "source": "9b3f6243"
+  },
+  "word/schüchtern/exampleTranslation": {
+    "text": "The shy girl doesn’t say much.",
+    "source": "c403b665"
+  },
+  "word/offen/meaning": {
+    "text": "open, outgoing",
+    "source": "d2887bc6"
+  },
+  "word/offen/exampleTranslation": {
+    "text": "She is an open person and has many friends.",
+    "source": "f62145f1"
+  },
+  "word/großzügig/meaning": {
+    "text": "generous",
+    "source": "23706424"
+  },
+  "word/großzügig/exampleTranslation": {
+    "text": "My uncle is very generous.",
+    "source": "966c4bee"
+  },
+  "word/geizig/meaning": {
+    "text": "stingy, mean",
+    "source": "e75e2451"
+  },
+  "word/geizig/exampleTranslation": {
+    "text": "He is too stingy to buy a present.",
+    "source": "8a840975"
+  },
+  "word/klug/meaning": {
+    "text": "clever",
+    "source": "58ce6f21"
+  },
+  "word/klug/exampleTranslation": {
+    "text": "That is a clever idea.",
+    "source": "b3bd3855"
+  },
+  "word/dumm/meaning": {
+    "text": "stupid, silly",
+    "source": "18e5c6bf"
+  },
+  "word/dumm/exampleTranslation": {
+    "text": "That was a silly question.",
+    "source": "2252581f"
+  },
+  "word/zuverlässig/meaning": {
+    "text": "reliable",
+    "source": "0bf11771"
+  },
+  "word/zuverlässig/exampleTranslation": {
+    "text": "We are looking for a reliable employee.",
+    "source": "124b42a9"
+  },
+  "word/kreativ/meaning": {
+    "text": "creative",
+    "source": "f30dfde5"
+  },
+  "word/kreativ/exampleTranslation": {
+    "text": "My sister is very creative and likes painting.",
+    "source": "989fb2bc"
+  },
+  "word/selbstbewusst/meaning": {
+    "text": "self-confident",
+    "source": "1427c4f0"
+  },
+  "word/selbstbewusst/exampleTranslation": {
+    "text": "After the course he is more self-confident.",
+    "source": "14792bfc"
+  },
+  "word/sympathisch/meaning": {
+    "text": "likeable",
+    "source": "b5ba9925"
+  },
+  "word/sympathisch/exampleTranslation": {
+    "text": "The new neighbour is very likeable.",
+    "source": "94a6f5cb"
+  },
+  "word/die Persönlichkeit/meaning": {
+    "text": "the personality",
+    "source": "e9e33c8a"
+  },
+  "word/die Persönlichkeit/exampleTranslation": {
+    "text": "She has a strong personality.",
+    "source": "cb7eea3c"
+  },
+  "word/die Stärke/meaning": {
+    "text": "the strength",
+    "source": "6b414276"
+  },
+  "word/die Stärke/exampleTranslation": {
+    "text": "What are your strengths?",
+    "source": "4adc3dbd"
+  },
+  "word/die Schwäche/meaning": {
+    "text": "the weakness",
+    "source": "52cf592a"
+  },
+  "word/die Schwäche/exampleTranslation": {
+    "text": "My weakness is chocolate.",
+    "source": "5851a058"
   }
 }

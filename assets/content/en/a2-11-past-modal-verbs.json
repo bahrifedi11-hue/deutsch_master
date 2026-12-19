@@ -1,7 +1,47 @@
 {
+  "a2-11-past-modal-verbs/title": {
+    "text": "The simple past of modal verbs",
+    "source": "59d29679"
+  },
+  "a2-11-past-modal-verbs/sections/0/title": {
+    "text": "No umlaut, and -te",
+    "source": "3eb18424"
+  },
+  "a2-11-past-modal-verbs/sections/0/body": {
+    "text": "In the past we drop the umlaut and add [[-te]]. With modal verbs we normally use the Präteritum instead of the Perfekt:",
+    "source": "a3cec1a3"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/0/translation": {
+    "text": "was able to, could",
+    "source": "30595f90"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/1/translation": {
+    "text": "had to",
+    "source": "53d1df4e"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/2/translation": {
+    "text": "was allowed to",
+    "source": "dc20a996"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/3/translation": {
+    "text": "wanted to",
+    "source": "82c2ddd7"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/4/translation": {
+    "text": "was supposed to",
+    "source": "27c0f660"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/5/translation": {
+    "text": "liked",
+    "source": "81c3a945"
+  },
   "a2-11-past-modal-verbs/sections/1/title": {
     "text": "The forms",
     "source": "7f62d222"
+  },
+  "a2-11-past-modal-verbs/sections/1/body": {
+    "text": "[[ich]] and [[er/sie/es]] have no ending, as with [[war]]:",
+    "source": "82240604"
   },
   "a2-11-past-modal-verbs/sections/1/phrases/0/translation": {
     "text": "Singular",
@@ -11,20 +51,392 @@
     "text": "The plural",
     "source": "47c7fe34"
   },
+  "a2-11-past-modal-verbs/sections/2/title": {
+    "text": "The infinitive at the end",
+    "source": "0225678a"
+  },
+  "a2-11-past-modal-verbs/sections/2/body": {
+    "text": "As in the present: the modal verb second and the infinitive at the end: [[Als Kind musste ich früh ins Bett gehen.]]",
+    "source": "50ddeac9"
+  },
+  "a2-11-past-modal-verbs/examples/0/translation": {
+    "text": "As a child I wasn’t allowed to watch television for long.",
+    "source": "a0814dc2"
+  },
+  "a2-11-past-modal-verbs/examples/1/translation": {
+    "text": "We had to do homework every day.",
+    "source": "fc3c9091"
+  },
+  "a2-11-past-modal-verbs/examples/2/translation": {
+    "text": "My brother always wanted to be a footballer.",
+    "source": "f9b1dffc"
+  },
+  "a2-11-past-modal-verbs/examples/3/translation": {
+    "text": "Could you already read when you were six?",
+    "source": "4e8c2779"
+  },
+  "a2-11-past-modal-verbs/examples/4/translation": {
+    "text": "I didn’t like spinach.",
+    "source": "dd24fd6d"
+  },
+  "a2-11-past-modal-verbs/exercises/0/explanation": {
+    "text": "[[dürfen → durfte]]: no umlaut.",
+    "source": "477b246f"
+  },
+  "a2-11-past-modal-verbs/exercises/0/translation": {
+    "text": "As a child I wasn’t allowed to go into town alone.",
+    "source": "5b47cf5b"
+  },
+  "a2-11-past-modal-verbs/exercises/1/explanation": {
+    "text": "[[ich musste]]: no umlaut, and no ending after [[-te]].",
+    "source": "3d0918b1"
+  },
+  "a2-11-past-modal-verbs/exercises/1/prompt": {
+    "text": "What is the Präteritum of [[müssen]] with [[ich]]?",
+    "source": "72f38295"
+  },
+  "a2-11-past-modal-verbs/exercises/2/translation": {
+    "text": "We wanted to see the film, but we had no time.",
+    "source": "77e71fe1"
+  },
+  "a2-11-past-modal-verbs/exercises/3/explanation": {
+    "text": "[[konnte]] second, and [[schwimmen]] at the end.",
+    "source": "e54d7b05"
+  },
+  "a2-11-past-modal-verbs/exercises/3/translation": {
+    "text": "I couldn’t swim before.",
+    "source": "7c1c883a"
+  },
+  "a2-11-past-modal-verbs/exercises/4/prompt": {
+    "text": "Complete: [[Du ___ doch dein Zimmer aufräumen!]] (sollen, du)",
+    "source": "cd483e4d"
+  },
+  "a2-11-past-modal-verbs/quiz/0/translation": {
+    "text": "My daughter could already read when she was five.",
+    "source": "4c421f05"
+  },
+  "a2-11-past-modal-verbs/quiz/1/translation": {
+    "text": "You had to go to bed early, didn’t you?",
+    "source": "91700d67"
+  },
+  "a2-11-past-modal-verbs/quiz/2/prompt": {
+    "text": "What is the Präteritum of [[mögen]] with [[er]]?",
+    "source": "ef50650f"
+  },
   "a2-11-past-modal-verbs/quiz/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-11-past-modal-verbs/quiz/4/translation": {
+    "text": "Yesterday I had to work for a long time.",
+    "source": "cc99804a"
+  },
+  "a2-11-past-modal-verbs/support/0/explanation": {
+    "text": "[[mögen → mochte]]. Careful: [[möchte]] means “would like”.",
+    "source": "cb53320a"
+  },
+  "a2-11-past-modal-verbs/support/0/translation": {
+    "text": "I didn’t use to like fish.",
+    "source": "f204de28"
+  },
+  "a2-11-past-modal-verbs/support/1/prompt": {
+    "text": "What is the Präteritum of [[können]] with [[wir]]?",
+    "source": "ab09e8d9"
+  },
+  "a2-11-past-modal-verbs/support/2/translation": {
+    "text": "Were you allowed to watch a lot of television as a child?",
+    "source": "b13d3906"
+  },
+  "a2-11-past-modal-verbs/support/3/prompt": {
+    "text": "Write the Präteritum of [[wollen]] with [[ich]]",
+    "source": "152694d4"
+  },
+  "a2-11-past-modal-verbs/support/4/explanation": {
+    "text": "[[sie mussten]], and the infinitive at the end.",
+    "source": "22e9ccb3"
+  },
+  "a2-11-past-modal-verbs/support/4/translation": {
+    "text": "The children had to sleep at nursery school.",
+    "source": "c441f00a"
+  },
+  "a2-11-past-modal-verbs/support/5/translation": {
+    "text": "He was supposed to be home at eight o’clock.",
+    "source": "7935aaee"
+  },
+  "a2-11-past-modal-verbs/support/6/explanation": {
+    "text": "[[musste]] without an umlaut is the past. But [[müsste]] is another form (would have to).",
+    "source": "cab8757f"
+  },
+  "a2-11-past-modal-verbs/support/6/prompt": {
+    "text": "What is the difference between [[musste]] and [[müsste]]?",
+    "source": "35858474"
+  },
+  "a2-11-past-modal-verbs/support/6/answer": {
+    "text": "[[musste]] is past: had to",
+    "source": "e78578be"
   },
   "a2-11-past-modal-verbs/support/6/distractors/0": {
     "text": "There is no difference",
     "source": "48679d68"
   },
+  "a2-11-past-modal-verbs/support/6/distractors/1": {
+    "text": "[[musste]] is future",
+    "source": "1fe10e6d"
+  },
+  "a2-11-past-modal-verbs/support/7/explanation": {
+    "text": "After a modal verb, the infinitive is at the end: [[werden]].",
+    "source": "61edba51"
+  },
+  "a2-11-past-modal-verbs/support/7/translation": {
+    "text": "As a child I wanted to be a doctor.",
+    "source": "0390bfdd"
+  },
+  "a2-11-past-modal-verbs/support/8/explanation": {
+    "text": "For example: [[Ich konnte gestern nicht kommen.]]",
+    "source": "19d17dab"
+  },
+  "a2-11-past-modal-verbs/support/8/prompt": {
+    "text": "Where does the infinitive go with [[konnte]]?",
+    "source": "3682dffd"
+  },
   "a2-11-past-modal-verbs/support/8/answer": {
     "text": "At the end of the sentence",
     "source": "e6672595"
   },
+  "a2-11-past-modal-verbs/support/8/distractors/0": {
+    "text": "straight after the subject",
+    "source": "d97822b7"
+  },
   "a2-11-past-modal-verbs/support/8/distractors/1": {
     "text": "At the beginning of the sentence",
     "source": "249751d9"
+  },
+  "a2-11-past-modal-verbs/support/9/explanation": {
+    "text": "The infinitive at the end: [[schlafen]].",
+    "source": "6e15db20"
+  },
+  "a2-11-past-modal-verbs/support/9/translation": {
+    "text": "On Sundays we were allowed to sleep late.",
+    "source": "80bef119"
+  },
+  "a2-11-past-modal-verbs/support/10/prompt": {
+    "text": "Complete: [[Ich musste meiner Mutter ___.]] (help)",
+    "source": "2bad4d38"
+  },
+  "a2-11-past-modal-verbs/support/11/explanation": {
+    "text": "[[Gestern]] first, then [[konnte]], then the subject, and the infinitive at the end.",
+    "source": "7232bf89"
+  },
+  "a2-11-past-modal-verbs/support/11/translation": {
+    "text": "I couldn’t come to the course yesterday.",
+    "source": "3d717cd2"
+  },
+  "a2-11-past-modal-verbs/support/12/explanation": {
+    "text": "A W-question: the verb is second: [[Warum konntest du …]]",
+    "source": "6b689607"
+  },
+  "a2-11-past-modal-verbs/support/12/translation": {
+    "text": "Why couldn’t you phone?",
+    "source": "ea25dda3"
+  },
+  "a2-11-past-modal-verbs/support/13/explanation": {
+    "text": "[[wollte]] second, and [[werden]] at the end.",
+    "source": "fb10d8ab"
+  },
+  "a2-11-past-modal-verbs/support/13/translation": {
+    "text": "As a child I always wanted to be a pilot.",
+    "source": "c66ebd7c"
+  },
+  "a2-11-past-modal-verbs/support/14/explanation": {
+    "text": "The plural: [[sie mussten]].",
+    "source": "88d02d78"
+  },
+  "a2-11-past-modal-verbs/support/14/translation": {
+    "text": "My parents had to explain everything to me.",
+    "source": "c5495ecd"
+  },
+  "word/konnte/meaning": {
+    "text": "could, was able to (können)",
+    "source": "f2a0f07e"
+  },
+  "word/konnte/exampleTranslation": {
+    "text": "As a child I could swim well.",
+    "source": "6f429ea3"
+  },
+  "word/musste/meaning": {
+    "text": "had to (müssen)",
+    "source": "2c88e027"
+  },
+  "word/musste/exampleTranslation": {
+    "text": "I had to get up at seven every day.",
+    "source": "38717c9c"
+  },
+  "word/wollte/meaning": {
+    "text": "wanted to (wollen)",
+    "source": "4a5b75ee"
+  },
+  "word/wollte/exampleTranslation": {
+    "text": "I used to want to be a pilot.",
+    "source": "7ce2dc43"
+  },
+  "word/durfte/meaning": {
+    "text": "was allowed to (dürfen)",
+    "source": "121a2d82"
+  },
+  "word/durfte/exampleTranslation": {
+    "text": "At the weekend I was allowed to stay up late.",
+    "source": "292f4265"
+  },
+  "word/sollte/meaning": {
+    "text": "was supposed to (sollen)",
+    "source": "68362ced"
+  },
+  "word/sollte/exampleTranslation": {
+    "text": "I was always supposed to tidy my room.",
+    "source": "fdf47d6f"
+  },
+  "word/die Erziehung/meaning": {
+    "text": "the upbringing",
+    "source": "88dc01c4"
+  },
+  "word/die Erziehung/exampleTranslation": {
+    "text": "Our upbringing was very strict.",
+    "source": "c05b982b"
+  },
+  "word/erziehen/meaning": {
+    "text": "to bring up (a child)",
+    "source": "33d45e80"
+  },
+  "word/erziehen/exampleTranslation": {
+    "text": "My grandmother brought me up.",
+    "source": "07489858"
+  },
+  "word/streng/meaning": {
+    "text": "strict",
+    "source": "b1cbf906"
+  },
+  "word/streng/exampleTranslation": {
+    "text": "My father was strict but fair.",
+    "source": "f83291c8"
+  },
+  "word/frech/meaning": {
+    "text": "cheeky",
+    "source": "0b31d002"
+  },
+  "word/frech/exampleTranslation": {
+    "text": "Don’t be so cheeky!",
+    "source": "4b6d6b22"
+  },
+  "word/brav/meaning": {
+    "text": "well-behaved",
+    "source": "8792d13c"
+  },
+  "word/brav/exampleTranslation": {
+    "text": "The children were very well-behaved today.",
+    "source": "cbb5401e"
+  },
+  "word/der Kindergarten/meaning": {
+    "text": "the nursery school",
+    "source": "aaba0aa0"
+  },
+  "word/der Kindergarten/exampleTranslation": {
+    "text": "I started nursery school when I was three.",
+    "source": "c480ea34"
+  },
+  "word/die Schulzeit/meaning": {
+    "text": "the school days",
+    "source": "731e2cc2"
+  },
+  "word/die Schulzeit/exampleTranslation": {
+    "text": "I was happy in my school days.",
+    "source": "df895ba5"
+  },
+  "word/der Schüler/meaning": {
+    "text": "the pupil (male)",
+    "source": "b5ca9537"
+  },
+  "word/der Schüler/exampleTranslation": {
+    "text": "He was a good pupil.",
+    "source": "7a7abd53"
+  },
+  "word/die Schülerin/meaning": {
+    "text": "the pupil (female)",
+    "source": "1869edfc"
+  },
+  "word/die Schülerin/exampleTranslation": {
+    "text": "The pupil has a question.",
+    "source": "466b0a31"
+  },
+  "word/die Klasse/meaning": {
+    "text": "the class",
+    "source": "bfc91ba1"
+  },
+  "word/die Klasse/exampleTranslation": {
+    "text": "There were thirty children in my class.",
+    "source": "569170e9"
+  },
+  "word/der Klassenkamerad/meaning": {
+    "text": "the classmate",
+    "source": "f0bc942a"
+  },
+  "word/der Klassenkamerad/exampleTranslation": {
+    "text": "I still often meet my classmates.",
+    "source": "708f6ac3"
+  },
+  "word/das Taschengeld/meaning": {
+    "text": "the pocket money",
+    "source": "57599943"
+  },
+  "word/das Taschengeld/exampleTranslation": {
+    "text": "I got five euros pocket money every week.",
+    "source": "7543a6ba"
+  },
+  "word/verbieten/meaning": {
+    "text": "to forbid",
+    "source": "1b1faf08"
+  },
+  "word/verbieten/exampleTranslation": {
+    "text": "My mother wouldn’t let me use my mobile phone.",
+    "source": "3fc068ab"
+  },
+  "word/erlauben/meaning": {
+    "text": "to allow",
+    "source": "1a1718be"
+  },
+  "word/erlauben/exampleTranslation": {
+    "text": "My father let me do it.",
+    "source": "ebd49158"
+  },
+  "word/schimpfen/meaning": {
+    "text": "to tell off, to scold",
+    "source": "6d84bdab"
+  },
+  "word/schimpfen/exampleTranslation": {
+    "text": "The teacher told us off.",
+    "source": "78f2abfb"
+  },
+  "word/aufpassen/meaning": {
+    "text": "to look after, to pay attention",
+    "source": "a3a47829"
+  },
+  "word/aufpassen/exampleTranslation": {
+    "text": "Can you look after my little brother?",
+    "source": "9d5501bd"
+  },
+  "word/das Verbot/meaning": {
+    "text": "the ban",
+    "source": "ee0d8bf2"
+  },
+  "word/das Verbot/exampleTranslation": {
+    "text": "Many things were forbidden at home.",
+    "source": "7f2f6aad"
+  },
+  "word/die Strafe/meaning": {
+    "text": "the punishment",
+    "source": "b29f24d3"
+  },
+  "word/die Strafe/exampleTranslation": {
+    "text": "As a punishment I wasn’t allowed to watch television.",
+    "source": "17337d4a"
   }
 }

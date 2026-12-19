@@ -1,4 +1,120 @@
 {
+  "a2-09-perfect-separable/title": {
+    "text": "The perfect: separable and inseparable verbs",
+    "source": "b6a5bda5"
+  },
+  "a2-09-perfect-separable/sections/0/title": {
+    "text": "Separable verbs: ge in the middle",
+    "source": "3e9c7775"
+  },
+  "a2-09-perfect-separable/sections/0/body": {
+    "text": "In a separable verb, [[ge]] goes between the prefix and the verb:",
+    "source": "c390b3f3"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/0/translation": {
+    "text": "tidied up",
+    "source": "2e4403ca"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/1/translation": {
+    "text": "printed out",
+    "source": "11c8e093"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/2/translation": {
+    "text": "sent off",
+    "source": "8db77ed7"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/3/translation": {
+    "text": "phoned",
+    "source": "cc04e6de"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/4/translation": {
+    "text": "invited",
+    "source": "9958639a"
+  },
+  "a2-09-perfect-separable/sections/1/title": {
+    "text": "Inseparable verbs: no ge",
+    "source": "9bb5b77d"
+  },
+  "a2-09-perfect-separable/sections/1/body": {
+    "text": "If the verb starts with [[be-, er-, ver-, ent-, emp-, ge-, zer-]] or with (inseparable) [[über-, unter-]], we do not add [[ge]]:",
+    "source": "1648305c"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/0/translation": {
+    "text": "discussed",
+    "source": "7d76539c"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/1/translation": {
+    "text": "dealt with",
+    "source": "1a99f32a"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/2/translation": {
+    "text": "received",
+    "source": "94856d00"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/3/translation": {
+    "text": "improved",
+    "source": "68f1c0be"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/4/translation": {
+    "text": "checked",
+    "source": "d17c5082"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/5/translation": {
+    "text": "interrupted",
+    "source": "8c2b85ed"
+  },
+  "a2-09-perfect-separable/examples/0/translation": {
+    "text": "I have printed out the minutes and sent them off.",
+    "source": "d5ae464a"
+  },
+  "a2-09-perfect-separable/examples/1/translation": {
+    "text": "We discussed the problem in the meeting.",
+    "source": "6e526280"
+  },
+  "a2-09-perfect-separable/examples/2/translation": {
+    "text": "Did you get my email?",
+    "source": "846060e6"
+  },
+  "a2-09-perfect-separable/examples/3/translation": {
+    "text": "The boss interrupted me twice.",
+    "source": "2156cadf"
+  },
+  "a2-09-perfect-separable/examples/4/translation": {
+    "text": "Yesterday I did three hours of overtime.",
+    "source": "90ed5f43"
+  },
+  "a2-09-perfect-separable/exercises/0/explanation": {
+    "text": "A separable verb: [[ab-ge-schickt]].",
+    "source": "4ba6c784"
+  },
+  "a2-09-perfect-separable/exercises/0/translation": {
+    "text": "I have sent the letter.",
+    "source": "f4894f98"
+  },
+  "a2-09-perfect-separable/exercises/1/explanation": {
+    "text": "[[be-]] is inseparable: no [[ge]]: [[besprochen]].",
+    "source": "19c46e02"
+  },
+  "a2-09-perfect-separable/exercises/1/prompt": {
+    "text": "What is the past participle of [[besprechen]]?",
+    "source": "9f16e1b6"
+  },
+  "a2-09-perfect-separable/exercises/2/explanation": {
+    "text": "[[überprüfen]] is inseparable: [[überprüft]].",
+    "source": "b594ab0d"
+  },
+  "a2-09-perfect-separable/exercises/2/translation": {
+    "text": "She has checked the figures.",
+    "source": "a5783f9d"
+  },
+  "a2-09-perfect-separable/exercises/3/explanation": {
+    "text": "[[haben]] second, and [[ausgedruckt]] at the end.",
+    "source": "8ae4eeed"
+  },
+  "a2-09-perfect-separable/exercises/3/translation": {
+    "text": "We have printed out the documents.",
+    "source": "5ca00277"
+  },
   "a2-09-perfect-separable/exercises/4/explanation": {
     "text": "Separable: [[auf-ge-räumt]].",
     "source": "160b1b2d"
@@ -7,8 +123,312 @@
     "text": "Write the past participle of [[aufräumen]]",
     "source": "26198c74"
   },
+  "a2-09-perfect-separable/quiz/0/translation": {
+    "text": "Have you phoned your colleague yet?",
+    "source": "ccdc45bf"
+  },
+  "a2-09-perfect-separable/quiz/1/translation": {
+    "text": "The boss invited us to a meal.",
+    "source": "fcb5513c"
+  },
   "a2-09-perfect-separable/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-09-perfect-separable/quiz/3/translation": {
+    "text": "We have received your application.",
+    "source": "ae8fdebc"
+  },
+  "a2-09-perfect-separable/quiz/4/translation": {
+    "text": "When did you finish the work?",
+    "source": "80b97983"
+  },
+  "a2-09-perfect-separable/support/0/translation": {
+    "text": "I have printed out the email.",
+    "source": "87b61c7a"
+  },
+  "a2-09-perfect-separable/support/1/prompt": {
+    "text": "What is the past participle of [[einkaufen]]?",
+    "source": "368b7859"
+  },
+  "a2-09-perfect-separable/support/2/translation": {
+    "text": "The course started at nine o’clock.",
+    "source": "b334a48e"
+  },
+  "a2-09-perfect-separable/support/3/prompt": {
+    "text": "Write the past participle of [[abschicken]]",
+    "source": "2bad27b7"
+  },
+  "a2-09-perfect-separable/support/4/explanation": {
+    "text": "[[aufgeräumt]] at the end of the sentence.",
+    "source": "1d779f54"
+  },
+  "a2-09-perfect-separable/support/4/translation": {
+    "text": "I have tidied up the office.",
+    "source": "6731344e"
+  },
+  "a2-09-perfect-separable/support/5/explanation": {
+    "text": "[[auf-ge-standen]] (with [[sein]]).",
+    "source": "028880ef"
+  },
+  "a2-09-perfect-separable/support/5/translation": {
+    "text": "I got up at seven.",
+    "source": "faf764e5"
+  },
+  "a2-09-perfect-separable/support/6/explanation": {
+    "text": "Like [[auf-ge-räumt]].",
+    "source": "88ffea1a"
+  },
+  "a2-09-perfect-separable/support/6/prompt": {
+    "text": "Where does [[ge]] go in a separable verb?",
+    "source": "a15f5927"
+  },
+  "a2-09-perfect-separable/support/6/answer": {
+    "text": "between the prefix and the verb",
+    "source": "e61301af"
+  },
+  "a2-09-perfect-separable/support/6/distractors/0": {
+    "text": "at the start of the word",
+    "source": "0409b7f1"
+  },
+  "a2-09-perfect-separable/support/6/distractors/1": {
+    "text": "it is never added",
+    "source": "4f5c8bc2"
+  },
+  "a2-09-perfect-separable/support/7/explanation": {
+    "text": "[[be-]]: no [[ge]].",
+    "source": "829378f7"
+  },
+  "a2-09-perfect-separable/support/7/translation": {
+    "text": "We discussed the topic for a long time.",
+    "source": "3859ce0a"
+  },
+  "a2-09-perfect-separable/support/8/prompt": {
+    "text": "Which verb has a past participle without [[ge]]?",
+    "source": "406950e5"
+  },
+  "a2-09-perfect-separable/support/9/explanation": {
+    "text": "[[unterbrechen]] is inseparable: [[unterbrochen]].",
+    "source": "663b599c"
+  },
+  "a2-09-perfect-separable/support/9/translation": {
+    "text": "My colleague interrupted me.",
+    "source": "b7ddf6e4"
+  },
+  "a2-09-perfect-separable/support/10/explanation": {
+    "text": "[[ver-]]: no [[ge]]: [[verbessert]].",
+    "source": "940737ba"
+  },
+  "a2-09-perfect-separable/support/10/prompt": {
+    "text": "Write the past participle of [[verbessern]]",
+    "source": "0325f131"
+  },
+  "a2-09-perfect-separable/support/11/explanation": {
+    "text": "A question: [[Hast du …]], and [[bearbeitet]] at the end.",
+    "source": "676035ad"
+  },
+  "a2-09-perfect-separable/support/11/translation": {
+    "text": "Have you dealt with the file?",
+    "source": "3362be2d"
+  },
+  "a2-09-perfect-separable/support/12/explanation": {
+    "text": "[[ver-]]: [[vergessen]] without [[ge]].",
+    "source": "6aa58949"
+  },
+  "a2-09-perfect-separable/support/12/translation": {
+    "text": "I have forgotten the word.",
+    "source": "ea745590"
+  },
+  "a2-09-perfect-separable/support/13/prompt": {
+    "text": "What is the past participle of [[erzählen]]?",
+    "source": "80f2446e"
+  },
+  "a2-09-perfect-separable/support/14/translation": {
+    "text": "The company has ordered a new printer.",
+    "source": "bf17c641"
+  },
+  "word/die Besprechung/meaning": {
+    "text": "the (work) meeting",
+    "source": "7bc2b8f9"
+  },
+  "word/die Besprechung/exampleTranslation": {
+    "text": "The meeting starts at ten.",
+    "source": "566afd02"
+  },
+  "word/das Protokoll/meaning": {
+    "text": "the minutes (of a meeting)",
+    "source": "1d981091"
+  },
+  "word/das Protokoll/exampleTranslation": {
+    "text": "Who is writing the minutes today?",
+    "source": "c1b82a50"
+  },
+  "word/die Abteilung/meaning": {
+    "text": "the department",
+    "source": "fb15606d"
+  },
+  "word/die Abteilung/exampleTranslation": {
+    "text": "I work in the purchasing department.",
+    "source": "177ce684"
+  },
+  "word/die Kopie/meaning": {
+    "text": "the copy",
+    "source": "064ac77a"
+  },
+  "word/die Kopie/exampleTranslation": {
+    "text": "I need three copies of the letter.",
+    "source": "2f53c770"
+  },
+  "word/der Kopierer/meaning": {
+    "text": "the photocopier",
+    "source": "3c24a5df"
+  },
+  "word/der Kopierer/exampleTranslation": {
+    "text": "The photocopier is broken again.",
+    "source": "f44e4bfb"
+  },
+  "word/der Drucker/meaning": {
+    "text": "the printer",
+    "source": "ed6bb65d"
+  },
+  "word/der Drucker/exampleTranslation": {
+    "text": "The printer has run out of paper.",
+    "source": "1939474d"
+  },
+  "word/der Ordner/meaning": {
+    "text": "the folder, the file binder",
+    "source": "a0ed0194"
+  },
+  "word/der Ordner/exampleTranslation": {
+    "text": "The bills are in the blue folder.",
+    "source": "cc05822a"
+  },
+  "word/die Unterlagen/meaning": {
+    "text": "the documents",
+    "source": "78d841cc"
+  },
+  "word/die Unterlagen/exampleTranslation": {
+    "text": "Please bring all the documents with you.",
+    "source": "45216359"
+  },
+  "word/der Bildschirm/meaning": {
+    "text": "the screen",
+    "source": "1dd2e00b"
+  },
+  "word/der Bildschirm/exampleTranslation": {
+    "text": "My screen is too small.",
+    "source": "1eae5869"
+  },
+  "word/die Tastatur/meaning": {
+    "text": "the keyboard",
+    "source": "f9998ae0"
+  },
+  "word/die Tastatur/exampleTranslation": {
+    "text": "The keyboard has German letters.",
+    "source": "250bc481"
+  },
+  "word/die Akte/meaning": {
+    "text": "the file (a case)",
+    "source": "d3495e9d"
+  },
+  "word/die Akte/exampleTranslation": {
+    "text": "The file is on the boss’s desk.",
+    "source": "817a836d"
+  },
+  "word/bearbeiten/meaning": {
+    "text": "to deal with, to process",
+    "source": "7cda3582"
+  },
+  "word/bearbeiten/exampleTranslation": {
+    "text": "I have already processed the application.",
+    "source": "dff555a6"
+  },
+  "word/besprechen/meaning": {
+    "text": "to discuss",
+    "source": "c8eca18f"
+  },
+  "word/besprechen/exampleTranslation": {
+    "text": "We have discussed the project.",
+    "source": "5b401ab1"
+  },
+  "word/beenden/meaning": {
+    "text": "to finish, to end",
+    "source": "6126f7ce"
+  },
+  "word/beenden/exampleTranslation": {
+    "text": "I finished work at 5 p.m.",
+    "source": "60d8e794"
+  },
+  "word/verbessern/meaning": {
+    "text": "to improve, to correct",
+    "source": "5e55a9da"
+  },
+  "word/verbessern/exampleTranslation": {
+    "text": "She has corrected the text.",
+    "source": "838386f8"
+  },
+  "word/überprüfen/meaning": {
+    "text": "to check",
+    "source": "4350f836"
+  },
+  "word/überprüfen/exampleTranslation": {
+    "text": "Please check the figures.",
+    "source": "7fb47ded"
+  },
+  "word/ausdrucken/meaning": {
+    "text": "to print out",
+    "source": "156ddb50"
+  },
+  "word/ausdrucken/exampleTranslation": {
+    "text": "I have printed out the email.",
+    "source": "87b61c7a"
+  },
+  "word/abschicken/meaning": {
+    "text": "to send off",
+    "source": "e302b011"
+  },
+  "word/abschicken/exampleTranslation": {
+    "text": "Have you sent off the letter yet?",
+    "source": "9d26b044"
+  },
+  "word/erhalten/meaning": {
+    "text": "to receive",
+    "source": "9bb726d6"
+  },
+  "word/erhalten/exampleTranslation": {
+    "text": "We have received your email.",
+    "source": "6de0f22f"
+  },
+  "word/unterbrechen/meaning": {
+    "text": "to interrupt",
+    "source": "a0b0629a"
+  },
+  "word/unterbrechen/exampleTranslation": {
+    "text": "Excuse me, may I interrupt for a moment?",
+    "source": "bb89cd36"
+  },
+  "word/die Überstunde/meaning": {
+    "text": "the hour of overtime",
+    "source": "7953182f"
+  },
+  "word/die Überstunde/exampleTranslation": {
+    "text": "This week I have done five hours of overtime.",
+    "source": "9236f36f"
+  },
+  "word/der Feierabend/meaning": {
+    "text": "the end of the working day",
+    "source": "a34c4d32"
+  },
+  "word/der Feierabend/exampleTranslation": {
+    "text": "I finish work at five o’clock.",
+    "source": "e602464e"
+  },
+  "word/die Kantine/meaning": {
+    "text": "the canteen",
+    "source": "36478c79"
+  },
+  "word/die Kantine/exampleTranslation": {
+    "text": "At lunchtime we eat in the canteen.",
+    "source": "62b5eb59"
   }
 }

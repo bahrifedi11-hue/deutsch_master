@@ -1,10 +1,410 @@
 {
+  "a2-13-comparative/title": {
+    "text": "The comparative",
+    "source": "49f573d3"
+  },
+  "a2-13-comparative/sections/0/body": {
+    "text": "We add [[-er]] to the adjective and compare with [[als]] (than):\n[[Berlin ist größer als Bonn.]] (Berlin is bigger than Bonn)\n[[Das Dorf ist ruhiger als die Stadt.]]",
+    "source": "6ee506c0"
+  },
+  "a2-13-comparative/sections/1/title": {
+    "text": "Umlauts and irregular forms",
+    "source": "a9714292"
+  },
+  "a2-13-comparative/sections/1/body": {
+    "text": "Many short adjectives take an umlaut, and some are irregular:",
+    "source": "4c665f37"
+  },
+  "a2-13-comparative/sections/1/phrases/0/translation": {
+    "text": "older · younger",
+    "source": "446d5a53"
+  },
+  "a2-13-comparative/sections/1/phrases/1/translation": {
+    "text": "bigger · warmer",
+    "source": "82868e3d"
+  },
+  "a2-13-comparative/sections/1/phrases/2/translation": {
+    "text": "better",
+    "source": "baf15bad"
+  },
+  "a2-13-comparative/sections/1/phrases/3/translation": {
+    "text": "more",
+    "source": "dcdf0fda"
+  },
+  "a2-13-comparative/sections/1/phrases/4/translation": {
+    "text": "prefer (like more)",
+    "source": "8043ed53"
+  },
+  "a2-13-comparative/sections/1/phrases/5/translation": {
+    "text": "higher",
+    "source": "c46cf5d8"
+  },
+  "a2-13-comparative/sections/2/title": {
+    "text": "Equality: so … wie",
+    "source": "53d0c5c7"
+  },
+  "a2-13-comparative/sections/2/body": {
+    "text": "[[Das Dorf ist so schön wie die Stadt.]] (The village is as beautiful as the town)\nThe negative is [[nicht so … wie]]: [[Bonn ist nicht so groß wie Berlin.]]",
+    "source": "bbbd1cf6"
+  },
+  "a2-13-comparative/examples/0/translation": {
+    "text": "Life is more expensive in the city than in the country.",
+    "source": "0c6a7898"
+  },
+  "a2-13-comparative/examples/1/translation": {
+    "text": "The air is better in the country.",
+    "source": "01e401e3"
+  },
+  "a2-13-comparative/examples/2/translation": {
+    "text": "My sister is older than me.",
+    "source": "b6530695"
+  },
+  "a2-13-comparative/examples/3/translation": {
+    "text": "The bus is not as fast as the underground.",
+    "source": "bb5be752"
+  },
+  "a2-13-comparative/examples/4/translation": {
+    "text": "I prefer living in a small town.",
+    "source": "723a5a0c"
+  },
+  "a2-13-comparative/exercises/0/explanation": {
+    "text": "In a comparison with [[-er]]: [[als]].",
+    "source": "ef562dae"
+  },
+  "a2-13-comparative/exercises/0/translation": {
+    "text": "The town is noisier than the village.",
+    "source": "3c8001bb"
+  },
+  "a2-13-comparative/exercises/1/explanation": {
+    "text": "Irregular: [[gut → besser]].",
+    "source": "65e2266d"
+  },
+  "a2-13-comparative/exercises/1/prompt": {
+    "text": "What is the comparative of [[gut]]?",
+    "source": "d61ae51a"
+  },
+  "a2-13-comparative/exercises/2/explanation": {
+    "text": "[[warm → wärmer]] with an umlaut.",
+    "source": "36f9acdf"
+  },
+  "a2-13-comparative/exercises/2/translation": {
+    "text": "In summer it is warmer here than in the north.",
+    "source": "58d340d2"
+  },
+  "a2-13-comparative/exercises/3/explanation": {
+    "text": "Equality: [[so … wie]].",
+    "source": "0ca8d6bf"
+  },
+  "a2-13-comparative/exercises/3/translation": {
+    "text": "The village is as beautiful as the town.",
+    "source": "e93c7790"
+  },
+  "a2-13-comparative/exercises/4/explanation": {
+    "text": "Irregular: [[viel → mehr]].",
+    "source": "c0cab6cb"
+  },
+  "a2-13-comparative/exercises/4/prompt": {
+    "text": "Write the comparative of [[viel]]",
+    "source": "01d36a65"
+  },
+  "a2-13-comparative/quiz/0/translation": {
+    "text": "My brother is two years older than me.",
+    "source": "aed8a6d9"
+  },
+  "a2-13-comparative/quiz/1/translation": {
+    "text": "I prefer tea to coffee.",
+    "source": "5063f370"
+  },
   "a2-13-comparative/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-13-comparative/quiz/3/translation": {
+    "text": "The flat is as expensive as the house.",
+    "source": "2859e352"
+  },
+  "a2-13-comparative/quiz/4/translation": {
+    "text": "Hamburg is bigger than Bremen.",
+    "source": "309282f4"
+  },
+  "a2-13-comparative/support/0/translation": {
+    "text": "The underground is faster than the bus.",
+    "source": "321ec8f2"
+  },
+  "a2-13-comparative/support/1/explanation": {
+    "text": "[[groß → größer]] with an umlaut.",
+    "source": "d8f8a76b"
+  },
+  "a2-13-comparative/support/1/prompt": {
+    "text": "What is the comparative of [[groß]]?",
+    "source": "def6e626"
+  },
+  "a2-13-comparative/support/2/translation": {
+    "text": "Rents are cheaper in the country.",
+    "source": "dd8b16fc"
+  },
+  "a2-13-comparative/support/3/prompt": {
+    "text": "Write the comparative of [[jung]]",
+    "source": "df157a93"
+  },
+  "a2-13-comparative/support/4/translation": {
+    "text": "There is more traffic in town.",
+    "source": "d719bb55"
+  },
+  "a2-13-comparative/support/5/translation": {
+    "text": "The weather is better today than yesterday.",
+    "source": "627558e5"
+  },
+  "a2-13-comparative/support/6/explanation": {
+    "text": "An adjective ending in [[-er]] drops an [[e]]: [[teurer]].",
+    "source": "8c614968"
+  },
+  "a2-13-comparative/support/6/prompt": {
+    "text": "What is the comparative of [[teuer]]?",
+    "source": "94371c5f"
+  },
+  "a2-13-comparative/support/7/explanation": {
+    "text": "[[so … wie]] (and in the negative [[nicht so … wie]]).",
+    "source": "72947b62"
+  },
+  "a2-13-comparative/support/7/translation": {
+    "text": "The village is not as noisy as the town.",
+    "source": "008bb5d3"
+  },
+  "a2-13-comparative/support/8/explanation": {
+    "text": "[[größer als]], but [[so groß wie]].",
+    "source": "fbd0c684"
+  },
+  "a2-13-comparative/support/8/prompt": {
+    "text": "When do we use [[als]]?",
+    "source": "e1b9c50e"
+  },
+  "a2-13-comparative/support/8/answer": {
+    "text": "after the comparative ([[-er]])",
+    "source": "7ee75b38"
+  },
+  "a2-13-comparative/support/8/distractors/0": {
+    "text": "with [[so]] for equality",
+    "source": "697e838f"
+  },
+  "a2-13-comparative/support/8/distractors/1": {
+    "text": "with the basic adjective",
+    "source": "09559be1"
+  },
+  "a2-13-comparative/support/9/explanation": {
+    "text": "After [[-er]]: [[als]].",
+    "source": "552c47b1"
+  },
+  "a2-13-comparative/support/9/translation": {
+    "text": "The traffic here is more dangerous than in the village.",
+    "source": "18db6249"
+  },
+  "a2-13-comparative/support/10/explanation": {
+    "text": "Equality: [[so … wie]].",
+    "source": "0ca8d6bf"
+  },
+  "a2-13-comparative/support/10/prompt": {
+    "text": "Complete: [[Meine Wohnung ist so groß ___ deine.]]",
+    "source": "9ff5bbdf"
+  },
+  "a2-13-comparative/support/11/translation": {
+    "text": "The air is better here than in town.",
+    "source": "a89d0e04"
+  },
+  "a2-13-comparative/support/12/translation": {
+    "text": "He is exactly as old as me.",
+    "source": "feace00a"
+  },
   "a2-13-comparative/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-13-comparative/support/14/translation": {
+    "text": "Berlin has more inhabitants than Hamburg.",
+    "source": "3c7ccf54"
+  },
+  "word/mehr/meaning": {
+    "text": "more",
+    "source": "dcdf0fda"
+  },
+  "word/mehr/exampleTranslation": {
+    "text": "There are more cars in town.",
+    "source": "e3e03e42"
+  },
+  "word/weniger/meaning": {
+    "text": "less, fewer",
+    "source": "3de633c8"
+  },
+  "word/weniger/exampleTranslation": {
+    "text": "There is less noise in the country.",
+    "source": "36e1072a"
+  },
+  "word/besser/meaning": {
+    "text": "better",
+    "source": "baf15bad"
+  },
+  "word/besser/exampleTranslation": {
+    "text": "The air is better here than in town.",
+    "source": "a89d0e04"
+  },
+  "word/die Großstadt/meaning": {
+    "text": "the (big) city",
+    "source": "c6ecf064"
+  },
+  "word/die Großstadt/exampleTranslation": {
+    "text": "I would like to live in a big city.",
+    "source": "bb8c7d82"
+  },
+  "word/die Kleinstadt/meaning": {
+    "text": "the small town",
+    "source": "8ffec995"
+  },
+  "word/die Kleinstadt/exampleTranslation": {
+    "text": "The small town is quieter than Berlin.",
+    "source": "bc4b071b"
+  },
+  "word/die Landschaft/meaning": {
+    "text": "the landscape",
+    "source": "3cd4db87"
+  },
+  "word/die Landschaft/exampleTranslation": {
+    "text": "The landscape in the south is beautiful.",
+    "source": "4720e7fd"
+  },
+  "word/der Einwohner/meaning": {
+    "text": "the inhabitant",
+    "source": "4a90aee2"
+  },
+  "word/der Einwohner/exampleTranslation": {
+    "text": "The town has 50,000 inhabitants.",
+    "source": "fad13120"
+  },
+  "word/die Umgebung/meaning": {
+    "text": "the surrounding area",
+    "source": "9ef70cb7"
+  },
+  "word/die Umgebung/exampleTranslation": {
+    "text": "There are lovely villages in the surrounding area.",
+    "source": "5d41bc43"
+  },
+  "word/der Verkehr/meaning": {
+    "text": "the traffic",
+    "source": "d5306a85"
+  },
+  "word/der Verkehr/exampleTranslation": {
+    "text": "There is a lot of traffic in the morning.",
+    "source": "9214ccb4"
+  },
+  "word/der Stau/meaning": {
+    "text": "the traffic jam",
+    "source": "4758cc39"
+  },
+  "word/der Stau/exampleTranslation": {
+    "text": "I’ve been stuck in a traffic jam for an hour.",
+    "source": "f4517996"
+  },
+  "word/laut/meaning": {
+    "text": "loud, noisy",
+    "source": "771d41f1"
+  },
+  "word/laut/exampleTranslation": {
+    "text": "The street is very noisy.",
+    "source": "88356528"
+  },
+  "word/lebendig/meaning": {
+    "text": "lively",
+    "source": "f2b89899"
+  },
+  "word/lebendig/exampleTranslation": {
+    "text": "The old town is very lively in the evening.",
+    "source": "28dae67d"
+  },
+  "word/sicher/meaning": {
+    "text": "safe, sure",
+    "source": "f5c92317"
+  },
+  "word/sicher/exampleTranslation": {
+    "text": "The village is safer than the town.",
+    "source": "a29f547f"
+  },
+  "word/gefährlich/meaning": {
+    "text": "dangerous",
+    "source": "90d011b6"
+  },
+  "word/gefährlich/exampleTranslation": {
+    "text": "The crossroads is dangerous.",
+    "source": "715c2f34"
+  },
+  "word/die Luft/meaning": {
+    "text": "the air",
+    "source": "57023582"
+  },
+  "word/die Luft/exampleTranslation": {
+    "text": "The air is fresher in the country.",
+    "source": "9f28a24a"
+  },
+  "word/die Möglichkeit/meaning": {
+    "text": "the possibility, the opportunity",
+    "source": "2d73fe12"
+  },
+  "word/die Möglichkeit/exampleTranslation": {
+    "text": "You have more opportunities in the city.",
+    "source": "872a7c04"
+  },
+  "word/der Vorteil/meaning": {
+    "text": "the advantage",
+    "source": "50c10a09"
+  },
+  "word/der Vorteil/exampleTranslation": {
+    "text": "One advantage is the peace and quiet.",
+    "source": "7f141fcf"
+  },
+  "word/der Nachteil/meaning": {
+    "text": "the disadvantage",
+    "source": "b4ea54d0"
+  },
+  "word/der Nachteil/exampleTranslation": {
+    "text": "The disadvantage is the high rents.",
+    "source": "f3f20fe6"
+  },
+  "word/vergleichen/meaning": {
+    "text": "to compare",
+    "source": "0a90904c"
+  },
+  "word/vergleichen/exampleTranslation": {
+    "text": "We are comparing life in town and in the country.",
+    "source": "f064ef5a"
+  },
+  "word/der Vergleich/meaning": {
+    "text": "the comparison",
+    "source": "a8322ad6"
+  },
+  "word/der Vergleich/exampleTranslation": {
+    "text": "Bonn is small in comparison with Berlin.",
+    "source": "4a1e49fa"
+  },
+  "word/ländlich/meaning": {
+    "text": "rural",
+    "source": "eb80d524"
+  },
+  "word/ländlich/exampleTranslation": {
+    "text": "We live in a rural area.",
+    "source": "6a4aed0b"
+  },
+  "word/günstig/meaning": {
+    "text": "inexpensive, good value",
+    "source": "87f7c466"
+  },
+  "word/günstig/exampleTranslation": {
+    "text": "Flats are cheaper in the country.",
+    "source": "e5875fbd"
+  },
+  "word/die Hauptstadt/meaning": {
+    "text": "the capital",
+    "source": "9b961521"
+  },
+  "word/die Hauptstadt/exampleTranslation": {
+    "text": "Berlin is the capital of Germany.",
+    "source": "c0818365"
   }
 }
