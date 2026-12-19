@@ -164,6 +164,8 @@ void main() {
       'a1-26-body',
       'a1-27-doctor',
       'a1-28-hobbies',
+      'a1-29-communication',
+      'a1-30-celebrations',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

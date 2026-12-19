@@ -2,5 +2,473 @@
   "a1-30-celebrations/title": {
     "text": "Les fêtes et les vœux",
     "source": "63e1bcd2"
+  },
+  "a1-30-celebrations/sections/0/title": {
+    "text": "Les vœux",
+    "source": "938014e6"
+  },
+  "a1-30-celebrations/sections/0/body": {
+    "text": "Les vœux sont des expressions toutes faites : apprends-les telles quelles.",
+    "source": "4690edb7"
+  },
+  "a1-30-celebrations/sections/0/phrases/0/translation": {
+    "text": "Joyeux anniversaire !",
+    "source": "3c933d63"
+  },
+  "a1-30-celebrations/sections/0/phrases/1/translation": {
+    "text": "Tous mes vœux !",
+    "source": "eefb9a40"
+  },
+  "a1-30-celebrations/sections/0/phrases/2/translation": {
+    "text": "Joyeuse fête !",
+    "source": "c9d623c7"
+  },
+  "a1-30-celebrations/sections/0/phrases/3/translation": {
+    "text": "Bon ramadan !",
+    "source": "3935bba1"
+  },
+  "a1-30-celebrations/sections/0/phrases/4/translation": {
+    "text": "Joyeux Noël !",
+    "source": "d91069eb"
+  },
+  "a1-30-celebrations/sections/0/phrases/5/translation": {
+    "text": "Bonne année !",
+    "source": "8edcbcf2"
+  },
+  "a1-30-celebrations/sections/1/title": {
+    "text": "zum et zur",
+    "source": "bcda4c8d"
+  },
+  "a1-30-celebrations/sections/1/body": {
+    "text": "Après [[Glückwunsch]] et [[Alles Gute]], on indique l’occasion avec [[zum]] ou [[zur]] (expression toute faite) :\n[[zum Geburtstag]], [[zum Zuckerfest]] (der/das → [[zum]])\n[[zur Hochzeit]], [[zur Prüfung]] (die → [[zur]])",
+    "source": "821ab189"
+  },
+  "a1-30-celebrations/sections/2/title": {
+    "text": "schenken : offrir",
+    "source": "fb2fe0a3"
+  },
+  "a1-30-celebrations/sections/2/body": {
+    "text": "Avec [[schenken]], on nomme une personne et une chose : [[Ich schenke meiner Mutter Blumen.]] [[Was schenkst du deinem Bruder?]]\nApprends [[meiner Mutter]] et [[deinem Bruder]] comme des expressions toutes faites (la règle vient en A2).",
+    "source": "138ce8c6"
+  },
+  "a1-30-celebrations/sections/3/title": {
+    "text": "L’invitation écrite",
+    "source": "669d34fd"
+  },
+  "a1-30-celebrations/sections/3/body": {
+    "text": "Une invitation répond à trois questions : quoi ? quand ? où ?",
+    "source": "680eeaa2"
+  },
+  "a1-30-celebrations/sections/3/phrases/0/translation": {
+    "text": "Je fête mon anniversaire.",
+    "source": "a23f47b4"
+  },
+  "a1-30-celebrations/sections/3/phrases/1/translation": {
+    "text": "Quand ? Samedi à dix-huit heures.",
+    "source": "41bd1ad4"
+  },
+  "a1-30-celebrations/sections/3/phrases/2/translation": {
+    "text": "Où ? Chez moi, à la maison.",
+    "source": "98e1d1f3"
+  },
+  "a1-30-celebrations/sections/3/phrases/3/translation": {
+    "text": "Réponds avant vendredi, s’il te plaît.",
+    "source": "11a0e348"
+  },
+  "a1-30-celebrations/examples/0/translation": {
+    "text": "Félicitations pour votre mariage !",
+    "source": "1105b205"
+  },
+  "a1-30-celebrations/examples/1/translation": {
+    "text": "Pour l’Aïd el-Fitr, ma grand-mère fait des gâteaux.",
+    "source": "a3bc88cc"
+  },
+  "a1-30-celebrations/examples/2/translation": {
+    "text": "Qu’est-ce que tu offres à ta sœur ?",
+    "source": "23e0a157"
+  },
+  "a1-30-celebrations/examples/3/translation": {
+    "text": "Nous fêtons le 31 décembre avec des amis.",
+    "source": "c1312165"
+  },
+  "a1-30-celebrations/examples/4/translation": {
+    "text": "Pendant le ramadan, il y a beaucoup de traditions.",
+    "source": "bdebee7c"
+  },
+  "a1-30-celebrations/examples/5/translation": {
+    "text": "Le gâteau est une surprise !",
+    "source": "ee5abdee"
+  },
+  "a1-30-celebrations/exercises/0/explanation": {
+    "text": "Pour un anniversaire, on dit : [[Herzlichen Glückwunsch zum Geburtstag!]]",
+    "source": "86a7404d"
+  },
+  "a1-30-celebrations/exercises/0/prompt": {
+    "text": "C’est l’anniversaire de ton ami aujourd’hui. Que dis-tu ?",
+    "source": "eb20d22f"
+  },
+  "a1-30-celebrations/exercises/1/translation": {
+    "text": "Tous nos vœux pour votre mariage !",
+    "source": "f009c67d"
+  },
+  "a1-30-celebrations/exercises/2/explanation": {
+    "text": "[[schenken]] avec [[ich]] : [[schenke]].",
+    "source": "37205dd2"
+  },
+  "a1-30-celebrations/exercises/2/translation": {
+    "text": "J’offre un livre à mon père.",
+    "source": "6861b180"
+  },
+  "a1-30-celebrations/exercises/3/explanation": {
+    "text": "Pendant le ramadan : [[Ramadan Kareem!]]",
+    "source": "b39031f9"
+  },
+  "a1-30-celebrations/exercises/3/prompt": {
+    "text": "Que souhaites-tu à un ami musulman au début du ramadan ?",
+    "source": "49ff38ed"
+  },
+  "a1-30-celebrations/exercises/4/explanation": {
+    "text": "Une phrase courante à la fin d’une invitation.",
+    "source": "abd72132"
+  },
+  "a1-30-celebrations/exercises/4/translation": {
+    "text": "Réponds avant vendredi, s’il te plaît.",
+    "source": "11a0e348"
+  },
+  "a1-30-celebrations/quiz/0/translation": {
+    "text": "Joyeux anniversaire !",
+    "source": "3c933d63"
+  },
+  "a1-30-celebrations/quiz/1/prompt": {
+    "text": "Le 31 décembre, la nuit, que dis-tu à tes amis ?",
+    "source": "a446a55a"
+  },
+  "a1-30-celebrations/quiz/2/translation": {
+    "text": "Qu’est-ce que tu offres à ta mère ?",
+    "source": "0cef31b3"
+  },
+  "a1-30-celebrations/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-30-celebrations/quiz/4/prompt": {
+    "text": "Sur l’invitation : [[Bitte antworte bis Mittwoch.]] Qu’est-ce que cela veut dire ?",
+    "source": "4ee49734"
+  },
+  "a1-30-celebrations/quiz/4/answer": {
+    "text": "Réponds au plus tard mercredi.",
+    "source": "ff632d09"
+  },
+  "a1-30-celebrations/quiz/4/distractors/0": {
+    "text": "La fête est mercredi.",
+    "source": "e084a7dd"
+  },
+  "a1-30-celebrations/quiz/4/distractors/1": {
+    "text": "Viens mercredi.",
+    "source": "5770031b"
+  },
+  "a1-30-celebrations/support/0/translation": {
+    "text": "Joyeuse fête de l’Aïd el-Fitr !",
+    "source": "a8602cfb"
+  },
+  "a1-30-celebrations/support/1/prompt": {
+    "text": "Ton amie a réussi son examen. Que dis-tu ?",
+    "source": "6fe8c9ca"
+  },
+  "a1-30-celebrations/support/2/explanation": {
+    "text": "Pour souhaiter une bonne fête : [[Frohe Weihnachten!]]",
+    "source": "0a3fd0e0"
+  },
+  "a1-30-celebrations/support/2/translation": {
+    "text": "Joyeux Noël !",
+    "source": "d91069eb"
+  },
+  "a1-30-celebrations/support/3/prompt": {
+    "text": "Complète : [[Alles ___!]] (tous mes vœux)",
+    "source": "046bf6d0"
+  },
+  "a1-30-celebrations/support/4/explanation": {
+    "text": "Une expression toute faite.",
+    "source": "29411409"
+  },
+  "a1-30-celebrations/support/4/translation": {
+    "text": "Joyeux anniversaire !",
+    "source": "3c933d63"
+  },
+  "a1-30-celebrations/support/5/translation": {
+    "text": "Il offre des fleurs à sa femme.",
+    "source": "135d142c"
+  },
+  "a1-30-celebrations/support/6/explanation": {
+    "text": "[[schenken]] = offrir, et [[wir]] est le sujet.",
+    "source": "d999f730"
+  },
+  "a1-30-celebrations/support/6/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-30-celebrations/support/6/answer": {
+    "text": "Qu’est-ce que nous offrons à papi ?",
+    "source": "8c041145"
+  },
+  "a1-30-celebrations/support/6/distractors/0": {
+    "text": "Qu’est-ce que papi nous offre ?",
+    "source": "d399d9a7"
+  },
+  "a1-30-celebrations/support/6/distractors/1": {
+    "text": "Quand rendons-nous visite à papi ?",
+    "source": "d2df637b"
+  },
+  "a1-30-celebrations/support/7/explanation": {
+    "text": "Le verbe en deuxième position, puis la personne, puis la chose.",
+    "source": "9511162b"
+  },
+  "a1-30-celebrations/support/7/translation": {
+    "text": "Nous offrons un ballon à l’enfant.",
+    "source": "81a353ec"
+  },
+  "a1-30-celebrations/support/8/prompt": {
+    "text": "Complète : [[Ich ___ dir ein Buch.]] (j’offre)",
+    "source": "6505099f"
+  },
+  "a1-30-celebrations/support/9/translation": {
+    "text": "Vous nous offrez un gâteau ? Merci !",
+    "source": "474920da"
+  },
+  "a1-30-celebrations/support/10/explanation": {
+    "text": "[[bei mir zu Hause]] = chez moi, à la maison.",
+    "source": "4d42e927"
+  },
+  "a1-30-celebrations/support/10/prompt": {
+    "text": "Sur l’invitation : [[Wo? Bei mir zu Hause.]] Où a lieu la fête ?",
+    "source": "d1f7f667"
+  },
+  "a1-30-celebrations/support/10/answer": {
+    "text": "chez la personne qui invite",
+    "source": "081fa7b6"
+  },
+  "a1-30-celebrations/support/10/distractors/0": {
+    "text": "dans un restaurant",
+    "source": "1380600a"
+  },
+  "a1-30-celebrations/support/10/distractors/1": {
+    "text": "à l’école",
+    "source": "39859a2e"
+  },
+  "a1-30-celebrations/support/11/explanation": {
+    "text": "[[feiern]] avec [[ich]] : [[feiere]].",
+    "source": "37c3a0cf"
+  },
+  "a1-30-celebrations/support/11/translation": {
+    "text": "Samedi, je fête mon anniversaire.",
+    "source": "c69507cd"
+  },
+  "a1-30-celebrations/support/12/explanation": {
+    "text": "L’invitation indique l’occasion, le moment et le lieu.",
+    "source": "94d2406c"
+  },
+  "a1-30-celebrations/support/12/prompt": {
+    "text": "À quelles questions répond une invitation, en général ?",
+    "source": "986ec08d"
+  },
+  "a1-30-celebrations/support/13/explanation": {
+    "text": "L’impératif de [[antworten]] avec [[du]] : [[antworte]].",
+    "source": "a3d6b46c"
+  },
+  "a1-30-celebrations/support/13/prompt": {
+    "text": "Complète : [[Bitte ___ bis Freitag.]] (réponds)",
+    "source": "b378633e"
+  },
+  "a1-30-celebrations/support/14/explanation": {
+    "text": "Le verbe [[beginnt]] est en deuxième position.",
+    "source": "399d889f"
+  },
+  "a1-30-celebrations/support/14/translation": {
+    "text": "La fête commence à huit heures.",
+    "source": "997a4afd"
+  },
+  "word/das Fest/meaning": {
+    "text": "la fête (traditionnelle)",
+    "source": "2ac3a6f5"
+  },
+  "word/das Fest/exampleTranslation": {
+    "text": "La fête commence le soir.",
+    "source": "ad60e566"
+  },
+  "word/die Feier/meaning": {
+    "text": "la fête (une soirée)",
+    "source": "f17de3c6"
+  },
+  "word/die Feier/exampleTranslation": {
+    "text": "La fête est chez nous, à la maison.",
+    "source": "bbd1e417"
+  },
+  "word/feiern/meaning": {
+    "text": "fêter",
+    "source": "c3379fe8"
+  },
+  "word/feiern/exampleTranslation": {
+    "text": "Aujourd’hui, nous fêtons l’anniversaire de papi.",
+    "source": "85b6b601"
+  },
+  "word/das Geschenk/meaning": {
+    "text": "le cadeau",
+    "source": "7d69383c"
+  },
+  "word/das Geschenk/exampleTranslation": {
+    "text": "Le cadeau est pour toi.",
+    "source": "d3e95a4d"
+  },
+  "word/schenken/meaning": {
+    "text": "offrir",
+    "source": "09563c94"
+  },
+  "word/schenken/exampleTranslation": {
+    "text": "J’offre des fleurs à ma mère.",
+    "source": "61f5b9f9"
+  },
+  "word/gratulieren/meaning": {
+    "text": "féliciter",
+    "source": "f4de0e21"
+  },
+  "word/gratulieren/exampleTranslation": {
+    "text": "Nous te souhaitons un joyeux anniversaire !",
+    "source": "c987e17d"
+  },
+  "word/der Glückwunsch/meaning": {
+    "text": "les félicitations",
+    "source": "61b3d399"
+  },
+  "word/der Glückwunsch/exampleTranslation": {
+    "text": "Félicitations pour votre mariage !",
+    "source": "1105b205"
+  },
+  "word/der Kuchen/meaning": {
+    "text": "le gâteau",
+    "source": "0d0d4021"
+  },
+  "word/der Kuchen/exampleTranslation": {
+    "text": "Le gâteau est au chocolat.",
+    "source": "ebe49630"
+  },
+  "word/die Torte/meaning": {
+    "text": "le gâteau à la crème",
+    "source": "900117a8"
+  },
+  "word/die Torte/exampleTranslation": {
+    "text": "Il y a dix bougies sur le gâteau.",
+    "source": "0482c114"
+  },
+  "word/die Überraschung/meaning": {
+    "text": "la surprise",
+    "source": "7ac6e78a"
+  },
+  "word/die Überraschung/exampleTranslation": {
+    "text": "La fête est une surprise.",
+    "source": "a1f00111"
+  },
+  "word/das Neujahr/meaning": {
+    "text": "le jour de l’An",
+    "source": "34e65137"
+  },
+  "word/das Neujahr/exampleTranslation": {
+    "text": "Le jour de l’An, beaucoup de gens dorment longtemps.",
+    "source": "12975f85"
+  },
+  "word/Silvester/meaning": {
+    "text": "la Saint-Sylvestre (31 décembre)",
+    "source": "77b642cd"
+  },
+  "word/Silvester/exampleTranslation": {
+    "text": "À la Saint-Sylvestre, il y a des feux d’artifice.",
+    "source": "45871799"
+  },
+  "word/der Ramadan/meaning": {
+    "text": "le ramadan",
+    "source": "f3ab086c"
+  },
+  "word/der Ramadan/exampleTranslation": {
+    "text": "Pendant le ramadan, nous mangeons après le coucher du soleil.",
+    "source": "9aa3d219"
+  },
+  "word/das Zuckerfest/meaning": {
+    "text": "l’Aïd el-Fitr",
+    "source": "9fc2c408"
+  },
+  "word/das Zuckerfest/exampleTranslation": {
+    "text": "Pour l’Aïd el-Fitr, nous rendons visite à la famille.",
+    "source": "df659e0a"
+  },
+  "word/das Opferfest/meaning": {
+    "text": "l’Aïd el-Adha",
+    "source": "58d4491a"
+  },
+  "word/das Opferfest/exampleTranslation": {
+    "text": "L’Aïd el-Adha dure quatre jours.",
+    "source": "c58d35ba"
+  },
+  "word/Weihnachten/meaning": {
+    "text": "Noël",
+    "source": "c1de8380"
+  },
+  "word/Weihnachten/exampleTranslation": {
+    "text": "À Noël, la ville est très belle.",
+    "source": "46244d26"
+  },
+  "word/Ostern/meaning": {
+    "text": "Pâques",
+    "source": "e968c952"
+  },
+  "word/Ostern/exampleTranslation": {
+    "text": "À Pâques, les enfants cherchent des œufs colorés.",
+    "source": "98f02601"
+  },
+  "word/die Tradition/meaning": {
+    "text": "la tradition",
+    "source": "dc8521db"
+  },
+  "word/die Tradition/exampleTranslation": {
+    "text": "C’est une vieille tradition.",
+    "source": "c59e1c99"
+  },
+  "word/die Dekoration/meaning": {
+    "text": "la décoration",
+    "source": "198552f4"
+  },
+  "word/die Dekoration/exampleTranslation": {
+    "text": "La décoration est rouge et dorée.",
+    "source": "51a0b715"
+  },
+  "word/der Luftballon/meaning": {
+    "text": "le ballon (de baudruche)",
+    "source": "4b7ecc83"
+  },
+  "word/der Luftballon/exampleTranslation": {
+    "text": "Les enfants aiment les ballons.",
+    "source": "0491c68c"
+  },
+  "word/das Lied/meaning": {
+    "text": "la chanson",
+    "source": "ed52780d"
+  },
+  "word/das Lied/exampleTranslation": {
+    "text": "Nous chantons une chanson.",
+    "source": "db3b01ac"
+  },
+  "word/Alles Gute!/meaning": {
+    "text": "Tous mes vœux !",
+    "source": "eefb9a40"
+  },
+  "word/Alles Gute!/exampleTranslation": {
+    "text": "Tous mes vœux pour ton anniversaire !",
+    "source": "fd119a22"
+  },
+  "word/Herzlichen Glückwunsch!/meaning": {
+    "text": "Toutes mes félicitations !",
+    "source": "58e5bdbd"
+  },
+  "word/Herzlichen Glückwunsch!/exampleTranslation": {
+    "text": "Toutes mes félicitations pour ton examen !",
+    "source": "aa0dce15"
   }
 }

@@ -2,5 +2,449 @@
   "a1-29-communication/title": {
     "text": "Le téléphone et Internet",
     "source": "ee5ab8c1"
+  },
+  "a1-29-communication/sections/0/title": {
+    "text": "Au téléphone",
+    "source": "5973a256"
+  },
+  "a1-29-communication/sections/0/body": {
+    "text": "Des expressions toutes faites pour un appel :",
+    "source": "01ca9cf2"
+  },
+  "a1-29-communication/sections/0/phrases/0/translation": {
+    "text": "Sami Nasser à l’appareil.",
+    "source": "8f9626f1"
+  },
+  "a1-29-communication/sections/0/phrases/1/translation": {
+    "text": "Est-ce que je peux parler à madame Roth ?",
+    "source": "04278d6b"
+  },
+  "a1-29-communication/sections/0/phrases/2/translation": {
+    "text": "Un instant, s’il vous plaît.",
+    "source": "0c8bbb6c"
+  },
+  "a1-29-communication/sections/0/phrases/3/translation": {
+    "text": "Malheureusement, elle n’est pas là.",
+    "source": "ba5584a3"
+  },
+  "a1-29-communication/sections/0/phrases/4/translation": {
+    "text": "La ligne est occupée.",
+    "source": "0cbbdbe6"
+  },
+  "a1-29-communication/sections/1/title": {
+    "text": "Les verbes à particule",
+    "source": "0e4e9cb1"
+  },
+  "a1-29-communication/sections/1/body": {
+    "text": "[[zurückrufen]] et [[herunterladen]] sont des verbes à particule séparable :\n[[Ich rufe dich morgen zurück.]] · [[Lade die App herunter!]]\nAprès un verbe de modalité, ils restent en un seul mot, à la fin : [[Ich kann dich später zurückrufen.]]",
+    "source": "3a2a905d"
+  },
+  "a1-29-communication/sections/2/title": {
+    "text": "L’e-mail",
+    "source": "d59e71ee"
+  },
+  "a1-29-communication/sections/2/body": {
+    "text": "Un message à un ami commence par [[Liebe Sara,]] (pour une femme) ou [[Lieber Tom,]] (pour un homme), et se termine par [[Viele Grüße]].\nUn message officiel commence par [[Sehr geehrte Damen und Herren,]] ou [[Sehr geehrte Frau Roth,]] / [[Sehr geehrter Herr Klein,]], et se termine par [[Mit freundlichen Grüßen]].",
+    "source": "7e8c31a1"
+  },
+  "a1-29-communication/examples/0/translation": {
+    "text": "Salut, c’est Mira. Jonas est là ?",
+    "source": "631b71bd"
+  },
+  "a1-29-communication/examples/1/translation": {
+    "text": "Il n’est pas là. Il te rappellera plus tard.",
+    "source": "7043a841"
+  },
+  "a1-29-communication/examples/2/translation": {
+    "text": "Ma batterie est vide. Tu as un chargeur ?",
+    "source": "d0621e85"
+  },
+  "a1-29-communication/examples/3/translation": {
+    "text": "Je n’arrive pas à te joindre.",
+    "source": "8c03f7a0"
+  },
+  "a1-29-communication/examples/4/translation": {
+    "text": "Enregistrez le fichier et imprimez-le, s’il vous plaît.",
+    "source": "0101ab36"
+  },
+  "a1-29-communication/examples/5/translation": {
+    "text": "Chère Madame Roth, merci beaucoup pour votre message.",
+    "source": "1e891229"
+  },
+  "a1-29-communication/exercises/0/explanation": {
+    "text": "Une expression toute faite : [[Kann ich bitte … sprechen?]]",
+    "source": "b25ffaa8"
+  },
+  "a1-29-communication/exercises/0/prompt": {
+    "text": "Tu appelles et tu veux parler à monsieur Klein. Que dis-tu ?",
+    "source": "ea9db149"
+  },
+  "a1-29-communication/exercises/1/explanation": {
+    "text": "[[zurückrufen]] : la particule [[zurück]] est à la fin.",
+    "source": "30eaaa0d"
+  },
+  "a1-29-communication/exercises/1/translation": {
+    "text": "Je vous rappelle demain.",
+    "source": "a08d2bc5"
+  },
+  "a1-29-communication/exercises/2/explanation": {
+    "text": "L’impératif de [[herunterladen]] : [[Lade … herunter!]]",
+    "source": "a6fdd681"
+  },
+  "a1-29-communication/exercises/2/translation": {
+    "text": "Télécharge l’application !",
+    "source": "a60aac5d"
+  },
+  "a1-29-communication/exercises/3/explanation": {
+    "text": "Le début officiel : [[Sehr geehrte Damen und Herren,]]",
+    "source": "65cc7411"
+  },
+  "a1-29-communication/exercises/3/prompt": {
+    "text": "Tu écris un message officiel à une entreprise où tu ne connais personne. Comment commences-tu ?",
+    "source": "77c8fe16"
+  },
+  "a1-29-communication/exercises/4/explanation": {
+    "text": "La fin officielle : [[Mit freundlichen Grüßen]].",
+    "source": "d9ecd0c5"
+  },
+  "a1-29-communication/exercises/4/translation": {
+    "text": "Cordialement",
+    "source": "7d4520e6"
+  },
+  "a1-29-communication/quiz/0/prompt": {
+    "text": "La secrétaire dit que le chef n’est pas là. Que dit-elle ?",
+    "source": "c7971fa9"
+  },
+  "a1-29-communication/quiz/1/translation": {
+    "text": "Un instant, s’il vous plaît. Je vous passe la personne.",
+    "source": "d7e60c79"
+  },
+  "a1-29-communication/quiz/2/translation": {
+    "text": "Tu peux me rappeler ce soir ?",
+    "source": "83f2dedc"
+  },
+  "a1-29-communication/quiz/3/translation": {
+    "text": "Je télécharge le fichier.",
+    "source": "caaf5045"
+  },
+  "a1-29-communication/quiz/4/prompt": {
+    "text": "Tu écris à ton amie Lina. Comment commences-tu ?",
+    "source": "cccf1ccc"
+  },
+  "a1-29-communication/support/0/explanation": {
+    "text": "Au téléphone : [[Hier ist …]]",
+    "source": "42385c68"
+  },
+  "a1-29-communication/support/0/translation": {
+    "text": "Karim Saleh à l’appareil.",
+    "source": "991a4784"
+  },
+  "a1-29-communication/support/1/explanation": {
+    "text": "[[besetzt]] = occupé.",
+    "source": "d86227b7"
+  },
+  "a1-29-communication/support/1/prompt": {
+    "text": "Que veut dire [[Die Leitung ist besetzt.]] ?",
+    "source": "3a87e36e"
+  },
+  "a1-29-communication/support/1/answer": {
+    "text": "La ligne est occupée.",
+    "source": "0cbbdbe6"
+  },
+  "a1-29-communication/support/1/distractors/0": {
+    "text": "La batterie est vide.",
+    "source": "aa2463f3"
+  },
+  "a1-29-communication/support/1/distractors/1": {
+    "text": "Internet est lent.",
+    "source": "198f9f94"
+  },
+  "a1-29-communication/support/2/explanation": {
+    "text": "[[Kann]] en premier, et [[sprechen]] à la fin.",
+    "source": "2de3cbcc"
+  },
+  "a1-29-communication/support/2/translation": {
+    "text": "Est-ce que je peux parler à madame Roth ?",
+    "source": "04278d6b"
+  },
+  "a1-29-communication/support/3/explanation": {
+    "text": "[[nicht da]] = pas là.",
+    "source": "82661d98"
+  },
+  "a1-29-communication/support/3/translation": {
+    "text": "Malheureusement, elle n’est pas là.",
+    "source": "ba5584a3"
+  },
+  "a1-29-communication/support/4/prompt": {
+    "text": "Complète : [[Einen ___, bitte.]] (instant)",
+    "source": "1d5225df"
+  },
+  "a1-29-communication/support/5/explanation": {
+    "text": "La particule [[zurück]] est à la fin de la phrase.",
+    "source": "ac94bd33"
+  },
+  "a1-29-communication/support/5/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-29-communication/support/6/explanation": {
+    "text": "Après [[muss]], le verbe complet va à la fin : [[herunterladen]].",
+    "source": "4d8150d3"
+  },
+  "a1-29-communication/support/6/translation": {
+    "text": "Je dois télécharger l’application.",
+    "source": "22598f30"
+  },
+  "a1-29-communication/support/7/explanation": {
+    "text": "L’impératif : [[Rufen Sie … zurück!]]",
+    "source": "8aece223"
+  },
+  "a1-29-communication/support/7/translation": {
+    "text": "Rappelez-moi, s’il vous plaît !",
+    "source": "1ae9608b"
+  },
+  "a1-29-communication/support/8/prompt": {
+    "text": "Complète : [[Lade das Foto ___!]] (télécharge)",
+    "source": "c90ca3e6"
+  },
+  "a1-29-communication/support/9/explanation": {
+    "text": "[[zurück]] = en retour, et [[rufen]] = appeler.",
+    "source": "2acc7a25"
+  },
+  "a1-29-communication/support/9/prompt": {
+    "text": "Que veut dire [[zurückrufen]] ?",
+    "source": "6f67fcc1"
+  },
+  "a1-29-communication/support/9/answer": {
+    "text": "rappeler",
+    "source": "d3a7a1c2"
+  },
+  "a1-29-communication/support/9/distractors/0": {
+    "text": "supprimer un message",
+    "source": "78ca2fd4"
+  },
+  "a1-29-communication/support/9/distractors/1": {
+    "text": "envoyer un message",
+    "source": "a6c6ff6e"
+  },
+  "a1-29-communication/support/10/explanation": {
+    "text": "Pour un homme : [[Lieber]], et pour une femme : [[Liebe]].",
+    "source": "0ca31c96"
+  },
+  "a1-29-communication/support/10/translation": {
+    "text": "Cher Tom,",
+    "source": "ec10aa83"
+  },
+  "a1-29-communication/support/11/explanation": {
+    "text": "La fin, entre amis : [[Viele Grüße]].",
+    "source": "fda77dc5"
+  },
+  "a1-29-communication/support/11/prompt": {
+    "text": "Comment termines-tu un message à un ami ?",
+    "source": "cbc768bf"
+  },
+  "a1-29-communication/support/12/explanation": {
+    "text": "Pour un homme : [[Sehr geehrter Herr …]]",
+    "source": "32e2f18d"
+  },
+  "a1-29-communication/support/12/translation": {
+    "text": "Cher Monsieur Klein, (officiel)",
+    "source": "737bfe52"
+  },
+  "a1-29-communication/support/13/explanation": {
+    "text": "La fin officielle : [[Mit freundlichen Grüßen]].",
+    "source": "d9ecd0c5"
+  },
+  "a1-29-communication/support/13/prompt": {
+    "text": "Comment termines-tu un message officiel ?",
+    "source": "a2ac1424"
+  },
+  "a1-29-communication/support/14/prompt": {
+    "text": "Complète : [[Sehr geehrte Damen und ___,]]",
+    "source": "328dfe9e"
+  },
+  "word/die Nachricht/meaning": {
+    "text": "le message",
+    "source": "160b6368"
+  },
+  "word/die Nachricht/exampleTranslation": {
+    "text": "Je t’écris un message.",
+    "source": "e81643b2"
+  },
+  "word/der Anruf/meaning": {
+    "text": "l’appel (téléphonique)",
+    "source": "6969df66"
+  },
+  "word/der Anruf/exampleTranslation": {
+    "text": "Merci pour ton appel.",
+    "source": "133259a5"
+  },
+  "word/das Internet/meaning": {
+    "text": "Internet",
+    "source": "ce4e590d"
+  },
+  "word/das Internet/exampleTranslation": {
+    "text": "Internet est lent aujourd’hui.",
+    "source": "656650e4"
+  },
+  "word/das Passwort/meaning": {
+    "text": "le mot de passe",
+    "source": "1742e50b"
+  },
+  "word/das Passwort/exampleTranslation": {
+    "text": "Quel est le mot de passe ?",
+    "source": "cdc1d68b"
+  },
+  "word/die Webseite/meaning": {
+    "text": "le site web",
+    "source": "7bdd726c"
+  },
+  "word/die Webseite/exampleTranslation": {
+    "text": "Les informations sont sur le site web.",
+    "source": "24642f44"
+  },
+  "word/der Laptop/meaning": {
+    "text": "l’ordinateur portable",
+    "source": "5655c5b6"
+  },
+  "word/der Laptop/exampleTranslation": {
+    "text": "Mon ordinateur portable est neuf.",
+    "source": "b09b2230"
+  },
+  "word/das Tablet/meaning": {
+    "text": "la tablette",
+    "source": "e7bc8272"
+  },
+  "word/das Tablet/exampleTranslation": {
+    "text": "L’enfant joue sur la tablette.",
+    "source": "dd937589"
+  },
+  "word/die App/meaning": {
+    "text": "l’application",
+    "source": "022d547a"
+  },
+  "word/die App/exampleTranslation": {
+    "text": "L’application est gratuite.",
+    "source": "9c8ef187"
+  },
+  "word/der Akku/meaning": {
+    "text": "la batterie",
+    "source": "98730746"
+  },
+  "word/der Akku/exampleTranslation": {
+    "text": "Ma batterie est vide.",
+    "source": "8b5779bd"
+  },
+  "word/das Ladegerät/meaning": {
+    "text": "le chargeur",
+    "source": "231afa78"
+  },
+  "word/das Ladegerät/exampleTranslation": {
+    "text": "Tu as un chargeur ?",
+    "source": "c6ae815f"
+  },
+  "word/herunterladen/meaning": {
+    "text": "télécharger",
+    "source": "70df88f2"
+  },
+  "word/herunterladen/exampleTranslation": {
+    "text": "Télécharge l’application !",
+    "source": "a60aac5d"
+  },
+  "word/senden/meaning": {
+    "text": "envoyer",
+    "source": "e302b011"
+  },
+  "word/senden/exampleTranslation": {
+    "text": "Je t’envoie la photo.",
+    "source": "49b51d78"
+  },
+  "word/erreichen/meaning": {
+    "text": "joindre (quelqu’un)",
+    "source": "44f7d5a1"
+  },
+  "word/erreichen/exampleTranslation": {
+    "text": "Je n’arrive pas à le joindre.",
+    "source": "2c0deddc"
+  },
+  "word/besetzt/meaning": {
+    "text": "occupé (la ligne)",
+    "source": "9578629f"
+  },
+  "word/besetzt/exampleTranslation": {
+    "text": "La ligne est occupée.",
+    "source": "0cbbdbe6"
+  },
+  "word/zurückrufen/meaning": {
+    "text": "rappeler",
+    "source": "d3a7a1c2"
+  },
+  "word/zurückrufen/exampleTranslation": {
+    "text": "Je te rappelle demain.",
+    "source": "a08d2bc5"
+  },
+  "word/laden/meaning": {
+    "text": "charger",
+    "source": "87896756"
+  },
+  "word/laden/exampleTranslation": {
+    "text": "Je dois charger mon téléphone.",
+    "source": "1099e8a1"
+  },
+  "word/löschen/meaning": {
+    "text": "supprimer, effacer",
+    "source": "1796760b"
+  },
+  "word/löschen/exampleTranslation": {
+    "text": "Supprime le message, s’il te plaît.",
+    "source": "89d43ad6"
+  },
+  "word/speichern/meaning": {
+    "text": "enregistrer (un fichier)",
+    "source": "a1d0369a"
+  },
+  "word/speichern/exampleTranslation": {
+    "text": "Enregistrez le fichier.",
+    "source": "b820ecc6"
+  },
+  "word/drucken/meaning": {
+    "text": "imprimer",
+    "source": "156ddb50"
+  },
+  "word/drucken/exampleTranslation": {
+    "text": "Tu peux imprimer le billet ?",
+    "source": "796654c3"
+  },
+  "word/online/meaning": {
+    "text": "en ligne",
+    "source": "9d351b8f"
+  },
+  "word/online/exampleTranslation": {
+    "text": "J’achète beaucoup en ligne.",
+    "source": "0e9c92d8"
+  },
+  "word/der Moment/meaning": {
+    "text": "l’instant, le moment",
+    "source": "436dae7c"
+  },
+  "word/der Moment/exampleTranslation": {
+    "text": "Un instant, s’il vous plaît.",
+    "source": "0c8bbb6c"
+  },
+  "word/Sehr geehrte Damen und Herren/meaning": {
+    "text": "Madame, Monsieur (début officiel)",
+    "source": "75ce3ff6"
+  },
+  "word/Sehr geehrte Damen und Herren/exampleTranslation": {
+    "text": "Madame, Monsieur, j’ai une question.",
+    "source": "777abecd"
+  },
+  "word/Mit freundlichen Grüßen/meaning": {
+    "text": "Cordialement (fin officielle)",
+    "source": "7d4520e6"
+  },
+  "word/Mit freundlichen Grüßen/exampleTranslation": {
+    "text": "Cordialement, Lina Haddad",
+    "source": "b4aa3366"
   }
 }
