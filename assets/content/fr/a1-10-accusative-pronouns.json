@@ -2,5 +2,453 @@
   "a1-10-accusative-pronouns/title": {
     "text": "Les pronoms à l’accusatif",
     "source": "1eedec5c"
+  },
+  "a1-10-accusative-pronouns/sections/0/title": {
+    "text": "Les pronoms à l’accusatif",
+    "source": "bc32ca86"
+  },
+  "a1-10-accusative-pronouns/sections/0/body": {
+    "text": "Quand le pronom est complément d’objet direct, il change de forme, comme en français : « je » → « me », « tu » → « te » :",
+    "source": "af0cb7f6"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/0/translation": {
+    "text": "me",
+    "source": "34c04aa4"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/1/translation": {
+    "text": "te",
+    "source": "62a5eef4"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/2/translation": {
+    "text": "le (masculin)",
+    "source": "5ea5e8a8"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/3/translation": {
+    "text": "la",
+    "source": "fab2bcd5"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/4/translation": {
+    "text": "le (neutre)",
+    "source": "2392645d"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/5/translation": {
+    "text": "nous",
+    "source": "79c488da"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/6/translation": {
+    "text": "vous (à plusieurs)",
+    "source": "8ee95116"
+  },
+  "a1-10-accusative-pronouns/sections/0/phrases/7/translation": {
+    "text": "les / vous (politesse)",
+    "source": "96588dd1"
+  },
+  "a1-10-accusative-pronouns/sections/1/title": {
+    "text": "ihn, sie et es : selon le genre du nom",
+    "source": "de9b04af"
+  },
+  "a1-10-accusative-pronouns/sections/1/body": {
+    "text": "Comme pour le sujet, on choisit le pronom selon l’article du nom. Seul le masculin change : [[er → ihn]].\n[[Der Kollege? Ich kenne ihn.]] · [[Die Party? Ich finde sie toll.]] · [[Das Geschenk? Ich mag es.]]",
+    "source": "99560fc1"
+  },
+  "a1-10-accusative-pronouns/sections/2/body": {
+    "text": "Après [[für]] (pour), on utilise toujours l’accusatif : [[für mich]], [[für dich]], [[für ihn]], [[für den Gast]].",
+    "source": "aac8aeaf"
+  },
+  "a1-10-accusative-pronouns/sections/2/phrases/0/translation": {
+    "text": "C’est pour toi.",
+    "source": "108c11b5"
+  },
+  "a1-10-accusative-pronouns/sections/2/phrases/1/translation": {
+    "text": "Je cuisine pour vous.",
+    "source": "6e785664"
+  },
+  "a1-10-accusative-pronouns/sections/2/phrases/2/translation": {
+    "text": "Le café est pour l’invité.",
+    "source": "732520a7"
+  },
+  "a1-10-accusative-pronouns/examples/0/translation": {
+    "text": "Appelle-moi, s’il te plaît !",
+    "source": "fbe584b4"
+  },
+  "a1-10-accusative-pronouns/examples/1/translation": {
+    "text": "Tu me manques.",
+    "source": "3bfb85f5"
+  },
+  "a1-10-accusative-pronouns/examples/2/translation": {
+    "text": "Tu connais monsieur Roth ? – Oui, je le connais.",
+    "source": "76d329e8"
+  },
+  "a1-10-accusative-pronouns/examples/3/translation": {
+    "text": "Nous vous invitons au mariage.",
+    "source": "ef8089f6"
+  },
+  "a1-10-accusative-pronouns/examples/4/translation": {
+    "text": "Tu viens nous voir ce week-end ?",
+    "source": "94ece110"
+  },
+  "a1-10-accusative-pronouns/examples/5/translation": {
+    "text": "Le cadeau est pour elle.",
+    "source": "3177c992"
+  },
+  "a1-10-accusative-pronouns/exercises/0/explanation": {
+    "text": "À l’accusatif, [[du]] devient [[dich]] : [[Ich liebe dich.]]",
+    "source": "95ad7141"
+  },
+  "a1-10-accusative-pronouns/exercises/0/translation": {
+    "text": "Je t’aime.",
+    "source": "54dcd681"
+  },
+  "a1-10-accusative-pronouns/exercises/1/explanation": {
+    "text": "[[der Kollege]] est masculin et ici c’est le COD : on dit [[ihn]] et pas [[er]].",
+    "source": "30fce5f8"
+  },
+  "a1-10-accusative-pronouns/exercises/1/translation": {
+    "text": "Le collègue est gentil. Je l’aime bien.",
+    "source": "40375aac"
+  },
+  "a1-10-accusative-pronouns/exercises/2/explanation": {
+    "text": "À l’accusatif, [[wir]] devient [[uns]].",
+    "source": "46651dcd"
+  },
+  "a1-10-accusative-pronouns/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-10-accusative-pronouns/exercises/3/explanation": {
+    "text": "Après [[für]], on utilise l’accusatif : [[für mich]].",
+    "source": "a60cafb5"
+  },
+  "a1-10-accusative-pronouns/exercises/3/translation": {
+    "text": "Les fleurs sont pour moi.",
+    "source": "a5c41fcc"
+  },
+  "a1-10-accusative-pronouns/exercises/4/explanation": {
+    "text": "[[euch]] est le COD, et la particule [[ein]] va à la fin de la phrase.",
+    "source": "b1cf061d"
+  },
+  "a1-10-accusative-pronouns/exercises/4/translation": {
+    "text": "Je vous invite à la fête.",
+    "source": "8a20cd5c"
+  },
+  "a1-10-accusative-pronouns/quiz/0/translation": {
+    "text": "Où es-tu ? Je ne te vois pas.",
+    "source": "1407e058"
+  },
+  "a1-10-accusative-pronouns/quiz/1/translation": {
+    "text": "Vous nous connaissez ? – Non, nous ne vous connaissons pas.",
+    "source": "ec4bb283"
+  },
+  "a1-10-accusative-pronouns/quiz/2/translation": {
+    "text": "L’invitation est belle. Je la trouve super.",
+    "source": "bc305fc1"
+  },
+  "a1-10-accusative-pronouns/quiz/3/prompt": {
+    "text": "Complète : [[Wo ist der Gast? Ich suche ___.]]",
+    "source": "8657e92d"
+  },
+  "a1-10-accusative-pronouns/quiz/4/translation": {
+    "text": "Le gâteau est pour les invités.",
+    "source": "b3b15111"
+  },
+  "a1-10-accusative-pronouns/support/0/explanation": {
+    "text": "[[ich]] à l’accusatif : [[mich]].",
+    "source": "131a335a"
+  },
+  "a1-10-accusative-pronouns/support/0/translation": {
+    "text": "Appelle-moi demain !",
+    "source": "2ae200da"
+  },
+  "a1-10-accusative-pronouns/support/1/explanation": {
+    "text": "[[ihr]] (vous à plusieurs) à l’accusatif : [[euch]].",
+    "source": "ec40f952"
+  },
+  "a1-10-accusative-pronouns/support/1/translation": {
+    "text": "Les enfants, vous me manquez !",
+    "source": "b4eeed1a"
+  },
+  "a1-10-accusative-pronouns/support/2/explanation": {
+    "text": "[[wir → uns]], et [[ihr → euch]].",
+    "source": "6d24a08e"
+  },
+  "a1-10-accusative-pronouns/support/2/prompt": {
+    "text": "Quel est l’accusatif du pronom [[wir]] ?",
+    "source": "42fa8a24"
+  },
+  "a1-10-accusative-pronouns/support/3/explanation": {
+    "text": "[[dich]] est le COD de [[kennenlernen]].",
+    "source": "2b448b77"
+  },
+  "a1-10-accusative-pronouns/support/3/translation": {
+    "text": "Je suis content de faire ta connaissance.",
+    "source": "767b12ad"
+  },
+  "a1-10-accusative-pronouns/support/4/explanation": {
+    "text": "[[Ich liebe dich.]] – [[du]] devient [[dich]].",
+    "source": "3c920b11"
+  },
+  "a1-10-accusative-pronouns/support/4/prompt": {
+    "text": "Écris : « je t’aime » ([[lieben]])",
+    "source": "8d9df85a"
+  },
+  "a1-10-accusative-pronouns/support/5/explanation": {
+    "text": "[[das Geschenk]] est neutre : le pronom est [[es]].",
+    "source": "416f1781"
+  },
+  "a1-10-accusative-pronouns/support/5/translation": {
+    "text": "Le cadeau est super. Je l’aime bien.",
+    "source": "b6683be3"
+  },
+  "a1-10-accusative-pronouns/support/6/explanation": {
+    "text": "C’est un homme et le COD : [[er → ihn]].",
+    "source": "8cae4fef"
+  },
+  "a1-10-accusative-pronouns/support/6/translation": {
+    "text": "Monsieur Weber ? Oui, je le connais.",
+    "source": "b4e0bd12"
+  },
+  "a1-10-accusative-pronouns/support/7/explanation": {
+    "text": "Le pluriel à l’accusatif : [[sie]].",
+    "source": "ae6fc6ff"
+  },
+  "a1-10-accusative-pronouns/support/7/translation": {
+    "text": "Mes invités arrivent à six heures. Je vais les chercher.",
+    "source": "b0b50793"
+  },
+  "a1-10-accusative-pronouns/support/8/explanation": {
+    "text": "[[der Rucksack]] est masculin et c’est le COD : [[ihn]].",
+    "source": "1c286315"
+  },
+  "a1-10-accusative-pronouns/support/8/prompt": {
+    "text": "Complète : [[Wo ist mein Rucksack? Ich finde ___ nicht.]]",
+    "source": "f794b179"
+  },
+  "a1-10-accusative-pronouns/support/9/explanation": {
+    "text": "Le féminin ne change pas : [[sie → sie]].",
+    "source": "bc33ac90"
+  },
+  "a1-10-accusative-pronouns/support/9/prompt": {
+    "text": "Écris le pronom : [[Die Kollegin ist nett. Ich mag ___.]]",
+    "source": "fb03a6b4"
+  },
+  "a1-10-accusative-pronouns/support/10/explanation": {
+    "text": "Après [[für]], on met l’accusatif, et le féminin ne change pas : [[für meine Freundin]].",
+    "source": "3a68d593"
+  },
+  "a1-10-accusative-pronouns/support/10/translation": {
+    "text": "J’achète des fleurs pour mon amie.",
+    "source": "b3c089ba"
+  },
+  "a1-10-accusative-pronouns/support/11/explanation": {
+    "text": "Après [[für]], [[der Gast]] devient [[den Gast]].",
+    "source": "ee97c313"
+  },
+  "a1-10-accusative-pronouns/support/11/translation": {
+    "text": "Le thé est pour l’invité.",
+    "source": "ea248de4"
+  },
+  "a1-10-accusative-pronouns/support/12/explanation": {
+    "text": "Après [[für]], l’accusatif : [[ihr → euch]].",
+    "source": "86e1c019"
+  },
+  "a1-10-accusative-pronouns/support/12/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-10-accusative-pronouns/support/13/explanation": {
+    "text": "[[für dich]] : après [[für]], le pronom est à l’accusatif.",
+    "source": "16e7f011"
+  },
+  "a1-10-accusative-pronouns/support/13/translation": {
+    "text": "Aujourd’hui, je cuisine pour toi.",
+    "source": "71ca0776"
+  },
+  "a1-10-accusative-pronouns/support/14/prompt": {
+    "text": "Complète : [[Das Buch ist für ___.]] (pour lui)",
+    "source": "7c12b655"
+  },
+  "word/der Kollege/meaning": {
+    "text": "le collègue",
+    "source": "9fbbcd47"
+  },
+  "word/der Kollege/exampleTranslation": {
+    "text": "Mon collègue s’appelle Jonas.",
+    "source": "7162e7af"
+  },
+  "word/die Kollegin/meaning": {
+    "text": "la collègue",
+    "source": "d04409ec"
+  },
+  "word/die Kollegin/exampleTranslation": {
+    "text": "Ma collègue vient de Pologne.",
+    "source": "b348ac1c"
+  },
+  "word/der Bekannte/meaning": {
+    "text": "la connaissance (une personne)",
+    "source": "9076938a"
+  },
+  "word/der Bekannte/exampleTranslation": {
+    "text": "C’est une connaissance à moi.",
+    "source": "a41cc596"
+  },
+  "word/der Gast/meaning": {
+    "text": "l’invité",
+    "source": "012a942a"
+  },
+  "word/der Gast/exampleTranslation": {
+    "text": "Ce soir, des invités viennent.",
+    "source": "28bb1048"
+  },
+  "word/der Partner/meaning": {
+    "text": "le partenaire, le compagnon",
+    "source": "c6fd0205"
+  },
+  "word/der Partner/exampleTranslation": {
+    "text": "Mon compagnon aime cuisiner.",
+    "source": "867dbd13"
+  },
+  "word/die Partnerin/meaning": {
+    "text": "la partenaire, la compagne",
+    "source": "6bdc8dca"
+  },
+  "word/die Partnerin/exampleTranslation": {
+    "text": "Sa compagne est médecin.",
+    "source": "37f3520a"
+  },
+  "word/die Hochzeit/meaning": {
+    "text": "le mariage",
+    "source": "11ea7510"
+  },
+  "word/die Hochzeit/exampleTranslation": {
+    "text": "Le mariage est en juin.",
+    "source": "18bf185c"
+  },
+  "word/die Party/meaning": {
+    "text": "la fête",
+    "source": "f17de3c6"
+  },
+  "word/die Party/exampleTranslation": {
+    "text": "Tu viens à la fête ?",
+    "source": "30763490"
+  },
+  "word/die Einladung/meaning": {
+    "text": "l’invitation",
+    "source": "76c73dad"
+  },
+  "word/die Einladung/exampleTranslation": {
+    "text": "Merci pour l’invitation !",
+    "source": "a11523c2"
+  },
+  "word/einladen/meaning": {
+    "text": "inviter",
+    "source": "1ff6bdb9"
+  },
+  "word/einladen/exampleTranslation": {
+    "text": "Je t’invite à manger.",
+    "source": "df21a9b8"
+  },
+  "word/kennen/meaning": {
+    "text": "connaître (une personne, un lieu)",
+    "source": "cced8e90"
+  },
+  "word/kennen/exampleTranslation": {
+    "text": "Tu connais mon frère ?",
+    "source": "c5800b55"
+  },
+  "word/kennenlernen/meaning": {
+    "text": "faire la connaissance de",
+    "source": "3a6421e4"
+  },
+  "word/kennenlernen/exampleTranslation": {
+    "text": "J’aimerais faire ta connaissance.",
+    "source": "00ca8611"
+  },
+  "word/lieben/meaning": {
+    "text": "aimer",
+    "source": "25366a03"
+  },
+  "word/lieben/exampleTranslation": {
+    "text": "Je t’aime.",
+    "source": "54dcd681"
+  },
+  "word/vermissen/meaning": {
+    "text": "manquer (à quelqu’un)",
+    "source": "6b980c36"
+  },
+  "word/vermissen/exampleTranslation": {
+    "text": "Ma famille me manque.",
+    "source": "827c7a6a"
+  },
+  "word/heiraten/meaning": {
+    "text": "se marier",
+    "source": "967edd81"
+  },
+  "word/heiraten/exampleTranslation": {
+    "text": "Ils se marient en été.",
+    "source": "2f4617d7"
+  },
+  "word/der Besuch/meaning": {
+    "text": "la visite",
+    "source": "e7fa53a5"
+  },
+  "word/der Besuch/exampleTranslation": {
+    "text": "Merci pour ta visite !",
+    "source": "2d9c8dc1"
+  },
+  "word/die Beziehung/meaning": {
+    "text": "la relation",
+    "source": "ba70586a"
+  },
+  "word/die Beziehung/exampleTranslation": {
+    "text": "Ils ont une bonne relation.",
+    "source": "a0da50c0"
+  },
+  "word/die Gruppe/meaning": {
+    "text": "le groupe",
+    "source": "e282ce84"
+  },
+  "word/die Gruppe/exampleTranslation": {
+    "text": "Nous apprenons en groupe.",
+    "source": "5a99baf2"
+  },
+  "word/allein/meaning": {
+    "text": "seul",
+    "source": "4cea71e2"
+  },
+  "word/allein/exampleTranslation": {
+    "text": "Il habite seul.",
+    "source": "85882b0f"
+  },
+  "word/zu zweit/meaning": {
+    "text": "à deux",
+    "source": "4b354dae"
+  },
+  "word/zu zweit/exampleTranslation": {
+    "text": "Nous voyageons à deux.",
+    "source": "4560b9b4"
+  },
+  "word/für/meaning": {
+    "text": "pour",
+    "source": "eaf75f2e"
+  },
+  "word/für/exampleTranslation": {
+    "text": "Le cadeau est pour toi.",
+    "source": "d3e95a4d"
+  },
+  "word/uns/meaning": {
+    "text": "nous (COD)",
+    "source": "aaa8233a"
+  },
+  "word/uns/exampleTranslation": {
+    "text": "Tu viens nous voir demain ?",
+    "source": "4018f4f3"
+  },
+  "word/euch/meaning": {
+    "text": "vous (COD, à plusieurs)",
+    "source": "17f4c10d"
+  },
+  "word/euch/exampleTranslation": {
+    "text": "Je vous invite.",
+    "source": "35b95d95"
   }
 }

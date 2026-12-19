@@ -2,5 +2,433 @@
   "a1-09-accusative/title": {
     "text": "L’accusatif : le complément d’objet direct",
     "source": "d36f1933"
+  },
+  "a1-09-accusative/sections/0/title": {
+    "text": "Qu’est-ce que le complément d’objet direct ?",
+    "source": "e2ffb22b"
+  },
+  "a1-09-accusative/sections/0/body": {
+    "text": "Le complément d’objet direct (COD), c’est la chose ou la personne qui subit l’action : [[Ich schicke einen Brief.]] (J’envoie quoi ? Une lettre.)\nOn demande [[Was?]] pour les choses et [[Wen?]] pour les personnes : [[Was schickst du?]] – [[Wen besuchst du?]]",
+    "source": "2942826d"
+  },
+  "a1-09-accusative/sections/1/title": {
+    "text": "Seul le masculin change",
+    "source": "194ac70d"
+  },
+  "a1-09-accusative/sections/1/body": {
+    "text": "À l’accusatif, seul le masculin change : [[der → den]], [[ein → einen]].\nLe féminin, le neutre et le pluriel restent identiques.",
+    "source": "2e61c347"
+  },
+  "a1-09-accusative/sections/1/phrases/0/translation": {
+    "text": "J’envoie la lettre.",
+    "source": "a9789a4a"
+  },
+  "a1-09-accusative/sections/1/phrases/1/translation": {
+    "text": "J’envoie une lettre.",
+    "source": "920a74c2"
+  },
+  "a1-09-accusative/sections/1/phrases/2/translation": {
+    "text": "pas de changement",
+    "source": "cbaa4230"
+  },
+  "a1-09-accusative/sections/1/phrases/3/translation": {
+    "text": "pas de changement",
+    "source": "cbaa4230"
+  },
+  "a1-09-accusative/sections/1/phrases/4/translation": {
+    "text": "pas de changement",
+    "source": "cbaa4230"
+  },
+  "a1-09-accusative/sections/2/title": {
+    "text": "Les verbes avec l’accusatif",
+    "source": "2c762ae9"
+  },
+  "a1-09-accusative/sections/2/body": {
+    "text": "La plupart des verbes avec un COD prennent l’accusatif, par exemple : [[haben, brauchen, suchen, finden, bekommen, bestellen, schicken, verlieren]].\nL’expression [[es gibt]] (il y a) prend aussi l’accusatif : [[Hier gibt es einen Briefkasten.]]",
+    "source": "fdbeaad2"
+  },
+  "a1-09-accusative/examples/0/translation": {
+    "text": "J’ai besoin d’une enveloppe.",
+    "source": "b21da5b2"
+  },
+  "a1-09-accusative/examples/1/translation": {
+    "text": "Il reçoit un colis.",
+    "source": "4b8b1366"
+  },
+  "a1-09-accusative/examples/2/translation": {
+    "text": "Nous cherchons la boîte aux lettres.",
+    "source": "62d473a6"
+  },
+  "a1-09-accusative/examples/3/translation": {
+    "text": "Tu as un timbre ?",
+    "source": "a9961667"
+  },
+  "a1-09-accusative/examples/4/translation": {
+    "text": "Est-ce qu’il y a une boîte aux lettres ici ?",
+    "source": "8236027e"
+  },
+  "a1-09-accusative/examples/5/translation": {
+    "text": "À qui rends-tu visite dimanche ?",
+    "source": "96dba971"
+  },
+  "a1-09-accusative/exercises/0/explanation": {
+    "text": "[[der Brief]] est masculin et c’est un COD : [[ein]] devient [[einen]].",
+    "source": "a9081958"
+  },
+  "a1-09-accusative/exercises/0/translation": {
+    "text": "J’écris une lettre.",
+    "source": "0101147f"
+  },
+  "a1-09-accusative/exercises/1/explanation": {
+    "text": "[[die Postkarte]] est féminin, et le féminin ne change pas : [[eine]].",
+    "source": "d5377f23"
+  },
+  "a1-09-accusative/exercises/1/translation": {
+    "text": "Il envoie une carte postale.",
+    "source": "d0de76f6"
+  },
+  "a1-09-accusative/exercises/2/explanation": {
+    "text": "[[der Briefkasten]] est le COD de [[suchen]] : l’article devient [[den]].",
+    "source": "4c3af6a8"
+  },
+  "a1-09-accusative/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-09-accusative/exercises/3/explanation": {
+    "text": "Pour une personne COD, on demande [[Wen]]. [[Wer]] s’utilise pour le sujet.",
+    "source": "b4994f73"
+  },
+  "a1-09-accusative/exercises/3/translation": {
+    "text": "À qui rends-tu visite aujourd’hui ? – À ma tante.",
+    "source": "cb944523"
+  },
+  "a1-09-accusative/exercises/4/translation": {
+    "text": "Ici, il y a une boîte aux lettres.",
+    "source": "41cb96d0"
+  },
+  "a1-09-accusative/quiz/0/translation": {
+    "text": "Nous commandons un ordinateur.",
+    "source": "4b25dc09"
+  },
+  "a1-09-accusative/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-09-accusative/quiz/2/translation": {
+    "text": "Elle reçoit un colis.",
+    "source": "620fd18b"
+  },
+  "a1-09-accusative/quiz/3/translation": {
+    "text": "Qui vois-tu ? – Le facteur.",
+    "source": "8009a32d"
+  },
+  "a1-09-accusative/quiz/4/translation": {
+    "text": "Est-ce qu’il y a une poste ici ?",
+    "source": "535755e7"
+  },
+  "a1-09-accusative/support/0/explanation": {
+    "text": "[[der Umschlag]] est masculin et c’est un COD : [[einen Umschlag]].",
+    "source": "38be8b6c"
+  },
+  "a1-09-accusative/support/0/translation": {
+    "text": "J’ai besoin d’une enveloppe.",
+    "source": "b21da5b2"
+  },
+  "a1-09-accusative/support/1/explanation": {
+    "text": "[[der Bus]] est masculin et c’est le COD de [[sehen]] : [[den Bus]].",
+    "source": "f16033c7"
+  },
+  "a1-09-accusative/support/1/translation": {
+    "text": "Tu vois le bus ?",
+    "source": "b9159956"
+  },
+  "a1-09-accusative/support/2/explanation": {
+    "text": "[[der Mann]] est le sujet (qui envoie ?), et [[den Brief]] est le COD (il envoie quoi ?).",
+    "source": "f4e93d75"
+  },
+  "a1-09-accusative/support/2/prompt": {
+    "text": "Quel mot est le complément d’objet direct ?",
+    "source": "f315acb6"
+  },
+  "a1-09-accusative/support/3/explanation": {
+    "text": "[[haben]] prend l’accusatif : [[einen Bruder]].",
+    "source": "bdb8ae8f"
+  },
+  "a1-09-accusative/support/3/translation": {
+    "text": "J’ai un frère.",
+    "source": "426c2124"
+  },
+  "a1-09-accusative/support/4/explanation": {
+    "text": "[[der Pullover]] est masculin et c’est un COD : [[einen Pullover]].",
+    "source": "02be65ee"
+  },
+  "a1-09-accusative/support/4/prompt": {
+    "text": "Complète : [[Er kauft ___ Pullover.]] (article indéfini)",
+    "source": "852aa6d1"
+  },
+  "a1-09-accusative/support/5/explanation": {
+    "text": "[[die Briefmarke]] est féminin, et le féminin ne change pas à l’accusatif.",
+    "source": "3d41799f"
+  },
+  "a1-09-accusative/support/5/translation": {
+    "text": "Je colle le timbre sur la lettre.",
+    "source": "9f53dcc1"
+  },
+  "a1-09-accusative/support/6/explanation": {
+    "text": "[[das Päckchen]] est neutre, et le neutre ne change pas à l’accusatif.",
+    "source": "707e6dd6"
+  },
+  "a1-09-accusative/support/6/translation": {
+    "text": "Nous envoyons le petit colis.",
+    "source": "dbccb271"
+  },
+  "a1-09-accusative/support/7/explanation": {
+    "text": "Le pluriel ne change pas à l’accusatif : [[die Briefe]].",
+    "source": "382cedac"
+  },
+  "a1-09-accusative/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-09-accusative/support/8/explanation": {
+    "text": "Seul le masculin change : [[Ich suche den Laden.]] [[die Post]] et [[das Hotel]] restent identiques.",
+    "source": "c17d56ae"
+  },
+  "a1-09-accusative/support/8/prompt": {
+    "text": "Quel nom change d’article quand il devient COD ?",
+    "source": "516740de"
+  },
+  "a1-09-accusative/support/9/explanation": {
+    "text": "[[die Briefmarke]] est féminin : on garde [[eine]].",
+    "source": "f3021393"
+  },
+  "a1-09-accusative/support/9/translation": {
+    "text": "Tu as un timbre ?",
+    "source": "a9961667"
+  },
+  "a1-09-accusative/support/10/explanation": {
+    "text": "Pour une chose, on demande [[Was]].",
+    "source": "89655821"
+  },
+  "a1-09-accusative/support/10/translation": {
+    "text": "Qu’est-ce que tu commandes ? – Une pizza.",
+    "source": "b5c4417d"
+  },
+  "a1-09-accusative/support/11/explanation": {
+    "text": "Ici, le facteur est le sujet (c’est lui qui vient) : on demande donc [[Wer]], et pas [[Wen]].",
+    "source": "774d6b54"
+  },
+  "a1-09-accusative/support/11/translation": {
+    "text": "Qui vient aujourd’hui ? – Le facteur.",
+    "source": "8c5457d5"
+  },
+  "a1-09-accusative/support/12/explanation": {
+    "text": "Le père est une personne et le COD : on demande [[Wen]].",
+    "source": "d7fdd002"
+  },
+  "a1-09-accusative/support/12/prompt": {
+    "text": "Quelle question correspond à la réponse : [[Ich rufe meinen Vater an.]]",
+    "source": "3a9506eb"
+  },
+  "a1-09-accusative/support/13/explanation": {
+    "text": "[[Wen]] pour la personne COD, puis le verbe [[triffst]].",
+    "source": "e6f30522"
+  },
+  "a1-09-accusative/support/13/translation": {
+    "text": "Qui rencontres-tu aujourd’hui ?",
+    "source": "9fb3c4c9"
+  },
+  "a1-09-accusative/support/14/explanation": {
+    "text": "La personne aimée est le COD : on dit [[Wen liebst du?]]",
+    "source": "c1190ef3"
+  },
+  "a1-09-accusative/support/14/prompt": {
+    "text": "Écris le mot interrogatif : [[___ liebst du?]] (Qui aimes-tu ?)",
+    "source": "148dcce0"
+  },
+  "word/der Brief/meaning": {
+    "text": "la lettre",
+    "source": "160b6368"
+  },
+  "word/der Brief/exampleTranslation": {
+    "text": "J’écris une lettre.",
+    "source": "0101147f"
+  },
+  "word/die Briefmarke/meaning": {
+    "text": "le timbre",
+    "source": "219f9d10"
+  },
+  "word/die Briefmarke/exampleTranslation": {
+    "text": "J’ai besoin d’un timbre.",
+    "source": "17e4d38d"
+  },
+  "word/das Paket/meaning": {
+    "text": "le colis",
+    "source": "0da3b752"
+  },
+  "word/das Paket/exampleTranslation": {
+    "text": "Le colis est lourd.",
+    "source": "70732794"
+  },
+  "word/der Umschlag/meaning": {
+    "text": "l’enveloppe",
+    "source": "54b7ece8"
+  },
+  "word/der Umschlag/exampleTranslation": {
+    "text": "La lettre est dans l’enveloppe.",
+    "source": "59888778"
+  },
+  "word/die Post/meaning": {
+    "text": "la poste",
+    "source": "7f05e70c"
+  },
+  "word/die Post/exampleTranslation": {
+    "text": "La poste est ouverte jusqu’à dix-huit heures.",
+    "source": "05b57329"
+  },
+  "word/der Briefkasten/meaning": {
+    "text": "la boîte aux lettres",
+    "source": "b75fcc7b"
+  },
+  "word/der Briefkasten/exampleTranslation": {
+    "text": "La boîte aux lettres est au coin de la rue.",
+    "source": "28baf498"
+  },
+  "word/die Postkarte/meaning": {
+    "text": "la carte postale",
+    "source": "626be4fa"
+  },
+  "word/die Postkarte/exampleTranslation": {
+    "text": "Nous envoyons une carte postale de Vienne.",
+    "source": "65c74c03"
+  },
+  "word/das Päckchen/meaning": {
+    "text": "le petit colis",
+    "source": "dd7328a3"
+  },
+  "word/das Päckchen/exampleTranslation": {
+    "text": "Le petit colis arrive demain.",
+    "source": "7212f5b8"
+  },
+  "word/der Absender/meaning": {
+    "text": "l’expéditeur",
+    "source": "29900add"
+  },
+  "word/der Absender/exampleTranslation": {
+    "text": "L’expéditeur est indiqué en haut à gauche.",
+    "source": "95f75f63"
+  },
+  "word/der Empfänger/meaning": {
+    "text": "le destinataire",
+    "source": "983a160e"
+  },
+  "word/der Empfänger/exampleTranslation": {
+    "text": "Qui est le destinataire ?",
+    "source": "63dd1413"
+  },
+  "word/die Postleitzahl/meaning": {
+    "text": "le code postal",
+    "source": "e8c6bad4"
+  },
+  "word/die Postleitzahl/exampleTranslation": {
+    "text": "Quel est le code postal ?",
+    "source": "ce3b3f60"
+  },
+  "word/die Hausnummer/meaning": {
+    "text": "le numéro de rue",
+    "source": "4ce497ec"
+  },
+  "word/die Hausnummer/exampleTranslation": {
+    "text": "Le numéro est le douze.",
+    "source": "6478adf8"
+  },
+  "word/bekommen/meaning": {
+    "text": "recevoir",
+    "source": "4be2a7c5"
+  },
+  "word/bekommen/exampleTranslation": {
+    "text": "Je reçois une lettre.",
+    "source": "085272ad"
+  },
+  "word/bestellen/meaning": {
+    "text": "commander",
+    "source": "09469a8e"
+  },
+  "word/bestellen/exampleTranslation": {
+    "text": "Il commande une table en ligne.",
+    "source": "6ac1f94d"
+  },
+  "word/schicken/meaning": {
+    "text": "envoyer",
+    "source": "e302b011"
+  },
+  "word/schicken/exampleTranslation": {
+    "text": "Nous envoyons un colis en Tunisie.",
+    "source": "afe0c366"
+  },
+  "word/verlieren/meaning": {
+    "text": "perdre",
+    "source": "f5305f43"
+  },
+  "word/verlieren/exampleTranslation": {
+    "text": "Je perds souvent ma clé.",
+    "source": "4c3cb55a"
+  },
+  "word/abgeben/meaning": {
+    "text": "déposer, remettre",
+    "source": "0f04c65a"
+  },
+  "word/abgeben/exampleTranslation": {
+    "text": "Je dépose le colis à la poste.",
+    "source": "bb90ce09"
+  },
+  "word/liefern/meaning": {
+    "text": "livrer",
+    "source": "bcb2e3d7"
+  },
+  "word/liefern/exampleTranslation": {
+    "text": "L’entreprise livre demain.",
+    "source": "58a0ed74"
+  },
+  "word/kleben/meaning": {
+    "text": "coller",
+    "source": "7788c153"
+  },
+  "word/kleben/exampleTranslation": {
+    "text": "Je colle le timbre sur la lettre.",
+    "source": "9f53dcc1"
+  },
+  "word/wiegen/meaning": {
+    "text": "peser",
+    "source": "c41f41db"
+  },
+  "word/wiegen/exampleTranslation": {
+    "text": "Le colis pèse deux kilos.",
+    "source": "9e4283d9"
+  },
+  "word/es gibt/meaning": {
+    "text": "il y a",
+    "source": "85664d76"
+  },
+  "word/es gibt/exampleTranslation": {
+    "text": "Ici, il y a une boîte aux lettres.",
+    "source": "41cb96d0"
+  },
+  "word/wen/meaning": {
+    "text": "qui (COD)",
+    "source": "77bab1ca"
+  },
+  "word/wen/exampleTranslation": {
+    "text": "À qui rends-tu visite ?",
+    "source": "95f02f66"
+  },
+  "word/das Ding/meaning": {
+    "text": "la chose, le truc",
+    "source": "6f401999"
+  },
+  "word/das Ding/exampleTranslation": {
+    "text": "C’est quoi, ce truc ?",
+    "source": "5ba6a01c"
   }
 }
