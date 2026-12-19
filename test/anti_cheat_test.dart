@@ -1,5 +1,6 @@
 import 'dart:math';
 
+import 'package:deutsch_master/data/exams/a0_level_exam.dart';
 import 'package:deutsch_master/data/exams/goethe_a1_01.dart';
 import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
 import 'package:deutsch_master/models/exam.dart';
@@ -247,7 +248,104 @@ void main() {
     expect(q2.toSet(), questionKeys.toSet());
     expect(o1.toSet(), optionKeys.toSet());
     expect(o2.toSet(), optionKeys.toSet());
-    expect(q1.join() != q2.join() || o1.join() != o2.join(), isTrue);
+    // الزوز يتبدّلو: الأسئلة والخيارات.
+    expect(q1, isNot(q2));
+    expect(o1, isNot(o2));
+  });
+
+  testWidgets('الامتحان الشامل: الأسئلة والخيارات يتبدّلو في الأقسام الثلاثة، '
+      'وكذلك مع «أعد الامتحان»', (tester) async {
+    /// الأسئلة المعروضة بالترتيب، وكل واحد بخياراتو كيف يظهرو.
+    List<ExamQuestionView> shown() => tester
+        .widgetList<ExamQuestionView>(find.byType(ExamQuestionView))
+        .toList();
+    List<String> ids() => [for (final v in shown()) v.question.id];
+    List<String> options() => [
+      for (final q in [
+        for (final v in shown())
+          if (v.question case final ChoiceQuestion q) q,
+      ]..sort((a, b) => a.id.compareTo(b.id)))
+        visibleOrder(tester, [
+          for (var i = 0; i < q.options.length; i++) '${q.id}-$i',
+        ]).join(' '),
+    ];
+
+    /// أسئلة كل جزء في القسم، بالترتيب الأصلي.
+    List<List<String>> parts(ExamSection s) => [
+      ...switch (s) {
+        GrammarSection(:final parts) => [
+          for (final p in parts) [for (final q in p.questions) q.id],
+        ],
+        ReadingSection(:final parts) => [
+          for (final p in parts) [for (final q in p.questions) q.id],
+        ],
+        ListeningSection(:final parts) => [
+          for (final p in parts) [for (final i in p.items) i.question.id],
+        ],
+        _ => const <List<String>>[],
+      },
+    ];
+
+    var created = 0;
+    ExamScreen.createRandom = () => Random(++created);
+
+    Future<List<(List<String>, List<String>)>> attempt() async {
+      final orders = <(List<String>, List<String>)>[];
+      await tapVisible(tester, find.text('ابدأ الامتحان'));
+      for (final s in a0LevelExam.sections) {
+        await tapVisible(tester, find.text('ابدأ القسم'));
+        final order = ids();
+        final opts = options();
+        // نفس الأسئلة، وكل جزء يقعد مع بعضو تحت عنوانو ونصوصو.
+        var at = 0;
+        for (final part in parts(s)) {
+          expect(
+            order.sublist(at, at + part.length).toSet(),
+            part.toSet(),
+            reason: s.kind.name,
+          );
+          at += part.length;
+        }
+        expect(order, hasLength(at));
+        // الترتيب يقعد ثابت وسط المحاولة، بعد ما يجاوب.
+        final first = shown().first.question;
+        await tapVisible(
+          tester,
+          find.byKey(
+            ValueKey(
+              first is ChoiceQuestion ? '${first.id}-0' : '${first.id}-true',
+            ),
+          ),
+        );
+        expect(ids(), order);
+        expect(options(), opts);
+        orders.add((order, opts));
+        await tapVisible(tester, find.text('إنهاء القسم'));
+        await tapVisible(tester, find.text('إنهاء القسم').last);
+      }
+      return orders;
+    }
+
+    final progress = await pumpApp(tester);
+    await progress.completeAllLessons('A0');
+    await tester.tap(find.text('تعلّم').last);
+    await tester.pumpAndSettle();
+    final row = find.byKey(const ValueKey('level-exam-A0-1'));
+    await scrollTo(tester, row);
+    await tapVisible(tester, row);
+
+    final first = await attempt();
+    await tapVisible(tester, find.text('أعد الامتحان'));
+    final second = await attempt();
+    expect(created, 2, reason: 'ترتيب جديد مرّة في كل محاولة');
+
+    for (final (i, s) in a0LevelExam.sections.indexed) {
+      final original = [for (final p in parts(s)) ...p];
+      expect(first[i].$1, isNot(original), reason: s.kind.name);
+      expect(first[i].$1, isNot(second[i].$1), reason: s.kind.name);
+      expect(first[i].$2, isNotEmpty, reason: s.kind.name);
+      expect(first[i].$2, isNot(second[i].$2), reason: s.kind.name);
+    }
   });
 
   testWidgets('الجواب الصحيح يتحسب صحيح مهما كانت بلاصتو (a/b/c)', (
