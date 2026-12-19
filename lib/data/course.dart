@@ -115,6 +115,11 @@ import 'lessons/a2_authorities.dart';
 import 'lessons/a2_family_celebrations.dart';
 import 'lessons/a2_customs.dart';
 import 'lessons/a2_future.dart';
+import 'lessons/b1_past_irregular.dart';
+import 'lessons/b1_past_mixed.dart';
+import 'lessons/b1_past_perfect.dart';
+import 'lessons/b1_past_regular.dart';
+import 'lessons/b1_time_clauses.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -306,6 +311,14 @@ abstract final class Course {
       title: 'متوسط',
       description: 'العمل، السفر، والتعبير عن رأيك',
       targetWeeks: 12,
+      // الوحدة 1 برك (docs/b1_syllabus.md): البقية بعد المراجعة.
+      lessons: [
+        b1PastRegular,
+        b1PastIrregular,
+        b1PastMixed,
+        b1PastPerfect,
+        b1TimeClauses,
+      ],
     ),
     LevelDefinition(
       code: 'B2',

@@ -45,7 +45,7 @@ void main() {
 
   test('لا كلمة تتكرّر، ولا كلمة من A0–A2', () {
     final known = {
-      for (final level in Course.levels)
+      for (final level in Course.levels.take(3)) // A0–A2
         for (final l in level.lessons)
           for (final w in l.words) _base(w.german),
     };
@@ -64,5 +64,20 @@ void main() {
       }
     }
     expect(seen.length, greaterThanOrEqualTo(800));
+  });
+
+  test('الدروس المكتوبة فيها كلمات البرنامج بالأداة والجمع وبالترتيب', () {
+    final written = Course.levels[3].lessons;
+    for (var i = 0; i < written.length; i++) {
+      expect(written[i].id, ids[i]);
+      expect(
+        [
+          for (final w in written[i].words)
+            w.hasPlural ? '${w.display} / ${w.pluralDisplay}' : w.display,
+        ],
+        lessons[i + 1],
+        reason: ids[i],
+      );
+    }
   });
 }

@@ -59,7 +59,7 @@ Future<void> forEachScreenful(WidgetTester tester, VoidCallback check) async {
       .byWidgetPredicate((w) => w is Scrollable && w.axis == Axis.vertical)
       .hitTestable()
       .first;
-  for (var i = 0; i < 40; i++) {
+  for (var i = 0; i < 120; i++) {
     check();
     final position = tester.state<ScrollableState>(list).position;
     if (position.pixels >= position.maxScrollExtent) {
