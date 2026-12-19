@@ -2,5 +2,449 @@
   "a1-08-nominative/title": {
     "text": "Le nominatif et l’adjectif après sein",
     "source": "62a5fe86"
+  },
+  "a1-08-nominative/sections/0/title": {
+    "text": "Le sujet : le nominatif",
+    "source": "989a73bd"
+  },
+  "a1-08-nominative/sections/0/body": {
+    "text": "Le sujet, c’est la personne qui fait l’action ou la chose dont on parle. Pour le trouver, on demande [[Wer?]] pour les personnes et [[Was?]] pour les choses :\n[[Der Mantel ist warm.]] → [[Was ist warm?]] – [[Der Mantel.]]\nAu nominatif, l’article reste comme tu l’as appris : [[der, die, das]] et [[ein, eine]].\nAprès [[sein]], le nom est aussi au nominatif : [[Das ist ein Mantel.]]",
+    "source": "57de2086"
+  },
+  "a1-08-nominative/sections/1/title": {
+    "text": "Le pronom suit le genre du nom",
+    "source": "1e76fea1"
+  },
+  "a1-08-nominative/sections/1/body": {
+    "text": "Quand on remplace un nom par un pronom, on choisit le pronom d’après l’article allemand, pas d’après le sens :\n[[der Mantel → er]], [[die Hose → sie]], [[das Hemd → es]], et au pluriel [[die Schuhe → sie]].\nPour un ordinateur, on dit donc [[er]] (car c’est [[der Computer]]).",
+    "source": "230f31fc"
+  },
+  "a1-08-nominative/sections/1/phrases/0/translation": {
+    "text": "La table est neuve. Elle est belle.",
+    "source": "07a1a0ce"
+  },
+  "a1-08-nominative/sections/1/phrases/1/translation": {
+    "text": "La lampe est vieille. Elle est cassée.",
+    "source": "12c01ec4"
+  },
+  "a1-08-nominative/sections/1/phrases/2/translation": {
+    "text": "La chemise est chère. Elle est moderne.",
+    "source": "bf83d78a"
+  },
+  "a1-08-nominative/sections/1/phrases/3/translation": {
+    "text": "Les chaussures sont neuves. Elles sont confortables.",
+    "source": "f07b3a4c"
+  },
+  "a1-08-nominative/sections/2/title": {
+    "text": "Après sein, l’adjectif ne change pas",
+    "source": "185cd5da"
+  },
+  "a1-08-nominative/sections/2/body": {
+    "text": "Après [[sein]], l’adjectif ne prend aucune terminaison, quel que soit le genre ou le nombre : [[Der Rock ist kurz. Die Hose ist kurz. Die Schuhe sind kurz.]] C’est plus simple qu’en français !",
+    "source": "1ecad827"
+  },
+  "a1-08-nominative/sections/3/title": {
+    "text": "zu + adjectif : « trop »",
+    "source": "e1228b2b"
+  },
+  "a1-08-nominative/sections/3/body": {
+    "text": "[[zu]] devant un adjectif veut dire « trop ». Souvent, c’est une critique : [[Die Hose ist zu eng.]] = Le pantalon est trop serré (il ne me va pas).\n[[sehr]] veut dire « très », sans critique : [[Die Hose ist sehr schön.]]",
+    "source": "b887773e"
+  },
+  "a1-08-nominative/examples/0/translation": {
+    "text": "Qui est-ce ? – C’est mon collègue.",
+    "source": "3f71a8dd"
+  },
+  "a1-08-nominative/examples/1/translation": {
+    "text": "La valise est lourde.",
+    "source": "8fb1d7c4"
+  },
+  "a1-08-nominative/examples/2/translation": {
+    "text": "Comment est la chambre ? – Elle est propre.",
+    "source": "e1d57cde"
+  },
+  "a1-08-nominative/examples/3/translation": {
+    "text": "La veste est trop chère.",
+    "source": "45b21d0e"
+  },
+  "a1-08-nominative/examples/4/translation": {
+    "text": "L’ordinateur est vieux, mais il est rapide.",
+    "source": "ac577cc0"
+  },
+  "a1-08-nominative/examples/5/translation": {
+    "text": "Les bouteilles sont vides.",
+    "source": "21475ec4"
+  },
+  "a1-08-nominative/exercises/0/explanation": {
+    "text": "[[der Schrank]] est masculin en allemand : son pronom est [[er]], même si « armoire » est féminin en français.",
+    "source": "826e805e"
+  },
+  "a1-08-nominative/exercises/0/translation": {
+    "text": "L’armoire est vieille. Elle est cassée.",
+    "source": "6d565fbd"
+  },
+  "a1-08-nominative/exercises/1/explanation": {
+    "text": "Après [[sein]], l’adjectif ne prend pas de terminaison : [[ist teuer]].",
+    "source": "2bb57474"
+  },
+  "a1-08-nominative/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-08-nominative/exercises/2/explanation": {
+    "text": "[[das Buch]] est neutre : son pronom est [[es]].",
+    "source": "a516a8a1"
+  },
+  "a1-08-nominative/exercises/2/translation": {
+    "text": "Le livre est nouveau. Il est intéressant.",
+    "source": "f5ee34de"
+  },
+  "a1-08-nominative/exercises/3/explanation": {
+    "text": "[[zu klein]] = trop petit (critique). [[sehr klein]] = simplement très petit.",
+    "source": "cf0cba87"
+  },
+  "a1-08-nominative/exercises/3/prompt": {
+    "text": "Les chaussures ne te vont pas : elles sont petites. Que dis-tu ?",
+    "source": "3c530118"
+  },
+  "a1-08-nominative/exercises/4/explanation": {
+    "text": "Si le sujet est une chose, on demande [[Was?]] : [[Was ist kaputt?]]",
+    "source": "eca663ba"
+  },
+  "a1-08-nominative/exercises/4/translation": {
+    "text": "Qu’est-ce qui est cassé ? – La lampe.",
+    "source": "2a173274"
+  },
+  "a1-08-nominative/quiz/0/translation": {
+    "text": "Le sac est beau. Il est pratique.",
+    "source": "3963c4e3"
+  },
+  "a1-08-nominative/quiz/1/translation": {
+    "text": "Le téléviseur est neuf. Il est moderne.",
+    "source": "1a47fd16"
+  },
+  "a1-08-nominative/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-08-nominative/quiz/3/prompt": {
+    "text": "Le manteau est plus grand que ta taille. Que dis-tu ?",
+    "source": "d59cc7bb"
+  },
+  "a1-08-nominative/quiz/4/translation": {
+    "text": "La chemise est très confortable.",
+    "source": "683dbbaf"
+  },
+  "a1-08-nominative/support/0/explanation": {
+    "text": "[[das Sofa]] est neutre : son pronom est [[es]].",
+    "source": "b4147ff4"
+  },
+  "a1-08-nominative/support/0/translation": {
+    "text": "Le canapé est vieux. Il est confortable.",
+    "source": "58adc482"
+  },
+  "a1-08-nominative/support/1/explanation": {
+    "text": "Au pluriel, le pronom est [[sie]], et le verbe [[sind]].",
+    "source": "b618ff50"
+  },
+  "a1-08-nominative/support/1/translation": {
+    "text": "Les bottes sont neuves. Elles sont noires.",
+    "source": "a0c77fb2"
+  },
+  "a1-08-nominative/support/2/explanation": {
+    "text": "[[der]] → [[er]], [[die]] → [[sie]] et [[das]] → [[es]].",
+    "source": "eb05763c"
+  },
+  "a1-08-nominative/support/2/prompt": {
+    "text": "Quel pronom remplace [[der Rucksack]] ?",
+    "source": "bb70345c"
+  },
+  "a1-08-nominative/support/3/explanation": {
+    "text": "[[die Uhr]] est féminin : son pronom est [[sie]].",
+    "source": "ec1ac13f"
+  },
+  "a1-08-nominative/support/3/prompt": {
+    "text": "Quel pronom remplace [[die Uhr]] ?",
+    "source": "1ea5df9d"
+  },
+  "a1-08-nominative/support/4/prompt": {
+    "text": "Écris le pronom : [[Das Radio ist laut. ___ ist neu.]]",
+    "source": "2498c5c2"
+  },
+  "a1-08-nominative/support/5/explanation": {
+    "text": "Après [[ist]], l’adjectif reste sans terminaison : [[breit]].",
+    "source": "fc4629f9"
+  },
+  "a1-08-nominative/support/5/translation": {
+    "text": "La rue est large.",
+    "source": "2e9bc775"
+  },
+  "a1-08-nominative/support/6/explanation": {
+    "text": "Après [[sein]], l’adjectif n’a pas de terminaison, et le verbe [[ist]] est en deuxième position.",
+    "source": "4c4a94d4"
+  },
+  "a1-08-nominative/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-08-nominative/support/7/explanation": {
+    "text": "Le sujet, puis [[ist]], puis l’adjectif sans terminaison.",
+    "source": "a8d72530"
+  },
+  "a1-08-nominative/support/7/translation": {
+    "text": "La bouteille est vide.",
+    "source": "e1988780"
+  },
+  "a1-08-nominative/support/8/explanation": {
+    "text": "Même au pluriel, l’adjectif ne change pas après [[sind]].",
+    "source": "2948b97c"
+  },
+  "a1-08-nominative/support/8/translation": {
+    "text": "Les films sont ennuyeux.",
+    "source": "ea7be30a"
+  },
+  "a1-08-nominative/support/9/explanation": {
+    "text": "[[sauber]] = propre. Après [[ist]], pas de terminaison.",
+    "source": "82007535"
+  },
+  "a1-08-nominative/support/9/prompt": {
+    "text": "Écris l’adjectif « propre » : [[Das Bad ist ___.]]",
+    "source": "46658c22"
+  },
+  "a1-08-nominative/support/10/explanation": {
+    "text": "[[zu]] + adjectif = trop.",
+    "source": "938dbb34"
+  },
+  "a1-08-nominative/support/10/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-08-nominative/support/10/answer": {
+    "text": "Le café est trop chaud.",
+    "source": "feea81b4"
+  },
+  "a1-08-nominative/support/10/distractors/0": {
+    "text": "Le café est un peu chaud.",
+    "source": "83c4327b"
+  },
+  "a1-08-nominative/support/10/distractors/1": {
+    "text": "Le café n’est pas chaud.",
+    "source": "0fd304fd"
+  },
+  "a1-08-nominative/support/11/explanation": {
+    "text": "La raison, c’est que le prix est trop élevé : on dit [[zu teuer]].",
+    "source": "f7b8a4c3"
+  },
+  "a1-08-nominative/support/11/translation": {
+    "text": "Je n’achète pas le pantalon. Il est trop cher.",
+    "source": "6d3adc83"
+  },
+  "a1-08-nominative/support/12/explanation": {
+    "text": "Ici, c’est un compliment, pas une critique : on utilise [[sehr]] (très), et pas [[zu]].",
+    "source": "f4f920ac"
+  },
+  "a1-08-nominative/support/12/translation": {
+    "text": "La robe est très belle ! Je la prends.",
+    "source": "f03ca578"
+  },
+  "a1-08-nominative/support/13/explanation": {
+    "text": "[[zu]] se place juste devant l’adjectif : [[zu kurz]].",
+    "source": "03d2955e"
+  },
+  "a1-08-nominative/support/13/translation": {
+    "text": "La jupe est trop courte.",
+    "source": "964447e0"
+  },
+  "a1-08-nominative/support/14/explanation": {
+    "text": "[[zu dünn]] = trop fin : elle ne tient pas chaud.",
+    "source": "89f6f7d6"
+  },
+  "a1-08-nominative/support/14/prompt": {
+    "text": "La veste ne te tient pas chaud. Que dis-tu ?",
+    "source": "7389e8b7"
+  },
+  "word/teuer/meaning": {
+    "text": "cher",
+    "source": "ba7158a9"
+  },
+  "word/teuer/exampleTranslation": {
+    "text": "La montre est très chère.",
+    "source": "f3ed8fb7"
+  },
+  "word/billig/meaning": {
+    "text": "bon marché",
+    "source": "dd77bafc"
+  },
+  "word/billig/exampleTranslation": {
+    "text": "Le tee-shirt est bon marché.",
+    "source": "29ddce6d"
+  },
+  "word/hässlich/meaning": {
+    "text": "laid",
+    "source": "fddf2e42"
+  },
+  "word/hässlich/exampleTranslation": {
+    "text": "La couleur est laide.",
+    "source": "0cadc175"
+  },
+  "word/praktisch/meaning": {
+    "text": "pratique",
+    "source": "04596b6c"
+  },
+  "word/praktisch/exampleTranslation": {
+    "text": "Le sac à dos est pratique.",
+    "source": "62fd82b8"
+  },
+  "word/modern/meaning": {
+    "text": "moderne",
+    "source": "45184749"
+  },
+  "word/modern/exampleTranslation": {
+    "text": "La cuisine est moderne.",
+    "source": "40a8335e"
+  },
+  "word/kaputt/meaning": {
+    "text": "cassé, en panne",
+    "source": "8b8d0104"
+  },
+  "word/kaputt/exampleTranslation": {
+    "text": "Mon téléphone est cassé.",
+    "source": "bf98c1a0"
+  },
+  "word/bequem/meaning": {
+    "text": "confortable",
+    "source": "39469fd4"
+  },
+  "word/bequem/exampleTranslation": {
+    "text": "Les chaussures sont confortables.",
+    "source": "10936801"
+  },
+  "word/eng/meaning": {
+    "text": "étroit, serré",
+    "source": "b0386561"
+  },
+  "word/eng/exampleTranslation": {
+    "text": "Le pantalon est trop serré.",
+    "source": "0b36137c"
+  },
+  "word/kurz/meaning": {
+    "text": "court",
+    "source": "fa136991"
+  },
+  "word/kurz/exampleTranslation": {
+    "text": "La jupe est courte.",
+    "source": "14ac7e34"
+  },
+  "word/breit/meaning": {
+    "text": "large",
+    "source": "386bb840"
+  },
+  "word/breit/exampleTranslation": {
+    "text": "La rue est large.",
+    "source": "2e9bc775"
+  },
+  "word/schwer/meaning": {
+    "text": "lourd / difficile",
+    "source": "da2a329c"
+  },
+  "word/schwer/exampleTranslation": {
+    "text": "La valise est lourde.",
+    "source": "8fb1d7c4"
+  },
+  "word/leicht/meaning": {
+    "text": "léger / facile",
+    "source": "14cd064f"
+  },
+  "word/leicht/exampleTranslation": {
+    "text": "La question est facile.",
+    "source": "80e6a63a"
+  },
+  "word/hoch/meaning": {
+    "text": "haut",
+    "source": "3cc7ab87"
+  },
+  "word/hoch/exampleTranslation": {
+    "text": "La montagne est haute.",
+    "source": "3f2bcf5c"
+  },
+  "word/dick/meaning": {
+    "text": "épais / gros",
+    "source": "23222b0f"
+  },
+  "word/dick/exampleTranslation": {
+    "text": "Le livre est très épais.",
+    "source": "a22137d4"
+  },
+  "word/dünn/meaning": {
+    "text": "fin / mince",
+    "source": "37eaa48d"
+  },
+  "word/dünn/exampleTranslation": {
+    "text": "La veste est trop fine.",
+    "source": "e2e39edb"
+  },
+  "word/sauber/meaning": {
+    "text": "propre",
+    "source": "89ec16bf"
+  },
+  "word/sauber/exampleTranslation": {
+    "text": "La chambre est propre.",
+    "source": "59ed3878"
+  },
+  "word/schmutzig/meaning": {
+    "text": "sale",
+    "source": "3bc0c444"
+  },
+  "word/schmutzig/exampleTranslation": {
+    "text": "Les chaussures sont sales.",
+    "source": "0cb8f1f9"
+  },
+  "word/voll/meaning": {
+    "text": "plein",
+    "source": "cc4089ac"
+  },
+  "word/voll/exampleTranslation": {
+    "text": "Le bus est plein.",
+    "source": "e8adf1d3"
+  },
+  "word/leer/meaning": {
+    "text": "vide",
+    "source": "9bb1fe53"
+  },
+  "word/leer/exampleTranslation": {
+    "text": "La bouteille est vide.",
+    "source": "e1988780"
+  },
+  "word/interessant/meaning": {
+    "text": "intéressant",
+    "source": "485507a2"
+  },
+  "word/interessant/exampleTranslation": {
+    "text": "Le film est intéressant.",
+    "source": "6a9720ae"
+  },
+  "word/langweilig/meaning": {
+    "text": "ennuyeux",
+    "source": "417c22f2"
+  },
+  "word/langweilig/exampleTranslation": {
+    "text": "Le jeu est ennuyeux.",
+    "source": "bd148daa"
+  },
+  "word/toll/meaning": {
+    "text": "super, génial",
+    "source": "3498ec52"
+  },
+  "word/toll/exampleTranslation": {
+    "text": "La fête est géniale !",
+    "source": "a737a2f9"
+  },
+  "word/wichtig/meaning": {
+    "text": "important",
+    "source": "fb770a53"
+  },
+  "word/wichtig/exampleTranslation": {
+    "text": "Le rendez-vous est important.",
+    "source": "0f011f64"
   }
 }
