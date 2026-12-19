@@ -150,6 +150,8 @@ void main() {
       'a1-12-possessives',
       'a1-13-time',
       'a1-14-separable-verbs',
+      'a1-15-appointments',
+      'a1-16-modal-verbs-1',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

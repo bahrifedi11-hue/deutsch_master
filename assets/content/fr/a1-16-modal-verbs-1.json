@@ -2,5 +2,489 @@
   "a1-16-modal-verbs-1/title": {
     "text": "Les verbes de modalité (1) : können, wollen, möchten",
     "source": "032e0254"
+  },
+  "a1-16-modal-verbs-1/sections/0/title": {
+    "text": "Deux verbes dans la phrase",
+    "source": "43c76be4"
+  },
+  "a1-16-modal-verbs-1/sections/0/body": {
+    "text": "Le verbe de modalité est conjugué et vient en deuxième position. Le verbe principal est à l’infinitif, à la fin de la phrase :\n[[Ich | kann | gut | schwimmen.]]\n[[Wir | wollen | am Samstag | Fußball spielen.]]",
+    "source": "2fb079a1"
+  },
+  "a1-16-modal-verbs-1/sections/1/title": {
+    "text": "La conjugaison",
+    "source": "7f62d222"
+  },
+  "a1-16-modal-verbs-1/sections/1/body": {
+    "text": "Avec [[ich]] et [[er/sie/es]], il n’y a pas de terminaison, et la voyelle change au singulier :",
+    "source": "dc42122b"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/0/translation": {
+    "text": "je peux · tu peux · il peut",
+    "source": "d7200767"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/1/translation": {
+    "text": "nous pouvons · vous pouvez · ils peuvent",
+    "source": "05fe31fd"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/2/translation": {
+    "text": "je veux · tu veux · il veut",
+    "source": "a2d1ee38"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/3/translation": {
+    "text": "nous voulons · vous voulez · ils veulent",
+    "source": "3057097e"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/4/translation": {
+    "text": "je voudrais · tu voudrais · il voudrait",
+    "source": "5bc3fd5b"
+  },
+  "a1-16-modal-verbs-1/sections/1/phrases/5/translation": {
+    "text": "nous voudrions · vous voudriez · ils voudraient",
+    "source": "975c5879"
+  },
+  "a1-16-modal-verbs-1/sections/2/title": {
+    "text": "Le sens",
+    "source": "0b229789"
+  },
+  "a1-16-modal-verbs-1/sections/2/body": {
+    "text": "[[können]] : savoir faire ou pouvoir : [[Ich kann Gitarre spielen.]]\n[[wollen]] : une volonté ou une intention forte : [[Ich will Deutsch lernen.]]\n[[möchten]] : un souhait poli : [[Ich möchte etwas trinken.]]\n[[möchten]] s’utilise aussi avec un nom seul : [[Ich möchte einen Tee.]]",
+    "source": "d3293abd"
+  },
+  "a1-16-modal-verbs-1/examples/0/translation": {
+    "text": "Tu sais conduire ?",
+    "source": "6736da67"
+  },
+  "a1-16-modal-verbs-1/examples/1/translation": {
+    "text": "Je sais un peu jouer du piano.",
+    "source": "2970d248"
+  },
+  "a1-16-modal-verbs-1/examples/2/translation": {
+    "text": "L’année prochaine, il veut étudier à Berlin.",
+    "source": "ccacc4c1"
+  },
+  "a1-16-modal-verbs-1/examples/3/translation": {
+    "text": "Vous voudriez un café ?",
+    "source": "0003acf0"
+  },
+  "a1-16-modal-verbs-1/examples/4/translation": {
+    "text": "Nous ne pouvons pas venir aujourd’hui.",
+    "source": "7e7d30b6"
+  },
+  "a1-16-modal-verbs-1/examples/5/translation": {
+    "text": "Elle voudrait apprendre à dessiner.",
+    "source": "d40840eb"
+  },
+  "a1-16-modal-verbs-1/exercises/0/explanation": {
+    "text": "Le verbe de modalité [[kann]] est en deuxième position, et l’infinitif [[schwimmen]] à la fin de la phrase.",
+    "source": "2dfe4181"
+  },
+  "a1-16-modal-verbs-1/exercises/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-16-modal-verbs-1/exercises/1/explanation": {
+    "text": "Avec [[er]], pas de terminaison : [[er kann]].",
+    "source": "f88d4ca6"
+  },
+  "a1-16-modal-verbs-1/exercises/1/translation": {
+    "text": "Il sait très bien dessiner.",
+    "source": "40ec2b31"
+  },
+  "a1-16-modal-verbs-1/exercises/2/explanation": {
+    "text": "Avec [[du]] : [[möchtest]]. [[möchten]] s’utilise avec un nom seul pour une demande polie.",
+    "source": "52b5acb6"
+  },
+  "a1-16-modal-verbs-1/exercises/2/translation": {
+    "text": "Tu voudrais un morceau de gâteau ?",
+    "source": "aa680358"
+  },
+  "a1-16-modal-verbs-1/exercises/3/explanation": {
+    "text": "[[wollen]] en deuxième position, et [[wandern]] à la fin.",
+    "source": "a5beed4b"
+  },
+  "a1-16-modal-verbs-1/exercises/3/translation": {
+    "text": "Dimanche, nous voulons faire une randonnée en montagne.",
+    "source": "67bd955b"
+  },
+  "a1-16-modal-verbs-1/exercises/4/explanation": {
+    "text": "[[möchten]] sert à demander poliment. [[wollen]] est fort et peut sembler impoli.",
+    "source": "c22a1b0a"
+  },
+  "a1-16-modal-verbs-1/exercises/4/prompt": {
+    "text": "Tu veux commander poliment au café. Que dis-tu ?",
+    "source": "3bf1e712"
+  },
+  "a1-16-modal-verbs-1/quiz/0/translation": {
+    "text": "Tu peux traduire ça, s’il te plaît ?",
+    "source": "5ee660de"
+  },
+  "a1-16-modal-verbs-1/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-16-modal-verbs-1/quiz/2/translation": {
+    "text": "Vous savez bien parler allemand.",
+    "source": "e2bda1cd"
+  },
+  "a1-16-modal-verbs-1/quiz/3/translation": {
+    "text": "L’année prochaine, je veux partir au Canada.",
+    "source": "a6340dcd"
+  },
+  "a1-16-modal-verbs-1/quiz/4/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-16-modal-verbs-1/quiz/4/answer": {
+    "text": "Malheureusement, je ne peux pas venir.",
+    "source": "3c42d0dc"
+  },
+  "a1-16-modal-verbs-1/quiz/4/distractors/0": {
+    "text": "Malheureusement, je ne veux pas venir.",
+    "source": "10cee01b"
+  },
+  "a1-16-modal-verbs-1/quiz/4/distractors/1": {
+    "text": "Malheureusement, je n’aimerais pas venir.",
+    "source": "eefa36d4"
+  },
+  "a1-16-modal-verbs-1/support/0/explanation": {
+    "text": "[[möchten]] en deuxième position, et l’infinitif [[essen]] à la fin.",
+    "source": "6e2a6624"
+  },
+  "a1-16-modal-verbs-1/support/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-16-modal-verbs-1/support/1/explanation": {
+    "text": "[[kann]] en deuxième position, et [[spielen]] à la fin.",
+    "source": "c3e42c4d"
+  },
+  "a1-16-modal-verbs-1/support/1/translation": {
+    "text": "Je sais un peu jouer de la guitare.",
+    "source": "ca738a45"
+  },
+  "a1-16-modal-verbs-1/support/2/explanation": {
+    "text": "Après le verbe de modalité, l’infinitif complet va à la fin, et le verbe à particule ne se sépare pas : [[aufstehen]].",
+    "source": "64972b85"
+  },
+  "a1-16-modal-verbs-1/support/2/translation": {
+    "text": "Demain, je veux me lever tôt.",
+    "source": "75b50723"
+  },
+  "a1-16-modal-verbs-1/support/3/explanation": {
+    "text": "Le verbe de modalité est en deuxième position, et l’infinitif à la fin de la phrase.",
+    "source": "1a465384"
+  },
+  "a1-16-modal-verbs-1/support/3/prompt": {
+    "text": "Où se place l’infinitif dans une phrase avec un verbe de modalité ?",
+    "source": "91312d36"
+  },
+  "a1-16-modal-verbs-1/support/3/answer": {
+    "text": "à la fin de la phrase",
+    "source": "e6672595"
+  },
+  "a1-16-modal-verbs-1/support/3/distractors/0": {
+    "text": "en deuxième position",
+    "source": "71c06ee0"
+  },
+  "a1-16-modal-verbs-1/support/3/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "a1-16-modal-verbs-1/support/4/explanation": {
+    "text": "[[Auto fahren]] = conduire, et l’infinitif va à la fin.",
+    "source": "265a0836"
+  },
+  "a1-16-modal-verbs-1/support/4/prompt": {
+    "text": "Complète avec l’infinitif : [[Kannst du Auto ___?]] (conduire)",
+    "source": "c55b098a"
+  },
+  "a1-16-modal-verbs-1/support/5/explanation": {
+    "text": "[[können]] avec [[du]] : [[kannst]].",
+    "source": "7ce6b7e9"
+  },
+  "a1-16-modal-verbs-1/support/5/translation": {
+    "text": "Tu sais bien chanter.",
+    "source": "f2e9a0c5"
+  },
+  "a1-16-modal-verbs-1/support/6/explanation": {
+    "text": "[[möchten]] avec [[sie]] (elle) : [[möchte]], sans [[-t]].",
+    "source": "99fa2690"
+  },
+  "a1-16-modal-verbs-1/support/6/translation": {
+    "text": "Elle voudrait un café.",
+    "source": "70b80a13"
+  },
+  "a1-16-modal-verbs-1/support/7/explanation": {
+    "text": "Au pluriel, on retrouve la voyelle de l’infinitif : [[wir wollen]].",
+    "source": "daf2060f"
+  },
+  "a1-16-modal-verbs-1/support/7/prompt": {
+    "text": "Choisis la bonne forme : [[wir]] + [[wollen]]",
+    "source": "c724b98d"
+  },
+  "a1-16-modal-verbs-1/support/8/explanation": {
+    "text": "Avec [[er]], pas de terminaison : [[er kann]].",
+    "source": "f88d4ca6"
+  },
+  "a1-16-modal-verbs-1/support/8/prompt": {
+    "text": "Choisis la bonne forme : [[er]] + [[können]]",
+    "source": "55d32730"
+  },
+  "a1-16-modal-verbs-1/support/9/explanation": {
+    "text": "[[du willst]] : la voyelle est [[i]] au singulier.",
+    "source": "7b6c0df8"
+  },
+  "a1-16-modal-verbs-1/support/9/prompt": {
+    "text": "Écris [[wollen]] avec [[du]]",
+    "source": "d0533f5b"
+  },
+  "a1-16-modal-verbs-1/support/10/explanation": {
+    "text": "On parle de ce qu’on sait faire : [[können]].",
+    "source": "a9f1ebd6"
+  },
+  "a1-16-modal-verbs-1/support/10/translation": {
+    "text": "Je ne sais pas nager. Je n’ai jamais appris.",
+    "source": "4e203746"
+  },
+  "a1-16-modal-verbs-1/support/11/explanation": {
+    "text": "[[wollen]] = vouloir (intention forte).",
+    "source": "a2236a8d"
+  },
+  "a1-16-modal-verbs-1/support/11/prompt": {
+    "text": "Que veut dire [[wollen]] ?",
+    "source": "4d3b4f46"
+  },
+  "a1-16-modal-verbs-1/support/11/answer": {
+    "text": "vouloir",
+    "source": "6c93a61b"
+  },
+  "a1-16-modal-verbs-1/support/11/distractors/0": {
+    "text": "pouvoir",
+    "source": "ac5c7090"
+  },
+  "a1-16-modal-verbs-1/support/11/distractors/1": {
+    "text": "devoir",
+    "source": "15dae2ae"
+  },
+  "a1-16-modal-verbs-1/support/12/explanation": {
+    "text": "[[möchten]] sert à proposer ou à demander poliment.",
+    "source": "28f88bbb"
+  },
+  "a1-16-modal-verbs-1/support/12/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-16-modal-verbs-1/support/12/answer": {
+    "text": "Vous voudriez boire quelque chose ?",
+    "source": "141c0074"
+  },
+  "a1-16-modal-verbs-1/support/12/distractors/0": {
+    "text": "Vous pouvez boire quelque chose ?",
+    "source": "80f4877c"
+  },
+  "a1-16-modal-verbs-1/support/12/distractors/1": {
+    "text": "Vous devez boire quelque chose ?",
+    "source": "8c478ce1"
+  },
+  "a1-16-modal-verbs-1/support/13/explanation": {
+    "text": "[[können]] exprime aussi une possibilité : [[Hier kann man …]]",
+    "source": "4ca60ac6"
+  },
+  "a1-16-modal-verbs-1/support/13/translation": {
+    "text": "Ici, on peut bien manger. Le restaurant est excellent.",
+    "source": "33ace52b"
+  },
+  "a1-16-modal-verbs-1/support/14/explanation": {
+    "text": "[[will]] = je veux, et [[schlafen]] à la fin.",
+    "source": "e2d10809"
+  },
+  "a1-16-modal-verbs-1/support/14/translation": {
+    "text": "Je ne veux pas dormir maintenant.",
+    "source": "eddc73a9"
+  },
+  "word/können/meaning": {
+    "text": "pouvoir, savoir (faire)",
+    "source": "ac5c7090"
+  },
+  "word/können/exampleTranslation": {
+    "text": "Je sais bien cuisiner.",
+    "source": "795d92b6"
+  },
+  "word/wollen/meaning": {
+    "text": "vouloir",
+    "source": "6c93a61b"
+  },
+  "word/wollen/exampleTranslation": {
+    "text": "Il veut devenir médecin.",
+    "source": "fc56d2b1"
+  },
+  "word/möchten/meaning": {
+    "text": "vouloir (poliment)",
+    "source": "41fe4248"
+  },
+  "word/möchten/exampleTranslation": {
+    "text": "Je voudrais une tasse de thé.",
+    "source": "2e687a03"
+  },
+  "word/schwimmen/meaning": {
+    "text": "nager",
+    "source": "1cfd6da0"
+  },
+  "word/schwimmen/exampleTranslation": {
+    "text": "Tu sais nager ?",
+    "source": "65abde65"
+  },
+  "word/zeichnen/meaning": {
+    "text": "dessiner",
+    "source": "e202ae7e"
+  },
+  "word/zeichnen/exampleTranslation": {
+    "text": "Ma fille dessine des animaux.",
+    "source": "596a572e"
+  },
+  "word/reiten/meaning": {
+    "text": "monter à cheval",
+    "source": "b358c69f"
+  },
+  "word/reiten/exampleTranslation": {
+    "text": "Elle sait bien monter à cheval.",
+    "source": "3e761bc0"
+  },
+  "word/nähen/meaning": {
+    "text": "coudre",
+    "source": "8584aaaa"
+  },
+  "word/nähen/exampleTranslation": {
+    "text": "Mamie coud un chemisier.",
+    "source": "18ba469c"
+  },
+  "word/stricken/meaning": {
+    "text": "tricoter",
+    "source": "e4105b9e"
+  },
+  "word/stricken/exampleTranslation": {
+    "text": "Je tricote une écharpe.",
+    "source": "e314dda0"
+  },
+  "word/programmieren/meaning": {
+    "text": "programmer",
+    "source": "efed7cd7"
+  },
+  "word/programmieren/exampleTranslation": {
+    "text": "Il sait programmer.",
+    "source": "3cf82d5c"
+  },
+  "word/übersetzen/meaning": {
+    "text": "traduire",
+    "source": "7a4b24c9"
+  },
+  "word/übersetzen/exampleTranslation": {
+    "text": "Tu peux traduire ça ?",
+    "source": "6549c374"
+  },
+  "word/die Gitarre/meaning": {
+    "text": "la guitare",
+    "source": "e26a4484"
+  },
+  "word/die Gitarre/exampleTranslation": {
+    "text": "Je joue de la guitare.",
+    "source": "6a408e70"
+  },
+  "word/das Klavier/meaning": {
+    "text": "le piano",
+    "source": "8e752d29"
+  },
+  "word/das Klavier/exampleTranslation": {
+    "text": "Elle joue du piano.",
+    "source": "a476484a"
+  },
+  "word/das Instrument/meaning": {
+    "text": "l’instrument (de musique)",
+    "source": "3a04ae09"
+  },
+  "word/das Instrument/exampleTranslation": {
+    "text": "Tu joues d’un instrument ?",
+    "source": "5429c3b4"
+  },
+  "word/der Führerschein/meaning": {
+    "text": "le permis de conduire",
+    "source": "7f42e69f"
+  },
+  "word/der Führerschein/exampleTranslation": {
+    "text": "Je passe mon permis de conduire.",
+    "source": "26de51b2"
+  },
+  "word/die Fähigkeit/meaning": {
+    "text": "la capacité, la compétence",
+    "source": "f5fc5a41"
+  },
+  "word/die Fähigkeit/exampleTranslation": {
+    "text": "C’est une compétence importante.",
+    "source": "6dc98fcd"
+  },
+  "word/ein bisschen/meaning": {
+    "text": "un peu",
+    "source": "9a823230"
+  },
+  "word/ein bisschen/exampleTranslation": {
+    "text": "Je parle un peu allemand.",
+    "source": "ff6c547c"
+  },
+  "word/ziemlich/meaning": {
+    "text": "assez, plutôt",
+    "source": "081c43ea"
+  },
+  "word/ziemlich/exampleTranslation": {
+    "text": "C’est assez difficile.",
+    "source": "3f858c93"
+  },
+  "word/besonders/meaning": {
+    "text": "surtout, particulièrement",
+    "source": "8d73a588"
+  },
+  "word/besonders/exampleTranslation": {
+    "text": "J’aime les fruits, surtout les pommes.",
+    "source": "9ebaf0ee"
+  },
+  "word/perfekt/meaning": {
+    "text": "parfait, parfaitement",
+    "source": "2760b88b"
+  },
+  "word/perfekt/exampleTranslation": {
+    "text": "Il parle parfaitement anglais.",
+    "source": "02518195"
+  },
+  "word/schnell/meaning": {
+    "text": "vite, rapide",
+    "source": "9193c2f7"
+  },
+  "word/schnell/exampleTranslation": {
+    "text": "Elle apprend vite.",
+    "source": "f832054b"
+  },
+  "word/lieber/meaning": {
+    "text": "de préférence, plutôt que",
+    "source": "fd0e6d6d"
+  },
+  "word/lieber/exampleTranslation": {
+    "text": "Je préfère boire du thé.",
+    "source": "7095a54a"
+  },
+  "word/gar nicht/meaning": {
+    "text": "pas du tout",
+    "source": "e8c9ec01"
+  },
+  "word/gar nicht/exampleTranslation": {
+    "text": "Je ne sais pas du tout chanter.",
+    "source": "f3ef184d"
+  },
+  "word/probieren/meaning": {
+    "text": "essayer, goûter",
+    "source": "b54706eb"
+  },
+  "word/probieren/exampleTranslation": {
+    "text": "Goûte le gâteau !",
+    "source": "e2837e53"
   }
 }
