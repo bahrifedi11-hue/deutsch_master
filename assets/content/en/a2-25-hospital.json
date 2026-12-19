@@ -1,26 +1,426 @@
 {
+  "a2-25-hospital/title": {
+    "text": "In hospital: the dative with the body",
+    "source": "61a3b167"
+  },
+  "a2-25-hospital/sections/0/title": {
+    "text": "The dative pronoun with parts of the body",
+    "source": "de4e776a"
+  },
+  "a2-25-hospital/sections/0/body": {
+    "text": "In German we don’t normally say “my arm”, but “I broke to myself the arm”: the reflexive pronoun is in the dative, and the part of the body has the article:\n[[Ich habe mir den Arm gebrochen.]] (I broke my arm)\n[[Er hat sich am Knie verletzt.]] (He injured his knee)",
+    "source": "bf8cabc1"
+  },
+  "a2-25-hospital/sections/1/title": {
+    "text": "wehtun with the dative",
+    "source": "f0d3a725"
+  },
+  "a2-25-hospital/sections/1/body": {
+    "text": "The person in pain is in the dative, and the part of the body is the subject:",
+    "source": "e1747948"
+  },
   "a2-25-hospital/sections/1/phrases/0/translation": {
     "text": "My back hurts.",
     "source": "a0ad8fa3"
+  },
+  "a2-25-hospital/sections/1/phrases/1/translation": {
+    "text": "My feet hurt (plural: [[tun]]).",
+    "source": "7be5de17"
+  },
+  "a2-25-hospital/sections/1/phrases/2/translation": {
+    "text": "Does that hurt?",
+    "source": "267c3bbc"
+  },
+  "a2-25-hospital/sections/1/phrases/3/translation": {
+    "text": "The child’s stomach hurts.",
+    "source": "5690eb45"
+  },
+  "a2-25-hospital/sections/2/title": {
+    "text": "Pain in the past",
+    "source": "7b83ee32"
+  },
+  "a2-25-hospital/sections/2/body": {
+    "text": "[[wehtun]] is a separable verb. In the Perfekt it is [[wehgetan]] with [[haben]]:\n[[Mir hat der Bauch wehgetan.]]\n[[Hat dir der Kopf wehgetan?]]",
+    "source": "d0024b11"
+  },
+  "a2-25-hospital/examples/0/translation": {
+    "text": "I broke my leg playing football.",
+    "source": "fb79f504"
+  },
+  "a2-25-hospital/examples/1/translation": {
+    "text": "My throat has been hurting since yesterday.",
+    "source": "4c22392a"
+  },
+  "a2-25-hospital/examples/2/translation": {
+    "text": "She cut her finger.",
+    "source": "d9dfff4f"
   },
   "a2-25-hospital/examples/3/translation": {
     "text": "Where does it hurt?",
     "source": "e5551d15"
   },
+  "a2-25-hospital/examples/4/translation": {
+    "text": "My back hurt after the operation.",
+    "source": "21ad6528"
+  },
+  "a2-25-hospital/exercises/0/explanation": {
+    "text": "With a part of the body: the dative pronoun [[mir]].",
+    "source": "e56b82de"
+  },
+  "a2-25-hospital/exercises/0/translation": {
+    "text": "I broke my arm.",
+    "source": "71201481"
+  },
+  "a2-25-hospital/exercises/1/prompt": {
+    "text": "Complete: [[___ tut der Kopf weh.]] (I)",
+    "source": "9bb72cc2"
+  },
+  "a2-25-hospital/exercises/2/explanation": {
+    "text": "The subject [[die Augen]] is plural: [[tun]].",
+    "source": "c95d662a"
+  },
   "a2-25-hospital/exercises/2/translation": {
     "text": "My eyes hurt.",
     "source": "66a8259f"
+  },
+  "a2-25-hospital/exercises/3/translation": {
+    "text": "He injured his knee.",
+    "source": "fd9137df"
+  },
+  "a2-25-hospital/exercises/4/explanation": {
+    "text": "The Perfekt of [[wehtun]]: [[wehgetan]].",
+    "source": "30fd0893"
+  },
+  "a2-25-hospital/exercises/4/prompt": {
+    "text": "Complete: [[Gestern hat mir der Bauch ___.]]",
+    "source": "087cf1df"
+  },
+  "a2-25-hospital/quiz/0/translation": {
+    "text": "Have you injured your hand?",
+    "source": "5ddddf1d"
   },
   "a2-25-hospital/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-25-hospital/quiz/2/translation": {
+    "text": "Does your back hurt, Mrs Klein?",
+    "source": "ea427980"
+  },
+  "a2-25-hospital/quiz/3/translation": {
+    "text": "The child’s teeth hurt.",
+    "source": "5507f83f"
+  },
+  "a2-25-hospital/quiz/4/translation": {
+    "text": "My head hurt.",
+    "source": "f1c967d2"
+  },
   "a2-25-hospital/support/0/explanation": {
     "text": "With [[er]] the reflexive pronoun is [[sich]].",
     "source": "72e118ab"
   },
+  "a2-25-hospital/support/0/translation": {
+    "text": "He broke his foot.",
+    "source": "245b1139"
+  },
+  "a2-25-hospital/support/1/explanation": {
+    "text": "The dative pronoun is [[mir]], and the part of the body has the article: [[den Arm]].",
+    "source": "ed7de672"
+  },
+  "a2-25-hospital/support/1/prompt": {
+    "text": "How do we say “I broke my arm” in German?",
+    "source": "085a3029"
+  },
+  "a2-25-hospital/support/2/translation": {
+    "text": "We got injured doing sport.",
+    "source": "c219a02c"
+  },
+  "a2-25-hospital/support/3/explanation": {
+    "text": "With a part of the body: [[mir]].",
+    "source": "06fa928f"
+  },
+  "a2-25-hospital/support/3/prompt": {
+    "text": "Complete: [[Ich habe ___ in den Finger geschnitten.]]",
+    "source": "e11095e1"
+  },
+  "a2-25-hospital/support/4/explanation": {
+    "text": "[[sich wehtun]]: [[dir]] with [[du]].",
+    "source": "501cc560"
+  },
+  "a2-25-hospital/support/4/translation": {
+    "text": "Have you hurt yourself?",
+    "source": "199bfd3d"
+  },
+  "a2-25-hospital/support/5/explanation": {
+    "text": "[[das Kind]] (it): [[sich]].",
+    "source": "36993b32"
+  },
+  "a2-25-hospital/support/5/translation": {
+    "text": "The child injured its head.",
+    "source": "8ee02b6c"
+  },
+  "a2-25-hospital/support/6/explanation": {
+    "text": "With another object ([[das Knie]]): [[dir]].",
+    "source": "d49c9dd1"
+  },
+  "a2-25-hospital/support/6/prompt": {
+    "text": "Complete: [[Du hast ___ das Knie verletzt.]]",
+    "source": "e2ce7126"
+  },
+  "a2-25-hospital/support/7/explanation": {
+    "text": "[[er]] in the dative: [[ihm]].",
+    "source": "77179279"
+  },
+  "a2-25-hospital/support/7/translation": {
+    "text": "His throat hurts.",
+    "source": "1835a9b2"
+  },
+  "a2-25-hospital/support/8/explanation": {
+    "text": "[[Mir tun die Füße weh.]] but [[Mir tut der Fuß weh.]]",
+    "source": "70a79739"
+  },
+  "a2-25-hospital/support/8/prompt": {
+    "text": "When do we say [[tun]] instead of [[tut]] with [[weh]]?",
+    "source": "1baddc15"
+  },
+  "a2-25-hospital/support/8/answer": {
+    "text": "when the part of the body is plural",
+    "source": "73495180"
+  },
+  "a2-25-hospital/support/8/distractors/0": {
+    "text": "with [[ich]]",
+    "source": "d068a464"
+  },
   "a2-25-hospital/support/8/distractors/1": {
     "text": "in a question",
     "source": "f620bed5"
+  },
+  "a2-25-hospital/support/9/explanation": {
+    "text": "[[das Ohr]] is singular: [[tut]].",
+    "source": "026c5de9"
+  },
+  "a2-25-hospital/support/9/translation": {
+    "text": "My ear hurts.",
+    "source": "53bc1c9d"
+  },
+  "a2-25-hospital/support/10/explanation": {
+    "text": "[[du]] in the dative: [[dir]].",
+    "source": "ab30c474"
+  },
+  "a2-25-hospital/support/10/prompt": {
+    "text": "Complete: [[Wo tut es ___ weh?]] (you, the du form)",
+    "source": "66d86ddd"
+  },
+  "a2-25-hospital/support/11/explanation": {
+    "text": "The person is in the dative: [[meiner Mutter]].",
+    "source": "ee681ba2"
+  },
+  "a2-25-hospital/support/11/translation": {
+    "text": "My mother’s back hurts.",
+    "source": "67558d09"
+  },
+  "a2-25-hospital/support/12/translation": {
+    "text": "Did your arm hurt for a long time?",
+    "source": "e532f6cc"
+  },
+  "a2-25-hospital/support/13/explanation": {
+    "text": "With [[haben]], and [[ge]] between [[weh]] and [[tan]].",
+    "source": "03d0711b"
+  },
+  "a2-25-hospital/support/13/prompt": {
+    "text": "What is the Perfekt of [[wehtun]]?",
+    "source": "04d65c4a"
+  },
+  "a2-25-hospital/support/14/explanation": {
+    "text": "The subject [[die Beine]] is plural, and [[wehtun]] goes with [[haben]]: [[haben … wehgetan]].",
+    "source": "a4f5acf0"
+  },
+  "a2-25-hospital/support/14/translation": {
+    "text": "Our legs hurt after the hike.",
+    "source": "13ed6be4"
+  },
+  "word/die Notaufnahme/meaning": {
+    "text": "the A&E department",
+    "source": "85f65593"
+  },
+  "word/die Notaufnahme/exampleTranslation": {
+    "text": "We had to go to A&E at night.",
+    "source": "92f87f84"
+  },
+  "word/die Station/meaning": {
+    "text": "the (hospital) ward",
+    "source": "128e7094"
+  },
+  "word/die Station/exampleTranslation": {
+    "text": "My grandma is on ward 4.",
+    "source": "31fa8951"
+  },
+  "word/der Patient/meaning": {
+    "text": "the patient (male)",
+    "source": "24467ec5"
+  },
+  "word/der Patient/exampleTranslation": {
+    "text": "The patient is waiting for the doctor.",
+    "source": "32281286"
+  },
+  "word/die Patientin/meaning": {
+    "text": "the patient (female)",
+    "source": "2a3c9b0a"
+  },
+  "word/die Patientin/exampleTranslation": {
+    "text": "The patient is in severe pain.",
+    "source": "b7c4dd6f"
+  },
+  "word/die Operation/meaning": {
+    "text": "the operation",
+    "source": "28093e0e"
+  },
+  "word/die Operation/exampleTranslation": {
+    "text": "The operation took two hours.",
+    "source": "2b605574"
+  },
+  "word/operieren/meaning": {
+    "text": "to operate on",
+    "source": "a7910b4b"
+  },
+  "word/operieren/exampleTranslation": {
+    "text": "The doctor operated on my knee.",
+    "source": "c4cb70a6"
+  },
+  "word/die Spritze/meaning": {
+    "text": "the injection",
+    "source": "0ac3aff9"
+  },
+  "word/die Spritze/exampleTranslation": {
+    "text": "The nurse is giving me an injection.",
+    "source": "b8e9169e"
+  },
+  "word/der Verband/meaning": {
+    "text": "the bandage",
+    "source": "aef1bad6"
+  },
+  "word/der Verband/exampleTranslation": {
+    "text": "I have a bandage on my arm.",
+    "source": "0d385a6a"
+  },
+  "word/die Wunde/meaning": {
+    "text": "the wound",
+    "source": "1d58647d"
+  },
+  "word/die Wunde/exampleTranslation": {
+    "text": "The wound must stay clean.",
+    "source": "dd497311"
+  },
+  "word/die Salbe/meaning": {
+    "text": "the ointment",
+    "source": "e1095ec6"
+  },
+  "word/die Salbe/exampleTranslation": {
+    "text": "This ointment helps with the pain.",
+    "source": "ac70e43b"
+  },
+  "word/das Pflaster/meaning": {
+    "text": "the plaster (for a cut)",
+    "source": "b6831e8c"
+  },
+  "word/das Pflaster/exampleTranslation": {
+    "text": "Do you have a plaster for me?",
+    "source": "1a219381"
+  },
+  "word/der Gips/meaning": {
+    "text": "the (plaster) cast",
+    "source": "578a0600"
+  },
+  "word/der Gips/exampleTranslation": {
+    "text": "He wore a cast for six weeks.",
+    "source": "9f3b2e9d"
+  },
+  "word/gebrochen/meaning": {
+    "text": "broken (bone)",
+    "source": "e3645ce0"
+  },
+  "word/gebrochen/exampleTranslation": {
+    "text": "The leg is broken.",
+    "source": "93506bde"
+  },
+  "word/bluten/meaning": {
+    "text": "to bleed",
+    "source": "79790d61"
+  },
+  "word/bluten/exampleTranslation": {
+    "text": "My finger is bleeding.",
+    "source": "2c978367"
+  },
+  "word/die Allergie/meaning": {
+    "text": "the allergy",
+    "source": "d90a8ba3"
+  },
+  "word/die Allergie/exampleTranslation": {
+    "text": "I have an allergy to nuts.",
+    "source": "b11b263d"
+  },
+  "word/allergisch/meaning": {
+    "text": "allergic",
+    "source": "2a0658b8"
+  },
+  "word/allergisch/exampleTranslation": {
+    "text": "Are you allergic to anything?",
+    "source": "90b35e41"
+  },
+  "word/die Untersuchung/meaning": {
+    "text": "the (medical) examination",
+    "source": "1cb38cf5"
+  },
+  "word/die Untersuchung/exampleTranslation": {
+    "text": "The examination doesn’t hurt.",
+    "source": "b01eeb63"
+  },
+  "word/das Röntgenbild/meaning": {
+    "text": "the X-ray (picture)",
+    "source": "23103a62"
+  },
+  "word/das Röntgenbild/exampleTranslation": {
+    "text": "You can see the fracture on the X-ray.",
+    "source": "9d24424f"
+  },
+  "word/röntgen/meaning": {
+    "text": "to X-ray",
+    "source": "51ea72d8"
+  },
+  "word/röntgen/exampleTranslation": {
+    "text": "We have to X-ray your arm.",
+    "source": "605be302"
+  },
+  "word/die Besuchszeit/meaning": {
+    "text": "the visiting hours",
+    "source": "1edf22bf"
+  },
+  "word/die Besuchszeit/exampleTranslation": {
+    "text": "Visiting hours are from 2 to 7 p.m.",
+    "source": "72fdda9d"
+  },
+  "word/entlassen/meaning": {
+    "text": "to discharge (from hospital)",
+    "source": "407e03fe"
+  },
+  "word/entlassen/exampleTranslation": {
+    "text": "I’m being discharged from hospital tomorrow.",
+    "source": "4a0899db"
+  },
+  "word/die Behandlung/meaning": {
+    "text": "the treatment",
+    "source": "2fb5181a"
+  },
+  "word/die Behandlung/exampleTranslation": {
+    "text": "The treatment takes three weeks.",
+    "source": "eba384de"
+  },
+  "word/behandeln/meaning": {
+    "text": "to treat",
+    "source": "9283d8e1"
+  },
+  "word/behandeln/exampleTranslation": {
+    "text": "Which doctor treated you?",
+    "source": "4e691351"
   }
 }

@@ -1,10 +1,430 @@
 {
+  "a2-28-travel-planning/title": {
+    "text": "Planning a trip: where to? and where?",
+    "source": "842bd10d"
+  },
+  "a2-28-travel-planning/sections/0/title": {
+    "text": "Cities and countries without an article",
+    "source": "1a4ba1aa"
+  },
+  "a2-28-travel-planning/sections/0/body": {
+    "text": "Most cities and countries have no article:\nWhere to? [[nach]]: [[nach Spanien]], [[nach Berlin]]\nWhere? [[in]]: [[in Spanien]], [[in Berlin]]",
+    "source": "bf9f84bf"
+  },
+  "a2-28-travel-planning/sections/1/title": {
+    "text": "Countries with an article",
+    "source": "28172c57"
+  },
+  "a2-28-travel-planning/sections/1/body": {
+    "text": "Some countries have an article: [[die Türkei]], [[die Schweiz]], [[die USA]]. With them we use [[in]]: the accusative for direction and the dative for position:",
+    "source": "bcd6a5d1"
+  },
+  "a2-28-travel-planning/sections/1/phrases/0/translation": {
+    "text": "to Turkey / in Turkey",
+    "source": "30c9f939"
+  },
+  "a2-28-travel-planning/sections/1/phrases/1/translation": {
+    "text": "to Switzerland / in Switzerland",
+    "source": "9cf7acd1"
+  },
+  "a2-28-travel-planning/sections/1/phrases/2/translation": {
+    "text": "to the USA / in the USA",
+    "source": "911ddc75"
+  },
+  "a2-28-travel-planning/sections/2/title": {
+    "text": "The sea, islands and mountains",
+    "source": "354cb228"
+  },
+  "a2-28-travel-planning/sections/2/body": {
+    "text": "Water: [[an]]: [[ans Meer]] / [[am Meer]], [[an die Ostsee]] / [[an der Ostsee]].\nIslands: [[auf]]: [[auf eine Insel]] / [[auf der Insel]].\nMountains: [[in die Berge]] / [[in den Bergen]].",
+    "source": "e09f7d7d"
+  },
+  "a2-28-travel-planning/examples/0/translation": {
+    "text": "In the summer we are flying to Morocco.",
+    "source": "fdf4dc4d"
+  },
+  "a2-28-travel-planning/examples/1/translation": {
+    "text": "My aunt lives in Switzerland.",
+    "source": "cab9882d"
+  },
+  "a2-28-travel-planning/examples/2/translation": {
+    "text": "We are going to the seaside and staying in a holiday flat.",
+    "source": "362dc1e1"
+  },
+  "a2-28-travel-planning/examples/3/translation": {
+    "text": "Last year we were on an island in Greece.",
+    "source": "beb2277a"
+  },
+  "a2-28-travel-planning/examples/4/translation": {
+    "text": "In winter many people go to the mountains.",
+    "source": "b4fd90c2"
+  },
+  "a2-28-travel-planning/exercises/0/explanation": {
+    "text": "A country without an article, where to? [[nach]].",
+    "source": "4c0e1363"
+  },
+  "a2-28-travel-planning/exercises/0/translation": {
+    "text": "In May we are flying to Italy.",
+    "source": "555ecbec"
+  },
+  "a2-28-travel-planning/exercises/1/explanation": {
+    "text": "Where? And the country has an article: [[in der Türkei]].",
+    "source": "9242742a"
+  },
+  "a2-28-travel-planning/exercises/1/prompt": {
+    "text": "Complete: [[Wir machen Urlaub ___ Türkei.]]",
+    "source": "e42a6621"
+  },
+  "a2-28-travel-planning/exercises/2/explanation": {
+    "text": "Water, where to? [[an die Ostsee]].",
+    "source": "c1cedfb7"
+  },
+  "a2-28-travel-planning/exercises/2/translation": {
+    "text": "In August we are going to the Baltic Sea.",
+    "source": "b40ea323"
+  },
+  "a2-28-travel-planning/exercises/3/explanation": {
+    "text": "An island, where? [[auf einer Insel]].",
+    "source": "07ddc1f0"
+  },
+  "a2-28-travel-planning/exercises/3/translation": {
+    "text": "We are staying on an island for a week.",
+    "source": "aab21525"
+  },
+  "a2-28-travel-planning/exercises/4/prompt": {
+    "text": "Complete: [[Wir fahren ___ Meer.]] (an + das)",
+    "source": "3a4cddba"
+  },
+  "a2-28-travel-planning/quiz/0/translation": {
+    "text": "My brother has lived in Canada for two years.",
+    "source": "bf813e83"
+  },
+  "a2-28-travel-planning/quiz/1/translation": {
+    "text": "Next week we are flying to Switzerland.",
+    "source": "e7fdae9c"
+  },
   "a2-28-travel-planning/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-28-travel-planning/quiz/3/translation": {
+    "text": "On holiday we were at the seaside.",
+    "source": "92b6f5ba"
+  },
+  "a2-28-travel-planning/quiz/4/translation": {
+    "text": "We’d like to go to an island.",
+    "source": "e94ba5af"
+  },
+  "a2-28-travel-planning/support/0/explanation": {
+    "text": "A country without an article, where to? [[nach]].",
+    "source": "4c0e1363"
+  },
+  "a2-28-travel-planning/support/0/translation": {
+    "text": "In the summer we are going to France.",
+    "source": "d7b69046"
+  },
+  "a2-28-travel-planning/support/1/explanation": {
+    "text": "[[in die Türkei]], but [[nach Spanien]].",
+    "source": "ab9facf4"
+  },
+  "a2-28-travel-planning/support/1/prompt": {
+    "text": "When do we say [[in die]] with a country?",
+    "source": "3f2e2b24"
+  },
+  "a2-28-travel-planning/support/1/answer": {
+    "text": "when the country has an article and we are going there",
+    "source": "e151e8c9"
+  },
+  "a2-28-travel-planning/support/1/distractors/0": {
+    "text": "with all countries",
+    "source": "ab69d277"
+  },
+  "a2-28-travel-planning/support/1/distractors/1": {
+    "text": "when we are in the country",
+    "source": "a223f3cd"
+  },
+  "a2-28-travel-planning/support/2/explanation": {
+    "text": "Where? Dative: [[in der Türkei]].",
+    "source": "75978a73"
+  },
+  "a2-28-travel-planning/support/2/translation": {
+    "text": "My parents live in Turkey.",
+    "source": "c90495ac"
+  },
+  "a2-28-travel-planning/support/3/explanation": {
+    "text": "A city without an article, where to? [[nach]].",
+    "source": "b366c16b"
+  },
+  "a2-28-travel-planning/support/3/prompt": {
+    "text": "Complete: [[Der Flug ___ Tunis ist schon ausgebucht.]]",
+    "source": "e586c12e"
+  },
+  "a2-28-travel-planning/support/4/explanation": {
+    "text": "[[die USA]] is plural: [[in die USA]].",
+    "source": "9203ff7f"
+  },
+  "a2-28-travel-planning/support/4/translation": {
+    "text": "Next year we are flying to the USA.",
+    "source": "480339d2"
+  },
+  "a2-28-travel-planning/support/5/explanation": {
+    "text": "Where? A country without an article: [[in]].",
+    "source": "618e40ae"
+  },
+  "a2-28-travel-planning/support/5/translation": {
+    "text": "In the holidays I’m staying in Germany.",
+    "source": "0413bf99"
+  },
+  "a2-28-travel-planning/support/6/explanation": {
+    "text": "Where? Dative plural: [[in den USA]].",
+    "source": "55efe78a"
+  },
+  "a2-28-travel-planning/support/6/prompt": {
+    "text": "Complete: [[Wie lange warst du ___ USA?]]",
+    "source": "8f59ba0a"
+  },
+  "a2-28-travel-planning/support/7/explanation": {
+    "text": "Water, where? [[am See]].",
+    "source": "c6cd187e"
+  },
+  "a2-28-travel-planning/support/7/translation": {
+    "text": "The campsite is right on the lake.",
+    "source": "ee95a7a2"
+  },
+  "a2-28-travel-planning/support/8/prompt": {
+    "text": "Which preposition do we use with an island?",
+    "source": "9e5aeee4"
+  },
+  "a2-28-travel-planning/support/9/explanation": {
+    "text": "Mountains, where to? [[in die Berge]].",
+    "source": "91c8d5fb"
+  },
+  "a2-28-travel-planning/support/9/translation": {
+    "text": "At the weekend we are going to the mountains.",
+    "source": "f229090f"
+  },
+  "a2-28-travel-planning/support/10/explanation": {
+    "text": "Water, where? [[an der Ostsee]].",
+    "source": "5a549878"
+  },
+  "a2-28-travel-planning/support/10/prompt": {
+    "text": "Complete: [[Wir haben zwei Wochen ___ der Ostsee gewohnt.]]",
+    "source": "73328d89"
+  },
+  "a2-28-travel-planning/support/11/explanation": {
+    "text": "[[an das → ans]] for direction.",
+    "source": "37813ada"
+  },
+  "a2-28-travel-planning/support/11/translation": {
+    "text": "In the summer we are going to the seaside.",
+    "source": "62834e59"
+  },
+  "a2-28-travel-planning/support/12/explanation": {
+    "text": "Where? Dative: [[auf der Insel]].",
+    "source": "40a3f665"
+  },
+  "a2-28-travel-planning/support/12/translation": {
+    "text": "There are no cars on the island.",
+    "source": "0cc0c916"
+  },
+  "a2-28-travel-planning/support/13/explanation": {
+    "text": "Where? [[in den Bergen]].",
+    "source": "807dac8e"
+  },
   "a2-28-travel-planning/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-28-travel-planning/support/14/explanation": {
+    "text": "Water, where to? [[an die Nordsee]].",
+    "source": "eb338f48"
+  },
+  "a2-28-travel-planning/support/14/translation": {
+    "text": "Tomorrow we are going to the North Sea.",
+    "source": "b7234284"
+  },
+  "word/das Reisebüro/meaning": {
+    "text": "the travel agency",
+    "source": "63c4c825"
+  },
+  "word/das Reisebüro/exampleTranslation": {
+    "text": "We booked the trip at the travel agency.",
+    "source": "99995aef"
+  },
+  "word/das Reiseziel/meaning": {
+    "text": "the destination",
+    "source": "7712be45"
+  },
+  "word/das Reiseziel/exampleTranslation": {
+    "text": "What is your destination in the summer?",
+    "source": "9cd6de6c"
+  },
+  "word/die Pauschalreise/meaning": {
+    "text": "the package holiday",
+    "source": "3d0b712f"
+  },
+  "word/die Pauschalreise/exampleTranslation": {
+    "text": "A package holiday is often cheaper.",
+    "source": "c9359cac"
+  },
+  "word/der Flug/meaning": {
+    "text": "the flight",
+    "source": "dc81a6da"
+  },
+  "word/der Flug/exampleTranslation": {
+    "text": "The flight to Tunis takes two hours.",
+    "source": "bb94cbbc"
+  },
+  "word/der Hinflug/meaning": {
+    "text": "the outward flight",
+    "source": "42eb8c4c"
+  },
+  "word/der Hinflug/exampleTranslation": {
+    "text": "The outward flight is on Monday.",
+    "source": "fc740087"
+  },
+  "word/der Rückflug/meaning": {
+    "text": "the return flight",
+    "source": "a9cafa0d"
+  },
+  "word/der Rückflug/exampleTranslation": {
+    "text": "The return flight was delayed.",
+    "source": "0f9d45b9"
+  },
+  "word/das Ticket/meaning": {
+    "text": "the ticket",
+    "source": "042fcc5b"
+  },
+  "word/das Ticket/exampleTranslation": {
+    "text": "I bought the tickets online.",
+    "source": "60486aae"
+  },
+  "word/die Bordkarte/meaning": {
+    "text": "the boarding pass",
+    "source": "c22ccd9f"
+  },
+  "word/die Bordkarte/exampleTranslation": {
+    "text": "Please show your boarding pass.",
+    "source": "07416551"
+  },
+  "word/der Reisepass/meaning": {
+    "text": "the passport",
+    "source": "9731624d"
+  },
+  "word/der Reisepass/exampleTranslation": {
+    "text": "My passport is valid for another five years.",
+    "source": "95d888ed"
+  },
+  "word/die Halbpension/meaning": {
+    "text": "the half board (breakfast and dinner)",
+    "source": "c01feadf"
+  },
+  "word/die Halbpension/exampleTranslation": {
+    "text": "We have a room with half board.",
+    "source": "aeaf7594"
+  },
+  "word/die Vollpension/meaning": {
+    "text": "the full board (three meals)",
+    "source": "e252477f"
+  },
+  "word/die Vollpension/exampleTranslation": {
+    "text": "With full board the food is included.",
+    "source": "a29dd0b1"
+  },
+  "word/die Unterkunft/meaning": {
+    "text": "the accommodation",
+    "source": "3cdbd72f"
+  },
+  "word/die Unterkunft/exampleTranslation": {
+    "text": "We are still looking for accommodation in Vienna.",
+    "source": "837d6208"
+  },
+  "word/die Ferienwohnung/meaning": {
+    "text": "the holiday flat",
+    "source": "55aefded"
+  },
+  "word/die Ferienwohnung/exampleTranslation": {
+    "text": "The holiday flat has two bedrooms.",
+    "source": "4b48d2e8"
+  },
+  "word/der Campingplatz/meaning": {
+    "text": "the campsite",
+    "source": "c815637a"
+  },
+  "word/der Campingplatz/exampleTranslation": {
+    "text": "The campsite is right on the lake.",
+    "source": "ee95a7a2"
+  },
+  "word/das Zelt/meaning": {
+    "text": "the tent",
+    "source": "924a3799"
+  },
+  "word/das Zelt/exampleTranslation": {
+    "text": "We are sleeping in a tent.",
+    "source": "7d86fe51"
+  },
+  "word/die Kreuzfahrt/meaning": {
+    "text": "the cruise",
+    "source": "ed1040b1"
+  },
+  "word/die Kreuzfahrt/exampleTranslation": {
+    "text": "My parents are going on a cruise.",
+    "source": "681a010c"
+  },
+  "word/die Türkei/meaning": {
+    "text": "Turkey",
+    "source": "83eb6246"
+  },
+  "word/die Türkei/exampleTranslation": {
+    "text": "We are flying to Turkey.",
+    "source": "7e658eaa"
+  },
+  "word/die Ostsee/meaning": {
+    "text": "the Baltic Sea",
+    "source": "86c1bee7"
+  },
+  "word/die Ostsee/exampleTranslation": {
+    "text": "In August we are going to the Baltic Sea.",
+    "source": "b40ea323"
+  },
+  "word/der Reiseführer/meaning": {
+    "text": "the travel guide",
+    "source": "5f62b4ca"
+  },
+  "word/der Reiseführer/exampleTranslation": {
+    "text": "There are lots of tips in the travel guide.",
+    "source": "8fe3ecc7"
+  },
+  "word/der Aufenthalt/meaning": {
+    "text": "the stay",
+    "source": "809a0352"
+  },
+  "word/der Aufenthalt/exampleTranslation": {
+    "text": "We wish you a pleasant stay!",
+    "source": "9e3bc174"
+  },
+  "word/die Saison/meaning": {
+    "text": "the season",
+    "source": "badac7b5"
+  },
+  "word/die Saison/exampleTranslation": {
+    "text": "Hotels are expensive in high season.",
+    "source": "c567b22e"
+  },
+  "word/verreisen/meaning": {
+    "text": "to go away (on a trip)",
+    "source": "2208306d"
+  },
+  "word/verreisen/exampleTranslation": {
+    "text": "We are not going away in the summer.",
+    "source": "e9810b6a"
+  },
+  "word/die Buchung/meaning": {
+    "text": "the booking",
+    "source": "bcb24d3c"
+  },
+  "word/die Buchung/exampleTranslation": {
+    "text": "Your booking is confirmed.",
+    "source": "be8b31fc"
   }
 }

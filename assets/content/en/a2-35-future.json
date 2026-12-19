@@ -1,4 +1,16 @@
 {
+  "a2-35-future/title": {
+    "text": "The future: Futur I",
+    "source": "28f79fcf"
+  },
+  "a2-35-future/sections/0/title": {
+    "text": "werden + infinitive",
+    "source": "730d087c"
+  },
+  "a2-35-future/sections/0/body": {
+    "text": "The future is [[werden]] (conjugated, in second position) with the infinitive at the end:\n[[Ich werde nächstes Jahr eine Firma gründen.]]",
+    "source": "ce26264c"
+  },
   "a2-35-future/sections/0/phrases/0/translation": {
     "text": "Singular",
     "source": "457015b3"
@@ -7,21 +19,213 @@
     "text": "The plural",
     "source": "47c7fe34"
   },
+  "a2-35-future/sections/1/title": {
+    "text": "When do we use it?",
+    "source": "c067c048"
+  },
+  "a2-35-future/sections/1/body": {
+    "text": "For a plan or a promise: [[Ich werde dich jeden Tag anrufen.]]\nFor a prediction: [[Morgen wird es regnen.]]\nFor a guess about the present, with [[wohl]]: [[Er wird wohl zu Hause sein.]] (He is probably at home)",
+    "source": "5016ad4f"
+  },
+  "a2-35-future/sections/2/title": {
+    "text": "The present is often enough",
+    "source": "8bf8b289"
+  },
+  "a2-35-future/sections/2/body": {
+    "text": "With a time word for the future we normally use the present tense:\n[[Nächste Woche fange ich an.]] (I’m starting next week)\n[[Morgen fahre ich nach Bonn.]]",
+    "source": "66c3cccd"
+  },
+  "a2-35-future/examples/0/translation": {
+    "text": "One day I will be self-employed.",
+    "source": "7e675180"
+  },
+  "a2-35-future/examples/1/translation": {
+    "text": "We will get married in the summer.",
+    "source": "fd3bc939"
+  },
+  "a2-35-future/examples/2/translation": {
+    "text": "You will definitely pass the exam.",
+    "source": "3caa869c"
+  },
+  "a2-35-future/examples/3/translation": {
+    "text": "What will you do after the course?",
+    "source": "934c901d"
+  },
+  "a2-35-future/examples/4/translation": {
+    "text": "She isn’t here. She is probably still working.",
+    "source": "1f90eee5"
+  },
+  "a2-35-future/exercises/0/explanation": {
+    "text": "With [[ich]]: [[werde]].",
+    "source": "21698d6b"
+  },
+  "a2-35-future/exercises/0/translation": {
+    "text": "I will fly to Canada next year.",
+    "source": "c6c22f10"
+  },
+  "a2-35-future/exercises/1/explanation": {
+    "text": "With [[er]]: [[wird]].",
+    "source": "0aee2f5b"
+  },
+  "a2-35-future/exercises/1/prompt": {
+    "text": "Complete: [[Er ___ eine eigene Firma gründen.]]",
+    "source": "2b3f9823"
+  },
+  "a2-35-future/exercises/2/explanation": {
+    "text": "The infinitive is at the end, and the separable verb is one word: [[umziehen]].",
+    "source": "f975f117"
+  },
+  "a2-35-future/exercises/2/translation": {
+    "text": "We will move house in May.",
+    "source": "b8d81824"
+  },
+  "a2-35-future/exercises/3/explanation": {
+    "text": "A prediction: [[wird … regnen]].",
+    "source": "ae0d036b"
+  },
+  "a2-35-future/exercises/3/translation": {
+    "text": "It will probably rain tomorrow.",
+    "source": "5d11ec63"
+  },
+  "a2-35-future/exercises/4/explanation": {
+    "text": "With [[du]]: [[wirst]].",
+    "source": "2478b25c"
+  },
+  "a2-35-future/exercises/4/prompt": {
+    "text": "Complete: [[Du ___ das schaffen!]] (werden)",
+    "source": "5a60698c"
+  },
+  "a2-35-future/quiz/0/translation": {
+    "text": "You will definitely have a lot of fun. (plural)",
+    "source": "859268b1"
+  },
+  "a2-35-future/quiz/1/translation": {
+    "text": "My parents will retire next year.",
+    "source": "7213e09e"
+  },
   "a2-35-future/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-35-future/quiz/3/translation": {
+    "text": "One day we will buy a house.",
+    "source": "d065c3db"
+  },
+  "a2-35-future/quiz/4/translation": {
+    "text": "What will you do after your studies?",
+    "source": "d19605f0"
+  },
+  "a2-35-future/support/0/explanation": {
+    "text": "With [[sie]] (she): [[wird]].",
+    "source": "2072db63"
+  },
+  "a2-35-future/support/0/translation": {
+    "text": "She will start her new job tomorrow.",
+    "source": "56ec82e5"
+  },
+  "a2-35-future/support/1/explanation": {
+    "text": "[[du wirst]] is irregular.",
+    "source": "e4b956dd"
+  },
+  "a2-35-future/support/1/prompt": {
+    "text": "What is the form of [[werden]] with [[du]]?",
+    "source": "b6a2c575"
+  },
+  "a2-35-future/support/2/explanation": {
+    "text": "With [[wir]]: [[werden]].",
+    "source": "8d5de2ed"
+  },
+  "a2-35-future/support/2/translation": {
+    "text": "We will visit you in the summer. (plural)",
+    "source": "c48d05d2"
+  },
+  "a2-35-future/support/3/prompt": {
+    "text": "Complete: [[Ich ___ mehr Deutsch sprechen.]] (werden)",
+    "source": "e387afb8"
+  },
+  "a2-35-future/support/4/explanation": {
+    "text": "A guess: [[wird wohl … sein]].",
+    "source": "ccbc5714"
+  },
+  "a2-35-future/support/4/translation": {
+    "text": "He is probably still at the office.",
+    "source": "f3ad6754"
+  },
+  "a2-35-future/support/5/explanation": {
+    "text": "With [[ihr]]: [[werdet]].",
+    "source": "970335da"
+  },
+  "a2-35-future/support/5/translation": {
+    "text": "Will you come again next year? (plural)",
+    "source": "bb6751ec"
+  },
+  "a2-35-future/support/6/explanation": {
+    "text": "With [[Sie]]: [[werden]].",
+    "source": "5b34ff32"
+  },
+  "a2-35-future/support/6/prompt": {
+    "text": "Complete: [[Frau Schmidt, ___ Sie an der Feier teilnehmen?]]",
+    "source": "3ae1c1ec"
   },
   "a2-35-future/support/7/explanation": {
     "text": "The infinitive at the end.",
     "source": "04e2272c"
   },
+  "a2-35-future/support/7/translation": {
+    "text": "I will take a course next month.",
+    "source": "7c819e5d"
+  },
+  "a2-35-future/support/8/prompt": {
+    "text": "Where does the infinitive go in the Futur I?",
+    "source": "194b2d8d"
+  },
   "a2-35-future/support/8/answer": {
     "text": "At the end of the sentence",
     "source": "e6672595"
   },
+  "a2-35-future/support/8/distractors/0": {
+    "text": "straight after [[werden]]",
+    "source": "16871f4b"
+  },
   "a2-35-future/support/8/distractors/1": {
     "text": "At the beginning of the sentence",
     "source": "249751d9"
+  },
+  "a2-35-future/support/9/explanation": {
+    "text": "The infinitive [[treffen]] at the end.",
+    "source": "52c64dbe"
+  },
+  "a2-35-future/support/9/translation": {
+    "text": "He will make a decision soon.",
+    "source": "d76dc69c"
+  },
+  "a2-35-future/support/10/explanation": {
+    "text": "The infinitive is at the end, and the separable verb is one word.",
+    "source": "aace5582"
+  },
+  "a2-35-future/support/10/prompt": {
+    "text": "Complete: [[Wir werden morgen früh ___.]] (aufstehen)",
+    "source": "d94a329e"
+  },
+  "a2-35-future/support/11/explanation": {
+    "text": "The time word first, then [[werde ich]], and the infinitive at the end.",
+    "source": "7f0807e6"
+  },
+  "a2-35-future/support/11/translation": {
+    "text": "Next year I will be self-employed.",
+    "source": "cf1c8617"
+  },
+  "a2-35-future/support/12/explanation": {
+    "text": "In a [[dass]] clause [[wird]] is at the end, after the infinitive.",
+    "source": "2a72a08b"
+  },
+  "a2-35-future/support/12/translation": {
+    "text": "I think that it will snow tomorrow.",
+    "source": "80f6b5e9"
+  },
+  "a2-35-future/support/13/explanation": {
+    "text": "After [[hoffentlich]] the verb comes first: [[wirst du]].",
+    "source": "8ef312d1"
   },
   "a2-35-future/support/13/prompt": {
     "text": "Which sentence is correct?",
@@ -30,5 +234,193 @@
   "a2-35-future/support/14/explanation": {
     "text": "The infinitive at the end.",
     "source": "04e2272c"
+  },
+  "a2-35-future/support/14/translation": {
+    "text": "In ten years we will live in a house by the sea.",
+    "source": "0a440ab9"
+  },
+  "word/der Vorsatz/meaning": {
+    "text": "the resolution",
+    "source": "705f80ff"
+  },
+  "word/der Vorsatz/exampleTranslation": {
+    "text": "My resolution for the new year: more sport.",
+    "source": "37234236"
+  },
+  "word/vorhaben/meaning": {
+    "text": "to plan, to intend",
+    "source": "ee5ea04f"
+  },
+  "word/vorhaben/exampleTranslation": {
+    "text": "What are you planning to do at the weekend?",
+    "source": "3b5422de"
+  },
+  "word/die Absicht/meaning": {
+    "text": "the intention",
+    "source": "b8c3b154"
+  },
+  "word/die Absicht/exampleTranslation": {
+    "text": "I have the intention of buying a house.",
+    "source": "01afb177"
+  },
+  "word/beschließen/meaning": {
+    "text": "to decide (on a plan)",
+    "source": "fc1f5da7"
+  },
+  "word/beschließen/exampleTranslation": {
+    "text": "We have decided to move to Vienna.",
+    "source": "f8c5f9ce"
+  },
+  "word/die Entscheidung/meaning": {
+    "text": "the decision",
+    "source": "df14afe3"
+  },
+  "word/die Entscheidung/exampleTranslation": {
+    "text": "It was a difficult decision.",
+    "source": "c5b9f2c6"
+  },
+  "word/sich entscheiden/meaning": {
+    "text": "to make up one’s mind, to choose",
+    "source": "61b3b348"
+  },
+  "word/sich entscheiden/exampleTranslation": {
+    "text": "I can’t make up my mind.",
+    "source": "7395451c"
+  },
+  "word/träumen/meaning": {
+    "text": "to dream",
+    "source": "8130a1d6"
+  },
+  "word/träumen/exampleTranslation": {
+    "text": "I dream of a trip around the world.",
+    "source": "0c45b884"
+  },
+  "word/verwirklichen/meaning": {
+    "text": "to make (a dream) come true",
+    "source": "069e9c17"
+  },
+  "word/verwirklichen/exampleTranslation": {
+    "text": "She wants to make her dream come true.",
+    "source": "8b07ec8a"
+  },
+  "word/die Karriere/meaning": {
+    "text": "the career",
+    "source": "fd419706"
+  },
+  "word/die Karriere/exampleTranslation": {
+    "text": "He has had a great career.",
+    "source": "04c9c13b"
+  },
+  "word/selbstständig/meaning": {
+    "text": "self-employed, independent",
+    "source": "f4a3e3da"
+  },
+  "word/selbstständig/exampleTranslation": {
+    "text": "My sister has been self-employed for a year.",
+    "source": "543ee6fa"
+  },
+  "word/gründen/meaning": {
+    "text": "to found, to start (a company)",
+    "source": "663eb49c"
+  },
+  "word/gründen/exampleTranslation": {
+    "text": "He will start his own company.",
+    "source": "2eb1be7a"
+  },
+  "word/das Unternehmen/meaning": {
+    "text": "the company, the enterprise",
+    "source": "5d9a10d7"
+  },
+  "word/das Unternehmen/exampleTranslation": {
+    "text": "The company has 50 employees.",
+    "source": "d5de7e43"
+  },
+  "word/die Rente/meaning": {
+    "text": "the retirement, the pension",
+    "source": "b719bcd0"
+  },
+  "word/die Rente/exampleTranslation": {
+    "text": "My grandpa has been retired for two years.",
+    "source": "8fa60b76"
+  },
+  "word/eines Tages/meaning": {
+    "text": "one day",
+    "source": "9738e70f"
+  },
+  "word/eines Tages/exampleTranslation": {
+    "text": "One day I will open a restaurant.",
+    "source": "6f714649"
+  },
+  "word/irgendwann/meaning": {
+    "text": "sometime, some day or other",
+    "source": "95db6d7b"
+  },
+  "word/irgendwann/exampleTranslation": {
+    "text": "I’d like to have children some day.",
+    "source": "1a2d14a0"
+  },
+  "word/bestimmt/meaning": {
+    "text": "definitely",
+    "source": "21261900"
+  },
+  "word/bestimmt/exampleTranslation": {
+    "text": "It will definitely be a lovely day.",
+    "source": "acfaab4e"
+  },
+  "word/wahrscheinlich/meaning": {
+    "text": "probably",
+    "source": "e0379682"
+  },
+  "word/wahrscheinlich/exampleTranslation": {
+    "text": "It will probably rain tomorrow.",
+    "source": "5d11ec63"
+  },
+  "word/hoffentlich/meaning": {
+    "text": "hopefully",
+    "source": "98ba6901"
+  },
+  "word/hoffentlich/exampleTranslation": {
+    "text": "Hopefully I’ll pass the exam.",
+    "source": "31e1704e"
+  },
+  "word/die Hoffnung/meaning": {
+    "text": "the hope",
+    "source": "aa761a73"
+  },
+  "word/die Hoffnung/exampleTranslation": {
+    "text": "I haven’t lost hope.",
+    "source": "f993754b"
+  },
+  "word/der Schritt/meaning": {
+    "text": "the step",
+    "source": "2c68a7d8"
+  },
+  "word/der Schritt/exampleTranslation": {
+    "text": "The first step is always the hardest.",
+    "source": "da4539d6"
+  },
+  "word/die Herausforderung/meaning": {
+    "text": "the challenge",
+    "source": "eb2c6d65"
+  },
+  "word/die Herausforderung/exampleTranslation": {
+    "text": "The new job is a big challenge.",
+    "source": "180abf20"
+  },
+  "word/sich vorstellen/meaning": {
+    "text": "to imagine; to introduce oneself",
+    "source": "6061b22e"
+  },
+  "word/sich vorstellen/exampleTranslation": {
+    "text": "I can easily imagine living in Spain.",
+    "source": "f7f2deef"
+  },
+  "word/die Veränderung/meaning": {
+    "text": "the change",
+    "source": "e79fce96"
+  },
+  "word/die Veränderung/exampleTranslation": {
+    "text": "There have been many changes in my life.",
+    "source": "70fae47e"
   }
 }

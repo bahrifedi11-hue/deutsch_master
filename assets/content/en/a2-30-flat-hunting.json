@@ -1,22 +1,434 @@
 {
+  "a2-30-flat-hunting/title": {
+    "text": "Looking for a flat: relative clauses",
+    "source": "600c08ac"
+  },
+  "a2-30-flat-hunting/sections/0/title": {
+    "text": "The relative pronoun",
+    "source": "e0feb257"
+  },
+  "a2-30-flat-hunting/sections/0/body": {
+    "text": "A relative clause describes a noun (who, which, that). The relative pronoun looks like the article: der, die, das, and [[die]] in the plural. It takes the gender of the noun:\n[[Das ist die Wohnung, die mir gefällt.]] (that I like)\n[[Das ist der Makler, der sehr nett ist.]]",
+    "source": "ffeb9b94"
+  },
+  "a2-30-flat-hunting/sections/1/title": {
+    "text": "Nominative or accusative?",
+    "source": "3c4efc09"
+  },
+  "a2-30-flat-hunting/sections/1/body": {
+    "text": "The case of the pronoun depends on its role in its own clause. If it is the object, it is in the accusative, and only the masculine changes: [[den]]:",
+    "source": "1ed31531"
+  },
+  "a2-30-flat-hunting/sections/1/phrases/0/translation": {
+    "text": "the estate agent who phoned me (nominative)",
+    "source": "f2fcd05c"
+  },
+  "a2-30-flat-hunting/sections/1/phrases/1/translation": {
+    "text": "the estate agent I phoned (accusative)",
+    "source": "91b1d089"
+  },
+  "a2-30-flat-hunting/sections/1/phrases/2/translation": {
+    "text": "the flat I saw",
+    "source": "9c1d94a6"
+  },
+  "a2-30-flat-hunting/sections/1/phrases/3/translation": {
+    "text": "the house we are buying",
+    "source": "3c1216f4"
+  },
   "a2-30-flat-hunting/sections/2/title": {
     "text": "The verb at the end",
     "source": "697e0f01"
+  },
+  "a2-30-flat-hunting/sections/2/body": {
+    "text": "The conjugated verb is at the end of the relative clause, and there is a comma before the clause:\n[[Ich suche eine Wohnung, die einen Balkon hat.]]\n[[Die Wohnung, die wir besichtigt haben, ist zu teuer.]]",
+    "source": "79a68c85"
+  },
+  "a2-30-flat-hunting/examples/0/translation": {
+    "text": "We are looking for a flat in a central location.",
+    "source": "54ddebc8"
+  },
+  "a2-30-flat-hunting/examples/1/translation": {
+    "text": "The landlord we met was very friendly.",
+    "source": "ec97c480"
+  },
+  "a2-30-flat-hunting/examples/2/translation": {
+    "text": "This is the room I’d like to rent.",
+    "source": "6efbf02a"
+  },
+  "a2-30-flat-hunting/examples/3/translation": {
+    "text": "The tenants who live on the ground floor have a dog.",
+    "source": "f164fbb2"
+  },
+  "a2-30-flat-hunting/examples/4/translation": {
+    "text": "I like flats that have been renovated.",
+    "source": "fed9370d"
+  },
+  "a2-30-flat-hunting/exercises/0/explanation": {
+    "text": "[[die Wohnung]] is feminine, and it is the subject: [[die]].",
+    "source": "76ab2a44"
+  },
+  "a2-30-flat-hunting/exercises/0/translation": {
+    "text": "This is the flat that I like.",
+    "source": "34626ffb"
+  },
+  "a2-30-flat-hunting/exercises/1/explanation": {
+    "text": "[[ich]] is the subject and the estate agent is the object: masculine accusative [[den]].",
+    "source": "b8248b80"
+  },
+  "a2-30-flat-hunting/exercises/1/prompt": {
+    "text": "Complete: [[Der Makler, ___ ich angerufen habe, ist nicht da.]]",
+    "source": "25c815a1"
+  },
+  "a2-30-flat-hunting/exercises/2/explanation": {
+    "text": "The verb is at the end of the relative clause.",
+    "source": "bf11d898"
+  },
+  "a2-30-flat-hunting/exercises/2/translation": {
+    "text": "We are looking for a house with a garden.",
+    "source": "be8739ef"
+  },
+  "a2-30-flat-hunting/exercises/3/translation": {
+    "text": "That is the neighbour who is always noisy.",
+    "source": "abf250a2"
+  },
+  "a2-30-flat-hunting/exercises/4/explanation": {
+    "text": "The plural: [[die]].",
+    "source": "87a5726a"
+  },
+  "a2-30-flat-hunting/exercises/4/prompt": {
+    "text": "Complete: [[Die Leute, ___ hier wohnen, sind nett.]]",
+    "source": "1f9506bb"
+  },
+  "a2-30-flat-hunting/quiz/0/translation": {
+    "text": "This is the rental contract that I have to sign.",
+    "source": "fe41f8bf"
+  },
+  "a2-30-flat-hunting/quiz/1/translation": {
+    "text": "I know a woman who is letting a flat.",
+    "source": "aaeb51df"
+  },
+  "a2-30-flat-hunting/quiz/2/translation": {
+    "text": "The house we viewed is an old building.",
+    "source": "b5ab6e24"
   },
   "a2-30-flat-hunting/quiz/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-30-flat-hunting/quiz/4/translation": {
+    "text": "The estate agent I know is very nice.",
+    "source": "ff6916b0"
+  },
+  "a2-30-flat-hunting/support/0/explanation": {
+    "text": "Masculine, and it is the subject: [[der]].",
+    "source": "b2b3f412"
+  },
+  "a2-30-flat-hunting/support/0/translation": {
+    "text": "The tenant who lives downstairs has a dog.",
+    "source": "746eed84"
+  },
+  "a2-30-flat-hunting/support/1/prompt": {
+    "text": "When is the relative pronoun [[den]]?",
+    "source": "e85f33aa"
+  },
+  "a2-30-flat-hunting/support/1/answer": {
+    "text": "with a masculine noun that is the object in the relative clause",
+    "source": "85ad8f00"
+  },
+  "a2-30-flat-hunting/support/1/distractors/0": {
+    "text": "always with the plural",
+    "source": "c032a49e"
+  },
+  "a2-30-flat-hunting/support/1/distractors/1": {
+    "text": "with a feminine noun",
+    "source": "b0bffa16"
+  },
+  "a2-30-flat-hunting/support/2/explanation": {
+    "text": "[[das Zimmer]] is neuter: [[das]].",
+    "source": "f9935ea1"
+  },
+  "a2-30-flat-hunting/support/2/translation": {
+    "text": "This is the room that is free.",
+    "source": "a58f295c"
+  },
+  "a2-30-flat-hunting/support/3/explanation": {
+    "text": "Masculine and the object ([[ich]] is the subject): [[den]].",
+    "source": "9ccfe065"
+  },
+  "a2-30-flat-hunting/support/3/prompt": {
+    "text": "Complete: [[Der Kühlschrank, ___ ich gekauft habe, ist kaputt.]]",
+    "source": "1b4d7631"
+  },
+  "a2-30-flat-hunting/support/4/explanation": {
+    "text": "[[die Küche]] is feminine: [[die]] in both the nominative and the accusative.",
+    "source": "81f46571"
+  },
+  "a2-30-flat-hunting/support/4/translation": {
+    "text": "The kitchen we have is small.",
+    "source": "4a3c0dd5"
+  },
+  "a2-30-flat-hunting/support/5/explanation": {
+    "text": "The plural: [[die]].",
+    "source": "87a5726a"
+  },
+  "a2-30-flat-hunting/support/5/translation": {
+    "text": "Where are the keys that were on the table?",
+    "source": "e4669a66"
+  },
+  "a2-30-flat-hunting/support/6/explanation": {
+    "text": "He does the repairing (the subject): [[der]].",
+    "source": "3a105500"
+  },
+  "a2-30-flat-hunting/support/6/prompt": {
+    "text": "Complete: [[Das ist der Hausmeister, ___ alles repariert.]]",
+    "source": "ff37ab4a"
+  },
+  "a2-30-flat-hunting/support/7/explanation": {
+    "text": "[[du]] is the subject and the estate agent is the object: [[den]].",
+    "source": "0ae0fbce"
+  },
+  "a2-30-flat-hunting/support/7/translation": {
+    "text": "What is the name of the estate agent you met?",
+    "source": "70484b51"
+  },
+  "a2-30-flat-hunting/support/8/explanation": {
+    "text": "The verb [[hat]] is at the end of the relative clause.",
+    "source": "37e8defb"
+  },
+  "a2-30-flat-hunting/support/8/translation": {
+    "text": "I’m looking for a flat with a balcony.",
+    "source": "e0499d78"
+  },
+  "a2-30-flat-hunting/support/9/prompt": {
+    "text": "Where does the conjugated verb go in a relative clause?",
+    "source": "a7ddd559"
+  },
   "a2-30-flat-hunting/support/9/answer": {
     "text": "at the end",
     "source": "0769a92e"
+  },
+  "a2-30-flat-hunting/support/9/distractors/0": {
+    "text": "after the relative pronoun",
+    "source": "5d22273b"
   },
   "a2-30-flat-hunting/support/9/distractors/1": {
     "text": "At the beginning of the sentence",
     "source": "249751d9"
   },
+  "a2-30-flat-hunting/support/10/explanation": {
+    "text": "The auxiliary verb is at the end: [[gesehen haben]].",
+    "source": "08f07356"
+  },
+  "a2-30-flat-hunting/support/10/translation": {
+    "text": "The flat we saw is too small.",
+    "source": "9a73ed2c"
+  },
+  "a2-30-flat-hunting/support/11/prompt": {
+    "text": "Complete with the verb: [[Das ist die Nachbarin, die oben ___.]] (wohnen)",
+    "source": "662f2984"
+  },
+  "a2-30-flat-hunting/support/12/translation": {
+    "text": "I have a friend who lives in Hamburg.",
+    "source": "09bd3702"
+  },
+  "a2-30-flat-hunting/support/13/explanation": {
+    "text": "The conjugated modal verb is at the end.",
+    "source": "9f9bc6f6"
+  },
+  "a2-30-flat-hunting/support/13/translation": {
+    "text": "This is a room that you can rent.",
+    "source": "afe6bc08"
+  },
+  "a2-30-flat-hunting/support/14/explanation": {
+    "text": "[[der dort steht]]: the verb at the end.",
+    "source": "7c46008f"
+  },
   "a2-30-flat-hunting/support/14/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "word/der Mietvertrag/meaning": {
+    "text": "the rental contract",
+    "source": "ed2b2272"
+  },
+  "word/der Mietvertrag/exampleTranslation": {
+    "text": "I’m signing the rental contract tomorrow.",
+    "source": "2a46158e"
+  },
+  "word/die Kaution/meaning": {
+    "text": "the deposit",
+    "source": "4e903c1a"
+  },
+  "word/die Kaution/exampleTranslation": {
+    "text": "The deposit is three months’ rent.",
+    "source": "1da64e52"
+  },
+  "word/die Kaltmiete/meaning": {
+    "text": "the rent without bills",
+    "source": "364814d1"
+  },
+  "word/die Kaltmiete/exampleTranslation": {
+    "text": "The rent without bills is 600 euros.",
+    "source": "cb9149b3"
+  },
+  "word/die Warmmiete/meaning": {
+    "text": "the rent including bills",
+    "source": "583d1a0e"
+  },
+  "word/die Warmmiete/exampleTranslation": {
+    "text": "With heating the rent is 750 euros.",
+    "source": "3b723622"
+  },
+  "word/der Makler/meaning": {
+    "text": "the estate agent",
+    "source": "b4be93d2"
+  },
+  "word/der Makler/exampleTranslation": {
+    "text": "The estate agent is showing us the flat.",
+    "source": "559a457e"
+  },
+  "word/die Provision/meaning": {
+    "text": "the commission",
+    "source": "8e7e921b"
+  },
+  "word/die Provision/exampleTranslation": {
+    "text": "You don’t pay any commission for this flat.",
+    "source": "3093a5d9"
+  },
+  "word/die Besichtigung/meaning": {
+    "text": "the viewing",
+    "source": "9d512b02"
+  },
+  "word/die Besichtigung/exampleTranslation": {
+    "text": "The viewing is on Saturday at ten.",
+    "source": "eb79f58e"
+  },
+  "word/der Mieter/meaning": {
+    "text": "the tenant (male)",
+    "source": "62036d42"
+  },
+  "word/der Mieter/exampleTranslation": {
+    "text": "The new tenant is moving in in May.",
+    "source": "e2ceb671"
+  },
+  "word/die Mieterin/meaning": {
+    "text": "the tenant (female)",
+    "source": "e5d7e445"
+  },
+  "word/die Mieterin/exampleTranslation": {
+    "text": "The tenant on the third floor is very nice.",
+    "source": "b96b45ff"
+  },
+  "word/der Altbau/meaning": {
+    "text": "the old building",
+    "source": "4e94919d"
+  },
+  "word/der Altbau/exampleTranslation": {
+    "text": "The flat is in a lovely old building.",
+    "source": "e5012288"
+  },
+  "word/der Neubau/meaning": {
+    "text": "the new building",
+    "source": "18a6486d"
+  },
+  "word/der Neubau/exampleTranslation": {
+    "text": "There is a lift in the new building.",
+    "source": "b9598649"
+  },
+  "word/die Einbauküche/meaning": {
+    "text": "the fitted kitchen",
+    "source": "16effef2"
+  },
+  "word/die Einbauküche/exampleTranslation": {
+    "text": "The flat has a fitted kitchen.",
+    "source": "040e7427"
+  },
+  "word/die Heizung/meaning": {
+    "text": "the heating",
+    "source": "4c7ab0c9"
+  },
+  "word/die Heizung/exampleTranslation": {
+    "text": "The heating doesn’t work.",
+    "source": "b5c9925f"
+  },
+  "word/renoviert/meaning": {
+    "text": "renovated",
+    "source": "6321d819"
+  },
+  "word/renoviert/exampleTranslation": {
+    "text": "The kitchen has just been renovated.",
+    "source": "78bc621a"
+  },
+  "word/zentral/meaning": {
+    "text": "central",
+    "source": "1f8e8caf"
+  },
+  "word/zentral/exampleTranslation": {
+    "text": "The flat is in a very central location.",
+    "source": "6e70e3c1"
+  },
+  "word/das Erdgeschoss/meaning": {
+    "text": "the ground floor",
+    "source": "1f43e965"
+  },
+  "word/das Erdgeschoss/exampleTranslation": {
+    "text": "We live on the ground floor.",
+    "source": "69f0498b"
+  },
+  "word/die Etage/meaning": {
+    "text": "the floor, the storey",
+    "source": "ac48ffc2"
+  },
+  "word/die Etage/exampleTranslation": {
+    "text": "Which floor do you live on?",
+    "source": "613bfbf4"
+  },
+  "word/die Wohngemeinschaft/meaning": {
+    "text": "the shared flat",
+    "source": "7f38f3e2"
+  },
+  "word/die Wohngemeinschaft/exampleTranslation": {
+    "text": "I live in a shared flat with three students.",
+    "source": "f893e2a1"
+  },
+  "word/das Haustier/meaning": {
+    "text": "the pet",
+    "source": "8d6de917"
+  },
+  "word/das Haustier/exampleTranslation": {
+    "text": "Pets are not allowed in the flat.",
+    "source": "7f7ee55a"
+  },
+  "word/die Lage/meaning": {
+    "text": "the location",
+    "source": "682bfa76"
+  },
+  "word/die Lage/exampleTranslation": {
+    "text": "The location is great: the station is close by.",
+    "source": "65bae51a"
+  },
+  "word/die Kündigung/meaning": {
+    "text": "the notice (to end a contract)",
+    "source": "a096c234"
+  },
+  "word/die Kündigung/exampleTranslation": {
+    "text": "Notice must be given in writing.",
+    "source": "e528b93c"
+  },
+  "word/die Garage/meaning": {
+    "text": "the garage (for parking)",
+    "source": "2f35887e"
+  },
+  "word/die Garage/exampleTranslation": {
+    "text": "The car is in the garage.",
+    "source": "f30bd1d6"
+  },
+  "word/das Hochhaus/meaning": {
+    "text": "the high-rise building",
+    "source": "17f4d0c0"
+  },
+  "word/das Hochhaus/exampleTranslation": {
+    "text": "She lives on the tenth floor of a high-rise.",
+    "source": "b34f2332"
   }
 }

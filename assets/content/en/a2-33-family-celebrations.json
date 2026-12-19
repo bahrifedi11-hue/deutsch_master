@@ -1,10 +1,438 @@
 {
+  "a2-33-family-celebrations/title": {
+    "text": "Family celebrations: two objects",
+    "source": "4e09a9e1"
+  },
+  "a2-33-family-celebrations/sections/0/title": {
+    "text": "The person and the thing",
+    "source": "d1fcc8bd"
+  },
+  "a2-33-family-celebrations/sections/0/body": {
+    "text": "geben, schenken, schicken, zeigen, bringen and überreichen take two objects: the person is in the dative (to whom?) and the thing is in the accusative (what?):\n[[Wir schenken dem Brautpaar einen Gutschein.]]",
+    "source": "0c119d1b"
+  },
+  "a2-33-family-celebrations/sections/1/title": {
+    "text": "The order",
+    "source": "b810cd69"
+  },
+  "a2-33-family-celebrations/sections/1/body": {
+    "text": "The rule depends on the kind of objects:",
+    "source": "6698522a"
+  },
+  "a2-33-family-celebrations/sections/1/phrases/0/translation": {
+    "text": "two nouns: dative before accusative",
+    "source": "10fec584"
+  },
+  "a2-33-family-celebrations/sections/1/phrases/1/translation": {
+    "text": "pronoun and noun: the pronoun first",
+    "source": "36d66438"
+  },
+  "a2-33-family-celebrations/sections/1/phrases/2/translation": {
+    "text": "pronoun and noun: the pronoun first",
+    "source": "36d66438"
+  },
+  "a2-33-family-celebrations/sections/1/phrases/3/translation": {
+    "text": "two pronouns: accusative before dative",
+    "source": "2f4cf334"
+  },
+  "a2-33-family-celebrations/sections/2/title": {
+    "text": "A reminder of the pronouns",
+    "source": "a95d3c29"
+  },
+  "a2-33-family-celebrations/sections/2/body": {
+    "text": "Accusative: ihn, sie, es, sie\nDative: ihm, ihr, ihm, ihnen\n[[Zeig mir das Foto!]] → [[Zeig es mir!]]",
+    "source": "92ba1580"
+  },
+  "a2-33-family-celebrations/examples/0/translation": {
+    "text": "The grandparents are giving the baby a teddy bear.",
+    "source": "dc182f68"
+  },
+  "a2-33-family-celebrations/examples/1/translation": {
+    "text": "I’ll show you the photos of the wedding.",
+    "source": "3c5a0218"
+  },
+  "a2-33-family-celebrations/examples/2/translation": {
+    "text": "The best man brings the groom the rings.",
+    "source": "6533dc6b"
+  },
+  "a2-33-family-celebrations/examples/3/translation": {
+    "text": "Do you have the invitation? – Yes, Lisa sent it to me.",
+    "source": "8d46908f"
+  },
+  "a2-33-family-celebrations/examples/4/translation": {
+    "text": "We will present it to them after the ceremony.",
+    "source": "a00993e3"
+  },
+  "a2-33-family-celebrations/exercises/0/explanation": {
+    "text": "The person is in the dative: [[das Brautpaar → dem Brautpaar]].",
+    "source": "a0d7c9ff"
+  },
+  "a2-33-family-celebrations/exercises/0/translation": {
+    "text": "We are giving the bride and groom a coffee machine.",
+    "source": "cd520fe9"
+  },
+  "a2-33-family-celebrations/exercises/1/explanation": {
+    "text": "Two nouns: the dative ([[meiner Schwester]]) before the accusative.",
+    "source": "6426627f"
+  },
+  "a2-33-family-celebrations/exercises/1/prompt": {
+    "text": "Which order is correct?",
+    "source": "c0f8f288"
+  },
+  "a2-33-family-celebrations/exercises/2/explanation": {
+    "text": "Two pronouns: the accusative ([[es]] for [[das Foto]]) before the dative ([[dir]]).",
+    "source": "22816d8d"
+  },
+  "a2-33-family-celebrations/exercises/2/translation": {
+    "text": "The photo? I’ll show it to you tomorrow.",
+    "source": "d7fab37b"
+  },
+  "a2-33-family-celebrations/exercises/3/explanation": {
+    "text": "Pronoun and noun: the pronoun [[ihm]] first.",
+    "source": "92c93ad6"
+  },
+  "a2-33-family-celebrations/exercises/3/translation": {
+    "text": "We are giving him a voucher.",
+    "source": "a26ba9a9"
+  },
+  "a2-33-family-celebrations/exercises/4/explanation": {
+    "text": "[[der Ring]] in the accusative is [[ihn]], before [[ihr]].",
+    "source": "56980374"
+  },
+  "a2-33-family-celebrations/exercises/4/prompt": {
+    "text": "Complete: [[Der Ring? Er hat ___ ihr bei der Verlobung gegeben.]]",
+    "source": "5c736cd5"
+  },
+  "a2-33-family-celebrations/quiz/0/translation": {
+    "text": "The photographer sends the guests the photos.",
+    "source": "065446e7"
+  },
+  "a2-33-family-celebrations/quiz/1/translation": {
+    "text": "I’m bringing my grandma a piece of cake.",
+    "source": "544bb4ee"
+  },
   "a2-33-family-celebrations/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-33-family-celebrations/quiz/3/translation": {
+    "text": "The invitation? I’ll send it to you today. (plural)",
+    "source": "86b609fc"
+  },
+  "a2-33-family-celebrations/quiz/4/translation": {
+    "text": "I’ll give it back to you tomorrow.",
+    "source": "86d212f9"
+  },
+  "a2-33-family-celebrations/support/0/explanation": {
+    "text": "The plural in the dative: [[den Gästen]].",
+    "source": "dcf78a64"
+  },
+  "a2-33-family-celebrations/support/0/translation": {
+    "text": "She is showing the guests the wedding dress.",
+    "source": "b8a534b8"
+  },
+  "a2-33-family-celebrations/support/1/explanation": {
+    "text": "The person who gets the present: dative.",
+    "source": "e3173070"
+  },
+  "a2-33-family-celebrations/support/1/prompt": {
+    "text": "In [[Ich schenke dem Kind einen Ball.]] what is in the dative?",
+    "source": "f0c26ddb"
+  },
+  "a2-33-family-celebrations/support/2/explanation": {
+    "text": "[[der Bräutigam]] in the dative: [[dem]].",
+    "source": "c2f207ed"
+  },
+  "a2-33-family-celebrations/support/2/translation": {
+    "text": "We present the rings to the groom.",
+    "source": "10c507cc"
+  },
+  "a2-33-family-celebrations/support/3/explanation": {
+    "text": "The feminine in the dative: [[meiner]].",
+    "source": "205114a0"
+  },
+  "a2-33-family-celebrations/support/3/prompt": {
+    "text": "Complete: [[Ich schicke ___ Schwiegermutter eine Karte.]] (meine)",
+    "source": "6af45405"
+  },
+  "a2-33-family-celebrations/support/4/explanation": {
+    "text": "Two nouns: the dative [[dem Enkel]] before the accusative.",
+    "source": "d0967979"
+  },
+  "a2-33-family-celebrations/support/4/translation": {
+    "text": "Grandpa is giving his grandson a present.",
+    "source": "9c3d097a"
+  },
+  "a2-33-family-celebrations/support/5/explanation": {
+    "text": "The thing is in the accusative: [[eine Reise]].",
+    "source": "0e98eefe"
+  },
+  "a2-33-family-celebrations/support/5/translation": {
+    "text": "We are giving our parents a trip.",
+    "source": "e5712781"
+  },
+  "a2-33-family-celebrations/support/6/explanation": {
+    "text": "The feminine person in the dative: [[ihrer Freundin]].",
+    "source": "f3913e8c"
+  },
+  "a2-33-family-celebrations/support/6/prompt": {
+    "text": "Complete: [[Die Braut zeigt ___ Freundin den Ring.]]",
+    "source": "8be74bd5"
+  },
+  "a2-33-family-celebrations/support/7/explanation": {
+    "text": "Two pronouns: the accusative ([[ihn]]) before the dative.",
+    "source": "df99005a"
+  },
+  "a2-33-family-celebrations/support/7/translation": {
+    "text": "The cake is for Grandma. I’m taking it to her.",
+    "source": "9afe77ce"
+  },
+  "a2-33-family-celebrations/support/8/prompt": {
+    "text": "What is the order with two pronouns?",
+    "source": "7a0b4628"
+  },
+  "a2-33-family-celebrations/support/8/answer": {
+    "text": "accusative before dative",
+    "source": "18c179b0"
+  },
+  "a2-33-family-celebrations/support/8/distractors/0": {
+    "text": "dative before accusative",
+    "source": "57f717de"
+  },
+  "a2-33-family-celebrations/support/8/distractors/1": {
+    "text": "it doesn’t matter",
+    "source": "aa0cd004"
+  },
+  "a2-33-family-celebrations/support/9/explanation": {
+    "text": "The pronoun for the person is in the dative: [[ihm]], before the noun.",
+    "source": "430612e5"
+  },
+  "a2-33-family-celebrations/support/9/translation": {
+    "text": "I’m giving him a watch.",
+    "source": "49e61224"
+  },
+  "a2-33-family-celebrations/support/10/explanation": {
+    "text": "[[die Fotos]] in the accusative is [[sie]], before [[euch]].",
+    "source": "88ebd914"
+  },
+  "a2-33-family-celebrations/support/10/prompt": {
+    "text": "Complete: [[Die Fotos? Ich schicke ___ euch morgen.]]",
+    "source": "0ee8e7e1"
+  },
+  "a2-33-family-celebrations/support/11/explanation": {
+    "text": "[[es]] (accusative) before [[ihnen]] (dative).",
+    "source": "c63f617e"
+  },
+  "a2-33-family-celebrations/support/11/translation": {
+    "text": "We’ll give it to them after the party.",
+    "source": "f266cc4b"
+  },
+  "a2-33-family-celebrations/support/12/explanation": {
+    "text": "The person is in the dative: [[mir]].",
+    "source": "fd07c69b"
+  },
+  "a2-33-family-celebrations/support/12/translation": {
+    "text": "Please show me the video!",
+    "source": "f10238dc"
+  },
+  "a2-33-family-celebrations/support/13/explanation": {
+    "text": "Pronoun and noun: the pronoun [[ihn]] first.",
+    "source": "92d84987"
+  },
   "a2-33-family-celebrations/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-33-family-celebrations/support/14/explanation": {
+    "text": "[[das Brautkleid]] in the accusative: [[es]].",
+    "source": "03bb243a"
+  },
+  "a2-33-family-celebrations/support/14/translation": {
+    "text": "The wedding dress? Her mother gave it to her.",
+    "source": "a084a487"
+  },
+  "word/die Geburt/meaning": {
+    "text": "the birth",
+    "source": "57c9531e"
+  },
+  "word/die Geburt/exampleTranslation": {
+    "text": "Congratulations on the birth of your daughter!",
+    "source": "0261af32"
+  },
+  "word/die Verlobung/meaning": {
+    "text": "the engagement",
+    "source": "fd324320"
+  },
+  "word/die Verlobung/exampleTranslation": {
+    "text": "We are celebrating the engagement with close family and friends.",
+    "source": "427a4260"
+  },
+  "word/sich verloben/meaning": {
+    "text": "to get engaged",
+    "source": "c18b670a"
+  },
+  "word/sich verloben/exampleTranslation": {
+    "text": "My brother has got engaged to Sara.",
+    "source": "559554e2"
+  },
+  "word/das Brautpaar/meaning": {
+    "text": "the bride and groom",
+    "source": "7248774f"
+  },
+  "word/das Brautpaar/exampleTranslation": {
+    "text": "The bride and groom dance first.",
+    "source": "38df6d27"
+  },
+  "word/die Braut/meaning": {
+    "text": "the bride",
+    "source": "63c4d825"
+  },
+  "word/die Braut/exampleTranslation": {
+    "text": "The bride looks beautiful.",
+    "source": "e78d4b9b"
+  },
+  "word/der Bräutigam/meaning": {
+    "text": "the groom",
+    "source": "3d6bc01f"
+  },
+  "word/der Bräutigam/exampleTranslation": {
+    "text": "The groom is very nervous.",
+    "source": "40057d9b"
+  },
+  "word/das Jubiläum/meaning": {
+    "text": "the anniversary",
+    "source": "9bf5fd47"
+  },
+  "word/das Jubiläum/exampleTranslation": {
+    "text": "The company is celebrating its 50th anniversary.",
+    "source": "06d3dacf"
+  },
+  "word/der Hochzeitstag/meaning": {
+    "text": "the wedding anniversary",
+    "source": "9dca67ba"
+  },
+  "word/der Hochzeitstag/exampleTranslation": {
+    "text": "Today is our tenth wedding anniversary.",
+    "source": "6b6bc2e2"
+  },
+  "word/die Verwandten/meaning": {
+    "text": "the relatives",
+    "source": "fd56dc99"
+  },
+  "word/die Verwandten/exampleTranslation": {
+    "text": "All our relatives are coming to the wedding.",
+    "source": "2d6baba9"
+  },
+  "word/der Schwiegervater/meaning": {
+    "text": "the father-in-law",
+    "source": "60379f57"
+  },
+  "word/der Schwiegervater/exampleTranslation": {
+    "text": "My father-in-law cooks very well.",
+    "source": "2df2df94"
+  },
+  "word/die Schwiegermutter/meaning": {
+    "text": "the mother-in-law",
+    "source": "92f32ab8"
+  },
+  "word/die Schwiegermutter/exampleTranslation": {
+    "text": "My mother-in-law is visiting us on Sunday.",
+    "source": "9d9ff2af"
+  },
+  "word/der Schwager/meaning": {
+    "text": "the brother-in-law",
+    "source": "370bc0d1"
+  },
+  "word/der Schwager/exampleTranslation": {
+    "text": "My brother-in-law lives in Graz.",
+    "source": "e7aa35f3"
+  },
+  "word/die Schwägerin/meaning": {
+    "text": "the sister-in-law",
+    "source": "7fab661e"
+  },
+  "word/die Schwägerin/exampleTranslation": {
+    "text": "My sister-in-law helps with the cooking.",
+    "source": "d77b7d5e"
+  },
+  "word/die Gästeliste/meaning": {
+    "text": "the guest list",
+    "source": "30a57c5e"
+  },
+  "word/die Gästeliste/exampleTranslation": {
+    "text": "There are 120 names on the guest list.",
+    "source": "f9c9cf08"
+  },
+  "word/der Saal/meaning": {
+    "text": "the hall (for events)",
+    "source": "1bb65a43"
+  },
+  "word/der Saal/exampleTranslation": {
+    "text": "We have hired a big hall.",
+    "source": "37235fb0"
+  },
+  "word/das Buffet/meaning": {
+    "text": "the buffet",
+    "source": "4d112d45"
+  },
+  "word/das Buffet/exampleTranslation": {
+    "text": "The buffet is open!",
+    "source": "40f95cae"
+  },
+  "word/das Brautkleid/meaning": {
+    "text": "the wedding dress",
+    "source": "d7223e3e"
+  },
+  "word/das Brautkleid/exampleTranslation": {
+    "text": "The wedding dress was a present from her mother.",
+    "source": "52b4753a"
+  },
+  "word/der Fotograf/meaning": {
+    "text": "the photographer",
+    "source": "393e73cc"
+  },
+  "word/der Fotograf/exampleTranslation": {
+    "text": "The photographer is taking a photo of the whole family.",
+    "source": "de82c6ca"
+  },
+  "word/die Rede/meaning": {
+    "text": "the speech",
+    "source": "92489ba2"
+  },
+  "word/die Rede/exampleTranslation": {
+    "text": "The bride’s father gives a speech.",
+    "source": "eeb25301"
+  },
+  "word/anstoßen/meaning": {
+    "text": "to clink glasses, to drink a toast",
+    "source": "9dc945d9"
+  },
+  "word/anstoßen/exampleTranslation": {
+    "text": "Let’s drink a toast to the bride and groom!",
+    "source": "aee08d66"
+  },
+  "word/die Zeremonie/meaning": {
+    "text": "the ceremony",
+    "source": "d6a41076"
+  },
+  "word/die Zeremonie/exampleTranslation": {
+    "text": "The ceremony starts at 2 p.m.",
+    "source": "edc66a93"
+  },
+  "word/der Trauzeuge/meaning": {
+    "text": "the best man, the witness",
+    "source": "6d19436a"
+  },
+  "word/der Trauzeuge/exampleTranslation": {
+    "text": "My best friend is my best man.",
+    "source": "3f0a64f7"
+  },
+  "word/überreichen/meaning": {
+    "text": "to present, to hand over",
+    "source": "4384319b"
+  },
+  "word/überreichen/exampleTranslation": {
+    "text": "We are presenting the gift to the bride and groom.",
+    "source": "f8ed9ffd"
   }
 }

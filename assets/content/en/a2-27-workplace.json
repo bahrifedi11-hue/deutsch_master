@@ -1,18 +1,418 @@
 {
+  "a2-27-workplace/title": {
+    "text": "At the workplace: zu + infinitive",
+    "source": "6caed1fd"
+  },
+  "a2-27-workplace/sections/0/title": {
+    "text": "zu + infinitive at the end",
+    "source": "9fd4e1a0"
+  },
+  "a2-27-workplace/sections/0/body": {
+    "text": "After some verbs and phrases there is a comma, then [[zu]] + infinitive at the end of the sentence:\n[[Ich versuche, pünktlich zu sein.]] (I try to be on time)",
+    "source": "5e0c0451"
+  },
+  "a2-27-workplace/sections/0/phrases/0/translation": {
+    "text": "to try to",
+    "source": "d9a6b4e2"
+  },
+  "a2-27-workplace/sections/0/phrases/1/translation": {
+    "text": "to forget to",
+    "source": "c90c9448"
+  },
+  "a2-27-workplace/sections/0/phrases/2/translation": {
+    "text": "to start / to stop (doing)",
+    "source": "07bfff8e"
+  },
+  "a2-27-workplace/sections/0/phrases/3/translation": {
+    "text": "to intend to",
+    "source": "24f5bf63"
+  },
+  "a2-27-workplace/sections/0/phrases/4/translation": {
+    "text": "to feel like (doing) / to have time to",
+    "source": "4ad8c2a1"
+  },
+  "a2-27-workplace/sections/0/phrases/5/translation": {
+    "text": "It is important / hard to",
+    "source": "28a2ed8d"
+  },
+  "a2-27-workplace/sections/1/title": {
+    "text": "With a separable verb",
+    "source": "32878ee9"
+  },
+  "a2-27-workplace/sections/1/body": {
+    "text": "[[zu]] goes between the prefix and the verb, and it is all written as one word:\n[[anrufen → anzurufen]]: [[Vergiss nicht, die Kollegen anzurufen.]]\n[[vorbereiten → vorzubereiten]].",
+    "source": "d1da44d6"
+  },
+  "a2-27-workplace/sections/2/title": {
+    "text": "No zu after modal verbs",
+    "source": "321ebdef"
+  },
+  "a2-27-workplace/sections/2/body": {
+    "text": "After können, müssen, wollen, dürfen, sollen and möchten we do not use [[zu]]:\n[[Ich muss arbeiten.]] but [[Ich habe keine Lust zu arbeiten.]]",
+    "source": "3350fc45"
+  },
+  "a2-27-workplace/examples/0/translation": {
+    "text": "I forgot to send off the email.",
+    "source": "74b9ecde"
+  },
+  "a2-27-workplace/examples/1/translation": {
+    "text": "It is important to meet the deadline.",
+    "source": "413c47d8"
+  },
+  "a2-27-workplace/examples/2/translation": {
+    "text": "We intend to finish the project in May.",
+    "source": "9300274a"
+  },
+  "a2-27-workplace/examples/3/translation": {
+    "text": "Do you have time to help me for a moment?",
+    "source": "52b10306"
+  },
+  "a2-27-workplace/examples/4/translation": {
+    "text": "He has started learning English.",
+    "source": "49036e76"
+  },
+  "a2-27-workplace/exercises/0/explanation": {
+    "text": "After [[versuchen]]: [[zu]] + infinitive.",
+    "source": "660144c3"
+  },
+  "a2-27-workplace/exercises/0/translation": {
+    "text": "I’m trying to leave earlier today.",
+    "source": "77be5738"
+  },
+  "a2-27-workplace/exercises/1/explanation": {
+    "text": "With a separable verb: [[anzurufen]] as one word.",
+    "source": "b8e84866"
+  },
   "a2-27-workplace/exercises/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-27-workplace/exercises/2/explanation": {
+    "text": "After [[müssen]] there is no [[zu]].",
+    "source": "f97899e7"
+  },
+  "a2-27-workplace/exercises/2/translation": {
+    "text": "I have to work for a long time today.",
+    "source": "fa1b8828"
+  },
+  "a2-27-workplace/exercises/3/translation": {
+    "text": "It is important to be on time.",
+    "source": "a5a543b4"
+  },
+  "a2-27-workplace/exercises/4/prompt": {
+    "text": "Complete: [[Ich habe vor, das Meeting ___.]] (vorbereiten)",
+    "source": "0ea1f840"
+  },
+  "a2-27-workplace/quiz/0/translation": {
+    "text": "Do you feel like going to the cinema with us?",
+    "source": "e739499f"
   },
   "a2-27-workplace/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-27-workplace/quiz/2/translation": {
+    "text": "He forgot to close the door.",
+    "source": "1a22efdc"
+  },
+  "a2-27-workplace/quiz/3/translation": {
+    "text": "We can work together tomorrow.",
+    "source": "2b9a334f"
+  },
+  "a2-27-workplace/quiz/4/translation": {
+    "text": "I’m trying to do more sport.",
+    "source": "2ef387bf"
+  },
+  "a2-27-workplace/support/0/translation": {
+    "text": "It is hard to find a flat.",
+    "source": "4d060231"
+  },
+  "a2-27-workplace/support/1/prompt": {
+    "text": "Where does [[zu]] + infinitive go?",
+    "source": "ab2cafa1"
+  },
+  "a2-27-workplace/support/1/answer": {
+    "text": "at the end of the sentence, after the comma",
+    "source": "6a65c4ad"
+  },
+  "a2-27-workplace/support/1/distractors/0": {
+    "text": "straight after the first verb",
+    "source": "17b94a8b"
+  },
   "a2-27-workplace/support/1/distractors/1": {
     "text": "At the beginning of the sentence",
     "source": "249751d9"
   },
+  "a2-27-workplace/support/2/explanation": {
+    "text": "After [[zu]] comes the infinitive: [[zu rauchen]].",
+    "source": "940515ce"
+  },
+  "a2-27-workplace/support/2/translation": {
+    "text": "She has stopped smoking cigarettes.",
+    "source": "816231cb"
+  },
+  "a2-27-workplace/support/3/prompt": {
+    "text": "Complete: [[Ich habe keine Lust, heute ___ kochen.]]",
+    "source": "6e06f827"
+  },
+  "a2-27-workplace/support/4/translation": {
+    "text": "We are starting to plan the project.",
+    "source": "ddd79c6e"
+  },
+  "a2-27-workplace/support/5/translation": {
+    "text": "Don’t forget to buy bread!",
+    "source": "8e4d06f2"
+  },
+  "a2-27-workplace/support/6/explanation": {
+    "text": "[[einhalten]] is separable: [[einzuhalten]].",
+    "source": "6f3dc9bb"
+  },
+  "a2-27-workplace/support/6/prompt": {
+    "text": "Complete: [[Ich versuche, ___]]",
+    "source": "eff13b53"
+  },
+  "a2-27-workplace/support/7/translation": {
+    "text": "I intend to get up early tomorrow.",
+    "source": "8d0274a2"
+  },
+  "a2-27-workplace/support/8/explanation": {
+    "text": "[[Ich muss gehen.]] without [[zu]].",
+    "source": "d3736c7d"
+  },
+  "a2-27-workplace/support/8/prompt": {
+    "text": "After which verbs do we not use [[zu]]?",
+    "source": "b7f74ba5"
+  },
+  "a2-27-workplace/support/8/answer": {
+    "text": "after [[müssen]] and [[können]]",
+    "source": "86d524f2"
+  },
+  "a2-27-workplace/support/8/distractors/0": {
+    "text": "after [[versuchen]]",
+    "source": "74fbe7a6"
+  },
+  "a2-27-workplace/support/8/distractors/1": {
+    "text": "after [[vergessen]]",
+    "source": "61d67117"
+  },
+  "a2-27-workplace/support/9/explanation": {
+    "text": "After [[sollen]] there is no [[zu]].",
+    "source": "8ea25825"
+  },
+  "a2-27-workplace/support/9/translation": {
+    "text": "You are supposed to phone your colleague.",
+    "source": "8f881393"
+  },
+  "a2-27-workplace/support/10/prompt": {
+    "text": "Complete: [[Es ist wichtig, früh ___.]] (anfangen)",
+    "source": "6d66de39"
+  },
+  "a2-27-workplace/support/11/explanation": {
+    "text": "After [[möchte]] the infinitive has no [[zu]].",
+    "source": "e1700941"
+  },
+  "a2-27-workplace/support/11/translation": {
+    "text": "I’d like to go home earlier today.",
+    "source": "766ebb7c"
+  },
+  "a2-27-workplace/support/12/translation": {
+    "text": "Do you have time to pick me up from the station?",
+    "source": "925dbf70"
+  },
+  "a2-27-workplace/support/13/explanation": {
+    "text": "After [[müssen]] there is no [[zu]].",
+    "source": "f97899e7"
+  },
   "a2-27-workplace/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-27-workplace/support/14/translation": {
+    "text": "He forgot to switch on the printer.",
+    "source": "b1a2c9ae"
+  },
+  "word/der Arbeitsplatz/meaning": {
+    "text": "the workplace",
+    "source": "f2de2d53"
+  },
+  "word/der Arbeitsplatz/exampleTranslation": {
+    "text": "My desk at work is right by the window.",
+    "source": "8587df6a"
+  },
+  "word/der Mitarbeiter/meaning": {
+    "text": "the employee (male)",
+    "source": "ef45a10e"
+  },
+  "word/der Mitarbeiter/exampleTranslation": {
+    "text": "The company has 200 employees.",
+    "source": "07614f68"
+  },
+  "word/die Mitarbeiterin/meaning": {
+    "text": "the employee (female)",
+    "source": "c35a6f11"
+  },
+  "word/die Mitarbeiterin/exampleTranslation": {
+    "text": "The new employee’s name is Mrs Yilmaz.",
+    "source": "04d67a3b"
+  },
+  "word/das Team/meaning": {
+    "text": "the team",
+    "source": "83d7d990"
+  },
+  "word/das Team/exampleTranslation": {
+    "text": "Our team is made up of six people.",
+    "source": "53c00cd3"
+  },
+  "word/das Projekt/meaning": {
+    "text": "the project",
+    "source": "6f15881a"
+  },
+  "word/das Projekt/exampleTranslation": {
+    "text": "The project has to be finished by May.",
+    "source": "c2d43774"
+  },
+  "word/das Meeting/meaning": {
+    "text": "the meeting",
+    "source": "1875ed86"
+  },
+  "word/das Meeting/exampleTranslation": {
+    "text": "The meeting starts at ten o’clock.",
+    "source": "62533c8e"
+  },
+  "word/die Präsentation/meaning": {
+    "text": "the presentation",
+    "source": "58718983"
+  },
+  "word/die Präsentation/exampleTranslation": {
+    "text": "I’m preparing a presentation.",
+    "source": "a24201d0"
+  },
+  "word/präsentieren/meaning": {
+    "text": "to present",
+    "source": "5cde2ad6"
+  },
+  "word/präsentieren/exampleTranslation": {
+    "text": "Tomorrow I’m presenting our results.",
+    "source": "1146eadc"
+  },
+  "word/der Auftrag/meaning": {
+    "text": "the order, the assignment",
+    "source": "4d8cab8d"
+  },
+  "word/der Auftrag/exampleTranslation": {
+    "text": "We have received a big order.",
+    "source": "9ecb3835"
+  },
+  "word/die Verantwortung/meaning": {
+    "text": "the responsibility",
+    "source": "66cd9c9a"
+  },
+  "word/die Verantwortung/exampleTranslation": {
+    "text": "She has a lot of responsibility in the team.",
+    "source": "d5a19e47"
+  },
+  "word/verantwortlich/meaning": {
+    "text": "responsible",
+    "source": "bcf69bee"
+  },
+  "word/verantwortlich/exampleTranslation": {
+    "text": "Who is responsible for the project?",
+    "source": "b6f5cec5"
+  },
+  "word/die Pflicht/meaning": {
+    "text": "the duty",
+    "source": "b634c8e5"
+  },
+  "word/die Pflicht/exampleTranslation": {
+    "text": "You have to be on time here.",
+    "source": "ec086cff"
+  },
+  "word/organisieren/meaning": {
+    "text": "to organise",
+    "source": "7f7168c5"
+  },
+  "word/organisieren/exampleTranslation": {
+    "text": "I’m organising the Christmas party.",
+    "source": "e28c95c5"
+  },
+  "word/planen/meaning": {
+    "text": "to plan",
+    "source": "95e1c966"
+  },
+  "word/planen/exampleTranslation": {
+    "text": "We are planning the next project.",
+    "source": "f7d03d8c"
+  },
+  "word/die Dienstreise/meaning": {
+    "text": "the business trip",
+    "source": "dcd68641"
+  },
+  "word/die Dienstreise/exampleTranslation": {
+    "text": "Next week I’m on a business trip in Munich.",
+    "source": "9a06717e"
+  },
+  "word/die Zusammenarbeit/meaning": {
+    "text": "the cooperation",
+    "source": "a4de02af"
+  },
+  "word/die Zusammenarbeit/exampleTranslation": {
+    "text": "Thank you very much for the good cooperation!",
+    "source": "511743a5"
+  },
+  "word/zusammenarbeiten/meaning": {
+    "text": "to work together",
+    "source": "27fe9af4"
+  },
+  "word/zusammenarbeiten/exampleTranslation": {
+    "text": "We like working together.",
+    "source": "2d60df44"
+  },
+  "word/versuchen/meaning": {
+    "text": "to try",
+    "source": "96885378"
+  },
+  "word/versuchen/exampleTranslation": {
+    "text": "I try to be on time.",
+    "source": "965d4a6d"
+  },
+  "word/die Mittagspause/meaning": {
+    "text": "the lunch break",
+    "source": "e1ca54b2"
+  },
+  "word/die Mittagspause/exampleTranslation": {
+    "text": "In the lunch break we go to the canteen.",
+    "source": "a0028564"
+  },
+  "word/die Frist/meaning": {
+    "text": "the deadline",
+    "source": "78c580d4"
+  },
+  "word/die Frist/exampleTranslation": {
+    "text": "The deadline is on Friday.",
+    "source": "ca1ae0ad"
+  },
+  "word/der Erfolg/meaning": {
+    "text": "the success",
+    "source": "d1faa37c"
+  },
+  "word/der Erfolg/exampleTranslation": {
+    "text": "The project was a great success.",
+    "source": "ac330cd7"
+  },
+  "word/erfolgreich/meaning": {
+    "text": "successful",
+    "source": "f39fc6e4"
+  },
+  "word/erfolgreich/exampleTranslation": {
+    "text": "The presentation was very successful.",
+    "source": "05c56fd1"
+  },
+  "word/der Betrieb/meaning": {
+    "text": "the business, the firm",
+    "source": "a3d905a2"
+  },
+  "word/der Betrieb/exampleTranslation": {
+    "text": "He works in a small firm.",
+    "source": "7f9e128a"
   }
 }

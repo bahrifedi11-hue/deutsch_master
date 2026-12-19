@@ -1,23 +1,215 @@
 {
+  "a2-32-authorities/title": {
+    "text": "At a public office: polite requests",
+    "source": "a7de62bf"
+  },
+  "a2-32-authorities/sections/0/title": {
+    "text": "Könnten Sie …? and Würden Sie …?",
+    "source": "b858d550"
+  },
+  "a2-32-authorities/sections/0/body": {
+    "text": "These two forms are more polite than [[Können Sie …?]], with the infinitive at the end:\n[[Könnten Sie mir bitte das Formular erklären?]]\n[[Würden Sie bitte langsamer sprechen?]]",
+    "source": "bb009b3d"
+  },
+  "a2-32-authorities/sections/1/title": {
+    "text": "Ich hätte gern … and Dürfte ich …?",
+    "source": "be3a8e1f"
+  },
+  "a2-32-authorities/sections/1/body": {
+    "text": "To ask politely for something or for permission:",
+    "source": "541d2244"
+  },
+  "a2-32-authorities/sections/1/phrases/0/translation": {
+    "text": "very direct, can sound rude",
+    "source": "b2cddb95"
+  },
+  "a2-32-authorities/sections/1/phrases/1/translation": {
+    "text": "polite: I’d like an appointment",
+    "source": "17ff5d28"
+  },
+  "a2-32-authorities/sections/1/phrases/2/translation": {
+    "text": "May I ask a quick question?",
+    "source": "4c7917a2"
+  },
+  "a2-32-authorities/sections/1/phrases/3/translation": {
+    "text": "Could I have a pen, please?",
+    "source": "99fe722e"
+  },
   "a2-32-authorities/sections/2/title": {
     "text": "The forms",
     "source": "7f62d222"
+  },
+  "a2-32-authorities/sections/2/body": {
+    "text": "The forms are: ich könnte, du könntest, er könnte, wir könnten, Sie könnten\nand: ich dürfte, Sie dürften\nWe usually end a request with [[bitte]] and [[Vielen Dank!]]",
+    "source": "f2109a49"
+  },
+  "a2-32-authorities/examples/0/translation": {
+    "text": "Could you tell me where the citizens’ office is?",
+    "source": "aa64fc4f"
+  },
+  "a2-32-authorities/examples/1/translation": {
+    "text": "I’d like an appointment for the renewal.",
+    "source": "a1ad8bb0"
+  },
+  "a2-32-authorities/examples/2/translation": {
+    "text": "Would you certify the copy, please?",
+    "source": "a0af2067"
+  },
+  "a2-32-authorities/examples/3/translation": {
+    "text": "May I take the form home with me?",
+    "source": "a9021dfc"
+  },
+  "a2-32-authorities/examples/4/translation": {
+    "text": "Could you repeat that once more, please?",
+    "source": "5e88110d"
+  },
+  "a2-32-authorities/exercises/0/explanation": {
+    "text": "The polite request with [[Sie]]: [[Könnten]].",
+    "source": "f34d270c"
+  },
+  "a2-32-authorities/exercises/0/translation": {
+    "text": "Could you help me, please?",
+    "source": "f8ec2e00"
+  },
+  "a2-32-authorities/exercises/1/explanation": {
+    "text": "[[Ich hätte gern …]] instead of [[Ich will …]].",
+    "source": "0f3fec75"
+  },
+  "a2-32-authorities/exercises/1/prompt": {
+    "text": "Which request is the most polite?",
+    "source": "dfa39c24"
   },
   "a2-32-authorities/exercises/2/explanation": {
     "text": "The infinitive at the end.",
     "source": "04e2272c"
   },
+  "a2-32-authorities/exercises/2/translation": {
+    "text": "Would you speak more slowly, please?",
+    "source": "48f6c3f3"
+  },
+  "a2-32-authorities/exercises/3/explanation": {
+    "text": "[[Könnten]] first, and the infinitive [[erklären]] at the end.",
+    "source": "86e9803c"
+  },
+  "a2-32-authorities/exercises/3/translation": {
+    "text": "Could you explain the form to me?",
+    "source": "f6bf7d8c"
+  },
+  "a2-32-authorities/exercises/4/explanation": {
+    "text": "To ask for permission: [[Dürfte ich …?]]",
+    "source": "c727fabb"
+  },
+  "a2-32-authorities/exercises/4/prompt": {
+    "text": "Complete: [[___ ich kurz etwas fragen?]] (asking politely for permission)",
+    "source": "690cc545"
+  },
+  "a2-32-authorities/quiz/0/translation": {
+    "text": "Could you give me a ticket number, please?",
+    "source": "8ea15e98"
+  },
+  "a2-32-authorities/quiz/1/translation": {
+    "text": "I’d like an appointment on Monday.",
+    "source": "c4910d0d"
+  },
+  "a2-32-authorities/quiz/2/prompt": {
+    "text": "Complete with the most polite form: [[___ ich hier warten?]]",
+    "source": "ad020638"
+  },
   "a2-32-authorities/quiz/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-32-authorities/quiz/4/translation": {
+    "text": "Could you give me the address, please?",
+    "source": "d1cb7e01"
+  },
+  "a2-32-authorities/support/0/explanation": {
+    "text": "With [[Sie]]: [[Würden]].",
+    "source": "2f65410a"
+  },
+  "a2-32-authorities/support/0/translation": {
+    "text": "Would you spell that, please?",
+    "source": "748d4105"
+  },
+  "a2-32-authorities/support/1/explanation": {
+    "text": "The Konjunktiv II makes a request friendlier.",
+    "source": "31a6dc0e"
+  },
+  "a2-32-authorities/support/1/prompt": {
+    "text": "Why do we say [[Könnten Sie …?]] instead of [[Können Sie …?]]?",
+    "source": "b31a459b"
+  },
+  "a2-32-authorities/support/1/answer": {
+    "text": "because it is more polite",
+    "source": "c0748534"
+  },
+  "a2-32-authorities/support/1/distractors/0": {
+    "text": "because it is for the past",
+    "source": "f60f0925"
+  },
+  "a2-32-authorities/support/1/distractors/1": {
+    "text": "because it is only for the plural",
+    "source": "d6368d46"
+  },
+  "a2-32-authorities/support/2/explanation": {
+    "text": "With another verb in the infinitive: [[würde gern]].",
+    "source": "ca0e19ec"
+  },
+  "a2-32-authorities/support/2/translation": {
+    "text": "I’d like to renew my residence permit.",
+    "source": "aa9633c3"
+  },
+  "a2-32-authorities/support/3/prompt": {
+    "text": "Complete: [[Ich ___ gern eine Bescheinigung.]] (haben)",
+    "source": "0ef2018f"
+  },
+  "a2-32-authorities/support/4/explanation": {
+    "text": "[[Dürfte ich …?]] asks for permission.",
+    "source": "b034896b"
+  },
+  "a2-32-authorities/support/4/translation": {
+    "text": "May I open the window?",
+    "source": "87c86c27"
+  },
+  "a2-32-authorities/support/5/explanation": {
+    "text": "With [[du]]: [[Könntest]].",
+    "source": "159f379f"
+  },
+  "a2-32-authorities/support/5/translation": {
+    "text": "Could you help me for a moment, please?",
+    "source": "e316f9d3"
+  },
+  "a2-32-authorities/support/6/prompt": {
+    "text": "Which form do we use to ask politely for permission?",
+    "source": "c14768a4"
+  },
+  "a2-32-authorities/support/7/explanation": {
+    "text": "[[möchte]] is more polite than [[will]].",
+    "source": "c58b5d37"
+  },
+  "a2-32-authorities/support/7/translation": {
+    "text": "Hello, I’d like to see Mrs Schulz.",
+    "source": "0dc99aab"
   },
   "a2-32-authorities/support/8/explanation": {
     "text": "The infinitive at the end.",
     "source": "04e2272c"
   },
+  "a2-32-authorities/support/8/translation": {
+    "text": "Could you send me the forms, please?",
+    "source": "763f2071"
+  },
+  "a2-32-authorities/support/9/prompt": {
+    "text": "Where does the infinitive go in [[Könnten Sie …?]]?",
+    "source": "eeebfb3b"
+  },
   "a2-32-authorities/support/9/answer": {
     "text": "At the end of the sentence",
     "source": "e6672595"
+  },
+  "a2-32-authorities/support/9/distractors/0": {
+    "text": "straight after [[Sie]]",
+    "source": "18bad6bb"
   },
   "a2-32-authorities/support/9/distractors/1": {
     "text": "At the beginning of the sentence",
@@ -27,6 +219,30 @@
     "text": "The infinitive at the end.",
     "source": "04e2272c"
   },
+  "a2-32-authorities/support/10/prompt": {
+    "text": "Complete: [[Würden Sie bitte hier ___?]] (unterschreiben)",
+    "source": "468230f9"
+  },
+  "a2-32-authorities/support/11/explanation": {
+    "text": "[[Würden Sie …]], and the infinitive [[geben]] at the end.",
+    "source": "ecbdb8b0"
+  },
+  "a2-32-authorities/support/11/translation": {
+    "text": "Would you give me an appointment, please?",
+    "source": "f911cc22"
+  },
+  "a2-32-authorities/support/12/explanation": {
+    "text": "The infinitive [[stellen]] at the end.",
+    "source": "c403a1d3"
+  },
+  "a2-32-authorities/support/12/translation": {
+    "text": "May I ask you a question?",
+    "source": "50564d28"
+  },
+  "a2-32-authorities/support/13/explanation": {
+    "text": "The infinitive [[wiederholen]] at the end.",
+    "source": "1b26148a"
+  },
   "a2-32-authorities/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
@@ -34,5 +250,193 @@
   "a2-32-authorities/support/14/explanation": {
     "text": "The infinitive at the end.",
     "source": "04e2272c"
+  },
+  "a2-32-authorities/support/14/translation": {
+    "text": "Would you certify the copy, please?",
+    "source": "a0af2067"
+  },
+  "word/könnten/meaning": {
+    "text": "could (you)? (polite)",
+    "source": "150ff5e0"
+  },
+  "word/könnten/exampleTranslation": {
+    "text": "Could you help me, please?",
+    "source": "f8ec2e00"
+  },
+  "word/das Bürgeramt/meaning": {
+    "text": "the citizens’ office",
+    "source": "bac02e3b"
+  },
+  "word/das Bürgeramt/exampleTranslation": {
+    "text": "I register my new address at the citizens’ office.",
+    "source": "4a2f4246"
+  },
+  "word/die Ausländerbehörde/meaning": {
+    "text": "the immigration office",
+    "source": "f6ef2e84"
+  },
+  "word/die Ausländerbehörde/exampleTranslation": {
+    "text": "I have an appointment at the immigration office.",
+    "source": "e0a7f647"
+  },
+  "word/die Aufenthaltserlaubnis/meaning": {
+    "text": "the residence permit",
+    "source": "7e427279"
+  },
+  "word/die Aufenthaltserlaubnis/exampleTranslation": {
+    "text": "My residence permit is valid for two years.",
+    "source": "8514392c"
+  },
+  "word/verlängern/meaning": {
+    "text": "to renew, to extend",
+    "source": "1182fb10"
+  },
+  "word/verlängern/exampleTranslation": {
+    "text": "I have to renew my passport.",
+    "source": "bf0e3e86"
+  },
+  "word/die Verlängerung/meaning": {
+    "text": "the renewal, the extension",
+    "source": "74d16b30"
+  },
+  "word/die Verlängerung/exampleTranslation": {
+    "text": "You need a photo for the renewal.",
+    "source": "d9048229"
+  },
+  "word/die Bescheinigung/meaning": {
+    "text": "the certificate, the written confirmation",
+    "source": "b1088e13"
+  },
+  "word/die Bescheinigung/exampleTranslation": {
+    "text": "I need a written confirmation from my employer.",
+    "source": "3ce4d11a"
+  },
+  "word/der Nachweis/meaning": {
+    "text": "the proof",
+    "source": "7b141c54"
+  },
+  "word/der Nachweis/exampleTranslation": {
+    "text": "Please bring proof of your income with you.",
+    "source": "3ce1aa33"
+  },
+  "word/beglaubigen/meaning": {
+    "text": "to certify (a document)",
+    "source": "234e9d88"
+  },
+  "word/beglaubigen/exampleTranslation": {
+    "text": "The copy must be certified.",
+    "source": "53819e48"
+  },
+  "word/die Wartenummer/meaning": {
+    "text": "the ticket number (in a queue)",
+    "source": "2c7858b3"
+  },
+  "word/die Wartenummer/exampleTranslation": {
+    "text": "Please take a ticket number.",
+    "source": "6bf5cbbd"
+  },
+  "word/der Sachbearbeiter/meaning": {
+    "text": "the case officer (male)",
+    "source": "bf015aec"
+  },
+  "word/der Sachbearbeiter/exampleTranslation": {
+    "text": "The case officer is checking my documents.",
+    "source": "0419e22a"
+  },
+  "word/die Sachbearbeiterin/meaning": {
+    "text": "the case officer (female)",
+    "source": "1baeeb62"
+  },
+  "word/die Sachbearbeiterin/exampleTranslation": {
+    "text": "The case officer was very friendly.",
+    "source": "9c3f5e85"
+  },
+  "word/das Dokument/meaning": {
+    "text": "the document",
+    "source": "c5daaa5e"
+  },
+  "word/das Dokument/exampleTranslation": {
+    "text": "Do you have all your documents with you?",
+    "source": "3cdea189"
+  },
+  "word/gültig/meaning": {
+    "text": "valid",
+    "source": "37023d61"
+  },
+  "word/gültig/exampleTranslation": {
+    "text": "Is your ID card still valid?",
+    "source": "89656598"
+  },
+  "word/abgelaufen/meaning": {
+    "text": "expired",
+    "source": "53f2ff4f"
+  },
+  "word/abgelaufen/exampleTranslation": {
+    "text": "My visa has expired.",
+    "source": "65eaabf8"
+  },
+  "word/die Geburtsurkunde/meaning": {
+    "text": "the birth certificate",
+    "source": "5d57eb5e"
+  },
+  "word/die Geburtsurkunde/exampleTranslation": {
+    "text": "I need my birth certificate to register.",
+    "source": "a3eac853"
+  },
+  "word/die Steuer/meaning": {
+    "text": "the tax",
+    "source": "0515cc70"
+  },
+  "word/die Steuer/exampleTranslation": {
+    "text": "Every employee pays taxes.",
+    "source": "dd6e63fa"
+  },
+  "word/das Finanzamt/meaning": {
+    "text": "the tax office",
+    "source": "b60df40d"
+  },
+  "word/das Finanzamt/exampleTranslation": {
+    "text": "The tax office has sent me a letter.",
+    "source": "18416b02"
+  },
+  "word/der Wohnsitz/meaning": {
+    "text": "the place of residence",
+    "source": "f0b89879"
+  },
+  "word/der Wohnsitz/exampleTranslation": {
+    "text": "My place of residence is Leipzig.",
+    "source": "788e2c3e"
+  },
+  "word/einreichen/meaning": {
+    "text": "to submit, to hand in",
+    "source": "5bf5bb78"
+  },
+  "word/einreichen/exampleTranslation": {
+    "text": "You have to submit the application by the end of May.",
+    "source": "d675a719"
+  },
+  "word/der Bescheid/meaning": {
+    "text": "the official decision (in writing)",
+    "source": "71328cca"
+  },
+  "word/der Bescheid/exampleTranslation": {
+    "text": "You will receive the decision by post.",
+    "source": "02b8fe69"
+  },
+  "word/das Passfoto/meaning": {
+    "text": "the passport photo",
+    "source": "7e142a1f"
+  },
+  "word/das Passfoto/exampleTranslation": {
+    "text": "Please bring two passport photos with you.",
+    "source": "041c0abb"
+  },
+  "word/persönlich/meaning": {
+    "text": "in person, personally",
+    "source": "1cdcfe96"
+  },
+  "word/persönlich/exampleTranslation": {
+    "text": "You have to come in person.",
+    "source": "cefc3bd9"
   }
 }

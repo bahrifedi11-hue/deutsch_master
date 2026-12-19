@@ -1,18 +1,442 @@
 {
+  "a2-34-customs/title": {
+    "text": "Customs and memories: als and wenn",
+    "source": "ab3e6a78"
+  },
+  "a2-34-customs/sections/0/title": {
+    "text": "als: once in the past",
+    "source": "ffa07785"
+  },
+  "a2-34-customs/sections/0/body": {
+    "text": "[[als]] (when) is for something that happened once, or for one period in the past:\n[[Als ich zehn war, haben wir in Tunis gewohnt.]]\n[[Als wir in Berlin angekommen sind, war es kalt.]]",
+    "source": "426fdffd"
+  },
+  "a2-34-customs/sections/1/title": {
+    "text": "wenn: whenever, or in the present and future",
+    "source": "23950dbd"
+  },
+  "a2-34-customs/sections/1/body": {
+    "text": "[[wenn]] is for something that happened again and again in the past, or for the present and the future:",
+    "source": "8fb15296"
+  },
+  "a2-34-customs/sections/1/phrases/0/translation": {
+    "text": "Whenever it was Ramadan, we always ate together (repeated in the past).",
+    "source": "7d26eca1"
+  },
+  "a2-34-customs/sections/1/phrases/1/translation": {
+    "text": "When I have time, I visit my grandma (present).",
+    "source": "458b7243"
+  },
+  "a2-34-customs/sections/1/phrases/2/translation": {
+    "text": "once: [[als]] · every time: [[wenn]]",
+    "source": "cfc50a5e"
+  },
+  "a2-34-customs/sections/2/title": {
+    "text": "Word order",
+    "source": "f391cf2f"
+  },
+  "a2-34-customs/sections/2/body": {
+    "text": "The verb is at the end of the [[als]] or [[wenn]] clause. If we start with this clause, the main verb comes first after the comma:\n[[Als ich klein war, habe ich Karneval geliebt.]]",
+    "source": "90a31b7f"
+  },
+  "a2-34-customs/examples/0/translation": {
+    "text": "When I was five years old, I fasted for the first time.",
+    "source": "91fdb5ae"
+  },
+  "a2-34-customs/examples/1/translation": {
+    "text": "Whenever it was the festival, we always got new clothes.",
+    "source": "a0db9a20"
+  },
+  "a2-34-customs/examples/2/translation": {
+    "text": "When we came to Germany, everything was strange.",
+    "source": "a4ab3815"
+  },
+  "a2-34-customs/examples/3/translation": {
+    "text": "When it is New Year’s Eve, there are fireworks.",
+    "source": "8c935ed0"
+  },
+  "a2-34-customs/examples/4/translation": {
+    "text": "Every time I was at my grandma’s, there were sweets.",
+    "source": "8681f14c"
+  },
+  "a2-34-customs/exercises/0/explanation": {
+    "text": "One period in the past: [[als]].",
+    "source": "0da5a2d1"
+  },
+  "a2-34-customs/exercises/0/translation": {
+    "text": "When I was twelve, we moved to Hamburg.",
+    "source": "8ea46865"
+  },
+  "a2-34-customs/exercises/1/explanation": {
+    "text": "Whenever (repeated in the past): [[wenn]].",
+    "source": "2f86c44a"
+  },
+  "a2-34-customs/exercises/1/prompt": {
+    "text": "Complete: [[___ Weihnachten war, haben wir immer Plätzchen gebacken.]]",
+    "source": "aa3d2977"
+  },
+  "a2-34-customs/exercises/2/explanation": {
+    "text": "After the [[als]] clause the verb [[bin]] comes first, and [[gehen]] goes with [[sein]].",
+    "source": "4fde66e0"
+  },
+  "a2-34-customs/exercises/2/translation": {
+    "text": "When I was a child, I liked going to the fair.",
+    "source": "a834b144"
+  },
+  "a2-34-customs/exercises/3/explanation": {
+    "text": "Present: [[wenn]], and the main verb comes first after the comma.",
+    "source": "919fd4f3"
+  },
+  "a2-34-customs/exercises/3/translation": {
+    "text": "When I have time, I visit my parents.",
+    "source": "6fa780b6"
+  },
+  "a2-34-customs/exercises/4/explanation": {
+    "text": "One event in the past: [[als]].",
+    "source": "294fc957"
+  },
+  "a2-34-customs/exercises/4/prompt": {
+    "text": "Complete: [[___ wir in Berlin angekommen sind, hat es geschneit.]]",
+    "source": "21a101b6"
+  },
+  "a2-34-customs/quiz/0/translation": {
+    "text": "When my sister got married, there were 200 guests.",
+    "source": "6dcfb518"
+  },
+  "a2-34-customs/quiz/1/translation": {
+    "text": "Whenever we visited Grandma, she always baked a cake.",
+    "source": "3ff10a6a"
+  },
+  "a2-34-customs/quiz/2/translation": {
+    "text": "When you come tomorrow, please bring some bread with you.",
+    "source": "b7da9010"
+  },
   "a2-34-customs/quiz/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-34-customs/quiz/4/translation": {
+    "text": "When I came to Germany, I was twenty.",
+    "source": "a7faa1b9"
+  },
+  "a2-34-customs/support/0/explanation": {
+    "text": "Once in the past: [[als]].",
+    "source": "68423885"
+  },
+  "a2-34-customs/support/0/translation": {
+    "text": "When I celebrated carnival for the first time, I was six.",
+    "source": "f8b62133"
   },
   "a2-34-customs/support/1/prompt": {
     "text": "When do we use [[als]]?",
     "source": "e1b9c50e"
   },
+  "a2-34-customs/support/1/answer": {
+    "text": "for a single event or one period in the past",
+    "source": "89a2d605"
+  },
+  "a2-34-customs/support/1/distractors/0": {
+    "text": "for something that happens again and again",
+    "source": "1d56608a"
+  },
+  "a2-34-customs/support/1/distractors/1": {
+    "text": "for the future",
+    "source": "a62d3e56"
+  },
+  "a2-34-customs/support/2/explanation": {
+    "text": "[[jedes Mal]] means it was repeated, so it is [[wenn]].",
+    "source": "73589433"
+  },
+  "a2-34-customs/support/2/translation": {
+    "text": "Every time it snowed, we played outside.",
+    "source": "69753535"
+  },
+  "a2-34-customs/support/3/explanation": {
+    "text": "In the present it is always [[wenn]].",
+    "source": "43eba882"
+  },
+  "a2-34-customs/support/3/prompt": {
+    "text": "Complete: [[___ ich im Urlaub bin, schlafe ich lange.]] (present)",
+    "source": "dcac422f"
+  },
+  "a2-34-customs/support/4/explanation": {
+    "text": "One event: [[als]].",
+    "source": "4500ad42"
+  },
+  "a2-34-customs/support/4/translation": {
+    "text": "When my son was born, I was very happy.",
+    "source": "cbdc4893"
+  },
+  "a2-34-customs/support/5/explanation": {
+    "text": "Every year (repeated): [[wenn]].",
+    "source": "5cbe5145"
+  },
+  "a2-34-customs/support/5/translation": {
+    "text": "Whenever it was Eid al-Fitr, we always visited our relatives.",
+    "source": "caf9e72a"
+  },
+  "a2-34-customs/support/6/explanation": {
+    "text": "One event with a fixed date: [[als]].",
+    "source": "8408516a"
+  },
+  "a2-34-customs/support/6/prompt": {
+    "text": "Complete: [[___ wir 2015 umgezogen sind, war ich traurig.]]",
+    "source": "3b34dc59"
+  },
+  "a2-34-customs/support/7/explanation": {
+    "text": "Present: [[wenn]].",
+    "source": "912c2832"
+  },
+  "a2-34-customs/support/7/translation": {
+    "text": "When I’m nervous, I drink tea.",
+    "source": "f7d6c421"
+  },
+  "a2-34-customs/support/8/explanation": {
+    "text": "The verb is at the end of the [[als]] clause: [[war]].",
+    "source": "1cedb5d7"
+  },
+  "a2-34-customs/support/8/translation": {
+    "text": "When I was in Cairo, I learned Arabic.",
+    "source": "8dc35327"
+  },
+  "a2-34-customs/support/9/prompt": {
+    "text": "What comes after the comma when the sentence starts with [[als]]?",
+    "source": "12e620da"
+  },
+  "a2-34-customs/support/9/answer": {
+    "text": "the conjugated main verb",
+    "source": "723f2680"
+  },
   "a2-34-customs/support/9/distractors/0": {
     "text": "the subject",
     "source": "a07226d4"
   },
+  "a2-34-customs/support/9/distractors/1": {
+    "text": "the infinitive",
+    "source": "039dee3e"
+  },
+  "a2-34-customs/support/10/explanation": {
+    "text": "After the [[wenn]] clause the verb [[hat]] comes first.",
+    "source": "c863681c"
+  },
+  "a2-34-customs/support/10/translation": {
+    "text": "Whenever we had visitors, my mother always cooked a lot.",
+    "source": "863500f5"
+  },
+  "a2-34-customs/support/11/explanation": {
+    "text": "The verb is at the end of the [[als]] clause.",
+    "source": "dbea805d"
+  },
+  "a2-34-customs/support/11/prompt": {
+    "text": "Complete with the verb: [[Als ich klein ___, hatte ich Angst vor dem Feuerwerk.]]",
+    "source": "b5bff203"
+  },
+  "a2-34-customs/support/12/explanation": {
+    "text": "[[…, ist die ganze Familie gekommen]]: the verb first.",
+    "source": "4d8086c4"
+  },
+  "a2-34-customs/support/12/translation": {
+    "text": "Whenever we broke the fast, the whole family came.",
+    "source": "db9a8f71"
+  },
+  "a2-34-customs/support/13/explanation": {
+    "text": "The auxiliary verb is at the end: [[geheiratet haben]].",
+    "source": "bdc16cc5"
+  },
+  "a2-34-customs/support/13/translation": {
+    "text": "When we got married, I was 25.",
+    "source": "55bc0bf0"
+  },
+  "a2-34-customs/support/14/explanation": {
+    "text": "The verb is at the end of the [[wenn]] clause, then [[feiere ich]].",
+    "source": "6590473e"
+  },
   "a2-34-customs/support/14/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "word/der Brauch/meaning": {
+    "text": "the custom",
+    "source": "475e554e"
+  },
+  "word/der Brauch/exampleTranslation": {
+    "text": "That is an old custom in our village.",
+    "source": "099276d9"
+  },
+  "word/die Sitte/meaning": {
+    "text": "the convention, the social custom",
+    "source": "52e450e7"
+  },
+  "word/die Sitte/exampleTranslation": {
+    "text": "Different countries, different customs.",
+    "source": "f5510b35"
+  },
+  "word/das Feuerwerk/meaning": {
+    "text": "the fireworks",
+    "source": "3b14d5a4"
+  },
+  "word/das Feuerwerk/exampleTranslation": {
+    "text": "There is a big firework display on New Year’s Eve.",
+    "source": "75689077"
+  },
+  "word/der Karneval/meaning": {
+    "text": "the carnival",
+    "source": "971e9513"
+  },
+  "word/der Karneval/exampleTranslation": {
+    "text": "In Cologne people celebrate carnival in the streets.",
+    "source": "b34fe9c5"
+  },
+  "word/die Laterne/meaning": {
+    "text": "the lantern",
+    "source": "cce77d21"
+  },
+  "word/die Laterne/exampleTranslation": {
+    "text": "In November the children walk through the streets with lanterns.",
+    "source": "9581d2b3"
+  },
+  "word/fasten/meaning": {
+    "text": "to fast",
+    "source": "2f593c52"
+  },
+  "word/fasten/exampleTranslation": {
+    "text": "Many Muslims fast during Ramadan.",
+    "source": "1f52ab10"
+  },
+  "word/das Fastenbrechen/meaning": {
+    "text": "the breaking of the fast (iftar)",
+    "source": "5b0cf01f"
+  },
+  "word/das Fastenbrechen/exampleTranslation": {
+    "text": "We break the fast with dates first.",
+    "source": "22d4c698"
+  },
+  "word/religiös/meaning": {
+    "text": "religious",
+    "source": "52dd4409"
+  },
+  "word/religiös/exampleTranslation": {
+    "text": "My grandparents are very religious.",
+    "source": "778d00cd"
+  },
+  "word/beten/meaning": {
+    "text": "to pray",
+    "source": "0e30e899"
+  },
+  "word/beten/exampleTranslation": {
+    "text": "My father prays every day.",
+    "source": "9c67eb6e"
+  },
+  "word/das Gebet/meaning": {
+    "text": "the prayer",
+    "source": "2612e5bd"
+  },
+  "word/das Gebet/exampleTranslation": {
+    "text": "After the prayer we eat together.",
+    "source": "d0b96df6"
+  },
+  "word/die Süßigkeit/meaning": {
+    "text": "the sweet",
+    "source": "3f0162f8"
+  },
+  "word/die Süßigkeit/exampleTranslation": {
+    "text": "The children get sweets for the festival.",
+    "source": "5c9af526"
+  },
+  "word/das Lamm/meaning": {
+    "text": "the lamb",
+    "source": "d5e1867b"
+  },
+  "word/das Lamm/exampleTranslation": {
+    "text": "We eat lamb for Eid al-Adha.",
+    "source": "2856a794"
+  },
+  "word/die Verwandtschaft/meaning": {
+    "text": "the extended family",
+    "source": "4bbab001"
+  },
+  "word/die Verwandtschaft/exampleTranslation": {
+    "text": "The whole extended family is coming to the party.",
+    "source": "4b386169"
+  },
+  "word/die Gastfreundschaft/meaning": {
+    "text": "the hospitality",
+    "source": "89189aa9"
+  },
+  "word/die Gastfreundschaft/exampleTranslation": {
+    "text": "Thank you for your hospitality!",
+    "source": "18a32663"
+  },
+  "word/der Gastgeber/meaning": {
+    "text": "the host",
+    "source": "1adc01e0"
+  },
+  "word/der Gastgeber/exampleTranslation": {
+    "text": "The host welcomes everyone at the door.",
+    "source": "dd35eae3"
+  },
+  "word/die Gastgeberin/meaning": {
+    "text": "the hostess",
+    "source": "8841bc13"
+  },
+  "word/die Gastgeberin/exampleTranslation": {
+    "text": "The hostess has cooked a lot.",
+    "source": "419aa47e"
+  },
+  "word/der Muttertag/meaning": {
+    "text": "Mother’s Day",
+    "source": "27e6e13d"
+  },
+  "word/der Muttertag/exampleTranslation": {
+    "text": "I give my mother flowers for Mother’s Day.",
+    "source": "e66a8c9d"
+  },
+  "word/das Volksfest/meaning": {
+    "text": "the folk festival",
+    "source": "7776443a"
+  },
+  "word/das Volksfest/exampleTranslation": {
+    "text": "The folk festival lasts two weeks.",
+    "source": "47d496f5"
+  },
+  "word/der Jahrmarkt/meaning": {
+    "text": "the fair (with rides)",
+    "source": "1e239f7e"
+  },
+  "word/der Jahrmarkt/exampleTranslation": {
+    "text": "We go on the merry-go-round at the fair.",
+    "source": "b7f54494"
+  },
+  "word/das Kostüm/meaning": {
+    "text": "the costume",
+    "source": "aed383c5"
+  },
+  "word/das Kostüm/exampleTranslation": {
+    "text": "My son is wearing a pirate costume for carnival.",
+    "source": "e2ae0974"
+  },
+  "word/jedes Mal/meaning": {
+    "text": "every time",
+    "source": "99874321"
+  },
+  "word/jedes Mal/exampleTranslation": {
+    "text": "Every time I visit her, she cooks for me.",
+    "source": "45a84118"
+  },
+  "word/festlich/meaning": {
+    "text": "festive",
+    "source": "42ab9cac"
+  },
+  "word/festlich/exampleTranslation": {
+    "text": "The table is laid for a special occasion.",
+    "source": "1934b961"
+  },
+  "word/die Familienfeier/meaning": {
+    "text": "the family party",
+    "source": "15435c13"
+  },
+  "word/die Familienfeier/exampleTranslation": {
+    "text": "We are having a family party on Sunday.",
+    "source": "13cff70d"
   }
 }

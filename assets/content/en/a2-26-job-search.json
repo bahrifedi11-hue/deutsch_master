@@ -1,10 +1,422 @@
 {
+  "a2-26-job-search/title": {
+    "text": "Looking for work: wishes",
+    "source": "1e1852cd"
+  },
+  "a2-26-job-search/sections/0/title": {
+    "text": "würde gern + infinitive",
+    "source": "7127bc02"
+  },
+  "a2-26-job-search/sections/0/body": {
+    "text": "For a wish we use [[würde gern]], with the infinitive at the end:\n[[Ich würde gern im Büro arbeiten.]] (I would like to work in an office)\n[[Würdest du gern im Ausland leben?]]",
+    "source": "a4a8b475"
+  },
+  "a2-26-job-search/sections/1/title": {
+    "text": "hätte gern and wäre gern",
+    "source": "270019ff"
+  },
+  "a2-26-job-search/sections/1/body": {
+    "text": "[[haben]] and [[sein]] have their own forms:\n[[Ich hätte gern eine feste Stelle.]] (I would like a permanent job)\n[[Ich wäre gern Krankenpfleger.]] (I would like to be a nurse)",
+    "source": "58962428"
+  },
   "a2-26-job-search/sections/2/title": {
     "text": "The forms",
     "source": "7f62d222"
   },
+  "a2-26-job-search/sections/2/body": {
+    "text": "The three forms:",
+    "source": "b978612d"
+  },
+  "a2-26-job-search/sections/2/phrases/0/translation": {
+    "text": "with another verb in the infinitive",
+    "source": "12f84a8b"
+  },
+  "a2-26-job-search/sections/2/phrases/1/translation": {
+    "text": "instead of [[haben]]",
+    "source": "057821ad"
+  },
+  "a2-26-job-search/sections/2/phrases/2/translation": {
+    "text": "instead of [[sein]]",
+    "source": "047b2464"
+  },
+  "a2-26-job-search/examples/0/translation": {
+    "text": "I would like to work as a cook.",
+    "source": "2094f898"
+  },
+  "a2-26-job-search/examples/1/translation": {
+    "text": "She would like a permanent contract.",
+    "source": "47e499c8"
+  },
+  "a2-26-job-search/examples/2/translation": {
+    "text": "We would like to be more flexible.",
+    "source": "d76c5bca"
+  },
+  "a2-26-job-search/examples/3/translation": {
+    "text": "Would you like to work the night shift?",
+    "source": "68edec4e"
+  },
+  "a2-26-job-search/examples/4/translation": {
+    "text": "I would like to apply for the job.",
+    "source": "0782b4f9"
+  },
+  "a2-26-job-search/exercises/0/explanation": {
+    "text": "With another verb ([[arbeiten]]): [[würde gern]] + infinitive.",
+    "source": "2bd8f297"
+  },
+  "a2-26-job-search/exercises/0/translation": {
+    "text": "I would like to work in a hospital.",
+    "source": "7ca64e0f"
+  },
+  "a2-26-job-search/exercises/1/explanation": {
+    "text": "Instead of [[haben]]: [[hätte gern]].",
+    "source": "9370cd93"
+  },
+  "a2-26-job-search/exercises/1/prompt": {
+    "text": "Complete: [[Ich ___ gern mehr Geld.]]",
+    "source": "e18f774a"
+  },
+  "a2-26-job-search/exercises/2/explanation": {
+    "text": "Instead of [[sein]]: [[wäre gern]].",
+    "source": "462b789f"
+  },
+  "a2-26-job-search/exercises/2/translation": {
+    "text": "He would like to be a teacher.",
+    "source": "0d054d3e"
+  },
+  "a2-26-job-search/exercises/3/explanation": {
+    "text": "[[würde]] in second position, and the infinitive at the end.",
+    "source": "8aa96eab"
+  },
+  "a2-26-job-search/exercises/3/translation": {
+    "text": "I would like to work abroad.",
+    "source": "82fd1d20"
+  },
+  "a2-26-job-search/exercises/4/explanation": {
+    "text": "With [[du]]: [[hättest]].",
+    "source": "cccb316a"
+  },
+  "a2-26-job-search/exercises/4/prompt": {
+    "text": "Complete: [[___ du gern einen Minijob?]] (haben)",
+    "source": "a5685872"
+  },
+  "a2-26-job-search/quiz/0/translation": {
+    "text": "We would like to work part-time.",
+    "source": "01ee08a6"
+  },
   "a2-26-job-search/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-26-job-search/quiz/2/translation": {
+    "text": "I would like a permanent job.",
+    "source": "f23d4f5f"
+  },
+  "a2-26-job-search/quiz/3/translation": {
+    "text": "Would you like to be self-employed?",
+    "source": "b361d0dc"
+  },
+  "a2-26-job-search/quiz/4/translation": {
+    "text": "I would like to have more work experience.",
+    "source": "c48d184a"
+  },
+  "a2-26-job-search/support/0/explanation": {
+    "text": "With [[Sie]]: [[würden]].",
+    "source": "9bced6ea"
+  },
+  "a2-26-job-search/support/0/translation": {
+    "text": "Would you like to work for us?",
+    "source": "c35ef622"
+  },
+  "a2-26-job-search/support/1/prompt": {
+    "text": "When do we use [[würde gern]]?",
+    "source": "31666c95"
+  },
+  "a2-26-job-search/support/1/answer": {
+    "text": "with another verb in the infinitive, for a wish",
+    "source": "886c6ec1"
+  },
+  "a2-26-job-search/support/1/distractors/0": {
+    "text": "only instead of [[haben]]",
+    "source": "081908cf"
+  },
+  "a2-26-job-search/support/1/distractors/1": {
+    "text": "for the past",
+    "source": "69e5b303"
+  },
+  "a2-26-job-search/support/2/explanation": {
+    "text": "With [[du]]: [[würdest]].",
+    "source": "2b634619"
+  },
+  "a2-26-job-search/support/2/translation": {
+    "text": "You would like to study medicine, wouldn’t you?",
+    "source": "72a5a9f9"
+  },
+  "a2-26-job-search/support/3/explanation": {
+    "text": "With [[ihr]]: [[würdet]].",
+    "source": "ad44ad52"
+  },
+  "a2-26-job-search/support/3/prompt": {
+    "text": "Complete: [[Ihr ___ gern mehr Urlaub machen.]] (werden)",
+    "source": "70ccc120"
+  },
+  "a2-26-job-search/support/4/explanation": {
+    "text": "In a question: [[Würdest]] first, and the infinitive at the end.",
+    "source": "7d035097"
+  },
+  "a2-26-job-search/support/4/translation": {
+    "text": "Would you like to live in Berlin?",
+    "source": "b2c9af1e"
+  },
+  "a2-26-job-search/support/5/explanation": {
+    "text": "After [[würde]], the infinitive at the end.",
+    "source": "058d0e39"
+  },
+  "a2-26-job-search/support/5/translation": {
+    "text": "I would like to work with children.",
+    "source": "0b79b232"
+  },
+  "a2-26-job-search/support/6/explanation": {
+    "text": "With [[sie]] (she): [[würde]].",
+    "source": "d541e0dc"
+  },
+  "a2-26-job-search/support/6/prompt": {
+    "text": "Complete: [[Meine Schwester ___ gern als Friseurin arbeiten.]]",
+    "source": "cf8e7d25"
+  },
+  "a2-26-job-search/support/7/explanation": {
+    "text": "Instead of [[haben]], with [[wir]]: [[hätten]].",
+    "source": "25f88b2c"
+  },
+  "a2-26-job-search/support/7/translation": {
+    "text": "We would like a bigger office.",
+    "source": "e1d9ccd7"
+  },
+  "a2-26-job-search/support/8/prompt": {
+    "text": "Which form do we use instead of [[sein]] for a wish?",
+    "source": "e5f47279"
+  },
+  "a2-26-job-search/support/9/translation": {
+    "text": "I would like to have finished my training already.",
+    "source": "b01971b8"
+  },
+  "a2-26-job-search/support/10/explanation": {
+    "text": "With [[er]]: [[hätte]].",
+    "source": "425f41ab"
+  },
+  "a2-26-job-search/support/10/prompt": {
+    "text": "Complete: [[Er ___ gern eine Schicht am Morgen.]] (haben)",
+    "source": "766b3d9f"
+  },
+  "a2-26-job-search/support/11/explanation": {
+    "text": "[[wäre gern]] + the job.",
+    "source": "5cfdba81"
+  },
+  "a2-26-job-search/support/11/translation": {
+    "text": "She would like to be a nurse.",
+    "source": "edf4852b"
+  },
+  "a2-26-job-search/support/12/explanation": {
+    "text": "With [[ihr]]: [[wärt]].",
+    "source": "39ea79e1"
+  },
+  "a2-26-job-search/support/12/translation": {
+    "text": "You would like to be on holiday for longer, wouldn’t you? (plural)",
+    "source": "1bd95f5d"
+  },
+  "a2-26-job-search/support/13/prompt": {
+    "text": "Complete: [[___ Sie gern einen Termin?]]",
+    "source": "eea9ba64"
+  },
+  "a2-26-job-search/support/14/explanation": {
+    "text": "Plural: [[hätten]].",
+    "source": "84baa704"
+  },
+  "a2-26-job-search/support/14/translation": {
+    "text": "The children would like a dog.",
+    "source": "e218eb74"
+  },
+  "word/würde/meaning": {
+    "text": "would (for a wish)",
+    "source": "be7efc37"
+  },
+  "word/würde/exampleTranslation": {
+    "text": "I would like to work in a hotel.",
+    "source": "0ee0d695"
+  },
+  "word/hätte/meaning": {
+    "text": "would have (for a wish)",
+    "source": "b6061a97"
+  },
+  "word/hätte/exampleTranslation": {
+    "text": "I would like to have more free time.",
+    "source": "eea9ba48"
+  },
+  "word/sich bewerben/meaning": {
+    "text": "to apply (for a job)",
+    "source": "fc6d098b"
+  },
+  "word/sich bewerben/exampleTranslation": {
+    "text": "I’m applying for a job as a sales assistant.",
+    "source": "4c8e8edd"
+  },
+  "word/die Stellenanzeige/meaning": {
+    "text": "the job advert",
+    "source": "fe88c069"
+  },
+  "word/die Stellenanzeige/exampleTranslation": {
+    "text": "I read the job adverts every day.",
+    "source": "32cbddd2"
+  },
+  "word/der Arbeitgeber/meaning": {
+    "text": "the employer",
+    "source": "32b0c61c"
+  },
+  "word/der Arbeitgeber/exampleTranslation": {
+    "text": "My employer pays on time.",
+    "source": "29afbae9"
+  },
+  "word/der Arbeitnehmer/meaning": {
+    "text": "the employee",
+    "source": "1e1789e0"
+  },
+  "word/der Arbeitnehmer/exampleTranslation": {
+    "text": "Employees have a right to holidays.",
+    "source": "25c7972e"
+  },
+  "word/das Vorstellungsgespräch/meaning": {
+    "text": "the job interview",
+    "source": "edfd4f99"
+  },
+  "word/das Vorstellungsgespräch/exampleTranslation": {
+    "text": "I have a job interview tomorrow.",
+    "source": "4bd79815"
+  },
+  "word/die Voraussetzung/meaning": {
+    "text": "the requirement",
+    "source": "b5a33087"
+  },
+  "word/die Voraussetzung/exampleTranslation": {
+    "text": "Good German is a requirement.",
+    "source": "8036f8f7"
+  },
+  "word/die Kenntnisse/meaning": {
+    "text": "the knowledge, the skills",
+    "source": "e0c05b1d"
+  },
+  "word/die Kenntnisse/exampleTranslation": {
+    "text": "You have good computer skills.",
+    "source": "ea8afb4c"
+  },
+  "word/die Qualifikation/meaning": {
+    "text": "the qualification",
+    "source": "9217571c"
+  },
+  "word/die Qualifikation/exampleTranslation": {
+    "text": "What qualifications do you have?",
+    "source": "11d38479"
+  },
+  "word/die Berufserfahrung/meaning": {
+    "text": "the work experience",
+    "source": "eaee3df4"
+  },
+  "word/die Berufserfahrung/exampleTranslation": {
+    "text": "I have three years of work experience.",
+    "source": "689f4fd8"
+  },
+  "word/das Anschreiben/meaning": {
+    "text": "the cover letter",
+    "source": "3f5a1916"
+  },
+  "word/das Anschreiben/exampleTranslation": {
+    "text": "In the cover letter you explain why you want the job.",
+    "source": "1c5f6848"
+  },
+  "word/das Jobcenter/meaning": {
+    "text": "the job centre",
+    "source": "ebff1df5"
+  },
+  "word/das Jobcenter/exampleTranslation": {
+    "text": "I have an appointment at the job centre.",
+    "source": "426c018a"
+  },
+  "word/der Job/meaning": {
+    "text": "the job",
+    "source": "379fb376"
+  },
+  "word/der Job/exampleTranslation": {
+    "text": "He is looking for a new job.",
+    "source": "638d05d8"
+  },
+  "word/der Minijob/meaning": {
+    "text": "the mini-job (with limited pay)",
+    "source": "86b49818"
+  },
+  "word/der Minijob/exampleTranslation": {
+    "text": "I have a mini-job alongside my studies.",
+    "source": "ca679808"
+  },
+  "word/befristet/meaning": {
+    "text": "fixed-term, temporary",
+    "source": "39cdc7e0"
+  },
+  "word/befristet/exampleTranslation": {
+    "text": "The contract is limited to one year.",
+    "source": "0536a391"
+  },
+  "word/unbefristet/meaning": {
+    "text": "permanent (contract)",
+    "source": "4d35b054"
+  },
+  "word/unbefristet/exampleTranslation": {
+    "text": "I would like a permanent contract.",
+    "source": "96204884"
+  },
+  "word/die Probezeit/meaning": {
+    "text": "the probation period",
+    "source": "2514f9a5"
+  },
+  "word/die Probezeit/exampleTranslation": {
+    "text": "The probation period lasts six months.",
+    "source": "b1fc5899"
+  },
+  "word/der Arbeitsvertrag/meaning": {
+    "text": "the employment contract",
+    "source": "a0be29c8"
+  },
+  "word/der Arbeitsvertrag/exampleTranslation": {
+    "text": "Read the employment contract carefully.",
+    "source": "a3f27f01"
+  },
+  "word/die Schicht/meaning": {
+    "text": "the shift",
+    "source": "240cc73d"
+  },
+  "word/die Schicht/exampleTranslation": {
+    "text": "This week I’m working the night shift.",
+    "source": "9fd2ef68"
+  },
+  "word/flexibel/meaning": {
+    "text": "flexible",
+    "source": "f31a5f17"
+  },
+  "word/flexibel/exampleTranslation": {
+    "text": "The working hours are flexible.",
+    "source": "eba8641a"
+  },
+  "word/einstellen/meaning": {
+    "text": "to hire",
+    "source": "027e80df"
+  },
+  "word/einstellen/exampleTranslation": {
+    "text": "The company is hiring ten new employees.",
+    "source": "e3b919f8"
+  },
+  "word/kündigen/meaning": {
+    "text": "to resign, to give notice",
+    "source": "497ce82e"
+  },
+  "word/kündigen/exampleTranslation": {
+    "text": "She has given notice at her job.",
+    "source": "94fdbbc4"
   }
 }

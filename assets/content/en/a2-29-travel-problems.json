@@ -1,7 +1,139 @@
 {
+  "a2-29-travel-problems/title": {
+    "text": "Problems on the way: deshalb and trotzdem",
+    "source": "76bea023"
+  },
+  "a2-29-travel-problems/sections/0/title": {
+    "text": "An expected or an unexpected result?",
+    "source": "1d47db28"
+  },
+  "a2-29-travel-problems/sections/0/body": {
+    "text": "[[deshalb]] (so, that’s why): the result we expect.\n[[trotzdem]] (still, even so): the result we do not expect.",
+    "source": "c48a605f"
+  },
+  "a2-29-travel-problems/sections/0/phrases/0/translation": {
+    "text": "The train was cancelled, so we are taking the bus.",
+    "source": "9150cef4"
+  },
+  "a2-29-travel-problems/sections/0/phrases/1/translation": {
+    "text": "We had a breakdown, but we still arrived on time.",
+    "source": "ccb463f3"
+  },
+  "a2-29-travel-problems/sections/1/title": {
+    "text": "The verb comes straight after it",
+    "source": "accb7d10"
+  },
+  "a2-29-travel-problems/sections/1/body": {
+    "text": "Both words are in first position in the second clause. The conjugated verb comes straight after them, then the subject:\n[[…, trotzdem fahren wir los.]]\nThey can also come after a full stop: [[Es regnet. Trotzdem gehen wir spazieren.]]",
+    "source": "126cba2e"
+  },
+  "a2-29-travel-problems/sections/2/title": {
+    "text": "The difference from weil",
+    "source": "6115a945"
+  },
+  "a2-29-travel-problems/sections/2/body": {
+    "text": "[[weil]] sends the verb to the end and gives the reason:\n[[Wir nehmen den Bus, weil der Zug ausgefallen ist.]]\n[[deshalb]] gives the result: [[Der Zug ist ausgefallen, deshalb nehmen wir den Bus.]]",
+    "source": "703cdecc"
+  },
+  "a2-29-travel-problems/examples/0/translation": {
+    "text": "The pilots are on strike, so our flight is cancelled.",
+    "source": "13a71b34"
+  },
+  "a2-29-travel-problems/examples/1/translation": {
+    "text": "My suitcase is lost, but I’m still in a good mood.",
+    "source": "7cb9344b"
+  },
+  "a2-29-travel-problems/examples/2/translation": {
+    "text": "There are roadworks, so we have to take the diversion.",
+    "source": "372c86d4"
+  },
+  "a2-29-travel-problems/examples/3/translation": {
+    "text": "The train was delayed. Even so, I caught my connection.",
+    "source": "75d6c111"
+  },
+  "a2-29-travel-problems/examples/4/translation": {
+    "text": "I had travel insurance, so I got the money back.",
+    "source": "bfd78064"
+  },
+  "a2-29-travel-problems/exercises/0/explanation": {
+    "text": "An expected result: [[deshalb]].",
+    "source": "c4e8594f"
+  },
+  "a2-29-travel-problems/exercises/0/translation": {
+    "text": "The bus isn’t coming, so we are taking a taxi.",
+    "source": "a949b0e7"
+  },
+  "a2-29-travel-problems/exercises/1/explanation": {
+    "text": "An unexpected result: [[trotzdem]].",
+    "source": "19475179"
+  },
+  "a2-29-travel-problems/exercises/1/prompt": {
+    "text": "Complete: [[Das Wetter war schlecht, ___ war der Urlaub schön.]]",
+    "source": "1c165ea8"
+  },
+  "a2-29-travel-problems/exercises/2/explanation": {
+    "text": "The verb comes straight after [[trotzdem]].",
+    "source": "e85d063f"
+  },
+  "a2-29-travel-problems/exercises/2/translation": {
+    "text": "We had a breakdown, but we were still on time.",
+    "source": "8f108fa4"
+  },
+  "a2-29-travel-problems/exercises/3/explanation": {
+    "text": "[[trotzdem gehen wir]]: the verb, then the subject.",
+    "source": "7d6050cd"
+  },
+  "a2-29-travel-problems/exercises/3/translation": {
+    "text": "It’s raining, but we are still going for a walk.",
+    "source": "7cfe34c6"
+  },
+  "a2-29-travel-problems/exercises/4/explanation": {
+    "text": "An expected result: [[deshalb]].",
+    "source": "c4e8594f"
+  },
+  "a2-29-travel-problems/exercises/4/prompt": {
+    "text": "Complete: [[Der Flug ist storniert, ___ bekommen wir das Geld zurück.]] (so)",
+    "source": "4f9a02d0"
+  },
+  "a2-29-travel-problems/quiz/0/translation": {
+    "text": "There is a strike, so no trains are running.",
+    "source": "8145f5fe"
+  },
+  "a2-29-travel-problems/quiz/1/translation": {
+    "text": "I was ill, but I still went to work.",
+    "source": "085f1bbc"
+  },
   "a2-29-travel-problems/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-29-travel-problems/quiz/3/translation": {
+    "text": "The suitcase is gone, but I’m still staying calm.",
+    "source": "4713ccfb"
+  },
+  "a2-29-travel-problems/quiz/4/translation": {
+    "text": "We are late because the train was delayed.",
+    "source": "cbbb67f5"
+  },
+  "a2-29-travel-problems/support/0/explanation": {
+    "text": "An expected result: [[deshalb]].",
+    "source": "c4e8594f"
+  },
+  "a2-29-travel-problems/support/0/translation": {
+    "text": "The road is closed, so we are taking the diversion.",
+    "source": "34bed11d"
+  },
+  "a2-29-travel-problems/support/1/explanation": {
+    "text": "A result we do not expect.",
+    "source": "7d74e8fa"
+  },
+  "a2-29-travel-problems/support/1/prompt": {
+    "text": "What does [[trotzdem]] mean?",
+    "source": "4544d6ba"
+  },
+  "a2-29-travel-problems/support/1/answer": {
+    "text": "still, even so",
+    "source": "cfdafd7d"
   },
   "a2-29-travel-problems/support/1/distractors/0": {
     "text": "so, that’s why",
@@ -11,6 +143,58 @@
     "text": "because",
     "source": "99195fa8"
   },
+  "a2-29-travel-problems/support/2/explanation": {
+    "text": "Unexpected: [[trotzdem]].",
+    "source": "680440d5"
+  },
+  "a2-29-travel-problems/support/2/translation": {
+    "text": "The hotel was expensive, but the room was still dirty.",
+    "source": "9ab7fc5f"
+  },
+  "a2-29-travel-problems/support/3/explanation": {
+    "text": "[[deshalb]] is for the expected result.",
+    "source": "1fb2b1bd"
+  },
+  "a2-29-travel-problems/support/3/prompt": {
+    "text": "Complete: [[Ich habe den Anschluss verpasst, ___ komme ich später.]] (so)",
+    "source": "67b57c64"
+  },
+  "a2-29-travel-problems/support/4/explanation": {
+    "text": "Unexpected: [[trotzdem]].",
+    "source": "680440d5"
+  },
+  "a2-29-travel-problems/support/4/translation": {
+    "text": "It was cold, but we still went swimming.",
+    "source": "b53b3af7"
+  },
+  "a2-29-travel-problems/support/5/explanation": {
+    "text": "An expected result: [[deshalb]].",
+    "source": "c4e8594f"
+  },
+  "a2-29-travel-problems/support/5/translation": {
+    "text": "I had no insurance, so I had to pay for everything.",
+    "source": "76d62156"
+  },
+  "a2-29-travel-problems/support/6/explanation": {
+    "text": "Little money but still a holiday: unexpected.",
+    "source": "2d8d5644"
+  },
+  "a2-29-travel-problems/support/6/prompt": {
+    "text": "Complete: [[Wir haben wenig Geld, ___ machen wir Urlaub.]]",
+    "source": "4ecdcc13"
+  },
+  "a2-29-travel-problems/support/7/explanation": {
+    "text": "The verb comes straight after [[deshalb]], and [[fahren]] goes with [[sein]].",
+    "source": "4c644fcc"
+  },
+  "a2-29-travel-problems/support/7/translation": {
+    "text": "The tyre was flat, so we went to the garage.",
+    "source": "b3c74302"
+  },
+  "a2-29-travel-problems/support/8/prompt": {
+    "text": "What comes straight after [[trotzdem]]?",
+    "source": "e4dc72a1"
+  },
   "a2-29-travel-problems/support/8/answer": {
     "text": "the conjugated verb",
     "source": "7ade669e"
@@ -19,8 +203,224 @@
     "text": "the subject",
     "source": "a07226d4"
   },
+  "a2-29-travel-problems/support/8/distractors/1": {
+    "text": "the infinitive",
+    "source": "039dee3e"
+  },
+  "a2-29-travel-problems/support/9/explanation": {
+    "text": "The verb [[war]] is at the end, so it is [[weil]].",
+    "source": "c5ac31a8"
+  },
+  "a2-29-travel-problems/support/9/translation": {
+    "text": "We complained because the room was too noisy.",
+    "source": "5d1ecc1b"
+  },
+  "a2-29-travel-problems/support/10/prompt": {
+    "text": "Complete with the verb: [[Es gab einen Stau, trotzdem ___ wir pünktlich.]] (sein, past)",
+    "source": "4bc24eaf"
+  },
+  "a2-29-travel-problems/support/11/translation": {
+    "text": "The flight is cancelled, so we are staying at the hotel.",
+    "source": "f1cdd904"
+  },
+  "a2-29-travel-problems/support/12/explanation": {
+    "text": "After a full stop: [[Deshalb kann ich …]].",
+    "source": "07ab04fc"
+  },
+  "a2-29-travel-problems/support/12/translation": {
+    "text": "My passport has expired. So I can’t fly.",
+    "source": "34912b03"
+  },
   "a2-29-travel-problems/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-29-travel-problems/support/14/translation": {
+    "text": "The suitcase didn’t arrive, so I’m going to the lost property office.",
+    "source": "805eb535"
+  },
+  "word/trotzdem/meaning": {
+    "text": "still, even so",
+    "source": "cfdafd7d"
+  },
+  "word/trotzdem/exampleTranslation": {
+    "text": "It rained, but the outing was still lovely.",
+    "source": "d7d90592"
+  },
+  "word/die Panne/meaning": {
+    "text": "the (car) breakdown",
+    "source": "ae889877"
+  },
+  "word/die Panne/exampleTranslation": {
+    "text": "We had a breakdown on the motorway.",
+    "source": "3827564c"
+  },
+  "word/der Reifen/meaning": {
+    "text": "the tyre",
+    "source": "10aaf61f"
+  },
+  "word/der Reifen/exampleTranslation": {
+    "text": "The tyre is flat.",
+    "source": "3e3874fc"
+  },
+  "word/die Autobahn/meaning": {
+    "text": "the motorway",
+    "source": "ab4143cb"
+  },
+  "word/die Autobahn/exampleTranslation": {
+    "text": "There is a traffic jam on the motorway.",
+    "source": "8d5a9031"
+  },
+  "word/die Umleitung/meaning": {
+    "text": "the diversion",
+    "source": "c23f9f38"
+  },
+  "word/die Umleitung/exampleTranslation": {
+    "text": "There is a diversion because of the roadworks.",
+    "source": "febe1fea"
+  },
+  "word/die Baustelle/meaning": {
+    "text": "the roadworks, the building site",
+    "source": "ae02e393"
+  },
+  "word/die Baustelle/exampleTranslation": {
+    "text": "There is a building site in front of our house.",
+    "source": "7116d836"
+  },
+  "word/ausfallen/meaning": {
+    "text": "to be cancelled",
+    "source": "9f54c7b2"
+  },
+  "word/ausfallen/exampleTranslation": {
+    "text": "The train was cancelled today.",
+    "source": "696a0d2e"
+  },
+  "word/der Streik/meaning": {
+    "text": "the strike",
+    "source": "0e7a26b6"
+  },
+  "word/der Streik/exampleTranslation": {
+    "text": "No buses are running because of the strike.",
+    "source": "d5d05cf4"
+  },
+  "word/streiken/meaning": {
+    "text": "to go on strike",
+    "source": "c63f9358"
+  },
+  "word/streiken/exampleTranslation": {
+    "text": "The pilots are going on strike tomorrow.",
+    "source": "188d7297"
+  },
+  "word/das Fundbüro/meaning": {
+    "text": "the lost property office",
+    "source": "e37b5577"
+  },
+  "word/das Fundbüro/exampleTranslation": {
+    "text": "I’m asking about my bag at the lost property office.",
+    "source": "f7d5eece"
+  },
+  "word/verloren/meaning": {
+    "text": "lost",
+    "source": "4ff2e4d1"
+  },
+  "word/verloren/exampleTranslation": {
+    "text": "I’ve lost my key.",
+    "source": "b9631e28"
+  },
+  "word/der Schaden/meaning": {
+    "text": "the damage",
+    "source": "dd4f18cb"
+  },
+  "word/der Schaden/exampleTranslation": {
+    "text": "The suitcase is damaged.",
+    "source": "e596ace4"
+  },
+  "word/sich beschweren/meaning": {
+    "text": "to complain",
+    "source": "739c262b"
+  },
+  "word/sich beschweren/exampleTranslation": {
+    "text": "I’m complaining to the hotel about the room.",
+    "source": "30276afb"
+  },
+  "word/die Entschädigung/meaning": {
+    "text": "the compensation",
+    "source": "e763b6d0"
+  },
+  "word/die Entschädigung/exampleTranslation": {
+    "text": "You will get compensation for the delay.",
+    "source": "b8db0600"
+  },
+  "word/das Pech/meaning": {
+    "text": "the bad luck",
+    "source": "620a30d3"
+  },
+  "word/das Pech/exampleTranslation": {
+    "text": "What bad luck! The bus has just gone.",
+    "source": "3d74c2d7"
+  },
+  "word/ärgerlich/meaning": {
+    "text": "annoying",
+    "source": "f07d72ca"
+  },
+  "word/ärgerlich/exampleTranslation": {
+    "text": "The delay is very annoying.",
+    "source": "df9fc367"
+  },
+  "word/erstatten/meaning": {
+    "text": "to refund",
+    "source": "9a9a32ef"
+  },
+  "word/erstatten/exampleTranslation": {
+    "text": "The railway company will refund you the price.",
+    "source": "b8a1e21d"
+  },
+  "word/die Reiseversicherung/meaning": {
+    "text": "the travel insurance",
+    "source": "23c44e5c"
+  },
+  "word/die Reiseversicherung/exampleTranslation": {
+    "text": "Luckily I had travel insurance.",
+    "source": "676bbcb1"
+  },
+  "word/stornieren/meaning": {
+    "text": "to cancel (a booking)",
+    "source": "a4924759"
+  },
+  "word/stornieren/exampleTranslation": {
+    "text": "I’d like to cancel my booking.",
+    "source": "d899484e"
+  },
+  "word/der Anschluss/meaning": {
+    "text": "the connection (the next train or flight)",
+    "source": "0bf326f1"
+  },
+  "word/der Anschluss/exampleTranslation": {
+    "text": "I missed my connection because of the delay.",
+    "source": "b4d71474"
+  },
+  "word/der Zoll/meaning": {
+    "text": "the customs",
+    "source": "fcd39c01"
+  },
+  "word/der Zoll/exampleTranslation": {
+    "text": "We have to open the suitcase at customs.",
+    "source": "084d2463"
+  },
+  "word/die Handtasche/meaning": {
+    "text": "the handbag",
+    "source": "34adddc5"
+  },
+  "word/die Handtasche/exampleTranslation": {
+    "text": "My passport was in my handbag.",
+    "source": "25625dc7"
+  },
+  "word/der Ersatz/meaning": {
+    "text": "the replacement",
+    "source": "61de97ae"
+  },
+  "word/der Ersatz/exampleTranslation": {
+    "text": "A bus is running as a replacement.",
+    "source": "fa0dd6d7"
   }
 }

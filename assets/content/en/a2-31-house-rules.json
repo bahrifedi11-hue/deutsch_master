@@ -1,7 +1,23 @@
 {
+  "a2-31-house-rules/title": {
+    "text": "House rules and repairs: lassen",
+    "source": "5dec04b7"
+  },
+  "a2-31-house-rules/sections/0/title": {
+    "text": "lassen + infinitive",
+    "source": "8837c055"
+  },
+  "a2-31-house-rules/sections/0/body": {
+    "text": "With [[lassen]] someone else does the work for us, and the infinitive is at the end:\n[[Ich repariere die Heizung.]] (I repair it myself)\n[[Ich lasse die Heizung reparieren.]] (I have it repaired)",
+    "source": "35cd2830"
+  },
   "a2-31-house-rules/sections/1/title": {
     "text": "The forms",
     "source": "7f62d222"
+  },
+  "a2-31-house-rules/sections/1/body": {
+    "text": "[[lassen]] changes [[a]] to [[ä]] with [[du]] and [[er]]:",
+    "source": "4ea33cbe"
   },
   "a2-31-house-rules/sections/1/phrases/0/translation": {
     "text": "Singular",
@@ -11,8 +27,448 @@
     "text": "The plural",
     "source": "47c7fe34"
   },
+  "a2-31-house-rules/sections/1/phrases/2/translation": {
+    "text": "in the Perfekt: [[haben]] + two infinitives at the end",
+    "source": "698184ad"
+  },
+  "a2-31-house-rules/sections/2/title": {
+    "text": "lassen meaning “to leave” or “to let”",
+    "source": "09ae68cf"
+  },
+  "a2-31-house-rules/sections/2/body": {
+    "text": "[[Lass mich bitte schlafen!]] (Please let me sleep!)\n[[Ich lasse das Fahrrad im Hof.]] (I leave the bicycle in the courtyard)\n[[Lässt du mich mal sehen?]] (Will you let me see?)",
+    "source": "58d8dd7b"
+  },
+  "a2-31-house-rules/examples/0/translation": {
+    "text": "We are getting the plumber to come.",
+    "source": "1e7d5ed9"
+  },
+  "a2-31-house-rules/examples/1/translation": {
+    "text": "The landlord is having the windows replaced.",
+    "source": "da3f17b9"
+  },
+  "a2-31-house-rules/examples/2/translation": {
+    "text": "I’ve had my hair cut.",
+    "source": "cd26001f"
+  },
+  "a2-31-house-rules/examples/3/translation": {
+    "text": "Are you having your car repaired at the garage?",
+    "source": "a501a2f6"
+  },
+  "a2-31-house-rules/examples/4/translation": {
+    "text": "Let the children play in the courtyard!",
+    "source": "8701075d"
+  },
+  "a2-31-house-rules/exercises/0/explanation": {
+    "text": "With [[ich]]: [[lasse]].",
+    "source": "222c6e84"
+  },
+  "a2-31-house-rules/exercises/0/translation": {
+    "text": "I’m having the washing machine repaired.",
+    "source": "ffa7faaf"
+  },
+  "a2-31-house-rules/exercises/1/explanation": {
+    "text": "With [[er]]: [[lässt]] with [[ä]].",
+    "source": "85c097ce"
+  },
+  "a2-31-house-rules/exercises/1/prompt": {
+    "text": "Complete: [[Er ___ das Schloss austauschen.]]",
+    "source": "db4a9aa2"
+  },
+  "a2-31-house-rules/exercises/2/explanation": {
+    "text": "After [[lassen]] the infinitive has no [[zu]].",
+    "source": "5fe36d57"
+  },
+  "a2-31-house-rules/exercises/2/translation": {
+    "text": "We are having the heating repaired.",
+    "source": "117a6194"
+  },
+  "a2-31-house-rules/exercises/3/explanation": {
+    "text": "In the Perfekt: [[reparieren lassen]] at the end.",
+    "source": "9e3da67c"
+  },
+  "a2-31-house-rules/exercises/3/translation": {
+    "text": "I’ve had the doorbell repaired.",
+    "source": "bc80c5cd"
+  },
+  "a2-31-house-rules/exercises/4/explanation": {
+    "text": "The imperative of [[lassen]] for [[du]]: [[Lass!]]",
+    "source": "69e4cd97"
+  },
+  "a2-31-house-rules/exercises/4/prompt": {
+    "text": "Complete: [[___ mich bitte in Ruhe!]] (imperative, du)",
+    "source": "65dec495"
+  },
+  "a2-31-house-rules/quiz/0/translation": {
+    "text": "You always leave your bicycle in the courtyard.",
+    "source": "0a0136f2"
+  },
+  "a2-31-house-rules/quiz/1/translation": {
+    "text": "You are getting the electrician to come, aren’t you? (plural)",
+    "source": "e2cfc67e"
+  },
   "a2-31-house-rules/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-31-house-rules/quiz/3/prompt": {
+    "text": "What does [[Ich lasse meine Haare schneiden.]] mean?",
+    "source": "b5f559f3"
+  },
+  "a2-31-house-rules/quiz/3/answer": {
+    "text": "someone else cuts my hair",
+    "source": "14d375cf"
+  },
+  "a2-31-house-rules/quiz/3/distractors/0": {
+    "text": "I cut my hair myself",
+    "source": "5a92a108"
+  },
+  "a2-31-house-rules/quiz/3/distractors/1": {
+    "text": "I don’t cut my hair",
+    "source": "c00b64bf"
+  },
+  "a2-31-house-rules/quiz/4/translation": {
+    "text": "We’ve had the tap repaired.",
+    "source": "d2c794b9"
+  },
+  "a2-31-house-rules/support/0/explanation": {
+    "text": "With [[sie]] (she): [[lässt]].",
+    "source": "1d2493e8"
+  },
+  "a2-31-house-rules/support/0/translation": {
+    "text": "She is having her car washed.",
+    "source": "99caae72"
+  },
+  "a2-31-house-rules/support/1/explanation": {
+    "text": "[[du lässt]], [[er lässt]].",
+    "source": "30129843"
+  },
+  "a2-31-house-rules/support/1/prompt": {
+    "text": "With which pronouns does [[lassen]] have an [[ä]]?",
+    "source": "c665d441"
+  },
+  "a2-31-house-rules/support/1/answer": {
+    "text": "with [[du]] and [[er/sie/es]]",
+    "source": "6c30e620"
+  },
+  "a2-31-house-rules/support/1/distractors/0": {
+    "text": "with [[wir]] and [[ihr]]",
+    "source": "43243770"
+  },
+  "a2-31-house-rules/support/1/distractors/1": {
+    "text": "with all pronouns",
+    "source": "21b38699"
+  },
+  "a2-31-house-rules/support/2/explanation": {
+    "text": "With [[wir]]: [[lassen]].",
+    "source": "ac423cac"
+  },
+  "a2-31-house-rules/support/2/translation": {
+    "text": "Today we are letting the children play for longer.",
+    "source": "bda0a361"
+  },
+  "a2-31-house-rules/support/3/explanation": {
+    "text": "With [[du]]: [[lässt]].",
+    "source": "75c7a9b8"
+  },
+  "a2-31-house-rules/support/3/prompt": {
+    "text": "Complete: [[___ du die Tür offen?]] (lassen)",
+    "source": "84767bf8"
+  },
+  "a2-31-house-rules/support/4/explanation": {
+    "text": "[[er lässt]] + the infinitive at the end.",
+    "source": "f677da63"
+  },
+  "a2-31-house-rules/support/4/translation": {
+    "text": "The caretaker is having the rubbish bins emptied.",
+    "source": "8708e627"
+  },
+  "a2-31-house-rules/support/5/explanation": {
+    "text": "With [[ich]]: [[lasse]].",
+    "source": "222c6e84"
+  },
+  "a2-31-house-rules/support/5/translation": {
+    "text": "I leave my key with the neighbour.",
+    "source": "28bca41d"
+  },
+  "a2-31-house-rules/support/6/explanation": {
+    "text": "With [[Sie]]: [[lassen]].",
+    "source": "b54781e7"
+  },
+  "a2-31-house-rules/support/6/prompt": {
+    "text": "Complete: [[Herr Berg, ___ Sie bitte die Fenster prüfen?]]",
+    "source": "15836f8a"
+  },
+  "a2-31-house-rules/support/7/explanation": {
+    "text": "After [[lassen]] the infinitive has no [[zu]].",
+    "source": "5fe36d57"
+  },
+  "a2-31-house-rules/support/7/translation": {
+    "text": "The landlord is having the bathroom renovated.",
+    "source": "34d8aa7e"
+  },
+  "a2-31-house-rules/support/8/explanation": {
+    "text": "[[lassen]] + infinitive: someone else does the work.",
+    "source": "6432647f"
+  },
+  "a2-31-house-rules/support/8/prompt": {
+    "text": "What is the difference between [[Ich putze.]] and [[Ich lasse putzen.]]?",
+    "source": "ef451b6c"
+  },
+  "a2-31-house-rules/support/8/answer": {
+    "text": "in the second one, someone else does the cleaning",
+    "source": "ecac922e"
+  },
+  "a2-31-house-rules/support/8/distractors/0": {
+    "text": "there is no difference",
+    "source": "c022ba75"
+  },
+  "a2-31-house-rules/support/8/distractors/1": {
+    "text": "the second one is in the past",
+    "source": "0acc5327"
+  },
+  "a2-31-house-rules/support/9/explanation": {
+    "text": "In the Perfekt with another infinitive: [[lassen]], not [[gelassen]].",
+    "source": "20fe763a"
+  },
+  "a2-31-house-rules/support/9/translation": {
+    "text": "I’ve had the lock replaced.",
+    "source": "77e4d4d2"
+  },
+  "a2-31-house-rules/support/10/explanation": {
+    "text": "The infinitive at the end: [[kommen]].",
+    "source": "7751f45b"
+  },
+  "a2-31-house-rules/support/10/prompt": {
+    "text": "Complete: [[Wir lassen den Klempner ___.]] (kommen)",
+    "source": "fcc66315"
+  },
+  "a2-31-house-rules/support/11/explanation": {
+    "text": "[[lassen]] meaning “to let”.",
+    "source": "74c5c690"
+  },
+  "a2-31-house-rules/support/11/translation": {
+    "text": "Please let me work in peace!",
+    "source": "5ae8617d"
+  },
+  "a2-31-house-rules/support/12/explanation": {
+    "text": "[[prüfen lassen]] at the end.",
+    "source": "5876b969"
+  },
+  "a2-31-house-rules/support/12/translation": {
+    "text": "Have you had the heating checked yet?",
+    "source": "9aca3f5a"
+  },
+  "a2-31-house-rules/support/13/explanation": {
+    "text": "[[lassen]] meaning “to leave”.",
+    "source": "db9044f1"
+  },
+  "a2-31-house-rules/support/13/prompt": {
+    "text": "What does [[Lass das Licht an!]] mean?",
+    "source": "9e7a80f8"
+  },
+  "a2-31-house-rules/support/13/answer": {
+    "text": "Leave the light on!",
+    "source": "8073d662"
+  },
+  "a2-31-house-rules/support/13/distractors/0": {
+    "text": "Turn off the light!",
+    "source": "bf81862a"
+  },
+  "a2-31-house-rules/support/13/distractors/1": {
+    "text": "Repair the light!",
+    "source": "f3f7f202"
+  },
+  "a2-31-house-rules/support/14/explanation": {
+    "text": "After [[lassen]] comes the infinitive.",
+    "source": "dac52590"
+  },
+  "a2-31-house-rules/support/14/translation": {
+    "text": "We are having the roof repaired.",
+    "source": "467ed4b0"
+  },
+  "word/die Hausordnung/meaning": {
+    "text": "the house rules",
+    "source": "bb564fbd"
+  },
+  "word/die Hausordnung/exampleTranslation": {
+    "text": "The house rules are up on the staircase wall.",
+    "source": "a0298fc9"
+  },
+  "word/die Mittagsruhe/meaning": {
+    "text": "the midday quiet time",
+    "source": "992a4815"
+  },
+  "word/die Mittagsruhe/exampleTranslation": {
+    "text": "The midday quiet time is from 1 to 3 p.m.",
+    "source": "464730bf"
+  },
+  "word/die Nachtruhe/meaning": {
+    "text": "the night-time quiet",
+    "source": "ce92f378"
+  },
+  "word/die Nachtruhe/exampleTranslation": {
+    "text": "Quiet time at night starts at 10 p.m.",
+    "source": "cdf48baa"
+  },
+  "word/der Hausmeister/meaning": {
+    "text": "the caretaker",
+    "source": "a6ee469b"
+  },
+  "word/der Hausmeister/exampleTranslation": {
+    "text": "The caretaker is repairing the door.",
+    "source": "a4d71cba"
+  },
+  "word/die Reparatur/meaning": {
+    "text": "the repair",
+    "source": "66c113e1"
+  },
+  "word/die Reparatur/exampleTranslation": {
+    "text": "The repair costs 80 euros.",
+    "source": "28f118a8"
+  },
+  "word/der Handwerker/meaning": {
+    "text": "the tradesman, the workman",
+    "source": "2d10faf9"
+  },
+  "word/der Handwerker/exampleTranslation": {
+    "text": "A workman is coming tomorrow.",
+    "source": "d0b4c44c"
+  },
+  "word/der Klempner/meaning": {
+    "text": "the plumber",
+    "source": "e63a9ee7"
+  },
+  "word/der Klempner/exampleTranslation": {
+    "text": "We are getting the plumber to come.",
+    "source": "1e7d5ed9"
+  },
+  "word/der Elektriker/meaning": {
+    "text": "the electrician",
+    "source": "b20a4126"
+  },
+  "word/der Elektriker/exampleTranslation": {
+    "text": "The electrician is checking the sockets.",
+    "source": "7fac62ae"
+  },
+  "word/tropfen/meaning": {
+    "text": "to drip",
+    "source": "9157497f"
+  },
+  "word/tropfen/exampleTranslation": {
+    "text": "The tap drips all night long.",
+    "source": "588ece81"
+  },
+  "word/verstopft/meaning": {
+    "text": "blocked",
+    "source": "bb2fb5b7"
+  },
+  "word/verstopft/exampleTranslation": {
+    "text": "The washbasin is blocked.",
+    "source": "4b74f067"
+  },
+  "word/undicht/meaning": {
+    "text": "leaky, not airtight",
+    "source": "da91ff8a"
+  },
+  "word/undicht/exampleTranslation": {
+    "text": "The window lets in a draught.",
+    "source": "7cf8f57f"
+  },
+  "word/der Wasserhahn/meaning": {
+    "text": "the tap",
+    "source": "bddf94ff"
+  },
+  "word/der Wasserhahn/exampleTranslation": {
+    "text": "Please turn off the tap.",
+    "source": "0ac9827a"
+  },
+  "word/die Klingel/meaning": {
+    "text": "the doorbell",
+    "source": "32af713c"
+  },
+  "word/die Klingel/exampleTranslation": {
+    "text": "The doorbell doesn’t work.",
+    "source": "67af7067"
+  },
+  "word/das Schloss/meaning": {
+    "text": "the lock",
+    "source": "adff0f2d"
+  },
+  "word/das Schloss/exampleTranslation": {
+    "text": "I’m having the lock replaced.",
+    "source": "497df948"
+  },
+  "word/der Schimmel/meaning": {
+    "text": "the mould",
+    "source": "9322e25f"
+  },
+  "word/der Schimmel/exampleTranslation": {
+    "text": "There is mould on the bathroom wall.",
+    "source": "2b46da67"
+  },
+  "word/heizen/meaning": {
+    "text": "to heat",
+    "source": "38a5bd69"
+  },
+  "word/heizen/exampleTranslation": {
+    "text": "In winter we use the heating a lot.",
+    "source": "08777136"
+  },
+  "word/lüften/meaning": {
+    "text": "to air (a room)",
+    "source": "f567eee2"
+  },
+  "word/lüften/exampleTranslation": {
+    "text": "Please air the room every day.",
+    "source": "d219fb7c"
+  },
+  "word/der Hof/meaning": {
+    "text": "the courtyard",
+    "source": "00d1eb2e"
+  },
+  "word/der Hof/exampleTranslation": {
+    "text": "The bicycles are in the courtyard.",
+    "source": "e4ae3307"
+  },
+  "word/die Mülltonne/meaning": {
+    "text": "the (outdoor) rubbish bin",
+    "source": "ca382dee"
+  },
+  "word/die Mülltonne/exampleTranslation": {
+    "text": "The rubbish bins are in the courtyard.",
+    "source": "835d4a20"
+  },
+  "word/rücksichtsvoll/meaning": {
+    "text": "considerate",
+    "source": "be178303"
+  },
+  "word/rücksichtsvoll/exampleTranslation": {
+    "text": "Please be considerate and quiet.",
+    "source": "d9a96faf"
+  },
+  "word/stören/meaning": {
+    "text": "to disturb",
+    "source": "0619313b"
+  },
+  "word/stören/exampleTranslation": {
+    "text": "The loud music disturbs the neighbours.",
+    "source": "bcb0b54b"
+  },
+  "word/die Störung/meaning": {
+    "text": "the fault, the disturbance",
+    "source": "151a3f06"
+  },
+  "word/die Störung/exampleTranslation": {
+    "text": "There is a fault with the internet.",
+    "source": "2932c385"
+  },
+  "word/kaputtgehen/meaning": {
+    "text": "to break (down)",
+    "source": "e3df3aa2"
+  },
+  "word/kaputtgehen/exampleTranslation": {
+    "text": "The washing machine has broken down again.",
+    "source": "bbc46fca"
   }
 }
