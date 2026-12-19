@@ -2,5 +2,465 @@
   "a1-21-shopping/title": {
     "text": "Les achats",
     "source": "ba05c5e2"
+  },
+  "a1-21-shopping/sections/0/title": {
+    "text": "Les quantités",
+    "source": "86166b71"
+  },
+  "a1-21-shopping/sections/0/body": {
+    "text": "Après une quantité, le nom vient directement, sans article et sans « de » :\n[[ein Kilo Äpfel]], [[ein Liter Milch]], [[eine Flasche Wasser]], [[eine Dose Tomaten]], [[200 Gramm Käse]].\n[[Kilo]], [[Liter]] et [[Gramm]] ne changent pas après un nombre : [[zwei Kilo]].",
+    "source": "46cb72d8"
+  },
+  "a1-21-shopping/sections/0/phrases/0/translation": {
+    "text": "un kilo de pommes de terre",
+    "source": "c485dfb2"
+  },
+  "a1-21-shopping/sections/0/phrases/1/translation": {
+    "text": "un paquet de pâtes",
+    "source": "d4184a47"
+  },
+  "a1-21-shopping/sections/0/phrases/2/translation": {
+    "text": "deux bouteilles de jus",
+    "source": "0da7e997"
+  },
+  "a1-21-shopping/sections/0/phrases/3/translation": {
+    "text": "un morceau de fromage",
+    "source": "af706fa6"
+  },
+  "a1-21-shopping/sections/1/title": {
+    "text": "Le prix",
+    "source": "32340cb4"
+  },
+  "a1-21-shopping/sections/1/body": {
+    "text": "On demande le prix avec [[kosten]] : [[Was kostet die Dose?]] – [[Sie kostet zwei Euro.]]\nAu pluriel : [[Was kosten die Brötchen?]] – [[Sie kosten 40 Cent.]]\nOn lit le prix ainsi : 2,50 € = [[zwei Euro fünfzig]].",
+    "source": "db4110c8"
+  },
+  "a1-21-shopping/sections/2/title": {
+    "text": "dieser : ce, cette",
+    "source": "28d93a9a"
+  },
+  "a1-21-shopping/sections/2/body": {
+    "text": "[[dieser]] sert à montrer quelque chose devant toi. Il prend les mêmes terminaisons que [[der/die/das]] :\n[[dieser Pullover]] (der), [[diese Hose]] (die), [[dieses Hemd]] (das), [[diese Schuhe]] (pluriel).\nOn pose la question avec [[welcher]] : [[Welcher Saft? — Dieser hier.]]",
+    "source": "0c69f334"
+  },
+  "a1-21-shopping/sections/3/title": {
+    "text": "Au magasin",
+    "source": "3550acf2"
+  },
+  "a1-21-shopping/sections/3/body": {
+    "text": "Des phrases utiles pour le client :",
+    "source": "3a8cb932"
+  },
+  "a1-21-shopping/sections/3/phrases/0/translation": {
+    "text": "Je peux vous aider ?",
+    "source": "02fe144a"
+  },
+  "a1-21-shopping/sections/3/phrases/1/translation": {
+    "text": "Je cherche une veste.",
+    "source": "e9e5f429"
+  },
+  "a1-21-shopping/sections/3/phrases/2/translation": {
+    "text": "Je peux l’essayer ?",
+    "source": "acdf3f94"
+  },
+  "a1-21-shopping/sections/3/phrases/3/translation": {
+    "text": "On peut payer par carte ?",
+    "source": "29c1447b"
+  },
+  "a1-21-shopping/sections/3/phrases/4/translation": {
+    "text": "En espèces seulement, s’il vous plaît.",
+    "source": "be02a155"
+  },
+  "a1-21-shopping/examples/0/translation": {
+    "text": "J’aimerais un kilo de tomates.",
+    "source": "70b464b0"
+  },
+  "a1-21-shopping/examples/1/translation": {
+    "text": "Combien coûte cette bouteille d’huile ?",
+    "source": "3fbf431f"
+  },
+  "a1-21-shopping/examples/2/translation": {
+    "text": "Les pommes coûtent deux euros le kilo.",
+    "source": "9669d271"
+  },
+  "a1-21-shopping/examples/3/translation": {
+    "text": "Ce pain est d’aujourd’hui.",
+    "source": "c4d9518f"
+  },
+  "a1-21-shopping/examples/4/translation": {
+    "text": "Vous avez besoin d’un sac ? – Non, merci.",
+    "source": "ac9d63e9"
+  },
+  "a1-21-shopping/examples/5/translation": {
+    "text": "Je voudrais échanger ces chaussures.",
+    "source": "e7221037"
+  },
+  "a1-21-shopping/exercises/0/explanation": {
+    "text": "Après la quantité, le nom vient directement : [[eine Flasche Wasser]].",
+    "source": "6a73e4f4"
+  },
+  "a1-21-shopping/exercises/0/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a1-21-shopping/exercises/1/explanation": {
+    "text": "[[die Äpfel]] est un pluriel : le verbe est [[kosten]].",
+    "source": "4e83a392"
+  },
+  "a1-21-shopping/exercises/1/translation": {
+    "text": "Combien coûtent les pommes ?",
+    "source": "625e87a4"
+  },
+  "a1-21-shopping/exercises/2/explanation": {
+    "text": "[[die Hose]] est féminin : on dit [[diese]].",
+    "source": "ec9320de"
+  },
+  "a1-21-shopping/exercises/2/translation": {
+    "text": "Ce pantalon est trop cher.",
+    "source": "0f48a197"
+  },
+  "a1-21-shopping/exercises/3/explanation": {
+    "text": "D’abord les euros, puis les centimes : [[drei Euro fünfzig]].",
+    "source": "2847eda1"
+  },
+  "a1-21-shopping/exercises/3/prompt": {
+    "text": "Comment lit-on le prix 3,50 € ?",
+    "source": "1cbb1157"
+  },
+  "a1-21-shopping/exercises/4/explanation": {
+    "text": "[[Kann]] en premier dans la question, et [[bezahlen]] à la fin.",
+    "source": "54199461"
+  },
+  "a1-21-shopping/exercises/4/translation": {
+    "text": "Je peux payer par carte ?",
+    "source": "bb1c82fa"
+  },
+  "a1-21-shopping/quiz/0/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a1-21-shopping/quiz/1/translation": {
+    "text": "Combien coûte le fromage ?",
+    "source": "0be54af1"
+  },
+  "a1-21-shopping/quiz/2/translation": {
+    "text": "Je prends cette chemise.",
+    "source": "16efbaf3"
+  },
+  "a1-21-shopping/quiz/3/translation": {
+    "text": "Ce pull me plaît.",
+    "source": "54d764c0"
+  },
+  "a1-21-shopping/quiz/4/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-21-shopping/quiz/4/answer": {
+    "text": "Les petits pains coûtent cinquante centimes.",
+    "source": "c71c0816"
+  },
+  "a1-21-shopping/quiz/4/distractors/0": {
+    "text": "Les petits pains coûtent cinq euros.",
+    "source": "c69dcb1f"
+  },
+  "a1-21-shopping/quiz/4/distractors/1": {
+    "text": "Il y a cinquante petits pains dans le sac.",
+    "source": "810de3a4"
+  },
+  "a1-21-shopping/support/0/explanation": {
+    "text": "Le lait est un liquide : on le mesure en litres, [[der Liter]].",
+    "source": "efee69f1"
+  },
+  "a1-21-shopping/support/0/translation": {
+    "text": "J’ai besoin d’un litre de lait.",
+    "source": "e5eeee71"
+  },
+  "a1-21-shopping/support/1/explanation": {
+    "text": "[[eine Dose]] = une boîte de conserve.",
+    "source": "029f39ca"
+  },
+  "a1-21-shopping/support/1/translation": {
+    "text": "Une boîte de tomates, s’il vous plaît.",
+    "source": "f867a2cf"
+  },
+  "a1-21-shopping/support/2/explanation": {
+    "text": "[[Gramm]] ne change pas, et le nom vient juste après.",
+    "source": "0f1b01b0"
+  },
+  "a1-21-shopping/support/2/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a1-21-shopping/support/3/explanation": {
+    "text": "[[ein Stück]] + le nom, directement.",
+    "source": "a6b642cb"
+  },
+  "a1-21-shopping/support/3/translation": {
+    "text": "J’aimerais un morceau de gâteau.",
+    "source": "a1515d4f"
+  },
+  "a1-21-shopping/support/4/explanation": {
+    "text": "[[eine Flasche Wasser]] = une bouteille d’eau.",
+    "source": "bbb033f6"
+  },
+  "a1-21-shopping/support/4/prompt": {
+    "text": "Complète : [[eine ___ Wasser]] (bouteille)",
+    "source": "0aec0891"
+  },
+  "a1-21-shopping/support/5/explanation": {
+    "text": "Le pluriel [[die Tomaten]] : [[kosten]].",
+    "source": "1be41612"
+  },
+  "a1-21-shopping/support/5/translation": {
+    "text": "Les tomates coûtent trois euros.",
+    "source": "289d7c60"
+  },
+  "a1-21-shopping/support/6/explanation": {
+    "text": "Au singulier : [[Was kostet …?]]",
+    "source": "36518fc7"
+  },
+  "a1-21-shopping/support/6/prompt": {
+    "text": "Comment demandes-tu le prix de la veste ?",
+    "source": "8e09bfd4"
+  },
+  "a1-21-shopping/support/7/explanation": {
+    "text": "Les euros, puis les centimes : [[ein Euro zwanzig]].",
+    "source": "9501fb90"
+  },
+  "a1-21-shopping/support/7/prompt": {
+    "text": "Comment lit-on le prix 1,20 € ?",
+    "source": "326aa0a6"
+  },
+  "a1-21-shopping/support/8/explanation": {
+    "text": "[[das Brot]] est au singulier : [[kostet]].",
+    "source": "e8a0a338"
+  },
+  "a1-21-shopping/support/8/prompt": {
+    "text": "Complète : [[Was ___ das Brot?]]",
+    "source": "f73f3481"
+  },
+  "a1-21-shopping/support/9/explanation": {
+    "text": "[[die Schuhe]] est un pluriel : [[kosten]].",
+    "source": "1a259d40"
+  },
+  "a1-21-shopping/support/9/translation": {
+    "text": "Les chaussures coûtent seulement vingt euros.",
+    "source": "6fa66646"
+  },
+  "a1-21-shopping/support/10/explanation": {
+    "text": "Au pluriel : [[diese]].",
+    "source": "63c09cda"
+  },
+  "a1-21-shopping/support/10/translation": {
+    "text": "Ces chaussures sont confortables.",
+    "source": "6844032c"
+  },
+  "a1-21-shopping/support/11/explanation": {
+    "text": "Neutre ([[das]]) → [[dieses]].",
+    "source": "a57b7463"
+  },
+  "a1-21-shopping/support/11/prompt": {
+    "text": "Quelle est la bonne forme avec [[das Buch]] ?",
+    "source": "3139aa9a"
+  },
+  "a1-21-shopping/support/12/explanation": {
+    "text": "[[der Saft]] est masculin → [[dieser]].",
+    "source": "cec8091f"
+  },
+  "a1-21-shopping/support/12/translation": {
+    "text": "Quel jus ? – Celui-ci.",
+    "source": "dbd3835a"
+  },
+  "a1-21-shopping/support/13/translation": {
+    "text": "Cette veste est en promotion.",
+    "source": "954f9eae"
+  },
+  "a1-21-shopping/support/14/prompt": {
+    "text": "Complète : [[___ Tisch ist neu.]] (cette, avec [[der Tisch]])",
+    "source": "678a3292"
+  },
+  "word/der Markt/meaning": {
+    "text": "le marché",
+    "source": "6ccfc2d2"
+  },
+  "word/der Markt/exampleTranslation": {
+    "text": "Le samedi, je vais au marché.",
+    "source": "e15079d0"
+  },
+  "word/die Bäckerei/meaning": {
+    "text": "la boulangerie",
+    "source": "a445f564"
+  },
+  "word/die Bäckerei/exampleTranslation": {
+    "text": "La boulangerie ouvre à six heures.",
+    "source": "c07db53d"
+  },
+  "word/die Metzgerei/meaning": {
+    "text": "la boucherie",
+    "source": "f6e8ab17"
+  },
+  "word/die Metzgerei/exampleTranslation": {
+    "text": "J’achète la viande à la boucherie.",
+    "source": "331232fe"
+  },
+  "word/das Geschäft/meaning": {
+    "text": "le magasin",
+    "source": "145f6003"
+  },
+  "word/das Geschäft/exampleTranslation": {
+    "text": "Le magasin est fermé le dimanche.",
+    "source": "874e71aa"
+  },
+  "word/die Kasse/meaning": {
+    "text": "la caisse",
+    "source": "e99423ba"
+  },
+  "word/die Kasse/exampleTranslation": {
+    "text": "Payez à la caisse, s’il vous plaît.",
+    "source": "60907058"
+  },
+  "word/das Angebot/meaning": {
+    "text": "l’offre, la promotion",
+    "source": "38dc7925"
+  },
+  "word/das Angebot/exampleTranslation": {
+    "text": "Les pommes sont en promotion.",
+    "source": "7a54992f"
+  },
+  "word/der Preis/meaning": {
+    "text": "le prix",
+    "source": "a6fc1e0c"
+  },
+  "word/der Preis/exampleTranslation": {
+    "text": "Le prix est bon.",
+    "source": "8b69bc0c"
+  },
+  "word/bezahlen/meaning": {
+    "text": "payer",
+    "source": "1565b1aa"
+  },
+  "word/bezahlen/exampleTranslation": {
+    "text": "Je peux payer par carte ?",
+    "source": "bb1c82fa"
+  },
+  "word/bar/meaning": {
+    "text": "en espèces",
+    "source": "77245105"
+  },
+  "word/bar/exampleTranslation": {
+    "text": "Je paie en espèces.",
+    "source": "7501adba"
+  },
+  "word/die Kreditkarte/meaning": {
+    "text": "la carte de crédit",
+    "source": "32ddc282"
+  },
+  "word/die Kreditkarte/exampleTranslation": {
+    "text": "Vous acceptez les cartes de crédit ?",
+    "source": "6ad57856"
+  },
+  "word/das Kilo/meaning": {
+    "text": "le kilo",
+    "source": "91228a94"
+  },
+  "word/das Kilo/exampleTranslation": {
+    "text": "Un kilo de tomates, s’il vous plaît.",
+    "source": "e64b0275"
+  },
+  "word/der Liter/meaning": {
+    "text": "le litre",
+    "source": "cf3de1e1"
+  },
+  "word/der Liter/exampleTranslation": {
+    "text": "J’ai besoin d’un litre de lait.",
+    "source": "e5eeee71"
+  },
+  "word/die Flasche/meaning": {
+    "text": "la bouteille",
+    "source": "a0770cf1"
+  },
+  "word/die Flasche/exampleTranslation": {
+    "text": "La bouteille d’eau coûte un euro.",
+    "source": "bc67eaa2"
+  },
+  "word/die Packung/meaning": {
+    "text": "le paquet",
+    "source": "d1644d06"
+  },
+  "word/die Packung/exampleTranslation": {
+    "text": "Un paquet de riz, s’il vous plaît.",
+    "source": "bc5f240c"
+  },
+  "word/die Dose/meaning": {
+    "text": "la boîte (de conserve)",
+    "source": "e998a6fa"
+  },
+  "word/die Dose/exampleTranslation": {
+    "text": "J’achète deux boîtes de tomates.",
+    "source": "3d5159c4"
+  },
+  "word/das Stück/meaning": {
+    "text": "le morceau",
+    "source": "1dc8aad3"
+  },
+  "word/das Stück/exampleTranslation": {
+    "text": "Un morceau de gâteau, s’il vous plaît.",
+    "source": "0a58e396"
+  },
+  "word/das Gramm/meaning": {
+    "text": "le gramme",
+    "source": "c9805cff"
+  },
+  "word/das Gramm/exampleTranslation": {
+    "text": "200 grammes de fromage, s’il vous plaît.",
+    "source": "fc2f59c4"
+  },
+  "word/die Tüte/meaning": {
+    "text": "le sac, le sachet",
+    "source": "5c8551bf"
+  },
+  "word/die Tüte/exampleTranslation": {
+    "text": "Vous avez besoin d’un sac ?",
+    "source": "79b42394"
+  },
+  "word/dieser/meaning": {
+    "text": "ce, cette",
+    "source": "3198edcc"
+  },
+  "word/dieser/exampleTranslation": {
+    "text": "Ce pull est beau.",
+    "source": "5e63f40a"
+  },
+  "word/der Kunde/meaning": {
+    "text": "le client",
+    "source": "ef340401"
+  },
+  "word/der Kunde/exampleTranslation": {
+    "text": "Le client attend à la caisse.",
+    "source": "a1a13a94"
+  },
+  "word/die Kundin/meaning": {
+    "text": "la cliente",
+    "source": "bd56c1b6"
+  },
+  "word/die Kundin/exampleTranslation": {
+    "text": "La cliente cherche une veste.",
+    "source": "81d41071"
+  },
+  "word/anprobieren/meaning": {
+    "text": "essayer (un vêtement)",
+    "source": "b814cb7b"
+  },
+  "word/anprobieren/exampleTranslation": {
+    "text": "Je peux essayer le pantalon ?",
+    "source": "8cd8eb7a"
+  },
+  "word/umtauschen/meaning": {
+    "text": "échanger",
+    "source": "c09b0c75"
+  },
+  "word/umtauschen/exampleTranslation": {
+    "text": "Je voudrais échanger les chaussures.",
+    "source": "d5f58170"
   }
 }

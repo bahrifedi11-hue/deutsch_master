@@ -156,6 +156,8 @@ void main() {
       'a1-18-weather',
       'a1-19-food',
       'a1-20-restaurant',
+      'a1-21-shopping',
+      'a1-22-housing',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

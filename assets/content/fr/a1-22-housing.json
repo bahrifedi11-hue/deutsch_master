@@ -2,5 +2,521 @@
   "a1-22-housing/title": {
     "text": "Le logement",
     "source": "af6362fb"
+  },
+  "a1-22-housing/sections/0/title": {
+    "text": "es gibt : il y a",
+    "source": "b52d075c"
+  },
+  "a1-22-housing/sections/0/body": {
+    "text": "On décrit un logement avec [[es gibt]], suivi de l’accusatif :\n[[In der Wohnung gibt es einen Balkon.]] (au masculin : [[einen]])\n[[Es gibt eine Küche und ein Bad.]] (le féminin et le neutre ne changent pas)\nEt pour une question : [[Gibt es einen Aufzug?]]",
+    "source": "0d57996c"
+  },
+  "a1-22-housing/sections/1/title": {
+    "text": "Décrire avec sein",
+    "source": "a2e5ef75"
+  },
+  "a1-22-housing/sections/1/body": {
+    "text": "Après [[sein]], l’adjectif n’a pas de terminaison : [[Das Zimmer ist hell und ruhig.]] [[Die Küche ist klein, aber gemütlich.]]",
+    "source": "9a3e508c"
+  },
+  "a1-22-housing/sections/2/title": {
+    "text": "Où ? Des expressions toutes faites",
+    "source": "86da304b"
+  },
+  "a1-22-housing/sections/2/body": {
+    "text": "Apprends ces expressions telles quelles (la règle vient en A2) :",
+    "source": "7415973d"
+  },
+  "a1-22-housing/sections/2/phrases/0/translation": {
+    "text": "dans le salon",
+    "source": "1fc18d21"
+  },
+  "a1-22-housing/sections/2/phrases/1/translation": {
+    "text": "dans la chambre à coucher",
+    "source": "ea115338"
+  },
+  "a1-22-housing/sections/2/phrases/2/translation": {
+    "text": "dans la cuisine",
+    "source": "cc8deb25"
+  },
+  "a1-22-housing/sections/2/phrases/3/translation": {
+    "text": "dans la salle de bains",
+    "source": "5ecc1088"
+  },
+  "a1-22-housing/sections/2/phrases/4/translation": {
+    "text": "au premier étage",
+    "source": "664911b6"
+  },
+  "a1-22-housing/sections/2/phrases/5/translation": {
+    "text": "à la cave",
+    "source": "4fb00592"
+  },
+  "a1-22-housing/sections/3/title": {
+    "text": "Une annonce de logement",
+    "source": "ba564c88"
+  },
+  "a1-22-housing/sections/3/body": {
+    "text": "Les annonces sont courtes et pleines d’abréviations :",
+    "source": "7fdc2f72"
+  },
+  "a1-22-housing/sections/3/phrases/0/translation": {
+    "text": "3 pièces (Zimmer)",
+    "source": "c1dc95fc"
+  },
+  "a1-22-housing/sections/3/phrases/1/translation": {
+    "text": "60 mètres carrés",
+    "source": "15ab5264"
+  },
+  "a1-22-housing/sections/3/phrases/2/translation": {
+    "text": "le loyer sans les charges",
+    "source": "8e8a6aa8"
+  },
+  "a1-22-housing/sections/3/phrases/3/translation": {
+    "text": "plus les charges (eau, chauffage…)",
+    "source": "7b619fb3"
+  },
+  "a1-22-housing/sections/3/phrases/4/translation": {
+    "text": "le rez-de-chaussée (Erdgeschoss)",
+    "source": "1e6ffa0e"
+  },
+  "a1-22-housing/examples/0/translation": {
+    "text": "Notre appartement a trois pièces.",
+    "source": "3a2ee78b"
+  },
+  "a1-22-housing/examples/1/translation": {
+    "text": "Il y a un balcon, mais pas d’ascenseur.",
+    "source": "0dcabc93"
+  },
+  "a1-22-housing/examples/2/translation": {
+    "text": "La cuisine est petite, mais lumineuse.",
+    "source": "746d605b"
+  },
+  "a1-22-housing/examples/3/translation": {
+    "text": "De combien est le loyer ?",
+    "source": "ede44c3a"
+  },
+  "a1-22-housing/examples/4/translation": {
+    "text": "Nous habitons au deuxième étage.",
+    "source": "7276aa06"
+  },
+  "a1-22-housing/examples/5/translation": {
+    "text": "En mai, nous déménageons.",
+    "source": "7eae3a77"
+  },
+  "a1-22-housing/exercises/0/explanation": {
+    "text": "[[es gibt]] prend l’accusatif, et [[der Balkon]] est masculin : [[einen Balkon]].",
+    "source": "64a9ce88"
+  },
+  "a1-22-housing/exercises/0/translation": {
+    "text": "Dans l’appartement, il y a un balcon.",
+    "source": "4d59616a"
+  },
+  "a1-22-housing/exercises/1/explanation": {
+    "text": "[[Zi.]] = [[Zimmer]] (pièce), et [[qm]] = mètre carré.",
+    "source": "58fde38a"
+  },
+  "a1-22-housing/exercises/1/prompt": {
+    "text": "Que veut dire [[3 Zi., 70 qm]] dans une annonce ?",
+    "source": "2fa22978"
+  },
+  "a1-22-housing/exercises/1/answer": {
+    "text": "3 pièces, 70 mètres carrés",
+    "source": "27dc6c53"
+  },
+  "a1-22-housing/exercises/1/distractors/0": {
+    "text": "3 étages, 70 euros",
+    "source": "d0dd7be5"
+  },
+  "a1-22-housing/exercises/1/distractors/1": {
+    "text": "3 personnes, 70 ans",
+    "source": "cd70104b"
+  },
+  "a1-22-housing/exercises/2/explanation": {
+    "text": "[[das Wohnzimmer]] → [[im Wohnzimmer]] (expression toute faite).",
+    "source": "e87c14a0"
+  },
+  "a1-22-housing/exercises/2/translation": {
+    "text": "Le canapé est dans le salon.",
+    "source": "9b3574b1"
+  },
+  "a1-22-housing/exercises/3/explanation": {
+    "text": "Après [[ist]], l’adjectif n’a pas de terminaison.",
+    "source": "f7258d01"
+  },
+  "a1-22-housing/exercises/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-22-housing/exercises/4/explanation": {
+    "text": "La question : [[Gibt es …?]] Et [[der Keller]] → [[einen Keller]].",
+    "source": "76815a84"
+  },
+  "a1-22-housing/exercises/4/translation": {
+    "text": "Il y a une cave ici ?",
+    "source": "9baaf962"
+  },
+  "a1-22-housing/quiz/0/translation": {
+    "text": "Il y a un ascenseur dans l’immeuble.",
+    "source": "417129a8"
+  },
+  "a1-22-housing/quiz/1/translation": {
+    "text": "Il y a une cuisine et deux salles de bains.",
+    "source": "938333ec"
+  },
+  "a1-22-housing/quiz/2/translation": {
+    "text": "Ma mère cuisine dans la cuisine.",
+    "source": "74f613f4"
+  },
+  "a1-22-housing/quiz/3/prompt": {
+    "text": "Dans l’annonce : [[Kaltmiete 500 € + 100 € Nebenkosten]]. Combien paies-tu chaque mois ?",
+    "source": "873be481"
+  },
+  "a1-22-housing/quiz/3/answer": {
+    "text": "600 euros",
+    "source": "f0ee958b"
+  },
+  "a1-22-housing/quiz/3/distractors/0": {
+    "text": "500 euros",
+    "source": "21216d9c"
+  },
+  "a1-22-housing/quiz/3/distractors/1": {
+    "text": "100 euros",
+    "source": "7ca90a60"
+  },
+  "a1-22-housing/quiz/4/prompt": {
+    "text": "Que veut dire [[möbliert]] dans une annonce ?",
+    "source": "89b4eb5b"
+  },
+  "a1-22-housing/quiz/4/answer": {
+    "text": "meublé",
+    "source": "8ee3159f"
+  },
+  "a1-22-housing/quiz/4/distractors/0": {
+    "text": "lumineux",
+    "source": "c3f71335"
+  },
+  "a1-22-housing/quiz/4/distractors/1": {
+    "text": "calme",
+    "source": "1ad4919f"
+  },
+  "a1-22-housing/support/0/explanation": {
+    "text": "[[der Supermarkt]] est masculin après [[es gibt]] : [[einen]].",
+    "source": "5ed2a412"
+  },
+  "a1-22-housing/support/0/translation": {
+    "text": "Il y a un supermarché ici ?",
+    "source": "2d0ad571"
+  },
+  "a1-22-housing/support/1/explanation": {
+    "text": "La négation avec un masculin à l’accusatif : [[keinen Aufzug]].",
+    "source": "53d94ea9"
+  },
+  "a1-22-housing/support/1/translation": {
+    "text": "Il n’y a pas d’ascenseur dans l’immeuble. Nous prenons l’escalier.",
+    "source": "f74930f1"
+  },
+  "a1-22-housing/support/2/explanation": {
+    "text": "[[das Kinderzimmer]] est neutre : [[ein]] ne change pas.",
+    "source": "8877aaef"
+  },
+  "a1-22-housing/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-22-housing/support/3/explanation": {
+    "text": "Après [[In der Wohnung]], on met le verbe [[gibt]], puis [[es]].",
+    "source": "b640d0ac"
+  },
+  "a1-22-housing/support/3/translation": {
+    "text": "Dans l’appartement, il y a deux salles de bains.",
+    "source": "6681af6e"
+  },
+  "a1-22-housing/support/4/prompt": {
+    "text": "Complète : [[Es gibt ___ Balkon.]] (article indéfini)",
+    "source": "3dfb819b"
+  },
+  "a1-22-housing/support/5/translation": {
+    "text": "Le lit est dans la chambre à coucher.",
+    "source": "82c1d4c6"
+  },
+  "a1-22-housing/support/6/translation": {
+    "text": "Les serviettes sont dans la salle de bains.",
+    "source": "46376746"
+  },
+  "a1-22-housing/support/7/explanation": {
+    "text": "Une expression toute faite : [[im ersten Stock]].",
+    "source": "feef1060"
+  },
+  "a1-22-housing/support/7/prompt": {
+    "text": "Comment dit-on « au premier étage » ?",
+    "source": "6fd514e1"
+  },
+  "a1-22-housing/support/8/explanation": {
+    "text": "[[im Kinderzimmer]] = dans la chambre des enfants.",
+    "source": "03894ddc"
+  },
+  "a1-22-housing/support/8/translation": {
+    "text": "Les enfants jouent dans leur chambre.",
+    "source": "94fac669"
+  },
+  "a1-22-housing/support/9/prompt": {
+    "text": "Complète : [[Wir essen ___ der Küche.]]",
+    "source": "9a587ed1"
+  },
+  "a1-22-housing/support/10/explanation": {
+    "text": "[[die Nebenkosten]] s’ajoutent au loyer.",
+    "source": "c6550094"
+  },
+  "a1-22-housing/support/10/prompt": {
+    "text": "Que veut dire [[Nebenkosten]] ?",
+    "source": "26f0d6bb"
+  },
+  "a1-22-housing/support/10/answer": {
+    "text": "les charges (eau, chauffage…)",
+    "source": "11871f8a"
+  },
+  "a1-22-housing/support/10/distractors/0": {
+    "text": "le loyer sans les charges",
+    "source": "1c0ec79c"
+  },
+  "a1-22-housing/support/10/distractors/1": {
+    "text": "le prix des meubles",
+    "source": "02e75cc0"
+  },
+  "a1-22-housing/support/11/explanation": {
+    "text": "[[EG]] = [[Erdgeschoss]] = le rez-de-chaussée.",
+    "source": "8a61fde3"
+  },
+  "a1-22-housing/support/11/prompt": {
+    "text": "Que veut dire [[EG]] dans une annonce ?",
+    "source": "a63855ef"
+  },
+  "a1-22-housing/support/11/answer": {
+    "text": "le rez-de-chaussée",
+    "source": "1f43e965"
+  },
+  "a1-22-housing/support/11/distractors/0": {
+    "text": "une grande cuisine",
+    "source": "d789dfd8"
+  },
+  "a1-22-housing/support/11/distractors/1": {
+    "text": "avec balcon",
+    "source": "85018a16"
+  },
+  "a1-22-housing/support/12/translation": {
+    "text": "L’appartement fait 80 mètres carrés.",
+    "source": "cd139630"
+  },
+  "a1-22-housing/support/13/explanation": {
+    "text": "[[Kaltmiete]], c’est le loyer seul. On y ajoute ensuite les [[Nebenkosten]].",
+    "source": "ae10267c"
+  },
+  "a1-22-housing/support/13/prompt": {
+    "text": "Que veut dire [[Kaltmiete]] ?",
+    "source": "8f5e2f4d"
+  },
+  "a1-22-housing/support/13/answer": {
+    "text": "le loyer sans les charges",
+    "source": "47577526"
+  },
+  "a1-22-housing/support/13/distractors/0": {
+    "text": "le loyer d’un appartement froid",
+    "source": "6efabb05"
+  },
+  "a1-22-housing/support/13/distractors/1": {
+    "text": "le loyer avec toutes les charges",
+    "source": "6363f66f"
+  },
+  "a1-22-housing/support/14/explanation": {
+    "text": "[[Zi.]] = [[Zimmer]] (pièce).",
+    "source": "1a4642b8"
+  },
+  "a1-22-housing/support/14/prompt": {
+    "text": "Quel est le mot complet pour l’abréviation [[Zi.]] ?",
+    "source": "311cf749"
+  },
+  "word/die Küche/meaning": {
+    "text": "la cuisine",
+    "source": "4a559b90"
+  },
+  "word/die Küche/exampleTranslation": {
+    "text": "La cuisine est moderne.",
+    "source": "40a8335e"
+  },
+  "word/das Bad/meaning": {
+    "text": "la salle de bains",
+    "source": "a02a0925"
+  },
+  "word/das Bad/exampleTranslation": {
+    "text": "La salle de bains a une fenêtre.",
+    "source": "cfd6b35d"
+  },
+  "word/das Schlafzimmer/meaning": {
+    "text": "la chambre à coucher",
+    "source": "4c736a7f"
+  },
+  "word/das Schlafzimmer/exampleTranslation": {
+    "text": "La chambre à coucher est calme.",
+    "source": "efa1fdd6"
+  },
+  "word/das Wohnzimmer/meaning": {
+    "text": "le salon",
+    "source": "49f66fce"
+  },
+  "word/das Wohnzimmer/exampleTranslation": {
+    "text": "Dans le salon, il y a un canapé.",
+    "source": "fdc2df19"
+  },
+  "word/das Kinderzimmer/meaning": {
+    "text": "la chambre d’enfant",
+    "source": "78bf1951"
+  },
+  "word/das Kinderzimmer/exampleTranslation": {
+    "text": "La chambre des enfants est colorée.",
+    "source": "4860838b"
+  },
+  "word/der Flur/meaning": {
+    "text": "le couloir",
+    "source": "81515eac"
+  },
+  "word/der Flur/exampleTranslation": {
+    "text": "Les chaussures sont dans le couloir.",
+    "source": "aa358b55"
+  },
+  "word/der Balkon/meaning": {
+    "text": "le balcon",
+    "source": "0d8266f7"
+  },
+  "word/der Balkon/exampleTranslation": {
+    "text": "L’appartement a un balcon.",
+    "source": "de9a2851"
+  },
+  "word/die Treppe/meaning": {
+    "text": "l’escalier",
+    "source": "871efa37"
+  },
+  "word/die Treppe/exampleTranslation": {
+    "text": "L’escalier est étroit.",
+    "source": "497350a5"
+  },
+  "word/der Stock/meaning": {
+    "text": "l’étage",
+    "source": "ac48ffc2"
+  },
+  "word/der Stock/exampleTranslation": {
+    "text": "Nous habitons au troisième étage.",
+    "source": "7fcbb862"
+  },
+  "word/der Keller/meaning": {
+    "text": "la cave",
+    "source": "df59539b"
+  },
+  "word/der Keller/exampleTranslation": {
+    "text": "Le vélo est à la cave.",
+    "source": "b7336b8c"
+  },
+  "word/der Aufzug/meaning": {
+    "text": "l’ascenseur",
+    "source": "263e750e"
+  },
+  "word/der Aufzug/exampleTranslation": {
+    "text": "Il y a un ascenseur ?",
+    "source": "7b8ee5fb"
+  },
+  "word/die Miete/meaning": {
+    "text": "le loyer",
+    "source": "b222c4bf"
+  },
+  "word/die Miete/exampleTranslation": {
+    "text": "Le loyer est de 700 euros.",
+    "source": "4450817c"
+  },
+  "word/der Vermieter/meaning": {
+    "text": "le propriétaire (bailleur)",
+    "source": "a0b325b3"
+  },
+  "word/der Vermieter/exampleTranslation": {
+    "text": "Le propriétaire habite au rez-de-chaussée.",
+    "source": "1c9f0630"
+  },
+  "word/die Vermieterin/meaning": {
+    "text": "la propriétaire (bailleuse)",
+    "source": "dd25f908"
+  },
+  "word/die Vermieterin/exampleTranslation": {
+    "text": "J’appelle la propriétaire.",
+    "source": "a7417ae4"
+  },
+  "word/die Anzeige/meaning": {
+    "text": "l’annonce",
+    "source": "d959bcca"
+  },
+  "word/die Anzeige/exampleTranslation": {
+    "text": "Je lis les annonces dans le journal.",
+    "source": "adb5622c"
+  },
+  "word/die Nebenkosten/meaning": {
+    "text": "les charges",
+    "source": "41f2d0bf"
+  },
+  "word/die Nebenkosten/exampleTranslation": {
+    "text": "Les charges sont de 150 euros.",
+    "source": "2bc7de07"
+  },
+  "word/der Quadratmeter/meaning": {
+    "text": "le mètre carré",
+    "source": "a8e7c886"
+  },
+  "word/der Quadratmeter/exampleTranslation": {
+    "text": "L’appartement fait 60 mètres carrés.",
+    "source": "e153c402"
+  },
+  "word/ruhig/meaning": {
+    "text": "calme",
+    "source": "1ad4919f"
+  },
+  "word/ruhig/exampleTranslation": {
+    "text": "La rue est calme.",
+    "source": "f00cf1d4"
+  },
+  "word/gemütlich/meaning": {
+    "text": "confortable, chaleureux",
+    "source": "36582609"
+  },
+  "word/gemütlich/exampleTranslation": {
+    "text": "Notre salon est chaleureux.",
+    "source": "fb9d8db8"
+  },
+  "word/möbliert/meaning": {
+    "text": "meublé",
+    "source": "8ee3159f"
+  },
+  "word/möbliert/exampleTranslation": {
+    "text": "La chambre est meublée.",
+    "source": "a25bb0b8"
+  },
+  "word/mieten/meaning": {
+    "text": "louer",
+    "source": "43ee8493"
+  },
+  "word/mieten/exampleTranslation": {
+    "text": "Nous louons un appartement.",
+    "source": "4030f0bb"
+  },
+  "word/umziehen/meaning": {
+    "text": "déménager",
+    "source": "ce16b919"
+  },
+  "word/umziehen/exampleTranslation": {
+    "text": "Le mois prochain, nous déménageons.",
+    "source": "bf7d1a4d"
+  },
+  "word/einziehen/meaning": {
+    "text": "emménager",
+    "source": "1ed77e7b"
+  },
+  "word/einziehen/exampleTranslation": {
+    "text": "J’emménage lundi.",
+    "source": "b50355d7"
   }
 }
