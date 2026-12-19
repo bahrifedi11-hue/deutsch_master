@@ -1,0 +1,2021 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class AppLocalizationsEn extends AppLocalizations {
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get appTitle => 'Deutsch Master';
+
+  @override
+  String get languageTitle => 'Explanation language';
+
+  @override
+  String get languageQuestion =>
+      'Which language do you want for the explanations?';
+
+  @override
+  String get languageNote =>
+      'You are always learning German. You can change the explanation language later in “Profile”.';
+
+  @override
+  String get languageChange => 'Change';
+
+  @override
+  String get languageInTranslation =>
+      'Translation in progress (developer mode)';
+
+  @override
+  String countQuestions(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count questions',
+      one: '$count question',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countQuestionsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count questions',
+      one: '$count question',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countMinutes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count minutes',
+      one: '$count minute',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countSeconds(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count seconds',
+      one: '$count second',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countPoints(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count points',
+      one: '$count point',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countWords(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count words',
+      one: '$count word',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countWordsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count words',
+      one: '$count word',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countCards(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cards',
+      one: '$count card',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countTextsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count texts',
+      one: '$count text',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countLessonsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count lessons',
+      one: '$count lesson',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countExercises(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count exercises',
+      one: '$count exercise',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countAttempts(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count attempts',
+      one: '$count attempt',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countAttemptsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count attempts',
+      one: '$count attempt',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countDaysOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days',
+      one: '$count day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countWeeks(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count weeks',
+      one: '$count week',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countTimesOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count times',
+      one: '$count time',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countTasks(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tasks',
+      one: '$count task',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countWritingTasks(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count writing tasks',
+      one: '$count writing task',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countReadyExamsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count exams available',
+      one: '$count exam available',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countConsecutiveDaysOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days in a row',
+      one: '$count day in a row',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countConsecutiveDaysWord(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'days in a row',
+      one: 'day in a row',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String countCorrectAnswers(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count correct answers',
+      one: '$count correct answer',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navLearn => 'Learn';
+
+  @override
+  String get navExams => 'Exams';
+
+  @override
+  String get navProfile => 'Profile';
+
+  @override
+  String get homeLevelMapTitle => 'Level map';
+
+  @override
+  String get homeLevelMapSubtitle => 'From zero to C1, step by step';
+
+  @override
+  String get speakFailed => 'The audio can’t be played on this phone.';
+
+  @override
+  String get speakListen => 'Listen';
+
+  @override
+  String get locked => 'Locked';
+
+  @override
+  String get levelUnlocksAfterPrevious =>
+      'Unlocks when you pass the exams of the previous level';
+
+  @override
+  String get aboutTitle => 'About the app';
+
+  @override
+  String get aboutOpen => 'View';
+
+  @override
+  String get aboutDescription => 'Learn German from level A0 to C1.';
+
+  @override
+  String get aboutImagesTitle => 'Images and licences';
+
+  @override
+  String get aboutFluentEmojiCredit =>
+      'Vocabulary images: Fluent Emoji © Microsoft Corporation, under the MIT License.';
+
+  @override
+  String get aboutLicenses => 'Licence texts';
+
+  @override
+  String get continueTitle => 'Pick up where you left off';
+
+  @override
+  String get continueExamReady =>
+      'You have finished all the lessons in this level. The next level exam is ready:';
+
+  @override
+  String get continueStartExam => 'Start the exam';
+
+  @override
+  String get continueAllDone =>
+      'Well done! You have finished all the available lessons. New lessons are coming soon.';
+
+  @override
+  String get continueReview => 'Review before the level exam';
+
+  @override
+  String continueLesson(int number, String title) {
+    return 'Lesson $number: $title';
+  }
+
+  @override
+  String continueProgress(int done, String total) {
+    return '$done of $total completed';
+  }
+
+  @override
+  String get continueAction => 'Continue';
+
+  @override
+  String get continueTomorrow =>
+      'You have finished two new lessons today, which is the daily limit. This lesson unlocks tomorrow; until then, review your words in “Learn”.';
+
+  @override
+  String get speechNoPermission =>
+      'You haven’t allowed the microphone. Open your phone’s settings, then Apps, then this app, then Permissions, allow the microphone and try again.';
+
+  @override
+  String speechNoService(String google, String play) {
+    return 'This phone has no speech recognition service. Install or update the $google app from $play, then try again.';
+  }
+
+  @override
+  String speechNoGerman(String google, String deutsch) {
+    return 'German is not installed in the speech recognition service. Open the settings of the $google app, then Voice, add German ($deutsch) and try again.';
+  }
+
+  @override
+  String speechServiceNoResponse(String google) {
+    return 'The speech recognition service is not responding on this phone. Check that the $google app is installed and up to date and that you are connected to the internet, then try again.';
+  }
+
+  @override
+  String speechNoSound(String wait) {
+    return 'No sound was picked up in $wait. Speak clearly and close to the microphone, check your internet connection and try again.';
+  }
+
+  @override
+  String get speechRetry => 'Try again';
+
+  @override
+  String countSecondsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count seconds',
+      one: '$count second',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get back => 'Back';
+
+  @override
+  String get save => 'Save';
+
+  @override
+  String get next => 'Next';
+
+  @override
+  String stepOf(int step, int total) {
+    return '$step of $total';
+  }
+
+  @override
+  String get listSeparator => ', ';
+
+  @override
+  String get goalStudy => 'Studying';
+
+  @override
+  String get goalWork => 'Work';
+
+  @override
+  String get goalExam => 'A language exam';
+
+  @override
+  String get goalTravel => 'Travel';
+
+  @override
+  String get goalLearning => 'Just to learn';
+
+  @override
+  String goalStudyIn(String country) {
+    return 'Studying in $country';
+  }
+
+  @override
+  String goalExamFormat(String format) {
+    return '$format exam';
+  }
+
+  @override
+  String get countryGermany => 'Germany';
+
+  @override
+  String get countryAustria => 'Austria';
+
+  @override
+  String get countrySwitzerland => 'Switzerland';
+
+  @override
+  String get weekdayMonday => 'Monday';
+
+  @override
+  String get weekdayTuesday => 'Tuesday';
+
+  @override
+  String get weekdayWednesday => 'Wednesday';
+
+  @override
+  String get weekdayThursday => 'Thursday';
+
+  @override
+  String get weekdayFriday => 'Friday';
+
+  @override
+  String get weekdaySaturday => 'Saturday';
+
+  @override
+  String get weekdaySunday => 'Sunday';
+
+  @override
+  String get planTitle => 'My goals and my time';
+
+  @override
+  String get planEmpty => 'You haven’t set your goals yet.';
+
+  @override
+  String planGoalLine(String goal) {
+    return 'Goal: $goal';
+  }
+
+  @override
+  String planMinutesLine(String minutes) {
+    return 'Every day: $minutes';
+  }
+
+  @override
+  String planDaysLine(String days) {
+    return 'Days: $days';
+  }
+
+  @override
+  String planTimeLine(String time) {
+    return 'Time: $time';
+  }
+
+  @override
+  String get planEdit => 'Edit';
+
+  @override
+  String get onboardingTitle => 'Welcome';
+
+  @override
+  String onboardingStep(int step, int total) {
+    return 'Step $step of $total';
+  }
+
+  @override
+  String get placementTestName => 'Placement test';
+
+  @override
+  String onboardingStartA0(String level) {
+    return 'I’m starting from zero ($level)';
+  }
+
+  @override
+  String get onboardingWelcomeTitle => 'Welcome to Deutsch Master!';
+
+  @override
+  String onboardingWelcomeBody(String level) {
+    return 'Here you learn German step by step, from zero to $level: short lessons, vocabulary with audio, texts to read and exams.';
+  }
+
+  @override
+  String get onboardingWelcomeNote =>
+      'Answer a few questions so that we can prepare your plan.';
+
+  @override
+  String get onboardingGoalQuestion => 'Why are you learning German?';
+
+  @override
+  String get onboardingMinutesQuestion =>
+      'How many minutes a day do you want to learn?';
+
+  @override
+  String get minutesLight => 'Light';
+
+  @override
+  String get minutesMedium => 'Medium';
+
+  @override
+  String get minutesSerious => 'Serious';
+
+  @override
+  String get minutesIntense => 'Intensive';
+
+  @override
+  String get onboardingScheduleQuestion => 'When do you study?';
+
+  @override
+  String get onboardingScheduleNote =>
+      'Choose your study days and time. We will remind you on those days, at that time.';
+
+  @override
+  String get onboardingPickDay => 'Choose at least one day.';
+
+  @override
+  String get onboardingStudyTime => 'Study time';
+
+  @override
+  String get onboardingStartQuestion => 'Where do you want to start?';
+
+  @override
+  String onboardingStartBody(String questions, String minutes) {
+    return 'If you already know some German, the placement test ($questions, about $minutes) suggests the level that suits you. If you are a beginner, start from zero.';
+  }
+
+  @override
+  String get onboardingStartNote =>
+      'You can change your goals and your time later in “Profile”.';
+
+  @override
+  String get skillGrammar => 'Grammar';
+
+  @override
+  String get skillVocabulary => 'Vocabulary';
+
+  @override
+  String get skillReading => 'Reading';
+
+  @override
+  String get skillListening => 'Listening';
+
+  @override
+  String get badgeFirstLessonTitle => 'First lesson';
+
+  @override
+  String get badgeFirstLessonDescription => 'You finished your first lesson.';
+
+  @override
+  String get badgeStreak7Title => 'A week in a row';
+
+  @override
+  String get badgeStreak7Description => 'You studied 7 days in a row.';
+
+  @override
+  String get badgeStreak30Title => 'A month in a row';
+
+  @override
+  String get badgeStreak30Description => 'You studied 30 days in a row.';
+
+  @override
+  String get badgeWords100Title => '100 words';
+
+  @override
+  String get badgeWords100Description => 'You have learned 100 words.';
+
+  @override
+  String get badgeWords500Title => '500 words';
+
+  @override
+  String get badgeWords500Description => 'You have learned 500 words.';
+
+  @override
+  String get badgeFirstReadingTitle => 'First text';
+
+  @override
+  String get badgeFirstReadingDescription =>
+      'You read and passed your first text.';
+
+  @override
+  String badgeLevelTitle(String level) {
+    return 'Level $level';
+  }
+
+  @override
+  String badgeLevelDescription(String level) {
+    return 'You passed level $level.';
+  }
+
+  @override
+  String get reminderStudyTitle => 'Time for German';
+
+  @override
+  String get reminderLaterTitle => 'You haven’t studied yet today';
+
+  @override
+  String reminderLaterBody(String waiting) {
+    return 'There is still time. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle => 'Your streak is in danger';
+
+  @override
+  String reminderStreakBody(String days, String waiting) {
+    return 'You have studied $days. $waiting Don’t break your streak.';
+  }
+
+  @override
+  String get reminderChannelName => 'Study reminders';
+
+  @override
+  String get reminderChannelDescription =>
+      'A reminder at your study time and when your streak is about to end';
+
+  @override
+  String waitingLesson(String lesson) {
+    return 'The lesson “$lesson” is waiting for you.';
+  }
+
+  @override
+  String waitingCards(String cards) {
+    return 'You have $cards to review.';
+  }
+
+  @override
+  String waitingMistakes(String questions) {
+    return 'Your mistake notebook has $questions to practise.';
+  }
+
+  @override
+  String get waitingAnything => 'Review your words or read a text.';
+
+  @override
+  String get streakStart => 'Start your streak today';
+
+  @override
+  String get streakKeep => 'Study today to keep it going';
+
+  @override
+  String xpToday(int cap, int total) {
+    return 'XP today out of $cap\nTotal: $total';
+  }
+
+  @override
+  String get weeklyTitle => 'Friday report';
+
+  @override
+  String weeklyRange(String from, String to) {
+    return '$from to $to';
+  }
+
+  @override
+  String get weeklyEmpty => 'No activity this week. Start today!';
+
+  @override
+  String get weeklyLessons => 'Lessons completed';
+
+  @override
+  String get weeklyWords => 'New words';
+
+  @override
+  String get weeklyXp => 'XP points';
+
+  @override
+  String get weeklyActiveDays => 'Study days';
+
+  @override
+  String weeklyActiveDaysValue(int days, int total) {
+    return '$days of $total';
+  }
+
+  @override
+  String weeklyWeakest(String skill, int percent) {
+    return 'Weakest skill: $skill ($percent%)';
+  }
+
+  @override
+  String get suggestGrammar => 'Practise your grammar mistakes';
+
+  @override
+  String get suggestVocabulary => 'Review your word cards';
+
+  @override
+  String get suggestReading => 'Read a text';
+
+  @override
+  String get suggestListening => 'Practise listening in your mistake notebook';
+
+  @override
+  String badgesTitle(int earned, int total) {
+    return 'Badges ($earned of $total)';
+  }
+
+  @override
+  String badgeEarnedOn(String description, String date) {
+    return '$description ($date)';
+  }
+
+  @override
+  String get mistakesTitle => 'Mistake notebook';
+
+  @override
+  String get mistakesNone => 'No mistakes yet';
+
+  @override
+  String mistakesToReview(String questions) {
+    return '$questions to practise';
+  }
+
+  @override
+  String get mistakesEmpty =>
+      'No mistakes yet. Every question you get wrong is kept here until you answer it correctly on two different days.';
+
+  @override
+  String get mistakesRule =>
+      'A question leaves the notebook after two correct answers on two different days.';
+
+  @override
+  String mistakesPractice(int count) {
+    return 'Practise my mistakes ($count)';
+  }
+
+  @override
+  String get lessonFallback => 'Lesson';
+
+  @override
+  String mistakesLessonLine(String questions, int leaving) {
+    return '$questions · $leaving about to leave';
+  }
+
+  @override
+  String get mistakesPracticeTitle => 'Mistake practice';
+
+  @override
+  String get finished => 'I’m done';
+
+  @override
+  String get mistakesBack => 'Back to the notebook';
+
+  @override
+  String mistakesSummary(int correct, int total) {
+    return 'You answered $correct of $total correctly.';
+  }
+
+  @override
+  String get mistakesCleared =>
+      'Questions you got right on two different days have left the notebook.';
+
+  @override
+  String questionOf(int number, int total) {
+    return 'Question $number of $total';
+  }
+
+  @override
+  String levelCounts(int lessons, int totalLessons, int exams, int totalExams) {
+    return 'Lessons $lessons/$totalLessons · Exams $exams/$totalExams';
+  }
+
+  @override
+  String get lessonClose => 'Close the lesson';
+
+  @override
+  String lessonNumber(int number) {
+    return 'Lesson $number';
+  }
+
+  @override
+  String get lessonReviewBanner =>
+      'Review before the level exam: repeat the explanation, the exercises and the grammar test, then the lesson’s words and their test.';
+
+  @override
+  String get lessonDoneBanner =>
+      'Lesson completed. You can repeat any step to review.';
+
+  @override
+  String get lessonNext => 'Next lesson';
+
+  @override
+  String get lessonNextTomorrow =>
+      'You have finished two new lessons today. The next lesson unlocks tomorrow; until then, review your words.';
+
+  @override
+  String get quizAfterGrammar => 'Unlocks when you pass the grammar test';
+
+  @override
+  String get quizPassed => 'Passed';
+
+  @override
+  String quizPassedBest(int percent) {
+    return 'Passed · best score $percent%';
+  }
+
+  @override
+  String attemptsLeft(int left, int total) {
+    return 'Attempts left: $left of $total';
+  }
+
+  @override
+  String quizSupportFirst(int left, int total) {
+    return 'Attempts left: $left of $total · finish the support exercises first';
+  }
+
+  @override
+  String get quizAfterGrammarStudy =>
+      'Unlocks after the explanation and the exercises';
+
+  @override
+  String get quizAfterVocabularyStudy =>
+      'Unlocks after the lesson’s words and their exercises';
+
+  @override
+  String quizInfo(String questions, int percent, int left, int total) {
+    return '$questions · pass mark $percent% · attempts left: $left of $total';
+  }
+
+  @override
+  String get lessonPartGrammar => '1. Grammar';
+
+  @override
+  String lessonPartVocabulary(String words) {
+    return '2. Vocabulary ($words)';
+  }
+
+  @override
+  String restudyGrammar(String attempts) {
+    return 'You have used all three attempts. Repeat the explanation and the exercises to get $attempts more.';
+  }
+
+  @override
+  String restudyVocabulary(String attempts) {
+    return 'You have used all three attempts. Repeat the lesson’s words to get $attempts more.';
+  }
+
+  @override
+  String get stageGrammarStudy => 'Explanation and exercises';
+
+  @override
+  String get stageVocabularyStudy => 'Lesson words and exercises';
+
+  @override
+  String stageGrammarStudyInfo(String exercises) {
+    return 'Explanation and examples, then $exercises with feedback after each answer';
+  }
+
+  @override
+  String get stageVocabularyStudyInfo =>
+      'Words with audio and an example, then exercises with feedback';
+
+  @override
+  String get stageSupport => 'Support exercises';
+
+  @override
+  String get stageSupportInfo =>
+      'On what you got wrong, before the next attempt';
+
+  @override
+  String get grammarQuiz => 'Grammar test';
+
+  @override
+  String get vocabularyQuiz => 'Vocabulary test';
+
+  @override
+  String get close => 'Close';
+
+  @override
+  String quizHeader(String title, int number, int total) {
+    return '$title · question $number of $total';
+  }
+
+  @override
+  String get quizStart => 'Start the test';
+
+  @override
+  String quizIntro(String questions, int percent, int needed, int total) {
+    return '$questions, with no feedback during the test.\nYou need at least $percent% ($needed of $total).';
+  }
+
+  @override
+  String get backToLesson => 'Back to the lesson';
+
+  @override
+  String get quizLessonDone => 'Well done! Lesson completed.';
+
+  @override
+  String get quizGrammarPassed =>
+      'Well done! You passed the grammar. Now move on to the lesson’s vocabulary.';
+
+  @override
+  String get quizVocabularyPassed => 'Well done! You passed the vocabulary.';
+
+  @override
+  String quizFailedSupport(int percent, int left, String attempts) {
+    return 'You need at least $percent%. You have $left of $attempts left. Before the next attempt, do the support exercises on what you got wrong.';
+  }
+
+  @override
+  String quizRestudyGrammar(String attempts) {
+    return 'You have used all three attempts. Repeat the explanation and the exercises, and you will get $attempts more.';
+  }
+
+  @override
+  String quizRestudyVocabulary(String attempts) {
+    return 'You have used all three attempts. Repeat the lesson’s words and their exercises, and you will get $attempts more.';
+  }
+
+  @override
+  String get quizRedoLesson => 'Repeat the lesson';
+
+  @override
+  String get quizRedoWords => 'Repeat the lesson’s words';
+
+  @override
+  String get result => 'Result';
+
+  @override
+  String correctOf(String correct, int total) {
+    return '$correct of $total';
+  }
+
+  @override
+  String get quizDailyLimit =>
+      'You have finished two new lessons today, which is the daily limit. The next lesson unlocks tomorrow.';
+
+  @override
+  String exerciseOf(int number, int total) {
+    return 'Exercise · $number of $total';
+  }
+
+  @override
+  String get studyFinishGrammar =>
+      'I’ve finished the explanation and the exercises';
+
+  @override
+  String get studyFinishVocabulary => 'I’ve finished the lesson’s words';
+
+  @override
+  String get supportIntroGrammar =>
+      'Before the next attempt, practise the points you got wrong. After each answer you will see the rule explained.';
+
+  @override
+  String get supportIntroVocabulary =>
+      'Before the next attempt, practise the words you got wrong. After each answer you will see the meaning and the rule.';
+
+  @override
+  String supportOf(int number, int total) {
+    return 'Support · $number of $total';
+  }
+
+  @override
+  String get supportFinish => 'I’ve finished the support exercises';
+
+  @override
+  String explanationOf(int number, int total) {
+    return 'Explanation · $number of $total';
+  }
+
+  @override
+  String get examples => 'Examples';
+
+  @override
+  String get startExercises => 'Start the exercises';
+
+  @override
+  String lessonWords(String words) {
+    return 'Lesson words · $words';
+  }
+
+  @override
+  String get start => 'Start';
+
+  @override
+  String get examplesIntro =>
+      'Read each sentence in German, then look at its translation.';
+
+  @override
+  String get wordsIntro =>
+      'Listen to each word and read its meaning and example. Learn nouns with their article and their plural.';
+
+  @override
+  String wordPlural(String plural) {
+    return 'Plural: $plural';
+  }
+
+  @override
+  String get wordNoPlural => 'Usually no plural';
+
+  @override
+  String get pronunciationPractice => 'Practise your pronunciation';
+
+  @override
+  String pronunciationHint(String hint) {
+    return 'Pronunciation: $hint';
+  }
+
+  @override
+  String get check => 'Check';
+
+  @override
+  String get typeHere => 'Type here';
+
+  @override
+  String umlautHint(String letters, String replacements) {
+    return 'You can type $letters like this: $replacements';
+  }
+
+  @override
+  String get fillBlankPrompt => 'Fill in the gap:';
+
+  @override
+  String get wordOrderPrompt => 'Put the words in order to make the sentence:';
+
+  @override
+  String get answerCorrect => 'Correct, well done!';
+
+  @override
+  String get answerWrong => 'Wrong answer';
+
+  @override
+  String get yourAnswer => 'Your answer:';
+
+  @override
+  String get correctAnswer => 'The correct answer:';
+
+  @override
+  String get why => 'Why?';
+
+  @override
+  String get rule => 'The rule';
+
+  @override
+  String get proceed => 'Continue';
+
+  @override
+  String get dailyReview => 'Daily review';
+
+  @override
+  String cardOf(int number, int total) {
+    return 'Card $number of $total';
+  }
+
+  @override
+  String get flipCard => 'Turn the card over';
+
+  @override
+  String get forgot => 'I forgot';
+
+  @override
+  String get remembered => 'I remembered';
+
+  @override
+  String get reviewHint =>
+      'Try to remember the meaning, then turn the card over.';
+
+  @override
+  String get reviewFinished => 'Review finished';
+
+  @override
+  String get reviewNoCards => 'No cards to review today.';
+
+  @override
+  String reviewSummary(int remembered, String words) {
+    return 'You remembered $remembered of $words.';
+  }
+
+  @override
+  String reviewMastered(int mastered) {
+    return 'Words mastered in total: $mastered. The words you forgot come back tomorrow, and the ones you remembered come back later.';
+  }
+
+  @override
+  String vocabularyTitle(String level) {
+    return '$level vocabulary';
+  }
+
+  @override
+  String vocabularyMastered(int mastered, String words) {
+    return '$mastered mastered of $words';
+  }
+
+  @override
+  String vocabularyLearned(String words) {
+    return 'You have learned $words in the lessons. A word counts as mastered when you remember it three times in a row in the review.';
+  }
+
+  @override
+  String get noReviewToday => 'No review today';
+
+  @override
+  String dailyReviewCards(String cards) {
+    return 'Daily review · $cards';
+  }
+
+  @override
+  String get notStudiedYet => 'Not studied yet';
+
+  @override
+  String get mastered => 'Mastered';
+
+  @override
+  String get pronunciationListenOnly =>
+      'You can now listen to the word and repeat it out loud.';
+
+  @override
+  String get pronunciationStepWord => '1. Listen to the word, then say it.';
+
+  @override
+  String get pronunciationStepSentence =>
+      '2. Listen to the example sentence, then say it.';
+
+  @override
+  String get pronunciationNothingHeard =>
+      'I didn’t hear anything. Move closer to the microphone and try again.';
+
+  @override
+  String pronunciationExcellent(int percent) {
+    return 'Excellent! Pronunciation: $percent%.';
+  }
+
+  @override
+  String pronunciationScore(int percent) {
+    return 'Pronunciation: $percent%. Words in red are wrong, and crossed-out words were not heard.';
+  }
+
+  @override
+  String pronunciationHeard(String heard) {
+    return 'I heard: $heard';
+  }
+
+  @override
+  String get pronunciationSpeak => 'Speak';
+
+  @override
+  String get pronunciationAgain => 'Again';
+
+  @override
+  String get pronunciationToSentence => 'Go to the sentence';
+
+  @override
+  String pronunciationSummary(int word, int sentence) {
+    return 'Word: $word% · Sentence: $sentence%';
+  }
+
+  @override
+  String get pronunciationAllGood => 'Excellent pronunciation!';
+
+  @override
+  String get pronunciationTryAgain =>
+      'Listen again and repeat clearly to improve your score.';
+
+  @override
+  String get pronunciationRestart => 'Start again from the beginning';
+
+  @override
+  String get devModeTitle => 'Developer mode';
+
+  @override
+  String get devModeSubtitle =>
+      'Skips the limit of two lessons a day and unlocks all the practice exams.';
+
+  @override
+  String devCompleteTitle(String level) {
+    return 'Complete all the $level lessons';
+  }
+
+  @override
+  String get devCompleteSubtitle =>
+      'Shown in the debug version only; saved as normal progress.';
+
+  @override
+  String get devComplete => 'Complete';
+
+  @override
+  String weekOf(int week, int total) {
+    return 'Week $week of $total';
+  }
+
+  @override
+  String weekOver(int week, String weeks) {
+    return 'Week $week · suggested length: $weeks';
+  }
+
+  @override
+  String get dailyLimit => 'Two new lessons a day at most';
+
+  @override
+  String dailyLimitDone(int done) {
+    return 'Two new lessons a day at most · today: $done';
+  }
+
+  @override
+  String lessonsComingSoon(String level) {
+    return 'The lessons for this level are being prepared and are coming soon. You can already practise with the $level exams in the “Exams” tab.';
+  }
+
+  @override
+  String dailyReviewColon(String cards) {
+    return 'Daily review: $cards';
+  }
+
+  @override
+  String readingsPassed(int passed, String texts) {
+    return '$passed passed of $texts';
+  }
+
+  @override
+  String readingNext(String title) {
+    return 'Next text: $title';
+  }
+
+  @override
+  String get readingsAfterLessons => 'Texts unlock as you finish the lessons';
+
+  @override
+  String get readingNoneNew => 'No new text for now';
+
+  @override
+  String levelUnlocksAfter(String level) {
+    return 'Unlocks when you pass the exams of level $level';
+  }
+
+  @override
+  String get levelExamsTitle => 'Level exams';
+
+  @override
+  String get levelPassed => 'Level passed';
+
+  @override
+  String levelExamsLocked(int done, int total) {
+    return 'Locked · finish all the lessons first ($done/$total)';
+  }
+
+  @override
+  String levelExamsRules(
+    int examPercent,
+    int sectionPercent,
+    int averagePercent,
+    String attempts,
+  ) {
+    return 'You pass an exam with $examPercent% overall and $sectionPercent% in each section. You pass the level when you have passed all the exams with an average of at least $averagePercent%. Each exam: $attempts.';
+  }
+
+  @override
+  String get examsPassedLabel => 'Passed';
+
+  @override
+  String get averageLabel => 'Average';
+
+  @override
+  String get attemptsLeftLabel => 'Attempts left';
+
+  @override
+  String get comingSoon => 'Coming soon';
+
+  @override
+  String get examPassedEarlierVersion =>
+      'Passed (in an earlier version of the app)';
+
+  @override
+  String reviewFirst(String lessons) {
+    return 'Review first: $lessons';
+  }
+
+  @override
+  String examReady(int left, int total) {
+    return 'Ready · attempts left: $left of $total';
+  }
+
+  @override
+  String examLastAttempt(int percent, int left, int total) {
+    return 'Last attempt $percent% · attempts left: $left of $total';
+  }
+
+  @override
+  String get lessonReviewNeeded => 'Needs review for the level exam';
+
+  @override
+  String get lessonCompleted => 'Completed';
+
+  @override
+  String lessonCompletedScore(int percent) {
+    return 'Completed · $percent%';
+  }
+
+  @override
+  String get lessonAvailable => 'Available';
+
+  @override
+  String get lessonTomorrow => 'Unlocks tomorrow · two new lessons a day';
+
+  @override
+  String get lessonLocked => 'Locked · finish the previous lesson';
+
+  @override
+  String readingTitle(String level) {
+    return '$level reading';
+  }
+
+  @override
+  String readingIntro(int quizPercent, int aloudPercent) {
+    return 'Listen to the text and read it, answer the comprehension questions ($quizPercent% to pass), then read it out loud ($aloudPercent% to pass). Each text unlocks after the lesson before it.';
+  }
+
+  @override
+  String readingAfterLesson(int number) {
+    return 'Unlocks after lesson $number';
+  }
+
+  @override
+  String get readAloudSkipped => 'Reading out loud: skipped';
+
+  @override
+  String readAloudPercent(int percent) {
+    return 'Reading out loud: $percent%';
+  }
+
+  @override
+  String readingStatus(int quizPercent, String aloud) {
+    return 'Comprehension: $quizPercent% · $aloud';
+  }
+
+  @override
+  String get readingListenRead => 'Listen and read';
+
+  @override
+  String get readingToQuiz => 'To the comprehension questions';
+
+  @override
+  String get readingToAloud => 'To reading out loud';
+
+  @override
+  String get tryAgain => 'Try again';
+
+  @override
+  String get readingQuestions => 'Comprehension questions';
+
+  @override
+  String get readingText => 'The text';
+
+  @override
+  String readingAloudHint(int percent) {
+    return 'After the comprehension questions, you read the text out loud. You get to that step with at least $percent%.';
+  }
+
+  @override
+  String readingQuizPassed(int percent) {
+    return 'Well done! You answered $percent% of the questions correctly.';
+  }
+
+  @override
+  String readingQuizFailed(int percent, int needed) {
+    return 'Your score is $percent%, and you need at least $needed%. Read the text again, then try again.';
+  }
+
+  @override
+  String get readingSkipAloud => 'Skip reading out loud';
+
+  @override
+  String get readingSkipNote =>
+      'If you skip this step, the text counts with your score in the comprehension questions.';
+
+  @override
+  String get readingAloudTitle => 'Read out loud';
+
+  @override
+  String get stop => 'Stop';
+
+  @override
+  String get readingRedoSentence => 'Read the sentence again';
+
+  @override
+  String get readingStart => 'Start reading';
+
+  @override
+  String get finish => 'Finish';
+
+  @override
+  String get readingAgain => 'Read again';
+
+  @override
+  String readingRetryWords(String words) {
+    return 'Before the result: these words were not heard at the beginning of the sentence, because the microphone was restarting. Read them again: $words';
+  }
+
+  @override
+  String readingSentenceFailed(int number, int percent, int needed) {
+    return 'Sentence $number not passed: you read $percent% of its words correctly, and you need $needed%. Read it again from the beginning, or skip it (it will count as wrong).';
+  }
+
+  @override
+  String readingPaused(String word) {
+    return 'The recording stopped before the end of the text. Continue reading from the word $word.';
+  }
+
+  @override
+  String get readingListening =>
+      'I’m listening… Read the highlighted sentence in a clear voice. Once it is read correctly, we move on to the next one.';
+
+  @override
+  String readingInstructions(String button, int percent) {
+    return 'Press “$button” and read the text sentence by sentence, in a clear voice. You need $percent% of the words to be correct.';
+  }
+
+  @override
+  String sentenceOf(int number, int total) {
+    return 'Sentence $number of $total';
+  }
+
+  @override
+  String get readingSkipSentence => 'Skip the sentence';
+
+  @override
+  String readingAloudPassed(int percent) {
+    return 'Excellent! You read $percent% of the words correctly.';
+  }
+
+  @override
+  String readingAloudFailed(int percent, int needed) {
+    return 'You read $percent% of the words correctly, and you need $needed%. Words in red are wrong, and crossed-out words were not heard.';
+  }
+
+  @override
+  String get mistakes => 'Mistakes';
+
+  @override
+  String get notHeard => 'Not heard';
+
+  @override
+  String get readingBackToTexts => 'Back to the texts';
+
+  @override
+  String get readingPassed => 'You passed this text!';
+
+  @override
+  String get readingNotPassed => 'You haven’t passed this text yet.';
+
+  @override
+  String readingQuizPercent(int percent) {
+    return 'Comprehension questions: $percent%';
+  }
+
+  @override
+  String get trueOrFalse => 'True or false?';
+
+  @override
+  String get readingSpeakInDialog => 'Speak in the Google window';
+
+  @override
+  String get readingNow => 'Read now';
+
+  @override
+  String get readingWait => 'Wait…';
+
+  @override
+  String get explainMistakesTitle => 'Mistakes explained';
+
+  @override
+  String get explainMistakesSoon =>
+      'Coming soon: an explanation of every pronunciation mistake, with the help of artificial intelligence.';
+
+  @override
+  String get explainMistakes => 'Explain my mistakes';
+
+  @override
+  String get sectionGrammar => 'Grammar and vocabulary';
+
+  @override
+  String get sectionListening => 'Listening';
+
+  @override
+  String get sectionReading => 'Reading';
+
+  @override
+  String get sectionWriting => 'Writing';
+
+  @override
+  String get sectionSpeaking => 'Speaking';
+
+  @override
+  String levelExamTitle(int number, String level) {
+    return 'Level exam $number – $level';
+  }
+
+  @override
+  String practiceExamTitle(String format, int number) {
+    return '$format-style practice – exam $number';
+  }
+
+  @override
+  String get guidanceExcellent => 'Excellent';
+
+  @override
+  String get guidancePassed => 'Passed';
+
+  @override
+  String get guidanceAcceptable => 'Fair';
+
+  @override
+  String get guidanceFailed => 'Not passed';
+
+  @override
+  String durationMinutesSeconds(String minutes, String seconds) {
+    return '$minutes and $seconds';
+  }
+
+  @override
+  String get trueLabel => 'True';
+
+  @override
+  String get falseLabel => 'False';
+
+  @override
+  String get playing => 'Playing…';
+
+  @override
+  String get playedTwice => 'Played twice';
+
+  @override
+  String playsLeft(int left) {
+    return 'Left: $left';
+  }
+
+  @override
+  String writingWordCount(int count, String target) {
+    return 'Word count: $count (about $target expected)';
+  }
+
+  @override
+  String get examsDisclaimer =>
+      'Original practice tests in the style of well-known language exams. They are not official exams and are not linked to any exam provider.';
+
+  @override
+  String get devModeExamsSubtitle =>
+      'Unlocks all the exams and skips the limit of two lessons a day. Shown in the debug version only, and not saved.';
+
+  @override
+  String examsPassedOf(int passed, int total) {
+    return '$passed passed of $total';
+  }
+
+  @override
+  String practiceExamsLocked(String level) {
+    return 'They unlock when you pass level $level in “Learn”.';
+  }
+
+  @override
+  String get ready => 'Ready';
+
+  @override
+  String get practiceExamComingSoon =>
+      'This practice test is being prepared and is coming soon.';
+
+  @override
+  String get examHonestyNote =>
+      'Don’t use a translator or any other tool: in the official exam you will be on your own. Here, they would hide your weak points and cost you marks on exam day.';
+
+  @override
+  String get examLeftTitle => 'You left the app during the section';
+
+  @override
+  String get examLeftMessage =>
+      'Don’t leave the app during the exam. If you leave it again, the section will be handed in automatically with your answers.';
+
+  @override
+  String get examSubmittedTitle => 'Section handed in';
+
+  @override
+  String get examSubmittedMessage =>
+      'You left the app a second time, so the section was handed in automatically.';
+
+  @override
+  String get ok => 'OK';
+
+  @override
+  String get examFinishSectionQuestion => 'Finish the section?';
+
+  @override
+  String examUnanswered(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'You haven’t answered $count questions.',
+      one: 'You haven’t answered $count question.',
+    );
+    return '$_temp0 You can’t come back to this section once you finish it.';
+  }
+
+  @override
+  String get examFinishSection => 'Finish the section';
+
+  @override
+  String get examTimeUp =>
+      'The time for this section is up, so it was handed in automatically.';
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get examExitQuestion => 'Leave the test?';
+
+  @override
+  String get examExitMessage => 'You will lose your answers from this attempt.';
+
+  @override
+  String get exit => 'Leave';
+
+  @override
+  String get examRuleTime =>
+      'Each section has a time limit; when it ends, the section is handed in automatically.';
+
+  @override
+  String get examRuleLeave =>
+      'Don’t leave the app during a section: the first time you get a warning; the second time, the section is handed in automatically.';
+
+  @override
+  String get examRuleShuffle =>
+      'The order of the questions and answers changes with every attempt.';
+
+  @override
+  String get examRuleListening =>
+      'In the listening section, you can play each recording only twice.';
+
+  @override
+  String examRulePassExam(int examPercent, int sectionPercent) {
+    return 'You pass this exam with at least $examPercent% overall and at least $sectionPercent% in each section.';
+  }
+
+  @override
+  String examRulePassLevel(int percent) {
+    return 'You pass the level when you have passed all the level exams with an average of at least $percent%. The next level then unlocks in “Learn” and “Exams”.';
+  }
+
+  @override
+  String examRuleAttempts(String attempts, String attemptsOblique) {
+    return 'Each exam: $attempts. After $attempts without passing, you go back to the lessons where you made mistakes, and then you get $attemptsOblique more.';
+  }
+
+  @override
+  String examRulePassPractice(int percent) {
+    return 'You pass with at least $percent% in each marked section.';
+  }
+
+  @override
+  String get examRuleWriting =>
+      'Your writing is saved on your phone and is not marked yet.';
+
+  @override
+  String get levelExamHeader => 'Level exam';
+
+  @override
+  String get practiceHeader => 'Unofficial practice';
+
+  @override
+  String get practiceStart => 'Start the practice test';
+
+  @override
+  String get levelExamDescription =>
+      'This exam checks what you have learned in all the lessons of the level.';
+
+  @override
+  String get practiceDescription =>
+      'An original practice test that follows the exam’s format and sections. It is not an official exam and is not linked to any exam provider.';
+
+  @override
+  String examLastResult(int percent, String status) {
+    return 'Your last result: $percent% · $status';
+  }
+
+  @override
+  String sectionOf(int number, int total) {
+    return 'Section $number of $total';
+  }
+
+  @override
+  String get showResult => 'Show the result';
+
+  @override
+  String get nextSection => 'Next section';
+
+  @override
+  String get speakingComingSoon =>
+      'The speaking section is being prepared and does not count towards the result yet.';
+
+  @override
+  String get startSection => 'Start the section';
+
+  @override
+  String sectionInfo(String duration, String count) {
+    return '$duration · $count';
+  }
+
+  @override
+  String writingSectionInfo(String duration, String tasks) {
+    return '$duration · $tasks · not marked';
+  }
+
+  @override
+  String listeningIntro(String button, String times) {
+    return 'Press “$button” to hear the recording in a German voice. You can play each recording only $times.';
+  }
+
+  @override
+  String get noGermanVoice =>
+      'No German voice was found on your phone. Install German in your phone’s “Text-to-speech” settings, then come back.';
+
+  @override
+  String get writingIntro =>
+      'Write in German. Your text is saved on your phone and is not marked yet.';
+
+  @override
+  String sectionHeader(String section, int number, int total) {
+    return '$section · section $number of $total';
+  }
+
+  @override
+  String get examRetry => 'Retake the exam';
+
+  @override
+  String get practiceRetry => 'Retake the practice test';
+
+  @override
+  String get backToExams => 'Back to the exams';
+
+  @override
+  String levelExamResultRules(
+    int examPercent,
+    int sectionPercent,
+    int averagePercent,
+  ) {
+    return 'To pass the exam: at least $examPercent% overall and at least $sectionPercent% in each section. To pass the level: all the level exams passed, with an average of at least $averagePercent%.';
+  }
+
+  @override
+  String get practiceUnscoredNote =>
+      'Your writing is saved on your phone and is not marked yet, and speaking is coming soon, so they don’t count towards the total.';
+
+  @override
+  String get savedUnscored => 'Saved\nnot marked';
+
+  @override
+  String get notPassedYet => 'Not passed yet';
+
+  @override
+  String practicePassedNote(int percent) {
+    return 'You got at least $percent% in each section.';
+  }
+
+  @override
+  String practiceFailedNote(int percent) {
+    return 'You need at least $percent% in each section to pass.';
+  }
+
+  @override
+  String get guidanceExcellentMessage =>
+      'Excellent result! You have mastered the content of this exam.';
+
+  @override
+  String get guidancePassedMessage => 'Well done! You passed this exam.';
+
+  @override
+  String guidanceAcceptableMessage(int percent) {
+    return 'You passed this exam, but your score is below the required average ($percent%). You can retake it to raise your average.';
+  }
+
+  @override
+  String guidanceReviewMessage(String attempts) {
+    return 'You have used all three attempts. Review these lessons (explanation, exercises and both tests), and then you will get $attempts more:';
+  }
+
+  @override
+  String guidanceFailedMessage(
+    int examPercent,
+    int sectionPercent,
+    int left,
+    String attempts,
+  ) {
+    return 'You need at least $examPercent% overall and $sectionPercent% in each section. You have $left of $attempts left.';
+  }
+
+  @override
+  String nextLevelUnlocked(String level, String next) {
+    return 'You passed level $level! Level $next is now open in “Learn”, and its practice exams in “Exams”.';
+  }
+
+  @override
+  String levelStanding(
+    String level,
+    int passed,
+    String exams,
+    int average,
+    int required,
+  ) {
+    return 'Level $level: $passed passed of $exams, average $average% (you need $required%).';
+  }
+
+  @override
+  String get total => 'Total';
+
+  @override
+  String placementNote(String level) {
+    return 'You now start at level $level.';
+  }
+
+  @override
+  String placementNoteWithReview(String level) {
+    return 'You now start at level $level. The levels before it stay open so you can review them whenever you like.';
+  }
+
+  @override
+  String get placementAppBar => 'Placement test';
+
+  @override
+  String get placementTitle => 'Placement test';
+
+  @override
+  String get placementStart => 'Start the test';
+
+  @override
+  String get placementRetake => 'Retake the test';
+
+  @override
+  String placementSkip(String level) {
+    return 'Skip the test and start at level $level';
+  }
+
+  @override
+  String placementIntro(String questions) {
+    return 'Do you already know some German? Answer $questions on grammar, vocabulary, reading and listening (about 20 minutes).';
+  }
+
+  @override
+  String placementAdaptive(String level) {
+    return 'The test starts at level $level: after a correct answer the questions get harder, and after a wrong one they get easier. The correct answers are not shown during the test.';
+  }
+
+  @override
+  String placementOutcome(String days) {
+    return 'At the end you find out your level and start there. The levels before it stay open for review, but their lessons don’t count as completed. You can retake the test once every $days.';
+  }
+
+  @override
+  String get placementHonesty =>
+      'Answer on your own and without help, so that the level really suits you.';
+
+  @override
+  String placementQuestionHeader(int number, int total, String skill) {
+    return 'Question $number of $total · $skill';
+  }
+
+  @override
+  String placementPlaysLeft(int left) {
+    String _temp0 = intl.Intl.pluralLogic(
+      left,
+      locale: localeName,
+      other: '$left plays left',
+      one: '$left play left',
+    );
+    return 'You can listen twice ($_temp0).';
+  }
+
+  @override
+  String get placementStartLearning => 'Start learning';
+
+  @override
+  String placementYourLevel(String level) {
+    return 'Your level: $level';
+  }
+
+  @override
+  String placementPercent(int percent) {
+    return 'You answered $percent% of the questions correctly.';
+  }
+
+  @override
+  String get placementOfferTitle => 'Do you already know some German?';
+
+  @override
+  String get placementOfferBody =>
+      'The placement test suggests the right level for you to start at.';
+
+  @override
+  String placementStartFrom(String level) {
+    return 'Start at level $level';
+  }
+
+  @override
+  String get placementNotTaken => 'You haven’t taken the test yet.';
+
+  @override
+  String placementLastResult(String level, int percent, String date) {
+    return 'Last result: $level ($percent%) on $date';
+  }
+
+  @override
+  String placementRetakeFrom(String date) {
+    return 'You can retake the test from $date.';
+  }
+
+  @override
+  String get contentNotTranslated =>
+      'This part has not been translated into your explanation language yet. You can follow it in Arabic by changing the language in “Profile”.';
+
+  @override
+  String get inTranslation => 'Being translated';
+
+  @override
+  String get articleGenderDer => 'masculine noun';
+
+  @override
+  String get articleGenderDie => 'feminine noun';
+
+  @override
+  String get articleGenderDas => 'neuter noun';
+
+  @override
+  String get vocabMeaningPrompt => 'What does this word mean?';
+
+  @override
+  String vocabTranslatePrompt(String meaning) {
+    return 'How do you say “$meaning” in German?';
+  }
+
+  @override
+  String get vocabArticlePrompt => 'What is the article of this noun?';
+
+  @override
+  String get vocabPluralPrompt => 'What is the plural of this noun?';
+
+  @override
+  String vocabTypeNounPrompt(String meaning) {
+    return 'Write in German (without the article): “$meaning”';
+  }
+
+  @override
+  String vocabTypePrompt(String meaning) {
+    return 'Write in German: “$meaning”';
+  }
+
+  @override
+  String get vocabListeningPrompt => 'Listen, then choose what you heard:';
+
+  @override
+  String vocabExample(String example, String translation) {
+    return 'Example: [[$example]] — $translation';
+  }
+
+  @override
+  String vocabMeans(String word, String meaning) {
+    return '[[$word]] means “$meaning”.';
+  }
+
+  @override
+  String vocabArticleExplanation(
+    String word,
+    String gender,
+    String article,
+    String display,
+  ) {
+    return '[[$word]] is a $gender, so its article is [[$article]]: [[$display]]. Learn every noun with its article: in German you can’t always guess the gender from the meaning.';
+  }
+
+  @override
+  String vocabPluralExplanation(String display, String plural) {
+    return 'The plural of [[$display]] is [[$plural]]. The plural article is always [[die]], but the ending changes from noun to noun, so learn it together with the noun.';
+  }
+
+  @override
+  String vocabTypingNounExplanation(String word, String display) {
+    return '[[$word]] is written with a capital letter, because all nouns in German start with one. With its article: [[$display]].';
+  }
+
+  @override
+  String vocabTypingExplanation(String word, String meaning) {
+    return '[[$word]] is spelled this way and means “$meaning”.';
+  }
+
+  @override
+  String get placementChooseMeaning => 'Choose the correct meaning.';
+
+  @override
+  String get comingSoonShort => 'Soon';
+}

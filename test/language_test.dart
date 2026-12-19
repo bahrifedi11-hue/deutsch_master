@@ -14,12 +14,13 @@ Future<void> tapKey(WidgetTester tester, String key) =>
 void main() {
   group('AppLanguage', () {
     test('الرموز ثابتة والعربية متاحة', () {
-      expect(AppLanguage.values.map((l) => l.code), ['ar', 'fr']);
+      expect(AppLanguage.values.map((l) => l.code), ['ar', 'fr', 'en']);
       expect(AppLanguage.fromCode('ar'), AppLanguage.arabic);
       expect(AppLanguage.fromCode('xx'), isNull);
       expect(AppLanguage.selectable, contains(AppLanguage.arabic));
       expect(AppLanguage.arabic.direction, TextDirection.rtl);
       expect(AppLanguage.french.direction, TextDirection.ltr);
+      expect(AppLanguage.english.direction, TextDirection.ltr);
     });
 
     test('الاختيار الأوّل من لغات الهاتف: أوّل لغة متاحة، وإلا العربية', () {
@@ -84,6 +85,13 @@ void main() {
         expect(find.text('Bientôt disponible'), findsOneWidget);
         // مقفولة: الضغط ما يبدّل شي.
         await tester.tap(find.text('Français'));
+        await tester.pumpAndSettle();
+        expect(progress.language, AppLanguage.arabic);
+      }
+      expect(find.text('English'), findsOneWidget);
+      if (!AppLanguage.english.available) {
+        expect(find.text('Coming soon'), findsOneWidget);
+        await tester.tap(find.text('English'));
         await tester.pumpAndSettle();
         expect(progress.language, AppLanguage.arabic);
       }

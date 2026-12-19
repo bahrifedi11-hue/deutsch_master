@@ -730,7 +730,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String reminderStreakBody(String days, String waiting) {
-    return 'تعلّمت $days. $waiting حتى لا تنقطع السلسلة.';
+    return 'تعلّمت $days. $waiting حافظ على السلسلة!';
   }
 
   @override

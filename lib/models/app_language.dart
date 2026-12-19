@@ -17,6 +17,12 @@ enum AppLanguage {
     nativeName: 'Français',
     comingSoon: 'Bientôt disponible',
     available: false,
+  ),
+  english(
+    'en',
+    nativeName: 'English',
+    comingSoon: 'Coming soon',
+    available: false,
   );
 
   const AppLanguage(

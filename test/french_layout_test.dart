@@ -17,6 +17,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'helpers.dart';
 
+final en = lookupAppLocalizations(const Locale('en'));
 final fr = lookupAppLocalizations(const Locale('fr'));
 final _arabic = RegExp(r'[\u0600-\u06FF]');
 
@@ -25,14 +26,15 @@ Future<ProgressController> pumpFrench(
   WidgetTester tester, {
   double width = 360,
   double textScale = 1,
+  AppLanguage language = AppLanguage.french,
 }) async {
-  useUntranslatedA2();
+  if (language == AppLanguage.french) useUntranslatedA2();
   final c = await pumpApp(tester, {'placement.level': 'A2'});
   tester.view.physicalSize = Size(width * 3, 2400);
   tester.platformDispatcher.textScaleFactorTestValue = textScale;
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
   c.developerMode = true;
-  await tester.runAsync(() => c.setLanguage(AppLanguage.french));
+  await tester.runAsync(() => c.setLanguage(language));
   await tester.pumpAndSettle();
   addTearDown(() => c.developerMode = false);
   return c;
@@ -83,6 +85,24 @@ void main() {
     testWidgets('حتى نص ما يتقصّ: عرض $width، خط ×$scale', (tester) async {
       await pumpFrench(tester, width: width, textScale: scale);
       for (final tab in [fr.navHome, fr.navLearn, fr.navExams, fr.navProfile]) {
+        await openTab(tester, tab);
+        await forEachScreenful(
+          tester,
+          () => expect(truncated(tester), isEmpty, reason: tab),
+        );
+      }
+    });
+
+    testWidgets('الإنجليزية: حتى نص ما يتقصّ: عرض $width، خط ×$scale', (
+      tester,
+    ) async {
+      await pumpFrench(
+        tester,
+        width: width,
+        textScale: scale,
+        language: AppLanguage.english,
+      );
+      for (final tab in [en.navHome, en.navLearn, en.navExams, en.navProfile]) {
         await openTab(tester, tab);
         await forEachScreenful(
           tester,

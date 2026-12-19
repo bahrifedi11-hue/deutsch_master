@@ -641,7 +641,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String reminderStreakBody(String days, String waiting) {
-    return 'Tu as appris $days. $waiting pour ne pas casser ta série.';
+    return 'Tu as appris $days. $waiting Ne casse pas ta série !';
   }
 
   @override

@@ -131,7 +131,7 @@
   "reminderLaterTitle": "Tu n’as pas encore appris aujourd’hui",
   "reminderLaterBody": "Il est encore temps. {waiting}",
   "reminderStreakTitle": "Ta série est en danger",
-  "reminderStreakBody": "Tu as appris {days}. {waiting} pour ne pas casser ta série.",
+  "reminderStreakBody": "Tu as appris {days}. {waiting} Ne casse pas ta série !",
   "reminderChannelName": "Rappels d’étude",
   "reminderChannelDescription": "Un rappel à l’heure d’étude et quand ta série risque de s’arrêter",
   "waitingLesson": "La leçon « {lesson} » t’attend.",

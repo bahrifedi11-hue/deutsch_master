@@ -112,4 +112,46 @@ void main() {
     expect(AppLanguage.french.available, isFalse);
     expect(fr.comingSoon, 'Bientôt disponible');
   });
+
+  test('الإنجليزية: نصوص الواجهة كاملة والجمع بقواعد الإنجليزي', () {
+    final en = lookupAppLocalizations(const Locale('en'));
+    expect(en.navProfile, 'Profile');
+    // في الإنجليزي 1 برك مفرد (0 جمع، موش كيف الفرنسي).
+    expect(en.countQuestions(0), '0 questions');
+    expect(en.countQuestions(1), '1 question');
+    expect(en.countWords(805), '805 words');
+    expect(en.examUnanswered(1), startsWith('You haven’t answered 1 question.'));
+    expect(AppLanguage.english.available, isFalse);
+    expect(en.comingSoon, AppLanguage.english.comingSoon);
+  });
+
+  test('الفرنسية والإنجليزية: حتى نص ناقص، ونفس القيم بين الأقواس', () {
+    Map<String, String> texts(String code) {
+      final arb = jsonDecode(
+        File('lib/l10n/arb/app_$code.arb').readAsStringSync(),
+      ) as Map<String, Object?>;
+      return {
+        for (final MapEntry(:key, :value) in arb.entries)
+          if (!key.startsWith('@')) key: value! as String,
+      };
+    }
+
+    Set<String> placeholders(String text) => {
+      for (final m in RegExp(r'\{(\w+)[},]').allMatches(text)) m[1]!,
+    };
+
+    final ar = texts('ar');
+    for (final code in ['fr', 'en']) {
+      final translated = texts(code);
+      expect(ar.keys.toSet().difference(translated.keys.toSet()), isEmpty);
+      translated.forEach((key, text) {
+        expect(text, isNot(matches(RegExp(r'[\u0600-\u06FF]'))), reason: key);
+        expect(
+          placeholders(text),
+          placeholders(ar[key]!),
+          reason: '$code: $key',
+        );
+      });
+    }
+  });
 }
