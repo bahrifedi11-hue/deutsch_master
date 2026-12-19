@@ -166,6 +166,8 @@ void main() {
       'a1-28-hobbies',
       'a1-29-communication',
       'a1-30-celebrations',
+      'a1-31-travel',
+      'a1-32-perfect-regular',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

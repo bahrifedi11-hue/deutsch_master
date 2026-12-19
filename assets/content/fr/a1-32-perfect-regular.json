@@ -2,5 +2,417 @@
   "a1-32-perfect-regular/title": {
     "text": "Le parfait (1) : avec haben",
     "source": "76529cf9"
+  },
+  "a1-32-perfect-regular/sections/0/title": {
+    "text": "Qu’est-ce que le Perfekt ?",
+    "source": "eb3bb2ff"
+  },
+  "a1-32-perfect-regular/sections/0/body": {
+    "text": "Le [[Perfekt]] est le passé que l’on utilise dans la langue de tous les jours, comme le passé composé en français. Il a deux parties :\n[[haben]] en deuxième position, et le participe passé ([[Partizip II]]) à la fin de la phrase :\n[[Ich habe die Wohnung geputzt.]] = J’ai nettoyé l’appartement.",
+    "source": "028b11f5"
+  },
+  "a1-32-perfect-regular/sections/0/phrases/0/translation": {
+    "text": "j’ai fait",
+    "source": "9e4f154b"
+  },
+  "a1-32-perfect-regular/sections/0/phrases/1/translation": {
+    "text": "tu as fait",
+    "source": "9d4f13b8"
+  },
+  "a1-32-perfect-regular/sections/0/phrases/2/translation": {
+    "text": "il / elle a fait",
+    "source": "e428bda6"
+  },
+  "a1-32-perfect-regular/sections/0/phrases/3/translation": {
+    "text": "nous avons fait",
+    "source": "a271699b"
+  },
+  "a1-32-perfect-regular/sections/1/title": {
+    "text": "Les verbes réguliers : ge- … -t",
+    "source": "7a54a373"
+  },
+  "a1-32-perfect-regular/sections/1/body": {
+    "text": "On prend le radical et on ajoute [[ge-]] au début et [[-t]] à la fin :\n[[putzen → geputzt]] · [[spülen → gespült]] · [[kaufen → gekauft]]\nSi le radical se termine par [[t]] ou [[d]], on ajoute [[-et]] : [[arbeiten → gearbeitet]]",
+    "source": "b3d21cd3"
+  },
+  "a1-32-perfect-regular/sections/2/title": {
+    "text": "Sans ge-",
+    "source": "bcbbddee"
+  },
+  "a1-32-perfect-regular/sections/2/body": {
+    "text": "Les verbes en [[-ieren]] : [[reparieren → repariert]] · [[telefonieren → telefoniert]]\nEt les verbes qui commencent par [[be-]], [[ver-]] ou [[er-]] : [[erledigen → erledigt]] · [[bezahlen → bezahlt]]",
+    "source": "4e514fc6"
+  },
+  "a1-32-perfect-regular/sections/3/title": {
+    "text": "Les verbes à particule : ge au milieu",
+    "source": "f3374caa"
+  },
+  "a1-32-perfect-regular/sections/3/body": {
+    "text": "[[ge]] se place entre la particule et le radical : [[aufräumen → aufgeräumt]] · [[einkaufen → eingekauft]] · [[wegbringen]] → [[Ich habe den Müll weggebracht.]]",
+    "source": "fc15d131"
+  },
+  "a1-32-perfect-regular/examples/0/translation": {
+    "text": "Hier, j’ai fait la vaisselle et j’ai repassé.",
+    "source": "c346c077"
+  },
+  "a1-32-perfect-regular/examples/1/translation": {
+    "text": "Tu as arrosé les fleurs ?",
+    "source": "0e93ecc0"
+  },
+  "a1-32-perfect-regular/examples/2/translation": {
+    "text": "Mon frère a réparé le vélo.",
+    "source": "2f85eb47"
+  },
+  "a1-32-perfect-regular/examples/3/translation": {
+    "text": "Samedi, nous avons fait les courses.",
+    "source": "21dacfb3"
+  },
+  "a1-32-perfect-regular/examples/4/translation": {
+    "text": "Elle a tout fait.",
+    "source": "5b7c68c4"
+  },
+  "a1-32-perfect-regular/examples/5/translation": {
+    "text": "Vous avez rangé la chambre ?",
+    "source": "23858d04"
+  },
+  "a1-32-perfect-regular/exercises/0/explanation": {
+    "text": "Le [[Perfekt]] : [[haben]] en deuxième position, donc [[ich habe]].",
+    "source": "7f092d66"
+  },
+  "a1-32-perfect-regular/exercises/0/translation": {
+    "text": "J’ai nettoyé la cuisine.",
+    "source": "a30c3565"
+  },
+  "a1-32-perfect-regular/exercises/1/explanation": {
+    "text": "Verbe régulier : [[ge-]] + [[spül]] + [[-t]].",
+    "source": "1b993e10"
+  },
+  "a1-32-perfect-regular/exercises/1/prompt": {
+    "text": "Quel est le participe passé de [[spülen]] ?",
+    "source": "8c59838e"
+  },
+  "a1-32-perfect-regular/exercises/2/explanation": {
+    "text": "Les verbes en [[-ieren]] n’ont pas de [[ge-]] : [[repariert]].",
+    "source": "e41d4366"
+  },
+  "a1-32-perfect-regular/exercises/2/translation": {
+    "text": "Le mécanicien a réparé la voiture.",
+    "source": "341fff75"
+  },
+  "a1-32-perfect-regular/exercises/3/explanation": {
+    "text": "[[haben]] en deuxième position, et [[eingekauft]] à la fin.",
+    "source": "3c8042aa"
+  },
+  "a1-32-perfect-regular/exercises/3/translation": {
+    "text": "Hier, nous avons fait les courses.",
+    "source": "d2cffea4"
+  },
+  "a1-32-perfect-regular/exercises/4/explanation": {
+    "text": "Verbe à particule : [[ge]] est au milieu : [[auf-ge-räumt]].",
+    "source": "73c26523"
+  },
+  "a1-32-perfect-regular/exercises/4/prompt": {
+    "text": "Écris le participe passé de [[aufräumen]]",
+    "source": "26198c74"
+  },
+  "a1-32-perfect-regular/quiz/0/translation": {
+    "text": "Il a sorti la poubelle.",
+    "source": "1346eca3"
+  },
+  "a1-32-perfect-regular/quiz/1/translation": {
+    "text": "Tu as repassé le linge ?",
+    "source": "99ba3ed8"
+  },
+  "a1-32-perfect-regular/quiz/2/prompt": {
+    "text": "Quel est le participe passé de [[füttern]] ?",
+    "source": "a39945e5"
+  },
+  "a1-32-perfect-regular/quiz/3/translation": {
+    "text": "J’ai fait toutes les tâches.",
+    "source": "204e57d3"
+  },
+  "a1-32-perfect-regular/quiz/4/translation": {
+    "text": "Tu as déjà fait les courses ?",
+    "source": "f666d9e0"
+  },
+  "a1-32-perfect-regular/support/0/translation": {
+    "text": "Nous avons nettoyé la salle de bains.",
+    "source": "4d953f1a"
+  },
+  "a1-32-perfect-regular/support/1/explanation": {
+    "text": "[[ihr habt]], et dans une question, [[Habt]] vient en premier.",
+    "source": "d478c651"
+  },
+  "a1-32-perfect-regular/support/1/translation": {
+    "text": "Vous avez arrosé les plantes ?",
+    "source": "c08d6cb9"
+  },
+  "a1-32-perfect-regular/support/2/explanation": {
+    "text": "Le participe passé est à la fin de la phrase.",
+    "source": "c1f80be4"
+  },
+  "a1-32-perfect-regular/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-32-perfect-regular/support/3/explanation": {
+    "text": "[[hat]] en deuxième position, et [[repariert]] à la fin.",
+    "source": "4c923db2"
+  },
+  "a1-32-perfect-regular/support/3/translation": {
+    "text": "Mon père a réparé la table.",
+    "source": "b70e83a6"
+  },
+  "a1-32-perfect-regular/support/4/prompt": {
+    "text": "Complète : [[Du ___ gespült.]]",
+    "source": "9098e693"
+  },
+  "a1-32-perfect-regular/support/5/prompt": {
+    "text": "Quel est le participe passé de [[putzen]] ?",
+    "source": "108e68e7"
+  },
+  "a1-32-perfect-regular/support/6/explanation": {
+    "text": "Le radical se termine par [[t]] : on ajoute [[-et]] : [[gearbeitet]].",
+    "source": "d8dac17a"
+  },
+  "a1-32-perfect-regular/support/6/translation": {
+    "text": "J’ai travaillé jusqu’à huit heures.",
+    "source": "da660436"
+  },
+  "a1-32-perfect-regular/support/7/prompt": {
+    "text": "Écris le participe passé de [[kaufen]]",
+    "source": "520ad37c"
+  },
+  "a1-32-perfect-regular/support/8/translation": {
+    "text": "Tu as repassé le linge ?",
+    "source": "99ba3ed8"
+  },
+  "a1-32-perfect-regular/support/9/explanation": {
+    "text": "[[gießen]] est irrégulier : [[gegossen]]. La plupart des verbes sont réguliers, avec [[-t]].",
+    "source": "2d95d6dd"
+  },
+  "a1-32-perfect-regular/support/9/prompt": {
+    "text": "Quel est le participe passé de [[gießen]] ? (irrégulier, à retenir)",
+    "source": "a618c19f"
+  },
+  "a1-32-perfect-regular/support/10/explanation": {
+    "text": "Les verbes en [[-ieren]] n’ont pas de [[ge-]].",
+    "source": "47f5b250"
+  },
+  "a1-32-perfect-regular/support/10/prompt": {
+    "text": "Quel participe passé est correct ?",
+    "source": "5780e139"
+  },
+  "a1-32-perfect-regular/support/11/explanation": {
+    "text": "[[be-]] au début : pas de [[ge-]].",
+    "source": "96cd73e0"
+  },
+  "a1-32-perfect-regular/support/11/translation": {
+    "text": "Nous avons payé l’addition.",
+    "source": "41dfb571"
+  },
+  "a1-32-perfect-regular/support/12/explanation": {
+    "text": "Verbe à particule : [[auf-ge-räumt]].",
+    "source": "160b1b2d"
+  },
+  "a1-32-perfect-regular/support/12/translation": {
+    "text": "Il a rangé sa chambre.",
+    "source": "80848163"
+  },
+  "a1-32-perfect-regular/support/13/prompt": {
+    "text": "Écris le participe passé de [[reparieren]]",
+    "source": "d9152687"
+  },
+  "a1-32-perfect-regular/support/14/explanation": {
+    "text": "[[weg-ge-bracht]] est à la fin.",
+    "source": "c4191e6a"
+  },
+  "a1-32-perfect-regular/support/14/translation": {
+    "text": "Tu as sorti la poubelle ?",
+    "source": "89f6e22f"
+  },
+  "word/spülen/meaning": {
+    "text": "faire la vaisselle",
+    "source": "4b3588b5"
+  },
+  "word/spülen/exampleTranslation": {
+    "text": "Hier, j’ai fait la vaisselle.",
+    "source": "edfc6f76"
+  },
+  "word/bügeln/meaning": {
+    "text": "repasser",
+    "source": "a2d30d06"
+  },
+  "word/bügeln/exampleTranslation": {
+    "text": "Il repasse sa chemise.",
+    "source": "96336a35"
+  },
+  "word/staubsaugen/meaning": {
+    "text": "passer l’aspirateur",
+    "source": "135ee7a4"
+  },
+  "word/staubsaugen/exampleTranslation": {
+    "text": "Le samedi, je passe l’aspirateur.",
+    "source": "ab6841e3"
+  },
+  "word/reparieren/meaning": {
+    "text": "réparer",
+    "source": "60a9f873"
+  },
+  "word/reparieren/exampleTranslation": {
+    "text": "Mon père a réparé la lampe.",
+    "source": "a09478be"
+  },
+  "word/gießen/meaning": {
+    "text": "arroser (les plantes)",
+    "source": "f00df2bf"
+  },
+  "word/gießen/exampleTranslation": {
+    "text": "Tu peux arroser les fleurs ?",
+    "source": "cbd23d76"
+  },
+  "word/füttern/meaning": {
+    "text": "nourrir (un animal)",
+    "source": "5f9e87c7"
+  },
+  "word/füttern/exampleTranslation": {
+    "text": "Les enfants nourrissent le chat.",
+    "source": "cbf9652f"
+  },
+  "word/erledigen/meaning": {
+    "text": "faire, régler (une tâche)",
+    "source": "2894dff3"
+  },
+  "word/erledigen/exampleTranslation": {
+    "text": "J’ai tout fait.",
+    "source": "5b7c68c4"
+  },
+  "word/der Haushalt/meaning": {
+    "text": "le ménage",
+    "source": "d7c5653a"
+  },
+  "word/der Haushalt/exampleTranslation": {
+    "text": "Nous partageons le ménage.",
+    "source": "8ddd4bf6"
+  },
+  "word/der Müll/meaning": {
+    "text": "les ordures, la poubelle",
+    "source": "95295ddc"
+  },
+  "word/der Müll/exampleTranslation": {
+    "text": "La poubelle est pleine.",
+    "source": "0572f4e4"
+  },
+  "word/das Geschirr/meaning": {
+    "text": "la vaisselle",
+    "source": "9d5e2430"
+  },
+  "word/das Geschirr/exampleTranslation": {
+    "text": "La vaisselle est encore sale.",
+    "source": "6ef560a0"
+  },
+  "word/die Wäsche/meaning": {
+    "text": "le linge",
+    "source": "8169e302"
+  },
+  "word/die Wäsche/exampleTranslation": {
+    "text": "Le linge est sec.",
+    "source": "5ec1ea0d"
+  },
+  "word/der Staubsauger/meaning": {
+    "text": "l’aspirateur",
+    "source": "a7d8330e"
+  },
+  "word/der Staubsauger/exampleTranslation": {
+    "text": "L’aspirateur est bruyant.",
+    "source": "611fec39"
+  },
+  "word/der Besen/meaning": {
+    "text": "le balai",
+    "source": "a0909fca"
+  },
+  "word/der Besen/exampleTranslation": {
+    "text": "Le balai est dans le coin.",
+    "source": "9b3c1167"
+  },
+  "word/der Eimer/meaning": {
+    "text": "le seau",
+    "source": "e799cda4"
+  },
+  "word/der Eimer/exampleTranslation": {
+    "text": "Il y a de l’eau dans le seau.",
+    "source": "bc51015b"
+  },
+  "word/die Pflanze/meaning": {
+    "text": "la plante",
+    "source": "f9270e03"
+  },
+  "word/die Pflanze/exampleTranslation": {
+    "text": "La plante a besoin de lumière.",
+    "source": "f92c4bb2"
+  },
+  "word/das Werkzeug/meaning": {
+    "text": "l’outil, les outils",
+    "source": "9acafb46"
+  },
+  "word/das Werkzeug/exampleTranslation": {
+    "text": "Les outils sont à la cave.",
+    "source": "1d44349c"
+  },
+  "word/die Ordnung/meaning": {
+    "text": "l’ordre, le rangement",
+    "source": "866edd9c"
+  },
+  "word/die Ordnung/exampleTranslation": {
+    "text": "Il n’y a pas d’ordre dans sa chambre.",
+    "source": "80004e69"
+  },
+  "word/ordentlich/meaning": {
+    "text": "bien rangé, ordonné",
+    "source": "fdaa1634"
+  },
+  "word/ordentlich/exampleTranslation": {
+    "text": "Son bureau est toujours bien rangé.",
+    "source": "6854ca0c"
+  },
+  "word/fertig/meaning": {
+    "text": "prêt, fini",
+    "source": "f16ae5d8"
+  },
+  "word/fertig/exampleTranslation": {
+    "text": "Tu as fini ?",
+    "source": "a7e08f44"
+  },
+  "word/sauber machen/meaning": {
+    "text": "nettoyer",
+    "source": "7b716279"
+  },
+  "word/sauber machen/exampleTranslation": {
+    "text": "Nous avons nettoyé la salle de bains.",
+    "source": "4d953f1a"
+  },
+  "word/wegbringen/meaning": {
+    "text": "emporter, jeter",
+    "source": "8c6ed258"
+  },
+  "word/wegbringen/exampleTranslation": {
+    "text": "Tu peux sortir la poubelle, s’il te plaît ?",
+    "source": "970e9f5d"
+  },
+  "word/die Hilfe/meaning": {
+    "text": "l’aide",
+    "source": "102358be"
+  },
+  "word/die Hilfe/exampleTranslation": {
+    "text": "Merci pour ton aide !",
+    "source": "02fa4c04"
+  },
+  "word/der Dreck/meaning": {
+    "text": "la saleté",
+    "source": "35db713b"
+  },
+  "word/der Dreck/exampleTranslation": {
+    "text": "Les chaussures sont pleines de saleté.",
+    "source": "754c9bf7"
   }
 }

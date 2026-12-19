@@ -2,5 +2,457 @@
   "a1-31-travel/title": {
     "text": "Les voyages et l’hôtel",
     "source": "1ac58045"
+  },
+  "a1-31-travel/sections/0/title": {
+    "text": "Réserver à l’hôtel",
+    "source": "b7860abc"
+  },
+  "a1-31-travel/sections/0/body": {
+    "text": "Des expressions toutes faites à la réception :",
+    "source": "208c7f87"
+  },
+  "a1-31-travel/sections/0/phrases/0/translation": {
+    "text": "Je voudrais réserver une chambre double.",
+    "source": "37223aa2"
+  },
+  "a1-31-travel/sections/0/phrases/1/translation": {
+    "text": "Pour deux nuits, s’il vous plaît.",
+    "source": "dd8eb9df"
+  },
+  "a1-31-travel/sections/0/phrases/2/translation": {
+    "text": "Combien coûte la nuit ?",
+    "source": "0057cdea"
+  },
+  "a1-31-travel/sections/0/phrases/3/translation": {
+    "text": "Le petit-déjeuner est compris ?",
+    "source": "45fc28b2"
+  },
+  "a1-31-travel/sections/0/phrases/4/translation": {
+    "text": "Vous avez encore une chambre libre ?",
+    "source": "b3635899"
+  },
+  "a1-31-travel/sections/1/title": {
+    "text": "Vers où ? nach et in die",
+    "source": "8e5da4b5"
+  },
+  "a1-31-travel/sections/1/body": {
+    "text": "Avec les villes et les pays sans article, on dit [[nach]] : [[nach Wien]], [[nach Spanien]], [[nach Tunesien]].\nAvec les pays qui ont un article, on dit [[in die]] (expression toute faite) : [[in die Türkei]], [[in die Schweiz]], [[in die USA]].\nLa question : [[Wohin fährst du in den Urlaub?]]",
+    "source": "22339f39"
+  },
+  "a1-31-travel/sections/2/title": {
+    "text": "Où ? Des expressions toutes faites",
+    "source": "86da304b"
+  },
+  "a1-31-travel/sections/2/body": {
+    "text": "Pour dire où tu passes tes vacances :",
+    "source": "0be12a6e"
+  },
+  "a1-31-travel/sections/2/phrases/0/translation": {
+    "text": "au bord de la mer",
+    "source": "6498e313"
+  },
+  "a1-31-travel/sections/2/phrases/1/translation": {
+    "text": "au bord du lac",
+    "source": "d1281cd0"
+  },
+  "a1-31-travel/sections/2/phrases/2/translation": {
+    "text": "à la montagne",
+    "source": "87937c34"
+  },
+  "a1-31-travel/sections/2/phrases/3/translation": {
+    "text": "à la campagne",
+    "source": "103e92b2"
+  },
+  "a1-31-travel/sections/2/phrases/4/translation": {
+    "text": "à l’étranger",
+    "source": "9fc1ed84"
+  },
+  "a1-31-travel/examples/0/translation": {
+    "text": "Où partez-vous en vacances ? – En Italie.",
+    "source": "0058b43d"
+  },
+  "a1-31-travel/examples/1/translation": {
+    "text": "Nous passons nos vacances à la montagne.",
+    "source": "39bc6747"
+  },
+  "a1-31-travel/examples/2/translation": {
+    "text": "Je voudrais une chambre simple pour trois nuits.",
+    "source": "db9bf014"
+  },
+  "a1-31-travel/examples/3/translation": {
+    "text": "Le petit-déjeuner est compris ? – Oui, bien sûr.",
+    "source": "6520613a"
+  },
+  "a1-31-travel/examples/4/translation": {
+    "text": "Beaucoup de touristes visitent la vieille ville.",
+    "source": "e368cecf"
+  },
+  "a1-31-travel/examples/5/translation": {
+    "text": "En été, nous allons en Turquie.",
+    "source": "6bb2cd6b"
+  },
+  "a1-31-travel/exercises/0/explanation": {
+    "text": "[[inklusive]] = compris dans le prix.",
+    "source": "8dffa8fa"
+  },
+  "a1-31-travel/exercises/0/prompt": {
+    "text": "Tu veux savoir si le petit-déjeuner est compris dans le prix. Que demandes-tu ?",
+    "source": "79094f4c"
+  },
+  "a1-31-travel/exercises/1/explanation": {
+    "text": "Un pays sans article : [[nach Österreich]].",
+    "source": "c5a330ff"
+  },
+  "a1-31-travel/exercises/1/translation": {
+    "text": "Nous allons en Autriche.",
+    "source": "b697a924"
+  },
+  "a1-31-travel/exercises/2/explanation": {
+    "text": "[[die Türkei]] a un article : [[in die Türkei]].",
+    "source": "17807932"
+  },
+  "a1-31-travel/exercises/2/translation": {
+    "text": "Elle va en Turquie en avion.",
+    "source": "94c6c29b"
+  },
+  "a1-31-travel/exercises/3/explanation": {
+    "text": "Une expression toute faite : [[in den Bergen]].",
+    "source": "47816dea"
+  },
+  "a1-31-travel/exercises/3/translation": {
+    "text": "Pendant les vacances, nous faisons des randonnées à la montagne.",
+    "source": "fd0dfa1e"
+  },
+  "a1-31-travel/exercises/4/explanation": {
+    "text": "[[möchte]] en deuxième position, et [[reservieren]] à la fin.",
+    "source": "90c5cc69"
+  },
+  "a1-31-travel/exercises/4/translation": {
+    "text": "Je voudrais réserver une chambre.",
+    "source": "07f558d1"
+  },
+  "a1-31-travel/quiz/0/translation": {
+    "text": "Je voudrais une chambre simple pour deux nuits.",
+    "source": "f6b9932b"
+  },
+  "a1-31-travel/quiz/1/prompt": {
+    "text": "Tu demandes si l’hôtel a encore une chambre libre. Que dis-tu ?",
+    "source": "d4f49ec4"
+  },
+  "a1-31-travel/quiz/2/translation": {
+    "text": "En mai, nous allons à Madrid en avion.",
+    "source": "c0fd274b"
+  },
+  "a1-31-travel/quiz/3/translation": {
+    "text": "Mon oncle va en Suisse.",
+    "source": "30750b89"
+  },
+  "a1-31-travel/quiz/4/translation": {
+    "text": "En été, nous sommes allongés au bord de la mer.",
+    "source": "f338c63b"
+  },
+  "a1-31-travel/support/0/explanation": {
+    "text": "[[die Übernachtung]] = la nuit à l’hôtel.",
+    "source": "9ce75c51"
+  },
+  "a1-31-travel/support/0/translation": {
+    "text": "Combien coûte une nuit à l’hôtel ?",
+    "source": "6d0cad11"
+  },
+  "a1-31-travel/support/1/explanation": {
+    "text": "[[das Doppelzimmer]] est pour deux personnes.",
+    "source": "2dbb8c67"
+  },
+  "a1-31-travel/support/1/prompt": {
+    "text": "Ta femme et toi, vous voulez une chambre. Que réserves-tu ?",
+    "source": "06a10d36"
+  },
+  "a1-31-travel/support/2/explanation": {
+    "text": "Question oui / non : [[Ist]] en premier.",
+    "source": "922931fd"
+  },
+  "a1-31-travel/support/2/translation": {
+    "text": "Le petit-déjeuner est compris ?",
+    "source": "45fc28b2"
+  },
+  "a1-31-travel/support/3/explanation": {
+    "text": "Après [[möchte]], l’infinitif va à la fin : [[reservieren]].",
+    "source": "9bdce6be"
+  },
+  "a1-31-travel/support/3/prompt": {
+    "text": "Complète : [[Ich möchte ein Zimmer ___.]] (réserver)",
+    "source": "2ce7d595"
+  },
+  "a1-31-travel/support/4/explanation": {
+    "text": "[[die Rezeption]] = la réception.",
+    "source": "7d76d911"
+  },
+  "a1-31-travel/support/4/translation": {
+    "text": "La clé est à la réception.",
+    "source": "89828db7"
+  },
+  "a1-31-travel/support/5/explanation": {
+    "text": "La Tunisie n’a pas d’article en allemand : [[nach Tunesien]].",
+    "source": "c153d51b"
+  },
+  "a1-31-travel/support/5/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a1-31-travel/support/6/explanation": {
+    "text": "[[die USA]] a un article : [[in die USA]].",
+    "source": "04211976"
+  },
+  "a1-31-travel/support/6/prompt": {
+    "text": "Quelle expression est correcte ?",
+    "source": "db4af771"
+  },
+  "a1-31-travel/support/7/explanation": {
+    "text": "Pour la direction : [[Wohin?]]",
+    "source": "ba21e0d5"
+  },
+  "a1-31-travel/support/7/translation": {
+    "text": "Où pars-tu en vacances ?",
+    "source": "9741947f"
+  },
+  "a1-31-travel/support/8/explanation": {
+    "text": "Une ville : [[nach Berlin]].",
+    "source": "db4c9983"
+  },
+  "a1-31-travel/support/8/prompt": {
+    "text": "Complète : [[Wir fahren ___ Berlin.]]",
+    "source": "970bddbe"
+  },
+  "a1-31-travel/support/9/explanation": {
+    "text": "L’Égypte n’a pas d’article en allemand : [[nach Ägypten]].",
+    "source": "62345c47"
+  },
+  "a1-31-travel/support/9/translation": {
+    "text": "En hiver, nous allons en Égypte en avion.",
+    "source": "df0c8768"
+  },
+  "a1-31-travel/support/10/explanation": {
+    "text": "Une expression toute faite : [[auf dem Land]].",
+    "source": "69b1a0a2"
+  },
+  "a1-31-travel/support/10/translation": {
+    "text": "Mes grands-parents habitent à la campagne.",
+    "source": "933c5378"
+  },
+  "a1-31-travel/support/11/explanation": {
+    "text": "[[am See]] = au bord du lac.",
+    "source": "4f92e8c6"
+  },
+  "a1-31-travel/support/11/prompt": {
+    "text": "Comment dit-on « au bord du lac » ?",
+    "source": "b7b13161"
+  },
+  "a1-31-travel/support/12/explanation": {
+    "text": "[[im Ausland]] = à l’étranger.",
+    "source": "5435d095"
+  },
+  "a1-31-travel/support/12/translation": {
+    "text": "Elle travaille à l’étranger depuis deux ans.",
+    "source": "fc44ca2b"
+  },
+  "a1-31-travel/support/13/explanation": {
+    "text": "[[am Strand]] = à la plage.",
+    "source": "5597838a"
+  },
+  "a1-31-travel/support/13/translation": {
+    "text": "Les enfants jouent à la plage.",
+    "source": "9537432a"
+  },
+  "a1-31-travel/support/14/explanation": {
+    "text": "[[am Meer]] = au bord de la mer.",
+    "source": "dc76cadb"
+  },
+  "a1-31-travel/support/14/prompt": {
+    "text": "Complète : [[Wir machen Urlaub ___ Meer.]]",
+    "source": "7b132cda"
+  },
+  "word/der Urlaub/meaning": {
+    "text": "les vacances, le congé",
+    "source": "969d8da1"
+  },
+  "word/der Urlaub/exampleTranslation": {
+    "text": "En août, nous avons des vacances.",
+    "source": "f03db4c3"
+  },
+  "word/die Reise/meaning": {
+    "text": "le voyage",
+    "source": "1541c75e"
+  },
+  "word/die Reise/exampleTranslation": {
+    "text": "Le voyage dure trois heures.",
+    "source": "ecaef118"
+  },
+  "word/das Hotel/meaning": {
+    "text": "l’hôtel",
+    "source": "a8eccff6"
+  },
+  "word/das Hotel/exampleTranslation": {
+    "text": "L’hôtel est au bord de la mer.",
+    "source": "4f0ee49d"
+  },
+  "word/die Pension/meaning": {
+    "text": "la pension (petit hôtel)",
+    "source": "585fdf66"
+  },
+  "word/die Pension/exampleTranslation": {
+    "text": "La pension est petite et bon marché.",
+    "source": "431d5842"
+  },
+  "word/die Jugendherberge/meaning": {
+    "text": "l’auberge de jeunesse",
+    "source": "aa41075d"
+  },
+  "word/die Jugendherberge/exampleTranslation": {
+    "text": "Nous dormons à l’auberge de jeunesse.",
+    "source": "4891ae95"
+  },
+  "word/das Doppelzimmer/meaning": {
+    "text": "la chambre double",
+    "source": "fb395858"
+  },
+  "word/das Doppelzimmer/exampleTranslation": {
+    "text": "La chambre double coûte quatre-vingt-dix euros.",
+    "source": "216aa64a"
+  },
+  "word/das Einzelzimmer/meaning": {
+    "text": "la chambre simple",
+    "source": "2712129b"
+  },
+  "word/das Einzelzimmer/exampleTranslation": {
+    "text": "J’ai besoin d’une chambre simple.",
+    "source": "c93cd7be"
+  },
+  "word/die Rezeption/meaning": {
+    "text": "la réception",
+    "source": "9ff33b04"
+  },
+  "word/die Rezeption/exampleTranslation": {
+    "text": "La clé est à la réception.",
+    "source": "89828db7"
+  },
+  "word/die Übernachtung/meaning": {
+    "text": "la nuit (à l’hôtel)",
+    "source": "bdd515f6"
+  },
+  "word/die Übernachtung/exampleTranslation": {
+    "text": "La nuit coûte soixante euros.",
+    "source": "6c9d991b"
+  },
+  "word/buchen/meaning": {
+    "text": "réserver (un voyage, un hôtel)",
+    "source": "cda4778b"
+  },
+  "word/buchen/exampleTranslation": {
+    "text": "Je réserve le voyage en ligne.",
+    "source": "7b957181"
+  },
+  "word/reservieren/meaning": {
+    "text": "réserver (une table, une place)",
+    "source": "9741d589"
+  },
+  "word/reservieren/exampleTranslation": {
+    "text": "Je voudrais réserver une table.",
+    "source": "55f1c628"
+  },
+  "word/das Gepäck/meaning": {
+    "text": "les bagages",
+    "source": "2d643240"
+  },
+  "word/das Gepäck/exampleTranslation": {
+    "text": "Où est-ce que je peux laisser mes bagages ?",
+    "source": "34cc385a"
+  },
+  "word/der Strand/meaning": {
+    "text": "la plage",
+    "source": "f4e9d237"
+  },
+  "word/der Strand/exampleTranslation": {
+    "text": "Les enfants jouent à la plage.",
+    "source": "9537432a"
+  },
+  "word/der Berg/meaning": {
+    "text": "la montagne",
+    "source": "6889752c"
+  },
+  "word/der Berg/exampleTranslation": {
+    "text": "La montagne est très haute.",
+    "source": "964c0a77"
+  },
+  "word/der See/meaning": {
+    "text": "le lac",
+    "source": "ce9c5015"
+  },
+  "word/der See/exampleTranslation": {
+    "text": "Nous nageons dans le lac.",
+    "source": "b7b32dbf"
+  },
+  "word/das Ausland/meaning": {
+    "text": "l’étranger (hors du pays)",
+    "source": "38361072"
+  },
+  "word/das Ausland/exampleTranslation": {
+    "text": "Elle travaille à l’étranger.",
+    "source": "2152f143"
+  },
+  "word/die Grenze/meaning": {
+    "text": "la frontière",
+    "source": "82e6dc1f"
+  },
+  "word/die Grenze/exampleTranslation": {
+    "text": "À la frontière, nous montrons le passeport.",
+    "source": "09081e96"
+  },
+  "word/der Tourist/meaning": {
+    "text": "le touriste",
+    "source": "ff47aaf0"
+  },
+  "word/der Tourist/exampleTranslation": {
+    "text": "En été, beaucoup de touristes viennent.",
+    "source": "e3ef527e"
+  },
+  "word/die Sehenswürdigkeit/meaning": {
+    "text": "la curiosité (à visiter)",
+    "source": "92c789ee"
+  },
+  "word/die Sehenswürdigkeit/exampleTranslation": {
+    "text": "La cathédrale est une curiosité à visiter.",
+    "source": "8de698ac"
+  },
+  "word/besichtigen/meaning": {
+    "text": "visiter (un monument)",
+    "source": "5b053fc8"
+  },
+  "word/besichtigen/exampleTranslation": {
+    "text": "Nous visitons le château.",
+    "source": "bf4803dd"
+  },
+  "word/packen/meaning": {
+    "text": "faire (sa valise)",
+    "source": "9bf2f397"
+  },
+  "word/packen/exampleTranslation": {
+    "text": "Je fais ma valise.",
+    "source": "3c1de953"
+  },
+  "word/inklusive/meaning": {
+    "text": "compris, inclus",
+    "source": "3c0e5f1e"
+  },
+  "word/inklusive/exampleTranslation": {
+    "text": "Le petit-déjeuner est compris.",
+    "source": "64fad35a"
+  },
+  "word/die Landkarte/meaning": {
+    "text": "la carte (géographique)",
+    "source": "ec462dfd"
+  },
+  "word/die Landkarte/exampleTranslation": {
+    "text": "Sur la carte, le lac est bleu.",
+    "source": "2dfcd4cf"
   }
 }
