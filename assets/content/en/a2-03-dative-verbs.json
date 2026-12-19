@@ -1,6 +1,446 @@
 {
+  "a2-03-dative-verbs/title": {
+    "text": "Verbs with the dative",
+    "source": "3b573184"
+  },
+  "a2-03-dative-verbs/sections/0/title": {
+    "text": "Verbs with only a dative object",
+    "source": "d54e3683"
+  },
+  "a2-03-dative-verbs/sections/0/body": {
+    "text": "Some verbs take their object in the dative, although English has a normal direct object: [[Ich helfe dem Mann.]] (I help the man), not [[den Mann]]. Learn them with [[mir]]:",
+    "source": "4fe2931a"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/0/translation": {
+    "text": "to help",
+    "source": "d3900b24"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/1/translation": {
+    "text": "to thank",
+    "source": "c1ff0435"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/2/translation": {
+    "text": "to belong to",
+    "source": "b79e7209"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/3/translation": {
+    "text": "to taste good",
+    "source": "8d82c39b"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/4/translation": {
+    "text": "to be missing (du fehlst mir = I miss you)",
+    "source": "b52aa968"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/5/translation": {
+    "text": "to listen to",
+    "source": "5baa25dc"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/6/translation": {
+    "text": "to trust, to follow, to run into",
+    "source": "7931e640"
+  },
+  "a2-03-dative-verbs/sections/0/phrases/7/translation": {
+    "text": "to agree with, to contradict",
+    "source": "b47f892d"
+  },
+  "a2-03-dative-verbs/sections/1/title": {
+    "text": "leidtun and fehlen",
+    "source": "e8165fc7"
+  },
+  "a2-03-dative-verbs/sections/1/body": {
+    "text": "In [[Es tut mir leid.]] (I’m sorry) the person is in the dative. The same goes for [[Was fehlt Ihnen?]] (What’s the matter?) at the doctor’s.\nWith [[fehlen]] the thing that is missing is the subject: [[Mir fehlen zwei Euro.]]",
+    "source": "c9e84820"
+  },
+  "a2-03-dative-verbs/examples/0/translation": {
+    "text": "Can you do me a favour? Please help me carry this.",
+    "source": "24d16eb2"
+  },
+  "a2-03-dative-verbs/examples/1/translation": {
+    "text": "Whose key is this? – It belongs to the caretaker.",
+    "source": "ef49f07b"
+  },
+  "a2-03-dative-verbs/examples/2/translation": {
+    "text": "I thank my neighbours for their help.",
+    "source": "25622677"
+  },
+  "a2-03-dative-verbs/examples/3/translation": {
+    "text": "I’m sorry, the noise was too loud yesterday.",
+    "source": "2aafe250"
+  },
+  "a2-03-dative-verbs/examples/4/translation": {
+    "text": "Do you like the soup? – Yes, very much!",
+    "source": "c591a0f5"
+  },
+  "a2-03-dative-verbs/exercises/0/explanation": {
+    "text": "[[helfen]] takes the dative: [[die Nachbarin → der Nachbarin]].",
+    "source": "3b5da2b6"
+  },
+  "a2-03-dative-verbs/exercises/0/translation": {
+    "text": "I’m helping the neighbour.",
+    "source": "8fa224c3"
+  },
+  "a2-03-dative-verbs/exercises/1/explanation": {
+    "text": "[[danken]] with the dative: [[Ich danke dir.]] But [[besuchen]] and [[fragen]] take the accusative.",
+    "source": "8c2e5a10"
+  },
+  "a2-03-dative-verbs/exercises/1/prompt": {
+    "text": "Which verb takes the dative?",
+    "source": "e902c07e"
+  },
+  "a2-03-dative-verbs/exercises/2/explanation": {
+    "text": "[[gehören]] with the dative: [[mir]].",
+    "source": "1b3e585e"
+  },
+  "a2-03-dative-verbs/exercises/2/translation": {
+    "text": "The bicycle belongs to me.",
+    "source": "f02fa05f"
+  },
+  "a2-03-dative-verbs/exercises/3/explanation": {
+    "text": "[[leidtun]]: [[tut … leid]], and the person [[mir]] is in the dative.",
+    "source": "9a2aea20"
+  },
+  "a2-03-dative-verbs/exercises/3/translation": {
+    "text": "I’m very sorry.",
+    "source": "3d6e3bc7"
+  },
+  "a2-03-dative-verbs/exercises/4/explanation": {
+    "text": "[[zuhören]] with the dative: [[Hör mir zu!]]",
+    "source": "201308c2"
+  },
+  "a2-03-dative-verbs/exercises/4/prompt": {
+    "text": "Complete: [[Hör ___ bitte zu!]] (to me)",
+    "source": "b4a9dc4c"
+  },
+  "a2-03-dative-verbs/quiz/0/translation": {
+    "text": "We thank the caretaker for the repair.",
+    "source": "fbe6df50"
+  },
   "a2-03-dative-verbs/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-03-dative-verbs/quiz/2/translation": {
+    "text": "Excuse me, can I help you?",
+    "source": "c03e80f8"
+  },
+  "a2-03-dative-verbs/quiz/3/translation": {
+    "text": "I still need two plates for the party.",
+    "source": "251d1bc2"
+  },
+  "a2-03-dative-verbs/quiz/4/prompt": {
+    "text": "You are late for an appointment. What do you say?",
+    "source": "a9f278c2"
+  },
+  "a2-03-dative-verbs/support/0/explanation": {
+    "text": "[[schmecken]] with the dative, and the plural: [[den Kindern]].",
+    "source": "492be139"
+  },
+  "a2-03-dative-verbs/support/0/translation": {
+    "text": "The children like the cake.",
+    "source": "e3fd0fee"
+  },
+  "a2-03-dative-verbs/support/1/explanation": {
+    "text": "[[besuchen]] takes the accusative: [[Ich besuche den Opa.]]",
+    "source": "78651df2"
+  },
+  "a2-03-dative-verbs/support/1/prompt": {
+    "text": "Which verb takes the accusative and not the dative?",
+    "source": "876c079f"
+  },
+  "a2-03-dative-verbs/support/2/explanation": {
+    "text": "[[zustimmen]] with the dative: [[dir]].",
+    "source": "5af5e477"
+  },
+  "a2-03-dative-verbs/support/2/translation": {
+    "text": "I agree with you. That is a good idea.",
+    "source": "2ce7cfe8"
+  },
+  "a2-03-dative-verbs/support/3/explanation": {
+    "text": "[[gehören]] with the dative, and [[die Frau]] is feminine: [[der Frau]].",
+    "source": "4cb15908"
+  },
+  "a2-03-dative-verbs/support/3/prompt": {
+    "text": "Complete: [[Wem gehört die Tasche? – Sie gehört ___ Frau dort.]]",
+    "source": "173c493b"
+  },
+  "a2-03-dative-verbs/support/4/explanation": {
+    "text": "[[begegnen]] with the dative: [[dem Nachbarn]].",
+    "source": "a2374bb0"
+  },
+  "a2-03-dative-verbs/support/4/translation": {
+    "text": "I ran into the neighbour on the stairs.",
+    "source": "e824b5b8"
+  },
+  "a2-03-dative-verbs/support/5/explanation": {
+    "text": "[[folgen]] with the dative, and [[der Weg]] is masculine: [[dem Weg]].",
+    "source": "832addc4"
+  },
+  "a2-03-dative-verbs/support/5/translation": {
+    "text": "Follow the path as far as the church.",
+    "source": "7f7d4182"
+  },
+  "a2-03-dative-verbs/support/6/explanation": {
+    "text": "[[zuhören]] with the dative: [[der Lehrerin]].",
+    "source": "eafc5b73"
+  },
+  "a2-03-dative-verbs/support/6/translation": {
+    "text": "The children listen carefully to the teacher.",
+    "source": "e37ac27b"
+  },
+  "a2-03-dative-verbs/support/7/explanation": {
+    "text": "[[widersprechen]] with the dative: [[meinem Chef]].",
+    "source": "7aa59066"
+  },
+  "a2-03-dative-verbs/support/7/prompt": {
+    "text": "How do you say “I contradict my boss”?",
+    "source": "bc84e2c4"
+  },
+  "a2-03-dative-verbs/support/8/explanation": {
+    "text": "The question at the doctor’s: [[Was fehlt Ihnen?]]",
+    "source": "33698f46"
+  },
+  "a2-03-dative-verbs/support/8/translation": {
+    "text": "What’s the matter? – I have a headache.",
+    "source": "0edc2824"
+  },
+  "a2-03-dative-verbs/support/9/explanation": {
+    "text": "With [[fehlen]] the person who misses someone is in the dative ([[mir]]).",
+    "source": "0da39406"
+  },
+  "a2-03-dative-verbs/support/9/prompt": {
+    "text": "What does [[Du fehlst mir.]] mean?",
+    "source": "8252b008"
+  },
+  "a2-03-dative-verbs/support/9/answer": {
+    "text": "I miss you.",
+    "source": "a034c064"
+  },
+  "a2-03-dative-verbs/support/9/distractors/0": {
+    "text": "You are missing some things.",
+    "source": "e9903ee8"
+  },
+  "a2-03-dative-verbs/support/9/distractors/1": {
+    "text": "You are wrong.",
+    "source": "a94d8d26"
+  },
+  "a2-03-dative-verbs/support/10/explanation": {
+    "text": "[[leidtun]] with the dative: [[tut mir leid]].",
+    "source": "bedeb170"
+  },
+  "a2-03-dative-verbs/support/10/translation": {
+    "text": "I feel sorry for the poor man.",
+    "source": "b71da56c"
+  },
+  "a2-03-dative-verbs/support/11/explanation": {
+    "text": "[[Es tut uns leid.]]: the subject is [[es]].",
+    "source": "d1026525"
+  },
+  "a2-03-dative-verbs/support/11/prompt": {
+    "text": "Complete: [[Es ___ uns leid, wir kommen zu spät.]]",
+    "source": "60e3f3b8"
+  },
+  "a2-03-dative-verbs/support/12/explanation": {
+    "text": "The missing thing is the subject: [[ein Stuhl]], and the person is [[mir]].",
+    "source": "981bbb8c"
+  },
+  "a2-03-dative-verbs/support/12/translation": {
+    "text": "I still need one more chair.",
+    "source": "41b9734d"
+  },
+  "a2-03-dative-verbs/support/13/explanation": {
+    "text": "The subject is [[meine Familie]] (singular): [[fehlt]].",
+    "source": "37245401"
+  },
+  "a2-03-dative-verbs/support/13/translation": {
+    "text": "I miss my family very much.",
+    "source": "8533ab88"
+  },
+  "a2-03-dative-verbs/support/14/translation": {
+    "text": "I’m sorry, Mrs Berger.",
+    "source": "0cc81890"
+  },
+  "word/danken/meaning": {
+    "text": "to thank",
+    "source": "c1ff0435"
+  },
+  "word/danken/exampleTranslation": {
+    "text": "Thank you for your help.",
+    "source": "b4bac625"
+  },
+  "word/gehören/meaning": {
+    "text": "to belong to",
+    "source": "2ad1631e"
+  },
+  "word/gehören/exampleTranslation": {
+    "text": "Who does the bicycle in the yard belong to?",
+    "source": "63c1c1ba"
+  },
+  "word/schmecken/meaning": {
+    "text": "to taste (good)",
+    "source": "3a5ad8ee"
+  },
+  "word/schmecken/exampleTranslation": {
+    "text": "I like the cake very much.",
+    "source": "618f12c5"
+  },
+  "word/fehlen/meaning": {
+    "text": "to be missing",
+    "source": "83f37971"
+  },
+  "word/fehlen/exampleTranslation": {
+    "text": "I still need one more chair.",
+    "source": "41b9734d"
+  },
+  "word/zuhören/meaning": {
+    "text": "to listen (to)",
+    "source": "726591f6"
+  },
+  "word/zuhören/exampleTranslation": {
+    "text": "Please listen to me!",
+    "source": "bfb262dc"
+  },
+  "word/vertrauen/meaning": {
+    "text": "to trust",
+    "source": "25808ad9"
+  },
+  "word/vertrauen/exampleTranslation": {
+    "text": "I trust my neighbour.",
+    "source": "0652c219"
+  },
+  "word/folgen/meaning": {
+    "text": "to follow",
+    "source": "24191e07"
+  },
+  "word/folgen/exampleTranslation": {
+    "text": "Please follow me!",
+    "source": "3f36c1c2"
+  },
+  "word/begegnen/meaning": {
+    "text": "to run into, to meet by chance",
+    "source": "791c4e59"
+  },
+  "word/begegnen/exampleTranslation": {
+    "text": "I ran into him on the stairs.",
+    "source": "2d6aeb06"
+  },
+  "word/zustimmen/meaning": {
+    "text": "to agree (with)",
+    "source": "865b8aeb"
+  },
+  "word/zustimmen/exampleTranslation": {
+    "text": "I agree with you there.",
+    "source": "6db8864f"
+  },
+  "word/widersprechen/meaning": {
+    "text": "to contradict, to disagree (with)",
+    "source": "aa2bbb40"
+  },
+  "word/widersprechen/exampleTranslation": {
+    "text": "I’m afraid I have to disagree with you.",
+    "source": "b554a66c"
+  },
+  "word/leidtun/meaning": {
+    "text": "to be sorry",
+    "source": "6adf22a0"
+  },
+  "word/leidtun/exampleTranslation": {
+    "text": "I’m sorry, I don’t have time.",
+    "source": "026dc2e9"
+  },
+  "word/die Nachbarschaft/meaning": {
+    "text": "the neighbourhood",
+    "source": "808ff077"
+  },
+  "word/die Nachbarschaft/exampleTranslation": {
+    "text": "Many families live in our neighbourhood.",
+    "source": "4db6442e"
+  },
+  "word/das Treppenhaus/meaning": {
+    "text": "the staircase, the stairwell",
+    "source": "2e70b7d2"
+  },
+  "word/das Treppenhaus/exampleTranslation": {
+    "text": "The light on the stairs is broken.",
+    "source": "8157a058"
+  },
+  "word/der Mitbewohner/meaning": {
+    "text": "the flatmate",
+    "source": "97ff0025"
+  },
+  "word/der Mitbewohner/exampleTranslation": {
+    "text": "My flatmate is cooking today.",
+    "source": "c6d377b3"
+  },
+  "word/der Lärm/meaning": {
+    "text": "the noise",
+    "source": "99dda3ac"
+  },
+  "word/der Lärm/exampleTranslation": {
+    "text": "The noise from the street bothers me.",
+    "source": "48b1cd99"
+  },
+  "word/hilfsbereit/meaning": {
+    "text": "helpful",
+    "source": "1cbeaf67"
+  },
+  "word/hilfsbereit/exampleTranslation": {
+    "text": "Our neighbours are very helpful.",
+    "source": "ad568676"
+  },
+  "word/höflich/meaning": {
+    "text": "polite",
+    "source": "78072e0d"
+  },
+  "word/höflich/exampleTranslation": {
+    "text": "The young man is always polite.",
+    "source": "64e20417"
+  },
+  "word/unhöflich/meaning": {
+    "text": "impolite, rude",
+    "source": "efc5c3b9"
+  },
+  "word/unhöflich/exampleTranslation": {
+    "text": "That was very rude of him.",
+    "source": "47a3a2d8"
+  },
+  "word/freundlich/meaning": {
+    "text": "friendly, kind",
+    "source": "34b31ae7"
+  },
+  "word/freundlich/exampleTranslation": {
+    "text": "The woman on the third floor is very friendly.",
+    "source": "b5006acd"
+  },
+  "word/die Bitte/meaning": {
+    "text": "the request",
+    "source": "c9935071"
+  },
+  "word/die Bitte/exampleTranslation": {
+    "text": "I have a request for you.",
+    "source": "09c08948"
+  },
+  "word/der Gefallen/meaning": {
+    "text": "the favour",
+    "source": "a4d826b9"
+  },
+  "word/der Gefallen/exampleTranslation": {
+    "text": "Can you do me a favour?",
+    "source": "4cf5ce9b"
+  },
+  "word/der Zettel/meaning": {
+    "text": "the note, the piece of paper",
+    "source": "669b9a6f"
+  },
+  "word/der Zettel/exampleTranslation": {
+    "text": "I’m writing the neighbour a note.",
+    "source": "c96a7872"
+  },
+  "word/klingeln/meaning": {
+    "text": "to ring (the doorbell)",
+    "source": "059875b6"
+  },
+  "word/klingeln/exampleTranslation": {
+    "text": "The doorbell is ringing. Who is it?",
+    "source": "d3144031"
   }
 }

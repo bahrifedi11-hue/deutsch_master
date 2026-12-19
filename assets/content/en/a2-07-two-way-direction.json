@@ -1,10 +1,422 @@
 {
+  "a2-07-two-way-direction/title": {
+    "text": "Two-way prepositions: where to?",
+    "source": "8e0a12f0"
+  },
+  "a2-07-two-way-direction/sections/0/body": {
+    "text": "The same nine prepositions ([[an, auf, hinter, in, neben, über, unter, vor, zwischen]]) take the accusative when there is movement towards a place, with the question [[Wohin?]] (where to?):\n[[Wo liegt das Buch? – Auf dem Tisch.]] (dative)\n[[Wohin legst du das Buch? – Auf den Tisch.]] (accusative)",
+    "source": "50fea2ac"
+  },
+  "a2-07-two-way-direction/sections/1/title": {
+    "text": "Verbs of movement and verbs of position",
+    "source": "44bbf2df"
+  },
+  "a2-07-two-way-direction/sections/1/body": {
+    "text": "Every verb of movement has a matching verb of position. The verbs of movement are regular and take an object:",
+    "source": "48635693"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/0/translation": {
+    "text": "to put (upright) → to stand",
+    "source": "e99a7ccc"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/1/translation": {
+    "text": "to lay, to put (flat) → to lie",
+    "source": "6c0387ca"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/2/translation": {
+    "text": "to hang (up) → to be hanging",
+    "source": "47288e82"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/3/translation": {
+    "text": "to sit (someone) down → to sit",
+    "source": "1d5d4c17"
+  },
+  "a2-07-two-way-direction/sections/1/phrases/4/translation": {
+    "text": "to put (inside) → to be inside",
+    "source": "bf593db7"
+  },
+  "a2-07-two-way-direction/sections/2/title": {
+    "text": "Short forms",
+    "source": "3589067e"
+  },
+  "a2-07-two-way-direction/sections/2/body": {
+    "text": "[[an das → ans]], [[in das → ins]]: [[Ich gehe ins Bett.]]",
+    "source": "fad639bd"
+  },
+  "a2-07-two-way-direction/examples/0/translation": {
+    "text": "Where shall we put the sofa? – In front of the window.",
+    "source": "194e6271"
+  },
+  "a2-07-two-way-direction/examples/1/translation": {
+    "text": "I’m hanging the picture on the wall.",
+    "source": "3e15c458"
+  },
+  "a2-07-two-way-direction/examples/2/translation": {
+    "text": "Please put the books in the box!",
+    "source": "31e6da3e"
+  },
+  "a2-07-two-way-direction/examples/3/translation": {
+    "text": "She sits the child on the stool.",
+    "source": "da491379"
+  },
+  "a2-07-two-way-direction/examples/4/translation": {
+    "text": "We are carrying the crates into the kitchen.",
+    "source": "cd40af0f"
+  },
+  "a2-07-two-way-direction/exercises/0/explanation": {
+    "text": "Movement towards a place ([[Wohin?]]) → accusative: [[den Tisch]].",
+    "source": "0975b3f9"
+  },
+  "a2-07-two-way-direction/exercises/0/translation": {
+    "text": "I’m putting the mobile phone on the table.",
+    "source": "1704dd81"
+  },
+  "a2-07-two-way-direction/exercises/1/explanation": {
+    "text": "[[legen]] (to lay flat) → [[liegen]] (to be lying).",
+    "source": "feb236dd"
+  },
+  "a2-07-two-way-direction/exercises/1/prompt": {
+    "text": "Which verb of movement goes with [[liegen]]?",
+    "source": "0effa54b"
+  },
+  "a2-07-two-way-direction/exercises/2/explanation": {
+    "text": "We move the wardrobe and it stands upright: [[stellen]] + accusative.",
+    "source": "eac0a45f"
+  },
+  "a2-07-two-way-direction/exercises/2/translation": {
+    "text": "We are putting the wardrobe against the wall.",
+    "source": "1e385228"
+  },
+  "a2-07-two-way-direction/exercises/3/explanation": {
+    "text": "Movement: [[über den Tisch]] (accusative).",
+    "source": "32b17538"
+  },
+  "a2-07-two-way-direction/exercises/3/translation": {
+    "text": "I’m hanging the lamp above the table.",
+    "source": "2d7c9b29"
+  },
+  "a2-07-two-way-direction/exercises/4/prompt": {
+    "text": "Complete with the short form: [[Die Kinder gehen ___ Bett.]] (in + das)",
+    "source": "e581c8d3"
+  },
+  "a2-07-two-way-direction/quiz/0/translation": {
+    "text": "Please put the bottles in the fridge!",
+    "source": "017f4f08"
+  },
   "a2-07-two-way-direction/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-07-two-way-direction/quiz/2/translation": {
+    "text": "We are carrying the boxes into the cellar.",
+    "source": "1c4c1942"
+  },
+  "a2-07-two-way-direction/quiz/3/translation": {
+    "text": "I’m putting the book on the shelf.",
+    "source": "d5d7a2e3"
+  },
+  "a2-07-two-way-direction/quiz/4/translation": {
+    "text": "The mother sits the baby on the sofa.",
+    "source": "e1af1e04"
+  },
+  "a2-07-two-way-direction/support/0/explanation": {
+    "text": "[[Wohin?]] → accusative, and the feminine [[die]] does not change.",
+    "source": "3e4ed03e"
+  },
+  "a2-07-two-way-direction/support/0/translation": {
+    "text": "Where are you putting the key? – On the chest of drawers.",
+    "source": "aea4fa5e"
+  },
+  "a2-07-two-way-direction/support/1/explanation": {
+    "text": "[[Wohin?]] (movement) → accusative; [[Wo?]] → dative.",
+    "source": "a1fcce06"
+  },
+  "a2-07-two-way-direction/support/1/prompt": {
+    "text": "Which question goes with the accusative?",
+    "source": "fe51ac7c"
+  },
+  "a2-07-two-way-direction/support/2/explanation": {
+    "text": "[[liegt]] has no movement → dative: [[vor dem Sofa]].",
+    "source": "79c5af3d"
+  },
+  "a2-07-two-way-direction/support/2/translation": {
+    "text": "The carpet is now in front of the sofa.",
+    "source": "727f0f4a"
+  },
+  "a2-07-two-way-direction/support/3/explanation": {
+    "text": "Movement → accusative: [[an die Wand]].",
+    "source": "c7cc9d12"
+  },
+  "a2-07-two-way-direction/support/3/prompt": {
+    "text": "Complete: [[Ich stelle die Leiter an ___ Wand.]]",
+    "source": "ff064431"
+  },
+  "a2-07-two-way-direction/support/4/explanation": {
+    "text": "Movement: [[in das (ins) Wohnzimmer]].",
+    "source": "68d4c636"
+  },
+  "a2-07-two-way-direction/support/4/translation": {
+    "text": "We are carrying the sofa into the living room.",
+    "source": "d1805139"
+  },
+  "a2-07-two-way-direction/support/5/explanation": {
+    "text": "[[stehen]] has no movement → dative: [[in der Küche]].",
+    "source": "74615f89"
+  },
+  "a2-07-two-way-direction/support/5/translation": {
+    "text": "The crates are already in the kitchen.",
+    "source": "d471058f"
+  },
+  "a2-07-two-way-direction/support/6/explanation": {
+    "text": "Movement → accusative: [[der Haken → den Haken]].",
+    "source": "3ede3d97"
+  },
+  "a2-07-two-way-direction/support/6/translation": {
+    "text": "Please hang the jacket on the hook!",
+    "source": "a1fe4231"
+  },
+  "a2-07-two-way-direction/support/7/explanation": {
+    "text": "Moving something upright: [[stellen → stellt]].",
+    "source": "d175403f"
+  },
+  "a2-07-two-way-direction/support/7/translation": {
+    "text": "He is putting the lamp on the desk.",
+    "source": "c5f661b0"
+  },
+  "a2-07-two-way-direction/support/8/explanation": {
+    "text": "[[setzen]] (to sit someone down) → [[sitzen]] (to be sitting).",
+    "source": "caf77999"
+  },
+  "a2-07-two-way-direction/support/8/prompt": {
+    "text": "Which verb of movement goes with [[sitzen]]?",
+    "source": "a5544bea"
+  },
+  "a2-07-two-way-direction/support/9/explanation": {
+    "text": "A fixed position with the dative: [[liegt]].",
+    "source": "d9575173"
+  },
+  "a2-07-two-way-direction/support/9/translation": {
+    "text": "The laptop is on the bed now.",
+    "source": "7c46dc49"
+  },
+  "a2-07-two-way-direction/support/10/explanation": {
+    "text": "[[hängen]] is used for both movement and position: [[ich hänge]].",
+    "source": "52255259"
+  },
+  "a2-07-two-way-direction/support/10/prompt": {
+    "text": "Complete: [[Ich ___ das Bild über das Sofa.]] (hang)",
+    "source": "58db775b"
+  },
+  "a2-07-two-way-direction/support/11/translation": {
+    "text": "She is putting the books in the box.",
+    "source": "0d53285b"
+  },
+  "a2-07-two-way-direction/support/12/explanation": {
+    "text": "Movement: [[stellen]].",
+    "source": "3c8758d9"
+  },
+  "a2-07-two-way-direction/support/12/translation": {
+    "text": "We are putting the table between the windows.",
+    "source": "811559aa"
+  },
+  "a2-07-two-way-direction/support/13/explanation": {
+    "text": "Movement: [[stecken]] + [[in die]] (accusative).",
+    "source": "b0af965d"
+  },
   "a2-07-two-way-direction/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-07-two-way-direction/support/14/explanation": {
+    "text": "No movement, so the dative: [[sitzt]].",
+    "source": "cf83c221"
+  },
+  "a2-07-two-way-direction/support/14/translation": {
+    "text": "The child is sitting on the chair now.",
+    "source": "f2508a6e"
+  },
+  "word/setzen/meaning": {
+    "text": "to sit (someone) down",
+    "source": "efa27d31"
+  },
+  "word/setzen/exampleTranslation": {
+    "text": "I’m sitting the baby on the chair.",
+    "source": "3db49cff"
+  },
+  "word/der Umzug/meaning": {
+    "text": "the move (to a new home)",
+    "source": "ec33f85e"
+  },
+  "word/der Umzug/exampleTranslation": {
+    "text": "The move is on Saturday.",
+    "source": "f7196e31"
+  },
+  "word/der Karton/meaning": {
+    "text": "the cardboard box",
+    "source": "84fc5981"
+  },
+  "word/der Karton/exampleTranslation": {
+    "text": "The books are already in the box.",
+    "source": "2b261b56"
+  },
+  "word/der Transporter/meaning": {
+    "text": "the van",
+    "source": "14d9c677"
+  },
+  "word/der Transporter/exampleTranslation": {
+    "text": "We are hiring a van for the move.",
+    "source": "3bbdd650"
+  },
+  "word/schieben/meaning": {
+    "text": "to push",
+    "source": "e9f217e4"
+  },
+  "word/schieben/exampleTranslation": {
+    "text": "We are pushing the bed against the wall.",
+    "source": "ef06971d"
+  },
+  "word/die Möbel/meaning": {
+    "text": "the furniture",
+    "source": "6a259fc9"
+  },
+  "word/die Möbel/exampleTranslation": {
+    "text": "The furniture is coming tomorrow.",
+    "source": "8c427736"
+  },
+  "word/das Möbelstück/meaning": {
+    "text": "the piece of furniture",
+    "source": "61596385"
+  },
+  "word/das Möbelstück/exampleTranslation": {
+    "text": "The sofa is our biggest piece of furniture.",
+    "source": "c9e2d556"
+  },
+  "word/einrichten/meaning": {
+    "text": "to furnish, to set up",
+    "source": "bcaab5d4"
+  },
+  "word/einrichten/exampleTranslation": {
+    "text": "We are furnishing the children’s room.",
+    "source": "910fc090"
+  },
+  "word/die Einrichtung/meaning": {
+    "text": "the furnishings, the décor",
+    "source": "245c36c0"
+  },
+  "word/die Einrichtung/exampleTranslation": {
+    "text": "The furnishings are modern.",
+    "source": "816dc497"
+  },
+  "word/streichen/meaning": {
+    "text": "to paint (a wall)",
+    "source": "114752bd"
+  },
+  "word/streichen/exampleTranslation": {
+    "text": "We are painting the walls yellow.",
+    "source": "719e7b94"
+  },
+  "word/der Pinsel/meaning": {
+    "text": "the paintbrush",
+    "source": "43ab6797"
+  },
+  "word/der Pinsel/exampleTranslation": {
+    "text": "Please give me the paintbrush!",
+    "source": "c19bd52e"
+  },
+  "word/der Hammer/meaning": {
+    "text": "the hammer",
+    "source": "9c3f841d"
+  },
+  "word/der Hammer/exampleTranslation": {
+    "text": "Where is the hammer?",
+    "source": "e244dfb9"
+  },
+  "word/der Nagel/meaning": {
+    "text": "the nail",
+    "source": "c014c1b2"
+  },
+  "word/der Nagel/exampleTranslation": {
+    "text": "I’m hammering a nail into the wall.",
+    "source": "9265b1be"
+  },
+  "word/die Bohrmaschine/meaning": {
+    "text": "the drill",
+    "source": "320b6ee0"
+  },
+  "word/die Bohrmaschine/exampleTranslation": {
+    "text": "Can you lend me your drill?",
+    "source": "6d537ef5"
+  },
+  "word/die Leiter/meaning": {
+    "text": "the ladder",
+    "source": "e902e635"
+  },
+  "word/die Leiter/exampleTranslation": {
+    "text": "I’m putting the ladder against the wall.",
+    "source": "0d603bd2"
+  },
+  "word/die Schraube/meaning": {
+    "text": "the screw",
+    "source": "beb5aa77"
+  },
+  "word/die Schraube/exampleTranslation": {
+    "text": "There is a screw missing.",
+    "source": "b32479e1"
+  },
+  "word/aufbauen/meaning": {
+    "text": "to put up, to assemble",
+    "source": "c22fee77"
+  },
+  "word/aufbauen/exampleTranslation": {
+    "text": "We are assembling the wardrobe in the bedroom.",
+    "source": "43ca5ab1"
+  },
+  "word/abbauen/meaning": {
+    "text": "to take apart",
+    "source": "31b8ca52"
+  },
+  "word/abbauen/exampleTranslation": {
+    "text": "Before the move we take the bed apart.",
+    "source": "1b7c731d"
+  },
+  "word/die Glühbirne/meaning": {
+    "text": "the light bulb",
+    "source": "ec918bc0"
+  },
+  "word/die Glühbirne/exampleTranslation": {
+    "text": "The light bulb in the kitchen is broken.",
+    "source": "58dcf5c5"
+  },
+  "word/das Licht/meaning": {
+    "text": "the light",
+    "source": "d992090d"
+  },
+  "word/das Licht/exampleTranslation": {
+    "text": "Please turn on the light!",
+    "source": "29b5dc6f"
+  },
+  "word/der Helfer/meaning": {
+    "text": "the helper",
+    "source": "63058f69"
+  },
+  "word/der Helfer/exampleTranslation": {
+    "text": "We need four helpers for the move.",
+    "source": "8ba5491f"
+  },
+  "word/vorsichtig/meaning": {
+    "text": "careful, carefully",
+    "source": "54506dc7"
+  },
+  "word/vorsichtig/exampleTranslation": {
+    "text": "Please carry the glasses carefully!",
+    "source": "44d83d0d"
+  },
+  "word/die Kiste/meaning": {
+    "text": "the crate",
+    "source": "ba2212b2"
+  },
+  "word/die Kiste/exampleTranslation": {
+    "text": "The crate is very heavy.",
+    "source": "f724e4e2"
   }
 }

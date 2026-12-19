@@ -1,6 +1,446 @@
 {
+  "a2-02-dative-pronouns/title": {
+    "text": "Dative pronouns",
+    "source": "7a66052f"
+  },
+  "a2-02-dative-pronouns/sections/0/title": {
+    "text": "The pronouns in the dative",
+    "source": "8f507e00"
+  },
+  "a2-02-dative-pronouns/sections/0/body": {
+    "text": "When the person is in the dative, we use these pronouns. Careful: [[ihr]] here means “(to) her”, and [[euch]] stays the same as in the accusative.",
+    "source": "d6b0b1d9"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/0/translation": {
+    "text": "(to) me",
+    "source": "c16ff1d3"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/1/translation": {
+    "text": "(to) you",
+    "source": "c86ffcd8"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/2/translation": {
+    "text": "(to) him, it",
+    "source": "cc700324"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/3/translation": {
+    "text": "(to) her",
+    "source": "0acebce9"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/4/translation": {
+    "text": "(to) us",
+    "source": "84ebb6ee"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/5/translation": {
+    "text": "(to) you (plural)",
+    "source": "350811a2"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/6/translation": {
+    "text": "(to) them",
+    "source": "4cd2f666"
+  },
+  "a2-02-dative-pronouns/sections/0/phrases/7/translation": {
+    "text": "(to) you (formal)",
+    "source": "4e5d5cb8"
+  },
+  "a2-02-dative-pronouns/sections/1/title": {
+    "text": "gefallen, stehen and passen",
+    "source": "b5571524"
+  },
+  "a2-02-dative-pronouns/sections/1/body": {
+    "text": "With these verbs the person is in the dative and the thing is the subject. So the verb agrees with the thing: [[Die Schuhe gefallen mir.]] (I like the shoes, literally: the shoes please me).",
+    "source": "5358c7fd"
+  },
+  "a2-02-dative-pronouns/sections/1/phrases/0/translation": {
+    "text": "I like the dress.",
+    "source": "9c4b80e0"
+  },
+  "a2-02-dative-pronouns/sections/1/phrases/1/translation": {
+    "text": "The colour suits you.",
+    "source": "372a4ea6"
+  },
+  "a2-02-dative-pronouns/sections/1/phrases/2/translation": {
+    "text": "The trousers don’t fit him.",
+    "source": "7efdb791"
+  },
+  "a2-02-dative-pronouns/examples/0/translation": {
+    "text": "How do you like the tie?",
+    "source": "c795cd3c"
+  },
+  "a2-02-dative-pronouns/examples/1/translation": {
+    "text": "She likes the earrings very much.",
+    "source": "da24f09e"
+  },
+  "a2-02-dative-pronouns/examples/2/translation": {
+    "text": "Can you help me? The jacket is too tight.",
+    "source": "e0af8675"
+  },
+  "a2-02-dative-pronouns/examples/3/translation": {
+    "text": "We like the fabric, but not the pattern.",
+    "source": "fae998fd"
+  },
+  "a2-02-dative-pronouns/examples/4/translation": {
+    "text": "Does the colour suit me? – Yes, very well.",
+    "source": "808f64d3"
+  },
+  "a2-02-dative-pronouns/exercises/0/explanation": {
+    "text": "[[gefallen]] with the dative: [[ich → mir]].",
+    "source": "16a2fe54"
+  },
+  "a2-02-dative-pronouns/exercises/0/translation": {
+    "text": "I like the shirt.",
+    "source": "51720a3e"
+  },
+  "a2-02-dative-pronouns/exercises/1/explanation": {
+    "text": "[[er → ihm]] in the dative, and [[ihn]] in the accusative.",
+    "source": "7d54cd0d"
+  },
+  "a2-02-dative-pronouns/exercises/1/prompt": {
+    "text": "What is the dative pronoun for [[er]]?",
+    "source": "4aad9b76"
+  },
+  "a2-02-dative-pronouns/exercises/2/explanation": {
+    "text": "The subject is [[die Schuhe]] (plural), so the verb is [[gefallen]].",
+    "source": "b712bac1"
+  },
+  "a2-02-dative-pronouns/exercises/2/translation": {
+    "text": "I don’t like the shoes.",
+    "source": "e78830c0"
+  },
+  "a2-02-dative-pronouns/exercises/3/explanation": {
+    "text": "[[stehen]] meaning “to suit” takes the dative: [[dir]].",
+    "source": "0ba14c70"
+  },
+  "a2-02-dative-pronouns/exercises/3/translation": {
+    "text": "The sunglasses suit you.",
+    "source": "678715d1"
+  },
+  "a2-02-dative-pronouns/exercises/4/explanation": {
+    "text": "[[sie → ihr]] in the dative.",
+    "source": "b69339cc"
+  },
+  "a2-02-dative-pronouns/exercises/4/prompt": {
+    "text": "Complete: [[Wie gefällt ___ der Rock?]] (her)",
+    "source": "9a1343f0"
+  },
+  "a2-02-dative-pronouns/quiz/0/translation": {
+    "text": "Can you help us? We can’t find the checkout.",
+    "source": "7a9b0aa8"
+  },
+  "a2-02-dative-pronouns/quiz/1/translation": {
+    "text": "The children are sad. They don’t like the game.",
+    "source": "499fc056"
+  },
+  "a2-02-dative-pronouns/quiz/2/prompt": {
+    "text": "You politely ask a woman you don’t know. What do you say?",
+    "source": "af9da991"
+  },
+  "a2-02-dative-pronouns/quiz/3/translation": {
+    "text": "The earrings suit you very well.",
+    "source": "611b793d"
+  },
   "a2-02-dative-pronouns/quiz/4/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-02-dative-pronouns/support/0/explanation": {
+    "text": "[[du → dir]] in the dative.",
+    "source": "7512e6e8"
+  },
+  "a2-02-dative-pronouns/support/0/translation": {
+    "text": "I’m giving you the book.",
+    "source": "d64df2e2"
+  },
+  "a2-02-dative-pronouns/support/1/explanation": {
+    "text": "[[wir → uns]] in both the accusative and the dative.",
+    "source": "d91bde30"
+  },
+  "a2-02-dative-pronouns/support/1/prompt": {
+    "text": "What is the dative pronoun for [[wir]]?",
+    "source": "e55f238f"
+  },
+  "a2-02-dative-pronouns/support/2/explanation": {
+    "text": "[[sie]] (plural) → [[ihnen]] in the dative.",
+    "source": "fef775bd"
+  },
+  "a2-02-dative-pronouns/support/2/translation": {
+    "text": "My parents are coming. I’m showing them the flat.",
+    "source": "fe9f583a"
+  },
+  "a2-02-dative-pronouns/support/3/prompt": {
+    "text": "Write the dative pronoun for [[ich]]",
+    "source": "69592c34"
+  },
+  "a2-02-dative-pronouns/support/4/explanation": {
+    "text": "The formal form: [[Sie → Ihnen]] with a capital letter.",
+    "source": "aea16b1e"
+  },
+  "a2-02-dative-pronouns/support/4/translation": {
+    "text": "Mr Weber, can I help you?",
+    "source": "01c9f719"
+  },
+  "a2-02-dative-pronouns/support/5/explanation": {
+    "text": "[[sie → ihr]] in the dative.",
+    "source": "b69339cc"
+  },
+  "a2-02-dative-pronouns/support/5/translation": {
+    "text": "I’m giving her a necklace.",
+    "source": "28f2b006"
+  },
+  "a2-02-dative-pronouns/support/6/explanation": {
+    "text": "[[ihr → euch]] in the dative.",
+    "source": "d82c6fc6"
+  },
+  "a2-02-dative-pronouns/support/6/translation": {
+    "text": "Children, I’ll explain the rule to you once again.",
+    "source": "97ddb952"
+  },
+  "a2-02-dative-pronouns/support/7/explanation": {
+    "text": "The subject is [[die Krawatte]] (singular): [[gefällt]].",
+    "source": "4d1f969b"
+  },
+  "a2-02-dative-pronouns/support/7/translation": {
+    "text": "I don’t like the tie.",
+    "source": "7a7a7314"
+  },
+  "a2-02-dative-pronouns/support/8/explanation": {
+    "text": "[[passen]] with the dative: [[mir]].",
+    "source": "dc8b2436"
+  },
+  "a2-02-dative-pronouns/support/8/prompt": {
+    "text": "How do you say “The trousers don’t fit me”?",
+    "source": "70789233"
+  },
+  "a2-02-dative-pronouns/support/9/explanation": {
+    "text": "[[gefallen]] with the dative: [[dir]].",
+    "source": "4f508d6f"
+  },
+  "a2-02-dative-pronouns/support/9/translation": {
+    "text": "Do you like the boots?",
+    "source": "5a807838"
+  },
+  "a2-02-dative-pronouns/support/10/explanation": {
+    "text": "The subject [[die Farben]] is plural: [[stehen]].",
+    "source": "abc62a4c"
+  },
+  "a2-02-dative-pronouns/support/10/prompt": {
+    "text": "Complete with the verb: [[Die Farben ___ ihm gut.]] (suit, stehen)",
+    "source": "20688a2d"
+  },
+  "a2-02-dative-pronouns/support/11/explanation": {
+    "text": "A yes/no question: the verb first, then [[Ihnen]] (dative).",
+    "source": "4a80fe59"
+  },
+  "a2-02-dative-pronouns/support/11/translation": {
+    "text": "Do you like the dress? (formal)",
+    "source": "3987847a"
+  },
+  "a2-02-dative-pronouns/support/12/explanation": {
+    "text": "The subject [[der Anzug]] is singular: [[steht]].",
+    "source": "c90aebd4"
+  },
+  "a2-02-dative-pronouns/support/12/translation": {
+    "text": "The suit looks very good on him.",
+    "source": "90e946bf"
+  },
+  "a2-02-dative-pronouns/support/13/explanation": {
+    "text": "The thing that is liked is the subject, and the person is in the dative: [[uns]].",
+    "source": "1ad36d69"
+  },
+  "a2-02-dative-pronouns/support/13/prompt": {
+    "text": "What is the subject in [[Das Muster gefällt uns.]]?",
+    "source": "670fe686"
+  },
+  "a2-02-dative-pronouns/support/14/explanation": {
+    "text": "The subject [[die neuen Schuhe]] is plural: [[gefallen]].",
+    "source": "c56ce534"
+  },
+  "a2-02-dative-pronouns/support/14/translation": {
+    "text": "How do you like the new shoes? (plural)",
+    "source": "2697ebd0"
+  },
+  "word/mir/meaning": {
+    "text": "(to) me (dative)",
+    "source": "1ffd1572"
+  },
+  "word/mir/exampleTranslation": {
+    "text": "I like the shirt.",
+    "source": "51720a3e"
+  },
+  "word/dir/meaning": {
+    "text": "(to) you (dative)",
+    "source": "f9c2b4ee"
+  },
+  "word/dir/exampleTranslation": {
+    "text": "Does the colour suit you?",
+    "source": "b576f7a0"
+  },
+  "word/ihm/meaning": {
+    "text": "(to) him (dative)",
+    "source": "84d4f6b5"
+  },
+  "word/ihm/exampleTranslation": {
+    "text": "I like helping him.",
+    "source": "5df52a2f"
+  },
+  "word/ihnen/meaning": {
+    "text": "(to) them (dative)",
+    "source": "0948f44b"
+  },
+  "word/ihnen/exampleTranslation": {
+    "text": "They don’t like the shoes.",
+    "source": "4f6bbb12"
+  },
+  "word/gefallen/meaning": {
+    "text": "to please (gefällt mir = I like it)",
+    "source": "d4c6cb09"
+  },
+  "word/gefallen/exampleTranslation": {
+    "text": "Do you like my new dress?",
+    "source": "fe9cbe7a"
+  },
+  "word/anziehen/meaning": {
+    "text": "to put on (clothes)",
+    "source": "7d195899"
+  },
+  "word/anziehen/exampleTranslation": {
+    "text": "Today I’m putting on the blue jacket.",
+    "source": "30d1c07b"
+  },
+  "word/der Geschmack/meaning": {
+    "text": "the taste",
+    "source": "21add40a"
+  },
+  "word/der Geschmack/exampleTranslation": {
+    "text": "She has good taste.",
+    "source": "f4d65f8b"
+  },
+  "word/die Mode/meaning": {
+    "text": "the fashion",
+    "source": "e515688b"
+  },
+  "word/die Mode/exampleTranslation": {
+    "text": "Fashion changes every year.",
+    "source": "6210314d"
+  },
+  "word/elegant/meaning": {
+    "text": "elegant",
+    "source": "48d3c68f"
+  },
+  "word/elegant/exampleTranslation": {
+    "text": "The suit is very elegant.",
+    "source": "3c6fcd5b"
+  },
+  "word/sportlich/meaning": {
+    "text": "sporty",
+    "source": "9210f745"
+  },
+  "word/sportlich/exampleTranslation": {
+    "text": "At the weekend I wear sporty clothes.",
+    "source": "a4c7d3af"
+  },
+  "word/altmodisch/meaning": {
+    "text": "old-fashioned",
+    "source": "27a89dbb"
+  },
+  "word/altmodisch/exampleTranslation": {
+    "text": "The blouse is a bit old-fashioned.",
+    "source": "9fbc395c"
+  },
+  "word/kariert/meaning": {
+    "text": "checked (pattern)",
+    "source": "2661b105"
+  },
+  "word/kariert/exampleTranslation": {
+    "text": "He is wearing a checked shirt.",
+    "source": "be25c471"
+  },
+  "word/gestreift/meaning": {
+    "text": "striped",
+    "source": "5166b557"
+  },
+  "word/gestreift/exampleTranslation": {
+    "text": "The jumper has blue and white stripes.",
+    "source": "e1aef1be"
+  },
+  "word/das Muster/meaning": {
+    "text": "the pattern",
+    "source": "7cead314"
+  },
+  "word/das Muster/exampleTranslation": {
+    "text": "I don’t like the pattern.",
+    "source": "f835fd95"
+  },
+  "word/der Stoff/meaning": {
+    "text": "the fabric, the material",
+    "source": "af21001d"
+  },
+  "word/der Stoff/exampleTranslation": {
+    "text": "The fabric is soft.",
+    "source": "35b157f2"
+  },
+  "word/die Baumwolle/meaning": {
+    "text": "the cotton",
+    "source": "d1892540"
+  },
+  "word/die Baumwolle/exampleTranslation": {
+    "text": "The T-shirt is made of cotton.",
+    "source": "fd2e1f2c"
+  },
+  "word/die Wolle/meaning": {
+    "text": "the wool",
+    "source": "2821a759"
+  },
+  "word/die Wolle/exampleTranslation": {
+    "text": "In winter I wear wool socks.",
+    "source": "be471443"
+  },
+  "word/das Leder/meaning": {
+    "text": "the leather",
+    "source": "37dfb251"
+  },
+  "word/das Leder/exampleTranslation": {
+    "text": "The jacket is made of leather.",
+    "source": "8b7a8cc5"
+  },
+  "word/die Seide/meaning": {
+    "text": "the silk",
+    "source": "8fad75d9"
+  },
+  "word/die Seide/exampleTranslation": {
+    "text": "The scarf is made of silk.",
+    "source": "750e0d89"
+  },
+  "word/der Ohrring/meaning": {
+    "text": "the earring",
+    "source": "22bbdbc8"
+  },
+  "word/der Ohrring/exampleTranslation": {
+    "text": "The earrings suit you.",
+    "source": "7947096d"
+  },
+  "word/die Krawatte/meaning": {
+    "text": "the tie",
+    "source": "8603e543"
+  },
+  "word/die Krawatte/exampleTranslation": {
+    "text": "He wears a tie with his suit.",
+    "source": "3fff1470"
+  },
+  "word/die Sonnenbrille/meaning": {
+    "text": "the sunglasses",
+    "source": "6314c5bc"
+  },
+  "word/die Sonnenbrille/exampleTranslation": {
+    "text": "In summer I need sunglasses.",
+    "source": "73a983ba"
+  },
+  "word/die Umkleidekabine/meaning": {
+    "text": "the changing room",
+    "source": "71b082db"
+  },
+  "word/die Umkleidekabine/exampleTranslation": {
+    "text": "The changing room is at the back there.",
+    "source": "fa2f3d81"
   }
 }

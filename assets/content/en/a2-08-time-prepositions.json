@@ -1,10 +1,430 @@
 {
+  "a2-08-time-prepositions/title": {
+    "text": "Prepositions of time",
+    "source": "3e9f0972"
+  },
+  "a2-08-time-prepositions/sections/0/title": {
+    "text": "am, im, um",
+    "source": "96e1359f"
+  },
+  "a2-08-time-prepositions/sections/0/body": {
+    "text": "Three prepositions for time:",
+    "source": "c933453f"
+  },
+  "a2-08-time-prepositions/sections/0/phrases/0/translation": {
+    "text": "days, dates and parts of the day",
+    "source": "fc9298d5"
+  },
+  "a2-08-time-prepositions/sections/0/phrases/1/translation": {
+    "text": "months and seasons",
+    "source": "d7be0865"
+  },
   "a2-08-time-prepositions/sections/0/phrases/2/translation": {
     "text": "Telling the time",
     "source": "740ba301"
   },
+  "a2-08-time-prepositions/sections/1/title": {
+    "text": "vor, nach, seit + dative",
+    "source": "84dfba84"
+  },
+  "a2-08-time-prepositions/sections/1/body": {
+    "text": "[[vor]]: before ([[vor dem Kurs]]) or “ago” ([[vor zwei Jahren]]).\n[[nach]]: after ([[nach der Arbeit]]).\n[[seit]]: since or for. It is still going on, and the verb is in the present: [[Ich lerne seit einem Jahr Deutsch.]]",
+    "source": "1a320bb3"
+  },
+  "a2-08-time-prepositions/sections/2/title": {
+    "text": "in, ab, von … bis, für",
+    "source": "51cf5499"
+  },
+  "a2-08-time-prepositions/sections/2/body": {
+    "text": "[[in]] + dative: at a point in the future: [[in zwei Wochen]].\n[[ab]]: starting from: [[ab Montag]], [[ab nächster Woche]].\n[[von … bis]]: from … to: [[von 9 bis 12 Uhr]].\n[[für]] + accusative: a planned period: [[für drei Monate]].",
+    "source": "98c6413e"
+  },
+  "a2-08-time-prepositions/examples/0/translation": {
+    "text": "The course starts on Monday at 6 p.m.",
+    "source": "feb65f67"
+  },
+  "a2-08-time-prepositions/examples/1/translation": {
+    "text": "I have been doing a training course for a year.",
+    "source": "09de4f56"
+  },
+  "a2-08-time-prepositions/examples/2/translation": {
+    "text": "The exam is in three weeks.",
+    "source": "14e4caa9"
+  },
+  "a2-08-time-prepositions/examples/3/translation": {
+    "text": "Two years ago I took a course for beginners.",
+    "source": "401e178e"
+  },
+  "a2-08-time-prepositions/examples/4/translation": {
+    "text": "Classes are from Monday to Thursday.",
+    "source": "afb7e522"
+  },
+  "a2-08-time-prepositions/exercises/0/explanation": {
+    "text": "Months take [[im]]: [[im Oktober]].",
+    "source": "c71df128"
+  },
+  "a2-08-time-prepositions/exercises/0/translation": {
+    "text": "The course starts in October.",
+    "source": "0298cdb7"
+  },
+  "a2-08-time-prepositions/exercises/1/explanation": {
+    "text": "Still going on now: [[seit]].",
+    "source": "095409d1"
+  },
+  "a2-08-time-prepositions/exercises/1/prompt": {
+    "text": "Complete: [[Ich lerne ___ drei Monaten Deutsch.]] (and I still am)",
+    "source": "057c41a6"
+  },
+  "a2-08-time-prepositions/exercises/2/explanation": {
+    "text": "Clock times take [[um]].",
+    "source": "df03083e"
+  },
+  "a2-08-time-prepositions/exercises/2/translation": {
+    "text": "We are meeting at half past seven.",
+    "source": "9cb2d3c5"
+  },
+  "a2-08-time-prepositions/exercises/3/explanation": {
+    "text": "[[nach]] + dative: [[nach dem Unterricht]], then the verb comes second.",
+    "source": "7e17ace8"
+  },
+  "a2-08-time-prepositions/exercises/3/translation": {
+    "text": "After class I go to the library.",
+    "source": "b30ba9d4"
+  },
+  "a2-08-time-prepositions/exercises/4/explanation": {
+    "text": "A point in the future: [[in zwei Wochen]].",
+    "source": "649c6edf"
+  },
+  "a2-08-time-prepositions/exercises/4/prompt": {
+    "text": "Complete: [[Die Prüfung ist ___ zwei Wochen.]] (two weeks from now)",
+    "source": "5c70cacb"
+  },
+  "a2-08-time-prepositions/quiz/0/translation": {
+    "text": "The new semester starts on 1 September.",
+    "source": "b7a5f56c"
+  },
+  "a2-08-time-prepositions/quiz/1/translation": {
+    "text": "In winter there is a course for advanced learners.",
+    "source": "90b3a3ea"
+  },
   "a2-08-time-prepositions/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-08-time-prepositions/quiz/3/translation": {
+    "text": "She has been teaching at the adult education centre for ten years.",
+    "source": "5a45dcd0"
+  },
+  "a2-08-time-prepositions/quiz/4/translation": {
+    "text": "The course is from Monday to Friday.",
+    "source": "1a8ac917"
+  },
+  "a2-08-time-prepositions/support/0/explanation": {
+    "text": "A clock time: [[um]].",
+    "source": "829eaa59"
+  },
+  "a2-08-time-prepositions/support/0/translation": {
+    "text": "The class ends at 12 o’clock.",
+    "source": "7d8b91af"
+  },
+  "a2-08-time-prepositions/support/1/explanation": {
+    "text": "Days and the weekend: [[am]].",
+    "source": "2d87aba9"
+  },
+  "a2-08-time-prepositions/support/1/prompt": {
+    "text": "Complete: [[Wir haben ___ Wochenende frei.]]",
+    "source": "ee75dcd0"
+  },
+  "a2-08-time-prepositions/support/2/explanation": {
+    "text": "Months: [[im]].",
+    "source": "be3b56a7"
+  },
+  "a2-08-time-prepositions/support/2/translation": {
+    "text": "The courses start again in January.",
+    "source": "eff55877"
+  },
+  "a2-08-time-prepositions/support/3/explanation": {
+    "text": "Parts of the day: [[am Morgen, am Abend]] (but [[in der Nacht]]).",
+    "source": "3b98e805"
+  },
+  "a2-08-time-prepositions/support/3/prompt": {
+    "text": "Complete: [[Ich lerne immer ___ Abend.]]",
+    "source": "313ee126"
+  },
+  "a2-08-time-prepositions/support/4/explanation": {
+    "text": "[[am Dienstag]] and [[um neun Uhr]].",
+    "source": "14664f3e"
+  },
+  "a2-08-time-prepositions/support/4/translation": {
+    "text": "On Tuesday I have a class at nine o’clock.",
+    "source": "103f71ef"
+  },
+  "a2-08-time-prepositions/support/5/explanation": {
+    "text": "Something that is over: [[vor einer Woche]].",
+    "source": "1cca60b9"
+  },
+  "a2-08-time-prepositions/support/5/translation": {
+    "text": "I registered a week ago.",
+    "source": "2cff3c85"
+  },
+  "a2-08-time-prepositions/support/6/explanation": {
+    "text": "[[in]] + a period of time: in the future.",
+    "source": "882a6ed3"
+  },
+  "a2-08-time-prepositions/support/6/prompt": {
+    "text": "What does [[in einem Monat]] mean?",
+    "source": "f3381751"
+  },
+  "a2-08-time-prepositions/support/6/answer": {
+    "text": "a month from now",
+    "source": "4f0762b6"
+  },
+  "a2-08-time-prepositions/support/6/distractors/0": {
+    "text": "a month ago",
+    "source": "f21d2d5a"
+  },
+  "a2-08-time-prepositions/support/6/distractors/1": {
+    "text": "for the last month",
+    "source": "29a6613b"
+  },
+  "a2-08-time-prepositions/support/7/explanation": {
+    "text": "We still live there: [[seit]].",
+    "source": "fc273efb"
+  },
+  "a2-08-time-prepositions/support/7/translation": {
+    "text": "We have lived in Cologne since 2019.",
+    "source": "7122e81e"
+  },
+  "a2-08-time-prepositions/support/8/explanation": {
+    "text": "In the future: [[in zwei Wochen]].",
+    "source": "6ad9c0f7"
+  },
+  "a2-08-time-prepositions/support/8/prompt": {
+    "text": "Complete: [[Das Zertifikat bekommen Sie ___ zwei Wochen.]]",
+    "source": "aa9f3fab"
+  },
+  "a2-08-time-prepositions/support/9/explanation": {
+    "text": "[[seit]] + dative + the present tense.",
+    "source": "22ac2e1b"
+  },
+  "a2-08-time-prepositions/support/9/translation": {
+    "text": "I have been doing a course for a year.",
+    "source": "99440c58"
+  },
+  "a2-08-time-prepositions/support/10/explanation": {
+    "text": "A starting point in the future that continues: [[ab]].",
+    "source": "1785e2c2"
+  },
+  "a2-08-time-prepositions/support/10/translation": {
+    "text": "From next week the class starts at nine.",
+    "source": "508a675f"
+  },
+  "a2-08-time-prepositions/support/11/explanation": {
+    "text": "A planned period: [[für]] + accusative.",
+    "source": "edd9b475"
+  },
+  "a2-08-time-prepositions/support/11/prompt": {
+    "text": "Complete: [[Ich fahre ___ drei Wochen nach Spanien.]] (a planned period)",
+    "source": "b8def11e"
+  },
+  "a2-08-time-prepositions/support/12/translation": {
+    "text": "The office hour is from 10 to 12 o’clock.",
+    "source": "08a6c9fb"
+  },
+  "a2-08-time-prepositions/support/13/explanation": {
+    "text": "[[ab Montag]]: starting from Monday.",
+    "source": "d4e29a80"
+  },
+  "a2-08-time-prepositions/support/13/prompt": {
+    "text": "Complete: [[___ Montag bin ich im Urlaub.]] (starting from)",
+    "source": "59abcf10"
+  },
+  "a2-08-time-prepositions/support/14/translation": {
+    "text": "The course runs from May to July.",
+    "source": "144adc02"
+  },
+  "word/die Volkshochschule/meaning": {
+    "text": "the adult education centre",
+    "source": "c26a725d"
+  },
+  "word/die Volkshochschule/exampleTranslation": {
+    "text": "I’m doing a course at the adult education centre.",
+    "source": "28292dc2"
+  },
+  "word/die Weiterbildung/meaning": {
+    "text": "the further training",
+    "source": "a663c06a"
+  },
+  "word/die Weiterbildung/exampleTranslation": {
+    "text": "The company pays for the further training.",
+    "source": "63e5c013"
+  },
+  "word/der Teilnehmer/meaning": {
+    "text": "the participant (male)",
+    "source": "eab12ed1"
+  },
+  "word/der Teilnehmer/exampleTranslation": {
+    "text": "The course has twelve participants.",
+    "source": "624ab0ef"
+  },
+  "word/die Teilnehmerin/meaning": {
+    "text": "the participant (female)",
+    "source": "bbaeb4a6"
+  },
+  "word/die Teilnehmerin/exampleTranslation": {
+    "text": "Every participant gets a book.",
+    "source": "ba0eb573"
+  },
+  "word/teilnehmen/meaning": {
+    "text": "to take part",
+    "source": "a6bee0cc"
+  },
+  "word/teilnehmen/exampleTranslation": {
+    "text": "I’d like to take part in the course.",
+    "source": "3f583913"
+  },
+  "word/anmelden/meaning": {
+    "text": "to register, to sign up",
+    "source": "e95ff400"
+  },
+  "word/anmelden/exampleTranslation": {
+    "text": "I’m signing my son up for the course.",
+    "source": "3570bfe2"
+  },
+  "word/abmelden/meaning": {
+    "text": "to cancel (a registration)",
+    "source": "71701773"
+  },
+  "word/abmelden/exampleTranslation": {
+    "text": "You have to cancel your child’s registration by Friday.",
+    "source": "4a43cdd3"
+  },
+  "word/das Semester/meaning": {
+    "text": "the semester",
+    "source": "df8c01aa"
+  },
+  "word/das Semester/exampleTranslation": {
+    "text": "The semester starts in October.",
+    "source": "4fe9c177"
+  },
+  "word/die Lektion/meaning": {
+    "text": "the lesson, the unit (in a book)",
+    "source": "cecf880d"
+  },
+  "word/die Lektion/exampleTranslation": {
+    "text": "Today we are learning unit five.",
+    "source": "817f3b64"
+  },
+  "word/das Thema/meaning": {
+    "text": "the topic",
+    "source": "50e91686"
+  },
+  "word/das Thema/exampleTranslation": {
+    "text": "Today’s topic is health.",
+    "source": "f9417d02"
+  },
+  "word/der Unterricht/meaning": {
+    "text": "the class, the teaching",
+    "source": "266bffe5"
+  },
+  "word/der Unterricht/exampleTranslation": {
+    "text": "The class starts at eight o’clock.",
+    "source": "50f8995f"
+  },
+  "word/unterrichten/meaning": {
+    "text": "to teach",
+    "source": "dc380033"
+  },
+  "word/unterrichten/exampleTranslation": {
+    "text": "Mrs Lang teaches German.",
+    "source": "86d80ded"
+  },
+  "word/die Note/meaning": {
+    "text": "the mark (at school)",
+    "source": "81e8a053"
+  },
+  "word/die Note/exampleTranslation": {
+    "text": "He got a good mark.",
+    "source": "bbba2995"
+  },
+  "word/bestehen/meaning": {
+    "text": "to pass (an exam)",
+    "source": "f8b63e50"
+  },
+  "word/bestehen/exampleTranslation": {
+    "text": "I have passed the exam.",
+    "source": "06cc09ee"
+  },
+  "word/durchfallen/meaning": {
+    "text": "to fail (an exam)",
+    "source": "99018ffc"
+  },
+  "word/durchfallen/exampleTranslation": {
+    "text": "Nobody failed.",
+    "source": "186a4b9c"
+  },
+  "word/das Zertifikat/meaning": {
+    "text": "the certificate",
+    "source": "cb21b5fa"
+  },
+  "word/das Zertifikat/exampleTranslation": {
+    "text": "After the course you get a certificate.",
+    "source": "30f9fd6b"
+  },
+  "word/der Kursleiter/meaning": {
+    "text": "the course teacher",
+    "source": "e0843bfa"
+  },
+  "word/der Kursleiter/exampleTranslation": {
+    "text": "The course teacher explains very well.",
+    "source": "6be9d3d8"
+  },
+  "word/der Anfänger/meaning": {
+    "text": "the beginner",
+    "source": "91a14026"
+  },
+  "word/der Anfänger/exampleTranslation": {
+    "text": "The course is for beginners.",
+    "source": "f63844c2"
+  },
+  "word/fortgeschritten/meaning": {
+    "text": "advanced",
+    "source": "202b7b54"
+  },
+  "word/fortgeschritten/exampleTranslation": {
+    "text": "She is already advanced.",
+    "source": "04fa8f73"
+  },
+  "word/regelmäßig/meaning": {
+    "text": "regularly",
+    "source": "1e30ba5a"
+  },
+  "word/regelmäßig/exampleTranslation": {
+    "text": "I study regularly every evening.",
+    "source": "48dd6a10"
+  },
+  "word/das Halbjahr/meaning": {
+    "text": "the half-year",
+    "source": "b6850390"
+  },
+  "word/das Halbjahr/exampleTranslation": {
+    "text": "The course lasts six months.",
+    "source": "73612d86"
+  },
+  "word/jährlich/meaning": {
+    "text": "yearly, every year",
+    "source": "f042adbc"
+  },
+  "word/jährlich/exampleTranslation": {
+    "text": "You pay the fee every year.",
+    "source": "61abeed3"
+  },
+  "word/monatlich/meaning": {
+    "text": "monthly, per month",
+    "source": "26640694"
+  },
+  "word/monatlich/exampleTranslation": {
+    "text": "The course costs 40 euros per month.",
+    "source": "03e4d5fd"
   }
 }

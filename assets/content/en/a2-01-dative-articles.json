@@ -1,10 +1,434 @@
 {
+  "a2-01-dative-articles/title": {
+    "text": "The dative: articles",
+    "source": "9c0a3cd3"
+  },
+  "a2-01-dative-articles/sections/0/title": {
+    "text": "What is the dative?",
+    "source": "aacfed5c"
+  },
+  "a2-01-dative-articles/sections/0/body": {
+    "text": "In the sentence [[Ich gebe dem Kind ein Buch.]] there are two objects: the book is the direct object (accusative), and the child is the one who receives it: the indirect object, in the [[Dativ]] (dative).\nWe ask for it with [[Wem?]] (to whom?): [[Wem gibst du das Buch? – Dem Kind.]]",
+    "source": "a12e50c1"
+  },
+  "a2-01-dative-articles/sections/1/title": {
+    "text": "Dative articles",
+    "source": "e96e1651"
+  },
+  "a2-01-dative-articles/sections/1/body": {
+    "text": "In the dative the article changes like this. In the plural we also add [[-n]] to the noun, unless it already ends in [[-n]] or [[-s]].",
+    "source": "2eac132c"
+  },
+  "a2-01-dative-articles/sections/1/phrases/0/translation": {
+    "text": "masculine",
+    "source": "b586ad36"
+  },
+  "a2-01-dative-articles/sections/1/phrases/1/translation": {
+    "text": "feminine",
+    "source": "bd53ecef"
+  },
+  "a2-01-dative-articles/sections/1/phrases/2/translation": {
+    "text": "neuter",
+    "source": "7feb8e1f"
+  },
+  "a2-01-dative-articles/sections/1/phrases/3/translation": {
+    "text": "plural + n",
+    "source": "e1974bf3"
+  },
+  "a2-01-dative-articles/sections/2/title": {
+    "text": "einem, einer, meinem",
+    "source": "a4533291"
+  },
+  "a2-01-dative-articles/sections/2/body": {
+    "text": "The indefinite article, its negative and the possessives all have the same endings: [[-em]] for masculine and neuter, [[-er]] for feminine and [[-en]] for plural.",
+    "source": "112a35ed"
+  },
+  "a2-01-dative-articles/sections/2/phrases/0/translation": {
+    "text": "indefinite",
+    "source": "95c3c418"
+  },
   "a2-01-dative-articles/sections/2/phrases/1/translation": {
     "text": "Negation",
     "source": "4a8c1c0f"
   },
+  "a2-01-dative-articles/sections/2/phrases/2/translation": {
+    "text": "possessive",
+    "source": "8a81af6e"
+  },
+  "a2-01-dative-articles/examples/0/translation": {
+    "text": "I’m giving Grandma a bunch of flowers.",
+    "source": "343a4884"
+  },
+  "a2-01-dative-articles/examples/1/translation": {
+    "text": "Grandpa is telling the children a story.",
+    "source": "b7ede3bc"
+  },
+  "a2-01-dative-articles/examples/2/translation": {
+    "text": "Whose bracelet is this? – My sister’s.",
+    "source": "24af895a"
+  },
+  "a2-01-dative-articles/examples/3/translation": {
+    "text": "We are giving the teacher a voucher.",
+    "source": "f16d191a"
+  },
+  "a2-01-dative-articles/examples/4/translation": {
+    "text": "I’m lending a friend my car.",
+    "source": "624a9f05"
+  },
+  "a2-01-dative-articles/exercises/0/explanation": {
+    "text": "[[der Mann]] is masculine, and he is the one who receives: dative → [[dem Mann]].",
+    "source": "89509a90"
+  },
+  "a2-01-dative-articles/exercises/0/translation": {
+    "text": "I’m giving the man the key.",
+    "source": "3cea3007"
+  },
+  "a2-01-dative-articles/exercises/1/explanation": {
+    "text": "The feminine in the dative: [[die → der]]: [[der Frau]].",
+    "source": "1ae2579c"
+  },
+  "a2-01-dative-articles/exercises/1/prompt": {
+    "text": "What is the article of [[die Frau]] in the dative?",
+    "source": "0e046c8a"
+  },
+  "a2-01-dative-articles/exercises/2/explanation": {
+    "text": "In the dative plural we add [[-n]] to the end of the noun: [[den Kindern]].",
+    "source": "cd195e0b"
+  },
+  "a2-01-dative-articles/exercises/2/translation": {
+    "text": "Grandpa is telling the children a story.",
+    "source": "b7ede3bc"
+  },
+  "a2-01-dative-articles/exercises/3/explanation": {
+    "text": "The mother receives the present: [[meiner Mutter]] (dative), and the necklace is [[eine Kette]] (accusative).",
+    "source": "c214e84c"
+  },
+  "a2-01-dative-articles/exercises/3/translation": {
+    "text": "I’m giving my mother a necklace.",
+    "source": "688e0f35"
+  },
+  "a2-01-dative-articles/exercises/4/explanation": {
+    "text": "[[der Freund]] is masculine, and in the dative: [[einem Freund]].",
+    "source": "58da99db"
+  },
+  "a2-01-dative-articles/exercises/4/prompt": {
+    "text": "Complete with an indefinite article: [[Ich leihe ___ Freund mein Rad.]]",
+    "source": "9710a4b0"
+  },
+  "a2-01-dative-articles/quiz/0/translation": {
+    "text": "We are giving the teacher a voucher.",
+    "source": "c824b728"
+  },
+  "a2-01-dative-articles/quiz/1/translation": {
+    "text": "The toy belongs to the child.",
+    "source": "d55071fc"
+  },
   "a2-01-dative-articles/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-01-dative-articles/quiz/3/translation": {
+    "text": "He is showing his grandpa the photos.",
+    "source": "15e1a6a8"
+  },
+  "a2-01-dative-articles/quiz/4/translation": {
+    "text": "Whose doll is this? – My daughter’s.",
+    "source": "04c41abc"
+  },
+  "a2-01-dative-articles/support/0/explanation": {
+    "text": "[[der Nachbar]] is masculine: [[dem Nachbarn]] (and [[Nachbar]] takes [[-n]]).",
+    "source": "f243283f"
+  },
+  "a2-01-dative-articles/support/0/translation": {
+    "text": "I’m helping the neighbour.",
+    "source": "6be076b6"
+  },
+  "a2-01-dative-articles/support/1/explanation": {
+    "text": "In the dative, the neuter is like the masculine: [[dem Baby]].",
+    "source": "c854fb35"
+  },
+  "a2-01-dative-articles/support/1/prompt": {
+    "text": "What is the article of [[das Baby]] in the dative?",
+    "source": "94c96032"
+  },
+  "a2-01-dative-articles/support/2/explanation": {
+    "text": "[[die Oma]] is feminine: [[der Oma]].",
+    "source": "e4129230"
+  },
+  "a2-01-dative-articles/support/2/translation": {
+    "text": "Please give Grandma the bunch of flowers!",
+    "source": "4c147856"
+  },
+  "a2-01-dative-articles/support/3/explanation": {
+    "text": "The masculine in the dative: [[dem Mann]].",
+    "source": "f5a22c7b"
+  },
+  "a2-01-dative-articles/support/3/prompt": {
+    "text": "Complete: [[Ich gebe ___ Mann das Geld.]] (der Mann)",
+    "source": "b5d7bdfd"
+  },
+  "a2-01-dative-articles/support/4/explanation": {
+    "text": "[[der Frau]] is dative (to whom?), and [[einen Tee]] is accusative (what?).",
+    "source": "782d3f2d"
+  },
+  "a2-01-dative-articles/support/4/translation": {
+    "text": "The waiter is bringing the woman a tea.",
+    "source": "192044ec"
+  },
+  "a2-01-dative-articles/support/5/explanation": {
+    "text": "[[die Studenten]] already ends in [[-n]], so we add nothing: [[den Studenten]].",
+    "source": "aa1a717e"
+  },
+  "a2-01-dative-articles/support/5/translation": {
+    "text": "The teacher is helping the students.",
+    "source": "42909649"
+  },
+  "a2-01-dative-articles/support/6/prompt": {
+    "text": "Which one is correct in the dative plural?",
+    "source": "c24c8dff"
+  },
+  "a2-01-dative-articles/support/7/explanation": {
+    "text": "The plural in the dative: [[den Großeltern]].",
+    "source": "7d953e3c"
+  },
+  "a2-01-dative-articles/support/7/translation": {
+    "text": "We are writing our grandparents a card.",
+    "source": "f9ea3331"
+  },
+  "a2-01-dative-articles/support/8/prompt": {
+    "text": "Write the dative plural of [[die Kinder]] (with the article)",
+    "source": "dda88f19"
+  },
+  "a2-01-dative-articles/support/9/explanation": {
+    "text": "After [[den]] in the plural: [[Kindern]].",
+    "source": "bbafb395"
+  },
+  "a2-01-dative-articles/support/9/translation": {
+    "text": "She is giving the children the tickets.",
+    "source": "04b0e52a"
+  },
+  "a2-01-dative-articles/support/10/explanation": {
+    "text": "[[die Freundin]] is feminine: [[meiner Freundin]].",
+    "source": "90373289"
+  },
+  "a2-01-dative-articles/support/10/translation": {
+    "text": "I’m buying my friend a perfume.",
+    "source": "e4b4060e"
+  },
+  "a2-01-dative-articles/support/11/explanation": {
+    "text": "[[der Kollege]] is masculine: [[einem Kollegen]].",
+    "source": "368ad855"
+  },
+  "a2-01-dative-articles/support/11/prompt": {
+    "text": "Which form is correct? [[Er leiht ___ Kollegen sein Auto.]]",
+    "source": "eb7afead"
+  },
+  "a2-01-dative-articles/support/12/explanation": {
+    "text": "The plural: [[unseren Eltern]].",
+    "source": "3d7764f2"
+  },
+  "a2-01-dative-articles/support/12/translation": {
+    "text": "We thank our parents for everything.",
+    "source": "3ba8ffa3"
+  },
+  "a2-01-dative-articles/support/13/explanation": {
+    "text": "[[von]] + dative, and [[der Bruder]] is masculine: [[meinem Bruder]].",
+    "source": "6164c78b"
+  },
+  "a2-01-dative-articles/support/13/prompt": {
+    "text": "Complete: [[Das Geschenk ist von ___ Bruder.]] (mein)",
+    "source": "2c8cc3d9"
+  },
+  "a2-01-dative-articles/support/14/explanation": {
+    "text": "[[ihrem Sohn]] is dative, and [[die Puppe]] is accusative.",
+    "source": "babcbe14"
+  },
+  "a2-01-dative-articles/support/14/translation": {
+    "text": "She is showing her son the doll.",
+    "source": "86603259"
+  },
+  "word/leihen/meaning": {
+    "text": "to lend",
+    "source": "1928bc45"
+  },
+  "word/leihen/exampleTranslation": {
+    "text": "I’m lending the neighbour my bicycle.",
+    "source": "97435775"
+  },
+  "word/zurückgeben/meaning": {
+    "text": "to give back, to return",
+    "source": "0cef65b3"
+  },
+  "word/zurückgeben/exampleTranslation": {
+    "text": "Tomorrow I’ll give the teacher the book back.",
+    "source": "5bfd6d32"
+  },
+  "word/der Ring/meaning": {
+    "text": "the ring",
+    "source": "99acd436"
+  },
+  "word/der Ring/exampleTranslation": {
+    "text": "He is giving his wife a ring.",
+    "source": "45d08af1"
+  },
+  "word/die Kette/meaning": {
+    "text": "the necklace, the chain",
+    "source": "97633ab0"
+  },
+  "word/die Kette/exampleTranslation": {
+    "text": "The necklace belongs to my mother.",
+    "source": "73333cdf"
+  },
+  "word/das Armband/meaning": {
+    "text": "the bracelet",
+    "source": "19ec4e2b"
+  },
+  "word/das Armband/exampleTranslation": {
+    "text": "The bracelet is made of silver.",
+    "source": "37c4dcfd"
+  },
+  "word/das Parfüm/meaning": {
+    "text": "the perfume",
+    "source": "4f5606f0"
+  },
+  "word/das Parfüm/exampleTranslation": {
+    "text": "I’m buying my sister a perfume.",
+    "source": "c828948f"
+  },
+  "word/der Gutschein/meaning": {
+    "text": "the voucher",
+    "source": "29741342"
+  },
+  "word/der Gutschein/exampleTranslation": {
+    "text": "We are giving the teacher a voucher.",
+    "source": "1958eaed"
+  },
+  "word/die Schokolade/meaning": {
+    "text": "the chocolate",
+    "source": "6e066d68"
+  },
+  "word/die Schokolade/exampleTranslation": {
+    "text": "The children like eating chocolate.",
+    "source": "514685c6"
+  },
+  "word/der Blumenstrauß/meaning": {
+    "text": "the bunch of flowers",
+    "source": "ae7acd47"
+  },
+  "word/der Blumenstrauß/exampleTranslation": {
+    "text": "The bunch of flowers is for Grandma.",
+    "source": "439fabd9"
+  },
+  "word/die Karte/meaning": {
+    "text": "the card",
+    "source": "6dbcc3e5"
+  },
+  "word/die Karte/exampleTranslation": {
+    "text": "I’m writing my colleague a card.",
+    "source": "d4895bd6"
+  },
+  "word/das Spielzeug/meaning": {
+    "text": "the toy",
+    "source": "aa69175d"
+  },
+  "word/das Spielzeug/exampleTranslation": {
+    "text": "The toy is under the bed.",
+    "source": "7da2cfaf"
+  },
+  "word/die Puppe/meaning": {
+    "text": "the doll",
+    "source": "d5b0a306"
+  },
+  "word/die Puppe/exampleTranslation": {
+    "text": "The girl is playing with the doll.",
+    "source": "a331db0b"
+  },
+  "word/der Schmuck/meaning": {
+    "text": "the jewellery",
+    "source": "acbcc276"
+  },
+  "word/der Schmuck/exampleTranslation": {
+    "text": "She doesn’t wear any jewellery.",
+    "source": "3ec35839"
+  },
+  "word/einpacken/meaning": {
+    "text": "to wrap (up)",
+    "source": "176ca06c"
+  },
+  "word/einpacken/exampleTranslation": {
+    "text": "Can you wrap the present for me?",
+    "source": "9d260d35"
+  },
+  "word/auspacken/meaning": {
+    "text": "to unwrap, to unpack",
+    "source": "94e3c54c"
+  },
+  "word/auspacken/exampleTranslation": {
+    "text": "The child unwraps the present straight away.",
+    "source": "5bcb726d"
+  },
+  "word/das Geschenkpapier/meaning": {
+    "text": "the wrapping paper",
+    "source": "dd6b5896"
+  },
+  "word/das Geschenkpapier/exampleTranslation": {
+    "text": "Do you still have some wrapping paper?",
+    "source": "179b556c"
+  },
+  "word/der Dank/meaning": {
+    "text": "the thanks",
+    "source": "e03dda8e"
+  },
+  "word/der Dank/exampleTranslation": {
+    "text": "Many thanks for the flowers!",
+    "source": "2e9cef39"
+  },
+  "word/die Freude/meaning": {
+    "text": "the joy",
+    "source": "0255200b"
+  },
+  "word/die Freude/exampleTranslation": {
+    "text": "The present makes Grandma very happy.",
+    "source": "b48f252c"
+  },
+  "word/das Andenken/meaning": {
+    "text": "the souvenir, the memento",
+    "source": "b5f168e5"
+  },
+  "word/das Andenken/exampleTranslation": {
+    "text": "The picture is a souvenir of the trip.",
+    "source": "b479051e"
+  },
+  "word/die Oma/meaning": {
+    "text": "the grandma",
+    "source": "3f0d6cbd"
+  },
+  "word/die Oma/exampleTranslation": {
+    "text": "On Sunday we are visiting Grandma.",
+    "source": "4334baed"
+  },
+  "word/der Opa/meaning": {
+    "text": "the grandpa",
+    "source": "c0001d3a"
+  },
+  "word/der Opa/exampleTranslation": {
+    "text": "Grandpa is telling the children a story.",
+    "source": "b7ede3bc"
+  },
+  "word/die Schleife/meaning": {
+    "text": "the bow, the ribbon",
+    "source": "6addf026"
+  },
+  "word/die Schleife/exampleTranslation": {
+    "text": "There is a red bow on the parcel.",
+    "source": "2f936fb0"
+  },
+  "word/wem/meaning": {
+    "text": "(to) whom (dative)",
+    "source": "093e3e7a"
+  },
+  "word/wem/exampleTranslation": {
+    "text": "Who are you giving the flowers to?",
+    "source": "47153170"
   }
 }
