@@ -1,0 +1,141 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 32 من B1: الأحلام وأسلوب الحياة.
+const b1WishesWords = <Word>[
+  Word.noun(
+    _das,
+    'Vermögen',
+    'Vermögen',
+    'ثروة',
+    'Mit einer App hat er ein Vermögen verdient.',
+    'كسب ثروة من تطبيق.',
+  ),
+  Word.noun(
+    _die,
+    'Weltreise',
+    'Weltreisen',
+    'رحلة حول العالم',
+    'Nach dem Studium machen sie eine Weltreise.',
+    'يقومان برحلة حول العالم بعد الدراسة.',
+  ),
+  Word.noun(
+    _der,
+    'Lottogewinn',
+    'Lottogewinne',
+    'ربح في اليانصيب',
+    'Von einem Lottogewinn träumen viele.',
+    'يحلم كثيرون بربح في اليانصيب.',
+  ),
+  Word.noun(
+    _der,
+    'Luxus',
+    null,
+    'ترف',
+    'Ein eigenes Zimmer war für uns Luxus.',
+    'كانت الغرفة الخاصّة ترفاً بالنسبة إلينا.',
+  ),
+  Word(
+    'luxuriös',
+    'فخم',
+    'Das Hotel war sehr luxuriös.',
+    'كان الفندق فخماً جدّاً.',
+  ),
+  Word.noun(
+    _die,
+    'Villa',
+    'Villen',
+    'فيلّا',
+    'Die Villa hat zehn Zimmer und einen Pool.',
+    'في الفيلّا عشر غرف ومسبح.',
+  ),
+  Word.noun(
+    _der,
+    'Reichtum',
+    'Reichtümer',
+    'غنى',
+    'Reichtum macht nicht immer glücklich.',
+    'الغنى لا يُسعد دائماً.',
+  ),
+  Word.noun(
+    _die,
+    'Armut',
+    null,
+    'فقر',
+    'Viele Familien leben in Armut.',
+    'تعيش عائلات كثيرة في فقر.',
+  ),
+  Word(
+    'sorgenfrei',
+    'بلا هموم',
+    'Als Kinder waren wir sorgenfrei.',
+    'كنّا بلا هموم ونحن أطفال.',
+  ),
+  Word.noun(
+    _die,
+    'Freiheit',
+    'Freiheiten',
+    'حرّية',
+    'Für sie ist Freiheit das Wichtigste.',
+    'الحرّية أهمّ شيء بالنسبة إليها.',
+  ),
+  Word(
+    'wünschte',
+    'أتمنّى لو (مع ich)',
+    'Ich wünschte, du wärst hier.',
+    'أتمنّى لو كنت هنا.',
+  ),
+  Word.noun(
+    _die,
+    'Fantasie',
+    'Fantasien',
+    'خيال',
+    'Kinder haben viel Fantasie.',
+    'للأطفال خيال واسع.',
+  ),
+  Word.noun(
+    _der,
+    'Traumberuf',
+    'Traumberufe',
+    'مهنة الأحلام',
+    'Pilotin ist ihr Traumberuf.',
+    'قيادة الطائرات مهنة أحلامها.',
+  ),
+  Word.noun(
+    _das,
+    'Traumhaus',
+    'Traumhäuser',
+    'بيت الأحلام',
+    'Unser Traumhaus steht am Waldrand.',
+    'بيت أحلامنا على طرف الغابة.',
+  ),
+  Word(
+    'berühmt werden',
+    'يصبح مشهوراً',
+    'Schon als Kind wollte er berühmt werden.',
+    'أراد أن يصبح مشهوراً منذ طفولته.',
+  ),
+  Word.noun(
+    _das,
+    'Paradies',
+    'Paradiese',
+    'جنّة',
+    'Diese Insel ist ein Paradies.',
+    'هذه الجزيرة جنّة.',
+  ),
+  Word(
+    'faulenzen',
+    'يتكاسل (يرتاح بلا عمل)',
+    'Am Sonntag will ich nur faulenzen.',
+    'لا أريد يوم الأحد إلّا أن أرتاح بلا عمل.',
+  ),
+  Word(
+    'sich leisten',
+    'يقدر على ثمن شيء',
+    'Ein neues Auto können wir uns nicht leisten.',
+    'لا نقدر على ثمن سيّارة جديدة.',
+  ),
+];

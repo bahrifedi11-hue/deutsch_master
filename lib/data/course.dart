@@ -117,6 +117,8 @@ import 'lessons/a2_customs.dart';
 import 'lessons/a2_future.dart';
 import 'lessons/b1_adjective_endings.dart';
 import 'lessons/b1_adjectives_prep.dart';
+import 'lessons/b1_advice.dart';
+import 'lessons/b1_assumptions.dart';
 import 'lessons/b1_consequence.dart';
 import 'lessons/b1_da_wo_compounds.dart';
 import 'lessons/b1_genitive.dart';
@@ -136,6 +138,7 @@ import 'lessons/b1_past_irregular.dart';
 import 'lessons/b1_past_mixed.dart';
 import 'lessons/b1_past_perfect.dart';
 import 'lessons/b1_past_regular.dart';
+import 'lessons/b1_past_subjunctive.dart';
 import 'lessons/b1_purpose.dart';
 import 'lessons/b1_relative_dative.dart';
 import 'lessons/b1_relative_genitive.dart';
@@ -144,8 +147,10 @@ import 'lessons/b1_relative_wo_was.dart';
 import 'lessons/b1_state_passive.dart';
 import 'lessons/b1_time_clauses.dart';
 import 'lessons/b1_two_part_connectors.dart';
+import 'lessons/b1_unreal_conditions.dart';
 import 'lessons/b1_verbs_prep_acc.dart';
 import 'lessons/b1_verbs_prep_dat.dart';
+import 'lessons/b1_wishes.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -370,6 +375,11 @@ abstract final class Course {
         b1RelativeGenitive,
         b1RelativeWoWas,
         b1Participles,
+        b1Wishes,
+        b1UnrealConditions,
+        b1PastSubjunctive,
+        b1Advice,
+        b1Assumptions,
       ],
     ),
     LevelDefinition(

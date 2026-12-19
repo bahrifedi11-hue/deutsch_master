@@ -1,0 +1,141 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 35 من B1: الضغط النفسي والاستشارة.
+const b1AdviceWords = <Word>[
+  Word.noun(
+    _die,
+    'Erschöpfung',
+    null,
+    'إرهاق',
+    'Vor Erschöpfung schlief er im Bus ein.',
+    'نام في الحافلة من شدّة الإرهاق.',
+  ),
+  Word(
+    'erschöpft',
+    'مُرهَق',
+    'Nach der Nachtarbeit war sie völlig erschöpft.',
+    'كانت مرهقة تماماً بعد العمل الليلي.',
+  ),
+  Word.noun(
+    _der,
+    'Berater',
+    'Berater',
+    'مستشار',
+    'Der Berater hat gute Tipps gegeben.',
+    'أعطى المستشار نصائح جيّدة.',
+  ),
+  Word.noun(
+    _die,
+    'Beraterin',
+    'Beraterinnen',
+    'مستشارة',
+    'Ich habe morgen einen Termin bei der Beraterin.',
+    'عندي غداً موعد مع المستشارة.',
+  ),
+  Word.noun(
+    _die,
+    'Auszeit',
+    'Auszeiten',
+    'فترة راحة طويلة',
+    'Nach zehn Jahren im Job nahm er eine Auszeit.',
+    'أخذ فترة راحة بعد عشر سنوات من العمل.',
+  ),
+  Word.noun(
+    _die,
+    'Empfehlung',
+    'Empfehlungen',
+    'توصية',
+    'Auf Empfehlung einer Freundin ging ich zum Yoga.',
+    'ذهبت إلى اليوغا بتوصية من صديقة.',
+  ),
+  Word(
+    'überfordert',
+    'مُحمَّل فوق طاقته',
+    'Mit zwei Jobs war er überfordert.',
+    'كان العمل في وظيفتين فوق طاقته.',
+  ),
+  Word.noun(
+    _die,
+    'Überforderung',
+    null,
+    'تحميل فوق الطاقة',
+    'Überforderung macht auf Dauer krank.',
+    'التحميل فوق الطاقة يُمرض على المدى الطويل.',
+  ),
+  Word.noun(
+    _der,
+    'Druck',
+    null,
+    'ضغط',
+    'Vor den Prüfungen ist der Druck groß.',
+    'الضغط كبير قبل الامتحانات.',
+  ),
+  Word.noun(
+    _die,
+    'Beratungsstelle',
+    'Beratungsstellen',
+    'مركز استشارة',
+    'Die Beratungsstelle hilft kostenlos.',
+    'يساعد مركز الاستشارة مجّاناً.',
+  ),
+  Word.noun(
+    _der,
+    'Vorschlag',
+    'Vorschläge',
+    'اقتراح',
+    'Dein Vorschlag gefällt mir.',
+    'يعجبني اقتراحك.',
+  ),
+  Word(
+    'vorschlagen',
+    'يقترح',
+    'Sie schlägt einen Spaziergang vor.',
+    'تقترح نزهة.',
+  ),
+  Word(
+    'abwägen',
+    'يوازن (بين أمرين)',
+    'Man muss die Vorteile und Nachteile abwägen.',
+    'يجب الموازنة بين المزايا والعيوب.',
+  ),
+  Word.noun(
+    _die,
+    'Alternative',
+    'Alternativen',
+    'بديل',
+    'Gibt es eine Alternative zu dem Medikament?',
+    'هل يوجد بديل لهذا الدواء؟',
+  ),
+  Word(
+    'sich entspannen',
+    'يسترخي',
+    'Bei Musik kann ich mich gut entspannen.',
+    'أستطيع الاسترخاء جيّداً مع الموسيقى.',
+  ),
+  Word.noun(
+    _die,
+    'Entspannung',
+    null,
+    'استرخاء',
+    'Zur Entspannung geht sie schwimmen.',
+    'تذهب للسباحة من أجل الاسترخاء.',
+  ),
+  Word.noun(
+    _das,
+    'Burnout',
+    null,
+    'احتراق نفسي (من العمل)',
+    'Nach dem Burnout arbeitet er nur halbtags.',
+    'يعمل نصف دوام فقط بعد الاحتراق النفسي.',
+  ),
+  Word(
+    'sich erholen',
+    'يستعيد عافيته',
+    'Im Urlaub habe ich mich gut erholt.',
+    'استعدت نشاطي جيّداً في العطلة.',
+  ),
+];
