@@ -2,5 +2,465 @@
   "a1-25-work/title": {
     "text": "Le travail et les métiers",
     "source": "71391c5b"
+  },
+  "a1-25-work/sections/0/title": {
+    "text": "Le métier sans article",
+    "source": "bc168159"
+  },
+  "a1-25-work/sections/0/body": {
+    "text": "Avec [[sein]], on dit le métier sans article, comme en français : [[Ich bin Ingenieurin.]] [[Er ist Koch.]]\nPour demander : [[Was sind Sie von Beruf?]] ou [[Was machst du beruflich?]]",
+    "source": "5fba4f63"
+  },
+  "a1-25-work/sections/1/title": {
+    "text": "Le féminin avec -in",
+    "source": "d31ec718"
+  },
+  "a1-25-work/sections/1/body": {
+    "text": "On ajoute [[-in]] au féminin, et le pluriel est [[-innen]] :\n[[der Verkäufer → die Verkäuferin]] · [[der Ingenieur → die Ingenieurin]]\nParfois, il y a aussi un Umlaut : [[der Koch → die Köchin]] · [[der Arzt → die Ärztin]]",
+    "source": "60139b7a"
+  },
+  "a1-25-work/sections/2/title": {
+    "text": "als : comme",
+    "source": "8be471cd"
+  },
+  "a1-25-work/sections/2/body": {
+    "text": "Avec [[arbeiten]], on utilise [[als]] + le métier sans article : [[Ich arbeite als Fahrer.]] [[Sie arbeitet als Krankenpflegerin.]]",
+    "source": "fd676745"
+  },
+  "a1-25-work/sections/3/title": {
+    "text": "Où et quand ?",
+    "source": "cbfcf4f2"
+  },
+  "a1-25-work/sections/3/body": {
+    "text": "Des expressions toutes faites pour dire où et quand tu travailles :",
+    "source": "72b1e714"
+  },
+  "a1-25-work/sections/3/phrases/0/translation": {
+    "text": "Je travaille dans une entreprise.",
+    "source": "8992d127"
+  },
+  "a1-25-work/sections/3/phrases/1/translation": {
+    "text": "Je travaille dans un bureau.",
+    "source": "0260c30b"
+  },
+  "a1-25-work/sections/3/phrases/2/translation": {
+    "text": "Je travaille de huit heures à quatre heures.",
+    "source": "3d513c6b"
+  },
+  "a1-25-work/sections/3/phrases/3/translation": {
+    "text": "Je travaille à temps partiel.",
+    "source": "c608e6ec"
+  },
+  "a1-25-work/sections/3/phrases/4/translation": {
+    "text": "Je suis au chômage.",
+    "source": "7bf671e2"
+  },
+  "a1-25-work/examples/0/translation": {
+    "text": "Quel est votre métier ? – Je suis mécanicien.",
+    "source": "57084e1d"
+  },
+  "a1-25-work/examples/1/translation": {
+    "text": "Ma sœur est vendeuse.",
+    "source": "c6ec0c80"
+  },
+  "a1-25-work/examples/2/translation": {
+    "text": "Il travaille comme cuisinier dans un restaurant.",
+    "source": "92e94814"
+  },
+  "a1-25-work/examples/3/translation": {
+    "text": "Je fais une formation de coiffeur.",
+    "source": "72c2eb9d"
+  },
+  "a1-25-work/examples/4/translation": {
+    "text": "Elle travaille à temps plein, de neuf heures à cinq heures.",
+    "source": "f23ad2f4"
+  },
+  "a1-25-work/examples/5/translation": {
+    "text": "Combien gagnes-tu ?",
+    "source": "baa89ba3"
+  },
+  "a1-25-work/exercises/0/explanation": {
+    "text": "Avec [[sein]], le métier n’a pas d’article : [[Ich bin Ingenieur.]]",
+    "source": "33a65400"
+  },
+  "a1-25-work/exercises/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-25-work/exercises/1/explanation": {
+    "text": "[[der Koch → die Köchin]], avec un Umlaut.",
+    "source": "ee90bec4"
+  },
+  "a1-25-work/exercises/1/translation": {
+    "text": "Elle est cuisinière.",
+    "source": "a20a62d1"
+  },
+  "a1-25-work/exercises/2/explanation": {
+    "text": "[[arbeiten als]] + le métier.",
+    "source": "06ef64f6"
+  },
+  "a1-25-work/exercises/2/translation": {
+    "text": "Mon frère travaille comme mécanicien.",
+    "source": "484e66d8"
+  },
+  "a1-25-work/exercises/3/explanation": {
+    "text": "La question toute faite : [[Was sind Sie von Beruf?]]",
+    "source": "7a79c44b"
+  },
+  "a1-25-work/exercises/3/prompt": {
+    "text": "Comment demandes-tu poliment à quelqu’un quel est son métier ?",
+    "source": "a76993b5"
+  },
+  "a1-25-work/exercises/4/explanation": {
+    "text": "[[von … bis …]] = de … à …",
+    "source": "6f45ebbe"
+  },
+  "a1-25-work/exercises/4/translation": {
+    "text": "Je travaille de huit heures à quatre heures.",
+    "source": "3d513c6b"
+  },
+  "a1-25-work/quiz/0/translation": {
+    "text": "Monsieur Weber est chauffeur.",
+    "source": "36375ecb"
+  },
+  "a1-25-work/quiz/1/translation": {
+    "text": "Madame Lind est vendeuse.",
+    "source": "d5b2f01e"
+  },
+  "a1-25-work/quiz/2/prompt": {
+    "text": "Quel est le féminin de [[der Koch]] ?",
+    "source": "d4a6bd02"
+  },
+  "a1-25-work/quiz/3/translation": {
+    "text": "Je travaille comme infirmier à l’hôpital.",
+    "source": "ea368e9a"
+  },
+  "a1-25-work/quiz/4/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "a1-25-work/quiz/4/answer": {
+    "text": "Je travaille à temps partiel dans une entreprise.",
+    "source": "35b304e1"
+  },
+  "a1-25-work/quiz/4/distractors/0": {
+    "text": "Je travaille à temps plein dans un bureau.",
+    "source": "2d00dc32"
+  },
+  "a1-25-work/quiz/4/distractors/1": {
+    "text": "Je cherche du travail dans une entreprise.",
+    "source": "a1432835"
+  },
+  "a1-25-work/support/0/explanation": {
+    "text": "Après [[ist]], le métier n’a pas d’article.",
+    "source": "779407dd"
+  },
+  "a1-25-work/support/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-25-work/support/1/explanation": {
+    "text": "[[Was bist du von Beruf?]] avec [[sein]].",
+    "source": "f547dbef"
+  },
+  "a1-25-work/support/1/translation": {
+    "text": "Quel est ton métier ?",
+    "source": "fb473da4"
+  },
+  "a1-25-work/support/2/explanation": {
+    "text": "D’abord [[Was]], puis [[sind]], puis [[Sie]].",
+    "source": "d86351bb"
+  },
+  "a1-25-work/support/2/translation": {
+    "text": "Quel est votre métier ? (politesse)",
+    "source": "3c1f4981"
+  },
+  "a1-25-work/support/3/explanation": {
+    "text": "Sans article : [[Er ist Mechaniker.]]",
+    "source": "9b0cabc5"
+  },
+  "a1-25-work/support/3/prompt": {
+    "text": "Complète : [[Er ist ___.]] (mécanicien)",
+    "source": "7e266481"
+  },
+  "a1-25-work/support/4/explanation": {
+    "text": "[[-los]] = sans : [[arbeitslos]] = sans travail.",
+    "source": "b5e9a572"
+  },
+  "a1-25-work/support/4/prompt": {
+    "text": "Que veut dire [[arbeitslos]] ?",
+    "source": "83903795"
+  },
+  "a1-25-work/support/4/answer": {
+    "text": "au chômage",
+    "source": "e0804fe7"
+  },
+  "a1-25-work/support/4/distractors/0": {
+    "text": "qui travaille beaucoup",
+    "source": "1ba51faa"
+  },
+  "a1-25-work/support/4/distractors/1": {
+    "text": "en vacances",
+    "source": "d7c63f6c"
+  },
+  "a1-25-work/support/5/translation": {
+    "text": "La directrice s’appelle madame Brandt.",
+    "source": "ad12222e"
+  },
+  "a1-25-work/support/6/explanation": {
+    "text": "[[-in]] → [[-innen]] au pluriel.",
+    "source": "96ad9024"
+  },
+  "a1-25-work/support/6/prompt": {
+    "text": "Quel est le pluriel de [[die Ingenieurin]] ?",
+    "source": "a7cfdcc1"
+  },
+  "a1-25-work/support/7/explanation": {
+    "text": "On ajoute [[-in]] : [[Krankenpflegerin]].",
+    "source": "fc4d8575"
+  },
+  "a1-25-work/support/7/prompt": {
+    "text": "Écris le féminin de [[Krankenpfleger]]",
+    "source": "1030bfd2"
+  },
+  "a1-25-work/support/8/explanation": {
+    "text": "Une seule femme : [[Ingenieurin]].",
+    "source": "76982ffb"
+  },
+  "a1-25-work/support/8/translation": {
+    "text": "Ma tante est ingénieure.",
+    "source": "00733d3e"
+  },
+  "a1-25-work/support/9/explanation": {
+    "text": "On enlève [[-in]] : [[der Verkäufer]].",
+    "source": "9a736565"
+  },
+  "a1-25-work/support/9/prompt": {
+    "text": "Quel est le masculin de [[die Verkäuferin]] ?",
+    "source": "1d7f784b"
+  },
+  "a1-25-work/support/10/explanation": {
+    "text": "Pour l’employeur : [[bei einer Firma]].",
+    "source": "fccac365"
+  },
+  "a1-25-work/support/10/translation": {
+    "text": "Elle travaille dans une entreprise à Brême.",
+    "source": "85a63b2c"
+  },
+  "a1-25-work/support/11/explanation": {
+    "text": "[[als]] + le métier sans article.",
+    "source": "bde5a96a"
+  },
+  "a1-25-work/support/11/translation": {
+    "text": "Il travaille comme coiffeur.",
+    "source": "5d24a15d"
+  },
+  "a1-25-work/support/12/explanation": {
+    "text": "[[Vollzeit]] = à temps plein.",
+    "source": "ba64ba14"
+  },
+  "a1-25-work/support/12/prompt": {
+    "text": "Tu travailles 40 heures par semaine. Que dis-tu ?",
+    "source": "2e50e512"
+  },
+  "a1-25-work/support/13/explanation": {
+    "text": "[[arbeiten als]] + le métier.",
+    "source": "06ef64f6"
+  },
+  "a1-25-work/support/13/prompt": {
+    "text": "Complète : [[Ich arbeite ___ Koch.]] (comme)",
+    "source": "2952710c"
+  },
+  "a1-25-work/support/14/explanation": {
+    "text": "[[von … bis …]] = de … à …",
+    "source": "6f45ebbe"
+  },
+  "a1-25-work/support/14/translation": {
+    "text": "Nous travaillons de neuf heures à cinq heures.",
+    "source": "d45d8322"
+  },
+  "word/der Beruf/meaning": {
+    "text": "le métier",
+    "source": "eb61fd03"
+  },
+  "word/der Beruf/exampleTranslation": {
+    "text": "Quel est votre métier ?",
+    "source": "fb473da4"
+  },
+  "word/die Arbeit/meaning": {
+    "text": "le travail",
+    "source": "27573809"
+  },
+  "word/die Arbeit/exampleTranslation": {
+    "text": "Le travail commence à huit heures.",
+    "source": "910c54e5"
+  },
+  "word/die Firma/meaning": {
+    "text": "l’entreprise",
+    "source": "6b26f8bd"
+  },
+  "word/die Firma/exampleTranslation": {
+    "text": "L’entreprise est à Hambourg.",
+    "source": "fc3a8d2d"
+  },
+  "word/das Büro/meaning": {
+    "text": "le bureau",
+    "source": "9ae7a68d"
+  },
+  "word/das Büro/exampleTranslation": {
+    "text": "Mon bureau est au troisième étage.",
+    "source": "8bac4688"
+  },
+  "word/der Chef/meaning": {
+    "text": "le chef, le patron",
+    "source": "e818c4e6"
+  },
+  "word/der Chef/exampleTranslation": {
+    "text": "Le chef n’est pas là aujourd’hui.",
+    "source": "6f015627"
+  },
+  "word/die Chefin/meaning": {
+    "text": "la cheffe, la patronne",
+    "source": "55296749"
+  },
+  "word/die Chefin/exampleTranslation": {
+    "text": "Ma cheffe est très gentille.",
+    "source": "ed79de95"
+  },
+  "word/der Ingenieur/meaning": {
+    "text": "l’ingénieur (homme)",
+    "source": "00be0cec"
+  },
+  "word/der Ingenieur/exampleTranslation": {
+    "text": "Il est ingénieur dans une entreprise automobile.",
+    "source": "144b57c1"
+  },
+  "word/die Ingenieurin/meaning": {
+    "text": "l’ingénieure (femme)",
+    "source": "492b272f"
+  },
+  "word/die Ingenieurin/exampleTranslation": {
+    "text": "Ma tante est ingénieure.",
+    "source": "00733d3e"
+  },
+  "word/der Krankenpfleger/meaning": {
+    "text": "l’infirmier",
+    "source": "544a521e"
+  },
+  "word/der Krankenpfleger/exampleTranslation": {
+    "text": "L’infirmier travaille la nuit.",
+    "source": "5344368d"
+  },
+  "word/die Krankenpflegerin/meaning": {
+    "text": "l’infirmière",
+    "source": "70796181"
+  },
+  "word/die Krankenpflegerin/exampleTranslation": {
+    "text": "Elle travaille comme infirmière.",
+    "source": "2721d339"
+  },
+  "word/der Verkäufer/meaning": {
+    "text": "le vendeur",
+    "source": "1345abf5"
+  },
+  "word/der Verkäufer/exampleTranslation": {
+    "text": "Le vendeur m’aide.",
+    "source": "77864f18"
+  },
+  "word/die Verkäuferin/meaning": {
+    "text": "la vendeuse",
+    "source": "c6801b5a"
+  },
+  "word/die Verkäuferin/exampleTranslation": {
+    "text": "La vendeuse est jeune.",
+    "source": "479219ac"
+  },
+  "word/der Koch/meaning": {
+    "text": "le cuisinier",
+    "source": "22120d11"
+  },
+  "word/der Koch/exampleTranslation": {
+    "text": "Le cuisinier vient d’Italie.",
+    "source": "6ffd4f99"
+  },
+  "word/die Köchin/meaning": {
+    "text": "la cuisinière",
+    "source": "dc8bfa66"
+  },
+  "word/die Köchin/exampleTranslation": {
+    "text": "Ma mère est une bonne cuisinière.",
+    "source": "a7183c61"
+  },
+  "word/der Fahrer/meaning": {
+    "text": "le chauffeur",
+    "source": "04470738"
+  },
+  "word/der Fahrer/exampleTranslation": {
+    "text": "Le chauffeur attend devant l’hôtel.",
+    "source": "e19b60cc"
+  },
+  "word/der Friseur/meaning": {
+    "text": "le coiffeur",
+    "source": "91cc3d33"
+  },
+  "word/der Friseur/exampleTranslation": {
+    "text": "Aujourd’hui, je vais chez le coiffeur.",
+    "source": "889cec50"
+  },
+  "word/der Mechaniker/meaning": {
+    "text": "le mécanicien",
+    "source": "154fbf26"
+  },
+  "word/der Mechaniker/exampleTranslation": {
+    "text": "Le mécanicien répare la voiture.",
+    "source": "3c4f9f9b"
+  },
+  "word/die Ausbildung/meaning": {
+    "text": "la formation professionnelle",
+    "source": "64425e04"
+  },
+  "word/die Ausbildung/exampleTranslation": {
+    "text": "Il fait une formation de cuisinier.",
+    "source": "876e58b3"
+  },
+  "word/arbeitslos/meaning": {
+    "text": "au chômage",
+    "source": "e0804fe7"
+  },
+  "word/arbeitslos/exampleTranslation": {
+    "text": "Mon voisin est au chômage depuis mai.",
+    "source": "518a27fa"
+  },
+  "word/verdienen/meaning": {
+    "text": "gagner (de l’argent)",
+    "source": "782815a7"
+  },
+  "word/verdienen/exampleTranslation": {
+    "text": "Elle gagne bien sa vie.",
+    "source": "cb04f2be"
+  },
+  "word/Vollzeit/meaning": {
+    "text": "à temps plein",
+    "source": "259003c8"
+  },
+  "word/Vollzeit/exampleTranslation": {
+    "text": "Je travaille à temps plein.",
+    "source": "c0a276c3"
+  },
+  "word/Teilzeit/meaning": {
+    "text": "à temps partiel",
+    "source": "ec502121"
+  },
+  "word/Teilzeit/exampleTranslation": {
+    "text": "Ma femme travaille à temps partiel.",
+    "source": "1d6d82a9"
+  },
+  "word/als/meaning": {
+    "text": "comme, en tant que",
+    "source": "e31cbd57"
+  },
+  "word/als/exampleTranslation": {
+    "text": "Je travaille comme chauffeur.",
+    "source": "ba21c2c2"
   }
 }
