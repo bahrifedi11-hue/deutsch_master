@@ -1,0 +1,630 @@
+{
+  "a0-08-pronouns/title": {
+    "text": "Personal pronouns",
+    "source": "c8ec78aa"
+  },
+  "a0-08-pronouns/sections/0/title": {
+    "text": "Singular",
+    "source": "457015b3"
+  },
+  "a0-08-pronouns/sections/0/body": {
+    "text": "Pronouns take the place of nouns. Note that [[ich]] is written with a small letter, except at the start of a sentence.",
+    "source": "e657749a"
+  },
+  "a0-08-pronouns/sections/0/phrases/0/translation": {
+    "text": "I",
+    "source": "3155506a"
+  },
+  "a0-08-pronouns/sections/0/phrases/0/hint": {
+    "text": "ish",
+    "source": "084ace09"
+  },
+  "a0-08-pronouns/sections/0/phrases/1/translation": {
+    "text": "you (informal, one person)",
+    "source": "e6de6634"
+  },
+  "a0-08-pronouns/sections/0/phrases/1/hint": {
+    "text": "doo",
+    "source": "3a6c72c1"
+  },
+  "a0-08-pronouns/sections/0/phrases/2/translation": {
+    "text": "he",
+    "source": "a5840e48"
+  },
+  "a0-08-pronouns/sections/0/phrases/2/hint": {
+    "text": "air",
+    "source": "0b4ad2c2"
+  },
+  "a0-08-pronouns/sections/0/phrases/3/translation": {
+    "text": "she",
+    "source": "a784116e"
+  },
+  "a0-08-pronouns/sections/0/phrases/3/hint": {
+    "text": "zee",
+    "source": "e0e6b8b8"
+  },
+  "a0-08-pronouns/sections/0/phrases/4/translation": {
+    "text": "it (for neuter nouns)",
+    "source": "b3e87adb"
+  },
+  "a0-08-pronouns/sections/0/phrases/4/hint": {
+    "text": "ess",
+    "source": "c4f1994b"
+  },
+  "a0-08-pronouns/sections/1/title": {
+    "text": "Plural and the formal “you”",
+    "source": "6f14108c"
+  },
+  "a0-08-pronouns/sections/1/body": {
+    "text": "[[wir]] means “we”, whether you are two people or more.\nWatch out: [[sie]] with a small letter can mean “she” or “they”, while [[Sie]] with a capital letter is the formal “you”, for one person or several.",
+    "source": "972a7a34"
+  },
+  "a0-08-pronouns/sections/1/phrases/0/translation": {
+    "text": "we",
+    "source": "0854ccf6"
+  },
+  "a0-08-pronouns/sections/1/phrases/0/hint": {
+    "text": "veer",
+    "source": "47c43ccf"
+  },
+  "a0-08-pronouns/sections/1/phrases/1/translation": {
+    "text": "you (informal, several people)",
+    "source": "f0936b5f"
+  },
+  "a0-08-pronouns/sections/1/phrases/1/hint": {
+    "text": "eer",
+    "source": "0b4ad2c2"
+  },
+  "a0-08-pronouns/sections/1/phrases/2/translation": {
+    "text": "they",
+    "source": "12321faf"
+  },
+  "a0-08-pronouns/sections/1/phrases/2/hint": {
+    "text": "zee",
+    "source": "e0e6b8b8"
+  },
+  "a0-08-pronouns/sections/1/phrases/3/translation": {
+    "text": "you (formal)",
+    "source": "b04f098b"
+  },
+  "a0-08-pronouns/sections/1/phrases/3/hint": {
+    "text": "zee",
+    "source": "e0e6b8b8"
+  },
+  "a0-08-pronouns/sections/2/title": {
+    "text": "The pronoun changes the verb ending",
+    "source": "b81e7d06"
+  },
+  "a0-08-pronouns/sections/2/body": {
+    "text": "As you saw in the lesson on introductions, the verb ending changes with each pronoun. Here is the verb [[wohnen]] (to live) with all the pronouns:",
+    "source": "14dcb416"
+  },
+  "a0-08-pronouns/sections/2/phrases/0/translation": {
+    "text": "I live · you live",
+    "source": "d1a27a53"
+  },
+  "a0-08-pronouns/sections/2/phrases/1/translation": {
+    "text": "he / she / it lives",
+    "source": "90596f1b"
+  },
+  "a0-08-pronouns/sections/2/phrases/2/translation": {
+    "text": "we live · you live (plural)",
+    "source": "88f0ace7"
+  },
+  "a0-08-pronouns/sections/2/phrases/3/translation": {
+    "text": "they live / you live (formal)",
+    "source": "37112b83"
+  },
+  "a0-08-pronouns/examples/0/translation": {
+    "text": "I live in Hamburg.",
+    "source": "578377c0"
+  },
+  "a0-08-pronouns/examples/1/translation": {
+    "text": "You are from Syria.",
+    "source": "e4193b67"
+  },
+  "a0-08-pronouns/examples/2/translation": {
+    "text": "His name is Yusuf.",
+    "source": "8344c1de"
+  },
+  "a0-08-pronouns/examples/3/translation": {
+    "text": "Her name is Mona.",
+    "source": "3ae8ab81"
+  },
+  "a0-08-pronouns/examples/4/translation": {
+    "text": "We are learning German.",
+    "source": "37ef153f"
+  },
+  "a0-08-pronouns/examples/5/translation": {
+    "text": "You live in Cologne.",
+    "source": "bb9089da"
+  },
+  "a0-08-pronouns/examples/6/translation": {
+    "text": "They are from Morocco.",
+    "source": "75413af3"
+  },
+  "a0-08-pronouns/examples/7/translation": {
+    "text": "Where are you from, Mr Weber?",
+    "source": "8fe4b8dd"
+  },
+  "a0-08-pronouns/exercises/0/explanation": {
+    "text": "[[wir]] = we. [[ihr]] = you (plural), and [[sie]] (with a small letter and a plural verb) = they.",
+    "source": "8b1f69f9"
+  },
+  "a0-08-pronouns/exercises/0/prompt": {
+    "text": "What does this pronoun mean?",
+    "source": "ae7cbbf0"
+  },
+  "a0-08-pronouns/exercises/0/answer": {
+    "text": "we",
+    "source": "0854ccf6"
+  },
+  "a0-08-pronouns/exercises/0/distractors/0": {
+    "text": "you (plural)",
+    "source": "ddd9771f"
+  },
+  "a0-08-pronouns/exercises/0/distractors/1": {
+    "text": "they",
+    "source": "a284098f"
+  },
+  "a0-08-pronouns/exercises/1/explanation": {
+    "text": "Ahmed is a man, so we use [[er]] (he). [[sie]] = she, and [[es]] is for neuter nouns such as [[das Kind]].",
+    "source": "38596e27"
+  },
+  "a0-08-pronouns/exercises/1/prompt": {
+    "text": "You are talking about your friend Ahmed. Which pronoun do you use?",
+    "source": "82922eb5"
+  },
+  "a0-08-pronouns/exercises/2/explanation": {
+    "text": "The verb [[lernen]] ends in [[-en]], and that is the ending for [[wir]]. With [[ich]] it is [[lerne]], and with [[du]] it is [[lernst]].",
+    "source": "b8f18dd0"
+  },
+  "a0-08-pronouns/exercises/2/translation": {
+    "text": "We are learning German.",
+    "source": "37ef153f"
+  },
+  "a0-08-pronouns/exercises/3/explanation": {
+    "text": "[[Sie]] here = she, and the verb [[heißt]] with the ending [[-t]] shows the singular. The order: the pronoun, then the verb, then the name.",
+    "source": "6c32f589"
+  },
+  "a0-08-pronouns/exercises/3/translation": {
+    "text": "Her name is Mona.",
+    "source": "3ae8ab81"
+  },
+  "a0-08-pronouns/exercises/4/explanation": {
+    "text": "He = [[er]], and the verb with it ends in [[-t]]: [[er kommt]]. Here it has a capital letter because it starts the sentence.",
+    "source": "0d72a067"
+  },
+  "a0-08-pronouns/exercises/4/prompt": {
+    "text": "Write the right pronoun: [[___ kommt aus Jordanien.]] (He is from Jordan)",
+    "source": "30fb1af2"
+  },
+  "a0-08-pronouns/quiz/0/prompt": {
+    "text": "What does this pronoun mean?",
+    "source": "ae7cbbf0"
+  },
+  "a0-08-pronouns/quiz/0/answer": {
+    "text": "you (plural)",
+    "source": "ddd9771f"
+  },
+  "a0-08-pronouns/quiz/0/distractors/0": {
+    "text": "we",
+    "source": "0854ccf6"
+  },
+  "a0-08-pronouns/quiz/0/distractors/1": {
+    "text": "he",
+    "source": "a5840e48"
+  },
+  "a0-08-pronouns/quiz/1/prompt": {
+    "text": "You are speaking politely to your boss at work. Which pronoun do you use?",
+    "source": "2acbba8b"
+  },
+  "a0-08-pronouns/quiz/2/translation": {
+    "text": "You live in Berlin.",
+    "source": "6864f968"
+  },
+  "a0-08-pronouns/quiz/3/translation": {
+    "text": "He lives in Vienna.",
+    "source": "be44dff8"
+  },
+  "a0-08-pronouns/quiz/4/translation": {
+    "text": "We are from Tunisia.",
+    "source": "8c6de0f6"
+  },
+  "a0-08-pronouns/support/0/explanation": {
+    "text": "[[ich]] = I. It is written with a small letter, except at the start of a sentence.",
+    "source": "cd063ca1"
+  },
+  "a0-08-pronouns/support/0/prompt": {
+    "text": "What does this pronoun mean?",
+    "source": "ae7cbbf0"
+  },
+  "a0-08-pronouns/support/0/answer": {
+    "text": "I",
+    "source": "3155506a"
+  },
+  "a0-08-pronouns/support/0/distractors/0": {
+    "text": "you",
+    "source": "26553f19"
+  },
+  "a0-08-pronouns/support/0/distractors/1": {
+    "text": "he",
+    "source": "a5840e48"
+  },
+  "a0-08-pronouns/support/1/explanation": {
+    "text": "For one female person we use [[sie]] (she): [[Salma ist nett. Sie wohnt in Bonn.]]",
+    "source": "8fd15442"
+  },
+  "a0-08-pronouns/support/1/prompt": {
+    "text": "You are talking about your friend Salma. Which pronoun do you use?",
+    "source": "cf3ecc86"
+  },
+  "a0-08-pronouns/support/2/explanation": {
+    "text": "[[das Kind]] is a neuter noun ([[das]]), and the neuter pronoun is [[es]]: [[Das Kind spielt. Es ist klein.]]",
+    "source": "0a80b6f2"
+  },
+  "a0-08-pronouns/support/2/prompt": {
+    "text": "Which pronoun do we use instead of [[das Kind]]?",
+    "source": "263d2302"
+  },
+  "a0-08-pronouns/support/3/explanation": {
+    "text": "The verb form [[bist]] only goes with [[du]] (you).",
+    "source": "636bcb43"
+  },
+  "a0-08-pronouns/support/3/translation": {
+    "text": "You are my friend.",
+    "source": "730a3614"
+  },
+  "a0-08-pronouns/support/4/explanation": {
+    "text": "[[mein Bruder]] is masculine, so we replace it with [[er]] (he).",
+    "source": "4c43a574"
+  },
+  "a0-08-pronouns/support/4/translation": {
+    "text": "My brother is a teacher. He works in Bonn.",
+    "source": "34c0f150"
+  },
+  "a0-08-pronouns/support/5/explanation": {
+    "text": "To speak informally to more than one person we use [[ihr]] (you, plural).",
+    "source": "482ed0fc"
+  },
+  "a0-08-pronouns/support/5/prompt": {
+    "text": "You are talking to two friends at once. Which pronoun do you use?",
+    "source": "8a02344d"
+  },
+  "a0-08-pronouns/support/6/explanation": {
+    "text": "[[Sie]] with a capital letter = you (formal). [[sie]] with a small letter = she or they.",
+    "source": "cd7678f6"
+  },
+  "a0-08-pronouns/support/6/prompt": {
+    "text": "What is the difference between [[sie]] and [[Sie]]?",
+    "source": "7cd67e46"
+  },
+  "a0-08-pronouns/support/6/answer": {
+    "text": "[[Sie]] with a capital letter is the formal “you”",
+    "source": "e2d1e0f7"
+  },
+  "a0-08-pronouns/support/6/distractors/0": {
+    "text": "There is no difference",
+    "source": "48679d68"
+  },
+  "a0-08-pronouns/support/6/distractors/1": {
+    "text": "[[sie]] with a small letter is the formal “you”",
+    "source": "31b8667e"
+  },
+  "a0-08-pronouns/support/7/explanation": {
+    "text": "With [[Frau]] or [[Herr]] we use the formal [[Sie]], and the verb ends in [[-en]]: [[kommen Sie]].",
+    "source": "5a768f38"
+  },
+  "a0-08-pronouns/support/7/translation": {
+    "text": "Mrs Müller, where are you from?",
+    "source": "aa8bcfd5"
+  },
+  "a0-08-pronouns/support/8/explanation": {
+    "text": "Two people we are talking about = they = [[sie]], written [[Sie]] at the start of the sentence. The verb [[wohnen]] has the plural ending [[-en]].",
+    "source": "dd6f5166"
+  },
+  "a0-08-pronouns/support/8/translation": {
+    "text": "Lisa and Tom? They live in Hamburg.",
+    "source": "81a9a497"
+  },
+  "a0-08-pronouns/support/9/explanation": {
+    "text": "[[wir]] = we, and the verb [[sind]] comes from [[sein]].",
+    "source": "67dacc92"
+  },
+  "a0-08-pronouns/support/9/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "a0-08-pronouns/support/9/answer": {
+    "text": "We are friends.",
+    "source": "09da74ea"
+  },
+  "a0-08-pronouns/support/9/distractors/0": {
+    "text": "You are friends.",
+    "source": "492c52e3"
+  },
+  "a0-08-pronouns/support/9/distractors/1": {
+    "text": "They are friends.",
+    "source": "06a65773"
+  },
+  "a0-08-pronouns/support/10/explanation": {
+    "text": "With [[er]], [[sie]] (she) and [[es]] the verb ends in [[-t]]: [[sie lernt]].",
+    "source": "89b903e7"
+  },
+  "a0-08-pronouns/support/10/translation": {
+    "text": "She is learning German.",
+    "source": "86800b56"
+  },
+  "a0-08-pronouns/support/11/explanation": {
+    "text": "With [[ihr]] the verb also ends in [[-t]]: [[ihr wohnt]], just like [[er wohnt]].",
+    "source": "77965a53"
+  },
+  "a0-08-pronouns/support/11/translation": {
+    "text": "You live in Berlin. (plural)",
+    "source": "298b7ed0"
+  },
+  "a0-08-pronouns/support/12/explanation": {
+    "text": "With [[ich]] the verb ends in [[-e]]: [[ich trinke]].",
+    "source": "908c7fd1"
+  },
+  "a0-08-pronouns/support/12/translation": {
+    "text": "I drink tea.",
+    "source": "ef4680d7"
+  },
+  "a0-08-pronouns/support/13/explanation": {
+    "text": "With [[du]] the verb ends in [[-st]]: [[du spielst]].",
+    "source": "4e7b8074"
+  },
+  "a0-08-pronouns/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a0-08-pronouns/support/14/explanation": {
+    "text": "The pronoun [[Ihr]], then the verb [[lernt]] (with the ending [[-t]]), then [[Deutsch]].",
+    "source": "ffa5bc95"
+  },
+  "a0-08-pronouns/support/14/translation": {
+    "text": "You are learning German. (plural)",
+    "source": "9792a46f"
+  },
+  "word/ich/meaning": {
+    "text": "I",
+    "source": "3155506a"
+  },
+  "word/ich/exampleTranslation": {
+    "text": "I am Leila.",
+    "source": "e9d0c6a7"
+  },
+  "word/du/meaning": {
+    "text": "you (informal)",
+    "source": "4df577bc"
+  },
+  "word/du/exampleTranslation": {
+    "text": "You are nice.",
+    "source": "3592ec40"
+  },
+  "word/er/meaning": {
+    "text": "he",
+    "source": "a5840e48"
+  },
+  "word/er/exampleTranslation": {
+    "text": "He is my teacher.",
+    "source": "49c71bf7"
+  },
+  "word/sie/meaning": {
+    "text": "she / they",
+    "source": "de32edd7"
+  },
+  "word/sie/exampleTranslation": {
+    "text": "She lives in Bonn.",
+    "source": "567f9eeb"
+  },
+  "word/es/meaning": {
+    "text": "it (neuter)",
+    "source": "f3fa0245"
+  },
+  "word/es/exampleTranslation": {
+    "text": "The child is small. He is two.",
+    "source": "03344eb0"
+  },
+  "word/wir/meaning": {
+    "text": "we",
+    "source": "0854ccf6"
+  },
+  "word/wir/exampleTranslation": {
+    "text": "We learn together.",
+    "source": "56500b7c"
+  },
+  "word/ihr/meaning": {
+    "text": "you (plural)",
+    "source": "ddd9771f"
+  },
+  "word/ihr/exampleTranslation": {
+    "text": "You are my friends.",
+    "source": "89454851"
+  },
+  "word/Sie/meaning": {
+    "text": "you (formal)",
+    "source": "10629541"
+  },
+  "word/Sie/exampleTranslation": {
+    "text": "Where are you from?",
+    "source": "87b7b50e"
+  },
+  "word/lernen/meaning": {
+    "text": "to learn",
+    "source": "2d178c52"
+  },
+  "word/lernen/exampleTranslation": {
+    "text": "We are learning German.",
+    "source": "374fbc84"
+  },
+  "word/machen/meaning": {
+    "text": "to do, to make",
+    "source": "43234db6"
+  },
+  "word/machen/exampleTranslation": {
+    "text": "What are you doing?",
+    "source": "09619416"
+  },
+  "word/spielen/meaning": {
+    "text": "to play",
+    "source": "7217eccc"
+  },
+  "word/spielen/exampleTranslation": {
+    "text": "The children are playing in the garden.",
+    "source": "89bc312e"
+  },
+  "word/trinken/meaning": {
+    "text": "to drink",
+    "source": "af193689"
+  },
+  "word/trinken/exampleTranslation": {
+    "text": "I drink coffee.",
+    "source": "f24af9f6"
+  },
+  "word/essen/meaning": {
+    "text": "to eat",
+    "source": "243c379e"
+  },
+  "word/essen/exampleTranslation": {
+    "text": "We eat rice.",
+    "source": "18dacf6c"
+  },
+  "word/arbeiten/meaning": {
+    "text": "to work",
+    "source": "b6010d46"
+  },
+  "word/arbeiten/exampleTranslation": {
+    "text": "He works in a bank.",
+    "source": "e7f171d7"
+  },
+  "word/schreiben/meaning": {
+    "text": "to write",
+    "source": "0ec7a018"
+  },
+  "word/schreiben/exampleTranslation": {
+    "text": "She is writing a letter.",
+    "source": "cf93d6a7"
+  },
+  "word/lesen/meaning": {
+    "text": "to read",
+    "source": "bd5b0303"
+  },
+  "word/lesen/exampleTranslation": {
+    "text": "I am reading a book.",
+    "source": "fa74fe5d"
+  },
+  "word/hören/meaning": {
+    "text": "to hear, to listen to",
+    "source": "2e17383a"
+  },
+  "word/hören/exampleTranslation": {
+    "text": "Are you listening to music?",
+    "source": "9c9e371f"
+  },
+  "word/gehen/meaning": {
+    "text": "to go, to walk",
+    "source": "9b1a3f7f"
+  },
+  "word/gehen/exampleTranslation": {
+    "text": "I am going home.",
+    "source": "a0e4a385"
+  },
+  "word/kochen/meaning": {
+    "text": "to cook",
+    "source": "0c6dcd25"
+  },
+  "word/kochen/exampleTranslation": {
+    "text": "My father is cooking today.",
+    "source": "06a15fb7"
+  },
+  "word/schlafen/meaning": {
+    "text": "to sleep",
+    "source": "7f55fe02"
+  },
+  "word/schlafen/exampleTranslation": {
+    "text": "I sleep eight hours.",
+    "source": "82061458"
+  },
+  "word/fragen/meaning": {
+    "text": "to ask",
+    "source": "7bb0e95f"
+  },
+  "word/fragen/exampleTranslation": {
+    "text": "May I ask something?",
+    "source": "4e684a79"
+  },
+  "word/antworten/meaning": {
+    "text": "to answer",
+    "source": "121f3c95"
+  },
+  "word/antworten/exampleTranslation": {
+    "text": "Please answer!",
+    "source": "40f4ebad"
+  },
+  "word/verstehen/meaning": {
+    "text": "to understand",
+    "source": "b4daecbe"
+  },
+  "word/verstehen/exampleTranslation": {
+    "text": "I don’t understand that.",
+    "source": "cfbfecff"
+  },
+  "word/kaufen/meaning": {
+    "text": "to buy",
+    "source": "c36e26e4"
+  },
+  "word/kaufen/exampleTranslation": {
+    "text": "We are buying bread.",
+    "source": "191a4dde"
+  },
+  "word/fahren/meaning": {
+    "text": "to travel, to drive",
+    "source": "79803bc6"
+  },
+  "word/fahren/exampleTranslation": {
+    "text": "I am going to Berlin.",
+    "source": "3e16f30f"
+  },
+  "word/singen/meaning": {
+    "text": "to sing",
+    "source": "b2ae4762"
+  },
+  "word/singen/exampleTranslation": {
+    "text": "She sings beautifully.",
+    "source": "b718cd23"
+  },
+  "word/die Leute/meaning": {
+    "text": "the people",
+    "source": "17516a42"
+  },
+  "word/die Leute/exampleTranslation": {
+    "text": "The people here are nice.",
+    "source": "c98c605a"
+  },
+  "word/der Lehrer/meaning": {
+    "text": "the teacher (male)",
+    "source": "d2dd2a3d"
+  },
+  "word/der Lehrer/exampleTranslation": {
+    "text": "The teacher is explaining the rule.",
+    "source": "a2994667"
+  },
+  "word/die Lehrerin/meaning": {
+    "text": "the teacher (female)",
+    "source": "8df242e2"
+  },
+  "word/die Lehrerin/exampleTranslation": {
+    "text": "The teacher is friendly.",
+    "source": "b510d1b5"
+  },
+  "word/der Mensch/meaning": {
+    "text": "the human being",
+    "source": "9482e1de"
+  },
+  "word/der Mensch/exampleTranslation": {
+    "text": "Every person is different.",
+    "source": "a8dd491a"
+  }
+}

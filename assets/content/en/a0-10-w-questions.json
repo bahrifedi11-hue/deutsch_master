@@ -1,0 +1,638 @@
+{
+  "a0-10-w-questions/title": {
+    "text": "Simple questions",
+    "source": "4e25155f"
+  },
+  "a0-10-w-questions/sections/0/title": {
+    "text": "Question words",
+    "source": "7176d70e"
+  },
+  "a0-10-w-questions/sections/0/body": {
+    "text": "Most German question words start with [[W]], so these questions are called [[W-Fragen]]. Careful: [[W]] is pronounced v, and [[wer]] means “who”, not “where”.",
+    "source": "e1cccc7b"
+  },
+  "a0-10-w-questions/sections/0/phrases/0/translation": {
+    "text": "who?",
+    "source": "0c419b96"
+  },
+  "a0-10-w-questions/sections/0/phrases/0/hint": {
+    "text": "vair",
+    "source": "47c43ccf"
+  },
+  "a0-10-w-questions/sections/0/phrases/1/translation": {
+    "text": "what?",
+    "source": "a8a413cf"
+  },
+  "a0-10-w-questions/sections/0/phrases/1/hint": {
+    "text": "vahs",
+    "source": "e388e8ff"
+  },
+  "a0-10-w-questions/sections/0/phrases/2/translation": {
+    "text": "where?",
+    "source": "543d03e9"
+  },
+  "a0-10-w-questions/sections/0/phrases/2/hint": {
+    "text": "voh",
+    "source": "cf763cfa"
+  },
+  "a0-10-w-questions/sections/0/phrases/3/translation": {
+    "text": "from where?",
+    "source": "83a84f74"
+  },
+  "a0-10-w-questions/sections/0/phrases/3/hint": {
+    "text": "voh-HAIR",
+    "source": "f1369816"
+  },
+  "a0-10-w-questions/sections/0/phrases/4/translation": {
+    "text": "when?",
+    "source": "e433079a"
+  },
+  "a0-10-w-questions/sections/0/phrases/4/hint": {
+    "text": "vahn",
+    "source": "008ce83d"
+  },
+  "a0-10-w-questions/sections/0/phrases/5/translation": {
+    "text": "how?",
+    "source": "8118fe6d"
+  },
+  "a0-10-w-questions/sections/0/phrases/5/hint": {
+    "text": "vee",
+    "source": "cd7639d4"
+  },
+  "a0-10-w-questions/sections/0/phrases/6/translation": {
+    "text": "how much? (price and quantity)",
+    "source": "b3f4365f"
+  },
+  "a0-10-w-questions/sections/0/phrases/6/hint": {
+    "text": "vee feel",
+    "source": "412815bc"
+  },
+  "a0-10-w-questions/sections/1/title": {
+    "text": "Word order in a question",
+    "source": "c1bbfa9d"
+  },
+  "a0-10-w-questions/sections/1/body": {
+    "text": "The order is fixed: first the question word, then the verb, then the subject:\n[[Wo wohnst du?]] = where + live + you?\nThe verb always comes second.",
+    "source": "5069be34"
+  },
+  "a0-10-w-questions/sections/1/phrases/0/translation": {
+    "text": "Where do you live?",
+    "source": "206e120d"
+  },
+  "a0-10-w-questions/sections/1/phrases/1/translation": {
+    "text": "What are you doing?",
+    "source": "09619416"
+  },
+  "a0-10-w-questions/sections/1/phrases/2/translation": {
+    "text": "When does the train arrive?",
+    "source": "38e1df53"
+  },
+  "a0-10-w-questions/sections/2/title": {
+    "text": "Questions you need every day",
+    "source": "dfe026eb"
+  },
+  "a0-10-w-questions/sections/2/body": {
+    "text": "These are ready-made questions for daily life. Remember to say [[bitte]] (please) to be polite.",
+    "source": "548bf15b"
+  },
+  "a0-10-w-questions/sections/2/phrases/0/translation": {
+    "text": "How much is this?",
+    "source": "b89879ff"
+  },
+  "a0-10-w-questions/sections/2/phrases/1/translation": {
+    "text": "What time is it?",
+    "source": "8740e150"
+  },
+  "a0-10-w-questions/sections/2/phrases/2/translation": {
+    "text": "Who is that?",
+    "source": "15793ab4"
+  },
+  "a0-10-w-questions/sections/2/phrases/3/translation": {
+    "text": "What is that?",
+    "source": "ab3a7c66"
+  },
+  "a0-10-w-questions/examples/0/translation": {
+    "text": "Who is that? – That is Mr Klein.",
+    "source": "3bf1913d"
+  },
+  "a0-10-w-questions/examples/1/translation": {
+    "text": "What is that? – That is a book.",
+    "source": "678c0b9d"
+  },
+  "a0-10-w-questions/examples/2/translation": {
+    "text": "Where is the station?",
+    "source": "a9ff201c"
+  },
+  "a0-10-w-questions/examples/3/translation": {
+    "text": "Where is Ali from?",
+    "source": "c2117073"
+  },
+  "a0-10-w-questions/examples/4/translation": {
+    "text": "When does the course start?",
+    "source": "d8a0590c"
+  },
+  "a0-10-w-questions/examples/5/translation": {
+    "text": "What is your sister’s name?",
+    "source": "b86a73fc"
+  },
+  "a0-10-w-questions/examples/6/translation": {
+    "text": "How much is the coffee?",
+    "source": "5bdd637f"
+  },
+  "a0-10-w-questions/examples/7/translation": {
+    "text": "What are you learning? – I’m learning German.",
+    "source": "461a2358"
+  },
+  "a0-10-w-questions/exercises/0/explanation": {
+    "text": "[[Wann?]] = when? It asks about time. [[Wo?]] = where? and [[Wie?]] = how?",
+    "source": "82033083"
+  },
+  "a0-10-w-questions/exercises/0/prompt": {
+    "text": "What does this question word mean?",
+    "source": "755c1bb4"
+  },
+  "a0-10-w-questions/exercises/0/answer": {
+    "text": "when?",
+    "source": "e433079a"
+  },
+  "a0-10-w-questions/exercises/0/distractors/0": {
+    "text": "where?",
+    "source": "543d03e9"
+  },
+  "a0-10-w-questions/exercises/0/distractors/1": {
+    "text": "how?",
+    "source": "8118fe6d"
+  },
+  "a0-10-w-questions/exercises/1/explanation": {
+    "text": "To ask about a place we use [[Wo]]: [[Wo ist der Bahnhof?]] [[Wer]] means “who”, and [[Wann]] means “when”.",
+    "source": "319cc5a9"
+  },
+  "a0-10-w-questions/exercises/1/prompt": {
+    "text": "You want to know where the station is. Which word do you start with?",
+    "source": "53ff36eb"
+  },
+  "a0-10-w-questions/exercises/2/explanation": {
+    "text": "To ask about a price or a quantity we use [[Wie viel]]: [[Wie viel kostet das?]] It is written as two words.",
+    "source": "e1952be1"
+  },
+  "a0-10-w-questions/exercises/2/translation": {
+    "text": "How much is this?",
+    "source": "b89879ff"
+  },
+  "a0-10-w-questions/exercises/3/explanation": {
+    "text": "In a [[W]] question: first the question word, then the verb, then the subject: [[Wo]] + [[wohnst]] + [[du]].",
+    "source": "0180d4a2"
+  },
+  "a0-10-w-questions/exercises/3/translation": {
+    "text": "Where do you live?",
+    "source": "206e120d"
+  },
+  "a0-10-w-questions/exercises/4/explanation": {
+    "text": "To ask about a person we use [[Wer]] (who). To ask about a thing we use [[Was]] (what).",
+    "source": "64aaf7b2"
+  },
+  "a0-10-w-questions/exercises/4/prompt": {
+    "text": "Write the question word: [[___ ist das? – Das ist mein Bruder.]] (Who is that?)",
+    "source": "9a851ab2"
+  },
+  "a0-10-w-questions/quiz/0/prompt": {
+    "text": "What does this question word mean?",
+    "source": "755c1bb4"
+  },
+  "a0-10-w-questions/quiz/0/answer": {
+    "text": "who?",
+    "source": "0c419b96"
+  },
+  "a0-10-w-questions/quiz/0/distractors/0": {
+    "text": "where?",
+    "source": "543d03e9"
+  },
+  "a0-10-w-questions/quiz/0/distractors/1": {
+    "text": "what?",
+    "source": "6364659a"
+  },
+  "a0-10-w-questions/quiz/1/translation": {
+    "text": "Where are you from? – From Morocco.",
+    "source": "4ca4e3ad"
+  },
+  "a0-10-w-questions/quiz/2/translation": {
+    "text": "What is that? – That is a pen.",
+    "source": "8566e4e4"
+  },
+  "a0-10-w-questions/quiz/3/prompt": {
+    "text": "Which question has the correct word order?",
+    "source": "b93f9f1f"
+  },
+  "a0-10-w-questions/quiz/4/translation": {
+    "text": "What is your mother’s name?",
+    "source": "6610bb88"
+  },
+  "a0-10-w-questions/support/0/explanation": {
+    "text": "[[Warum?]] = why? We often answer with [[weil]] (because).",
+    "source": "835c2501"
+  },
+  "a0-10-w-questions/support/0/prompt": {
+    "text": "What does this question word mean?",
+    "source": "755c1bb4"
+  },
+  "a0-10-w-questions/support/0/answer": {
+    "text": "why?",
+    "source": "7290f7b3"
+  },
+  "a0-10-w-questions/support/0/distractors/0": {
+    "text": "when?",
+    "source": "e433079a"
+  },
+  "a0-10-w-questions/support/0/distractors/1": {
+    "text": "how much?",
+    "source": "bb1f4a0a"
+  },
+  "a0-10-w-questions/support/1/explanation": {
+    "text": "There are three question words for places: [[Wo?]] = where? [[Woher?]] = from where? [[Wohin?]] = where to?",
+    "source": "f5ca963a"
+  },
+  "a0-10-w-questions/support/1/prompt": {
+    "text": "What does this question word mean?",
+    "source": "755c1bb4"
+  },
+  "a0-10-w-questions/support/1/answer": {
+    "text": "where to?",
+    "source": "f08c6fe3"
+  },
+  "a0-10-w-questions/support/1/distractors/0": {
+    "text": "from where?",
+    "source": "83a84f74"
+  },
+  "a0-10-w-questions/support/1/distractors/1": {
+    "text": "where?",
+    "source": "543d03e9"
+  },
+  "a0-10-w-questions/support/2/explanation": {
+    "text": "We ask for a name with [[Wie]]: [[Wie heißt du?]] (literally: how are you called?), not with [[Was]].",
+    "source": "cd5448ec"
+  },
+  "a0-10-w-questions/support/2/translation": {
+    "text": "What is your name? – My name is Sami.",
+    "source": "67b4cf5e"
+  },
+  "a0-10-w-questions/support/3/explanation": {
+    "text": "[[Was]] = what, for asking about a thing or an action.",
+    "source": "88721df8"
+  },
+  "a0-10-w-questions/support/3/translation": {
+    "text": "What are you doing? – I’m learning.",
+    "source": "18e3de58"
+  },
+  "a0-10-w-questions/support/4/explanation": {
+    "text": "The answer [[Nach Hause]] (home) shows a direction, so we ask with [[Wohin]].",
+    "source": "c0c2670b"
+  },
+  "a0-10-w-questions/support/4/translation": {
+    "text": "Where are you going? – Home.",
+    "source": "2c7dbf17"
+  },
+  "a0-10-w-questions/support/5/explanation": {
+    "text": "The answer is a time ([[Am Montag]]), so we ask with [[Wann]] (when).",
+    "source": "1e671ca6"
+  },
+  "a0-10-w-questions/support/5/translation": {
+    "text": "When is the course? – On Monday.",
+    "source": "8b67050e"
+  },
+  "a0-10-w-questions/support/6/explanation": {
+    "text": "In a [[W]] question the verb comes straight after the question word: [[Wo wohnt …?]]",
+    "source": "75dc66dc"
+  },
+  "a0-10-w-questions/support/6/prompt": {
+    "text": "Which question has the correct word order?",
+    "source": "b93f9f1f"
+  },
+  "a0-10-w-questions/support/7/explanation": {
+    "text": "The order: the question word [[Was]], then the verb [[trinkst]], then the subject [[du]].",
+    "source": "9fcbcdc6"
+  },
+  "a0-10-w-questions/support/7/prompt": {
+    "text": "Which question has the correct word order?",
+    "source": "b93f9f1f"
+  },
+  "a0-10-w-questions/support/8/explanation": {
+    "text": "[[Woher]], then the verb [[kommt]], then the subject [[dein Lehrer]].",
+    "source": "a0dfe201"
+  },
+  "a0-10-w-questions/support/8/translation": {
+    "text": "Where is your teacher from?",
+    "source": "b8c3f52e"
+  },
+  "a0-10-w-questions/support/9/explanation": {
+    "text": "[[Wann]], then the verb [[beginnt]], then the subject [[der Film]].",
+    "source": "ca018b88"
+  },
+  "a0-10-w-questions/support/9/translation": {
+    "text": "When does the film start?",
+    "source": "8a2ce935"
+  },
+  "a0-10-w-questions/support/10/explanation": {
+    "text": "[[Wie alt]] counts as one question word, then comes the verb [[ist]], then the subject.",
+    "source": "8fa0d33d"
+  },
+  "a0-10-w-questions/support/10/translation": {
+    "text": "How old is your sister?",
+    "source": "c154dd89"
+  },
+  "a0-10-w-questions/support/11/explanation": {
+    "text": "For a price we say [[Wie viel kostet …?]] (how much does … cost?).",
+    "source": "c88a6a67"
+  },
+  "a0-10-w-questions/support/11/prompt": {
+    "text": "How do you ask for the price of something?",
+    "source": "6177e2f4"
+  },
+  "a0-10-w-questions/support/12/explanation": {
+    "text": "[[Wie spät ist es?]] is a fixed question about the time (literally: how late is it?).",
+    "source": "f53742ca"
+  },
+  "a0-10-w-questions/support/12/prompt": {
+    "text": "What does this question mean?",
+    "source": "3fa24ea1"
+  },
+  "a0-10-w-questions/support/12/answer": {
+    "text": "What time is it?",
+    "source": "8740e150"
+  },
+  "a0-10-w-questions/support/12/distractors/0": {
+    "text": "When are you coming?",
+    "source": "f3ce7df2"
+  },
+  "a0-10-w-questions/support/12/distractors/1": {
+    "text": "How old are you?",
+    "source": "f6ff7b5e"
+  },
+  "a0-10-w-questions/support/13/explanation": {
+    "text": "[[Was ist das?]] is for things, and [[Wer ist das?]] is for people.",
+    "source": "ea738f68"
+  },
+  "a0-10-w-questions/support/13/prompt": {
+    "text": "What does this question mean?",
+    "source": "3fa24ea1"
+  },
+  "a0-10-w-questions/support/13/answer": {
+    "text": "What is that?",
+    "source": "ab3a7c66"
+  },
+  "a0-10-w-questions/support/13/distractors/0": {
+    "text": "Who is that?",
+    "source": "bba6e4b9"
+  },
+  "a0-10-w-questions/support/13/distractors/1": {
+    "text": "Where is that?",
+    "source": "6a9d2248"
+  },
+  "a0-10-w-questions/support/14/explanation": {
+    "text": "To ask about a place we use [[wo]]. After a comma it has a small letter.",
+    "source": "b158c9e4"
+  },
+  "a0-10-w-questions/support/14/translation": {
+    "text": "Excuse me, where is the toilet?",
+    "source": "d0ed0126"
+  },
+  "word/wer/meaning": {
+    "text": "who",
+    "source": "63ca4b47"
+  },
+  "word/wer/exampleTranslation": {
+    "text": "Who is that?",
+    "source": "bba6e4b9"
+  },
+  "word/was/meaning": {
+    "text": "what",
+    "source": "45ead485"
+  },
+  "word/was/exampleTranslation": {
+    "text": "What is that?",
+    "source": "ab3a7c66"
+  },
+  "word/wo/meaning": {
+    "text": "where",
+    "source": "28b27a1c"
+  },
+  "word/wo/exampleTranslation": {
+    "text": "Where is the toilet?",
+    "source": "75ac9f51"
+  },
+  "word/wohin/meaning": {
+    "text": "where to",
+    "source": "ae11d6c2"
+  },
+  "word/wohin/exampleTranslation": {
+    "text": "Where are you going?",
+    "source": "087ce360"
+  },
+  "word/wann/meaning": {
+    "text": "when",
+    "source": "6393dba3"
+  },
+  "word/wann/exampleTranslation": {
+    "text": "When are you coming?",
+    "source": "f3ce7df2"
+  },
+  "word/wie/meaning": {
+    "text": "how",
+    "source": "72861ff8"
+  },
+  "word/wie/exampleTranslation": {
+    "text": "How are you?",
+    "source": "c88233f6"
+  },
+  "word/warum/meaning": {
+    "text": "why",
+    "source": "9d979812"
+  },
+  "word/warum/exampleTranslation": {
+    "text": "Why are you learning German?",
+    "source": "f19f6ce5"
+  },
+  "word/wie viel/meaning": {
+    "text": "how much",
+    "source": "b1017fad"
+  },
+  "word/wie viel/exampleTranslation": {
+    "text": "How much is this?",
+    "source": "b89879ff"
+  },
+  "word/welcher/meaning": {
+    "text": "which",
+    "source": "17b25f59"
+  },
+  "word/welcher/exampleTranslation": {
+    "text": "Which bus goes to the station?",
+    "source": "194d9e9f"
+  },
+  "word/richtig/meaning": {
+    "text": "right, correct",
+    "source": "547e5a51"
+  },
+  "word/richtig/exampleTranslation": {
+    "text": "That’s right!",
+    "source": "2d660b93"
+  },
+  "word/falsch/meaning": {
+    "text": "wrong",
+    "source": "fece8a95"
+  },
+  "word/falsch/exampleTranslation": {
+    "text": "The answer is wrong.",
+    "source": "9487660b"
+  },
+  "word/weit/meaning": {
+    "text": "far",
+    "source": "5c05e21c"
+  },
+  "word/weit/exampleTranslation": {
+    "text": "Is it far?",
+    "source": "3b9ca7d7"
+  },
+  "word/nah/meaning": {
+    "text": "near",
+    "source": "9b4a0dd2"
+  },
+  "word/nah/exampleTranslation": {
+    "text": "The park is very near.",
+    "source": "09363a8d"
+  },
+  "word/links/meaning": {
+    "text": "on the left",
+    "source": "d39718ef"
+  },
+  "word/links/exampleTranslation": {
+    "text": "The station is on the left.",
+    "source": "ff659550"
+  },
+  "word/rechts/meaning": {
+    "text": "on the right",
+    "source": "7ffbaa82"
+  },
+  "word/rechts/exampleTranslation": {
+    "text": "The bank is on the right.",
+    "source": "33778a8b"
+  },
+  "word/geradeaus/meaning": {
+    "text": "straight ahead",
+    "source": "cdae5632"
+  },
+  "word/geradeaus/exampleTranslation": {
+    "text": "Go straight ahead!",
+    "source": "69d23939"
+  },
+  "word/spät/meaning": {
+    "text": "late",
+    "source": "2ccb38b3"
+  },
+  "word/spät/exampleTranslation": {
+    "text": "It is already late.",
+    "source": "727d30dd"
+  },
+  "word/früh/meaning": {
+    "text": "early",
+    "source": "7a896236"
+  },
+  "word/früh/exampleTranslation": {
+    "text": "I get up early.",
+    "source": "ce19ca83"
+  },
+  "word/beginnen/meaning": {
+    "text": "to begin, to start",
+    "source": "e687ad2e"
+  },
+  "word/beginnen/exampleTranslation": {
+    "text": "When does the lesson start?",
+    "source": "b90e568c"
+  },
+  "word/der Bahnhof/meaning": {
+    "text": "the railway station",
+    "source": "f95378b0"
+  },
+  "word/der Bahnhof/exampleTranslation": {
+    "text": "The station is not far.",
+    "source": "ad622f8d"
+  },
+  "word/der Bus/meaning": {
+    "text": "the bus",
+    "source": "d895a9e7"
+  },
+  "word/der Bus/exampleTranslation": {
+    "text": "The bus comes at eight.",
+    "source": "7c4297e0"
+  },
+  "word/die Toilette/meaning": {
+    "text": "the toilet",
+    "source": "eae26997"
+  },
+  "word/die Toilette/exampleTranslation": {
+    "text": "The toilet is over there.",
+    "source": "60a44805"
+  },
+  "word/der Supermarkt/meaning": {
+    "text": "the supermarket",
+    "source": "21845edc"
+  },
+  "word/der Supermarkt/exampleTranslation": {
+    "text": "The supermarket is next to the bank.",
+    "source": "e6d5389d"
+  },
+  "word/die Bank/meaning": {
+    "text": "the bank",
+    "source": "d1e2635a"
+  },
+  "word/die Bank/exampleTranslation": {
+    "text": "The bank is closed today.",
+    "source": "2b1e355a"
+  },
+  "word/die Apotheke/meaning": {
+    "text": "the pharmacy",
+    "source": "61d939c5"
+  },
+  "word/die Apotheke/exampleTranslation": {
+    "text": "Where is the pharmacy?",
+    "source": "c0eeae99"
+  },
+  "word/das Krankenhaus/meaning": {
+    "text": "the hospital",
+    "source": "7de34fe0"
+  },
+  "word/das Krankenhaus/exampleTranslation": {
+    "text": "The hospital is big.",
+    "source": "3e42aa72"
+  },
+  "word/der Kurs/meaning": {
+    "text": "the course",
+    "source": "1119c6f9"
+  },
+  "word/der Kurs/exampleTranslation": {
+    "text": "The course starts on Monday.",
+    "source": "695d118c"
+  },
+  "word/der Film/meaning": {
+    "text": "the film",
+    "source": "9d48bacb"
+  },
+  "word/der Film/exampleTranslation": {
+    "text": "The film is exciting.",
+    "source": "27edfda7"
+  },
+  "word/die Antwort/meaning": {
+    "text": "the answer",
+    "source": "2917bffd"
+  },
+  "word/die Antwort/exampleTranslation": {
+    "text": "The answer is right.",
+    "source": "0d37f9b3"
+  },
+  "word/der Weg/meaning": {
+    "text": "the way, the path",
+    "source": "9de6e4c7"
+  },
+  "word/der Weg/exampleTranslation": {
+    "text": "Is this the way to the station?",
+    "source": "fe4bf80e"
+  }
+}

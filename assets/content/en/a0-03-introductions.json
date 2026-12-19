@@ -1,0 +1,618 @@
+{
+  "a0-03-introductions/title": {
+    "text": "Introducing yourself",
+    "source": "2bad2e84"
+  },
+  "a0-03-introductions/sections/0/title": {
+    "text": "What is your name?",
+    "source": "c0898039"
+  },
+  "a0-03-introductions/sections/0/body": {
+    "text": "To ask someone’s name you say [[Wie heißt du?]] (informal) or [[Wie heißen Sie?]] (formal).\nYou can answer in one of these three ways, and all of them are correct:",
+    "source": "6cc0e501"
+  },
+  "a0-03-introductions/sections/0/phrases/0/translation": {
+    "text": "My name is Amira.",
+    "source": "d143b70a"
+  },
+  "a0-03-introductions/sections/0/phrases/1/translation": {
+    "text": "I am Amira.",
+    "source": "e1a54428"
+  },
+  "a0-03-introductions/sections/0/phrases/2/translation": {
+    "text": "My name is Amira. (more formal)",
+    "source": "27f2987e"
+  },
+  "a0-03-introductions/sections/1/title": {
+    "text": "Where are you from?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/sections/1/body": {
+    "text": "You ask [[Woher kommst du?]] (informal) or [[Woher kommen Sie?]] (formal), and you answer with [[Ich komme aus …]].\nMost country names have no article, but some do, like [[aus dem Irak]], [[aus dem Libanon]] and [[aus der Türkei]].",
+    "source": "0940f849"
+  },
+  "a0-03-introductions/sections/1/phrases/0/translation": {
+    "text": "I am from Tunisia.",
+    "source": "a4ccd6b2"
+  },
+  "a0-03-introductions/sections/1/phrases/1/translation": {
+    "text": "I am from Morocco.",
+    "source": "ea0a9ec8"
+  },
+  "a0-03-introductions/sections/1/phrases/2/translation": {
+    "text": "I am from Egypt.",
+    "source": "b89d4f2b"
+  },
+  "a0-03-introductions/sections/1/phrases/3/translation": {
+    "text": "I am from Syria.",
+    "source": "2e3121ee"
+  },
+  "a0-03-introductions/sections/2/title": {
+    "text": "Where do you live? Which languages do you speak?",
+    "source": "ffe5ca79"
+  },
+  "a0-03-introductions/sections/2/body": {
+    "text": "[[Wo wohnst du?]] means: Where do you live? You answer with [[Ich wohne in …]]. To say which languages you speak, you use the verb [[sprechen]].",
+    "source": "4b7ad1a8"
+  },
+  "a0-03-introductions/sections/2/phrases/0/translation": {
+    "text": "I live in Berlin.",
+    "source": "64964f77"
+  },
+  "a0-03-introductions/sections/2/phrases/1/translation": {
+    "text": "I speak Arabic.",
+    "source": "1999cb91"
+  },
+  "a0-03-introductions/sections/2/phrases/2/translation": {
+    "text": "I speak a little German.",
+    "source": "cca24073"
+  },
+  "a0-03-introductions/sections/3/title": {
+    "text": "Verb endings",
+    "source": "07a47b0e"
+  },
+  "a0-03-introductions/sections/3/body": {
+    "text": "In German the ending of the verb changes with the pronoun: with [[ich]] it ends in [[-e]], with [[du]] in [[-st]] and with [[Sie]] in [[-en]]. Look:",
+    "source": "39e62610"
+  },
+  "a0-03-introductions/sections/3/phrases/0/translation": {
+    "text": "I come / you come (from a country)",
+    "source": "836950b9"
+  },
+  "a0-03-introductions/sections/3/phrases/1/translation": {
+    "text": "I live / you live",
+    "source": "cdc048e1"
+  },
+  "a0-03-introductions/sections/3/phrases/2/translation": {
+    "text": "my name is / your name is",
+    "source": "8916d7b1"
+  },
+  "a0-03-introductions/sections/4/title": {
+    "text": "Nice to meet you",
+    "source": "802d0a12"
+  },
+  "a0-03-introductions/sections/4/body": {
+    "text": "At the end you say [[Freut mich!]], which means “nice to meet you”, or more warmly [[Schön, dich kennenzulernen!]] (it’s lovely to meet you).",
+    "source": "3ec0578b"
+  },
+  "a0-03-introductions/examples/0/translation": {
+    "text": "Hello! What is your name?",
+    "source": "cece37ff"
+  },
+  "a0-03-introductions/examples/1/translation": {
+    "text": "My name is Karim. And you?",
+    "source": "8fb43768"
+  },
+  "a0-03-introductions/examples/2/translation": {
+    "text": "I am Lena. Nice to meet you!",
+    "source": "d93cb4d2"
+  },
+  "a0-03-introductions/examples/3/translation": {
+    "text": "Where are you from?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/examples/4/translation": {
+    "text": "I am from Tunisia.",
+    "source": "a4ccd6b2"
+  },
+  "a0-03-introductions/examples/5/translation": {
+    "text": "Where do you live?",
+    "source": "206e120d"
+  },
+  "a0-03-introductions/examples/6/translation": {
+    "text": "I live in Munich.",
+    "source": "661ff67a"
+  },
+  "a0-03-introductions/examples/7/translation": {
+    "text": "Good day! What is your name?",
+    "source": "7cc6da31"
+  },
+  "a0-03-introductions/examples/8/translation": {
+    "text": "My name is Yasmin Haddad.",
+    "source": "fc7a39fb"
+  },
+  "a0-03-introductions/examples/9/translation": {
+    "text": "I speak Arabic and French.",
+    "source": "27e26245"
+  },
+  "a0-03-introductions/exercises/0/explanation": {
+    "text": "[[Wie heißt du?]] is literally “How are you called?”. The verb [[heißen]] means “to be called”, and we answer: [[Ich heiße …]]",
+    "source": "fc17bd42"
+  },
+  "a0-03-introductions/exercises/0/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "a0-03-introductions/exercises/0/answer": {
+    "text": "What is your name?",
+    "source": "c0898039"
+  },
+  "a0-03-introductions/exercises/0/distractors/0": {
+    "text": "Where are you from?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/exercises/0/distractors/1": {
+    "text": "How’s it going?",
+    "source": "ab819a02"
+  },
+  "a0-03-introductions/exercises/1/explanation": {
+    "text": "With [[ich]] the verb ends in [[-e]]: [[ich heiße]]. [[heißt]] goes with [[du]], and [[heißen]] with [[wir]] and [[Sie]].",
+    "source": "73ced242"
+  },
+  "a0-03-introductions/exercises/1/translation": {
+    "text": "My name is Amira.",
+    "source": "d143b70a"
+  },
+  "a0-03-introductions/exercises/2/explanation": {
+    "text": "With an elderly person or a stranger we use the formal [[Sie]], and the verb then ends in [[-en]]: [[Woher kommen Sie?]] [[Woher]] means “from where”.",
+    "source": "3433649e"
+  },
+  "a0-03-introductions/exercises/2/prompt": {
+    "text": "You want to ask an elderly man politely where he is from. What do you say?",
+    "source": "2b2d71d2"
+  },
+  "a0-03-introductions/exercises/3/explanation": {
+    "text": "The order: the subject [[Ich]], then the verb [[komme]], then [[aus]] (from), then the country.",
+    "source": "1fa53241"
+  },
+  "a0-03-introductions/exercises/3/translation": {
+    "text": "I am from Tunisia.",
+    "source": "a4ccd6b2"
+  },
+  "a0-03-introductions/exercises/4/explanation": {
+    "text": "The verb [[wohnen]] means “to live”. With [[ich]] we drop [[-en]] and add [[-e]]: [[ich wohne]].",
+    "source": "a094d5a4"
+  },
+  "a0-03-introductions/exercises/4/prompt": {
+    "text": "Write the right verb form: [[Ich ___ in Hamburg.]] (I live in Hamburg)",
+    "source": "47ec9237"
+  },
+  "a0-03-introductions/quiz/0/translation": {
+    "text": "Where are you from?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/quiz/1/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "a0-03-introductions/quiz/1/answer": {
+    "text": "I live in Berlin.",
+    "source": "64964f77"
+  },
+  "a0-03-introductions/quiz/1/distractors/0": {
+    "text": "I am from Berlin.",
+    "source": "c199196b"
+  },
+  "a0-03-introductions/quiz/1/distractors/1": {
+    "text": "I work in Berlin.",
+    "source": "467db3dd"
+  },
+  "a0-03-introductions/quiz/2/prompt": {
+    "text": "How do you say “nice to meet you” in German?",
+    "source": "434c9fd1"
+  },
+  "a0-03-introductions/quiz/3/translation": {
+    "text": "My name is Karim.",
+    "source": "655175e0"
+  },
+  "a0-03-introductions/quiz/4/translation": {
+    "text": "What is your name?",
+    "source": "143be101"
+  },
+  "a0-03-introductions/support/0/explanation": {
+    "text": "With the formal [[Sie]] the verb ends in [[-en]]: [[Wie heißen Sie?]]",
+    "source": "9d15e8e3"
+  },
+  "a0-03-introductions/support/0/translation": {
+    "text": "What is your name?",
+    "source": "143be101"
+  },
+  "a0-03-introductions/support/1/explanation": {
+    "text": "[[Mein Name ist …]] = my name is …, and it means the same as [[Ich heiße …]].",
+    "source": "7bb04233"
+  },
+  "a0-03-introductions/support/1/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "a0-03-introductions/support/1/answer": {
+    "text": "My name is Lina.",
+    "source": "23fecb4a"
+  },
+  "a0-03-introductions/support/1/distractors/0": {
+    "text": "I am from Lina.",
+    "source": "9a78ab41"
+  },
+  "a0-03-introductions/support/1/distractors/1": {
+    "text": "I live with Lina.",
+    "source": "56d62ce1"
+  },
+  "a0-03-introductions/support/2/explanation": {
+    "text": "After an introduction we say [[Freut mich!]], which means “nice to meet you” or “pleased to meet you”.",
+    "source": "3004f945"
+  },
+  "a0-03-introductions/support/2/prompt": {
+    "text": "Someone says to you: [[Ich heiße Jonas.]] What do you say after introducing yourself?",
+    "source": "73cc25ab"
+  },
+  "a0-03-introductions/support/3/explanation": {
+    "text": "The subject [[Ich]], then the verb [[heiße]], then the name.",
+    "source": "f962f56b"
+  },
+  "a0-03-introductions/support/3/translation": {
+    "text": "My name is Omar.",
+    "source": "f71f8c20"
+  },
+  "a0-03-introductions/support/4/explanation": {
+    "text": "For the country you come from we use [[aus]]: [[Ich komme aus …]]. [[in]] is for the place where you live.",
+    "source": "6ff1a155"
+  },
+  "a0-03-introductions/support/4/translation": {
+    "text": "I am from Algeria.",
+    "source": "9cfe9e77"
+  },
+  "a0-03-introductions/support/5/explanation": {
+    "text": "[[Woher]] = from where, and [[Wo]] = where (the place now). So to ask about someone’s country: [[Woher kommst du?]]",
+    "source": "2a4228b4"
+  },
+  "a0-03-introductions/support/5/prompt": {
+    "text": "How do you ask a friend about their country?",
+    "source": "a0569283"
+  },
+  "a0-03-introductions/support/6/explanation": {
+    "text": "[[kommen aus]] = to come from. For where someone lives we use [[wohnen in]].",
+    "source": "d7e332c7"
+  },
+  "a0-03-introductions/support/6/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "a0-03-introductions/support/6/answer": {
+    "text": "She is from Syria.",
+    "source": "890a12ca"
+  },
+  "a0-03-introductions/support/6/distractors/0": {
+    "text": "She lives in Syria.",
+    "source": "6350f4da"
+  },
+  "a0-03-introductions/support/6/distractors/1": {
+    "text": "She is travelling to Syria.",
+    "source": "93456f72"
+  },
+  "a0-03-introductions/support/7/explanation": {
+    "text": "The question starts with [[Woher]], then the verb [[kommen]], then the subject [[Sie]].",
+    "source": "42f9c65a"
+  },
+  "a0-03-introductions/support/7/translation": {
+    "text": "Where are you from?",
+    "source": "87b7b50e"
+  },
+  "a0-03-introductions/support/8/explanation": {
+    "text": "With [[wohnen]] we use [[in]] before the name of the city: [[Ich wohne in München.]]",
+    "source": "99032168"
+  },
+  "a0-03-introductions/support/8/translation": {
+    "text": "I live in Munich.",
+    "source": "661ff67a"
+  },
+  "a0-03-introductions/support/9/explanation": {
+    "text": "[[Wo]] = where, and [[wohnst]] comes from the verb [[wohnen]] (to live).",
+    "source": "a776c937"
+  },
+  "a0-03-introductions/support/9/prompt": {
+    "text": "What does this question mean?",
+    "source": "3fa24ea1"
+  },
+  "a0-03-introductions/support/9/answer": {
+    "text": "Where do you live?",
+    "source": "206e120d"
+  },
+  "a0-03-introductions/support/9/distractors/0": {
+    "text": "Where are you from?",
+    "source": "dca21d52"
+  },
+  "a0-03-introductions/support/9/distractors/1": {
+    "text": "What is your name?",
+    "source": "c0898039"
+  },
+  "a0-03-introductions/support/10/explanation": {
+    "text": "The subject [[Wir]], then the verb [[wohnen]] (with [[wir]] it keeps [[-en]]), then [[in Köln]].",
+    "source": "dfcd4ab5"
+  },
+  "a0-03-introductions/support/10/translation": {
+    "text": "We live in Cologne.",
+    "source": "5c4c0c5f"
+  },
+  "a0-03-introductions/support/11/explanation": {
+    "text": "With [[du]] the verb ends in [[-st]]: [[du kommst]].",
+    "source": "a0348391"
+  },
+  "a0-03-introductions/support/11/translation": {
+    "text": "You are from Morocco.",
+    "source": "a0427669"
+  },
+  "a0-03-introductions/support/12/explanation": {
+    "text": "With [[du]]: [[wohn-]] + [[-st]] = [[wohnst]].",
+    "source": "bf319669"
+  },
+  "a0-03-introductions/support/12/translation": {
+    "text": "Where do you live?",
+    "source": "206e120d"
+  },
+  "a0-03-introductions/support/13/explanation": {
+    "text": "With [[ich]] the verb ends in [[-e]]: [[ich spreche]]. [[-st]] goes with [[du]], and [[-en]] with [[wir]] and [[Sie]].",
+    "source": "d4e38ad9"
+  },
+  "a0-03-introductions/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a0-03-introductions/support/14/explanation": {
+    "text": "The forms are: [[ich komme]], [[du kommst]], [[Sie kommen]]. The ending for [[du]] is [[-st]].",
+    "source": "95107ad7"
+  },
+  "a0-03-introductions/support/14/prompt": {
+    "text": "Which verb ending goes with [[du]]?",
+    "source": "68cf2e92"
+  },
+  "word/heißen/meaning": {
+    "text": "to be called",
+    "source": "c8f93ed9"
+  },
+  "word/heißen/exampleTranslation": {
+    "text": "What is your name?",
+    "source": "143be101"
+  },
+  "word/kommen/meaning": {
+    "text": "to come",
+    "source": "4112b832"
+  },
+  "word/kommen/exampleTranslation": {
+    "text": "I am from Egypt.",
+    "source": "b89d4f2b"
+  },
+  "word/wohnen/meaning": {
+    "text": "to live (in a place)",
+    "source": "d3d93da8"
+  },
+  "word/wohnen/exampleTranslation": {
+    "text": "We live in Vienna.",
+    "source": "91d05b07"
+  },
+  "word/sprechen/meaning": {
+    "text": "to speak",
+    "source": "d9eb18a9"
+  },
+  "word/sprechen/exampleTranslation": {
+    "text": "I speak Arabic.",
+    "source": "d2117cdd"
+  },
+  "word/studieren/meaning": {
+    "text": "to study (at university)",
+    "source": "a1f23a25"
+  },
+  "word/studieren/exampleTranslation": {
+    "text": "I study medicine.",
+    "source": "e836a57c"
+  },
+  "word/Freut mich!/meaning": {
+    "text": "nice to meet you",
+    "source": "802d0a12"
+  },
+  "word/Freut mich!/exampleTranslation": {
+    "text": "I am Lea. – Nice to meet you!",
+    "source": "52db2484"
+  },
+  "word/woher/meaning": {
+    "text": "from where",
+    "source": "473ff769"
+  },
+  "word/woher/exampleTranslation": {
+    "text": "Where are you from?",
+    "source": "dca21d52"
+  },
+  "word/aus/meaning": {
+    "text": "from (a country)",
+    "source": "cbb76e73"
+  },
+  "word/aus/exampleTranslation": {
+    "text": "I am from Algeria.",
+    "source": "9cfe9e77"
+  },
+  "word/in/meaning": {
+    "text": "in",
+    "source": "20143d38"
+  },
+  "word/in/exampleTranslation": {
+    "text": "She lives in Hamburg.",
+    "source": "84664e48"
+  },
+  "word/Deutsch/meaning": {
+    "text": "German (language)",
+    "source": "499451c3"
+  },
+  "word/Deutsch/exampleTranslation": {
+    "text": "Do you speak German?",
+    "source": "8f27eb52"
+  },
+  "word/Arabisch/meaning": {
+    "text": "Arabic (language)",
+    "source": "85a16fc3"
+  },
+  "word/Arabisch/exampleTranslation": {
+    "text": "Arabic is my native language.",
+    "source": "caad73be"
+  },
+  "word/Englisch/meaning": {
+    "text": "English (language)",
+    "source": "d1253e83"
+  },
+  "word/Englisch/exampleTranslation": {
+    "text": "He speaks English well.",
+    "source": "714886f5"
+  },
+  "word/Französisch/meaning": {
+    "text": "French (language)",
+    "source": "dc90fe90"
+  },
+  "word/Französisch/exampleTranslation": {
+    "text": "She is learning French.",
+    "source": "61329d97"
+  },
+  "word/Deutschland/meaning": {
+    "text": "Germany",
+    "source": "3901eb6f"
+  },
+  "word/Deutschland/exampleTranslation": {
+    "text": "I live in Germany.",
+    "source": "1ecd3427"
+  },
+  "word/Österreich/meaning": {
+    "text": "Austria",
+    "source": "72abc404"
+  },
+  "word/Österreich/exampleTranslation": {
+    "text": "Vienna is in Austria.",
+    "source": "81094e0b"
+  },
+  "word/Tunesien/meaning": {
+    "text": "Tunisia",
+    "source": "17761288"
+  },
+  "word/Tunesien/exampleTranslation": {
+    "text": "I am from Tunisia.",
+    "source": "a4ccd6b2"
+  },
+  "word/Marokko/meaning": {
+    "text": "Morocco",
+    "source": "b674f3d6"
+  },
+  "word/Marokko/exampleTranslation": {
+    "text": "Rabat is in Morocco.",
+    "source": "04d0f2ca"
+  },
+  "word/Ägypten/meaning": {
+    "text": "Egypt",
+    "source": "964c8dc7"
+  },
+  "word/Ägypten/exampleTranslation": {
+    "text": "Cairo is in Egypt.",
+    "source": "7a914c00"
+  },
+  "word/Syrien/meaning": {
+    "text": "Syria",
+    "source": "25c31314"
+  },
+  "word/Syrien/exampleTranslation": {
+    "text": "He is from Syria.",
+    "source": "5600690c"
+  },
+  "word/die Schweiz/meaning": {
+    "text": "Switzerland",
+    "source": "4813b8f1"
+  },
+  "word/die Schweiz/exampleTranslation": {
+    "text": "Zurich is in Switzerland.",
+    "source": "092d5801"
+  },
+  "word/der Name/meaning": {
+    "text": "the name",
+    "source": "0b6da84f"
+  },
+  "word/der Name/exampleTranslation": {
+    "text": "My name is Sami.",
+    "source": "5e135541"
+  },
+  "word/die Heimat/meaning": {
+    "text": "the homeland",
+    "source": "27a371ea"
+  },
+  "word/die Heimat/exampleTranslation": {
+    "text": "My homeland is Tunisia.",
+    "source": "485a594c"
+  },
+  "word/die Sprache/meaning": {
+    "text": "the language",
+    "source": "d9380e01"
+  },
+  "word/die Sprache/exampleTranslation": {
+    "text": "German is a beautiful language.",
+    "source": "2bced250"
+  },
+  "word/der Mann/meaning": {
+    "text": "the man",
+    "source": "ec948a33"
+  },
+  "word/der Mann/exampleTranslation": {
+    "text": "The man’s name is Peter.",
+    "source": "ecf13fbf"
+  },
+  "word/der Nachbar/meaning": {
+    "text": "the neighbour (male)",
+    "source": "5c5d8407"
+  },
+  "word/der Nachbar/exampleTranslation": {
+    "text": "My neighbour is from Poland.",
+    "source": "48d2fbda"
+  },
+  "word/die Nachbarin/meaning": {
+    "text": "the neighbour (female)",
+    "source": "2e6cb32c"
+  },
+  "word/die Nachbarin/exampleTranslation": {
+    "text": "The neighbour is very nice.",
+    "source": "c961e72c"
+  },
+  "word/die Adresse/meaning": {
+    "text": "the address",
+    "source": "faf939d2"
+  },
+  "word/die Adresse/exampleTranslation": {
+    "text": "What is your address?",
+    "source": "74ec3a20"
+  },
+  "word/das Dorf/meaning": {
+    "text": "the village",
+    "source": "3ff601ad"
+  },
+  "word/das Dorf/exampleTranslation": {
+    "text": "I live in a village.",
+    "source": "dcfa4cad"
+  },
+  "word/der Student/meaning": {
+    "text": "the university student (male)",
+    "source": "57d5e857"
+  },
+  "word/der Student/exampleTranslation": {
+    "text": "I am a student.",
+    "source": "b26d6c1c"
+  },
+  "word/die Studentin/meaning": {
+    "text": "the university student (female)",
+    "source": "b08a0865"
+  },
+  "word/die Studentin/exampleTranslation": {
+    "text": "She is a student.",
+    "source": "fd952d4a"
+  }
+}

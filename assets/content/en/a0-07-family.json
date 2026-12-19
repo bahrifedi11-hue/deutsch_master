@@ -1,0 +1,622 @@
+{
+  "a0-07-family/title": {
+    "text": "The family",
+    "source": "d0dd9c6b"
+  },
+  "a0-07-family/sections/0/title": {
+    "text": "Family members",
+    "source": "509fd359"
+  },
+  "a0-07-family/sections/0/body": {
+    "text": "Every noun in German comes with an article: [[der]] for masculine, [[die]] for feminine and [[das]] for neuter. Always learn the noun together with its article.",
+    "source": "073aff40"
+  },
+  "a0-07-family/sections/0/phrases/0/translation": {
+    "text": "the father",
+    "source": "86331ff4"
+  },
+  "a0-07-family/sections/0/phrases/1/translation": {
+    "text": "the mother",
+    "source": "7f33c086"
+  },
+  "a0-07-family/sections/0/phrases/2/translation": {
+    "text": "the parents (plural)",
+    "source": "efafa491"
+  },
+  "a0-07-family/sections/0/phrases/3/translation": {
+    "text": "the brother",
+    "source": "84331cce"
+  },
+  "a0-07-family/sections/0/phrases/4/translation": {
+    "text": "the sister",
+    "source": "76840e98"
+  },
+  "a0-07-family/sections/0/phrases/5/translation": {
+    "text": "the son · the daughter",
+    "source": "32ce448b"
+  },
+  "a0-07-family/sections/0/phrases/6/translation": {
+    "text": "the child · the children",
+    "source": "02fa0364"
+  },
+  "a0-07-family/sections/1/title": {
+    "text": "The extended family",
+    "source": "b19e7966"
+  },
+  "a0-07-family/sections/1/body": {
+    "text": "The word [[Groß]] means “big” or “grand”, so it works just like the English word “grandfather”.",
+    "source": "60c96730"
+  },
+  "a0-07-family/sections/1/phrases/0/translation": {
+    "text": "the grandfather · grandpa",
+    "source": "a91545b5"
+  },
+  "a0-07-family/sections/1/phrases/1/translation": {
+    "text": "the grandmother · grandma",
+    "source": "355fc575"
+  },
+  "a0-07-family/sections/1/phrases/2/translation": {
+    "text": "the uncle · the aunt",
+    "source": "a6753f44"
+  },
+  "a0-07-family/sections/1/phrases/3/translation": {
+    "text": "the husband · the wife",
+    "source": "05ac13eb"
+  },
+  "a0-07-family/sections/2/title": {
+    "text": "[[mein]] and [[meine]]",
+    "source": "ad9a96d3"
+  },
+  "a0-07-family/sections/2/body": {
+    "text": "To say “my father” or “my mother” you use [[mein]] with masculine and neuter nouns, and [[meine]] with feminine and plural nouns:\n[[mein Vater]], [[mein Kind]], [[meine Mutter]], [[meine Eltern]].\nWith [[du]] you say [[dein]] and [[deine]] in the same way.",
+    "source": "335be329"
+  },
+  "a0-07-family/sections/2/phrases/0/translation": {
+    "text": "This is my brother.",
+    "source": "3befad9e"
+  },
+  "a0-07-family/sections/2/phrases/1/translation": {
+    "text": "This is my sister.",
+    "source": "224fe991"
+  },
+  "a0-07-family/sections/2/phrases/2/translation": {
+    "text": "Do you have any brothers or sisters?",
+    "source": "3e93cae7"
+  },
+  "a0-07-family/examples/0/translation": {
+    "text": "This is my family.",
+    "source": "c3878b23"
+  },
+  "a0-07-family/examples/1/translation": {
+    "text": "My father’s name is Omar.",
+    "source": "75aef77b"
+  },
+  "a0-07-family/examples/2/translation": {
+    "text": "My mother is a teacher.",
+    "source": "e8fd76f4"
+  },
+  "a0-07-family/examples/3/translation": {
+    "text": "I have a brother and a sister.",
+    "source": "4bb13008"
+  },
+  "a0-07-family/examples/4/translation": {
+    "text": "My parents live in Tunis.",
+    "source": "27b22816"
+  },
+  "a0-07-family/examples/5/translation": {
+    "text": "What is your son’s name?",
+    "source": "f895713f"
+  },
+  "a0-07-family/examples/6/translation": {
+    "text": "My grandma is seventy years old.",
+    "source": "b861a943"
+  },
+  "a0-07-family/examples/7/translation": {
+    "text": "Is that your aunt?",
+    "source": "55699328"
+  },
+  "a0-07-family/exercises/0/explanation": {
+    "text": "[[die Schwester]] = the sister, and [[der Bruder]] = the brother. [[die Mutter]] is the mother, and [[die Tochter]] the daughter.",
+    "source": "2719973d"
+  },
+  "a0-07-family/exercises/0/prompt": {
+    "text": "What does this word mean?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/exercises/0/answer": {
+    "text": "the sister",
+    "source": "76840e98"
+  },
+  "a0-07-family/exercises/0/distractors/0": {
+    "text": "the mother",
+    "source": "7f33c086"
+  },
+  "a0-07-family/exercises/0/distractors/1": {
+    "text": "the daughter",
+    "source": "80e13840"
+  },
+  "a0-07-family/exercises/1/explanation": {
+    "text": "The grandfather = [[der Großvater]] ([[groß]] = big + [[Vater]] = father), and in everyday speech [[der Opa]]. [[der Onkel]] is the uncle.",
+    "source": "a17fd31b"
+  },
+  "a0-07-family/exercises/1/prompt": {
+    "text": "How do you say “the grandfather” in German?",
+    "source": "e7422da1"
+  },
+  "a0-07-family/exercises/2/explanation": {
+    "text": "[[Mutter]] is feminine ([[die Mutter]]), so we say [[meine]] with [[-e]]. With masculine nouns we say [[mein]]: [[mein Vater]].",
+    "source": "8e9ee1ca"
+  },
+  "a0-07-family/exercises/2/translation": {
+    "text": "This is my mother.",
+    "source": "541586a5"
+  },
+  "a0-07-family/exercises/3/explanation": {
+    "text": "[[Das ist …]] = this is … . [[Vater]] is masculine ([[der Vater]]), so [[mein]] has no [[-e]].",
+    "source": "a543dbb6"
+  },
+  "a0-07-family/exercises/3/translation": {
+    "text": "This is my father.",
+    "source": "4efe8fc4"
+  },
+  "a0-07-family/exercises/4/explanation": {
+    "text": "The mother = [[die Mutter]]. It is written with a capital letter because it is a noun, and with [[tt]].",
+    "source": "c650a60b"
+  },
+  "a0-07-family/exercises/4/prompt": {
+    "text": "Write in German (without the article): “mother”",
+    "source": "a8413351"
+  },
+  "a0-07-family/quiz/0/prompt": {
+    "text": "What does this word mean?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/quiz/0/answer": {
+    "text": "the parents",
+    "source": "0750a6f3"
+  },
+  "a0-07-family/quiz/0/distractors/0": {
+    "text": "the children",
+    "source": "aa6a0edf"
+  },
+  "a0-07-family/quiz/0/distractors/1": {
+    "text": "the grandparents",
+    "source": "131e43fd"
+  },
+  "a0-07-family/quiz/1/translation": {
+    "text": "This is my brother.",
+    "source": "3befad9e"
+  },
+  "a0-07-family/quiz/2/prompt": {
+    "text": "The son of your father and mother is:",
+    "source": "3e2b21ba"
+  },
+  "a0-07-family/quiz/3/prompt": {
+    "text": "What is this person asking?",
+    "source": "07c05178"
+  },
+  "a0-07-family/quiz/3/answer": {
+    "text": "Do you have any brothers or sisters?",
+    "source": "3e93cae7"
+  },
+  "a0-07-family/quiz/3/distractors/0": {
+    "text": "Do you have any children?",
+    "source": "8ff05902"
+  },
+  "a0-07-family/quiz/3/distractors/1": {
+    "text": "Where does your family live?",
+    "source": "36b5482a"
+  },
+  "a0-07-family/quiz/4/translation": {
+    "text": "My parents live in Berlin.",
+    "source": "70847f77"
+  },
+  "a0-07-family/support/0/explanation": {
+    "text": "[[der Sohn]] = the son, and [[die Tochter]] = the daughter. Together: [[die Kinder]] (the children).",
+    "source": "c933522a"
+  },
+  "a0-07-family/support/0/prompt": {
+    "text": "What does this word mean?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/support/0/answer": {
+    "text": "the son",
+    "source": "e176cb8f"
+  },
+  "a0-07-family/support/0/distractors/0": {
+    "text": "the brother",
+    "source": "84331cce"
+  },
+  "a0-07-family/support/0/distractors/1": {
+    "text": "the grandfather",
+    "source": "95426e72"
+  },
+  "a0-07-family/support/1/explanation": {
+    "text": "The father = [[der Vater]], the mother = [[die Mutter]], and together: [[die Eltern]] (the parents).",
+    "source": "57f19516"
+  },
+  "a0-07-family/support/1/prompt": {
+    "text": "How do you say “the father” in German?",
+    "source": "2c6b0e3b"
+  },
+  "a0-07-family/support/2/explanation": {
+    "text": "[[die Geschwister]] is one word for brothers and sisters together, and the question is: [[Hast du Geschwister?]]",
+    "source": "c2e4ce9f"
+  },
+  "a0-07-family/support/2/prompt": {
+    "text": "What does this word mean?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/support/2/answer": {
+    "text": "the brothers and sisters",
+    "source": "6e2a92ee"
+  },
+  "a0-07-family/support/2/distractors/0": {
+    "text": "the sons",
+    "source": "3bbde38d"
+  },
+  "a0-07-family/support/2/distractors/1": {
+    "text": "the relatives",
+    "source": "fd56dc99"
+  },
+  "a0-07-family/support/3/explanation": {
+    "text": "Father and mother together = [[die Eltern]], a word that is always plural.",
+    "source": "59c11a32"
+  },
+  "a0-07-family/support/3/translation": {
+    "text": "My father and my mother are my parents.",
+    "source": "ecf84bcd"
+  },
+  "a0-07-family/support/4/explanation": {
+    "text": "Your parents’ daughter is your sister = [[die Schwester]]. [[die Tante]] is the aunt, and [[die Oma]] is grandma.",
+    "source": "cd34004f"
+  },
+  "a0-07-family/support/4/prompt": {
+    "text": "The daughter of your father and mother is:",
+    "source": "d25d5c0b"
+  },
+  "a0-07-family/support/5/explanation": {
+    "text": "[[die Tante]] = the aunt, and [[der Onkel]] = the uncle. As in English, it makes no difference whether they are on the father’s or the mother’s side.",
+    "source": "c909a3dd"
+  },
+  "a0-07-family/support/5/prompt": {
+    "text": "What does this word mean?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/support/5/answer": {
+    "text": "the aunt",
+    "source": "e90a5749"
+  },
+  "a0-07-family/support/5/distractors/0": {
+    "text": "the grandmother",
+    "source": "934fc595"
+  },
+  "a0-07-family/support/5/distractors/1": {
+    "text": "the sister",
+    "source": "76840e98"
+  },
+  "a0-07-family/support/6/explanation": {
+    "text": "The grandmother = [[die Großmutter]] (or [[die Oma]]). The article is [[die]] because [[Mutter]] is feminine.",
+    "source": "0dcb2f1d"
+  },
+  "a0-07-family/support/6/prompt": {
+    "text": "How do you say “the grandmother” in German?",
+    "source": "f3ff056c"
+  },
+  "a0-07-family/support/7/explanation": {
+    "text": "The brother of your father or mother = [[der Onkel]].",
+    "source": "b94ec6b2"
+  },
+  "a0-07-family/support/7/translation": {
+    "text": "My father’s brother is my uncle.",
+    "source": "cbb2c216"
+  },
+  "a0-07-family/support/8/explanation": {
+    "text": "[[die Großeltern]] = grandfather and grandmother together ([[groß]] + [[Eltern]]).",
+    "source": "049988f6"
+  },
+  "a0-07-family/support/8/prompt": {
+    "text": "What does this word mean?",
+    "source": "4bfd5b57"
+  },
+  "a0-07-family/support/8/answer": {
+    "text": "the grandparents",
+    "source": "131e43fd"
+  },
+  "a0-07-family/support/8/distractors/0": {
+    "text": "the parents",
+    "source": "0750a6f3"
+  },
+  "a0-07-family/support/8/distractors/1": {
+    "text": "the uncles",
+    "source": "5795f312"
+  },
+  "a0-07-family/support/9/explanation": {
+    "text": "[[Schwester]] is feminine ([[die]]), so [[meine]].",
+    "source": "de02ffc9"
+  },
+  "a0-07-family/support/9/translation": {
+    "text": "This is my sister.",
+    "source": "224fe991"
+  },
+  "a0-07-family/support/10/explanation": {
+    "text": "[[Opa]] is masculine ([[der Opa]]), so [[mein]] without [[-e]].",
+    "source": "f3367664"
+  },
+  "a0-07-family/support/10/translation": {
+    "text": "This is my grandpa.",
+    "source": "cb88048a"
+  },
+  "a0-07-family/support/11/explanation": {
+    "text": "With plural nouns we use [[meine]]: [[meine Kinder]], [[meine Eltern]].",
+    "source": "f3eb0d84"
+  },
+  "a0-07-family/support/11/translation": {
+    "text": "My children are small.",
+    "source": "df3b56cf"
+  },
+  "a0-07-family/support/12/explanation": {
+    "text": "It works like [[mein]]: [[dein]] with masculine nouns, and [[deine]] with feminine and plural nouns. So [[dein Vater]] and [[deine Mutter]].",
+    "source": "e7f6fff2"
+  },
+  "a0-07-family/support/12/prompt": {
+    "text": "Which phrase is correct?",
+    "source": "db4af771"
+  },
+  "a0-07-family/support/13/explanation": {
+    "text": "[[die Tochter]] is feminine, so [[meine Tochter]].",
+    "source": "8147de68"
+  },
+  "a0-07-family/support/13/prompt": {
+    "text": "Which phrase is correct?",
+    "source": "db4af771"
+  },
+  "a0-07-family/support/14/explanation": {
+    "text": "[[Das ist]], then [[meine Familie]]. [[Familie]] is feminine ([[die Familie]]), so we say [[meine]].",
+    "source": "195553ba"
+  },
+  "a0-07-family/support/14/translation": {
+    "text": "This is my family.",
+    "source": "c3878b23"
+  },
+  "word/die Familie/meaning": {
+    "text": "the family",
+    "source": "d0dd9c6b"
+  },
+  "word/die Familie/exampleTranslation": {
+    "text": "My family is big.",
+    "source": "f518764e"
+  },
+  "word/der Vater/meaning": {
+    "text": "the father",
+    "source": "86331ff4"
+  },
+  "word/der Vater/exampleTranslation": {
+    "text": "My father is a doctor.",
+    "source": "a75a5817"
+  },
+  "word/die Mutter/meaning": {
+    "text": "the mother",
+    "source": "7f33c086"
+  },
+  "word/die Mutter/exampleTranslation": {
+    "text": "My mother likes cooking.",
+    "source": "62b4083b"
+  },
+  "word/die Eltern/meaning": {
+    "text": "the parents",
+    "source": "0750a6f3"
+  },
+  "word/die Eltern/exampleTranslation": {
+    "text": "My parents live in Tunis.",
+    "source": "27b22816"
+  },
+  "word/der Bruder/meaning": {
+    "text": "the brother",
+    "source": "84331cce"
+  },
+  "word/der Bruder/exampleTranslation": {
+    "text": "My brother is twelve.",
+    "source": "03adc7da"
+  },
+  "word/die Schwester/meaning": {
+    "text": "the sister",
+    "source": "76840e98"
+  },
+  "word/die Schwester/exampleTranslation": {
+    "text": "My sister is at university.",
+    "source": "7bd1434e"
+  },
+  "word/die Geschwister/meaning": {
+    "text": "the brothers and sisters",
+    "source": "6e2a92ee"
+  },
+  "word/die Geschwister/exampleTranslation": {
+    "text": "Do you have any brothers or sisters?",
+    "source": "3e93cae7"
+  },
+  "word/der Sohn/meaning": {
+    "text": "the son",
+    "source": "e176cb8f"
+  },
+  "word/der Sohn/exampleTranslation": {
+    "text": "Her son’s name is Yassin.",
+    "source": "bd4cd82f"
+  },
+  "word/die Tochter/meaning": {
+    "text": "the daughter",
+    "source": "fe4debd4"
+  },
+  "word/die Tochter/exampleTranslation": {
+    "text": "His daughter is five.",
+    "source": "66f63833"
+  },
+  "word/das Kind/meaning": {
+    "text": "the child",
+    "source": "4cb0e66b"
+  },
+  "word/das Kind/exampleTranslation": {
+    "text": "The child is playing.",
+    "source": "d1f0640a"
+  },
+  "word/das Baby/meaning": {
+    "text": "the baby",
+    "source": "bf7ccff8"
+  },
+  "word/das Baby/exampleTranslation": {
+    "text": "The baby sleeps a lot.",
+    "source": "59324aa1"
+  },
+  "word/der Großvater/meaning": {
+    "text": "the grandfather",
+    "source": "95426e72"
+  },
+  "word/der Großvater/exampleTranslation": {
+    "text": "My grandfather is eighty.",
+    "source": "2f9daa41"
+  },
+  "word/die Großmutter/meaning": {
+    "text": "the grandmother",
+    "source": "934fc595"
+  },
+  "word/die Großmutter/exampleTranslation": {
+    "text": "My grandmother tells stories.",
+    "source": "0b45d2d0"
+  },
+  "word/die Großeltern/meaning": {
+    "text": "the grandparents",
+    "source": "131e43fd"
+  },
+  "word/die Großeltern/exampleTranslation": {
+    "text": "My grandparents live in the country.",
+    "source": "f11604fe"
+  },
+  "word/der Onkel/meaning": {
+    "text": "the uncle",
+    "source": "75f2644b"
+  },
+  "word/der Onkel/exampleTranslation": {
+    "text": "My uncle lives in Paris.",
+    "source": "450b52dd"
+  },
+  "word/die Tante/meaning": {
+    "text": "the aunt",
+    "source": "e90a5749"
+  },
+  "word/die Tante/exampleTranslation": {
+    "text": "My aunt is a teacher.",
+    "source": "3986f24d"
+  },
+  "word/der Cousin/meaning": {
+    "text": "the cousin (male)",
+    "source": "bede3283"
+  },
+  "word/der Cousin/exampleTranslation": {
+    "text": "My cousin plays football.",
+    "source": "260a3bcc"
+  },
+  "word/die Cousine/meaning": {
+    "text": "the cousin (female)",
+    "source": "6f0a3173"
+  },
+  "word/die Cousine/exampleTranslation": {
+    "text": "My cousin’s name is Nour.",
+    "source": "8905ae42"
+  },
+  "word/der Neffe/meaning": {
+    "text": "the nephew",
+    "source": "c3c8c020"
+  },
+  "word/der Neffe/exampleTranslation": {
+    "text": "My nephew is three.",
+    "source": "c3515381"
+  },
+  "word/die Nichte/meaning": {
+    "text": "the niece",
+    "source": "38406918"
+  },
+  "word/die Nichte/exampleTranslation": {
+    "text": "My niece goes to school.",
+    "source": "da3c43bc"
+  },
+  "word/der Ehemann/meaning": {
+    "text": "the husband",
+    "source": "51be4c32"
+  },
+  "word/der Ehemann/exampleTranslation": {
+    "text": "Her husband is nice.",
+    "source": "4f6fbb9e"
+  },
+  "word/die Ehefrau/meaning": {
+    "text": "the wife",
+    "source": "268a00d5"
+  },
+  "word/die Ehefrau/exampleTranslation": {
+    "text": "His wife is from Jordan.",
+    "source": "e5b54bff"
+  },
+  "word/der Junge/meaning": {
+    "text": "the boy",
+    "source": "1345e6dc"
+  },
+  "word/der Junge/exampleTranslation": {
+    "text": "The boy is ten years old.",
+    "source": "bd35ce3c"
+  },
+  "word/das Mädchen/meaning": {
+    "text": "the girl",
+    "source": "33a883d3"
+  },
+  "word/das Mädchen/exampleTranslation": {
+    "text": "The girl is reading a book.",
+    "source": "b35a5916"
+  },
+  "word/der Enkel/meaning": {
+    "text": "the grandson",
+    "source": "e857c096"
+  },
+  "word/der Enkel/exampleTranslation": {
+    "text": "The grandfather is playing with his grandson.",
+    "source": "18f2de37"
+  },
+  "word/die Enkelin/meaning": {
+    "text": "the granddaughter",
+    "source": "cb3e69d9"
+  },
+  "word/die Enkelin/exampleTranslation": {
+    "text": "The granddaughter is visiting her grandma.",
+    "source": "52629f2b"
+  },
+  "word/das Foto/meaning": {
+    "text": "the photo",
+    "source": "068c6997"
+  },
+  "word/das Foto/exampleTranslation": {
+    "text": "This is a photo of my family.",
+    "source": "ac4441f8"
+  },
+  "word/verheiratet/meaning": {
+    "text": "married",
+    "source": "1d19de34"
+  },
+  "word/verheiratet/exampleTranslation": {
+    "text": "I am married.",
+    "source": "aa2e86d3"
+  },
+  "word/ledig/meaning": {
+    "text": "single",
+    "source": "7743ca8d"
+  },
+  "word/ledig/exampleTranslation": {
+    "text": "My brother is single.",
+    "source": "91cf9a7b"
+  },
+  "word/zusammen/meaning": {
+    "text": "together",
+    "source": "f547eabd"
+  },
+  "word/zusammen/exampleTranslation": {
+    "text": "We eat together.",
+    "source": "5a388fb8"
+  }
+}

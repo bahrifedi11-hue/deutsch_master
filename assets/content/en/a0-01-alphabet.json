@@ -1,0 +1,822 @@
+{
+  "a0-01-alphabet/title": {
+    "text": "Letters and pronunciation",
+    "source": "69e1768e"
+  },
+  "a0-01-alphabet/sections/0/title": {
+    "text": "Latin letters… and four extra ones",
+    "source": "983fa48c"
+  },
+  "a0-01-alphabet/sections/0/body": {
+    "text": "German is written with the same 26 letters as English, plus four special ones: [[ä]], [[ö]], [[ü]] and [[ß]].\nThe good news: German is mostly read the way it is written. Once you know the pronunciation rules, you can read any word, even if you don’t know what it means.\nNote: all nouns in German start with a capital letter, like [[das Buch]] (the book) and [[die Schule]] (the school).",
+    "source": "1941b8c6"
+  },
+  "a0-01-alphabet/sections/1/title": {
+    "text": "Letters that may surprise you",
+    "source": "17559e86"
+  },
+  "a0-01-alphabet/sections/1/body": {
+    "text": "These letters look the same as in English but sound different. Learn them from the start:",
+    "source": "92476c6d"
+  },
+  "a0-01-alphabet/sections/1/phrases/0/translation": {
+    "text": "[[W]] is pronounced v (like [[V]] in English): water",
+    "source": "5d0e3287"
+  },
+  "a0-01-alphabet/sections/1/phrases/0/hint": {
+    "text": "VAH-ser",
+    "source": "9b187cbc"
+  },
+  "a0-01-alphabet/sections/1/phrases/1/translation": {
+    "text": "[[V]] is pronounced f in most words: father",
+    "source": "1ab9f744"
+  },
+  "a0-01-alphabet/sections/1/phrases/1/hint": {
+    "text": "FAH-ter",
+    "source": "21e2f01b"
+  },
+  "a0-01-alphabet/sections/1/phrases/2/translation": {
+    "text": "[[J]] is pronounced y: yes",
+    "source": "28d302a7"
+  },
+  "a0-01-alphabet/sections/1/phrases/2/hint": {
+    "text": "yah",
+    "source": "d0e3d933"
+  },
+  "a0-01-alphabet/sections/1/phrases/3/translation": {
+    "text": "[[Z]] is pronounced ts: time",
+    "source": "d9cb49cd"
+  },
+  "a0-01-alphabet/sections/1/phrases/3/hint": {
+    "text": "tsite",
+    "source": "5086fa22"
+  },
+  "a0-01-alphabet/sections/1/phrases/4/translation": {
+    "text": "[[S]] before a vowel is pronounced z: sun",
+    "source": "b9461deb"
+  },
+  "a0-01-alphabet/sections/1/phrases/4/hint": {
+    "text": "ZON-neh",
+    "source": "76b67f65"
+  },
+  "a0-01-alphabet/sections/1/phrases/5/translation": {
+    "text": "[[ß]] is pronounced as a sharp s ([[ss]]): street",
+    "source": "4768e3b2"
+  },
+  "a0-01-alphabet/sections/1/phrases/5/hint": {
+    "text": "SHTRAH-seh",
+    "source": "25dbd358"
+  },
+  "a0-01-alphabet/sections/2/title": {
+    "text": "Letters that join into one sound",
+    "source": "fc25cf5e"
+  },
+  "a0-01-alphabet/sections/2/body": {
+    "text": "Some letters together make a single sound. These are the most important ones:",
+    "source": "f2d2a98b"
+  },
+  "a0-01-alphabet/sections/2/phrases/0/translation": {
+    "text": "[[sch]] = sh: school",
+    "source": "1b33d6a2"
+  },
+  "a0-01-alphabet/sections/2/phrases/0/hint": {
+    "text": "SHOO-leh",
+    "source": "3a157769"
+  },
+  "a0-01-alphabet/sections/2/phrases/1/translation": {
+    "text": "[[ch]] after [[a/o/u]] = kh, like “loch” in Scottish: book",
+    "source": "2120b02d"
+  },
+  "a0-01-alphabet/sections/2/phrases/1/hint": {
+    "text": "bookh",
+    "source": "94b4da96"
+  },
+  "a0-01-alphabet/sections/2/phrases/2/translation": {
+    "text": "[[ch]] after [[e/i]] = a soft sound between sh and h: I",
+    "source": "785ad893"
+  },
+  "a0-01-alphabet/sections/2/phrases/2/hint": {
+    "text": "ish (soft)",
+    "source": "b4f8ddca"
+  },
+  "a0-01-alphabet/sections/2/phrases/3/translation": {
+    "text": "[[ei]] = like “eye”: three",
+    "source": "0294be3c"
+  },
+  "a0-01-alphabet/sections/2/phrases/3/hint": {
+    "text": "dry",
+    "source": "96dbaba1"
+  },
+  "a0-01-alphabet/sections/2/phrases/4/translation": {
+    "text": "[[ie]] = a long ee: four",
+    "source": "7a920411"
+  },
+  "a0-01-alphabet/sections/2/phrases/4/hint": {
+    "text": "feer",
+    "source": "fa893fc3"
+  },
+  "a0-01-alphabet/sections/2/phrases/5/translation": {
+    "text": "[[eu]] = oy: new",
+    "source": "04f8fab2"
+  },
+  "a0-01-alphabet/sections/2/phrases/5/hint": {
+    "text": "noy",
+    "source": "060447b8"
+  },
+  "a0-01-alphabet/sections/3/title": {
+    "text": "The letters with two dots: ä ö ü",
+    "source": "795a32bd"
+  },
+  "a0-01-alphabet/sections/3/body": {
+    "text": "The two dots above a letter (called an [[Umlaut]]) change its sound:\n• [[ä]] is close to the e in “bed”, as in [[Mädchen]] (girl).\n• [[ö]]: say “ay” while rounding your lips as if to say “oh”, as in [[schön]] (beautiful).\n• [[ü]]: say “ee” while rounding your lips tightly, as in [[für]] (for).\nIf you can’t find the dots on your keyboard, you can write [[ae]], [[oe]] and [[ue]].",
+    "source": "04a70bb8"
+  },
+  "a0-01-alphabet/examples/0/translation": {
+    "text": "water",
+    "source": "35d77b4d"
+  },
+  "a0-01-alphabet/examples/0/hint": {
+    "text": "VAH-ser",
+    "source": "9b187cbc"
+  },
+  "a0-01-alphabet/examples/1/translation": {
+    "text": "father",
+    "source": "aa59ce3c"
+  },
+  "a0-01-alphabet/examples/1/hint": {
+    "text": "FAH-ter",
+    "source": "21e2f01b"
+  },
+  "a0-01-alphabet/examples/2/translation": {
+    "text": "yes",
+    "source": "a1fd98ef"
+  },
+  "a0-01-alphabet/examples/2/hint": {
+    "text": "yah",
+    "source": "d0e3d933"
+  },
+  "a0-01-alphabet/examples/3/translation": {
+    "text": "time",
+    "source": "8513322d"
+  },
+  "a0-01-alphabet/examples/3/hint": {
+    "text": "tsite",
+    "source": "5086fa22"
+  },
+  "a0-01-alphabet/examples/4/translation": {
+    "text": "school",
+    "source": "adb4e29f"
+  },
+  "a0-01-alphabet/examples/4/hint": {
+    "text": "SHOO-leh",
+    "source": "3a157769"
+  },
+  "a0-01-alphabet/examples/5/translation": {
+    "text": "book",
+    "source": "7f42fb6e"
+  },
+  "a0-01-alphabet/examples/5/hint": {
+    "text": "bookh",
+    "source": "94b4da96"
+  },
+  "a0-01-alphabet/examples/6/translation": {
+    "text": "I",
+    "source": "3155506a"
+  },
+  "a0-01-alphabet/examples/6/hint": {
+    "text": "ish",
+    "source": "084ace09"
+  },
+  "a0-01-alphabet/examples/7/translation": {
+    "text": "one, two, three, four",
+    "source": "6d015953"
+  },
+  "a0-01-alphabet/examples/7/hint": {
+    "text": "ines, tsvy, dry, feer",
+    "source": "9887e63f"
+  },
+  "a0-01-alphabet/examples/8/translation": {
+    "text": "new",
+    "source": "12cfd99e"
+  },
+  "a0-01-alphabet/examples/8/hint": {
+    "text": "noy",
+    "source": "060447b8"
+  },
+  "a0-01-alphabet/examples/9/translation": {
+    "text": "beautiful",
+    "source": "c0354f9d"
+  },
+  "a0-01-alphabet/examples/9/hint": {
+    "text": "shern (with rounded lips)",
+    "source": "ea560a13"
+  },
+  "a0-01-alphabet/examples/10/translation": {
+    "text": "street",
+    "source": "57b70e4c"
+  },
+  "a0-01-alphabet/examples/10/hint": {
+    "text": "SHTRAH-seh",
+    "source": "25dbd358"
+  },
+  "a0-01-alphabet/exercises/0/explanation": {
+    "text": "In German the letter [[W]] is always pronounced v: [[Wasser]] sounds like “vasser”. The English w sound does not exist in German.",
+    "source": "c24963bc"
+  },
+  "a0-01-alphabet/exercises/0/prompt": {
+    "text": "How is the letter [[W]] pronounced in this word?",
+    "source": "f2f8e943"
+  },
+  "a0-01-alphabet/exercises/0/answer": {
+    "text": "v (like [[V]] in English)",
+    "source": "73d5dc8b"
+  },
+  "a0-01-alphabet/exercises/0/distractors/0": {
+    "text": "w (like [[W]] in English)",
+    "source": "205a29cf"
+  },
+  "a0-01-alphabet/exercises/0/distractors/1": {
+    "text": "b",
+    "source": "87d5539d"
+  },
+  "a0-01-alphabet/exercises/1/explanation": {
+    "text": "The group [[sch]] is pronounced sh: [[Schule]], [[Fisch]]. The spelling [[sh]] is English and is not used in German words, and [[ch]] is pronounced kh or like a soft sh.",
+    "source": "bdc77361"
+  },
+  "a0-01-alphabet/exercises/1/prompt": {
+    "text": "Which group of letters is pronounced sh?",
+    "source": "b9929be6"
+  },
+  "a0-01-alphabet/exercises/2/explanation": {
+    "text": "Four is written [[vier]], with a [[v]] that is pronounced f here. Many words start with a [[v]] that sounds like f: [[Vater]], [[viel]].",
+    "source": "acdfcf46"
+  },
+  "a0-01-alphabet/exercises/2/translation": {
+    "text": "one, two, three, four",
+    "source": "6d015953"
+  },
+  "a0-01-alphabet/exercises/3/explanation": {
+    "text": "In a statement the subject comes first, then the verb: [[Das Buch]], then [[ist]], then [[neu]]. Note that [[Buch]] starts with a capital letter because it is a noun.",
+    "source": "33d3637a"
+  },
+  "a0-01-alphabet/exercises/3/translation": {
+    "text": "The book is new.",
+    "source": "4abba569"
+  },
+  "a0-01-alphabet/exercises/4/explanation": {
+    "text": "[[Straße]] is written with [[ß]], which is pronounced as a sharp s. If you can’t find [[ß]] on your keyboard, write [[ss]]: [[Strasse]].",
+    "source": "349744f6"
+  },
+  "a0-01-alphabet/exercises/4/prompt": {
+    "text": "Write the word “street” in German (without the article). Hint: it contains [[ß]].",
+    "source": "8bad7dd0"
+  },
+  "a0-01-alphabet/quiz/0/prompt": {
+    "text": "The letter [[ß]] is pronounced like:",
+    "source": "92772973"
+  },
+  "a0-01-alphabet/quiz/0/answer": {
+    "text": "a sharp s ([[ss]])",
+    "source": "31851447"
+  },
+  "a0-01-alphabet/quiz/0/distractors/0": {
+    "text": "b",
+    "source": "87d5539d"
+  },
+  "a0-01-alphabet/quiz/0/distractors/1": {
+    "text": "z",
+    "source": "8dd55d0f"
+  },
+  "a0-01-alphabet/quiz/1/prompt": {
+    "text": "How is [[ei]] pronounced in this word?",
+    "source": "acd9eb69"
+  },
+  "a0-01-alphabet/quiz/1/answer": {
+    "text": "like “eye”",
+    "source": "2e762c68"
+  },
+  "a0-01-alphabet/quiz/1/distractors/0": {
+    "text": "a long ee",
+    "source": "25fd38da"
+  },
+  "a0-01-alphabet/quiz/1/distractors/1": {
+    "text": "oy",
+    "source": "d2ae7e7a"
+  },
+  "a0-01-alphabet/quiz/2/prompt": {
+    "text": "How is [[ie]] pronounced in this word?",
+    "source": "81757229"
+  },
+  "a0-01-alphabet/quiz/2/answer": {
+    "text": "a long ee",
+    "source": "25fd38da"
+  },
+  "a0-01-alphabet/quiz/2/distractors/0": {
+    "text": "like “eye”",
+    "source": "2e762c68"
+  },
+  "a0-01-alphabet/quiz/2/distractors/1": {
+    "text": "ay",
+    "source": "b5499fc9"
+  },
+  "a0-01-alphabet/quiz/3/prompt": {
+    "text": "The word [[Zeit]] starts with the sound:",
+    "source": "8258bd01"
+  },
+  "a0-01-alphabet/quiz/3/answer": {
+    "text": "ts",
+    "source": "794ffd4a"
+  },
+  "a0-01-alphabet/quiz/3/distractors/0": {
+    "text": "z",
+    "source": "8dd55d0f"
+  },
+  "a0-01-alphabet/quiz/3/distractors/1": {
+    "text": "s",
+    "source": "8cd55b7c"
+  },
+  "a0-01-alphabet/quiz/4/translation": {
+    "text": "I go to school.",
+    "source": "b6c64fc8"
+  },
+  "a0-01-alphabet/support/0/explanation": {
+    "text": "In most German words the letter [[V]] is pronounced f: [[Vater]] (father), [[vier]] (four).",
+    "source": "ebeffb55"
+  },
+  "a0-01-alphabet/support/0/prompt": {
+    "text": "How is the letter [[V]] pronounced in this word?",
+    "source": "9ef1662e"
+  },
+  "a0-01-alphabet/support/0/answer": {
+    "text": "f",
+    "source": "7ad4938f"
+  },
+  "a0-01-alphabet/support/0/distractors/0": {
+    "text": "v",
+    "source": "07da9a4b"
+  },
+  "a0-01-alphabet/support/0/distractors/1": {
+    "text": "w",
+    "source": "81d49e94"
+  },
+  "a0-01-alphabet/support/1/explanation": {
+    "text": "The letter [[J]] is pronounced y: [[ja]] (yes), [[Januar]] (January).",
+    "source": "3b4127bd"
+  },
+  "a0-01-alphabet/support/1/prompt": {
+    "text": "How is the letter [[J]] pronounced in this word?",
+    "source": "92abd43a"
+  },
+  "a0-01-alphabet/support/1/answer": {
+    "text": "y",
+    "source": "83d4a1ba"
+  },
+  "a0-01-alphabet/support/1/distractors/0": {
+    "text": "j, as in “jam”",
+    "source": "83d54d51"
+  },
+  "a0-01-alphabet/support/1/distractors/1": {
+    "text": "kh",
+    "source": "81d54a2b"
+  },
+  "a0-01-alphabet/support/2/explanation": {
+    "text": "The letter [[Z]] is always pronounced ts: [[Zug]], [[zehn]], [[Zeit]]. The z sound of English is usually written with an [[s]] before a vowel: [[Sonne]].",
+    "source": "8cf7c3bb"
+  },
+  "a0-01-alphabet/support/2/prompt": {
+    "text": "Which sound does the word [[Zug]] (train) start with?",
+    "source": "fec10e3b"
+  },
+  "a0-01-alphabet/support/2/answer": {
+    "text": "ts",
+    "source": "794ffd4a"
+  },
+  "a0-01-alphabet/support/2/distractors/0": {
+    "text": "z",
+    "source": "8dd55d0f"
+  },
+  "a0-01-alphabet/support/2/distractors/1": {
+    "text": "s",
+    "source": "8ad55856"
+  },
+  "a0-01-alphabet/support/3/explanation": {
+    "text": "[[Wasser]] is written with [[W]] (pronounced v) and with [[ss]] after the short vowel [[a]].",
+    "source": "2a2f6388"
+  },
+  "a0-01-alphabet/support/3/translation": {
+    "text": "I drink water.",
+    "source": "3e858c9d"
+  },
+  "a0-01-alphabet/support/4/explanation": {
+    "text": "[[groß]] is written with [[ß]] after the long vowel [[o]]. The letter [[ß]] is pronounced as a sharp s.",
+    "source": "9ff6131f"
+  },
+  "a0-01-alphabet/support/4/prompt": {
+    "text": "Which is the correct spelling of the word for “big”?",
+    "source": "ddba8274"
+  },
+  "a0-01-alphabet/support/5/explanation": {
+    "text": "The group [[ei]] is always pronounced like “eye”: [[nein]] (no), [[drei]], [[mein]]. Don’t confuse it with [[ie]].",
+    "source": "dbcf46ad"
+  },
+  "a0-01-alphabet/support/5/prompt": {
+    "text": "How is [[ei]] pronounced in this word?",
+    "source": "acd9eb69"
+  },
+  "a0-01-alphabet/support/5/answer": {
+    "text": "like “eye”",
+    "source": "2e762c68"
+  },
+  "a0-01-alphabet/support/5/distractors/0": {
+    "text": "a long ee",
+    "source": "25fd38da"
+  },
+  "a0-01-alphabet/support/5/distractors/1": {
+    "text": "ay",
+    "source": "b5499fc9"
+  },
+  "a0-01-alphabet/support/6/explanation": {
+    "text": "The group [[ie]] is pronounced as a long ee: [[Liebe]] (love), [[vier]], [[sie]]. A tip for English speakers: say the name of the second letter: [[ie]] = “ee” and [[ei]] = “eye”.",
+    "source": "8d2ebc0e"
+  },
+  "a0-01-alphabet/support/6/prompt": {
+    "text": "How is [[ie]] pronounced in this word?",
+    "source": "81757229"
+  },
+  "a0-01-alphabet/support/6/answer": {
+    "text": "a long ee",
+    "source": "25fd38da"
+  },
+  "a0-01-alphabet/support/6/distractors/0": {
+    "text": "like “eye”",
+    "source": "2e762c68"
+  },
+  "a0-01-alphabet/support/6/distractors/1": {
+    "text": "oy",
+    "source": "d2ae7e7a"
+  },
+  "a0-01-alphabet/support/7/explanation": {
+    "text": "The group [[eu]] is pronounced oy: [[neu]] (new), [[heute]] (today), [[Euro]].",
+    "source": "8fdd9609"
+  },
+  "a0-01-alphabet/support/7/prompt": {
+    "text": "How is [[eu]] pronounced in this word?",
+    "source": "522ab8cd"
+  },
+  "a0-01-alphabet/support/7/answer": {
+    "text": "oy",
+    "source": "d2ae7e7a"
+  },
+  "a0-01-alphabet/support/7/distractors/0": {
+    "text": "ee-oo",
+    "source": "be49adf4"
+  },
+  "a0-01-alphabet/support/7/distractors/1": {
+    "text": "like “eye”",
+    "source": "2e762c68"
+  },
+  "a0-01-alphabet/support/8/explanation": {
+    "text": "The group [[au]] is pronounced ow, as in “cow”: [[Haus]] (house), [[Frau]] (woman), [[auch]] (also).",
+    "source": "d2cfc41f"
+  },
+  "a0-01-alphabet/support/8/prompt": {
+    "text": "How is [[au]] pronounced in this word?",
+    "source": "7c8feb71"
+  },
+  "a0-01-alphabet/support/8/answer": {
+    "text": "ow, as in “cow”",
+    "source": "30762f8e"
+  },
+  "a0-01-alphabet/support/8/distractors/0": {
+    "text": "a short o",
+    "source": "3eb4e370"
+  },
+  "a0-01-alphabet/support/8/distractors/1": {
+    "text": "ee",
+    "source": "d5f585a5"
+  },
+  "a0-01-alphabet/support/9/explanation": {
+    "text": "Three is written [[drei]] with [[ei]] and sounds like “dry”. The spellings [[drie]] and [[drai]] are wrong.",
+    "source": "26ec306a"
+  },
+  "a0-01-alphabet/support/9/translation": {
+    "text": "I have three children.",
+    "source": "2f6365b6"
+  },
+  "a0-01-alphabet/support/10/explanation": {
+    "text": "The group [[sch]] is pronounced sh anywhere in a word: [[Fisch]] (fish), [[Schule]] (school).",
+    "source": "7f333054"
+  },
+  "a0-01-alphabet/support/10/prompt": {
+    "text": "How is [[sch]] pronounced in this word?",
+    "source": "52b0295f"
+  },
+  "a0-01-alphabet/support/10/answer": {
+    "text": "sh",
+    "source": "8bd559e9"
+  },
+  "a0-01-alphabet/support/10/distractors/0": {
+    "text": "sk",
+    "source": "d67745a6"
+  },
+  "a0-01-alphabet/support/10/distractors/1": {
+    "text": "s",
+    "source": "8cd55b7c"
+  },
+  "a0-01-alphabet/support/11/explanation": {
+    "text": "After [[a]], [[o]], [[u]] and [[au]], [[ch]] is pronounced kh: [[Buch]], [[acht]], [[auch]].",
+    "source": "06c619d8"
+  },
+  "a0-01-alphabet/support/11/prompt": {
+    "text": "How is [[ch]] pronounced in this word?",
+    "source": "76a235e2"
+  },
+  "a0-01-alphabet/support/11/answer": {
+    "text": "kh",
+    "source": "81d54a2b"
+  },
+  "a0-01-alphabet/support/11/distractors/0": {
+    "text": "sh",
+    "source": "8bd559e9"
+  },
+  "a0-01-alphabet/support/11/distractors/1": {
+    "text": "k",
+    "source": "7cd496b5"
+  },
+  "a0-01-alphabet/support/12/explanation": {
+    "text": "At the start of a word, [[sp]] is pronounced shp and [[st]] is pronounced sht: [[Sport]], [[Stadt]], [[Straße]].",
+    "source": "7e96918a"
+  },
+  "a0-01-alphabet/support/12/prompt": {
+    "text": "Which sound does the word [[Sport]] start with?",
+    "source": "9a9b442a"
+  },
+  "a0-01-alphabet/support/12/answer": {
+    "text": "shp",
+    "source": "e47ced76"
+  },
+  "a0-01-alphabet/support/12/distractors/0": {
+    "text": "sp",
+    "source": "32922a6f"
+  },
+  "a0-01-alphabet/support/12/distractors/1": {
+    "text": "zb",
+    "source": "2de72e15"
+  },
+  "a0-01-alphabet/support/13/explanation": {
+    "text": "School, [[Schule]], is written with [[sch]] for the sh sound. The group [[sh]] is not used in German.",
+    "source": "929d2b43"
+  },
+  "a0-01-alphabet/support/13/translation": {
+    "text": "We go to school.",
+    "source": "84b1e44a"
+  },
+  "a0-01-alphabet/support/14/explanation": {
+    "text": "The subject [[Der Fisch]], then the verb [[ist]], then the adjective [[frisch]]. In both [[Fisch]] and [[frisch]], [[sch]] is pronounced sh.",
+    "source": "b0e90e36"
+  },
+  "a0-01-alphabet/support/14/translation": {
+    "text": "The fish is fresh.",
+    "source": "2e80be68"
+  },
+  "word/das Buch/meaning": {
+    "text": "the book",
+    "source": "5c4d1c56"
+  },
+  "word/das Buch/exampleTranslation": {
+    "text": "The book is new.",
+    "source": "4abba569"
+  },
+  "word/das Wasser/meaning": {
+    "text": "the water",
+    "source": "9c7c7345"
+  },
+  "word/das Wasser/exampleTranslation": {
+    "text": "I drink water.",
+    "source": "3e858c9d"
+  },
+  "word/die Schule/meaning": {
+    "text": "the school",
+    "source": "58513717"
+  },
+  "word/die Schule/exampleTranslation": {
+    "text": "The school is big.",
+    "source": "ccf7f044"
+  },
+  "word/das Haus/meaning": {
+    "text": "the house",
+    "source": "238a1264"
+  },
+  "word/das Haus/exampleTranslation": {
+    "text": "The house is beautiful.",
+    "source": "446b25c6"
+  },
+  "word/der Fisch/meaning": {
+    "text": "the fish",
+    "source": "32de62fd"
+  },
+  "word/der Fisch/exampleTranslation": {
+    "text": "The fish is fresh.",
+    "source": "2e80be68"
+  },
+  "word/die Straße/meaning": {
+    "text": "the street",
+    "source": "6465f724"
+  },
+  "word/die Straße/exampleTranslation": {
+    "text": "The street is long.",
+    "source": "9a06e1e0"
+  },
+  "word/die Zeitung/meaning": {
+    "text": "the newspaper",
+    "source": "e049ae4b"
+  },
+  "word/die Zeitung/exampleTranslation": {
+    "text": "Grandpa is reading the newspaper.",
+    "source": "2eb4c110"
+  },
+  "word/der Zug/meaning": {
+    "text": "the train",
+    "source": "ef47e91d"
+  },
+  "word/der Zug/exampleTranslation": {
+    "text": "The train is coming.",
+    "source": "02803614"
+  },
+  "word/das Auto/meaning": {
+    "text": "the car",
+    "source": "a90da00e"
+  },
+  "word/das Auto/exampleTranslation": {
+    "text": "The car is red.",
+    "source": "2354c098"
+  },
+  "word/der Apfel/meaning": {
+    "text": "the apple",
+    "source": "a4be55b8"
+  },
+  "word/der Apfel/exampleTranslation": {
+    "text": "The apple is sweet.",
+    "source": "61c5cae2"
+  },
+  "word/das Brot/meaning": {
+    "text": "the bread",
+    "source": "83dc4f51"
+  },
+  "word/das Brot/exampleTranslation": {
+    "text": "The bread is fresh.",
+    "source": "4f20ab21"
+  },
+  "word/die Milch/meaning": {
+    "text": "the milk",
+    "source": "939c8ac4"
+  },
+  "word/die Milch/exampleTranslation": {
+    "text": "The milk is cold.",
+    "source": "fd51895b"
+  },
+  "word/der Käse/meaning": {
+    "text": "the cheese",
+    "source": "e42233aa"
+  },
+  "word/der Käse/exampleTranslation": {
+    "text": "The cheese is good.",
+    "source": "aece16bc"
+  },
+  "word/die Tür/meaning": {
+    "text": "the door",
+    "source": "35b1b080"
+  },
+  "word/die Tür/exampleTranslation": {
+    "text": "The door is open.",
+    "source": "119385ca"
+  },
+  "word/der Stuhl/meaning": {
+    "text": "the chair",
+    "source": "40925898"
+  },
+  "word/der Stuhl/exampleTranslation": {
+    "text": "The chair is new.",
+    "source": "0da8cb63"
+  },
+  "word/der Tisch/meaning": {
+    "text": "the table",
+    "source": "bacba54e"
+  },
+  "word/der Tisch/exampleTranslation": {
+    "text": "The table is small.",
+    "source": "a4a4126e"
+  },
+  "word/das Fenster/meaning": {
+    "text": "the window",
+    "source": "b76cca1e"
+  },
+  "word/das Fenster/exampleTranslation": {
+    "text": "The window is closed.",
+    "source": "1f0d594f"
+  },
+  "word/die Stadt/meaning": {
+    "text": "the city",
+    "source": "b2a1be7d"
+  },
+  "word/die Stadt/exampleTranslation": {
+    "text": "The city is beautiful.",
+    "source": "8ce3c48a"
+  },
+  "word/das Land/meaning": {
+    "text": "the country",
+    "source": "4c12b195"
+  },
+  "word/das Land/exampleTranslation": {
+    "text": "Germany is a country in Europe.",
+    "source": "cec64ef1"
+  },
+  "word/der Ball/meaning": {
+    "text": "the ball",
+    "source": "8f1938fd"
+  },
+  "word/der Ball/exampleTranslation": {
+    "text": "The ball is round.",
+    "source": "eb89143e"
+  },
+  "word/die Uhr/meaning": {
+    "text": "the clock",
+    "source": "740ba301"
+  },
+  "word/die Uhr/exampleTranslation": {
+    "text": "The clock is new.",
+    "source": "286fae1f"
+  },
+  "word/der Sport/meaning": {
+    "text": "the sport",
+    "source": "a037c201"
+  },
+  "word/der Sport/exampleTranslation": {
+    "text": "I like doing sport.",
+    "source": "965d470d"
+  },
+  "word/das Bett/meaning": {
+    "text": "the bed",
+    "source": "4041a923"
+  },
+  "word/das Bett/exampleTranslation": {
+    "text": "The bed is comfortable.",
+    "source": "1b92d472"
+  },
+  "word/die Liebe/meaning": {
+    "text": "the love",
+    "source": "9c28e324"
+  },
+  "word/die Liebe/exampleTranslation": {
+    "text": "Love is important.",
+    "source": "b28d82d8"
+  },
+  "word/neu/meaning": {
+    "text": "new",
+    "source": "12cfd99e"
+  },
+  "word/neu/exampleTranslation": {
+    "text": "The mobile phone is new.",
+    "source": "397e6bc3"
+  },
+  "word/lang/meaning": {
+    "text": "long",
+    "source": "0f362b13"
+  },
+  "word/lang/exampleTranslation": {
+    "text": "The train is long.",
+    "source": "1e1e5429"
+  },
+  "word/groß/meaning": {
+    "text": "big",
+    "source": "8c07142d"
+  },
+  "word/groß/exampleTranslation": {
+    "text": "Berlin is big.",
+    "source": "63901eb4"
+  },
+  "word/klein/meaning": {
+    "text": "small",
+    "source": "b3f6d440"
+  },
+  "word/klein/exampleTranslation": {
+    "text": "The flat is small.",
+    "source": "b56ef69d"
+  },
+  "word/schön/meaning": {
+    "text": "beautiful",
+    "source": "c0354f9d"
+  },
+  "word/schön/exampleTranslation": {
+    "text": "The weather is lovely.",
+    "source": "9237e3e8"
+  },
+  "word/frisch/meaning": {
+    "text": "fresh",
+    "source": "4d5dc673"
+  },
+  "word/frisch/exampleTranslation": {
+    "text": "The salad is fresh.",
+    "source": "2c89f44a"
+  }
+}

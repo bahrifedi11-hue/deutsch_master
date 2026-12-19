@@ -1,0 +1,630 @@
+{
+  "a0-02-greetings/title": {
+    "text": "Greetings",
+    "source": "d98741f0"
+  },
+  "a0-02-greetings/sections/0/title": {
+    "text": "Greetings by time of day",
+    "source": "4c19929a"
+  },
+  "a0-02-greetings/sections/0/body": {
+    "text": "In Germany the greeting changes with the time of day. The word [[Guten]] means “good”:",
+    "source": "ab6d8e20"
+  },
+  "a0-02-greetings/sections/0/phrases/0/translation": {
+    "text": "Good morning (until about eleven o’clock)",
+    "source": "0bdcb91a"
+  },
+  "a0-02-greetings/sections/0/phrases/1/translation": {
+    "text": "Good day (during the day, slightly formal)",
+    "source": "cfa87b03"
+  },
+  "a0-02-greetings/sections/0/phrases/2/translation": {
+    "text": "Good evening (from about six in the evening)",
+    "source": "cd5fa588"
+  },
+  "a0-02-greetings/sections/0/phrases/3/translation": {
+    "text": "Good night (only before going to sleep)",
+    "source": "cd5398da"
+  },
+  "a0-02-greetings/sections/1/title": {
+    "text": "Formal or informal?",
+    "source": "1e4f513b"
+  },
+  "a0-02-greetings/sections/1/body": {
+    "text": "With friends, family and people your own age you say [[Hallo!]] (hello). In the south (Bavaria and Austria) you will also hear [[Servus!]] and [[Grüß Gott!]].\nWith people you don’t know, at work and in offices, use [[Guten Tag!]].\nGerman also has two words for “you”: [[du]] is informal, and [[Sie]] is formal and is always written with a capital letter.",
+    "source": "9db7a958"
+  },
+  "a0-02-greetings/sections/2/title": {
+    "text": "How are you?",
+    "source": "c88233f6"
+  },
+  "a0-02-greetings/sections/2/body": {
+    "text": "To ask how someone is, and to answer:",
+    "source": "d94f6d6e"
+  },
+  "a0-02-greetings/sections/2/phrases/0/translation": {
+    "text": "How are you? (formal)",
+    "source": "55b7fa60"
+  },
+  "a0-02-greetings/sections/2/phrases/1/translation": {
+    "text": "How’s it going? (informal)",
+    "source": "6a7413da"
+  },
+  "a0-02-greetings/sections/2/phrases/2/translation": {
+    "text": "Fine, thanks!",
+    "source": "d100e382"
+  },
+  "a0-02-greetings/sections/2/phrases/3/translation": {
+    "text": "Very well!",
+    "source": "1d7f6b58"
+  },
+  "a0-02-greetings/sections/2/phrases/4/translation": {
+    "text": "So-so.",
+    "source": "79a3efeb"
+  },
+  "a0-02-greetings/sections/2/phrases/5/translation": {
+    "text": "Not so good.",
+    "source": "c297222f"
+  },
+  "a0-02-greetings/sections/2/phrases/6/translation": {
+    "text": "And you? (informal / formal)",
+    "source": "38b14641"
+  },
+  "a0-02-greetings/sections/3/title": {
+    "text": "Saying goodbye",
+    "source": "04801bef"
+  },
+  "a0-02-greetings/sections/3/body": {
+    "text": "And when you leave, you say:",
+    "source": "787ca92b"
+  },
+  "a0-02-greetings/sections/3/phrases/0/translation": {
+    "text": "Goodbye (formal)",
+    "source": "19b6d083"
+  },
+  "a0-02-greetings/sections/3/phrases/1/translation": {
+    "text": "Bye (informal)",
+    "source": "62a792bc"
+  },
+  "a0-02-greetings/sections/3/phrases/2/translation": {
+    "text": "See you later",
+    "source": "80eaaa8b"
+  },
+  "a0-02-greetings/sections/3/phrases/3/translation": {
+    "text": "See you tomorrow",
+    "source": "3204d1b0"
+  },
+  "a0-02-greetings/sections/3/phrases/4/translation": {
+    "text": "See you soon",
+    "source": "5efe7ef4"
+  },
+  "a0-02-greetings/examples/0/translation": {
+    "text": "Good morning, Mrs Müller!",
+    "source": "c2d832a0"
+  },
+  "a0-02-greetings/examples/1/translation": {
+    "text": "Hello, Sami! How’s it going?",
+    "source": "d1ff1f05"
+  },
+  "a0-02-greetings/examples/2/translation": {
+    "text": "Fine, thanks! And you?",
+    "source": "0bd4a096"
+  },
+  "a0-02-greetings/examples/3/translation": {
+    "text": "Good day! How are you?",
+    "source": "82dfbe06"
+  },
+  "a0-02-greetings/examples/4/translation": {
+    "text": "Very well, thank you! And you?",
+    "source": "ebef634c"
+  },
+  "a0-02-greetings/examples/5/translation": {
+    "text": "Good evening!",
+    "source": "879cd011"
+  },
+  "a0-02-greetings/examples/6/translation": {
+    "text": "Bye, see you tomorrow!",
+    "source": "a2d5edea"
+  },
+  "a0-02-greetings/examples/7/translation": {
+    "text": "Goodbye, Mr Schmidt!",
+    "source": "6bcf9ce8"
+  },
+  "a0-02-greetings/examples/8/translation": {
+    "text": "Good night!",
+    "source": "1f797eec"
+  },
+  "a0-02-greetings/exercises/0/explanation": {
+    "text": "We say [[Guten Morgen!]] in the morning, [[Guten Tag!]] during the day and [[Guten Abend!]] in the evening. [[Gute Nacht!]] is only used before going to sleep.",
+    "source": "1c330cec"
+  },
+  "a0-02-greetings/exercises/0/prompt": {
+    "text": "It is eight in the morning and you walk into an office. What do you say?",
+    "source": "cbfed10c"
+  },
+  "a0-02-greetings/exercises/1/explanation": {
+    "text": "[[Tschüss!]] is an informal goodbye for friends and family. With strangers or at work we say [[Auf Wiedersehen!]].",
+    "source": "5f58b731"
+  },
+  "a0-02-greetings/exercises/1/prompt": {
+    "text": "What does this expression mean?",
+    "source": "7507232d"
+  },
+  "a0-02-greetings/exercises/1/answer": {
+    "text": "Bye (informal)",
+    "source": "62a792bc"
+  },
+  "a0-02-greetings/exercises/1/distractors/0": {
+    "text": "Hello",
+    "source": "759f828a"
+  },
+  "a0-02-greetings/exercises/1/distractors/1": {
+    "text": "Thank you",
+    "source": "30b32393"
+  },
+  "a0-02-greetings/exercises/2/explanation": {
+    "text": "In the formal question we say [[Wie geht es Ihnen?]], because [[Ihnen]] is a form of the formal [[Sie]]. With a friend we say [[Wie geht es dir?]]. [[du]] does not fit here.",
+    "source": "a053f396"
+  },
+  "a0-02-greetings/exercises/2/translation": {
+    "text": "How are you?",
+    "source": "55b7fa60"
+  },
+  "a0-02-greetings/exercises/3/explanation": {
+    "text": "The usual answer is [[Gut, danke!]], and then we return the question with [[Und dir?]] (And you?). With someone formal we say [[Und Ihnen?]].",
+    "source": "73a91936"
+  },
+  "a0-02-greetings/exercises/3/translation": {
+    "text": "Fine, thanks! And you?",
+    "source": "0bd4a096"
+  },
+  "a0-02-greetings/exercises/4/explanation": {
+    "text": "“Thank you” in German is [[danke]], and more warmly [[danke schön]]. The reply is [[bitte]] (you’re welcome).",
+    "source": "0e992359"
+  },
+  "a0-02-greetings/exercises/4/prompt": {
+    "text": "Write in German: “thank you”",
+    "source": "f11df206"
+  },
+  "a0-02-greetings/quiz/0/prompt": {
+    "text": "To say goodbye to your teacher formally, you say:",
+    "source": "4347ea90"
+  },
+  "a0-02-greetings/quiz/1/prompt": {
+    "text": "When do you say [[Gute Nacht!]]?",
+    "source": "a845b589"
+  },
+  "a0-02-greetings/quiz/1/answer": {
+    "text": "Before going to sleep",
+    "source": "009046e5"
+  },
+  "a0-02-greetings/quiz/1/distractors/0": {
+    "text": "When you meet someone in the evening",
+    "source": "5d6be44f"
+  },
+  "a0-02-greetings/quiz/1/distractors/1": {
+    "text": "In the morning",
+    "source": "45bed1d5"
+  },
+  "a0-02-greetings/quiz/2/translation": {
+    "text": "Good evening!",
+    "source": "879cd011"
+  },
+  "a0-02-greetings/quiz/3/prompt": {
+    "text": "What does this expression mean?",
+    "source": "7507232d"
+  },
+  "a0-02-greetings/quiz/3/answer": {
+    "text": "How’s it going?",
+    "source": "ab819a02"
+  },
+  "a0-02-greetings/quiz/3/distractors/0": {
+    "text": "What is your name?",
+    "source": "c0898039"
+  },
+  "a0-02-greetings/quiz/3/distractors/1": {
+    "text": "Where are you from?",
+    "source": "dca21d52"
+  },
+  "a0-02-greetings/quiz/4/translation": {
+    "text": "How are you?",
+    "source": "55b7fa60"
+  },
+  "a0-02-greetings/support/0/explanation": {
+    "text": "In the evening we say [[Guten Abend!]] when we meet someone. [[Gute Nacht!]] is a goodbye before going to sleep.",
+    "source": "b4ca06b4"
+  },
+  "a0-02-greetings/support/0/prompt": {
+    "text": "It is seven in the evening and you meet your neighbour. What do you say?",
+    "source": "097fc64e"
+  },
+  "a0-02-greetings/support/1/explanation": {
+    "text": "[[Guten Tag!]] is a formal greeting for the daytime, roughly from noon until the evening. [[Tag]] means “day”.",
+    "source": "4d6aab2a"
+  },
+  "a0-02-greetings/support/1/prompt": {
+    "text": "What does this greeting mean?",
+    "source": "0dc7411e"
+  },
+  "a0-02-greetings/support/1/answer": {
+    "text": "Good day",
+    "source": "ad72bacc"
+  },
+  "a0-02-greetings/support/1/distractors/0": {
+    "text": "Good night",
+    "source": "881688c5"
+  },
+  "a0-02-greetings/support/1/distractors/1": {
+    "text": "Good morning",
+    "source": "1fc34da6"
+  },
+  "a0-02-greetings/support/2/explanation": {
+    "text": "Before going to sleep we say [[Gute Nacht!]]. Note: [[Gute]] has no [[n]] because [[Nacht]] is feminine, while [[Guten Morgen]] and [[Guten Abend]] have an [[n]].",
+    "source": "f0af6740"
+  },
+  "a0-02-greetings/support/2/translation": {
+    "text": "Good night! Sleep well.",
+    "source": "b9de08dd"
+  },
+  "a0-02-greetings/support/3/explanation": {
+    "text": "We say [[Guten Morgen]], [[Guten Tag]] and [[Guten Abend]] with [[Guten]], but [[Gute Nacht]] with [[Gute]]. Learn each greeting as a whole.",
+    "source": "3ef75309"
+  },
+  "a0-02-greetings/support/3/translation": {
+    "text": "Good morning, Mrs Weber!",
+    "source": "13a95b51"
+  },
+  "a0-02-greetings/support/4/explanation": {
+    "text": "[[der Morgen]] means the morning, so [[Guten Morgen!]] is the morning greeting.",
+    "source": "db4c02a9"
+  },
+  "a0-02-greetings/support/4/prompt": {
+    "text": "When do you say [[Guten Morgen!]]?",
+    "source": "e5f57ca9"
+  },
+  "a0-02-greetings/support/4/answer": {
+    "text": "In the morning",
+    "source": "45bed1d5"
+  },
+  "a0-02-greetings/support/4/distractors/0": {
+    "text": "In the evening",
+    "source": "3469d291"
+  },
+  "a0-02-greetings/support/4/distractors/1": {
+    "text": "Before going to sleep",
+    "source": "009046e5"
+  },
+  "a0-02-greetings/support/5/explanation": {
+    "text": "With friends we say [[Tschüss!]] (informal). [[Auf Wiedersehen!]] is for formal situations, and [[Guten Tag!]] is for meeting someone, not for saying goodbye.",
+    "source": "b0cee2fd"
+  },
+  "a0-02-greetings/support/5/prompt": {
+    "text": "You say goodbye to your friend after school. What do you say?",
+    "source": "42956594"
+  },
+  "a0-02-greetings/support/6/explanation": {
+    "text": "With a doctor, a boss or anyone you don’t know well, we use the formal form [[Ihnen]]: [[Wie geht es Ihnen?]]",
+    "source": "aaccb5e8"
+  },
+  "a0-02-greetings/support/6/prompt": {
+    "text": "You ask your doctor how he is. What do you say?",
+    "source": "c155a00d"
+  },
+  "a0-02-greetings/support/7/explanation": {
+    "text": "With a friend we say [[Und dir?]], and with someone formal [[Und Ihnen?]]. [[du]] does not fit in this question.",
+    "source": "bc82a7b6"
+  },
+  "a0-02-greetings/support/7/translation": {
+    "text": "And you? – I’m fine too, thanks. (with a friend)",
+    "source": "1663189d"
+  },
+  "a0-02-greetings/support/8/explanation": {
+    "text": "[[Guten Tag!]] is a formal daytime greeting. [[Hallo!]] is an informal greeting, and [[Tschüss!]] is for saying goodbye, not for meeting.",
+    "source": "2a99762d"
+  },
+  "a0-02-greetings/support/8/prompt": {
+    "text": "Which formal greeting do we use during the day?",
+    "source": "00ba2bd4"
+  },
+  "a0-02-greetings/support/9/explanation": {
+    "text": "The formal goodbye [[Auf Wiedersehen]], then the name of the person with [[Frau]] (Mrs) or [[Herr]] (Mr).",
+    "source": "77e60f68"
+  },
+  "a0-02-greetings/support/9/translation": {
+    "text": "Goodbye, Mrs Schmidt!",
+    "source": "b80ef16f"
+  },
+  "a0-02-greetings/support/10/explanation": {
+    "text": "[[Es geht.]] means “so-so” or “not too bad”. [[Sehr gut!]] = very well, and [[Schlecht.]] = bad.",
+    "source": "c5a42b71"
+  },
+  "a0-02-greetings/support/10/prompt": {
+    "text": "What does this answer mean?",
+    "source": "c61382cc"
+  },
+  "a0-02-greetings/support/10/answer": {
+    "text": "So-so",
+    "source": "0c30af67"
+  },
+  "a0-02-greetings/support/10/distractors/0": {
+    "text": "Very well",
+    "source": "56495e69"
+  },
+  "a0-02-greetings/support/10/distractors/1": {
+    "text": "Very bad",
+    "source": "6be5e571"
+  },
+  "a0-02-greetings/support/11/explanation": {
+    "text": "We say [[Mir geht es gut]] (literally: it goes well for me). [[schlecht]] is the opposite of [[gut]].",
+    "source": "928ca5f2"
+  },
+  "a0-02-greetings/support/11/prompt": {
+    "text": "How do you say “I’m fine, thank you” in German?",
+    "source": "8b359429"
+  },
+  "a0-02-greetings/support/12/explanation": {
+    "text": "The question is fixed: [[Wie geht es dir?]] The verb [[geht]] ends in [[-t]] because the subject is [[es]].",
+    "source": "7bf0ac17"
+  },
+  "a0-02-greetings/support/12/translation": {
+    "text": "How are you?",
+    "source": "c88233f6"
+  },
+  "a0-02-greetings/support/13/explanation": {
+    "text": "The second sentence, [[Ich bin krank]] (I am ill), shows that the person is not well: [[schlecht]].",
+    "source": "2ef2250c"
+  },
+  "a0-02-greetings/support/13/translation": {
+    "text": "I’m not well. I am ill.",
+    "source": "e5421ba3"
+  },
+  "a0-02-greetings/support/14/explanation": {
+    "text": "The question starts with the question word [[Wie]], then the verb [[geht]], then [[es]], then [[dir]].",
+    "source": "76307ca7"
+  },
+  "a0-02-greetings/support/14/translation": {
+    "text": "How are you?",
+    "source": "c88233f6"
+  },
+  "word/Hallo!/meaning": {
+    "text": "hello",
+    "source": "759f828a"
+  },
+  "word/Hallo!/exampleTranslation": {
+    "text": "Hello, Anna!",
+    "source": "8a33511f"
+  },
+  "word/Guten Morgen!/meaning": {
+    "text": "good morning",
+    "source": "1fc34da6"
+  },
+  "word/Guten Morgen!/exampleTranslation": {
+    "text": "Good morning, Mr Braun!",
+    "source": "be058f58"
+  },
+  "word/Guten Tag!/meaning": {
+    "text": "good day",
+    "source": "ad72bacc"
+  },
+  "word/Guten Tag!/exampleTranslation": {
+    "text": "Good day, Mrs Weber!",
+    "source": "9246734b"
+  },
+  "word/Guten Abend!/meaning": {
+    "text": "good evening",
+    "source": "12927e6a"
+  },
+  "word/Guten Abend!/exampleTranslation": {
+    "text": "Good evening! How are you?",
+    "source": "8bc7404e"
+  },
+  "word/Gute Nacht!/meaning": {
+    "text": "good night",
+    "source": "881688c5"
+  },
+  "word/Gute Nacht!/exampleTranslation": {
+    "text": "Good night, Mum!",
+    "source": "1a564ce6"
+  },
+  "word/Tschüss!/meaning": {
+    "text": "bye (informal)",
+    "source": "62a792bc"
+  },
+  "word/Tschüss!/exampleTranslation": {
+    "text": "Bye, see you tomorrow!",
+    "source": "2b579c3a"
+  },
+  "word/Auf Wiedersehen!/meaning": {
+    "text": "goodbye (formal)",
+    "source": "19b6d083"
+  },
+  "word/Auf Wiedersehen!/exampleTranslation": {
+    "text": "Goodbye, Mr Klein!",
+    "source": "deafdc91"
+  },
+  "word/Bis später!/meaning": {
+    "text": "see you later",
+    "source": "80eaaa8b"
+  },
+  "word/Bis später!/exampleTranslation": {
+    "text": "I’m going now. See you later!",
+    "source": "f33fd8d7"
+  },
+  "word/Bis morgen!/meaning": {
+    "text": "see you tomorrow",
+    "source": "47c2a8dc"
+  },
+  "word/Bis morgen!/exampleTranslation": {
+    "text": "See you tomorrow at school!",
+    "source": "96144588"
+  },
+  "word/danke/meaning": {
+    "text": "thank you",
+    "source": "30b32393"
+  },
+  "word/danke/exampleTranslation": {
+    "text": "Thank you for the tea!",
+    "source": "a8df3214"
+  },
+  "word/bitte/meaning": {
+    "text": "please / you’re welcome",
+    "source": "a72b1545"
+  },
+  "word/bitte/exampleTranslation": {
+    "text": "A water, please.",
+    "source": "6aa0680f"
+  },
+  "word/Entschuldigung!/meaning": {
+    "text": "excuse me / sorry",
+    "source": "f64c9c28"
+  },
+  "word/Entschuldigung!/exampleTranslation": {
+    "text": "Excuse me, where is the station?",
+    "source": "46475811"
+  },
+  "word/ja/meaning": {
+    "text": "yes",
+    "source": "a1fd98ef"
+  },
+  "word/ja/exampleTranslation": {
+    "text": "Yes, that is right.",
+    "source": "b7efef06"
+  },
+  "word/nein/meaning": {
+    "text": "no",
+    "source": "8c6bcccd"
+  },
+  "word/nein/exampleTranslation": {
+    "text": "No, thank you.",
+    "source": "eb2df389"
+  },
+  "word/gut/meaning": {
+    "text": "good / well",
+    "source": "86acecb2"
+  },
+  "word/gut/exampleTranslation": {
+    "text": "I’m fine.",
+    "source": "cbd16bfe"
+  },
+  "word/schlecht/meaning": {
+    "text": "bad",
+    "source": "a105065f"
+  },
+  "word/schlecht/exampleTranslation": {
+    "text": "I’m not feeling well today.",
+    "source": "ed00ad66"
+  },
+  "word/sehr/meaning": {
+    "text": "very",
+    "source": "eed81ef9"
+  },
+  "word/sehr/exampleTranslation": {
+    "text": "That is very good!",
+    "source": "c720afff"
+  },
+  "word/auch/meaning": {
+    "text": "also, too",
+    "source": "d2177d6c"
+  },
+  "word/auch/exampleTranslation": {
+    "text": "I’m fine too.",
+    "source": "adaa4889"
+  },
+  "word/und/meaning": {
+    "text": "and",
+    "source": "81d49e94"
+  },
+  "word/und/exampleTranslation": {
+    "text": "Fine, thanks. And you?",
+    "source": "1ed9feb1"
+  },
+  "word/Willkommen!/meaning": {
+    "text": "welcome",
+    "source": "4460d568"
+  },
+  "word/Willkommen!/exampleTranslation": {
+    "text": "Welcome to Berlin!",
+    "source": "ed021438"
+  },
+  "word/Wie geht's?/meaning": {
+    "text": "how’s it going?",
+    "source": "ab819a02"
+  },
+  "word/Wie geht's?/exampleTranslation": {
+    "text": "Hello Tim, how’s it going?",
+    "source": "4ae9805a"
+  },
+  "word/Es geht./meaning": {
+    "text": "so-so",
+    "source": "0c30af67"
+  },
+  "word/Es geht./exampleTranslation": {
+    "text": "How are you? – So-so.",
+    "source": "d070f4b1"
+  },
+  "word/der Morgen/meaning": {
+    "text": "the morning",
+    "source": "ed12aba8"
+  },
+  "word/der Morgen/exampleTranslation": {
+    "text": "The morning is cold.",
+    "source": "25a1ce27"
+  },
+  "word/der Abend/meaning": {
+    "text": "the evening",
+    "source": "7d751f3c"
+  },
+  "word/der Abend/exampleTranslation": {
+    "text": "The evening is quiet.",
+    "source": "125d744c"
+  },
+  "word/die Nacht/meaning": {
+    "text": "the night",
+    "source": "05f7f0d6"
+  },
+  "word/die Nacht/exampleTranslation": {
+    "text": "The night is long.",
+    "source": "ea3cea26"
+  },
+  "word/der Herr/meaning": {
+    "text": "Mr / the gentleman",
+    "source": "938f25cc"
+  },
+  "word/der Herr/exampleTranslation": {
+    "text": "Mr Braun is a teacher.",
+    "source": "d7d64cee"
+  },
+  "word/die Frau/meaning": {
+    "text": "Mrs / the woman",
+    "source": "f894bd59"
+  },
+  "word/die Frau/exampleTranslation": {
+    "text": "Mrs Weber lives here.",
+    "source": "47b66711"
+  },
+  "word/der Freund/meaning": {
+    "text": "the friend (male)",
+    "source": "dd97c17b"
+  },
+  "word/der Freund/exampleTranslation": {
+    "text": "This is my friend Ali.",
+    "source": "a74dd1d0"
+  },
+  "word/die Freundin/meaning": {
+    "text": "the friend (female)",
+    "source": "81cb7490"
+  },
+  "word/die Freundin/exampleTranslation": {
+    "text": "My friend’s name is Lea.",
+    "source": "2ee86aca"
+  },
+  "word/der Gruß/meaning": {
+    "text": "the greeting",
+    "source": "8e60a054"
+  },
+  "word/der Gruß/exampleTranslation": {
+    "text": "Best wishes to your family!",
+    "source": "7c582a0c"
+  }
+}
