@@ -140,6 +140,8 @@ void main() {
       'a1-02-present-regular',
       'a1-03-present-irregular',
       'a1-04-word-order',
+      'a1-05-questions',
+      'a1-06-articles',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

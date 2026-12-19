@@ -2,5 +2,501 @@
   "a1-05-questions/title": {
     "text": "Les questions et la langue de la classe",
     "source": "23b46da3"
+  },
+  "a1-05-questions/sections/0/title": {
+    "text": "La question oui / non : le verbe en premier",
+    "source": "5232cd4f"
+  },
+  "a1-05-questions/sections/0/body": {
+    "text": "Quand on peut répondre par « oui » ou « non », le verbe vient en première position, puis le sujet : [[Hast du ein Heft?]] – [[Ja.]] / [[Nein.]]",
+    "source": "cad0136e"
+  },
+  "a1-05-questions/sections/0/phrases/0/translation": {
+    "text": "Tu comprends ça ?",
+    "source": "2ade9332"
+  },
+  "a1-05-questions/sections/0/phrases/1/translation": {
+    "text": "L’exercice est facile ?",
+    "source": "ab2ce368"
+  },
+  "a1-05-questions/sections/0/phrases/2/translation": {
+    "text": "Tu as une question ?",
+    "source": "45e9f0c7"
+  },
+  "a1-05-questions/sections/1/title": {
+    "text": "doch : « si »",
+    "source": "d80feb9e"
+  },
+  "a1-05-questions/sections/1/body": {
+    "text": "Si la question est négative (avec [[nicht]] ou [[kein]]) et que ta réponse est positive, tu dis [[doch]] et pas [[ja]], exactement comme « si » en français :\n[[Hast du keinen Stift?]] – [[Doch!]] (Si, j’en ai un.)\n[[Hast du keinen Stift?]] – [[Nein.]] (Non, je n’en ai pas.)",
+    "source": "27e2bb49"
+  },
+  "a1-05-questions/sections/2/title": {
+    "text": "De nouveaux mots interrogatifs",
+    "source": "04f61332"
+  },
+  "a1-05-questions/sections/2/body": {
+    "text": "En plus de [[wer, was, wo, wie, wann, woher]], vus en A0 :\n[[wie lange]] pour la durée, [[wie oft]] pour la fréquence et [[was für ein]] pour le type de chose.\n[[wie viel]] pour ce qui ne se compte pas ([[Wie viel Zeit?]]), et [[wie viele]] pour ce qui se compte, avec un nom au pluriel ([[Wie viele Hefte?]]).",
+    "source": "990d409a"
+  },
+  "a1-05-questions/sections/2/phrases/0/translation": {
+    "text": "Combien de temps dure la pause ?",
+    "source": "eb6020ac"
+  },
+  "a1-05-questions/sections/2/phrases/1/translation": {
+    "text": "Tu as cours d’allemand combien de fois ?",
+    "source": "f6a407ea"
+  },
+  "a1-05-questions/sections/2/phrases/2/translation": {
+    "text": "Combien de pages a le livre ?",
+    "source": "0cb20d29"
+  },
+  "a1-05-questions/sections/2/phrases/3/translation": {
+    "text": "C’est quel genre de livre ?",
+    "source": "b036206e"
+  },
+  "a1-05-questions/sections/3/title": {
+    "text": "Des phrases utiles en classe",
+    "source": "97d60e95"
+  },
+  "a1-05-questions/sections/3/body": {
+    "text": "Si tu ne comprends pas quelque chose en cours, ces phrases vont t’aider.",
+    "source": "52f2b63f"
+  },
+  "a1-05-questions/sections/3/phrases/0/translation": {
+    "text": "Pardon ? (je n’ai pas entendu)",
+    "source": "a274f61a"
+  },
+  "a1-05-questions/sections/3/phrases/1/translation": {
+    "text": "Encore une fois, s’il vous plaît.",
+    "source": "f5b75ad7"
+  },
+  "a1-05-questions/sections/3/phrases/2/translation": {
+    "text": "Que veut dire … ?",
+    "source": "c3055419"
+  },
+  "a1-05-questions/sections/3/phrases/3/translation": {
+    "text": "Comment ça s’écrit ?",
+    "source": "bfcaa40f"
+  },
+  "a1-05-questions/sections/3/phrases/4/translation": {
+    "text": "Vous pouvez épeler ça ?",
+    "source": "c5e3d59f"
+  },
+  "a1-05-questions/sections/3/phrases/5/translation": {
+    "text": "Parlez lentement, s’il vous plaît.",
+    "source": "bdd0cab8"
+  },
+  "a1-05-questions/examples/0/translation": {
+    "text": "Tu fais les devoirs ?",
+    "source": "c102f268"
+  },
+  "a1-05-questions/examples/1/translation": {
+    "text": "C’est juste ? – Non, il y a une erreur.",
+    "source": "3d5d9878"
+  },
+  "a1-05-questions/examples/2/translation": {
+    "text": "Tu ne comprends pas ça ? – Si !",
+    "source": "be88d10b"
+  },
+  "a1-05-questions/examples/3/translation": {
+    "text": "Combien de temps dure l’examen ?",
+    "source": "3a4d7b93"
+  },
+  "a1-05-questions/examples/4/translation": {
+    "text": "Combien de mots apprends-tu chaque jour ?",
+    "source": "719b9693"
+  },
+  "a1-05-questions/examples/5/translation": {
+    "text": "Que veut dire « Tafel » ?",
+    "source": "874902fd"
+  },
+  "a1-05-questions/exercises/0/explanation": {
+    "text": "Dans une question oui / non, le verbe vient en premier, puis le sujet : [[Hast du …?]]",
+    "source": "52735563"
+  },
+  "a1-05-questions/exercises/0/prompt": {
+    "text": "Quelle question est correcte ?",
+    "source": "2bb87093"
+  },
+  "a1-05-questions/exercises/1/explanation": {
+    "text": "La question est négative ([[keine]]) et ta réponse est positive : tu dis [[Doch!]] et pas [[Ja!]]",
+    "source": "7146c777"
+  },
+  "a1-05-questions/exercises/1/prompt": {
+    "text": "Réponds de façon positive :",
+    "source": "675792f1"
+  },
+  "a1-05-questions/exercises/2/explanation": {
+    "text": "Les pages se comptent : on dit [[wie viele]], avec le nom au pluriel [[Seiten]].",
+    "source": "73ca4188"
+  },
+  "a1-05-questions/exercises/2/translation": {
+    "text": "Combien de pages a le livre ?",
+    "source": "0cb20d29"
+  },
+  "a1-05-questions/exercises/3/explanation": {
+    "text": "[[wie lange]] pour la durée, puis le verbe [[dauert]], puis [[die Pause]].",
+    "source": "9f59945e"
+  },
+  "a1-05-questions/exercises/3/translation": {
+    "text": "Combien de temps dure la pause ?",
+    "source": "eb6020ac"
+  },
+  "a1-05-questions/exercises/4/explanation": {
+    "text": "[[Wie bitte?]] = Pardon ? On le dit quand on n’a pas entendu ou pas compris.",
+    "source": "f004e15e"
+  },
+  "a1-05-questions/exercises/4/prompt": {
+    "text": "Tu n’as pas bien entendu le professeur. Que dis-tu ?",
+    "source": "75a8fd19"
+  },
+  "a1-05-questions/quiz/0/translation": {
+    "text": "Vous comprenez l’exercice ?",
+    "source": "2dc75776"
+  },
+  "a1-05-questions/quiz/1/prompt": {
+    "text": "Réponds de façon positive :",
+    "source": "675792f1"
+  },
+  "a1-05-questions/quiz/2/translation": {
+    "text": "Tu as combien de temps ?",
+    "source": "d898f6ac"
+  },
+  "a1-05-questions/quiz/3/translation": {
+    "text": "Tu as allemand combien de fois ? – Trois fois par semaine.",
+    "source": "5328c519"
+  },
+  "a1-05-questions/quiz/4/prompt": {
+    "text": "Tu veux connaître le sens d’un mot. Que demandes-tu ?",
+    "source": "9293a5be"
+  },
+  "a1-05-questions/support/0/explanation": {
+    "text": "D’abord le verbe, puis le sujet [[die Prüfung]], puis le reste.",
+    "source": "b8a51e46"
+  },
+  "a1-05-questions/support/0/prompt": {
+    "text": "Quelle question est correcte ?",
+    "source": "2bb87093"
+  },
+  "a1-05-questions/support/1/explanation": {
+    "text": "Question oui / non : d’abord [[Hast]], puis [[du]].",
+    "source": "16da619d"
+  },
+  "a1-05-questions/support/1/translation": {
+    "text": "Tu as un crayon ?",
+    "source": "f9dcec92"
+  },
+  "a1-05-questions/support/2/explanation": {
+    "text": "[[Doch]] est une réponse positive à une question négative : si, j’apprends.",
+    "source": "328332e1"
+  },
+  "a1-05-questions/support/2/prompt": {
+    "text": "Que veut dire la réponse [[Doch!]] ici ?",
+    "source": "7cde263d"
+  },
+  "a1-05-questions/support/2/answer": {
+    "text": "Si, j’apprends.",
+    "source": "c0aa11c7"
+  },
+  "a1-05-questions/support/2/distractors/0": {
+    "text": "Non, je n’apprends pas.",
+    "source": "74be666a"
+  },
+  "a1-05-questions/support/2/distractors/1": {
+    "text": "J’apprends peut-être.",
+    "source": "cec6db6e"
+  },
+  "a1-05-questions/support/3/explanation": {
+    "text": "La question est négative avec [[kein]] et la réponse est positive : on dit [[Doch]].",
+    "source": "0a32fe0a"
+  },
+  "a1-05-questions/support/3/translation": {
+    "text": "Tu n’as pas de papier ? – Si, j’ai du papier.",
+    "source": "a0d182f5"
+  },
+  "a1-05-questions/support/4/explanation": {
+    "text": "La question n’est pas négative : la réponse positive est donc [[Ja]]. [[Doch]] s’utilise seulement après une question négative.",
+    "source": "646c5758"
+  },
+  "a1-05-questions/support/4/translation": {
+    "text": "C’est ton cahier ? – Oui, c’est mon cahier.",
+    "source": "065d8db1"
+  },
+  "a1-05-questions/support/5/explanation": {
+    "text": "Les enfants se comptent : on utilise [[wie viele]].",
+    "source": "cb2f93b4"
+  },
+  "a1-05-questions/support/5/translation": {
+    "text": "Il y a combien d’enfants dans le cours ?",
+    "source": "39af5ffc"
+  },
+  "a1-05-questions/support/6/explanation": {
+    "text": "La réponse est une durée (trois mois) : la question se pose avec [[wie lange]].",
+    "source": "a5ea0785"
+  },
+  "a1-05-questions/support/6/translation": {
+    "text": "Combien de temps dure le cours ? – Trois mois.",
+    "source": "5c7e4176"
+  },
+  "a1-05-questions/support/7/explanation": {
+    "text": "[[wie oft]] indique la fréquence : [[Wie oft …? – Jeden Tag.]]",
+    "source": "07d2d584"
+  },
+  "a1-05-questions/support/7/prompt": {
+    "text": "Que veut dire [[wie oft]] ?",
+    "source": "f968f91f"
+  },
+  "a1-05-questions/support/7/answer": {
+    "text": "combien de fois",
+    "source": "10e6355d"
+  },
+  "a1-05-questions/support/7/distractors/0": {
+    "text": "combien de temps",
+    "source": "e6e631dc"
+  },
+  "a1-05-questions/support/7/distractors/1": {
+    "text": "combien de (quantité)",
+    "source": "2b008f56"
+  },
+  "a1-05-questions/support/8/explanation": {
+    "text": "[[Geld]] (l’argent) ne se compte pas pièce par pièce : on dit [[wie viel]].",
+    "source": "3c100fb0"
+  },
+  "a1-05-questions/support/8/prompt": {
+    "text": "Quelle question est correcte ?",
+    "source": "2bb87093"
+  },
+  "a1-05-questions/support/9/explanation": {
+    "text": "[[Was für ein]] pour demander le genre de chose, puis le verbe [[liest]].",
+    "source": "0597bf7d"
+  },
+  "a1-05-questions/support/9/translation": {
+    "text": "Quel genre de livre lis-tu ?",
+    "source": "fb1c54a3"
+  },
+  "a1-05-questions/support/10/explanation": {
+    "text": "[[langsam]] = lentement. [[Sprechen Sie bitte langsam.]]",
+    "source": "b0d3e7ab"
+  },
+  "a1-05-questions/support/10/prompt": {
+    "text": "Le professeur parle vite. Que dis-tu ?",
+    "source": "a32071a1"
+  },
+  "a1-05-questions/support/11/explanation": {
+    "text": "[[Wie schreibt man das?]] = Comment ça s’écrit ?",
+    "source": "6dcd615c"
+  },
+  "a1-05-questions/support/11/prompt": {
+    "text": "Tu ne sais pas comment s’écrit un mot. Que demandes-tu ?",
+    "source": "ca1f4d6e"
+  },
+  "a1-05-questions/support/12/explanation": {
+    "text": "[[Noch einmal, bitte.]] : avec cette phrase, on demande de répéter.",
+    "source": "25ba246c"
+  },
+  "a1-05-questions/support/12/translation": {
+    "text": "Encore une fois, s’il vous plaît.",
+    "source": "f5b75ad7"
+  },
+  "a1-05-questions/support/13/explanation": {
+    "text": "[[buchstabieren]] = épeler, dire un mot lettre par lettre.",
+    "source": "b89b97b8"
+  },
+  "a1-05-questions/support/13/translation": {
+    "text": "Vous pouvez épeler ça, s’il vous plaît ?",
+    "source": "6b532c95"
+  },
+  "a1-05-questions/support/14/explanation": {
+    "text": "[[Was bedeutet …?]] = Que veut dire … ?",
+    "source": "5e0a4cfc"
+  },
+  "a1-05-questions/support/14/prompt": {
+    "text": "Écris le mot qui manque : [[Was ___ „Tafel“?]] (que veut dire ?)",
+    "source": "5c4ece83"
+  },
+  "word/das Heft/meaning": {
+    "text": "le cahier",
+    "source": "a24a52a7"
+  },
+  "word/das Heft/exampleTranslation": {
+    "text": "Écris le mot dans ton cahier.",
+    "source": "936ec5d8"
+  },
+  "word/der Kugelschreiber/meaning": {
+    "text": "le stylo à bille",
+    "source": "cb1507d3"
+  },
+  "word/der Kugelschreiber/exampleTranslation": {
+    "text": "Tu as un stylo à bille ?",
+    "source": "8148d33c"
+  },
+  "word/der Bleistift/meaning": {
+    "text": "le crayon",
+    "source": "4563a3b9"
+  },
+  "word/der Bleistift/exampleTranslation": {
+    "text": "J’écris au crayon.",
+    "source": "e45df59a"
+  },
+  "word/das Papier/meaning": {
+    "text": "le papier",
+    "source": "ce316b20"
+  },
+  "word/das Papier/exampleTranslation": {
+    "text": "J’ai besoin de papier.",
+    "source": "91eecffa"
+  },
+  "word/die Seite/meaning": {
+    "text": "la page",
+    "source": "c13b6760"
+  },
+  "word/die Seite/exampleTranslation": {
+    "text": "Ouvrez le livre à la page dix.",
+    "source": "f252360f"
+  },
+  "word/die Tafel/meaning": {
+    "text": "le tableau (de classe)",
+    "source": "6d891223"
+  },
+  "word/die Tafel/exampleTranslation": {
+    "text": "La professeure écrit au tableau.",
+    "source": "5eba443e"
+  },
+  "word/das Wörterbuch/meaning": {
+    "text": "le dictionnaire",
+    "source": "d52b5ab9"
+  },
+  "word/das Wörterbuch/exampleTranslation": {
+    "text": "Je cherche le mot dans le dictionnaire.",
+    "source": "81957435"
+  },
+  "word/die Übung/meaning": {
+    "text": "l’exercice",
+    "source": "86a891f2"
+  },
+  "word/die Übung/exampleTranslation": {
+    "text": "L’exercice est facile.",
+    "source": "e1470758"
+  },
+  "word/die Aufgabe/meaning": {
+    "text": "la tâche, la question",
+    "source": "cc465362"
+  },
+  "word/die Aufgabe/exampleTranslation": {
+    "text": "Lis bien la question.",
+    "source": "0cf8af2d"
+  },
+  "word/die Hausaufgabe/meaning": {
+    "text": "le devoir (à la maison)",
+    "source": "65c6a88a"
+  },
+  "word/die Hausaufgabe/exampleTranslation": {
+    "text": "Nous faisons les devoirs ensemble.",
+    "source": "970230d7"
+  },
+  "word/die Prüfung/meaning": {
+    "text": "l’examen",
+    "source": "326c07ed"
+  },
+  "word/die Prüfung/exampleTranslation": {
+    "text": "Demain, j’ai un examen.",
+    "source": "001898f9"
+  },
+  "word/der Fehler/meaning": {
+    "text": "la faute, l’erreur",
+    "source": "ceee2e9f"
+  },
+  "word/der Fehler/exampleTranslation": {
+    "text": "Il y a une faute dans la phrase.",
+    "source": "f3c7e6c8"
+  },
+  "word/die Pause/meaning": {
+    "text": "la pause",
+    "source": "c0b1cdc9"
+  },
+  "word/die Pause/exampleTranslation": {
+    "text": "Nous faisons une pause de dix minutes.",
+    "source": "7d918915"
+  },
+  "word/das Wort/meaning": {
+    "text": "le mot",
+    "source": "94425f3d"
+  },
+  "word/das Wort/exampleTranslation": {
+    "text": "Combien de mots connais-tu ?",
+    "source": "59537922"
+  },
+  "word/der Satz/meaning": {
+    "text": "la phrase",
+    "source": "cfa936fd"
+  },
+  "word/der Satz/exampleTranslation": {
+    "text": "Écris une phrase.",
+    "source": "f714f394"
+  },
+  "word/buchstabieren/meaning": {
+    "text": "épeler",
+    "source": "31576230"
+  },
+  "word/buchstabieren/exampleTranslation": {
+    "text": "Vous pouvez épeler ça, s’il vous plaît ?",
+    "source": "6b532c95"
+  },
+  "word/bedeuten/meaning": {
+    "text": "vouloir dire, signifier",
+    "source": "11b6818d"
+  },
+  "word/bedeuten/exampleTranslation": {
+    "text": "Que veut dire ce mot ?",
+    "source": "17531525"
+  },
+  "word/wiederholen/meaning": {
+    "text": "répéter",
+    "source": "c40a15c0"
+  },
+  "word/wiederholen/exampleTranslation": {
+    "text": "Répétez la phrase, s’il vous plaît.",
+    "source": "09514347"
+  },
+  "word/ergänzen/meaning": {
+    "text": "compléter",
+    "source": "2ffd75b5"
+  },
+  "word/ergänzen/exampleTranslation": {
+    "text": "Complète les mots.",
+    "source": "2f27b7d9"
+  },
+  "word/ankreuzen/meaning": {
+    "text": "cocher",
+    "source": "ca11134c"
+  },
+  "word/ankreuzen/exampleTranslation": {
+    "text": "Coche la bonne réponse.",
+    "source": "c5d6e7f8"
+  },
+  "word/langsam/meaning": {
+    "text": "lentement",
+    "source": "e3bd178b"
+  },
+  "word/langsam/exampleTranslation": {
+    "text": "Parlez lentement, s’il vous plaît.",
+    "source": "bdd0cab8"
+  },
+  "word/leise/meaning": {
+    "text": "doucement, à voix basse",
+    "source": "2e384aec"
+  },
+  "word/leise/exampleTranslation": {
+    "text": "Parlez doucement, s’il vous plaît.",
+    "source": "9dedb651"
+  },
+  "word/doch/meaning": {
+    "text": "si (réponse)",
+    "source": "2ab92cae"
+  },
+  "word/doch/exampleTranslation": {
+    "text": "Tu n’as pas de cahier ? – Si !",
+    "source": "d3a19e7a"
   }
 }
