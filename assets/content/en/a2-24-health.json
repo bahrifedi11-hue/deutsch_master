@@ -1,30 +1,438 @@
 {
+  "a2-24-health/title": {
+    "text": "Health: advice with sollte",
+    "source": "712b0b8b"
+  },
+  "a2-24-health/sections/0/title": {
+    "text": "Giving advice",
+    "source": "ae2b2916"
+  },
+  "a2-24-health/sections/0/body": {
+    "text": "We give advice with [[sollte]] (the Konjunktiv II of [[sollen]]), with the infinitive at the end:\n[[Du solltest mehr schlafen.]] (You should sleep more)\n[[Sie sollten weniger Zucker essen.]]",
+    "source": "e3b0bc7d"
+  },
   "a2-24-health/sections/1/title": {
     "text": "The forms",
     "source": "7f62d222"
+  },
+  "a2-24-health/sections/1/body": {
+    "text": "It looks like the Präteritum of [[sollen]]:",
+    "source": "5a7f356c"
+  },
+  "a2-24-health/sections/1/phrases/0/translation": {
+    "text": "I should · you should",
+    "source": "41d36eca"
+  },
+  "a2-24-health/sections/1/phrases/1/translation": {
+    "text": "he / she / it should",
+    "source": "2441075b"
+  },
+  "a2-24-health/sections/1/phrases/2/translation": {
+    "text": "we should · you should (plural)",
+    "source": "a681d2c4"
+  },
+  "a2-24-health/sections/1/phrases/3/translation": {
+    "text": "they / you (formal) should",
+    "source": "37fbd44f"
   },
   "a2-24-health/sections/2/title": {
     "text": "Negation",
     "source": "4a8c1c0f"
   },
+  "a2-24-health/sections/2/body": {
+    "text": "With [[nicht]] or [[kein]]:\n[[Du solltest nicht so viel rauchen.]]\n[[Sie sollten keinen Alkohol trinken.]]",
+    "source": "731587f5"
+  },
+  "a2-24-health/examples/0/translation": {
+    "text": "You should eat more fruit and vegetables.",
+    "source": "d352991f"
+  },
+  "a2-24-health/examples/1/translation": {
+    "text": "You should go for a walk every day.",
+    "source": "252a6555"
+  },
+  "a2-24-health/examples/2/translation": {
+    "text": "You shouldn’t go to bed so late. (plural)",
+    "source": "625f23bc"
+  },
+  "a2-24-health/examples/3/translation": {
+    "text": "What should I do if I can’t sleep?",
+    "source": "eaba7ec5"
+  },
+  "a2-24-health/examples/4/translation": {
+    "text": "People should avoid fatty food.",
+    "source": "2d4b8e67"
+  },
+  "a2-24-health/exercises/0/explanation": {
+    "text": "With [[du]]: [[solltest]].",
+    "source": "dc352ce7"
+  },
+  "a2-24-health/exercises/0/translation": {
+    "text": "You should drink more water.",
+    "source": "af4984aa"
+  },
+  "a2-24-health/exercises/1/explanation": {
+    "text": "[[sollten]] in second position, and the infinitive [[essen]] at the end.",
+    "source": "c9d930a5"
+  },
   "a2-24-health/exercises/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-24-health/exercises/2/explanation": {
+    "text": "The negative of a noun without an article: [[keine Zigaretten]].",
+    "source": "6c655624"
+  },
+  "a2-24-health/exercises/2/translation": {
+    "text": "He shouldn’t smoke cigarettes any more.",
+    "source": "cbe81c72"
+  },
+  "a2-24-health/exercises/3/explanation": {
+    "text": "With [[ihr]]: [[solltet]].",
+    "source": "e51ebb54"
+  },
+  "a2-24-health/exercises/3/translation": {
+    "text": "You should do more sport. (plural)",
+    "source": "97fad80e"
+  },
+  "a2-24-health/exercises/4/explanation": {
+    "text": "With [[ich]]: [[sollte]] without an ending.",
+    "source": "201faa7d"
+  },
+  "a2-24-health/exercises/4/prompt": {
+    "text": "Complete: [[Ich ___ mich gesünder ernähren.]]",
+    "source": "42e0665b"
+  },
+  "a2-24-health/quiz/0/translation": {
+    "text": "We should walk more often.",
+    "source": "97ea0bf9"
+  },
+  "a2-24-health/quiz/1/translation": {
+    "text": "You should go to bed earlier.",
+    "source": "bc25f162"
   },
   "a2-24-health/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-24-health/quiz/3/translation": {
+    "text": "People shouldn’t eat so much meat.",
+    "source": "25e04696"
+  },
+  "a2-24-health/quiz/4/translation": {
+    "text": "You shouldn’t drink alcohol.",
+    "source": "0bb42e19"
+  },
+  "a2-24-health/support/0/explanation": {
+    "text": "[[ich sollte]] without an ending.",
+    "source": "b03d0458"
+  },
+  "a2-24-health/support/0/translation": {
+    "text": "I should lose some weight.",
+    "source": "d6b90cf4"
+  },
+  "a2-24-health/support/1/prompt": {
+    "text": "What is the form of [[sollte]] with [[ihr]]?",
+    "source": "d4133c0d"
+  },
+  "a2-24-health/support/2/explanation": {
+    "text": "With [[sie]] (she): [[sollte]].",
+    "source": "59b6e786"
+  },
+  "a2-24-health/support/2/translation": {
+    "text": "My mother should drink less coffee.",
+    "source": "7a783f12"
+  },
+  "a2-24-health/support/3/prompt": {
+    "text": "Complete: [[Du ___ mehr Obst essen.]]",
+    "source": "9b2f47a1"
+  },
+  "a2-24-health/support/4/translation": {
+    "text": "We should eat more healthily.",
+    "source": "e082f4a6"
+  },
+  "a2-24-health/support/5/explanation": {
+    "text": "The formal [[Sie]]: [[sollten]].",
+    "source": "355ccd33"
+  },
+  "a2-24-health/support/5/translation": {
+    "text": "Mr Weber, you should measure your blood pressure.",
+    "source": "44fe5520"
+  },
+  "a2-24-health/support/6/explanation": {
+    "text": "[[Du solltest …]] is friendly advice.",
+    "source": "5b1e58fb"
+  },
+  "a2-24-health/support/6/prompt": {
+    "text": "Why do we use [[sollte]] and not [[soll]] to give advice?",
+    "source": "1a9dc856"
+  },
+  "a2-24-health/support/6/answer": {
+    "text": "because it is more polite and means “it would be better to …”",
+    "source": "51f2894b"
+  },
+  "a2-24-health/support/6/distractors/0": {
+    "text": "because it is only for the past",
+    "source": "54343a67"
+  },
+  "a2-24-health/support/6/distractors/1": {
+    "text": "because it is for strict orders",
+    "source": "bd1a2aaa"
+  },
+  "a2-24-health/support/7/explanation": {
+    "text": "The infinitive at the end of the sentence.",
+    "source": "a0a0a5b4"
+  },
+  "a2-24-health/support/7/translation": {
+    "text": "You should eat more vegetables.",
+    "source": "0611cab0"
+  },
+  "a2-24-health/support/8/prompt": {
+    "text": "Where does the infinitive go with [[sollte]]?",
+    "source": "8886ebad"
+  },
   "a2-24-health/support/8/answer": {
     "text": "At the end of the sentence",
     "source": "e6672595"
+  },
+  "a2-24-health/support/8/distractors/0": {
+    "text": "straight after [[sollte]]",
+    "source": "dbdbfe73"
   },
   "a2-24-health/support/8/distractors/1": {
     "text": "At the beginning of the sentence",
     "source": "249751d9"
   },
+  "a2-24-health/support/9/explanation": {
+    "text": "Before [[so viel]] we use [[nicht]].",
+    "source": "357c54a5"
+  },
+  "a2-24-health/support/9/translation": {
+    "text": "You shouldn’t eat so much fast food.",
+    "source": "21268458"
+  },
+  "a2-24-health/support/10/explanation": {
+    "text": "The negative of a noun without an article: [[keine Zigaretten]].",
+    "source": "add48b7c"
+  },
+  "a2-24-health/support/10/prompt": {
+    "text": "Complete: [[Sie sollten ___ Zigaretten rauchen.]] (negative)",
+    "source": "b63bacaa"
+  },
+  "a2-24-health/support/11/explanation": {
+    "text": "[[nicht]] before [[so viel]], and the infinitive at the end.",
+    "source": "88b96be3"
+  },
+  "a2-24-health/support/11/translation": {
+    "text": "You shouldn’t eat so much in the evening.",
+    "source": "a3f79a89"
+  },
+  "a2-24-health/support/12/explanation": {
+    "text": "The infinitive [[schlafen]] at the end.",
+    "source": "8ac6381e"
+  },
+  "a2-24-health/support/12/translation": {
+    "text": "If you are tired, you should go to sleep earlier.",
+    "source": "b6759351"
+  },
+  "a2-24-health/support/13/explanation": {
+    "text": "[[keine Süßigkeiten]], and the infinitive at the end.",
+    "source": "02fc288f"
+  },
   "a2-24-health/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-24-health/support/14/explanation": {
+    "text": "The infinitive at the end.",
+    "source": "04e2272c"
+  },
+  "a2-24-health/support/14/translation": {
+    "text": "People should sleep eight hours every day.",
+    "source": "948caf0e"
+  },
+  "word/die Gesundheit/meaning": {
+    "text": "the health",
+    "source": "8e09e68c"
+  },
+  "word/die Gesundheit/exampleTranslation": {
+    "text": "Sport is good for your health.",
+    "source": "e40a5dc7"
+  },
+  "word/die Ernährung/meaning": {
+    "text": "the diet, the nutrition",
+    "source": "6100ae65"
+  },
+  "word/die Ernährung/exampleTranslation": {
+    "text": "A healthy diet is important.",
+    "source": "ee046208"
+  },
+  "word/sich ernähren/meaning": {
+    "text": "to eat (a certain diet)",
+    "source": "d9c1a376"
+  },
+  "word/sich ernähren/exampleTranslation": {
+    "text": "You should eat more healthily.",
+    "source": "5152f735"
+  },
+  "word/das Vitamin/meaning": {
+    "text": "the vitamin",
+    "source": "182797cd"
+  },
+  "word/das Vitamin/exampleTranslation": {
+    "text": "Oranges have a lot of vitamin C.",
+    "source": "53a9fc6e"
+  },
+  "word/das Gewicht/meaning": {
+    "text": "the weight",
+    "source": "1122c16d"
+  },
+  "word/das Gewicht/exampleTranslation": {
+    "text": "My weight is too high.",
+    "source": "9586d8f8"
+  },
+  "word/abnehmen/meaning": {
+    "text": "to lose weight",
+    "source": "3add1776"
+  },
+  "word/abnehmen/exampleTranslation": {
+    "text": "I’d like to lose five kilos.",
+    "source": "6aa6ae60"
+  },
+  "word/zunehmen/meaning": {
+    "text": "to put on weight",
+    "source": "f10c2462"
+  },
+  "word/zunehmen/exampleTranslation": {
+    "text": "I put on two kilos on holiday.",
+    "source": "7e551fa6"
+  },
+  "word/die Diät/meaning": {
+    "text": "the (slimming) diet",
+    "source": "2dfd9639"
+  },
+  "word/die Diät/exampleTranslation": {
+    "text": "I’ve been on a diet for a month.",
+    "source": "7fe5ed76"
+  },
+  "word/der Schlaf/meaning": {
+    "text": "the sleep",
+    "source": "62dedead"
+  },
+  "word/der Schlaf/exampleTranslation": {
+    "text": "Enough sleep is very important.",
+    "source": "ab8dd397"
+  },
+  "word/der Alkohol/meaning": {
+    "text": "the alcohol",
+    "source": "7e54d2a2"
+  },
+  "word/der Alkohol/exampleTranslation": {
+    "text": "You shouldn’t drink alcohol.",
+    "source": "0bb42e19"
+  },
+  "word/die Zigarette/meaning": {
+    "text": "the cigarette",
+    "source": "d418c09a"
+  },
+  "word/die Zigarette/exampleTranslation": {
+    "text": "He smokes ten cigarettes a day.",
+    "source": "ac5aed68"
+  },
+  "word/vermeiden/meaning": {
+    "text": "to avoid",
+    "source": "2aeb0681"
+  },
+  "word/vermeiden/exampleTranslation": {
+    "text": "You should avoid stress.",
+    "source": "02a609a6"
+  },
+  "word/ungesund/meaning": {
+    "text": "unhealthy",
+    "source": "3dfb3614"
+  },
+  "word/ungesund/exampleTranslation": {
+    "text": "Fast food is unhealthy.",
+    "source": "d2702a5e"
+  },
+  "word/der Ratschlag/meaning": {
+    "text": "the piece of advice",
+    "source": "bd95eb8e"
+  },
+  "word/der Ratschlag/exampleTranslation": {
+    "text": "Thank you for your advice!",
+    "source": "70cbcb38"
+  },
+  "word/der Tipp/meaning": {
+    "text": "the tip",
+    "source": "7bac8173"
+  },
+  "word/der Tipp/exampleTranslation": {
+    "text": "Do you have a tip for me?",
+    "source": "e8ab2339"
+  },
+  "word/die Kalorie/meaning": {
+    "text": "the calorie",
+    "source": "ffda09ab"
+  },
+  "word/die Kalorie/exampleTranslation": {
+    "text": "Chocolate has a lot of calories.",
+    "source": "e3a20de5"
+  },
+  "word/fettig/meaning": {
+    "text": "fatty, greasy",
+    "source": "9b7b97af"
+  },
+  "word/fettig/exampleTranslation": {
+    "text": "The food was too greasy for me.",
+    "source": "676f0503"
+  },
+  "word/der Blutdruck/meaning": {
+    "text": "the blood pressure",
+    "source": "0aae96b7"
+  },
+  "word/der Blutdruck/exampleTranslation": {
+    "text": "The doctor is measuring my blood pressure.",
+    "source": "5c49a1ea"
+  },
+  "word/das Blut/meaning": {
+    "text": "the blood",
+    "source": "356c6ae2"
+  },
+  "word/das Blut/exampleTranslation": {
+    "text": "I have to have a blood test tomorrow.",
+    "source": "1552e5b0"
+  },
+  "word/die Krankheit/meaning": {
+    "text": "the illness",
+    "source": "e116712a"
+  },
+  "word/die Krankheit/exampleTranslation": {
+    "text": "This illness is not dangerous.",
+    "source": "94e0f0da"
+  },
+  "word/das Übergewicht/meaning": {
+    "text": "the excess weight",
+    "source": "e6bba3b7"
+  },
+  "word/das Übergewicht/exampleTranslation": {
+    "text": "Many children are overweight.",
+    "source": "ec3281c0"
+  },
+  "word/die Fitness/meaning": {
+    "text": "the fitness",
+    "source": "9f233674"
+  },
+  "word/die Fitness/exampleTranslation": {
+    "text": "I go for a walk every day to keep fit.",
+    "source": "99daac97"
+  },
+  "word/das Vollkornbrot/meaning": {
+    "text": "the wholemeal bread",
+    "source": "9a002f06"
+  },
+  "word/das Vollkornbrot/exampleTranslation": {
+    "text": "I eat wholemeal bread for breakfast.",
+    "source": "2753c19b"
   }
 }

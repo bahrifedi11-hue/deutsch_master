@@ -1,10 +1,406 @@
 {
+  "a2-21-indirect-questions/title": {
+    "text": "Indirect questions",
+    "source": "e5018edc"
+  },
+  "a2-21-indirect-questions/sections/0/title": {
+    "text": "Questions with a question word",
+    "source": "b4f45a65"
+  },
+  "a2-21-indirect-questions/sections/0/body": {
+    "text": "We start with a phrase like [[Können Sie mir sagen, …]] or [[Wissen Sie, …]], then comes the question word, and the verb goes to the end:\n[[Wann beginnt der Kurs?]] → [[Können Sie mir sagen, wann der Kurs beginnt?]]",
+    "source": "19a5d34b"
+  },
+  "a2-21-indirect-questions/sections/1/title": {
+    "text": "Yes/no questions: ob",
+    "source": "dee7ad5c"
+  },
+  "a2-21-indirect-questions/sections/1/body": {
+    "text": "If the question has no question word, we use [[ob]] (whether, if):",
+    "source": "bcd74493"
+  },
+  "a2-21-indirect-questions/sections/1/phrases/0/translation": {
+    "text": "Is the office open today?",
+    "source": "bab5340d"
+  },
+  "a2-21-indirect-questions/sections/1/phrases/1/translation": {
+    "text": "I don’t know whether the office is open today.",
+    "source": "96c0738f"
+  },
+  "a2-21-indirect-questions/sections/1/phrases/2/translation": {
+    "text": "Do you know if the train is on time?",
+    "source": "7aef3ac5"
+  },
+  "a2-21-indirect-questions/sections/2/title": {
+    "text": "The polite way",
+    "source": "9f99aa7f"
+  },
+  "a2-21-indirect-questions/sections/2/body": {
+    "text": "An indirect question is more polite. We often use it on the phone and in offices:\n[[Wo ist die Toilette?]] → [[Entschuldigung, wissen Sie, wo die Toilette ist?]]",
+    "source": "83f333e6"
+  },
+  "a2-21-indirect-questions/examples/0/translation": {
+    "text": "Can you tell me how much the ticket costs?",
+    "source": "93b3ec02"
+  },
+  "a2-21-indirect-questions/examples/1/translation": {
+    "text": "I’d like to know who is responsible for my contract.",
+    "source": "1f76b3c0"
+  },
+  "a2-21-indirect-questions/examples/2/translation": {
+    "text": "Do you know if the hotline is available on Sundays?",
+    "source": "e279b16c"
+  },
+  "a2-21-indirect-questions/examples/3/translation": {
+    "text": "It isn’t clear to me why the bill is so high.",
+    "source": "3d8eddeb"
+  },
+  "a2-21-indirect-questions/examples/4/translation": {
+    "text": "I’m asking when my parcel will arrive.",
+    "source": "f298eb62"
+  },
+  "a2-21-indirect-questions/exercises/0/explanation": {
+    "text": "In an indirect question the verb is at the end.",
+    "source": "9c1c1321"
+  },
+  "a2-21-indirect-questions/exercises/0/translation": {
+    "text": "Can you tell me when the shop opens?",
+    "source": "70af64df"
+  },
+  "a2-21-indirect-questions/exercises/1/explanation": {
+    "text": "A yes/no question ([[Kommt er heute?]]) is formed with [[ob]].",
+    "source": "7e7f3eb9"
+  },
+  "a2-21-indirect-questions/exercises/1/prompt": {
+    "text": "Complete: [[Ich weiß nicht, ___ er heute kommt.]]",
+    "source": "9ce4d0f7"
+  },
+  "a2-21-indirect-questions/exercises/2/explanation": {
+    "text": "[[wo die Haltestelle ist]]: the verb at the end.",
+    "source": "5ac2662e"
+  },
+  "a2-21-indirect-questions/exercises/2/translation": {
+    "text": "Do you know where the stop is?",
+    "source": "27a70dbf"
+  },
+  "a2-21-indirect-questions/exercises/3/translation": {
+    "text": "Can you tell me what time it is?",
+    "source": "b922e922"
+  },
+  "a2-21-indirect-questions/exercises/4/explanation": {
+    "text": "There is no question word, so it is [[ob]].",
+    "source": "f54423f5"
+  },
+  "a2-21-indirect-questions/exercises/4/prompt": {
+    "text": "Complete: [[Ich möchte wissen, ___ das Formular kostenlos ist.]]",
+    "source": "a7ebdf27"
+  },
   "a2-21-indirect-questions/quiz/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-21-indirect-questions/quiz/1/translation": {
+    "text": "Can you tell me who is responsible here?",
+    "source": "2be32580"
+  },
+  "a2-21-indirect-questions/quiz/2/translation": {
+    "text": "I don’t know whether the bank is open today.",
+    "source": "79972a22"
+  },
+  "a2-21-indirect-questions/quiz/3/translation": {
+    "text": "Do you know if the train is delayed?",
+    "source": "35670780"
+  },
+  "a2-21-indirect-questions/quiz/4/translation": {
+    "text": "I’d like to know how much the course costs.",
+    "source": "2a5bb09a"
+  },
+  "a2-21-indirect-questions/support/0/explanation": {
+    "text": "[[wo ich … finde]]: the verb at the end.",
+    "source": "5ff7783f"
+  },
+  "a2-21-indirect-questions/support/0/translation": {
+    "text": "Can you tell me where I can find the form?",
+    "source": "3cd129be"
+  },
+  "a2-21-indirect-questions/support/1/prompt": {
+    "text": "What happens to the verb in an indirect question?",
+    "source": "352846aa"
+  },
+  "a2-21-indirect-questions/support/1/answer": {
+    "text": "it goes to the end of the sentence",
+    "source": "aed1ab9f"
+  },
+  "a2-21-indirect-questions/support/1/distractors/0": {
+    "text": "it stays after the question word",
+    "source": "7de650ce"
+  },
+  "a2-21-indirect-questions/support/1/distractors/1": {
+    "text": "it comes at the start",
+    "source": "7776e59d"
+  },
+  "a2-21-indirect-questions/support/2/translation": {
+    "text": "Do you know why the hotline is busy?",
+    "source": "60f511d7"
+  },
+  "a2-21-indirect-questions/support/3/prompt": {
+    "text": "Complete with the verb: [[Ich frage, wann der Techniker ___.]] (kommen)",
+    "source": "d57582b3"
+  },
+  "a2-21-indirect-questions/support/4/translation": {
+    "text": "I don’t know where my key is.",
+    "source": "d7f2348e"
+  },
+  "a2-21-indirect-questions/support/5/translation": {
+    "text": "Please tell me how I get to the station.",
+    "source": "3523c74e"
+  },
+  "a2-21-indirect-questions/support/6/explanation": {
+    "text": "[[was das kostet]]: the verb at the end.",
+    "source": "aa68595a"
+  },
   "a2-21-indirect-questions/support/6/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-21-indirect-questions/support/7/explanation": {
+    "text": "A yes/no question: [[ob]].",
+    "source": "220f7f82"
+  },
+  "a2-21-indirect-questions/support/7/translation": {
+    "text": "Do you know if there is a cash machine here?",
+    "source": "a61cd8ce"
+  },
+  "a2-21-indirect-questions/support/8/prompt": {
+    "text": "When do we use [[ob]]?",
+    "source": "d9fd7d5f"
+  },
+  "a2-21-indirect-questions/support/8/answer": {
+    "text": "for a question with the answer yes or no",
+    "source": "5667d23f"
+  },
+  "a2-21-indirect-questions/support/8/distractors/0": {
+    "text": "with a question word",
+    "source": "96fd7801"
+  },
+  "a2-21-indirect-questions/support/8/distractors/1": {
+    "text": "for a reason",
+    "source": "4249e4c4"
+  },
+  "a2-21-indirect-questions/support/9/translation": {
+    "text": "I’m asking whether my parcel is already there.",
+    "source": "6c43139d"
+  },
+  "a2-21-indirect-questions/support/10/explanation": {
+    "text": "[[Darf ich hier parken?]] is a yes/no question: [[ob]].",
+    "source": "d75d9f3b"
+  },
+  "a2-21-indirect-questions/support/10/prompt": {
+    "text": "Complete: [[Können Sie mir sagen, ___ ich hier parken darf?]]",
+    "source": "a72fe113"
+  },
+  "a2-21-indirect-questions/support/11/translation": {
+    "text": "I don’t know whether I have time tomorrow.",
+    "source": "d8a2e7df"
+  },
+  "a2-21-indirect-questions/support/12/explanation": {
+    "text": "The separable verb is one word at the end: [[stattfindet]].",
+    "source": "3c911ea7"
+  },
+  "a2-21-indirect-questions/support/12/translation": {
+    "text": "Do you know if the course is taking place today?",
+    "source": "62ed1a9e"
+  },
+  "a2-21-indirect-questions/support/13/prompt": {
+    "text": "Complete: [[Ich bin nicht sicher, ___]]",
+    "source": "3a699beb"
+  },
+  "a2-21-indirect-questions/support/14/translation": {
+    "text": "He would like to know whether you are coming along.",
+    "source": "72186512"
+  },
+  "word/ob/meaning": {
+    "text": "whether, if (in indirect questions)",
+    "source": "b2ae25e7"
+  },
+  "word/ob/exampleTranslation": {
+    "text": "I don’t know whether he is coming.",
+    "source": "dea9bf0d"
+  },
+  "word/die Auskunft/meaning": {
+    "text": "the piece of information (on request)",
+    "source": "3e5577c5"
+  },
+  "word/die Auskunft/exampleTranslation": {
+    "text": "Can you give me some information?",
+    "source": "8ac9b3ec"
+  },
+  "word/die Information/meaning": {
+    "text": "the information",
+    "source": "3bd0ecd5"
+  },
+  "word/die Information/exampleTranslation": {
+    "text": "You will find more information on the internet.",
+    "source": "2a6b27f2"
+  },
+  "word/nachfragen/meaning": {
+    "text": "to ask, to enquire",
+    "source": "9873a1d5"
+  },
+  "word/nachfragen/exampleTranslation": {
+    "text": "I’ll ask again tomorrow.",
+    "source": "6e3712e8"
+  },
+  "word/die Hotline/meaning": {
+    "text": "the hotline",
+    "source": "636f5570"
+  },
+  "word/die Hotline/exampleTranslation": {
+    "text": "The hotline is available around the clock.",
+    "source": "6e60b76b"
+  },
+  "word/die Warteschleife/meaning": {
+    "text": "the (telephone) queue",
+    "source": "ea8e3d80"
+  },
+  "word/die Warteschleife/exampleTranslation": {
+    "text": "I’ve been on hold for twenty minutes.",
+    "source": "ab044c24"
+  },
+  "word/der Kundenservice/meaning": {
+    "text": "the customer service",
+    "source": "0b97bcf7"
+  },
+  "word/der Kundenservice/exampleTranslation": {
+    "text": "Customer service helped me a lot.",
+    "source": "1263d9ab"
+  },
+  "word/die Beratung/meaning": {
+    "text": "the advice, the consultation",
+    "source": "b9df93b6"
+  },
+  "word/die Beratung/exampleTranslation": {
+    "text": "The consultation is free.",
+    "source": "8c847d76"
+  },
+  "word/beraten/meaning": {
+    "text": "to advise",
+    "source": "7ff84eac"
+  },
+  "word/beraten/exampleTranslation": {
+    "text": "The sales assistant gave me good advice.",
+    "source": "6b6ba662"
+  },
+  "word/die Beschwerde/meaning": {
+    "text": "the complaint",
+    "source": "27ef277e"
+  },
+  "word/die Beschwerde/exampleTranslation": {
+    "text": "I’d like to make a complaint.",
+    "source": "81d547c7"
+  },
+  "word/der Ansprechpartner/meaning": {
+    "text": "the contact person",
+    "source": "17148ca3"
+  },
+  "word/der Ansprechpartner/exampleTranslation": {
+    "text": "Who is my contact person?",
+    "source": "bfbb1513"
+  },
+  "word/zuständig/meaning": {
+    "text": "responsible, in charge",
+    "source": "af9f6606"
+  },
+  "word/zuständig/exampleTranslation": {
+    "text": "Who is in charge of bills?",
+    "source": "f3c423ae"
+  },
+  "word/erfahren/meaning": {
+    "text": "to find out",
+    "source": "3f34e273"
+  },
+  "word/erfahren/exampleTranslation": {
+    "text": "How can I find out when the parcel is coming?",
+    "source": "c9219c2e"
+  },
+  "word/mitteilen/meaning": {
+    "text": "to inform, to let (someone) know",
+    "source": "81dc355d"
+  },
+  "word/mitteilen/exampleTranslation": {
+    "text": "Please let us know your new address.",
+    "source": "f4178351"
+  },
+  "word/die Durchsage/meaning": {
+    "text": "the (loudspeaker) announcement",
+    "source": "99673346"
+  },
+  "word/die Durchsage/exampleTranslation": {
+    "text": "Did you hear the announcement?",
+    "source": "6f43dd84"
+  },
+  "word/der Hinweis/meaning": {
+    "text": "the hint, the advice note",
+    "source": "e780f310"
+  },
+  "word/der Hinweis/exampleTranslation": {
+    "text": "Thank you for pointing that out!",
+    "source": "04102ce4"
+  },
+  "word/die Broschüre/meaning": {
+    "text": "the brochure",
+    "source": "9182b2be"
+  },
+  "word/die Broschüre/exampleTranslation": {
+    "text": "All the prices are in the brochure.",
+    "source": "b8c9cf83"
+  },
+  "word/die Anleitung/meaning": {
+    "text": "the instructions",
+    "source": "8aa092ce"
+  },
+  "word/die Anleitung/exampleTranslation": {
+    "text": "Read the instructions first.",
+    "source": "c77df48c"
+  },
+  "word/das Missverständnis/meaning": {
+    "text": "the misunderstanding",
+    "source": "13e6d3da"
+  },
+  "word/das Missverständnis/exampleTranslation": {
+    "text": "That was just a misunderstanding.",
+    "source": "9e30ebc7"
+  },
+  "word/unklar/meaning": {
+    "text": "unclear",
+    "source": "f755e8dc"
+  },
+  "word/unklar/exampleTranslation": {
+    "text": "It isn’t clear to me how that works.",
+    "source": "1ec5ce9d"
+  },
+  "word/deutlich/meaning": {
+    "text": "clear, clearly",
+    "source": "668af002"
+  },
+  "word/deutlich/exampleTranslation": {
+    "text": "Could you speak more clearly, please?",
+    "source": "ec9ddac6"
+  },
+  "word/die Vorwahl/meaning": {
+    "text": "the dialling code",
+    "source": "8ebbdca4"
+  },
+  "word/die Vorwahl/exampleTranslation": {
+    "text": "What is the dialling code for Cologne?",
+    "source": "a800bb2a"
+  },
+  "word/weiterleiten/meaning": {
+    "text": "to forward, to put through",
+    "source": "2f5cdbd0"
+  },
+  "word/weiterleiten/exampleTranslation": {
+    "text": "I’ll put you through to my colleague.",
+    "source": "a198cde3"
   }
 }

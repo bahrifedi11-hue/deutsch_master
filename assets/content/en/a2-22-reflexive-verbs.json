@@ -1,10 +1,418 @@
 {
+  "a2-22-reflexive-verbs/title": {
+    "text": "Reflexive verbs",
+    "source": "b6e61357"
+  },
+  "a2-22-reflexive-verbs/sections/0/title": {
+    "text": "The reflexive pronoun",
+    "source": "f7b59948"
+  },
+  "a2-22-reflexive-verbs/sections/0/body": {
+    "text": "A reflexive verb refers back to the subject: [[Ich wasche mich.]] (I wash myself). The pronoun changes with the subject:",
+    "source": "b37f7675"
+  },
+  "a2-22-reflexive-verbs/sections/1/title": {
+    "text": "With another object: the dative",
+    "source": "18b5144e"
+  },
+  "a2-22-reflexive-verbs/sections/1/body": {
+    "text": "If there is another object in the sentence (hands, hair …), the pronoun is in the dative. Only [[ich]] and [[du]] change:\n[[Ich wasche mir die Hände.]] · [[Du kämmst dir die Haare.]]\nThe others stay the same: [[Er putzt sich die Zähne.]]",
+    "source": "6567bb0d"
+  },
+  "a2-22-reflexive-verbs/sections/2/title": {
+    "text": "Where the pronoun goes",
+    "source": "d778778b"
+  },
+  "a2-22-reflexive-verbs/sections/2/body": {
+    "text": "The reflexive pronoun comes after the conjugated verb, and in a question after the subject:\n[[Ich ziehe mich an.]] · [[Ziehst du dich an?]]\nIn a subordinate clause: [[…, weil ich mich beeilen muss.]]",
+    "source": "9b941d43"
+  },
+  "a2-22-reflexive-verbs/examples/0/translation": {
+    "text": "I get up and have a shower.",
+    "source": "0fc8e351"
+  },
+  "a2-22-reflexive-verbs/examples/1/translation": {
+    "text": "The children are brushing their teeth.",
+    "source": "f0dbbdb2"
+  },
+  "a2-22-reflexive-verbs/examples/2/translation": {
+    "text": "We have to hurry.",
+    "source": "3f377cfc"
+  },
+  "a2-22-reflexive-verbs/examples/3/translation": {
+    "text": "I’m drying my hair.",
+    "source": "50a6e4fb"
+  },
+  "a2-22-reflexive-verbs/examples/4/translation": {
+    "text": "How are you feeling today?",
+    "source": "5fc68fe3"
+  },
+  "a2-22-reflexive-verbs/exercises/0/explanation": {
+    "text": "With [[ich]] the reflexive pronoun is [[mich]].",
+    "source": "0ad0892e"
+  },
+  "a2-22-reflexive-verbs/exercises/0/translation": {
+    "text": "I have a wash every morning.",
+    "source": "428737ca"
+  },
+  "a2-22-reflexive-verbs/exercises/1/explanation": {
+    "text": "With [[er]] the reflexive pronoun is [[sich]].",
+    "source": "72e118ab"
+  },
+  "a2-22-reflexive-verbs/exercises/1/prompt": {
+    "text": "Complete: [[Er rasiert ___.]]",
+    "source": "04fd4f3b"
+  },
+  "a2-22-reflexive-verbs/exercises/2/explanation": {
+    "text": "There is another object ([[die Zähne]]), so it is dative: [[mir]].",
+    "source": "4f4d2cae"
+  },
+  "a2-22-reflexive-verbs/exercises/2/translation": {
+    "text": "I’m brushing my teeth.",
+    "source": "b0300e11"
+  },
+  "a2-22-reflexive-verbs/exercises/3/explanation": {
+    "text": "With [[wir]]: [[uns]], and the infinitive at the end.",
+    "source": "d436a984"
+  },
+  "a2-22-reflexive-verbs/exercises/3/translation": {
+    "text": "We have to hurry.",
+    "source": "3f377cfc"
+  },
+  "a2-22-reflexive-verbs/exercises/4/explanation": {
+    "text": "With [[ihr]]: [[euch]].",
+    "source": "4a9c1750"
+  },
+  "a2-22-reflexive-verbs/exercises/4/prompt": {
+    "text": "Complete: [[Ruht ihr ___ am Wochenende aus?]]",
+    "source": "f201d326"
+  },
+  "a2-22-reflexive-verbs/quiz/0/translation": {
+    "text": "You are getting dressed too slowly.",
+    "source": "b18e068e"
+  },
+  "a2-22-reflexive-verbs/quiz/1/translation": {
+    "text": "How are you feeling?",
+    "source": "83d2b2b3"
+  },
+  "a2-22-reflexive-verbs/quiz/2/translation": {
+    "text": "Do you comb your hair?",
+    "source": "058acb8c"
+  },
   "a2-22-reflexive-verbs/quiz/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-22-reflexive-verbs/quiz/4/translation": {
+    "text": "The children get dressed quickly.",
+    "source": "639c5131"
+  },
+  "a2-22-reflexive-verbs/support/0/explanation": {
+    "text": "With [[sie]] (she): [[sich]].",
+    "source": "21f8dafc"
+  },
+  "a2-22-reflexive-verbs/support/0/translation": {
+    "text": "She puts on her make-up in the bathroom.",
+    "source": "7d1c72b2"
+  },
+  "a2-22-reflexive-verbs/support/1/prompt": {
+    "text": "What is the reflexive pronoun with [[wir]]?",
+    "source": "bd6d0d31"
+  },
+  "a2-22-reflexive-verbs/support/2/explanation": {
+    "text": "The imperative for [[du]]: [[Beeil dich!]]",
+    "source": "c045d3d8"
+  },
+  "a2-22-reflexive-verbs/support/2/translation": {
+    "text": "Hurry up, the train is about to leave!",
+    "source": "f62e628a"
+  },
+  "a2-22-reflexive-verbs/support/3/explanation": {
+    "text": "With [[ich]] and no other object: [[mich]].",
+    "source": "cc95ce41"
+  },
+  "a2-22-reflexive-verbs/support/3/prompt": {
+    "text": "Complete: [[Ich fühle ___ heute nicht gut.]]",
+    "source": "10d96eb5"
+  },
+  "a2-22-reflexive-verbs/support/4/explanation": {
+    "text": "[[uns]] after the subject, and [[aus]] at the end.",
+    "source": "ae73577a"
+  },
+  "a2-22-reflexive-verbs/support/4/translation": {
+    "text": "On Sunday we rest.",
+    "source": "98e277a7"
+  },
+  "a2-22-reflexive-verbs/support/5/explanation": {
+    "text": "With [[ihr]]: [[euch]].",
+    "source": "4a9c1750"
+  },
+  "a2-22-reflexive-verbs/support/5/translation": {
+    "text": "Do you shower in the morning or in the evening? (plural)",
+    "source": "ddde9685"
+  },
+  "a2-22-reflexive-verbs/support/6/prompt": {
+    "text": "Complete: [[Ich muss ___ beeilen, weil ich spät bin.]]",
+    "source": "b42905d2"
+  },
+  "a2-22-reflexive-verbs/support/7/explanation": {
+    "text": "There is another object ([[die Hände]]): [[dir]].",
+    "source": "922e9adb"
+  },
+  "a2-22-reflexive-verbs/support/7/translation": {
+    "text": "Please wash your hands!",
+    "source": "9739240c"
+  },
+  "a2-22-reflexive-verbs/support/8/explanation": {
+    "text": "[[Ich wasche mich.]] but [[Ich wasche mir die Haare.]]",
+    "source": "ab499157"
+  },
+  "a2-22-reflexive-verbs/support/8/prompt": {
+    "text": "When do we say [[mir]] instead of [[mich]]?",
+    "source": "47a29da1"
+  },
+  "a2-22-reflexive-verbs/support/8/answer": {
+    "text": "when there is another object in the sentence",
+    "source": "96c4fd85"
+  },
+  "a2-22-reflexive-verbs/support/8/distractors/0": {
+    "text": "in a question",
+    "source": "f620bed5"
+  },
+  "a2-22-reflexive-verbs/support/8/distractors/1": {
+    "text": "in the past",
+    "source": "437165ba"
+  },
+  "a2-22-reflexive-verbs/support/9/explanation": {
+    "text": "[[die Haare]] is an object, so it is [[mir]].",
+    "source": "c00a81ff"
+  },
+  "a2-22-reflexive-verbs/support/9/translation": {
+    "text": "I’m drying my hair.",
+    "source": "b98653fd"
+  },
+  "a2-22-reflexive-verbs/support/10/explanation": {
+    "text": "[[du]] with another object: [[dir]].",
+    "source": "3dc64cc0"
+  },
+  "a2-22-reflexive-verbs/support/10/prompt": {
+    "text": "Complete: [[Putzt du ___ die Zähne?]]",
+    "source": "69394605"
+  },
+  "a2-22-reflexive-verbs/support/11/explanation": {
+    "text": "With [[er]] it stays [[sich]] in the dative too.",
+    "source": "c048a42c"
+  },
+  "a2-22-reflexive-verbs/support/11/translation": {
+    "text": "He is brushing his teeth.",
+    "source": "ea974c8a"
+  },
+  "a2-22-reflexive-verbs/support/12/explanation": {
+    "text": "[[eine warme Jacke]] is an object, so it is [[mir]].",
+    "source": "fa1a2ff1"
+  },
+  "a2-22-reflexive-verbs/support/12/translation": {
+    "text": "I’m putting on a warm jacket.",
+    "source": "8d331f21"
+  },
+  "a2-22-reflexive-verbs/support/13/explanation": {
+    "text": "With another object: [[dir]].",
+    "source": "18e4aa9f"
+  },
   "a2-22-reflexive-verbs/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-22-reflexive-verbs/support/14/explanation": {
+    "text": "[[uns]] is for [[wir]] in both the accusative and the dative.",
+    "source": "ac16dac2"
+  },
+  "a2-22-reflexive-verbs/support/14/translation": {
+    "text": "We wash our hands before the meal.",
+    "source": "6577895e"
+  },
+  "word/sich waschen/meaning": {
+    "text": "to wash (oneself)",
+    "source": "fc9df142"
+  },
+  "word/sich waschen/exampleTranslation": {
+    "text": "I wash with cold water.",
+    "source": "6bb43b07"
+  },
+  "word/sich duschen/meaning": {
+    "text": "to have a shower",
+    "source": "ee721c60"
+  },
+  "word/sich duschen/exampleTranslation": {
+    "text": "He has a shower every morning.",
+    "source": "b9d6d868"
+  },
+  "word/sich anziehen/meaning": {
+    "text": "to get dressed",
+    "source": "1287bdd8"
+  },
+  "word/sich anziehen/exampleTranslation": {
+    "text": "The children get dressed quickly.",
+    "source": "639c5131"
+  },
+  "word/sich ausziehen/meaning": {
+    "text": "to get undressed",
+    "source": "c7b0d155"
+  },
+  "word/sich ausziehen/exampleTranslation": {
+    "text": "In the evening I get undressed and go to bed.",
+    "source": "65466b9a"
+  },
+  "word/sich kämmen/meaning": {
+    "text": "to comb one’s hair",
+    "source": "8509219d"
+  },
+  "word/sich kämmen/exampleTranslation": {
+    "text": "Please comb your hair!",
+    "source": "c112ab75"
+  },
+  "word/sich rasieren/meaning": {
+    "text": "to shave",
+    "source": "6a9a407a"
+  },
+  "word/sich rasieren/exampleTranslation": {
+    "text": "My father shaves every day.",
+    "source": "b70fa1d4"
+  },
+  "word/sich schminken/meaning": {
+    "text": "to put on make-up",
+    "source": "fabfd527"
+  },
+  "word/sich schminken/exampleTranslation": {
+    "text": "She puts on her make-up in front of the mirror.",
+    "source": "c8c747ff"
+  },
+  "word/sich beeilen/meaning": {
+    "text": "to hurry",
+    "source": "b251256b"
+  },
+  "word/sich beeilen/exampleTranslation": {
+    "text": "Hurry up, the bus is coming soon!",
+    "source": "ecc01101"
+  },
+  "word/sich ausruhen/meaning": {
+    "text": "to rest",
+    "source": "ef46050a"
+  },
+  "word/sich ausruhen/exampleTranslation": {
+    "text": "At the weekend I rest.",
+    "source": "afcc3db1"
+  },
+  "word/sich fühlen/meaning": {
+    "text": "to feel",
+    "source": "32735296"
+  },
+  "word/sich fühlen/exampleTranslation": {
+    "text": "How are you feeling today?",
+    "source": "5fc68fe3"
+  },
+  "word/die Zahnbürste/meaning": {
+    "text": "the toothbrush",
+    "source": "64951603"
+  },
+  "word/die Zahnbürste/exampleTranslation": {
+    "text": "I need a new toothbrush.",
+    "source": "8d526d76"
+  },
+  "word/die Zahnpasta/meaning": {
+    "text": "the toothpaste",
+    "source": "5bcc9af7"
+  },
+  "word/die Zahnpasta/exampleTranslation": {
+    "text": "The toothpaste is almost empty.",
+    "source": "a0db47ed"
+  },
+  "word/die Seife/meaning": {
+    "text": "the soap",
+    "source": "ae541299"
+  },
+  "word/die Seife/exampleTranslation": {
+    "text": "Wash your hands with soap.",
+    "source": "cb9892a1"
+  },
+  "word/das Shampoo/meaning": {
+    "text": "the shampoo",
+    "source": "71188287"
+  },
+  "word/das Shampoo/exampleTranslation": {
+    "text": "This shampoo smells good.",
+    "source": "8e306a74"
+  },
+  "word/das Handtuch/meaning": {
+    "text": "the towel",
+    "source": "2de4f25d"
+  },
+  "word/das Handtuch/exampleTranslation": {
+    "text": "The towel is hanging next to the shower.",
+    "source": "fd829122"
+  },
+  "word/der Kamm/meaning": {
+    "text": "the comb",
+    "source": "6f07ec86"
+  },
+  "word/der Kamm/exampleTranslation": {
+    "text": "Have you seen my comb?",
+    "source": "aa0f31cc"
+  },
+  "word/der Föhn/meaning": {
+    "text": "the hairdryer",
+    "source": "784bc1d7"
+  },
+  "word/der Föhn/exampleTranslation": {
+    "text": "The hairdryer is in the bathroom.",
+    "source": "0d1deca2"
+  },
+  "word/die Creme/meaning": {
+    "text": "the cream",
+    "source": "9997dd37"
+  },
+  "word/die Creme/exampleTranslation": {
+    "text": "In winter I need a good cream.",
+    "source": "100df131"
+  },
+  "word/der Rasierer/meaning": {
+    "text": "the razor",
+    "source": "5fbb5204"
+  },
+  "word/der Rasierer/exampleTranslation": {
+    "text": "My razor is broken.",
+    "source": "cdf190d1"
+  },
+  "word/das Waschbecken/meaning": {
+    "text": "the washbasin",
+    "source": "9717c35a"
+  },
+  "word/das Waschbecken/exampleTranslation": {
+    "text": "The soap is on the washbasin.",
+    "source": "7ae71274"
+  },
+  "word/die Dusche/meaning": {
+    "text": "the shower",
+    "source": "4d9bd40a"
+  },
+  "word/die Dusche/exampleTranslation": {
+    "text": "The shower is free right now.",
+    "source": "67806cad"
+  },
+  "word/die Badewanne/meaning": {
+    "text": "the bathtub",
+    "source": "8fef970f"
+  },
+  "word/die Badewanne/exampleTranslation": {
+    "text": "The children are playing in the bathtub.",
+    "source": "be7f2cff"
+  },
+  "word/sich/meaning": {
+    "text": "himself, herself, themselves (reflexive pronoun)",
+    "source": "9c6f9eaf"
+  },
+  "word/sich/exampleTranslation": {
+    "text": "He is washing his hands.",
+    "source": "689dbb11"
   }
 }

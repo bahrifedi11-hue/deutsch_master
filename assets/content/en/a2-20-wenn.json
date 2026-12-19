@@ -1,22 +1,422 @@
 {
+  "a2-20-wenn/title": {
+    "text": "Conditions: wenn",
+    "source": "9555a279"
+  },
+  "a2-20-wenn/sections/0/title": {
+    "text": "wenn for a condition",
+    "source": "e0f99b81"
+  },
+  "a2-20-wenn/sections/0/body": {
+    "text": "[[wenn]] (if, when) starts a subordinate clause, with the conjugated verb at the end:\n[[Ich gehe zur Bank, wenn ich Geld brauche.]]\n[[Du bekommst Zinsen, wenn du Geld sparst.]]",
+    "source": "9bac240c"
+  },
+  "a2-20-wenn/sections/1/title": {
+    "text": "When the sentence starts with wenn",
+    "source": "3aafaf36"
+  },
+  "a2-20-wenn/sections/1/body": {
+    "text": "After the comma the main verb comes first, then the subject. You can also put [[dann]] before the verb:",
+    "source": "d5a84476"
+  },
+  "a2-20-wenn/sections/1/phrases/0/translation": {
+    "text": "If you need money, you go to the cash machine.",
+    "source": "52a517e3"
+  },
+  "a2-20-wenn/sections/1/phrases/1/translation": {
+    "text": "If money is tight, (then) I save.",
+    "source": "fb0b9384"
+  },
+  "a2-20-wenn/sections/2/body": {
+    "text": "[[falls]] means “in case”, and its word order is like [[wenn]]:\n[[Falls Sie Fragen haben, rufen Sie uns an.]]",
+    "source": "385b1ded"
+  },
+  "a2-20-wenn/examples/0/translation": {
+    "text": "When I get my salary, I pay the rent.",
+    "source": "626084c8"
+  },
+  "a2-20-wenn/examples/1/translation": {
+    "text": "You have to enter your PIN when you withdraw money.",
+    "source": "3ce023ac"
+  },
+  "a2-20-wenn/examples/2/translation": {
+    "text": "If you have the IBAN, you can transfer the money.",
+    "source": "a5b91803"
+  },
+  "a2-20-wenn/examples/3/translation": {
+    "text": "If the card doesn’t work, I’ll pay cash.",
+    "source": "39575b07"
+  },
+  "a2-20-wenn/examples/4/translation": {
+    "text": "If you have debts, you should spend less.",
+    "source": "dd15b93a"
+  },
+  "a2-20-wenn/exercises/0/explanation": {
+    "text": "The verb is at the end of the [[wenn]] clause.",
+    "source": "87b3a3c9"
+  },
+  "a2-20-wenn/exercises/0/translation": {
+    "text": "I’ll buy a new mobile phone when I have more money.",
+    "source": "3a7b0c93"
+  },
+  "a2-20-wenn/exercises/1/explanation": {
+    "text": "After a [[wenn]] clause at the start, the verb [[gehe]] comes first.",
+    "source": "eae5a639"
+  },
   "a2-20-wenn/exercises/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-20-wenn/exercises/2/explanation": {
+    "text": "The main verb comes straight after the comma: [[kann ich]].",
+    "source": "c1a7cfeb"
+  },
+  "a2-20-wenn/exercises/2/translation": {
+    "text": "If the account is empty, I can’t withdraw any money.",
+    "source": "5944d250"
+  },
+  "a2-20-wenn/exercises/3/explanation": {
+    "text": "[[wenn du Hilfe brauchst]]: the verb at the end.",
+    "source": "df4b8d72"
+  },
+  "a2-20-wenn/exercises/3/translation": {
+    "text": "Phone me if you need help.",
+    "source": "13e9d5a6"
+  },
+  "a2-20-wenn/exercises/4/explanation": {
+    "text": "The separable verb is one word at the end: [[abhebst]].",
+    "source": "019ea550"
+  },
+  "a2-20-wenn/exercises/4/prompt": {
+    "text": "Complete: [[Wenn du Geld ___, musst du die PIN eingeben.]] (abheben)",
+    "source": "740f8e14"
+  },
+  "a2-20-wenn/quiz/0/translation": {
+    "text": "We will go on holiday when we have saved enough money.",
+    "source": "540331bd"
   },
   "a2-20-wenn/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-20-wenn/quiz/2/translation": {
+    "text": "If you like, I’ll give you 20 euros.",
+    "source": "dc26c69a"
+  },
+  "a2-20-wenn/quiz/3/translation": {
+    "text": "When money is tight, I buy less.",
+    "source": "8445413b"
+  },
+  "a2-20-wenn/quiz/4/translation": {
+    "text": "If you have any questions, phone the bank.",
+    "source": "7de56c50"
+  },
+  "a2-20-wenn/support/0/explanation": {
+    "text": "The verb [[brauche]] is at the end of the [[wenn]] clause.",
+    "source": "4dfdb9e5"
+  },
+  "a2-20-wenn/support/0/translation": {
+    "text": "I go to the cash machine when I need cash.",
+    "source": "db981a5a"
+  },
+  "a2-20-wenn/support/1/explanation": {
+    "text": "As with [[weil]] and [[dass]]: [[…, wenn ich Zeit habe.]]",
+    "source": "27a6e476"
+  },
+  "a2-20-wenn/support/1/prompt": {
+    "text": "Where is the conjugated verb in a [[wenn]] clause?",
+    "source": "9effaa2f"
+  },
+  "a2-20-wenn/support/1/answer": {
+    "text": "at the end",
+    "source": "0769a92e"
+  },
+  "a2-20-wenn/support/1/distractors/0": {
+    "text": "straight after [[wenn]]",
+    "source": "053d8e90"
+  },
   "a2-20-wenn/support/1/distractors/1": {
     "text": "At the beginning of the sentence",
     "source": "249751d9"
+  },
+  "a2-20-wenn/support/2/translation": {
+    "text": "The bank will give you a loan if you have a job.",
+    "source": "e881ecc4"
+  },
+  "a2-20-wenn/support/3/explanation": {
+    "text": "[[wenn ich … bekomme]]: the verb at the end.",
+    "source": "68848c07"
+  },
+  "a2-20-wenn/support/3/prompt": {
+    "text": "Complete: [[Ich überweise das Geld, wenn ich die IBAN ___.]] (bekommen)",
+    "source": "27d3d164"
+  },
+  "a2-20-wenn/support/4/explanation": {
+    "text": "[[ausgeben]] is one word at the end: [[ausgebe]].",
+    "source": "a52f1260"
+  },
+  "a2-20-wenn/support/4/translation": {
+    "text": "I save money when I spend less.",
+    "source": "a6062184"
+  },
+  "a2-20-wenn/support/5/explanation": {
+    "text": "[[falls]] works like [[wenn]]: the verb at the end.",
+    "source": "7dc758e5"
+  },
+  "a2-20-wenn/support/5/translation": {
+    "text": "Phone the bank in case the card is gone.",
+    "source": "72856f1b"
+  },
+  "a2-20-wenn/support/6/explanation": {
+    "text": "[[falls]] is close to [[wenn]] for a condition.",
+    "source": "98d4467c"
+  },
+  "a2-20-wenn/support/6/prompt": {
+    "text": "What does [[falls]] mean?",
+    "source": "0eb5cb79"
+  },
+  "a2-20-wenn/support/6/answer": {
+    "text": "in case, if",
+    "source": "a9442733"
   },
   "a2-20-wenn/support/6/distractors/0": {
     "text": "because",
     "source": "99195fa8"
   },
+  "a2-20-wenn/support/6/distractors/1": {
+    "text": "so, that’s why",
+    "source": "a23625c5"
+  },
+  "a2-20-wenn/support/7/explanation": {
+    "text": "After a [[wenn]] clause: the verb first, then the subject.",
+    "source": "7fee5517"
+  },
+  "a2-20-wenn/support/7/translation": {
+    "text": "When I get my salary, I pay the bill.",
+    "source": "cdc0204e"
+  },
+  "a2-20-wenn/support/8/explanation": {
+    "text": "[[…, nehme ich]]: the verb comes straight after the comma.",
+    "source": "dc662f81"
+  },
   "a2-20-wenn/support/8/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-20-wenn/support/9/translation": {
+    "text": "If you have debts, you have to save.",
+    "source": "958b81f3"
+  },
+  "a2-20-wenn/support/10/explanation": {
+    "text": "You can put [[dann]] before the main verb.",
+    "source": "54e4d48a"
+  },
+  "a2-20-wenn/support/10/prompt": {
+    "text": "Complete with the word that can come after the comma: [[Wenn ich Zeit habe, ___ gehe ich zur Bank.]]",
+    "source": "92e4659b"
+  },
+  "a2-20-wenn/support/11/translation": {
+    "text": "When I withdraw money, I take the receipt with me.",
+    "source": "4f4bc7db"
+  },
+  "a2-20-wenn/support/12/translation": {
+    "text": "If you need help, please phone the hotline.",
+    "source": "de638d84"
+  },
+  "a2-20-wenn/support/13/explanation": {
+    "text": "The verb [[gehen]] comes first after the comma.",
+    "source": "d9120e06"
+  },
+  "a2-20-wenn/support/13/prompt": {
+    "text": "Complete: [[Wenn das Wetter schön ist, ___]]",
+    "source": "c5df43e6"
+  },
+  "a2-20-wenn/support/14/translation": {
+    "text": "If the machine is broken, I go into the bank.",
+    "source": "3168078e"
+  },
+  "word/wenn/meaning": {
+    "text": "if, when",
+    "source": "684f55c0"
+  },
+  "word/wenn/exampleTranslation": {
+    "text": "When I have time, I’ll phone you.",
+    "source": "b5694d7a"
+  },
+  "word/das Konto/meaning": {
+    "text": "the (bank) account",
+    "source": "ab222a86"
+  },
+  "word/das Konto/exampleTranslation": {
+    "text": "I’d like to open an account.",
+    "source": "54090050"
+  },
+  "word/die Überweisung/meaning": {
+    "text": "the (bank) transfer",
+    "source": "d26b13ed"
+  },
+  "word/die Überweisung/exampleTranslation": {
+    "text": "The transfer takes one day.",
+    "source": "229553eb"
+  },
+  "word/überweisen/meaning": {
+    "text": "to transfer (money)",
+    "source": "73f1804f"
+  },
+  "word/überweisen/exampleTranslation": {
+    "text": "I transfer the rent at the beginning of the month.",
+    "source": "549ab919"
+  },
+  "word/abheben/meaning": {
+    "text": "to withdraw (money)",
+    "source": "ed5ac446"
+  },
+  "word/abheben/exampleTranslation": {
+    "text": "I still have to withdraw some money.",
+    "source": "2a388f3b"
+  },
+  "word/einzahlen/meaning": {
+    "text": "to pay in (money)",
+    "source": "2fd5cc09"
+  },
+  "word/einzahlen/exampleTranslation": {
+    "text": "She is paying 200 euros into her account.",
+    "source": "caf4f688"
+  },
+  "word/der Geldautomat/meaning": {
+    "text": "the cash machine",
+    "source": "274a4df4"
+  },
+  "word/der Geldautomat/exampleTranslation": {
+    "text": "Where is there a cash machine here?",
+    "source": "2c2321db"
+  },
+  "word/die Bankkarte/meaning": {
+    "text": "the bank card",
+    "source": "b46f8404"
+  },
+  "word/die Bankkarte/exampleTranslation": {
+    "text": "I’ve lost my bank card.",
+    "source": "6a27ab7c"
+  },
+  "word/die PIN/meaning": {
+    "text": "the PIN",
+    "source": "91047fde"
+  },
+  "word/die PIN/exampleTranslation": {
+    "text": "Please enter your PIN.",
+    "source": "b32a8669"
+  },
+  "word/die Zinsen/meaning": {
+    "text": "the interest (at the bank)",
+    "source": "bd2aeab6"
+  },
+  "word/die Zinsen/exampleTranslation": {
+    "text": "The bank pays hardly any interest.",
+    "source": "3e0352db"
+  },
+  "word/der Kredit/meaning": {
+    "text": "the loan",
+    "source": "23bbdd5b"
+  },
+  "word/der Kredit/exampleTranslation": {
+    "text": "We need a loan for the car.",
+    "source": "19aea39f"
+  },
+  "word/die Schulden/meaning": {
+    "text": "the debts",
+    "source": "0fb9f29d"
+  },
+  "word/die Schulden/exampleTranslation": {
+    "text": "He no longer has any debts.",
+    "source": "678a02c1"
+  },
+  "word/ausgeben/meaning": {
+    "text": "to spend (money)",
+    "source": "9692296a"
+  },
+  "word/ausgeben/exampleTranslation": {
+    "text": "How much money do you spend on food?",
+    "source": "63e5af6b"
+  },
+  "word/das Bargeld/meaning": {
+    "text": "the cash",
+    "source": "e8eb0de3"
+  },
+  "word/das Bargeld/exampleTranslation": {
+    "text": "Do you have any cash on you?",
+    "source": "90acb4c2"
+  },
+  "word/die Münze/meaning": {
+    "text": "the coin",
+    "source": "9c82872c"
+  },
+  "word/die Münze/exampleTranslation": {
+    "text": "You need a coin for the shopping trolley.",
+    "source": "fa25221d"
+  },
+  "word/der Schein/meaning": {
+    "text": "the banknote",
+    "source": "8ec3a52c"
+  },
+  "word/der Schein/exampleTranslation": {
+    "text": "Can you change a 50-euro note for me?",
+    "source": "5eca4f0a"
+  },
+  "word/die IBAN/meaning": {
+    "text": "the IBAN (international account number)",
+    "source": "2e747ba3"
+  },
+  "word/die IBAN/exampleTranslation": {
+    "text": "I need your IBAN for the transfer.",
+    "source": "fef7977a"
+  },
+  "word/das Gehalt/meaning": {
+    "text": "the salary",
+    "source": "c425d9cc"
+  },
+  "word/das Gehalt/exampleTranslation": {
+    "text": "My salary comes at the end of the month.",
+    "source": "d2921408"
+  },
+  "word/der Lohn/meaning": {
+    "text": "the wage",
+    "source": "d30aabeb"
+  },
+  "word/der Lohn/exampleTranslation": {
+    "text": "Unfortunately the wage is very low.",
+    "source": "97f1fb84"
+  },
+  "word/die Kosten/meaning": {
+    "text": "the costs",
+    "source": "d6cabaae"
+  },
+  "word/die Kosten/exampleTranslation": {
+    "text": "The costs of the trip are high.",
+    "source": "1d5bb631"
+  },
+  "word/knapp/meaning": {
+    "text": "tight, scarce",
+    "source": "fd148999"
+  },
+  "word/knapp/exampleTranslation": {
+    "text": "Money is tight at the end of the month.",
+    "source": "7a9b68af"
+  },
+  "word/falls/meaning": {
+    "text": "in case",
+    "source": "a9442733"
+  },
+  "word/falls/exampleTranslation": {
+    "text": "In case you need help, phone me.",
+    "source": "2ccb6cfa"
+  },
+  "word/der Betrag/meaning": {
+    "text": "the amount",
+    "source": "79972d90"
+  },
+  "word/der Betrag/exampleTranslation": {
+    "text": "Please transfer the amount by Friday.",
+    "source": "6bae7511"
   }
 }

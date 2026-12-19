@@ -1,18 +1,422 @@
 {
+  "a2-19-dass/title": {
+    "text": "Opinions: dass",
+    "source": "63333c07"
+  },
+  "a2-19-dass/sections/0/title": {
+    "text": "dass after verbs of opinion",
+    "source": "3c5f693f"
+  },
+  "a2-19-dass/sections/0/body": {
+    "text": "After glauben, denken, finden, meinen, wissen, hoffen and sagen we use [[dass]] (that):\n[[Ich finde, dass wir mehr Energie sparen müssen.]]\nAlso after [[Es ist wichtig, …]] and [[Ich bin sicher, …]].",
+    "source": "7a3579f8"
+  },
+  "a2-19-dass/sections/1/title": {
+    "text": "The verb at the end",
+    "source": "697e0f01"
+  },
+  "a2-19-dass/sections/1/body": {
+    "text": "As with [[weil]], the conjugated verb is at the end of the [[dass]] clause:",
+    "source": "ca1d28e4"
+  },
+  "a2-19-dass/sections/1/phrases/0/translation": {
+    "text": "I think that plastic is dangerous.",
+    "source": "c5e89162"
+  },
+  "a2-19-dass/sections/1/phrases/1/translation": {
+    "text": "It is important that we separate our rubbish.",
+    "source": "f4921c9a"
+  },
+  "a2-19-dass/sections/1/phrases/2/translation": {
+    "text": "I hope that you can come tomorrow.",
+    "source": "7d813ed9"
+  },
+  "a2-19-dass/sections/2/title": {
+    "text": "Separable verbs are one word",
+    "source": "1024a4ab"
+  },
+  "a2-19-dass/examples/0/translation": {
+    "text": "I think that the bicycle is environmentally friendly.",
+    "source": "0f863e1a"
+  },
+  "a2-19-dass/examples/1/translation": {
+    "text": "We know that climate change is a problem.",
+    "source": "376e8de5"
+  },
+  "a2-19-dass/examples/2/translation": {
+    "text": "It is important to save electricity.",
+    "source": "0bcf5ad6"
+  },
+  "a2-19-dass/examples/3/translation": {
+    "text": "My neighbour says that I separate the rubbish wrongly.",
+    "source": "800f9381"
+  },
+  "a2-19-dass/examples/4/translation": {
+    "text": "I hope that fewer people throw plastic away.",
+    "source": "ff362256"
+  },
+  "a2-19-dass/exercises/0/explanation": {
+    "text": "In a [[dass]] clause the conjugated verb is at the end.",
+    "source": "0d2bee46"
+  },
+  "a2-19-dass/exercises/0/translation": {
+    "text": "I think that plastic is bad for the sea.",
+    "source": "64dab623"
+  },
+  "a2-19-dass/exercises/1/explanation": {
+    "text": "The modal verb [[müssen]] is at the end, after the infinitive.",
+    "source": "0226e8ab"
+  },
   "a2-19-dass/exercises/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-19-dass/exercises/2/explanation": {
+    "text": "After [[Es ist wichtig, …]] we use [[dass]].",
+    "source": "f6ecb5a5"
+  },
+  "a2-19-dass/exercises/2/translation": {
+    "text": "It is important that we separate our rubbish.",
+    "source": "f4921c9a"
+  },
+  "a2-19-dass/exercises/3/explanation": {
+    "text": "[[dass du bald kommst]]: the verb at the end.",
+    "source": "d39837f5"
+  },
+  "a2-19-dass/exercises/3/translation": {
+    "text": "I hope that you come soon.",
+    "source": "a34ae4f7"
+  },
+  "a2-19-dass/exercises/4/explanation": {
+    "text": "The separable verb is one word at the end: [[wegwirft]].",
+    "source": "14c78160"
+  },
+  "a2-19-dass/exercises/4/prompt": {
+    "text": "Complete: [[Er sagt, dass er die Flaschen ___.]] (wegwerfen)",
+    "source": "0ef88f2d"
+  },
+  "a2-19-dass/quiz/0/translation": {
+    "text": "I know that you are right.",
+    "source": "1213bb42"
   },
   "a2-19-dass/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-19-dass/quiz/2/translation": {
+    "text": "We hope that the city builds more cycle paths.",
+    "source": "a757bf1e"
+  },
+  "a2-19-dass/quiz/3/translation": {
+    "text": "I’m sure that he turns off the light.",
+    "source": "76a42498"
+  },
+  "a2-19-dass/quiz/4/translation": {
+    "text": "I think that people should throw less away.",
+    "source": "d835ce6c"
+  },
+  "a2-19-dass/support/0/explanation": {
+    "text": "The verb [[ist]] is at the end of the [[dass]] clause.",
+    "source": "0df027e2"
+  },
+  "a2-19-dass/support/0/translation": {
+    "text": "I think that separating rubbish is important.",
+    "source": "f1618e48"
+  },
+  "a2-19-dass/support/1/explanation": {
+    "text": "[[Ich glaube, dass …]], [[Ich finde, dass …]].",
+    "source": "d8d38737"
+  },
+  "a2-19-dass/support/1/prompt": {
+    "text": "Which verbs do we often use [[dass]] after?",
+    "source": "cabd50f4"
+  },
+  "a2-19-dass/support/1/answer": {
+    "text": "after verbs of opinion such as [[glauben]] and [[finden]]",
+    "source": "a0b181df"
+  },
+  "a2-19-dass/support/1/distractors/0": {
+    "text": "after [[Warum?]]",
+    "source": "71a19154"
+  },
+  "a2-19-dass/support/1/distractors/1": {
+    "text": "after [[deshalb]]",
+    "source": "dc3bc626"
+  },
+  "a2-19-dass/support/2/explanation": {
+    "text": "The verb [[hat]] is at the end.",
+    "source": "2f247b1a"
+  },
+  "a2-19-dass/support/2/translation": {
+    "text": "He says that he doesn’t have a car.",
+    "source": "3e956d60"
+  },
+  "a2-19-dass/support/3/explanation": {
+    "text": "The subject is plural: [[viele Leute kaufen]], with the verb at the end.",
+    "source": "273d8151"
+  },
+  "a2-19-dass/support/3/prompt": {
+    "text": "Complete: [[Es ist schade, dass so viele Leute Plastik ___.]] (kaufen)",
+    "source": "72bbdc86"
+  },
+  "a2-19-dass/support/4/translation": {
+    "text": "I think that he is coming tomorrow.",
+    "source": "72152dc2"
+  },
+  "a2-19-dass/support/5/explanation": {
+    "text": "The conjugated modal verb is at the end: [[sparen müssen]].",
+    "source": "ad7f7aee"
+  },
+  "a2-19-dass/support/5/translation": {
+    "text": "We know that we have to save energy.",
+    "source": "863ab336"
+  },
   "a2-19-dass/support/6/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-19-dass/support/7/explanation": {
+    "text": "[[es]] with [[soll]], at the end.",
+    "source": "09541126"
+  },
+  "a2-19-dass/support/7/translation": {
+    "text": "I’ve heard that it is supposed to rain tomorrow.",
+    "source": "132d2657"
+  },
+  "a2-19-dass/support/8/explanation": {
+    "text": "In a [[dass]] clause the separable verb is one word: [[ausmachst]].",
+    "source": "122fe1a0"
+  },
+  "a2-19-dass/support/8/translation": {
+    "text": "I think it’s good that you turn off the light.",
+    "source": "4614f499"
+  },
+  "a2-19-dass/support/9/explanation": {
+    "text": "[[rausbringen]] is one word at the end: [[rausbringt]].",
+    "source": "7d608c0f"
+  },
   "a2-19-dass/support/9/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-19-dass/support/10/prompt": {
+    "text": "Complete: [[Ich hoffe, dass der Zug pünktlich ___.]] (ankommen)",
+    "source": "4028286b"
+  },
+  "a2-19-dass/support/11/explanation": {
+    "text": "[[einkaufen]] is one word: [[einkauft]].",
+    "source": "dbae3edb"
+  },
+  "a2-19-dass/support/11/translation": {
+    "text": "She knows that her husband is doing the shopping today.",
+    "source": "12f51623"
+  },
+  "a2-19-dass/support/12/translation": {
+    "text": "It annoys me that he throws so much away.",
+    "source": "21532757"
+  },
+  "a2-19-dass/support/13/prompt": {
+    "text": "What happens to a separable verb in a [[dass]] clause?",
+    "source": "f7dfb1ad"
+  },
+  "a2-19-dass/support/13/answer": {
+    "text": "it joins its prefix at the end of the clause",
+    "source": "3603c63b"
+  },
+  "a2-19-dass/support/13/distractors/0": {
+    "text": "it stays separated",
+    "source": "c13447c9"
+  },
+  "a2-19-dass/support/13/distractors/1": {
+    "text": "it comes straight after [[dass]]",
+    "source": "43212758"
+  },
+  "a2-19-dass/support/14/translation": {
+    "text": "I think that the course starts at nine.",
+    "source": "ce598aae"
+  },
+  "word/dass/meaning": {
+    "text": "that (conjunction)",
+    "source": "d7528425"
+  },
+  "word/dass/exampleTranslation": {
+    "text": "I think that he is right.",
+    "source": "8930eca5"
+  },
+  "word/die Meinung/meaning": {
+    "text": "the opinion",
+    "source": "0d341b00"
+  },
+  "word/die Meinung/exampleTranslation": {
+    "text": "What is your opinion?",
+    "source": "2a59e95e"
+  },
+  "word/meinen/meaning": {
+    "text": "to think, to mean",
+    "source": "22496d50"
+  },
+  "word/meinen/exampleTranslation": {
+    "text": "I think that we should drive less.",
+    "source": "bec270a4"
+  },
+  "word/die Umwelt/meaning": {
+    "text": "the environment",
+    "source": "12f908f3"
+  },
+  "word/die Umwelt/exampleTranslation": {
+    "text": "We have to protect the environment.",
+    "source": "33be960d"
+  },
+  "word/der Umweltschutz/meaning": {
+    "text": "the environmental protection",
+    "source": "dbd434b1"
+  },
+  "word/der Umweltschutz/exampleTranslation": {
+    "text": "Environmental protection is very important to me.",
+    "source": "88ed4bed"
+  },
+  "word/schützen/meaning": {
+    "text": "to protect",
+    "source": "2baa0810"
+  },
+  "word/schützen/exampleTranslation": {
+    "text": "The trees protect us from the sun.",
+    "source": "a5f796b2"
+  },
+  "word/die Energie/meaning": {
+    "text": "the energy",
+    "source": "e0d4b79d"
+  },
+  "word/die Energie/exampleTranslation": {
+    "text": "The sun gives us clean energy.",
+    "source": "33a7e024"
+  },
+  "word/der Strom/meaning": {
+    "text": "the electricity",
+    "source": "6cc6ae8c"
+  },
+  "word/der Strom/exampleTranslation": {
+    "text": "Please turn off the light, it saves electricity.",
+    "source": "7b0bf9c6"
+  },
+  "word/sparen/meaning": {
+    "text": "to save (energy, money)",
+    "source": "aea852a2"
+  },
+  "word/sparen/exampleTranslation": {
+    "text": "We save water and electricity.",
+    "source": "86a6a842"
+  },
+  "word/trennen/meaning": {
+    "text": "to separate",
+    "source": "bb97e717"
+  },
+  "word/trennen/exampleTranslation": {
+    "text": "In Germany people separate their rubbish.",
+    "source": "74e9851d"
+  },
+  "word/das Plastik/meaning": {
+    "text": "the plastic",
+    "source": "f43e6091"
+  },
+  "word/das Plastik/exampleTranslation": {
+    "text": "There is too much plastic in the sea.",
+    "source": "9ef2d25d"
+  },
+  "word/die Verpackung/meaning": {
+    "text": "the packaging",
+    "source": "b58881ad"
+  },
+  "word/die Verpackung/exampleTranslation": {
+    "text": "I buy fruit without packaging.",
+    "source": "102b15ac"
+  },
+  "word/der Klimawandel/meaning": {
+    "text": "the climate change",
+    "source": "f60f18e8"
+  },
+  "word/der Klimawandel/exampleTranslation": {
+    "text": "Many people are worried about climate change.",
+    "source": "6199fc0b"
+  },
+  "word/verschmutzen/meaning": {
+    "text": "to pollute",
+    "source": "10672a0d"
+  },
+  "word/verschmutzen/exampleTranslation": {
+    "text": "The factory pollutes the river.",
+    "source": "dd579c4e"
+  },
+  "word/recyceln/meaning": {
+    "text": "to recycle",
+    "source": "c3222f77"
+  },
+  "word/recyceln/exampleTranslation": {
+    "text": "Glass is easy to recycle.",
+    "source": "aa4657e7"
+  },
+  "word/die Mülltrennung/meaning": {
+    "text": "the waste separation",
+    "source": "b9160846"
+  },
+  "word/die Mülltrennung/exampleTranslation": {
+    "text": "Separating rubbish is complicated at first.",
+    "source": "50fe25a2"
+  },
+  "word/umweltfreundlich/meaning": {
+    "text": "environmentally friendly",
+    "source": "79197bcf"
+  },
+  "word/umweltfreundlich/exampleTranslation": {
+    "text": "The bicycle is environmentally friendly.",
+    "source": "2a4d5614"
+  },
+  "word/der Abfall/meaning": {
+    "text": "the waste, the litter",
+    "source": "cb104da2"
+  },
+  "word/der Abfall/exampleTranslation": {
+    "text": "Please don’t throw litter on the street!",
+    "source": "3b0c69fe"
+  },
+  "word/die Pfandflasche/meaning": {
+    "text": "the returnable bottle",
+    "source": "6e67414c"
+  },
+  "word/die Pfandflasche/exampleTranslation": {
+    "text": "I take the returnable bottles to the supermarket.",
+    "source": "9b0c1f2b"
+  },
+  "word/wegwerfen/meaning": {
+    "text": "to throw away",
+    "source": "c5381f3c"
+  },
+  "word/wegwerfen/exampleTranslation": {
+    "text": "Don’t throw the paper away!",
+    "source": "f6f6aea1"
+  },
+  "word/der Biomüll/meaning": {
+    "text": "the organic waste",
+    "source": "fd9dc00f"
+  },
+  "word/der Biomüll/exampleTranslation": {
+    "text": "Potato peelings go in the organic waste.",
+    "source": "71935680"
+  },
+  "word/überzeugt/meaning": {
+    "text": "convinced",
+    "source": "3dfd1e22"
+  },
+  "word/überzeugt/exampleTranslation": {
+    "text": "I’m convinced that we can change something.",
+    "source": "274a87ad"
+  },
+  "word/behaupten/meaning": {
+    "text": "to claim",
+    "source": "b80b969c"
+  },
+  "word/behaupten/exampleTranslation": {
+    "text": "He claims that plastic isn’t a problem.",
+    "source": "a16b2b9a"
   }
 }

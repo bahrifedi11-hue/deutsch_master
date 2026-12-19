@@ -1,26 +1,426 @@
 {
+  "a2-18-weil/title": {
+    "text": "Giving reasons: weil",
+    "source": "586a604f"
+  },
+  "a2-18-weil/sections/0/title": {
+    "text": "weil: the verb at the end",
+    "source": "aa1b8c4a"
+  },
+  "a2-18-weil/sections/0/body": {
+    "text": "[[weil]] (because) starts a subordinate clause. The conjugated verb goes to the end, and there is a comma before [[weil]]:\n[[Ich bin froh, weil ich die Prüfung bestanden habe.]]\n[[Er bleibt zu Hause, weil er krank ist.]]\nA separable verb is written as one word: [[…, weil der Zug um acht abfährt.]]",
+    "source": "632a6f9c"
+  },
+  "a2-18-weil/sections/1/title": {
+    "text": "weil, denn and deshalb",
+    "source": "9248c4e4"
+  },
+  "a2-18-weil/sections/1/body": {
+    "text": "Three ways to express reason and result:",
+    "source": "2800dd9d"
+  },
+  "a2-18-weil/sections/1/phrases/0/translation": {
+    "text": "[[weil]]: the verb at the end",
+    "source": "175a3832"
+  },
+  "a2-18-weil/sections/1/phrases/1/translation": {
+    "text": "[[denn]]: normal word order",
+    "source": "976a7ba0"
+  },
+  "a2-18-weil/sections/1/phrases/2/translation": {
+    "text": "[[deshalb]] (result): the verb comes straight after it",
+    "source": "269acbb5"
+  },
+  "a2-18-weil/sections/2/title": {
+    "text": "Answering Warum?",
+    "source": "5fd066c4"
+  },
+  "a2-18-weil/sections/2/body": {
+    "text": "[[Warum bist du sauer?]] – [[Weil du nicht angerufen hast.]]\nThe sentence can also start with [[weil]]. Then the main verb comes straight after the comma: [[Weil es regnet, bleiben wir zu Hause.]]",
+    "source": "25a76114"
+  },
+  "a2-18-weil/examples/0/translation": {
+    "text": "She is nervous because she has an exam tomorrow.",
+    "source": "028b7ad9"
+  },
+  "a2-18-weil/examples/1/translation": {
+    "text": "I’m proud because I passed the course.",
+    "source": "0233f5eb"
+  },
+  "a2-18-weil/examples/2/translation": {
+    "text": "He is in a bad mood because his team lost.",
+    "source": "4cf8a3f2"
+  },
+  "a2-18-weil/examples/3/translation": {
+    "text": "I have a lot of stress, so I sleep badly.",
+    "source": "69373732"
+  },
+  "a2-18-weil/examples/4/translation": {
+    "text": "Why are you smiling? – Because I’m in love.",
+    "source": "803f058b"
+  },
+  "a2-18-weil/exercises/0/explanation": {
+    "text": "With [[weil]] the conjugated verb comes at the end: [[geschlafen habe]].",
+    "source": "25bee07d"
+  },
+  "a2-18-weil/exercises/0/translation": {
+    "text": "I’m tired because I didn’t sleep much.",
+    "source": "3bc2b739"
+  },
+  "a2-18-weil/exercises/1/explanation": {
+    "text": "The conjugated verb [[muss]] is at the end of the [[weil]] clause.",
+    "source": "bbea1677"
+  },
   "a2-18-weil/exercises/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-18-weil/exercises/2/explanation": {
+    "text": "The verb comes straight after [[deshalb]]: [[deshalb bleiben wir]].",
+    "source": "8439425b"
+  },
+  "a2-18-weil/exercises/2/translation": {
+    "text": "It’s raining, so we are staying at home.",
+    "source": "667389a6"
+  },
+  "a2-18-weil/exercises/3/explanation": {
+    "text": "[[weil]] … and the verb [[ist]] at the end.",
+    "source": "9378b51a"
+  },
+  "a2-18-weil/exercises/3/translation": {
+    "text": "She is smiling because she is happy.",
+    "source": "6631d13d"
+  },
+  "a2-18-weil/exercises/4/explanation": {
+    "text": "The verb [[bist]] is at the end, so it is [[weil]] and not [[denn]].",
+    "source": "d99b47c1"
+  },
+  "a2-18-weil/exercises/4/prompt": {
+    "text": "Complete with the right connector: [[Ich bin froh, ___ du da bist.]]",
+    "source": "ed077f46"
+  },
+  "a2-18-weil/quiz/0/translation": {
+    "text": "He is disappointed because he didn’t pass the exam.",
+    "source": "da2fdfdf"
   },
   "a2-18-weil/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-18-weil/quiz/2/translation": {
+    "text": "I’m nervous because I have a job interview tomorrow.",
+    "source": "61ee448f"
+  },
+  "a2-18-weil/quiz/3/translation": {
+    "text": "It’s her birthday, so she is in a good mood.",
+    "source": "0442d11b"
+  },
+  "a2-18-weil/quiz/4/translation": {
+    "text": "Because it’s raining, we are staying at home.",
+    "source": "0deb012b"
+  },
+  "a2-18-weil/support/0/explanation": {
+    "text": "The verb [[ist]] is at the end of the [[weil]] clause.",
+    "source": "09089246"
+  },
+  "a2-18-weil/support/0/translation": {
+    "text": "We are glad because the weather is nice.",
+    "source": "f2c16f84"
+  },
+  "a2-18-weil/support/1/prompt": {
+    "text": "Where does the conjugated verb go in a [[weil]] clause?",
+    "source": "2c1f0977"
+  },
   "a2-18-weil/support/1/answer": {
     "text": "At the end of the sentence",
     "source": "e6672595"
+  },
+  "a2-18-weil/support/1/distractors/0": {
+    "text": "straight after [[weil]]",
+    "source": "fada81e7"
   },
   "a2-18-weil/support/1/distractors/1": {
     "text": "In second position",
     "source": "71c06ee0"
   },
+  "a2-18-weil/support/2/explanation": {
+    "text": "The separable verb is one word at the end: [[abfährt]].",
+    "source": "d5dbc76f"
+  },
+  "a2-18-weil/support/2/translation": {
+    "text": "He is excited because his train is leaving soon.",
+    "source": "4ff2a5d4"
+  },
+  "a2-18-weil/support/3/explanation": {
+    "text": "The conjugated modal verb is at the end, after the infinitive.",
+    "source": "35e3d4f9"
+  },
+  "a2-18-weil/support/3/prompt": {
+    "text": "Complete with the verb: [[Ich lerne Deutsch, weil ich in Wien arbeiten ___.]] (möchte)",
+    "source": "39b80bda"
+  },
+  "a2-18-weil/support/4/translation": {
+    "text": "I’m stressed because I work a lot.",
+    "source": "fe2fdd2b"
+  },
+  "a2-18-weil/support/5/explanation": {
+    "text": "When the [[weil]] clause comes first, the main verb follows straight away: [[…, esse ich]].",
+    "source": "5d9850f6"
+  },
+  "a2-18-weil/support/5/translation": {
+    "text": "Because I’m hungry, I’m eating some bread.",
+    "source": "80511f95"
+  },
   "a2-18-weil/support/6/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-18-weil/support/7/explanation": {
+    "text": "The verb [[bin]] is in second position, so it is [[denn]].",
+    "source": "3693d698"
+  },
+  "a2-18-weil/support/7/translation": {
+    "text": "I’m drinking coffee because I’m tired.",
+    "source": "a6970659"
+  },
+  "a2-18-weil/support/8/prompt": {
+    "text": "What comes straight after [[deshalb]]?",
+    "source": "f190749b"
+  },
+  "a2-18-weil/support/8/answer": {
+    "text": "the conjugated verb",
+    "source": "7ade669e"
+  },
+  "a2-18-weil/support/8/distractors/0": {
+    "text": "the subject",
+    "source": "a07226d4"
+  },
+  "a2-18-weil/support/8/distractors/1": {
+    "text": "the end of the sentence",
+    "source": "a2bd6ede"
+  },
+  "a2-18-weil/support/9/explanation": {
+    "text": "A result, and the verb [[gehen]] comes straight after it.",
+    "source": "916a9146"
+  },
+  "a2-18-weil/support/9/translation": {
+    "text": "The bus isn’t coming, so we are walking.",
+    "source": "6fb52037"
+  },
+  "a2-18-weil/support/10/explanation": {
+    "text": "A result, followed by the verb: [[deshalb schlafe ich]].",
+    "source": "b9912da7"
+  },
+  "a2-18-weil/support/10/prompt": {
+    "text": "Complete: [[Ich habe viel Stress, ___ schlafe ich schlecht.]]",
+    "source": "8736a6e2"
+  },
+  "a2-18-weil/support/11/translation": {
+    "text": "He is ill, so he isn’t coming.",
+    "source": "1b2da91b"
+  },
+  "a2-18-weil/support/12/explanation": {
+    "text": "Normal word order ([[hat]] is in second position): [[denn]].",
+    "source": "55baf355"
+  },
+  "a2-18-weil/support/12/translation": {
+    "text": "She is proud because her son won.",
+    "source": "47b279ee"
+  },
+  "a2-18-weil/support/13/explanation": {
+    "text": "With [[denn]] the word order does not change.",
+    "source": "ac6ad588"
+  },
   "a2-18-weil/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-18-weil/support/14/translation": {
+    "text": "We won, so we are celebrating today.",
+    "source": "32523c5c"
+  },
+  "word/weil/meaning": {
+    "text": "because",
+    "source": "99195fa8"
+  },
+  "word/weil/exampleTranslation": {
+    "text": "I’m tired because I didn’t sleep much.",
+    "source": "3bc2b739"
+  },
+  "word/die Stimmung/meaning": {
+    "text": "the atmosphere, the mood (in a place)",
+    "source": "b2bdf81a"
+  },
+  "word/die Stimmung/exampleTranslation": {
+    "text": "The atmosphere at the party was great.",
+    "source": "4840a5de"
+  },
+  "word/das Gefühl/meaning": {
+    "text": "the feeling",
+    "source": "54de9654"
+  },
+  "word/das Gefühl/exampleTranslation": {
+    "text": "I have a good feeling.",
+    "source": "487d6f9e"
+  },
+  "word/nervös/meaning": {
+    "text": "nervous",
+    "source": "a82625ff"
+  },
+  "word/nervös/exampleTranslation": {
+    "text": "I’m always nervous before an exam.",
+    "source": "89a48686"
+  },
+  "word/aufgeregt/meaning": {
+    "text": "excited",
+    "source": "bb5d61c7"
+  },
+  "word/aufgeregt/exampleTranslation": {
+    "text": "The children are excited because the holidays start tomorrow.",
+    "source": "00b08a44"
+  },
+  "word/enttäuscht/meaning": {
+    "text": "disappointed",
+    "source": "117b1372"
+  },
+  "word/enttäuscht/exampleTranslation": {
+    "text": "He is disappointed because he didn’t win.",
+    "source": "f7e9281e"
+  },
+  "word/stolz/meaning": {
+    "text": "proud",
+    "source": "1f36b9fb"
+  },
+  "word/stolz/exampleTranslation": {
+    "text": "My parents are proud of me.",
+    "source": "78a617da"
+  },
+  "word/zufrieden/meaning": {
+    "text": "satisfied, happy (with something)",
+    "source": "aa120fe3"
+  },
+  "word/zufrieden/exampleTranslation": {
+    "text": "Are you happy with your job?",
+    "source": "fec7497f"
+  },
+  "word/überrascht/meaning": {
+    "text": "surprised",
+    "source": "2a2af15c"
+  },
+  "word/überrascht/exampleTranslation": {
+    "text": "I was surprised because everyone was there.",
+    "source": "b66edae0"
+  },
+  "word/eifersüchtig/meaning": {
+    "text": "jealous",
+    "source": "dbec28a6"
+  },
+  "word/eifersüchtig/exampleTranslation": {
+    "text": "His brother is jealous of the baby.",
+    "source": "ab50cabe"
+  },
+  "word/die Wut/meaning": {
+    "text": "the anger",
+    "source": "133d7209"
+  },
+  "word/die Wut/exampleTranslation": {
+    "text": "He slammed the door in anger.",
+    "source": "c0fa0d31"
+  },
+  "word/die Trauer/meaning": {
+    "text": "the grief",
+    "source": "2fb2925d"
+  },
+  "word/die Trauer/exampleTranslation": {
+    "text": "His grief for his grandpa is deep.",
+    "source": "d83a250a"
+  },
+  "word/die Enttäuschung/meaning": {
+    "text": "the disappointment",
+    "source": "328fb053"
+  },
+  "word/die Enttäuschung/exampleTranslation": {
+    "text": "The result was a big disappointment.",
+    "source": "6371bead"
+  },
+  "word/der Stress/meaning": {
+    "text": "the stress",
+    "source": "a967f9d7"
+  },
+  "word/der Stress/exampleTranslation": {
+    "text": "I have a lot of stress at the moment.",
+    "source": "9a985da3"
+  },
+  "word/gestresst/meaning": {
+    "text": "stressed",
+    "source": "8dcb80b2"
+  },
+  "word/gestresst/exampleTranslation": {
+    "text": "She is stressed because she works too much.",
+    "source": "e2d9b71a"
+  },
+  "word/verliebt/meaning": {
+    "text": "in love",
+    "source": "e24a889b"
+  },
+  "word/verliebt/exampleTranslation": {
+    "text": "My brother is in love.",
+    "source": "f839abb1"
+  },
+  "word/froh/meaning": {
+    "text": "glad",
+    "source": "bf7f3a3b"
+  },
+  "word/froh/exampleTranslation": {
+    "text": "I’m glad that you came.",
+    "source": "70b9538f"
+  },
+  "word/sauer/meaning": {
+    "text": "annoyed; sour",
+    "source": "5858dbe8"
+  },
+  "word/sauer/exampleTranslation": {
+    "text": "She is annoyed because I came too late.",
+    "source": "0d62425f"
+  },
+  "word/lächeln/meaning": {
+    "text": "to smile",
+    "source": "65235e53"
+  },
+  "word/lächeln/exampleTranslation": {
+    "text": "The baby smiles all the time.",
+    "source": "6edba414"
+  },
+  "word/schreien/meaning": {
+    "text": "to shout, to scream",
+    "source": "66bd9ecc"
+  },
+  "word/schreien/exampleTranslation": {
+    "text": "Please don’t shout so loudly!",
+    "source": "a2193f24"
+  },
+  "word/der Grund/meaning": {
+    "text": "the reason",
+    "source": "816ea2bc"
+  },
+  "word/der Grund/exampleTranslation": {
+    "text": "What is the reason you are so sad?",
+    "source": "acf96974"
+  },
+  "word/deshalb/meaning": {
+    "text": "so, that’s why",
+    "source": "a23625c5"
+  },
+  "word/deshalb/exampleTranslation": {
+    "text": "I’m ill, so I’m staying at home.",
+    "source": "a129044e"
+  },
+  "word/die Laune/meaning": {
+    "text": "the mood (of a person)",
+    "source": "efef9968"
+  },
+  "word/die Laune/exampleTranslation": {
+    "text": "I’m in a good mood today.",
+    "source": "7604412f"
   }
 }

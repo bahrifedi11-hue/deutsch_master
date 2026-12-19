@@ -1,6 +1,426 @@
 {
+  "a2-17-adjective-no-article/title": {
+    "text": "Adjectives without an article",
+    "source": "e5f5d2ed"
+  },
+  "a2-17-adjective-no-article/sections/0/title": {
+    "text": "The adjective takes the ending of the article",
+    "source": "e25fe47c"
+  },
+  "a2-17-adjective-no-article/sections/0/body": {
+    "text": "If there is no article, the adjective takes the article’s own ending:",
+    "source": "5320c38b"
+  },
+  "a2-17-adjective-no-article/sections/0/phrases/0/translation": {
+    "text": "good condition",
+    "source": "d27d3888"
+  },
+  "a2-17-adjective-no-article/sections/0/phrases/1/translation": {
+    "text": "fresh milk",
+    "source": "3732563e"
+  },
+  "a2-17-adjective-no-article/sections/0/phrases/2/translation": {
+    "text": "new sofa",
+    "source": "6ef3afb5"
+  },
+  "a2-17-adjective-no-article/sections/0/phrases/3/translation": {
+    "text": "good prices",
+    "source": "b2ec694e"
+  },
+  "a2-17-adjective-no-article/sections/1/title": {
+    "text": "In small ads",
+    "source": "9e65df6e"
+  },
+  "a2-17-adjective-no-article/sections/1/body": {
+    "text": "This form is common in ads and lists:\n[[Verkaufe gebrauchtes Fahrrad, sehr guter Zustand.]]\nIn the accusative the masculine changes: [[Suche günstigen Kühlschrank.]] ([[den → -en]]).",
+    "source": "96b30be9"
+  },
+  "a2-17-adjective-no-article/sections/2/body": {
+    "text": "In the dative: [[dem → -em]], [[der → -er]], and the plural [[-en]]:\n[[Wohnung mit großem Balkon]], [[mit kleiner Küche]]\n[[mit netten Leuten]].",
+    "source": "154ed4ce"
+  },
+  "a2-17-adjective-no-article/examples/0/translation": {
+    "text": "For sale: pram, as good as new, only 80 euros.",
+    "source": "d2a3bb54"
+  },
+  "a2-17-adjective-no-article/examples/1/translation": {
+    "text": "Wanted: used furniture for my room.",
+    "source": "2001d70c"
+  },
+  "a2-17-adjective-no-article/examples/2/translation": {
+    "text": "I like drinking hot tea.",
+    "source": "2a40b783"
+  },
+  "a2-17-adjective-no-article/examples/3/translation": {
+    "text": "Room with its own bathroom to let.",
+    "source": "6a79f413"
+  },
+  "a2-17-adjective-no-article/examples/4/translation": {
+    "text": "Good prices and good quality here.",
+    "source": "e8ab3aab"
+  },
+  "a2-17-adjective-no-article/exercises/0/explanation": {
+    "text": "[[das Fahrrad]] without an article: [[-es]].",
+    "source": "5a4d93de"
+  },
+  "a2-17-adjective-no-article/exercises/0/translation": {
+    "text": "Used bicycle for sale.",
+    "source": "e1fb18d6"
+  },
+  "a2-17-adjective-no-article/exercises/1/explanation": {
+    "text": "After [[in]] (dative) with [[der Zustand]]: [[-em]].",
+    "source": "bde49573"
+  },
+  "a2-17-adjective-no-article/exercises/1/prompt": {
+    "text": "Complete: [[Das Handy ist in sehr ___ Zustand.]]",
+    "source": "7e5b5656"
+  },
+  "a2-17-adjective-no-article/exercises/2/translation": {
+    "text": "I only buy fresh vegetables.",
+    "source": "c7d3ca27"
+  },
+  "a2-17-adjective-no-article/exercises/3/explanation": {
+    "text": "The plural without an article: [[alte Bücher]].",
+    "source": "412536ab"
+  },
+  "a2-17-adjective-no-article/exercises/3/translation": {
+    "text": "We sell old books at the flea market.",
+    "source": "96f42e52"
+  },
+  "a2-17-adjective-no-article/exercises/4/explanation": {
+    "text": "Masculine dative without an article: [[-em]].",
+    "source": "ba9281c5"
+  },
+  "a2-17-adjective-no-article/exercises/4/prompt": {
+    "text": "Complete: [[Wohnung mit ___ Balkon]] (groß)",
+    "source": "61e9505c"
+  },
+  "a2-17-adjective-no-article/quiz/0/translation": {
+    "text": "Wanted: cheap fridge.",
+    "source": "2f9f36da"
+  },
+  "a2-17-adjective-no-article/quiz/1/translation": {
+    "text": "Fresh milk from the farm here.",
+    "source": "82177868"
+  },
+  "a2-17-adjective-no-article/quiz/2/prompt": {
+    "text": "Which ad is correct?",
+    "source": "78285059"
+  },
+  "a2-17-adjective-no-article/quiz/3/translation": {
+    "text": "Room with a small kitchen to let.",
+    "source": "f0b2de5f"
+  },
+  "a2-17-adjective-no-article/quiz/4/translation": {
+    "text": "We live in a shared flat with nice people.",
+    "source": "2ebb787b"
+  },
+  "a2-17-adjective-no-article/support/0/explanation": {
+    "text": "[[der Zustand]] in the nominative: [[guter Zustand]].",
+    "source": "801f3137"
+  },
+  "a2-17-adjective-no-article/support/0/translation": {
+    "text": "The car is fine: good condition, low mileage.",
+    "source": "5a54bf10"
+  },
+  "a2-17-adjective-no-article/support/1/explanation": {
+    "text": "[[guter Wein]], [[frische Milch]], [[neues Sofa]].",
+    "source": "e289bb43"
+  },
+  "a2-17-adjective-no-article/support/1/prompt": {
+    "text": "Where does the ending of an adjective without an article come from?",
+    "source": "3ae3b302"
+  },
+  "a2-17-adjective-no-article/support/1/answer": {
+    "text": "from the ending of the article (der → -er, das → -es)",
+    "source": "7613d24e"
+  },
+  "a2-17-adjective-no-article/support/1/distractors/0": {
+    "text": "it is always [[-e]]",
+    "source": "b69b5f7e"
+  },
+  "a2-17-adjective-no-article/support/1/distractors/1": {
+    "text": "it is always [[-en]]",
+    "source": "32c67828"
+  },
+  "a2-17-adjective-no-article/support/2/translation": {
+    "text": "We sell used children’s clothes.",
+    "source": "72ffd889"
+  },
+  "a2-17-adjective-no-article/support/3/explanation": {
+    "text": "Masculine accusative ([[den]]): [[starken Kaffee]].",
+    "source": "6d99fb2f"
+  },
+  "a2-17-adjective-no-article/support/3/prompt": {
+    "text": "Complete: [[Ich trinke gern ___ Kaffee.]] (stark)",
+    "source": "9b6ca133"
+  },
+  "a2-17-adjective-no-article/support/4/explanation": {
+    "text": "The plural without an article: [[günstige Preise]].",
+    "source": "172bdc14"
+  },
+  "a2-17-adjective-no-article/support/4/translation": {
+    "text": "There are good prices in the online shop.",
+    "source": "e42b70e8"
+  },
+  "a2-17-adjective-no-article/support/5/explanation": {
+    "text": "Masculine accusative ([[den Laptop]]): [[-en]].",
+    "source": "0323bf6d"
+  },
+  "a2-17-adjective-no-article/support/5/translation": {
+    "text": "For sale: laptop, as good as new, only a year old.",
+    "source": "d258b7c7"
+  },
+  "a2-17-adjective-no-article/support/6/prompt": {
+    "text": "Complete: [[___ Brot ist gesund.]]",
+    "source": "f21ba227"
+  },
+  "a2-17-adjective-no-article/support/7/explanation": {
+    "text": "[[der Garten]] in the dative without an article: [[-em]].",
+    "source": "ba70107d"
+  },
+  "a2-17-adjective-no-article/support/7/translation": {
+    "text": "House with a big garden for sale.",
+    "source": "5c35b202"
+  },
+  "a2-17-adjective-no-article/support/8/explanation": {
+    "text": "[[die Lieferung]] in the dative: [[-er]].",
+    "source": "9a52371f"
+  },
   "a2-17-adjective-no-article/support/8/prompt": {
     "text": "Which form is correct?",
     "source": "493bbdc4"
+  },
+  "a2-17-adjective-no-article/support/9/explanation": {
+    "text": "[[die Milch]] in the dative: [[heißer Milch]].",
+    "source": "06ad8d51"
+  },
+  "a2-17-adjective-no-article/support/9/translation": {
+    "text": "Tea with hot milk, please.",
+    "source": "c4f1958b"
+  },
+  "a2-17-adjective-no-article/support/10/explanation": {
+    "text": "[[das Bad]] in the dative: [[-em]].",
+    "source": "ac9d3cb4"
+  },
+  "a2-17-adjective-no-article/support/10/prompt": {
+    "text": "Complete: [[Zimmer mit ___ Bad]] (eigen)",
+    "source": "87fabd1c"
+  },
+  "a2-17-adjective-no-article/support/11/explanation": {
+    "text": "The plural in the dative: [[-en]].",
+    "source": "547d1cb7"
+  },
+  "a2-17-adjective-no-article/support/11/translation": {
+    "text": "I live with nice people.",
+    "source": "3a71544d"
+  },
+  "a2-17-adjective-no-article/support/12/explanation": {
+    "text": "[[der Rabatt]] in the dative: [[hohem Rabatt]].",
+    "source": "7d3784e8"
+  },
+  "a2-17-adjective-no-article/support/12/translation": {
+    "text": "A bargain with a big discount!",
+    "source": "a770746a"
+  },
+  "a2-17-adjective-no-article/support/13/explanation": {
+    "text": "[[aus]] + dative, [[das Leder]]: [[echtem Leder]].",
+    "source": "2bc3685f"
+  },
+  "a2-17-adjective-no-article/support/13/prompt": {
+    "text": "Complete: [[Schuhe aus ___ Leder]]",
+    "source": "f9f092e5"
+  },
+  "a2-17-adjective-no-article/support/14/explanation": {
+    "text": "The plural in the dative: [[-en]].",
+    "source": "547d1cb7"
+  },
+  "a2-17-adjective-no-article/support/14/translation": {
+    "text": "We pay with different cards.",
+    "source": "7323d9d2"
+  },
+  "word/die Kleinanzeige/meaning": {
+    "text": "the small ad",
+    "source": "44ad0ae5"
+  },
+  "word/die Kleinanzeige/exampleTranslation": {
+    "text": "I found the sofa through a small ad.",
+    "source": "4ed00b59"
+  },
+  "word/gebraucht/meaning": {
+    "text": "used, second-hand",
+    "source": "c6c40714"
+  },
+  "word/gebraucht/exampleTranslation": {
+    "text": "Used bicycle for sale.",
+    "source": "e1fb18d6"
+  },
+  "word/verkaufen/meaning": {
+    "text": "to sell",
+    "source": "d5e8613e"
+  },
+  "word/verkaufen/exampleTranslation": {
+    "text": "We are selling our old table.",
+    "source": "b778aef4"
+  },
+  "word/der Zustand/meaning": {
+    "text": "the condition",
+    "source": "dc6578bd"
+  },
+  "word/der Zustand/exampleTranslation": {
+    "text": "The mobile phone is in very good condition.",
+    "source": "ce20d72a"
+  },
+  "word/kostenlos/meaning": {
+    "text": "free (of charge)",
+    "source": "2b97a3ac"
+  },
+  "word/kostenlos/exampleTranslation": {
+    "text": "Delivery is free.",
+    "source": "e31d6516"
+  },
+  "word/preiswert/meaning": {
+    "text": "reasonably priced",
+    "source": "fda903ba"
+  },
+  "word/preiswert/exampleTranslation": {
+    "text": "There are reasonably priced clothes here.",
+    "source": "c9c0458a"
+  },
+  "word/der Versand/meaning": {
+    "text": "the shipping",
+    "source": "32325de5"
+  },
+  "word/der Versand/exampleTranslation": {
+    "text": "Shipping takes three days.",
+    "source": "687223eb"
+  },
+  "word/die Lieferung/meaning": {
+    "text": "the delivery",
+    "source": "857b04a5"
+  },
+  "word/die Lieferung/exampleTranslation": {
+    "text": "The delivery arrived today.",
+    "source": "2f77f2b1"
+  },
+  "word/der Onlineshop/meaning": {
+    "text": "the online shop",
+    "source": "99976900"
+  },
+  "word/der Onlineshop/exampleTranslation": {
+    "text": "I like buying shoes in the online shop.",
+    "source": "9b58a888"
+  },
+  "word/die Bestellung/meaning": {
+    "text": "the order",
+    "source": "15fbc7db"
+  },
+  "word/die Bestellung/exampleTranslation": {
+    "text": "Thank you very much for your order!",
+    "source": "11d3540a"
+  },
+  "word/zurückschicken/meaning": {
+    "text": "to send back",
+    "source": "c1b17fdc"
+  },
+  "word/zurückschicken/exampleTranslation": {
+    "text": "The trousers are too small, I’m sending them back.",
+    "source": "c86928bd"
+  },
+  "word/die Garantie/meaning": {
+    "text": "the guarantee",
+    "source": "b4c1fcf3"
+  },
+  "word/die Garantie/exampleTranslation": {
+    "text": "The television has a two-year guarantee.",
+    "source": "1a029429"
+  },
+  "word/die Qualität/meaning": {
+    "text": "the quality",
+    "source": "a218c81a"
+  },
+  "word/die Qualität/exampleTranslation": {
+    "text": "Good quality has its price.",
+    "source": "595aefaa"
+  },
+  "word/die Marke/meaning": {
+    "text": "the brand",
+    "source": "6df4f9cf"
+  },
+  "word/die Marke/exampleTranslation": {
+    "text": "What brand is your mobile phone?",
+    "source": "19892937"
+  },
+  "word/das Modell/meaning": {
+    "text": "the model",
+    "source": "f274a9b7"
+  },
+  "word/das Modell/exampleTranslation": {
+    "text": "The new model is very expensive.",
+    "source": "e492b511"
+  },
+  "word/neuwertig/meaning": {
+    "text": "as good as new",
+    "source": "d6d4a6d6"
+  },
+  "word/neuwertig/exampleTranslation": {
+    "text": "For sale: pram, as good as new.",
+    "source": "e48aa07d"
+  },
+  "word/der Händler/meaning": {
+    "text": "the dealer, the trader",
+    "source": "51ed1170"
+  },
+  "word/der Händler/exampleTranslation": {
+    "text": "The dealer is giving me a good price.",
+    "source": "72e64a02"
+  },
+  "word/der Käufer/meaning": {
+    "text": "the buyer",
+    "source": "6f4018bc"
+  },
+  "word/der Käufer/exampleTranslation": {
+    "text": "I found a buyer quickly.",
+    "source": "adba5094"
+  },
+  "word/der Flohmarkt/meaning": {
+    "text": "the flea market",
+    "source": "de477325"
+  },
+  "word/der Flohmarkt/exampleTranslation": {
+    "text": "On Saturday we are going to the flea market.",
+    "source": "f2d5972f"
+  },
+  "word/der Rabatt/meaning": {
+    "text": "the discount",
+    "source": "bb45821e"
+  },
+  "word/der Rabatt/exampleTranslation": {
+    "text": "There is a 20 per cent discount today.",
+    "source": "cee20e8b"
+  },
+  "word/die Quittung/meaning": {
+    "text": "the receipt",
+    "source": "8e87326a"
+  },
+  "word/die Quittung/exampleTranslation": {
+    "text": "Could I have a receipt, please?",
+    "source": "1479bff6"
+  },
+  "word/das Schnäppchen/meaning": {
+    "text": "the bargain",
+    "source": "a0cb2082"
+  },
+  "word/das Schnäppchen/exampleTranslation": {
+    "text": "The jacket was a real bargain.",
+    "source": "2d467e8e"
+  },
+  "word/der Warenkorb/meaning": {
+    "text": "the (online) basket",
+    "source": "3d305af3"
+  },
+  "word/der Warenkorb/exampleTranslation": {
+    "text": "I’m putting the shoes in the basket.",
+    "source": "63cf301f"
   }
 }
