@@ -1,0 +1,141 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 27 من B1: الأشخاص المهمّون في حياتنا.
+const b1RelativeDativeWords = <Word>[
+  Word(
+    'denen',
+    'الذين (Dativ)',
+    'Freunde, denen man vertraut, sind wichtig.',
+    'الأصدقاء الذين تثق بهم مهمّون.',
+  ),
+  Word.noun(
+    _das,
+    'Vorbild',
+    'Vorbilder',
+    'قدوة',
+    'Meine Mutter ist mein Vorbild.',
+    'أمّي قدوتي.',
+  ),
+  Word(
+    'bewundern',
+    'يُعجَب بـ (شخص)',
+    'Ich bewundere sie für ihren Mut.',
+    'أنا معجب بشجاعتها.',
+  ),
+  Word.noun(
+    _die,
+    'Wertschätzung',
+    null,
+    'تقدير (للشخص)',
+    'Ein kleines Danke zeigt Wertschätzung.',
+    'كلمة شكر صغيرة تُظهر التقدير.',
+  ),
+  Word.noun(
+    _die,
+    'Anerkennung',
+    null,
+    'اعتراف بالجهد',
+    'Für ihre Arbeit bekam sie viel Anerkennung.',
+    'نالت على عملها اعترافاً كبيراً بجهدها.',
+  ),
+  Word.noun(
+    _der,
+    'Mitmensch',
+    'Mitmenschen',
+    'إنسان من حولنا',
+    'Wir sollten unseren Mitmenschen helfen.',
+    'ينبغي أن نساعد الناس من حولنا.',
+  ),
+  Word.noun(
+    _der,
+    'Gesprächspartner',
+    'Gesprächspartner',
+    'طرف في حديث',
+    'Er ist ein guter Gesprächspartner und hört zu.',
+    'الحديث معه ممتع، فهو يستمع.',
+  ),
+  Word.noun(
+    _die,
+    'Bekanntschaft',
+    'Bekanntschaften',
+    'تعارف',
+    'Auf der Reise machte ich eine nette Bekanntschaft.',
+    'تعرّفت في الرحلة على شخص لطيف.',
+  ),
+  Word(
+    'dankbar',
+    'ممتنّ',
+    'Ich bin dir für deine Hilfe sehr dankbar.',
+    'أنا ممتنّ لك جدّاً على مساعدتك.',
+  ),
+  Word.noun(
+    _die,
+    'Dankbarkeit',
+    null,
+    'امتنان',
+    'Aus Dankbarkeit schenkte er ihr Blumen.',
+    'أهداها أزهاراً امتناناً لها.',
+  ),
+  Word.noun(
+    _der,
+    'Mentor',
+    'Mentoren',
+    'مرشد (مهني)',
+    'Mein Mentor gibt mir Tipps für den Beruf.',
+    'يعطيني مرشدي نصائح مهنية.',
+  ),
+  Word.noun(
+    _die,
+    'Mentorin',
+    'Mentorinnen',
+    'مرشدة (مهنية)',
+    'Mit ihrer Mentorin spricht sie einmal im Monat.',
+    'تتحدّث مع مرشدتها مرّة في الشهر.',
+  ),
+  Word(
+    'prägend',
+    'ذو أثر عميق',
+    'Das Jahr im Ausland war für mich prägend.',
+    'كان للسنة في الخارج أثر عميق فيّ.',
+  ),
+  Word.noun(
+    _die,
+    'Begegnung',
+    'Begegnungen',
+    'لقاء (بالصدفة)',
+    'Unsere erste Begegnung war im Zug.',
+    'كان لقاؤنا الأوّل في القطار.',
+  ),
+  Word(
+    'beeindrucken',
+    'يُبهر',
+    'Seine Geschichte hat mich sehr beeindruckt.',
+    'أبهرتني قصّته كثيراً.',
+  ),
+  Word(
+    'beeindruckend',
+    'مُبهر',
+    'Das war eine beeindruckende Rede.',
+    'كانت كلمة مبهرة.',
+  ),
+  Word.noun(
+    _der,
+    'Einfluss',
+    'Einflüsse',
+    'تأثير',
+    'Mein Großvater hatte großen Einfluss auf mich.',
+    'كان لجدّي تأثير كبير فيّ.',
+  ),
+  Word.noun(
+    _der,
+    'Wegbegleiter',
+    'Wegbegleiter',
+    'رفيق الدرب',
+    'Er war jahrelang ein treuer Wegbegleiter.',
+    'كان رفيق درب وفيّاً سنوات طويلة.',
+  ),
+];

@@ -127,6 +127,7 @@ import 'lessons/b1_n_declension.dart';
 import 'lessons/b1_noun_verb.dart';
 import 'lessons/b1_obwohl.dart';
 import 'lessons/b1_ohne_statt.dart';
+import 'lessons/b1_participles.dart';
 import 'lessons/b1_passive_modal.dart';
 import 'lessons/b1_passive_past.dart';
 import 'lessons/b1_passive_present.dart';
@@ -136,6 +137,10 @@ import 'lessons/b1_past_mixed.dart';
 import 'lessons/b1_past_perfect.dart';
 import 'lessons/b1_past_regular.dart';
 import 'lessons/b1_purpose.dart';
+import 'lessons/b1_relative_dative.dart';
+import 'lessons/b1_relative_genitive.dart';
+import 'lessons/b1_relative_prepositions.dart';
+import 'lessons/b1_relative_wo_was.dart';
 import 'lessons/b1_state_passive.dart';
 import 'lessons/b1_time_clauses.dart';
 import 'lessons/b1_two_part_connectors.dart';
@@ -360,6 +365,11 @@ abstract final class Course {
         b1DaWoCompounds,
         b1AdjectivesPrep,
         b1NounVerb,
+        b1RelativeDative,
+        b1RelativePrepositions,
+        b1RelativeGenitive,
+        b1RelativeWoWas,
+        b1Participles,
       ],
     ),
     LevelDefinition(

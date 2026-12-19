@@ -1,0 +1,141 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 28 من B1: الأجهزة والتكنولوجيا.
+const b1RelativePrepositionsWords = <Word>[
+  Word.noun(
+    _das,
+    'Gerät',
+    'Geräte',
+    'جهاز',
+    'Dieses Gerät ist ganz einfach zu benutzen.',
+    'هذا الجهاز سهل الاستعمال جدّاً.',
+  ),
+  Word.noun(
+    _der,
+    'Router',
+    'Router',
+    'جهاز توزيع الإنترنت',
+    'Schalte den Router aus und wieder an!',
+    'أطفئ جهاز الإنترنت ثمّ شغّله من جديد!',
+  ),
+  Word(
+    'aufladen',
+    'يشحن (بطارية)',
+    'Ich muss mein Handy noch aufladen.',
+    'ما زال عليّ أن أشحن هاتفي.',
+  ),
+  Word.noun(
+    _das,
+    'Ladekabel',
+    'Ladekabel',
+    'سلك الشحن',
+    'Hast du ein Ladekabel dabei?',
+    'هل معك سلك شحن؟',
+  ),
+  Word.noun(
+    _der,
+    'Lautsprecher',
+    'Lautsprecher',
+    'مكبّر صوت',
+    'Der linke Lautsprecher ist kaputt.',
+    'مكبّر الصوت الأيسر معطّل.',
+  ),
+  Word.noun(
+    _die,
+    'Festplatte',
+    'Festplatten',
+    'قرص صلب',
+    'Alle Fotos sind auf der Festplatte.',
+    'كلّ الصور على القرص الصلب.',
+  ),
+  Word(
+    'hochladen',
+    'يرفع (ملفّاً إلى الإنترنت)',
+    'Du kannst das Bild hier hochladen.',
+    'يمكنك رفع الصورة هنا.',
+  ),
+  Word(
+    'sichern',
+    'يحفظ نسخة احتياطية',
+    'Ich sichere meine Daten jede Woche.',
+    'أحفظ نسخة احتياطية من بياناتي كلّ أسبوع.',
+  ),
+  Word.noun(
+    _die,
+    'Datei',
+    'Dateien',
+    'ملفّ (على الحاسوب)',
+    'Ich kann die Datei nicht öffnen.',
+    'لا أستطيع فتح الملفّ.',
+  ),
+  Word(
+    'verbinden',
+    'يوصل',
+    'Verbinden Sie das Kabel mit dem Fernseher!',
+    'أوصل السلك بالتلفاز!',
+  ),
+  Word(
+    'installieren',
+    'يثبّت (برنامجاً)',
+    'Er installiert ein neues Programm.',
+    'يثبّت برنامجاً جديداً.',
+  ),
+  Word.noun(
+    _das,
+    'Update',
+    'Updates',
+    'تحديث',
+    'Das Update dauert zehn Minuten.',
+    'يستغرق التحديث عشر دقائق.',
+  ),
+  Word.noun(
+    _der,
+    'Benutzername',
+    'Benutzernamen',
+    'اسم المستخدم',
+    'Ich habe meinen Benutzernamen vergessen.',
+    'نسيت اسم المستخدم.',
+  ),
+  Word.noun(
+    _der,
+    'Speicher',
+    'Speicher',
+    'ذاكرة (جهاز)',
+    'Der Speicher von meinem Handy ist voll.',
+    'ذاكرة هاتفي ممتلئة.',
+  ),
+  Word.noun(
+    _die,
+    'Einstellung',
+    'Einstellungen',
+    'إعداد (في جهاز)',
+    'In den Einstellungen kann man die Sprache ändern.',
+    'يمكن تغيير اللغة في الإعدادات.',
+  ),
+  Word(
+    'abstürzen',
+    'يتعطّل فجأة (برنامج)',
+    'Das Programm ist schon wieder abgestürzt.',
+    'تعطّل البرنامج فجأة مرّة أخرى.',
+  ),
+  Word.noun(
+    _die,
+    'Fehlermeldung',
+    'Fehlermeldungen',
+    'رسالة خطأ',
+    'Auf dem Bildschirm steht eine Fehlermeldung.',
+    'تظهر على الشاشة رسالة خطأ.',
+  ),
+  Word.noun(
+    _die,
+    'Software',
+    null,
+    'برمجيات',
+    'Die neue Software funktioniert gut.',
+    'تعمل البرمجيات الجديدة جيّداً.',
+  ),
+];

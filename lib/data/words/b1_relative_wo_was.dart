@@ -1,0 +1,141 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 30 من B1: المدينة والريف.
+const b1RelativeWoWasWords = <Word>[
+  Word.noun(
+    _die,
+    'Heimatstadt',
+    'Heimatstädte',
+    'المدينة الأصلية',
+    'In meiner Heimatstadt kenne ich jede Straße.',
+    'أعرف كلّ شارع في مدينتي الأصلية.',
+  ),
+  Word.noun(
+    _der,
+    'Lieblingsort',
+    'Lieblingsorte',
+    'المكان المفضّل',
+    'Mein Lieblingsort ist die Bank am See.',
+    'مكاني المفضّل هو المقعد عند البحيرة.',
+  ),
+  Word.noun(
+    _die,
+    'Wohngegend',
+    'Wohngegenden',
+    'منطقة سكنية',
+    'Das ist eine ruhige Wohngegend mit vielen Bäumen.',
+    'هذه منطقة سكنية هادئة كثيرة الأشجار.',
+  ),
+  Word.noun(
+    _der,
+    'Stadtrand',
+    'Stadtränder',
+    'أطراف المدينة',
+    'Am Stadtrand sind die Wohnungen billiger.',
+    'الشقق أرخص في أطراف المدينة.',
+  ),
+  Word.noun(
+    _die,
+    'Atmosphäre',
+    null,
+    'جوّ (المكان)',
+    'Das Café hat eine gemütliche Atmosphäre.',
+    'جوّ المقهى مريح.',
+  ),
+  Word(
+    'belebt',
+    'حيويّ (كثير الحركة)',
+    'Der Marktplatz ist am Samstag sehr belebt.',
+    'ساحة السوق كثيرة الحركة يوم السبت.',
+  ),
+  Word.noun(
+    _die,
+    'Kneipe',
+    'Kneipen',
+    'حانة',
+    'In der Kneipe treffen sich abends die Nachbarn.',
+    'يلتقي الجيران مساءً في الحانة.',
+  ),
+  Word(
+    'vielfältig',
+    'متنوّع',
+    'Das Angebot an Kursen ist sehr vielfältig.',
+    'عرض الدورات متنوّع جدّاً.',
+  ),
+  Word(
+    'multikulturell',
+    'متعدّد الثقافات',
+    'Unser Viertel ist multikulturell und lebendig.',
+    'حيّنا متعدّد الثقافات ومليء بالحياة.',
+  ),
+  Word.noun(
+    _das,
+    'Stadtleben',
+    null,
+    'حياة المدينة',
+    'Das Stadtleben ist mir manchmal zu laut.',
+    'حياة المدينة صاخبة عليّ أحياناً.',
+  ),
+  Word.noun(
+    _das,
+    'Landleben',
+    null,
+    'حياة الريف',
+    'Vom Landleben träumen viele Familien.',
+    'تحلم عائلات كثيرة بحياة الريف.',
+  ),
+  Word(
+    'abgelegen',
+    'بعيد (منعزل)',
+    'Das abgelegene Haus hat keinen Nachbarn.',
+    'لا جيران للبيت المنعزل.',
+  ),
+  Word(
+    'städtisch',
+    'تابع للمدينة (بلدي)',
+    'Das städtische Schwimmbad öffnet im Mai.',
+    'يفتح المسبح البلدي في مايو.',
+  ),
+  Word.noun(
+    _die,
+    'Anonymität',
+    null,
+    'عدم معرفة الناس بعضهم بعضاً',
+    'Manche mögen die Anonymität der Großstadt.',
+    'يحبّ بعض الناس ألّا يعرفهم أحد في المدينة الكبيرة.',
+  ),
+  Word.noun(
+    _der,
+    'Vorort',
+    'Vororte',
+    'ضاحية',
+    'Sie wohnen in einem Vorort von München.',
+    'يسكنون في ضاحية من ضواحي ميونخ.',
+  ),
+  Word(
+    'pendeln',
+    'يتنقّل يومياً (إلى العمل)',
+    'Er pendelt jeden Tag zwischen Bonn und Köln.',
+    'يتنقّل كلّ يوم بين بون وكولونيا.',
+  ),
+  Word.noun(
+    _der,
+    'Pendler',
+    'Pendler',
+    'من يتنقّل يومياً إلى عمله',
+    'Viele Pendler lesen im Zug.',
+    'يقرأ كثير من المتنقّلين يومياً في القطار.',
+  ),
+  Word.noun(
+    _die,
+    'Idylle',
+    null,
+    'مكان ريفي ساحر وهادئ',
+    'Das kleine Dorf am See ist eine Idylle.',
+    'القرية الصغيرة عند البحيرة مكان ساحر وهادئ.',
+  ),
+];
