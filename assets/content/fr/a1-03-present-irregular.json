@@ -2,5 +2,477 @@
   "a1-03-present-irregular/title": {
     "text": "Le présent : les verbes qui changent de voyelle",
     "source": "052095c9"
+  },
+  "a1-03-present-irregular/sections/0/title": {
+    "text": "Un changement avec du et er/sie/es seulement",
+    "source": "31b5c695"
+  },
+  "a1-03-present-irregular/sections/0/body": {
+    "text": "Dans certains verbes, la voyelle du radical change, mais seulement avec [[du]] et [[er/sie/es]]. Avec les autres pronoms, rien ne change : [[ich nehme, wir nehmen, ihr nehmt]].\nLes terminaisons sont celles que tu as apprises dans la leçon précédente.",
+    "source": "21578859"
+  },
+  "a1-03-present-irregular/sections/1/body": {
+    "text": "Le [[e]] devient [[i]] : [[nehmen → du nimmst, er nimmt]], [[geben → er gibt]], [[helfen → er hilft]], [[treffen → er trifft]].\nC’est pareil pour [[sprechen → er spricht]] et [[essen → er isst]], que tu as vus en A0.",
+    "source": "fbdf6721"
+  },
+  "a1-03-present-irregular/sections/1/phrases/0/translation": {
+    "text": "je prends",
+    "source": "8bf56aba"
+  },
+  "a1-03-present-irregular/sections/1/phrases/1/translation": {
+    "text": "tu prends",
+    "source": "516073ea"
+  },
+  "a1-03-present-irregular/sections/1/phrases/2/translation": {
+    "text": "il prend",
+    "source": "2102becc"
+  },
+  "a1-03-present-irregular/sections/1/phrases/3/translation": {
+    "text": "nous prenons",
+    "source": "2b7220ae"
+  },
+  "a1-03-present-irregular/sections/2/body": {
+    "text": "Le [[e]] devient [[ie]] (un « i » long) : [[sehen → du siehst, er sieht]], [[empfehlen → er empfiehlt]], [[stehlen → er stiehlt]] et [[lesen → er liest]].",
+    "source": "fab58895"
+  },
+  "a1-03-present-irregular/sections/2/phrases/0/translation": {
+    "text": "tu vois",
+    "source": "7717aa5c"
+  },
+  "a1-03-present-irregular/sections/2/phrases/1/translation": {
+    "text": "il voit",
+    "source": "825cdd4e"
+  },
+  "a1-03-present-irregular/sections/3/title": {
+    "text": "a → ä et au → äu",
+    "source": "f4a8bb34"
+  },
+  "a1-03-present-irregular/sections/3/body": {
+    "text": "Le [[a]] devient [[ä]] : [[tragen → er trägt]], [[waschen → er wäscht]], [[fahren → er fährt]].\nEt [[au]] devient [[äu]] : [[laufen → du läufst, er läuft]].",
+    "source": "595780c2"
+  },
+  "a1-03-present-irregular/sections/3/phrases/0/translation": {
+    "text": "tu portes",
+    "source": "694fddf9"
+  },
+  "a1-03-present-irregular/sections/3/phrases/1/translation": {
+    "text": "il lave",
+    "source": "74df54ad"
+  },
+  "a1-03-present-irregular/sections/3/phrases/2/translation": {
+    "text": "elle court",
+    "source": "db4652ac"
+  },
+  "a1-03-present-irregular/sections/4/title": {
+    "text": "Deux verbes irréguliers : wissen et werden",
+    "source": "0cad1391"
+  },
+  "a1-03-present-irregular/sections/4/body": {
+    "text": "[[wissen]] (savoir une information) : [[ich weiß, du weißt, er weiß]]. Remarque : avec [[ich]] et [[er]], il n’y a pas de terminaison.\n[[werden]] (devenir) : [[ich werde, du wirst, er wird]].",
+    "source": "c64c7105"
+  },
+  "a1-03-present-irregular/sections/4/phrases/0/translation": {
+    "text": "je sais",
+    "source": "cf2b082d"
+  },
+  "a1-03-present-irregular/sections/4/phrases/1/translation": {
+    "text": "il sait",
+    "source": "8050e425"
+  },
+  "a1-03-present-irregular/sections/4/phrases/2/translation": {
+    "text": "tu deviens",
+    "source": "213d8649"
+  },
+  "a1-03-present-irregular/sections/4/phrases/3/translation": {
+    "text": "elle devient",
+    "source": "008d4cac"
+  },
+  "a1-03-present-irregular/examples/0/translation": {
+    "text": "Tu prends le bus ou le taxi ?",
+    "source": "4d75a601"
+  },
+  "a1-03-present-irregular/examples/1/translation": {
+    "text": "Le serveur recommande la soupe.",
+    "source": "c5c74d5b"
+  },
+  "a1-03-present-irregular/examples/2/translation": {
+    "text": "Aujourd’hui, Lara porte un chapeau.",
+    "source": "ccb57250"
+  },
+  "a1-03-present-irregular/examples/3/translation": {
+    "text": "Tu sais où est la gare ?",
+    "source": "e93ec079"
+  },
+  "a1-03-present-irregular/examples/4/translation": {
+    "text": "Mon fils aura dix ans demain.",
+    "source": "f2ef55f9"
+  },
+  "a1-03-present-irregular/examples/5/translation": {
+    "text": "Nous t’aidons avec plaisir.",
+    "source": "bf6907c3"
+  },
+  "a1-03-present-irregular/exercises/0/explanation": {
+    "text": "[[nehmen]] change avec [[er]] : [[e → i]], et le [[m]] est doublé : [[er nimmt]].",
+    "source": "3ec040bd"
+  },
+  "a1-03-present-irregular/exercises/0/translation": {
+    "text": "Il prend le train à huit heures.",
+    "source": "075b1ef4"
+  },
+  "a1-03-present-irregular/exercises/1/explanation": {
+    "text": "[[sehen]] est du type [[e → ie]] : [[du siehst]].",
+    "source": "16c77cca"
+  },
+  "a1-03-present-irregular/exercises/1/prompt": {
+    "text": "Choisis la bonne forme : [[du]] + [[sehen]]",
+    "source": "9c7571c0"
+  },
+  "a1-03-present-irregular/exercises/2/explanation": {
+    "text": "Le changement [[a → ä]] se fait seulement avec [[du]] et [[er/sie/es]]. Avec [[wir]], le verbe ne change pas : [[wir fahren]].",
+    "source": "a9fe87fd"
+  },
+  "a1-03-present-irregular/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-03-present-irregular/exercises/3/explanation": {
+    "text": "[[wissen]] est irrégulier : [[du weißt]]. Et dans une question oui / non, le verbe vient en premier.",
+    "source": "bb6681b0"
+  },
+  "a1-03-present-irregular/exercises/3/translation": {
+    "text": "Tu connais la réponse ?",
+    "source": "51ea67b5"
+  },
+  "a1-03-present-irregular/exercises/4/explanation": {
+    "text": "[[helfen]] est du type [[e → i]] : [[sie hilft]].",
+    "source": "ee823447"
+  },
+  "a1-03-present-irregular/exercises/4/prompt": {
+    "text": "Écris : « elle aide » ([[helfen]])",
+    "source": "dfb19eb8"
+  },
+  "a1-03-present-irregular/quiz/0/translation": {
+    "text": "Tu me donnes le livre.",
+    "source": "77737ffb"
+  },
+  "a1-03-present-irregular/quiz/1/translation": {
+    "text": "Qu’est-ce que le serveur recommande ?",
+    "source": "04eb0c4c"
+  },
+  "a1-03-present-irregular/quiz/2/prompt": {
+    "text": "Choisis la bonne forme : [[er]] + [[waschen]]",
+    "source": "63620ebe"
+  },
+  "a1-03-present-irregular/quiz/3/translation": {
+    "text": "Je ne sais pas.",
+    "source": "54fcb5b2"
+  },
+  "a1-03-present-irregular/quiz/4/translation": {
+    "text": "Tu retrouves tes amis aujourd’hui ?",
+    "source": "032ee162"
+  },
+  "a1-03-present-irregular/support/0/explanation": {
+    "text": "[[helfen]] avec [[sie]] (elle) : [[e → i]], on dit donc [[hilft]].",
+    "source": "e352c8c0"
+  },
+  "a1-03-present-irregular/support/0/translation": {
+    "text": "Elle aide sa mère dans la cuisine.",
+    "source": "17f76a52"
+  },
+  "a1-03-present-irregular/support/1/explanation": {
+    "text": "[[vergessen]] est du type [[e → i]] : [[du vergisst]]. Le radical se termine par [[ss]] : avec [[du]], on ajoute seulement [[-t]].",
+    "source": "b5db02e3"
+  },
+  "a1-03-present-irregular/support/1/prompt": {
+    "text": "Choisis la bonne forme : [[du]] + [[vergessen]]",
+    "source": "9c356613"
+  },
+  "a1-03-present-irregular/support/2/explanation": {
+    "text": "Avec [[ihr]], la voyelle ne change pas : [[ihr nehmt]]. Elle change seulement avec [[du]] et [[er]].",
+    "source": "4ec4dbbd"
+  },
+  "a1-03-present-irregular/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-03-present-irregular/support/3/explanation": {
+    "text": "[[werfen]] est du type [[e → i]] : [[er wirft]].",
+    "source": "6e2d518b"
+  },
+  "a1-03-present-irregular/support/3/prompt": {
+    "text": "Écris : « il lance » ([[werfen]])",
+    "source": "8ecddd0a"
+  },
+  "a1-03-present-irregular/support/4/explanation": {
+    "text": "[[sehen]] avec [[du]] : [[siehst]].",
+    "source": "d7eebd12"
+  },
+  "a1-03-present-irregular/support/4/translation": {
+    "text": "Tu vois le bus là-bas ?",
+    "source": "3b09403e"
+  },
+  "a1-03-present-irregular/support/5/explanation": {
+    "text": "[[stehlen]] est du type [[e → ie]] : [[er stiehlt]].",
+    "source": "912dbb9f"
+  },
+  "a1-03-present-irregular/support/5/prompt": {
+    "text": "Choisis la bonne forme : [[er]] + [[stehlen]]",
+    "source": "0cfdbcae"
+  },
+  "a1-03-present-irregular/support/6/explanation": {
+    "text": "[[lesen]] avec [[sie]] (elle) : [[liest]].",
+    "source": "23fb4b53"
+  },
+  "a1-03-present-irregular/support/6/translation": {
+    "text": "Ma sœur lit un livre.",
+    "source": "2ec75866"
+  },
+  "a1-03-present-irregular/support/7/explanation": {
+    "text": "[[sehen]] est du type [[e → ie]] : [[sie sieht]].",
+    "source": "b47eeb8f"
+  },
+  "a1-03-present-irregular/support/7/prompt": {
+    "text": "Écris : « elle voit » ([[sehen]])",
+    "source": "8f036c5a"
+  },
+  "a1-03-present-irregular/support/8/explanation": {
+    "text": "[[tragen]] avec [[er]] : [[a → ä]], on dit donc [[trägt]].",
+    "source": "69e98f40"
+  },
+  "a1-03-present-irregular/support/8/translation": {
+    "text": "Mon père porte des lunettes.",
+    "source": "c2790a1c"
+  },
+  "a1-03-present-irregular/support/9/explanation": {
+    "text": "[[laufen]] avec [[du]] : [[au → äu]], on dit donc [[läufst]].",
+    "source": "d6dc35ab"
+  },
+  "a1-03-present-irregular/support/9/translation": {
+    "text": "Tu cours très vite !",
+    "source": "96fe8193"
+  },
+  "a1-03-present-irregular/support/10/explanation": {
+    "text": "[[backen]] avec [[sie]] (elle) : [[bäckt]].",
+    "source": "b00ec0f8"
+  },
+  "a1-03-present-irregular/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-03-present-irregular/support/11/explanation": {
+    "text": "[[fallen]] est du type [[a → ä]] : [[er fällt]].",
+    "source": "b9f4ca85"
+  },
+  "a1-03-present-irregular/support/11/prompt": {
+    "text": "Écris : « il tombe » ([[fallen]])",
+    "source": "03447656"
+  },
+  "a1-03-present-irregular/support/12/explanation": {
+    "text": "[[wissen]] est irrégulier : [[ich weiß, du weißt, er weiß]]. Avec [[er]], il n’y a pas de terminaison.",
+    "source": "de37e390"
+  },
+  "a1-03-present-irregular/support/12/prompt": {
+    "text": "Choisis la bonne forme : [[er]] + [[wissen]]",
+    "source": "824cbc28"
+  },
+  "a1-03-present-irregular/support/13/explanation": {
+    "text": "[[werden]] est irrégulier : [[du wirst, er/sie wird]].",
+    "source": "e8f852c0"
+  },
+  "a1-03-present-irregular/support/13/translation": {
+    "text": "Ma fille devient bientôt médecin.",
+    "source": "53442a9a"
+  },
+  "a1-03-present-irregular/support/14/explanation": {
+    "text": "[[wissen]] avec [[du]] : [[weißt]].",
+    "source": "8bcd0969"
+  },
+  "a1-03-present-irregular/support/14/translation": {
+    "text": "Tu sais où habite Ali ?",
+    "source": "a1da179a"
+  },
+  "word/nehmen/meaning": {
+    "text": "prendre",
+    "source": "c2e0c3c1"
+  },
+  "word/nehmen/exampleTranslation": {
+    "text": "Il prend le bus.",
+    "source": "e56de5a1"
+  },
+  "word/geben/meaning": {
+    "text": "donner",
+    "source": "4bc8512b"
+  },
+  "word/geben/exampleTranslation": {
+    "text": "Tu me donnes le cahier.",
+    "source": "cc9c444a"
+  },
+  "word/helfen/meaning": {
+    "text": "aider",
+    "source": "d3900b24"
+  },
+  "word/helfen/exampleTranslation": {
+    "text": "Mon frère m’aide.",
+    "source": "ba440cd0"
+  },
+  "word/sehen/meaning": {
+    "text": "voir",
+    "source": "a03cf497"
+  },
+  "word/sehen/exampleTranslation": {
+    "text": "Tu vois la maison ?",
+    "source": "daa03e51"
+  },
+  "word/tragen/meaning": {
+    "text": "porter",
+    "source": "3b0d756e"
+  },
+  "word/tragen/exampleTranslation": {
+    "text": "Elle porte une veste rouge.",
+    "source": "abf3dca4"
+  },
+  "word/waschen/meaning": {
+    "text": "laver",
+    "source": "c0a16fe0"
+  },
+  "word/waschen/exampleTranslation": {
+    "text": "Il lave la voiture.",
+    "source": "9884d0e3"
+  },
+  "word/laufen/meaning": {
+    "text": "courir / marcher",
+    "source": "ddf2530b"
+  },
+  "word/laufen/exampleTranslation": {
+    "text": "L’enfant court vite.",
+    "source": "8736bbea"
+  },
+  "word/treffen/meaning": {
+    "text": "rencontrer, retrouver",
+    "source": "9c3ca571"
+  },
+  "word/treffen/exampleTranslation": {
+    "text": "Je retrouve mes amis au parc.",
+    "source": "c2471f13"
+  },
+  "word/vergessen/meaning": {
+    "text": "oublier",
+    "source": "cfffa8ba"
+  },
+  "word/vergessen/exampleTranslation": {
+    "text": "Il oublie toujours sa clé.",
+    "source": "14a425ab"
+  },
+  "word/empfehlen/meaning": {
+    "text": "recommander",
+    "source": "9675da16"
+  },
+  "word/empfehlen/exampleTranslation": {
+    "text": "Qu’est-ce que vous recommandez ?",
+    "source": "35f1d39d"
+  },
+  "word/werfen/meaning": {
+    "text": "lancer, jeter",
+    "source": "c5381f3c"
+  },
+  "word/werfen/exampleTranslation": {
+    "text": "Le garçon lance le ballon.",
+    "source": "dd20d403"
+  },
+  "word/fallen/meaning": {
+    "text": "tomber",
+    "source": "b5c8b5ed"
+  },
+  "word/fallen/exampleTranslation": {
+    "text": "En automne, les feuilles tombent.",
+    "source": "b66fdb14"
+  },
+  "word/halten/meaning": {
+    "text": "tenir / s’arrêter",
+    "source": "1cfe381f"
+  },
+  "word/halten/exampleTranslation": {
+    "text": "Le bus s’arrête ici.",
+    "source": "1878152b"
+  },
+  "word/lassen/meaning": {
+    "text": "laisser",
+    "source": "b97ce883"
+  },
+  "word/lassen/exampleTranslation": {
+    "text": "Je laisse le vélo à la maison.",
+    "source": "3c575923"
+  },
+  "word/fangen/meaning": {
+    "text": "attraper",
+    "source": "973bf1fb"
+  },
+  "word/fangen/exampleTranslation": {
+    "text": "Le chien attrape la balle.",
+    "source": "999751d8"
+  },
+  "word/wissen/meaning": {
+    "text": "savoir",
+    "source": "1e1a78af"
+  },
+  "word/wissen/exampleTranslation": {
+    "text": "Je connais la réponse.",
+    "source": "4c05a828"
+  },
+  "word/werden/meaning": {
+    "text": "devenir",
+    "source": "ef6f1e12"
+  },
+  "word/werden/exampleTranslation": {
+    "text": "Il devient médecin.",
+    "source": "79781970"
+  },
+  "word/stehlen/meaning": {
+    "text": "voler (prendre à quelqu’un)",
+    "source": "a6d63517"
+  },
+  "word/stehlen/exampleTranslation": {
+    "text": "Le voleur vole un sac.",
+    "source": "2612e8f7"
+  },
+  "word/brechen/meaning": {
+    "text": "casser",
+    "source": "6b1c24f0"
+  },
+  "word/brechen/exampleTranslation": {
+    "text": "Attention, tu vas casser le verre !",
+    "source": "683d6365"
+  },
+  "word/messen/meaning": {
+    "text": "mesurer",
+    "source": "7de7020b"
+  },
+  "word/messen/exampleTranslation": {
+    "text": "La médecin prend la température.",
+    "source": "f9f19e86"
+  },
+  "word/backen/meaning": {
+    "text": "faire cuire au four",
+    "source": "0a204f76"
+  },
+  "word/backen/exampleTranslation": {
+    "text": "Mamie fait un gâteau.",
+    "source": "4d6ae78b"
+  },
+  "word/raten/meaning": {
+    "text": "deviner",
+    "source": "657c07f7"
+  },
+  "word/raten/exampleTranslation": {
+    "text": "Devine qui vient !",
+    "source": "0f6bf8d4"
+  },
+  "word/schlagen/meaning": {
+    "text": "frapper",
+    "source": "79015b93"
+  },
+  "word/schlagen/exampleTranslation": {
+    "text": "On ne doit pas frapper les animaux.",
+    "source": "ccd414b6"
   }
 }

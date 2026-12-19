@@ -136,7 +136,10 @@ void main() {
       'a0-08-pronouns',
       'a0-09-sein-haben',
       'a0-10-w-questions',
+      'a1-01-numbers',
       'a1-02-present-regular',
+      'a1-03-present-irregular',
+      'a1-04-word-order',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

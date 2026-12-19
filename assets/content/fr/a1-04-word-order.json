@@ -2,5 +2,461 @@
   "a1-04-word-order/title": {
     "text": "L’ordre des mots : le verbe en 2e position",
     "source": "248de02e"
+  },
+  "a1-04-word-order/sections/0/title": {
+    "text": "Le verbe est toujours en deuxième position",
+    "source": "4653ae3b"
+  },
+  "a1-04-word-order/sections/0/body": {
+    "text": "Dans une phrase affirmative allemande, le verbe conjugué est toujours en deuxième position. La première place peut contenir un seul mot ou plusieurs : [[Ich | lerne | heute Deutsch.]] et [[Mein großer Bruder | lernt | Deutsch.]]",
+    "source": "122487e2"
+  },
+  "a1-04-word-order/sections/1/title": {
+    "text": "Si tu commences par un autre mot",
+    "source": "a66b20f9"
+  },
+  "a1-04-word-order/sections/1/body": {
+    "text": "Si la phrase commence par un adverbe comme [[heute]], [[dann]] ou [[leider]], le verbe reste en deuxième position et le sujet vient juste après :\n[[Ich lerne heute Deutsch.]] → [[Heute lerne ich Deutsch.]]\nC’est très courant pour raconter dans l’ordre : [[Zuerst dusche ich, dann frühstücke ich.]]",
+    "source": "6fd1f402"
+  },
+  "a1-04-word-order/sections/1/phrases/0/translation": {
+    "text": "Aujourd’hui, j’apprends l’allemand.",
+    "source": "d259939c"
+  },
+  "a1-04-word-order/sections/1/phrases/1/translation": {
+    "text": "Malheureusement, je n’ai pas le temps.",
+    "source": "9f57f2ba"
+  },
+  "a1-04-word-order/sections/1/phrases/2/translation": {
+    "text": "Après cela, nous allons au cinéma.",
+    "source": "b9bd20ed"
+  },
+  "a1-04-word-order/sections/2/title": {
+    "text": "Les mots de liaison qui ne comptent pas : und, aber, oder, denn, sondern",
+    "source": "6898cd0c"
+  },
+  "a1-04-word-order/sections/2/body": {
+    "text": "Ces mots relient deux phrases. Ils occupent la « place zéro » et ne changent donc pas l’ordre : après eux, on met le sujet puis le verbe, comme d’habitude.\n[[Ich bleibe zu Hause, denn ich bin krank.]]\nMais [[dann]] et [[also]] sont des adverbes : le verbe vient juste après : [[…, also bleibe ich zu Hause.]]",
+    "source": "516da427"
+  },
+  "a1-04-word-order/sections/2/phrases/0/translation": {
+    "text": "…, mais je n’ai pas le temps.",
+    "source": "d8517f22"
+  },
+  "a1-04-word-order/sections/2/phrases/1/translation": {
+    "text": "…, car il est fatigué.",
+    "source": "48d7a8f5"
+  },
+  "a1-04-word-order/sections/2/phrases/2/translation": {
+    "text": "…, puis je rentre à la maison.",
+    "source": "bdb9d0c2"
+  },
+  "a1-04-word-order/sections/3/title": {
+    "text": "sondern après une négation",
+    "source": "2fb673b8"
+  },
+  "a1-04-word-order/sections/3/body": {
+    "text": "[[sondern]] = « mais » au sens de « mais plutôt ». On l’utilise après une phrase négative, pour corriger : [[Ich trinke nicht Kaffee, sondern Tee.]]\n[[aber]] est un simple « mais », sans correction : [[Ich trinke Kaffee, aber nicht viel.]]",
+    "source": "dbaeb5d3"
+  },
+  "a1-04-word-order/examples/0/translation": {
+    "text": "Le lundi, je travaille.",
+    "source": "8f8354a1"
+  },
+  "a1-04-word-order/examples/1/translation": {
+    "text": "D’abord je lis, puis je dors.",
+    "source": "b5981ab9"
+  },
+  "a1-04-word-order/examples/2/translation": {
+    "text": "Peut-être qu’Ali viendra demain.",
+    "source": "88389eab"
+  },
+  "a1-04-word-order/examples/3/translation": {
+    "text": "Je ne viens pas, car j’ai de la fièvre.",
+    "source": "6475cb3a"
+  },
+  "a1-04-word-order/examples/4/translation": {
+    "text": "Ce n’est pas mon cahier, mais le tien.",
+    "source": "ce83eff0"
+  },
+  "a1-04-word-order/examples/5/translation": {
+    "text": "J’aime bien le thé, mais je préfère l’eau.",
+    "source": "0cfa8200"
+  },
+  "a1-04-word-order/exercises/0/explanation": {
+    "text": "La phrase commence par [[Heute]]. Le verbe reste en deuxième position, puis vient le sujet : [[Heute koche ich.]]",
+    "source": "22d9b7f0"
+  },
+  "a1-04-word-order/exercises/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/exercises/1/explanation": {
+    "text": "[[Danach]] est en première position, puis vient le verbe [[trinken]], puis le sujet [[wir]].",
+    "source": "4c75cb90"
+  },
+  "a1-04-word-order/exercises/1/translation": {
+    "text": "Après cela, nous buvons du thé.",
+    "source": "7a956854"
+  },
+  "a1-04-word-order/exercises/2/explanation": {
+    "text": "[[denn]] = car : il donne la raison. Après lui, l’ordre est normal : [[ich bin müde]].",
+    "source": "8d6f60b9"
+  },
+  "a1-04-word-order/exercises/2/translation": {
+    "text": "Je reste à la maison, car je suis fatigué.",
+    "source": "328f4d0c"
+  },
+  "a1-04-word-order/exercises/3/explanation": {
+    "text": "Après une négation, on corrige avec [[sondern]] (mais plutôt). [[aber]] est un « mais » sans correction.",
+    "source": "7cecbdb7"
+  },
+  "a1-04-word-order/exercises/3/translation": {
+    "text": "Ce n’est pas du thé, mais du café.",
+    "source": "3e26c2c6"
+  },
+  "a1-04-word-order/exercises/4/explanation": {
+    "text": "[[aber]] ne compte pas comme une place : après lui, on met le sujet [[wir]], puis le verbe [[gehen]].",
+    "source": "f321c26a"
+  },
+  "a1-04-word-order/exercises/4/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/quiz/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/quiz/1/translation": {
+    "text": "Malheureusement, je n’ai pas le temps.",
+    "source": "9f57f2ba"
+  },
+  "a1-04-word-order/quiz/2/translation": {
+    "text": "J’apprends l’allemand, car j’habite à Berlin.",
+    "source": "1bb94f4a"
+  },
+  "a1-04-word-order/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/quiz/4/translation": {
+    "text": "Il n’habite pas à Cologne, mais à Bonn.",
+    "source": "703bb563"
+  },
+  "a1-04-word-order/support/0/explanation": {
+    "text": "[[Am Abend]], ce sont deux mots mais une seule « place ». Ensuite viennent le verbe [[sehe]], puis [[ich]].",
+    "source": "3a56ef4c"
+  },
+  "a1-04-word-order/support/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/support/1/explanation": {
+    "text": "D’abord [[Zuerst]], puis le verbe [[dusche]], puis le sujet [[ich]].",
+    "source": "c59f3755"
+  },
+  "a1-04-word-order/support/1/translation": {
+    "text": "D’abord, je me douche.",
+    "source": "e797d910"
+  },
+  "a1-04-word-order/support/2/explanation": {
+    "text": "Après [[Vielleicht]], le verbe vient tout de suite : [[Vielleicht kommt Sara heute.]]",
+    "source": "f496a409"
+  },
+  "a1-04-word-order/support/2/translation": {
+    "text": "Peut-être que Sara viendra aujourd’hui.",
+    "source": "dbe6f67f"
+  },
+  "a1-04-word-order/support/3/explanation": {
+    "text": "[[Mein kleiner Bruder]] : trois mots en première position, puis le verbe [[spielt]]. Une phrase qui commence par le verbe est une question : il lui faut un point d’interrogation.",
+    "source": "e097e6e7"
+  },
+  "a1-04-word-order/support/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/support/4/explanation": {
+    "text": "[[Jetzt]], puis le verbe [[lernen]], puis [[wir]].",
+    "source": "3bcbb394"
+  },
+  "a1-04-word-order/support/4/translation": {
+    "text": "Maintenant, nous apprenons l’allemand.",
+    "source": "d7425241"
+  },
+  "a1-04-word-order/support/5/explanation": {
+    "text": "Après [[Heute]], on met le verbe : [[Heute arbeite ich nicht.]]",
+    "source": "643f0cf0"
+  },
+  "a1-04-word-order/support/5/prompt": {
+    "text": "Complète avec le verbe [[arbeiten]] à la forme [[ich]] : [[Heute ___ ich nicht.]]",
+    "source": "dea40aa0"
+  },
+  "a1-04-word-order/support/6/explanation": {
+    "text": "[[denn]] ne compte pas comme une place : après lui, on met le sujet [[ich]], puis le verbe [[bin]].",
+    "source": "d02f038b"
+  },
+  "a1-04-word-order/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/support/7/explanation": {
+    "text": "[[dann]] = puis. C’est un adverbe : le verbe vient juste après : [[dann trinke ich]].",
+    "source": "f21112b1"
+  },
+  "a1-04-word-order/support/7/translation": {
+    "text": "D’abord je mange, puis je bois du thé.",
+    "source": "2be8695d"
+  },
+  "a1-04-word-order/support/8/explanation": {
+    "text": "[[oder]] = ou, pour choisir entre deux choses.",
+    "source": "35492907"
+  },
+  "a1-04-word-order/support/8/translation": {
+    "text": "Tu bois du thé ou du jus ?",
+    "source": "7b0bc70c"
+  },
+  "a1-04-word-order/support/9/explanation": {
+    "text": "Après [[aber]], l’ordre est normal : [[es ist schön]].",
+    "source": "0fdb7040"
+  },
+  "a1-04-word-order/support/9/translation": {
+    "text": "L’hôtel est vieux, mais il est beau.",
+    "source": "3649d2bb"
+  },
+  "a1-04-word-order/support/10/explanation": {
+    "text": "[[denn]] donne la raison : je mange, car j’ai faim.",
+    "source": "3ce38d87"
+  },
+  "a1-04-word-order/support/10/prompt": {
+    "text": "Que veut dire [[denn]] dans cette phrase ?",
+    "source": "31eb4143"
+  },
+  "a1-04-word-order/support/10/answer": {
+    "text": "car",
+    "source": "99195fa8"
+  },
+  "a1-04-word-order/support/10/distractors/0": {
+    "text": "puis",
+    "source": "d05e0234"
+  },
+  "a1-04-word-order/support/10/distractors/1": {
+    "text": "mais",
+    "source": "3408100f"
+  },
+  "a1-04-word-order/support/11/explanation": {
+    "text": "Après la négation [[nicht]], on corrige avec [[sondern]].",
+    "source": "f8779d21"
+  },
+  "a1-04-word-order/support/11/translation": {
+    "text": "Nous ne prenons pas le bus, mais le train.",
+    "source": "8af5a994"
+  },
+  "a1-04-word-order/support/12/explanation": {
+    "text": "Ici, il n’y a pas de négation à corriger : on utilise [[aber]] (mais), et pas [[sondern]].",
+    "source": "586738f6"
+  },
+  "a1-04-word-order/support/12/translation": {
+    "text": "La chambre est petite, mais elle est belle.",
+    "source": "cea42ae3"
+  },
+  "a1-04-word-order/support/13/explanation": {
+    "text": "[[sondern]] vient seulement après une négation : [[nicht Tom, sondern Tim]].",
+    "source": "bd387c0a"
+  },
+  "a1-04-word-order/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/support/14/explanation": {
+    "text": "D’abord la négation [[nicht Lehrerin]], puis la correction [[sondern Ärztin]].",
+    "source": "f3ce62aa"
+  },
+  "a1-04-word-order/support/14/translation": {
+    "text": "Elle n’est pas professeure, mais médecin.",
+    "source": "2be056ce"
+  },
+  "word/zuerst/meaning": {
+    "text": "d’abord",
+    "source": "cdf4c495"
+  },
+  "word/zuerst/exampleTranslation": {
+    "text": "D’abord, je prends mon petit-déjeuner.",
+    "source": "18d5185f"
+  },
+  "word/dann/meaning": {
+    "text": "puis, ensuite",
+    "source": "d05e0234"
+  },
+  "word/dann/exampleTranslation": {
+    "text": "Ensuite, je vais au travail.",
+    "source": "4d46c7a9"
+  },
+  "word/danach/meaning": {
+    "text": "après cela",
+    "source": "8c8a5624"
+  },
+  "word/danach/exampleTranslation": {
+    "text": "Après cela, nous buvons du thé.",
+    "source": "7a956854"
+  },
+  "word/später/meaning": {
+    "text": "plus tard",
+    "source": "71cd9db8"
+  },
+  "word/später/exampleTranslation": {
+    "text": "Je t’appelle plus tard.",
+    "source": "91ccc526"
+  },
+  "word/bald/meaning": {
+    "text": "bientôt",
+    "source": "ad86abd7"
+  },
+  "word/bald/exampleTranslation": {
+    "text": "Nos vacances commencent bientôt.",
+    "source": "f175b64c"
+  },
+  "word/sofort/meaning": {
+    "text": "immédiatement",
+    "source": "9e93539c"
+  },
+  "word/sofort/exampleTranslation": {
+    "text": "Viens immédiatement, s’il te plaît !",
+    "source": "349f332d"
+  },
+  "word/gleich/meaning": {
+    "text": "dans un instant",
+    "source": "5d6aa109"
+  },
+  "word/gleich/exampleTranslation": {
+    "text": "Le film commence dans un instant.",
+    "source": "51801946"
+  },
+  "word/schon/meaning": {
+    "text": "déjà",
+    "source": "0682ac99"
+  },
+  "word/schon/exampleTranslation": {
+    "text": "J’ai déjà fini.",
+    "source": "7505b09e"
+  },
+  "word/noch/meaning": {
+    "text": "encore (toujours)",
+    "source": "2aa4e602"
+  },
+  "word/noch/exampleTranslation": {
+    "text": "Il dort encore.",
+    "source": "4b616209"
+  },
+  "word/wieder/meaning": {
+    "text": "de nouveau",
+    "source": "fab12409"
+  },
+  "word/wieder/exampleTranslation": {
+    "text": "Demain, il va de nouveau pleuvoir.",
+    "source": "9297ce72"
+  },
+  "word/endlich/meaning": {
+    "text": "enfin",
+    "source": "daa7b597"
+  },
+  "word/endlich/exampleTranslation": {
+    "text": "Enfin le week-end !",
+    "source": "7d71ceb4"
+  },
+  "word/vielleicht/meaning": {
+    "text": "peut-être",
+    "source": "6172e973"
+  },
+  "word/vielleicht/exampleTranslation": {
+    "text": "Je viendrai peut-être plus tard.",
+    "source": "8ccb59cb"
+  },
+  "word/natürlich/meaning": {
+    "text": "bien sûr",
+    "source": "e3bf1afe"
+  },
+  "word/natürlich/exampleTranslation": {
+    "text": "Bien sûr que je t’aide.",
+    "source": "bbc4eede"
+  },
+  "word/leider/meaning": {
+    "text": "malheureusement",
+    "source": "27689d3f"
+  },
+  "word/leider/exampleTranslation": {
+    "text": "Malheureusement, je n’ai pas le temps.",
+    "source": "9f57f2ba"
+  },
+  "word/zum Beispiel/meaning": {
+    "text": "par exemple",
+    "source": "709d5bbe"
+  },
+  "word/zum Beispiel/exampleTranslation": {
+    "text": "J’aime les fruits, par exemple les pommes.",
+    "source": "ffa64c0c"
+  },
+  "word/aber/meaning": {
+    "text": "mais",
+    "source": "3408100f"
+  },
+  "word/aber/exampleTranslation": {
+    "text": "La voiture est vieille, mais elle est bonne.",
+    "source": "cb0b20e4"
+  },
+  "word/oder/meaning": {
+    "text": "ou",
+    "source": "f05c7b05"
+  },
+  "word/oder/exampleTranslation": {
+    "text": "Tu bois du thé ou du café ?",
+    "source": "b44d2c7d"
+  },
+  "word/denn/meaning": {
+    "text": "car",
+    "source": "99195fa8"
+  },
+  "word/denn/exampleTranslation": {
+    "text": "Je reste à la maison, car je suis malade.",
+    "source": "29ca9b5d"
+  },
+  "word/sondern/meaning": {
+    "text": "mais (plutôt)",
+    "source": "9ab65218"
+  },
+  "word/sondern/exampleTranslation": {
+    "text": "Il ne vient pas aujourd’hui, mais demain.",
+    "source": "b2d7c0ad"
+  },
+  "word/also/meaning": {
+    "text": "donc",
+    "source": "0f8e4939"
+  },
+  "word/also/exampleTranslation": {
+    "text": "Il pleut, donc je prends le bus.",
+    "source": "6fb4bd0e"
+  },
+  "word/dort/meaning": {
+    "text": "là-bas",
+    "source": "c11e1b8f"
+  },
+  "word/dort/exampleTranslation": {
+    "text": "L’école est là-bas.",
+    "source": "b41e12a3"
+  },
+  "word/überall/meaning": {
+    "text": "partout",
+    "source": "6a772f7f"
+  },
+  "word/überall/exampleTranslation": {
+    "text": "Ici, il y a des fleurs partout.",
+    "source": "9f72abfc"
+  },
+  "word/zuletzt/meaning": {
+    "text": "à la fin, en dernier",
+    "source": "86eec4a2"
+  },
+  "word/zuletzt/exampleTranslation": {
+    "text": "À la fin, je nettoie la cuisine.",
+    "source": "22bd5e05"
   }
 }
