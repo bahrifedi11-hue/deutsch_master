@@ -2,5 +2,445 @@
   "a2-23-reflexive-prepositions/title": {
     "text": "Les verbes réfléchis avec préposition",
     "source": "b3dd870a"
+  },
+  "a2-23-reflexive-prepositions/sections/0/title": {
+    "text": "Le verbe et sa préposition",
+    "source": "d687ab40"
+  },
+  "a2-23-reflexive-prepositions/sections/0/body": {
+    "text": "Beaucoup de verbes réfléchis ont une préposition fixe. On apprend les deux ensemble :",
+    "source": "6ae4ac3b"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/0/translation": {
+    "text": "se réjouir de (une chose à venir)",
+    "source": "e10aea43"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/1/translation": {
+    "text": "être content de (une chose arrivée)",
+    "source": "248ff0db"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/2/translation": {
+    "text": "s’intéresser à",
+    "source": "c98c34bd"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/3/translation": {
+    "text": "s’énerver à cause de",
+    "source": "2e2c8c4d"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/4/translation": {
+    "text": "s’occuper de",
+    "source": "3f9f688c"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/5/translation": {
+    "text": "se souvenir de",
+    "source": "bdd1c48d"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/6/translation": {
+    "text": "discuter avec / de",
+    "source": "670c0ca6"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/7/translation": {
+    "text": "prendre rendez-vous avec",
+    "source": "95943087"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/8/translation": {
+    "text": "s’excuser auprès de / pour",
+    "source": "7375023b"
+  },
+  "a2-23-reflexive-prepositions/sections/0/phrases/9/translation": {
+    "text": "s’occuper à, se consacrer à",
+    "source": "cdeeb1db"
+  },
+  "a2-23-reflexive-prepositions/sections/1/title": {
+    "text": "freuen auf ou über ?",
+    "source": "dc803506"
+  },
+  "a2-23-reflexive-prepositions/sections/1/body": {
+    "text": "[[auf]] pour une chose à venir : [[Ich freue mich auf die Ferien.]]\n[[über]] pour une chose déjà arrivée ou présente : [[Ich freue mich über das Geschenk.]]",
+    "source": "e6eb34ce"
+  },
+  "a2-23-reflexive-prepositions/sections/2/title": {
+    "text": "La question : wo(r)- ou préposition + wen ?",
+    "source": "253dd08d"
+  },
+  "a2-23-reflexive-prepositions/sections/2/body": {
+    "text": "Pour une chose : [[wo]] + la préposition (avec un [[r]] devant une voyelle) : [[Worauf freust du dich?]] · [[Wofür interessierst du dich?]]\nLa réponse : [[da(r)]] + la préposition : [[Darauf freue ich mich auch.]]\nPour une personne : la préposition + [[wen/wem]] : [[Auf wen wartest du?]] · [[Mit wem triffst du dich?]]",
+    "source": "2c469440"
+  },
+  "a2-23-reflexive-prepositions/examples/0/translation": {
+    "text": "Je m’intéresse à la musique.",
+    "source": "8ee2fb7c"
+  },
+  "a2-23-reflexive-prepositions/examples/1/translation": {
+    "text": "Elle s’occupe de sa vieille voisine.",
+    "source": "392cfcc9"
+  },
+  "a2-23-reflexive-prepositions/examples/2/translation": {
+    "text": "Nous nous réjouissons de la fête qui arrive.",
+    "source": "845a341a"
+  },
+  "a2-23-reflexive-prepositions/examples/3/translation": {
+    "text": "Tu te souviens de l’été à Hambourg ?",
+    "source": "c9fc4b20"
+  },
+  "a2-23-reflexive-prepositions/examples/4/translation": {
+    "text": "Qu’est-ce qui t’énerve ? – Le bruit.",
+    "source": "3238515f"
+  },
+  "a2-23-reflexive-prepositions/exercises/0/translation": {
+    "text": "Je m’intéresse au football.",
+    "source": "3f00fbe4"
+  },
+  "a2-23-reflexive-prepositions/exercises/1/explanation": {
+    "text": "Les vacances sont à venir : [[sich freuen auf]].",
+    "source": "ed32343d"
+  },
+  "a2-23-reflexive-prepositions/exercises/1/prompt": {
+    "text": "Complète : [[Wir freuen uns ___ die Ferien nächste Woche.]]",
+    "source": "9c5ce448"
+  },
+  "a2-23-reflexive-prepositions/exercises/2/translation": {
+    "text": "Elle s’occupe des enfants.",
+    "source": "ca1b64ae"
+  },
+  "a2-23-reflexive-prepositions/exercises/3/translation": {
+    "text": "J’aime me souvenir de mon enfance.",
+    "source": "0ffbb7d5"
+  },
+  "a2-23-reflexive-prepositions/exercises/4/explanation": {
+    "text": "Une question sur une chose : [[wo]] + [[r]] + [[auf]].",
+    "source": "2c125bdc"
+  },
+  "a2-23-reflexive-prepositions/exercises/4/prompt": {
+    "text": "Complète la question : [[___ freust du dich?]] (auf)",
+    "source": "ee628393"
+  },
+  "a2-23-reflexive-prepositions/quiz/0/translation": {
+    "text": "Le mauvais temps l’énerve.",
+    "source": "9b62bb00"
+  },
+  "a2-23-reflexive-prepositions/quiz/1/translation": {
+    "text": "J’aime discuter avec ma grand-mère.",
+    "source": "4685bfd0"
+  },
+  "a2-23-reflexive-prepositions/quiz/2/prompt": {
+    "text": "Complète : [[Ich freue mich ___ dein Geschenk. Danke!]]",
+    "source": "8a6441ca"
+  },
+  "a2-23-reflexive-prepositions/quiz/3/translation": {
+    "text": "À quoi t’intéresses-tu ? – À l’histoire.",
+    "source": "9fb0b20e"
+  },
+  "a2-23-reflexive-prepositions/quiz/4/translation": {
+    "text": "Avec qui as-tu rendez-vous ? – Avec Lena.",
+    "source": "437dde41"
+  },
+  "a2-23-reflexive-prepositions/support/0/translation": {
+    "text": "Tu te souviens de mon frère ?",
+    "source": "d80989a2"
+  },
+  "a2-23-reflexive-prepositions/support/1/prompt": {
+    "text": "Quelle est la différence entre [[sich freuen auf]] et [[sich freuen über]] ?",
+    "source": "68b55696"
+  },
+  "a2-23-reflexive-prepositions/support/1/answer": {
+    "text": "[[auf]] pour une chose à venir, [[über]] pour une chose déjà arrivée",
+    "source": "d663cca1"
+  },
+  "a2-23-reflexive-prepositions/support/1/distractors/0": {
+    "text": "il n’y a pas de différence",
+    "source": "48679d68"
+  },
+  "a2-23-reflexive-prepositions/support/1/distractors/1": {
+    "text": "[[auf]] seulement pour les personnes",
+    "source": "0944b814"
+  },
+  "a2-23-reflexive-prepositions/support/2/explanation": {
+    "text": "On s’excuse [[bei]] une personne, [[für]] une chose.",
+    "source": "b622e0cc"
+  },
+  "a2-23-reflexive-prepositions/support/2/translation": {
+    "text": "Je m’excuse pour le retard.",
+    "source": "bfe6562b"
+  },
+  "a2-23-reflexive-prepositions/support/3/prompt": {
+    "text": "Complète : [[Er beschäftigt sich ___ Computern.]]",
+    "source": "9e4833ff"
+  },
+  "a2-23-reflexive-prepositions/support/4/translation": {
+    "text": "Nous nous occupons des personnes âgées.",
+    "source": "ed297703"
+  },
+  "a2-23-reflexive-prepositions/support/5/translation": {
+    "text": "Elle est tombée amoureuse d’un collègue.",
+    "source": "e2a5c23c"
+  },
+  "a2-23-reflexive-prepositions/support/6/explanation": {
+    "text": "La personne vient après [[bei]] (Dativ).",
+    "source": "153af8ab"
+  },
+  "a2-23-reflexive-prepositions/support/6/prompt": {
+    "text": "Complète : [[Ich habe mich ___ meiner Lehrerin entschuldigt.]]",
+    "source": "ace2b292"
+  },
+  "a2-23-reflexive-prepositions/support/7/explanation": {
+    "text": "La fête est à venir : [[auf]].",
+    "source": "14051b05"
+  },
+  "a2-23-reflexive-prepositions/support/7/translation": {
+    "text": "Nous nous réjouissons de la fête de samedi.",
+    "source": "e72df87b"
+  },
+  "a2-23-reflexive-prepositions/support/8/explanation": {
+    "text": "Pour une chose : [[wo]] + [[r]] + [[über]].",
+    "source": "2fceb7e5"
+  },
+  "a2-23-reflexive-prepositions/support/8/translation": {
+    "text": "Qu’est-ce qui t’énerve ? – Le bruit.",
+    "source": "59c95e29"
+  },
+  "a2-23-reflexive-prepositions/support/9/explanation": {
+    "text": "Pour une personne : la préposition + [[wen]].",
+    "source": "20099cf9"
+  },
+  "a2-23-reflexive-prepositions/support/9/prompt": {
+    "text": "On demande qui est la personne. Quelle question est correcte ?",
+    "source": "1587ee86"
+  },
+  "a2-23-reflexive-prepositions/support/10/explanation": {
+    "text": "La réponse, pour une chose : [[da]] + [[r]] + [[auf]].",
+    "source": "e9051118"
+  },
+  "a2-23-reflexive-prepositions/support/10/prompt": {
+    "text": "Complète la réponse : [[Freust du dich auf die Reise? – Ja, ich freue mich sehr ___.]]",
+    "source": "e349c7e5"
+  },
+  "a2-23-reflexive-prepositions/support/11/explanation": {
+    "text": "[[warten auf]] : la question est [[Worauf]].",
+    "source": "161f1a69"
+  },
+  "a2-23-reflexive-prepositions/support/11/translation": {
+    "text": "Qu’est-ce que tu attends ?",
+    "source": "9061b05c"
+  },
+  "a2-23-reflexive-prepositions/support/12/explanation": {
+    "text": "[[wo]] + [[mit]] (sans [[r]], car [[mit]] commence par une consonne).",
+    "source": "0fb2af2e"
+  },
+  "a2-23-reflexive-prepositions/support/12/translation": {
+    "text": "À quoi t’occupes-tu pendant ton temps libre ?",
+    "source": "e06c1fdf"
+  },
+  "a2-23-reflexive-prepositions/support/13/explanation": {
+    "text": "[[worauf]], [[woran]], mais [[wofür]], [[womit]].",
+    "source": "fa4ddbaf"
+  },
+  "a2-23-reflexive-prepositions/support/13/prompt": {
+    "text": "Quand ajoute-t-on un [[r]] à [[wo-]] ?",
+    "source": "eef308a9"
+  },
+  "a2-23-reflexive-prepositions/support/13/answer": {
+    "text": "quand la préposition commence par une voyelle (auf, an, über)",
+    "source": "80b8c374"
+  },
+  "a2-23-reflexive-prepositions/support/13/distractors/0": {
+    "text": "toujours",
+    "source": "d8394014"
+  },
+  "a2-23-reflexive-prepositions/support/13/distractors/1": {
+    "text": "avec les personnes",
+    "source": "71c1cef1"
+  },
+  "a2-23-reflexive-prepositions/support/14/explanation": {
+    "text": "Pour une personne : [[an wen]].",
+    "source": "2a78e2b1"
+  },
+  "a2-23-reflexive-prepositions/support/14/translation": {
+    "text": "De qui aimes-tu le plus te souvenir ? – De ma grand-mère.",
+    "source": "14c7f6df"
+  },
+  "word/sich freuen/meaning": {
+    "text": "se réjouir, être content",
+    "source": "43433a34"
+  },
+  "word/sich freuen/exampleTranslation": {
+    "text": "Je me réjouis du week-end qui arrive.",
+    "source": "9bea0aa5"
+  },
+  "word/sich interessieren/meaning": {
+    "text": "s’intéresser",
+    "source": "fec81f94"
+  },
+  "word/sich interessieren/exampleTranslation": {
+    "text": "Elle s’intéresse à l’art.",
+    "source": "0bad8aee"
+  },
+  "word/sich ärgern/meaning": {
+    "text": "s’énerver, être agacé",
+    "source": "ccdff374"
+  },
+  "word/sich ärgern/exampleTranslation": {
+    "text": "Le bruit l’énerve.",
+    "source": "1c251864"
+  },
+  "word/sich kümmern/meaning": {
+    "text": "s’occuper (de quelqu’un)",
+    "source": "efeed909"
+  },
+  "word/sich kümmern/exampleTranslation": {
+    "text": "Qui s’occupe du chien ?",
+    "source": "4996e96e"
+  },
+  "word/sich erinnern/meaning": {
+    "text": "se souvenir",
+    "source": "bdd1c48d"
+  },
+  "word/sich erinnern/exampleTranslation": {
+    "text": "Tu te souviens de notre professeur ?",
+    "source": "0a5e405c"
+  },
+  "word/sich unterhalten/meaning": {
+    "text": "discuter, bavarder",
+    "source": "aeb812c1"
+  },
+  "word/sich unterhalten/exampleTranslation": {
+    "text": "Nous discutons souvent de politique.",
+    "source": "17bf17ef"
+  },
+  "word/sich verabreden/meaning": {
+    "text": "prendre rendez-vous",
+    "source": "0697831e"
+  },
+  "word/sich verabreden/exampleTranslation": {
+    "text": "J’ai rendez-vous avec Lena pour prendre un café.",
+    "source": "2f8822bc"
+  },
+  "word/sich entschuldigen/meaning": {
+    "text": "s’excuser",
+    "source": "8ed7ae6c"
+  },
+  "word/sich entschuldigen/exampleTranslation": {
+    "text": "Il s’excuse auprès d’elle pour son erreur.",
+    "source": "29caa770"
+  },
+  "word/sich verlieben/meaning": {
+    "text": "tomber amoureux",
+    "source": "4acc2b50"
+  },
+  "word/sich verlieben/exampleTranslation": {
+    "text": "Elle est tombée amoureuse de son voisin.",
+    "source": "3786b437"
+  },
+  "word/sich beschäftigen/meaning": {
+    "text": "s’occuper (à une activité)",
+    "source": "92555dba"
+  },
+  "word/sich beschäftigen/exampleTranslation": {
+    "text": "J’aime m’occuper d’ordinateurs.",
+    "source": "6b98a68e"
+  },
+  "word/das Ehrenamt/meaning": {
+    "text": "le bénévolat",
+    "source": "826eb2a7"
+  },
+  "word/das Ehrenamt/exampleTranslation": {
+    "text": "Beaucoup de retraités font du bénévolat.",
+    "source": "4178b94e"
+  },
+  "word/ehrenamtlich/meaning": {
+    "text": "bénévolement",
+    "source": "1bc67336"
+  },
+  "word/ehrenamtlich/exampleTranslation": {
+    "text": "Elle travaille bénévolement à l’hôpital.",
+    "source": "59cbfb35"
+  },
+  "word/freiwillig/meaning": {
+    "text": "volontaire, facultatif",
+    "source": "fca10428"
+  },
+  "word/freiwillig/exampleTranslation": {
+    "text": "La participation est facultative.",
+    "source": "ce0862c8"
+  },
+  "word/die Nachhilfe/meaning": {
+    "text": "le soutien scolaire",
+    "source": "ab1ad019"
+  },
+  "word/die Nachhilfe/exampleTranslation": {
+    "text": "Je donne des cours de soutien en maths à des enfants.",
+    "source": "4e7bef63"
+  },
+  "word/das Interesse/meaning": {
+    "text": "l’intérêt",
+    "source": "f547646f"
+  },
+  "word/das Interesse/exampleTranslation": {
+    "text": "Nous avons les mêmes intérêts.",
+    "source": "d9468418"
+  },
+  "word/die Veranstaltung/meaning": {
+    "text": "l’événement, la manifestation",
+    "source": "478027dc"
+  },
+  "word/die Veranstaltung/exampleTranslation": {
+    "text": "L’événement commence à dix-huit heures.",
+    "source": "1fa91365"
+  },
+  "word/das Mitglied/meaning": {
+    "text": "le membre",
+    "source": "819cf819"
+  },
+  "word/das Mitglied/exampleTranslation": {
+    "text": "Je suis membre d’un club de sport.",
+    "source": "1a94f5ee"
+  },
+  "word/die Gemeinschaft/meaning": {
+    "text": "la communauté",
+    "source": "47dffb38"
+  },
+  "word/die Gemeinschaft/exampleTranslation": {
+    "text": "Dans notre village, la communauté est très importante.",
+    "source": "6386d393"
+  },
+  "word/spenden/meaning": {
+    "text": "donner, faire un don",
+    "source": "d37ef96e"
+  },
+  "word/spenden/exampleTranslation": {
+    "text": "Nous donnons des vêtements aux familles dans le besoin.",
+    "source": "10103980"
+  },
+  "word/die Spende/meaning": {
+    "text": "le don",
+    "source": "6e052aed"
+  },
+  "word/die Spende/exampleTranslation": {
+    "text": "Merci beaucoup pour votre don !",
+    "source": "baeaf7c7"
+  },
+  "word/der Senior/meaning": {
+    "text": "la personne âgée",
+    "source": "7cdaa3bb"
+  },
+  "word/der Senior/exampleTranslation": {
+    "text": "Le mercredi, j’aide à la maison de retraite.",
+    "source": "586d04ef"
+  },
+  "word/worauf/meaning": {
+    "text": "sur quoi, à quoi (question)",
+    "source": "73a88a26"
+  },
+  "word/worauf/exampleTranslation": {
+    "text": "Qu’est-ce que tu attends ?",
+    "source": "9061b05c"
+  },
+  "word/darauf/meaning": {
+    "text": "sur cela, de cela",
+    "source": "a913b26c"
+  },
+  "word/darauf/exampleTranslation": {
+    "text": "Je m’en réjouis déjà.",
+    "source": "54108744"
   }
 }

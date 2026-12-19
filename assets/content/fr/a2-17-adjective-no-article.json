@@ -2,5 +2,425 @@
   "a2-17-adjective-no-article/title": {
     "text": "L’adjectif sans article",
     "source": "e5f5d2ed"
+  },
+  "a2-17-adjective-no-article/sections/0/title": {
+    "text": "L’adjectif prend la terminaison de l’article",
+    "source": "e25fe47c"
+  },
+  "a2-17-adjective-no-article/sections/0/body": {
+    "text": "Quand il n’y a pas d’article, l’adjectif prend la terminaison de l’article :",
+    "source": "5320c38b"
+  },
+  "a2-17-adjective-no-article/sections/0/phrases/0/translation": {
+    "text": "bon état",
+    "source": "d27d3888"
+  },
+  "a2-17-adjective-no-article/sections/0/phrases/1/translation": {
+    "text": "lait frais",
+    "source": "3732563e"
+  },
+  "a2-17-adjective-no-article/sections/0/phrases/2/translation": {
+    "text": "canapé neuf",
+    "source": "6ef3afb5"
+  },
+  "a2-17-adjective-no-article/sections/0/phrases/3/translation": {
+    "text": "prix avantageux",
+    "source": "b2ec694e"
+  },
+  "a2-17-adjective-no-article/sections/1/title": {
+    "text": "Dans les petites annonces",
+    "source": "9e65df6e"
+  },
+  "a2-17-adjective-no-article/sections/1/body": {
+    "text": "Cette forme est fréquente dans les annonces et les listes :\n[[Verkaufe gebrauchtes Fahrrad, sehr guter Zustand.]]\nÀ l’accusatif, le masculin change : [[Suche günstigen Kühlschrank.]] ([[den → -en]]).",
+    "source": "96b30be9"
+  },
+  "a2-17-adjective-no-article/sections/2/body": {
+    "text": "Au datif : [[dem → -em]], [[der → -er]], et au pluriel [[-en]] :\n[[Wohnung mit großem Balkon]], [[mit kleiner Küche]]\n[[mit netten Leuten]].",
+    "source": "154ed4ce"
+  },
+  "a2-17-adjective-no-article/examples/0/translation": {
+    "text": "Vends poussette comme neuve, seulement 80 euros.",
+    "source": "d2a3bb54"
+  },
+  "a2-17-adjective-no-article/examples/1/translation": {
+    "text": "Cherche meubles d’occasion pour ma chambre.",
+    "source": "2001d70c"
+  },
+  "a2-17-adjective-no-article/examples/2/translation": {
+    "text": "J’aime boire du thé chaud.",
+    "source": "2a40b783"
+  },
+  "a2-17-adjective-no-article/examples/3/translation": {
+    "text": "Chambre avec salle de bains privée à louer.",
+    "source": "6a79f413"
+  },
+  "a2-17-adjective-no-article/examples/4/translation": {
+    "text": "Ici, il y a des prix avantageux et une bonne qualité.",
+    "source": "e8ab3aab"
+  },
+  "a2-17-adjective-no-article/exercises/0/explanation": {
+    "text": "[[das Fahrrad]] sans article : [[-es]].",
+    "source": "5a4d93de"
+  },
+  "a2-17-adjective-no-article/exercises/0/translation": {
+    "text": "Vends vélo d’occasion.",
+    "source": "e1fb18d6"
+  },
+  "a2-17-adjective-no-article/exercises/1/explanation": {
+    "text": "Après [[in]] (Dativ), avec [[der Zustand]] : [[-em]].",
+    "source": "bde49573"
+  },
+  "a2-17-adjective-no-article/exercises/1/prompt": {
+    "text": "Complète : [[Das Handy ist in sehr ___ Zustand.]]",
+    "source": "7e5b5656"
+  },
+  "a2-17-adjective-no-article/exercises/2/translation": {
+    "text": "J’achète seulement des légumes frais.",
+    "source": "c7d3ca27"
+  },
+  "a2-17-adjective-no-article/exercises/3/explanation": {
+    "text": "Le pluriel sans article : [[alte Bücher]].",
+    "source": "412536ab"
+  },
+  "a2-17-adjective-no-article/exercises/3/translation": {
+    "text": "Nous vendons de vieux livres au marché aux puces.",
+    "source": "96f42e52"
+  },
+  "a2-17-adjective-no-article/exercises/4/explanation": {
+    "text": "Le datif masculin sans article : [[-em]].",
+    "source": "ba9281c5"
+  },
+  "a2-17-adjective-no-article/exercises/4/prompt": {
+    "text": "Complète : [[Wohnung mit ___ Balkon]] (groß)",
+    "source": "61e9505c"
+  },
+  "a2-17-adjective-no-article/quiz/0/translation": {
+    "text": "Cherche réfrigérateur pas cher.",
+    "source": "2f9f36da"
+  },
+  "a2-17-adjective-no-article/quiz/1/translation": {
+    "text": "Ici, il y a du lait frais de la ferme.",
+    "source": "82177868"
+  },
+  "a2-17-adjective-no-article/quiz/2/prompt": {
+    "text": "Quelle annonce est correcte ?",
+    "source": "78285059"
+  },
+  "a2-17-adjective-no-article/quiz/3/translation": {
+    "text": "Chambre avec petite cuisine à louer.",
+    "source": "f0b2de5f"
+  },
+  "a2-17-adjective-no-article/quiz/4/translation": {
+    "text": "Nous habitons en colocation avec des gens sympathiques.",
+    "source": "2ebb787b"
+  },
+  "a2-17-adjective-no-article/support/0/explanation": {
+    "text": "[[der Zustand]] au nominatif : [[guter Zustand]].",
+    "source": "801f3137"
+  },
+  "a2-17-adjective-no-article/support/0/translation": {
+    "text": "La voiture est en ordre : bon état, peu de kilomètres.",
+    "source": "5a54bf10"
+  },
+  "a2-17-adjective-no-article/support/1/explanation": {
+    "text": "[[guter Wein]], [[frische Milch]], [[neues Sofa]].",
+    "source": "e289bb43"
+  },
+  "a2-17-adjective-no-article/support/1/prompt": {
+    "text": "D’où vient la terminaison de l’adjectif sans article ?",
+    "source": "3ae3b302"
+  },
+  "a2-17-adjective-no-article/support/1/answer": {
+    "text": "de la terminaison de l’article (der → -er, das → -es)",
+    "source": "7613d24e"
+  },
+  "a2-17-adjective-no-article/support/1/distractors/0": {
+    "text": "c’est toujours [[-e]]",
+    "source": "b69b5f7e"
+  },
+  "a2-17-adjective-no-article/support/1/distractors/1": {
+    "text": "c’est toujours [[-en]]",
+    "source": "32c67828"
+  },
+  "a2-17-adjective-no-article/support/2/translation": {
+    "text": "Nous vendons des vêtements d’occasion pour enfants.",
+    "source": "72ffd889"
+  },
+  "a2-17-adjective-no-article/support/3/explanation": {
+    "text": "L’accusatif masculin ([[den]]) : [[starken Kaffee]].",
+    "source": "6d99fb2f"
+  },
+  "a2-17-adjective-no-article/support/3/prompt": {
+    "text": "Complète : [[Ich trinke gern ___ Kaffee.]] (stark)",
+    "source": "9b6ca133"
+  },
+  "a2-17-adjective-no-article/support/4/explanation": {
+    "text": "Le pluriel sans article : [[günstige Preise]].",
+    "source": "172bdc14"
+  },
+  "a2-17-adjective-no-article/support/4/translation": {
+    "text": "La boutique en ligne a des prix avantageux.",
+    "source": "e42b70e8"
+  },
+  "a2-17-adjective-no-article/support/5/explanation": {
+    "text": "L’accusatif masculin ([[den Laptop]]) : [[-en]].",
+    "source": "0323bf6d"
+  },
+  "a2-17-adjective-no-article/support/5/translation": {
+    "text": "Vends ordinateur portable comme neuf, seulement un an.",
+    "source": "d258b7c7"
+  },
+  "a2-17-adjective-no-article/support/6/prompt": {
+    "text": "Complète : [[___ Brot ist gesund.]]",
+    "source": "f21ba227"
+  },
+  "a2-17-adjective-no-article/support/7/explanation": {
+    "text": "[[der Garten]] au datif, sans article : [[-em]].",
+    "source": "ba70107d"
+  },
+  "a2-17-adjective-no-article/support/7/translation": {
+    "text": "Maison avec grand jardin à vendre.",
+    "source": "5c35b202"
+  },
+  "a2-17-adjective-no-article/support/8/explanation": {
+    "text": "[[die Lieferung]] au datif : [[-er]].",
+    "source": "9a52371f"
+  },
+  "a2-17-adjective-no-article/support/8/prompt": {
+    "text": "Quelle forme est correcte ?",
+    "source": "493bbdc4"
+  },
+  "a2-17-adjective-no-article/support/9/explanation": {
+    "text": "[[die Milch]] au datif : [[heißer Milch]].",
+    "source": "06ad8d51"
+  },
+  "a2-17-adjective-no-article/support/9/translation": {
+    "text": "Un thé avec du lait chaud, s’il vous plaît.",
+    "source": "c4f1958b"
+  },
+  "a2-17-adjective-no-article/support/10/explanation": {
+    "text": "[[das Bad]] au datif : [[-em]].",
+    "source": "ac9d3cb4"
+  },
+  "a2-17-adjective-no-article/support/10/prompt": {
+    "text": "Complète : [[Zimmer mit ___ Bad]] (eigen)",
+    "source": "87fabd1c"
+  },
+  "a2-17-adjective-no-article/support/11/explanation": {
+    "text": "Le pluriel au datif : [[-en]].",
+    "source": "547d1cb7"
+  },
+  "a2-17-adjective-no-article/support/11/translation": {
+    "text": "J’habite avec des gens sympathiques.",
+    "source": "3a71544d"
+  },
+  "a2-17-adjective-no-article/support/12/explanation": {
+    "text": "[[der Rabatt]] au datif : [[hohem Rabatt]].",
+    "source": "7d3784e8"
+  },
+  "a2-17-adjective-no-article/support/12/translation": {
+    "text": "Une bonne affaire avec une grosse réduction !",
+    "source": "a770746a"
+  },
+  "a2-17-adjective-no-article/support/13/explanation": {
+    "text": "[[aus]] + datif, avec [[das Leder]] : [[echtem Leder]].",
+    "source": "2bc3685f"
+  },
+  "a2-17-adjective-no-article/support/13/prompt": {
+    "text": "Complète : [[Schuhe aus ___ Leder]]",
+    "source": "f9f092e5"
+  },
+  "a2-17-adjective-no-article/support/14/explanation": {
+    "text": "Le pluriel au datif : [[-en]].",
+    "source": "547d1cb7"
+  },
+  "a2-17-adjective-no-article/support/14/translation": {
+    "text": "Nous payons avec différentes cartes.",
+    "source": "7323d9d2"
+  },
+  "word/die Kleinanzeige/meaning": {
+    "text": "la petite annonce",
+    "source": "44ad0ae5"
+  },
+  "word/die Kleinanzeige/exampleTranslation": {
+    "text": "J’ai trouvé le canapé par une petite annonce.",
+    "source": "4ed00b59"
+  },
+  "word/gebraucht/meaning": {
+    "text": "d’occasion",
+    "source": "c6c40714"
+  },
+  "word/gebraucht/exampleTranslation": {
+    "text": "Vends vélo d’occasion.",
+    "source": "e1fb18d6"
+  },
+  "word/verkaufen/meaning": {
+    "text": "vendre",
+    "source": "d5e8613e"
+  },
+  "word/verkaufen/exampleTranslation": {
+    "text": "Nous vendons notre vieille table.",
+    "source": "b778aef4"
+  },
+  "word/der Zustand/meaning": {
+    "text": "l’état",
+    "source": "dc6578bd"
+  },
+  "word/der Zustand/exampleTranslation": {
+    "text": "Le portable est en très bon état.",
+    "source": "ce20d72a"
+  },
+  "word/kostenlos/meaning": {
+    "text": "gratuit",
+    "source": "2b97a3ac"
+  },
+  "word/kostenlos/exampleTranslation": {
+    "text": "La livraison est gratuite.",
+    "source": "e31d6516"
+  },
+  "word/preiswert/meaning": {
+    "text": "d’un bon prix, pas cher",
+    "source": "fda903ba"
+  },
+  "word/preiswert/exampleTranslation": {
+    "text": "Ici, il y a des vêtements pas chers.",
+    "source": "c9c0458a"
+  },
+  "word/der Versand/meaning": {
+    "text": "l’envoi, l’expédition",
+    "source": "32325de5"
+  },
+  "word/der Versand/exampleTranslation": {
+    "text": "L’envoi prend trois jours.",
+    "source": "687223eb"
+  },
+  "word/die Lieferung/meaning": {
+    "text": "la livraison",
+    "source": "857b04a5"
+  },
+  "word/die Lieferung/exampleTranslation": {
+    "text": "La livraison est arrivée aujourd’hui.",
+    "source": "2f77f2b1"
+  },
+  "word/der Onlineshop/meaning": {
+    "text": "la boutique en ligne",
+    "source": "99976900"
+  },
+  "word/der Onlineshop/exampleTranslation": {
+    "text": "J’aime acheter des chaussures en ligne.",
+    "source": "9b58a888"
+  },
+  "word/die Bestellung/meaning": {
+    "text": "la commande",
+    "source": "15fbc7db"
+  },
+  "word/die Bestellung/exampleTranslation": {
+    "text": "Merci beaucoup pour votre commande !",
+    "source": "11d3540a"
+  },
+  "word/zurückschicken/meaning": {
+    "text": "renvoyer",
+    "source": "c1b17fdc"
+  },
+  "word/zurückschicken/exampleTranslation": {
+    "text": "Le pantalon est trop petit, je le renvoie.",
+    "source": "c86928bd"
+  },
+  "word/die Garantie/meaning": {
+    "text": "la garantie",
+    "source": "b4c1fcf3"
+  },
+  "word/die Garantie/exampleTranslation": {
+    "text": "La télévision a deux ans de garantie.",
+    "source": "1a029429"
+  },
+  "word/die Qualität/meaning": {
+    "text": "la qualité",
+    "source": "a218c81a"
+  },
+  "word/die Qualität/exampleTranslation": {
+    "text": "La bonne qualité a un prix.",
+    "source": "595aefaa"
+  },
+  "word/die Marke/meaning": {
+    "text": "la marque",
+    "source": "6df4f9cf"
+  },
+  "word/die Marke/exampleTranslation": {
+    "text": "De quelle marque est ton portable ?",
+    "source": "19892937"
+  },
+  "word/das Modell/meaning": {
+    "text": "le modèle",
+    "source": "f274a9b7"
+  },
+  "word/das Modell/exampleTranslation": {
+    "text": "Le nouveau modèle est très cher.",
+    "source": "e492b511"
+  },
+  "word/neuwertig/meaning": {
+    "text": "comme neuf",
+    "source": "d6d4a6d6"
+  },
+  "word/neuwertig/exampleTranslation": {
+    "text": "Vends poussette comme neuve.",
+    "source": "e48aa07d"
+  },
+  "word/der Händler/meaning": {
+    "text": "le marchand, le vendeur",
+    "source": "51ed1170"
+  },
+  "word/der Händler/exampleTranslation": {
+    "text": "Le vendeur me fait un bon prix.",
+    "source": "72e64a02"
+  },
+  "word/der Käufer/meaning": {
+    "text": "l’acheteur",
+    "source": "6f4018bc"
+  },
+  "word/der Käufer/exampleTranslation": {
+    "text": "J’ai vite trouvé un acheteur.",
+    "source": "adba5094"
+  },
+  "word/der Flohmarkt/meaning": {
+    "text": "le marché aux puces",
+    "source": "de477325"
+  },
+  "word/der Flohmarkt/exampleTranslation": {
+    "text": "Samedi, nous allons au marché aux puces.",
+    "source": "f2d5972f"
+  },
+  "word/der Rabatt/meaning": {
+    "text": "la réduction",
+    "source": "bb45821e"
+  },
+  "word/der Rabatt/exampleTranslation": {
+    "text": "Aujourd’hui, il y a 20 pour cent de réduction.",
+    "source": "cee20e8b"
+  },
+  "word/die Quittung/meaning": {
+    "text": "le reçu",
+    "source": "8e87326a"
+  },
+  "word/die Quittung/exampleTranslation": {
+    "text": "Est-ce que je peux avoir un reçu, s’il vous plaît ?",
+    "source": "1479bff6"
+  },
+  "word/das Schnäppchen/meaning": {
+    "text": "la bonne affaire",
+    "source": "a0cb2082"
+  },
+  "word/das Schnäppchen/exampleTranslation": {
+    "text": "La veste était une très bonne affaire.",
+    "source": "2d467e8e"
+  },
+  "word/der Warenkorb/meaning": {
+    "text": "le panier (d’achats)",
+    "source": "3d305af3"
+  },
+  "word/der Warenkorb/exampleTranslation": {
+    "text": "Je mets les chaussures dans le panier.",
+    "source": "63cf301f"
   }
 }

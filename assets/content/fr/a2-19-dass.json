@@ -2,5 +2,421 @@
   "a2-19-dass/title": {
     "text": "L’opinion : dass",
     "source": "63333c07"
+  },
+  "a2-19-dass/sections/0/title": {
+    "text": "dass après les verbes d’opinion",
+    "source": "3c5f693f"
+  },
+  "a2-19-dass/sections/0/body": {
+    "text": "Après glauben, denken, finden, meinen, wissen, hoffen et sagen, on utilise [[dass]] (que) :\n[[Ich finde, dass wir mehr Energie sparen müssen.]]\nEt aussi après [[Es ist wichtig, …]] et [[Ich bin sicher, …]].",
+    "source": "7a3579f8"
+  },
+  "a2-19-dass/sections/1/title": {
+    "text": "Le verbe à la fin",
+    "source": "697e0f01"
+  },
+  "a2-19-dass/sections/1/body": {
+    "text": "Comme avec [[weil]], le verbe conjugué est à la fin de la phrase avec [[dass]] :",
+    "source": "ca1d28e4"
+  },
+  "a2-19-dass/sections/1/phrases/0/translation": {
+    "text": "Je crois que le plastique est dangereux.",
+    "source": "c5e89162"
+  },
+  "a2-19-dass/sections/1/phrases/1/translation": {
+    "text": "Il est important de trier les déchets.",
+    "source": "f4921c9a"
+  },
+  "a2-19-dass/sections/1/phrases/2/translation": {
+    "text": "J’espère que tu pourras venir demain.",
+    "source": "7d813ed9"
+  },
+  "a2-19-dass/sections/2/title": {
+    "text": "Le verbe à particule en un seul mot",
+    "source": "1024a4ab"
+  },
+  "a2-19-dass/examples/0/translation": {
+    "text": "Je pense que le vélo est écologique.",
+    "source": "0f863e1a"
+  },
+  "a2-19-dass/examples/1/translation": {
+    "text": "Nous savons que le changement climatique est un problème.",
+    "source": "376e8de5"
+  },
+  "a2-19-dass/examples/2/translation": {
+    "text": "Il est important d’économiser l’électricité.",
+    "source": "0bcf5ad6"
+  },
+  "a2-19-dass/examples/3/translation": {
+    "text": "Ma voisine dit que je trie mal les déchets.",
+    "source": "800f9381"
+  },
+  "a2-19-dass/examples/4/translation": {
+    "text": "J’espère que moins de gens jetteront du plastique.",
+    "source": "ff362256"
+  },
+  "a2-19-dass/exercises/0/explanation": {
+    "text": "Dans la phrase avec [[dass]], le verbe conjugué est à la fin.",
+    "source": "0d2bee46"
+  },
+  "a2-19-dass/exercises/0/translation": {
+    "text": "Je crois que le plastique est mauvais pour la mer.",
+    "source": "64dab623"
+  },
+  "a2-19-dass/exercises/1/explanation": {
+    "text": "Le verbe de modalité [[müssen]] est à la fin, après l’infinitif.",
+    "source": "0226e8ab"
+  },
+  "a2-19-dass/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-19-dass/exercises/2/explanation": {
+    "text": "Après [[Es ist wichtig, …]], on utilise [[dass]].",
+    "source": "f6ecb5a5"
+  },
+  "a2-19-dass/exercises/2/translation": {
+    "text": "Il est important de trier les déchets.",
+    "source": "f4921c9a"
+  },
+  "a2-19-dass/exercises/3/explanation": {
+    "text": "[[dass du bald kommst]] : le verbe est à la fin.",
+    "source": "d39837f5"
+  },
+  "a2-19-dass/exercises/3/translation": {
+    "text": "J’espère que tu viendras bientôt.",
+    "source": "a34ae4f7"
+  },
+  "a2-19-dass/exercises/4/explanation": {
+    "text": "Le verbe à particule s’écrit en un seul mot à la fin : [[wegwirft]].",
+    "source": "14c78160"
+  },
+  "a2-19-dass/exercises/4/prompt": {
+    "text": "Complète : [[Er sagt, dass er die Flaschen ___.]] (wegwerfen)",
+    "source": "0ef88f2d"
+  },
+  "a2-19-dass/quiz/0/translation": {
+    "text": "Je sais que tu as raison.",
+    "source": "1213bb42"
+  },
+  "a2-19-dass/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-19-dass/quiz/2/translation": {
+    "text": "Nous espérons que la ville va construire plus de pistes cyclables.",
+    "source": "a757bf1e"
+  },
+  "a2-19-dass/quiz/3/translation": {
+    "text": "Je suis sûr qu’il éteint la lumière.",
+    "source": "76a42498"
+  },
+  "a2-19-dass/quiz/4/translation": {
+    "text": "Je trouve qu’on devrait moins jeter.",
+    "source": "d835ce6c"
+  },
+  "a2-19-dass/support/0/explanation": {
+    "text": "Le verbe [[ist]] est à la fin de la phrase avec [[dass]].",
+    "source": "0df027e2"
+  },
+  "a2-19-dass/support/0/translation": {
+    "text": "Je pense que le tri des déchets est important.",
+    "source": "f1618e48"
+  },
+  "a2-19-dass/support/1/explanation": {
+    "text": "[[Ich glaube, dass …]], [[Ich finde, dass …]].",
+    "source": "d8d38737"
+  },
+  "a2-19-dass/support/1/prompt": {
+    "text": "Après quels verbes utilise-t-on souvent [[dass]] ?",
+    "source": "cabd50f4"
+  },
+  "a2-19-dass/support/1/answer": {
+    "text": "après les verbes d’opinion comme [[glauben]] et [[finden]]",
+    "source": "a0b181df"
+  },
+  "a2-19-dass/support/1/distractors/0": {
+    "text": "après [[Warum?]]",
+    "source": "71a19154"
+  },
+  "a2-19-dass/support/1/distractors/1": {
+    "text": "après [[deshalb]]",
+    "source": "dc3bc626"
+  },
+  "a2-19-dass/support/2/explanation": {
+    "text": "Le verbe [[hat]] est à la fin.",
+    "source": "2f247b1a"
+  },
+  "a2-19-dass/support/2/translation": {
+    "text": "Il dit qu’il n’a pas de voiture.",
+    "source": "3e956d60"
+  },
+  "a2-19-dass/support/3/explanation": {
+    "text": "Le sujet est au pluriel : [[viele Leute kaufen]], à la fin.",
+    "source": "273d8151"
+  },
+  "a2-19-dass/support/3/prompt": {
+    "text": "Complète : [[Es ist schade, dass so viele Leute Plastik ___.]] (kaufen)",
+    "source": "72bbdc86"
+  },
+  "a2-19-dass/support/4/translation": {
+    "text": "Je crois qu’il viendra demain.",
+    "source": "72152dc2"
+  },
+  "a2-19-dass/support/5/explanation": {
+    "text": "Le verbe de modalité conjugué est à la fin : [[sparen müssen]].",
+    "source": "ad7f7aee"
+  },
+  "a2-19-dass/support/5/translation": {
+    "text": "Nous savons que nous devons économiser l’énergie.",
+    "source": "863ab336"
+  },
+  "a2-19-dass/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-19-dass/support/7/explanation": {
+    "text": "[[es]] avec [[soll]], à la fin.",
+    "source": "09541126"
+  },
+  "a2-19-dass/support/7/translation": {
+    "text": "J’ai entendu dire qu’il va pleuvoir demain.",
+    "source": "132d2657"
+  },
+  "a2-19-dass/support/8/explanation": {
+    "text": "Dans la phrase avec [[dass]], le verbe à particule s’écrit en un seul mot : [[ausmachst]].",
+    "source": "122fe1a0"
+  },
+  "a2-19-dass/support/8/translation": {
+    "text": "Je trouve bien que tu éteignes la lumière.",
+    "source": "4614f499"
+  },
+  "a2-19-dass/support/9/explanation": {
+    "text": "[[rausbringen]] s’écrit en un seul mot à la fin : [[rausbringt]].",
+    "source": "7d608c0f"
+  },
+  "a2-19-dass/support/9/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-19-dass/support/10/prompt": {
+    "text": "Complète : [[Ich hoffe, dass der Zug pünktlich ___.]] (ankommen)",
+    "source": "4028286b"
+  },
+  "a2-19-dass/support/11/explanation": {
+    "text": "[[einkaufen]] s’écrit en un seul mot : [[einkauft]].",
+    "source": "dbae3edb"
+  },
+  "a2-19-dass/support/11/translation": {
+    "text": "Elle sait que son mari fait les courses aujourd’hui.",
+    "source": "12f51623"
+  },
+  "a2-19-dass/support/12/translation": {
+    "text": "Ça m’énerve qu’il jette autant de choses.",
+    "source": "21532757"
+  },
+  "a2-19-dass/support/13/prompt": {
+    "text": "Que devient le verbe à particule séparable dans une phrase avec [[dass]] ?",
+    "source": "f7dfb1ad"
+  },
+  "a2-19-dass/support/13/answer": {
+    "text": "il s’écrit en un seul mot, à la fin de la phrase",
+    "source": "3603c63b"
+  },
+  "a2-19-dass/support/13/distractors/0": {
+    "text": "il reste séparé",
+    "source": "c13447c9"
+  },
+  "a2-19-dass/support/13/distractors/1": {
+    "text": "il vient juste après [[dass]]",
+    "source": "43212758"
+  },
+  "a2-19-dass/support/14/translation": {
+    "text": "Je crois que le cours commence à neuf heures.",
+    "source": "ce598aae"
+  },
+  "word/dass/meaning": {
+    "text": "que",
+    "source": "d7528425"
+  },
+  "word/dass/exampleTranslation": {
+    "text": "Je crois qu’il a raison.",
+    "source": "8930eca5"
+  },
+  "word/die Meinung/meaning": {
+    "text": "l’avis, l’opinion",
+    "source": "0d341b00"
+  },
+  "word/die Meinung/exampleTranslation": {
+    "text": "Quel est ton avis ?",
+    "source": "2a59e95e"
+  },
+  "word/meinen/meaning": {
+    "text": "penser, vouloir dire",
+    "source": "22496d50"
+  },
+  "word/meinen/exampleTranslation": {
+    "text": "Je pense que nous devrions moins prendre la voiture.",
+    "source": "bec270a4"
+  },
+  "word/die Umwelt/meaning": {
+    "text": "l’environnement",
+    "source": "12f908f3"
+  },
+  "word/die Umwelt/exampleTranslation": {
+    "text": "Nous devons protéger l’environnement.",
+    "source": "33be960d"
+  },
+  "word/der Umweltschutz/meaning": {
+    "text": "la protection de l’environnement",
+    "source": "dbd434b1"
+  },
+  "word/der Umweltschutz/exampleTranslation": {
+    "text": "La protection de l’environnement est très importante pour moi.",
+    "source": "88ed4bed"
+  },
+  "word/schützen/meaning": {
+    "text": "protéger",
+    "source": "2baa0810"
+  },
+  "word/schützen/exampleTranslation": {
+    "text": "Les arbres nous protègent du soleil.",
+    "source": "a5f796b2"
+  },
+  "word/die Energie/meaning": {
+    "text": "l’énergie",
+    "source": "e0d4b79d"
+  },
+  "word/die Energie/exampleTranslation": {
+    "text": "Le soleil nous donne de l’énergie propre.",
+    "source": "33a7e024"
+  },
+  "word/der Strom/meaning": {
+    "text": "l’électricité",
+    "source": "6cc6ae8c"
+  },
+  "word/der Strom/exampleTranslation": {
+    "text": "Éteins la lumière, s’il te plaît, ça économise l’électricité.",
+    "source": "7b0bf9c6"
+  },
+  "word/sparen/meaning": {
+    "text": "économiser",
+    "source": "aea852a2"
+  },
+  "word/sparen/exampleTranslation": {
+    "text": "Nous économisons l’eau et l’électricité.",
+    "source": "86a6a842"
+  },
+  "word/trennen/meaning": {
+    "text": "trier, séparer",
+    "source": "bb97e717"
+  },
+  "word/trennen/exampleTranslation": {
+    "text": "En Allemagne, on trie les déchets.",
+    "source": "74e9851d"
+  },
+  "word/das Plastik/meaning": {
+    "text": "le plastique",
+    "source": "f43e6091"
+  },
+  "word/das Plastik/exampleTranslation": {
+    "text": "Il y a trop de plastique dans la mer.",
+    "source": "9ef2d25d"
+  },
+  "word/die Verpackung/meaning": {
+    "text": "l’emballage",
+    "source": "b58881ad"
+  },
+  "word/die Verpackung/exampleTranslation": {
+    "text": "J’achète des fruits sans emballage.",
+    "source": "102b15ac"
+  },
+  "word/der Klimawandel/meaning": {
+    "text": "le changement climatique",
+    "source": "f60f18e8"
+  },
+  "word/der Klimawandel/exampleTranslation": {
+    "text": "Beaucoup de gens s’inquiètent du changement climatique.",
+    "source": "6199fc0b"
+  },
+  "word/verschmutzen/meaning": {
+    "text": "polluer",
+    "source": "10672a0d"
+  },
+  "word/verschmutzen/exampleTranslation": {
+    "text": "L’usine pollue le fleuve.",
+    "source": "dd579c4e"
+  },
+  "word/recyceln/meaning": {
+    "text": "recycler",
+    "source": "c3222f77"
+  },
+  "word/recyceln/exampleTranslation": {
+    "text": "Le verre se recycle bien.",
+    "source": "aa4657e7"
+  },
+  "word/die Mülltrennung/meaning": {
+    "text": "le tri des déchets",
+    "source": "b9160846"
+  },
+  "word/die Mülltrennung/exampleTranslation": {
+    "text": "Au début, le tri des déchets est compliqué.",
+    "source": "50fe25a2"
+  },
+  "word/umweltfreundlich/meaning": {
+    "text": "écologique",
+    "source": "79197bcf"
+  },
+  "word/umweltfreundlich/exampleTranslation": {
+    "text": "Le vélo est écologique.",
+    "source": "2a4d5614"
+  },
+  "word/der Abfall/meaning": {
+    "text": "les déchets",
+    "source": "cb104da2"
+  },
+  "word/der Abfall/exampleTranslation": {
+    "text": "Ne jetez pas de déchets dans la rue, s’il vous plaît !",
+    "source": "3b0c69fe"
+  },
+  "word/die Pfandflasche/meaning": {
+    "text": "la bouteille consignée",
+    "source": "6e67414c"
+  },
+  "word/die Pfandflasche/exampleTranslation": {
+    "text": "Je rapporte les bouteilles consignées au supermarché.",
+    "source": "9b0c1f2b"
+  },
+  "word/wegwerfen/meaning": {
+    "text": "jeter (à la poubelle)",
+    "source": "c5381f3c"
+  },
+  "word/wegwerfen/exampleTranslation": {
+    "text": "Ne jette pas le papier !",
+    "source": "f6f6aea1"
+  },
+  "word/der Biomüll/meaning": {
+    "text": "les déchets organiques",
+    "source": "fd9dc00f"
+  },
+  "word/der Biomüll/exampleTranslation": {
+    "text": "Les épluchures de pommes de terre vont dans les déchets organiques.",
+    "source": "71935680"
+  },
+  "word/überzeugt/meaning": {
+    "text": "convaincu",
+    "source": "3dfd1e22"
+  },
+  "word/überzeugt/exampleTranslation": {
+    "text": "Je suis convaincu que nous pouvons changer quelque chose.",
+    "source": "274a87ad"
+  },
+  "word/behaupten/meaning": {
+    "text": "prétendre, affirmer",
+    "source": "b80b969c"
+  },
+  "word/behaupten/exampleTranslation": {
+    "text": "Il prétend que le plastique n’est pas un problème.",
+    "source": "a16b2b9a"
   }
 }

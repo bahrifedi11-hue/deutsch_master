@@ -2,5 +2,421 @@
   "a2-20-wenn/title": {
     "text": "La condition : wenn",
     "source": "9555a279"
+  },
+  "a2-20-wenn/sections/0/title": {
+    "text": "wenn pour la condition",
+    "source": "e0f99b81"
+  },
+  "a2-20-wenn/sections/0/body": {
+    "text": "[[wenn]] (si, quand) introduit une proposition subordonnée, avec le verbe conjugué à la fin :\n[[Ich gehe zur Bank, wenn ich Geld brauche.]]\n[[Du bekommst Zinsen, wenn du Geld sparst.]]",
+    "source": "9bac240c"
+  },
+  "a2-20-wenn/sections/1/title": {
+    "text": "Quand la phrase commence par wenn",
+    "source": "3aafaf36"
+  },
+  "a2-20-wenn/sections/1/body": {
+    "text": "Après la virgule vient d’abord le verbe principal, puis le sujet. On peut aussi mettre [[dann]] avant le verbe :",
+    "source": "d5a84476"
+  },
+  "a2-20-wenn/sections/1/phrases/0/translation": {
+    "text": "Si tu as besoin d’argent, tu vas au distributeur.",
+    "source": "52a517e3"
+  },
+  "a2-20-wenn/sections/1/phrases/1/translation": {
+    "text": "Quand j’ai peu d’argent, (alors) je fais des économies.",
+    "source": "fb0b9384"
+  },
+  "a2-20-wenn/sections/2/body": {
+    "text": "[[falls]] veut dire « au cas où », et l’ordre des mots est le même qu’avec [[wenn]] :\n[[Falls Sie Fragen haben, rufen Sie uns an.]]",
+    "source": "385b1ded"
+  },
+  "a2-20-wenn/examples/0/translation": {
+    "text": "Quand je reçois mon salaire, je paie le loyer.",
+    "source": "626084c8"
+  },
+  "a2-20-wenn/examples/1/translation": {
+    "text": "Tu dois taper ton code quand tu retires de l’argent.",
+    "source": "3ce023ac"
+  },
+  "a2-20-wenn/examples/2/translation": {
+    "text": "Si tu as l’IBAN, tu peux faire le virement.",
+    "source": "a5b91803"
+  },
+  "a2-20-wenn/examples/3/translation": {
+    "text": "Si la carte ne marche pas, je paie en espèces.",
+    "source": "39575b07"
+  },
+  "a2-20-wenn/examples/4/translation": {
+    "text": "Quand on a des dettes, on devrait moins dépenser.",
+    "source": "dd15b93a"
+  },
+  "a2-20-wenn/exercises/0/explanation": {
+    "text": "Le verbe est à la fin de la phrase avec [[wenn]].",
+    "source": "87b3a3c9"
+  },
+  "a2-20-wenn/exercises/0/translation": {
+    "text": "J’achèterai un nouveau portable quand j’aurai plus d’argent.",
+    "source": "3a7b0c93"
+  },
+  "a2-20-wenn/exercises/1/explanation": {
+    "text": "Après une phrase avec [[wenn]] au début : le verbe [[gehe]] en premier.",
+    "source": "eae5a639"
+  },
+  "a2-20-wenn/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-20-wenn/exercises/2/explanation": {
+    "text": "Le verbe principal vient juste après la virgule : [[kann ich]].",
+    "source": "c1a7cfeb"
+  },
+  "a2-20-wenn/exercises/2/translation": {
+    "text": "Si le compte est vide, je ne peux pas retirer d’argent.",
+    "source": "5944d250"
+  },
+  "a2-20-wenn/exercises/3/explanation": {
+    "text": "[[wenn du Hilfe brauchst]] : le verbe est à la fin.",
+    "source": "df4b8d72"
+  },
+  "a2-20-wenn/exercises/3/translation": {
+    "text": "Appelle-moi si tu as besoin d’aide.",
+    "source": "13e9d5a6"
+  },
+  "a2-20-wenn/exercises/4/explanation": {
+    "text": "Le verbe à particule s’écrit en un seul mot à la fin : [[abhebst]].",
+    "source": "019ea550"
+  },
+  "a2-20-wenn/exercises/4/prompt": {
+    "text": "Complète : [[Wenn du Geld ___, musst du die PIN eingeben.]] (abheben)",
+    "source": "740f8e14"
+  },
+  "a2-20-wenn/quiz/0/translation": {
+    "text": "Nous partirons en vacances quand nous aurons économisé assez d’argent.",
+    "source": "540331bd"
+  },
+  "a2-20-wenn/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-20-wenn/quiz/2/translation": {
+    "text": "Si tu veux, je te donne 20 euros.",
+    "source": "dc26c69a"
+  },
+  "a2-20-wenn/quiz/3/translation": {
+    "text": "Quand j’ai peu d’argent, j’achète moins.",
+    "source": "8445413b"
+  },
+  "a2-20-wenn/quiz/4/translation": {
+    "text": "Si vous avez des questions, appelez la banque.",
+    "source": "7de56c50"
+  },
+  "a2-20-wenn/support/0/explanation": {
+    "text": "Le verbe [[brauche]] est à la fin de la phrase avec [[wenn]].",
+    "source": "4dfdb9e5"
+  },
+  "a2-20-wenn/support/0/translation": {
+    "text": "Je vais au distributeur quand j’ai besoin d’espèces.",
+    "source": "db981a5a"
+  },
+  "a2-20-wenn/support/1/explanation": {
+    "text": "Comme [[weil]] et [[dass]] : [[…, wenn ich Zeit habe.]]",
+    "source": "27a6e476"
+  },
+  "a2-20-wenn/support/1/prompt": {
+    "text": "Où est le verbe conjugué dans la phrase avec [[wenn]] ?",
+    "source": "9effaa2f"
+  },
+  "a2-20-wenn/support/1/answer": {
+    "text": "à la fin",
+    "source": "0769a92e"
+  },
+  "a2-20-wenn/support/1/distractors/0": {
+    "text": "juste après [[wenn]]",
+    "source": "053d8e90"
+  },
+  "a2-20-wenn/support/1/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "a2-20-wenn/support/2/translation": {
+    "text": "La banque te donne un crédit si tu as un travail.",
+    "source": "e881ecc4"
+  },
+  "a2-20-wenn/support/3/explanation": {
+    "text": "[[wenn ich … bekomme]] : le verbe est à la fin.",
+    "source": "68848c07"
+  },
+  "a2-20-wenn/support/3/prompt": {
+    "text": "Complète : [[Ich überweise das Geld, wenn ich die IBAN ___.]] (bekommen)",
+    "source": "27d3d164"
+  },
+  "a2-20-wenn/support/4/explanation": {
+    "text": "[[ausgeben]] s’écrit en un seul mot à la fin : [[ausgebe]].",
+    "source": "a52f1260"
+  },
+  "a2-20-wenn/support/4/translation": {
+    "text": "J’économise de l’argent quand je dépense moins.",
+    "source": "a6062184"
+  },
+  "a2-20-wenn/support/5/explanation": {
+    "text": "[[falls]] est comme [[wenn]] : le verbe est à la fin.",
+    "source": "7dc758e5"
+  },
+  "a2-20-wenn/support/5/translation": {
+    "text": "Appelle la banque si la carte a disparu.",
+    "source": "72856f1b"
+  },
+  "a2-20-wenn/support/6/explanation": {
+    "text": "[[falls]] est proche de [[wenn]], pour la condition.",
+    "source": "98d4467c"
+  },
+  "a2-20-wenn/support/6/prompt": {
+    "text": "Que veut dire [[falls]] ?",
+    "source": "0eb5cb79"
+  },
+  "a2-20-wenn/support/6/answer": {
+    "text": "au cas où",
+    "source": "a9442733"
+  },
+  "a2-20-wenn/support/6/distractors/0": {
+    "text": "parce que",
+    "source": "99195fa8"
+  },
+  "a2-20-wenn/support/6/distractors/1": {
+    "text": "c’est pourquoi",
+    "source": "a23625c5"
+  },
+  "a2-20-wenn/support/7/explanation": {
+    "text": "Après la phrase avec [[wenn]] : d’abord le verbe, puis le sujet.",
+    "source": "7fee5517"
+  },
+  "a2-20-wenn/support/7/translation": {
+    "text": "Quand je reçois mon salaire, je paie la facture.",
+    "source": "cdc0204e"
+  },
+  "a2-20-wenn/support/8/explanation": {
+    "text": "[[…, nehme ich]] : le verbe vient juste après la virgule.",
+    "source": "dc662f81"
+  },
+  "a2-20-wenn/support/8/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-20-wenn/support/9/translation": {
+    "text": "Si tu as des dettes, tu dois faire des économies.",
+    "source": "958b81f3"
+  },
+  "a2-20-wenn/support/10/explanation": {
+    "text": "On peut mettre [[dann]] avant le verbe principal.",
+    "source": "54e4d48a"
+  },
+  "a2-20-wenn/support/10/prompt": {
+    "text": "Complète avec le mot qu’on peut mettre après la virgule : [[Wenn ich Zeit habe, ___ gehe ich zur Bank.]]",
+    "source": "92e4659b"
+  },
+  "a2-20-wenn/support/11/translation": {
+    "text": "Quand je retire de l’argent, je prends le reçu.",
+    "source": "4f4bc7db"
+  },
+  "a2-20-wenn/support/12/translation": {
+    "text": "Si vous avez besoin d’aide, appelez l’assistance téléphonique, s’il vous plaît.",
+    "source": "de638d84"
+  },
+  "a2-20-wenn/support/13/explanation": {
+    "text": "Le verbe [[gehen]] vient en premier après la virgule.",
+    "source": "d9120e06"
+  },
+  "a2-20-wenn/support/13/prompt": {
+    "text": "Complète : [[Wenn das Wetter schön ist, ___]]",
+    "source": "c5df43e6"
+  },
+  "a2-20-wenn/support/14/translation": {
+    "text": "Si le distributeur est en panne, j’entre dans la banque.",
+    "source": "3168078e"
+  },
+  "word/wenn/meaning": {
+    "text": "si, quand",
+    "source": "684f55c0"
+  },
+  "word/wenn/exampleTranslation": {
+    "text": "Si j’ai le temps, je t’appelle.",
+    "source": "b5694d7a"
+  },
+  "word/das Konto/meaning": {
+    "text": "le compte (bancaire)",
+    "source": "ab222a86"
+  },
+  "word/das Konto/exampleTranslation": {
+    "text": "Je voudrais ouvrir un compte.",
+    "source": "54090050"
+  },
+  "word/die Überweisung/meaning": {
+    "text": "le virement",
+    "source": "d26b13ed"
+  },
+  "word/die Überweisung/exampleTranslation": {
+    "text": "Le virement prend un jour.",
+    "source": "229553eb"
+  },
+  "word/überweisen/meaning": {
+    "text": "virer (de l’argent)",
+    "source": "73f1804f"
+  },
+  "word/überweisen/exampleTranslation": {
+    "text": "Je vire le loyer au début du mois.",
+    "source": "549ab919"
+  },
+  "word/abheben/meaning": {
+    "text": "retirer (de l’argent)",
+    "source": "ed5ac446"
+  },
+  "word/abheben/exampleTranslation": {
+    "text": "Je dois encore retirer de l’argent.",
+    "source": "2a388f3b"
+  },
+  "word/einzahlen/meaning": {
+    "text": "verser (sur un compte)",
+    "source": "2fd5cc09"
+  },
+  "word/einzahlen/exampleTranslation": {
+    "text": "Elle verse 200 euros sur son compte.",
+    "source": "caf4f688"
+  },
+  "word/der Geldautomat/meaning": {
+    "text": "le distributeur (de billets)",
+    "source": "274a4df4"
+  },
+  "word/der Geldautomat/exampleTranslation": {
+    "text": "Où est-ce qu’il y a un distributeur ici ?",
+    "source": "2c2321db"
+  },
+  "word/die Bankkarte/meaning": {
+    "text": "la carte bancaire",
+    "source": "b46f8404"
+  },
+  "word/die Bankkarte/exampleTranslation": {
+    "text": "J’ai perdu ma carte bancaire.",
+    "source": "6a27ab7c"
+  },
+  "word/die PIN/meaning": {
+    "text": "le code (secret)",
+    "source": "91047fde"
+  },
+  "word/die PIN/exampleTranslation": {
+    "text": "Tapez votre code, s’il vous plaît.",
+    "source": "b32a8669"
+  },
+  "word/die Zinsen/meaning": {
+    "text": "les intérêts",
+    "source": "bd2aeab6"
+  },
+  "word/die Zinsen/exampleTranslation": {
+    "text": "La banque ne paie presque pas d’intérêts.",
+    "source": "3e0352db"
+  },
+  "word/der Kredit/meaning": {
+    "text": "le crédit, le prêt",
+    "source": "23bbdd5b"
+  },
+  "word/der Kredit/exampleTranslation": {
+    "text": "Pour la voiture, nous avons besoin d’un crédit.",
+    "source": "19aea39f"
+  },
+  "word/die Schulden/meaning": {
+    "text": "les dettes",
+    "source": "0fb9f29d"
+  },
+  "word/die Schulden/exampleTranslation": {
+    "text": "Il n’a plus de dettes.",
+    "source": "678a02c1"
+  },
+  "word/ausgeben/meaning": {
+    "text": "dépenser",
+    "source": "9692296a"
+  },
+  "word/ausgeben/exampleTranslation": {
+    "text": "Combien d’argent dépenses-tu pour la nourriture ?",
+    "source": "63e5af6b"
+  },
+  "word/das Bargeld/meaning": {
+    "text": "l’argent liquide, les espèces",
+    "source": "e8eb0de3"
+  },
+  "word/das Bargeld/exampleTranslation": {
+    "text": "Tu as de l’argent liquide sur toi ?",
+    "source": "90acb4c2"
+  },
+  "word/die Münze/meaning": {
+    "text": "la pièce (de monnaie)",
+    "source": "9c82872c"
+  },
+  "word/die Münze/exampleTranslation": {
+    "text": "Pour le chariot, tu as besoin d’une pièce.",
+    "source": "fa25221d"
+  },
+  "word/der Schein/meaning": {
+    "text": "le billet (de banque)",
+    "source": "8ec3a52c"
+  },
+  "word/der Schein/exampleTranslation": {
+    "text": "Tu peux me changer un billet de 50 euros ?",
+    "source": "5eca4f0a"
+  },
+  "word/die IBAN/meaning": {
+    "text": "l’IBAN (numéro de compte)",
+    "source": "2e747ba3"
+  },
+  "word/die IBAN/exampleTranslation": {
+    "text": "Pour le virement, j’ai besoin de votre IBAN.",
+    "source": "fef7977a"
+  },
+  "word/das Gehalt/meaning": {
+    "text": "le salaire (mensuel)",
+    "source": "c425d9cc"
+  },
+  "word/das Gehalt/exampleTranslation": {
+    "text": "Mon salaire arrive à la fin du mois.",
+    "source": "d2921408"
+  },
+  "word/der Lohn/meaning": {
+    "text": "la paie, le salaire",
+    "source": "d30aabeb"
+  },
+  "word/der Lohn/exampleTranslation": {
+    "text": "La paie est malheureusement très basse.",
+    "source": "97f1fb84"
+  },
+  "word/die Kosten/meaning": {
+    "text": "les frais, les coûts",
+    "source": "d6cabaae"
+  },
+  "word/die Kosten/exampleTranslation": {
+    "text": "Les frais du voyage sont élevés.",
+    "source": "1d5bb631"
+  },
+  "word/knapp/meaning": {
+    "text": "juste, à peine suffisant",
+    "source": "fd148999"
+  },
+  "word/knapp/exampleTranslation": {
+    "text": "À la fin du mois, l’argent est juste.",
+    "source": "7a9b68af"
+  },
+  "word/falls/meaning": {
+    "text": "au cas où, si jamais",
+    "source": "a9442733"
+  },
+  "word/falls/exampleTranslation": {
+    "text": "Si jamais tu as besoin d’aide, appelle-moi.",
+    "source": "2ccb6cfa"
+  },
+  "word/der Betrag/meaning": {
+    "text": "le montant",
+    "source": "79972d90"
+  },
+  "word/der Betrag/exampleTranslation": {
+    "text": "Virez le montant avant vendredi, s’il vous plaît.",
+    "source": "6bae7511"
   }
 }

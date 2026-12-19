@@ -2,5 +2,425 @@
   "a2-18-weil/title": {
     "text": "La cause : weil",
     "source": "586a604f"
+  },
+  "a2-18-weil/sections/0/title": {
+    "text": "weil : le verbe à la fin",
+    "source": "aa1b8c4a"
+  },
+  "a2-18-weil/sections/0/body": {
+    "text": "[[weil]] (parce que) introduit une proposition subordonnée. Le verbe conjugué va à la fin, et il y a une virgule avant [[weil]] :\n[[Ich bin froh, weil ich die Prüfung bestanden habe.]]\n[[Er bleibt zu Hause, weil er krank ist.]]\nUn verbe à particule séparable s’écrit en un seul mot : [[…, weil der Zug um acht abfährt.]]",
+    "source": "632a6f9c"
+  },
+  "a2-18-weil/sections/1/title": {
+    "text": "weil, denn et deshalb",
+    "source": "9248c4e4"
+  },
+  "a2-18-weil/sections/1/body": {
+    "text": "Trois façons d’exprimer la cause et la conséquence :",
+    "source": "2800dd9d"
+  },
+  "a2-18-weil/sections/1/phrases/0/translation": {
+    "text": "[[weil]] (parce que) : le verbe à la fin",
+    "source": "175a3832"
+  },
+  "a2-18-weil/sections/1/phrases/1/translation": {
+    "text": "[[denn]] (car) : l’ordre normal",
+    "source": "976a7ba0"
+  },
+  "a2-18-weil/sections/1/phrases/2/translation": {
+    "text": "[[deshalb]] (c’est pourquoi) : suivi directement du verbe",
+    "source": "269acbb5"
+  },
+  "a2-18-weil/sections/2/title": {
+    "text": "Répondre à Warum?",
+    "source": "5fd066c4"
+  },
+  "a2-18-weil/sections/2/body": {
+    "text": "[[Warum bist du sauer?]] – [[Weil du nicht angerufen hast.]]\nLa phrase peut aussi commencer par [[weil]]. Après la virgule, le verbe principal vient alors en premier : [[Weil es regnet, bleiben wir zu Hause.]]",
+    "source": "25a76114"
+  },
+  "a2-18-weil/examples/0/translation": {
+    "text": "Elle est nerveuse parce qu’elle a un examen demain.",
+    "source": "028b7ad9"
+  },
+  "a2-18-weil/examples/1/translation": {
+    "text": "Je suis fier parce que j’ai réussi le cours.",
+    "source": "0233f5eb"
+  },
+  "a2-18-weil/examples/2/translation": {
+    "text": "Il est de mauvaise humeur car son équipe a perdu.",
+    "source": "4cf8a3f2"
+  },
+  "a2-18-weil/examples/3/translation": {
+    "text": "J’ai beaucoup de stress, c’est pourquoi je dors mal.",
+    "source": "69373732"
+  },
+  "a2-18-weil/examples/4/translation": {
+    "text": "Pourquoi souris-tu ? – Parce que je suis amoureux.",
+    "source": "803f058b"
+  },
+  "a2-18-weil/exercises/0/explanation": {
+    "text": "Avec [[weil]], le verbe conjugué est à la fin : [[geschlafen habe]].",
+    "source": "25bee07d"
+  },
+  "a2-18-weil/exercises/0/translation": {
+    "text": "Je suis fatigué parce que j’ai peu dormi.",
+    "source": "3bc2b739"
+  },
+  "a2-18-weil/exercises/1/explanation": {
+    "text": "Le verbe conjugué [[muss]] est à la fin de la phrase avec [[weil]].",
+    "source": "bbea1677"
+  },
+  "a2-18-weil/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-18-weil/exercises/2/explanation": {
+    "text": "Après [[deshalb]], le verbe vient tout de suite : [[deshalb bleiben wir]].",
+    "source": "8439425b"
+  },
+  "a2-18-weil/exercises/2/translation": {
+    "text": "Il pleut, c’est pourquoi nous restons à la maison.",
+    "source": "667389a6"
+  },
+  "a2-18-weil/exercises/3/explanation": {
+    "text": "[[weil]] … et le verbe [[ist]] à la fin.",
+    "source": "9378b51a"
+  },
+  "a2-18-weil/exercises/3/translation": {
+    "text": "Elle sourit parce qu’elle est contente.",
+    "source": "6631d13d"
+  },
+  "a2-18-weil/exercises/4/explanation": {
+    "text": "Le verbe [[bist]] est à la fin : c’est donc [[weil]] et non [[denn]].",
+    "source": "d99b47c1"
+  },
+  "a2-18-weil/exercises/4/prompt": {
+    "text": "Complète avec le bon mot de liaison : [[Ich bin froh, ___ du da bist.]]",
+    "source": "ed077f46"
+  },
+  "a2-18-weil/quiz/0/translation": {
+    "text": "Il est déçu parce qu’il n’a pas réussi l’examen.",
+    "source": "da2fdfdf"
+  },
+  "a2-18-weil/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-18-weil/quiz/2/translation": {
+    "text": "Je suis nerveux car j’ai un entretien d’embauche demain.",
+    "source": "61ee448f"
+  },
+  "a2-18-weil/quiz/3/translation": {
+    "text": "C’est son anniversaire, c’est pourquoi elle est de bonne humeur.",
+    "source": "0442d11b"
+  },
+  "a2-18-weil/quiz/4/translation": {
+    "text": "Parce qu’il pleut, nous restons à la maison.",
+    "source": "0deb012b"
+  },
+  "a2-18-weil/support/0/explanation": {
+    "text": "Le verbe [[ist]] est à la fin de la phrase avec [[weil]].",
+    "source": "09089246"
+  },
+  "a2-18-weil/support/0/translation": {
+    "text": "Nous sommes contents parce qu’il fait beau.",
+    "source": "f2c16f84"
+  },
+  "a2-18-weil/support/1/prompt": {
+    "text": "Où est le verbe conjugué dans une phrase avec [[weil]] ?",
+    "source": "2c1f0977"
+  },
+  "a2-18-weil/support/1/answer": {
+    "text": "à la fin de la phrase",
+    "source": "e6672595"
+  },
+  "a2-18-weil/support/1/distractors/0": {
+    "text": "juste après [[weil]]",
+    "source": "fada81e7"
+  },
+  "a2-18-weil/support/1/distractors/1": {
+    "text": "en deuxième position",
+    "source": "71c06ee0"
+  },
+  "a2-18-weil/support/2/explanation": {
+    "text": "Le verbe à particule s’écrit en un seul mot à la fin : [[abfährt]].",
+    "source": "d5dbc76f"
+  },
+  "a2-18-weil/support/2/translation": {
+    "text": "Il est tout excité parce que son train part dans un instant.",
+    "source": "4ff2a5d4"
+  },
+  "a2-18-weil/support/3/explanation": {
+    "text": "Le verbe de modalité conjugué est à la fin, après l’infinitif.",
+    "source": "35e3d4f9"
+  },
+  "a2-18-weil/support/3/prompt": {
+    "text": "Complète avec le verbe : [[Ich lerne Deutsch, weil ich in Wien arbeiten ___.]] (möchte)",
+    "source": "39b80bda"
+  },
+  "a2-18-weil/support/4/translation": {
+    "text": "Je suis stressé parce que je travaille beaucoup.",
+    "source": "fe2fdd2b"
+  },
+  "a2-18-weil/support/5/explanation": {
+    "text": "Après une phrase avec [[weil]] au début, le verbe principal vient en premier : [[…, esse ich]].",
+    "source": "5d9850f6"
+  },
+  "a2-18-weil/support/5/translation": {
+    "text": "Parce que j’ai faim, je mange du pain.",
+    "source": "80511f95"
+  },
+  "a2-18-weil/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-18-weil/support/7/explanation": {
+    "text": "Le verbe [[bin]] est en deuxième position : c’est donc [[denn]].",
+    "source": "3693d698"
+  },
+  "a2-18-weil/support/7/translation": {
+    "text": "Je bois du café car je suis fatigué.",
+    "source": "a6970659"
+  },
+  "a2-18-weil/support/8/prompt": {
+    "text": "Qu’est-ce qui vient juste après [[deshalb]] ?",
+    "source": "f190749b"
+  },
+  "a2-18-weil/support/8/answer": {
+    "text": "le verbe conjugué",
+    "source": "7ade669e"
+  },
+  "a2-18-weil/support/8/distractors/0": {
+    "text": "le sujet",
+    "source": "a07226d4"
+  },
+  "a2-18-weil/support/8/distractors/1": {
+    "text": "la fin de la phrase",
+    "source": "a2bd6ede"
+  },
+  "a2-18-weil/support/9/explanation": {
+    "text": "Une conséquence, suivie directement du verbe [[gehen]].",
+    "source": "916a9146"
+  },
+  "a2-18-weil/support/9/translation": {
+    "text": "Le bus ne vient pas, c’est pourquoi nous y allons à pied.",
+    "source": "6fb52037"
+  },
+  "a2-18-weil/support/10/explanation": {
+    "text": "Une conséquence, suivie du verbe : [[deshalb schlafe ich]].",
+    "source": "b9912da7"
+  },
+  "a2-18-weil/support/10/prompt": {
+    "text": "Complète : [[Ich habe viel Stress, ___ schlafe ich schlecht.]]",
+    "source": "8736a6e2"
+  },
+  "a2-18-weil/support/11/translation": {
+    "text": "Il est malade, c’est pourquoi il ne vient pas.",
+    "source": "1b2da91b"
+  },
+  "a2-18-weil/support/12/explanation": {
+    "text": "L’ordre normal ([[hat]] en deuxième position) : [[denn]].",
+    "source": "55baf355"
+  },
+  "a2-18-weil/support/12/translation": {
+    "text": "Elle est fière car son fils a gagné.",
+    "source": "47b279ee"
+  },
+  "a2-18-weil/support/13/explanation": {
+    "text": "Avec [[denn]], l’ordre des mots ne change pas.",
+    "source": "ac6ad588"
+  },
+  "a2-18-weil/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-18-weil/support/14/translation": {
+    "text": "Nous avons gagné, c’est pourquoi nous faisons la fête aujourd’hui.",
+    "source": "32523c5c"
+  },
+  "word/weil/meaning": {
+    "text": "parce que",
+    "source": "99195fa8"
+  },
+  "word/weil/exampleTranslation": {
+    "text": "Je suis fatigué parce que j’ai peu dormi.",
+    "source": "3bc2b739"
+  },
+  "word/die Stimmung/meaning": {
+    "text": "l’ambiance",
+    "source": "b2bdf81a"
+  },
+  "word/die Stimmung/exampleTranslation": {
+    "text": "À la fête, l’ambiance était super.",
+    "source": "4840a5de"
+  },
+  "word/das Gefühl/meaning": {
+    "text": "le sentiment",
+    "source": "54de9654"
+  },
+  "word/das Gefühl/exampleTranslation": {
+    "text": "J’ai un bon pressentiment.",
+    "source": "487d6f9e"
+  },
+  "word/nervös/meaning": {
+    "text": "nerveux",
+    "source": "a82625ff"
+  },
+  "word/nervös/exampleTranslation": {
+    "text": "Avant un examen, je suis toujours nerveux.",
+    "source": "89a48686"
+  },
+  "word/aufgeregt/meaning": {
+    "text": "excité, agité",
+    "source": "bb5d61c7"
+  },
+  "word/aufgeregt/exampleTranslation": {
+    "text": "Les enfants sont excités parce que demain, ce sont les vacances.",
+    "source": "00b08a44"
+  },
+  "word/enttäuscht/meaning": {
+    "text": "déçu",
+    "source": "117b1372"
+  },
+  "word/enttäuscht/exampleTranslation": {
+    "text": "Il est déçu parce qu’il n’a pas gagné.",
+    "source": "f7e9281e"
+  },
+  "word/stolz/meaning": {
+    "text": "fier",
+    "source": "1f36b9fb"
+  },
+  "word/stolz/exampleTranslation": {
+    "text": "Mes parents sont fiers de moi.",
+    "source": "78a617da"
+  },
+  "word/zufrieden/meaning": {
+    "text": "satisfait",
+    "source": "aa120fe3"
+  },
+  "word/zufrieden/exampleTranslation": {
+    "text": "Tu es satisfait de ton travail ?",
+    "source": "fec7497f"
+  },
+  "word/überrascht/meaning": {
+    "text": "surpris",
+    "source": "2a2af15c"
+  },
+  "word/überrascht/exampleTranslation": {
+    "text": "J’étais surpris parce que tout le monde était là.",
+    "source": "b66edae0"
+  },
+  "word/eifersüchtig/meaning": {
+    "text": "jaloux",
+    "source": "dbec28a6"
+  },
+  "word/eifersüchtig/exampleTranslation": {
+    "text": "Son frère est jaloux du bébé.",
+    "source": "ab50cabe"
+  },
+  "word/die Wut/meaning": {
+    "text": "la colère",
+    "source": "133d7209"
+  },
+  "word/die Wut/exampleTranslation": {
+    "text": "De colère, il a claqué la porte.",
+    "source": "c0fa0d31"
+  },
+  "word/die Trauer/meaning": {
+    "text": "le deuil, la tristesse",
+    "source": "2fb2925d"
+  },
+  "word/die Trauer/exampleTranslation": {
+    "text": "La tristesse après la mort de son grand-père est grande.",
+    "source": "d83a250a"
+  },
+  "word/die Enttäuschung/meaning": {
+    "text": "la déception",
+    "source": "328fb053"
+  },
+  "word/die Enttäuschung/exampleTranslation": {
+    "text": "Le résultat était une grande déception.",
+    "source": "6371bead"
+  },
+  "word/der Stress/meaning": {
+    "text": "le stress",
+    "source": "a967f9d7"
+  },
+  "word/der Stress/exampleTranslation": {
+    "text": "En ce moment, j’ai beaucoup de stress.",
+    "source": "9a985da3"
+  },
+  "word/gestresst/meaning": {
+    "text": "stressé",
+    "source": "8dcb80b2"
+  },
+  "word/gestresst/exampleTranslation": {
+    "text": "Elle est stressée parce qu’elle travaille trop.",
+    "source": "e2d9b71a"
+  },
+  "word/verliebt/meaning": {
+    "text": "amoureux",
+    "source": "e24a889b"
+  },
+  "word/verliebt/exampleTranslation": {
+    "text": "Mon frère est amoureux.",
+    "source": "f839abb1"
+  },
+  "word/froh/meaning": {
+    "text": "content, heureux",
+    "source": "bf7f3a3b"
+  },
+  "word/froh/exampleTranslation": {
+    "text": "Je suis content que tu sois venu.",
+    "source": "70b9538f"
+  },
+  "word/sauer/meaning": {
+    "text": "fâché ; acide",
+    "source": "5858dbe8"
+  },
+  "word/sauer/exampleTranslation": {
+    "text": "Elle est fâchée parce que je suis arrivé en retard.",
+    "source": "0d62425f"
+  },
+  "word/lächeln/meaning": {
+    "text": "sourire",
+    "source": "65235e53"
+  },
+  "word/lächeln/exampleTranslation": {
+    "text": "Le bébé sourit tout le temps.",
+    "source": "6edba414"
+  },
+  "word/schreien/meaning": {
+    "text": "crier",
+    "source": "66bd9ecc"
+  },
+  "word/schreien/exampleTranslation": {
+    "text": "Ne crie pas si fort, s’il te plaît !",
+    "source": "a2193f24"
+  },
+  "word/der Grund/meaning": {
+    "text": "la raison",
+    "source": "816ea2bc"
+  },
+  "word/der Grund/exampleTranslation": {
+    "text": "Pour quelle raison es-tu si triste ?",
+    "source": "acf96974"
+  },
+  "word/deshalb/meaning": {
+    "text": "c’est pourquoi",
+    "source": "a23625c5"
+  },
+  "word/deshalb/exampleTranslation": {
+    "text": "Je suis malade, c’est pourquoi je reste à la maison.",
+    "source": "a129044e"
+  },
+  "word/die Laune/meaning": {
+    "text": "l’humeur",
+    "source": "efef9968"
+  },
+  "word/die Laune/exampleTranslation": {
+    "text": "Aujourd’hui, je suis de bonne humeur.",
+    "source": "7604412f"
   }
 }

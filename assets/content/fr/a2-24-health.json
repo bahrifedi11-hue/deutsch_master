@@ -2,5 +2,437 @@
   "a2-24-health/title": {
     "text": "La santé : donner un conseil avec sollte",
     "source": "712b0b8b"
+  },
+  "a2-24-health/sections/0/title": {
+    "text": "Donner un conseil",
+    "source": "ae2b2916"
+  },
+  "a2-24-health/sections/0/body": {
+    "text": "On donne un conseil avec [[sollte]] (Konjunktiv II de [[sollen]]), et l’infinitif est à la fin :\n[[Du solltest mehr schlafen.]] (tu devrais dormir plus)\n[[Sie sollten weniger Zucker essen.]]",
+    "source": "e3b0bc7d"
+  },
+  "a2-24-health/sections/1/title": {
+    "text": "La conjugaison",
+    "source": "7f62d222"
+  },
+  "a2-24-health/sections/1/body": {
+    "text": "Comme le prétérit de [[sollen]] :",
+    "source": "5a7f356c"
+  },
+  "a2-24-health/sections/1/phrases/0/translation": {
+    "text": "je devrais · tu devrais",
+    "source": "41d36eca"
+  },
+  "a2-24-health/sections/1/phrases/1/translation": {
+    "text": "il / elle devrait",
+    "source": "2441075b"
+  },
+  "a2-24-health/sections/1/phrases/2/translation": {
+    "text": "nous devrions · vous devriez",
+    "source": "a681d2c4"
+  },
+  "a2-24-health/sections/1/phrases/3/translation": {
+    "text": "ils / elles devraient, vous devriez (politesse)",
+    "source": "37fbd44f"
+  },
+  "a2-24-health/sections/2/title": {
+    "text": "La négation",
+    "source": "4a8c1c0f"
+  },
+  "a2-24-health/sections/2/body": {
+    "text": "Avec [[nicht]] ou [[kein]] :\n[[Du solltest nicht so viel rauchen.]]\n[[Sie sollten keinen Alkohol trinken.]]",
+    "source": "731587f5"
+  },
+  "a2-24-health/examples/0/translation": {
+    "text": "Tu devrais manger plus de fruits et de légumes.",
+    "source": "d352991f"
+  },
+  "a2-24-health/examples/1/translation": {
+    "text": "Vous devriez vous promener tous les jours.",
+    "source": "252a6555"
+  },
+  "a2-24-health/examples/2/translation": {
+    "text": "Vous ne devriez pas vous coucher si tard.",
+    "source": "625f23bc"
+  },
+  "a2-24-health/examples/3/translation": {
+    "text": "Que devrais-je faire quand je n’arrive pas à dormir ?",
+    "source": "eaba7ec5"
+  },
+  "a2-24-health/examples/4/translation": {
+    "text": "On devrait éviter la nourriture grasse.",
+    "source": "2d4b8e67"
+  },
+  "a2-24-health/exercises/0/explanation": {
+    "text": "Avec [[du]] : [[solltest]].",
+    "source": "dc352ce7"
+  },
+  "a2-24-health/exercises/0/translation": {
+    "text": "Tu devrais boire plus d’eau.",
+    "source": "af4984aa"
+  },
+  "a2-24-health/exercises/1/explanation": {
+    "text": "[[sollten]] est en deuxième position, et l’infinitif [[essen]] à la fin.",
+    "source": "c9d930a5"
+  },
+  "a2-24-health/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-24-health/exercises/2/explanation": {
+    "text": "La négation d’un nom sans article : [[keine Zigaretten]].",
+    "source": "6c655624"
+  },
+  "a2-24-health/exercises/2/translation": {
+    "text": "Il ne devrait plus fumer de cigarettes.",
+    "source": "cbe81c72"
+  },
+  "a2-24-health/exercises/3/explanation": {
+    "text": "Avec [[ihr]] : [[solltet]].",
+    "source": "e51ebb54"
+  },
+  "a2-24-health/exercises/3/translation": {
+    "text": "Vous devriez faire plus de sport.",
+    "source": "97fad80e"
+  },
+  "a2-24-health/exercises/4/explanation": {
+    "text": "Avec [[ich]] : [[sollte]], sans terminaison.",
+    "source": "201faa7d"
+  },
+  "a2-24-health/exercises/4/prompt": {
+    "text": "Complète : [[Ich ___ mich gesünder ernähren.]]",
+    "source": "42e0665b"
+  },
+  "a2-24-health/quiz/0/translation": {
+    "text": "Nous devrions aller plus souvent à pied.",
+    "source": "97ea0bf9"
+  },
+  "a2-24-health/quiz/1/translation": {
+    "text": "Tu devrais aller au lit plus tôt.",
+    "source": "bc25f162"
+  },
+  "a2-24-health/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-24-health/quiz/3/translation": {
+    "text": "On ne devrait pas manger autant de viande.",
+    "source": "25e04696"
+  },
+  "a2-24-health/quiz/4/translation": {
+    "text": "Vous ne devriez pas boire d’alcool.",
+    "source": "0bb42e19"
+  },
+  "a2-24-health/support/0/explanation": {
+    "text": "[[ich sollte]], sans terminaison.",
+    "source": "b03d0458"
+  },
+  "a2-24-health/support/0/translation": {
+    "text": "Je devrais maigrir.",
+    "source": "d6b90cf4"
+  },
+  "a2-24-health/support/1/prompt": {
+    "text": "Quelle est la forme de [[sollte]] avec [[ihr]] ?",
+    "source": "d4133c0d"
+  },
+  "a2-24-health/support/2/explanation": {
+    "text": "Avec [[sie]] (elle) : [[sollte]].",
+    "source": "59b6e786"
+  },
+  "a2-24-health/support/2/translation": {
+    "text": "Ma mère devrait boire moins de café.",
+    "source": "7a783f12"
+  },
+  "a2-24-health/support/3/prompt": {
+    "text": "Complète : [[Du ___ mehr Obst essen.]]",
+    "source": "9b2f47a1"
+  },
+  "a2-24-health/support/4/translation": {
+    "text": "Nous devrions manger plus sainement.",
+    "source": "e082f4a6"
+  },
+  "a2-24-health/support/5/explanation": {
+    "text": "[[Sie]], la forme de politesse : [[sollten]].",
+    "source": "355ccd33"
+  },
+  "a2-24-health/support/5/translation": {
+    "text": "Monsieur Weber, vous devriez mesurer votre tension.",
+    "source": "44fe5520"
+  },
+  "a2-24-health/support/6/explanation": {
+    "text": "[[Du solltest …]] est un conseil gentil.",
+    "source": "5b1e58fb"
+  },
+  "a2-24-health/support/6/prompt": {
+    "text": "Pourquoi utilise-t-on [[sollte]] et non [[soll]] pour un conseil ?",
+    "source": "1a9dc856"
+  },
+  "a2-24-health/support/6/answer": {
+    "text": "parce que c’est plus poli : « il vaudrait mieux… »",
+    "source": "51f2894b"
+  },
+  "a2-24-health/support/6/distractors/0": {
+    "text": "parce que c’est seulement pour le passé",
+    "source": "54343a67"
+  },
+  "a2-24-health/support/6/distractors/1": {
+    "text": "parce que c’est un ordre strict",
+    "source": "bd1a2aaa"
+  },
+  "a2-24-health/support/7/explanation": {
+    "text": "L’infinitif est à la fin de la phrase.",
+    "source": "a0a0a5b4"
+  },
+  "a2-24-health/support/7/translation": {
+    "text": "Tu devrais manger plus de légumes.",
+    "source": "0611cab0"
+  },
+  "a2-24-health/support/8/prompt": {
+    "text": "Où se place l’infinitif avec [[sollte]] ?",
+    "source": "8886ebad"
+  },
+  "a2-24-health/support/8/answer": {
+    "text": "à la fin de la phrase",
+    "source": "e6672595"
+  },
+  "a2-24-health/support/8/distractors/0": {
+    "text": "juste après [[sollte]]",
+    "source": "dbdbfe73"
+  },
+  "a2-24-health/support/8/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "a2-24-health/support/9/explanation": {
+    "text": "Devant [[so viel]], on utilise [[nicht]].",
+    "source": "357c54a5"
+  },
+  "a2-24-health/support/9/translation": {
+    "text": "Tu ne devrais pas manger autant de fast-food.",
+    "source": "21268458"
+  },
+  "a2-24-health/support/10/explanation": {
+    "text": "La négation d’un nom sans article : [[keine Zigaretten]].",
+    "source": "add48b7c"
+  },
+  "a2-24-health/support/10/prompt": {
+    "text": "Complète : [[Sie sollten ___ Zigaretten rauchen.]] (négation)",
+    "source": "b63bacaa"
+  },
+  "a2-24-health/support/11/explanation": {
+    "text": "[[nicht]] devant [[so viel]], et l’infinitif à la fin.",
+    "source": "88b96be3"
+  },
+  "a2-24-health/support/11/translation": {
+    "text": "Tu ne devrais pas manger autant le soir.",
+    "source": "a3f79a89"
+  },
+  "a2-24-health/support/12/explanation": {
+    "text": "L’infinitif [[schlafen]] est à la fin.",
+    "source": "8ac6381e"
+  },
+  "a2-24-health/support/12/translation": {
+    "text": "Si tu es fatigué, tu devrais te coucher plus tôt.",
+    "source": "b6759351"
+  },
+  "a2-24-health/support/13/explanation": {
+    "text": "[[keine Süßigkeiten]], et l’infinitif à la fin.",
+    "source": "02fc288f"
+  },
+  "a2-24-health/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-24-health/support/14/explanation": {
+    "text": "L’infinitif est à la fin.",
+    "source": "04e2272c"
+  },
+  "a2-24-health/support/14/translation": {
+    "text": "On devrait dormir huit heures chaque jour.",
+    "source": "948caf0e"
+  },
+  "word/die Gesundheit/meaning": {
+    "text": "la santé",
+    "source": "8e09e68c"
+  },
+  "word/die Gesundheit/exampleTranslation": {
+    "text": "Le sport est bon pour la santé.",
+    "source": "e40a5dc7"
+  },
+  "word/die Ernährung/meaning": {
+    "text": "l’alimentation",
+    "source": "6100ae65"
+  },
+  "word/die Ernährung/exampleTranslation": {
+    "text": "Une alimentation saine est importante.",
+    "source": "ee046208"
+  },
+  "word/sich ernähren/meaning": {
+    "text": "se nourrir",
+    "source": "d9c1a376"
+  },
+  "word/sich ernähren/exampleTranslation": {
+    "text": "Tu devrais te nourrir plus sainement.",
+    "source": "5152f735"
+  },
+  "word/das Vitamin/meaning": {
+    "text": "la vitamine",
+    "source": "182797cd"
+  },
+  "word/das Vitamin/exampleTranslation": {
+    "text": "Les oranges ont beaucoup de vitamine C.",
+    "source": "53a9fc6e"
+  },
+  "word/das Gewicht/meaning": {
+    "text": "le poids",
+    "source": "1122c16d"
+  },
+  "word/das Gewicht/exampleTranslation": {
+    "text": "Mon poids est trop élevé.",
+    "source": "9586d8f8"
+  },
+  "word/abnehmen/meaning": {
+    "text": "maigrir, perdre du poids",
+    "source": "3add1776"
+  },
+  "word/abnehmen/exampleTranslation": {
+    "text": "Je voudrais perdre cinq kilos.",
+    "source": "6aa6ae60"
+  },
+  "word/zunehmen/meaning": {
+    "text": "grossir, prendre du poids",
+    "source": "f10c2462"
+  },
+  "word/zunehmen/exampleTranslation": {
+    "text": "Pendant les vacances, j’ai pris deux kilos.",
+    "source": "7e551fa6"
+  },
+  "word/die Diät/meaning": {
+    "text": "le régime",
+    "source": "2dfd9639"
+  },
+  "word/die Diät/exampleTranslation": {
+    "text": "Je fais un régime depuis un mois.",
+    "source": "7fe5ed76"
+  },
+  "word/der Schlaf/meaning": {
+    "text": "le sommeil",
+    "source": "62dedead"
+  },
+  "word/der Schlaf/exampleTranslation": {
+    "text": "Il est très important de dormir assez.",
+    "source": "ab8dd397"
+  },
+  "word/der Alkohol/meaning": {
+    "text": "l’alcool",
+    "source": "7e54d2a2"
+  },
+  "word/der Alkohol/exampleTranslation": {
+    "text": "Vous ne devriez pas boire d’alcool.",
+    "source": "0bb42e19"
+  },
+  "word/die Zigarette/meaning": {
+    "text": "la cigarette",
+    "source": "d418c09a"
+  },
+  "word/die Zigarette/exampleTranslation": {
+    "text": "Il fume dix cigarettes par jour.",
+    "source": "ac5aed68"
+  },
+  "word/vermeiden/meaning": {
+    "text": "éviter",
+    "source": "2aeb0681"
+  },
+  "word/vermeiden/exampleTranslation": {
+    "text": "Tu devrais éviter le stress.",
+    "source": "02a609a6"
+  },
+  "word/ungesund/meaning": {
+    "text": "mauvais pour la santé",
+    "source": "3dfb3614"
+  },
+  "word/ungesund/exampleTranslation": {
+    "text": "Le fast-food est mauvais pour la santé.",
+    "source": "d2702a5e"
+  },
+  "word/der Ratschlag/meaning": {
+    "text": "le conseil",
+    "source": "bd95eb8e"
+  },
+  "word/der Ratschlag/exampleTranslation": {
+    "text": "Merci pour ton conseil !",
+    "source": "70cbcb38"
+  },
+  "word/der Tipp/meaning": {
+    "text": "l’astuce, le conseil pratique",
+    "source": "7bac8173"
+  },
+  "word/der Tipp/exampleTranslation": {
+    "text": "Tu as une astuce pour moi ?",
+    "source": "e8ab2339"
+  },
+  "word/die Kalorie/meaning": {
+    "text": "la calorie",
+    "source": "ffda09ab"
+  },
+  "word/die Kalorie/exampleTranslation": {
+    "text": "Le chocolat a beaucoup de calories.",
+    "source": "e3a20de5"
+  },
+  "word/fettig/meaning": {
+    "text": "gras",
+    "source": "9b7b97af"
+  },
+  "word/fettig/exampleTranslation": {
+    "text": "Le repas était trop gras pour moi.",
+    "source": "676f0503"
+  },
+  "word/der Blutdruck/meaning": {
+    "text": "la tension (artérielle)",
+    "source": "0aae96b7"
+  },
+  "word/der Blutdruck/exampleTranslation": {
+    "text": "Le médecin mesure ma tension.",
+    "source": "5c49a1ea"
+  },
+  "word/das Blut/meaning": {
+    "text": "le sang",
+    "source": "356c6ae2"
+  },
+  "word/das Blut/exampleTranslation": {
+    "text": "Demain, je dois faire une prise de sang.",
+    "source": "1552e5b0"
+  },
+  "word/die Krankheit/meaning": {
+    "text": "la maladie",
+    "source": "e116712a"
+  },
+  "word/die Krankheit/exampleTranslation": {
+    "text": "Cette maladie n’est pas dangereuse.",
+    "source": "94e0f0da"
+  },
+  "word/das Übergewicht/meaning": {
+    "text": "le surpoids",
+    "source": "e6bba3b7"
+  },
+  "word/das Übergewicht/exampleTranslation": {
+    "text": "Beaucoup d’enfants sont en surpoids.",
+    "source": "ec3281c0"
+  },
+  "word/die Fitness/meaning": {
+    "text": "la forme physique",
+    "source": "9f233674"
+  },
+  "word/die Fitness/exampleTranslation": {
+    "text": "Pour garder la forme, je me promène tous les jours.",
+    "source": "99daac97"
+  },
+  "word/das Vollkornbrot/meaning": {
+    "text": "le pain complet",
+    "source": "9a002f06"
+  },
+  "word/das Vollkornbrot/exampleTranslation": {
+    "text": "Au petit-déjeuner, je mange du pain complet.",
+    "source": "2753c19b"
   }
 }

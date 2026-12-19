@@ -2,5 +2,417 @@
   "a2-22-reflexive-verbs/title": {
     "text": "Les verbes réfléchis",
     "source": "b6e61357"
+  },
+  "a2-22-reflexive-verbs/sections/0/title": {
+    "text": "Le pronom réfléchi",
+    "source": "f7b59948"
+  },
+  "a2-22-reflexive-verbs/sections/0/body": {
+    "text": "Le verbe réfléchi renvoie au sujet, comme « se laver » en français : [[Ich wasche mich.]] (je me lave). Le pronom change avec le sujet :",
+    "source": "b37f7675"
+  },
+  "a2-22-reflexive-verbs/sections/1/title": {
+    "text": "Avec un autre complément : le datif",
+    "source": "18b5144e"
+  },
+  "a2-22-reflexive-verbs/sections/1/body": {
+    "text": "S’il y a un autre complément dans la phrase (les mains, les cheveux…), le pronom est au datif. Cela change seulement pour [[ich]] et [[du]] :\n[[Ich wasche mir die Hände.]] · [[Du kämmst dir die Haare.]]\nLes autres ne changent pas : [[Er putzt sich die Zähne.]]",
+    "source": "6567bb0d"
+  },
+  "a2-22-reflexive-verbs/sections/2/title": {
+    "text": "La place du pronom",
+    "source": "d778778b"
+  },
+  "a2-22-reflexive-verbs/sections/2/body": {
+    "text": "Le pronom réfléchi vient après le verbe conjugué, et après le sujet dans une question :\n[[Ich ziehe mich an.]] · [[Ziehst du dich an?]]\nDans une subordonnée : [[…, weil ich mich beeilen muss.]]",
+    "source": "9b941d43"
+  },
+  "a2-22-reflexive-verbs/examples/0/translation": {
+    "text": "Je me lève et je me douche.",
+    "source": "0fc8e351"
+  },
+  "a2-22-reflexive-verbs/examples/1/translation": {
+    "text": "Les enfants se brossent les dents.",
+    "source": "f0dbbdb2"
+  },
+  "a2-22-reflexive-verbs/examples/2/translation": {
+    "text": "Nous devons nous dépêcher.",
+    "source": "3f377cfc"
+  },
+  "a2-22-reflexive-verbs/examples/3/translation": {
+    "text": "Je me sèche les cheveux.",
+    "source": "50a6e4fb"
+  },
+  "a2-22-reflexive-verbs/examples/4/translation": {
+    "text": "Comment vous sentez-vous aujourd’hui ?",
+    "source": "5fc68fe3"
+  },
+  "a2-22-reflexive-verbs/exercises/0/explanation": {
+    "text": "Avec [[ich]], le pronom réfléchi est [[mich]].",
+    "source": "0ad0892e"
+  },
+  "a2-22-reflexive-verbs/exercises/0/translation": {
+    "text": "Je me lave tous les matins.",
+    "source": "428737ca"
+  },
+  "a2-22-reflexive-verbs/exercises/1/explanation": {
+    "text": "Avec [[er]], le pronom réfléchi est [[sich]].",
+    "source": "72e118ab"
+  },
+  "a2-22-reflexive-verbs/exercises/1/prompt": {
+    "text": "Complète : [[Er rasiert ___.]]",
+    "source": "04fd4f3b"
+  },
+  "a2-22-reflexive-verbs/exercises/2/explanation": {
+    "text": "Il y a un autre complément ([[die Zähne]]), donc le datif : [[mir]].",
+    "source": "4f4d2cae"
+  },
+  "a2-22-reflexive-verbs/exercises/2/translation": {
+    "text": "Je me brosse les dents.",
+    "source": "b0300e11"
+  },
+  "a2-22-reflexive-verbs/exercises/3/explanation": {
+    "text": "Avec [[wir]] : [[uns]], et l’infinitif à la fin.",
+    "source": "d436a984"
+  },
+  "a2-22-reflexive-verbs/exercises/3/translation": {
+    "text": "Nous devons nous dépêcher.",
+    "source": "3f377cfc"
+  },
+  "a2-22-reflexive-verbs/exercises/4/explanation": {
+    "text": "Avec [[ihr]] : [[euch]].",
+    "source": "4a9c1750"
+  },
+  "a2-22-reflexive-verbs/exercises/4/prompt": {
+    "text": "Complète : [[Ruht ihr ___ am Wochenende aus?]]",
+    "source": "f201d326"
+  },
+  "a2-22-reflexive-verbs/quiz/0/translation": {
+    "text": "Tu t’habilles trop lentement.",
+    "source": "b18e068e"
+  },
+  "a2-22-reflexive-verbs/quiz/1/translation": {
+    "text": "Comment vous sentez-vous ?",
+    "source": "83d2b2b3"
+  },
+  "a2-22-reflexive-verbs/quiz/2/translation": {
+    "text": "Tu te peignes ?",
+    "source": "058acb8c"
+  },
+  "a2-22-reflexive-verbs/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-22-reflexive-verbs/quiz/4/translation": {
+    "text": "Les enfants s’habillent vite.",
+    "source": "639c5131"
+  },
+  "a2-22-reflexive-verbs/support/0/explanation": {
+    "text": "Avec [[sie]] (elle) : [[sich]].",
+    "source": "21f8dafc"
+  },
+  "a2-22-reflexive-verbs/support/0/translation": {
+    "text": "Elle se maquille dans la salle de bains.",
+    "source": "7d1c72b2"
+  },
+  "a2-22-reflexive-verbs/support/1/prompt": {
+    "text": "Quel est le pronom réfléchi avec [[wir]] ?",
+    "source": "bd6d0d31"
+  },
+  "a2-22-reflexive-verbs/support/2/explanation": {
+    "text": "L’impératif avec [[du]] : [[Beeil dich!]]",
+    "source": "c045d3d8"
+  },
+  "a2-22-reflexive-verbs/support/2/translation": {
+    "text": "Dépêche-toi, le train part tout de suite !",
+    "source": "f62e628a"
+  },
+  "a2-22-reflexive-verbs/support/3/explanation": {
+    "text": "Avec [[ich]], sans autre complément : [[mich]].",
+    "source": "cc95ce41"
+  },
+  "a2-22-reflexive-verbs/support/3/prompt": {
+    "text": "Complète : [[Ich fühle ___ heute nicht gut.]]",
+    "source": "10d96eb5"
+  },
+  "a2-22-reflexive-verbs/support/4/explanation": {
+    "text": "[[uns]] après le sujet, et [[aus]] à la fin.",
+    "source": "ae73577a"
+  },
+  "a2-22-reflexive-verbs/support/4/translation": {
+    "text": "Dimanche, nous nous reposons.",
+    "source": "98e277a7"
+  },
+  "a2-22-reflexive-verbs/support/5/explanation": {
+    "text": "Avec [[ihr]] : [[euch]].",
+    "source": "4a9c1750"
+  },
+  "a2-22-reflexive-verbs/support/5/translation": {
+    "text": "Vous vous douchez le matin ou le soir ?",
+    "source": "ddde9685"
+  },
+  "a2-22-reflexive-verbs/support/6/prompt": {
+    "text": "Complète : [[Ich muss ___ beeilen, weil ich spät bin.]]",
+    "source": "b42905d2"
+  },
+  "a2-22-reflexive-verbs/support/7/explanation": {
+    "text": "Il y a un autre complément ([[die Hände]]) : [[dir]].",
+    "source": "922e9adb"
+  },
+  "a2-22-reflexive-verbs/support/7/translation": {
+    "text": "Lave-toi les mains, s’il te plaît !",
+    "source": "9739240c"
+  },
+  "a2-22-reflexive-verbs/support/8/explanation": {
+    "text": "[[Ich wasche mich.]] mais [[Ich wasche mir die Haare.]]",
+    "source": "ab499157"
+  },
+  "a2-22-reflexive-verbs/support/8/prompt": {
+    "text": "Quand dit-on [[mir]] et non [[mich]] ?",
+    "source": "47a29da1"
+  },
+  "a2-22-reflexive-verbs/support/8/answer": {
+    "text": "quand il y a un autre complément dans la phrase",
+    "source": "96c4fd85"
+  },
+  "a2-22-reflexive-verbs/support/8/distractors/0": {
+    "text": "dans une question",
+    "source": "f620bed5"
+  },
+  "a2-22-reflexive-verbs/support/8/distractors/1": {
+    "text": "au passé",
+    "source": "437165ba"
+  },
+  "a2-22-reflexive-verbs/support/9/explanation": {
+    "text": "[[die Haare]] est un complément, donc [[mir]].",
+    "source": "c00a81ff"
+  },
+  "a2-22-reflexive-verbs/support/9/translation": {
+    "text": "Je me sèche les cheveux.",
+    "source": "b98653fd"
+  },
+  "a2-22-reflexive-verbs/support/10/explanation": {
+    "text": "[[du]] avec un autre complément : [[dir]].",
+    "source": "3dc64cc0"
+  },
+  "a2-22-reflexive-verbs/support/10/prompt": {
+    "text": "Complète : [[Putzt du ___ die Zähne?]]",
+    "source": "69394605"
+  },
+  "a2-22-reflexive-verbs/support/11/explanation": {
+    "text": "Avec [[er]], on garde [[sich]], même au datif.",
+    "source": "c048a42c"
+  },
+  "a2-22-reflexive-verbs/support/11/translation": {
+    "text": "Il se brosse les dents.",
+    "source": "ea974c8a"
+  },
+  "a2-22-reflexive-verbs/support/12/explanation": {
+    "text": "[[eine warme Jacke]] est un complément, donc [[mir]].",
+    "source": "fa1a2ff1"
+  },
+  "a2-22-reflexive-verbs/support/12/translation": {
+    "text": "Je mets une veste chaude.",
+    "source": "8d331f21"
+  },
+  "a2-22-reflexive-verbs/support/13/explanation": {
+    "text": "Avec un autre complément : [[dir]].",
+    "source": "18e4aa9f"
+  },
+  "a2-22-reflexive-verbs/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-22-reflexive-verbs/support/14/explanation": {
+    "text": "[[uns]] va avec [[wir]], à l’accusatif et au datif.",
+    "source": "ac16dac2"
+  },
+  "a2-22-reflexive-verbs/support/14/translation": {
+    "text": "Nous nous lavons les mains avant le repas.",
+    "source": "6577895e"
+  },
+  "word/sich waschen/meaning": {
+    "text": "se laver",
+    "source": "fc9df142"
+  },
+  "word/sich waschen/exampleTranslation": {
+    "text": "Je me lave à l’eau froide.",
+    "source": "6bb43b07"
+  },
+  "word/sich duschen/meaning": {
+    "text": "se doucher",
+    "source": "ee721c60"
+  },
+  "word/sich duschen/exampleTranslation": {
+    "text": "Il se douche tous les matins.",
+    "source": "b9d6d868"
+  },
+  "word/sich anziehen/meaning": {
+    "text": "s’habiller",
+    "source": "1287bdd8"
+  },
+  "word/sich anziehen/exampleTranslation": {
+    "text": "Les enfants s’habillent vite.",
+    "source": "639c5131"
+  },
+  "word/sich ausziehen/meaning": {
+    "text": "se déshabiller",
+    "source": "c7b0d155"
+  },
+  "word/sich ausziehen/exampleTranslation": {
+    "text": "Le soir, je me déshabille et je vais au lit.",
+    "source": "65466b9a"
+  },
+  "word/sich kämmen/meaning": {
+    "text": "se peigner",
+    "source": "8509219d"
+  },
+  "word/sich kämmen/exampleTranslation": {
+    "text": "Peigne-toi les cheveux, s’il te plaît !",
+    "source": "c112ab75"
+  },
+  "word/sich rasieren/meaning": {
+    "text": "se raser",
+    "source": "6a9a407a"
+  },
+  "word/sich rasieren/exampleTranslation": {
+    "text": "Mon père se rase tous les jours.",
+    "source": "b70fa1d4"
+  },
+  "word/sich schminken/meaning": {
+    "text": "se maquiller",
+    "source": "fabfd527"
+  },
+  "word/sich schminken/exampleTranslation": {
+    "text": "Elle se maquille devant le miroir.",
+    "source": "c8c747ff"
+  },
+  "word/sich beeilen/meaning": {
+    "text": "se dépêcher",
+    "source": "b251256b"
+  },
+  "word/sich beeilen/exampleTranslation": {
+    "text": "Dépêche-toi, le bus arrive tout de suite !",
+    "source": "ecc01101"
+  },
+  "word/sich ausruhen/meaning": {
+    "text": "se reposer",
+    "source": "ef46050a"
+  },
+  "word/sich ausruhen/exampleTranslation": {
+    "text": "Le week-end, je me repose.",
+    "source": "afcc3db1"
+  },
+  "word/sich fühlen/meaning": {
+    "text": "se sentir",
+    "source": "32735296"
+  },
+  "word/sich fühlen/exampleTranslation": {
+    "text": "Comment te sens-tu aujourd’hui ?",
+    "source": "5fc68fe3"
+  },
+  "word/die Zahnbürste/meaning": {
+    "text": "la brosse à dents",
+    "source": "64951603"
+  },
+  "word/die Zahnbürste/exampleTranslation": {
+    "text": "J’ai besoin d’une nouvelle brosse à dents.",
+    "source": "8d526d76"
+  },
+  "word/die Zahnpasta/meaning": {
+    "text": "le dentifrice",
+    "source": "5bcc9af7"
+  },
+  "word/die Zahnpasta/exampleTranslation": {
+    "text": "Le tube de dentifrice est presque vide.",
+    "source": "a0db47ed"
+  },
+  "word/die Seife/meaning": {
+    "text": "le savon",
+    "source": "ae541299"
+  },
+  "word/die Seife/exampleTranslation": {
+    "text": "Lave-toi les mains avec du savon.",
+    "source": "cb9892a1"
+  },
+  "word/das Shampoo/meaning": {
+    "text": "le shampoing",
+    "source": "71188287"
+  },
+  "word/das Shampoo/exampleTranslation": {
+    "text": "Ce shampoing sent bon.",
+    "source": "8e306a74"
+  },
+  "word/das Handtuch/meaning": {
+    "text": "la serviette (de toilette)",
+    "source": "2de4f25d"
+  },
+  "word/das Handtuch/exampleTranslation": {
+    "text": "La serviette est accrochée à côté de la douche.",
+    "source": "fd829122"
+  },
+  "word/der Kamm/meaning": {
+    "text": "le peigne",
+    "source": "6f07ec86"
+  },
+  "word/der Kamm/exampleTranslation": {
+    "text": "Tu as vu mon peigne ?",
+    "source": "aa0f31cc"
+  },
+  "word/der Föhn/meaning": {
+    "text": "le sèche-cheveux",
+    "source": "784bc1d7"
+  },
+  "word/der Föhn/exampleTranslation": {
+    "text": "Le sèche-cheveux est dans la salle de bains.",
+    "source": "0d1deca2"
+  },
+  "word/die Creme/meaning": {
+    "text": "la crème",
+    "source": "9997dd37"
+  },
+  "word/die Creme/exampleTranslation": {
+    "text": "En hiver, j’ai besoin d’une bonne crème.",
+    "source": "100df131"
+  },
+  "word/der Rasierer/meaning": {
+    "text": "le rasoir",
+    "source": "5fbb5204"
+  },
+  "word/der Rasierer/exampleTranslation": {
+    "text": "Mon rasoir est cassé.",
+    "source": "cdf190d1"
+  },
+  "word/das Waschbecken/meaning": {
+    "text": "le lavabo",
+    "source": "9717c35a"
+  },
+  "word/das Waschbecken/exampleTranslation": {
+    "text": "Le savon est sur le lavabo.",
+    "source": "7ae71274"
+  },
+  "word/die Dusche/meaning": {
+    "text": "la douche",
+    "source": "4d9bd40a"
+  },
+  "word/die Dusche/exampleTranslation": {
+    "text": "La douche est libre en ce moment.",
+    "source": "67806cad"
+  },
+  "word/die Badewanne/meaning": {
+    "text": "la baignoire",
+    "source": "8fef970f"
+  },
+  "word/die Badewanne/exampleTranslation": {
+    "text": "Les enfants jouent dans la baignoire.",
+    "source": "be7f2cff"
+  },
+  "word/sich/meaning": {
+    "text": "se (pronom réfléchi)",
+    "source": "9c6f9eaf"
+  },
+  "word/sich/exampleTranslation": {
+    "text": "Il se lave les mains.",
+    "source": "689dbb11"
   }
 }

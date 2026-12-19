@@ -187,6 +187,14 @@ void main() {
       'a2-14-superlative',
       'a2-15-adjective-definite',
       'a2-16-adjective-indefinite',
+      'a2-17-adjective-no-article',
+      'a2-18-weil',
+      'a2-19-dass',
+      'a2-20-wenn',
+      'a2-21-indirect-questions',
+      'a2-22-reflexive-verbs',
+      'a2-23-reflexive-prepositions',
+      'a2-24-health',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

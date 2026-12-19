@@ -2,5 +2,405 @@
   "a2-21-indirect-questions/title": {
     "text": "Les questions indirectes",
     "source": "e5018edc"
+  },
+  "a2-21-indirect-questions/sections/0/title": {
+    "text": "Une question avec un mot interrogatif",
+    "source": "b4f45a65"
+  },
+  "a2-21-indirect-questions/sections/0/body": {
+    "text": "On commence par une expression comme [[Können Sie mir sagen, …]] ou [[Wissen Sie, …]], puis vient le mot interrogatif, et le verbe va à la fin :\n[[Wann beginnt der Kurs?]] → [[Können Sie mir sagen, wann der Kurs beginnt?]]",
+    "source": "19a5d34b"
+  },
+  "a2-21-indirect-questions/sections/1/title": {
+    "text": "Question oui / non : ob",
+    "source": "dee7ad5c"
+  },
+  "a2-21-indirect-questions/sections/1/body": {
+    "text": "S’il n’y a pas de mot interrogatif dans la question, on utilise [[ob]] (si) :",
+    "source": "bcd74493"
+  },
+  "a2-21-indirect-questions/sections/1/phrases/0/translation": {
+    "text": "Le bureau est ouvert aujourd’hui ?",
+    "source": "bab5340d"
+  },
+  "a2-21-indirect-questions/sections/1/phrases/1/translation": {
+    "text": "Je ne sais pas si le bureau est ouvert aujourd’hui.",
+    "source": "96c0738f"
+  },
+  "a2-21-indirect-questions/sections/1/phrases/2/translation": {
+    "text": "Savez-vous si le train est à l’heure ?",
+    "source": "7aef3ac5"
+  },
+  "a2-21-indirect-questions/sections/2/title": {
+    "text": "Une façon polie de demander",
+    "source": "9f99aa7f"
+  },
+  "a2-21-indirect-questions/sections/2/body": {
+    "text": "La question indirecte est plus polie. On l’utilise beaucoup au téléphone et dans les bureaux :\n[[Wo ist die Toilette?]] → [[Entschuldigung, wissen Sie, wo die Toilette ist?]]",
+    "source": "83f333e6"
+  },
+  "a2-21-indirect-questions/examples/0/translation": {
+    "text": "Pouvez-vous me dire combien coûte le billet ?",
+    "source": "93b3ec02"
+  },
+  "a2-21-indirect-questions/examples/1/translation": {
+    "text": "Je voudrais savoir qui s’occupe de mon contrat.",
+    "source": "1f76b3c0"
+  },
+  "a2-21-indirect-questions/examples/2/translation": {
+    "text": "Savez-vous si l’assistance téléphonique répond le dimanche ?",
+    "source": "e279b16c"
+  },
+  "a2-21-indirect-questions/examples/3/translation": {
+    "text": "Je ne comprends pas pourquoi la facture est si élevée.",
+    "source": "3d8eddeb"
+  },
+  "a2-21-indirect-questions/examples/4/translation": {
+    "text": "Je me renseigne pour savoir quand mon colis arrive.",
+    "source": "f298eb62"
+  },
+  "a2-21-indirect-questions/exercises/0/explanation": {
+    "text": "Dans une question indirecte, le verbe est à la fin.",
+    "source": "9c1c1321"
+  },
+  "a2-21-indirect-questions/exercises/0/translation": {
+    "text": "Pouvez-vous me dire quand le magasin ouvre ?",
+    "source": "70af64df"
+  },
+  "a2-21-indirect-questions/exercises/1/explanation": {
+    "text": "Une question oui / non ([[Kommt er heute?]]) se fait avec [[ob]].",
+    "source": "7e7f3eb9"
+  },
+  "a2-21-indirect-questions/exercises/1/prompt": {
+    "text": "Complète : [[Ich weiß nicht, ___ er heute kommt.]]",
+    "source": "9ce4d0f7"
+  },
+  "a2-21-indirect-questions/exercises/2/explanation": {
+    "text": "[[wo die Haltestelle ist]] : le verbe est à la fin.",
+    "source": "5ac2662e"
+  },
+  "a2-21-indirect-questions/exercises/2/translation": {
+    "text": "Savez-vous où est l’arrêt ?",
+    "source": "27a70dbf"
+  },
+  "a2-21-indirect-questions/exercises/3/translation": {
+    "text": "Pouvez-vous me dire quelle heure il est ?",
+    "source": "b922e922"
+  },
+  "a2-21-indirect-questions/exercises/4/explanation": {
+    "text": "Il n’y a pas de mot interrogatif : c’est donc [[ob]].",
+    "source": "f54423f5"
+  },
+  "a2-21-indirect-questions/exercises/4/prompt": {
+    "text": "Complète : [[Ich möchte wissen, ___ das Formular kostenlos ist.]]",
+    "source": "a7ebdf27"
+  },
+  "a2-21-indirect-questions/quiz/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-21-indirect-questions/quiz/1/translation": {
+    "text": "Pouvez-vous me dire qui est responsable ici ?",
+    "source": "2be32580"
+  },
+  "a2-21-indirect-questions/quiz/2/translation": {
+    "text": "Je ne sais pas si la banque est ouverte aujourd’hui.",
+    "source": "79972a22"
+  },
+  "a2-21-indirect-questions/quiz/3/translation": {
+    "text": "Savez-vous si le train a du retard ?",
+    "source": "35670780"
+  },
+  "a2-21-indirect-questions/quiz/4/translation": {
+    "text": "Je voudrais savoir combien coûte le cours.",
+    "source": "2a5bb09a"
+  },
+  "a2-21-indirect-questions/support/0/explanation": {
+    "text": "[[wo ich … finde]] : le verbe est à la fin.",
+    "source": "5ff7783f"
+  },
+  "a2-21-indirect-questions/support/0/translation": {
+    "text": "Pouvez-vous me dire où je trouve le formulaire ?",
+    "source": "3cd129be"
+  },
+  "a2-21-indirect-questions/support/1/prompt": {
+    "text": "Que devient le verbe dans une question indirecte ?",
+    "source": "352846aa"
+  },
+  "a2-21-indirect-questions/support/1/answer": {
+    "text": "il va à la fin de la phrase",
+    "source": "aed1ab9f"
+  },
+  "a2-21-indirect-questions/support/1/distractors/0": {
+    "text": "il reste après le mot interrogatif",
+    "source": "7de650ce"
+  },
+  "a2-21-indirect-questions/support/1/distractors/1": {
+    "text": "il vient au début",
+    "source": "7776e59d"
+  },
+  "a2-21-indirect-questions/support/2/translation": {
+    "text": "Savez-vous pourquoi la ligne d’assistance est occupée ?",
+    "source": "60f511d7"
+  },
+  "a2-21-indirect-questions/support/3/prompt": {
+    "text": "Complète avec le verbe : [[Ich frage, wann der Techniker ___.]] (kommen)",
+    "source": "d57582b3"
+  },
+  "a2-21-indirect-questions/support/4/translation": {
+    "text": "Je ne sais pas où est ma clé.",
+    "source": "d7f2348e"
+  },
+  "a2-21-indirect-questions/support/5/translation": {
+    "text": "Dites-moi, s’il vous plaît, comment aller à la gare.",
+    "source": "3523c74e"
+  },
+  "a2-21-indirect-questions/support/6/explanation": {
+    "text": "[[was das kostet]] : le verbe est à la fin.",
+    "source": "aa68595a"
+  },
+  "a2-21-indirect-questions/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-21-indirect-questions/support/7/explanation": {
+    "text": "Question oui / non : [[ob]].",
+    "source": "220f7f82"
+  },
+  "a2-21-indirect-questions/support/7/translation": {
+    "text": "Savez-vous s’il y a un distributeur ici ?",
+    "source": "a61cd8ce"
+  },
+  "a2-21-indirect-questions/support/8/prompt": {
+    "text": "Quand utilise-t-on [[ob]] ?",
+    "source": "d9fd7d5f"
+  },
+  "a2-21-indirect-questions/support/8/answer": {
+    "text": "quand la réponse est oui ou non",
+    "source": "5667d23f"
+  },
+  "a2-21-indirect-questions/support/8/distractors/0": {
+    "text": "avec un mot interrogatif",
+    "source": "96fd7801"
+  },
+  "a2-21-indirect-questions/support/8/distractors/1": {
+    "text": "pour donner une raison",
+    "source": "4249e4c4"
+  },
+  "a2-21-indirect-questions/support/9/translation": {
+    "text": "Je me renseigne pour savoir si mon colis est déjà là.",
+    "source": "6c43139d"
+  },
+  "a2-21-indirect-questions/support/10/explanation": {
+    "text": "[[Darf ich hier parken?]] est une question oui / non : [[ob]].",
+    "source": "d75d9f3b"
+  },
+  "a2-21-indirect-questions/support/10/prompt": {
+    "text": "Complète : [[Können Sie mir sagen, ___ ich hier parken darf?]]",
+    "source": "a72fe113"
+  },
+  "a2-21-indirect-questions/support/11/translation": {
+    "text": "Je ne sais pas si j’ai le temps demain.",
+    "source": "d8a2e7df"
+  },
+  "a2-21-indirect-questions/support/12/explanation": {
+    "text": "Le verbe à particule s’écrit en un seul mot à la fin : [[stattfindet]].",
+    "source": "3c911ea7"
+  },
+  "a2-21-indirect-questions/support/12/translation": {
+    "text": "Savez-vous si le cours a lieu aujourd’hui ?",
+    "source": "62ed1a9e"
+  },
+  "a2-21-indirect-questions/support/13/prompt": {
+    "text": "Complète : [[Ich bin nicht sicher, ___]]",
+    "source": "3a699beb"
+  },
+  "a2-21-indirect-questions/support/14/translation": {
+    "text": "Il voudrait savoir si tu viens avec nous.",
+    "source": "72186512"
+  },
+  "word/ob/meaning": {
+    "text": "si (question indirecte)",
+    "source": "b2ae25e7"
+  },
+  "word/ob/exampleTranslation": {
+    "text": "Je ne sais pas s’il vient.",
+    "source": "dea9bf0d"
+  },
+  "word/die Auskunft/meaning": {
+    "text": "le renseignement",
+    "source": "3e5577c5"
+  },
+  "word/die Auskunft/exampleTranslation": {
+    "text": "Pouvez-vous me donner un renseignement ?",
+    "source": "8ac9b3ec"
+  },
+  "word/die Information/meaning": {
+    "text": "l’information",
+    "source": "3bd0ecd5"
+  },
+  "word/die Information/exampleTranslation": {
+    "text": "Vous trouverez plus d’informations sur Internet.",
+    "source": "2a6b27f2"
+  },
+  "word/nachfragen/meaning": {
+    "text": "se renseigner, redemander",
+    "source": "9873a1d5"
+  },
+  "word/nachfragen/exampleTranslation": {
+    "text": "Je redemanderai demain.",
+    "source": "6e3712e8"
+  },
+  "word/die Hotline/meaning": {
+    "text": "l’assistance téléphonique",
+    "source": "636f5570"
+  },
+  "word/die Hotline/exampleTranslation": {
+    "text": "L’assistance téléphonique répond 24 heures sur 24.",
+    "source": "6e60b76b"
+  },
+  "word/die Warteschleife/meaning": {
+    "text": "l’attente (au téléphone)",
+    "source": "ea8e3d80"
+  },
+  "word/die Warteschleife/exampleTranslation": {
+    "text": "Je suis en attente au téléphone depuis vingt minutes.",
+    "source": "ab044c24"
+  },
+  "word/der Kundenservice/meaning": {
+    "text": "le service client",
+    "source": "0b97bcf7"
+  },
+  "word/der Kundenservice/exampleTranslation": {
+    "text": "Le service client m’a beaucoup aidé.",
+    "source": "1263d9ab"
+  },
+  "word/die Beratung/meaning": {
+    "text": "le conseil (professionnel)",
+    "source": "b9df93b6"
+  },
+  "word/die Beratung/exampleTranslation": {
+    "text": "Le conseil est gratuit.",
+    "source": "8c847d76"
+  },
+  "word/beraten/meaning": {
+    "text": "conseiller",
+    "source": "7ff84eac"
+  },
+  "word/beraten/exampleTranslation": {
+    "text": "La vendeuse m’a bien conseillé.",
+    "source": "6b6ba662"
+  },
+  "word/die Beschwerde/meaning": {
+    "text": "la réclamation",
+    "source": "27ef277e"
+  },
+  "word/die Beschwerde/exampleTranslation": {
+    "text": "Je voudrais faire une réclamation.",
+    "source": "81d547c7"
+  },
+  "word/der Ansprechpartner/meaning": {
+    "text": "l’interlocuteur, le contact",
+    "source": "17148ca3"
+  },
+  "word/der Ansprechpartner/exampleTranslation": {
+    "text": "Qui est mon interlocuteur ?",
+    "source": "bfbb1513"
+  },
+  "word/zuständig/meaning": {
+    "text": "responsable, compétent",
+    "source": "af9f6606"
+  },
+  "word/zuständig/exampleTranslation": {
+    "text": "Qui s’occupe des factures ?",
+    "source": "f3c423ae"
+  },
+  "word/erfahren/meaning": {
+    "text": "apprendre (une nouvelle)",
+    "source": "3f34e273"
+  },
+  "word/erfahren/exampleTranslation": {
+    "text": "Comment est-ce que je peux savoir quand le colis arrive ?",
+    "source": "c9219c2e"
+  },
+  "word/mitteilen/meaning": {
+    "text": "communiquer, faire savoir",
+    "source": "81dc355d"
+  },
+  "word/mitteilen/exampleTranslation": {
+    "text": "Communiquez-nous votre nouvelle adresse, s’il vous plaît.",
+    "source": "f4178351"
+  },
+  "word/die Durchsage/meaning": {
+    "text": "l’annonce (au haut-parleur)",
+    "source": "99673346"
+  },
+  "word/die Durchsage/exampleTranslation": {
+    "text": "Tu as entendu l’annonce ?",
+    "source": "6f43dd84"
+  },
+  "word/der Hinweis/meaning": {
+    "text": "l’indication, la remarque",
+    "source": "e780f310"
+  },
+  "word/der Hinweis/exampleTranslation": {
+    "text": "Merci pour l’indication !",
+    "source": "04102ce4"
+  },
+  "word/die Broschüre/meaning": {
+    "text": "la brochure",
+    "source": "9182b2be"
+  },
+  "word/die Broschüre/exampleTranslation": {
+    "text": "Tous les prix sont dans la brochure.",
+    "source": "b8c9cf83"
+  },
+  "word/die Anleitung/meaning": {
+    "text": "le mode d’emploi",
+    "source": "8aa092ce"
+  },
+  "word/die Anleitung/exampleTranslation": {
+    "text": "Lis d’abord le mode d’emploi.",
+    "source": "c77df48c"
+  },
+  "word/das Missverständnis/meaning": {
+    "text": "le malentendu",
+    "source": "13e6d3da"
+  },
+  "word/das Missverständnis/exampleTranslation": {
+    "text": "C’était seulement un malentendu.",
+    "source": "9e30ebc7"
+  },
+  "word/unklar/meaning": {
+    "text": "pas clair",
+    "source": "f755e8dc"
+  },
+  "word/unklar/exampleTranslation": {
+    "text": "Je ne comprends pas bien comment ça marche.",
+    "source": "1ec5ce9d"
+  },
+  "word/deutlich/meaning": {
+    "text": "clair, clairement",
+    "source": "668af002"
+  },
+  "word/deutlich/exampleTranslation": {
+    "text": "Pouvez-vous parler plus clairement, s’il vous plaît ?",
+    "source": "ec9ddac6"
+  },
+  "word/die Vorwahl/meaning": {
+    "text": "l’indicatif (téléphonique)",
+    "source": "8ebbdca4"
+  },
+  "word/die Vorwahl/exampleTranslation": {
+    "text": "Quel est l’indicatif de Cologne ?",
+    "source": "a800bb2a"
+  },
+  "word/weiterleiten/meaning": {
+    "text": "transférer (un appel, un message)",
+    "source": "2f5cdbd0"
+  },
+  "word/weiterleiten/exampleTranslation": {
+    "text": "Je vous passe ma collègue.",
+    "source": "a198cde3"
   }
 }
