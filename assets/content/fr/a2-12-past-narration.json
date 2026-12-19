@@ -2,5 +2,405 @@
   "a2-12-past-narration/title": {
     "text": "Raconter au passé",
     "source": "06768fc7"
+  },
+  "a2-12-past-narration/sections/0/title": {
+    "text": "Prétérit ou parfait ?",
+    "source": "42d69ecb"
+  },
+  "a2-12-past-narration/sections/0/body": {
+    "text": "À l’oral, on raconte le passé en général au parfait. Mais avec [[sein]], [[haben]], [[werden]], les verbes de modalité et [[es gibt]], on utilise le prétérit :\n[[Ich war zwanzig. Ich hatte kein Geld. Es gab viele Schwierigkeiten. Dann habe ich einen Kurs besucht.]]",
+    "source": "d54eeed2"
+  },
+  "a2-12-past-narration/sections/1/body": {
+    "text": "[[werden]] (devenir) au prétérit :",
+    "source": "fbce589e"
+  },
+  "a2-12-past-narration/sections/1/phrases/0/translation": {
+    "text": "singulier",
+    "source": "457015b3"
+  },
+  "a2-12-past-narration/sections/1/phrases/1/translation": {
+    "text": "pluriel",
+    "source": "47c7fe34"
+  },
+  "a2-12-past-narration/sections/1/phrases/2/translation": {
+    "text": "Il a commencé à faire froid.",
+    "source": "a7f3f1e7"
+  },
+  "a2-12-past-narration/sections/2/body": {
+    "text": "[[es gibt]] au passé : [[es gab]], suivi d’un nom à l’accusatif :\n[[Damals gab es keinen Supermarkt im Dorf.]]",
+    "source": "63c63258"
+  },
+  "a2-12-past-narration/examples/0/translation": {
+    "text": "Il y a dix ans, j’ai immigré en Allemagne.",
+    "source": "19a72f67"
+  },
+  "a2-12-past-narration/examples/1/translation": {
+    "text": "Au début, tout était étranger et j’avais souvent le mal du pays.",
+    "source": "326ce974"
+  },
+  "a2-12-past-narration/examples/2/translation": {
+    "text": "À cette époque, il n’y avait pas encore de cours d’intégration.",
+    "source": "7746328b"
+  },
+  "a2-12-past-narration/examples/3/translation": {
+    "text": "Après deux ans, c’est devenu plus facile.",
+    "source": "64b01a5f"
+  },
+  "a2-12-past-narration/examples/4/translation": {
+    "text": "Mes enfants ont grandi ici.",
+    "source": "c479841f"
+  },
+  "a2-12-past-narration/exercises/0/explanation": {
+    "text": "Au passé : [[es gab]].",
+    "source": "c10b5658"
+  },
+  "a2-12-past-narration/exercises/0/translation": {
+    "text": "Il n’y avait pas de pharmacie au village.",
+    "source": "58e90632"
+  },
+  "a2-12-past-narration/exercises/1/explanation": {
+    "text": "[[er wurde]] : il est devenu.",
+    "source": "2a07647a"
+  },
+  "a2-12-past-narration/exercises/1/prompt": {
+    "text": "Quel est le prétérit de [[werden]] avec [[er]] ?",
+    "source": "f559f1ce"
+  },
+  "a2-12-past-narration/exercises/2/explanation": {
+    "text": "[[sein]] au passé : [[wir waren]].",
+    "source": "59527db6"
+  },
+  "a2-12-past-narration/exercises/2/translation": {
+    "text": "Nous étions très fatigués après le voyage.",
+    "source": "28ad2eb8"
+  },
+  "a2-12-past-narration/exercises/3/explanation": {
+    "text": "[[haben]] au passé : [[hatte]], et le verbe en deuxième position.",
+    "source": "0350a2ea"
+  },
+  "a2-12-past-narration/exercises/3/translation": {
+    "text": "À cette époque, je n’avais pas de travail.",
+    "source": "233be01a"
+  },
+  "a2-12-past-narration/exercises/4/explanation": {
+    "text": "[[aufwachsen]] est séparable et va avec [[sein]] : [[aufgewachsen]].",
+    "source": "9f433b2d"
+  },
+  "a2-12-past-narration/exercises/4/prompt": {
+    "text": "Complète : [[Ich bin in Tunis ___.]] (j’ai grandi, aufwachsen)",
+    "source": "355608a3"
+  },
+  "a2-12-past-narration/quiz/0/translation": {
+    "text": "Après un an, mon allemand est devenu meilleur.",
+    "source": "688e7653"
+  },
+  "a2-12-past-narration/quiz/1/translation": {
+    "text": "Avant, nous avions un petit appartement.",
+    "source": "3f3e792d"
+  },
+  "a2-12-past-narration/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-12-past-narration/quiz/3/prompt": {
+    "text": "Comment dit-on à l’oral : « j’ai suivi un cours » ?",
+    "source": "175dd13e"
+  },
+  "a2-12-past-narration/quiz/4/translation": {
+    "text": "À 25 ans, j’ai quitté mon pays.",
+    "source": "af8010cd"
+  },
+  "a2-12-past-narration/support/0/translation": {
+    "text": "À cette époque, tu étais encore un enfant.",
+    "source": "011e3265"
+  },
+  "a2-12-past-narration/support/1/prompt": {
+    "text": "Quel est le prétérit de [[werden]] avec [[wir]] ?",
+    "source": "9f129c47"
+  },
+  "a2-12-past-narration/support/2/translation": {
+    "text": "La première année, elle avait souvent le mal du pays.",
+    "source": "54c97cd5"
+  },
+  "a2-12-past-narration/support/3/prompt": {
+    "text": "Complète : [[Er ___ mit 30 Jahren Vater.]] (il est devenu)",
+    "source": "f7096330"
+  },
+  "a2-12-past-narration/support/4/explanation": {
+    "text": "[[war]] est en deuxième position après [[Am Anfang]].",
+    "source": "876a9197"
+  },
+  "a2-12-past-narration/support/4/translation": {
+    "text": "Au début, tout était étranger.",
+    "source": "b11e841c"
+  },
+  "a2-12-past-narration/support/5/translation": {
+    "text": "À cette époque, il n’y avait pas encore Internet.",
+    "source": "3495fee8"
+  },
+  "a2-12-past-narration/support/6/explanation": {
+    "text": "[[es gab]] est au passé.",
+    "source": "efc04e90"
+  },
+  "a2-12-past-narration/support/6/prompt": {
+    "text": "Que veut dire [[Es gab viele Schwierigkeiten.]] ?",
+    "source": "9c9b4fa7"
+  },
+  "a2-12-past-narration/support/6/answer": {
+    "text": "Il y avait beaucoup de difficultés.",
+    "source": "77f5fc51"
+  },
+  "a2-12-past-narration/support/6/distractors/0": {
+    "text": "Il y a beaucoup de difficultés maintenant.",
+    "source": "2f279a06"
+  },
+  "a2-12-past-narration/support/6/distractors/1": {
+    "text": "Il y aura beaucoup de difficultés.",
+    "source": "df143d6c"
+  },
+  "a2-12-past-narration/support/7/explanation": {
+    "text": "Après [[es gab]], l’accusatif : [[keinen Arzt]].",
+    "source": "c2f73a13"
+  },
+  "a2-12-past-narration/support/7/translation": {
+    "text": "Dans notre village, il n’y avait pas de médecin.",
+    "source": "5474bef6"
+  },
+  "a2-12-past-narration/support/8/prompt": {
+    "text": "Écris le passé de [[es gibt]]",
+    "source": "500fabc7"
+  },
+  "a2-12-past-narration/support/9/explanation": {
+    "text": "[[gab]] en deuxième position, et [[einen Markt]] à l’accusatif.",
+    "source": "f0bb2824"
+  },
+  "a2-12-past-narration/support/9/translation": {
+    "text": "Avant, il y avait un marché ici.",
+    "source": "9c87e25d"
+  },
+  "a2-12-past-narration/support/10/explanation": {
+    "text": "Les autres verbes sont au parfait : [[sind … gekommen]].",
+    "source": "31f8d258"
+  },
+  "a2-12-past-narration/support/10/translation": {
+    "text": "Nous sommes venus en Allemagne en 2015.",
+    "source": "c7a7c9aa"
+  },
+  "a2-12-past-narration/support/11/explanation": {
+    "text": "[[sein, haben, werden]] et les verbes de modalité : prétérit. Les autres : parfait.",
+    "source": "23466388"
+  },
+  "a2-12-past-narration/support/11/prompt": {
+    "text": "Quel verbe utilise-t-on en général au prétérit, même à l’oral ?",
+    "source": "4fc3d714"
+  },
+  "a2-12-past-narration/support/12/explanation": {
+    "text": "[[kennenlernen]] au parfait, avec [[haben]].",
+    "source": "ade77507"
+  },
+  "a2-12-past-narration/support/12/translation": {
+    "text": "J’y ai rencontré beaucoup de gens sympathiques.",
+    "source": "8405173c"
+  },
+  "a2-12-past-narration/support/13/explanation": {
+    "text": "[[verlassen]] avec [[haben]] : [[hat … verlassen]].",
+    "source": "8be8fe9b"
+  },
+  "a2-12-past-narration/support/13/prompt": {
+    "text": "Complète : [[Sie ___ ihre Heimat 2010 verlassen.]] (Perfekt)",
+    "source": "f6dbfb3d"
+  },
+  "a2-12-past-narration/support/14/explanation": {
+    "text": "[[sind … aufgewachsen]] (parfait avec [[sein]]).",
+    "source": "5a495f6c"
+  },
+  "a2-12-past-narration/support/14/translation": {
+    "text": "Mes enfants ont grandi ici.",
+    "source": "c479841f"
+  },
+  "word/es gab/meaning": {
+    "text": "il y avait",
+    "source": "0dd9debe"
+  },
+  "word/es gab/exampleTranslation": {
+    "text": "À cette époque, il n’y avait pas d’école au village.",
+    "source": "89619604"
+  },
+  "word/wurde/meaning": {
+    "text": "est devenu (prétérit de werden)",
+    "source": "5d57db84"
+  },
+  "word/wurde/exampleTranslation": {
+    "text": "En hiver, il a commencé à faire très froid.",
+    "source": "3695be0e"
+  },
+  "word/auswandern/meaning": {
+    "text": "émigrer (quitter son pays)",
+    "source": "c5faad7a"
+  },
+  "word/auswandern/exampleTranslation": {
+    "text": "Mon oncle a émigré au Canada.",
+    "source": "b58d0c00"
+  },
+  "word/einwandern/meaning": {
+    "text": "immigrer (dans un pays)",
+    "source": "376e8a87"
+  },
+  "word/einwandern/exampleTranslation": {
+    "text": "Beaucoup de gens ont immigré en Allemagne.",
+    "source": "01b5d0c4"
+  },
+  "word/die Migration/meaning": {
+    "text": "la migration",
+    "source": "deba8075"
+  },
+  "word/die Migration/exampleTranslation": {
+    "text": "Le livre parle de migration.",
+    "source": "2e500485"
+  },
+  "word/der Neuanfang/meaning": {
+    "text": "le nouveau départ",
+    "source": "db3472df"
+  },
+  "word/der Neuanfang/exampleTranslation": {
+    "text": "Le nouveau départ n’était pas facile.",
+    "source": "c2334798"
+  },
+  "word/die Integration/meaning": {
+    "text": "l’intégration",
+    "source": "b822dc39"
+  },
+  "word/die Integration/exampleTranslation": {
+    "text": "La langue est importante pour l’intégration.",
+    "source": "4bc36c04"
+  },
+  "word/der Integrationskurs/meaning": {
+    "text": "le cours d’intégration",
+    "source": "f64422db"
+  },
+  "word/der Integrationskurs/exampleTranslation": {
+    "text": "J’ai suivi un cours d’intégration.",
+    "source": "7a6bda25"
+  },
+  "word/die Kultur/meaning": {
+    "text": "la culture",
+    "source": "80c8d6e7"
+  },
+  "word/die Kultur/exampleTranslation": {
+    "text": "Je m’intéresse à la culture allemande.",
+    "source": "118794de"
+  },
+  "word/fremd/meaning": {
+    "text": "étranger, inconnu",
+    "source": "5e50708b"
+  },
+  "word/fremd/exampleTranslation": {
+    "text": "Au début, tout était étranger pour moi.",
+    "source": "607d1edd"
+  },
+  "word/das Heimweh/meaning": {
+    "text": "le mal du pays",
+    "source": "070c94fe"
+  },
+  "word/das Heimweh/exampleTranslation": {
+    "text": "La première année, j’avais souvent le mal du pays.",
+    "source": "9f55aca9"
+  },
+  "word/die Gewohnheit/meaning": {
+    "text": "l’habitude",
+    "source": "acb94ed3"
+  },
+  "word/die Gewohnheit/exampleTranslation": {
+    "text": "C’est une vieille habitude à moi.",
+    "source": "92cc2e09"
+  },
+  "word/der Unterschied/meaning": {
+    "text": "la différence",
+    "source": "c25b7885"
+  },
+  "word/der Unterschied/exampleTranslation": {
+    "text": "La différence entre les pays est grande.",
+    "source": "943aaeb1"
+  },
+  "word/die Fremdsprache/meaning": {
+    "text": "la langue étrangère",
+    "source": "a6f4ea3d"
+  },
+  "word/die Fremdsprache/exampleTranslation": {
+    "text": "L’allemand est ma deuxième langue étrangère.",
+    "source": "53eb4ece"
+  },
+  "word/die Muttersprache/meaning": {
+    "text": "la langue maternelle",
+    "source": "9bf9884a"
+  },
+  "word/die Muttersprache/exampleTranslation": {
+    "text": "Ma langue maternelle est l’arabe.",
+    "source": "65096c19"
+  },
+  "word/die Generation/meaning": {
+    "text": "la génération",
+    "source": "fca2185b"
+  },
+  "word/die Generation/exampleTranslation": {
+    "text": "Trois générations habitent dans cette maison.",
+    "source": "874605ef"
+  },
+  "word/die Herkunft/meaning": {
+    "text": "l’origine",
+    "source": "e44cf6ee"
+  },
+  "word/die Herkunft/exampleTranslation": {
+    "text": "Ses origines sont importantes pour elle.",
+    "source": "9319128a"
+  },
+  "word/aufwachsen/meaning": {
+    "text": "grandir (quelque part)",
+    "source": "41ccf741"
+  },
+  "word/aufwachsen/exampleTranslation": {
+    "text": "J’ai grandi à Sousse.",
+    "source": "aca5c86a"
+  },
+  "word/verlassen/meaning": {
+    "text": "quitter",
+    "source": "38a70648"
+  },
+  "word/verlassen/exampleTranslation": {
+    "text": "J’ai quitté mon pays à vingt ans.",
+    "source": "a7766f2d"
+  },
+  "word/die Chance/meaning": {
+    "text": "la chance, l’occasion",
+    "source": "39578760"
+  },
+  "word/die Chance/exampleTranslation": {
+    "text": "Ici, j’ai eu une nouvelle chance.",
+    "source": "e1005701"
+  },
+  "word/schwierig/meaning": {
+    "text": "difficile",
+    "source": "49aa5af1"
+  },
+  "word/schwierig/exampleTranslation": {
+    "text": "Les premiers temps étaient difficiles.",
+    "source": "2b01aa6d"
+  },
+  "word/einsam/meaning": {
+    "text": "seul, solitaire",
+    "source": "55b7dcb1"
+  },
+  "word/einsam/exampleTranslation": {
+    "text": "Au début, je me sentais souvent seul.",
+    "source": "6aa8eaf4"
+  },
+  "word/die Schwierigkeit/meaning": {
+    "text": "la difficulté",
+    "source": "a411c4bb"
+  },
+  "word/die Schwierigkeit/exampleTranslation": {
+    "text": "J’avais beaucoup de difficultés avec la langue.",
+    "source": "0aa4c18c"
   }
 }

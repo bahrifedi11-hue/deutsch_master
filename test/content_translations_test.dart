@@ -179,6 +179,8 @@ void main() {
       'a2-06-two-way-location',
       'a2-07-two-way-direction',
       'a2-08-time-prepositions',
+      'a2-09-perfect-separable',
+      'a2-10-perfect-mixed',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

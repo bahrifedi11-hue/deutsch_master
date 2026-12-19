@@ -2,5 +2,433 @@
   "a2-09-perfect-separable/title": {
     "text": "Le parfait : verbes séparables et inséparables",
     "source": "b6a5bda5"
+  },
+  "a2-09-perfect-separable/sections/0/title": {
+    "text": "Les verbes à particule séparable : ge au milieu",
+    "source": "3e9c7775"
+  },
+  "a2-09-perfect-separable/sections/0/body": {
+    "text": "Dans un verbe à particule séparable, [[ge]] se place entre la particule et le verbe :",
+    "source": "c390b3f3"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/0/translation": {
+    "text": "ranger → rangé",
+    "source": "2e4403ca"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/1/translation": {
+    "text": "imprimer → imprimé",
+    "source": "11c8e093"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/2/translation": {
+    "text": "envoyer → envoyé",
+    "source": "8db77ed7"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/3/translation": {
+    "text": "appeler → appelé",
+    "source": "cc04e6de"
+  },
+  "a2-09-perfect-separable/sections/0/phrases/4/translation": {
+    "text": "inviter → invité",
+    "source": "9958639a"
+  },
+  "a2-09-perfect-separable/sections/1/title": {
+    "text": "Les verbes inséparables : sans ge",
+    "source": "9bb5b77d"
+  },
+  "a2-09-perfect-separable/sections/1/body": {
+    "text": "Si le verbe commence par [[be-, er-, ver-, ent-, emp-, ge-, zer-]] ou par [[über-, unter-]] (inséparables), on n’ajoute pas [[ge]] :",
+    "source": "1648305c"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/0/translation": {
+    "text": "discuter de → discuté de",
+    "source": "7d76539c"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/1/translation": {
+    "text": "traiter → traité",
+    "source": "1a99f32a"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/2/translation": {
+    "text": "recevoir → reçu",
+    "source": "94856d00"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/3/translation": {
+    "text": "améliorer → amélioré",
+    "source": "68f1c0be"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/4/translation": {
+    "text": "vérifier → vérifié",
+    "source": "d17c5082"
+  },
+  "a2-09-perfect-separable/sections/1/phrases/5/translation": {
+    "text": "interrompre → interrompu",
+    "source": "8c2b85ed"
+  },
+  "a2-09-perfect-separable/examples/0/translation": {
+    "text": "J’ai imprimé et envoyé le compte rendu.",
+    "source": "d5ae464a"
+  },
+  "a2-09-perfect-separable/examples/1/translation": {
+    "text": "Nous avons discuté du problème en réunion.",
+    "source": "6e526280"
+  },
+  "a2-09-perfect-separable/examples/2/translation": {
+    "text": "Tu as reçu mon e-mail ?",
+    "source": "846060e6"
+  },
+  "a2-09-perfect-separable/examples/3/translation": {
+    "text": "Le chef m’a interrompu deux fois.",
+    "source": "2156cadf"
+  },
+  "a2-09-perfect-separable/examples/4/translation": {
+    "text": "Hier, j’ai fait trois heures supplémentaires.",
+    "source": "90ed5f43"
+  },
+  "a2-09-perfect-separable/exercises/0/explanation": {
+    "text": "Verbe à particule séparable : [[ab-ge-schickt]].",
+    "source": "4ba6c784"
+  },
+  "a2-09-perfect-separable/exercises/0/translation": {
+    "text": "J’ai envoyé la lettre.",
+    "source": "f4894f98"
+  },
+  "a2-09-perfect-separable/exercises/1/explanation": {
+    "text": "[[be-]] est inséparable, donc sans [[ge]] : [[besprochen]].",
+    "source": "19c46e02"
+  },
+  "a2-09-perfect-separable/exercises/1/prompt": {
+    "text": "Quel est le participe passé de [[besprechen]] ?",
+    "source": "9f16e1b6"
+  },
+  "a2-09-perfect-separable/exercises/2/explanation": {
+    "text": "[[überprüfen]] est inséparable : [[überprüft]].",
+    "source": "b594ab0d"
+  },
+  "a2-09-perfect-separable/exercises/2/translation": {
+    "text": "Elle a vérifié les chiffres.",
+    "source": "a5783f9d"
+  },
+  "a2-09-perfect-separable/exercises/3/explanation": {
+    "text": "[[haben]] en deuxième position, et [[ausgedruckt]] à la fin.",
+    "source": "8ae4eeed"
+  },
+  "a2-09-perfect-separable/exercises/3/translation": {
+    "text": "Nous avons imprimé les documents.",
+    "source": "5ca00277"
+  },
+  "a2-09-perfect-separable/exercises/4/explanation": {
+    "text": "Séparable : [[auf-ge-räumt]].",
+    "source": "160b1b2d"
+  },
+  "a2-09-perfect-separable/exercises/4/prompt": {
+    "text": "Écris le participe passé de [[aufräumen]]",
+    "source": "26198c74"
+  },
+  "a2-09-perfect-separable/quiz/0/translation": {
+    "text": "Tu as déjà appelé la collègue ?",
+    "source": "ccdc45bf"
+  },
+  "a2-09-perfect-separable/quiz/1/translation": {
+    "text": "Le chef nous a invités à manger.",
+    "source": "fcb5513c"
+  },
+  "a2-09-perfect-separable/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-09-perfect-separable/quiz/3/translation": {
+    "text": "Nous avons reçu votre candidature.",
+    "source": "ae8fdebc"
+  },
+  "a2-09-perfect-separable/quiz/4/translation": {
+    "text": "Quand as-tu terminé le travail ?",
+    "source": "80b97983"
+  },
+  "a2-09-perfect-separable/support/0/translation": {
+    "text": "J’ai imprimé l’e-mail.",
+    "source": "87b61c7a"
+  },
+  "a2-09-perfect-separable/support/1/prompt": {
+    "text": "Quel est le participe passé de [[einkaufen]] ?",
+    "source": "368b7859"
+  },
+  "a2-09-perfect-separable/support/2/translation": {
+    "text": "Le cours a commencé à neuf heures.",
+    "source": "b334a48e"
+  },
+  "a2-09-perfect-separable/support/3/prompt": {
+    "text": "Écris le participe passé de [[abschicken]]",
+    "source": "2bad27b7"
+  },
+  "a2-09-perfect-separable/support/4/explanation": {
+    "text": "[[aufgeräumt]] est à la fin de la phrase.",
+    "source": "1d779f54"
+  },
+  "a2-09-perfect-separable/support/4/translation": {
+    "text": "J’ai rangé le bureau.",
+    "source": "6731344e"
+  },
+  "a2-09-perfect-separable/support/5/explanation": {
+    "text": "[[auf-ge-standen]] (avec [[sein]]).",
+    "source": "028880ef"
+  },
+  "a2-09-perfect-separable/support/5/translation": {
+    "text": "Je me suis levé à sept heures.",
+    "source": "faf764e5"
+  },
+  "a2-09-perfect-separable/support/6/explanation": {
+    "text": "Comme [[auf-ge-räumt]].",
+    "source": "88ffea1a"
+  },
+  "a2-09-perfect-separable/support/6/prompt": {
+    "text": "Où se place [[ge]] dans un verbe à particule séparable ?",
+    "source": "a15f5927"
+  },
+  "a2-09-perfect-separable/support/6/answer": {
+    "text": "entre la particule et le verbe",
+    "source": "e61301af"
+  },
+  "a2-09-perfect-separable/support/6/distractors/0": {
+    "text": "au début du mot",
+    "source": "0409b7f1"
+  },
+  "a2-09-perfect-separable/support/6/distractors/1": {
+    "text": "il n’y en a jamais",
+    "source": "4f5c8bc2"
+  },
+  "a2-09-perfect-separable/support/7/explanation": {
+    "text": "[[be-]] : sans [[ge]].",
+    "source": "829378f7"
+  },
+  "a2-09-perfect-separable/support/7/translation": {
+    "text": "Nous avons longtemps discuté de ce sujet.",
+    "source": "3859ce0a"
+  },
+  "a2-09-perfect-separable/support/8/prompt": {
+    "text": "Quel verbe a un participe passé sans [[ge]] ?",
+    "source": "406950e5"
+  },
+  "a2-09-perfect-separable/support/9/explanation": {
+    "text": "[[unterbrechen]] est inséparable : [[unterbrochen]].",
+    "source": "663b599c"
+  },
+  "a2-09-perfect-separable/support/9/translation": {
+    "text": "La collègue m’a interrompu.",
+    "source": "b7ddf6e4"
+  },
+  "a2-09-perfect-separable/support/10/explanation": {
+    "text": "[[ver-]] : sans [[ge]] : [[verbessert]].",
+    "source": "940737ba"
+  },
+  "a2-09-perfect-separable/support/10/prompt": {
+    "text": "Écris le participe passé de [[verbessern]]",
+    "source": "0325f131"
+  },
+  "a2-09-perfect-separable/support/11/explanation": {
+    "text": "Une question : [[Hast du …]], et [[bearbeitet]] à la fin.",
+    "source": "676035ad"
+  },
+  "a2-09-perfect-separable/support/11/translation": {
+    "text": "Tu as traité le dossier ?",
+    "source": "3362be2d"
+  },
+  "a2-09-perfect-separable/support/12/explanation": {
+    "text": "[[ver-]] : [[vergessen]], sans [[ge]].",
+    "source": "6aa58949"
+  },
+  "a2-09-perfect-separable/support/12/translation": {
+    "text": "J’ai oublié le mot.",
+    "source": "ea745590"
+  },
+  "a2-09-perfect-separable/support/13/prompt": {
+    "text": "Quel est le participe passé de [[erzählen]] ?",
+    "source": "80f2446e"
+  },
+  "a2-09-perfect-separable/support/14/translation": {
+    "text": "L’entreprise a commandé une nouvelle imprimante.",
+    "source": "bf17c641"
+  },
+  "word/die Besprechung/meaning": {
+    "text": "la réunion",
+    "source": "7bc2b8f9"
+  },
+  "word/die Besprechung/exampleTranslation": {
+    "text": "La réunion commence à dix heures.",
+    "source": "566afd02"
+  },
+  "word/das Protokoll/meaning": {
+    "text": "le compte rendu",
+    "source": "1d981091"
+  },
+  "word/das Protokoll/exampleTranslation": {
+    "text": "Qui écrit le compte rendu aujourd’hui ?",
+    "source": "c1b82a50"
+  },
+  "word/die Abteilung/meaning": {
+    "text": "le service (d’une entreprise)",
+    "source": "fb15606d"
+  },
+  "word/die Abteilung/exampleTranslation": {
+    "text": "Je travaille au service des achats.",
+    "source": "177ce684"
+  },
+  "word/die Kopie/meaning": {
+    "text": "la copie",
+    "source": "064ac77a"
+  },
+  "word/die Kopie/exampleTranslation": {
+    "text": "J’ai besoin de trois copies de la lettre.",
+    "source": "2f53c770"
+  },
+  "word/der Kopierer/meaning": {
+    "text": "la photocopieuse",
+    "source": "3c24a5df"
+  },
+  "word/der Kopierer/exampleTranslation": {
+    "text": "La photocopieuse est encore en panne.",
+    "source": "f44e4bfb"
+  },
+  "word/der Drucker/meaning": {
+    "text": "l’imprimante",
+    "source": "ed6bb65d"
+  },
+  "word/der Drucker/exampleTranslation": {
+    "text": "L’imprimante n’a plus de papier.",
+    "source": "1939474d"
+  },
+  "word/der Ordner/meaning": {
+    "text": "le classeur",
+    "source": "a0ed0194"
+  },
+  "word/der Ordner/exampleTranslation": {
+    "text": "Les factures sont dans le classeur bleu.",
+    "source": "cc05822a"
+  },
+  "word/die Unterlagen/meaning": {
+    "text": "les documents",
+    "source": "78d841cc"
+  },
+  "word/die Unterlagen/exampleTranslation": {
+    "text": "Apportez tous les documents, s’il vous plaît.",
+    "source": "45216359"
+  },
+  "word/der Bildschirm/meaning": {
+    "text": "l’écran",
+    "source": "1dd2e00b"
+  },
+  "word/der Bildschirm/exampleTranslation": {
+    "text": "Mon écran est trop petit.",
+    "source": "1eae5869"
+  },
+  "word/die Tastatur/meaning": {
+    "text": "le clavier",
+    "source": "f9998ae0"
+  },
+  "word/die Tastatur/exampleTranslation": {
+    "text": "Le clavier a des lettres allemandes.",
+    "source": "250bc481"
+  },
+  "word/die Akte/meaning": {
+    "text": "le dossier",
+    "source": "d3495e9d"
+  },
+  "word/die Akte/exampleTranslation": {
+    "text": "Le dossier est sur le bureau du chef.",
+    "source": "817a836d"
+  },
+  "word/bearbeiten/meaning": {
+    "text": "traiter (une demande)",
+    "source": "7cda3582"
+  },
+  "word/bearbeiten/exampleTranslation": {
+    "text": "J’ai déjà traité la demande.",
+    "source": "dff555a6"
+  },
+  "word/besprechen/meaning": {
+    "text": "discuter de",
+    "source": "c8eca18f"
+  },
+  "word/besprechen/exampleTranslation": {
+    "text": "Nous avons discuté du projet.",
+    "source": "5b401ab1"
+  },
+  "word/beenden/meaning": {
+    "text": "terminer",
+    "source": "6126f7ce"
+  },
+  "word/beenden/exampleTranslation": {
+    "text": "J’ai terminé le travail à dix-sept heures.",
+    "source": "60d8e794"
+  },
+  "word/verbessern/meaning": {
+    "text": "améliorer, corriger",
+    "source": "5e55a9da"
+  },
+  "word/verbessern/exampleTranslation": {
+    "text": "Elle a amélioré le texte.",
+    "source": "838386f8"
+  },
+  "word/überprüfen/meaning": {
+    "text": "vérifier",
+    "source": "4350f836"
+  },
+  "word/überprüfen/exampleTranslation": {
+    "text": "Vérifiez les chiffres, s’il vous plaît.",
+    "source": "7fb47ded"
+  },
+  "word/ausdrucken/meaning": {
+    "text": "imprimer",
+    "source": "156ddb50"
+  },
+  "word/ausdrucken/exampleTranslation": {
+    "text": "J’ai imprimé l’e-mail.",
+    "source": "87b61c7a"
+  },
+  "word/abschicken/meaning": {
+    "text": "envoyer",
+    "source": "e302b011"
+  },
+  "word/abschicken/exampleTranslation": {
+    "text": "Tu as déjà envoyé la lettre ?",
+    "source": "9d26b044"
+  },
+  "word/erhalten/meaning": {
+    "text": "recevoir",
+    "source": "9bb726d6"
+  },
+  "word/erhalten/exampleTranslation": {
+    "text": "Nous avons reçu votre e-mail.",
+    "source": "6de0f22f"
+  },
+  "word/unterbrechen/meaning": {
+    "text": "interrompre",
+    "source": "a0b0629a"
+  },
+  "word/unterbrechen/exampleTranslation": {
+    "text": "Excusez-moi, je peux vous interrompre un instant ?",
+    "source": "bb89cd36"
+  },
+  "word/die Überstunde/meaning": {
+    "text": "l’heure supplémentaire",
+    "source": "7953182f"
+  },
+  "word/die Überstunde/exampleTranslation": {
+    "text": "Cette semaine, j’ai fait cinq heures supplémentaires.",
+    "source": "9236f36f"
+  },
+  "word/der Feierabend/meaning": {
+    "text": "la fin de la journée de travail",
+    "source": "a34c4d32"
+  },
+  "word/der Feierabend/exampleTranslation": {
+    "text": "Je finis le travail à cinq heures.",
+    "source": "e602464e"
+  },
+  "word/die Kantine/meaning": {
+    "text": "la cantine",
+    "source": "36478c79"
+  },
+  "word/die Kantine/exampleTranslation": {
+    "text": "Le midi, nous mangeons à la cantine.",
+    "source": "62b5eb59"
   }
 }

@@ -2,5 +2,441 @@
   "a2-11-past-modal-verbs/title": {
     "text": "Le prétérit des verbes de modalité",
     "source": "59d29679"
+  },
+  "a2-11-past-modal-verbs/sections/0/title": {
+    "text": "Sans Umlaut et avec -te",
+    "source": "3eb18424"
+  },
+  "a2-11-past-modal-verbs/sections/0/body": {
+    "text": "Au passé, on enlève l’[[Umlaut]] et on ajoute [[-te]]. Avec les verbes de modalité, on utilise en général le prétérit et non le parfait :",
+    "source": "a3cec1a3"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/0/translation": {
+    "text": "pouvoir",
+    "source": "30595f90"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/1/translation": {
+    "text": "devoir",
+    "source": "53d1df4e"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/2/translation": {
+    "text": "avoir le droit de",
+    "source": "dc20a996"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/3/translation": {
+    "text": "vouloir",
+    "source": "82c2ddd7"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/4/translation": {
+    "text": "devoir (consigne)",
+    "source": "27c0f660"
+  },
+  "a2-11-past-modal-verbs/sections/0/phrases/5/translation": {
+    "text": "aimer",
+    "source": "81c3a945"
+  },
+  "a2-11-past-modal-verbs/sections/1/title": {
+    "text": "La conjugaison",
+    "source": "7f62d222"
+  },
+  "a2-11-past-modal-verbs/sections/1/body": {
+    "text": "[[ich]] et [[er/sie/es]] n’ont pas de terminaison, comme [[war]] :",
+    "source": "82240604"
+  },
+  "a2-11-past-modal-verbs/sections/1/phrases/0/translation": {
+    "text": "singulier",
+    "source": "457015b3"
+  },
+  "a2-11-past-modal-verbs/sections/1/phrases/1/translation": {
+    "text": "pluriel",
+    "source": "47c7fe34"
+  },
+  "a2-11-past-modal-verbs/sections/2/title": {
+    "text": "L’infinitif à la fin",
+    "source": "0225678a"
+  },
+  "a2-11-past-modal-verbs/sections/2/body": {
+    "text": "Comme au présent : le verbe de modalité en deuxième position et l’infinitif à la fin : [[Als Kind musste ich früh ins Bett gehen.]]",
+    "source": "50ddeac9"
+  },
+  "a2-11-past-modal-verbs/examples/0/translation": {
+    "text": "Enfant, je n’avais pas le droit de regarder longtemps la télévision.",
+    "source": "a0814dc2"
+  },
+  "a2-11-past-modal-verbs/examples/1/translation": {
+    "text": "Nous devions faire des devoirs tous les jours.",
+    "source": "fc3c9091"
+  },
+  "a2-11-past-modal-verbs/examples/2/translation": {
+    "text": "Mon frère voulait toujours devenir footballeur.",
+    "source": "f9b1dffc"
+  },
+  "a2-11-past-modal-verbs/examples/3/translation": {
+    "text": "Tu savais déjà lire à six ans ?",
+    "source": "4e8c2779"
+  },
+  "a2-11-past-modal-verbs/examples/4/translation": {
+    "text": "Je n’aimais pas les épinards.",
+    "source": "dd24fd6d"
+  },
+  "a2-11-past-modal-verbs/exercises/0/explanation": {
+    "text": "[[dürfen → durfte]] : sans [[Umlaut]].",
+    "source": "477b246f"
+  },
+  "a2-11-past-modal-verbs/exercises/0/translation": {
+    "text": "Enfant, je n’avais pas le droit d’aller seul en ville.",
+    "source": "5b47cf5b"
+  },
+  "a2-11-past-modal-verbs/exercises/1/explanation": {
+    "text": "[[ich musste]] : sans [[Umlaut]] et sans terminaison après [[-te]].",
+    "source": "3d0918b1"
+  },
+  "a2-11-past-modal-verbs/exercises/1/prompt": {
+    "text": "Quel est le prétérit de [[müssen]] avec [[ich]] ?",
+    "source": "72f38295"
+  },
+  "a2-11-past-modal-verbs/exercises/2/translation": {
+    "text": "Nous voulions voir le film, mais nous n’avions pas le temps.",
+    "source": "77e71fe1"
+  },
+  "a2-11-past-modal-verbs/exercises/3/explanation": {
+    "text": "[[konnte]] en deuxième position, et [[schwimmen]] à la fin.",
+    "source": "e54d7b05"
+  },
+  "a2-11-past-modal-verbs/exercises/3/translation": {
+    "text": "Avant, je ne savais pas nager.",
+    "source": "7c1c883a"
+  },
+  "a2-11-past-modal-verbs/exercises/4/prompt": {
+    "text": "Complète : [[Du ___ doch dein Zimmer aufräumen!]] (sollen, du)",
+    "source": "cd483e4d"
+  },
+  "a2-11-past-modal-verbs/quiz/0/translation": {
+    "text": "À cinq ans, ma fille savait déjà lire.",
+    "source": "4c421f05"
+  },
+  "a2-11-past-modal-verbs/quiz/1/translation": {
+    "text": "Vous deviez vous coucher tôt, non ?",
+    "source": "91700d67"
+  },
+  "a2-11-past-modal-verbs/quiz/2/prompt": {
+    "text": "Quel est le prétérit de [[mögen]] avec [[er]] ?",
+    "source": "ef50650f"
+  },
+  "a2-11-past-modal-verbs/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-11-past-modal-verbs/quiz/4/translation": {
+    "text": "Hier, j’ai dû travailler longtemps.",
+    "source": "cc99804a"
+  },
+  "a2-11-past-modal-verbs/support/0/explanation": {
+    "text": "[[mögen → mochte]]. Attention : [[möchte]] veut dire « je voudrais ».",
+    "source": "cb53320a"
+  },
+  "a2-11-past-modal-verbs/support/0/translation": {
+    "text": "Avant, je n’aimais pas le poisson.",
+    "source": "f204de28"
+  },
+  "a2-11-past-modal-verbs/support/1/prompt": {
+    "text": "Quel est le prétérit de [[können]] avec [[wir]] ?",
+    "source": "ab09e8d9"
+  },
+  "a2-11-past-modal-verbs/support/2/translation": {
+    "text": "Enfant, tu avais le droit de regarder beaucoup la télévision ?",
+    "source": "b13d3906"
+  },
+  "a2-11-past-modal-verbs/support/3/prompt": {
+    "text": "Écris le prétérit de [[wollen]] avec [[ich]]",
+    "source": "152694d4"
+  },
+  "a2-11-past-modal-verbs/support/4/explanation": {
+    "text": "[[sie mussten]], et l’infinitif à la fin.",
+    "source": "22e9ccb3"
+  },
+  "a2-11-past-modal-verbs/support/4/translation": {
+    "text": "Les enfants devaient dormir à l’école maternelle.",
+    "source": "c441f00a"
+  },
+  "a2-11-past-modal-verbs/support/5/translation": {
+    "text": "Il devait être à la maison à huit heures.",
+    "source": "7935aaee"
+  },
+  "a2-11-past-modal-verbs/support/6/explanation": {
+    "text": "[[musste]], sans [[Umlaut]], est le passé. [[müsste]] est une autre forme (« il devrait »).",
+    "source": "cab8757f"
+  },
+  "a2-11-past-modal-verbs/support/6/prompt": {
+    "text": "Quelle est la différence entre [[musste]] et [[müsste]] ?",
+    "source": "35858474"
+  },
+  "a2-11-past-modal-verbs/support/6/answer": {
+    "text": "[[musste]] est au passé : il devait",
+    "source": "e78578be"
+  },
+  "a2-11-past-modal-verbs/support/6/distractors/0": {
+    "text": "il n’y a pas de différence",
+    "source": "48679d68"
+  },
+  "a2-11-past-modal-verbs/support/6/distractors/1": {
+    "text": "[[musste]] est au futur",
+    "source": "1fe10e6d"
+  },
+  "a2-11-past-modal-verbs/support/7/explanation": {
+    "text": "Après le verbe de modalité, l’infinitif est à la fin : [[werden]].",
+    "source": "61edba51"
+  },
+  "a2-11-past-modal-verbs/support/7/translation": {
+    "text": "Enfant, je voulais devenir médecin.",
+    "source": "0390bfdd"
+  },
+  "a2-11-past-modal-verbs/support/8/explanation": {
+    "text": "Par exemple : [[Ich konnte gestern nicht kommen.]]",
+    "source": "19d17dab"
+  },
+  "a2-11-past-modal-verbs/support/8/prompt": {
+    "text": "Où se place l’infinitif avec [[konnte]] ?",
+    "source": "3682dffd"
+  },
+  "a2-11-past-modal-verbs/support/8/answer": {
+    "text": "à la fin de la phrase",
+    "source": "e6672595"
+  },
+  "a2-11-past-modal-verbs/support/8/distractors/0": {
+    "text": "juste après le sujet",
+    "source": "d97822b7"
+  },
+  "a2-11-past-modal-verbs/support/8/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "a2-11-past-modal-verbs/support/9/explanation": {
+    "text": "L’infinitif est à la fin : [[schlafen]].",
+    "source": "6e15db20"
+  },
+  "a2-11-past-modal-verbs/support/9/translation": {
+    "text": "Le dimanche, nous avions le droit de dormir longtemps.",
+    "source": "80bef119"
+  },
+  "a2-11-past-modal-verbs/support/10/prompt": {
+    "text": "Complète : [[Ich musste meiner Mutter ___.]] (aider)",
+    "source": "2bad4d38"
+  },
+  "a2-11-past-modal-verbs/support/11/explanation": {
+    "text": "[[Gestern]] d’abord, puis [[konnte]], puis le sujet, et l’infinitif à la fin.",
+    "source": "7232bf89"
+  },
+  "a2-11-past-modal-verbs/support/11/translation": {
+    "text": "Hier, je n’ai pas pu venir au cours.",
+    "source": "3d717cd2"
+  },
+  "a2-11-past-modal-verbs/support/12/explanation": {
+    "text": "Une question avec un mot en W : le verbe en deuxième position : [[Warum konntest du …]]",
+    "source": "6b689607"
+  },
+  "a2-11-past-modal-verbs/support/12/translation": {
+    "text": "Pourquoi n’as-tu pas pu appeler ?",
+    "source": "ea25dda3"
+  },
+  "a2-11-past-modal-verbs/support/13/explanation": {
+    "text": "[[wollte]] en deuxième position, et [[werden]] à la fin.",
+    "source": "fb10d8ab"
+  },
+  "a2-11-past-modal-verbs/support/13/translation": {
+    "text": "Enfant, je voulais toujours devenir pilote.",
+    "source": "c66ebd7c"
+  },
+  "a2-11-past-modal-verbs/support/14/explanation": {
+    "text": "Le pluriel : [[sie mussten]].",
+    "source": "88d02d78"
+  },
+  "a2-11-past-modal-verbs/support/14/translation": {
+    "text": "Mes parents devaient tout m’expliquer.",
+    "source": "c5495ecd"
+  },
+  "word/konnte/meaning": {
+    "text": "pouvait, savait (prétérit de können)",
+    "source": "f2a0f07e"
+  },
+  "word/konnte/exampleTranslation": {
+    "text": "Enfant, je savais bien nager.",
+    "source": "6f429ea3"
+  },
+  "word/musste/meaning": {
+    "text": "devait, était obligé (de müssen)",
+    "source": "2c88e027"
+  },
+  "word/musste/exampleTranslation": {
+    "text": "Je devais me lever à sept heures tous les jours.",
+    "source": "38717c9c"
+  },
+  "word/wollte/meaning": {
+    "text": "voulait (de wollen)",
+    "source": "4a5b75ee"
+  },
+  "word/wollte/exampleTranslation": {
+    "text": "Avant, je voulais devenir pilote.",
+    "source": "7ce2dc43"
+  },
+  "word/durfte/meaning": {
+    "text": "avait le droit (de dürfen)",
+    "source": "121a2d82"
+  },
+  "word/durfte/exampleTranslation": {
+    "text": "Le week-end, j’avais le droit de me coucher tard.",
+    "source": "292f4265"
+  },
+  "word/sollte/meaning": {
+    "text": "devait, consigne (de sollen)",
+    "source": "68362ced"
+  },
+  "word/sollte/exampleTranslation": {
+    "text": "Je devais toujours ranger ma chambre.",
+    "source": "fdf47d6f"
+  },
+  "word/die Erziehung/meaning": {
+    "text": "l’éducation (des enfants)",
+    "source": "88dc01c4"
+  },
+  "word/die Erziehung/exampleTranslation": {
+    "text": "Chez nous, l’éducation était très stricte.",
+    "source": "c05b982b"
+  },
+  "word/erziehen/meaning": {
+    "text": "élever (un enfant)",
+    "source": "33d45e80"
+  },
+  "word/erziehen/exampleTranslation": {
+    "text": "Ma grand-mère m’a élevé.",
+    "source": "07489858"
+  },
+  "word/streng/meaning": {
+    "text": "strict, sévère",
+    "source": "b1cbf906"
+  },
+  "word/streng/exampleTranslation": {
+    "text": "Mon père était sévère, mais juste.",
+    "source": "f83291c8"
+  },
+  "word/frech/meaning": {
+    "text": "insolent",
+    "source": "0b31d002"
+  },
+  "word/frech/exampleTranslation": {
+    "text": "Ne sois pas si insolent !",
+    "source": "4b6d6b22"
+  },
+  "word/brav/meaning": {
+    "text": "sage, obéissant",
+    "source": "8792d13c"
+  },
+  "word/brav/exampleTranslation": {
+    "text": "Les enfants ont été très sages aujourd’hui.",
+    "source": "cbb5401e"
+  },
+  "word/der Kindergarten/meaning": {
+    "text": "l’école maternelle",
+    "source": "aaba0aa0"
+  },
+  "word/der Kindergarten/exampleTranslation": {
+    "text": "Je suis entré à l’école maternelle à trois ans.",
+    "source": "c480ea34"
+  },
+  "word/die Schulzeit/meaning": {
+    "text": "les années d’école",
+    "source": "731e2cc2"
+  },
+  "word/die Schulzeit/exampleTranslation": {
+    "text": "Mes années d’école étaient belles.",
+    "source": "df895ba5"
+  },
+  "word/der Schüler/meaning": {
+    "text": "l’élève (garçon)",
+    "source": "b5ca9537"
+  },
+  "word/der Schüler/exampleTranslation": {
+    "text": "C’était un bon élève.",
+    "source": "7a7abd53"
+  },
+  "word/die Schülerin/meaning": {
+    "text": "l’élève (fille)",
+    "source": "1869edfc"
+  },
+  "word/die Schülerin/exampleTranslation": {
+    "text": "L’élève a une question.",
+    "source": "466b0a31"
+  },
+  "word/die Klasse/meaning": {
+    "text": "la classe",
+    "source": "bfc91ba1"
+  },
+  "word/die Klasse/exampleTranslation": {
+    "text": "Il y avait trente enfants dans ma classe.",
+    "source": "569170e9"
+  },
+  "word/der Klassenkamerad/meaning": {
+    "text": "le camarade de classe",
+    "source": "f0bc942a"
+  },
+  "word/der Klassenkamerad/exampleTranslation": {
+    "text": "Je vois encore souvent mes camarades de classe.",
+    "source": "708f6ac3"
+  },
+  "word/das Taschengeld/meaning": {
+    "text": "l’argent de poche",
+    "source": "57599943"
+  },
+  "word/das Taschengeld/exampleTranslation": {
+    "text": "Je recevais cinq euros d’argent de poche par semaine.",
+    "source": "7543a6ba"
+  },
+  "word/verbieten/meaning": {
+    "text": "interdire",
+    "source": "1b1faf08"
+  },
+  "word/verbieten/exampleTranslation": {
+    "text": "Ma mère m’a interdit le portable.",
+    "source": "3fc068ab"
+  },
+  "word/erlauben/meaning": {
+    "text": "permettre",
+    "source": "1a1718be"
+  },
+  "word/erlauben/exampleTranslation": {
+    "text": "Mon père me l’a permis.",
+    "source": "ebd49158"
+  },
+  "word/schimpfen/meaning": {
+    "text": "gronder",
+    "source": "6d84bdab"
+  },
+  "word/schimpfen/exampleTranslation": {
+    "text": "La professeure nous a grondés.",
+    "source": "78f2abfb"
+  },
+  "word/aufpassen/meaning": {
+    "text": "faire attention, surveiller",
+    "source": "a3a47829"
+  },
+  "word/aufpassen/exampleTranslation": {
+    "text": "Tu peux surveiller mon petit frère ?",
+    "source": "9d5501bd"
+  },
+  "word/das Verbot/meaning": {
+    "text": "l’interdiction",
+    "source": "ee0d8bf2"
+  },
+  "word/das Verbot/exampleTranslation": {
+    "text": "À la maison, il y avait beaucoup d’interdictions.",
+    "source": "7f2f6aad"
+  },
+  "word/die Strafe/meaning": {
+    "text": "la punition",
+    "source": "b29f24d3"
+  },
+  "word/die Strafe/exampleTranslation": {
+    "text": "Comme punition, je n’avais pas le droit de regarder la télévision.",
+    "source": "17337d4a"
   }
 }
