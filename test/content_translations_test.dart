@@ -124,145 +124,69 @@ void main() {
       });
     }
 
-    // الدروس اللي ترجمتها كملت: ما ترجعش ناقصة (نص عربي تبدّل = ترجمة قديمة).
-    const frenchLessons = [
-      'a0-01-alphabet',
-      'a0-02-greetings',
-      'a0-03-introductions',
-      'a0-04-numbers',
-      'a0-05-colors',
-      'a0-06-days-months',
-      'a0-07-family',
-      'a0-08-pronouns',
-      'a0-09-sein-haben',
-      'a0-10-w-questions',
-      'a1-01-numbers',
-      'a1-02-present-regular',
-      'a1-03-present-irregular',
-      'a1-04-word-order',
-      'a1-05-questions',
-      'a1-06-articles',
-      'a1-07-plural',
-      'a1-08-nominative',
-      'a1-09-accusative',
-      'a1-10-accusative-pronouns',
-      'a1-11-negation',
-      'a1-12-possessives',
-      'a1-13-time',
-      'a1-14-separable-verbs',
-      'a1-15-appointments',
-      'a1-16-modal-verbs-1',
-      'a1-17-modal-verbs-2',
-      'a1-18-weather',
-      'a1-19-food',
-      'a1-20-restaurant',
-      'a1-21-shopping',
-      'a1-22-housing',
-      'a1-23-imperative',
-      'a1-24-transport',
-      'a1-25-work',
-      'a1-26-body',
-      'a1-27-doctor',
-      'a1-28-hobbies',
-      'a1-29-communication',
-      'a1-30-celebrations',
-      'a1-31-travel',
-      'a1-32-perfect-regular',
-      'a1-33-perfect-irregular',
-      'a1-34-perfect-sein',
-      'a1-35-past-sein-haben',
-      'a2-01-dative-articles',
-      'a2-02-dative-pronouns',
-      'a2-03-dative-verbs',
-      'a2-04-dative-prepositions',
-      'a2-05-accusative-prepositions',
-      'a2-06-two-way-location',
-      'a2-07-two-way-direction',
-      'a2-08-time-prepositions',
-      'a2-09-perfect-separable',
-      'a2-10-perfect-mixed',
-      'a2-11-past-modal-verbs',
-      'a2-12-past-narration',
-      'a2-13-comparative',
-      'a2-14-superlative',
-      'a2-15-adjective-definite',
-      'a2-16-adjective-indefinite',
-      'a2-17-adjective-no-article',
-      'a2-18-weil',
-      'a2-19-dass',
-      'a2-20-wenn',
-      'a2-21-indirect-questions',
-      'a2-22-reflexive-verbs',
-      'a2-23-reflexive-prepositions',
-      'a2-24-health',
-      'a2-25-hospital',
-      'a2-26-job-search',
-      'a2-27-workplace',
-      'a2-28-travel-planning',
-      'a2-29-travel-problems',
-      'a2-30-flat-hunting',
-      'a2-31-house-rules',
-      'a2-32-authorities',
-      'a2-33-family-celebrations',
-      'a2-34-customs',
-      'a2-35-future',
-    ];
-    final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
-    // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).
-    final frenchLevels = Course.levels.take(3).toList(); // A0 وA1 وA2
-    final frenchExams = [
-      for (final l in frenchLevels)
-        for (final e in l.levelExams) e.id,
-    ];
-    for (final id in frenchExams) {
-      test('الفرنسية: $id مترجم كامل', () {
-        final keys = [
-          for (final k in all.keys)
-            if (k.startsWith('$id/')) k,
-        ];
+    // المستويات اللي ترجمتها كملت: ما ترجعش ناقصة (نص عربي تبدّل = ترجمة
+    // قديمة). كي يكمل مستوى جديد يتزاد هنا.
+    const complete = {
+      AppLanguage.french: ['A0', 'A1', 'A2'],
+      AppLanguage.english: <String>[],
+    };
+    for (final MapEntry(key: lang, value: codes) in complete.entries) {
+      final done = _readFolder(
+        Directory(ContentTranslations.folder(lang.code)),
+      );
+
+      void expectComplete(Iterable<String> keys) {
         expect(keys, isNotEmpty);
         for (final k in keys) {
-          expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
+          expect(done.lookup(k, all[k]!), isNotNull, reason: k);
         }
+      }
+
+      test('${lang.code}: أسماء المستويات ووصفها مترجمة', () {
+        expectComplete([
+          for (final l in Course.levels) ...[
+            'level/${l.code}/title',
+            'level/${l.code}/description',
+          ],
+        ]);
       });
-    }
 
-    test('الفرنسية: اسم المستوى A0 ووصفو مترجمين', () {
-      for (final k in ['level/A0/title', 'level/A0/description']) {
-        expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
-      }
-    });
-
-    test('الفرنسية: عناوين نصوص القراءة في A0 وA1 وA2 مترجمة', () {
-      final keys = [
-        for (final l in frenchLevels)
-          for (final r in l.readings) '${r.id}/titleTranslation',
-      ];
-      expect(keys, hasLength(50));
-      for (final k in keys) {
-        expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
-      }
-    });
-
-    for (final id in frenchLessons) {
-      test('الفرنسية: $id مترجم كامل (الشرح والتمارين والكلمات)', () {
-        final lesson = Course.levels
-            .expand((l) => l.lessons)
-            .firstWhere((l) => l.id == id);
-        final keys = courseStrings([
-          LevelDefinition(
-            code: 'X',
-            title: '',
-            description: '',
-            targetWeeks: 1,
-            lessons: [lesson],
-          ),
-        ]).keys;
-        expect(keys, isNotEmpty);
-        for (final k in keys) {
-          expect(fr.lookup(k, all[k]!), isNotNull, reason: k);
+      for (final level in Course.levels.where((l) => codes.contains(l.code))) {
+        for (final exam in level.levelExams) {
+          test('${lang.code}: ${exam.id} مترجم كامل', () {
+            expectComplete(all.keys.where((k) => k.startsWith('${exam.id}/')));
+          });
         }
-      });
+
+        test('${lang.code}: عناوين نصوص القراءة في ${level.code} مترجمة', () {
+          expectComplete([
+            for (final r in level.readings) '${r.id}/titleTranslation',
+          ]);
+        });
+
+        for (final lesson in level.lessons) {
+          test('${lang.code}: ${lesson.id} مترجم كامل', () {
+            expectComplete(
+              courseStrings([
+                LevelDefinition(
+                  code: 'X',
+                  title: '',
+                  description: '',
+                  targetWeeks: 1,
+                  lessons: [lesson],
+                ),
+              ]).keys,
+            );
+          });
+        }
+      }
+
+      // الامتحانات التدريبية الجاهزة.
+      for (final exam in ExamCatalog.all) {
+        test('${lang.code}: ${exam.id} مترجم كامل', () {
+          expectComplete(all.keys.where((k) => k.startsWith('${exam.id}/')));
+        });
+      }
     }
   });
 }
