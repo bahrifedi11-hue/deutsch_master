@@ -2,5 +2,437 @@
   "a2-15-adjective-definite/title": {
     "text": "Les terminaisons de l’adjectif après der/die/das",
     "source": "0211997a"
+  },
+  "a2-15-adjective-definite/sections/0/title": {
+    "text": "L’adjectif devant le nom",
+    "source": "c0dde99f"
+  },
+  "a2-15-adjective-definite/sections/0/body": {
+    "text": "Après le verbe, l’adjectif ne change pas : [[Der Mann ist groß.]]\nMais devant le nom, il prend une terminaison. Après [[der/die/das]], c’est seulement [[-e]] ou [[-en]] :\n[[der große Mann]], [[den großen Mann]].",
+    "source": "9b56d36e"
+  },
+  "a2-15-adjective-definite/sections/1/title": {
+    "text": "Quand met-on -e ?",
+    "source": "53bde252"
+  },
+  "a2-15-adjective-definite/sections/1/body": {
+    "text": "[[-e]] au nominatif singulier, toujours, et à l’accusatif pour le féminin et le neutre :",
+    "source": "9c660e8e"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/0/translation": {
+    "text": "le grand homme (nominatif)",
+    "source": "d2965495"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/1/translation": {
+    "text": "la femme blonde",
+    "source": "1b81b5b4"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/2/translation": {
+    "text": "le petit enfant",
+    "source": "f42b253c"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/3/translation": {
+    "text": "Je vois la femme blonde. (accusatif)",
+    "source": "726e8d54"
+  },
+  "a2-15-adjective-definite/sections/1/phrases/4/translation": {
+    "text": "Je vois le petit enfant. (accusatif)",
+    "source": "459d4a84"
+  },
+  "a2-15-adjective-definite/sections/2/title": {
+    "text": "Partout ailleurs : -en",
+    "source": "bb9b07b3"
+  },
+  "a2-15-adjective-definite/sections/2/body": {
+    "text": "À l’accusatif masculin, à tout le datif et à tout le pluriel :\n[[Ich kenne den großen Mann.]]\n[[mit dem kleinen Kind]], [[mit der blonden Frau]]\n[[die jungen Leute]].\nEt [[dieser]] et [[welcher]] sont comme [[der]] : [[dieser junge Mann]], [[Welche neue Frisur?]]",
+    "source": "2fbba34b"
+  },
+  "a2-15-adjective-definite/examples/0/translation": {
+    "text": "Le jeune homme a une longue barbe.",
+    "source": "9ee930fd"
+  },
+  "a2-15-adjective-definite/examples/1/translation": {
+    "text": "La femme mince aux cheveux bouclés est ma professeure.",
+    "source": "1e203ccb"
+  },
+  "a2-15-adjective-definite/examples/2/translation": {
+    "text": "Tu connais la jolie fille ?",
+    "source": "241cd1e9"
+  },
+  "a2-15-adjective-definite/examples/3/translation": {
+    "text": "Je parle avec le nouveau collègue.",
+    "source": "23717215"
+  },
+  "a2-15-adjective-definite/examples/4/translation": {
+    "text": "Ce vieil homme est très gentil.",
+    "source": "6712febf"
+  },
+  "a2-15-adjective-definite/exercises/0/explanation": {
+    "text": "Au nominatif singulier, après [[der]] : [[-e]].",
+    "source": "030d2233"
+  },
+  "a2-15-adjective-definite/exercises/0/translation": {
+    "text": "Le grand homme est mon voisin.",
+    "source": "2d032fda"
+  },
+  "a2-15-adjective-definite/exercises/1/explanation": {
+    "text": "À l’accusatif masculin ([[den]]) : [[-en]].",
+    "source": "de953a39"
+  },
+  "a2-15-adjective-definite/exercises/1/prompt": {
+    "text": "Complète : [[Ich kenne den ___ Mann.]]",
+    "source": "5863c6cc"
+  },
+  "a2-15-adjective-definite/exercises/2/explanation": {
+    "text": "Après [[mit]] (Dativ) : toujours [[-en]].",
+    "source": "d64709cb"
+  },
+  "a2-15-adjective-definite/exercises/2/translation": {
+    "text": "J’habite avec la femme gentille.",
+    "source": "d9ba9a2a"
+  },
+  "a2-15-adjective-definite/exercises/3/explanation": {
+    "text": "Au nominatif féminin : [[die blonde Frau]].",
+    "source": "f08b22f2"
+  },
+  "a2-15-adjective-definite/exercises/3/translation": {
+    "text": "La femme blonde porte des lunettes.",
+    "source": "f23e2f1c"
+  },
+  "a2-15-adjective-definite/exercises/4/explanation": {
+    "text": "À l’accusatif, le neutre est comme au nominatif : [[das kleine Kind]].",
+    "source": "4ce3530d"
+  },
+  "a2-15-adjective-definite/exercises/4/prompt": {
+    "text": "Complète : [[Siehst du das ___ Kind?]] (klein)",
+    "source": "e1d523ee"
+  },
+  "a2-15-adjective-definite/quiz/0/translation": {
+    "text": "La petite fille s’appelle Mia.",
+    "source": "20ace0ef"
+  },
+  "a2-15-adjective-definite/quiz/1/translation": {
+    "text": "J’aime bien la nouvelle coiffure.",
+    "source": "9993a485"
+  },
+  "a2-15-adjective-definite/quiz/2/translation": {
+    "text": "Nous cherchons le grand homme chauve.",
+    "source": "5fd297c6"
+  },
+  "a2-15-adjective-definite/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "a2-15-adjective-definite/quiz/4/translation": {
+    "text": "Les jeunes gens là-bas sont étudiants.",
+    "source": "a56cac39"
+  },
+  "a2-15-adjective-definite/support/0/explanation": {
+    "text": "Au nominatif féminin : [[-e]].",
+    "source": "7d0981a0"
+  },
+  "a2-15-adjective-definite/support/0/translation": {
+    "text": "La femme mince est ma tante.",
+    "source": "1ac5891a"
+  },
+  "a2-15-adjective-definite/support/1/explanation": {
+    "text": "Il y a seulement cinq cas avec [[-e]] ; partout ailleurs, c’est [[-en]].",
+    "source": "a750567e"
+  },
+  "a2-15-adjective-definite/support/1/prompt": {
+    "text": "Quand l’adjectif se termine-t-il par [[-e]] après [[der/die/das]] ?",
+    "source": "76d43c1e"
+  },
+  "a2-15-adjective-definite/support/1/answer": {
+    "text": "au nominatif singulier, et à l’accusatif féminin et neutre",
+    "source": "16234782"
+  },
+  "a2-15-adjective-definite/support/1/distractors/0": {
+    "text": "à tout le pluriel",
+    "source": "269aba4c"
+  },
+  "a2-15-adjective-definite/support/1/distractors/1": {
+    "text": "après [[mit]] et les prépositions avec le datif",
+    "source": "f2d0baa3"
+  },
+  "a2-15-adjective-definite/support/2/explanation": {
+    "text": "Au nominatif neutre : [[das alte Haus]].",
+    "source": "ddbf0295"
+  },
+  "a2-15-adjective-definite/support/2/translation": {
+    "text": "La vieille maison est à papi.",
+    "source": "eaa2fbb8"
+  },
+  "a2-15-adjective-definite/support/3/explanation": {
+    "text": "À l’accusatif, le féminin est comme au nominatif : [[die blaue Jacke]].",
+    "source": "23032fa2"
+  },
+  "a2-15-adjective-definite/support/3/prompt": {
+    "text": "Complète : [[Ich nehme die ___ Jacke.]] (blau)",
+    "source": "23c7e218"
+  },
+  "a2-15-adjective-definite/support/4/explanation": {
+    "text": "Au nominatif masculin : [[der alte Mann]].",
+    "source": "45d4541a"
+  },
+  "a2-15-adjective-definite/support/4/translation": {
+    "text": "Le vieil homme a une barbe blanche.",
+    "source": "cef2822a"
+  },
+  "a2-15-adjective-definite/support/5/explanation": {
+    "text": "[[dieser]] est comme [[der]] : [[-e]] au nominatif.",
+    "source": "dadb50c6"
+  },
+  "a2-15-adjective-definite/support/5/translation": {
+    "text": "Cet acteur séduisant est très célèbre.",
+    "source": "17e95f0b"
+  },
+  "a2-15-adjective-definite/support/6/explanation": {
+    "text": "À l’accusatif neutre : [[das rote Kleid]].",
+    "source": "f208280b"
+  },
+  "a2-15-adjective-definite/support/6/prompt": {
+    "text": "Complète : [[Ich finde das ___ Kleid schön.]]",
+    "source": "205c13e2"
+  },
+  "a2-15-adjective-definite/support/7/explanation": {
+    "text": "À l’accusatif masculin : [[den neuen Lehrer]].",
+    "source": "91fc280f"
+  },
+  "a2-15-adjective-definite/support/7/translation": {
+    "text": "Tu connais le nouveau professeur ?",
+    "source": "4ec23a36"
+  },
+  "a2-15-adjective-definite/support/8/explanation": {
+    "text": "Au datif, toujours [[-en]].",
+    "source": "2efd8f73"
+  },
+  "a2-15-adjective-definite/support/8/prompt": {
+    "text": "Quelle forme est correcte ?",
+    "source": "493bbdc4"
+  },
+  "a2-15-adjective-definite/support/9/explanation": {
+    "text": "Au pluriel, après [[die]] : [[-en]].",
+    "source": "d775bb9b"
+  },
+  "a2-15-adjective-definite/support/9/translation": {
+    "text": "Les petits enfants jouent au parc.",
+    "source": "662e5b5b"
+  },
+  "a2-15-adjective-definite/support/10/explanation": {
+    "text": "Le datif pluriel : [[mit den lockigen Haaren]].",
+    "source": "537c37c1"
+  },
+  "a2-15-adjective-definite/support/10/prompt": {
+    "text": "Complète : [[Das Mädchen mit den ___ Haaren]] (lockig)",
+    "source": "e0416d40"
+  },
+  "a2-15-adjective-definite/support/11/translation": {
+    "text": "J’aide la vieille dame.",
+    "source": "aafa0d33"
+  },
+  "a2-15-adjective-definite/support/12/translation": {
+    "text": "Il parle avec le jeune policier.",
+    "source": "72e69bc0"
+  },
+  "a2-15-adjective-definite/support/13/explanation": {
+    "text": "Au pluriel : [[-en]].",
+    "source": "328d29b4"
+  },
+  "a2-15-adjective-definite/support/13/prompt": {
+    "text": "Complète : [[Wir besuchen die ___ Großeltern.]]",
+    "source": "b9b71e5d"
+  },
+  "a2-15-adjective-definite/support/14/explanation": {
+    "text": "[[welchen]] est comme [[den]] : [[-en]].",
+    "source": "b14e595c"
+  },
+  "a2-15-adjective-definite/support/14/translation": {
+    "text": "De quel grand homme parles-tu ?",
+    "source": "2d8aac4d"
+  },
+  "word/aussehen/meaning": {
+    "text": "avoir l’air",
+    "source": "65e2f4a3"
+  },
+  "word/aussehen/exampleTranslation": {
+    "text": "Tu as l’air très fatigué aujourd’hui.",
+    "source": "e71191c1"
+  },
+  "word/das Aussehen/meaning": {
+    "text": "l’apparence",
+    "source": "fa27b918"
+  },
+  "word/das Aussehen/exampleTranslation": {
+    "text": "L’apparence n’est pas si importante.",
+    "source": "e0ef600d"
+  },
+  "word/hübsch/meaning": {
+    "text": "joli",
+    "source": "f11c1155"
+  },
+  "word/hübsch/exampleTranslation": {
+    "text": "La jolie femme est ma cousine.",
+    "source": "5874e42f"
+  },
+  "word/attraktiv/meaning": {
+    "text": "séduisant",
+    "source": "bef23faa"
+  },
+  "word/attraktiv/exampleTranslation": {
+    "text": "L’acteur séduisant vient de Vienne.",
+    "source": "9a1794cd"
+  },
+  "word/schlank/meaning": {
+    "text": "mince",
+    "source": "a6b4d54c"
+  },
+  "word/schlank/exampleTranslation": {
+    "text": "La femme mince porte une robe rouge.",
+    "source": "7d9fd904"
+  },
+  "word/lockig/meaning": {
+    "text": "bouclé, frisé",
+    "source": "c763acb6"
+  },
+  "word/lockig/exampleTranslation": {
+    "text": "La fille aux cheveux bouclés s’appelle Lina.",
+    "source": "af25dd3e"
+  },
+  "word/glatt/meaning": {
+    "text": "lisse, raide (cheveux)",
+    "source": "4146963d"
+  },
+  "word/glatt/exampleTranslation": {
+    "text": "Elle a de longs cheveux raides.",
+    "source": "22c2afac"
+  },
+  "word/der Bart/meaning": {
+    "text": "la barbe",
+    "source": "0bdc64ab"
+  },
+  "word/der Bart/exampleTranslation": {
+    "text": "L’homme à la longue barbe est mon oncle.",
+    "source": "d464f65e"
+  },
+  "word/die Glatze/meaning": {
+    "text": "la calvitie",
+    "source": "d7825073"
+  },
+  "word/die Glatze/exampleTranslation": {
+    "text": "Papi est chauve.",
+    "source": "30fd6847"
+  },
+  "word/die Frisur/meaning": {
+    "text": "la coiffure",
+    "source": "f5f08baa"
+  },
+  "word/die Frisur/exampleTranslation": {
+    "text": "La nouvelle coiffure te va bien.",
+    "source": "dd0d8cb7"
+  },
+  "word/die Figur/meaning": {
+    "text": "la silhouette",
+    "source": "bb7d3090"
+  },
+  "word/die Figur/exampleTranslation": {
+    "text": "Il a une silhouette sportive.",
+    "source": "9c923f71"
+  },
+  "word/jung/meaning": {
+    "text": "jeune",
+    "source": "0d373a5c"
+  },
+  "word/jung/exampleTranslation": {
+    "text": "Le jeune homme attend le bus.",
+    "source": "dcf545ef"
+  },
+  "word/mittelgroß/meaning": {
+    "text": "de taille moyenne",
+    "source": "29824057"
+  },
+  "word/mittelgroß/exampleTranslation": {
+    "text": "Le voleur était mince et de taille moyenne.",
+    "source": "5d730be8"
+  },
+  "word/die Stirn/meaning": {
+    "text": "le front",
+    "source": "46a4d2ea"
+  },
+  "word/die Stirn/exampleTranslation": {
+    "text": "Il a un front haut.",
+    "source": "f35db727"
+  },
+  "word/die Lippe/meaning": {
+    "text": "la lèvre",
+    "source": "9f49e8f8"
+  },
+  "word/die Lippe/exampleTranslation": {
+    "text": "En hiver, j’ai les lèvres sèches.",
+    "source": "0348b80d"
+  },
+  "word/die Wange/meaning": {
+    "text": "la joue",
+    "source": "7e3bf840"
+  },
+  "word/die Wange/exampleTranslation": {
+    "text": "Le bébé a les joues rouges.",
+    "source": "a1d5dca6"
+  },
+  "word/das Kinn/meaning": {
+    "text": "le menton",
+    "source": "7f975915"
+  },
+  "word/das Kinn/exampleTranslation": {
+    "text": "Il a une petite cicatrice au menton.",
+    "source": "40604e10"
+  },
+  "word/die Augenbraue/meaning": {
+    "text": "le sourcil",
+    "source": "352c8b63"
+  },
+  "word/die Augenbraue/exampleTranslation": {
+    "text": "Elle a les sourcils foncés.",
+    "source": "6f69e5d6"
+  },
+  "word/der Zopf/meaning": {
+    "text": "la tresse",
+    "source": "24466e42"
+  },
+  "word/der Zopf/exampleTranslation": {
+    "text": "La petite fille porte deux tresses.",
+    "source": "181bf551"
+  },
+  "word/die Tätowierung/meaning": {
+    "text": "le tatouage",
+    "source": "848d40ca"
+  },
+  "word/die Tätowierung/exampleTranslation": {
+    "text": "Le tatouage sur son bras est nouveau.",
+    "source": "88c91078"
+  },
+  "word/ähnlich/meaning": {
+    "text": "ressemblant, semblable",
+    "source": "09b29bde"
+  },
+  "word/ähnlich/exampleTranslation": {
+    "text": "Tu ressembles beaucoup à ta mère.",
+    "source": "3b74be50"
+  },
+  "word/erkennen/meaning": {
+    "text": "reconnaître",
+    "source": "3a6421e4"
+  },
+  "word/erkennen/exampleTranslation": {
+    "text": "Avec tes nouvelles lunettes, je ne t’ai pas reconnu.",
+    "source": "686f3080"
+  },
+  "word/beschreiben/meaning": {
+    "text": "décrire",
+    "source": "fe06f5e3"
+  },
+  "word/beschreiben/exampleTranslation": {
+    "text": "Pouvez-vous décrire l’homme ?",
+    "source": "7f72be9a"
   }
 }

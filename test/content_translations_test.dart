@@ -183,6 +183,8 @@ void main() {
       'a2-10-perfect-mixed',
       'a2-11-past-modal-verbs',
       'a2-12-past-narration',
+      'a2-13-comparative',
+      'a2-14-superlative',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).

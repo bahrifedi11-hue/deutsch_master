@@ -2,5 +2,397 @@
   "a2-14-superlative/title": {
     "text": "Le superlatif",
     "source": "5c6bf23c"
+  },
+  "a2-14-superlative/sections/0/body": {
+    "text": "Après le verbe, on utilise [[am]] + l’adjectif + [[-sten]] :\n[[Der Nil ist am längsten.]] (le Nil est le plus long)\nAprès [[-d, -t, -s, -ß, -z]], on ajoute un [[e]] : [[am ältesten]], [[am heißesten]].",
+    "source": "45edd2bc"
+  },
+  "a2-14-superlative/sections/1/title": {
+    "text": "Devant le nom : der/die/das … -ste",
+    "source": "8d31e8a1"
+  },
+  "a2-14-superlative/sections/1/body": {
+    "text": "Devant le nom, on met l’article, et l’adjectif se termine par [[-ste]] (ou [[-sten]] dans les autres cas) :\n[[der höchste Berg]], [[die größte Wüste]], [[das kälteste Land]]\n[[in der größten Stadt]].",
+    "source": "4358e58a"
+  },
+  "a2-14-superlative/sections/2/title": {
+    "text": "Les formes irrégulières",
+    "source": "125fa94d"
+  },
+  "a2-14-superlative/sections/2/body": {
+    "text": "Apprends ces formes :",
+    "source": "a3b5109b"
+  },
+  "a2-14-superlative/sections/2/phrases/0/translation": {
+    "text": "le meilleur, le mieux",
+    "source": "7f0a5b75"
+  },
+  "a2-14-superlative/sections/2/phrases/1/translation": {
+    "text": "le plus (quantité)",
+    "source": "f6c2d8f2"
+  },
+  "a2-14-superlative/sections/2/phrases/2/translation": {
+    "text": "ce qu’on préfère",
+    "source": "da17168d"
+  },
+  "a2-14-superlative/sections/2/phrases/3/translation": {
+    "text": "le plus haut",
+    "source": "291a82e0"
+  },
+  "a2-14-superlative/sections/2/phrases/4/translation": {
+    "text": "le plus proche",
+    "source": "3e901acc"
+  },
+  "a2-14-superlative/sections/2/phrases/5/translation": {
+    "text": "le plus grand",
+    "source": "3aaa7e47"
+  },
+  "a2-14-superlative/examples/0/translation": {
+    "text": "Le Sahara est le plus grand désert d’Afrique.",
+    "source": "96f7dc0b"
+  },
+  "a2-14-superlative/examples/1/translation": {
+    "text": "Quelle montagne est la plus haute ?",
+    "source": "bd593dad"
+  },
+  "a2-14-superlative/examples/2/translation": {
+    "text": "C’est en juillet qu’il fait le plus chaud.",
+    "source": "4a3218ae"
+  },
+  "a2-14-superlative/examples/3/translation": {
+    "text": "Le Pacifique est l’océan le plus profond du monde.",
+    "source": "b049557e"
+  },
+  "a2-14-superlative/examples/4/translation": {
+    "text": "Ce que je préfère, c’est voyager sur la côte.",
+    "source": "36cd42c4"
+  },
+  "a2-14-superlative/exercises/0/translation": {
+    "text": "Le Nil est le plus long.",
+    "source": "4c8ddba7"
+  },
+  "a2-14-superlative/exercises/1/explanation": {
+    "text": "Une forme irrégulière : [[gut → am besten]].",
+    "source": "5ffcfbea"
+  },
+  "a2-14-superlative/exercises/1/prompt": {
+    "text": "Quel est le superlatif de [[gut]] ?",
+    "source": "9d3c7643"
+  },
+  "a2-14-superlative/exercises/2/explanation": {
+    "text": "Devant le nom, au nominatif : [[der größte Kontinent]].",
+    "source": "e3dad311"
+  },
+  "a2-14-superlative/exercises/2/translation": {
+    "text": "L’Asie est le plus grand continent.",
+    "source": "6d6332a4"
+  },
+  "a2-14-superlative/exercises/3/explanation": {
+    "text": "[[kalt → am kältesten]] (avec un [[e]] après [[-t]]).",
+    "source": "6ab71e02"
+  },
+  "a2-14-superlative/exercises/3/translation": {
+    "text": "C’est en hiver qu’il fait le plus froid.",
+    "source": "1af02d64"
+  },
+  "a2-14-superlative/exercises/4/prompt": {
+    "text": "Complète : [[Welcher Berg ist am ___?]] (hoch)",
+    "source": "ad3c25ea"
+  },
+  "a2-14-superlative/quiz/0/translation": {
+    "text": "C’est en août qu’il fait le plus chaud ici.",
+    "source": "05f471c3"
+  },
+  "a2-14-superlative/quiz/1/translation": {
+    "text": "Qui de vous est le plus âgé ?",
+    "source": "ac9742f9"
+  },
+  "a2-14-superlative/quiz/2/prompt": {
+    "text": "Quel est le superlatif de [[viel]] ?",
+    "source": "f19834af"
+  },
+  "a2-14-superlative/quiz/3/translation": {
+    "text": "La Zugspitze est la plus haute montagne d’Allemagne.",
+    "source": "d03a0548"
+  },
+  "a2-14-superlative/quiz/4/translation": {
+    "text": "Tokyo est l’une des plus grandes villes du monde.",
+    "source": "41bc14df"
+  },
+  "a2-14-superlative/support/0/translation": {
+    "text": "L’avion est le plus rapide.",
+    "source": "ef5ef01c"
+  },
+  "a2-14-superlative/support/1/explanation": {
+    "text": "Comme [[am ältesten]], [[am heißesten]].",
+    "source": "cb6767c6"
+  },
+  "a2-14-superlative/support/1/prompt": {
+    "text": "Quand ajoute-t-on un [[e]] devant [[-sten]] ?",
+    "source": "ddff2373"
+  },
+  "a2-14-superlative/support/1/answer": {
+    "text": "après [[-d, -t, -s, -ß, -z]]",
+    "source": "426e38a1"
+  },
+  "a2-14-superlative/support/1/distractors/0": {
+    "text": "toujours",
+    "source": "d8394014"
+  },
+  "a2-14-superlative/support/1/distractors/1": {
+    "text": "après chaque voyelle",
+    "source": "ebe3e6e7"
+  },
+  "a2-14-superlative/support/2/translation": {
+    "text": "Ce lac est le plus profond.",
+    "source": "e9c641c5"
+  },
+  "a2-14-superlative/support/3/prompt": {
+    "text": "Complète : [[Im Januar ist es am ___.]] (kalt)",
+    "source": "611adfde"
+  },
+  "a2-14-superlative/support/4/explanation": {
+    "text": "[[am höchsten]] après le verbe.",
+    "source": "faf7c4ab"
+  },
+  "a2-14-superlative/support/4/translation": {
+    "text": "La tour de Dubaï est la plus haute.",
+    "source": "d1fb0159"
+  },
+  "a2-14-superlative/support/5/translation": {
+    "text": "Ce que je préfère manger, c’est le couscous.",
+    "source": "45d96267"
+  },
+  "a2-14-superlative/support/6/prompt": {
+    "text": "Quel est le superlatif de [[nah]] ?",
+    "source": "8a700ae8"
+  },
+  "a2-14-superlative/support/7/translation": {
+    "text": "Qui a le plus de points ?",
+    "source": "46537601"
+  },
+  "a2-14-superlative/support/8/prompt": {
+    "text": "Écris le superlatif de [[gut]] (avec am)",
+    "source": "9e7d0542"
+  },
+  "a2-14-superlative/support/9/translation": {
+    "text": "Cet hôtel est le meilleur.",
+    "source": "2c55496e"
+  },
+  "a2-14-superlative/support/10/explanation": {
+    "text": "Au nominatif : [[die größte Wüste]].",
+    "source": "2ee9abd8"
+  },
+  "a2-14-superlative/support/10/translation": {
+    "text": "Le Sahara est le plus grand désert d’Afrique.",
+    "source": "96f7dc0b"
+  },
+  "a2-14-superlative/support/11/explanation": {
+    "text": "Devant le nom, sans [[am]] : [[der längste Fluss]].",
+    "source": "7a820c7b"
+  },
+  "a2-14-superlative/support/11/prompt": {
+    "text": "Quelle forme est correcte ?",
+    "source": "493bbdc4"
+  },
+  "a2-14-superlative/support/12/explanation": {
+    "text": "Après [[in der]] (Dativ) : [[-sten]].",
+    "source": "7580e8dd"
+  },
+  "a2-14-superlative/support/12/translation": {
+    "text": "Nous habitons dans la plus petite ville du pays.",
+    "source": "75da39a7"
+  },
+  "a2-14-superlative/support/13/prompt": {
+    "text": "Complète : [[Das ist das ___ Haus im Dorf.]] (alt)",
+    "source": "d92dd6cc"
+  },
+  "a2-14-superlative/support/14/translation": {
+    "text": "Berlin est la plus grande ville d’Allemagne.",
+    "source": "3df4b73e"
+  },
+  "word/am meisten/meaning": {
+    "text": "le plus (quantité)",
+    "source": "f6c2d8f2"
+  },
+  "word/am meisten/exampleTranslation": {
+    "text": "Qui a lu le plus ?",
+    "source": "c31247b4"
+  },
+  "word/der Kontinent/meaning": {
+    "text": "le continent",
+    "source": "79e03b59"
+  },
+  "word/der Kontinent/exampleTranslation": {
+    "text": "L’Asie est le plus grand continent.",
+    "source": "6d6332a4"
+  },
+  "word/die Welt/meaning": {
+    "text": "le monde",
+    "source": "5fea0768"
+  },
+  "word/die Welt/exampleTranslation": {
+    "text": "Il voudrait faire le tour du monde.",
+    "source": "b87865bf"
+  },
+  "word/die Erde/meaning": {
+    "text": "la Terre",
+    "source": "88ecf856"
+  },
+  "word/die Erde/exampleTranslation": {
+    "text": "La Terre tourne autour du Soleil.",
+    "source": "893fa4e2"
+  },
+  "word/die Wüste/meaning": {
+    "text": "le désert",
+    "source": "aa94d578"
+  },
+  "word/die Wüste/exampleTranslation": {
+    "text": "Le Sahara est le plus grand désert d’Afrique.",
+    "source": "96f7dc0b"
+  },
+  "word/der Ozean/meaning": {
+    "text": "l’océan",
+    "source": "07d34b1e"
+  },
+  "word/der Ozean/exampleTranslation": {
+    "text": "Le Pacifique est le plus grand océan.",
+    "source": "d94eb791"
+  },
+  "word/das Gebirge/meaning": {
+    "text": "la chaîne de montagnes",
+    "source": "b230f78e"
+  },
+  "word/das Gebirge/exampleTranslation": {
+    "text": "En hiver, il y a de la neige dans l’Atlas.",
+    "source": "a2d1f538"
+  },
+  "word/der Gipfel/meaning": {
+    "text": "le sommet",
+    "source": "1d79255d"
+  },
+  "word/der Gipfel/exampleTranslation": {
+    "text": "Du sommet, on voit la mer.",
+    "source": "b5fa1bf0"
+  },
+  "word/das Tal/meaning": {
+    "text": "la vallée",
+    "source": "ae116c4e"
+  },
+  "word/das Tal/exampleTranslation": {
+    "text": "Le village est dans une vallée.",
+    "source": "cde256ed"
+  },
+  "word/die Küste/meaning": {
+    "text": "la côte",
+    "source": "9dfb8b6f"
+  },
+  "word/die Küste/exampleTranslation": {
+    "text": "Sur la côte, il fait très chaud en été.",
+    "source": "d1030acc"
+  },
+  "word/der Norden/meaning": {
+    "text": "le nord",
+    "source": "b3998923"
+  },
+  "word/der Norden/exampleTranslation": {
+    "text": "Hambourg est dans le nord.",
+    "source": "5a92066f"
+  },
+  "word/der Süden/meaning": {
+    "text": "le sud",
+    "source": "36722623"
+  },
+  "word/der Süden/exampleTranslation": {
+    "text": "Il fait plus chaud dans le sud.",
+    "source": "f7640bf2"
+  },
+  "word/der Osten/meaning": {
+    "text": "l’est",
+    "source": "eb945c65"
+  },
+  "word/der Osten/exampleTranslation": {
+    "text": "Le soleil se lève à l’est.",
+    "source": "314ca263"
+  },
+  "word/der Westen/meaning": {
+    "text": "l’ouest",
+    "source": "9571bfdc"
+  },
+  "word/der Westen/exampleTranslation": {
+    "text": "Cologne est dans l’ouest de l’Allemagne.",
+    "source": "925d2ea3"
+  },
+  "word/tief/meaning": {
+    "text": "profond",
+    "source": "54ed3da8"
+  },
+  "word/tief/exampleTranslation": {
+    "text": "Le lac est très profond.",
+    "source": "e4701c09"
+  },
+  "word/der Rekord/meaning": {
+    "text": "le record",
+    "source": "14ffb5f2"
+  },
+  "word/der Rekord/exampleTranslation": {
+    "text": "Elle a établi un nouveau record.",
+    "source": "c3e13356"
+  },
+  "word/berühmt/meaning": {
+    "text": "célèbre",
+    "source": "9fb4fda9"
+  },
+  "word/berühmt/exampleTranslation": {
+    "text": "La tour est très célèbre.",
+    "source": "b4e8b9e2"
+  },
+  "word/die Bevölkerung/meaning": {
+    "text": "la population",
+    "source": "ef2d72f8"
+  },
+  "word/die Bevölkerung/exampleTranslation": {
+    "text": "La population augmente chaque année.",
+    "source": "76150131"
+  },
+  "word/der Kilometer/meaning": {
+    "text": "le kilomètre",
+    "source": "740b8999"
+  },
+  "word/der Kilometer/exampleTranslation": {
+    "text": "La côte est à 200 kilomètres.",
+    "source": "47cdbe55"
+  },
+  "word/der Meter/meaning": {
+    "text": "le mètre",
+    "source": "bf95180e"
+  },
+  "word/der Meter/exampleTranslation": {
+    "text": "La tour fait 300 mètres de haut.",
+    "source": "a0b62116"
+  },
+  "word/die Fläche/meaning": {
+    "text": "la surface, la superficie",
+    "source": "f8eb8803"
+  },
+  "word/die Fläche/exampleTranslation": {
+    "text": "La Russie a la plus grande superficie.",
+    "source": "a264774d"
+  },
+  "word/der Teil/meaning": {
+    "text": "la partie",
+    "source": "d29c5248"
+  },
+  "word/der Teil/exampleTranslation": {
+    "text": "Une partie de la ville est au bord du fleuve.",
+    "source": "acd95b0f"
+  },
+  "word/Europa/meaning": {
+    "text": "l’Europe",
+    "source": "325edfc2"
+  },
+  "word/Europa/exampleTranslation": {
+    "text": "La Volga est le plus long fleuve d’Europe.",
+    "source": "568c7bc6"
   }
 }
