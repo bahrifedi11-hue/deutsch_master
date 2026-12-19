@@ -1,0 +1,442 @@
+{
+  "a1-06-articles/title": {
+    "text": "Definite and indefinite articles",
+    "source": "f6f999e6"
+  },
+  "a1-06-articles/sections/0/title": {
+    "text": "Three genders",
+    "source": "d93b86b0"
+  },
+  "a1-06-articles/sections/0/body": {
+    "text": "Every noun in German has a gender: masculine with the article [[der]], feminine with [[die]] and neuter with [[das]].\nYou can’t guess the gender from the meaning: [[die Lampe]] is feminine, [[das Sofa]] is neuter, and even [[das Mädchen]] (the girl) is neuter. That is why we learn every noun with its article.",
+    "source": "49782347"
+  },
+  "a1-06-articles/sections/0/phrases/0/translation": {
+    "text": "the cupboard (masculine)",
+    "source": "56ceeeca"
+  },
+  "a1-06-articles/sections/0/phrases/1/translation": {
+    "text": "the lamp (feminine)",
+    "source": "be2a3543"
+  },
+  "a1-06-articles/sections/0/phrases/2/translation": {
+    "text": "the shelf (neuter)",
+    "source": "db7a0863"
+  },
+  "a1-06-articles/sections/1/title": {
+    "text": "Signs that help you",
+    "source": "958f6c95"
+  },
+  "a1-06-articles/sections/1/body": {
+    "text": "Some endings tell you the gender:\n- feminine: [[-ung, -heit, -keit, -ion]]: [[die Übung]], [[die Lektion]].\n- neuter: [[-chen, -lein]]: [[das Mädchen]], [[das Tischlein]].\n- masculine: days, months and seasons: [[der Montag]], [[der Mai]].\nIn a compound noun, the last word decides the gender: [[kühl + der Schrank = der Kühlschrank]].",
+    "source": "89db6e46"
+  },
+  "a1-06-articles/sections/2/title": {
+    "text": "The indefinite article: ein and eine",
+    "source": "44cd11b4"
+  },
+  "a1-06-articles/sections/2/body": {
+    "text": "For something not yet known we use the indefinite article: [[ein]] for masculine and neuter, and [[eine]] for feminine.\nWe use it the first time we mention something, and then the definite article once it is known: [[Da ist ein Sofa. Das Sofa ist neu.]]",
+    "source": "08c27d91"
+  },
+  "a1-06-articles/sections/2/phrases/0/translation": {
+    "text": "a cupboard",
+    "source": "a05ed918"
+  },
+  "a1-06-articles/sections/2/phrases/1/translation": {
+    "text": "a lamp",
+    "source": "84a8be62"
+  },
+  "a1-06-articles/sections/2/phrases/2/translation": {
+    "text": "a shelf",
+    "source": "9f2c6f9e"
+  },
+  "a1-06-articles/examples/0/translation": {
+    "text": "That is a mirror. The mirror is old.",
+    "source": "21353c03"
+  },
+  "a1-06-articles/examples/1/translation": {
+    "text": "There is a lamp in the room.",
+    "source": "7aa62f8f"
+  },
+  "a1-06-articles/examples/2/translation": {
+    "text": "The vase is beautiful.",
+    "source": "9c6e857d"
+  },
+  "a1-06-articles/examples/3/translation": {
+    "text": "The cushion is soft.",
+    "source": "c25f3d84"
+  },
+  "a1-06-articles/examples/4/translation": {
+    "text": "Here is a fridge.",
+    "source": "d44ecdd9"
+  },
+  "a1-06-articles/examples/5/translation": {
+    "text": "The newspaper is from today.",
+    "source": "8b05fb72"
+  },
+  "a1-06-articles/exercises/0/explanation": {
+    "text": "[[Lampe]] is a feminine noun: [[die Lampe]]. Always learn the noun with its article.",
+    "source": "60afa024"
+  },
+  "a1-06-articles/exercises/0/prompt": {
+    "text": "What is the article of [[Lampe]]?",
+    "source": "29fed464"
+  },
+  "a1-06-articles/exercises/1/explanation": {
+    "text": "Nouns ending in [[-ung]] are feminine: [[die Wohnung]].",
+    "source": "6891b4d3"
+  },
+  "a1-06-articles/exercises/1/prompt": {
+    "text": "What is the article of [[Wohnung]]? Look at the ending.",
+    "source": "9d16fb3a"
+  },
+  "a1-06-articles/exercises/2/explanation": {
+    "text": "[[Schrank]] is masculine, and the indefinite article for masculine is [[ein]]: [[ein Schrank]].",
+    "source": "7840d1af"
+  },
+  "a1-06-articles/exercises/2/translation": {
+    "text": "There is a cupboard there.",
+    "source": "15adf9aa"
+  },
+  "a1-06-articles/exercises/3/explanation": {
+    "text": "We mentioned the candle for the first time with [[eine]]. Now it is known, so we use [[die]].",
+    "source": "b8da4d8a"
+  },
+  "a1-06-articles/exercises/3/translation": {
+    "text": "That is a candle. The candle is red.",
+    "source": "afbe4c47"
+  },
+  "a1-06-articles/exercises/4/explanation": {
+    "text": "[[Sofa]] is neuter: [[das Sofa]].",
+    "source": "d2efd0cd"
+  },
+  "a1-06-articles/exercises/4/prompt": {
+    "text": "Write the definite article of [[Sofa]]",
+    "source": "a5691dfc"
+  },
+  "a1-06-articles/quiz/0/prompt": {
+    "text": "What is the article of [[Teppich]]?",
+    "source": "e6fb7ca8"
+  },
+  "a1-06-articles/quiz/1/prompt": {
+    "text": "What is the article of [[Brötchen]]? Look at the ending.",
+    "source": "920b4dc5"
+  },
+  "a1-06-articles/quiz/2/translation": {
+    "text": "There is a washing machine in the bathroom.",
+    "source": "c256b47c"
+  },
+  "a1-06-articles/quiz/3/translation": {
+    "text": "That is a shelf.",
+    "source": "b6cb7447"
+  },
+  "a1-06-articles/quiz/4/prompt": {
+    "text": "What is the article of [[Kühlschrank]]?",
+    "source": "1728385f"
+  },
+  "a1-06-articles/support/0/explanation": {
+    "text": "[[Spiegel]] is masculine: [[der Spiegel]].",
+    "source": "1d08cbbb"
+  },
+  "a1-06-articles/support/0/prompt": {
+    "text": "What is the article of [[Spiegel]]?",
+    "source": "680729ae"
+  },
+  "a1-06-articles/support/1/explanation": {
+    "text": "[[Bild]] is neuter: [[das Bild]].",
+    "source": "8fbb4655"
+  },
+  "a1-06-articles/support/1/prompt": {
+    "text": "What is the article of [[Bild]]?",
+    "source": "8f95105c"
+  },
+  "a1-06-articles/support/2/explanation": {
+    "text": "[[Vase]] is feminine: [[die Vase]].",
+    "source": "5ce9deb3"
+  },
+  "a1-06-articles/support/2/translation": {
+    "text": "The vase is empty.",
+    "source": "6d267fb3"
+  },
+  "a1-06-articles/support/3/explanation": {
+    "text": "[[Koffer]] is masculine: [[der Koffer]].",
+    "source": "3b39e721"
+  },
+  "a1-06-articles/support/3/prompt": {
+    "text": "Write the definite article of [[Koffer]]",
+    "source": "5c5acba2"
+  },
+  "a1-06-articles/support/4/explanation": {
+    "text": "[[Mädchen]] (girl) is neuter in German, even though it refers to a female person, because of the ending [[-chen]].",
+    "source": "06547837"
+  },
+  "a1-06-articles/support/4/prompt": {
+    "text": "What is the article of [[Mädchen]] (girl)?",
+    "source": "0ba705d9"
+  },
+  "a1-06-articles/support/5/explanation": {
+    "text": "The ending [[-ung]] means a feminine noun: [[die Zeitung]].",
+    "source": "5c387c61"
+  },
+  "a1-06-articles/support/5/prompt": {
+    "text": "What is the article of [[Zeitung]]?",
+    "source": "212e2831"
+  },
+  "a1-06-articles/support/6/explanation": {
+    "text": "The ending [[-heit]] means a feminine noun: [[die Freiheit]].",
+    "source": "622aac0d"
+  },
+  "a1-06-articles/support/6/prompt": {
+    "text": "What is the article of [[Freiheit]]?",
+    "source": "8cfb4725"
+  },
+  "a1-06-articles/support/7/explanation": {
+    "text": "The ending [[-chen]] means a neuter noun: [[das Häuschen]].",
+    "source": "d43b8d1a"
+  },
+  "a1-06-articles/support/7/prompt": {
+    "text": "What is the article of [[Häuschen]] (little house)?",
+    "source": "a979f1f7"
+  },
+  "a1-06-articles/support/8/explanation": {
+    "text": "All the days of the week are masculine: [[der Dienstag]].",
+    "source": "a39c4c40"
+  },
+  "a1-06-articles/support/8/translation": {
+    "text": "Tuesday is my favourite day.",
+    "source": "feee27c0"
+  },
+  "a1-06-articles/support/9/explanation": {
+    "text": "In a compound noun the last word decides the gender: [[der Schrank]] → [[der Kleiderschrank]].",
+    "source": "023180aa"
+  },
+  "a1-06-articles/support/9/prompt": {
+    "text": "What is the article of [[Kleiderschrank]]?",
+    "source": "36b39a01"
+  },
+  "a1-06-articles/support/10/explanation": {
+    "text": "[[Kamera]] is feminine, and the indefinite article for feminine is [[eine]].",
+    "source": "d7a7b3b3"
+  },
+  "a1-06-articles/support/10/translation": {
+    "text": "I have a camera.",
+    "source": "45b68407"
+  },
+  "a1-06-articles/support/11/explanation": {
+    "text": "[[Sessel]] is masculine, and its indefinite article is [[ein]].",
+    "source": "94df205d"
+  },
+  "a1-06-articles/support/11/translation": {
+    "text": "There is an armchair over there.",
+    "source": "b99f309f"
+  },
+  "a1-06-articles/support/12/explanation": {
+    "text": "[[Kissen]] is neuter ([[das Kissen]]), and the indefinite article for neuter is [[ein]], as for masculine.",
+    "source": "ca668aad"
+  },
+  "a1-06-articles/support/12/prompt": {
+    "text": "Which one is correct?",
+    "source": "7049c152"
+  },
+  "a1-06-articles/support/13/explanation": {
+    "text": "[[Decke]] is feminine: [[eine Decke]].",
+    "source": "7fe78fe8"
+  },
+  "a1-06-articles/support/13/translation": {
+    "text": "That is a blanket.",
+    "source": "7e0f4920"
+  },
+  "a1-06-articles/support/14/explanation": {
+    "text": "The indefinite article for feminine is [[eine]]: [[eine Tasche]].",
+    "source": "92fa6de7"
+  },
+  "a1-06-articles/support/14/prompt": {
+    "text": "Write the indefinite article of [[Tasche]] (feminine)",
+    "source": "79709b20"
+  },
+  "word/die Lampe/meaning": {
+    "text": "the lamp",
+    "source": "84a8be62"
+  },
+  "word/die Lampe/exampleTranslation": {
+    "text": "The lamp is new.",
+    "source": "705519fd"
+  },
+  "word/der Schrank/meaning": {
+    "text": "the cupboard",
+    "source": "a05ed918"
+  },
+  "word/der Schrank/exampleTranslation": {
+    "text": "The cupboard is big.",
+    "source": "4a462aff"
+  },
+  "word/das Regal/meaning": {
+    "text": "the shelf",
+    "source": "9f2c6f9e"
+  },
+  "word/das Regal/exampleTranslation": {
+    "text": "The books are on the shelf.",
+    "source": "2baafffa"
+  },
+  "word/das Sofa/meaning": {
+    "text": "the sofa",
+    "source": "acb140fb"
+  },
+  "word/das Sofa/exampleTranslation": {
+    "text": "The sofa is comfortable.",
+    "source": "fc325cdf"
+  },
+  "word/der Sessel/meaning": {
+    "text": "the armchair",
+    "source": "6758eae3"
+  },
+  "word/der Sessel/exampleTranslation": {
+    "text": "Grandpa is sitting in the armchair.",
+    "source": "6d301484"
+  },
+  "word/der Teppich/meaning": {
+    "text": "the carpet",
+    "source": "818c54d1"
+  },
+  "word/der Teppich/exampleTranslation": {
+    "text": "The carpet is red.",
+    "source": "c15bb5fb"
+  },
+  "word/das Bild/meaning": {
+    "text": "the picture",
+    "source": "b3f3ed82"
+  },
+  "word/das Bild/exampleTranslation": {
+    "text": "The picture is hanging on the wall.",
+    "source": "38af874e"
+  },
+  "word/der Spiegel/meaning": {
+    "text": "the mirror",
+    "source": "30358a11"
+  },
+  "word/der Spiegel/exampleTranslation": {
+    "text": "There is a mirror in the bathroom.",
+    "source": "97ba6236"
+  },
+  "word/die Vase/meaning": {
+    "text": "the vase",
+    "source": "3e052fd6"
+  },
+  "word/die Vase/exampleTranslation": {
+    "text": "The flowers are in the vase.",
+    "source": "cc0fb61a"
+  },
+  "word/die Kerze/meaning": {
+    "text": "the candle",
+    "source": "443023a7"
+  },
+  "word/die Kerze/exampleTranslation": {
+    "text": "There is a candle on the table.",
+    "source": "183c4c08"
+  },
+  "word/das Kissen/meaning": {
+    "text": "the cushion, the pillow",
+    "source": "809fbefa"
+  },
+  "word/das Kissen/exampleTranslation": {
+    "text": "The cushion is soft.",
+    "source": "c25f3d84"
+  },
+  "word/die Decke/meaning": {
+    "text": "the blanket",
+    "source": "4a1c816c"
+  },
+  "word/die Decke/exampleTranslation": {
+    "text": "I’m cold. Where is the blanket?",
+    "source": "332bf9e3"
+  },
+  "word/der Kühlschrank/meaning": {
+    "text": "the fridge",
+    "source": "274038b9"
+  },
+  "word/der Kühlschrank/exampleTranslation": {
+    "text": "The milk is in the fridge.",
+    "source": "0f642057"
+  },
+  "word/der Herd/meaning": {
+    "text": "the cooker",
+    "source": "758ef264"
+  },
+  "word/der Herd/exampleTranslation": {
+    "text": "The soup is on the cooker.",
+    "source": "b702e7d2"
+  },
+  "word/die Waschmaschine/meaning": {
+    "text": "the washing machine",
+    "source": "c50dfee3"
+  },
+  "word/die Waschmaschine/exampleTranslation": {
+    "text": "The washing machine is broken.",
+    "source": "6c4a4845"
+  },
+  "word/der Fernseher/meaning": {
+    "text": "the television",
+    "source": "afe7cfaf"
+  },
+  "word/der Fernseher/exampleTranslation": {
+    "text": "The television is too loud.",
+    "source": "432e0a70"
+  },
+  "word/das Radio/meaning": {
+    "text": "the radio",
+    "source": "97e3c3c6"
+  },
+  "word/das Radio/exampleTranslation": {
+    "text": "The radio is playing music.",
+    "source": "9ab6f077"
+  },
+  "word/der Computer/meaning": {
+    "text": "the computer",
+    "source": "455f7a83"
+  },
+  "word/der Computer/exampleTranslation": {
+    "text": "The computer is very fast.",
+    "source": "e69eeb7d"
+  },
+  "word/das Telefon/meaning": {
+    "text": "the telephone",
+    "source": "7bf1c1a0"
+  },
+  "word/das Telefon/exampleTranslation": {
+    "text": "The telephone is ringing.",
+    "source": "c93793b5"
+  },
+  "word/die Kamera/meaning": {
+    "text": "the camera",
+    "source": "553e2fc7"
+  },
+  "word/die Kamera/exampleTranslation": {
+    "text": "The camera is expensive.",
+    "source": "4b85d1cb"
+  },
+  "word/der Rucksack/meaning": {
+    "text": "the rucksack",
+    "source": "b76ce9ac"
+  },
+  "word/der Rucksack/exampleTranslation": {
+    "text": "My rucksack is heavy.",
+    "source": "c7320b34"
+  },
+  "word/der Koffer/meaning": {
+    "text": "the suitcase",
+    "source": "03b07a43"
+  },
+  "word/der Koffer/exampleTranslation": {
+    "text": "The suitcase is ready.",
+    "source": "0ee7ccd5"
+  },
+  "word/die Sache/meaning": {
+    "text": "the thing",
+    "source": "69b83f13"
+  },
+  "word/die Sache/exampleTranslation": {
+    "text": "Where are my things?",
+    "source": "be5a1a3d"
+  }
+}

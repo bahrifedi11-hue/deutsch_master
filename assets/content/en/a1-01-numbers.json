@@ -1,0 +1,514 @@
+{
+  "a1-01-numbers/title": {
+    "text": "Numbers from 21 to one million",
+    "source": "c1811237"
+  },
+  "a1-01-numbers/sections/0/title": {
+    "text": "The tens",
+    "source": "dae2ba42"
+  },
+  "a1-01-numbers/sections/0/body": {
+    "text": "The tens end in [[-zig]]: [[vierzig]], [[fünfzig]], [[achtzig]], [[neunzig]].\nWatch out for three numbers: [[dreißig]] ends in [[-ßig]], [[sechzig]] loses the [[s]], and [[siebzig]] loses the [[en]].",
+    "source": "d5d7e877"
+  },
+  "a1-01-numbers/sections/0/phrases/0/translation": {
+    "text": "twenty",
+    "source": "a291ae67"
+  },
+  "a1-01-numbers/sections/0/phrases/1/translation": {
+    "text": "thirty",
+    "source": "19c96de3"
+  },
+  "a1-01-numbers/sections/0/phrases/1/hint": {
+    "text": "DRY-sish",
+    "source": "eee258f7"
+  },
+  "a1-01-numbers/sections/0/phrases/2/translation": {
+    "text": "forty",
+    "source": "2a707d7e"
+  },
+  "a1-01-numbers/sections/0/phrases/3/translation": {
+    "text": "fifty",
+    "source": "0a04a072"
+  },
+  "a1-01-numbers/sections/0/phrases/4/translation": {
+    "text": "sixty",
+    "source": "ffcfb940"
+  },
+  "a1-01-numbers/sections/0/phrases/5/translation": {
+    "text": "seventy",
+    "source": "8c551249"
+  },
+  "a1-01-numbers/sections/0/phrases/6/translation": {
+    "text": "eighty",
+    "source": "a2b2c94e"
+  },
+  "a1-01-numbers/sections/0/phrases/7/translation": {
+    "text": "ninety",
+    "source": "939efecb"
+  },
+  "a1-01-numbers/sections/1/title": {
+    "text": "From 21 to 99: units first",
+    "source": "16ee4468"
+  },
+  "a1-01-numbers/sections/1/body": {
+    "text": "We say the units first, then [[und]], then the tens, and we write it all as one word: [[einundzwanzig]] = one-and-twenty = 21.\nWith the number 1 we say [[ein]], not [[eins]]: [[einunddreißig]].",
+    "source": "bc191bfb"
+  },
+  "a1-01-numbers/sections/1/phrases/0/translation": {
+    "text": "twenty-one",
+    "source": "02915ee6"
+  },
+  "a1-01-numbers/sections/1/phrases/1/translation": {
+    "text": "thirty-four",
+    "source": "0114921e"
+  },
+  "a1-01-numbers/sections/1/phrases/2/translation": {
+    "text": "fifty-eight",
+    "source": "fb18d11a"
+  },
+  "a1-01-numbers/sections/1/phrases/3/translation": {
+    "text": "ninety-nine",
+    "source": "bc8d8bf1"
+  },
+  "a1-01-numbers/sections/2/title": {
+    "text": "Hundreds and thousands",
+    "source": "262d94f7"
+  },
+  "a1-01-numbers/sections/2/body": {
+    "text": "[[hundert]] = hundred, and [[tausend]] = thousand. We put the number in front and write everything as one word: [[dreihundert]] = 300.\nThen we add the rest as you have learnt: 365 = [[dreihundertfünfundsechzig]].\n[[die Million]] is a separate word: [[zwei Millionen]].",
+    "source": "4cd9fa6e"
+  },
+  "a1-01-numbers/sections/2/phrases/0/translation": {
+    "text": "one hundred",
+    "source": "789380ea"
+  },
+  "a1-01-numbers/sections/2/phrases/1/translation": {
+    "text": "two hundred and fifty",
+    "source": "b4af8e01"
+  },
+  "a1-01-numbers/sections/2/phrases/2/translation": {
+    "text": "one thousand",
+    "source": "03bcbbdb"
+  },
+  "a1-01-numbers/sections/2/phrases/3/translation": {
+    "text": "two thousand and twenty-six",
+    "source": "83773ba1"
+  },
+  "a1-01-numbers/sections/3/title": {
+    "text": "Arithmetic",
+    "source": "6c073ffa"
+  },
+  "a1-01-numbers/sections/3/body": {
+    "text": "Adding is [[plus]], subtracting is [[minus]], multiplying is [[mal]], and the result comes with [[ist]]: [[Drei mal vier ist zwölf.]]",
+    "source": "5b0de2e3"
+  },
+  "a1-01-numbers/sections/3/phrases/0/translation": {
+    "text": "Two plus three is five.",
+    "source": "95fe51e4"
+  },
+  "a1-01-numbers/sections/3/phrases/1/translation": {
+    "text": "Ten minus four is six.",
+    "source": "6cb1e135"
+  },
+  "a1-01-numbers/sections/3/phrases/2/translation": {
+    "text": "Three times four is twelve.",
+    "source": "7a59e9ba"
+  },
+  "a1-01-numbers/examples/0/translation": {
+    "text": "My mother is forty-two.",
+    "source": "8f8183ab"
+  },
+  "a1-01-numbers/examples/1/translation": {
+    "text": "That costs twenty-five euros.",
+    "source": "56b79efe"
+  },
+  "a1-01-numbers/examples/2/translation": {
+    "text": "I am in room one hundred and twelve.",
+    "source": "32a77139"
+  },
+  "a1-01-numbers/examples/3/translation": {
+    "text": "The town has three thousand inhabitants.",
+    "source": "98e3068e"
+  },
+  "a1-01-numbers/examples/4/translation": {
+    "text": "Twenty times five is one hundred.",
+    "source": "9a8b6d50"
+  },
+  "a1-01-numbers/examples/5/translation": {
+    "text": "How many students are in the course? – About thirty.",
+    "source": "17eee4f8"
+  },
+  "a1-01-numbers/exercises/0/explanation": {
+    "text": "We read the units first: [[sieben]] (7) [[und]] [[vierzig]] (40) = 47. It is not 74, because in German the units come before the tens.",
+    "source": "0064f2b7"
+  },
+  "a1-01-numbers/exercises/0/prompt": {
+    "text": "What number is this?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/exercises/1/explanation": {
+    "text": "30 = [[dreißig]] with [[ß]]. It is the only one of the tens that does not end in [[-zig]]. [[dreizehn]] is 13.",
+    "source": "bca2d413"
+  },
+  "a1-01-numbers/exercises/1/translation": {
+    "text": "ten, twenty, thirty, forty",
+    "source": "87622ae5"
+  },
+  "a1-01-numbers/exercises/2/explanation": {
+    "text": "The units first, then [[und]], then the tens: [[einundzwanzig]]. With the number 1 we say [[ein]], not [[eins]].",
+    "source": "d750c5cd"
+  },
+  "a1-01-numbers/exercises/2/prompt": {
+    "text": "How do you write 21 in German?",
+    "source": "2226d4aa"
+  },
+  "a1-01-numbers/exercises/3/explanation": {
+    "text": "We multiply with [[mal]], and the result comes after [[ist]]: [[Drei mal vier ist zwölf.]]",
+    "source": "83d9f841"
+  },
+  "a1-01-numbers/exercises/3/translation": {
+    "text": "Three times four is twelve.",
+    "source": "7a59e9ba"
+  },
+  "a1-01-numbers/exercises/4/explanation": {
+    "text": "100 = [[hundert]], and 200 = [[zweihundert]].",
+    "source": "c4a10dd8"
+  },
+  "a1-01-numbers/exercises/4/prompt": {
+    "text": "Write in German: 100",
+    "source": "8f1956e3"
+  },
+  "a1-01-numbers/quiz/0/prompt": {
+    "text": "Which is the correct spelling of the number 60?",
+    "source": "064ba0d7"
+  },
+  "a1-01-numbers/quiz/1/prompt": {
+    "text": "What number is this?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/quiz/2/translation": {
+    "text": "My father is fifty-one years old.",
+    "source": "b538d50e"
+  },
+  "a1-01-numbers/quiz/3/prompt": {
+    "text": "What number is this?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/quiz/4/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "a1-01-numbers/quiz/4/answer": {
+    "text": "Nine minus three is six.",
+    "source": "c493fc6e"
+  },
+  "a1-01-numbers/quiz/4/distractors/0": {
+    "text": "Nine plus three is twelve.",
+    "source": "40a0ba64"
+  },
+  "a1-01-numbers/quiz/4/distractors/1": {
+    "text": "Nine times three is twenty-seven.",
+    "source": "5f0d6001"
+  },
+  "a1-01-numbers/support/0/explanation": {
+    "text": "In 70 the [[en]] of [[sieben]] disappears: [[siebzig]]. [[siebzehn]] is 17.",
+    "source": "b7d39507"
+  },
+  "a1-01-numbers/support/0/prompt": {
+    "text": "Which is the correct spelling of the number 70?",
+    "source": "a41a0cf6"
+  },
+  "a1-01-numbers/support/1/explanation": {
+    "text": "[[-zig]] means tens: [[neunzig]] = 90, and [[neunzehn]] = 19.",
+    "source": "74cf8b37"
+  },
+  "a1-01-numbers/support/1/prompt": {
+    "text": "What number is this?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/support/2/explanation": {
+    "text": "60 = [[sechzig]]: the [[s]] of [[sechs]] disappears, as in [[sechzehn]].",
+    "source": "b7e6859f"
+  },
+  "a1-01-numbers/support/2/translation": {
+    "text": "forty, fifty, sixty, seventy",
+    "source": "c4e99be6"
+  },
+  "a1-01-numbers/support/3/explanation": {
+    "text": "30 = [[dreißig]] with [[ß]] (you can also write [[dreissig]]). It is the only one of the tens without [[-zig]].",
+    "source": "6cac060a"
+  },
+  "a1-01-numbers/support/3/prompt": {
+    "text": "Write in German: 30",
+    "source": "bcc50e73"
+  },
+  "a1-01-numbers/support/4/explanation": {
+    "text": "The units first: [[fünf]] (5) [[und]] [[sechzig]] (60) = 65.",
+    "source": "90167582"
+  },
+  "a1-01-numbers/support/4/prompt": {
+    "text": "What number is this?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/support/5/explanation": {
+    "text": "32 = [[zwei]] + [[und]] + [[dreißig]]. [[dreiundzwanzig]] is 23.",
+    "source": "205a2b2c"
+  },
+  "a1-01-numbers/support/5/prompt": {
+    "text": "How do you write 32 in German?",
+    "source": "b0ca77b6"
+  },
+  "a1-01-numbers/support/6/explanation": {
+    "text": "With the number 1 in compound numbers we say [[ein]]: [[einunddreißig]].",
+    "source": "b54b6982"
+  },
+  "a1-01-numbers/support/6/translation": {
+    "text": "That costs thirty-one euros.",
+    "source": "015f9436"
+  },
+  "a1-01-numbers/support/7/explanation": {
+    "text": "78 is one word: [[achtundsiebzig]]. And for age: [[… ist … Jahre alt]].",
+    "source": "bd5ef697"
+  },
+  "a1-01-numbers/support/7/translation": {
+    "text": "My grandma is seventy-eight years old.",
+    "source": "33c3fdb1"
+  },
+  "a1-01-numbers/support/8/prompt": {
+    "text": "What number is this?",
+    "source": "2fbf9279"
+  },
+  "a1-01-numbers/support/9/explanation": {
+    "text": "The number goes before [[hundert]]: [[dreihundert]]. [[hundertdrei]] is 103.",
+    "source": "fbcda3eb"
+  },
+  "a1-01-numbers/support/9/prompt": {
+    "text": "How do you write 300 in German?",
+    "source": "65631ece"
+  },
+  "a1-01-numbers/support/10/explanation": {
+    "text": "After a number greater than one we use the plural: [[vier Millionen]], and [[eine Million]] for the singular.",
+    "source": "551cc2cf"
+  },
+  "a1-01-numbers/support/10/translation": {
+    "text": "Berlin has about four million inhabitants.",
+    "source": "de2e5577"
+  },
+  "a1-01-numbers/support/11/explanation": {
+    "text": "1000 = [[tausend]], and 2000 = [[zweitausend]].",
+    "source": "951f3374"
+  },
+  "a1-01-numbers/support/11/prompt": {
+    "text": "Write in German: 1000",
+    "source": "17e3ae29"
+  },
+  "a1-01-numbers/support/12/explanation": {
+    "text": "Adding is [[plus]]: 2 + 2 = 4.",
+    "source": "08f57526"
+  },
+  "a1-01-numbers/support/12/translation": {
+    "text": "Two plus two is four.",
+    "source": "8ace5310"
+  },
+  "a1-01-numbers/support/13/explanation": {
+    "text": "Multiplying is [[mal]], and the result comes after [[ist]].",
+    "source": "df461106"
+  },
+  "a1-01-numbers/support/13/prompt": {
+    "text": "How do you say: 5 × 6 = 30?",
+    "source": "381e0b55"
+  },
+  "a1-01-numbers/support/14/explanation": {
+    "text": "Subtracting is [[minus]], then [[ist]] and the result.",
+    "source": "5de58efd"
+  },
+  "a1-01-numbers/support/14/translation": {
+    "text": "Twenty minus five is fifteen.",
+    "source": "64531538"
+  },
+  "word/dreißig/meaning": {
+    "text": "thirty",
+    "source": "19c96de3"
+  },
+  "word/dreißig/exampleTranslation": {
+    "text": "The month has thirty days.",
+    "source": "f457f73a"
+  },
+  "word/vierzig/meaning": {
+    "text": "forty",
+    "source": "2a707d7e"
+  },
+  "word/vierzig/exampleTranslation": {
+    "text": "My uncle is forty years old.",
+    "source": "752dfc15"
+  },
+  "word/fünfzig/meaning": {
+    "text": "fifty",
+    "source": "0a04a072"
+  },
+  "word/fünfzig/exampleTranslation": {
+    "text": "The jacket costs fifty euros.",
+    "source": "c0c9fa85"
+  },
+  "word/sechzig/meaning": {
+    "text": "sixty",
+    "source": "ffcfb940"
+  },
+  "word/sechzig/exampleTranslation": {
+    "text": "An hour has sixty minutes.",
+    "source": "b7bc2621"
+  },
+  "word/siebzig/meaning": {
+    "text": "seventy",
+    "source": "8c551249"
+  },
+  "word/siebzig/exampleTranslation": {
+    "text": "My grandpa is seventy.",
+    "source": "e36e830a"
+  },
+  "word/achtzig/meaning": {
+    "text": "eighty",
+    "source": "a2b2c94e"
+  },
+  "word/achtzig/exampleTranslation": {
+    "text": "The course book has eighty pages.",
+    "source": "d50fa03e"
+  },
+  "word/neunzig/meaning": {
+    "text": "ninety",
+    "source": "939efecb"
+  },
+  "word/neunzig/exampleTranslation": {
+    "text": "The match lasts ninety minutes.",
+    "source": "914bb2e0"
+  },
+  "word/hundert/meaning": {
+    "text": "hundred",
+    "source": "789380ea"
+  },
+  "word/hundert/exampleTranslation": {
+    "text": "The mobile phone costs one hundred euros.",
+    "source": "1825d677"
+  },
+  "word/tausend/meaning": {
+    "text": "thousand",
+    "source": "03bcbbdb"
+  },
+  "word/tausend/exampleTranslation": {
+    "text": "A thousand people live in our village.",
+    "source": "5003dc97"
+  },
+  "word/die Million/meaning": {
+    "text": "the million",
+    "source": "e84c70ab"
+  },
+  "word/die Million/exampleTranslation": {
+    "text": "The city has a million inhabitants.",
+    "source": "150e5a49"
+  },
+  "word/die Hälfte/meaning": {
+    "text": "the half",
+    "source": "92099ba7"
+  },
+  "word/die Hälfte/exampleTranslation": {
+    "text": "Half of ten is five.",
+    "source": "3c3abca6"
+  },
+  "word/plus/meaning": {
+    "text": "plus",
+    "source": "5d2b8621"
+  },
+  "word/plus/exampleTranslation": {
+    "text": "Three plus four is seven.",
+    "source": "857a5cbc"
+  },
+  "word/minus/meaning": {
+    "text": "minus",
+    "source": "7e76552f"
+  },
+  "word/minus/exampleTranslation": {
+    "text": "Ten minus two is eight.",
+    "source": "50b0188d"
+  },
+  "word/mal/meaning": {
+    "text": "times (×)",
+    "source": "723ce9a1"
+  },
+  "word/mal/exampleTranslation": {
+    "text": "Two times five is ten.",
+    "source": "b5927499"
+  },
+  "word/rechnen/meaning": {
+    "text": "to calculate",
+    "source": "4b7377e8"
+  },
+  "word/rechnen/exampleTranslation": {
+    "text": "My son likes doing sums.",
+    "source": "0ad8adf9"
+  },
+  "word/ungefähr/meaning": {
+    "text": "about, approximately",
+    "source": "896c42c9"
+  },
+  "word/ungefähr/exampleTranslation": {
+    "text": "The journey takes about twenty minutes.",
+    "source": "96ac30ed"
+  },
+  "word/genau/meaning": {
+    "text": "exactly",
+    "source": "d32035da"
+  },
+  "word/genau/exampleTranslation": {
+    "text": "It costs exactly ten euros.",
+    "source": "52a79634"
+  },
+  "word/wie viele/meaning": {
+    "text": "how many",
+    "source": "eed91dfa"
+  },
+  "word/wie viele/exampleTranslation": {
+    "text": "How many children do you have?",
+    "source": "cf4995fe"
+  },
+  "word/die Menge/meaning": {
+    "text": "the quantity",
+    "source": "38ddd8bf"
+  },
+  "word/die Menge/exampleTranslation": {
+    "text": "That is a large quantity.",
+    "source": "5130080a"
+  },
+  "word/das Prozent/meaning": {
+    "text": "the per cent",
+    "source": "c0d9bbca"
+  },
+  "word/das Prozent/exampleTranslation": {
+    "text": "There is a twenty per cent discount today.",
+    "source": "fdef7b06"
+  },
+  "word/der Cent/meaning": {
+    "text": "the cent",
+    "source": "c8782309"
+  },
+  "word/der Cent/exampleTranslation": {
+    "text": "One euro is a hundred cents.",
+    "source": "4a4df98b"
+  },
+  "word/das Ergebnis/meaning": {
+    "text": "the result",
+    "source": "07e6b83c"
+  },
+  "word/das Ergebnis/exampleTranslation": {
+    "text": "The result is correct.",
+    "source": "48b1c9ef"
+  },
+  "word/der Rest/meaning": {
+    "text": "the rest",
+    "source": "23da3a24"
+  },
+  "word/der Rest/exampleTranslation": {
+    "text": "I’ll pay the rest tomorrow.",
+    "source": "288f4109"
+  }
+}

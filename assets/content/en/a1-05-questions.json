@@ -1,0 +1,502 @@
+{
+  "a1-05-questions/title": {
+    "text": "Questions and classroom language",
+    "source": "23b46da3"
+  },
+  "a1-05-questions/sections/0/title": {
+    "text": "Yes/no questions: the verb first",
+    "source": "5232cd4f"
+  },
+  "a1-05-questions/sections/0/body": {
+    "text": "In a question that you answer with “yes” or “no”, the verb comes first, then the subject: [[Hast du ein Heft?]] — [[Ja.]] / [[Nein.]]",
+    "source": "cad0136e"
+  },
+  "a1-05-questions/sections/0/phrases/0/translation": {
+    "text": "Do you understand this?",
+    "source": "2ade9332"
+  },
+  "a1-05-questions/sections/0/phrases/1/translation": {
+    "text": "Is the exercise easy?",
+    "source": "ab2ce368"
+  },
+  "a1-05-questions/sections/0/phrases/2/translation": {
+    "text": "Do you have a question?",
+    "source": "45e9f0c7"
+  },
+  "a1-05-questions/sections/1/title": {
+    "text": "doch: “yes, I do!”",
+    "source": "d80feb9e"
+  },
+  "a1-05-questions/sections/1/body": {
+    "text": "If the question is negative (with [[nicht]] or [[kein]]) and your answer is positive, you say [[doch]], not [[ja]]:\n[[Hast du keinen Stift?]] — [[Doch!]] (Yes, I do).\n[[Hast du keinen Stift?]] — [[Nein.]] (No, I don’t).",
+    "source": "27e2bb49"
+  },
+  "a1-05-questions/sections/2/title": {
+    "text": "New question words",
+    "source": "04f61332"
+  },
+  "a1-05-questions/sections/2/body": {
+    "text": "As well as [[wer, was, wo, wie, wann, woher]] from A0:\n[[wie lange]] for duration, [[wie oft]] for frequency, and [[was für ein]] for the kind of thing.\n[[wie viel]] for things you can’t count ([[Wie viel Zeit?]]), and [[wie viele]] for things you can count, with the noun in the plural ([[Wie viele Hefte?]]).",
+    "source": "990d409a"
+  },
+  "a1-05-questions/sections/2/phrases/0/translation": {
+    "text": "How long is the break?",
+    "source": "eb6020ac"
+  },
+  "a1-05-questions/sections/2/phrases/1/translation": {
+    "text": "How often do you have German?",
+    "source": "f6a407ea"
+  },
+  "a1-05-questions/sections/2/phrases/2/translation": {
+    "text": "How many pages does the book have?",
+    "source": "0cb20d29"
+  },
+  "a1-05-questions/sections/2/phrases/3/translation": {
+    "text": "What kind of book is that?",
+    "source": "b036206e"
+  },
+  "a1-05-questions/sections/3/title": {
+    "text": "Useful sentences in class",
+    "source": "97d60e95"
+  },
+  "a1-05-questions/sections/3/body": {
+    "text": "If you don’t understand something in class, these sentences will help you.",
+    "source": "52f2b63f"
+  },
+  "a1-05-questions/sections/3/phrases/0/translation": {
+    "text": "Pardon? (I didn’t hear)",
+    "source": "a274f61a"
+  },
+  "a1-05-questions/sections/3/phrases/1/translation": {
+    "text": "Once more, please.",
+    "source": "f5b75ad7"
+  },
+  "a1-05-questions/sections/3/phrases/2/translation": {
+    "text": "What does … mean?",
+    "source": "c3055419"
+  },
+  "a1-05-questions/sections/3/phrases/3/translation": {
+    "text": "How do you spell that?",
+    "source": "bfcaa40f"
+  },
+  "a1-05-questions/sections/3/phrases/4/translation": {
+    "text": "Can you spell that?",
+    "source": "c5e3d59f"
+  },
+  "a1-05-questions/sections/3/phrases/5/translation": {
+    "text": "Please speak slowly.",
+    "source": "bdd0cab8"
+  },
+  "a1-05-questions/examples/0/translation": {
+    "text": "Are you doing your homework?",
+    "source": "c102f268"
+  },
+  "a1-05-questions/examples/1/translation": {
+    "text": "Is that right? – No, there is a mistake.",
+    "source": "3d5d9878"
+  },
+  "a1-05-questions/examples/2/translation": {
+    "text": "Don’t you understand that? – Yes, I do!",
+    "source": "be88d10b"
+  },
+  "a1-05-questions/examples/3/translation": {
+    "text": "How long is the exam?",
+    "source": "3a4d7b93"
+  },
+  "a1-05-questions/examples/4/translation": {
+    "text": "How many words do you learn every day?",
+    "source": "719b9693"
+  },
+  "a1-05-questions/examples/5/translation": {
+    "text": "What does “Tafel” mean?",
+    "source": "874902fd"
+  },
+  "a1-05-questions/exercises/0/explanation": {
+    "text": "In a yes/no question the verb comes first, then the subject: [[Hast du …?]]",
+    "source": "52735563"
+  },
+  "a1-05-questions/exercises/0/prompt": {
+    "text": "Which question is correct?",
+    "source": "2bb87093"
+  },
+  "a1-05-questions/exercises/1/explanation": {
+    "text": "The question is negative ([[keine]]) and your answer is positive, so you say [[Doch!]], not [[Ja!]]",
+    "source": "7146c777"
+  },
+  "a1-05-questions/exercises/1/prompt": {
+    "text": "Give a positive answer:",
+    "source": "675792f1"
+  },
+  "a1-05-questions/exercises/2/explanation": {
+    "text": "You can count pages, so we say [[wie viele]], and the noun after it is in the plural, [[Seiten]].",
+    "source": "73ca4188"
+  },
+  "a1-05-questions/exercises/2/translation": {
+    "text": "How many pages does the book have?",
+    "source": "0cb20d29"
+  },
+  "a1-05-questions/exercises/3/explanation": {
+    "text": "[[wie lange]] for duration, then the verb [[dauert]], then [[die Pause]].",
+    "source": "9f59945e"
+  },
+  "a1-05-questions/exercises/3/translation": {
+    "text": "How long is the break?",
+    "source": "eb6020ac"
+  },
+  "a1-05-questions/exercises/4/explanation": {
+    "text": "[[Wie bitte?]] = pardon? We say it when we don’t hear or don’t understand.",
+    "source": "f004e15e"
+  },
+  "a1-05-questions/exercises/4/prompt": {
+    "text": "You didn’t hear the teacher well. What do you say?",
+    "source": "75a8fd19"
+  },
+  "a1-05-questions/quiz/0/translation": {
+    "text": "Do you understand the exercise?",
+    "source": "2dc75776"
+  },
+  "a1-05-questions/quiz/1/prompt": {
+    "text": "Give a positive answer:",
+    "source": "675792f1"
+  },
+  "a1-05-questions/quiz/2/translation": {
+    "text": "How much time do you have?",
+    "source": "d898f6ac"
+  },
+  "a1-05-questions/quiz/3/translation": {
+    "text": "How often do you have German? – Three times a week.",
+    "source": "5328c519"
+  },
+  "a1-05-questions/quiz/4/prompt": {
+    "text": "You want to know the meaning of a word. What do you ask?",
+    "source": "9293a5be"
+  },
+  "a1-05-questions/support/0/explanation": {
+    "text": "The verb first, then the subject [[die Prüfung]], then the rest.",
+    "source": "b8a51e46"
+  },
+  "a1-05-questions/support/0/prompt": {
+    "text": "Which question is correct?",
+    "source": "2bb87093"
+  },
+  "a1-05-questions/support/1/explanation": {
+    "text": "A yes/no question: [[Hast]] first, then [[du]].",
+    "source": "16da619d"
+  },
+  "a1-05-questions/support/1/translation": {
+    "text": "Do you have a pencil?",
+    "source": "f9dcec92"
+  },
+  "a1-05-questions/support/2/explanation": {
+    "text": "[[Doch]] is a positive answer to a negative question: yes, I am learning.",
+    "source": "328332e1"
+  },
+  "a1-05-questions/support/2/prompt": {
+    "text": "What does the answer [[Doch!]] mean here?",
+    "source": "7cde263d"
+  },
+  "a1-05-questions/support/2/answer": {
+    "text": "Yes, I am learning.",
+    "source": "c0aa11c7"
+  },
+  "a1-05-questions/support/2/distractors/0": {
+    "text": "No, I’m not learning.",
+    "source": "74be666a"
+  },
+  "a1-05-questions/support/2/distractors/1": {
+    "text": "Maybe I’m learning.",
+    "source": "cec6db6e"
+  },
+  "a1-05-questions/support/3/explanation": {
+    "text": "The question is negative with [[kein]] and the answer is positive, so we say [[Doch]].",
+    "source": "0a32fe0a"
+  },
+  "a1-05-questions/support/3/translation": {
+    "text": "Don’t you have any paper? – Yes, I do have paper.",
+    "source": "a0d182f5"
+  },
+  "a1-05-questions/support/4/explanation": {
+    "text": "The question is not negative, so the positive answer is [[Ja]]. [[Doch]] only comes after a negative question.",
+    "source": "646c5758"
+  },
+  "a1-05-questions/support/4/translation": {
+    "text": "Is that your exercise book? – Yes, that is my exercise book.",
+    "source": "065d8db1"
+  },
+  "a1-05-questions/support/5/explanation": {
+    "text": "You can count children, so we use [[wie viele]].",
+    "source": "cb2f93b4"
+  },
+  "a1-05-questions/support/5/translation": {
+    "text": "How many children are in the course?",
+    "source": "39af5ffc"
+  },
+  "a1-05-questions/support/6/explanation": {
+    "text": "The answer is a duration (three months), so we ask with [[wie lange]].",
+    "source": "a5ea0785"
+  },
+  "a1-05-questions/support/6/translation": {
+    "text": "How long is the course? – Three months.",
+    "source": "5c7e4176"
+  },
+  "a1-05-questions/support/7/explanation": {
+    "text": "[[wie oft]] is for frequency: [[Wie oft …? – Jeden Tag.]]",
+    "source": "07d2d584"
+  },
+  "a1-05-questions/support/7/prompt": {
+    "text": "What does [[wie oft]] mean?",
+    "source": "f968f91f"
+  },
+  "a1-05-questions/support/7/answer": {
+    "text": "how often",
+    "source": "10e6355d"
+  },
+  "a1-05-questions/support/7/distractors/0": {
+    "text": "how long",
+    "source": "e6e631dc"
+  },
+  "a1-05-questions/support/7/distractors/1": {
+    "text": "how many",
+    "source": "2b008f56"
+  },
+  "a1-05-questions/support/8/explanation": {
+    "text": "We don’t count [[Geld]] (money) piece by piece, so we say [[wie viel]].",
+    "source": "3c100fb0"
+  },
+  "a1-05-questions/support/8/prompt": {
+    "text": "Which question is correct?",
+    "source": "2bb87093"
+  },
+  "a1-05-questions/support/9/explanation": {
+    "text": "[[Was für ein]] asks about the kind of thing, then comes the verb [[liest]].",
+    "source": "0597bf7d"
+  },
+  "a1-05-questions/support/9/translation": {
+    "text": "What kind of book are you reading?",
+    "source": "fb1c54a3"
+  },
+  "a1-05-questions/support/10/explanation": {
+    "text": "[[langsam]] = slowly. [[Sprechen Sie bitte langsam.]]",
+    "source": "b0d3e7ab"
+  },
+  "a1-05-questions/support/10/prompt": {
+    "text": "The teacher is speaking fast. What do you say?",
+    "source": "a32071a1"
+  },
+  "a1-05-questions/support/11/explanation": {
+    "text": "[[Wie schreibt man das?]] = How do you spell that?",
+    "source": "6dcd615c"
+  },
+  "a1-05-questions/support/11/prompt": {
+    "text": "You don’t know how a word is spelt. What do you ask?",
+    "source": "ca1f4d6e"
+  },
+  "a1-05-questions/support/12/explanation": {
+    "text": "With [[Noch einmal, bitte.]] we ask someone to repeat something.",
+    "source": "25ba246c"
+  },
+  "a1-05-questions/support/12/translation": {
+    "text": "Once more, please.",
+    "source": "f5b75ad7"
+  },
+  "a1-05-questions/support/13/explanation": {
+    "text": "[[buchstabieren]] = to spell, that is, to say a word letter by letter.",
+    "source": "b89b97b8"
+  },
+  "a1-05-questions/support/13/translation": {
+    "text": "Can you spell that, please?",
+    "source": "6b532c95"
+  },
+  "a1-05-questions/support/14/explanation": {
+    "text": "[[Was bedeutet …?]] = What does … mean?",
+    "source": "5e0a4cfc"
+  },
+  "a1-05-questions/support/14/prompt": {
+    "text": "Write the missing word: [[Was ___ „Tafel“?]] (What does it mean?)",
+    "source": "5c4ece83"
+  },
+  "word/das Heft/meaning": {
+    "text": "the exercise book",
+    "source": "a24a52a7"
+  },
+  "word/das Heft/exampleTranslation": {
+    "text": "Write the word in your exercise book.",
+    "source": "936ec5d8"
+  },
+  "word/der Kugelschreiber/meaning": {
+    "text": "the ballpoint pen",
+    "source": "cb1507d3"
+  },
+  "word/der Kugelschreiber/exampleTranslation": {
+    "text": "Do you have a ballpoint pen?",
+    "source": "8148d33c"
+  },
+  "word/der Bleistift/meaning": {
+    "text": "the pencil",
+    "source": "4563a3b9"
+  },
+  "word/der Bleistift/exampleTranslation": {
+    "text": "I write with a pencil.",
+    "source": "e45df59a"
+  },
+  "word/das Papier/meaning": {
+    "text": "the paper",
+    "source": "ce316b20"
+  },
+  "word/das Papier/exampleTranslation": {
+    "text": "I need paper.",
+    "source": "91eecffa"
+  },
+  "word/die Seite/meaning": {
+    "text": "the page",
+    "source": "c13b6760"
+  },
+  "word/die Seite/exampleTranslation": {
+    "text": "Open the book at page ten.",
+    "source": "f252360f"
+  },
+  "word/die Tafel/meaning": {
+    "text": "the board (in class)",
+    "source": "6d891223"
+  },
+  "word/die Tafel/exampleTranslation": {
+    "text": "The teacher is writing on the board.",
+    "source": "5eba443e"
+  },
+  "word/das Wörterbuch/meaning": {
+    "text": "the dictionary",
+    "source": "d52b5ab9"
+  },
+  "word/das Wörterbuch/exampleTranslation": {
+    "text": "I’m looking up the word in the dictionary.",
+    "source": "81957435"
+  },
+  "word/die Übung/meaning": {
+    "text": "the exercise (practice)",
+    "source": "86a891f2"
+  },
+  "word/die Übung/exampleTranslation": {
+    "text": "The exercise is easy.",
+    "source": "e1470758"
+  },
+  "word/die Aufgabe/meaning": {
+    "text": "the task, the question",
+    "source": "cc465362"
+  },
+  "word/die Aufgabe/exampleTranslation": {
+    "text": "Read the task carefully.",
+    "source": "0cf8af2d"
+  },
+  "word/die Hausaufgabe/meaning": {
+    "text": "the homework",
+    "source": "65c6a88a"
+  },
+  "word/die Hausaufgabe/exampleTranslation": {
+    "text": "We do our homework together.",
+    "source": "970230d7"
+  },
+  "word/die Prüfung/meaning": {
+    "text": "the exam",
+    "source": "326c07ed"
+  },
+  "word/die Prüfung/exampleTranslation": {
+    "text": "I have an exam tomorrow.",
+    "source": "001898f9"
+  },
+  "word/der Fehler/meaning": {
+    "text": "the mistake",
+    "source": "ceee2e9f"
+  },
+  "word/der Fehler/exampleTranslation": {
+    "text": "There is a mistake in the sentence.",
+    "source": "f3c7e6c8"
+  },
+  "word/die Pause/meaning": {
+    "text": "the break",
+    "source": "c0b1cdc9"
+  },
+  "word/die Pause/exampleTranslation": {
+    "text": "We’re taking a ten-minute break.",
+    "source": "7d918915"
+  },
+  "word/das Wort/meaning": {
+    "text": "the word",
+    "source": "94425f3d"
+  },
+  "word/das Wort/exampleTranslation": {
+    "text": "How many words do you know?",
+    "source": "59537922"
+  },
+  "word/der Satz/meaning": {
+    "text": "the sentence",
+    "source": "cfa936fd"
+  },
+  "word/der Satz/exampleTranslation": {
+    "text": "Write a sentence.",
+    "source": "f714f394"
+  },
+  "word/buchstabieren/meaning": {
+    "text": "to spell",
+    "source": "31576230"
+  },
+  "word/buchstabieren/exampleTranslation": {
+    "text": "Can you spell that, please?",
+    "source": "6b532c95"
+  },
+  "word/bedeuten/meaning": {
+    "text": "to mean",
+    "source": "11b6818d"
+  },
+  "word/bedeuten/exampleTranslation": {
+    "text": "What does the word mean?",
+    "source": "17531525"
+  },
+  "word/wiederholen/meaning": {
+    "text": "to repeat",
+    "source": "c40a15c0"
+  },
+  "word/wiederholen/exampleTranslation": {
+    "text": "Please repeat the sentence.",
+    "source": "09514347"
+  },
+  "word/ergänzen/meaning": {
+    "text": "to complete",
+    "source": "2ffd75b5"
+  },
+  "word/ergänzen/exampleTranslation": {
+    "text": "Complete the words.",
+    "source": "2f27b7d9"
+  },
+  "word/ankreuzen/meaning": {
+    "text": "to tick, to mark with a cross",
+    "source": "ca11134c"
+  },
+  "word/ankreuzen/exampleTranslation": {
+    "text": "Mark the correct answer with a cross.",
+    "source": "c5d6e7f8"
+  },
+  "word/langsam/meaning": {
+    "text": "slow, slowly",
+    "source": "e3bd178b"
+  },
+  "word/langsam/exampleTranslation": {
+    "text": "Please speak slowly.",
+    "source": "bdd0cab8"
+  },
+  "word/leise/meaning": {
+    "text": "quiet, quietly",
+    "source": "2e384aec"
+  },
+  "word/leise/exampleTranslation": {
+    "text": "Please speak quietly.",
+    "source": "9dedb651"
+  },
+  "word/doch/meaning": {
+    "text": "yes (after a negative question)",
+    "source": "2ab92cae"
+  },
+  "word/doch/exampleTranslation": {
+    "text": "Don’t you have an exercise book? – Yes, I do!",
+    "source": "d3a19e7a"
+  }
+}

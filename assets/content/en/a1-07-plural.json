@@ -1,0 +1,446 @@
+{
+  "a1-07-plural/title": {
+    "text": "The plural",
+    "source": "47c7fe34"
+  },
+  "a1-07-plural/sections/0/title": {
+    "text": "The plural article: always die",
+    "source": "7f72f209"
+  },
+  "a1-07-plural/sections/0/body": {
+    "text": "In the plural the article is always [[die]], whatever the gender of the singular: [[der Schuh → die Schuhe]], [[das Hemd → die Hemden]].\nThere is no indefinite article in the plural: [[ein Rock → Röcke]] (skirts), without an article.",
+    "source": "de61db4a"
+  },
+  "a1-07-plural/sections/1/title": {
+    "text": "Plural patterns",
+    "source": "b4073cde"
+  },
+  "a1-07-plural/sections/1/body": {
+    "text": "There is no single rule, but these are the most common patterns:",
+    "source": "37120ee9"
+  },
+  "a1-07-plural/sections/1/phrases/0/translation": {
+    "text": "shoe → shoes",
+    "source": "838d5c8a"
+  },
+  "a1-07-plural/sections/1/phrases/1/translation": {
+    "text": "jacket → jackets",
+    "source": "5bd4aa4d"
+  },
+  "a1-07-plural/sections/1/phrases/2/translation": {
+    "text": "dress → dresses",
+    "source": "9317bb56"
+  },
+  "a1-07-plural/sections/1/phrases/3/translation": {
+    "text": "foreign words",
+    "source": "52902065"
+  },
+  "a1-07-plural/sections/1/phrases/4/translation": {
+    "text": "no change",
+    "source": "8891d048"
+  },
+  "a1-07-plural/sections/1/phrases/5/translation": {
+    "text": "Umlaut only",
+    "source": "c7bda733"
+  },
+  "a1-07-plural/sections/1/phrases/6/translation": {
+    "text": "Umlaut and -e",
+    "source": "8d5d1f8c"
+  },
+  "a1-07-plural/sections/2/title": {
+    "text": "Tips for learning",
+    "source": "b6380b9a"
+  },
+  "a1-07-plural/sections/2/body": {
+    "text": "- Most feminine nouns take [[-n]] or [[-en]]: [[die Hose → Hosen]].\n- Masculine and neuter nouns ending in [[-er]] or [[-el]] usually don’t change: [[der Pullover → Pullover]], [[der Gürtel → Gürtel]].\n- Many masculine nouns take [[-e]], sometimes with an umlaut: [[der Hut → Hüte]].\nSo we learn the plural together with the noun: [[der Hut, die Hüte]].",
+    "source": "e3e0a435"
+  },
+  "a1-07-plural/examples/0/translation": {
+    "text": "I have two jackets.",
+    "source": "c56b3df1"
+  },
+  "a1-07-plural/examples/1/translation": {
+    "text": "The shoes are too small.",
+    "source": "906f2627"
+  },
+  "a1-07-plural/examples/2/translation": {
+    "text": "There are three coats in the wardrobe.",
+    "source": "bbda2be3"
+  },
+  "a1-07-plural/examples/3/translation": {
+    "text": "Where are the socks?",
+    "source": "41be2eae"
+  },
+  "a1-07-plural/examples/4/translation": {
+    "text": "He is buying two shirts.",
+    "source": "628e137d"
+  },
+  "a1-07-plural/examples/5/translation": {
+    "text": "The jumpers cost 30 euros.",
+    "source": "d560c1c1"
+  },
+  "a1-07-plural/exercises/0/explanation": {
+    "text": "The plural is [[Schuhe]] with [[-e]], and the plural article is always [[die]].",
+    "source": "94f2607a"
+  },
+  "a1-07-plural/exercises/0/prompt": {
+    "text": "What is the plural of [[der Schuh]]?",
+    "source": "8c4c60fe"
+  },
+  "a1-07-plural/exercises/1/explanation": {
+    "text": "[[Mantel]] ends in [[-el]], so we don’t add an ending, but [[a]] changes to [[ä]]: [[die Mäntel]].",
+    "source": "eaba7504"
+  },
+  "a1-07-plural/exercises/1/prompt": {
+    "text": "What is the plural of [[der Mantel]]?",
+    "source": "3fa9b46c"
+  },
+  "a1-07-plural/exercises/2/explanation": {
+    "text": "In the plural the article is always [[die]].",
+    "source": "b9cbab92"
+  },
+  "a1-07-plural/exercises/2/translation": {
+    "text": "The jackets are in the wardrobe.",
+    "source": "153c05b6"
+  },
+  "a1-07-plural/exercises/3/explanation": {
+    "text": "[[die Hose]] is feminine and ends in [[-e]], so it takes [[-n]]: [[Hosen]].",
+    "source": "f87bdb12"
+  },
+  "a1-07-plural/exercises/3/translation": {
+    "text": "I’m buying two pairs of trousers.",
+    "source": "1fcb67f1"
+  },
+  "a1-07-plural/exercises/4/explanation": {
+    "text": "[[das Hemd → die Hemden]] with [[-en]].",
+    "source": "44cbc55b"
+  },
+  "a1-07-plural/exercises/4/prompt": {
+    "text": "Write the plural of [[das Hemd]] (without the article)",
+    "source": "e794baa9"
+  },
+  "a1-07-plural/quiz/0/translation": {
+    "text": "The boots are black.",
+    "source": "8ae143e9"
+  },
+  "a1-07-plural/quiz/1/prompt": {
+    "text": "What is the plural of [[die Socke]]?",
+    "source": "8f15f4e3"
+  },
+  "a1-07-plural/quiz/2/prompt": {
+    "text": "What is the plural of [[das T-Shirt]]?",
+    "source": "534a4013"
+  },
+  "a1-07-plural/quiz/3/prompt": {
+    "text": "What is the plural of [[der Hut]]?",
+    "source": "ea6769d4"
+  },
+  "a1-07-plural/quiz/4/translation": {
+    "text": "He has three suits.",
+    "source": "16fbc6af"
+  },
+  "a1-07-plural/support/0/explanation": {
+    "text": "The singular is [[das Hemd]], but the plural always has [[die]]: [[die Hemden]].",
+    "source": "dcaf7f85"
+  },
+  "a1-07-plural/support/0/translation": {
+    "text": "The shirts are clean.",
+    "source": "02faf810"
+  },
+  "a1-07-plural/support/1/explanation": {
+    "text": "There is no indefinite article in the plural: [[Ich habe Handschuhe.]]",
+    "source": "2ec93481"
+  },
+  "a1-07-plural/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-07-plural/support/2/explanation": {
+    "text": "The singular is [[der Mantel]], and the plural is [[die Mäntel]]. Every plural has the article [[die]].",
+    "source": "8949d823"
+  },
+  "a1-07-plural/support/2/prompt": {
+    "text": "What is the article of [[Mäntel]] (plural)?",
+    "source": "65182a68"
+  },
+  "a1-07-plural/support/3/explanation": {
+    "text": "The plural is [[die Schals]], and the verb in the plural is [[sind]].",
+    "source": "414620ad"
+  },
+  "a1-07-plural/support/3/translation": {
+    "text": "The scarves are very long.",
+    "source": "374fead8"
+  },
+  "a1-07-plural/support/4/explanation": {
+    "text": "All nouns in the plural have the article [[die]].",
+    "source": "8171f990"
+  },
+  "a1-07-plural/support/4/prompt": {
+    "text": "Write the plural article: [[___ Röcke]]",
+    "source": "32d9eee6"
+  },
+  "a1-07-plural/support/5/explanation": {
+    "text": "Feminine nouns ending in [[-e]] usually take [[-n]]: [[die Blusen]].",
+    "source": "978bdcb7"
+  },
+  "a1-07-plural/support/5/prompt": {
+    "text": "What is the plural of [[die Bluse]]?",
+    "source": "e824f781"
+  },
+  "a1-07-plural/support/6/explanation": {
+    "text": "Masculine nouns ending in [[-er]] usually don’t change: [[die Pullover]].",
+    "source": "d2dcae86"
+  },
+  "a1-07-plural/support/6/prompt": {
+    "text": "What is the plural of [[der Pullover]]?",
+    "source": "03d5d748"
+  },
+  "a1-07-plural/support/7/explanation": {
+    "text": "[[der Gürtel]] ends in [[-el]], and the plural [[Gürtel]] stays the same.",
+    "source": "fdfe5fbf"
+  },
+  "a1-07-plural/support/7/translation": {
+    "text": "I need two belts.",
+    "source": "945fc18c"
+  },
+  "a1-07-plural/support/8/explanation": {
+    "text": "[[der Regenschirm → die Regenschirme]] with [[-e]].",
+    "source": "395f51a0"
+  },
+  "a1-07-plural/support/8/translation": {
+    "text": "We have two umbrellas.",
+    "source": "4a44dcf7"
+  },
+  "a1-07-plural/support/9/explanation": {
+    "text": "Feminine with [[-e]] → [[-n]]: [[Mützen]].",
+    "source": "cb390766"
+  },
+  "a1-07-plural/support/9/prompt": {
+    "text": "Write the plural of [[die Mütze]] (without the article)",
+    "source": "870ff508"
+  },
+  "a1-07-plural/support/10/explanation": {
+    "text": "[[Rock]] takes an umlaut and [[-e]]: [[o → ö]], [[die Röcke]].",
+    "source": "2df78cfd"
+  },
+  "a1-07-plural/support/10/prompt": {
+    "text": "What is the plural of [[der Rock]]?",
+    "source": "49a95940"
+  },
+  "a1-07-plural/support/11/explanation": {
+    "text": "[[der Mantel → die Mäntel]]: umlaut only.",
+    "source": "3ec5668a"
+  },
+  "a1-07-plural/support/11/translation": {
+    "text": "Two coats are hanging in the hall.",
+    "source": "ae2864dc"
+  },
+  "a1-07-plural/support/12/explanation": {
+    "text": "[[Buch]] takes [[-er]] with an umlaut: [[die Bücher]].",
+    "source": "b4dec2b7"
+  },
+  "a1-07-plural/support/12/prompt": {
+    "text": "What is the plural of [[das Buch]]?",
+    "source": "3ab8069e"
+  },
+  "a1-07-plural/support/13/explanation": {
+    "text": "There is no umlaut in the singular: [[der Hut]]. The plural is [[die Hüte]].",
+    "source": "ea50c486"
+  },
+  "a1-07-plural/support/13/prompt": {
+    "text": "What is the singular of [[die Hüte]]?",
+    "source": "7cbdaf2f"
+  },
+  "a1-07-plural/support/14/explanation": {
+    "text": "[[der Anzug → die Anzüge]]: umlaut and [[-e]].",
+    "source": "f2234b32"
+  },
+  "a1-07-plural/support/14/prompt": {
+    "text": "Write the plural of [[der Anzug]] (without the article)",
+    "source": "757df675"
+  },
+  "word/die Kleidung/meaning": {
+    "text": "the clothes",
+    "source": "ae80a97a"
+  },
+  "word/die Kleidung/exampleTranslation": {
+    "text": "The clothes are in the wardrobe.",
+    "source": "97f78bca"
+  },
+  "word/die Hose/meaning": {
+    "text": "the trousers",
+    "source": "7b21a74a"
+  },
+  "word/die Hose/exampleTranslation": {
+    "text": "The trousers are too long.",
+    "source": "27e79c66"
+  },
+  "word/das Hemd/meaning": {
+    "text": "the shirt",
+    "source": "fd6c0f30"
+  },
+  "word/das Hemd/exampleTranslation": {
+    "text": "He is wearing a white shirt.",
+    "source": "702650ec"
+  },
+  "word/die Bluse/meaning": {
+    "text": "the blouse",
+    "source": "5106de40"
+  },
+  "word/die Bluse/exampleTranslation": {
+    "text": "The blouse is made of silk.",
+    "source": "569dce6f"
+  },
+  "word/der Pullover/meaning": {
+    "text": "the jumper",
+    "source": "ec44d47d"
+  },
+  "word/der Pullover/exampleTranslation": {
+    "text": "In winter I wear a jumper.",
+    "source": "6b98321b"
+  },
+  "word/die Jacke/meaning": {
+    "text": "the jacket",
+    "source": "d0b0f7a2"
+  },
+  "word/die Jacke/exampleTranslation": {
+    "text": "Take a jacket with you!",
+    "source": "05129e0a"
+  },
+  "word/der Mantel/meaning": {
+    "text": "the coat",
+    "source": "be6abaef"
+  },
+  "word/der Mantel/exampleTranslation": {
+    "text": "The coat is warm.",
+    "source": "4d27d5c5"
+  },
+  "word/der Rock/meaning": {
+    "text": "the skirt",
+    "source": "54db2e7b"
+  },
+  "word/der Rock/exampleTranslation": {
+    "text": "She is wearing a long skirt.",
+    "source": "8430d746"
+  },
+  "word/das T-Shirt/meaning": {
+    "text": "the T-shirt",
+    "source": "707da5ac"
+  },
+  "word/das T-Shirt/exampleTranslation": {
+    "text": "The T-shirt is blue.",
+    "source": "59fa3c63"
+  },
+  "word/der Schuh/meaning": {
+    "text": "the shoe",
+    "source": "ea57a1e4"
+  },
+  "word/der Schuh/exampleTranslation": {
+    "text": "The shoes are new.",
+    "source": "e0d484f7"
+  },
+  "word/der Stiefel/meaning": {
+    "text": "the boot",
+    "source": "f6ad510e"
+  },
+  "word/der Stiefel/exampleTranslation": {
+    "text": "I wear boots in the snow.",
+    "source": "bc9a4c06"
+  },
+  "word/die Socke/meaning": {
+    "text": "the sock",
+    "source": "82a0f5f3"
+  },
+  "word/die Socke/exampleTranslation": {
+    "text": "Where are my socks?",
+    "source": "66195465"
+  },
+  "word/der Hut/meaning": {
+    "text": "the hat",
+    "source": "462c70d8"
+  },
+  "word/der Hut/exampleTranslation": {
+    "text": "The hat is made of straw.",
+    "source": "3435cd90"
+  },
+  "word/die Mütze/meaning": {
+    "text": "the woolly hat",
+    "source": "74fccb66"
+  },
+  "word/die Mütze/exampleTranslation": {
+    "text": "The woolly hat is warm.",
+    "source": "b4e654b9"
+  },
+  "word/der Schal/meaning": {
+    "text": "the scarf",
+    "source": "25610886"
+  },
+  "word/der Schal/exampleTranslation": {
+    "text": "The scarf is long.",
+    "source": "ee9428ae"
+  },
+  "word/der Handschuh/meaning": {
+    "text": "the glove",
+    "source": "402cc345"
+  },
+  "word/der Handschuh/exampleTranslation": {
+    "text": "I need new gloves.",
+    "source": "8c7f3555"
+  },
+  "word/die Brille/meaning": {
+    "text": "the glasses",
+    "source": "0be8a079"
+  },
+  "word/die Brille/exampleTranslation": {
+    "text": "Without glasses I can’t see anything.",
+    "source": "7a7a10f0"
+  },
+  "word/der Gürtel/meaning": {
+    "text": "the belt",
+    "source": "450e87ab"
+  },
+  "word/der Gürtel/exampleTranslation": {
+    "text": "The belt is made of leather.",
+    "source": "51cb047a"
+  },
+  "word/der Anzug/meaning": {
+    "text": "the suit",
+    "source": "7356ff62"
+  },
+  "word/der Anzug/exampleTranslation": {
+    "text": "He is wearing a suit to the wedding.",
+    "source": "4362ca37"
+  },
+  "word/die Jeans/meaning": {
+    "text": "the jeans",
+    "source": "ac38810b"
+  },
+  "word/die Jeans/exampleTranslation": {
+    "text": "The jeans fit well.",
+    "source": "6e167208"
+  },
+  "word/der Regenschirm/meaning": {
+    "text": "the umbrella",
+    "source": "c0eec817"
+  },
+  "word/der Regenschirm/exampleTranslation": {
+    "text": "It’s raining. Where is the umbrella?",
+    "source": "ec3a2360"
+  },
+  "word/die Größe/meaning": {
+    "text": "the size",
+    "source": "0e718b10"
+  },
+  "word/die Größe/exampleTranslation": {
+    "text": "What size are you?",
+    "source": "cb0f8572"
+  },
+  "word/das Paar/meaning": {
+    "text": "the pair",
+    "source": "cbd03b7a"
+  },
+  "word/das Paar/exampleTranslation": {
+    "text": "I’m buying a pair of shoes.",
+    "source": "b54fb599"
+  }
+}

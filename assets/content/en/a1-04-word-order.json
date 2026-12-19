@@ -1,0 +1,462 @@
+{
+  "a1-04-word-order/title": {
+    "text": "Word order: the verb comes second",
+    "source": "248de02e"
+  },
+  "a1-04-word-order/sections/0/title": {
+    "text": "The verb is always second",
+    "source": "4653ae3b"
+  },
+  "a1-04-word-order/sections/0/body": {
+    "text": "In a German statement the conjugated verb always comes second. The first position can be one word or several: [[Ich | lerne | heute Deutsch.]] and [[Mein großer Bruder | lernt | Deutsch.]]",
+    "source": "122487e2"
+  },
+  "a1-04-word-order/sections/1/title": {
+    "text": "If you start with another word",
+    "source": "a66b20f9"
+  },
+  "a1-04-word-order/sections/1/body": {
+    "text": "If the sentence starts with an adverb such as [[heute]], [[dann]] or [[leider]], the verb stays second and the subject comes straight after it:\n[[Ich lerne heute Deutsch.]] → [[Heute lerne ich Deutsch.]]\nThis is very common when describing a sequence: [[Zuerst dusche ich, dann frühstücke ich.]]",
+    "source": "6fd1f402"
+  },
+  "a1-04-word-order/sections/1/phrases/0/translation": {
+    "text": "Today I am learning German.",
+    "source": "d259939c"
+  },
+  "a1-04-word-order/sections/1/phrases/1/translation": {
+    "text": "Unfortunately I don’t have time.",
+    "source": "9f57f2ba"
+  },
+  "a1-04-word-order/sections/1/phrases/2/translation": {
+    "text": "After that we are going to the cinema.",
+    "source": "b9bd20ed"
+  },
+  "a1-04-word-order/sections/2/title": {
+    "text": "Linking words that don’t count: und, aber, oder, denn, sondern",
+    "source": "6898cd0c"
+  },
+  "a1-04-word-order/sections/2/body": {
+    "text": "These words link two sentences and stand in “position zero”, so they don’t change the word order: after them come the subject and then the verb, as usual.\n[[Ich bleibe zu Hause, denn ich bin krank.]]\nBut [[dann]] and [[also]] are adverbs, so the verb comes straight after them: [[…, also bleibe ich zu Hause.]]",
+    "source": "516da427"
+  },
+  "a1-04-word-order/sections/2/phrases/0/translation": {
+    "text": "…, but I don’t have time.",
+    "source": "d8517f22"
+  },
+  "a1-04-word-order/sections/2/phrases/1/translation": {
+    "text": "…, because he is tired.",
+    "source": "48d7a8f5"
+  },
+  "a1-04-word-order/sections/2/phrases/2/translation": {
+    "text": "…, then I go home.",
+    "source": "bdb9d0c2"
+  },
+  "a1-04-word-order/sections/3/title": {
+    "text": "sondern after a negative",
+    "source": "2fb673b8"
+  },
+  "a1-04-word-order/sections/3/body": {
+    "text": "[[sondern]] = “but (rather)”. It comes after a negative sentence to correct it: [[Ich trinke nicht Kaffee, sondern Tee.]]\n[[aber]] means “but” without any correction: [[Ich trinke Kaffee, aber nicht viel.]]",
+    "source": "dbaeb5d3"
+  },
+  "a1-04-word-order/examples/0/translation": {
+    "text": "On Monday I work.",
+    "source": "8f8354a1"
+  },
+  "a1-04-word-order/examples/1/translation": {
+    "text": "First I read, then I sleep.",
+    "source": "b5981ab9"
+  },
+  "a1-04-word-order/examples/2/translation": {
+    "text": "Maybe Ali is coming tomorrow.",
+    "source": "88389eab"
+  },
+  "a1-04-word-order/examples/3/translation": {
+    "text": "I’m not coming, because I have a fever.",
+    "source": "6475cb3a"
+  },
+  "a1-04-word-order/examples/4/translation": {
+    "text": "That is not my exercise book but yours.",
+    "source": "ce83eff0"
+  },
+  "a1-04-word-order/examples/5/translation": {
+    "text": "I like tea, but I prefer to drink water.",
+    "source": "0cfa8200"
+  },
+  "a1-04-word-order/exercises/0/explanation": {
+    "text": "The sentence starts with [[Heute]], the verb stays in second position, and then comes the subject: [[Heute koche ich.]]",
+    "source": "22d9b7f0"
+  },
+  "a1-04-word-order/exercises/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/exercises/1/explanation": {
+    "text": "[[Danach]] is in first position, then the verb [[trinken]], then the subject [[wir]].",
+    "source": "4c75cb90"
+  },
+  "a1-04-word-order/exercises/1/translation": {
+    "text": "After that we drink tea.",
+    "source": "7a956854"
+  },
+  "a1-04-word-order/exercises/2/explanation": {
+    "text": "[[denn]] = because. It gives the reason, and the word order after it is normal: [[ich bin müde]].",
+    "source": "8d6f60b9"
+  },
+  "a1-04-word-order/exercises/2/translation": {
+    "text": "I’m staying at home because I’m tired.",
+    "source": "328f4d0c"
+  },
+  "a1-04-word-order/exercises/3/explanation": {
+    "text": "After a negative we correct with [[sondern]] (but rather). [[aber]] means “but” without any correction.",
+    "source": "7cecbdb7"
+  },
+  "a1-04-word-order/exercises/3/translation": {
+    "text": "That is not tea but coffee.",
+    "source": "3e26c2c6"
+  },
+  "a1-04-word-order/exercises/4/explanation": {
+    "text": "[[aber]] does not count as a position, so the subject [[wir]] comes next, then the verb [[gehen]].",
+    "source": "f321c26a"
+  },
+  "a1-04-word-order/exercises/4/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/quiz/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/quiz/1/translation": {
+    "text": "Unfortunately I don’t have time.",
+    "source": "9f57f2ba"
+  },
+  "a1-04-word-order/quiz/2/translation": {
+    "text": "I’m learning German because I live in Berlin.",
+    "source": "1bb94f4a"
+  },
+  "a1-04-word-order/quiz/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/quiz/4/translation": {
+    "text": "He doesn’t live in Cologne but in Bonn.",
+    "source": "703bb563"
+  },
+  "a1-04-word-order/support/0/explanation": {
+    "text": "[[Am Abend]] is two words but only one “position”, then comes the verb [[sehe]], then [[ich]].",
+    "source": "3a56ef4c"
+  },
+  "a1-04-word-order/support/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/support/1/explanation": {
+    "text": "[[Zuerst]] first, then the verb [[dusche]], then the subject [[ich]].",
+    "source": "c59f3755"
+  },
+  "a1-04-word-order/support/1/translation": {
+    "text": "First I have a shower.",
+    "source": "e797d910"
+  },
+  "a1-04-word-order/support/2/explanation": {
+    "text": "After [[Vielleicht]] the verb comes straight away: [[Vielleicht kommt Sara heute.]]",
+    "source": "f496a409"
+  },
+  "a1-04-word-order/support/2/translation": {
+    "text": "Maybe Sara is coming today.",
+    "source": "dbe6f67f"
+  },
+  "a1-04-word-order/support/3/explanation": {
+    "text": "[[Mein kleiner Bruder]] is three words in the first position, then comes the verb [[spielt]]. A sentence that starts with the verb is a question and needs a question mark.",
+    "source": "e097e6e7"
+  },
+  "a1-04-word-order/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/support/4/explanation": {
+    "text": "[[Jetzt]], then the verb [[lernen]], then [[wir]].",
+    "source": "3bcbb394"
+  },
+  "a1-04-word-order/support/4/translation": {
+    "text": "Now we are learning German.",
+    "source": "d7425241"
+  },
+  "a1-04-word-order/support/5/explanation": {
+    "text": "After [[Heute]] comes the verb: [[Heute arbeite ich nicht.]]",
+    "source": "643f0cf0"
+  },
+  "a1-04-word-order/support/5/prompt": {
+    "text": "Complete with the verb [[arbeiten]] and [[ich]]: [[Heute ___ ich nicht.]]",
+    "source": "dea40aa0"
+  },
+  "a1-04-word-order/support/6/explanation": {
+    "text": "[[denn]] does not count as a position: after it come the subject [[ich]] and then the verb [[bin]].",
+    "source": "d02f038b"
+  },
+  "a1-04-word-order/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/support/7/explanation": {
+    "text": "[[dann]] = then. It is an adverb, so the verb comes straight after it: [[dann trinke ich]].",
+    "source": "f21112b1"
+  },
+  "a1-04-word-order/support/7/translation": {
+    "text": "First I eat, then I drink tea.",
+    "source": "2be8695d"
+  },
+  "a1-04-word-order/support/8/explanation": {
+    "text": "[[oder]] = or, for choosing between two things.",
+    "source": "35492907"
+  },
+  "a1-04-word-order/support/8/translation": {
+    "text": "Do you drink tea or juice?",
+    "source": "7b0bc70c"
+  },
+  "a1-04-word-order/support/9/explanation": {
+    "text": "After [[aber]] the word order is normal: [[es ist schön]].",
+    "source": "0fdb7040"
+  },
+  "a1-04-word-order/support/9/translation": {
+    "text": "The hotel is old, but it is beautiful.",
+    "source": "3649d2bb"
+  },
+  "a1-04-word-order/support/10/explanation": {
+    "text": "[[denn]] gives the reason: I’m eating because I’m hungry.",
+    "source": "3ce38d87"
+  },
+  "a1-04-word-order/support/10/prompt": {
+    "text": "What does [[denn]] mean in this sentence?",
+    "source": "31eb4143"
+  },
+  "a1-04-word-order/support/10/answer": {
+    "text": "because",
+    "source": "99195fa8"
+  },
+  "a1-04-word-order/support/10/distractors/0": {
+    "text": "then",
+    "source": "d05e0234"
+  },
+  "a1-04-word-order/support/10/distractors/1": {
+    "text": "but",
+    "source": "3408100f"
+  },
+  "a1-04-word-order/support/11/explanation": {
+    "text": "After the negative word [[nicht]] we correct with [[sondern]].",
+    "source": "f8779d21"
+  },
+  "a1-04-word-order/support/11/translation": {
+    "text": "We are not going by bus but by train.",
+    "source": "8af5a994"
+  },
+  "a1-04-word-order/support/12/explanation": {
+    "text": "There is nothing negative to correct here, so we use [[aber]] (but), not [[sondern]].",
+    "source": "586738f6"
+  },
+  "a1-04-word-order/support/12/translation": {
+    "text": "The room is small but nice.",
+    "source": "cea42ae3"
+  },
+  "a1-04-word-order/support/13/explanation": {
+    "text": "[[sondern]] only comes after a negative: [[nicht Tom, sondern Tim]].",
+    "source": "bd387c0a"
+  },
+  "a1-04-word-order/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "a1-04-word-order/support/14/explanation": {
+    "text": "The negative part [[nicht Lehrerin]], then the correction [[sondern Ärztin]].",
+    "source": "f3ce62aa"
+  },
+  "a1-04-word-order/support/14/translation": {
+    "text": "She is not a teacher but a doctor.",
+    "source": "2be056ce"
+  },
+  "word/zuerst/meaning": {
+    "text": "first, at first",
+    "source": "cdf4c495"
+  },
+  "word/zuerst/exampleTranslation": {
+    "text": "First I have breakfast.",
+    "source": "18d5185f"
+  },
+  "word/dann/meaning": {
+    "text": "then",
+    "source": "d05e0234"
+  },
+  "word/dann/exampleTranslation": {
+    "text": "Then I go to work.",
+    "source": "4d46c7a9"
+  },
+  "word/danach/meaning": {
+    "text": "after that",
+    "source": "8c8a5624"
+  },
+  "word/danach/exampleTranslation": {
+    "text": "After that we drink tea.",
+    "source": "7a956854"
+  },
+  "word/später/meaning": {
+    "text": "later",
+    "source": "71cd9db8"
+  },
+  "word/später/exampleTranslation": {
+    "text": "I’ll call you later.",
+    "source": "91ccc526"
+  },
+  "word/bald/meaning": {
+    "text": "soon",
+    "source": "ad86abd7"
+  },
+  "word/bald/exampleTranslation": {
+    "text": "Soon we’ll be on holiday.",
+    "source": "f175b64c"
+  },
+  "word/sofort/meaning": {
+    "text": "immediately",
+    "source": "9e93539c"
+  },
+  "word/sofort/exampleTranslation": {
+    "text": "Please come immediately!",
+    "source": "349f332d"
+  },
+  "word/gleich/meaning": {
+    "text": "in a moment",
+    "source": "5d6aa109"
+  },
+  "word/gleich/exampleTranslation": {
+    "text": "The film starts in a moment.",
+    "source": "51801946"
+  },
+  "word/schon/meaning": {
+    "text": "already",
+    "source": "0682ac99"
+  },
+  "word/schon/exampleTranslation": {
+    "text": "I’m already finished.",
+    "source": "7505b09e"
+  },
+  "word/noch/meaning": {
+    "text": "still",
+    "source": "2aa4e602"
+  },
+  "word/noch/exampleTranslation": {
+    "text": "He is still asleep.",
+    "source": "4b616209"
+  },
+  "word/wieder/meaning": {
+    "text": "again",
+    "source": "fab12409"
+  },
+  "word/wieder/exampleTranslation": {
+    "text": "Tomorrow it will rain again.",
+    "source": "9297ce72"
+  },
+  "word/endlich/meaning": {
+    "text": "finally, at last",
+    "source": "daa7b597"
+  },
+  "word/endlich/exampleTranslation": {
+    "text": "The weekend is here at last!",
+    "source": "7d71ceb4"
+  },
+  "word/vielleicht/meaning": {
+    "text": "maybe",
+    "source": "6172e973"
+  },
+  "word/vielleicht/exampleTranslation": {
+    "text": "Maybe I’ll come later.",
+    "source": "8ccb59cb"
+  },
+  "word/natürlich/meaning": {
+    "text": "of course",
+    "source": "e3bf1afe"
+  },
+  "word/natürlich/exampleTranslation": {
+    "text": "Of course I’ll help you.",
+    "source": "bbc4eede"
+  },
+  "word/leider/meaning": {
+    "text": "unfortunately",
+    "source": "27689d3f"
+  },
+  "word/leider/exampleTranslation": {
+    "text": "Unfortunately I don’t have time.",
+    "source": "9f57f2ba"
+  },
+  "word/zum Beispiel/meaning": {
+    "text": "for example",
+    "source": "709d5bbe"
+  },
+  "word/zum Beispiel/exampleTranslation": {
+    "text": "I like fruit, for example apples.",
+    "source": "ffa64c0c"
+  },
+  "word/aber/meaning": {
+    "text": "but",
+    "source": "3408100f"
+  },
+  "word/aber/exampleTranslation": {
+    "text": "The car is old but good.",
+    "source": "cb0b20e4"
+  },
+  "word/oder/meaning": {
+    "text": "or",
+    "source": "f05c7b05"
+  },
+  "word/oder/exampleTranslation": {
+    "text": "Do you drink tea or coffee?",
+    "source": "b44d2c7d"
+  },
+  "word/denn/meaning": {
+    "text": "because",
+    "source": "99195fa8"
+  },
+  "word/denn/exampleTranslation": {
+    "text": "I’m staying at home because I’m ill.",
+    "source": "29ca9b5d"
+  },
+  "word/sondern/meaning": {
+    "text": "but rather",
+    "source": "9ab65218"
+  },
+  "word/sondern/exampleTranslation": {
+    "text": "He is not coming today but tomorrow.",
+    "source": "b2d7c0ad"
+  },
+  "word/also/meaning": {
+    "text": "so, therefore",
+    "source": "0f8e4939"
+  },
+  "word/also/exampleTranslation": {
+    "text": "It’s raining, so I’m taking the bus.",
+    "source": "6fb4bd0e"
+  },
+  "word/dort/meaning": {
+    "text": "there",
+    "source": "c11e1b8f"
+  },
+  "word/dort/exampleTranslation": {
+    "text": "The school is over there.",
+    "source": "b41e12a3"
+  },
+  "word/überall/meaning": {
+    "text": "everywhere",
+    "source": "6a772f7f"
+  },
+  "word/überall/exampleTranslation": {
+    "text": "There are flowers everywhere here.",
+    "source": "9f72abfc"
+  },
+  "word/zuletzt/meaning": {
+    "text": "last, at the end",
+    "source": "86eec4a2"
+  },
+  "word/zuletzt/exampleTranslation": {
+    "text": "Last of all I clean the kitchen.",
+    "source": "22bd5e05"
+  }
+}
