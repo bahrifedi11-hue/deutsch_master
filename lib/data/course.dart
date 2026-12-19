@@ -120,10 +120,15 @@ import 'lessons/b1_genitive.dart';
 import 'lessons/b1_genitive_or_von.dart';
 import 'lessons/b1_genitive_prepositions.dart';
 import 'lessons/b1_n_declension.dart';
+import 'lessons/b1_passive_modal.dart';
+import 'lessons/b1_passive_past.dart';
+import 'lessons/b1_passive_present.dart';
+import 'lessons/b1_passive_processes.dart';
 import 'lessons/b1_past_irregular.dart';
 import 'lessons/b1_past_mixed.dart';
 import 'lessons/b1_past_perfect.dart';
 import 'lessons/b1_past_regular.dart';
+import 'lessons/b1_state_passive.dart';
 import 'lessons/b1_time_clauses.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
@@ -328,6 +333,11 @@ abstract final class Course {
         b1NDeclension,
         b1AdjectiveEndings,
         b1GenitiveOrVon,
+        b1PassivePresent,
+        b1PassivePast,
+        b1PassiveModal,
+        b1StatePassive,
+        b1PassiveProcesses,
       ],
     ),
     LevelDefinition(

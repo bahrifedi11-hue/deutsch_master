@@ -1,0 +1,136 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+
+/// كلمات الدرس 14 من B1: تجديد الشقة.
+const b1StatePassiveWords = <Word>[
+  Word(
+    'renovieren',
+    'يجدّد (شقّة)',
+    'Im Sommer renovieren wir das Bad.',
+    'نجدّد الحمّام في الصيف.',
+  ),
+  Word(
+    'spachteln',
+    'يسدّ الثقوب بالمعجون',
+    'Vor dem Streichen muss man die Löcher spachteln.',
+    'قبل الطلاء يجب سدّ الثقوب بالمعجون.',
+  ),
+  Word(
+    'tapezieren',
+    'يلصق ورق الجدران',
+    'Das Wohnzimmer ist schon tapeziert.',
+    'أُلصق ورق الجدران في غرفة الجلوس.',
+  ),
+  Word.noun(
+    _die,
+    'Tapete',
+    'Tapeten',
+    'ورق جدران',
+    'Die Tapete mit den Blumen gefällt mir.',
+    'يعجبني ورق الجدران المزهّر.',
+  ),
+  Word.noun(
+    _die,
+    'Farbrolle',
+    'Farbrollen',
+    'أسطوانة الطلاء',
+    'Mit der Farbrolle streicht man schneller.',
+    'يُطلى الجدار أسرع بأسطوانة الطلاء.',
+  ),
+  Word(
+    'bohren',
+    'يثقب',
+    'Kannst du hier ein Loch bohren?',
+    'هل يمكنك أن تثقب هنا؟',
+  ),
+  Word.noun(
+    _der,
+    'Dübel',
+    'Dübel',
+    'خابور (لتثبيت البرغي)',
+    'Für das Regal brauche ich sechs Dübel.',
+    'أحتاج إلى ستّة خوابير للرفّ.',
+  ),
+  Word.noun(
+    _der,
+    'Schraubenzieher',
+    'Schraubenzieher',
+    'مفكّ براغي',
+    'Gib mir bitte den kleinen Schraubenzieher!',
+    'أعطني مفكّ البراغي الصغير من فضلك!',
+  ),
+  Word.noun(
+    _die,
+    'Zange',
+    'Zangen',
+    'كمّاشة',
+    'Mit der Zange zieht er den Nagel heraus.',
+    'يُخرج المسمار بالكمّاشة.',
+  ),
+  Word.noun(
+    _die,
+    'Säge',
+    'Sägen',
+    'منشار',
+    'Die Säge ist sehr scharf, pass auf!',
+    'المنشار حادّ جدّاً، انتبه!',
+  ),
+  Word.noun(
+    _der,
+    'Heimwerker',
+    'Heimwerker',
+    'هاوي أعمال البيت اليدوية',
+    'Mein Vater ist ein guter Heimwerker.',
+    'أبي هاوٍ جيّد للأعمال اليدوية في البيت.',
+  ),
+  Word.noun(
+    _der,
+    'Baumarkt',
+    'Baumärkte',
+    'متجر أدوات ومواد بناء',
+    'Im Baumarkt gibt es Farbe und Holz.',
+    'يوجد في متجر مواد البناء طلاء وخشب.',
+  ),
+  Word(
+    'montieren',
+    'يركّب (جهازاً)',
+    'Die neue Lampe ist schon montiert.',
+    'المصباح الجديد مركّب من قبل.',
+  ),
+  Word.noun(
+    _die,
+    'Fliese',
+    'Fliesen',
+    'بلاطة',
+    'Eine Fliese im Bad ist kaputt.',
+    'بلاطة في الحمّام مكسورة.',
+  ),
+  Word.noun(
+    _der,
+    'Kleber',
+    'Kleber',
+    'غراء',
+    'Der Kleber muss eine Stunde trocknen.',
+    'يجب أن يجفّ الغراء ساعة.',
+  ),
+  Word(
+    'ausbessern',
+    'يرمّم (جزءاً متضرّراً)',
+    'Die Wand wird an zwei Stellen ausgebessert.',
+    'يُرمَّم الجدار في موضعين.',
+  ),
+  Word(
+    'erledigt',
+    'منجَز',
+    'Der Einkauf ist erledigt, jetzt können wir anfangen.',
+    'التسوّق منجَز، ويمكننا أن نبدأ الآن.',
+  ),
+  Word(
+    'abschließen',
+    'يقفل بالمفتاح',
+    'Hast du die Wohnungstür abgeschlossen?',
+    'هل أقفلت باب الشقّة بالمفتاح؟',
+  ),
+];

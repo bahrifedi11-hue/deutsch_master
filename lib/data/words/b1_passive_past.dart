@@ -1,0 +1,141 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 12 من B1: أخبار الحوادث والشرطة.
+const b1PassivePastWords = <Word>[
+  Word.noun(
+    _die,
+    'Meldung',
+    'Meldungen',
+    'خبر قصير',
+    'Die Meldung kam heute früh im Radio.',
+    'جاء الخبر القصير في الراديو صباح اليوم.',
+  ),
+  Word.noun(
+    _die,
+    'Reportage',
+    'Reportagen',
+    'تقرير صحفي مفصّل',
+    'Im Fernsehen läuft eine Reportage über die Polizei.',
+    'يُعرض في التلفاز تقرير عن الشرطة.',
+  ),
+  Word(
+    'berichten',
+    'يروي (خبراً)',
+    'Die Zeitung berichtet über den Unfall.',
+    'تروي الصحيفة خبر الحادث.',
+  ),
+  Word(
+    'verhaften',
+    'يعتقل',
+    'Der Mann wurde am Flughafen verhaftet.',
+    'اعتُقل الرجل في المطار.',
+  ),
+  Word.noun(
+    _der,
+    'Täter',
+    'Täter',
+    'الجاني',
+    'Der Täter ist noch nicht gefunden worden.',
+    'لم يُعثر على الجاني بعد.',
+  ),
+  Word.noun(
+    _das,
+    'Opfer',
+    'Opfer',
+    'ضحيّة',
+    'Das Opfer wurde ins Krankenhaus gebracht.',
+    'نُقلت الضحيّة إلى المستشفى.',
+  ),
+  Word.noun(
+    _der,
+    'Einbruch',
+    'Einbrüche',
+    'سطو (على بيت)',
+    'Nach dem Einbruch kaufte sie ein neues Schloss.',
+    'بعد السطو اشترت قفلاً جديداً.',
+  ),
+  Word(
+    'einbrechen',
+    'يسطو (على مكان)',
+    'In der Nacht wurde in die Apotheke eingebrochen.',
+    'سُطي على الصيدلية ليلاً.',
+  ),
+  Word.noun(
+    _der,
+    'Einbrecher',
+    'Einbrecher',
+    'لصّ يسطو على البيوت',
+    'Der Einbrecher kam durch das Fenster.',
+    'دخل اللصّ من النافذة.',
+  ),
+  Word.noun(
+    _die,
+    'Ermittlung',
+    'Ermittlungen',
+    'تحقيق',
+    'Die Ermittlungen dauern noch an.',
+    'ما زالت التحقيقات مستمرّة.',
+  ),
+  Word(
+    'ermitteln',
+    'يحقّق (في قضيّة)',
+    'Die Polizei ermittelt in diesem Fall.',
+    'تحقّق الشرطة في هذه القضيّة.',
+  ),
+  Word(
+    'festnehmen',
+    'يقبض على',
+    'Zwei Männer wurden gestern festgenommen.',
+    'قُبض على رجلين أمس.',
+  ),
+  Word.noun(
+    _das,
+    'Gericht',
+    'Gerichte',
+    'محكمة',
+    'Der Fall kommt im März vor Gericht.',
+    'تُعرض القضيّة على المحكمة في مارس.',
+  ),
+  Word(
+    'verurteilen',
+    'يحكم على',
+    'Er wurde zu zwei Jahren verurteilt.',
+    'حُكم عليه بسنتين.',
+  ),
+  Word.noun(
+    _die,
+    'Haftstrafe',
+    'Haftstrafen',
+    'عقوبة سجن',
+    'Der Dieb bekam eine Haftstrafe von einem Jahr.',
+    'نال اللصّ عقوبة سجن لسنة.',
+  ),
+  Word.noun(
+    _der,
+    'Überfall',
+    'Überfälle',
+    'هجوم مسلّح / سلب',
+    'Bei dem Überfall auf die Bank wurde niemand verletzt.',
+    'لم يُصَب أحد في الهجوم على البنك.',
+  ),
+  Word.noun(
+    _der,
+    'Diebstahl',
+    'Diebstähle',
+    'سرقة',
+    'Der Diebstahl wurde sofort gemeldet.',
+    'أُبلغ عن السرقة فوراً.',
+  ),
+  Word.noun(
+    _das,
+    'Gefängnis',
+    'Gefängnisse',
+    'سجن',
+    'Er sitzt seit drei Jahren im Gefängnis.',
+    'هو في السجن منذ ثلاث سنوات.',
+  ),
+];

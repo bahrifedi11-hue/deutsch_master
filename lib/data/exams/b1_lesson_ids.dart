@@ -1,5 +1,5 @@
 /// معرّفات دروس B1 الـ45 (نفس `Lesson.id`) حسب `docs/b1_syllabus.md`،
-/// للامتحانات الشاملة. الوحدة 1 (الدروس 1–5) مكتوبة برك.
+/// للامتحانات الشاملة. المكتوب منهم في `Course.levels`.
 abstract final class B1Lesson {
   static const pastRegular = 'b1-01-past-regular';
   static const pastIrregular = 'b1-02-past-irregular';
