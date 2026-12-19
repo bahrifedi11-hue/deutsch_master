@@ -115,6 +115,11 @@ import 'lessons/a2_authorities.dart';
 import 'lessons/a2_family_celebrations.dart';
 import 'lessons/a2_customs.dart';
 import 'lessons/a2_future.dart';
+import 'lessons/b1_adjective_endings.dart';
+import 'lessons/b1_genitive.dart';
+import 'lessons/b1_genitive_or_von.dart';
+import 'lessons/b1_genitive_prepositions.dart';
+import 'lessons/b1_n_declension.dart';
 import 'lessons/b1_past_irregular.dart';
 import 'lessons/b1_past_mixed.dart';
 import 'lessons/b1_past_perfect.dart';
@@ -311,13 +316,18 @@ abstract final class Course {
       title: 'متوسط',
       description: 'العمل، السفر، والتعبير عن رأيك',
       targetWeeks: 12,
-      // الوحدة 1 برك (docs/b1_syllabus.md): البقية بعد المراجعة.
+      // الدروس المكتوبة حسب docs/b1_syllabus.md.
       lessons: [
         b1PastRegular,
         b1PastIrregular,
         b1PastMixed,
         b1PastPerfect,
         b1TimeClauses,
+        b1Genitive,
+        b1GenitivePrepositions,
+        b1NDeclension,
+        b1AdjectiveEndings,
+        b1GenitiveOrVon,
       ],
     ),
     LevelDefinition(
