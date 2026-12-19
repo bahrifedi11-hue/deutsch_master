@@ -185,6 +185,8 @@ void main() {
       'a2-12-past-narration',
       'a2-13-comparative',
       'a2-14-superlative',
+      'a2-15-adjective-definite',
+      'a2-16-adjective-indefinite',
     ];
     final fr = _readFolder(Directory(ContentTranslations.folder('fr')));
     // الامتحانات الشاملة اللي ترجمتها كملت (مفاتيحها تبدا بمعرّف الامتحان).
