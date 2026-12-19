@@ -1,14 +1,522 @@
 {
+  "a1-22-housing/title": {
+    "text": "Housing",
+    "source": "af6362fb"
+  },
+  "a1-22-housing/sections/0/title": {
+    "text": "es gibt: there is",
+    "source": "b52d075c"
+  },
+  "a1-22-housing/sections/0/body": {
+    "text": "We describe a home with [[es gibt]], and the noun after it is in the accusative:\n[[In der Wohnung gibt es einen Balkon.]] (masculine: [[einen]])\n[[Es gibt eine Küche und ein Bad.]] (feminine and neuter don’t change)\nIn a question: [[Gibt es einen Aufzug?]]",
+    "source": "0d57996c"
+  },
+  "a1-22-housing/sections/1/title": {
+    "text": "Describing with sein",
+    "source": "a2e5ef75"
+  },
+  "a1-22-housing/sections/1/body": {
+    "text": "An adjective after [[sein]] has no ending: [[Das Zimmer ist hell und ruhig.]] [[Die Küche ist klein, aber gemütlich.]]",
+    "source": "9a3e508c"
+  },
+  "a1-22-housing/sections/2/title": {
+    "text": "Where? Fixed phrases",
+    "source": "86da304b"
+  },
+  "a1-22-housing/sections/2/body": {
+    "text": "Learn these phrases as they are (the rule comes in A2):",
+    "source": "7415973d"
+  },
+  "a1-22-housing/sections/2/phrases/0/translation": {
+    "text": "in the living room",
+    "source": "1fc18d21"
+  },
+  "a1-22-housing/sections/2/phrases/1/translation": {
+    "text": "in the bedroom",
+    "source": "ea115338"
+  },
+  "a1-22-housing/sections/2/phrases/2/translation": {
+    "text": "in the kitchen",
+    "source": "cc8deb25"
+  },
+  "a1-22-housing/sections/2/phrases/3/translation": {
+    "text": "in the bathroom",
+    "source": "5ecc1088"
+  },
+  "a1-22-housing/sections/2/phrases/4/translation": {
+    "text": "on the first floor",
+    "source": "664911b6"
+  },
+  "a1-22-housing/sections/2/phrases/5/translation": {
+    "text": "in the cellar",
+    "source": "4fb00592"
+  },
+  "a1-22-housing/sections/3/title": {
+    "text": "A flat advert",
+    "source": "ba564c88"
+  },
+  "a1-22-housing/sections/3/body": {
+    "text": "Adverts are short and use abbreviations:",
+    "source": "7fdc2f72"
+  },
+  "a1-22-housing/sections/3/phrases/0/translation": {
+    "text": "3 rooms (Zimmer)",
+    "source": "c1dc95fc"
+  },
+  "a1-22-housing/sections/3/phrases/1/translation": {
+    "text": "60 square metres",
+    "source": "15ab5264"
+  },
+  "a1-22-housing/sections/3/phrases/2/translation": {
+    "text": "rent without extra costs",
+    "source": "8e8a6aa8"
+  },
+  "a1-22-housing/sections/3/phrases/3/translation": {
+    "text": "plus extra costs (water, heating…)",
+    "source": "7b619fb3"
+  },
+  "a1-22-housing/sections/3/phrases/4/translation": {
+    "text": "ground floor (Erdgeschoss)",
+    "source": "1e6ffa0e"
+  },
+  "a1-22-housing/examples/0/translation": {
+    "text": "Our flat has three rooms.",
+    "source": "3a2ee78b"
+  },
+  "a1-22-housing/examples/1/translation": {
+    "text": "There is a balcony, but no lift.",
+    "source": "0dcabc93"
+  },
+  "a1-22-housing/examples/2/translation": {
+    "text": "The kitchen is small but bright.",
+    "source": "746d605b"
+  },
+  "a1-22-housing/examples/3/translation": {
+    "text": "How much is the rent?",
+    "source": "ede44c3a"
+  },
+  "a1-22-housing/examples/4/translation": {
+    "text": "We live on the second floor.",
+    "source": "7276aa06"
+  },
+  "a1-22-housing/examples/5/translation": {
+    "text": "In May we are moving house.",
+    "source": "7eae3a77"
+  },
+  "a1-22-housing/exercises/0/explanation": {
+    "text": "[[es gibt]] takes the accusative, and [[der Balkon]] is masculine: [[einen Balkon]].",
+    "source": "64a9ce88"
+  },
+  "a1-22-housing/exercises/0/translation": {
+    "text": "There is a balcony in the flat.",
+    "source": "4d59616a"
+  },
+  "a1-22-housing/exercises/1/explanation": {
+    "text": "[[Zi.]] = [[Zimmer]], and [[qm]] = square metre.",
+    "source": "58fde38a"
+  },
+  "a1-22-housing/exercises/1/prompt": {
+    "text": "What does [[3 Zi., 70 qm]] mean in the advert?",
+    "source": "2fa22978"
+  },
+  "a1-22-housing/exercises/1/answer": {
+    "text": "3 rooms, 70 square metres",
+    "source": "27dc6c53"
+  },
+  "a1-22-housing/exercises/1/distractors/0": {
+    "text": "3 floors, 70 euros",
+    "source": "d0dd7be5"
+  },
+  "a1-22-housing/exercises/1/distractors/1": {
+    "text": "3 people, 70 years",
+    "source": "cd70104b"
+  },
+  "a1-22-housing/exercises/2/explanation": {
+    "text": "[[das Wohnzimmer]] → [[im Wohnzimmer]] (a fixed phrase).",
+    "source": "e87c14a0"
+  },
+  "a1-22-housing/exercises/2/translation": {
+    "text": "The sofa is in the living room.",
+    "source": "9b3574b1"
+  },
+  "a1-22-housing/exercises/3/explanation": {
+    "text": "An adjective after [[ist]] has no ending.",
+    "source": "f7258d01"
+  },
   "a1-22-housing/exercises/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-22-housing/exercises/4/explanation": {
+    "text": "The question: [[Gibt es …?]] and [[der Keller]] → [[einen Keller]].",
+    "source": "76815a84"
+  },
+  "a1-22-housing/exercises/4/translation": {
+    "text": "Is there a cellar here?",
+    "source": "9baaf962"
+  },
+  "a1-22-housing/quiz/0/translation": {
+    "text": "There is a lift in the building.",
+    "source": "417129a8"
+  },
+  "a1-22-housing/quiz/1/translation": {
+    "text": "There is a kitchen and two bathrooms.",
+    "source": "938333ec"
+  },
+  "a1-22-housing/quiz/2/translation": {
+    "text": "My mother cooks in the kitchen.",
+    "source": "74f613f4"
+  },
+  "a1-22-housing/quiz/3/prompt": {
+    "text": "The advert says: [[Kaltmiete 500 € + 100 € Nebenkosten]]. How much do you pay each month?",
+    "source": "873be481"
+  },
+  "a1-22-housing/quiz/3/answer": {
+    "text": "600 euros",
+    "source": "f0ee958b"
+  },
+  "a1-22-housing/quiz/3/distractors/0": {
+    "text": "500 euros",
+    "source": "21216d9c"
+  },
+  "a1-22-housing/quiz/3/distractors/1": {
+    "text": "100 euros",
+    "source": "7ca90a60"
+  },
+  "a1-22-housing/quiz/4/prompt": {
+    "text": "What does [[möbliert]] mean in the advert?",
+    "source": "89b4eb5b"
+  },
+  "a1-22-housing/quiz/4/answer": {
+    "text": "furnished",
+    "source": "8ee3159f"
+  },
+  "a1-22-housing/quiz/4/distractors/0": {
+    "text": "bright",
+    "source": "c3f71335"
+  },
+  "a1-22-housing/quiz/4/distractors/1": {
+    "text": "quiet",
+    "source": "1ad4919f"
+  },
+  "a1-22-housing/support/0/explanation": {
+    "text": "[[der Supermarkt]] is masculine after [[es gibt]]: [[einen]].",
+    "source": "5ed2a412"
+  },
+  "a1-22-housing/support/0/translation": {
+    "text": "Is there a supermarket here?",
+    "source": "2d0ad571"
+  },
+  "a1-22-housing/support/1/explanation": {
+    "text": "The negative with a masculine noun in the accusative: [[keinen Aufzug]].",
+    "source": "53d94ea9"
+  },
+  "a1-22-housing/support/1/translation": {
+    "text": "There is no lift in the building. We take the stairs.",
+    "source": "f74930f1"
+  },
+  "a1-22-housing/support/2/explanation": {
+    "text": "[[das Kinderzimmer]] is neuter: [[ein]] does not change.",
+    "source": "8877aaef"
   },
   "a1-22-housing/support/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-22-housing/support/3/explanation": {
+    "text": "After [[In der Wohnung]] comes the verb [[gibt]], then [[es]].",
+    "source": "b640d0ac"
+  },
+  "a1-22-housing/support/3/translation": {
+    "text": "There are two bathrooms in the flat.",
+    "source": "6681af6e"
+  },
+  "a1-22-housing/support/4/prompt": {
+    "text": "Complete: [[Es gibt ___ Balkon.]] (indefinite article)",
+    "source": "3dfb819b"
+  },
+  "a1-22-housing/support/5/translation": {
+    "text": "The bed is in the bedroom.",
+    "source": "82c1d4c6"
+  },
+  "a1-22-housing/support/6/translation": {
+    "text": "The towels are in the bathroom.",
+    "source": "46376746"
+  },
+  "a1-22-housing/support/7/explanation": {
+    "text": "A fixed phrase: [[im ersten Stock]].",
+    "source": "feef1060"
+  },
+  "a1-22-housing/support/7/prompt": {
+    "text": "How do you say “on the first floor”?",
+    "source": "6fd514e1"
+  },
+  "a1-22-housing/support/8/explanation": {
+    "text": "[[im Kinderzimmer]] = in the children’s room.",
+    "source": "03894ddc"
+  },
+  "a1-22-housing/support/8/translation": {
+    "text": "The children are playing in the children’s room.",
+    "source": "94fac669"
+  },
+  "a1-22-housing/support/9/prompt": {
+    "text": "Complete: [[Wir essen ___ der Küche.]]",
+    "source": "9a587ed1"
+  },
+  "a1-22-housing/support/10/explanation": {
+    "text": "[[die Nebenkosten]] are added to the rent.",
+    "source": "c6550094"
+  },
+  "a1-22-housing/support/10/prompt": {
+    "text": "What does [[Nebenkosten]] mean?",
+    "source": "26f0d6bb"
+  },
+  "a1-22-housing/support/10/answer": {
+    "text": "extra costs (water, heating…)",
+    "source": "11871f8a"
+  },
+  "a1-22-housing/support/10/distractors/0": {
+    "text": "rent without extra costs",
+    "source": "1c0ec79c"
+  },
+  "a1-22-housing/support/10/distractors/1": {
+    "text": "price of the furniture",
+    "source": "02e75cc0"
+  },
+  "a1-22-housing/support/11/explanation": {
+    "text": "[[EG]] = [[Erdgeschoss]] = the ground floor.",
+    "source": "8a61fde3"
+  },
+  "a1-22-housing/support/11/prompt": {
+    "text": "What does [[EG]] mean in the advert?",
+    "source": "a63855ef"
+  },
+  "a1-22-housing/support/11/answer": {
+    "text": "ground floor",
+    "source": "1f43e965"
+  },
+  "a1-22-housing/support/11/distractors/0": {
+    "text": "large kitchen",
+    "source": "d789dfd8"
+  },
+  "a1-22-housing/support/11/distractors/1": {
+    "text": "with a balcony",
+    "source": "85018a16"
+  },
+  "a1-22-housing/support/12/translation": {
+    "text": "The flat is 80 square metres.",
+    "source": "cd139630"
+  },
+  "a1-22-housing/support/13/explanation": {
+    "text": "[[Kaltmiete]] is the rent alone, then the [[Nebenkosten]] are added.",
+    "source": "ae10267c"
+  },
+  "a1-22-housing/support/13/prompt": {
+    "text": "What does [[Kaltmiete]] mean?",
+    "source": "8f5e2f4d"
+  },
+  "a1-22-housing/support/13/answer": {
+    "text": "rent without extra costs",
+    "source": "47577526"
+  },
+  "a1-22-housing/support/13/distractors/0": {
+    "text": "rent for a cold flat",
+    "source": "6efabb05"
+  },
+  "a1-22-housing/support/13/distractors/1": {
+    "text": "rent including all costs",
+    "source": "6363f66f"
+  },
+  "a1-22-housing/support/14/explanation": {
+    "text": "[[Zi.]] = [[Zimmer]] (room).",
+    "source": "1a4642b8"
+  },
+  "a1-22-housing/support/14/prompt": {
+    "text": "What is the full word for the abbreviation [[Zi.]]?",
+    "source": "311cf749"
+  },
+  "word/die Küche/meaning": {
+    "text": "the kitchen",
+    "source": "4a559b90"
+  },
   "word/die Küche/exampleTranslation": {
     "text": "The kitchen is modern.",
     "source": "40a8335e"
+  },
+  "word/das Bad/meaning": {
+    "text": "the bathroom",
+    "source": "a02a0925"
+  },
+  "word/das Bad/exampleTranslation": {
+    "text": "The bathroom has a window.",
+    "source": "cfd6b35d"
+  },
+  "word/das Schlafzimmer/meaning": {
+    "text": "the bedroom",
+    "source": "4c736a7f"
+  },
+  "word/das Schlafzimmer/exampleTranslation": {
+    "text": "The bedroom is quiet.",
+    "source": "efa1fdd6"
+  },
+  "word/das Wohnzimmer/meaning": {
+    "text": "the living room",
+    "source": "49f66fce"
+  },
+  "word/das Wohnzimmer/exampleTranslation": {
+    "text": "There is a sofa in the living room.",
+    "source": "fdc2df19"
+  },
+  "word/das Kinderzimmer/meaning": {
+    "text": "the children’s room",
+    "source": "78bf1951"
+  },
+  "word/das Kinderzimmer/exampleTranslation": {
+    "text": "The children’s room is colourful.",
+    "source": "4860838b"
+  },
+  "word/der Flur/meaning": {
+    "text": "the hall",
+    "source": "81515eac"
+  },
+  "word/der Flur/exampleTranslation": {
+    "text": "The shoes are in the hall.",
+    "source": "aa358b55"
+  },
+  "word/der Balkon/meaning": {
+    "text": "the balcony",
+    "source": "0d8266f7"
+  },
+  "word/der Balkon/exampleTranslation": {
+    "text": "The flat has a balcony.",
+    "source": "de9a2851"
+  },
+  "word/die Treppe/meaning": {
+    "text": "the stairs",
+    "source": "871efa37"
+  },
+  "word/die Treppe/exampleTranslation": {
+    "text": "The stairs are narrow.",
+    "source": "497350a5"
+  },
+  "word/der Stock/meaning": {
+    "text": "the floor (storey)",
+    "source": "ac48ffc2"
+  },
+  "word/der Stock/exampleTranslation": {
+    "text": "We live on the third floor.",
+    "source": "7fcbb862"
+  },
+  "word/der Keller/meaning": {
+    "text": "the cellar",
+    "source": "df59539b"
+  },
+  "word/der Keller/exampleTranslation": {
+    "text": "The bicycle is in the cellar.",
+    "source": "b7336b8c"
+  },
+  "word/der Aufzug/meaning": {
+    "text": "the lift",
+    "source": "263e750e"
+  },
+  "word/der Aufzug/exampleTranslation": {
+    "text": "Is there a lift?",
+    "source": "7b8ee5fb"
+  },
+  "word/die Miete/meaning": {
+    "text": "the rent",
+    "source": "b222c4bf"
+  },
+  "word/die Miete/exampleTranslation": {
+    "text": "The rent is 700 euros.",
+    "source": "4450817c"
+  },
+  "word/der Vermieter/meaning": {
+    "text": "the landlord",
+    "source": "a0b325b3"
+  },
+  "word/der Vermieter/exampleTranslation": {
+    "text": "The landlord lives on the ground floor.",
+    "source": "1c9f0630"
+  },
+  "word/die Vermieterin/meaning": {
+    "text": "the landlady",
+    "source": "dd25f908"
+  },
+  "word/die Vermieterin/exampleTranslation": {
+    "text": "I’m calling the landlady.",
+    "source": "a7417ae4"
+  },
+  "word/die Anzeige/meaning": {
+    "text": "the advert",
+    "source": "d959bcca"
+  },
+  "word/die Anzeige/exampleTranslation": {
+    "text": "I read the adverts in the newspaper.",
+    "source": "adb5622c"
+  },
+  "word/die Nebenkosten/meaning": {
+    "text": "the extra costs",
+    "source": "41f2d0bf"
+  },
+  "word/die Nebenkosten/exampleTranslation": {
+    "text": "The extra costs are 150 euros.",
+    "source": "2bc7de07"
+  },
+  "word/der Quadratmeter/meaning": {
+    "text": "the square metre",
+    "source": "a8e7c886"
+  },
+  "word/der Quadratmeter/exampleTranslation": {
+    "text": "The flat is 60 square metres.",
+    "source": "e153c402"
+  },
+  "word/ruhig/meaning": {
+    "text": "quiet",
+    "source": "1ad4919f"
+  },
+  "word/ruhig/exampleTranslation": {
+    "text": "The street is quiet.",
+    "source": "f00cf1d4"
+  },
+  "word/gemütlich/meaning": {
+    "text": "cosy",
+    "source": "36582609"
+  },
+  "word/gemütlich/exampleTranslation": {
+    "text": "Our living room is cosy.",
+    "source": "fb9d8db8"
+  },
+  "word/möbliert/meaning": {
+    "text": "furnished",
+    "source": "8ee3159f"
+  },
+  "word/möbliert/exampleTranslation": {
+    "text": "The room is furnished.",
+    "source": "a25bb0b8"
+  },
+  "word/mieten/meaning": {
+    "text": "to rent",
+    "source": "43ee8493"
+  },
+  "word/mieten/exampleTranslation": {
+    "text": "We are renting a flat.",
+    "source": "4030f0bb"
+  },
+  "word/umziehen/meaning": {
+    "text": "to move house",
+    "source": "ce16b919"
+  },
+  "word/umziehen/exampleTranslation": {
+    "text": "Next month we are moving house.",
+    "source": "bf7d1a4d"
+  },
+  "word/einziehen/meaning": {
+    "text": "to move in",
+    "source": "1ed77e7b"
+  },
+  "word/einziehen/exampleTranslation": {
+    "text": "I’m moving in on Monday.",
+    "source": "b50355d7"
   }
 }

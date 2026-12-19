@@ -1,18 +1,486 @@
 {
+  "a1-18-weather/title": {
+    "text": "Weather and seasons",
+    "source": "db1239ee"
+  },
+  "a1-18-weather/sections/0/title": {
+    "text": "The weather with es",
+    "source": "f59f9fc1"
+  },
+  "a1-18-weather/sections/0/body": {
+    "text": "When we talk about the weather we use [[es]] as the subject, just like “it” in English: [[Es regnet.]] (It is raining), [[Es schneit.]], [[Es ist kalt.]]\nWe never leave out [[es]]: [[Heute regnet es.]] (not [[Heute regnet.]])",
+    "source": "f6d79b56"
+  },
+  "a1-18-weather/sections/0/phrases/0/translation": {
+    "text": "It is raining.",
+    "source": "3051ebec"
+  },
+  "a1-18-weather/sections/0/phrases/1/translation": {
+    "text": "It is snowing.",
+    "source": "be548a14"
+  },
+  "a1-18-weather/sections/0/phrases/2/translation": {
+    "text": "It is windy.",
+    "source": "9fef1abd"
+  },
+  "a1-18-weather/sections/0/phrases/3/translation": {
+    "text": "It is hot.",
+    "source": "cf575a3d"
+  },
+  "a1-18-weather/sections/1/title": {
+    "text": "What is the weather like?",
+    "source": "05f8e53e"
+  },
+  "a1-18-weather/sections/1/body": {
+    "text": "We ask: [[Wie ist das Wetter?]] and answer: [[Es ist sonnig und warm.]]\nFor the temperature: [[Wie viel Grad sind es?]] — [[Es sind 25 Grad.]] (note [[sind]] with numbers). Below zero: [[minus fünf Grad]].",
+    "source": "2840ccef"
+  },
+  "a1-18-weather/sections/2/title": {
+    "text": "An adjective from a noun: -ig",
+    "source": "a9677063"
+  },
+  "a1-18-weather/sections/2/body": {
+    "text": "We make many weather adjectives by adding [[-ig]] to the noun, like -y in English:",
+    "source": "0d2a6eba"
+  },
+  "a1-18-weather/sections/2/phrases/0/translation": {
+    "text": "sun → sunny",
+    "source": "3e128a73"
+  },
+  "a1-18-weather/sections/2/phrases/1/translation": {
+    "text": "wind → windy",
+    "source": "d05cdaf5"
+  },
+  "a1-18-weather/sections/2/phrases/2/translation": {
+    "text": "fog → foggy",
+    "source": "5dd6c1de"
+  },
+  "a1-18-weather/sections/2/phrases/3/translation": {
+    "text": "rain → rainy (exception)",
+    "source": "aa42a1d6"
+  },
+  "a1-18-weather/sections/3/title": {
+    "text": "The seasons",
+    "source": "5d2cb674"
+  },
+  "a1-18-weather/sections/3/body": {
+    "text": "All the seasons are masculine, and we use [[im]] with them: [[im Frühling]], [[im Sommer]], [[im Herbst]], [[im Winter]].\n[[Im Herbst ist es oft windig.]]",
+    "source": "edb450fb"
+  },
+  "a1-18-weather/examples/0/translation": {
+    "text": "Today the sun is shining.",
+    "source": "5277ff1d"
+  },
+  "a1-18-weather/examples/1/translation": {
+    "text": "Tomorrow it will rain all day.",
+    "source": "d396a2dc"
+  },
+  "a1-18-weather/examples/2/translation": {
+    "text": "It is only three degrees. I’m freezing!",
+    "source": "df4723f9"
+  },
+  "a1-18-weather/examples/3/translation": {
+    "text": "In summer it is hot and dry here.",
+    "source": "83d21b12"
+  },
+  "a1-18-weather/examples/4/translation": {
+    "text": "According to the weather forecast there will be a thunderstorm.",
+    "source": "d1ed2deb"
+  },
+  "a1-18-weather/examples/5/translation": {
+    "text": "Which season do you like best?",
+    "source": "8b56be78"
+  },
+  "a1-18-weather/exercises/0/explanation": {
+    "text": "With weather verbs the subject is always [[es]]: [[Heute regnet es.]]",
+    "source": "e098e071"
+  },
+  "a1-18-weather/exercises/0/translation": {
+    "text": "It is raining today.",
+    "source": "db1993e2"
+  },
+  "a1-18-weather/exercises/1/explanation": {
+    "text": "We add [[-ig]]: [[Sonne → sonnig]].",
+    "source": "33edbb67"
+  },
+  "a1-18-weather/exercises/1/prompt": {
+    "text": "What is the adjective from [[die Sonne]]?",
+    "source": "1fa74347"
+  },
+  "a1-18-weather/exercises/2/explanation": {
+    "text": "With a number of degrees we say [[Es sind … Grad]].",
+    "source": "3b812840"
+  },
+  "a1-18-weather/exercises/2/translation": {
+    "text": "It is 30 degrees.",
+    "source": "9f72f536"
+  },
+  "a1-18-weather/exercises/3/explanation": {
+    "text": "[[das Wetter]] = the weather. [[Wie ist das Wetter?]]",
+    "source": "6d30c339"
+  },
+  "a1-18-weather/exercises/3/prompt": {
+    "text": "What does the question mean?",
+    "source": "7f2df9ba"
+  },
+  "a1-18-weather/exercises/3/answer": {
+    "text": "What is the weather like in Hamburg?",
+    "source": "240c66fa"
+  },
+  "a1-18-weather/exercises/3/distractors/0": {
+    "text": "What time is it in Hamburg?",
+    "source": "4b551284"
+  },
+  "a1-18-weather/exercises/3/distractors/1": {
+    "text": "Where is Hamburg?",
+    "source": "60cbecae"
+  },
+  "a1-18-weather/exercises/4/explanation": {
+    "text": "[[Im Winter]] first, then the verb [[schneit]], then [[es]].",
+    "source": "608b490c"
+  },
+  "a1-18-weather/exercises/4/translation": {
+    "text": "In winter it often snows.",
+    "source": "9977a8f0"
+  },
   "a1-18-weather/quiz/0/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-18-weather/quiz/1/translation": {
+    "text": "It is windy today. I need a woolly hat.",
+    "source": "f93714c7"
+  },
+  "a1-18-weather/quiz/2/translation": {
+    "text": "How many degrees is it? – It is ten degrees.",
+    "source": "0759d6fc"
   },
   "a1-18-weather/quiz/3/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
   },
+  "a1-18-weather/quiz/3/answer": {
+    "text": "It is cloudy and cool.",
+    "source": "be37caca"
+  },
+  "a1-18-weather/quiz/3/distractors/0": {
+    "text": "It is sunny and hot.",
+    "source": "63ddea93"
+  },
+  "a1-18-weather/quiz/3/distractors/1": {
+    "text": "It is raining and snowing.",
+    "source": "34521649"
+  },
+  "a1-18-weather/quiz/4/translation": {
+    "text": "It is very hot today.",
+    "source": "26d3d621"
+  },
+  "a1-18-weather/support/0/explanation": {
+    "text": "Weather verbs go with [[es]]: [[schneit es]].",
+    "source": "544c20d7"
+  },
+  "a1-18-weather/support/0/translation": {
+    "text": "In January it snows in Berlin.",
+    "source": "765ecf1a"
+  },
+  "a1-18-weather/support/1/explanation": {
+    "text": "We never leave out [[es]] with weather verbs.",
+    "source": "1f4348b8"
+  },
   "a1-18-weather/support/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a1-18-weather/support/2/explanation": {
+    "text": "After [[Hoffentlich]] comes the verb [[regnet]], then [[es]].",
+    "source": "edc8e5a9"
+  },
+  "a1-18-weather/support/2/translation": {
+    "text": "I hope it won’t rain tomorrow.",
+    "source": "efff18bc"
+  },
+  "a1-18-weather/support/3/explanation": {
+    "text": "[[Es regnet.]] — the subject is [[es]] and the verb is [[regnen]].",
+    "source": "e029bdf1"
+  },
+  "a1-18-weather/support/3/prompt": {
+    "text": "Write: “It is raining”",
+    "source": "54c6521f"
+  },
+  "a1-18-weather/support/4/explanation": {
+    "text": "We describe the weather with [[Es ist …]]",
+    "source": "7cd48333"
+  },
+  "a1-18-weather/support/4/translation": {
+    "text": "It is cold today.",
+    "source": "ae115f77"
+  },
+  "a1-18-weather/support/5/explanation": {
+    "text": "[[Nebel]] + [[-ig]] = [[neblig]] (the [[e]] disappears).",
+    "source": "12c282d1"
+  },
+  "a1-18-weather/support/5/prompt": {
+    "text": "What is the adjective from [[der Nebel]]?",
+    "source": "e4c777eb"
+  },
+  "a1-18-weather/support/6/explanation": {
+    "text": "We need an adjective after [[ist]]: [[sonnig]].",
+    "source": "b171fa10"
+  },
+  "a1-18-weather/support/6/translation": {
+    "text": "It is sunny on the beach today.",
+    "source": "eace281f"
+  },
+  "a1-18-weather/support/7/prompt": {
+    "text": "Which noun does [[windig]] come from?",
+    "source": "6a5f1d9d"
+  },
+  "a1-18-weather/support/8/prompt": {
+    "text": "Write the adjective “windy”",
+    "source": "516f9b5b"
+  },
+  "a1-18-weather/support/9/explanation": {
+    "text": "[[bewölkt]] (cloudy) comes from [[die Wolke]], but it is formed differently.",
+    "source": "6632fe57"
+  },
+  "a1-18-weather/support/9/prompt": {
+    "text": "Which adjective is not made with [[-ig]]?",
+    "source": "d0111629"
+  },
+  "a1-18-weather/support/10/explanation": {
+    "text": "[[Wie ist das Wetter?]] = What is the weather like?",
+    "source": "1eb5f98e"
+  },
+  "a1-18-weather/support/10/prompt": {
+    "text": "How do you ask about the weather?",
+    "source": "3ee08121"
+  },
+  "a1-18-weather/support/11/explanation": {
+    "text": "[[Grad]] does not change after numbers: [[fünf Grad]].",
+    "source": "d0afcb95"
+  },
+  "a1-18-weather/support/11/translation": {
+    "text": "It is five degrees below zero.",
+    "source": "9c5a6871"
+  },
+  "a1-18-weather/support/12/explanation": {
+    "text": "[[scheinen]] = to shine, and [[warm]] = warm.",
+    "source": "cb32ce81"
+  },
   "a1-18-weather/support/12/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
+  },
+  "a1-18-weather/support/12/answer": {
+    "text": "The sun is shining and it is warm.",
+    "source": "cc9e929d"
+  },
+  "a1-18-weather/support/12/distractors/0": {
+    "text": "There is no sun and it is cold.",
+    "source": "6e94c75d"
+  },
+  "a1-18-weather/support/12/distractors/1": {
+    "text": "It is raining and it is warm.",
+    "source": "ef96de6a"
+  },
+  "a1-18-weather/support/13/explanation": {
+    "text": "We ask about the temperature with [[Wie viel Grad sind es?]]",
+    "source": "60d1f24d"
+  },
+  "a1-18-weather/support/13/translation": {
+    "text": "How many degrees is it today?",
+    "source": "091c0dee"
+  },
+  "a1-18-weather/support/14/explanation": {
+    "text": "[[Wie]], then [[ist]], then [[das Wetter]].",
+    "source": "d6497d81"
+  },
+  "a1-18-weather/support/14/translation": {
+    "text": "What is the weather like in Tunis?",
+    "source": "ba2d0450"
+  },
+  "word/das Wetter/meaning": {
+    "text": "the weather",
+    "source": "fb3af366"
+  },
+  "word/das Wetter/exampleTranslation": {
+    "text": "What is the weather like today?",
+    "source": "74d8b25c"
+  },
+  "word/der Regen/meaning": {
+    "text": "the rain",
+    "source": "5aa74205"
+  },
+  "word/der Regen/exampleTranslation": {
+    "text": "I don’t like the rain.",
+    "source": "b2bd47b5"
+  },
+  "word/regnen/meaning": {
+    "text": "to rain",
+    "source": "37fcac23"
+  },
+  "word/regnen/exampleTranslation": {
+    "text": "It has been raining since yesterday.",
+    "source": "884cdbe7"
+  },
+  "word/schneien/meaning": {
+    "text": "to snow",
+    "source": "28e49e6b"
+  },
+  "word/schneien/exampleTranslation": {
+    "text": "In January it often snows.",
+    "source": "9e13a39b"
+  },
+  "word/der Wind/meaning": {
+    "text": "the wind",
+    "source": "97876d12"
+  },
+  "word/der Wind/exampleTranslation": {
+    "text": "The wind is strong.",
+    "source": "15d4b218"
+  },
+  "word/windig/meaning": {
+    "text": "windy",
+    "source": "3788f9ca"
+  },
+  "word/windig/exampleTranslation": {
+    "text": "It is windy today.",
+    "source": "6a26de2b"
+  },
+  "word/sonnig/meaning": {
+    "text": "sunny",
+    "source": "29f2dbbc"
+  },
+  "word/sonnig/exampleTranslation": {
+    "text": "Tomorrow it will be sunny.",
+    "source": "a664b3fe"
+  },
+  "word/bewölkt/meaning": {
+    "text": "cloudy",
+    "source": "9b90556e"
+  },
+  "word/bewölkt/exampleTranslation": {
+    "text": "The sky is cloudy.",
+    "source": "16a7e84a"
+  },
+  "word/das Gewitter/meaning": {
+    "text": "the thunderstorm",
+    "source": "273ead1a"
+  },
+  "word/das Gewitter/exampleTranslation": {
+    "text": "There will be a thunderstorm in the evening.",
+    "source": "3f3601ef"
+  },
+  "word/der Nebel/meaning": {
+    "text": "the fog",
+    "source": "829ddf9a"
+  },
+  "word/der Nebel/exampleTranslation": {
+    "text": "In the morning there is fog.",
+    "source": "7ae84ffe"
+  },
+  "word/die Temperatur/meaning": {
+    "text": "the temperature",
+    "source": "f5c26e9d"
+  },
+  "word/die Temperatur/exampleTranslation": {
+    "text": "The temperature is low.",
+    "source": "751c2d3f"
+  },
+  "word/der Grad/meaning": {
+    "text": "the degree",
+    "source": "f6295afc"
+  },
+  "word/der Grad/exampleTranslation": {
+    "text": "It is 25 degrees.",
+    "source": "9ed4936c"
+  },
+  "word/warm/meaning": {
+    "text": "warm",
+    "source": "f4aa7ec9"
+  },
+  "word/warm/exampleTranslation": {
+    "text": "In May it is warm.",
+    "source": "1122f3ba"
+  },
+  "word/kalt/meaning": {
+    "text": "cold",
+    "source": "2f48777a"
+  },
+  "word/kalt/exampleTranslation": {
+    "text": "In winter it is very cold.",
+    "source": "b4027fe8"
+  },
+  "word/heiß/meaning": {
+    "text": "hot",
+    "source": "e98ffc9a"
+  },
+  "word/heiß/exampleTranslation": {
+    "text": "In August it is hot.",
+    "source": "f1d41aae"
+  },
+  "word/kühl/meaning": {
+    "text": "cool",
+    "source": "fd518c02"
+  },
+  "word/kühl/exampleTranslation": {
+    "text": "The evening is cool.",
+    "source": "910b774c"
+  },
+  "word/nass/meaning": {
+    "text": "wet",
+    "source": "0c0313b9"
+  },
+  "word/nass/exampleTranslation": {
+    "text": "My jacket is wet.",
+    "source": "90294b33"
+  },
+  "word/trocken/meaning": {
+    "text": "dry",
+    "source": "8b86c960"
+  },
+  "word/trocken/exampleTranslation": {
+    "text": "The summer is dry.",
+    "source": "2666550a"
+  },
+  "word/die Jahreszeit/meaning": {
+    "text": "the season",
+    "source": "77a8628b"
+  },
+  "word/die Jahreszeit/exampleTranslation": {
+    "text": "Which season do you like?",
+    "source": "308556d3"
+  },
+  "word/scheinen/meaning": {
+    "text": "to shine (sun)",
+    "source": "89f546de"
+  },
+  "word/scheinen/exampleTranslation": {
+    "text": "The sun is shining.",
+    "source": "3d97f087"
+  },
+  "word/der Wetterbericht/meaning": {
+    "text": "the weather forecast",
+    "source": "856c79f9"
+  },
+  "word/der Wetterbericht/exampleTranslation": {
+    "text": "Have you heard the weather forecast?",
+    "source": "40205041"
+  },
+  "word/das Klima/meaning": {
+    "text": "the climate",
+    "source": "9e9048c3"
+  },
+  "word/das Klima/exampleTranslation": {
+    "text": "The climate here is mild.",
+    "source": "870de4fc"
+  },
+  "word/frieren/meaning": {
+    "text": "to be cold, to freeze",
+    "source": "b28f295c"
+  },
+  "word/frieren/exampleTranslation": {
+    "text": "I’m freezing. Close the window!",
+    "source": "9bd4ef3b"
   }
 }

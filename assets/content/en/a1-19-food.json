@@ -1,14 +1,442 @@
 {
+  "a1-19-food/title": {
+    "text": "Food and drink",
+    "source": "dc4e1ffd"
+  },
+  "a1-19-food/sections/0/title": {
+    "text": "mögen: to like",
+    "source": "fb84cae3"
+  },
+  "a1-19-food/sections/0/body": {
+    "text": "[[mögen]] is an irregular verb and takes a direct object in the accusative: [[Ich mag Käse.]] [[Ich mag keinen Fisch.]]",
+    "source": "ff62ebfa"
+  },
+  "a1-19-food/sections/0/phrases/0/translation": {
+    "text": "I like · you like · he likes",
+    "source": "c629f290"
+  },
+  "a1-19-food/sections/0/phrases/1/translation": {
+    "text": "we like · you like (plural) · they like",
+    "source": "1dc96cd6"
+  },
+  "a1-19-food/sections/1/body": {
+    "text": "With another verb we use [[gern]] (to like doing), then [[lieber]] for a preference, and [[am liebsten]] for what we like most:\n[[Ich esse gern Obst, lieber Gemüse, am liebsten Suppe.]]\nAnd [[nicht gern]] = not like doing: [[Ich koche nicht gern.]]",
+    "source": "3a3daa2e"
+  },
+  "a1-19-food/sections/1/phrases/0/translation": {
+    "text": "I like drinking tea.",
+    "source": "56780518"
+  },
+  "a1-19-food/sections/1/phrases/1/translation": {
+    "text": "I prefer to drink juice.",
+    "source": "9c1fefd9"
+  },
+  "a1-19-food/sections/1/phrases/2/translation": {
+    "text": "Most of all I like drinking water.",
+    "source": "ed090928"
+  },
+  "a1-19-food/sections/2/title": {
+    "text": "What I eat and what I don’t eat",
+    "source": "4abad220"
+  },
+  "a1-19-food/sections/2/body": {
+    "text": "To talk about your food:\n[[Ich esse kein Schweinefleisch.]] · [[Ich esse vegetarisch.]] · [[Ich trinke keinen Alkohol.]]\nNote: we use [[kein]] because the noun has no article.",
+    "source": "7b3e0030"
+  },
+  "a1-19-food/examples/0/translation": {
+    "text": "What do you eat for breakfast?",
+    "source": "65d1acbc"
+  },
+  "a1-19-food/examples/1/translation": {
+    "text": "I eat a roll with butter and jam.",
+    "source": "1242652d"
+  },
+  "a1-19-food/examples/2/translation": {
+    "text": "Do you like pasta? – Yes, very much!",
+    "source": "dfc6a649"
+  },
+  "a1-19-food/examples/3/translation": {
+    "text": "I’d rather eat chicken than beef.",
+    "source": "a8336c1b"
+  },
+  "a1-19-food/examples/4/translation": {
+    "text": "For dinner there is soup and salad.",
+    "source": "6a25bedc"
+  },
+  "a1-19-food/examples/5/translation": {
+    "text": "He doesn’t eat meat. He is a vegetarian.",
+    "source": "e1460ba0"
+  },
+  "a1-19-food/exercises/0/explanation": {
+    "text": "[[mögen]] with [[ich]]: [[mag]] without an ending.",
+    "source": "5b132511"
+  },
+  "a1-19-food/exercises/0/translation": {
+    "text": "I don’t like fish.",
+    "source": "bd60cc38"
+  },
+  "a1-19-food/exercises/1/explanation": {
+    "text": "[[mögen]] with [[du]]: [[magst]].",
+    "source": "49da2f7d"
+  },
+  "a1-19-food/exercises/1/translation": {
+    "text": "Do you like potatoes?",
+    "source": "393f3134"
+  },
+  "a1-19-food/exercises/2/explanation": {
+    "text": "[[am liebsten]] = what I like most, then the verb [[trinke]] in second position.",
+    "source": "4ef9286c"
+  },
+  "a1-19-food/exercises/2/prompt": {
+    "text": "What you like drinking most is tea. What do you say?",
+    "source": "5d70a6c5"
+  },
+  "a1-19-food/exercises/3/explanation": {
+    "text": "We negate a noun without an article with [[kein]]. [[das Schweinefleisch]] is neuter: [[kein]].",
+    "source": "d0796758"
+  },
+  "a1-19-food/exercises/3/translation": {
+    "text": "I don’t eat pork.",
+    "source": "af62f37f"
+  },
+  "a1-19-food/exercises/4/explanation": {
+    "text": "[[gern]] comes after the verb: [[Ich esse gern …]]",
+    "source": "9d33c90f"
+  },
+  "a1-19-food/exercises/4/translation": {
+    "text": "I like eating fruit.",
+    "source": "8d1b59b3"
+  },
+  "a1-19-food/quiz/0/translation": {
+    "text": "We like salad.",
+    "source": "69ad83ac"
+  },
+  "a1-19-food/quiz/1/translation": {
+    "text": "He doesn’t like soup.",
+    "source": "0a77292b"
+  },
+  "a1-19-food/quiz/2/translation": {
+    "text": "I like drinking tea, but I prefer coffee.",
+    "source": "0a44bcdb"
+  },
   "a1-19-food/quiz/3/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a1-19-food/quiz/4/translation": {
+    "text": "She doesn’t eat meat. She is a vegetarian.",
+    "source": "8eff0a78"
+  },
+  "a1-19-food/support/0/explanation": {
+    "text": "[[mögen]] with [[ihr]]: [[mögt]].",
+    "source": "90273844"
+  },
+  "a1-19-food/support/0/translation": {
+    "text": "You like pasta, don’t you? (plural)",
+    "source": "5b7c458d"
+  },
+  "a1-19-food/support/1/explanation": {
+    "text": "With [[er/sie/es]] there is no ending: [[sie mag]].",
+    "source": "5ddb5f76"
+  },
+  "a1-19-food/support/1/prompt": {
+    "text": "Choose the correct form: [[sie]] (she) + [[mögen]]",
+    "source": "8db240a9"
+  },
+  "a1-19-food/support/2/explanation": {
+    "text": "[[mögen]] takes the accusative, and [[der Salat]] is masculine: [[den Salat]].",
+    "source": "170222e2"
+  },
+  "a1-19-food/support/2/translation": {
+    "text": "I like the salad.",
+    "source": "60f26631"
+  },
+  "a1-19-food/support/3/explanation": {
+    "text": "A yes/no question: [[Magst]] first, then [[du]].",
+    "source": "08d58fab"
+  },
+  "a1-19-food/support/3/translation": {
+    "text": "Do you like eggs for breakfast?",
+    "source": "321abd33"
+  },
+  "a1-19-food/support/4/prompt": {
+    "text": "Write [[mögen]] with [[du]]",
+    "source": "22f7d3fa"
+  },
+  "a1-19-food/support/5/explanation": {
+    "text": "[[gern]] = like, [[lieber]] = prefer, [[am liebsten]] = like most.",
+    "source": "e6fcb1ef"
+  },
+  "a1-19-food/support/5/prompt": {
+    "text": "Put in order from least to most:",
+    "source": "c531d705"
+  },
+  "a1-19-food/support/6/explanation": {
+    "text": "We ask about favourite food with [[am liebsten]].",
+    "source": "aa0b8980"
+  },
+  "a1-19-food/support/6/translation": {
+    "text": "What do you like eating most? – Pizza!",
+    "source": "c246af6c"
+  },
+  "a1-19-food/support/7/explanation": {
+    "text": "[[lieber]] comes after the verb, like [[gern]].",
+    "source": "11b21b18"
+  },
+  "a1-19-food/support/7/translation": {
+    "text": "I prefer to drink water.",
+    "source": "05dabba8"
+  },
+  "a1-19-food/support/8/explanation": {
+    "text": "[[nicht gern]] = don’t like doing.",
+    "source": "df8c9bca"
   },
   "a1-19-food/support/8/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
   },
+  "a1-19-food/support/8/answer": {
+    "text": "I don’t like eating fish.",
+    "source": "a799fc32"
+  },
+  "a1-19-food/support/8/distractors/0": {
+    "text": "I never eat fish.",
+    "source": "97d546d2"
+  },
+  "a1-19-food/support/8/distractors/1": {
+    "text": "I like fish a lot.",
+    "source": "a40c65f6"
+  },
+  "a1-19-food/support/9/explanation": {
+    "text": "[[gern]] comes after the verb: [[Ich trinke gern Saft.]]",
+    "source": "bad21f08"
+  },
+  "a1-19-food/support/9/prompt": {
+    "text": "Complete: [[Ich trinke ___ Saft.]] (I like)",
+    "source": "e0875e2a"
+  },
+  "a1-19-food/support/10/explanation": {
+    "text": "[[vegetarisch]] = vegetarian.",
+    "source": "c5e1a4cc"
+  },
+  "a1-19-food/support/10/prompt": {
+    "text": "You don’t eat meat. What do you say?",
+    "source": "426d1af7"
+  },
+  "a1-19-food/support/11/explanation": {
+    "text": "[[der Kaffee]] is masculine and a direct object: [[keinen Kaffee]].",
+    "source": "0db4d3e1"
+  },
+  "a1-19-food/support/11/translation": {
+    "text": "I don’t drink coffee.",
+    "source": "73d0579c"
+  },
+  "a1-19-food/support/12/explanation": {
+    "text": "[[der Zucker]] is masculine: [[keinen Zucker]].",
+    "source": "777444e3"
+  },
+  "a1-19-food/support/12/translation": {
+    "text": "We don’t eat sugar.",
+    "source": "a3f31a3a"
+  },
+  "a1-19-food/support/13/explanation": {
+    "text": "We negate the plural [[Eier]] with [[keine]].",
+    "source": "327f29bf"
+  },
+  "a1-19-food/support/13/translation": {
+    "text": "My father doesn’t eat eggs.",
+    "source": "20bf0c95"
+  },
+  "a1-19-food/support/14/explanation": {
+    "text": "[[das Schweinefleisch]] is neuter: [[kein]].",
+    "source": "99b8ea7a"
+  },
+  "a1-19-food/support/14/prompt": {
+    "text": "Complete: [[Ich esse ___ Schweinefleisch.]]",
+    "source": "c7e4c52e"
+  },
+  "word/mögen/meaning": {
+    "text": "to like (food or things)",
+    "source": "9f4962ce"
+  },
+  "word/mögen/exampleTranslation": {
+    "text": "I like cheese.",
+    "source": "dd63b3fe"
+  },
+  "word/das Frühstück/meaning": {
+    "text": "the breakfast",
+    "source": "8627a2f9"
+  },
+  "word/das Frühstück/exampleTranslation": {
+    "text": "Breakfast is at seven.",
+    "source": "569e9617"
+  },
+  "word/das Mittagessen/meaning": {
+    "text": "the lunch",
+    "source": "41a0f0ac"
+  },
+  "word/das Mittagessen/exampleTranslation": {
+    "text": "For lunch there is fish.",
+    "source": "b10f0d26"
+  },
+  "word/das Abendessen/meaning": {
+    "text": "the dinner",
+    "source": "f7448acc"
+  },
+  "word/das Abendessen/exampleTranslation": {
+    "text": "Dinner is ready.",
+    "source": "33eee627"
+  },
+  "word/das Brötchen/meaning": {
+    "text": "the bread roll",
+    "source": "8af61a06"
+  },
+  "word/das Brötchen/exampleTranslation": {
+    "text": "I’m buying four bread rolls.",
+    "source": "35465d31"
+  },
+  "word/das Ei/meaning": {
+    "text": "the egg",
+    "source": "d24e5feb"
+  },
+  "word/das Ei/exampleTranslation": {
+    "text": "I eat an egg for breakfast.",
+    "source": "08a751ec"
+  },
+  "word/das Obst/meaning": {
+    "text": "the fruit",
+    "source": "b0afc2db"
+  },
+  "word/das Obst/exampleTranslation": {
+    "text": "Fruit is healthy.",
+    "source": "40c2a603"
+  },
+  "word/das Gemüse/meaning": {
+    "text": "the vegetables",
+    "source": "296742bc"
+  },
+  "word/das Gemüse/exampleTranslation": {
+    "text": "We buy vegetables at the market.",
+    "source": "6e168fa1"
+  },
+  "word/das Fleisch/meaning": {
+    "text": "the meat",
+    "source": "9b541725"
+  },
+  "word/das Fleisch/exampleTranslation": {
+    "text": "Do you eat meat?",
+    "source": "d8a0b70f"
+  },
+  "word/das Hähnchen/meaning": {
+    "text": "the chicken",
+    "source": "f898c0fd"
+  },
+  "word/das Hähnchen/exampleTranslation": {
+    "text": "Today there is chicken with rice.",
+    "source": "3cd7f14e"
+  },
+  "word/das Rindfleisch/meaning": {
+    "text": "the beef",
+    "source": "3fe6de8f"
+  },
+  "word/das Rindfleisch/exampleTranslation": {
+    "text": "The beef is expensive.",
+    "source": "7a93a69d"
+  },
+  "word/das Schweinefleisch/meaning": {
+    "text": "the pork",
+    "source": "509819a8"
+  },
+  "word/das Schweinefleisch/exampleTranslation": {
+    "text": "I don’t eat pork.",
+    "source": "af62f37f"
+  },
+  "word/der Reis/meaning": {
+    "text": "the rice",
+    "source": "1b0fc41d"
+  },
+  "word/der Reis/exampleTranslation": {
+    "text": "The rice is still hot.",
+    "source": "22532126"
+  },
+  "word/die Nudeln/meaning": {
+    "text": "the pasta",
+    "source": "53f9cf02"
+  },
+  "word/die Nudeln/exampleTranslation": {
+    "text": "The children like eating pasta.",
+    "source": "4616e422"
+  },
+  "word/die Kartoffel/meaning": {
+    "text": "the potato",
+    "source": "8dc39ccd"
+  },
+  "word/die Kartoffel/exampleTranslation": {
+    "text": "I’m peeling the potatoes.",
+    "source": "5fb6ffbc"
+  },
+  "word/der Salat/meaning": {
+    "text": "the salad",
+    "source": "1d1cb2e7"
+  },
   "word/der Salat/exampleTranslation": {
     "text": "The salad is fresh.",
     "source": "2c89f44a"
+  },
+  "word/die Suppe/meaning": {
+    "text": "the soup",
+    "source": "469b1c7d"
+  },
+  "word/die Suppe/exampleTranslation": {
+    "text": "In winter I like eating soup.",
+    "source": "5eeaff3a"
+  },
+  "word/die Butter/meaning": {
+    "text": "the butter",
+    "source": "4098d389"
+  },
+  "word/die Butter/exampleTranslation": {
+    "text": "Bread with butter, please.",
+    "source": "b7f26ec1"
+  },
+  "word/die Marmelade/meaning": {
+    "text": "the jam",
+    "source": "0c967974"
+  },
+  "word/die Marmelade/exampleTranslation": {
+    "text": "The jam is made from strawberries.",
+    "source": "7ec3067a"
+  },
+  "word/der Zucker/meaning": {
+    "text": "the sugar",
+    "source": "895049bd"
+  },
+  "word/der Zucker/exampleTranslation": {
+    "text": "Do you drink tea with sugar?",
+    "source": "5e829ade"
+  },
+  "word/das Salz/meaning": {
+    "text": "the salt",
+    "source": "7e8f5e8d"
+  },
+  "word/das Salz/exampleTranslation": {
+    "text": "The soup needs salt.",
+    "source": "b7f84a05"
+  },
+  "word/am liebsten/meaning": {
+    "text": "most of all (like best)",
+    "source": "aaae3c03"
+  },
+  "word/am liebsten/exampleTranslation": {
+    "text": "Most of all I like eating couscous.",
+    "source": "7af05f2a"
+  },
+  "word/vegetarisch/meaning": {
+    "text": "vegetarian",
+    "source": "7e0001fa"
+  },
+  "word/vegetarisch/exampleTranslation": {
+    "text": "My sister eats vegetarian food.",
+    "source": "e1ca093d"
   }
 }

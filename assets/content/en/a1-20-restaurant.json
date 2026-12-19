@@ -1,10 +1,498 @@
 {
+  "a1-20-restaurant/title": {
+    "text": "At the restaurant and café",
+    "source": "c54b58a4"
+  },
+  "a1-20-restaurant/sections/0/title": {
+    "text": "Ordering",
+    "source": "8e6d663d"
+  },
+  "a1-20-restaurant/sections/0/body": {
+    "text": "We order politely with one of these phrases, and the noun after them is in the accusative:\n[[Ich nehme einen Salat.]] · [[Ich möchte einen Tee.]] · [[Ich hätte gern eine Suppe.]]\n[[Ich hätte gern]] is a fixed, very polite phrase. Learn it as it is.",
+    "source": "649b640f"
+  },
+  "a1-20-restaurant/sections/0/phrases/0/translation": {
+    "text": "What would you like to drink?",
+    "source": "a7a6cdc0"
+  },
+  "a1-20-restaurant/sections/0/phrases/1/translation": {
+    "text": "A glass of water, please.",
+    "source": "685675a1"
+  },
+  "a1-20-restaurant/sections/0/phrases/2/translation": {
+    "text": "I’ll have the chicken.",
+    "source": "95d52e2b"
+  },
+  "a1-20-restaurant/sections/0/phrases/3/translation": {
+    "text": "I’d like a coffee.",
+    "source": "b1d0928b"
+  },
+  "a1-20-restaurant/sections/1/title": {
+    "text": "Asking about the dish",
+    "source": "d5b29dea"
+  },
+  "a1-20-restaurant/sections/1/body": {
+    "text": "Before you order, you can ask:",
+    "source": "9e1bc4c0"
+  },
   "a1-20-restaurant/sections/1/phrases/0/translation": {
     "text": "What is that?",
     "source": "ab3a7c66"
   },
+  "a1-20-restaurant/sections/1/phrases/1/translation": {
+    "text": "Is it spicy?",
+    "source": "e33e2425"
+  },
+  "a1-20-restaurant/sections/1/phrases/2/translation": {
+    "text": "Is there meat in it?",
+    "source": "23ca05e6"
+  },
+  "a1-20-restaurant/sections/1/phrases/3/translation": {
+    "text": "Is there alcohol in it?",
+    "source": "65e186c5"
+  },
+  "a1-20-restaurant/sections/2/title": {
+    "text": "Paying",
+    "source": "107c6f01"
+  },
+  "a1-20-restaurant/sections/2/body": {
+    "text": "We ask for the bill: [[Die Rechnung, bitte.]] or [[Ich möchte bezahlen.]]\nThe waiter asks: [[Zusammen oder getrennt?]] (Together or separately?)\nA tip in Germany is about 10%: if the bill is 18 euros you say [[Zwanzig, bitte.]] or [[Stimmt so.]] (Keep the change.)",
+    "source": "ba8af46c"
+  },
+  "a1-20-restaurant/examples/0/translation": {
+    "text": "The menu, please.",
+    "source": "26d5bcdb"
+  },
+  "a1-20-restaurant/examples/1/translation": {
+    "text": "As a starter I’ll have a salad.",
+    "source": "90b779c4"
+  },
+  "a1-20-restaurant/examples/2/translation": {
+    "text": "I’d like a cup of tea.",
+    "source": "dddd430d"
+  },
+  "a1-20-restaurant/examples/3/translation": {
+    "text": "Is the soup spicy?",
+    "source": "923fd066"
+  },
+  "a1-20-restaurant/examples/4/translation": {
+    "text": "Together or separately? – Separately, please.",
+    "source": "deb7c231"
+  },
+  "a1-20-restaurant/examples/5/translation": {
+    "text": "That’s 18 euros. – Twenty, please. Keep the change.",
+    "source": "3a985093"
+  },
+  "a1-20-restaurant/exercises/0/explanation": {
+    "text": "[[Ich hätte gern …]] is a polite phrase for ordering.",
+    "source": "aa2f2a72"
+  },
+  "a1-20-restaurant/exercises/0/prompt": {
+    "text": "You want to order a coffee politely. What do you say?",
+    "source": "2d8d0b27"
+  },
+  "a1-20-restaurant/exercises/1/explanation": {
+    "text": "[[der Salat]] is masculine and the direct object of [[nehmen]]: [[einen Salat]].",
+    "source": "63eb319d"
+  },
+  "a1-20-restaurant/exercises/1/translation": {
+    "text": "I’ll have a salad.",
+    "source": "53539b09"
+  },
+  "a1-20-restaurant/exercises/2/explanation": {
+    "text": "[[die Rechnung]] = the bill.",
+    "source": "42246d63"
+  },
+  "a1-20-restaurant/exercises/2/prompt": {
+    "text": "You have finished eating and want to pay. What do you say?",
+    "source": "2297dc93"
+  },
+  "a1-20-restaurant/exercises/3/explanation": {
+    "text": "[[zusammen]] = together, and [[getrennt]] = separately.",
+    "source": "f6c6c0ca"
+  },
+  "a1-20-restaurant/exercises/3/prompt": {
+    "text": "What does the waiter’s question mean?",
+    "source": "ccd3f82a"
+  },
+  "a1-20-restaurant/exercises/3/answer": {
+    "text": "Are you paying together or separately?",
+    "source": "eb4f9ee6"
+  },
+  "a1-20-restaurant/exercises/3/distractors/0": {
+    "text": "Would you like a starter?",
+    "source": "a1bd79af"
+  },
+  "a1-20-restaurant/exercises/3/distractors/1": {
+    "text": "Does the food taste good?",
+    "source": "d084918c"
+  },
+  "a1-20-restaurant/exercises/4/explanation": {
+    "text": "A fixed question for asking what is in a dish.",
+    "source": "18125a09"
+  },
+  "a1-20-restaurant/exercises/4/translation": {
+    "text": "Is there meat in it?",
+    "source": "23ca05e6"
+  },
+  "a1-20-restaurant/quiz/0/translation": {
+    "text": "I’d like a soup.",
+    "source": "c0d3a778"
+  },
+  "a1-20-restaurant/quiz/1/translation": {
+    "text": "As a main course I’ll have the chicken.",
+    "source": "873e3991"
+  },
+  "a1-20-restaurant/quiz/2/prompt": {
+    "text": "You want to know whether the dish is hot and peppery. What do you ask?",
+    "source": "ae83d9cc"
+  },
+  "a1-20-restaurant/quiz/3/prompt": {
+    "text": "The bill is 9 euros. You give 10, and the rest is a tip. What do you say?",
+    "source": "b1b4873d"
+  },
+  "a1-20-restaurant/quiz/4/translation": {
+    "text": "I’d like to pay, please.",
+    "source": "aebc1e36"
+  },
+  "a1-20-restaurant/support/0/explanation": {
+    "text": "Water in a glass: [[ein Glas Wasser]].",
+    "source": "83dfb6d6"
+  },
+  "a1-20-restaurant/support/0/translation": {
+    "text": "A glass of water, please.",
+    "source": "685675a1"
+  },
+  "a1-20-restaurant/support/1/explanation": {
+    "text": "[[der Tee]] is masculine and a direct object: [[einen Tee]].",
+    "source": "2d5925b4"
+  },
+  "a1-20-restaurant/support/1/translation": {
+    "text": "I’d like a tea.",
+    "source": "0346ac19"
+  },
+  "a1-20-restaurant/support/2/explanation": {
+    "text": "[[Ich nehme …, bitte.]] is a polite order.",
+    "source": "8091a9ee"
+  },
+  "a1-20-restaurant/support/2/prompt": {
+    "text": "Which order is polite?",
+    "source": "94705c48"
+  },
+  "a1-20-restaurant/support/3/explanation": {
+    "text": "[[Ich hätte gern]] + what you are ordering.",
+    "source": "900665af"
+  },
+  "a1-20-restaurant/support/3/translation": {
+    "text": "I’d like a cup of coffee.",
+    "source": "dfe6e594"
+  },
+  "a1-20-restaurant/support/4/explanation": {
+    "text": "After [[möchten]] the infinitive goes at the end: [[trinken]].",
+    "source": "a2fc342f"
+  },
+  "a1-20-restaurant/support/4/prompt": {
+    "text": "Complete: [[Was möchten Sie ___?]] (What would you like to drink?)",
+    "source": "6600a609"
+  },
+  "a1-20-restaurant/support/5/explanation": {
+    "text": "[[Was ist das?]] = What is that?",
+    "source": "3deb44b1"
+  },
+  "a1-20-restaurant/support/5/prompt": {
+    "text": "You don’t know a dish on the menu. What do you ask?",
+    "source": "be206486"
+  },
+  "a1-20-restaurant/support/6/explanation": {
+    "text": "[[Ist da … drin?]] = Is there … in it?",
+    "source": "96345fc0"
+  },
+  "a1-20-restaurant/support/6/translation": {
+    "text": "Is there alcohol in it?",
+    "source": "65e186c5"
+  },
+  "a1-20-restaurant/support/7/explanation": {
+    "text": "[[scharf]] = spicy. [[heiß]] means hot in temperature.",
+    "source": "d7b46f98"
+  },
+  "a1-20-restaurant/support/7/prompt": {
+    "text": "What does [[scharf]] mean for food?",
+    "source": "c50a267c"
+  },
+  "a1-20-restaurant/support/7/answer": {
+    "text": "spicy (with chilli)",
+    "source": "c4929c40"
+  },
+  "a1-20-restaurant/support/7/distractors/0": {
+    "text": "sweet",
+    "source": "6db2a9a2"
+  },
+  "a1-20-restaurant/support/7/distractors/1": {
+    "text": "cold",
+    "source": "2f48777a"
+  },
+  "a1-20-restaurant/support/8/explanation": {
+    "text": "A yes/no question: [[Ist]] first.",
+    "source": "922931fd"
+  },
+  "a1-20-restaurant/support/8/translation": {
+    "text": "Is the soup spicy?",
+    "source": "923fd066"
+  },
+  "a1-20-restaurant/support/9/explanation": {
+    "text": "[[Ist da Fleisch drin?]] = Is there meat in it?",
+    "source": "d6a8dde4"
+  },
+  "a1-20-restaurant/support/9/prompt": {
+    "text": "Complete: [[Ist da ___ drin?]] (meat)",
+    "source": "df12cdde"
+  },
+  "a1-20-restaurant/support/10/explanation": {
+    "text": "[[getrennt]] = each person pays for themselves.",
+    "source": "3fdc0ca6"
+  },
+  "a1-20-restaurant/support/10/translation": {
+    "text": "Together or separately?",
+    "source": "e1eba709"
+  },
+  "a1-20-restaurant/support/11/explanation": {
+    "text": "[[das Trinkgeld]] = the extra money for the waiter.",
+    "source": "5432e671"
+  },
+  "a1-20-restaurant/support/11/prompt": {
+    "text": "What does [[das Trinkgeld]] mean?",
+    "source": "5a8cbdbd"
+  },
+  "a1-20-restaurant/support/11/answer": {
+    "text": "a tip",
+    "source": "5111ee7e"
+  },
+  "a1-20-restaurant/support/11/distractors/0": {
+    "text": "a drink",
+    "source": "6015707d"
+  },
   "a1-20-restaurant/support/11/distractors/1": {
     "text": "Arithmetic",
     "source": "6c073ffa"
+  },
+  "a1-20-restaurant/support/12/explanation": {
+    "text": "[[Das macht …]] = That comes to …",
+    "source": "4b3369b4"
+  },
+  "a1-20-restaurant/support/12/prompt": {
+    "text": "The waiter says: [[Das macht 14 Euro.]] What does it mean?",
+    "source": "141b3c8d"
+  },
+  "a1-20-restaurant/support/12/answer": {
+    "text": "The total is 14 euros.",
+    "source": "e07c5523"
+  },
+  "a1-20-restaurant/support/12/distractors/0": {
+    "text": "The food takes 14 minutes.",
+    "source": "9f7f705a"
+  },
+  "a1-20-restaurant/support/12/distractors/1": {
+    "text": "It’s table number 14.",
+    "source": "319fe31d"
+  },
+  "a1-20-restaurant/support/13/explanation": {
+    "text": "[[die Rechnung]] = the bill.",
+    "source": "42246d63"
+  },
+  "a1-20-restaurant/support/13/translation": {
+    "text": "The bill, please!",
+    "source": "84322d6f"
+  },
+  "a1-20-restaurant/support/14/explanation": {
+    "text": "[[Stimmt so.]] = Keep the change.",
+    "source": "77231add"
+  },
+  "a1-20-restaurant/support/14/prompt": {
+    "text": "Write: “Keep the change” (a two-word phrase)",
+    "source": "57873f2b"
+  },
+  "word/das Restaurant/meaning": {
+    "text": "the restaurant",
+    "source": "3de21c93"
+  },
+  "word/das Restaurant/exampleTranslation": {
+    "text": "The restaurant is full.",
+    "source": "dd5fb2a2"
+  },
+  "word/das Café/meaning": {
+    "text": "the café",
+    "source": "3cc1daf6"
+  },
+  "word/das Café/exampleTranslation": {
+    "text": "We are meeting at the café.",
+    "source": "b6ab17f1"
+  },
+  "word/die Speisekarte/meaning": {
+    "text": "the menu",
+    "source": "04e043f1"
+  },
+  "word/die Speisekarte/exampleTranslation": {
+    "text": "The menu, please.",
+    "source": "26d5bcdb"
+  },
+  "word/die Rechnung/meaning": {
+    "text": "the bill",
+    "source": "386b848d"
+  },
+  "word/die Rechnung/exampleTranslation": {
+    "text": "The bill, please!",
+    "source": "84322d6f"
+  },
+  "word/das Trinkgeld/meaning": {
+    "text": "the tip",
+    "source": "5111ee7e"
+  },
+  "word/das Trinkgeld/exampleTranslation": {
+    "text": "I’m giving a tip of two euros.",
+    "source": "eea30010"
+  },
+  "word/der Kellner/meaning": {
+    "text": "the waiter",
+    "source": "abb5be3b"
+  },
+  "word/der Kellner/exampleTranslation": {
+    "text": "The waiter brings the food.",
+    "source": "ece0bcd5"
+  },
+  "word/die Kellnerin/meaning": {
+    "text": "the waitress",
+    "source": "d14a66d0"
+  },
+  "word/die Kellnerin/exampleTranslation": {
+    "text": "The waitress is very nice.",
+    "source": "8a697c90"
+  },
+  "word/die Vorspeise/meaning": {
+    "text": "the starter",
+    "source": "f3f48000"
+  },
+  "word/die Vorspeise/exampleTranslation": {
+    "text": "As a starter I’ll have a soup.",
+    "source": "7a432a16"
+  },
+  "word/die Hauptspeise/meaning": {
+    "text": "the main course",
+    "source": "0f040bf1"
+  },
+  "word/die Hauptspeise/exampleTranslation": {
+    "text": "The main course is fish with rice.",
+    "source": "0ee14c02"
+  },
+  "word/der Nachtisch/meaning": {
+    "text": "the dessert",
+    "source": "03bd277d"
+  },
+  "word/der Nachtisch/exampleTranslation": {
+    "text": "For dessert there is ice cream.",
+    "source": "f2ada16c"
+  },
+  "word/das Getränk/meaning": {
+    "text": "the drink",
+    "source": "6015707d"
+  },
+  "word/das Getränk/exampleTranslation": {
+    "text": "What drinks do you have?",
+    "source": "50031b99"
+  },
+  "word/der Kaffee/meaning": {
+    "text": "the coffee",
+    "source": "ca0fa0f0"
+  },
+  "word/der Kaffee/exampleTranslation": {
+    "text": "A coffee, please.",
+    "source": "a7de0210"
+  },
+  "word/der Tee/meaning": {
+    "text": "the tea",
+    "source": "8e2f235f"
+  },
+  "word/der Tee/exampleTranslation": {
+    "text": "I drink tea with mint.",
+    "source": "ed41fc76"
+  },
+  "word/der Saft/meaning": {
+    "text": "the juice",
+    "source": "5db25029"
+  },
+  "word/der Saft/exampleTranslation": {
+    "text": "The juice is fresh.",
+    "source": "8e9f0541"
+  },
+  "word/das Glas/meaning": {
+    "text": "the glass",
+    "source": "d3914b6d"
+  },
+  "word/das Glas/exampleTranslation": {
+    "text": "A glass of water, please.",
+    "source": "685675a1"
+  },
+  "word/die Tasse/meaning": {
+    "text": "the cup",
+    "source": "ca4551ee"
+  },
+  "word/die Tasse/exampleTranslation": {
+    "text": "A cup of tea, please.",
+    "source": "c5017e90"
+  },
+  "word/der Teller/meaning": {
+    "text": "the plate",
+    "source": "66fd4a76"
+  },
+  "word/der Teller/exampleTranslation": {
+    "text": "The plate is empty.",
+    "source": "a1748d86"
+  },
+  "word/die Gabel/meaning": {
+    "text": "the fork",
+    "source": "c1c7a0b3"
+  },
+  "word/die Gabel/exampleTranslation": {
+    "text": "I need a fork.",
+    "source": "af3a70ec"
+  },
+  "word/das Messer/meaning": {
+    "text": "the knife",
+    "source": "273294aa"
+  },
+  "word/das Messer/exampleTranslation": {
+    "text": "The knife is sharp.",
+    "source": "b43a0d03"
+  },
+  "word/der Löffel/meaning": {
+    "text": "the spoon",
+    "source": "2d7de571"
+  },
+  "word/der Löffel/exampleTranslation": {
+    "text": "You eat soup with a spoon.",
+    "source": "ccc8925b"
+  },
+  "word/scharf/meaning": {
+    "text": "spicy, sharp",
+    "source": "304f210e"
+  },
+  "word/scharf/exampleTranslation": {
+    "text": "Is the food spicy?",
+    "source": "1a37071d"
+  },
+  "word/süß/meaning": {
+    "text": "sweet",
+    "source": "6db2a9a2"
+  },
+  "word/süß/exampleTranslation": {
+    "text": "The cake is very sweet.",
+    "source": "321dbf31"
+  },
+  "word/satt/meaning": {
+    "text": "full (no longer hungry)",
+    "source": "6ed702e4"
+  },
+  "word/satt/exampleTranslation": {
+    "text": "Thank you, I’m full.",
+    "source": "107ec45b"
   }
 }

@@ -1,14 +1,498 @@
 {
+  "a1-17-modal-verbs-2/title": {
+    "text": "Modal verbs (2): müssen, dürfen, sollen",
+    "source": "2a08c609"
+  },
+  "a1-17-modal-verbs-2/sections/0/title": {
+    "text": "müssen: must, have to",
+    "source": "362aa757"
+  },
+  "a1-17-modal-verbs-2/sections/0/body": {
+    "text": "[[müssen]] is for something necessary: [[Ich muss heute arbeiten.]]\nImportant: [[nicht müssen]] means “don’t have to”, not “must not”: [[Du musst nicht kommen.]] = You don’t have to come.",
+    "source": "4fb3ebd1"
+  },
+  "a1-17-modal-verbs-2/sections/0/phrases/0/translation": {
+    "text": "I must · you must · he must",
+    "source": "e5d72299"
+  },
+  "a1-17-modal-verbs-2/sections/0/phrases/1/translation": {
+    "text": "we must · you must (plural) · they must",
+    "source": "70477865"
+  },
+  "a1-17-modal-verbs-2/sections/1/title": {
+    "text": "dürfen: may, to be allowed to",
+    "source": "48a50d4a"
+  },
+  "a1-17-modal-verbs-2/sections/1/body": {
+    "text": "[[dürfen]] is for permission: [[Darf ich hier parken?]] = May I park here?\n[[nicht dürfen]] = must not, not allowed: [[Hier darf man nicht rauchen.]]",
+    "source": "506c8ee7"
+  },
+  "a1-17-modal-verbs-2/sections/1/phrases/0/translation": {
+    "text": "I may · you may · he may",
+    "source": "86a86d9c"
+  },
+  "a1-17-modal-verbs-2/sections/1/phrases/1/translation": {
+    "text": "we may · you may (plural) · they may",
+    "source": "9da4849d"
+  },
+  "a1-17-modal-verbs-2/sections/2/title": {
+    "text": "sollen: when someone else tells you to",
+    "source": "6214ce3b"
+  },
+  "a1-17-modal-verbs-2/sections/2/body": {
+    "text": "[[sollen]] is for advice or instructions from another person: [[Der Arzt sagt, ich soll viel trinken.]]\nIn a question we use it to ask for an opinion: [[Soll ich das Fenster aufmachen?]] (Shall I open the window?)",
+    "source": "05dc5f8a"
+  },
+  "a1-17-modal-verbs-2/sections/2/phrases/0/translation": {
+    "text": "I should · you should · he should (someone says so)",
+    "source": "ca2eba3e"
+  },
+  "a1-17-modal-verbs-2/sections/2/phrases/1/translation": {
+    "text": "we should · you should (plural) · they should",
+    "source": "a8a76c66"
+  },
+  "a1-17-modal-verbs-2/sections/3/title": {
+    "text": "man: the general pronoun",
+    "source": "583903b9"
+  },
+  "a1-17-modal-verbs-2/sections/3/body": {
+    "text": "[[man]] means “anyone” or “people in general”, and takes the same verb form as [[er]]: [[Hier darf man parken.]] · [[Im Amt muss man warten.]]",
+    "source": "5dfd4c08"
+  },
+  "a1-17-modal-verbs-2/examples/0/translation": {
+    "text": "At a public office you often have to wait a long time.",
+    "source": "d4006528"
+  },
+  "a1-17-modal-verbs-2/examples/1/translation": {
+    "text": "You are not allowed to park here.",
+    "source": "eef1afc1"
+  },
+  "a1-17-modal-verbs-2/examples/2/translation": {
+    "text": "You must sign the form.",
+    "source": "ae2de65c"
+  },
+  "a1-17-modal-verbs-2/examples/3/translation": {
+    "text": "You don’t have to wait. I’ll come on my own.",
+    "source": "e6f1f2fb"
+  },
+  "a1-17-modal-verbs-2/examples/4/translation": {
+    "text": "The doctor says I should stay in bed.",
+    "source": "df75d676"
+  },
+  "a1-17-modal-verbs-2/examples/5/translation": {
+    "text": "May I ask you something?",
+    "source": "73c5c472"
+  },
+  "a1-17-modal-verbs-2/exercises/0/explanation": {
+    "text": "[[müssen]] with [[ich]]: [[muss]] without an ending.",
+    "source": "8a8c0cef"
+  },
+  "a1-17-modal-verbs-2/exercises/0/translation": {
+    "text": "I have to get up early tomorrow.",
+    "source": "3e22ff2e"
+  },
+  "a1-17-modal-verbs-2/exercises/1/explanation": {
+    "text": "[[nicht müssen]] = don’t have to. “Must not” is [[nicht dürfen]].",
+    "source": "c8f41e17"
+  },
   "a1-17-modal-verbs-2/exercises/1/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
+  },
+  "a1-17-modal-verbs-2/exercises/1/answer": {
+    "text": "You don’t have to cook today.",
+    "source": "108e2c86"
+  },
+  "a1-17-modal-verbs-2/exercises/1/distractors/0": {
+    "text": "You are not allowed to cook today.",
+    "source": "3fcb1f29"
+  },
+  "a1-17-modal-verbs-2/exercises/1/distractors/1": {
+    "text": "You have to cook today.",
+    "source": "3dd6bd6f"
+  },
+  "a1-17-modal-verbs-2/exercises/2/explanation": {
+    "text": "“Not allowed” = [[nicht dürfen]]. And [[man]] takes the same form as [[er]]: [[darf]].",
+    "source": "6a307931"
+  },
+  "a1-17-modal-verbs-2/exercises/2/translation": {
+    "text": "You are not allowed to smoke here.",
+    "source": "3e932801"
+  },
+  "a1-17-modal-verbs-2/exercises/3/explanation": {
+    "text": "Advice from another person (the doctor): [[sollen]] → [[ich soll]].",
+    "source": "8f67fcfb"
+  },
+  "a1-17-modal-verbs-2/exercises/3/translation": {
+    "text": "The doctor says I should sleep a lot.",
+    "source": "66c95a5d"
+  },
+  "a1-17-modal-verbs-2/exercises/4/explanation": {
+    "text": "Asking for permission: [[Darf ich …]] with the infinitive [[parken]] at the end.",
+    "source": "4e9e8302"
+  },
+  "a1-17-modal-verbs-2/exercises/4/translation": {
+    "text": "May I park here?",
+    "source": "27c6f56f"
+  },
+  "a1-17-modal-verbs-2/quiz/0/translation": {
+    "text": "We have to fill in the form.",
+    "source": "fcf4623c"
+  },
+  "a1-17-modal-verbs-2/quiz/1/prompt": {
+    "text": "You don’t have to come on Saturday. Which sentence is correct?",
+    "source": "35a9f072"
+  },
+  "a1-17-modal-verbs-2/quiz/2/prompt": {
+    "text": "There is a sign on the museum door: no photography. What does it mean?",
+    "source": "d7303df7"
+  },
+  "a1-17-modal-verbs-2/quiz/3/translation": {
+    "text": "My mother says I should tidy up my room.",
+    "source": "d3cebc85"
+  },
+  "a1-17-modal-verbs-2/quiz/4/translation": {
+    "text": "At the cinema you have to be quiet.",
+    "source": "71a21de3"
+  },
+  "a1-17-modal-verbs-2/support/0/explanation": {
+    "text": "[[müssen]] with [[du]]: [[musst]].",
+    "source": "dae234ca"
+  },
+  "a1-17-modal-verbs-2/support/0/translation": {
+    "text": "Do you have to work today?",
+    "source": "c00eeb50"
+  },
+  "a1-17-modal-verbs-2/support/1/explanation": {
+    "text": "[[nicht müssen]] = don’t have to.",
+    "source": "7e37f773"
+  },
+  "a1-17-modal-verbs-2/support/1/prompt": {
+    "text": "What does [[Sie müssen nicht warten.]] mean?",
+    "source": "b02a669a"
+  },
+  "a1-17-modal-verbs-2/support/1/answer": {
+    "text": "You don’t have to wait.",
+    "source": "8675c2fd"
+  },
+  "a1-17-modal-verbs-2/support/1/distractors/0": {
+    "text": "You are not allowed to wait.",
+    "source": "f8826f1c"
+  },
+  "a1-17-modal-verbs-2/support/1/distractors/1": {
+    "text": "You have to wait.",
+    "source": "b932512e"
+  },
+  "a1-17-modal-verbs-2/support/2/explanation": {
+    "text": "[[müssen]] second, and [[bezahlen]] at the end.",
+    "source": "52bc6317"
+  },
+  "a1-17-modal-verbs-2/support/2/translation": {
+    "text": "We have to pay the fee.",
+    "source": "d4b2d94e"
+  },
+  "a1-17-modal-verbs-2/support/3/explanation": {
+    "text": "[[er muss]] without an ending.",
+    "source": "07c4c642"
+  },
+  "a1-17-modal-verbs-2/support/3/prompt": {
+    "text": "Write [[müssen]] with [[er]]",
+    "source": "5715edd3"
+  },
+  "a1-17-modal-verbs-2/support/4/explanation": {
+    "text": "The children are plural ([[sie]]): [[dürfen]].",
+    "source": "89728c1e"
+  },
+  "a1-17-modal-verbs-2/support/4/translation": {
+    "text": "Children are not allowed to play here.",
+    "source": "7f762d88"
+  },
+  "a1-17-modal-verbs-2/support/5/explanation": {
+    "text": "[[dürfen]] = to be allowed to.",
+    "source": "dc34266b"
   },
   "a1-17-modal-verbs-2/support/5/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
   },
+  "a1-17-modal-verbs-2/support/5/answer": {
+    "text": "You are allowed to park here.",
+    "source": "e6a71838"
+  },
+  "a1-17-modal-verbs-2/support/5/distractors/0": {
+    "text": "You have to park here.",
+    "source": "40556243"
+  },
+  "a1-17-modal-verbs-2/support/5/distractors/1": {
+    "text": "You don’t have to park here.",
+    "source": "cd82394e"
+  },
+  "a1-17-modal-verbs-2/support/6/explanation": {
+    "text": "We ask for permission with [[Darf ich …?]]",
+    "source": "ac2a100d"
+  },
+  "a1-17-modal-verbs-2/support/6/translation": {
+    "text": "May I open the window? – Yes, of course.",
+    "source": "d015024e"
+  },
+  "a1-17-modal-verbs-2/support/7/explanation": {
+    "text": "[[du darfst]]: the vowel is [[a]] in the singular.",
+    "source": "ab408a13"
+  },
+  "a1-17-modal-verbs-2/support/7/prompt": {
+    "text": "Write [[dürfen]] with [[du]]",
+    "source": "69de93e6"
+  },
+  "a1-17-modal-verbs-2/support/8/explanation": {
+    "text": "Instructions from the teacher: [[wir sollen]].",
+    "source": "65da248c"
+  },
+  "a1-17-modal-verbs-2/support/8/translation": {
+    "text": "The teacher says we should do the exercise.",
+    "source": "e96f0571"
+  },
+  "a1-17-modal-verbs-2/support/9/explanation": {
+    "text": "We ask what someone else wants with [[Soll ich …?]]",
+    "source": "93f25ce0"
+  },
+  "a1-17-modal-verbs-2/support/9/prompt": {
+    "text": "You ask your friend: Shall I bring bread?",
+    "source": "9f32144f"
+  },
+  "a1-17-modal-verbs-2/support/10/explanation": {
+    "text": "[[du sollst]], because the instruction comes from the doctor.",
+    "source": "dcc6a1f5"
+  },
+  "a1-17-modal-verbs-2/support/10/translation": {
+    "text": "The doctor says you should take tablets.",
+    "source": "9f47b9e6"
+  },
+  "a1-17-modal-verbs-2/support/11/explanation": {
+    "text": "[[man]] takes the same form as [[er]]: [[man kann]].",
+    "source": "0742be19"
+  },
+  "a1-17-modal-verbs-2/support/11/translation": {
+    "text": "You can eat well here.",
+    "source": "66934251"
+  },
+  "a1-17-modal-verbs-2/support/12/explanation": {
+    "text": "[[man]] is a general pronoun (anyone), not [[der Mann]] (the man).",
+    "source": "96dd3fd1"
+  },
   "a1-17-modal-verbs-2/support/12/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
+  },
+  "a1-17-modal-verbs-2/support/12/answer": {
+    "text": "Eating is not allowed in the museum.",
+    "source": "801da712"
+  },
+  "a1-17-modal-verbs-2/support/12/distractors/0": {
+    "text": "The man doesn’t eat in the museum.",
+    "source": "d96f205c"
+  },
+  "a1-17-modal-verbs-2/support/12/distractors/1": {
+    "text": "You don’t have to eat in the museum.",
+    "source": "d72f0d87"
+  },
+  "a1-17-modal-verbs-2/support/13/explanation": {
+    "text": "[[man]] with a small letter and only one [[n]].",
+    "source": "603ca908"
+  },
+  "a1-17-modal-verbs-2/support/13/translation": {
+    "text": "At a public office you have to take a number.",
+    "source": "013527f1"
+  },
+  "a1-17-modal-verbs-2/support/14/explanation": {
+    "text": "[[man]] for a general question: [[Wie schreibt man das?]]",
+    "source": "c55de55e"
+  },
+  "a1-17-modal-verbs-2/support/14/prompt": {
+    "text": "Complete: [[Wie schreibt ___ das?]] (How do you spell that?)",
+    "source": "bc456a91"
+  },
+  "word/müssen/meaning": {
+    "text": "must, to have to",
+    "source": "15dae2ae"
+  },
+  "word/müssen/exampleTranslation": {
+    "text": "I have to work today.",
+    "source": "28867f63"
+  },
+  "word/dürfen/meaning": {
+    "text": "may, to be allowed to",
+    "source": "ad2e99df"
+  },
+  "word/dürfen/exampleTranslation": {
+    "text": "May I sit here?",
+    "source": "1bd71857"
+  },
+  "word/sollen/meaning": {
+    "text": "should, to be supposed to",
+    "source": "34075a43"
+  },
+  "word/sollen/exampleTranslation": {
+    "text": "You should drink more water.",
+    "source": "d3e58462"
+  },
+  "word/man/meaning": {
+    "text": "one, you, people (in general)",
+    "source": "7b238f66"
+  },
+  "word/man/exampleTranslation": {
+    "text": "You are not allowed to park here.",
+    "source": "5066ed5d"
+  },
+  "word/das Amt/meaning": {
+    "text": "the public office",
+    "source": "d6f88b80"
+  },
+  "word/das Amt/exampleTranslation": {
+    "text": "I have to go to the public office.",
+    "source": "16b4d252"
+  },
+  "word/die Behörde/meaning": {
+    "text": "the authority",
+    "source": "e88b657a"
+  },
+  "word/die Behörde/exampleTranslation": {
+    "text": "The authority is closed on Friday.",
+    "source": "4219d2b9"
+  },
+  "word/rauchen/meaning": {
+    "text": "to smoke",
+    "source": "08221c9c"
+  },
+  "word/rauchen/exampleTranslation": {
+    "text": "You are not allowed to smoke here.",
+    "source": "3e932801"
+  },
+  "word/parken/meaning": {
+    "text": "to park",
+    "source": "609c7d19"
+  },
+  "word/parken/exampleTranslation": {
+    "text": "Where can I park?",
+    "source": "ff2f5721"
+  },
+  "word/erlaubt/meaning": {
+    "text": "allowed",
+    "source": "da18e052"
+  },
+  "word/erlaubt/exampleTranslation": {
+    "text": "Photography is allowed.",
+    "source": "91af85be"
+  },
+  "word/verboten/meaning": {
+    "text": "forbidden",
+    "source": "679914c8"
+  },
+  "word/verboten/exampleTranslation": {
+    "text": "Smoking is forbidden.",
+    "source": "4bfd75b5"
+  },
+  "word/die Regel/meaning": {
+    "text": "the rule",
+    "source": "5b0a2d9a"
+  },
+  "word/die Regel/exampleTranslation": {
+    "text": "That is an important rule.",
+    "source": "780d50e9"
+  },
+  "word/das Schild/meaning": {
+    "text": "the sign",
+    "source": "c049d12a"
+  },
+  "word/das Schild/exampleTranslation": {
+    "text": "What does the sign say?",
+    "source": "87f54366"
+  },
+  "word/der Eingang/meaning": {
+    "text": "the entrance",
+    "source": "e6ea86c5"
+  },
+  "word/der Eingang/exampleTranslation": {
+    "text": "The entrance is on the left.",
+    "source": "230c0331"
+  },
+  "word/der Ausgang/meaning": {
+    "text": "the exit",
+    "source": "a6df044e"
+  },
+  "word/der Ausgang/exampleTranslation": {
+    "text": "Where is the exit?",
+    "source": "44a4c0f2"
+  },
+  "word/die Öffnungszeiten/meaning": {
+    "text": "the opening hours",
+    "source": "64a816fe"
+  },
+  "word/die Öffnungszeiten/exampleTranslation": {
+    "text": "What are the opening hours?",
+    "source": "9b4d2d46"
+  },
+  "word/geöffnet/meaning": {
+    "text": "open (shops, offices)",
+    "source": "81e86d4d"
+  },
+  "word/geöffnet/exampleTranslation": {
+    "text": "The bank is open until 4 p.m.",
+    "source": "d4720c85"
+  },
+  "word/geschlossen/meaning": {
+    "text": "closed",
+    "source": "138757bf"
+  },
+  "word/geschlossen/exampleTranslation": {
+    "text": "On Sunday the office is closed.",
+    "source": "797ae784"
+  },
+  "word/die Ruhe/meaning": {
+    "text": "the quiet, the calm",
+    "source": "e6c89a1a"
+  },
+  "word/die Ruhe/exampleTranslation": {
+    "text": "Quiet, please!",
+    "source": "e729585d"
+  },
+  "word/die Wartezeit/meaning": {
+    "text": "the waiting time",
+    "source": "80f85381"
+  },
+  "word/die Wartezeit/exampleTranslation": {
+    "text": "The waiting time is one hour.",
+    "source": "7ac0d9c3"
+  },
+  "word/der Schalter/meaning": {
+    "text": "the counter (in an office)",
+    "source": "52c2fe8c"
+  },
+  "word/der Schalter/exampleTranslation": {
+    "text": "Please go to counter three.",
+    "source": "cb5ed3ea"
+  },
+  "word/die Gebühr/meaning": {
+    "text": "the fee",
+    "source": "3e755268"
+  },
+  "word/die Gebühr/exampleTranslation": {
+    "text": "The fee is 20 euros.",
+    "source": "7a2b743c"
+  },
+  "word/beantragen/meaning": {
+    "text": "to apply for",
+    "source": "d69ae861"
+  },
+  "word/beantragen/exampleTranslation": {
+    "text": "I’d like to apply for a passport.",
+    "source": "90064684"
+  },
+  "word/der Antrag/meaning": {
+    "text": "the application",
+    "source": "de37a254"
+  },
+  "word/der Antrag/exampleTranslation": {
+    "text": "The application is ready.",
+    "source": "69ee20de"
   }
 }

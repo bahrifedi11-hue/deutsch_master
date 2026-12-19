@@ -1,6 +1,454 @@
 {
+  "a1-23-imperative/title": {
+    "text": "In town: the imperative",
+    "source": "d26fd546"
+  },
+  "a1-23-imperative/sections/0/title": {
+    "text": "The imperative with Sie",
+    "source": "48a5b5a1"
+  },
+  "a1-23-imperative/sections/0/body": {
+    "text": "To be polite: the verb first, then [[Sie]], like a question but with an exclamation mark or a full stop:\n[[Gehen Sie geradeaus!]] · [[Nehmen Sie den Bus!]]\nWe add [[bitte]] to be polite: [[Warten Sie bitte hier.]]",
+    "source": "fecece60"
+  },
+  "a1-23-imperative/sections/1/title": {
+    "text": "The imperative with du",
+    "source": "0fe3aa65"
+  },
+  "a1-23-imperative/sections/1/body": {
+    "text": "We take the [[du]] form of the present tense and drop [[du]] and [[-st]]:\n[[du kommst → Komm!]] · [[du gehst → Geh!]] · [[du wartest → Warte!]]\nThe change [[e → i/ie]] stays: [[du nimmst → Nimm!]] · [[du siehst → Sieh!]]\nBut [[a → ä]] does not stay: [[du läufst → Lauf!]] · [[du fährst → Fahr!]]",
+    "source": "1cca1ff0"
+  },
+  "a1-23-imperative/sections/2/title": {
+    "text": "The imperative with ihr",
+    "source": "43b4e84b"
+  },
+  "a1-23-imperative/sections/2/body": {
+    "text": "Exactly like the present tense, without [[ihr]]: [[ihr kommt → Kommt!]] · [[ihr wartet → Wartet!]]",
+    "source": "45271b69"
+  },
+  "a1-23-imperative/sections/3/title": {
+    "text": "Separable verbs and sein",
+    "source": "56c72cf2"
+  },
+  "a1-23-imperative/sections/3/body": {
+    "text": "The prefix goes to the end: [[Biegen Sie links ab!]] · [[Steig hier aus!]]\n[[sein]] is irregular: [[Sei leise!]] (du) · [[Seid pünktlich!]] (ihr) · [[Seien Sie vorsichtig!]] (Sie)",
+    "source": "dc690955"
+  },
+  "a1-23-imperative/sections/4/title": {
+    "text": "Giving directions",
+    "source": "065ced69"
+  },
+  "a1-23-imperative/sections/4/body": {
+    "text": "Fixed phrases for giving directions:",
+    "source": "e910f6ee"
+  },
+  "a1-23-imperative/sections/4/phrases/0/translation": {
+    "text": "Go straight ahead.",
+    "source": "47f14b27"
+  },
+  "a1-23-imperative/sections/4/phrases/1/translation": {
+    "text": "Turn right.",
+    "source": "b331a881"
+  },
+  "a1-23-imperative/sections/4/phrases/2/translation": {
+    "text": "Go as far as the traffic lights.",
+    "source": "8dc3c066"
+  },
+  "a1-23-imperative/sections/4/phrases/3/translation": {
+    "text": "The post office is next to the bank.",
+    "source": "b45715ed"
+  },
+  "a1-23-imperative/sections/4/phrases/4/translation": {
+    "text": "The museum is opposite the park.",
+    "source": "b6c98750"
+  },
+  "a1-23-imperative/sections/4/phrases/5/translation": {
+    "text": "The pharmacy is on the corner.",
+    "source": "fe3a5b4a"
+  },
+  "a1-23-imperative/examples/0/translation": {
+    "text": "Excuse me, where is the town hall?",
+    "source": "b906c6b5"
+  },
+  "a1-23-imperative/examples/1/translation": {
+    "text": "Go straight ahead here and then left.",
+    "source": "279896ad"
+  },
+  "a1-23-imperative/examples/2/translation": {
+    "text": "Take the second street on the right!",
+    "source": "fa780008"
+  },
+  "a1-23-imperative/examples/3/translation": {
+    "text": "Cross the bridge.",
+    "source": "fac53f7c"
+  },
+  "a1-23-imperative/examples/4/translation": {
+    "text": "Children, wait at the traffic lights!",
+    "source": "739c9d62"
+  },
+  "a1-23-imperative/examples/5/translation": {
+    "text": "Please be on time!",
+    "source": "6f8f1909"
+  },
+  "a1-23-imperative/exercises/0/explanation": {
+    "text": "With [[Sie]]: the verb first, then [[Sie]].",
+    "source": "e16c27d5"
+  },
+  "a1-23-imperative/exercises/0/prompt": {
+    "text": "Which imperative is correct with [[Sie]]?",
+    "source": "e6790ff0"
+  },
+  "a1-23-imperative/exercises/1/explanation": {
+    "text": "[[du nimmst]] → we drop [[du]] and [[-st]]: [[Nimm!]] (the change [[e → i]] stays).",
+    "source": "abd4402a"
+  },
+  "a1-23-imperative/exercises/1/translation": {
+    "text": "Take the first street on the left!",
+    "source": "ad3170b6"
+  },
+  "a1-23-imperative/exercises/2/explanation": {
+    "text": "[[abbiegen]] is a separable verb: the prefix [[ab]] is at the end.",
+    "source": "a94b2adc"
+  },
+  "a1-23-imperative/exercises/2/translation": {
+    "text": "Turn right at the crossroads!",
+    "source": "83a8b2f3"
+  },
+  "a1-23-imperative/exercises/3/explanation": {
+    "text": "[[sein]] is irregular in the imperative: [[Sei!]] with [[du]].",
+    "source": "52d0ad28"
+  },
+  "a1-23-imperative/exercises/3/prompt": {
+    "text": "You say to your friend: Be quiet!",
+    "source": "c61e71b0"
+  },
+  "a1-23-imperative/exercises/4/explanation": {
+    "text": "[[neben]] = next to, and we learn [[neben der Post]] as a fixed phrase.",
+    "source": "45f68470"
+  },
+  "a1-23-imperative/exercises/4/translation": {
+    "text": "The bank is next to the post office.",
+    "source": "ad045fed"
+  },
+  "a1-23-imperative/quiz/0/translation": {
+    "text": "Please wait here!",
+    "source": "046b4199"
+  },
+  "a1-23-imperative/quiz/1/translation": {
+    "text": "Run fast, the bus is coming!",
+    "source": "338db188"
+  },
+  "a1-23-imperative/quiz/2/translation": {
+    "text": "Look! There’s the mosque.",
+    "source": "61a75ca7"
+  },
+  "a1-23-imperative/quiz/3/prompt": {
+    "text": "You say to a group of children: Come!",
+    "source": "ce90f408"
+  },
+  "a1-23-imperative/quiz/4/translation": {
+    "text": "Get off at the town hall!",
+    "source": "928385f7"
+  },
+  "a1-23-imperative/support/0/explanation": {
+    "text": "The verb [[Nehmen]] first, then [[Sie]].",
+    "source": "bb6b2024"
+  },
+  "a1-23-imperative/support/0/translation": {
+    "text": "Please take the bus!",
+    "source": "2bc36cf4"
+  },
+  "a1-23-imperative/support/1/explanation": {
+    "text": "With [[Sie]]: the infinitive first, then [[Sie]].",
+    "source": "bea3215c"
+  },
+  "a1-23-imperative/support/1/prompt": {
+    "text": "Which imperative is correct?",
+    "source": "112c4c88"
+  },
+  "a1-23-imperative/support/2/explanation": {
+    "text": "[[sein]] with [[Sie]] in the imperative: [[Seien Sie …!]]",
+    "source": "d2039e6f"
+  },
+  "a1-23-imperative/support/2/translation": {
+    "text": "Please be careful!",
+    "source": "0174e30c"
+  },
+  "a1-23-imperative/support/3/prompt": {
+    "text": "Complete: [[___ Sie geradeaus!]] (Go)",
+    "source": "b2cabd3e"
+  },
+  "a1-23-imperative/support/4/explanation": {
+    "text": "[[entlang]] = along.",
+    "source": "70d256fe"
+  },
   "a1-23-imperative/support/4/prompt": {
     "text": "What does the sentence mean?",
     "source": "75a7fa1f"
+  },
+  "a1-23-imperative/support/4/answer": {
+    "text": "Go along the street.",
+    "source": "c10af38f"
+  },
+  "a1-23-imperative/support/4/distractors/0": {
+    "text": "Cross the street.",
+    "source": "d0ea2445"
+  },
+  "a1-23-imperative/support/4/distractors/1": {
+    "text": "Turn at the street.",
+    "source": "08099881"
+  },
+  "a1-23-imperative/support/5/explanation": {
+    "text": "[[du sprichst]] → [[Sprich!]] (the change [[e → i]] stays).",
+    "source": "0ae14787"
+  },
+  "a1-23-imperative/support/5/translation": {
+    "text": "Please speak slowly!",
+    "source": "bcd0c925"
+  },
+  "a1-23-imperative/support/6/explanation": {
+    "text": "The stem ends in [[t]], so we add [[e]]: [[Warte!]]",
+    "source": "354ce70f"
+  },
+  "a1-23-imperative/support/6/translation": {
+    "text": "Wait at the traffic lights!",
+    "source": "9743802a"
+  },
+  "a1-23-imperative/support/7/explanation": {
+    "text": "The change [[a → ä]] does not stay in the imperative: [[Fahr!]]",
+    "source": "0a8632c0"
+  },
+  "a1-23-imperative/support/7/prompt": {
+    "text": "What is the imperative of [[fahren]] with [[du]]?",
+    "source": "668a05e8"
+  },
+  "a1-23-imperative/support/8/prompt": {
+    "text": "Write the imperative of [[kommen]] with [[du]]",
+    "source": "4bed9e12"
+  },
+  "a1-23-imperative/support/9/prompt": {
+    "text": "Which imperative is correct?",
+    "source": "112c4c88"
+  },
+  "a1-23-imperative/support/10/explanation": {
+    "text": "[[sein]] with [[ihr]]: [[Seid!]]",
+    "source": "49ef9484"
+  },
+  "a1-23-imperative/support/10/translation": {
+    "text": "Children, be quiet!",
+    "source": "3da8c0d6"
+  },
+  "a1-23-imperative/support/11/explanation": {
+    "text": "[[aussteigen]]: the prefix [[aus]] is at the end.",
+    "source": "561bc96e"
+  },
+  "a1-23-imperative/support/11/translation": {
+    "text": "Get off at the stop!",
+    "source": "dc4f8a44"
+  },
+  "a1-23-imperative/support/12/explanation": {
+    "text": "With [[ihr]]: like the present tense without the pronoun: [[Wartet!]]",
+    "source": "2b627dd5"
+  },
+  "a1-23-imperative/support/12/prompt": {
+    "text": "Which imperative is correct with [[ihr]]?",
+    "source": "73ccab1e"
+  },
+  "a1-23-imperative/support/13/explanation": {
+    "text": "[[Biegen]] first, and [[ab]] at the end.",
+    "source": "ba71582d"
+  },
+  "a1-23-imperative/support/13/translation": {
+    "text": "Turn left at the church!",
+    "source": "71162574"
+  },
+  "a1-23-imperative/support/14/prompt": {
+    "text": "Complete: [[Ruf mich morgen ___!]] (Call me)",
+    "source": "478a42d8"
+  },
+  "word/die Haltestelle/meaning": {
+    "text": "the (bus) stop",
+    "source": "7d169cb8"
+  },
+  "word/die Haltestelle/exampleTranslation": {
+    "text": "The stop is over there.",
+    "source": "193cae07"
+  },
+  "word/die Ampel/meaning": {
+    "text": "the traffic lights",
+    "source": "2d10078a"
+  },
+  "word/die Ampel/exampleTranslation": {
+    "text": "The traffic lights are red.",
+    "source": "6de6d005"
+  },
+  "word/die Kreuzung/meaning": {
+    "text": "the crossroads",
+    "source": "6903a56c"
+  },
+  "word/die Kreuzung/exampleTranslation": {
+    "text": "At the crossroads go left.",
+    "source": "2446dd62"
+  },
+  "word/die Ecke/meaning": {
+    "text": "the corner",
+    "source": "c7c90feb"
+  },
+  "word/die Ecke/exampleTranslation": {
+    "text": "The pharmacy is on the corner.",
+    "source": "fe3a5b4a"
+  },
+  "word/das Rathaus/meaning": {
+    "text": "the town hall",
+    "source": "bcd40066"
+  },
+  "word/das Rathaus/exampleTranslation": {
+    "text": "The town hall is old and beautiful.",
+    "source": "79d9bc74"
+  },
+  "word/die Kirche/meaning": {
+    "text": "the church",
+    "source": "3d5cf73f"
+  },
+  "word/die Kirche/exampleTranslation": {
+    "text": "Next to the church there is a café.",
+    "source": "d65fcb7c"
+  },
+  "word/die Moschee/meaning": {
+    "text": "the mosque",
+    "source": "530a7a23"
+  },
+  "word/die Moschee/exampleTranslation": {
+    "text": "The mosque is in Bergstraße.",
+    "source": "3b49cee5"
+  },
+  "word/der Park/meaning": {
+    "text": "the park",
+    "source": "7c03540d"
+  },
+  "word/der Park/exampleTranslation": {
+    "text": "We go for a walk in the park.",
+    "source": "8d563549"
+  },
+  "word/der Platz/meaning": {
+    "text": "the square",
+    "source": "8cfac515"
+  },
+  "word/der Platz/exampleTranslation": {
+    "text": "There is a market on the square.",
+    "source": "bcfe1a4f"
+  },
+  "word/das Museum/meaning": {
+    "text": "the museum",
+    "source": "f0045cb0"
+  },
+  "word/das Museum/exampleTranslation": {
+    "text": "The museum is closed on Mondays.",
+    "source": "cc0e0c90"
+  },
+  "word/die Bibliothek/meaning": {
+    "text": "the library",
+    "source": "890e6c7f"
+  },
+  "word/die Bibliothek/exampleTranslation": {
+    "text": "It is quiet in the library.",
+    "source": "0fea17d8"
+  },
+  "word/die Brücke/meaning": {
+    "text": "the bridge",
+    "source": "438a6d13"
+  },
+  "word/die Brücke/exampleTranslation": {
+    "text": "Go over the bridge.",
+    "source": "fac53f7c"
+  },
+  "word/das Zentrum/meaning": {
+    "text": "the (town) centre",
+    "source": "76bdccb0"
+  },
+  "word/das Zentrum/exampleTranslation": {
+    "text": "The hotel is in the centre.",
+    "source": "c1f9976e"
+  },
+  "word/der Stadtplan/meaning": {
+    "text": "the city map",
+    "source": "6cf5df6f"
+  },
+  "word/der Stadtplan/exampleTranslation": {
+    "text": "Do you have a city map?",
+    "source": "51456808"
+  },
+  "word/die Richtung/meaning": {
+    "text": "the direction",
+    "source": "a3b70c49"
+  },
+  "word/die Richtung/exampleTranslation": {
+    "text": "Is this the right direction?",
+    "source": "e7282604"
+  },
+  "word/abbiegen/meaning": {
+    "text": "to turn (left or right)",
+    "source": "6379f1a5"
+  },
+  "word/abbiegen/exampleTranslation": {
+    "text": "Turn right.",
+    "source": "b331a881"
+  },
+  "word/überqueren/meaning": {
+    "text": "to cross",
+    "source": "405e3ca2"
+  },
+  "word/überqueren/exampleTranslation": {
+    "text": "Cross the street.",
+    "source": "d0ea2445"
+  },
+  "word/gegenüber/meaning": {
+    "text": "opposite",
+    "source": "f43c79f4"
+  },
+  "word/gegenüber/exampleTranslation": {
+    "text": "The bank is opposite the station.",
+    "source": "4192be88"
+  },
+  "word/neben/meaning": {
+    "text": "next to",
+    "source": "4e715553"
+  },
+  "word/neben/exampleTranslation": {
+    "text": "The post office is next to the bank.",
+    "source": "b45715ed"
+  },
+  "word/zwischen/meaning": {
+    "text": "between",
+    "source": "085bcd95"
+  },
+  "word/zwischen/exampleTranslation": {
+    "text": "The café is between the church and the museum.",
+    "source": "a990198e"
+  },
+  "word/bis zur/meaning": {
+    "text": "as far as, up to",
+    "source": "da42b619"
+  },
+  "word/bis zur/exampleTranslation": {
+    "text": "Go as far as the traffic lights.",
+    "source": "8dc3c066"
+  },
+  "word/entlang/meaning": {
+    "text": "along",
+    "source": "ab22dd3e"
+  },
+  "word/entlang/exampleTranslation": {
+    "text": "Go along the street.",
+    "source": "c10af38f"
+  },
+  "word/die Polizei/meaning": {
+    "text": "the police",
+    "source": "24ab8964"
+  },
+  "word/die Polizei/exampleTranslation": {
+    "text": "Call the police!",
+    "source": "7d02bafe"
   }
 }
