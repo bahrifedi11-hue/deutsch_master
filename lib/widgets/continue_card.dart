@@ -18,11 +18,16 @@ class ContinueCard extends StatelessWidget {
     super.key,
     required this.next,
     this.pendingExam,
+    this.translated = true,
     this.onContinue,
   });
 
   final NextLesson? next;
   final LevelExam? pendingExam;
+
+  /// الدرس [next] (ولا [pendingExam]) مترجم للغة الشرح. وإلا البطاقة تقول
+  /// «قيد الترجمة» بلا زرّ.
+  final bool translated;
 
   /// يحلّ الدرس [next]، ولا الامتحان [pendingExam] كان ما فماش درس.
   final VoidCallback? onContinue;
@@ -52,14 +57,16 @@ class ContinueCard extends StatelessWidget {
               Expanded(
                 child: Text(
                   l10n.continueTitle,
-                  overflow: TextOverflow.ellipsis,
                   style: textTheme.titleMedium?.copyWith(color: onDark),
                 ),
               ),
-              if (next != null)
-                LevelCodeBadge(code: next.lesson.levelCode, onDark: true)
-              else if (pendingExam != null)
-                LevelCodeBadge(code: pendingExam!.levelCode, onDark: true),
+              if (next != null || pendingExam != null) ...[
+                const SizedBox(width: 12),
+                LevelCodeBadge(
+                  code: next?.lesson.levelCode ?? pendingExam!.levelCode,
+                  onDark: true,
+                ),
+              ],
             ],
           ),
           const SizedBox(height: 16),
@@ -76,7 +83,13 @@ class ContinueCard extends StatelessWidget {
               germanStyle: const TextStyle(color: AppColors.rewardOnDark),
             ),
             const SizedBox(height: 16),
-            _ActionButton(label: l10n.continueStartExam, onPressed: onContinue),
+            if (translated)
+              _ActionButton(
+                label: l10n.continueStartExam,
+                onPressed: onContinue,
+              )
+            else
+              const _InTranslation(),
           ] else if (next == null)
             Text(
               l10n.continueAllDone,
@@ -111,7 +124,9 @@ class ContinueCard extends StatelessWidget {
               style: textTheme.bodySmall?.copyWith(color: muted),
             ),
             const SizedBox(height: 16),
-            if (next.availableToday)
+            if (!translated)
+              const _InTranslation()
+            else if (next.availableToday)
               _ActionButton(label: l10n.continueAction, onPressed: onContinue)
             else
               Text(
@@ -122,6 +137,42 @@ class ContinueCard extends StatelessWidget {
           ],
         ],
       ),
+    );
+  }
+}
+
+/// بلاصة الزرّ كي المحتوى ما تترجمش بعد: «قيد الترجمة» مع الشرح.
+class _InTranslation extends StatelessWidget {
+  const _InTranslation();
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Row(
+      key: const ValueKey('continue-in-translation'),
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Icon(Icons.translate, color: AppColors.rewardOnDark, size: 22),
+        const SizedBox(width: 10),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                context.l10n.inTranslation,
+                style: textTheme.titleSmall?.copyWith(color: AppColors.onDark),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                context.l10n.contentNotTranslated,
+                style: textTheme.bodySmall?.copyWith(
+                  color: AppColors.onDarkMuted,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ],
     );
   }
 }

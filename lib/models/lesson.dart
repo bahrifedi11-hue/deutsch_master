@@ -48,6 +48,20 @@ class Lesson {
     this.words = const [],
   });
 
+  /// نفس الدرس بعنوان آخر (درس ترجمتو ما كملتش: العنوان برك مترجم).
+  Lesson withTitle(String title) => Lesson(
+    id: id,
+    levelCode: levelCode,
+    title: title,
+    titleGerman: titleGerman,
+    sections: sections,
+    examples: examples,
+    exercises: exercises,
+    quiz: quiz,
+    support: support,
+    words: words,
+  );
+
   /// معرّف ثابت يُستعمل في حفظ التقدّم؛ ما يتبدّلش بعد النشر.
   final String id;
   final String levelCode;

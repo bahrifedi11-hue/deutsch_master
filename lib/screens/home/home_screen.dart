@@ -18,6 +18,7 @@ class HomeScreen extends StatelessWidget {
     final progress = ProgressScope.of(context);
     final next = progress.nextLesson;
     final exam = progress.pendingLevelExam;
+    final id = next?.lesson.id ?? exam?.id;
 
     return TabPage(
       children: [
@@ -30,6 +31,7 @@ class HomeScreen extends StatelessWidget {
         ContinueCard(
           next: next,
           pendingExam: exam,
+          translated: id == null || progress.isTranslated(id),
           onContinue: next != null
               ? (next.availableToday
                     ? () => LessonScreen.open(context, next.lesson)

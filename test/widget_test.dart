@@ -63,8 +63,14 @@ void main() {
         for (final l in a1) l.id,
       ],
     });
+    await scrollTo(tester, find.text('الدروس 10/10 · الامتحانات 0/10'));
     expect(find.text('100%'), findsNothing);
     expect(find.text('الدروس 10/10 · الامتحانات 0/10'), findsOneWidget);
+    await scrollTo(
+      tester,
+      find.text('الدروس ${a1.length}/${a1.length} · الامتحانات 0/10'),
+    );
+    expect(find.text('100%'), findsNothing);
     expect(
       find.text('الدروس ${a1.length}/${a1.length} · الامتحانات 0/10'),
       findsOneWidget,

@@ -2019,4 +2019,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get placementChooseMeaning => 'Choisis le bon sens.';
+
+  @override
+  String get comingSoonShort => 'Bientôt';
 }

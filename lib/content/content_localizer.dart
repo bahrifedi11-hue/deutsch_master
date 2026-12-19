@@ -32,7 +32,8 @@ class LocalizedContent {
 ///
 /// - **الدرس** (شرحو وتمارينو وكلماتو) **والامتحان** (تعليماتو وخياراتو):
 ///   كان نص واحد ناقص، يتسجّل في [LocalizedContent.untranslated] ونصوصو
-///   تقعد بلغة المصدر (الواجهة تقفلو).
+///   تقعد بلغة المصدر (الواجهة تقفلو). عنوان الدرس يتعرض حتى وهو مقفول،
+///   فيتترجم وحدو.
 /// - **أسماء المستويات وعناوين النصوص**: الناقص يقعد بلغة المصدر.
 class ContentLocalizer {
   const ContentLocalizer(this.translations);
@@ -75,7 +76,11 @@ class ContentLocalizer {
           wordTarget: level.wordTarget,
           lessons: [
             for (final l in level.lessons)
-              complete(l.id, l, () => walker.lesson(l)),
+              complete(
+                l.id,
+                l.withTitle(translate('${l.id}/title', l.title)),
+                () => walker.lesson(l),
+              ),
           ],
           levelExams: [
             for (final e in level.levelExams)

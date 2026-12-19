@@ -2078,4 +2078,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get placementChooseMeaning => 'اختر المعنى الصحيح.';
+
+  @override
+  String get comingSoonShort => 'قريباً';
 }

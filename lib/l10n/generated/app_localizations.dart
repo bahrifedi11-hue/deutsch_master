@@ -2972,6 +2972,12 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'اختر المعنى الصحيح.'**
   String get placementChooseMeaning;
+
+  /// No description provided for @comingSoonShort.
+  ///
+  /// In ar, this message translates to:
+  /// **'قريباً'**
+  String get comingSoonShort;
 }
 
 class _AppLocalizationsDelegate

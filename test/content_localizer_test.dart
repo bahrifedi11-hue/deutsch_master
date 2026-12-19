@@ -207,8 +207,15 @@ void main() {
     }
     expect(a0.readings.first.titleTranslation, 'La maison');
     expect(a0.title, 'Les débuts');
-    // A1 مازال ما تترجمش: اسمو بالعربية.
-    expect(c.levelDefinitions[1].title, Course.levels[1].title);
+    // A1: الاسم وعناوين الدروس مترجمين، والمحتوى مازال مقفول.
+    final a1 = c.levelDefinitions[1];
+    expect(a1.title, 'Débutant');
+    expect(a1.lessons.first.title, 'Les nombres de 21 à un million');
+    expect(
+      a1.lessons.first.sections.first.title,
+      Course.levels[1].lessons.first.sections.first.title,
+    );
+    expect(c.isTranslated(a1.lessons.first.id), isFalse);
     c.developerMode = false;
   });
 }

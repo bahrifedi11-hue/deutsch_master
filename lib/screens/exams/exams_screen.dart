@@ -234,7 +234,7 @@ class _ExamTile extends StatelessWidget {
         AppColors.locked,
         AppColors.divider,
         null,
-        context.l10n.comingSoon,
+        context.l10n.comingSoonShort,
       ),
       (_, null) => (
         AppColors.surface,
@@ -278,30 +278,38 @@ class _ExamTile extends StatelessWidget {
             ExamScreen.open(context, exam);
           }
         },
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Text('$number', style: textTheme.titleLarge?.copyWith(color: fg)),
-            FittedBox(
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  if (mark != null) Icon(mark, size: 12, color: fg),
-                  Text(
-                    caption,
-                    textDirection: caption.endsWith('%')
-                        ? TextDirection.ltr
-                        : null,
-                    style: textTheme.bodySmall?.copyWith(
-                      color: fg,
-                      fontSize: 11,
-                      fontWeight: FontWeight.w700,
+        // المربّع ضيّق: كي الخط مكبّر في الهاتف، المحتوى يصغر وما يتقصّش.
+        child: Padding(
+          padding: const EdgeInsets.all(3),
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  '$number',
+                  style: textTheme.titleLarge?.copyWith(color: fg),
+                ),
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    if (mark != null) Icon(mark, size: 12, color: fg),
+                    Text(
+                      caption,
+                      textDirection: caption.endsWith('%')
+                          ? TextDirection.ltr
+                          : null,
+                      style: textTheme.bodySmall?.copyWith(
+                        color: fg,
+                        fontSize: 11,
+                        fontWeight: FontWeight.w700,
+                      ),
                     ),
-                  ),
-                ],
-              ),
+                  ],
+                ),
+              ],
             ),
-          ],
+          ),
         ),
       ),
     );
