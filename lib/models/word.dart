@@ -7,7 +7,8 @@ class Word {
   const Word(this.german, this.meaning, this.example, this.exampleTranslation)
     : article = null,
       plural = null,
-      pluralOnly = false;
+      pluralOnly = false,
+      feminineToo = false;
 
   /// اسم بأداتو وجمعو. [plural] بلا أداة (مثلاً `Bücher`)، ولا null كان
   /// الاسم ما يتجمعش عادةً.
@@ -17,8 +18,9 @@ class Word {
     this.plural,
     this.meaning,
     this.example,
-    this.exampleTranslation,
-  ) : pluralOnly = false;
+    this.exampleTranslation, {
+    this.feminineToo = false,
+  }) : pluralOnly = false;
 
   /// اسم يُستعمل في الجمع برك (`die Ferien`، `die Nudeln`): يتعرض بـ`die`،
   /// وما يتسألش على أداتو (`die` هنا أداة الجمع، موش المؤنّث).
@@ -29,13 +31,15 @@ class Word {
     this.exampleTranslation,
   ) : article = Article.die,
       plural = null,
-      pluralOnly = true;
+      pluralOnly = true,
+      feminineToo = false;
 
   const Word._(
     this.german,
     this.article,
     this.plural,
     this.pluralOnly,
+    this.feminineToo,
     this.meaning,
     this.example,
     this.exampleTranslation,
@@ -50,6 +54,7 @@ class Word {
     article,
     plural,
     pluralOnly,
+    feminineToo,
     meaning,
     example,
     exampleTranslation,
@@ -61,6 +66,10 @@ class Word {
 
   /// اسم جمع برك، شوف [Word.pluralOnly].
   final bool pluralOnly;
+
+  /// صفة مستعملة اسم (`der Erwachsene`): `die Erwachsene` صحيحة كذلك، فما
+  /// يتسألش على أداتو.
+  final bool feminineToo;
 
   /// المعنى بلغة المصدر (العربية)؛ اللغات الأخرى من ملفات المحتوى.
   final String meaning;

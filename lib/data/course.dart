@@ -115,17 +115,22 @@ import 'lessons/a2_authorities.dart';
 import 'lessons/a2_family_celebrations.dart';
 import 'lessons/a2_customs.dart';
 import 'lessons/a2_future.dart';
+import 'lessons/b1_adjectival_nouns.dart';
 import 'lessons/b1_adjective_endings.dart';
+import 'lessons/b1_adjective_formation.dart';
 import 'lessons/b1_adjectives_prep.dart';
 import 'lessons/b1_advice.dart';
 import 'lessons/b1_assumptions.dart';
+import 'lessons/b1_compounds.dart';
 import 'lessons/b1_consequence.dart';
 import 'lessons/b1_da_wo_compounds.dart';
 import 'lessons/b1_genitive.dart';
 import 'lessons/b1_genitive_or_von.dart';
 import 'lessons/b1_genitive_prepositions.dart';
+import 'lessons/b1_infinitive.dart';
 import 'lessons/b1_je_desto.dart';
 import 'lessons/b1_n_declension.dart';
+import 'lessons/b1_noun_formation.dart';
 import 'lessons/b1_noun_verb.dart';
 import 'lessons/b1_obwohl.dart';
 import 'lessons/b1_ohne_statt.dart';
@@ -380,6 +385,11 @@ abstract final class Course {
         b1PastSubjunctive,
         b1Advice,
         b1Assumptions,
+        b1Infinitive,
+        b1NounFormation,
+        b1AdjectiveFormation,
+        b1Compounds,
+        b1AdjectivalNouns,
       ],
     ),
     LevelDefinition(

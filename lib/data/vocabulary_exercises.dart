@@ -130,7 +130,7 @@ abstract final class VocabularyExercises {
   }) {
     // الأداة والجمع للأسماء برك: البقية ياخذو المعنى.
     var k = kind;
-    if (k == _Kind.article && (!w.isNoun || w.pluralOnly)) {
+    if (k == _Kind.article && (!w.isNoun || w.pluralOnly || w.feminineToo)) {
       k = _Kind.meaningToArabic;
     }
     if (k == _Kind.plural && !w.hasPlural) k = _Kind.meaningToGerman;

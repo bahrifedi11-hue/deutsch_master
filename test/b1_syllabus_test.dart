@@ -2,8 +2,12 @@
 // القوائم تقعد صالحة بعد كل تبديل (45 درس، 18 كلمة، ما فماش كلمة متعاودة
 // ولا كلمة من A0–A2).
 import 'dart:io';
+import 'dart:ui';
 
 import 'package:deutsch_master/data/course.dart';
+import 'package:deutsch_master/data/vocabulary_exercises.dart';
+import 'package:deutsch_master/l10n/generated/app_localizations.dart';
+import 'package:deutsch_master/models/exercise.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// الكلمة بلا أداة ولا جمع ولا `sich`، بحروف صغيرة.
@@ -84,5 +88,24 @@ void main() {
         reason: ids[i],
       );
     }
+  });
+
+  test('الصفة المستعملة اسم (der/die Fremde) ما يتسألش على أداتها', () {
+    final l10n = lookupAppLocalizations(const Locale('ar'));
+    final lesson = Course.levels[3].lessons.firstWhere(
+      (l) => l.id == 'b1-41-adjectival-nouns',
+    );
+    final both = {
+      for (final w in lesson.words)
+        if (w.feminineToo) w.key,
+    };
+    expect(both, contains('der Fremde'));
+    expect(both, isNot(contains('der Beamte')));
+    final asked = {
+      for (final e in VocabularyExercises.allVariants(lesson, l10n))
+        if (e is MultipleChoiceExercise && e.answer == 'der') e.topic,
+    };
+    expect(asked, contains('der Beamte'));
+    expect(asked.intersection(both), isEmpty);
   });
 }

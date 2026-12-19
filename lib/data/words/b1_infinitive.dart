@@ -1,0 +1,141 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 37 من B1: رعاية الأطفال الصغار.
+const b1InfinitiveWords = <Word>[
+  Word.noun(
+    _die,
+    'Betreuung',
+    null,
+    'رعاية (أطفال)',
+    'Die Betreuung am Nachmittag kostet extra.',
+    'للرعاية بعد الظهر رسوم إضافية.',
+  ),
+  Word(
+    'betreuen',
+    'يرعى (أطفالاً)',
+    'Sie betreut fünf kleine Kinder.',
+    'ترعى خمسة أطفال صغار.',
+  ),
+  Word.noun(
+    _der,
+    'Babysitter',
+    'Babysitter',
+    'جليس أطفال',
+    'Für Samstag suchen wir einen Babysitter.',
+    'نبحث عن جليس أطفال ليوم السبت.',
+  ),
+  Word.noun(
+    _die,
+    'Tagesmutter',
+    'Tagesmütter',
+    'حاضنة في بيتها',
+    'Die Tagesmutter kocht jeden Mittag für die Kinder.',
+    'تطبخ الحاضنة للأطفال كلّ ظهر.',
+  ),
+  Word.noun(
+    _die,
+    'Kita',
+    'Kitas',
+    'حضانة (مؤسّسة)',
+    'Die Kita öffnet um sieben Uhr.',
+    'تفتح الحضانة في السابعة.',
+  ),
+  Word(
+    'wickeln',
+    'يغيّر الحفاض',
+    'Kannst du bitte das Baby wickeln?',
+    'هل يمكنك تغيير حفاض الرضيع من فضلك؟',
+  ),
+  Word.noun(
+    _die,
+    'Windel',
+    'Windeln',
+    'حفاض',
+    'Die Windel ist nass.',
+    'الحفاض مبلّل.',
+  ),
+  Word.noun(
+    _der,
+    'Kinderwagen',
+    'Kinderwagen',
+    'عربة أطفال',
+    'Im Bus gibt es Platz für einen Kinderwagen.',
+    'يوجد في الحافلة مكان لعربة أطفال.',
+  ),
+  Word.noun(
+    _das,
+    'Fläschchen',
+    'Fläschchen',
+    'قارورة رضاعة',
+    'Das Baby trinkt sein Fläschchen.',
+    'يشرب الرضيع من قارورته.',
+  ),
+  Word.noun(
+    _die,
+    'Elternzeit',
+    null,
+    'إجازة الوالدين',
+    'Der Vater nimmt sechs Monate Elternzeit.',
+    'يأخذ الأب إجازة والدين لستّة أشهر.',
+  ),
+  Word.noun(
+    _das,
+    'Kindergeld',
+    null,
+    'إعانة الأطفال (من الدولة)',
+    'Das Kindergeld kommt jeden Monat.',
+    'تصل إعانة الأطفال كلّ شهر.',
+  ),
+  Word(
+    'beruhigen',
+    'يُهدّئ',
+    'Musik beruhigt das Kind.',
+    'تهدّئ الموسيقى الطفل.',
+  ),
+  Word(
+    'trösten',
+    'يواسي',
+    'Die Mutter tröstet ihren Sohn.',
+    'تواسي الأمّ ابنها.',
+  ),
+  Word(
+    'kuscheln',
+    'يحتضن بحنان',
+    'Am Abend kuscheln wir auf dem Sofa.',
+    'في المساء نحتضن بعضنا على الأريكة.',
+  ),
+  Word.noun(
+    _der,
+    'Schnuller',
+    'Schnuller',
+    'مصّاصة',
+    'Ohne Schnuller schläft er nicht ein.',
+    'لا ينام بلا مصّاصة.',
+  ),
+  Word(
+    'krabbeln',
+    'يحبو',
+    'Mit acht Monaten konnte sie schon krabbeln.',
+    'استطاعت أن تحبو وعمرها ثمانية أشهر.',
+  ),
+  Word.noun(
+    _die,
+    'Krabbelgruppe',
+    'Krabbelgruppen',
+    'مجموعة لعب للرضّع',
+    'In der Krabbelgruppe lernen sich auch die Eltern kennen.',
+    'في مجموعة الرضّع يتعارف الآباء والأمّهات أيضاً.',
+  ),
+  Word.noun(
+    _die,
+    'Erzieherin',
+    'Erzieherinnen',
+    'مربّية',
+    'Die Erzieherin liest eine Geschichte vor.',
+    'تقرأ المربّية قصّة.',
+  ),
+];
