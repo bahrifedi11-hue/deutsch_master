@@ -171,6 +171,11 @@ import 'lessons/b1_unreal_conditions.dart';
 import 'lessons/b1_verbs_prep_acc.dart';
 import 'lessons/b1_verbs_prep_dat.dart';
 import 'lessons/b1_wishes.dart';
+import 'lessons/b2_adversative_clauses.dart';
+import 'lessons/b2_causal_clauses.dart';
+import 'lessons/b2_concessive_connectors.dart';
+import 'lessons/b2_conditional_clauses.dart';
+import 'lessons/b2_temporal_clauses.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -429,6 +434,13 @@ abstract final class Course {
       title: 'فوق المتوسط',
       description: 'نقاشات أعمق ونصوص أطول',
       targetWeeks: 14,
+      lessons: [
+        b2TemporalClauses,
+        b2CausalClauses,
+        b2ConcessiveConnectors,
+        b2AdversativeClauses,
+        b2ConditionalClauses,
+      ],
     ),
     LevelDefinition(
       code: 'C1',
