@@ -120,6 +120,7 @@ import 'lessons/b1_adjective_endings.dart';
 import 'lessons/b1_adjective_formation.dart';
 import 'lessons/b1_adjectives_prep.dart';
 import 'lessons/b1_advice.dart';
+import 'lessons/b1_arguments.dart';
 import 'lessons/b1_assumptions.dart';
 import 'lessons/b1_compounds.dart';
 import 'lessons/b1_consequence.dart';
@@ -149,7 +150,10 @@ import 'lessons/b1_relative_dative.dart';
 import 'lessons/b1_relative_genitive.dart';
 import 'lessons/b1_relative_prepositions.dart';
 import 'lessons/b1_relative_wo_was.dart';
+import 'lessons/b1_reported_speech.dart';
+import 'lessons/b1_sentence_structure.dart';
 import 'lessons/b1_state_passive.dart';
+import 'lessons/b1_text_connectors.dart';
 import 'lessons/b1_time_clauses.dart';
 import 'lessons/b1_two_part_connectors.dart';
 import 'lessons/b1_unreal_conditions.dart';
@@ -390,6 +394,10 @@ abstract final class Course {
         b1AdjectiveFormation,
         b1Compounds,
         b1AdjectivalNouns,
+        b1Arguments,
+        b1ReportedSpeech,
+        b1TextConnectors,
+        b1SentenceStructure,
       ],
     ),
     LevelDefinition(
