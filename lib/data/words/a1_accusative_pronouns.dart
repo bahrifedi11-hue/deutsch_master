@@ -28,6 +28,7 @@ const a1AccusativePronounsWords = <Word>[
     'شخص من المعارف',
     'Er ist ein Bekannter von mir.',
     'إنه من معارفي.',
+    feminineToo: true,
   ),
   Word.noun(
     _der,

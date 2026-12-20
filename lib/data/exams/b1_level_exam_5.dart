@@ -8,7 +8,7 @@ const b1LevelExam5 = LevelExam(
   number: 5,
   sections: [
     GrammarSection(
-      timeLimit: Duration(minutes: 26, seconds: 40),
+      timeLimit: Duration(minutes: 16),
       parts: [
         QuestionPart(
           title: 'Teil 1 · Grammatik',
@@ -23,190 +23,93 @@ const b1LevelExam5 = LevelExam(
             ),
             ChoiceQuestion(
               id: 'g2',
-              lessonId: B1Lesson.pastMixed,
-              question:
-                  'Sie ___ das Manuskript mit und veröffentlichte es später.',
-              options: ['bracht', 'brachte', 'bringte'],
+              lessonId: B1Lesson.genitive,
+              question: 'Im Testament ___ Tante stand eine Überraschung.',
+              options: ['meinem', 'meiner', 'meine'],
               answer: 1,
             ),
             ChoiceQuestion(
               id: 'g3',
-              lessonId: B1Lesson.timeClauses,
+              lessonId: B1Lesson.nDeclension,
               question:
-                  '___ ich hier wohne, ist mir die Stadt vertraut geworden.',
-              options: ['Bis', 'Bevor', 'Seitdem'],
+                  'Er hat lange mit einem ___ über seine Probleme gesprochen.',
+              options: ['Psychologes', 'Psychologe', 'Psychologen'],
               answer: 2,
             ),
             ChoiceQuestion(
               id: 'g4',
-              lessonId: B1Lesson.genitive,
-              question: 'Im Testament ___ Tante stand eine Überraschung.',
-              options: ['meine', 'meiner', 'meinem'],
+              lessonId: B1Lesson.statePassive,
+              question:
+                  'Das Holz ist schon ___, du brauchst die Säge nicht mehr.',
+              options: ['sägen', 'gesägt', 'sägte'],
               answer: 1,
             ),
             ChoiceQuestion(
               id: 'g5',
-              lessonId: B1Lesson.nDeclension,
-              question:
-                  'Er hat lange mit einem ___ über seine Probleme gesprochen.',
-              options: ['Psychologen', 'Psychologe', 'Psychologes'],
+              lessonId: B1Lesson.ohneStatt,
+              question: 'Er unterschrieb den Kaufvertrag, ___ ihn zu lesen.',
+              options: ['ohne', 'damit', 'obwohl'],
               answer: 0,
             ),
             ChoiceQuestion(
               id: 'g6',
-              lessonId: B1Lesson.passivePresent,
-              question: 'Das Lager ist voll, hier ___ jeden Tag tausend Pakete gepackt.',
-              options: ['wird', 'sind', 'werden'],
+              lessonId: B1Lesson.twoPartConnectors,
+              question: 'Weder die Schauspielerin ___ das Publikum merkte den Fehler.',
+              options: ['oder', 'und', 'noch'],
               answer: 2,
             ),
             ChoiceQuestion(
               id: 'g7',
-              lessonId: B1Lesson.passivePast,
-              question: 'Die Einbrecher wurden ___ einer Nachbarin gesehen.',
-              options: ['mit', 'von', 'durch'],
+              lessonId: B1Lesson.jeDesto,
+              question:
+                  '___ später ich esse, desto größer wird mein Heißhunger.',
+              options: ['Wie', 'Je', 'Desto'],
               answer: 1,
             ),
             ChoiceQuestion(
               id: 'g8',
-              lessonId: B1Lesson.passiveModal,
-              question: 'Das Gesetz muss geändert ___.',
-              options: ['werden', 'wird', 'worden'],
+              lessonId: B1Lesson.daWoCompounds,
+              question: 'Ich habe einen Beitrag gepostet, aber niemand hat ___ geantwortet.',
+              options: ['darauf', 'davon', 'worauf'],
               answer: 0,
             ),
             ChoiceQuestion(
               id: 'g9',
-              lessonId: B1Lesson.statePassive,
-              question:
-                  'Das Holz ist schon ___, du brauchst die Säge nicht mehr.',
-              options: ['sägen', 'sägte', 'gesägt'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'g10',
-              lessonId: B1Lesson.purpose,
-              question:
-                  'Sie bekommt ein Stipendium, ___ sie nicht arbeiten muss.',
-              options: ['damit', 'um', 'ohne'],
-              answer: 0,
-            ),
-            ChoiceQuestion(
-              id: 'g11',
-              lessonId: B1Lesson.ohneStatt,
-              question: 'Er unterschrieb den Kaufvertrag, ___ ihn zu lesen.',
-              options: ['damit', 'ohne', 'obwohl'],
-              answer: 1,
-            ),
-            ChoiceQuestion(
-              id: 'g12',
-              lessonId: B1Lesson.twoPartConnectors,
-              question: 'Weder die Schauspielerin ___ das Publikum merkte den Fehler.',
-              options: ['noch', 'oder', 'und'],
-              answer: 0,
-            ),
-            ChoiceQuestion(
-              id: 'g13',
-              lessonId: B1Lesson.jeDesto,
-              question:
-                  '___ später ich esse, desto größer wird mein Heißhunger.',
-              options: ['Wie', 'Desto', 'Je'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'g14',
-              lessonId: B1Lesson.verbsPrepDat,
-              question: 'Der Arzt warnte ihn ___ zu viel Stress.',
-              options: ['gegen', 'vor', 'über'],
-              answer: 1,
-            ),
-            ChoiceQuestion(
-              id: 'g15',
-              lessonId: B1Lesson.daWoCompounds,
-              question: 'Ich habe einen Beitrag gepostet, aber niemand hat ___ geantwortet.',
-              options: ['worauf', 'davon', 'darauf'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'g16',
-              lessonId: B1Lesson.adjectivesPrep,
-              question: 'Sie ist stolz ___ ihre Schwester, die sich für Tiere engagiert.',
-              options: ['für', 'auf', 'über'],
-              answer: 1,
-            ),
-            ChoiceQuestion(
-              id: 'g17',
               lessonId: B1Lesson.nounVerb,
               question: 'Für das Kindergeld müssen Sie einen Antrag ___.',
               options: ['machen lassen', 'nehmen', 'stellen'],
               answer: 2,
             ),
             ChoiceQuestion(
-              id: 'g18',
-              lessonId: B1Lesson.relativePrepositions,
-              question: 'Das ist die Datei, ___ die ich den ganzen Tag gewartet habe.',
-              options: ['auf', 'für', 'mit'],
-              answer: 0,
-            ),
-            ChoiceQuestion(
-              id: 'g19',
-              lessonId: B1Lesson.relativeGenitive,
-              question:
-                  'Der Roman, ___ Hauptfigur ein Hund ist, hat mir gefallen.',
-              options: ['deren', 'dem', 'dessen'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'g20',
-              lessonId: B1Lesson.relativeWoWas,
-              question:
-                  'Das multikulturelle Stadtleben ist etwas, ___ ich vermisse.',
-              options: ['was', 'wo', 'den'],
-              answer: 0,
-            ),
-            ChoiceQuestion(
-              id: 'g21',
-              lessonId: B1Lesson.participles,
-              question:
-                  'Vorsicht mit dem ___ Wasser, wenn du die Nudeln abgießt!',
-              options: ['gekochten', 'kochende', 'kochenden'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'g22',
+              id: 'g10',
               lessonId: B1Lesson.unrealConditions,
               question: 'Wenn das Eis nicht ___ würde, würde der Meeresspiegel nicht steigen.',
-              options: ['geschmolzen', 'schmelzen', 'schmilzt'],
+              options: ['schmelzen', 'schmilzt', 'geschmolzen'],
+              answer: 0,
+            ),
+            ChoiceQuestion(
+              id: 'g11',
+              lessonId: B1Lesson.pastSubjunctive,
+              question: 'Ich mache mir Vorwürfe. Ich ___ früher kommen sollen.',
+              options: ['wäre', 'hätte', 'würde'],
               answer: 1,
             ),
             ChoiceQuestion(
-              id: 'g23',
-              lessonId: B1Lesson.pastSubjunctive,
-              question: 'Ich mache mir Vorwürfe. Ich ___ früher kommen sollen.',
-              options: ['wäre', 'würde', 'hätte'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'g24',
+              id: 'g12',
               lessonId: B1Lesson.advice,
               question: 'Ihr ___ zu einer Beratungsstelle gehen, dort hilft man euch.',
               options: ['könntet', 'konntet', 'könnten'],
               answer: 0,
             ),
             ChoiceQuestion(
-              id: 'g25',
-              lessonId: B1Lesson.assumptions,
-              question: 'Die Polizei fand eine Spur. Der Dieb ___ durch den Garten gekommen sein.',
-              options: ['hätte', 'könnte', 'darf'],
-              answer: 1,
-            ),
-            ChoiceQuestion(
-              id: 'g26',
+              id: 'g13',
               lessonId: B1Lesson.infinitive,
               question: 'Der Vater lässt das Baby das Fläschchen allein ___.',
-              options: ['halten', 'zu halten', 'gehalten'],
-              answer: 0,
+              options: ['gehalten', 'zu halten', 'halten'],
+              answer: 2,
             ),
             ChoiceQuestion(
-              id: 'g27',
+              id: 'g14',
               lessonId: B1Lesson.adjectiveFormation,
               question:
                   'Sein Zeitvertrag wurde nicht verlängert. Jetzt ist er ___.',
@@ -214,26 +117,19 @@ const b1LevelExam5 = LevelExam(
               answer: 1,
             ),
             ChoiceQuestion(
-              id: 'g28',
-              lessonId: B1Lesson.adjectivalNouns,
-              question: 'Die ___ kennen hier jeden Weg, frag einfach einen von ihnen!',
-              options: ['Einheimisches', 'Einheimischer', 'Einheimischen'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'g29',
+              id: 'g15',
               lessonId: B1Lesson.reportedSpeech,
               question:
                   'Die Bürgerin wollte wissen, ___ die Abstimmung geheim ist.',
-              options: ['ob', 'dass', 'was'],
-              answer: 0,
+              options: ['dass', 'was', 'ob'],
+              answer: 2,
             ),
             ChoiceQuestion(
-              id: 'g30',
+              id: 'g16',
               lessonId: B1Lesson.sentenceStructure,
               question: 'Da er qualifiziert ist, ___ er schnell eine Stelle.',
-              options: ['gefunden', 'er fand', 'fand'],
-              answer: 2,
+              options: ['er fand', 'fand', 'gefunden'],
+              answer: 1,
             ),
           ],
         ),
@@ -242,86 +138,71 @@ const b1LevelExam5 = LevelExam(
           instruction: 'اختر الإجابة الصحيحة.',
           questions: [
             ChoiceQuestion(
-              id: 'g31',
+              id: 'g17',
               lessonId: B1Lesson.pastPerfect,
               question: 'Wenn niemand bremst, werden die zwei Autos …',
-              options: ['verschütten', 'zusammenstoßen', 'schmelzen'],
-              answer: 1,
+              options: ['schmelzen', 'verschütten', 'zusammenstoßen'],
+              answer: 2,
             ),
             ChoiceQuestion(
-              id: 'g32',
+              id: 'g18',
               lessonId: B1Lesson.genitivePrepositions,
               question: 'Sturm, Blitz und sehr starker Regen: Das ist ein …',
-              options: ['Gletscher', 'Zufall', 'Unwetter'],
-              answer: 2,
+              options: ['Unwetter', 'Gletscher', 'Zufall'],
+              answer: 0,
             ),
             ChoiceQuestion(
-              id: 'g33',
+              id: 'g19',
               lessonId: B1Lesson.consequence,
               question: 'Energie aus Sonne und Wind ist …',
-              options: ['erneuerbar', 'verdächtig', 'mangelhaft'],
-              answer: 0,
+              options: ['mangelhaft', 'verdächtig', 'erneuerbar'],
+              answer: 2,
             ),
             ChoiceQuestion(
-              id: 'g34',
+              id: 'g20',
               lessonId: B1Lesson.verbsPrepAcc,
               question: 'Manchmal hat man in einer Ehe Angst, dass der Partner jemand anderen liebt. Das ist …',
-              options: ['Treue', 'Zuneigung', 'Eifersucht'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'g35',
-              lessonId: B1Lesson.relativeDative,
-              question: 'Meine Nachbarin hat mir sehr geholfen. Ich bin ihr …',
-              options: ['dankbar', 'nachtragend', 'böse'],
+              options: ['Eifersucht', 'Treue', 'Zuneigung'],
               answer: 0,
             ),
             ChoiceQuestion(
-              id: 'g36',
-              lessonId: B1Lesson.nounFormation,
-              question: 'Andere Menschen und ihre Meinung achten heißt: sie …',
-              options: ['bedrohen', 'widerlegen', 'respektieren'],
+              id: 'g21',
+              lessonId: B1Lesson.relativeDative,
+              question: 'Meine Nachbarin hat mir sehr geholfen. Ich bin ihr …',
+              options: ['böse', 'nachtragend', 'dankbar'],
               answer: 2,
             ),
             ChoiceQuestion(
-              id: 'g37',
-              lessonId: B1Lesson.obwohl,
-              question:
-                  'Keine Mannschaft hat gewonnen. Das Spiel endete mit einem …',
-              options: ['Wettkampf', 'Unentschieden', 'Pokal'],
+              id: 'g22',
+              lessonId: B1Lesson.nounFormation,
+              question: 'Andere Menschen und ihre Meinung achten heißt: sie …',
+              options: ['bedrohen', 'respektieren', 'widerlegen'],
               answer: 1,
             ),
             ChoiceQuestion(
-              id: 'g38',
+              id: 'g23',
               lessonId: B1Lesson.textConnectors,
               question: '„Bitte antworten Sie umgehend!“ bedeutet:',
               options: [
-                'Sie müssen nicht antworten.',
                 'Antworten Sie nächsten Monat!',
+                'Sie müssen nicht antworten.',
                 'Antworten Sie sofort!',
               ],
               answer: 2,
             ),
             ChoiceQuestion(
-              id: 'g39',
+              id: 'g24',
               lessonId: B1Lesson.arguments,
               question: 'Er hat gezeigt, dass die Behauptung falsch ist. Er hat sie …',
-              options: ['bestätigt', 'widerlegt', 'befürwortet'],
-              answer: 1,
-            ),
-            ChoiceQuestion(
-              id: 'g40',
-              lessonId: B1Lesson.compounds,
-              question: 'Bus, Bahn und Straßenbahn sind …',
-              options: ['Monatskarten', 'Fahrbahnen', 'Verkehrsmittel'],
-              answer: 2,
+              options: ['widerlegt', 'bestätigt', 'befürwortet'],
+              answer: 0,
             ),
           ],
         ),
       ],
     ),
     ReadingSection(
-      timeLimit: Duration(minutes: 16, seconds: 40),
+      timeLimit: Duration(minutes: 12),
       parts: [
         ReadingPart(
           title: 'Teil 1',
@@ -349,19 +230,13 @@ const b1LevelExam5 = LevelExam(
             ),
             TrueFalseQuestion(
               id: 'r3',
-              lessonId: B1Lesson.adjectiveEndings,
-              statement: 'Der Nachbar fand das bemalte Tor genauso lustig wie die Kinder.',
-              answer: false,
-            ),
-            TrueFalseQuestion(
-              id: 'r4',
               lessonId: B1Lesson.timeClauses,
               statement:
                   'Das Leben in der Stadt war am Anfang neu für die Person.',
               answer: true,
             ),
             TrueFalseQuestion(
-              id: 'r5',
+              id: 'r4',
               lessonId: B1Lesson.wishes,
               statement: 'Die Person denkt nicht gern an die Kindheit.',
               answer: false,
@@ -379,48 +254,41 @@ const b1LevelExam5 = LevelExam(
           ],
           questions: [
             ChoiceQuestion(
-              id: 'r6',
+              id: 'r5',
               lessonId: B1Lesson.genitiveOrVon,
               question: 'Wo beginnt der Rundgang?',
               options: ['am Bahnhof', 'am Brunnen', 'am Gefängnis'],
               answer: 1,
             ),
             ChoiceQuestion(
-              id: 'r7',
-              lessonId: B1Lesson.sentenceStructure,
-              question: 'Was kann man in der Schmiede machen?',
-              options: ['selbst arbeiten', 'etwas essen', 'Werkzeuge kaufen'],
-              answer: 0,
-            ),
-            ChoiceQuestion(
-              id: 'r8',
+              id: 'r6',
               lessonId: B1Lesson.passiveModal,
               question: 'Was ist am 12. Mai?',
               options: [
-                'Der Eintritt ist frei.',
                 'Es gibt keinen Rundgang.',
                 'Der Rundgang beginnt später.',
+                'Der Eintritt ist frei.',
+              ],
+              answer: 0,
+            ),
+            ChoiceQuestion(
+              id: 'r7',
+              lessonId: B1Lesson.compounds,
+              question: 'Warum soll man nicht mit dem Auto kommen?',
+              options: [
+                'Das Parken ist sehr teuer.',
+                'Es gibt wenige Parkplätze.',
+                'Die Straße ist gesperrt.',
               ],
               answer: 1,
             ),
             ChoiceQuestion(
-              id: 'r9',
-              lessonId: B1Lesson.compounds,
-              question: 'Warum soll man nicht mit dem Auto kommen?',
-              options: [
-                'Es gibt wenige Parkplätze.',
-                'Das Parken ist sehr teuer.',
-                'Die Straße ist gesperrt.',
-              ],
-              answer: 0,
-            ),
-            ChoiceQuestion(
-              id: 'r10',
+              id: 'r8',
               lessonId: B1Lesson.adjectivalNouns,
               question: 'Wer muss für den Rundgang nichts bezahlen?',
               options: [
-                'alle Touristen',
                 'nur Kinder',
+                'alle Touristen',
                 'Leute, die im Ort wohnen',
               ],
               answer: 2,
@@ -439,33 +307,26 @@ const b1LevelExam5 = LevelExam(
           ],
           questions: [
             TrueFalseQuestion(
-              id: 'r11',
+              id: 'r9',
               lessonId: B1Lesson.infinitive,
               statement: 'Timo blieb ein Jahr zu Hause.',
               answer: true,
             ),
             TrueFalseQuestion(
-              id: 'r12',
-              lessonId: B1Lesson.adjectiveFormation,
-              statement:
-                  'Durch die Elternzeit hatten die Kollegen weniger Arbeit.',
-              answer: false,
-            ),
-            TrueFalseQuestion(
-              id: 'r13',
+              id: 'r10',
               lessonId: B1Lesson.nounFormation,
               statement: 'Der Chef von Timo fand die Entscheidung schlecht.',
               answer: false,
             ),
             TrueFalseQuestion(
-              id: 'r14',
+              id: 'r11',
               lessonId: B1Lesson.advice,
               statement:
                   'Die ersten Monate zu Hause waren für Timo anstrengend.',
               answer: true,
             ),
             TrueFalseQuestion(
-              id: 'r15',
+              id: 'r12',
               lessonId: B1Lesson.relativeDative,
               statement: 'Timo ist froh über die Zeit mit seiner Tochter.',
               answer: true,
@@ -483,55 +344,33 @@ const b1LevelExam5 = LevelExam(
           ],
           questions: [
             ChoiceQuestion(
-              id: 'r16',
+              id: 'r13',
               lessonId: B1Lesson.pastMixed,
               question: 'Was hat Hanna Korte bekommen?',
-              options: ['eine Rolle', 'eine Auszeichnung', 'eine neue Wohnung'],
-              answer: 1,
+              options: ['eine Auszeichnung', 'eine neue Wohnung', 'eine Rolle'],
+              answer: 0,
             ),
             ChoiceQuestion(
-              id: 'r17',
-              lessonId: B1Lesson.verbsPrepAcc,
-              question: 'Was ist das Problem des Mannes im Film?',
-              options: [
-                'Er ist einsam.',
-                'Er ist arbeitslos.',
-                'Er ist eifersüchtig.',
-              ],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'r18',
+              id: 'r14',
               lessonId: B1Lesson.twoPartConnectors,
               question: 'Wie reagierte das Publikum am Ende?',
               options: [
-                'Es klatschte lange.',
-                'Es ging schnell nach Hause.',
                 'Es lachte laut.',
-              ],
-              answer: 0,
-            ),
-            ChoiceQuestion(
-              id: 'r19',
-              lessonId: B1Lesson.nounVerb,
-              question: 'Was sagt Korte zur Kritik am Ende des Films?',
-              options: [
-                'Sie findet sie richtig.',
-                'Sie ändert das Ende.',
-                'Sie möchte nichts dazu sagen.',
+                'Es ging schnell nach Hause.',
+                'Es klatschte lange.',
               ],
               answer: 2,
             ),
             ChoiceQuestion(
-              id: 'r20',
+              id: 'r15',
               lessonId: B1Lesson.relativeGenitive,
               question: 'Wovon handelt der nächste Film?',
               options: [
+                'von einem Mann',
                 'von einem Löwen',
                 'von einer Lehrerin',
-                'von einem Mann',
               ],
-              answer: 0,
+              answer: 1,
             ),
           ],
         ),
@@ -546,7 +385,7 @@ const b1LevelExam5 = LevelExam(
           ],
           questions: [
             ChoiceQuestion(
-              id: 'r21',
+              id: 'r16',
               lessonId: B1Lesson.ohneStatt,
               question: 'Was kosten die Pakete bei vielen Läden?',
               options: [
@@ -557,44 +396,22 @@ const b1LevelExam5 = LevelExam(
               answer: 2,
             ),
             ChoiceQuestion(
-              id: 'r22',
+              id: 'r17',
               lessonId: B1Lesson.passivePresent,
               question: 'Wie wird die Ware oft hergestellt?',
               options: [
-                'von Leserinnen',
                 'in großen Mengen',
+                'von Leserinnen',
                 'nur mit der Hand',
-              ],
-              answer: 1,
-            ),
-            ChoiceQuestion(
-              id: 'r23',
-              lessonId: B1Lesson.passiveProcesses,
-              question: 'Wohin kommt die Verpackung oft?',
-              options: ['zurück zum Laden', 'in das Lager', 'in den Müll'],
-              answer: 2,
-            ),
-            ChoiceQuestion(
-              id: 'r24',
-              lessonId: B1Lesson.arguments,
-              question: 'Was denkt Malte?',
-              options: [
-                'Ein Paketauto spart Energie.',
-                'Läden sind zu teuer.',
-                'Pakete sind immer schlecht.',
               ],
               answer: 0,
             ),
             ChoiceQuestion(
-              id: 'r25',
-              lessonId: B1Lesson.consequence,
-              question: 'Was finden beide richtig?',
-              options: [
-                'höhere Preise für Pakete',
-                'erneuerbare Energie für die Lager',
-                'weniger Läden in der Stadt',
-              ],
-              answer: 1,
+              id: 'r18',
+              lessonId: B1Lesson.passiveProcesses,
+              question: 'Wohin kommt die Verpackung oft?',
+              options: ['in das Lager', 'zurück zum Laden', 'in den Müll'],
+              answer: 2,
             ),
           ],
         ),
@@ -615,59 +432,8 @@ const b1LevelExam5 = LevelExam(
                 id: 'h1',
                 lessonId: B1Lesson.pastRegular,
                 question: 'Wer hat das Salz in den Kaffee getan?',
-                options: ['die Großmutter', 'der Nachbar', 'die Kinder'],
-                answer: 2,
-              ),
-            ),
-            ListeningItem(
-              lines: [
-                ListeningLine(
-                  'Der Restmüll wird diese Woche erst am Freitag abgeholt, weil am Donnerstag Feiertag ist.',
-                ),
-              ],
-              question: ChoiceQuestion(
-                id: 'h2',
-                lessonId: B1Lesson.passiveProcesses,
-                question: 'Wann kommt die Müllabfuhr?',
-                options: ['am Freitag', 'am Donnerstag', 'gar nicht'],
+                options: ['die Kinder', 'der Nachbar', 'die Großmutter'],
                 answer: 0,
-              ),
-            ),
-            ListeningItem(
-              lines: [
-                ListeningLine(
-                  'Schneewittchen wohnte bei den Zwergen im Wald. Wie viele waren es, Oma?',
-                ),
-                ListeningLine('Sieben!', voice: 1),
-              ],
-              question: ChoiceQuestion(
-                id: 'h3',
-                lessonId: B1Lesson.pastIrregular,
-                question: 'Worüber sprechen die beiden?',
-                options: [
-                  'über den Urlaub',
-                  'über ein Märchen',
-                  'über ihre Wohnung',
-                ],
-                answer: 1,
-              ),
-            ),
-            ListeningItem(
-              lines: [
-                ListeningLine(
-                  'Das Auto vor uns musste plötzlich bremsen. Zum Glück ist nichts passiert.',
-                ),
-              ],
-              question: ChoiceQuestion(
-                id: 'h4',
-                lessonId: B1Lesson.pastPerfect,
-                question: 'Was passierte?',
-                options: [
-                  'Ein Mann wurde verletzt.',
-                  'Zwei Autos stießen zusammen.',
-                  'Es gab keinen Unfall.',
-                ],
-                answer: 2,
               ),
             ),
             ListeningItem(
@@ -677,31 +443,13 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: ChoiceQuestion(
-                id: 'h5',
+                id: 'h2',
                 lessonId: B1Lesson.genitive,
                 question: 'Was will die Familie mit dem Haus machen?',
                 options: [
                   'Sie will es abreißen.',
-                  'Sie will es behalten.',
                   'Sie will es verkaufen.',
-                ],
-                answer: 1,
-              ),
-            ),
-            ListeningItem(
-              lines: [
-                ListeningLine(
-                  'Wegen des Unwetters wurden alle Flüge gestrichen. Bitte gehen Sie zu unserem Schalter!',
-                ),
-              ],
-              question: ChoiceQuestion(
-                id: 'h6',
-                lessonId: B1Lesson.genitivePrepositions,
-                question: 'Was sollen die Reisenden tun?',
-                options: [
-                  'ins Flugzeug steigen',
-                  'nach Hause fahren',
-                  'zum Schalter gehen',
+                  'Sie will es behalten.',
                 ],
                 answer: 2,
               ),
@@ -713,11 +461,11 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: ChoiceQuestion(
-                id: 'h7',
+                id: 'h3',
                 lessonId: B1Lesson.nDeclension,
                 question: 'Wer hilft der Person?',
-                options: ['eine Psychologin', 'ein Lehrer', 'eine Freundin'],
-                answer: 0,
+                options: ['eine Freundin', 'eine Psychologin', 'ein Lehrer'],
+                answer: 1,
               ),
             ),
             ListeningItem(
@@ -727,24 +475,11 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: ChoiceQuestion(
-                id: 'h8',
+                id: 'h4',
                 lessonId: B1Lesson.passivePast,
                 question: 'Wo war der Dieb?',
-                options: ['in Berlin', 'in Hamburg', 'im Ausland'],
-                answer: 1,
-              ),
-            ),
-            ListeningItem(
-              lines: [
-                ListeningLine('Womit machst du das Rohr auf?'),
-                ListeningLine('Mit der Zange dort.', voice: 1),
-              ],
-              question: ChoiceQuestion(
-                id: 'h9',
-                lessonId: B1Lesson.statePassive,
-                question: 'Was nimmt die Person?',
-                options: ['eine Zange', 'eine Säge', 'einen Bohrer'],
-                answer: 0,
+                options: ['im Ausland', 'in Berlin', 'in Hamburg'],
+                answer: 2,
               ),
             ),
             ListeningItem(
@@ -756,15 +491,15 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: ChoiceQuestion(
-                id: 'h10',
+                id: 'h5',
                 lessonId: B1Lesson.obwohl,
                 question: 'Wie endete das Spiel?',
                 options: [
-                  'Die Mannschaft hat verloren.',
                   'Die Mannschaft hat gewonnen.',
                   'unentschieden',
+                  'Die Mannschaft hat verloren.',
                 ],
-                answer: 2,
+                answer: 1,
               ),
             ),
             ListeningItem(
@@ -774,11 +509,11 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: ChoiceQuestion(
-                id: 'h11',
+                id: 'h6',
                 lessonId: B1Lesson.purpose,
                 question: 'Wo ist die Vorlesung?',
-                options: ['im Hörsaal 3', 'im Raum 12', 'Sie fällt aus.'],
-                answer: 1,
+                options: ['im Hörsaal 3', 'Sie fällt aus.', 'im Raum 12'],
+                answer: 2,
               ),
             ),
             ListeningItem(
@@ -788,11 +523,11 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: ChoiceQuestion(
-                id: 'h12',
+                id: 'h7',
                 lessonId: B1Lesson.jeDesto,
                 question: 'Was ist nicht im Essen?',
-                options: ['Käse', 'Gemüse', 'Salz'],
-                answer: 0,
+                options: ['Salz', 'Käse', 'Gemüse'],
+                answer: 1,
               ),
             ),
             ListeningItem(
@@ -802,15 +537,15 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: ChoiceQuestion(
-                id: 'h13',
+                id: 'h8',
                 lessonId: B1Lesson.adjectivesPrep,
                 question: 'Was macht Frau Simon am Samstag?',
                 options: [
-                  'Sie geht einkaufen.',
                   'Sie hilft Tieren.',
                   'Sie schläft lange.',
+                  'Sie geht einkaufen.',
                 ],
-                answer: 1,
+                answer: 0,
               ),
             ),
           ],
@@ -821,24 +556,12 @@ const b1LevelExam5 = LevelExam(
           items: [
             ListeningItem(
               lines: [
-                ListeningLine('Was hat dir am Stadtrundgang gefallen?'),
-                ListeningLine('Das historische Rathaus.', voice: 1),
-              ],
-              question: TrueFalseQuestion(
-                id: 'h14',
-                lessonId: B1Lesson.genitiveOrVon,
-                statement: 'Die Person fand das Rathaus gut.',
-                answer: true,
-              ),
-            ),
-            ListeningItem(
-              lines: [
                 ListeningLine(
                   'Es gibt eine Warnung vor Sturm. Bleiben Sie heute Abend zu Hause!',
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h15',
+                id: 'h9',
                 lessonId: B1Lesson.verbsPrepDat,
                 statement: 'Man soll am Abend ausgehen.',
                 answer: false,
@@ -851,7 +574,7 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h16',
+                id: 'h10',
                 lessonId: B1Lesson.daWoCompounds,
                 statement: 'Die Person schreibt oft im Internet.',
                 answer: false,
@@ -865,7 +588,7 @@ const b1LevelExam5 = LevelExam(
                 ListeningLine('Ja, aber er druckt trotzdem nicht.', voice: 1),
               ],
               question: TrueFalseQuestion(
-                id: 'h17',
+                id: 'h11',
                 lessonId: B1Lesson.relativePrepositions,
                 statement: 'Der Drucker funktioniert.',
                 answer: false,
@@ -878,7 +601,7 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h18',
+                id: 'h12',
                 lessonId: B1Lesson.relativeWoWas,
                 statement: 'Die Person möchte in der Stadt bleiben.',
                 answer: false,
@@ -891,7 +614,7 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h19',
+                id: 'h13',
                 lessonId: B1Lesson.participles,
                 statement: 'Das Brot bleibt eine Stunde im Ofen.',
                 answer: true,
@@ -904,7 +627,7 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h20',
+                id: 'h14',
                 lessonId: B1Lesson.wishes,
                 statement:
                     'Die Person darf bei der Arbeit alles selbst entscheiden.',
@@ -914,24 +637,11 @@ const b1LevelExam5 = LevelExam(
             ListeningItem(
               lines: [
                 ListeningLine(
-                  'In den Bergen schmilzt der Schnee dieses Jahr schon im Februar.',
-                ),
-              ],
-              question: TrueFalseQuestion(
-                id: 'h21',
-                lessonId: B1Lesson.unrealConditions,
-                statement: 'Der Schnee verschwindet sehr früh.',
-                answer: true,
-              ),
-            ),
-            ListeningItem(
-              lines: [
-                ListeningLine(
                   'Niemand kann dir etwas vorwerfen. Du hast alles versucht.',
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h22',
+                id: 'h15',
                 lessonId: B1Lesson.pastSubjunctive,
                 statement: 'Die Person hat nichts getan.',
                 answer: false,
@@ -944,7 +654,7 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h23',
+                id: 'h16',
                 lessonId: B1Lesson.assumptions,
                 statement: 'Die Polizei ist noch nicht sicher.',
                 answer: true,
@@ -957,7 +667,7 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h24',
+                id: 'h17',
                 lessonId: B1Lesson.reportedSpeech,
                 statement: 'Die meisten waren dafür.',
                 answer: true,
@@ -970,7 +680,7 @@ const b1LevelExam5 = LevelExam(
                 ),
               ],
               question: TrueFalseQuestion(
-                id: 'h25',
+                id: 'h18',
                 lessonId: B1Lesson.textConnectors,
                 statement: 'Der Vertrag endet sofort.',
                 answer: false,

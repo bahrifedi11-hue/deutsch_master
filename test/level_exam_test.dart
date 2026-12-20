@@ -689,15 +689,17 @@ void main() {
     ),
     (
       code: 'B1',
-      counts: [40, 25, 25],
-      grammar: (26, 40),
-      reading: (16, 40),
+      counts: [24, 18, 18],
+      grammar: (16, 0),
+      reading: (12, 0),
       words: 810,
     ),
   ]) {
     group('المحتوى ${spec.code}', () {
       final level = Course.levels.firstWhere((l) => l.code == spec.code);
       final lessonIds = {for (final l in level.lessons) l.id};
+      // B1 فيه 45 درس: سؤال على الأقل لكل درس باش الامتحان يقعد 60 سؤال.
+      final perLessonMin = spec.code == 'B1' ? 1 : 2;
       List<ExamQuestion> questionsOf(LevelExam e) => [
         for (final s in e.sections) ...s.questions,
       ];
@@ -751,7 +753,7 @@ void main() {
           });
 
           test('كل سؤال مربوط بدرس من ${spec.code}، والدروس الكل فيها '
-              'سؤالين على الأقل', () {
+              '$perLessonMin سؤال على الأقل', () {
             final qs = questionsOf(exam);
             expect(qs.map((q) => q.id).toSet(), hasLength(qs.length));
             final perLesson = <String, int>{};
@@ -760,7 +762,11 @@ void main() {
               perLesson[q.lessonId!] = (perLesson[q.lessonId!] ?? 0) + 1;
             }
             for (final id in lessonIds) {
-              expect(perLesson[id] ?? 0, greaterThanOrEqualTo(2), reason: id);
+              expect(
+                perLesson[id] ?? 0,
+                greaterThanOrEqualTo(perLessonMin),
+                reason: id,
+              );
             }
           });
 

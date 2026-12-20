@@ -107,5 +107,16 @@ void main() {
     };
     expect(asked, contains('der Beamte'));
     expect(asked.intersection(both), isEmpty);
+
+    // `der/die Bekannte` في A1 كيف كيف.
+    final a1 = Course.levels[1].lessons.firstWhere(
+      (l) => l.words.any((w) => w.key == 'der Bekannte'),
+    );
+    final a1Asked = {
+      for (final e in VocabularyExercises.allVariants(a1, l10n))
+        if (e is MultipleChoiceExercise && e.answer == 'der') e.topic,
+    };
+    expect(a1Asked, isNotEmpty);
+    expect(a1Asked, isNot(contains('der Bekannte')));
   });
 }
