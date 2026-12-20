@@ -5,6 +5,7 @@ import '../models/word.dart';
 import 'readings/a0_readings.dart';
 import 'readings/a1_readings.dart';
 import 'readings/a2_readings.dart';
+import 'readings/b1_readings.dart';
 import 'exams/a0_level_exam.dart';
 import 'exams/a0_level_exam_10.dart';
 import 'exams/a0_level_exam_9.dart';
@@ -35,6 +36,16 @@ import 'exams/a2_level_exam_7.dart';
 import 'exams/a2_level_exam_8.dart';
 import 'exams/a2_level_exam_9.dart';
 import 'exams/a2_level_exam_10.dart';
+import 'exams/b1_level_exam.dart';
+import 'exams/b1_level_exam_10.dart';
+import 'exams/b1_level_exam_2.dart';
+import 'exams/b1_level_exam_3.dart';
+import 'exams/b1_level_exam_4.dart';
+import 'exams/b1_level_exam_5.dart';
+import 'exams/b1_level_exam_6.dart';
+import 'exams/b1_level_exam_7.dart';
+import 'exams/b1_level_exam_8.dart';
+import 'exams/b1_level_exam_9.dart';
 import 'lessons/a0_alphabet.dart';
 import 'lessons/a0_colors.dart';
 import 'lessons/a0_days_months.dart';
@@ -399,6 +410,19 @@ abstract final class Course {
         b1TextConnectors,
         b1SentenceStructure,
       ],
+      levelExams: [
+        b1LevelExam,
+        b1LevelExam2,
+        b1LevelExam3,
+        b1LevelExam4,
+        b1LevelExam5,
+        b1LevelExam6,
+        b1LevelExam7,
+        b1LevelExam8,
+        b1LevelExam9,
+        b1LevelExam10,
+      ],
+      readings: b1Readings,
     ),
     LevelDefinition(
       code: 'B2',

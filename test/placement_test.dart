@@ -34,7 +34,7 @@ void main() {
 
     test('أسئلة في كل مستوى وكل مهارة، من محتوى المستويات', () {
       final codes = [for (final l in placementLevels()) l.code];
-      expect(codes, ['A0', 'A1', 'A2']);
+      expect(codes, ['A0', 'A1', 'A2', 'B1']);
       for (final code in codes) {
         for (final skill in PlacementSkill.values) {
           final n = bank
@@ -134,13 +134,13 @@ void main() {
       expect(s.current!.levelCode, 'A0');
     });
 
-    test('الكل صحيح = A2، الكل غالط = A0', () {
+    test('الكل صحيح = B1، الكل غالط = A0', () {
       final good = newSession(2);
       while (!good.isFinished) {
         good.answer(good.current!.answer);
       }
       final r = good.result(Day.of(testNow));
-      expect(r.levelCode, 'A2');
+      expect(r.levelCode, 'B1');
       expect(r.percent, 100);
 
       final bad = newSession(3);
@@ -176,7 +176,7 @@ void main() {
       expect(a0, contains('A0'));
       expect(a0, isNot(contains('للمراجعة')));
       expect(a0, isNot(contains('قبله')));
-      for (final code in ['A1', 'A2']) {
+      for (final code in ['A1', 'A2', 'B1']) {
         final note = placementResultNote(arL10n, code, codes);
         expect(note, contains(code));
         expect(note, contains('المستويات التي قبله مفتوحة للمراجعة'));

@@ -6,7 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'support/exam_words.dart';
 
 /// عدد نصوص القراءة في كل مستوى.
-const readingsPerLevel = {'A0': 10, 'A1': 20, 'A2': 20};
+const readingsPerLevel = {'A0': 10, 'A1': 20, 'A2': 20, 'B1': 20};
 
 String _normalize(String s) =>
     ' ${s.toLowerCase().replaceAll(RegExp(r"[^a-zäöüß0-9']+"), ' ').trim()} ';
@@ -31,6 +31,8 @@ List<String> laterNounsIn(ReadingPassage passage) {
     for (var i = li + 1; i < levels.length; i++) ...levels[i].words,
   ];
   final allowedForms = {
+    // ماضي sein، موش `die Waren`.
+    'waren',
     for (final w in allowed) _bare(w.german),
     for (final w in allowed)
       if (w.plural != null) _bare(w.plural!),

@@ -854,7 +854,7 @@ const a1Readings = <ReadingPassage>[
         'Zimmer reserviert.\n\n'
         'Die Tochter, Emma, hat eine Landkarte gekauft. Sie zeigt den Berg und '
         'den Strand am See. „Gibt es dort Sehenswürdigkeiten?“, fragt sie. Der '
-        'Vater sagt: „Ja, eine alte Burg. Die wollen wir besichtigen. Im '
+        'Vater sagt: „Ja, eine alte Kirche. Die wollen wir besichtigen. Im '
         'Sommer kommt jeder Tourist dorthin.“ Die Grenze zur Schweiz ist nah, '
         'aber sie brauchen keinen Pass.\n\n'
         'Vor dem Urlaub gibt es viel im Haushalt zu tun. Die Mutter sagt: „Wir '

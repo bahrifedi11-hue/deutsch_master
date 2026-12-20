@@ -342,12 +342,21 @@ void main() {
       }
       expect(c.isLevelPassed('A2'), isTrue);
       expect(c.isLevelUnlocked('B1'), isTrue);
-      // B1 ما عندوش امتحانات شاملة: B2 يقعد مقفول.
+      // B1 كيف كيف: امتحاناتو العشرة يفتحو B2.
       final b1 = Course.levels[3];
-      expect(b1.levelExams.length, lessThan(levelExamsPerLevel));
       await c.completeAllLessons('B1');
-      expect(c.isLevelPassed('B1'), isFalse);
       expect(c.isLevelUnlocked('B2'), isFalse);
+      for (final e in b1.levelExams) {
+        await c.recordExamResult(e, levelResult(100));
+      }
+      expect(c.isLevelPassed('B1'), isTrue);
+      expect(c.isLevelUnlocked('B2'), isTrue);
+      // B2 ما عندوش امتحانات شاملة: C1 يقعد مقفول.
+      final b2 = Course.levels[4];
+      expect(b2.levelExams.length, lessThan(levelExamsPerLevel));
+      await c.completeAllLessons('B2');
+      expect(c.isLevelPassed('B2'), isFalse);
+      expect(c.isLevelUnlocked('C1'), isFalse);
     });
 
     test('ناقص امتحانات: النجاح في الموجودين الكل ما يكفيش', () {
@@ -657,20 +666,33 @@ void main() {
   });
 
   for (final spec in const [
-    (code: 'A0', counts: [12, 8, 8], grammar: 8, reading: (8, 0), words: 300),
+    (
+      code: 'A0',
+      counts: [12, 8, 8],
+      grammar: (8, 0),
+      reading: (8, 0),
+      words: 300,
+    ),
     (
       code: 'A1',
       counts: [30, 20, 20],
-      grammar: 20,
+      grammar: (20, 0),
       reading: (13, 20),
       words: 805,
     ),
     (
       code: 'A2',
       counts: [30, 20, 20],
-      grammar: 20,
+      grammar: (20, 0),
       reading: (13, 20),
       words: 805,
+    ),
+    (
+      code: 'B1',
+      counts: [40, 25, 25],
+      grammar: (26, 40),
+      reading: (16, 40),
+      words: 810,
     ),
   ]) {
     group('المحتوى ${spec.code}', () {
@@ -701,7 +723,10 @@ void main() {
             expect(exam.sections.map((s) => s.questions.length), spec.counts);
             // القواعد والقراءة: 8 دقائق لكل 12 سؤال؛ الاستماع على طول
             // التسجيلات.
-            expect(exam.sections[0].timeLimit, Duration(minutes: spec.grammar));
+            expect(
+              exam.sections[0].timeLimit,
+              Duration(minutes: spec.grammar.$1, seconds: spec.grammar.$2),
+            );
             expect(
               exam.sections[1].timeLimit,
               Duration(minutes: spec.reading.$1, seconds: spec.reading.$2),

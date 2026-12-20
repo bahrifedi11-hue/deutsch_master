@@ -6,10 +6,14 @@ String examText(Exam exam) {
   final b = StringBuffer();
   void question(ExamQuestion q) {
     switch (q) {
-      case ChoiceQuestion(:final question, :final options):
+      case ChoiceQuestion(:final question, :final options, :final answer):
         b
           ..writeln(question)
           ..writeln(options.join('\n'));
+        // الجملة كاملة بالجواب الصحيح (`Rücksicht ___` ← `Rücksicht nehmen`).
+        if (question.contains('___')) {
+          b.writeln(question.replaceFirst('___', options[answer]));
+        }
       case TrueFalseQuestion(:final statement):
         b.writeln(statement);
     }
@@ -50,9 +54,13 @@ String _normalize(String s) =>
     ' ${s.toLowerCase().replaceAll(RegExp(r"[^a-zäöüß0-9']+"), ' ').trim()} ';
 
 /// الكلمة موجودة في [text]: الكلمة ولا جمعها، ولا (للأفعال) تصريفها
-/// المنتظم مع ich/du/er/ihr.
+/// المنتظم مع ich/du/er/ihr. كلمة فيها `…` (`weder … noch`): أجزاؤها بالترتيب.
 bool containsWord(String text, Word word) {
   final t = _normalize(text);
+  if (word.german.contains('…')) {
+    final parts = word.german.split('…').map((p) => _normalize(p).trim());
+    return RegExp(' ${parts.join(' (.* )?')} ').hasMatch(t);
+  }
   // كلمات الجمع برك (die Eltern) تتكتب بأداتها.
   String bare(String s) =>
       _normalize(s).trim().replaceFirst(RegExp('^(der|die|das) '), '');
