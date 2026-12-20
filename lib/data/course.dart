@@ -175,6 +175,11 @@ import 'lessons/b2_adversative_clauses.dart';
 import 'lessons/b2_causal_clauses.dart';
 import 'lessons/b2_concessive_connectors.dart';
 import 'lessons/b2_conditional_clauses.dart';
+import 'lessons/b2_impersonal_passive.dart';
+import 'lessons/b2_lassen_sich.dart';
+import 'lessons/b2_passive_all_tenses.dart';
+import 'lessons/b2_receive_passive.dart';
+import 'lessons/b2_sein_zu.dart';
 import 'lessons/b2_temporal_clauses.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
@@ -440,6 +445,11 @@ abstract final class Course {
         b2ConcessiveConnectors,
         b2AdversativeClauses,
         b2ConditionalClauses,
+        b2PassiveAllTenses,
+        b2SeinZu,
+        b2LassenSich,
+        b2ImpersonalPassive,
+        b2ReceivePassive,
       ],
     ),
     LevelDefinition(
