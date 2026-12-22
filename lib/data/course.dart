@@ -183,9 +183,11 @@ import 'lessons/b2_comparisons.dart';
 import 'lessons/b2_concessive_conditional.dart';
 import 'lessons/b2_concessive_connectors.dart';
 import 'lessons/b2_conditional_clauses.dart';
+import 'lessons/b2_describing_graphs.dart';
 import 'lessons/b2_extended_participle_one.dart';
 import 'lessons/b2_extended_participle_two.dart';
 import 'lessons/b2_foreign_suffixes.dart';
+import 'lessons/b2_formal_complaint_two.dart';
 import 'lessons/b2_functions_of_es.dart';
 import 'lessons/b2_future_two.dart';
 import 'lessons/b2_generalizing_relative.dart';
@@ -206,12 +208,15 @@ import 'lessons/b2_nominal_conditional.dart';
 import 'lessons/b2_nominal_temporal.dart';
 import 'lessons/b2_noun_verb_two.dart';
 import 'lessons/b2_nouns_from_adjectives.dart';
+import 'lessons/b2_opinion_essay.dart';
 import 'lessons/b2_passive_all_tenses.dart';
 import 'lessons/b2_prefixes_be_ent_er.dart';
 import 'lessons/b2_prefixes_variable.dart';
 import 'lessons/b2_prefixes_ver_zer_miss.dart';
+import 'lessons/b2_presentations.dart';
 import 'lessons/b2_receive_passive.dart';
 import 'lessons/b2_reflexive_dative.dart';
+import 'lessons/b2_register_summary.dart';
 import 'lessons/b2_reported_questions.dart';
 import 'lessons/b2_reported_substitutes.dart';
 import 'lessons/b2_sein_zu.dart';
@@ -530,6 +535,11 @@ abstract final class Course {
         b2AdjectiveSuffixesTwo,
         b2ShorteningCompounds,
         b2Idioms,
+        b2DescribingGraphs,
+        b2OpinionEssay,
+        b2FormalComplaintTwo,
+        b2Presentations,
+        b2RegisterSummary,
       ],
     ),
     LevelDefinition(
