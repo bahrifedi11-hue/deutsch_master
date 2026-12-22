@@ -1,0 +1,398 @@
+{
+  "c1-03-restrictive-connectors/examples/0/translation": {
+    "text": "Le projet est bon, sauf qu’il est trop long.",
+    "source": "dadbfce9"
+  },
+  "c1-03-restrictive-connectors/examples/1/translation": {
+    "text": "Tout le monde a approuvé, même si deux membres avaient des doutes.",
+    "source": "40932f83"
+  },
+  "c1-03-restrictive-connectors/examples/2/translation": {
+    "text": "Le bureau est ouvert, sauf les jours fériés.",
+    "source": "0cfc5d20"
+  },
+  "c1-03-restrictive-connectors/examples/3/translation": {
+    "text": "Tout au plus, ce sont les riches qui profitent de la loi.",
+    "source": "12ed1c4b"
+  },
+  "c1-03-restrictive-connectors/examples/4/translation": {
+    "text": "Il n’a rien dit, sauf qu’il était fatigué.",
+    "source": "6f16c253"
+  },
+  "c1-03-restrictive-connectors/exercises/0/explanation": {
+    "text": "[[nur dass]] introduit un seul point négatif.",
+    "source": "7ae5c640"
+  },
+  "c1-03-restrictive-connectors/exercises/0/translation": {
+    "text": "L’appartement est beau, sauf qu’il est au cinquième étage.",
+    "source": "a45ec5a0"
+  },
+  "c1-03-restrictive-connectors/exercises/1/explanation": {
+    "text": "Une exception avec une condition : [[außer wenn]].",
+    "source": "e5e31e74"
+  },
+  "c1-03-restrictive-connectors/exercises/1/translation": {
+    "text": "Nous mangeons dehors, sauf s’il fait froid.",
+    "source": "ad15b2df"
+  },
+  "c1-03-restrictive-connectors/exercises/2/explanation": {
+    "text": "À l’écrit, le verbe se place à la fin de la phrase après [[wobei]].",
+    "source": "b9217be7"
+  },
+  "c1-03-restrictive-connectors/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-03-restrictive-connectors/exercises/3/explanation": {
+    "text": "Après [[nur dass]], une subordonnée : le verbe est à la fin.",
+    "source": "ea93df87"
+  },
+  "c1-03-restrictive-connectors/exercises/3/translation": {
+    "text": "Tout est juste, sauf qu’il manque une date.",
+    "source": "7ca1e83f"
+  },
+  "c1-03-restrictive-connectors/exercises/4/explanation": {
+    "text": "[[allenfalls]] = [[höchstens]] : tout au plus.",
+    "source": "d4fd015e"
+  },
+  "c1-03-restrictive-connectors/exercises/4/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-03-restrictive-connectors/quiz/0/translation": {
+    "text": "Je ne sais rien de lui, sauf qu’il est médecin.",
+    "source": "7a6f3789"
+  },
+  "c1-03-restrictive-connectors/quiz/1/translation": {
+    "text": "La chambre était bien, sauf qu’elle était un peu bruyante.",
+    "source": "b1622694"
+  },
+  "c1-03-restrictive-connectors/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-03-restrictive-connectors/quiz/3/translation": {
+    "text": "Il n’est pas riche. Il a tout au plus 200 euros sur son compte.",
+    "source": "6d778535"
+  },
+  "c1-03-restrictive-connectors/quiz/4/translation": {
+    "text": "Elle vient toujours, sauf quand elle travaille.",
+    "source": "a397aca1"
+  },
+  "c1-03-restrictive-connectors/sections/0/body": {
+    "text": "Une exception à la règle. [[außer wenn]] = sauf si, et [[außer dass]] = sauf que. Le verbe est à la fin :",
+    "source": "f07e721a"
+  },
+  "c1-03-restrictive-connectors/sections/0/phrases/0/translation": {
+    "text": "Je vais à pied tous les jours, sauf quand il pleut.",
+    "source": "be683fa4"
+  },
+  "c1-03-restrictive-connectors/sections/0/phrases/1/translation": {
+    "text": "Je ne sais rien, sauf qu’il habite à Vienne.",
+    "source": "ad58da57"
+  },
+  "c1-03-restrictive-connectors/sections/0/title": {
+    "text": "außer wenn et außer dass",
+    "source": "356c5ae7"
+  },
+  "c1-03-restrictive-connectors/sections/1/body": {
+    "text": "Tout est comme on l’a dit, sauf un point :",
+    "source": "e05a1953"
+  },
+  "c1-03-restrictive-connectors/sections/1/phrases/0/translation": {
+    "text": "Tout était bien, sauf que l’argent manquait.",
+    "source": "1aa94b5f"
+  },
+  "c1-03-restrictive-connectors/sections/2/body": {
+    "text": "Il ajoute une remarque ou une réserve à ce qui précède. À l’écrit, le verbe est à la fin de la phrase :",
+    "source": "a6b8d076"
+  },
+  "c1-03-restrictive-connectors/sections/2/phrases/0/translation": {
+    "text": "La loi s’applique à partir de mai, avec toutefois des exceptions.",
+    "source": "558e39d4"
+  },
+  "c1-03-restrictive-connectors/sections/3/body": {
+    "text": "[[allenfalls]] et [[höchstens]] = tout au plus, et [[zumindest]] = au moins :",
+    "source": "5d206409"
+  },
+  "c1-03-restrictive-connectors/sections/3/phrases/0/translation": {
+    "text": "Cela aide tout au plus un court moment.",
+    "source": "5cccae74"
+  },
+  "c1-03-restrictive-connectors/sections/3/phrases/1/translation": {
+    "text": "On devrait lire le texte au moins une fois.",
+    "source": "a1d9c24c"
+  },
+  "c1-03-restrictive-connectors/sections/3/title": {
+    "text": "allenfalls, höchstens et zumindest",
+    "source": "1168e80f"
+  },
+  "c1-03-restrictive-connectors/support/0/explanation": {
+    "text": "Une exception avec une condition : [[außer wenn]].",
+    "source": "e5e31e74"
+  },
+  "c1-03-restrictive-connectors/support/0/prompt": {
+    "text": "Complète avec un seul mot : [[Das Geschäft ist immer offen, außer ___ Feiertag ist.]] (sauf si)",
+    "source": "addb3cf4"
+  },
+  "c1-03-restrictive-connectors/support/1/explanation": {
+    "text": "Un fait réel, pas une condition : [[außer dass]].",
+    "source": "9304cf96"
+  },
+  "c1-03-restrictive-connectors/support/1/translation": {
+    "text": "Il ne s’est rien passé, sauf que nous avons été mouillés.",
+    "source": "f2310b60"
+  },
+  "c1-03-restrictive-connectors/support/10/explanation": {
+    "text": "[[wobei]] ajoute une information qui nuance la première phrase.",
+    "source": "1014eeaa"
+  },
+  "c1-03-restrictive-connectors/support/10/prompt": {
+    "text": "Complète avec un seul mot : [[Alle dürfen kommen, ___ man sich vorher anmelden muss.]] (sachant que)",
+    "source": "16aba8e7"
+  },
+  "c1-03-restrictive-connectors/support/11/explanation": {
+    "text": "« Pas plus âgé » indique la limite supérieure : [[höchstens]].",
+    "source": "2082ca6b"
+  },
+  "c1-03-restrictive-connectors/support/11/translation": {
+    "text": "Il a 30 ans au plus, certainement pas davantage.",
+    "source": "895b2bab"
+  },
+  "c1-03-restrictive-connectors/support/12/explanation": {
+    "text": "Le minimum qu’on attend : [[zumindest]].",
+    "source": "a907e545"
+  },
+  "c1-03-restrictive-connectors/support/12/translation": {
+    "text": "Tu pourrais au moins appeler si tu ne viens pas !",
+    "source": "67f8d9f6"
+  },
+  "c1-03-restrictive-connectors/support/13/explanation": {
+    "text": "[[allenfalls]] fixe un plafond : pas plus que ça.",
+    "source": "e8ae5a4b"
+  },
+  "c1-03-restrictive-connectors/support/13/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-03-restrictive-connectors/support/14/explanation": {
+    "text": "La limite maximale possible : [[allenfalls]].",
+    "source": "418861e1"
+  },
+  "c1-03-restrictive-connectors/support/14/translation": {
+    "text": "Sans argent, nous irons tout au plus jusqu’à la prochaine ville.",
+    "source": "05cd017d"
+  },
+  "c1-03-restrictive-connectors/support/2/explanation": {
+    "text": "Le verbe à la fin de la phrase après [[außer wenn]].",
+    "source": "43049d84"
+  },
+  "c1-03-restrictive-connectors/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-03-restrictive-connectors/support/3/explanation": {
+    "text": "Un seul point négatif après une description positive : [[nur dass]].",
+    "source": "2ca4c0aa"
+  },
+  "c1-03-restrictive-connectors/support/3/translation": {
+    "text": "Les chaussures me vont, sauf qu’elles sont chères.",
+    "source": "97c991b6"
+  },
+  "c1-03-restrictive-connectors/support/4/explanation": {
+    "text": "[[nur dass]] donne la seule différence.",
+    "source": "284bc392"
+  },
+  "c1-03-restrictive-connectors/support/4/prompt": {
+    "text": "Complète avec deux mots : [[Es war wie früher, ___ alle älter waren.]] (sauf que)",
+    "source": "fa4df363"
+  },
+  "c1-03-restrictive-connectors/support/5/explanation": {
+    "text": "Le verbe [[fehltest]] est à la fin.",
+    "source": "0632ffec"
+  },
+  "c1-03-restrictive-connectors/support/5/translation": {
+    "text": "C’était bien, sauf que tu n’étais pas là.",
+    "source": "8e6138f6"
+  },
+  "c1-03-restrictive-connectors/support/6/answer": {
+    "text": "le film est bon, et son seul défaut est sa longueur",
+    "source": "626b70c3"
+  },
+  "c1-03-restrictive-connectors/support/6/distractors/0": {
+    "text": "le film est mauvais parce qu’il est long",
+    "source": "691baeca"
+  },
+  "c1-03-restrictive-connectors/support/6/distractors/1": {
+    "text": "le film est bon parce qu’il est long",
+    "source": "12fd9fe8"
+  },
+  "c1-03-restrictive-connectors/support/6/explanation": {
+    "text": "[[nur dass]] introduit le seul défaut.",
+    "source": "2809d5c9"
+  },
+  "c1-03-restrictive-connectors/support/6/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-03-restrictive-connectors/support/7/explanation": {
+    "text": "Une remarque ajoutée à ce qui précède : [[wobei]].",
+    "source": "1a7da278"
+  },
+  "c1-03-restrictive-connectors/support/7/translation": {
+    "text": "La règle vaut pour tous, mais les enfants paient moins.",
+    "source": "e0a51cae"
+  },
+  "c1-03-restrictive-connectors/support/8/answer": {
+    "text": "il ajoute une réserve",
+    "source": "c61dfe60"
+  },
+  "c1-03-restrictive-connectors/support/8/distractors/0": {
+    "text": "il donne la raison",
+    "source": "ba2edf8b"
+  },
+  "c1-03-restrictive-connectors/support/8/distractors/1": {
+    "text": "il donne le but",
+    "source": "a2ac1bf1"
+  },
+  "c1-03-restrictive-connectors/support/8/explanation": {
+    "text": "[[wobei]] atténue le jugement précédent.",
+    "source": "48090d84"
+  },
+  "c1-03-restrictive-connectors/support/8/prompt": {
+    "text": "Que fait [[wobei]] dans cette phrase ?",
+    "source": "7a0da047"
+  },
+  "c1-03-restrictive-connectors/support/9/explanation": {
+    "text": "À l’écrit, le verbe après [[wobei]] est à la fin de la phrase.",
+    "source": "adf6132a"
+  },
+  "c1-03-restrictive-connectors/support/9/translation": {
+    "text": "Elle a approuvé, avec toutefois une légère hésitation.",
+    "source": "b1c1259c"
+  },
+  "c1-03-restrictive-connectors/title": {
+    "text": "Nuancer ses propos : nur dass, wobei et außer",
+    "source": "59c22e40"
+  },
+  "word/allenfalls/exampleTranslation": {
+    "text": "C’est tout au plus une petite erreur.",
+    "source": "4de994e6"
+  },
+  "word/allenfalls/meaning": {
+    "text": "tout au plus, au mieux",
+    "source": "0785457d"
+  },
+  "word/das Gesetzgebungsverfahren/exampleTranslation": {
+    "text": "La procédure législative dure souvent des mois.",
+    "source": "1c0af6ba"
+  },
+  "word/das Gesetzgebungsverfahren/meaning": {
+    "text": "la procédure législative",
+    "source": "8c8e3212"
+  },
+  "word/das Grundgesetz/exampleTranslation": {
+    "text": "La Loi fondamentale garantit la liberté de la presse.",
+    "source": "22b9e9fa"
+  },
+  "word/das Grundgesetz/meaning": {
+    "text": "la Loi fondamentale (constitution allemande)",
+    "source": "3c7512c4"
+  },
+  "word/der Gesetzentwurf/exampleTranslation": {
+    "text": "Le projet de loi a été présenté hier.",
+    "source": "c6ec75b5"
+  },
+  "word/der Gesetzentwurf/meaning": {
+    "text": "le projet de loi",
+    "source": "426ccbd1"
+  },
+  "word/der Paragraf/exampleTranslation": {
+    "text": "L’article 5 règle les coûts.",
+    "source": "48cebbeb"
+  },
+  "word/der Paragraf/meaning": {
+    "text": "le paragraphe, l’article (de loi)",
+    "source": "a56780e1"
+  },
+  "word/der Vorbehalt/exampleTranslation": {
+    "text": "Elle n’a accepté que sous réserve.",
+    "source": "9520a925"
+  },
+  "word/der Vorbehalt/meaning": {
+    "text": "la réserve (restriction)",
+    "source": "81d78b1c"
+  },
+  "word/die Ausnahmeregelung/exampleTranslation": {
+    "text": "Il existe une dérogation pour les femmes enceintes.",
+    "source": "e6454543"
+  },
+  "word/die Ausnahmeregelung/meaning": {
+    "text": "la dérogation, la règle d’exception",
+    "source": "c88c3439"
+  },
+  "word/die Gesetzeslücke/exampleTranslation": {
+    "text": "L’entreprise a profité d’un vide juridique.",
+    "source": "dd1b1540"
+  },
+  "word/die Gesetzeslücke/meaning": {
+    "text": "le vide juridique",
+    "source": "740d1e69"
+  },
+  "word/die Rechtslage/exampleTranslation": {
+    "text": "La situation juridique n’est pas claire.",
+    "source": "f6c1e4c4"
+  },
+  "word/die Rechtslage/meaning": {
+    "text": "la situation juridique",
+    "source": "2a13eb67"
+  },
+  "word/die Verordnung/exampleTranslation": {
+    "text": "Le nouveau décret s’applique à partir de lundi.",
+    "source": "5c4ba00f"
+  },
+  "word/die Verordnung/meaning": {
+    "text": "le décret, le règlement",
+    "source": "e45240ea"
+  },
+  "word/nur dass/exampleTranslation": {
+    "text": "La maison est identique, sauf que la porte est rouge.",
+    "source": "49b26eb8"
+  },
+  "word/nur dass/meaning": {
+    "text": "sauf que (seule différence)",
+    "source": "041e28f2"
+  },
+  "word/rechtskräftig/exampleTranslation": {
+    "text": "Le jugement est définitif depuis hier.",
+    "source": "5056d9e2"
+  },
+  "word/rechtskräftig/meaning": {
+    "text": "définitif, passé en force de chose jugée",
+    "source": "37dc696d"
+  },
+  "word/verabschieden/exampleTranslation": {
+    "text": "Le parlement veut adopter la loi en juin.",
+    "source": "93abce1f"
+  },
+  "word/verabschieden/meaning": {
+    "text": "adopter (une loi)",
+    "source": "9211b2d1"
+  },
+  "word/vorbehaltlich/exampleTranslation": {
+    "text": "Le rendez-vous est valable sous réserve de votre accord.",
+    "source": "3215411b"
+  },
+  "word/vorbehaltlich/meaning": {
+    "text": "sous réserve de",
+    "source": "e0ad3630"
+  },
+  "word/wobei/exampleTranslation": {
+    "text": "Nous partons tôt, même si Tim dort encore.",
+    "source": "73727161"
+  },
+  "word/wobei/meaning": {
+    "text": "sachant que, même si",
+    "source": "e1524e68"
+  }
+}

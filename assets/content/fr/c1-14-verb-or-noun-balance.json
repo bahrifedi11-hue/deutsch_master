@@ -1,0 +1,382 @@
+{
+  "c1-14-verb-or-noun-balance/examples/0/translation": {
+    "text": "Pour une meilleure compréhension, il y a des images. → Pour qu’on comprenne mieux, il y a des images.",
+    "source": "e3a563d7"
+  },
+  "c1-14-verb-or-noun-balance/examples/1/translation": {
+    "text": "Le fait que l’argent manque l’a amenée à démissionner.",
+    "source": "4e4ee471"
+  },
+  "c1-14-verb-or-noun-balance/examples/2/translation": {
+    "text": "On s’améliore par un entraînement quotidien. → On s’améliore en s’entraînant tous les jours.",
+    "source": "f744cff3"
+  },
+  "c1-14-verb-or-noun-balance/examples/3/translation": {
+    "text": "Après le repas, il s’est endormi. → Après avoir mangé, il s’est endormi.",
+    "source": "bb2a152b"
+  },
+  "c1-14-verb-or-noun-balance/examples/4/translation": {
+    "text": "La langue facile a des phrases courtes, sans mots étrangers.",
+    "source": "80447829"
+  },
+  "c1-14-verb-or-noun-balance/exercises/0/explanation": {
+    "text": "À [[trotz]] correspond [[obwohl]].",
+    "source": "fdceb35d"
+  },
+  "c1-14-verb-or-noun-balance/exercises/0/translation": {
+    "text": "Malgré sa maladie, elle est venue. → Bien qu’elle soit malade, elle est venue.",
+    "source": "f25b6ad2"
+  },
+  "c1-14-verb-or-noun-balance/exercises/1/explanation": {
+    "text": "À [[vor]] correspond [[bevor]].",
+    "source": "32d695ca"
+  },
+  "c1-14-verb-or-noun-balance/exercises/1/translation": {
+    "text": "Avant le départ, il a tout vérifié. → Avant de partir, il a tout vérifié.",
+    "source": "c0ae8cb4"
+  },
+  "c1-14-verb-or-noun-balance/exercises/2/explanation": {
+    "text": "La cause avec [[weil]] et un vrai verbe : [[schneite]].",
+    "source": "708a740d"
+  },
+  "c1-14-verb-or-noun-balance/exercises/2/prompt": {
+    "text": "Transforme en style verbal :",
+    "source": "58e0b7e7"
+  },
+  "c1-14-verb-or-noun-balance/exercises/3/explanation": {
+    "text": "La phrase avec [[dass]] entre deux virgules, puis le verbe principal.",
+    "source": "871210fa"
+  },
+  "c1-14-verb-or-noun-balance/exercises/3/translation": {
+    "text": "On sait bien qu’elle ment.",
+    "source": "3c559985"
+  },
+  "c1-14-verb-or-noun-balance/exercises/4/explanation": {
+    "text": "Le moyen : [[durch → indem]].",
+    "source": "3de5e6bf"
+  },
+  "c1-14-verb-or-noun-balance/exercises/4/prompt": {
+    "text": "Complète avec une conjonction : [[Durch Sparen wird man reich. → ___ man spart, wird man reich.]]",
+    "source": "af8ac2d7"
+  },
+  "c1-14-verb-or-noun-balance/quiz/0/translation": {
+    "text": "Après son arrivée, elle a appelé. → Une fois arrivée, elle a appelé.",
+    "source": "78e88e9b"
+  },
+  "c1-14-verb-or-noun-balance/quiz/1/translation": {
+    "text": "À cause de sa fatigue, il est rentré. → Comme il était fatigué, il est rentré.",
+    "source": "920b3fd8"
+  },
+  "c1-14-verb-or-noun-balance/quiz/2/prompt": {
+    "text": "Quelle phrase convient à un texte en langue facile ?",
+    "source": "762abc49"
+  },
+  "c1-14-verb-or-noun-balance/quiz/3/translation": {
+    "text": "Le fait que personne ne soit venu l’a rendu triste.",
+    "source": "c9524521"
+  },
+  "c1-14-verb-or-noun-balance/quiz/4/translation": {
+    "text": "Bien qu’elle ait longtemps cherché, elle n’a rien trouvé.",
+    "source": "d90cdfa0"
+  },
+  "c1-14-verb-or-noun-balance/sections/0/body": {
+    "text": "La préposition devient une conjonction, le nom devient un verbe, et on précise le sujet et le temps :",
+    "source": "12241848"
+  },
+  "c1-14-verb-or-noun-balance/sections/0/phrases/0/translation": {
+    "text": "Malgré des recherches intensives, la bague est restée introuvable.",
+    "source": "27b7cfb0"
+  },
+  "c1-14-verb-or-noun-balance/sections/0/phrases/1/translation": {
+    "text": "Bien qu’on l’ait beaucoup cherchée, la bague est restée introuvable.",
+    "source": "1f7cd1c5"
+  },
+  "c1-14-verb-or-noun-balance/sections/0/title": {
+    "text": "La transformation en trois étapes",
+    "source": "be3bef1d"
+  },
+  "c1-14-verb-or-noun-balance/sections/1/phrases/0/translation": {
+    "text": "Par temps de pluie, nous restons ici. → S’il pleut, nous restons ici.",
+    "source": "625d0b0d"
+  },
+  "c1-14-verb-or-noun-balance/sections/1/title": {
+    "text": "Un petit tableau",
+    "source": "fe87ebc2"
+  },
+  "c1-14-verb-or-noun-balance/sections/2/body": {
+    "text": "Un rapport ou un titre de presse : style nominal. Une explication à un enfant ou la langue facile : style verbal et phrases courtes :",
+    "source": "536ae991"
+  },
+  "c1-14-verb-or-noun-balance/sections/2/phrases/0/translation": {
+    "text": "En cas de non-respect, une amende est prévue. → Celui qui ne respecte pas ça doit payer.",
+    "source": "31b5330a"
+  },
+  "c1-14-verb-or-noun-balance/sections/2/title": {
+    "text": "On choisit selon le lecteur",
+    "source": "c8a85ed1"
+  },
+  "c1-14-verb-or-noun-balance/sections/3/body": {
+    "text": "On rattache une phrase entière à un nom : [[die Tatsache, dass …]] · [[der Umstand, dass …]]",
+    "source": "0d008e28"
+  },
+  "c1-14-verb-or-noun-balance/sections/3/phrases/0/translation": {
+    "text": "Le fait qu’il se taise en dit long.",
+    "source": "04b96f03"
+  },
+  "c1-14-verb-or-noun-balance/support/0/explanation": {
+    "text": "Une habitude répétée : [[bei → wenn]].",
+    "source": "8ef01958"
+  },
+  "c1-14-verb-or-noun-balance/support/0/translation": {
+    "text": "En cuisinant, il écoute la radio. → Quand il cuisine, il écoute la radio.",
+    "source": "a42fa433"
+  },
+  "c1-14-verb-or-noun-balance/support/1/explanation": {
+    "text": "On transforme ainsi : [[vor → bevor]].",
+    "source": "cbe26cd8"
+  },
+  "c1-14-verb-or-noun-balance/support/1/prompt": {
+    "text": "Complète avec une conjonction : [[Vor dem Schlafen liest sie. → ___ sie schläft, liest sie.]]",
+    "source": "7106dcc1"
+  },
+  "c1-14-verb-or-noun-balance/support/10/explanation": {
+    "text": "Un style verbal clair : [[wer …, darf …]]",
+    "source": "410b2414"
+  },
+  "c1-14-verb-or-noun-balance/support/10/translation": {
+    "text": "Celui qui ne comprend pas peut poser des questions.",
+    "source": "c0589f74"
+  },
+  "c1-14-verb-or-noun-balance/support/11/explanation": {
+    "text": "[[der Umstand, dass …]] = le fait que.",
+    "source": "0527ae47"
+  },
+  "c1-14-verb-or-noun-balance/support/11/translation": {
+    "text": "Le fait qu’il soit jeune l’a aidé.",
+    "source": "73bb47af"
+  },
+  "c1-14-verb-or-noun-balance/support/12/explanation": {
+    "text": "Après [[die Tatsache]] vient une phrase avec [[dass]].",
+    "source": "670075f5"
+  },
+  "c1-14-verb-or-noun-balance/support/12/prompt": {
+    "text": "Complète avec un seul mot : [[Die Tatsache, ___ es Fehler gab, blieb geheim.]]",
+    "source": "c27e7855"
+  },
+  "c1-14-verb-or-noun-balance/support/13/explanation": {
+    "text": "Le verbe est à la fin de la phrase avec [[dass]].",
+    "source": "753e9a9a"
+  },
+  "c1-14-verb-or-noun-balance/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-14-verb-or-noun-balance/support/14/explanation": {
+    "text": "[[der Umstand, dass]] transforme toute la phrase en sujet.",
+    "source": "8fa7e7cd"
+  },
+  "c1-14-verb-or-noun-balance/support/14/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-14-verb-or-noun-balance/support/2/explanation": {
+    "text": "[[nach → nachdem]] avec un temps antérieur.",
+    "source": "42b593d2"
+  },
+  "c1-14-verb-or-noun-balance/support/2/prompt": {
+    "text": "Transforme en style verbal :",
+    "source": "58e0b7e7"
+  },
+  "c1-14-verb-or-noun-balance/support/3/explanation": {
+    "text": "L’action antérieure au passé : Plusquamperfekt.",
+    "source": "b31bd20b"
+  },
+  "c1-14-verb-or-noun-balance/support/3/prompt": {
+    "text": "Quel temps convient dans la subordonnée ?",
+    "source": "45e72320"
+  },
+  "c1-14-verb-or-noun-balance/support/4/explanation": {
+    "text": "On transforme ainsi : [[trotz → obwohl]].",
+    "source": "bb458d3f"
+  },
+  "c1-14-verb-or-noun-balance/support/4/translation": {
+    "text": "Malgré la pluie, ils ont joué. → Bien qu’il pleuve, ils ont joué.",
+    "source": "4125573e"
+  },
+  "c1-14-verb-or-noun-balance/support/5/explanation": {
+    "text": "On transforme ainsi : [[aufgrund → weil]].",
+    "source": "3fd8dcd8"
+  },
+  "c1-14-verb-or-noun-balance/support/5/prompt": {
+    "text": "Complète avec une conjonction : [[Aufgrund der Hitze schwitzten alle. → ___ es heiß war, schwitzten alle.]]",
+    "source": "07847397"
+  },
+  "c1-14-verb-or-noun-balance/support/6/explanation": {
+    "text": "La cause : [[wegen]] + Genitiv.",
+    "source": "dc82852d"
+  },
+  "c1-14-verb-or-noun-balance/support/6/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "c1-14-verb-or-noun-balance/support/7/answer": {
+    "text": "les habitants d’un immeuble qui lisent un règlement",
+    "source": "626a3c4d"
+  },
+  "c1-14-verb-or-noun-balance/support/7/distractors/0": {
+    "text": "un enfant de cinq ans",
+    "source": "0772a5f7"
+  },
+  "c1-14-verb-or-noun-balance/support/7/distractors/1": {
+    "text": "un ami dans un petit message",
+    "source": "34d522f4"
+  },
+  "c1-14-verb-or-noun-balance/support/7/explanation": {
+    "text": "Le style nominal convient aux règlements et à l’administration.",
+    "source": "a11056df"
+  },
+  "c1-14-verb-or-noun-balance/support/7/prompt": {
+    "text": "À quel lecteur cette phrase convient-elle ?",
+    "source": "36b36eb2"
+  },
+  "c1-14-verb-or-noun-balance/support/8/explanation": {
+    "text": "Un sujet clair et un verbe simple.",
+    "source": "08d63929"
+  },
+  "c1-14-verb-or-noun-balance/support/8/prompt": {
+    "text": "Comment l’expliquer à un enfant ?",
+    "source": "9a0d8804"
+  },
+  "c1-14-verb-or-noun-balance/support/9/explanation": {
+    "text": "Les titres préfèrent un style nominal bref.",
+    "source": "3472b7dd"
+  },
+  "c1-14-verb-or-noun-balance/support/9/prompt": {
+    "text": "Quel titre convient à un journal ?",
+    "source": "cedf6413"
+  },
+  "c1-14-verb-or-noun-balance/title": {
+    "text": "Du style nominal au style verbal",
+    "source": "d50643da"
+  },
+  "word/barrierefrei/exampleTranslation": {
+    "text": "La gare est-elle accessible à tous ?",
+    "source": "5c40b32d"
+  },
+  "word/barrierefrei/meaning": {
+    "text": "accessible (sans obstacles)",
+    "source": "4b576931"
+  },
+  "word/das Amtsdeutsch/exampleTranslation": {
+    "text": "Presque personne ne comprend ce jargon administratif.",
+    "source": "1d7c03cc"
+  },
+  "word/das Amtsdeutsch/meaning": {
+    "text": "le jargon administratif",
+    "source": "b21a56b5"
+  },
+  "word/der Umstand/exampleTranslation": {
+    "text": "Nous ne connaissions pas cette circonstance.",
+    "source": "c1d61c1f"
+  },
+  "word/der Umstand/meaning": {
+    "text": "la circonstance, le fait",
+    "source": "4997f900"
+  },
+  "word/die Barrierefreiheit/exampleTranslation": {
+    "text": "L’accessibilité aide aussi les parents avec une poussette.",
+    "source": "ab16414b"
+  },
+  "word/die Barrierefreiheit/meaning": {
+    "text": "l’accessibilité",
+    "source": "dd5220d0"
+  },
+  "word/die Formulierung/exampleTranslation": {
+    "text": "Cette formulation n’est pas claire.",
+    "source": "71c21e28"
+  },
+  "word/die Formulierung/meaning": {
+    "text": "la formulation",
+    "source": "e10a4e69"
+  },
+  "word/die Inklusion/exampleTranslation": {
+    "text": "L’inclusion commence dès la maternelle.",
+    "source": "89146abd"
+  },
+  "word/die Inklusion/meaning": {
+    "text": "l’inclusion",
+    "source": "0d997aeb"
+  },
+  "word/die Leichte Sprache/exampleTranslation": {
+    "text": "La langue facile aide beaucoup de gens au quotidien.",
+    "source": "c98c24ee"
+  },
+  "word/die Leichte Sprache/meaning": {
+    "text": "la langue facile (à lire et à comprendre)",
+    "source": "86497915"
+  },
+  "word/die Satzlänge/exampleTranslation": {
+    "text": "La longueur idéale d’une phrase est de douze mots.",
+    "source": "e34d4e4d"
+  },
+  "word/die Satzlänge/meaning": {
+    "text": "la longueur de la phrase",
+    "source": "23e7a0cc"
+  },
+  "word/die Tatsache/exampleTranslation": {
+    "text": "C’est un fait que la Terre est ronde.",
+    "source": "f73403b5"
+  },
+  "word/die Tatsache/meaning": {
+    "text": "le fait",
+    "source": "7ea233b9"
+  },
+  "word/die Verständlichkeit/exampleTranslation": {
+    "text": "Des phrases courtes rendent le texte plus clair.",
+    "source": "76f11463"
+  },
+  "word/die Verständlichkeit/meaning": {
+    "text": "la clarté, l’intelligibilité",
+    "source": "29b2545d"
+  },
+  "word/formulieren/exampleTranslation": {
+    "text": "Pouvez-vous formuler la question autrement ?",
+    "source": "145fb048"
+  },
+  "word/formulieren/meaning": {
+    "text": "formuler",
+    "source": "2055531e"
+  },
+  "word/inklusiv/exampleTranslation": {
+    "text": "Notre école est inclusive.",
+    "source": "ae74aa22"
+  },
+  "word/inklusiv/meaning": {
+    "text": "inclusif",
+    "source": "abfcec44"
+  },
+  "word/veranlassen/exampleTranslation": {
+    "text": "Qu’est-ce qui a pu le pousser à cette décision ?",
+    "source": "6891d42c"
+  },
+  "word/veranlassen/meaning": {
+    "text": "amener à, pousser à",
+    "source": "ca591c85"
+  },
+  "word/verklausuliert/exampleTranslation": {
+    "text": "Le contrat est volontairement alambiqué.",
+    "source": "e8670f60"
+  },
+  "word/verklausuliert/meaning": {
+    "text": "alambiqué, embrouillé (par des clauses)",
+    "source": "a98be1bc"
+  },
+  "word/verständlich/exampleTranslation": {
+    "text": "Parlez fort et clairement, s’il vous plaît.",
+    "source": "d4c03d13"
+  },
+  "word/verständlich/meaning": {
+    "text": "compréhensible, clair",
+    "source": "07f5b38d"
+  }
+}

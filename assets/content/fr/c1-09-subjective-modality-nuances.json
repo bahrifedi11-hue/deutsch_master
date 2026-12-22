@@ -1,0 +1,430 @@
+{
+  "c1-09-subjective-modality-nuances/examples/0/translation": {
+    "text": "Le coupable présumé aurait eu un complice.",
+    "source": "8f2019a3"
+  },
+  "c1-09-subjective-modality-nuances/examples/1/translation": {
+    "text": "La témoin prétend avoir vu précisément la voiture.",
+    "source": "241b191c"
+  },
+  "c1-09-subjective-modality-nuances/examples/2/translation": {
+    "text": "Le voleur ne peut pas être entré par la fenêtre.",
+    "source": "c5c5f9bc"
+  },
+  "c1-09-subjective-modality-nuances/examples/3/translation": {
+    "text": "La situation semble se calmer.",
+    "source": "8bb9bb55"
+  },
+  "c1-09-subjective-modality-nuances/examples/4/translation": {
+    "text": "Sa patience n’était qu’apparente.",
+    "source": "6a9bda7d"
+  },
+  "c1-09-subjective-modality-nuances/exercises/0/explanation": {
+    "text": "Ce que les gens disent de lui : [[soll]].",
+    "source": "e9e22724"
+  },
+  "c1-09-subjective-modality-nuances/exercises/0/translation": {
+    "text": "On dit qu’il est riche. Il serait riche.",
+    "source": "fb8fd4ef"
+  },
+  "c1-09-subjective-modality-nuances/exercises/1/explanation": {
+    "text": "Ce qu’il affirme de lui-même : [[will]].",
+    "source": "8a9c62cf"
+  },
+  "c1-09-subjective-modality-nuances/exercises/1/translation": {
+    "text": "Il affirme qu’il est médecin. Il prétend être médecin.",
+    "source": "7938dff3"
+  },
+  "c1-09-subjective-modality-nuances/exercises/2/explanation": {
+    "text": "La seconde partie révèle que l’apparence est trompeuse : [[scheinbar]].",
+    "source": "7088fc85"
+  },
+  "c1-09-subjective-modality-nuances/exercises/2/prompt": {
+    "text": "Quel mot convient ? (la situation n’est pas ce qu’elle semble)",
+    "source": "ed414c52"
+  },
+  "c1-09-subjective-modality-nuances/exercises/3/explanation": {
+    "text": "[[drohen … zu]] + un infinitif à la fin pour un danger proche.",
+    "source": "9d2e0bde"
+  },
+  "c1-09-subjective-modality-nuances/exercises/3/translation": {
+    "text": "Le mur menace de tomber sur la rue.",
+    "source": "d31d151b"
+  },
+  "c1-09-subjective-modality-nuances/exercises/4/explanation": {
+    "text": "[[pflegen … zu]] = une habitude bien établie.",
+    "source": "9d8dc6e1"
+  },
+  "c1-09-subjective-modality-nuances/exercises/4/prompt": {
+    "text": "Complète avec le verbe [[pflegen]] : [[Sonntags ___ er lange zu schlafen.]]",
+    "source": "eface2a7"
+  },
+  "c1-09-subjective-modality-nuances/quiz/0/translation": {
+    "text": "La lumière est allumée, elle est forcément chez elle. J’en suis sûr.",
+    "source": "f86c25ce"
+  },
+  "c1-09-subjective-modality-nuances/quiz/1/answer": {
+    "text": "elle affirme ne l’avoir jamais rencontré",
+    "source": "8ef217e3"
+  },
+  "c1-09-subjective-modality-nuances/quiz/1/distractors/0": {
+    "text": "elle ne veut pas le rencontrer",
+    "source": "ec042891"
+  },
+  "c1-09-subjective-modality-nuances/quiz/1/distractors/1": {
+    "text": "les gens disent qu’elle ne l’a pas rencontré",
+    "source": "6df367f3"
+  },
+  "c1-09-subjective-modality-nuances/quiz/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-09-subjective-modality-nuances/quiz/2/translation": {
+    "text": "Apparemment, il pleut, car tout le monde a un parapluie.",
+    "source": "33cb37d2"
+  },
+  "c1-09-subjective-modality-nuances/quiz/3/translation": {
+    "text": "La dispute menace de dégénérer.",
+    "source": "7da39618"
+  },
+  "c1-09-subjective-modality-nuances/quiz/4/translation": {
+    "text": "Le coupable aurait été très jeune.",
+    "source": "ce4177c4"
+  },
+  "c1-09-subjective-modality-nuances/sections/0/body": {
+    "text": "Du plus fort au plus faible : [[muss]] (certain) → [[dürfte]] (probable) → [[könnte]] / [[mag]] (possible). Et la négation forte [[kann nicht]] :",
+    "source": "b145dd40"
+  },
+  "c1-09-subjective-modality-nuances/sections/0/phrases/0/translation": {
+    "text": "Ça doit être lui le coupable, toutes les traces mènent à lui.",
+    "source": "aff29463"
+  },
+  "c1-09-subjective-modality-nuances/sections/0/phrases/1/translation": {
+    "text": "Elle est probablement chez elle maintenant.",
+    "source": "1d760e4b"
+  },
+  "c1-09-subjective-modality-nuances/sections/0/phrases/2/translation": {
+    "text": "C’est peut-être vrai, mais ça ne nous aide pas.",
+    "source": "c785123b"
+  },
+  "c1-09-subjective-modality-nuances/sections/0/title": {
+    "text": "L’échelle de la certitude",
+    "source": "cf7a4a43"
+  },
+  "c1-09-subjective-modality-nuances/sections/1/body": {
+    "text": "[[will]] : la personne l’affirme elle-même. [[soll]] : on le dit. Pour le passé, l’infinitif passé [[… haben / sein]] :",
+    "source": "0724ad44"
+  },
+  "c1-09-subjective-modality-nuances/sections/1/phrases/0/translation": {
+    "text": "Il prétend n’avoir rien vu.",
+    "source": "9e7ec9eb"
+  },
+  "c1-09-subjective-modality-nuances/sections/1/phrases/1/translation": {
+    "text": "Il se serait enfui à l’étranger.",
+    "source": "bfad90c6"
+  },
+  "c1-09-subjective-modality-nuances/sections/1/title": {
+    "text": "Qui le dit ? will et soll",
+    "source": "bb606aca"
+  },
+  "c1-09-subjective-modality-nuances/sections/2/body": {
+    "text": "[[anscheinend]] : on en a l’impression, et c’est probablement vrai. [[scheinbar]] : on en a l’impression, mais la réalité est autre :",
+    "source": "357b0731"
+  },
+  "c1-09-subjective-modality-nuances/sections/2/phrases/0/translation": {
+    "text": "Il fait noir, apparemment il n’y a personne.",
+    "source": "7acbb7d0"
+  },
+  "c1-09-subjective-modality-nuances/sections/2/phrases/1/translation": {
+    "text": "Le Soleil ne tourne qu’en apparence autour de la Terre.",
+    "source": "fe1910f5"
+  },
+  "c1-09-subjective-modality-nuances/sections/2/title": {
+    "text": "anscheinend ou scheinbar ?",
+    "source": "7b9d735a"
+  },
+  "c1-09-subjective-modality-nuances/sections/3/body": {
+    "text": "[[scheinen … zu]] sembler · [[drohen … zu]] menacer de (une chose négative) · [[pflegen … zu]] avoir l’habitude de :",
+    "source": "cfa7f4a2"
+  },
+  "c1-09-subjective-modality-nuances/sections/3/phrases/0/translation": {
+    "text": "La maison menace de s’effondrer.",
+    "source": "03b3f024"
+  },
+  "c1-09-subjective-modality-nuances/sections/3/phrases/1/translation": {
+    "text": "Il a l’habitude de se lever tôt.",
+    "source": "c842d7e4"
+  },
+  "c1-09-subjective-modality-nuances/sections/3/title": {
+    "text": "Des verbes avec zu",
+    "source": "47b85bfb"
+  },
+  "c1-09-subjective-modality-nuances/support/0/explanation": {
+    "text": "Une forte probabilité : [[dürfte]], et au pluriel [[dürften]].",
+    "source": "449ea2bc"
+  },
+  "c1-09-subjective-modality-nuances/support/0/translation": {
+    "text": "Il est tard, les magasins sont sans doute déjà fermés. Presque sûr !",
+    "source": "889a64fa"
+  },
+  "c1-09-subjective-modality-nuances/support/1/explanation": {
+    "text": "L’ordre : [[muss]], puis [[dürfte]], puis [[könnte]].",
+    "source": "d382dfb4"
+  },
+  "c1-09-subjective-modality-nuances/support/1/prompt": {
+    "text": "Quelle phrase exprime la plus forte certitude ?",
+    "source": "ec3ae1f5"
+  },
+  "c1-09-subjective-modality-nuances/support/10/explanation": {
+    "text": "Une vieille habitude : [[pflegen … zu]].",
+    "source": "69c31843"
+  },
+  "c1-09-subjective-modality-nuances/support/10/translation": {
+    "text": "Elle a l’habitude de lire tous les soirs. Elle le fait depuis des années.",
+    "source": "ab16aab4"
+  },
+  "c1-09-subjective-modality-nuances/support/11/explanation": {
+    "text": "Une chose positive qu’on attend : [[scheinen]] ; [[drohen]], en revanche, exprime un danger.",
+    "source": "64c0c4b9"
+  },
+  "c1-09-subjective-modality-nuances/support/11/translation": {
+    "text": "Le temps semble s’améliorer.",
+    "source": "064e0e8d"
+  },
+  "c1-09-subjective-modality-nuances/support/12/explanation": {
+    "text": "[[scheinen]] + [[zu]] + l’infinitif à la fin.",
+    "source": "a183217c"
+  },
+  "c1-09-subjective-modality-nuances/support/12/translation": {
+    "text": "Le vieil arbre semble malade.",
+    "source": "3d6e93b1"
+  },
+  "c1-09-subjective-modality-nuances/support/13/explanation": {
+    "text": "Après [[drohen]], l’infinitif avec [[zu]].",
+    "source": "68f1f89a"
+  },
+  "c1-09-subjective-modality-nuances/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-09-subjective-modality-nuances/support/14/explanation": {
+    "text": "L’infinitif avec [[zu]] à la fin de la phrase.",
+    "source": "c42fd272"
+  },
+  "c1-09-subjective-modality-nuances/support/14/translation": {
+    "text": "Il avait l’habitude de boire du thé le soir.",
+    "source": "3594f450"
+  },
+  "c1-09-subjective-modality-nuances/support/2/explanation": {
+    "text": "Une impossibilité logique : [[kann nicht … haben]].",
+    "source": "2b2806dc"
+  },
+  "c1-09-subjective-modality-nuances/support/2/translation": {
+    "text": "Hier, il était à Rome. Il ne peut pas avoir commis le meurtre à Berlin.",
+    "source": "d9d1542a"
+  },
+  "c1-09-subjective-modality-nuances/support/3/answer": {
+    "text": "c’est possible",
+    "source": "3c3878b7"
+  },
+  "c1-09-subjective-modality-nuances/support/3/distractors/0": {
+    "text": "ça me plaît",
+    "source": "63bf8dc0"
+  },
+  "c1-09-subjective-modality-nuances/support/3/distractors/1": {
+    "text": "c’est certain",
+    "source": "46baaf6b"
+  },
+  "c1-09-subjective-modality-nuances/support/3/explanation": {
+    "text": "Ici, [[mögen]] exprime la possibilité, pas le goût.",
+    "source": "05b8e13e"
+  },
+  "c1-09-subjective-modality-nuances/support/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-09-subjective-modality-nuances/support/4/explanation": {
+    "text": "La nouvelle vient du journal, pas de lui : [[soll]].",
+    "source": "90d14775"
+  },
+  "c1-09-subjective-modality-nuances/support/4/translation": {
+    "text": "On lit dans le journal que la star se marie. Elle se marierait bientôt.",
+    "source": "5eed90e1"
+  },
+  "c1-09-subjective-modality-nuances/support/5/explanation": {
+    "text": "Ce qu’il affirme de lui-même : [[will]].",
+    "source": "04d4f1a9"
+  },
+  "c1-09-subjective-modality-nuances/support/5/prompt": {
+    "text": "Complète avec un verbe : [[Er sagt, er war im Kino. Er ___ im Kino gewesen sein.]]",
+    "source": "400c7bbd"
+  },
+  "c1-09-subjective-modality-nuances/support/6/explanation": {
+    "text": "L’infinitif passé à la fin : [[versteckt haben]].",
+    "source": "14818db2"
+  },
+  "c1-09-subjective-modality-nuances/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-09-subjective-modality-nuances/support/7/answer": {
+    "text": "elle semble plus grande, mais ne l’est pas",
+    "source": "7b46e1b3"
+  },
+  "c1-09-subjective-modality-nuances/support/7/distractors/0": {
+    "text": "elle est vraiment plus grande",
+    "source": "dc4d2b73"
+  },
+  "c1-09-subjective-modality-nuances/support/7/distractors/1": {
+    "text": "on ne sait pas",
+    "source": "230491b2"
+  },
+  "c1-09-subjective-modality-nuances/support/7/explanation": {
+    "text": "[[scheinbar]] = seulement en apparence.",
+    "source": "66fce8a4"
+  },
+  "c1-09-subjective-modality-nuances/support/7/prompt": {
+    "text": "Quelle est la différence ?",
+    "source": "33bfdff1"
+  },
+  "c1-09-subjective-modality-nuances/support/8/explanation": {
+    "text": "Une supposition raisonnable d’après ce qu’on voit : [[anscheinend]].",
+    "source": "f7373c81"
+  },
+  "c1-09-subjective-modality-nuances/support/8/translation": {
+    "text": "Il ne vient pas. Apparemment, il a raté le train.",
+    "source": "e4f9ae21"
+  },
+  "c1-09-subjective-modality-nuances/support/9/explanation": {
+    "text": "La réalité n’est pas l’apparence : [[scheinbar]].",
+    "source": "3777c423"
+  },
+  "c1-09-subjective-modality-nuances/support/9/prompt": {
+    "text": "Complète avec un mot qui veut dire « seulement en apparence » : [[Der Riese im Film ist nur ___ groß.]]",
+    "source": "6dd0fcfa"
+  },
+  "c1-09-subjective-modality-nuances/title": {
+    "text": "Les degrés de certitude : will, soll, mag et dürfte",
+    "source": "0a0d1260"
+  },
+  "word/anscheinend/exampleTranslation": {
+    "text": "Apparemment, personne n’a lu la lettre.",
+    "source": "0e3da249"
+  },
+  "word/anscheinend/meaning": {
+    "text": "apparemment (et c’est sans doute vrai)",
+    "source": "dde09fdc"
+  },
+  "word/das Delikt/exampleTranslation": {
+    "text": "Il doit payer 500 euros pour ce délit.",
+    "source": "df6eeb4e"
+  },
+  "word/das Delikt/meaning": {
+    "text": "le délit, l’infraction",
+    "source": "edf8200e"
+  },
+  "word/das Indiz/exampleTranslation": {
+    "text": "Un seul indice ne suffit pas au tribunal.",
+    "source": "f3f03582"
+  },
+  "word/das Indiz/meaning": {
+    "text": "l’indice (preuve indirecte)",
+    "source": "2a7a34f5"
+  },
+  "word/der Komplize/exampleTranslation": {
+    "text": "Son complice attendait dehors dans la voiture.",
+    "source": "8af7f613"
+  },
+  "word/der Komplize/meaning": {
+    "text": "le complice",
+    "source": "f05a2607"
+  },
+  "word/der Straftäter/exampleTranslation": {
+    "text": "Le délinquant est en prison depuis mai.",
+    "source": "6231affa"
+  },
+  "word/der Straftäter/meaning": {
+    "text": "le délinquant, l’auteur d’un délit",
+    "source": "5573fb8b"
+  },
+  "word/die Fahndung/exampleTranslation": {
+    "text": "Les recherches ont duré deux semaines.",
+    "source": "ea428140"
+  },
+  "word/die Fahndung/meaning": {
+    "text": "les recherches (d’un suspect), l’avis de recherche",
+    "source": "7856f008"
+  },
+  "word/die Festnahme/exampleTranslation": {
+    "text": "L’arrestation s’est déroulée sans problème.",
+    "source": "d87a00e8"
+  },
+  "word/die Festnahme/meaning": {
+    "text": "l’arrestation",
+    "source": "5e1541f6"
+  },
+  "word/die Kriminalität/exampleTranslation": {
+    "text": "La criminalité a baissé dans la ville.",
+    "source": "af9bb857"
+  },
+  "word/die Kriminalität/meaning": {
+    "text": "la criminalité",
+    "source": "a0b96d8a"
+  },
+  "word/die Mutmaßung/exampleTranslation": {
+    "text": "Pour l’instant, ce n’est qu’une supposition.",
+    "source": "5ed98a46"
+  },
+  "word/die Mutmaßung/meaning": {
+    "text": "la supposition, la conjecture",
+    "source": "03e0422f"
+  },
+  "word/die Straftat/exampleTranslation": {
+    "text": "L’escroquerie est une infraction pénale.",
+    "source": "8cf9c6e6"
+  },
+  "word/die Straftat/meaning": {
+    "text": "l’acte criminel, l’infraction pénale",
+    "source": "2f4036c4"
+  },
+  "word/fahnden/exampleTranslation": {
+    "text": "Les policiers recherchent une voiture rouge.",
+    "source": "e6cbae03"
+  },
+  "word/fahnden/meaning": {
+    "text": "rechercher (un criminel)",
+    "source": "89c692f3"
+  },
+  "word/kriminell/exampleTranslation": {
+    "text": "Cette affaire était criminelle dès le début.",
+    "source": "b2e4d1e0"
+  },
+  "word/kriminell/meaning": {
+    "text": "criminel",
+    "source": "b8dcf711"
+  },
+  "word/mutmaßen/exampleTranslation": {
+    "text": "On ne peut que faire des suppositions sur les raisons.",
+    "source": "98dc661b"
+  },
+  "word/mutmaßen/meaning": {
+    "text": "supposer, conjecturer",
+    "source": "657c07f7"
+  },
+  "word/mutmaßlich/exampleTranslation": {
+    "text": "La lettre est probablement un faux.",
+    "source": "0b268a6f"
+  },
+  "word/mutmaßlich/meaning": {
+    "text": "présumé, probablement",
+    "source": "c5c43189"
+  },
+  "word/scheinbar/exampleTranslation": {
+    "text": "Le problème n’était résolu qu’en apparence.",
+    "source": "2fb30111"
+  },
+  "word/scheinbar/meaning": {
+    "text": "en apparence seulement",
+    "source": "1b1ae497"
+  }
+}

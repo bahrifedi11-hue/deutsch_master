@@ -1,0 +1,438 @@
+{
+  "c1-44-film-theatre-review/examples/0/translation": {
+    "text": "La réalisatrice renonce à la musique.",
+    "source": "32aa39f0"
+  },
+  "c1-44-film-theatre-review/examples/1/translation": {
+    "text": "L’actrice principale est particulièrement convaincante.",
+    "source": "cd515ad8"
+  },
+  "c1-44-film-theatre-review/examples/2/translation": {
+    "text": "On ne dévoilera pas la fin ici.",
+    "source": "d14a67e2"
+  },
+  "c1-44-film-theatre-review/examples/3/translation": {
+    "text": "Le décor se compose d’une seule table.",
+    "source": "89fd355e"
+  },
+  "c1-44-film-theatre-review/examples/4/translation": {
+    "text": "Malgré de petites faiblesses, la pièce vaut le détour.",
+    "source": "038bd5ce"
+  },
+  "c1-44-film-theatre-review/exercises/0/explanation": {
+    "text": "Le modèle : [[so … auch …, so …]]",
+    "source": "d6ba73b9"
+  },
+  "c1-44-film-theatre-review/exercises/0/translation": {
+    "text": "Autant le livre est captivant, autant le film est faible.",
+    "source": "2d316136"
+  },
+  "c1-44-film-theatre-review/exercises/1/explanation": {
+    "text": "Le modèle : [[zwar …, doch …]]",
+    "source": "41facf16"
+  },
+  "c1-44-film-theatre-review/exercises/1/translation": {
+    "text": "La pièce est certes courte, mais elle reste en tête.",
+    "source": "d55bc0f8"
+  },
+  "c1-44-film-theatre-review/exercises/2/answer": {
+    "text": "la fin surprise",
+    "source": "16a44df5"
+  },
+  "c1-44-film-theatre-review/exercises/2/distractors/0": {
+    "text": "le nom de la réalisatrice",
+    "source": "88862d89"
+  },
+  "c1-44-film-theatre-review/exercises/2/distractors/1": {
+    "text": "un avis argumenté",
+    "source": "d7430e7b"
+  },
+  "c1-44-film-theatre-review/exercises/2/explanation": {
+    "text": "On ne gâche pas la surprise du lecteur.",
+    "source": "9d565664"
+  },
+  "c1-44-film-theatre-review/exercises/2/prompt": {
+    "text": "Que n’écrit-on pas dans une critique ?",
+    "source": "0909b5a3"
+  },
+  "c1-44-film-theatre-review/exercises/3/explanation": {
+    "text": "Ici, [[überzeugen]] est sans objet : être convaincant.",
+    "source": "61008753"
+  },
+  "c1-44-film-theatre-review/exercises/3/translation": {
+    "text": "Les acteurs sont convaincants jusqu’à la dernière minute.",
+    "source": "3013cedf"
+  },
+  "c1-44-film-theatre-review/exercises/4/explanation": {
+    "text": "[[packend]] = qui tient le spectateur en haleine.",
+    "source": "d01dc33a"
+  },
+  "c1-44-film-theatre-review/exercises/4/prompt": {
+    "text": "Quel adjectif veut dire « captivant » ?",
+    "source": "7fdf4e29"
+  },
+  "c1-44-film-theatre-review/quiz/0/translation": {
+    "text": "Autant les acteurs sont bons, autant l’histoire est faible.",
+    "source": "6af436c6"
+  },
+  "c1-44-film-theatre-review/quiz/1/answer": {
+    "text": "par des informations sur l’œuvre",
+    "source": "4fb4204d"
+  },
+  "c1-44-film-theatre-review/quiz/1/distractors/0": {
+    "text": "par le jugement final",
+    "source": "636e4acb"
+  },
+  "c1-44-film-theatre-review/quiz/1/distractors/1": {
+    "text": "par la fin de l’histoire",
+    "source": "f74d283b"
+  },
+  "c1-44-film-theatre-review/quiz/1/prompt": {
+    "text": "Par quoi commence en général une critique ?",
+    "source": "6b924de7"
+  },
+  "c1-44-film-theatre-review/quiz/2/translation": {
+    "text": "Trois heures, et il ne se passe presque rien : le film traîne en longueur.",
+    "source": "f655b760"
+  },
+  "c1-44-film-theatre-review/quiz/3/prompt": {
+    "text": "Quel jugement est argumenté ?",
+    "source": "7b3edfe0"
+  },
+  "c1-44-film-theatre-review/quiz/4/translation": {
+    "text": "La fin est certes triste, mais elle convainc.",
+    "source": "b445ae6f"
+  },
+  "c1-44-film-theatre-review/sections/0/body": {
+    "text": "Des informations (titre, réalisateur, année) ← un court résumé sans révéler la fin ← une analyse ← un jugement argumenté :",
+    "source": "4d579a5b"
+  },
+  "c1-44-film-theatre-review/sections/0/phrases/0/translation": {
+    "text": "Le film « Vent du nord » raconte l’histoire d’une institutrice sur une île.",
+    "source": "cb83277e"
+  },
+  "c1-44-film-theatre-review/sections/0/title": {
+    "text": "La structure",
+    "source": "01b24214"
+  },
+  "c1-44-film-theatre-review/sections/1/body": {
+    "text": "On ne se contente pas de [[gut]] et [[schlecht]] : [[packend]] captivant · [[langatmig]] qui traîne en longueur · [[vielschichtig]] à plusieurs niveaux · [[vorhersehbar]] prévisible :",
+    "source": "c3016fe1"
+  },
+  "c1-44-film-theatre-review/sections/1/phrases/0/translation": {
+    "text": "Les premières scènes sont captivantes, le milieu traîne en longueur.",
+    "source": "e9f17834"
+  },
+  "c1-44-film-theatre-review/sections/1/title": {
+    "text": "Des adjectifs précis",
+    "source": "f4131dc0"
+  },
+  "c1-44-film-theatre-review/sections/2/body": {
+    "text": "[[zwar …, doch …]] · [[so … auch …, so …]] = aussi … que …, … :",
+    "source": "900ed083"
+  },
+  "c1-44-film-theatre-review/sections/2/phrases/0/translation": {
+    "text": "Autant les images sont belles, autant l’intrigue reste vide.",
+    "source": "1ca2e1a5"
+  },
+  "c1-44-film-theatre-review/sections/2/phrases/1/translation": {
+    "text": "Le film est certes long, mais il n’ennuie jamais.",
+    "source": "5ba004a1"
+  },
+  "c1-44-film-theatre-review/sections/2/title": {
+    "text": "Des éloges avec une réserve",
+    "source": "124b225f"
+  },
+  "c1-44-film-theatre-review/sections/3/body": {
+    "text": "On donne la raison et on dit à qui l’œuvre convient :",
+    "source": "b60089eb"
+  },
+  "c1-44-film-theatre-review/sections/3/phrases/0/translation": {
+    "text": "Ceux qui aiment les films calmes adoreront celui-ci.",
+    "source": "c3236c42"
+  },
+  "c1-44-film-theatre-review/sections/3/title": {
+    "text": "Le jugement argumenté",
+    "source": "2b3e9bc7"
+  },
+  "c1-44-film-theatre-review/support/0/explanation": {
+    "text": "[[zwar …, doch …]] : on reconnaît, puis on oppose.",
+    "source": "92275003"
+  },
+  "c1-44-film-theatre-review/support/0/translation": {
+    "text": "On connaît certes l’histoire, mais elle touche encore.",
+    "source": "f959bc9e"
+  },
+  "c1-44-film-theatre-review/support/1/explanation": {
+    "text": "Le même sens : [[so … auch …, so …]].",
+    "source": "b8b36244"
+  },
+  "c1-44-film-theatre-review/support/1/prompt": {
+    "text": "Complète avec un seul mot : [[So alt der Film auch ist, ___ modern wirkt er.]]",
+    "source": "325c7281"
+  },
+  "c1-44-film-theatre-review/support/10/answer": {
+    "text": "la cause",
+    "source": "fca35234"
+  },
+  "c1-44-film-theatre-review/support/10/distractors/0": {
+    "text": "le verbe",
+    "source": "aa748201"
+  },
+  "c1-44-film-theatre-review/support/10/distractors/1": {
+    "text": "le titre",
+    "source": "faf939d2"
+  },
+  "c1-44-film-theatre-review/support/10/explanation": {
+    "text": "Tout jugement a besoin d’une justification.",
+    "source": "7ace3aac"
+  },
+  "c1-44-film-theatre-review/support/10/prompt": {
+    "text": "Que manque-t-il à ce jugement ?",
+    "source": "7df06afc"
+  },
+  "c1-44-film-theatre-review/support/11/explanation": {
+    "text": "On justifie le jugement avec [[weil]].",
+    "source": "230d0f5e"
+  },
+  "c1-44-film-theatre-review/support/11/translation": {
+    "text": "Le film vaut le détour, car il raconte avec légèreté un sujet difficile.",
+    "source": "14943fa6"
+  },
+  "c1-44-film-theatre-review/support/12/explanation": {
+    "text": "On dit à qui le film ne convient pas.",
+    "source": "7c9b8c7b"
+  },
+  "c1-44-film-theatre-review/support/12/translation": {
+    "text": "Ceux qui attendent de l’action seront déçus.",
+    "source": "accbcd51"
+  },
+  "c1-44-film-theatre-review/support/13/explanation": {
+    "text": "Le même sens : [[sich eignen für]] + Akkusativ.",
+    "source": "2da025dd"
+  },
+  "c1-44-film-theatre-review/support/13/translation": {
+    "text": "La pièce convient aussi aux adolescents.",
+    "source": "2607ebac"
+  },
+  "c1-44-film-theatre-review/support/14/explanation": {
+    "text": "[[doch]] introduit la réserve.",
+    "source": "d8d96cdc"
+  },
+  "c1-44-film-theatre-review/support/14/prompt": {
+    "text": "Quelle phrase contient un éloge et une réserve ?",
+    "source": "71f36c27"
+  },
+  "c1-44-film-theatre-review/support/2/explanation": {
+    "text": "Une réserve : la dépense n’a servi à rien.",
+    "source": "8affdc57"
+  },
+  "c1-44-film-theatre-review/support/2/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-44-film-theatre-review/support/3/answer": {
+    "text": "informations, résumé, analyse, jugement",
+    "source": "91789e50"
+  },
+  "c1-44-film-theatre-review/support/3/distractors/0": {
+    "text": "jugement, fin, informations, résumé",
+    "source": "b9af41d2"
+  },
+  "c1-44-film-theatre-review/support/3/distractors/1": {
+    "text": "analyse, informations, fin, jugement",
+    "source": "a278d396"
+  },
+  "c1-44-film-theatre-review/support/3/explanation": {
+    "text": "De l’information à l’avis.",
+    "source": "d15c141d"
+  },
+  "c1-44-film-theatre-review/support/3/prompt": {
+    "text": "Mets les parties de la critique dans l’ordre :",
+    "source": "84566ae2"
+  },
+  "c1-44-film-theatre-review/support/4/answer": {
+    "text": "quelques phrases sans révéler la fin",
+    "source": "c685bed9"
+  },
+  "c1-44-film-theatre-review/support/4/distractors/0": {
+    "text": "toutes les scènes en détail",
+    "source": "07f3a29f"
+  },
+  "c1-44-film-theatre-review/support/4/distractors/1": {
+    "text": "un seul mot",
+    "source": "f3fab1ba"
+  },
+  "c1-44-film-theatre-review/support/4/explanation": {
+    "text": "Le résumé présente seulement l’histoire.",
+    "source": "691888b3"
+  },
+  "c1-44-film-theatre-review/support/4/prompt": {
+    "text": "Quelle est la bonne longueur du résumé ?",
+    "source": "39daab67"
+  },
+  "c1-44-film-theatre-review/support/5/explanation": {
+    "text": "On ne gâche pas la surprise.",
+    "source": "e16b8a55"
+  },
+  "c1-44-film-theatre-review/support/5/translation": {
+    "text": "Bien sûr, on ne dévoile pas la fin ici.",
+    "source": "e1553c7b"
+  },
+  "c1-44-film-theatre-review/support/6/explanation": {
+    "text": "[[vorhersehen]] = prévoir.",
+    "source": "13d97e78"
+  },
+  "c1-44-film-theatre-review/support/6/prompt": {
+    "text": "Quel adjectif veut dire « je savais ce qui allait arriver » ?",
+    "source": "aa80c2c5"
+  },
+  "c1-44-film-theatre-review/support/7/explanation": {
+    "text": "[[viel + Schicht]] : plusieurs couches.",
+    "source": "e3204445"
+  },
+  "c1-44-film-theatre-review/support/7/translation": {
+    "text": "Le personnage a beaucoup de facettes et de secrets. Il est complexe.",
+    "source": "2127c27b"
+  },
+  "c1-44-film-theatre-review/support/8/explanation": {
+    "text": "[[packend]] = captivant.",
+    "source": "b4bba79e"
+  },
+  "c1-44-film-theatre-review/support/8/prompt": {
+    "text": "Quel adjectif est un éloge ?",
+    "source": "5617ee46"
+  },
+  "c1-44-film-theatre-review/support/9/explanation": {
+    "text": "Un adjectif précis qui dit pourquoi cela nous a plu.",
+    "source": "1c20c456"
+  },
+  "c1-44-film-theatre-review/support/9/prompt": {
+    "text": "Quel mot est plus précis que [[gut]] pour un bon jeu d’acteur ?",
+    "source": "87672b36"
+  },
+  "c1-44-film-theatre-review/title": {
+    "text": "La critique d’un film ou d’une pièce",
+    "source": "c9b9b9d5"
+  },
+  "word/das Bühnenbild/exampleTranslation": {
+    "text": "Le décor montre une cuisine vide.",
+    "source": "2ea39ca0"
+  },
+  "word/das Bühnenbild/meaning": {
+    "text": "le décor (de théâtre)",
+    "source": "9940e398"
+  },
+  "word/das Drehbuch/exampleTranslation": {
+    "text": "Elle a écrit le scénario en deux semaines.",
+    "source": "0f839817"
+  },
+  "word/das Drehbuch/meaning": {
+    "text": "le scénario (de film)",
+    "source": "f8d9e04c"
+  },
+  "word/der Kritiker/exampleTranslation": {
+    "text": "Le critique s’est endormi au théâtre.",
+    "source": "45eca103"
+  },
+  "word/der Kritiker/meaning": {
+    "text": "le critique",
+    "source": "78764bbd"
+  },
+  "word/der Regisseur/exampleTranslation": {
+    "text": "Le réalisateur aime travailler avec des amateurs.",
+    "source": "db8e6a97"
+  },
+  "word/der Regisseur/meaning": {
+    "text": "le réalisateur, le metteur en scène",
+    "source": "a6df044e"
+  },
+  "word/die Besetzung/exampleTranslation": {
+    "text": "La distribution est excellente.",
+    "source": "00988d8a"
+  },
+  "word/die Besetzung/meaning": {
+    "text": "la distribution (des rôles)",
+    "source": "e92bdb6a"
+  },
+  "word/die Inszenierung/exampleTranslation": {
+    "text": "La mise en scène dure quatre heures.",
+    "source": "d20ae0b1"
+  },
+  "word/die Inszenierung/meaning": {
+    "text": "la mise en scène",
+    "source": "f28bd10d"
+  },
+  "word/die Kritikerin/exampleTranslation": {
+    "text": "La critique loue surtout la musique.",
+    "source": "c45854fa"
+  },
+  "word/die Kritikerin/meaning": {
+    "text": "la critique (femme)",
+    "source": "b43c0462"
+  },
+  "word/die Regisseurin/exampleTranslation": {
+    "text": "La réalisatrice a remporté trois prix.",
+    "source": "f38c5f5c"
+  },
+  "word/die Regisseurin/meaning": {
+    "text": "la réalisatrice, la metteuse en scène",
+    "source": "6fd502d1"
+  },
+  "word/die Rezension/exampleTranslation": {
+    "text": "Le compte rendu paraît demain dans le journal.",
+    "source": "051284af"
+  },
+  "word/die Rezension/meaning": {
+    "text": "le compte rendu, la critique (écrite)",
+    "source": "6000e93b"
+  },
+  "word/die Verfilmung/exampleTranslation": {
+    "text": "L’adaptation est meilleure que le livre.",
+    "source": "7b8bec9e"
+  },
+  "word/die Verfilmung/meaning": {
+    "text": "l’adaptation au cinéma",
+    "source": "b96d8bc1"
+  },
+  "word/inszenieren/exampleTranslation": {
+    "text": "Il aimerait mettre en scène un opéra un jour.",
+    "source": "b9bb6190"
+  },
+  "word/inszenieren/meaning": {
+    "text": "mettre en scène",
+    "source": "4ac8b2a3"
+  },
+  "word/langatmig/exampleTranslation": {
+    "text": "La deuxième partie était trop longue pour moi.",
+    "source": "03ec8bc8"
+  },
+  "word/langatmig/meaning": {
+    "text": "qui traîne en longueur",
+    "source": "3ec85316"
+  },
+  "word/packend/exampleTranslation": {
+    "text": "Le livre est captivant jusqu’à la dernière page.",
+    "source": "52561307"
+  },
+  "word/packend/meaning": {
+    "text": "captivant",
+    "source": "1eb02c3e"
+  },
+  "word/rezensieren/exampleTranslation": {
+    "text": "Elle doit faire la critique du roman pour nous.",
+    "source": "fe8b363b"
+  },
+  "word/rezensieren/meaning": {
+    "text": "faire la critique de, écrire un compte rendu",
+    "source": "48fb197a"
+  },
+  "word/verfilmen/exampleTranslation": {
+    "text": "On veut faire un film de sa vie.",
+    "source": "cbaee04f"
+  },
+  "word/verfilmen/meaning": {
+    "text": "adapter au cinéma",
+    "source": "105e05d5"
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "c1-27-ellipsis/examples/0/translation": {
+    "text": "Mon père est cuisinier, ma mère médecin.",
+    "source": "c5de15e1"
+  },
+  "c1-27-ellipsis/examples/1/translation": {
+    "text": "Les marchands de fruits et légumes vendent plus longtemps aujourd’hui.",
+    "source": "a515808d"
+  },
+  "c1-27-ellipsis/examples/2/translation": {
+    "text": "Un train déraille : aucun blessé",
+    "source": "e3a6010d"
+  },
+  "c1-27-ellipsis/examples/3/translation": {
+    "text": "Tu viens ? – Oui, volontiers, mais seulement à huit heures.",
+    "source": "3c9330ab"
+  },
+  "c1-27-ellipsis/examples/4/translation": {
+    "text": "Je l’aide et je la soutiens.",
+    "source": "dfdcc846"
+  },
+  "c1-27-ellipsis/exercises/0/explanation": {
+    "text": "La partie commune [[-fahrt]] figure dans le second mot : [[Hinfahrt und Rückfahrt]].",
+    "source": "a54fc8be"
+  },
+  "c1-27-ellipsis/exercises/0/translation": {
+    "text": "L’aller et le retour coûtent ensemble 40 euros.",
+    "source": "4c647513"
+  },
+  "c1-27-ellipsis/exercises/1/explanation": {
+    "text": "Le titre est sans article et au présent.",
+    "source": "3714da91"
+  },
+  "c1-27-ellipsis/exercises/1/prompt": {
+    "text": "Quel est le titre de presse correct ?",
+    "source": "b6d7f5d7"
+  },
+  "c1-27-ellipsis/exercises/2/explanation": {
+    "text": "[[sehen]] avec l’Akkusativ et [[helfen]] avec le Dativ : on ne supprime pas le pronom.",
+    "source": "f7c1bdc2"
+  },
+  "c1-27-ellipsis/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-27-ellipsis/exercises/3/explanation": {
+    "text": "Le verbe [[spielt]] est commun et n’est dit qu’une fois.",
+    "source": "8dd9dd5b"
+  },
+  "c1-27-ellipsis/exercises/3/translation": {
+    "text": "Il joue de la guitare et elle du piano.",
+    "source": "341c35fd"
+  },
+  "c1-27-ellipsis/exercises/4/explanation": {
+    "text": "Le trait d’union remplace [[-reifen]].",
+    "source": "30cf19d4"
+  },
+  "c1-27-ellipsis/exercises/4/prompt": {
+    "text": "Écris le mot en entier : [[Sommer- und Winterreifen = ___ und Winterreifen]]",
+    "source": "8c72cddf"
+  },
+  "c1-27-ellipsis/quiz/0/translation": {
+    "text": "Mon frère habite à Kiel, ma sœur à Ulm.",
+    "source": "6fe625b8"
+  },
+  "c1-27-ellipsis/quiz/1/prompt": {
+    "text": "Quelle abréviation est correcte ?",
+    "source": "55bbcf43"
+  },
+  "c1-27-ellipsis/quiz/2/prompt": {
+    "text": "Quel est le titre de presse correct ?",
+    "source": "b6d7f5d7"
+  },
+  "c1-27-ellipsis/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "c1-27-ellipsis/quiz/4/translation": {
+    "text": "Tim apporte du pain et Lea du fromage.",
+    "source": "317a224a"
+  },
+  "c1-27-ellipsis/sections/0/body": {
+    "text": "Le verbe ou le sujet commun n’est dit qu’une seule fois :",
+    "source": "15449d0a"
+  },
+  "c1-27-ellipsis/sections/0/phrases/0/translation": {
+    "text": "Il boit du thé et elle du café.",
+    "source": "47a4af2e"
+  },
+  "c1-27-ellipsis/sections/0/phrases/1/translation": {
+    "text": "Elle est venue, a regardé autour d’elle et est repartie.",
+    "source": "5bf61415"
+  },
+  "c1-27-ellipsis/sections/0/title": {
+    "text": "On supprime ce qui se répète",
+    "source": "b4171e82"
+  },
+  "c1-27-ellipsis/sections/1/body": {
+    "text": "Le trait d’union remplace la partie commune du mot :",
+    "source": "9991305c"
+  },
+  "c1-27-ellipsis/sections/1/phrases/0/translation": {
+    "text": "Nous devons charger et décharger les caisses.",
+    "source": "765ac3c6"
+  },
+  "c1-27-ellipsis/sections/1/phrases/1/translation": {
+    "text": "L’entrée principale et l’entrée secondaire sont fermées.",
+    "source": "bc9a4f4b"
+  },
+  "c1-27-ellipsis/sections/1/title": {
+    "text": "Une partie d’un mot",
+    "source": "4cf14fb3"
+  },
+  "c1-27-ellipsis/sections/2/body": {
+    "text": "Sans article ni auxiliaire, souvent au présent ou au Partizip II :",
+    "source": "2ddf3399"
+  },
+  "c1-27-ellipsis/sections/2/phrases/0/translation": {
+    "text": "Démission du ministre",
+    "source": "e127309e"
+  },
+  "c1-27-ellipsis/sections/2/phrases/1/translation": {
+    "text": "Un voleur vole une voiture de police",
+    "source": "403b2f43"
+  },
+  "c1-27-ellipsis/sections/2/title": {
+    "text": "Les titres de presse",
+    "source": "aa5c3369"
+  },
+  "c1-27-ellipsis/sections/3/body": {
+    "text": "Si le cas ou le nombre est différent, on répète le mot :",
+    "source": "c15a605f"
+  },
+  "c1-27-ellipsis/sections/3/phrases/0/translation": {
+    "text": "Je le connais et je lui fais confiance. (Akkusativ, puis Dativ)",
+    "source": "61588b69"
+  },
+  "c1-27-ellipsis/sections/3/title": {
+    "text": "Ce qu’on ne supprime pas",
+    "source": "94f96670"
+  },
+  "c1-27-ellipsis/support/0/explanation": {
+    "text": "Le verbe est supprimé : [[lernt]] est commun.",
+    "source": "aa0d3753"
+  },
+  "c1-27-ellipsis/support/0/translation": {
+    "text": "Il apprend l’espagnol et son ami l’italien.",
+    "source": "8a2f32e5"
+  },
+  "c1-27-ellipsis/support/1/explanation": {
+    "text": "Le même verbe avec [[du]] : [[du nimmst]].",
+    "source": "2363c1dc"
+  },
+  "c1-27-ellipsis/support/1/prompt": {
+    "text": "Qu’est-ce qui a été supprimé ?",
+    "source": "e5d3d1dd"
+  },
+  "c1-27-ellipsis/support/10/answer": {
+    "text": "les deux cas sont différents",
+    "source": "f763cf13"
+  },
+  "c1-27-ellipsis/support/10/distractors/0": {
+    "text": "le sujet est différent",
+    "source": "5e0fb2e1"
+  },
+  "c1-27-ellipsis/support/10/distractors/1": {
+    "text": "le temps est différent",
+    "source": "1f542d1f"
+  },
+  "c1-27-ellipsis/support/10/explanation": {
+    "text": "[[begrüßen]] + Akkusativ, et [[gratulieren]] + Dativ.",
+    "source": "54847b81"
+  },
+  "c1-27-ellipsis/support/10/prompt": {
+    "text": "Pourquoi ne supprime-t-on pas le pronom ici ?",
+    "source": "158fb0d7"
+  },
+  "c1-27-ellipsis/support/11/explanation": {
+    "text": "[[suchen]] avec l’Akkusativ et [[helfen]] avec le Dativ : le cas est différent.",
+    "source": "f53eb95c"
+  },
+  "c1-27-ellipsis/support/11/prompt": {
+    "text": "Quelle ellipse est fausse ?",
+    "source": "f65a3b7f"
+  },
+  "c1-27-ellipsis/support/12/explanation": {
+    "text": "Le nombre est différent : on écrit de nouveau le verbe.",
+    "source": "c45d363f"
+  },
+  "c1-27-ellipsis/support/12/translation": {
+    "text": "Le cuisinier est nouveau, les serveurs sont anciens.",
+    "source": "6802aa16"
+  },
+  "c1-27-ellipsis/support/13/explanation": {
+    "text": "[[helfen]] avec le datif : [[ihm]].",
+    "source": "113bdab2"
+  },
+  "c1-27-ellipsis/support/13/prompt": {
+    "text": "Complète avec un pronom : [[Sie ruft ihren Opa an und hilft ___.]]",
+    "source": "47d2c159"
+  },
+  "c1-27-ellipsis/support/14/explanation": {
+    "text": "Ici, il y a deux verbes différents : on ne supprime rien.",
+    "source": "8c4da514"
+  },
+  "c1-27-ellipsis/support/14/translation": {
+    "text": "Il cuisine et elle met la table.",
+    "source": "d577358f"
+  },
+  "c1-27-ellipsis/support/2/explanation": {
+    "text": "Le sujet [[sie]] est commun, on ne le répète pas.",
+    "source": "6270527d"
+  },
+  "c1-27-ellipsis/support/2/translation": {
+    "text": "Elle s’est levée et a quitté la pièce.",
+    "source": "abdec6ee"
+  },
+  "c1-27-ellipsis/support/3/explanation": {
+    "text": "Le trait d’union remplace [[-steigen]].",
+    "source": "69d441c2"
+  },
+  "c1-27-ellipsis/support/3/prompt": {
+    "text": "Écris le mot en entier : [[ein- und aussteigen = ___ und aussteigen]]",
+    "source": "44972d64"
+  },
+  "c1-27-ellipsis/support/4/explanation": {
+    "text": "La partie commune [[-mittag]] reste dans le second mot.",
+    "source": "a704a82c"
+  },
+  "c1-27-ellipsis/support/4/prompt": {
+    "text": "Quelle abréviation est correcte ?",
+    "source": "55bbcf43"
+  },
+  "c1-27-ellipsis/support/5/explanation": {
+    "text": "La transformation : [[Kaffeetassen und Teetassen]] → [[Kaffee- und Teetassen]].",
+    "source": "cd706f44"
+  },
+  "c1-27-ellipsis/support/5/translation": {
+    "text": "Les tasses à café et à thé sont dans le placard.",
+    "source": "347e0550"
+  },
+  "c1-27-ellipsis/support/6/explanation": {
+    "text": "Sans article et au présent.",
+    "source": "e9fbab6a"
+  },
+  "c1-27-ellipsis/support/6/prompt": {
+    "text": "Transforme en titre de presse :",
+    "source": "1dc5946e"
+  },
+  "c1-27-ellipsis/support/7/explanation": {
+    "text": "On ajoute l’article et l’auxiliaire [[sein]].",
+    "source": "d4981d19"
+  },
+  "c1-27-ellipsis/support/7/prompt": {
+    "text": "Quelle est la phrase complète de ce titre ?",
+    "source": "76030ad9"
+  },
+  "c1-27-ellipsis/support/8/answer": {
+    "text": "pour gagner de la place et attirer l’attention",
+    "source": "9a9d08d2"
+  },
+  "c1-27-ellipsis/support/8/distractors/0": {
+    "text": "parce qu’ils sont faux",
+    "source": "259114b8"
+  },
+  "c1-27-ellipsis/support/8/distractors/1": {
+    "text": "parce que le nom n’a pas de genre",
+    "source": "82231aa8"
+  },
+  "c1-27-ellipsis/support/8/explanation": {
+    "text": "Un titre court se lit d’un coup d’œil.",
+    "source": "6bc3fc26"
+  },
+  "c1-27-ellipsis/support/8/prompt": {
+    "text": "Pourquoi supprime-t-on les articles dans les titres ?",
+    "source": "b97a6763"
+  },
+  "c1-27-ellipsis/support/9/explanation": {
+    "text": "[[danken]] avec le Dativ et [[lieben]] avec l’Akkusativ : on met les deux pronoms.",
+    "source": "ae1a1e0d"
+  },
+  "c1-27-ellipsis/support/9/translation": {
+    "text": "Je te remercie et je t’aime.",
+    "source": "4f0b05c6"
+  },
+  "c1-27-ellipsis/title": {
+    "text": "L’ellipse : supprimer et abréger",
+    "source": "8e2b87f5"
+  },
+  "word/anspielen/exampleTranslation": {
+    "text": "À quoi voulez-vous faire allusion ?",
+    "source": "97e8970c"
+  },
+  "word/anspielen/meaning": {
+    "text": "faire allusion (à)",
+    "source": "2bf65790"
+  },
+  "word/aufsehenerregend/exampleTranslation": {
+    "text": "Le procès a été retentissant.",
+    "source": "5e9ba5d6"
+  },
+  "word/aufsehenerregend/meaning": {
+    "text": "sensationnel, retentissant",
+    "source": "b3dace71"
+  },
+  "word/das Aufsehen/exampleTranslation": {
+    "text": "Sa démission a fait grand bruit.",
+    "source": "cadce4c8"
+  },
+  "word/das Aufsehen/meaning": {
+    "text": "la sensation, le grand bruit (autour de qqch)",
+    "source": "ce606447"
+  },
+  "word/das Schlagwort/exampleTranslation": {
+    "text": "« Liberté » était le mot d’ordre de la soirée.",
+    "source": "aacfe0db"
+  },
+  "word/das Schlagwort/meaning": {
+    "text": "le slogan, le mot d’ordre",
+    "source": "4b7efe36"
+  },
+  "word/das Wortspiel/exampleTranslation": {
+    "text": "On ne peut pas traduire ce jeu de mots.",
+    "source": "fae82bd3"
+  },
+  "word/das Wortspiel/meaning": {
+    "text": "le jeu de mots",
+    "source": "c33e968c"
+  },
+  "word/der Aufhänger/exampleTranslation": {
+    "text": "Une dispute dans le bus a servi d’accroche à l’article.",
+    "source": "7f4ff33b"
+  },
+  "word/der Aufhänger/meaning": {
+    "text": "l’accroche (d’un article)",
+    "source": "4d96fc93"
+  },
+  "word/der Blickfang/exampleTranslation": {
+    "text": "La porte rouge attire le regard.",
+    "source": "d5fc2fdb"
+  },
+  "word/der Blickfang/meaning": {
+    "text": "ce qui attire le regard",
+    "source": "d5a02b82"
+  },
+  "word/der Untertitel/exampleTranslation": {
+    "text": "Le sous-titre explique le sujet du livre.",
+    "source": "fb5c24a2"
+  },
+  "word/der Untertitel/meaning": {
+    "text": "le sous-titre",
+    "source": "e9042c88"
+  },
+  "word/der Werbetexter/exampleTranslation": {
+    "text": "Un rédacteur publicitaire cherche souvent un mot pendant des jours.",
+    "source": "244cc46e"
+  },
+  "word/der Werbetexter/meaning": {
+    "text": "le rédacteur publicitaire",
+    "source": "43340bee"
+  },
+  "word/die Anspielung/exampleTranslation": {
+    "text": "Le titre est une allusion à un conte.",
+    "source": "6e9eff6d"
+  },
+  "word/die Anspielung/meaning": {
+    "text": "l’allusion",
+    "source": "bc85b9b0"
+  },
+  "word/die Bildunterschrift/exampleTranslation": {
+    "text": "La légende indique le lieu.",
+    "source": "b6db2ce7"
+  },
+  "word/die Bildunterschrift/meaning": {
+    "text": "la légende (d’une image)",
+    "source": "6067b92b"
+  },
+  "word/die Überschrift/exampleTranslation": {
+    "text": "Le titre est trop long.",
+    "source": "df325d6d"
+  },
+  "word/die Überschrift/meaning": {
+    "text": "le titre (d’un texte)",
+    "source": "ac33e8c4"
+  },
+  "word/einprägsam/exampleTranslation": {
+    "text": "La mélodie est courte et facile à retenir.",
+    "source": "a63d4628"
+  },
+  "word/einprägsam/meaning": {
+    "text": "facile à retenir",
+    "source": "4acaf1c9"
+  },
+  "word/plakativ/exampleTranslation": {
+    "text": "L’affiche est très accrocheuse.",
+    "source": "1696b20b"
+  },
+  "word/plakativ/meaning": {
+    "text": "accrocheur, direct (publicité)",
+    "source": "edf126ca"
+  },
+  "word/reißerisch/exampleTranslation": {
+    "text": "Le titre a l’air racoleur.",
+    "source": "d4b5d2b3"
+  },
+  "word/reißerisch/meaning": {
+    "text": "racoleur, à sensation",
+    "source": "95c259f8"
+  }
+}

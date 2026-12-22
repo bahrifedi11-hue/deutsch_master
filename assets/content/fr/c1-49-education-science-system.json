@@ -1,0 +1,414 @@
+{
+  "c1-49-education-science-system/examples/0/translation": {
+    "text": "La présence au cours est obligatoire.",
+    "source": "8e9aa79a"
+  },
+  "c1-49-education-science-system/examples/1/translation": {
+    "text": "Cordialement, Samir Haddad",
+    "source": "22122eb5"
+  },
+  "c1-49-education-science-system/examples/2/translation": {
+    "text": "Je serais heureux d’obtenir un rendez-vous pendant vos heures de permanence.",
+    "source": "e0f5234d"
+  },
+  "c1-49-education-science-system/examples/3/translation": {
+    "text": "Le projet est financé par des fonds externes.",
+    "source": "543998a3"
+  },
+  "c1-49-education-science-system/examples/4/translation": {
+    "text": "Après son master, elle a commencé son doctorat.",
+    "source": "8ec4eafb"
+  },
+  "c1-49-education-science-system/exercises/0/explanation": {
+    "text": "Le même sens : [[sich bewerben um]] + Akkusativ.",
+    "source": "e0588f12"
+  },
+  "c1-49-education-science-system/exercises/0/translation": {
+    "text": "Il fait une demande de bourse.",
+    "source": "48be0f9b"
+  },
+  "c1-49-education-science-system/exercises/1/explanation": {
+    "text": "Le dernier élément est la base : [[die Vergabe]].",
+    "source": "09678c3e"
+  },
+  "c1-49-education-science-system/exercises/1/prompt": {
+    "text": "Quel est le sens de base du mot ?",
+    "source": "bf8927aa"
+  },
+  "c1-49-education-science-system/exercises/2/explanation": {
+    "text": "L’adresse officielle avec le titre.",
+    "source": "9209bceb"
+  },
+  "c1-49-education-science-system/exercises/2/prompt": {
+    "text": "Quel début convient à une lettre à un professeur ?",
+    "source": "0f5bd8b7"
+  },
+  "c1-49-education-science-system/exercises/3/explanation": {
+    "text": "[[jemanden um etwas bitten]] : l’Akkusativ, puis [[um]].",
+    "source": "d18d80a1"
+  },
+  "c1-49-education-science-system/exercises/3/translation": {
+    "text": "Je voudrais vous demander une lettre de recommandation.",
+    "source": "5996b19f"
+  },
+  "c1-49-education-science-system/exercises/4/explanation": {
+    "text": "Dans un CV, on emploie le style nominal.",
+    "source": "a558de36"
+  },
+  "c1-49-education-science-system/exercises/4/prompt": {
+    "text": "Complète avec le nom tiré de [[studieren]] : [[2018–2021: ___ der Physik]]",
+    "source": "5dd4639e"
+  },
+  "c1-49-education-science-system/quiz/0/translation": {
+    "text": "Le nouveau règlement des examens s’applique à partir d’octobre.",
+    "source": "3ec73e93"
+  },
+  "c1-49-education-science-system/quiz/1/prompt": {
+    "text": "Quelle formule finale convient à une lettre à une professeure ?",
+    "source": "5f5244e8"
+  },
+  "c1-49-education-science-system/quiz/2/prompt": {
+    "text": "Quelle ligne convient à un CV ?",
+    "source": "880ca784"
+  },
+  "c1-49-education-science-system/quiz/3/translation": {
+    "text": "L’étudiante a été admise à l’université.",
+    "source": "e4d8ca53"
+  },
+  "c1-49-education-science-system/quiz/4/translation": {
+    "text": "Je serais heureux d’obtenir un rendez-vous.",
+    "source": "9dec73a1"
+  },
+  "c1-49-education-science-system/sections/0/body": {
+    "text": "On commence par la fin : le dernier élément porte le sens de base et donne l’article :",
+    "source": "a51dc78d"
+  },
+  "c1-49-education-science-system/sections/0/phrases/0/translation": {
+    "text": "le droit d’accès à l’université",
+    "source": "82946cfd"
+  },
+  "c1-49-education-science-system/sections/0/phrases/1/translation": {
+    "text": "la procédure de sélection",
+    "source": "2f87b895"
+  },
+  "c1-49-education-science-system/sections/0/title": {
+    "text": "De longs mots composés",
+    "source": "fec6aabc"
+  },
+  "c1-49-education-science-system/sections/1/body": {
+    "text": "L’adresse avec le titre, puis qui je suis, puis la demande, puis la formule finale :",
+    "source": "4818e462"
+  },
+  "c1-49-education-science-system/sections/1/phrases/0/translation": {
+    "text": "Madame la Professeure Lang,",
+    "source": "7c60e06f"
+  },
+  "c1-49-education-science-system/sections/1/phrases/1/translation": {
+    "text": "je suis en quatrième semestre de biologie et je voudrais vous demander une lettre de recommandation.",
+    "source": "36a139e5"
+  },
+  "c1-49-education-science-system/sections/1/title": {
+    "text": "Une lettre à un professeur",
+    "source": "22829797"
+  },
+  "c1-49-education-science-system/sections/2/body": {
+    "text": "Dans un CV, sans verbes : un nom + une date :",
+    "source": "46bf6763"
+  },
+  "c1-49-education-science-system/sections/2/phrases/0/translation": {
+    "text": "2019–2022 : études de chimie à l’université de Lauental",
+    "source": "ad7ac6b1"
+  },
+  "c1-49-education-science-system/sections/2/title": {
+    "text": "Le parcours universitaire en style nominal",
+    "source": "0c550ed0"
+  },
+  "c1-49-education-science-system/sections/3/phrases/0/translation": {
+    "text": "Elle a fait une demande de bourse.",
+    "source": "198e1f6c"
+  },
+  "c1-49-education-science-system/sections/3/title": {
+    "text": "Des expressions utiles",
+    "source": "c89003a0"
+  },
+  "c1-49-education-science-system/support/0/explanation": {
+    "text": "Le dernier élément donne l’article : [[das Gespräch]].",
+    "source": "0265e386"
+  },
+  "c1-49-education-science-system/support/0/translation": {
+    "text": "L’entretien de sélection dure vingt minutes.",
+    "source": "3450c149"
+  },
+  "c1-49-education-science-system/support/1/answer": {
+    "text": "la fête de fin de semestre",
+    "source": "88151624"
+  },
+  "c1-49-education-science-system/support/1/distractors/0": {
+    "text": "l’examen de fin de semestre",
+    "source": "56d37cdb"
+  },
+  "c1-49-education-science-system/support/1/distractors/1": {
+    "text": "le début du semestre",
+    "source": "5d2d400b"
+  },
+  "c1-49-education-science-system/support/1/explanation": {
+    "text": "On lit à partir de la fin : [[Feier]], puis [[Abschluss]], puis [[Semester]].",
+    "source": "a8e1b2b4"
+  },
+  "c1-49-education-science-system/support/1/prompt": {
+    "text": "Que veut dire ce mot ?",
+    "source": "17531525"
+  },
+  "c1-49-education-science-system/support/10/explanation": {
+    "text": "Le Partizip II de [[sich bewerben]] : [[beworben]].",
+    "source": "a364f01e"
+  },
+  "c1-49-education-science-system/support/10/translation": {
+    "text": "Il a fait une demande de bourse.",
+    "source": "1dc0d982"
+  },
+  "c1-49-education-science-system/support/11/explanation": {
+    "text": "[[eine Prüfung ablegen]] = passer un examen (officiel).",
+    "source": "4b2b55d3"
+  },
+  "c1-49-education-science-system/support/11/translation": {
+    "text": "En juillet, elle doit passer trois examens.",
+    "source": "52a18ace"
+  },
+  "c1-49-education-science-system/support/12/explanation": {
+    "text": "Le même sens : [[sich bewerben um]] + Akkusativ.",
+    "source": "e0588f12"
+  },
+  "c1-49-education-science-system/support/12/prompt": {
+    "text": "Complète avec une préposition : [[Er bewirbt sich ___ einen Studienplatz.]]",
+    "source": "21dfd802"
+  },
+  "c1-49-education-science-system/support/13/explanation": {
+    "text": "Le Passiv avec [[von]] + Dativ.",
+    "source": "5a50bab6"
+  },
+  "c1-49-education-science-system/support/13/translation": {
+    "text": "Le projet est financé par une fondation.",
+    "source": "ab8362ed"
+  },
+  "c1-49-education-science-system/support/14/answer": {
+    "text": "on le découpe et on commence par la fin",
+    "source": "9a674956"
+  },
+  "c1-49-education-science-system/support/14/distractors/0": {
+    "text": "on traduit les deux premières lettres",
+    "source": "ed7ebf74"
+  },
+  "c1-49-education-science-system/support/14/distractors/1": {
+    "text": "on l’ignore",
+    "source": "e99a2a51"
+  },
+  "c1-49-education-science-system/support/14/explanation": {
+    "text": "La base est à la fin, et ce qui précède la précise.",
+    "source": "aaf86848"
+  },
+  "c1-49-education-science-system/support/14/prompt": {
+    "text": "Comment comprendre un long mot composé ?",
+    "source": "0a8fed59"
+  },
+  "c1-49-education-science-system/support/2/explanation": {
+    "text": "Le dernier élément est la base.",
+    "source": "8e95337a"
+  },
+  "c1-49-education-science-system/support/2/prompt": {
+    "text": "Écris le mot de base : [[die Hochschulzugangsberechtigung → die ___]]",
+    "source": "4c885f36"
+  },
+  "c1-49-education-science-system/support/3/answer": {
+    "text": "l’adresse, qui je suis, la demande, la formule finale",
+    "source": "0c635ce5"
+  },
+  "c1-49-education-science-system/support/3/distractors/0": {
+    "text": "la demande, la formule finale, l’adresse, qui je suis",
+    "source": "d64a144b"
+  },
+  "c1-49-education-science-system/support/3/distractors/1": {
+    "text": "qui je suis, la formule finale, l’adresse, la demande",
+    "source": "5f0a573f"
+  },
+  "c1-49-education-science-system/support/3/explanation": {
+    "text": "De la présentation à la demande.",
+    "source": "67130cf9"
+  },
+  "c1-49-education-science-system/support/3/prompt": {
+    "text": "Mets les parties de la lettre dans l’ordre :",
+    "source": "b355321a"
+  },
+  "c1-49-education-science-system/support/4/explanation": {
+    "text": "Le même sens : [[bitten um]] + Akkusativ.",
+    "source": "6ec99c55"
+  },
+  "c1-49-education-science-system/support/4/translation": {
+    "text": "Je voudrais vous demander un rendez-vous.",
+    "source": "0b9b842e"
+  },
+  "c1-49-education-science-system/support/5/explanation": {
+    "text": "Pas d’ordres dans une lettre de demande.",
+    "source": "60e7325f"
+  },
+  "c1-49-education-science-system/support/5/prompt": {
+    "text": "Qu’est-ce qui ne convient pas à une lettre à un professeur ?",
+    "source": "a25fe510"
+  },
+  "c1-49-education-science-system/support/6/explanation": {
+    "text": "On se présente au début de la lettre.",
+    "source": "66118ece"
+  },
+  "c1-49-education-science-system/support/6/translation": {
+    "text": "Je suis en troisième semestre de médecine.",
+    "source": "61fa94b3"
+  },
+  "c1-49-education-science-system/support/7/explanation": {
+    "text": "Dans un CV : un nom + [[als]].",
+    "source": "ddfa2f58"
+  },
+  "c1-49-education-science-system/support/7/prompt": {
+    "text": "Quel est le style nominal ?",
+    "source": "1fb15d9e"
+  },
+  "c1-49-education-science-system/support/8/explanation": {
+    "text": "Le même sens : [[die Teilnahme an]] + Dativ.",
+    "source": "0f2a22b4"
+  },
+  "c1-49-education-science-system/support/8/prompt": {
+    "text": "Complète avec le nom tiré de [[teilnehmen]] : [[2021: ___ an einem Sprachkurs]]",
+    "source": "97495faa"
+  },
+  "c1-49-education-science-system/support/9/explanation": {
+    "text": "Une date + un nom, sans avis.",
+    "source": "af2599c4"
+  },
+  "c1-49-education-science-system/support/9/prompt": {
+    "text": "Quelle ligne convient à un CV ?",
+    "source": "880ca784"
+  },
+  "c1-49-education-science-system/title": {
+    "text": "L’université et la recherche dans les pays germanophones",
+    "source": "cd26ccc9"
+  },
+  "word/das Auslandssemester/exampleTranslation": {
+    "text": "Il fait un semestre à l’étranger, à Vienne.",
+    "source": "8d2f9062"
+  },
+  "word/das Auslandssemester/meaning": {
+    "text": "le semestre à l’étranger",
+    "source": "77444201"
+  },
+  "word/das Auswahlverfahren/exampleTranslation": {
+    "text": "La procédure de sélection dure trois mois.",
+    "source": "3c7c6310"
+  },
+  "word/das Auswahlverfahren/meaning": {
+    "text": "la procédure de sélection (des candidats)",
+    "source": "a062010a"
+  },
+  "word/der Auslandsaufenthalt/exampleTranslation": {
+    "text": "Un séjour à l’étranger rend autonome.",
+    "source": "a1bee728"
+  },
+  "word/der Auslandsaufenthalt/meaning": {
+    "text": "le séjour à l’étranger",
+    "source": "8629fa12"
+  },
+  "word/der Numerus clausus/exampleTranslation": {
+    "text": "En médecine, il y a un numerus clausus strict.",
+    "source": "f5358278"
+  },
+  "word/der Numerus clausus/meaning": {
+    "text": "le numerus clausus",
+    "source": "1961b56d"
+  },
+  "word/der Stipendiat/exampleTranslation": {
+    "text": "Chaque boursier reçoit 900 euros par mois.",
+    "source": "46a789d1"
+  },
+  "word/der Stipendiat/meaning": {
+    "text": "le boursier",
+    "source": "eca54e08"
+  },
+  "word/die Anwesenheitspflicht/exampleTranslation": {
+    "text": "Dans ce séminaire, la présence est obligatoire.",
+    "source": "dfd49b19"
+  },
+  "word/die Anwesenheitspflicht/meaning": {
+    "text": "la présence obligatoire",
+    "source": "f1235069"
+  },
+  "word/die Dozentin/exampleTranslation": {
+    "text": "L’enseignante explique tout très calmement.",
+    "source": "7ee5ca83"
+  },
+  "word/die Dozentin/meaning": {
+    "text": "l’enseignante (à l’université)",
+    "source": "34cfae13"
+  },
+  "word/die Drittmittel/exampleTranslation": {
+    "text": "Sans fonds externes, le projet n’existerait pas.",
+    "source": "377f0169"
+  },
+  "word/die Drittmittel/meaning": {
+    "text": "les fonds externes (pour la recherche)",
+    "source": "03a6e2ea"
+  },
+  "word/die Exzellenz/exampleTranslation": {
+    "text": "L’université est connue pour son excellence.",
+    "source": "5ce4b4ac"
+  },
+  "word/die Exzellenz/meaning": {
+    "text": "l’excellence",
+    "source": "ffa903c0"
+  },
+  "word/die Habilitation/exampleTranslation": {
+    "text": "Après le doctorat vient souvent l’habilitation.",
+    "source": "6422a09b"
+  },
+  "word/die Habilitation/meaning": {
+    "text": "l’habilitation (à diriger des recherches)",
+    "source": "cbdc7267"
+  },
+  "word/die Hochschulreife/exampleTranslation": {
+    "text": "Avec le diplôme d’accès, on peut faire des études.",
+    "source": "b4586b8a"
+  },
+  "word/die Hochschulreife/meaning": {
+    "text": "le diplôme d’accès à l’université",
+    "source": "e6246fa2"
+  },
+  "word/die Kommilitonin/exampleTranslation": {
+    "text": "Une camarade m’a donné ses notes.",
+    "source": "977c1c5e"
+  },
+  "word/die Kommilitonin/meaning": {
+    "text": "la camarade d’université",
+    "source": "37af1f9c"
+  },
+  "word/die Mensa/exampleTranslation": {
+    "text": "À midi, nous nous retrouvons au restaurant universitaire.",
+    "source": "e253721f"
+  },
+  "word/die Mensa/meaning": {
+    "text": "le restaurant universitaire",
+    "source": "d210a892"
+  },
+  "word/die Sprechzeit/exampleTranslation": {
+    "text": "Sa permanence est le mardi à dix heures.",
+    "source": "034c5dfa"
+  },
+  "word/die Sprechzeit/meaning": {
+    "text": "les heures de permanence (d’un professeur)",
+    "source": "f44370ad"
+  },
+  "word/die Stipendiatin/exampleTranslation": {
+    "text": "La boursière vient du Maroc.",
+    "source": "c00940d3"
+  },
+  "word/die Stipendiatin/meaning": {
+    "text": "la boursière",
+    "source": "1e6ae4fb"
+  }
+}

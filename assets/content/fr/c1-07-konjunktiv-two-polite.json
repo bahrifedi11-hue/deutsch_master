@@ -1,0 +1,430 @@
+{
+  "c1-07-konjunktiv-two-polite/examples/0/translation": {
+    "text": "Je proposerais de faire une pause.",
+    "source": "5776069d"
+  },
+  "c1-07-konjunktiv-two-polite/examples/1/translation": {
+    "text": "Nous aimerions avoir encore quelques informations.",
+    "source": "ec0f09e7"
+  },
+  "c1-07-konjunktiv-two-polite/examples/2/translation": {
+    "text": "Ce serait bien que les deux parties se parlent.",
+    "source": "76e08d2b"
+  },
+  "c1-07-konjunktiv-two-polite/examples/3/translation": {
+    "text": "Cela ne plaira sans doute pas aux partenaires.",
+    "source": "61dbfc69"
+  },
+  "c1-07-konjunktiv-two-polite/examples/4/translation": {
+    "text": "Puis-je vous interrompre un instant ?",
+    "source": "43136cdf"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/0/explanation": {
+    "text": "Pour atténuer son avis : [[ich würde sagen]].",
+    "source": "e4ca3656"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/0/translation": {
+    "text": "Je dirais que le prix est trop élevé.",
+    "source": "28b998e8"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/1/explanation": {
+    "text": "La question polie : [[Wäre es denkbar, dass …?]] avec [[sein]].",
+    "source": "d93c0f2f"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/1/translation": {
+    "text": "Serait-il envisageable que vous nous répondiez demain ?",
+    "source": "7771bf13"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/2/explanation": {
+    "text": "On refuse l’idée sans attaquer la personne.",
+    "source": "9c42345f"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/2/prompt": {
+    "text": "Quelle réponse est la plus diplomatique dans une négociation ?",
+    "source": "8be57efe"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/3/explanation": {
+    "text": "[[hätte]] atténue [[habe]].",
+    "source": "96fa7143"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/3/translation": {
+    "text": "J’aurais encore une question.",
+    "source": "9988bb17"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/4/explanation": {
+    "text": "Après avoir fini un travail : [[Das hätten wir geschafft!]]",
+    "source": "c3910826"
+  },
+  "c1-07-konjunktiv-two-polite/exercises/4/prompt": {
+    "text": "Complète avec le verbe [[haben]] au Konjunktiv II : [[So, das ___ wir geschafft!]]",
+    "source": "f31f96fa"
+  },
+  "c1-07-konjunktiv-two-polite/quiz/0/translation": {
+    "text": "Cela ne sera sans doute pas facile.",
+    "source": "2a1f6534"
+  },
+  "c1-07-konjunktiv-two-polite/quiz/1/prompt": {
+    "text": "Quelle question est la plus polie dans une lettre officielle ?",
+    "source": "319a45b0"
+  },
+  "c1-07-konjunktiv-two-polite/quiz/2/answer": {
+    "text": "après avoir fini un travail",
+    "source": "a8b89238"
+  },
+  "c1-07-konjunktiv-two-polite/quiz/2/distractors/0": {
+    "text": "avant de commencer un travail",
+    "source": "d1f9d493"
+  },
+  "c1-07-konjunktiv-two-polite/quiz/2/distractors/1": {
+    "text": "quand on perd quelque chose",
+    "source": "150ce2a2"
+  },
+  "c1-07-konjunktiv-two-polite/quiz/2/prompt": {
+    "text": "Quand dit-on [[Das hätten wir!]] ?",
+    "source": "abc53e3f"
+  },
+  "c1-07-konjunktiv-two-polite/quiz/3/translation": {
+    "text": "À votre place, je serais prudent.",
+    "source": "be021429"
+  },
+  "c1-07-konjunktiv-two-polite/quiz/4/translation": {
+    "text": "J’aimerais dire quelque chose à ce sujet.",
+    "source": "0aead3a8"
+  },
+  "c1-07-konjunktiv-two-polite/sections/0/body": {
+    "text": "Au lieu d’un jugement direct, on utilise [[würde]], [[hätte]] ou [[dürfte]] :",
+    "source": "af2c8549"
+  },
+  "c1-07-konjunktiv-two-polite/sections/0/phrases/0/translation": {
+    "text": "Je dirais qu’il nous faut plus de temps.",
+    "source": "3a144e57"
+  },
+  "c1-07-konjunktiv-two-polite/sections/0/phrases/1/translation": {
+    "text": "J’aurais une objection.",
+    "source": "a773532d"
+  },
+  "c1-07-konjunktiv-two-polite/sections/0/phrases/2/translation": {
+    "text": "Cela risque d’être difficile.",
+    "source": "9d7917cb"
+  },
+  "c1-07-konjunktiv-two-polite/sections/0/title": {
+    "text": "Atténuer son avis",
+    "source": "1d55f4bb"
+  },
+  "c1-07-konjunktiv-two-polite/sections/1/phrases/0/translation": {
+    "text": "Serait-il envisageable de reporter le rendez-vous ?",
+    "source": "cefc5cea"
+  },
+  "c1-07-konjunktiv-two-polite/sections/1/phrases/1/translation": {
+    "text": "Pourriez-vous envisager de diriger le projet ?",
+    "source": "a3b7a302"
+  },
+  "c1-07-konjunktiv-two-polite/sections/1/title": {
+    "text": "Des questions polies",
+    "source": "c6f93e81"
+  },
+  "c1-07-konjunktiv-two-polite/sections/2/body": {
+    "text": "[[Das hätten wir (geschafft)!]] La chose est vraiment faite, et la forme exprime le soulagement :",
+    "source": "b751b30b"
+  },
+  "c1-07-konjunktiv-two-polite/sections/2/phrases/0/translation": {
+    "text": "Voilà, c’est fait !",
+    "source": "9ccb86ab"
+  },
+  "c1-07-konjunktiv-two-polite/sections/2/title": {
+    "text": "Quand on a fini quelque chose",
+    "source": "e685703d"
+  },
+  "c1-07-konjunktiv-two-polite/sections/3/body": {
+    "text": "On ne dit pas [[Nein, das ist falsch]], mais [[Da wäre ich vorsichtig]] ou [[Das sehe ich etwas anders]] :",
+    "source": "66960f3b"
+  },
+  "c1-07-konjunktiv-two-polite/sections/3/phrases/0/translation": {
+    "text": "À votre place, je serais prudent sur ce point.",
+    "source": "af05a727"
+  },
+  "c1-07-konjunktiv-two-polite/sections/3/title": {
+    "text": "Non, mais poliment",
+    "source": "583b7736"
+  },
+  "c1-07-konjunktiv-two-polite/support/0/explanation": {
+    "text": "[[einen Vorschlag haben]] dans un style poli : [[hätte]].",
+    "source": "63cae8e2"
+  },
+  "c1-07-konjunktiv-two-polite/support/0/translation": {
+    "text": "J’aurais une petite proposition.",
+    "source": "1ade8635"
+  },
+  "c1-07-konjunktiv-two-polite/support/1/explanation": {
+    "text": "[[würde]] + l’infinitif [[meinen]].",
+    "source": "f9ddd89a"
+  },
+  "c1-07-konjunktiv-two-polite/support/1/prompt": {
+    "text": "Complète avec un verbe : [[Ich ___ meinen, dass das reicht.]] (atténuer son avis)",
+    "source": "d08e290f"
+  },
+  "c1-07-konjunktiv-two-polite/support/10/explanation": {
+    "text": "[[nicht ganz]] atténue le refus.",
+    "source": "8e1a2068"
+  },
+  "c1-07-konjunktiv-two-polite/support/10/prompt": {
+    "text": "Quelle phrase refuse poliment ?",
+    "source": "3644ccc3"
+  },
+  "c1-07-konjunktiv-two-polite/support/11/explanation": {
+    "text": "On répond à une idée par une autre idée : [[ich hätte da …]]",
+    "source": "e8c04f64"
+  },
+  "c1-07-konjunktiv-two-polite/support/11/translation": {
+    "text": "J’aurais une autre idée.",
+    "source": "a2203623"
+  },
+  "c1-07-konjunktiv-two-polite/support/12/explanation": {
+    "text": "[[es wäre besser]] est une proposition, pas un ordre.",
+    "source": "606fe8f7"
+  },
+  "c1-07-konjunktiv-two-polite/support/12/prompt": {
+    "text": "Complète avec le verbe [[sein]] : [[Es ___ besser, noch einmal zu verhandeln.]]",
+    "source": "3adf6381"
+  },
+  "c1-07-konjunktiv-two-polite/support/13/explanation": {
+    "text": "On cite un point positif, puis la réserve.",
+    "source": "a7942c60"
+  },
+  "c1-07-konjunktiv-two-polite/support/13/prompt": {
+    "text": "Quelle est la réponse diplomatique à une proposition faible ?",
+    "source": "ffe0e1d4"
+  },
+  "c1-07-konjunktiv-two-polite/support/14/explanation": {
+    "text": "Un refus poli : [[würde … sehen]].",
+    "source": "b767f2cd"
+  },
+  "c1-07-konjunktiv-two-polite/support/14/translation": {
+    "text": "Je verrais cela un peu autrement.",
+    "source": "464a4154"
+  },
+  "c1-07-konjunktiv-two-polite/support/2/answer": {
+    "text": "c’est probablement vrai",
+    "source": "2eff94ba"
+  },
+  "c1-07-konjunktiv-two-polite/support/2/distractors/0": {
+    "text": "c’est permis",
+    "source": "805ecab1"
+  },
+  "c1-07-konjunktiv-two-polite/support/2/distractors/1": {
+    "text": "c’est faux",
+    "source": "acdc00a4"
+  },
+  "c1-07-konjunktiv-two-polite/support/2/explanation": {
+    "text": "[[dürfte]] exprime une forte probabilité, pas une permission.",
+    "source": "989bbbff"
+  },
+  "c1-07-konjunktiv-two-polite/support/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-07-konjunktiv-two-polite/support/3/explanation": {
+    "text": "Demander poliment la permission : [[Dürfte ich …?]] avec l’infinitif.",
+    "source": "9409d72e"
+  },
+  "c1-07-konjunktiv-two-polite/support/3/translation": {
+    "text": "Pourrais-je vous demander quelque chose ?",
+    "source": "d7a3c52c"
+  },
+  "c1-07-konjunktiv-two-polite/support/4/explanation": {
+    "text": "Après [[könnten]], l’infinitif sans [[zu]].",
+    "source": "87991c42"
+  },
+  "c1-07-konjunktiv-two-polite/support/4/translation": {
+    "text": "Pourriez-vous envisager de travailler chez nous ?",
+    "source": "1274ed6b"
+  },
+  "c1-07-konjunktiv-two-polite/support/5/explanation": {
+    "text": "[[Wäre es denkbar, dass …?]] laisse à l’autre la liberté de refuser.",
+    "source": "54c0ac40"
+  },
+  "c1-07-konjunktiv-two-polite/support/5/prompt": {
+    "text": "Quelle question est la plus polie ?",
+    "source": "de507094"
+  },
+  "c1-07-konjunktiv-two-polite/support/6/explanation": {
+    "text": "La phrase avec [[dass]] : le verbe [[tauschen]] est à la fin.",
+    "source": "ab1a6993"
+  },
+  "c1-07-konjunktiv-two-polite/support/6/translation": {
+    "text": "Serait-il envisageable que nous échangions ?",
+    "source": "cae4008b"
+  },
+  "c1-07-konjunktiv-two-polite/support/7/answer": {
+    "text": "nous avons réussi et fini",
+    "source": "5a8adae1"
+  },
+  "c1-07-konjunktiv-two-polite/support/7/distractors/0": {
+    "text": "nous n’avons pas réussi",
+    "source": "be877565"
+  },
+  "c1-07-konjunktiv-two-polite/support/7/distractors/1": {
+    "text": "nous aurions réussi si nous avions essayé",
+    "source": "3b0b52a9"
+  },
+  "c1-07-konjunktiv-two-polite/support/7/explanation": {
+    "text": "Avec ce ton, la chose est vraiment faite.",
+    "source": "fdc1e85d"
+  },
+  "c1-07-konjunktiv-two-polite/support/7/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-07-konjunktiv-two-polite/support/8/explanation": {
+    "text": "La formule : [[Das hätten wir!]]",
+    "source": "e966f424"
+  },
+  "c1-07-konjunktiv-two-polite/support/8/prompt": {
+    "text": "Complète avec un verbe : [[Fertig! Das ___ wir!]]",
+    "source": "e725b81d"
+  },
+  "c1-07-konjunktiv-two-polite/support/9/answer": {
+    "text": "on a terminé un point de la réunion",
+    "source": "79dfb5a9"
+  },
+  "c1-07-konjunktiv-two-polite/support/9/distractors/0": {
+    "text": "la réunion n’a pas encore commencé",
+    "source": "ce1e4686"
+  },
+  "c1-07-konjunktiv-two-polite/support/9/distractors/1": {
+    "text": "la réunion a été annulée",
+    "source": "04adff9f"
+  },
+  "c1-07-konjunktiv-two-polite/support/9/explanation": {
+    "text": "On clôt un point et on passe au suivant.",
+    "source": "705da62f"
+  },
+  "c1-07-konjunktiv-two-polite/support/9/prompt": {
+    "text": "Dans quelle situation cette phrase convient-elle ?",
+    "source": "a33ed682"
+  },
+  "c1-07-konjunktiv-two-polite/title": {
+    "text": "Parler avec diplomatie au Konjunktiv II",
+    "source": "ab003cdb"
+  },
+  "word/bilateral/exampleTranslation": {
+    "text": "Les entretiens étaient bilatéraux.",
+    "source": "e064e089"
+  },
+  "word/bilateral/meaning": {
+    "text": "bilatéral",
+    "source": "258973ad"
+  },
+  "word/das Embargo/exampleTranslation": {
+    "text": "L’embargo concerne aussi le pétrole.",
+    "source": "0a7e6100"
+  },
+  "word/das Embargo/meaning": {
+    "text": "l’embargo",
+    "source": "7f1b85bc"
+  },
+  "word/das Fingerspitzengefühl/exampleTranslation": {
+    "text": "Dans cette situation, il faut du doigté.",
+    "source": "bf32b8f5"
+  },
+  "word/das Fingerspitzengefühl/meaning": {
+    "text": "le doigté, le tact",
+    "source": "843e639b"
+  },
+  "word/das Gipfeltreffen/exampleTranslation": {
+    "text": "Le sommet a lieu à Genève.",
+    "source": "aca6cc77"
+  },
+  "word/das Gipfeltreffen/meaning": {
+    "text": "le sommet (rencontre)",
+    "source": "91d3a492"
+  },
+  "word/das Zugeständnis/exampleTranslation": {
+    "text": "Les deux parties ont fait une concession.",
+    "source": "19365a78"
+  },
+  "word/das Zugeständnis/meaning": {
+    "text": "la concession (dans une négociation)",
+    "source": "25c218be"
+  },
+  "word/der Unterhändler/exampleTranslation": {
+    "text": "Le négociateur a quitté la salle sans un mot.",
+    "source": "cba9e4c6"
+  },
+  "word/der Unterhändler/meaning": {
+    "text": "le négociateur",
+    "source": "7040c527"
+  },
+  "word/der Vermittler/exampleTranslation": {
+    "text": "Le médiateur écoute les deux parties.",
+    "source": "9099a1dc"
+  },
+  "word/der Vermittler/meaning": {
+    "text": "le médiateur",
+    "source": "6fdc1ff3"
+  },
+  "word/der Waffenstillstand/exampleTranslation": {
+    "text": "Le cessez-le-feu n’a tenu que trois jours.",
+    "source": "38ddcee6"
+  },
+  "word/der Waffenstillstand/meaning": {
+    "text": "le cessez-le-feu, la trêve",
+    "source": "de50ec28"
+  },
+  "word/die Diplomatie/exampleTranslation": {
+    "text": "Avec de la diplomatie, on obtient souvent plus qu’avec la pression.",
+    "source": "09978f4e"
+  },
+  "word/die Diplomatie/meaning": {
+    "text": "la diplomatie",
+    "source": "84f1d846"
+  },
+  "word/die Sanktion/exampleTranslation": {
+    "text": "La première sanction touche les banques.",
+    "source": "2cd8c065"
+  },
+  "word/die Sanktion/meaning": {
+    "text": "la sanction (contre un État)",
+    "source": "24fa69da"
+  },
+  "word/die Souveränität/exampleTranslation": {
+    "text": "Chaque État défend sa souveraineté.",
+    "source": "d3c3acd2"
+  },
+  "word/die Souveränität/meaning": {
+    "text": "la souveraineté",
+    "source": "1cf4432c"
+  },
+  "word/diplomatisch/exampleTranslation": {
+    "text": "Il a répondu brièvement, mais avec diplomatie.",
+    "source": "91af050c"
+  },
+  "word/diplomatisch/meaning": {
+    "text": "diplomatique",
+    "source": "f79ca67e"
+  },
+  "word/sanktionieren/exampleTranslation": {
+    "text": "Les pays veulent sanctionner l’attaque.",
+    "source": "a00df795"
+  },
+  "word/sanktionieren/meaning": {
+    "text": "sanctionner",
+    "source": "bbb0690f"
+  },
+  "word/taktvoll/exampleTranslation": {
+    "text": "Il a posé la question avec beaucoup de tact.",
+    "source": "46bdde58"
+  },
+  "word/taktvoll/meaning": {
+    "text": "plein de tact, avec tact",
+    "source": "45afd9eb"
+  },
+  "word/vermitteln/exampleTranslation": {
+    "text": "Un petit pays veut servir d’intermédiaire entre les adversaires.",
+    "source": "23d5915a"
+  },
+  "word/vermitteln/meaning": {
+    "text": "servir d’intermédiaire, jouer les médiateurs",
+    "source": "fa6bc3fb"
+  }
+}

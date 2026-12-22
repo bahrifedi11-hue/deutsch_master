@@ -1,0 +1,418 @@
+{
+  "c1-10-hedging/examples/0/translation": {
+    "text": "Au sens strict, le résultat n’est pas une surprise.",
+    "source": "fb4a21d8"
+  },
+  "c1-10-hedging/examples/1/translation": {
+    "text": "Il est en quelque sorte le père du projet.",
+    "source": "fd5804a2"
+  },
+  "c1-10-hedging/examples/2/translation": {
+    "text": "Dans certains cas, le patient doit rester plus longtemps.",
+    "source": "078cc5b3"
+  },
+  "c1-10-hedging/examples/3/translation": {
+    "text": "Tout indique qu’elle a raison.",
+    "source": "9fddbac0"
+  },
+  "c1-10-hedging/examples/4/translation": {
+    "text": "Les femmes vont en général plus tôt chez le médecin.",
+    "source": "c8aceab9"
+  },
+  "c1-10-hedging/exercises/0/explanation": {
+    "text": "Le verbe à particule : [[hindeuten auf]], et la phrase avec [[darauf hin, dass]].",
+    "source": "0d2c3643"
+  },
+  "c1-10-hedging/exercises/0/translation": {
+    "text": "Les chiffres indiquent que la thérapie est utile.",
+    "source": "548525bd"
+  },
+  "c1-10-hedging/exercises/1/explanation": {
+    "text": "L’expression fixe : [[genau genommen]].",
+    "source": "6b179b1c"
+  },
+  "c1-10-hedging/exercises/1/translation": {
+    "text": "À proprement parler, la baleine n’est pas un poisson.",
+    "source": "25847a70"
+  },
+  "c1-10-hedging/exercises/2/explanation": {
+    "text": "[[es deutet darauf hin]] ne prétend pas à la certitude.",
+    "source": "0f891059"
+  },
+  "c1-10-hedging/exercises/2/prompt": {
+    "text": "Quelle phrase est la plus prudente ?",
+    "source": "ef4946d2"
+  },
+  "c1-10-hedging/exercises/3/explanation": {
+    "text": "[[unter Umständen]] en premier, puis le verbe.",
+    "source": "74523ef1"
+  },
+  "c1-10-hedging/exercises/3/translation": {
+    "text": "Dans certains cas, l’opération dure plus longtemps.",
+    "source": "4bbf5c18"
+  },
+  "c1-10-hedging/exercises/4/explanation": {
+    "text": "[[sprich]] explique ce qui précède, comme [[das heißt]].",
+    "source": "5891ff80"
+  },
+  "c1-10-hedging/exercises/4/prompt": {
+    "text": "Complète avec un seul mot qui veut dire « c’est-à-dire » : [[Sie ist Veganerin, ___, sie isst auch keine Eier.]]",
+    "source": "c6553104"
+  },
+  "c1-10-hedging/quiz/0/translation": {
+    "text": "Les enfants des villes ont tendance à bouger moins, mais pas tous.",
+    "source": "6727ad54"
+  },
+  "c1-10-hedging/quiz/1/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-10-hedging/quiz/2/translation": {
+    "text": "Au sens strict, ce n’est pas un mensonge.",
+    "source": "61cd4715"
+  },
+  "c1-10-hedging/quiz/3/prompt": {
+    "text": "Quelle phrase est exagérément prudente ?",
+    "source": "4b44667d"
+  },
+  "c1-10-hedging/quiz/4/translation": {
+    "text": "Tout indique qu’il ment.",
+    "source": "4a127a78"
+  },
+  "c1-10-hedging/sections/0/body": {
+    "text": "[[tendenziell]] avoir tendance à · [[gewissermaßen]] en quelque sorte · [[unter Umständen]] dans certains cas · [[es deutet darauf hin, dass …]] cela indique que :",
+    "source": "e20b843d"
+  },
+  "c1-10-hedging/sections/0/phrases/0/translation": {
+    "text": "Les personnes âgées ont tendance à dormir moins.",
+    "source": "7db46fb1"
+  },
+  "c1-10-hedging/sections/0/phrases/1/translation": {
+    "text": "Les données indiquent que le médicament est efficace.",
+    "source": "cd0e5910"
+  },
+  "c1-10-hedging/sections/0/title": {
+    "text": "Être prudent quand on n’est pas sûr",
+    "source": "5a4e0728"
+  },
+  "c1-10-hedging/sections/1/body": {
+    "text": "[[im engeren Sinne]] au sens strict · [[genau genommen]] à proprement parler · [[sprich]] c’est-à-dire :",
+    "source": "dbb32721"
+  },
+  "c1-10-hedging/sections/1/phrases/0/translation": {
+    "text": "À proprement parler, la tomate est un fruit.",
+    "source": "605acbe4"
+  },
+  "c1-10-hedging/sections/1/phrases/1/translation": {
+    "text": "Il est végétarien, c’est-à-dire qu’il ne mange pas de viande.",
+    "source": "4fc10b1e"
+  },
+  "c1-10-hedging/sections/1/title": {
+    "text": "Être précis quand le sens est trop large",
+    "source": "085dae81"
+  },
+  "c1-10-hedging/sections/2/body": {
+    "text": "Une seule précaution par phrase suffit. Avec trois, la phrase n’a plus de sens :",
+    "source": "012453ec"
+  },
+  "c1-10-hedging/sections/2/phrases/0/translation": {
+    "text": "Le médicament peut, dans certains cas, provoquer de la fatigue.",
+    "source": "a6be10e6"
+  },
+  "c1-10-hedging/sections/2/title": {
+    "text": "Ne pas exagérer",
+    "source": "a4c1e4d2"
+  },
+  "c1-10-hedging/sections/3/body": {
+    "text": "[[Das beweist, dass …]] est plus fort que [[Das zeigt, dass …]], qui est plus fort que [[Das deutet darauf hin, dass …]] :",
+    "source": "7cc99f30"
+  },
+  "c1-10-hedging/sections/3/phrases/0/translation": {
+    "text": "Une seule expérience ne prouve encore rien.",
+    "source": "90bfb7e3"
+  },
+  "c1-10-hedging/sections/3/title": {
+    "text": "La force du jugement",
+    "source": "1768637d"
+  },
+  "c1-10-hedging/support/0/explanation": {
+    "text": "Une comparaison, pas une réalité : [[gewissermaßen]].",
+    "source": "9ecd3fb7"
+  },
+  "c1-10-hedging/support/0/translation": {
+    "text": "Il est en quelque sorte mon deuxième père.",
+    "source": "da0c4b05"
+  },
+  "c1-10-hedging/support/1/explanation": {
+    "text": "L’expression : [[unter Umständen]].",
+    "source": "a7ee4b03"
+  },
+  "c1-10-hedging/support/1/prompt": {
+    "text": "Complète avec un seul mot : [[___ Umständen müssen wir umziehen.]]",
+    "source": "5d2d2b28"
+  },
+  "c1-10-hedging/support/10/explanation": {
+    "text": "Le jugement fort [[beweisen]] demande beaucoup de preuves.",
+    "source": "972f3892"
+  },
+  "c1-10-hedging/support/10/translation": {
+    "text": "Cette expérience ne prouve encore rien, il nous faut plus de données.",
+    "source": "601d2d54"
+  },
+  "c1-10-hedging/support/11/explanation": {
+    "text": "[[beweisen]] = prouver sans aucun doute.",
+    "source": "b1e78e00"
+  },
+  "c1-10-hedging/support/11/prompt": {
+    "text": "Quelle phrase est la plus forte ?",
+    "source": "8941f5ca"
+  },
+  "c1-10-hedging/support/12/explanation": {
+    "text": "La transformation : [[hindeuten auf]] → [[darauf … hin]].",
+    "source": "57e4e4f7"
+  },
+  "c1-10-hedging/support/12/translation": {
+    "text": "Beaucoup de choses indiquent que le tableau est authentique.",
+    "source": "d40ce6ab"
+  },
+  "c1-10-hedging/support/13/explanation": {
+    "text": "[[hindeuten auf]] avec l’Akkusativ.",
+    "source": "0d779a49"
+  },
+  "c1-10-hedging/support/13/prompt": {
+    "text": "Complète avec la particule : [[Die Spuren deuten auf einen Einbruch ___.]]",
+    "source": "d4f0efc7"
+  },
+  "c1-10-hedging/support/14/explanation": {
+    "text": "Un jugement modéré : [[zeigt nur eine Tendenz]].",
+    "source": "4708ba76"
+  },
+  "c1-10-hedging/support/14/translation": {
+    "text": "L’étude ne montre qu’une tendance.",
+    "source": "8d4a600c"
+  },
+  "c1-10-hedging/support/2/answer": {
+    "text": "en général, les riches vivent plus longtemps",
+    "source": "0cecd866"
+  },
+  "c1-10-hedging/support/2/distractors/0": {
+    "text": "tous les riches vivent longtemps",
+    "source": "c9f34c72"
+  },
+  "c1-10-hedging/support/2/distractors/1": {
+    "text": "les riches ne vivent pas longtemps",
+    "source": "558dc8ac"
+  },
+  "c1-10-hedging/support/2/explanation": {
+    "text": "[[tendenziell]] = une tendance générale, avec des exceptions.",
+    "source": "f6229666"
+  },
+  "c1-10-hedging/support/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-10-hedging/support/3/explanation": {
+    "text": "L’expression pour préciser : [[genau genommen]].",
+    "source": "222dcbea"
+  },
+  "c1-10-hedging/support/3/translation": {
+    "text": "À proprement parler, il n’y a que 58 minutes, pas une heure.",
+    "source": "b89b4035"
+  },
+  "c1-10-hedging/support/4/explanation": {
+    "text": "[[im engeren Sinne]] au sens strict.",
+    "source": "3d60e69a"
+  },
+  "c1-10-hedging/support/4/prompt": {
+    "text": "Complète avec un seul mot : [[Im engeren ___ gehört nur die Familie dazu.]]",
+    "source": "f242498a"
+  },
+  "c1-10-hedging/support/5/answer": {
+    "text": "une explication de ce qui précède",
+    "source": "ccbed1ed"
+  },
+  "c1-10-hedging/support/5/distractors/0": {
+    "text": "la raison de ce qui précède",
+    "source": "a8fd0230"
+  },
+  "c1-10-hedging/support/5/distractors/1": {
+    "text": "le contraire de ce qui précède",
+    "source": "70ce8640"
+  },
+  "c1-10-hedging/support/5/explanation": {
+    "text": "[[sprich]] = [[das heißt]] : c’est-à-dire.",
+    "source": "7857f581"
+  },
+  "c1-10-hedging/support/5/prompt": {
+    "text": "Que vient après [[sprich]] ?",
+    "source": "1a638d4c"
+  },
+  "c1-10-hedging/support/6/explanation": {
+    "text": "D’abord l’expression, puis le verbe, puis le sujet.",
+    "source": "ec5c6199"
+  },
+  "c1-10-hedging/support/6/translation": {
+    "text": "À proprement parler, la maison appartient à la banque.",
+    "source": "24797233"
+  },
+  "c1-10-hedging/support/7/explanation": {
+    "text": "Une seule précaution suffit.",
+    "source": "187b4eae"
+  },
+  "c1-10-hedging/support/7/prompt": {
+    "text": "Comment améliorer cette phrase ?",
+    "source": "b8848785"
+  },
+  "c1-10-hedging/support/8/answer": {
+    "text": "la phrase n’a plus de sens clair",
+    "source": "4fa1f8c6"
+  },
+  "c1-10-hedging/support/8/distractors/0": {
+    "text": "la phrase passe au passé",
+    "source": "b4e6f178"
+  },
+  "c1-10-hedging/support/8/distractors/1": {
+    "text": "la loi l’interdit",
+    "source": "75668fe5"
+  },
+  "c1-10-hedging/support/8/explanation": {
+    "text": "Le lecteur ne sait plus ce qu’on veut dire.",
+    "source": "88b65b10"
+  },
+  "c1-10-hedging/support/8/prompt": {
+    "text": "Pourquoi évite-t-on trois précautions dans une phrase ?",
+    "source": "74c80d0e"
+  },
+  "c1-10-hedging/support/9/explanation": {
+    "text": "[[dürfte]] suffit à lui seul.",
+    "source": "997aa138"
+  },
+  "c1-10-hedging/support/9/prompt": {
+    "text": "Quelle phrase est équilibrée (une seule précaution) ?",
+    "source": "0e5833d6"
+  },
+  "c1-10-hedging/title": {
+    "text": "Prudence et précision",
+    "source": "187ef78b"
+  },
+  "word/das Erbgut/exampleTranslation": {
+    "text": "Le patrimoine génétique se trouve dans chaque cellule.",
+    "source": "82aecf67"
+  },
+  "word/das Erbgut/meaning": {
+    "text": "le patrimoine génétique",
+    "source": "ea216e3c"
+  },
+  "word/der Tierversuch/exampleTranslation": {
+    "text": "Cette crème n’a pas été testée sur les animaux.",
+    "source": "ad01bb8d"
+  },
+  "word/der Tierversuch/meaning": {
+    "text": "l’expérience sur les animaux",
+    "source": "9a6d09e3"
+  },
+  "word/die Ethik/exampleTranslation": {
+    "text": "En éthique, on se demande ce qui est juste.",
+    "source": "3f259d81"
+  },
+  "word/die Ethik/meaning": {
+    "text": "l’éthique",
+    "source": "0772b20f"
+  },
+  "word/die Gentechnik/exampleTranslation": {
+    "text": "Le génie génétique modifie les plantes.",
+    "source": "7187d3ee"
+  },
+  "word/die Gentechnik/meaning": {
+    "text": "le génie génétique",
+    "source": "a167616d"
+  },
+  "word/die Organspende/exampleTranslation": {
+    "text": "Un don d’organes peut sauver des vies.",
+    "source": "68dda288"
+  },
+  "word/die Organspende/meaning": {
+    "text": "le don d’organes",
+    "source": "4c8a4471"
+  },
+  "word/die Patientenverfügung/exampleTranslation": {
+    "text": "Ma mère a rédigé ses directives anticipées.",
+    "source": "bfae7d74"
+  },
+  "word/die Patientenverfügung/meaning": {
+    "text": "les directives anticipées (du patient)",
+    "source": "a887070f"
+  },
+  "word/die Stammzelle/exampleTranslation": {
+    "text": "Une cellule souche peut donner naissance à d’autres cellules.",
+    "source": "5c4b4bfa"
+  },
+  "word/die Stammzelle/meaning": {
+    "text": "la cellule souche",
+    "source": "95aea337"
+  },
+  "word/die Sterbehilfe/exampleTranslation": {
+    "text": "On débat de l’aide à mourir depuis des années.",
+    "source": "6ab434d0"
+  },
+  "word/die Sterbehilfe/meaning": {
+    "text": "l’euthanasie, l’aide à mourir",
+    "source": "1247b2d6"
+  },
+  "word/ethisch/exampleTranslation": {
+    "text": "Est-ce défendable sur le plan éthique ?",
+    "source": "77610a3d"
+  },
+  "word/ethisch/meaning": {
+    "text": "éthique, sur le plan éthique",
+    "source": "c2dda165"
+  },
+  "word/genau genommen/exampleTranslation": {
+    "text": "À proprement parler, il n’a pas menti.",
+    "source": "51bac283"
+  },
+  "word/genau genommen/meaning": {
+    "text": "à proprement parler, en réalité",
+    "source": "ec61da41"
+  },
+  "word/gentechnisch/exampleTranslation": {
+    "text": "Ce maïs est génétiquement modifié.",
+    "source": "cadfd177"
+  },
+  "word/gentechnisch/meaning": {
+    "text": "génétiquement (modifié)",
+    "source": "5c4d9af6"
+  },
+  "word/gewissermaßen/exampleTranslation": {
+    "text": "Le livre est en quelque sorte un journal intime.",
+    "source": "d2666241"
+  },
+  "word/gewissermaßen/meaning": {
+    "text": "en quelque sorte",
+    "source": "24272ceb"
+  },
+  "word/im engeren Sinne/exampleTranslation": {
+    "text": "Au sens strict, ce n’est pas une maladie.",
+    "source": "1acf5d1f"
+  },
+  "word/im engeren Sinne/meaning": {
+    "text": "au sens strict",
+    "source": "c10486d7"
+  },
+  "word/tendenziell/exampleTranslation": {
+    "text": "Globalement, les prix continuent d’augmenter.",
+    "source": "3045ab91"
+  },
+  "word/tendenziell/meaning": {
+    "text": "qui a tendance à, globalement",
+    "source": "106bffd6"
+  },
+  "word/unter Umständen/exampleTranslation": {
+    "text": "Dans certains cas, cela peut être dangereux.",
+    "source": "11d876f5"
+  },
+  "word/unter Umständen/meaning": {
+    "text": "dans certains cas, le cas échéant",
+    "source": "feb047cb"
+  }
+}

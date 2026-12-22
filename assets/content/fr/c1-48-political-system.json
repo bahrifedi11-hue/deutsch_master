@@ -1,0 +1,426 @@
+{
+  "c1-48-political-system/examples/0/translation": {
+    "text": "Les trois pays ont une structure fédérale.",
+    "source": "9a824a21"
+  },
+  "c1-48-political-system/examples/1/translation": {
+    "text": "En Suisse, il y a des votations populaires plusieurs fois par an.",
+    "source": "9748d5b9"
+  },
+  "c1-48-political-system/examples/2/translation": {
+    "text": "Les lois sont votées par le Parlement.",
+    "source": "d286e6ee"
+  },
+  "c1-48-political-system/examples/3/translation": {
+    "text": "Le taux de participation était de 76 pour cent.",
+    "source": "894566d7"
+  },
+  "c1-48-political-system/examples/4/translation": {
+    "text": "Le président fédéral a surtout un rôle de représentation.",
+    "source": "5e891840"
+  },
+  "c1-48-political-system/exercises/0/explanation": {
+    "text": "La durée du mandat : [[auf vier Jahre]] + Akkusativ.",
+    "source": "18848436"
+  },
+  "c1-48-political-system/exercises/0/translation": {
+    "text": "Le Bundestag est élu pour une durée de quatre ans.",
+    "source": "ba574b0a"
+  },
+  "c1-48-political-system/exercises/1/explanation": {
+    "text": "Le verbe [[wählen]] ← le nom [[die Wahl]] + Genitiv.",
+    "source": "554981f1"
+  },
+  "c1-48-political-system/exercises/1/prompt": {
+    "text": "Quel est le style nominal correspondant ?",
+    "source": "c100e6d9"
+  },
+  "c1-48-political-system/exercises/2/explanation": {
+    "text": "Le modèle : [[im Unterschied zu]] + Dativ.",
+    "source": "7be62d10"
+  },
+  "c1-48-political-system/exercises/2/translation": {
+    "text": "Contrairement à l’Allemagne, le Conseil fédéral est le gouvernement en Suisse.",
+    "source": "40f205e9"
+  },
+  "c1-48-political-system/exercises/3/explanation": {
+    "text": "Le Passiv : [[werden … beschlossen]], et l’agent avec [[von]].",
+    "source": "ccffc93b"
+  },
+  "c1-48-political-system/exercises/3/translation": {
+    "text": "Les lois sont votées par le Parlement.",
+    "source": "6e7790e0"
+  },
+  "c1-48-political-system/exercises/4/explanation": {
+    "text": "[[der Rat]] est masculin, tout comme les mots composés avec lui.",
+    "source": "54e8122f"
+  },
+  "c1-48-political-system/exercises/4/prompt": {
+    "text": "Complète avec un article : [[___ Nationalrat hat in Österreich 183 Abgeordnete.]]",
+    "source": "0a0f1785"
+  },
+  "c1-48-political-system/quiz/0/translation": {
+    "text": "La présidente est élue pour six ans.",
+    "source": "e84b758a"
+  },
+  "c1-48-political-system/quiz/1/prompt": {
+    "text": "Quel est le style nominal correspondant ?",
+    "source": "c100e6d9"
+  },
+  "c1-48-political-system/quiz/2/answer": {
+    "text": "le gouvernement",
+    "source": "7ed221b6"
+  },
+  "c1-48-political-system/quiz/2/distractors/0": {
+    "text": "le tribunal",
+    "source": "ba567a79"
+  },
+  "c1-48-political-system/quiz/2/distractors/1": {
+    "text": "l’ancien président",
+    "source": "32235671"
+  },
+  "c1-48-political-system/quiz/2/prompt": {
+    "text": "Que désigne [[Bundesrat]] en Suisse ?",
+    "source": "4031d0d5"
+  },
+  "c1-48-political-system/quiz/3/translation": {
+    "text": "Alors que le pays A a un roi, le pays B a une présidente.",
+    "source": "2802bbc5"
+  },
+  "c1-48-political-system/quiz/4/translation": {
+    "text": "Le chancelier est élu par le Bundestag.",
+    "source": "ae3a6743"
+  },
+  "c1-48-political-system/sections/0/body": {
+    "text": "Allemagne : [[der Bundestag, der Bundesrat]]. Autriche : [[der Nationalrat, der Bundesrat]]. Suisse : [[der Nationalrat, der Ständerat]], et là-bas [[der Bundesrat]] est le gouvernement :",
+    "source": "81d9e705"
+  },
+  "c1-48-political-system/sections/0/phrases/0/translation": {
+    "text": "En Suisse, le gouvernement, le Conseil fédéral, se compose de sept membres.",
+    "source": "b2d663ba"
+  },
+  "c1-48-political-system/sections/0/title": {
+    "text": "Les institutions",
+    "source": "42ff6de2"
+  },
+  "c1-48-political-system/sections/1/body": {
+    "text": "Le Passiv et les durées : [[wird auf vier Jahre gewählt]], [[wird vorgeschlagen]], [[obliegt]] + Dativ :",
+    "source": "9c7f6dea"
+  },
+  "c1-48-political-system/sections/1/phrases/0/translation": {
+    "text": "Le Bundestag est élu pour quatre ans.",
+    "source": "ba574b0a"
+  },
+  "c1-48-political-system/sections/1/phrases/1/translation": {
+    "text": "En Autriche, le Conseil national est élu pour cinq ans.",
+    "source": "acedb855"
+  },
+  "c1-48-political-system/sections/1/title": {
+    "text": "La langue de la constitution",
+    "source": "d1554593"
+  },
+  "c1-48-political-system/sections/2/body": {
+    "text": "[[die Wahl des Kanzlers]] au lieu de [[der Kanzler wird gewählt]] :",
+    "source": "863ee97b"
+  },
+  "c1-48-political-system/sections/2/phrases/0/translation": {
+    "text": "L’élection de la chancelière se fait par le Bundestag.",
+    "source": "14a464c3"
+  },
+  "c1-48-political-system/sections/2/title": {
+    "text": "Le style nominal",
+    "source": "ae67640e"
+  },
+  "c1-48-political-system/sections/3/body": {
+    "text": "[[während]], [[im Unterschied zu]], [[ebenso wie]] :",
+    "source": "ab14090c"
+  },
+  "c1-48-political-system/sections/3/phrases/0/translation": {
+    "text": "Alors qu’en Autriche le peuple élit directement le président, en Allemagne, il est élu par l’Assemblée fédérale.",
+    "source": "1cee2bf9"
+  },
+  "c1-48-political-system/sections/3/title": {
+    "text": "Comparer sans juger",
+    "source": "d20b7051"
+  },
+  "c1-48-political-system/support/0/explanation": {
+    "text": "Le peuple choisit les députés du Bundestag.",
+    "source": "159abebb"
+  },
+  "c1-48-political-system/support/0/prompt": {
+    "text": "En Allemagne, quelle institution est élue directement par le peuple ?",
+    "source": "87ac42c9"
+  },
+  "c1-48-political-system/support/1/answer": {
+    "text": "en Autriche et en Suisse",
+    "source": "ff9d9fb6"
+  },
+  "c1-48-political-system/support/1/distractors/0": {
+    "text": "en Allemagne et en Autriche",
+    "source": "730635ea"
+  },
+  "c1-48-political-system/support/1/distractors/1": {
+    "text": "seulement en Allemagne",
+    "source": "6538ae4a"
+  },
+  "c1-48-political-system/support/1/explanation": {
+    "text": "En Allemagne, il s’appelle [[Bundestag]].",
+    "source": "a44880c5"
+  },
+  "c1-48-political-system/support/1/prompt": {
+    "text": "Dans quels deux pays y a-t-il un [[Nationalrat]] ?",
+    "source": "cc45621f"
+  },
+  "c1-48-political-system/support/10/explanation": {
+    "text": "On décrit la différence, sans éloge ni critique.",
+    "source": "1c320443"
+  },
+  "c1-48-political-system/support/10/prompt": {
+    "text": "Quelle phrase compare sans juger ?",
+    "source": "20fbb3e1"
+  },
+  "c1-48-political-system/support/11/explanation": {
+    "text": "Une ressemblance : [[ebenso wie]].",
+    "source": "a34f1609"
+  },
+  "c1-48-political-system/support/11/translation": {
+    "text": "Tout comme l’Autriche, l’Allemagne est une république.",
+    "source": "eb277ab7"
+  },
+  "c1-48-political-system/support/12/answer": {
+    "text": "chaque pouvoir contrôle les autres",
+    "source": "7815d911"
+  },
+  "c1-48-political-system/support/12/distractors/0": {
+    "text": "le gouvernement contrôle tout le monde à lui seul",
+    "source": "7e8236e9"
+  },
+  "c1-48-political-system/support/12/distractors/1": {
+    "text": "de personne",
+    "source": "da83be4c"
+  },
+  "c1-48-political-system/support/12/explanation": {
+    "text": "Le Parlement, le gouvernement et la justice sont indépendants.",
+    "source": "76d0a864"
+  },
+  "c1-48-political-system/support/12/prompt": {
+    "text": "Qui contrôle qui dans la séparation des pouvoirs ?",
+    "source": "9217ed2b"
+  },
+  "c1-48-political-system/support/13/explanation": {
+    "text": "Le mot de liaison d’abord, puis le verbe.",
+    "source": "0106bfc7"
+  },
+  "c1-48-political-system/support/13/translation": {
+    "text": "Ici, au contraire, c’est le peuple qui vote.",
+    "source": "fe90b7d7"
+  },
+  "c1-48-political-system/support/14/answer": {
+    "text": "dans la constitution et les lois",
+    "source": "627290a1"
+  },
+  "c1-48-political-system/support/14/distractors/0": {
+    "text": "dans les lettres entre amis",
+    "source": "2164be0a"
+  },
+  "c1-48-political-system/support/14/distractors/1": {
+    "text": "dans les chansons",
+    "source": "4b3c362a"
+  },
+  "c1-48-political-system/support/14/explanation": {
+    "text": "C’est la procédure qui compte, pas la personne.",
+    "source": "9a453dab"
+  },
+  "c1-48-political-system/support/14/prompt": {
+    "text": "Où trouve-t-on souvent le Passiv ?",
+    "source": "b3927b79"
+  },
+  "c1-48-political-system/support/2/explanation": {
+    "text": "Ici, [[der Tag]] est une assemblée, au masculin.",
+    "source": "7e9e10be"
+  },
+  "c1-48-political-system/support/2/prompt": {
+    "text": "Complète avec un article : [[___ Bundestag tagt in Berlin.]]",
+    "source": "9774e610"
+  },
+  "c1-48-political-system/support/3/explanation": {
+    "text": "Passiv au passé : [[wurde … beschlossen]].",
+    "source": "f711dcf2"
+  },
+  "c1-48-political-system/support/3/translation": {
+    "text": "La nouvelle loi a été votée hier.",
+    "source": "7b9f60a0"
+  },
+  "c1-48-political-system/support/4/explanation": {
+    "text": "Le même sens : le Passiv : [[werden]] + Partizip II.",
+    "source": "cc7c3068"
+  },
+  "c1-48-political-system/support/4/translation": {
+    "text": "Les ministres sont proposés par le chancelier.",
+    "source": "5090c8f2"
+  },
+  "c1-48-political-system/support/5/explanation": {
+    "text": "L’agent au Passiv avec [[von]] + Dativ.",
+    "source": "4fddbbc8"
+  },
+  "c1-48-political-system/support/5/translation": {
+    "text": "Le président est élu directement par le peuple.",
+    "source": "b7446390"
+  },
+  "c1-48-political-system/support/6/explanation": {
+    "text": "Le même sens : [[zählen]] ← [[die Zählung]].",
+    "source": "71edaf54"
+  },
+  "c1-48-political-system/support/6/prompt": {
+    "text": "Quel est le style nominal correspondant ?",
+    "source": "c100e6d9"
+  },
+  "c1-48-political-system/support/7/explanation": {
+    "text": "Le nom qui vient de [[wählen]] : [[die Wahl]].",
+    "source": "27ec5661"
+  },
+  "c1-48-political-system/support/7/translation": {
+    "text": "L’élection du président a duré deux jours. (wählen)",
+    "source": "9450527d"
+  },
+  "c1-48-political-system/support/8/explanation": {
+    "text": "Un verbe ← un nom en [[-ung]].",
+    "source": "0f8b8e53"
+  },
+  "c1-48-political-system/support/8/prompt": {
+    "text": "Complète avec le nom tiré de [[gründen]] : [[Die ___ der Partei war 1998.]]",
+    "source": "d3d4bc05"
+  },
+  "c1-48-political-system/support/9/explanation": {
+    "text": "[[während]] pour le contraste.",
+    "source": "595cf835"
+  },
+  "c1-48-political-system/support/9/translation": {
+    "text": "Alors que les uns élisent directement, les autres passent par le Parlement.",
+    "source": "6c70ea3c"
+  },
+  "c1-48-political-system/title": {
+    "text": "Le système politique des trois pays",
+    "source": "be6831d6"
+  },
+  "word/der Abgeordnete/exampleTranslation": {
+    "text": "Le député a posé une courte question.",
+    "source": "eda4139d"
+  },
+  "word/der Abgeordnete/meaning": {
+    "text": "le député",
+    "source": "8aee73a0"
+  },
+  "word/der Bundeskanzler/exampleTranslation": {
+    "text": "Le chancelier fédéral se rend à Paris.",
+    "source": "714ee5d4"
+  },
+  "word/der Bundeskanzler/meaning": {
+    "text": "le chancelier fédéral",
+    "source": "25917a73"
+  },
+  "word/der Bundespräsident/exampleTranslation": {
+    "text": "Le président fédéral prononce un discours.",
+    "source": "4f058bb8"
+  },
+  "word/der Bundespräsident/meaning": {
+    "text": "le président fédéral",
+    "source": "dd5fcb6b"
+  },
+  "word/der Bundesrat/exampleTranslation": {
+    "text": "Le Bundesrat doit approuver la loi.",
+    "source": "fa61e784"
+  },
+  "word/der Bundesrat/meaning": {
+    "text": "le Bundesrat (chambre des Länder ; en Suisse : le gouvernement)",
+    "source": "b6f73e60"
+  },
+  "word/der Bundestag/exampleTranslation": {
+    "text": "Le Bundestag vote demain.",
+    "source": "bd9d9f19"
+  },
+  "word/der Bundestag/meaning": {
+    "text": "le Bundestag (parlement allemand)",
+    "source": "485ef2c6"
+  },
+  "word/der Föderalismus/exampleTranslation": {
+    "text": "Le fédéralisme donne beaucoup de pouvoir aux Länder.",
+    "source": "0b580a2c"
+  },
+  "word/der Föderalismus/meaning": {
+    "text": "le fédéralisme",
+    "source": "4920a0be"
+  },
+  "word/der Nationalrat/exampleTranslation": {
+    "text": "Le Conseil national siège aujourd’hui à Vienne.",
+    "source": "34bf8848"
+  },
+  "word/der Nationalrat/meaning": {
+    "text": "le Conseil national (en Autriche et en Suisse)",
+    "source": "04874bb9"
+  },
+  "word/der Volksentscheid/exampleTranslation": {
+    "text": "Il y a eu un référendum sur la construction.",
+    "source": "6590e0f2"
+  },
+  "word/der Volksentscheid/meaning": {
+    "text": "le référendum",
+    "source": "06b0d4e7"
+  },
+  "word/der Wahlkampf/exampleTranslation": {
+    "text": "Pendant la campagne électorale, on promet beaucoup.",
+    "source": "b86d504a"
+  },
+  "word/der Wahlkampf/meaning": {
+    "text": "la campagne électorale",
+    "source": "c23ff255"
+  },
+  "word/der Wähler/exampleTranslation": {
+    "text": "Chaque électeur a deux voix.",
+    "source": "7213fd93"
+  },
+  "word/der Wähler/meaning": {
+    "text": "l’électeur",
+    "source": "4d08b271"
+  },
+  "word/die Bundeskanzlerin/exampleTranslation": {
+    "text": "La chancelière fédérale répond aux questions.",
+    "source": "7c77b936"
+  },
+  "word/die Bundeskanzlerin/meaning": {
+    "text": "la chancelière fédérale",
+    "source": "becbe1e5"
+  },
+  "word/die Fraktion/exampleTranslation": {
+    "text": "Le plus grand groupe parlementaire a 200 sièges.",
+    "source": "8fcb08b9"
+  },
+  "word/die Fraktion/meaning": {
+    "text": "le groupe parlementaire",
+    "source": "491c7ed1"
+  },
+  "word/die Gewaltenteilung/exampleTranslation": {
+    "text": "Sans séparation des pouvoirs, il n’y a pas de démocratie.",
+    "source": "b57cf9e9"
+  },
+  "word/die Gewaltenteilung/meaning": {
+    "text": "la séparation des pouvoirs",
+    "source": "6eb68053"
+  },
+  "word/die Wahlbeteiligung/exampleTranslation": {
+    "text": "Le taux de participation n’a jamais été aussi élevé.",
+    "source": "13559c57"
+  },
+  "word/die Wahlbeteiligung/meaning": {
+    "text": "le taux de participation (aux élections)",
+    "source": "2e474c9c"
+  },
+  "word/föderal/exampleTranslation": {
+    "text": "La Suisse a une organisation très fédérale.",
+    "source": "c4748460"
+  },
+  "word/föderal/meaning": {
+    "text": "fédéral",
+    "source": "2cdd65b7"
+  }
+}

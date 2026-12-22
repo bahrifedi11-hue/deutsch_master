@@ -1,0 +1,434 @@
+{
+  "c1-45-culture-comparison/examples/0/translation": {
+    "text": "Là-bas, il est poli de refuser d’abord un cadeau.",
+    "source": "f95c5357"
+  },
+  "c1-45-culture-comparison/examples/1/translation": {
+    "text": "Ici, au contraire, on ouvre le cadeau tout de suite.",
+    "source": "7aee019b"
+  },
+  "c1-45-culture-comparison/examples/2/translation": {
+    "text": "Ce qui m’a d’abord surpris, je le trouve pratique aujourd’hui.",
+    "source": "e7896639"
+  },
+  "c1-45-culture-comparison/examples/3/translation": {
+    "text": "En ville, on a tendance à parler plus vite.",
+    "source": "0be9f10e"
+  },
+  "c1-45-culture-comparison/examples/4/translation": {
+    "text": "Chaque personne est plus que sa culture.",
+    "source": "0ca711cc"
+  },
+  "c1-45-culture-comparison/exercises/0/explanation": {
+    "text": "[[es ist üblich, … zu …]] = il est d’usage de.",
+    "source": "d7463b4e"
+  },
+  "c1-45-culture-comparison/exercises/0/translation": {
+    "text": "Dans certaines familles, il est d’usage de prier avant le repas.",
+    "source": "392ec214"
+  },
+  "c1-45-culture-comparison/exercises/1/explanation": {
+    "text": "[[viele meiner Kollegen]] décrit une expérience limitée.",
+    "source": "c18ca25f"
+  },
+  "c1-45-culture-comparison/exercises/1/prompt": {
+    "text": "Quelle phrase ne généralise pas ?",
+    "source": "f9f3b25c"
+  },
+  "c1-45-culture-comparison/exercises/2/explanation": {
+    "text": "L’expression fixe : [[meiner Erfahrung nach]].",
+    "source": "361efa7c"
+  },
+  "c1-45-culture-comparison/exercises/2/translation": {
+    "text": "D’après mon expérience, beaucoup de gens sont réservés au début.",
+    "source": "7b65179c"
+  },
+  "c1-45-culture-comparison/exercises/3/explanation": {
+    "text": "[[lässt sich nicht]] + l’infinitif = on ne peut pas.",
+    "source": "1f8c099a"
+  },
+  "c1-45-culture-comparison/exercises/3/translation": {
+    "text": "Malheureusement, on ne peut pas en faire une généralité.",
+    "source": "89183714"
+  },
+  "c1-45-culture-comparison/exercises/4/explanation": {
+    "text": "Le modèle : [[im Unterschied dazu]].",
+    "source": "c6f73790"
+  },
+  "c1-45-culture-comparison/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Im ___ dazu trinkt man dort Tee.]] (contrairement à cela)",
+    "source": "1d0c655a"
+  },
+  "c1-45-culture-comparison/quiz/0/translation": {
+    "text": "Chez nous, il est d’usage de raccompagner les invités à la porte.",
+    "source": "9521e30f"
+  },
+  "c1-45-culture-comparison/quiz/1/prompt": {
+    "text": "Comment améliorer cette phrase ?",
+    "source": "b8848785"
+  },
+  "c1-45-culture-comparison/quiz/2/answer": {
+    "text": "différentes choses selon la culture et la situation",
+    "source": "21881ad8"
+  },
+  "c1-45-culture-comparison/quiz/2/distractors/0": {
+    "text": "toujours l’accord",
+    "source": "be08845a"
+  },
+  "c1-45-culture-comparison/quiz/2/distractors/1": {
+    "text": "toujours la colère",
+    "source": "129c1a5e"
+  },
+  "c1-45-culture-comparison/quiz/2/prompt": {
+    "text": "Que peut signifier le silence ?",
+    "source": "1548c245"
+  },
+  "c1-45-culture-comparison/quiz/3/prompt": {
+    "text": "Quelle question change de point de vue ?",
+    "source": "94798326"
+  },
+  "c1-45-culture-comparison/quiz/4/translation": {
+    "text": "Là-bas, il n’est pas d’usage de téléphoner à voix haute.",
+    "source": "14780e2e"
+  },
+  "c1-45-culture-comparison/sections/0/phrases/0/translation": {
+    "text": "Dans beaucoup de pays, il est d’usage d’enlever ses chaussures.",
+    "source": "5cbbca6d"
+  },
+  "c1-45-culture-comparison/sections/0/title": {
+    "text": "Comment décrire une coutume ?",
+    "source": "d461c8e3"
+  },
+  "c1-45-culture-comparison/sections/1/body": {
+    "text": "On ne dit pas [[die Deutschen sind …]], mais [[viele]], [[tendenziell]], [[meiner Erfahrung nach]] :",
+    "source": "bb7e8802"
+  },
+  "c1-45-culture-comparison/sections/1/phrases/0/translation": {
+    "text": "D’après mon expérience, beaucoup de gens ici sont très ponctuels.",
+    "source": "72c83bb2"
+  },
+  "c1-45-culture-comparison/sections/1/phrases/1/translation": {
+    "text": "On ne peut pas en faire une généralité.",
+    "source": "d389073c"
+  },
+  "c1-45-culture-comparison/sections/1/title": {
+    "text": "Le danger de la généralisation",
+    "source": "8144e6e1"
+  },
+  "c1-45-culture-comparison/sections/2/body": {
+    "text": "La même phrase peut être d’une franchise aimable ici et impolie ailleurs. Et le silence peut signifier la réflexion, le refus ou le respect :",
+    "source": "df69d73a"
+  },
+  "c1-45-culture-comparison/sections/2/phrases/0/translation": {
+    "text": "Son silence ne signifiait pas l’accord, mais la réflexion.",
+    "source": "94dec561"
+  },
+  "c1-45-culture-comparison/sections/2/title": {
+    "text": "Direct ou indirect ?",
+    "source": "5d508c07"
+  },
+  "c1-45-culture-comparison/sections/3/body": {
+    "text": "On demande au lieu de juger : qu’est-ce que cela signifie chez vous ?",
+    "source": "b1290486"
+  },
+  "c1-45-culture-comparison/sections/3/phrases/0/translation": {
+    "text": "Puis-je demander ce que cela signifie chez vous ?",
+    "source": "388961ab"
+  },
+  "c1-45-culture-comparison/sections/3/title": {
+    "text": "Changer de point de vue",
+    "source": "dd670368"
+  },
+  "c1-45-culture-comparison/support/0/explanation": {
+    "text": "Après [[üblich]] vient [[zu]] + l’infinitif.",
+    "source": "6793e94e"
+  },
+  "c1-45-culture-comparison/support/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-45-culture-comparison/support/1/explanation": {
+    "text": "[[es gilt als]] = être considéré comme.",
+    "source": "28c5dbaf"
+  },
+  "c1-45-culture-comparison/support/1/translation": {
+    "text": "Là-bas, il est considéré comme impoli de montrer du doigt.",
+    "source": "54be7cd4"
+  },
+  "c1-45-culture-comparison/support/10/answer": {
+    "text": "on demande gentiment",
+    "source": "5ea94e73"
+  },
+  "c1-45-culture-comparison/support/10/distractors/0": {
+    "text": "on le prend pour un accord",
+    "source": "a8840afc"
+  },
+  "c1-45-culture-comparison/support/10/distractors/1": {
+    "text": "on part tout de suite",
+    "source": "09b2c960"
+  },
+  "c1-45-culture-comparison/support/10/explanation": {
+    "text": "Demander vaut mieux que deviner.",
+    "source": "3b4d4ce9"
+  },
+  "c1-45-culture-comparison/support/10/prompt": {
+    "text": "Comment vérifier le sens d’un silence ?",
+    "source": "76b2a056"
+  },
+  "c1-45-culture-comparison/support/11/answer": {
+    "text": "non",
+    "source": "8c6bcccd"
+  },
+  "c1-45-culture-comparison/support/11/distractors/0": {
+    "text": "oui, très volontiers",
+    "source": "df08ebf4"
+  },
+  "c1-45-culture-comparison/support/11/distractors/1": {
+    "text": "demain à huit heures",
+    "source": "11f00ce2"
+  },
+  "c1-45-culture-comparison/support/11/explanation": {
+    "text": "Un refus poli, sans le mot [[nein]].",
+    "source": "d55f205a"
+  },
+  "c1-45-culture-comparison/support/11/prompt": {
+    "text": "Que signifie souvent cette phrase dans une culture indirecte ?",
+    "source": "8d1b807d"
+  },
+  "c1-45-culture-comparison/support/12/explanation": {
+    "text": "On voit la situation par les yeux de l’autre.",
+    "source": "cda884ba"
+  },
+  "c1-45-culture-comparison/support/12/prompt": {
+    "text": "Quelle phrase change de point de vue ?",
+    "source": "9afe4d40"
+  },
+  "c1-45-culture-comparison/support/13/explanation": {
+    "text": "[[mit anderen Augen sehen]] = voir d’un autre point de vue.",
+    "source": "85fa589d"
+  },
+  "c1-45-culture-comparison/support/13/translation": {
+    "text": "Essaie donc de voir la chose avec leurs yeux.",
+    "source": "78382e93"
+  },
+  "c1-45-culture-comparison/support/14/explanation": {
+    "text": "On demande au lieu de juger.",
+    "source": "86ef1b55"
+  },
+  "c1-45-culture-comparison/support/14/translation": {
+    "text": "Puis-je demander ce que cela signifie ?",
+    "source": "5ab950ce"
+  },
+  "c1-45-culture-comparison/support/2/explanation": {
+    "text": "[[im Unterschied dazu]] = contrairement à cela.",
+    "source": "eaca8159"
+  },
+  "c1-45-culture-comparison/support/2/translation": {
+    "text": "Ici, on se serre la main. Là-bas, au contraire, on s’incline.",
+    "source": "22dd00d3"
+  },
+  "c1-45-culture-comparison/support/3/explanation": {
+    "text": "[[in manchen Ländern]] : sans généraliser.",
+    "source": "f4d1dc2c"
+  },
+  "c1-45-culture-comparison/support/3/translation": {
+    "text": "Dans certains pays, on dîne tard.",
+    "source": "98b4ad20"
+  },
+  "c1-45-culture-comparison/support/4/explanation": {
+    "text": "[[tendenziell]] = avoir tendance à.",
+    "source": "645f875f"
+  },
+  "c1-45-culture-comparison/support/4/prompt": {
+    "text": "Quel mot atténue une généralisation ?",
+    "source": "a2b699e2"
+  },
+  "c1-45-culture-comparison/support/5/explanation": {
+    "text": "[[viele meiner Freunde]] : on ne généralise pas à tout le monde.",
+    "source": "99ceca11"
+  },
+  "c1-45-culture-comparison/support/5/prompt": {
+    "text": "Quelle phrase décrit une expérience limitée ?",
+    "source": "04462ce6"
+  },
+  "c1-45-culture-comparison/support/6/explanation": {
+    "text": "On dit d’où vient notre avis.",
+    "source": "c77d819c"
+  },
+  "c1-45-culture-comparison/support/6/prompt": {
+    "text": "Complète avec un seul mot : [[Meiner ___ nach sind die Leute hier hilfsbereit.]] (d’après ce que j’ai vécu)",
+    "source": "9baff2c2"
+  },
+  "c1-45-culture-comparison/support/7/answer": {
+    "text": "cela cache les différences entre les individus",
+    "source": "90decc0c"
+  },
+  "c1-45-culture-comparison/support/7/distractors/0": {
+    "text": "parce que c’est long",
+    "source": "3a1f71a6"
+  },
+  "c1-45-culture-comparison/support/7/distractors/1": {
+    "text": "parce que ce n’est permis que pour plaisanter",
+    "source": "b0e0d666"
+  },
+  "c1-45-culture-comparison/support/7/explanation": {
+    "text": "Chaque personne est plus que sa culture.",
+    "source": "0ca711cc"
+  },
+  "c1-45-culture-comparison/support/7/prompt": {
+    "text": "Pourquoi est-il dangereux de généraliser ?",
+    "source": "e9c74d59"
+  },
+  "c1-45-culture-comparison/support/8/answer": {
+    "text": "comme de la franchise ici, comme de l’impolitesse ailleurs",
+    "source": "f00571a3"
+  },
+  "c1-45-culture-comparison/support/8/distractors/0": {
+    "text": "comme un compliment partout",
+    "source": "e85d1159"
+  },
+  "c1-45-culture-comparison/support/8/distractors/1": {
+    "text": "comme une insulte partout",
+    "source": "746129d1"
+  },
+  "c1-45-culture-comparison/support/8/explanation": {
+    "text": "La franchise varie d’un endroit à l’autre.",
+    "source": "cd5c1757"
+  },
+  "c1-45-culture-comparison/support/8/prompt": {
+    "text": "Comment cette phrase est-elle comprise ?",
+    "source": "05dcdff7"
+  },
+  "c1-45-culture-comparison/support/9/explanation": {
+    "text": "Après une négation : [[sondern]].",
+    "source": "5c2c88c2"
+  },
+  "c1-45-culture-comparison/support/9/translation": {
+    "text": "Il n’a rien dit. Son silence n’était pas un oui, mais un non poli.",
+    "source": "1bee64e7"
+  },
+  "c1-45-culture-comparison/title": {
+    "text": "Comparer des cultures sans juger",
+    "source": "4b791ae9"
+  },
+  "word/anpassungsfähig/exampleTranslation": {
+    "text": "Les enfants s’adaptent en général facilement.",
+    "source": "6605875e"
+  },
+  "word/anpassungsfähig/meaning": {
+    "text": "qui s’adapte facilement",
+    "source": "0b853f92"
+  },
+  "word/befremden/exampleTranslation": {
+    "text": "De telles questions peuvent déconcerter les invités.",
+    "source": "d304d214"
+  },
+  "word/befremden/meaning": {
+    "text": "surprendre, déconcerter",
+    "source": "90a1e41c"
+  },
+  "word/der Kulturschock/exampleTranslation": {
+    "text": "Au bout de deux semaines est venu le choc culturel.",
+    "source": "f0a4f665"
+  },
+  "word/der Kulturschock/meaning": {
+    "text": "le choc culturel",
+    "source": "6229d627"
+  },
+  "word/der Perspektivwechsel/exampleTranslation": {
+    "text": "Changer de point de vue aide dans chaque dispute.",
+    "source": "c9f6f245"
+  },
+  "word/der Perspektivwechsel/meaning": {
+    "text": "le changement de point de vue",
+    "source": "0afea674"
+  },
+  "word/die Direktheit/exampleTranslation": {
+    "text": "Son franc-parler m’a d’abord effrayé.",
+    "source": "cccacf44"
+  },
+  "word/die Direktheit/meaning": {
+    "text": "le franc-parler, la franchise",
+    "source": "270ccd2f"
+  },
+  "word/die Gepflogenheit/exampleTranslation": {
+    "text": "La longue poignée de main est un vieil usage.",
+    "source": "c05650f1"
+  },
+  "word/die Gepflogenheit/meaning": {
+    "text": "l’usage, la coutume",
+    "source": "fc643c0e"
+  },
+  "word/die Offenheit/exampleTranslation": {
+    "text": "L’ouverture à la nouveauté aide à apprendre.",
+    "source": "14c4e412"
+  },
+  "word/die Offenheit/meaning": {
+    "text": "l’ouverture (d’esprit)",
+    "source": "6a6a0831"
+  },
+  "word/die Verallgemeinerung/exampleTranslation": {
+    "text": "« Tous les hommes mentent » est une généralisation.",
+    "source": "06e3caa8"
+  },
+  "word/die Verallgemeinerung/meaning": {
+    "text": "la généralisation",
+    "source": "45ef3dcb"
+  },
+  "word/gastfreundlich/exampleTranslation": {
+    "text": "Les gens du village sont très accueillants.",
+    "source": "08477d6b"
+  },
+  "word/gastfreundlich/meaning": {
+    "text": "hospitalier, accueillant",
+    "source": "13dc57bd"
+  },
+  "word/interkulturell/exampleTranslation": {
+    "text": "Les équipes interculturelles ont besoin de plus de temps au début.",
+    "source": "5cdf3bd1"
+  },
+  "word/interkulturell/meaning": {
+    "text": "interculturel",
+    "source": "842b2c15"
+  },
+  "word/unmissverständlich/exampleTranslation": {
+    "text": "Sa réponse était sans équivoque : non !",
+    "source": "acc3514b"
+  },
+  "word/unmissverständlich/meaning": {
+    "text": "sans équivoque",
+    "source": "bccfd437"
+  },
+  "word/unüblich/exampleTranslation": {
+    "text": "Des visites aussi tardives sont inhabituelles chez nous.",
+    "source": "fca31bda"
+  },
+  "word/unüblich/meaning": {
+    "text": "inhabituel",
+    "source": "1a41f642"
+  },
+  "word/verallgemeinern/exampleTranslation": {
+    "text": "On ne devrait pas généraliser ce genre de choses.",
+    "source": "80ac6cb9"
+  },
+  "word/verallgemeinern/meaning": {
+    "text": "généraliser",
+    "source": "75c39433"
+  },
+  "word/weltoffen/exampleTranslation": {
+    "text": "La ville se veut jeune et ouverte sur le monde.",
+    "source": "8f8e1d69"
+  },
+  "word/weltoffen/meaning": {
+    "text": "ouvert sur le monde",
+    "source": "7c96d6be"
+  },
+  "word/üblich/exampleTranslation": {
+    "text": "Ici, il est d’usage de donner un pourboire.",
+    "source": "be0a23fe"
+  },
+  "word/üblich/meaning": {
+    "text": "d’usage, courant",
+    "source": "4890bc44"
+  }
+}

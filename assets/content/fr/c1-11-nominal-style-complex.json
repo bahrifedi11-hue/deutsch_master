@@ -1,0 +1,414 @@
+{
+  "c1-11-nominal-style-complex/examples/0/translation": {
+    "text": "La vérification des demandes par l’administration prend des semaines.",
+    "source": "91ae8131"
+  },
+  "c1-11-nominal-style-complex/examples/1/translation": {
+    "text": "Conformément à la loi, c’est l’instance supérieure qui décide.",
+    "source": "78b6977c"
+  },
+  "c1-11-nominal-style-complex/examples/2/translation": {
+    "text": "Il reste difficile de mettre des logements à disposition.",
+    "source": "ca5021e0"
+  },
+  "c1-11-nominal-style-complex/examples/3/translation": {
+    "text": "Une avocate se charge de l’exécution du contrat.",
+    "source": "d03f3211"
+  },
+  "c1-11-nominal-style-complex/examples/4/translation": {
+    "text": "Les conditions générales se sont améliorées.",
+    "source": "63625a5b"
+  },
+  "c1-11-nominal-style-complex/exercises/0/explanation": {
+    "text": "Le nom après [[durch]] est le sujet, et le nom au Genitiv est l’objet.",
+    "source": "4e778329"
+  },
+  "c1-11-nominal-style-complex/exercises/0/prompt": {
+    "text": "Quelle phrase verbale correspond ?",
+    "source": "6d7f373d"
+  },
+  "c1-11-nominal-style-complex/exercises/1/explanation": {
+    "text": "En style nominal, le sujet se met avec [[durch]] + Akkusativ.",
+    "source": "c8321b93"
+  },
+  "c1-11-nominal-style-complex/exercises/1/translation": {
+    "text": "la découverte de la planète par une étudiante",
+    "source": "01e3fe6a"
+  },
+  "c1-11-nominal-style-complex/exercises/2/explanation": {
+    "text": "Un nom pluriel sans article : on utilise [[von]] au lieu du Genitiv.",
+    "source": "211aa431"
+  },
+  "c1-11-nominal-style-complex/exercises/2/translation": {
+    "text": "l’approvisionnement en denrées alimentaires",
+    "source": "eb3e715e"
+  },
+  "c1-11-nominal-style-complex/exercises/3/explanation": {
+    "text": "Style verbal : [[durchführen]] est à particule, et la particule est à la fin.",
+    "source": "5fb624dd"
+  },
+  "c1-11-nominal-style-complex/exercises/3/translation": {
+    "text": "L’administration effectue le contrôle demain.",
+    "source": "90f9552f"
+  },
+  "c1-11-nominal-style-complex/exercises/4/explanation": {
+    "text": "On transforme ainsi : [[das Projekt → des Projekts]].",
+    "source": "e799e9ac"
+  },
+  "c1-11-nominal-style-complex/exercises/4/prompt": {
+    "text": "Complète avec un article au Genitiv : [[die Durchführung ___ Projekts]]",
+    "source": "6af69b2c"
+  },
+  "c1-11-nominal-style-complex/quiz/0/translation": {
+    "text": "la destruction du pont par la tempête",
+    "source": "56c80e69"
+  },
+  "c1-11-nominal-style-complex/quiz/1/prompt": {
+    "text": "Quelle phrase verbale correspond ?",
+    "source": "6d7f373d"
+  },
+  "c1-11-nominal-style-complex/quiz/2/translation": {
+    "text": "l’examen de contrats",
+    "source": "60b52963"
+  },
+  "c1-11-nominal-style-complex/quiz/3/prompt": {
+    "text": "Quelle expression est la plus lourde pour le lecteur ?",
+    "source": "4c7021ff"
+  },
+  "c1-11-nominal-style-complex/quiz/4/translation": {
+    "text": "L’administration vérifie toutes les demandes.",
+    "source": "90d1896a"
+  },
+  "c1-11-nominal-style-complex/sections/0/body": {
+    "text": "Dans la langue administrative, les noms se suivent au Genitiv. On les lit de gauche à droite, chaque nom dépendant du précédent :",
+    "source": "d59980d4"
+  },
+  "c1-11-nominal-style-complex/sections/0/phrases/0/translation": {
+    "text": "la réalisation de la vérification des résultats",
+    "source": "fcce365d"
+  },
+  "c1-11-nominal-style-complex/sections/0/title": {
+    "text": "Une chaîne de noms",
+    "source": "2e98073d"
+  },
+  "c1-11-nominal-style-complex/sections/1/body": {
+    "text": "On se demande : quel est le vrai verbe ? Et qui est le sujet ?",
+    "source": "0d6c02a4"
+  },
+  "c1-11-nominal-style-complex/sections/1/phrases/0/translation": {
+    "text": "La réalisation du contrôle est assurée par l’administration. → L’administration effectue le contrôle.",
+    "source": "708290ed"
+  },
+  "c1-11-nominal-style-complex/sections/1/title": {
+    "text": "On les remplace par des verbes",
+    "source": "8a8464b7"
+  },
+  "c1-11-nominal-style-complex/sections/2/body": {
+    "text": "L’objet se met au Genitiv (ou avec [[von]] sans article), et le sujet avec [[durch]] + Akkusativ :",
+    "source": "256930bd"
+  },
+  "c1-11-nominal-style-complex/sections/2/phrases/0/translation": {
+    "text": "la découverte de l’île par un marin",
+    "source": "19ec3577"
+  },
+  "c1-11-nominal-style-complex/sections/2/phrases/1/translation": {
+    "text": "l’approvisionnement en médicaments",
+    "source": "aeec6cb9"
+  },
+  "c1-11-nominal-style-complex/sections/2/title": {
+    "text": "L’objet et le sujet du verbe en style nominal",
+    "source": "cd9e98c6"
+  },
+  "c1-11-nominal-style-complex/sections/3/body": {
+    "text": "Plus de deux noms au Genitiv à la suite sont difficiles à comprendre. Un bon texte mélange les deux styles :",
+    "source": "4737ed54"
+  },
+  "c1-11-nominal-style-complex/sections/3/phrases/0/translation": {
+    "text": "L’administration examine les demandes et met l’argent à disposition.",
+    "source": "596a80d8"
+  },
+  "c1-11-nominal-style-complex/sections/3/title": {
+    "text": "Quand est-ce trop lourd ?",
+    "source": "0cb0f5f8"
+  },
+  "c1-11-nominal-style-complex/support/0/explanation": {
+    "text": "Le sujet avec [[durch]].",
+    "source": "b179084d"
+  },
+  "c1-11-nominal-style-complex/support/0/translation": {
+    "text": "la fondation de l’association par trois femmes",
+    "source": "344ce7f0"
+  },
+  "c1-11-nominal-style-complex/support/1/answer": {
+    "text": "la police",
+    "source": "24ab8964"
+  },
+  "c1-11-nominal-style-complex/support/1/distractors/0": {
+    "text": "les témoins",
+    "source": "ca607a49"
+  },
+  "c1-11-nominal-style-complex/support/1/distractors/1": {
+    "text": "on ne sait pas",
+    "source": "230491b2"
+  },
+  "c1-11-nominal-style-complex/support/1/explanation": {
+    "text": "Ce qui vient après [[durch]] est le sujet.",
+    "source": "97f99e64"
+  },
+  "c1-11-nominal-style-complex/support/1/prompt": {
+    "text": "Qui est le vrai sujet ici ?",
+    "source": "ae9ad06b"
+  },
+  "c1-11-nominal-style-complex/support/10/explanation": {
+    "text": "[[die Reise]] au Genitiv : [[der Reise]].",
+    "source": "1d04ba23"
+  },
+  "c1-11-nominal-style-complex/support/10/prompt": {
+    "text": "Complète avec un article : [[die Planung ___ Reise]] (Genitiv)",
+    "source": "0cd0e53c"
+  },
+  "c1-11-nominal-style-complex/support/11/explanation": {
+    "text": "Un seul verbe clair au lieu de trois noms.",
+    "source": "2c68f78b"
+  },
+  "c1-11-nominal-style-complex/support/11/prompt": {
+    "text": "Comment alléger cette phrase ?",
+    "source": "1d6c1002"
+  },
+  "c1-11-nominal-style-complex/support/12/answer": {
+    "text": "on en transforme certains en verbes",
+    "source": "b17921c1"
+  },
+  "c1-11-nominal-style-complex/support/12/distractors/0": {
+    "text": "on ajoute un cinquième nom",
+    "source": "2a28091d"
+  },
+  "c1-11-nominal-style-complex/support/12/distractors/1": {
+    "text": "on supprime tous les articles",
+    "source": "d3e626b6"
+  },
+  "c1-11-nominal-style-complex/support/12/explanation": {
+    "text": "Les verbes montrent qui fait quoi.",
+    "source": "7cd83fb6"
+  },
+  "c1-11-nominal-style-complex/support/12/prompt": {
+    "text": "Que fait-on d’une chaîne de quatre noms ?",
+    "source": "1424e3c1"
+  },
+  "c1-11-nominal-style-complex/support/13/answer": {
+    "text": "dans une lettre de l’administration",
+    "source": "731f7c55"
+  },
+  "c1-11-nominal-style-complex/support/13/distractors/0": {
+    "text": "dans une conversation avec un enfant",
+    "source": "ae6543ad"
+  },
+  "c1-11-nominal-style-complex/support/13/distractors/1": {
+    "text": "sur une carte d’anniversaire",
+    "source": "107e8353"
+  },
+  "c1-11-nominal-style-complex/support/13/explanation": {
+    "text": "Un style nominal lourd : la langue administrative.",
+    "source": "0ca1b4cf"
+  },
+  "c1-11-nominal-style-complex/support/13/prompt": {
+    "text": "Où cette phrase convient-elle ?",
+    "source": "63983ebc"
+  },
+  "c1-11-nominal-style-complex/support/14/explanation": {
+    "text": "La phrase verbale a un sujet clair.",
+    "source": "f33fdfcf"
+  },
+  "c1-11-nominal-style-complex/support/14/prompt": {
+    "text": "Quelle phrase est plus facile à comprendre ?",
+    "source": "f1f60d5d"
+  },
+  "c1-11-nominal-style-complex/support/2/explanation": {
+    "text": "Le sujet avec [[durch]] + Akkusativ.",
+    "source": "7a545e3b"
+  },
+  "c1-11-nominal-style-complex/support/2/prompt": {
+    "text": "Complète avec une préposition : [[die Kritik am Plan ___ die Opposition]] (le sujet)",
+    "source": "3296c12a"
+  },
+  "c1-11-nominal-style-complex/support/3/explanation": {
+    "text": "Le nom [[Beschaffung]] vient du verbe [[beschaffen]].",
+    "source": "a48d793f"
+  },
+  "c1-11-nominal-style-complex/support/3/prompt": {
+    "text": "Quelle phrase verbale correspond ?",
+    "source": "6d7f373d"
+  },
+  "c1-11-nominal-style-complex/support/4/explanation": {
+    "text": "[[abwickeln]] est séparable : [[man wickelt … ab]].",
+    "source": "eaefa846"
+  },
+  "c1-11-nominal-style-complex/support/4/translation": {
+    "text": "Le règlement est rapide. → On règle tout rapidement.",
+    "source": "1a503167"
+  },
+  "c1-11-nominal-style-complex/support/5/explanation": {
+    "text": "[[bereitstellen]] est à particule : [[bereit]] à la fin.",
+    "source": "58185219"
+  },
+  "c1-11-nominal-style-complex/support/5/translation": {
+    "text": "Nous mettons l’argent immédiatement à disposition.",
+    "source": "cb21bb57"
+  },
+  "c1-11-nominal-style-complex/support/6/explanation": {
+    "text": "Le verbe + [[-ung]] : un nom féminin.",
+    "source": "fd1341a1"
+  },
+  "c1-11-nominal-style-complex/support/6/prompt": {
+    "text": "Transforme le verbe en nom : [[Wir überprüfen den Plan. → die ___ des Plans]]",
+    "source": "aa91f4a3"
+  },
+  "c1-11-nominal-style-complex/support/7/explanation": {
+    "text": "L’objet se met au Genitiv : [[des Romans]].",
+    "source": "a1af6b40"
+  },
+  "c1-11-nominal-style-complex/support/7/translation": {
+    "text": "la traduction du roman",
+    "source": "bc2e146c"
+  },
+  "c1-11-nominal-style-complex/support/8/explanation": {
+    "text": "Un pluriel sans article : [[von]] + Dativ.",
+    "source": "b0e01616"
+  },
+  "c1-11-nominal-style-complex/support/8/translation": {
+    "text": "l’invitation d’hôtes",
+    "source": "4707fd19"
+  },
+  "c1-11-nominal-style-complex/support/9/explanation": {
+    "text": "L’objet vient après le nom, au Genitiv.",
+    "source": "b8fdd417"
+  },
+  "c1-11-nominal-style-complex/support/9/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-11-nominal-style-complex/title": {
+    "text": "Le style nominal complexe et comment le dénouer",
+    "source": "7a353252"
+  },
+  "word/abwickeln/exampleTranslation": {
+    "text": "Nous pouvons traiter la commande rapidement.",
+    "source": "823e7ca5"
+  },
+  "word/abwickeln/meaning": {
+    "text": "traiter, exécuter (une affaire)",
+    "source": "cbf2592e"
+  },
+  "word/bereitstellen/exampleTranslation": {
+    "text": "La ville veut mettre plus de logements à disposition.",
+    "source": "fe396232"
+  },
+  "word/bereitstellen/meaning": {
+    "text": "mettre à disposition",
+    "source": "27e12774"
+  },
+  "word/beschaffen/exampleTranslation": {
+    "text": "Il a pu se procurer tous les papiers.",
+    "source": "bce91f16"
+  },
+  "word/beschaffen/meaning": {
+    "text": "se procurer, obtenir",
+    "source": "91990aac"
+  },
+  "word/der Verwaltungsakt/exampleTranslation": {
+    "text": "On peut faire opposition à une décision administrative.",
+    "source": "d5512068"
+  },
+  "word/der Verwaltungsakt/meaning": {
+    "text": "l’acte administratif, la décision administrative",
+    "source": "064bd6e2"
+  },
+  "word/die Abwicklung/exampleTranslation": {
+    "text": "La vente est traitée par la banque.",
+    "source": "344ffb6d"
+  },
+  "word/die Abwicklung/meaning": {
+    "text": "le traitement, l’exécution (d’une affaire)",
+    "source": "0a083b75"
+  },
+  "word/die Bereitstellung/exampleTranslation": {
+    "text": "La mise à disposition des données prend une heure.",
+    "source": "cda7e544"
+  },
+  "word/die Bereitstellung/meaning": {
+    "text": "la mise à disposition",
+    "source": "99cb2e3a"
+  },
+  "word/die Beschaffung/exampleTranslation": {
+    "text": "Se procurer les pièces de rechange a coûté cher.",
+    "source": "4f2a993a"
+  },
+  "word/die Beschaffung/meaning": {
+    "text": "l’approvisionnement, l’acquisition",
+    "source": "0899c3ab"
+  },
+  "word/die Durchführung/exampleTranslation": {
+    "text": "Il nous faut deux jours pour réaliser l’expérience.",
+    "source": "a5f89561"
+  },
+  "word/die Durchführung/meaning": {
+    "text": "la réalisation, l’exécution",
+    "source": "64a77c46"
+  },
+  "word/die Inanspruchnahme/exampleTranslation": {
+    "text": "Le recours au service de conseil est gratuit.",
+    "source": "0e3bb846"
+  },
+  "word/die Inanspruchnahme/meaning": {
+    "text": "le recours (à un service)",
+    "source": "7b2fd390"
+  },
+  "word/die Instanz/exampleTranslation": {
+    "text": "L’affaire passe à l’instance supérieure.",
+    "source": "14556818"
+  },
+  "word/die Instanz/meaning": {
+    "text": "l’instance (tribunal, administration)",
+    "source": "5eac43a2"
+  },
+  "word/die Maßgabe/exampleTranslation": {
+    "text": "L’argent est réparti conformément au contrat.",
+    "source": "ef9aca85"
+  },
+  "word/die Maßgabe/meaning": {
+    "text": "les termes, la mesure prescrite (« conformément à »)",
+    "source": "9cd24326"
+  },
+  "word/die Rahmenbedingung/exampleTranslation": {
+    "text": "Chaque condition doit être clarifiée.",
+    "source": "c6bcf8db"
+  },
+  "word/die Rahmenbedingung/meaning": {
+    "text": "la condition générale, le cadre",
+    "source": "01c92b3c"
+  },
+  "word/die Überprüfung/exampleTranslation": {
+    "text": "La vérification n’a révélé aucune erreur.",
+    "source": "cb185c24"
+  },
+  "word/die Überprüfung/meaning": {
+    "text": "la vérification, le contrôle",
+    "source": "6db31dac"
+  },
+  "word/durchführen/exampleTranslation": {
+    "text": "La clinique veut réaliser une nouvelle étude.",
+    "source": "a55aa754"
+  },
+  "word/durchführen/meaning": {
+    "text": "effectuer, réaliser",
+    "source": "cf664711"
+  },
+  "word/maßgeblich/exampleTranslation": {
+    "text": "Elle a joué un rôle déterminant dans ce succès.",
+    "source": "ca6b9205"
+  },
+  "word/maßgeblich/meaning": {
+    "text": "déterminant, décisif",
+    "source": "ee2b2af6"
+  }
+}

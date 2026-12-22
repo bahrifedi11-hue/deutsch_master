@@ -1,0 +1,422 @@
+{
+  "c1-38-defining-classifying/examples/0/translation": {
+    "text": "Par évolution, on entend le lent développement des êtres vivants.",
+    "source": "4962f3d1"
+  },
+  "c1-38-defining-classifying/examples/1/translation": {
+    "text": "Le groupe comprend environ 40 espèces.",
+    "source": "dc22cbd7"
+  },
+  "c1-38-defining-classifying/examples/2/translation": {
+    "text": "Les serpents font partie des reptiles.",
+    "source": "899cd65c"
+  },
+  "c1-38-defining-classifying/examples/3/translation": {
+    "text": "Cette caractéristique est absente chez les oiseaux.",
+    "source": "e2e95a18"
+  },
+  "c1-38-defining-classifying/examples/4/translation": {
+    "text": "« Fruits » est le terme générique pour les pommes, les poires et les prunes.",
+    "source": "51fa9d64"
+  },
+  "c1-38-defining-classifying/exercises/0/explanation": {
+    "text": "Le modèle : [[unter … versteht man …]]",
+    "source": "e182f14b"
+  },
+  "c1-38-defining-classifying/exercises/0/translation": {
+    "text": "Par reptile, on entend un animal à la peau sèche.",
+    "source": "528cecb5"
+  },
+  "c1-38-defining-classifying/exercises/1/explanation": {
+    "text": "Le même sens : [[zählen zu]] + Dativ.",
+    "source": "492a4719"
+  },
+  "c1-38-defining-classifying/exercises/1/translation": {
+    "text": "Le dauphin compte parmi les mammifères.",
+    "source": "f3e75041"
+  },
+  "c1-38-defining-classifying/exercises/2/explanation": {
+    "text": "Le même sens : [[einteilen in]] + Akkusativ.",
+    "source": "e3d4df57"
+  },
+  "c1-38-defining-classifying/exercises/2/translation": {
+    "text": "On peut diviser les plantes en plusieurs groupes.",
+    "source": "26fc3e25"
+  },
+  "c1-38-defining-classifying/exercises/3/explanation": {
+    "text": "La catégorie générale ([[Werkzeug]]), puis la différence ([[zum Schneiden]]).",
+    "source": "2e106e5a"
+  },
+  "c1-38-defining-classifying/exercises/3/prompt": {
+    "text": "Quelle définition est bonne ?",
+    "source": "78d858bd"
+  },
+  "c1-38-defining-classifying/exercises/4/explanation": {
+    "text": "Le même sens : [[gelten als]] + Nominativ.",
+    "source": "a550119c"
+  },
+  "c1-38-defining-classifying/exercises/4/translation": {
+    "text": "Le lion passe pour le roi des animaux.",
+    "source": "fa040372"
+  },
+  "c1-38-defining-classifying/quiz/0/translation": {
+    "text": "On qualifie la chauve-souris de mammifère.",
+    "source": "5a948350"
+  },
+  "c1-38-defining-classifying/quiz/1/translation": {
+    "text": "Par écosystème, on entend l’ensemble formé par les êtres vivants et leur milieu.",
+    "source": "96d14df4"
+  },
+  "c1-38-defining-classifying/quiz/2/translation": {
+    "text": "Les roses font partie des fleurs.",
+    "source": "d700b3c1"
+  },
+  "c1-38-defining-classifying/quiz/3/answer": {
+    "text": "elle définit le mot par lui-même",
+    "source": "2c6af267"
+  },
+  "c1-38-defining-classifying/quiz/3/distractors/0": {
+    "text": "elle est trop longue",
+    "source": "72b886db"
+  },
+  "c1-38-defining-classifying/quiz/3/distractors/1": {
+    "text": "elle cite une source",
+    "source": "816007bb"
+  },
+  "c1-38-defining-classifying/quiz/3/prompt": {
+    "text": "Quel est le défaut de cette définition ?",
+    "source": "49542b34"
+  },
+  "c1-38-defining-classifying/quiz/4/translation": {
+    "text": "La liste comprend toutes les espèces connues.",
+    "source": "b6d4db10"
+  },
+  "c1-38-defining-classifying/sections/0/body": {
+    "text": "Trois modèles fixes :",
+    "source": "1b8c5c91"
+  },
+  "c1-38-defining-classifying/sections/0/phrases/0/translation": {
+    "text": "Par mammifère, on entend un animal qui allaite ses petits.",
+    "source": "31ec790c"
+  },
+  "c1-38-defining-classifying/sections/0/phrases/1/translation": {
+    "text": "On qualifie la baleine de mammifère.",
+    "source": "fd1c4eb9"
+  },
+  "c1-38-defining-classifying/sections/0/phrases/2/translation": {
+    "text": "Le chien passe pour fidèle.",
+    "source": "7230b9f2"
+  },
+  "c1-38-defining-classifying/sections/0/title": {
+    "text": "La définition",
+    "source": "65a883b6"
+  },
+  "c1-38-defining-classifying/sections/1/body": {
+    "text": "D’abord la catégorie générale, puis ce qui la distingue des autres :",
+    "source": "5e41bc77"
+  },
+  "c1-38-defining-classifying/sections/1/phrases/0/translation": {
+    "text": "Une chaise est un meuble sur lequel une personne peut s’asseoir.",
+    "source": "5bb843a3"
+  },
+  "c1-38-defining-classifying/sections/1/title": {
+    "text": "Une bonne définition",
+    "source": "5dff49e2"
+  },
+  "c1-38-defining-classifying/sections/2/body": {
+    "text": "[[sich einteilen lassen in]] + Akkusativ · [[umfassen]] + Akkusativ · [[zählen zu]] et [[gehören zu]] + Dativ :",
+    "source": "54fddd8e"
+  },
+  "c1-38-defining-classifying/sections/2/phrases/0/translation": {
+    "text": "On peut diviser les animaux en deux groupes.",
+    "source": "0cb53d8a"
+  },
+  "c1-38-defining-classifying/sections/2/phrases/1/translation": {
+    "text": "Le chat compte parmi les prédateurs.",
+    "source": "e29c6042"
+  },
+  "c1-38-defining-classifying/sections/2/title": {
+    "text": "La classification",
+    "source": "2ee07a4e"
+  },
+  "c1-38-defining-classifying/sections/3/body": {
+    "text": "On ne définit pas un mot par lui-même, ni seulement par un exemple :",
+    "source": "91d9c233"
+  },
+  "c1-38-defining-classifying/sections/3/phrases/0/translation": {
+    "text": "Faux : un enseignant est quelqu’un qui enseigne.",
+    "source": "115a64d6"
+  },
+  "c1-38-defining-classifying/sections/3/title": {
+    "text": "Des erreurs fréquentes",
+    "source": "43f5edd4"
+  },
+  "c1-38-defining-classifying/support/0/explanation": {
+    "text": "Le même sens : [[gelten als]].",
+    "source": "2c88878a"
+  },
+  "c1-38-defining-classifying/support/0/translation": {
+    "text": "Il est considéré comme le meilleur connaisseur des oiseaux.",
+    "source": "9d3bdeb5"
+  },
+  "c1-38-defining-classifying/support/1/explanation": {
+    "text": "Le modèle : [[unter … versteht man]].",
+    "source": "8cd4425b"
+  },
+  "c1-38-defining-classifying/support/1/prompt": {
+    "text": "Complète avec un seul mot : [[Unter Lyrik ___ man Gedichte.]]",
+    "source": "47111ddd"
+  },
+  "c1-38-defining-classifying/support/10/explanation": {
+    "text": "Ce sont tous des instruments de musique.",
+    "source": "d2c988f9"
+  },
+  "c1-38-defining-classifying/support/10/prompt": {
+    "text": "Quel est le terme générique pour [[Geige, Flöte, Trommel]] ?",
+    "source": "f3e27799"
+  },
+  "c1-38-defining-classifying/support/11/explanation": {
+    "text": "La caractéristique distinctive n’existe pas chez les autres.",
+    "source": "5f8a0e25"
+  },
+  "c1-38-defining-classifying/support/11/prompt": {
+    "text": "Qu’est-ce qui distingue les oiseaux ?",
+    "source": "040217ac"
+  },
+  "c1-38-defining-classifying/support/12/answer": {
+    "text": "elle donne un exemple sans définition",
+    "source": "7a13484c"
+  },
+  "c1-38-defining-classifying/support/12/distractors/0": {
+    "text": "elle définit le mot par lui-même",
+    "source": "2c6af267"
+  },
+  "c1-38-defining-classifying/support/12/distractors/1": {
+    "text": "il n’y a pas d’erreur",
+    "source": "495f511e"
+  },
+  "c1-38-defining-classifying/support/12/explanation": {
+    "text": "L’exemple vient après la définition, pas à sa place.",
+    "source": "fd95462e"
+  },
+  "c1-38-defining-classifying/support/12/prompt": {
+    "text": "Quel est le défaut de cette définition ?",
+    "source": "49542b34"
+  },
+  "c1-38-defining-classifying/support/13/explanation": {
+    "text": "La différence est dans une relative, et le relatif est sujet masculin.",
+    "source": "1dba9d6e"
+  },
+  "c1-38-defining-classifying/support/13/translation": {
+    "text": "Le manchot est un oiseau qui ne sait pas voler.",
+    "source": "9a0059e6"
+  },
+  "c1-38-defining-classifying/support/14/explanation": {
+    "text": "[[nach]] + Dativ = selon (le critère de classement).",
+    "source": "00b8c691"
+  },
+  "c1-38-defining-classifying/support/14/translation": {
+    "text": "On peut classer les animaux selon leur taille.",
+    "source": "83890f01"
+  },
+  "c1-38-defining-classifying/support/2/explanation": {
+    "text": "Le Passiv avec [[als]] : [[wird als … bezeichnet]].",
+    "source": "2c470a23"
+  },
+  "c1-38-defining-classifying/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-38-defining-classifying/support/3/explanation": {
+    "text": "[[unter]] + Dativ, puis le verbe, puis [[man]].",
+    "source": "f2d480d0"
+  },
+  "c1-38-defining-classifying/support/3/translation": {
+    "text": "Par forêt, on entend un grand nombre d’arbres.",
+    "source": "3caa1e45"
+  },
+  "c1-38-defining-classifying/support/4/explanation": {
+    "text": "Le même sens : [[einteilen in]] + Akkusativ.",
+    "source": "e3d4df57"
+  },
+  "c1-38-defining-classifying/support/4/translation": {
+    "text": "On peut diviser les livres en romans et ouvrages documentaires.",
+    "source": "56e2445e"
+  },
+  "c1-38-defining-classifying/support/5/explanation": {
+    "text": "[[umfassen]] + Akkusativ = comprendre, inclure.",
+    "source": "d2b0c0ff"
+  },
+  "c1-38-defining-classifying/support/5/translation": {
+    "text": "Le cours comprend dix unités.",
+    "source": "0e81a87f"
+  },
+  "c1-38-defining-classifying/support/6/explanation": {
+    "text": "Le même sens : [[zählen zu]] + Dativ.",
+    "source": "492a4719"
+  },
+  "c1-38-defining-classifying/support/6/translation": {
+    "text": "L’Autriche compte parmi les pays alpins.",
+    "source": "62a13537"
+  },
+  "c1-38-defining-classifying/support/7/explanation": {
+    "text": "[[gehören zu]] + Dativ = faire partie de.",
+    "source": "d22c0c4a"
+  },
+  "c1-38-defining-classifying/support/7/prompt": {
+    "text": "Complète avec une préposition : [[Der Tee gehört ___ den Getränken.]]",
+    "source": "ff997f91"
+  },
+  "c1-38-defining-classifying/support/8/answer": {
+    "text": "une catégorie générale + une différence",
+    "source": "af2061d3"
+  },
+  "c1-38-defining-classifying/support/8/distractors/0": {
+    "text": "un exemple seulement",
+    "source": "0d077c26"
+  },
+  "c1-38-defining-classifying/support/8/distractors/1": {
+    "text": "un avis + un exemple",
+    "source": "c5abf078"
+  },
+  "c1-38-defining-classifying/support/8/explanation": {
+    "text": "[[Oberbegriff]], puis [[Merkmal]].",
+    "source": "d6826c4e"
+  },
+  "c1-38-defining-classifying/support/8/prompt": {
+    "text": "De quoi se compose une bonne définition ?",
+    "source": "cbc9a7d4"
+  },
+  "c1-38-defining-classifying/support/9/explanation": {
+    "text": "La catégorie générale [[Handwerker]], puis la différence.",
+    "source": "79f77dca"
+  },
+  "c1-38-defining-classifying/support/9/prompt": {
+    "text": "Quelle définition est bonne ?",
+    "source": "78d858bd"
+  },
+  "c1-38-defining-classifying/title": {
+    "text": "Définir et classer",
+    "source": "ee7ec034"
+  },
+  "word/das Merkmal/exampleTranslation": {
+    "text": "La caractéristique la plus importante est la couleur.",
+    "source": "5659ddd8"
+  },
+  "word/das Merkmal/meaning": {
+    "text": "la caractéristique",
+    "source": "c4c5b823"
+  },
+  "word/das Reptil/exampleTranslation": {
+    "text": "Le crocodile est un reptile.",
+    "source": "5da43a38"
+  },
+  "word/das Reptil/meaning": {
+    "text": "le reptile",
+    "source": "0eaa5e73"
+  },
+  "word/das Säugetier/exampleTranslation": {
+    "text": "La baleine bleue est le plus grand mammifère.",
+    "source": "faff4834"
+  },
+  "word/das Säugetier/meaning": {
+    "text": "le mammifère",
+    "source": "7237776b"
+  },
+  "word/das Ökosystem/exampleTranslation": {
+    "text": "Le lac est un écosystème fragile.",
+    "source": "deeec259"
+  },
+  "word/das Ökosystem/meaning": {
+    "text": "l’écosystème",
+    "source": "9041e551"
+  },
+  "word/definieren/exampleTranslation": {
+    "text": "Définissez d’abord la notion, s’il vous plaît.",
+    "source": "e5d0f077"
+  },
+  "word/definieren/meaning": {
+    "text": "définir",
+    "source": "5a5fdff8"
+  },
+  "word/der Oberbegriff/exampleTranslation": {
+    "text": "« Meubles » est un terme générique.",
+    "source": "5536df96"
+  },
+  "word/der Oberbegriff/meaning": {
+    "text": "le terme générique",
+    "source": "94a3d1fd"
+  },
+  "word/die Artenvielfalt/exampleTranslation": {
+    "text": "Dans la forêt tropicale, la biodiversité est immense.",
+    "source": "593ae82e"
+  },
+  "word/die Artenvielfalt/meaning": {
+    "text": "la diversité des espèces, la biodiversité",
+    "source": "98b5a0d1"
+  },
+  "word/die Definition/exampleTranslation": {
+    "text": "Une bonne définition est courte.",
+    "source": "2f57df2c"
+  },
+  "word/die Definition/meaning": {
+    "text": "la définition",
+    "source": "fac4d98e"
+  },
+  "word/die Einteilung/exampleTranslation": {
+    "text": "La répartition par âge est judicieuse.",
+    "source": "0fa8a110"
+  },
+  "word/die Einteilung/meaning": {
+    "text": "la répartition (en groupes)",
+    "source": "de4eb6e4"
+  },
+  "word/die Evolution/exampleTranslation": {
+    "text": "L’évolution prend des millions d’années.",
+    "source": "637639af"
+  },
+  "word/die Evolution/meaning": {
+    "text": "l’évolution (biologie)",
+    "source": "f839d815"
+  },
+  "word/die Gattung/exampleTranslation": {
+    "text": "Le cheval et l’âne appartiennent au même genre.",
+    "source": "f9ca9e9c"
+  },
+  "word/die Gattung/meaning": {
+    "text": "le genre (biologie, littérature)",
+    "source": "9249f466"
+  },
+  "word/die Klassifikation/exampleTranslation": {
+    "text": "Cette classification des plantes est très ancienne.",
+    "source": "4293e285"
+  },
+  "word/die Klassifikation/meaning": {
+    "text": "la classification",
+    "source": "0377fe90"
+  },
+  "word/einteilen/exampleTranslation": {
+    "text": "Nous devons répartir les élèves en groupes.",
+    "source": "fdc3eea1"
+  },
+  "word/einteilen/meaning": {
+    "text": "répartir, diviser (en groupes)",
+    "source": "a215009c"
+  },
+  "word/klassifizieren/exampleTranslation": {
+    "text": "On peut classifier les étoiles selon leur couleur.",
+    "source": "7e3cb098"
+  },
+  "word/klassifizieren/meaning": {
+    "text": "classifier",
+    "source": "0f58fa7e"
+  },
+  "word/umfassen/exampleTranslation": {
+    "text": "L’œuvre doit comporter douze volumes.",
+    "source": "a7284219"
+  },
+  "word/umfassen/meaning": {
+    "text": "comprendre, comporter",
+    "source": "9b0a4708"
+  }
+}

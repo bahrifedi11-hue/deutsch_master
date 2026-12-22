@@ -1,0 +1,398 @@
+{
+  "c1-40-numbers-data-language/examples/0/translation": {
+    "text": "Il y avait environ 500 personnes, selon les estimations.",
+    "source": "3b735b18"
+  },
+  "c1-40-numbers-data-language/examples/1/translation": {
+    "text": "Les coûts sont deux fois plus élevés que prévu.",
+    "source": "06bd987d"
+  },
+  "c1-40-numbers-data-language/examples/2/translation": {
+    "text": "Une personne sur dix utilise le programme.",
+    "source": "121f311b"
+  },
+  "c1-40-numbers-data-language/examples/3/translation": {
+    "text": "Le nombre est passé de 80 à 60.",
+    "source": "89f1a19d"
+  },
+  "c1-40-numbers-data-language/examples/4/translation": {
+    "text": "En moyenne, ils dorment sept heures.",
+    "source": "9fd52474"
+  },
+  "c1-40-numbers-data-language/exercises/0/explanation": {
+    "text": "[[knapp]] = un peu moins.",
+    "source": "75bd984f"
+  },
+  "c1-40-numbers-data-language/exercises/0/translation": {
+    "text": "49 sur 100, donc un peu moins de la moitié",
+    "source": "bbd04e1e"
+  },
+  "c1-40-numbers-data-language/exercises/1/explanation": {
+    "text": "La différence entre deux pourcentages : [[Prozentpunkte]].",
+    "source": "5324988e"
+  },
+  "c1-40-numbers-data-language/exercises/1/translation": {
+    "text": "Le taux est passé de 20 à 25 pour cent, soit une hausse de cinq points.",
+    "source": "209c1d22"
+  },
+  "c1-40-numbers-data-language/exercises/2/explanation": {
+    "text": "30 = trois fois 10.",
+    "source": "5d515f42"
+  },
+  "c1-40-numbers-data-language/exercises/2/prompt": {
+    "text": "Quelle phrase convient à « de 10 à 30 » ?",
+    "source": "f3f45b52"
+  },
+  "c1-40-numbers-data-language/exercises/3/explanation": {
+    "text": "Avec une fraction, le verbe peut être au singulier.",
+    "source": "f854ac86"
+  },
+  "c1-40-numbers-data-language/exercises/3/translation": {
+    "text": "Un quart des élèves apprend l’espagnol.",
+    "source": "96dc7317"
+  },
+  "c1-40-numbers-data-language/exercises/4/explanation": {
+    "text": "La comparaison : [[zweimal so groß wie]].",
+    "source": "49858814"
+  },
+  "c1-40-numbers-data-language/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Berlin ist etwa zweimal ___ groß wie Hamburg.]]",
+    "source": "128c22ae"
+  },
+  "c1-40-numbers-data-language/quiz/0/translation": {
+    "text": "53 sur 100, donc un peu plus de la moitié",
+    "source": "daf2c08b"
+  },
+  "c1-40-numbers-data-language/quiz/1/translation": {
+    "text": "L’impôt passe de 7 à 9 pour cent, soit une hausse de deux points.",
+    "source": "631b7139"
+  },
+  "c1-40-numbers-data-language/quiz/2/prompt": {
+    "text": "Quelle phrase convient à « de 200 à 400 » ?",
+    "source": "214bea16"
+  },
+  "c1-40-numbers-data-language/quiz/3/translation": {
+    "text": "Deux tiers des personnes interrogées étaient satisfaits.",
+    "source": "cbd44d5c"
+  },
+  "c1-40-numbers-data-language/quiz/4/translation": {
+    "text": "Le nombre est passé de quatre-vingt-dix à soixante.",
+    "source": "66e65fcc"
+  },
+  "c1-40-numbers-data-language/sections/0/body": {
+    "text": "[[knapp]] un peu moins de · [[gut]] un peu plus de · [[rund]], [[annähernd]] et [[schätzungsweise]] environ :",
+    "source": "d63b0756"
+  },
+  "c1-40-numbers-data-language/sections/0/phrases/0/translation": {
+    "text": "Près de 100 personnes (98) sont venues, un peu plus de la moitié (52 %) étaient des femmes.",
+    "source": "a41ac1c5"
+  },
+  "c1-40-numbers-data-language/sections/0/title": {
+    "text": "Environ",
+    "source": "896c42c9"
+  },
+  "c1-40-numbers-data-language/sections/1/body": {
+    "text": "Après [[ein Drittel / die Hälfte der …]], le singulier et le pluriel sont possibles :",
+    "source": "f9c02a30"
+  },
+  "c1-40-numbers-data-language/sections/1/phrases/0/translation": {
+    "text": "Un tiers des personnes interrogées est satisfait.",
+    "source": "354b86f9"
+  },
+  "c1-40-numbers-data-language/sections/1/title": {
+    "text": "Les fractions et le verbe",
+    "source": "25e16b1f"
+  },
+  "c1-40-numbers-data-language/sections/2/body": {
+    "text": "[[dreimal so hoch wie]] · [[das Dreifache]] (le triple) · [[doppelt so viele]] :",
+    "source": "d93ab6d9"
+  },
+  "c1-40-numbers-data-language/sections/2/phrases/0/translation": {
+    "text": "Le loyer est trois fois plus élevé qu’en 1990.",
+    "source": "8b6983a7"
+  },
+  "c1-40-numbers-data-language/sections/2/title": {
+    "text": "Combien de fois ?",
+    "source": "2df7ee40"
+  },
+  "c1-40-numbers-data-language/sections/3/body": {
+    "text": "De 10 % à 15 % : une hausse de 5 [[Prozentpunkte]], c’est-à-dire de 50 [[Prozent]] :",
+    "source": "edb87412"
+  },
+  "c1-40-numbers-data-language/sections/3/phrases/0/translation": {
+    "text": "Le taux a augmenté de deux points, de 4 à 6 pour cent.",
+    "source": "7294fa70"
+  },
+  "c1-40-numbers-data-language/sections/3/title": {
+    "text": "Prozent ou Prozentpunkte ?",
+    "source": "e792ba10"
+  },
+  "c1-40-numbers-data-language/support/0/answer": {
+    "text": "environ 28 ou 29",
+    "source": "f222c13b"
+  },
+  "c1-40-numbers-data-language/support/0/distractors/0": {
+    "text": "exactement 30",
+    "source": "b0bf9c29"
+  },
+  "c1-40-numbers-data-language/support/0/distractors/1": {
+    "text": "environ 35",
+    "source": "16a0a838"
+  },
+  "c1-40-numbers-data-language/support/0/explanation": {
+    "text": "[[knapp]] = un peu moins.",
+    "source": "75bd984f"
+  },
+  "c1-40-numbers-data-language/support/0/prompt": {
+    "text": "Que veut dire [[knapp 30]] ?",
+    "source": "e4b597ba"
+  },
+  "c1-40-numbers-data-language/support/1/answer": {
+    "text": "environ 31 ou 32",
+    "source": "f1af01b5"
+  },
+  "c1-40-numbers-data-language/support/1/distractors/0": {
+    "text": "30 bonnes choses",
+    "source": "c505e17b"
+  },
+  "c1-40-numbers-data-language/support/1/distractors/1": {
+    "text": "environ 25",
+    "source": "1a9e6fed"
+  },
+  "c1-40-numbers-data-language/support/1/explanation": {
+    "text": "[[gut]] devant un nombre = un peu plus.",
+    "source": "4631bc36"
+  },
+  "c1-40-numbers-data-language/support/1/prompt": {
+    "text": "Que veut dire [[gut 30]] ?",
+    "source": "e62ae9ae"
+  },
+  "c1-40-numbers-data-language/support/10/explanation": {
+    "text": "Le nom : [[die Hälfte]] + Genitiv.",
+    "source": "1176f49c"
+  },
+  "c1-40-numbers-data-language/support/10/translation": {
+    "text": "La moitié des invités est arrivée en retard.",
+    "source": "12053c85"
+  },
+  "c1-40-numbers-data-language/support/11/explanation": {
+    "text": "La fraction + Genitiv : [[der Bürger]].",
+    "source": "d6ea7fb4"
+  },
+  "c1-40-numbers-data-language/support/11/translation": {
+    "text": "Les trois quarts des citoyens sont pour.",
+    "source": "76230b6c"
+  },
+  "c1-40-numbers-data-language/support/12/explanation": {
+    "text": "Un sur cinq = 20 %.",
+    "source": "9f55a7c0"
+  },
+  "c1-40-numbers-data-language/support/12/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-40-numbers-data-language/support/13/explanation": {
+    "text": "25 sur 100 = un quart.",
+    "source": "662a0f83"
+  },
+  "c1-40-numbers-data-language/support/13/prompt": {
+    "text": "Complète avec un seul mot : [[25 Prozent = ein ___]]",
+    "source": "03940ee5"
+  },
+  "c1-40-numbers-data-language/support/14/explanation": {
+    "text": "[[rund]] devant une quantité = environ.",
+    "source": "df315ea9"
+  },
+  "c1-40-numbers-data-language/support/14/translation": {
+    "text": "Environ la moitié des données est fausse.",
+    "source": "70e54866"
+  },
+  "c1-40-numbers-data-language/support/2/explanation": {
+    "text": "Un nombre estimé : [[schätzungsweise]].",
+    "source": "74ce38ae"
+  },
+  "c1-40-numbers-data-language/support/2/translation": {
+    "text": "Personne ne le sait exactement : environ 2000 oiseaux vivraient ici.",
+    "source": "a2de204b"
+  },
+  "c1-40-numbers-data-language/support/3/explanation": {
+    "text": "2 sur 8 = 25 [[Prozent]].",
+    "source": "6a34fd80"
+  },
+  "c1-40-numbers-data-language/support/3/translation": {
+    "text": "Le taux est passé de 8 à 6 pour cent, soit une baisse de 25 pour cent.",
+    "source": "3c64ca49"
+  },
+  "c1-40-numbers-data-language/support/4/explanation": {
+    "text": "La différence entre deux pourcentages : [[Prozentpunkte]].",
+    "source": "5324988e"
+  },
+  "c1-40-numbers-data-language/support/4/prompt": {
+    "text": "De 40 % à 50 % : comment le dit-on ?",
+    "source": "4df648ca"
+  },
+  "c1-40-numbers-data-language/support/5/explanation": {
+    "text": "[[Prozentpunkte]] : un mot composé.",
+    "source": "5c327bb0"
+  },
+  "c1-40-numbers-data-language/support/5/prompt": {
+    "text": "Complète avec un seul mot : [[Von 1 auf 4 Prozent sind drei Prozent___.]]",
+    "source": "d9abee01"
+  },
+  "c1-40-numbers-data-language/support/6/explanation": {
+    "text": "Le même sens : [[doppelt so … wie]].",
+    "source": "849ec58a"
+  },
+  "c1-40-numbers-data-language/support/6/translation": {
+    "text": "Le nouveau moteur est deux fois plus puissant que l’ancien.",
+    "source": "9ca53fd4"
+  },
+  "c1-40-numbers-data-language/support/7/explanation": {
+    "text": "30 est la moitié de 60.",
+    "source": "5c02e96c"
+  },
+  "c1-40-numbers-data-language/support/7/prompt": {
+    "text": "Quelle phrase convient à « de 60 à 30 » ?",
+    "source": "d4e3094d"
+  },
+  "c1-40-numbers-data-language/support/8/explanation": {
+    "text": "Le début avec [[von]] et la fin avec [[auf]].",
+    "source": "b385eef9"
+  },
+  "c1-40-numbers-data-language/support/8/translation": {
+    "text": "Les coûts sont passés de 100 à 180 euros.",
+    "source": "d0e8e2a6"
+  },
+  "c1-40-numbers-data-language/support/9/explanation": {
+    "text": "La différence : [[um]].",
+    "source": "f48d3e63"
+  },
+  "c1-40-numbers-data-language/support/9/translation": {
+    "text": "Le prix a augmenté de 20 euros, de 80 à 100 euros.",
+    "source": "35ad5421"
+  },
+  "c1-40-numbers-data-language/title": {
+    "text": "Le langage précis des chiffres",
+    "source": "08ef683e"
+  },
+  "word/abweichen/exampleTranslation": {
+    "text": "Le résultat peut légèrement différer.",
+    "source": "0b9fe160"
+  },
+  "word/abweichen/meaning": {
+    "text": "s’écarter, différer (de)",
+    "source": "e93bc5c0"
+  },
+  "word/annähernd/exampleTranslation": {
+    "text": "La construction a coûté près de deux millions.",
+    "source": "411c3386"
+  },
+  "word/annähernd/meaning": {
+    "text": "près de, presque",
+    "source": "3b420678"
+  },
+  "word/das Dreifache/exampleTranslation": {
+    "text": "Aujourd’hui, on paie le triple.",
+    "source": "8c0bfa86"
+  },
+  "word/das Dreifache/meaning": {
+    "text": "le triple",
+    "source": "752df4dd"
+  },
+  "word/der Algorithmus/exampleTranslation": {
+    "text": "Un algorithme décide de ce que nous voyons.",
+    "source": "3810e0ef"
+  },
+  "word/der Algorithmus/meaning": {
+    "text": "l’algorithme",
+    "source": "bbe43168"
+  },
+  "word/der Mittelwert/exampleTranslation": {
+    "text": "La moyenne est de 7,5.",
+    "source": "8ca92e62"
+  },
+  "word/der Mittelwert/meaning": {
+    "text": "la moyenne (arithmétique)",
+    "source": "cbc1cb56"
+  },
+  "word/der Prozentpunkt/exampleTranslation": {
+    "text": "Le parti n’a perdu qu’un point.",
+    "source": "1873986b"
+  },
+  "word/der Prozentpunkt/meaning": {
+    "text": "le point de pourcentage",
+    "source": "cb7d5778"
+  },
+  "word/die Abweichung/exampleTranslation": {
+    "text": "L’écart est très faible.",
+    "source": "92bdaa91"
+  },
+  "word/die Abweichung/meaning": {
+    "text": "l’écart (par rapport à une valeur)",
+    "source": "94802958"
+  },
+  "word/die Datenbank/exampleTranslation": {
+    "text": "Votre adresse figure dans notre base de données.",
+    "source": "58cb0a9e"
+  },
+  "word/die Datenbank/meaning": {
+    "text": "la base de données",
+    "source": "de371930"
+  },
+  "word/die Datenerhebung/exampleTranslation": {
+    "text": "La collecte de données a commencé en mars.",
+    "source": "366c601c"
+  },
+  "word/die Datenerhebung/meaning": {
+    "text": "la collecte de données",
+    "source": "ddbc3a2a"
+  },
+  "word/die Datenmenge/exampleTranslation": {
+    "text": "L’ordinateur traite n’importe quelle quantité de données.",
+    "source": "26355956"
+  },
+  "word/die Datenmenge/meaning": {
+    "text": "la quantité de données",
+    "source": "b9217bfd"
+  },
+  "word/die Fehlerquote/exampleTranslation": {
+    "text": "Le taux d’erreur est inférieur à un pour cent.",
+    "source": "cd4147d5"
+  },
+  "word/die Fehlerquote/meaning": {
+    "text": "le taux d’erreur",
+    "source": "bb734d3e"
+  },
+  "word/die Wahrscheinlichkeit/exampleTranslation": {
+    "text": "La probabilité de pluie est élevée.",
+    "source": "5e61c8e3"
+  },
+  "word/die Wahrscheinlichkeit/meaning": {
+    "text": "la probabilité",
+    "source": "546aba37"
+  },
+  "word/die künstliche Intelligenz/exampleTranslation": {
+    "text": "L’intelligence artificielle change beaucoup de métiers.",
+    "source": "993b1ec3"
+  },
+  "word/die künstliche Intelligenz/meaning": {
+    "text": "l’intelligence artificielle",
+    "source": "e4720fdc"
+  },
+  "word/erheben/exampleTranslation": {
+    "text": "La ville veut recueillir de nouveaux chiffres.",
+    "source": "748e045c"
+  },
+  "word/erheben/meaning": {
+    "text": "recueillir (des données), prélever (une taxe)",
+    "source": "438d2b2b"
+  },
+  "word/schätzungsweise/exampleTranslation": {
+    "text": "L’animal a environ 80 ans.",
+    "source": "6089556a"
+  },
+  "word/schätzungsweise/meaning": {
+    "text": "environ, selon les estimations",
+    "source": "acf814b9"
+  }
+}

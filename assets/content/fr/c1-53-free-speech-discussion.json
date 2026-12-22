@@ -1,0 +1,422 @@
+{
+  "c1-53-free-speech-discussion/examples/0/translation": {
+    "text": "Puis-je ajouter quelque chose ?",
+    "source": "deeb346a"
+  },
+  "c1-53-free-speech-discussion/examples/1/translation": {
+    "text": "Résumons brièvement.",
+    "source": "cd0b8553"
+  },
+  "c1-53-free-speech-discussion/examples/2/translation": {
+    "text": "Vous avez éludé ma question.",
+    "source": "46a4ea43"
+  },
+  "c1-53-free-speech-discussion/examples/3/translation": {
+    "text": "Un instant, c’était d’abord le tour de M. Lind.",
+    "source": "e8d1c918"
+  },
+  "c1-53-free-speech-discussion/examples/4/translation": {
+    "text": "Voilà, notre émission touche à sa fin.",
+    "source": "ecec9206"
+  },
+  "c1-53-free-speech-discussion/exercises/0/explanation": {
+    "text": "Le même sens : [[zurückkommen auf]] + Akkusativ.",
+    "source": "15db3d50"
+  },
+  "c1-53-free-speech-discussion/exercises/0/translation": {
+    "text": "Pour revenir au sujet : combien ça coûte ?",
+    "source": "7fe5e659"
+  },
+  "c1-53-free-speech-discussion/exercises/1/explanation": {
+    "text": "On demande d’abord la permission.",
+    "source": "a26f34d9"
+  },
+  "c1-53-free-speech-discussion/exercises/1/prompt": {
+    "text": "Quelle phrase interrompt avec tact ?",
+    "source": "bbb8ded8"
+  },
+  "c1-53-free-speech-discussion/exercises/2/explanation": {
+    "text": "[[ausreden lassen]] = laisser quelqu’un finir de parler.",
+    "source": "8ce30ee3"
+  },
+  "c1-53-free-speech-discussion/exercises/2/translation": {
+    "text": "Laissez-moi finir de parler, s’il vous plaît !",
+    "source": "c503833c"
+  },
+  "c1-53-free-speech-discussion/exercises/3/explanation": {
+    "text": "Le verbe à la fin après [[dürfen]].",
+    "source": "3d599a8d"
+  },
+  "c1-53-free-speech-discussion/exercises/3/translation": {
+    "text": "Puis-je dire un mot à ce sujet ?",
+    "source": "7f1ef06b"
+  },
+  "c1-53-free-speech-discussion/exercises/4/explanation": {
+    "text": "La formule pour donner la parole : [[Sie haben das Wort]].",
+    "source": "6b344575"
+  },
+  "c1-53-free-speech-discussion/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Frau Beck, Sie haben das ___.]] (vous avez la parole)",
+    "source": "5293d679"
+  },
+  "c1-53-free-speech-discussion/quiz/0/translation": {
+    "text": "Si je peux me permettre d’intervenir un instant…",
+    "source": "c087a36b"
+  },
+  "c1-53-free-speech-discussion/quiz/1/prompt": {
+    "text": "Quelle expression fait gagner du temps pour réfléchir ?",
+    "source": "7dd4057a"
+  },
+  "c1-53-free-speech-discussion/quiz/2/translation": {
+    "text": "Revenons à votre première question.",
+    "source": "5e5c8c13"
+  },
+  "c1-53-free-speech-discussion/quiz/3/prompt": {
+    "text": "Quelle réponse est évasive ?",
+    "source": "764f574d"
+  },
+  "c1-53-free-speech-discussion/quiz/4/translation": {
+    "text": "Puis-je ajouter quelque chose à ce stade ?",
+    "source": "9a125821"
+  },
+  "c1-53-free-speech-discussion/sections/0/body": {
+    "text": "On donne la parole, on résume et on revient au sujet :",
+    "source": "d260abb7"
+  },
+  "c1-53-free-speech-discussion/sections/0/phrases/0/translation": {
+    "text": "Madame Sommer, vous avez la parole.",
+    "source": "29b0bbe2"
+  },
+  "c1-53-free-speech-discussion/sections/0/phrases/1/translation": {
+    "text": "Pour revenir à notre question : qui paie ?",
+    "source": "eb1ee02c"
+  },
+  "c1-53-free-speech-discussion/sections/0/title": {
+    "text": "Animer la discussion",
+    "source": "e487cdb3"
+  },
+  "c1-53-free-speech-discussion/sections/1/body": {
+    "text": "On demande d’abord la permission, on dit quelque chose de bref, puis on rend la parole :",
+    "source": "f14126c2"
+  },
+  "c1-53-free-speech-discussion/sections/1/phrases/0/translation": {
+    "text": "Si je peux me permettre d’intervenir un instant : ce n’est pas exact.",
+    "source": "75ce85a0"
+  },
+  "c1-53-free-speech-discussion/sections/1/phrases/1/translation": {
+    "text": "Laissez-moi finir, s’il vous plaît.",
+    "source": "cc038e41"
+  },
+  "c1-53-free-speech-discussion/sections/1/title": {
+    "text": "Interrompre avec tact",
+    "source": "27501774"
+  },
+  "c1-53-free-speech-discussion/sections/2/body": {
+    "text": "Une courte expression nous donne quelques secondes pour réfléchir :",
+    "source": "eaf60a86"
+  },
+  "c1-53-free-speech-discussion/sections/2/phrases/0/translation": {
+    "text": "C’est une question légitime.",
+    "source": "1ad4c726"
+  },
+  "c1-53-free-speech-discussion/sections/2/phrases/1/translation": {
+    "text": "Il faut que je réfléchisse un instant.",
+    "source": "dbc749bf"
+  },
+  "c1-53-free-speech-discussion/sections/2/title": {
+    "text": "Gagner du temps",
+    "source": "e55cf82c"
+  },
+  "c1-53-free-speech-discussion/sections/3/body": {
+    "text": "On le dit clairement au lieu de se dérober :",
+    "source": "be32bb06"
+  },
+  "c1-53-free-speech-discussion/sections/3/phrases/0/translation": {
+    "text": "Je ne veux rien dire à ce sujet pour le moment.",
+    "source": "726eb3bd"
+  },
+  "c1-53-free-speech-discussion/sections/3/title": {
+    "text": "La question à laquelle on ne veut pas répondre",
+    "source": "032f9d7f"
+  },
+  "c1-53-free-speech-discussion/support/0/explanation": {
+    "text": "Une question directe avec le nom de la personne.",
+    "source": "8dafd3a7"
+  },
+  "c1-53-free-speech-discussion/support/0/prompt": {
+    "text": "Quelle phrase donne la parole à quelqu’un ?",
+    "source": "63185ba7"
+  },
+  "c1-53-free-speech-discussion/support/1/explanation": {
+    "text": "[[zusammenfassen]] = résumer.",
+    "source": "eab1eb33"
+  },
+  "c1-53-free-speech-discussion/support/1/translation": {
+    "text": "Résumons brièvement ce qui a été dit jusqu’ici.",
+    "source": "57a2a98b"
+  },
+  "c1-53-free-speech-discussion/support/10/answer": {
+    "text": "quand on a besoin de quelques secondes pour réfléchir",
+    "source": "70b00efe"
+  },
+  "c1-53-free-speech-discussion/support/10/distractors/0": {
+    "text": "dans chaque phrase",
+    "source": "10866277"
+  },
+  "c1-53-free-speech-discussion/support/10/distractors/1": {
+    "text": "quand la discussion est finie",
+    "source": "8bf56dbd"
+  },
+  "c1-53-free-speech-discussion/support/10/explanation": {
+    "text": "En abuser ressemble à une dérobade.",
+    "source": "c2dc2cea"
+  },
+  "c1-53-free-speech-discussion/support/10/prompt": {
+    "text": "Quand utilise-t-on les expressions pour gagner du temps ?",
+    "source": "b546eed3"
+  },
+  "c1-53-free-speech-discussion/support/11/explanation": {
+    "text": "La franchise vaut mieux que la dérobade.",
+    "source": "f9828f42"
+  },
+  "c1-53-free-speech-discussion/support/11/prompt": {
+    "text": "Que dit-on si on ne veut pas répondre ?",
+    "source": "9e262824"
+  },
+  "c1-53-free-speech-discussion/support/12/explanation": {
+    "text": "Le même sens, [[ausweichen]] + Dativ : [[weicht … aus]].",
+    "source": "2ff994c9"
+  },
+  "c1-53-free-speech-discussion/support/12/translation": {
+    "text": "Le ministre élude la question.",
+    "source": "4aaa9dbc"
+  },
+  "c1-53-free-speech-discussion/support/13/explanation": {
+    "text": "D’abord oui ou non, puis l’explication.",
+    "source": "27c2bace"
+  },
+  "c1-53-free-speech-discussion/support/13/prompt": {
+    "text": "Quelle réponse est directe ?",
+    "source": "d4970fbc"
+  },
+  "c1-53-free-speech-discussion/support/14/explanation": {
+    "text": "[[ausweichen]] avec [[sein]] : [[ist ausgewichen]].",
+    "source": "6dbde98e"
+  },
+  "c1-53-free-speech-discussion/support/14/translation": {
+    "text": "Vous avez encore une fois éludé ma question.",
+    "source": "5b5196cd"
+  },
+  "c1-53-free-speech-discussion/support/2/answer": {
+    "text": "il le ramène gentiment à la question",
+    "source": "3b4e6cfa"
+  },
+  "c1-53-free-speech-discussion/support/2/distractors/0": {
+    "text": "il le met tout de suite dehors",
+    "source": "a940ebc2"
+  },
+  "c1-53-free-speech-discussion/support/2/distractors/1": {
+    "text": "il parle de lui-même",
+    "source": "f29b4ce9"
+  },
+  "c1-53-free-speech-discussion/support/2/explanation": {
+    "text": "Le même sens : [[Um auf unsere Frage zurückzukommen …]]",
+    "source": "fdf2efd6"
+  },
+  "c1-53-free-speech-discussion/support/2/prompt": {
+    "text": "Que fait l’animateur si l’invité s’écarte du sujet ?",
+    "source": "bb7a57bf"
+  },
+  "c1-53-free-speech-discussion/support/3/explanation": {
+    "text": "[[zurückkommen zu / auf]] : la particule [[zurück]] est à la fin.",
+    "source": "81dbd7b7"
+  },
+  "c1-53-free-speech-discussion/support/3/translation": {
+    "text": "Revenons à notre question.",
+    "source": "2a2bfd14"
+  },
+  "c1-53-free-speech-discussion/support/4/explanation": {
+    "text": "Une demande polie avec [[würde gern]].",
+    "source": "fe81581d"
+  },
+  "c1-53-free-speech-discussion/support/4/prompt": {
+    "text": "Quelle phrase défend poliment ton droit à la parole ?",
+    "source": "635bebb2"
+  },
+  "c1-53-free-speech-discussion/support/5/explanation": {
+    "text": "[[unterbrechen]] = interrompre.",
+    "source": "48a6fa58"
+  },
+  "c1-53-free-speech-discussion/support/5/translation": {
+    "text": "Excusez-moi de vous interrompre, mais le temps passe.",
+    "source": "fff6ae97"
+  },
+  "c1-53-free-speech-discussion/support/6/explanation": {
+    "text": "[[kurz]] promet que l’intervention sera courte.",
+    "source": "1d1936bb"
+  },
+  "c1-53-free-speech-discussion/support/6/prompt": {
+    "text": "Complète avec un seul mot : [[Darf ich ___ einhaken?]] (un instant)",
+    "source": "0325ff14"
+  },
+  "c1-53-free-speech-discussion/support/7/answer": {
+    "text": "pour rassurer l’autre : on ne sera pas long",
+    "source": "13bf420a"
+  },
+  "c1-53-free-speech-discussion/support/7/distractors/0": {
+    "text": "parce que la phrase est courte",
+    "source": "614b11df"
+  },
+  "c1-53-free-speech-discussion/support/7/distractors/1": {
+    "text": "pour l’énerver",
+    "source": "1fabf103"
+  },
+  "c1-53-free-speech-discussion/support/7/explanation": {
+    "text": "L’interruption devient ainsi plus aimable.",
+    "source": "2ec9fe75"
+  },
+  "c1-53-free-speech-discussion/support/7/prompt": {
+    "text": "Pourquoi dit-on [[kurz]] quand on interrompt ?",
+    "source": "b1232ffd"
+  },
+  "c1-53-free-speech-discussion/support/8/explanation": {
+    "text": "Une expression qui fait gagner quelques secondes.",
+    "source": "a50df7e7"
+  },
+  "c1-53-free-speech-discussion/support/8/translation": {
+    "text": "Bonne question, il faut que je réfléchisse un instant.",
+    "source": "3c53cbde"
+  },
+  "c1-53-free-speech-discussion/support/9/explanation": {
+    "text": "On demande franchement un moment de réflexion.",
+    "source": "a1ee87fc"
+  },
+  "c1-53-free-speech-discussion/support/9/prompt": {
+    "text": "Quelle expression fait gagner du temps ?",
+    "source": "38aa3afc"
+  },
+  "c1-53-free-speech-discussion/title": {
+    "text": "La discussion libre et l’interruption polie",
+    "source": "0a6c8d14"
+  },
+  "word/abschweifen/exampleTranslation": {
+    "text": "Nous ne devrions pas trop nous écarter du sujet.",
+    "source": "f78a6fbc"
+  },
+  "word/abschweifen/meaning": {
+    "text": "s’écarter du sujet",
+    "source": "13db7648"
+  },
+  "word/ausweichen/exampleTranslation": {
+    "text": "Cette fois, vous ne pouvez pas éluder la question.",
+    "source": "cc504d14"
+  },
+  "word/ausweichen/meaning": {
+    "text": "éluder, éviter",
+    "source": "d96455e9"
+  },
+  "word/ausweichend/exampleTranslation": {
+    "text": "Sa réponse semblait évasive.",
+    "source": "e8918aed"
+  },
+  "word/ausweichend/meaning": {
+    "text": "évasif",
+    "source": "8a584b2b"
+  },
+  "word/der Moderator/exampleTranslation": {
+    "text": "L’animateur salue les invités.",
+    "source": "85ba5843"
+  },
+  "word/der Moderator/meaning": {
+    "text": "l’animateur, le modérateur",
+    "source": "1427f77e"
+  },
+  "word/die Abschweifung/exampleTranslation": {
+    "text": "Excusez cette petite digression.",
+    "source": "38c072d3"
+  },
+  "word/die Abschweifung/meaning": {
+    "text": "la digression",
+    "source": "4ffd3492"
+  },
+  "word/die Moderation/exampleTranslation": {
+    "text": "C’est Mme Beck qui anime le débat aujourd’hui.",
+    "source": "362716e6"
+  },
+  "word/die Moderation/meaning": {
+    "text": "l’animation (d’un débat)",
+    "source": "e487cdb3"
+  },
+  "word/die Moderatorin/exampleTranslation": {
+    "text": "L’animatrice pose des questions intelligentes.",
+    "source": "117ae552"
+  },
+  "word/die Moderatorin/meaning": {
+    "text": "l’animatrice, la modératrice",
+    "source": "79659b86"
+  },
+  "word/die Schlagfertigkeit/exampleTranslation": {
+    "text": "Je lui envie sa repartie.",
+    "source": "bd3d064b"
+  },
+  "word/die Schlagfertigkeit/meaning": {
+    "text": "la repartie",
+    "source": "28cb5880"
+  },
+  "word/die Talkshow/exampleTranslation": {
+    "text": "Dans ce talk-show, tout le monde parle en même temps.",
+    "source": "89ac9bf1"
+  },
+  "word/die Talkshow/meaning": {
+    "text": "le débat télévisé, le talk-show",
+    "source": "110f4071"
+  },
+  "word/die Wortmeldung/exampleTranslation": {
+    "text": "Y a-t-il encore une intervention ?",
+    "source": "61017d91"
+  },
+  "word/die Wortmeldung/meaning": {
+    "text": "la demande de parole, l’intervention",
+    "source": "52a01930"
+  },
+  "word/einhaken/exampleTranslation": {
+    "text": "Puis-je intervenir sur ce point ?",
+    "source": "627944ab"
+  },
+  "word/einhaken/meaning": {
+    "text": "intervenir brièvement (dans une conversation)",
+    "source": "3fb40f23"
+  },
+  "word/jemandem ins Wort fallen/exampleTranslation": {
+    "text": "On ne doit pas sans cesse couper la parole à quelqu’un.",
+    "source": "be12de34"
+  },
+  "word/jemandem ins Wort fallen/meaning": {
+    "text": "couper la parole à quelqu’un",
+    "source": "69b8d756"
+  },
+  "word/moderieren/exampleTranslation": {
+    "text": "Qui doit animer la discussion ?",
+    "source": "7e497d4d"
+  },
+  "word/moderieren/meaning": {
+    "text": "animer (un débat, une émission)",
+    "source": "548a0ef4"
+  },
+  "word/schlagfertig/exampleTranslation": {
+    "text": "Elle est drôle et a de la repartie.",
+    "source": "49d6e79f"
+  },
+  "word/schlagfertig/meaning": {
+    "text": "qui a de la repartie",
+    "source": "502ccd8c"
+  },
+  "word/zurückkommen auf/exampleTranslation": {
+    "text": "Je voudrais revenir une fois encore à votre première question.",
+    "source": "c9704eb6"
+  },
+  "word/zurückkommen auf/meaning": {
+    "text": "revenir à (un sujet)",
+    "source": "4bcd18eb"
+  }
+}

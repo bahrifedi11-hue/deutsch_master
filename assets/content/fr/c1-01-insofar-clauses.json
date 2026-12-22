@@ -1,0 +1,402 @@
+{
+  "c1-01-insofar-clauses/examples/0/translation": {
+    "text": "La critique est justifiée dans la mesure où des données importantes manquent.",
+    "source": "0de0885e"
+  },
+  "c1-01-insofar-clauses/examples/1/translation": {
+    "text": "Les chercheurs examinent dans quelle mesure les résultats sont transposables.",
+    "source": "68b02b14"
+  },
+  "c1-01-insofar-clauses/examples/2/translation": {
+    "text": "À ce qu’on sait, personne n’a été blessé.",
+    "source": "8e066ddc"
+  },
+  "c1-01-insofar-clauses/examples/3/translation": {
+    "text": "Pouvez-vous expliquer en quoi les deux modèles diffèrent ?",
+    "source": "b0361ca3"
+  },
+  "c1-01-insofar-clauses/examples/4/translation": {
+    "text": "Le texte est court, la lecture vaut donc la peine même le soir.",
+    "source": "4156601c"
+  },
+  "c1-01-insofar-clauses/exercises/0/explanation": {
+    "text": "Après [[insofern]] vient la subordonnée avec [[als]].",
+    "source": "2c4b2264"
+  },
+  "c1-01-insofar-clauses/exercises/0/translation": {
+    "text": "L’objection est fausse dans la mesure où elle s’appuie sur de vieux chiffres.",
+    "source": "9a2a08fc"
+  },
+  "c1-01-insofar-clauses/exercises/1/explanation": {
+    "text": "Une question indirecte après [[diskutieren]] : il faut un mot interrogatif qui commence par [[in-wie-]].",
+    "source": "881d18ae"
+  },
+  "c1-01-insofar-clauses/exercises/1/translation": {
+    "text": "On discute dans quelle mesure l’être humain est libre.",
+    "source": "982aea37"
+  },
+  "c1-01-insofar-clauses/exercises/2/explanation": {
+    "text": "[[soweit]] introduit une subordonnée avec le verbe à la fin, suivie directement du verbe principal.",
+    "source": "2991c335"
+  },
+  "c1-01-insofar-clauses/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-01-insofar-clauses/exercises/3/explanation": {
+    "text": "D’abord la phrase avec [[soweit]], puis le verbe [[wohnt]] avant le sujet.",
+    "source": "8eb21868"
+  },
+  "c1-01-insofar-clauses/exercises/3/translation": {
+    "text": "Pour autant que je sache, il habite encore ici.",
+    "source": "3376bbb2"
+  },
+  "c1-01-insofar-clauses/exercises/4/explanation": {
+    "text": "La paire fixe : [[insofern …, als …]]",
+    "source": "f89db4a9"
+  },
+  "c1-01-insofar-clauses/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Die These ist insofern neu, ___ niemand sie bisher geprüft hat.]]",
+    "source": "090a1d4a"
+  },
+  "c1-01-insofar-clauses/quiz/0/translation": {
+    "text": "Le livre est utile dans la mesure où il contient beaucoup d’exemples.",
+    "source": "3363a9c2"
+  },
+  "c1-01-insofar-clauses/quiz/1/translation": {
+    "text": "J’aimerais savoir en quoi votre méthode est meilleure.",
+    "source": "cd6729a7"
+  },
+  "c1-01-insofar-clauses/quiz/2/translation": {
+    "text": "À ce que je vois, toutes les questions ont trouvé une réponse.",
+    "source": "59019891"
+  },
+  "c1-01-insofar-clauses/quiz/3/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-01-insofar-clauses/quiz/4/translation": {
+    "text": "Pour autant que nous sachions, le bâtiment est vide.",
+    "source": "171fc19a"
+  },
+  "c1-01-insofar-clauses/sections/0/body": {
+    "text": "On précise à quel point de vue l’idée est vraie. [[insofern]] (ou [[insoweit]]) est dans la principale, et [[als]] introduit la subordonnée, avec le verbe à la fin :",
+    "source": "766dce70"
+  },
+  "c1-01-insofar-clauses/sections/0/phrases/0/translation": {
+    "text": "C’est important dans la mesure où cela concerne tout le monde.",
+    "source": "e6b8dbca"
+  },
+  "c1-01-insofar-clauses/sections/0/phrases/1/translation": {
+    "text": "La comparaison est utile dans la mesure où elle montre le problème.",
+    "source": "b7361ec9"
+  },
+  "c1-01-insofar-clauses/sections/1/body": {
+    "text": "Dans une question directe ou indirecte. [[inwiefern]] = à quel point de vue, et [[inwieweit]] = jusqu’à quel point :",
+    "source": "9c941591"
+  },
+  "c1-01-insofar-clauses/sections/1/phrases/0/translation": {
+    "text": "On ne sait pas dans quelle mesure c’est vrai.",
+    "source": "6a131b0e"
+  },
+  "c1-01-insofar-clauses/sections/1/phrases/1/translation": {
+    "text": "En quoi la situation a-t-elle changé ?",
+    "source": "13424f0a"
+  },
+  "c1-01-insofar-clauses/sections/1/title": {
+    "text": "inwiefern et inwieweit",
+    "source": "c86e5f7e"
+  },
+  "c1-01-insofar-clauses/sections/2/body": {
+    "text": "Une conjonction qui limite notre affirmation, avec le verbe à la fin de sa phrase :",
+    "source": "b79511b7"
+  },
+  "c1-01-insofar-clauses/sections/2/phrases/0/translation": {
+    "text": "Pour autant que je sache, l’étude n’est pas encore parue.",
+    "source": "7fc56995"
+  },
+  "c1-01-insofar-clauses/sections/2/title": {
+    "text": "soweit : pour autant que",
+    "source": "142422dc"
+  },
+  "c1-01-insofar-clauses/sections/3/body": {
+    "text": "Sans [[als]], il veut dire « donc » ou « de ce point de vue », et se place au début ou au milieu de la phrase :",
+    "source": "cd30a031"
+  },
+  "c1-01-insofar-clauses/sections/3/phrases/0/translation": {
+    "text": "Il était présent. Il peut donc en parler.",
+    "source": "16678fb7"
+  },
+  "c1-01-insofar-clauses/sections/3/title": {
+    "text": "insofern seul",
+    "source": "0b62d905"
+  },
+  "c1-01-insofar-clauses/support/0/explanation": {
+    "text": "[[insofern]] dans la principale et [[als]] dans la subordonnée.",
+    "source": "b8b25685"
+  },
+  "c1-01-insofar-clauses/support/0/prompt": {
+    "text": "Complète avec un seul mot : [[Sein Rat war insofern gut, ___ er uns Zeit gespart hat.]]",
+    "source": "69f7bf81"
+  },
+  "c1-01-insofar-clauses/support/1/explanation": {
+    "text": "La phrase avec [[als]] est une subordonnée : le verbe [[gibt]] est à la fin.",
+    "source": "6a541756"
+  },
+  "c1-01-insofar-clauses/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-01-insofar-clauses/support/10/answer": {
+    "text": "je crois qu’elle est en voyage, mais je n’en suis pas tout à fait sûr",
+    "source": "d8038dd2"
+  },
+  "c1-01-insofar-clauses/support/10/distractors/0": {
+    "text": "je suis sûr qu’elle est en voyage",
+    "source": "0b8b5ceb"
+  },
+  "c1-01-insofar-clauses/support/10/distractors/1": {
+    "text": "je ne sais rien d’elle",
+    "source": "08e19bbd"
+  },
+  "c1-01-insofar-clauses/support/10/explanation": {
+    "text": "[[soweit ich weiß]] veut dire « à ma connaissance ».",
+    "source": "8d5ca97b"
+  },
+  "c1-01-insofar-clauses/support/10/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-01-insofar-clauses/support/11/explanation": {
+    "text": "Après [[soweit bekannt]], le verbe vient avant le sujet.",
+    "source": "6ce70b8f"
+  },
+  "c1-01-insofar-clauses/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-01-insofar-clauses/support/12/explanation": {
+    "text": "Sans [[als]], [[insofern]] veut dire « de ce point de vue », suivi directement du verbe.",
+    "source": "a7d0d21b"
+  },
+  "c1-01-insofar-clauses/support/12/translation": {
+    "text": "Elle parle polonais. À ce titre, elle peut nous aider.",
+    "source": "5acf79fd"
+  },
+  "c1-01-insofar-clauses/support/13/explanation": {
+    "text": "[[insofern]] en première position, puis le verbe.",
+    "source": "eb7cd094"
+  },
+  "c1-01-insofar-clauses/support/13/translation": {
+    "text": "De ce point de vue, elle a tout à fait raison.",
+    "source": "b2b96bf6"
+  },
+  "c1-01-insofar-clauses/support/14/explanation": {
+    "text": "[[es bleibt offen]] est suivi d’une question indirecte.",
+    "source": "db7dd121"
+  },
+  "c1-01-insofar-clauses/support/14/translation": {
+    "text": "La question reste ouverte de savoir dans quelle mesure les chiffres sont exacts.",
+    "source": "52ef66cd"
+  },
+  "c1-01-insofar-clauses/support/2/explanation": {
+    "text": "Devant [[…, als]], on met [[insofern]] ; [[inwiefern]], en revanche, sert à poser une question.",
+    "source": "b6306035"
+  },
+  "c1-01-insofar-clauses/support/2/translation": {
+    "text": "Le projet est risqué dans la mesure où il coûte cher.",
+    "source": "e4530274"
+  },
+  "c1-01-insofar-clauses/support/3/answer": {
+    "text": "la réforme sert seulement à gagner du temps",
+    "source": "12625b17"
+  },
+  "c1-01-insofar-clauses/support/3/distractors/0": {
+    "text": "la réforme ne sert à rien",
+    "source": "451b3ac2"
+  },
+  "c1-01-insofar-clauses/support/3/distractors/1": {
+    "text": "la réforme est utile en tout",
+    "source": "c56ef079"
+  },
+  "c1-01-insofar-clauses/support/3/explanation": {
+    "text": "[[insoweit …, als …]] marque les limites de l’utilité.",
+    "source": "25912d0e"
+  },
+  "c1-01-insofar-clauses/support/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-01-insofar-clauses/support/4/explanation": {
+    "text": "Après [[sagen]], une question indirecte : [[inwieweit]].",
+    "source": "0a18f5ed"
+  },
+  "c1-01-insofar-clauses/support/4/translation": {
+    "text": "Personne ne peut dire dans quelle mesure le climat influence la récolte.",
+    "source": "cc202d13"
+  },
+  "c1-01-insofar-clauses/support/5/explanation": {
+    "text": "Une question directe : le mot interrogatif [[inwiefern]].",
+    "source": "20ba27f8"
+  },
+  "c1-01-insofar-clauses/support/5/translation": {
+    "text": "En quoi les deux textes diffèrent-ils ?",
+    "source": "fc2d105c"
+  },
+  "c1-01-insofar-clauses/support/6/explanation": {
+    "text": "La question indirecte est une subordonnée : le verbe est à la fin.",
+    "source": "95107ce8"
+  },
+  "c1-01-insofar-clauses/support/6/translation": {
+    "text": "Il demande en quoi le projet est nouveau.",
+    "source": "ba466b7b"
+  },
+  "c1-01-insofar-clauses/support/7/explanation": {
+    "text": "Le verbe est à la fin de la question indirecte, et le mot est [[inwieweit]].",
+    "source": "ed761f96"
+  },
+  "c1-01-insofar-clauses/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-01-insofar-clauses/support/8/explanation": {
+    "text": "Pour limiter son affirmation : [[soweit mir bekannt ist]].",
+    "source": "9a8f2b20"
+  },
+  "c1-01-insofar-clauses/support/8/translation": {
+    "text": "Pour autant que je sache, le cours commence en mai.",
+    "source": "6c267c10"
+  },
+  "c1-01-insofar-clauses/support/9/explanation": {
+    "text": "[[soweit]] introduit une subordonnée : le verbe [[kann]] est à la fin.",
+    "source": "991af0a2"
+  },
+  "c1-01-insofar-clauses/support/9/prompt": {
+    "text": "Complète avec un seul mot : [[___ ich das beurteilen kann, ist die Arbeit gut.]] (pour autant que)",
+    "source": "496a41e6"
+  },
+  "c1-01-insofar-clauses/title": {
+    "text": "Dans quelle mesure ? insofern, inwieweit et soweit",
+    "source": "d1012996"
+  },
+  "word/der Diskurs/exampleTranslation": {
+    "text": "Le discours sur la pauvreté a changé.",
+    "source": "3d1d8f3f"
+  },
+  "word/der Diskurs/meaning": {
+    "text": "le discours, le débat (public)",
+    "source": "1d8a66c9"
+  },
+  "word/der Trugschluss/exampleTranslation": {
+    "text": "C’est une erreur de raisonnement très répandue.",
+    "source": "3821f020"
+  },
+  "word/der Trugschluss/meaning": {
+    "text": "l’erreur de raisonnement, la conclusion erronée",
+    "source": "55221391"
+  },
+  "word/die Kontroverse/exampleTranslation": {
+    "text": "Il y a eu une longue controverse autour du livre.",
+    "source": "1e5db65c"
+  },
+  "word/die Kontroverse/meaning": {
+    "text": "la controverse",
+    "source": "85fd969e"
+  },
+  "word/die Plausibilität/exampleTranslation": {
+    "text": "On doute de la plausibilité des données.",
+    "source": "6ab26b4a"
+  },
+  "word/die Plausibilität/meaning": {
+    "text": "la plausibilité",
+    "source": "e33e2d9b"
+  },
+  "word/die Prämisse/exampleTranslation": {
+    "text": "Dès la première prémisse, c’est faux.",
+    "source": "36214fbd"
+  },
+  "word/die Prämisse/meaning": {
+    "text": "la prémisse",
+    "source": "7aade9bf"
+  },
+  "word/differenziert/exampleTranslation": {
+    "text": "Il faut considérer la question de façon nuancée.",
+    "source": "5ee68108"
+  },
+  "word/differenziert/meaning": {
+    "text": "nuancé, de façon nuancée",
+    "source": "8aa028e0"
+  },
+  "word/entkräften/exampleTranslation": {
+    "text": "Elle a pu réfuter chaque argument.",
+    "source": "be1668ab"
+  },
+  "word/entkräften/meaning": {
+    "text": "réfuter, affaiblir (un argument)",
+    "source": "c6e6ff73"
+  },
+  "word/insofern/exampleTranslation": {
+    "text": "C’est difficile dans la mesure où nous avons peu de temps.",
+    "source": "f2a624d4"
+  },
+  "word/insofern/meaning": {
+    "text": "dans la mesure où (… als)",
+    "source": "7e607802"
+  },
+  "word/insoweit/exampleTranslation": {
+    "text": "Sur ce point, je suis d’accord avec vous.",
+    "source": "b7f840e4"
+  },
+  "word/insoweit/meaning": {
+    "text": "jusque-là, sur ce point",
+    "source": "2df037fe"
+  },
+  "word/inwiefern/exampleTranslation": {
+    "text": "En quoi est-ce que cela me concerne ?",
+    "source": "804954b9"
+  },
+  "word/inwiefern/meaning": {
+    "text": "en quoi, à quel point de vue",
+    "source": "40218e61"
+  },
+  "word/inwieweit/exampleTranslation": {
+    "text": "Nous examinons dans quelle mesure c’est possible.",
+    "source": "7edab371"
+  },
+  "word/inwieweit/meaning": {
+    "text": "dans quelle mesure, jusqu’à quel point",
+    "source": "05491754"
+  },
+  "word/kontrovers/exampleTranslation": {
+    "text": "Le sujet est très controversé.",
+    "source": "53fd4cb0"
+  },
+  "word/kontrovers/meaning": {
+    "text": "controversé",
+    "source": "103013f1"
+  },
+  "word/plausibel/exampleTranslation": {
+    "text": "Son explication semble plausible.",
+    "source": "6959f7e5"
+  },
+  "word/plausibel/meaning": {
+    "text": "plausible",
+    "source": "a038fb72"
+  },
+  "word/soweit/exampleTranslation": {
+    "text": "Pour autant que je sache, il est marié.",
+    "source": "8c34c39a"
+  },
+  "word/soweit/meaning": {
+    "text": "pour autant que, autant que",
+    "source": "41247bad"
+  },
+  "word/untermauern/exampleTranslation": {
+    "text": "On peut étayer une thèse par des chiffres.",
+    "source": "98384f15"
+  },
+  "word/untermauern/meaning": {
+    "text": "étayer (par des preuves)",
+    "source": "e9b439a5"
+  }
+}

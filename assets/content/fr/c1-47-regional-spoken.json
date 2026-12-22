@@ -1,0 +1,430 @@
+{
+  "c1-47-regional-spoken/examples/0/translation": {
+    "text": "T’as envie d’une glace ?",
+    "source": "696e80e8"
+  },
+  "c1-47-regional-spoken/examples/1/translation": {
+    "text": "Le livre est sur la table.",
+    "source": "d5d7d739"
+  },
+  "c1-47-regional-spoken/examples/2/translation": {
+    "text": "Bonjour, vous désirez ?",
+    "source": "06e03941"
+  },
+  "c1-47-regional-spoken/examples/3/translation": {
+    "text": "Nous avons bavardé un petit moment.",
+    "source": "1bd1de70"
+  },
+  "c1-47-regional-spoken/examples/4/translation": {
+    "text": "À Cologne, on mange « Himmel un Ääd » : des pommes et des pommes de terre.",
+    "source": "0171021e"
+  },
+  "c1-47-regional-spoken/exercises/0/explanation": {
+    "text": "Le même sens : [[haste]] = [[hast du]].",
+    "source": "e1dc739a"
+  },
+  "c1-47-regional-spoken/exercises/0/prompt": {
+    "text": "Quelle est la forme écrite ?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/exercises/1/explanation": {
+    "text": "À l’écrit, la possession s’exprime au Genitiv ou avec [[von]].",
+    "source": "481f1485"
+  },
+  "c1-47-regional-spoken/exercises/1/prompt": {
+    "text": "Quelle est la forme écrite ?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/exercises/2/explanation": {
+    "text": "[[Moin]] est la salutation du Nord.",
+    "source": "18a8370d"
+  },
+  "c1-47-regional-spoken/exercises/2/translation": {
+    "text": "À Hambourg, on dit « Moin » toute la journée.",
+    "source": "602790ca"
+  },
+  "c1-47-regional-spoken/exercises/3/explanation": {
+    "text": "À l’écrit : le verbe à la fin de la phrase avec [[weil]].",
+    "source": "f50097cb"
+  },
+  "c1-47-regional-spoken/exercises/3/translation": {
+    "text": "Il reste à la maison parce qu’il est malade.",
+    "source": "c36e1ca8"
+  },
+  "c1-47-regional-spoken/exercises/4/explanation": {
+    "text": "L’apostrophe remplace [[e]].",
+    "source": "1f3dd2ba"
+  },
+  "c1-47-regional-spoken/exercises/4/prompt": {
+    "text": "Écris la forme complète : [[gibt's = gibt ___]]",
+    "source": "f8e92783"
+  },
+  "c1-47-regional-spoken/quiz/0/prompt": {
+    "text": "Quelle est la forme écrite ?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/quiz/1/prompt": {
+    "text": "Quelle phrase convient à l’écrit ?",
+    "source": "436f6cd0"
+  },
+  "c1-47-regional-spoken/quiz/2/prompt": {
+    "text": "Quelle est la forme écrite ?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/quiz/3/translation": {
+    "text": "À Zurich, on se salue avec « Grüezi ».",
+    "source": "983420e0"
+  },
+  "c1-47-regional-spoken/quiz/4/translation": {
+    "text": "Nous restons ici, car il fait beau.",
+    "source": "b82b3b25"
+  },
+  "c1-47-regional-spoken/sections/0/body": {
+    "text": "[[haste = hast du]] · [['nen = einen]] · [[gibt's = gibt es]] · [[aufm = auf dem]]. On les comprend, et on ne les écrit que dans des messages privés :",
+    "source": "db6d241d"
+  },
+  "c1-47-regional-spoken/sections/0/phrases/0/translation": {
+    "text": "T’as pas un stylo ?",
+    "source": "63e5a2c6"
+  },
+  "c1-47-regional-spoken/sections/0/phrases/1/translation": {
+    "text": "Quoi de neuf ?",
+    "source": "1bb27bc8"
+  },
+  "c1-47-regional-spoken/sections/0/title": {
+    "text": "Les formes courtes de l’oral",
+    "source": "bf46f7c0"
+  },
+  "c1-47-regional-spoken/sections/1/body": {
+    "text": "À l’oral, on entend après [[weil]] une pause, puis une principale. À l’écrit, le verbe est à la fin :",
+    "source": "45ddbd86"
+  },
+  "c1-47-regional-spoken/sections/1/phrases/0/translation": {
+    "text": "J’y vais, parce que… j’ai encore plein de choses à faire.",
+    "source": "69ff023e"
+  },
+  "c1-47-regional-spoken/sections/1/phrases/1/translation": {
+    "text": "À l’écrit : …, parce que j’ai encore beaucoup à faire. (verbe à la fin)",
+    "source": "6049be1f"
+  },
+  "c1-47-regional-spoken/sections/1/title": {
+    "text": "weil à l’oral",
+    "source": "0281304d"
+  },
+  "c1-47-regional-spoken/sections/2/body": {
+    "text": "On les entend souvent, mais on ne les écrit pas : [[dem Peter sein Auto = Peters Auto]] · [[ich tu gerade kochen = ich koche gerade]] :",
+    "source": "1e71f8b2"
+  },
+  "c1-47-regional-spoken/sections/2/phrases/0/translation": {
+    "text": "C’est à qui, ce chien ? = À qui est ce chien ?",
+    "source": "777394e7"
+  },
+  "c1-47-regional-spoken/sections/2/title": {
+    "text": "La possession au Dativ, et tun",
+    "source": "bdb4ebcb"
+  },
+  "c1-47-regional-spoken/sections/3/body": {
+    "text": "[[Moin]] dans le Nord (toute la journée) · [[Grüß Gott / Servus]] en Bavière et en Autriche · [[Grüezi]] en Suisse :",
+    "source": "8f3bb99e"
+  },
+  "c1-47-regional-spoken/sections/3/phrases/0/translation": {
+    "text": "Salut ! Alors, comment ça va ?",
+    "source": "6dcbcfd8"
+  },
+  "c1-47-regional-spoken/sections/3/title": {
+    "text": "Les salutations",
+    "source": "d64c6344"
+  },
+  "c1-47-regional-spoken/support/0/explanation": {
+    "text": "Le même sens : [['s]] = [[es]].",
+    "source": "5d76c31a"
+  },
+  "c1-47-regional-spoken/support/0/prompt": {
+    "text": "Écris la forme complète : [[Was gibt's? = Was gibt ___?]]",
+    "source": "1c300fdf"
+  },
+  "c1-47-regional-spoken/support/1/explanation": {
+    "text": "Le même sens : [[aufm]] = [[auf dem]].",
+    "source": "9e5e31f7"
+  },
+  "c1-47-regional-spoken/support/1/prompt": {
+    "text": "Quelle est la forme écrite ?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/support/10/answer": {
+    "text": "en Bavière et en Autriche",
+    "source": "dca7879d"
+  },
+  "c1-47-regional-spoken/support/10/distractors/0": {
+    "text": "à Hambourg",
+    "source": "10999cab"
+  },
+  "c1-47-regional-spoken/support/10/distractors/1": {
+    "text": "à Kiel",
+    "source": "73459c9e"
+  },
+  "c1-47-regional-spoken/support/10/explanation": {
+    "text": "La salutation du Sud.",
+    "source": "919a5062"
+  },
+  "c1-47-regional-spoken/support/10/prompt": {
+    "text": "Où dit-on [[Grüß Gott]] ?",
+    "source": "ba7cb92d"
+  },
+  "c1-47-regional-spoken/support/11/answer": {
+    "text": "à n’importe quelle heure de la journée",
+    "source": "29f7322f"
+  },
+  "c1-47-regional-spoken/support/11/distractors/0": {
+    "text": "seulement la nuit",
+    "source": "278d3185"
+  },
+  "c1-47-regional-spoken/support/11/distractors/1": {
+    "text": "pour dire au revoir au tribunal",
+    "source": "87c55b25"
+  },
+  "c1-47-regional-spoken/support/11/explanation": {
+    "text": "Il ressemble à [[Morgen]], mais on peut le dire toute la journée.",
+    "source": "0dbc6589"
+  },
+  "c1-47-regional-spoken/support/11/prompt": {
+    "text": "Quand dit-on [[Moin]] ?",
+    "source": "5d6e3999"
+  },
+  "c1-47-regional-spoken/support/12/explanation": {
+    "text": "[[Grüezi]] = bonjour en Suisse.",
+    "source": "3a7f00f2"
+  },
+  "c1-47-regional-spoken/support/12/prompt": {
+    "text": "Quelle salutation convient à un voyageur en Suisse ?",
+    "source": "a4df071c"
+  },
+  "c1-47-regional-spoken/support/13/explanation": {
+    "text": "[[is = ist]] et [['n = ein]].",
+    "source": "9a22e55d"
+  },
+  "c1-47-regional-spoken/support/13/prompt": {
+    "text": "Quelle est la forme écrite ?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/support/14/explanation": {
+    "text": "Seul le verbe conjugué est à la fin.",
+    "source": "c1467008"
+  },
+  "c1-47-regional-spoken/support/14/translation": {
+    "text": "À l’écrit : je reste parce que je me plais ici.",
+    "source": "f49100da"
+  },
+  "c1-47-regional-spoken/support/2/explanation": {
+    "text": "Le même sens : [[kannste]] = [[kannst du]].",
+    "source": "e77006da"
+  },
+  "c1-47-regional-spoken/support/2/prompt": {
+    "text": "Quelle est la forme écrite ?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/support/3/answer": {
+    "text": "dans la conversation de tous les jours",
+    "source": "0a33e039"
+  },
+  "c1-47-regional-spoken/support/3/distractors/0": {
+    "text": "dans les lois",
+    "source": "2a659d40"
+  },
+  "c1-47-regional-spoken/support/3/distractors/1": {
+    "text": "dans les livres scolaires",
+    "source": "670bf9b3"
+  },
+  "c1-47-regional-spoken/support/3/explanation": {
+    "text": "À l’écrit, le verbe est toujours à la fin.",
+    "source": "1e6bf829"
+  },
+  "c1-47-regional-spoken/support/3/prompt": {
+    "text": "Où entend-on une principale après [[weil]] ?",
+    "source": "99488f42"
+  },
+  "c1-47-regional-spoken/support/4/explanation": {
+    "text": "Le verbe conjugué à la fin de la phrase.",
+    "source": "67540331"
+  },
+  "c1-47-regional-spoken/support/4/translation": {
+    "text": "À l’écrit : elle rit parce que la blague est bonne.",
+    "source": "991cc8ee"
+  },
+  "c1-47-regional-spoken/support/5/explanation": {
+    "text": "L’ordre écrit : [[habe]] à la fin.",
+    "source": "bd5a4184"
+  },
+  "c1-47-regional-spoken/support/5/translation": {
+    "text": "J’appelle parce que j’ai une question.",
+    "source": "ae3502d9"
+  },
+  "c1-47-regional-spoken/support/6/explanation": {
+    "text": "La possession au Genitiv.",
+    "source": "15372e09"
+  },
+  "c1-47-regional-spoken/support/6/prompt": {
+    "text": "Quelle est la forme écrite ?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/support/7/explanation": {
+    "text": "On demande à qui c’est : [[wessen]].",
+    "source": "ff8a9279"
+  },
+  "c1-47-regional-spoken/support/7/translation": {
+    "text": "Au lieu de « Wem sein Hut ist das? », on écrit « Wessen Hut ist das? ».",
+    "source": "1cf2c536"
+  },
+  "c1-47-regional-spoken/support/8/answer": {
+    "text": "dans un message à un ami",
+    "source": "93ff9f58"
+  },
+  "c1-47-regional-spoken/support/8/distractors/0": {
+    "text": "dans une candidature",
+    "source": "c670aac4"
+  },
+  "c1-47-regional-spoken/support/8/distractors/1": {
+    "text": "dans un article scientifique",
+    "source": "71ea494c"
+  },
+  "c1-47-regional-spoken/support/8/explanation": {
+    "text": "Les formes courtes sont pour les messages privés.",
+    "source": "6fec6dd3"
+  },
+  "c1-47-regional-spoken/support/8/prompt": {
+    "text": "Où peut-on écrire [[haste]] ?",
+    "source": "03ff106f"
+  },
+  "c1-47-regional-spoken/support/9/explanation": {
+    "text": "On écrit directement le verbe, sans [[tun]].",
+    "source": "f4799e4c"
+  },
+  "c1-47-regional-spoken/support/9/translation": {
+    "text": "Je suis en train de faire de la soupe.",
+    "source": "6f57fd0e"
+  },
+  "c1-47-regional-spoken/title": {
+    "text": "L’allemand parlé dans les régions",
+    "source": "240ec75f"
+  },
+  "word/Moin/exampleTranslation": {
+    "text": "Bonjour, c’est libre ici ?",
+    "source": "8da9fa15"
+  },
+  "word/Moin/meaning": {
+    "text": "salut, bonjour (dans le Nord)",
+    "source": "7e6fa95a"
+  },
+  "word/bodenständig/exampleTranslation": {
+    "text": "Malgré le succès, elle est restée simple.",
+    "source": "318e5a81"
+  },
+  "word/bodenständig/meaning": {
+    "text": "simple, les pieds sur terre",
+    "source": "d2d2ae76"
+  },
+  "word/das Wirtshaus/exampleTranslation": {
+    "text": "À l’auberge, il y a du rôti aujourd’hui.",
+    "source": "e5603f96"
+  },
+  "word/das Wirtshaus/meaning": {
+    "text": "l’auberge, le restaurant traditionnel",
+    "source": "950e1649"
+  },
+  "word/deftig/exampleTranslation": {
+    "text": "La cuisine de montagne est copieuse.",
+    "source": "d939f881"
+  },
+  "word/deftig/meaning": {
+    "text": "copieux et nourrissant (plat)",
+    "source": "31613c3f"
+  },
+  "word/der Kiez/exampleTranslation": {
+    "text": "Dans notre quartier, tout le monde se connaît.",
+    "source": "577b7023"
+  },
+  "word/der Kiez/meaning": {
+    "text": "le quartier (à Berlin, à Hambourg)",
+    "source": "8a8e7e3d"
+  },
+  "word/der Plausch/exampleTranslation": {
+    "text": "Reste donc faire un brin de causette !",
+    "source": "f5b11272"
+  },
+  "word/der Plausch/meaning": {
+    "text": "la causette, le brin de causette",
+    "source": "d63da668"
+  },
+  "word/der Schrebergarten/exampleTranslation": {
+    "text": "Le week-end, ils sont dans leur jardin ouvrier.",
+    "source": "9f8a38be"
+  },
+  "word/der Schrebergarten/meaning": {
+    "text": "le jardin ouvrier (loué)",
+    "source": "1aff151e"
+  },
+  "word/der Stammtisch/exampleTranslation": {
+    "text": "Les habitués se retrouvent tous les mardis.",
+    "source": "9d2e69b2"
+  },
+  "word/der Stammtisch/meaning": {
+    "text": "la table des habitués",
+    "source": "9a07c5b3"
+  },
+  "word/die Bodenständigkeit/exampleTranslation": {
+    "text": "Sa simplicité plaît aux gens.",
+    "source": "eabea66d"
+  },
+  "word/die Bodenständigkeit/meaning": {
+    "text": "la simplicité, le bon sens",
+    "source": "0a6272e8"
+  },
+  "word/die Eigenart/exampleTranslation": {
+    "text": "Chaque région a sa particularité.",
+    "source": "dee23333"
+  },
+  "word/die Eigenart/meaning": {
+    "text": "la particularité",
+    "source": "12b7ffc4"
+  },
+  "word/eigenartig/exampleTranslation": {
+    "text": "Ce fromage a une odeur étrange.",
+    "source": "be570cf4"
+  },
+  "word/eigenartig/meaning": {
+    "text": "étrange, curieux",
+    "source": "d9ef67b2"
+  },
+  "word/heimatverbunden/exampleTranslation": {
+    "text": "Les gens d’ici sont très attachés à leur région.",
+    "source": "2b655456"
+  },
+  "word/heimatverbunden/meaning": {
+    "text": "attaché à sa région",
+    "source": "6cece7ff"
+  },
+  "word/schnacken/exampleTranslation": {
+    "text": "Les voisins papotent par-dessus la clôture.",
+    "source": "17ef63ed"
+  },
+  "word/schnacken/meaning": {
+    "text": "papoter (dans le Nord)",
+    "source": "50899d95"
+  },
+  "word/schwätzen/exampleTranslation": {
+    "text": "À l’école, on ne doit pas bavarder.",
+    "source": "71711920"
+  },
+  "word/schwätzen/meaning": {
+    "text": "bavarder (dans le Sud-Ouest)",
+    "source": "3e41bfd2"
+  },
+  "word/urig/exampleTranslation": {
+    "text": "La cabane est petite et pleine de charme.",
+    "source": "c1355cba"
+  },
+  "word/urig/meaning": {
+    "text": "authentique et chaleureux (vieux lieu)",
+    "source": "d3e149e0"
+  }
+}

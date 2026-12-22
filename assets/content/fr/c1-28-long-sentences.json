@@ -1,0 +1,410 @@
+{
+  "c1-28-long-sentences/examples/0/translation": {
+    "text": "Je sais que la femme qui est là-bas est philosophe.",
+    "source": "323de300"
+  },
+  "c1-28-long-sentences/examples/1/translation": {
+    "text": "Il a dit qu’il viendrait dès qu’il pourrait.",
+    "source": "0be20463"
+  },
+  "c1-28-long-sentences/examples/2/translation": {
+    "text": "Celui qui affirme que tout est déterminé d’avance nie le libre arbitre.",
+    "source": "ca8bab90"
+  },
+  "c1-28-long-sentences/examples/3/translation": {
+    "text": "L’idée que l’existence n’a pas de sens fait peur à beaucoup de gens.",
+    "source": "c2f02c16"
+  },
+  "c1-28-long-sentences/examples/4/translation": {
+    "text": "Comme elle savait qu’il mentait, elle s’est tue.",
+    "source": "bdf9acab"
+  },
+  "c1-28-long-sentences/exercises/0/explanation": {
+    "text": "On enlève ce qui est entre les virgules.",
+    "source": "ef090dac"
+  },
+  "c1-28-long-sentences/exercises/0/prompt": {
+    "text": "Quelle est la phrase de base ?",
+    "source": "aa2d31f3"
+  },
+  "c1-28-long-sentences/exercises/1/explanation": {
+    "text": "Le verbe de la phrase avec [[dass]] est à la fin, et son sujet est [[das Kind]].",
+    "source": "570eeae3"
+  },
+  "c1-28-long-sentences/exercises/1/translation": {
+    "text": "Je crois que l’enfant qui pleure là-bas cherche sa mère.",
+    "source": "301ffda4"
+  },
+  "c1-28-long-sentences/exercises/2/explanation": {
+    "text": "[[in]] + Dativ neutre : [[in dem]].",
+    "source": "55ed50a0"
+  },
+  "c1-28-long-sentences/exercises/2/translation": {
+    "text": "La maison où il est né est vide.",
+    "source": "4ff2b1af"
+  },
+  "c1-28-long-sentences/exercises/3/explanation": {
+    "text": "La principale, puis [[dass]], puis [[wenn]].",
+    "source": "110baa09"
+  },
+  "c1-28-long-sentences/exercises/3/translation": {
+    "text": "Je sais qu’il viendra s’il peut.",
+    "source": "45fffd61"
+  },
+  "c1-28-long-sentences/exercises/4/explanation": {
+    "text": "La phrase avec [[dass]] explique le nom [[Idee]].",
+    "source": "10b09add"
+  },
+  "c1-28-long-sentences/exercises/4/prompt": {
+    "text": "Complète avec une conjonction : [[Die Idee, ___ alle Menschen gleich sind, ist alt.]]",
+    "source": "222dd703"
+  },
+  "c1-28-long-sentences/quiz/0/prompt": {
+    "text": "Quelle est la phrase de base ?",
+    "source": "aa2d31f3"
+  },
+  "c1-28-long-sentences/quiz/1/translation": {
+    "text": "Elle dit que le texte qu’elle a lu était difficile.",
+    "source": "513fbc01"
+  },
+  "c1-28-long-sentences/quiz/2/prompt": {
+    "text": "Comment simplifier la phrase ?",
+    "source": "a827cdca"
+  },
+  "c1-28-long-sentences/quiz/3/translation": {
+    "text": "L’idée qu’il pourrait rester seul le tourmentait.",
+    "source": "fdbce317"
+  },
+  "c1-28-long-sentences/quiz/4/translation": {
+    "text": "Il demande si celui qui sonne peut attendre.",
+    "source": "1a0d3a3a"
+  },
+  "c1-28-long-sentences/sections/0/body": {
+    "text": "On cherche d’abord le verbe principal en deuxième position, puis les conjonctions, puis le verbe à la fin de chaque subordonnée :",
+    "source": "5a621363"
+  },
+  "c1-28-long-sentences/sections/0/phrases/0/translation": {
+    "text": "Le philosophe pense que l’homme, bien qu’il se trompe souvent, doit chercher la vérité.",
+    "source": "38285ac9"
+  },
+  "c1-28-long-sentences/sections/0/title": {
+    "text": "Comment la lire ?",
+    "source": "55c7d8c7"
+  },
+  "c1-28-long-sentences/sections/1/body": {
+    "text": "La phrase intérieure est entre deux virgules, avec son verbe à la fin :",
+    "source": "f7ae0c0b"
+  },
+  "c1-28-long-sentences/sections/1/phrases/0/translation": {
+    "text": "Le livre qu’il a écrit quand il était malade est devenu célèbre.",
+    "source": "aa40ff27"
+  },
+  "c1-28-long-sentences/sections/1/title": {
+    "text": "Une phrase dans la phrase",
+    "source": "dd46f214"
+  },
+  "c1-28-long-sentences/sections/2/body": {
+    "text": "On enlève les phrases intérieures, et il reste la phrase de base : [[Das Buch wurde berühmt.]] Puis on ajoute le reste :",
+    "source": "58a5c2d4"
+  },
+  "c1-28-long-sentences/sections/2/phrases/0/translation": {
+    "text": "Quel livre ? Celui qu’il a écrit. Quand ? Quand il était malade.",
+    "source": "4974f9ee"
+  },
+  "c1-28-long-sentences/sections/2/title": {
+    "text": "On prend les morceaux un par un",
+    "source": "92b7fc1c"
+  },
+  "c1-28-long-sentences/sections/3/body": {
+    "text": "Deux niveaux au maximum. Sinon, on répartit le sens sur deux ou trois phrases :",
+    "source": "107bebb9"
+  },
+  "c1-28-long-sentences/sections/3/phrases/0/translation": {
+    "text": "Il était malade quand il a écrit le livre. Plus tard, celui-ci est devenu célèbre.",
+    "source": "9a527f54"
+  },
+  "c1-28-long-sentences/sections/3/title": {
+    "text": "Comment l’écrire ?",
+    "source": "a7da36d5"
+  },
+  "c1-28-long-sentences/support/0/explanation": {
+    "text": "On enlève les phrases avec [[das …]] et [[als …]].",
+    "source": "ebcc94a4"
+  },
+  "c1-28-long-sentences/support/0/prompt": {
+    "text": "Quelle est la phrase de base ?",
+    "source": "aa2d31f3"
+  },
+  "c1-28-long-sentences/support/1/explanation": {
+    "text": "La principale vient après la dernière virgule : [[lernt schnell]].",
+    "source": "b7b1a436"
+  },
+  "c1-28-long-sentences/support/1/prompt": {
+    "text": "Quel est le verbe principal ?",
+    "source": "9e7656ff"
+  },
+  "c1-28-long-sentences/support/10/answer": {
+    "text": "deux niveaux au maximum",
+    "source": "93edc803"
+  },
+  "c1-28-long-sentences/support/10/distractors/0": {
+    "text": "quatre au moins",
+    "source": "9de89462"
+  },
+  "c1-28-long-sentences/support/10/distractors/1": {
+    "text": "il n’y a pas de limite",
+    "source": "585585bd"
+  },
+  "c1-28-long-sentences/support/10/explanation": {
+    "text": "Au-delà, le lecteur se perd.",
+    "source": "2a383210"
+  },
+  "c1-28-long-sentences/support/10/prompt": {
+    "text": "Combien de niveaux suffisent dans une phrase qu’on écrit ?",
+    "source": "90b29855"
+  },
+  "c1-28-long-sentences/support/11/explanation": {
+    "text": "On répartit le sens sur deux phrases courtes.",
+    "source": "e1e750d5"
+  },
+  "c1-28-long-sentences/support/11/prompt": {
+    "text": "Comment simplifier la phrase ?",
+    "source": "a827cdca"
+  },
+  "c1-28-long-sentences/support/12/answer": {
+    "text": "pour qu’on comprenne dès la première lecture",
+    "source": "264e3572"
+  },
+  "c1-28-long-sentences/support/12/distractors/0": {
+    "text": "parce que les subordonnées sont fausses",
+    "source": "27e9abaa"
+  },
+  "c1-28-long-sentences/support/12/distractors/1": {
+    "text": "pour allonger le texte",
+    "source": "de67d3be"
+  },
+  "c1-28-long-sentences/support/12/explanation": {
+    "text": "La clarté compte plus que la complexité.",
+    "source": "36ec49a8"
+  },
+  "c1-28-long-sentences/support/12/prompt": {
+    "text": "Pourquoi coupe-t-on une longue phrase ?",
+    "source": "dc4ad24d"
+  },
+  "c1-28-long-sentences/support/13/explanation": {
+    "text": "La relative entre deux virgules, puis le verbe principal.",
+    "source": "5a2373f5"
+  },
+  "c1-28-long-sentences/support/13/translation": {
+    "text": "Le livre qu’il a écrit était difficile.",
+    "source": "73d02ea0"
+  },
+  "c1-28-long-sentences/support/14/explanation": {
+    "text": "La phrase intérieure est toujours entre deux virgules.",
+    "source": "74b64bf6"
+  },
+  "c1-28-long-sentences/support/14/prompt": {
+    "text": "Où se placent les deux virgules ?",
+    "source": "87befd2d"
+  },
+  "c1-28-long-sentences/support/2/explanation": {
+    "text": "Le sujet est [[der Hund]], et son verbe vient après les phrases intérieures.",
+    "source": "487b829b"
+  },
+  "c1-28-long-sentences/support/2/prompt": {
+    "text": "Écris le verbe principal : [[Der Hund, der bellte, weil es klingelte, schläft jetzt.]]",
+    "source": "44e95e83"
+  },
+  "c1-28-long-sentences/support/3/answer": {
+    "text": "deux",
+    "source": "3d6a639a"
+  },
+  "c1-28-long-sentences/support/3/distractors/0": {
+    "text": "une",
+    "source": "3e465740"
+  },
+  "c1-28-long-sentences/support/3/distractors/1": {
+    "text": "trois",
+    "source": "fc98bd05"
+  },
+  "c1-28-long-sentences/support/3/explanation": {
+    "text": "[[dass du kommst]] et [[wenn du Zeit hast]].",
+    "source": "c1ebe36c"
+  },
+  "c1-28-long-sentences/support/3/prompt": {
+    "text": "Combien y a-t-il de subordonnées dans cette phrase ?",
+    "source": "4961352b"
+  },
+  "c1-28-long-sentences/support/4/explanation": {
+    "text": "Le sujet est [[die Leute]], au pluriel : [[mögen]].",
+    "source": "953c34ec"
+  },
+  "c1-28-long-sentences/support/4/translation": {
+    "text": "Il sait que les gens qui habitent ici ne l’aiment pas.",
+    "source": "d435e99e"
+  },
+  "c1-28-long-sentences/support/5/explanation": {
+    "text": "Le verbe principal vient après la dernière virgule, et son sujet est [[das Bild]].",
+    "source": "f98e6c61"
+  },
+  "c1-28-long-sentences/support/5/translation": {
+    "text": "Le tableau qu’elle a peint avant de mourir est au musée.",
+    "source": "2ebccdea"
+  },
+  "c1-28-long-sentences/support/6/explanation": {
+    "text": "Chaque subordonnée a son verbe à la fin.",
+    "source": "432233fc"
+  },
+  "c1-28-long-sentences/support/6/translation": {
+    "text": "Elle dit qu’elle attend jusqu’à ce qu’il vienne.",
+    "source": "87dbb923"
+  },
+  "c1-28-long-sentences/support/7/explanation": {
+    "text": "Après [[hoffen]] vient [[dass]].",
+    "source": "e1cf61ce"
+  },
+  "c1-28-long-sentences/support/7/translation": {
+    "text": "Il espère être en bonne santé quand les vacances commenceront.",
+    "source": "87ce1e45"
+  },
+  "c1-28-long-sentences/support/8/explanation": {
+    "text": "Le relatif féminin au Nominativ : [[die]].",
+    "source": "fdd84803"
+  },
+  "c1-28-long-sentences/support/8/prompt": {
+    "text": "Complète avec un article : [[Die Philosophin, ___ das Buch schrieb, lebt in Zürich.]]",
+    "source": "12ecd21e"
+  },
+  "c1-28-long-sentences/support/9/explanation": {
+    "text": "Une phrase qui explique le nom [[Tatsache]] : [[dass]].",
+    "source": "99700021"
+  },
+  "c1-28-long-sentences/support/9/translation": {
+    "text": "Le fait que personne n’ait posé de question l’a étonnée.",
+    "source": "46be24a0"
+  },
+  "c1-28-long-sentences/title": {
+    "text": "La phrase à plusieurs niveaux",
+    "source": "004efb5d"
+  },
+  "word/das Bewusstsein/exampleTranslation": {
+    "text": "Après la chute, il a perdu connaissance.",
+    "source": "5e9093fc"
+  },
+  "word/das Bewusstsein/meaning": {
+    "text": "la conscience",
+    "source": "508c6d98"
+  },
+  "word/das Dasein/exampleTranslation": {
+    "text": "Elle a longtemps réfléchi à l’existence.",
+    "source": "53470719"
+  },
+  "word/das Dasein/meaning": {
+    "text": "l’existence",
+    "source": "05b3e804"
+  },
+  "word/das Unterbewusstsein/exampleTranslation": {
+    "text": "Beaucoup de choses sont enfouies dans l’inconscient.",
+    "source": "0e564807"
+  },
+  "word/das Unterbewusstsein/meaning": {
+    "text": "l’inconscient",
+    "source": "e14f4f00"
+  },
+  "word/der Philosoph/exampleTranslation": {
+    "text": "Le philosophe vivait dans une petite maison.",
+    "source": "c1b08950"
+  },
+  "word/der Philosoph/meaning": {
+    "text": "le philosophe",
+    "source": "a6cecd4f"
+  },
+  "word/der Verstand/exampleTranslation": {
+    "text": "Elle a l’esprit vif.",
+    "source": "de22e90d"
+  },
+  "word/der Verstand/meaning": {
+    "text": "l’intelligence, l’entendement",
+    "source": "6068be56"
+  },
+  "word/die Erkenntnistheorie/exampleTranslation": {
+    "text": "La théorie de la connaissance se demande ce que nous pouvons savoir.",
+    "source": "78e14ee6"
+  },
+  "word/die Erkenntnistheorie/meaning": {
+    "text": "la théorie de la connaissance",
+    "source": "22f9a13c"
+  },
+  "word/die Moral/exampleTranslation": {
+    "text": "Chaque société a sa morale.",
+    "source": "8f4dff18"
+  },
+  "word/die Moral/meaning": {
+    "text": "la morale",
+    "source": "eded2ec0"
+  },
+  "word/die Philosophie/exampleTranslation": {
+    "text": "Il est en troisième semestre de philosophie.",
+    "source": "f914d119"
+  },
+  "word/die Philosophie/meaning": {
+    "text": "la philosophie",
+    "source": "af9bbb0e"
+  },
+  "word/die Philosophin/exampleTranslation": {
+    "text": "La philosophe écrit sur la liberté.",
+    "source": "5c6c344a"
+  },
+  "word/die Philosophin/meaning": {
+    "text": "la philosophe",
+    "source": "64f95814"
+  },
+  "word/die Vernunft/exampleTranslation": {
+    "text": "Écoute la voix de la raison !",
+    "source": "9587fa4a"
+  },
+  "word/die Vernunft/meaning": {
+    "text": "la raison",
+    "source": "638b5301"
+  },
+  "word/die Wahrheitssuche/exampleTranslation": {
+    "text": "La recherche de la vérité ne finit jamais.",
+    "source": "d6d8facc"
+  },
+  "word/die Wahrheitssuche/meaning": {
+    "text": "la recherche de la vérité",
+    "source": "955509cc"
+  },
+  "word/die Willensfreiheit/exampleTranslation": {
+    "text": "Le libre arbitre existe-t-il vraiment ?",
+    "source": "8ac1be89"
+  },
+  "word/die Willensfreiheit/meaning": {
+    "text": "le libre arbitre",
+    "source": "52969fb6"
+  },
+  "word/moralisch/exampleTranslation": {
+    "text": "C’est permis, mais moralement mauvais.",
+    "source": "589f014f"
+  },
+  "word/moralisch/meaning": {
+    "text": "moral, moralement",
+    "source": "1c5410b3"
+  },
+  "word/philosophisch/exampleTranslation": {
+    "text": "Le soir, la conversation est devenue philosophique.",
+    "source": "78c29c3e"
+  },
+  "word/philosophisch/meaning": {
+    "text": "philosophique",
+    "source": "0847deb6"
+  },
+  "word/unbewusst/exampleTranslation": {
+    "text": "Elle l’a blessé sans le vouloir.",
+    "source": "f10110eb"
+  },
+  "word/unbewusst/meaning": {
+    "text": "inconscient, sans le vouloir",
+    "source": "aaf97169"
+  }
+}

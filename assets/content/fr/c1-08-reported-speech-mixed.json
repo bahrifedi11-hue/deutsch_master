@@ -1,0 +1,434 @@
+{
+  "c1-08-reported-speech-mixed/examples/0/translation": {
+    "text": "L’entreprise a démenti l’information le jour même.",
+    "source": "464549a9"
+  },
+  "c1-08-reported-speech-mixed/examples/1/translation": {
+    "text": "Il a juré qu’il ne savait rien.",
+    "source": "ef342714"
+  },
+  "c1-08-reported-speech-mixed/examples/2/translation": {
+    "text": "D’après la compagnie ferroviaire, la perturbation durera jusqu’à midi.",
+    "source": "8f949bd2"
+  },
+  "c1-08-reported-speech-mixed/examples/3/translation": {
+    "text": "La témoin a laissé entendre qu’elle en savait plus.",
+    "source": "623aadf4"
+  },
+  "c1-08-reported-speech-mixed/examples/4/translation": {
+    "text": "« Nous avons réagi trop tard », a reconnu la directrice.",
+    "source": "4d271ff3"
+  },
+  "c1-08-reported-speech-mixed/exercises/0/explanation": {
+    "text": "La particule [[ein]] indique [[einräumen]] : reconnaître une erreur.",
+    "source": "fc62281c"
+  },
+  "c1-08-reported-speech-mixed/exercises/0/translation": {
+    "text": "L’homme politique a reconnu qu’il s’était trompé.",
+    "source": "8409161a"
+  },
+  "c1-08-reported-speech-mixed/exercises/1/explanation": {
+    "text": "Après [[laut]], l’Indikativ suffit : la source est citée.",
+    "source": "3df3847f"
+  },
+  "c1-08-reported-speech-mixed/exercises/1/translation": {
+    "text": "Selon le rapport, le nombre d’accidents a augmenté.",
+    "source": "037c51b4"
+  },
+  "c1-08-reported-speech-mixed/exercises/2/explanation": {
+    "text": "[[bestreiten]] = dire que ce n’est pas vrai.",
+    "source": "9b485ea9"
+  },
+  "c1-08-reported-speech-mixed/exercises/2/prompt": {
+    "text": "Quel verbe convient à une personne qui rejette l’accusation ?",
+    "source": "e8f5074a"
+  },
+  "c1-08-reported-speech-mixed/exercises/3/explanation": {
+    "text": "[[bestreiten]] + une proposition infinitive avec [[zu]] à la fin.",
+    "source": "6be2d44a"
+  },
+  "c1-08-reported-speech-mixed/exercises/3/translation": {
+    "text": "Elle nie connaître cet homme.",
+    "source": "18c0ea12"
+  },
+  "c1-08-reported-speech-mixed/exercises/4/explanation": {
+    "text": "Discours indirect : [[sei]].",
+    "source": "2c2fecbf"
+  },
+  "c1-08-reported-speech-mixed/exercises/4/prompt": {
+    "text": "Complète avec le verbe [[sein]] au Konjunktiv I : [[Die Lage ___ ernst, betonte der Arzt.]]",
+    "source": "398a2308"
+  },
+  "c1-08-reported-speech-mixed/quiz/0/translation": {
+    "text": "Le témoin a affirmé avec insistance qu’il disait la vérité. « Je le jure ! », s’est-il écrié.",
+    "source": "dbf94c34"
+  },
+  "c1-08-reported-speech-mixed/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte après [[laut]] ?",
+    "source": "56f80027"
+  },
+  "c1-08-reported-speech-mixed/quiz/2/prompt": {
+    "text": "Dans quelle phrase l’auteur rapporte-t-il l’avis d’un autre ?",
+    "source": "40b691e9"
+  },
+  "c1-08-reported-speech-mixed/quiz/3/translation": {
+    "text": "Il a reconnu être arrivé trop tard.",
+    "source": "8b1d383f"
+  },
+  "c1-08-reported-speech-mixed/quiz/4/translation": {
+    "text": "D’après l’étude, beaucoup de gens dorment mal.",
+    "source": "55daf6e4"
+  },
+  "c1-08-reported-speech-mixed/sections/0/body": {
+    "text": "La citation directe, le Konjunktiv I, [[laut]] + Dativ et un verbe introducteur bien choisi. On varie :",
+    "source": "b921fb4e"
+  },
+  "c1-08-reported-speech-mixed/sections/0/phrases/0/translation": {
+    "text": "Selon le porte-parole, la situation est calme.",
+    "source": "fd6b61b4"
+  },
+  "c1-08-reported-speech-mixed/sections/0/phrases/1/translation": {
+    "text": "La situation est calme, a dit le porte-parole.",
+    "source": "233ebc29"
+  },
+  "c1-08-reported-speech-mixed/sections/0/phrases/2/translation": {
+    "text": "Le porte-parole a qualifié la situation de « calme ».",
+    "source": "032696c6"
+  },
+  "c1-08-reported-speech-mixed/sections/0/title": {
+    "text": "Quatre moyens dans un même texte",
+    "source": "5631dbc6"
+  },
+  "c1-08-reported-speech-mixed/sections/1/body": {
+    "text": "Après [[laut]] ou [[nach Angaben]], on met l’Indikativ, car la source est déjà citée :",
+    "source": "c166fe59"
+  },
+  "c1-08-reported-speech-mixed/sections/1/phrases/0/translation": {
+    "text": "Selon la police, il n’y a pas eu de blessés.",
+    "source": "c339def1"
+  },
+  "c1-08-reported-speech-mixed/sections/1/title": {
+    "text": "Ne pas rapporter deux fois",
+    "source": "f5969f5c"
+  },
+  "c1-08-reported-speech-mixed/sections/2/body": {
+    "text": "[[betonen]] souligner · [[einräumen]] reconnaître à contrecœur · [[bestreiten]] nier · [[beteuern]] affirmer avec insistance · [[andeuten]] laisser entendre :",
+    "source": "dd8f357c"
+  },
+  "c1-08-reported-speech-mixed/sections/2/phrases/0/translation": {
+    "text": "Le ministre a reconnu des erreurs.",
+    "source": "3ab99f68"
+  },
+  "c1-08-reported-speech-mixed/sections/2/phrases/1/translation": {
+    "text": "Elle nie avoir pris l’argent.",
+    "source": "7ea0953b"
+  },
+  "c1-08-reported-speech-mixed/sections/2/title": {
+    "text": "Le verbe introducteur exprime une attitude",
+    "source": "561923d4"
+  },
+  "c1-08-reported-speech-mixed/sections/3/body": {
+    "text": "Si on écrit [[Der Plan ist gut]], c’est notre propre avis. Pour rapporter l’avis d’un autre, on cite la source ou on utilise le Konjunktiv I :",
+    "source": "4c802264"
+  },
+  "c1-08-reported-speech-mixed/sections/3/phrases/0/translation": {
+    "text": "Le projet est bon, selon l’autrice.",
+    "source": "ae46b043"
+  },
+  "c1-08-reported-speech-mixed/sections/3/title": {
+    "text": "L’avis de l’auteur et celui des autres",
+    "source": "6c2244fd"
+  },
+  "c1-08-reported-speech-mixed/support/0/explanation": {
+    "text": "Un démenti officiel : [[dementieren]].",
+    "source": "30772bf0"
+  },
+  "c1-08-reported-speech-mixed/support/0/translation": {
+    "text": "L’entreprise a démenti l’information : « Ce n’est pas vrai. »",
+    "source": "0847cfd9"
+  },
+  "c1-08-reported-speech-mixed/support/1/answer": {
+    "text": "il a reconnu des erreurs",
+    "source": "7df733a0"
+  },
+  "c1-08-reported-speech-mixed/support/1/distractors/0": {
+    "text": "il a caché des erreurs",
+    "source": "a66cf8c2"
+  },
+  "c1-08-reported-speech-mixed/support/1/distractors/1": {
+    "text": "il a corrigé des erreurs",
+    "source": "1c22e4fc"
+  },
+  "c1-08-reported-speech-mixed/support/1/explanation": {
+    "text": "[[einräumen]] = reconnaître, souvent à contrecœur.",
+    "source": "12597457"
+  },
+  "c1-08-reported-speech-mixed/support/1/prompt": {
+    "text": "Que veut dire le verbe ici ?",
+    "source": "dd6c76fe"
+  },
+  "c1-08-reported-speech-mixed/support/10/answer": {
+    "text": "de l’auteur du texte",
+    "source": "3bd9e238"
+  },
+  "c1-08-reported-speech-mixed/support/10/distractors/0": {
+    "text": "du critique",
+    "source": "2d0553d5"
+  },
+  "c1-08-reported-speech-mixed/support/10/distractors/1": {
+    "text": "de personne",
+    "source": "da83be4c"
+  },
+  "c1-08-reported-speech-mixed/support/10/explanation": {
+    "text": "L’Indikativ sans source : l’auteur lui-même prend l’avis à son compte.",
+    "source": "51998cb5"
+  },
+  "c1-08-reported-speech-mixed/support/10/prompt": {
+    "text": "De qui est l’avis dans cette phrase ?",
+    "source": "adce53e6"
+  },
+  "c1-08-reported-speech-mixed/support/11/explanation": {
+    "text": "On rapporte l’avis de l’opposition : [[sei]].",
+    "source": "361d66f7"
+  },
+  "c1-08-reported-speech-mixed/support/11/translation": {
+    "text": "La réforme a échoué, estime l’opposition.",
+    "source": "8b3d39ec"
+  },
+  "c1-08-reported-speech-mixed/support/12/explanation": {
+    "text": "L’avis en premier avec [[sei]], puis la source.",
+    "source": "c623e022"
+  },
+  "c1-08-reported-speech-mixed/support/12/translation": {
+    "text": "Le projet est trop cher, disent les critiques.",
+    "source": "0854c446"
+  },
+  "c1-08-reported-speech-mixed/support/13/answer": {
+    "text": "c’est un mot dit tel quel par un autre",
+    "source": "45501204"
+  },
+  "c1-08-reported-speech-mixed/support/13/distractors/0": {
+    "text": "c’est un mot étranger",
+    "source": "89588630"
+  },
+  "c1-08-reported-speech-mixed/support/13/distractors/1": {
+    "text": "c’est le mot le plus important",
+    "source": "8b8531e5"
+  },
+  "c1-08-reported-speech-mixed/support/13/explanation": {
+    "text": "Les guillemets séparent les paroles des autres des nôtres.",
+    "source": "4b5c7841"
+  },
+  "c1-08-reported-speech-mixed/support/13/prompt": {
+    "text": "Pourquoi met-on un mot entre guillemets ?",
+    "source": "1437f459"
+  },
+  "c1-08-reported-speech-mixed/support/14/explanation": {
+    "text": "La seconde phrase nie la culpabilité : [[bestreiten]].",
+    "source": "3862d872"
+  },
+  "c1-08-reported-speech-mixed/support/14/translation": {
+    "text": "L’avocat a nié que son client soit coupable. « Il est innocent », a-t-il dit.",
+    "source": "8e072fa3"
+  },
+  "c1-08-reported-speech-mixed/support/2/explanation": {
+    "text": "Confirmer ce qui a déjà été dit : [[bekräftigen]].",
+    "source": "ff358623"
+  },
+  "c1-08-reported-speech-mixed/support/2/translation": {
+    "text": "Elle a réaffirmé : « Oui, nous maintenons notre projet. »",
+    "source": "f65e4a2e"
+  },
+  "c1-08-reported-speech-mixed/support/3/explanation": {
+    "text": "[[andeuten]] : laisser entendre.",
+    "source": "bc1efab6"
+  },
+  "c1-08-reported-speech-mixed/support/3/prompt": {
+    "text": "Complète avec la particule : [[Der Minister deutete ___, dass er gehen wolle.]]",
+    "source": "8f0e75d0"
+  },
+  "c1-08-reported-speech-mixed/support/4/explanation": {
+    "text": "[[laut]] + Dativ pour citer la source.",
+    "source": "46bda4a1"
+  },
+  "c1-08-reported-speech-mixed/support/4/prompt": {
+    "text": "Complète avec un seul mot : [[___ dem Gesetz ist das verboten.]] (selon)",
+    "source": "a7b73415"
+  },
+  "c1-08-reported-speech-mixed/support/5/explanation": {
+    "text": "L’expression : [[nach Angaben]] + Genitiv.",
+    "source": "b33fb261"
+  },
+  "c1-08-reported-speech-mixed/support/5/translation": {
+    "text": "D’après les médecins, il va mieux.",
+    "source": "e281ba03"
+  },
+  "c1-08-reported-speech-mixed/support/6/explanation": {
+    "text": "[[laut]] + Dativ en première position, puis le verbe.",
+    "source": "32b0ac45"
+  },
+  "c1-08-reported-speech-mixed/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-08-reported-speech-mixed/support/7/explanation": {
+    "text": "La source avec [[laut]] suffit, et le verbe est à l’Indikativ.",
+    "source": "d0ed62fc"
+  },
+  "c1-08-reported-speech-mixed/support/7/prompt": {
+    "text": "Quelle phrase ne cite la source qu’une seule fois ?",
+    "source": "c89079a7"
+  },
+  "c1-08-reported-speech-mixed/support/8/explanation": {
+    "text": "[[laut dem Vertrag]] en premier, puis le verbe.",
+    "source": "a1ec48b7"
+  },
+  "c1-08-reported-speech-mixed/support/8/translation": {
+    "text": "D’après le contrat, la location se termine en mai.",
+    "source": "29f8cc5b"
+  },
+  "c1-08-reported-speech-mixed/support/9/answer": {
+    "text": "du critique",
+    "source": "2d0553d5"
+  },
+  "c1-08-reported-speech-mixed/support/9/distractors/0": {
+    "text": "de l’auteur du texte",
+    "source": "3bd9e238"
+  },
+  "c1-08-reported-speech-mixed/support/9/distractors/1": {
+    "text": "du lecteur",
+    "source": "1c323b0a"
+  },
+  "c1-08-reported-speech-mixed/support/9/explanation": {
+    "text": "Le Konjunktiv I et [[schreibt der Kritiker]] attribuent l’avis au critique.",
+    "source": "5613868c"
+  },
+  "c1-08-reported-speech-mixed/support/9/prompt": {
+    "text": "De qui est l’avis dans cette phrase ?",
+    "source": "adce53e6"
+  },
+  "c1-08-reported-speech-mixed/title": {
+    "text": "Rapporter des paroles dans un texte : citer et résumer",
+    "source": "45ccf293"
+  },
+  "word/bekräftigen/exampleTranslation": {
+    "text": "Les deux pays réaffirment leur amitié.",
+    "source": "ede8ea8a"
+  },
+  "word/bekräftigen/meaning": {
+    "text": "réaffirmer, confirmer",
+    "source": "8769a621"
+  },
+  "word/bestreiten/exampleTranslation": {
+    "text": "Le conducteur ne veut plus nier les faits.",
+    "source": "baca535a"
+  },
+  "word/bestreiten/meaning": {
+    "text": "nier, contester",
+    "source": "87684736"
+  },
+  "word/beteuern/exampleTranslation": {
+    "text": "Ils ne cessent de clamer leur innocence.",
+    "source": "9c815844"
+  },
+  "word/beteuern/meaning": {
+    "text": "affirmer avec insistance, protester de",
+    "source": "b9acb730"
+  },
+  "word/das Dementi/exampleTranslation": {
+    "text": "Le démenti n’est arrivé que le soir.",
+    "source": "0c3b3c61"
+  },
+  "word/das Dementi/meaning": {
+    "text": "le démenti",
+    "source": "99b29487"
+  },
+  "word/das Zitat/exampleTranslation": {
+    "text": "La citation provient d’une vieille lettre.",
+    "source": "19397aed"
+  },
+  "word/das Zitat/meaning": {
+    "text": "la citation",
+    "source": "909cf045"
+  },
+  "word/dementieren/exampleTranslation": {
+    "text": "La ministre a fait démentir la nouvelle.",
+    "source": "05762989"
+  },
+  "word/dementieren/meaning": {
+    "text": "démentir (officiellement)",
+    "source": "2ac894b9"
+  },
+  "word/der Boulevard/exampleTranslation": {
+    "text": "La presse à sensation vit de scandales.",
+    "source": "025173dc"
+  },
+  "word/der Boulevard/meaning": {
+    "text": "la presse à sensation",
+    "source": "7a362c9c"
+  },
+  "word/die Berichterstattung/exampleTranslation": {
+    "text": "La couverture du procès était équitable.",
+    "source": "a3a5ba12"
+  },
+  "word/die Berichterstattung/meaning": {
+    "text": "la couverture médiatique",
+    "source": "48d3b802"
+  },
+  "word/die Medienlandschaft/exampleTranslation": {
+    "text": "Internet a changé le paysage médiatique.",
+    "source": "87ad7c97"
+  },
+  "word/die Medienlandschaft/meaning": {
+    "text": "le paysage médiatique",
+    "source": "7f8cfeab"
+  },
+  "word/die Meinungsmache/exampleTranslation": {
+    "text": "Ce n’est pas de l’information, c’est de la manipulation.",
+    "source": "9c10ace7"
+  },
+  "word/die Meinungsmache/meaning": {
+    "text": "la manipulation de l’opinion",
+    "source": "8e4d3683"
+  },
+  "word/die Schleichwerbung/exampleTranslation": {
+    "text": "Il y a beaucoup de publicité clandestine dans ce film.",
+    "source": "51509c86"
+  },
+  "word/die Schleichwerbung/meaning": {
+    "text": "la publicité clandestine",
+    "source": "20e484d1"
+  },
+  "word/einräumen/exampleTranslation": {
+    "text": "Il a dû reconnaître son erreur.",
+    "source": "8ab9dfb3"
+  },
+  "word/einräumen/meaning": {
+    "text": "reconnaître, admettre",
+    "source": "ea1c3ca7"
+  },
+  "word/meinungsbildend/exampleTranslation": {
+    "text": "Les grands journaux façonnent l’opinion.",
+    "source": "a98d0bce"
+  },
+  "word/meinungsbildend/meaning": {
+    "text": "qui forme l’opinion",
+    "source": "43980a07"
+  },
+  "word/tendenziös/exampleTranslation": {
+    "text": "L’article est partial et tendancieux.",
+    "source": "e3819d7c"
+  },
+  "word/tendenziös/meaning": {
+    "text": "tendancieux",
+    "source": "7a4325d5"
+  },
+  "word/zitieren/exampleTranslation": {
+    "text": "Puis-je vous citer dans mon article ?",
+    "source": "2953019b"
+  },
+  "word/zitieren/meaning": {
+    "text": "citer",
+    "source": "274a918e"
+  }
+}

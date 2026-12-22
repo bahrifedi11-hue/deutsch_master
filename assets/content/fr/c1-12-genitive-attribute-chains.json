@@ -1,0 +1,374 @@
+{
+  "c1-12-genitive-attribute-chains/examples/0/translation": {
+    "text": "Les pertes causées par la crise sont élevées.",
+    "source": "53966982"
+  },
+  "c1-12-genitive-attribute-chains/examples/1/translation": {
+    "text": "À cause de la chaîne d’approvisionnement interrompue depuis des mois, il manque des pièces.",
+    "source": "e89231df"
+  },
+  "c1-12-genitive-attribute-chains/examples/2/translation": {
+    "text": "La délocalisation de la production dans d’autres pays réduit les coûts.",
+    "source": "d15ef015"
+  },
+  "c1-12-genitive-attribute-chains/examples/3/translation": {
+    "text": "L’accord de libre-échange signé en mars s’applique à partir de juillet.",
+    "source": "21863329"
+  },
+  "c1-12-genitive-attribute-chains/examples/4/translation": {
+    "text": "Les conséquences du recul du commerce mondial sont visibles partout.",
+    "source": "1d3eb8ef"
+  },
+  "c1-12-genitive-attribute-chains/exercises/0/explanation": {
+    "text": "L’article [[der]] va avec le dernier nom de la chaîne : [[der … Vertrag]].",
+    "source": "87953320"
+  },
+  "c1-12-genitive-attribute-chains/exercises/0/prompt": {
+    "text": "Quel est le nom principal ?",
+    "source": "9ce191f5"
+  },
+  "c1-12-genitive-attribute-chains/exercises/1/explanation": {
+    "text": "Le sens est passif : Partizip II + terminaison d’adjectif.",
+    "source": "f7b16a93"
+  },
+  "c1-12-genitive-attribute-chains/exercises/1/translation": {
+    "text": "Le rapport qui a été publié hier… → le rapport publié hier",
+    "source": "de92f21c"
+  },
+  "c1-12-genitive-attribute-chains/exercises/2/explanation": {
+    "text": "L’article va avec [[Gerät]], pas avec [[Firma]].",
+    "source": "59a3a562"
+  },
+  "c1-12-genitive-attribute-chains/exercises/2/translation": {
+    "text": "l’appareil développé par l’entreprise",
+    "source": "05a3bd74"
+  },
+  "c1-12-genitive-attribute-chains/exercises/3/explanation": {
+    "text": "Le relatif [[die]] avec le Passiv, et le verbe à la fin.",
+    "source": "8217ef1b"
+  },
+  "c1-12-genitive-attribute-chains/exercises/3/prompt": {
+    "text": "Transforme en relative :",
+    "source": "dbf14677"
+  },
+  "c1-12-genitive-attribute-chains/exercises/4/explanation": {
+    "text": "L’objet de [[schaden]] est au Dativ : [[der Konjunktur]].",
+    "source": "1e7902ba"
+  },
+  "c1-12-genitive-attribute-chains/exercises/4/translation": {
+    "text": "La hausse des prix nuit à la conjoncture.",
+    "source": "ac9d540e"
+  },
+  "c1-12-genitive-attribute-chains/quiz/0/prompt": {
+    "text": "Quel est le nom principal ?",
+    "source": "9ce191f5"
+  },
+  "c1-12-genitive-attribute-chains/quiz/1/translation": {
+    "text": "la construction retardée par de nombreuses erreurs",
+    "source": "a93b4734"
+  },
+  "c1-12-genitive-attribute-chains/quiz/2/translation": {
+    "text": "Les marchandises qui viennent de Chine… → les marchandises venant de Chine",
+    "source": "8ed6080b"
+  },
+  "c1-12-genitive-attribute-chains/quiz/3/prompt": {
+    "text": "Qui l’a fait ?",
+    "source": "ac27b0ac"
+  },
+  "c1-12-genitive-attribute-chains/quiz/4/translation": {
+    "text": "L’accord signé s’applique à partir de mai.",
+    "source": "ea6862fd"
+  },
+  "c1-12-genitive-attribute-chains/sections/0/body": {
+    "text": "On cherche d’abord l’article, puis son nom. Entre les deux, il y a une épithète élargie, et après le nom, un Genitiv, une préposition ou une relative :",
+    "source": "559cf780"
+  },
+  "c1-12-genitive-attribute-chains/sections/0/phrases/0/translation": {
+    "text": "le projet d’une nouvelle loi, présenté en mai par le gouvernement",
+    "source": "56580915"
+  },
+  "c1-12-genitive-attribute-chains/sections/0/title": {
+    "text": "On part du nom principal",
+    "source": "9b684de5"
+  },
+  "c1-12-genitive-attribute-chains/sections/1/body": {
+    "text": "De quoi parle-t-on ? [[der Entwurf]] · Que lui est-il arrivé ? [[vorgelegt]] · Qui l’a fait ? [[von der Regierung]] · Quand ? [[im Mai]] · De quoi ? [[eines neuen Gesetzes]]",
+    "source": "d84a8ee0"
+  },
+  "c1-12-genitive-attribute-chains/sections/1/phrases/0/translation": {
+    "text": "les prix des matières premières, qui ont fortement augmenté l’an dernier",
+    "source": "2a2ff05d"
+  },
+  "c1-12-genitive-attribute-chains/sections/1/title": {
+    "text": "Les questions à se poser",
+    "source": "ed6c0732"
+  },
+  "c1-12-genitive-attribute-chains/sections/2/body": {
+    "text": "On transforme l’épithète élargie en relative ou en phrase indépendante :",
+    "source": "0478da7d"
+  },
+  "c1-12-genitive-attribute-chains/sections/2/phrases/0/translation": {
+    "text": "Les prix, qui ont fortement augmenté l’an dernier, baissent de nouveau.",
+    "source": "6437072c"
+  },
+  "c1-12-genitive-attribute-chains/sections/2/title": {
+    "text": "On coupe la longue phrase",
+    "source": "92fc61d3"
+  },
+  "c1-12-genitive-attribute-chains/sections/3/body": {
+    "text": "L’article dépend du nom principal, pas du nom le plus proche. La terminaison de l’adjectif aussi :",
+    "source": "e57cf6ad"
+  },
+  "c1-12-genitive-attribute-chains/sections/3/phrases/0/translation": {
+    "text": "l’accord critiqué par de nombreuses entreprises",
+    "source": "40506cf7"
+  },
+  "c1-12-genitive-attribute-chains/sections/3/title": {
+    "text": "L’article et la terminaison",
+    "source": "f23b31a6"
+  },
+  "c1-12-genitive-attribute-chains/support/0/explanation": {
+    "text": "L’article [[das]] attend son nom : [[Verbot]].",
+    "source": "5e2cbdfe"
+  },
+  "c1-12-genitive-attribute-chains/support/0/prompt": {
+    "text": "Quel est le nom principal ?",
+    "source": "9ce191f5"
+  },
+  "c1-12-genitive-attribute-chains/support/1/explanation": {
+    "text": "Ce qui suit le premier nom l’explique : un Genitiv, puis une préposition.",
+    "source": "bbe994b4"
+  },
+  "c1-12-genitive-attribute-chains/support/1/prompt": {
+    "text": "Quel est le nom principal ?",
+    "source": "9ce191f5"
+  },
+  "c1-12-genitive-attribute-chains/support/10/explanation": {
+    "text": "Le temps dans l’épithète élargie concerne la signature.",
+    "source": "1bfe32e3"
+  },
+  "c1-12-genitive-attribute-chains/support/10/prompt": {
+    "text": "Quand cela s’est-il passé ?",
+    "source": "de1ec942"
+  },
+  "c1-12-genitive-attribute-chains/support/11/explanation": {
+    "text": "[[Rückgang]] est un nom qui exprime une baisse, et son sujet est au Genitiv : [[der Ausfuhr]].",
+    "source": "0cc675e2"
+  },
+  "c1-12-genitive-attribute-chains/support/11/prompt": {
+    "text": "Qu’est-ce qui a baissé ?",
+    "source": "7a402fb4"
+  },
+  "c1-12-genitive-attribute-chains/support/12/explanation": {
+    "text": "Le sujet avec [[von]] dans l’épithète.",
+    "source": "7e6ff149"
+  },
+  "c1-12-genitive-attribute-chains/support/12/prompt": {
+    "text": "Qui a organisé la conférence ?",
+    "source": "d092a8c5"
+  },
+  "c1-12-genitive-attribute-chains/support/13/explanation": {
+    "text": "D’abord l’article, puis la description, puis le nom, puis le verbe.",
+    "source": "c575a25c"
+  },
+  "c1-12-genitive-attribute-chains/support/13/translation": {
+    "text": "La réforme commencée en mai coûte cher.",
+    "source": "bce196fc"
+  },
+  "c1-12-genitive-attribute-chains/support/14/explanation": {
+    "text": "[[der … Preis]] est le sujet, au Nominativ.",
+    "source": "35289acb"
+  },
+  "c1-12-genitive-attribute-chains/support/14/translation": {
+    "text": "L’augmentation du prix a surpris les clients.",
+    "source": "3c7096de"
+  },
+  "c1-12-genitive-attribute-chains/support/2/explanation": {
+    "text": "[[der … Schlüssel]], et entre les deux, une description.",
+    "source": "37f6b34d"
+  },
+  "c1-12-genitive-attribute-chains/support/2/prompt": {
+    "text": "Écris le nom principal : [[der nach langer Suche gefundene Schlüssel]]",
+    "source": "59392e19"
+  },
+  "c1-12-genitive-attribute-chains/support/3/explanation": {
+    "text": "L’article va avec [[Preis]] : masculin.",
+    "source": "c2c94cf0"
+  },
+  "c1-12-genitive-attribute-chains/support/3/translation": {
+    "text": "le prix payé par les clients",
+    "source": "fcc39881"
+  },
+  "c1-12-genitive-attribute-chains/support/4/explanation": {
+    "text": "[[das Buch]], et [[Schülerin]] fait seulement partie de la description.",
+    "source": "f2122a88"
+  },
+  "c1-12-genitive-attribute-chains/support/4/prompt": {
+    "text": "Complète avec un article : [[___ von einer Schülerin geschriebene Buch]]",
+    "source": "16bd9233"
+  },
+  "c1-12-genitive-attribute-chains/support/5/explanation": {
+    "text": "Le même sens, [[mit]] + Dativ : [[dem … gekauften Auto]].",
+    "source": "b781954b"
+  },
+  "c1-12-genitive-attribute-chains/support/5/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-12-genitive-attribute-chains/support/6/explanation": {
+    "text": "Le Partizip II pour le sens passif + la terminaison [[-e]].",
+    "source": "badaddcd"
+  },
+  "c1-12-genitive-attribute-chains/support/6/translation": {
+    "text": "L’usine qui a été fermée… → l’usine fermée",
+    "source": "5b137a88"
+  },
+  "c1-12-genitive-attribute-chains/support/7/explanation": {
+    "text": "Une action en cours : Partizip I + [[-en]] au pluriel.",
+    "source": "6cb6f1bd"
+  },
+  "c1-12-genitive-attribute-chains/support/7/translation": {
+    "text": "Les prix augmentent. → les prix en hausse",
+    "source": "bd82f240"
+  },
+  "c1-12-genitive-attribute-chains/support/8/explanation": {
+    "text": "Ce qui suit [[von]] devient le sujet : [[er]].",
+    "source": "5baada17"
+  },
+  "c1-12-genitive-attribute-chains/support/8/prompt": {
+    "text": "Transforme en relative :",
+    "source": "dbf14677"
+  },
+  "c1-12-genitive-attribute-chains/support/9/explanation": {
+    "text": "Un verbe à particule : [[aus-ge-lagert]], d’où l’épithète : [[die ausgelagerte Produktion]].",
+    "source": "cf0b0750"
+  },
+  "c1-12-genitive-attribute-chains/support/9/prompt": {
+    "text": "Complète avec le Partizip II de [[auslagern]] : [[Die Firma hat die Produktion ins Ausland ___.]]",
+    "source": "fda92ebc"
+  },
+  "c1-12-genitive-attribute-chains/title": {
+    "text": "Lire des chaînes de Genitiv et d’épithètes",
+    "source": "641c7478"
+  },
+  "word/auslagern/exampleTranslation": {
+    "text": "L’entreprise veut délocaliser sa production.",
+    "source": "b3e96ec7"
+  },
+  "word/auslagern/meaning": {
+    "text": "délocaliser, externaliser",
+    "source": "2d173c81"
+  },
+  "word/das Bruttoinlandsprodukt/exampleTranslation": {
+    "text": "Le produit intérieur brut a augmenté d’un pour cent.",
+    "source": "919dfdb1"
+  },
+  "word/das Bruttoinlandsprodukt/meaning": {
+    "text": "le produit intérieur brut",
+    "source": "d3f9fae8"
+  },
+  "word/das Freihandelsabkommen/exampleTranslation": {
+    "text": "Les deux pays ont conclu un accord de libre-échange.",
+    "source": "3ad40503"
+  },
+  "word/das Freihandelsabkommen/meaning": {
+    "text": "l’accord de libre-échange",
+    "source": "fb118f18"
+  },
+  "word/das Schwellenland/exampleTranslation": {
+    "text": "Le Brésil est considéré comme un pays émergent.",
+    "source": "8116dc6d"
+  },
+  "word/das Schwellenland/meaning": {
+    "text": "le pays émergent",
+    "source": "c2265cb1"
+  },
+  "word/der Absatzmarkt/exampleTranslation": {
+    "text": "L’Europe est un débouché important pour l’entreprise.",
+    "source": "d196b1a7"
+  },
+  "word/der Absatzmarkt/meaning": {
+    "text": "le débouché, le marché",
+    "source": "142ffdc1"
+  },
+  "word/der Standortvorteil/exampleTranslation": {
+    "text": "Le port est un grand avantage pour la région.",
+    "source": "decd173d"
+  },
+  "word/der Standortvorteil/meaning": {
+    "text": "l’avantage de l’emplacement",
+    "source": "b45c8bd0"
+  },
+  "word/der Welthandel/exampleTranslation": {
+    "text": "Le commerce mondial progresse plus lentement qu’avant.",
+    "source": "5b5b8751"
+  },
+  "word/der Welthandel/meaning": {
+    "text": "le commerce mondial",
+    "source": "f412bfa7"
+  },
+  "word/die Auslagerung/exampleTranslation": {
+    "text": "La délocalisation a fait disparaître des emplois ici.",
+    "source": "a6360e0c"
+  },
+  "word/die Auslagerung/meaning": {
+    "text": "la délocalisation, l’externalisation",
+    "source": "ae8572d7"
+  },
+  "word/die Globalisierung/exampleTranslation": {
+    "text": "La mondialisation a ses gagnants et ses perdants.",
+    "source": "d0c4106a"
+  },
+  "word/die Globalisierung/meaning": {
+    "text": "la mondialisation",
+    "source": "2df5ddfb"
+  },
+  "word/die Konjunktur/exampleTranslation": {
+    "text": "La conjoncture s’améliore lentement.",
+    "source": "6cb9448d"
+  },
+  "word/die Konjunktur/meaning": {
+    "text": "la conjoncture (économique)",
+    "source": "01dd31b0"
+  },
+  "word/die Lieferkette/exampleTranslation": {
+    "text": "Une chaîne d’approvisionnement interrompue coûte des millions.",
+    "source": "6ae22b55"
+  },
+  "word/die Lieferkette/meaning": {
+    "text": "la chaîne d’approvisionnement",
+    "source": "0d10112c"
+  },
+  "word/die Rezession/exampleTranslation": {
+    "text": "Le pays est en récession.",
+    "source": "a16aa50b"
+  },
+  "word/die Rezession/meaning": {
+    "text": "la récession",
+    "source": "c672c75e"
+  },
+  "word/die Rohstoffknappheit/exampleTranslation": {
+    "text": "La pénurie de matières premières rend la construction plus chère.",
+    "source": "0d40cc62"
+  },
+  "word/die Rohstoffknappheit/meaning": {
+    "text": "la pénurie de matières premières",
+    "source": "99331131"
+  },
+  "word/die Wettbewerbsfähigkeit/exampleTranslation": {
+    "text": "La recherche renforce la compétitivité.",
+    "source": "a3cb27ef"
+  },
+  "word/die Wettbewerbsfähigkeit/meaning": {
+    "text": "la compétitivité",
+    "source": "81f65c3e"
+  },
+  "word/globalisiert/exampleTranslation": {
+    "text": "Le marché du vêtement est mondialisé depuis longtemps.",
+    "source": "b9b35e73"
+  },
+  "word/globalisiert/meaning": {
+    "text": "mondialisé",
+    "source": "aa736ea7"
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "c1-31-irony/examples/0/translation": {
+    "text": "Quel beau temps aujourd’hui ! Il ne manque plus qu’un bateau.",
+    "source": "238c53ff"
+  },
+  "c1-31-irony/examples/1/translation": {
+    "text": "Ponctuel comme toujours : il n’est arrivé qu’avec deux heures de retard.",
+    "source": "70f44deb"
+  },
+  "c1-31-irony/examples/2/translation": {
+    "text": "C’est encore une fois typique.",
+    "source": "7c95e4fc"
+  },
+  "c1-31-irony/examples/3/translation": {
+    "text": "Ce n’est pas forcément un génie.",
+    "source": "dca30b4d"
+  },
+  "c1-31-irony/examples/4/translation": {
+    "text": "Eh bien, tu parles d’un ami !",
+    "source": "7ef71def"
+  },
+  "c1-31-irony/exercises/0/answer": {
+    "text": "la maison est en mauvais état",
+    "source": "3ce25e0a"
+  },
+  "c1-31-irony/exercises/0/distractors/0": {
+    "text": "la maison est magnifique",
+    "source": "e3f36cff"
+  },
+  "c1-31-irony/exercises/0/distractors/1": {
+    "text": "la maison est neuve",
+    "source": "efacf03b"
+  },
+  "c1-31-irony/exercises/0/explanation": {
+    "text": "La réalité est négative et les paroles positives : c’est de l’ironie.",
+    "source": "e0d9bc21"
+  },
+  "c1-31-irony/exercises/0/prompt": {
+    "text": "Que veut dire le narrateur ?",
+    "source": "7d88f649"
+  },
+  "c1-31-irony/exercises/1/answer": {
+    "text": "c’était cher",
+    "source": "40aa0b99"
+  },
+  "c1-31-irony/exercises/1/distractors/0": {
+    "text": "ce n’était pas cher",
+    "source": "bc6b3039"
+  },
+  "c1-31-irony/exercises/1/distractors/1": {
+    "text": "c’était gratuit",
+    "source": "221af009"
+  },
+  "c1-31-irony/exercises/1/explanation": {
+    "text": "On dit moins que ce qu’on pense : [[nicht gerade billig]] = cher.",
+    "source": "f83fb767"
+  },
+  "c1-31-irony/exercises/1/prompt": {
+    "text": "Que veut dire le narrateur ?",
+    "source": "7d88f649"
+  },
+  "c1-31-irony/exercises/2/explanation": {
+    "text": "Une expression ironique fixe : [[na toll!]]",
+    "source": "71c12cab"
+  },
+  "c1-31-irony/exercises/2/translation": {
+    "text": "Formidable, maintenant la batterie est vide aussi !",
+    "source": "e3800628"
+  },
+  "c1-31-irony/exercises/3/explanation": {
+    "text": "Le mot [[ja]] et le ton révèlent l’ironie.",
+    "source": "61ccf66c"
+  },
+  "c1-31-irony/exercises/3/translation": {
+    "text": "Eh bien, tu t’en es vraiment bien sorti ! (ironique)",
+    "source": "c3e81e7e"
+  },
+  "c1-31-irony/exercises/4/explanation": {
+    "text": "[[mal wieder]] exprime l’agacement devant une chose qui se répète.",
+    "source": "735c201a"
+  },
+  "c1-31-irony/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Der Bus kommt ___ wieder zu spät.]] (comme d’habitude, avec agacement)",
+    "source": "55e262c1"
+  },
+  "c1-31-irony/quiz/0/prompt": {
+    "text": "Quelle phrase est ironique ?",
+    "source": "f6521f7a"
+  },
+  "c1-31-irony/quiz/1/answer": {
+    "text": "il est lent",
+    "source": "017645f5"
+  },
+  "c1-31-irony/quiz/1/distractors/0": {
+    "text": "il est très rapide",
+    "source": "c62c1650"
+  },
+  "c1-31-irony/quiz/1/distractors/1": {
+    "text": "c’est le plus rapide",
+    "source": "c823bda8"
+  },
+  "c1-31-irony/quiz/1/prompt": {
+    "text": "Que veut dire le narrateur ?",
+    "source": "7d88f649"
+  },
+  "c1-31-irony/quiz/2/prompt": {
+    "text": "Quelle phrase contient une exagération ?",
+    "source": "53a73e19"
+  },
+  "c1-31-irony/quiz/3/answer": {
+    "text": "les guillemets et la longue durée",
+    "source": "d88159cd"
+  },
+  "c1-31-irony/quiz/3/distractors/0": {
+    "text": "le temps du verbe",
+    "source": "84ee35fa"
+  },
+  "c1-31-irony/quiz/3/distractors/1": {
+    "text": "le mot [[Rede]] à lui seul",
+    "source": "d009ddf9"
+  },
+  "c1-31-irony/quiz/3/prompt": {
+    "text": "Qu’est-ce qui révèle l’ironie ici ?",
+    "source": "2302ffdd"
+  },
+  "c1-31-irony/quiz/4/translation": {
+    "text": "C’est encore une fois bien typique !",
+    "source": "8395f001"
+  },
+  "c1-31-irony/sections/0/body": {
+    "text": "Les paroles sont positives et la réalité négative. Les signes : l’exagération, [[ja]], [[mal wieder]] et [[na toll]] :",
+    "source": "7ac16d87"
+  },
+  "c1-31-irony/sections/0/phrases/0/translation": {
+    "text": "Eh bien, bravo, beau travail !",
+    "source": "ef7c4101"
+  },
+  "c1-31-irony/sections/0/phrases/1/translation": {
+    "text": "Formidable, le train est encore en retard.",
+    "source": "8c4bc191"
+  },
+  "c1-31-irony/sections/0/title": {
+    "text": "Comment reconnaître l’ironie ?",
+    "source": "938616be"
+  },
+  "c1-31-irony/sections/1/body": {
+    "text": "[[die Untertreibung]] : des mots légers pour une chose importante, souvent avec une négation :",
+    "source": "d43a8681"
+  },
+  "c1-31-irony/sections/1/phrases/0/translation": {
+    "text": "La voiture n’était pas donnée. (= elle était très chère)",
+    "source": "bdff5b33"
+  },
+  "c1-31-irony/sections/1/phrases/1/translation": {
+    "text": "Ce n’est pas le plus travailleur. (= il est paresseux)",
+    "source": "cdc9758a"
+  },
+  "c1-31-irony/sections/1/title": {
+    "text": "Dire moins que ce qu’on pense",
+    "source": "1567b943"
+  },
+  "c1-31-irony/sections/2/body": {
+    "text": "[[die Übertreibung]] : une exagération que personne ne croit :",
+    "source": "47c8ac9c"
+  },
+  "c1-31-irony/sections/2/phrases/0/translation": {
+    "text": "Je te l’ai déjà dit mille fois !",
+    "source": "93a97da8"
+  },
+  "c1-31-irony/sections/2/title": {
+    "text": "Dire plus que ce qu’on pense",
+    "source": "a972a709"
+  },
+  "c1-31-irony/sections/3/body": {
+    "text": "On n’entend pas le ton, alors on compare les paroles à la réalité. Les guillemets peuvent signaler l’ironie :",
+    "source": "d423b53f"
+  },
+  "c1-31-irony/sections/3/phrases/0/translation": {
+    "text": "Notre « hôtel de luxe » n’avait pas d’eau chaude.",
+    "source": "e398c7db"
+  },
+  "c1-31-irony/sections/3/title": {
+    "text": "Dans un texte écrit",
+    "source": "03b63577"
+  },
+  "c1-31-irony/support/0/answer": {
+    "text": "je suis agacé par ton retard",
+    "source": "714061d5"
+  },
+  "c1-31-irony/support/0/distractors/0": {
+    "text": "je suis content que tu sois arrivé tôt",
+    "source": "3e75f828"
+  },
+  "c1-31-irony/support/0/distractors/1": {
+    "text": "merci pour l’invitation",
+    "source": "19842e57"
+  },
+  "c1-31-irony/support/0/explanation": {
+    "text": "[[auch schon]] fait allusion au retard.",
+    "source": "4c544769"
+  },
+  "c1-31-irony/support/0/prompt": {
+    "text": "Que veut dire le narrateur ?",
+    "source": "7d88f649"
+  },
+  "c1-31-irony/support/1/answer": {
+    "text": "le contraste avec la réalité",
+    "source": "936f030b"
+  },
+  "c1-31-irony/support/1/distractors/0": {
+    "text": "le temps du verbe",
+    "source": "84ee35fa"
+  },
+  "c1-31-irony/support/1/distractors/1": {
+    "text": "la longueur de la phrase",
+    "source": "23e7a0cc"
+  },
+  "c1-31-irony/support/1/explanation": {
+    "text": "Les paroles disent le contraire de ce qu’on voit.",
+    "source": "4f5b2e63"
+  },
+  "c1-31-irony/support/1/prompt": {
+    "text": "Qu’est-ce qui révèle l’ironie ?",
+    "source": "fd34ae27"
+  },
+  "c1-31-irony/support/10/explanation": {
+    "text": "[[eine Ewigkeit]] = une éternité, une exagération courante.",
+    "source": "588b5ade"
+  },
+  "c1-31-irony/support/10/prompt": {
+    "text": "Complète avec un seul mot : [[Ich warte schon eine ___!]] (une éternité)",
+    "source": "6a571af5"
+  },
+  "c1-31-irony/support/11/answer": {
+    "text": "l’auteur ne le considère pas comme un expert",
+    "source": "4e6d1e66"
+  },
+  "c1-31-irony/support/11/distractors/0": {
+    "text": "c’est un expert connu",
+    "source": "8aa2d63f"
+  },
+  "c1-31-irony/support/11/distractors/1": {
+    "text": "c’est le titre d’un livre",
+    "source": "ac057656"
+  },
+  "c1-31-irony/support/11/explanation": {
+    "text": "Les guillemets se moquent du mot.",
+    "source": "521f7abe"
+  },
+  "c1-31-irony/support/11/prompt": {
+    "text": "Que signalent les guillemets ici ?",
+    "source": "cb2e6b68"
+  },
+  "c1-31-irony/support/12/answer": {
+    "text": "on compare les paroles à la réalité du texte",
+    "source": "a4e7ad93"
+  },
+  "c1-31-irony/support/12/distractors/0": {
+    "text": "on compte les mots",
+    "source": "4478e79a"
+  },
+  "c1-31-irony/support/12/distractors/1": {
+    "text": "on cherche toujours un signe spécial",
+    "source": "bd85256c"
+  },
+  "c1-31-irony/support/12/explanation": {
+    "text": "Il n’y a pas de ton à l’écrit, c’est donc le contexte qui nous guide.",
+    "source": "4e01d650"
+  },
+  "c1-31-irony/support/12/prompt": {
+    "text": "Comment reconnaître l’ironie dans un texte écrit ?",
+    "source": "8fc70042"
+  },
+  "c1-31-irony/support/13/explanation": {
+    "text": "Sans fenêtre, il n’y a pas de vue : les paroles disent le contraire de la réalité.",
+    "source": "e649d239"
+  },
+  "c1-31-irony/support/13/prompt": {
+    "text": "Quelle phrase est ironique ici ?",
+    "source": "775584a6"
+  },
+  "c1-31-irony/support/14/explanation": {
+    "text": "Les guillemets révèlent l’ironie.",
+    "source": "147a437f"
+  },
+  "c1-31-irony/support/14/translation": {
+    "text": "Notre « vue sur la mer » était un petit poster.",
+    "source": "d2240f96"
+  },
+  "c1-31-irony/support/2/explanation": {
+    "text": "[[ja]] donne le ton ironique.",
+    "source": "b20e9016"
+  },
+  "c1-31-irony/support/2/prompt": {
+    "text": "Complète avec un petit mot : [[Das fängt ___ gut an!]] (ironie)",
+    "source": "1a252d7f"
+  },
+  "c1-31-irony/support/3/answer": {
+    "text": "tu ne m’as pas aidé",
+    "source": "3381406e"
+  },
+  "c1-31-irony/support/3/distractors/0": {
+    "text": "tu m’as beaucoup aidé",
+    "source": "55a37bd7"
+  },
+  "c1-31-irony/support/3/distractors/1": {
+    "text": "tu es beau",
+    "source": "a09f31e7"
+  },
+  "c1-31-irony/support/3/explanation": {
+    "text": "[[ein schöner …]] avec ce ton veut dire le contraire.",
+    "source": "8b66fa62"
+  },
+  "c1-31-irony/support/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-31-irony/support/4/explanation": {
+    "text": "[[nicht gerade]] atténue un jugement négatif.",
+    "source": "8a023c13"
+  },
+  "c1-31-irony/support/4/translation": {
+    "text": "Ce n’est pas vraiment un bon cuisinier. Tout était brûlé.",
+    "source": "cc887be5"
+  },
+  "c1-31-irony/support/5/explanation": {
+    "text": "Des mots légers pour une chose importante.",
+    "source": "8974289a"
+  },
+  "c1-31-irony/support/5/prompt": {
+    "text": "Quelle phrase dit moins que ce qu’elle pense ?",
+    "source": "acd6591c"
+  },
+  "c1-31-irony/support/6/explanation": {
+    "text": "La négation d’une chose négative est un léger compliment.",
+    "source": "e2db388f"
+  },
+  "c1-31-irony/support/6/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-31-irony/support/7/explanation": {
+    "text": "[[nicht gerade]] devant l’adjectif.",
+    "source": "bc026da1"
+  },
+  "c1-31-irony/support/7/translation": {
+    "text": "Le film n’était pas vraiment passionnant.",
+    "source": "e70a5df4"
+  },
+  "c1-31-irony/support/8/answer": {
+    "text": "une exagération",
+    "source": "6687076a"
+  },
+  "c1-31-irony/support/8/distractors/0": {
+    "text": "une atténuation",
+    "source": "d427807a"
+  },
+  "c1-31-irony/support/8/distractors/1": {
+    "text": "une information exacte",
+    "source": "591cb5ca"
+  },
+  "c1-31-irony/support/8/explanation": {
+    "text": "Personne ne croit que la valise pèse une tonne.",
+    "source": "8f63c17e"
+  },
+  "c1-31-irony/support/8/prompt": {
+    "text": "Quel est le procédé ici ?",
+    "source": "3329babd"
+  },
+  "c1-31-irony/support/9/explanation": {
+    "text": "Un nombre exagéré pour exprimer la colère.",
+    "source": "36899a4f"
+  },
+  "c1-31-irony/support/9/translation": {
+    "text": "J’ai appelé mille fois, et tu ne réponds jamais !",
+    "source": "1eb28bbd"
+  },
+  "c1-31-irony/title": {
+    "text": "L’ironie et le sous-entendu",
+    "source": "c65be27b"
+  },
+  "word/das Kabarett/exampleTranslation": {
+    "text": "Au cabaret, nous rions de nous-mêmes.",
+    "source": "fe17d2fd"
+  },
+  "word/das Kabarett/meaning": {
+    "text": "le cabaret (satirique)",
+    "source": "fafbda4c"
+  },
+  "word/der Galgenhumor/exampleTranslation": {
+    "text": "À l’hôpital, son humour noir l’a aidé.",
+    "source": "4b34d0de"
+  },
+  "word/der Galgenhumor/meaning": {
+    "text": "l’humour noir (dans une situation désespérée)",
+    "source": "90ff644f"
+  },
+  "word/der Kabarettist/exampleTranslation": {
+    "text": "L’humoriste joue un ministre fatigué.",
+    "source": "b28b3f1d"
+  },
+  "word/der Kabarettist/meaning": {
+    "text": "l’humoriste de cabaret (homme)",
+    "source": "32f5c1e0"
+  },
+  "word/der Sarkasmus/exampleTranslation": {
+    "text": "Son sarcasme fait parfois mal.",
+    "source": "a0feac05"
+  },
+  "word/der Sarkasmus/meaning": {
+    "text": "le sarcasme",
+    "source": "8902cb44"
+  },
+  "word/der Spott/exampleTranslation": {
+    "text": "Il a réagi par la moquerie et le rire.",
+    "source": "2b2745af"
+  },
+  "word/der Spott/meaning": {
+    "text": "la moquerie",
+    "source": "2149f33f"
+  },
+  "word/die Ironie/exampleTranslation": {
+    "text": "Beaucoup ne comprennent pas son ironie.",
+    "source": "9985f556"
+  },
+  "word/die Ironie/meaning": {
+    "text": "l’ironie",
+    "source": "d05f1ddf"
+  },
+  "word/die Kabarettistin/exampleTranslation": {
+    "text": "L’humoriste se produit demain à Graz.",
+    "source": "1521b916"
+  },
+  "word/die Kabarettistin/meaning": {
+    "text": "l’humoriste de cabaret (femme)",
+    "source": "ea4e2409"
+  },
+  "word/die Satire/exampleTranslation": {
+    "text": "La satire se moque des politiciens.",
+    "source": "00989009"
+  },
+  "word/die Satire/meaning": {
+    "text": "la satire",
+    "source": "ee386ad8"
+  },
+  "word/die Untertreibung/exampleTranslation": {
+    "text": "« Un peu frais » était un euphémisme.",
+    "source": "0f6f8b3d"
+  },
+  "word/die Untertreibung/meaning": {
+    "text": "l’euphémisme, la litote",
+    "source": "7ca2cbac"
+  },
+  "word/die Übertreibung/exampleTranslation": {
+    "text": "« Cent fois » est sûrement une exagération.",
+    "source": "4fd083da"
+  },
+  "word/die Übertreibung/meaning": {
+    "text": "l’exagération",
+    "source": "6687076a"
+  },
+  "word/ironisch/exampleTranslation": {
+    "text": "C’était ironique.",
+    "source": "f1f124fa"
+  },
+  "word/ironisch/meaning": {
+    "text": "ironique",
+    "source": "d13f5735"
+  },
+  "word/sarkastisch/exampleTranslation": {
+    "text": "« Comme c’est malin de ta part », dit-il d’un ton sarcastique.",
+    "source": "5f03f4e1"
+  },
+  "word/sarkastisch/meaning": {
+    "text": "sarcastique",
+    "source": "97549edd"
+  },
+  "word/satirisch/exampleTranslation": {
+    "text": "Le ton du roman est satirique.",
+    "source": "f7840871"
+  },
+  "word/satirisch/meaning": {
+    "text": "satirique",
+    "source": "1f7e0cee"
+  },
+  "word/spöttisch/exampleTranslation": {
+    "text": "Son sourire était moqueur.",
+    "source": "233aef28"
+  },
+  "word/spöttisch/meaning": {
+    "text": "moqueur",
+    "source": "5a5399c9"
+  },
+  "word/verspotten/exampleTranslation": {
+    "text": "On ne doit se moquer de personne à cause de sa langue.",
+    "source": "d952a599"
+  },
+  "word/verspotten/meaning": {
+    "text": "se moquer de, railler",
+    "source": "f3c35716"
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "c1-50-work-culture/examples/0/translation": {
+    "text": "Vous trouverez ci-joint le compte rendu de la réunion.",
+    "source": "936a66ac"
+  },
+  "c1-50-work-culture/examples/1/translation": {
+    "text": "Il est décidé de publier deux offres d’emploi.",
+    "source": "61462353"
+  },
+  "c1-50-work-culture/examples/2/translation": {
+    "text": "Si vous êtes d’accord, nous commençons lundi.",
+    "source": "22afd4f9"
+  },
+  "c1-50-work-culture/examples/3/translation": {
+    "text": "Notre dernière offre est de 4000 euros.",
+    "source": "03b75f2e"
+  },
+  "c1-50-work-culture/examples/4/translation": {
+    "text": "Je reste à votre disposition pour toute question.",
+    "source": "de54a2f3"
+  },
+  "c1-50-work-culture/exercises/0/explanation": {
+    "text": "Le même sens : [[bezugnehmend auf]] + Akkusativ.",
+    "source": "af4c247b"
+  },
+  "c1-50-work-culture/exercises/0/translation": {
+    "text": "En réponse à votre demande, nous vous envoyons les prix.",
+    "source": "8bc1ae87"
+  },
+  "c1-50-work-culture/exercises/1/explanation": {
+    "text": "Le présent et le Passiv, sans avis.",
+    "source": "d4f1fe68"
+  },
+  "c1-50-work-culture/exercises/1/prompt": {
+    "text": "Quelle phrase convient au compte rendu ?",
+    "source": "eeec34a5"
+  },
+  "c1-50-work-culture/exercises/2/explanation": {
+    "text": "[[vorausgesetzt, dass]] = à condition que.",
+    "source": "db85c209"
+  },
+  "c1-50-work-culture/exercises/2/translation": {
+    "text": "Nous livrons tout de suite, à condition que vous payiez aujourd’hui.",
+    "source": "d2f9c13c"
+  },
+  "c1-50-work-culture/exercises/3/explanation": {
+    "text": "[[wie besprochen]] en première position, puis le verbe.",
+    "source": "7e1f00e0"
+  },
+  "c1-50-work-culture/exercises/3/translation": {
+    "text": "Comme convenu, je vous envoie le contrat.",
+    "source": "c41e8114"
+  },
+  "c1-50-work-culture/exercises/4/explanation": {
+    "text": "Une formule finale fixe : [[zur Verfügung stehen]].",
+    "source": "0b102476"
+  },
+  "c1-50-work-culture/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Für Rückfragen stehe ich gern zur ___.]]",
+    "source": "d4a3b684"
+  },
+  "c1-50-work-culture/quiz/0/translation": {
+    "text": "En référence à votre lettre du 2 juillet…",
+    "source": "a6967df9"
+  },
+  "c1-50-work-culture/quiz/1/prompt": {
+    "text": "Quelle phrase convient au compte rendu ?",
+    "source": "eeec34a5"
+  },
+  "c1-50-work-culture/quiz/2/prompt": {
+    "text": "Quelle phrase propose un compromis ?",
+    "source": "5278a3e0"
+  },
+  "c1-50-work-culture/quiz/3/prompt": {
+    "text": "Quelle expression est plus claire que [[zeitnah]] ?",
+    "source": "50547301"
+  },
+  "c1-50-work-culture/quiz/4/translation": {
+    "text": "Le rendez-vous est reporté à lundi.",
+    "source": "48095f35"
+  },
+  "c1-50-work-culture/sections/0/body": {
+    "text": "[[bezugnehmend auf]] + Akkusativ = en référence à · [[wie besprochen]] comme convenu · [[zeitnah]] prochainement :",
+    "source": "20fb8a50"
+  },
+  "c1-50-work-culture/sections/0/phrases/0/translation": {
+    "text": "En référence à votre lettre du 3 mai, nous vous informons que…",
+    "source": "59b12cbf"
+  },
+  "c1-50-work-culture/sections/0/phrases/1/translation": {
+    "text": "Comme convenu, je vous envoie l’offre.",
+    "source": "0fecc419"
+  },
+  "c1-50-work-culture/sections/0/title": {
+    "text": "La correspondance d’entreprise",
+    "source": "55dff2ba"
+  },
+  "c1-50-work-culture/sections/1/body": {
+    "text": "Le présent, le Passiv et des phrases courtes, sans avis : qui ? qu’a-t-on décidé ? jusqu’à quand ?",
+    "source": "82cd3653"
+  },
+  "c1-50-work-culture/sections/1/phrases/0/translation": {
+    "text": "Le déménagement est reporté à juin. Responsable : Mme Kern.",
+    "source": "bc054d2e"
+  },
+  "c1-50-work-culture/sections/1/title": {
+    "text": "Le compte rendu de réunion",
+    "source": "f17b36a9"
+  },
+  "c1-50-work-culture/sections/2/body": {
+    "text": "L’offre, puis la condition avec [[sofern / vorausgesetzt, dass]], puis le compromis :",
+    "source": "2a7ba404"
+  },
+  "c1-50-work-culture/sections/2/phrases/0/translation": {
+    "text": "Nous pouvons livrer à condition que vous commandiez avant vendredi.",
+    "source": "2ba4d56f"
+  },
+  "c1-50-work-culture/sections/2/phrases/1/translation": {
+    "text": "Pourrions-nous couper la poire en deux ?",
+    "source": "5e5ac3f4"
+  },
+  "c1-50-work-culture/sections/2/title": {
+    "text": "La négociation",
+    "source": "4efbe203"
+  },
+  "c1-50-work-culture/sections/3/body": {
+    "text": "On indique une date précise au lieu de [[zeitnah]] si c’est important :",
+    "source": "7762467f"
+  },
+  "c1-50-work-culture/sections/3/phrases/0/translation": {
+    "text": "Merci de répondre avant le 10 juin.",
+    "source": "8f831f6c"
+  },
+  "c1-50-work-culture/sections/3/title": {
+    "text": "La clarté et l’amabilité",
+    "source": "57c3dc89"
+  },
+  "c1-50-work-culture/support/0/answer": {
+    "text": "comme nous en avons convenu de vive voix",
+    "source": "ea53ffc7"
+  },
+  "c1-50-work-culture/support/0/distractors/0": {
+    "text": "comme c’était écrit dans le journal",
+    "source": "214faed5"
+  },
+  "c1-50-work-culture/support/0/distractors/1": {
+    "text": "sans accord",
+    "source": "d45c2aee"
+  },
+  "c1-50-work-culture/support/0/explanation": {
+    "text": "On rappelle une conversation précédente.",
+    "source": "f624bcc6"
+  },
+  "c1-50-work-culture/support/0/prompt": {
+    "text": "Que veut dire [[wie besprochen]] ?",
+    "source": "db789171"
+  },
+  "c1-50-work-culture/support/1/explanation": {
+    "text": "[[anbei]] = ci-joint.",
+    "source": "bdda4718"
+  },
+  "c1-50-work-culture/support/1/translation": {
+    "text": "Vous trouverez ci-joint notre facture.",
+    "source": "437f347e"
+  },
+  "c1-50-work-culture/support/10/explanation": {
+    "text": "[[liegen bei]] + Dativ avec les prix.",
+    "source": "4c38a17a"
+  },
+  "c1-50-work-culture/support/10/translation": {
+    "text": "Notre dernière offre est de mille euros.",
+    "source": "7dbe636c"
+  },
+  "c1-50-work-culture/support/11/explanation": {
+    "text": "Une date précise + [[bitte]].",
+    "source": "813a02a8"
+  },
+  "c1-50-work-culture/support/11/prompt": {
+    "text": "Quelle phrase est claire et aimable ?",
+    "source": "dad58307"
+  },
+  "c1-50-work-culture/support/12/answer": {
+    "text": "chacun comprend une durée différente",
+    "source": "05e5b740"
+  },
+  "c1-50-work-culture/support/12/distractors/0": {
+    "text": "parce que c’est un mot interdit",
+    "source": "3dd63b0b"
+  },
+  "c1-50-work-culture/support/12/distractors/1": {
+    "text": "parce que cela veut dire « jamais »",
+    "source": "8d7f442f"
+  },
+  "c1-50-work-culture/support/12/explanation": {
+    "text": "Il ne fixe pas de jour.",
+    "source": "87568e49"
+  },
+  "c1-50-work-culture/support/12/prompt": {
+    "text": "Pourquoi [[zeitnah]] peut-il créer un malentendu ?",
+    "source": "8f8320e6"
+  },
+  "c1-50-work-culture/support/13/explanation": {
+    "text": "[[bis zum]] + une date.",
+    "source": "10b0de5d"
+  },
+  "c1-50-work-culture/support/13/translation": {
+    "text": "Merci de répondre avant le 8 avril.",
+    "source": "a55f9ec0"
+  },
+  "c1-50-work-culture/support/14/explanation": {
+    "text": "L’objet dit tout de suite de quoi il s’agit.",
+    "source": "5c0b08db"
+  },
+  "c1-50-work-culture/support/14/prompt": {
+    "text": "Quel objet d’e-mail professionnel est le plus clair ?",
+    "source": "a52fcb30"
+  },
+  "c1-50-work-culture/support/2/explanation": {
+    "text": "Le même sens : [[bezugnehmend auf]] + Akkusativ.",
+    "source": "af4c247b"
+  },
+  "c1-50-work-culture/support/2/prompt": {
+    "text": "Complète avec une préposition : [[Bezugnehmend ___ Ihr Angebot haben wir noch Fragen.]]",
+    "source": "123d3751"
+  },
+  "c1-50-work-culture/support/3/answer": {
+    "text": "les décisions, les responsables et les délais",
+    "source": "a94d8bfa"
+  },
+  "c1-50-work-culture/support/3/distractors/0": {
+    "text": "l’humeur des participants",
+    "source": "62954684"
+  },
+  "c1-50-work-culture/support/3/distractors/1": {
+    "text": "l’avis du rédacteur",
+    "source": "32ff9bb7"
+  },
+  "c1-50-work-culture/support/3/explanation": {
+    "text": "Le compte rendu est objectif et bref.",
+    "source": "dfe65946"
+  },
+  "c1-50-work-culture/support/3/prompt": {
+    "text": "Que mentionne-t-on dans le compte rendu ?",
+    "source": "e7355d35"
+  },
+  "c1-50-work-culture/support/4/explanation": {
+    "text": "Le compte rendu est au présent : [[es wird beschlossen]].",
+    "source": "c5ab4f52"
+  },
+  "c1-50-work-culture/support/4/translation": {
+    "text": "Il est décidé d’embaucher un apprenti.",
+    "source": "38956fca"
+  },
+  "c1-50-work-culture/support/5/explanation": {
+    "text": "Le Passiv au présent, sans [[wir]].",
+    "source": "bea21159"
+  },
+  "c1-50-work-culture/support/5/prompt": {
+    "text": "Transforme dans le style d’un compte rendu :",
+    "source": "edcb05c2"
+  },
+  "c1-50-work-culture/support/6/explanation": {
+    "text": "Le présent au Passiv : [[wird … beendet]].",
+    "source": "ce2dae99"
+  },
+  "c1-50-work-culture/support/6/translation": {
+    "text": "La réunion se termine à onze heures.",
+    "source": "a80ce6d7"
+  },
+  "c1-50-work-culture/support/7/explanation": {
+    "text": "[[sofern]] = si, une condition officielle.",
+    "source": "feeb1016"
+  },
+  "c1-50-work-culture/support/7/translation": {
+    "text": "Si vous êtes d’accord, nous signons demain.",
+    "source": "fbce2af6"
+  },
+  "c1-50-work-culture/support/8/explanation": {
+    "text": "[[vorausgesetzt, dass]] introduit la condition.",
+    "source": "1ddc555a"
+  },
+  "c1-50-work-culture/support/8/prompt": {
+    "text": "Quelle phrase contient une condition ?",
+    "source": "da6ae230"
+  },
+  "c1-50-work-culture/support/9/answer": {
+    "text": "trouvons un compromis",
+    "source": "be1b50d3"
+  },
+  "c1-50-work-culture/support/9/distractors/0": {
+    "text": "retrouvons-nous toujours au centre-ville",
+    "source": "5df7e8bd"
+  },
+  "c1-50-work-culture/support/9/distractors/1": {
+    "text": "mettons fin à la conversation",
+    "source": "5a137b9f"
+  },
+  "c1-50-work-culture/support/9/explanation": {
+    "text": "Chacun fait une petite concession.",
+    "source": "fc4c71d5"
+  },
+  "c1-50-work-culture/support/9/prompt": {
+    "text": "Que veut dire l’expression ?",
+    "source": "ac7d03cf"
+  },
+  "c1-50-work-culture/title": {
+    "text": "La culture du travail et la réussite professionnelle",
+    "source": "1981c683"
+  },
+  "word/bezugnehmend auf/exampleTranslation": {
+    "text": "En référence à notre entretien, je vous envoie le plan.",
+    "source": "c277106c"
+  },
+  "word/bezugnehmend auf/meaning": {
+    "text": "en référence à",
+    "source": "3132f4f5"
+  },
+  "word/der Freiberufler/exampleTranslation": {
+    "text": "En tant qu’indépendant, il rédige lui-même ses factures.",
+    "source": "bb703cbd"
+  },
+  "word/der Freiberufler/meaning": {
+    "text": "le travailleur indépendant, le professionnel libéral",
+    "source": "30d38413"
+  },
+  "word/der Protokollant/exampleTranslation": {
+    "text": "Le secrétaire de séance note toutes les décisions.",
+    "source": "3f219bef"
+  },
+  "word/der Protokollant/meaning": {
+    "text": "le secrétaire de séance",
+    "source": "aeba04ae"
+  },
+  "word/der Strukturwandel/exampleTranslation": {
+    "text": "Cette mutation touche surtout les vieilles villes industrielles.",
+    "source": "4180e1d4"
+  },
+  "word/der Strukturwandel/meaning": {
+    "text": "la mutation structurelle (de l’économie)",
+    "source": "3abb548d"
+  },
+  "word/die Arbeitsverdichtung/exampleTranslation": {
+    "text": "L’intensification du travail rend beaucoup de gens malades.",
+    "source": "50ee6647"
+  },
+  "word/die Arbeitsverdichtung/meaning": {
+    "text": "l’intensification du travail",
+    "source": "a48e7dc3"
+  },
+  "word/die Digitalisierung/exampleTranslation": {
+    "text": "La numérisation des écoles avance lentement.",
+    "source": "e13646c5"
+  },
+  "word/die Digitalisierung/meaning": {
+    "text": "la numérisation",
+    "source": "1c249c27"
+  },
+  "word/die Selbstausbeutung/exampleTranslation": {
+    "text": "De la passion à l’auto-exploitation, il n’y a qu’un pas.",
+    "source": "09a8724a"
+  },
+  "word/die Selbstausbeutung/meaning": {
+    "text": "l’auto-exploitation (se tuer au travail)",
+    "source": "2e0f0e74"
+  },
+  "word/die Selbstständigkeit/exampleTranslation": {
+    "text": "Se mettre à son compte était courageux.",
+    "source": "7677c7ae"
+  },
+  "word/die Selbstständigkeit/meaning": {
+    "text": "le travail à son compte, l’indépendance",
+    "source": "4d3a15c9"
+  },
+  "word/die Vier-Tage-Woche/exampleTranslation": {
+    "text": "L’entreprise teste la semaine de quatre jours.",
+    "source": "bb779218"
+  },
+  "word/die Vier-Tage-Woche/meaning": {
+    "text": "la semaine de quatre jours",
+    "source": "2f032745"
+  },
+  "word/die Zukunftsfähigkeit/exampleTranslation": {
+    "text": "Il y va de l’avenir de l’entreprise.",
+    "source": "4c550784"
+  },
+  "word/die Zukunftsfähigkeit/meaning": {
+    "text": "la capacité à affronter l’avenir",
+    "source": "1cb78499"
+  },
+  "word/digitalisieren/exampleTranslation": {
+    "text": "Les archives veulent numériser toutes les photos.",
+    "source": "c3c25172"
+  },
+  "word/digitalisieren/meaning": {
+    "text": "numériser",
+    "source": "e6e8aecb"
+  },
+  "word/freiberuflich/exampleTranslation": {
+    "text": "Elle est traductrice indépendante.",
+    "source": "fb7ef7e3"
+  },
+  "word/freiberuflich/meaning": {
+    "text": "en indépendant, en profession libérale",
+    "source": "94ab1deb"
+  },
+  "word/protokollieren/exampleTranslation": {
+    "text": "Qui veut rédiger le compte rendu aujourd’hui ?",
+    "source": "647d36d7"
+  },
+  "word/protokollieren/meaning": {
+    "text": "rédiger le compte rendu",
+    "source": "84f3b8a9"
+  },
+  "word/zeitnah/exampleTranslation": {
+    "text": "Nous traiterons votre demande dans les meilleurs délais.",
+    "source": "2b0cd38a"
+  },
+  "word/zeitnah/meaning": {
+    "text": "prochainement, dans les meilleurs délais",
+    "source": "c73be5c3"
+  },
+  "word/zukunftsfähig/exampleTranslation": {
+    "text": "Ce métier a-t-il encore de l’avenir ?",
+    "source": "0e0bd299"
+  },
+  "word/zukunftsfähig/meaning": {
+    "text": "porteur d’avenir, viable",
+    "source": "1fb3bd9a"
+  }
+}

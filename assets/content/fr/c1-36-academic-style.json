@@ -1,0 +1,414 @@
+{
+  "c1-36-academic-style/examples/0/translation": {
+    "text": "Le premier chapitre expose la méthode.",
+    "source": "6c47ba10"
+  },
+  "c1-36-academic-style/examples/1/translation": {
+    "text": "On peut en conclure que le sommeil favorise l’apprentissage.",
+    "source": "418529a7"
+  },
+  "c1-36-academic-style/examples/2/translation": {
+    "text": "Cette hypothèse repose sur une erreur.",
+    "source": "1f516d5c"
+  },
+  "c1-36-academic-style/examples/3/translation": {
+    "text": "On distingue deux formes.",
+    "source": "fed025bc"
+  },
+  "c1-36-academic-style/examples/4/translation": {
+    "text": "L’étude a été réalisée en 2019.",
+    "source": "c5347726"
+  },
+  "c1-36-academic-style/exercises/0/explanation": {
+    "text": "Le verbe [[beruhen]] avec [[auf]] + Dativ.",
+    "source": "afeedb0a"
+  },
+  "c1-36-academic-style/exercises/0/translation": {
+    "text": "La théorie repose sur d’anciennes données.",
+    "source": "ab271c2e"
+  },
+  "c1-36-academic-style/exercises/1/explanation": {
+    "text": "Sans avis personnel et sans exagération.",
+    "source": "2630f522"
+  },
+  "c1-36-academic-style/exercises/1/prompt": {
+    "text": "Quelle phrase convient à un texte scientifique ?",
+    "source": "15719116"
+  },
+  "c1-36-academic-style/exercises/2/explanation": {
+    "text": "[[lässt sich]] + l’infinitif = on peut le faire.",
+    "source": "47dd919b"
+  },
+  "c1-36-academic-style/exercises/2/translation": {
+    "text": "Le problème peut se résoudre facilement.",
+    "source": "fc0be0fb"
+  },
+  "c1-36-academic-style/exercises/3/explanation": {
+    "text": "Les verbes en [[be-]] n’ont pas de [[ge-]] : [[befragt]].",
+    "source": "6ce9bf7c"
+  },
+  "c1-36-academic-style/exercises/3/prompt": {
+    "text": "Complète avec le Partizip II de [[befragen]] : [[Im Juni wurden 90 Personen ___.]]",
+    "source": "63796ca5"
+  },
+  "c1-36-academic-style/exercises/4/explanation": {
+    "text": "[[die vorliegende Arbeit]] = le travail que l’on a sous les yeux.",
+    "source": "64ba4f37"
+  },
+  "c1-36-academic-style/exercises/4/translation": {
+    "text": "Le présent travail étudie le comportement de sommeil.",
+    "source": "163839fb"
+  },
+  "c1-36-academic-style/quiz/0/translation": {
+    "text": "La thèse repose sur une longue étude.",
+    "source": "f1eca174"
+  },
+  "c1-36-academic-style/quiz/1/prompt": {
+    "text": "Comment le dire dans un style scientifique ?",
+    "source": "10c2cf7f"
+  },
+  "c1-36-academic-style/quiz/2/translation": {
+    "text": "Les entretiens ont été réalisés l’été dernier.",
+    "source": "6110b0dd"
+  },
+  "c1-36-academic-style/quiz/3/prompt": {
+    "text": "Quel mot convient à un texte scientifique ?",
+    "source": "4a64ae90"
+  },
+  "c1-36-academic-style/quiz/4/translation": {
+    "text": "On peut en tirer quelques conclusions.",
+    "source": "4cc8f3dd"
+  },
+  "c1-36-academic-style/sections/0/body": {
+    "text": "Le texte scientifique met l’accent sur le sujet, pas sur l’auteur : Passiv, [[man]], [[lassen sich]] et [[die vorliegende Arbeit]] :",
+    "source": "8a09764f"
+  },
+  "c1-36-academic-style/sections/0/phrases/0/translation": {
+    "text": "Les données ont été recueillies en mai.",
+    "source": "819efe4c"
+  },
+  "c1-36-academic-style/sections/0/phrases/1/translation": {
+    "text": "Le présent travail étudie la lecture à un âge avancé.",
+    "source": "ca09b31f"
+  },
+  "c1-36-academic-style/sections/0/title": {
+    "text": "Sans « je »",
+    "source": "682a22ac"
+  },
+  "c1-36-academic-style/sections/1/body": {
+    "text": "[[analysieren]] analyser · [[darlegen]] exposer en détail · [[beruhen auf]] + Dativ reposer sur :",
+    "source": "645b600c"
+  },
+  "c1-36-academic-style/sections/1/phrases/0/translation": {
+    "text": "Le résultat repose sur 400 entretiens.",
+    "source": "bfa9dae1"
+  },
+  "c1-36-academic-style/sections/1/title": {
+    "text": "Des verbes précis",
+    "source": "2d590896"
+  },
+  "c1-36-academic-style/sections/2/body": {
+    "text": "Le présent pour les résultats généraux, et le passé pour ce qu’on a fait soi-même :",
+    "source": "48da6f81"
+  },
+  "c1-36-academic-style/sections/2/phrases/0/translation": {
+    "text": "80 personnes ont été interrogées. Les résultats montrent que la musique calme.",
+    "source": "76c01ff2"
+  },
+  "c1-36-academic-style/sections/2/title": {
+    "text": "Le temps",
+    "source": "dd205fae"
+  },
+  "c1-36-academic-style/sections/3/body": {
+    "text": "Ni mots émotionnels ni exagération. On écrit [[deutlich]], pas [[wahnsinnig]], et [[es zeigt sich]], pas [[jeder weiß]] :",
+    "source": "73018b81"
+  },
+  "c1-36-academic-style/sections/3/phrases/0/translation": {
+    "text": "On observe une nette différence.",
+    "source": "8de75114"
+  },
+  "c1-36-academic-style/sections/3/title": {
+    "text": "La prudence et la clarté",
+    "source": "e9a5702f"
+  },
+  "c1-36-academic-style/support/0/explanation": {
+    "text": "[[lässt sich]] + l’infinitif.",
+    "source": "18d1b3e3"
+  },
+  "c1-36-academic-style/support/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-36-academic-style/support/1/explanation": {
+    "text": "[[man]] est un sujet général, sans personne précise.",
+    "source": "d73b0a0f"
+  },
+  "c1-36-academic-style/support/1/translation": {
+    "text": "On peut distinguer deux groupes.",
+    "source": "2aa8e057"
+  },
+  "c1-36-academic-style/support/10/explanation": {
+    "text": "Ce qui s’est passé dans la recherche : Präteritum Passiv.",
+    "source": "28126941"
+  },
+  "c1-36-academic-style/support/10/translation": {
+    "text": "Les participants ont été répartis en deux groupes.",
+    "source": "64cebe2f"
+  },
+  "c1-36-academic-style/support/11/answer": {
+    "text": "les points d’exclamation et l’exagération",
+    "source": "431aa630"
+  },
+  "c1-36-academic-style/support/11/distractors/0": {
+    "text": "les termes définis",
+    "source": "09d4808d"
+  },
+  "c1-36-academic-style/support/11/distractors/1": {
+    "text": "les chiffres et les sources",
+    "source": "6e7a3f2e"
+  },
+  "c1-36-academic-style/support/11/explanation": {
+    "text": "Le style est calme et objectif.",
+    "source": "bb0ab8e0"
+  },
+  "c1-36-academic-style/support/11/prompt": {
+    "text": "Qu’est-ce qui ne convient pas à un texte scientifique ?",
+    "source": "15bd2829"
+  },
+  "c1-36-academic-style/support/12/explanation": {
+    "text": "Un adjectif neutre et précis : [[erheblich]].",
+    "source": "9e96779a"
+  },
+  "c1-36-academic-style/support/12/translation": {
+    "text": "La différence est considérable.",
+    "source": "8b6588b3"
+  },
+  "c1-36-academic-style/support/13/explanation": {
+    "text": "Une source et une expression précise au lieu d’un jugement émotionnel.",
+    "source": "c40b430d"
+  },
+  "c1-36-academic-style/support/13/prompt": {
+    "text": "Comment améliorer cette phrase ?",
+    "source": "b8848785"
+  },
+  "c1-36-academic-style/support/14/answer": {
+    "text": "le texte repose sur des preuves, pas sur un avis",
+    "source": "ab49a59f"
+  },
+  "c1-36-academic-style/support/14/distractors/0": {
+    "text": "parce que [[ich]] est une faute de grammaire",
+    "source": "83fc158c"
+  },
+  "c1-36-academic-style/support/14/distractors/1": {
+    "text": "parce que c’est long",
+    "source": "3a1f71a6"
+  },
+  "c1-36-academic-style/support/14/explanation": {
+    "text": "La preuve compte plus que l’avis personnel.",
+    "source": "09056e3a"
+  },
+  "c1-36-academic-style/support/14/prompt": {
+    "text": "Pourquoi évite-t-on [[ich finde]] ?",
+    "source": "d2ef5521"
+  },
+  "c1-36-academic-style/support/2/explanation": {
+    "text": "C’est le travail qui est sujet, pas l’auteur.",
+    "source": "b1d9d134"
+  },
+  "c1-36-academic-style/support/2/prompt": {
+    "text": "Comment le dire dans un style scientifique ?",
+    "source": "10c2cf7f"
+  },
+  "c1-36-academic-style/support/3/explanation": {
+    "text": "[[darlegen]] est séparable : [[legt … dar]].",
+    "source": "8a55d9d1"
+  },
+  "c1-36-academic-style/support/3/translation": {
+    "text": "L’auteur expose ses raisons en détail.",
+    "source": "e4db0fa1"
+  },
+  "c1-36-academic-style/support/4/explanation": {
+    "text": "Le même sens : [[beruhen auf]] + Dativ.",
+    "source": "73155c1f"
+  },
+  "c1-36-academic-style/support/4/prompt": {
+    "text": "Complète avec une préposition : [[Das Urteil beruht ___ Tatsachen.]]",
+    "source": "d8fbea2b"
+  },
+  "c1-36-academic-style/support/5/explanation": {
+    "text": "[[analysieren]] = analyser.",
+    "source": "0852acbd"
+  },
+  "c1-36-academic-style/support/5/prompt": {
+    "text": "Quel verbe veut dire « examiner en détail » ?",
+    "source": "f6b85788"
+  },
+  "c1-36-academic-style/support/6/explanation": {
+    "text": "Le même sens : [[analysieren]] + Akkusativ.",
+    "source": "1ddb4f32"
+  },
+  "c1-36-academic-style/support/6/translation": {
+    "text": "Le rapport analyse la situation du marché du travail.",
+    "source": "654f45bf"
+  },
+  "c1-36-academic-style/support/7/answer": {
+    "text": "le présent",
+    "source": "7bf7eef8"
+  },
+  "c1-36-academic-style/support/7/distractors/0": {
+    "text": "le Plusquamperfekt",
+    "source": "3c776c2e"
+  },
+  "c1-36-academic-style/support/7/distractors/1": {
+    "text": "le futur",
+    "source": "285c2726"
+  },
+  "c1-36-academic-style/support/7/explanation": {
+    "text": "[[Die Ergebnisse zeigen …]] : une vérité générale.",
+    "source": "08027dbe"
+  },
+  "c1-36-academic-style/support/7/prompt": {
+    "text": "Quel temps pour un résultat général ?",
+    "source": "ad36987b"
+  },
+  "c1-36-academic-style/support/8/explanation": {
+    "text": "Ce qu’on a fait dans le passé : Präteritum.",
+    "source": "71007b84"
+  },
+  "c1-36-academic-style/support/8/translation": {
+    "text": "En 2015, l’équipe a analysé 300 lettres.",
+    "source": "dfa37e4c"
+  },
+  "c1-36-academic-style/support/9/explanation": {
+    "text": "Un résultat général : le présent.",
+    "source": "3c3801c4"
+  },
+  "c1-36-academic-style/support/9/translation": {
+    "text": "L’étude de 2018 arrive à un résultat clair : le café ne rend pas bête.",
+    "source": "5899df7b"
+  },
+  "c1-36-academic-style/title": {
+    "text": "Le style du texte scientifique",
+    "source": "65cb511c"
+  },
+  "word/analysieren/exampleTranslation": {
+    "text": "Nous voulons analyser le texte en détail.",
+    "source": "bc5b6a14"
+  },
+  "word/analysieren/meaning": {
+    "text": "analyser",
+    "source": "37000a6f"
+  },
+  "word/beruhen/exampleTranslation": {
+    "text": "Une grande partie est sans doute due au hasard.",
+    "source": "3a3852d7"
+  },
+  "word/beruhen/meaning": {
+    "text": "reposer (sur)",
+    "source": "c0d95ffd"
+  },
+  "word/darlegen/exampleTranslation": {
+    "text": "Pouvez-vous exposer brièvement vos raisons ?",
+    "source": "a348ba5e"
+  },
+  "word/darlegen/meaning": {
+    "text": "exposer (en détail)",
+    "source": "8301dd99"
+  },
+  "word/der Forschungsstand/exampleTranslation": {
+    "text": "Le livre résume l’état de la recherche.",
+    "source": "793f323c"
+  },
+  "word/der Forschungsstand/meaning": {
+    "text": "l’état de la recherche",
+    "source": "7fe3859f"
+  },
+  "word/die Analyse/exampleTranslation": {
+    "text": "L’analyse des données a duré un an.",
+    "source": "b400756c"
+  },
+  "word/die Analyse/meaning": {
+    "text": "l’analyse",
+    "source": "7e7b0fef"
+  },
+  "word/die Darlegung/exampleTranslation": {
+    "text": "Son exposé était clair et logique.",
+    "source": "8e87149f"
+  },
+  "word/die Darlegung/meaning": {
+    "text": "l’exposé (des raisons)",
+    "source": "7e58cdfb"
+  },
+  "word/die Empirie/exampleTranslation": {
+    "text": "La théorie et l’expérience vont ensemble.",
+    "source": "3ea3b3fe"
+  },
+  "word/die Empirie/meaning": {
+    "text": "l’expérience empirique, les données empiriques",
+    "source": "4f2fef4c"
+  },
+  "word/die Forschungslücke/exampleTranslation": {
+    "text": "Cette étude comble une lacune de la recherche.",
+    "source": "8e2513d8"
+  },
+  "word/die Forschungslücke/meaning": {
+    "text": "la lacune de la recherche",
+    "source": "f964e60f"
+  },
+  "word/die Fragestellung/exampleTranslation": {
+    "text": "Au début, il y a une problématique claire.",
+    "source": "e38253bb"
+  },
+  "word/die Fragestellung/meaning": {
+    "text": "la problématique, la question de recherche",
+    "source": "9c33c154"
+  },
+  "word/die Methode/exampleTranslation": {
+    "text": "Cette méthode est simple, mais précise.",
+    "source": "078c3da2"
+  },
+  "word/die Methode/meaning": {
+    "text": "la méthode",
+    "source": "19126098"
+  },
+  "word/die Methodik/exampleTranslation": {
+    "text": "Le deuxième chapitre explique la méthodologie.",
+    "source": "d5fe64f1"
+  },
+  "word/die Methodik/meaning": {
+    "text": "la méthodologie",
+    "source": "a258f512"
+  },
+  "word/die Variable/exampleTranslation": {
+    "text": "L’âge est ici la variable la plus importante.",
+    "source": "ce0f0546"
+  },
+  "word/die Variable/meaning": {
+    "text": "la variable",
+    "source": "ba298ec0"
+  },
+  "word/die Versuchsperson/exampleTranslation": {
+    "text": "Chaque sujet a reçu dix euros.",
+    "source": "97088917"
+  },
+  "word/die Versuchsperson/meaning": {
+    "text": "le sujet (d’une expérience)",
+    "source": "bee9cfd4"
+  },
+  "word/empirisch/exampleTranslation": {
+    "text": "Seule l’observation peut répondre à cette question.",
+    "source": "cd66ca49"
+  },
+  "word/empirisch/meaning": {
+    "text": "empirique, par l’observation",
+    "source": "e1e75607"
+  },
+  "word/methodisch/exampleTranslation": {
+    "text": "Le travail est rigoureux sur le plan de la méthode.",
+    "source": "a82b29a7"
+  },
+  "word/methodisch/meaning": {
+    "text": "méthodologique, sur le plan de la méthode",
+    "source": "25e66ac7"
+  }
+}

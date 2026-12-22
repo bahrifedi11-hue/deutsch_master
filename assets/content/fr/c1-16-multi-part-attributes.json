@@ -1,0 +1,402 @@
+{
+  "c1-16-multi-part-attributes/examples/0/translation": {
+    "text": "La salle fastueuse et richement décorée est de nouveau ouverte.",
+    "source": "70adc562"
+  },
+  "c1-16-multi-part-attributes/examples/1/translation": {
+    "text": "La façade récemment restaurée brille au soleil.",
+    "source": "b3b0aa51"
+  },
+  "c1-16-multi-part-attributes/examples/2/translation": {
+    "text": "Il a acheté une vieille ferme à moitié détruite.",
+    "source": "b1d2afe8"
+  },
+  "c1-16-multi-part-attributes/examples/3/translation": {
+    "text": "La voûte, souvent ignorée des touristes, a 600 ans.",
+    "source": "9e411bd3"
+  },
+  "c1-16-multi-part-attributes/examples/4/translation": {
+    "text": "Elle vit dans une tour petite, mais très belle.",
+    "source": "9fc33354"
+  },
+  "c1-16-multi-part-attributes/exercises/0/explanation": {
+    "text": "L’attente continue : Partizip I + la terminaison [[-en]].",
+    "source": "df04aec8"
+  },
+  "c1-16-multi-part-attributes/exercises/0/translation": {
+    "text": "les habitants qui attendent depuis des mois et protestent bruyamment",
+    "source": "e55c30f6"
+  },
+  "c1-16-multi-part-attributes/exercises/1/explanation": {
+    "text": "La construction est terminée : Partizip II + la terminaison [[-e]].",
+    "source": "5deb3da8"
+  },
+  "c1-16-multi-part-attributes/exercises/1/translation": {
+    "text": "le château construit en 1750 et détruit plus tard",
+    "source": "678425ee"
+  },
+  "c1-16-multi-part-attributes/exercises/2/explanation": {
+    "text": "On peut dire [[alt und dunkel]] : la virgule est entre les épithètes.",
+    "source": "75dac11f"
+  },
+  "c1-16-multi-part-attributes/exercises/2/prompt": {
+    "text": "Où la virgule est-elle bien placée ?",
+    "source": "6408cb78"
+  },
+  "c1-16-multi-part-attributes/exercises/3/explanation": {
+    "text": "L’article, puis la description, puis le nom, puis le verbe.",
+    "source": "6ad07ade"
+  },
+  "c1-16-multi-part-attributes/exercises/3/translation": {
+    "text": "La façade fraîchement restaurée est sobre.",
+    "source": "ec5a470d"
+  },
+  "c1-16-multi-part-attributes/exercises/4/explanation": {
+    "text": "[[ver-]] est inséparable, donc sans [[ge-]] : la forme est comme l’infinitif.",
+    "source": "4f631064"
+  },
+  "c1-16-multi-part-attributes/exercises/4/prompt": {
+    "text": "Complète avec le Partizip II de [[verfallen]] : [[Das alte Haus ist völlig ___.]]",
+    "source": "93b11834"
+  },
+  "c1-16-multi-part-attributes/quiz/0/translation": {
+    "text": "le palais endommagé pendant la guerre et désormais vide",
+    "source": "7deff051"
+  },
+  "c1-16-multi-part-attributes/quiz/1/prompt": {
+    "text": "Où la virgule est-elle bien placée ?",
+    "source": "6408cb78"
+  },
+  "c1-16-multi-part-attributes/quiz/2/prompt": {
+    "text": "Transforme en relative :",
+    "source": "dbf14677"
+  },
+  "c1-16-multi-part-attributes/quiz/3/translation": {
+    "text": "avec une vieille porte richement décorée",
+    "source": "3a612095"
+  },
+  "c1-16-multi-part-attributes/quiz/4/translation": {
+    "text": "Le bâtiment vide appartient à la ville.",
+    "source": "31739804"
+  },
+  "c1-16-multi-part-attributes/sections/0/body": {
+    "text": "Devant le nom, on peut trouver deux épithètes élargies ou plus, chacune avec sa terminaison :",
+    "source": "b6e11212"
+  },
+  "c1-16-multi-part-attributes/sections/0/phrases/0/translation": {
+    "text": "la maison vide depuis des années et désormais en ruine",
+    "source": "693b1c10"
+  },
+  "c1-16-multi-part-attributes/sections/0/title": {
+    "text": "Plus d’une description",
+    "source": "d112360d"
+  },
+  "c1-16-multi-part-attributes/sections/1/body": {
+    "text": "On met une virgule si on peut dire [[und]] entre les deux. Pas de virgule si la seconde forme un tout avec le nom :",
+    "source": "9b2024dd"
+  },
+  "c1-16-multi-part-attributes/sections/1/phrases/0/translation": {
+    "text": "une chambre simple et claire",
+    "source": "1ee1f24e"
+  },
+  "c1-16-multi-part-attributes/sections/1/phrases/1/translation": {
+    "text": "un édifice gothique célèbre",
+    "source": "dc66ba2f"
+  },
+  "c1-16-multi-part-attributes/sections/1/title": {
+    "text": "La virgule entre les épithètes",
+    "source": "1a9773bd"
+  },
+  "c1-16-multi-part-attributes/sections/2/body": {
+    "text": "Chaque épithète élargie devient une relative, et on les relie par [[und]] :",
+    "source": "d645c3cb"
+  },
+  "c1-16-multi-part-attributes/sections/2/phrases/0/translation": {
+    "text": "la maison qui est vide depuis des années et qui est désormais en ruine",
+    "source": "1d49be22"
+  },
+  "c1-16-multi-part-attributes/sections/2/title": {
+    "text": "La transformation en relatives",
+    "source": "f8931403"
+  },
+  "c1-16-multi-part-attributes/sections/3/body": {
+    "text": "Partizip I : l’action est en cours ([[leer stehend]]). Partizip II : l’action est terminée ([[restauriert]]) :",
+    "source": "09f21945"
+  },
+  "c1-16-multi-part-attributes/sections/3/phrases/0/translation": {
+    "text": "la halle construite en 1890 et aujourd’hui classée",
+    "source": "cd07c7e5"
+  },
+  "c1-16-multi-part-attributes/sections/3/title": {
+    "text": "Quel Partizip ?",
+    "source": "9a707bb9"
+  },
+  "c1-16-multi-part-attributes/support/0/explanation": {
+    "text": "L’action continue : Partizip I + [[-e]].",
+    "source": "40caff57"
+  },
+  "c1-16-multi-part-attributes/support/0/translation": {
+    "text": "la cloche qui sonne encore",
+    "source": "03622c5c"
+  },
+  "c1-16-multi-part-attributes/support/1/explanation": {
+    "text": "Le tableau est peint : Partizip II + [[-es]].",
+    "source": "0ffd6056"
+  },
+  "c1-16-multi-part-attributes/support/1/translation": {
+    "text": "un tableau peint à la main",
+    "source": "c69dc2a7"
+  },
+  "c1-16-multi-part-attributes/support/10/explanation": {
+    "text": "Après [[dem]], l’épithète se termine par [[-en]].",
+    "source": "e1660d72"
+  },
+  "c1-16-multi-part-attributes/support/10/translation": {
+    "text": "dans le théâtre fermé depuis des années",
+    "source": "2db18eb0"
+  },
+  "c1-16-multi-part-attributes/support/11/explanation": {
+    "text": "Après [[ein]] avec un nom neutre : [[-es]] pour les deux épithètes.",
+    "source": "d9363887"
+  },
+  "c1-16-multi-part-attributes/support/11/translation": {
+    "text": "une chambre simple, mais bien aménagée",
+    "source": "a0b431cb"
+  },
+  "c1-16-multi-part-attributes/support/12/explanation": {
+    "text": "Le Genitiv pluriel après [[der]] : [[-en]].",
+    "source": "623840f1"
+  },
+  "c1-16-multi-part-attributes/support/12/prompt": {
+    "text": "Complète avec la terminaison : [[wegen der hohen, ständig steigend___ Kosten]]",
+    "source": "fa316e68"
+  },
+  "c1-16-multi-part-attributes/support/13/explanation": {
+    "text": "[[der … Saal]] avec la terminaison [[-e]].",
+    "source": "14c8c3dc"
+  },
+  "c1-16-multi-part-attributes/support/13/translation": {
+    "text": "La salle fastueuse a été rénovée récemment.",
+    "source": "a11a17cf"
+  },
+  "c1-16-multi-part-attributes/support/14/explanation": {
+    "text": "Après [[die]] au pluriel : [[-en]].",
+    "source": "076ef033"
+  },
+  "c1-16-multi-part-attributes/support/14/translation": {
+    "text": "les deux vieilles usines abandonnées depuis longtemps",
+    "source": "983bfccf"
+  },
+  "c1-16-multi-part-attributes/support/2/answer": {
+    "text": "le pont est encore en construction",
+    "source": "2e3bec02"
+  },
+  "c1-16-multi-part-attributes/support/2/distractors/0": {
+    "text": "la construction du pont est terminée",
+    "source": "f60b9463"
+  },
+  "c1-16-multi-part-attributes/support/2/distractors/1": {
+    "text": "le pont a été démoli",
+    "source": "0d2a3856"
+  },
+  "c1-16-multi-part-attributes/support/2/explanation": {
+    "text": "Partizip I : l’état dure encore maintenant.",
+    "source": "104a2c2d"
+  },
+  "c1-16-multi-part-attributes/support/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-16-multi-part-attributes/support/3/explanation": {
+    "text": "Les verbes qui se terminent par [[-ieren]] sont sans [[ge-]].",
+    "source": "ee8ead14"
+  },
+  "c1-16-multi-part-attributes/support/3/prompt": {
+    "text": "Complète avec le Partizip II de [[restaurieren]] : [[Die Halle ist frisch ___.]]",
+    "source": "e143a22b"
+  },
+  "c1-16-multi-part-attributes/support/4/explanation": {
+    "text": "[[ruhig und billig]] est possible, alors que [[deutscher Film]] et [[italienisches Eis]] forment un tout.",
+    "source": "1a25764b"
+  },
+  "c1-16-multi-part-attributes/support/4/prompt": {
+    "text": "Où faut-il une virgule ?",
+    "source": "403b0e7c"
+  },
+  "c1-16-multi-part-attributes/support/5/answer": {
+    "text": "le second adjectif précise le type d’étude",
+    "source": "6b0e1f9f"
+  },
+  "c1-16-multi-part-attributes/support/5/distractors/0": {
+    "text": "les deux adjectifs sont équivalents",
+    "source": "ce0ea9f6"
+  },
+  "c1-16-multi-part-attributes/support/5/distractors/1": {
+    "text": "le nom est féminin",
+    "source": "df6ecbdf"
+  },
+  "c1-16-multi-part-attributes/support/5/explanation": {
+    "text": "[[medizinische Studie]] forme un tout.",
+    "source": "3a6b30ac"
+  },
+  "c1-16-multi-part-attributes/support/5/prompt": {
+    "text": "Pourquoi n’y a-t-il pas de virgule ici ?",
+    "source": "7328c237"
+  },
+  "c1-16-multi-part-attributes/support/6/explanation": {
+    "text": "La virgule seulement entre les deux épithètes.",
+    "source": "e2cd6b8a"
+  },
+  "c1-16-multi-part-attributes/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-16-multi-part-attributes/support/7/explanation": {
+    "text": "Partizip I = présent actif.",
+    "source": "db813c0c"
+  },
+  "c1-16-multi-part-attributes/support/7/prompt": {
+    "text": "Transforme en relative :",
+    "source": "dbf14677"
+  },
+  "c1-16-multi-part-attributes/support/8/explanation": {
+    "text": "Le Passiv au passé = Partizip II, avec le temps devant l’épithète.",
+    "source": "f68a6f6e"
+  },
+  "c1-16-multi-part-attributes/support/8/prompt": {
+    "text": "Transforme en adjectif étendu :",
+    "source": "c50e670c"
+  },
+  "c1-16-multi-part-attributes/support/9/explanation": {
+    "text": "La relative entre deux virgules, puis le verbe principal.",
+    "source": "5a2373f5"
+  },
+  "c1-16-multi-part-attributes/support/9/translation": {
+    "text": "La maison qui est vide est à vendre.",
+    "source": "e75f14d3"
+  },
+  "c1-16-multi-part-attributes/title": {
+    "text": "Plusieurs épithètes devant un même nom",
+    "source": "08e639b7"
+  },
+  "word/architektonisch/exampleTranslation": {
+    "text": "Le musée est intéressant sur le plan architectural.",
+    "source": "fce3d3bc"
+  },
+  "word/architektonisch/meaning": {
+    "text": "architectural, sur le plan architectural",
+    "source": "142cc55b"
+  },
+  "word/das Bauwerk/exampleTranslation": {
+    "text": "L’édifice attire beaucoup de visiteurs.",
+    "source": "b187e700"
+  },
+  "word/das Bauwerk/meaning": {
+    "text": "l’édifice, le bâtiment (imposant)",
+    "source": "55bb3aa0"
+  },
+  "word/das Gewölbe/exampleTranslation": {
+    "text": "Sous l’église se trouve une vieille voûte.",
+    "source": "ba653ec7"
+  },
+  "word/das Gewölbe/meaning": {
+    "text": "la voûte",
+    "source": "3b5e164d"
+  },
+  "word/das Weltkulturerbe/exampleTranslation": {
+    "text": "La vieille ville fait partie du patrimoine mondial.",
+    "source": "558a1d91"
+  },
+  "word/das Weltkulturerbe/meaning": {
+    "text": "le patrimoine mondial",
+    "source": "801192a2"
+  },
+  "word/denkmalgeschützt/exampleTranslation": {
+    "text": "Notre maison est classée monument historique.",
+    "source": "185046fa"
+  },
+  "word/denkmalgeschützt/meaning": {
+    "text": "classé monument historique",
+    "source": "67fb0af3"
+  },
+  "word/der Baustil/exampleTranslation": {
+    "text": "Ce style date du XVIIIe siècle.",
+    "source": "4fb191e6"
+  },
+  "word/der Baustil/meaning": {
+    "text": "le style architectural",
+    "source": "2fb0fc76"
+  },
+  "word/der Denkmalschutz/exampleTranslation": {
+    "text": "La protection des monuments interdit de nouvelles fenêtres.",
+    "source": "1b33d656"
+  },
+  "word/der Denkmalschutz/meaning": {
+    "text": "la protection des monuments historiques",
+    "source": "cb6f6a1d"
+  },
+  "word/der Verfall/exampleTranslation": {
+    "text": "Il faut arrêter la dégradation du château fort.",
+    "source": "e5eb3328"
+  },
+  "word/der Verfall/meaning": {
+    "text": "le délabrement, la dégradation",
+    "source": "021d1e42"
+  },
+  "word/die Architektur/exampleTranslation": {
+    "text": "L’architecture de cette ville est unique.",
+    "source": "6fe319c0"
+  },
+  "word/die Architektur/meaning": {
+    "text": "l’architecture",
+    "source": "55de55d2"
+  },
+  "word/die Fassade/exampleTranslation": {
+    "text": "La façade va être peinte en jaune.",
+    "source": "ca6d51e3"
+  },
+  "word/die Fassade/meaning": {
+    "text": "la façade",
+    "source": "b6b8fb20"
+  },
+  "word/die Restaurierung/exampleTranslation": {
+    "text": "La restauration du tableau a duré un an.",
+    "source": "fb21c01c"
+  },
+  "word/die Restaurierung/meaning": {
+    "text": "la restauration (d’une œuvre)",
+    "source": "e6cc94e3"
+  },
+  "word/die Säule/exampleTranslation": {
+    "text": "Chaque colonne fait huit mètres de haut.",
+    "source": "17afd0ff"
+  },
+  "word/die Säule/meaning": {
+    "text": "la colonne",
+    "source": "2e8bde77"
+  },
+  "word/prunkvoll/exampleTranslation": {
+    "text": "La salle des fêtes est particulièrement somptueuse.",
+    "source": "ce11e6b5"
+  },
+  "word/prunkvoll/meaning": {
+    "text": "fastueux, somptueux",
+    "source": "9464c1b7"
+  },
+  "word/schlicht/exampleTranslation": {
+    "text": "La chambre est simple, mais agréable.",
+    "source": "54fde738"
+  },
+  "word/schlicht/meaning": {
+    "text": "sobre, simple",
+    "source": "bd3cf04f"
+  },
+  "word/verfallen/exampleTranslation": {
+    "text": "Sans entretien, le château tombera en ruine.",
+    "source": "207496ac"
+  },
+  "word/verfallen/meaning": {
+    "text": "tomber en ruine, se délabrer",
+    "source": "28f13e79"
+  }
+}

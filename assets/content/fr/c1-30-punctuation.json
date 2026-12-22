@@ -1,0 +1,418 @@
+{
+  "c1-30-punctuation/examples/0/translation": {
+    "text": "Il est important de lire avec précision.",
+    "source": "01e6e9e1"
+  },
+  "c1-30-punctuation/examples/1/translation": {
+    "text": "Elle a lu le manuscrit pour trouver des fautes de frappe.",
+    "source": "e32a52a7"
+  },
+  "c1-30-punctuation/examples/2/translation": {
+    "text": "J’espère que le colis que tu envoies arrivera bientôt.",
+    "source": "7282abe4"
+  },
+  "c1-30-punctuation/examples/3/translation": {
+    "text": "Il manque trois choses : du sel, de l’huile et du pain.",
+    "source": "c890e706"
+  },
+  "c1-30-punctuation/examples/4/translation": {
+    "text": "Je ne le savais pas du tout.",
+    "source": "2c8531d1"
+  },
+  "c1-30-punctuation/exercises/0/explanation": {
+    "text": "On ne peut pas mettre [[welches]] : c’est la conjonction [[dass]].",
+    "source": "70d3fda5"
+  },
+  "c1-30-punctuation/exercises/0/translation": {
+    "text": "Je crois qu’il dort.",
+    "source": "edd88ea9"
+  },
+  "c1-30-punctuation/exercises/1/explanation": {
+    "text": "Un relatif ([[= welches]]) : [[das]].",
+    "source": "dcfd453a"
+  },
+  "c1-30-punctuation/exercises/1/translation": {
+    "text": "La robe qu’elle porte est neuve.",
+    "source": "f4c0ce1a"
+  },
+  "c1-30-punctuation/exercises/2/explanation": {
+    "text": "La virgule avant [[um … zu]].",
+    "source": "7c770ba6"
+  },
+  "c1-30-punctuation/exercises/2/prompt": {
+    "text": "Où la virgule est-elle bien placée ?",
+    "source": "6408cb78"
+  },
+  "c1-30-punctuation/exercises/3/explanation": {
+    "text": "La virgule avant [[ohne]], et l’infinitif avec [[zu]] à la fin.",
+    "source": "0177d009"
+  },
+  "c1-30-punctuation/exercises/3/translation": {
+    "text": "Elle est partie sans dire un mot.",
+    "source": "c3e48f9a"
+  },
+  "c1-30-punctuation/exercises/4/explanation": {
+    "text": "[[zu Hause]] : deux mots, et le second avec une majuscule.",
+    "source": "2a7f2f1b"
+  },
+  "c1-30-punctuation/exercises/4/prompt": {
+    "text": "Écris correctement (un mot ou deux ?) : [[Ich bin heute ___.]] (à la maison)",
+    "source": "d07c9256"
+  },
+  "c1-30-punctuation/quiz/0/translation": {
+    "text": "C’est bien que tu sois là.",
+    "source": "1de169b3"
+  },
+  "c1-30-punctuation/quiz/1/prompt": {
+    "text": "Où la virgule est-elle bien placée ?",
+    "source": "6408cb78"
+  },
+  "c1-30-punctuation/quiz/2/prompt": {
+    "text": "Quelle est la bonne orthographe ?",
+    "source": "c14dd87b"
+  },
+  "c1-30-punctuation/quiz/3/answer": {
+    "text": "les deux-points",
+    "source": "c8d56954"
+  },
+  "c1-30-punctuation/quiz/3/distractors/0": {
+    "text": "le point-virgule",
+    "source": "646c2c74"
+  },
+  "c1-30-punctuation/quiz/3/distractors/1": {
+    "text": "la parenthèse fermante",
+    "source": "751365b4"
+  },
+  "c1-30-punctuation/quiz/3/prompt": {
+    "text": "Quel signe met-on avant une liste ou une explication ?",
+    "source": "0fa7c0ab"
+  },
+  "c1-30-punctuation/quiz/4/translation": {
+    "text": "La photo qui est accrochée ici est ancienne.",
+    "source": "c7cf37e5"
+  },
+  "c1-30-punctuation/sections/0/body": {
+    "text": "Elle est obligatoire avec [[um / ohne / statt / außer … zu]], avec un mot annonciateur ([[daran, es]]) et avec un nom qui précède ([[der Plan, … zu …]]) :",
+    "source": "43289cec"
+  },
+  "c1-30-punctuation/sections/0/phrases/0/translation": {
+    "text": "Elle est partie sans dire au revoir.",
+    "source": "9a608424"
+  },
+  "c1-30-punctuation/sections/0/phrases/1/translation": {
+    "text": "Il songe à vendre la maison.",
+    "source": "f0b3045f"
+  },
+  "c1-30-punctuation/sections/0/title": {
+    "text": "La virgule avec l’infinitif",
+    "source": "0902169b"
+  },
+  "c1-30-punctuation/sections/1/body": {
+    "text": "Si on peut mettre [[dieses]] ou [[welches]], on écrit [[das]], sinon [[dass]] :",
+    "source": "2b3192df"
+  },
+  "c1-30-punctuation/sections/1/phrases/0/translation": {
+    "text": "Le livre que je lis est bon.",
+    "source": "729255a4"
+  },
+  "c1-30-punctuation/sections/1/phrases/1/translation": {
+    "text": "Je sais que tu as raison.",
+    "source": "49e2147c"
+  },
+  "c1-30-punctuation/sections/1/title": {
+    "text": "das ou dass ?",
+    "source": "37895ce6"
+  },
+  "c1-30-punctuation/sections/2/body": {
+    "text": "[[kennenlernen, sodass, zurzeit]] (en ce moment) en un mot · [[zu Hause, gar nicht, auf einmal]] séparés :",
+    "source": "aeed779a"
+  },
+  "c1-30-punctuation/sections/2/phrases/0/translation": {
+    "text": "En ce moment, j’habite chez mes parents.",
+    "source": "75b404f1"
+  },
+  "c1-30-punctuation/sections/2/title": {
+    "text": "Un mot ou deux ?",
+    "source": "248d89ee"
+  },
+  "c1-30-punctuation/sections/3/body": {
+    "text": "Les deux-points avant une explication ou un discours direct, le point-virgule entre deux phrases proches, et les guillemets allemands : le premier en bas, le second en haut [[„…“]] :",
+    "source": "701101da"
+  },
+  "c1-30-punctuation/sections/3/phrases/0/translation": {
+    "text": "Il a crié : « Venez tous ici ! »",
+    "source": "3afcfffd"
+  },
+  "c1-30-punctuation/sections/3/title": {
+    "text": "Les autres signes",
+    "source": "9904fd8b"
+  },
+  "c1-30-punctuation/support/0/explanation": {
+    "text": "Un article devant le nom [[Kleid]] : on peut mettre [[dieses]].",
+    "source": "9f1afec3"
+  },
+  "c1-30-punctuation/support/0/translation": {
+    "text": "Il dit que la robe est trop chère.",
+    "source": "edd1f638"
+  },
+  "c1-30-punctuation/support/1/explanation": {
+    "text": "Une conjonction après [[hoffen]].",
+    "source": "9c4bde0b"
+  },
+  "c1-30-punctuation/support/1/prompt": {
+    "text": "Écris [[das]] ou [[dass]] : [[Ich hoffe, ___ es klappt.]]",
+    "source": "0157958a"
+  },
+  "c1-30-punctuation/support/10/explanation": {
+    "text": "[[sodass]] avec [[dass]], donc avec deux s.",
+    "source": "dab0b886"
+  },
+  "c1-30-punctuation/support/10/prompt": {
+    "text": "Quelle est la bonne orthographe ?",
+    "source": "c14dd87b"
+  },
+  "c1-30-punctuation/support/11/explanation": {
+    "text": "Le premier en bas, le second en haut.",
+    "source": "af258abb"
+  },
+  "c1-30-punctuation/support/11/prompt": {
+    "text": "Où les guillemets allemands sont-ils corrects ?",
+    "source": "efe91fd2"
+  },
+  "c1-30-punctuation/support/12/answer": {
+    "text": "le point-virgule",
+    "source": "646c2c74"
+  },
+  "c1-30-punctuation/support/12/distractors/0": {
+    "text": "le point d’exclamation",
+    "source": "0bf575b2"
+  },
+  "c1-30-punctuation/support/12/distractors/1": {
+    "text": "les parenthèses",
+    "source": "b159d7e4"
+  },
+  "c1-30-punctuation/support/12/explanation": {
+    "text": "Plus fort que la virgule et plus faible que le point.",
+    "source": "5b5b6aed"
+  },
+  "c1-30-punctuation/support/12/prompt": {
+    "text": "Quel signe relie deux phrases proches par le sens ?",
+    "source": "000d04cd"
+  },
+  "c1-30-punctuation/support/13/explanation": {
+    "text": "Les deux-points après une phrase complète et avant la liste.",
+    "source": "febbb167"
+  },
+  "c1-30-punctuation/support/13/prompt": {
+    "text": "Où les deux-points sont-ils corrects ?",
+    "source": "d107fb76"
+  },
+  "c1-30-punctuation/support/14/explanation": {
+    "text": "Le point d’exclamation à l’intérieur des guillemets, et la virgule après.",
+    "source": "1e9a4676"
+  },
+  "c1-30-punctuation/support/14/prompt": {
+    "text": "Où la phrase est-elle écrite correctement ?",
+    "source": "0c5ce018"
+  },
+  "c1-30-punctuation/support/2/explanation": {
+    "text": "Le premier est une conjonction, le second un pronom ([[dieses]]).",
+    "source": "700f2394"
+  },
+  "c1-30-punctuation/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-30-punctuation/support/3/explanation": {
+    "text": "[[dass]] relie les phrases, et [[das]] est l’article de [[Wetter]].",
+    "source": "06e2e432"
+  },
+  "c1-30-punctuation/support/3/translation": {
+    "text": "J’espère que le temps restera beau.",
+    "source": "74075766"
+  },
+  "c1-30-punctuation/support/4/explanation": {
+    "text": "Le groupe [[statt … zu]] complet, puis la virgule.",
+    "source": "64b29c86"
+  },
+  "c1-30-punctuation/support/4/prompt": {
+    "text": "Où la virgule est-elle bien placée ?",
+    "source": "6408cb78"
+  },
+  "c1-30-punctuation/support/5/answer": {
+    "text": "l’infinitif explique un nom",
+    "source": "50fa0f80"
+  },
+  "c1-30-punctuation/support/5/distractors/0": {
+    "text": "l’infinitif est court",
+    "source": "eb44baa6"
+  },
+  "c1-30-punctuation/support/5/distractors/1": {
+    "text": "la phrase est négative",
+    "source": "3a6f161c"
+  },
+  "c1-30-punctuation/support/5/explanation": {
+    "text": "L’infinitif dépend du nom [[Plan]].",
+    "source": "933b3b53"
+  },
+  "c1-30-punctuation/support/5/prompt": {
+    "text": "Pourquoi la virgule est-elle obligatoire ici ?",
+    "source": "635fc338"
+  },
+  "c1-30-punctuation/support/6/explanation": {
+    "text": "Le mot annonciateur [[es]] renvoie à l’infinitif après la virgule.",
+    "source": "26cb6fa6"
+  },
+  "c1-30-punctuation/support/6/prompt": {
+    "text": "Où la virgule est-elle bien placée ?",
+    "source": "6408cb78"
+  },
+  "c1-30-punctuation/support/7/explanation": {
+    "text": "La virgule avant [[um]].",
+    "source": "772e3e77"
+  },
+  "c1-30-punctuation/support/7/translation": {
+    "text": "Il est venu pour réparer le vélo.",
+    "source": "2ded6eba"
+  },
+  "c1-30-punctuation/support/8/explanation": {
+    "text": "[[kennenlernen]] s’écrit en un mot, avec une minuscule.",
+    "source": "2179b06e"
+  },
+  "c1-30-punctuation/support/8/prompt": {
+    "text": "Quelle est la bonne orthographe ?",
+    "source": "c14dd87b"
+  },
+  "c1-30-punctuation/support/9/explanation": {
+    "text": "[[zurzeit]] = maintenant, en un seul mot.",
+    "source": "33743f57"
+  },
+  "c1-30-punctuation/support/9/prompt": {
+    "text": "Écris un mot qui veut dire « en ce moment » : [[___ habe ich keine Zeit.]] (commence par Zur)",
+    "source": "89716e54"
+  },
+  "c1-30-punctuation/title": {
+    "text": "La ponctuation et l’orthographe",
+    "source": "e88d6cc5"
+  },
+  "word/Korrektur lesen/exampleTranslation": {
+    "text": "Peux-tu relire mon travail ?",
+    "source": "c7c7a4df"
+  },
+  "word/Korrektur lesen/meaning": {
+    "text": "relire, corriger (un texte)",
+    "source": "b804b4a7"
+  },
+  "word/das Anführungszeichen/exampleTranslation": {
+    "text": "Il manque un guillemet ici.",
+    "source": "f94a9750"
+  },
+  "word/das Anführungszeichen/meaning": {
+    "text": "le guillemet",
+    "source": "a9c707e9"
+  },
+  "word/das Komma/exampleTranslation": {
+    "text": "Avant « dass », il y a une virgule.",
+    "source": "45993e62"
+  },
+  "word/das Komma/meaning": {
+    "text": "la virgule",
+    "source": "f5b5a89b"
+  },
+  "word/das Lektorat/exampleTranslation": {
+    "text": "La relecture éditoriale prend encore deux semaines.",
+    "source": "ff8406bf"
+  },
+  "word/das Lektorat/meaning": {
+    "text": "le travail éditorial, la relecture (chez un éditeur)",
+    "source": "33f5aafc"
+  },
+  "word/das Manuskript/exampleTranslation": {
+    "text": "Il a envoyé son manuscrit à cinq maisons d’édition.",
+    "source": "51726906"
+  },
+  "word/das Manuskript/meaning": {
+    "text": "le manuscrit",
+    "source": "7dc2e81b"
+  },
+  "word/das Semikolon/exampleTranslation": {
+    "text": "Le point-virgule est rarement utilisé.",
+    "source": "d5fe8c3f"
+  },
+  "word/das Semikolon/meaning": {
+    "text": "le point-virgule",
+    "source": "25262a14"
+  },
+  "word/der Absatz/exampleTranslation": {
+    "text": "Le deuxième paragraphe est trop long.",
+    "source": "b1ab61d8"
+  },
+  "word/der Absatz/meaning": {
+    "text": "le paragraphe",
+    "source": "8ba5e3f0"
+  },
+  "word/der Bindestrich/exampleTranslation": {
+    "text": "« E-Mail » s’écrit avec un trait d’union.",
+    "source": "ff26f0dc"
+  },
+  "word/der Bindestrich/meaning": {
+    "text": "le trait d’union",
+    "source": "bd6392cb"
+  },
+  "word/der Doppelpunkt/exampleTranslation": {
+    "text": "Après les deux-points vient la liste.",
+    "source": "87fbf51d"
+  },
+  "word/der Doppelpunkt/meaning": {
+    "text": "les deux-points",
+    "source": "d01539dc"
+  },
+  "word/der Gedankenstrich/exampleTranslation": {
+    "text": "Un tiret marque une pause.",
+    "source": "74270f35"
+  },
+  "word/der Gedankenstrich/meaning": {
+    "text": "le tiret",
+    "source": "4b5b185c"
+  },
+  "word/der Tippfehler/exampleTranslation": {
+    "text": "Il y a une faute de frappe à la première page.",
+    "source": "c34aee81"
+  },
+  "word/der Tippfehler/meaning": {
+    "text": "la faute de frappe",
+    "source": "f27eec02"
+  },
+  "word/die Klammer/exampleTranslation": {
+    "text": "Il manque une parenthèse à la fin de la phrase.",
+    "source": "d05cd880"
+  },
+  "word/die Klammer/meaning": {
+    "text": "la parenthèse",
+    "source": "4eaa4e6e"
+  },
+  "word/die Rechtschreibung/exampleTranslation": {
+    "text": "L’orthographe est importante ici.",
+    "source": "6e292ea7"
+  },
+  "word/die Rechtschreibung/meaning": {
+    "text": "l’orthographe",
+    "source": "c7afc993"
+  },
+  "word/die Zeichensetzung/exampleTranslation": {
+    "text": "Je fais souvent des fautes de ponctuation.",
+    "source": "135739e6"
+  },
+  "word/die Zeichensetzung/meaning": {
+    "text": "la ponctuation",
+    "source": "5a3d0c6a"
+  },
+  "word/lektorieren/exampleTranslation": {
+    "text": "Elle doit réviser trois chapitres d’ici vendredi.",
+    "source": "90041025"
+  },
+  "word/lektorieren/meaning": {
+    "text": "réviser (un manuscrit)",
+    "source": "d676c183"
+  }
+}

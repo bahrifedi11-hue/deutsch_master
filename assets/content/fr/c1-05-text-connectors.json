@@ -1,0 +1,394 @@
+{
+  "c1-05-text-connectors/examples/0/translation": {
+    "text": "Il est le seul témoin et, par conséquent, particulièrement important.",
+    "source": "0981066f"
+  },
+  "c1-05-text-connectors/examples/1/translation": {
+    "text": "La proposition coûte cher ; elle mérite néanmoins qu’on s’y intéresse.",
+    "source": "d01aedee"
+  },
+  "c1-05-text-connectors/examples/2/translation": {
+    "text": "Par ailleurs, l’autrice réclame plus d’argent pour les écoles.",
+    "source": "08356e4d"
+  },
+  "c1-05-text-connectors/examples/3/translation": {
+    "text": "Signalons en outre la tribune publiée en page trois.",
+    "source": "ee680105"
+  },
+  "c1-05-text-connectors/examples/4/translation": {
+    "text": "Beaucoup parlent d’économies, les dépenses, elles, augmentent.",
+    "source": "a89e250c"
+  },
+  "c1-05-text-connectors/exercises/0/explanation": {
+    "text": "L’absence de neige est la cause, et l’annulation la conséquence : [[infolgedessen]].",
+    "source": "4fa70a36"
+  },
+  "c1-05-text-connectors/exercises/0/translation": {
+    "text": "Il n’y avait pas de neige. La course a donc été annulée.",
+    "source": "289e856e"
+  },
+  "c1-05-text-connectors/exercises/1/explanation": {
+    "text": "Un résultat inattendu : [[gleichwohl]].",
+    "source": "a210dc9d"
+  },
+  "c1-05-text-connectors/exercises/1/translation": {
+    "text": "Le livre est difficile. Il se vend pourtant bien.",
+    "source": "9187c415"
+  },
+  "c1-05-text-connectors/exercises/2/explanation": {
+    "text": "[[somit]] est un adverbe en première position : le verbe suit directement.",
+    "source": "6e3cabcf"
+  },
+  "c1-05-text-connectors/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-05-text-connectors/exercises/3/explanation": {
+    "text": "Avec un ami, le style est simple : [[trotzdem]].",
+    "source": "31222d36"
+  },
+  "c1-05-text-connectors/exercises/3/prompt": {
+    "text": "Quel mot convient à une lettre à un ami ?",
+    "source": "ce892c18"
+  },
+  "c1-05-text-connectors/exercises/4/explanation": {
+    "text": "[[überdies]] en premier, puis le verbe [[fehlt]].",
+    "source": "54649d40"
+  },
+  "c1-05-text-connectors/exercises/4/translation": {
+    "text": "De plus, on manque de bons professeurs.",
+    "source": "7a58dd96"
+  },
+  "c1-05-text-connectors/quiz/0/translation": {
+    "text": "Les deux angles sont égaux, donc les côtés le sont aussi.",
+    "source": "9e922293"
+  },
+  "c1-05-text-connectors/quiz/1/translation": {
+    "text": "Tout le monde le lui a déconseillé. Il a néanmoins acheté le bateau.",
+    "source": "8eaa96c9"
+  },
+  "c1-05-text-connectors/quiz/2/translation": {
+    "text": "L’appartement est clair et grand et, de plus, il est central.",
+    "source": "a833078d"
+  },
+  "c1-05-text-connectors/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-05-text-connectors/quiz/4/prompt": {
+    "text": "Quelle phrase est d’un style soutenu (pour un commentaire de journal) ?",
+    "source": "e44d97e1"
+  },
+  "c1-05-text-connectors/sections/0/body": {
+    "text": "[[mithin]], [[somit]] et [[infolgedessen]] = par conséquent. Ce sont des adverbes, pas des conjonctions : s’ils viennent en premier, le verbe suit directement :",
+    "source": "7c3c2b66"
+  },
+  "c1-05-text-connectors/sections/0/phrases/0/translation": {
+    "text": "Les chiffres sont faux, donc la conclusion l’est aussi.",
+    "source": "fde70803"
+  },
+  "c1-05-text-connectors/sections/0/phrases/1/translation": {
+    "text": "Le fleuve est sorti de son lit. En conséquence, la route a été fermée.",
+    "source": "ccf321a8"
+  },
+  "c1-05-text-connectors/sections/0/title": {
+    "text": "La conséquence",
+    "source": "442e26d4"
+  },
+  "c1-05-text-connectors/sections/1/body": {
+    "text": "[[gleichwohl]] et [[nichtsdestotrotz]] = néanmoins, et [[indes]] = en revanche :",
+    "source": "1fa661a3"
+  },
+  "c1-05-text-connectors/sections/1/phrases/0/translation": {
+    "text": "Le film est long. Pourtant, il n’ennuie jamais.",
+    "source": "75349319"
+  },
+  "c1-05-text-connectors/sections/1/phrases/1/translation": {
+    "text": "Les critiques l’ont encensé. Le public, en revanche, est resté chez lui.",
+    "source": "a2a45cbd"
+  },
+  "c1-05-text-connectors/sections/1/title": {
+    "text": "L’opposition",
+    "source": "18a93f04"
+  },
+  "c1-05-text-connectors/sections/2/body": {
+    "text": "[[überdies]], [[des Weiteren]] et [[ferner]] = de plus :",
+    "source": "f24a77fa"
+  },
+  "c1-05-text-connectors/sections/2/phrases/0/translation": {
+    "text": "L’appareil est cher et, de plus, il est lourd.",
+    "source": "e534e029"
+  },
+  "c1-05-text-connectors/sections/2/title": {
+    "text": "L’ajout",
+    "source": "fc9b40a0"
+  },
+  "c1-05-text-connectors/sections/3/body": {
+    "text": "Ces mots conviennent à l’article, au commentaire et au texte officiel. Avec un ami, on dit [[also]], [[trotzdem]] et [[außerdem]] :",
+    "source": "f6c492db"
+  },
+  "c1-05-text-connectors/sections/3/phrases/0/translation": {
+    "text": "Je suis fatigué, mais je viens quand même.",
+    "source": "98444b2c"
+  },
+  "c1-05-text-connectors/sections/3/title": {
+    "text": "Le niveau de langue",
+    "source": "4297df03"
+  },
+  "c1-05-text-connectors/support/0/explanation": {
+    "text": "[[somit]] = ainsi, donc.",
+    "source": "b6ce7172"
+  },
+  "c1-05-text-connectors/support/0/prompt": {
+    "text": "Complète avec un mot qui veut dire « donc » et commence par [[s]] : [[Er ist 17 und ___ noch nicht volljährig.]]",
+    "source": "c18dd5f2"
+  },
+  "c1-05-text-connectors/support/1/explanation": {
+    "text": "Une conséquence logique : [[mithin]].",
+    "source": "7e410c8a"
+  },
+  "c1-05-text-connectors/support/1/translation": {
+    "text": "Le témoin se tait ; il manque donc la dernière preuve.",
+    "source": "d948026a"
+  },
+  "c1-05-text-connectors/support/10/explanation": {
+    "text": "[[indes]] peut se placer au milieu de la phrase, après le verbe.",
+    "source": "ffe1732b"
+  },
+  "c1-05-text-connectors/support/10/translation": {
+    "text": "L’auteur, en revanche, n’a aucune preuve.",
+    "source": "c542cfe2"
+  },
+  "c1-05-text-connectors/support/11/explanation": {
+    "text": "Après [[des Weiteren]], le verbe conjugué est en deuxième position.",
+    "source": "be483ceb"
+  },
+  "c1-05-text-connectors/support/11/translation": {
+    "text": "Par ailleurs, l’entreprise cherche de nouveaux employés.",
+    "source": "ca345235"
+  },
+  "c1-05-text-connectors/support/12/explanation": {
+    "text": "Dans la langue courante : [[außerdem]].",
+    "source": "61cdfd60"
+  },
+  "c1-05-text-connectors/support/12/prompt": {
+    "text": "Quel mot convient à une conversation ordinaire avec les voisins ?",
+    "source": "896d7ad6"
+  },
+  "c1-05-text-connectors/support/13/explanation": {
+    "text": "[[mithin]] = [[also]] dans la langue soutenue.",
+    "source": "c7f79ffc"
+  },
+  "c1-05-text-connectors/support/13/prompt": {
+    "text": "Quel mot soutenu correspond à [[also]] ?",
+    "source": "484aa771"
+  },
+  "c1-05-text-connectors/support/14/explanation": {
+    "text": "Le même sens (l’ajout) en style officiel : [[ferner]].",
+    "source": "22585f38"
+  },
+  "c1-05-text-connectors/support/14/translation": {
+    "text": "Dans un contrat, on trouve souvent « ferner » au lieu de « außerdem ».",
+    "source": "59d4fcd3"
+  },
+  "c1-05-text-connectors/support/2/explanation": {
+    "text": "[[infolgedessen]] introduit la conséquence.",
+    "source": "63f73a52"
+  },
+  "c1-05-text-connectors/support/2/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-05-text-connectors/support/3/explanation": {
+    "text": "Le contraire de ce qu’on attend : [[nichtsdestotrotz]].",
+    "source": "34bfa561"
+  },
+  "c1-05-text-connectors/support/3/translation": {
+    "text": "La soupe était froide ; il l’a mangée malgré tout.",
+    "source": "4662e577"
+  },
+  "c1-05-text-connectors/support/4/answer": {
+    "text": "les parents étaient enthousiastes, les enfants non",
+    "source": "a3dd29b1"
+  },
+  "c1-05-text-connectors/support/4/distractors/0": {
+    "text": "les parents et les enfants étaient enthousiastes",
+    "source": "91c78ac4"
+  },
+  "c1-05-text-connectors/support/4/distractors/1": {
+    "text": "personne n’était enthousiaste",
+    "source": "2e0eb688"
+  },
+  "c1-05-text-connectors/support/4/explanation": {
+    "text": "[[indes]] oppose deux éléments.",
+    "source": "41d2e545"
+  },
+  "c1-05-text-connectors/support/4/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-05-text-connectors/support/5/explanation": {
+    "text": "[[gleichwohl]] en premier, puis le verbe, puis le sujet.",
+    "source": "01b64a78"
+  },
+  "c1-05-text-connectors/support/5/translation": {
+    "text": "Elle est pourtant restée jusqu’à la fin.",
+    "source": "7e3e3f43"
+  },
+  "c1-05-text-connectors/support/6/explanation": {
+    "text": "L’expression [[des Weiteren]] avec un W majuscule.",
+    "source": "36a7be26"
+  },
+  "c1-05-text-connectors/support/6/prompt": {
+    "text": "Complète avec un seul mot : [[Des ___ möchten wir auf die Kosten hinweisen.]] (par ailleurs)",
+    "source": "53001280"
+  },
+  "c1-05-text-connectors/support/7/explanation": {
+    "text": "Un point de plus dans la liste : [[ferner]].",
+    "source": "7d0ed705"
+  },
+  "c1-05-text-connectors/support/7/translation": {
+    "text": "L’auteur critique les écoles. Il demande en outre des classes plus petites.",
+    "source": "10402d77"
+  },
+  "c1-05-text-connectors/support/8/explanation": {
+    "text": "[[gleichwohl]] exprime l’opposition : « pourtant ».",
+    "source": "b2ec362f"
+  },
+  "c1-05-text-connectors/support/8/prompt": {
+    "text": "Quel mot n’exprime pas un ajout ?",
+    "source": "c038ea79"
+  },
+  "c1-05-text-connectors/support/9/explanation": {
+    "text": "[[infolgedessen]] est un adverbe : le verbe suit directement.",
+    "source": "654b9a89"
+  },
+  "c1-05-text-connectors/support/9/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-05-text-connectors/title": {
+    "text": "Des connecteurs soutenus : mithin, indes et gleichwohl",
+    "source": "5906a61a"
+  },
+  "word/das Feuilleton/exampleTranslation": {
+    "text": "Les pages culturelles contiennent des textes sur l’art et le théâtre.",
+    "source": "0649adf4"
+  },
+  "word/das Feuilleton/meaning": {
+    "text": "les pages culturelles (d’un journal)",
+    "source": "56897bac"
+  },
+  "word/der Gastbeitrag/exampleTranslation": {
+    "text": "C’est une médecin qui a écrit la tribune.",
+    "source": "73ea8204"
+  },
+  "word/der Gastbeitrag/meaning": {
+    "text": "la tribune (d’un auteur invité)",
+    "source": "ca7793c6"
+  },
+  "word/der Kolumnist/exampleTranslation": {
+    "text": "Le chroniqueur écrit tous les samedis sur la politique.",
+    "source": "dd1a919d"
+  },
+  "word/der Kolumnist/meaning": {
+    "text": "le chroniqueur",
+    "source": "9b1b34a3"
+  },
+  "word/des Weiteren/exampleTranslation": {
+    "text": "Par ailleurs, nous avons besoin de plus de personnel.",
+    "source": "ae12fd6c"
+  },
+  "word/des Weiteren/meaning": {
+    "text": "par ailleurs, de plus",
+    "source": "1013a1e5"
+  },
+  "word/die Glosse/exampleTranslation": {
+    "text": "Son billet sur la météo était très drôle.",
+    "source": "c35a8890"
+  },
+  "word/die Glosse/meaning": {
+    "text": "le billet satirique",
+    "source": "8a4b0303"
+  },
+  "word/die Kolumnistin/exampleTranslation": {
+    "text": "La chroniqueuse reçoit beaucoup de courrier de lecteurs.",
+    "source": "370b12bb"
+  },
+  "word/die Kolumnistin/meaning": {
+    "text": "la chroniqueuse",
+    "source": "4b75d4ba"
+  },
+  "word/ferner/exampleTranslation": {
+    "text": "En outre, deux jardins en font partie.",
+    "source": "08128093"
+  },
+  "word/ferner/meaning": {
+    "text": "en outre (dans une liste)",
+    "source": "0f37cc62"
+  },
+  "word/gleichwohl/exampleTranslation": {
+    "text": "C’était dangereux ; il a pourtant continué.",
+    "source": "efefef70"
+  },
+  "word/gleichwohl/meaning": {
+    "text": "pourtant, néanmoins (soutenu)",
+    "source": "09d55a70"
+  },
+  "word/indes/exampleTranslation": {
+    "text": "Elle parlait beaucoup ; lui, en revanche, se taisait.",
+    "source": "473e74dc"
+  },
+  "word/indes/meaning": {
+    "text": "en revanche, cependant",
+    "source": "59d4cb1e"
+  },
+  "word/infolgedessen/exampleTranslation": {
+    "text": "En conséquence, l’usine a dû fermer.",
+    "source": "4823b395"
+  },
+  "word/infolgedessen/meaning": {
+    "text": "en conséquence",
+    "source": "818207eb"
+  },
+  "word/mithin/exampleTranslation": {
+    "text": "Il est le plus âgé et, par conséquent, le chef.",
+    "source": "778364eb"
+  },
+  "word/mithin/meaning": {
+    "text": "par conséquent, donc (soutenu)",
+    "source": "5c66a7d7"
+  },
+  "word/nichtsdestotrotz/exampleTranslation": {
+    "text": "Nous avons malgré tout beaucoup appris.",
+    "source": "e8a9b94e"
+  },
+  "word/nichtsdestotrotz/meaning": {
+    "text": "malgré tout, néanmoins",
+    "source": "52545443"
+  },
+  "word/pointiert/exampleTranslation": {
+    "text": "Son commentaire était court et incisif.",
+    "source": "3f6034da"
+  },
+  "word/pointiert/meaning": {
+    "text": "incisif, percutant",
+    "source": "803bb335"
+  },
+  "word/somit/exampleTranslation": {
+    "text": "Le problème est ainsi résolu.",
+    "source": "55d66635"
+  },
+  "word/somit/meaning": {
+    "text": "ainsi, donc (logique)",
+    "source": "64b95196"
+  },
+  "word/überdies/exampleTranslation": {
+    "text": "L’hôtel est bruyant et, qui plus est, sale.",
+    "source": "0286edde"
+  },
+  "word/überdies/meaning": {
+    "text": "de plus, qui plus est",
+    "source": "9303ae91"
+  }
+}

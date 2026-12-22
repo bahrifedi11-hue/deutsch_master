@@ -1,0 +1,414 @@
+{
+  "c1-22-homonyms-false-friends/examples/0/translation": {
+    "text": "Le texte a 200 mots.",
+    "source": "71a5b572"
+  },
+  "c1-22-homonyms-false-friends/examples/1/translation": {
+    "text": "Le troisième volume de la série est épuisé.",
+    "source": "27992751"
+  },
+  "c1-22-homonyms-false-friends/examples/2/translation": {
+    "text": "Il y a de nouveaux bancs dans le parc.",
+    "source": "07aa897b"
+  },
+  "c1-22-homonyms-false-friends/examples/3/translation": {
+    "text": "C’est un sujet sensible.",
+    "source": "d458b401"
+  },
+  "c1-22-homonyms-false-friends/examples/4/translation": {
+    "text": "Le grand-père a laissé une petite succession.",
+    "source": "806df9b7"
+  },
+  "c1-22-homonyms-false-friends/exercises/0/explanation": {
+    "text": "Le même résultat avec moins d’effort : [[effizient]].",
+    "source": "526afcb8"
+  },
+  "c1-22-homonyms-false-friends/exercises/0/translation": {
+    "text": "La nouvelle machine consomme moitié moins de courant. Elle est très efficiente.",
+    "source": "35e623fd"
+  },
+  "c1-22-homonyms-false-friends/exercises/1/explanation": {
+    "text": "Un groupe de musique : [[die Band]].",
+    "source": "c34e0815"
+  },
+  "c1-22-homonyms-false-friends/exercises/1/translation": {
+    "text": "Le groupe joue aujourd’hui au club.",
+    "source": "3b9494e2"
+  },
+  "c1-22-homonyms-false-friends/exercises/2/explanation": {
+    "text": "[[die Bank]] pour l’argent : [[die Banken]].",
+    "source": "32ad70d6"
+  },
+  "c1-22-homonyms-false-friends/exercises/2/prompt": {
+    "text": "Quel est le pluriel correct ? (pour l’argent)",
+    "source": "3b7bb298"
+  },
+  "c1-22-homonyms-false-friends/exercises/3/explanation": {
+    "text": "[[jemandem etwas vererben]] : le Dativ, puis l’Akkusativ.",
+    "source": "4caf96c7"
+  },
+  "c1-22-homonyms-false-friends/exercises/3/translation": {
+    "text": "Il a légué la vieille maison à sa fille.",
+    "source": "a693e47d"
+  },
+  "c1-22-homonyms-false-friends/exercises/4/explanation": {
+    "text": "L’héritier est une personne, au masculin : [[der Erbe]].",
+    "source": "021480b4"
+  },
+  "c1-22-homonyms-false-friends/exercises/4/prompt": {
+    "text": "Complète avec un article : [[Mein Bruder ist ___ Erbe. Er bekommt alles.]]",
+    "source": "5683b8e2"
+  },
+  "c1-22-homonyms-false-friends/quiz/0/translation": {
+    "text": "Écrivez 150 mots sur votre ville, s’il vous plaît.",
+    "source": "b1eb592b"
+  },
+  "c1-22-homonyms-false-friends/quiz/1/translation": {
+    "text": "Le ruban autour du cadeau est rouge.",
+    "source": "008924ed"
+  },
+  "c1-22-homonyms-false-friends/quiz/2/prompt": {
+    "text": "Quel mot convient à une personne vite touchée ?",
+    "source": "2594228f"
+  },
+  "c1-22-homonyms-false-friends/quiz/3/translation": {
+    "text": "L’oncle riche voulait déshériter son neveu, car il le détestait.",
+    "source": "1f8c8156"
+  },
+  "c1-22-homonyms-false-friends/quiz/4/translation": {
+    "text": "Les enfants héritent ensemble de la maison.",
+    "source": "87a94105"
+  },
+  "c1-22-homonyms-false-friends/sections/0/body": {
+    "text": "[[effektiv]] : qui atteint le but. [[effizient]] : qui l’atteint avec le moins d’effort. [[sensibel]] : sensible (personne, sujet). [[sensitiv]] : qui réagit avec précision (appareil, peau) :",
+    "source": "e724d255"
+  },
+  "c1-22-homonyms-false-friends/sections/0/phrases/0/translation": {
+    "text": "Le produit est efficace, mais cher.",
+    "source": "cd316218"
+  },
+  "c1-22-homonyms-false-friends/sections/0/phrases/1/translation": {
+    "text": "Il travaille avec efficience et rentre tôt chez lui.",
+    "source": "6910173f"
+  },
+  "c1-22-homonyms-false-friends/sections/0/title": {
+    "text": "Des mots proches",
+    "source": "244ef629"
+  },
+  "c1-22-homonyms-false-friends/sections/1/body": {
+    "text": "L’article change le sens : [[der Band]] le volume · [[das Band]] le ruban · [[die Band]] le groupe de musique. Et [[der Erbe]] l’héritier · [[das Erbe]] l’héritage :",
+    "source": "48756d9d"
+  },
+  "c1-22-homonyms-false-friends/sections/1/phrases/0/translation": {
+    "text": "L’héritier a vendu tout l’héritage.",
+    "source": "124189e3"
+  },
+  "c1-22-homonyms-false-friends/sections/1/title": {
+    "text": "Un mot, deux articles",
+    "source": "04aae022"
+  },
+  "c1-22-homonyms-false-friends/sections/2/body": {
+    "text": "[[die Bank]] : [[die Banken]] les banques, et [[die Bänke]] les bancs. [[das Wort]] : [[die Wörter]] des mots isolés, et [[die Worte]] des paroles qui ont un sens :",
+    "source": "9f702bca"
+  },
+  "c1-22-homonyms-false-friends/sections/2/phrases/0/translation": {
+    "text": "Sur ces paroles, il a quitté la pièce.",
+    "source": "f99026a2"
+  },
+  "c1-22-homonyms-false-friends/sections/2/title": {
+    "text": "Deux pluriels, deux sens",
+    "source": "a7d70db3"
+  },
+  "c1-22-homonyms-false-friends/sections/3/body": {
+    "text": "[[erben]] hériter · [[vererben]] léguer · [[enterben]] déshériter :",
+    "source": "4cdcd423"
+  },
+  "c1-22-homonyms-false-friends/sections/3/phrases/0/translation": {
+    "text": "Elle lui a légué la maison, et il a hérité aussi des dettes.",
+    "source": "6f3372bc"
+  },
+  "c1-22-homonyms-false-friends/sections/3/title": {
+    "text": "Des verbes semblables",
+    "source": "fdd36d8d"
+  },
+  "c1-22-homonyms-false-friends/support/0/explanation": {
+    "text": "Le but est atteint : [[effektiv]].",
+    "source": "87f623d1"
+  },
+  "c1-22-homonyms-false-friends/support/0/translation": {
+    "text": "La publicité a été efficace : les ventes ont augmenté tout de suite.",
+    "source": "fe88a5b7"
+  },
+  "c1-22-homonyms-false-friends/support/1/answer": {
+    "text": "le premier atteint le but, le second avec peu d’effort",
+    "source": "1a35aaa8"
+  },
+  "c1-22-homonyms-false-friends/support/1/distractors/0": {
+    "text": "le premier s’emploie pour les personnes, le second pour les animaux",
+    "source": "543940a2"
+  },
+  "c1-22-homonyms-false-friends/support/1/distractors/1": {
+    "text": "il n’y a pas de différence",
+    "source": "c022ba75"
+  },
+  "c1-22-homonyms-false-friends/support/1/explanation": {
+    "text": "[[effizient]] = un bon résultat avec moins de temps et d’argent.",
+    "source": "a802a556"
+  },
+  "c1-22-homonyms-false-friends/support/1/prompt": {
+    "text": "Quelle est la différence entre [[effektiv]] et [[effizient]] ?",
+    "source": "c8f8a3cc"
+  },
+  "c1-22-homonyms-false-friends/support/10/explanation": {
+    "text": "Les banques : [[die Banken]].",
+    "source": "678e26f1"
+  },
+  "c1-22-homonyms-false-friends/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-22-homonyms-false-friends/support/11/explanation": {
+    "text": "C’est lui qui reçoit : [[erben]].",
+    "source": "095d33a3"
+  },
+  "c1-22-homonyms-false-friends/support/11/translation": {
+    "text": "Il a hérité de 10 000 euros de sa tante. Maintenant, il est heureux.",
+    "source": "e67be4c4"
+  },
+  "c1-22-homonyms-false-friends/support/12/explanation": {
+    "text": "C’est elle qui donne : [[vererben]].",
+    "source": "dfa01c87"
+  },
+  "c1-22-homonyms-false-friends/support/12/translation": {
+    "text": "Elle a légué son piano à l’école de musique. On est venu le chercher après sa mort.",
+    "source": "0295a26f"
+  },
+  "c1-22-homonyms-false-friends/support/13/answer": {
+    "text": "il n’héritera rien de son père",
+    "source": "0732064d"
+  },
+  "c1-22-homonyms-false-friends/support/13/distractors/0": {
+    "text": "il a hérité de tout",
+    "source": "ecc53c01"
+  },
+  "c1-22-homonyms-false-friends/support/13/distractors/1": {
+    "text": "son père a hérité de lui",
+    "source": "5364a365"
+  },
+  "c1-22-homonyms-false-friends/support/13/explanation": {
+    "text": "[[enterben]] = priver d’héritage.",
+    "source": "eb2362f6"
+  },
+  "c1-22-homonyms-false-friends/support/13/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-22-homonyms-false-friends/support/14/explanation": {
+    "text": "[[hinterlassen]] est inséparable : [[hinterließ]].",
+    "source": "432eed40"
+  },
+  "c1-22-homonyms-false-friends/support/14/translation": {
+    "text": "Elle a laissé beaucoup de dettes à ses enfants.",
+    "source": "234af2a4"
+  },
+  "c1-22-homonyms-false-friends/support/2/explanation": {
+    "text": "Pour la peau : [[empfindlich]] (ou [[sensitiv]] sur les emballages).",
+    "source": "396eab6c"
+  },
+  "c1-22-homonyms-false-friends/support/2/translation": {
+    "text": "Ma peau est sensible. Je ne supporte pas le savon.",
+    "source": "eac01b61"
+  },
+  "c1-22-homonyms-false-friends/support/3/explanation": {
+    "text": "Un volume : [[der Band]].",
+    "source": "ce61351d"
+  },
+  "c1-22-homonyms-false-friends/support/3/translation": {
+    "text": "Le premier volume de l’encyclopédie va de A à C.",
+    "source": "679061a5"
+  },
+  "c1-22-homonyms-false-friends/support/4/explanation": {
+    "text": "L’argent et les biens : [[das Erbe]].",
+    "source": "e58e407e"
+  },
+  "c1-22-homonyms-false-friends/support/4/prompt": {
+    "text": "Complète avec un article : [[___ Erbe war klein: ein Sofa und 200 Euro.]]",
+    "source": "c117b866"
+  },
+  "c1-22-homonyms-false-friends/support/5/answer": {
+    "text": "de la personne qui hérite",
+    "source": "41469c38"
+  },
+  "c1-22-homonyms-false-friends/support/5/distractors/0": {
+    "text": "de l’argent dont on hérite",
+    "source": "4e79461d"
+  },
+  "c1-22-homonyms-false-friends/support/5/distractors/1": {
+    "text": "du testament",
+    "source": "c10e22a5"
+  },
+  "c1-22-homonyms-false-friends/support/5/explanation": {
+    "text": "[[der Erbe]] est une personne, et [[das Erbe]] ce dont elle hérite.",
+    "source": "982e74bc"
+  },
+  "c1-22-homonyms-false-friends/support/5/prompt": {
+    "text": "De quoi parle-t-on avec [[der Erbe]] ?",
+    "source": "a4b3942a"
+  },
+  "c1-22-homonyms-false-friends/support/6/explanation": {
+    "text": "Le groupe de musique : [[die Band]].",
+    "source": "2fb64b2b"
+  },
+  "c1-22-homonyms-false-friends/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-22-homonyms-false-friends/support/7/explanation": {
+    "text": "Des bancs : [[die Bänke]], et au Dativ [[den Bänken]].",
+    "source": "32944d24"
+  },
+  "c1-22-homonyms-false-friends/support/7/translation": {
+    "text": "Des personnes âgées sont assises sur les bancs du parc.",
+    "source": "5a792cab"
+  },
+  "c1-22-homonyms-false-friends/support/8/explanation": {
+    "text": "Des paroles qui ont un sens : [[die Worte]].",
+    "source": "b6ba73d3"
+  },
+  "c1-22-homonyms-false-friends/support/8/translation": {
+    "text": "En quelques mots, elle a tout expliqué.",
+    "source": "70a53a9c"
+  },
+  "c1-22-homonyms-false-friends/support/9/explanation": {
+    "text": "Des mots isolés qu’on peut compter : [[Wörter]].",
+    "source": "83b43d83"
+  },
+  "c1-22-homonyms-false-friends/support/9/prompt": {
+    "text": "Complète avec le pluriel : [[In der Liste stehen zwanzig ___.]] (das Wort)",
+    "source": "14a864de"
+  },
+  "c1-22-homonyms-false-friends/title": {
+    "text": "Des paires trompeuses : effektiv ou effizient ?",
+    "source": "b9969720"
+  },
+  "word/der Ahne/exampleTranslation": {
+    "text": "Un ancêtre de notre famille était meunier.",
+    "source": "e5afa9fa"
+  },
+  "word/der Ahne/meaning": {
+    "text": "l’ancêtre, l’aïeul",
+    "source": "b6a48638"
+  },
+  "word/der Hinterbliebene/exampleTranslation": {
+    "text": "Chaque proche du défunt a reçu une lettre.",
+    "source": "60608153"
+  },
+  "word/der Hinterbliebene/meaning": {
+    "text": "le proche du défunt",
+    "source": "6ec499db"
+  },
+  "word/der Nachlass/exampleTranslation": {
+    "text": "Dans la succession, on a trouvé de vieilles lettres.",
+    "source": "fced50ac"
+  },
+  "word/der Nachlass/meaning": {
+    "text": "la succession, les biens laissés",
+    "source": "8dab3e8f"
+  },
+  "word/der Vormund/exampleTranslation": {
+    "text": "Après l’accident, l’oncle est devenu son tuteur.",
+    "source": "db33fec5"
+  },
+  "word/der Vormund/meaning": {
+    "text": "le tuteur (d’un mineur)",
+    "source": "6b3ecbf3"
+  },
+  "word/die Ahnenforschung/exampleTranslation": {
+    "text": "Grâce à la généalogie, elle a trouvé de la famille en Pologne.",
+    "source": "83b665f8"
+  },
+  "word/die Ahnenforschung/meaning": {
+    "text": "la généalogie, la recherche de ses ancêtres",
+    "source": "55a2e0aa"
+  },
+  "word/die Effizienz/exampleTranslation": {
+    "text": "Le rendement du chauffage a augmenté.",
+    "source": "95e14c93"
+  },
+  "word/die Effizienz/meaning": {
+    "text": "l’efficience, le rendement",
+    "source": "bf8d8976"
+  },
+  "word/die Enterbung/exampleTranslation": {
+    "text": "Il ne s’attendait pas à être déshérité.",
+    "source": "fc72140c"
+  },
+  "word/die Enterbung/meaning": {
+    "text": "le fait de déshériter, l’exhérédation",
+    "source": "c2466fe4"
+  },
+  "word/die Erbschaft/exampleTranslation": {
+    "text": "Avec l’héritage, elle a acheté un bateau.",
+    "source": "3588ac18"
+  },
+  "word/die Erbschaft/meaning": {
+    "text": "l’héritage (ce qu’on reçoit)",
+    "source": "903acf2e"
+  },
+  "word/die Sensibilität/exampleTranslation": {
+    "text": "Le sujet demande beaucoup de sensibilité.",
+    "source": "6f4ba6ae"
+  },
+  "word/die Sensibilität/meaning": {
+    "text": "la sensibilité",
+    "source": "40b03920"
+  },
+  "word/die Vormundschaft/exampleTranslation": {
+    "text": "Le tribunal lui a confié la tutelle.",
+    "source": "4269f1b0"
+  },
+  "word/die Vormundschaft/meaning": {
+    "text": "la tutelle",
+    "source": "b26532f6"
+  },
+  "word/effektiv/exampleTranslation": {
+    "text": "Se laver les mains est simple et efficace.",
+    "source": "7d1ee52e"
+  },
+  "word/effektiv/meaning": {
+    "text": "efficace",
+    "source": "bea18616"
+  },
+  "word/enterben/exampleTranslation": {
+    "text": "Elle a menacé de déshériter ses fils.",
+    "source": "01f41f94"
+  },
+  "word/enterben/meaning": {
+    "text": "déshériter",
+    "source": "a4679dd2"
+  },
+  "word/hinterlassen/exampleTranslation": {
+    "text": "Il ne laissera pas d’enfants.",
+    "source": "4761bbbb"
+  },
+  "word/hinterlassen/meaning": {
+    "text": "laisser (derrière soi)",
+    "source": "51d53219"
+  },
+  "word/sensibel/exampleTranslation": {
+    "text": "Mon fils est très sensible.",
+    "source": "b3b05764"
+  },
+  "word/sensibel/meaning": {
+    "text": "sensible",
+    "source": "12292d59"
+  },
+  "word/vererben/exampleTranslation": {
+    "text": "On peut aussi transmettre des maladies.",
+    "source": "d33c6e95"
+  },
+  "word/vererben/meaning": {
+    "text": "léguer, transmettre",
+    "source": "4462d349"
+  }
+}

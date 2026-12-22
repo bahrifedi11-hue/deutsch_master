@@ -1,0 +1,390 @@
+{
+  "c1-02-let-alone/examples/0/translation": {
+    "text": "Beaucoup de gens ne peuvent pas payer leur loyer, encore moins faire des économies.",
+    "source": "1b476fa2"
+  },
+  "c1-02-let-alone/examples/1/translation": {
+    "text": "Il ne lit pas le journal, encore moins un livre.",
+    "source": "8fcb8c86"
+  },
+  "c1-02-let-alone/examples/2/translation": {
+    "text": "Le repas était cher, sans parler du vin.",
+    "source": "dfe3b8f1"
+  },
+  "c1-02-let-alone/examples/3/translation": {
+    "text": "Eh bien, maintenant, je reste, justement !",
+    "source": "303bba3f"
+  },
+  "c1-02-let-alone/examples/4/translation": {
+    "text": "Elle avait à peine de quoi acheter du pain, encore moins de la viande.",
+    "source": "b4e8c83b"
+  },
+  "c1-02-let-alone/exercises/0/explanation": {
+    "text": "Après la négation, avec un nom au même cas : [[geschweige denn ein Haus]].",
+    "source": "a282cb79"
+  },
+  "c1-02-let-alone/exercises/0/translation": {
+    "text": "Il n’a pas d’appartement, encore moins de maison.",
+    "source": "5cb27e62"
+  },
+  "c1-02-let-alone/exercises/1/explanation": {
+    "text": "L’expression est fixe : [[ganz zu schweigen von]] + Dativ.",
+    "source": "43760086"
+  },
+  "c1-02-let-alone/exercises/1/translation": {
+    "text": "Le salaire est bas, sans parler des horaires.",
+    "source": "4ebb3c79"
+  },
+  "c1-02-let-alone/exercises/2/explanation": {
+    "text": "La négation est seulement avant [[geschweige denn]], on ne la répète pas après.",
+    "source": "fcdbc534"
+  },
+  "c1-02-let-alone/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-02-let-alone/exercises/3/explanation": {
+    "text": "La phrase est négative avec [[niemandem]] : on continue avec [[geschweige denn]].",
+    "source": "5dc8209a"
+  },
+  "c1-02-let-alone/exercises/3/prompt": {
+    "text": "Complète avec deux mots : [[Er spricht mit niemandem, ___ mit mir.]] (encore moins)",
+    "source": "221d5f24"
+  },
+  "c1-02-let-alone/exercises/4/explanation": {
+    "text": "D’abord le plus probable ([[Lehrer]]), puis le moins probable ([[Schüler]]).",
+    "source": "1a31771f"
+  },
+  "c1-02-let-alone/exercises/4/translation": {
+    "text": "Aucun professeur ne comprend ça, encore moins un élève.",
+    "source": "60faac09"
+  },
+  "c1-02-let-alone/quiz/0/translation": {
+    "text": "Je n’ai pas une minute, encore moins une heure.",
+    "source": "0c1d9798"
+  },
+  "c1-02-let-alone/quiz/1/prompt": {
+    "text": "Quel ordre est logique ?",
+    "source": "d0c4abae"
+  },
+  "c1-02-let-alone/quiz/2/translation": {
+    "text": "Les routes sont mauvaises, sans parler de la circulation.",
+    "source": "893e2be2"
+  },
+  "c1-02-let-alone/quiz/3/translation": {
+    "text": "Si même le maître n’y arrive pas, j’y arriverai encore moins.",
+    "source": "ee0772d4"
+  },
+  "c1-02-let-alone/quiz/4/translation": {
+    "text": "Je n’ai pas un euro, encore moins un million.",
+    "source": "f27ab9de"
+  },
+  "c1-02-let-alone/sections/0/body": {
+    "text": "Il vient après une négation ou un sens négatif : si le plus facile est impossible, le plus difficile l’est encore plus. On cite d’abord le plus facile, puis le plus difficile :",
+    "source": "b015f31d"
+  },
+  "c1-02-let-alone/sections/0/phrases/0/translation": {
+    "text": "Il peut à peine marcher, encore moins courir.",
+    "source": "4c1217e1"
+  },
+  "c1-02-let-alone/sections/0/phrases/1/translation": {
+    "text": "Elle n’a pas de vélo, encore moins de voiture.",
+    "source": "d05af27d"
+  },
+  "c1-02-let-alone/sections/1/body": {
+    "text": "Le même type de mot qu’avant : un verbe avec un verbe, un nom avec un nom au même cas, et sans deuxième négation :",
+    "source": "a6eed82f"
+  },
+  "c1-02-let-alone/sections/1/phrases/0/translation": {
+    "text": "Il ne parlait pas avec un ami, encore moins avec un inconnu.",
+    "source": "815d2743"
+  },
+  "c1-02-let-alone/sections/1/title": {
+    "text": "Que met-on après ?",
+    "source": "09ed129f"
+  },
+  "c1-02-let-alone/sections/2/body": {
+    "text": "Avec le Dativ, après une phrase affirmative ou négative : « sans parler de » :",
+    "source": "5e5b9361"
+  },
+  "c1-02-let-alone/sections/2/phrases/0/translation": {
+    "text": "Le loyer est élevé, sans parler des frais de chauffage.",
+    "source": "e9188129"
+  },
+  "c1-02-let-alone/sections/3/body": {
+    "text": "« À plus forte raison » : avec une négation [[erst recht nicht]], sans négation [[erst recht]] :",
+    "source": "2749328c"
+  },
+  "c1-02-let-alone/sections/3/phrases/0/translation": {
+    "text": "Si les adultes ne le comprennent pas, les enfants le comprendront encore moins.",
+    "source": "f8f01978"
+  },
+  "c1-02-let-alone/support/0/explanation": {
+    "text": "Un verbe avec un verbe après une négation : [[geschweige denn]].",
+    "source": "fec9daa6"
+  },
+  "c1-02-let-alone/support/0/translation": {
+    "text": "Le chien ne sait pas s’asseoir, encore moins danser.",
+    "source": "586ef29a"
+  },
+  "c1-02-let-alone/support/1/explanation": {
+    "text": "Le même cas avant et après : [[helfen]] avec le Dativ.",
+    "source": "9ae4e99b"
+  },
+  "c1-02-let-alone/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-02-let-alone/support/10/explanation": {
+    "text": "La phrase est sans négation : [[geschweige denn]] ne convient pas, et [[ganz zu schweigen]] a besoin de [[von]].",
+    "source": "a1746d58"
+  },
+  "c1-02-let-alone/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-02-let-alone/support/11/explanation": {
+    "text": "« Justement maintenant » : [[erst recht]].",
+    "source": "f1d32285"
+  },
+  "c1-02-let-alone/support/11/translation": {
+    "text": "Si c’est interdit, il le fait d’autant plus !",
+    "source": "4137b257"
+  },
+  "c1-02-let-alone/support/12/explanation": {
+    "text": "L’expression : [[erst recht nicht]].",
+    "source": "031330e8"
+  },
+  "c1-02-let-alone/support/12/prompt": {
+    "text": "Complète avec un seul mot : [[Ich mag keinen Tee, und kalten Tee erst ___ nicht.]]",
+    "source": "6bfaac74"
+  },
+  "c1-02-let-alone/support/13/explanation": {
+    "text": "[[erst recht nicht]] = encore moins.",
+    "source": "57886a1d"
+  },
+  "c1-02-let-alone/support/13/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-02-let-alone/support/14/explanation": {
+    "text": "[[erst recht]] à la fin de la phrase pour insister.",
+    "source": "0c8266d8"
+  },
+  "c1-02-let-alone/support/14/translation": {
+    "text": "Eh bien, maintenant, je le fais, justement.",
+    "source": "9c952cb7"
+  },
+  "c1-02-let-alone/support/2/explanation": {
+    "text": "L’expression a deux mots : [[geschweige denn]].",
+    "source": "d805eb1a"
+  },
+  "c1-02-let-alone/support/2/prompt": {
+    "text": "Complète avec un seul mot : [[Wir haben kein Brot, ___ denn Kuchen.]]",
+    "source": "ee2a41d0"
+  },
+  "c1-02-let-alone/support/3/answer": {
+    "text": "il dit à peine bonjour et ne parle jamais",
+    "source": "43d1a759"
+  },
+  "c1-02-let-alone/support/3/distractors/0": {
+    "text": "il dit bonjour et parle beaucoup",
+    "source": "2c54bd69"
+  },
+  "c1-02-let-alone/support/3/distractors/1": {
+    "text": "il parle mais ne dit pas bonjour",
+    "source": "4308d341"
+  },
+  "c1-02-let-alone/support/3/explanation": {
+    "text": "[[kaum]] a un sens négatif, et le plus difficile ([[reden]]) se produit encore moins.",
+    "source": "41e63268"
+  },
+  "c1-02-let-alone/support/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-02-let-alone/support/4/explanation": {
+    "text": "D’abord le plus facile (un kilomètre), puis le plus difficile (un marathon).",
+    "source": "dff72532"
+  },
+  "c1-02-let-alone/support/4/prompt": {
+    "text": "Quel ordre est logique ?",
+    "source": "d0c4abae"
+  },
+  "c1-02-let-alone/support/5/explanation": {
+    "text": "Le second est plus cher et plus inaccessible que le premier.",
+    "source": "896a6cdd"
+  },
+  "c1-02-let-alone/support/5/translation": {
+    "text": "Je n’ai pas les moyens d’acheter un vélo, encore moins une voiture.",
+    "source": "74cdfe8a"
+  },
+  "c1-02-let-alone/support/6/answer": {
+    "text": "le plus facile ou le plus probable",
+    "source": "c4fd860e"
+  },
+  "c1-02-let-alone/support/6/distractors/0": {
+    "text": "le plus difficile",
+    "source": "4c43b138"
+  },
+  "c1-02-let-alone/support/6/distractors/1": {
+    "text": "ce qui s’est passé en premier",
+    "source": "4e2dfac7"
+  },
+  "c1-02-let-alone/support/6/explanation": {
+    "text": "Si le plus facile est impossible, le plus difficile l’est encore plus.",
+    "source": "9e7fbcd9"
+  },
+  "c1-02-let-alone/support/6/prompt": {
+    "text": "Que cite-t-on en premier avec [[geschweige denn]] ?",
+    "source": "dcc26015"
+  },
+  "c1-02-let-alone/support/7/explanation": {
+    "text": "[[ganz zu schweigen von]] avec le Dativ.",
+    "source": "e5e93fbf"
+  },
+  "c1-02-let-alone/support/7/prompt": {
+    "text": "Complète avec une préposition : [[Das Hotel war laut, ganz zu schweigen ___ dem Essen.]]",
+    "source": "4e48a395"
+  },
+  "c1-02-let-alone/support/8/explanation": {
+    "text": "[[von]] avec le datif : [[der Garten → dem Garten]].",
+    "source": "eb537e70"
+  },
+  "c1-02-let-alone/support/8/translation": {
+    "text": "La maison est vieille, sans parler du jardin.",
+    "source": "c70e6ac1"
+  },
+  "c1-02-let-alone/support/9/explanation": {
+    "text": "L’expression après la virgule : [[ganz zu schweigen von]].",
+    "source": "bfed067d"
+  },
+  "c1-02-let-alone/support/9/translation": {
+    "text": "Le voyage était cher, sans parler de l’hôtel.",
+    "source": "7ef8d381"
+  },
+  "c1-02-let-alone/title": {
+    "text": "Encore moins : geschweige denn",
+    "source": "a4221acb"
+  },
+  "word/benachteiligen/exampleTranslation": {
+    "text": "La loi ne doit désavantager personne.",
+    "source": "3b3b9528"
+  },
+  "word/benachteiligen/meaning": {
+    "text": "désavantager, défavoriser",
+    "source": "029cbefc"
+  },
+  "word/das Existenzminimum/exampleTranslation": {
+    "text": "La famille vit en dessous du minimum vital.",
+    "source": "865095cf"
+  },
+  "word/das Existenzminimum/meaning": {
+    "text": "le minimum vital",
+    "source": "0e28ac36"
+  },
+  "word/der Niedriglohn/exampleTranslation": {
+    "text": "Personne ne peut vivre d’un salaire aussi bas.",
+    "source": "71ec586a"
+  },
+  "word/der Niedriglohn/meaning": {
+    "text": "le bas salaire",
+    "source": "858cf247"
+  },
+  "word/der Sozialstaat/exampleTranslation": {
+    "text": "Un État social fort protège les faibles.",
+    "source": "eb141071"
+  },
+  "word/der Sozialstaat/meaning": {
+    "text": "l’État social",
+    "source": "a1a62933"
+  },
+  "word/die Benachteiligung/exampleTranslation": {
+    "text": "Elle porte plainte pour discrimination au travail.",
+    "source": "8c72d44a"
+  },
+  "word/die Benachteiligung/meaning": {
+    "text": "la discrimination, le désavantage",
+    "source": "5f0f0301"
+  },
+  "word/die Chancengleichheit/exampleTranslation": {
+    "text": "Sans bonnes écoles, il n’y a pas d’égalité des chances.",
+    "source": "ce6d3ab4"
+  },
+  "word/die Chancengleichheit/meaning": {
+    "text": "l’égalité des chances",
+    "source": "ea2d73e6"
+  },
+  "word/die Existenzangst/exampleTranslation": {
+    "text": "Beaucoup d’artistes connaissent la peur du lendemain.",
+    "source": "82ee7019"
+  },
+  "word/die Existenzangst/meaning": {
+    "text": "la peur du lendemain (matérielle)",
+    "source": "48a67c71"
+  },
+  "word/die Grundsicherung/exampleTranslation": {
+    "text": "Il touche le minimum social depuis mars.",
+    "source": "3ffcb06e"
+  },
+  "word/die Grundsicherung/meaning": {
+    "text": "le minimum social (aide de base)",
+    "source": "eed8b8f5"
+  },
+  "word/die Teilhabe/exampleTranslation": {
+    "text": "L’éducation est importante pour participer à la vie sociale.",
+    "source": "24a9b453"
+  },
+  "word/die Teilhabe/meaning": {
+    "text": "la participation (à la vie sociale)",
+    "source": "82d96fc3"
+  },
+  "word/die Umverteilung/exampleTranslation": {
+    "text": "Le parti réclame une redistribution du haut vers le bas.",
+    "source": "43a69b44"
+  },
+  "word/die Umverteilung/meaning": {
+    "text": "la redistribution (des richesses)",
+    "source": "ccba404d"
+  },
+  "word/erst recht/exampleTranslation": {
+    "text": "Après la critique, elle continue à travailler d’autant plus.",
+    "source": "e49bb16c"
+  },
+  "word/erst recht/meaning": {
+    "text": "à plus forte raison, d’autant plus",
+    "source": "27b2e4e4"
+  },
+  "word/ganz zu schweigen von/exampleTranslation": {
+    "text": "La chambre était petite, sans parler de la salle de bains.",
+    "source": "1ac1e56a"
+  },
+  "word/ganz zu schweigen von/meaning": {
+    "text": "sans parler de",
+    "source": "2d05d6c0"
+  },
+  "word/geschweige denn/exampleTranslation": {
+    "text": "Il n’a pas le temps, encore moins l’envie.",
+    "source": "5287cbd9"
+  },
+  "word/geschweige denn/meaning": {
+    "text": "encore moins (après une négation)",
+    "source": "e52b3ae0"
+  },
+  "word/prekär/exampleTranslation": {
+    "text": "Sa situation financière est précaire depuis des années.",
+    "source": "d2dc1390"
+  },
+  "word/prekär/meaning": {
+    "text": "précaire",
+    "source": "0c8562ff"
+  },
+  "word/verelenden/exampleTranslation": {
+    "text": "Sans aide, des villages entiers tomberaient dans la misère.",
+    "source": "09338fc4"
+  },
+  "word/verelenden/meaning": {
+    "text": "tomber dans la misère",
+    "source": "fca961cc"
+  }
+}

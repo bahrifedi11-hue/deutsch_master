@@ -1,0 +1,438 @@
+{
+  "c1-46-austrian-swiss-german/examples/0/translation": {
+    "text": "Cette année, il y a beaucoup d’abricots. (A)",
+    "source": "2290c28e"
+  },
+  "c1-46-austrian-swiss-german/examples/1/translation": {
+    "text": "Il est à l’hôpital. (A, CH)",
+    "source": "57f0df75"
+  },
+  "c1-46-austrian-swiss-german/examples/2/translation": {
+    "text": "Samedi, nous faisons un barbecue. (CH)",
+    "source": "7a28d9df"
+  },
+  "c1-46-austrian-swiss-german/examples/3/translation": {
+    "text": "Un strudel aux pommes avec de la chantilly, s’il vous plaît ! (A)",
+    "source": "68acac25"
+  },
+  "c1-46-austrian-swiss-german/examples/4/translation": {
+    "text": "Au petit-déjeuner, je prends du pain et du fromage. (CH)",
+    "source": "e5a44bba"
+  },
+  "c1-46-austrian-swiss-german/exercises/0/explanation": {
+    "text": "[[der Paradeiser]] est un mot autrichien pour la tomate.",
+    "source": "59e06947"
+  },
+  "c1-46-austrian-swiss-german/exercises/0/prompt": {
+    "text": "Quel est l’équivalent en Allemagne ?",
+    "source": "375b3283"
+  },
+  "c1-46-austrian-swiss-german/exercises/1/explanation": {
+    "text": "En Suisse : [[parkieren]] au lieu de [[parken]].",
+    "source": "7efb75f0"
+  },
+  "c1-46-austrian-swiss-german/exercises/1/translation": {
+    "text": "Zurich, Suisse : ici, il est interdit de se garer.",
+    "source": "51bf0eb0"
+  },
+  "c1-46-austrian-swiss-german/exercises/2/explanation": {
+    "text": "Il n’y a pas de [[ß]] en Suisse.",
+    "source": "e1025979"
+  },
+  "c1-46-austrian-swiss-german/exercises/2/prompt": {
+    "text": "Comment écrit-on ce mot en Suisse ?",
+    "source": "666320de"
+  },
+  "c1-46-austrian-swiss-german/exercises/3/explanation": {
+    "text": "[[der Jänner]] est autrichien, et on emploie [[im]] avec les mois.",
+    "source": "e3ac4e96"
+  },
+  "c1-46-austrian-swiss-german/exercises/3/translation": {
+    "text": "Nous étions à Vienne en janvier.",
+    "source": "6e9e7286"
+  },
+  "c1-46-austrian-swiss-german/exercises/4/explanation": {
+    "text": "Le premier mois de l’année.",
+    "source": "0f8c1355"
+  },
+  "c1-46-austrian-swiss-german/exercises/4/prompt": {
+    "text": "Écris l’équivalent en Allemagne : [[der Jänner = der ___]]",
+    "source": "9d886412"
+  },
+  "c1-46-austrian-swiss-german/quiz/0/prompt": {
+    "text": "Quel est l’équivalent en Allemagne ?",
+    "source": "375b3283"
+  },
+  "c1-46-austrian-swiss-german/quiz/1/translation": {
+    "text": "Graz, Autriche : nous sommes restés longtemps assis sur le banc. (usage du Sud)",
+    "source": "5be6daf6"
+  },
+  "c1-46-austrian-swiss-german/quiz/2/prompt": {
+    "text": "Comment écrit-on ce mot en Suisse ?",
+    "source": "666320de"
+  },
+  "c1-46-austrian-swiss-german/quiz/3/answer": {
+    "text": "c’est un mot correct en Autriche",
+    "source": "1ade3313"
+  },
+  "c1-46-austrian-swiss-german/quiz/3/distractors/0": {
+    "text": "c’est une faute d’orthographe",
+    "source": "26c88881"
+  },
+  "c1-46-austrian-swiss-german/quiz/3/distractors/1": {
+    "text": "c’est un mot d’enfant",
+    "source": "929cce15"
+  },
+  "c1-46-austrian-swiss-german/quiz/3/prompt": {
+    "text": "Que dire du mot [[der Erdapfel]] ?",
+    "source": "31681f6c"
+  },
+  "c1-46-austrian-swiss-german/quiz/4/prompt": {
+    "text": "Quel est l’équivalent en Allemagne ?",
+    "source": "375b3283"
+  },
+  "c1-46-austrian-swiss-german/sections/0/body": {
+    "text": "Autriche : [[der Jänner, der Erdapfel, der Paradeiser]]. Suisse : [[das Velo, das Trottoir, parkieren]]. Ce ne sont ni des erreurs ni du dialecte :",
+    "source": "6abbef76"
+  },
+  "c1-46-austrian-swiss-german/sections/0/phrases/0/translation": {
+    "text": "En janvier, il neige souvent. (A / D)",
+    "source": "f5e04e92"
+  },
+  "c1-46-austrian-swiss-german/sections/0/phrases/1/translation": {
+    "text": "Le vélo est sur le trottoir. (CH / D)",
+    "source": "a5328074"
+  },
+  "c1-46-austrian-swiss-german/sections/0/title": {
+    "text": "D’autres mots, tous corrects",
+    "source": "a79691ce"
+  },
+  "c1-46-austrian-swiss-german/sections/1/body": {
+    "text": "En Autriche, en Suisse et dans le sud de l’Allemagne : [[ich bin gesessen / gestanden / gelegen]] avec [[sein]] :",
+    "source": "9056be29"
+  },
+  "c1-46-austrian-swiss-german/sections/1/phrases/0/translation": {
+    "text": "Nous sommes restés longtemps assis dans le jardin.",
+    "source": "8f07068e"
+  },
+  "c1-46-austrian-swiss-german/sections/1/title": {
+    "text": "Les verbes",
+    "source": "fe662f0d"
+  },
+  "c1-46-austrian-swiss-german/sections/2/body": {
+    "text": "En Suisse, il n’y a pas de [[ß]], mais toujours [[ss]] :",
+    "source": "9ba25bc1"
+  },
+  "c1-46-austrian-swiss-german/sections/2/phrases/0/translation": {
+    "text": "La rue est grande. (CH / D, A)",
+    "source": "08cf97ee"
+  },
+  "c1-46-austrian-swiss-german/sections/2/title": {
+    "text": "L’écriture",
+    "source": "8157c019"
+  },
+  "c1-46-austrian-swiss-german/sections/3/body": {
+    "text": "[[das E-Mail]] (A, CH) et [[die E-Mail]] (D) · [[das Cola]] (A) et [[die Cola]] (D). À l’examen, on comprend tout et on écrit toujours de la même façon :",
+    "source": "daefa299"
+  },
+  "c1-46-austrian-swiss-german/sections/3/phrases/0/translation": {
+    "text": "As-tu reçu mon e-mail ? (A)",
+    "source": "89de4f5a"
+  },
+  "c1-46-austrian-swiss-german/sections/3/title": {
+    "text": "L’article peut être différent",
+    "source": "b5a0b5e8"
+  },
+  "c1-46-austrian-swiss-german/support/0/explanation": {
+    "text": "[[der Topfen]] est le mot autrichien pour le fromage blanc.",
+    "source": "e986c686"
+  },
+  "c1-46-austrian-swiss-german/support/0/prompt": {
+    "text": "Quel est l’équivalent en Allemagne ?",
+    "source": "375b3283"
+  },
+  "c1-46-austrian-swiss-german/support/1/explanation": {
+    "text": "Un mot suisse venu du français : le trottoir.",
+    "source": "08d4bf59"
+  },
+  "c1-46-austrian-swiss-german/support/1/prompt": {
+    "text": "Quel est l’équivalent en Allemagne ?",
+    "source": "375b3283"
+  },
+  "c1-46-austrian-swiss-german/support/10/answer": {
+    "text": "non, on le dit ainsi en Autriche et en Suisse",
+    "source": "31e59409"
+  },
+  "c1-46-austrian-swiss-german/support/10/distractors/0": {
+    "text": "oui, partout",
+    "source": "fd6a0f6b"
+  },
+  "c1-46-austrian-swiss-german/support/10/distractors/1": {
+    "text": "oui, parce que c’est un mot anglais",
+    "source": "94de954d"
+  },
+  "c1-46-austrian-swiss-german/support/10/explanation": {
+    "text": "L’article peut varier d’un pays à l’autre.",
+    "source": "ffa604f6"
+  },
+  "c1-46-austrian-swiss-german/support/10/prompt": {
+    "text": "[[das E-Mail]] est-il une faute ?",
+    "source": "f1d99f0c"
+  },
+  "c1-46-austrian-swiss-german/support/11/answer": {
+    "text": "on garde la même forme dans tout le texte",
+    "source": "4c21a9d8"
+  },
+  "c1-46-austrian-swiss-german/support/11/distractors/0": {
+    "text": "on mélange les formes",
+    "source": "8ed44899"
+  },
+  "c1-46-austrian-swiss-german/support/11/distractors/1": {
+    "text": "on écrit chaque mot deux fois",
+    "source": "175cf1a8"
+  },
+  "c1-46-austrian-swiss-german/support/11/explanation": {
+    "text": "Un texte suit une seule norme.",
+    "source": "f8dfac84"
+  },
+  "c1-46-austrian-swiss-german/support/11/prompt": {
+    "text": "Que fait-on quand on écrit ?",
+    "source": "5c9b1dc4"
+  },
+  "c1-46-austrian-swiss-german/support/12/answer": {
+    "text": "l’Autriche et la Suisse aussi",
+    "source": "188d008e"
+  },
+  "c1-46-austrian-swiss-german/support/12/distractors/0": {
+    "text": "seulement l’Allemagne",
+    "source": "dc8a1863"
+  },
+  "c1-46-austrian-swiss-german/support/12/distractors/1": {
+    "text": "aucun",
+    "source": "fefcc8d0"
+  },
+  "c1-46-austrian-swiss-german/support/12/explanation": {
+    "text": "Chaque pays a son allemand standard, avec de petites différences.",
+    "source": "a1b3e479"
+  },
+  "c1-46-austrian-swiss-german/support/12/prompt": {
+    "text": "Quel pays a un allemand standard avec ses propres mots ?",
+    "source": "eec49cd2"
+  },
+  "c1-46-austrian-swiss-german/support/13/explanation": {
+    "text": "[[das Schlagobers]] en Autriche, et [[die Schlagsahne]] en Allemagne.",
+    "source": "9fd73fe7"
+  },
+  "c1-46-austrian-swiss-german/support/13/translation": {
+    "text": "Avec le gâteau, il y a de la chantilly.",
+    "source": "f753f59e"
+  },
+  "c1-46-austrian-swiss-german/support/14/explanation": {
+    "text": "On le dit ainsi en Autriche : [[ist gelegen]].",
+    "source": "16f0a8c7"
+  },
+  "c1-46-austrian-swiss-german/support/14/translation": {
+    "text": "Il est resté un an à l’hôpital.",
+    "source": "712412c6"
+  },
+  "c1-46-austrian-swiss-german/support/2/explanation": {
+    "text": "[[das Spital]] en Autriche et en Suisse.",
+    "source": "abd0c055"
+  },
+  "c1-46-austrian-swiss-german/support/2/prompt": {
+    "text": "Écris l’équivalent en Allemagne : [[das Spital = das ___]]",
+    "source": "6dd840eb"
+  },
+  "c1-46-austrian-swiss-german/support/3/explanation": {
+    "text": "[[grillieren]] = [[grillen]] en Suisse.",
+    "source": "abd1b889"
+  },
+  "c1-46-austrian-swiss-german/support/3/prompt": {
+    "text": "Quel mot est suisse ?",
+    "source": "8cef1069"
+  },
+  "c1-46-austrian-swiss-german/support/4/explanation": {
+    "text": "Dans le Sud, [[stehen]] avec [[sein]].",
+    "source": "e80d1ff7"
+  },
+  "c1-46-austrian-swiss-german/support/4/translation": {
+    "text": "Innsbruck, Autriche : il est resté debout sous la pluie pendant des heures. (usage du Sud)",
+    "source": "79fbf5e1"
+  },
+  "c1-46-austrian-swiss-german/support/5/explanation": {
+    "text": "Dans le Nord, [[liegen]] avec [[haben]].",
+    "source": "3a08dc1b"
+  },
+  "c1-46-austrian-swiss-german/support/5/translation": {
+    "text": "Hambourg, nord de l’Allemagne : je suis resté longtemps au lit.",
+    "source": "6db5aa26"
+  },
+  "c1-46-austrian-swiss-german/support/6/explanation": {
+    "text": "[[haben]] dans le Nord et [[sein]] dans le Sud.",
+    "source": "5a3ef93d"
+  },
+  "c1-46-austrian-swiss-german/support/6/prompt": {
+    "text": "Quels verbes sont différents entre le Nord et le Sud ?",
+    "source": "01d93608"
+  },
+  "c1-46-austrian-swiss-german/support/7/explanation": {
+    "text": "Toujours [[ss]] au lieu de [[ß]].",
+    "source": "603a7352"
+  },
+  "c1-46-austrian-swiss-german/support/7/prompt": {
+    "text": "Comment écrit-on ce mot en Suisse ?",
+    "source": "666320de"
+  },
+  "c1-46-austrian-swiss-german/support/8/explanation": {
+    "text": "Il n’y a pas de [[ß]] en Suisse.",
+    "source": "e1025979"
+  },
+  "c1-46-austrian-swiss-german/support/8/prompt": {
+    "text": "Écris avec l’orthographe suisse : [[groß = ___]]",
+    "source": "fe70dd74"
+  },
+  "c1-46-austrian-swiss-german/support/9/answer": {
+    "text": "en Allemagne et en Autriche",
+    "source": "730635ea"
+  },
+  "c1-46-austrian-swiss-german/support/9/distractors/0": {
+    "text": "seulement en Suisse",
+    "source": "827ceacc"
+  },
+  "c1-46-austrian-swiss-german/support/9/distractors/1": {
+    "text": "dans les trois pays",
+    "source": "c424ce70"
+  },
+  "c1-46-austrian-swiss-german/support/9/explanation": {
+    "text": "La Suisse est la seule à écrire [[ss]].",
+    "source": "7f17086f"
+  },
+  "c1-46-austrian-swiss-german/support/9/prompt": {
+    "text": "Où écrit-on [[ß]] ?",
+    "source": "c219f7bc"
+  },
+  "c1-46-austrian-swiss-german/title": {
+    "text": "L’allemand d’Autriche et de Suisse",
+    "source": "53cb914b"
+  },
+  "word/das Morgenessen/exampleTranslation": {
+    "text": "Le petit-déjeuner est compris dans le prix.",
+    "source": "a7528a21"
+  },
+  "word/das Morgenessen/meaning": {
+    "text": "le petit-déjeuner (en Suisse)",
+    "source": "8f4fcd22"
+  },
+  "word/das Schlagobers/exampleTranslation": {
+    "text": "Avec ou sans chantilly ?",
+    "source": "bf7072bf"
+  },
+  "word/das Schlagobers/meaning": {
+    "text": "la crème chantilly (en Autriche)",
+    "source": "864871ce"
+  },
+  "word/das Spital/exampleTranslation": {
+    "text": "L’hôpital est à côté du parc.",
+    "source": "ee3fb1cf"
+  },
+  "word/das Spital/meaning": {
+    "text": "l’hôpital (en Autriche et en Suisse)",
+    "source": "4935d4fa"
+  },
+  "word/das Trottoir/exampleTranslation": {
+    "text": "Le trottoir est très étroit ici.",
+    "source": "17d78eea"
+  },
+  "word/das Trottoir/meaning": {
+    "text": "le trottoir (en Suisse)",
+    "source": "89f5500e"
+  },
+  "word/das Velo/exampleTranslation": {
+    "text": "Elle va au travail à vélo.",
+    "source": "72cb781b"
+  },
+  "word/das Velo/meaning": {
+    "text": "le vélo (en Suisse)",
+    "source": "f65a42fd"
+  },
+  "word/der Erdapfel/exampleTranslation": {
+    "text": "Cette pomme de terre est encore dure.",
+    "source": "52154cbb"
+  },
+  "word/der Erdapfel/meaning": {
+    "text": "la pomme de terre (en Autriche)",
+    "source": "5c2585c0"
+  },
+  "word/der Jänner/exampleTranslation": {
+    "text": "En janvier, il fait très froid au Tyrol.",
+    "source": "94a0793c"
+  },
+  "word/der Jänner/meaning": {
+    "text": "janvier (en Autriche)",
+    "source": "c1a55ff5"
+  },
+  "word/der Kanton/exampleTranslation": {
+    "text": "Le canton de Berne est très grand.",
+    "source": "6666a517"
+  },
+  "word/der Kanton/meaning": {
+    "text": "le canton (suisse)",
+    "source": "9d34c4a2"
+  },
+  "word/der Paradeiser/exampleTranslation": {
+    "text": "Il manque encore une tomate dans la salade.",
+    "source": "42b220cd"
+  },
+  "word/der Paradeiser/meaning": {
+    "text": "la tomate (en Autriche)",
+    "source": "4f881c19"
+  },
+  "word/der Topfen/exampleTranslation": {
+    "text": "Pour le strudel, il nous faut du fromage blanc.",
+    "source": "f21be61c"
+  },
+  "word/der Topfen/meaning": {
+    "text": "le fromage blanc (en Autriche)",
+    "source": "310e32a2"
+  },
+  "word/die Marille/exampleTranslation": {
+    "text": "Il y a un abricot dans chaque boulette.",
+    "source": "cd72e5a2"
+  },
+  "word/die Marille/meaning": {
+    "text": "l’abricot (en Autriche)",
+    "source": "a7b03454"
+  },
+  "word/die Matura/exampleTranslation": {
+    "text": "Après le bac, il veut voyager.",
+    "source": "bb5ef26e"
+  },
+  "word/die Matura/meaning": {
+    "text": "le baccalauréat (en Autriche et en Suisse)",
+    "source": "12e62fca"
+  },
+  "word/grillieren/exampleTranslation": {
+    "text": "En été, nous faisons des barbecues au bord du lac.",
+    "source": "0c164f88"
+  },
+  "word/grillieren/meaning": {
+    "text": "griller, faire un barbecue (en Suisse)",
+    "source": "b84eb22e"
+  },
+  "word/heuer/exampleTranslation": {
+    "text": "Cette année, nous n’allons pas à la mer.",
+    "source": "1fa8034b"
+  },
+  "word/heuer/meaning": {
+    "text": "cette année (en Autriche et dans le Sud)",
+    "source": "9f27502e"
+  },
+  "word/parkieren/exampleTranslation": {
+    "text": "Où est-ce que je peux me garer ici ?",
+    "source": "29191e51"
+  },
+  "word/parkieren/meaning": {
+    "text": "se garer (en Suisse)",
+    "source": "8b82c511"
+  }
+}

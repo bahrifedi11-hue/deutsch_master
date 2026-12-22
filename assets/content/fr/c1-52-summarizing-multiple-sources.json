@@ -1,0 +1,426 @@
+{
+  "c1-52-summarizing-multiple-sources/examples/0/translation": {
+    "text": "Contrairement au texte A, le texte B ne donne pas de chiffres.",
+    "source": "b9e761ae"
+  },
+  "c1-52-summarizing-multiple-sources/examples/1/translation": {
+    "text": "Les deux sources mettent en garde contre le manque de sommeil.",
+    "source": "3d95a767"
+  },
+  "c1-52-summarizing-multiple-sources/examples/2/translation": {
+    "text": "Sur un point, les avis divergent.",
+    "source": "68e5ca9b"
+  },
+  "c1-52-summarizing-multiple-sources/examples/3/translation": {
+    "text": "L’autrice est d’avis que la prévention coûte moins cher.",
+    "source": "39ec320e"
+  },
+  "c1-52-summarizing-multiple-sources/examples/4/translation": {
+    "text": "Dans l’ensemble, le tableau est contrasté.",
+    "source": "ecaad70d"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/0/explanation": {
+    "text": "[[während]] oppose deux sources.",
+    "source": "62270cfc"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/0/translation": {
+    "text": "Alors que le texte A est pour, le texte B est contre.",
+    "source": "09f28821"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/1/explanation": {
+    "text": "Le même sens, [[übereinstimmen in]] : [[darin …, dass]].",
+    "source": "d1b241ac"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/1/translation": {
+    "text": "Les deux textes s’accordent à dire que le sport aide.",
+    "source": "fc227d13"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/answer": {
+    "text": "par thèmes",
+    "source": "9f60fbb1"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/distractors/0": {
+    "text": "tout le texte A, puis tout le texte B",
+    "source": "c51e7e83"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/distractors/1": {
+    "text": "selon la longueur des phrases",
+    "source": "ba9e2df3"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/explanation": {
+    "text": "C’est ainsi que le texte devient un tout.",
+    "source": "797bfc65"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/prompt": {
+    "text": "Comment organiser le résumé ?",
+    "source": "37f258a1"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/3/explanation": {
+    "text": "[[offen bleibt]] pour ce qu’on ne sait pas encore.",
+    "source": "cbcf08bc"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/3/translation": {
+    "text": "On ne sait pas encore qui paiera les coûts.",
+    "source": "02894788"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/4/explanation": {
+    "text": "[[anders als]] = contrairement à.",
+    "source": "73a00fea"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Anders ___ Text A lobt Text B die Reform.]]",
+    "source": "2f6e0aed"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/0/translation": {
+    "text": "Elle est d’avis que les enfants devraient dormir davantage.",
+    "source": "3ce06433"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/1/prompt": {
+    "text": "Quelle phrase cite un point d’accord ?",
+    "source": "dc2c37f2"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/2/prompt": {
+    "text": "Quelle phrase ne convient pas à un résumé neutre ?",
+    "source": "fd4c7b7b"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/3/translation": {
+    "text": "Contrairement à la première étude, la seconde n’a constaté aucun effet.",
+    "source": "d504332d"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/4/translation": {
+    "text": "Le second texte ne dit rien sur ce point.",
+    "source": "62d32a47"
+  },
+  "c1-52-summarizing-multiple-sources/sections/0/body": {
+    "text": "[[während]], [[beide Texte stimmen darin überein, dass]] et [[anders als]] :",
+    "source": "da0183d4"
+  },
+  "c1-52-summarizing-multiple-sources/sections/0/phrases/0/translation": {
+    "text": "Alors que le texte A souligne les avantages, le texte B est d’avis que les risques sont plus grands.",
+    "source": "b9320418"
+  },
+  "c1-52-summarizing-multiple-sources/sections/0/title": {
+    "text": "Comparer",
+    "source": "7b9e0bf8"
+  },
+  "c1-52-summarizing-multiple-sources/sections/1/body": {
+    "text": "Sur quoi sont-ils d’accord ? Sur quoi diffèrent-ils ? Qu’est-ce qu’on ne sait pas encore ?",
+    "source": "0a1c9c41"
+  },
+  "c1-52-summarizing-multiple-sources/sections/1/phrases/0/translation": {
+    "text": "Les deux auteurs s’accordent à dire que l’exercice est bon pour la santé.",
+    "source": "2c413e8b"
+  },
+  "c1-52-summarizing-multiple-sources/sections/1/phrases/1/translation": {
+    "text": "On ne sait toujours pas combien d’exercice il faut.",
+    "source": "58df0b56"
+  },
+  "c1-52-summarizing-multiple-sources/sections/1/title": {
+    "text": "Trois questions",
+    "source": "161051ae"
+  },
+  "c1-52-summarizing-multiple-sources/sections/2/body": {
+    "text": "On organise par thèmes, et non « le texte A, puis le texte B ». Un seul style et nos propres mots :",
+    "source": "482f2fd7"
+  },
+  "c1-52-summarizing-multiple-sources/sections/2/phrases/0/translation": {
+    "text": "Seul le texte B parle des coûts.",
+    "source": "7c5ef279"
+  },
+  "c1-52-summarizing-multiple-sources/sections/2/title": {
+    "text": "Un seul texte",
+    "source": "62909b3b"
+  },
+  "c1-52-summarizing-multiple-sources/sections/3/body": {
+    "text": "Le résumé présente les avis des autres. Le nôtre vient après, si on nous le demande :",
+    "source": "79128b69"
+  },
+  "c1-52-summarizing-multiple-sources/sections/3/phrases/0/translation": {
+    "text": "L’auteur doute que les chiffres soient justes.",
+    "source": "a49c121d"
+  },
+  "c1-52-summarizing-multiple-sources/sections/3/title": {
+    "text": "Sans avis",
+    "source": "bea6ff92"
+  },
+  "c1-52-summarizing-multiple-sources/support/0/explanation": {
+    "text": "Le même sens : [[eine Auffassung vertreten]] + Akkusativ.",
+    "source": "45046c7e"
+  },
+  "c1-52-summarizing-multiple-sources/support/0/translation": {
+    "text": "L’auteur est d’avis que les vaccins sont importants.",
+    "source": "c935cb9a"
+  },
+  "c1-52-summarizing-multiple-sources/support/1/explanation": {
+    "text": "Le même sens : [[nach Auffassung]] + Genitiv.",
+    "source": "ad694f51"
+  },
+  "c1-52-summarizing-multiple-sources/support/1/prompt": {
+    "text": "Quelle phrase présente l’avis de l’auteur ?",
+    "source": "56da67a0"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/answer": {
+    "text": "ce qui reste ouvert",
+    "source": "034f24cf"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/distractors/0": {
+    "text": "une blague",
+    "source": "bfd3b947"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/distractors/1": {
+    "text": "la biographie de l’auteur",
+    "source": "d90a2d46"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/explanation": {
+    "text": "Le même sens : [[offen bleibt, …]]",
+    "source": "8faf0caf"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/prompt": {
+    "text": "Que mentionne-t-on à la fin du résumé ?",
+    "source": "cf2c9242"
+  },
+  "c1-52-summarizing-multiple-sources/support/11/explanation": {
+    "text": "Le thème en premier : [[zu den Risiken]].",
+    "source": "b599e247"
+  },
+  "c1-52-summarizing-multiple-sources/support/11/translation": {
+    "text": "Seul le texte B parle des risques.",
+    "source": "68160bb1"
+  },
+  "c1-52-summarizing-multiple-sources/support/12/explanation": {
+    "text": "On présente l’avis sans le juger.",
+    "source": "07e2e361"
+  },
+  "c1-52-summarizing-multiple-sources/support/12/prompt": {
+    "text": "Quelle phrase est neutre ?",
+    "source": "6cf94635"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/answer": {
+    "text": "après le résumé, et si on nous le demande",
+    "source": "8b6c6a53"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/distractors/0": {
+    "text": "dans chaque phrase",
+    "source": "10866277"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/distractors/1": {
+    "text": "toujours entre les deux textes",
+    "source": "f1fddf1e"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/explanation": {
+    "text": "On sépare la présentation et l’avis.",
+    "source": "88768ed6"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/prompt": {
+    "text": "Quand donne-t-on son propre avis ?",
+    "source": "b1cc7d6e"
+  },
+  "c1-52-summarizing-multiple-sources/support/14/explanation": {
+    "text": "Les deux autres contiennent un jugement négatif.",
+    "source": "d44d7a4c"
+  },
+  "c1-52-summarizing-multiple-sources/support/14/prompt": {
+    "text": "Quel verbe est neutre pour présenter un avis ?",
+    "source": "b05ec8ca"
+  },
+  "c1-52-summarizing-multiple-sources/support/2/explanation": {
+    "text": "Le même sens : [[eine Auffassung vertreten, er vertritt]].",
+    "source": "c3703bd9"
+  },
+  "c1-52-summarizing-multiple-sources/support/2/prompt": {
+    "text": "Complète avec un verbe : [[Sie ___ die Auffassung, dass Lachen gesund ist.]]",
+    "source": "74febc0c"
+  },
+  "c1-52-summarizing-multiple-sources/support/3/explanation": {
+    "text": "[[übereinstimmen]] est à particule : [[überein]] à la fin.",
+    "source": "a0bf5657"
+  },
+  "c1-52-summarizing-multiple-sources/support/3/translation": {
+    "text": "Les textes sont d’accord sur ce point.",
+    "source": "f33584ea"
+  },
+  "c1-52-summarizing-multiple-sources/support/4/explanation": {
+    "text": "Un accord d’opinion.",
+    "source": "2a096504"
+  },
+  "c1-52-summarizing-multiple-sources/support/4/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-52-summarizing-multiple-sources/support/5/explanation": {
+    "text": "[[beide]] pour le point commun.",
+    "source": "d45fa664"
+  },
+  "c1-52-summarizing-multiple-sources/support/5/translation": {
+    "text": "Les deux textes citent le même problème.",
+    "source": "dd39e9ec"
+  },
+  "c1-52-summarizing-multiple-sources/support/6/explanation": {
+    "text": "[[hingegen]] pour le contraste.",
+    "source": "75e88a53"
+  },
+  "c1-52-summarizing-multiple-sources/support/6/translation": {
+    "text": "Le texte A loue le projet, le texte B, en revanche, le critique.",
+    "source": "e18f74d4"
+  },
+  "c1-52-summarizing-multiple-sources/support/7/explanation": {
+    "text": "[[auseinandergehen]] = diverger.",
+    "source": "91020d60"
+  },
+  "c1-52-summarizing-multiple-sources/support/7/translation": {
+    "text": "Sur cette question, les avis divergent.",
+    "source": "1722b6da"
+  },
+  "c1-52-summarizing-multiple-sources/support/8/explanation": {
+    "text": "Les deux autres expriment une ressemblance.",
+    "source": "cb6c9233"
+  },
+  "c1-52-summarizing-multiple-sources/support/8/prompt": {
+    "text": "Quel mot de liaison exprime une différence entre deux sources ?",
+    "source": "be56b598"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/answer": {
+    "text": "deux résumés côte à côte, sans comparaison",
+    "source": "8c6e4c27"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/distractors/0": {
+    "text": "le texte est trop court",
+    "source": "3d098b11"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/distractors/1": {
+    "text": "il n’y a pas de défaut",
+    "source": "8244472c"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/explanation": {
+    "text": "On demande un seul texte, organisé par thèmes.",
+    "source": "50f6eb1a"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/prompt": {
+    "text": "Quel est le défaut de « d’abord le texte A, puis le texte B » ?",
+    "source": "f988106d"
+  },
+  "c1-52-summarizing-multiple-sources/title": {
+    "text": "Résumer plusieurs sources",
+    "source": "9be57c37"
+  },
+  "word/ansteckend/exampleTranslation": {
+    "text": "Un rhume est contagieux.",
+    "source": "a12bb20a"
+  },
+  "word/ansteckend/meaning": {
+    "text": "contagieux",
+    "source": "e3d188f3"
+  },
+  "word/das Gesundheitswesen/exampleTranslation": {
+    "text": "Le système de santé manque de personnel.",
+    "source": "ee6b8bbc"
+  },
+  "word/das Gesundheitswesen/meaning": {
+    "text": "le système de santé",
+    "source": "e0744622"
+  },
+  "word/der Erreger/exampleTranslation": {
+    "text": "L’agent pathogène se transmet par l’eau.",
+    "source": "6b7f0831"
+  },
+  "word/der Erreger/meaning": {
+    "text": "l’agent pathogène",
+    "source": "6205ad34"
+  },
+  "word/die Ansteckung/exampleTranslation": {
+    "text": "Se laver les mains protège de la contagion.",
+    "source": "89d72898"
+  },
+  "word/die Ansteckung/meaning": {
+    "text": "la contagion, l’infection",
+    "source": "8aff4ab0"
+  },
+  "word/die Auffassung/exampleTranslation": {
+    "text": "Je ne partage pas cet avis.",
+    "source": "feedfdd0"
+  },
+  "word/die Auffassung/meaning": {
+    "text": "l’avis, la conception",
+    "source": "12debcf1"
+  },
+  "word/die Diskrepanz/exampleTranslation": {
+    "text": "Il y a un écart entre le projet et la réalité.",
+    "source": "f306b8d1"
+  },
+  "word/die Diskrepanz/meaning": {
+    "text": "la divergence, l’écart",
+    "source": "0a952896"
+  },
+  "word/die Epidemie/exampleTranslation": {
+    "text": "L’épidémie est restée limitée à une région.",
+    "source": "8dad7c1f"
+  },
+  "word/die Epidemie/meaning": {
+    "text": "l’épidémie",
+    "source": "7c51e72c"
+  },
+  "word/die Immunität/exampleTranslation": {
+    "text": "Après la maladie, on est en général immunisé.",
+    "source": "7cecc9a3"
+  },
+  "word/die Immunität/meaning": {
+    "text": "l’immunité",
+    "source": "85013695"
+  },
+  "word/die Impfpflicht/exampleTranslation": {
+    "text": "On a longtemps débattu de la vaccination obligatoire.",
+    "source": "ac3e669b"
+  },
+  "word/die Impfpflicht/meaning": {
+    "text": "la vaccination obligatoire",
+    "source": "b97f0246"
+  },
+  "word/die Pandemie/exampleTranslation": {
+    "text": "Pendant la pandémie, beaucoup travaillaient chez eux.",
+    "source": "0091fc6a"
+  },
+  "word/die Pandemie/meaning": {
+    "text": "la pandémie",
+    "source": "fd99f0aa"
+  },
+  "word/die Quarantäne/exampleTranslation": {
+    "text": "Les voyageurs ont dû être mis en quarantaine.",
+    "source": "beaedf7c"
+  },
+  "word/die Quarantäne/meaning": {
+    "text": "la quarantaine (isolement)",
+    "source": "fd97e49e"
+  },
+  "word/die Volkskrankheit/exampleTranslation": {
+    "text": "Le mal de dos est une maladie très répandue.",
+    "source": "db46cedd"
+  },
+  "word/die Volkskrankheit/meaning": {
+    "text": "la maladie très répandue",
+    "source": "79d499db"
+  },
+  "word/die Übereinstimmung/exampleTranslation": {
+    "text": "Il y a accord sur beaucoup de points.",
+    "source": "c123feef"
+  },
+  "word/die Übereinstimmung/meaning": {
+    "text": "la concordance, l’accord",
+    "source": "92972bb0"
+  },
+  "word/immun/exampleTranslation": {
+    "text": "Je suis immunisé contre la rougeole.",
+    "source": "75a60a7d"
+  },
+  "word/immun/meaning": {
+    "text": "immunisé",
+    "source": "f53391b4"
+  },
+  "word/übereinstimmen/exampleTranslation": {
+    "text": "Ses indications doivent concorder avec les dossiers.",
+    "source": "9eaac79c"
+  },
+  "word/übereinstimmen/meaning": {
+    "text": "concorder, être d’accord (avec)",
+    "source": "96841461"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "c1-24-collocations/examples/0/translation": {
+    "text": "Une confiance aveugle peut être dangereuse.",
+    "source": "bfc838f0"
+  },
+  "c1-24-collocations/examples/1/translation": {
+    "text": "Je ne doute pas de sa loyauté.",
+    "source": "9bc06f29"
+  },
+  "c1-24-collocations/examples/2/translation": {
+    "text": "Il a abusé de sa confiance.",
+    "source": "a096ecaf"
+  },
+  "c1-24-collocations/examples/3/translation": {
+    "text": "Celui qui ne tient pas ses promesses perd ses amis.",
+    "source": "4cc61dbb"
+  },
+  "c1-24-collocations/examples/4/translation": {
+    "text": "Elle est tombée dans un profond sommeil.",
+    "source": "4c0308eb"
+  },
+  "c1-24-collocations/exercises/0/explanation": {
+    "text": "[[Verdacht schöpfen]] = commencer à avoir des soupçons.",
+    "source": "ae078c7b"
+  },
+  "c1-24-collocations/exercises/0/translation": {
+    "text": "Le douanier a eu des soupçons et a ouvert la valise.",
+    "source": "7f030273"
+  },
+  "c1-24-collocations/exercises/1/explanation": {
+    "text": "[[ein Versprechen einlösen]] = tenir une promesse.",
+    "source": "ddbe622f"
+  },
+  "c1-24-collocations/exercises/1/translation": {
+    "text": "As-tu tenu ta promesse ?",
+    "source": "c11e90d8"
+  },
+  "c1-24-collocations/exercises/2/explanation": {
+    "text": "[[scharfe Kritik]] est une paire fixe.",
+    "source": "75fbe288"
+  },
+  "c1-24-collocations/exercises/2/prompt": {
+    "text": "Quel adjectif va avec [[Kritik]] au sens de « vives critiques » ?",
+    "source": "5b882335"
+  },
+  "c1-24-collocations/exercises/3/explanation": {
+    "text": "Le même sens : [[Zweifel hegen an]] + Dativ.",
+    "source": "2897c1be"
+  },
+  "c1-24-collocations/exercises/3/translation": {
+    "text": "Beaucoup de gens ont des doutes sur ce projet.",
+    "source": "ee7ea46a"
+  },
+  "c1-24-collocations/exercises/4/explanation": {
+    "text": "Un nom neutre sans article : [[blindes Vertrauen]].",
+    "source": "bbf414ae"
+  },
+  "c1-24-collocations/exercises/4/prompt": {
+    "text": "Complète avec un adjectif (aveugle) : [[Zwischen ihnen herrscht ___ Vertrauen.]]",
+    "source": "1f92fa4f"
+  },
+  "c1-24-collocations/quiz/0/translation": {
+    "text": "Il a une forte fièvre.",
+    "source": "c78c7641"
+  },
+  "c1-24-collocations/quiz/1/translation": {
+    "text": "Elle n’a pas tenu sa promesse, c’est pourquoi il est déçu.",
+    "source": "03082f0b"
+  },
+  "c1-24-collocations/quiz/2/prompt": {
+    "text": "Quelle paire est correcte ?",
+    "source": "5fc8d065"
+  },
+  "c1-24-collocations/quiz/3/translation": {
+    "text": "Certains ont des doutes sur son honnêteté.",
+    "source": "7a9c5155"
+  },
+  "c1-24-collocations/quiz/4/prompt": {
+    "text": "Quelle fiche aide le plus à retenir [[Versprechen]] ?",
+    "source": "6b67d4b7"
+  },
+  "c1-24-collocations/sections/0/body": {
+    "text": "L’allemand choisit un adjectif précis pour chaque nom. On ne traduit pas mot à mot :",
+    "source": "b25e78b9"
+  },
+  "c1-24-collocations/sections/0/phrases/0/translation": {
+    "text": "Le journal a émis de vives critiques.",
+    "source": "3ad9028a"
+  },
+  "c1-24-collocations/sections/0/phrases/1/translation": {
+    "text": "C’est un célibataire endurci.",
+    "source": "61b5a8d1"
+  },
+  "c1-24-collocations/sections/0/title": {
+    "text": "Un adjectif avec un nom",
+    "source": "faf2549e"
+  },
+  "c1-24-collocations/sections/1/body": {
+    "text": "On apprend le nom avec son verbe : [[Verdacht schöpfen]] · [[Zweifel hegen]] · [[ein Versprechen einlösen]] / [[brechen]] :",
+    "source": "86d4ad56"
+  },
+  "c1-24-collocations/sections/1/phrases/0/translation": {
+    "text": "Les voisins ont eu des soupçons.",
+    "source": "fae128be"
+  },
+  "c1-24-collocations/sections/1/phrases/1/translation": {
+    "text": "Elle a tenu sa promesse.",
+    "source": "550d50dc"
+  },
+  "c1-24-collocations/sections/1/title": {
+    "text": "Un nom avec un verbe",
+    "source": "b838d06c"
+  },
+  "c1-24-collocations/sections/2/body": {
+    "text": "Des adjectifs qui renforcent le nom ou l’adjectif : [[starker Regen]] · [[tiefer Schlaf]] · [[hohes Fieber]] · [[bittere Kälte]] · [[strikt ablehnen]] :",
+    "source": "3c53686f"
+  },
+  "c1-24-collocations/sections/2/phrases/0/translation": {
+    "text": "Par ce froid glacial, on reste à la maison.",
+    "source": "ff1bbad5"
+  },
+  "c1-24-collocations/sections/2/title": {
+    "text": "L’intensité",
+    "source": "d24423fb"
+  },
+  "c1-24-collocations/sections/3/body": {
+    "text": "On note le mot avec ses partenaires dans une phrase, et on le révise comme un tout :",
+    "source": "eeb5f52c"
+  },
+  "c1-24-collocations/sections/3/phrases/0/translation": {
+    "text": "La confiance : gagner, abuser de, aveugle",
+    "source": "f73ce7a3"
+  },
+  "c1-24-collocations/sections/3/title": {
+    "text": "Comment les apprendre ?",
+    "source": "1d590f5f"
+  },
+  "c1-24-collocations/support/0/explanation": {
+    "text": "L’adjectif fixe : [[eingefleischt]].",
+    "source": "8c175e42"
+  },
+  "c1-24-collocations/support/0/translation": {
+    "text": "un fan inconditionnel",
+    "source": "094e98d0"
+  },
+  "c1-24-collocations/support/1/explanation": {
+    "text": "[[blindes Vertrauen]] est une paire fixe : une confiance aveugle.",
+    "source": "e868a48c"
+  },
+  "c1-24-collocations/support/1/prompt": {
+    "text": "Quelle paire est correcte ?",
+    "source": "5fc8d065"
+  },
+  "c1-24-collocations/support/10/explanation": {
+    "text": "[[strikt ablehnen]] = refuser catégoriquement.",
+    "source": "2908c131"
+  },
+  "c1-24-collocations/support/10/translation": {
+    "text": "Le conseil a catégoriquement refusé le projet.",
+    "source": "de8c79d5"
+  },
+  "c1-24-collocations/support/11/answer": {
+    "text": "avec les mots qui l’accompagnent",
+    "source": "59291f6f"
+  },
+  "c1-24-collocations/support/11/distractors/0": {
+    "text": "seul, sans contexte",
+    "source": "82ec1d7b"
+  },
+  "c1-24-collocations/support/11/distractors/1": {
+    "text": "seulement avec sa traduction",
+    "source": "a4a2c410"
+  },
+  "c1-24-collocations/support/11/explanation": {
+    "text": "Les mots vivent en groupes.",
+    "source": "6ea2f1ff"
+  },
+  "c1-24-collocations/support/11/prompt": {
+    "text": "Quelle est la meilleure façon de noter un nouveau mot ?",
+    "source": "cee62bca"
+  },
+  "c1-24-collocations/support/12/explanation": {
+    "text": "On y trouve le verbe et l’adjectif qui l’accompagnent.",
+    "source": "fedb6919"
+  },
+  "c1-24-collocations/support/12/prompt": {
+    "text": "Quelle fiche aide le plus à retenir [[Kritik]] ?",
+    "source": "f57d3d16"
+  },
+  "c1-24-collocations/support/13/explanation": {
+    "text": "La traduction mot à mot peut nous tromper : on apprend la paire telle quelle.",
+    "source": "350a0dc8"
+  },
+  "c1-24-collocations/support/13/translation": {
+    "text": "On ne dit pas « ein Foto tun », mais « ein Foto machen ».",
+    "source": "9102da2c"
+  },
+  "c1-24-collocations/support/14/explanation": {
+    "text": "En allemand, on dit [[ein Foto machen]], pas [[nehmen]].",
+    "source": "29760736"
+  },
+  "c1-24-collocations/support/14/prompt": {
+    "text": "Quelle phrase semble traduite mot à mot, à tort ?",
+    "source": "35407bb5"
+  },
+  "c1-24-collocations/support/2/explanation": {
+    "text": "[[scharfe Kritik]] est une paire fixe.",
+    "source": "75fbe288"
+  },
+  "c1-24-collocations/support/2/prompt": {
+    "text": "Complète avec un adjectif qui veut dire « vif, acerbe » : [[Er übte ___ Kritik am Projekt.]]",
+    "source": "25ffe46c"
+  },
+  "c1-24-collocations/support/3/explanation": {
+    "text": "[[Verdacht schöpfen]] est une paire fixe.",
+    "source": "7bbdc04b"
+  },
+  "c1-24-collocations/support/3/translation": {
+    "text": "La police a eu des soupçons en voyant la lumière.",
+    "source": "ec81ad86"
+  },
+  "c1-24-collocations/support/4/explanation": {
+    "text": "[[ein Versprechen halten]] = tenir sa promesse.",
+    "source": "7620379a"
+  },
+  "c1-24-collocations/support/4/translation": {
+    "text": "Tiens ta promesse, s’il te plaît ! Nous comptons sur toi.",
+    "source": "964e4ade"
+  },
+  "c1-24-collocations/support/5/explanation": {
+    "text": "[[brechen]] = ne pas tenir sa promesse.",
+    "source": "872bed4c"
+  },
+  "c1-24-collocations/support/5/prompt": {
+    "text": "Quel est le contraire de [[ein Versprechen halten]] ?",
+    "source": "9a014054"
+  },
+  "c1-24-collocations/support/6/answer": {
+    "text": "j’en suis sûr",
+    "source": "2939ffca"
+  },
+  "c1-24-collocations/support/6/distractors/0": {
+    "text": "j’en doute",
+    "source": "1dbfe6fc"
+  },
+  "c1-24-collocations/support/6/distractors/1": {
+    "text": "ça m’est égal",
+    "source": "ee903eb1"
+  },
+  "c1-24-collocations/support/6/explanation": {
+    "text": "[[keinen Zweifel hegen]] = je n’en doute pas.",
+    "source": "8a0e3bdc"
+  },
+  "c1-24-collocations/support/6/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-24-collocations/support/7/explanation": {
+    "text": "[[starker Regen]], et non [[großer Regen]].",
+    "source": "740e5fac"
+  },
+  "c1-24-collocations/support/7/translation": {
+    "text": "Il est tombé une forte pluie.",
+    "source": "bd674575"
+  },
+  "c1-24-collocations/support/8/explanation": {
+    "text": "[[tiefer Schlaf]] est une paire fixe.",
+    "source": "ba8a3d92"
+  },
+  "c1-24-collocations/support/8/translation": {
+    "text": "Après le travail, il est tombé dans un profond sommeil.",
+    "source": "3b76992f"
+  },
+  "c1-24-collocations/support/9/explanation": {
+    "text": "[[bittere Kälte]] = un froid glacial.",
+    "source": "4acff540"
+  },
+  "c1-24-collocations/support/9/prompt": {
+    "text": "Quelle paire est correcte pour un grand froid ?",
+    "source": "32365658"
+  },
+  "c1-24-collocations/title": {
+    "text": "Des mots qui vont ensemble",
+    "source": "d8c23ed4"
+  },
+  "word/Verdacht schöpfen/exampleTranslation": {
+    "text": "À ce prix-là, il faudrait se méfier.",
+    "source": "7de6ee14"
+  },
+  "word/Verdacht schöpfen/meaning": {
+    "text": "commencer à avoir des soupçons",
+    "source": "111af25f"
+  },
+  "word/Zweifel hegen/exampleTranslation": {
+    "text": "Les chercheurs aussi doivent parfois avoir des doutes.",
+    "source": "0fa873f3"
+  },
+  "word/Zweifel hegen/meaning": {
+    "text": "avoir des doutes",
+    "source": "e48489e6"
+  },
+  "word/blindes Vertrauen/exampleTranslation": {
+    "text": "Une confiance aveugle est rarement raisonnable.",
+    "source": "34a549f1"
+  },
+  "word/blindes Vertrauen/meaning": {
+    "text": "la confiance aveugle",
+    "source": "ca027a40"
+  },
+  "word/das Misstrauen/exampleTranslation": {
+    "text": "La méfiance règne entre les frères.",
+    "source": "b1434699"
+  },
+  "word/das Misstrauen/meaning": {
+    "text": "la méfiance",
+    "source": "ab2330ff"
+  },
+  "word/der Verrat/exampleTranslation": {
+    "text": "Pour lui, c’était une trahison.",
+    "source": "9e84fd3e"
+  },
+  "word/der Verrat/meaning": {
+    "text": "la trahison",
+    "source": "fca61f55"
+  },
+  "word/der Verräter/exampleTranslation": {
+    "text": "Tout le monde le prenait pour un traître.",
+    "source": "849d6c7b"
+  },
+  "word/der Verräter/meaning": {
+    "text": "le traître",
+    "source": "addc77b7"
+  },
+  "word/der Vertrauensbruch/exampleTranslation": {
+    "text": "Lire mes lettres était un abus de confiance.",
+    "source": "26b72506"
+  },
+  "word/der Vertrauensbruch/meaning": {
+    "text": "l’abus de confiance",
+    "source": "8cfca7f2"
+  },
+  "word/die Loyalität/exampleTranslation": {
+    "text": "Le chef a remercié tout le monde pour sa loyauté.",
+    "source": "85c40792"
+  },
+  "word/die Loyalität/meaning": {
+    "text": "la loyauté",
+    "source": "5b6b9447"
+  },
+  "word/die Verlässlichkeit/exampleTranslation": {
+    "text": "Tout le monde apprécie sa fiabilité.",
+    "source": "d9d105b8"
+  },
+  "word/die Verlässlichkeit/meaning": {
+    "text": "la fiabilité",
+    "source": "33f9babd"
+  },
+  "word/ein Versprechen einlösen/exampleTranslation": {
+    "text": "Tenir une promesse est une question d’honneur.",
+    "source": "375082dc"
+  },
+  "word/ein Versprechen einlösen/meaning": {
+    "text": "tenir une promesse",
+    "source": "5859be62"
+  },
+  "word/eingefleischt/exampleTranslation": {
+    "text": "C’est une buveuse de café inconditionnelle.",
+    "source": "8e1cab2d"
+  },
+  "word/eingefleischt/meaning": {
+    "text": "endurci, inconditionnel",
+    "source": "f705dca7"
+  },
+  "word/hintergehen/exampleTranslation": {
+    "text": "Il ne tromperait jamais sa partenaire.",
+    "source": "e71474e1"
+  },
+  "word/hintergehen/meaning": {
+    "text": "tromper (quelqu’un qui nous fait confiance)",
+    "source": "646e8c7b"
+  },
+  "word/loyal/exampleTranslation": {
+    "text": "Elle est restée fidèle à son parti.",
+    "source": "e711dc41"
+  },
+  "word/loyal/meaning": {
+    "text": "loyal, fidèle",
+    "source": "125d9dd0"
+  },
+  "word/scharfe Kritik/exampleTranslation": {
+    "text": "Le film a reçu de vives critiques.",
+    "source": "35943dc7"
+  },
+  "word/scharfe Kritik/meaning": {
+    "text": "la critique acerbe, les vives critiques",
+    "source": "2842a193"
+  },
+  "word/verraten/exampleTranslation": {
+    "text": "Tu ne dois révéler le secret à personne.",
+    "source": "214bbf96"
+  },
+  "word/verraten/meaning": {
+    "text": "révéler (un secret), trahir",
+    "source": "2e42ccba"
+  }
+}

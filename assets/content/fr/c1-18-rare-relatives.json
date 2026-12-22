@@ -1,0 +1,426 @@
+{
+  "c1-18-rare-relatives/examples/0/translation": {
+    "text": "Ceux qui ont déjà mangé peuvent partir.",
+    "source": "2252a454"
+  },
+  "c1-18-rare-relatives/examples/1/translation": {
+    "text": "C’est toujours la même erreur.",
+    "source": "4cb54614"
+  },
+  "c1-18-rare-relatives/examples/2/translation": {
+    "text": "Elle a interrogé celui qui était assis à côté d’elle.",
+    "source": "2ed863ef"
+  },
+  "c1-18-rare-relatives/examples/3/translation": {
+    "text": "Personne ne connaît le sort de ceux qui sont restés.",
+    "source": "9b2f3829"
+  },
+  "c1-18-rare-relatives/examples/4/translation": {
+    "text": "Il y a du café, du thé et d’autres choses de ce genre au premier étage.",
+    "source": "11ed0df1"
+  },
+  "c1-18-rare-relatives/exercises/0/explanation": {
+    "text": "Un sujet masculin singulier : [[derjenige]].",
+    "source": "5ef781cc"
+  },
+  "c1-18-rare-relatives/exercises/0/translation": {
+    "text": "Celui qui trouvera la bague recevra 50 euros.",
+    "source": "6987134e"
+  },
+  "c1-18-rare-relatives/exercises/1/explanation": {
+    "text": "[[helfen]] avec le Dativ pluriel : [[denjenigen]].",
+    "source": "fc2205d4"
+  },
+  "c1-18-rare-relatives/exercises/1/translation": {
+    "text": "J’aide ceux qui ont besoin d’aide.",
+    "source": "7a96e607"
+  },
+  "c1-18-rare-relatives/exercises/2/answer": {
+    "text": "quand on parle exactement de la même chose",
+    "source": "10dca9e0"
+  },
+  "c1-18-rare-relatives/exercises/2/distractors/0": {
+    "text": "quand on parle d’une chose semblable",
+    "source": "03911d6c"
+  },
+  "c1-18-rare-relatives/exercises/2/distractors/1": {
+    "text": "quand on parle d’une chose différente",
+    "source": "3e9b4e0f"
+  },
+  "c1-18-rare-relatives/exercises/2/explanation": {
+    "text": "Une seule et même chose : [[derselbe]].",
+    "source": "67e428e9"
+  },
+  "c1-18-rare-relatives/exercises/2/prompt": {
+    "text": "Quand dit-on [[derselbe]] ?",
+    "source": "5a2b4ff2"
+  },
+  "c1-18-rare-relatives/exercises/3/explanation": {
+    "text": "La relative entre deux virgules après [[diejenigen]].",
+    "source": "cb88152e"
+  },
+  "c1-18-rare-relatives/exercises/3/translation": {
+    "text": "Ceux qui attendent reçoivent un café.",
+    "source": "cb95d939"
+  },
+  "c1-18-rare-relatives/exercises/4/explanation": {
+    "text": "[[derer, die …]] annonce ce qui vient après.",
+    "source": "e22016f8"
+  },
+  "c1-18-rare-relatives/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Die Meinung ___, die nicht hier sind, fehlt.]] (Genitiv pluriel)",
+    "source": "c5b62361"
+  },
+  "c1-18-rare-relatives/quiz/0/translation": {
+    "text": "Il faudrait remercier celui qui a appelé.",
+    "source": "07bf9965"
+  },
+  "c1-18-rare-relatives/quiz/1/prompt": {
+    "text": "Quelle phrase veut dire « une seule et même maison » ?",
+    "source": "4ca8f796"
+  },
+  "c1-18-rare-relatives/quiz/2/translation": {
+    "text": "Elle a rendu visite à sa tante et au mari de celle-ci.",
+    "source": "a7e32feb"
+  },
+  "c1-18-rare-relatives/quiz/3/translation": {
+    "text": "Il n’a jamais menti ni rien fait de tel.",
+    "source": "24590265"
+  },
+  "c1-18-rare-relatives/quiz/4/translation": {
+    "text": "Celui qui le sait recevra un prix.",
+    "source": "5562d77c"
+  },
+  "c1-18-rare-relatives/sections/0/body": {
+    "text": "« Celui qui ». La première partie [[der-]] fonctionne comme un article, et [[-jenig-]] prend la terminaison d’un adjectif après l’article :",
+    "source": "8ef2d4fb"
+  },
+  "c1-18-rare-relatives/sections/0/phrases/0/translation": {
+    "text": "Celui qui part en dernier éteint la lumière.",
+    "source": "e66215a7"
+  },
+  "c1-18-rare-relatives/sections/0/phrases/1/translation": {
+    "text": "Je remercie ceux qui ont aidé.",
+    "source": "b76fab76"
+  },
+  "c1-18-rare-relatives/sections/1/body": {
+    "text": "[[derselbe]] : la même chose exactement. [[der gleiche]] : une autre chose du même genre :",
+    "source": "1d436c1d"
+  },
+  "c1-18-rare-relatives/sections/1/phrases/0/translation": {
+    "text": "Nous habitons dans la même maison.",
+    "source": "234ebb04"
+  },
+  "c1-18-rare-relatives/sections/1/phrases/1/translation": {
+    "text": "Elle porte la même veste que moi.",
+    "source": "fa874c15"
+  },
+  "c1-18-rare-relatives/sections/1/title": {
+    "text": "derselbe ou der gleiche ?",
+    "source": "9886576f"
+  },
+  "c1-18-rare-relatives/sections/2/body": {
+    "text": "[[deren]] renvoie à ce qui précède, et [[derer, die …]] annonce ce qui suit :",
+    "source": "e7171d64"
+  },
+  "c1-18-rare-relatives/sections/2/phrases/0/translation": {
+    "text": "Il a rencontré ses amis et leurs enfants.",
+    "source": "aee79c04"
+  },
+  "c1-18-rare-relatives/sections/2/phrases/1/translation": {
+    "text": "Le nombre de ceux qui émigrent augmente.",
+    "source": "7d13cecc"
+  },
+  "c1-18-rare-relatives/sections/2/title": {
+    "text": "Le Genitiv : dessen, deren et derer",
+    "source": "55a2851d"
+  },
+  "c1-18-rare-relatives/sections/3/body": {
+    "text": "« Quelque chose de ce genre », invariable :",
+    "source": "5f0db349"
+  },
+  "c1-18-rare-relatives/sections/3/phrases/0/translation": {
+    "text": "Je n’ai jamais dit ça, ni rien de tel.",
+    "source": "74a134ea"
+  },
+  "c1-18-rare-relatives/support/0/explanation": {
+    "text": "La relative [[die … kommt]] est au féminin singulier : [[diejenige]].",
+    "source": "bc71a5b1"
+  },
+  "c1-18-rare-relatives/support/0/translation": {
+    "text": "Celle qui arrive la première choisit la place.",
+    "source": "fd793964"
+  },
+  "c1-18-rare-relatives/support/1/explanation": {
+    "text": "[[kennen]] avec l’accusatif : [[denjenigen]].",
+    "source": "9dce3cd9"
+  },
+  "c1-18-rare-relatives/support/1/translation": {
+    "text": "Je connais celui qui a peint le tableau.",
+    "source": "7086b9d8"
+  },
+  "c1-18-rare-relatives/support/10/answer": {
+    "text": "à la voisine",
+    "source": "a57c62c2"
+  },
+  "c1-18-rare-relatives/support/10/distractors/0": {
+    "text": "à [[sie]]",
+    "source": "bddc3296"
+  },
+  "c1-18-rare-relatives/support/10/distractors/1": {
+    "text": "à la fille",
+    "source": "8ef9baee"
+  },
+  "c1-18-rare-relatives/support/10/explanation": {
+    "text": "[[deren]] renvoie au dernier nom féminin cité.",
+    "source": "f9a700a5"
+  },
+  "c1-18-rare-relatives/support/10/prompt": {
+    "text": "À qui [[deren]] renvoie-t-il ?",
+    "source": "26f5f912"
+  },
+  "c1-18-rare-relatives/support/11/answer": {
+    "text": "quelque chose de ce genre",
+    "source": "540e999c"
+  },
+  "c1-18-rare-relatives/support/11/distractors/0": {
+    "text": "quelque chose de mieux",
+    "source": "a4d113a3"
+  },
+  "c1-18-rare-relatives/support/11/distractors/1": {
+    "text": "quelque chose de tout différent",
+    "source": "8e06e6f2"
+  },
+  "c1-18-rare-relatives/support/11/explanation": {
+    "text": "[[dergleichen]] = des choses semblables.",
+    "source": "9f9bb600"
+  },
+  "c1-18-rare-relatives/support/11/prompt": {
+    "text": "Que veut dire [[dergleichen]] ?",
+    "source": "57ca206f"
+  },
+  "c1-18-rare-relatives/support/12/explanation": {
+    "text": "Un mot invariable à la fin de la liste.",
+    "source": "77431ab8"
+  },
+  "c1-18-rare-relatives/support/12/prompt": {
+    "text": "Complète avec un seul mot : [[Es gab Bonbons, Kekse und ___.]] (et choses semblables)",
+    "source": "ea2d472c"
+  },
+  "c1-18-rare-relatives/support/13/explanation": {
+    "text": "Après [[nichts]] vient [[dergleichen]].",
+    "source": "8d898a58"
+  },
+  "c1-18-rare-relatives/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-18-rare-relatives/support/14/explanation": {
+    "text": "[[nichts dergleichen]] devant le Partizip II.",
+    "source": "d1deb0ed"
+  },
+  "c1-18-rare-relatives/support/14/translation": {
+    "text": "Je n’ai rien entendu de tel.",
+    "source": "e7cf05aa"
+  },
+  "c1-18-rare-relatives/support/2/explanation": {
+    "text": "[[mit]] + Dativ pluriel : [[denjenigen]].",
+    "source": "f7f93bc8"
+  },
+  "c1-18-rare-relatives/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-18-rare-relatives/support/3/explanation": {
+    "text": "Un sujet pluriel : [[diejenigen]].",
+    "source": "aa83a263"
+  },
+  "c1-18-rare-relatives/support/3/prompt": {
+    "text": "Complète avec un seul mot : [[___, die rauchen, müssen nach draußen gehen.]] (ceux qui)",
+    "source": "0a986e29"
+  },
+  "c1-18-rare-relatives/support/4/explanation": {
+    "text": "L’Akkusativ masculin : [[den]] + [[selben]].",
+    "source": "d45aab34"
+  },
+  "c1-18-rare-relatives/support/4/translation": {
+    "text": "Il dit toujours la même phrase depuis des années.",
+    "source": "235e0797"
+  },
+  "c1-18-rare-relatives/support/5/answer": {
+    "text": "deux voitures du même modèle",
+    "source": "01f1d5cb"
+  },
+  "c1-18-rare-relatives/support/5/distractors/0": {
+    "text": "une seule voiture que nous partageons",
+    "source": "d30a2556"
+  },
+  "c1-18-rare-relatives/support/5/distractors/1": {
+    "text": "deux voitures différentes",
+    "source": "7db261f4"
+  },
+  "c1-18-rare-relatives/support/5/explanation": {
+    "text": "[[das gleiche]] = semblable, pas identique.",
+    "source": "4f43e1ce"
+  },
+  "c1-18-rare-relatives/support/5/prompt": {
+    "text": "Quelle est la différence ?",
+    "source": "33bfdff1"
+  },
+  "c1-18-rare-relatives/support/6/explanation": {
+    "text": "[[in]] + Dativ féminin : [[derselben]] en un seul mot.",
+    "source": "d00f82c8"
+  },
+  "c1-18-rare-relatives/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-18-rare-relatives/support/7/explanation": {
+    "text": "[[am selben Tag]] : après [[am]], on l’écrit séparément.",
+    "source": "5077d792"
+  },
+  "c1-18-rare-relatives/support/7/prompt": {
+    "text": "Complète avec un seul mot : [[Sie und ihr Bruder haben am ___ Tag Geburtstag.]] (même)",
+    "source": "fc767511"
+  },
+  "c1-18-rare-relatives/support/8/explanation": {
+    "text": "Il renvoie à un masculin singulier : [[dessen]].",
+    "source": "99122d72"
+  },
+  "c1-18-rare-relatives/support/8/translation": {
+    "text": "Mon voisin et son chien se promènent.",
+    "source": "74682562"
+  },
+  "c1-18-rare-relatives/support/9/explanation": {
+    "text": "Devant une relative, on met [[derer]].",
+    "source": "563c1e04"
+  },
+  "c1-18-rare-relatives/support/9/translation": {
+    "text": "Le nombre de ceux qui cherchent de l’aide augmente.",
+    "source": "cb826c8e"
+  },
+  "c1-18-rare-relatives/title": {
+    "text": "derjenige, derselbe et dergleichen",
+    "source": "bd5562aa"
+  },
+  "word/ausgrenzen/exampleTranslation": {
+    "text": "On ne doit exclure personne.",
+    "source": "b4ffaf13"
+  },
+  "word/ausgrenzen/meaning": {
+    "text": "exclure (d’un groupe)",
+    "source": "48e03172"
+  },
+  "word/das Fremdbild/exampleTranslation": {
+    "text": "L’image de soi et le regard des autres sont souvent différents.",
+    "source": "8408446a"
+  },
+  "word/das Fremdbild/meaning": {
+    "text": "l’image que les autres ont de nous",
+    "source": "f213d411"
+  },
+  "word/das Klischee/exampleTranslation": {
+    "text": "L’Allemand ponctuel est un cliché.",
+    "source": "708f6505"
+  },
+  "word/das Klischee/meaning": {
+    "text": "le cliché",
+    "source": "acf1370e"
+  },
+  "word/das Selbstbild/exampleTranslation": {
+    "text": "L’image qu’il a de lui ne correspond pas à la réalité.",
+    "source": "54be15ed"
+  },
+  "word/das Selbstbild/meaning": {
+    "text": "l’image de soi",
+    "source": "7dd390f6"
+  },
+  "word/das Stereotyp/exampleTranslation": {
+    "text": "Ce stéréotype persiste depuis des décennies.",
+    "source": "ab3e5e9b"
+  },
+  "word/das Stereotyp/meaning": {
+    "text": "le stéréotype",
+    "source": "4183f7a5"
+  },
+  "word/dergleichen/exampleTranslation": {
+    "text": "Il n’a jamais rien vécu de tel.",
+    "source": "a550acc9"
+  },
+  "word/dergleichen/meaning": {
+    "text": "de ce genre, de tel",
+    "source": "869cf686"
+  },
+  "word/derjenige/exampleTranslation": {
+    "text": "Celui qui pose des questions apprend davantage.",
+    "source": "a3754f22"
+  },
+  "word/derjenige/meaning": {
+    "text": "celui (qui)",
+    "source": "84ade53e"
+  },
+  "word/die Identifikation/exampleTranslation": {
+    "text": "Les employés s’identifient beaucoup à l’entreprise.",
+    "source": "c4479fd2"
+  },
+  "word/die Identifikation/meaning": {
+    "text": "l’identification",
+    "source": "ff036558"
+  },
+  "word/die Identität/exampleTranslation": {
+    "text": "La langue fait partie de l’identité.",
+    "source": "d2b34694"
+  },
+  "word/die Identität/meaning": {
+    "text": "l’identité",
+    "source": "aaaff5ea"
+  },
+  "word/die Zugehörigkeit/exampleTranslation": {
+    "text": "La chanson nous donne un sentiment d’appartenance.",
+    "source": "cd1f2112"
+  },
+  "word/die Zugehörigkeit/meaning": {
+    "text": "l’appartenance",
+    "source": "69b5724d"
+  },
+  "word/entwurzelt/exampleTranslation": {
+    "text": "Après la fuite, il s’est senti déraciné.",
+    "source": "d2822c44"
+  },
+  "word/entwurzelt/meaning": {
+    "text": "déraciné",
+    "source": "3007a39a"
+  },
+  "word/klischeehaft/exampleTranslation": {
+    "text": "Les personnages du film sont pleins de clichés.",
+    "source": "a0da27b4"
+  },
+  "word/klischeehaft/meaning": {
+    "text": "plein de clichés, stéréotypé",
+    "source": "78835446"
+  },
+  "word/sich identifizieren/exampleTranslation": {
+    "text": "Beaucoup de supporters s’identifient au club.",
+    "source": "e397391a"
+  },
+  "word/sich identifizieren/meaning": {
+    "text": "s’identifier (à)",
+    "source": "21d3f8e2"
+  },
+  "word/verwurzelt/exampleTranslation": {
+    "text": "La famille est profondément enracinée dans la région.",
+    "source": "096578fe"
+  },
+  "word/verwurzelt/meaning": {
+    "text": "enraciné",
+    "source": "983e3f6c"
+  },
+  "word/zugehörig/exampleTranslation": {
+    "text": "Elle a le sentiment d’appartenir au groupe.",
+    "source": "69ba435f"
+  },
+  "word/zugehörig/meaning": {
+    "text": "appartenant à, membre de",
+    "source": "9e93e1c5"
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "c1-04-zero-conditional-inversion/examples/0/translation": {
+    "text": "En cas de panne de courant, veuillez rester calmes.",
+    "source": "8393905f"
+  },
+  "c1-04-zero-conditional-inversion/examples/1/translation": {
+    "text": "Si l’alarme s’était déclenchée plus tôt, il n’y aurait pas eu de blessés.",
+    "source": "e41f663d"
+  },
+  "c1-04-zero-conditional-inversion/examples/2/translation": {
+    "text": "La situation a beau être difficile, nous n’abandonnons pas.",
+    "source": "c8cacca1"
+  },
+  "c1-04-zero-conditional-inversion/examples/3/translation": {
+    "text": "S’il n’y a pas de solution, la cellule de crise se réunira de nouveau.",
+    "source": "7dab045c"
+  },
+  "c1-04-zero-conditional-inversion/examples/4/translation": {
+    "text": "Toute aide est la bienvenue, que ce soit de l’argent ou du temps.",
+    "source": "9043f9f4"
+  },
+  "c1-04-zero-conditional-inversion/exercises/0/explanation": {
+    "text": "La condition sans [[wenn]] : [[Sollten Sie …]] en tête de phrase.",
+    "source": "3ee6661d"
+  },
+  "c1-04-zero-conditional-inversion/exercises/0/translation": {
+    "text": "Si vous avez besoin d’aide, appuyez sur ce bouton.",
+    "source": "d87adf8c"
+  },
+  "c1-04-zero-conditional-inversion/exercises/1/explanation": {
+    "text": "Le verbe [[hätte]] prend la place de [[wenn]].",
+    "source": "dc7de109"
+  },
+  "c1-04-zero-conditional-inversion/exercises/1/prompt": {
+    "text": "Supprime [[wenn]] :",
+    "source": "a194f017"
+  },
+  "c1-04-zero-conditional-inversion/exercises/2/explanation": {
+    "text": "La concession : [[mag … auch]].",
+    "source": "d606ca46"
+  },
+  "c1-04-zero-conditional-inversion/exercises/2/translation": {
+    "text": "La maison a beau être vieille, elle est accueillante.",
+    "source": "b7835a66"
+  },
+  "c1-04-zero-conditional-inversion/exercises/3/explanation": {
+    "text": "Le verbe [[regnet]] en premier à la place de [[wenn]], et après la virgule, le verbe de la principale.",
+    "source": "cd4af332"
+  },
+  "c1-04-zero-conditional-inversion/exercises/3/translation": {
+    "text": "S’il pleut demain, nous resterons à la maison.",
+    "source": "4eb5edd7"
+  },
+  "c1-04-zero-conditional-inversion/exercises/4/explanation": {
+    "text": "La paire : [[sei es … sei es …]]",
+    "source": "8f36f049"
+  },
+  "c1-04-zero-conditional-inversion/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Er ist nie pünktlich, sei es im Beruf, ___ es privat.]]",
+    "source": "d136d93f"
+  },
+  "c1-04-zero-conditional-inversion/quiz/0/translation": {
+    "text": "Si le temps se gâte, nous annulerons la fête.",
+    "source": "9a7bff7c"
+  },
+  "c1-04-zero-conditional-inversion/quiz/1/prompt": {
+    "text": "Supprime [[wenn]] :",
+    "source": "a194f017"
+  },
+  "c1-04-zero-conditional-inversion/quiz/2/translation": {
+    "text": "Il a beau être fatigué, il continue à travailler.",
+    "source": "06359af9"
+  },
+  "c1-04-zero-conditional-inversion/quiz/3/translation": {
+    "text": "Nous avons besoin de tout le monde, que ce soit comme chauffeur ou comme cuisinier.",
+    "source": "bd1a13d7"
+  },
+  "c1-04-zero-conditional-inversion/quiz/4/translation": {
+    "text": "Si nous avions de l’argent, nous achèterions la maison.",
+    "source": "3928d027"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/body": {
+    "text": "On supprime [[wenn]] et on met le verbe en tête de phrase. Le style est officiel ou écrit :",
+    "source": "fcea2954"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/phrases/0/translation": {
+    "text": "Si vous avez des questions, appelez.",
+    "source": "b35026e5"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/phrases/1/translation": {
+    "text": "Si j’avais su, je serais venu.",
+    "source": "9dc3eba7"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/phrases/2/translation": {
+    "text": "Si l’eau continue de monter, il faudra évacuer le village.",
+    "source": "d7c44316"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/title": {
+    "text": "Le verbe en premier à la place de wenn",
+    "source": "f9553357"
+  },
+  "c1-04-zero-conditional-inversion/sections/1/body": {
+    "text": "[[mögen]] en premier et [[auch]] après le sujet : « quoique, il a beau… ». La principale garde son ordre normal :",
+    "source": "89c83cb1"
+  },
+  "c1-04-zero-conditional-inversion/sections/1/phrases/0/translation": {
+    "text": "Il a beau être riche, il n’est pas heureux.",
+    "source": "2fecc5a3"
+  },
+  "c1-04-zero-conditional-inversion/sections/1/title": {
+    "text": "mag … auch : la concession",
+    "source": "d85f6a88"
+  },
+  "c1-04-zero-conditional-inversion/sections/2/body": {
+    "text": "« Que ce soit … ou … », pour citer des possibilités qui ne changent pas le résultat :",
+    "source": "8628cc1b"
+  },
+  "c1-04-zero-conditional-inversion/sections/2/phrases/0/translation": {
+    "text": "Il aide toujours, que ce soit le jour ou la nuit.",
+    "source": "48958055"
+  },
+  "c1-04-zero-conditional-inversion/sections/3/body": {
+    "text": "Le verbe en premier peut aussi être une question. Dans une condition, il est suivi d’une virgule, puis de la principale, avec le verbe en premier (parfois précédé de [[so]] ou [[dann]]) :",
+    "source": "dd24b996"
+  },
+  "c1-04-zero-conditional-inversion/sections/3/phrases/0/translation": {
+    "text": "S’il ne vient pas, nous commencerons sans lui.",
+    "source": "0d30e2f1"
+  },
+  "c1-04-zero-conditional-inversion/sections/3/title": {
+    "text": "Ne pas confondre",
+    "source": "92c8ad3d"
+  },
+  "c1-04-zero-conditional-inversion/support/0/explanation": {
+    "text": "Avec [[Sie]] : [[Sollten Sie …]]",
+    "source": "b065b039"
+  },
+  "c1-04-zero-conditional-inversion/support/0/prompt": {
+    "text": "Complète avec le verbe [[sollen]] : [[___ Sie Fragen haben, schreiben Sie uns.]]",
+    "source": "6bd03905"
+  },
+  "c1-04-zero-conditional-inversion/support/1/explanation": {
+    "text": "Le verbe en premier, suivi d’une principale = [[wenn]].",
+    "source": "16a2d39e"
+  },
+  "c1-04-zero-conditional-inversion/support/1/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-04-zero-conditional-inversion/support/10/answer": {
+    "text": "il est juste malgré sa sévérité",
+    "source": "e0de1b7a"
+  },
+  "c1-04-zero-conditional-inversion/support/10/distractors/0": {
+    "text": "il est sévère parce qu’il est juste",
+    "source": "28aac65a"
+  },
+  "c1-04-zero-conditional-inversion/support/10/distractors/1": {
+    "text": "il n’est ni juste ni sévère",
+    "source": "325e9a54"
+  },
+  "c1-04-zero-conditional-inversion/support/10/explanation": {
+    "text": "[[mag … auch]] = « bien que ».",
+    "source": "73e5a655"
+  },
+  "c1-04-zero-conditional-inversion/support/10/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-04-zero-conditional-inversion/support/11/explanation": {
+    "text": "On répète [[sei es]] devant chaque possibilité.",
+    "source": "8affd66e"
+  },
+  "c1-04-zero-conditional-inversion/support/11/prompt": {
+    "text": "Complète avec deux mots : [[Sie reist viel, ___ beruflich, sei es privat.]]",
+    "source": "de1f4dd4"
+  },
+  "c1-04-zero-conditional-inversion/support/12/explanation": {
+    "text": "L’expression est fixe des deux côtés : [[sei es …, sei es …]]",
+    "source": "d1003ebb"
+  },
+  "c1-04-zero-conditional-inversion/support/12/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-04-zero-conditional-inversion/support/13/explanation": {
+    "text": "[[es sei denn]] veut dire « à moins que », et ici on cite deux possibilités.",
+    "source": "a8ce0fbe"
+  },
+  "c1-04-zero-conditional-inversion/support/13/translation": {
+    "text": "Il trouve toujours une raison, que ce soit le temps ou la circulation.",
+    "source": "3254558b"
+  },
+  "c1-04-zero-conditional-inversion/support/14/explanation": {
+    "text": "Deux possibilités après la virgule, chacune précédée de [[sei es]].",
+    "source": "a3e31ebc"
+  },
+  "c1-04-zero-conditional-inversion/support/14/translation": {
+    "text": "On apprend partout, que ce soit chez soi ou en route.",
+    "source": "45507bcd"
+  },
+  "c1-04-zero-conditional-inversion/support/2/explanation": {
+    "text": "[[findet]] en premier à la place de [[wenn]].",
+    "source": "c6d8b719"
+  },
+  "c1-04-zero-conditional-inversion/support/2/translation": {
+    "text": "Si vous trouvez la clé, appelez, s’il vous plaît.",
+    "source": "352b10dc"
+  },
+  "c1-04-zero-conditional-inversion/support/3/explanation": {
+    "text": "Une condition improbable : [[würde]] en tête de phrase à la place de [[wenn]].",
+    "source": "2d53561f"
+  },
+  "c1-04-zero-conditional-inversion/support/3/translation": {
+    "text": "Si la digue cédait, la ville serait en danger.",
+    "source": "77179f27"
+  },
+  "c1-04-zero-conditional-inversion/support/4/explanation": {
+    "text": "Le Partizip II [[geahnt]] avec [[haben]] : [[hätte … geahnt]].",
+    "source": "ec1f43d7"
+  },
+  "c1-04-zero-conditional-inversion/support/4/translation": {
+    "text": "Si je m’en étais douté, je t’aurais prévenu.",
+    "source": "b7193060"
+  },
+  "c1-04-zero-conditional-inversion/support/5/explanation": {
+    "text": "[[fahren]] est un verbe de mouvement avec [[sein]] : [[wäre … gefahren]].",
+    "source": "cd1b726d"
+  },
+  "c1-04-zero-conditional-inversion/support/5/translation": {
+    "text": "Si elle avait roulé plus lentement, il ne se serait rien passé.",
+    "source": "25a2ccdc"
+  },
+  "c1-04-zero-conditional-inversion/support/6/answer": {
+    "text": "il n’a pas demandé, donc je n’ai pas aidé",
+    "source": "abb14317"
+  },
+  "c1-04-zero-conditional-inversion/support/6/distractors/0": {
+    "text": "il a demandé et je l’ai aidé",
+    "source": "77be578e"
+  },
+  "c1-04-zero-conditional-inversion/support/6/distractors/1": {
+    "text": "il va demander et je l’aiderai",
+    "source": "0167f6f9"
+  },
+  "c1-04-zero-conditional-inversion/support/6/explanation": {
+    "text": "Le Konjunktiv II au passé : cela ne s’est pas produit.",
+    "source": "d6ce159a"
+  },
+  "c1-04-zero-conditional-inversion/support/6/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "c1-04-zero-conditional-inversion/support/7/explanation": {
+    "text": "[[anfangen]] avec [[haben]] : [[hätten … angefangen]].",
+    "source": "8275a04a"
+  },
+  "c1-04-zero-conditional-inversion/support/7/prompt": {
+    "text": "Complète avec un verbe : [[___ wir früher angefangen, wären wir jetzt fertig.]]",
+    "source": "443d737f"
+  },
+  "c1-04-zero-conditional-inversion/support/8/explanation": {
+    "text": "[[mag]] est un verbe de modalité : l’infinitif [[sein]] est à la fin.",
+    "source": "e2ddf9b6"
+  },
+  "c1-04-zero-conditional-inversion/support/8/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-04-zero-conditional-inversion/support/9/explanation": {
+    "text": "Au pluriel : [[mögen … auch]].",
+    "source": "06befa86"
+  },
+  "c1-04-zero-conditional-inversion/support/9/translation": {
+    "text": "Les prix ont beau augmenter, les gens continuent d’acheter.",
+    "source": "7dfef361"
+  },
+  "c1-04-zero-conditional-inversion/title": {
+    "text": "La condition sans wenn et d’autres formes",
+    "source": "46dc31f9"
+  },
+  "word/das Krisenmanagement/exampleTranslation": {
+    "text": "La gestion de crise de la ville a été exemplaire.",
+    "source": "71048187"
+  },
+  "word/das Krisenmanagement/meaning": {
+    "text": "la gestion de crise",
+    "source": "093d3878"
+  },
+  "word/deeskalieren/exampleTranslation": {
+    "text": "La police a essayé de calmer la situation.",
+    "source": "7d8e900a"
+  },
+  "word/deeskalieren/meaning": {
+    "text": "désamorcer (un conflit), calmer",
+    "source": "b7876635"
+  },
+  "word/der Engpass/exampleTranslation": {
+    "text": "Il y a une pénurie de médicaments.",
+    "source": "58d6d6cd"
+  },
+  "word/der Engpass/meaning": {
+    "text": "la pénurie, le goulot d’étranglement",
+    "source": "bcce61c4"
+  },
+  "word/der Ernstfall/exampleTranslation": {
+    "text": "En cas d’urgence, chaque minute compte.",
+    "source": "fe445133"
+  },
+  "word/der Ernstfall/meaning": {
+    "text": "le cas d’urgence réelle",
+    "source": "757d698d"
+  },
+  "word/der Krisenstab/exampleTranslation": {
+    "text": "La cellule de crise se réunit tous les matins.",
+    "source": "5664838f"
+  },
+  "word/der Krisenstab/meaning": {
+    "text": "la cellule de crise",
+    "source": "20cb3602"
+  },
+  "word/der Notstand/exampleTranslation": {
+    "text": "Le gouvernement a proclamé l’état d’urgence.",
+    "source": "805924b8"
+  },
+  "word/der Notstand/meaning": {
+    "text": "l’état d’urgence",
+    "source": "7f22957c"
+  },
+  "word/die Eindämmung/exampleTranslation": {
+    "text": "Tout le monde travaille à endiguer la maladie.",
+    "source": "c10493cc"
+  },
+  "word/die Eindämmung/meaning": {
+    "text": "l’endiguement, la limitation (de la propagation)",
+    "source": "0dd9c4e6"
+  },
+  "word/die Eskalation/exampleTranslation": {
+    "text": "Les deux pays veulent éviter une escalade.",
+    "source": "fe71dc9c"
+  },
+  "word/die Eskalation/meaning": {
+    "text": "l’escalade",
+    "source": "d3a46b01"
+  },
+  "word/die Notlage/exampleTranslation": {
+    "text": "La famille est en détresse financière.",
+    "source": "b16bbf05"
+  },
+  "word/die Notlage/meaning": {
+    "text": "la détresse, la situation difficile",
+    "source": "8776e7e8"
+  },
+  "word/die Resilienz/exampleTranslation": {
+    "text": "La résilience se travaille.",
+    "source": "385086f2"
+  },
+  "word/die Resilienz/meaning": {
+    "text": "la résilience",
+    "source": "f024e3ae"
+  },
+  "word/eindämmen/exampleTranslation": {
+    "text": "Les pompiers ont pu contenir l’incendie.",
+    "source": "590c405c"
+  },
+  "word/eindämmen/meaning": {
+    "text": "contenir, endiguer",
+    "source": "ad3af816"
+  },
+  "word/eskalieren/exampleTranslation": {
+    "text": "La dispute pourrait vite dégénérer.",
+    "source": "1f809513"
+  },
+  "word/eskalieren/meaning": {
+    "text": "dégénérer (conflit)",
+    "source": "43f51186"
+  },
+  "word/gewappnet/exampleTranslation": {
+    "text": "Nous sommes parés pour l’hiver.",
+    "source": "6c59f68b"
+  },
+  "word/gewappnet/meaning": {
+    "text": "paré, préparé (à un danger)",
+    "source": "f770c7ff"
+  },
+  "word/sei es/exampleTranslation": {
+    "text": "Nous aidons volontiers, que ce soit avec de l’argent ou des conseils.",
+    "source": "5e1e8edf"
+  },
+  "word/sei es/meaning": {
+    "text": "que ce soit",
+    "source": "e382ffc1"
+  },
+  "word/sich zuspitzen/exampleTranslation": {
+    "text": "Le conflit pourrait encore s’aggraver.",
+    "source": "f2cda725"
+  },
+  "word/sich zuspitzen/meaning": {
+    "text": "se tendre, s’aggraver (situation)",
+    "source": "40905d4e"
+  }
+}

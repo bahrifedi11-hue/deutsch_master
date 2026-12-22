@@ -1,0 +1,422 @@
+{
+  "c1-41-literary-analysis/examples/0/translation": {
+    "text": "La nouvelle commence en pleine action.",
+    "source": "fb44e0da"
+  },
+  "c1-41-literary-analysis/examples/1/translation": {
+    "text": "La maison représente l’enfance perdue.",
+    "source": "eaa3dd1b"
+  },
+  "c1-41-literary-analysis/examples/2/translation": {
+    "text": "La protagoniste reste sans nom.",
+    "source": "25fc6be7"
+  },
+  "c1-41-literary-analysis/examples/3/translation": {
+    "text": "La fin ouverte permet plusieurs interprétations.",
+    "source": "8a2bfe72"
+  },
+  "c1-41-literary-analysis/examples/4/translation": {
+    "text": "Le narrateur en sait moins que le lecteur.",
+    "source": "134e91ee"
+  },
+  "c1-41-literary-analysis/exercises/0/explanation": {
+    "text": "[[sich bedienen]] avec le Genitiv.",
+    "source": "f644fd19"
+  },
+  "c1-41-literary-analysis/exercises/0/translation": {
+    "text": "L’autrice emploie une langue simple.",
+    "source": "55ca69ee"
+  },
+  "c1-41-literary-analysis/exercises/1/explanation": {
+    "text": "Le pronom [[ich]] raconte sa propre histoire.",
+    "source": "5eb1bcb6"
+  },
+  "c1-41-literary-analysis/exercises/1/prompt": {
+    "text": "Quel narrateur a-t-on ici ?",
+    "source": "5d22e47d"
+  },
+  "c1-41-literary-analysis/exercises/2/explanation": {
+    "text": "[[stehen für]] + Akkusativ = représenter.",
+    "source": "7d7523ca"
+  },
+  "c1-41-literary-analysis/exercises/2/translation": {
+    "text": "La chaise vide représente le père mort.",
+    "source": "68b9f6d1"
+  },
+  "c1-41-literary-analysis/exercises/3/explanation": {
+    "text": "[[könnte]] exprime une interprétation prudente.",
+    "source": "488cf7da"
+  },
+  "c1-41-literary-analysis/exercises/3/translation": {
+    "text": "La pluie pourrait représenter la tristesse.",
+    "source": "4ce46b81"
+  },
+  "c1-41-literary-analysis/exercises/4/explanation": {
+    "text": "On distingue toujours l’auteur du narrateur.",
+    "source": "6c29f4c9"
+  },
+  "c1-41-literary-analysis/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Nicht der Autor, sondern der ___ spricht im Text.]] (celui qui raconte)",
+    "source": "ded770d2"
+  },
+  "c1-41-literary-analysis/quiz/0/prompt": {
+    "text": "Quel narrateur a-t-on ici ?",
+    "source": "5d22e47d"
+  },
+  "c1-41-literary-analysis/quiz/1/prompt": {
+    "text": "L’autrice est jeune, et le texte commence ainsi. Qu’écrit-on dans l’analyse ?",
+    "source": "e2b532ff"
+  },
+  "c1-41-literary-analysis/quiz/2/prompt": {
+    "text": "Quelle phrase est une interprétation et non une description ?",
+    "source": "3741df94"
+  },
+  "c1-41-literary-analysis/quiz/3/translation": {
+    "text": "Le texte se sert de l’ironie.",
+    "source": "97cff72f"
+  },
+  "c1-41-literary-analysis/quiz/4/translation": {
+    "text": "La maison sombre représente la peur.",
+    "source": "79ec9be8"
+  },
+  "c1-41-literary-analysis/sections/0/body": {
+    "text": "Trois narrateurs : [[Ich-Erzähler]] raconte sa propre histoire · [[auktorialer Erzähler]] sait tout et commente · [[personaler Erzähler]] voit par les yeux d’un seul personnage :",
+    "source": "6dbda880"
+  },
+  "c1-41-literary-analysis/sections/0/phrases/0/translation": {
+    "text": "Je ne savais pas qui était à la porte. (narrateur à la première personne)",
+    "source": "d9d7aef7"
+  },
+  "c1-41-literary-analysis/sections/0/phrases/1/translation": {
+    "text": "Lena ne se doutait pas encore qu’elle ne le reverrait jamais. (narrateur omniscient)",
+    "source": "3a1711b8"
+  },
+  "c1-41-literary-analysis/sections/0/title": {
+    "text": "Qui raconte ?",
+    "source": "b1c0e0e6"
+  },
+  "c1-41-literary-analysis/sections/1/body": {
+    "text": "Le narrateur est un personnage inventé par l’auteur. On écrit [[der Erzähler berichtet]], pas [[der Autor erlebt]] :",
+    "source": "ec80eb28"
+  },
+  "c1-41-literary-analysis/sections/1/phrases/0/translation": {
+    "text": "Le narrateur est un vieux pêcheur, l’autrice a trente ans.",
+    "source": "bda0de97"
+  },
+  "c1-41-literary-analysis/sections/1/title": {
+    "text": "L’auteur n’est pas le narrateur",
+    "source": "580408b3"
+  },
+  "c1-41-literary-analysis/sections/2/body": {
+    "text": "On cite d’abord ce qui est dans le texte, puis son sens, avec prudence :",
+    "source": "6117673b"
+  },
+  "c1-41-literary-analysis/sections/2/phrases/0/translation": {
+    "text": "Dans le texte, il pleut sans cesse. La pluie pourrait représenter la tristesse.",
+    "source": "c5af9013"
+  },
+  "c1-41-literary-analysis/sections/2/title": {
+    "text": "Décrire, puis interpréter",
+    "source": "0a599dc8"
+  },
+  "c1-41-literary-analysis/sections/3/phrases/0/translation": {
+    "text": "L’auteur se sert d’une métaphore pour illustrer la peur.",
+    "source": "1613b905"
+  },
+  "c1-41-literary-analysis/sections/3/title": {
+    "text": "Le langage de l’analyse",
+    "source": "c4692971"
+  },
+  "c1-41-literary-analysis/support/0/explanation": {
+    "text": "On ne connaît que les pensées de ce personnage.",
+    "source": "8748bb74"
+  },
+  "c1-41-literary-analysis/support/0/prompt": {
+    "text": "Quel narrateur voit par les yeux d’un seul personnage et emploie [[er / sie]] ?",
+    "source": "55590bd1"
+  },
+  "c1-41-literary-analysis/support/1/explanation": {
+    "text": "Il sait tout sur tout le monde.",
+    "source": "e76cf199"
+  },
+  "c1-41-literary-analysis/support/1/prompt": {
+    "text": "Quel narrateur connaît l’avenir et commente ?",
+    "source": "8e26ce96"
+  },
+  "c1-41-literary-analysis/support/10/explanation": {
+    "text": "Le modèle : [[stehen für]].",
+    "source": "b8b06d88"
+  },
+  "c1-41-literary-analysis/support/10/translation": {
+    "text": "L’image représente la liberté.",
+    "source": "08708b26"
+  },
+  "c1-41-literary-analysis/support/11/explanation": {
+    "text": "[[sich bedienen]] + Genitiv neutre : [[eines]].",
+    "source": "1a22a0b1"
+  },
+  "c1-41-literary-analysis/support/11/translation": {
+    "text": "Le poète emploie un mot ancien.",
+    "source": "c3b83e58"
+  },
+  "c1-41-literary-analysis/support/12/explanation": {
+    "text": "[[deuten als]] = interpréter comme.",
+    "source": "b252554c"
+  },
+  "c1-41-literary-analysis/support/12/prompt": {
+    "text": "Complète avec un seul mot : [[Man kann den Traum ___ Warnung deuten.]]",
+    "source": "893df1ba"
+  },
+  "c1-41-literary-analysis/support/13/explanation": {
+    "text": "Le même sens : [[verdeutlichen]] + Akkusativ.",
+    "source": "a41a25a9"
+  },
+  "c1-41-literary-analysis/support/13/translation": {
+    "text": "L’autrice illustre ainsi sa peur.",
+    "source": "30b11925"
+  },
+  "c1-41-literary-analysis/support/14/answer": {
+    "text": "un début direct et une fin ouverte",
+    "source": "b1c965a6"
+  },
+  "c1-41-literary-analysis/support/14/distractors/0": {
+    "text": "des centaines de pages",
+    "source": "2912c39f"
+  },
+  "c1-41-literary-analysis/support/14/distractors/1": {
+    "text": "toujours une fin heureuse",
+    "source": "be564007"
+  },
+  "c1-41-literary-analysis/support/14/explanation": {
+    "text": "Elle entre tout de suite dans l’action et laisse des questions.",
+    "source": "db6fe5b6"
+  },
+  "c1-41-literary-analysis/support/14/prompt": {
+    "text": "Qu’est-ce qui caractérise souvent la nouvelle ?",
+    "source": "d5fbdcfc"
+  },
+  "c1-41-literary-analysis/support/2/explanation": {
+    "text": "[[Ich-Erzähler]] = le narrateur à la première personne.",
+    "source": "2f56034e"
+  },
+  "c1-41-literary-analysis/support/2/prompt": {
+    "text": "Complète avec un seul mot : [[Wenn „ich“ erzählt, ist es ein ___-Erzähler.]]",
+    "source": "1546984f"
+  },
+  "c1-41-literary-analysis/support/3/answer": {
+    "text": "le narrateur est un personnage inventé",
+    "source": "98a0e35b"
+  },
+  "c1-41-literary-analysis/support/3/distractors/0": {
+    "text": "l’autrice ment",
+    "source": "4c7ca1b9"
+  },
+  "c1-41-literary-analysis/support/3/distractors/1": {
+    "text": "le texte est faux",
+    "source": "40d7efbd"
+  },
+  "c1-41-literary-analysis/support/3/explanation": {
+    "text": "L’auteur n’est pas le narrateur.",
+    "source": "ef9c5cd2"
+  },
+  "c1-41-literary-analysis/support/3/prompt": {
+    "text": "L’autrice a 30 ans et le narrateur est âgé. Qu’est-ce que cela veut dire ?",
+    "source": "d0193ca4"
+  },
+  "c1-41-literary-analysis/support/4/explanation": {
+    "text": "Le chien n’écrit pas, il raconte à l’intérieur de l’histoire.",
+    "source": "c1a8f185"
+  },
+  "c1-41-literary-analysis/support/4/translation": {
+    "text": "Le narrateur du roman est un chien qui observe tout.",
+    "source": "41628f28"
+  },
+  "c1-41-literary-analysis/support/5/answer": {
+    "text": "l’auteur écrit, le narrateur raconte",
+    "source": "5bc8499f"
+  },
+  "c1-41-literary-analysis/support/5/distractors/0": {
+    "text": "le narrateur écrit, le lecteur raconte",
+    "source": "83afc2ff"
+  },
+  "c1-41-literary-analysis/support/5/distractors/1": {
+    "text": "c’est toujours la même personne",
+    "source": "c46647ee"
+  },
+  "c1-41-literary-analysis/support/5/explanation": {
+    "text": "Une règle de base de l’analyse.",
+    "source": "52121d1f"
+  },
+  "c1-41-literary-analysis/support/5/prompt": {
+    "text": "Qui écrit et qui raconte ?",
+    "source": "2260036f"
+  },
+  "c1-41-literary-analysis/support/6/explanation": {
+    "text": "Une information qu’on voit directement dans le texte.",
+    "source": "0784c675"
+  },
+  "c1-41-literary-analysis/support/6/prompt": {
+    "text": "Quelle phrase n’est qu’une description ?",
+    "source": "38982592"
+  },
+  "c1-41-literary-analysis/support/7/explanation": {
+    "text": "Une interprétation prudente : [[kann man … deuten]].",
+    "source": "a1135654"
+  },
+  "c1-41-literary-analysis/support/7/translation": {
+    "text": "On peut y voir un signe d’espoir.",
+    "source": "da646803"
+  },
+  "c1-41-literary-analysis/support/8/answer": {
+    "text": "d’une preuve tirée du texte",
+    "source": "50038b9c"
+  },
+  "c1-41-literary-analysis/support/8/distractors/0": {
+    "text": "de l’avis de l’auteur",
+    "source": "4bf9a92d"
+  },
+  "c1-41-literary-analysis/support/8/distractors/1": {
+    "text": "d’une image",
+    "source": "37b4dda1"
+  },
+  "c1-41-literary-analysis/support/8/explanation": {
+    "text": "On cite une ligne qui appuie l’interprétation.",
+    "source": "29b2a731"
+  },
+  "c1-41-literary-analysis/support/8/prompt": {
+    "text": "De quoi toute interprétation a-t-elle besoin ?",
+    "source": "684565ec"
+  },
+  "c1-41-literary-analysis/support/9/explanation": {
+    "text": "[[könnte]] laisse la place à une autre interprétation.",
+    "source": "894852d1"
+  },
+  "c1-41-literary-analysis/support/9/translation": {
+    "text": "La couleur blanche pourrait signifier l’innocence.",
+    "source": "c9bd4d60"
+  },
+  "c1-41-literary-analysis/title": {
+    "text": "Analyser un texte littéraire",
+    "source": "dc50f26e"
+  },
+  "word/das Leitmotiv/exampleTranslation": {
+    "text": "L’eau est le leitmotiv du roman.",
+    "source": "ea6e59fd"
+  },
+  "word/das Leitmotiv/meaning": {
+    "text": "le leitmotiv",
+    "source": "1cc9a280"
+  },
+  "word/das Symbol/exampleTranslation": {
+    "text": "Le cœur est un symbole de l’amour.",
+    "source": "19c04c57"
+  },
+  "word/das Symbol/meaning": {
+    "text": "le symbole",
+    "source": "365e8b6a"
+  },
+  "word/der Erzähler/exampleTranslation": {
+    "text": "Le narrateur est ici un enfant.",
+    "source": "1717938d"
+  },
+  "word/der Erzähler/meaning": {
+    "text": "le narrateur",
+    "source": "725f99bc"
+  },
+  "word/der Gegenspieler/exampleTranslation": {
+    "text": "Son adversaire est plus malin que lui.",
+    "source": "87c26d70"
+  },
+  "word/der Gegenspieler/meaning": {
+    "text": "l’adversaire, l’antagoniste",
+    "source": "c21d2e99"
+  },
+  "word/der Protagonist/exampleTranslation": {
+    "text": "Le protagoniste perd tout.",
+    "source": "ffe296ad"
+  },
+  "word/der Protagonist/meaning": {
+    "text": "le protagoniste",
+    "source": "45122253"
+  },
+  "word/die Erzählperspektive/exampleTranslation": {
+    "text": "La perspective narrative change dans la deuxième partie.",
+    "source": "e45857ca"
+  },
+  "word/die Erzählperspektive/meaning": {
+    "text": "la perspective narrative",
+    "source": "5046f5e5"
+  },
+  "word/die Interpretation/exampleTranslation": {
+    "text": "Cette interprétation ne me convainc pas.",
+    "source": "1d8069d6"
+  },
+  "word/die Interpretation/meaning": {
+    "text": "l’interprétation",
+    "source": "c11ff971"
+  },
+  "word/die Kurzgeschichte/exampleTranslation": {
+    "text": "Cette nouvelle n’a que deux pages.",
+    "source": "1cf50a34"
+  },
+  "word/die Kurzgeschichte/meaning": {
+    "text": "la nouvelle (littéraire)",
+    "source": "8a1c4997"
+  },
+  "word/die Metapher/exampleTranslation": {
+    "text": "« La vie est un voyage » est une métaphore.",
+    "source": "90410873"
+  },
+  "word/die Metapher/meaning": {
+    "text": "la métaphore",
+    "source": "3a8ba71e"
+  },
+  "word/die Protagonistin/exampleTranslation": {
+    "text": "La protagoniste s’enfuit dans les montagnes.",
+    "source": "7361b037"
+  },
+  "word/die Protagonistin/meaning": {
+    "text": "la protagoniste",
+    "source": "7139ad62"
+  },
+  "word/die Symbolik/exampleTranslation": {
+    "text": "La symbolique des couleurs est facile à reconnaître.",
+    "source": "2c03538a"
+  },
+  "word/die Symbolik/meaning": {
+    "text": "la symbolique",
+    "source": "7cf09366"
+  },
+  "word/interpretieren/exampleTranslation": {
+    "text": "On peut interpréter le poème de différentes façons.",
+    "source": "e9320093"
+  },
+  "word/interpretieren/meaning": {
+    "text": "interpréter",
+    "source": "8052bae2"
+  },
+  "word/metaphorisch/exampleTranslation": {
+    "text": "Il faut le comprendre au sens figuré.",
+    "source": "f6a94dc7"
+  },
+  "word/metaphorisch/meaning": {
+    "text": "métaphorique, au sens figuré",
+    "source": "47d78753"
+  },
+  "word/symbolisieren/exampleTranslation": {
+    "text": "La bague doit symboliser la fidélité.",
+    "source": "1766caa2"
+  },
+  "word/symbolisieren/meaning": {
+    "text": "symboliser",
+    "source": "036e2bfb"
+  },
+  "word/verdeutlichen/exampleTranslation": {
+    "text": "Un exemple doit illustrer cela.",
+    "source": "ef4606a0"
+  },
+  "word/verdeutlichen/meaning": {
+    "text": "illustrer, rendre concret",
+    "source": "b9992f26"
+  }
+}

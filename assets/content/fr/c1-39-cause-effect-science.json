@@ -1,0 +1,426 @@
+{
+  "c1-39-cause-effect-science/examples/0/translation": {
+    "text": "Les dégâts sont dus à une erreur.",
+    "source": "2508daaf"
+  },
+  "c1-39-cause-effect-science/examples/1/translation": {
+    "text": "Le médicament fait qu’on dort mieux.",
+    "source": "8412fa0c"
+  },
+  "c1-39-cause-effect-science/examples/2/translation": {
+    "text": "La nouvelle a déclenché la panique.",
+    "source": "f3497ef5"
+  },
+  "c1-39-cause-effect-science/examples/3/translation": {
+    "text": "La vapeur d’eau et la température s’influencent mutuellement.",
+    "source": "3205f369"
+  },
+  "c1-39-cause-effect-science/examples/4/translation": {
+    "text": "On ne sait toujours pas si l’un cause l’autre.",
+    "source": "8ab52678"
+  },
+  "c1-39-cause-effect-science/exercises/0/explanation": {
+    "text": "Le même sens : [[zurückzuführen sein auf]] + Akkusativ.",
+    "source": "8eec1e6b"
+  },
+  "c1-39-cause-effect-science/exercises/0/translation": {
+    "text": "L’accident est dû au verglas.",
+    "source": "51715f8e"
+  },
+  "c1-39-cause-effect-science/exercises/1/explanation": {
+    "text": "Le modèle : [[etwas zur Folge haben]].",
+    "source": "c02a5464"
+  },
+  "c1-39-cause-effect-science/exercises/1/translation": {
+    "text": "La pluie a entraîné des inondations.",
+    "source": "120b99d2"
+  },
+  "c1-39-cause-effect-science/exercises/2/explanation": {
+    "text": "Le sujet de [[verursachen]] est la cause.",
+    "source": "c01d305e"
+  },
+  "c1-39-cause-effect-science/exercises/2/prompt": {
+    "text": "Où est la cause dans cette phrase ?",
+    "source": "c2915c2b"
+  },
+  "c1-39-cause-effect-science/exercises/3/explanation": {
+    "text": "[[auslösen]] est à particule : [[aus]] à la fin.",
+    "source": "53907b23"
+  },
+  "c1-39-cause-effect-science/exercises/3/translation": {
+    "text": "Le bruit a déclenché une dispute.",
+    "source": "742c3dd3"
+  },
+  "c1-39-cause-effect-science/exercises/4/explanation": {
+    "text": "Le même sens : [[führen zu]] + Dativ.",
+    "source": "377d68cb"
+  },
+  "c1-39-cause-effect-science/exercises/4/prompt": {
+    "text": "Complète avec une préposition : [[Zu wenig Schlaf führt ___ Fehlern.]]",
+    "source": "696abed2"
+  },
+  "c1-39-cause-effect-science/quiz/0/translation": {
+    "text": "Le retard est dû à la grève.",
+    "source": "c58bd27e"
+  },
+  "c1-39-cause-effect-science/quiz/1/translation": {
+    "text": "La réforme a entraîné de nombreuses protestations.",
+    "source": "87e7d309"
+  },
+  "c1-39-cause-effect-science/quiz/2/prompt": {
+    "text": "Quel verbe convient à une étincelle qui déclenche soudain un événement ?",
+    "source": "d0b0cf62"
+  },
+  "c1-39-cause-effect-science/quiz/3/answer": {
+    "text": "A et B changent ensemble, et la cause est inconnue",
+    "source": "4cdb109f"
+  },
+  "c1-39-cause-effect-science/quiz/3/distractors/0": {
+    "text": "A cause B à coup sûr",
+    "source": "e54653d7"
+  },
+  "c1-39-cause-effect-science/quiz/3/distractors/1": {
+    "text": "B cause A à coup sûr",
+    "source": "d836d23d"
+  },
+  "c1-39-cause-effect-science/quiz/3/prompt": {
+    "text": "Que peut-on conclure ?",
+    "source": "bae4ebe9"
+  },
+  "c1-39-cause-effect-science/quiz/4/translation": {
+    "text": "Le changement climatique entraîne des coûts élevés.",
+    "source": "df1cd25f"
+  },
+  "c1-39-cause-effect-science/sections/0/body": {
+    "text": "[[… ist auf … zurückzuführen]] (+ Akkusativ) et [[… beruht auf …]] :",
+    "source": "99b57cba"
+  },
+  "c1-39-cause-effect-science/sections/0/phrases/0/translation": {
+    "text": "La hausse est due à la circulation.",
+    "source": "8a5fa113"
+  },
+  "c1-39-cause-effect-science/sections/0/title": {
+    "text": "De l’effet à la cause",
+    "source": "b2b96148"
+  },
+  "c1-39-cause-effect-science/sections/1/body": {
+    "text": "[[… hat … zur Folge]], [[… führt zu …]], [[… bewirkt …]] et [[… verursacht …]]. Le sujet est la cause :",
+    "source": "60f33b45"
+  },
+  "c1-39-cause-effect-science/sections/1/phrases/0/translation": {
+    "text": "La chaleur entraîne une sécheresse.",
+    "source": "4e0727f8"
+  },
+  "c1-39-cause-effect-science/sections/1/phrases/1/translation": {
+    "text": "Fumer provoque des maladies.",
+    "source": "c856311e"
+  },
+  "c1-39-cause-effect-science/sections/1/title": {
+    "text": "De la cause à l’effet",
+    "source": "5d6f89a8"
+  },
+  "c1-39-cause-effect-science/sections/2/body": {
+    "text": "[[auslösen]] : déclencher soudain. [[verursachen]] : causer, souvent une chose négative. [[bewirken]] : produire un effet. [[bedingen]] : être une condition de :",
+    "source": "6d8ab4fc"
+  },
+  "c1-39-cause-effect-science/sections/2/phrases/0/translation": {
+    "text": "Une petite étincelle a déclenché l’incendie.",
+    "source": "1994eec6"
+  },
+  "c1-39-cause-effect-science/sections/2/title": {
+    "text": "Des nuances",
+    "source": "24df05a2"
+  },
+  "c1-39-cause-effect-science/sections/3/body": {
+    "text": "[[korrelieren]] : les deux choses changent ensemble, et la cause peut être une troisième chose :",
+    "source": "b7fc848d"
+  },
+  "c1-39-cause-effect-science/sections/3/phrases/0/translation": {
+    "text": "Les ventes de glaces et les coups de soleil sont corrélés. La cause, c’est le soleil.",
+    "source": "0c8b36d0"
+  },
+  "c1-39-cause-effect-science/sections/3/title": {
+    "text": "Une corrélation n’est pas une cause",
+    "source": "0cdeebb8"
+  },
+  "c1-39-cause-effect-science/support/0/explanation": {
+    "text": "Le modèle : [[ist auf … zurückzuführen]].",
+    "source": "f8717727"
+  },
+  "c1-39-cause-effect-science/support/0/translation": {
+    "text": "Son succès est dû à un travail acharné.",
+    "source": "d144a56e"
+  },
+  "c1-39-cause-effect-science/support/1/explanation": {
+    "text": "La cause vient après [[auf]].",
+    "source": "46163cdf"
+  },
+  "c1-39-cause-effect-science/support/1/prompt": {
+    "text": "Où est la cause dans cette phrase ?",
+    "source": "c2915c2b"
+  },
+  "c1-39-cause-effect-science/support/10/answer": {
+    "text": "la cause est une troisième chose : l’âge",
+    "source": "5125b2fc"
+  },
+  "c1-39-cause-effect-science/support/10/distractors/0": {
+    "text": "de grandes chaussures apprennent à lire",
+    "source": "ceb740aa"
+  },
+  "c1-39-cause-effect-science/support/10/distractors/1": {
+    "text": "la lecture fait grandir les pieds",
+    "source": "9542609d"
+  },
+  "c1-39-cause-effect-science/support/10/explanation": {
+    "text": "Une corrélation sans lien de cause.",
+    "source": "12bf07f6"
+  },
+  "c1-39-cause-effect-science/support/10/prompt": {
+    "text": "Pourquoi la pointure et la lecture sont-elles corrélées chez les enfants ?",
+    "source": "942b7837"
+  },
+  "c1-39-cause-effect-science/support/11/explanation": {
+    "text": "[[korrelieren]] ne dit rien de la cause.",
+    "source": "bfce8f44"
+  },
+  "c1-39-cause-effect-science/support/11/translation": {
+    "text": "Deux valeurs augmentent ensemble. Elles sont corrélées.",
+    "source": "babf7cc8"
+  },
+  "c1-39-cause-effect-science/support/12/explanation": {
+    "text": "Elle cite le lien sans affirmer une cause non prouvée.",
+    "source": "3b9bf8a3"
+  },
+  "c1-39-cause-effect-science/support/12/prompt": {
+    "text": "Quelle phrase est prudente sur le plan scientifique ?",
+    "source": "6a6e1c9d"
+  },
+  "c1-39-cause-effect-science/support/13/explanation": {
+    "text": "Une corrélation ne prouve pas une cause.",
+    "source": "de368643"
+  },
+  "c1-39-cause-effect-science/support/13/translation": {
+    "text": "Les deux valeurs sont corrélées, la cause n’est pas claire.",
+    "source": "ef69f7cd"
+  },
+  "c1-39-cause-effect-science/support/14/answer": {
+    "text": "le manque de constructions",
+    "source": "f08ded07"
+  },
+  "c1-39-cause-effect-science/support/14/distractors/0": {
+    "text": "la hausse des loyers",
+    "source": "8d09d1fd"
+  },
+  "c1-39-cause-effect-science/support/14/distractors/1": {
+    "text": "les locataires",
+    "source": "95f41a28"
+  },
+  "c1-39-cause-effect-science/support/14/explanation": {
+    "text": "La cause est dans la phrase avec [[weil]].",
+    "source": "faf64fe2"
+  },
+  "c1-39-cause-effect-science/support/14/prompt": {
+    "text": "Quelle est la cause ?",
+    "source": "130811a7"
+  },
+  "c1-39-cause-effect-science/support/2/explanation": {
+    "text": "Le même sens : [[zurückzuführen auf]] + Akkusativ.",
+    "source": "13bd1e72"
+  },
+  "c1-39-cause-effect-science/support/2/prompt": {
+    "text": "Complète avec une préposition : [[Die Krankheit ist ___ ein Virus zurückzuführen.]]",
+    "source": "c5f1ab1c"
+  },
+  "c1-39-cause-effect-science/support/3/explanation": {
+    "text": "[[ist]] en deuxième position et [[zurückzuführen]] à la fin.",
+    "source": "e1d2b970"
+  },
+  "c1-39-cause-effect-science/support/3/translation": {
+    "text": "Le résultat est dû au hasard.",
+    "source": "98137b3c"
+  },
+  "c1-39-cause-effect-science/support/4/explanation": {
+    "text": "Avec [[zu]], on utilise [[führen]].",
+    "source": "1a91c007"
+  },
+  "c1-39-cause-effect-science/support/4/translation": {
+    "text": "Le prix élevé entraîne une baisse des ventes.",
+    "source": "d76ed04f"
+  },
+  "c1-39-cause-effect-science/support/5/explanation": {
+    "text": "La cause : la tempête ; l’effet : la panne de courant.",
+    "source": "2cbe619f"
+  },
+  "c1-39-cause-effect-science/support/5/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "c1-39-cause-effect-science/support/6/explanation": {
+    "text": "[[bewirken, dass]] = produire un effet.",
+    "source": "1fcc36c2"
+  },
+  "c1-39-cause-effect-science/support/6/translation": {
+    "text": "Avec le nouveau feu, il y a moins d’accidents.",
+    "source": "d8ade63b"
+  },
+  "c1-39-cause-effect-science/support/7/explanation": {
+    "text": "Le même sens : [[Schäden, Kosten, Lärm verursachen]].",
+    "source": "7e74c0d5"
+  },
+  "c1-39-cause-effect-science/support/7/prompt": {
+    "text": "Quel verbe s’emploie le plus souvent pour une chose négative ?",
+    "source": "d2bb334b"
+  },
+  "c1-39-cause-effect-science/support/8/explanation": {
+    "text": "Un événement soudain : [[auslösen, hat ausgelöst]].",
+    "source": "0c349ccf"
+  },
+  "c1-39-cause-effect-science/support/8/prompt": {
+    "text": "Complète avec le Partizip II de [[auslösen]] : [[Ein Funke hat die Explosion ___.]]",
+    "source": "e7dc84e4"
+  },
+  "c1-39-cause-effect-science/support/9/answer": {
+    "text": "le premier est la cause profonde, le second ce qui déclenche l’événement",
+    "source": "6aac8b52"
+  },
+  "c1-39-cause-effect-science/support/9/distractors/0": {
+    "text": "il n’y a pas de différence",
+    "source": "c022ba75"
+  },
+  "c1-39-cause-effect-science/support/9/distractors/1": {
+    "text": "le second est un effet",
+    "source": "717d7146"
+  },
+  "c1-39-cause-effect-science/support/9/explanation": {
+    "text": "Par exemple : le stress est la cause, et la dispute l’étincelle.",
+    "source": "d2abfc78"
+  },
+  "c1-39-cause-effect-science/support/9/prompt": {
+    "text": "Quelle est la différence entre [[Ursache]] et [[Auslöser]] ?",
+    "source": "1cc044a7"
+  },
+  "c1-39-cause-effect-science/title": {
+    "text": "La cause et l’effet dans le texte scientifique",
+    "source": "adfefd4c"
+  },
+  "word/auslösen/exampleTranslation": {
+    "text": "Le film peut déclencher un débat.",
+    "source": "baf6a8a7"
+  },
+  "word/auslösen/meaning": {
+    "text": "déclencher",
+    "source": "6c580201"
+  },
+  "word/das Atomkraftwerk/exampleTranslation": {
+    "text": "La dernière centrale nucléaire a été arrêtée.",
+    "source": "6c2d11a9"
+  },
+  "word/das Atomkraftwerk/meaning": {
+    "text": "la centrale nucléaire",
+    "source": "7957cba3"
+  },
+  "word/der Auslöser/exampleTranslation": {
+    "text": "Une blague a déclenché la dispute.",
+    "source": "7a07f849"
+  },
+  "word/der Auslöser/meaning": {
+    "text": "le déclencheur",
+    "source": "c8454ec1"
+  },
+  "word/der Brennstoff/exampleTranslation": {
+    "text": "Le bois est un vieux combustible.",
+    "source": "ae631250"
+  },
+  "word/der Brennstoff/meaning": {
+    "text": "le combustible",
+    "source": "a5a7a487"
+  },
+  "word/der Energieträger/exampleTranslation": {
+    "text": "Le charbon a longtemps été la principale source d’énergie.",
+    "source": "73a874ba"
+  },
+  "word/der Energieträger/meaning": {
+    "text": "la source d’énergie (matière)",
+    "source": "9ca82b76"
+  },
+  "word/der Kipppunkt/exampleTranslation": {
+    "text": "Les chercheurs mettent en garde contre un point de bascule climatique.",
+    "source": "dc5535f6"
+  },
+  "word/der Kipppunkt/meaning": {
+    "text": "le point de bascule",
+    "source": "cd6afac5"
+  },
+  "word/der Verursacher/exampleTranslation": {
+    "text": "Le responsable doit payer les dégâts.",
+    "source": "507ded37"
+  },
+  "word/der Verursacher/meaning": {
+    "text": "le responsable (d’un dommage)",
+    "source": "2a92a9fe"
+  },
+  "word/die Emission/exampleTranslation": {
+    "text": "Cette installation réduit les émissions de gaz.",
+    "source": "5c06c4b1"
+  },
+  "word/die Emission/meaning": {
+    "text": "l’émission (de gaz)",
+    "source": "c86d3ae8"
+  },
+  "word/die Kernkraft/exampleTranslation": {
+    "text": "On se dispute depuis longtemps sur l’énergie nucléaire.",
+    "source": "63bc8c9d"
+  },
+  "word/die Kernkraft/meaning": {
+    "text": "l’énergie nucléaire",
+    "source": "0d6d7640"
+  },
+  "word/die Korrelation/exampleTranslation": {
+    "text": "Une corrélation n’est pas encore une preuve.",
+    "source": "2c0498f7"
+  },
+  "word/die Korrelation/meaning": {
+    "text": "la corrélation",
+    "source": "ae8d8621"
+  },
+  "word/die Wechselwirkung/exampleTranslation": {
+    "text": "Il existe une interaction entre le corps et l’esprit.",
+    "source": "fa7767ec"
+  },
+  "word/die Wechselwirkung/meaning": {
+    "text": "l’interaction",
+    "source": "a46264f8"
+  },
+  "word/klimaneutral/exampleTranslation": {
+    "text": "La ville veut devenir neutre pour le climat d’ici 2040.",
+    "source": "6fee15e9"
+  },
+  "word/klimaneutral/meaning": {
+    "text": "neutre pour le climat",
+    "source": "3730be21"
+  },
+  "word/korrelieren/exampleTranslation": {
+    "text": "La taille et le poids sont généralement corrélés.",
+    "source": "b55be243"
+  },
+  "word/korrelieren/meaning": {
+    "text": "être corrélé",
+    "source": "5446b020"
+  },
+  "word/ursächlich/exampleTranslation": {
+    "text": "Le stress était à l’origine de sa maladie.",
+    "source": "ab225e29"
+  },
+  "word/ursächlich/meaning": {
+    "text": "causal, à l’origine de",
+    "source": "5d86e7be"
+  },
+  "word/verursachen/exampleTranslation": {
+    "text": "Les voitures font beaucoup de bruit.",
+    "source": "4cda17b9"
+  },
+  "word/verursachen/meaning": {
+    "text": "causer, provoquer (un dommage)",
+    "source": "417e57e4"
+  }
+}

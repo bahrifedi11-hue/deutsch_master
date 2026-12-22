@@ -1,0 +1,414 @@
+{
+  "c1-29-text-reference/examples/0/translation": {
+    "text": "Il existe plusieurs études à ce sujet.",
+    "source": "5ba7d7b5"
+  },
+  "c1-29-text-reference/examples/1/translation": {
+    "text": "En outre, le revenu joue un rôle.",
+    "source": "a1735ca2"
+  },
+  "c1-29-text-reference/examples/2/translation": {
+    "text": "Il s’agit de liberté et de sécurité. Pour beaucoup, la seconde est plus importante.",
+    "source": "0026b0d7"
+  },
+  "c1-29-text-reference/examples/3/translation": {
+    "text": "Quelques personnes sont passées.",
+    "source": "c44d5ef3"
+  },
+  "c1-29-text-reference/examples/4/translation": {
+    "text": "Les loyers augmentent. Ce problème touche aussi la classe moyenne.",
+    "source": "076a4c63"
+  },
+  "c1-29-text-reference/exercises/0/explanation": {
+    "text": "L’argent est le dernier de la liste : [[Letzteres]].",
+    "source": "9ebd3225"
+  },
+  "c1-29-text-reference/exercises/0/translation": {
+    "text": "Il a du courage et de l’argent. Ce dernier, il l’a hérité de son père : 5000 euros.",
+    "source": "7cb94361"
+  },
+  "c1-29-text-reference/exercises/1/explanation": {
+    "text": "Il annonce ce qui vient après les deux-points.",
+    "source": "27ae6db5"
+  },
+  "c1-29-text-reference/exercises/1/translation": {
+    "text": "Je voudrais dire ceci : nous avons gagné !",
+    "source": "68edd5e1"
+  },
+  "c1-29-text-reference/exercises/2/explanation": {
+    "text": "Un nom général qui résume ce qui précède : une évolution continue.",
+    "source": "7fca9e06"
+  },
+  "c1-29-text-reference/exercises/2/prompt": {
+    "text": "Par quoi remplacer la première phrase ?",
+    "source": "23da8dd6"
+  },
+  "c1-29-text-reference/exercises/3/explanation": {
+    "text": "Le mot de liaison d’abord, puis le verbe.",
+    "source": "08b38cfb"
+  },
+  "c1-29-text-reference/exercises/3/translation": {
+    "text": "De plus, on manque de professeurs.",
+    "source": "2dd742bb"
+  },
+  "c1-29-text-reference/exercises/4/explanation": {
+    "text": "Un renvoi vers l’avant, écrit avec une majuscule.",
+    "source": "3f1a4f89"
+  },
+  "c1-29-text-reference/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Beachten Sie ___: Rauchen ist verboten.]] (ce qui suit)",
+    "source": "9ac26456"
+  },
+  "c1-29-text-reference/quiz/0/translation": {
+    "text": "Elle parle turc et russe. La première langue, elle l’a apprise dès l’enfance, à la maison, à Ankara.",
+    "source": "5e40ab31"
+  },
+  "c1-29-text-reference/quiz/1/translation": {
+    "text": "Lisez ce qui suit, s’il vous plaît : pages 5 à 9.",
+    "source": "adfd0f48"
+  },
+  "c1-29-text-reference/quiz/2/translation": {
+    "text": "Dans le nord, il pleut beaucoup. En revanche, le sud est très sec.",
+    "source": "347639be"
+  },
+  "c1-29-text-reference/quiz/3/prompt": {
+    "text": "Par quoi remplacer la première phrase ?",
+    "source": "23da8dd6"
+  },
+  "c1-29-text-reference/quiz/4/translation": {
+    "text": "J’ai encore une question à ce sujet.",
+    "source": "9c9770d1"
+  },
+  "c1-29-text-reference/sections/0/body": {
+    "text": "[[dieser]] proche · [[jener]] éloigné · [[Ersteres]] le premier · [[Letzteres]] le second (le dernier) · [[besagter]] déjà cité :",
+    "source": "efa04514"
+  },
+  "c1-29-text-reference/sections/0/phrases/0/translation": {
+    "text": "Il y a le bus et le train. Ce dernier est plus rapide.",
+    "source": "49286de7"
+  },
+  "c1-29-text-reference/sections/0/phrases/1/translation": {
+    "text": "Il collectionne les montres et les livres ; la première activité coûte cher.",
+    "source": "9d521105"
+  },
+  "c1-29-text-reference/sections/0/title": {
+    "text": "Vers l’arrière",
+    "source": "b57d9ec3"
+  },
+  "c1-29-text-reference/sections/1/body": {
+    "text": "[[Folgendes]] et [[dies]] annoncent ce qui vient après les deux-points :",
+    "source": "78a39157"
+  },
+  "c1-29-text-reference/sections/1/phrases/0/translation": {
+    "text": "Notez, s’il vous plaît, ce qui suit : les portes ferment à huit heures.",
+    "source": "12e767d8"
+  },
+  "c1-29-text-reference/sections/1/title": {
+    "text": "Vers l’avant",
+    "source": "d9eee883"
+  },
+  "c1-29-text-reference/sections/2/body": {
+    "text": "[[darüber hinaus]] de plus, en outre · [[demgegenüber]] en revanche · [[hierzu]] à ce sujet · [[dabei]] pourtant / en même temps :",
+    "source": "41476162"
+  },
+  "c1-29-text-reference/sections/2/phrases/0/translation": {
+    "text": "Les villes grandissent. En revanche, les villages perdent des habitants.",
+    "source": "707b3ec5"
+  },
+  "c1-29-text-reference/sections/2/title": {
+    "text": "Des liens entre les paragraphes",
+    "source": "2f36c2ba"
+  },
+  "c1-29-text-reference/sections/3/body": {
+    "text": "Au lieu de répéter le mot, on utilise un nom général : [[dieser Vorgang, diese Entwicklung, dieses Problem]] :",
+    "source": "41c71de9"
+  },
+  "c1-29-text-reference/sections/3/phrases/0/translation": {
+    "text": "De plus en plus de gens vivent seuls. Cette évolution a commencé il y a des décennies.",
+    "source": "e1058a9d"
+  },
+  "c1-29-text-reference/sections/3/title": {
+    "text": "Remplacer le nom",
+    "source": "1e45c61a"
+  },
+  "c1-29-text-reference/support/0/explanation": {
+    "text": "[[Letzteres]] = le dernier cité.",
+    "source": "b6a16edd"
+  },
+  "c1-29-text-reference/support/0/prompt": {
+    "text": "Que désigne [[Letzteres]] ?",
+    "source": "55d26f4a"
+  },
+  "c1-29-text-reference/support/1/explanation": {
+    "text": "Le premier cité : [[Gold]].",
+    "source": "f370d88c"
+  },
+  "c1-29-text-reference/support/1/prompt": {
+    "text": "Complète avec un seul mot : [[Gold und Silber: ___ ist gelb.]] (le premier)",
+    "source": "fca5645b"
+  },
+  "c1-29-text-reference/support/10/explanation": {
+    "text": "Le licenciement est une décision : [[Entscheidung]].",
+    "source": "990d0f06"
+  },
+  "c1-29-text-reference/support/10/prompt": {
+    "text": "Par quoi remplacer la première phrase ?",
+    "source": "23da8dd6"
+  },
+  "c1-29-text-reference/support/11/answer": {
+    "text": "pour éviter les répétitions et relier les phrases",
+    "source": "bdbc4404"
+  },
+  "c1-29-text-reference/support/11/distractors/0": {
+    "text": "pour allonger le texte",
+    "source": "8451e3de"
+  },
+  "c1-29-text-reference/support/11/distractors/1": {
+    "text": "pour cacher le sens",
+    "source": "9309bf03"
+  },
+  "c1-29-text-reference/support/11/explanation": {
+    "text": "C’est ainsi que le texte devient cohérent.",
+    "source": "ef50624f"
+  },
+  "c1-29-text-reference/support/11/prompt": {
+    "text": "Pourquoi remplace-t-on le nom par un synonyme ou un nom général ?",
+    "source": "929a307b"
+  },
+  "c1-29-text-reference/support/12/explanation": {
+    "text": "Le manque de logements est un problème.",
+    "source": "abd0d064"
+  },
+  "c1-29-text-reference/support/12/prompt": {
+    "text": "Par quoi remplacer la première phrase ?",
+    "source": "23da8dd6"
+  },
+  "c1-29-text-reference/support/13/explanation": {
+    "text": "D’abord l’objet, puis le verbe, puis le sujet.",
+    "source": "869effef"
+  },
+  "c1-29-text-reference/support/13/translation": {
+    "text": "La seconde chose me paraît particulièrement importante.",
+    "source": "9c8e6bf0"
+  },
+  "c1-29-text-reference/support/14/explanation": {
+    "text": "L’eau est citée en dernier.",
+    "source": "149ddccf"
+  },
+  "c1-29-text-reference/support/14/translation": {
+    "text": "Elle a acheté du vin et de l’eau. Elle n’a bu elle-même que la seconde, car elle n’aime pas l’alcool.",
+    "source": "0db283c2"
+  },
+  "c1-29-text-reference/support/2/explanation": {
+    "text": "Un renvoi à un homme dont on vient de parler.",
+    "source": "358d053b"
+  },
+  "c1-29-text-reference/support/2/translation": {
+    "text": "Un homme est entré. Cet homme portait un chapeau rouge.",
+    "source": "f8a2e6f0"
+  },
+  "c1-29-text-reference/support/3/answer": {
+    "text": "ce qui va suivre",
+    "source": "1cdf2f46"
+  },
+  "c1-29-text-reference/support/3/distractors/0": {
+    "text": "ce qui précède",
+    "source": "f62ae94e"
+  },
+  "c1-29-text-reference/support/3/distractors/1": {
+    "text": "quelque chose hors du texte",
+    "source": "dbccf1e3"
+  },
+  "c1-29-text-reference/support/3/explanation": {
+    "text": "Il est souvent suivi de deux-points.",
+    "source": "7a4d4fbb"
+  },
+  "c1-29-text-reference/support/3/prompt": {
+    "text": "Que désigne [[Folgendes]] ?",
+    "source": "42b29973"
+  },
+  "c1-29-text-reference/support/4/explanation": {
+    "text": "L’explication vient après les deux-points.",
+    "source": "b2c755e1"
+  },
+  "c1-29-text-reference/support/4/translation": {
+    "text": "Voici ce qui s’est passé : le chien a mangé le gâteau.",
+    "source": "c3142b1f"
+  },
+  "c1-29-text-reference/support/5/explanation": {
+    "text": "[[Folgendes]] avant le Partizip II, et l’explication ensuite.",
+    "source": "166810e9"
+  },
+  "c1-29-text-reference/support/5/translation": {
+    "text": "Voici ce qui m’est arrivé hier.",
+    "source": "ac3295d0"
+  },
+  "c1-29-text-reference/support/6/explanation": {
+    "text": "On ajoute un autre avantage : [[darüber hinaus]].",
+    "source": "60258555"
+  },
+  "c1-29-text-reference/support/6/translation": {
+    "text": "La maison est grande. De plus, elle a un jardin.",
+    "source": "12e09601"
+  },
+  "c1-29-text-reference/support/7/answer": {
+    "text": "le contraste entre deux choses",
+    "source": "2d9f9509"
+  },
+  "c1-29-text-reference/support/7/distractors/0": {
+    "text": "L’ajout",
+    "source": "fc9b40a0"
+  },
+  "c1-29-text-reference/support/7/distractors/1": {
+    "text": "la cause",
+    "source": "fca35234"
+  },
+  "c1-29-text-reference/support/7/explanation": {
+    "text": "[[demgegenüber]] = en revanche.",
+    "source": "035ab0f7"
+  },
+  "c1-29-text-reference/support/7/prompt": {
+    "text": "Qu’exprime [[demgegenüber]] ?",
+    "source": "b87149ef"
+  },
+  "c1-29-text-reference/support/8/explanation": {
+    "text": "[[hierzu]] = à ce sujet.",
+    "source": "2686fbe0"
+  },
+  "c1-29-text-reference/support/8/prompt": {
+    "text": "Complète avec un seul mot : [[Das Thema ist wichtig. ___ gibt es viele Studien.]] (à ce sujet, commence par hier)",
+    "source": "7b7c5939"
+  },
+  "c1-29-text-reference/support/9/explanation": {
+    "text": "Un nom général qui résume un événement : [[Vorgang]].",
+    "source": "43bb4be6"
+  },
+  "c1-29-text-reference/support/9/translation": {
+    "text": "Beaucoup d’oiseaux partent vers le sud en automne. On peut bien observer ce phénomène.",
+    "source": "5bc069e2"
+  },
+  "c1-29-text-reference/title": {
+    "text": "Les renvois dans le texte",
+    "source": "5a3f3c2d"
+  },
+  "word/Ersteres/exampleTranslation": {
+    "text": "Lire et écrire : la première chose lui est facile.",
+    "source": "a9b0df22"
+  },
+  "word/Ersteres/meaning": {
+    "text": "le premier (des deux cités)",
+    "source": "4c24f731"
+  },
+  "word/Letzteres/exampleTranslation": {
+    "text": "Café ou thé ? Le second, s’il vous plaît.",
+    "source": "006a5a46"
+  },
+  "word/Letzteres/meaning": {
+    "text": "le dernier (des deux cités), le second",
+    "source": "34a24e77"
+  },
+  "word/darüber hinaus/exampleTranslation": {
+    "text": "Il travaille beaucoup et aide en plus à l’association.",
+    "source": "3f1215b3"
+  },
+  "word/darüber hinaus/meaning": {
+    "text": "de plus, en outre",
+    "source": "186e221b"
+  },
+  "word/das Gemeinwohl/exampleTranslation": {
+    "text": "Celui qui paie des impôts sert l’intérêt général.",
+    "source": "853ed57f"
+  },
+  "word/das Gemeinwohl/meaning": {
+    "text": "le bien commun, l’intérêt général",
+    "source": "80fa2a67"
+  },
+  "word/demgegenüber/exampleTranslation": {
+    "text": "Il économise. Elle, en revanche, dépense tout.",
+    "source": "1bf4568e"
+  },
+  "word/demgegenüber/meaning": {
+    "text": "en revanche, par contre",
+    "source": "3c7bb582"
+  },
+  "word/der Individualismus/exampleTranslation": {
+    "text": "L’individualisme est fort en Occident.",
+    "source": "2f9d77f7"
+  },
+  "word/der Individualismus/meaning": {
+    "text": "l’individualisme",
+    "source": "6adce49f"
+  },
+  "word/der Soziologe/exampleTranslation": {
+    "text": "Le sociologue a interrogé 500 familles.",
+    "source": "1577b9ef"
+  },
+  "word/der Soziologe/meaning": {
+    "text": "le sociologue",
+    "source": "b78d1fcf"
+  },
+  "word/der Wertewandel/exampleTranslation": {
+    "text": "L’évolution des valeurs se voit aussi dans le travail.",
+    "source": "5a4ef933"
+  },
+  "word/der Wertewandel/meaning": {
+    "text": "l’évolution des valeurs",
+    "source": "9190106b"
+  },
+  "word/die Individualisierung/exampleTranslation": {
+    "text": "Avec l’individualisation, les familles deviennent plus petites.",
+    "source": "7e530078"
+  },
+  "word/die Individualisierung/meaning": {
+    "text": "l’individualisation",
+    "source": "f9eb2a51"
+  },
+  "word/die Mittelschicht/exampleTranslation": {
+    "text": "La classe moyenne se réduit.",
+    "source": "856bf71c"
+  },
+  "word/die Mittelschicht/meaning": {
+    "text": "la classe moyenne",
+    "source": "db8a338f"
+  },
+  "word/die Oberschicht/exampleTranslation": {
+    "text": "Sa famille appartient à la classe supérieure.",
+    "source": "f2fbd0f9"
+  },
+  "word/die Oberschicht/meaning": {
+    "text": "la classe supérieure",
+    "source": "d6fbc598"
+  },
+  "word/die Soziologie/exampleTranslation": {
+    "text": "La sociologie étudie notre vie en société.",
+    "source": "ae1d9dbc"
+  },
+  "word/die Soziologie/meaning": {
+    "text": "la sociologie",
+    "source": "0f730318"
+  },
+  "word/die Soziologin/exampleTranslation": {
+    "text": "La sociologue fait des recherches sur l’amitié.",
+    "source": "d182921e"
+  },
+  "word/die Soziologin/meaning": {
+    "text": "la sociologue",
+    "source": "e82a227a"
+  },
+  "word/die soziale Schicht/exampleTranslation": {
+    "text": "La classe sociale influence l’éducation.",
+    "source": "89d4fc1d"
+  },
+  "word/die soziale Schicht/meaning": {
+    "text": "la classe sociale",
+    "source": "c40115eb"
+  },
+  "word/hierzu/exampleTranslation": {
+    "text": "Je ne veux rien dire à ce sujet.",
+    "source": "c3d8ddce"
+  },
+  "word/hierzu/meaning": {
+    "text": "à ce sujet",
+    "source": "7f904a4a"
+  }
+}

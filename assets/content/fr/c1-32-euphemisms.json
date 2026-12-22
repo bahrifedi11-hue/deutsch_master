@@ -1,0 +1,470 @@
+{
+  "c1-32-euphemisms/examples/0/translation": {
+    "text": "Il s’est éteint paisiblement hier.",
+    "source": "96aeeb7e"
+  },
+  "c1-32-euphemisms/examples/1/translation": {
+    "text": "Il ne faudrait pas minimiser le danger.",
+    "source": "727036f4"
+  },
+  "c1-32-euphemisms/examples/2/translation": {
+    "text": "Le « mot indésirable de l’année » est choisi en janvier.",
+    "source": "da55be81"
+  },
+  "c1-32-euphemisms/examples/3/translation": {
+    "text": "« Soucieux des coûts » veut dire ici tout simplement : bon marché.",
+    "source": "558c78e5"
+  },
+  "c1-32-euphemisms/examples/4/translation": {
+    "text": "Les populistes promettent des solutions simples.",
+    "source": "3955e83f"
+  },
+  "c1-32-euphemisms/exercises/0/answer": {
+    "text": "les prix augmentent",
+    "source": "5083eda2"
+  },
+  "c1-32-euphemisms/exercises/0/distractors/0": {
+    "text": "les prix baissent",
+    "source": "55b56b6f"
+  },
+  "c1-32-euphemisms/exercises/0/distractors/1": {
+    "text": "les prix sont publiés",
+    "source": "7b40913a"
+  },
+  "c1-32-euphemisms/exercises/0/explanation": {
+    "text": "[[Preisanpassung]] est un mot adouci pour une hausse de prix.",
+    "source": "5b793608"
+  },
+  "c1-32-euphemisms/exercises/0/prompt": {
+    "text": "Que veut dire l’expression en réalité ?",
+    "source": "1b926617"
+  },
+  "c1-32-euphemisms/exercises/1/explanation": {
+    "text": "Le vrai sens de [[freisetzen]] au travail : [[entlassen]].",
+    "source": "3151b57d"
+  },
+  "c1-32-euphemisms/exercises/1/translation": {
+    "text": "« Freisetzen » sonne mieux que « entlassen ».",
+    "source": "c7d730e4"
+  },
+  "c1-32-euphemisms/exercises/2/explanation": {
+    "text": "Les deux autres évoquent une catastrophe naturelle et font donc peur.",
+    "source": "c5975e2a"
+  },
+  "c1-32-euphemisms/exercises/2/prompt": {
+    "text": "Quel mot est neutre ?",
+    "source": "287ad501"
+  },
+  "c1-32-euphemisms/exercises/3/explanation": {
+    "text": "[[beschönigen]] + Akkusativ = embellir.",
+    "source": "116caf9d"
+  },
+  "c1-32-euphemisms/exercises/3/translation": {
+    "text": "Ce mot embellit la réalité.",
+    "source": "81e88e1c"
+  },
+  "c1-32-euphemisms/exercises/4/explanation": {
+    "text": "Une expression adoucie de la mort : [[einschlafen]].",
+    "source": "211e346a"
+  },
+  "c1-32-euphemisms/exercises/4/prompt": {
+    "text": "Complète avec un seul mot (adouci, au lieu de [[gestorben]]) : [[Sein Opa ist letzte Nacht ___.]] (ein-)",
+    "source": "4804bf28"
+  },
+  "c1-32-euphemisms/quiz/0/prompt": {
+    "text": "Quel mot adouci cache des licenciements ?",
+    "source": "300ac6b2"
+  },
+  "c1-32-euphemisms/quiz/1/answer": {
+    "text": "la situation est difficile",
+    "source": "090a3397"
+  },
+  "c1-32-euphemisms/quiz/1/distractors/0": {
+    "text": "la situation est excellente",
+    "source": "57d3459e"
+  },
+  "c1-32-euphemisms/quiz/1/distractors/1": {
+    "text": "la situation est terminée",
+    "source": "48bad859"
+  },
+  "c1-32-euphemisms/quiz/1/prompt": {
+    "text": "Que veut dire l’expression en réalité ?",
+    "source": "1b926617"
+  },
+  "c1-32-euphemisms/quiz/2/translation": {
+    "text": "Un mot neutre pour « lutte contre les déchets » est « réduction des déchets ».",
+    "source": "4ebef68b"
+  },
+  "c1-32-euphemisms/quiz/3/prompt": {
+    "text": "Quelle question aide à démasquer la propagande ?",
+    "source": "9ae43089"
+  },
+  "c1-32-euphemisms/quiz/4/translation": {
+    "text": "On ne doit pas minimiser le danger.",
+    "source": "ebee7a25"
+  },
+  "c1-32-euphemisms/sections/0/body": {
+    "text": "On l’utilise parfois par politesse ([[verstorben]] au lieu de [[tot]]), et parfois pour cacher la vérité ([[freisetzen]] au lieu de [[entlassen]]) :",
+    "source": "4a6efbb8"
+  },
+  "c1-32-euphemisms/sections/0/phrases/0/translation": {
+    "text": "L’entreprise « libère » 200 employés. = Elle licencie 200 employés.",
+    "source": "5dff4f8f"
+  },
+  "c1-32-euphemisms/sections/0/title": {
+    "text": "Le mot adouci",
+    "source": "8ccc28b1"
+  },
+  "c1-32-euphemisms/sections/1/body": {
+    "text": "[[Preisanpassung]] = une hausse de prix · [[Nullwachstum]] = pas de croissance · [[bildungsfern]] = peu instruit · [[Kollateralschaden]] = des civils tués :",
+    "source": "00696c54"
+  },
+  "c1-32-euphemisms/sections/1/phrases/0/translation": {
+    "text": "En janvier, il y aura un « ajustement des prix ».",
+    "source": "6c9066b5"
+  },
+  "c1-32-euphemisms/sections/1/title": {
+    "text": "Des exemples courants",
+    "source": "d855e6b4"
+  },
+  "c1-32-euphemisms/sections/2/body": {
+    "text": "Le mot lui-même peut contenir un jugement. On compare le mot neutre et le mot chargé :",
+    "source": "90dc5029"
+  },
+  "c1-32-euphemisms/sections/2/phrases/0/translation": {
+    "text": "Le parti parle d’un « déferlement », la statistique de 3000 personnes.",
+    "source": "26809c71"
+  },
+  "c1-32-euphemisms/sections/2/title": {
+    "text": "Des mots chargés",
+    "source": "dc99d26f"
+  },
+  "c1-32-euphemisms/sections/3/body": {
+    "text": "Qui parle ? À qui ? Et pourquoi ce mot plutôt qu’un autre ?",
+    "source": "7088842b"
+  },
+  "c1-32-euphemisms/sections/3/phrases/0/translation": {
+    "text": "Celui qui parle de « sauvetage » cherche l’approbation.",
+    "source": "5e71081a"
+  },
+  "c1-32-euphemisms/sections/3/title": {
+    "text": "Trois questions",
+    "source": "161051ae"
+  },
+  "c1-32-euphemisms/support/0/explanation": {
+    "text": "Une expression adoucie et polie.",
+    "source": "5a68e288"
+  },
+  "c1-32-euphemisms/support/0/prompt": {
+    "text": "Quelle expression adoucie remplace [[alt]] pour les personnes ?",
+    "source": "d661135e"
+  },
+  "c1-32-euphemisms/support/1/explanation": {
+    "text": "Un mot plus doux pour une maison de retraite.",
+    "source": "25d973f2"
+  },
+  "c1-32-euphemisms/support/1/translation": {
+    "text": "On dit « Seniorenresidenz » au lieu de « Altersheim ».",
+    "source": "4a4eb753"
+  },
+  "c1-32-euphemisms/support/10/answer": {
+    "text": "qui parle, et dans quel but ?",
+    "source": "3d1e1ca6"
+  },
+  "c1-32-euphemisms/support/10/distractors/0": {
+    "text": "combien de minutes le discours a-t-il duré ?",
+    "source": "163ac4b5"
+  },
+  "c1-32-euphemisms/support/10/distractors/1": {
+    "text": "de quelle couleur est la salle ?",
+    "source": "a2a71f2c"
+  },
+  "c1-32-euphemisms/support/10/explanation": {
+    "text": "Le but explique le choix du mot.",
+    "source": "5d91170b"
+  },
+  "c1-32-euphemisms/support/10/prompt": {
+    "text": "Que se demande-t-on d’abord face à un discours politique ?",
+    "source": "ca898a08"
+  },
+  "c1-32-euphemisms/support/11/answer": {
+    "text": "il le met entre guillemets ou l’explique",
+    "source": "3c409380"
+  },
+  "c1-32-euphemisms/support/11/distractors/0": {
+    "text": "il le répète tel quel",
+    "source": "e0327a57"
+  },
+  "c1-32-euphemisms/support/11/distractors/1": {
+    "text": "il l’écrit avec une majuscule",
+    "source": "af7ae043"
+  },
+  "c1-32-euphemisms/support/11/explanation": {
+    "text": "Il montre ainsi que ce n’est pas son mot à lui.",
+    "source": "8372e72f"
+  },
+  "c1-32-euphemisms/support/11/prompt": {
+    "text": "Que fait un auteur critique d’un mot chargé ?",
+    "source": "4e61042e"
+  },
+  "c1-32-euphemisms/support/12/answer": {
+    "text": "le mot « sauvetage » attire l’approbation",
+    "source": "533fc1a8"
+  },
+  "c1-32-euphemisms/support/12/distractors/0": {
+    "text": "parce que c’est un colis postal",
+    "source": "e0238ba9"
+  },
+  "c1-32-euphemisms/support/12/distractors/1": {
+    "text": "parce que le montant est faible",
+    "source": "91c6276f"
+  },
+  "c1-32-euphemisms/support/12/explanation": {
+    "text": "L’image positive cache le coût.",
+    "source": "a6cf889a"
+  },
+  "c1-32-euphemisms/support/12/prompt": {
+    "text": "Pourquoi un parti peut-il dire [[Rettungspaket]] ?",
+    "source": "1b8a8d65"
+  },
+  "c1-32-euphemisms/support/13/answer": {
+    "text": "le mot et la réalité qu’il décrit",
+    "source": "6dd89b35"
+  },
+  "c1-32-euphemisms/support/13/distractors/0": {
+    "text": "le mot et sa traduction seulement",
+    "source": "298aec8d"
+  },
+  "c1-32-euphemisms/support/13/distractors/1": {
+    "text": "le mot et sa longueur",
+    "source": "d8d35e53"
+  },
+  "c1-32-euphemisms/support/13/explanation": {
+    "text": "On se demande : que se passe-t-il vraiment ?",
+    "source": "1c758c47"
+  },
+  "c1-32-euphemisms/support/13/prompt": {
+    "text": "Que compare-t-on pour repérer un embellissement ?",
+    "source": "99d81a1b"
+  },
+  "c1-32-euphemisms/support/14/explanation": {
+    "text": "On distingue l’effet du mot et son sens.",
+    "source": "97b01e12"
+  },
+  "c1-32-euphemisms/support/14/translation": {
+    "text": "Ça sonne bien, mais ça veut dire autre chose.",
+    "source": "f495ef93"
+  },
+  "c1-32-euphemisms/support/2/answer": {
+    "text": "par respect et par délicatesse",
+    "source": "4d36905a"
+  },
+  "c1-32-euphemisms/support/2/distractors/0": {
+    "text": "parce que c’est plus court",
+    "source": "fff45449"
+  },
+  "c1-32-euphemisms/support/2/distractors/1": {
+    "text": "parce que le sens est différent",
+    "source": "d70887d1"
+  },
+  "c1-32-euphemisms/support/2/explanation": {
+    "text": "Ici, l’euphémisme est de la politesse, pas une tromperie.",
+    "source": "057d67a1"
+  },
+  "c1-32-euphemisms/support/2/prompt": {
+    "text": "Pourquoi dit-on [[verstorben]] et non [[tot]] ?",
+    "source": "f7ca5920"
+  },
+  "c1-32-euphemisms/support/3/answer": {
+    "text": "tu es licencié",
+    "source": "236552a5"
+  },
+  "c1-32-euphemisms/support/3/distractors/0": {
+    "text": "nous partons en voyage",
+    "source": "6c4f29d7"
+  },
+  "c1-32-euphemisms/support/3/distractors/1": {
+    "text": "nous voulons nous marier",
+    "source": "15a7b179"
+  },
+  "c1-32-euphemisms/support/3/explanation": {
+    "text": "Le langage des entreprises lors d’un licenciement.",
+    "source": "8fc72736"
+  },
+  "c1-32-euphemisms/support/3/prompt": {
+    "text": "Que veut dire l’expression en réalité ?",
+    "source": "1b926617"
+  },
+  "c1-32-euphemisms/support/4/explanation": {
+    "text": "[[null]] = rien.",
+    "source": "d4961d47"
+  },
+  "c1-32-euphemisms/support/4/translation": {
+    "text": "« Croissance zéro » veut dire : l’économie ne croît pas.",
+    "source": "a0b9b029"
+  },
+  "c1-32-euphemisms/support/5/explanation": {
+    "text": "[[verharmlosen]] = minimiser une chose dangereuse.",
+    "source": "6d0e0615"
+  },
+  "c1-32-euphemisms/support/5/prompt": {
+    "text": "Complète avec un verbe : [[„Kleiner Unfall“? Du darfst die Katastrophe nicht ___.]] (minimiser)",
+    "source": "e6a11f73"
+  },
+  "c1-32-euphemisms/support/6/explanation": {
+    "text": "Il donne le nombre et le lieu, sans jugement.",
+    "source": "2fd3ccee"
+  },
+  "c1-32-euphemisms/support/6/prompt": {
+    "text": "Quel titre est neutre ?",
+    "source": "970c2963"
+  },
+  "c1-32-euphemisms/support/7/explanation": {
+    "text": "[[Gerede]] = des bavardages sans intérêt.",
+    "source": "5b3d78aa"
+  },
+  "c1-32-euphemisms/support/7/prompt": {
+    "text": "Quel mot contient un jugement négatif ?",
+    "source": "1de097e4"
+  },
+  "c1-32-euphemisms/support/8/explanation": {
+    "text": "Un mot administratif, sans image effrayante.",
+    "source": "bc255ed5"
+  },
+  "c1-32-euphemisms/support/8/translation": {
+    "text": "Au lieu de « déferlement de demandeurs d’asile », un journal sérieux écrit « hausse des demandes d’asile ».",
+    "source": "1407c550"
+  },
+  "c1-32-euphemisms/support/9/explanation": {
+    "text": "Des mots sans jugement : une discussion objective.",
+    "source": "cd7862c5"
+  },
+  "c1-32-euphemisms/support/9/translation": {
+    "text": "Des mots neutres aident à discuter objectivement.",
+    "source": "e3c60989"
+  },
+  "c1-32-euphemisms/title": {
+    "text": "Les euphémismes et le langage politique",
+    "source": "3ccded12"
+  },
+  "word/beschönigen/exampleTranslation": {
+    "text": "Le rapport ne veut rien enjoliver.",
+    "source": "db4d008f"
+  },
+  "word/beschönigen/meaning": {
+    "text": "embellir, enjoliver (la réalité)",
+    "source": "2854b22e"
+  },
+  "word/das Feindbild/exampleTranslation": {
+    "text": "Celui qui n’a pas de programme a besoin d’un ennemi.",
+    "source": "746a20d1"
+  },
+  "word/das Feindbild/meaning": {
+    "text": "l’image de l’ennemi",
+    "source": "920281c6"
+  },
+  "word/das Unwort/exampleTranslation": {
+    "text": "Un jury choisit chaque année un mot à bannir.",
+    "source": "ec50fa49"
+  },
+  "word/das Unwort/meaning": {
+    "text": "le mot à bannir (blessant ou trompeur)",
+    "source": "06d39e76"
+  },
+  "word/der Euphemismus/exampleTranslation": {
+    "text": "« S’endormir » est un euphémisme pour « mourir ».",
+    "source": "a52d1c29"
+  },
+  "word/der Euphemismus/meaning": {
+    "text": "l’euphémisme",
+    "source": "ffcbb616"
+  },
+  "word/der Populismus/exampleTranslation": {
+    "text": "Le populisme vit de la peur.",
+    "source": "17764d28"
+  },
+  "word/der Populismus/meaning": {
+    "text": "le populisme",
+    "source": "1649570b"
+  },
+  "word/der Populist/exampleTranslation": {
+    "text": "Le populiste dit toujours « le peuple ».",
+    "source": "505a2e00"
+  },
+  "word/der Populist/meaning": {
+    "text": "le populiste",
+    "source": "58419ffc"
+  },
+  "word/die Hetze/exampleTranslation": {
+    "text": "On peut porter plainte contre la haine en ligne.",
+    "source": "ea62cc3b"
+  },
+  "word/die Hetze/meaning": {
+    "text": "l’incitation à la haine",
+    "source": "c849bdc3"
+  },
+  "word/die Manipulation/exampleTranslation": {
+    "text": "La manipulation des chiffres s’est vue tout de suite.",
+    "source": "929e3bba"
+  },
+  "word/die Manipulation/meaning": {
+    "text": "la manipulation",
+    "source": "3a112ea8"
+  },
+  "word/die Propaganda/exampleTranslation": {
+    "text": "En guerre, les deux camps utilisent la propagande.",
+    "source": "0ca7a35d"
+  },
+  "word/die Propaganda/meaning": {
+    "text": "la propagande",
+    "source": "354a5bb3"
+  },
+  "word/die Verharmlosung/exampleTranslation": {
+    "text": "La banalisation de la violence est dangereuse.",
+    "source": "c0614624"
+  },
+  "word/die Verharmlosung/meaning": {
+    "text": "la minimisation, la banalisation (d’un danger)",
+    "source": "0c8466f4"
+  },
+  "word/diffamieren/exampleTranslation": {
+    "text": "Il a essayé de diffamer son adversaire.",
+    "source": "d066a90d"
+  },
+  "word/diffamieren/meaning": {
+    "text": "diffamer",
+    "source": "67fe0734"
+  },
+  "word/manipulieren/exampleTranslation": {
+    "text": "Les images peuvent facilement nous manipuler.",
+    "source": "36fcd073"
+  },
+  "word/manipulieren/meaning": {
+    "text": "manipuler",
+    "source": "e672f184"
+  },
+  "word/populistisch/exampleTranslation": {
+    "text": "Cette revendication est purement populiste.",
+    "source": "8f05b7da"
+  },
+  "word/populistisch/meaning": {
+    "text": "populiste (adjectif)",
+    "source": "8c36fba5"
+  },
+  "word/propagieren/exampleTranslation": {
+    "text": "Le parti veut prôner des solutions simples.",
+    "source": "4e0b5266"
+  },
+  "word/propagieren/meaning": {
+    "text": "prôner, propager (une idée)",
+    "source": "ae5c2427"
+  },
+  "word/verharmlosen/exampleTranslation": {
+    "text": "Beaucoup de gens minimisent les dangers du tabac.",
+    "source": "d1e6a241"
+  },
+  "word/verharmlosen/meaning": {
+    "text": "minimiser, banaliser",
+    "source": "6bda0ace"
+  }
+}

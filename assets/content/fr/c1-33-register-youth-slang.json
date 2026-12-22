@@ -1,0 +1,426 @@
+{
+  "c1-33-register-youth-slang/examples/0/translation": {
+    "text": "Frère, c’était vraiment stylé ! = Mon ami, c’était vraiment bien.",
+    "source": "ce37e663"
+  },
+  "c1-33-register-youth-slang/examples/1/translation": {
+    "text": "Tu as déjà cherché ça sur Google ?",
+    "source": "77adf9a7"
+  },
+  "c1-33-register-youth-slang/examples/2/translation": {
+    "text": "« Fachbegriff » veut dire : un mot qui a un sens fixe dans une spécialité.",
+    "source": "f8647614"
+  },
+  "c1-33-register-youth-slang/examples/3/translation": {
+    "text": "Beaucoup de mots empruntés viennent du latin, par exemple « Fenster ».",
+    "source": "e60cd539"
+  },
+  "c1-33-register-youth-slang/examples/4/translation": {
+    "text": "On ne peut pas arrêter l’évolution de la langue.",
+    "source": "e567a411"
+  },
+  "c1-33-register-youth-slang/exercises/0/explanation": {
+    "text": "[[mega]] dans la langue des jeunes = formidable.",
+    "source": "4d55d739"
+  },
+  "c1-33-register-youth-slang/exercises/0/prompt": {
+    "text": "Quel est l’équivalent en allemand courant ?",
+    "source": "d56c17c5"
+  },
+  "c1-33-register-youth-slang/exercises/1/explanation": {
+    "text": "Un Partizip II régulier : [[ge- … -t]].",
+    "source": "ae31a7a7"
+  },
+  "c1-33-register-youth-slang/exercises/1/translation": {
+    "text": "Hier, elle a cherché le nom sur Google.",
+    "source": "dd0095a2"
+  },
+  "c1-33-register-youth-slang/exercises/2/explanation": {
+    "text": "La situation est officielle : une langue neutre et polie.",
+    "source": "b7629ebe"
+  },
+  "c1-33-register-youth-slang/exercises/2/prompt": {
+    "text": "Quelle phrase convient à une lettre à l’université ?",
+    "source": "83382683"
+  },
+  "c1-33-register-youth-slang/exercises/3/explanation": {
+    "text": "La langue des métiers a besoin d’explications pour le lecteur ordinaire.",
+    "source": "f89aa002"
+  },
+  "c1-33-register-youth-slang/exercises/3/translation": {
+    "text": "Le médecin explique le terme technique très simplement.",
+    "source": "b97561f6"
+  },
+  "c1-33-register-youth-slang/exercises/4/explanation": {
+    "text": "Les mots en [[-ing]] venus de l’anglais sont en général neutres : [[das Meeting]].",
+    "source": "4ce77466"
+  },
+  "c1-33-register-youth-slang/exercises/4/prompt": {
+    "text": "Complète avec un article : [[___ Meeting beginnt um neun.]]",
+    "source": "9f79e188"
+  },
+  "c1-33-register-youth-slang/quiz/0/prompt": {
+    "text": "Quel est l’équivalent en allemand courant ?",
+    "source": "d56c17c5"
+  },
+  "c1-33-register-youth-slang/quiz/1/translation": {
+    "text": "Le technicien dit « Defekt », mais aux clients il explique : « L’appareil est cassé. »",
+    "source": "20c57ad8"
+  },
+  "c1-33-register-youth-slang/quiz/2/translation": {
+    "text": "Il a mis le fichier sur le serveur.",
+    "source": "971e0cf0"
+  },
+  "c1-33-register-youth-slang/quiz/3/answer": {
+    "text": "entre jeunes amis",
+    "source": "0145b916"
+  },
+  "c1-33-register-youth-slang/quiz/3/distractors/0": {
+    "text": "à un entretien d’embauche",
+    "source": "9c460eae"
+  },
+  "c1-33-register-youth-slang/quiz/3/distractors/1": {
+    "text": "dans une lettre au tribunal",
+    "source": "04911c09"
+  },
+  "c1-33-register-youth-slang/quiz/3/prompt": {
+    "text": "Où cette phrase convient-elle ?",
+    "source": "63983ebc"
+  },
+  "c1-33-register-youth-slang/quiz/4/translation": {
+    "text": "Les jeunes inventent sans cesse de nouveaux mots.",
+    "source": "2481f67e"
+  },
+  "c1-33-register-youth-slang/sections/0/body": {
+    "text": "Elle change toutes les quelques années. On la comprend, mais on ne l’utilise pas dans une lettre officielle :",
+    "source": "2353fc3f"
+  },
+  "c1-33-register-youth-slang/sections/0/phrases/0/translation": {
+    "text": "C’est trop ouf ! = C’est très impressionnant.",
+    "source": "3fc9bbbe"
+  },
+  "c1-33-register-youth-slang/sections/0/phrases/1/translation": {
+    "text": "Relax ! = Calme-toi.",
+    "source": "d7c9f2bb"
+  },
+  "c1-33-register-youth-slang/sections/0/title": {
+    "text": "La langue des jeunes",
+    "source": "989718f2"
+  },
+  "c1-33-register-youth-slang/sections/1/body": {
+    "text": "Un seul terme pour un seul sens. Pour le lecteur ordinaire, on ajoute une explication :",
+    "source": "71956bf3"
+  },
+  "c1-33-register-youth-slang/sections/1/phrases/0/translation": {
+    "text": "Le patient a une « Fraktur », c’est-à-dire un os cassé.",
+    "source": "9f24fb38"
+  },
+  "c1-33-register-youth-slang/sections/1/title": {
+    "text": "La langue des métiers",
+    "source": "173acd3a"
+  },
+  "c1-33-register-youth-slang/sections/2/body": {
+    "text": "Le verbe se conjugue à l’allemande : [[ich google, du googelst, er hat gegoogelt, sie hat gedownloadet]]. Et le nom prend un article et un pluriel : [[das Meeting, die Meetings]] :",
+    "source": "cbe9d909"
+  },
+  "c1-33-register-youth-slang/sections/2/phrases/0/translation": {
+    "text": "J’ai téléchargé le fichier hier. (On emploie les deux formes [[gedownloadet]] et [[downgeloadet]])",
+    "source": "74ef1da6"
+  },
+  "c1-33-register-youth-slang/sections/2/title": {
+    "text": "Des mots anglais en allemand",
+    "source": "cab4734c"
+  },
+  "c1-33-register-youth-slang/sections/3/body": {
+    "text": "On se demande toujours : le lecteur comprend-il ce mot ? Et convient-il à la situation ?",
+    "source": "0186bfb0"
+  },
+  "c1-33-register-youth-slang/sections/3/phrases/0/translation": {
+    "text": "Avec les collègues : [[Update]], dans une lettre aux clients : [[Aktualisierung]].",
+    "source": "d387e443"
+  },
+  "c1-33-register-youth-slang/sections/3/title": {
+    "text": "À qui parle-t-on ?",
+    "source": "fe38e36c"
+  },
+  "c1-33-register-youth-slang/support/0/explanation": {
+    "text": "[[krass]] = incroyable, en bien ou en mal.",
+    "source": "e359613a"
+  },
+  "c1-33-register-youth-slang/support/0/prompt": {
+    "text": "Quel est l’équivalent en allemand courant ?",
+    "source": "d56c17c5"
+  },
+  "c1-33-register-youth-slang/support/1/answer": {
+    "text": "elle change vite",
+    "source": "779f5489"
+  },
+  "c1-33-register-youth-slang/support/1/distractors/0": {
+    "text": "elle ne change jamais",
+    "source": "311e8270"
+  },
+  "c1-33-register-youth-slang/support/1/distractors/1": {
+    "text": "on l’écrit dans les lois",
+    "source": "90e583c6"
+  },
+  "c1-33-register-youth-slang/support/1/explanation": {
+    "text": "Le mot d’aujourd’hui peut sembler vieux dans cinq ans.",
+    "source": "39083454"
+  },
+  "c1-33-register-youth-slang/support/1/prompt": {
+    "text": "Que sait-on de la langue des jeunes ?",
+    "source": "ed1f1f90"
+  },
+  "c1-33-register-youth-slang/support/10/explanation": {
+    "text": "Un mot allemand que tout le monde comprend.",
+    "source": "101e9be1"
+  },
+  "c1-33-register-youth-slang/support/10/prompt": {
+    "text": "Quel mot convient mieux à une annonce destinée aux personnes âgées ?",
+    "source": "9dcabb2f"
+  },
+  "c1-33-register-youth-slang/support/11/explanation": {
+    "text": "La situation est officielle.",
+    "source": "11b726b8"
+  },
+  "c1-33-register-youth-slang/support/11/prompt": {
+    "text": "Quelle phrase convient à un entretien d’embauche ?",
+    "source": "51718863"
+  },
+  "c1-33-register-youth-slang/support/12/explanation": {
+    "text": "La formule officielle : [[Sehr geehrte Damen und Herren]].",
+    "source": "a40e3b86"
+  },
+  "c1-33-register-youth-slang/support/12/translation": {
+    "text": "Dans une lettre à la banque, on n’écrit pas « Hi Leute », mais « Sehr geehrte Damen und Herren ».",
+    "source": "f7576820"
+  },
+  "c1-33-register-youth-slang/support/13/answer": {
+    "text": "quand elle apparaît pour la première fois dans le texte",
+    "source": "d285177f"
+  },
+  "c1-33-register-youth-slang/support/13/distractors/0": {
+    "text": "seulement à la fin du texte",
+    "source": "af110f65"
+  },
+  "c1-33-register-youth-slang/support/13/distractors/1": {
+    "text": "on ne l’explique jamais",
+    "source": "f7233509"
+  },
+  "c1-33-register-youth-slang/support/13/explanation": {
+    "text": "Le lecteur a besoin de l’explication dès le début.",
+    "source": "4a666fe0"
+  },
+  "c1-33-register-youth-slang/support/13/prompt": {
+    "text": "Quand explique-t-on une abréviation ?",
+    "source": "fa9fb1c3"
+  },
+  "c1-33-register-youth-slang/support/14/explanation": {
+    "text": "On se demande toujours : qui est le lecteur ?",
+    "source": "28c87147"
+  },
+  "c1-33-register-youth-slang/support/14/translation": {
+    "text": "Ma mamie ne comprend pas ces mots.",
+    "source": "6c4b20f0"
+  },
+  "c1-33-register-youth-slang/support/2/explanation": {
+    "text": "[[chill mal]] = calme-toi : le contraire de [[sich aufregen]].",
+    "source": "bc9d67cd"
+  },
+  "c1-33-register-youth-slang/support/2/translation": {
+    "text": "Relax ! Pas besoin de t’énerver comme ça.",
+    "source": "bab8877e"
+  },
+  "c1-33-register-youth-slang/support/3/answer": {
+    "text": "à avoir un seul sens précis pour tous",
+    "source": "6ce144b1"
+  },
+  "c1-33-register-youth-slang/support/3/distractors/0": {
+    "text": "à allonger le texte",
+    "source": "05966cb6"
+  },
+  "c1-33-register-youth-slang/support/3/distractors/1": {
+    "text": "à cacher les erreurs",
+    "source": "2d795cf7"
+  },
+  "c1-33-register-youth-slang/support/3/explanation": {
+    "text": "Un terme = un sens.",
+    "source": "22a0a490"
+  },
+  "c1-33-register-youth-slang/support/3/prompt": {
+    "text": "À quoi sert un terme technique dans un métier ?",
+    "source": "d29ae379"
+  },
+  "c1-33-register-youth-slang/support/4/explanation": {
+    "text": "Pour le patient, des mots qu’il comprend.",
+    "source": "22dd786b"
+  },
+  "c1-33-register-youth-slang/support/4/prompt": {
+    "text": "Comment le médecin l’explique-t-il au patient ?",
+    "source": "0174b425"
+  },
+  "c1-33-register-youth-slang/support/5/explanation": {
+    "text": "Le lecteur ordinaire ne connaît pas le terme.",
+    "source": "dd3ff48f"
+  },
+  "c1-33-register-youth-slang/support/5/translation": {
+    "text": "Un terme technique a besoin d’une explication pour les non-spécialistes.",
+    "source": "c0481aa8"
+  },
+  "c1-33-register-youth-slang/support/6/explanation": {
+    "text": "Le verbe se conjugue à l’allemande : [[gemailt]].",
+    "source": "34cf4177"
+  },
+  "c1-33-register-youth-slang/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "c1-33-register-youth-slang/support/7/explanation": {
+    "text": "Beaucoup de mots venus de l’anglais ont un pluriel en [[-s]].",
+    "source": "883e38bf"
+  },
+  "c1-33-register-youth-slang/support/7/prompt": {
+    "text": "Complète avec le pluriel : [[Heute habe ich drei ___.]] (das Meeting)",
+    "source": "49237ab0"
+  },
+  "c1-33-register-youth-slang/support/8/explanation": {
+    "text": "Avec [[du]] : [[googelst]].",
+    "source": "918070c3"
+  },
+  "c1-33-register-youth-slang/support/8/translation": {
+    "text": "Tu cherches tout sur Google au lieu de me demander.",
+    "source": "ae057916"
+  },
+  "c1-33-register-youth-slang/support/9/explanation": {
+    "text": "L’équivalent allemand de [[downloaden]] : [[herunterladen]].",
+    "source": "0569b5d7"
+  },
+  "c1-33-register-youth-slang/support/9/translation": {
+    "text": "Il a téléchargé le programme hier.",
+    "source": "47449c0a"
+  },
+  "c1-33-register-youth-slang/title": {
+    "text": "La langue des jeunes et la langue des métiers",
+    "source": "1b27d330"
+  },
+  "word/aussterben/exampleTranslation": {
+    "text": "Beaucoup de langues vont bientôt disparaître.",
+    "source": "c7102df9"
+  },
+  "word/aussterben/meaning": {
+    "text": "disparaître, s’éteindre (espèce, langue)",
+    "source": "00599d33"
+  },
+  "word/das Lehnwort/exampleTranslation": {
+    "text": "« Kaffee » est un mot emprunté à l’arabe.",
+    "source": "229c023d"
+  },
+  "word/das Lehnwort/meaning": {
+    "text": "le mot emprunté, l’emprunt",
+    "source": "f60e7bd3"
+  },
+  "word/das Modewort/exampleTranslation": {
+    "text": "« Durable » est devenu un mot à la mode.",
+    "source": "49df375d"
+  },
+  "word/das Modewort/meaning": {
+    "text": "le mot à la mode",
+    "source": "fa27f3d7"
+  },
+  "word/der Anglizismus/exampleTranslation": {
+    "text": "« Meeting » est un anglicisme.",
+    "source": "6ac9e91b"
+  },
+  "word/der Anglizismus/meaning": {
+    "text": "l’anglicisme",
+    "source": "2c560080"
+  },
+  "word/der Fachbegriff/exampleTranslation": {
+    "text": "Je ne connais pas ce terme technique.",
+    "source": "e264a305"
+  },
+  "word/der Fachbegriff/meaning": {
+    "text": "le terme technique",
+    "source": "60edfe35"
+  },
+  "word/der Jargon/exampleTranslation": {
+    "text": "Le jargon de la Bourse m’est étranger.",
+    "source": "203461cc"
+  },
+  "word/der Jargon/meaning": {
+    "text": "le jargon",
+    "source": "68a61787"
+  },
+  "word/der Sprachgebrauch/exampleTranslation": {
+    "text": "Le Duden décrit l’usage de la langue.",
+    "source": "19a26f9a"
+  },
+  "word/der Sprachgebrauch/meaning": {
+    "text": "l’usage de la langue",
+    "source": "5619619e"
+  },
+  "word/der Sprachpurist/exampleTranslation": {
+    "text": "Le puriste déteste chaque mot anglais.",
+    "source": "ba103e1c"
+  },
+  "word/der Sprachpurist/meaning": {
+    "text": "le puriste (de la langue)",
+    "source": "a9ae1222"
+  },
+  "word/der Sprachwandel/exampleTranslation": {
+    "text": "La langue a toujours évolué.",
+    "source": "466e48bd"
+  },
+  "word/der Sprachwandel/meaning": {
+    "text": "l’évolution de la langue",
+    "source": "9d62a64d"
+  },
+  "word/die Abkürzung/exampleTranslation": {
+    "text": "Que veut dire l’abréviation « usw. » ?",
+    "source": "4cf05c25"
+  },
+  "word/die Abkürzung/meaning": {
+    "text": "l’abréviation",
+    "source": "4d8d2bd5"
+  },
+  "word/die Fachsprache/exampleTranslation": {
+    "text": "La langue des médecins est difficile.",
+    "source": "51b90e0c"
+  },
+  "word/die Fachsprache/meaning": {
+    "text": "la langue de spécialité",
+    "source": "efca99cb"
+  },
+  "word/die Jugendsprache/exampleTranslation": {
+    "text": "La langue des jeunes est souvent drôle.",
+    "source": "3a53a17a"
+  },
+  "word/die Jugendsprache/meaning": {
+    "text": "la langue des jeunes",
+    "source": "989718f2"
+  },
+  "word/die Minderheitensprache/exampleTranslation": {
+    "text": "Le sorabe est une langue minoritaire en Allemagne.",
+    "source": "822d9df6"
+  },
+  "word/die Minderheitensprache/meaning": {
+    "text": "la langue minoritaire",
+    "source": "9fe1dff2"
+  },
+  "word/die Sprachpflege/exampleTranslation": {
+    "text": "L’association s’occupe de la défense de la langue.",
+    "source": "8df67e15"
+  },
+  "word/die Sprachpflege/meaning": {
+    "text": "la défense de la langue",
+    "source": "a5556634"
+  },
+  "word/eindeutschen/exampleTranslation": {
+    "text": "On voulait germaniser « E-Mail » en « E-Post ».",
+    "source": "6269eb59"
+  },
+  "word/eindeutschen/meaning": {
+    "text": "germaniser (un mot)",
+    "source": "cf454686"
+  }
+}

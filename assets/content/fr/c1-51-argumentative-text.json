@@ -1,0 +1,422 @@
+{
+  "c1-51-argumentative-text/examples/0/translation": {
+    "text": "Il est logique de s’interroger d’abord sur les causes.",
+    "source": "88680a69"
+  },
+  "c1-51-argumentative-text/examples/1/translation": {
+    "text": "Enfin et surtout, la confiance des citoyens joue un rôle.",
+    "source": "42acf377"
+  },
+  "c1-51-argumentative-text/examples/2/translation": {
+    "text": "Certes, certains se sentent ainsi plus en sécurité.",
+    "source": "9c5626b2"
+  },
+  "c1-51-argumentative-text/examples/3/translation": {
+    "text": "La liberté des uns s’arrête là où commence celle des autres.",
+    "source": "844d764a"
+  },
+  "c1-51-argumentative-text/examples/4/translation": {
+    "text": "En fin de compte, c’est la juste mesure qui est décisive.",
+    "source": "04b3bb3f"
+  },
+  "c1-51-argumentative-text/exercises/0/explanation": {
+    "text": "Le modèle : [[dem ist entgegenzuhalten, dass]].",
+    "source": "e87cb8c3"
+  },
+  "c1-51-argumentative-text/exercises/0/translation": {
+    "text": "On peut objecter que les caméras aussi font des erreurs.",
+    "source": "2933dd07"
+  },
+  "c1-51-argumentative-text/exercises/1/answer": {
+    "text": "thèse, arguments, réfutation, position",
+    "source": "f9c6cd25"
+  },
+  "c1-51-argumentative-text/exercises/1/distractors/0": {
+    "text": "position, blague, thèse, arguments",
+    "source": "f1f0121a"
+  },
+  "c1-51-argumentative-text/exercises/1/distractors/1": {
+    "text": "seulement l’argument adverse",
+    "source": "b0d0ec46"
+  },
+  "c1-51-argumentative-text/exercises/1/explanation": {
+    "text": "On conduit le lecteur pas à pas vers la position.",
+    "source": "393baa8e"
+  },
+  "c1-51-argumentative-text/exercises/1/prompt": {
+    "text": "Quel est le meilleur ordre pour le texte ?",
+    "source": "0cf60468"
+  },
+  "c1-51-argumentative-text/exercises/2/explanation": {
+    "text": "[[es liegt nahe]] = c’est logique.",
+    "source": "931ade24"
+  },
+  "c1-51-argumentative-text/exercises/2/translation": {
+    "text": "Il est logique d’interroger les citoyens eux-mêmes.",
+    "source": "b720c4af"
+  },
+  "c1-51-argumentative-text/exercises/3/explanation": {
+    "text": "[[hinzu kommt, dass]] ajoute un argument.",
+    "source": "ed7d3915"
+  },
+  "c1-51-argumentative-text/exercises/3/translation": {
+    "text": "À cela s’ajoute que la technique est chère.",
+    "source": "ef611dec"
+  },
+  "c1-51-argumentative-text/exercises/4/explanation": {
+    "text": "[[nicht zuletzt]] introduit un argument important.",
+    "source": "d172968a"
+  },
+  "c1-51-argumentative-text/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Nicht ___ geht es um Vertrauen.]] (enfin et surtout)",
+    "source": "04711ff5"
+  },
+  "c1-51-argumentative-text/quiz/0/translation": {
+    "text": "Il est logique de vérifier les règles.",
+    "source": "ca73ba5d"
+  },
+  "c1-51-argumentative-text/quiz/1/prompt": {
+    "text": "Quelle phrase répond à l’argument adverse ?",
+    "source": "ed9db391"
+  },
+  "c1-51-argumentative-text/quiz/2/prompt": {
+    "text": "Quelle phrase convient comme thèse ?",
+    "source": "dd7d916d"
+  },
+  "c1-51-argumentative-text/quiz/3/prompt": {
+    "text": "Quelle position est nuancée ?",
+    "source": "531d7652"
+  },
+  "c1-51-argumentative-text/quiz/4/translation": {
+    "text": "Enfin et surtout, l’argent joue aussi un rôle.",
+    "source": "e826cb5c"
+  },
+  "c1-51-argumentative-text/sections/0/body": {
+    "text": "La thèse ← les arguments (du plus faible au plus fort) ← l’argument adverse et sa réfutation ← une position nuancée :",
+    "source": "c670b001"
+  },
+  "c1-51-argumentative-text/sections/0/phrases/0/translation": {
+    "text": "Plus de caméras ne signifie pas automatiquement plus de sécurité. (thèse)",
+    "source": "14b2b10d"
+  },
+  "c1-51-argumentative-text/sections/0/title": {
+    "text": "La structure",
+    "source": "01b24214"
+  },
+  "c1-51-argumentative-text/sections/1/body": {
+    "text": "On présente son argument honnêtement, puis on répond :",
+    "source": "c932f507"
+  },
+  "c1-51-argumentative-text/sections/1/phrases/0/translation": {
+    "text": "Les partisans citent des crimes élucidés. On peut objecter que beaucoup de crimes sont élucidés sans caméra.",
+    "source": "69e6ff9b"
+  },
+  "c1-51-argumentative-text/sections/1/title": {
+    "text": "Répondre à l’adversaire",
+    "source": "f0bce842"
+  },
+  "c1-51-argumentative-text/sections/2/body": {
+    "text": "[[nicht zuletzt]] enfin et surtout · [[es liegt nahe, … zu …]] il est logique de · [[hinzu kommt, dass]] à cela s’ajoute que :",
+    "source": "f16756f5"
+  },
+  "c1-51-argumentative-text/sections/2/phrases/0/translation": {
+    "text": "À cela s’ajoute que les installations coûtent cher.",
+    "source": "48e90c0e"
+  },
+  "c1-51-argumentative-text/sections/2/title": {
+    "text": "Les transitions",
+    "source": "3375d9ee"
+  },
+  "c1-51-argumentative-text/sections/3/body": {
+    "text": "Ni « oui » absolu ni « non » absolu, et sans répéter [[ich finde]] :",
+    "source": "90c027f0"
+  },
+  "c1-51-argumentative-text/sections/3/phrases/0/translation": {
+    "text": "Les caméras sont utiles là où il existe un danger concret.",
+    "source": "feee2c5d"
+  },
+  "c1-51-argumentative-text/sections/3/title": {
+    "text": "Une position nuancée",
+    "source": "ea03149d"
+  },
+  "c1-51-argumentative-text/support/0/answer": {
+    "text": "l’avis que le texte défend",
+    "source": "4a5b54d5"
+  },
+  "c1-51-argumentative-text/support/0/distractors/0": {
+    "text": "un exemple tiré de la vie",
+    "source": "5d25146b"
+  },
+  "c1-51-argumentative-text/support/0/distractors/1": {
+    "text": "la bibliographie",
+    "source": "3a4c1477"
+  },
+  "c1-51-argumentative-text/support/0/explanation": {
+    "text": "Une seule phrase claire au début.",
+    "source": "0eb28b83"
+  },
+  "c1-51-argumentative-text/support/0/prompt": {
+    "text": "Qu’est-ce que la thèse ?",
+    "source": "4278e101"
+  },
+  "c1-51-argumentative-text/support/1/answer": {
+    "text": "à la fin des arguments",
+    "source": "e2b6f736"
+  },
+  "c1-51-argumentative-text/support/1/distractors/0": {
+    "text": "dans le titre",
+    "source": "17fecbc3"
+  },
+  "c1-51-argumentative-text/support/1/distractors/1": {
+    "text": "on ne le cite pas",
+    "source": "ec34e836"
+  },
+  "c1-51-argumentative-text/support/1/explanation": {
+    "text": "Ce qu’on lit en dernier reste en mémoire.",
+    "source": "da74c5b4"
+  },
+  "c1-51-argumentative-text/support/1/prompt": {
+    "text": "Où place-t-on en général l’argument le plus fort ?",
+    "source": "fa7af274"
+  },
+  "c1-51-argumentative-text/support/10/explanation": {
+    "text": "Un style objectif, sans répéter « je ».",
+    "source": "97f2415f"
+  },
+  "c1-51-argumentative-text/support/10/prompt": {
+    "text": "Comment remplacer [[Ich finde]] ?",
+    "source": "7df3c6b3"
+  },
+  "c1-51-argumentative-text/support/11/explanation": {
+    "text": "On précise où l’avis est valable.",
+    "source": "f1a6cf1c"
+  },
+  "c1-51-argumentative-text/support/11/prompt": {
+    "text": "Quelle phrase nuance la position ?",
+    "source": "9140e14c"
+  },
+  "c1-51-argumentative-text/support/12/explanation": {
+    "text": "[[letztlich]] = en fin de compte.",
+    "source": "24c358ec"
+  },
+  "c1-51-argumentative-text/support/12/translation": {
+    "text": "En fin de compte, il s’agit de savoir si la mesure est efficace.",
+    "source": "58c965bb"
+  },
+  "c1-51-argumentative-text/support/13/explanation": {
+    "text": "Une position limitée par une condition.",
+    "source": "89e083b6"
+  },
+  "c1-51-argumentative-text/support/13/translation": {
+    "text": "Les caméras ne sont utiles que dans les endroits dangereux.",
+    "source": "a5f1ec0e"
+  },
+  "c1-51-argumentative-text/support/14/explanation": {
+    "text": "L’expression fixe : [[nicht zuletzt]].",
+    "source": "5768855e"
+  },
+  "c1-51-argumentative-text/support/14/translation": {
+    "text": "Enfin, et ce n’est pas rien, l’environnement est aussi touché.",
+    "source": "a30fa8f4"
+  },
+  "c1-51-argumentative-text/support/2/explanation": {
+    "text": "« Ça a toujours été comme ça » est une habitude, pas une preuve.",
+    "source": "1f912189"
+  },
+  "c1-51-argumentative-text/support/2/prompt": {
+    "text": "Qu’est-ce qui n’est pas un argument valable ?",
+    "source": "47577866"
+  },
+  "c1-51-argumentative-text/support/3/explanation": {
+    "text": "[[hinzu kommt, dass]] = à cela s’ajoute que.",
+    "source": "3e4c8ff8"
+  },
+  "c1-51-argumentative-text/support/3/translation": {
+    "text": "À cela s’ajoute que beaucoup ne connaissent pas les règles.",
+    "source": "6f538239"
+  },
+  "c1-51-argumentative-text/support/4/explanation": {
+    "text": "[[naheliegen]] : logique, qui vient tout de suite à l’esprit.",
+    "source": "3803966c"
+  },
+  "c1-51-argumentative-text/support/4/prompt": {
+    "text": "Complète avec un seul mot : [[Es liegt ___, zuerst mit den Nachbarn zu reden.]] (il est logique)",
+    "source": "2748b4be"
+  },
+  "c1-51-argumentative-text/support/5/explanation": {
+    "text": "Après [[es liegt nahe]] vient [[zu]] + l’infinitif.",
+    "source": "77feff00"
+  },
+  "c1-51-argumentative-text/support/5/translation": {
+    "text": "Il est logique de demander les raisons.",
+    "source": "563bccf1"
+  },
+  "c1-51-argumentative-text/support/6/explanation": {
+    "text": "Le même sens : [[jemandem etwas entgegenhalten]] : le Dativ [[dem]].",
+    "source": "3704cc61"
+  },
+  "c1-51-argumentative-text/support/6/translation": {
+    "text": "On peut objecter que tout le monde n’a pas de portable.",
+    "source": "c573f659"
+  },
+  "c1-51-argumentative-text/support/7/explanation": {
+    "text": "On reconnaît un point, puis on répond.",
+    "source": "2d37b114"
+  },
+  "c1-51-argumentative-text/support/7/translation": {
+    "text": "Certes, le projet est cher. Mais il sauve des vies.",
+    "source": "c6c3ccec"
+  },
+  "c1-51-argumentative-text/support/8/answer": {
+    "text": "honnêtement et sans moquerie",
+    "source": "d55b4156"
+  },
+  "c1-51-argumentative-text/support/8/distractors/0": {
+    "text": "de façon fausse, pour y répondre plus facilement",
+    "source": "a9e83aaa"
+  },
+  "c1-51-argumentative-text/support/8/distractors/1": {
+    "text": "on ne le cite jamais",
+    "source": "f5b20f7b"
+  },
+  "c1-51-argumentative-text/support/8/explanation": {
+    "text": "Une réponse honnête est plus convaincante.",
+    "source": "9f58964e"
+  },
+  "c1-51-argumentative-text/support/8/prompt": {
+    "text": "Comment présenter l’argument adverse ?",
+    "source": "c320c761"
+  },
+  "c1-51-argumentative-text/support/9/explanation": {
+    "text": "Le même sens : [[verweisen auf]] + Akkusativ.",
+    "source": "e3adf57f"
+  },
+  "c1-51-argumentative-text/support/9/translation": {
+    "text": "Les partisans mettent en avant les faibles coûts.",
+    "source": "9c8969a3"
+  },
+  "c1-51-argumentative-text/title": {
+    "text": "Le texte argumentatif avancé",
+    "source": "d4c12f3d"
+  },
+  "word/das Spannungsfeld/exampleTranslation": {
+    "text": "Nous vivons dans une tension entre liberté et sécurité.",
+    "source": "b64da812"
+  },
+  "word/das Spannungsfeld/meaning": {
+    "text": "le champ de tension (entre deux valeurs)",
+    "source": "d317d07e"
+  },
+  "word/der Terrorismus/exampleTranslation": {
+    "text": "Tous les pays condamnent le terrorisme.",
+    "source": "a05c0b16"
+  },
+  "word/der Terrorismus/meaning": {
+    "text": "le terrorisme",
+    "source": "aaac8e00"
+  },
+  "word/der Terrorist/exampleTranslation": {
+    "text": "Le terroriste a été traduit en justice.",
+    "source": "4d9a33c7"
+  },
+  "word/der Terrorist/meaning": {
+    "text": "le terroriste",
+    "source": "ad882a7b"
+  },
+  "word/die Abwägung/exampleTranslation": {
+    "text": "Après avoir pesé tous les arguments, elle a accepté.",
+    "source": "d966d03a"
+  },
+  "word/die Abwägung/meaning": {
+    "text": "la mise en balance, l’examen du pour et du contre",
+    "source": "ee7984a2"
+  },
+  "word/die Bürgerrechte/exampleTranslation": {
+    "text": "Les droits civiques figurent dans la Loi fondamentale.",
+    "source": "4175b080"
+  },
+  "word/die Bürgerrechte/meaning": {
+    "text": "les droits civiques",
+    "source": "85f971cd"
+  },
+  "word/die Verhältnismäßigkeit/exampleTranslation": {
+    "text": "Le tribunal vérifie la proportionnalité de la peine.",
+    "source": "8299072c"
+  },
+  "word/die Verhältnismäßigkeit/meaning": {
+    "text": "la proportionnalité",
+    "source": "0ca208c8"
+  },
+  "word/die Überwachung/exampleTranslation": {
+    "text": "La surveillance des employés est interdite.",
+    "source": "12d33228"
+  },
+  "word/die Überwachung/meaning": {
+    "text": "la surveillance",
+    "source": "37289afd"
+  },
+  "word/die Überwachungskamera/exampleTranslation": {
+    "text": "Il y a une caméra de surveillance au-dessus de la porte.",
+    "source": "96c7d97e"
+  },
+  "word/die Überwachungskamera/meaning": {
+    "text": "la caméra de surveillance",
+    "source": "281fed2d"
+  },
+  "word/entgegenhalten/exampleTranslation": {
+    "text": "Que peut-on opposer à cet argument ?",
+    "source": "ced92b49"
+  },
+  "word/entgegenhalten/meaning": {
+    "text": "objecter, opposer (un argument)",
+    "source": "22fa2005"
+  },
+  "word/freiheitlich/exampleTranslation": {
+    "text": "La constitution est libérale et démocratique.",
+    "source": "271d74a1"
+  },
+  "word/freiheitlich/meaning": {
+    "text": "libéral, fondé sur la liberté",
+    "source": "1fda8fc6"
+  },
+  "word/naheliegend/exampleTranslation": {
+    "text": "Cette solution est simple et logique.",
+    "source": "81d4ffbe"
+  },
+  "word/naheliegend/meaning": {
+    "text": "logique, évident",
+    "source": "470d67d4"
+  },
+  "word/nicht zuletzt/exampleTranslation": {
+    "text": "Je remercie tout le monde, et surtout ma mère.",
+    "source": "4dc51254"
+  },
+  "word/nicht zuletzt/meaning": {
+    "text": "enfin et surtout",
+    "source": "9b36e0a8"
+  },
+  "word/unverhältnismäßig/exampleTranslation": {
+    "text": "Dix ans de prison seraient disproportionnés.",
+    "source": "1ee75f58"
+  },
+  "word/unverhältnismäßig/meaning": {
+    "text": "disproportionné",
+    "source": "f62f9cea"
+  },
+  "word/verhältnismäßig/exampleTranslation": {
+    "text": "La réaction de la police était proportionnée.",
+    "source": "27b34b14"
+  },
+  "word/verhältnismäßig/meaning": {
+    "text": "proportionné (ou : relativement)",
+    "source": "b0e61d0d"
+  },
+  "word/überwachen/exampleTranslation": {
+    "text": "Deux caméras surveillent l’entrée.",
+    "source": "0f30b58b"
+  },
+  "word/überwachen/meaning": {
+    "text": "surveiller",
+    "source": "47b24591"
+  }
+}

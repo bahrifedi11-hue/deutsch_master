@@ -127,7 +127,7 @@ void main() {
     // المستويات اللي ترجمتها كملت: ما ترجعش ناقصة (نص عربي تبدّل = ترجمة
     // قديمة). كي يكمل مستوى جديد يتزاد هنا.
     const complete = {
-      AppLanguage.french: ['A0', 'A1', 'A2', 'B1', 'B2'],
+      AppLanguage.french: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'],
       AppLanguage.english: ['A0', 'A1', 'A2', 'B1', 'B2'],
     };
     for (final MapEntry(key: lang, value: codes) in complete.entries) {
