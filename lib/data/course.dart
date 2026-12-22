@@ -241,9 +241,11 @@ import 'lessons/c1_academic_style.dart';
 import 'lessons/c1_apposition_complex.dart';
 import 'lessons/c1_cause_effect_science.dart';
 import 'lessons/c1_collocations.dart';
+import 'lessons/c1_culture_comparison.dart';
 import 'lessons/c1_defining_classifying.dart';
 import 'lessons/c1_ellipsis.dart';
 import 'lessons/c1_euphemisms.dart';
+import 'lessons/c1_film_theatre_review.dart';
 import 'lessons/c1_functional_verb_advanced.dart';
 import 'lessons/c1_genitive_attribute_chains.dart';
 import 'lessons/c1_hedging.dart';
@@ -254,12 +256,15 @@ import 'lessons/c1_irony.dart';
 import 'lessons/c1_konjunktiv_one_wish.dart';
 import 'lessons/c1_konjunktiv_two_polite.dart';
 import 'lessons/c1_let_alone.dart';
+import 'lessons/c1_literary_analysis.dart';
 import 'lessons/c1_long_sentences.dart';
 import 'lessons/c1_multi_part_attributes.dart';
 import 'lessons/c1_nominal_style_complex.dart';
 import 'lessons/c1_numbers_data_language.dart';
 import 'lessons/c1_participial_clauses.dart';
 import 'lessons/c1_particles_advanced.dart';
+import 'lessons/c1_past_tenses_narrative.dart';
+import 'lessons/c1_poetic_language.dart';
 import 'lessons/c1_politeness_conflict.dart';
 import 'lessons/c1_punctuation.dart';
 import 'lessons/c1_quoting_sources.dart';
@@ -652,6 +657,11 @@ abstract final class Course {
         c1DefiningClassifying,
         c1CauseEffectScience,
         c1NumbersDataLanguage,
+        c1LiteraryAnalysis,
+        c1PoeticLanguage,
+        c1PastTensesNarrative,
+        c1FilmTheatreReview,
+        c1CultureComparison,
       ],
     ),
   ];

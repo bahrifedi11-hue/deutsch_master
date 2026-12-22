@@ -1,0 +1,127 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 43 من C1: التاريخ الألماني الحديث.
+const c1PastTensesNarrativeWords = <Word>[
+  Word.noun(
+    _die,
+    'Wende',
+    null,
+    'التحوّل السياسي 1989',
+    'Nach der Wende änderte sich im Osten fast alles.',
+    'بعد تحوّل 1989 تغيّر في الشرق كل شيء تقريباً.',
+  ),
+  Word.noun(
+    _die,
+    'Wiedervereinigung',
+    null,
+    'إعادة توحيد البلاد',
+    'Die Wiedervereinigung war 1990.',
+    'كانت إعادة التوحيد سنة 1990.',
+  ),
+  Word.noun(
+    _der,
+    'Mauerfall',
+    null,
+    'سقوط جدار برلين',
+    'Meine Eltern haben den Mauerfall im Fernsehen gesehen.',
+    'شاهد والداي سقوط الجدار في التلفزيون.',
+  ),
+  Word.noun(
+    _die,
+    'Teilung',
+    'Teilungen',
+    'تقسيم (بلد أو مدينة)',
+    'Die Teilung der Stadt trennte viele Familien.',
+    'فرّق تقسيم المدينة عائلات كثيرة.',
+  ),
+  Word(
+    'geteilt',
+    'مقسّم',
+    'Berlin war bis 1989 geteilt.',
+    'ظلّت برلين مقسّمة حتى 1989.',
+  ),
+  Word.noun(
+    _das,
+    'Regime',
+    'Regimes',
+    'نظام (حكم مستبدّ)',
+    'Das Regime verbot freie Zeitungen.',
+    'منع النظام الجرائد الحرّة.',
+  ),
+  Word.noun(
+    _die,
+    'Diktatur',
+    'Diktaturen',
+    'دكتاتورية',
+    'In einer Diktatur gibt es keine freien Wahlen.',
+    'في الدكتاتورية لا توجد انتخابات حرّة.',
+  ),
+  Word.noun(
+    _der,
+    'Diktator',
+    'Diktatoren',
+    'دكتاتور',
+    'Der Diktator floh ins Ausland.',
+    'هرب الدكتاتور إلى الخارج.',
+  ),
+  Word.noun(
+    _der,
+    'Widerstand',
+    'Widerstände',
+    'مقاومة',
+    'Trotz der Gefahr leisteten einige Widerstand.',
+    'قاوم بعضهم رغم الخطر.',
+  ),
+  Word.noun(
+    _der,
+    'Zeitgeist',
+    null,
+    'روح العصر',
+    'Das Lied traf den Zeitgeist.',
+    'عبّرت الأغنية عن روح العصر.',
+  ),
+  Word.noun(
+    _die,
+    'Nachkriegszeit',
+    null,
+    'فترة ما بعد الحرب',
+    'In der Nachkriegszeit fehlte es an allem.',
+    'في فترة ما بعد الحرب كان كل شيء ناقصاً.',
+  ),
+  Word.noun(
+    _der,
+    'Kalte Krieg',
+    null,
+    'الحرب الباردة',
+    'Der Kalte Krieg dauerte Jahrzehnte.',
+    'دامت الحرب الباردة عقوداً.',
+  ),
+  Word.noun(
+    _die,
+    'Siegermacht',
+    'Siegermächte',
+    'قوّة منتصرة',
+    'Jede Siegermacht bekam einen Teil der Stadt.',
+    'حصلت كل قوّة منتصرة على جزء من المدينة.',
+  ),
+  Word.noun(
+    _die,
+    'Besatzungszone',
+    'Besatzungszonen',
+    'منطقة احتلال',
+    'Das Dorf lag in der britischen Besatzungszone.',
+    'كانت القرية في منطقة الاحتلال البريطانية.',
+  ),
+  Word.noun(
+    _die,
+    'Aufarbeitung',
+    null,
+    'مواجهة الماضي (دراسته ومعالجته)',
+    'Die Aufarbeitung der Vergangenheit braucht Zeit.',
+    'تحتاج مواجهة الماضي إلى وقت.',
+  ),
+];
