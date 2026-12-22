@@ -1,0 +1,127 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 49 من C1: الدراسة والمنح.
+const c1EducationScienceSystemWords = <Word>[
+  Word.noun(
+    _der,
+    'Stipendiat',
+    'Stipendiaten',
+    'حاصل على منحة',
+    'Jeder Stipendiat bekommt 900 Euro im Monat.',
+    'يحصل كل حاصل على منحة على 900 يورو شهرياً.',
+  ),
+  Word.noun(
+    _die,
+    'Stipendiatin',
+    'Stipendiatinnen',
+    'حاصلة على منحة',
+    'Die Stipendiatin kommt aus Marokko.',
+    'الحاصلة على المنحة من المغرب.',
+  ),
+  Word.noun(
+    _die,
+    'Anwesenheitspflicht',
+    null,
+    'إلزامية الحضور',
+    'In diesem Seminar gilt Anwesenheitspflicht.',
+    'الحضور إلزامي في هذه الحلقة الدراسية.',
+  ),
+  Word.noun(
+    _die,
+    'Dozentin',
+    'Dozentinnen',
+    'مدرّسة جامعية',
+    'Die Dozentin erklärt alles sehr ruhig.',
+    'تشرح المدرّسة الجامعية كل شيء بهدوء.',
+  ),
+  Word.noun(
+    _der,
+    'Numerus clausus',
+    null,
+    'الحدّ الأدنى للمعدّل (قبول محدود)',
+    'Für Medizin gilt ein strenger Numerus clausus.',
+    'للطبّ قبول محدود صارم.',
+  ),
+  Word.noun(
+    _die,
+    'Mensa',
+    'Mensen',
+    'مطعم الجامعة',
+    'Mittags treffen wir uns in der Mensa.',
+    'نلتقي ظهراً في مطعم الجامعة.',
+  ),
+  Word.noun(
+    _die,
+    'Habilitation',
+    'Habilitationen',
+    'التأهيل للأستاذية',
+    'Nach der Promotion folgt oft die Habilitation.',
+    'بعد الدكتوراه يأتي غالباً التأهيل للأستاذية.',
+  ),
+  Word.noun(
+    _der,
+    'Auslandsaufenthalt',
+    'Auslandsaufenthalte',
+    'إقامة في الخارج',
+    'Ein Auslandsaufenthalt macht selbstständig.',
+    'الإقامة في الخارج تعلّم الاستقلال.',
+  ),
+  Word.pluralOnly(
+    'Drittmittel',
+    'تمويل خارجي (للبحث)',
+    'Ohne Drittmittel gibt es das Projekt nicht.',
+    'بلا تمويل خارجي لا وجود للمشروع.',
+  ),
+  Word.noun(
+    _das,
+    'Auswahlverfahren',
+    'Auswahlverfahren',
+    'إجراء اختيار (المتقدّمين)',
+    'Das Auswahlverfahren dauert drei Monate.',
+    'يستغرق إجراء الاختيار ثلاثة أشهر.',
+  ),
+  Word.noun(
+    _die,
+    'Exzellenz',
+    null,
+    'التميّز (العلمي)',
+    'Die Universität ist für ihre Exzellenz bekannt.',
+    'الجامعة معروفة بتميّزها.',
+  ),
+  Word.noun(
+    _die,
+    'Sprechzeit',
+    'Sprechzeiten',
+    'ساعة الاستقبال (عند الأستاذ)',
+    'Ihre Sprechzeit ist dienstags um zehn.',
+    'ساعة استقبالها يوم الثلاثاء في العاشرة.',
+  ),
+  Word.noun(
+    _die,
+    'Hochschulreife',
+    null,
+    'أهلية الدراسة الجامعية',
+    'Mit der Hochschulreife kann man studieren.',
+    'بهذه الأهلية يمكن الدراسة في الجامعة.',
+  ),
+  Word.noun(
+    _das,
+    'Auslandssemester',
+    'Auslandssemester',
+    'فصل دراسي في الخارج',
+    'Er macht ein Auslandssemester in Wien.',
+    'يقضي فصلاً دراسياً في فيينا.',
+  ),
+  Word.noun(
+    _die,
+    'Kommilitonin',
+    'Kommilitoninnen',
+    'زميلة في الجامعة',
+    'Eine Kommilitonin hat mir ihre Notizen gegeben.',
+    'أعطتني زميلة في الجامعة ملاحظاتها.',
+  ),
+];

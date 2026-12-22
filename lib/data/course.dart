@@ -239,10 +239,12 @@ import 'lessons/b2_unreal_consequence.dart';
 import 'lessons/b2_verbs_prep_two.dart';
 import 'lessons/c1_academic_style.dart';
 import 'lessons/c1_apposition_complex.dart';
+import 'lessons/c1_austrian_swiss_german.dart';
 import 'lessons/c1_cause_effect_science.dart';
 import 'lessons/c1_collocations.dart';
 import 'lessons/c1_culture_comparison.dart';
 import 'lessons/c1_defining_classifying.dart';
+import 'lessons/c1_education_science_system.dart';
 import 'lessons/c1_ellipsis.dart';
 import 'lessons/c1_euphemisms.dart';
 import 'lessons/c1_film_theatre_review.dart';
@@ -266,10 +268,12 @@ import 'lessons/c1_particles_advanced.dart';
 import 'lessons/c1_past_tenses_narrative.dart';
 import 'lessons/c1_poetic_language.dart';
 import 'lessons/c1_politeness_conflict.dart';
+import 'lessons/c1_political_system.dart';
 import 'lessons/c1_punctuation.dart';
 import 'lessons/c1_quoting_sources.dart';
 import 'lessons/c1_rare_genitive_prepositions.dart';
 import 'lessons/c1_rare_relatives.dart';
+import 'lessons/c1_regional_spoken.dart';
 import 'lessons/c1_register_youth_slang.dart';
 import 'lessons/c1_relative_continuing.dart';
 import 'lessons/c1_reported_speech_mixed.dart';
@@ -281,6 +285,7 @@ import 'lessons/c1_text_reference.dart';
 import 'lessons/c1_verb_or_noun_balance.dart';
 import 'lessons/c1_verb_prefix_nuance.dart';
 import 'lessons/c1_word_order_emphasis.dart';
+import 'lessons/c1_work_culture.dart';
 import 'lessons/c1_zero_conditional_inversion.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
@@ -662,6 +667,11 @@ abstract final class Course {
         c1PastTensesNarrative,
         c1FilmTheatreReview,
         c1CultureComparison,
+        c1AustrianSwissGerman,
+        c1RegionalSpoken,
+        c1PoliticalSystem,
+        c1EducationScienceSystem,
+        c1WorkCulture,
       ],
     ),
   ];
