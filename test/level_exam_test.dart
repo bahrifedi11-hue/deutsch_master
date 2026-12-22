@@ -361,9 +361,14 @@ void main() {
       }
       expect(c.isLevelPassed('B2'), isTrue);
       expect(c.isLevelUnlocked('C1'), isTrue);
-      // C1 ما عندوش امتحانات شاملة: ما يتعدّاش.
-      expect(Course.levels[5].levelExams, isEmpty);
+      // C1 آخر مستوى: يتعدّى بامتحاناتو العشرة كذلك.
+      final c1 = Course.levels[5];
+      await c.completeAllLessons('C1');
       expect(c.isLevelPassed('C1'), isFalse);
+      for (final e in c1.levelExams) {
+        await c.recordExamResult(e, levelResult(100));
+      }
+      expect(c.isLevelPassed('C1'), isTrue);
     });
 
     test('ناقص امتحانات: النجاح في الموجودين الكل ما يكفيش', () {
@@ -708,12 +713,19 @@ void main() {
       reading: (12, 0),
       words: 825,
     ),
+    (
+      code: 'C1',
+      counts: [24, 18, 18],
+      grammar: (16, 0),
+      reading: (12, 0),
+      words: 825,
+    ),
   ]) {
     group('المحتوى ${spec.code}', () {
       final level = Course.levels.firstWhere((l) => l.code == spec.code);
       final lessonIds = {for (final l in level.lessons) l.id};
-      // B1 فيه 45 درس وB2 55: سؤال على الأقل لكل درس باش الامتحان يقعد 60.
-      final perLessonMin = const {'B1', 'B2'}.contains(spec.code) ? 1 : 2;
+      // B1 فيه 45 درس وB2 وC1 55: سؤال على الأقل لكل درس باش الامتحان يقعد 60.
+      final perLessonMin = const {'B1', 'B2', 'C1'}.contains(spec.code) ? 1 : 2;
       List<ExamQuestion> questionsOf(LevelExam e) => [
         for (final s in e.sections) ...s.questions,
       ];

@@ -6,7 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'support/exam_words.dart';
 
 /// عدد نصوص القراءة في كل مستوى.
-const readingsPerLevel = {'A0': 10, 'A1': 20, 'A2': 20, 'B1': 20, 'B2': 20};
+const readingsPerLevel = {'A0': 10, 'A1': 20, 'A2': 20, 'B1': 20, 'B2': 20, 'C1': 20};
 
 String _normalize(String s) =>
     ' ${s.toLowerCase().replaceAll(RegExp(r"[^a-zäöüß0-9']+"), ' ').trim()} ';

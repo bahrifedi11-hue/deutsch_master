@@ -7,6 +7,7 @@ import 'readings/a1_readings.dart';
 import 'readings/a2_readings.dart';
 import 'readings/b1_readings.dart';
 import 'readings/b2_readings.dart';
+import 'readings/c1_readings.dart';
 import 'exams/a0_level_exam.dart';
 import 'exams/a0_level_exam_10.dart';
 import 'exams/a0_level_exam_9.dart';
@@ -57,6 +58,16 @@ import 'exams/b2_level_exam_6.dart';
 import 'exams/b2_level_exam_7.dart';
 import 'exams/b2_level_exam_8.dart';
 import 'exams/b2_level_exam_9.dart';
+import 'exams/c1_level_exam.dart';
+import 'exams/c1_level_exam_10.dart';
+import 'exams/c1_level_exam_2.dart';
+import 'exams/c1_level_exam_3.dart';
+import 'exams/c1_level_exam_4.dart';
+import 'exams/c1_level_exam_5.dart';
+import 'exams/c1_level_exam_6.dart';
+import 'exams/c1_level_exam_7.dart';
+import 'exams/c1_level_exam_8.dart';
+import 'exams/c1_level_exam_9.dart';
 import 'lessons/a0_alphabet.dart';
 import 'lessons/a0_colors.dart';
 import 'lessons/a0_days_months.dart';
@@ -683,6 +694,19 @@ abstract final class Course {
         c1CreativeWriting,
         c1MediationTranslation,
       ],
+      levelExams: [
+        c1LevelExam,
+        c1LevelExam2,
+        c1LevelExam3,
+        c1LevelExam4,
+        c1LevelExam5,
+        c1LevelExam6,
+        c1LevelExam7,
+        c1LevelExam8,
+        c1LevelExam9,
+        c1LevelExam10,
+      ],
+      readings: c1Readings,
     ),
   ];
 }
