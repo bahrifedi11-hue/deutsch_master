@@ -1,6 +1,418 @@
 {
+  "b1-39-adjective-formation/examples/0/translation": {
+    "text": "Unfortunately the internship is unpaid.",
+    "source": "c9a1e4e7"
+  },
+  "b1-39-adjective-formation/examples/1/translation": {
+    "text": "The plan is good and can be done in a month.",
+    "source": "cc62addc"
+  },
+  "b1-39-adjective-formation/examples/2/translation": {
+    "text": "He has been unemployed since the summer.",
+    "source": "07682d9b"
+  },
+  "b1-39-adjective-formation/examples/3/translation": {
+    "text": "She makes a lot of phone calls for work.",
+    "source": "110bee52"
+  },
+  "b1-39-adjective-formation/examples/4/translation": {
+    "text": "The writing is small but still readable.",
+    "source": "81789e96"
+  },
+  "b1-39-adjective-formation/exercises/0/explanation": {
+    "text": "The opposite with [[un-]] before the adjective.",
+    "source": "3bef03bc"
+  },
+  "b1-39-adjective-formation/exercises/0/prompt": {
+    "text": "What is the opposite of [[glücklich]]?",
+    "source": "29042c1b"
+  },
+  "b1-39-adjective-formation/exercises/1/explanation": {
+    "text": "[[trinken + bar]]: can be drunk.",
+    "source": "6aeff2d5"
+  },
+  "b1-39-adjective-formation/exercises/1/translation": {
+    "text": "This water isn’t drinkable.",
+    "source": "7df43fe1"
+  },
+  "b1-39-adjective-formation/exercises/2/explanation": {
+    "text": "We drop [[-e]] and add [[-los]]: [[hilflos]].",
+    "source": "4c4d3d6c"
+  },
+  "b1-39-adjective-formation/exercises/2/prompt": {
+    "text": "Form an adjective with [[-los]] from [[die Hilfe]] (without help, helpless)",
+    "source": "dcc23223"
+  },
+  "b1-39-adjective-formation/exercises/3/explanation": {
+    "text": "[[kostenlos]] is an adjective with [[sein]], at the end of the sentence.",
+    "source": "9ec127d1"
+  },
+  "b1-39-adjective-formation/exercises/3/translation": {
+    "text": "Admission is free for children.",
+    "source": "a4c2834b"
+  },
+  "b1-39-adjective-formation/exercises/4/explanation": {
+    "text": "From the noun we form the adjective with [[-lich]].",
+    "source": "700a82b5"
+  },
+  "b1-39-adjective-formation/exercises/4/translation": {
+    "text": "profession → professional",
+    "source": "72954dd3"
+  },
+  "b1-39-adjective-formation/quiz/0/prompt": {
+    "text": "What does [[arbeitslos]] mean?",
+    "source": "425d6f18"
+  },
+  "b1-39-adjective-formation/quiz/1/prompt": {
+    "text": "What does [[Das Ziel ist erreichbar.]] mean?",
+    "source": "d1a54dd9"
+  },
+  "b1-39-adjective-formation/quiz/2/translation": {
+    "text": "The form is still incomplete, the signature is missing.",
+    "source": "a681359b"
+  },
+  "b1-39-adjective-formation/quiz/3/prompt": {
+    "text": "Form an adjective with [[-ig]] from [[der Hunger]]",
+    "source": "4c01a4c1"
+  },
+  "b1-39-adjective-formation/quiz/4/prompt": {
+    "text": "Which noun does [[täglich]] come from?",
+    "source": "b2c4ffbf"
+  },
+  "b1-39-adjective-formation/sections/0/body": {
+    "text": "We put [[un-]] before the adjective and the meaning is reversed:",
+    "source": "d378044f"
+  },
+  "b1-39-adjective-formation/sections/0/phrases/0/translation": {
+    "text": "friendly → unfriendly",
+    "source": "86ebdb73"
+  },
+  "b1-39-adjective-formation/sections/0/phrases/1/translation": {
+    "text": "possible → impossible",
+    "source": "6e0ff832"
+  },
+  "b1-39-adjective-formation/sections/0/title": {
+    "text": "un-: the opposite",
+    "source": "ef6a2c51"
+  },
+  "b1-39-adjective-formation/sections/1/body": {
+    "text": "We add [[-los]] to a noun:",
+    "source": "5c8fcfec"
+  },
+  "b1-39-adjective-formation/sections/1/phrases/0/translation": {
+    "text": "work → unemployed (without work)",
+    "source": "63256e22"
+  },
+  "b1-39-adjective-formation/sections/1/phrases/1/translation": {
+    "text": "help → helpless",
+    "source": "b7be37e2"
+  },
+  "b1-39-adjective-formation/sections/1/phrases/2/translation": {
+    "text": "costs → free of charge",
+    "source": "eef392e7"
+  },
+  "b1-39-adjective-formation/sections/1/title": {
+    "text": "-los: without",
+    "source": "eb8f40bc"
+  },
+  "b1-39-adjective-formation/sections/2/body": {
+    "text": "We add [[-bar]] to the verb stem:",
+    "source": "ac3d553e"
+  },
+  "b1-39-adjective-formation/sections/2/phrases/0/translation": {
+    "text": "to eat → edible",
+    "source": "54b17c92"
+  },
+  "b1-39-adjective-formation/sections/2/phrases/1/translation": {
+    "text": "to pay → affordable",
+    "source": "e5933d63"
+  },
+  "b1-39-adjective-formation/sections/2/title": {
+    "text": "-bar: can be …",
+    "source": "2ec949a1"
+  },
+  "b1-39-adjective-formation/sections/3/body": {
+    "text": "Sometimes the vowel changes: [[Tag → täglich]].\nAll these words are ordinary adjectives and take adjective endings: [[ein arbeitsloser Mann]].",
+    "source": "44678570"
+  },
+  "b1-39-adjective-formation/sections/3/phrases/0/translation": {
+    "text": "profession → professional",
+    "source": "72954dd3"
+  },
+  "b1-39-adjective-formation/sections/3/phrases/1/translation": {
+    "text": "day → daily",
+    "source": "ca31d310"
+  },
+  "b1-39-adjective-formation/sections/3/phrases/2/translation": {
+    "text": "hunger → hungry",
+    "source": "39529049"
+  },
+  "b1-39-adjective-formation/sections/3/title": {
+    "text": "-lich and -ig: from a noun",
+    "source": "2acbf957"
+  },
+  "b1-39-adjective-formation/support/0/explanation": {
+    "text": "[[un-]] reverses the meaning of the adjective.",
+    "source": "ebd3dd51"
+  },
+  "b1-39-adjective-formation/support/0/prompt": {
+    "text": "What is the opposite of [[höflich]]?",
+    "source": "0fcd30b4"
+  },
+  "b1-39-adjective-formation/support/1/explanation": {
+    "text": "[[un + wichtig]]: unimportant.",
+    "source": "b4ea917a"
+  },
+  "b1-39-adjective-formation/support/1/prompt": {
+    "text": "Write the opposite with [[un-]]: [[wichtig]]",
+    "source": "244dadf0"
+  },
+  "b1-39-adjective-formation/support/10/explanation": {
+    "text": "[[Freund + lich]]: friendly.",
+    "source": "2aae7beb"
+  },
+  "b1-39-adjective-formation/support/10/prompt": {
+    "text": "What is the adjective from [[der Freund]]?",
+    "source": "48c8ed2b"
+  },
+  "b1-39-adjective-formation/support/11/explanation": {
+    "text": "We drop [[-e]] and add [[-ig]]: sunny.",
+    "source": "80fb8b9e"
+  },
+  "b1-39-adjective-formation/support/11/prompt": {
+    "text": "Form an adjective with [[-ig]] from [[die Sonne]]",
+    "source": "3773bd82"
+  },
+  "b1-39-adjective-formation/support/12/translation": {
+    "text": "The magazine comes out monthly, that is, twelve times a year.",
+    "source": "39a1e3a4"
+  },
+  "b1-39-adjective-formation/support/13/explanation": {
+    "text": "With [[-lich]], [[a]] sometimes changes to [[ä]].",
+    "source": "5ac13a19"
+  },
+  "b1-39-adjective-formation/support/13/prompt": {
+    "text": "Which word does [[ängstlich]] come from?",
+    "source": "f926f94e"
+  },
+  "b1-39-adjective-formation/support/14/explanation": {
+    "text": "[[beruflich]] comes before the place [[in Hamburg]].",
+    "source": "63bf42e0"
+  },
+  "b1-39-adjective-formation/support/14/translation": {
+    "text": "He’s in Hamburg on business at the moment.",
+    "source": "d2b6971c"
+  },
+  "b1-39-adjective-formation/support/2/explanation": {
+    "text": "[[-los]] means “without”: [[das Obdach]] is shelter.",
+    "source": "15374f54"
+  },
+  "b1-39-adjective-formation/support/2/translation": {
+    "text": "He has no house and no flat, he is homeless.",
+    "source": "18026bde"
+  },
+  "b1-39-adjective-formation/support/3/explanation": {
+    "text": "[[schlaf + los]]: without sleep.",
+    "source": "f630e953"
+  },
+  "b1-39-adjective-formation/support/3/prompt": {
+    "text": "What does [[eine schlaflose Nacht]] mean?",
+    "source": "ece59633"
+  },
+  "b1-39-adjective-formation/support/4/explanation": {
+    "text": "[[erfolg + los]]: without success.",
+    "source": "962807b8"
+  },
+  "b1-39-adjective-formation/support/4/prompt": {
+    "text": "Form an adjective with [[-los]] from [[der Erfolg]]",
+    "source": "15c8886d"
+  },
+  "b1-39-adjective-formation/support/5/explanation": {
+    "text": "[[reparieren + bar]]: can be repaired.",
+    "source": "c9903c96"
+  },
+  "b1-39-adjective-formation/support/5/translation": {
+    "text": "The car is old but still repairable.",
+    "source": "fd858d95"
+  },
+  "b1-39-adjective-formation/support/6/explanation": {
+    "text": "[[-bar]] means “can be”.",
+    "source": "88d2e70a"
+  },
+  "b1-39-adjective-formation/support/6/prompt": {
+    "text": "What does [[essbar]] mean?",
+    "source": "8e6e17bd"
+  },
+  "b1-39-adjective-formation/support/7/explanation": {
+    "text": "The verb stem [[hör-]] + [[-bar]]: audible.",
+    "source": "3d492a66"
+  },
+  "b1-39-adjective-formation/support/7/prompt": {
+    "text": "Form an adjective with [[-bar]] from [[hören]]",
+    "source": "f9947804"
+  },
+  "b1-39-adjective-formation/support/8/explanation": {
+    "text": "[[lesen → lesbar]]: verb stem + [[-bar]].",
+    "source": "2a6b4a11"
+  },
+  "b1-39-adjective-formation/support/8/prompt": {
+    "text": "What do we add [[-bar]] to?",
+    "source": "f0f67498"
+  },
+  "b1-39-adjective-formation/support/9/explanation": {
+    "text": "[[bezahlen + bar]]: can be paid.",
+    "source": "7156d530"
+  },
+  "b1-39-adjective-formation/support/9/translation": {
+    "text": "The rent is high but affordable for us.",
+    "source": "faf6d063"
+  },
   "b1-39-adjective-formation/title": {
     "text": "Work and contracts: how are adjectives formed?",
     "source": "1c6c1753"
+  },
+  "word/beruflich/exampleTranslation": {
+    "text": "Professionally things are going very well for him.",
+    "source": "523b87d9"
+  },
+  "word/beruflich/meaning": {
+    "text": "professional, for work",
+    "source": "2e64a513"
+  },
+  "word/brutto/exampleTranslation": {
+    "text": "She earns 3,000 euros gross.",
+    "source": "7b9a4c03"
+  },
+  "word/brutto/meaning": {
+    "text": "gross, before tax",
+    "source": "0c728cf3"
+  },
+  "word/das Homeoffice/exampleTranslation": {
+    "text": "On Mondays I work from home.",
+    "source": "53f7a08a"
+  },
+  "word/das Homeoffice/meaning": {
+    "text": "the working from home",
+    "source": "80e74c63"
+  },
+  "word/der Betriebsrat/exampleTranslation": {
+    "text": "The works council is talking to the boss today.",
+    "source": "66e2cff5"
+  },
+  "word/der Betriebsrat/meaning": {
+    "text": "the works council",
+    "source": "a515297a"
+  },
+  "word/der Mindestlohn/exampleTranslation": {
+    "text": "The minimum wage goes up in January.",
+    "source": "8edf331e"
+  },
+  "word/der Mindestlohn/meaning": {
+    "text": "the minimum wage",
+    "source": "ebd4f04d"
+  },
+  "word/der Zeitvertrag/exampleTranslation": {
+    "text": "His fixed-term contract ends in June.",
+    "source": "3c972034"
+  },
+  "word/der Zeitvertrag/meaning": {
+    "text": "the fixed-term contract",
+    "source": "d5ce45db"
+  },
+  "word/die Arbeitslosigkeit/exampleTranslation": {
+    "text": "Unemployment has gone down.",
+    "source": "2377d3ff"
+  },
+  "word/die Arbeitslosigkeit/meaning": {
+    "text": "the unemployment",
+    "source": "f67f4743"
+  },
+  "word/die Festanstellung/exampleTranslation": {
+    "text": "After the internship she got a permanent job.",
+    "source": "a4434bdb"
+  },
+  "word/die Festanstellung/meaning": {
+    "text": "the permanent job",
+    "source": "f6a23353"
+  },
+  "word/die Gewerkschaft/exampleTranslation": {
+    "text": "The union is demanding higher wages.",
+    "source": "e41763ea"
+  },
+  "word/die Gewerkschaft/meaning": {
+    "text": "the trade union",
+    "source": "1b2dbcaa"
+  },
+  "word/die Gleitzeit/exampleTranslation": {
+    "text": "With flexitime you can start later.",
+    "source": "8648a490"
+  },
+  "word/die Gleitzeit/meaning": {
+    "text": "the flexitime",
+    "source": "9d0f5d44"
+  },
+  "word/die Kündigungsfrist/exampleTranslation": {
+    "text": "The notice period is three months.",
+    "source": "13f02995"
+  },
+  "word/die Kündigungsfrist/meaning": {
+    "text": "the notice period",
+    "source": "bc552802"
+  },
+  "word/die Mehrarbeit/exampleTranslation": {
+    "text": "There’s a lot of extra work before Christmas.",
+    "source": "bfe4a035"
+  },
+  "word/die Mehrarbeit/meaning": {
+    "text": "the extra work",
+    "source": "ca3d7546"
+  },
+  "word/erreichbar/exampleTranslation": {
+    "text": "I can’t be reached at the weekend.",
+    "source": "cd900ab9"
+  },
+  "word/erreichbar/meaning": {
+    "text": "reachable, available",
+    "source": "4972866c"
+  },
+  "word/kündbar/exampleTranslation": {
+    "text": "The contract can be cancelled monthly.",
+    "source": "9ad8a8b9"
+  },
+  "word/kündbar/meaning": {
+    "text": "terminable (of a contract)",
+    "source": "4a7611d4"
+  },
+  "word/machbar/exampleTranslation": {
+    "text": "That can’t be done by Friday.",
+    "source": "796bff6f"
+  },
+  "word/machbar/meaning": {
+    "text": "doable",
+    "source": "f215f5e2"
+  },
+  "word/netto/exampleTranslation": {
+    "text": "That leaves her 2,100 euros net.",
+    "source": "f71f771a"
+  },
+  "word/netto/meaning": {
+    "text": "net, after tax",
+    "source": "61d11277"
+  },
+  "word/unbezahlt/exampleTranslation": {
+    "text": "He’s taking two weeks’ unpaid leave.",
+    "source": "1cb9cce5"
+  },
+  "word/unbezahlt/meaning": {
+    "text": "unpaid",
+    "source": "504da7e1"
+  },
+  "word/unkündbar/exampleTranslation": {
+    "text": "After fifteen years he couldn’t be dismissed.",
+    "source": "40e8854c"
+  },
+  "word/unkündbar/meaning": {
+    "text": "not able to be dismissed",
+    "source": "93e9d583"
   }
 }

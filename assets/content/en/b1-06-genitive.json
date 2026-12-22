@@ -1,6 +1,418 @@
 {
+  "b1-06-genitive/examples/0/translation": {
+    "text": "That is my uncle’s car.",
+    "source": "308ba9f8"
+  },
+  "b1-06-genitive/examples/1/translation": {
+    "text": "The story of our family begins in a small village.",
+    "source": "9789ec57"
+  },
+  "b1-06-genitive/examples/2/translation": {
+    "text": "The child’s name is on the list.",
+    "source": "f56f55e4"
+  },
+  "b1-06-genitive/examples/3/translation": {
+    "text": "The signature is missing at the end of the letter.",
+    "source": "8bc5241e"
+  },
+  "b1-06-genitive/examples/4/translation": {
+    "text": "Anna’s brother and Peter’s sister are married.",
+    "source": "7ba4ef30"
+  },
+  "b1-06-genitive/exercises/0/explanation": {
+    "text": "[[der Großvater]] is masculine; its Genitiv article is [[des]], and the noun takes [[-s]].",
+    "source": "1724723c"
+  },
+  "b1-06-genitive/exercises/0/translation": {
+    "text": "That is the grandfather’s watch.",
+    "source": "b1ae4738"
+  },
+  "b1-06-genitive/exercises/1/explanation": {
+    "text": "[[die Tante]] is feminine, so in the Genitiv we say: [[meiner Tante]].",
+    "source": "d5a794a0"
+  },
+  "b1-06-genitive/exercises/1/translation": {
+    "text": "My aunt’s flat is in the centre.",
+    "source": "f96cfdb3"
+  },
+  "b1-06-genitive/exercises/2/explanation": {
+    "text": "[[das Kind]] is neuter: the article is [[des]] and the noun takes [[-es]]: [[des Kindes]].",
+    "source": "58a6c13a"
+  },
+  "b1-06-genitive/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-06-genitive/exercises/3/explanation": {
+    "text": "[[des Jahres]] comes right after [[am Ende]], and the verb is in second position.",
+    "source": "9ea4ac3c"
+  },
+  "b1-06-genitive/exercises/3/translation": {
+    "text": "At the end of the year we visit our family.",
+    "source": "706be3fa"
+  },
+  "b1-06-genitive/exercises/4/explanation": {
+    "text": "We ask about the owner with [[wessen]], and this word never changes.",
+    "source": "5d57cfb2"
+  },
+  "b1-06-genitive/exercises/4/prompt": {
+    "text": "Write the question about the owner: [[___ Tasche ist das? – Das ist Lauras Tasche.]]",
+    "source": "db3a8866"
+  },
+  "b1-06-genitive/quiz/0/translation": {
+    "text": "The hotel’s manager comes from Graz.",
+    "source": "dbb0ecb9"
+  },
+  "b1-06-genitive/quiz/1/prompt": {
+    "text": "Complete: [[Das ist das Auto meines ___.]]",
+    "source": "d5c361f2"
+  },
+  "b1-06-genitive/quiz/2/translation": {
+    "text": "The children’s names are here.",
+    "source": "4c74a2ed"
+  },
+  "b1-06-genitive/quiz/3/prompt": {
+    "text": "Complete: [[___ Mutter ist Ärztin.]] (Peter’s mother)",
+    "source": "8d7650eb"
+  },
+  "b1-06-genitive/quiz/4/translation": {
+    "text": "The boss’s office is on the third floor.",
+    "source": "6c6c7365"
+  },
+  "b1-06-genitive/sections/0/body": {
+    "text": "We use the Genitiv for possession and belonging. It comes after the first noun and answers the question [[wessen?]] (whose?):",
+    "source": "6e3068bf"
+  },
+  "b1-06-genitive/sections/0/phrases/0/translation": {
+    "text": "Whose house is that?",
+    "source": "4fe5a98b"
+  },
+  "b1-06-genitive/sections/0/phrases/1/translation": {
+    "text": "That is my grandfather’s house.",
+    "source": "805c7f97"
+  },
+  "b1-06-genitive/sections/0/title": {
+    "text": "What is the Genitiv for?",
+    "source": "ffacebc3"
+  },
+  "b1-06-genitive/sections/1/body": {
+    "text": "In the masculine and neuter the article becomes [[des]], and the noun takes [[-s]] or [[-es]]. In the feminine and plural the article becomes [[der]], and the noun doesn’t change:",
+    "source": "61b028b1"
+  },
+  "b1-06-genitive/sections/1/phrases/0/translation": {
+    "text": "the father’s car",
+    "source": "010df6c5"
+  },
+  "b1-06-genitive/sections/1/phrases/1/translation": {
+    "text": "the child’s name",
+    "source": "25e8897b"
+  },
+  "b1-06-genitive/sections/1/phrases/2/translation": {
+    "text": "the aunt’s flat",
+    "source": "3ebe95fd"
+  },
+  "b1-06-genitive/sections/1/phrases/3/translation": {
+    "text": "the children’s school",
+    "source": "951ce757"
+  },
+  "b1-06-genitive/sections/1/title": {
+    "text": "Articles and endings",
+    "source": "7cffa702"
+  },
+  "b1-06-genitive/sections/2/body": {
+    "text": "Short words (one syllable) usually take [[-es]]: [[des Mannes]], [[des Kindes]]. After [[-s]], [[-ß]] and [[-z]] we always use [[-es]]: [[des Hauses]]. Longer words take [[-s]]: [[des Lehrers]], [[des Großvaters]].",
+    "source": "f1fd8b3d"
+  },
+  "b1-06-genitive/sections/2/title": {
+    "text": "Ending -s or -es?",
+    "source": "c1edd86a"
+  },
+  "b1-06-genitive/sections/3/body": {
+    "text": "[[ein]], [[mein]] and [[kein]] take the same endings: [[eines Mannes]], [[meiner Mutter]], [[unserer Eltern]].\nA person’s name comes first with [[-s]] and no apostrophe: [[Annas Bruder]] (Anna’s brother).",
+    "source": "3f763988"
+  },
+  "b1-06-genitive/sections/3/title": {
+    "text": "ein, mein and names",
+    "source": "89d8497e"
+  },
+  "b1-06-genitive/support/0/explanation": {
+    "text": "[[das Auto]] is neuter: [[des Autos]].",
+    "source": "e944131c"
+  },
+  "b1-06-genitive/support/0/translation": {
+    "text": "I like the colour of the car.",
+    "source": "e94d1779"
+  },
+  "b1-06-genitive/support/1/explanation": {
+    "text": "After [[-s]] we add [[-es]]: [[des Hauses]].",
+    "source": "4fe21f3d"
+  },
+  "b1-06-genitive/support/1/prompt": {
+    "text": "Complete: [[Die Tür des ___ ist offen.]]",
+    "source": "0c1ab585"
+  },
+  "b1-06-genitive/support/10/answer": {
+    "text": "This is the neighbour’s key.",
+    "source": "7c38bad1"
+  },
+  "b1-06-genitive/support/10/distractors/0": {
+    "text": "This neighbour has a key.",
+    "source": "01b9847c"
+  },
+  "b1-06-genitive/support/10/distractors/1": {
+    "text": "The neighbour is looking for a key.",
+    "source": "242ea3ea"
+  },
+  "b1-06-genitive/support/10/explanation": {
+    "text": "[[der Nachbarin]] is in the Genitiv: the key belongs to the neighbour.",
+    "source": "4255788b"
+  },
+  "b1-06-genitive/support/10/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-06-genitive/support/11/explanation": {
+    "text": "We ask about the owner with [[wessen]], followed by the noun without an article.",
+    "source": "622a1383"
+  },
+  "b1-06-genitive/support/11/prompt": {
+    "text": "Which question goes with the answer?",
+    "source": "a151290b"
+  },
+  "b1-06-genitive/support/12/explanation": {
+    "text": "The name comes first, with [[-s]]: [[Marias Auto]].",
+    "source": "e1327b68"
+  },
+  "b1-06-genitive/support/12/prompt": {
+    "text": "Write in German: Maria’s car (two words)",
+    "source": "0acc7221"
+  },
+  "b1-06-genitive/support/13/explanation": {
+    "text": "The name with [[-s]], then the noun without an article: [[Lenas Buch]].",
+    "source": "82459178"
+  },
+  "b1-06-genitive/support/13/prompt": {
+    "text": "Which spelling is correct?",
+    "source": "c14dd87b"
+  },
+  "b1-06-genitive/support/14/explanation": {
+    "text": "The question is about the owner: [[wessen]].",
+    "source": "ff8a9279"
+  },
+  "b1-06-genitive/support/14/translation": {
+    "text": "Whose glasses are on the table? – Grandpa’s.",
+    "source": "2bcf3e63"
+  },
+  "b1-06-genitive/support/2/explanation": {
+    "text": "[[der Mann]] is a one-syllable word: [[des Mannes]].",
+    "source": "5b52d76e"
+  },
+  "b1-06-genitive/support/2/prompt": {
+    "text": "Write [[der Mann]] in the Genitiv (two words): [[der Hut ___ ___]]",
+    "source": "d9cefa1c"
+  },
+  "b1-06-genitive/support/3/explanation": {
+    "text": "[[der Monat]] is masculine: [[des Monats]].",
+    "source": "e9f0fbe6"
+  },
+  "b1-06-genitive/support/3/translation": {
+    "text": "I pay the rent at the beginning of the month.",
+    "source": "e32c8b22"
+  },
+  "b1-06-genitive/support/4/explanation": {
+    "text": "[[meines Chefs]] right after [[die Frau]], then the verb [[spricht]].",
+    "source": "50487168"
+  },
+  "b1-06-genitive/support/4/translation": {
+    "text": "My boss’s wife speaks Arabic.",
+    "source": "60625ab6"
+  },
+  "b1-06-genitive/support/5/explanation": {
+    "text": "[[das Haus]] is neuter: [[eines Hauses]].",
+    "source": "8025603d"
+  },
+  "b1-06-genitive/support/5/translation": {
+    "text": "This is the plan of a house with a garden.",
+    "source": "e45026ca"
+  },
+  "b1-06-genitive/support/6/explanation": {
+    "text": "Feminine: [[meiner Schwester]], and the noun doesn’t change.",
+    "source": "dc8a1365"
+  },
+  "b1-06-genitive/support/6/prompt": {
+    "text": "Complete: [[Der Geburtstag ___ ist im Mai.]]",
+    "source": "6ca75dec"
+  },
+  "b1-06-genitive/support/7/explanation": {
+    "text": "A plural in the Genitiv: [[der Schüler]].",
+    "source": "62570748"
+  },
+  "b1-06-genitive/support/7/translation": {
+    "text": "The pupils’ parents are waiting outside.",
+    "source": "0570125e"
+  },
+  "b1-06-genitive/support/8/explanation": {
+    "text": "[[die Geschichte]] is feminine: [[der Geschichte]].",
+    "source": "588f2d40"
+  },
+  "b1-06-genitive/support/8/translation": {
+    "text": "The end of the story was sad.",
+    "source": "cf9d9cee"
+  },
+  "b1-06-genitive/support/9/explanation": {
+    "text": "A plural in the Genitiv: [[unserer Eltern]].",
+    "source": "b54b8859"
+  },
+  "b1-06-genitive/support/9/prompt": {
+    "text": "Complete: [[Das ist das Haus ___ Eltern.]] (unser)",
+    "source": "0e79d72b"
+  },
   "b1-06-genitive/title": {
     "text": "Family history: the genitive",
     "source": "3494c6c0"
+  },
+  "word/besitzen/exampleTranslation": {
+    "text": "My uncle owns a small hotel.",
+    "source": "566e9db1"
+  },
+  "word/besitzen/meaning": {
+    "text": "to own",
+    "source": "1d844009"
+  },
+  "word/das Erbe/exampleTranslation": {
+    "text": "The house is our grandfather’s inheritance.",
+    "source": "f1512b67"
+  },
+  "word/das Erbe/meaning": {
+    "text": "the inheritance",
+    "source": "07d2fd6b"
+  },
+  "word/das Erbstück/exampleTranslation": {
+    "text": "This watch is an heirloom from my grandmother.",
+    "source": "f5704d0e"
+  },
+  "word/das Erbstück/meaning": {
+    "text": "the heirloom",
+    "source": "f12b2386"
+  },
+  "word/das Familienfoto/exampleTranslation": {
+    "text": "The family photo hangs in the hall.",
+    "source": "f863664e"
+  },
+  "word/das Familienfoto/meaning": {
+    "text": "the family photo",
+    "source": "1f86bbe0"
+  },
+  "word/das Testament/exampleTranslation": {
+    "text": "The will says who gets the house.",
+    "source": "95505a98"
+  },
+  "word/das Testament/meaning": {
+    "text": "the will",
+    "source": "f42bdf9d"
+  },
+  "word/der Besitz/exampleTranslation": {
+    "text": "All the family’s possessions were in the old house.",
+    "source": "d369d6be"
+  },
+  "word/der Besitz/meaning": {
+    "text": "the property, the possessions",
+    "source": "f1eb2506"
+  },
+  "word/der Besitzer/exampleTranslation": {
+    "text": "The owner of the shop is called Mr Moser.",
+    "source": "52473254"
+  },
+  "word/der Besitzer/meaning": {
+    "text": "the owner",
+    "source": "34f67af3"
+  },
+  "word/der Nachkomme/exampleTranslation": {
+    "text": "The painter’s descendants still live in the town today.",
+    "source": "f28732cf"
+  },
+  "word/der Nachkomme/meaning": {
+    "text": "the descendant",
+    "source": "0350abab"
+  },
+  "word/der Stammbaum/exampleTranslation": {
+    "text": "We drew our family tree.",
+    "source": "54dba90c"
+  },
+  "word/der Stammbaum/meaning": {
+    "text": "the family tree",
+    "source": "7d31f921"
+  },
+  "word/der Urgroßvater/exampleTranslation": {
+    "text": "My great-grandfather was a shoemaker.",
+    "source": "2f1d348b"
+  },
+  "word/der Urgroßvater/meaning": {
+    "text": "the great-grandfather",
+    "source": "85fcc668"
+  },
+  "word/der Vorfahre/exampleTranslation": {
+    "text": "My mother’s ancestors came from Italy.",
+    "source": "d12e3c97"
+  },
+  "word/der Vorfahre/meaning": {
+    "text": "the ancestor",
+    "source": "267e3a0b"
+  },
+  "word/der Witwer/exampleTranslation": {
+    "text": "The widower visits his children every Sunday.",
+    "source": "dec75ce2"
+  },
+  "word/der Witwer/meaning": {
+    "text": "the widower",
+    "source": "0822dcf8"
+  },
+  "word/die Abstammung/exampleTranslation": {
+    "text": "He is a German of Italian descent.",
+    "source": "665cfe5f"
+  },
+  "word/die Abstammung/meaning": {
+    "text": "the descent, the origin",
+    "source": "d09f1ab7"
+  },
+  "word/die Urgroßmutter/exampleTranslation": {
+    "text": "In the picture you can see my great-grandmother.",
+    "source": "b742e11e"
+  },
+  "word/die Urgroßmutter/meaning": {
+    "text": "the great-grandmother",
+    "source": "b0d6551a"
+  },
+  "word/die Witwe/exampleTranslation": {
+    "text": "The widow lives alone in the big house.",
+    "source": "f9b5745f"
+  },
+  "word/die Witwe/meaning": {
+    "text": "the widow",
+    "source": "d4742e6b"
+  },
+  "word/erben/exampleTranslation": {
+    "text": "She inherited her aunt’s jewellery.",
+    "source": "e1e58e81"
+  },
+  "word/erben/meaning": {
+    "text": "to inherit",
+    "source": "a240c954"
+  },
+  "word/verwandt/exampleTranslation": {
+    "text": "Are you related to Mr Berger?",
+    "source": "430465f4"
+  },
+  "word/verwandt/meaning": {
+    "text": "related (to)",
+    "source": "ec1020a4"
+  },
+  "word/wessen/exampleTranslation": {
+    "text": "Whose jacket is hanging here?",
+    "source": "59bba93f"
+  },
+  "word/wessen/meaning": {
+    "text": "whose",
+    "source": "7666a74f"
   }
 }

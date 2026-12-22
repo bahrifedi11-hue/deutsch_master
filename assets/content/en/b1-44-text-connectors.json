@@ -1,6 +1,410 @@
 {
+  "b1-44-text-connectors/examples/0/translation": {
+    "text": "Dear Sir or Madam, I have a question about my bill.",
+    "source": "d6be5daf"
+  },
+  "b1-44-text-connectors/examples/1/translation": {
+    "text": "First of all I would like to thank you for your help.",
+    "source": "a05cc4ea"
+  },
+  "b1-44-text-connectors/examples/2/translation": {
+    "text": "In addition, part of the order is missing.",
+    "source": "b6ce5d27"
+  },
+  "b1-44-text-connectors/examples/3/translation": {
+    "text": "I would be grateful if you would reply soon.",
+    "source": "6644bfb3"
+  },
+  "b1-44-text-connectors/examples/4/translation": {
+    "text": "Yours sincerely, Karim Adler",
+    "source": "f430ea2a"
+  },
+  "b1-44-text-connectors/exercises/0/explanation": {
+    "text": "With [[Frau]] we write [[geehrte]], and with [[Herr]] we write [[geehrter]].",
+    "source": "02217569"
+  },
+  "b1-44-text-connectors/exercises/0/translation": {
+    "text": "Dear Dr Lehmann,",
+    "source": "b7d1f3d0"
+  },
+  "b1-44-text-connectors/exercises/1/explanation": {
+    "text": "The formal closing: [[Mit freundlichen Grüßen]].",
+    "source": "3e23e29d"
+  },
+  "b1-44-text-connectors/exercises/1/prompt": {
+    "text": "Which closing suits a formal letter?",
+    "source": "883a6b84"
+  },
+  "b1-44-text-connectors/exercises/2/explanation": {
+    "text": "The return is the result of the fault: [[deshalb]].",
+    "source": "7c37262c"
+  },
+  "b1-44-text-connectors/exercises/2/translation": {
+    "text": "The printer doesn’t work. That’s why I’d like to return it.",
+    "source": "f273093c"
+  },
+  "b1-44-text-connectors/exercises/3/explanation": {
+    "text": "[[wäre]] in second position, and [[anrufen könnten]] at the end of the clause with [[wenn]].",
+    "source": "f87f5b56"
+  },
+  "b1-44-text-connectors/exercises/3/translation": {
+    "text": "I would be grateful if you could phone me.",
+    "source": "fefbbcb3"
+  },
+  "b1-44-text-connectors/exercises/4/explanation": {
+    "text": "A formal salutation when we don’t know the person’s name.",
+    "source": "0f7256ce"
+  },
+  "b1-44-text-connectors/exercises/4/prompt": {
+    "text": "Complete: [[Sehr geehrte ___ und Herren,]]",
+    "source": "02d89e3f"
+  },
+  "b1-44-text-connectors/quiz/0/translation": {
+    "text": "Dear Mr Krüger,",
+    "source": "d2bd9274"
+  },
+  "b1-44-text-connectors/quiz/1/prompt": {
+    "text": "Which word adds a new point?",
+    "source": "4d6f64fb"
+  },
+  "b1-44-text-connectors/quiz/2/translation": {
+    "text": "You haven’t replied. That’s why I’m writing to you again.",
+    "source": "f0e5f4bd"
+  },
+  "b1-44-text-connectors/quiz/3/prompt": {
+    "text": "Which request suits a formal letter?",
+    "source": "60d2e219"
+  },
+  "b1-44-text-connectors/quiz/4/translation": {
+    "text": "I would be grateful if you could help me.",
+    "source": "18ea48ba"
+  },
+  "b1-44-text-connectors/sections/0/body": {
+    "text": "After the salutation there’s a comma, and the first line starts with a small letter: [[Sehr geehrte Frau Wolf,]] then [[ich schreibe Ihnen, weil …]]\nAt the end [[Mit freundlichen Grüßen]] without a comma or full stop.",
+    "source": "c7954a4e"
+  },
+  "b1-44-text-connectors/sections/0/phrases/0/translation": {
+    "text": "Subject: complaint about the delivery",
+    "source": "39c43e0b"
+  },
+  "b1-44-text-connectors/sections/0/phrases/1/translation": {
+    "text": "Dear Sir or Madam,",
+    "source": "a6257596"
+  },
+  "b1-44-text-connectors/sections/0/phrases/2/translation": {
+    "text": "Dear Mr Wolf, / Dear Mrs Wolf,",
+    "source": "76eb0e72"
+  },
+  "b1-44-text-connectors/sections/0/phrases/3/translation": {
+    "text": "Yours sincerely",
+    "source": "7d4520e6"
+  },
+  "b1-44-text-connectors/sections/0/title": {
+    "text": "The parts of the letter",
+    "source": "e8f004e1"
+  },
+  "b1-44-text-connectors/sections/1/body": {
+    "text": "[[zunächst]] (first of all) → [[außerdem]] (in addition) → [[schließlich]] or [[abschließend]] (finally / in closing).\nFor the result: [[deshalb]] and [[folglich]] (consequently). After all these words the verb comes straight away:",
+    "source": "91a7f53c"
+  },
+  "b1-44-text-connectors/sections/1/phrases/0/translation": {
+    "text": "The device is broken. Consequently I’d like my money back.",
+    "source": "d6ee71e2"
+  },
+  "b1-44-text-connectors/sections/1/title": {
+    "text": "Putting ideas in order",
+    "source": "63859212"
+  },
+  "b1-44-text-connectors/sections/2/body": {
+    "text": "In a formal letter we make requests with the Konjunktiv II:",
+    "source": "6c2c2ada"
+  },
+  "b1-44-text-connectors/sections/2/phrases/0/translation": {
+    "text": "I would be grateful if you could help me.",
+    "source": "18ea48ba"
+  },
+  "b1-44-text-connectors/sections/2/phrases/1/translation": {
+    "text": "Could you please give me an appointment?",
+    "source": "55ee6876"
+  },
+  "b1-44-text-connectors/sections/2/title": {
+    "text": "Polite requests",
+    "source": "4987f37f"
+  },
+  "b1-44-text-connectors/sections/3/body": {
+    "text": "[[Sie]], [[Ihnen]] and [[Ihr]] always have a capital letter. We don’t use [[Hallo]], [[Liebe Grüße]] or informal abbreviations.",
+    "source": "524ba458"
+  },
+  "b1-44-text-connectors/sections/3/title": {
+    "text": "Style",
+    "source": "c1bde821"
+  },
+  "b1-44-text-connectors/support/0/explanation": {
+    "text": "[[der Betreff]]: the subject of the letter in a few words.",
+    "source": "b7534130"
+  },
+  "b1-44-text-connectors/support/0/prompt": {
+    "text": "What do we write after [[Betreff]]?",
+    "source": "919b61b1"
+  },
+  "b1-44-text-connectors/support/1/explanation": {
+    "text": "A fixed phrase in the Dativ plural: [[Grüßen]].",
+    "source": "31f20dcb"
+  },
+  "b1-44-text-connectors/support/1/prompt": {
+    "text": "Complete the closing: [[Mit freundlichen ___]]",
+    "source": "55823de2"
+  },
+  "b1-44-text-connectors/support/10/explanation": {
+    "text": "A polite request with the Konjunktiv II, and with [[Sie]]: [[könnten]].",
+    "source": "df373155"
+  },
+  "b1-44-text-connectors/support/10/translation": {
+    "text": "Could you please tell me when the office opens?",
+    "source": "ace9978e"
+  },
+  "b1-44-text-connectors/support/11/explanation": {
+    "text": "[[sich freuen]] with [[ich]]: [[mich]].",
+    "source": "7029129b"
+  },
+  "b1-44-text-connectors/support/11/translation": {
+    "text": "I would be pleased to receive a quick reply.",
+    "source": "15345a07"
+  },
+  "b1-44-text-connectors/support/12/explanation": {
+    "text": "A polite request: [[ich würde gern wissen]].",
+    "source": "c98162cf"
+  },
+  "b1-44-text-connectors/support/12/prompt": {
+    "text": "Complete: [[Ich ___ gern wissen, ob das Zimmer frei ist.]] (würde)",
+    "source": "d763539a"
+  },
+  "b1-44-text-connectors/support/13/explanation": {
+    "text": "The verb [[würden]] is at the end of the [[wenn]] clause.",
+    "source": "69e83de0"
+  },
+  "b1-44-text-connectors/support/13/prompt": {
+    "text": "Complete: [[Es wäre nett, ___.]]",
+    "source": "8e1bb15c"
+  },
+  "b1-44-text-connectors/support/14/explanation": {
+    "text": "[[könnten]] first in the question, with the infinitive at the end.",
+    "source": "58ec5f3e"
+  },
+  "b1-44-text-connectors/support/14/translation": {
+    "text": "Could you please send me the contract?",
+    "source": "c1779f94"
+  },
+  "b1-44-text-connectors/support/2/explanation": {
+    "text": "After the comma we continue with a small letter.",
+    "source": "48f0f20f"
+  },
+  "b1-44-text-connectors/support/2/prompt": {
+    "text": "How do we start the first line after [[Sehr geehrte Frau Kern,]]?",
+    "source": "6ba19af6"
+  },
+  "b1-44-text-connectors/support/3/explanation": {
+    "text": "The fixed salutation: [[Damen und Herren]].",
+    "source": "5c3bbcff"
+  },
+  "b1-44-text-connectors/support/3/translation": {
+    "text": "Dear Sir or Madam,",
+    "source": "f9df7932"
+  },
+  "b1-44-text-connectors/support/4/explanation": {
+    "text": "The formal salutation for people whose names we don’t know.",
+    "source": "ec423685"
+  },
+  "b1-44-text-connectors/support/4/prompt": {
+    "text": "You don’t know who will read the letter. Which salutation do you choose?",
+    "source": "64a194dc"
+  },
+  "b1-44-text-connectors/support/5/explanation": {
+    "text": "The next step, with the verb straight after: [[danach]].",
+    "source": "be4637dc"
+  },
+  "b1-44-text-connectors/support/5/translation": {
+    "text": "First I’d like to introduce myself. After that I’d like to ask a question.",
+    "source": "6d3e9536"
+  },
+  "b1-44-text-connectors/support/6/explanation": {
+    "text": "[[abschließend]]: in closing.",
+    "source": "f77c4699"
+  },
+  "b1-44-text-connectors/support/6/prompt": {
+    "text": "Which word suits the last sentence of the text?",
+    "source": "1b9c40cc"
+  },
+  "b1-44-text-connectors/support/7/explanation": {
+    "text": "We add a second point: [[außerdem]].",
+    "source": "a735efad"
+  },
+  "b1-44-text-connectors/support/7/prompt": {
+    "text": "Complete: [[Das Zimmer war schmutzig. ___ war es sehr laut.]] (in addition)",
+    "source": "8b138185"
+  },
+  "b1-44-text-connectors/support/8/explanation": {
+    "text": "[[folglich]] in first position and the verb in second.",
+    "source": "900d3e6b"
+  },
+  "b1-44-text-connectors/support/8/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-44-text-connectors/support/9/explanation": {
+    "text": "[[außerdem]], then the verb [[habe]] straight away.",
+    "source": "82350728"
+  },
+  "b1-44-text-connectors/support/9/translation": {
+    "text": "In addition, I haven’t received a bill yet.",
+    "source": "0a1d27d3"
+  },
   "b1-44-text-connectors/title": {
     "text": "Formal letters: structuring a text",
     "source": "2ca1e146"
+  },
+  "word/abschließend/exampleTranslation": {
+    "text": "In closing I’d like to thank you for the conversation.",
+    "source": "acad59e4"
+  },
+  "word/abschließend/meaning": {
+    "text": "in closing, finally",
+    "source": "b7407b5b"
+  },
+  "word/beiliegend/exampleTranslation": {
+    "text": "Please fill in the enclosed form!",
+    "source": "26453a1b"
+  },
+  "word/beiliegend/meaning": {
+    "text": "enclosed",
+    "source": "7b1d48b3"
+  },
+  "word/bestätigen/exampleTranslation": {
+    "text": "Please confirm the appointment!",
+    "source": "cf4b88bd"
+  },
+  "word/bestätigen/meaning": {
+    "text": "to confirm",
+    "source": "2b22c32d"
+  },
+  "word/das Anliegen/exampleTranslation": {
+    "text": "What can we do for you?",
+    "source": "894a1aa8"
+  },
+  "word/das Anliegen/meaning": {
+    "text": "the request, the concern",
+    "source": "7cf2093a"
+  },
+  "word/der Betreff/exampleTranslation": {
+    "text": "Write your customer number in the subject line!",
+    "source": "52853e58"
+  },
+  "word/der Betreff/meaning": {
+    "text": "the subject (line)",
+    "source": "7c09bb33"
+  },
+  "word/der Briefkopf/exampleTranslation": {
+    "text": "The letterhead shows the name and address.",
+    "source": "817f7130"
+  },
+  "word/der Briefkopf/meaning": {
+    "text": "the letterhead",
+    "source": "75764be1"
+  },
+  "word/die Anlage/exampleTranslation": {
+    "text": "Please find my CV attached.",
+    "source": "cb10be02"
+  },
+  "word/die Anlage/meaning": {
+    "text": "the enclosure, the attachment",
+    "source": "2bb8543c"
+  },
+  "word/die Anrede/exampleTranslation": {
+    "text": "There’s a comma after the salutation.",
+    "source": "3c08e812"
+  },
+  "word/die Anrede/meaning": {
+    "text": "the salutation",
+    "source": "7b1e5b64"
+  },
+  "word/die Bestätigung/exampleTranslation": {
+    "text": "You get a confirmation after booking.",
+    "source": "4200ffd7"
+  },
+  "word/die Bestätigung/meaning": {
+    "text": "the confirmation",
+    "source": "b120dee0"
+  },
+  "word/die Grußformel/exampleTranslation": {
+    "text": "The closing phrase comes at the end of the letter.",
+    "source": "3c1071df"
+  },
+  "word/die Grußformel/meaning": {
+    "text": "the closing phrase",
+    "source": "d46e8882"
+  },
+  "word/die Mitteilung/exampleTranslation": {
+    "text": "The notification came by post.",
+    "source": "7725adb1"
+  },
+  "word/die Mitteilung/meaning": {
+    "text": "the notification",
+    "source": "d5ff8673"
+  },
+  "word/die Rückmeldung/exampleTranslation": {
+    "text": "Thank you very much for your quick reply!",
+    "source": "5a9a78d3"
+  },
+  "word/die Rückmeldung/meaning": {
+    "text": "the reply, the feedback",
+    "source": "0c9a648e"
+  },
+  "word/folglich/exampleTranslation": {
+    "text": "He was ill and consequently couldn’t work.",
+    "source": "ec9c6b59"
+  },
+  "word/folglich/meaning": {
+    "text": "consequently",
+    "source": "8cd531a5"
+  },
+  "word/fristgerecht/exampleTranslation": {
+    "text": "She gave notice in good time.",
+    "source": "9665bd5f"
+  },
+  "word/fristgerecht/meaning": {
+    "text": "within the set period",
+    "source": "15e59bdc"
+  },
+  "word/sehr geehrte/exampleTranslation": {
+    "text": "The letter begins like this: “Dear Mrs Koch”.",
+    "source": "85a8201d"
+  },
+  "word/sehr geehrte/meaning": {
+    "text": "dear (in a formal salutation)",
+    "source": "6aa4fdc5"
+  },
+  "word/sich wenden an/exampleTranslation": {
+    "text": "You can contact me if you have any questions.",
+    "source": "06b39cf2"
+  },
+  "word/sich wenden an/meaning": {
+    "text": "to contact, to turn to",
+    "source": "1e4eb9d7"
+  },
+  "word/umgehend/exampleTranslation": {
+    "text": "Please reply immediately!",
+    "source": "4839f44c"
+  },
+  "word/umgehend/meaning": {
+    "text": "immediately (formal)",
+    "source": "f4e06b92"
+  },
+  "word/zusammenfassend/exampleTranslation": {
+    "text": "In summary, we can say that the project was a success.",
+    "source": "035bcf05"
+  },
+  "word/zusammenfassend/meaning": {
+    "text": "in summary",
+    "source": "ed2a62e7"
   }
 }

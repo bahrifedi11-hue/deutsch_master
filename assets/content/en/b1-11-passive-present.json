@@ -1,6 +1,406 @@
 {
+  "b1-11-passive-present/examples/0/translation": {
+    "text": "Bicycles are built in this factory.",
+    "source": "db5e4021"
+  },
+  "b1-11-passive-present/examples/1/translation": {
+    "text": "The fruit is delivered fresh every morning.",
+    "source": "ac7e52d0"
+  },
+  "b1-11-passive-present/examples/2/translation": {
+    "text": "The parcels are weighed by a machine.",
+    "source": "d8924368"
+  },
+  "b1-11-passive-present/examples/3/translation": {
+    "text": "Cheese is made from milk.",
+    "source": "3833e5fc"
+  },
+  "b1-11-passive-present/examples/4/translation": {
+    "text": "When is the road being repaired?",
+    "source": "002f31e4"
+  },
+  "b1-11-passive-present/exercises/0/explanation": {
+    "text": "[[der Kaffee]] is singular, and the present Passiv uses [[werden]]: [[wird serviert]].",
+    "source": "4ccb52a1"
+  },
+  "b1-11-passive-present/exercises/0/translation": {
+    "text": "The coffee is served in small cups.",
+    "source": "92aa3af0"
+  },
+  "b1-11-passive-present/exercises/1/explanation": {
+    "text": "In the Passiv the Partizip II comes at the end: [[gebaut]].",
+    "source": "1928bfd6"
+  },
+  "b1-11-passive-present/exercises/1/prompt": {
+    "text": "Complete: [[Hier werden jeden Tag 200 Autos ___.]]",
+    "source": "5b1b53db"
+  },
+  "b1-11-passive-present/exercises/2/explanation": {
+    "text": "[[werden]] in second position, then the doer with [[von]], then [[geschrieben]] at the end.",
+    "source": "ad114583"
+  },
+  "b1-11-passive-present/exercises/2/translation": {
+    "text": "The letters are written by the secretary.",
+    "source": "2b14c43c"
+  },
+  "b1-11-passive-present/exercises/3/explanation": {
+    "text": "After [[von]] comes the Dativ: [[meinem Vater]].",
+    "source": "301383ad"
+  },
+  "b1-11-passive-present/exercises/3/translation": {
+    "text": "The meal is cooked by my father.",
+    "source": "46b6d772"
+  },
+  "b1-11-passive-present/exercises/4/explanation": {
+    "text": "[[die Tür]] has become the subject, and it is singular: [[wird geöffnet]].",
+    "source": "a0620886"
+  },
+  "b1-11-passive-present/exercises/4/prompt": {
+    "text": "Complete: [[Man öffnet die Tür. → Die Tür ___ geöffnet.]]",
+    "source": "0cbc91b4"
+  },
+  "b1-11-passive-present/quiz/0/translation": {
+    "text": "The windows are cleaned every week.",
+    "source": "479f6e4f"
+  },
+  "b1-11-passive-present/quiz/1/prompt": {
+    "text": "Which sentence is in the Passiv?",
+    "source": "dc2e6f47"
+  },
+  "b1-11-passive-present/quiz/2/prompt": {
+    "text": "Change to the Passiv: [[Man repariert den Computer.]]",
+    "source": "86d74d8e"
+  },
+  "b1-11-passive-present/quiz/3/translation": {
+    "text": "The children are picked up by their aunt. (Passiv)",
+    "source": "f9b88df6"
+  },
+  "b1-11-passive-present/quiz/4/translation": {
+    "text": "A lot of tea is drunk in this country.",
+    "source": "4a267533"
+  },
+  "b1-11-passive-present/sections/0/body": {
+    "text": "We conjugate [[werden]] in second position and put the Partizip II at the end of the sentence.\nRemember: [[ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden]].",
+    "source": "16016091"
+  },
+  "b1-11-passive-present/sections/0/phrases/0/translation": {
+    "text": "The bread is baked every morning.",
+    "source": "1cee0984"
+  },
+  "b1-11-passive-present/sections/0/phrases/1/translation": {
+    "text": "The cars are built here.",
+    "source": "21a62309"
+  },
+  "b1-11-passive-present/sections/0/title": {
+    "text": "The form",
+    "source": "8f398974"
+  },
+  "b1-11-passive-present/sections/1/body": {
+    "text": "What matters is the action, not who does it. We use it a lot to describe work, production and rules.\nTo mention who does it, we use [[von]] + Dativ:",
+    "source": "ff64f26d"
+  },
+  "b1-11-passive-present/sections/1/phrases/0/translation": {
+    "text": "The cars are painted by robots.",
+    "source": "627e6085"
+  },
+  "b1-11-passive-present/sections/1/title": {
+    "text": "Why the Passiv?",
+    "source": "cbdfbee1"
+  },
+  "b1-11-passive-present/sections/2/body": {
+    "text": "The Akkusativ object becomes the subject in the Nominativ, and [[man]] disappears:",
+    "source": "4b32d73d"
+  },
+  "b1-11-passive-present/sections/2/phrases/0/translation": {
+    "text": "They make the cupboard in Poland. (active)",
+    "source": "46f68747"
+  },
+  "b1-11-passive-present/sections/2/phrases/1/translation": {
+    "text": "The cupboard is made in Poland. (Passiv)",
+    "source": "cecafd16"
+  },
+  "b1-11-passive-present/sections/2/title": {
+    "text": "From the active sentence to the Passiv",
+    "source": "b524881f"
+  },
+  "b1-11-passive-present/support/0/explanation": {
+    "text": "With [[ich]]: [[werde]] + Partizip II.",
+    "source": "1ee4fe31"
+  },
+  "b1-11-passive-present/support/0/translation": {
+    "text": "I’m often asked for directions.",
+    "source": "56b94b9c"
+  },
+  "b1-11-passive-present/support/1/explanation": {
+    "text": "[[das Geschäft]] is singular: [[wird geöffnet]].",
+    "source": "267ada98"
+  },
+  "b1-11-passive-present/support/1/translation": {
+    "text": "The shop is opened at eight o’clock.",
+    "source": "4f46cd86"
+  },
+  "b1-11-passive-present/support/10/explanation": {
+    "text": "The Akkusativ object [[den Brief]] becomes Nominativ: [[der Brief]].",
+    "source": "6f842530"
+  },
+  "b1-11-passive-present/support/10/translation": {
+    "text": "Someone brings the letter. → The letter is brought.",
+    "source": "3991bf23"
+  },
+  "b1-11-passive-present/support/11/explanation": {
+    "text": "In the active sentence the noun goes back to the Akkusativ: [[den Müll]].",
+    "source": "6f146deb"
+  },
+  "b1-11-passive-present/support/11/prompt": {
+    "text": "Turn it into a sentence with [[man]]: [[Der Müll wird abgeholt.]]",
+    "source": "1ae25954"
+  },
+  "b1-11-passive-present/support/12/explanation": {
+    "text": "[[die Karten]] is plural: [[werden]].",
+    "source": "0bf54152"
+  },
+  "b1-11-passive-present/support/12/prompt": {
+    "text": "Change to the Passiv: [[Man verkauft die Karten. → Die Karten ___ verkauft.]]",
+    "source": "d7532df1"
+  },
+  "b1-11-passive-present/support/13/explanation": {
+    "text": "[[das Fleisch]] becomes the subject, and [[die Köchin]] comes after [[von]] in the Dativ.",
+    "source": "6b074541"
+  },
+  "b1-11-passive-present/support/13/prompt": {
+    "text": "Change to the Passiv: [[Die Köchin schneidet das Fleisch.]]",
+    "source": "41b2a20b"
+  },
+  "b1-11-passive-present/support/14/explanation": {
+    "text": "[[der Tisch]] in the Nominativ, then [[wird]], with [[gebaut]] at the end.",
+    "source": "5569c513"
+  },
+  "b1-11-passive-present/support/14/translation": {
+    "text": "The table is made in Italy.",
+    "source": "2e152b3b"
+  },
+  "b1-11-passive-present/support/2/explanation": {
+    "text": "The Partizip II of [[drucken]] is [[gedruckt]].",
+    "source": "2914b23b"
+  },
+  "b1-11-passive-present/support/2/prompt": {
+    "text": "Complete: [[Die Zeitungen werden nachts ___.]] (drucken)",
+    "source": "e7462812"
+  },
+  "b1-11-passive-present/support/3/explanation": {
+    "text": "[[wird]] in second position and the Partizip II at the end of the sentence.",
+    "source": "a6ab9886"
+  },
+  "b1-11-passive-present/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-11-passive-present/support/4/answer": {
+    "text": "the action and what happens",
+    "source": "42d92757"
+  },
+  "b1-11-passive-present/support/4/distractors/0": {
+    "text": "the name of the doer",
+    "source": "0cfbac84"
+  },
+  "b1-11-passive-present/support/4/distractors/1": {
+    "text": "only the time",
+    "source": "6f861562"
+  },
+  "b1-11-passive-present/support/4/explanation": {
+    "text": "[[Das Haus wird gebaut.]]: we don’t care who is building it.",
+    "source": "19e71b39"
+  },
+  "b1-11-passive-present/support/4/prompt": {
+    "text": "What matters in a Passiv sentence?",
+    "source": "c8c36976"
+  },
+  "b1-11-passive-present/support/5/explanation": {
+    "text": "[[werden]] is plural because of [[viele Sprachen]], and [[gesprochen]] is at the end.",
+    "source": "6d2323a8"
+  },
+  "b1-11-passive-present/support/5/translation": {
+    "text": "Many languages are spoken here.",
+    "source": "6df4a5bd"
+  },
+  "b1-11-passive-present/support/6/explanation": {
+    "text": "[[von + dem = vom]]: the doer is in the Dativ.",
+    "source": "895d0b82"
+  },
+  "b1-11-passive-present/support/6/translation": {
+    "text": "The child is being examined by the doctor. (Passiv)",
+    "source": "5eb222c3"
+  },
+  "b1-11-passive-present/support/7/explanation": {
+    "text": "The person who does the action comes after [[von]].",
+    "source": "4777e701"
+  },
+  "b1-11-passive-present/support/7/prompt": {
+    "text": "Who writes the letter?",
+    "source": "b709d64f"
+  },
+  "b1-11-passive-present/support/8/explanation": {
+    "text": "[[von]] + dative, and [[die Nachbarin]] is feminine: [[unserer]].",
+    "source": "32d9cb14"
+  },
+  "b1-11-passive-present/support/8/translation": {
+    "text": "The flowers are watered by our neighbour. (Passiv)",
+    "source": "fee46d66"
+  },
+  "b1-11-passive-present/support/9/explanation": {
+    "text": "In the Passiv we name the doer with [[von]].",
+    "source": "cc953ee3"
+  },
+  "b1-11-passive-present/support/9/prompt": {
+    "text": "Complete: [[Die Suppe wird ___ meiner Oma gekocht.]]",
+    "source": "80a1b87b"
+  },
   "b1-11-passive-present/title": {
     "text": "In the factory: the passive in the present",
     "source": "d43202b3"
+  },
+  "word/das Fließband/exampleTranslation": {
+    "text": "My aunt works on the assembly line.",
+    "source": "a9eb0815"
+  },
+  "word/das Fließband/meaning": {
+    "text": "the assembly line",
+    "source": "a732734c"
+  },
+  "word/das Lager/exampleTranslation": {
+    "text": "There are a thousand crates in the warehouse.",
+    "source": "d5f7b1f1"
+  },
+  "word/das Lager/meaning": {
+    "text": "the warehouse",
+    "source": "be90c604"
+  },
+  "word/das Produkt/exampleTranslation": {
+    "text": "The new product will be sold in May.",
+    "source": "ef840671"
+  },
+  "word/das Produkt/meaning": {
+    "text": "the product",
+    "source": "89e12e25"
+  },
+  "word/der Hersteller/exampleTranslation": {
+    "text": "The manufacturer gives a two-year guarantee.",
+    "source": "b9319ca4"
+  },
+  "word/der Hersteller/meaning": {
+    "text": "the manufacturer",
+    "source": "692d6467"
+  },
+  "word/der Roboter/exampleTranslation": {
+    "text": "The robot works without a break.",
+    "source": "11b88903"
+  },
+  "word/der Roboter/meaning": {
+    "text": "the robot",
+    "source": "00f3918c"
+  },
+  "word/der Rohstoff/exampleTranslation": {
+    "text": "Wood is an important raw material.",
+    "source": "301ffcf2"
+  },
+  "word/der Rohstoff/meaning": {
+    "text": "the raw material",
+    "source": "053a8957"
+  },
+  "word/die Fertigung/exampleTranslation": {
+    "text": "He works in production, not in the office.",
+    "source": "650c7c02"
+  },
+  "word/die Fertigung/meaning": {
+    "text": "the production department",
+    "source": "56054215"
+  },
+  "word/die Herstellung/exampleTranslation": {
+    "text": "Making cheese takes a long time.",
+    "source": "a181d744"
+  },
+  "word/die Herstellung/meaning": {
+    "text": "the making, the manufacture",
+    "source": "bdd1e08a"
+  },
+  "word/die Massenproduktion/exampleTranslation": {
+    "text": "Mass production made cars cheaper.",
+    "source": "9b95c149"
+  },
+  "word/die Massenproduktion/meaning": {
+    "text": "the mass production",
+    "source": "bde04bc5"
+  },
+  "word/die Produktion/exampleTranslation": {
+    "text": "Production starts at six in the morning.",
+    "source": "00466822"
+  },
+  "word/die Produktion/meaning": {
+    "text": "the production (process)",
+    "source": "6b28c9bc"
+  },
+  "word/die Ware/exampleTranslation": {
+    "text": "The goods come by lorry.",
+    "source": "7cf78724"
+  },
+  "word/die Ware/meaning": {
+    "text": "the goods",
+    "source": "c9c42c22"
+  },
+  "word/exportieren/exampleTranslation": {
+    "text": "The machines are exported to Asia.",
+    "source": "452d6afa"
+  },
+  "word/exportieren/meaning": {
+    "text": "to export",
+    "source": "515271cd"
+  },
+  "word/herstellen/exampleTranslation": {
+    "text": "The company makes wooden furniture.",
+    "source": "ef06bcc2"
+  },
+  "word/herstellen/meaning": {
+    "text": "to make, to manufacture",
+    "source": "d1af45f5"
+  },
+  "word/lackieren/exampleTranslation": {
+    "text": "At the end the doors are varnished.",
+    "source": "f7973a53"
+  },
+  "word/lackieren/meaning": {
+    "text": "to varnish, to spray-paint",
+    "source": "03f3f046"
+  },
+  "word/produzieren/exampleTranslation": {
+    "text": "Televisions are produced in the factory.",
+    "source": "81cf896e"
+  },
+  "word/produzieren/meaning": {
+    "text": "to produce",
+    "source": "30dd5463"
+  },
+  "word/transportieren/exampleTranslation": {
+    "text": "The furniture is transported by train.",
+    "source": "e9a55a76"
+  },
+  "word/transportieren/meaning": {
+    "text": "to transport",
+    "source": "c28e91c7"
+  },
+  "word/verarbeiten/exampleTranslation": {
+    "text": "Here milk is processed into yoghurt.",
+    "source": "755ceee6"
+  },
+  "word/verarbeiten/meaning": {
+    "text": "to process (into something)",
+    "source": "f7d6cfd6"
+  },
+  "word/verpacken/exampleTranslation": {
+    "text": "The glasses are packed carefully.",
+    "source": "184c8bd7"
+  },
+  "word/verpacken/meaning": {
+    "text": "to pack, to wrap",
+    "source": "0879a86d"
   }
 }

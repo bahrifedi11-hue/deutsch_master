@@ -1,6 +1,418 @@
 {
+  "b1-27-relative-dative/examples/0/translation": {
+    "text": "My grandpa is the person I trust most.",
+    "source": "0b71f195"
+  },
+  "b1-27-relative-dative/examples/1/translation": {
+    "text": "The neighbour we’re giving the flowers to has often helped us.",
+    "source": "fa11fe7c"
+  },
+  "b1-27-relative-dative/examples/2/translation": {
+    "text": "The child whose ball it is is crying.",
+    "source": "a1cf5aa6"
+  },
+  "b1-27-relative-dative/examples/3/translation": {
+    "text": "There are people you can tell everything.",
+    "source": "eee0a80c"
+  },
+  "b1-27-relative-dative/examples/4/translation": {
+    "text": "The teacher I wrote to has already replied.",
+    "source": "8b13bc14"
+  },
+  "b1-27-relative-dative/exercises/0/explanation": {
+    "text": "[[erzählen]]: the person you tell is in the Dativ, and [[der Freund]] is masculine: [[dem]].",
+    "source": "238ca762"
+  },
+  "b1-27-relative-dative/exercises/0/translation": {
+    "text": "That’s the friend I tell everything to.",
+    "source": "dffd9477"
+  },
+  "b1-27-relative-dative/exercises/1/explanation": {
+    "text": "Plural with [[helfen]]: [[denen]].",
+    "source": "198c29f9"
+  },
+  "b1-27-relative-dative/exercises/1/translation": {
+    "text": "The children we’re helping are very nice.",
+    "source": "15dfbe38"
+  },
+  "b1-27-relative-dative/exercises/2/explanation": {
+    "text": "[[danken]] + dative, and [[die Frau]] is feminine: [[der]].",
+    "source": "bf59fda5"
+  },
+  "b1-27-relative-dative/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-27-relative-dative/exercises/3/explanation": {
+    "text": "[[gehören]] + Dativ: [[der]], with the verb [[gehört]] at the end.",
+    "source": "064c7d15"
+  },
+  "b1-27-relative-dative/exercises/3/translation": {
+    "text": "That’s the colleague the car belongs to.",
+    "source": "264a3940"
+  },
+  "b1-27-relative-dative/exercises/4/explanation": {
+    "text": "Masculine in the Dativ: [[dem]].",
+    "source": "10ef12ab"
+  },
+  "b1-27-relative-dative/exercises/4/prompt": {
+    "text": "Complete: [[Der Mann, ___ ich vertraue, heißt Karl.]] (Dativ)",
+    "source": "1af52b42"
+  },
+  "b1-27-relative-dative/quiz/0/translation": {
+    "text": "The girl I showed the way to came from Poland.",
+    "source": "f76c6896"
+  },
+  "b1-27-relative-dative/quiz/1/translation": {
+    "text": "The guests who didn’t like the food left early.",
+    "source": "2b70cbda"
+  },
+  "b1-27-relative-dative/quiz/2/prompt": {
+    "text": "Complete: [[Der Lehrer, ___ wir so viel verdanken, geht in Rente.]] (Dativ)",
+    "source": "4ce4013f"
+  },
+  "b1-27-relative-dative/quiz/3/translation": {
+    "text": "My aunt, who I often write to, lives in Bern.",
+    "source": "c5461c6d"
+  },
+  "b1-27-relative-dative/quiz/4/translation": {
+    "text": "Those are the friends I believe in everything.",
+    "source": "06749878"
+  },
+  "b1-27-relative-dative/sections/0/body": {
+    "text": "In A2 you learned the pronouns [[der, die, das, den]]. If the verb in the relative clause needs the Dativ (like [[helfen, danken, vertrauen, gefallen, gehören]]), we use the Dativ pronouns:",
+    "source": "4e5e3c18"
+  },
+  "b1-27-relative-dative/sections/0/phrases/0/translation": {
+    "text": "the man I’m helping (masculine)",
+    "source": "c55bb901"
+  },
+  "b1-27-relative-dative/sections/0/phrases/1/translation": {
+    "text": "the child I’m helping (neuter)",
+    "source": "03b10056"
+  },
+  "b1-27-relative-dative/sections/0/phrases/2/translation": {
+    "text": "the woman I’m helping (feminine)",
+    "source": "34cc4698"
+  },
+  "b1-27-relative-dative/sections/0/phrases/3/translation": {
+    "text": "the people I’m helping (plural)",
+    "source": "28d3d101"
+  },
+  "b1-27-relative-dative/sections/0/title": {
+    "text": "When do we use the Dativ?",
+    "source": "131e7e18"
+  },
+  "b1-27-relative-dative/sections/1/body": {
+    "text": "1. What gender is the noun before the comma? Is it singular or plural?\n2. Which case does the verb in the relative clause need?\n[[Das ist der Kollege, dem ich geholfen habe.]] The noun [[der Kollege]] is masculine and [[helfen]] takes the Dativ, so [[dem]].",
+    "source": "b280206e"
+  },
+  "b1-27-relative-dative/sections/1/title": {
+    "text": "Two questions to choose the pronoun",
+    "source": "7c8b0ae9"
+  },
+  "b1-27-relative-dative/sections/2/body": {
+    "text": "The noun is the same, but the pronoun changes with the verb in the relative clause:",
+    "source": "2e8fc996"
+  },
+  "b1-27-relative-dative/sections/2/phrases/0/translation": {
+    "text": "the friend who helps me (subject: Nominativ)",
+    "source": "b9902ba2"
+  },
+  "b1-27-relative-dative/sections/2/phrases/1/translation": {
+    "text": "the friend I know (Akkusativ)",
+    "source": "dd90d91f"
+  },
+  "b1-27-relative-dative/sections/2/phrases/2/translation": {
+    "text": "the friend I thank (Dativ)",
+    "source": "0c8500a9"
+  },
+  "b1-27-relative-dative/sections/2/title": {
+    "text": "Compare",
+    "source": "be5d259f"
+  },
+  "b1-27-relative-dative/sections/3/body": {
+    "text": "The conjugated verb is at the end of the relative clause, which comes right after the noun between two commas: [[Die Frau, der das Haus gehört, wohnt in Rom.]]",
+    "source": "e3edc75d"
+  },
+  "b1-27-relative-dative/sections/3/title": {
+    "text": "The order",
+    "source": "b810cd69"
+  },
+  "b1-27-relative-dative/support/0/explanation": {
+    "text": "[[gehören]] + Dativ, masculine: [[dem]].",
+    "source": "ade6f6e9"
+  },
+  "b1-27-relative-dative/support/0/translation": {
+    "text": "The boy the bike belongs to is over there.",
+    "source": "01f338e1"
+  },
+  "b1-27-relative-dative/support/1/explanation": {
+    "text": "Feminine in the Dativ: [[der]].",
+    "source": "ce6f3ba7"
+  },
+  "b1-27-relative-dative/support/1/translation": {
+    "text": "The doctor I trust works here.",
+    "source": "2bc7be05"
+  },
+  "b1-27-relative-dative/support/10/explanation": {
+    "text": "[[jemandem vertrauen]], but [[jemanden sehen]] and [[jemanden kennen]].",
+    "source": "4693af21"
+  },
+  "b1-27-relative-dative/support/10/prompt": {
+    "text": "Which verb needs the Dativ?",
+    "source": "c8292709"
+  },
+  "b1-27-relative-dative/support/11/translation": {
+    "text": "The man I saw yesterday is a painter.",
+    "source": "db6f41ae"
+  },
+  "b1-27-relative-dative/support/12/explanation": {
+    "text": "Here the man is the subject: Nominativ.",
+    "source": "1379801c"
+  },
+  "b1-27-relative-dative/support/12/translation": {
+    "text": "The man who helped me was very nice.",
+    "source": "10f8da8e"
+  },
+  "b1-27-relative-dative/support/13/explanation": {
+    "text": "[[geben]] to a person or an animal: Dativ: [[dem]].",
+    "source": "aa3906de"
+  },
+  "b1-27-relative-dative/support/13/prompt": {
+    "text": "Complete: [[Das ist der Hund, ___ ich Wasser gebe.]]",
+    "source": "80a8c9d0"
+  },
+  "b1-27-relative-dative/support/14/answer": {
+    "text": "the verb in the relative clause",
+    "source": "85d2fb4d"
+  },
+  "b1-27-relative-dative/support/14/distractors/0": {
+    "text": "the verb in the main clause",
+    "source": "1143a965"
+  },
+  "b1-27-relative-dative/support/14/distractors/1": {
+    "text": "the position of the comma",
+    "source": "ca649d51"
+  },
+  "b1-27-relative-dative/support/14/explanation": {
+    "text": "The gender comes from the noun, the case from the verb in the relative clause.",
+    "source": "17ed118b"
+  },
+  "b1-27-relative-dative/support/14/prompt": {
+    "text": "What decides the case of the relative pronoun?",
+    "source": "abd25a22"
+  },
+  "b1-27-relative-dative/support/2/explanation": {
+    "text": "[[das Kind]] is neuter, and the person we buy for is in the Dativ: [[dem]].",
+    "source": "0c835353"
+  },
+  "b1-27-relative-dative/support/2/prompt": {
+    "text": "Complete: [[Das Kind, ___ ich ein Eis kaufe, lacht.]]",
+    "source": "720ebec5"
+  },
+  "b1-27-relative-dative/support/3/explanation": {
+    "text": "[[helfen]] + Dativ: [[dem]], with the verb before the second comma.",
+    "source": "61e84956"
+  },
+  "b1-27-relative-dative/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-27-relative-dative/support/4/explanation": {
+    "text": "Feminine in the Dativ: [[der]], with the verb [[sage]] at the end.",
+    "source": "b59c64aa"
+  },
+  "b1-27-relative-dative/support/4/translation": {
+    "text": "She’s the friend I tell everything to.",
+    "source": "8c40302f"
+  },
+  "b1-27-relative-dative/support/5/explanation": {
+    "text": "Dative plural: [[denen]].",
+    "source": "2080764f"
+  },
+  "b1-27-relative-dative/support/5/translation": {
+    "text": "There are people for whom money is never enough.",
+    "source": "af934ddd"
+  },
+  "b1-27-relative-dative/support/6/explanation": {
+    "text": "Careful: the article is [[den]], but the relative pronoun is [[denen]].",
+    "source": "e132afd0"
+  },
+  "b1-27-relative-dative/support/6/prompt": {
+    "text": "What is the plural relative pronoun in the Dativ?",
+    "source": "45eca88b"
+  },
+  "b1-27-relative-dative/support/7/explanation": {
+    "text": "[[danken]] + Dativ, plural: [[denen]].",
+    "source": "4bae925a"
+  },
+  "b1-27-relative-dative/support/7/prompt": {
+    "text": "Complete: [[Die Nachbarn, ___ wir danken, sind sehr nett.]]",
+    "source": "97f5dd65"
+  },
+  "b1-27-relative-dative/support/8/explanation": {
+    "text": "[[beibringen]] something to someone: the person is in the Dativ: [[denen]].",
+    "source": "9c8622e1"
+  },
+  "b1-27-relative-dative/support/8/translation": {
+    "text": "The pupils I teach German to learn quickly.",
+    "source": "9fe30676"
+  },
+  "b1-27-relative-dative/support/9/explanation": {
+    "text": "[[denen … gehört]] between the two commas, then the main verb.",
+    "source": "bdda4d5b"
+  },
+  "b1-27-relative-dative/support/9/translation": {
+    "text": "The people who own the house are away.",
+    "source": "9b447013"
+  },
   "b1-27-relative-dative/title": {
     "text": "Important people in our lives: relative pronouns in the dative",
     "source": "456f6af7"
+  },
+  "word/beeindrucken/exampleTranslation": {
+    "text": "His story impressed me a lot.",
+    "source": "58fdc13d"
+  },
+  "word/beeindrucken/meaning": {
+    "text": "to impress",
+    "source": "7a65812d"
+  },
+  "word/beeindruckend/exampleTranslation": {
+    "text": "That was an impressive speech.",
+    "source": "1400e68b"
+  },
+  "word/beeindruckend/meaning": {
+    "text": "impressive",
+    "source": "de98f8c0"
+  },
+  "word/bewundern/exampleTranslation": {
+    "text": "I admire her for her courage.",
+    "source": "6b23b7da"
+  },
+  "word/bewundern/meaning": {
+    "text": "to admire",
+    "source": "8f3201ad"
+  },
+  "word/dankbar/exampleTranslation": {
+    "text": "I’m very grateful to you for your help.",
+    "source": "84e09c18"
+  },
+  "word/dankbar/meaning": {
+    "text": "grateful",
+    "source": "61771296"
+  },
+  "word/das Vorbild/exampleTranslation": {
+    "text": "My mother is my role model.",
+    "source": "90519a4b"
+  },
+  "word/das Vorbild/meaning": {
+    "text": "the role model",
+    "source": "91bfb565"
+  },
+  "word/denen/exampleTranslation": {
+    "text": "Friends you can trust are important.",
+    "source": "3d56e4c9"
+  },
+  "word/denen/meaning": {
+    "text": "(to) whom (Dativ plural)",
+    "source": "72b13c98"
+  },
+  "word/der Einfluss/exampleTranslation": {
+    "text": "My grandfather had a great influence on me.",
+    "source": "88b5bc0d"
+  },
+  "word/der Einfluss/meaning": {
+    "text": "the influence",
+    "source": "fbe3673b"
+  },
+  "word/der Gesprächspartner/exampleTranslation": {
+    "text": "He is good to talk to and he listens.",
+    "source": "0b34a52f"
+  },
+  "word/der Gesprächspartner/meaning": {
+    "text": "the person you are talking to",
+    "source": "36d7df6a"
+  },
+  "word/der Mentor/exampleTranslation": {
+    "text": "My mentor gives me tips for my career.",
+    "source": "2ce534e7"
+  },
+  "word/der Mentor/meaning": {
+    "text": "the mentor (male)",
+    "source": "5e23439a"
+  },
+  "word/der Mitmensch/exampleTranslation": {
+    "text": "We should help the people around us.",
+    "source": "c4b2c11e"
+  },
+  "word/der Mitmensch/meaning": {
+    "text": "the fellow human being",
+    "source": "3da0b714"
+  },
+  "word/der Wegbegleiter/exampleTranslation": {
+    "text": "He was a loyal companion for years.",
+    "source": "2d400e36"
+  },
+  "word/der Wegbegleiter/meaning": {
+    "text": "the companion (along life’s way)",
+    "source": "b02ee8ae"
+  },
+  "word/die Anerkennung/exampleTranslation": {
+    "text": "She received a lot of recognition for her work.",
+    "source": "3bd05aa9"
+  },
+  "word/die Anerkennung/meaning": {
+    "text": "the recognition",
+    "source": "9ac9550a"
+  },
+  "word/die Begegnung/exampleTranslation": {
+    "text": "Our first encounter was on the train.",
+    "source": "897a2022"
+  },
+  "word/die Begegnung/meaning": {
+    "text": "the encounter",
+    "source": "3a35a4f5"
+  },
+  "word/die Bekanntschaft/exampleTranslation": {
+    "text": "I got to know someone nice on the trip.",
+    "source": "686e0240"
+  },
+  "word/die Bekanntschaft/meaning": {
+    "text": "the acquaintance",
+    "source": "8fd52d8c"
+  },
+  "word/die Dankbarkeit/exampleTranslation": {
+    "text": "He gave her flowers out of gratitude.",
+    "source": "9a7e8a0a"
+  },
+  "word/die Dankbarkeit/meaning": {
+    "text": "the gratitude",
+    "source": "25572c25"
+  },
+  "word/die Mentorin/exampleTranslation": {
+    "text": "She talks to her mentor once a month.",
+    "source": "80e3cc6e"
+  },
+  "word/die Mentorin/meaning": {
+    "text": "the mentor (female)",
+    "source": "46620ad2"
+  },
+  "word/die Wertschätzung/exampleTranslation": {
+    "text": "A small thank-you shows appreciation.",
+    "source": "83fd8229"
+  },
+  "word/die Wertschätzung/meaning": {
+    "text": "the appreciation (of someone)",
+    "source": "9bbbab53"
+  },
+  "word/prägend/exampleTranslation": {
+    "text": "The year abroad was a formative experience for me.",
+    "source": "303ce7c4"
+  },
+  "word/prägend/meaning": {
+    "text": "formative",
+    "source": "bde838d8"
   }
 }

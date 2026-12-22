@@ -1,6 +1,398 @@
 {
+  "b1-19-consequence/examples/0/translation": {
+    "text": "There was a power cut, so we needed candles.",
+    "source": "29dd563f"
+  },
+  "b1-19-consequence/examples/1/translation": {
+    "text": "The bill was so high that we got a shock.",
+    "source": "f47bea24"
+  },
+  "b1-19-consequence/examples/2/translation": {
+    "text": "We save water by taking only short showers.",
+    "source": "dbdf8494"
+  },
+  "b1-19-consequence/examples/3/translation": {
+    "text": "The house is so warm that you don’t need any heating.",
+    "source": "d4e85040"
+  },
+  "b1-19-consequence/examples/4/translation": {
+    "text": "You protect the environment by driving less.",
+    "source": "39b6d3d7"
+  },
+  "b1-19-consequence/exercises/0/explanation": {
+    "text": "Walking is the result of the bus not coming: [[sodass]].",
+    "source": "98afe53c"
+  },
+  "b1-19-consequence/exercises/0/translation": {
+    "text": "The bus didn’t come, so I had to walk.",
+    "source": "f38fe33b"
+  },
+  "b1-19-consequence/exercises/1/explanation": {
+    "text": "Cooking at home is the method: [[indem]].",
+    "source": "cf709647"
+  },
+  "b1-19-consequence/exercises/1/translation": {
+    "text": "You save money by cooking at home.",
+    "source": "a4bbeaf1"
+  },
+  "b1-19-consequence/exercises/2/explanation": {
+    "text": "[[so]] before the adjective, and the verb at the end of the clause with [[dass]].",
+    "source": "7051c8ad"
+  },
+  "b1-19-consequence/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-19-consequence/exercises/3/explanation": {
+    "text": "[[indem]] after the comma, and the verb [[abholt]] at the end as one word.",
+    "source": "28a060aa"
+  },
+  "b1-19-consequence/exercises/3/translation": {
+    "text": "He helps us by picking up the children.",
+    "source": "0498f1e3"
+  },
+  "b1-19-consequence/exercises/4/explanation": {
+    "text": "[[so]] + adjective, then [[dass]].",
+    "source": "f4f6dbc0"
+  },
+  "b1-19-consequence/exercises/4/prompt": {
+    "text": "Complete: [[Der Film war ___ langweilig, dass ich einschlief.]]",
+    "source": "2924fc11"
+  },
+  "b1-19-consequence/quiz/0/translation": {
+    "text": "The window was open, so it got cold in the room.",
+    "source": "960a536a"
+  },
+  "b1-19-consequence/quiz/1/translation": {
+    "text": "You can save electricity by switching off the devices.",
+    "source": "a9e4ce5f"
+  },
+  "b1-19-consequence/quiz/2/prompt": {
+    "text": "Complete: [[Die Tasche war ___, dass ich sie nicht tragen konnte.]]",
+    "source": "1ca545c8"
+  },
+  "b1-19-consequence/quiz/3/prompt": {
+    "text": "What is the method?",
+    "source": "bc6559b6"
+  },
+  "b1-19-consequence/quiz/4/translation": {
+    "text": "He spoke so quietly that nobody understood him.",
+    "source": "09a25ce6"
+  },
+  "b1-19-consequence/sections/0/body": {
+    "text": "[[sodass]] (so / so that) introduces a subordinate clause with the result of what came before, and it always follows the main clause:",
+    "source": "d5d23c36"
+  },
+  "b1-19-consequence/sections/0/phrases/0/translation": {
+    "text": "It was very cold, so we turned on the heating.",
+    "source": "d43a571d"
+  },
+  "b1-19-consequence/sections/0/title": {
+    "text": "sodass: the result",
+    "source": "4b9e5db5"
+  },
+  "b1-19-consequence/sections/1/body": {
+    "text": "To stress the degree of the adjective, we put [[so]] before it and [[dass]] after the comma:",
+    "source": "8bf8fad7"
+  },
+  "b1-19-consequence/sections/1/phrases/0/translation": {
+    "text": "It was so cold that we turned on the heating.",
+    "source": "20d2785a"
+  },
+  "b1-19-consequence/sections/1/title": {
+    "text": "so … dass: the result with an adjective",
+    "source": "a0fa7eba"
+  },
+  "b1-19-consequence/sections/2/body": {
+    "text": "[[indem]] (by doing) answers the question [[Wie?]] The conjugated verb is at the end:",
+    "source": "1ebacf75"
+  },
+  "b1-19-consequence/sections/2/phrases/0/translation": {
+    "text": "You save energy by switching off the light.",
+    "source": "792ded56"
+  },
+  "b1-19-consequence/sections/2/phrases/1/translation": {
+    "text": "How do you learn words? – By reading them aloud.",
+    "source": "359c8a22"
+  },
+  "b1-19-consequence/sections/2/title": {
+    "text": "indem: the method",
+    "source": "7245b13f"
+  },
+  "b1-19-consequence/sections/3/body": {
+    "text": "[[Er trainiert viel, sodass er stark wird.]] The result: he gets strong.\n[[Er wird stark, indem er viel trainiert.]] The method: he trains a lot.",
+    "source": "6f7d9c21"
+  },
+  "b1-19-consequence/sections/3/title": {
+    "text": "Compare",
+    "source": "be5d259f"
+  },
+  "b1-19-consequence/support/0/explanation": {
+    "text": "The main clause is in the past, and the conjugated verb is at the end: [[konnte]].",
+    "source": "21b7f53e"
+  },
+  "b1-19-consequence/support/0/translation": {
+    "text": "It was raining hard, so the party couldn’t take place.",
+    "source": "743c2534"
+  },
+  "b1-19-consequence/support/1/explanation": {
+    "text": "What comes after [[sodass]] is the result.",
+    "source": "ef0210b9"
+  },
+  "b1-19-consequence/support/1/prompt": {
+    "text": "What is the result?",
+    "source": "ba81a3d6"
+  },
+  "b1-19-consequence/support/10/explanation": {
+    "text": "After [[indem]], a conjugated verb at the end: [[sie … macht]].",
+    "source": "68444325"
+  },
+  "b1-19-consequence/support/10/translation": {
+    "text": "She stays healthy by doing a lot of sport.",
+    "source": "db30e130"
+  },
+  "b1-19-consequence/support/11/explanation": {
+    "text": "[[indem]] explains the method: how?",
+    "source": "b91b3ac1"
+  },
+  "b1-19-consequence/support/11/prompt": {
+    "text": "Which question does the clause with [[indem]] answer?",
+    "source": "5f4decf4"
+  },
+  "b1-19-consequence/support/12/explanation": {
+    "text": "The method: [[indem]].",
+    "source": "b39e227d"
+  },
+  "b1-19-consequence/support/12/prompt": {
+    "text": "Complete: [[Ich halte das Haus warm, ___ ich die Fenster schließe.]] (by doing)",
+    "source": "5605326f"
+  },
+  "b1-19-consequence/support/13/explanation": {
+    "text": "[[indem]], then [[man]], with the verb [[spricht]] at the end.",
+    "source": "0a0ddc9d"
+  },
+  "b1-19-consequence/support/13/translation": {
+    "text": "You learn a language by speaking it.",
+    "source": "a083dbbe"
+  },
+  "b1-19-consequence/support/14/explanation": {
+    "text": "Loud music is the way he wakes me up.",
+    "source": "b99f8f4b"
+  },
+  "b1-19-consequence/support/14/prompt": {
+    "text": "Method or result? Complete: [[Er weckt mich, ___ er laut Musik macht.]]",
+    "source": "128828e5"
+  },
+  "b1-19-consequence/support/2/explanation": {
+    "text": "The result: [[sodass]].",
+    "source": "906e7ad1"
+  },
+  "b1-19-consequence/support/2/prompt": {
+    "text": "Complete: [[Der Zug hatte Verspätung, ___ wir den Termin verpassten.]] (so)",
+    "source": "43bb13c3"
+  },
+  "b1-19-consequence/support/3/explanation": {
+    "text": "The verb is at the end, and the clause with [[sodass]] always comes second.",
+    "source": "bb0dfdfb"
+  },
+  "b1-19-consequence/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-19-consequence/support/4/explanation": {
+    "text": "[[sodass]], then the subject [[niemand]], with the verb [[sah]] at the end.",
+    "source": "c3d74ae1"
+  },
+  "b1-19-consequence/support/4/translation": {
+    "text": "The light went out, so nobody could see anything.",
+    "source": "182b781c"
+  },
+  "b1-19-consequence/support/5/explanation": {
+    "text": "With [[dass]] after the comma we put [[so]] before the adjective.",
+    "source": "59a6b5eb"
+  },
+  "b1-19-consequence/support/5/translation": {
+    "text": "The water is so cold that nobody wants to swim.",
+    "source": "82500f1b"
+  },
+  "b1-19-consequence/support/6/explanation": {
+    "text": "[[so schnell … dass]]: a degree, then a result.",
+    "source": "865773a6"
+  },
+  "b1-19-consequence/support/6/translation": {
+    "text": "He drove so fast that I got scared.",
+    "source": "4abbf8cf"
+  },
+  "b1-19-consequence/support/7/explanation": {
+    "text": "[[so]] + adjective + [[dass]].",
+    "source": "f0d46ef4"
+  },
+  "b1-19-consequence/support/7/prompt": {
+    "text": "Complete: [[Ich war so müde, ___ ich sofort einschlief.]]",
+    "source": "7654630c"
+  },
+  "b1-19-consequence/support/8/explanation": {
+    "text": "We put [[so]] before the adjective, [[dass]] after the comma, and the verb at the end.",
+    "source": "7128fa4c"
+  },
+  "b1-19-consequence/support/8/prompt": {
+    "text": "Change: [[Das Essen war sehr scharf, sodass ich viel Wasser trank.]]",
+    "source": "13b93e05"
+  },
+  "b1-19-consequence/support/9/explanation": {
+    "text": "At the end of the clause with [[dass]]: the infinitive, then the modal verb: [[aufhören kann]].",
+    "source": "b0e06d24"
+  },
+  "b1-19-consequence/support/9/translation": {
+    "text": "The book is so exciting that I can’t stop.",
+    "source": "09ab0ac6"
+  },
   "b1-19-consequence/title": {
     "text": "Saving energy: result and manner",
     "source": "44222b0d"
+  },
+  "word/das Kraftwerk/exampleTranslation": {
+    "text": "The old power station was closed.",
+    "source": "095f8304"
+  },
+  "word/das Kraftwerk/meaning": {
+    "text": "the power station",
+    "source": "25c72e75"
+  },
+  "word/der Energieverbrauch/exampleTranslation": {
+    "text": "We want to cut energy consumption in the office.",
+    "source": "bc2ecd70"
+  },
+  "word/der Energieverbrauch/meaning": {
+    "text": "the energy consumption",
+    "source": "c19d8761"
+  },
+  "word/der Heizkörper/exampleTranslation": {
+    "text": "Don’t put any furniture in front of the radiator!",
+    "source": "170c2431"
+  },
+  "word/der Heizkörper/meaning": {
+    "text": "the radiator",
+    "source": "44bd4b46"
+  },
+  "word/der Klimaschutz/exampleTranslation": {
+    "text": "Climate protection begins in everyday life.",
+    "source": "0cc4cd7a"
+  },
+  "word/der Klimaschutz/meaning": {
+    "text": "the climate protection",
+    "source": "e5262bf5"
+  },
+  "word/der Stecker/exampleTranslation": {
+    "text": "Please pull the plug out of the socket!",
+    "source": "b4496f2b"
+  },
+  "word/der Stecker/meaning": {
+    "text": "the plug",
+    "source": "b7a65cd5"
+  },
+  "word/der Verbrauch/exampleTranslation": {
+    "text": "Water consumption is higher in summer.",
+    "source": "863f9895"
+  },
+  "word/der Verbrauch/meaning": {
+    "text": "the consumption, the amount used",
+    "source": "f11e3fe9"
+  },
+  "word/die Energiewende/exampleTranslation": {
+    "text": "The energy transition costs time and money.",
+    "source": "be6bcd78"
+  },
+  "word/die Energiewende/meaning": {
+    "text": "the energy transition",
+    "source": "93ac317f"
+  },
+  "word/die Heizkosten/exampleTranslation": {
+    "text": "Heating costs went up in the winter.",
+    "source": "d48bc782"
+  },
+  "word/die Heizkosten/meaning": {
+    "text": "the heating costs",
+    "source": "33d874a6"
+  },
+  "word/die Solaranlage/exampleTranslation": {
+    "text": "We have solar panels on the roof.",
+    "source": "ca835ba5"
+  },
+  "word/die Solaranlage/meaning": {
+    "text": "the solar panel system",
+    "source": "b1c90e27"
+  },
+  "word/die Stromrechnung/exampleTranslation": {
+    "text": "The electricity bill comes once a year.",
+    "source": "d2936a9a"
+  },
+  "word/die Stromrechnung/meaning": {
+    "text": "the electricity bill",
+    "source": "9f9bea9a"
+  },
+  "word/die Windkraft/exampleTranslation": {
+    "text": "A lot of wind power is used on the coast.",
+    "source": "6ec5a2a6"
+  },
+  "word/die Windkraft/meaning": {
+    "text": "the wind power",
+    "source": "20298909"
+  },
+  "word/die Wärmepumpe/exampleTranslation": {
+    "text": "The new house is heated with a heat pump.",
+    "source": "60612be0"
+  },
+  "word/die Wärmepumpe/meaning": {
+    "text": "the heat pump",
+    "source": "0b8acae8"
+  },
+  "word/effizient/exampleTranslation": {
+    "text": "The new heating is very efficient.",
+    "source": "4a12bb3d"
+  },
+  "word/effizient/meaning": {
+    "text": "efficient",
+    "source": "20264e37"
+  },
+  "word/erneuerbar/exampleTranslation": {
+    "text": "Sun and wind are renewable energies.",
+    "source": "0ddd4333"
+  },
+  "word/erneuerbar/meaning": {
+    "text": "renewable",
+    "source": "0c9c944f"
+  },
+  "word/indem/exampleTranslation": {
+    "text": "He saves energy by wearing a jumper.",
+    "source": "29f4a345"
+  },
+  "word/indem/meaning": {
+    "text": "by (doing …)",
+    "source": "67aacd55"
+  },
+  "word/isolieren/exampleTranslation": {
+    "text": "The roof needs better insulation.",
+    "source": "d07f7411"
+  },
+  "word/isolieren/meaning": {
+    "text": "to insulate",
+    "source": "8029b269"
+  },
+  "word/sodass/exampleTranslation": {
+    "text": "The battery was flat, so I couldn’t call.",
+    "source": "c9f38f8e"
+  },
+  "word/sodass/meaning": {
+    "text": "so, so that (result)",
+    "source": "b023579c"
+  },
+  "word/verbrauchen/exampleTranslation": {
+    "text": "The old fridge uses a lot of electricity.",
+    "source": "a6762e7c"
+  },
+  "word/verbrauchen/meaning": {
+    "text": "to use up, to consume",
+    "source": "91dc600c"
   }
 }

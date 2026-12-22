@@ -1,6 +1,410 @@
 {
+  "b1-42-arguments/examples/0/translation": {
+    "text": "In my opinion children have too much homework.",
+    "source": "35ef84cd"
+  },
+  "b1-42-arguments/examples/1/translation": {
+    "text": "I think everyone should learn an instrument.",
+    "source": "0afe187d"
+  },
+  "b1-42-arguments/examples/2/translation": {
+    "text": "On the one hand I like school, on the other I’m often tired.",
+    "source": "e3143832"
+  },
+  "b1-42-arguments/examples/3/translation": {
+    "text": "I don’t agree with you there.",
+    "source": "511aac72"
+  },
+  "b1-42-arguments/examples/4/translation": {
+    "text": "Many parents are for it, but the teachers are against it.",
+    "source": "64fcb000"
+  },
+  "b1-42-arguments/exercises/0/explanation": {
+    "text": "A fixed phrase in the Dativ: [[meiner Meinung nach]].",
+    "source": "3fc107fe"
+  },
+  "b1-42-arguments/exercises/0/translation": {
+    "text": "In my opinion that’s not a good idea.",
+    "source": "6a8cc400"
+  },
+  "b1-42-arguments/exercises/1/explanation": {
+    "text": "The second part of [[einerseits]] is [[andererseits]].",
+    "source": "39052080"
+  },
+  "b1-42-arguments/exercises/1/translation": {
+    "text": "On the one hand it’s practical, on the other it’s expensive.",
+    "source": "d5644961"
+  },
+  "b1-42-arguments/exercises/2/explanation": {
+    "text": "The phrase is in first position, so the verb is in second.",
+    "source": "25d1e535"
+  },
+  "b1-42-arguments/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-42-arguments/exercises/3/explanation": {
+    "text": "After [[dass]] the conjugated verb [[sollten]] goes to the end.",
+    "source": "dc053bff"
+  },
+  "b1-42-arguments/exercises/3/translation": {
+    "text": "I think children should play more.",
+    "source": "304f015d"
+  },
+  "b1-42-arguments/exercises/4/explanation": {
+    "text": "The verb [[zustimmen]] is separable, and the prefix goes to the end.",
+    "source": "afc7b38c"
+  },
+  "b1-42-arguments/exercises/4/prompt": {
+    "text": "Complete: [[Da stimme ich dir ___.]] (I agree)",
+    "source": "9d045274"
+  },
+  "b1-42-arguments/quiz/0/translation": {
+    "text": "I think lessons should start later.",
+    "source": "a847eeea"
+  },
+  "b1-42-arguments/quiz/1/prompt": {
+    "text": "Complete: [[Einerseits ist das Zimmer billig, ___.]]",
+    "source": "e4dc941c"
+  },
+  "b1-42-arguments/quiz/2/prompt": {
+    "text": "Which sentence expresses agreement?",
+    "source": "4f8b47b0"
+  },
+  "b1-42-arguments/quiz/3/translation": {
+    "text": "I agree with you, Mrs Maier.",
+    "source": "ed1f1346"
+  },
+  "b1-42-arguments/quiz/4/translation": {
+    "text": "In my opinion the bus should be free.",
+    "source": "90ea2d4d"
+  },
+  "b1-42-arguments/sections/0/body": {
+    "text": "After [[meiner Meinung nach]] the verb comes straight away, because the phrase takes the first position.",
+    "source": "54f37138"
+  },
+  "b1-42-arguments/sections/0/phrases/0/translation": {
+    "text": "In my opinion that’s wrong.",
+    "source": "2a465de7"
+  },
+  "b1-42-arguments/sections/0/phrases/1/translation": {
+    "text": "I’m of the opinion that it’s wrong.",
+    "source": "9e562ed0"
+  },
+  "b1-42-arguments/sections/0/phrases/2/translation": {
+    "text": "I think it’s right that we’re talking about it.",
+    "source": "3acd6a15"
+  },
+  "b1-42-arguments/sections/0/title": {
+    "text": "Opinion",
+    "source": "73c42f28"
+  },
+  "b1-42-arguments/sections/1/body": {
+    "text": "[[einerseits …, andererseits …]] (on the one hand … on the other). After each of them the verb comes straight away:",
+    "source": "36645092"
+  },
+  "b1-42-arguments/sections/1/phrases/0/translation": {
+    "text": "On the one hand you save time, on the other it costs a lot.",
+    "source": "7c58f7ed"
+  },
+  "b1-42-arguments/sections/1/phrases/1/translation": {
+    "text": "The price is an advantage, the quality a disadvantage.",
+    "source": "fbee225c"
+  },
+  "b1-42-arguments/sections/1/title": {
+    "text": "Weighing things up",
+    "source": "78f14a65"
+  },
+  "b1-42-arguments/sections/2/body": {
+    "text": "We start with a short reply, then explain why:",
+    "source": "fc8109a3"
+  },
+  "b1-42-arguments/sections/2/phrases/0/translation": {
+    "text": "I agree with you there. (Dativ)",
+    "source": "c8397cd9"
+  },
+  "b1-42-arguments/sections/2/phrases/1/translation": {
+    "text": "You’re right there.",
+    "source": "3f11ea80"
+  },
+  "b1-42-arguments/sections/2/phrases/2/translation": {
+    "text": "I see it differently, because …",
+    "source": "96b74d11"
+  },
+  "b1-42-arguments/sections/2/phrases/3/translation": {
+    "text": "I’m against it. / I’m for it.",
+    "source": "7d85c1b6"
+  },
+  "b1-42-arguments/sections/2/title": {
+    "text": "Agreeing and disagreeing",
+    "source": "e80556ae"
+  },
+  "b1-42-arguments/sections/3/body": {
+    "text": "An opinion, then a reason, then an example: [[Ich bin dafür, weil … . Zum Beispiel …]]",
+    "source": "5eea7581"
+  },
+  "b1-42-arguments/sections/3/title": {
+    "text": "Building an opinion",
+    "source": "cc982de9"
+  },
+  "b1-42-arguments/support/0/explanation": {
+    "text": "[[ich finde es gut, dass …]]: [[es]] introduces the clause with [[dass]].",
+    "source": "9f5dcf65"
+  },
+  "b1-42-arguments/support/0/translation": {
+    "text": "I think it’s good that there’s lunch at school.",
+    "source": "49bf6642"
+  },
+  "b1-42-arguments/support/1/explanation": {
+    "text": "A fixed phrase: [[Ich bin der Ansicht, dass …]]",
+    "source": "af3a0323"
+  },
+  "b1-42-arguments/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-42-arguments/support/10/explanation": {
+    "text": "[[anders]] = differently.",
+    "source": "a5ae0f97"
+  },
+  "b1-42-arguments/support/10/prompt": {
+    "text": "Which sentence expresses disagreement?",
+    "source": "14fb461c"
+  },
+  "b1-42-arguments/support/11/explanation": {
+    "text": "[[dagegen]]: against it.",
+    "source": "2360961e"
+  },
+  "b1-42-arguments/support/11/translation": {
+    "text": "You want to shorten the break? I’m against it.",
+    "source": "88c4c784"
+  },
+  "b1-42-arguments/support/12/explanation": {
+    "text": "[[dafür sein]]: to be in favour.",
+    "source": "e0fe95c3"
+  },
+  "b1-42-arguments/support/12/prompt": {
+    "text": "Complete: [[Das ist eine tolle Idee, ich bin ___!]] (anyway)",
+    "source": "e1e6a909"
+  },
+  "b1-42-arguments/support/13/prompt": {
+    "text": "Which reply fits?",
+    "source": "7a4f8179"
+  },
+  "b1-42-arguments/support/14/explanation": {
+    "text": "After [[weil]] the verb [[sind]] goes to the end.",
+    "source": "8b77d7c1"
+  },
+  "b1-42-arguments/support/14/translation": {
+    "text": "I see it differently, because many children wake up early.",
+    "source": "7db4d0ea"
+  },
+  "b1-42-arguments/support/2/explanation": {
+    "text": "A fixed phrase: [[meiner Meinung nach]].",
+    "source": "cae5edc1"
+  },
+  "b1-42-arguments/support/2/prompt": {
+    "text": "Complete: [[Meiner Meinung ___ ist das zu teuer.]]",
+    "source": "484bb355"
+  },
+  "b1-42-arguments/support/3/explanation": {
+    "text": "[[es]] introduces the clause, and after [[dass]] the verb is at the end.",
+    "source": "d4d0d2c6"
+  },
+  "b1-42-arguments/support/3/translation": {
+    "text": "I think it’s wrong that children get marks.",
+    "source": "6268eea1"
+  },
+  "b1-42-arguments/support/4/explanation": {
+    "text": "[[ich finde]] expresses an opinion.",
+    "source": "f417288c"
+  },
+  "b1-42-arguments/support/4/prompt": {
+    "text": "Which sentence is an opinion, not a fact?",
+    "source": "d4c1e77a"
+  },
+  "b1-42-arguments/support/5/explanation": {
+    "text": "With [[andererseits]] we start with [[einerseits]].",
+    "source": "73fecfbc"
+  },
+  "b1-42-arguments/support/5/translation": {
+    "text": "On the one hand you learn a lot, on the other you have little free time.",
+    "source": "d2e13a98"
+  },
+  "b1-42-arguments/support/6/explanation": {
+    "text": "Not paying is a positive thing: [[der Vorteil]].",
+    "source": "0db718e7"
+  },
+  "b1-42-arguments/support/6/translation": {
+    "text": "One advantage is that you don’t need any money for petrol with a bike.",
+    "source": "0b3cd40a"
+  },
+  "b1-42-arguments/support/7/prompt": {
+    "text": "Complete: [[Einerseits regnet es oft, ___ ist alles grün.]]",
+    "source": "6fb616e8"
+  },
+  "b1-42-arguments/support/8/explanation": {
+    "text": "[[andererseits ist es teuer]]: the verb comes right after it.",
+    "source": "3dc8e9d6"
+  },
+  "b1-42-arguments/support/8/prompt": {
+    "text": "Where does the verb go after [[andererseits]]?",
+    "source": "73ba6dbb"
+  },
+  "b1-42-arguments/support/9/explanation": {
+    "text": "The verb comes right after both [[einerseits]] and [[andererseits]].",
+    "source": "a434b2df"
+  },
+  "b1-42-arguments/support/9/translation": {
+    "text": "On the one hand she’s strict, on the other she helps everyone.",
+    "source": "76be745b"
+  },
   "b1-42-arguments/title": {
     "text": "Debates about school: arguments and opinions",
     "source": "33289328"
+  },
+  "word/ablehnen/exampleTranslation": {
+    "text": "The majority reject the proposal.",
+    "source": "e0848cf3"
+  },
+  "word/ablehnen/meaning": {
+    "text": "to reject",
+    "source": "7d721229"
+  },
+  "word/andererseits/exampleTranslation": {
+    "text": "The job is interesting, but on the other hand very stressful.",
+    "source": "f5434036"
+  },
+  "word/andererseits/meaning": {
+    "text": "on the other hand",
+    "source": "99fef8cf"
+  },
+  "word/argumentieren/exampleTranslation": {
+    "text": "She can argue calmly and clearly.",
+    "source": "d3743a90"
+  },
+  "word/argumentieren/meaning": {
+    "text": "to argue (a point)",
+    "source": "c231b0ae"
+  },
+  "word/befürworten/exampleTranslation": {
+    "text": "Many parents support the new rule.",
+    "source": "8a40f0de"
+  },
+  "word/befürworten/meaning": {
+    "text": "to support, to be in favour of",
+    "source": "5ed0941e"
+  },
+  "word/dagegen/exampleTranslation": {
+    "text": "Everyone was for it, only my father was against.",
+    "source": "a54d5a99"
+  },
+  "word/dagegen/meaning": {
+    "text": "against it",
+    "source": "a9e3921d"
+  },
+  "word/das Argument/exampleTranslation": {
+    "text": "That’s a good argument.",
+    "source": "c1128f72"
+  },
+  "word/das Argument/meaning": {
+    "text": "the argument",
+    "source": "b0cdea2b"
+  },
+  "word/das Gegenargument/exampleTranslation": {
+    "text": "He had no answer to this counter-argument.",
+    "source": "b685dc4f"
+  },
+  "word/das Gegenargument/meaning": {
+    "text": "the counter-argument",
+    "source": "44929580"
+  },
+  "word/das Schulsystem/exampleTranslation": {
+    "text": "The school system is different in every country.",
+    "source": "7fe62cf7"
+  },
+  "word/das Schulsystem/meaning": {
+    "text": "the school system",
+    "source": "903a4a3d"
+  },
+  "word/der Einwand/exampleTranslation": {
+    "text": "Does anyone have an objection to the plan?",
+    "source": "8f6e2cfd"
+  },
+  "word/der Einwand/meaning": {
+    "text": "the objection",
+    "source": "f345ee69"
+  },
+  "word/der Kompromiss/exampleTranslation": {
+    "text": "After a long discussion they found a compromise.",
+    "source": "15261ed8"
+  },
+  "word/der Kompromiss/meaning": {
+    "text": "the compromise",
+    "source": "37ed3eca"
+  },
+  "word/der Standpunkt/exampleTranslation": {
+    "text": "He explained his position in detail.",
+    "source": "81b0be66"
+  },
+  "word/der Standpunkt/meaning": {
+    "text": "the position, the standpoint",
+    "source": "2678c4bb"
+  },
+  "word/die Ansicht/exampleTranslation": {
+    "text": "We have different views.",
+    "source": "e542793f"
+  },
+  "word/die Ansicht/meaning": {
+    "text": "the view, the opinion",
+    "source": "1c57da27"
+  },
+  "word/die Behauptung/exampleTranslation": {
+    "text": "You have no proof for this claim.",
+    "source": "a2f82f75"
+  },
+  "word/die Behauptung/meaning": {
+    "text": "the claim",
+    "source": "1f68fa96"
+  },
+  "word/die Ganztagsschule/exampleTranslation": {
+    "text": "At the all-day school the children eat together.",
+    "source": "a0eac70b"
+  },
+  "word/die Ganztagsschule/meaning": {
+    "text": "the all-day school",
+    "source": "d7521f08"
+  },
+  "word/die Schuluniform/exampleTranslation": {
+    "text": "Everyone wears a uniform at this school.",
+    "source": "9f9e2958"
+  },
+  "word/die Schuluniform/meaning": {
+    "text": "the school uniform",
+    "source": "b112be14"
+  },
+  "word/einerseits/exampleTranslation": {
+    "text": "On the one hand I want to travel, on the other I don’t have the money.",
+    "source": "8c71a246"
+  },
+  "word/einerseits/meaning": {
+    "text": "on the one hand",
+    "source": "b35644e3"
+  },
+  "word/widerlegen/exampleTranslation": {
+    "text": "The study disproves this opinion.",
+    "source": "03d4e2dc"
+  },
+  "word/widerlegen/meaning": {
+    "text": "to disprove, to refute",
+    "source": "4102ddbe"
+  },
+  "word/überzeugen/exampleTranslation": {
+    "text": "Your idea convinced me.",
+    "source": "c40d3a32"
+  },
+  "word/überzeugen/meaning": {
+    "text": "to convince",
+    "source": "ed4cd265"
   }
 }

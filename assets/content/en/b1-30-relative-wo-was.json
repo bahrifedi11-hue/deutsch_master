@@ -1,6 +1,414 @@
 {
+  "b1-30-relative-wo-was/examples/0/translation": {
+    "text": "That’s the place where we always meet.",
+    "source": "c1e2b0ea"
+  },
+  "b1-30-relative-wo-was/examples/1/translation": {
+    "text": "I’ve bought everything that’s on the list.",
+    "source": "f314b49e"
+  },
+  "b1-30-relative-wo-was/examples/2/translation": {
+    "text": "She moved to Graz, where she found work.",
+    "source": "1e9bc9d2"
+  },
+  "b1-30-relative-wo-was/examples/3/translation": {
+    "text": "It’s quiet in the country, which I really like.",
+    "source": "e5116e1d"
+  },
+  "b1-30-relative-wo-was/examples/4/translation": {
+    "text": "The best thing here is the fresh air.",
+    "source": "adf1b7a7"
+  },
+  "b1-30-relative-wo-was/exercises/0/explanation": {
+    "text": "The village is the place they live in: [[wo]] (or [[in dem]]).",
+    "source": "dfa77211"
+  },
+  "b1-30-relative-wo-was/exercises/0/translation": {
+    "text": "That’s the village where my grandparents live.",
+    "source": "49a9dd1f"
+  },
+  "b1-30-relative-wo-was/exercises/1/explanation": {
+    "text": "After [[alles]] we use [[was]].",
+    "source": "e0c66dad"
+  },
+  "b1-30-relative-wo-was/exercises/1/translation": {
+    "text": "That’s all I have.",
+    "source": "bb59184a"
+  },
+  "b1-30-relative-wo-was/exercises/2/explanation": {
+    "text": "We refer to the whole clause (the success): [[was]].",
+    "source": "9d575056"
+  },
+  "b1-30-relative-wo-was/exercises/2/prompt": {
+    "text": "Complete: [[Sie hat die Prüfung bestanden, ___.]]",
+    "source": "1d829fd5"
+  },
+  "b1-30-relative-wo-was/exercises/3/explanation": {
+    "text": "After [[nichts]] comes [[was]], with the verb [[kann]] at the end.",
+    "source": "691a8b9b"
+  },
+  "b1-30-relative-wo-was/exercises/3/translation": {
+    "text": "There’s nothing he can’t do.",
+    "source": "2f7610cb"
+  },
+  "b1-30-relative-wo-was/exercises/4/explanation": {
+    "text": "After the name of a town without an article: [[wo]].",
+    "source": "b3f48c07"
+  },
+  "b1-30-relative-wo-was/exercises/4/prompt": {
+    "text": "Complete: [[Er wohnt in Köln, ___ auch sein Bruder lebt.]]",
+    "source": "407ec291"
+  },
+  "b1-30-relative-wo-was/quiz/0/translation": {
+    "text": "I like places where it’s quiet.",
+    "source": "098127ab"
+  },
+  "b1-30-relative-wo-was/quiz/1/translation": {
+    "text": "Is there anything you need?",
+    "source": "c644da17"
+  },
+  "b1-30-relative-wo-was/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-30-relative-wo-was/quiz/3/translation": {
+    "text": "The park next to the school is new.",
+    "source": "1e2a005b"
+  },
+  "b1-30-relative-wo-was/quiz/4/translation": {
+    "text": "That’s the most beautiful thing I’ve ever seen.",
+    "source": "c85030e3"
+  },
+  "b1-30-relative-wo-was/sections/0/body": {
+    "text": "After a place we can use [[wo]] instead of preposition + pronoun.\nWith names of towns and countries without an article only [[wo]] is possible: [[Er lebt in Bremen, wo seine Eltern ein Geschäft haben.]]",
+    "source": "42c405be"
+  },
+  "b1-30-relative-wo-was/sections/0/phrases/0/translation": {
+    "text": "the town where I was born",
+    "source": "8cfba24f"
+  },
+  "b1-30-relative-wo-was/sections/0/phrases/1/translation": {
+    "text": "the town in which I was born (same meaning)",
+    "source": "0f9c3fc4"
+  },
+  "b1-30-relative-wo-was/sections/0/title": {
+    "text": "wo: after a place",
+    "source": "267f3159"
+  },
+  "b1-30-relative-wo-was/sections/1/body": {
+    "text": "After [[alles, nichts, etwas, vieles, das]] we use [[was]].\nAlso after a superlative used as a noun: [[Das Schönste, was ich gesehen habe, war das Meer.]]",
+    "source": "946f8013"
+  },
+  "b1-30-relative-wo-was/sections/1/phrases/0/translation": {
+    "text": "That’s all I know.",
+    "source": "6e933a51"
+  },
+  "b1-30-relative-wo-was/sections/1/phrases/1/translation": {
+    "text": "There’s nothing he likes.",
+    "source": "f870a3e6"
+  },
+  "b1-30-relative-wo-was/sections/1/title": {
+    "text": "was: after general words",
+    "source": "d2abd023"
+  },
+  "b1-30-relative-wo-was/sections/2/body": {
+    "text": "When we refer to the whole clause and not to one noun, we use [[was]] (which):",
+    "source": "0a8f334d"
+  },
+  "b1-30-relative-wo-was/sections/2/phrases/0/translation": {
+    "text": "He came late, which annoyed me.",
+    "source": "6ea610b9"
+  },
+  "b1-30-relative-wo-was/sections/2/title": {
+    "text": "was: after a whole clause",
+    "source": "c7025f1b"
+  },
+  "b1-30-relative-wo-was/sections/3/body": {
+    "text": "After an ordinary noun we don’t use [[was]]: it’s [[das Haus, das ich kaufe]], not [[das Haus, was ich kaufe]].",
+    "source": "3dbdf401"
+  },
+  "b1-30-relative-wo-was/sections/3/title": {
+    "text": "Careful",
+    "source": "ea7fb5d1"
+  },
+  "b1-30-relative-wo-was/support/0/explanation": {
+    "text": "After the name of a country without an article: [[wo]].",
+    "source": "d9ed0ed7"
+  },
+  "b1-30-relative-wo-was/support/0/translation": {
+    "text": "We’re going to Italy, where the sun always shines.",
+    "source": "98c97b44"
+  },
+  "b1-30-relative-wo-was/support/1/explanation": {
+    "text": "Here [[wo]] = [[in dem]]: the place we meet in.",
+    "source": "6db5d4ef"
+  },
+  "b1-30-relative-wo-was/support/1/prompt": {
+    "text": "Which phrase has the same meaning?",
+    "source": "a7b9c37e"
+  },
+  "b1-30-relative-wo-was/support/10/explanation": {
+    "text": "We refer to the whole clause: [[was]].",
+    "source": "cd3df8ac"
+  },
+  "b1-30-relative-wo-was/support/10/prompt": {
+    "text": "Complete: [[Er hat Deutsch gelernt, ___ ihm im Beruf hilft.]]",
+    "source": "88fb7a92"
+  },
+  "b1-30-relative-wo-was/support/11/explanation": {
+    "text": "[[was]] after the comma, and the verb [[macht]] at the end.",
+    "source": "1eacd0d6"
+  },
+  "b1-30-relative-wo-was/support/11/translation": {
+    "text": "He never calls, which makes me sad.",
+    "source": "7be59c40"
+  },
+  "b1-30-relative-wo-was/support/12/explanation": {
+    "text": "After an ordinary noun we use the relative pronoun [[das]], not [[was]].",
+    "source": "f2b28052"
+  },
+  "b1-30-relative-wo-was/support/12/translation": {
+    "text": "The book I’m reading is exciting.",
+    "source": "78ef991a"
+  },
+  "b1-30-relative-wo-was/support/13/explanation": {
+    "text": "Here the town is the subject ([[die Stadt gefällt mir]]), not a place where something happens.",
+    "source": "5eda6417"
+  },
+  "b1-30-relative-wo-was/support/13/prompt": {
+    "text": "Which word fits? [[Die Stadt, ___ mir am besten gefällt, ist Wien.]]",
+    "source": "6fd02d69"
+  },
+  "b1-30-relative-wo-was/support/14/explanation": {
+    "text": "[[das Haus]] is the object of the verb [[kaufen]]: [[das]].",
+    "source": "e0644f35"
+  },
+  "b1-30-relative-wo-was/support/14/translation": {
+    "text": "The house I want to buy has a garden.",
+    "source": "e1ff5ca3"
+  },
+  "b1-30-relative-wo-was/support/2/explanation": {
+    "text": "A place: [[wo]].",
+    "source": "a8d63285"
+  },
+  "b1-30-relative-wo-was/support/2/prompt": {
+    "text": "Complete: [[Das ist die Straße, ___ ich als Kind gespielt habe.]] (where)",
+    "source": "cdee6e40"
+  },
+  "b1-30-relative-wo-was/support/3/explanation": {
+    "text": "[[wo]] after the comma, with [[essen kann]] at the end.",
+    "source": "c8bf44ec"
+  },
+  "b1-30-relative-wo-was/support/3/translation": {
+    "text": "Do you know a place where you can eat well?",
+    "source": "870ec8f7"
+  },
+  "b1-30-relative-wo-was/support/4/explanation": {
+    "text": "After [[vieles]] we use [[was]].",
+    "source": "aae297fc"
+  },
+  "b1-30-relative-wo-was/support/4/translation": {
+    "text": "Much of what’s in the newspaper is interesting.",
+    "source": "454d09e9"
+  },
+  "b1-30-relative-wo-was/support/5/explanation": {
+    "text": "After [[das]] (that): [[was]].",
+    "source": "3962e8f6"
+  },
+  "b1-30-relative-wo-was/support/5/translation": {
+    "text": "What you’re saying is right.",
+    "source": "8ffae03d"
+  },
+  "b1-30-relative-wo-was/support/6/explanation": {
+    "text": "After [[nichts]]: [[was]], with the verb at the end.",
+    "source": "44a2eff8"
+  },
+  "b1-30-relative-wo-was/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-30-relative-wo-was/support/7/explanation": {
+    "text": "After a superlative used as a noun: [[was]].",
+    "source": "0666fe0a"
+  },
+  "b1-30-relative-wo-was/support/7/prompt": {
+    "text": "Complete: [[Das Wichtigste, ___ ich gelernt habe, ist Geduld.]]",
+    "source": "f79918eb"
+  },
+  "b1-30-relative-wo-was/support/8/explanation": {
+    "text": "What made me nervous was the whole situation, not the bus: [[was]].",
+    "source": "f0c51307"
+  },
+  "b1-30-relative-wo-was/support/8/translation": {
+    "text": "The bus didn’t come, which made me nervous.",
+    "source": "5e5de4c4"
+  },
+  "b1-30-relative-wo-was/support/9/answer": {
+    "text": "to the whole clause",
+    "source": "6d62fbdb"
+  },
+  "b1-30-relative-wo-was/support/9/distractors/0": {
+    "text": "to [[sie]]",
+    "source": "a08b2d92"
+  },
+  "b1-30-relative-wo-was/support/9/distractors/1": {
+    "text": "to [[mir]]",
+    "source": "9d4be41d"
+  },
+  "b1-30-relative-wo-was/support/9/explanation": {
+    "text": "The nice thing is that she always helps me.",
+    "source": "2e0748ef"
+  },
+  "b1-30-relative-wo-was/support/9/prompt": {
+    "text": "What does [[was]] refer to?",
+    "source": "a7ca9f67"
+  },
   "b1-30-relative-wo-was/title": {
     "text": "City and countryside: wo and was",
     "source": "366ae8b4"
+  },
+  "word/abgelegen/exampleTranslation": {
+    "text": "The remote house has no neighbours.",
+    "source": "c0e0745f"
+  },
+  "word/abgelegen/meaning": {
+    "text": "remote",
+    "source": "3a8591b4"
+  },
+  "word/belebt/exampleTranslation": {
+    "text": "The market square is very busy on Saturdays.",
+    "source": "1a0fe150"
+  },
+  "word/belebt/meaning": {
+    "text": "busy, lively",
+    "source": "6dd073da"
+  },
+  "word/das Landleben/exampleTranslation": {
+    "text": "Many families dream of living in the country.",
+    "source": "b25c4727"
+  },
+  "word/das Landleben/meaning": {
+    "text": "the country life",
+    "source": "7460a33f"
+  },
+  "word/das Stadtleben/exampleTranslation": {
+    "text": "City life is sometimes too noisy for me.",
+    "source": "83685a17"
+  },
+  "word/das Stadtleben/meaning": {
+    "text": "the city life",
+    "source": "db4d5df1"
+  },
+  "word/der Lieblingsort/exampleTranslation": {
+    "text": "My favourite place is the bench by the lake.",
+    "source": "b30f0b42"
+  },
+  "word/der Lieblingsort/meaning": {
+    "text": "the favourite place",
+    "source": "8f47aafe"
+  },
+  "word/der Pendler/exampleTranslation": {
+    "text": "Many commuters read on the train.",
+    "source": "46839f81"
+  },
+  "word/der Pendler/meaning": {
+    "text": "the commuter",
+    "source": "c70fa75c"
+  },
+  "word/der Stadtrand/exampleTranslation": {
+    "text": "Flats are cheaper on the outskirts.",
+    "source": "9a8cd9e5"
+  },
+  "word/der Stadtrand/meaning": {
+    "text": "the outskirts",
+    "source": "7f70e87b"
+  },
+  "word/der Vorort/exampleTranslation": {
+    "text": "They live in a suburb of Munich.",
+    "source": "e561cb7d"
+  },
+  "word/der Vorort/meaning": {
+    "text": "the suburb",
+    "source": "d8593e31"
+  },
+  "word/die Anonymität/exampleTranslation": {
+    "text": "Some people like the anonymity of the big city.",
+    "source": "a9118530"
+  },
+  "word/die Anonymität/meaning": {
+    "text": "the anonymity",
+    "source": "bad6a93a"
+  },
+  "word/die Atmosphäre/exampleTranslation": {
+    "text": "The café has a cosy atmosphere.",
+    "source": "64d74c34"
+  },
+  "word/die Atmosphäre/meaning": {
+    "text": "the atmosphere",
+    "source": "cd0301c9"
+  },
+  "word/die Heimatstadt/exampleTranslation": {
+    "text": "I know every street in my home town.",
+    "source": "4ed21e88"
+  },
+  "word/die Heimatstadt/meaning": {
+    "text": "the home town",
+    "source": "69614ba0"
+  },
+  "word/die Idylle/exampleTranslation": {
+    "text": "The little village by the lake is idyllic.",
+    "source": "deaa3835"
+  },
+  "word/die Idylle/meaning": {
+    "text": "the idyllic spot",
+    "source": "8a2d2cf5"
+  },
+  "word/die Kneipe/exampleTranslation": {
+    "text": "The neighbours meet in the pub in the evening.",
+    "source": "4479b68f"
+  },
+  "word/die Kneipe/meaning": {
+    "text": "the pub",
+    "source": "23b953cf"
+  },
+  "word/die Wohngegend/exampleTranslation": {
+    "text": "This is a quiet residential area with lots of trees.",
+    "source": "399b9821"
+  },
+  "word/die Wohngegend/meaning": {
+    "text": "the residential area",
+    "source": "5bc39a49"
+  },
+  "word/multikulturell/exampleTranslation": {
+    "text": "Our neighbourhood is multicultural and lively.",
+    "source": "07826cbe"
+  },
+  "word/multikulturell/meaning": {
+    "text": "multicultural",
+    "source": "8539608e"
+  },
+  "word/pendeln/exampleTranslation": {
+    "text": "He commutes between Bonn and Cologne every day.",
+    "source": "d8b26d95"
+  },
+  "word/pendeln/meaning": {
+    "text": "to commute",
+    "source": "e3217dbc"
+  },
+  "word/städtisch/exampleTranslation": {
+    "text": "The municipal swimming pool opens in May.",
+    "source": "635317e2"
+  },
+  "word/städtisch/meaning": {
+    "text": "municipal",
+    "source": "78018c67"
+  },
+  "word/vielfältig/exampleTranslation": {
+    "text": "The range of courses is very varied.",
+    "source": "a7d92478"
+  },
+  "word/vielfältig/meaning": {
+    "text": "varied, diverse",
+    "source": "a578c742"
   }
 }

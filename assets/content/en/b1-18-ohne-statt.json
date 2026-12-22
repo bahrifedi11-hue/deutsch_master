@@ -1,6 +1,406 @@
 {
+  "b1-18-ohne-statt/examples/0/translation": {
+    "text": "Never buy anything online without comparing prices!",
+    "source": "548cbd06"
+  },
+  "b1-18-ohne-statt/examples/1/translation": {
+    "text": "Instead of waiting she went to another shop.",
+    "source": "aa0674ea"
+  },
+  "b1-18-ohne-statt/examples/2/translation": {
+    "text": "He ordered without checking the address.",
+    "source": "ac4f3c6a"
+  },
+  "b1-18-ohne-statt/examples/3/translation": {
+    "text": "Instead of buying new clothes we swap them with friends.",
+    "source": "dd796d99"
+  },
+  "b1-18-ohne-statt/examples/4/translation": {
+    "text": "The parcel arrived without anyone ringing the bell.",
+    "source": "9891e845"
+  },
+  "b1-18-ohne-statt/exercises/0/explanation": {
+    "text": "Reading it was expected but didn’t happen: [[ohne … zu]].",
+    "source": "62778699"
+  },
+  "b1-18-ohne-statt/exercises/0/translation": {
+    "text": "She signed without reading the contract.",
+    "source": "c58fa0ec"
+  },
+  "b1-18-ohne-statt/exercises/1/explanation": {
+    "text": "He does one thing in place of another: [[statt … zu]].",
+    "source": "03a518ba"
+  },
+  "b1-18-ohne-statt/exercises/1/translation": {
+    "text": "Instead of cooking he often orders a pizza.",
+    "source": "62281ea6"
+  },
+  "b1-18-ohne-statt/exercises/2/explanation": {
+    "text": "[[ohne]] after the comma, and [[zu kaufen]] at the end.",
+    "source": "31d9a743"
+  },
+  "b1-18-ohne-statt/exercises/2/translation": {
+    "text": "He left the shop without buying anything.",
+    "source": "3ec1515f"
+  },
+  "b1-18-ohne-statt/exercises/3/explanation": {
+    "text": "[[ohne]] with [[zu]] + infinitive, and no [[nicht]].",
+    "source": "b837e3fc"
+  },
+  "b1-18-ohne-statt/exercises/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-18-ohne-statt/exercises/4/explanation": {
+    "text": "After [[ohne]] comes the infinitive with [[zu]].",
+    "source": "46353b03"
+  },
+  "b1-18-ohne-statt/exercises/4/prompt": {
+    "text": "Complete: [[Er las die Nachricht, ohne ___ antworten.]]",
+    "source": "777739b3"
+  },
+  "b1-18-ohne-statt/quiz/0/translation": {
+    "text": "You shouldn’t order anything without reading the terms.",
+    "source": "e230d498"
+  },
+  "b1-18-ohne-statt/quiz/1/translation": {
+    "text": "Instead of repairing the old sofa they bought a new one.",
+    "source": "be5c4e57"
+  },
+  "b1-18-ohne-statt/quiz/2/prompt": {
+    "text": "Complete: [[Der Preis wurde erhöht, ___ die Kunden es merkten.]]",
+    "source": "355a5080"
+  },
+  "b1-18-ohne-statt/quiz/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-18-ohne-statt/quiz/4/translation": {
+    "text": "She bought the shoes without trying them on.",
+    "source": "70a8e401"
+  },
+  "b1-18-ohne-statt/sections/0/body": {
+    "text": "We mention something that was expected but didn’t happen. Both parts have the same subject.\nWe don’t use [[nicht]] with [[ohne]]: the word is already negative.",
+    "source": "c24faf83"
+  },
+  "b1-18-ohne-statt/sections/0/phrases/0/translation": {
+    "text": "He bought the phone without reading the reviews.",
+    "source": "eef58332"
+  },
+  "b1-18-ohne-statt/sections/0/title": {
+    "text": "ohne … zu: without",
+    "source": "27449cfc"
+  },
+  "b1-18-ohne-statt/sections/1/body": {
+    "text": "We do one thing in place of another.\nYou can also say [[anstatt … zu]] with the same meaning.",
+    "source": "d21b097d"
+  },
+  "b1-18-ohne-statt/sections/1/phrases/0/translation": {
+    "text": "Instead of repairing the device she bought a new one.",
+    "source": "8103af3f"
+  },
+  "b1-18-ohne-statt/sections/1/title": {
+    "text": "statt … zu: instead of",
+    "source": "4864c048"
+  },
+  "b1-18-ohne-statt/sections/2/body": {
+    "text": "If the subject is different, we use [[ohne dass]] with the conjugated verb at the end:",
+    "source": "5029f0c5"
+  },
+  "b1-18-ohne-statt/sections/2/phrases/0/translation": {
+    "text": "He left without us noticing.",
+    "source": "4795f292"
+  },
+  "b1-18-ohne-statt/sections/2/title": {
+    "text": "A different subject: ohne dass",
+    "source": "7d45bed2"
+  },
+  "b1-18-ohne-statt/sections/3/body": {
+    "text": "We can start with this part. Then the main verb comes right after the comma: [[Ohne zu fragen, nahm er das Geld.]]",
+    "source": "edef45ca"
+  },
+  "b1-18-ohne-statt/sections/3/title": {
+    "text": "The order",
+    "source": "b810cd69"
+  },
+  "b1-18-ohne-statt/support/0/explanation": {
+    "text": "After [[ohne]], [[zu]] goes before the infinitive at the end.",
+    "source": "ef97d145"
+  },
+  "b1-18-ohne-statt/support/0/translation": {
+    "text": "He drove off without waiting for us.",
+    "source": "75c43bf1"
+  },
+  "b1-18-ohne-statt/support/1/explanation": {
+    "text": "What comes after [[ohne … zu]] didn’t happen.",
+    "source": "b96cd890"
+  },
+  "b1-18-ohne-statt/support/1/prompt": {
+    "text": "What didn’t Tom do?",
+    "source": "d2a31a77"
+  },
+  "b1-18-ohne-statt/support/10/explanation": {
+    "text": "The subject is different, and after the gap is [[dass]]: [[ohne dass]].",
+    "source": "bd48e742"
+  },
+  "b1-18-ohne-statt/support/10/translation": {
+    "text": "The child went out without the mother seeing it.",
+    "source": "8d4f06b5"
+  },
+  "b1-18-ohne-statt/support/11/explanation": {
+    "text": "With a different subject: [[ohne dass]] and the verb at the end.",
+    "source": "8b52717a"
+  },
+  "b1-18-ohne-statt/support/11/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-18-ohne-statt/support/12/answer": {
+    "text": "when the subject is different",
+    "source": "919192bc"
+  },
+  "b1-18-ohne-statt/support/12/distractors/0": {
+    "text": "when the sentence is in the present",
+    "source": "f11fe499"
+  },
+  "b1-18-ohne-statt/support/12/distractors/1": {
+    "text": "when the verb is separable",
+    "source": "a18dd2af"
+  },
+  "b1-18-ohne-statt/support/12/explanation": {
+    "text": "[[ohne … zu]] has no subject of its own, so the subject must be the same.",
+    "source": "02616b72"
+  },
+  "b1-18-ohne-statt/support/12/prompt": {
+    "text": "When do we use [[ohne dass]] instead of [[ohne … zu]]?",
+    "source": "84885af0"
+  },
+  "b1-18-ohne-statt/support/13/explanation": {
+    "text": "After [[dass]], a conjugated verb at the end: [[der Chef … kennt]].",
+    "source": "24e06114"
+  },
+  "b1-18-ohne-statt/support/13/translation": {
+    "text": "She resigned without her boss knowing the reason.",
+    "source": "fbe3b7d9"
+  },
+  "b1-18-ohne-statt/support/14/explanation": {
+    "text": "The second subject is [[jemand]], so we need [[ohne dass]].",
+    "source": "de1123a1"
+  },
+  "b1-18-ohne-statt/support/14/prompt": {
+    "text": "Complete: [[Er ging, ohne ___ jemand es hörte.]]",
+    "source": "b6bc6663"
+  },
+  "b1-18-ohne-statt/support/2/explanation": {
+    "text": "A separable verb: [[auszumachen]] is one word.",
+    "source": "7bdb3545"
+  },
+  "b1-18-ohne-statt/support/2/prompt": {
+    "text": "Complete: [[Sie ging aus dem Haus, ohne ___.]]",
+    "source": "ca670946"
+  },
+  "b1-18-ohne-statt/support/3/explanation": {
+    "text": "without: [[ohne … zu]].",
+    "source": "91b2f3b6"
+  },
+  "b1-18-ohne-statt/support/3/prompt": {
+    "text": "Complete: [[Er ging vorbei, ___ uns zu grüßen.]] (without)",
+    "source": "5e068f9e"
+  },
+  "b1-18-ohne-statt/support/4/explanation": {
+    "text": "[[ohne]], then the object [[Fehler]], with [[zu machen]] at the end.",
+    "source": "6cd3ac6d"
+  },
+  "b1-18-ohne-statt/support/4/translation": {
+    "text": "You don’t learn anything without making mistakes.",
+    "source": "d6c2d4d9"
+  },
+  "b1-18-ohne-statt/support/5/explanation": {
+    "text": "After [[zu]] comes the infinitive.",
+    "source": "cf366138"
+  },
+  "b1-18-ohne-statt/support/5/translation": {
+    "text": "Instead of going by car she takes her bike.",
+    "source": "c0999b83"
+  },
+  "b1-18-ohne-statt/support/6/explanation": {
+    "text": "[[statt zu sparen]]: he could save, but he does the opposite.",
+    "source": "a2d57e69"
+  },
+  "b1-18-ohne-statt/support/6/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-18-ohne-statt/support/7/explanation": {
+    "text": "instead of: [[statt … zu]].",
+    "source": "276f587e"
+  },
+  "b1-18-ohne-statt/support/7/prompt": {
+    "text": "Complete: [[___ zu streiten, sollten wir reden.]] (instead of)",
+    "source": "f38fd60f"
+  },
+  "b1-18-ohne-statt/support/8/explanation": {
+    "text": "The verb [[spielt]] comes right after the comma.",
+    "source": "9e0d55c4"
+  },
+  "b1-18-ohne-statt/support/8/translation": {
+    "text": "Instead of sleeping he plays on the computer.",
+    "source": "5dbebb7f"
+  },
+  "b1-18-ohne-statt/support/9/explanation": {
+    "text": "There’s a choice between mending and throwing away: [[statt]].",
+    "source": "91d9c5a2"
+  },
+  "b1-18-ohne-statt/support/9/translation": {
+    "text": "I’m mending the trousers instead of throwing them away.",
+    "source": "242c8d09"
+  },
   "b1-18-ohne-statt/title": {
     "text": "Smart shopping: ohne … zu and statt … zu",
     "source": "59d83025"
+  },
+  "word/bewerten/exampleTranslation": {
+    "text": "Please rate our service!",
+    "source": "195f5237"
+  },
+  "word/bewerten/meaning": {
+    "text": "to rate, to review",
+    "source": "bbd60b96"
+  },
+  "word/das Rückgaberecht/exampleTranslation": {
+    "text": "This shop offers a 30-day right of return.",
+    "source": "25693ef6"
+  },
+  "word/das Rückgaberecht/meaning": {
+    "text": "the right of return",
+    "source": "d2657b66"
+  },
+  "word/der Fehlkauf/exampleTranslation": {
+    "text": "The cheap shoes were a bad buy.",
+    "source": "d6edb8f2"
+  },
+  "word/der Fehlkauf/meaning": {
+    "text": "the bad buy",
+    "source": "568e6d5e"
+  },
+  "word/der Gutscheincode/exampleTranslation": {
+    "text": "Enter your voucher code here!",
+    "source": "63090f17"
+  },
+  "word/der Gutscheincode/meaning": {
+    "text": "the voucher code",
+    "source": "39c39ad1"
+  },
+  "word/der Kassenbon/exampleTranslation": {
+    "text": "You can’t exchange anything without a receipt.",
+    "source": "e010c354"
+  },
+  "word/der Kassenbon/meaning": {
+    "text": "the till receipt",
+    "source": "13197861"
+  },
+  "word/der Kaufvertrag/exampleTranslation": {
+    "text": "When you buy a car you sign a sales contract.",
+    "source": "d6d85bb3"
+  },
+  "word/der Kaufvertrag/meaning": {
+    "text": "the sales contract",
+    "source": "0d63bf15"
+  },
+  "word/der Konsum/exampleTranslation": {
+    "text": "Our consumption has risen in recent years.",
+    "source": "6bec69f9"
+  },
+  "word/der Konsum/meaning": {
+    "text": "the consumption (of goods)",
+    "source": "a66d6eeb"
+  },
+  "word/der Mangel/exampleTranslation": {
+    "text": "The device has a small defect.",
+    "source": "6cfd3048"
+  },
+  "word/der Mangel/meaning": {
+    "text": "the defect",
+    "source": "13554c1a"
+  },
+  "word/der Verbraucher/exampleTranslation": {
+    "text": "Consumers pay more attention to quality today.",
+    "source": "4d918fa6"
+  },
+  "word/der Verbraucher/meaning": {
+    "text": "the consumer",
+    "source": "14c6c249"
+  },
+  "word/der Widerruf/exampleTranslation": {
+    "text": "You can cancel the purchase within 14 days.",
+    "source": "fe48eb21"
+  },
+  "word/der Widerruf/meaning": {
+    "text": "the cancellation (of a purchase)",
+    "source": "7fd1b700"
+  },
+  "word/die Bewertung/exampleTranslation": {
+    "text": "The hotel has good reviews online.",
+    "source": "fbb537dd"
+  },
+  "word/die Bewertung/meaning": {
+    "text": "the rating, the review",
+    "source": "f18fb966"
+  },
+  "word/die Erstattung/exampleTranslation": {
+    "text": "I waited three weeks for the refund.",
+    "source": "bffffb04"
+  },
+  "word/die Erstattung/meaning": {
+    "text": "the refund",
+    "source": "191cd701"
+  },
+  "word/die Lieferadresse/exampleTranslation": {
+    "text": "The delivery address is different from my home address.",
+    "source": "f200029f"
+  },
+  "word/die Lieferadresse/meaning": {
+    "text": "the delivery address",
+    "source": "631b2440"
+  },
+  "word/die Reklamation/exampleTranslation": {
+    "text": "You need the invoice to make a complaint.",
+    "source": "15f97e42"
+  },
+  "word/die Reklamation/meaning": {
+    "text": "the complaint (about goods)",
+    "source": "efcc81da"
+  },
+  "word/die Rücksendung/exampleTranslation": {
+    "text": "The return is free.",
+    "source": "e15e216d"
+  },
+  "word/die Rücksendung/meaning": {
+    "text": "the return (by post)",
+    "source": "25569900"
+  },
+  "word/mangelhaft/exampleTranslation": {
+    "text": "You get your money back if the goods are faulty.",
+    "source": "227342be"
+  },
+  "word/mangelhaft/meaning": {
+    "text": "defective, faulty",
+    "source": "ca792d21"
+  },
+  "word/reklamieren/exampleTranslation": {
+    "text": "I complained about the broken lamp.",
+    "source": "d60d31d8"
+  },
+  "word/reklamieren/meaning": {
+    "text": "to complain about (goods)",
+    "source": "e64c3d4a"
+  },
+  "word/versandkostenfrei/exampleTranslation": {
+    "text": "Delivery is free from 50 euros.",
+    "source": "67051eae"
+  },
+  "word/versandkostenfrei/meaning": {
+    "text": "with free delivery",
+    "source": "c5abfee8"
   }
 }

@@ -1,6 +1,446 @@
 {
+  "b1-07-genitive-prepositions/examples/0/translation": {
+    "text": "Because of the snow the train is twenty minutes late.",
+    "source": "53cb65a1"
+  },
+  "b1-07-genitive-prepositions/examples/1/translation": {
+    "text": "Despite the cold, many people are waiting on the platform.",
+    "source": "c481c20a"
+  },
+  "b1-07-genitive-prepositions/examples/2/translation": {
+    "text": "You are not allowed to talk to the driver during the journey.",
+    "source": "91589e19"
+  },
+  "b1-07-genitive-prepositions/examples/3/translation": {
+    "text": "In town the speed limit is 50.",
+    "source": "d64b609f"
+  },
+  "b1-07-genitive-prepositions/examples/4/translation": {
+    "text": "Today a bus is coming instead of a train.",
+    "source": "488319e1"
+  },
+  "b1-07-genitive-prepositions/exercises/0/explanation": {
+    "text": "After [[wegen]] comes the Genitiv: [[der Streik → des Streiks]].",
+    "source": "6d488b1b"
+  },
+  "b1-07-genitive-prepositions/exercises/0/translation": {
+    "text": "Because of the strike there are no buses today.",
+    "source": "15a55428"
+  },
+  "b1-07-genitive-prepositions/exercises/1/answer": {
+    "text": "It is raining, but the children are playing outside anyway.",
+    "source": "28540597"
+  },
+  "b1-07-genitive-prepositions/exercises/1/distractors/0": {
+    "text": "The children aren’t playing outside because of the rain.",
+    "source": "0585fcf2"
+  },
+  "b1-07-genitive-prepositions/exercises/1/distractors/1": {
+    "text": "The children are playing outside because the weather is nice.",
+    "source": "9ae59a47"
+  },
+  "b1-07-genitive-prepositions/exercises/1/explanation": {
+    "text": "[[trotz]] means “despite”: it is raining, but that doesn’t stop them playing.",
+    "source": "6e9497a8"
+  },
+  "b1-07-genitive-prepositions/exercises/1/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-07-genitive-prepositions/exercises/2/explanation": {
+    "text": "during: [[während]] + Genitiv.",
+    "source": "6af6e62c"
+  },
+  "b1-07-genitive-prepositions/exercises/2/translation": {
+    "text": "During the break we have a coffee.",
+    "source": "202fbfad"
+  },
+  "b1-07-genitive-prepositions/exercises/3/explanation": {
+    "text": "[[innerhalb einer Stunde]] is in first position, then the verb [[waren]].",
+    "source": "9c7ef78a"
+  },
+  "b1-07-genitive-prepositions/exercises/3/translation": {
+    "text": "Within an hour all the tickets were gone.",
+    "source": "53cf8bb7"
+  },
+  "b1-07-genitive-prepositions/exercises/4/explanation": {
+    "text": "[[das Wetter]] is neuter: [[des Wetters]].",
+    "source": "ce3020a4"
+  },
+  "b1-07-genitive-prepositions/exercises/4/prompt": {
+    "text": "Complete: [[Trotz ___ Wetters fahren wir los.]] (das Wetter)",
+    "source": "66d3a713"
+  },
+  "b1-07-genitive-prepositions/quiz/0/translation": {
+    "text": "The street is closed because of the roadworks.",
+    "source": "2ec07e60"
+  },
+  "b1-07-genitive-prepositions/quiz/1/translation": {
+    "text": "Despite the snow everyone came on time.",
+    "source": "f2462d43"
+  },
+  "b1-07-genitive-prepositions/quiz/2/prompt": {
+    "text": "Complete: [[Wir wohnen ___ der Stadt, in einem ruhigen Dorf.]]",
+    "source": "bca60aa6"
+  },
+  "b1-07-genitive-prepositions/quiz/3/prompt": {
+    "text": "Which sentence is correct in writing?",
+    "source": "bfcd7194"
+  },
+  "b1-07-genitive-prepositions/quiz/4/translation": {
+    "text": "Instead of a letter she wrote an email.",
+    "source": "a2cba973"
+  },
+  "b1-07-genitive-prepositions/sections/0/body": {
+    "text": "[[wegen]] (because of) is followed by the Genitiv. [[aufgrund]] means the same but is more formal:",
+    "source": "b80b46f5"
+  },
+  "b1-07-genitive-prepositions/sections/0/phrases/0/translation": {
+    "text": "The train is cancelled because of the strike.",
+    "source": "6c8d3b7a"
+  },
+  "b1-07-genitive-prepositions/sections/0/phrases/1/translation": {
+    "text": "Due to a fault, no S-Bahn trains are running today.",
+    "source": "3147f69f"
+  },
+  "b1-07-genitive-prepositions/sections/0/title": {
+    "text": "The reason: wegen and aufgrund",
+    "source": "f3dbc049"
+  },
+  "b1-07-genitive-prepositions/sections/1/body": {
+    "text": "[[trotz]] (despite) is the opposite of [[wegen]]: the reason is there, but the result is unexpected. And [[statt]] (instead of):",
+    "source": "9903e224"
+  },
+  "b1-07-genitive-prepositions/sections/1/phrases/0/translation": {
+    "text": "We go cycling despite the rain.",
+    "source": "1cd8c8da"
+  },
+  "b1-07-genitive-prepositions/sections/1/phrases/1/translation": {
+    "text": "A bus is coming instead of the train.",
+    "source": "46f6f16b"
+  },
+  "b1-07-genitive-prepositions/sections/1/title": {
+    "text": "trotz and statt",
+    "source": "73058edd"
+  },
+  "b1-07-genitive-prepositions/sections/2/body": {
+    "text": "[[während]] (during), [[innerhalb]] (inside / within) and [[außerhalb]] (outside):",
+    "source": "93bfebea"
+  },
+  "b1-07-genitive-prepositions/sections/2/phrases/0/translation": {
+    "text": "during the journey",
+    "source": "8fe8061a"
+  },
+  "b1-07-genitive-prepositions/sections/2/phrases/1/translation": {
+    "text": "within an hour",
+    "source": "c92e65fa"
+  },
+  "b1-07-genitive-prepositions/sections/2/phrases/2/translation": {
+    "text": "outside the city",
+    "source": "0e5bf393"
+  },
+  "b1-07-genitive-prepositions/sections/2/title": {
+    "text": "Time and place",
+    "source": "2081c067"
+  },
+  "b1-07-genitive-prepositions/sections/3/body": {
+    "text": "In everyday speech you may hear the Dativ after [[wegen]]: [[wegen dem Regen]]. But in writing and in exams we use the Genitiv: [[wegen des Regens]].",
+    "source": "a5fee5e4"
+  },
+  "b1-07-genitive-prepositions/sections/3/title": {
+    "text": "In spoken German",
+    "source": "3b8c95ba"
+  },
+  "b1-07-genitive-prepositions/support/0/explanation": {
+    "text": "[[die Verspätung]] is feminine: [[der Verspätung]].",
+    "source": "be3fc7fc"
+  },
+  "b1-07-genitive-prepositions/support/0/translation": {
+    "text": "Despite the delay we got there in time.",
+    "source": "ee5c0106"
+  },
+  "b1-07-genitive-prepositions/support/1/explanation": {
+    "text": "[[der Urlaub]] is masculine: [[des Urlaubs]].",
+    "source": "2f972646"
+  },
+  "b1-07-genitive-prepositions/support/1/translation": {
+    "text": "I read a lot during the holiday.",
+    "source": "21509159"
+  },
+  "b1-07-genitive-prepositions/support/10/explanation": {
+    "text": "The storm is the reason for the cancellation: [[aufgrund]] (due to, formal).",
+    "source": "9abbccef"
+  },
+  "b1-07-genitive-prepositions/support/10/prompt": {
+    "text": "Which preposition suits an official announcement? [[___ des Sturms fährt heute kein Zug.]]",
+    "source": "982e9956"
+  },
+  "b1-07-genitive-prepositions/support/11/explanation": {
+    "text": "despite: [[trotz]] + Genitiv.",
+    "source": "9a158c52"
+  },
+  "b1-07-genitive-prepositions/support/11/prompt": {
+    "text": "Complete: [[___ des Regens gehen wir spazieren.]] (despite)",
+    "source": "14ca438c"
+  },
+  "b1-07-genitive-prepositions/support/12/answer": {
+    "text": "not in the city centre",
+    "source": "c0f3fdec"
+  },
+  "b1-07-genitive-prepositions/support/12/distractors/0": {
+    "text": "in the city centre",
+    "source": "06da8ec7"
+  },
+  "b1-07-genitive-prepositions/support/12/distractors/1": {
+    "text": "near the central station",
+    "source": "ee811f85"
+  },
+  "b1-07-genitive-prepositions/support/12/explanation": {
+    "text": "[[außerhalb]] means “outside”.",
+    "source": "e213ebae"
+  },
+  "b1-07-genitive-prepositions/support/12/prompt": {
+    "text": "Where does Tom live?",
+    "source": "6c002d43"
+  },
+  "b1-07-genitive-prepositions/support/13/explanation": {
+    "text": "instead of: [[statt]].",
+    "source": "e585e31f"
+  },
+  "b1-07-genitive-prepositions/support/13/translation": {
+    "text": "Today I’m having fish instead of meat.",
+    "source": "60bcd98a"
+  },
+  "b1-07-genitive-prepositions/support/14/explanation": {
+    "text": "First [[trotz der Müdigkeit]], then the verb [[arbeitete]], with the prefix [[weiter]] at the end.",
+    "source": "9972a082"
+  },
+  "b1-07-genitive-prepositions/support/14/translation": {
+    "text": "Despite being tired he carried on working.",
+    "source": "213460b5"
+  },
+  "b1-07-genitive-prepositions/support/2/explanation": {
+    "text": "Masculine in the Genitiv: the article is [[des]] and the noun takes [[-s]].",
+    "source": "58ec1a65"
+  },
+  "b1-07-genitive-prepositions/support/2/prompt": {
+    "text": "Complete: [[wegen ___]]",
+    "source": "71ed933e"
+  },
+  "b1-07-genitive-prepositions/support/3/explanation": {
+    "text": "[[die Krankheit]] is feminine, so we say [[ihrer Krankheit]].",
+    "source": "8984c363"
+  },
+  "b1-07-genitive-prepositions/support/3/prompt": {
+    "text": "Complete: [[Wegen ___ Krankheit bleibt sie zu Hause.]] (ihr)",
+    "source": "4dc8b84b"
+  },
+  "b1-07-genitive-prepositions/support/4/explanation": {
+    "text": "[[die Woche]] is feminine: [[innerhalb einer Woche]].",
+    "source": "8d64c2e7"
+  },
+  "b1-07-genitive-prepositions/support/4/translation": {
+    "text": "You will get an answer within a week.",
+    "source": "2a18c539"
+  },
+  "b1-07-genitive-prepositions/support/5/explanation": {
+    "text": "[[statt]] + Genitiv. The car here is neuter singular: [[das Auto → des Autos]].",
+    "source": "acf7330b"
+  },
+  "b1-07-genitive-prepositions/support/5/prompt": {
+    "text": "Which sentence is correct in writing?",
+    "source": "bfcd7194"
+  },
+  "b1-07-genitive-prepositions/support/6/explanation": {
+    "text": "[[wegen des Sturms]] is in first position, and the verb follows it.",
+    "source": "7b0ec5ab"
+  },
+  "b1-07-genitive-prepositions/support/6/translation": {
+    "text": "Because of the storm we’re staying at home today.",
+    "source": "958f6a32"
+  },
+  "b1-07-genitive-prepositions/support/7/answer": {
+    "text": "despite",
+    "source": "b661eb2e"
+  },
+  "b1-07-genitive-prepositions/support/7/distractors/0": {
+    "text": "because of",
+    "source": "af0b9d04"
+  },
+  "b1-07-genitive-prepositions/support/7/distractors/1": {
+    "text": "during",
+    "source": "6fcd5044"
+  },
+  "b1-07-genitive-prepositions/support/7/explanation": {
+    "text": "[[Trotz der Hitze arbeitet er.]]: he works despite the heat.",
+    "source": "446f9432"
+  },
+  "b1-07-genitive-prepositions/support/7/prompt": {
+    "text": "What does [[trotz]] mean?",
+    "source": "283e1ac2"
+  },
+  "b1-07-genitive-prepositions/support/8/explanation": {
+    "text": "The heat is the reason: [[wegen]].",
+    "source": "76421a07"
+  },
+  "b1-07-genitive-prepositions/support/8/translation": {
+    "text": "I sleep badly because of the heat.",
+    "source": "dee7bdbd"
+  },
+  "b1-07-genitive-prepositions/support/9/explanation": {
+    "text": "during: [[während]].",
+    "source": "64893b8b"
+  },
+  "b1-07-genitive-prepositions/support/9/translation": {
+    "text": "You are not allowed to make phone calls during the film.",
+    "source": "f8832ab5"
+  },
   "b1-07-genitive-prepositions/title": {
     "text": "Transport disruptions: prepositions with the genitive",
     "source": "820e2f01"
+  },
+  "word/aufgrund/exampleTranslation": {
+    "text": "Due to the storm the bridge remains closed.",
+    "source": "a12f4c0d"
+  },
+  "word/aufgrund/meaning": {
+    "text": "due to (formal)",
+    "source": "514765da"
+  },
+  "word/außerhalb/exampleTranslation": {
+    "text": "The airport is outside the city.",
+    "source": "ae8436cb"
+  },
+  "word/außerhalb/meaning": {
+    "text": "outside",
+    "source": "f40ccd91"
+  },
+  "word/das Glatteis/exampleTranslation": {
+    "text": "Careful, there is black ice on the roads today!",
+    "source": "e656d535"
+  },
+  "word/das Glatteis/meaning": {
+    "text": "the black ice",
+    "source": "2c86e918"
+  },
+  "word/das Unwetter/exampleTranslation": {
+    "text": "The storm lasted all night.",
+    "source": "a9c220cd"
+  },
+  "word/das Unwetter/meaning": {
+    "text": "the severe storm",
+    "source": "ed15d758"
+  },
+  "word/der Ausfall/exampleTranslation": {
+    "text": "Because of a cancellation I had to wait two hours.",
+    "source": "388d6dd8"
+  },
+  "word/der Ausfall/meaning": {
+    "text": "the cancellation",
+    "source": "63f64520"
+  },
+  "word/der Ersatzbus/exampleTranslation": {
+    "text": "The replacement bus leaves from outside the station.",
+    "source": "b0ea3c9b"
+  },
+  "word/der Ersatzbus/meaning": {
+    "text": "the replacement bus",
+    "source": "31603179"
+  },
+  "word/der Lokführer/exampleTranslation": {
+    "text": "The train driver is waiting for the green light.",
+    "source": "d5cd15a9"
+  },
+  "word/der Lokführer/meaning": {
+    "text": "the train driver",
+    "source": "404505b0"
+  },
+  "word/der Schneefall/exampleTranslation": {
+    "text": "In heavy snowfall the buses go more slowly.",
+    "source": "9a377a5f"
+  },
+  "word/der Schneefall/meaning": {
+    "text": "the snowfall",
+    "source": "78f0b43b"
+  },
+  "word/die Signalstörung/exampleTranslation": {
+    "text": "Because of a signal failure the train is standing outside the station.",
+    "source": "1582642f"
+  },
+  "word/die Signalstörung/meaning": {
+    "text": "the signal failure",
+    "source": "0be13133"
+  },
+  "word/die Sperrung/exampleTranslation": {
+    "text": "The road closure lasts until Friday.",
+    "source": "ad840174"
+  },
+  "word/die Sperrung/meaning": {
+    "text": "the closure",
+    "source": "5b73e763"
+  },
+  "word/die Verzögerung/exampleTranslation": {
+    "text": "Unfortunately there is a delay of ten minutes.",
+    "source": "5ca3a24c"
+  },
+  "word/die Verzögerung/meaning": {
+    "text": "the delay",
+    "source": "02dfbcd1"
+  },
+  "word/die Weiterfahrt/exampleTranslation": {
+    "text": "The journey can only continue in an hour.",
+    "source": "3c469d1e"
+  },
+  "word/die Weiterfahrt/meaning": {
+    "text": "the onward journey",
+    "source": "f243e9d2"
+  },
+  "word/innerhalb/exampleTranslation": {
+    "text": "Please reply within a week.",
+    "source": "0ab674bb"
+  },
+  "word/innerhalb/meaning": {
+    "text": "within, inside",
+    "source": "75ede2fa"
+  },
+  "word/statt/exampleTranslation": {
+    "text": "We’re taking the underground instead of the bus.",
+    "source": "9e560643"
+  },
+  "word/statt/meaning": {
+    "text": "instead of",
+    "source": "2ccdfcb5"
+  },
+  "word/trotz/exampleTranslation": {
+    "text": "Despite the traffic jam we arrived on time.",
+    "source": "fff5a43d"
+  },
+  "word/trotz/meaning": {
+    "text": "despite",
+    "source": "b661eb2e"
+  },
+  "word/voraussichtlich/exampleTranslation": {
+    "text": "The train is expected to arrive at nine o’clock.",
+    "source": "f9cbd5f9"
+  },
+  "word/voraussichtlich/meaning": {
+    "text": "probably, as expected",
+    "source": "05cecdcf"
+  },
+  "word/wegen/exampleTranslation": {
+    "text": "Because of the roadworks we’re taking a different route.",
+    "source": "f645cb82"
+  },
+  "word/wegen/meaning": {
+    "text": "because of",
+    "source": "af0b9d04"
+  },
+  "word/während/exampleTranslation": {
+    "text": "I slept a lot during the journey.",
+    "source": "93998c73"
+  },
+  "word/während/meaning": {
+    "text": "during",
+    "source": "6fcd5044"
   }
 }

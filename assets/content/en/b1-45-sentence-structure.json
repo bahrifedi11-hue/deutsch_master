@@ -1,6 +1,386 @@
 {
+  "b1-45-sentence-structure/examples/0/translation": {
+    "text": "He has been working happily in a bakery since May.",
+    "source": "f4da2633"
+  },
+  "b1-45-sentence-structure/examples/1/translation": {
+    "text": "Although the work is hard, I enjoy it.",
+    "source": "24439440"
+  },
+  "b1-45-sentence-structure/examples/2/translation": {
+    "text": "The company I’m training at has thirty employees.",
+    "source": "31f7ded8"
+  },
+  "b1-45-sentence-structure/examples/3/translation": {
+    "text": "I think the job you’ve chosen suits you well.",
+    "source": "71aa9888"
+  },
+  "b1-45-sentence-structure/examples/4/translation": {
+    "text": "After she had finished school, she looked for a job.",
+    "source": "19e618bf"
+  },
+  "b1-45-sentence-structure/exercises/0/explanation": {
+    "text": "Time ([[am Montag]]), then manner ([[mit dem Bus]]), then place ([[nach Linz]]).",
+    "source": "8c288e4d"
+  },
+  "b1-45-sentence-structure/exercises/0/prompt": {
+    "text": "Which order is best?",
+    "source": "2ab41e31"
+  },
+  "b1-45-sentence-structure/exercises/1/explanation": {
+    "text": "The subordinate clause is in first position, so the verb comes right after the comma.",
+    "source": "f06eb99e"
+  },
+  "b1-45-sentence-structure/exercises/1/translation": {
+    "text": "Because he works well, he gets more money.",
+    "source": "32b3a249"
+  },
+  "b1-45-sentence-structure/exercises/2/explanation": {
+    "text": "The relative clause comes right after [[der Mann]] between two commas, then [[ist]].",
+    "source": "1f6e405e"
+  },
+  "b1-45-sentence-structure/exercises/2/translation": {
+    "text": "The man standing there is my master craftsman.",
+    "source": "9419d1ab"
+  },
+  "b1-45-sentence-structure/exercises/3/explanation": {
+    "text": "The last verb belongs to [[das Buch]] in the clause with [[dass]]: [[steht]].",
+    "source": "fc4c2044"
+  },
+  "b1-45-sentence-structure/exercises/3/translation": {
+    "text": "I know that the book you’re looking for is on the shelf.",
+    "source": "64788c41"
+  },
+  "b1-45-sentence-structure/exercises/4/explanation": {
+    "text": "The verb comes right after the comma, in the Präteritum: [[lernte]].",
+    "source": "30e7dc22"
+  },
+  "b1-45-sentence-structure/exercises/4/prompt": {
+    "text": "Complete: [[Obwohl ich müde war, ___ ich weiter.]] (lernen, Präteritum)",
+    "source": "7caa25dc"
+  },
+  "b1-45-sentence-structure/quiz/0/prompt": {
+    "text": "Which order is best?",
+    "source": "2ab41e31"
+  },
+  "b1-45-sentence-structure/quiz/1/translation": {
+    "text": "When the apprenticeship is over, I’ll travel for half a year.",
+    "source": "bd3d7a2a"
+  },
+  "b1-45-sentence-structure/quiz/2/prompt": {
+    "text": "Where does the relative clause go?",
+    "source": "5a90eb30"
+  },
+  "b1-45-sentence-structure/quiz/3/translation": {
+    "text": "I hope the job I’ve found is good.",
+    "source": "12551d2e"
+  },
+  "b1-45-sentence-structure/quiz/4/translation": {
+    "text": "He cycles to work every day.",
+    "source": "e4dadf2f"
+  },
+  "b1-45-sentence-structure/sections/0/body": {
+    "text": "When there’s a lot of information in the middle of the sentence, we usually order it like this:\ntime ([[temporal: wann?]]) → reason ([[kausal: warum?]]) → manner ([[modal: wie?]]) → place ([[lokal: wo? wohin?]]).\nWe can move one of them to first position, and the rest keep their order: [[Morgen fahre ich wegen der Prüfung mit dem Zug nach Graz.]]",
+    "source": "2ac3c204"
+  },
+  "b1-45-sentence-structure/sections/0/phrases/0/translation": {
+    "text": "Tomorrow I’m going to Graz by train because of the exam.",
+    "source": "adf5fb1d"
+  },
+  "b1-45-sentence-structure/sections/0/title": {
+    "text": "TeKaMoLo: word order in the middle",
+    "source": "45cae1c7"
+  },
+  "b1-45-sentence-structure/sections/1/body": {
+    "text": "A subordinate clause at the beginning takes up the whole first position, so the verb comes right after the comma:",
+    "source": "c2020eeb"
+  },
+  "b1-45-sentence-structure/sections/1/phrases/0/translation": {
+    "text": "Because I was ill, I couldn’t come.",
+    "source": "725f8eab"
+  },
+  "b1-45-sentence-structure/sections/1/title": {
+    "text": "The subordinate clause first",
+    "source": "752bc8ed"
+  },
+  "b1-45-sentence-structure/sections/2/body": {
+    "text": "A relative clause inside another clause: we put it right after its noun between two commas, then finish the first clause.\nTip: first read what’s outside the commas, then what’s between them.",
+    "source": "45ac522c"
+  },
+  "b1-45-sentence-structure/sections/2/phrases/0/translation": {
+    "text": "I hope I’ll finish the apprenticeship I’ve started.",
+    "source": "71971d9f"
+  },
+  "b1-45-sentence-structure/sections/2/title": {
+    "text": "Clauses inside clauses",
+    "source": "4c54a576"
+  },
+  "b1-45-sentence-structure/support/0/explanation": {
+    "text": "TeKaMoLo: time first and place last.",
+    "source": "413e6e75"
+  },
+  "b1-45-sentence-structure/support/0/prompt": {
+    "text": "What usually comes first in the middle of the sentence?",
+    "source": "30e1fa37"
+  },
+  "b1-45-sentence-structure/support/1/explanation": {
+    "text": "Time, then reason, then place.",
+    "source": "eaf62e67"
+  },
+  "b1-45-sentence-structure/support/1/prompt": {
+    "text": "Which sentence has the best word order?",
+    "source": "1c702fee"
+  },
+  "b1-45-sentence-structure/support/10/explanation": {
+    "text": "The subject is [[der Kurs]], and its verb comes after the second comma: [[dauert]].",
+    "source": "83179f9f"
+  },
+  "b1-45-sentence-structure/support/10/translation": {
+    "text": "The course I’m taking lasts until June.",
+    "source": "ece49650"
+  },
+  "b1-45-sentence-structure/support/11/explanation": {
+    "text": "We take out what’s between the commas, and the main clause is left.",
+    "source": "3a216535"
+  },
+  "b1-45-sentence-structure/support/11/prompt": {
+    "text": "What is the main clause?",
+    "source": "a1622e58"
+  },
+  "b1-45-sentence-structure/support/12/explanation": {
+    "text": "The relative clause between two commas, then the main verb [[gefällt]].",
+    "source": "2b49d13c"
+  },
+  "b1-45-sentence-structure/support/12/translation": {
+    "text": "I really like the dress you’re wearing.",
+    "source": "00b72dd9"
+  },
+  "b1-45-sentence-structure/support/13/explanation": {
+    "text": "The man is the subject of the relative clause: [[der]].",
+    "source": "2a0a18ec"
+  },
+  "b1-45-sentence-structure/support/13/prompt": {
+    "text": "Complete: [[Ich glaube, dass der Mann, ___ uns geholfen hat, Arzt ist.]]",
+    "source": "ece34c50"
+  },
+  "b1-45-sentence-structure/support/14/explanation": {
+    "text": "[[ist]] at the end of the clause with [[dass]], after the relative clause.",
+    "source": "ec75cd5b"
+  },
+  "b1-45-sentence-structure/support/14/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-45-sentence-structure/support/2/explanation": {
+    "text": "Time [[heute]], then manner [[in Ruhe]], then place [[zu Hause]].",
+    "source": "a6b79152"
+  },
+  "b1-45-sentence-structure/support/2/translation": {
+    "text": "We’re working in peace at home today.",
+    "source": "d33ad2ef"
+  },
+  "b1-45-sentence-structure/support/3/explanation": {
+    "text": "Time (temporal) answers the question [[wann?]] and comes first in the middle of the sentence.",
+    "source": "0a72aab1"
+  },
+  "b1-45-sentence-structure/support/3/prompt": {
+    "text": "Which question word asks about [[am Montag]]? [[___ fährst du nach Bern? – Am Montag.]]",
+    "source": "82208da0"
+  },
+  "b1-45-sentence-structure/support/4/explanation": {
+    "text": "Manner ([[modal]]): how?",
+    "source": "598e193a"
+  },
+  "b1-45-sentence-structure/support/4/prompt": {
+    "text": "Which question does [[mit großer Mühe]] answer?",
+    "source": "c2cfb8d2"
+  },
+  "b1-45-sentence-structure/support/5/explanation": {
+    "text": "The verb comes right after the comma, in the past.",
+    "source": "b20c4b88"
+  },
+  "b1-45-sentence-structure/support/5/translation": {
+    "text": "When I was sixteen, I started an apprenticeship.",
+    "source": "35b913c0"
+  },
+  "b1-45-sentence-structure/support/6/explanation": {
+    "text": "The verb is at the end of the subordinate clause, then the command straight away.",
+    "source": "6743749f"
+  },
+  "b1-45-sentence-structure/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-45-sentence-structure/support/7/explanation": {
+    "text": "[[liebt]] before the comma, and [[wird]] after it.",
+    "source": "8dba05c9"
+  },
+  "b1-45-sentence-structure/support/7/translation": {
+    "text": "Because she loves animals, she’s going to be a vet.",
+    "source": "5359142d"
+  },
+  "b1-45-sentence-structure/support/8/explanation": {
+    "text": "After the subordinate clause the verb comes straight away: [[trinkt er]].",
+    "source": "e49c25c4"
+  },
+  "b1-45-sentence-structure/support/8/prompt": {
+    "text": "Complete: [[Bevor er zur Arbeit geht, ___ er Kaffee.]] (trinken)",
+    "source": "839fe1e0"
+  },
+  "b1-45-sentence-structure/support/9/explanation": {
+    "text": "The whole clause with [[dass]] is the subject, and the verb comes right after it, in the singular.",
+    "source": "bf9e1d18"
+  },
+  "b1-45-sentence-structure/support/9/translation": {
+    "text": "I’m very glad that you passed the exam.",
+    "source": "e4ac1f5c"
+  },
   "b1-45-sentence-structure/title": {
     "text": "Vocational training: word order in long sentences",
     "source": "4d893c2f"
+  },
+  "word/das Handwerk/exampleTranslation": {
+    "text": "The skilled trades need young people.",
+    "source": "bce2d612"
+  },
+  "word/das Handwerk/meaning": {
+    "text": "the skilled trades",
+    "source": "d3bd934c"
+  },
+  "word/der Ausbilder/exampleTranslation": {
+    "text": "The trainer shows us all the machines.",
+    "source": "21d7a507"
+  },
+  "word/der Ausbilder/meaning": {
+    "text": "the trainer (male)",
+    "source": "87e88123"
+  },
+  "word/der Ausbildungsplatz/exampleTranslation": {
+    "text": "He has found a training place at a bank.",
+    "source": "240d9b8d"
+  },
+  "word/der Ausbildungsplatz/meaning": {
+    "text": "the training place, the apprenticeship",
+    "source": "81687c3a"
+  },
+  "word/der Fachkräftemangel/exampleTranslation": {
+    "text": "You wait a long time for an electrician because of the shortage of skilled workers.",
+    "source": "788423d9"
+  },
+  "word/der Fachkräftemangel/meaning": {
+    "text": "the shortage of skilled workers",
+    "source": "bc26ce8f"
+  },
+  "word/der Fachmann/exampleTranslation": {
+    "text": "We need a specialist for the heating.",
+    "source": "119069a6"
+  },
+  "word/der Fachmann/meaning": {
+    "text": "the expert, the specialist",
+    "source": "4f821897"
+  },
+  "word/der Geselle/exampleTranslation": {
+    "text": "After three years he became a qualified craftsman.",
+    "source": "bc81d546"
+  },
+  "word/der Geselle/meaning": {
+    "text": "the journeyman (qualified craftsman)",
+    "source": "0bb20dc5"
+  },
+  "word/der Handwerksbetrieb/exampleTranslation": {
+    "text": "The craft business belongs to my aunt.",
+    "source": "48b19d17"
+  },
+  "word/der Handwerksbetrieb/meaning": {
+    "text": "the craft business",
+    "source": "b7c0d256"
+  },
+  "word/der Lehrling/exampleTranslation": {
+    "text": "The apprentice sweeps the workshop in the evening.",
+    "source": "543bafb8"
+  },
+  "word/der Lehrling/meaning": {
+    "text": "the apprentice",
+    "source": "4062c4bb"
+  },
+  "word/die Ausbilderin/exampleTranslation": {
+    "text": "My trainer explains everything very patiently.",
+    "source": "5583643b"
+  },
+  "word/die Ausbilderin/meaning": {
+    "text": "the trainer (female)",
+    "source": "c70fee71"
+  },
+  "word/die Ausbildungsvergütung/exampleTranslation": {
+    "text": "Trainee pay goes up every year.",
+    "source": "ac4811d6"
+  },
+  "word/die Ausbildungsvergütung/meaning": {
+    "text": "the trainee pay",
+    "source": "fa0c245d"
+  },
+  "word/die Berufsschule/exampleTranslation": {
+    "text": "He goes to vocational school two days a week.",
+    "source": "2a6b1954"
+  },
+  "word/die Berufsschule/meaning": {
+    "text": "the vocational school",
+    "source": "b6eb6920"
+  },
+  "word/die Fachkraft/exampleTranslation": {
+    "text": "The hospital is short of many skilled staff.",
+    "source": "9b0a63f2"
+  },
+  "word/die Fachkraft/meaning": {
+    "text": "the skilled worker",
+    "source": "19ccd42c"
+  },
+  "word/die Kompetenz/exampleTranslation": {
+    "text": "She has the necessary skills for this task.",
+    "source": "86d521ed"
+  },
+  "word/die Kompetenz/meaning": {
+    "text": "the competence, the skill",
+    "source": "bf8d8976"
+  },
+  "word/die Lehre/exampleTranslation": {
+    "text": "She’s doing an apprenticeship as a carpenter.",
+    "source": "0fd27acc"
+  },
+  "word/die Lehre/meaning": {
+    "text": "the apprenticeship (period of training)",
+    "source": "38197c18"
+  },
+  "word/die Meisterprüfung/exampleTranslation": {
+    "text": "With the master craftsman’s certificate you can set up your own business.",
+    "source": "3754e44f"
+  },
+  "word/die Meisterprüfung/meaning": {
+    "text": "the master craftsman’s exam",
+    "source": "52e0439a"
+  },
+  "word/die Umschulung/exampleTranslation": {
+    "text": "After retraining he works as a programmer.",
+    "source": "71623bec"
+  },
+  "word/die Umschulung/meaning": {
+    "text": "the retraining",
+    "source": "68064af2"
+  },
+  "word/qualifiziert/exampleTranslation": {
+    "text": "We’re looking for qualified staff.",
+    "source": "b49211a7"
+  },
+  "word/qualifiziert/meaning": {
+    "text": "qualified, skilled",
+    "source": "1b6f56df"
+  },
+  "word/sich weiterbilden/exampleTranslation": {
+    "text": "She’d like to do further training in her job.",
+    "source": "d8d4c641"
+  },
+  "word/sich weiterbilden/meaning": {
+    "text": "to do further training",
+    "source": "a324e985"
   }
 }

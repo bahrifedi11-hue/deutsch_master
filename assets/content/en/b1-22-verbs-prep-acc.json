@@ -1,6 +1,390 @@
 {
+  "b1-22-verbs-prep-acc/examples/0/translation": {
+    "text": "I think of my family every day.",
+    "source": "2b16d4d1"
+  },
+  "b1-22-verbs-prep-acc/examples/1/translation": {
+    "text": "She has fallen in love with her neighbour.",
+    "source": "3786b437"
+  },
+  "b1-22-verbs-prep-acc/examples/2/translation": {
+    "text": "I can always rely on my best friend.",
+    "source": "69c79baf"
+  },
+  "b1-22-verbs-prep-acc/examples/3/translation": {
+    "text": "We’re really looking forward to the wedding.",
+    "source": "9a9dc01c"
+  },
+  "b1-22-verbs-prep-acc/examples/4/translation": {
+    "text": "He’s annoyed about the long argument.",
+    "source": "9fc7fca5"
+  },
+  "b1-22-verbs-prep-acc/exercises/0/explanation": {
+    "text": "It hasn’t happened yet, so we say [[sich freuen auf]].",
+    "source": "edc770e2"
+  },
+  "b1-22-verbs-prep-acc/exercises/0/translation": {
+    "text": "I’m looking forward to next weekend.",
+    "source": "246173c5"
+  },
+  "b1-22-verbs-prep-acc/exercises/1/translation": {
+    "text": "Do you still often think of your ex-boyfriend?",
+    "source": "2ce2c028"
+  },
+  "b1-22-verbs-prep-acc/exercises/2/explanation": {
+    "text": "The verb with its fixed preposition: [[sich kümmern um]].",
+    "source": "85370162"
+  },
+  "b1-22-verbs-prep-acc/exercises/2/prompt": {
+    "text": "Which preposition fits? [[Er kümmert sich ___ seine kranke Frau.]]",
+    "source": "593d1212"
+  },
+  "b1-22-verbs-prep-acc/exercises/3/explanation": {
+    "text": "[[auf ihren Mann]] is one group at the end of the sentence.",
+    "source": "e37eca09"
+  },
+  "b1-22-verbs-prep-acc/exercises/3/translation": {
+    "text": "She has been waiting for her husband for an hour.",
+    "source": "af28b0e4"
+  },
+  "b1-22-verbs-prep-acc/exercises/4/prompt": {
+    "text": "Complete: [[Ich habe mich ___ ihn verliebt.]]",
+    "source": "760ed8b1"
+  },
+  "b1-22-verbs-prep-acc/quiz/0/translation": {
+    "text": "Can I rely on you?",
+    "source": "ea38027c"
+  },
+  "b1-22-verbs-prep-acc/quiz/1/translation": {
+    "text": "Lena is annoyed with her brother.",
+    "source": "34caa940"
+  },
+  "b1-22-verbs-prep-acc/quiz/2/prompt": {
+    "text": "Complete: [[Danke für die Blumen! Ich freue mich sehr ___.]]",
+    "source": "76d12904"
+  },
+  "b1-22-verbs-prep-acc/quiz/3/translation": {
+    "text": "Who’s looking after the baby today?",
+    "source": "bb84a64a"
+  },
+  "b1-22-verbs-prep-acc/quiz/4/translation": {
+    "text": "He’s always thinking of the next day.",
+    "source": "cf8697b8"
+  },
+  "b1-22-verbs-prep-acc/sections/0/body": {
+    "text": "Many verbs go with a fixed preposition that you can’t guess from English. We learn it with the verb as if they were one word:",
+    "source": "3932d8e4"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/0/translation": {
+    "text": "to think of",
+    "source": "df0d483a"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/1/translation": {
+    "text": "to look forward to (something still to come)",
+    "source": "754e86c7"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/2/translation": {
+    "text": "to be happy about (something that has happened)",
+    "source": "248ff0db"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/3/translation": {
+    "text": "to fall in love with",
+    "source": "5ce16658"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/4/translation": {
+    "text": "to rely on",
+    "source": "a57f714c"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/5/translation": {
+    "text": "to take care of",
+    "source": "3f9f688c"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/6/translation": {
+    "text": "to be annoyed about",
+    "source": "2e2c8c4d"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/7/translation": {
+    "text": "to wait for",
+    "source": "f33e7494"
+  },
+  "b1-22-verbs-prep-acc/sections/0/title": {
+    "text": "The preposition is part of the verb",
+    "source": "69c5faf3"
+  },
+  "b1-22-verbs-prep-acc/sections/1/body": {
+    "text": "With these verbs the noun after the preposition is in the Akkusativ:\n[[Ich denke oft an meinen Freund.]]\n[[Er hat sich in die neue Kollegin verliebt.]]",
+    "source": "fa02633b"
+  },
+  "b1-22-verbs-prep-acc/sections/1/title": {
+    "text": "The case: Akkusativ",
+    "source": "14689db2"
+  },
+  "b1-22-verbs-prep-acc/sections/2/body": {
+    "text": "[[sich freuen auf]] is for something that hasn’t happened yet: [[Ich freue mich auf den Urlaub.]]\n[[sich freuen über]] is for something that is here or has happened: [[Ich freue mich über das Geschenk.]]",
+    "source": "3c5169fc"
+  },
+  "b1-22-verbs-prep-acc/sections/2/title": {
+    "text": "auf or über?",
+    "source": "856a2f0f"
+  },
+  "b1-22-verbs-prep-acc/sections/3/body": {
+    "text": "The preposition and its noun form one group, usually near the end of the sentence: [[Wir kümmern uns heute um die Kinder.]]",
+    "source": "c0202a7a"
+  },
+  "b1-22-verbs-prep-acc/sections/3/title": {
+    "text": "The order",
+    "source": "b810cd69"
+  },
+  "b1-22-verbs-prep-acc/support/0/translation": {
+    "text": "We’re waiting for your answer.",
+    "source": "567e153a"
+  },
+  "b1-22-verbs-prep-acc/support/1/explanation": {
+    "text": "[[denken an]]: to think of.",
+    "source": "06de3516"
+  },
+  "b1-22-verbs-prep-acc/support/1/prompt": {
+    "text": "Which preposition goes with [[denken]]?",
+    "source": "11179f45"
+  },
+  "b1-22-verbs-prep-acc/support/10/answer": {
+    "text": "for something in the future",
+    "source": "c0fa340e"
+  },
+  "b1-22-verbs-prep-acc/support/10/distractors/0": {
+    "text": "for something that happened yesterday",
+    "source": "8f4c9843"
+  },
+  "b1-22-verbs-prep-acc/support/10/distractors/1": {
+    "text": "for something I’m holding in my hand now",
+    "source": "63d7ce68"
+  },
+  "b1-22-verbs-prep-acc/support/10/explanation": {
+    "text": "[[Ich freue mich auf den Sommer.]]: the summer isn’t here yet.",
+    "source": "8a72d707"
+  },
+  "b1-22-verbs-prep-acc/support/10/prompt": {
+    "text": "When do we say [[sich freuen auf]]?",
+    "source": "376e07cc"
+  },
+  "b1-22-verbs-prep-acc/support/11/explanation": {
+    "text": "[[nächste Woche]]: it hasn’t happened yet, so [[auf]].",
+    "source": "d7a4aab4"
+  },
+  "b1-22-verbs-prep-acc/support/11/translation": {
+    "text": "The children are looking forward to their birthday next week.",
+    "source": "1ffd1ad5"
+  },
+  "b1-22-verbs-prep-acc/support/12/explanation": {
+    "text": "The visit has happened: [[über]].",
+    "source": "a314601a"
+  },
+  "b1-22-verbs-prep-acc/support/12/translation": {
+    "text": "She was pleased about yesterday’s visit.",
+    "source": "b87e7fd7"
+  },
+  "b1-22-verbs-prep-acc/support/13/explanation": {
+    "text": "The trip is tomorrow, so [[auf]] + Akkusativ.",
+    "source": "6645ca5f"
+  },
+  "b1-22-verbs-prep-acc/support/13/prompt": {
+    "text": "Complete: [[Morgen fahren wir ans Meer. Wir freuen uns ___.]]",
+    "source": "0883121e"
+  },
+  "b1-22-verbs-prep-acc/support/14/explanation": {
+    "text": "The mark is already here: [[sich freuen über]].",
+    "source": "e698a861"
+  },
+  "b1-22-verbs-prep-acc/support/14/prompt": {
+    "text": "Complete: [[Ich habe die Prüfung bestanden und freue mich ___ die gute Note.]]",
+    "source": "ad5d7fd1"
+  },
+  "b1-22-verbs-prep-acc/support/2/explanation": {
+    "text": "[[sich ärgern über]]: to be annoyed about.",
+    "source": "bf77de17"
+  },
+  "b1-22-verbs-prep-acc/support/2/prompt": {
+    "text": "Complete: [[Ich ärgere mich ___ das Wetter.]]",
+    "source": "44c2ce9a"
+  },
+  "b1-22-verbs-prep-acc/support/3/translation": {
+    "text": "Paul has fallen in love with a doctor.",
+    "source": "71421aae"
+  },
+  "b1-22-verbs-prep-acc/support/4/explanation": {
+    "text": "[[auf mich]] comes before the infinitive [[verlassen]], which is at the end.",
+    "source": "79c0c512"
+  },
+  "b1-22-verbs-prep-acc/support/4/translation": {
+    "text": "You can always rely on me.",
+    "source": "74f49363"
+  },
+  "b1-22-verbs-prep-acc/support/5/translation": {
+    "text": "I’m waiting for the bus.",
+    "source": "bfcc899a"
+  },
+  "b1-22-verbs-prep-acc/support/6/translation": {
+    "text": "She takes care of her father.",
+    "source": "6e415719"
+  },
+  "b1-22-verbs-prep-acc/support/7/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-22-verbs-prep-acc/support/8/prompt": {
+    "text": "Complete: [[Ich verlasse mich auf ___.]] (du)",
+    "source": "2ed454cc"
+  },
+  "b1-22-verbs-prep-acc/support/9/translation": {
+    "text": "We’re happy about the lovely letter.",
+    "source": "302488df"
+  },
   "b1-22-verbs-prep-acc/title": {
     "text": "Love and relationships: verbs with prepositions (accusative)",
     "source": "9dab7784"
+  },
+  "word/der Heiratsantrag/exampleTranslation": {
+    "text": "He proposed to her on the beach.",
+    "source": "75d46e5d"
+  },
+  "word/der Heiratsantrag/meaning": {
+    "text": "the marriage proposal",
+    "source": "32f734ad"
+  },
+  "word/der Lebenspartner/exampleTranslation": {
+    "text": "Her partner comes from Spain.",
+    "source": "ca1e36a2"
+  },
+  "word/der Lebenspartner/meaning": {
+    "text": "the life partner (male)",
+    "source": "0818bc69"
+  },
+  "word/der Liebeskummer/exampleTranslation": {
+    "text": "A good talk helps with heartache.",
+    "source": "00209581"
+  },
+  "word/der Liebeskummer/meaning": {
+    "text": "the heartache",
+    "source": "a2ea516d"
+  },
+  "word/die Ehe/exampleTranslation": {
+    "text": "My grandparents have a happy marriage.",
+    "source": "4275a735"
+  },
+  "word/die Ehe/meaning": {
+    "text": "the marriage",
+    "source": "1d7e0fb7"
+  },
+  "word/die Eifersucht/exampleTranslation": {
+    "text": "His jealousy ruins everything.",
+    "source": "9bf55e58"
+  },
+  "word/die Eifersucht/meaning": {
+    "text": "the jealousy",
+    "source": "fdab9020"
+  },
+  "word/die Fernbeziehung/exampleTranslation": {
+    "text": "They’ve been in a long-distance relationship for two years.",
+    "source": "634316c0"
+  },
+  "word/die Fernbeziehung/meaning": {
+    "text": "the long-distance relationship",
+    "source": "aa36fb0c"
+  },
+  "word/die Lebenspartnerin/exampleTranslation": {
+    "text": "He lives in Kiel with his partner.",
+    "source": "c9701e84"
+  },
+  "word/die Lebenspartnerin/meaning": {
+    "text": "the life partner (female)",
+    "source": "c779c264"
+  },
+  "word/die Partnerschaft/exampleTranslation": {
+    "text": "In a good relationship people talk openly.",
+    "source": "a86602cc"
+  },
+  "word/die Partnerschaft/meaning": {
+    "text": "the partnership, the relationship",
+    "source": "a3c1b193"
+  },
+  "word/die Romanze/exampleTranslation": {
+    "text": "The holiday romance turned into a lasting love.",
+    "source": "5d16165b"
+  },
+  "word/die Romanze/meaning": {
+    "text": "the romance",
+    "source": "4bb8f50c"
+  },
+  "word/die Scheidung/exampleTranslation": {
+    "text": "They stayed friends after the divorce.",
+    "source": "908eafb4"
+  },
+  "word/die Scheidung/meaning": {
+    "text": "the divorce",
+    "source": "0a39b9f3"
+  },
+  "word/die Trennung/exampleTranslation": {
+    "text": "The break-up was hard for both of them.",
+    "source": "e3fb450e"
+  },
+  "word/die Trennung/meaning": {
+    "text": "the separation, the break-up",
+    "source": "d85f3f9e"
+  },
+  "word/die Treue/exampleTranslation": {
+    "text": "Faithfulness is very important to me.",
+    "source": "836b31c2"
+  },
+  "word/die Treue/meaning": {
+    "text": "the faithfulness",
+    "source": "146b7cf8"
+  },
+  "word/die Zuneigung/exampleTranslation": {
+    "text": "Children need a lot of affection.",
+    "source": "b39cfd50"
+  },
+  "word/die Zuneigung/meaning": {
+    "text": "the affection",
+    "source": "dddf7972"
+  },
+  "word/flirten/exampleTranslation": {
+    "text": "He flirted with a colleague at the party.",
+    "source": "e93072a3"
+  },
+  "word/flirten/meaning": {
+    "text": "to flirt",
+    "source": "c15e242e"
+  },
+  "word/sich sehnen/exampleTranslation": {
+    "text": "He longs for his girlfriend.",
+    "source": "0817eab0"
+  },
+  "word/sich sehnen/meaning": {
+    "text": "to long (for)",
+    "source": "93abdaa9"
+  },
+  "word/sich versöhnen/exampleTranslation": {
+    "text": "They made up quickly after the argument.",
+    "source": "bc4c3146"
+  },
+  "word/sich versöhnen/meaning": {
+    "text": "to make up (after a quarrel)",
+    "source": "16fb7dd8"
+  },
+  "word/treu/exampleTranslation": {
+    "text": "He always stayed faithful to her.",
+    "source": "e1d2c711"
+  },
+  "word/treu/meaning": {
+    "text": "faithful",
+    "source": "2102b26b"
+  },
+  "word/vergeben/exampleTranslation": {
+    "text": "She forgave him for the mistake.",
+    "source": "09f2155a"
+  },
+  "word/vergeben/meaning": {
+    "text": "to forgive",
+    "source": "e988d507"
   }
 }

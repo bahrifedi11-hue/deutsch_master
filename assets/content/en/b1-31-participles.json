@@ -1,6 +1,414 @@
 {
+  "b1-31-participles/examples/0/translation": {
+    "text": "Put the chopped tomatoes in the bowl!",
+    "source": "6b691615"
+  },
+  "b1-31-participles/examples/1/translation": {
+    "text": "The pasta goes into the boiling water.",
+    "source": "7f9b7269"
+  },
+  "b1-31-participles/examples/2/translation": {
+    "text": "Freshly baked bread goes well with it.",
+    "source": "73c95d74"
+  },
+  "b1-31-participles/examples/3/translation": {
+    "text": "There were full glasses on the table.",
+    "source": "6cd05fc0"
+  },
+  "b1-31-participles/examples/4/translation": {
+    "text": "The sleeping baby didn’t hear us.",
+    "source": "b619a1ec"
+  },
+  "b1-31-participles/exercises/0/explanation": {
+    "text": "The eggs have been boiled and are done: Partizip II with the plural ending [[-e]].",
+    "source": "e55d174b"
+  },
+  "b1-31-participles/exercises/0/translation": {
+    "text": "There are boiled eggs for breakfast.",
+    "source": "c2ea708b"
+  },
+  "b1-31-participles/exercises/1/explanation": {
+    "text": "The water is boiling now: Partizip I, and after [[dem]] the ending is [[-en]].",
+    "source": "4fd89b04"
+  },
+  "b1-31-participles/exercises/1/translation": {
+    "text": "Careful with the boiling water!",
+    "source": "27d0ebe7"
+  },
+  "b1-31-participles/exercises/2/explanation": {
+    "text": "Partizip II with the adjective ending after [[der]]: [[-e]].",
+    "source": "96b7d8fc"
+  },
+  "b1-31-participles/exercises/2/prompt": {
+    "text": "Complete: [[Der ___ Kuchen riecht gut.]] (the baking is finished)",
+    "source": "f9530316"
+  },
+  "b1-31-participles/exercises/3/explanation": {
+    "text": "[[gebratenen]] is an adjective before the noun, and the verb [[schmecken]] is in second position.",
+    "source": "32a9e71b"
+  },
+  "b1-31-participles/exercises/3/translation": {
+    "text": "Everyone likes the fried potatoes.",
+    "source": "4efecdfc"
+  },
+  "b1-31-participles/exercises/4/explanation": {
+    "text": "Infinitive + [[-d]] + adjective ending: [[weinende]].",
+    "source": "c3038e26"
+  },
+  "b1-31-participles/exercises/4/prompt": {
+    "text": "Form the Partizip I of [[weinen]]: [[das ___ Kind]]",
+    "source": "1dc64d39"
+  },
+  "b1-31-participles/quiz/0/translation": {
+    "text": "The sleeping child doesn’t hear the music.",
+    "source": "3c5c6772"
+  },
+  "b1-31-participles/quiz/1/translation": {
+    "text": "We’re having grilled fish today.",
+    "source": "e36091a5"
+  },
+  "b1-31-participles/quiz/2/prompt": {
+    "text": "Complete: [[eine Suppe mit frisch ___ Zwiebeln]]",
+    "source": "11240d55"
+  },
+  "b1-31-participles/quiz/3/prompt": {
+    "text": "What is the Partizip I of [[lachen]]?",
+    "source": "7be7668b"
+  },
+  "b1-31-participles/quiz/4/translation": {
+    "text": "She puts the washed plates in the cupboard.",
+    "source": "3a3f2e52"
+  },
+  "b1-31-participles/sections/0/body": {
+    "text": "Before a noun, the Partizip II describes something completed:",
+    "source": "179c2252"
+  },
+  "b1-31-participles/sections/0/phrases/0/translation": {
+    "text": "the boiled egg",
+    "source": "3792d262"
+  },
+  "b1-31-participles/sections/0/phrases/1/translation": {
+    "text": "the chopped onions",
+    "source": "c0423bec"
+  },
+  "b1-31-participles/sections/0/title": {
+    "text": "Partizip II: what is finished",
+    "source": "96865171"
+  },
+  "b1-31-participles/sections/1/body": {
+    "text": "We take the infinitive and add [[-d]]. This form describes something happening at the same time:",
+    "source": "e5f5ec41"
+  },
+  "b1-31-participles/sections/1/phrases/0/translation": {
+    "text": "boiling water",
+    "source": "efdd31e4"
+  },
+  "b1-31-participles/sections/1/phrases/1/translation": {
+    "text": "the crying child",
+    "source": "8dbed5ef"
+  },
+  "b1-31-participles/sections/1/title": {
+    "text": "Partizip I: what is happening now",
+    "source": "b785ae25"
+  },
+  "b1-31-participles/sections/2/body": {
+    "text": "Both are ordinary adjectives and take the same endings (lesson 9):\n[[der gebackene Kuchen]] · [[ein gebackener Kuchen]] · [[mit geriebenem Käse]]",
+    "source": "05975ffd"
+  },
+  "b1-31-participles/sections/2/title": {
+    "text": "Adjective endings",
+    "source": "ccb449df"
+  },
+  "b1-31-participles/sections/3/body": {
+    "text": "The difference is time: is it happening now, or is it over?",
+    "source": "815d534f"
+  },
+  "b1-31-participles/sections/3/phrases/0/translation": {
+    "text": "the water that is boiling now",
+    "source": "7655cf58"
+  },
+  "b1-31-participles/sections/3/phrases/1/translation": {
+    "text": "the water that has already been boiled",
+    "source": "f7168205"
+  },
+  "b1-31-participles/sections/3/title": {
+    "text": "Compare",
+    "source": "be5d259f"
+  },
+  "b1-31-participles/support/0/explanation": {
+    "text": "The birds are singing now: Partizip I.",
+    "source": "7dde7d63"
+  },
+  "b1-31-participles/support/0/translation": {
+    "text": "You can hear the birds singing in the garden.",
+    "source": "f1511ef3"
+  },
+  "b1-31-participles/support/1/explanation": {
+    "text": "The car was stolen: Partizip II.",
+    "source": "bc085d52"
+  },
+  "b1-31-participles/support/1/translation": {
+    "text": "The police found the stolen car.",
+    "source": "2a4353ab"
+  },
+  "b1-31-participles/support/10/explanation": {
+    "text": "After [[ein]] with a masculine noun in the Nominativ: [[-er]].",
+    "source": "5c224ceb"
+  },
+  "b1-31-participles/support/10/translation": {
+    "text": "A laid table is waiting for the guests.",
+    "source": "44c1586e"
+  },
+  "b1-31-participles/support/11/explanation": {
+    "text": "[[das Fleisch]] without an article: the ending of [[das]], that is [[-es]].",
+    "source": "04e82b26"
+  },
+  "b1-31-participles/support/11/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-31-participles/support/12/explanation": {
+    "text": "[[ein]] with a neuter noun: [[-es]].",
+    "source": "7b5fcb07"
+  },
+  "b1-31-participles/support/12/prompt": {
+    "text": "Complete: [[Nehmen Sie ein ___ Ei!]] (gekocht)",
+    "source": "08558e93"
+  },
+  "b1-31-participles/support/13/explanation": {
+    "text": "[[die Milch]] in the Dativ without an article: the ending of [[der]], that is [[-er]].",
+    "source": "a85adfba"
+  },
+  "b1-31-participles/support/13/translation": {
+    "text": "He drinks tea with warmed milk.",
+    "source": "993cd33e"
+  },
+  "b1-31-participles/support/14/explanation": {
+    "text": "After [[mit]], a plural in the Dativ without an article: [[gemischten Nüssen]].",
+    "source": "19df9b7c"
+  },
+  "b1-31-participles/support/14/translation": {
+    "text": "We’re buying a bag of mixed nuts.",
+    "source": "71d3b239"
+  },
+  "b1-31-participles/support/2/answer": {
+    "text": "The house is burning now",
+    "source": "c58f31bf"
+  },
+  "b1-31-participles/support/2/distractors/0": {
+    "text": "The house burned down and the fire is over",
+    "source": "764786d5"
+  },
+  "b1-31-participles/support/2/distractors/1": {
+    "text": "The house will burn tomorrow",
+    "source": "294cbcc7"
+  },
+  "b1-31-participles/support/2/explanation": {
+    "text": "Partizip I ([[-end]]): it is happening now.",
+    "source": "0432d38f"
+  },
+  "b1-31-participles/support/2/prompt": {
+    "text": "What is the difference?",
+    "source": "33bfdff1"
+  },
+  "b1-31-participles/support/3/explanation": {
+    "text": "The letter has been written: Partizip II. ([[schreibend]] describes the person writing.)",
+    "source": "a0782a69"
+  },
+  "b1-31-participles/support/3/prompt": {
+    "text": "How do we describe a letter that was written yesterday?",
+    "source": "fa72f08b"
+  },
+  "b1-31-participles/support/4/explanation": {
+    "text": "The ending surprises the viewer: Partizip I. ([[überrascht]] describes the person who is surprised.)",
+    "source": "b779bf88"
+  },
+  "b1-31-participles/support/4/translation": {
+    "text": "The film has a surprising ending.",
+    "source": "ddd126bd"
+  },
+  "b1-31-participles/support/5/explanation": {
+    "text": "[[kochen + d → kochend]], then the adjective ending.",
+    "source": "7d8d27df"
+  },
+  "b1-31-participles/support/5/prompt": {
+    "text": "How do we form the Partizip I?",
+    "source": "c4e37ec4"
+  },
+  "b1-31-participles/support/6/explanation": {
+    "text": "Infinitive + [[-d]]: [[spielend]].",
+    "source": "55cfdd58"
+  },
+  "b1-31-participles/support/6/prompt": {
+    "text": "Form the Partizip I of [[spielen]] (without an ending)",
+    "source": "eff92495"
+  },
+  "b1-31-participles/support/7/prompt": {
+    "text": "Which word is a Partizip II?",
+    "source": "d1dbdc44"
+  },
+  "b1-31-participles/support/8/explanation": {
+    "text": "[[gekocht]] + the plural ending after [[die]]: [[-en]].",
+    "source": "b6659e2e"
+  },
+  "b1-31-participles/support/8/prompt": {
+    "text": "Complete with the Partizip II of [[kochen]]: [[die ___ Kartoffeln]]",
+    "source": "8044e72b"
+  },
+  "b1-31-participles/support/9/explanation": {
+    "text": "Partizip II [[gekocht]] + the masculine Akkusativ ending [[-en]].",
+    "source": "fd21fb24"
+  },
+  "b1-31-participles/support/9/translation": {
+    "text": "The chef serves the cooked rice.",
+    "source": "0d2d5db0"
+  },
   "b1-31-participles/title": {
     "text": "Recipes and cooking: participles as adjectives",
     "source": "486bc617"
+  },
+  "word/abgießen/exampleTranslation": {
+    "text": "Drain the pasta after ten minutes.",
+    "source": "9ac92c18"
+  },
+  "word/abgießen/meaning": {
+    "text": "to drain",
+    "source": "edbf1d96"
+  },
+  "word/bestreuen/exampleTranslation": {
+    "text": "You can sprinkle the cake with sugar.",
+    "source": "b34d78c2"
+  },
+  "word/bestreuen/meaning": {
+    "text": "to sprinkle",
+    "source": "6c06c5c7"
+  },
+  "word/das Gewürz/exampleTranslation": {
+    "text": "Cinnamon is my favourite spice.",
+    "source": "d816df80"
+  },
+  "word/das Gewürz/meaning": {
+    "text": "the spice",
+    "source": "2916dd9f"
+  },
+  "word/das Nudelholz/exampleTranslation": {
+    "text": "You roll the dough out very thin with the rolling pin.",
+    "source": "b687140d"
+  },
+  "word/das Nudelholz/meaning": {
+    "text": "the rolling pin",
+    "source": "ade4d990"
+  },
+  "word/das Sieb/exampleTranslation": {
+    "text": "Pour the juice through a sieve!",
+    "source": "7a9cc9dd"
+  },
+  "word/das Sieb/meaning": {
+    "text": "the sieve",
+    "source": "8b42ec48"
+  },
+  "word/der Backofen/exampleTranslation": {
+    "text": "The cake has to go in the oven for an hour.",
+    "source": "e48ad6f0"
+  },
+  "word/der Backofen/meaning": {
+    "text": "the oven",
+    "source": "cfc5176b"
+  },
+  "word/der Schneebesen/exampleTranslation": {
+    "text": "She whips the cream with the whisk.",
+    "source": "6e5d0a8a"
+  },
+  "word/der Schneebesen/meaning": {
+    "text": "the whisk",
+    "source": "d6353325"
+  },
+  "word/die Prise/exampleTranslation": {
+    "text": "Finally a pinch of salt is added.",
+    "source": "929daebb"
+  },
+  "word/die Prise/meaning": {
+    "text": "the pinch",
+    "source": "fbee0cef"
+  },
+  "word/die Zubereitung/exampleTranslation": {
+    "text": "Preparation takes only half an hour.",
+    "source": "1a7a6d27"
+  },
+  "word/die Zubereitung/meaning": {
+    "text": "the preparation",
+    "source": "6e5ebc86"
+  },
+  "word/dünsten/exampleTranslation": {
+    "text": "Cook the vegetables gently in butter for five minutes.",
+    "source": "edfc3bba"
+  },
+  "word/dünsten/meaning": {
+    "text": "to steam gently (in a little fat)",
+    "source": "a7d0d706"
+  },
+  "word/hacken/exampleTranslation": {
+    "text": "She chops the herbs very finely.",
+    "source": "69eb087b"
+  },
+  "word/hacken/meaning": {
+    "text": "to chop finely",
+    "source": "ef420a61"
+  },
+  "word/knusprig/exampleTranslation": {
+    "text": "The bread is crusty on the outside and soft inside.",
+    "source": "0ec4748c"
+  },
+  "word/knusprig/meaning": {
+    "text": "crispy",
+    "source": "290f5ad9"
+  },
+  "word/köcheln/exampleTranslation": {
+    "text": "The sauce should simmer for twenty minutes.",
+    "source": "92361121"
+  },
+  "word/köcheln/meaning": {
+    "text": "to simmer",
+    "source": "c8804d38"
+  },
+  "word/schälen/exampleTranslation": {
+    "text": "Peel the potatoes first!",
+    "source": "fe1fea6c"
+  },
+  "word/schälen/meaning": {
+    "text": "to peel",
+    "source": "b1eb86b4"
+  },
+  "word/umrühren/exampleTranslation": {
+    "text": "Don’t forget to stir the sauce!",
+    "source": "779e0cb8"
+  },
+  "word/umrühren/meaning": {
+    "text": "to stir",
+    "source": "62e9c304"
+  },
+  "word/vorheizen/exampleTranslation": {
+    "text": "You have to preheat the oven to 180 degrees.",
+    "source": "16d784ca"
+  },
+  "word/vorheizen/meaning": {
+    "text": "to preheat",
+    "source": "18f7beb3"
+  },
+  "word/würzen/exampleTranslation": {
+    "text": "He seasons the soup with pepper.",
+    "source": "d8c4f957"
+  },
+  "word/würzen/meaning": {
+    "text": "to season",
+    "source": "0cec726f"
+  },
+  "word/zubereiten/exampleTranslation": {
+    "text": "My father prepares the meal on Sundays.",
+    "source": "7c298868"
+  },
+  "word/zubereiten/meaning": {
+    "text": "to prepare (food)",
+    "source": "a1e92409"
   }
 }

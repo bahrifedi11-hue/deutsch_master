@@ -1,6 +1,378 @@
 {
+  "b1-25-adjectives-prep/examples/0/translation": {
+    "text": "Our group is proud of the new project.",
+    "source": "fe67bc64"
+  },
+  "b1-25-adjectives-prep/examples/1/translation": {
+    "text": "Mrs Klein is responsible for the cash box.",
+    "source": "1eedd89e"
+  },
+  "b1-25-adjectives-prep/examples/2/translation": {
+    "text": "I’m interested in working with children.",
+    "source": "310cf69b"
+  },
+  "b1-25-adjectives-prep/examples/3/translation": {
+    "text": "Are you satisfied with the result?",
+    "source": "1bc37dc0"
+  },
+  "b1-25-adjectives-prep/examples/4/translation": {
+    "text": "Everyone was enthusiastic about the idea.",
+    "source": "8716e94b"
+  },
+  "b1-25-adjectives-prep/exercises/0/translation": {
+    "text": "I’m very proud of you.",
+    "source": "424c410c"
+  },
+  "b1-25-adjectives-prep/exercises/1/translation": {
+    "text": "The club depends on help from the town.",
+    "source": "1a68932f"
+  },
+  "b1-25-adjectives-prep/exercises/2/prompt": {
+    "text": "Which preposition fits? [[Wer ist ___ die Einladungen verantwortlich?]]",
+    "source": "dddcc3f6"
+  },
+  "b1-25-adjectives-prep/exercises/3/explanation": {
+    "text": "[[mit unserer neuen Wohnung]] comes before the adjective [[zufrieden]].",
+    "source": "4b35d02a"
+  },
+  "b1-25-adjectives-prep/exercises/3/translation": {
+    "text": "We’re very happy with our new flat.",
+    "source": "8389b8e5"
+  },
+  "b1-25-adjectives-prep/exercises/4/explanation": {
+    "text": "Before a clause with [[dass]] we say [[davon]].",
+    "source": "481b8c4a"
+  },
+  "b1-25-adjectives-prep/exercises/4/prompt": {
+    "text": "Complete: [[Ich bin ___ überzeugt, dass du es schaffst.]] (von)",
+    "source": "85ecb10a"
+  },
+  "b1-25-adjectives-prep/quiz/0/translation": {
+    "text": "Are you interested in an internship?",
+    "source": "85e9789b"
+  },
+  "b1-25-adjectives-prep/quiz/1/translation": {
+    "text": "She’s proud of her son.",
+    "source": "ffd5eb0c"
+  },
+  "b1-25-adjectives-prep/quiz/2/translation": {
+    "text": "He’s always ready to help.",
+    "source": "2aa825ad"
+  },
+  "b1-25-adjectives-prep/quiz/3/prompt": {
+    "text": "Complete: [[Sie ist ___, dass viele Leute kommen.]]",
+    "source": "8e453eeb"
+  },
+  "b1-25-adjectives-prep/quiz/4/translation": {
+    "text": "The children are thrilled with the clown.",
+    "source": "21defc1e"
+  },
+  "b1-25-adjectives-prep/sections/0/body": {
+    "text": "As with verbs, many adjectives have a fixed preposition:",
+    "source": "c7cc9701"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/0/translation": {
+    "text": "proud of",
+    "source": "d97b5550"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/1/translation": {
+    "text": "responsible for",
+    "source": "d134a15e"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/2/translation": {
+    "text": "satisfied with",
+    "source": "911951d9"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/3/translation": {
+    "text": "interested in",
+    "source": "fb752e6a"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/4/translation": {
+    "text": "dependent on",
+    "source": "b842e46b"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/5/translation": {
+    "text": "enthusiastic about",
+    "source": "927a1539"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/6/translation": {
+    "text": "convinced of",
+    "source": "9898d447"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/7/translation": {
+    "text": "ready for",
+    "source": "6979bf8c"
+  },
+  "b1-25-adjectives-prep/sections/0/title": {
+    "text": "The adjective and its preposition",
+    "source": "0ef09817"
+  },
+  "b1-25-adjectives-prep/sections/1/body": {
+    "text": "With [[sein]] the adjective is usually at the end, and the preposition with its noun comes before or after it:\n[[Sie ist für das Projekt verantwortlich.]]\n[[Sie ist verantwortlich für das Projekt.]]",
+    "source": "1fe91488"
+  },
+  "b1-25-adjectives-prep/sections/1/title": {
+    "text": "The order",
+    "source": "b810cd69"
+  },
+  "b1-25-adjectives-prep/sections/2/body": {
+    "text": "We use [[da(r)]] + preposition, as in lesson 24:",
+    "source": "15e9c119"
+  },
+  "b1-25-adjectives-prep/sections/2/phrases/0/translation": {
+    "text": "I’m proud that we collected so much money.",
+    "source": "7ba39e11"
+  },
+  "b1-25-adjectives-prep/sections/2/phrases/1/translation": {
+    "text": "We’re convinced that it will work.",
+    "source": "88229be7"
+  },
+  "b1-25-adjectives-prep/sections/2/title": {
+    "text": "With a whole clause",
+    "source": "a9dcfd91"
+  },
+  "b1-25-adjectives-prep/support/0/translation": {
+    "text": "Are you happy with your mark?",
+    "source": "a23e7a1b"
+  },
+  "b1-25-adjectives-prep/support/1/explanation": {
+    "text": "[[stolz auf]]: proud of.",
+    "source": "b8129958"
+  },
+  "b1-25-adjectives-prep/support/1/prompt": {
+    "text": "Which preposition goes with [[stolz]]?",
+    "source": "840b5ad2"
+  },
+  "b1-25-adjectives-prep/support/10/explanation": {
+    "text": "Before a clause with [[dass]]: [[darauf]].",
+    "source": "85e2f925"
+  },
+  "b1-25-adjectives-prep/support/10/translation": {
+    "text": "He’s proud that his daughter is at university.",
+    "source": "df923a47"
+  },
+  "b1-25-adjectives-prep/support/11/explanation": {
+    "text": "[[zufrieden mit]] before a clause: [[damit zufrieden]].",
+    "source": "522e2a5a"
+  },
+  "b1-25-adjectives-prep/support/11/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-25-adjectives-prep/support/12/explanation": {
+    "text": "[[verantwortlich für]] before a clause with [[dass]]: [[dafür]].",
+    "source": "76bb897b"
+  },
+  "b1-25-adjectives-prep/support/12/prompt": {
+    "text": "Complete: [[Wer ist ___ verantwortlich, dass die Tür zu ist?]] (für)",
+    "source": "a38d19a0"
+  },
+  "b1-25-adjectives-prep/support/13/explanation": {
+    "text": "Asking about a thing with [[auf]]: [[worauf]].",
+    "source": "38f1dcab"
+  },
+  "b1-25-adjectives-prep/support/13/prompt": {
+    "text": "Complete the question about a thing: [[___ bist du so stolz? – Auf mein Zeugnis.]]",
+    "source": "09f999e8"
+  },
+  "b1-25-adjectives-prep/support/14/explanation": {
+    "text": "The food is a thing: [[von dem Essen → davon]].",
+    "source": "a481a411"
+  },
+  "b1-25-adjectives-prep/support/14/translation": {
+    "text": "The food was good. Everyone was delighted with it.",
+    "source": "a045670f"
+  },
+  "b1-25-adjectives-prep/support/2/explanation": {
+    "text": "[[überzeugt von]]: convinced of.",
+    "source": "1393f259"
+  },
+  "b1-25-adjectives-prep/support/2/prompt": {
+    "text": "Complete: [[Wir sind ___ deiner Idee überzeugt.]]",
+    "source": "476ea0c3"
+  },
+  "b1-25-adjectives-prep/support/3/explanation": {
+    "text": "It’s [[abhängig von]], not [[auf]] as you might expect from English.",
+    "source": "0c904225"
+  },
+  "b1-25-adjectives-prep/support/3/translation": {
+    "text": "A baby is dependent on its parents.",
+    "source": "abfc0334"
+  },
+  "b1-25-adjectives-prep/support/4/explanation": {
+    "text": "[[für seine Klasse]], then the adjective at the end.",
+    "source": "cf9ba26a"
+  },
+  "b1-25-adjectives-prep/support/4/translation": {
+    "text": "The teacher is responsible for his class.",
+    "source": "df830bb3"
+  },
+  "b1-25-adjectives-prep/support/5/translation": {
+    "text": "He’s satisfied with his work.",
+    "source": "10967cdc"
+  },
+  "b1-25-adjectives-prep/support/6/translation": {
+    "text": "We’re in charge of the cake.",
+    "source": "21cb4717"
+  },
+  "b1-25-adjectives-prep/support/7/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-25-adjectives-prep/support/8/prompt": {
+    "text": "Complete: [[Meine Eltern sind stolz auf ___.]] (ich)",
+    "source": "9519eb2b"
+  },
+  "b1-25-adjectives-prep/support/9/translation": {
+    "text": "She’s enthusiastic about her new job.",
+    "source": "e13d5ec6"
+  },
   "b1-25-adjectives-prep/title": {
     "text": "Volunteering: adjectives with prepositions",
     "source": "0397a967"
+  },
+  "word/abhängig/exampleTranslation": {
+    "text": "Many charities depend on donations.",
+    "source": "8f89c65f"
+  },
+  "word/abhängig/meaning": {
+    "text": "dependent (on)",
+    "source": "58cce540"
+  },
+  "word/bedürftig/exampleTranslation": {
+    "text": "The clothes go to needy families.",
+    "source": "d23e03cd"
+  },
+  "word/bedürftig/meaning": {
+    "text": "needy",
+    "source": "637a5947"
+  },
+  "word/begeistert/exampleTranslation": {
+    "text": "The enthusiastic audience clapped for a long time.",
+    "source": "3dc5b510"
+  },
+  "word/begeistert/meaning": {
+    "text": "enthusiastic",
+    "source": "fa0c4adf"
+  },
+  "word/bereit/exampleTranslation": {
+    "text": "We’re ready to help you.",
+    "source": "fee16730"
+  },
+  "word/bereit/meaning": {
+    "text": "ready, willing",
+    "source": "fcb7a3a8"
+  },
+  "word/das Engagement/exampleTranslation": {
+    "text": "Thank you for your great commitment!",
+    "source": "64940ad5"
+  },
+  "word/das Engagement/meaning": {
+    "text": "the commitment (to a cause)",
+    "source": "9920ddc0"
+  },
+  "word/der Spender/exampleTranslation": {
+    "text": "The donors’ names are on the list.",
+    "source": "fb14e3cb"
+  },
+  "word/der Spender/meaning": {
+    "text": "the donor",
+    "source": "fb0aa027"
+  },
+  "word/die Begeisterung/exampleTranslation": {
+    "text": "The children painted with great enthusiasm.",
+    "source": "f918acf0"
+  },
+  "word/die Begeisterung/meaning": {
+    "text": "the enthusiasm",
+    "source": "9d3325c4"
+  },
+  "word/die Hilfsorganisation/exampleTranslation": {
+    "text": "She works for an aid organisation in Bern.",
+    "source": "697a9192"
+  },
+  "word/die Hilfsorganisation/meaning": {
+    "text": "the aid organisation",
+    "source": "5fb755bb"
+  },
+  "word/die Spendenaktion/exampleTranslation": {
+    "text": "The campaign raised 5,000 euros.",
+    "source": "e201df2f"
+  },
+  "word/die Spendenaktion/meaning": {
+    "text": "the fundraising campaign",
+    "source": "35df7c31"
+  },
+  "word/die Unterstützung/exampleTranslation": {
+    "text": "It isn’t possible without your support.",
+    "source": "36d43be8"
+  },
+  "word/die Unterstützung/meaning": {
+    "text": "the support",
+    "source": "4b573d39"
+  },
+  "word/die Zuständigkeit/exampleTranslation": {
+    "text": "The kitchen is Mr Wolf’s responsibility.",
+    "source": "26f901ba"
+  },
+  "word/die Zuständigkeit/meaning": {
+    "text": "the area of responsibility",
+    "source": "bf6fe70e"
+  },
+  "word/engagiert/exampleTranslation": {
+    "text": "Our club is looking for committed people.",
+    "source": "71da2ec8"
+  },
+  "word/engagiert/meaning": {
+    "text": "committed, active",
+    "source": "fc05c64c"
+  },
+  "word/gemeinnützig/exampleTranslation": {
+    "text": "The association is charitable and makes no profit.",
+    "source": "b5ecab35"
+  },
+  "word/gemeinnützig/meaning": {
+    "text": "non-profit, charitable",
+    "source": "30febab4"
+  },
+  "word/interessiert/exampleTranslation": {
+    "text": "The interested visitors asked lots of questions.",
+    "source": "1c8fdfd9"
+  },
+  "word/interessiert/meaning": {
+    "text": "interested",
+    "source": "f8d82279"
+  },
+  "word/sich engagieren/exampleTranslation": {
+    "text": "He works on behalf of elderly people.",
+    "source": "15a454fb"
+  },
+  "word/sich engagieren/meaning": {
+    "text": "to be actively involved (in a cause)",
+    "source": "86f29438"
+  },
+  "word/unabhängig/exampleTranslation": {
+    "text": "She feels independent with her own money.",
+    "source": "d6d5642d"
+  },
+  "word/unabhängig/meaning": {
+    "text": "independent",
+    "source": "3e846d14"
+  },
+  "word/unterstützen/exampleTranslation": {
+    "text": "We support pupils with their homework.",
+    "source": "21a08d6d"
+  },
+  "word/unterstützen/meaning": {
+    "text": "to support",
+    "source": "2af6cf0a"
+  },
+  "word/überzeugend/exampleTranslation": {
+    "text": "His answer wasn’t very convincing.",
+    "source": "c512849a"
+  },
+  "word/überzeugend/meaning": {
+    "text": "convincing",
+    "source": "77cf6a58"
   }
 }

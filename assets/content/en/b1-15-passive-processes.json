@@ -1,6 +1,418 @@
 {
+  "b1-15-passive-processes/examples/0/translation": {
+    "text": "First the bottles are sorted by colour.",
+    "source": "6875e1e9"
+  },
+  "b1-15-passive-processes/examples/1/translation": {
+    "text": "After that the paper is mixed with water.",
+    "source": "3fddb424"
+  },
+  "b1-15-passive-processes/examples/2/translation": {
+    "text": "Finally new exercise books are made from it.",
+    "source": "d58a7829"
+  },
+  "b1-15-passive-processes/examples/3/translation": {
+    "text": "Not much plastic is used in this house.",
+    "source": "47126f8b"
+  },
+  "b1-15-passive-processes/examples/4/translation": {
+    "text": "There was a lot of dancing at the party.",
+    "source": "3bfab17f"
+  },
+  "b1-15-passive-processes/exercises/0/explanation": {
+    "text": "[[die Äpfel]] is plural: [[werden gewaschen]].",
+    "source": "55eb4998"
+  },
+  "b1-15-passive-processes/exercises/0/translation": {
+    "text": "First the apples are washed.",
+    "source": "dba93331"
+  },
+  "b1-15-passive-processes/exercises/1/explanation": {
+    "text": "[[dann]] in first position, then the verb straight away, with the Partizip II at the end.",
+    "source": "e8fa7a48"
+  },
+  "b1-15-passive-processes/exercises/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-15-passive-processes/exercises/2/explanation": {
+    "text": "[[danach]], then [[wird]], then [[das Papier]], with [[gebracht]] at the end.",
+    "source": "d2d378f0"
+  },
+  "b1-15-passive-processes/exercises/2/translation": {
+    "text": "After that the paper is taken to the factory.",
+    "source": "dd1c71f0"
+  },
+  "b1-15-passive-processes/exercises/3/explanation": {
+    "text": "[[man]] is a general subject: the meaning is the same, but the sentence is active.",
+    "source": "1f9da935"
+  },
+  "b1-15-passive-processes/exercises/3/prompt": {
+    "text": "Turn it into a sentence with [[man]]: [[Der Müll wird getrennt. → ___ trennt den Müll.]]",
+    "source": "a9c46f58"
+  },
+  "b1-15-passive-processes/exercises/4/explanation": {
+    "text": "A Passiv without a subject: the verb is always [[wird]].",
+    "source": "411a4ae1"
+  },
+  "b1-15-passive-processes/exercises/4/translation": {
+    "text": "There’s no smoking here.",
+    "source": "0140f695"
+  },
+  "b1-15-passive-processes/quiz/0/translation": {
+    "text": "The waste paper is collected. After that it is taken to the factory.",
+    "source": "213e6a53"
+  },
+  "b1-15-passive-processes/quiz/1/prompt": {
+    "text": "Which word fits the last step?",
+    "source": "d0c0d4ee"
+  },
+  "b1-15-passive-processes/quiz/2/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "06f18fec"
+  },
+  "b1-15-passive-processes/quiz/3/translation": {
+    "text": "There’s a lot of laughter in our family.",
+    "source": "5aea4f23"
+  },
+  "b1-15-passive-processes/quiz/4/translation": {
+    "text": "First the cans are separated from the bottles.",
+    "source": "37b7e8e3"
+  },
+  "b1-15-passive-processes/sections/0/body": {
+    "text": "We describe the process in the Passiv and order the steps with these words.\nThe sequence word is in first position, [[wird]] right after it in second position, then the noun.",
+    "source": "b4d13ec4"
+  },
+  "b1-15-passive-processes/sections/0/phrases/0/translation": {
+    "text": "First the rubbish is collected.",
+    "source": "a53b0734"
+  },
+  "b1-15-passive-processes/sections/0/phrases/1/translation": {
+    "text": "Then it is separated.",
+    "source": "21488b30"
+  },
+  "b1-15-passive-processes/sections/0/phrases/2/translation": {
+    "text": "After that it is washed.",
+    "source": "ca231857"
+  },
+  "b1-15-passive-processes/sections/0/phrases/3/translation": {
+    "text": "Finally something new is made from it.",
+    "source": "7b8b596d"
+  },
+  "b1-15-passive-processes/sections/0/title": {
+    "text": "Step by step",
+    "source": "c66c6263"
+  },
+  "b1-15-passive-processes/sections/1/body": {
+    "text": "In speech we often use [[man]] with an active sentence; the meaning is the same:",
+    "source": "d037089d"
+  },
+  "b1-15-passive-processes/sections/1/phrases/0/translation": {
+    "text": "The rubbish is collected.",
+    "source": "b15a2bd4"
+  },
+  "b1-15-passive-processes/sections/1/title": {
+    "text": "man: the spoken alternative",
+    "source": "a948c3e7"
+  },
+  "b1-15-passive-processes/sections/2/body": {
+    "text": "With verbs that have no object the sentence can have no subject, and the verb is always [[wird]]:",
+    "source": "c1adac28"
+  },
+  "b1-15-passive-processes/sections/2/phrases/0/translation": {
+    "text": "A lot of work goes on here.",
+    "source": "d6798f37"
+  },
+  "b1-15-passive-processes/sections/2/phrases/1/translation": {
+    "text": "There are no deliveries on Sundays.",
+    "source": "dbd8b2e8"
+  },
+  "b1-15-passive-processes/sections/2/phrases/2/translation": {
+    "text": "There’s a lot of talking.",
+    "source": "06e74f28"
+  },
+  "b1-15-passive-processes/sections/2/title": {
+    "text": "The passive without a subject",
+    "source": "102bf1ba"
+  },
+  "b1-15-passive-processes/support/0/explanation": {
+    "text": "[[zuerst]]: first.",
+    "source": "ee00add6"
+  },
+  "b1-15-passive-processes/support/0/prompt": {
+    "text": "Put in order: which word fits the first step?",
+    "source": "9f383c48"
+  },
+  "b1-15-passive-processes/support/1/explanation": {
+    "text": "[[der Kuchen]] is singular: [[wird gestellt]].",
+    "source": "b552896a"
+  },
+  "b1-15-passive-processes/support/1/translation": {
+    "text": "Then the cake is put in the oven.",
+    "source": "37feeb23"
+  },
+  "b1-15-passive-processes/support/10/explanation": {
+    "text": "There is no subject, so the verb is [[wird]].",
+    "source": "b37892d9"
+  },
+  "b1-15-passive-processes/support/10/translation": {
+    "text": "There’s no work here at the weekend.",
+    "source": "789c5cc2"
+  },
+  "b1-15-passive-processes/support/11/explanation": {
+    "text": "Without a subject the verb stays singular: [[wurde]], then the Partizip II.",
+    "source": "06fe8562"
+  },
+  "b1-15-passive-processes/support/11/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-15-passive-processes/support/12/explanation": {
+    "text": "[[es]] fills the first position, and the verb is [[wird]].",
+    "source": "19a75519"
+  },
+  "b1-15-passive-processes/support/12/prompt": {
+    "text": "Complete: [[Es ___ oft über Politik gesprochen.]] (present)",
+    "source": "a120576b"
+  },
+  "b1-15-passive-processes/support/13/answer": {
+    "text": "People speak German here.",
+    "source": "cbb62f38"
+  },
+  "b1-15-passive-processes/support/13/distractors/0": {
+    "text": "Speaking German is forbidden here.",
+    "source": "dbed75c9"
+  },
+  "b1-15-passive-processes/support/13/distractors/1": {
+    "text": "People used to speak German here.",
+    "source": "a955f03c"
+  },
+  "b1-15-passive-processes/support/13/explanation": {
+    "text": "The Passiv in the present describes what people usually do here.",
+    "source": "b97055b2"
+  },
+  "b1-15-passive-processes/support/13/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-15-passive-processes/support/14/explanation": {
+    "text": "[[heute]] in first position, then [[wird]], with [[gegrillt]] at the end.",
+    "source": "0a950400"
+  },
+  "b1-15-passive-processes/support/14/translation": {
+    "text": "There’s a barbecue in the garden today.",
+    "source": "3aeb2101"
+  },
+  "b1-15-passive-processes/support/2/explanation": {
+    "text": "[[zum Schluss]] means: finally, in the end.",
+    "source": "f6b9190e"
+  },
+  "b1-15-passive-processes/support/2/prompt": {
+    "text": "Complete: [[Zum ___ wird das Glas verkauft.]] (finally)",
+    "source": "505895a1"
+  },
+  "b1-15-passive-processes/support/3/explanation": {
+    "text": "The verb comes right after the sequence word.",
+    "source": "3c512651"
+  },
+  "b1-15-passive-processes/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-15-passive-processes/support/4/explanation": {
+    "text": "[[dann]], then [[wird]], with the Partizip II [[gemischt]] at the end.",
+    "source": "92bebaa1"
+  },
+  "b1-15-passive-processes/support/4/translation": {
+    "text": "Then everything is mixed with water.",
+    "source": "068f84b6"
+  },
+  "b1-15-passive-processes/support/5/explanation": {
+    "text": "[[die Nudeln]] is plural: [[werden gekocht]].",
+    "source": "14b9abd2"
+  },
+  "b1-15-passive-processes/support/5/prompt": {
+    "text": "Change to the Passiv: [[Man kocht die Nudeln.]]",
+    "source": "25b077cf"
+  },
+  "b1-15-passive-processes/support/6/explanation": {
+    "text": "[[man]] is a general subject, and its verb is singular: [[man braucht]].",
+    "source": "19df6c4d"
+  },
+  "b1-15-passive-processes/support/6/translation": {
+    "text": "You need a lot of water for that.",
+    "source": "bfb46643"
+  },
+  "b1-15-passive-processes/support/7/explanation": {
+    "text": "With [[man]] the verb is conjugated as with [[er]]: [[man erhitzt]].",
+    "source": "ba550e34"
+  },
+  "b1-15-passive-processes/support/7/prompt": {
+    "text": "Change: [[Die Milch wird erhitzt. → Man ___ die Milch.]] (erhitzen)",
+    "source": "a6342753"
+  },
+  "b1-15-passive-processes/support/8/explanation": {
+    "text": "In the active sentence the object is in the Akkusativ: [[den Saft]].",
+    "source": "84b02cba"
+  },
+  "b1-15-passive-processes/support/8/prompt": {
+    "text": "Turn it into a sentence with [[man]]: [[Der Saft wird in Flaschen gefüllt.]]",
+    "source": "a21954ce"
+  },
+  "b1-15-passive-processes/support/9/explanation": {
+    "text": "[[man]] + a singular verb: [[schneidet]].",
+    "source": "d50c957e"
+  },
+  "b1-15-passive-processes/support/9/translation": {
+    "text": "You cut the paper into small pieces.",
+    "source": "dd25dfc3"
+  },
   "b1-15-passive-processes/title": {
     "text": "Recycling: describing processes",
     "source": "c37df9b2"
+  },
+  "word/abbaubar/exampleTranslation": {
+    "text": "The bag is biodegradable.",
+    "source": "35b772be"
+  },
+  "word/abbaubar/meaning": {
+    "text": "degradable",
+    "source": "eb78a5d9"
+  },
+  "word/das Altglas/exampleTranslation": {
+    "text": "Waste glass goes in the green container.",
+    "source": "b03912bb"
+  },
+  "word/das Altglas/meaning": {
+    "text": "the waste glass",
+    "source": "14221863"
+  },
+  "word/das Altpapier/exampleTranslation": {
+    "text": "New paper is made from waste paper.",
+    "source": "74bc052a"
+  },
+  "word/das Altpapier/meaning": {
+    "text": "the waste paper",
+    "source": "d82fd971"
+  },
+  "word/das Pfand/exampleTranslation": {
+    "text": "You get a 25-cent deposit back for the bottle.",
+    "source": "583acef1"
+  },
+  "word/das Pfand/meaning": {
+    "text": "the deposit (on a bottle)",
+    "source": "e64f786c"
+  },
+  "word/das Recycling/exampleTranslation": {
+    "text": "Recycling saves a lot of energy.",
+    "source": "5f0e5d32"
+  },
+  "word/das Recycling/meaning": {
+    "text": "the recycling",
+    "source": "78a9e80c"
+  },
+  "word/der Container/exampleTranslation": {
+    "text": "The container is behind the supermarket.",
+    "source": "00e21204"
+  },
+  "word/der Container/meaning": {
+    "text": "the container, the skip",
+    "source": "6f403ba2"
+  },
+  "word/der Kompost/exampleTranslation": {
+    "text": "Fruit and vegetable scraps become compost.",
+    "source": "dd47ad19"
+  },
+  "word/der Kompost/meaning": {
+    "text": "the compost",
+    "source": "de5398ff"
+  },
+  "word/der Restmüll/exampleTranslation": {
+    "text": "Nappies go in the general waste.",
+    "source": "8e01e149"
+  },
+  "word/der Restmüll/meaning": {
+    "text": "the general waste",
+    "source": "1766c964"
+  },
+  "word/der Sperrmüll/exampleTranslation": {
+    "text": "The old sofa is bulky waste.",
+    "source": "f6e0c921"
+  },
+  "word/der Sperrmüll/meaning": {
+    "text": "the bulky waste",
+    "source": "5de373c2"
+  },
+  "word/der Wertstoff/exampleTranslation": {
+    "text": "Glass and metal are recyclable materials.",
+    "source": "f1bfc392"
+  },
+  "word/der Wertstoff/meaning": {
+    "text": "the recyclable material",
+    "source": "8f4f0aa6"
+  },
+  "word/die Deponie/exampleTranslation": {
+    "text": "All the rubbish used to go to the landfill.",
+    "source": "dda4d416"
+  },
+  "word/die Deponie/meaning": {
+    "text": "the landfill",
+    "source": "c32637b7"
+  },
+  "word/die Einwegflasche/exampleTranslation": {
+    "text": "The disposable bottle is used only once.",
+    "source": "a803ce3b"
+  },
+  "word/die Einwegflasche/meaning": {
+    "text": "the disposable bottle",
+    "source": "b5cdf157"
+  },
+  "word/die Entsorgung/exampleTranslation": {
+    "text": "Battery disposal is free of charge.",
+    "source": "91a479b8"
+  },
+  "word/die Entsorgung/meaning": {
+    "text": "the disposal",
+    "source": "b12ead56"
+  },
+  "word/die Mehrwegflasche/exampleTranslation": {
+    "text": "A returnable bottle is refilled up to 50 times.",
+    "source": "06f449b0"
+  },
+  "word/die Mehrwegflasche/meaning": {
+    "text": "the returnable bottle",
+    "source": "b6c2af45"
+  },
+  "word/die Ressource/exampleTranslation": {
+    "text": "Water is an important resource.",
+    "source": "e6706764"
+  },
+  "word/die Ressource/meaning": {
+    "text": "the resource",
+    "source": "3d5c9352"
+  },
+  "word/entsorgen/exampleTranslation": {
+    "text": "Where can you dispose of old mobile phones?",
+    "source": "518d86ce"
+  },
+  "word/entsorgen/meaning": {
+    "text": "to dispose of",
+    "source": "c78b32c2"
+  },
+  "word/sortieren/exampleTranslation": {
+    "text": "We sort our rubbish at home.",
+    "source": "d06ea1d6"
+  },
+  "word/sortieren/meaning": {
+    "text": "to sort",
+    "source": "2a4312d9"
+  },
+  "word/wiederverwenden/exampleTranslation": {
+    "text": "These jars can be reused.",
+    "source": "289c5ea9"
+  },
+  "word/wiederverwenden/meaning": {
+    "text": "to reuse",
+    "source": "4d8f8232"
   }
 }

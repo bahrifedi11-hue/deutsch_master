@@ -1,6 +1,406 @@
 {
+  "b1-29-relative-genitive/examples/0/translation": {
+    "text": "That’s the writer whose books I love.",
+    "source": "d7b64b89"
+  },
+  "b1-29-relative-genitive/examples/1/translation": {
+    "text": "The poet whose texts we’re reading lives in Prague.",
+    "source": "2ba71a34"
+  },
+  "b1-29-relative-genitive/examples/2/translation": {
+    "text": "I know a girl whose father is an actor.",
+    "source": "51b16e29"
+  },
+  "b1-29-relative-genitive/examples/3/translation": {
+    "text": "Authors whose novels are made into films often earn well.",
+    "source": "c76afe35"
+  },
+  "b1-29-relative-genitive/examples/4/translation": {
+    "text": "A book whose ending you know isn’t exciting.",
+    "source": "38b80854"
+  },
+  "b1-29-relative-genitive/exercises/0/explanation": {
+    "text": "The owner of the car, [[der Mann]], is masculine: [[dessen]].",
+    "source": "d68d6c5b"
+  },
+  "b1-29-relative-genitive/exercises/0/translation": {
+    "text": "The man whose car is parked here is my boss.",
+    "source": "8733dd92"
+  },
+  "b1-29-relative-genitive/exercises/1/explanation": {
+    "text": "The author of the novel is feminine: [[deren]].",
+    "source": "127c2390"
+  },
+  "b1-29-relative-genitive/exercises/1/translation": {
+    "text": "The author whose novel I’m reading comes from Zurich.",
+    "source": "db3d14eb"
+  },
+  "b1-29-relative-genitive/exercises/2/explanation": {
+    "text": "Neuter: [[dessen]], and the noun after it has no article.",
+    "source": "235576ac"
+  },
+  "b1-29-relative-genitive/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-29-relative-genitive/exercises/3/explanation": {
+    "text": "[[dessen Titel]] after the comma, and [[vergessen habe]] at the end.",
+    "source": "88bdf060"
+  },
+  "b1-29-relative-genitive/exercises/3/translation": {
+    "text": "I’m looking for the book whose title I’ve forgotten.",
+    "source": "73bcb358"
+  },
+  "b1-29-relative-genitive/exercises/4/explanation": {
+    "text": "The dog’s owners are plural: [[deren]].",
+    "source": "5c2847df"
+  },
+  "b1-29-relative-genitive/exercises/4/prompt": {
+    "text": "Complete: [[Die Nachbarn, ___ Hund immer bellt, ziehen um.]]",
+    "source": "79845d2e"
+  },
+  "b1-29-relative-genitive/quiz/0/translation": {
+    "text": "The singer whose songs everyone knows is giving a concert.",
+    "source": "fc93e331"
+  },
+  "b1-29-relative-genitive/quiz/1/translation": {
+    "text": "The pupils whose marks are good get a prize.",
+    "source": "6cbc744a"
+  },
+  "b1-29-relative-genitive/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-29-relative-genitive/quiz/3/prompt": {
+    "text": "Join the two sentences: [[Das ist Herr Adam. Seine Tochter ist Ärztin.]]",
+    "source": "be8e64e2"
+  },
+  "b1-29-relative-genitive/quiz/4/translation": {
+    "text": "The family whose house is on fire is standing in the street.",
+    "source": "46db7c9c"
+  },
+  "b1-29-relative-genitive/sections/0/body": {
+    "text": "To express possession we use [[dessen]] and [[deren]] (whose):",
+    "source": "32a8fecb"
+  },
+  "b1-29-relative-genitive/sections/0/phrases/0/translation": {
+    "text": "the author whose novel I’m reading (masculine)",
+    "source": "ac22f3df"
+  },
+  "b1-29-relative-genitive/sections/0/phrases/1/translation": {
+    "text": "the child whose parents work (neuter)",
+    "source": "57544dbf"
+  },
+  "b1-29-relative-genitive/sections/0/phrases/2/translation": {
+    "text": "the author whose book I’m reading (feminine)",
+    "source": "1c721bc5"
+  },
+  "b1-29-relative-genitive/sections/0/phrases/3/translation": {
+    "text": "the people whose house is old (plural)",
+    "source": "97f061cc"
+  },
+  "b1-29-relative-genitive/sections/0/title": {
+    "text": "Possession in the relative clause",
+    "source": "fa9fc29c"
+  },
+  "b1-29-relative-genitive/sections/1/body": {
+    "text": "[[Der Autor ist berühmt. Sein Roman ist neu.]]\n[[Der Autor, dessen Roman neu ist, ist berühmt.]]\n[[sein]] becomes [[dessen]], and [[ihr]] becomes [[deren]].",
+    "source": "c9fa54b7"
+  },
+  "b1-29-relative-genitive/sections/1/title": {
+    "text": "Where do these forms come from?",
+    "source": "457a1938"
+  },
+  "b1-29-relative-genitive/sections/2/body": {
+    "text": "After [[dessen]] and [[deren]] the noun never has an article, and the adjective takes the no-article endings: [[der Autor, dessen neuer Roman …]]",
+    "source": "601f4208"
+  },
+  "b1-29-relative-genitive/sections/2/title": {
+    "text": "Without an article",
+    "source": "ee7d8e35"
+  },
+  "b1-29-relative-genitive/sections/3/body": {
+    "text": "We choose [[dessen]] or [[deren]] by the owner (before the comma), not by the thing owned:\n[[die Frau, deren Sohn …]]: the woman is feminine, so [[deren]], even though [[Sohn]] is masculine.",
+    "source": "71ab1739"
+  },
+  "b1-29-relative-genitive/sections/3/title": {
+    "text": "The pronoun looks back",
+    "source": "239873b4"
+  },
+  "b1-29-relative-genitive/support/0/explanation": {
+    "text": "[[das Hotel]] is neuter: [[dessen]].",
+    "source": "90199dd5"
+  },
+  "b1-29-relative-genitive/support/0/translation": {
+    "text": "The hotel whose rooms were so small was expensive.",
+    "source": "6793f1fa"
+  },
+  "b1-29-relative-genitive/support/1/explanation": {
+    "text": "The friend is feminine: [[deren]], even though [[Bruder]] is masculine.",
+    "source": "8dc62d54"
+  },
+  "b1-29-relative-genitive/support/1/translation": {
+    "text": "My friend, whose brother lives in Vienna, often goes there.",
+    "source": "763729c9"
+  },
+  "b1-29-relative-genitive/support/10/explanation": {
+    "text": "[[ihr]] becomes [[deren]], and the verb goes to the end.",
+    "source": "d6b5c602"
+  },
+  "b1-29-relative-genitive/support/10/prompt": {
+    "text": "Join: [[Die Frau ist nett. Ihr Mann arbeitet hier.]]",
+    "source": "01a2bace"
+  },
+  "b1-29-relative-genitive/support/11/explanation": {
+    "text": "[[sein]] becomes [[dessen]].",
+    "source": "08ef16d7"
+  },
+  "b1-29-relative-genitive/support/11/prompt": {
+    "text": "Join: [[Der Junge weint. Sein Rad ist weg. → Der Junge, ___ Rad weg ist, weint.]]",
+    "source": "25472f86"
+  },
+  "b1-29-relative-genitive/support/12/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-29-relative-genitive/support/13/explanation": {
+    "text": "The conjugated verb is the last word: [[gesehen habe]].",
+    "source": "ed080854"
+  },
+  "b1-29-relative-genitive/support/13/translation": {
+    "text": "That’s the actress whose film I saw yesterday.",
+    "source": "f6ca4643"
+  },
+  "b1-29-relative-genitive/support/14/explanation": {
+    "text": "First [[dessen Praxis]], with [[ist]] at the end.",
+    "source": "7853fc7f"
+  },
+  "b1-29-relative-genitive/support/14/translation": {
+    "text": "That’s the doctor whose surgery is closed.",
+    "source": "a0e9cba7"
+  },
+  "b1-29-relative-genitive/support/2/explanation": {
+    "text": "We look at the owner before the comma.",
+    "source": "de7ef24d"
+  },
+  "b1-29-relative-genitive/support/2/prompt": {
+    "text": "What decides between [[dessen]] and [[deren]]?",
+    "source": "58bcffeb"
+  },
+  "b1-29-relative-genitive/support/3/explanation": {
+    "text": "Masculine: [[dessen]].",
+    "source": "c28ae254"
+  },
+  "b1-29-relative-genitive/support/3/prompt": {
+    "text": "Complete: [[Der Student, ___ Laptop kaputt ist, braucht Hilfe.]]",
+    "source": "60652ad2"
+  },
+  "b1-29-relative-genitive/support/4/explanation": {
+    "text": "[[die Stadt]] is feminine: [[deren]].",
+    "source": "9d41df53"
+  },
+  "b1-29-relative-genitive/support/4/prompt": {
+    "text": "Complete: [[die Stadt, ___ Geschichte ich erzähle]]",
+    "source": "459e80c2"
+  },
+  "b1-29-relative-genitive/support/5/explanation": {
+    "text": "Plural: [[deren]].",
+    "source": "f30ec328"
+  },
+  "b1-29-relative-genitive/support/5/translation": {
+    "text": "Parents whose children are small don’t sleep much.",
+    "source": "e7432e90"
+  },
+  "b1-29-relative-genitive/support/6/explanation": {
+    "text": "Without an article the adjective takes the ending of [[das]]: [[neues]].",
+    "source": "731794b9"
+  },
+  "b1-29-relative-genitive/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-29-relative-genitive/support/7/explanation": {
+    "text": "After [[dessen]] the noun has no article.",
+    "source": "422859ec"
+  },
+  "b1-29-relative-genitive/support/7/translation": {
+    "text": "The painter whose pictures hang here is young.",
+    "source": "4f9ea4e4"
+  },
+  "b1-29-relative-genitive/support/8/answer": {
+    "text": "an article like [[die]]",
+    "source": "199ecb09"
+  },
+  "b1-29-relative-genitive/support/8/distractors/0": {
+    "text": "an adjective",
+    "source": "8e49a977"
+  },
+  "b1-29-relative-genitive/support/8/distractors/1": {
+    "text": "a plural noun",
+    "source": "25a6a4cc"
+  },
+  "b1-29-relative-genitive/support/8/explanation": {
+    "text": "[[deren Buch]], not [[deren das Buch]].",
+    "source": "79d83889"
+  },
+  "b1-29-relative-genitive/support/8/prompt": {
+    "text": "What is not allowed after [[deren]]?",
+    "source": "c47ed8c6"
+  },
+  "b1-29-relative-genitive/support/9/explanation": {
+    "text": "[[deren]], then the adjective and noun without an article: [[neue Lieder]].",
+    "source": "2a61c587"
+  },
+  "b1-29-relative-genitive/support/9/translation": {
+    "text": "The band whose new songs I like is playing today.",
+    "source": "ef1c15d2"
+  },
   "b1-29-relative-genitive/title": {
     "text": "Books and literature: dessen and deren",
     "source": "37e3ece1"
+  },
+  "word/das Gedicht/exampleTranslation": {
+    "text": "I know this poem by heart.",
+    "source": "6522456f"
+  },
+  "word/das Gedicht/meaning": {
+    "text": "the poem",
+    "source": "b81be414"
+  },
+  "word/das Kapitel/exampleTranslation": {
+    "text": "The last chapter is the best.",
+    "source": "f0e2bf2b"
+  },
+  "word/das Kapitel/meaning": {
+    "text": "the chapter",
+    "source": "46856a4a"
+  },
+  "word/der Autor/exampleTranslation": {
+    "text": "The author is reading from his book today.",
+    "source": "931e6db8"
+  },
+  "word/der Autor/meaning": {
+    "text": "the author (male)",
+    "source": "4933a266"
+  },
+  "word/der Bestseller/exampleTranslation": {
+    "text": "Her first novel became a bestseller at once.",
+    "source": "a73bb736"
+  },
+  "word/der Bestseller/meaning": {
+    "text": "the bestseller",
+    "source": "9c0fb130"
+  },
+  "word/der Dichter/exampleTranslation": {
+    "text": "The poet wrote mainly about nature.",
+    "source": "fc2d6a67"
+  },
+  "word/der Dichter/meaning": {
+    "text": "the poet",
+    "source": "6ad66d1c"
+  },
+  "word/der Krimi/exampleTranslation": {
+    "text": "I like reading a crime novel on holiday.",
+    "source": "7d40562e"
+  },
+  "word/der Krimi/meaning": {
+    "text": "the crime novel",
+    "source": "5699d566"
+  },
+  "word/der Leser/exampleTranslation": {
+    "text": "Many readers are waiting for the next part.",
+    "source": "857b8245"
+  },
+  "word/der Leser/meaning": {
+    "text": "the reader (male)",
+    "source": "7c5c1222"
+  },
+  "word/der Roman/exampleTranslation": {
+    "text": "The novel has over five hundred pages.",
+    "source": "58e8c716"
+  },
+  "word/der Roman/meaning": {
+    "text": "the novel",
+    "source": "13e7748e"
+  },
+  "word/der Schriftsteller/exampleTranslation": {
+    "text": "The writer likes working at night best.",
+    "source": "dbaf7a58"
+  },
+  "word/der Schriftsteller/meaning": {
+    "text": "the writer",
+    "source": "bdd3745e"
+  },
+  "word/der Verlag/exampleTranslation": {
+    "text": "The publisher rejected the book.",
+    "source": "f8f21daa"
+  },
+  "word/der Verlag/meaning": {
+    "text": "the publishing house",
+    "source": "9dfa305a"
+  },
+  "word/deren/exampleTranslation": {
+    "text": "The woman whose child is asleep is speaking quietly.",
+    "source": "ce14b301"
+  },
+  "word/deren/meaning": {
+    "text": "whose (feminine and plural)",
+    "source": "1359f6b6"
+  },
+  "word/dessen/exampleTranslation": {
+    "text": "The neighbour whose cat is missing is looking everywhere.",
+    "source": "8d4be60a"
+  },
+  "word/dessen/meaning": {
+    "text": "whose (masculine and neuter)",
+    "source": "c8d3f3ff"
+  },
+  "word/die Autorin/exampleTranslation": {
+    "text": "The author writes a book every year.",
+    "source": "e79412be"
+  },
+  "word/die Autorin/meaning": {
+    "text": "the author (female)",
+    "source": "b4393cc9"
+  },
+  "word/die Handlung/exampleTranslation": {
+    "text": "The plot is set in a small village.",
+    "source": "bc7d4db0"
+  },
+  "word/die Handlung/meaning": {
+    "text": "the plot",
+    "source": "96823dd2"
+  },
+  "word/die Hauptfigur/exampleTranslation": {
+    "text": "The main character is an old teacher.",
+    "source": "5a1ca31b"
+  },
+  "word/die Hauptfigur/meaning": {
+    "text": "the main character",
+    "source": "ed186b53"
+  },
+  "word/die Leserin/exampleTranslation": {
+    "text": "A reader wrote a letter to the newspaper.",
+    "source": "6989ad40"
+  },
+  "word/die Leserin/meaning": {
+    "text": "the reader (female)",
+    "source": "bdc24a65"
+  },
+  "word/die Lesung/exampleTranslation": {
+    "text": "After the reading people could ask questions.",
+    "source": "388228e7"
+  },
+  "word/die Lesung/meaning": {
+    "text": "the reading (event)",
+    "source": "e1ad8c30"
+  },
+  "word/die Literatur/exampleTranslation": {
+    "text": "She’s studying German literature in Jena.",
+    "source": "72161ac0"
+  },
+  "word/die Literatur/meaning": {
+    "text": "the literature",
+    "source": "0823c511"
   }
 }

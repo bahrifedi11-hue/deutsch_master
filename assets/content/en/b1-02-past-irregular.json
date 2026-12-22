@@ -1,6 +1,394 @@
 {
+  "b1-02-past-irregular/examples/0/translation": {
+    "text": "Once upon a time there was a king who had three daughters.",
+    "source": "916dbc86"
+  },
+  "b1-02-past-irregular/examples/1/translation": {
+    "text": "The princess went into the forest alone.",
+    "source": "e12328e5"
+  },
+  "b1-02-past-irregular/examples/2/translation": {
+    "text": "There she saw a little dwarf.",
+    "source": "22d7eb03"
+  },
+  "b1-02-past-irregular/examples/3/translation": {
+    "text": "The dwarf talked to her and gave her a ring.",
+    "source": "1498c0e7"
+  },
+  "b1-02-past-irregular/examples/4/translation": {
+    "text": "In the end they found their way home.",
+    "source": "e7765af1"
+  },
+  "b1-02-past-irregular/exercises/0/explanation": {
+    "text": "[[kommen → kam]]: the stem changes, with no [[-te]].",
+    "source": "2939cde2"
+  },
+  "b1-02-past-irregular/exercises/0/translation": {
+    "text": "The prince came on a horse.",
+    "source": "b99a84a6"
+  },
+  "b1-02-past-irregular/exercises/1/explanation": {
+    "text": "[[finden → fand]], and with [[wir]] the ending [[-en]]: [[fanden]].",
+    "source": "38542626"
+  },
+  "b1-02-past-irregular/exercises/1/prompt": {
+    "text": "What is the Präteritum of [[finden]] with [[wir]]?",
+    "source": "a8ffd33c"
+  },
+  "b1-02-past-irregular/exercises/2/explanation": {
+    "text": "With [[sie]] (she) there is no ending: [[sprach]].",
+    "source": "b8be99e0"
+  },
+  "b1-02-past-irregular/exercises/2/translation": {
+    "text": "The queen didn’t say a word.",
+    "source": "d77febff"
+  },
+  "b1-02-past-irregular/exercises/3/explanation": {
+    "text": "[[schlafen → schlief]], and the verb is in second position.",
+    "source": "25b39cf5"
+  },
+  "b1-02-past-irregular/exercises/3/translation": {
+    "text": "The giant was sleeping under a tree.",
+    "source": "3c44071a"
+  },
+  "b1-02-past-irregular/exercises/4/explanation": {
+    "text": "[[sehen → sah]], with no ending for [[es]].",
+    "source": "0ee8984b"
+  },
+  "b1-02-past-irregular/exercises/4/prompt": {
+    "text": "Complete: [[Das Mädchen ___ einen alten Mann.]] (sehen, Präteritum)",
+    "source": "151ca6b6"
+  },
+  "b1-02-past-irregular/quiz/0/translation": {
+    "text": "The witch gave the child an apple.",
+    "source": "e1ffa9cf"
+  },
+  "b1-02-past-irregular/quiz/1/translation": {
+    "text": "The children walked through the forest alone.",
+    "source": "8c43df49"
+  },
+  "b1-02-past-irregular/quiz/2/prompt": {
+    "text": "What are the three correct forms of [[fliegen]]?",
+    "source": "4424f40e"
+  },
+  "b1-02-past-irregular/quiz/3/translation": {
+    "text": "The dragon flew over the castle.",
+    "source": "637f4a6c"
+  },
+  "b1-02-past-irregular/quiz/4/translation": {
+    "text": "You didn’t write me a letter back then.",
+    "source": "6cb3f759"
+  },
+  "b1-02-past-irregular/sections/0/body": {
+    "text": "Irregular verbs don’t take [[-te]]; their stem changes instead. We learn the form together with each verb:",
+    "source": "bb50b6f7"
+  },
+  "b1-02-past-irregular/sections/0/phrases/0/translation": {
+    "text": "to go · to come",
+    "source": "a78e7b78"
+  },
+  "b1-02-past-irregular/sections/0/phrases/1/translation": {
+    "text": "to see · to give",
+    "source": "1ed35c00"
+  },
+  "b1-02-past-irregular/sections/0/phrases/2/translation": {
+    "text": "to find · to speak",
+    "source": "f3db6ba2"
+  },
+  "b1-02-past-irregular/sections/0/phrases/3/translation": {
+    "text": "to write · to travel / to drive",
+    "source": "e95e81e2"
+  },
+  "b1-02-past-irregular/sections/0/phrases/4/translation": {
+    "text": "to sleep · to fly",
+    "source": "c117bb51"
+  },
+  "b1-02-past-irregular/sections/0/title": {
+    "text": "The stem changes",
+    "source": "39f48daf"
+  },
+  "b1-02-past-irregular/sections/1/body": {
+    "text": "There is no ending with [[ich]] and [[er/sie/es]]. The other endings are the same as in the present:",
+    "source": "eb14924a"
+  },
+  "b1-02-past-irregular/sections/1/phrases/0/translation": {
+    "text": "no ending",
+    "source": "12a84fad"
+  },
+  "b1-02-past-irregular/sections/1/phrases/1/translation": {
+    "text": "endings [[-st]] and [[-t]]",
+    "source": "0a7e5e11"
+  },
+  "b1-02-past-irregular/sections/1/phrases/2/translation": {
+    "text": "ending [[-en]]",
+    "source": "c41c9737"
+  },
+  "b1-02-past-irregular/sections/1/title": {
+    "text": "The endings",
+    "source": "9292dd6f"
+  },
+  "b1-02-past-irregular/sections/2/body": {
+    "text": "We learn a verb with its three forms: the infinitive, then the Präteritum, then the Perfekt:\n[[fliegen – flog – ist geflogen]]\n[[finden – fand – hat gefunden]]\nAnd fairy tales usually begin with [[Es war einmal …]] (once upon a time).",
+    "source": "2f78af2b"
+  },
+  "b1-02-past-irregular/sections/2/title": {
+    "text": "Three forms for each verb",
+    "source": "6f95b6c9"
+  },
+  "b1-02-past-irregular/support/0/prompt": {
+    "text": "What is the Präteritum of [[gehen]] with [[er]]?",
+    "source": "10d44a2c"
+  },
+  "b1-02-past-irregular/support/1/explanation": {
+    "text": "[[fahren → fuhr]], without [[-te]].",
+    "source": "c75000f0"
+  },
+  "b1-02-past-irregular/support/1/translation": {
+    "text": "The boy took the train to his grandma’s.",
+    "source": "3e01cfac"
+  },
+  "b1-02-past-irregular/support/10/explanation": {
+    "text": "[[finden – fand – hat gefunden]]: three vowels: i – a – u.",
+    "source": "e7e4374f"
+  },
+  "b1-02-past-irregular/support/10/prompt": {
+    "text": "What are the three correct forms of [[finden]]?",
+    "source": "5dace1ca"
+  },
+  "b1-02-past-irregular/support/11/prompt": {
+    "text": "Complete the three forms: [[sprechen – sprach – hat ___]]",
+    "source": "77445c24"
+  },
+  "b1-02-past-irregular/support/12/prompt": {
+    "text": "Which form is missing? [[schreiben – ___ – hat geschrieben]]",
+    "source": "6fd417d0"
+  },
+  "b1-02-past-irregular/support/13/explanation": {
+    "text": "After [[ist]] we need the third form: [[geflogen]].",
+    "source": "635fd01a"
+  },
+  "b1-02-past-irregular/support/13/translation": {
+    "text": "The bird flew south.",
+    "source": "4cc6ebdb"
+  },
+  "b1-02-past-irregular/support/14/prompt": {
+    "text": "Complete the three forms: [[kommen – ___ – ist gekommen]]",
+    "source": "14150f78"
+  },
+  "b1-02-past-irregular/support/2/prompt": {
+    "text": "Complete: [[Sie ___ den Schlüssel unter dem Bett.]] (finden, Präteritum)",
+    "source": "3dd7f023"
+  },
+  "b1-02-past-irregular/support/3/translation": {
+    "text": "The princess slept for a hundred years.",
+    "source": "3cd4d309"
+  },
+  "b1-02-past-irregular/support/4/explanation": {
+    "text": "[[schreiben → schrieb]], and the verb is in second position.",
+    "source": "77ab1d92"
+  },
+  "b1-02-past-irregular/support/4/translation": {
+    "text": "The king wrote a long letter.",
+    "source": "a524f1f6"
+  },
+  "b1-02-past-irregular/support/5/explanation": {
+    "text": "With [[ich]] there is no ending: [[ich sah]].",
+    "source": "873d7c0e"
+  },
+  "b1-02-past-irregular/support/5/translation": {
+    "text": "I saw a good film yesterday.",
+    "source": "e4ef679b"
+  },
+  "b1-02-past-irregular/support/6/explanation": {
+    "text": "With [[ihr]] the ending is [[-t]]: [[kamt]].",
+    "source": "74921069"
+  },
+  "b1-02-past-irregular/support/6/prompt": {
+    "text": "What is the Präteritum of [[kommen]] with [[ihr]]?",
+    "source": "591e4b9a"
+  },
+  "b1-02-past-irregular/support/7/explanation": {
+    "text": "With [[wir]] the ending is [[-en]]: [[sprachen]].",
+    "source": "d35307e2"
+  },
+  "b1-02-past-irregular/support/7/translation": {
+    "text": "We talked to the wizard for a long time.",
+    "source": "75bbe53e"
+  },
+  "b1-02-past-irregular/support/8/explanation": {
+    "text": "With [[du]] the ending is [[-st]]: [[kamst]].",
+    "source": "6f8c836b"
+  },
+  "b1-02-past-irregular/support/8/prompt": {
+    "text": "Complete: [[Du ___ zu spät.]] (kommen, Präteritum)",
+    "source": "6255d177"
+  },
+  "b1-02-past-irregular/support/9/answer": {
+    "text": "with [[ich]] and [[er/sie/es]]",
+    "source": "49b77f67"
+  },
+  "b1-02-past-irregular/support/9/distractors/0": {
+    "text": "with [[du]] and [[ihr]]",
+    "source": "60a30c39"
+  },
+  "b1-02-past-irregular/support/9/distractors/1": {
+    "text": "with [[wir]] and [[sie]] (they)",
+    "source": "ef27f04f"
+  },
+  "b1-02-past-irregular/support/9/explanation": {
+    "text": "[[ich ging]], [[er ging]], but [[wir gingen]].",
+    "source": "e07d4c02"
+  },
+  "b1-02-past-irregular/support/9/prompt": {
+    "text": "With which pronouns does [[ging]] have no ending?",
+    "source": "3f29c781"
+  },
   "b1-02-past-irregular/title": {
     "text": "Folk tales: the irregular simple past",
     "source": "79be0941"
+  },
+  "word/befreien/exampleTranslation": {
+    "text": "The prince freed the princess.",
+    "source": "b2937cbd"
+  },
+  "word/befreien/meaning": {
+    "text": "to free",
+    "source": "5fc2a2d7"
+  },
+  "word/das Märchen/exampleTranslation": {
+    "text": "My grandma told us a fairy tale every evening.",
+    "source": "a4dcb824"
+  },
+  "word/das Märchen/meaning": {
+    "text": "the fairy tale",
+    "source": "97330962"
+  },
+  "word/der Drache/exampleTranslation": {
+    "text": "The dragon flew over the town.",
+    "source": "1003501d"
+  },
+  "word/der Drache/meaning": {
+    "text": "the dragon",
+    "source": "89b810ba"
+  },
+  "word/der Fluch/exampleTranslation": {
+    "text": "The curse lasted seven years.",
+    "source": "17b865e3"
+  },
+  "word/der Fluch/meaning": {
+    "text": "the curse",
+    "source": "4d37913b"
+  },
+  "word/der Held/exampleTranslation": {
+    "text": "In the end the little boy was the hero.",
+    "source": "571d1251"
+  },
+  "word/der Held/meaning": {
+    "text": "the hero",
+    "source": "bf319955"
+  },
+  "word/der König/exampleTranslation": {
+    "text": "The king lived in a big castle.",
+    "source": "3836329b"
+  },
+  "word/der König/meaning": {
+    "text": "the king",
+    "source": "b891f872"
+  },
+  "word/der Prinz/exampleTranslation": {
+    "text": "The prince came on a white horse.",
+    "source": "799f63b2"
+  },
+  "word/der Prinz/meaning": {
+    "text": "the prince",
+    "source": "29f17f0a"
+  },
+  "word/der Riese/exampleTranslation": {
+    "text": "The giant was as big as a house.",
+    "source": "60d76ef3"
+  },
+  "word/der Riese/meaning": {
+    "text": "the giant",
+    "source": "0cba46d7"
+  },
+  "word/der Zauberer/exampleTranslation": {
+    "text": "The wizard wore a long cloak.",
+    "source": "ac68b039"
+  },
+  "word/der Zauberer/meaning": {
+    "text": "the wizard",
+    "source": "84fab87d"
+  },
+  "word/der Zwerg/exampleTranslation": {
+    "text": "The dwarfs worked all day long.",
+    "source": "4ab594bb"
+  },
+  "word/der Zwerg/meaning": {
+    "text": "the dwarf",
+    "source": "3ca71096"
+  },
+  "word/die Belohnung/exampleTranslation": {
+    "text": "The boy got a ring as a reward.",
+    "source": "91f2b848"
+  },
+  "word/die Belohnung/meaning": {
+    "text": "the reward",
+    "source": "8dbf0422"
+  },
+  "word/die Fee/exampleTranslation": {
+    "text": "The fairy helped the poor girl.",
+    "source": "04109545"
+  },
+  "word/die Fee/meaning": {
+    "text": "the fairy",
+    "source": "6b746ff3"
+  },
+  "word/die Hexe/exampleTranslation": {
+    "text": "The witch lived alone in the forest.",
+    "source": "b82e04d9"
+  },
+  "word/die Hexe/meaning": {
+    "text": "the witch",
+    "source": "4d1d53a2"
+  },
+  "word/die Königin/exampleTranslation": {
+    "text": "The queen spoke kindly to the people.",
+    "source": "f0cecc54"
+  },
+  "word/die Königin/meaning": {
+    "text": "the queen",
+    "source": "0ab35f95"
+  },
+  "word/die Prinzessin/exampleTranslation": {
+    "text": "The princess slept for a hundred years.",
+    "source": "3cd4d309"
+  },
+  "word/die Prinzessin/meaning": {
+    "text": "the princess",
+    "source": "1f9af82d"
+  },
+  "word/fliehen/exampleTranslation": {
+    "text": "The witch fled into the forest.",
+    "source": "98038f13"
+  },
+  "word/fliehen/meaning": {
+    "text": "to flee",
+    "source": "6ecc5cd0"
+  },
+  "word/sich verwandeln/exampleTranslation": {
+    "text": "The animal turned into a prince.",
+    "source": "d78ace4c"
+  },
+  "word/sich verwandeln/meaning": {
+    "text": "to turn (into something)",
+    "source": "7e61593d"
+  },
+  "word/zaubern/exampleTranslation": {
+    "text": "The old woman could do magic.",
+    "source": "925e8ef6"
+  },
+  "word/zaubern/meaning": {
+    "text": "to do magic",
+    "source": "2f27be6b"
   }
 }

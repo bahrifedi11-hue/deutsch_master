@@ -1,6 +1,374 @@
 {
+  "b1-28-relative-prepositions/examples/0/translation": {
+    "text": "This is the computer I work with every day.",
+    "source": "1b6e3be0"
+  },
+  "b1-28-relative-prepositions/examples/1/translation": {
+    "text": "The app everyone is talking about is free.",
+    "source": "1568e020"
+  },
+  "b1-28-relative-prepositions/examples/2/translation": {
+    "text": "The colleague we’re waiting for is stuck in traffic.",
+    "source": "a95fc2fa"
+  },
+  "b1-28-relative-prepositions/examples/3/translation": {
+    "text": "The bag my phone was in is gone.",
+    "source": "84fb8fab"
+  },
+  "b1-28-relative-prepositions/examples/4/translation": {
+    "text": "These are the friends I play online with.",
+    "source": "eb0a98fa"
+  },
+  "b1-28-relative-prepositions/exercises/0/explanation": {
+    "text": "[[mit]] + Dativ, and [[das Handy]] is neuter: [[dem]].",
+    "source": "ccde833f"
+  },
+  "b1-28-relative-prepositions/exercises/0/translation": {
+    "text": "The phone I take photos with is old.",
+    "source": "658b7ba2"
+  },
+  "b1-28-relative-prepositions/exercises/1/explanation": {
+    "text": "The verb is [[warten auf]], and the preposition comes first in the relative clause.",
+    "source": "4791b092"
+  },
+  "b1-28-relative-prepositions/exercises/1/translation": {
+    "text": "The letter I’m waiting for is coming tomorrow.",
+    "source": "7b8ca7c3"
+  },
+  "b1-28-relative-prepositions/exercises/2/explanation": {
+    "text": "The preposition [[bei]] comes before the pronoun at the start of the relative clause.",
+    "source": "387ceadb"
+  },
+  "b1-28-relative-prepositions/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-28-relative-prepositions/exercises/3/explanation": {
+    "text": "[[über den]] after the comma, and the verb [[sprechen]] before the second comma.",
+    "source": "b4fef8ee"
+  },
+  "b1-28-relative-prepositions/exercises/3/translation": {
+    "text": "The film we’re talking about is new.",
+    "source": "2760ec05"
+  },
+  "b1-28-relative-prepositions/exercises/4/prompt": {
+    "text": "Complete: [[Die Frau, ___ der ich telefoniert habe, war nett.]] (with)",
+    "source": "657c34e7"
+  },
+  "b1-28-relative-prepositions/quiz/0/translation": {
+    "text": "The colleagues I eat with are funny.",
+    "source": "56de7702"
+  },
+  "b1-28-relative-prepositions/quiz/1/translation": {
+    "text": "The topic we’re discussing is difficult.",
+    "source": "76054ecb"
+  },
+  "b1-28-relative-prepositions/quiz/2/prompt": {
+    "text": "Complete: [[Der Stuhl, ___ ich sitze, ist kaputt.]]",
+    "source": "65414d73"
+  },
+  "b1-28-relative-prepositions/quiz/3/prompt": {
+    "text": "Join the two sentences: [[Das ist Lena. Ich habe mich in sie verliebt.]]",
+    "source": "66b6a57b"
+  },
+  "b1-28-relative-prepositions/quiz/4/translation": {
+    "text": "The program he works with is free.",
+    "source": "b0144bb5"
+  },
+  "b1-28-relative-prepositions/sections/0/body": {
+    "text": "If the verb in the relative clause needs a preposition, the preposition comes first in the clause, followed by the pronoun.\nIn English it can go at the end (“the device I work with”); in German it always goes at the front.",
+    "source": "cd31530e"
+  },
+  "b1-28-relative-prepositions/sections/0/phrases/0/translation": {
+    "text": "the device I work with",
+    "source": "90820d2a"
+  },
+  "b1-28-relative-prepositions/sections/0/phrases/1/translation": {
+    "text": "the battery I’m waiting for",
+    "source": "b6f9e1bb"
+  },
+  "b1-28-relative-prepositions/sections/0/title": {
+    "text": "The preposition first",
+    "source": "b6350ab3"
+  },
+  "b1-28-relative-prepositions/sections/1/body": {
+    "text": "The preposition decides the case: [[mit, von, aus, bei, zu]] take the Dativ, [[für, ohne, um]] the Akkusativ.\nWith [[in, an, auf, über]]: Dativ for a place ([[Wo?]]), Akkusativ for a direction ([[Wohin?]]):",
+    "source": "0cbb61ec"
+  },
+  "b1-28-relative-prepositions/sections/1/phrases/0/translation": {
+    "text": "the company she works for",
+    "source": "0f33a29c"
+  },
+  "b1-28-relative-prepositions/sections/1/phrases/1/translation": {
+    "text": "the program I paid for",
+    "source": "ca33daa3"
+  },
+  "b1-28-relative-prepositions/sections/1/phrases/2/translation": {
+    "text": "the folder the photos are in",
+    "source": "ac16bf5a"
+  },
+  "b1-28-relative-prepositions/sections/1/title": {
+    "text": "Which case?",
+    "source": "1d842b26"
+  },
+  "b1-28-relative-prepositions/sections/2/body": {
+    "text": "We keep the verb’s preposition and its case (lessons 22 and 23):\n[[das Problem, über das wir gesprochen haben]] (the problem we talked about)\n[[der Kurs, an dem ich teilnehme]] (the course I’m taking part in)",
+    "source": "f531cba1"
+  },
+  "b1-28-relative-prepositions/sections/2/title": {
+    "text": "With verbs that take a preposition",
+    "source": "1184f8e6"
+  },
+  "b1-28-relative-prepositions/support/0/explanation": {
+    "text": "[[für]] + Akkusativ, masculine: [[den]].",
+    "source": "0591adb4"
+  },
+  "b1-28-relative-prepositions/support/0/translation": {
+    "text": "The friend I’m buying the present for is turning thirty.",
+    "source": "e6acb6a3"
+  },
+  "b1-28-relative-prepositions/support/1/explanation": {
+    "text": "A place ([[Wo?]]) with [[in]] + Dativ, feminine: [[der]].",
+    "source": "a13efc83"
+  },
+  "b1-28-relative-prepositions/support/1/translation": {
+    "text": "The town I live in is small.",
+    "source": "60235303"
+  },
+  "b1-28-relative-prepositions/support/10/prompt": {
+    "text": "Complete: [[Das Kind, ___ das sie sich kümmert, ist krank.]]",
+    "source": "c067a95e"
+  },
+  "b1-28-relative-prepositions/support/11/explanation": {
+    "text": "The preposition [[mit]] is at the start of the relative clause, and the pronoun is in the Dativ.",
+    "source": "0566a198"
+  },
+  "b1-28-relative-prepositions/support/11/prompt": {
+    "text": "Join the two sentences: [[Das ist der Stift. Ich schreibe mit dem Stift.]]",
+    "source": "fc581001"
+  },
+  "b1-28-relative-prepositions/support/12/translation": {
+    "text": "The dog she’s afraid of is small.",
+    "source": "3f31e386"
+  },
+  "b1-28-relative-prepositions/support/13/explanation": {
+    "text": "[[auf die]] right after the comma, and the verb [[warte]] at the end of the relative clause.",
+    "source": "d1b951bf"
+  },
+  "b1-28-relative-prepositions/support/13/translation": {
+    "text": "The answer I’m waiting for is important.",
+    "source": "b3efdc23"
+  },
+  "b1-28-relative-prepositions/support/14/explanation": {
+    "text": "The verb is [[denken an]], and the person I’m thinking of is the friend.",
+    "source": "5dad9894"
+  },
+  "b1-28-relative-prepositions/support/14/prompt": {
+    "text": "What is the original sentence?",
+    "source": "9b27eb38"
+  },
+  "b1-28-relative-prepositions/support/2/explanation": {
+    "text": "[[das Haus]] is neuter, and [[in]] for a place takes the Dativ: [[dem]].",
+    "source": "0511643f"
+  },
+  "b1-28-relative-prepositions/support/2/prompt": {
+    "text": "Complete: [[Das Haus, in ___ wir wohnen, ist alt.]]",
+    "source": "c7242c68"
+  },
+  "b1-28-relative-prepositions/support/3/explanation": {
+    "text": "[[mit]] + dative, and [[der Zug]] is masculine: [[dem]].",
+    "source": "03485001"
+  },
+  "b1-28-relative-prepositions/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-28-relative-prepositions/support/4/explanation": {
+    "text": "[[von]] + Dativ, plural: [[denen]].",
+    "source": "4d221428"
+  },
+  "b1-28-relative-prepositions/support/4/translation": {
+    "text": "The people I told you about are coming today.",
+    "source": "2e7c6d6f"
+  },
+  "b1-28-relative-prepositions/support/5/explanation": {
+    "text": "A direction ([[Wohin?]]): [[in]] + Akkusativ: [[in die]].",
+    "source": "87b95520"
+  },
+  "b1-28-relative-prepositions/support/5/translation": {
+    "text": "The school she goes to is big.",
+    "source": "0ea5d121"
+  },
+  "b1-28-relative-prepositions/support/6/explanation": {
+    "text": "A place: [[in]] + Dativ, masculine: [[dem]].",
+    "source": "b1ac379c"
+  },
+  "b1-28-relative-prepositions/support/6/translation": {
+    "text": "The cupboard the books are in is made of wood.",
+    "source": "8b1aee18"
+  },
+  "b1-28-relative-prepositions/support/7/translation": {
+    "text": "The course I’m taking part in starts at eight.",
+    "source": "711a78b0"
+  },
+  "b1-28-relative-prepositions/support/8/translation": {
+    "text": "The trip I’m looking forward to starts tomorrow.",
+    "source": "72b1f42c"
+  },
+  "b1-28-relative-prepositions/support/9/explanation": {
+    "text": "[[das Gerät, mit dem ich arbeite]]: first the preposition, then the pronoun.",
+    "source": "5789c771"
+  },
+  "b1-28-relative-prepositions/support/9/prompt": {
+    "text": "Where does the preposition go?",
+    "source": "76ad7165"
+  },
   "b1-28-relative-prepositions/title": {
     "text": "Devices and technology: relative pronouns with prepositions",
     "source": "1ec17598"
+  },
+  "word/abstürzen/exampleTranslation": {
+    "text": "The program has crashed yet again.",
+    "source": "90909085"
+  },
+  "word/abstürzen/meaning": {
+    "text": "to crash (of a program)",
+    "source": "f86f0237"
+  },
+  "word/aufladen/exampleTranslation": {
+    "text": "I still have to charge my phone.",
+    "source": "f5c0b304"
+  },
+  "word/aufladen/meaning": {
+    "text": "to charge (a battery)",
+    "source": "be6d9ba0"
+  },
+  "word/das Gerät/exampleTranslation": {
+    "text": "This device is very easy to use.",
+    "source": "d8fdfcc0"
+  },
+  "word/das Gerät/meaning": {
+    "text": "the device",
+    "source": "862e7d96"
+  },
+  "word/das Ladekabel/exampleTranslation": {
+    "text": "Have you got a charging cable with you?",
+    "source": "4acabd50"
+  },
+  "word/das Ladekabel/meaning": {
+    "text": "the charging cable",
+    "source": "4d2a7e83"
+  },
+  "word/das Update/exampleTranslation": {
+    "text": "The update takes ten minutes.",
+    "source": "24b16901"
+  },
+  "word/das Update/meaning": {
+    "text": "the update",
+    "source": "81b25047"
+  },
+  "word/der Benutzername/exampleTranslation": {
+    "text": "I’ve forgotten my username.",
+    "source": "b741ea4a"
+  },
+  "word/der Benutzername/meaning": {
+    "text": "the username",
+    "source": "32896ad9"
+  },
+  "word/der Lautsprecher/exampleTranslation": {
+    "text": "The left speaker is broken.",
+    "source": "d80b5f15"
+  },
+  "word/der Lautsprecher/meaning": {
+    "text": "the loudspeaker",
+    "source": "2a5f8d06"
+  },
+  "word/der Router/exampleTranslation": {
+    "text": "Switch the router off and on again!",
+    "source": "7e5b2b59"
+  },
+  "word/der Router/meaning": {
+    "text": "the router",
+    "source": "a143a9f1"
+  },
+  "word/der Speicher/exampleTranslation": {
+    "text": "My phone’s memory is full.",
+    "source": "7027b4a6"
+  },
+  "word/der Speicher/meaning": {
+    "text": "the memory, the storage",
+    "source": "f85011f2"
+  },
+  "word/die Datei/exampleTranslation": {
+    "text": "I can’t open the file.",
+    "source": "e5775b64"
+  },
+  "word/die Datei/meaning": {
+    "text": "the file",
+    "source": "31c7813b"
+  },
+  "word/die Einstellung/exampleTranslation": {
+    "text": "You can change the language in the settings.",
+    "source": "a298172f"
+  },
+  "word/die Einstellung/meaning": {
+    "text": "the setting",
+    "source": "050dbc73"
+  },
+  "word/die Fehlermeldung/exampleTranslation": {
+    "text": "There’s an error message on the screen.",
+    "source": "7caaa127"
+  },
+  "word/die Fehlermeldung/meaning": {
+    "text": "the error message",
+    "source": "0469a3b6"
+  },
+  "word/die Festplatte/exampleTranslation": {
+    "text": "All the photos are on the hard drive.",
+    "source": "acd432e0"
+  },
+  "word/die Festplatte/meaning": {
+    "text": "the hard drive",
+    "source": "155f89bc"
+  },
+  "word/die Software/exampleTranslation": {
+    "text": "The new software works well.",
+    "source": "54ed5089"
+  },
+  "word/die Software/meaning": {
+    "text": "the software",
+    "source": "f9a6fdd4"
+  },
+  "word/hochladen/exampleTranslation": {
+    "text": "You can upload the picture here.",
+    "source": "a398af43"
+  },
+  "word/hochladen/meaning": {
+    "text": "to upload",
+    "source": "0f2bb245"
+  },
+  "word/installieren/exampleTranslation": {
+    "text": "He’s installing a new program.",
+    "source": "8c69bdbf"
+  },
+  "word/installieren/meaning": {
+    "text": "to install",
+    "source": "8d449380"
+  },
+  "word/sichern/exampleTranslation": {
+    "text": "I back up my data every week.",
+    "source": "346221ec"
+  },
+  "word/sichern/meaning": {
+    "text": "to back up",
+    "source": "5e075f79"
+  },
+  "word/verbinden/exampleTranslation": {
+    "text": "Connect the cable to the TV!",
+    "source": "34d72418"
+  },
+  "word/verbinden/meaning": {
+    "text": "to connect",
+    "source": "ea917401"
   }
 }

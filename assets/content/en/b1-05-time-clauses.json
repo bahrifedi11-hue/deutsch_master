@@ -1,18 +1,422 @@
 {
-  "b1-05-time-clauses/title": {
-    "text": "A fresh start in a new country: time clauses",
-    "source": "04c3c643"
+  "b1-05-time-clauses/examples/0/translation": {
+    "text": "After I had passed the exam, I celebrated with friends.",
+    "source": "fbaa85ce"
   },
-  "b1-05-time-clauses/sections/2/title": {
-    "text": "Word order",
-    "source": "f391cf2f"
+  "b1-05-time-clauses/examples/1/translation": {
+    "text": "Before we moved, we looked for a flat for a long time.",
+    "source": "2ac2964a"
+  },
+  "b1-05-time-clauses/examples/2/translation": {
+    "text": "Since she started working in Bonn, we rarely see each other.",
+    "source": "a8ed3b80"
+  },
+  "b1-05-time-clauses/examples/3/translation": {
+    "text": "I’ll stay with you until the doctor comes.",
+    "source": "8acfb4df"
+  },
+  "b1-05-time-clauses/examples/4/translation": {
+    "text": "After we had moved in, we got to know the neighbours.",
+    "source": "e497d417"
+  },
+  "b1-05-time-clauses/exercises/0/explanation": {
+    "text": "The main clause is in the past, so after [[nachdem]] comes the Plusquamperfekt: [[gegessen hatte]].",
+    "source": "0cee02f4"
+  },
+  "b1-05-time-clauses/exercises/0/translation": {
+    "text": "After I had eaten, I went for a walk.",
+    "source": "9e16efa0"
+  },
+  "b1-05-time-clauses/exercises/1/explanation": {
+    "text": "The waiting goes on until the bus comes: [[bis]].",
+    "source": "6dc67117"
+  },
+  "b1-05-time-clauses/exercises/1/prompt": {
+    "text": "Which connector fits? [[Warte hier, ___ der Bus kommt!]]",
+    "source": "4664dcbe"
+  },
+  "b1-05-time-clauses/exercises/2/explanation": {
+    "text": "before: [[bevor]].",
+    "source": "4340416b"
+  },
+  "b1-05-time-clauses/exercises/2/translation": {
+    "text": "Before I moved to Vienna, I lived in Tunis.",
+    "source": "19296c9b"
+  },
+  "b1-05-time-clauses/exercises/3/explanation": {
+    "text": "The verb [[wohne]] is before the comma and the verb [[lerne]] right after it.",
+    "source": "5a9efaba"
+  },
+  "b1-05-time-clauses/exercises/3/translation": {
+    "text": "Since I’ve been living here, I’ve been learning German.",
+    "source": "9cca55a9"
+  },
+  "b1-05-time-clauses/exercises/4/explanation": {
+    "text": "[[ankommen]] with [[sein]]: [[angekommen waren]].",
+    "source": "ab84e4fc"
+  },
+  "b1-05-time-clauses/exercises/4/prompt": {
+    "text": "Complete: [[Nachdem wir angekommen ___, tranken wir Tee.]] (sein)",
+    "source": "1f688611"
+  },
+  "b1-05-time-clauses/quiz/0/translation": {
+    "text": "After the last guest had left, we tidied up.",
+    "source": "5e20b066"
   },
   "b1-05-time-clauses/quiz/1/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "b1-05-time-clauses/quiz/2/translation": {
+    "text": "Before you go, please turn off the light!",
+    "source": "5ce08bb4"
+  },
+  "b1-05-time-clauses/quiz/3/translation": {
+    "text": "Since he started working in Cologne, we rarely see him.",
+    "source": "c5cbf218"
+  },
+  "b1-05-time-clauses/quiz/4/translation": {
+    "text": "I’ll stay here until you come back.",
+    "source": "2ce4d8a0"
+  },
+  "b1-05-time-clauses/sections/0/body": {
+    "text": "What follows [[nachdem]] happened first. If the main clause is in the past, we use the Plusquamperfekt with it:\n[[Nachdem ich angekommen war, rief ich meine Eltern an.]]\nIf it is in the present, we use the Perfekt:\n[[Nachdem ich gegessen habe, lerne ich Deutsch.]]",
+    "source": "38d5ab6c"
+  },
+  "b1-05-time-clauses/sections/0/title": {
+    "text": "nachdem: after",
+    "source": "c206f077"
+  },
+  "b1-05-time-clauses/sections/1/body": {
+    "text": "With these connectors we don’t need the Plusquamperfekt:",
+    "source": "dbc80828"
+  },
+  "b1-05-time-clauses/sections/1/phrases/0/translation": {
+    "text": "Before I came to Germany, I learned German.",
+    "source": "0427cc40"
+  },
+  "b1-05-time-clauses/sections/1/phrases/1/translation": {
+    "text": "Wait until I’m back!",
+    "source": "cdc14c54"
+  },
+  "b1-05-time-clauses/sections/1/phrases/2/translation": {
+    "text": "Since I’ve been living here, I’ve been cycling. (It’s still true: present tense)",
+    "source": "805a349f"
+  },
+  "b1-05-time-clauses/sections/1/title": {
+    "text": "bevor, bis and seitdem",
+    "source": "58fcee0e"
+  },
+  "b1-05-time-clauses/sections/2/body": {
+    "text": "The conjugated verb goes at the end of the subordinate clause. If we start with that clause, the main verb comes right after the comma:\n[[Bevor ich gehe, trinke ich einen Kaffee.]]\n[[Ich trinke einen Kaffee, bevor ich gehe.]]",
+    "source": "b351e17b"
+  },
+  "b1-05-time-clauses/sections/2/title": {
+    "text": "Word order",
+    "source": "f391cf2f"
+  },
+  "b1-05-time-clauses/support/0/explanation": {
+    "text": "[[finden]] with [[haben]]: [[gefunden hatten]].",
+    "source": "cbd4a2ee"
+  },
+  "b1-05-time-clauses/support/0/translation": {
+    "text": "After we had found the flat, we celebrated.",
+    "source": "23595ae2"
+  },
+  "b1-05-time-clauses/support/1/answer": {
+    "text": "He finished the course",
+    "source": "b55b142b"
+  },
+  "b1-05-time-clauses/support/1/distractors/0": {
+    "text": "He found a job",
+    "source": "7216878e"
+  },
+  "b1-05-time-clauses/support/1/distractors/1": {
+    "text": "Both happened at the same time",
+    "source": "ce4a1bf9"
+  },
+  "b1-05-time-clauses/support/1/explanation": {
+    "text": "What follows [[nachdem]] happens first.",
+    "source": "bdac996c"
+  },
+  "b1-05-time-clauses/support/1/prompt": {
+    "text": "What happened first?",
+    "source": "d8c286c9"
+  },
+  "b1-05-time-clauses/support/10/explanation": {
+    "text": "[[koche]] at the end of the subordinate clause and [[kaufe]] right after the comma.",
+    "source": "fb3df7cf"
+  },
+  "b1-05-time-clauses/support/10/translation": {
+    "text": "Before I cook, I go shopping.",
+    "source": "8310e18f"
+  },
+  "b1-05-time-clauses/support/11/explanation": {
+    "text": "It is still going on, so we use the present: [[schlafe ich]].",
+    "source": "c3725f23"
+  },
+  "b1-05-time-clauses/support/11/translation": {
+    "text": "Since I’ve been doing sport, I’ve been sleeping better.",
+    "source": "a76d8045"
+  },
+  "b1-05-time-clauses/support/12/answer": {
+    "text": "for something that began in the past and is still going on",
+    "source": "64aae664"
+  },
+  "b1-05-time-clauses/support/12/distractors/0": {
+    "text": "for something that will happen tomorrow",
+    "source": "b5c102ad"
+  },
+  "b1-05-time-clauses/support/12/distractors/1": {
+    "text": "for something that happened once and is over",
+    "source": "1c87b604"
+  },
+  "b1-05-time-clauses/support/12/explanation": {
+    "text": "[[Seitdem ich hier wohne, …]]: I still live here.",
+    "source": "b0569247"
+  },
+  "b1-05-time-clauses/support/12/prompt": {
+    "text": "When do we use [[seitdem]]?",
+    "source": "73f62e09"
+  },
+  "b1-05-time-clauses/support/13/explanation": {
+    "text": "since: [[seitdem]].",
+    "source": "e11b28cd"
+  },
+  "b1-05-time-clauses/support/13/prompt": {
+    "text": "Complete: [[___ wir ein Kind haben, schlafen wir wenig.]] (since)",
+    "source": "1b48619c"
+  },
+  "b1-05-time-clauses/support/14/explanation": {
+    "text": "[[ist]] at the end of the subordinate clause and [[lacht]] after the comma.",
+    "source": "9e6ff678"
+  },
   "b1-05-time-clauses/support/14/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "b1-05-time-clauses/support/2/explanation": {
+    "text": "[[aufstehen]] with [[sein]]: [[aufgestanden war]].",
+    "source": "b0dc3e4d"
+  },
+  "b1-05-time-clauses/support/2/prompt": {
+    "text": "Complete: [[Nachdem ich aufgestanden ___, machte ich Frühstück.]] (sein)",
+    "source": "c6acbdfc"
+  },
+  "b1-05-time-clauses/support/3/explanation": {
+    "text": "The main clause is in the present ([[gehe]]), so we use the Perfekt: [[gegessen habe]].",
+    "source": "74d42dc6"
+  },
+  "b1-05-time-clauses/support/3/prompt": {
+    "text": "Complete (present): [[Nachdem ich gegessen ___, gehe ich los.]]",
+    "source": "2b8fc3b0"
+  },
+  "b1-05-time-clauses/support/4/explanation": {
+    "text": "[[war]] at the end of the subordinate clause, then [[weinte]] straight after.",
+    "source": "aea5e373"
+  },
+  "b1-05-time-clauses/support/4/translation": {
+    "text": "After he had gone, she cried.",
+    "source": "db446179"
+  },
+  "b1-05-time-clauses/support/5/explanation": {
+    "text": "First the arrival, then the call: [[nachdem]].",
+    "source": "3157611b"
+  },
+  "b1-05-time-clauses/support/5/translation": {
+    "text": "After she had arrived, she phoned her mother.",
+    "source": "93231a1f"
+  },
+  "b1-05-time-clauses/support/6/answer": {
+    "text": "before",
+    "source": "08e28663"
+  },
+  "b1-05-time-clauses/support/6/distractors/0": {
+    "text": "after",
+    "source": "9ba4a717"
+  },
+  "b1-05-time-clauses/support/6/distractors/1": {
+    "text": "since",
+    "source": "5b881a8a"
+  },
+  "b1-05-time-clauses/support/6/explanation": {
+    "text": "[[Bevor ich schlafe, lese ich.]]: first I read, then I sleep.",
+    "source": "dfaa8a2e"
+  },
+  "b1-05-time-clauses/support/6/prompt": {
+    "text": "What does [[bevor]] mean?",
+    "source": "d2da15cb"
+  },
+  "b1-05-time-clauses/support/7/explanation": {
+    "text": "First wash your hands, then eat: [[bevor]].",
+    "source": "46ded750"
+  },
+  "b1-05-time-clauses/support/7/translation": {
+    "text": "Wash your hands before you eat!",
+    "source": "832c95be"
+  },
+  "b1-05-time-clauses/support/8/explanation": {
+    "text": "The waiting lasted until the rain ended: [[bis]].",
+    "source": "40b35038"
+  },
+  "b1-05-time-clauses/support/8/translation": {
+    "text": "We waited until the rain stopped.",
+    "source": "844b770f"
+  },
+  "b1-05-time-clauses/support/9/explanation": {
+    "text": "until: [[bis]].",
+    "source": "ceb9ea28"
+  },
+  "b1-05-time-clauses/support/9/prompt": {
+    "text": "Complete: [[Ich übe, ___ ich es kann.]] (until)",
+    "source": "13a56122"
+  },
+  "b1-05-time-clauses/title": {
+    "text": "A fresh start in a new country: time clauses",
+    "source": "04c3c643"
+  },
+  "word/allmählich/exampleTranslation": {
+    "text": "Gradually I understood people better.",
+    "source": "89d1a1e4"
+  },
+  "word/allmählich/meaning": {
+    "text": "gradually",
+    "source": "99d82384"
+  },
+  "word/anfangs/exampleTranslation": {
+    "text": "At first I didn’t know anyone here.",
+    "source": "fe359f20"
+  },
+  "word/anfangs/meaning": {
+    "text": "at first",
+    "source": "9cd12fb8"
+  },
+  "word/befremdlich/exampleTranslation": {
+    "text": "In the beginning I found some rules strange.",
+    "source": "11ba4696"
+  },
+  "word/befremdlich/meaning": {
+    "text": "strange, disconcerting",
+    "source": "877cf802"
+  },
+  "word/bevor/exampleTranslation": {
+    "text": "Before I go shopping, I write a list.",
+    "source": "74d4059f"
+  },
+  "word/bevor/meaning": {
+    "text": "before",
+    "source": "08e28663"
+  },
+  "word/die Anpassung/exampleTranslation": {
+    "text": "Adapting took a few months.",
+    "source": "e4ce89ec"
+  },
+  "word/die Anpassung/meaning": {
+    "text": "the adaptation",
+    "source": "0ce61330"
+  },
+  "word/die Einreise/exampleTranslation": {
+    "text": "We needed a visa to enter the country.",
+    "source": "771f7a67"
+  },
+  "word/die Einreise/meaning": {
+    "text": "the entry (into a country)",
+    "source": "d87c756d"
+  },
+  "word/die Sehnsucht/exampleTranslation": {
+    "text": "I often longed for my family.",
+    "source": "51d04aaf"
+  },
+  "word/die Sehnsucht/meaning": {
+    "text": "the longing",
+    "source": "f4736353"
+  },
+  "word/die Umstellung/exampleTranslation": {
+    "text": "The move was a big change for everyone.",
+    "source": "310bdf19"
+  },
+  "word/die Umstellung/meaning": {
+    "text": "the big change, the adjustment",
+    "source": "02f48f32"
+  },
+  "word/mittlerweile/exampleTranslation": {
+    "text": "By now I speak German well.",
+    "source": "699a661a"
+  },
+  "word/mittlerweile/meaning": {
+    "text": "by now, meanwhile",
+    "source": "ccc41d44"
+  },
+  "word/nachdem/exampleTranslation": {
+    "text": "After I had showered, I went to bed.",
+    "source": "19e21276"
+  },
+  "word/nachdem/meaning": {
+    "text": "after",
+    "source": "9ba4a717"
+  },
+  "word/seitdem/exampleTranslation": {
+    "text": "Since I’ve been living here, I’ve made lots of friends.",
+    "source": "64ead729"
+  },
+  "word/seitdem/meaning": {
+    "text": "since (a point in time)",
+    "source": "5b881a8a"
+  },
+  "word/sich anpassen/exampleTranslation": {
+    "text": "The children adapted quickly.",
+    "source": "ea5aa99e"
+  },
+  "word/sich anpassen/meaning": {
+    "text": "to adapt",
+    "source": "8365b833"
+  },
+  "word/sich einleben/exampleTranslation": {
+    "text": "We have settled in well in Hamburg.",
+    "source": "bd0719eb"
+  },
+  "word/sich einleben/meaning": {
+    "text": "to settle in",
+    "source": "3898f318"
+  },
+  "word/sich gewöhnen/exampleTranslation": {
+    "text": "I’ve got used to the weather.",
+    "source": "f6705287"
+  },
+  "word/sich gewöhnen/meaning": {
+    "text": "to get used (to)",
+    "source": "8c210fdc"
+  },
+  "word/sich zurechtfinden/exampleTranslation": {
+    "text": "I soon found my way around the new city.",
+    "source": "785d3fe7"
+  },
+  "word/sich zurechtfinden/meaning": {
+    "text": "to find one’s way around",
+    "source": "ae1d502a"
+  },
+  "word/ungewohnt/exampleTranslation": {
+    "text": "Having dinner so early was unusual for us.",
+    "source": "3b067b6c"
+  },
+  "word/ungewohnt/meaning": {
+    "text": "unfamiliar, not what one is used to",
+    "source": "1a41f642"
+  },
+  "word/vertraut/exampleTranslation": {
+    "text": "After a year the city was familiar to me.",
+    "source": "2df997a9"
+  },
+  "word/vertraut/meaning": {
+    "text": "familiar",
+    "source": "53e2d028"
+  },
+  "word/zunächst/exampleTranslation": {
+    "text": "At first we lived with friends, then we found a flat.",
+    "source": "47eb739e"
+  },
+  "word/zunächst/meaning": {
+    "text": "initially, first of all",
+    "source": "c830e5c8"
   }
 }

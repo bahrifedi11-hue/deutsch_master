@@ -1,6 +1,390 @@
 {
+  "b1-21-je-desto/examples/0/translation": {
+    "text": "The fresher the fruit is, the better it tastes.",
+    "source": "95e2690c"
+  },
+  "b1-21-je-desto/examples/1/translation": {
+    "text": "The more sugar you eat, the thirstier you get.",
+    "source": "160fba55"
+  },
+  "b1-21-je-desto/examples/2/translation": {
+    "text": "The older he gets, the more healthily he cooks.",
+    "source": "6328ba66"
+  },
+  "b1-21-je-desto/examples/3/translation": {
+    "text": "The less I sleep, the more I eat.",
+    "source": "b428aaf3"
+  },
+  "b1-21-je-desto/examples/4/translation": {
+    "text": "When should I come? – The sooner, the better.",
+    "source": "62208248"
+  },
+  "b1-21-je-desto/exercises/0/explanation": {
+    "text": "After the clause with [[je]] comes [[desto]] with a comparative.",
+    "source": "c19620b5"
+  },
+  "b1-21-je-desto/exercises/0/translation": {
+    "text": "The more you practise, the better you get.",
+    "source": "78f57e56"
+  },
+  "b1-21-je-desto/exercises/1/explanation": {
+    "text": "After [[je]] we use the Komparativ: [[wärmer]].",
+    "source": "b79a128e"
+  },
+  "b1-21-je-desto/exercises/1/translation": {
+    "text": "The warmer the weather is, the more we drink.",
+    "source": "1e1631cf"
+  },
+  "b1-21-je-desto/exercises/2/explanation": {
+    "text": "The verb is at the end of the first part and right after the comparative in the second.",
+    "source": "d4e695eb"
+  },
+  "b1-21-je-desto/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-21-je-desto/exercises/3/explanation": {
+    "text": "[[je älter … ist]], then [[desto härter]], then [[wird]].",
+    "source": "38dc966b"
+  },
+  "b1-21-je-desto/exercises/3/translation": {
+    "text": "The older the bread is, the harder it gets.",
+    "source": "941b83f4"
+  },
+  "b1-21-je-desto/exercises/4/explanation": {
+    "text": "A short common sentence: [[je …, desto …]].",
+    "source": "dea03441"
+  },
+  "b1-21-je-desto/exercises/4/prompt": {
+    "text": "Complete: [[Je schneller, ___ besser!]]",
+    "source": "1607ecec"
+  },
+  "b1-21-je-desto/quiz/0/translation": {
+    "text": "The more slowly you walk, the longer you take.",
+    "source": "b6c86517"
+  },
+  "b1-21-je-desto/quiz/1/prompt": {
+    "text": "Complete: [[Je mehr ich lese, desto ___.]]",
+    "source": "f89bca63"
+  },
+  "b1-21-je-desto/quiz/2/translation": {
+    "text": "The more expensive the restaurant, the smaller the portions!",
+    "source": "716447aa"
+  },
+  "b1-21-je-desto/quiz/3/translation": {
+    "text": "The more salt there is in the food, the better I like it. (gut)",
+    "source": "5e059aee"
+  },
+  "b1-21-je-desto/quiz/4/translation": {
+    "text": "The later it gets, the more tired I am.",
+    "source": "159d2175"
+  },
+  "b1-21-je-desto/sections/0/body": {
+    "text": "[[je]] + comparative + subordinate clause (verb at the end), then [[desto]] + comparative + verb straight after.\nYou can use [[umso]] instead of [[desto]] with the same meaning.",
+    "source": "2bf245f6"
+  },
+  "b1-21-je-desto/sections/0/phrases/0/translation": {
+    "text": "The more vegetables you eat, the healthier you are.",
+    "source": "42e8a35d"
+  },
+  "b1-21-je-desto/sections/0/phrases/1/translation": {
+    "text": "The longer I wait, the more nervous I get.",
+    "source": "3e204f8c"
+  },
+  "b1-21-je-desto/sections/0/title": {
+    "text": "The form",
+    "source": "8f398974"
+  },
+  "b1-21-je-desto/sections/1/body": {
+    "text": "After both [[je]] and [[desto]] we use the Komparativ, not the plain adjective:",
+    "source": "7ed26351"
+  },
+  "b1-21-je-desto/sections/1/phrases/0/translation": {
+    "text": "special forms",
+    "source": "4a7352ed"
+  },
+  "b1-21-je-desto/sections/1/phrases/1/translation": {
+    "text": "with an Umlaut",
+    "source": "c40a7aac"
+  },
+  "b1-21-je-desto/sections/1/title": {
+    "text": "Always the comparative",
+    "source": "9fefc3e0"
+  },
+  "b1-21-je-desto/sections/2/body": {
+    "text": "In the first part the verb is at the end. In the second part the verb comes after the comparative, then the subject:\n[[Je schneller du isst, desto später merkst du, dass du satt bist.]]",
+    "source": "c777e4a2"
+  },
+  "b1-21-je-desto/sections/2/title": {
+    "text": "The order",
+    "source": "b810cd69"
+  },
+  "b1-21-je-desto/sections/3/body": {
+    "text": "Some short common sentences need no verb: [[Je früher, desto besser.]] (the sooner, the better).",
+    "source": "dd49a34f"
+  },
+  "b1-21-je-desto/sections/3/title": {
+    "text": "Without a verb",
+    "source": "4cccdaa3"
+  },
+  "b1-21-je-desto/support/0/explanation": {
+    "text": "After [[je]] always the Komparativ: [[größer]].",
+    "source": "75d2af10"
+  },
+  "b1-21-je-desto/support/0/translation": {
+    "text": "The bigger the child gets, the more it eats.",
+    "source": "12e39f01"
+  },
+  "b1-21-je-desto/support/1/explanation": {
+    "text": "[[gut → besser]]: a special form.",
+    "source": "a44f0f88"
+  },
+  "b1-21-je-desto/support/1/prompt": {
+    "text": "Write the comparative: [[Je gesünder ich esse, desto ___ fühle ich mich.]] (gut)",
+    "source": "eb1a67ca"
+  },
+  "b1-21-je-desto/support/10/explanation": {
+    "text": "The second part starts with [[desto]].",
+    "source": "3159c68a"
+  },
+  "b1-21-je-desto/support/10/translation": {
+    "text": "The more water you drink, the better.",
+    "source": "7d240c67"
+  },
+  "b1-21-je-desto/support/11/prompt": {
+    "text": "Which word means the same as [[desto]]?",
+    "source": "b742f3d1"
+  },
+  "b1-21-je-desto/support/12/explanation": {
+    "text": "[[je]] + Komparativ in the first part.",
+    "source": "0709fa80"
+  },
+  "b1-21-je-desto/support/12/prompt": {
+    "text": "Complete: [[___ kleiner die Stücke sind, desto schneller sind sie gar.]] (the …)",
+    "source": "91eb3708"
+  },
+  "b1-21-je-desto/support/13/explanation": {
+    "text": "The sooner, the better.",
+    "source": "0de07d9f"
+  },
+  "b1-21-je-desto/support/13/prompt": {
+    "text": "What does [[Je früher, desto besser.]] mean?",
+    "source": "132cc0f1"
+  },
+  "b1-21-je-desto/support/14/explanation": {
+    "text": "A short sentence without a verb: [[je … desto]].",
+    "source": "cc1834e0"
+  },
+  "b1-21-je-desto/support/14/translation": {
+    "text": "The more practice, the fewer mistakes.",
+    "source": "c582f450"
+  },
+  "b1-21-je-desto/support/2/explanation": {
+    "text": "The comparative in both parts: [[wärmer]] and [[weniger]].",
+    "source": "b996252d"
+  },
+  "b1-21-je-desto/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-21-je-desto/support/3/explanation": {
+    "text": "Komparativ with an Umlaut: [[stark → stärker]].",
+    "source": "c155eed3"
+  },
+  "b1-21-je-desto/support/3/translation": {
+    "text": "The more often I swim, the stronger I get.",
+    "source": "cb160c35"
+  },
+  "b1-21-je-desto/support/4/prompt": {
+    "text": "Complete: [[Je ___ Geld man hat, desto mehr gibt man aus.]] (viel)",
+    "source": "13f57db5"
+  },
+  "b1-21-je-desto/support/5/explanation": {
+    "text": "After the comparative comes the verb straight away, then the subject.",
+    "source": "6e9f296f"
+  },
+  "b1-21-je-desto/support/5/prompt": {
+    "text": "Where does the verb go after [[desto besser]]?",
+    "source": "bce899f9"
+  },
+  "b1-21-je-desto/support/6/explanation": {
+    "text": "The verb comes right after [[ruhiger]], and with [[ich]]: [[schlafe]].",
+    "source": "f703f470"
+  },
+  "b1-21-je-desto/support/6/translation": {
+    "text": "The less stress I have, the more peacefully I sleep.",
+    "source": "0879652a"
+  },
+  "b1-21-je-desto/support/7/explanation": {
+    "text": "The verb [[isst]] is before the comma, and [[wird]] comes after [[dicker]].",
+    "source": "bb0125a3"
+  },
+  "b1-21-je-desto/support/7/translation": {
+    "text": "The more he eats, the fatter he gets.",
+    "source": "7ce46c8a"
+  },
+  "b1-21-je-desto/support/8/explanation": {
+    "text": "The verb is at the end of the first part and after the comparative in the second.",
+    "source": "1be5aa37"
+  },
+  "b1-21-je-desto/support/8/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-21-je-desto/support/9/explanation": {
+    "text": "[[wartest]] at the end of the first part, then [[desto kälter wird]].",
+    "source": "66b82ab6"
+  },
+  "b1-21-je-desto/support/9/translation": {
+    "text": "The longer you wait, the colder the soup gets.",
+    "source": "8e33dfcf"
+  },
   "b1-21-je-desto/title": {
     "text": "Healthy eating: the more … the more",
     "source": "852f4523"
+  },
+  "word/ausgewogen/exampleTranslation": {
+    "text": "A balanced diet keeps you healthy.",
+    "source": "81e4723e"
+  },
+  "word/ausgewogen/meaning": {
+    "text": "balanced",
+    "source": "4fd6f214"
+  },
+  "word/das Eiweiß/exampleTranslation": {
+    "text": "Eggs and fish contain a lot of protein.",
+    "source": "19f4c895"
+  },
+  "word/das Eiweiß/meaning": {
+    "text": "the protein",
+    "source": "3048da91"
+  },
+  "word/das Fertiggericht/exampleTranslation": {
+    "text": "Ready meals often contain too much salt.",
+    "source": "45af48b9"
+  },
+  "word/das Fertiggericht/meaning": {
+    "text": "the ready meal",
+    "source": "343fc525"
+  },
+  "word/das Fett/exampleTranslation": {
+    "text": "There is healthy fat in nuts.",
+    "source": "24606ad8"
+  },
+  "word/das Fett/meaning": {
+    "text": "the fat",
+    "source": "0785b77b"
+  },
+  "word/das Kohlenhydrat/exampleTranslation": {
+    "text": "Bread and pasta contain a lot of carbohydrates.",
+    "source": "2e72fb13"
+  },
+  "word/das Kohlenhydrat/meaning": {
+    "text": "the carbohydrate",
+    "source": "b55e7375"
+  },
+  "word/der Ballaststoff/exampleTranslation": {
+    "text": "Wholemeal bread contains a lot of fibre.",
+    "source": "16385271"
+  },
+  "word/der Ballaststoff/meaning": {
+    "text": "the fibre (in food)",
+    "source": "1a1ea93a"
+  },
+  "word/der Heißhunger/exampleTranslation": {
+    "text": "In the evening I get cravings for sweet things.",
+    "source": "a66f7299"
+  },
+  "word/der Heißhunger/meaning": {
+    "text": "the sudden craving",
+    "source": "940f7e95"
+  },
+  "word/der Nährstoff/exampleTranslation": {
+    "text": "Fresh vegetables contain many nutrients.",
+    "source": "19d901e2"
+  },
+  "word/der Nährstoff/meaning": {
+    "text": "the nutrient",
+    "source": "22f7a22c"
+  },
+  "word/die Essgewohnheit/exampleTranslation": {
+    "text": "Old eating habits are not easy to change.",
+    "source": "6967ae39"
+  },
+  "word/die Essgewohnheit/meaning": {
+    "text": "the eating habit",
+    "source": "7bab4302"
+  },
+  "word/die Hülsenfrucht/exampleTranslation": {
+    "text": "Lentils and beans are pulses.",
+    "source": "8cfafa51"
+  },
+  "word/die Hülsenfrucht/meaning": {
+    "text": "the pulse (beans, lentils)",
+    "source": "039badfe"
+  },
+  "word/die Portion/exampleTranslation": {
+    "text": "The portion was so big that I couldn’t eat it all.",
+    "source": "3bd644b2"
+  },
+  "word/die Portion/meaning": {
+    "text": "the portion",
+    "source": "317ca5cd"
+  },
+  "word/die Rohkost/exampleTranslation": {
+    "text": "There’s soup and raw vegetables for lunch.",
+    "source": "2786d09e"
+  },
+  "word/die Rohkost/meaning": {
+    "text": "the raw vegetables",
+    "source": "60b156ac"
+  },
+  "word/je … desto/exampleTranslation": {
+    "text": "The longer the day, the shorter the night.",
+    "source": "13b2d3e5"
+  },
+  "word/je … desto/meaning": {
+    "text": "the more … the more",
+    "source": "ee664de6"
+  },
+  "word/kalorienarm/exampleTranslation": {
+    "text": "Cucumbers are very low in calories.",
+    "source": "810de968"
+  },
+  "word/kalorienarm/meaning": {
+    "text": "low in calories",
+    "source": "097cb2ad"
+  },
+  "word/kalorienreich/exampleTranslation": {
+    "text": "Cream cake is very high in calories.",
+    "source": "34c922c0"
+  },
+  "word/kalorienreich/meaning": {
+    "text": "high in calories",
+    "source": "3f360e26"
+  },
+  "word/naschen/exampleTranslation": {
+    "text": "He likes nibbling chocolate in front of the TV.",
+    "source": "3c042a3d"
+  },
+  "word/naschen/meaning": {
+    "text": "to snack on sweets",
+    "source": "26d4c115"
+  },
+  "word/sättigend/exampleTranslation": {
+    "text": "Porridge oats are cheap and filling.",
+    "source": "dd8655d8"
+  },
+  "word/sättigend/meaning": {
+    "text": "filling",
+    "source": "dd391ba1"
+  },
+  "word/vegan/exampleTranslation": {
+    "text": "This ice cream is vegan and tastes delicious.",
+    "source": "08464ae2"
+  },
+  "word/vegan/meaning": {
+    "text": "vegan",
+    "source": "7d1b069a"
   }
 }

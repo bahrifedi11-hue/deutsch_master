@@ -1,6 +1,430 @@
 {
+  "b1-36-assumptions/examples/0/translation": {
+    "text": "The light is on. Someone must be there.",
+    "source": "b1f5e66c"
+  },
+  "b1-36-assumptions/examples/1/translation": {
+    "text": "The thief could have come through the kitchen.",
+    "source": "3e3203df"
+  },
+  "b1-36-assumptions/examples/2/translation": {
+    "text": "She can’t be the culprit, she was in Rome.",
+    "source": "daf3fa20"
+  },
+  "b1-36-assumptions/examples/3/translation": {
+    "text": "He’s probably still asleep.",
+    "source": "363f84cc"
+  },
+  "b1-36-assumptions/examples/4/translation": {
+    "text": "Supposedly nobody saw anything.",
+    "source": "8d95c84d"
+  },
+  "b1-36-assumptions/exercises/0/explanation": {
+    "text": "Almost impossible: [[kann nicht]].",
+    "source": "6a3cd24f"
+  },
+  "b1-36-assumptions/exercises/0/translation": {
+    "text": "All the windows are dark. She can’t be at home.",
+    "source": "29a50bd5"
+  },
+  "b1-36-assumptions/exercises/1/explanation": {
+    "text": "[[muss]]: the speaker is almost certain.",
+    "source": "a66ae822"
+  },
+  "b1-36-assumptions/exercises/1/prompt": {
+    "text": "Which sentence expresses the greatest certainty?",
+    "source": "119f0819"
+  },
+  "b1-36-assumptions/exercises/2/explanation": {
+    "text": "[[werden]] + [[wohl]]: a guess about now.",
+    "source": "4f0b0387"
+  },
+  "b1-36-assumptions/exercises/2/translation": {
+    "text": "He’s not answering. He’s probably at training.",
+    "source": "b240829a"
+  },
+  "b1-36-assumptions/exercises/3/explanation": {
+    "text": "A guess about the past: [[gehabt haben]] at the end.",
+    "source": "b02e08d9"
+  },
+  "b1-36-assumptions/exercises/3/translation": {
+    "text": "The culprit must have had a key.",
+    "source": "3f252ef0"
+  },
+  "b1-36-assumptions/exercises/4/explanation": {
+    "text": "A possibility: [[könnte]].",
+    "source": "bca6ad02"
+  },
+  "b1-36-assumptions/exercises/4/prompt": {
+    "text": "Complete (possible): [[Das ___ der Hund gewesen sein.]] (können, Konjunktiv II)",
+    "source": "65f70ff8"
+  },
+  "b1-36-assumptions/quiz/0/translation": {
+    "text": "He’s wet. It must be raining outside.",
+    "source": "254bf467"
+  },
+  "b1-36-assumptions/quiz/1/prompt": {
+    "text": "Which sentence is a guess about the past?",
+    "source": "2b837797"
+  },
+  "b1-36-assumptions/quiz/2/translation": {
+    "text": "He could have missed the train.",
+    "source": "fe5b19aa"
+  },
+  "b1-36-assumptions/quiz/3/answer": {
+    "text": "Anna is probably in the office now.",
+    "source": "c7783998"
+  },
+  "b1-36-assumptions/quiz/3/distractors/0": {
+    "text": "Anna is definitely not in the office.",
+    "source": "5e9aa7e9"
+  },
+  "b1-36-assumptions/quiz/3/distractors/1": {
+    "text": "Anna was in the office yesterday.",
+    "source": "def49b34"
+  },
+  "b1-36-assumptions/quiz/3/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-36-assumptions/quiz/4/translation": {
+    "text": "The key is probably in your bag.",
+    "source": "2235649c"
+  },
+  "b1-36-assumptions/sections/0/body": {
+    "text": "Modal verbs also show how sure we are.\nWe often give the reason for our guess: [[Das Licht ist an. Er muss zu Hause sein.]]",
+    "source": "c6c54c9f"
+  },
+  "b1-36-assumptions/sections/0/phrases/0/translation": {
+    "text": "He must be at home. (almost certain)",
+    "source": "12f50535"
+  },
+  "b1-36-assumptions/sections/0/phrases/1/translation": {
+    "text": "He is probably at home.",
+    "source": "183a8c5c"
+  },
+  "b1-36-assumptions/sections/0/phrases/2/translation": {
+    "text": "He could be at home. (possible)",
+    "source": "613a472a"
+  },
+  "b1-36-assumptions/sections/0/phrases/3/translation": {
+    "text": "He can’t be at home. (impossible)",
+    "source": "2cbf3f85"
+  },
+  "b1-36-assumptions/sections/0/title": {
+    "text": "Degrees of certainty",
+    "source": "6d3a1389"
+  },
+  "b1-36-assumptions/sections/1/body": {
+    "text": "Modal verb + Partizip II + [[haben]] or [[sein]]:",
+    "source": "e7a006b3"
+  },
+  "b1-36-assumptions/sections/1/phrases/0/translation": {
+    "text": "He must have opened the window.",
+    "source": "20057230"
+  },
+  "b1-36-assumptions/sections/1/phrases/1/translation": {
+    "text": "She could have already left.",
+    "source": "aa058d65"
+  },
+  "b1-36-assumptions/sections/1/title": {
+    "text": "About the past",
+    "source": "091e3465"
+  },
+  "b1-36-assumptions/sections/2/body": {
+    "text": "Futur I with [[wohl]] isn’t about the future here but a guess about now:",
+    "source": "1a9bd92d"
+  },
+  "b1-36-assumptions/sections/2/phrases/0/translation": {
+    "text": "She’s probably ill.",
+    "source": "57669ab6"
+  },
+  "b1-36-assumptions/sections/3/body": {
+    "text": "[[vermutlich]] and [[wahrscheinlich]] (probably), [[vielleicht]] (perhaps), [[angeblich]] (supposedly: people say so, but I’m not sure).",
+    "source": "79704be7"
+  },
+  "b1-36-assumptions/sections/3/title": {
+    "text": "Useful words",
+    "source": "3e258f86"
+  },
+  "b1-36-assumptions/support/0/explanation": {
+    "text": "[[könnte]]: just a possibility.",
+    "source": "e7ea5588"
+  },
+  "b1-36-assumptions/support/0/prompt": {
+    "text": "The speaker isn’t sure, but it’s possible. What do they say?",
+    "source": "61c64d60"
+  },
+  "b1-36-assumptions/support/1/explanation": {
+    "text": "Impossible: [[kann nicht]].",
+    "source": "c6a36a2f"
+  },
+  "b1-36-assumptions/support/1/translation": {
+    "text": "She was in Paris yesterday. She can’t be the thief.",
+    "source": "15fce5a3"
+  },
+  "b1-36-assumptions/support/10/explanation": {
+    "text": "A guess with [[werden]] + [[wohl]] + infinitive at the end.",
+    "source": "e4ab8691"
+  },
+  "b1-36-assumptions/support/10/translation": {
+    "text": "The shop is probably closed already.",
+    "source": "496608d1"
+  },
+  "b1-36-assumptions/support/11/explanation": {
+    "text": "[[die Kinder]] is plural: [[werden]].",
+    "source": "5765851a"
+  },
+  "b1-36-assumptions/support/11/prompt": {
+    "text": "Complete: [[Die Kinder ___ wohl im Garten spielen.]] (werden)",
+    "source": "afdb8980"
+  },
+  "b1-36-assumptions/support/12/explanation": {
+    "text": "[[wird wohl]] = probably, now.",
+    "source": "a7f9075c"
+  },
+  "b1-36-assumptions/support/12/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "06f18fec"
+  },
+  "b1-36-assumptions/support/13/explanation": {
+    "text": "[[angeblich]]: people say so, but I’m not sure.",
+    "source": "7f0850f2"
+  },
+  "b1-36-assumptions/support/13/prompt": {
+    "text": "Which word says that the speaker is passing on what others say without quite believing it?",
+    "source": "1c356034"
+  },
+  "b1-36-assumptions/support/14/explanation": {
+    "text": "[[wird wohl]], then [[verpasst haben]] at the end: a guess about the past.",
+    "source": "206c727d"
+  },
+  "b1-36-assumptions/support/14/translation": {
+    "text": "She has probably missed the bus.",
+    "source": "267fc67a"
+  },
+  "b1-36-assumptions/support/2/explanation": {
+    "text": "There’s evidence, and the speaker is sure: [[muss]].",
+    "source": "921c933a"
+  },
+  "b1-36-assumptions/support/2/prompt": {
+    "text": "Complete (almost certain): [[Sein Auto steht hier. Er ___ da sein.]]",
+    "source": "eabadb3e"
+  },
+  "b1-36-assumptions/support/3/answer": {
+    "text": "probably",
+    "source": "e0379682"
+  },
+  "b1-36-assumptions/support/3/distractors/0": {
+    "text": "impossible",
+    "source": "6a3674c5"
+  },
+  "b1-36-assumptions/support/3/distractors/1": {
+    "text": "forbidden",
+    "source": "679914c8"
+  },
+  "b1-36-assumptions/support/3/explanation": {
+    "text": "In a guess, [[dürfte]] means “probably”, not “allowed to”.",
+    "source": "90897f24"
+  },
+  "b1-36-assumptions/support/3/prompt": {
+    "text": "How certain is it?",
+    "source": "73f77b05"
+  },
+  "b1-36-assumptions/support/4/explanation": {
+    "text": "[[muss]] is in second position and [[sein]] at the end.",
+    "source": "d4b64796"
+  },
+  "b1-36-assumptions/support/4/translation": {
+    "text": "The woman in the photo must be his sister.",
+    "source": "b086e60b"
+  },
+  "b1-36-assumptions/support/5/explanation": {
+    "text": "[[rauchen]] with [[haben]]: [[geraucht haben]].",
+    "source": "cef6d70f"
+  },
+  "b1-36-assumptions/support/5/translation": {
+    "text": "Someone must have smoked here.",
+    "source": "6278fda4"
+  },
+  "b1-36-assumptions/support/6/explanation": {
+    "text": "[[steigen]] is movement, with [[sein]]: [[gestiegen sein]].",
+    "source": "02c498df"
+  },
+  "b1-36-assumptions/support/6/translation": {
+    "text": "The man could have climbed through the window.",
+    "source": "4d6c3e8b"
+  },
+  "b1-36-assumptions/support/7/explanation": {
+    "text": "[[vergessen]] takes [[haben]], and this is a guess about the past.",
+    "source": "6646e18c"
+  },
+  "b1-36-assumptions/support/7/prompt": {
+    "text": "Complete: [[Sie muss es vergessen ___.]]",
+    "source": "1563205f"
+  },
+  "b1-36-assumptions/support/8/explanation": {
+    "text": "The Partizip II, then [[haben]] at the end.",
+    "source": "2dcd70b5"
+  },
+  "b1-36-assumptions/support/8/prompt": {
+    "text": "Which order is correct?",
+    "source": "c0f8f288"
+  },
+  "b1-36-assumptions/support/9/explanation": {
+    "text": "At the end: [[gewesen sein]].",
+    "source": "f989a302"
+  },
+  "b1-36-assumptions/support/9/translation": {
+    "text": "The thief must have been very quiet.",
+    "source": "c67f0e69"
+  },
   "b1-36-assumptions/title": {
     "text": "Mysteries and detective stories: making assumptions",
     "source": "175f286b"
+  },
+  "word/angeblich/exampleTranslation": {
+    "text": "Allegedly he was at home all night.",
+    "source": "af23783a"
+  },
+  "word/angeblich/meaning": {
+    "text": "supposedly, allegedly",
+    "source": "a76e9c97"
+  },
+  "word/aufklären/exampleTranslation": {
+    "text": "The case was solved after a year.",
+    "source": "f6786c39"
+  },
+  "word/aufklären/meaning": {
+    "text": "to solve, to clear up (a case)",
+    "source": "a8027758"
+  },
+  "word/beweisen/exampleTranslation": {
+    "text": "Can you prove it?",
+    "source": "685b4f2b"
+  },
+  "word/beweisen/meaning": {
+    "text": "to prove",
+    "source": "90c1f235"
+  },
+  "word/das Alibi/exampleTranslation": {
+    "text": "She had an alibi for the evening.",
+    "source": "16f09a42"
+  },
+  "word/das Alibi/meaning": {
+    "text": "the alibi",
+    "source": "cf34ade2"
+  },
+  "word/das Geheimnis/exampleTranslation": {
+    "text": "Can you keep a secret?",
+    "source": "ac263637"
+  },
+  "word/das Geheimnis/meaning": {
+    "text": "the secret",
+    "source": "fcd18311"
+  },
+  "word/das Rätsel/exampleTranslation": {
+    "text": "The puzzle isn’t easy to solve.",
+    "source": "0107ce28"
+  },
+  "word/das Rätsel/meaning": {
+    "text": "the puzzle, the mystery",
+    "source": "7f5ef7b8"
+  },
+  "word/der Beweis/exampleTranslation": {
+    "text": "You can’t convict anyone without evidence.",
+    "source": "cb63e8b1"
+  },
+  "word/der Beweis/meaning": {
+    "text": "the proof, the piece of evidence",
+    "source": "1364a297"
+  },
+  "word/der Detektiv/exampleTranslation": {
+    "text": "The detective asked a lot of questions.",
+    "source": "97ec7055"
+  },
+  "word/der Detektiv/meaning": {
+    "text": "the detective",
+    "source": "123b3b2c"
+  },
+  "word/der Fingerabdruck/exampleTranslation": {
+    "text": "There was a fingerprint on the glass.",
+    "source": "407d053a"
+  },
+  "word/der Fingerabdruck/meaning": {
+    "text": "the fingerprint",
+    "source": "2614e61e"
+  },
+  "word/der Verdacht/exampleTranslation": {
+    "text": "He was not under any suspicion.",
+    "source": "86601413"
+  },
+  "word/der Verdacht/meaning": {
+    "text": "the suspicion",
+    "source": "3a39c45b"
+  },
+  "word/die Spur/exampleTranslation": {
+    "text": "They found a track in the snow.",
+    "source": "aec2d404"
+  },
+  "word/die Spur/meaning": {
+    "text": "the trace, the track",
+    "source": "c959f492"
+  },
+  "word/die Vermutung/exampleTranslation": {
+    "text": "That’s only a guess, not proof.",
+    "source": "712a1c0c"
+  },
+  "word/die Vermutung/meaning": {
+    "text": "the assumption, the guess",
+    "source": "3cf68958"
+  },
+  "word/geheim/exampleTranslation": {
+    "text": "The plan was top secret.",
+    "source": "b3b0d2dc"
+  },
+  "word/geheim/meaning": {
+    "text": "secret (adjective)",
+    "source": "bc4b8a16"
+  },
+  "word/rätselhaft/exampleTranslation": {
+    "text": "There was a mysterious letter on the table.",
+    "source": "86da5505"
+  },
+  "word/rätselhaft/meaning": {
+    "text": "mysterious",
+    "source": "65586a7a"
+  },
+  "word/verdächtig/exampleTranslation": {
+    "text": "There was a suspicious car outside the house.",
+    "source": "e9b3f5ed"
+  },
+  "word/verdächtig/meaning": {
+    "text": "suspicious",
+    "source": "0fc74d0e"
+  },
+  "word/vermuten/exampleTranslation": {
+    "text": "The police suspect that he knows the culprit.",
+    "source": "04a83a1b"
+  },
+  "word/vermuten/meaning": {
+    "text": "to suspect, to assume",
+    "source": "1ba52e70"
+  },
+  "word/vermutlich/exampleTranslation": {
+    "text": "He has presumably forgotten the appointment.",
+    "source": "b3cf4d56"
+  },
+  "word/vermutlich/meaning": {
+    "text": "presumably",
+    "source": "e0379682"
+  },
+  "word/verschwinden/exampleTranslation": {
+    "text": "The jewellery suddenly disappeared.",
+    "source": "4ad5f355"
+  },
+  "word/verschwinden/meaning": {
+    "text": "to disappear",
+    "source": "3a34783f"
   }
 }

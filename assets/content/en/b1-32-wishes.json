@@ -1,6 +1,406 @@
 {
+  "b1-32-wishes/examples/0/translation": {
+    "text": "I wish I had a house by the sea.",
+    "source": "2bd20aec"
+  },
+  "b1-32-wishes/examples/1/translation": {
+    "text": "If only it were summer already!",
+    "source": "858d4ca4"
+  },
+  "b1-32-wishes/examples/2/translation": {
+    "text": "If only I weren’t so tired!",
+    "source": "990a2659"
+  },
+  "b1-32-wishes/examples/3/translation": {
+    "text": "I wish you could be here.",
+    "source": "7979ebf6"
+  },
+  "b1-32-wishes/examples/4/translation": {
+    "text": "If only there were more days off!",
+    "source": "7c6e9326"
+  },
+  "b1-32-wishes/exercises/0/explanation": {
+    "text": "An unreal wish from [[haben]]: [[hätte]].",
+    "source": "7ffc1a96"
+  },
+  "b1-32-wishes/exercises/0/translation": {
+    "text": "I don’t have a car. If only I had one!",
+    "source": "a59c3aaf"
+  },
+  "b1-32-wishes/exercises/1/explanation": {
+    "text": "[[am Strand sein]], and the Konjunktiv II of [[sein]]: [[wäre]].",
+    "source": "5a57328f"
+  },
+  "b1-32-wishes/exercises/1/translation": {
+    "text": "I wish I were on the beach.",
+    "source": "1a6b9556"
+  },
+  "b1-32-wishes/exercises/2/explanation": {
+    "text": "[[würde]] is at the end of the clause with [[wenn]], after the infinitive.",
+    "source": "c03ae75b"
+  },
+  "b1-32-wishes/exercises/2/prompt": {
+    "text": "Which wish is correct?",
+    "source": "b496aad3"
+  },
+  "b1-32-wishes/exercises/3/explanation": {
+    "text": "After [[ich wünschte]] a main clause: [[könnte]] second, the infinitive at the end.",
+    "source": "0670555b"
+  },
+  "b1-32-wishes/exercises/3/translation": {
+    "text": "I wish I could sleep longer.",
+    "source": "c219b51e"
+  },
+  "b1-32-wishes/exercises/4/explanation": {
+    "text": "Without [[wenn]] the verb comes first: [[Hätte ich nur …!]]",
+    "source": "d589b32c"
+  },
+  "b1-32-wishes/exercises/4/prompt": {
+    "text": "Complete (without [[wenn]]): [[___ ich nur mehr Geduld!]] (haben)",
+    "source": "6ab343c1"
+  },
+  "b1-32-wishes/quiz/0/translation": {
+    "text": "He isn’t here. I wish he were here.",
+    "source": "3362b7e9"
+  },
+  "b1-32-wishes/quiz/1/translation": {
+    "text": "If only we could stay longer!",
+    "source": "55bb9b62"
+  },
+  "b1-32-wishes/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-32-wishes/quiz/3/translation": {
+    "text": "If only I knew her address!",
+    "source": "9833b935"
+  },
+  "b1-32-wishes/quiz/4/translation": {
+    "text": "If only it would finally rain!",
+    "source": "0d6873e7"
+  },
+  "b1-32-wishes/sections/0/body": {
+    "text": "We wish for something that isn’t the case now. We use these forms:",
+    "source": "3ad796ce"
+  },
+  "b1-32-wishes/sections/0/phrases/0/translation": {
+    "text": "from sein",
+    "source": "f90c8283"
+  },
+  "b1-32-wishes/sections/0/phrases/1/translation": {
+    "text": "from haben",
+    "source": "5a7bef94"
+  },
+  "b1-32-wishes/sections/0/phrases/2/translation": {
+    "text": "from the modal verbs",
+    "source": "b769bf47"
+  },
+  "b1-32-wishes/sections/0/phrases/3/translation": {
+    "text": "with the other verbs",
+    "source": "eb440af3"
+  },
+  "b1-32-wishes/sections/0/title": {
+    "text": "Konjunktiv II for wishes",
+    "source": "058d4f06"
+  },
+  "b1-32-wishes/sections/1/body": {
+    "text": "We start with [[wenn]] and add [[doch]] or [[nur]], with the verb at the end.\nWe can also leave out [[wenn]]; then the verb comes first:",
+    "source": "eae9a9c3"
+  },
+  "b1-32-wishes/sections/1/phrases/0/translation": {
+    "text": "If only I had more time!",
+    "source": "da31f5cc"
+  },
+  "b1-32-wishes/sections/1/phrases/1/translation": {
+    "text": "If only he were here!",
+    "source": "2371fcc8"
+  },
+  "b1-32-wishes/sections/1/phrases/2/translation": {
+    "text": "If only I had more money!",
+    "source": "9c1a9f6e"
+  },
+  "b1-32-wishes/sections/2/body": {
+    "text": "After [[ich wünschte]] (I wish) comes a main clause in the Konjunktiv II:",
+    "source": "54a9b536"
+  },
+  "b1-32-wishes/sections/2/phrases/0/translation": {
+    "text": "I wish I could fly.",
+    "source": "48473e77"
+  },
+  "b1-32-wishes/sections/3/body": {
+    "text": "Some common verbs have a special form that we use instead of [[würde]]:\n[[kommen → käme]], [[gehen → ginge]], [[wissen → wüsste]], [[es gibt → es gäbe]].\n[[Wenn ich nur die Antwort wüsste!]]",
+    "source": "3ccc883e"
+  },
+  "b1-32-wishes/sections/3/title": {
+    "text": "Common special forms",
+    "source": "b53ff9a8"
+  },
+  "b1-32-wishes/support/0/explanation": {
+    "text": "[[wir]] with the Konjunktiv II of [[haben]]: [[hätten]].",
+    "source": "0f65af7c"
+  },
+  "b1-32-wishes/support/0/translation": {
+    "text": "I wish we had a garden.",
+    "source": "50a6ce5b"
+  },
+  "b1-32-wishes/support/1/explanation": {
+    "text": "With [[du]]: [[würdest]] + infinitive.",
+    "source": "469f5daf"
+  },
+  "b1-32-wishes/support/1/translation": {
+    "text": "If only you lived closer!",
+    "source": "4e81e10f"
+  },
+  "b1-32-wishes/support/10/explanation": {
+    "text": "The Konjunktiv II of [[kommen]]: [[käme]].",
+    "source": "93fa07fe"
+  },
+  "b1-32-wishes/support/10/translation": {
+    "text": "If only the bus would come sooner!",
+    "source": "557cd8e6"
+  },
+  "b1-32-wishes/support/11/translation": {
+    "text": "I wish there were no war.",
+    "source": "dc03925b"
+  },
+  "b1-32-wishes/support/12/prompt": {
+    "text": "Complete with the special form of [[wissen]]: [[Wenn ich nur mehr ___!]]",
+    "source": "ade1a411"
+  },
+  "b1-32-wishes/support/13/explanation": {
+    "text": "[[ging]] is the Präteritum, and [[ginge]] is the Konjunktiv II.",
+    "source": "6b5bb7a7"
+  },
+  "b1-32-wishes/support/13/prompt": {
+    "text": "What is the Konjunktiv II of [[gehen]]?",
+    "source": "6fed33c2"
+  },
+  "b1-32-wishes/support/14/explanation": {
+    "text": "The special form replaces [[würde]] + infinitive.",
+    "source": "1d00f78e"
+  },
+  "b1-32-wishes/support/14/prompt": {
+    "text": "Which two forms mean the same?",
+    "source": "b90670b1"
+  },
+  "b1-32-wishes/support/2/explanation": {
+    "text": "The Konjunktiv II of [[sein]]: [[wäre]].",
+    "source": "c9b2123f"
+  },
+  "b1-32-wishes/support/2/prompt": {
+    "text": "Complete: [[Wenn ich doch reich ___!]] (sein)",
+    "source": "fe32e862"
+  },
+  "b1-32-wishes/support/3/prompt": {
+    "text": "Which sentence expresses an unreal wish?",
+    "source": "d929f442"
+  },
+  "b1-32-wishes/support/4/answer": {
+    "text": "The speaker can’t swim.",
+    "source": "05240a81"
+  },
+  "b1-32-wishes/support/4/distractors/0": {
+    "text": "The speaker swims well.",
+    "source": "953ea08c"
+  },
+  "b1-32-wishes/support/4/distractors/1": {
+    "text": "The speaker swam yesterday.",
+    "source": "a86db92c"
+  },
+  "b1-32-wishes/support/4/explanation": {
+    "text": "With the Konjunktiv II we wish for something that isn’t the case now.",
+    "source": "2f263e28"
+  },
+  "b1-32-wishes/support/4/prompt": {
+    "text": "What is the reality?",
+    "source": "f02a3877"
+  },
+  "b1-32-wishes/support/5/explanation": {
+    "text": "[[wenn]] introduces a subordinate clause, so the verb is at the end.",
+    "source": "047c162f"
+  },
+  "b1-32-wishes/support/5/prompt": {
+    "text": "Where does the verb go after [[wenn]]?",
+    "source": "39f25be2"
+  },
+  "b1-32-wishes/support/6/explanation": {
+    "text": "Without [[wenn]] the verb comes first, and [[größer sein]] uses [[sein]]: [[wäre]].",
+    "source": "a29e5e12"
+  },
+  "b1-32-wishes/support/6/translation": {
+    "text": "If only I were taller!",
+    "source": "c1cfb916"
+  },
+  "b1-32-wishes/support/7/explanation": {
+    "text": "[[könnte]] is the last word, with the infinitive [[fliegen]] before it.",
+    "source": "a296b11c"
+  },
+  "b1-32-wishes/support/7/translation": {
+    "text": "If only I could fly!",
+    "source": "6eabc5a6"
+  },
+  "b1-32-wishes/support/8/explanation": {
+    "text": "After [[ich wünschte]] we use main-clause word order.",
+    "source": "fe150185"
+  },
+  "b1-32-wishes/support/8/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-32-wishes/support/9/explanation": {
+    "text": "First the verb [[hätte]], then the subject [[ich]].",
+    "source": "7ab924ef"
+  },
+  "b1-32-wishes/support/9/translation": {
+    "text": "If only I had a bit more courage!",
+    "source": "0b462105"
+  },
   "b1-32-wishes/title": {
     "text": "Dreams and wishes: if only I could!",
     "source": "e4d63312"
+  },
+  "word/berühmt werden/exampleTranslation": {
+    "text": "Even as a child he wanted to become famous.",
+    "source": "4db6e3c9"
+  },
+  "word/berühmt werden/meaning": {
+    "text": "to become famous",
+    "source": "b13eda2b"
+  },
+  "word/das Paradies/exampleTranslation": {
+    "text": "This island is a paradise.",
+    "source": "da6d48c6"
+  },
+  "word/das Paradies/meaning": {
+    "text": "the paradise",
+    "source": "5babcc8b"
+  },
+  "word/das Traumhaus/exampleTranslation": {
+    "text": "Our dream house is on the edge of the forest.",
+    "source": "82d23ef0"
+  },
+  "word/das Traumhaus/meaning": {
+    "text": "the dream house",
+    "source": "1daeb0a4"
+  },
+  "word/das Vermögen/exampleTranslation": {
+    "text": "He made a fortune with an app.",
+    "source": "0ecd72e6"
+  },
+  "word/das Vermögen/meaning": {
+    "text": "the fortune",
+    "source": "513adcd1"
+  },
+  "word/der Lottogewinn/exampleTranslation": {
+    "text": "Many people dream of winning the lottery.",
+    "source": "0549bbe9"
+  },
+  "word/der Lottogewinn/meaning": {
+    "text": "the lottery win",
+    "source": "39766747"
+  },
+  "word/der Luxus/exampleTranslation": {
+    "text": "A room of one’s own was a luxury for us.",
+    "source": "c1c95fb0"
+  },
+  "word/der Luxus/meaning": {
+    "text": "the luxury",
+    "source": "10654bb2"
+  },
+  "word/der Reichtum/exampleTranslation": {
+    "text": "Wealth doesn’t always make you happy.",
+    "source": "23ec53df"
+  },
+  "word/der Reichtum/meaning": {
+    "text": "the wealth",
+    "source": "e87d925a"
+  },
+  "word/der Traumberuf/exampleTranslation": {
+    "text": "Being a pilot is her dream job.",
+    "source": "63f33e4b"
+  },
+  "word/der Traumberuf/meaning": {
+    "text": "the dream job",
+    "source": "2ba41f61"
+  },
+  "word/die Armut/exampleTranslation": {
+    "text": "Many families live in poverty.",
+    "source": "6c37d560"
+  },
+  "word/die Armut/meaning": {
+    "text": "the poverty",
+    "source": "2150301b"
+  },
+  "word/die Fantasie/exampleTranslation": {
+    "text": "Children have a lot of imagination.",
+    "source": "7755b618"
+  },
+  "word/die Fantasie/meaning": {
+    "text": "the imagination",
+    "source": "9c693f8c"
+  },
+  "word/die Freiheit/exampleTranslation": {
+    "text": "Freedom is the most important thing to her.",
+    "source": "4328c7cb"
+  },
+  "word/die Freiheit/meaning": {
+    "text": "the freedom",
+    "source": "3260d8ef"
+  },
+  "word/die Villa/exampleTranslation": {
+    "text": "The villa has ten rooms and a pool.",
+    "source": "815274b9"
+  },
+  "word/die Villa/meaning": {
+    "text": "the villa",
+    "source": "6cde52b6"
+  },
+  "word/die Weltreise/exampleTranslation": {
+    "text": "After university they’re going on a trip around the world.",
+    "source": "84b0dfc9"
+  },
+  "word/die Weltreise/meaning": {
+    "text": "the trip around the world",
+    "source": "6c5517e3"
+  },
+  "word/faulenzen/exampleTranslation": {
+    "text": "On Sunday I just want to laze about.",
+    "source": "3b77fcc9"
+  },
+  "word/faulenzen/meaning": {
+    "text": "to laze about",
+    "source": "af176a14"
+  },
+  "word/luxuriös/exampleTranslation": {
+    "text": "The hotel was very luxurious.",
+    "source": "07e5c2fd"
+  },
+  "word/luxuriös/meaning": {
+    "text": "luxurious",
+    "source": "9464c1b7"
+  },
+  "word/sich leisten/exampleTranslation": {
+    "text": "We can’t afford a new car.",
+    "source": "59df2afc"
+  },
+  "word/sich leisten/meaning": {
+    "text": "to be able to afford",
+    "source": "f902b551"
+  },
+  "word/sorgenfrei/exampleTranslation": {
+    "text": "We were carefree as children.",
+    "source": "60934d62"
+  },
+  "word/sorgenfrei/meaning": {
+    "text": "carefree",
+    "source": "34b75db6"
+  },
+  "word/wünschte/exampleTranslation": {
+    "text": "I wish you were here.",
+    "source": "28557386"
+  },
+  "word/wünschte/meaning": {
+    "text": "(I) wish (with ich)",
+    "source": "a0b74447"
   }
 }

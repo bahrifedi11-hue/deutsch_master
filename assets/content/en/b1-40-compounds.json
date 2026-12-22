@@ -1,6 +1,430 @@
 {
+  "b1-40-compounds/examples/0/translation": {
+    "text": "The cycle path runs along the river.",
+    "source": "63ec449b"
+  },
+  "b1-40-compounds/examples/1/translation": {
+    "text": "You’re not allowed to use the phone while driving.",
+    "source": "1f1b4c82"
+  },
+  "b1-40-compounds/examples/2/translation": {
+    "text": "I need quiet to work.",
+    "source": "6d5bbb7a"
+  },
+  "b1-40-compounds/examples/3/translation": {
+    "text": "The long wait at the station was boring.",
+    "source": "c20f8ef5"
+  },
+  "b1-40-compounds/examples/4/translation": {
+    "text": "The tram stop is just around the corner.",
+    "source": "e5c86051"
+  },
+  "b1-40-compounds/exercises/0/explanation": {
+    "text": "The article comes from the last word: [[der Schlüssel]].",
+    "source": "b30a0731"
+  },
+  "b1-40-compounds/exercises/0/prompt": {
+    "text": "What is the article of [[Fahrradschlüssel]] ([[das Fahrrad + der Schlüssel]])?",
+    "source": "5e3a8b98"
+  },
+  "b1-40-compounds/exercises/1/explanation": {
+    "text": "while: [[beim]] + infinitive as a noun.",
+    "source": "8a29855f"
+  },
+  "b1-40-compounds/exercises/1/translation": {
+    "text": "I like listening to music while cooking.",
+    "source": "1b391fa4"
+  },
+  "b1-40-compounds/exercises/2/explanation": {
+    "text": "The two words together as one: [[der Stadtpark]].",
+    "source": "d90951c5"
+  },
+  "b1-40-compounds/exercises/2/prompt": {
+    "text": "Form the compound: [[die Stadt + der Park → der ___]]",
+    "source": "bb833012"
+  },
+  "b1-40-compounds/exercises/3/explanation": {
+    "text": "[[das Parken]] is a noun made from the infinitive, and the verb [[ist]] is in second position.",
+    "source": "55edb14c"
+  },
+  "b1-40-compounds/exercises/3/translation": {
+    "text": "Parking is forbidden in this street.",
+    "source": "a707d496"
+  },
+  "b1-40-compounds/exercises/4/explanation": {
+    "text": "for: [[zum]] + infinitive as a noun.",
+    "source": "765284d6"
+  },
+  "b1-40-compounds/exercises/4/translation": {
+    "text": "I need my glasses for reading.",
+    "source": "fbf73b50"
+  },
+  "b1-40-compounds/quiz/0/prompt": {
+    "text": "What is the article of [[Busfahrkarte]] ([[der Bus + die Fahrkarte]])?",
+    "source": "1a5dfc7e"
+  },
+  "b1-40-compounds/quiz/1/translation": {
+    "text": "He hurt himself playing football.",
+    "source": "735b4ab5"
+  },
+  "b1-40-compounds/quiz/2/prompt": {
+    "text": "Which spelling is correct?",
+    "source": "c14dd87b"
+  },
+  "b1-40-compounds/quiz/3/prompt": {
+    "text": "Which word means “front door of the house”?",
+    "source": "ce48d165"
+  },
+  "b1-40-compounds/quiz/4/translation": {
+    "text": "I find getting up early hard.",
+    "source": "a73e219f"
+  },
+  "b1-40-compounds/sections/0/body": {
+    "text": "The article and plural come from the last word, and it says what the thing is. The first word describes it.\nThe stress is on the first word: [[RADweg]].",
+    "source": "79558840"
+  },
+  "b1-40-compounds/sections/0/phrases/0/translation": {
+    "text": "means of transport",
+    "source": "6b0cfa59"
+  },
+  "b1-40-compounds/sections/0/phrases/1/translation": {
+    "text": "cycle path",
+    "source": "0ceb1d0e"
+  },
+  "b1-40-compounds/sections/0/phrases/2/translation": {
+    "text": "city map",
+    "source": "6cf5df6f"
+  },
+  "b1-40-compounds/sections/0/title": {
+    "text": "The last word decides",
+    "source": "5b62037a"
+  },
+  "b1-40-compounds/sections/1/body": {
+    "text": "Sometimes there’s [[-s-]] or [[-n-]] between the two words. [[-s-]] always comes after [[-ung, -heit, -keit, -schaft]]:",
+    "source": "6b93837d"
+  },
+  "b1-40-compounds/sections/1/phrases/0/translation": {
+    "text": "front door of the flat",
+    "source": "012372ee"
+  },
+  "b1-40-compounds/sections/1/phrases/1/translation": {
+    "text": "tram",
+    "source": "68984927"
+  },
+  "b1-40-compounds/sections/1/title": {
+    "text": "A letter between the two words",
+    "source": "5e7be2f6"
+  },
+  "b1-40-compounds/sections/2/body": {
+    "text": "Any infinitive can become a noun: we write it with a capital letter, and it is always neuter with no plural:",
+    "source": "c6d2b2dd"
+  },
+  "b1-40-compounds/sections/2/phrases/0/translation": {
+    "text": "driving",
+    "source": "3eafeb9e"
+  },
+  "b1-40-compounds/sections/2/phrases/1/translation": {
+    "text": "Smoking is forbidden here.",
+    "source": "3e932801"
+  },
+  "b1-40-compounds/sections/2/title": {
+    "text": "The infinitive as a noun",
+    "source": "f9d0a9ec"
+  },
+  "b1-40-compounds/sections/3/body": {
+    "text": "With an infinitive used as a noun, [[beim]] means “while” and [[zum]] means “for (the purpose of)”:",
+    "source": "7697b415"
+  },
+  "b1-40-compounds/sections/3/phrases/0/translation": {
+    "text": "while driving",
+    "source": "55b0163b"
+  },
+  "b1-40-compounds/sections/3/phrases/1/translation": {
+    "text": "for studying",
+    "source": "011298b1"
+  },
+  "b1-40-compounds/sections/3/title": {
+    "text": "beim and zum",
+    "source": "e6593527"
+  },
+  "b1-40-compounds/support/0/explanation": {
+    "text": "The last word, [[das Ticket]], decides.",
+    "source": "0ceeee92"
+  },
+  "b1-40-compounds/support/0/prompt": {
+    "text": "What is the article of [[Zugticket]] ([[der Zug + das Ticket]])?",
+    "source": "e6228a94"
+  },
+  "b1-40-compounds/support/1/explanation": {
+    "text": "[[Verkehr + s + Schild]]: traffic sign.",
+    "source": "0a742e5c"
+  },
+  "b1-40-compounds/support/1/prompt": {
+    "text": "Form the compound with [[-s-]]: [[der Verkehr + das Schild → das ___]]",
+    "source": "a66b841f"
+  },
+  "b1-40-compounds/support/10/explanation": {
+    "text": "during: [[beim]].",
+    "source": "dc5c4a81"
+  },
+  "b1-40-compounds/support/10/translation": {
+    "text": "You don’t talk with your mouth full while eating.",
+    "source": "9db2f7e4"
+  },
+  "b1-40-compounds/support/11/explanation": {
+    "text": "For a purpose: [[zum Schreiben]].",
+    "source": "51a7b583"
+  },
+  "b1-40-compounds/support/11/translation": {
+    "text": "Have you got something to write with?",
+    "source": "275d09d0"
+  },
+  "b1-40-compounds/support/12/explanation": {
+    "text": "[[beim]] = while.",
+    "source": "9012f534"
+  },
+  "b1-40-compounds/support/12/prompt": {
+    "text": "What does [[beim Arbeiten]] mean?",
+    "source": "5b752e7a"
+  },
+  "b1-40-compounds/support/13/explanation": {
+    "text": "[[bei + dem = beim]] + infinitive as a noun.",
+    "source": "08e4458e"
+  },
+  "b1-40-compounds/support/13/prompt": {
+    "text": "Complete: [[Sie hat sich ___ Kochen verbrannt.]] (while)",
+    "source": "c0f88fd9"
+  },
+  "b1-40-compounds/support/14/explanation": {
+    "text": "The purpose: [[zum]] + infinitive as a noun.",
+    "source": "97f93138"
+  },
+  "b1-40-compounds/support/14/prompt": {
+    "text": "Complete: [[Wir gehen in den Park, ___.]] (the purpose)",
+    "source": "cbe820d9"
+  },
+  "b1-40-compounds/support/2/answer": {
+    "text": "a bike with a motor",
+    "source": "27346863"
+  },
+  "b1-40-compounds/support/2/distractors/0": {
+    "text": "a bike’s motor",
+    "source": "8b7afead"
+  },
+  "b1-40-compounds/support/2/distractors/1": {
+    "text": "a bike shop",
+    "source": "b7ccf07f"
+  },
+  "b1-40-compounds/support/2/explanation": {
+    "text": "The last word, [[das Rad]], says what the thing is.",
+    "source": "5d32bc93"
+  },
+  "b1-40-compounds/support/2/prompt": {
+    "text": "What is [[das Motorrad]]?",
+    "source": "82c1a4e4"
+  },
+  "b1-40-compounds/support/3/explanation": {
+    "text": "After [[-ung]] we add [[-s-]], and the article comes from [[der Artikel]].",
+    "source": "b4006f0a"
+  },
+  "b1-40-compounds/support/3/prompt": {
+    "text": "Which word is correct?",
+    "source": "d8d3c487"
+  },
+  "b1-40-compounds/support/4/explanation": {
+    "text": "[[das Auto + der Schlüssel]]: the article is [[der]].",
+    "source": "f23e1dd9"
+  },
+  "b1-40-compounds/support/4/translation": {
+    "text": "Where’s the car key?",
+    "source": "c7f0c228"
+  },
+  "b1-40-compounds/support/5/explanation": {
+    "text": "An infinitive used as a noun is always neuter: [[das Rauchen]].",
+    "source": "9e8f029f"
+  },
+  "b1-40-compounds/support/5/translation": {
+    "text": "Smoking is bad for your health.",
+    "source": "75222921"
+  },
+  "b1-40-compounds/support/6/explanation": {
+    "text": "Neuter and with a capital letter.",
+    "source": "895d3424"
+  },
+  "b1-40-compounds/support/6/prompt": {
+    "text": "What is the noun from [[lesen]]?",
+    "source": "a990c05b"
+  },
+  "b1-40-compounds/support/7/explanation": {
+    "text": "[[das Reisen]]: travelling, with a capital letter.",
+    "source": "cb900c53"
+  },
+  "b1-40-compounds/support/7/prompt": {
+    "text": "Turn the infinitive into a noun: [[reisen → das ___]]",
+    "source": "43138ee0"
+  },
+  "b1-40-compounds/support/8/explanation": {
+    "text": "Here [[Schwimmen]] is a noun: swimming.",
+    "source": "90da8cc8"
+  },
+  "b1-40-compounds/support/8/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "06f18fec"
+  },
+  "b1-40-compounds/support/9/explanation": {
+    "text": "[[langes Sitzen]]: neuter without an article, so the adjective takes [[-es]].",
+    "source": "e6b2159e"
+  },
+  "b1-40-compounds/support/9/translation": {
+    "text": "Sitting for a long time isn’t good for your back.",
+    "source": "fcbd542d"
+  },
   "b1-40-compounds/title": {
     "text": "Sustainable transport: compound words",
     "source": "2660bf96"
+  },
+  "word/das Carsharing/exampleTranslation": {
+    "text": "With car sharing you don’t need your own car.",
+    "source": "0399745f"
+  },
+  "word/das Carsharing/meaning": {
+    "text": "the car sharing",
+    "source": "40fafa17"
+  },
+  "word/das Elektroauto/exampleTranslation": {
+    "text": "The electric car is very quiet.",
+    "source": "4936103d"
+  },
+  "word/das Elektroauto/meaning": {
+    "text": "the electric car",
+    "source": "ba645978"
+  },
+  "word/das Lastenrad/exampleTranslation": {
+    "text": "She takes the children to school on the cargo bike.",
+    "source": "98d171af"
+  },
+  "word/das Lastenrad/meaning": {
+    "text": "the cargo bike",
+    "source": "049297e8"
+  },
+  "word/das Radfahren/exampleTranslation": {
+    "text": "Cycling is healthy and cheap.",
+    "source": "9768f1da"
+  },
+  "word/das Radfahren/meaning": {
+    "text": "the cycling",
+    "source": "a577636f"
+  },
+  "word/das Tempolimit/exampleTranslation": {
+    "text": "There’s a speed limit on this road.",
+    "source": "d465e135"
+  },
+  "word/das Tempolimit/meaning": {
+    "text": "the speed limit",
+    "source": "3bdcd855"
+  },
+  "word/das Verkehrsmittel/exampleTranslation": {
+    "text": "Which means of transport do you like using best?",
+    "source": "eb5aab15"
+  },
+  "word/das Verkehrsmittel/meaning": {
+    "text": "the means of transport",
+    "source": "6b0cfa59"
+  },
+  "word/der Abgaswert/exampleTranslation": {
+    "text": "The car’s emission levels are too high.",
+    "source": "430f5bdb"
+  },
+  "word/der Abgaswert/meaning": {
+    "text": "the exhaust emission level",
+    "source": "69c8557f"
+  },
+  "word/der Berufsverkehr/exampleTranslation": {
+    "text": "You’re often stuck in traffic at rush hour.",
+    "source": "8326656b"
+  },
+  "word/der Berufsverkehr/meaning": {
+    "text": "the rush-hour traffic",
+    "source": "e43657fb"
+  },
+  "word/der Fahrradweg/exampleTranslation": {
+    "text": "You mustn’t park on the cycle path.",
+    "source": "4047b5a1"
+  },
+  "word/der Fahrradweg/meaning": {
+    "text": "the cycle path",
+    "source": "3ce12a86"
+  },
+  "word/der Fernverkehr/exampleTranslation": {
+    "text": "You have to reserve seats on long-distance trains.",
+    "source": "e9f4ba7b"
+  },
+  "word/der Fernverkehr/meaning": {
+    "text": "the long-distance transport",
+    "source": "1738c76e"
+  },
+  "word/der Nahverkehr/exampleTranslation": {
+    "text": "Local transport in this city is very good.",
+    "source": "37ca92dc"
+  },
+  "word/der Nahverkehr/meaning": {
+    "text": "the local transport",
+    "source": "205004f0"
+  },
+  "word/der Umstieg/exampleTranslation": {
+    "text": "Switching to the bike was easy for me.",
+    "source": "79297826"
+  },
+  "word/der Umstieg/meaning": {
+    "text": "the switch (to another form of transport)",
+    "source": "f88f119a"
+  },
+  "word/die Fahrbahn/exampleTranslation": {
+    "text": "There was a tree lying on the road.",
+    "source": "5df04db4"
+  },
+  "word/die Fahrbahn/meaning": {
+    "text": "the road, the carriageway",
+    "source": "3cef34a8"
+  },
+  "word/die Fahrgemeinschaft/exampleTranslation": {
+    "text": "I travel to work in a car pool.",
+    "source": "96b0fcc3"
+  },
+  "word/die Fahrgemeinschaft/meaning": {
+    "text": "the car pool",
+    "source": "ed57d232"
+  },
+  "word/die Ladestation/exampleTranslation": {
+    "text": "You can charge two cars at the charging station.",
+    "source": "12d7571f"
+  },
+  "word/die Ladestation/meaning": {
+    "text": "the charging station",
+    "source": "b8f07278"
+  },
+  "word/die Mitfahrgelegenheit/exampleTranslation": {
+    "text": "I’m looking for a lift to Essen.",
+    "source": "80c98f5e"
+  },
+  "word/die Mitfahrgelegenheit/meaning": {
+    "text": "the lift (sharing a car ride)",
+    "source": "ba1c8407"
+  },
+  "word/die Monatskarte/exampleTranslation": {
+    "text": "I travel more cheaply with the monthly pass.",
+    "source": "853632e9"
+  },
+  "word/die Monatskarte/meaning": {
+    "text": "the monthly pass",
+    "source": "c254af12"
+  },
+  "word/überholen/exampleTranslation": {
+    "text": "You’re not allowed to overtake here.",
+    "source": "2e5b9a9e"
+  },
+  "word/überholen/meaning": {
+    "text": "to overtake",
+    "source": "1857ce9a"
   }
 }

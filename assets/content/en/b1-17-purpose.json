@@ -1,6 +1,406 @@
 {
+  "b1-17-purpose/examples/0/translation": {
+    "text": "She’s saving money to study abroad for a year.",
+    "source": "f5d5ba12"
+  },
+  "b1-17-purpose/examples/1/translation": {
+    "text": "I write everything down so as not to forget anything.",
+    "source": "21490e44"
+  },
+  "b1-17-purpose/examples/2/translation": {
+    "text": "The professor speaks loudly so that everyone can hear her.",
+    "source": "d1e68a9d"
+  },
+  "b1-17-purpose/examples/3/translation": {
+    "text": "He gets up early to arrive on time.",
+    "source": "4e995781"
+  },
+  "b1-17-purpose/examples/4/translation": {
+    "text": "Please shut the door so that we can study in peace!",
+    "source": "9a049cf7"
+  },
+  "b1-17-purpose/exercises/0/explanation": {
+    "text": "The subject is the same, and at the end is [[auszuleihen]] with [[zu]]: [[um … zu]].",
+    "source": "7b8814ff"
+  },
+  "b1-17-purpose/exercises/0/translation": {
+    "text": "I’m going to the library to borrow a book.",
+    "source": "fd3713a5"
+  },
+  "b1-17-purpose/exercises/1/explanation": {
+    "text": "The subjects are different ([[ich]] and [[du]]): [[damit]].",
+    "source": "aa279e87"
+  },
+  "b1-17-purpose/exercises/1/translation": {
+    "text": "I’ll lend you my book so that you can study better.",
+    "source": "1b26a57c"
+  },
+  "b1-17-purpose/exercises/2/explanation": {
+    "text": "[[um]] after the comma, and [[zu bekommen]] at the end.",
+    "source": "23596245"
+  },
+  "b1-17-purpose/exercises/2/translation": {
+    "text": "He studies a lot to get good marks.",
+    "source": "ebe5c9e0"
+  },
+  "b1-17-purpose/exercises/3/explanation": {
+    "text": "With [[um]] we need [[zu]] + infinitive, and we don’t repeat the subject.",
+    "source": "3ec96423"
+  },
+  "b1-17-purpose/exercises/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-17-purpose/exercises/4/explanation": {
+    "text": "We ask about purpose with [[wozu]].",
+    "source": "9a86c41c"
+  },
+  "b1-17-purpose/exercises/4/prompt": {
+    "text": "Complete the question about purpose: [[___ brauchst du den Laptop? – Um zu arbeiten.]]",
+    "source": "d193f751"
+  },
+  "b1-17-purpose/quiz/0/translation": {
+    "text": "She’s going to Bonn to visit her parents.",
+    "source": "7fc94843"
+  },
+  "b1-17-purpose/quiz/1/translation": {
+    "text": "The lecturer writes on the board so that everyone can take notes.",
+    "source": "29a923fa"
+  },
+  "b1-17-purpose/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-17-purpose/quiz/3/prompt": {
+    "text": "Complete (purpose): [[Er nimmt ein Taxi, ___.]]",
+    "source": "c7278412"
+  },
+  "b1-17-purpose/quiz/4/translation": {
+    "text": "We get up early to catch the train.",
+    "source": "80f5b3db"
+  },
+  "b1-17-purpose/sections/0/body": {
+    "text": "To express a purpose we use [[um … zu]] + infinitive when both parts have the same subject. We don’t repeat the subject.\nWith separable verbs [[zu]] goes in the middle: [[um früher anzukommen]].\nAnd with a modal verb it goes just before it: [[um gut schlafen zu können]].",
+    "source": "949b4536"
+  },
+  "b1-17-purpose/sections/0/phrases/0/translation": {
+    "text": "I’m learning German in order to study in Vienna.",
+    "source": "0b62e1b3"
+  },
+  "b1-17-purpose/sections/0/title": {
+    "text": "um … zu: the same subject",
+    "source": "25a9d0f9"
+  },
+  "b1-17-purpose/sections/1/body": {
+    "text": "[[damit]] introduces a subordinate clause, with the conjugated verb at the end.\nWith the same subject both are possible, but [[um … zu]] sounds better. With two different subjects only [[damit]] is correct.",
+    "source": "c7bd11e4"
+  },
+  "b1-17-purpose/sections/1/phrases/0/translation": {
+    "text": "I’m explaining it slowly so that you understand it.",
+    "source": "5143d6b0"
+  },
+  "b1-17-purpose/sections/1/title": {
+    "text": "damit: two different subjects",
+    "source": "bd2bffb0"
+  },
+  "b1-17-purpose/sections/2/body": {
+    "text": "[[Wozu?]] (for what purpose?) or [[Wofür?]] (what for?):",
+    "source": "7a8370d8"
+  },
+  "b1-17-purpose/sections/2/phrases/0/translation": {
+    "text": "What do you need the book for? – To prepare for the exam.",
+    "source": "350bbf1d"
+  },
+  "b1-17-purpose/sections/2/title": {
+    "text": "Asking about purpose",
+    "source": "d704c523"
+  },
+  "b1-17-purpose/sections/3/body": {
+    "text": "[[weil]] gives the reason (what came before), and [[um … zu]] the purpose (what we want to happen):\n[[Ich lerne, weil ich morgen eine Prüfung habe.]]\n[[Ich lerne, um die Prüfung zu bestehen.]]",
+    "source": "63244ea6"
+  },
+  "b1-17-purpose/sections/3/title": {
+    "text": "um … zu or weil?",
+    "source": "cb3496c5"
+  },
+  "b1-17-purpose/support/0/explanation": {
+    "text": "[[zu]] goes between the verb and the modal verb: [[schreiben zu können]].",
+    "source": "b4e3de2a"
+  },
+  "b1-17-purpose/support/0/translation": {
+    "text": "I’m taking a course to be able to write better.",
+    "source": "21e4fc49"
+  },
+  "b1-17-purpose/support/1/explanation": {
+    "text": "A separable verb: [[zu]] goes between the prefix and the verb: [[anzufangen]].",
+    "source": "3af9f832"
+  },
+  "b1-17-purpose/support/1/prompt": {
+    "text": "Complete: [[Er steht um fünf auf, um ___.]]",
+    "source": "292aa404"
+  },
+  "b1-17-purpose/support/10/answer": {
+    "text": "when the two subjects are different",
+    "source": "a6f40203"
+  },
+  "b1-17-purpose/support/10/distractors/0": {
+    "text": "when the verb is separable",
+    "source": "a18dd2af"
+  },
+  "b1-17-purpose/support/10/distractors/1": {
+    "text": "when the sentence is short",
+    "source": "8d33b45a"
+  },
+  "b1-17-purpose/support/10/explanation": {
+    "text": "[[um … zu]] has no subject of its own, so the subject must be the same.",
+    "source": "6e31f437"
+  },
+  "b1-17-purpose/support/10/prompt": {
+    "text": "When can’t we use [[um … zu]]?",
+    "source": "da8ff344"
+  },
+  "b1-17-purpose/support/11/explanation": {
+    "text": "The second subject is [[frische Luft]], and the verb is conjugated: [[damit]].",
+    "source": "8a379eb8"
+  },
+  "b1-17-purpose/support/11/translation": {
+    "text": "I’m opening the window so that fresh air comes in.",
+    "source": "f7fcf82c"
+  },
+  "b1-17-purpose/support/12/explanation": {
+    "text": "Here we have [[zu bekommen]] and the same subject: [[um]].",
+    "source": "06c1ac2c"
+  },
+  "b1-17-purpose/support/12/translation": {
+    "text": "I’m opening the window to get some fresh air.",
+    "source": "a2c17df5"
+  },
+  "b1-17-purpose/support/13/explanation": {
+    "text": "Yesterday’s illness is a reason, not a purpose: [[weil]].",
+    "source": "6c210919"
+  },
+  "b1-17-purpose/support/13/prompt": {
+    "text": "Reason or purpose? Complete: [[Ich lerne heute, ___ ich gestern krank war.]]",
+    "source": "20edfe5e"
+  },
+  "b1-17-purpose/support/14/explanation": {
+    "text": "[[wozu]]: for what purpose?",
+    "source": "605efffd"
+  },
+  "b1-17-purpose/support/14/prompt": {
+    "text": "Which question asks about purpose?",
+    "source": "d631b56e"
+  },
+  "b1-17-purpose/support/2/explanation": {
+    "text": "Same subject with [[zu]] + infinitive: [[um]].",
+    "source": "1d269f4c"
+  },
+  "b1-17-purpose/support/2/prompt": {
+    "text": "Complete: [[Sie lernt Englisch, ___ in London zu arbeiten.]] (in order to)",
+    "source": "7c4efe14"
+  },
+  "b1-17-purpose/support/3/explanation": {
+    "text": "First [[um]], then [[mich]], with [[zu konzentrieren]] at the end.",
+    "source": "1b502b95"
+  },
+  "b1-17-purpose/support/3/translation": {
+    "text": "I need quiet to concentrate.",
+    "source": "0b900e74"
+  },
+  "b1-17-purpose/support/4/explanation": {
+    "text": "What comes after [[um … zu]] is the purpose.",
+    "source": "654f3d7f"
+  },
+  "b1-17-purpose/support/4/prompt": {
+    "text": "What is the purpose?",
+    "source": "fc68cae8"
+  },
+  "b1-17-purpose/support/5/explanation": {
+    "text": "After [[damit]], a conjugated verb at the end: [[du … weißt]].",
+    "source": "b954b56b"
+  },
+  "b1-17-purpose/support/5/translation": {
+    "text": "I’ll send you the plan so that you know everything.",
+    "source": "8c3f05b5"
+  },
+  "b1-17-purpose/support/6/explanation": {
+    "text": "Two different subjects: [[damit]].",
+    "source": "2db12594"
+  },
+  "b1-17-purpose/support/6/translation": {
+    "text": "The parents work hard so that their children can go to university.",
+    "source": "68c9bd49"
+  },
+  "b1-17-purpose/support/7/explanation": {
+    "text": "The conjugated verb is at the end of the clause with [[damit]].",
+    "source": "d6d0c8c1"
+  },
+  "b1-17-purpose/support/7/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-17-purpose/support/8/explanation": {
+    "text": "The subjects are different ([[wir]] and [[das Baby]]): [[damit]].",
+    "source": "b069c7d0"
+  },
+  "b1-17-purpose/support/8/prompt": {
+    "text": "Complete: [[Wir sind leise, ___ das Baby schläft.]] (in order to)",
+    "source": "fb1d490a"
+  },
+  "b1-17-purpose/support/9/explanation": {
+    "text": "[[damit]], then the subject [[ihr]], with the verb [[macht]] at the end.",
+    "source": "3d85a20b"
+  },
+  "b1-17-purpose/support/9/translation": {
+    "text": "I’m calling so that you don’t worry.",
+    "source": "8fb2d4a7"
+  },
   "b1-17-purpose/title": {
     "text": "Studying at university: for what purpose?",
     "source": "857042ab"
+  },
+  "word/damit/exampleTranslation": {
+    "text": "Write it down so that you don’t forget it!",
+    "source": "e568368c"
+  },
+  "word/damit/meaning": {
+    "text": "so that",
+    "source": "3808165b"
+  },
+  "word/das Referat/exampleTranslation": {
+    "text": "I’m giving a talk about Vienna tomorrow.",
+    "source": "429e36bf"
+  },
+  "word/das Referat/meaning": {
+    "text": "the talk, the presentation",
+    "source": "60a213e3"
+  },
+  "word/das Seminar/exampleTranslation": {
+    "text": "Only twenty students take part in the seminar discussions.",
+    "source": "f2ee7602"
+  },
+  "word/das Seminar/meaning": {
+    "text": "the seminar",
+    "source": "d215ec23"
+  },
+  "word/das Stipendium/exampleTranslation": {
+    "text": "She got a scholarship for one year.",
+    "source": "4e30ce55"
+  },
+  "word/das Stipendium/meaning": {
+    "text": "the scholarship",
+    "source": "89f4e446"
+  },
+  "word/der Bachelor/exampleTranslation": {
+    "text": "She got her bachelor’s degree after three years.",
+    "source": "d497ce2c"
+  },
+  "word/der Bachelor/meaning": {
+    "text": "the bachelor’s degree",
+    "source": "2b515fb7"
+  },
+  "word/der Dozent/exampleTranslation": {
+    "text": "The lecturer answers questions after the seminar.",
+    "source": "589fc7c6"
+  },
+  "word/der Dozent/meaning": {
+    "text": "the lecturer",
+    "source": "de04b36c"
+  },
+  "word/der Hörsaal/exampleTranslation": {
+    "text": "The lecture hall is completely full today.",
+    "source": "355d763d"
+  },
+  "word/der Hörsaal/meaning": {
+    "text": "the lecture hall",
+    "source": "360b691f"
+  },
+  "word/der Kommilitone/exampleTranslation": {
+    "text": "I’m studying for the exam with a fellow student.",
+    "source": "f99fa3a0"
+  },
+  "word/der Kommilitone/meaning": {
+    "text": "the fellow student",
+    "source": "dea2590f"
+  },
+  "word/der Master/exampleTranslation": {
+    "text": "He’s going to Leipzig for his master’s.",
+    "source": "5b1f42a4"
+  },
+  "word/der Master/meaning": {
+    "text": "the master’s degree",
+    "source": "80a6e56e"
+  },
+  "word/der Professor/exampleTranslation": {
+    "text": "The professor has office hours every Tuesday.",
+    "source": "a6d5e500"
+  },
+  "word/der Professor/meaning": {
+    "text": "the professor (male)",
+    "source": "3b8912d9"
+  },
+  "word/der Studiengang/exampleTranslation": {
+    "text": "The degree course lasts six semesters.",
+    "source": "cde949ad"
+  },
+  "word/der Studiengang/meaning": {
+    "text": "the degree course",
+    "source": "e70bc6ce"
+  },
+  "word/die Hausarbeit/exampleTranslation": {
+    "text": "The term paper has to be fifteen pages long.",
+    "source": "2c1c970a"
+  },
+  "word/die Hausarbeit/meaning": {
+    "text": "the term paper",
+    "source": "9bc51db2"
+  },
+  "word/die Hochschule/exampleTranslation": {
+    "text": "You can study art at this college.",
+    "source": "a07314cf"
+  },
+  "word/die Hochschule/meaning": {
+    "text": "the university, the college",
+    "source": "d89be4d8"
+  },
+  "word/die Professorin/exampleTranslation": {
+    "text": "The professor has written three books.",
+    "source": "19dff2e6"
+  },
+  "word/die Professorin/meaning": {
+    "text": "the professor (female)",
+    "source": "e22ef75f"
+  },
+  "word/die Vorlesung/exampleTranslation": {
+    "text": "The lecture starts at a quarter past eight.",
+    "source": "b5069ff7"
+  },
+  "word/die Vorlesung/meaning": {
+    "text": "the lecture",
+    "source": "05fa6daf"
+  },
+  "word/die Zulassung/exampleTranslation": {
+    "text": "You can’t study without being admitted.",
+    "source": "91cf8bb5"
+  },
+  "word/die Zulassung/meaning": {
+    "text": "the admission",
+    "source": "2eab3ce5"
+  },
+  "word/sich einschreiben/exampleTranslation": {
+    "text": "You have to enrol by the end of September.",
+    "source": "2af1cd34"
+  },
+  "word/sich einschreiben/meaning": {
+    "text": "to enrol",
+    "source": "ade9ca7f"
+  },
+  "word/wozu/exampleTranslation": {
+    "text": "What do you need so many exercise books for?",
+    "source": "66a9c23a"
+  },
+  "word/wozu/meaning": {
+    "text": "what for",
+    "source": "7b21d6e7"
   }
 }

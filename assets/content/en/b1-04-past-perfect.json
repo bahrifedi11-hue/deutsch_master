@@ -1,14 +1,426 @@
 {
-  "b1-04-past-perfect/title": {
-    "text": "Small accidents: what had happened before",
-    "source": "8b7c9604"
+  "b1-04-past-perfect/examples/0/translation": {
+    "text": "When I arrived at the station, the train had already left.",
+    "source": "8dc2163e"
+  },
+  "b1-04-past-perfect/examples/1/translation": {
+    "text": "I was tired because I had slept badly.",
+    "source": "0fe05f61"
+  },
+  "b1-04-past-perfect/examples/2/translation": {
+    "text": "The road was wet because it had rained.",
+    "source": "83ab0aa9"
+  },
+  "b1-04-past-perfect/examples/3/translation": {
+    "text": "We were standing at the door: I had forgotten the key.",
+    "source": "a629c0a2"
+  },
+  "b1-04-past-perfect/examples/4/translation": {
+    "text": "The phone fell into the water. I had only just bought it!",
+    "source": "9195ec65"
+  },
+  "b1-04-past-perfect/exercises/0/explanation": {
+    "text": "[[essen]] goes with [[haben]]. In the Plusquamperfekt: [[gegessen hatte]].",
+    "source": "c3efbd90"
+  },
+  "b1-04-past-perfect/exercises/0/translation": {
+    "text": "I wasn’t hungry because I had already eaten.",
+    "source": "59f84a7b"
+  },
+  "b1-04-past-perfect/exercises/1/answer": {
+    "text": "Lena cooked",
+    "source": "2470a53c"
+  },
+  "b1-04-past-perfect/exercises/1/distractors/0": {
+    "text": "We arrived",
+    "source": "10ce3aec"
+  },
+  "b1-04-past-perfect/exercises/1/distractors/1": {
+    "text": "Both happened at the same time",
+    "source": "ce4a1bf9"
+  },
+  "b1-04-past-perfect/exercises/1/explanation": {
+    "text": "[[hatte gekocht]] is the first event; [[kamen]] comes after it.",
+    "source": "0fc6e10a"
+  },
+  "b1-04-past-perfect/exercises/1/prompt": {
+    "text": "What happened first?",
+    "source": "d8c286c9"
+  },
+  "b1-04-past-perfect/exercises/2/explanation": {
+    "text": "[[abfahren]] is movement, so it goes with [[sein]]: [[war abgefahren]].",
+    "source": "09d29e7b"
+  },
+  "b1-04-past-perfect/exercises/2/translation": {
+    "text": "The bus had already left when I came.",
+    "source": "b09ed3e4"
+  },
+  "b1-04-past-perfect/exercises/3/explanation": {
+    "text": "[[hatte]] is in second position and [[gesehen]] at the end.",
+    "source": "6f04e3f8"
+  },
+  "b1-04-past-perfect/exercises/3/translation": {
+    "text": "He hadn’t seen the car.",
+    "source": "2cd0d505"
+  },
+  "b1-04-past-perfect/exercises/4/explanation": {
+    "text": "After [[weil]] the auxiliary goes to the end: [[hatte]].",
+    "source": "d5d03e21"
+  },
+  "b1-04-past-perfect/exercises/4/prompt": {
+    "text": "Complete: [[Sie war müde, weil sie lange gearbeitet ___.]] (haben)",
+    "source": "78fc7b46"
+  },
+  "b1-04-past-perfect/quiz/0/translation": {
+    "text": "We had just washed the car when it started raining.",
+    "source": "c0632f83"
+  },
+  "b1-04-past-perfect/quiz/1/translation": {
+    "text": "The children had already fallen asleep when the film started.",
+    "source": "5a8ec59f"
   },
   "b1-04-past-perfect/quiz/2/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "b1-04-past-perfect/quiz/3/answer": {
+    "text": "Paul left",
+    "source": "83bd3e0d"
+  },
+  "b1-04-past-perfect/quiz/3/distractors/0": {
+    "text": "I phoned Paul",
+    "source": "3c07c60d"
+  },
+  "b1-04-past-perfect/quiz/3/distractors/1": {
+    "text": "Both happened at the same time",
+    "source": "ce4a1bf9"
+  },
+  "b1-04-past-perfect/quiz/3/prompt": {
+    "text": "What happened first?",
+    "source": "d8c286c9"
+  },
+  "b1-04-past-perfect/quiz/4/translation": {
+    "text": "The train had already left.",
+    "source": "86691140"
+  },
+  "b1-04-past-perfect/sections/0/body": {
+    "text": "The Plusquamperfekt is like the Perfekt, but the auxiliary is in the Präteritum: [[hatte]] or [[war]] + Partizip II at the end:",
+    "source": "11a57c23"
+  },
+  "b1-04-past-perfect/sections/0/phrases/0/translation": {
+    "text": "I had eaten.",
+    "source": "fc00af16"
+  },
+  "b1-04-past-perfect/sections/0/phrases/1/translation": {
+    "text": "The train had left.",
+    "source": "86691140"
+  },
+  "b1-04-past-perfect/sections/0/title": {
+    "text": "The form",
+    "source": "8f398974"
+  },
+  "b1-04-past-perfect/sections/1/body": {
+    "text": "The rule is the same as in the Perfekt: [[war]] with verbs of movement to a place and change of state, [[hatte]] with all others:\n[[Sie war schon gegangen.]] · [[Er war eingeschlafen.]]\n[[Wir hatten alles vergessen.]]",
+    "source": "82226d95"
+  },
+  "b1-04-past-perfect/sections/1/title": {
+    "text": "hatte or war?",
+    "source": "23105a67"
+  },
+  "b1-04-past-perfect/sections/2/body": {
+    "text": "We use it for what happened first. The second event is in the Präteritum (or the Perfekt in speech):\n[[Als ich ankam, war der Zug schon abgefahren.]]\nThe train left first, then I arrived. It often comes with [[schon]] (already) or [[gerade]] (just).",
+    "source": "cce5ce68"
+  },
+  "b1-04-past-perfect/sections/2/title": {
+    "text": "Two events in the past",
+    "source": "1537fe65"
+  },
+  "b1-04-past-perfect/support/0/explanation": {
+    "text": "[[habe]] becomes [[hatte]], and the Partizip II doesn’t change.",
+    "source": "82032093"
+  },
+  "b1-04-past-perfect/support/0/prompt": {
+    "text": "What is the Plusquamperfekt of [[ich habe gekauft]]?",
+    "source": "e1a59152"
+  },
+  "b1-04-past-perfect/support/1/explanation": {
+    "text": "After [[hattest]] comes the Partizip II: [[vergessen]].",
+    "source": "d65ba402"
+  },
+  "b1-04-past-perfect/support/1/translation": {
+    "text": "You had forgotten the appointment yet again.",
+    "source": "f82e3dce"
+  },
+  "b1-04-past-perfect/support/10/answer": {
+    "text": "She lost her ring",
+    "source": "a980528f"
+  },
+  "b1-04-past-perfect/support/10/distractors/0": {
+    "text": "She cried",
+    "source": "cc0743ef"
+  },
+  "b1-04-past-perfect/support/10/distractors/1": {
+    "text": "Both happened at the same time",
+    "source": "ce4a1bf9"
+  },
+  "b1-04-past-perfect/support/10/explanation": {
+    "text": "The first event is in the Plusquamperfekt: [[verloren hatte]].",
+    "source": "18119a90"
+  },
+  "b1-04-past-perfect/support/10/prompt": {
+    "text": "What happened first?",
+    "source": "d8c286c9"
+  },
+  "b1-04-past-perfect/support/11/explanation": {
+    "text": "The driver ran away before the police came: [[war weggelaufen]].",
+    "source": "7c243be8"
+  },
+  "b1-04-past-perfect/support/11/translation": {
+    "text": "When the police came, the driver had already run away.",
+    "source": "8ef03a5e"
+  },
+  "b1-04-past-perfect/support/12/answer": {
+    "text": "For what happened before another past event",
+    "source": "13b00a17"
+  },
+  "b1-04-past-perfect/support/12/distractors/0": {
+    "text": "For everything that happened yesterday",
+    "source": "b547fc51"
+  },
+  "b1-04-past-perfect/support/12/distractors/1": {
+    "text": "For what will happen tomorrow",
+    "source": "5dd92002"
+  },
+  "b1-04-past-perfect/support/12/prompt": {
+    "text": "When do we use the Plusquamperfekt?",
+    "source": "00834e71"
+  },
+  "b1-04-past-perfect/support/13/explanation": {
+    "text": "The film began first: [[hatte angefangen]], then I came: [[kam]].",
+    "source": "bfbafb71"
+  },
+  "b1-04-past-perfect/support/13/prompt": {
+    "text": "I arrived after the film had begun. Which sentence says that?",
+    "source": "1c2c999d"
+  },
+  "b1-04-past-perfect/support/14/explanation": {
+    "text": "After the clause with [[als]] the verb [[hatten]] comes first, and [[gegessen]] goes at the end.",
+    "source": "b4ce3e7a"
+  },
+  "b1-04-past-perfect/support/14/translation": {
+    "text": "When we arrived, the guests had already eaten.",
+    "source": "6358d788"
+  },
+  "b1-04-past-perfect/support/2/explanation": {
+    "text": "With [[ihr]]: [[hattet]].",
+    "source": "d28f305d"
+  },
+  "b1-04-past-perfect/support/2/prompt": {
+    "text": "Complete: [[Ihr ___ schon angefangen.]] (haben, Plusquamperfekt)",
+    "source": "c0d8e75e"
+  },
+  "b1-04-past-perfect/support/3/explanation": {
+    "text": "[[hatte]] in second position and [[verloren]] at the end of the sentence.",
+    "source": "229a23c8"
+  },
+  "b1-04-past-perfect/support/3/translation": {
+    "text": "She had lost her passport.",
+    "source": "df1d5908"
+  },
+  "b1-04-past-perfect/support/4/explanation": {
+    "text": "The subject [[sein Team]] is singular: [[hatte]] at the end of the clause with [[weil]].",
+    "source": "993f2a6b"
+  },
+  "b1-04-past-perfect/support/4/translation": {
+    "text": "He was sad because his team had lost.",
+    "source": "4f908e35"
+  },
+  "b1-04-past-perfect/support/5/explanation": {
+    "text": "[[gehen]] is movement to a place: [[war gegangen]].",
+    "source": "7dfe392f"
+  },
+  "b1-04-past-perfect/support/5/translation": {
+    "text": "Maria had already gone home.",
+    "source": "d6f6bf8a"
+  },
+  "b1-04-past-perfect/support/6/explanation": {
+    "text": "[[Sie war angekommen.]] but [[Sie hatte geschrieben.]]",
+    "source": "4816c2fa"
+  },
+  "b1-04-past-perfect/support/6/prompt": {
+    "text": "Which verb takes [[war]] in the Plusquamperfekt?",
+    "source": "0f75e0b0"
+  },
+  "b1-04-past-perfect/support/7/explanation": {
+    "text": "[[bezahlen]] with [[haben]]: [[hatten bezahlt]].",
+    "source": "c73e4c59"
+  },
+  "b1-04-past-perfect/support/7/translation": {
+    "text": "We had already paid the bill.",
+    "source": "a7c08d03"
+  },
+  "b1-04-past-perfect/support/8/explanation": {
+    "text": "[[aufstehen]] with [[sein]]: [[war aufgestanden]].",
+    "source": "6ed37d39"
+  },
+  "b1-04-past-perfect/support/8/prompt": {
+    "text": "Complete: [[Ich ___ zu spät aufgestanden.]] (hatte / war)",
+    "source": "f668592e"
+  },
+  "b1-04-past-perfect/support/9/explanation": {
+    "text": "[[fahren]] is movement: [[war gefahren]].",
+    "source": "1bd0d762"
+  },
   "b1-04-past-perfect/support/9/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "b1-04-past-perfect/title": {
+    "text": "Small accidents: what had happened before",
+    "source": "8b7c9604"
+  },
+  "word/abschleppen/exampleTranslation": {
+    "text": "The garage towed our car away.",
+    "source": "6262e0c6"
+  },
+  "word/abschleppen/meaning": {
+    "text": "to tow away",
+    "source": "fbaca4d2"
+  },
+  "word/ausrutschen/exampleTranslation": {
+    "text": "He slipped on the wet floor.",
+    "source": "a3c941f0"
+  },
+  "word/ausrutschen/meaning": {
+    "text": "to slip",
+    "source": "5a1ed9a1"
+  },
+  "word/bremsen/exampleTranslation": {
+    "text": "The driver braked too late.",
+    "source": "99166b3d"
+  },
+  "word/bremsen/meaning": {
+    "text": "to brake",
+    "source": "6b9cd2b0"
+  },
+  "word/das Missgeschick/exampleTranslation": {
+    "text": "I had a little mishap yesterday.",
+    "source": "b1ae2a63"
+  },
+  "word/das Missgeschick/meaning": {
+    "text": "the mishap",
+    "source": "75b8c007"
+  },
+  "word/der Augenzeuge/exampleTranslation": {
+    "text": "An eyewitness called the police.",
+    "source": "9e3be4a5"
+  },
+  "word/der Augenzeuge/meaning": {
+    "text": "the eyewitness",
+    "source": "8310a6a1"
+  },
+  "word/der Kratzer/exampleTranslation": {
+    "text": "The car had a scratch on the door.",
+    "source": "d37f9755"
+  },
+  "word/der Kratzer/meaning": {
+    "text": "the scratch",
+    "source": "3537b3be"
+  },
+  "word/der Sachschaden/exampleTranslation": {
+    "text": "Fortunately there was only damage to property.",
+    "source": "a8ee3ec4"
+  },
+  "word/der Sachschaden/meaning": {
+    "text": "the damage to property",
+    "source": "bc3f36d6"
+  },
+  "word/der Sturz/exampleTranslation": {
+    "text": "After the fall her knee hurt.",
+    "source": "d62837a5"
+  },
+  "word/der Sturz/meaning": {
+    "text": "the fall",
+    "source": "6226fae7"
+  },
+  "word/der Zusammenstoß/exampleTranslation": {
+    "text": "The police came after the collision.",
+    "source": "0f1d405b"
+  },
+  "word/der Zusammenstoß/meaning": {
+    "text": "the collision",
+    "source": "9dcbf342"
+  },
+  "word/die Beule/exampleTranslation": {
+    "text": "After the accident the car had a big dent.",
+    "source": "84c49ba1"
+  },
+  "word/die Beule/meaning": {
+    "text": "the dent",
+    "source": "ccfa0b77"
+  },
+  "word/die Schuld/exampleTranslation": {
+    "text": "The accident wasn’t my fault.",
+    "source": "8105b916"
+  },
+  "word/die Schuld/meaning": {
+    "text": "the fault, the blame",
+    "source": "69e9451c"
+  },
+  "word/die Ursache/exampleTranslation": {
+    "text": "The police don’t know the cause yet.",
+    "source": "d144242d"
+  },
+  "word/die Ursache/meaning": {
+    "text": "the cause",
+    "source": "754d0470"
+  },
+  "word/die Zeugin/exampleTranslation": {
+    "text": "The witness had seen everything clearly.",
+    "source": "c4b3b7f0"
+  },
+  "word/die Zeugin/meaning": {
+    "text": "the witness (female)",
+    "source": "8f8ce4ab"
+  },
+  "word/rechtzeitig/exampleTranslation": {
+    "text": "Fortunately she had braked in time.",
+    "source": "8d486f92"
+  },
+  "word/rechtzeitig/meaning": {
+    "text": "in time",
+    "source": "5d29aa69"
+  },
+  "word/stolpern/exampleTranslation": {
+    "text": "I tripped over my bag.",
+    "source": "ea3ea93e"
+  },
+  "word/stolpern/meaning": {
+    "text": "to trip",
+    "source": "fb35a92b"
+  },
+  "word/verschütten/exampleTranslation": {
+    "text": "I spilled the coffee on the carpet.",
+    "source": "22732d3b"
+  },
+  "word/verschütten/meaning": {
+    "text": "to spill",
+    "source": "8f2b5a18"
+  },
+  "word/zerbrechen/exampleTranslation": {
+    "text": "The glass fell on the floor and broke.",
+    "source": "ae01da3b"
+  },
+  "word/zerbrechen/meaning": {
+    "text": "to break, to shatter",
+    "source": "0a6ffa0f"
+  },
+  "word/zusammenstoßen/exampleTranslation": {
+    "text": "Two cars collided at the junction.",
+    "source": "288f14db"
+  },
+  "word/zusammenstoßen/meaning": {
+    "text": "to collide",
+    "source": "b4e3fdc1"
   }
 }

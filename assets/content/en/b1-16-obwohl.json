@@ -1,6 +1,410 @@
 {
+  "b1-16-obwohl/examples/0/translation": {
+    "text": "Although he was injured, he played on.",
+    "source": "5d287bf1"
+  },
+  "b1-16-obwohl/examples/1/translation": {
+    "text": "We lost although we played well.",
+    "source": "d83782f9"
+  },
+  "b1-16-obwohl/examples/2/translation": {
+    "text": "It was very hot. Nevertheless everyone ran to the finish.",
+    "source": "b3830530"
+  },
+  "b1-16-obwohl/examples/3/translation": {
+    "text": "She trains every day although she has little time.",
+    "source": "1d1a8090"
+  },
+  "b1-16-obwohl/examples/4/translation": {
+    "text": "Despite the cold he swims in the lake.",
+    "source": "45d420a6"
+  },
+  "b1-16-obwohl/exercises/0/explanation": {
+    "text": "The rain doesn’t stop him, and the clause after the gap has its verb at the end: [[obwohl]].",
+    "source": "a1a080bf"
+  },
+  "b1-16-obwohl/exercises/0/translation": {
+    "text": "He’s jogging although it’s raining hard.",
+    "source": "af511c3e"
+  },
+  "b1-16-obwohl/exercises/1/explanation": {
+    "text": "The verb [[joggt]] comes right after the gap, so this is a main clause: [[trotzdem]].",
+    "source": "f027ead8"
+  },
+  "b1-16-obwohl/exercises/1/translation": {
+    "text": "It’s raining hard. Nevertheless he’s jogging in the park.",
+    "source": "65a72251"
+  },
+  "b1-16-obwohl/exercises/2/explanation": {
+    "text": "The verb [[ist]] is at the end of the subordinate clause, then the verb [[arbeitet]] right after the comma.",
+    "source": "b498a2f5"
+  },
+  "b1-16-obwohl/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-16-obwohl/exercises/3/explanation": {
+    "text": "[[obwohl]] after the comma, and the verb [[hatten]] at the end.",
+    "source": "d15cc971"
+  },
+  "b1-16-obwohl/exercises/3/translation": {
+    "text": "We won although we had fewer players.",
+    "source": "0315ed10"
+  },
+  "b1-16-obwohl/exercises/4/explanation": {
+    "text": "nevertheless: [[trotzdem]], with the verb [[macht]] right after it.",
+    "source": "1540a873"
+  },
+  "b1-16-obwohl/exercises/4/prompt": {
+    "text": "Complete: [[Das Training ist hart. ___ macht es Spaß.]] (nevertheless)",
+    "source": "1b1942d0"
+  },
+  "b1-16-obwohl/quiz/0/translation": {
+    "text": "Although the match was boring, we stayed until the end.",
+    "source": "dff7409d"
+  },
+  "b1-16-obwohl/quiz/1/translation": {
+    "text": "The ticket was expensive. I bought it anyway.",
+    "source": "db25550e"
+  },
+  "b1-16-obwohl/quiz/2/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "06f18fec"
+  },
+  "b1-16-obwohl/quiz/3/prompt": {
+    "text": "Complete: [[___ des schlechten Wetters kamen viele Zuschauer.]]",
+    "source": "c186c1bc"
+  },
+  "b1-16-obwohl/quiz/4/translation": {
+    "text": "Although I don’t train much, I’m fit.",
+    "source": "d92d66c0"
+  },
+  "b1-16-obwohl/sections/0/body": {
+    "text": "[[obwohl]] introduces a subordinate clause, with the conjugated verb at the end:",
+    "source": "ace42859"
+  },
+  "b1-16-obwohl/sections/0/phrases/0/translation": {
+    "text": "I’m going to training although I’m tired.",
+    "source": "786a68f9"
+  },
+  "b1-16-obwohl/sections/0/phrases/1/translation": {
+    "text": "Although I’m tired, I’m going to training.",
+    "source": "01266aad"
+  },
+  "b1-16-obwohl/sections/0/title": {
+    "text": "obwohl: although",
+    "source": "b979a6a1"
+  },
+  "b1-16-obwohl/sections/1/body": {
+    "text": "[[trotzdem]] is in the main clause. If it comes first, the verb follows directly:",
+    "source": "3dba7697"
+  },
+  "b1-16-obwohl/sections/1/phrases/0/translation": {
+    "text": "I’m tired. Nevertheless I’m going to training.",
+    "source": "96b4f740"
+  },
+  "b1-16-obwohl/sections/1/phrases/1/translation": {
+    "text": "I’m tired. I’m going to training anyway.",
+    "source": "75de58f3"
+  },
+  "b1-16-obwohl/sections/1/title": {
+    "text": "trotzdem: nevertheless",
+    "source": "41088e17"
+  },
+  "b1-16-obwohl/sections/2/body": {
+    "text": "[[obwohl]] goes with the information we’d expect to prevent something, and [[trotzdem]] with the unexpected result. [[trotz]] is followed by a noun in the Genitiv.\nThe opposite of [[obwohl]] is [[weil]]: the reason that explains the result.",
+    "source": "0c585f5d"
+  },
+  "b1-16-obwohl/sections/2/phrases/0/translation": {
+    "text": "although it’s raining (clause)",
+    "source": "463702da"
+  },
+  "b1-16-obwohl/sections/2/phrases/1/translation": {
+    "text": "despite the rain (noun)",
+    "source": "cd64942b"
+  },
+  "b1-16-obwohl/sections/2/title": {
+    "text": "Don’t mix them up",
+    "source": "3dbf9aec"
+  },
+  "b1-16-obwohl/support/0/explanation": {
+    "text": "The conjugated verb is at the end of the subordinate clause: [[sie … hat]].",
+    "source": "541baa06"
+  },
+  "b1-16-obwohl/support/0/translation": {
+    "text": "She’s coming along although she doesn’t feel like it.",
+    "source": "eff1b3a0"
+  },
+  "b1-16-obwohl/support/1/explanation": {
+    "text": "The separable verb is one word at the end of the subordinate clause: [[wehtut]].",
+    "source": "f01f15eb"
+  },
+  "b1-16-obwohl/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-16-obwohl/support/10/explanation": {
+    "text": "[[trotz des Regens]]: preposition + noun.",
+    "source": "5ce5181c"
+  },
+  "b1-16-obwohl/support/10/prompt": {
+    "text": "Which word is followed by a noun in the Genitiv?",
+    "source": "503ba56b"
+  },
+  "b1-16-obwohl/support/11/explanation": {
+    "text": "After the gap there’s only a noun and no verb: [[trotz]] + Genitiv.",
+    "source": "2b879045"
+  },
+  "b1-16-obwohl/support/11/translation": {
+    "text": "Despite her injury she played on.",
+    "source": "b004d01c"
+  },
+  "b1-16-obwohl/support/12/explanation": {
+    "text": "Being ill is a logical reason to stay at home, so the connector is [[weil]].",
+    "source": "f2be439c"
+  },
+  "b1-16-obwohl/support/12/prompt": {
+    "text": "Complete: [[Er bleibt zu Hause, ___ er krank ist.]]",
+    "source": "cefde99c"
+  },
+  "b1-16-obwohl/support/13/explanation": {
+    "text": "[[obwohl]] goes with the first piece of information ([[klein]]), and the verb is at the end.",
+    "source": "55f81dd1"
+  },
+  "b1-16-obwohl/support/13/prompt": {
+    "text": "Turn it into a sentence with [[obwohl]]: [[Sie ist klein. Trotzdem spielt sie gut Basketball.]]",
+    "source": "cf233b70"
+  },
+  "b1-16-obwohl/support/14/explanation": {
+    "text": "Training is the reason he won: [[weil]].",
+    "source": "feb0bf5f"
+  },
+  "b1-16-obwohl/support/14/translation": {
+    "text": "He won because he trained a lot.",
+    "source": "76de9a0b"
+  },
+  "b1-16-obwohl/support/2/answer": {
+    "text": "He slept for a long time, but he was tired anyway.",
+    "source": "8737666d"
+  },
+  "b1-16-obwohl/support/2/distractors/0": {
+    "text": "He was tired because he had slept little.",
+    "source": "51d18a19"
+  },
+  "b1-16-obwohl/support/2/distractors/1": {
+    "text": "He slept for a long time, so he wasn’t tired.",
+    "source": "4503dd2f"
+  },
+  "b1-16-obwohl/support/2/explanation": {
+    "text": "[[obwohl]]: the result is the opposite of what we expect.",
+    "source": "d5b9a8fc"
+  },
+  "b1-16-obwohl/support/2/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-16-obwohl/support/3/explanation": {
+    "text": "although: [[obwohl]], with the verb [[kommt]] at the end.",
+    "source": "e3433d2e"
+  },
+  "b1-16-obwohl/support/3/prompt": {
+    "text": "Complete: [[Ich mag ihn, ___ er oft zu spät kommt.]] (although)",
+    "source": "a8c747dd"
+  },
+  "b1-16-obwohl/support/4/explanation": {
+    "text": "[[ist]] is the last word of the subordinate clause.",
+    "source": "c9c91311"
+  },
+  "b1-16-obwohl/support/4/translation": {
+    "text": "He’s buying the bike although it’s expensive.",
+    "source": "c2460d12"
+  },
+  "b1-16-obwohl/support/5/explanation": {
+    "text": "The verb comes right after [[trotzdem]], and with [[ich]]: [[springe]].",
+    "source": "33f39e1f"
+  },
+  "b1-16-obwohl/support/5/translation": {
+    "text": "I’m scared. I jump into the water anyway.",
+    "source": "ef9db6a5"
+  },
+  "b1-16-obwohl/support/6/explanation": {
+    "text": "[[trotzdem]] in first position and the verb in second.",
+    "source": "ad7598ea"
+  },
+  "b1-16-obwohl/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-16-obwohl/support/7/explanation": {
+    "text": "[[trotzdem]], then [[haben]], then the subject [[wir]], with the Partizip II at the end.",
+    "source": "f1d7fb71"
+  },
+  "b1-16-obwohl/support/7/translation": {
+    "text": "Nevertheless we didn’t give up.",
+    "source": "e0e1897d"
+  },
+  "b1-16-obwohl/support/8/explanation": {
+    "text": "[[trotzdem]] can also come after the verb.",
+    "source": "3814d877"
+  },
+  "b1-16-obwohl/support/8/translation": {
+    "text": "The team lost. The fans are happy all the same.",
+    "source": "0990320b"
+  },
+  "b1-16-obwohl/support/9/explanation": {
+    "text": "anyway: [[trotzdem]].",
+    "source": "d92d60b4"
+  },
+  "b1-16-obwohl/support/9/prompt": {
+    "text": "Complete: [[Es ist spät. Wir üben ___ weiter.]] (anyway)",
+    "source": "5effd6d5"
+  },
   "b1-16-obwohl/title": {
     "text": "Exercising despite being tired: obwohl and trotzdem",
     "source": "91214f7a"
+  },
+  "word/antreten/exampleTranslation": {
+    "text": "She’s competing against the best player.",
+    "source": "5b11f725"
+  },
+  "word/antreten/meaning": {
+    "text": "to compete (against)",
+    "source": "e217a33e"
+  },
+  "word/das Unentschieden/exampleTranslation": {
+    "text": "The match ended in a draw.",
+    "source": "75e43f55"
+  },
+  "word/das Unentschieden/meaning": {
+    "text": "the draw",
+    "source": "fe1ef941"
+  },
+  "word/der Gegner/exampleTranslation": {
+    "text": "The opponent was stronger than us.",
+    "source": "9d480d5f"
+  },
+  "word/der Gegner/meaning": {
+    "text": "the opponent",
+    "source": "f489dc96"
+  },
+  "word/der Muskel/exampleTranslation": {
+    "text": "All my muscles hurt after training.",
+    "source": "4ffa1d8a"
+  },
+  "word/der Muskel/meaning": {
+    "text": "the muscle",
+    "source": "d5895422"
+  },
+  "word/der Muskelkater/exampleTranslation": {
+    "text": "I went climbing yesterday and today my muscles are sore.",
+    "source": "0f36b8a8"
+  },
+  "word/der Muskelkater/meaning": {
+    "text": "the sore muscles",
+    "source": "33760e24"
+  },
+  "word/der Pokal/exampleTranslation": {
+    "text": "The team won the cup.",
+    "source": "a886e9f3"
+  },
+  "word/der Pokal/meaning": {
+    "text": "the cup (trophy)",
+    "source": "57ad92ae"
+  },
+  "word/der Schiedsrichter/exampleTranslation": {
+    "text": "The referee showed the red card.",
+    "source": "812a9826"
+  },
+  "word/der Schiedsrichter/meaning": {
+    "text": "the referee",
+    "source": "d365c438"
+  },
+  "word/der Wettkampf/exampleTranslation": {
+    "text": "The competition is on Saturday.",
+    "source": "46f9e330"
+  },
+  "word/der Wettkampf/meaning": {
+    "text": "the competition",
+    "source": "6e105d9c"
+  },
+  "word/die Ausdauer/exampleTranslation": {
+    "text": "You need a lot of stamina for swimming.",
+    "source": "392c41f8"
+  },
+  "word/die Ausdauer/meaning": {
+    "text": "the stamina",
+    "source": "a66eaf6f"
+  },
+  "word/die Bestzeit/exampleTranslation": {
+    "text": "He ran the 100 metres in a new best time.",
+    "source": "ce55bb72"
+  },
+  "word/die Bestzeit/meaning": {
+    "text": "the best time",
+    "source": "f1648190"
+  },
+  "word/die Kraft/exampleTranslation": {
+    "text": "At the end I had no strength left.",
+    "source": "86f8fbca"
+  },
+  "word/die Kraft/meaning": {
+    "text": "the strength",
+    "source": "a04d64ca"
+  },
+  "word/die Medaille/exampleTranslation": {
+    "text": "There’s a silver medal for second place.",
+    "source": "c814fb9e"
+  },
+  "word/die Medaille/meaning": {
+    "text": "the medal",
+    "source": "95f09039"
+  },
+  "word/die Meisterschaft/exampleTranslation": {
+    "text": "The championship lasts two weeks.",
+    "source": "d78f565f"
+  },
+  "word/die Meisterschaft/meaning": {
+    "text": "the championship",
+    "source": "58839947"
+  },
+  "word/die Müdigkeit/exampleTranslation": {
+    "text": "Fresh air helps against tiredness.",
+    "source": "4965f596"
+  },
+  "word/die Müdigkeit/meaning": {
+    "text": "the tiredness",
+    "source": "3b2f0b3f"
+  },
+  "word/durchhalten/exampleTranslation": {
+    "text": "Keep going, only two more kilometres!",
+    "source": "6a622006"
+  },
+  "word/durchhalten/meaning": {
+    "text": "to hold out, to keep going",
+    "source": "2821b6f1"
+  },
+  "word/obwohl/exampleTranslation": {
+    "text": "Although it’s cold, he isn’t wearing a jacket.",
+    "source": "be4cf1ea"
+  },
+  "word/obwohl/meaning": {
+    "text": "although",
+    "source": "f0557d3a"
+  },
+  "word/sich dehnen/exampleTranslation": {
+    "text": "After running I stretch for ten minutes.",
+    "source": "a81126dc"
+  },
+  "word/sich dehnen/meaning": {
+    "text": "to stretch",
+    "source": "8ee93fea"
+  },
+  "word/siegen/exampleTranslation": {
+    "text": "Our team won 3–1.",
+    "source": "eab5078b"
+  },
+  "word/siegen/meaning": {
+    "text": "to win, to be victorious",
+    "source": "e5b2466b"
   }
 }

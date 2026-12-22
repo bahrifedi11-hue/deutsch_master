@@ -1,6 +1,426 @@
 {
+  "b1-26-noun-verb/examples/0/translation": {
+    "text": "Age doesn’t matter here.",
+    "source": "11f0549f"
+  },
+  "b1-26-noun-verb/examples/1/translation": {
+    "text": "The meeting room is available until 12.",
+    "source": "ecbe9c6d"
+  },
+  "b1-26-noun-verb/examples/2/translation": {
+    "text": "Moving is out of the question for me.",
+    "source": "087cf784"
+  },
+  "b1-26-noun-verb/examples/3/translation": {
+    "text": "Please show consideration for your colleagues!",
+    "source": "8d148197"
+  },
+  "b1-26-noun-verb/examples/4/translation": {
+    "text": "The boss commented on the proposal.",
+    "source": "8938fac5"
+  },
+  "b1-26-noun-verb/exercises/0/explanation": {
+    "text": "The full expression: [[eine Rolle spielen]].",
+    "source": "15dd84d5"
+  },
+  "b1-26-noun-verb/exercises/0/translation": {
+    "text": "The price plays a big role.",
+    "source": "0c366bea"
+  },
+  "b1-26-noun-verb/exercises/1/explanation": {
+    "text": "The full expression: [[zur Verfügung stehen]].",
+    "source": "7e97eaa3"
+  },
+  "b1-26-noun-verb/exercises/1/translation": {
+    "text": "A laptop is available to you in the office.",
+    "source": "37bc2c6d"
+  },
+  "b1-26-noun-verb/exercises/2/explanation": {
+    "text": "The noun goes with [[ein]], so we negate it with [[kein]].",
+    "source": "e225a783"
+  },
+  "b1-26-noun-verb/exercises/2/prompt": {
+    "text": "How do we negate this? [[Das spielt ___.]]",
+    "source": "5248f6dc"
+  },
+  "b1-26-noun-verb/exercises/3/explanation": {
+    "text": "[[macht]] is in second position and [[große Fortschritte]] at the end.",
+    "source": "9782e0d2"
+  },
+  "b1-26-noun-verb/exercises/3/translation": {
+    "text": "She’s making great progress in German.",
+    "source": "2bef8614"
+  },
+  "b1-26-noun-verb/exercises/4/explanation": {
+    "text": "The expression: [[Rücksicht nehmen auf]].",
+    "source": "95845953"
+  },
+  "b1-26-noun-verb/exercises/4/prompt": {
+    "text": "Complete: [[Bitte ___ Sie Rücksicht auf die Nachbarn!]]",
+    "source": "65086a31"
+  },
+  "b1-26-noun-verb/quiz/0/translation": {
+    "text": "When are you finally going to submit an application?",
+    "source": "17e4916d"
+  },
+  "b1-26-noun-verb/quiz/1/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-26-noun-verb/quiz/2/translation": {
+    "text": "I have sympathy for your situation.",
+    "source": "bfa9e0b2"
+  },
+  "b1-26-noun-verb/quiz/3/translation": {
+    "text": "On the last day we said goodbye to our colleagues.",
+    "source": "1739e9c5"
+  },
+  "b1-26-noun-verb/quiz/4/translation": {
+    "text": "The kitchen is available to everyone.",
+    "source": "8dfd4a6e"
+  },
+  "b1-26-noun-verb/sections/0/body": {
+    "text": "A noun and a verb that share one meaning. The verb alone doesn’t give the meaning, so we learn them together:",
+    "source": "c95fde04"
+  },
+  "b1-26-noun-verb/sections/0/phrases/0/translation": {
+    "text": "to play a role, to matter",
+    "source": "44d5c373"
+  },
+  "b1-26-noun-verb/sections/0/phrases/1/translation": {
+    "text": "to be available",
+    "source": "5d2c416b"
+  },
+  "b1-26-noun-verb/sections/0/phrases/2/translation": {
+    "text": "to be a possibility",
+    "source": "d44de1b1"
+  },
+  "b1-26-noun-verb/sections/0/phrases/3/translation": {
+    "text": "to show consideration for",
+    "source": "59f5a3dc"
+  },
+  "b1-26-noun-verb/sections/0/phrases/4/translation": {
+    "text": "to give an opinion on, to comment on",
+    "source": "c7a1465e"
+  },
+  "b1-26-noun-verb/sections/0/title": {
+    "text": "What are they?",
+    "source": "652f78d0"
+  },
+  "b1-26-noun-verb/sections/1/body": {
+    "text": "There is often a simple verb with the same meaning. The longer expression suits letters and meetings better:",
+    "source": "2c6926fc"
+  },
+  "b1-26-noun-verb/sections/1/phrases/0/translation": {
+    "text": "to submit an application",
+    "source": "d69ae861"
+  },
+  "b1-26-noun-verb/sections/1/phrases/1/translation": {
+    "text": "to express",
+    "source": "7dbe4634"
+  },
+  "b1-26-noun-verb/sections/1/phrases/2/translation": {
+    "text": "to say goodbye",
+    "source": "7b20e62b"
+  },
+  "b1-26-noun-verb/sections/1/title": {
+    "text": "More formal",
+    "source": "d8904545"
+  },
+  "b1-26-noun-verb/sections/2/body": {
+    "text": "Only the verb is conjugated, in its normal place, and the noun is near the end of the sentence:\n[[Der Raum steht uns ab neun Uhr zur Verfügung.]]\nIn a subordinate clause they come together at the end: [[…, weil der Preis eine große Rolle spielt.]]",
+    "source": "966adb0a"
+  },
+  "b1-26-noun-verb/sections/2/title": {
+    "text": "The order",
+    "source": "b810cd69"
+  },
+  "b1-26-noun-verb/sections/3/body": {
+    "text": "If the noun has [[ein]] or no article, we usually negate it with [[kein]]: [[Das spielt keine Rolle.]] · [[Er nimmt keine Rücksicht.]]\nWith a preposition we negate with [[nicht]]: [[Das kommt nicht in Frage.]]",
+    "source": "a71f84a3"
+  },
+  "b1-26-noun-verb/sections/3/title": {
+    "text": "Negation",
+    "source": "4a8c1c0f"
+  },
+  "b1-26-noun-verb/support/0/explanation": {
+    "text": "[[Einfluss nehmen auf]] + Akkusativ: to influence.",
+    "source": "9d237a41"
+  },
+  "b1-26-noun-verb/support/0/translation": {
+    "text": "The city wants to influence prices.",
+    "source": "f20cbfd0"
+  },
+  "b1-26-noun-verb/support/1/explanation": {
+    "text": "[[in Frage kommen]]: to be a possibility.",
+    "source": "42e9c253"
+  },
+  "b1-26-noun-verb/support/1/translation": {
+    "text": "Your suggestion is an option for us.",
+    "source": "1044cfa8"
+  },
+  "b1-26-noun-verb/support/10/translation": {
+    "text": "People should be considerate towards the elderly.",
+    "source": "fab3c05d"
+  },
+  "b1-26-noun-verb/support/11/explanation": {
+    "text": "[[in Anspruch nehmen]]: to make use of (a service).",
+    "source": "38286c99"
+  },
+  "b1-26-noun-verb/support/11/translation": {
+    "text": "You can use our service free of charge.",
+    "source": "c1b10d91"
+  },
+  "b1-26-noun-verb/support/12/explanation": {
+    "text": "[[Verständnis haben für]]: to be understanding about.",
+    "source": "1e22f950"
+  },
+  "b1-26-noun-verb/support/12/prompt": {
+    "text": "Complete: [[Mein Chef hat kein ___ für meine Probleme.]] (understanding)",
+    "source": "afbdf693"
+  },
+  "b1-26-noun-verb/support/13/prompt": {
+    "text": "Complete: [[Der Betrieb hat zu der Kritik ___ genommen.]]",
+    "source": "87db1755"
+  },
+  "b1-26-noun-verb/support/14/explanation": {
+    "text": "[[hat]] is in second position and [[viel Verständnis]] at the end.",
+    "source": "e9a96d5b"
+  },
+  "b1-26-noun-verb/support/14/translation": {
+    "text": "The boss is very understanding towards the parents.",
+    "source": "144fbb0d"
+  },
+  "b1-26-noun-verb/support/2/explanation": {
+    "text": "[[eine Rolle spielen]], and the subject is singular: [[spielt]].",
+    "source": "ae7be1bd"
+  },
+  "b1-26-noun-verb/support/2/prompt": {
+    "text": "Complete: [[Das Wetter ___ heute keine Rolle.]]",
+    "source": "e9904bee"
+  },
+  "b1-26-noun-verb/support/3/explanation": {
+    "text": "[[zum Ausdruck bringen]]: to express.",
+    "source": "161a64d5"
+  },
+  "b1-26-noun-verb/support/3/prompt": {
+    "text": "Which verb fits? [[Er will seinen Dank zum Ausdruck ___.]]",
+    "source": "4bdbd3b0"
+  },
+  "b1-26-noun-verb/support/4/explanation": {
+    "text": "[[Fortschritte machen]]: the verb second, the noun at the end.",
+    "source": "7dd6d07c"
+  },
+  "b1-26-noun-verb/support/4/translation": {
+    "text": "He makes good progress every month.",
+    "source": "95979699"
+  },
+  "b1-26-noun-verb/support/5/explanation": {
+    "text": "[[einen Antrag stellen]] = [[beantragen]]: to apply for something officially.",
+    "source": "2ea63e13"
+  },
+  "b1-26-noun-verb/support/5/prompt": {
+    "text": "Which verb means the same? [[einen Antrag stellen]]",
+    "source": "5e7b39fe"
+  },
+  "b1-26-noun-verb/support/6/answer": {
+    "text": "to say goodbye",
+    "source": "7b20e62b"
+  },
+  "b1-26-noun-verb/support/6/distractors/0": {
+    "text": "to welcome",
+    "source": "3eb2f8b7"
+  },
+  "b1-26-noun-verb/support/6/distractors/1": {
+    "text": "to borrow",
+    "source": "be603b4e"
+  },
+  "b1-26-noun-verb/support/6/prompt": {
+    "text": "What does [[Abschied nehmen]] mean?",
+    "source": "6556a46b"
+  },
+  "b1-26-noun-verb/support/7/explanation": {
+    "text": "[[zur Verfügung stehen]]: to be available for use.",
+    "source": "069f3ddb"
+  },
+  "b1-26-noun-verb/support/7/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-26-noun-verb/support/8/answer": {
+    "text": "They give their opinion on a topic",
+    "source": "68df2eae"
+  },
+  "b1-26-noun-verb/support/8/distractors/0": {
+    "text": "They stand still in their place",
+    "source": "7458a494"
+  },
+  "b1-26-noun-verb/support/8/distractors/1": {
+    "text": "They look for a job",
+    "source": "2d54990f"
+  },
+  "b1-26-noun-verb/support/8/explanation": {
+    "text": "[[Stellung nehmen zu]]: to give one’s opinion on.",
+    "source": "8055e6f6"
+  },
+  "b1-26-noun-verb/support/8/prompt": {
+    "text": "What does someone do who [[nimmt Stellung]]?",
+    "source": "eef30585"
+  },
+  "b1-26-noun-verb/support/9/explanation": {
+    "text": "[[keine Rolle spielen]]: to be of no importance.",
+    "source": "0d64d28b"
+  },
+  "b1-26-noun-verb/support/9/prompt": {
+    "text": "Which sentence means “that doesn’t matter”?",
+    "source": "c5209c9a"
+  },
   "b1-26-noun-verb/title": {
     "text": "Work meetings: noun–verb phrases",
     "source": "35e13806"
+  },
+  "word/Abschied nehmen/exampleTranslation": {
+    "text": "In June we had to say goodbye to our teacher.",
+    "source": "521ff7e5"
+  },
+  "word/Abschied nehmen/meaning": {
+    "text": "to say goodbye, to take one’s leave",
+    "source": "7b20e62b"
+  },
+  "word/Einfluss nehmen/exampleTranslation": {
+    "text": "The staff want to influence the plan.",
+    "source": "2ae0aba7"
+  },
+  "word/Einfluss nehmen/meaning": {
+    "text": "to have an influence (on)",
+    "source": "2473db52"
+  },
+  "word/Fortschritte machen/exampleTranslation": {
+    "text": "You’ll make progress quickly.",
+    "source": "4a9262b6"
+  },
+  "word/Fortschritte machen/meaning": {
+    "text": "to make progress",
+    "source": "b0f1553b"
+  },
+  "word/Rücksicht nehmen/exampleTranslation": {
+    "text": "Drivers must show consideration for children.",
+    "source": "d6ace2b4"
+  },
+  "word/Rücksicht nehmen/meaning": {
+    "text": "to show consideration",
+    "source": "427855a6"
+  },
+  "word/Stellung nehmen/exampleTranslation": {
+    "text": "The director didn’t want to comment on the case.",
+    "source": "c1b204a3"
+  },
+  "word/Stellung nehmen/meaning": {
+    "text": "to comment officially",
+    "source": "d847c571"
+  },
+  "word/Verständnis haben/exampleTranslation": {
+    "text": "I can understand his reaction.",
+    "source": "8426fd49"
+  },
+  "word/Verständnis haben/meaning": {
+    "text": "to be understanding",
+    "source": "de6d1a2a"
+  },
+  "word/der Beschluss/exampleTranslation": {
+    "text": "The decision applies from next month.",
+    "source": "13074820"
+  },
+  "word/der Beschluss/meaning": {
+    "text": "the resolution, the decision",
+    "source": "8544ba4d"
+  },
+  "word/der Tagesordnungspunkt/exampleTranslation": {
+    "text": "We now come to the last item on the agenda.",
+    "source": "000d0739"
+  },
+  "word/der Tagesordnungspunkt/meaning": {
+    "text": "the agenda item",
+    "source": "07d403bb"
+  },
+  "word/die Sitzung/exampleTranslation": {
+    "text": "The meeting lasted longer than planned.",
+    "source": "bc76b9ab"
+  },
+  "word/die Sitzung/meaning": {
+    "text": "the meeting, the session",
+    "source": "fb04c7aa"
+  },
+  "word/die Tagesordnung/exampleTranslation": {
+    "text": "The agenda was sent to everyone.",
+    "source": "83bef330"
+  },
+  "word/die Tagesordnung/meaning": {
+    "text": "the agenda",
+    "source": "83be1c08"
+  },
+  "word/einberufen/exampleTranslation": {
+    "text": "The board is going to call a meeting.",
+    "source": "bb272c67"
+  },
+  "word/einberufen/meaning": {
+    "text": "to call (a meeting)",
+    "source": "77ee4c1b"
+  },
+  "word/eine Rolle spielen/exampleTranslation": {
+    "text": "Money plays a big role in this decision.",
+    "source": "e32c3970"
+  },
+  "word/eine Rolle spielen/meaning": {
+    "text": "to play a role, to be important",
+    "source": "3ae4052c"
+  },
+  "word/einen Antrag stellen/exampleTranslation": {
+    "text": "You have to submit an application for parental allowance.",
+    "source": "de08d7dc"
+  },
+  "word/einen Antrag stellen/meaning": {
+    "text": "to submit an application",
+    "source": "48fbc085"
+  },
+  "word/in Anspruch nehmen/exampleTranslation": {
+    "text": "You can make use of our advice service.",
+    "source": "e5a6db9b"
+  },
+  "word/in Anspruch nehmen/meaning": {
+    "text": "to make use of",
+    "source": "3bc5109f"
+  },
+  "word/in Frage kommen/exampleTranslation": {
+    "text": "Two people are being considered for the job.",
+    "source": "5e5bccfb"
+  },
+  "word/in Frage kommen/meaning": {
+    "text": "to be an option",
+    "source": "c02dbe98"
+  },
+  "word/vertagen/exampleTranslation": {
+    "text": "The discussion was postponed until tomorrow.",
+    "source": "dcd72d67"
+  },
+  "word/vertagen/meaning": {
+    "text": "to adjourn, to postpone",
+    "source": "fc423a01"
+  },
+  "word/zum Ausdruck bringen/exampleTranslation": {
+    "text": "He wants to express his thanks with the flowers.",
+    "source": "3d3ea706"
+  },
+  "word/zum Ausdruck bringen/meaning": {
+    "text": "to express",
+    "source": "7dbe4634"
+  },
+  "word/zur Verfügung stehen/exampleTranslation": {
+    "text": "A new computer will be available to you from Monday.",
+    "source": "46917459"
+  },
+  "word/zur Verfügung stehen/meaning": {
+    "text": "to be available",
+    "source": "5d2c416b"
   }
 }

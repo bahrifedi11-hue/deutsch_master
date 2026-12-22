@@ -1,6 +1,398 @@
 {
+  "b1-20-two-part-connectors/examples/0/translation": {
+    "text": "The film is both sad and funny.",
+    "source": "bc3ba598"
+  },
+  "b1-20-two-part-connectors/examples/1/translation": {
+    "text": "I have neither the time nor the money for the opera.",
+    "source": "1ee34c35"
+  },
+  "b1-20-two-part-connectors/examples/2/translation": {
+    "text": "Either you come along or you stay at home.",
+    "source": "29554f63"
+  },
+  "b1-20-two-part-connectors/examples/3/translation": {
+    "text": "She not only paints pictures but also writes books.",
+    "source": "c345539d"
+  },
+  "b1-20-two-part-connectors/examples/4/translation": {
+    "text": "The tickets are expensive, it’s true, but the seats are very good.",
+    "source": "141b3ad7"
+  },
+  "b1-20-two-part-connectors/exercises/0/explanation": {
+    "text": "The two-part connector is [[weder … noch]].",
+    "source": "be1ee5dc"
+  },
+  "b1-20-two-part-connectors/exercises/0/translation": {
+    "text": "He speaks neither English nor French.",
+    "source": "bd55d9c9"
+  },
+  "b1-20-two-part-connectors/exercises/1/explanation": {
+    "text": "With [[oder]] we use [[entweder]].",
+    "source": "b60ae3d2"
+  },
+  "b1-20-two-part-connectors/exercises/1/translation": {
+    "text": "We’re going either by bus or by train.",
+    "source": "c889382f"
+  },
+  "b1-20-two-part-connectors/exercises/2/explanation": {
+    "text": "[[sowohl … als auch]]: both together.",
+    "source": "3892d80d"
+  },
+  "b1-20-two-part-connectors/exercises/2/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-20-two-part-connectors/exercises/3/explanation": {
+    "text": "[[nicht nur]] before the first adjective and [[sondern auch]] after the comma.",
+    "source": "d801f6b6"
+  },
+  "b1-20-two-part-connectors/exercises/3/translation": {
+    "text": "The play was not only long but also boring.",
+    "source": "ec65ab9b"
+  },
+  "b1-20-two-part-connectors/exercises/4/explanation": {
+    "text": "[[zwar … aber]]: we admit one point, then say what goes against it.",
+    "source": "f01d01e8"
+  },
+  "b1-20-two-part-connectors/exercises/4/prompt": {
+    "text": "Complete: [[Die Wohnung ist zwar klein, ___ schön.]]",
+    "source": "d401b2a2"
+  },
+  "b1-20-two-part-connectors/quiz/0/translation": {
+    "text": "She is both a painter and a musician.",
+    "source": "c3057f24"
+  },
+  "b1-20-two-part-connectors/quiz/1/translation": {
+    "text": "I eat neither meat nor fish.",
+    "source": "7ae55586"
+  },
+  "b1-20-two-part-connectors/quiz/2/translation": {
+    "text": "The museum is small, it’s true, but very interesting.",
+    "source": "ebefee74"
+  },
+  "b1-20-two-part-connectors/quiz/3/prompt": {
+    "text": "Complete: [[Er kann nicht nur singen, ___ tanzen.]]",
+    "source": "415aabdc"
+  },
+  "b1-20-two-part-connectors/quiz/4/translation": {
+    "text": "Either we go today or we go tomorrow.",
+    "source": "7590d779"
+  },
+  "b1-20-two-part-connectors/sections/0/phrases/0/translation": {
+    "text": "both (this and that)",
+    "source": "99a4d485"
+  },
+  "b1-20-two-part-connectors/sections/0/phrases/1/translation": {
+    "text": "not only … but also",
+    "source": "c789343c"
+  },
+  "b1-20-two-part-connectors/sections/0/title": {
+    "text": "Joining two things",
+    "source": "d65200fd"
+  },
+  "b1-20-two-part-connectors/sections/1/body": {
+    "text": "[[Er mag weder Opern noch Ballett.]] After [[weder … noch]] we don’t use [[nicht]] or [[kein]].\n[[Wir gehen entweder ins Theater oder ins Konzert.]]",
+    "source": "92a69ca1"
+  },
+  "b1-20-two-part-connectors/sections/1/phrases/0/translation": {
+    "text": "neither this nor that",
+    "source": "3a097e70"
+  },
+  "b1-20-two-part-connectors/sections/1/phrases/1/translation": {
+    "text": "either this or that",
+    "source": "ba3c2549"
+  },
+  "b1-20-two-part-connectors/sections/1/title": {
+    "text": "Negation and choice",
+    "source": "b185d3d0"
+  },
+  "b1-20-two-part-connectors/sections/2/body": {
+    "text": "[[zwar …, aber]] (it’s true that … but): we admit one point, then mention what goes against it:\n[[Das Stück war zwar lang, aber spannend.]]",
+    "source": "b71edbba"
+  },
+  "b1-20-two-part-connectors/sections/2/title": {
+    "text": "Contrast",
+    "source": "18a93f04"
+  },
+  "b1-20-two-part-connectors/sections/3/body": {
+    "text": "If [[entweder]] or [[zwar]] starts the sentence, the verb comes right after it: [[Zwar war es teuer, aber es hat sich gelohnt.]]\nAfter [[noch]] the verb also comes straight away: [[Er hat weder angerufen, noch hat er geschrieben.]]\nBut [[oder]] and [[aber]] don’t change the word order.",
+    "source": "fb1a82a7"
+  },
+  "b1-20-two-part-connectors/sections/3/title": {
+    "text": "With two full sentences",
+    "source": "698bb5d7"
+  },
+  "b1-20-two-part-connectors/support/0/explanation": {
+    "text": "With [[als auch]] we use [[sowohl]].",
+    "source": "8d636a63"
+  },
+  "b1-20-two-part-connectors/support/0/translation": {
+    "text": "Both children and adults like the book.",
+    "source": "a144a3ef"
+  },
+  "b1-20-two-part-connectors/support/1/explanation": {
+    "text": "[[nicht nur … sondern auch]]: both are true, with the stress on the second.",
+    "source": "e50088e9"
+  },
+  "b1-20-two-part-connectors/support/1/prompt": {
+    "text": "Which sentence means “not only … but also”?",
+    "source": "39442138"
+  },
+  "b1-20-two-part-connectors/support/10/answer": {
+    "text": "They liked the concert although it was short.",
+    "source": "201e2dde"
+  },
+  "b1-20-two-part-connectors/support/10/distractors/0": {
+    "text": "They didn’t like the concert because it was short.",
+    "source": "bf9284d9"
+  },
+  "b1-20-two-part-connectors/support/10/distractors/1": {
+    "text": "The concert was long and wonderful.",
+    "source": "c47b24fb"
+  },
+  "b1-20-two-part-connectors/support/10/explanation": {
+    "text": "The important opinion comes after [[aber]].",
+    "source": "6eb4400b"
+  },
+  "b1-20-two-part-connectors/support/10/prompt": {
+    "text": "What is the speaker saying?",
+    "source": "30238257"
+  },
+  "b1-20-two-part-connectors/support/11/explanation": {
+    "text": "[[zwar]] goes with [[aber]].",
+    "source": "0e695195"
+  },
+  "b1-20-two-part-connectors/support/11/translation": {
+    "text": "He may be young, but he has a lot of experience.",
+    "source": "6a55af5a"
+  },
+  "b1-20-two-part-connectors/support/12/explanation": {
+    "text": "it’s true that … but: [[zwar … aber]].",
+    "source": "2bb0a537"
+  },
+  "b1-20-two-part-connectors/support/12/prompt": {
+    "text": "Complete: [[Ich bin ___ müde, aber ich komme mit.]] (it’s true that)",
+    "source": "e84c7054"
+  },
+  "b1-20-two-part-connectors/support/13/explanation": {
+    "text": "[[zwar]] first, then the verb; after [[aber]] the order is normal.",
+    "source": "412417d3"
+  },
+  "b1-20-two-part-connectors/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-20-two-part-connectors/support/14/explanation": {
+    "text": "[[zwar]] before the first adjective and [[aber]] after the comma.",
+    "source": "9cb4ab11"
+  },
+  "b1-20-two-part-connectors/support/14/translation": {
+    "text": "The way is long, it’s true, but very beautiful.",
+    "source": "9e478663"
+  },
+  "b1-20-two-part-connectors/support/2/prompt": {
+    "text": "Complete: [[Sie hat nicht nur Talent, ___ auch Geduld.]]",
+    "source": "4d6e439b"
+  },
+  "b1-20-two-part-connectors/support/3/explanation": {
+    "text": "The full connector: [[nicht nur … sondern auch]].",
+    "source": "929c6693"
+  },
+  "b1-20-two-part-connectors/support/3/translation": {
+    "text": "He works not only during the day but also at night.",
+    "source": "166599e2"
+  },
+  "b1-20-two-part-connectors/support/4/explanation": {
+    "text": "[[sowohl]] before the first language and [[als auch]] before the second.",
+    "source": "295ab839"
+  },
+  "b1-20-two-part-connectors/support/4/translation": {
+    "text": "She speaks both German and Arabic.",
+    "source": "86d61b3b"
+  },
+  "b1-20-two-part-connectors/support/5/explanation": {
+    "text": "[[weder … noch]]: neither this nor that.",
+    "source": "ea70652d"
+  },
+  "b1-20-two-part-connectors/support/5/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-20-two-part-connectors/support/6/explanation": {
+    "text": "[[weder]] is already negative, so we don’t add [[nicht]] or [[kein]].",
+    "source": "d37687cb"
+  },
+  "b1-20-two-part-connectors/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-20-two-part-connectors/support/7/explanation": {
+    "text": "A choice between two things with [[oder]]: [[entweder]].",
+    "source": "18ae8696"
+  },
+  "b1-20-two-part-connectors/support/7/translation": {
+    "text": "You can either phone or write an email.",
+    "source": "c701fe4b"
+  },
+  "b1-20-two-part-connectors/support/8/prompt": {
+    "text": "Complete: [[Das ist weder gut ___ schlecht.]]",
+    "source": "5d06ba0f"
+  },
+  "b1-20-two-part-connectors/support/9/explanation": {
+    "text": "[[weder]] before the first word and [[noch]] before the second.",
+    "source": "a36d6987"
+  },
+  "b1-20-two-part-connectors/support/9/translation": {
+    "text": "He drinks neither coffee nor tea.",
+    "source": "92a1b085"
+  },
   "b1-20-two-part-connectors/title": {
     "text": "Theatre and the arts: two-part connectors",
     "source": "8308b039"
+  },
+  "word/das Gemälde/exampleTranslation": {
+    "text": "The painting was sold for a million.",
+    "source": "5421a529"
+  },
+  "word/das Gemälde/meaning": {
+    "text": "the painting",
+    "source": "1c76fdb3"
+  },
+  "word/das Orchester/exampleTranslation": {
+    "text": "Eighty musicians play in the orchestra.",
+    "source": "2dce0330"
+  },
+  "word/das Orchester/meaning": {
+    "text": "the orchestra",
+    "source": "1174dd99"
+  },
+  "word/das Publikum/exampleTranslation": {
+    "text": "The audience laughed loudly.",
+    "source": "2a3dc699"
+  },
+  "word/das Publikum/meaning": {
+    "text": "the audience",
+    "source": "45e9eb61"
+  },
+  "word/das Theaterstück/exampleTranslation": {
+    "text": "The play is about two sisters.",
+    "source": "00bee1f3"
+  },
+  "word/das Theaterstück/meaning": {
+    "text": "the play",
+    "source": "e4f5f0e6"
+  },
+  "word/der Applaus/exampleTranslation": {
+    "text": "There was long applause after the concert.",
+    "source": "2f867198"
+  },
+  "word/der Applaus/meaning": {
+    "text": "the applause",
+    "source": "dc5a8af2"
+  },
+  "word/der Künstler/exampleTranslation": {
+    "text": "The artist works in an old factory.",
+    "source": "e33665be"
+  },
+  "word/der Künstler/meaning": {
+    "text": "the artist (male)",
+    "source": "cf7125e8"
+  },
+  "word/der Schauspieler/exampleTranslation": {
+    "text": "The actor forgot his lines.",
+    "source": "e8bc86ca"
+  },
+  "word/der Schauspieler/meaning": {
+    "text": "the actor",
+    "source": "64775553"
+  },
+  "word/die Aufführung/exampleTranslation": {
+    "text": "The performance lasted almost three hours.",
+    "source": "44b4fa2b"
+  },
+  "word/die Aufführung/meaning": {
+    "text": "the performance",
+    "source": "f836c91a"
+  },
+  "word/die Bühne/exampleTranslation": {
+    "text": "At the end everyone was on stage.",
+    "source": "b69403ea"
+  },
+  "word/die Bühne/meaning": {
+    "text": "the stage",
+    "source": "fa686467"
+  },
+  "word/die Künstlerin/exampleTranslation": {
+    "text": "The artist is showing her pictures in Cologne.",
+    "source": "7e80cafd"
+  },
+  "word/die Künstlerin/meaning": {
+    "text": "the artist (female)",
+    "source": "148097bb"
+  },
+  "word/die Oper/exampleTranslation": {
+    "text": "We had tickets for the opera.",
+    "source": "625eec8c"
+  },
+  "word/die Oper/meaning": {
+    "text": "the opera",
+    "source": "72c2e303"
+  },
+  "word/die Premiere/exampleTranslation": {
+    "text": "Many journalists came to the premiere.",
+    "source": "7538da06"
+  },
+  "word/die Premiere/meaning": {
+    "text": "the premiere",
+    "source": "871444ce"
+  },
+  "word/die Schauspielerin/exampleTranslation": {
+    "text": "The actress plays an old queen.",
+    "source": "80185afb"
+  },
+  "word/die Schauspielerin/meaning": {
+    "text": "the actress",
+    "source": "07cbc7e8"
+  },
+  "word/entweder … oder/exampleTranslation": {
+    "text": "We’ll meet either today or tomorrow.",
+    "source": "d43fe735"
+  },
+  "word/entweder … oder/meaning": {
+    "text": "either … or",
+    "source": "db1fff11"
+  },
+  "word/nicht nur … sondern auch/exampleTranslation": {
+    "text": "He is not only nice but also helpful.",
+    "source": "fa916f13"
+  },
+  "word/nicht nur … sondern auch/meaning": {
+    "text": "not only … but also",
+    "source": "c789343c"
+  },
+  "word/sowohl … als auch/exampleTranslation": {
+    "text": "She likes both theatre and cinema.",
+    "source": "62cae0f2"
+  },
+  "word/sowohl … als auch/meaning": {
+    "text": "both … and",
+    "source": "bd683808"
+  },
+  "word/weder … noch/exampleTranslation": {
+    "text": "I know neither the film nor the book.",
+    "source": "6b661c8c"
+  },
+  "word/weder … noch/meaning": {
+    "text": "neither … nor",
+    "source": "3a097e70"
+  },
+  "word/zwar … aber/exampleTranslation": {
+    "text": "The picture may be old, but it isn’t valuable.",
+    "source": "132c0bb3"
+  },
+  "word/zwar … aber/meaning": {
+    "text": "it’s true that … but",
+    "source": "cff1eabf"
   }
 }

@@ -1,6 +1,402 @@
 {
+  "b1-35-advice/examples/0/translation": {
+    "text": "In your place I would take a break.",
+    "source": "e17c26bc"
+  },
+  "b1-35-advice/examples/1/translation": {
+    "text": "You shouldn’t drink so much coffee.",
+    "source": "fb6e3e19"
+  },
+  "b1-35-advice/examples/2/translation": {
+    "text": "How about a weekend off?",
+    "source": "7af6e8a8"
+  },
+  "b1-35-advice/examples/3/translation": {
+    "text": "It would be better if you switched off your phone.",
+    "source": "76d4bf80"
+  },
+  "b1-35-advice/examples/4/translation": {
+    "text": "You could talk to your boss.",
+    "source": "6d09c3fe"
+  },
+  "b1-35-advice/exercises/0/explanation": {
+    "text": "[[die Stelle]] is feminine, and [[an]] takes the Dativ here: [[an deiner Stelle]].",
+    "source": "16a602e0"
+  },
+  "b1-35-advice/exercises/0/translation": {
+    "text": "In your place I would go to bed earlier.",
+    "source": "6e76b4d9"
+  },
+  "b1-35-advice/exercises/1/explanation": {
+    "text": "Polite advice with the Konjunktiv II: [[solltest]].",
+    "source": "f9e67b32"
+  },
+  "b1-35-advice/exercises/1/translation": {
+    "text": "You should work less, you look tired.",
+    "source": "820132f4"
+  },
+  "b1-35-advice/exercises/2/prompt": {
+    "text": "Complete the suggestion: [[Wie wäre es ___?]]",
+    "source": "7618b2fa"
+  },
+  "b1-35-advice/exercises/3/explanation": {
+    "text": "After [[an deiner Stelle]] comes [[würde]] straight away.",
+    "source": "cd9f1883"
+  },
+  "b1-35-advice/exercises/3/translation": {
+    "text": "In your place I would ask the boss.",
+    "source": "52e246c3"
+  },
+  "b1-35-advice/exercises/4/explanation": {
+    "text": "Polite advice: [[es wäre besser, wenn …]]",
+    "source": "289d4357"
+  },
+  "b1-35-advice/exercises/4/prompt": {
+    "text": "Complete: [[Es ___ besser, wenn du mehr schlafen würdest.]] (sein)",
+    "source": "44064509"
+  },
+  "b1-35-advice/quiz/0/translation": {
+    "text": "In your place I would ask a lawyer.",
+    "source": "0628ba98"
+  },
+  "b1-35-advice/quiz/1/translation": {
+    "text": "You should drink more water.",
+    "source": "71920f1a"
+  },
+  "b1-35-advice/quiz/2/prompt": {
+    "text": "Which sentence is a polite suggestion?",
+    "source": "a4d5a6c9"
+  },
+  "b1-35-advice/quiz/3/prompt": {
+    "text": "Complete: [[Hast du schon mal daran gedacht, ___?]]",
+    "source": "2ef43415"
+  },
+  "b1-35-advice/quiz/4/translation": {
+    "text": "If I were you, I would hand in my notice.",
+    "source": "5cfb8475"
+  },
+  "b1-35-advice/sections/0/body": {
+    "text": "All with the Konjunktiv II, because it’s more polite than a command:",
+    "source": "47916f94"
+  },
+  "b1-35-advice/sections/0/phrases/0/translation": {
+    "text": "You should sleep more.",
+    "source": "59d591f7"
+  },
+  "b1-35-advice/sections/0/phrases/1/translation": {
+    "text": "In your place I would go to the doctor.",
+    "source": "21bc4e5b"
+  },
+  "b1-35-advice/sections/0/phrases/2/translation": {
+    "text": "If I were you, I would work less.",
+    "source": "275ff100"
+  },
+  "b1-35-advice/sections/0/phrases/3/translation": {
+    "text": "It would be better if you talked to her.",
+    "source": "db37d13d"
+  },
+  "b1-35-advice/sections/0/title": {
+    "text": "Four ways to give advice",
+    "source": "22170de0"
+  },
+  "b1-35-advice/sections/1/body": {
+    "text": "To suggest something to a friend or colleague we use these sentences:",
+    "source": "63081d19"
+  },
+  "b1-35-advice/sections/1/phrases/0/translation": {
+    "text": "You could go for a walk.",
+    "source": "64e69a0f"
+  },
+  "b1-35-advice/sections/1/phrases/1/translation": {
+    "text": "How about a coffee? (mit + Dativ)",
+    "source": "764b3390"
+  },
+  "b1-35-advice/sections/1/phrases/2/translation": {
+    "text": "Have you ever thought of doing yoga?",
+    "source": "613059be"
+  },
+  "b1-35-advice/sections/1/title": {
+    "text": "Suggestions",
+    "source": "76f1f89f"
+  },
+  "b1-35-advice/sections/2/body": {
+    "text": "After [[an deiner Stelle]] the verb comes straight away: [[An deiner Stelle würde ich …]]\nAnd the word changes with the person: [[an deiner / Ihrer / seiner Stelle]].",
+    "source": "22158ad2"
+  },
+  "b1-35-advice/sections/2/title": {
+    "text": "The order",
+    "source": "b810cd69"
+  },
+  "b1-35-advice/sections/3/title": {
+    "text": "Replying",
+    "source": "197286e5"
+  },
+  "b1-35-advice/support/0/explanation": {
+    "text": "[[wenn ich du wäre]]: a fixed phrase for giving advice.",
+    "source": "a2a4b441"
+  },
+  "b1-35-advice/support/0/translation": {
+    "text": "If I were you, I would accept the offer.",
+    "source": "8ae95d87"
+  },
+  "b1-35-advice/support/1/explanation": {
+    "text": "The verb comes right after [[an deiner Stelle]], and the infinitive has no [[zu]].",
+    "source": "f3c2f6c8"
+  },
+  "b1-35-advice/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-35-advice/support/10/explanation": {
+    "text": "[[gute Idee]] means you accept.",
+    "source": "70868715"
+  },
+  "b1-35-advice/support/10/prompt": {
+    "text": "Which reply accepts the suggestion?",
+    "source": "2e6e4f24"
+  },
+  "b1-35-advice/support/11/explanation": {
+    "text": "A fixed phrase: [[Wie wäre es mit …?]]",
+    "source": "f174325f"
+  },
+  "b1-35-advice/support/11/prompt": {
+    "text": "Complete: [[Wie ___ es mit einem Film?]]",
+    "source": "ebe9b092"
+  },
+  "b1-35-advice/support/12/explanation": {
+    "text": "[[könntest]] in second position, and the infinitive [[nehmen]] at the end.",
+    "source": "56ab925b"
+  },
+  "b1-35-advice/support/12/translation": {
+    "text": "You could take a day off.",
+    "source": "aa494756"
+  },
+  "b1-35-advice/support/13/explanation": {
+    "text": "The verb [[würdest]] is at the end of the [[wenn]] clause.",
+    "source": "db38435f"
+  },
+  "b1-35-advice/support/13/prompt": {
+    "text": "Complete: [[Es wäre gut, ___.]]",
+    "source": "177c02cd"
+  },
+  "b1-35-advice/support/14/explanation": {
+    "text": "[[lieb gemeint, aber …]]: a polite refusal.",
+    "source": "74fa3112"
+  },
+  "b1-35-advice/support/14/prompt": {
+    "text": "Which reply politely turns down the suggestion?",
+    "source": "58ff1845"
+  },
+  "b1-35-advice/support/2/explanation": {
+    "text": "With [[Sie]]: [[an Ihrer Stelle]].",
+    "source": "c39b60b9"
+  },
+  "b1-35-advice/support/2/prompt": {
+    "text": "Complete (formal): [[An ___ Stelle würde ich das nicht unterschreiben.]]",
+    "source": "1dafee3c"
+  },
+  "b1-35-advice/support/3/explanation": {
+    "text": "[[wäre]] right after [[an seiner Stelle]].",
+    "source": "a4283423"
+  },
+  "b1-35-advice/support/3/translation": {
+    "text": "In his place I would be angry too.",
+    "source": "69d4ef99"
+  },
+  "b1-35-advice/support/4/explanation": {
+    "text": "[[man]] takes the [[er]] form: [[sollte]].",
+    "source": "3f04059b"
+  },
+  "b1-35-advice/support/4/translation": {
+    "text": "People shouldn’t work overtime every day.",
+    "source": "eca2d3dd"
+  },
+  "b1-35-advice/support/5/explanation": {
+    "text": "[[solltest]] is advice; a command is stronger.",
+    "source": "d229795e"
+  },
+  "b1-35-advice/support/5/prompt": {
+    "text": "Which sentence is more polite?",
+    "source": "43a46a4f"
+  },
+  "b1-35-advice/support/6/explanation": {
+    "text": "With [[Sie]]: [[sollten]].",
+    "source": "31c24c94"
+  },
+  "b1-35-advice/support/6/prompt": {
+    "text": "Complete: [[Sie ___ sich ausruhen, Herr Lang.]] (you should)",
+    "source": "370b0d2a"
+  },
+  "b1-35-advice/support/7/explanation": {
+    "text": "[[solltest]] is in second position and [[nehmen]] at the end.",
+    "source": "00f44d1e"
+  },
+  "b1-35-advice/support/7/translation": {
+    "text": "You should take more time for yourself.",
+    "source": "6967bb05"
+  },
+  "b1-35-advice/support/8/explanation": {
+    "text": "A polite suggestion with the Konjunktiv II: [[könnten]].",
+    "source": "7211df30"
+  },
+  "b1-35-advice/support/8/translation": {
+    "text": "We could cook together. What do you think?",
+    "source": "42dfe414"
+  },
+  "b1-35-advice/support/9/explanation": {
+    "text": "[[mit]] + dative, and [[die Tasse]] is feminine: [[einer Tasse]].",
+    "source": "82910e4a"
+  },
+  "b1-35-advice/support/9/translation": {
+    "text": "How about a cup of tea?",
+    "source": "16bb4676"
+  },
   "b1-35-advice/title": {
     "text": "Tips against stress: if I were you …",
     "source": "5e3d20fa"
+  },
+  "word/abwägen/exampleTranslation": {
+    "text": "You have to weigh up the advantages and disadvantages.",
+    "source": "589a9ad7"
+  },
+  "word/abwägen/meaning": {
+    "text": "to weigh up",
+    "source": "3769301c"
+  },
+  "word/das Burnout/exampleTranslation": {
+    "text": "After his burnout he only works half days.",
+    "source": "3329cc15"
+  },
+  "word/das Burnout/meaning": {
+    "text": "the burnout",
+    "source": "5bb83271"
+  },
+  "word/der Berater/exampleTranslation": {
+    "text": "The adviser gave some good tips.",
+    "source": "66036832"
+  },
+  "word/der Berater/meaning": {
+    "text": "the adviser (male)",
+    "source": "3273a206"
+  },
+  "word/der Druck/exampleTranslation": {
+    "text": "There’s a lot of pressure before the exams.",
+    "source": "2f3fba5d"
+  },
+  "word/der Druck/meaning": {
+    "text": "the pressure",
+    "source": "1048ede4"
+  },
+  "word/der Vorschlag/exampleTranslation": {
+    "text": "I like your suggestion.",
+    "source": "e0b24c4c"
+  },
+  "word/der Vorschlag/meaning": {
+    "text": "the suggestion",
+    "source": "3659a490"
+  },
+  "word/die Alternative/exampleTranslation": {
+    "text": "Is there an alternative to the medicine?",
+    "source": "26c96205"
+  },
+  "word/die Alternative/meaning": {
+    "text": "the alternative",
+    "source": "61de97ae"
+  },
+  "word/die Auszeit/exampleTranslation": {
+    "text": "After ten years in the job he took some time out.",
+    "source": "ef952959"
+  },
+  "word/die Auszeit/meaning": {
+    "text": "the time out",
+    "source": "add6a862"
+  },
+  "word/die Beraterin/exampleTranslation": {
+    "text": "I have an appointment with the adviser tomorrow.",
+    "source": "f1905e77"
+  },
+  "word/die Beraterin/meaning": {
+    "text": "the adviser (female)",
+    "source": "5fc82529"
+  },
+  "word/die Beratungsstelle/exampleTranslation": {
+    "text": "The advice centre helps free of charge.",
+    "source": "c6fa8789"
+  },
+  "word/die Beratungsstelle/meaning": {
+    "text": "the advice centre",
+    "source": "7d00a551"
+  },
+  "word/die Empfehlung/exampleTranslation": {
+    "text": "I went to yoga on a friend’s recommendation.",
+    "source": "1003878e"
+  },
+  "word/die Empfehlung/meaning": {
+    "text": "the recommendation",
+    "source": "f175b515"
+  },
+  "word/die Entspannung/exampleTranslation": {
+    "text": "She goes swimming to relax.",
+    "source": "899f538b"
+  },
+  "word/die Entspannung/meaning": {
+    "text": "the relaxation",
+    "source": "fb748238"
+  },
+  "word/die Erschöpfung/exampleTranslation": {
+    "text": "He fell asleep on the bus from exhaustion.",
+    "source": "748e3883"
+  },
+  "word/die Erschöpfung/meaning": {
+    "text": "the exhaustion",
+    "source": "5d7f7743"
+  },
+  "word/die Überforderung/exampleTranslation": {
+    "text": "Being overloaded makes you ill in the long run.",
+    "source": "5db07b19"
+  },
+  "word/die Überforderung/meaning": {
+    "text": "the excessive demands, the overload",
+    "source": "82725994"
+  },
+  "word/erschöpft/exampleTranslation": {
+    "text": "After the night shift she was completely exhausted.",
+    "source": "f8fe2d20"
+  },
+  "word/erschöpft/meaning": {
+    "text": "exhausted",
+    "source": "029974cc"
+  },
+  "word/sich entspannen/exampleTranslation": {
+    "text": "I can relax well with music.",
+    "source": "4795a753"
+  },
+  "word/sich entspannen/meaning": {
+    "text": "to relax",
+    "source": "0aab6d7b"
+  },
+  "word/sich erholen/exampleTranslation": {
+    "text": "I had a good rest on holiday.",
+    "source": "1dd30c65"
+  },
+  "word/sich erholen/meaning": {
+    "text": "to recover, to rest",
+    "source": "6c9e9f01"
+  },
+  "word/vorschlagen/exampleTranslation": {
+    "text": "She suggests a walk.",
+    "source": "45ede74a"
+  },
+  "word/vorschlagen/meaning": {
+    "text": "to suggest",
+    "source": "2b6fbacf"
+  },
+  "word/überfordert/exampleTranslation": {
+    "text": "He was overwhelmed with two jobs.",
+    "source": "2c667ba1"
+  },
+  "word/überfordert/meaning": {
+    "text": "overwhelmed",
+    "source": "3040cfa3"
   }
 }

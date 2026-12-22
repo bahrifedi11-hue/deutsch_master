@@ -1,6 +1,414 @@
 {
+  "b1-14-state-passive/examples/0/translation": {
+    "text": "The floor is cleaned and the lamps are repaired.",
+    "source": "ee5a67d9"
+  },
+  "b1-14-state-passive/examples/1/translation": {
+    "text": "The bathroom is being painted at the moment.",
+    "source": "6d0304d1"
+  },
+  "b1-14-state-passive/examples/2/translation": {
+    "text": "When we came, the table was already laid.",
+    "source": "ecabccef"
+  },
+  "b1-14-state-passive/examples/3/translation": {
+    "text": "The parcel is already packed.",
+    "source": "3a961fa7"
+  },
+  "b1-14-state-passive/examples/4/translation": {
+    "text": "The kitchen wasn’t cleaned yet.",
+    "source": "12a6692e"
+  },
+  "b1-14-state-passive/exercises/0/explanation": {
+    "text": "The work is finished and this is a state: [[sein]] + Partizip II.",
+    "source": "dd373d2d"
+  },
+  "b1-14-state-passive/exercises/0/translation": {
+    "text": "All done! The walls are already painted.",
+    "source": "ead70cb9"
+  },
+  "b1-14-state-passive/exercises/1/answer": {
+    "text": "The room is being cleaned right now.",
+    "source": "dac0b97b"
+  },
+  "b1-14-state-passive/exercises/1/distractors/0": {
+    "text": "The room is already clean.",
+    "source": "28394cb7"
+  },
+  "b1-14-state-passive/exercises/1/distractors/1": {
+    "text": "The room will be cleaned tomorrow.",
+    "source": "d7d82936"
+  },
+  "b1-14-state-passive/exercises/1/explanation": {
+    "text": "[[werden]] with [[gerade]]: the action is happening now.",
+    "source": "0f0a0dc4"
+  },
+  "b1-14-state-passive/exercises/1/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-14-state-passive/exercises/2/explanation": {
+    "text": "A state in the past: [[war geöffnet]].",
+    "source": "13813a66"
+  },
+  "b1-14-state-passive/exercises/2/translation": {
+    "text": "When I came, the window was already open.",
+    "source": "66c1a896"
+  },
+  "b1-14-state-passive/exercises/3/explanation": {
+    "text": "[[ist]] is in second position and [[repariert]] at the end.",
+    "source": "b41a5be7"
+  },
+  "b1-14-state-passive/exercises/3/translation": {
+    "text": "The old lamp is finally repaired.",
+    "source": "31c3d038"
+  },
+  "b1-14-state-passive/exercises/4/explanation": {
+    "text": "The result after the action: [[ist gepackt]].",
+    "source": "853a97eb"
+  },
+  "b1-14-state-passive/exercises/4/prompt": {
+    "text": "Complete (state): [[Wir haben den Koffer gepackt. Der Koffer ___ gepackt.]]",
+    "source": "2cce8c0b"
+  },
+  "b1-14-state-passive/quiz/0/prompt": {
+    "text": "Which sentence describes a state after the action is finished?",
+    "source": "0960ea47"
+  },
+  "b1-14-state-passive/quiz/1/translation": {
+    "text": "Please be quiet, the shelf is just being put up!",
+    "source": "3e561004"
+  },
+  "b1-14-state-passive/quiz/2/translation": {
+    "text": "We came too late: the museum was already closed.",
+    "source": "0ac85b68"
+  },
+  "b1-14-state-passive/quiz/3/prompt": {
+    "text": "Complete: [[Die Betten sind schon ___.]]",
+    "source": "a74f152d"
+  },
+  "b1-14-state-passive/quiz/4/translation": {
+    "text": "The floor in the hall isn’t cleaned yet.",
+    "source": "7a69d226"
+  },
+  "b1-14-state-passive/sections/0/body": {
+    "text": "With [[werden]] we describe the action as it happens. With [[sein]] we describe the state after the action is finished:",
+    "source": "10395db4"
+  },
+  "b1-14-state-passive/sections/0/phrases/0/translation": {
+    "text": "The wall is being painted. (process)",
+    "source": "a4537549"
+  },
+  "b1-14-state-passive/sections/0/phrases/1/translation": {
+    "text": "The wall is painted. (state: the work is done)",
+    "source": "69371ca6"
+  },
+  "b1-14-state-passive/sections/0/title": {
+    "text": "A process or a state?",
+    "source": "cf18a0bd"
+  },
+  "b1-14-state-passive/sections/1/body": {
+    "text": "[[sein]] + Partizip II. In the past, [[war]] + Partizip II:",
+    "source": "95e35672"
+  },
+  "b1-14-state-passive/sections/1/phrases/0/translation": {
+    "text": "The windows are clean (they have been cleaned).",
+    "source": "e69641eb"
+  },
+  "b1-14-state-passive/sections/1/phrases/1/translation": {
+    "text": "The door was already closed.",
+    "source": "d914029c"
+  },
+  "b1-14-state-passive/sections/1/title": {
+    "text": "The form",
+    "source": "8f398974"
+  },
+  "b1-14-state-passive/sections/2/body": {
+    "text": "The word [[schon]] (already) often goes with the state, and [[gerade]] (just now) with the process.",
+    "source": "252dccbc"
+  },
+  "b1-14-state-passive/sections/2/phrases/0/translation": {
+    "text": "The shop closes at 6 p.m. (it happens then)",
+    "source": "95c861a3"
+  },
+  "b1-14-state-passive/sections/2/phrases/1/translation": {
+    "text": "The shop is closed from 6 p.m. (state)",
+    "source": "8cf65314"
+  },
+  "b1-14-state-passive/sections/2/title": {
+    "text": "Compare",
+    "source": "be5d259f"
+  },
+  "b1-14-state-passive/support/0/answer": {
+    "text": "We describe the state: the door is closed.",
+    "source": "59a9210e"
+  },
+  "b1-14-state-passive/support/0/distractors/0": {
+    "text": "We describe the action: someone is closing the door now.",
+    "source": "8f20979d"
+  },
+  "b1-14-state-passive/support/0/distractors/1": {
+    "text": "We describe the future: the door will be closed tomorrow.",
+    "source": "2dc5b3df"
+  },
+  "b1-14-state-passive/support/0/explanation": {
+    "text": "[[ist]] + Partizip II: the result after the action.",
+    "source": "f30a90a2"
+  },
+  "b1-14-state-passive/support/0/prompt": {
+    "text": "What is the difference?",
+    "source": "33bfdff1"
+  },
+  "b1-14-state-passive/support/1/explanation": {
+    "text": "A state lasting since yesterday: [[ist gesperrt]].",
+    "source": "696b519f"
+  },
+  "b1-14-state-passive/support/1/translation": {
+    "text": "The road has been closed since yesterday.",
+    "source": "7597f46f"
+  },
+  "b1-14-state-passive/support/10/explanation": {
+    "text": "After [[ist]] comes the Partizip II.",
+    "source": "cd185fa9"
+  },
+  "b1-14-state-passive/support/10/translation": {
+    "text": "The food is cooked (the cooking is finished).",
+    "source": "161ad73b"
+  },
+  "b1-14-state-passive/support/11/explanation": {
+    "text": "The Partizip II of [[schreiben]] is [[geschrieben]].",
+    "source": "e8f892ca"
+  },
+  "b1-14-state-passive/support/11/prompt": {
+    "text": "Complete: [[Der Brief ist ___.]] (schreiben)",
+    "source": "a3bda6cd"
+  },
+  "b1-14-state-passive/support/12/explanation": {
+    "text": "[[die Bilder]] is plural: [[sind]].",
+    "source": "d90b2e30"
+  },
+  "b1-14-state-passive/support/12/translation": {
+    "text": "The pictures are already hung.",
+    "source": "fcb97c7f"
+  },
+  "b1-14-state-passive/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-14-state-passive/support/14/explanation": {
+    "text": "One auxiliary, [[sind]], is enough for both Partizip II forms.",
+    "source": "45cf62b2"
+  },
+  "b1-14-state-passive/support/14/translation": {
+    "text": "The towels are already washed and ironed.",
+    "source": "985740ea"
+  },
+  "b1-14-state-passive/support/2/explanation": {
+    "text": "The action is happening now, and the doer is named with [[von]]: [[werden]].",
+    "source": "aa2aa421"
+  },
+  "b1-14-state-passive/support/2/translation": {
+    "text": "At the moment the windows are being cleaned by two men. (Passiv)",
+    "source": "5f398657"
+  },
+  "b1-14-state-passive/support/3/explanation": {
+    "text": "[[wird gestrichen]]: the work is still going on.",
+    "source": "eeca68b8"
+  },
+  "b1-14-state-passive/support/3/prompt": {
+    "text": "Which sentence says the work isn’t finished yet?",
+    "source": "4f51dee3"
+  },
+  "b1-14-state-passive/support/4/explanation": {
+    "text": "The work is finished, so we describe the state with [[sein]].",
+    "source": "42e8d231"
+  },
+  "b1-14-state-passive/support/4/prompt": {
+    "text": "You cleaned the mirror an hour ago. What do you say now?",
+    "source": "3218e769"
+  },
+  "b1-14-state-passive/support/5/explanation": {
+    "text": "Plural and a state in the past: [[waren]].",
+    "source": "98352abb"
+  },
+  "b1-14-state-passive/support/5/translation": {
+    "text": "When the guests came, the drinks were already chilled.",
+    "source": "3c5fefed"
+  },
+  "b1-14-state-passive/support/6/explanation": {
+    "text": "A state in the past: [[war geschlossen]].",
+    "source": "5617d37c"
+  },
+  "b1-14-state-passive/support/6/prompt": {
+    "text": "Complete in the past: [[Um zehn Uhr ___ das Café noch geschlossen.]] (sein)",
+    "source": "38a6e7f5"
+  },
+  "b1-14-state-passive/support/7/prompt": {
+    "text": "Which sentence describes a state in the past?",
+    "source": "c9e9e34a"
+  },
+  "b1-14-state-passive/support/8/explanation": {
+    "text": "[[die Wohnung]] is singular: [[war gestrichen]].",
+    "source": "560a3d87"
+  },
+  "b1-14-state-passive/support/8/translation": {
+    "text": "The flat was freshly painted when we moved in.",
+    "source": "95c05a68"
+  },
+  "b1-14-state-passive/support/9/explanation": {
+    "text": "[[waren]] is in second position and [[reserviert]] at the end.",
+    "source": "8cc69d9d"
+  },
+  "b1-14-state-passive/support/9/translation": {
+    "text": "Unfortunately all the seats were already reserved.",
+    "source": "72389a36"
+  },
   "b1-14-state-passive/title": {
     "text": "Renovating the flat: action or state?",
     "source": "7e806bdc"
+  },
+  "word/abschließen/exampleTranslation": {
+    "text": "Have you locked the front door of the flat?",
+    "source": "3a9242df"
+  },
+  "word/abschließen/meaning": {
+    "text": "to lock",
+    "source": "b1df7cf6"
+  },
+  "word/ausbessern/exampleTranslation": {
+    "text": "The wall is being patched up in two places.",
+    "source": "df3a2a3c"
+  },
+  "word/ausbessern/meaning": {
+    "text": "to mend, to patch up",
+    "source": "2bab6953"
+  },
+  "word/bohren/exampleTranslation": {
+    "text": "Can you drill a hole here?",
+    "source": "22ea35df"
+  },
+  "word/bohren/meaning": {
+    "text": "to drill",
+    "source": "61476a78"
+  },
+  "word/der Baumarkt/exampleTranslation": {
+    "text": "The DIY store has paint and wood.",
+    "source": "f0672bc7"
+  },
+  "word/der Baumarkt/meaning": {
+    "text": "the DIY store",
+    "source": "d391364f"
+  },
+  "word/der Dübel/exampleTranslation": {
+    "text": "I need six wall plugs for the shelf.",
+    "source": "132b9863"
+  },
+  "word/der Dübel/meaning": {
+    "text": "the wall plug",
+    "source": "99d16a8e"
+  },
+  "word/der Heimwerker/exampleTranslation": {
+    "text": "My father is good at DIY.",
+    "source": "3ace581a"
+  },
+  "word/der Heimwerker/meaning": {
+    "text": "the DIY enthusiast",
+    "source": "52a47716"
+  },
+  "word/der Kleber/exampleTranslation": {
+    "text": "The glue has to dry for an hour.",
+    "source": "e4383a60"
+  },
+  "word/der Kleber/meaning": {
+    "text": "the glue",
+    "source": "c9842e96"
+  },
+  "word/der Schraubenzieher/exampleTranslation": {
+    "text": "Please give me the small screwdriver!",
+    "source": "93e395d1"
+  },
+  "word/der Schraubenzieher/meaning": {
+    "text": "the screwdriver",
+    "source": "6e81c166"
+  },
+  "word/die Farbrolle/exampleTranslation": {
+    "text": "You can paint faster with a roller.",
+    "source": "956189be"
+  },
+  "word/die Farbrolle/meaning": {
+    "text": "the paint roller",
+    "source": "63131662"
+  },
+  "word/die Fliese/exampleTranslation": {
+    "text": "A tile in the bathroom is broken.",
+    "source": "ceb365d8"
+  },
+  "word/die Fliese/meaning": {
+    "text": "the tile",
+    "source": "f8487ba3"
+  },
+  "word/die Säge/exampleTranslation": {
+    "text": "The saw is very sharp, be careful!",
+    "source": "0b7b9868"
+  },
+  "word/die Säge/meaning": {
+    "text": "the saw",
+    "source": "4c81a36e"
+  },
+  "word/die Tapete/exampleTranslation": {
+    "text": "I like the wallpaper with the flowers.",
+    "source": "5ce2eddf"
+  },
+  "word/die Tapete/meaning": {
+    "text": "the wallpaper",
+    "source": "89469c44"
+  },
+  "word/die Zange/exampleTranslation": {
+    "text": "He pulls the nail out with the pliers.",
+    "source": "3413b7a2"
+  },
+  "word/die Zange/meaning": {
+    "text": "the pliers",
+    "source": "37623a0f"
+  },
+  "word/erledigt/exampleTranslation": {
+    "text": "The shopping is done, now we can start.",
+    "source": "b419311f"
+  },
+  "word/erledigt/meaning": {
+    "text": "done, dealt with",
+    "source": "81702e61"
+  },
+  "word/montieren/exampleTranslation": {
+    "text": "The new lamp is already fitted.",
+    "source": "0a1805b5"
+  },
+  "word/montieren/meaning": {
+    "text": "to install, to fit",
+    "source": "19c74580"
+  },
+  "word/renovieren/exampleTranslation": {
+    "text": "We’re renovating the bathroom in the summer.",
+    "source": "ab8bd075"
+  },
+  "word/renovieren/meaning": {
+    "text": "to renovate",
+    "source": "2d557289"
+  },
+  "word/spachteln/exampleTranslation": {
+    "text": "You have to fill the holes before painting.",
+    "source": "8e0a9910"
+  },
+  "word/spachteln/meaning": {
+    "text": "to fill (holes with filler)",
+    "source": "d42a236a"
+  },
+  "word/tapezieren/exampleTranslation": {
+    "text": "The living room is already wallpapered.",
+    "source": "4d431574"
+  },
+  "word/tapezieren/meaning": {
+    "text": "to wallpaper",
+    "source": "9f9101f8"
   }
 }

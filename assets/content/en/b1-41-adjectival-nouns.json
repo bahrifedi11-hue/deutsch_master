@@ -1,6 +1,410 @@
 {
+  "b1-41-adjectival-nouns/examples/0/translation": {
+    "text": "An acquaintance of mine works at the town hall.",
+    "source": "7d83558a"
+  },
+  "b1-41-adjectival-nouns/examples/1/translation": {
+    "text": "The patients are on the second floor.",
+    "source": "9d09991a"
+  },
+  "b1-41-adjectival-nouns/examples/2/translation": {
+    "text": "Anything new? – No, nothing special.",
+    "source": "2880cdca"
+  },
+  "b1-41-adjectival-nouns/examples/3/translation": {
+    "text": "Many Germans learn English at school.",
+    "source": "a16d32bc"
+  },
+  "b1-41-adjectival-nouns/examples/4/translation": {
+    "text": "Happy birthday!",
+    "source": "36212e38"
+  },
+  "b1-41-adjectival-nouns/exercises/0/explanation": {
+    "text": "Masculine after [[ein]] in the Nominativ: [[-er]].",
+    "source": "9992693e"
+  },
+  "b1-41-adjectival-nouns/exercises/0/translation": {
+    "text": "A German man showed me the way.",
+    "source": "8b49e9f2"
+  },
+  "b1-41-adjectival-nouns/exercises/1/explanation": {
+    "text": "After [[etwas]]: neuter with [[-es]] and a capital letter.",
+    "source": "400d8c9e"
+  },
+  "b1-41-adjectival-nouns/exercises/1/translation": {
+    "text": "I’d like to eat something warm.",
+    "source": "8332ed11"
+  },
+  "b1-41-adjectival-nouns/exercises/2/explanation": {
+    "text": "A noun with a capital letter, in the Dativ after [[dem]], with [[-en]].",
+    "source": "c16f3e4f"
+  },
+  "b1-41-adjectival-nouns/exercises/2/prompt": {
+    "text": "Which spelling is correct?",
+    "source": "c14dd87b"
+  },
+  "b1-41-adjectival-nouns/exercises/3/explanation": {
+    "text": "Plural after [[meine]]: [[-en]].",
+    "source": "236a9d5e"
+  },
+  "b1-41-adjectival-nouns/exercises/3/translation": {
+    "text": "My relatives live in different countries.",
+    "source": "0d8b078c"
+  },
+  "b1-41-adjectival-nouns/exercises/4/explanation": {
+    "text": "After [[alles]] the adjective takes [[-e]].",
+    "source": "35f32ea5"
+  },
+  "b1-41-adjectival-nouns/exercises/4/prompt": {
+    "text": "Complete: [[Alles ___ zum neuen Jahr!]] (gut)",
+    "source": "e7e64f05"
+  },
+  "b1-41-adjectival-nouns/quiz/0/translation": {
+    "text": "The employee is waiting outside the office. (angestellt)",
+    "source": "77625c8b"
+  },
+  "b1-41-adjectival-nouns/quiz/1/translation": {
+    "text": "I met an old acquaintance yesterday.",
+    "source": "e39630a5"
+  },
+  "b1-41-adjectival-nouns/quiz/2/prompt": {
+    "text": "Complete: [[Sie wohnt bei ___.]]",
+    "source": "ff5ee153"
+  },
+  "b1-41-adjectival-nouns/quiz/3/translation": {
+    "text": "Nothing important happened today.",
+    "source": "f551c532"
+  },
+  "b1-41-adjectival-nouns/quiz/4/translation": {
+    "text": "Many Germans spend their holidays at home.",
+    "source": "fb11fbf3"
+  },
+  "b1-41-adjectival-nouns/sections/0/body": {
+    "text": "An adjective becomes a noun when we write it with a capital letter, but it keeps its adjective endings.\nIt’s as if the word [[Mann]] or [[Frau]] had been left out: [[der kranke Mann → der Kranke]].",
+    "source": "79f94e89"
+  },
+  "b1-41-adjectival-nouns/sections/0/phrases/0/translation": {
+    "text": "the German man, the German woman, the Germans",
+    "source": "bed69362"
+  },
+  "b1-41-adjectival-nouns/sections/0/phrases/1/translation": {
+    "text": "a German man, a German woman, many Germans",
+    "source": "8f1f9ded"
+  },
+  "b1-41-adjectival-nouns/sections/0/title": {
+    "text": "For people",
+    "source": "989da134"
+  },
+  "b1-41-adjectival-nouns/sections/1/body": {
+    "text": "We use the same table (lesson 9):",
+    "source": "c0e5919f"
+  },
+  "b1-41-adjectival-nouns/sections/1/phrases/0/translation": {
+    "text": "I know the relative. (Akkusativ)",
+    "source": "6524c2ab"
+  },
+  "b1-41-adjectival-nouns/sections/1/phrases/1/translation": {
+    "text": "I’m helping the sick man. (Dativ)",
+    "source": "70901765"
+  },
+  "b1-41-adjectival-nouns/sections/1/phrases/2/translation": {
+    "text": "with a female acquaintance (feminine Dativ)",
+    "source": "8c784983"
+  },
+  "b1-41-adjectival-nouns/sections/1/phrases/3/translation": {
+    "text": "the rights of the employees (Genitiv plural)",
+    "source": "f982e10e"
+  },
+  "b1-41-adjectival-nouns/sections/1/title": {
+    "text": "In all cases",
+    "source": "20bb3cf1"
+  },
+  "b1-41-adjectival-nouns/sections/2/title": {
+    "text": "Also from a Partizip",
+    "source": "9c2e5170"
+  },
+  "b1-41-adjectival-nouns/sections/3/body": {
+    "text": "After [[etwas, nichts, viel, wenig]] the adjective takes [[-es]] and a capital letter.\nAfter [[alles]] it takes [[-e]]: [[alles Gute!]] And with the article: [[das Gute]] (the good).",
+    "source": "3684eea5"
+  },
+  "b1-41-adjectival-nouns/sections/3/phrases/0/translation": {
+    "text": "something new",
+    "source": "0c799640"
+  },
+  "b1-41-adjectival-nouns/sections/3/phrases/1/translation": {
+    "text": "nothing special",
+    "source": "77b1c0db"
+  },
+  "b1-41-adjectival-nouns/sections/3/title": {
+    "text": "For things: neuter",
+    "source": "ab4a3f2d"
+  },
+  "b1-41-adjectival-nouns/support/0/explanation": {
+    "text": "Feminine in the Nominativ after [[die]]: [[-e]].",
+    "source": "6d9441ed"
+  },
+  "b1-41-adjectival-nouns/support/0/translation": {
+    "text": "Mrs Meier is in bed. The sick woman is speaking very quietly.",
+    "source": "3f6130c2"
+  },
+  "b1-41-adjectival-nouns/support/1/explanation": {
+    "text": "After [[ein]] with the masculine: [[-er]].",
+    "source": "247bfe17"
+  },
+  "b1-41-adjectival-nouns/support/1/prompt": {
+    "text": "Complete: [[Lukas ist ___.]]",
+    "source": "a7dca50e"
+  },
+  "b1-41-adjectival-nouns/support/10/explanation": {
+    "text": "After [[etwas]]: [[-es]].",
+    "source": "537c7718"
+  },
+  "b1-41-adjectival-nouns/support/10/translation": {
+    "text": "I’ve brought you something nice.",
+    "source": "5d0e6f0a"
+  },
+  "b1-41-adjectival-nouns/support/11/explanation": {
+    "text": "A neuter noun with a capital letter and [[-es]].",
+    "source": "bf267a35"
+  },
+  "b1-41-adjectival-nouns/support/11/prompt": {
+    "text": "Which spelling is correct?",
+    "source": "c14dd87b"
+  },
+  "b1-41-adjectival-nouns/support/12/explanation": {
+    "text": "With the article [[das]] in the Nominativ: [[-e]].",
+    "source": "d287629e"
+  },
+  "b1-41-adjectival-nouns/support/12/prompt": {
+    "text": "Complete: [[Das ___ an der Stadt ist der Fluss.]] (schön)",
+    "source": "e344d7be"
+  },
+  "b1-41-adjectival-nouns/support/13/explanation": {
+    "text": "After [[wenig]]: [[-es]].",
+    "source": "1773536c"
+  },
+  "b1-41-adjectival-nouns/support/13/translation": {
+    "text": "There’s not much exciting on TV.",
+    "source": "27068dd0"
+  },
+  "b1-41-adjectival-nouns/support/14/explanation": {
+    "text": "[[besonders]] = special: nothing special.",
+    "source": "7fabfccf"
+  },
+  "b1-41-adjectival-nouns/support/14/prompt": {
+    "text": "What does [[nichts Besonderes]] mean?",
+    "source": "abc973f8"
+  },
+  "b1-41-adjectival-nouns/support/2/explanation": {
+    "text": "Plural after [[die]]: [[-en]].",
+    "source": "5f0e53dc"
+  },
+  "b1-41-adjectival-nouns/support/2/prompt": {
+    "text": "Complete: [[Die ___ kamen ins Krankenhaus.]] (verletzt, plural)",
+    "source": "1c374a3b"
+  },
+  "b1-41-adjectival-nouns/support/3/explanation": {
+    "text": "Plural without an article after a number: [[-e]], with a capital letter.",
+    "source": "cbe79e40"
+  },
+  "b1-41-adjectival-nouns/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-41-adjectival-nouns/support/4/explanation": {
+    "text": "Plural after [[die]]: [[Angestellten]], and the verb is plural.",
+    "source": "84709894"
+  },
+  "b1-41-adjectival-nouns/support/4/translation": {
+    "text": "The employees are getting more money.",
+    "source": "5d4bbe55"
+  },
+  "b1-41-adjectival-nouns/support/5/explanation": {
+    "text": "Plural in the Dativ after [[den]]: [[-en]].",
+    "source": "9298af34"
+  },
+  "b1-41-adjectival-nouns/support/5/translation": {
+    "text": "We help the poor. (arm)",
+    "source": "643b467a"
+  },
+  "b1-41-adjectival-nouns/support/6/explanation": {
+    "text": "Genitiv after [[eines]]: [[-en]].",
+    "source": "12e103cf"
+  },
+  "b1-41-adjectival-nouns/support/6/translation": {
+    "text": "That’s the opinion of an acquaintance. (bekannt)",
+    "source": "c4616a69"
+  },
+  "b1-41-adjectival-nouns/support/7/explanation": {
+    "text": "Dativ after [[einer]]: [[-en]].",
+    "source": "45a5d23e"
+  },
+  "b1-41-adjectival-nouns/support/7/prompt": {
+    "text": "Complete: [[Er ist mit einer ___ verheiratet.]] (deutsch, feminine)",
+    "source": "79a4a3ac"
+  },
+  "b1-41-adjectival-nouns/support/8/explanation": {
+    "text": "Masculine accusative after [[den]]: [[-en]].",
+    "source": "f8b698c0"
+  },
+  "b1-41-adjectival-nouns/support/8/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-41-adjectival-nouns/support/9/explanation": {
+    "text": "The adjective and the noun have the same ending: [[-en]].",
+    "source": "a55f10ba"
+  },
+  "b1-41-adjectival-nouns/support/9/translation": {
+    "text": "He’s visiting his sick relative in hospital.",
+    "source": "27d1a6dd"
+  },
   "b1-41-adjectival-nouns/title": {
     "text": "Migration and integration: adjectives used as nouns",
     "source": "a1234eca"
+  },
+  "word/das Herkunftsland/exampleTranslation": {
+    "text": "I often phone friends in my home country.",
+    "source": "e95de912"
+  },
+  "word/das Herkunftsland/meaning": {
+    "text": "the country of origin",
+    "source": "3efc2088"
+  },
+  "word/der Angehörige/exampleTranslation": {
+    "text": "Family members are allowed to visit the patient.",
+    "source": "063318e7"
+  },
+  "word/der Angehörige/meaning": {
+    "text": "the family member",
+    "source": "5cf5c394"
+  },
+  "word/der Arbeitslose/exampleTranslation": {
+    "text": "There are free courses for unemployed people.",
+    "source": "5a6d0919"
+  },
+  "word/der Arbeitslose/meaning": {
+    "text": "the unemployed person",
+    "source": "e0804fe7"
+  },
+  "word/der Auszubildende/exampleTranslation": {
+    "text": "The trainee learns in the company for three years.",
+    "source": "ad7f7525"
+  },
+  "word/der Auszubildende/meaning": {
+    "text": "the trainee, the apprentice",
+    "source": "5fc2e24e"
+  },
+  "word/der Beamte/exampleTranslation": {
+    "text": "The official checked my passport.",
+    "source": "70c04852"
+  },
+  "word/der Beamte/meaning": {
+    "text": "the civil servant, the official",
+    "source": "9f6608d9"
+  },
+  "word/der Einheimische/exampleTranslation": {
+    "text": "The locals know the most beautiful beach.",
+    "source": "c58b28e4"
+  },
+  "word/der Einheimische/meaning": {
+    "text": "the local",
+    "source": "6897cb54"
+  },
+  "word/der Erwachsene/exampleTranslation": {
+    "text": "Adults pay ten euros, children only five.",
+    "source": "ae26fbce"
+  },
+  "word/der Erwachsene/meaning": {
+    "text": "the adult",
+    "source": "06441716"
+  },
+  "word/der Fremde/exampleTranslation": {
+    "text": "A stranger asked me the time.",
+    "source": "7aed8f8c"
+  },
+  "word/der Fremde/meaning": {
+    "text": "the stranger",
+    "source": "9b5e559f"
+  },
+  "word/der Geflüchtete/exampleTranslation": {
+    "text": "Refugees learn German quickly here.",
+    "source": "739bb560"
+  },
+  "word/der Geflüchtete/meaning": {
+    "text": "the refugee",
+    "source": "6c844aaf"
+  },
+  "word/der Jugendliche/exampleTranslation": {
+    "text": "There are mainly teenagers on the course.",
+    "source": "fa04ffff"
+  },
+  "word/der Jugendliche/meaning": {
+    "text": "the teenager, the young person",
+    "source": "9f5f10cc"
+  },
+  "word/der Migrationshintergrund/exampleTranslation": {
+    "text": "Many pupils have a migrant background.",
+    "source": "bf801582"
+  },
+  "word/der Migrationshintergrund/meaning": {
+    "text": "the migrant background",
+    "source": "0b3a5e5e"
+  },
+  "word/der Obdachlose/exampleTranslation": {
+    "text": "Homeless people get hot food here in the winter.",
+    "source": "ab3c0e55"
+  },
+  "word/der Obdachlose/meaning": {
+    "text": "the homeless person",
+    "source": "93b0f354"
+  },
+  "word/der Reisende/exampleTranslation": {
+    "text": "Many passengers are waiting for the train.",
+    "source": "31428ee2"
+  },
+  "word/der Reisende/meaning": {
+    "text": "the traveller, the passenger",
+    "source": "6580bcce"
+  },
+  "word/der Vorsitzende/exampleTranslation": {
+    "text": "The chairman opened the meeting.",
+    "source": "21e48d7b"
+  },
+  "word/der Vorsitzende/meaning": {
+    "text": "the chairperson",
+    "source": "da3d9051"
+  },
+  "word/die Einbürgerung/exampleTranslation": {
+    "text": "You have to take a test to become a citizen.",
+    "source": "8ab30818"
+  },
+  "word/die Einbürgerung/meaning": {
+    "text": "the naturalisation",
+    "source": "48c6d373"
+  },
+  "word/die Einwanderung/exampleTranslation": {
+    "text": "The museum shows the history of immigration.",
+    "source": "c5532fdc"
+  },
+  "word/die Einwanderung/meaning": {
+    "text": "the immigration",
+    "source": "ade2eac6"
+  },
+  "word/die Willkommenskultur/exampleTranslation": {
+    "text": "The welcoming attitude in the village surprised us.",
+    "source": "d929a5f5"
+  },
+  "word/die Willkommenskultur/meaning": {
+    "text": "the welcoming culture",
+    "source": "4ce23b87"
+  },
+  "word/die Zuwanderung/exampleTranslation": {
+    "text": "The city is growing through immigration.",
+    "source": "42a735ff"
+  },
+  "word/die Zuwanderung/meaning": {
+    "text": "the influx of migrants",
+    "source": "dba95608"
   }
 }

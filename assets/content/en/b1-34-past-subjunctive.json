@@ -1,6 +1,406 @@
 {
+  "b1-34-past-subjunctive/examples/0/translation": {
+    "text": "If I had got up earlier, I wouldn’t have missed the bus.",
+    "source": "7768d49a"
+  },
+  "b1-34-past-subjunctive/examples/1/translation": {
+    "text": "Without your help I wouldn’t have managed it.",
+    "source": "e1e88d3f"
+  },
+  "b1-34-past-subjunctive/examples/2/translation": {
+    "text": "I would have liked to help you, but I was ill.",
+    "source": "1547691f"
+  },
+  "b1-34-past-subjunctive/examples/3/translation": {
+    "text": "We should have set off earlier.",
+    "source": "0c0f8aa5"
+  },
+  "b1-34-past-subjunctive/examples/4/translation": {
+    "text": "If only I had stayed at home!",
+    "source": "1384a32a"
+  },
+  "b1-34-past-subjunctive/exercises/0/explanation": {
+    "text": "[[wissen]] takes [[haben]] in the Perfekt: [[gewusst hätte]].",
+    "source": "4920766d"
+  },
+  "b1-34-past-subjunctive/exercises/0/translation": {
+    "text": "If I had known that, I wouldn’t have come.",
+    "source": "ea717bee"
+  },
+  "b1-34-past-subjunctive/exercises/1/explanation": {
+    "text": "[[bleiben]] with [[sein]]: [[wären geblieben]].",
+    "source": "b55f5108"
+  },
+  "b1-34-past-subjunctive/exercises/1/translation": {
+    "text": "We would have liked to stay longer, but it was late.",
+    "source": "5558e746"
+  },
+  "b1-34-past-subjunctive/exercises/2/explanation": {
+    "text": "Regret about the past: [[hätte]] + infinitive + [[sollen]].",
+    "source": "7949c2bd"
+  },
+  "b1-34-past-subjunctive/exercises/2/prompt": {
+    "text": "Which sentence expresses regret?",
+    "source": "f8a9ea38"
+  },
+  "b1-34-past-subjunctive/exercises/3/explanation": {
+    "text": "[[gefragt hätte]] at the end of the first part, then [[hätte]] right after the comma.",
+    "source": "57cd907d"
+  },
+  "b1-34-past-subjunctive/exercises/3/translation": {
+    "text": "If he had asked, I would have helped.",
+    "source": "a969d9c3"
+  },
+  "b1-34-past-subjunctive/exercises/4/explanation": {
+    "text": "For regret or reproach: [[hättest … sagen sollen]].",
+    "source": "359ab58b"
+  },
+  "b1-34-past-subjunctive/exercises/4/prompt": {
+    "text": "Complete: [[Du hättest mir die Wahrheit sagen ___.]] (you should have)",
+    "source": "bc67a272"
+  },
+  "b1-34-past-subjunctive/quiz/0/translation": {
+    "text": "Without the traffic jam we would have arrived on time.",
+    "source": "61ab0665"
+  },
+  "b1-34-past-subjunctive/quiz/1/translation": {
+    "text": "I would have called you, but my battery was flat.",
+    "source": "09a609b0"
+  },
+  "b1-34-past-subjunctive/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-34-past-subjunctive/quiz/3/prompt": {
+    "text": "Complete: [[Wir hätten ein Taxi ___.]] (we should have taken)",
+    "source": "6e25c482"
+  },
+  "b1-34-past-subjunctive/quiz/4/translation": {
+    "text": "You shouldn’t have bought the jacket.",
+    "source": "197536e0"
+  },
+  "b1-34-past-subjunctive/sections/0/body": {
+    "text": "We imagine that the past was different. We use [[hätte]] or [[wäre]] + Partizip II.\nWe choose [[hätte]] or [[wäre]] by the same rule as in the Perfekt: [[ich habe gekauft → ich hätte gekauft]], [[ich bin gekommen → ich wäre gekommen]].",
+    "source": "557176d1"
+  },
+  "b1-34-past-subjunctive/sections/0/phrases/0/translation": {
+    "text": "I would have bought the house. (but I didn’t)",
+    "source": "2df9caa2"
+  },
+  "b1-34-past-subjunctive/sections/0/phrases/1/translation": {
+    "text": "I would have come earlier. (but I didn’t)",
+    "source": "8a82d3fd"
+  },
+  "b1-34-past-subjunctive/sections/0/title": {
+    "text": "The form",
+    "source": "8f398974"
+  },
+  "b1-34-past-subjunctive/sections/1/body": {
+    "text": "Konjunktiv II in both parts.\nWe don’t use [[würde]] here.",
+    "source": "5a01401d"
+  },
+  "b1-34-past-subjunctive/sections/1/phrases/0/translation": {
+    "text": "If I had studied, I would have passed the exam.",
+    "source": "46365aac"
+  },
+  "b1-34-past-subjunctive/sections/1/phrases/1/translation": {
+    "text": "If he had driven more slowly, nothing would have happened.",
+    "source": "3571813a"
+  },
+  "b1-34-past-subjunctive/sections/1/title": {
+    "text": "The condition in the past",
+    "source": "1d11d292"
+  },
+  "b1-34-past-subjunctive/sections/2/body": {
+    "text": "To express regret we say [[hätte … sollen]]. Both infinitives go to the end:",
+    "source": "e71b6cd4"
+  },
+  "b1-34-past-subjunctive/sections/2/phrases/0/translation": {
+    "text": "I should have studied more.",
+    "source": "a0bbf1a3"
+  },
+  "b1-34-past-subjunctive/sections/2/phrases/1/translation": {
+    "text": "You could have phoned me.",
+    "source": "147c88df"
+  },
+  "b1-34-past-subjunctive/sections/2/title": {
+    "text": "Regret",
+    "source": "1a31827d"
+  },
+  "b1-34-past-subjunctive/support/0/explanation": {
+    "text": "[[verpassen]] with [[haben]]: [[hätte verpasst]].",
+    "source": "b889d67b"
+  },
+  "b1-34-past-subjunctive/support/0/translation": {
+    "text": "I almost missed the train!",
+    "source": "ae6adef6"
+  },
+  "b1-34-past-subjunctive/support/1/explanation": {
+    "text": "[[fallen]] with [[sein]]: [[wäre gefallen]].",
+    "source": "249c59c8"
+  },
+  "b1-34-past-subjunctive/support/1/translation": {
+    "text": "The child almost fell.",
+    "source": "36052d8b"
+  },
+  "b1-34-past-subjunctive/support/10/explanation": {
+    "text": "With a modal verb there are two infinitives at the end: [[mitnehmen sollen]].",
+    "source": "8c71ca7c"
+  },
+  "b1-34-past-subjunctive/support/10/translation": {
+    "text": "I should have taken my coat.",
+    "source": "02958468"
+  },
+  "b1-34-past-subjunctive/support/11/explanation": {
+    "text": "Calling was possible but it didn’t happen.",
+    "source": "2a4c8d41"
+  },
+  "b1-34-past-subjunctive/support/11/prompt": {
+    "text": "What is the speaker saying?",
+    "source": "30238257"
+  },
+  "b1-34-past-subjunctive/support/12/prompt": {
+    "text": "Complete: [[Wir hätten früher fragen ___.]] (we could have)",
+    "source": "f40ada2f"
+  },
+  "b1-34-past-subjunctive/support/13/explanation": {
+    "text": "The two infinitives at the end: [[fahren]], then [[sollen]].",
+    "source": "81d6604e"
+  },
+  "b1-34-past-subjunctive/support/13/translation": {
+    "text": "He should have driven more slowly.",
+    "source": "6dfe1be3"
+  },
+  "b1-34-past-subjunctive/support/14/explanation": {
+    "text": "With modal verbs always [[hätte]], and with [[ihr]]: [[hättet]].",
+    "source": "370ff819"
+  },
+  "b1-34-past-subjunctive/support/14/translation": {
+    "text": "You should have warned us!",
+    "source": "9c1cf116"
+  },
+  "b1-34-past-subjunctive/support/2/explanation": {
+    "text": "[[sein]] takes [[sein]] in the Perfekt: [[wäre gewesen]].",
+    "source": "af208155"
+  },
+  "b1-34-past-subjunctive/support/2/prompt": {
+    "text": "Complete: [[An deinem Geburtstag ___ ich gern dabei gewesen.]]",
+    "source": "ba59f604"
+  },
+  "b1-34-past-subjunctive/support/3/explanation": {
+    "text": "[[werden]] with [[sein]]: [[wäre geworden]].",
+    "source": "1ef8a16a"
+  },
+  "b1-34-past-subjunctive/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-34-past-subjunctive/support/4/explanation": {
+    "text": "[[hätte]] is in second position and [[genommen]] at the end.",
+    "source": "fc90319f"
+  },
+  "b1-34-past-subjunctive/support/4/translation": {
+    "text": "I would never have taken the money.",
+    "source": "0bdd33ab"
+  },
+  "b1-34-past-subjunctive/support/5/explanation": {
+    "text": "[[regnen]] with [[haben]]: [[geregnet hätte]].",
+    "source": "6296b09c"
+  },
+  "b1-34-past-subjunctive/support/5/translation": {
+    "text": "If it hadn’t rained, we would have had a barbecue.",
+    "source": "796bce23"
+  },
+  "b1-34-past-subjunctive/support/6/explanation": {
+    "text": "[[mitkommen]] with [[sein]]: [[mitgekommen wärst]].",
+    "source": "0233794a"
+  },
+  "b1-34-past-subjunctive/support/6/translation": {
+    "text": "If you had come along, you would have laughed a lot.",
+    "source": "d9af5eba"
+  },
+  "b1-34-past-subjunctive/support/7/answer": {
+    "text": "She didn’t read the letter and didn’t reply.",
+    "source": "a24e41a8"
+  },
+  "b1-34-past-subjunctive/support/7/distractors/0": {
+    "text": "She read the letter and replied.",
+    "source": "90efbd04"
+  },
+  "b1-34-past-subjunctive/support/7/distractors/1": {
+    "text": "She read the letter and didn’t reply.",
+    "source": "7b4b84bf"
+  },
+  "b1-34-past-subjunctive/support/7/explanation": {
+    "text": "We imagine the opposite of what happened in the past.",
+    "source": "88d86087"
+  },
+  "b1-34-past-subjunctive/support/7/prompt": {
+    "text": "What really happened?",
+    "source": "e133a9f0"
+  },
+  "b1-34-past-subjunctive/support/8/explanation": {
+    "text": "[[haben]] in the unreal past: [[gehabt hätte]].",
+    "source": "463c1300"
+  },
+  "b1-34-past-subjunctive/support/8/prompt": {
+    "text": "Complete: [[Wenn ich mehr Geld gehabt ___, hätte ich das Rad gekauft.]]",
+    "source": "2e68c519"
+  },
+  "b1-34-past-subjunctive/support/9/explanation": {
+    "text": "[[hätte]] + Partizip II for the past.",
+    "source": "6064b2c9"
+  },
+  "b1-34-past-subjunctive/support/9/prompt": {
+    "text": "Which sentence is about the past?",
+    "source": "f7b02ffc"
+  },
   "b1-34-past-subjunctive/title": {
     "text": "Decisions and regrets: if I had done …",
     "source": "8139cb21"
+  },
+  "word/ahnen/exampleTranslation": {
+    "text": "Nobody could have guessed that.",
+    "source": "03d0db5e"
+  },
+  "word/ahnen/meaning": {
+    "text": "to suspect, to have a feeling",
+    "source": "eab5f3d4"
+  },
+  "word/bereuen/exampleTranslation": {
+    "text": "I don’t regret my decision.",
+    "source": "ba568f3f"
+  },
+  "word/bereuen/meaning": {
+    "text": "to regret",
+    "source": "1a20eb4a"
+  },
+  "word/das Risiko/exampleTranslation": {
+    "text": "The risk was too big for me.",
+    "source": "8accd81d"
+  },
+  "word/das Risiko/meaning": {
+    "text": "the risk",
+    "source": "6c1dd3a5"
+  },
+  "word/das Schicksal/exampleTranslation": {
+    "text": "She believes in fate.",
+    "source": "d025360f"
+  },
+  "word/das Schicksal/meaning": {
+    "text": "the fate",
+    "source": "a6f5e49c"
+  },
+  "word/der Irrtum/exampleTranslation": {
+    "text": "Sorry, that was a mistake.",
+    "source": "42a9ccd7"
+  },
+  "word/der Irrtum/meaning": {
+    "text": "the mistake, the error",
+    "source": "e19f505e"
+  },
+  "word/der Vorwurf/exampleTranslation": {
+    "text": "Don’t blame yourself!",
+    "source": "9194ff4d"
+  },
+  "word/der Vorwurf/meaning": {
+    "text": "the reproach",
+    "source": "b083327f"
+  },
+  "word/der Wendepunkt/exampleTranslation": {
+    "text": "The move was a turning point in her life.",
+    "source": "35a6c1c8"
+  },
+  "word/der Wendepunkt/meaning": {
+    "text": "the turning point",
+    "source": "419fb33a"
+  },
+  "word/der Zufall/exampleTranslation": {
+    "text": "By chance I met an old friend.",
+    "source": "13f694b5"
+  },
+  "word/der Zufall/meaning": {
+    "text": "the chance, the coincidence",
+    "source": "47e9cdbe"
+  },
+  "word/die Gelegenheit/exampleTranslation": {
+    "text": "That was a good opportunity to talk.",
+    "source": "a7c9c10c"
+  },
+  "word/die Gelegenheit/meaning": {
+    "text": "the opportunity",
+    "source": "a55e7766"
+  },
+  "word/die Konsequenz/exampleTranslation": {
+    "text": "Think of the consequences!",
+    "source": "3ffdcf6e"
+  },
+  "word/die Konsequenz/meaning": {
+    "text": "the consequence",
+    "source": "048cf93c"
+  },
+  "word/die Reue/exampleTranslation": {
+    "text": "He showed no remorse in court.",
+    "source": "31439f83"
+  },
+  "word/die Reue/meaning": {
+    "text": "the remorse",
+    "source": "724c1f35"
+  },
+  "word/im Nachhinein/exampleTranslation": {
+    "text": "You’re always wiser in hindsight.",
+    "source": "e628d4b0"
+  },
+  "word/im Nachhinein/meaning": {
+    "text": "in hindsight",
+    "source": "abf7e00c"
+  },
+  "word/leichtsinnig/exampleTranslation": {
+    "text": "Riding without a helmet is reckless.",
+    "source": "95a776a2"
+  },
+  "word/leichtsinnig/meaning": {
+    "text": "reckless",
+    "source": "41a01f85"
+  },
+  "word/riskieren/exampleTranslation": {
+    "text": "He risked all his money for the film.",
+    "source": "3d01a9f4"
+  },
+  "word/riskieren/meaning": {
+    "text": "to risk",
+    "source": "b1ade920"
+  },
+  "word/rückblickend/exampleTranslation": {
+    "text": "Looking back, it was a very good year.",
+    "source": "8e0ea394"
+  },
+  "word/rückblickend/meaning": {
+    "text": "looking back",
+    "source": "82296024"
+  },
+  "word/vernünftig/exampleTranslation": {
+    "text": "That was a sensible decision.",
+    "source": "4c1f081f"
+  },
+  "word/vernünftig/meaning": {
+    "text": "sensible",
+    "source": "2d064089"
+  },
+  "word/versäumen/exampleTranslation": {
+    "text": "She missed the first day.",
+    "source": "2e79baaf"
+  },
+  "word/versäumen/meaning": {
+    "text": "to miss",
+    "source": "96b6a299"
+  },
+  "word/vorwerfen/exampleTranslation": {
+    "text": "She accuses him of never listening.",
+    "source": "b3b596d1"
+  },
+  "word/vorwerfen/meaning": {
+    "text": "to reproach, to accuse",
+    "source": "d2b04275"
   }
 }

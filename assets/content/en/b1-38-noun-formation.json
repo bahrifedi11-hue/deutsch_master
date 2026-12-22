@@ -1,6 +1,418 @@
 {
+  "b1-38-noun-formation/examples/0/translation": {
+    "text": "The decision was right.",
+    "source": "6453cbca"
+  },
+  "b1-38-noun-formation/examples/1/translation": {
+    "text": "Health is more important than money.",
+    "source": "ec685a56"
+  },
+  "b1-38-noun-formation/examples/2/translation": {
+    "text": "Our friendship has lasted twenty years.",
+    "source": "d4f4d469"
+  },
+  "b1-38-noun-formation/examples/3/translation": {
+    "text": "There are many ways to help others.",
+    "source": "f9a8ac81"
+  },
+  "b1-38-noun-formation/examples/4/translation": {
+    "text": "Thank you for the invitation and the lovely party!",
+    "source": "07a6eca1"
+  },
+  "b1-38-noun-formation/exercises/0/explanation": {
+    "text": "From the verb we form the noun with [[-ung]].",
+    "source": "3619f819"
+  },
+  "b1-38-noun-formation/exercises/0/translation": {
+    "text": "to decide → the decision",
+    "source": "0e9ccddf"
+  },
+  "b1-38-noun-formation/exercises/1/explanation": {
+    "text": "After [[-lich]] comes [[-keit]].",
+    "source": "31b8eb12"
+  },
+  "b1-38-noun-formation/exercises/1/translation": {
+    "text": "friendly → friendliness",
+    "source": "bf438a4e"
+  },
+  "b1-38-noun-formation/exercises/2/explanation": {
+    "text": "[[-ung, -heit, -keit, -schaft]]: all feminine.",
+    "source": "85cde65a"
+  },
+  "b1-38-noun-formation/exercises/2/prompt": {
+    "text": "What is the article of nouns ending in [[-schaft]]?",
+    "source": "fdc44ff9"
+  },
+  "b1-38-noun-formation/exercises/3/explanation": {
+    "text": "A simple adjective: [[krank + heit]].",
+    "source": "ae804d5f"
+  },
+  "b1-38-noun-formation/exercises/3/prompt": {
+    "text": "Form the noun from [[krank]]: [[die ___]]",
+    "source": "c945b6b1"
+  },
+  "b1-38-noun-formation/exercises/4/explanation": {
+    "text": "[[die Gesundheit]] is feminine singular, and the verb [[ist]] is in second position.",
+    "source": "40f1d761"
+  },
+  "b1-38-noun-formation/exercises/4/translation": {
+    "text": "The children’s health is important to us.",
+    "source": "276d23a8"
+  },
+  "b1-38-noun-formation/quiz/0/prompt": {
+    "text": "Which verb does [[die Wohnung]] come from?",
+    "source": "4e90cecf"
+  },
+  "b1-38-noun-formation/quiz/1/prompt": {
+    "text": "What is the noun from [[möglich]]?",
+    "source": "613e6959"
+  },
+  "b1-38-noun-formation/quiz/2/translation": {
+    "text": "My friendship with her is important to me.",
+    "source": "4ce251f7"
+  },
+  "b1-38-noun-formation/quiz/3/prompt": {
+    "text": "Form the noun from [[einladen]]: [[die ___]]",
+    "source": "db8faac8"
+  },
+  "b1-38-noun-formation/quiz/4/prompt": {
+    "text": "Which adjective takes [[-heit]]?",
+    "source": "6f15b70e"
+  },
+  "b1-38-noun-formation/sections/0/body": {
+    "text": "We take the verb stem and add [[-ung]]:",
+    "source": "965701d4"
+  },
+  "b1-38-noun-formation/sections/0/phrases/0/translation": {
+    "text": "to decide → the decision",
+    "source": "0e9ccddf"
+  },
+  "b1-38-noun-formation/sections/0/phrases/1/translation": {
+    "text": "to live → the flat",
+    "source": "8d9f98fe"
+  },
+  "b1-38-noun-formation/sections/0/phrases/2/translation": {
+    "text": "to invite → the invitation",
+    "source": "807316c7"
+  },
+  "b1-38-noun-formation/sections/0/title": {
+    "text": "From a verb: -ung",
+    "source": "157268bb"
+  },
+  "b1-38-noun-formation/sections/1/body": {
+    "text": "Both give abstract nouns. [[-keit]] comes after [[-ig, -lich, -bar, -sam]], and [[-heit]] with most other adjectives:",
+    "source": "edb8e12a"
+  },
+  "b1-38-noun-formation/sections/1/phrases/0/translation": {
+    "text": "healthy → health",
+    "source": "edece141"
+  },
+  "b1-38-noun-formation/sections/1/phrases/1/translation": {
+    "text": "free → freedom",
+    "source": "d1b8c30f"
+  },
+  "b1-38-noun-formation/sections/1/phrases/2/translation": {
+    "text": "possible → the possibility",
+    "source": "c46dd3fd"
+  },
+  "b1-38-noun-formation/sections/1/phrases/3/translation": {
+    "text": "lonely → loneliness",
+    "source": "141dc667"
+  },
+  "b1-38-noun-formation/sections/1/title": {
+    "text": "From an adjective: -heit and -keit",
+    "source": "73763c80"
+  },
+  "b1-38-noun-formation/sections/2/body": {
+    "text": "This ending usually follows a noun for a person:",
+    "source": "c1f96f51"
+  },
+  "b1-38-noun-formation/sections/2/phrases/0/translation": {
+    "text": "friend → friendship",
+    "source": "5531aa5a"
+  },
+  "b1-38-noun-formation/sections/2/phrases/1/translation": {
+    "text": "neighbour → neighbourhood",
+    "source": "77f86272"
+  },
+  "b1-38-noun-formation/sections/2/title": {
+    "text": "-schaft: a group or relationship",
+    "source": "e0a94eab"
+  },
+  "b1-38-noun-formation/sections/3/body": {
+    "text": "All nouns ending in [[-ung, -heit, -keit, -schaft]] are feminine, with the plural [[-en]]: [[die Einladung → die Einladungen]].\nAnd if you know the base word, you can understand the new word without a dictionary.",
+    "source": "0898244b"
+  },
+  "b1-38-noun-formation/sections/3/title": {
+    "text": "The golden rule",
+    "source": "f7bf2cc2"
+  },
+  "b1-38-noun-formation/support/0/explanation": {
+    "text": "The stem [[prüf-]] + [[-ung]].",
+    "source": "d6cc3eea"
+  },
+  "b1-38-noun-formation/support/0/prompt": {
+    "text": "Form the noun from [[prüfen]]: [[die ___]]",
+    "source": "2f724f06"
+  },
+  "b1-38-noun-formation/support/1/explanation": {
+    "text": "From the verb with [[-ung]], and the noun is feminine.",
+    "source": "9490c75b"
+  },
+  "b1-38-noun-formation/support/1/prompt": {
+    "text": "What is the noun from [[erklären]]?",
+    "source": "0cc8363c"
+  },
+  "b1-38-noun-formation/support/10/explanation": {
+    "text": "[[-schaft]] is feminine: [[eine Nachbarschaft]].",
+    "source": "cfc782e0"
+  },
+  "b1-38-noun-formation/support/10/translation": {
+    "text": "We had a nice neighbourhood.",
+    "source": "f984f59c"
+  },
+  "b1-38-noun-formation/support/11/explanation": {
+    "text": "The plural of these nouns is [[-en]].",
+    "source": "59f8cfbf"
+  },
+  "b1-38-noun-formation/support/11/prompt": {
+    "text": "What is the plural of [[die Krankheit]]?",
+    "source": "9bbf8475"
+  },
+  "b1-38-noun-formation/support/12/explanation": {
+    "text": "[[-ung]] is feminine, and in the Akkusativ: [[die]].",
+    "source": "7c1e337f"
+  },
+  "b1-38-noun-formation/support/12/translation": {
+    "text": "I’m happy about the invitation.",
+    "source": "bb13aeb0"
+  },
+  "b1-38-noun-formation/support/13/explanation": {
+    "text": "[[die Lösung]] comes from [[lösen]], and nouns ending in [[-ung]] are feminine.",
+    "source": "6d1bcc83"
+  },
+  "b1-38-noun-formation/support/13/prompt": {
+    "text": "Write the article: [[___ Lösung des Problems ist einfach.]]",
+    "source": "65f3c35f"
+  },
+  "b1-38-noun-formation/support/14/explanation": {
+    "text": "[[-keit]] always means feminine.",
+    "source": "1f6bf97c"
+  },
+  "b1-38-noun-formation/support/14/prompt": {
+    "text": "Which word is feminine?",
+    "source": "ebf1c151"
+  },
+  "b1-38-noun-formation/support/2/explanation": {
+    "text": "From the verb: [[-ung]].",
+    "source": "f96a3257"
+  },
+  "b1-38-noun-formation/support/2/translation": {
+    "text": "to apply → the application",
+    "source": "c26e804a"
+  },
+  "b1-38-noun-formation/support/3/explanation": {
+    "text": "[[ändern → die Änderung]]: the change.",
+    "source": "02fddf32"
+  },
+  "b1-38-noun-formation/support/3/prompt": {
+    "text": "What does [[die Änderung]] mean? The verb [[ändern]] means “to change”.",
+    "source": "af8e6c2f"
+  },
+  "b1-38-noun-formation/support/4/explanation": {
+    "text": "[[üben → die Übung]]: to practise → the exercise.",
+    "source": "c2e74340"
+  },
+  "b1-38-noun-formation/support/4/prompt": {
+    "text": "Which verb does [[die Übung]] come from?",
+    "source": "5d47730e"
+  },
+  "b1-38-noun-formation/support/5/explanation": {
+    "text": "After [[-ig]] comes [[-keit]].",
+    "source": "c477bdc2"
+  },
+  "b1-38-noun-formation/support/5/translation": {
+    "text": "sad → sadness",
+    "source": "865053f6"
+  },
+  "b1-38-noun-formation/support/6/explanation": {
+    "text": "A simple adjective: [[-heit]].",
+    "source": "ca60537e"
+  },
+  "b1-38-noun-formation/support/6/translation": {
+    "text": "beautiful → beauty",
+    "source": "f82931c1"
+  },
+  "b1-38-noun-formation/support/7/explanation": {
+    "text": "After [[-lich]]: [[-keit]].",
+    "source": "0a507442"
+  },
+  "b1-38-noun-formation/support/7/prompt": {
+    "text": "Form the noun from [[pünktlich]]: [[die ___]]",
+    "source": "5062437a"
+  },
+  "b1-38-noun-formation/support/8/explanation": {
+    "text": "After [[-ig, -lich, -bar, -sam]]: for example [[dankbar → die Dankbarkeit]].",
+    "source": "4a748962"
+  },
+  "b1-38-noun-formation/support/8/prompt": {
+    "text": "After which ending do we use [[-keit]]?",
+    "source": "49b633e0"
+  },
+  "b1-38-noun-formation/support/9/explanation": {
+    "text": "[[dunkel + heit]]: darkness.",
+    "source": "6e8deae9"
+  },
+  "b1-38-noun-formation/support/9/prompt": {
+    "text": "Which adjective does [[die Dunkelheit]] come from?",
+    "source": "a8a6dc9e"
+  },
   "b1-38-noun-formation/title": {
     "text": "Society and values: how are nouns formed?",
     "source": "769a5470"
+  },
+  "word/das Vorurteil/exampleTranslation": {
+    "text": "Talking helps against prejudices.",
+    "source": "ab44a1ea"
+  },
+  "word/das Vorurteil/meaning": {
+    "text": "the prejudice",
+    "source": "ba3dff04"
+  },
+  "word/der Respekt/exampleTranslation": {
+    "text": "I have great respect for your work.",
+    "source": "c87ca3fa"
+  },
+  "word/der Respekt/meaning": {
+    "text": "the respect",
+    "source": "89655171"
+  },
+  "word/der Zusammenhalt/exampleTranslation": {
+    "text": "There is a strong sense of community in the village.",
+    "source": "d4ce7f63"
+  },
+  "word/der Zusammenhalt/meaning": {
+    "text": "the sense of community, the cohesion",
+    "source": "c9903f62"
+  },
+  "word/die Ehrlichkeit/exampleTranslation": {
+    "text": "Honesty is the basis of a friendship.",
+    "source": "7706948b"
+  },
+  "word/die Ehrlichkeit/meaning": {
+    "text": "the honesty",
+    "source": "c9f7b7b0"
+  },
+  "word/die Gerechtigkeit/exampleTranslation": {
+    "text": "Everyone wants more justice.",
+    "source": "5fd09c42"
+  },
+  "word/die Gerechtigkeit/meaning": {
+    "text": "the justice, the fairness",
+    "source": "a8b1d19c"
+  },
+  "word/die Gesellschaft/exampleTranslation": {
+    "text": "Old people are important for society.",
+    "source": "7ff56e7e"
+  },
+  "word/die Gesellschaft/meaning": {
+    "text": "the society",
+    "source": "b3499918"
+  },
+  "word/die Gleichberechtigung/exampleTranslation": {
+    "text": "Equal rights for women and men are a goal.",
+    "source": "8c85b53c"
+  },
+  "word/die Gleichberechtigung/meaning": {
+    "text": "the equal rights",
+    "source": "9c016e69"
+  },
+  "word/die Mehrheit/exampleTranslation": {
+    "text": "The majority voted yes.",
+    "source": "2b52ce25"
+  },
+  "word/die Mehrheit/meaning": {
+    "text": "the majority",
+    "source": "5f736ce3"
+  },
+  "word/die Meinungsfreiheit/exampleTranslation": {
+    "text": "There is freedom of speech in this country.",
+    "source": "80bdd150"
+  },
+  "word/die Meinungsfreiheit/meaning": {
+    "text": "the freedom of speech",
+    "source": "3e2c6620"
+  },
+  "word/die Menschenrechte/exampleTranslation": {
+    "text": "Human rights apply to everyone.",
+    "source": "c2c319e7"
+  },
+  "word/die Menschenrechte/meaning": {
+    "text": "the human rights",
+    "source": "35b4d146"
+  },
+  "word/die Minderheit/exampleTranslation": {
+    "text": "Only a minority was against it.",
+    "source": "f1557de6"
+  },
+  "word/die Minderheit/meaning": {
+    "text": "the minority",
+    "source": "250e13a0"
+  },
+  "word/die Sicherheit/exampleTranslation": {
+    "text": "The children’s safety is the most important thing.",
+    "source": "e84d2280"
+  },
+  "word/die Sicherheit/meaning": {
+    "text": "the safety, the security",
+    "source": "e4e69a4c"
+  },
+  "word/die Solidarität/exampleTranslation": {
+    "text": "After the disaster there was great solidarity.",
+    "source": "ac9022de"
+  },
+  "word/die Solidarität/meaning": {
+    "text": "the solidarity",
+    "source": "74788631"
+  },
+  "word/die Toleranz/exampleTranslation": {
+    "text": "Living together takes tolerance.",
+    "source": "985c5058"
+  },
+  "word/die Toleranz/meaning": {
+    "text": "the tolerance",
+    "source": "a9aca932"
+  },
+  "word/die Vielfalt/exampleTranslation": {
+    "text": "The diversity of cultures makes the city interesting.",
+    "source": "a75de9e3"
+  },
+  "word/die Vielfalt/meaning": {
+    "text": "the diversity",
+    "source": "aef47f1c"
+  },
+  "word/gerecht/exampleTranslation": {
+    "text": "Our teacher is strict but fair.",
+    "source": "4fe33635"
+  },
+  "word/gerecht/meaning": {
+    "text": "fair, just",
+    "source": "e0e51ea7"
+  },
+  "word/respektieren/exampleTranslation": {
+    "text": "Please respect my decision!",
+    "source": "47412a68"
+  },
+  "word/respektieren/meaning": {
+    "text": "to respect",
+    "source": "980b6a3a"
+  },
+  "word/tolerant/exampleTranslation": {
+    "text": "She is tolerant of other opinions.",
+    "source": "940373df"
+  },
+  "word/tolerant/meaning": {
+    "text": "tolerant",
+    "source": "4ca6b814"
   }
 }

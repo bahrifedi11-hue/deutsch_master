@@ -1,6 +1,422 @@
 {
+  "b1-43-reported-speech/examples/0/translation": {
+    "text": "The mayor says that the town needs new schools.",
+    "source": "55dd313a"
+  },
+  "b1-43-reported-speech/examples/1/translation": {
+    "text": "The reporter is asking whether taxes are going up.",
+    "source": "f50c7279"
+  },
+  "b1-43-reported-speech/examples/2/translation": {
+    "text": "According to a study, young people read newspapers less.",
+    "source": "56ec38e2"
+  },
+  "b1-43-reported-speech/examples/3/translation": {
+    "text": "The election is said to be taking place in the autumn.",
+    "source": "d90a44d1"
+  },
+  "b1-43-reported-speech/examples/4/translation": {
+    "text": "He wanted to know how many people had voted.",
+    "source": "93ddb43e"
+  },
+  "b1-43-reported-speech/exercises/0/explanation": {
+    "text": "We report an ordinary statement with [[dass]].",
+    "source": "167b89f4"
+  },
+  "b1-43-reported-speech/exercises/0/translation": {
+    "text": "She says that she’s not going to vote.",
+    "source": "56e5881c"
+  },
+  "b1-43-reported-speech/exercises/1/explanation": {
+    "text": "A question answered with yes or no: [[ob]].",
+    "source": "5970bb71"
+  },
+  "b1-43-reported-speech/exercises/1/translation": {
+    "text": "“Are you happy?” – He asks me if I’m happy.",
+    "source": "fc4b4cba"
+  },
+  "b1-43-reported-speech/exercises/2/explanation": {
+    "text": "The pronoun changes from [[ich]] to [[er]], and the verb goes to the end.",
+    "source": "68dde155"
+  },
+  "b1-43-reported-speech/exercises/2/prompt": {
+    "text": "Report what was said:",
+    "source": "2f272519"
+  },
+  "b1-43-reported-speech/exercises/3/explanation": {
+    "text": "[[laut der Zeitung]] is in first position, then the verb [[war]].",
+    "source": "70d65cff"
+  },
+  "b1-43-reported-speech/exercises/3/translation": {
+    "text": "According to the newspaper, the meeting was peaceful.",
+    "source": "0cc6b72c"
+  },
+  "b1-43-reported-speech/exercises/4/explanation": {
+    "text": "Something we’ve heard from others: [[soll]].",
+    "source": "8b0420af"
+  },
+  "b1-43-reported-speech/exercises/4/prompt": {
+    "text": "Complete (they say that): [[Der neue Chef ___ sehr nett sein.]] (sollen)",
+    "source": "3f86179b"
+  },
+  "b1-43-reported-speech/quiz/0/prompt": {
+    "text": "Report the question:",
+    "source": "a2511eb4"
+  },
+  "b1-43-reported-speech/quiz/1/translation": {
+    "text": "According to a survey, 60 per cent want more cycle paths.",
+    "source": "da6a8dc9"
+  },
+  "b1-43-reported-speech/quiz/2/answer": {
+    "text": "People say the film is boring.",
+    "source": "0ab708be"
+  },
+  "b1-43-reported-speech/quiz/2/distractors/0": {
+    "text": "The film has to be boring.",
+    "source": "47832535"
+  },
+  "b1-43-reported-speech/quiz/2/distractors/1": {
+    "text": "I’m certain the film is boring.",
+    "source": "77bee5cc"
+  },
+  "b1-43-reported-speech/quiz/2/prompt": {
+    "text": "What does the sentence mean?",
+    "source": "75a7fa1f"
+  },
+  "b1-43-reported-speech/quiz/3/translation": {
+    "text": "The politician explained that the school is getting a new roof.",
+    "source": "4cf5c6a8"
+  },
+  "b1-43-reported-speech/quiz/4/translation": {
+    "text": "The president is said to have been in Vienna yesterday.",
+    "source": "523a9167"
+  },
+  "b1-43-reported-speech/sections/0/body": {
+    "text": "We report what someone says with a verb like [[sagen, meinen, berichten, erklären]] and a clause with [[dass]]. Watch out for the change of pronoun:",
+    "source": "4170a6f1"
+  },
+  "b1-43-reported-speech/sections/0/phrases/0/translation": {
+    "text": "He says that he doesn’t have time.",
+    "source": "68a85c17"
+  },
+  "b1-43-reported-speech/sections/0/title": {
+    "text": "With dass",
+    "source": "2022d385"
+  },
+  "b1-43-reported-speech/sections/1/body": {
+    "text": "A yes/no question takes [[ob]]; other questions keep their question word. The verb is at the end:",
+    "source": "7c7b112c"
+  },
+  "b1-43-reported-speech/sections/1/phrases/0/translation": {
+    "text": "She’s asking if I’m coming.",
+    "source": "eea4b897"
+  },
+  "b1-43-reported-speech/sections/1/phrases/1/translation": {
+    "text": "She’s asking when I’m coming.",
+    "source": "fb54ab4b"
+  },
+  "b1-43-reported-speech/sections/1/title": {
+    "text": "Reporting a question",
+    "source": "cde73305"
+  },
+  "b1-43-reported-speech/sections/2/body": {
+    "text": "[[laut]] + Dativ (or Genitiv) names the source of the information. The verb comes right after it:",
+    "source": "84d7df80"
+  },
+  "b1-43-reported-speech/sections/2/phrases/0/translation": {
+    "text": "According to a survey, many people are dissatisfied.",
+    "source": "336a965b"
+  },
+  "b1-43-reported-speech/sections/2/phrases/1/translation": {
+    "text": "According to the weather forecast it will rain tomorrow.",
+    "source": "8301ff28"
+  },
+  "b1-43-reported-speech/sections/2/title": {
+    "text": "The source: laut",
+    "source": "a553177a"
+  },
+  "b1-43-reported-speech/sections/3/body": {
+    "text": "[[sollen]] in the present passes on information that we’ve heard but aren’t sure of:",
+    "source": "6a02aa07"
+  },
+  "b1-43-reported-speech/sections/3/phrases/0/translation": {
+    "text": "The new café is said to be very good.",
+    "source": "759bdbf1"
+  },
+  "b1-43-reported-speech/sections/3/phrases/1/translation": {
+    "text": "The minister is said to have been ill. (about the past)",
+    "source": "4c0efbfa"
+  },
+  "b1-43-reported-speech/sections/3/title": {
+    "text": "sollen: they say that",
+    "source": "f5c5f688"
+  },
+  "b1-43-reported-speech/support/0/explanation": {
+    "text": "An indirect yes/no question: [[ob]].",
+    "source": "ebac5454"
+  },
+  "b1-43-reported-speech/support/0/translation": {
+    "text": "I don’t know if the town hall is open today.",
+    "source": "0f9ebd15"
+  },
+  "b1-43-reported-speech/support/1/explanation": {
+    "text": "[[mein]] becomes [[ihr]], and the verb goes to the end.",
+    "source": "db6d2271"
+  },
+  "b1-43-reported-speech/support/1/prompt": {
+    "text": "Report what was said:",
+    "source": "2f272519"
+  },
+  "b1-43-reported-speech/support/10/explanation": {
+    "text": "[[das Restaurant]] is singular: [[soll]].",
+    "source": "227da00a"
+  },
+  "b1-43-reported-speech/support/10/translation": {
+    "text": "I’ve heard the restaurant is supposed to be very expensive.",
+    "source": "915e8fb3"
+  },
+  "b1-43-reported-speech/support/11/explanation": {
+    "text": "[[soll]]: that’s what people say about her.",
+    "source": "b4dae79f"
+  },
+  "b1-43-reported-speech/support/11/prompt": {
+    "text": "Which sentence passes on unconfirmed information?",
+    "source": "1c1bddbf"
+  },
+  "b1-43-reported-speech/support/12/explanation": {
+    "text": "About the past: Partizip II + [[sein]], because [[sein]] takes [[sein]] in the Perfekt.",
+    "source": "9ca575b7"
+  },
+  "b1-43-reported-speech/support/12/translation": {
+    "text": "The singer is said to have been a teacher before.",
+    "source": "a7b73607"
+  },
+  "b1-43-reported-speech/support/13/explanation": {
+    "text": "[[die Gäste]] is plural: [[sollen]].",
+    "source": "3e8d5b8b"
+  },
+  "b1-43-reported-speech/support/13/prompt": {
+    "text": "Complete: [[Die Gäste ___ schon da sein, sagt man.]] (sollen)",
+    "source": "1306d900"
+  },
+  "b1-43-reported-speech/support/14/explanation": {
+    "text": "[[soll]] is in second position and [[sein]] at the end.",
+    "source": "b6e84830"
+  },
+  "b1-43-reported-speech/support/14/translation": {
+    "text": "The new teacher is said to be very strict.",
+    "source": "b90e9288"
+  },
+  "b1-43-reported-speech/support/2/explanation": {
+    "text": "The answer is a time, so we keep the question word [[wann]].",
+    "source": "4f3d9d74"
+  },
+  "b1-43-reported-speech/support/2/prompt": {
+    "text": "Complete: [[Er fragt, ___ das Büro schließt. – Um 16 Uhr.]]",
+    "source": "68efc2bc"
+  },
+  "b1-43-reported-speech/support/3/explanation": {
+    "text": "The question word first, with the verb [[komme]] at the end.",
+    "source": "238620e0"
+  },
+  "b1-43-reported-speech/support/3/translation": {
+    "text": "She wanted to know why I was so late.",
+    "source": "c7cb4352"
+  },
+  "b1-43-reported-speech/support/4/explanation": {
+    "text": "[[meinen]] with [[dass]], and the verb at the end.",
+    "source": "fae05278"
+  },
+  "b1-43-reported-speech/support/4/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-43-reported-speech/support/5/explanation": {
+    "text": "[[laut]] + dative, and [[die Polizei]] is feminine: [[der]].",
+    "source": "43da75fa"
+  },
+  "b1-43-reported-speech/support/5/translation": {
+    "text": "According to the police there was no accident.",
+    "source": "12673e9e"
+  },
+  "b1-43-reported-speech/support/6/explanation": {
+    "text": "Dativ after [[laut]], and the verb in second position.",
+    "source": "e074f12b"
+  },
+  "b1-43-reported-speech/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-43-reported-speech/support/7/explanation": {
+    "text": "We name the source of the information with [[laut]].",
+    "source": "84b98a9d"
+  },
+  "b1-43-reported-speech/support/7/prompt": {
+    "text": "Complete: [[___ dem Arzt ist alles in Ordnung.]] (according to)",
+    "source": "56f901f9"
+  },
+  "b1-43-reported-speech/support/8/explanation": {
+    "text": "[[laut einer Studie]]: the information comes from a study. (The adjective [[laut]] meaning “loud” is a different word.)",
+    "source": "9c87ac71"
+  },
+  "b1-43-reported-speech/support/8/prompt": {
+    "text": "What do we use [[laut]] for?",
+    "source": "31055205"
+  },
+  "b1-43-reported-speech/support/9/explanation": {
+    "text": "[[laut meiner Chefin]] in the Dativ, then the verb [[beginnt]].",
+    "source": "f2283f65"
+  },
+  "b1-43-reported-speech/support/9/translation": {
+    "text": "According to my boss the meeting starts later.",
+    "source": "fef57fd3"
+  },
   "b1-43-reported-speech/title": {
     "text": "Politics and elections: reporting what others say",
     "source": "a1fb0bff"
+  },
+  "word/abstimmen/exampleTranslation": {
+    "text": "We’ll now vote on the proposal.",
+    "source": "395aba06"
+  },
+  "word/abstimmen/meaning": {
+    "text": "to vote (on something)",
+    "source": "31942900"
+  },
+  "word/das Bundesland/exampleTranslation": {
+    "text": "Germany has sixteen federal states.",
+    "source": "5a30bc47"
+  },
+  "word/das Bundesland/meaning": {
+    "text": "the federal state",
+    "source": "f7577f6a"
+  },
+  "word/das Parlament/exampleTranslation": {
+    "text": "Parliament is debating the law.",
+    "source": "37e64664"
+  },
+  "word/das Parlament/meaning": {
+    "text": "the parliament",
+    "source": "3d514d1f"
+  },
+  "word/das Wahlrecht/exampleTranslation": {
+    "text": "You have the right to vote from the age of eighteen.",
+    "source": "09b77b85"
+  },
+  "word/das Wahlrecht/meaning": {
+    "text": "the right to vote",
+    "source": "1c4cbc8a"
+  },
+  "word/der Bürger/exampleTranslation": {
+    "text": "Every citizen can say what they think.",
+    "source": "fe99e7e6"
+  },
+  "word/der Bürger/meaning": {
+    "text": "the citizen (male)",
+    "source": "1a7255bd"
+  },
+  "word/der Bürgermeister/exampleTranslation": {
+    "text": "The mayor is opening the town festival.",
+    "source": "7ddef097"
+  },
+  "word/der Bürgermeister/meaning": {
+    "text": "the mayor",
+    "source": "e04db07a"
+  },
+  "word/der Minister/exampleTranslation": {
+    "text": "The minister visited a hospital.",
+    "source": "124ec6b9"
+  },
+  "word/der Minister/meaning": {
+    "text": "the minister",
+    "source": "6435e38e"
+  },
+  "word/der Politiker/exampleTranslation": {
+    "text": "The politician spoke for an hour.",
+    "source": "104f05b8"
+  },
+  "word/der Politiker/meaning": {
+    "text": "the politician (male)",
+    "source": "654a5944"
+  },
+  "word/die Abstimmung/exampleTranslation": {
+    "text": "The vote took only five minutes.",
+    "source": "c1711057"
+  },
+  "word/die Abstimmung/meaning": {
+    "text": "the vote",
+    "source": "bd635e50"
+  },
+  "word/die Bürgerin/exampleTranslation": {
+    "text": "A citizen asked a critical question.",
+    "source": "11a9fab2"
+  },
+  "word/die Bürgerin/meaning": {
+    "text": "the citizen (female)",
+    "source": "55601e62"
+  },
+  "word/die Demokratie/exampleTranslation": {
+    "text": "In a democracy the people decide.",
+    "source": "775168d5"
+  },
+  "word/die Demokratie/meaning": {
+    "text": "the democracy",
+    "source": "a1728aa1"
+  },
+  "word/die Opposition/exampleTranslation": {
+    "text": "The opposition is against the plan.",
+    "source": "bbf3cce8"
+  },
+  "word/die Opposition/meaning": {
+    "text": "the opposition",
+    "source": "46ce32ab"
+  },
+  "word/die Partei/exampleTranslation": {
+    "text": "The party has 2,000 members.",
+    "source": "ee381318"
+  },
+  "word/die Partei/meaning": {
+    "text": "the (political) party",
+    "source": "695d5000"
+  },
+  "word/die Politikerin/exampleTranslation": {
+    "text": "The politician is answering questions on the radio.",
+    "source": "6bb74526"
+  },
+  "word/die Politikerin/meaning": {
+    "text": "the politician (female)",
+    "source": "7e6a9007"
+  },
+  "word/die Pressemitteilung/exampleTranslation": {
+    "text": "The company sent a press release to all the newspapers.",
+    "source": "89947830"
+  },
+  "word/die Pressemitteilung/meaning": {
+    "text": "the press release",
+    "source": "d410afcd"
+  },
+  "word/die Regierung/exampleTranslation": {
+    "text": "The government is planning a new tax.",
+    "source": "e3a77e8c"
+  },
+  "word/die Regierung/meaning": {
+    "text": "the government",
+    "source": "0c2635ce"
+  },
+  "word/die Umfrage/exampleTranslation": {
+    "text": "A thousand people took part in the survey.",
+    "source": "a696c55a"
+  },
+  "word/die Umfrage/meaning": {
+    "text": "the survey, the opinion poll",
+    "source": "b60c9bbe"
+  },
+  "word/zurücktreten/exampleTranslation": {
+    "text": "After the scandal he had to resign.",
+    "source": "3f18a8ed"
+  },
+  "word/zurücktreten/meaning": {
+    "text": "to resign (from office)",
+    "source": "891be198"
   }
 }

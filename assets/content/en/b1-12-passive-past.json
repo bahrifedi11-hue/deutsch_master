@@ -1,6 +1,398 @@
 {
+  "b1-12-passive-past/examples/0/translation": {
+    "text": "During the night a till was stolen from a shop.",
+    "source": "3899a96e"
+  },
+  "b1-12-passive-past/examples/1/translation": {
+    "text": "The street was closed by the police.",
+    "source": "97353602"
+  },
+  "b1-12-passive-past/examples/2/translation": {
+    "text": "Nobody was hurt.",
+    "source": "fff9da1e"
+  },
+  "b1-12-passive-past/examples/3/translation": {
+    "text": "My bike was stolen yesterday.",
+    "source": "ec2247d2"
+  },
+  "b1-12-passive-past/examples/4/translation": {
+    "text": "The papers were found in the park.",
+    "source": "36e42b2f"
+  },
+  "b1-12-passive-past/exercises/0/explanation": {
+    "text": "[[die Nachbarn]] is plural; the Passiv in the Präteritum: [[wurden befragt]].",
+    "source": "32b55960"
+  },
+  "b1-12-passive-past/exercises/0/translation": {
+    "text": "The neighbours were questioned by the police. (Passiv)",
+    "source": "946a6b28"
+  },
+  "b1-12-passive-past/exercises/1/explanation": {
+    "text": "Passiv in the Perfekt: [[ist gefunden worden]].",
+    "source": "cd7252b4"
+  },
+  "b1-12-passive-past/exercises/1/translation": {
+    "text": "My suitcase was found yesterday.",
+    "source": "832b6e66"
+  },
+  "b1-12-passive-past/exercises/2/explanation": {
+    "text": "The auxiliary is [[sein]], and at the end comes [[worden]] without [[ge-]].",
+    "source": "bf8b1ed7"
+  },
+  "b1-12-passive-past/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-12-passive-past/exercises/3/explanation": {
+    "text": "[[wurde]] is in second position and [[gebaut]] at the end.",
+    "source": "f2fe27e6"
+  },
+  "b1-12-passive-past/exercises/3/translation": {
+    "text": "The old house was built in 1920.",
+    "source": "ce9101d4"
+  },
+  "b1-12-passive-past/exercises/4/explanation": {
+    "text": "[[wird]] in the present becomes [[wurde]] in the Präteritum.",
+    "source": "a76f597b"
+  },
+  "b1-12-passive-past/exercises/4/prompt": {
+    "text": "Change to the Präteritum: [[Die Bank wird geschlossen. → Die Bank ___ geschlossen.]]",
+    "source": "82e2b734"
+  },
+  "b1-12-passive-past/quiz/0/translation": {
+    "text": "Three cars were stolen in our street yesterday.",
+    "source": "433d5ad9"
+  },
+  "b1-12-passive-past/quiz/1/translation": {
+    "text": "The windows have already been cleaned.",
+    "source": "33f77316"
+  },
+  "b1-12-passive-past/quiz/2/prompt": {
+    "text": "Which sentence is in the Passiv Perfekt?",
+    "source": "e29728f6"
+  },
+  "b1-12-passive-past/quiz/3/prompt": {
+    "text": "Change to the Passiv: [[Man brachte den Mann ins Krankenhaus.]]",
+    "source": "0c1dc18d"
+  },
+  "b1-12-passive-past/quiz/4/translation": {
+    "text": "The key hasn’t been found yet.",
+    "source": "b01b3e18"
+  },
+  "b1-12-passive-past/sections/0/body": {
+    "text": "We use [[wurde]] with the Partizip II.\nThe forms: [[ich wurde, du wurdest, er wurde, wir wurden, ihr wurdet, sie wurden]].",
+    "source": "2f2c7d26"
+  },
+  "b1-12-passive-past/sections/0/phrases/0/translation": {
+    "text": "The thief was found yesterday.",
+    "source": "9c590b70"
+  },
+  "b1-12-passive-past/sections/0/phrases/1/translation": {
+    "text": "Two cars were stolen.",
+    "source": "d82554d6"
+  },
+  "b1-12-passive-past/sections/0/title": {
+    "text": "Präteritum: in written news",
+    "source": "0cb1dc5a"
+  },
+  "b1-12-passive-past/sections/1/body": {
+    "text": "We use [[ist / sind]] + Partizip II + [[worden]]:",
+    "source": "06bb09a6"
+  },
+  "b1-12-passive-past/sections/1/phrases/0/translation": {
+    "text": "The window has been repaired.",
+    "source": "8d658d74"
+  },
+  "b1-12-passive-past/sections/1/phrases/1/translation": {
+    "text": "The bags have been found.",
+    "source": "d4bc673f"
+  },
+  "b1-12-passive-past/sections/1/title": {
+    "text": "Perfekt: in speech",
+    "source": "6a44101d"
+  },
+  "b1-12-passive-past/sections/2/body": {
+    "text": "[[geworden]] comes from [[werden]] meaning “to become”: [[Er ist Arzt geworden.]]\nBut in the Passiv we say [[worden]]: [[Er ist gefragt worden.]] And the auxiliary is always [[sein]], not [[haben]].",
+    "source": "c73bd70b"
+  },
+  "b1-12-passive-past/sections/2/title": {
+    "text": "Careful: worden, not geworden",
+    "source": "3b9c20fb"
+  },
+  "b1-12-passive-past/support/0/explanation": {
+    "text": "With [[ich]] in the Präteritum: [[wurde]].",
+    "source": "1ed0e4f9"
+  },
+  "b1-12-passive-past/support/0/translation": {
+    "text": "I was phoned by a neighbour. (Passiv)",
+    "source": "f1154753"
+  },
+  "b1-12-passive-past/support/1/explanation": {
+    "text": "[[diese Kirche]] is singular: [[wurde gebaut]].",
+    "source": "7f0f2850"
+  },
+  "b1-12-passive-past/support/1/translation": {
+    "text": "When was this church built?",
+    "source": "b1f414b8"
+  },
+  "b1-12-passive-past/support/10/explanation": {
+    "text": "[[worden]] is the last word, with the Partizip II before it.",
+    "source": "128f7f82"
+  },
+  "b1-12-passive-past/support/10/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-12-passive-past/support/11/explanation": {
+    "text": "Here [[werden]] means “to become”, not the Passiv, so we say [[geworden]].",
+    "source": "5a532d7c"
+  },
+  "b1-12-passive-past/support/11/prompt": {
+    "text": "Complete: [[Lena ist Ärztin ___.]]",
+    "source": "77120364"
+  },
+  "b1-12-passive-past/support/12/answer": {
+    "text": "In spoken German",
+    "source": "3b8c95ba"
+  },
+  "b1-12-passive-past/support/12/distractors/0": {
+    "text": "in written news",
+    "source": "53a04011"
+  },
+  "b1-12-passive-past/support/12/distractors/1": {
+    "text": "in stories",
+    "source": "10324ed3"
+  },
+  "b1-12-passive-past/support/12/explanation": {
+    "text": "In speech: [[Er ist gefragt worden.]], and in writing: [[Er wurde gefragt.]]",
+    "source": "04ab2102"
+  },
+  "b1-12-passive-past/support/12/prompt": {
+    "text": "Where do we use the Passiv Perfekt most?",
+    "source": "86467a83"
+  },
+  "b1-12-passive-past/support/13/explanation": {
+    "text": "[[ist]] in second position, and at the end [[renoviert worden]].",
+    "source": "8ad56ad0"
+  },
+  "b1-12-passive-past/support/13/translation": {
+    "text": "The town hall was renovated last year.",
+    "source": "5577f38d"
+  },
+  "b1-12-passive-past/support/14/explanation": {
+    "text": "[[wurden]] becomes [[sind … worden]].",
+    "source": "e0249bc2"
+  },
+  "b1-12-passive-past/support/14/prompt": {
+    "text": "Change to the Perfekt: [[Die Briefe wurden geschrieben.]]",
+    "source": "a614d95e"
+  },
+  "b1-12-passive-past/support/2/explanation": {
+    "text": "[[die Türen]] is plural: [[wurden]].",
+    "source": "3acae7f7"
+  },
+  "b1-12-passive-past/support/2/prompt": {
+    "text": "Complete: [[Die Türen ___ um 20 Uhr geschlossen.]] (werden in the Präteritum)",
+    "source": "11cc20cb"
+  },
+  "b1-12-passive-past/support/3/explanation": {
+    "text": "In written news about the past we use the Präteritum.",
+    "source": "e0cb2cec"
+  },
+  "b1-12-passive-past/support/3/prompt": {
+    "text": "Which tense do we normally use in a written news item?",
+    "source": "97923a36"
+  },
+  "b1-12-passive-past/support/4/explanation": {
+    "text": "[[wird → wurde]], and the Partizip II stays the same.",
+    "source": "390e5b90"
+  },
+  "b1-12-passive-past/support/4/prompt": {
+    "text": "Change to the Präteritum: [[Das Geld wird gezählt.]]",
+    "source": "193bb96e"
+  },
+  "b1-12-passive-past/support/5/explanation": {
+    "text": "[[bei dem Unfall]] in first position, then [[wurde]], with [[verletzt]] at the end.",
+    "source": "9e91fa1a"
+  },
+  "b1-12-passive-past/support/5/translation": {
+    "text": "Nobody was hurt in the accident.",
+    "source": "eb7e6885"
+  },
+  "b1-12-passive-past/support/6/explanation": {
+    "text": "In the Passiv, after [[wurde]] comes the Partizip II: [[gedreht]].",
+    "source": "c9f370d2"
+  },
+  "b1-12-passive-past/support/6/translation": {
+    "text": "The film was shot in Vienna.",
+    "source": "4a89040f"
+  },
+  "b1-12-passive-past/support/7/explanation": {
+    "text": "The Passiv in the Perfekt always takes [[sein]].",
+    "source": "9d53caf8"
+  },
+  "b1-12-passive-past/support/7/translation": {
+    "text": "We weren’t invited.",
+    "source": "6ce66061"
+  },
+  "b1-12-passive-past/support/8/explanation": {
+    "text": "In the Passiv we use [[worden]] without [[ge-]].",
+    "source": "600b8f2a"
+  },
+  "b1-12-passive-past/support/8/translation": {
+    "text": "The bread was baked this morning.",
+    "source": "a8f46571"
+  },
+  "b1-12-passive-past/support/9/prompt": {
+    "text": "Complete: [[Das Paket ist gestern geliefert ___.]]",
+    "source": "7e26ec74"
+  },
   "b1-12-passive-past/title": {
     "text": "Police news: the passive in the past",
     "source": "f828af3c"
+  },
+  "word/berichten/exampleTranslation": {
+    "text": "The newspaper reports on the accident.",
+    "source": "230cff71"
+  },
+  "word/berichten/meaning": {
+    "text": "to report",
+    "source": "8d427e66"
+  },
+  "word/das Gefängnis/exampleTranslation": {
+    "text": "He has been in prison for three years.",
+    "source": "2d305e50"
+  },
+  "word/das Gefängnis/meaning": {
+    "text": "the prison",
+    "source": "373b6d27"
+  },
+  "word/das Gericht/exampleTranslation": {
+    "text": "The case comes to court in March.",
+    "source": "8b5339d0"
+  },
+  "word/das Gericht/meaning": {
+    "text": "the court (of law)",
+    "source": "b1818f01"
+  },
+  "word/das Opfer/exampleTranslation": {
+    "text": "The victim was taken to hospital.",
+    "source": "37ed6afa"
+  },
+  "word/das Opfer/meaning": {
+    "text": "the victim",
+    "source": "4de1a136"
+  },
+  "word/der Diebstahl/exampleTranslation": {
+    "text": "The theft was reported at once.",
+    "source": "491c8974"
+  },
+  "word/der Diebstahl/meaning": {
+    "text": "the theft",
+    "source": "60b2421b"
+  },
+  "word/der Einbrecher/exampleTranslation": {
+    "text": "The burglar came in through the window.",
+    "source": "83780c2d"
+  },
+  "word/der Einbrecher/meaning": {
+    "text": "the burglar",
+    "source": "a696ee11"
+  },
+  "word/der Einbruch/exampleTranslation": {
+    "text": "After the burglary she bought a new lock.",
+    "source": "e514dc17"
+  },
+  "word/der Einbruch/meaning": {
+    "text": "the burglary",
+    "source": "1a13cee4"
+  },
+  "word/der Täter/exampleTranslation": {
+    "text": "The culprit hasn’t been found yet.",
+    "source": "7e0b553d"
+  },
+  "word/der Täter/meaning": {
+    "text": "the culprit, the offender",
+    "source": "868a91c4"
+  },
+  "word/der Überfall/exampleTranslation": {
+    "text": "Nobody was hurt in the bank robbery.",
+    "source": "ceb9a727"
+  },
+  "word/der Überfall/meaning": {
+    "text": "the robbery, the hold-up",
+    "source": "2c4eca4c"
+  },
+  "word/die Ermittlung/exampleTranslation": {
+    "text": "The investigations are still going on.",
+    "source": "09a9400a"
+  },
+  "word/die Ermittlung/meaning": {
+    "text": "the investigation",
+    "source": "821d140f"
+  },
+  "word/die Haftstrafe/exampleTranslation": {
+    "text": "The thief got a prison sentence of one year.",
+    "source": "934c6dbc"
+  },
+  "word/die Haftstrafe/meaning": {
+    "text": "the prison sentence",
+    "source": "32bc1fdb"
+  },
+  "word/die Meldung/exampleTranslation": {
+    "text": "The news item was on the radio this morning.",
+    "source": "1bb34789"
+  },
+  "word/die Meldung/meaning": {
+    "text": "the news item",
+    "source": "61319404"
+  },
+  "word/die Reportage/exampleTranslation": {
+    "text": "There’s a report about the police on TV.",
+    "source": "4b34efa6"
+  },
+  "word/die Reportage/meaning": {
+    "text": "the in-depth report",
+    "source": "879e51b4"
+  },
+  "word/einbrechen/exampleTranslation": {
+    "text": "The chemist’s was broken into during the night.",
+    "source": "bf3d5432"
+  },
+  "word/einbrechen/meaning": {
+    "text": "to break in",
+    "source": "67eb809c"
+  },
+  "word/ermitteln/exampleTranslation": {
+    "text": "The police are investigating this case.",
+    "source": "2c6cbc0f"
+  },
+  "word/ermitteln/meaning": {
+    "text": "to investigate",
+    "source": "682d5d80"
+  },
+  "word/festnehmen/exampleTranslation": {
+    "text": "Two men were detained yesterday.",
+    "source": "1102d076"
+  },
+  "word/festnehmen/meaning": {
+    "text": "to arrest, to detain",
+    "source": "dfbde3f1"
+  },
+  "word/verhaften/exampleTranslation": {
+    "text": "The man was arrested at the airport.",
+    "source": "e6fe7d05"
+  },
+  "word/verhaften/meaning": {
+    "text": "to arrest (officially)",
+    "source": "972c0b3d"
+  },
+  "word/verurteilen/exampleTranslation": {
+    "text": "He was sentenced to two years.",
+    "source": "9544d743"
+  },
+  "word/verurteilen/meaning": {
+    "text": "to sentence, to convict",
+    "source": "2bd2ffb9"
   }
 }

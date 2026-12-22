@@ -1,6 +1,410 @@
 {
+  "b1-01-past-regular/examples/0/translation": {
+    "text": "As a child I played outside every day.",
+    "source": "e3deeb9d"
+  },
+  "b1-01-past-regular/examples/1/translation": {
+    "text": "My parents worked a lot, so my grandma cooked for us.",
+    "source": "7a041d5c"
+  },
+  "b1-01-past-regular/examples/2/translation": {
+    "text": "In summer we often visited our grandparents.",
+    "source": "564a6863"
+  },
+  "b1-01-past-regular/examples/3/translation": {
+    "text": "In the evenings we talked for a long time and laughed a lot.",
+    "source": "84fb3fd5"
+  },
+  "b1-01-past-regular/examples/4/translation": {
+    "text": "It was raining, but the children played in the garden anyway.",
+    "source": "fb698178"
+  },
+  "b1-01-past-regular/exercises/0/explanation": {
+    "text": "With [[ich]]: stem + [[-te]] with no other ending: [[spielte]].",
+    "source": "db14dcb8"
+  },
+  "b1-01-past-regular/exercises/0/translation": {
+    "text": "As a child I liked playing football.",
+    "source": "6fa63e1c"
+  },
+  "b1-01-past-regular/exercises/1/explanation": {
+    "text": "The stem ends in [[t]], so we add [[e]]: [[arbeit-e-te]].",
+    "source": "cabd9b67"
+  },
+  "b1-01-past-regular/exercises/1/prompt": {
+    "text": "What is the Präteritum of [[arbeiten]] with [[er]]?",
+    "source": "9fda6953"
+  },
+  "b1-01-past-regular/exercises/2/explanation": {
+    "text": "With [[wir]] the ending [[-n]] follows [[-te]]: [[besuchten]].",
+    "source": "48d22698"
+  },
+  "b1-01-past-regular/exercises/2/translation": {
+    "text": "We visited our aunt every Sunday.",
+    "source": "51f62f0d"
+  },
+  "b1-01-past-regular/exercises/3/explanation": {
+    "text": "The verb [[erzählte]] is in second position, then the person in the Dativ ([[uns]]), then the thing.",
+    "source": "4eb2faf6"
+  },
+  "b1-01-past-regular/exercises/3/translation": {
+    "text": "My father told us a story.",
+    "source": "f9018862"
+  },
+  "b1-01-past-regular/exercises/4/explanation": {
+    "text": "We add [[e]] before [[-te]]: [[regnen → regnete]].",
+    "source": "b465c5b8"
+  },
+  "b1-01-past-regular/exercises/4/prompt": {
+    "text": "Complete: [[Gestern ___ es den ganzen Tag.]] (regnen, Präteritum)",
+    "source": "32fb4bd9"
+  },
+  "b1-01-past-regular/quiz/0/translation": {
+    "text": "Back then you always listened to loud music.",
+    "source": "c5df07e2"
+  },
+  "b1-01-past-regular/quiz/1/translation": {
+    "text": "My grandmother always spoke to us calmly.",
+    "source": "84855011"
+  },
+  "b1-01-past-regular/quiz/2/answer": {
+    "text": "in a written story",
+    "source": "1bc150c1"
+  },
+  "b1-01-past-regular/quiz/2/distractors/0": {
+    "text": "in a phone call with a friend",
+    "source": "f3e6f5ba"
+  },
+  "b1-01-past-regular/quiz/2/distractors/1": {
+    "text": "in a plan for tomorrow",
+    "source": "51ed0e05"
+  },
+  "b1-01-past-regular/quiz/2/prompt": {
+    "text": "Where do we use the Präteritum with most verbs?",
+    "source": "4374ba0f"
+  },
+  "b1-01-past-regular/quiz/3/translation": {
+    "text": "As a child I lived with my grandparents.",
+    "source": "8cca8c30"
+  },
+  "b1-01-past-regular/quiz/4/translation": {
+    "text": "The teacher opened the door and laughed.",
+    "source": "7d0f642c"
+  },
+  "b1-01-past-regular/sections/0/body": {
+    "text": "We drop [[-en]] from the infinitive, then add [[-te]] and the ending. With [[ich]] and [[er/sie/es]] there is no ending after [[-te]], so the two forms are identical:",
+    "source": "c43186e3"
+  },
+  "b1-01-past-regular/sections/0/phrases/0/translation": {
+    "text": "no ending after [[-te]]",
+    "source": "f23d9b69"
+  },
+  "b1-01-past-regular/sections/0/phrases/1/translation": {
+    "text": "endings [[-st]] and [[-t]]",
+    "source": "0a7e5e11"
+  },
+  "b1-01-past-regular/sections/0/phrases/2/translation": {
+    "text": "ending [[-n]]",
+    "source": "32ae030e"
+  },
+  "b1-01-past-regular/sections/0/title": {
+    "text": "stem + te + ending",
+    "source": "8a7b996f"
+  },
+  "b1-01-past-regular/sections/1/body": {
+    "text": "If the stem ends in [[d]] or [[t]], we add [[e]] before [[-te]] to make it easier to say:\n[[arbeiten → arbeitete]], [[reden → redete]]\nThe same goes for verbs like [[öffnen → öffnete]] and [[regnen → regnete]].",
+    "source": "155ec88a"
+  },
+  "b1-01-past-regular/sections/1/title": {
+    "text": "When do we add an e?",
+    "source": "f6a11908"
+  },
+  "b1-01-past-regular/sections/2/body": {
+    "text": "In written narratives: stories, biographies and news:\n[[Als Kind spielte ich jeden Tag draußen.]]\nIn everyday speech we normally use the Perfekt:\n[[Als Kind habe ich jeden Tag draußen gespielt.]]\nThe meaning is the same; only the style differs. But [[sein]], [[haben]] and the modal verbs stay in the Präteritum even when speaking.",
+    "source": "8e6f2b4a"
+  },
+  "b1-01-past-regular/sections/2/title": {
+    "text": "When do we use the Präteritum?",
+    "source": "86085213"
+  },
+  "b1-01-past-regular/support/0/explanation": {
+    "text": "With [[du]] the ending [[-st]] follows [[-te]]: [[spieltest]].",
+    "source": "fd7f9a16"
+  },
+  "b1-01-past-regular/support/0/translation": {
+    "text": "You used to play the piano very well.",
+    "source": "67ff80cb"
+  },
+  "b1-01-past-regular/support/1/explanation": {
+    "text": "With [[ich]] and [[er/sie/es]] there is no ending after [[-te]].",
+    "source": "20e0194d"
+  },
+  "b1-01-past-regular/support/1/prompt": {
+    "text": "Which two forms are identical in the Präteritum?",
+    "source": "310daf4f"
+  },
+  "b1-01-past-regular/support/10/explanation": {
+    "text": "The stem ends in [[d]]: we add [[e]], and the ending is [[-n]].",
+    "source": "a6e004c2"
+  },
+  "b1-01-past-regular/support/10/prompt": {
+    "text": "What is the Präteritum of [[reden]] with [[wir]]?",
+    "source": "86c5d398"
+  },
+  "b1-01-past-regular/support/11/explanation": {
+    "text": "In a written narrative: Präteritum ([[lachte]], [[öffnete]]).",
+    "source": "fad6f116"
+  },
+  "b1-01-past-regular/support/11/prompt": {
+    "text": "Which sentence suits a written story about the past?",
+    "source": "b0e134d6"
+  },
+  "b1-01-past-regular/support/12/answer": {
+    "text": "Same meaning; the first is mostly for writing",
+    "source": "574ccf7a"
+  },
+  "b1-01-past-regular/support/12/distractors/0": {
+    "text": "The first is for the future",
+    "source": "06350149"
+  },
+  "b1-01-past-regular/support/12/distractors/1": {
+    "text": "The second is a command",
+    "source": "aaa8163b"
+  },
+  "b1-01-past-regular/support/12/explanation": {
+    "text": "Both are about the past: Präteritum in written narratives, Perfekt in speech.",
+    "source": "dbe295c3"
+  },
+  "b1-01-past-regular/support/12/prompt": {
+    "text": "What is the difference between [[ich spielte]] and [[ich habe gespielt]]?",
+    "source": "119955b5"
+  },
+  "b1-01-past-regular/support/13/explanation": {
+    "text": "A question in everyday speech: Perfekt, [[haben]] + Partizip II.",
+    "source": "0bebd46d"
+  },
+  "b1-01-past-regular/support/13/translation": {
+    "text": "Did you play tennis yesterday?",
+    "source": "ad0229f3"
+  },
+  "b1-01-past-regular/support/14/explanation": {
+    "text": "[[ich habe gelacht]] becomes, in a written narrative: [[ich lachte]].",
+    "source": "0b952a91"
+  },
+  "b1-01-past-regular/support/14/prompt": {
+    "text": "Change to the Präteritum: [[Ich habe viel gelacht.]] → [[Ich ___ viel.]]",
+    "source": "521e2ce8"
+  },
+  "b1-01-past-regular/support/2/explanation": {
+    "text": "The subject is plural: [[sie wohnten]].",
+    "source": "b756ca5d"
+  },
+  "b1-01-past-regular/support/2/translation": {
+    "text": "My brothers and sisters lived in a small village.",
+    "source": "0a0b5808"
+  },
+  "b1-01-past-regular/support/3/explanation": {
+    "text": "With [[sie]] (she): [[kochte]], like [[ich kochte]].",
+    "source": "fa52c9c3"
+  },
+  "b1-01-past-regular/support/3/prompt": {
+    "text": "Complete: [[Meine Mutter ___ jeden Tag für uns.]] (kochen, Präteritum)",
+    "source": "c7625a56"
+  },
+  "b1-01-past-regular/support/4/explanation": {
+    "text": "With [[wir]]: [[lernten]], and the verb is in second position.",
+    "source": "63d618ee"
+  },
+  "b1-01-past-regular/support/4/translation": {
+    "text": "We studied together for the exam.",
+    "source": "05e9b6ce"
+  },
+  "b1-01-past-regular/support/5/explanation": {
+    "text": "With [[ich]]: [[wünschte]] with no other ending.",
+    "source": "4d755b49"
+  },
+  "b1-01-past-regular/support/5/translation": {
+    "text": "As a child I wished for a dog.",
+    "source": "4037eeb0"
+  },
+  "b1-01-past-regular/support/6/explanation": {
+    "text": "The stem ends in [[t]] and the subject is plural: [[arbeit-e-te-n]].",
+    "source": "7987371d"
+  },
+  "b1-01-past-regular/support/6/translation": {
+    "text": "My parents both worked in a factory.",
+    "source": "dfc93f6d"
+  },
+  "b1-01-past-regular/support/7/explanation": {
+    "text": "The stem [[wart-]] ends in [[t]]: [[wartete]].",
+    "source": "9ec889a9"
+  },
+  "b1-01-past-regular/support/7/prompt": {
+    "text": "Which verb needs [[e]] before [[-te]]?",
+    "source": "9dc6cff8"
+  },
+  "b1-01-past-regular/support/8/explanation": {
+    "text": "The stem ends in [[t]]: [[wart-e-te]].",
+    "source": "7e63e790"
+  },
+  "b1-01-past-regular/support/8/prompt": {
+    "text": "Complete: [[Ich ___ lange auf den Bus.]] (warten, Präteritum)",
+    "source": "a6b59e55"
+  },
+  "b1-01-past-regular/support/9/explanation": {
+    "text": "The stem [[kost-]] ends in [[t]]: [[kostete]].",
+    "source": "bb4f4575"
+  },
+  "b1-01-past-regular/support/9/translation": {
+    "text": "The food used to cost only three euros.",
+    "source": "90ed78fd"
+  },
   "b1-01-past-regular/title": {
     "text": "Childhood memories: the regular simple past",
     "source": "6b6dab5b"
+  },
+  "word/behüten/exampleTranslation": {
+    "text": "Our parents protected us very carefully.",
+    "source": "e938a184"
+  },
+  "word/behüten/meaning": {
+    "text": "to protect, to look after",
+    "source": "94e41be4"
+  },
+  "word/bestrafen/exampleTranslation": {
+    "text": "The teacher didn’t punish us, he talked to us.",
+    "source": "42eedfa1"
+  },
+  "word/bestrafen/meaning": {
+    "text": "to punish",
+    "source": "dea9c00b"
+  },
+  "word/das Elternhaus/exampleTranslation": {
+    "text": "My parents’ house was small but cosy.",
+    "source": "f681bd24"
+  },
+  "word/das Elternhaus/meaning": {
+    "text": "the parental home",
+    "source": "5baad798"
+  },
+  "word/das Lob/exampleTranslation": {
+    "text": "Every child is happy to be praised.",
+    "source": "952578d7"
+  },
+  "word/das Lob/meaning": {
+    "text": "the praise",
+    "source": "3f536703"
+  },
+  "word/der Spielkamerad/exampleTranslation": {
+    "text": "My best playmate lived next door.",
+    "source": "db650e85"
+  },
+  "word/der Spielkamerad/meaning": {
+    "text": "the playmate",
+    "source": "31187dce"
+  },
+  "word/der Streich/exampleTranslation": {
+    "text": "My brother often played pranks on me.",
+    "source": "5ff65519"
+  },
+  "word/der Streich/meaning": {
+    "text": "the prank",
+    "source": "1d4224d0"
+  },
+  "word/die Kindheitserinnerung/exampleTranslation": {
+    "text": "My grandma’s garden is my best childhood memory.",
+    "source": "80d5ba2b"
+  },
+  "word/die Kindheitserinnerung/meaning": {
+    "text": "the childhood memory",
+    "source": "461c29e7"
+  },
+  "word/die Pubertät/exampleTranslation": {
+    "text": "During puberty I often argued with my parents.",
+    "source": "38d5d3d1"
+  },
+  "word/die Pubertät/meaning": {
+    "text": "puberty",
+    "source": "7e0af8db"
+  },
+  "word/die Puppenstube/exampleTranslation": {
+    "text": "My sister liked playing with her doll’s house.",
+    "source": "cbb37676"
+  },
+  "word/die Puppenstube/meaning": {
+    "text": "the doll’s house",
+    "source": "52b498f1"
+  },
+  "word/die Schaukel/exampleTranslation": {
+    "text": "There was a swing in the garden for us children.",
+    "source": "1c2feb4c"
+  },
+  "word/die Schaukel/meaning": {
+    "text": "the swing",
+    "source": "2ca2377e"
+  },
+  "word/ehemalig/exampleTranslation": {
+    "text": "Yesterday I visited my old school.",
+    "source": "ec43935a"
+  },
+  "word/ehemalig/meaning": {
+    "text": "former",
+    "source": "36d27086"
+  },
+  "word/gehorchen/exampleTranslation": {
+    "text": "The dog only obeyed my father.",
+    "source": "b1177408"
+  },
+  "word/gehorchen/meaning": {
+    "text": "to obey",
+    "source": "f268bfdf"
+  },
+  "word/heimlich/exampleTranslation": {
+    "text": "At night I secretly phoned my friend.",
+    "source": "a8f4b94f"
+  },
+  "word/heimlich/meaning": {
+    "text": "secretly",
+    "source": "6268bb24"
+  },
+  "word/loben/exampleTranslation": {
+    "text": "My mother praised me for the good mark.",
+    "source": "d81c8bde"
+  },
+  "word/loben/meaning": {
+    "text": "to praise",
+    "source": "5e0e91b2"
+  },
+  "word/prägen/exampleTranslation": {
+    "text": "My grandparents shaped my childhood.",
+    "source": "39a0b922"
+  },
+  "word/prägen/meaning": {
+    "text": "to shape, to influence (someone’s character)",
+    "source": "6b98257a"
+  },
+  "word/toben/exampleTranslation": {
+    "text": "After school we used to romp about in the park.",
+    "source": "0e8f6584"
+  },
+  "word/toben/meaning": {
+    "text": "to romp about",
+    "source": "63dd8c15"
+  },
+  "word/ungezogen/exampleTranslation": {
+    "text": "The boy was sometimes loud and naughty.",
+    "source": "b7da19ab"
+  },
+  "word/ungezogen/meaning": {
+    "text": "naughty, badly behaved",
+    "source": "01911da0"
+  },
+  "word/verwöhnen/exampleTranslation": {
+    "text": "Grandma always spoiled us with cake.",
+    "source": "33b4285a"
+  },
+  "word/verwöhnen/meaning": {
+    "text": "to spoil (a person)",
+    "source": "958bb4f9"
   }
 }

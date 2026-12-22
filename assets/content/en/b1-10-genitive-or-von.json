@@ -1,6 +1,422 @@
 {
+  "b1-10-genitive-or-von/examples/0/translation": {
+    "text": "The town hall is in the centre of the town.",
+    "source": "14106fa5"
+  },
+  "b1-10-genitive-or-von/examples/1/translation": {
+    "text": "The history of Salzburg is very interesting.",
+    "source": "f418e77c"
+  },
+  "b1-10-genitive-or-von/examples/2/translation": {
+    "text": "At the end of the street you can see the old bridge.",
+    "source": "fd7a8d67"
+  },
+  "b1-10-genitive-or-von/examples/3/translation": {
+    "text": "A friend of mine works at the museum.",
+    "source": "82d75490"
+  },
+  "b1-10-genitive-or-von/examples/4/translation": {
+    "text": "The price of four tickets is lower than yesterday.",
+    "source": "e63f0cc4"
+  },
+  "b1-10-genitive-or-von/exercises/0/explanation": {
+    "text": "[[die Kirche]] is feminine; in writing we use the Genitiv: [[der Kirche]].",
+    "source": "a4d1dc4c"
+  },
+  "b1-10-genitive-or-von/exercises/0/translation": {
+    "text": "The roof of the church is green.",
+    "source": "80fcb2d5"
+  },
+  "b1-10-genitive-or-von/exercises/1/explanation": {
+    "text": "With a pronoun we use [[von]] + Dativ: [[von mir]].",
+    "source": "9553e1cd"
+  },
+  "b1-10-genitive-or-von/exercises/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-10-genitive-or-von/exercises/2/explanation": {
+    "text": "After a number without an article we use [[von]].",
+    "source": "72d00523"
+  },
+  "b1-10-genitive-or-von/exercises/2/translation": {
+    "text": "The price of three tickets is too high.",
+    "source": "3dc4d359"
+  },
+  "b1-10-genitive-or-von/exercises/3/explanation": {
+    "text": "[[der Altstadt]] is in the Genitiv, right after [[die Straßen]].",
+    "source": "6c847f50"
+  },
+  "b1-10-genitive-or-von/exercises/3/translation": {
+    "text": "The streets of the old town are very narrow.",
+    "source": "9a1fcf40"
+  },
+  "b1-10-genitive-or-von/exercises/4/explanation": {
+    "text": "[[von der Stadt]] in speech, [[der Stadt]] (Genitiv) in writing.",
+    "source": "3fc1470c"
+  },
+  "b1-10-genitive-or-von/exercises/4/prompt": {
+    "text": "Change to written style: [[das Zentrum von der Stadt → das Zentrum ___ Stadt]]",
+    "source": "5f9a93e3"
+  },
+  "b1-10-genitive-or-von/quiz/0/translation": {
+    "text": "This year the city is planning to build nine schools.",
+    "source": "542879b6"
+  },
+  "b1-10-genitive-or-von/quiz/1/prompt": {
+    "text": "Which sentence suits a written article best?",
+    "source": "f00a65f6"
+  },
+  "b1-10-genitive-or-von/quiz/2/translation": {
+    "text": "We’re meeting at the entrance of the museum.",
+    "source": "59c1530b"
+  },
+  "b1-10-genitive-or-von/quiz/3/prompt": {
+    "text": "Complete: [[Lena ist eine Kollegin ___.]]",
+    "source": "a607ccc6"
+  },
+  "b1-10-genitive-or-von/quiz/4/translation": {
+    "text": "The door of my parents’ house is red.",
+    "source": "1a6ac4b9"
+  },
+  "b1-10-genitive-or-von/sections/0/body": {
+    "text": "The meaning is the same but the style differs. In writing it’s the Genitiv; in everyday speech we often hear [[von]] + Dativ:",
+    "source": "a3b62794"
+  },
+  "b1-10-genitive-or-von/sections/0/phrases/0/translation": {
+    "text": "the centre of the town (written)",
+    "source": "b1ac93a6"
+  },
+  "b1-10-genitive-or-von/sections/0/phrases/1/translation": {
+    "text": "the centre of the town (spoken)",
+    "source": "c539d3f0"
+  },
+  "b1-10-genitive-or-von/sections/0/phrases/2/translation": {
+    "text": "my brother’s car",
+    "source": "0339c534"
+  },
+  "b1-10-genitive-or-von/sections/0/title": {
+    "text": "In writing and in speech",
+    "source": "b9e25d22"
+  },
+  "b1-10-genitive-or-von/sections/1/body": {
+    "text": "When there is no article or adjective to show the Genitiv, we use [[von]].\nWith names of towns both are possible: [[die Geschichte von Berlin]] or [[die Geschichte Berlins]].",
+    "source": "3afad8b2"
+  },
+  "b1-10-genitive-or-von/sections/1/phrases/0/translation": {
+    "text": "the price of two tickets (after a number)",
+    "source": "ad23d628"
+  },
+  "b1-10-genitive-or-von/sections/1/phrases/1/translation": {
+    "text": "the building of houses (plural without an article)",
+    "source": "ab7385da"
+  },
+  "b1-10-genitive-or-von/sections/1/phrases/2/translation": {
+    "text": "a friend of mine (with a pronoun)",
+    "source": "ff2be235"
+  },
+  "b1-10-genitive-or-von/sections/1/title": {
+    "text": "When is von necessary?",
+    "source": "723817fc"
+  },
+  "b1-10-genitive-or-von/sections/2/body": {
+    "text": "Two nouns in the Genitiv can follow each other: [[der Turm der Kirche des Dorfes]] (the tower of the village church). This is written style, and it’s better to shorten it: [[der Turm der Dorfkirche]].",
+    "source": "04d85456"
+  },
+  "b1-10-genitive-or-von/sections/2/title": {
+    "text": "A chain of Genitivs",
+    "source": "31450097"
+  },
+  "b1-10-genitive-or-von/support/0/explanation": {
+    "text": "With the pronoun [[ihr]] we use [[von]].",
+    "source": "f0c6a01e"
+  },
+  "b1-10-genitive-or-von/support/0/translation": {
+    "text": "An uncle of hers lives in Linz.",
+    "source": "9dbf51a0"
+  },
+  "b1-10-genitive-or-von/support/1/explanation": {
+    "text": "After a number without an article we use [[von]].",
+    "source": "72d00523"
+  },
+  "b1-10-genitive-or-von/support/1/translation": {
+    "text": "That is the price of two nights at the hotel.",
+    "source": "73c47635"
+  },
+  "b1-10-genitive-or-von/support/10/answer": {
+    "text": "the company director’s",
+    "source": "31bfc92d"
+  },
+  "b1-10-genitive-or-von/support/10/distractors/0": {
+    "text": "the director’s secretary’s",
+    "source": "02ae191a"
+  },
+  "b1-10-genitive-or-von/support/10/distractors/1": {
+    "text": "the director’s friend’s",
+    "source": "da61de91"
+  },
+  "b1-10-genitive-or-von/support/10/explanation": {
+    "text": "[[des Chefs]] is the owner of the office, and [[der Firma]] says which director.",
+    "source": "524dc1d9"
+  },
+  "b1-10-genitive-or-von/support/10/prompt": {
+    "text": "Whose office is it?",
+    "source": "215c7772"
+  },
+  "b1-10-genitive-or-von/support/11/explanation": {
+    "text": "[[die Familie]] is feminine: [[der Familie]].",
+    "source": "7b1a89e0"
+  },
+  "b1-10-genitive-or-von/support/11/translation": {
+    "text": "The garden of the family’s house is big.",
+    "source": "c9bee40e"
+  },
+  "b1-10-genitive-or-von/support/12/explanation": {
+    "text": "A compound noun instead of two nouns: [[die Dorfkirche]].",
+    "source": "e2ce020d"
+  },
+  "b1-10-genitive-or-von/support/12/prompt": {
+    "text": "How can we shorten [[der Turm der Kirche des Dorfes]]?",
+    "source": "1d943cf6"
+  },
+  "b1-10-genitive-or-von/support/13/explanation": {
+    "text": "[[die Tochter]] is feminine: [[meiner Tochter]].",
+    "source": "4f45dc83"
+  },
+  "b1-10-genitive-or-von/support/13/prompt": {
+    "text": "Complete: [[die Tür des Zimmers ___ Tochter]] (mein)",
+    "source": "bdfae015"
+  },
+  "b1-10-genitive-or-von/support/14/explanation": {
+    "text": "[[der Frau]], then [[meines Chefs]]: each noun explains the one before it.",
+    "source": "8ffb2f34"
+  },
+  "b1-10-genitive-or-von/support/14/translation": {
+    "text": "The name of my boss’s wife is Eva.",
+    "source": "a27c841c"
+  },
+  "b1-10-genitive-or-von/support/2/explanation": {
+    "text": "Plural without an article: [[von]] + Dativ: [[von Getränken]].",
+    "source": "041dc5ac"
+  },
+  "b1-10-genitive-or-von/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-10-genitive-or-von/support/3/explanation": {
+    "text": "With the pronoun [[dir]] we use [[von]].",
+    "source": "0c3a01c8"
+  },
+  "b1-10-genitive-or-von/support/3/prompt": {
+    "text": "Complete: [[Ist das ein Bild ___ dir?]] (of you)",
+    "source": "44df7577"
+  },
+  "b1-10-genitive-or-von/support/4/explanation": {
+    "text": "[[von mir]] after [[zwei Freunde]], then the verb.",
+    "source": "b74cf09b"
+  },
+  "b1-10-genitive-or-von/support/4/translation": {
+    "text": "Two friends of mine live in this street.",
+    "source": "d161b6c3"
+  },
+  "b1-10-genitive-or-von/support/5/answer": {
+    "text": "in everyday speech",
+    "source": "0a33e039"
+  },
+  "b1-10-genitive-or-von/support/5/distractors/0": {
+    "text": "in formal letters",
+    "source": "66785c3c"
+  },
+  "b1-10-genitive-or-von/support/5/distractors/1": {
+    "text": "in laws",
+    "source": "2a659d40"
+  },
+  "b1-10-genitive-or-von/support/5/explanation": {
+    "text": "In formal writing we say [[das Auto meines Vaters]].",
+    "source": "082108c1"
+  },
+  "b1-10-genitive-or-von/support/5/prompt": {
+    "text": "Where do we mostly hear [[das Auto von meinem Vater]]?",
+    "source": "bf54447e"
+  },
+  "b1-10-genitive-or-von/support/6/explanation": {
+    "text": "Written style: [[die Straße → der Straße]].",
+    "source": "e592cedb"
+  },
+  "b1-10-genitive-or-von/support/6/translation": {
+    "text": "The name of the street is long.",
+    "source": "a3dd6fb0"
+  },
+  "b1-10-genitive-or-von/support/7/explanation": {
+    "text": "[[mein Opa]] is masculine: [[meines Opas]].",
+    "source": "97368ff5"
+  },
+  "b1-10-genitive-or-von/support/7/prompt": {
+    "text": "Change to the Genitiv: [[die Uhr von meinem Opa]]",
+    "source": "1b6e6783"
+  },
+  "b1-10-genitive-or-von/support/8/explanation": {
+    "text": "In speech: [[von]] + Dativ.",
+    "source": "da23b2a6"
+  },
+  "b1-10-genitive-or-von/support/8/prompt": {
+    "text": "Change to everyday speech: [[das Haus der Nachbarin → das Haus ___ der Nachbarin]]",
+    "source": "279110e8"
+  },
+  "b1-10-genitive-or-von/support/9/explanation": {
+    "text": "The town’s name takes [[-s]] without an article: [[Berlins]]. You can also say [[von Berlin]].",
+    "source": "6d0c4681"
+  },
+  "b1-10-genitive-or-von/support/9/translation": {
+    "text": "Berlin’s history is 800 years old.",
+    "source": "ee847987"
+  },
   "b1-10-genitive-or-von/title": {
     "text": "City sights: genitive or von?",
     "source": "d89587a9"
+  },
+  "word/das Denkmal/exampleTranslation": {
+    "text": "There is a big monument in front of the town hall.",
+    "source": "38f5657b"
+  },
+  "word/das Denkmal/meaning": {
+    "text": "the monument",
+    "source": "7845c71c"
+  },
+  "word/das Gebäude/exampleTranslation": {
+    "text": "The building next to the post office is a school.",
+    "source": "0dd84f15"
+  },
+  "word/das Gebäude/meaning": {
+    "text": "the building",
+    "source": "f4092be6"
+  },
+  "word/das Mittelalter/exampleTranslation": {
+    "text": "Only a few people lived here in the Middle Ages.",
+    "source": "23f7b9e4"
+  },
+  "word/das Mittelalter/meaning": {
+    "text": "the Middle Ages",
+    "source": "d8c37ab2"
+  },
+  "word/das Wahrzeichen/exampleTranslation": {
+    "text": "The old tower is the town’s landmark.",
+    "source": "e9f8c116"
+  },
+  "word/das Wahrzeichen/meaning": {
+    "text": "the landmark",
+    "source": "ae18ed84"
+  },
+  "word/der Brunnen/exampleTranslation": {
+    "text": "The children are playing by the fountain.",
+    "source": "c1c91a8e"
+  },
+  "word/der Brunnen/meaning": {
+    "text": "the fountain, the well",
+    "source": "4adba986"
+  },
+  "word/der Dom/exampleTranslation": {
+    "text": "The cathedral is right in the middle of the old town.",
+    "source": "d695960e"
+  },
+  "word/der Dom/meaning": {
+    "text": "the cathedral",
+    "source": "e9e5fe33"
+  },
+  "word/der Stadtrundgang/exampleTranslation": {
+    "text": "The town tour starts at ten o’clock.",
+    "source": "96460b06"
+  },
+  "word/der Stadtrundgang/meaning": {
+    "text": "the walking tour of the town",
+    "source": "b3ebf20d"
+  },
+  "word/der Turm/exampleTranslation": {
+    "text": "There is a lovely view of the town from the tower.",
+    "source": "3d6a6651"
+  },
+  "word/der Turm/meaning": {
+    "text": "the tower",
+    "source": "b562696e"
+  },
+  "word/der Wiederaufbau/exampleTranslation": {
+    "text": "Rebuilding the bridge took two years.",
+    "source": "e0a4eb35"
+  },
+  "word/der Wiederaufbau/meaning": {
+    "text": "the rebuilding",
+    "source": "8cbb1a67"
+  },
+  "word/die Burg/exampleTranslation": {
+    "text": "The castle stands on a mountain above the river.",
+    "source": "70611314"
+  },
+  "word/die Burg/meaning": {
+    "text": "the castle (fortress)",
+    "source": "43675d77"
+  },
+  "word/die Einwohnerzahl/exampleTranslation": {
+    "text": "The town’s population grows every year.",
+    "source": "cd6b2203"
+  },
+  "word/die Einwohnerzahl/meaning": {
+    "text": "the population",
+    "source": "2aec3a8f"
+  },
+  "word/die Gedenktafel/exampleTranslation": {
+    "text": "A plaque on the house commemorates the poet.",
+    "source": "f4287318"
+  },
+  "word/die Gedenktafel/meaning": {
+    "text": "the memorial plaque",
+    "source": "e2f16727"
+  },
+  "word/die Kuppel/exampleTranslation": {
+    "text": "The dome of the church is made of glass.",
+    "source": "e059158f"
+  },
+  "word/die Kuppel/meaning": {
+    "text": "the dome",
+    "source": "5c04ab33"
+  },
+  "word/die Mauer/exampleTranslation": {
+    "text": "The wall around the old town is almost 700 years old.",
+    "source": "ab64843e"
+  },
+  "word/die Mauer/meaning": {
+    "text": "the wall (outside)",
+    "source": "17ebaf29"
+  },
+  "word/die Ruine/exampleTranslation": {
+    "text": "Only a ruin is left of the castle.",
+    "source": "295b3f7f"
+  },
+  "word/die Ruine/meaning": {
+    "text": "the ruin",
+    "source": "4f66936c"
+  },
+  "word/historisch/exampleTranslation": {
+    "text": "We’re visiting the historic centre of Bamberg.",
+    "source": "0455ff9c"
+  },
+  "word/historisch/meaning": {
+    "text": "historic",
+    "source": "a29c4a37"
+  },
+  "word/restaurieren/exampleTranslation": {
+    "text": "They are restoring the old paintings in the cathedral.",
+    "source": "d0067298"
+  },
+  "word/restaurieren/meaning": {
+    "text": "to restore",
+    "source": "d84776bc"
+  },
+  "word/zerstören/exampleTranslation": {
+    "text": "A fire destroyed half the town 200 years ago.",
+    "source": "962ee198"
+  },
+  "word/zerstören/meaning": {
+    "text": "to destroy",
+    "source": "2d672b20"
   }
 }

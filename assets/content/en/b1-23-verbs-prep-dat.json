@@ -1,6 +1,382 @@
 {
+  "b1-23-verbs-prep-dat/examples/0/translation": {
+    "text": "Many people suffer from stress.",
+    "source": "8489581e"
+  },
+  "b1-23-verbs-prep-dat/examples/1/translation": {
+    "text": "My son is afraid of big dogs.",
+    "source": "ce935320"
+  },
+  "b1-23-verbs-prep-dat/examples/2/translation": {
+    "text": "Success depends on your work.",
+    "source": "b36d9197"
+  },
+  "b1-23-verbs-prep-dat/examples/3/translation": {
+    "text": "The police are warning about thieves in the centre.",
+    "source": "8fd63189"
+  },
+  "b1-23-verbs-prep-dat/examples/4/translation": {
+    "text": "Twenty people took part in the course.",
+    "source": "757b509c"
+  },
+  "b1-23-verbs-prep-dat/exercises/0/translation": {
+    "text": "That depends on your boss.",
+    "source": "b63c9804"
+  },
+  "b1-23-verbs-prep-dat/exercises/1/translation": {
+    "text": "She suffers from the street noise.",
+    "source": "784f1406"
+  },
+  "b1-23-verbs-prep-dat/exercises/2/explanation": {
+    "text": "The verb with its preposition: [[teilnehmen an]] + Dativ.",
+    "source": "2e8a3a53"
+  },
+  "b1-23-verbs-prep-dat/exercises/2/prompt": {
+    "text": "Which preposition fits? [[Ich nehme nächste Woche ___ einem Seminar teil.]]",
+    "source": "3c47c03b"
+  },
+  "b1-23-verbs-prep-dat/exercises/3/explanation": {
+    "text": "[[vor]], then the thing we warn about: [[zu viel Sonne]].",
+    "source": "f71bb6e4"
+  },
+  "b1-23-verbs-prep-dat/exercises/3/translation": {
+    "text": "The doctor warns against too much sun.",
+    "source": "a8b96d6b"
+  },
+  "b1-23-verbs-prep-dat/exercises/4/explanation": {
+    "text": "[[bestehen aus]]: to consist of.",
+    "source": "8a8654dc"
+  },
+  "b1-23-verbs-prep-dat/exercises/4/prompt": {
+    "text": "Complete: [[Das Team besteht ___ fünf Personen.]]",
+    "source": "3fe66dd3"
+  },
+  "b1-23-verbs-prep-dat/quiz/0/translation": {
+    "text": "Are you afraid of spiders?",
+    "source": "60384e18"
+  },
+  "b1-23-verbs-prep-dat/quiz/1/translation": {
+    "text": "Nobody doubts his honesty.",
+    "source": "9241a63f"
+  },
+  "b1-23-verbs-prep-dat/quiz/2/prompt": {
+    "text": "Which verb takes the Dativ after its preposition?",
+    "source": "12880ca8"
+  },
+  "b1-23-verbs-prep-dat/quiz/3/translation": {
+    "text": "Breakfast consists of bread, cheese and fruit.",
+    "source": "02ca032f"
+  },
+  "b1-23-verbs-prep-dat/quiz/4/translation": {
+    "text": "Our trip depends on the weather.",
+    "source": "1accda83"
+  },
+  "b1-23-verbs-prep-dat/sections/0/body": {
+    "text": "With these verbs the noun after the preposition is in the Dativ:",
+    "source": "a55ff464"
+  },
+  "b1-23-verbs-prep-dat/sections/0/phrases/0/translation": {
+    "text": "to take part in",
+    "source": "3539da81"
+  },
+  "b1-23-verbs-prep-dat/sections/0/phrases/1/translation": {
+    "text": "to depend on",
+    "source": "7cb85b46"
+  },
+  "b1-23-verbs-prep-dat/sections/0/phrases/2/translation": {
+    "text": "to consist of",
+    "source": "86d253a1"
+  },
+  "b1-23-verbs-prep-dat/sections/0/phrases/3/translation": {
+    "text": "to suffer from",
+    "source": "69185555"
+  },
+  "b1-23-verbs-prep-dat/sections/0/phrases/4/translation": {
+    "text": "to be afraid of",
+    "source": "122e5270"
+  },
+  "b1-23-verbs-prep-dat/sections/0/phrases/5/translation": {
+    "text": "to warn about",
+    "source": "e5534855"
+  },
+  "b1-23-verbs-prep-dat/sections/0/phrases/6/translation": {
+    "text": "to doubt",
+    "source": "3f0ef2a5"
+  },
+  "b1-23-verbs-prep-dat/sections/0/phrases/7/translation": {
+    "text": "to belong to, to be part of",
+    "source": "4cb08896"
+  },
+  "b1-23-verbs-prep-dat/sections/0/title": {
+    "text": "The same idea, but with the Dativ",
+    "source": "ee4cae9b"
+  },
+  "b1-23-verbs-prep-dat/sections/1/body": {
+    "text": "[[aus]], [[von]], [[zu]], [[mit]] and [[nach]] always take the Dativ, so they are no problem: [[Das hängt vom Wetter ab.]]\nBut [[an]], [[auf]], [[in]], [[über]], [[unter]] and [[vor]] take the Akkusativ or the Dativ depending on the verb.\nWith [[vor]] and [[unter]] in these verbs it is always the Dativ.",
+    "source": "43a0cf0b"
+  },
+  "b1-23-verbs-prep-dat/sections/1/phrases/0/translation": {
+    "text": "I’m thinking of the course. (denken an + Akkusativ)",
+    "source": "009b3f8d"
+  },
+  "b1-23-verbs-prep-dat/sections/1/phrases/1/translation": {
+    "text": "I’m taking part in the course. (teilnehmen an + Dativ)",
+    "source": "c8101789"
+  },
+  "b1-23-verbs-prep-dat/sections/1/title": {
+    "text": "Easy and tricky prepositions",
+    "source": "d68dad00"
+  },
+  "b1-23-verbs-prep-dat/sections/2/body": {
+    "text": "[[teilnehmen]] and [[abhängen]] are separable verbs: [[Sie nimmt an einem Kurs teil.]] · [[Es hängt von dir ab.]]",
+    "source": "28de503e"
+  },
+  "b1-23-verbs-prep-dat/sections/2/title": {
+    "text": "Don’t forget the prefix",
+    "source": "fd050b0d"
+  },
+  "b1-23-verbs-prep-dat/support/0/translation": {
+    "text": "We were warned about the storm.",
+    "source": "5e7f5c17"
+  },
+  "b1-23-verbs-prep-dat/support/1/explanation": {
+    "text": "[[leiden unter]]: to suffer from.",
+    "source": "abe0c9fc"
+  },
+  "b1-23-verbs-prep-dat/support/1/prompt": {
+    "text": "Which preposition goes with [[leiden]]? [[Er leidet ___ der Hitze.]]",
+    "source": "cd0e5e9d"
+  },
+  "b1-23-verbs-prep-dat/support/10/explanation": {
+    "text": "Careful: [[denken an]] takes the Akkusativ.",
+    "source": "a6718ba8"
+  },
+  "b1-23-verbs-prep-dat/support/10/translation": {
+    "text": "I’m thinking of the holiday.",
+    "source": "94ac6f7e"
+  },
+  "b1-23-verbs-prep-dat/support/11/explanation": {
+    "text": "[[teilnehmen an]] takes the Dativ.",
+    "source": "7224bc65"
+  },
+  "b1-23-verbs-prep-dat/support/11/translation": {
+    "text": "We’re taking part in the competition.",
+    "source": "d8fe07e3"
+  },
+  "b1-23-verbs-prep-dat/support/12/explanation": {
+    "text": "[[warten auf]] takes the Akkusativ.",
+    "source": "28a4634b"
+  },
+  "b1-23-verbs-prep-dat/support/12/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-23-verbs-prep-dat/support/13/explanation": {
+    "text": "[[warnen vor dem Hund]], [[sich fürchten vor dem Hund]].",
+    "source": "a8e04f86"
+  },
+  "b1-23-verbs-prep-dat/support/13/prompt": {
+    "text": "Which case comes after [[vor]] with [[warnen]] and [[sich fürchten]]?",
+    "source": "40663de6"
+  },
+  "b1-23-verbs-prep-dat/support/14/prompt": {
+    "text": "Complete: [[Ich nehme an ___ Kurs teil.]] (ein)",
+    "source": "6aeb5bfa"
+  },
+  "b1-23-verbs-prep-dat/support/2/explanation": {
+    "text": "[[gehören zu]]: to belong to, to be part of.",
+    "source": "42d3e2e1"
+  },
+  "b1-23-verbs-prep-dat/support/2/prompt": {
+    "text": "Complete: [[Dieses Haus gehört ___ unserer Firma.]] (to belong to)",
+    "source": "a974d6c4"
+  },
+  "b1-23-verbs-prep-dat/support/3/translation": {
+    "text": "I doubt his words.",
+    "source": "4b783b33"
+  },
+  "b1-23-verbs-prep-dat/support/4/explanation": {
+    "text": "[[nehmen … teil]] is a separable verb: the prefix [[teil]] goes to the end.",
+    "source": "2e2a7dec"
+  },
+  "b1-23-verbs-prep-dat/support/4/translation": {
+    "text": "All the pupils are taking part in the trip.",
+    "source": "0dc812d3"
+  },
+  "b1-23-verbs-prep-dat/support/5/explanation": {
+    "text": "[[von]] + dative, and [[die Größe]] is feminine: [[der Größe]].",
+    "source": "5fa10151"
+  },
+  "b1-23-verbs-prep-dat/support/5/translation": {
+    "text": "The price depends on the size.",
+    "source": "33d14a64"
+  },
+  "b1-23-verbs-prep-dat/support/6/translation": {
+    "text": "He’s afraid of the exam.",
+    "source": "23aa219a"
+  },
+  "b1-23-verbs-prep-dat/support/7/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-23-verbs-prep-dat/support/8/prompt": {
+    "text": "Complete: [[Sie warnt uns vor ___ Hund.]] (der)",
+    "source": "4aeb73b7"
+  },
+  "b1-23-verbs-prep-dat/support/9/explanation": {
+    "text": "[[an dem Plan]] is in the Dativ, followed by a Genitiv: [[des Chefs]].",
+    "source": "6601b3de"
+  },
+  "b1-23-verbs-prep-dat/support/9/translation": {
+    "text": "We have doubts about the boss’s plan.",
+    "source": "e6286e9a"
+  },
   "b1-23-verbs-prep-dat/title": {
     "text": "Fears and problems: verbs with prepositions (dative)",
     "source": "2d75c8c5"
+  },
+  "word/abhängen/exampleTranslation": {
+    "text": "Everything depends on the exam result.",
+    "source": "e7363146"
+  },
+  "word/abhängen/meaning": {
+    "text": "to depend (on)",
+    "source": "a3438079"
+  },
+  "word/bedrohen/exampleTranslation": {
+    "text": "The thief threatened the shop assistant.",
+    "source": "69ef0de7"
+  },
+  "word/bedrohen/meaning": {
+    "text": "to threaten",
+    "source": "a61623d8"
+  },
+  "word/besorgt/exampleTranslation": {
+    "text": "The parents are worried because the child has a high temperature.",
+    "source": "82da317f"
+  },
+  "word/besorgt/meaning": {
+    "text": "worried",
+    "source": "388eafdb"
+  },
+  "word/bewältigen/exampleTranslation": {
+    "text": "Together we can overcome the problem.",
+    "source": "b7fb09fd"
+  },
+  "word/bewältigen/meaning": {
+    "text": "to overcome, to cope with",
+    "source": "a64d61f2"
+  },
+  "word/der Albtraum/exampleTranslation": {
+    "text": "I had a nightmare last night.",
+    "source": "7dbc4cc4"
+  },
+  "word/der Albtraum/meaning": {
+    "text": "the nightmare",
+    "source": "26391aa0"
+  },
+  "word/der Zweifel/exampleTranslation": {
+    "text": "I have no doubt that you’ll succeed.",
+    "source": "3da8380e"
+  },
+  "word/der Zweifel/meaning": {
+    "text": "the doubt",
+    "source": "60ecd993"
+  },
+  "word/die Bedrohung/exampleTranslation": {
+    "text": "The fire was a threat to the whole village.",
+    "source": "fb0f6f4d"
+  },
+  "word/die Bedrohung/meaning": {
+    "text": "the threat",
+    "source": "3d418588"
+  },
+  "word/die Furcht/exampleTranslation": {
+    "text": "He doesn’t drive for fear of an accident.",
+    "source": "71e5208d"
+  },
+  "word/die Furcht/meaning": {
+    "text": "the fear",
+    "source": "b775dfa8"
+  },
+  "word/die Höhenangst/exampleTranslation": {
+    "text": "I don’t go up the tower because of my fear of heights.",
+    "source": "78347b03"
+  },
+  "word/die Höhenangst/meaning": {
+    "text": "the fear of heights",
+    "source": "606a5e0a"
+  },
+  "word/die Panik/exampleTranslation": {
+    "text": "No panic broke out during the fire.",
+    "source": "7543dd7c"
+  },
+  "word/die Panik/meaning": {
+    "text": "the panic",
+    "source": "e20c7505"
+  },
+  "word/die Phobie/exampleTranslation": {
+    "text": "His phobia of spiders is very strong.",
+    "source": "6cba4ca0"
+  },
+  "word/die Phobie/meaning": {
+    "text": "the phobia",
+    "source": "213a7a61"
+  },
+  "word/die Teilnahme/exampleTranslation": {
+    "text": "Taking part in the course is free.",
+    "source": "e4775cf9"
+  },
+  "word/die Teilnahme/meaning": {
+    "text": "the participation",
+    "source": "bbaeb4a6"
+  },
+  "word/die Warnung/exampleTranslation": {
+    "text": "There was a storm warning on the radio.",
+    "source": "f1d51c06"
+  },
+  "word/die Warnung/meaning": {
+    "text": "the warning",
+    "source": "bdca5c18"
+  },
+  "word/leiden/exampleTranslation": {
+    "text": "She has suffered from back pain for years.",
+    "source": "c8c78120"
+  },
+  "word/leiden/meaning": {
+    "text": "to suffer",
+    "source": "30dd0238"
+  },
+  "word/sich fürchten/exampleTranslation": {
+    "text": "Many children are afraid of the dark.",
+    "source": "99273323"
+  },
+  "word/sich fürchten/meaning": {
+    "text": "to be afraid",
+    "source": "9729c44f"
+  },
+  "word/warnen/exampleTranslation": {
+    "text": "The sign warns about the dog.",
+    "source": "03d96340"
+  },
+  "word/warnen/meaning": {
+    "text": "to warn",
+    "source": "5e1a1338"
+  },
+  "word/zweifeln/exampleTranslation": {
+    "text": "Sometimes she doubts herself.",
+    "source": "c3f48887"
+  },
+  "word/zweifeln/meaning": {
+    "text": "to doubt",
+    "source": "e6030e78"
+  },
+  "word/ängstlich/exampleTranslation": {
+    "text": "The timid child stayed with his mother.",
+    "source": "83432e60"
+  },
+  "word/ängstlich/meaning": {
+    "text": "timid, anxious",
+    "source": "44ba12b1"
   }
 }

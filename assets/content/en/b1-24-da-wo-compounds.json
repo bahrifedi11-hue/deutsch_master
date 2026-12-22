@@ -1,6 +1,406 @@
 {
+  "b1-24-da-wo-compounds/examples/0/translation": {
+    "text": "What did you talk about in the interview?",
+    "source": "8470db31"
+  },
+  "b1-24-da-wo-compounds/examples/1/translation": {
+    "text": "I read the news and was annoyed about it.",
+    "source": "da9a0ea0"
+  },
+  "b1-24-da-wo-compounds/examples/2/translation": {
+    "text": "Who are you thinking of right now?",
+    "source": "1fad5a52"
+  },
+  "b1-24-da-wo-compounds/examples/3/translation": {
+    "text": "We’re looking forward to the holidays starting soon.",
+    "source": "7a0b1c49"
+  },
+  "b1-24-da-wo-compounds/examples/4/translation": {
+    "text": "This is a good program. I like working with it.",
+    "source": "56045337"
+  },
+  "b1-24-da-wo-compounds/exercises/0/explanation": {
+    "text": "We’re asking about a thing with [[warten auf]]: [[worauf]].",
+    "source": "b99a1a6f"
+  },
+  "b1-24-da-wo-compounds/exercises/0/translation": {
+    "text": "What are you waiting for? – An email.",
+    "source": "96c83f09"
+  },
+  "b1-24-da-wo-compounds/exercises/1/explanation": {
+    "text": "The article is a thing, not a person, and the verb is [[diskutieren über]]: [[darüber]].",
+    "source": "667d8c90"
+  },
+  "b1-24-da-wo-compounds/exercises/1/translation": {
+    "text": "The article is interesting. We discussed it for a long time.",
+    "source": "7bd08ffd"
+  },
+  "b1-24-da-wo-compounds/exercises/2/explanation": {
+    "text": "The sister is a person: preposition + [[wen]].",
+    "source": "bb09f8c4"
+  },
+  "b1-24-da-wo-compounds/exercises/2/prompt": {
+    "text": "Asking about a person: which question is correct?",
+    "source": "486ce145"
+  },
+  "b1-24-da-wo-compounds/exercises/3/explanation": {
+    "text": "[[darüber]] introduces the clause with [[dass]], and the verb [[ist]] is at the end.",
+    "source": "60421801"
+  },
+  "b1-24-da-wo-compounds/exercises/3/translation": {
+    "text": "I’m annoyed that the internet is slow.",
+    "source": "dc201982"
+  },
+  "b1-24-da-wo-compounds/exercises/4/explanation": {
+    "text": "A thing with the preposition [[mit]]: [[damit]].",
+    "source": "8035c993"
+  },
+  "b1-24-da-wo-compounds/exercises/4/prompt": {
+    "text": "Complete: [[Ich habe ein neues Handy. Ich bin sehr zufrieden ___.]] (mit)",
+    "source": "338539d4"
+  },
+  "b1-24-da-wo-compounds/quiz/0/translation": {
+    "text": "The course starts tomorrow. I’m looking forward to it.",
+    "source": "c1d4bd8c"
+  },
+  "b1-24-da-wo-compounds/quiz/1/prompt": {
+    "text": "Complete the question: [[___ sprecht ihr? – Über das Wetter.]]",
+    "source": "530c95d8"
+  },
+  "b1-24-da-wo-compounds/quiz/2/prompt": {
+    "text": "Complete: [[Das ist Jonas. Ich habe dir ___ erzählt.]]",
+    "source": "8f4e8882"
+  },
+  "b1-24-da-wo-compounds/quiz/3/translation": {
+    "text": "She remembers that she has to get up early tomorrow.",
+    "source": "82854b9e"
+  },
+  "b1-24-da-wo-compounds/quiz/4/translation": {
+    "text": "We’re looking forward to you visiting us.",
+    "source": "8cfff989"
+  },
+  "b1-24-da-wo-compounds/sections/0/body": {
+    "text": "When the thing is known and we don’t want to repeat it, we put [[da]] before the preposition. If the preposition starts with a vowel, we add [[r]]:",
+    "source": "80e14026"
+  },
+  "b1-24-da-wo-compounds/sections/0/phrases/0/translation": {
+    "text": "I’m waiting for it (the answer).",
+    "source": "234b9aa5"
+  },
+  "b1-24-da-wo-compounds/sections/0/phrases/1/translation": {
+    "text": "He’s talking about it (the film).",
+    "source": "1e5453ae"
+  },
+  "b1-24-da-wo-compounds/sections/0/phrases/2/translation": {
+    "text": "She’s happy with it (the phone).",
+    "source": "ee683600"
+  },
+  "b1-24-da-wo-compounds/sections/0/title": {
+    "text": "For things: da(r) + preposition",
+    "source": "2d57ccae"
+  },
+  "b1-24-da-wo-compounds/sections/1/body": {
+    "text": "We ask about a thing with [[wo]] before the preposition, adding [[r]] before a vowel:",
+    "source": "4e346270"
+  },
+  "b1-24-da-wo-compounds/sections/1/phrases/0/translation": {
+    "text": "What are you waiting for? – The bus.",
+    "source": "e4f02213"
+  },
+  "b1-24-da-wo-compounds/sections/1/phrases/1/translation": {
+    "text": "What are you talking about?",
+    "source": "fd03bde8"
+  },
+  "b1-24-da-wo-compounds/sections/1/phrases/2/translation": {
+    "text": "What are you writing with?",
+    "source": "c2951f50"
+  },
+  "b1-24-da-wo-compounds/sections/1/title": {
+    "text": "Asking about a thing: wo(r) + preposition",
+    "source": "e1256dd2"
+  },
+  "b1-24-da-wo-compounds/sections/2/body": {
+    "text": "With people we don’t use [[da]] or [[wo]]:",
+    "source": "0cb145dd"
+  },
+  "b1-24-da-wo-compounds/sections/2/phrases/0/translation": {
+    "text": "Who are you waiting for? – Him.",
+    "source": "d0af03f9"
+  },
+  "b1-24-da-wo-compounds/sections/2/phrases/1/translation": {
+    "text": "Who are you talking to? – Her.",
+    "source": "85947d32"
+  },
+  "b1-24-da-wo-compounds/sections/2/title": {
+    "text": "For people: preposition + pronoun",
+    "source": "52f810cf"
+  },
+  "b1-24-da-wo-compounds/sections/3/body": {
+    "text": "If the thing is a whole clause, we first put [[darauf]] or [[darüber]], then the clause with [[dass]]:\n[[Ich freue mich darauf, dass du kommst.]]",
+    "source": "5477ad2e"
+  },
+  "b1-24-da-wo-compounds/support/0/explanation": {
+    "text": "The match is a thing: [[reden über → darüber]].",
+    "source": "5ada573e"
+  },
+  "b1-24-da-wo-compounds/support/0/translation": {
+    "text": "The match was great. Everyone’s talking about it.",
+    "source": "74bfa4a4"
+  },
+  "b1-24-da-wo-compounds/support/1/prompt": {
+    "text": "Complete: [[Hier ist ein Messer. Du kannst das Brot ___ schneiden.]] (mit)",
+    "source": "26dcbea4"
+  },
+  "b1-24-da-wo-compounds/support/10/explanation": {
+    "text": "A person with [[warten auf]] + Akkusativ: [[auf wen]].",
+    "source": "88e8ac4e"
+  },
+  "b1-24-da-wo-compounds/support/10/prompt": {
+    "text": "Complete the question: [[Auf ___ wartet ihr? – Auf unsere Lehrerin.]]",
+    "source": "f82206e8"
+  },
+  "b1-24-da-wo-compounds/support/11/explanation": {
+    "text": "The boss is a person: [[mit ihm]], not [[damit]].",
+    "source": "4e8a0732"
+  },
+  "b1-24-da-wo-compounds/support/11/translation": {
+    "text": "My boss is nice. I’m happy with him.",
+    "source": "0d1ebc29"
+  },
+  "b1-24-da-wo-compounds/support/12/explanation": {
+    "text": "[[sich ärgern über]] before a clause with [[dass]]: [[darüber]].",
+    "source": "d6e1ee9f"
+  },
+  "b1-24-da-wo-compounds/support/12/translation": {
+    "text": "He’s annoyed that the bus is late.",
+    "source": "1f4c73a8"
+  },
+  "b1-24-da-wo-compounds/support/13/explanation": {
+    "text": "Before a clause with [[dass]] we need [[darauf]].",
+    "source": "41a1c8ce"
+  },
+  "b1-24-da-wo-compounds/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "b1-24-da-wo-compounds/support/14/explanation": {
+    "text": "[[abhängen von]] before a subordinate clause: [[davon]].",
+    "source": "6cff3cc8"
+  },
+  "b1-24-da-wo-compounds/support/14/prompt": {
+    "text": "Complete: [[Es hängt ___ ab, ob es regnet.]] (von)",
+    "source": "ff70abfd"
+  },
+  "b1-24-da-wo-compounds/support/2/explanation": {
+    "text": "If the preposition starts with a vowel, we add [[r]]: [[daran, darauf, darüber]].",
+    "source": "96ff20fc"
+  },
+  "b1-24-da-wo-compounds/support/2/prompt": {
+    "text": "Why do we write [[daran]] and not [[daan]]?",
+    "source": "e49a4d50"
+  },
+  "b1-24-da-wo-compounds/support/3/explanation": {
+    "text": "The verb is [[abhängen von]], and the help is a thing: [[davon]].",
+    "source": "6fef61dc"
+  },
+  "b1-24-da-wo-compounds/support/3/translation": {
+    "text": "I need your help. Everything depends on it.",
+    "source": "03f6c3fe"
+  },
+  "b1-24-da-wo-compounds/support/4/explanation": {
+    "text": "[[bestehen aus]], and the question is about a thing: [[woraus]].",
+    "source": "dcd3af9b"
+  },
+  "b1-24-da-wo-compounds/support/4/translation": {
+    "text": "What is this juice made of? – Apples.",
+    "source": "1213f738"
+  },
+  "b1-24-da-wo-compounds/support/5/explanation": {
+    "text": "We’re asking about a thing with [[für]]: [[wofür]].",
+    "source": "752bf216"
+  },
+  "b1-24-da-wo-compounds/support/5/prompt": {
+    "text": "Complete the question: [[___ interessierst du dich? – Für Musik.]] (für)",
+    "source": "a44e3918"
+  },
+  "b1-24-da-wo-compounds/support/6/explanation": {
+    "text": "The exam is a thing: [[wo + vor = wovor]].",
+    "source": "0a808553"
+  },
+  "b1-24-da-wo-compounds/support/6/prompt": {
+    "text": "Which question goes with the answer?",
+    "source": "a151290b"
+  },
+  "b1-24-da-wo-compounds/support/7/explanation": {
+    "text": "The question word first, then the verb [[hat]], with the Partizip II at the end.",
+    "source": "5d41c684"
+  },
+  "b1-24-da-wo-compounds/support/7/translation": {
+    "text": "What did the newspaper report on yesterday?",
+    "source": "ae3d301b"
+  },
+  "b1-24-da-wo-compounds/support/8/explanation": {
+    "text": "Anna is a person: preposition + pronoun.",
+    "source": "1b74d425"
+  },
+  "b1-24-da-wo-compounds/support/8/translation": {
+    "text": "Where’s Anna? I’ve been waiting for her for ages.",
+    "source": "94616242"
+  },
+  "b1-24-da-wo-compounds/support/9/explanation": {
+    "text": "[[wem]] and [[wen]] are for people, [[wo-]] for things.",
+    "source": "11d1f4be"
+  },
+  "b1-24-da-wo-compounds/support/9/prompt": {
+    "text": "Which question asks about a person?",
+    "source": "a666dab4"
+  },
   "b1-24-da-wo-compounds/title": {
     "text": "Media and the internet: darauf and worauf",
     "source": "bcf00c14"
+  },
+  "word/darüber/exampleTranslation": {
+    "text": "It’s a secret. Please don’t talk about it!",
+    "source": "535d077f"
+  },
+  "word/darüber/meaning": {
+    "text": "about it, about that",
+    "source": "0a4fcd1e"
+  },
+  "word/das Abonnement/exampleTranslation": {
+    "text": "I’ve cancelled my subscription.",
+    "source": "d8fa742e"
+  },
+  "word/das Abonnement/meaning": {
+    "text": "the subscription",
+    "source": "bf1c8f48"
+  },
+  "word/das Interview/exampleTranslation": {
+    "text": "The singer is giving an interview today.",
+    "source": "36c43582"
+  },
+  "word/das Interview/meaning": {
+    "text": "the interview (in the media)",
+    "source": "3ba4041b"
+  },
+  "word/das Netzwerk/exampleTranslation": {
+    "text": "You get to know new people on social networks.",
+    "source": "a569a304"
+  },
+  "word/das Netzwerk/meaning": {
+    "text": "the network",
+    "source": "6606ec36"
+  },
+  "word/der Beitrag/exampleTranslation": {
+    "text": "Your post in the forum helped me.",
+    "source": "84fd1a11"
+  },
+  "word/der Beitrag/meaning": {
+    "text": "the contribution, the post",
+    "source": "1c6e6946"
+  },
+  "word/der Blog/exampleTranslation": {
+    "text": "She writes about cooking in her blog.",
+    "source": "e5a806fd"
+  },
+  "word/der Blog/meaning": {
+    "text": "the blog",
+    "source": "702ee881"
+  },
+  "word/der Kommentar/exampleTranslation": {
+    "text": "There are lots of comments under the video.",
+    "source": "e3b603a7"
+  },
+  "word/der Kommentar/meaning": {
+    "text": "the comment",
+    "source": "ca5bc58d"
+  },
+  "word/der Podcast/exampleTranslation": {
+    "text": "I listen to a podcast while cooking.",
+    "source": "09c22d4c"
+  },
+  "word/der Podcast/meaning": {
+    "text": "the podcast",
+    "source": "54aab46f"
+  },
+  "word/die Falschmeldung/exampleTranslation": {
+    "text": "The fake story was shared a thousand times.",
+    "source": "57bebe07"
+  },
+  "word/die Falschmeldung/meaning": {
+    "text": "the fake news story",
+    "source": "ce4acb1d"
+  },
+  "word/die Mediathek/exampleTranslation": {
+    "text": "You can watch the programme in the online library.",
+    "source": "77b7ad98"
+  },
+  "word/die Mediathek/meaning": {
+    "text": "the online media library",
+    "source": "386db79a"
+  },
+  "word/die Quelle/exampleTranslation": {
+    "text": "What source did you get this information from?",
+    "source": "88572645"
+  },
+  "word/die Quelle/meaning": {
+    "text": "the source",
+    "source": "dffecc86"
+  },
+  "word/die Recherche/exampleTranslation": {
+    "text": "The research for the article took a week.",
+    "source": "cea930d5"
+  },
+  "word/die Recherche/meaning": {
+    "text": "the research (for information)",
+    "source": "7fe1de93"
+  },
+  "word/die Reichweite/exampleTranslation": {
+    "text": "Her channel has a wide reach.",
+    "source": "b7fe9a7c"
+  },
+  "word/die Reichweite/meaning": {
+    "text": "the reach (of content)",
+    "source": "e1069806"
+  },
+  "word/die Schlagzeile/exampleTranslation": {
+    "text": "The headline is right at the top of the front page.",
+    "source": "1a2d75fa"
+  },
+  "word/die Schlagzeile/meaning": {
+    "text": "the headline",
+    "source": "ab56b576"
+  },
+  "word/posten/exampleTranslation": {
+    "text": "She posts a photo every day.",
+    "source": "95d9ff90"
+  },
+  "word/posten/meaning": {
+    "text": "to post (online)",
+    "source": "a0f6eb99"
+  },
+  "word/recherchieren/exampleTranslation": {
+    "text": "I still have to do some research for the talk.",
+    "source": "c2574db2"
+  },
+  "word/recherchieren/meaning": {
+    "text": "to research",
+    "source": "95969da0"
+  },
+  "word/streamen/exampleTranslation": {
+    "text": "In the evening we often stream a series.",
+    "source": "acba6aa7"
+  },
+  "word/streamen/meaning": {
+    "text": "to stream",
+    "source": "41d21a7d"
+  },
+  "word/worüber/exampleTranslation": {
+    "text": "What are you laughing about so loudly?",
+    "source": "c44f3825"
+  },
+  "word/worüber/meaning": {
+    "text": "about what",
+    "source": "4952d75d"
   }
 }
