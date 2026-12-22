@@ -237,6 +237,7 @@ import 'lessons/b2_subjective_sollen_wollen.dart';
 import 'lessons/b2_temporal_clauses.dart';
 import 'lessons/b2_unreal_consequence.dart';
 import 'lessons/b2_verbs_prep_two.dart';
+import 'lessons/c1_apposition_complex.dart';
 import 'lessons/c1_functional_verb_advanced.dart';
 import 'lessons/c1_genitive_attribute_chains.dart';
 import 'lessons/c1_hedging.dart';
@@ -244,8 +245,12 @@ import 'lessons/c1_insofar_clauses.dart';
 import 'lessons/c1_konjunktiv_one_wish.dart';
 import 'lessons/c1_konjunktiv_two_polite.dart';
 import 'lessons/c1_let_alone.dart';
+import 'lessons/c1_multi_part_attributes.dart';
 import 'lessons/c1_nominal_style_complex.dart';
+import 'lessons/c1_participial_clauses.dart';
 import 'lessons/c1_rare_genitive_prepositions.dart';
+import 'lessons/c1_rare_relatives.dart';
+import 'lessons/c1_relative_continuing.dart';
 import 'lessons/c1_reported_speech_mixed.dart';
 import 'lessons/c1_restrictive_connectors.dart';
 import 'lessons/c1_subjective_modality_nuances.dart';
@@ -602,6 +607,11 @@ abstract final class Course {
         c1RareGenitivePrepositions,
         c1VerbOrNounBalance,
         c1FunctionalVerbAdvanced,
+        c1MultiPartAttributes,
+        c1RelativeContinuing,
+        c1RareRelatives,
+        c1ParticipialClauses,
+        c1AppositionComplex,
       ],
     ),
   ];
