@@ -171,6 +171,7 @@ import 'lessons/b1_unreal_conditions.dart';
 import 'lessons/b1_verbs_prep_acc.dart';
 import 'lessons/b1_verbs_prep_dat.dart';
 import 'lessons/b1_wishes.dart';
+import 'lessons/b2_adjective_suffixes_two.dart';
 import 'lessons/b2_adjectives_cases.dart';
 import 'lessons/b2_adversative_clauses.dart';
 import 'lessons/b2_after_field.dart';
@@ -184,11 +185,13 @@ import 'lessons/b2_concessive_connectors.dart';
 import 'lessons/b2_conditional_clauses.dart';
 import 'lessons/b2_extended_participle_one.dart';
 import 'lessons/b2_extended_participle_two.dart';
+import 'lessons/b2_foreign_suffixes.dart';
 import 'lessons/b2_functions_of_es.dart';
 import 'lessons/b2_future_two.dart';
 import 'lessons/b2_generalizing_relative.dart';
 import 'lessons/b2_genitive_prepositions_two.dart';
 import 'lessons/b2_haben_zu_brauchen.dart';
+import 'lessons/b2_idioms.dart';
 import 'lessons/b2_impersonal_passive.dart';
 import 'lessons/b2_infinitive_perfect_passive.dart';
 import 'lessons/b2_konjunktiv_one_past.dart';
@@ -202,6 +205,7 @@ import 'lessons/b2_nominal_causal.dart';
 import 'lessons/b2_nominal_conditional.dart';
 import 'lessons/b2_nominal_temporal.dart';
 import 'lessons/b2_noun_verb_two.dart';
+import 'lessons/b2_nouns_from_adjectives.dart';
 import 'lessons/b2_passive_all_tenses.dart';
 import 'lessons/b2_prefixes_be_ent_er.dart';
 import 'lessons/b2_prefixes_variable.dart';
@@ -211,6 +215,7 @@ import 'lessons/b2_reflexive_dative.dart';
 import 'lessons/b2_reported_questions.dart';
 import 'lessons/b2_reported_substitutes.dart';
 import 'lessons/b2_sein_zu.dart';
+import 'lessons/b2_shortening_compounds.dart';
 import 'lessons/b2_subjective_past.dart';
 import 'lessons/b2_subjective_sollen_wollen.dart';
 import 'lessons/b2_temporal_clauses.dart';
@@ -520,6 +525,11 @@ abstract final class Course {
         b2Comparisons,
         b2ConcessiveConditional,
         b2ModalClauses,
+        b2NounsFromAdjectives,
+        b2ForeignSuffixes,
+        b2AdjectiveSuffixesTwo,
+        b2ShorteningCompounds,
+        b2Idioms,
       ],
     ),
     LevelDefinition(

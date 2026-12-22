@@ -1,0 +1,127 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 49 من B2: أوروبا والمؤسّسات.
+const b2ShorteningCompoundsWords = <Word>[
+  Word.noun(
+    _die,
+    'Europäische Union',
+    null,
+    'الاتّحاد الأوروبي',
+    'Die Europäische Union hat ein eigenes Parlament.',
+    'للاتّحاد الأوروبي برلمان خاصّ به.',
+  ),
+  Word.noun(
+    _der,
+    'Mitgliedsstaat',
+    'Mitgliedsstaaten',
+    'دولة عضو',
+    'Jeder Mitgliedsstaat hat eine Stimme.',
+    'لكل دولة عضو صوت واحد.',
+  ),
+  Word.noun(
+    _die,
+    'Währung',
+    'Währungen',
+    'عملة (بلد)',
+    'Der Euro ist die Währung vieler Länder.',
+    'اليورو عملة بلدان كثيرة.',
+  ),
+  Word.noun(
+    _der,
+    'Binnenmarkt',
+    'Binnenmärkte',
+    'سوق داخلية',
+    'Im Binnenmarkt gibt es keine Zölle.',
+    'لا توجد رسوم جمركية في السوق الداخلية.',
+  ),
+  Word.noun(
+    _das,
+    'Abkommen',
+    'Abkommen',
+    'اتّفاقية (دولية)',
+    'Die Länder unterschrieben ein neues Abkommen.',
+    'وقّعت البلدان اتّفاقية جديدة.',
+  ),
+  Word.noun(
+    _das,
+    'Bündnis',
+    'Bündnisse',
+    'تحالف',
+    'Drei Parteien bildeten ein Bündnis.',
+    'شكّلت ثلاثة أحزاب تحالفاً.',
+  ),
+  Word.noun(
+    _die,
+    'Grenzkontrolle',
+    'Grenzkontrollen',
+    'تفتيش على الحدود',
+    'An der Grenzkontrolle warteten viele Autos.',
+    'انتظرت سيارات كثيرة عند التفتيش على الحدود.',
+  ),
+  Word.noun(
+    _der,
+    'Grenzübergang',
+    'Grenzübergänge',
+    'معبر حدودي',
+    'Der Grenzübergang ist nachts geschlossen.',
+    'المعبر الحدودي مغلق ليلاً.',
+  ),
+  Word.noun(
+    _die,
+    'Freizügigkeit',
+    null,
+    'حرّية التنقّل والإقامة',
+    'Dank der Freizügigkeit kann sie in Spanien arbeiten.',
+    'بفضل حرّية التنقّل تستطيع العمل في إسبانيا.',
+  ),
+  Word.noun(
+    _die,
+    'Außenpolitik',
+    null,
+    'السياسة الخارجية',
+    'Die Außenpolitik des Landes hat sich verändert.',
+    'تغيّرت السياسة الخارجية للبلد.',
+  ),
+  Word.noun(
+    _der,
+    'Botschafter',
+    'Botschafter',
+    'سفير',
+    'Der Botschafter reiste gestern ab.',
+    'رحل السفير أمس.',
+  ),
+  Word.noun(
+    _die,
+    'Botschafterin',
+    'Botschafterinnen',
+    'سفيرة',
+    'Die Botschafterin sprach mit der Presse.',
+    'تحدّثت السفيرة إلى الصحافة.',
+  ),
+  Word.noun(
+    _die,
+    'Verfassung',
+    'Verfassungen',
+    'دستور',
+    'Die Verfassung schützt die Rechte aller Bürger.',
+    'يحمي الدستور حقوق كل المواطنين.',
+  ),
+  Word.noun(
+    _die,
+    'Vereinigung',
+    'Vereinigungen',
+    'توحيد (أو اتّحاد)',
+    'Die Vereinigung der beiden Städte war 1920.',
+    'كان توحيد المدينتين سنة 1920.',
+  ),
+  Word(
+    'beitreten',
+    'ينضمّ إلى',
+    'Das Land möchte der Union beitreten.',
+    'يريد البلد الانضمام إلى الاتّحاد.',
+  ),
+];
