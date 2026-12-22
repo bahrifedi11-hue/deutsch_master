@@ -172,10 +172,12 @@ import 'lessons/b1_verbs_prep_acc.dart';
 import 'lessons/b1_verbs_prep_dat.dart';
 import 'lessons/b1_wishes.dart';
 import 'lessons/b2_adversative_clauses.dart';
+import 'lessons/b2_as_if.dart';
 import 'lessons/b2_causal_clauses.dart';
 import 'lessons/b2_citing_sources.dart';
 import 'lessons/b2_concessive_connectors.dart';
 import 'lessons/b2_conditional_clauses.dart';
+import 'lessons/b2_future_two.dart';
 import 'lessons/b2_impersonal_passive.dart';
 import 'lessons/b2_konjunktiv_one_past.dart';
 import 'lessons/b2_konjunktiv_one_present.dart';
@@ -185,7 +187,10 @@ import 'lessons/b2_receive_passive.dart';
 import 'lessons/b2_reported_questions.dart';
 import 'lessons/b2_reported_substitutes.dart';
 import 'lessons/b2_sein_zu.dart';
+import 'lessons/b2_subjective_past.dart';
+import 'lessons/b2_subjective_sollen_wollen.dart';
 import 'lessons/b2_temporal_clauses.dart';
+import 'lessons/b2_unreal_consequence.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -460,6 +465,11 @@ abstract final class Course {
         b2ReportedQuestions,
         b2ReportedSubstitutes,
         b2CitingSources,
+        b2SubjectiveSollenWollen,
+        b2SubjectivePast,
+        b2FutureTwo,
+        b2AsIf,
+        b2UnrealConsequence,
       ],
     ),
     LevelDefinition(
