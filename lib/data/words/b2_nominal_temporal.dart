@@ -1,0 +1,122 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+
+/// كلمات الدرس 22 من B2: السيرة المهنية والدولة.
+const b2NominalTemporalWords = <Word>[
+  Word.noun(
+    _die,
+    'Gründung',
+    'Gründungen',
+    'تأسيس',
+    'Die Gründung des Vereins war 1985.',
+    'كان تأسيس النادي سنة 1985.',
+  ),
+  Word.noun(
+    _der,
+    'Gründer',
+    'Gründer',
+    'مؤسّس',
+    'Der Gründer der Firma ist schon 90 Jahre alt.',
+    'عمر مؤسّس الشركة 90 سنة.',
+  ),
+  Word.noun(
+    _die,
+    'Gründerin',
+    'Gründerinnen',
+    'مؤسّسة (امرأة)',
+    'Die Gründerin leitet das Unternehmen noch selbst.',
+    'ما زالت المؤسّسة تدير الشركة بنفسها.',
+  ),
+  Word.noun(
+    _die,
+    'Übernahme',
+    'Übernahmen',
+    'استحواذ (على شركة)',
+    'Nach der Übernahme bekam die Firma einen neuen Namen.',
+    'بعد الاستحواذ حصلت الشركة على اسم جديد.',
+  ),
+  Word(
+    'übernehmen',
+    'يتولّى (مهمّة)',
+    'Wer übernimmt morgen die Leitung?',
+    'من يتولّى الإدارة غداً؟',
+  ),
+  Word.noun(
+    _der,
+    'Amtsantritt',
+    'Amtsantritte',
+    'تولّي المنصب',
+    'Bei seinem Amtsantritt war er erst 35.',
+    'كان عمره 35 سنة فقط عند تولّيه المنصب.',
+  ),
+  Word.noun(
+    _die,
+    'Amtszeit',
+    'Amtszeiten',
+    'فترة الولاية',
+    'Ihre Amtszeit endet nächstes Jahr.',
+    'تنتهي فترة ولايتها السنة القادمة.',
+  ),
+  Word.noun(
+    _die,
+    'Ernennung',
+    'Ernennungen',
+    'تعيين (في منصب)',
+    'Die Ernennung der neuen Ministerin kam überraschend.',
+    'كان تعيين الوزيرة الجديدة مفاجئاً.',
+  ),
+  Word(
+    'ernennen',
+    'يعيّن (في منصب)',
+    'Man ernannte sie zur Direktorin.',
+    'عُيّنت مديرة.',
+  ),
+  Word.noun(
+    _der,
+    'Rücktritt',
+    'Rücktritte',
+    'استقالة (من منصب)',
+    'Viele forderten den Rücktritt des Ministers.',
+    'طالب كثيرون باستقالة الوزير.',
+  ),
+  Word.noun(
+    _die,
+    'Beförderung',
+    'Beförderungen',
+    'ترقية',
+    'Er feierte seine Beförderung mit den Kollegen.',
+    'احتفل بترقيته مع زملائه.',
+  ),
+  Word(
+    'befördern',
+    'يرقّي',
+    'Letzten Monat wurde sie befördert.',
+    'رُقّيت الشهر الماضي.',
+  ),
+  Word.noun(
+    _die,
+    'Laufbahn',
+    'Laufbahnen',
+    'مسيرة مهنية',
+    'Seine Laufbahn begann in einem kleinen Büro.',
+    'بدأت مسيرته المهنية في مكتب صغير.',
+  ),
+  Word.noun(
+    _der,
+    'Nachfolger',
+    'Nachfolger',
+    'خلَف (في منصب)',
+    'Der Nachfolger des Chefs kommt aus Bremen.',
+    'خلَف المدير قادم من بريمن.',
+  ),
+  Word.noun(
+    _der,
+    'Vorgänger',
+    'Vorgänger',
+    'سلَف (في منصب)',
+    'Mein Vorgänger hat mir alles erklärt.',
+    'شرح لي سلفي كل شيء.',
+  ),
+];

@@ -178,10 +178,15 @@ import 'lessons/b2_citing_sources.dart';
 import 'lessons/b2_concessive_connectors.dart';
 import 'lessons/b2_conditional_clauses.dart';
 import 'lessons/b2_future_two.dart';
+import 'lessons/b2_genitive_prepositions_two.dart';
 import 'lessons/b2_impersonal_passive.dart';
 import 'lessons/b2_konjunktiv_one_past.dart';
 import 'lessons/b2_konjunktiv_one_present.dart';
 import 'lessons/b2_lassen_sich.dart';
+import 'lessons/b2_nominal_causal.dart';
+import 'lessons/b2_nominal_conditional.dart';
+import 'lessons/b2_nominal_temporal.dart';
+import 'lessons/b2_noun_verb_two.dart';
 import 'lessons/b2_passive_all_tenses.dart';
 import 'lessons/b2_receive_passive.dart';
 import 'lessons/b2_reported_questions.dart';
@@ -470,6 +475,11 @@ abstract final class Course {
         b2FutureTwo,
         b2AsIf,
         b2UnrealConsequence,
+        b2NominalCausal,
+        b2NominalTemporal,
+        b2NominalConditional,
+        b2GenitivePrepositionsTwo,
+        b2NounVerbTwo,
       ],
     ),
     LevelDefinition(

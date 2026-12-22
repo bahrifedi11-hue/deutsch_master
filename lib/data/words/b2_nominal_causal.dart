@@ -1,0 +1,120 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+
+/// كلمات الدرس 21 من B2: الاقتصاد والأسعار.
+const b2NominalCausalWords = <Word>[
+  Word(
+    'infolge',
+    'نتيجةً لـ',
+    'Infolge des Sturms fielen viele Züge aus.',
+    'أُلغيت قطارات كثيرة نتيجة العاصفة.',
+  ),
+  Word.noun(
+    _der,
+    'Anstieg',
+    'Anstiege',
+    'ارتفاع (زيادة)',
+    'Der Anstieg der Mieten macht vielen Sorgen.',
+    'ارتفاع الإيجارات يقلق كثيرين.',
+  ),
+  Word(
+    'ansteigen',
+    'يرتفع (يزداد)',
+    'Die Temperaturen steigen nächste Woche an.',
+    'ترتفع درجات الحرارة الأسبوع القادم.',
+  ),
+  Word.noun(
+    _der,
+    'Rückgang',
+    'Rückgänge',
+    'تراجع',
+    'Der Rückgang der Geburten ist deutlich.',
+    'تراجع الولادات واضح.',
+  ),
+  Word.noun(
+    _die,
+    'Inflation',
+    null,
+    'التضخّم',
+    'Durch die Inflation wird alles teurer.',
+    'يصير كل شيء أغلى بسبب التضخّم.',
+  ),
+  Word.noun(
+    _die,
+    'Wirtschaft',
+    null,
+    'الاقتصاد',
+    'Die Wirtschaft wächst wieder.',
+    'الاقتصاد ينمو من جديد.',
+  ),
+  Word(
+    'wirtschaftlich',
+    'اقتصادي',
+    'Das Land hat große wirtschaftliche Probleme.',
+    'عند البلد مشاكل اقتصادية كبيرة.',
+  ),
+  Word.noun(
+    _der,
+    'Wohlstand',
+    null,
+    'رخاء (مستوى معيشة عالٍ)',
+    'Nicht alle profitieren vom Wohlstand.',
+    'لا يستفيد الجميع من الرخاء.',
+  ),
+  Word.noun(
+    _die,
+    'Nachfrage',
+    'Nachfragen',
+    'الطلب (على سلعة)',
+    'Die Nachfrage nach Fahrrädern ist groß.',
+    'الطلب على الدراجات كبير.',
+  ),
+  Word.noun(
+    _der,
+    'Umsatz',
+    'Umsätze',
+    'حجم المبيعات',
+    'Der Umsatz stieg um zehn Prozent.',
+    'ارتفع حجم المبيعات بعشرة في المئة.',
+  ),
+  Word.noun(
+    _der,
+    'Gewinn',
+    'Gewinne',
+    'ربح',
+    'Die Firma machte letztes Jahr keinen Gewinn.',
+    'لم تحقّق الشركة ربحاً في السنة الماضية.',
+  ),
+  Word.noun(
+    _der,
+    'Verlust',
+    'Verluste',
+    'خسارة',
+    'Der Verlust war größer als erwartet.',
+    'كانت الخسارة أكبر من المتوقّع.',
+  ),
+  Word.noun(
+    _die,
+    'Kaufkraft',
+    null,
+    'القدرة الشرائية',
+    'Die Kaufkraft der Familien sinkt.',
+    'تنخفض القدرة الشرائية للعائلات.',
+  ),
+  Word.noun(
+    _die,
+    'Konkurrenz',
+    null,
+    'منافسة (في السوق)',
+    'Die Konkurrenz aus dem Ausland ist stark.',
+    'المنافسة من الخارج قويّة.',
+  ),
+  Word(
+    'konkurrenzfähig',
+    'قادر على المنافسة',
+    'Kleine Betriebe bleiben nur schwer konkurrenzfähig.',
+    'يصعب على الشركات الصغيرة أن تبقى قادرة على المنافسة.',
+  ),
+];
