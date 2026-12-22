@@ -178,6 +178,8 @@ import 'lessons/b2_apposition.dart';
 import 'lessons/b2_as_if.dart';
 import 'lessons/b2_causal_clauses.dart';
 import 'lessons/b2_citing_sources.dart';
+import 'lessons/b2_comparisons.dart';
+import 'lessons/b2_concessive_conditional.dart';
 import 'lessons/b2_concessive_connectors.dart';
 import 'lessons/b2_conditional_clauses.dart';
 import 'lessons/b2_extended_participle_one.dart';
@@ -186,11 +188,14 @@ import 'lessons/b2_functions_of_es.dart';
 import 'lessons/b2_future_two.dart';
 import 'lessons/b2_generalizing_relative.dart';
 import 'lessons/b2_genitive_prepositions_two.dart';
+import 'lessons/b2_haben_zu_brauchen.dart';
 import 'lessons/b2_impersonal_passive.dart';
+import 'lessons/b2_infinitive_perfect_passive.dart';
 import 'lessons/b2_konjunktiv_one_past.dart';
 import 'lessons/b2_konjunktiv_one_present.dart';
 import 'lessons/b2_lassen_sich.dart';
 import 'lessons/b2_middle_field.dart';
+import 'lessons/b2_modal_clauses.dart';
 import 'lessons/b2_modal_particles.dart';
 import 'lessons/b2_negation.dart';
 import 'lessons/b2_nominal_causal.dart';
@@ -510,6 +515,11 @@ abstract final class Course {
         b2AfterField,
         b2Negation,
         b2ModalParticles,
+        b2InfinitivePerfectPassive,
+        b2HabenZuBrauchen,
+        b2Comparisons,
+        b2ConcessiveConditional,
+        b2ModalClauses,
       ],
     ),
     LevelDefinition(

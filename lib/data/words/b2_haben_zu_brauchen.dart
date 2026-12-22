@@ -1,0 +1,123 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+
+/// كلمات الدرس 42 من B2: الجيش والخدمة المدنية والواجبات.
+const b2HabenZuBrauchenWords = <Word>[
+  Word(
+    'verpflichten',
+    'يُلزم',
+    'Der Vertrag verpflichtet beide Seiten.',
+    'يُلزم العقد الطرفين.',
+  ),
+  Word.noun(
+    _der,
+    'Zivildienst',
+    null,
+    'خدمة مدنية (بدل العسكرية)',
+    'Er leistete seinen Zivildienst in einem Altenheim.',
+    'أدّى خدمته المدنية في دار للمسنّين.',
+  ),
+  Word.noun(
+    _der,
+    'Freiwilligendienst',
+    'Freiwilligendienste',
+    'خدمة تطوّعية',
+    'Nach der Schule machte sie einen Freiwilligendienst in Peru.',
+    'بعد المدرسة قامت بخدمة تطوّعية في بيرو.',
+  ),
+  Word.noun(
+    _der,
+    'Freiwillige',
+    'Freiwilligen',
+    'متطوّع',
+    'Ein Freiwilliger verteilt heute das Essen.',
+    'يوزّع متطوّع الطعام اليوم.',
+    feminineToo: true,
+  ),
+  Word.noun(
+    _die,
+    'Bundeswehr',
+    null,
+    'الجيش الألماني',
+    'Mein Cousin arbeitet bei der Bundeswehr.',
+    'يعمل ابن عمّي في الجيش الألماني.',
+  ),
+  Word.noun(
+    _die,
+    'Wehrpflicht',
+    null,
+    'الخدمة العسكرية الإلزامية',
+    'In manchen Ländern gibt es eine Wehrpflicht.',
+    'في بعض البلدان خدمة عسكرية إلزامية.',
+  ),
+  Word.noun(
+    _der,
+    'Einsatz',
+    'Einsätze',
+    'مهمّة (تدخّل ميداني)',
+    'Der Einsatz der Feuerwehr dauerte drei Stunden.',
+    'استغرق تدخّل رجال الإطفاء ثلاث ساعات.',
+  ),
+  Word.noun(
+    _der,
+    'Katastrophenschutz',
+    null,
+    'الحماية من الكوارث',
+    'Der Katastrophenschutz verteilt Decken und Wasser.',
+    'توزّع فرق الحماية من الكوارث بطّانيات وماء.',
+  ),
+  Word.noun(
+    _der,
+    'Rettungsdienst',
+    'Rettungsdienste',
+    'خدمة الإسعاف',
+    'Der Rettungsdienst war nach fünf Minuten da.',
+    'وصلت خدمة الإسعاف بعد خمس دقائق.',
+  ),
+  Word.noun(
+    _der,
+    'Sanitäter',
+    'Sanitäter',
+    'مسعف',
+    'Ein Sanitäter half dem verletzten Mann.',
+    'ساعد مسعف الرجل الجريح.',
+  ),
+  Word.noun(
+    _die,
+    'Sanitäterin',
+    'Sanitäterinnen',
+    'مسعفة',
+    'Die Sanitäterin bleibt immer ruhig.',
+    'تبقى المسعفة هادئة دائماً.',
+  ),
+  Word.noun(
+    _die,
+    'Einsatzkraft',
+    'Einsatzkräfte',
+    'فرد من فريق التدخّل',
+    'Über hundert Einsatzkräfte suchten nach dem Kind.',
+    'بحث أكثر من مئة فرد من فرق التدخّل عن الطفل.',
+  ),
+  Word(
+    'sich melden',
+    'يبلّغ عن حضوره (أو يتّصل)',
+    'Melden Sie sich bitte an der Rezeption!',
+    'توجّهوا إلى الاستقبال من فضلكم!',
+  ),
+  Word.noun(
+    _die,
+    'Bereitschaft',
+    null,
+    'استعداد',
+    'Danke für Ihre Bereitschaft zu helfen!',
+    'شكراً على استعدادكم للمساعدة!',
+  ),
+  Word(
+    'evakuieren',
+    'يُخلي (من السكّان)',
+    'Wegen des Feuers evakuierte man das Hotel.',
+    'أُخلي الفندق بسبب الحريق.',
+  ),
+];
