@@ -237,6 +237,11 @@ import 'lessons/b2_subjective_sollen_wollen.dart';
 import 'lessons/b2_temporal_clauses.dart';
 import 'lessons/b2_unreal_consequence.dart';
 import 'lessons/b2_verbs_prep_two.dart';
+import 'lessons/c1_insofar_clauses.dart';
+import 'lessons/c1_let_alone.dart';
+import 'lessons/c1_restrictive_connectors.dart';
+import 'lessons/c1_text_connectors.dart';
+import 'lessons/c1_zero_conditional_inversion.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -571,6 +576,13 @@ abstract final class Course {
       title: 'متقدّم',
       description: 'لغة دقيقة وطليقة في كل المواقف',
       targetWeeks: 16,
+      lessons: [
+        c1InsofarClauses,
+        c1LetAlone,
+        c1RestrictiveConnectors,
+        c1ZeroConditionalInversion,
+        c1TextConnectors,
+      ],
     ),
   ];
 }

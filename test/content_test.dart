@@ -2,6 +2,7 @@ import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/a2_lesson_ids.dart';
 import 'package:deutsch_master/data/exams/b1_lesson_ids.dart';
 import 'package:deutsch_master/data/exams/b2_lesson_ids.dart';
+import 'package:deutsch_master/data/exams/c1_lesson_ids.dart';
 import 'package:deutsch_master/data/lesson_exercises.dart';
 import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
 import 'package:deutsch_master/data/lessons/a0_pronouns.dart';
@@ -102,12 +103,12 @@ void main() {
           }
         });
 
-        test('كلمات الدرس (A0: 30، A1 وA2: 23، B1: 18، B2: 15)، بأداتها، والمعاني ما '
+        test('كلمات الدرس (A0: 30، A1 وA2: 23، B1: 18، B2 وC1: 15)، بأداتها، والمعاني ما '
             'تتكرّرش', () {
           final count = switch (lesson.levelCode) {
             'A0' => 30,
             'B1' => 18,
-            'B2' => 15,
+            'B2' || 'C1' => 15,
             _ => 23,
           };
           expect(lesson.words, hasLength(count));
@@ -137,7 +138,7 @@ void main() {
       }
     });
 
-    for (final code in ['A1', 'A2', 'B1', 'B2']) {
+    for (final code in ['A1', 'A2', 'B1', 'B2', 'C1']) {
       test('معرّفات دروس $code حسب البرنامج', () {
         final lessons = Course.levels.firstWhere((l) => l.code == code).lessons;
         final prefix = code.toLowerCase();
@@ -168,6 +169,13 @@ void main() {
       expect(b2, isNotEmpty);
       expect(B2Lesson.all.take(b2.length), b2);
       expect(B2Lesson.all, hasLength(55));
+    });
+
+    test('دروس C1 بنفس معرّفات C1Lesson وبالترتيب', () {
+      final c1 = Course.levels[5].lessons.map((l) => l.id).toList();
+      expect(c1, isNotEmpty);
+      expect(C1Lesson.all.take(c1.length), c1);
+      expect(C1Lesson.all, hasLength(55));
     });
 
     test('A0 فيه 300 كلمة، والمستويات الأخرى هدفها 800', () {

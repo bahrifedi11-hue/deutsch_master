@@ -416,7 +416,7 @@ const a2Readings = <ReadingPassage>[
     text:
         'Jeden Freitag gibt es im Fernsehen ein Quiz über die Welt. Heute '
         'spielen zwei Personen: Nora aus Hamburg und Ahmed aus München. Wer '
-        'weiß am meisten? Der Moderator stellt die Fragen.\n\n'
+        'weiß am meisten? Der Lehrer stellt die Fragen.\n\n'
         'Erste Frage: „Wie viele Kontinente gibt es auf der Erde?“ Nora weiß '
         'es: „Sieben: Afrika, Asien, Europa, Nordamerika, Südamerika, '
         'Australien und die Antarktis.“ Richtig! Zweite Frage: „Welcher Ozean '
@@ -427,7 +427,7 @@ const a2Readings = <ReadingPassage>[
         'sagt Nora. „Sie liegt im Norden von Afrika. Ihre Fläche ist sehr '
         'groß, über neun Millionen Quadratkilometer.“ Vierte Frage: „Wo ist '
         'der höchste Berg der Welt?“ Ahmed sagt: „Im Gebirge Himalaya, in '
-        'Asien. Der Gipfel liegt fast 9.000 Meter hoch.“ Der Moderator nickt.\n\n'
+        'Asien. Der Gipfel liegt fast 9.000 Meter hoch.“ Der Lehrer nickt.\n\n'
         'Fünfte Frage: „Welches Land hat die größte Bevölkerung?“ Beide sind '
         'nicht sicher. Ahmed sagt: „Indien.“ Das ist richtig! Sechste Frage: '
         '„Wie lang ist die Küste von Tunesien? Ungefähr 1.150 Kilometer oder '
@@ -435,7 +435,7 @@ const a2Readings = <ReadingPassage>[
         'Osten und im Norden.“ Richtig! Im Süden von Tunesien liegt ein Teil '
         'der Sahara, und im Westen ist Algerien.\n\n'
         'Letzte Frage: „Was ist der Rekord für das tiefste Tal in Europa?“ '
-        'Niemand weiß es. Der Moderator lacht: „Das ist auch die schwerste '
+        'Niemand weiß es. Der Lehrer lacht: „Das ist auch die schwerste '
         'Frage heute.“ Am Ende hat Ahmed die meisten Punkte. Er ist jetzt '
         'berühmt, denn viele Menschen haben ihn im Fernsehen gesehen. Er '
         'gewinnt eine Reise. Er sagt: „Ich will die schönsten Orte der Welt '
@@ -453,7 +453,7 @@ const a2Readings = <ReadingPassage>[
       ),
       ReadingChoice(
         question: 'Wer hat am Ende die meisten Punkte?',
-        options: ['Nora', 'der Moderator', 'Ahmed'],
+        options: ['Nora', 'der Lehrer', 'Ahmed'],
         answer: 2,
       ),
       ReadingTrueFalse(statement: 'Ahmed gewinnt eine Reise.', answer: true),
