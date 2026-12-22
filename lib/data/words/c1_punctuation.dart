@@ -1,0 +1,125 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 30 من C1: النشر والتحرير.
+const c1PunctuationWords = <Word>[
+  Word.noun(
+    _die,
+    'Rechtschreibung',
+    null,
+    'الإملاء',
+    'Die Rechtschreibung ist hier wichtig.',
+    'الإملاء مهمّ هنا.',
+  ),
+  Word.noun(
+    _die,
+    'Zeichensetzung',
+    null,
+    'الترقيم',
+    'Bei der Zeichensetzung mache ich oft Fehler.',
+    'كثيراً ما أخطئ في الترقيم.',
+  ),
+  Word.noun(
+    _das,
+    'Komma',
+    'Kommas',
+    'فاصلة',
+    'Vor „dass“ steht ein Komma.',
+    'قبل «dass» توجد فاصلة.',
+  ),
+  Word.noun(
+    _das,
+    'Semikolon',
+    'Semikolons',
+    'فاصلة منقوطة',
+    'Das Semikolon wird selten benutzt.',
+    'نادراً ما تُستعمل الفاصلة المنقوطة.',
+  ),
+  Word.noun(
+    _der,
+    'Doppelpunkt',
+    'Doppelpunkte',
+    'نقطتان',
+    'Nach dem Doppelpunkt folgt die Liste.',
+    'بعد النقطتين تأتي القائمة.',
+  ),
+  Word.noun(
+    _der,
+    'Gedankenstrich',
+    'Gedankenstriche',
+    'شرطة طويلة (للاعتراض)',
+    'Ein Gedankenstrich macht eine Pause.',
+    'الشرطة الطويلة تصنع وقفة.',
+  ),
+  Word.noun(
+    _der,
+    'Bindestrich',
+    'Bindestriche',
+    'شرطة قصيرة (بين كلمتين)',
+    '„E-Mail“ schreibt man mit Bindestrich.',
+    'تُكتب «E-Mail» بشرطة قصيرة.',
+  ),
+  Word.noun(
+    _das,
+    'Anführungszeichen',
+    'Anführungszeichen',
+    'علامة اقتباس',
+    'Hier fehlt ein Anführungszeichen.',
+    'هنا تنقص علامة اقتباس.',
+  ),
+  Word.noun(
+    _die,
+    'Klammer',
+    'Klammern',
+    'قوس',
+    'Am Ende des Satzes fehlt eine Klammer.',
+    'في آخر الجملة ينقص قوس.',
+  ),
+  Word.noun(
+    _das,
+    'Lektorat',
+    'Lektorate',
+    'تدقيق المخطوطات (في دار النشر)',
+    'Das Lektorat dauert noch zwei Wochen.',
+    'يستغرق تدقيق المخطوط أسبوعين آخرين.',
+  ),
+  Word(
+    'lektorieren',
+    'يدقّق مخطوطاً',
+    'Bis Freitag muss sie drei Kapitel lektorieren.',
+    'عليها أن تدقّق ثلاثة فصول حتى الجمعة.',
+  ),
+  Word.noun(
+    _das,
+    'Manuskript',
+    'Manuskripte',
+    'مخطوط (نصّ قبل النشر)',
+    'Er schickte sein Manuskript an fünf Verlage.',
+    'أرسل مخطوطه إلى خمس دور نشر.',
+  ),
+  Word.noun(
+    _der,
+    'Tippfehler',
+    'Tippfehler',
+    'خطأ مطبعي',
+    'Auf Seite eins ist ein Tippfehler.',
+    'في الصفحة الأولى خطأ مطبعي.',
+  ),
+  Word(
+    'Korrektur lesen',
+    'يصحّح نصّاً (يراجعه)',
+    'Kannst du meine Arbeit Korrektur lesen?',
+    'هل يمكنك أن تراجع بحثي وتصحّحه؟',
+  ),
+  Word.noun(
+    _der,
+    'Absatz',
+    'Absätze',
+    'فقرة',
+    'Der zweite Absatz ist zu lang.',
+    'الفقرة الثانية أطول من اللازم.',
+  ),
+];
