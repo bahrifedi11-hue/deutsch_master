@@ -1,0 +1,125 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 12 من C1: الاقتصاد العالمي.
+const c1GenitiveAttributeChainsWords = <Word>[
+  Word.noun(
+    _die,
+    'Globalisierung',
+    null,
+    'العولمة',
+    'Die Globalisierung hat Gewinner und Verlierer.',
+    'للعولمة رابحون وخاسرون.',
+  ),
+  Word(
+    'globalisiert',
+    'معولم (مترابط عالمياً)',
+    'Der Markt für Kleidung ist längst globalisiert.',
+    'سوق الملابس معولمة منذ زمن طويل.',
+  ),
+  Word.noun(
+    _der,
+    'Welthandel',
+    null,
+    'التجارة العالمية',
+    'Der Welthandel wächst langsamer als früher.',
+    'تنمو التجارة العالمية أبطأ من قبل.',
+  ),
+  Word.noun(
+    _das,
+    'Schwellenland',
+    'Schwellenländer',
+    'بلد صاعد (اقتصادياً)',
+    'Brasilien gilt als Schwellenland.',
+    'تُعدّ البرازيل بلداً صاعداً.',
+  ),
+  Word.noun(
+    _die,
+    'Lieferkette',
+    'Lieferketten',
+    'سلسلة التوريد',
+    'Eine unterbrochene Lieferkette kostet Millionen.',
+    'سلسلة توريد مقطوعة تكلّف الملايين.',
+  ),
+  Word.noun(
+    _das,
+    'Freihandelsabkommen',
+    'Freihandelsabkommen',
+    'اتّفاقية تجارة حرّة',
+    'Beide Länder schlossen ein Freihandelsabkommen.',
+    'عقد البلدان اتّفاقية تجارة حرّة.',
+  ),
+  Word.noun(
+    _der,
+    'Absatzmarkt',
+    'Absatzmärkte',
+    'سوق تصريف',
+    'Europa ist ein wichtiger Absatzmarkt für die Firma.',
+    'أوروبا سوق تصريف مهمّة للشركة.',
+  ),
+  Word.noun(
+    _die,
+    'Rohstoffknappheit',
+    null,
+    'ندرة الموادّ الخام',
+    'Die Rohstoffknappheit macht das Bauen teurer.',
+    'ندرة الموادّ الخام تجعل البناء أغلى.',
+  ),
+  Word.noun(
+    _die,
+    'Auslagerung',
+    'Auslagerungen',
+    'نقل الإنتاج إلى الخارج',
+    'Durch die Auslagerung gingen hier Stellen verloren.',
+    'ضاعت هنا وظائف بسبب نقل الإنتاج إلى الخارج.',
+  ),
+  Word(
+    'auslagern',
+    'ينقل (عملاً) إلى الخارج',
+    'Die Firma will ihre Produktion auslagern.',
+    'تريد الشركة نقل إنتاجها إلى الخارج.',
+  ),
+  Word.noun(
+    _der,
+    'Standortvorteil',
+    'Standortvorteile',
+    'ميزة الموقع',
+    'Der Hafen ist ein großer Standortvorteil.',
+    'الميناء ميزة كبيرة للموقع.',
+  ),
+  Word.noun(
+    _das,
+    'Bruttoinlandsprodukt',
+    'Bruttoinlandsprodukte',
+    'الناتج المحلّي الإجمالي',
+    'Das Bruttoinlandsprodukt stieg um ein Prozent.',
+    'ارتفع الناتج المحلّي الإجمالي بواحد في المئة.',
+  ),
+  Word.noun(
+    _die,
+    'Konjunktur',
+    'Konjunkturen',
+    'الدورة الاقتصادية',
+    'Die Konjunktur erholt sich langsam.',
+    'تتعافى الحركة الاقتصادية ببطء.',
+  ),
+  Word.noun(
+    _die,
+    'Rezession',
+    'Rezessionen',
+    'ركود اقتصادي',
+    'Das Land steckt in einer Rezession.',
+    'البلد في ركود اقتصادي.',
+  ),
+  Word.noun(
+    _die,
+    'Wettbewerbsfähigkeit',
+    null,
+    'القدرة التنافسية',
+    'Forschung stärkt die Wettbewerbsfähigkeit.',
+    'البحث العلمي يقوّي القدرة التنافسية.',
+  ),
+];
