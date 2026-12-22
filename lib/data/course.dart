@@ -240,12 +240,14 @@ import 'lessons/b2_verbs_prep_two.dart';
 import 'lessons/c1_apposition_complex.dart';
 import 'lessons/c1_collocations.dart';
 import 'lessons/c1_ellipsis.dart';
+import 'lessons/c1_euphemisms.dart';
 import 'lessons/c1_functional_verb_advanced.dart';
 import 'lessons/c1_genitive_attribute_chains.dart';
 import 'lessons/c1_hedging.dart';
 import 'lessons/c1_homonyms_false_friends.dart';
 import 'lessons/c1_idioms_advanced.dart';
 import 'lessons/c1_insofar_clauses.dart';
+import 'lessons/c1_irony.dart';
 import 'lessons/c1_konjunktiv_one_wish.dart';
 import 'lessons/c1_konjunktiv_two_polite.dart';
 import 'lessons/c1_let_alone.dart';
@@ -253,9 +255,12 @@ import 'lessons/c1_long_sentences.dart';
 import 'lessons/c1_multi_part_attributes.dart';
 import 'lessons/c1_nominal_style_complex.dart';
 import 'lessons/c1_participial_clauses.dart';
+import 'lessons/c1_particles_advanced.dart';
+import 'lessons/c1_politeness_conflict.dart';
 import 'lessons/c1_punctuation.dart';
 import 'lessons/c1_rare_genitive_prepositions.dart';
 import 'lessons/c1_rare_relatives.dart';
+import 'lessons/c1_register_youth_slang.dart';
 import 'lessons/c1_relative_continuing.dart';
 import 'lessons/c1_reported_speech_mixed.dart';
 import 'lessons/c1_restrictive_connectors.dart';
@@ -632,6 +637,11 @@ abstract final class Course {
         c1LongSentences,
         c1TextReference,
         c1Punctuation,
+        c1Irony,
+        c1Euphemisms,
+        c1RegisterYouthSlang,
+        c1ParticlesAdvanced,
+        c1PolitenessConflict,
       ],
     ),
   ];

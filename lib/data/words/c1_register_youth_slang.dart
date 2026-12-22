@@ -1,0 +1,125 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+const _das = Article.das;
+
+/// كلمات الدرس 33 من C1: تغيّر اللغة.
+const c1RegisterYouthSlangWords = <Word>[
+  Word.noun(
+    _der,
+    'Sprachwandel',
+    null,
+    'تغيّر اللغة',
+    'Sprachwandel gab es schon immer.',
+    'تغيّر اللغة موجود منذ الأزل.',
+  ),
+  Word.noun(
+    _die,
+    'Jugendsprache',
+    'Jugendsprachen',
+    'لغة الشباب',
+    'Die Jugendsprache ist oft witzig.',
+    'لغة الشباب طريفة في كثير من الأحيان.',
+  ),
+  Word.noun(
+    _die,
+    'Fachsprache',
+    'Fachsprachen',
+    'لغة الاختصاص',
+    'Die Fachsprache der Ärzte ist schwer.',
+    'لغة الأطبّاء صعبة.',
+  ),
+  Word.noun(
+    _der,
+    'Fachbegriff',
+    'Fachbegriffe',
+    'مصطلح (علمي أو مهني)',
+    'Diesen Fachbegriff kenne ich nicht.',
+    'لا أعرف هذا المصطلح.',
+  ),
+  Word.noun(
+    _der,
+    'Jargon',
+    'Jargons',
+    'لهجة مهنية (جماعة) خاصّة',
+    'Der Jargon der Börse ist mir fremd.',
+    'لغة البورصة الخاصّة غريبة عليّ.',
+  ),
+  Word.noun(
+    _der,
+    'Anglizismus',
+    'Anglizismen',
+    'كلمة إنجليزية في الألمانية',
+    '„Meeting“ ist ein Anglizismus.',
+    '«Meeting» كلمة إنجليزية في الألمانية.',
+  ),
+  Word.noun(
+    _das,
+    'Lehnwort',
+    'Lehnwörter',
+    'كلمة دخيلة (مقترضة)',
+    '„Kaffee“ ist ein Lehnwort aus dem Arabischen.',
+    '«Kaffee» كلمة مقترضة من العربية.',
+  ),
+  Word.noun(
+    _das,
+    'Modewort',
+    'Modewörter',
+    'كلمة على الموضة',
+    '„Nachhaltig“ ist ein Modewort geworden.',
+    'صارت «مستدام» كلمة على الموضة.',
+  ),
+  Word.noun(
+    _die,
+    'Abkürzung',
+    'Abkürzungen',
+    'اختصار',
+    'Was bedeutet die Abkürzung „usw.“?',
+    'ماذا يعني الاختصار «usw.»؟',
+  ),
+  Word(
+    'eindeutschen',
+    'يُضفي طابعاً ألمانياً على (كلمة)',
+    'Man wollte „E-Mail“ zu „E-Post“ eindeutschen.',
+    'أرادوا أن يجعلوا كلمة «E-Mail» ألمانية: «E-Post».',
+  ),
+  Word.noun(
+    _der,
+    'Sprachpurist',
+    'Sprachpuristen',
+    'متشدّد في نقاء اللغة',
+    'Der Sprachpurist hasst jedes englische Wort.',
+    'يكره المتشدّد كل كلمة إنجليزية.',
+  ),
+  Word.noun(
+    _die,
+    'Sprachpflege',
+    null,
+    'العناية باللغة',
+    'Der Verein kümmert sich um Sprachpflege.',
+    'تهتمّ الجمعية بالعناية باللغة.',
+  ),
+  Word.noun(
+    _der,
+    'Sprachgebrauch',
+    null,
+    'استعمال اللغة',
+    'Der Duden beschreibt den Sprachgebrauch.',
+    'يصف قاموس دودن استعمال اللغة.',
+  ),
+  Word(
+    'aussterben',
+    'ينقرض',
+    'Viele Sprachen werden bald aussterben.',
+    'ستنقرض لغات كثيرة قريباً.',
+  ),
+  Word.noun(
+    _die,
+    'Minderheitensprache',
+    'Minderheitensprachen',
+    'لغة أقلّية',
+    'Sorbisch ist eine Minderheitensprache in Deutschland.',
+    'الصوربية لغة أقلّية في ألمانيا.',
+  ),
+];
