@@ -95,7 +95,7 @@ const a2Readings = <ReadingPassage>[
         'Krüger sagt: „Hier gehört jeder dazu. Wir vertrauen uns.“ Karim muss '
         'ihr zustimmen. Nur eine Sache fehlt ihm: seine Familie in Tunesien. '
         'Aber er kann jetzt gut zuhören und seinen Nachbarn folgen. Sie sprechen schnell, aber er versteht fast alles, '
-        'auch im Dialekt. Er ist sehr stolz darauf.',
+        'auch am Telefon. Er ist sehr stolz darauf.',
     questions: [
       ReadingChoice(
         question: 'Wie fährt Karim oft zur Arbeit?',

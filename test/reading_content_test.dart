@@ -6,17 +6,25 @@ import 'package:flutter_test/flutter_test.dart';
 import 'support/exam_words.dart';
 
 /// عدد نصوص القراءة في كل مستوى.
-const readingsPerLevel = {'A0': 10, 'A1': 20, 'A2': 20, 'B1': 20};
+const readingsPerLevel = {'A0': 10, 'A1': 20, 'A2': 20, 'B1': 20, 'B2': 20};
 
 String _normalize(String s) =>
     ' ${s.toLowerCase().replaceAll(RegExp(r"[^a-zäöüß0-9']+"), ' ').trim()} ';
 
+/// كيف [_normalize]، أما الحروف الكبيرة تقعد: الاسم بالألماني ديما بحرف كبير.
+String _cased(String s) =>
+    ' ${s.replaceAll(RegExp(r"[^a-zA-ZäöüÄÖÜß0-9']+"), ' ').trim()} ';
+
 String _bare(String s) =>
     _normalize(s).trim().replaceFirst(RegExp('^(der|die|das) '), '');
+
+String _casedBare(String s) =>
+    _cased(s).trim().replaceFirst(RegExp('^(der|die|das) '), '');
 
 /// أسماء الدروس اللي ما تتفتحش قبل [passage] (بقية المستوى والمستويات اللي
 /// بعدو) والموجودة في النص. العبارات المسموحة (`Guten Tag!`) تتنحّى قبل،
 /// والاسم اللي يتكتب كيف كلمة مسموحة (`Bitte` / `bitte`) ما يتحسبش.
+/// وكذلك الفعل ولا الصفة بحرف صغير (`ruf mich an` موش `der Ruf`).
 List<String> laterNounsIn(ReadingPassage passage) {
   final levels = Course.levels;
   final li = levels.indexWhere((l) => l.code == passage.levelCode);
@@ -42,17 +50,16 @@ List<String> laterNounsIn(ReadingPassage passage) {
         for (final end in const ['e', 'st', 't', 'et'])
           '${_bare(w.german).substring(0, _bare(w.german).length - 2)}$end',
   };
-  var text = _normalize('${passage.title}\n${passage.text}');
+  var text = _cased('${passage.title}\n${passage.text}');
   for (final form in allowedForms.where((f) => f.contains(' '))) {
-    text = text.replaceAll(' $form ', ' ');
+    text = text.replaceAll(RegExp(' $form ', caseSensitive: false), ' ');
   }
   return [
     for (final w in later)
       if (w.isNoun &&
-          {
-            _bare(w.german),
-            if (w.plural != null) _bare(w.plural!),
-          }.difference(allowedForms).any((f) => text.contains(' $f ')))
+          [w.german, ?w.plural]
+              .where((f) => !allowedForms.contains(_bare(f)))
+              .any((f) => text.contains(' ${_casedBare(f)} ')))
         w.display,
   ];
 }
