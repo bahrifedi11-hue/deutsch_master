@@ -239,15 +239,18 @@ import 'lessons/b2_unreal_consequence.dart';
 import 'lessons/b2_verbs_prep_two.dart';
 import 'lessons/c1_academic_style.dart';
 import 'lessons/c1_apposition_complex.dart';
+import 'lessons/c1_argumentative_text.dart';
 import 'lessons/c1_austrian_swiss_german.dart';
 import 'lessons/c1_cause_effect_science.dart';
 import 'lessons/c1_collocations.dart';
+import 'lessons/c1_creative_writing.dart';
 import 'lessons/c1_culture_comparison.dart';
 import 'lessons/c1_defining_classifying.dart';
 import 'lessons/c1_education_science_system.dart';
 import 'lessons/c1_ellipsis.dart';
 import 'lessons/c1_euphemisms.dart';
 import 'lessons/c1_film_theatre_review.dart';
+import 'lessons/c1_free_speech_discussion.dart';
 import 'lessons/c1_functional_verb_advanced.dart';
 import 'lessons/c1_genitive_attribute_chains.dart';
 import 'lessons/c1_hedging.dart';
@@ -260,6 +263,7 @@ import 'lessons/c1_konjunktiv_two_polite.dart';
 import 'lessons/c1_let_alone.dart';
 import 'lessons/c1_literary_analysis.dart';
 import 'lessons/c1_long_sentences.dart';
+import 'lessons/c1_mediation_translation.dart';
 import 'lessons/c1_multi_part_attributes.dart';
 import 'lessons/c1_nominal_style_complex.dart';
 import 'lessons/c1_numbers_data_language.dart';
@@ -279,6 +283,7 @@ import 'lessons/c1_relative_continuing.dart';
 import 'lessons/c1_reported_speech_mixed.dart';
 import 'lessons/c1_restrictive_connectors.dart';
 import 'lessons/c1_subjective_modality_nuances.dart';
+import 'lessons/c1_summarizing_multiple_sources.dart';
 import 'lessons/c1_synonyms_nuance.dart';
 import 'lessons/c1_text_connectors.dart';
 import 'lessons/c1_text_reference.dart';
@@ -672,6 +677,11 @@ abstract final class Course {
         c1PoliticalSystem,
         c1EducationScienceSystem,
         c1WorkCulture,
+        c1ArgumentativeText,
+        c1SummarizingMultipleSources,
+        c1FreeSpeechDiscussion,
+        c1CreativeWriting,
+        c1MediationTranslation,
       ],
     ),
   ];
