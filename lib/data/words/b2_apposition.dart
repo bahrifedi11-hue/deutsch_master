@@ -1,0 +1,122 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+
+/// كلمات الدرس 29 من B2: الشخصيات والمؤسّسات.
+const b2AppositionWords = <Word>[
+  Word.noun(
+    _die,
+    'Leiterin',
+    'Leiterinnen',
+    'مديرة (قسم أو مؤسّسة)',
+    'Die Leiterin der Schule heißt Frau Kern.',
+    'اسم مديرة المدرسة السيّدة كيرن.',
+  ),
+  Word.noun(
+    _der,
+    'Geschäftsführer',
+    'Geschäftsführer',
+    'مدير عام (لشركة)',
+    'Der Geschäftsführer unterschreibt alle Verträge.',
+    'يوقّع المدير العام كل العقود.',
+  ),
+  Word.noun(
+    _die,
+    'Geschäftsführerin',
+    'Geschäftsführerinnen',
+    'مديرة عامّة (لشركة)',
+    'Die Geschäftsführerin sprach mit den Mitarbeitern.',
+    'تحدّثت المديرة العامّة مع الموظّفين.',
+  ),
+  Word.noun(
+    _der,
+    'Vorstand',
+    'Vorstände',
+    'مجلس الإدارة التنفيذي',
+    'Der Vorstand trifft sich jeden Dienstag.',
+    'يجتمع مجلس الإدارة التنفيذي كل ثلاثاء.',
+  ),
+  Word.noun(
+    _der,
+    'Aufsichtsrat',
+    'Aufsichtsräte',
+    'مجلس الرقابة (في شركة)',
+    'Der Aufsichtsrat kontrolliert die Arbeit des Vorstands.',
+    'يراقب مجلس الرقابة عمل مجلس الإدارة.',
+  ),
+  Word.noun(
+    _der,
+    'Gesellschafter',
+    'Gesellschafter',
+    'شريك (في شركة)',
+    'Die Firma hat drei Gesellschafter.',
+    'للشركة ثلاثة شركاء.',
+  ),
+  Word.noun(
+    _der,
+    'Schirmherr',
+    'Schirmherren',
+    'راعٍ فخري',
+    'Der Bürgermeister ist Schirmherr des Festes.',
+    'رئيس البلدية هو الراعي الفخري للحفل.',
+  ),
+  Word.noun(
+    _der,
+    'Preisträger',
+    'Preisträger',
+    'فائز بجائزة',
+    'Der Preisträger bedankte sich bei seiner Familie.',
+    'شكر الفائز بالجائزة عائلته.',
+  ),
+  Word.noun(
+    _der,
+    'Ehrengast',
+    'Ehrengäste',
+    'ضيف شرف',
+    'Der Ehrengast saß in der ersten Reihe.',
+    'جلس ضيف الشرف في الصفّ الأول.',
+  ),
+  Word.noun(
+    _die,
+    'Stiftung',
+    'Stiftungen',
+    'مؤسّسة خيرية',
+    'Die Stiftung hilft kranken Kindern.',
+    'تساعد المؤسّسة الخيرية الأطفال المرضى.',
+  ),
+  Word.noun(
+    _der,
+    'Förderer',
+    'Förderer',
+    'داعم (بالمال)',
+    'Ohne seine Förderer gäbe es das Theater nicht.',
+    'لولا داعموه لما وُجد المسرح.',
+  ),
+  Word(
+    'fördern',
+    'يدعم (ويشجّع)',
+    'Der Verein fördert junge Musiker.',
+    'يدعم النادي الموسيقيين الشباب.',
+  ),
+  Word.noun(
+    _die,
+    'Förderung',
+    'Förderungen',
+    'دعم (مالي أو تعليمي)',
+    'Für das Projekt gibt es eine staatliche Förderung.',
+    'يوجد دعم من الدولة للمشروع.',
+  ),
+  Word(
+    'angesehen',
+    'محترم (ذو مكانة)',
+    'Er war ein angesehener Richter.',
+    'كان قاضياً محترماً.',
+  ),
+  Word(
+    'namhaft',
+    'معروف (في مجاله)',
+    'Mehrere namhafte Forscher nahmen teil.',
+    'شارك عدّة باحثين معروفين.',
+  ),
+];

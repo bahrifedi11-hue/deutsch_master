@@ -171,13 +171,18 @@ import 'lessons/b1_unreal_conditions.dart';
 import 'lessons/b1_verbs_prep_acc.dart';
 import 'lessons/b1_verbs_prep_dat.dart';
 import 'lessons/b1_wishes.dart';
+import 'lessons/b2_adjectives_cases.dart';
 import 'lessons/b2_adversative_clauses.dart';
+import 'lessons/b2_apposition.dart';
 import 'lessons/b2_as_if.dart';
 import 'lessons/b2_causal_clauses.dart';
 import 'lessons/b2_citing_sources.dart';
 import 'lessons/b2_concessive_connectors.dart';
 import 'lessons/b2_conditional_clauses.dart';
+import 'lessons/b2_extended_participle_one.dart';
+import 'lessons/b2_extended_participle_two.dart';
 import 'lessons/b2_future_two.dart';
+import 'lessons/b2_generalizing_relative.dart';
 import 'lessons/b2_genitive_prepositions_two.dart';
 import 'lessons/b2_impersonal_passive.dart';
 import 'lessons/b2_konjunktiv_one_past.dart';
@@ -480,6 +485,11 @@ abstract final class Course {
         b2NominalConditional,
         b2GenitivePrepositionsTwo,
         b2NounVerbTwo,
+        b2ExtendedParticipleOne,
+        b2ExtendedParticipleTwo,
+        b2GeneralizingRelative,
+        b2Apposition,
+        b2AdjectivesCases,
       ],
     ),
     LevelDefinition(
