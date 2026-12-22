@@ -1,6 +1,386 @@
 {
+  "b2-02-causal-clauses/examples/0/translation": {
+    "text": "As there’s little work in the country, many young people move away.",
+    "source": "c5bb2088"
+  },
+  "b2-02-causal-clauses/examples/1/translation": {
+    "text": "I’ll take the flat, especially as it has a balcony.",
+    "source": "89572db6"
+  },
+  "b2-02-causal-clauses/examples/2/translation": {
+    "text": "He’s not coming today; he’s ill, you see.",
+    "source": "6ea91ba3"
+  },
+  "b2-02-causal-clauses/examples/3/translation": {
+    "text": "As the bus only runs twice a day, we need a car.",
+    "source": "a345fe85"
+  },
+  "b2-02-causal-clauses/examples/4/translation": {
+    "text": "We’re looking for something bigger. We’re having a baby, you see.",
+    "source": "c594c81f"
+  },
+  "b2-02-causal-clauses/exercises/0/explanation": {
+    "text": "A known reason at the start, with the verb [[hat]] at the end: [[da]].",
+    "source": "61d91e02"
+  },
+  "b2-02-causal-clauses/exercises/0/translation": {
+    "text": "As the village has no doctor, people have to travel a long way.",
+    "source": "ba3e656d"
+  },
+  "b2-02-causal-clauses/exercises/1/explanation": {
+    "text": "[[nämlich]] comes after the verb, never first in the sentence.",
+    "source": "8181ffe2"
+  },
+  "b2-02-causal-clauses/exercises/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-02-causal-clauses/exercises/2/explanation": {
+    "text": "[[zumal]] adds a strong reason, and the verb [[ist]] is at the end. After [[denn]] the verb is in second position.",
+    "source": "b56cbbf9"
+  },
+  "b2-02-causal-clauses/exercises/2/translation": {
+    "text": "We like the house, especially as it’s cheap too.",
+    "source": "de5c8b73"
+  },
+  "b2-02-causal-clauses/exercises/3/explanation": {
+    "text": "After the subordinate clause the verb [[fährt]] comes straight away.",
+    "source": "cf5aad7a"
+  },
+  "b2-02-causal-clauses/exercises/3/translation": {
+    "text": "As it’s snowing, no trains are running.",
+    "source": "da69fbcd"
+  },
+  "b2-02-causal-clauses/exercises/4/explanation": {
+    "text": "After the verb [[hat]] in a main clause: [[nämlich]].",
+    "source": "a704041e"
+  },
+  "b2-02-causal-clauses/exercises/4/prompt": {
+    "text": "Complete: [[Sie lernt viel, sie hat ___ bald eine Prüfung.]] (gives the reason)",
+    "source": "3a6ee621"
+  },
+  "b2-02-causal-clauses/quiz/0/translation": {
+    "text": "As the rent was too high, the family moved.",
+    "source": "4ea5316d"
+  },
+  "b2-02-causal-clauses/quiz/1/translation": {
+    "text": "I’m staying at home, especially as it’s raining today.",
+    "source": "4a86c1a1"
+  },
+  "b2-02-causal-clauses/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-02-causal-clauses/quiz/3/prompt": {
+    "text": "Where does the conjugated verb go after [[da]] and [[zumal]]?",
+    "source": "f34fba68"
+  },
+  "b2-02-causal-clauses/quiz/4/translation": {
+    "text": "As she wants peace and quiet, she lives in the country.",
+    "source": "7a33d85f"
+  },
+  "b2-02-causal-clauses/sections/0/body": {
+    "text": "[[da]] is like [[weil]]: the verb goes to the end. It often comes at the start, when the listener already knows the reason. It’s more common in writing.\nWe answer the question [[warum?]] with [[weil]], not with [[da]].",
+    "source": "dbb3f0a2"
+  },
+  "b2-02-causal-clauses/sections/0/phrases/0/translation": {
+    "text": "As rents are high, many people are moving to the country.",
+    "source": "94837cf9"
+  },
+  "b2-02-causal-clauses/sections/0/title": {
+    "text": "The conjunction da",
+    "source": "01dfdeb8"
+  },
+  "b2-02-causal-clauses/sections/1/body": {
+    "text": "[[zumal]] (especially as) adds another strong reason. It comes after the main clause, and the verb goes to the end:",
+    "source": "fc305c34"
+  },
+  "b2-02-causal-clauses/sections/1/phrases/0/translation": {
+    "text": "We’re staying here, especially as the school is just around the corner.",
+    "source": "a80bcb30"
+  },
+  "b2-02-causal-clauses/sections/1/title": {
+    "text": "The conjunction zumal",
+    "source": "7737b194"
+  },
+  "b2-02-causal-clauses/sections/2/body": {
+    "text": "[[nämlich]] explains the reason in a new main clause. It never comes first in the sentence, but after the verb (and after the pronoun if that follows the verb):",
+    "source": "947081d4"
+  },
+  "b2-02-causal-clauses/sections/2/phrases/0/translation": {
+    "text": "I have to go; you see, I’ve got an appointment.",
+    "source": "299c3dd2"
+  },
+  "b2-02-causal-clauses/sections/2/phrases/1/translation": {
+    "text": "She’s moving. The city is too noisy for her, you see.",
+    "source": "eba214b3"
+  },
+  "b2-02-causal-clauses/sections/2/title": {
+    "text": "The word nämlich",
+    "source": "5a173c7f"
+  },
+  "b2-02-causal-clauses/sections/3/body": {
+    "text": "Three ways to give the same reason; the difference is where the verb goes:",
+    "source": "5fa47527"
+  },
+  "b2-02-causal-clauses/sections/3/phrases/0/translation": {
+    "text": "As I’m tired, I’m going.",
+    "source": "9611866b"
+  },
+  "b2-02-causal-clauses/sections/3/phrases/1/translation": {
+    "text": "I’m going because I’m tired.",
+    "source": "2650bf81"
+  },
+  "b2-02-causal-clauses/sections/3/phrases/2/translation": {
+    "text": "I’m going; I’m tired, you see.",
+    "source": "85b2e359"
+  },
+  "b2-02-causal-clauses/sections/3/title": {
+    "text": "A quick comparison",
+    "source": "88e9967f"
+  },
+  "b2-02-causal-clauses/support/0/explanation": {
+    "text": "A reason everyone knows, with the verb [[ist]] at the end: [[da]].",
+    "source": "38dca5c3"
+  },
+  "b2-02-causal-clauses/support/0/translation": {
+    "text": "As it’s Sunday today, the shops are closed.",
+    "source": "3b4e9c0a"
+  },
+  "b2-02-causal-clauses/support/1/explanation": {
+    "text": "We answer the question [[warum?]] with [[weil]].",
+    "source": "22819e9b"
+  },
+  "b2-02-causal-clauses/support/1/prompt": {
+    "text": "Which answer fits?",
+    "source": "a7bb0073"
+  },
+  "b2-02-causal-clauses/support/10/explanation": {
+    "text": "[[nämlich]] right after the verb [[ist]].",
+    "source": "5d9868a0"
+  },
+  "b2-02-causal-clauses/support/10/translation": {
+    "text": "He’s my brother, you see.",
+    "source": "42d7f578"
+  },
+  "b2-02-causal-clauses/support/11/explanation": {
+    "text": "The verb at the end of the [[da]] clause, then the main verb straight away.",
+    "source": "da28130f"
+  },
+  "b2-02-causal-clauses/support/11/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-02-causal-clauses/support/12/explanation": {
+    "text": "The conjugated verb for [[er]] at the end of the clause: [[hat]].",
+    "source": "abbed2ad"
+  },
+  "b2-02-causal-clauses/support/12/translation": {
+    "text": "He’s staying in the village, especially as he has work there.",
+    "source": "9352da85"
+  },
+  "b2-02-causal-clauses/support/13/explanation": {
+    "text": "[[denn]] doesn’t change the word order: subject, then verb.",
+    "source": "d4659670"
+  },
+  "b2-02-causal-clauses/support/13/prompt": {
+    "text": "Which clause starting with [[denn]] is correct?",
+    "source": "52e4c371"
+  },
+  "b2-02-causal-clauses/support/14/explanation": {
+    "text": "The two verbs are side by side with a comma between them: [[ist, kostet]].",
+    "source": "f8f07ad4"
+  },
+  "b2-02-causal-clauses/support/14/translation": {
+    "text": "As the house is old, it doesn’t cost much.",
+    "source": "42dc8d4a"
+  },
+  "b2-02-causal-clauses/support/2/explanation": {
+    "text": "The verb [[hat]] is at the end of the subordinate clause, then [[nimmt]] straight away.",
+    "source": "354aa9cb"
+  },
+  "b2-02-causal-clauses/support/2/translation": {
+    "text": "As he doesn’t have a car, he takes the bus.",
+    "source": "43502213"
+  },
+  "b2-02-causal-clauses/support/3/explanation": {
+    "text": "[[da]] at the start, and the verb [[bin]] at the end.",
+    "source": "1e322478"
+  },
+  "b2-02-causal-clauses/support/3/prompt": {
+    "text": "Complete with a two-letter word: [[___ ich krank bin, bleibe ich im Bett.]] (as, since)",
+    "source": "26c21acd"
+  },
+  "b2-02-causal-clauses/support/4/explanation": {
+    "text": "The verb [[scheint]] is at the end, and it’s an extra reason: [[zumal]].",
+    "source": "a5ce523d"
+  },
+  "b2-02-causal-clauses/support/4/translation": {
+    "text": "We’ll take the bikes, especially as the sun is shining.",
+    "source": "fa79ff06"
+  },
+  "b2-02-causal-clauses/support/5/explanation": {
+    "text": "[[zumal]] = especially as: a strong extra reason.",
+    "source": "9102c8e5"
+  },
+  "b2-02-causal-clauses/support/5/prompt": {
+    "text": "What does [[zumal]] mean?",
+    "source": "2575fc3a"
+  },
+  "b2-02-causal-clauses/support/6/explanation": {
+    "text": "The main clause first, then [[zumal]], with the verb at the end.",
+    "source": "c3039f0f"
+  },
+  "b2-02-causal-clauses/support/6/translation": {
+    "text": "I’m buying the book, especially as it doesn’t cost much.",
+    "source": "afffd56c"
+  },
+  "b2-02-causal-clauses/support/7/explanation": {
+    "text": "After the verb in a main clause: [[nämlich]].",
+    "source": "488f47ab"
+  },
+  "b2-02-causal-clauses/support/7/translation": {
+    "text": "We have to be quiet; the baby’s asleep, you see.",
+    "source": "56eea7cf"
+  },
+  "b2-02-causal-clauses/support/8/explanation": {
+    "text": "[[nämlich]] comes after the verb [[bin]].",
+    "source": "7141041c"
+  },
+  "b2-02-causal-clauses/support/8/prompt": {
+    "text": "Complete: [[Ich esse kein Fleisch, ich bin ___ Vegetarier.]] (gives the reason)",
+    "source": "ec965f04"
+  },
+  "b2-02-causal-clauses/support/9/explanation": {
+    "text": "[[nämlich]] doesn’t begin the sentence: [[ich habe nämlich Zeit]].",
+    "source": "39aba30d"
+  },
+  "b2-02-causal-clauses/support/9/prompt": {
+    "text": "Where does [[nämlich]] go?",
+    "source": "6269c389"
+  },
   "b2-02-causal-clauses/title": {
     "text": "Giving reasons: da, zumal and nämlich",
     "source": "0d7d5394"
+  },
+  "word/besiedelt/exampleTranslation": {
+    "text": "The north of the country is only sparsely populated.",
+    "source": "2f415755"
+  },
+  "word/besiedelt/meaning": {
+    "text": "populated",
+    "source": "7a008017"
+  },
+  "word/der Ballungsraum/exampleTranslation": {
+    "text": "Millions of people live in the Frankfurt conurbation.",
+    "source": "a145f763"
+  },
+  "word/der Ballungsraum/meaning": {
+    "text": "the conurbation",
+    "source": "1138c506"
+  },
+  "word/der Leerstand/exampleTranslation": {
+    "text": "More and more buildings in the city centre are standing empty.",
+    "source": "95f3938c"
+  },
+  "word/der Leerstand/meaning": {
+    "text": "the vacancy (empty buildings)",
+    "source": "97dd5314"
+  },
+  "word/der Wohnungsmangel/exampleTranslation": {
+    "text": "There’s a housing shortage in many big cities.",
+    "source": "b9b73400"
+  },
+  "word/der Wohnungsmangel/meaning": {
+    "text": "the housing shortage",
+    "source": "a442835b"
+  },
+  "word/der Zuzug/exampleTranslation": {
+    "text": "Families moving in saved the school.",
+    "source": "a4f97b11"
+  },
+  "word/der Zuzug/meaning": {
+    "text": "the influx (of new residents)",
+    "source": "90e0ed2f"
+  },
+  "word/die Abwanderung/exampleTranslation": {
+    "text": "Young people moving away is a problem for the village.",
+    "source": "575c18d6"
+  },
+  "word/die Abwanderung/meaning": {
+    "text": "the migration away",
+    "source": "6253b28c"
+  },
+  "word/die Grundversorgung/exampleTranslation": {
+    "text": "A shop and a doctor are part of basic services.",
+    "source": "c0bd046a"
+  },
+  "word/die Grundversorgung/meaning": {
+    "text": "the basic services",
+    "source": "976f3f4d"
+  },
+  "word/die Infrastruktur/exampleTranslation": {
+    "text": "Good infrastructure includes roads and fast internet.",
+    "source": "5e223608"
+  },
+  "word/die Infrastruktur/meaning": {
+    "text": "the infrastructure",
+    "source": "1c18c265"
+  },
+  "word/die Landflucht/exampleTranslation": {
+    "text": "Many houses stand empty because of the rural exodus.",
+    "source": "9a7161ce"
+  },
+  "word/die Landflucht/meaning": {
+    "text": "the rural exodus",
+    "source": "38387413"
+  },
+  "word/die Lebensqualität/exampleTranslation": {
+    "text": "Parks improve the quality of life in the city.",
+    "source": "b98f5114"
+  },
+  "word/die Lebensqualität/meaning": {
+    "text": "the quality of life",
+    "source": "f2ba4c14"
+  },
+  "word/die Verstädterung/exampleTranslation": {
+    "text": "Many fields are being lost through urbanisation.",
+    "source": "5e6f027d"
+  },
+  "word/die Verstädterung/meaning": {
+    "text": "the urbanisation",
+    "source": "26cba575"
+  },
+  "word/nämlich/exampleTranslation": {
+    "text": "We’re leaving early; we have to work tomorrow, you see.",
+    "source": "976aba9b"
+  },
+  "word/nämlich/meaning": {
+    "text": "you see, namely (gives a reason, after the verb)",
+    "source": "df557473"
+  },
+  "word/sich niederlassen/exampleTranslation": {
+    "text": "Many craftsmen have settled here.",
+    "source": "86816c94"
+  },
+  "word/sich niederlassen/meaning": {
+    "text": "to settle (in a place)",
+    "source": "420a25a9"
+  },
+  "word/veröden/exampleTranslation": {
+    "text": "Without shops the villages become deserted.",
+    "source": "17179853"
+  },
+  "word/veröden/meaning": {
+    "text": "to become deserted",
+    "source": "779f8461"
+  },
+  "word/zumal/exampleTranslation": {
+    "text": "I like going by train, especially as I can read.",
+    "source": "e9aecacf"
+  },
+  "word/zumal/meaning": {
+    "text": "especially as",
+    "source": "b6c028b0"
   }
 }

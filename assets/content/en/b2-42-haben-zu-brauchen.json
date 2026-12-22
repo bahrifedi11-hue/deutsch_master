@@ -1,0 +1,382 @@
+{
+  "b2-42-haben-zu-brauchen/examples/0/translation": {
+    "text": "All volunteers must report at the entrance.",
+    "source": "ba0e7073"
+  },
+  "b2-42-haben-zu-brauchen/examples/1/translation": {
+    "text": "We have no time to lose today.",
+    "source": "fe1444ea"
+  },
+  "b2-42-haben-zu-brauchen/examples/2/translation": {
+    "text": "You don’t need to be afraid.",
+    "source": "a0fbb161"
+  },
+  "b2-42-haben-zu-brauchen/examples/3/translation": {
+    "text": "The paramedics must treat the injured man immediately.",
+    "source": "e8e297ac"
+  },
+  "b2-42-haben-zu-brauchen/examples/4/translation": {
+    "text": "You only need to wait.",
+    "source": "802c3379"
+  },
+  "b2-42-haben-zu-brauchen/exercises/0/explanation": {
+    "text": "The subject does it himself, and [[zu]] follows: [[hat … zu]].",
+    "source": "27fba1d7"
+  },
+  "b2-42-haben-zu-brauchen/exercises/0/translation": {
+    "text": "Every employee must be on time.",
+    "source": "a2f89498"
+  },
+  "b2-42-haben-zu-brauchen/exercises/1/explanation": {
+    "text": "With a negative and [[zu]]: [[brauchen]]. After [[müssen]] there is no [[zu]].",
+    "source": "9480e1f8"
+  },
+  "b2-42-haben-zu-brauchen/exercises/1/translation": {
+    "text": "You don’t need to apologise.",
+    "source": "f93cc420"
+  },
+  "b2-42-haben-zu-brauchen/exercises/2/explanation": {
+    "text": "The same meaning: [[haben + zu]] = [[müssen]].",
+    "source": "a06136c1"
+  },
+  "b2-42-haben-zu-brauchen/exercises/2/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-42-haben-zu-brauchen/exercises/3/explanation": {
+    "text": "[[brauchen]] with [[nur]], and [[zu]] + infinitive at the end.",
+    "source": "cbc588bd"
+  },
+  "b2-42-haben-zu-brauchen/exercises/3/translation": {
+    "text": "You only need to sign here.",
+    "source": "e2689460"
+  },
+  "b2-42-haben-zu-brauchen/exercises/4/explanation": {
+    "text": "The verb is separable, so [[zu]] goes in the middle: [[aufzustehen]].",
+    "source": "551f29a1"
+  },
+  "b2-42-haben-zu-brauchen/exercises/4/prompt": {
+    "text": "Complete with one word: [[Heute ist Sonntag. Du brauchst nicht früh ___.]] (aufstehen with zu)",
+    "source": "85bb865c"
+  },
+  "b2-42-haben-zu-brauchen/quiz/0/translation": {
+    "text": "Visitors must open their bags.",
+    "source": "f05ad30f"
+  },
+  "b2-42-haben-zu-brauchen/quiz/1/translation": {
+    "text": "Bags must be opened at the entrance.",
+    "source": "d4b3dc13"
+  },
+  "b2-42-haben-zu-brauchen/quiz/2/translation": {
+    "text": "Tomorrow is a day off; you don’t need to work.",
+    "source": "fa684c24"
+  },
+  "b2-42-haben-zu-brauchen/quiz/3/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-42-haben-zu-brauchen/quiz/4/translation": {
+    "text": "We have a lot to discuss.",
+    "source": "39487510"
+  },
+  "b2-42-haben-zu-brauchen/sections/0/body": {
+    "text": "The subject is the one who does it. The style is formal and sounds like a command:",
+    "source": "2132b000"
+  },
+  "b2-42-haben-zu-brauchen/sections/0/phrases/0/translation": {
+    "text": "You must follow the rules.",
+    "source": "d2855626"
+  },
+  "b2-42-haben-zu-brauchen/sections/0/phrases/1/translation": {
+    "text": "I still have a lot to do.",
+    "source": "dadc688f"
+  },
+  "b2-42-haben-zu-brauchen/sections/0/title": {
+    "text": "haben + zu = must",
+    "source": "a10ca4a7"
+  },
+  "b2-42-haben-zu-brauchen/sections/1/body": {
+    "text": "[[haben + zu]] is active: who does it. [[sein + zu]] is passive: what is done (lesson 7):",
+    "source": "293404f5"
+  },
+  "b2-42-haben-zu-brauchen/sections/1/phrases/0/translation": {
+    "text": "The driver must show his ID.",
+    "source": "b88b80ff"
+  },
+  "b2-42-haben-zu-brauchen/sections/1/phrases/1/translation": {
+    "text": "ID must be shown.",
+    "source": "c904b4b0"
+  },
+  "b2-42-haben-zu-brauchen/sections/1/title": {
+    "text": "haben + zu or sein + zu?",
+    "source": "3f9ecc60"
+  },
+  "b2-42-haben-zu-brauchen/sections/2/body": {
+    "text": "A strong phrase meaning “you have no right” or “nothing”:",
+    "source": "e7929f6c"
+  },
+  "b2-42-haben-zu-brauchen/sections/2/phrases/0/translation": {
+    "text": "You have no business here!",
+    "source": "ebc2f99f"
+  },
+  "b2-42-haben-zu-brauchen/sections/2/phrases/1/translation": {
+    "text": "He can’t tell us what to do.",
+    "source": "4542e7d6"
+  },
+  "b2-42-haben-zu-brauchen/sections/3/body": {
+    "text": "With a negative or with [[nur]]. The meaning is “no need to” or “only need to”:",
+    "source": "3a7af5fc"
+  },
+  "b2-42-haben-zu-brauchen/sections/3/phrases/0/translation": {
+    "text": "You don’t need to come.",
+    "source": "d6860e26"
+  },
+  "b2-42-haben-zu-brauchen/sections/3/phrases/1/translation": {
+    "text": "You only need to phone.",
+    "source": "7929ee59"
+  },
+  "b2-42-haben-zu-brauchen/support/0/explanation": {
+    "text": "The subject does the writing, and [[zu]] follows: [[habe … zu]].",
+    "source": "c5320a52"
+  },
+  "b2-42-haben-zu-brauchen/support/0/translation": {
+    "text": "I still have two letters to write today.",
+    "source": "26760163"
+  },
+  "b2-42-haben-zu-brauchen/support/1/explanation": {
+    "text": "[[müssen]] = [[haben + zu]], and with [[ihr]]: [[habt]].",
+    "source": "89729691"
+  },
+  "b2-42-haben-zu-brauchen/support/1/prompt": {
+    "text": "Complete with a one-word verb: [[Ihr müsst leise sein. = Ihr ___ leise zu sein.]]",
+    "source": "cf2ae628"
+  },
+  "b2-42-haben-zu-brauchen/support/10/explanation": {
+    "text": "A strong phrase: you have no business here.",
+    "source": "af12ad98"
+  },
+  "b2-42-haben-zu-brauchen/support/10/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-42-haben-zu-brauchen/support/11/explanation": {
+    "text": "The expression: [[nichts zu tun haben mit]].",
+    "source": "adeed897"
+  },
+  "b2-42-haben-zu-brauchen/support/11/translation": {
+    "text": "That has nothing to do with you.",
+    "source": "99184c7e"
+  },
+  "b2-42-haben-zu-brauchen/support/12/explanation": {
+    "text": "[[nichts zu verlieren haben]] = there’s no risk for us.",
+    "source": "a761b08c"
+  },
+  "b2-42-haben-zu-brauchen/support/12/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-42-haben-zu-brauchen/support/13/explanation": {
+    "text": "[[nichts]], then [[zu sagen]] at the end.",
+    "source": "60ef9b8a"
+  },
+  "b2-42-haben-zu-brauchen/support/13/translation": {
+    "text": "He has no say here.",
+    "source": "ccbbcd6f"
+  },
+  "b2-42-haben-zu-brauchen/support/14/explanation": {
+    "text": "The passengers are the ones who do it: [[haben … zu]].",
+    "source": "9dc37b64"
+  },
+  "b2-42-haben-zu-brauchen/support/14/translation": {
+    "text": "Passengers must show their tickets.",
+    "source": "e7cbfc31"
+  },
+  "b2-42-haben-zu-brauchen/support/2/explanation": {
+    "text": "The verb is separable: [[zu]] in the middle.",
+    "source": "51d178e7"
+  },
+  "b2-42-haben-zu-brauchen/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-42-haben-zu-brauchen/support/3/explanation": {
+    "text": "The rubbish doesn’t do anything, it’s done to it: [[ist … zu]].",
+    "source": "e0d5d42e"
+  },
+  "b2-42-haben-zu-brauchen/support/3/translation": {
+    "text": "The rubbish must be taken out every evening.",
+    "source": "139f5a7e"
+  },
+  "b2-42-haben-zu-brauchen/support/4/explanation": {
+    "text": "With [[haben + zu]] the subject is the one who does it.",
+    "source": "24e30ee6"
+  },
+  "b2-42-haben-zu-brauchen/support/4/prompt": {
+    "text": "Which sentence says who does it?",
+    "source": "5a9dd653"
+  },
+  "b2-42-haben-zu-brauchen/support/5/explanation": {
+    "text": "[[den Antrag]] becomes the subject, and the verb is separable: [[abzugeben]].",
+    "source": "c4043736"
+  },
+  "b2-42-haben-zu-brauchen/support/5/prompt": {
+    "text": "Rewrite with [[sein + zu]]:",
+    "source": "5624975f"
+  },
+  "b2-42-haben-zu-brauchen/support/6/explanation": {
+    "text": "With a negative and [[zu]]: [[brauchen]].",
+    "source": "9e18ca40"
+  },
+  "b2-42-haben-zu-brauchen/support/6/translation": {
+    "text": "You don’t need to worry.",
+    "source": "ef7f810d"
+  },
+  "b2-42-haben-zu-brauchen/support/7/explanation": {
+    "text": "[[nicht müssen]] = [[nicht brauchen zu]]: no need to.",
+    "source": "b36cd776"
+  },
+  "b2-42-haben-zu-brauchen/support/7/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-42-haben-zu-brauchen/support/8/explanation": {
+    "text": "[[brauchen]] with [[nur]]: only need to.",
+    "source": "ea34e881"
+  },
+  "b2-42-haben-zu-brauchen/support/8/prompt": {
+    "text": "Complete with one word: [[Du brauchst ___ zu klingeln, dann öffne ich.]] (only)",
+    "source": "ec1a1cbf"
+  },
+  "b2-42-haben-zu-brauchen/support/9/explanation": {
+    "text": "[[nicht]] before [[zu helfen]].",
+    "source": "5fce5f16"
+  },
+  "b2-42-haben-zu-brauchen/support/9/translation": {
+    "text": "You don’t need to help me.",
+    "source": "54f41578"
+  },
+  "b2-42-haben-zu-brauchen/title": {
+    "text": "Must and needn’t: haben + zu and brauchen + zu",
+    "source": "d4ee9b97"
+  },
+  "word/der Einsatz/exampleTranslation": {
+    "text": "The fire brigade’s operation lasted three hours.",
+    "source": "51c68f5c"
+  },
+  "word/der Einsatz/meaning": {
+    "text": "the operation (of emergency services)",
+    "source": "146e6ce2"
+  },
+  "word/der Freiwillige/exampleTranslation": {
+    "text": "A volunteer is handing out the food today.",
+    "source": "926ad310"
+  },
+  "word/der Freiwillige/meaning": {
+    "text": "the volunteer",
+    "source": "323eb1ec"
+  },
+  "word/der Freiwilligendienst/exampleTranslation": {
+    "text": "After school she did voluntary service in Peru.",
+    "source": "7252e2be"
+  },
+  "word/der Freiwilligendienst/meaning": {
+    "text": "the voluntary service",
+    "source": "e81f2852"
+  },
+  "word/der Katastrophenschutz/exampleTranslation": {
+    "text": "The disaster relief service is handing out blankets and water.",
+    "source": "6920c0a2"
+  },
+  "word/der Katastrophenschutz/meaning": {
+    "text": "the civil protection, the disaster relief",
+    "source": "c0e2b5d4"
+  },
+  "word/der Rettungsdienst/exampleTranslation": {
+    "text": "The ambulance service was there after five minutes.",
+    "source": "46860ef7"
+  },
+  "word/der Rettungsdienst/meaning": {
+    "text": "the emergency medical service",
+    "source": "588b1697"
+  },
+  "word/der Sanitäter/exampleTranslation": {
+    "text": "A paramedic helped the injured man.",
+    "source": "0728a958"
+  },
+  "word/der Sanitäter/meaning": {
+    "text": "the paramedic (male)",
+    "source": "aa6c3bc3"
+  },
+  "word/der Zivildienst/exampleTranslation": {
+    "text": "He did his community service in an old people’s home.",
+    "source": "f473607c"
+  },
+  "word/der Zivildienst/meaning": {
+    "text": "the community service (instead of military service)",
+    "source": "f0315711"
+  },
+  "word/die Bereitschaft/exampleTranslation": {
+    "text": "Thank you for your willingness to help!",
+    "source": "a772826b"
+  },
+  "word/die Bereitschaft/meaning": {
+    "text": "the willingness, the readiness",
+    "source": "63c1d2fd"
+  },
+  "word/die Bundeswehr/exampleTranslation": {
+    "text": "My cousin works for the German armed forces.",
+    "source": "a1ffef23"
+  },
+  "word/die Bundeswehr/meaning": {
+    "text": "the German armed forces",
+    "source": "5a8f1d69"
+  },
+  "word/die Einsatzkraft/exampleTranslation": {
+    "text": "Over a hundred emergency workers searched for the child.",
+    "source": "fc913871"
+  },
+  "word/die Einsatzkraft/meaning": {
+    "text": "the member of the emergency services",
+    "source": "9b85b6cb"
+  },
+  "word/die Sanitäterin/exampleTranslation": {
+    "text": "The paramedic always stays calm.",
+    "source": "fb2032b9"
+  },
+  "word/die Sanitäterin/meaning": {
+    "text": "the paramedic (female)",
+    "source": "99c48ff8"
+  },
+  "word/die Wehrpflicht/exampleTranslation": {
+    "text": "Some countries have compulsory military service.",
+    "source": "10c82285"
+  },
+  "word/die Wehrpflicht/meaning": {
+    "text": "the compulsory military service",
+    "source": "7e6a75fb"
+  },
+  "word/evakuieren/exampleTranslation": {
+    "text": "The hotel was evacuated because of the fire.",
+    "source": "13bc596e"
+  },
+  "word/evakuieren/meaning": {
+    "text": "to evacuate",
+    "source": "4aa14c3f"
+  },
+  "word/sich melden/exampleTranslation": {
+    "text": "Please report to reception!",
+    "source": "b5af6934"
+  },
+  "word/sich melden/meaning": {
+    "text": "to report (one’s arrival)",
+    "source": "dc579978"
+  },
+  "word/verpflichten/exampleTranslation": {
+    "text": "The contract binds both sides.",
+    "source": "cdb1d352"
+  },
+  "word/verpflichten/meaning": {
+    "text": "to oblige, to bind",
+    "source": "ac463bd3"
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "b2-36-functions-of-es/examples/0/translation": {
+    "text": "It rarely hails where we live.",
+    "source": "15af1873"
+  },
+  "b2-36-functions-of-es/examples/1/translation": {
+    "text": "It’s a shame that the trip is cancelled.",
+    "source": "03727638"
+  },
+  "b2-36-functions-of-es/examples/2/translation": {
+    "text": "It’s already getting dark.",
+    "source": "84488006"
+  },
+  "b2-36-functions-of-es/examples/3/translation": {
+    "text": "The film is about a volcano.",
+    "source": "aa232f59"
+  },
+  "b2-36-functions-of-es/examples/4/translation": {
+    "text": "Many helpers came forward.",
+    "source": "e5d82f2e"
+  },
+  "b2-36-functions-of-es/exercises/0/explanation": {
+    "text": "With weather verbs [[es]] always stays.",
+    "source": "c15078c7"
+  },
+  "b2-36-functions-of-es/exercises/0/translation": {
+    "text": "It snows a lot here in winter.",
+    "source": "ec73294b"
+  },
+  "b2-36-functions-of-es/exercises/1/explanation": {
+    "text": "Here [[es]] only fills the first position, so it goes.",
+    "source": "8c03a513"
+  },
+  "b2-36-functions-of-es/exercises/1/prompt": {
+    "text": "Start with [[gestern]]:",
+    "source": "53cc1319"
+  },
+  "b2-36-functions-of-es/exercises/2/explanation": {
+    "text": "The phrase [[es geht um]] is fixed, and [[es]] stays.",
+    "source": "5757fc7e"
+  },
+  "b2-36-functions-of-es/exercises/2/translation": {
+    "text": "This text is about the weather.",
+    "source": "bceda9b6"
+  },
+  "b2-36-functions-of-es/exercises/3/explanation": {
+    "text": "[[es]] in first position, and the verb [[kamen]] agrees with [[viele Leute]].",
+    "source": "1354d566"
+  },
+  "b2-36-functions-of-es/exercises/3/translation": {
+    "text": "Many people came to the concert.",
+    "source": "e6950116"
+  },
+  "b2-36-functions-of-es/exercises/4/explanation": {
+    "text": "[[es gibt]] is a fixed phrase, and [[es]] stays.",
+    "source": "b1815992"
+  },
+  "b2-36-functions-of-es/exercises/4/prompt": {
+    "text": "Complete with one word: [[Morgen gibt ___ ein Gewitter.]]",
+    "source": "258631c2"
+  },
+  "b2-36-functions-of-es/quiz/0/translation": {
+    "text": "I hope it won’t rain tomorrow.",
+    "source": "d0c5c3a6"
+  },
+  "b2-36-functions-of-es/quiz/1/prompt": {
+    "text": "Start with the subordinate clause:",
+    "source": "59fcdaec"
+  },
+  "b2-36-functions-of-es/quiz/2/translation": {
+    "text": "Three windows were open.",
+    "source": "1d42e2bf"
+  },
+  "b2-36-functions-of-es/quiz/3/prompt": {
+    "text": "Start with [[viele Kinder]]:",
+    "source": "06ce5df9"
+  },
+  "b2-36-functions-of-es/quiz/4/translation": {
+    "text": "Unfortunately there’s no bread today.",
+    "source": "cbfc3bc8"
+  },
+  "b2-36-functions-of-es/sections/0/body": {
+    "text": "It stands for a neuter noun or a whole sentence:",
+    "source": "6b9698f6"
+  },
+  "b2-36-functions-of-es/sections/0/phrases/0/translation": {
+    "text": "Where’s the book? – It’s on the table.",
+    "source": "9701d021"
+  },
+  "b2-36-functions-of-es/sections/0/title": {
+    "text": "es as a pronoun",
+    "source": "de92d57f"
+  },
+  "b2-36-functions-of-es/sections/1/body": {
+    "text": "With the weather, the time and some fixed phrases. [[es]] stays even if the sentence starts with another word:",
+    "source": "aa21d597"
+  },
+  "b2-36-functions-of-es/sections/1/phrases/0/translation": {
+    "text": "It’s raining. → It’s raining today.",
+    "source": "f26a31ab"
+  },
+  "b2-36-functions-of-es/sections/1/phrases/1/translation": {
+    "text": "It’s about the environment. → This is about the environment.",
+    "source": "c07fe525"
+  },
+  "b2-36-functions-of-es/sections/1/phrases/2/translation": {
+    "text": "There’s a problem. → Unfortunately there’s a problem.",
+    "source": "6fc12b5b"
+  },
+  "b2-36-functions-of-es/sections/1/title": {
+    "text": "es as a formal subject: it stays",
+    "source": "2fcf8e61"
+  },
+  "b2-36-functions-of-es/sections/2/body": {
+    "text": "[[es]] points to a clause that comes later. If we start with that clause, [[es]] goes:",
+    "source": "114b6967"
+  },
+  "b2-36-functions-of-es/sections/2/phrases/0/translation": {
+    "text": "I’m glad that you’re coming.",
+    "source": "b18202fc"
+  },
+  "b2-36-functions-of-es/sections/2/phrases/1/translation": {
+    "text": "That you’re coming makes me glad.",
+    "source": "26861a7e"
+  },
+  "b2-36-functions-of-es/sections/2/title": {
+    "text": "es introduces a clause",
+    "source": "c98559d2"
+  },
+  "b2-36-functions-of-es/sections/3/body": {
+    "text": "It has no meaning here, and the verb agrees with the real subject. If another word comes first, [[es]] goes:",
+    "source": "07958fff"
+  },
+  "b2-36-functions-of-es/sections/3/phrases/0/translation": {
+    "text": "Many guests came.",
+    "source": "4e0e17e0"
+  },
+  "b2-36-functions-of-es/sections/3/phrases/1/translation": {
+    "text": "There was a lot of dancing. → There was a lot of dancing yesterday.",
+    "source": "d1523ba9"
+  },
+  "b2-36-functions-of-es/sections/3/title": {
+    "text": "es fills the first position",
+    "source": "8c5752e6"
+  },
+  "b2-36-functions-of-es/support/0/explanation": {
+    "text": "We don’t know the subject: [[es klingelt]] has a fixed formal subject.",
+    "source": "309e59fe"
+  },
+  "b2-36-functions-of-es/support/0/translation": {
+    "text": "The doorbell rang at eight o’clock.",
+    "source": "d61561c8"
+  },
+  "b2-36-functions-of-es/support/1/explanation": {
+    "text": "The phrase [[es geht mir gut]]: [[es]] stays.",
+    "source": "9c4c32bb"
+  },
+  "b2-36-functions-of-es/support/1/prompt": {
+    "text": "Complete with one word: [[Mir geht ___ heute besser.]]",
+    "source": "777e62d8"
+  },
+  "b2-36-functions-of-es/support/10/explanation": {
+    "text": "Another word is in first position, so [[es]] goes.",
+    "source": "081f5532"
+  },
+  "b2-36-functions-of-es/support/10/prompt": {
+    "text": "Start with [[niemand]]:",
+    "source": "3c58fabb"
+  },
+  "b2-36-functions-of-es/support/11/explanation": {
+    "text": "[[es]] first, and the verb [[fehlen]] is plural with [[zwei Stühle]].",
+    "source": "a60ef9c4"
+  },
+  "b2-36-functions-of-es/support/11/translation": {
+    "text": "We still need two chairs.",
+    "source": "7e20a8ed"
+  },
+  "b2-36-functions-of-es/support/12/explanation": {
+    "text": "[[das Handy]] is neuter, and the pronoun is [[es]].",
+    "source": "fe2c7aea"
+  },
+  "b2-36-functions-of-es/support/12/translation": {
+    "text": "Where’s my phone? – It’s in the car.",
+    "source": "2ff4b151"
+  },
+  "b2-36-functions-of-es/support/13/explanation": {
+    "text": "With the weather [[es]] always stays.",
+    "source": "972945ff"
+  },
+  "b2-36-functions-of-es/support/13/prompt": {
+    "text": "In which sentence can’t we leave out [[es]]?",
+    "source": "3888fcaa"
+  },
+  "b2-36-functions-of-es/support/14/explanation": {
+    "text": "[[Jemand wartet auf dich.]] is correct without [[es]].",
+    "source": "458f3b62"
+  },
+  "b2-36-functions-of-es/support/14/prompt": {
+    "text": "In which sentence does [[es]] only fill the first position?",
+    "source": "a278e010"
+  },
+  "b2-36-functions-of-es/support/2/explanation": {
+    "text": "The weather needs the formal subject [[es]].",
+    "source": "46b16d50"
+  },
+  "b2-36-functions-of-es/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-36-functions-of-es/support/3/explanation": {
+    "text": "After [[hat]] comes [[es]], because it’s a formal subject.",
+    "source": "1f563391"
+  },
+  "b2-36-functions-of-es/support/3/translation": {
+    "text": "There was a lot of thunder last night.",
+    "source": "2aab9ec3"
+  },
+  "b2-36-functions-of-es/support/4/explanation": {
+    "text": "If the [[dass]] clause comes first, [[es]] goes.",
+    "source": "99ec47c1"
+  },
+  "b2-36-functions-of-es/support/4/prompt": {
+    "text": "Start with the subordinate clause:",
+    "source": "59fcdaec"
+  },
+  "b2-36-functions-of-es/support/5/explanation": {
+    "text": "[[es]] introduces the [[dass]] clause.",
+    "source": "44e715c4"
+  },
+  "b2-36-functions-of-es/support/5/translation": {
+    "text": "We’re glad that everything worked out.",
+    "source": "e25ed05c"
+  },
+  "b2-36-functions-of-es/support/6/explanation": {
+    "text": "The subordinate clause is the subject, so we don’t need [[es]].",
+    "source": "9ba0ede2"
+  },
+  "b2-36-functions-of-es/support/6/translation": {
+    "text": "I’m sorry that she’s ill.",
+    "source": "b8115479"
+  },
+  "b2-36-functions-of-es/support/7/explanation": {
+    "text": "[[es]] in first position introduces the [[dass]] clause.",
+    "source": "47d2990e"
+  },
+  "b2-36-functions-of-es/support/7/prompt": {
+    "text": "Complete with one word: [[___ ist wichtig, dass du kommst.]]",
+    "source": "5a455c95"
+  },
+  "b2-36-functions-of-es/support/8/explanation": {
+    "text": "The verb agrees with the real subject, [[zwei Unfälle]]: plural.",
+    "source": "259f7264"
+  },
+  "b2-36-functions-of-es/support/8/translation": {
+    "text": "Two accidents happened yesterday.",
+    "source": "e292f598"
+  },
+  "b2-36-functions-of-es/support/9/explanation": {
+    "text": "[[es]] only fills the first position, and the verb is plural with [[viele Gäste]].",
+    "source": "b7866b30"
+  },
+  "b2-36-functions-of-es/support/9/prompt": {
+    "text": "What is the real subject of this sentence?",
+    "source": "d24d471e"
+  },
+  "b2-36-functions-of-es/title": {
+    "text": "The word es: when does it stay and when does it go?",
+    "source": "fb554c39"
+  },
+  "word/das Erdbeben/exampleTranslation": {
+    "text": "The earthquake lasted only ten seconds.",
+    "source": "e4e19c67"
+  },
+  "word/das Erdbeben/meaning": {
+    "text": "the earthquake",
+    "source": "1a4dd37c"
+  },
+  "word/der Ausbruch/exampleTranslation": {
+    "text": "The residents fled before the eruption.",
+    "source": "9d60a1c9"
+  },
+  "word/der Ausbruch/meaning": {
+    "text": "the eruption (of a volcano)",
+    "source": "5d418068"
+  },
+  "word/der Hagel/exampleTranslation": {
+    "text": "The hail damaged our car.",
+    "source": "56e9a56f"
+  },
+  "word/der Hagel/meaning": {
+    "text": "the hail",
+    "source": "8e08c58b"
+  },
+  "word/der Orkan/exampleTranslation": {
+    "text": "The hurricane tore down many trees.",
+    "source": "a11ee9b5"
+  },
+  "word/der Orkan/meaning": {
+    "text": "the hurricane",
+    "source": "a7765287"
+  },
+  "word/der Vulkan/exampleTranslation": {
+    "text": "The volcano has been quiet for 100 years.",
+    "source": "7770816d"
+  },
+  "word/der Vulkan/meaning": {
+    "text": "the volcano",
+    "source": "b7a4640c"
+  },
+  "word/der Wetterumschwung/exampleTranslation": {
+    "text": "She gets a headache when the weather changes suddenly.",
+    "source": "7905700a"
+  },
+  "word/der Wetterumschwung/meaning": {
+    "text": "the sudden change in the weather",
+    "source": "b525da6e"
+  },
+  "word/die Dämmerung/exampleTranslation": {
+    "text": "You can’t see well at twilight.",
+    "source": "62779b20"
+  },
+  "word/die Dämmerung/meaning": {
+    "text": "the twilight",
+    "source": "f52a76b1"
+  },
+  "word/die Luftfeuchtigkeit/exampleTranslation": {
+    "text": "The humidity is high in the bathroom.",
+    "source": "62745076"
+  },
+  "word/die Luftfeuchtigkeit/meaning": {
+    "text": "the humidity",
+    "source": "219b7640"
+  },
+  "word/die Naturgewalt/exampleTranslation": {
+    "text": "People are weak against such forces of nature.",
+    "source": "627c7863"
+  },
+  "word/die Naturgewalt/meaning": {
+    "text": "the force of nature",
+    "source": "01566190"
+  },
+  "word/die Vorhersage/exampleTranslation": {
+    "text": "The forecast for the weekend is good.",
+    "source": "05f50f03"
+  },
+  "word/die Vorhersage/meaning": {
+    "text": "the forecast",
+    "source": "5e3c5593"
+  },
+  "word/donnern/exampleTranslation": {
+    "text": "The dog is frightened when it thunders.",
+    "source": "7388a1c9"
+  },
+  "word/donnern/meaning": {
+    "text": "to thunder",
+    "source": "5a40a87b"
+  },
+  "word/dämmern/exampleTranslation": {
+    "text": "It starts getting dark at four in winter.",
+    "source": "96309110"
+  },
+  "word/dämmern/meaning": {
+    "text": "to get dark, to get light (dusk or dawn)",
+    "source": "3dfa1637"
+  },
+  "word/hageln/exampleTranslation": {
+    "text": "It hailed heavily yesterday.",
+    "source": "dfca3f4b"
+  },
+  "word/hageln/meaning": {
+    "text": "to hail",
+    "source": "880ccfa8"
+  },
+  "word/schwül/exampleTranslation": {
+    "text": "It was very close before the storm.",
+    "source": "bd6fdd0a"
+  },
+  "word/schwül/meaning": {
+    "text": "humid, close",
+    "source": "008a1131"
+  },
+  "word/vorhersagen/exampleTranslation": {
+    "text": "Nobody could predict the earthquake.",
+    "source": "93a95389"
+  },
+  "word/vorhersagen/meaning": {
+    "text": "to predict, to forecast",
+    "source": "e75306fa"
+  }
+}

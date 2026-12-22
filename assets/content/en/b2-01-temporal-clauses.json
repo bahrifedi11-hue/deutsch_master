@@ -1,6 +1,386 @@
 {
+  "b2-01-temporal-clauses/examples/0/translation": {
+    "text": "As soon as the film is over, we’re going to bed.",
+    "source": "c62f3133"
+  },
+  "b2-01-temporal-clauses/examples/1/translation": {
+    "text": "As long as the sun is shining, we’ll sit outside.",
+    "source": "15952115"
+  },
+  "b2-01-temporal-clauses/examples/2/translation": {
+    "text": "Whenever she goes to Vienna, she visits her aunt.",
+    "source": "765356a1"
+  },
+  "b2-01-temporal-clauses/examples/3/translation": {
+    "text": "He read the contract carefully before he signed it.",
+    "source": "71e76d26"
+  },
+  "b2-01-temporal-clauses/examples/4/translation": {
+    "text": "As soon as she has saved the money, she’ll buy a bike.",
+    "source": "5ce197a7"
+  },
+  "b2-01-temporal-clauses/exercises/0/explanation": {
+    "text": "The sending comes right after getting home: [[sobald]].",
+    "source": "eefedca7"
+  },
+  "b2-01-temporal-clauses/exercises/0/translation": {
+    "text": "As soon as I’m home, I’ll send you the photos.",
+    "source": "b98b8214"
+  },
+  "b2-01-temporal-clauses/exercises/1/explanation": {
+    "text": "Both actions last the same length of time: [[solange]].",
+    "source": "feeff869"
+  },
+  "b2-01-temporal-clauses/exercises/1/translation": {
+    "text": "As long as the baby is asleep, we can talk in peace. After that it won’t be possible.",
+    "source": "d48f79db"
+  },
+  "b2-01-temporal-clauses/exercises/2/explanation": {
+    "text": "The verb [[sehe]] is at the end of the subordinate clause, then [[lacht]] comes right after the comma.",
+    "source": "ffff39cb"
+  },
+  "b2-01-temporal-clauses/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-01-temporal-clauses/exercises/3/explanation": {
+    "text": "[[ehe]] = [[bevor]]: the verb [[kochst]] is at the end of the subordinate clause.",
+    "source": "863e317c"
+  },
+  "b2-01-temporal-clauses/exercises/3/translation": {
+    "text": "Before you cook, you have to go shopping.",
+    "source": "790c75c4"
+  },
+  "b2-01-temporal-clauses/exercises/4/explanation": {
+    "text": "First the reading, then the answer straight away: [[sobald]].",
+    "source": "5a9a2ebd"
+  },
+  "b2-01-temporal-clauses/exercises/4/prompt": {
+    "text": "Complete with one word: [[___ ich den Brief gelesen habe, antworte ich.]] (as soon as)",
+    "source": "217c4c0a"
+  },
+  "b2-01-temporal-clauses/quiz/0/translation": {
+    "text": "As soon as the rain has stopped, we’ll set off.",
+    "source": "90039e9b"
+  },
+  "b2-01-temporal-clauses/quiz/1/translation": {
+    "text": "As long as you have a temperature, you can’t go swimming.",
+    "source": "edb994e4"
+  },
+  "b2-01-temporal-clauses/quiz/2/prompt": {
+    "text": "What does [[sooft]] mean in this sentence?",
+    "source": "597b4ffd"
+  },
+  "b2-01-temporal-clauses/quiz/3/translation": {
+    "text": "Before he leaves, he has a coffee.",
+    "source": "02adff87"
+  },
+  "b2-01-temporal-clauses/quiz/4/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-01-temporal-clauses/sections/0/body": {
+    "text": "They all begin a subordinate clause, so the conjugated verb goes to the end.\nIf the subordinate clause comes first, the main verb follows right after the comma.",
+    "source": "8366b8d3"
+  },
+  "b2-01-temporal-clauses/sections/0/phrases/0/translation": {
+    "text": "As soon as it gets light, I get up.",
+    "source": "b9da1f35"
+  },
+  "b2-01-temporal-clauses/sections/0/phrases/1/translation": {
+    "text": "As long as you live here, you help with the housework.",
+    "source": "8fe94e07"
+  },
+  "b2-01-temporal-clauses/sections/0/phrases/2/translation": {
+    "text": "Whenever I can, I walk.",
+    "source": "c6fa83ce"
+  },
+  "b2-01-temporal-clauses/sections/0/phrases/3/translation": {
+    "text": "Before I leave, I switch off the light.",
+    "source": "d031f051"
+  },
+  "b2-01-temporal-clauses/sections/0/title": {
+    "text": "Four new time conjunctions",
+    "source": "4594a5d5"
+  },
+  "b2-01-temporal-clauses/sections/1/body": {
+    "text": "[[sobald]]: one action starts right after the other. [[solange]]: two actions last the same length of time. [[sooft]]: every time. [[ehe]] is like [[bevor]], but more common in writing.",
+    "source": "b27f7c9c"
+  },
+  "b2-01-temporal-clauses/sections/1/title": {
+    "text": "Which conjunction for which meaning?",
+    "source": "f57734e9"
+  },
+  "b2-01-temporal-clauses/sections/2/body": {
+    "text": "With [[solange]] we use the same tense in both parts. With [[sobald]] the first action is often in the Perfekt and the second in the present:",
+    "source": "cad5a624"
+  },
+  "b2-01-temporal-clauses/sections/2/phrases/0/translation": {
+    "text": "As soon as I’ve arrived, I’ll call you.",
+    "source": "9568a6c5"
+  },
+  "b2-01-temporal-clauses/sections/2/phrases/1/translation": {
+    "text": "As long as he was ill, he stayed in bed.",
+    "source": "920efec5"
+  },
+  "b2-01-temporal-clauses/sections/2/title": {
+    "text": "The tenses",
+    "source": "43c36810"
+  },
+  "b2-01-temporal-clauses/sections/3/body": {
+    "text": "The conjunction is one word: [[solange du lernst]]. In a question or description it’s two words: [[so lange]] (such a long time) and [[so oft]] (so many times):",
+    "source": "d220e136"
+  },
+  "b2-01-temporal-clauses/sections/3/phrases/0/translation": {
+    "text": "Why did that take so long?",
+    "source": "53855e16"
+  },
+  "b2-01-temporal-clauses/sections/3/title": {
+    "text": "Careful: one word or two?",
+    "source": "d3d535c3"
+  },
+  "b2-01-temporal-clauses/support/0/explanation": {
+    "text": "First I find out, then I call straight away: [[sobald]].",
+    "source": "9c8ed350"
+  },
+  "b2-01-temporal-clauses/support/0/translation": {
+    "text": "I’ll call you as soon as I know more.",
+    "source": "1fd90212"
+  },
+  "b2-01-temporal-clauses/support/1/explanation": {
+    "text": "[[sobald]]: the eating starts right after finishing.",
+    "source": "667076d0"
+  },
+  "b2-01-temporal-clauses/support/1/prompt": {
+    "text": "Which sentence means “as soon as”?",
+    "source": "6d0535c2"
+  },
+  "b2-01-temporal-clauses/support/10/explanation": {
+    "text": "[[ehe]] and [[bevor]] have the same meaning: before.",
+    "source": "17d96c34"
+  },
+  "b2-01-temporal-clauses/support/10/prompt": {
+    "text": "Which word means the same as [[ehe]]?",
+    "source": "a9e7176c"
+  },
+  "b2-01-temporal-clauses/support/11/explanation": {
+    "text": "[[abfahren]] is a separable verb; in a subordinate clause it’s written as one word at the end.",
+    "source": "f66e9ccd"
+  },
+  "b2-01-temporal-clauses/support/11/translation": {
+    "text": "Before we set off, we’ll fill up with petrol.",
+    "source": "32a15be1"
+  },
+  "b2-01-temporal-clauses/support/12/explanation": {
+    "text": "The verb at the end of the subordinate clause, then the main verb straight away.",
+    "source": "9977d33e"
+  },
+  "b2-01-temporal-clauses/support/12/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-01-temporal-clauses/support/13/explanation": {
+    "text": "The same tense in both parts, with the conjugated verb at the end: [[ist]].",
+    "source": "27cb21b6"
+  },
+  "b2-01-temporal-clauses/support/13/translation": {
+    "text": "As long as the shop is open, you can do your shopping.",
+    "source": "5a600997"
+  },
+  "b2-01-temporal-clauses/support/14/explanation": {
+    "text": "The two verbs are side by side with a comma between them: [[frage, sagt]].",
+    "source": "14b12fcc"
+  },
+  "b2-01-temporal-clauses/support/14/translation": {
+    "text": "Whenever I ask him, he says nothing.",
+    "source": "8b9c2ea8"
+  },
+  "b2-01-temporal-clauses/support/2/explanation": {
+    "text": "The verb [[kommt]] is at the end of the subordinate clause, then [[steigen]] straight away.",
+    "source": "28258318"
+  },
+  "b2-01-temporal-clauses/support/2/translation": {
+    "text": "As soon as the bus comes, we’ll get on.",
+    "source": "f168e6bd"
+  },
+  "b2-01-temporal-clauses/support/3/explanation": {
+    "text": "The waiting lasts as long as I’m in the shop: [[solange]].",
+    "source": "06149b79"
+  },
+  "b2-01-temporal-clauses/support/3/translation": {
+    "text": "Please wait here while I’m in the shop.",
+    "source": "ba9ca7af"
+  },
+  "b2-01-temporal-clauses/support/4/explanation": {
+    "text": "The conjunction is written as one word: [[solange]].",
+    "source": "0280cf33"
+  },
+  "b2-01-temporal-clauses/support/4/prompt": {
+    "text": "Complete with one word: [[___ ich lebe, vergesse ich das nicht.]] (as long as)",
+    "source": "327466a8"
+  },
+  "b2-01-temporal-clauses/support/5/explanation": {
+    "text": "There’s no subordinate clause here, just a description of time: [[so lange]]. The conjunction [[solange]] is one word.",
+    "source": "8d02de47"
+  },
+  "b2-01-temporal-clauses/support/5/prompt": {
+    "text": "Where is it written as two separate words?",
+    "source": "56ba1285"
+  },
+  "b2-01-temporal-clauses/support/6/explanation": {
+    "text": "[[immer]] shows repetition: [[sooft]].",
+    "source": "1f0138bb"
+  },
+  "b2-01-temporal-clauses/support/6/translation": {
+    "text": "Whenever we meet, we talk about football. It’s always like that.",
+    "source": "6e6fd6ab"
+  },
+  "b2-01-temporal-clauses/support/7/explanation": {
+    "text": "Every time you want to: [[sooft]].",
+    "source": "4e140945"
+  },
+  "b2-01-temporal-clauses/support/7/prompt": {
+    "text": "Complete with one word: [[Du darfst mich besuchen, ___ du willst.]] (whenever)",
+    "source": "fd52de4f"
+  },
+  "b2-01-temporal-clauses/support/8/explanation": {
+    "text": "[[sooft]] = every time.",
+    "source": "a0aa2cb5"
+  },
+  "b2-01-temporal-clauses/support/8/prompt": {
+    "text": "Which sentence expresses repetition?",
+    "source": "74bbe705"
+  },
+  "b2-01-temporal-clauses/support/9/explanation": {
+    "text": "First washing, then eating: [[ehe]].",
+    "source": "849d6430"
+  },
+  "b2-01-temporal-clauses/support/9/translation": {
+    "text": "Wash your hands before you eat!",
+    "source": "832c95be"
+  },
   "b2-01-temporal-clauses/title": {
     "text": "Time clauses: sobald, solange, sooft and ehe",
     "source": "2342a8a9"
+  },
+  "word/aufschieben/exampleTranslation": {
+    "text": "You shouldn’t put off seeing the doctor any longer.",
+    "source": "d98aabb9"
+  },
+  "word/aufschieben/meaning": {
+    "text": "to put off",
+    "source": "6a50c53d"
+  },
+  "word/dauerhaft/exampleTranslation": {
+    "text": "We’re looking for a lasting solution.",
+    "source": "91b5c76a"
+  },
+  "word/dauerhaft/meaning": {
+    "text": "permanent, lasting",
+    "source": "addf3679"
+  },
+  "word/der Rhythmus/exampleTranslation": {
+    "text": "After the holidays he finds it hard to get back into his rhythm.",
+    "source": "2f4b50dc"
+  },
+  "word/der Rhythmus/meaning": {
+    "text": "the rhythm",
+    "source": "8a0b9690"
+  },
+  "word/der Zeitraum/exampleTranslation": {
+    "text": "There were no problems during this period.",
+    "source": "6c8b4386"
+  },
+  "word/der Zeitraum/meaning": {
+    "text": "the period (of time)",
+    "source": "664df618"
+  },
+  "word/die Gelassenheit/exampleTranslation": {
+    "text": "She reacted very calmly.",
+    "source": "22c08596"
+  },
+  "word/die Gelassenheit/meaning": {
+    "text": "the calmness, the composure",
+    "source": "8cd4c304"
+  },
+  "word/die Hektik/exampleTranslation": {
+    "text": "In the rush I forgot my key.",
+    "source": "57e70c6b"
+  },
+  "word/die Hektik/meaning": {
+    "text": "the rush, the hectic pace",
+    "source": "7ec1cbe5"
+  },
+  "word/die Zeitverschwendung/exampleTranslation": {
+    "text": "That meeting was a complete waste of time.",
+    "source": "76d8c8c8"
+  },
+  "word/die Zeitverschwendung/meaning": {
+    "text": "the waste of time",
+    "source": "b2eda846"
+  },
+  "word/hektisch/exampleTranslation": {
+    "text": "Mornings are always hectic at our house.",
+    "source": "8e8bbeb7"
+  },
+  "word/hektisch/meaning": {
+    "text": "hectic",
+    "source": "4bf34006"
+  },
+  "word/sich verspäten/exampleTranslation": {
+    "text": "Sorry I’m late.",
+    "source": "24aa5abf"
+  },
+  "word/sich verspäten/meaning": {
+    "text": "to be late",
+    "source": "883c2d9e"
+  },
+  "word/sobald/exampleTranslation": {
+    "text": "I’ll get in touch as soon as I have time.",
+    "source": "f52c0ba4"
+  },
+  "word/sobald/meaning": {
+    "text": "as soon as",
+    "source": "fd382071"
+  },
+  "word/solange/exampleTranslation": {
+    "text": "As long as it’s light, we work in the garden.",
+    "source": "042be248"
+  },
+  "word/solange/meaning": {
+    "text": "as long as",
+    "source": "cb3059db"
+  },
+  "word/sooft/exampleTranslation": {
+    "text": "Whenever I call her, the line is engaged.",
+    "source": "26796e6b"
+  },
+  "word/sooft/meaning": {
+    "text": "whenever, every time",
+    "source": "1e0fc538"
+  },
+  "word/trödeln/exampleTranslation": {
+    "text": "Don’t dawdle, the bus won’t wait!",
+    "source": "34f774a3"
+  },
+  "word/trödeln/meaning": {
+    "text": "to dawdle",
+    "source": "fca6d509"
+  },
+  "word/vorübergehend/exampleTranslation": {
+    "text": "The office is temporarily closed.",
+    "source": "0e75455f"
+  },
+  "word/vorübergehend/meaning": {
+    "text": "temporary, temporarily",
+    "source": "8f79cb4f"
+  },
+  "word/zeitgleich/exampleTranslation": {
+    "text": "Both trains arrived at the same time.",
+    "source": "02014719"
+  },
+  "word/zeitgleich/meaning": {
+    "text": "simultaneous, at the same time",
+    "source": "d24ca69c"
   }
 }

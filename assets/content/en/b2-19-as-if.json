@@ -1,0 +1,426 @@
+{
+  "b2-19-as-if/examples/0/translation": {
+    "text": "He’s acting as if he didn’t know me.",
+    "source": "a24a14a7"
+  },
+  "b2-19-as-if/examples/1/translation": {
+    "text": "You look as if you hadn’t slept.",
+    "source": "5d8a6a6f"
+  },
+  "b2-19-as-if/examples/2/translation": {
+    "text": "She spoke as quietly as if she were afraid.",
+    "source": "753e8a00"
+  },
+  "b2-19-as-if/examples/3/translation": {
+    "text": "It seems as if the shop were closed.",
+    "source": "f20415c4"
+  },
+  "b2-19-as-if/examples/4/translation": {
+    "text": "He nodded as if he had understood everything.",
+    "source": "5fde45f7"
+  },
+  "b2-19-as-if/exercises/0/explanation": {
+    "text": "With [[als ob]] the verb is at the end in the Konjunktiv II: [[hätte]].",
+    "source": "c95660f3"
+  },
+  "b2-19-as-if/exercises/0/translation": {
+    "text": "He’s acting as if he didn’t have time.",
+    "source": "25087e8f"
+  },
+  "b2-19-as-if/exercises/1/explanation": {
+    "text": "After [[als]] on its own the verb comes straight away: [[als wäre sie]].",
+    "source": "a6e40de5"
+  },
+  "b2-19-as-if/exercises/1/translation": {
+    "text": "She talks as if she were my boss.",
+    "source": "b2216335"
+  },
+  "b2-19-as-if/exercises/2/explanation": {
+    "text": "With [[als ob]] the verb goes to the end.",
+    "source": "3cc5e79c"
+  },
+  "b2-19-as-if/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-19-as-if/exercises/3/explanation": {
+    "text": "The verb [[wüsste]] right after [[als]].",
+    "source": "b65ca181"
+  },
+  "b2-19-as-if/exercises/3/translation": {
+    "text": "She’s acting as if she knew nothing.",
+    "source": "1e4cf7ce"
+  },
+  "b2-19-as-if/exercises/4/explanation": {
+    "text": "Without [[ob]] the verb moves to right after [[als]].",
+    "source": "e98c9144"
+  },
+  "b2-19-as-if/exercises/4/prompt": {
+    "text": "Rewrite with [[als]] on its own: [[Er tut so, als ob er krank wäre. → Er tut so, als ___ er krank.]]",
+    "source": "be6a4ac6"
+  },
+  "b2-19-as-if/quiz/0/translation": {
+    "text": "You look as if you were hungry.",
+    "source": "84d7e667"
+  },
+  "b2-19-as-if/quiz/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-19-as-if/quiz/2/translation": {
+    "text": "He’s acting as if he hadn’t heard the question.",
+    "source": "5d24a3ed"
+  },
+  "b2-19-as-if/quiz/3/translation": {
+    "text": "He walks as if he were in pain.",
+    "source": "4f4f7bff"
+  },
+  "b2-19-as-if/quiz/4/answer": {
+    "text": "He isn’t really rich.",
+    "source": "19510dcc"
+  },
+  "b2-19-as-if/quiz/4/distractors/0": {
+    "text": "He really is rich.",
+    "source": "57b3125c"
+  },
+  "b2-19-as-if/quiz/4/distractors/1": {
+    "text": "He wants to become rich.",
+    "source": "d356d86e"
+  },
+  "b2-19-as-if/quiz/4/prompt": {
+    "text": "What does this sentence tell us?",
+    "source": "719ea03e"
+  },
+  "b2-19-as-if/sections/0/body": {
+    "text": "We compare with something unreal. The verb goes to the end in the Konjunktiv II. [[als wenn]] has the same meaning:",
+    "source": "038e088f"
+  },
+  "b2-19-as-if/sections/0/phrases/0/translation": {
+    "text": "He’s acting as if he were asleep.",
+    "source": "5b5b0c0a"
+  },
+  "b2-19-as-if/sections/0/phrases/1/translation": {
+    "text": "She looks as if she were ill.",
+    "source": "d80786eb"
+  },
+  "b2-19-as-if/sections/0/title": {
+    "text": "als ob: the verb at the end",
+    "source": "33b331a8"
+  },
+  "b2-19-as-if/sections/1/body": {
+    "text": "Without [[ob]] the conjugated verb comes right after [[als]]:",
+    "source": "e70fbf77"
+  },
+  "b2-19-as-if/sections/1/phrases/0/translation": {
+    "text": "She looks as if she were ill.",
+    "source": "d80786eb"
+  },
+  "b2-19-as-if/sections/1/phrases/1/translation": {
+    "text": "He talks as if he knew everything.",
+    "source": "194eeeeb"
+  },
+  "b2-19-as-if/sections/1/title": {
+    "text": "als on its own: the verb right after it",
+    "source": "1c322159"
+  },
+  "b2-19-as-if/sections/2/body": {
+    "text": "[[hätte]] or [[wäre]] with the Partizip II:",
+    "source": "62a1394e"
+  },
+  "b2-19-as-if/sections/2/phrases/0/translation": {
+    "text": "He acts as if nothing had happened.",
+    "source": "494d650d"
+  },
+  "b2-19-as-if/sections/2/phrases/1/translation": {
+    "text": "She’s smiling as if she had won.",
+    "source": "d50812e0"
+  },
+  "b2-19-as-if/sections/2/title": {
+    "text": "in the past",
+    "source": "437165ba"
+  },
+  "b2-19-as-if/sections/3/body": {
+    "text": "Usually after [[so tun]], [[aussehen]], [[sich anhören]], [[sich fühlen]] and [[es scheint (so)]]:",
+    "source": "dd58a86d"
+  },
+  "b2-19-as-if/sections/3/phrases/0/translation": {
+    "text": "It sounds as if someone were crying.",
+    "source": "6c4e141d"
+  },
+  "b2-19-as-if/sections/3/phrases/1/translation": {
+    "text": "I feel as if I had a temperature.",
+    "source": "95b2f07b"
+  },
+  "b2-19-as-if/sections/3/title": {
+    "text": "After which verbs?",
+    "source": "10aae854"
+  },
+  "b2-19-as-if/support/0/explanation": {
+    "text": "After the infinitive [[sehen]] we use [[würde]].",
+    "source": "24bc930c"
+  },
+  "b2-19-as-if/support/0/translation": {
+    "text": "She’s acting as if she couldn’t see me.",
+    "source": "4c316282"
+  },
+  "b2-19-as-if/support/1/explanation": {
+    "text": "[[sein]] in the Konjunktiv II with [[er]]: [[wäre]].",
+    "source": "257a6be7"
+  },
+  "b2-19-as-if/support/1/prompt": {
+    "text": "Complete with the Konjunktiv II: [[Er sieht aus, als ob er traurig ___.]] (sein)",
+    "source": "c8621a67"
+  },
+  "b2-19-as-if/support/10/explanation": {
+    "text": "The comparison is unreal: something did in fact happen.",
+    "source": "43e12e8a"
+  },
+  "b2-19-as-if/support/10/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-19-as-if/support/11/explanation": {
+    "text": "[[hätte]] after [[als]], with the Partizip II at the end.",
+    "source": "35c71059"
+  },
+  "b2-19-as-if/support/11/translation": {
+    "text": "He’s eating as if he had been starving for ages.",
+    "source": "9cf1ee9f"
+  },
+  "b2-19-as-if/support/12/answer": {
+    "text": "She doesn’t speak French.",
+    "source": "9487f81e"
+  },
+  "b2-19-as-if/support/12/distractors/0": {
+    "text": "She speaks French well.",
+    "source": "37429b23"
+  },
+  "b2-19-as-if/support/12/distractors/1": {
+    "text": "She’s learning French.",
+    "source": "96858643"
+  },
+  "b2-19-as-if/support/12/explanation": {
+    "text": "[[so tun, als ob]]: she’s only pretending.",
+    "source": "70588b4d"
+  },
+  "b2-19-as-if/support/12/prompt": {
+    "text": "What does this sentence tell us?",
+    "source": "719ea03e"
+  },
+  "b2-19-as-if/support/13/answer": {
+    "text": "He wasn’t born in Berlin.",
+    "source": "c157b5a2"
+  },
+  "b2-19-as-if/support/13/distractors/0": {
+    "text": "He was born in Berlin.",
+    "source": "cb932618"
+  },
+  "b2-19-as-if/support/13/distractors/1": {
+    "text": "He doesn’t speak German.",
+    "source": "43122398"
+  },
+  "b2-19-as-if/support/13/explanation": {
+    "text": "An unreal comparison: he just speaks it very well.",
+    "source": "a0043adf"
+  },
+  "b2-19-as-if/support/13/prompt": {
+    "text": "What does this sentence tell us?",
+    "source": "719ea03e"
+  },
+  "b2-19-as-if/support/14/explanation": {
+    "text": "[[so … wie]] is a real comparison without the Konjunktiv II.",
+    "source": "57b31bd4"
+  },
+  "b2-19-as-if/support/14/prompt": {
+    "text": "Which sentence is a real comparison?",
+    "source": "d446c894"
+  },
+  "b2-19-as-if/support/2/explanation": {
+    "text": "[[hätte]] at the end of the clause with [[als ob]].",
+    "source": "27df7819"
+  },
+  "b2-19-as-if/support/2/translation": {
+    "text": "He talks as if he were afraid.",
+    "source": "6fdeb578"
+  },
+  "b2-19-as-if/support/3/explanation": {
+    "text": "The verb is at the end and the meaning is “as if”: [[als ob]].",
+    "source": "d13c986f"
+  },
+  "b2-19-as-if/support/3/translation": {
+    "text": "It sounds as if the car were broken.",
+    "source": "0aa9302c"
+  },
+  "b2-19-as-if/support/4/explanation": {
+    "text": "After [[als]] on its own comes the verb: [[als wäre er]].",
+    "source": "ea3a9578"
+  },
+  "b2-19-as-if/support/4/translation": {
+    "text": "He behaves as if he were the boss.",
+    "source": "8f666a33"
+  },
+  "b2-19-as-if/support/5/explanation": {
+    "text": "The verb [[hätte]] right after [[als]].",
+    "source": "bd328050"
+  },
+  "b2-19-as-if/support/5/prompt": {
+    "text": "Change: [[Sie tut so, als ob sie Zeit hätte. → Sie tut so, als ___ sie Zeit.]]",
+    "source": "e8449b44"
+  },
+  "b2-19-as-if/support/6/explanation": {
+    "text": "[[wäre]] right after [[als]], then the subject.",
+    "source": "8608e3cf"
+  },
+  "b2-19-as-if/support/6/translation": {
+    "text": "You talk as if I were deaf.",
+    "source": "df5cf344"
+  },
+  "b2-19-as-if/support/7/explanation": {
+    "text": "The order: [[als]], then the verb, then the subject.",
+    "source": "7e218a14"
+  },
+  "b2-19-as-if/support/7/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-19-as-if/support/8/explanation": {
+    "text": "[[weinen]] with [[haben]]: [[hätte geweint]].",
+    "source": "1f1b240b"
+  },
+  "b2-19-as-if/support/8/translation": {
+    "text": "He looks as if he had just got up. She looks as if she had just been crying.",
+    "source": "6b630cd5"
+  },
+  "b2-19-as-if/support/9/explanation": {
+    "text": "[[gehen]] takes [[sein]], and the subject is plural: [[wären]].",
+    "source": "9633647a"
+  },
+  "b2-19-as-if/support/9/translation": {
+    "text": "It’s as quiet as if everyone had left.",
+    "source": "4bb3a1d1"
+  },
+  "b2-19-as-if/title": {
+    "text": "As if: als ob and als",
+    "source": "00333287"
+  },
+  "word/als ob/exampleTranslation": {
+    "text": "He’s acting as if he were asleep.",
+    "source": "5b5b0c0a"
+  },
+  "word/als ob/meaning": {
+    "text": "as if",
+    "source": "8e1da8d5"
+  },
+  "word/das Selbstbewusstsein/exampleTranslation": {
+    "text": "The course builds self-confidence.",
+    "source": "3b918e4b"
+  },
+  "word/das Selbstbewusstsein/meaning": {
+    "text": "the self-confidence",
+    "source": "835e291c"
+  },
+  "word/der Blickkontakt/exampleTranslation": {
+    "text": "Always keep eye contact during a conversation!",
+    "source": "dfd9eab1"
+  },
+  "word/der Blickkontakt/meaning": {
+    "text": "the eye contact",
+    "source": "98ca3228"
+  },
+  "word/der Gesichtsausdruck/exampleTranslation": {
+    "text": "I could see from her expression that she was sad.",
+    "source": "31590819"
+  },
+  "word/der Gesichtsausdruck/meaning": {
+    "text": "the facial expression",
+    "source": "5b79d4dd"
+  },
+  "word/die Geste/exampleTranslation": {
+    "text": "She asked for quiet with a gesture.",
+    "source": "7ddbc272"
+  },
+  "word/die Geste/meaning": {
+    "text": "the gesture",
+    "source": "dcc0fb17"
+  },
+  "word/die Gestik/exampleTranslation": {
+    "text": "He uses a lot of gestures when he talks.",
+    "source": "20a2eaa2"
+  },
+  "word/die Gestik/meaning": {
+    "text": "the gestures, the body movements (in general)",
+    "source": "a6d26e6e"
+  },
+  "word/die Haltung/exampleTranslation": {
+    "text": "An upright posture looks confident.",
+    "source": "de800e60"
+  },
+  "word/die Haltung/meaning": {
+    "text": "the posture",
+    "source": "18531fc0"
+  },
+  "word/die Körpersprache/exampleTranslation": {
+    "text": "His body language shows that he’s nervous.",
+    "source": "7dcefe68"
+  },
+  "word/die Körpersprache/meaning": {
+    "text": "the body language",
+    "source": "1d49ba3f"
+  },
+  "word/die Mimik/exampleTranslation": {
+    "text": "The actor performs using only facial expressions, without words.",
+    "source": "423dfd62"
+  },
+  "word/die Mimik/meaning": {
+    "text": "the facial movements",
+    "source": "14d36feb"
+  },
+  "word/erröten/exampleTranslation": {
+    "text": "She blushed when he looked at her.",
+    "source": "571d1a3c"
+  },
+  "word/erröten/meaning": {
+    "text": "to blush",
+    "source": "11afcf58"
+  },
+  "word/nachahmen/exampleTranslation": {
+    "text": "The child imitates his father.",
+    "source": "9200cad1"
+  },
+  "word/nachahmen/meaning": {
+    "text": "to imitate",
+    "source": "2b043c33"
+  },
+  "word/nicken/exampleTranslation": {
+    "text": "Everyone nodded, nobody said anything.",
+    "source": "830c9f47"
+  },
+  "word/nicken/meaning": {
+    "text": "to nod",
+    "source": "cca3a789"
+  },
+  "word/sich verstellen/exampleTranslation": {
+    "text": "You don’t have to put on an act with me.",
+    "source": "ae3662f7"
+  },
+  "word/sich verstellen/meaning": {
+    "text": "to put on an act",
+    "source": "3b28dabc"
+  },
+  "word/zögern/exampleTranslation": {
+    "text": "He hesitated briefly and then said yes.",
+    "source": "21e07c61"
+  },
+  "word/zögern/meaning": {
+    "text": "to hesitate",
+    "source": "c1fcfe19"
+  },
+  "word/überspielen/exampleTranslation": {
+    "text": "He covered up his fear with a joke.",
+    "source": "6c22a333"
+  },
+  "word/überspielen/meaning": {
+    "text": "to cover up (one’s feelings)",
+    "source": "c368f616"
+  }
+}

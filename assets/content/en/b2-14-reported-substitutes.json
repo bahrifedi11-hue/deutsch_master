@@ -1,0 +1,406 @@
+{
+  "b2-14-reported-substitutes/examples/0/translation": {
+    "text": "The colleagues claim they know nothing about it.",
+    "source": "092f8a94"
+  },
+  "b2-14-reported-substitutes/examples/1/translation": {
+    "text": "My parents say they’ll visit us in the summer.",
+    "source": "aa77369d"
+  },
+  "b2-14-reported-substitutes/examples/2/translation": {
+    "text": "The pupils said they hadn’t understood the exercise.",
+    "source": "b18fa2f2"
+  },
+  "b2-14-reported-substitutes/examples/3/translation": {
+    "text": "Many citizens feel that politicians are too distant.",
+    "source": "17bdc7bf"
+  },
+  "b2-14-reported-substitutes/examples/4/translation": {
+    "text": "He writes that his friends can help him.",
+    "source": "012f5b45"
+  },
+  "b2-14-reported-substitutes/exercises/0/explanation": {
+    "text": "[[sie haben]] looks like the present, so we use the Konjunktiv II: [[hätten]].",
+    "source": "e6693662"
+  },
+  "b2-14-reported-substitutes/exercises/0/prompt": {
+    "text": "The sentence is reported speech. Which form fits?",
+    "source": "43c3b6f5"
+  },
+  "b2-14-reported-substitutes/exercises/1/explanation": {
+    "text": "With an ordinary verb we use [[würden]] + infinitive.",
+    "source": "646f4ef1"
+  },
+  "b2-14-reported-substitutes/exercises/1/translation": {
+    "text": "The guests say they’re leaving tomorrow.",
+    "source": "df92f534"
+  },
+  "b2-14-reported-substitutes/exercises/2/explanation": {
+    "text": "[[seien]] is clear and doesn’t look like the present, so it stays Konjunktiv I.",
+    "source": "3361c328"
+  },
+  "b2-14-reported-substitutes/exercises/2/translation": {
+    "text": "The man says his children are ill.",
+    "source": "48a8bcd4"
+  },
+  "b2-14-reported-substitutes/exercises/3/explanation": {
+    "text": "[[hätten]] in second position, after [[sie]].",
+    "source": "b7f449d1"
+  },
+  "b2-14-reported-substitutes/exercises/3/translation": {
+    "text": "They say they don’t have any money.",
+    "source": "19084a4e"
+  },
+  "b2-14-reported-substitutes/exercises/4/explanation": {
+    "text": "The plural in the past: [[hätten]] + Partizip II.",
+    "source": "3e48ca17"
+  },
+  "b2-14-reported-substitutes/exercises/4/prompt": {
+    "text": "Complete with the Konjunktiv II: [[Die Zeugen sagen, sie ___ nichts gesehen.]] (haben)",
+    "source": "a5046a56"
+  },
+  "b2-14-reported-substitutes/quiz/0/translation": {
+    "text": "The neighbours say they have a new dog.",
+    "source": "85549494"
+  },
+  "b2-14-reported-substitutes/quiz/1/translation": {
+    "text": "The students say they’ll study medicine later.",
+    "source": "7c971d57"
+  },
+  "b2-14-reported-substitutes/quiz/2/answer": {
+    "text": "because the Konjunktiv I looks like the present",
+    "source": "1e898cee"
+  },
+  "b2-14-reported-substitutes/quiz/2/distractors/0": {
+    "text": "because the sentence is a wish",
+    "source": "c44a0a64"
+  },
+  "b2-14-reported-substitutes/quiz/2/distractors/1": {
+    "text": "because the sentence is in the past",
+    "source": "a5f287dd"
+  },
+  "b2-14-reported-substitutes/quiz/2/prompt": {
+    "text": "Why do we say [[sie hätten]] in this reported speech?",
+    "source": "1f5e174a"
+  },
+  "b2-14-reported-substitutes/quiz/3/translation": {
+    "text": "The doctor says he has no surgery hours today.",
+    "source": "26a021ce"
+  },
+  "b2-14-reported-substitutes/quiz/4/translation": {
+    "text": "They say they’re already at home.",
+    "source": "c72762c9"
+  },
+  "b2-14-reported-substitutes/sections/0/body": {
+    "text": "In the plural the Konjunktiv I looks the same as the present: [[sie haben]] and [[sie haben]]. We can’t tell that it’s reported speech. So we use the Konjunktiv II.",
+    "source": "13095050"
+  },
+  "b2-14-reported-substitutes/sections/0/phrases/0/translation": {
+    "text": "They say they don’t have time.",
+    "source": "a8bf791b"
+  },
+  "b2-14-reported-substitutes/sections/0/phrases/1/translation": {
+    "text": "The neighbours say they have to move soon.",
+    "source": "7658b4ef"
+  },
+  "b2-14-reported-substitutes/sections/0/title": {
+    "text": "The problem: two identical forms",
+    "source": "97279a9e"
+  },
+  "b2-14-reported-substitutes/sections/1/body": {
+    "text": "With ordinary verbs we use [[würden]] + infinitive:",
+    "source": "db34f2f8"
+  },
+  "b2-14-reported-substitutes/sections/1/phrases/0/translation": {
+    "text": "They say they’ll come tomorrow.",
+    "source": "8d8717d8"
+  },
+  "b2-14-reported-substitutes/sections/1/title": {
+    "text": "With other verbs: würden",
+    "source": "b86233cc"
+  },
+  "b2-14-reported-substitutes/sections/2/body": {
+    "text": "If its form is different from the present, it stays: [[er habe]] · [[sie komme]] · [[sie seien]].\nThe form of [[sein]] is always clear, so we say [[sie seien]].",
+    "source": "fcbea82c"
+  },
+  "b2-14-reported-substitutes/sections/2/phrases/0/translation": {
+    "text": "He says he has time. They say they have time.",
+    "source": "5592f46f"
+  },
+  "b2-14-reported-substitutes/sections/2/title": {
+    "text": "When does the Konjunktiv I stay?",
+    "source": "b83bc02a"
+  },
+  "b2-14-reported-substitutes/sections/3/body": {
+    "text": "In the past with the plural: [[sie hätten gesagt]] for [[haben]] verbs, and [[sie seien gegangen]] for [[sein]] verbs.\nIn everyday speech the present with [[dass]] is enough:",
+    "source": "2756b950"
+  },
+  "b2-14-reported-substitutes/sections/3/phrases/0/translation": {
+    "text": "People say they didn’t hear anything.",
+    "source": "df723010"
+  },
+  "b2-14-reported-substitutes/sections/3/phrases/1/translation": {
+    "text": "Lisa said that she’s not coming today.",
+    "source": "aad29fb2"
+  },
+  "b2-14-reported-substitutes/sections/3/title": {
+    "text": "In the past and in everyday speech",
+    "source": "8a931787"
+  },
+  "b2-14-reported-substitutes/support/0/explanation": {
+    "text": "[[haben]] in the plural becomes [[hätten]].",
+    "source": "a1f989c8"
+  },
+  "b2-14-reported-substitutes/support/0/prompt": {
+    "text": "Complete with the Konjunktiv II: [[Meine Freunde sagen, sie ___ Hunger.]] (haben)",
+    "source": "246c28f8"
+  },
+  "b2-14-reported-substitutes/support/1/explanation": {
+    "text": "The past with [[haben]] in the plural: [[hätten korrigiert]].",
+    "source": "53d8afcd"
+  },
+  "b2-14-reported-substitutes/support/1/translation": {
+    "text": "The teachers say they’ve already marked the exercise books.",
+    "source": "57e9b1c7"
+  },
+  "b2-14-reported-substitutes/support/10/explanation": {
+    "text": "[[sie arbeite]] is different from [[sie arbeitet]], so it stays Konjunktiv I.",
+    "source": "7290f9e0"
+  },
+  "b2-14-reported-substitutes/support/10/translation": {
+    "text": "The boss says she’s working late today.",
+    "source": "7fbd2074"
+  },
+  "b2-14-reported-substitutes/support/11/explanation": {
+    "text": "[[seien]] is a clear plural form.",
+    "source": "658a8963"
+  },
+  "b2-14-reported-substitutes/support/11/translation": {
+    "text": "The reporter writes that the streets are empty.",
+    "source": "cc61e400"
+  },
+  "b2-14-reported-substitutes/support/12/explanation": {
+    "text": "With [[er]] the Konjunktiv I form is clear: [[komme]].",
+    "source": "721d44a9"
+  },
+  "b2-14-reported-substitutes/support/12/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-14-reported-substitutes/support/13/explanation": {
+    "text": "[[er habe]] is different from [[er hat]], so it stays.",
+    "source": "189f7ef1"
+  },
+  "b2-14-reported-substitutes/support/13/prompt": {
+    "text": "Complete with the Konjunktiv I: [[Er sagt, er ___ kein Handy.]] (haben)",
+    "source": "82415722"
+  },
+  "b2-14-reported-substitutes/support/14/explanation": {
+    "text": "[[seine Eltern]] is plural: [[seien]].",
+    "source": "d5d2923a"
+  },
+  "b2-14-reported-substitutes/support/14/translation": {
+    "text": "He says his parents are on holiday.",
+    "source": "0c499cce"
+  },
+  "b2-14-reported-substitutes/support/2/explanation": {
+    "text": "[[hätten]] second, and the Partizip II at the end.",
+    "source": "64cc45ea"
+  },
+  "b2-14-reported-substitutes/support/2/translation": {
+    "text": "They say they waited a long time.",
+    "source": "681dd817"
+  },
+  "b2-14-reported-substitutes/support/3/explanation": {
+    "text": "[[essen]] with [[haben]]: [[hätten gegessen]].",
+    "source": "cded5781"
+  },
+  "b2-14-reported-substitutes/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-14-reported-substitutes/support/4/explanation": {
+    "text": "An infinitive follows, [[leben]]: [[würden]].",
+    "source": "d1e8441c"
+  },
+  "b2-14-reported-substitutes/support/4/translation": {
+    "text": "People say they would like to live here.",
+    "source": "6797c4db"
+  },
+  "b2-14-reported-substitutes/support/5/explanation": {
+    "text": "[[würden]] + the infinitive [[anrufen]].",
+    "source": "9d0541b7"
+  },
+  "b2-14-reported-substitutes/support/5/prompt": {
+    "text": "Complete: [[Sie sagen, sie ___ nächste Woche anrufen.]] (werden, Konjunktiv II)",
+    "source": "2196704c"
+  },
+  "b2-14-reported-substitutes/support/6/explanation": {
+    "text": "[[würden]] in second position, and the infinitive at the end.",
+    "source": "bd92ad25"
+  },
+  "b2-14-reported-substitutes/support/6/translation": {
+    "text": "They say they’ll help us.",
+    "source": "2a9dbcbb"
+  },
+  "b2-14-reported-substitutes/support/7/explanation": {
+    "text": "[[sie haben]] looks like the present, so you can’t tell it’s reported speech.",
+    "source": "38426123"
+  },
+  "b2-14-reported-substitutes/support/7/prompt": {
+    "text": "Which form do we avoid in formal reported speech?",
+    "source": "258f7e54"
+  },
+  "b2-14-reported-substitutes/support/8/explanation": {
+    "text": "[[sie kommen]] is the same in the present, but [[er kommt]] becomes [[er komme]].",
+    "source": "c1681b6b"
+  },
+  "b2-14-reported-substitutes/support/8/prompt": {
+    "text": "Which Konjunktiv I form looks exactly like the present?",
+    "source": "89a769a5"
+  },
+  "b2-14-reported-substitutes/support/9/answer": {
+    "text": "in everyday conversation",
+    "source": "50ea4a13"
+  },
+  "b2-14-reported-substitutes/support/9/distractors/0": {
+    "text": "in the news",
+    "source": "20ef3ab0"
+  },
+  "b2-14-reported-substitutes/support/9/distractors/1": {
+    "text": "in a court report",
+    "source": "a8ad3a96"
+  },
+  "b2-14-reported-substitutes/support/9/explanation": {
+    "text": "Everyday speech is simpler: [[Sie sagt, dass sie kommt.]]",
+    "source": "4f115de1"
+  },
+  "b2-14-reported-substitutes/support/9/prompt": {
+    "text": "Where is the present with [[dass]] enough for reporting speech?",
+    "source": "7d74665a"
+  },
+  "b2-14-reported-substitutes/title": {
+    "text": "When do we use the Konjunktiv II in reported speech?",
+    "source": "720b3545"
+  },
+  "word/andeuten/exampleTranslation": {
+    "text": "She hinted that she wants to resign.",
+    "source": "dba30f96"
+  },
+  "word/andeuten/meaning": {
+    "text": "to hint at",
+    "source": "2bf65790"
+  },
+  "word/bloßstellen/exampleTranslation": {
+    "text": "You shouldn’t show anyone up in front of others.",
+    "source": "eadd46a2"
+  },
+  "word/bloßstellen/meaning": {
+    "text": "to show (someone) up",
+    "source": "5d5b0070"
+  },
+  "word/das Gerücht/exampleTranslation": {
+    "text": "The rumour about the boss isn’t true.",
+    "source": "f297785d"
+  },
+  "word/das Gerücht/meaning": {
+    "text": "the rumour",
+    "source": "cc83893b"
+  },
+  "word/das Schweigen/exampleTranslation": {
+    "text": "A long silence followed his question.",
+    "source": "6a28d674"
+  },
+  "word/das Schweigen/meaning": {
+    "text": "the silence",
+    "source": "f513b8ee"
+  },
+  "word/der Klatsch/exampleTranslation": {
+    "text": "The gossip in the office gets on my nerves.",
+    "source": "9154492d"
+  },
+  "word/der Klatsch/meaning": {
+    "text": "the gossip",
+    "source": "4c732cc6"
+  },
+  "word/der Ruf/exampleTranslation": {
+    "text": "The doctor has a good reputation.",
+    "source": "b2aac6b1"
+  },
+  "word/der Ruf/meaning": {
+    "text": "the reputation",
+    "source": "ec662cb6"
+  },
+  "word/die Andeutung/exampleTranslation": {
+    "text": "I didn’t understand his hint.",
+    "source": "b672e11e"
+  },
+  "word/die Andeutung/meaning": {
+    "text": "the hint",
+    "source": "b8ca99f0"
+  },
+  "word/die Gesprächsrunde/exampleTranslation": {
+    "text": "Ten people took part in the discussion.",
+    "source": "9d807081"
+  },
+  "word/die Gesprächsrunde/meaning": {
+    "text": "the discussion group",
+    "source": "268914de"
+  },
+  "word/die Richtigstellung/exampleTranslation": {
+    "text": "The newspaper printed a correction on Monday.",
+    "source": "c0a599e5"
+  },
+  "word/die Richtigstellung/meaning": {
+    "text": "the correction (of a false report)",
+    "source": "c2581051"
+  },
+  "word/klarstellen/exampleTranslation": {
+    "text": "I’d like to make one thing clear: I wasn’t there.",
+    "source": "599fba39"
+  },
+  "word/klarstellen/meaning": {
+    "text": "to clarify, to make clear",
+    "source": "56fc2311"
+  },
+  "word/missverstehen/exampleTranslation": {
+    "text": "He misunderstood my message.",
+    "source": "c209b736"
+  },
+  "word/missverstehen/meaning": {
+    "text": "to misunderstand",
+    "source": "1f1233c1"
+  },
+  "word/munkeln/exampleTranslation": {
+    "text": "It’s rumoured that the company is closing soon.",
+    "source": "620c72a8"
+  },
+  "word/munkeln/meaning": {
+    "text": "to rumour, to whisper",
+    "source": "7cd070cd"
+  },
+  "word/tratschen/exampleTranslation": {
+    "text": "The neighbours like gossiping about other people.",
+    "source": "87f74909"
+  },
+  "word/tratschen/meaning": {
+    "text": "to gossip",
+    "source": "a69a5597"
+  },
+  "word/verschweigen/exampleTranslation": {
+    "text": "He’s keeping the truth from us.",
+    "source": "f729438b"
+  },
+  "word/verschweigen/meaning": {
+    "text": "to conceal, to keep quiet about",
+    "source": "398eb4d0"
+  },
+  "word/weitererzählen/exampleTranslation": {
+    "text": "Please don’t tell anyone else!",
+    "source": "a2e33bf7"
+  },
+  "word/weitererzählen/meaning": {
+    "text": "to pass on (what one has heard)",
+    "source": "41d331c9"
+  }
+}

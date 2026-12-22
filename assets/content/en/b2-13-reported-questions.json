@@ -1,0 +1,382 @@
+{
+  "b2-13-reported-questions/examples/0/translation": {
+    "text": "The recruiter asked if she was a team player.",
+    "source": "1f54c823"
+  },
+  "b2-13-reported-questions/examples/1/translation": {
+    "text": "She wanted to know when the trial work would start.",
+    "source": "1910634b"
+  },
+  "b2-13-reported-questions/examples/2/translation": {
+    "text": "He asked the applicant how much she wanted to earn.",
+    "source": "278bad79"
+  },
+  "b2-13-reported-questions/examples/3/translation": {
+    "text": "The boss told him to bring his certificates.",
+    "source": "d0227a97"
+  },
+  "b2-13-reported-questions/examples/4/translation": {
+    "text": "He was asked to wait in the corridor for a moment.",
+    "source": "ed652498"
+  },
+  "b2-13-reported-questions/exercises/0/explanation": {
+    "text": "A question without a question word is reported with [[ob]].",
+    "source": "111ac4f3"
+  },
+  "b2-13-reported-questions/exercises/0/translation": {
+    "text": "The boss asked if she spoke English.",
+    "source": "e4d40208"
+  },
+  "b2-13-reported-questions/exercises/1/explanation": {
+    "text": "A command is reported with [[sollen]]: [[sie solle]].",
+    "source": "c1e6da25"
+  },
+  "b2-13-reported-questions/exercises/1/translation": {
+    "text": "“Be on time!” → He told her to be on time.",
+    "source": "2b0e8c41"
+  },
+  "b2-13-reported-questions/exercises/2/explanation": {
+    "text": "[[wo]] stays, and the verb goes to the end.",
+    "source": "eb268831"
+  },
+  "b2-13-reported-questions/exercises/2/prompt": {
+    "text": "Change into reported speech:",
+    "source": "0e2774fe"
+  },
+  "b2-13-reported-questions/exercises/3/explanation": {
+    "text": "The question word [[wann]] first, and the verb [[beginne]] at the end.",
+    "source": "0b44903f"
+  },
+  "b2-13-reported-questions/exercises/3/translation": {
+    "text": "He asked when the interview started.",
+    "source": "cadba7f4"
+  },
+  "b2-13-reported-questions/exercises/4/explanation": {
+    "text": "A polite request is reported with [[möge]].",
+    "source": "4a5987b9"
+  },
+  "b2-13-reported-questions/exercises/4/prompt": {
+    "text": "Complete: [[„Setzen Sie sich bitte!“ → Er bat sie, sie ___ sich setzen.]] (polite request, mögen)",
+    "source": "21bcf304"
+  },
+  "b2-13-reported-questions/quiz/0/translation": {
+    "text": "He was asked if he already had experience.",
+    "source": "04ebcd4d"
+  },
+  "b2-13-reported-questions/quiz/1/translation": {
+    "text": "She asked why he wanted to hand in his notice.",
+    "source": "fd9e0cd0"
+  },
+  "b2-13-reported-questions/quiz/2/translation": {
+    "text": "“Call tomorrow!” → She told him to call the next day.",
+    "source": "219c6f38"
+  },
+  "b2-13-reported-questions/quiz/3/prompt": {
+    "text": "The manager said this on a Monday, and we’re reporting it a week later. Which version is correct?",
+    "source": "63b9d7ee"
+  },
+  "b2-13-reported-questions/quiz/4/prompt": {
+    "text": "Change into reported speech:",
+    "source": "0e2774fe"
+  },
+  "b2-13-reported-questions/sections/0/body": {
+    "text": "A yes/no question is reported with [[ob]], and the verb goes to the end in the Konjunktiv I:",
+    "source": "054f8771"
+  },
+  "b2-13-reported-questions/sections/0/phrases/0/translation": {
+    "text": "“Do you have time?” → She asked if he had time.",
+    "source": "2d6c5d45"
+  },
+  "b2-13-reported-questions/sections/0/title": {
+    "text": "Questions without a question word",
+    "source": "2d3c1f75"
+  },
+  "b2-13-reported-questions/sections/1/body": {
+    "text": "The question word stays, and the verb goes to the end:",
+    "source": "76f45802"
+  },
+  "b2-13-reported-questions/sections/1/phrases/0/translation": {
+    "text": "“Where do you live?” → She asked where he lived.",
+    "source": "289793aa"
+  },
+  "b2-13-reported-questions/sections/1/phrases/1/translation": {
+    "text": "“Why did you leave?” → She asked why he had left.",
+    "source": "2c0253cf"
+  },
+  "b2-13-reported-questions/sections/1/title": {
+    "text": "Questions with a question word",
+    "source": "5b0223cd"
+  },
+  "b2-13-reported-questions/sections/2/body": {
+    "text": "A command is reported with [[sollen]], and a polite request with [[mögen]] (formal):",
+    "source": "11341c2e"
+  },
+  "b2-13-reported-questions/sections/2/phrases/0/translation": {
+    "text": "“Wait!” → He told her to wait.",
+    "source": "68f41bc1"
+  },
+  "b2-13-reported-questions/sections/2/phrases/1/translation": {
+    "text": "“Please wait!” → He asked her to wait.",
+    "source": "fc2d502d"
+  },
+  "b2-13-reported-questions/sections/2/title": {
+    "text": "Commands and requests",
+    "source": "03496a9a"
+  },
+  "b2-13-reported-questions/sections/3/body": {
+    "text": "If we report the words at another time or from another place, some words change:\n[[heute → an diesem Tag]] · [[morgen → am nächsten Tag]] · [[gestern → am Tag davor]] · [[hier → dort]]",
+    "source": "1f0f27ac"
+  },
+  "b2-13-reported-questions/sections/3/phrases/0/translation": {
+    "text": "“I’m starting here tomorrow.” → He said he was starting there the next day.",
+    "source": "39c2edcc"
+  },
+  "b2-13-reported-questions/sections/3/title": {
+    "text": "Time and place",
+    "source": "19cd7298"
+  },
+  "b2-13-reported-questions/support/0/explanation": {
+    "text": "A question answered with yes or no: [[ob]].",
+    "source": "5970bb71"
+  },
+  "b2-13-reported-questions/support/0/translation": {
+    "text": "She asked me if the job was still open.",
+    "source": "5a072ad0"
+  },
+  "b2-13-reported-questions/support/1/explanation": {
+    "text": "There’s no question word, so we use [[ob]].",
+    "source": "81efee17"
+  },
+  "b2-13-reported-questions/support/1/prompt": {
+    "text": "Complete with one word: [[„Haben Sie Fragen?“ → Er fragte, ___ sie Fragen habe.]]",
+    "source": "8d1fd6a8"
+  },
+  "b2-13-reported-questions/support/10/explanation": {
+    "text": "[[solle]] reports a command.",
+    "source": "246537f0"
+  },
+  "b2-13-reported-questions/support/10/prompt": {
+    "text": "What did he actually say?",
+    "source": "f00ae0ac"
+  },
+  "b2-13-reported-questions/support/11/explanation": {
+    "text": "[[solle]] in second position, and the infinitive at the end.",
+    "source": "73b0adf3"
+  },
+  "b2-13-reported-questions/support/11/translation": {
+    "text": "He told her to call him.",
+    "source": "aee32a2a"
+  },
+  "b2-13-reported-questions/support/12/explanation": {
+    "text": "If we report from another place, the word changes: [[hier → dort]].",
+    "source": "14a76369"
+  },
+  "b2-13-reported-questions/support/12/prompt": {
+    "text": "We’re reporting the words from another place. What does [[hier]] become?",
+    "source": "2307899e"
+  },
+  "b2-13-reported-questions/support/13/explanation": {
+    "text": "We’re reporting the words later: [[heute → an diesem Tag]].",
+    "source": "1a1289bd"
+  },
+  "b2-13-reported-questions/support/13/translation": {
+    "text": "In May he said: “I’m off today.” → He said he was off that day.",
+    "source": "28e0fd0a"
+  },
+  "b2-13-reported-questions/support/14/explanation": {
+    "text": "[[gestern]] is the day before: [[am Tag davor]].",
+    "source": "59f4ab53"
+  },
+  "b2-13-reported-questions/support/14/prompt": {
+    "text": "We’re reporting the words a month later. What does [[gestern]] become?",
+    "source": "8b3a690d"
+  },
+  "b2-13-reported-questions/support/2/explanation": {
+    "text": "[[ob]] first, and the verb [[wohne]] at the end.",
+    "source": "29346b70"
+  },
+  "b2-13-reported-questions/support/2/translation": {
+    "text": "He asked if she lived alone.",
+    "source": "aa229fb2"
+  },
+  "b2-13-reported-questions/support/3/explanation": {
+    "text": "[[ob]] shows a yes/no question.",
+    "source": "aafa8ddd"
+  },
+  "b2-13-reported-questions/support/3/prompt": {
+    "text": "What did she actually say?",
+    "source": "a9b12b5a"
+  },
+  "b2-13-reported-questions/support/4/explanation": {
+    "text": "The question word stays: [[wann]].",
+    "source": "7dc9cc31"
+  },
+  "b2-13-reported-questions/support/4/translation": {
+    "text": "“When does the course start?” → He asked when the course started.",
+    "source": "9cf22e47"
+  },
+  "b2-13-reported-questions/support/5/explanation": {
+    "text": "The verb goes to the end: [[wie sie heiße]].",
+    "source": "4aed38aa"
+  },
+  "b2-13-reported-questions/support/5/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-13-reported-questions/support/6/explanation": {
+    "text": "[[wo]] first, and [[sei]] at the end.",
+    "source": "eeec6df1"
+  },
+  "b2-13-reported-questions/support/6/translation": {
+    "text": "She asked where the office was.",
+    "source": "9f980089"
+  },
+  "b2-13-reported-questions/support/7/explanation": {
+    "text": "The past with [[haben]]: [[gemacht habe]].",
+    "source": "1924e470"
+  },
+  "b2-13-reported-questions/support/7/translation": {
+    "text": "The recruiter asked what she had done so far.",
+    "source": "0ff5bc64"
+  },
+  "b2-13-reported-questions/support/8/explanation": {
+    "text": "A command is reported with [[solle]].",
+    "source": "7cf6eea7"
+  },
+  "b2-13-reported-questions/support/8/translation": {
+    "text": "“Come in!” → He told her to come in.",
+    "source": "d6c438f1"
+  },
+  "b2-13-reported-questions/support/9/explanation": {
+    "text": "The Konjunktiv I of [[sollen]]: [[er solle]].",
+    "source": "9e1463f5"
+  },
+  "b2-13-reported-questions/support/9/prompt": {
+    "text": "Complete: [[„Schreiben Sie mir!“ → Sie sagte, er ___ ihr schreiben.]] (command, sollen)",
+    "source": "3e86f72f"
+  },
+  "b2-13-reported-questions/title": {
+    "text": "Reporting questions and commands",
+    "source": "532de5ad"
+  },
+  "word/aufgeschlossen/exampleTranslation": {
+    "text": "Our team is young and open-minded.",
+    "source": "afde0b22"
+  },
+  "word/aufgeschlossen/meaning": {
+    "text": "open-minded",
+    "source": "8339e629"
+  },
+  "word/belastbar/exampleTranslation": {
+    "text": "You have to be able to work under pressure in a hospital.",
+    "source": "1bee059d"
+  },
+  "word/belastbar/meaning": {
+    "text": "able to work under pressure",
+    "source": "5263216a"
+  },
+  "word/der Personaler/exampleTranslation": {
+    "text": "The recruiter reads many applications every day.",
+    "source": "b00eaa96"
+  },
+  "word/der Personaler/meaning": {
+    "text": "the recruiter, the HR manager",
+    "source": "3c88579c"
+  },
+  "word/der Quereinsteiger/exampleTranslation": {
+    "text": "As a career changer he learned everything on the job.",
+    "source": "52a928be"
+  },
+  "word/der Quereinsteiger/meaning": {
+    "text": "the career changer",
+    "source": "1a712ae5"
+  },
+  "word/der Werdegang/exampleTranslation": {
+    "text": "Please tell us briefly about your career.",
+    "source": "effbafc5"
+  },
+  "word/der Werdegang/meaning": {
+    "text": "the career (history)",
+    "source": "c82c7f0d"
+  },
+  "word/die Absage/exampleTranslation": {
+    "text": "He was sad after the third rejection.",
+    "source": "9709e95a"
+  },
+  "word/die Absage/meaning": {
+    "text": "the rejection",
+    "source": "7accafee"
+  },
+  "word/die Belastbarkeit/exampleTranslation": {
+    "text": "The test checks the applicants’ resilience.",
+    "source": "d50fd9fc"
+  },
+  "word/die Belastbarkeit/meaning": {
+    "text": "the resilience",
+    "source": "dc985466"
+  },
+  "word/die Einarbeitung/exampleTranslation": {
+    "text": "The induction takes about four weeks.",
+    "source": "12fbf2a0"
+  },
+  "word/die Einarbeitung/meaning": {
+    "text": "the induction, the training period",
+    "source": "bfeaa0a8"
+  },
+  "word/die Flexibilität/exampleTranslation": {
+    "text": "The job requires flexibility in working hours.",
+    "source": "35d52156"
+  },
+  "word/die Flexibilität/meaning": {
+    "text": "the flexibility",
+    "source": "8de87a95"
+  },
+  "word/die Gehaltsvorstellung/exampleTranslation": {
+    "text": "Please tell us your salary expectations.",
+    "source": "2070d0eb"
+  },
+  "word/die Gehaltsvorstellung/meaning": {
+    "text": "the salary expectations",
+    "source": "1f96e394"
+  },
+  "word/die Probearbeit/exampleTranslation": {
+    "text": "After the interview came the trial shift in the shop.",
+    "source": "477e37f9"
+  },
+  "word/die Probearbeit/meaning": {
+    "text": "the trial work, the trial shift",
+    "source": "0de6ccec"
+  },
+  "word/die Teamfähigkeit/exampleTranslation": {
+    "text": "Being able to work in a team is very important in this job.",
+    "source": "fa8be48f"
+  },
+  "word/die Teamfähigkeit/meaning": {
+    "text": "the ability to work in a team",
+    "source": "bb107733"
+  },
+  "word/die Zusage/exampleTranslation": {
+    "text": "Yesterday I finally got the job offer.",
+    "source": "79dd9fa3"
+  },
+  "word/die Zusage/meaning": {
+    "text": "the job offer, the acceptance",
+    "source": "f8c344f5"
+  },
+  "word/eigenständig/exampleTranslation": {
+    "text": "She likes working independently.",
+    "source": "81d3a214"
+  },
+  "word/eigenständig/meaning": {
+    "text": "independent, independently",
+    "source": "ee39e441"
+  },
+  "word/teamfähig/exampleTranslation": {
+    "text": "We’re looking for staff who work well in a team.",
+    "source": "3895778f"
+  },
+  "word/teamfähig/meaning": {
+    "text": "good at working in a team",
+    "source": "018df357"
+  }
+}

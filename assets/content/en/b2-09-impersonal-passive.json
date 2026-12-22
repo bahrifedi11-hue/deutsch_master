@@ -1,6 +1,386 @@
 {
+  "b2-09-impersonal-passive/examples/0/translation": {
+    "text": "There was dancing at the party until midnight.",
+    "source": "cefb311d"
+  },
+  "b2-09-impersonal-passive/examples/1/translation": {
+    "text": "There’s a lot of singing here.",
+    "source": "e5ed0243"
+  },
+  "b2-09-impersonal-passive/examples/2/translation": {
+    "text": "The injured man was helped immediately.",
+    "source": "605abe02"
+  },
+  "b2-09-impersonal-passive/examples/3/translation": {
+    "text": "Smoking isn’t allowed in the hall.",
+    "source": "4babab40"
+  },
+  "b2-09-impersonal-passive/examples/4/translation": {
+    "text": "The stage has already been set up.",
+    "source": "39c745eb"
+  },
+  "b2-09-impersonal-passive/exercises/0/explanation": {
+    "text": "Without a subject the verb is always singular: [[wurde]].",
+    "source": "a395d31e"
+  },
+  "b2-09-impersonal-passive/exercises/0/translation": {
+    "text": "There was a lot of dancing at the party.",
+    "source": "f949124f"
+  },
+  "b2-09-impersonal-passive/exercises/1/explanation": {
+    "text": "[[helfen]] takes the Dativ, and the Dativ stays in the Passiv: [[mir]].",
+    "source": "b4a11d9a"
+  },
+  "b2-09-impersonal-passive/exercises/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-09-impersonal-passive/exercises/2/explanation": {
+    "text": "The first position is empty, so [[es]] fills it.",
+    "source": "ffdb674d"
+  },
+  "b2-09-impersonal-passive/exercises/2/translation": {
+    "text": "There was a lot of laughter.",
+    "source": "f19c3b55"
+  },
+  "b2-09-impersonal-passive/exercises/3/explanation": {
+    "text": "The sentence starts with [[heute]], so we don’t need [[es]].",
+    "source": "c4c5c4e8"
+  },
+  "b2-09-impersonal-passive/exercises/3/translation": {
+    "text": "There’s no work today.",
+    "source": "ba774bf1"
+  },
+  "b2-09-impersonal-passive/exercises/4/explanation": {
+    "text": "[[danken]] takes the Dativ: [[dem Arzt]] stays, with the Partizip II at the end.",
+    "source": "9d75ce04"
+  },
+  "b2-09-impersonal-passive/exercises/4/prompt": {
+    "text": "Change to the Passiv: [[Man dankte dem Arzt. → Dem Arzt wurde ___.]]",
+    "source": "6d22b963"
+  },
+  "b2-09-impersonal-passive/quiz/0/translation": {
+    "text": "There’s often singing here in the evenings.",
+    "source": "59047ef5"
+  },
+  "b2-09-impersonal-passive/quiz/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-09-impersonal-passive/quiz/2/translation": {
+    "text": "He didn’t get an answer.",
+    "source": "1ea176ef"
+  },
+  "b2-09-impersonal-passive/quiz/3/prompt": {
+    "text": "Which sentence describes a state?",
+    "source": "0f123519"
+  },
+  "b2-09-impersonal-passive/quiz/4/translation": {
+    "text": "The celebrations went on all night.",
+    "source": "08807371"
+  },
+  "b2-09-impersonal-passive/sections/0/body": {
+    "text": "Even verbs with no Akkusativ object have a Passiv. We talk about the activity, not the people.\nThe verb is always singular: [[wird]] or [[wurde]].",
+    "source": "d7ad859f"
+  },
+  "b2-09-impersonal-passive/sections/0/phrases/0/translation": {
+    "text": "There’s dancing here.",
+    "source": "5dd3aa0e"
+  },
+  "b2-09-impersonal-passive/sections/0/phrases/1/translation": {
+    "text": "There’s no work on Sundays.",
+    "source": "4d949a32"
+  },
+  "b2-09-impersonal-passive/sections/0/title": {
+    "text": "Verbs without an Akkusativ",
+    "source": "be937320"
+  },
+  "b2-09-impersonal-passive/sections/1/body": {
+    "text": "[[es]] only fills the first position. If the sentence starts with another word, [[es]] disappears:",
+    "source": "42512be7"
+  },
+  "b2-09-impersonal-passive/sections/1/phrases/0/translation": {
+    "text": "There was a lot of laughter.",
+    "source": "f19c3b55"
+  },
+  "b2-09-impersonal-passive/sections/1/phrases/1/translation": {
+    "text": "There was a lot of laughter yesterday.",
+    "source": "147f9101"
+  },
+  "b2-09-impersonal-passive/sections/1/title": {
+    "text": "When do we use es?",
+    "source": "f11d3842"
+  },
+  "b2-09-impersonal-passive/sections/2/body": {
+    "text": "The Dativ stays as it is and doesn’t become the subject:",
+    "source": "cf35635c"
+  },
+  "b2-09-impersonal-passive/sections/2/phrases/0/translation": {
+    "text": "I’m being helped.",
+    "source": "9e1c521c"
+  },
+  "b2-09-impersonal-passive/sections/2/phrases/1/translation": {
+    "text": "The guests were thanked.",
+    "source": "51019e52"
+  },
+  "b2-09-impersonal-passive/sections/2/title": {
+    "text": "Verbs with the Dativ",
+    "source": "f737b468"
+  },
+  "b2-09-impersonal-passive/sections/3/body": {
+    "text": "[[werden]] for the action, and [[sein]] for the state after it:",
+    "source": "79e61462"
+  },
+  "b2-09-impersonal-passive/sections/3/phrases/0/translation": {
+    "text": "The door is closed at eight (action).",
+    "source": "83886db2"
+  },
+  "b2-09-impersonal-passive/sections/3/phrases/1/translation": {
+    "text": "The door is closed (state).",
+    "source": "6a7c24a5"
+  },
+  "b2-09-impersonal-passive/sections/3/title": {
+    "text": "Action or state?",
+    "source": "8752cab6"
+  },
+  "b2-09-impersonal-passive/support/0/translation": {
+    "text": "There’s no smoking in this room.",
+    "source": "ef38d2fc"
+  },
+  "b2-09-impersonal-passive/support/1/explanation": {
+    "text": "The activity matters, not the people, and the tense is the present.",
+    "source": "2a7b0978"
+  },
+  "b2-09-impersonal-passive/support/1/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-09-impersonal-passive/support/10/explanation": {
+    "text": "The Dativ [[mir]] in first position, then [[wurde]].",
+    "source": "9b53eb67"
+  },
+  "b2-09-impersonal-passive/support/10/translation": {
+    "text": "I wasn’t told anything.",
+    "source": "45af8b35"
+  },
+  "b2-09-impersonal-passive/support/11/explanation": {
+    "text": "A continuing state, [[seit gestern]]: [[sein]] + Partizip II.",
+    "source": "b728eb3a"
+  },
+  "b2-09-impersonal-passive/support/11/translation": {
+    "text": "You can’t go in, the museum has been closed since yesterday.",
+    "source": "3c9ddc74"
+  },
+  "b2-09-impersonal-passive/support/12/explanation": {
+    "text": "[[werden]] for the action, and [[sein]] for the state.",
+    "source": "5b87f5a9"
+  },
+  "b2-09-impersonal-passive/support/12/prompt": {
+    "text": "Which sentence describes an action?",
+    "source": "86b7ed73"
+  },
+  "b2-09-impersonal-passive/support/13/explanation": {
+    "text": "The action is over and now it’s a state: [[sein]].",
+    "source": "86e1dad5"
+  },
+  "b2-09-impersonal-passive/support/13/prompt": {
+    "text": "Complete with one word: [[Das Fenster wurde geöffnet. Jetzt ___ es offen.]]",
+    "source": "c44cc418"
+  },
+  "b2-09-impersonal-passive/support/14/explanation": {
+    "text": "A state: [[sind]] + Partizip II.",
+    "source": "1effa03b"
+  },
+  "b2-09-impersonal-passive/support/14/translation": {
+    "text": "The seats are already reserved.",
+    "source": "177fa42e"
+  },
+  "b2-09-impersonal-passive/support/2/explanation": {
+    "text": "[[wird]] in second position, and the Partizip II at the end.",
+    "source": "ec97fbba"
+  },
+  "b2-09-impersonal-passive/support/2/translation": {
+    "text": "There’s a lot of phoning in the office.",
+    "source": "e82be1b8"
+  },
+  "b2-09-impersonal-passive/support/3/explanation": {
+    "text": "The past, with no subject: singular [[wurde]].",
+    "source": "283d8686"
+  },
+  "b2-09-impersonal-passive/support/3/prompt": {
+    "text": "Complete with one word: [[Gestern ___ lange diskutiert.]] (Passiv)",
+    "source": "108fe059"
+  },
+  "b2-09-impersonal-passive/support/4/explanation": {
+    "text": "There’s nothing in first position, so we put [[es]].",
+    "source": "e9781f3d"
+  },
+  "b2-09-impersonal-passive/support/4/translation": {
+    "text": "There’s no work today.",
+    "source": "ba774bf1"
+  },
+  "b2-09-impersonal-passive/support/5/explanation": {
+    "text": "[[es]] only fills the first position: [[Heute wird getanzt.]]",
+    "source": "0e5da966"
+  },
+  "b2-09-impersonal-passive/support/5/prompt": {
+    "text": "When does [[es]] disappear?",
+    "source": "ca4f9fe3"
+  },
+  "b2-09-impersonal-passive/support/6/explanation": {
+    "text": "[[es]] in first position, and the Partizip II at the end.",
+    "source": "268c6f2f"
+  },
+  "b2-09-impersonal-passive/support/6/translation": {
+    "text": "There’s too much talking.",
+    "source": "9a0c578e"
+  },
+  "b2-09-impersonal-passive/support/7/explanation": {
+    "text": "[[helfen]] takes the Dativ, and the plural in the Dativ is [[den Kindern]].",
+    "source": "1c5cecdf"
+  },
+  "b2-09-impersonal-passive/support/7/translation": {
+    "text": "The children were helped.",
+    "source": "c7b860e4"
+  },
+  "b2-09-impersonal-passive/support/8/explanation": {
+    "text": "The Dativ [[uns]] stays, and the verb is singular: [[wird]].",
+    "source": "a1e33e8c"
+  },
+  "b2-09-impersonal-passive/support/8/prompt": {
+    "text": "Put the sentence into the Passiv.",
+    "source": "0bd7ec50"
+  },
+  "b2-09-impersonal-passive/support/9/explanation": {
+    "text": "[[glauben]] takes the Dativ for people: [[ihr]] stays as it is.",
+    "source": "f22b0cb5"
+  },
+  "b2-09-impersonal-passive/support/9/prompt": {
+    "text": "Complete with the pronoun: [[Man glaubte ihr nicht. → ___ wurde nicht geglaubt.]]",
+    "source": "246ef7af"
+  },
   "b2-09-impersonal-passive/title": {
     "text": "The passive without a subject",
     "source": "102bf1ba"
+  },
+  "word/auftreten/exampleTranslation": {
+    "text": "Three bands are performing tonight.",
+    "source": "e94a85b5"
+  },
+  "word/auftreten/meaning": {
+    "text": "to perform (on stage)",
+    "source": "89da09e1"
+  },
+  "word/ausgelassen/exampleTranslation": {
+    "text": "The guests partied exuberantly until morning.",
+    "source": "f5144c54"
+  },
+  "word/ausgelassen/meaning": {
+    "text": "exuberant",
+    "source": "09b2ac4b"
+  },
+  "word/das Brauchtum/exampleTranslation": {
+    "text": "The club keeps up the region’s customs.",
+    "source": "b2ea52a1"
+  },
+  "word/das Brauchtum/meaning": {
+    "text": "the customs, the folk traditions",
+    "source": "7531c29d"
+  },
+  "word/das Festival/exampleTranslation": {
+    "text": "The festival lasts three days.",
+    "source": "792d5857"
+  },
+  "word/das Festival/meaning": {
+    "text": "the festival",
+    "source": "43e0e192"
+  },
+  "word/der Andrang/exampleTranslation": {
+    "text": "There was a big crowd at the entrance.",
+    "source": "254eb9e9"
+  },
+  "word/der Andrang/meaning": {
+    "text": "the crush, the rush (of people)",
+    "source": "f760f217"
+  },
+  "word/der Auftritt/exampleTranslation": {
+    "text": "The singer is always nervous before a performance.",
+    "source": "eb05bc79"
+  },
+  "word/der Auftritt/meaning": {
+    "text": "the (stage) performance",
+    "source": "53292c79"
+  },
+  "word/der Festwagen/exampleTranslation": {
+    "text": "The children are waving from the float.",
+    "source": "900e9bda"
+  },
+  "word/der Festwagen/meaning": {
+    "text": "the float (in a parade)",
+    "source": "90c5a77f"
+  },
+  "word/der Trubel/exampleTranslation": {
+    "text": "After all the hustle and bustle she looked for a quiet place.",
+    "source": "1bba05e2"
+  },
+  "word/der Trubel/meaning": {
+    "text": "the hustle and bustle",
+    "source": "f6d16e11"
+  },
+  "word/der Umzugswagen/exampleTranslation": {
+    "text": "The removal van is outside the front door.",
+    "source": "37e8c79e"
+  },
+  "word/der Umzugswagen/meaning": {
+    "text": "the removal van",
+    "source": "304c00f9"
+  },
+  "word/der Veranstalter/exampleTranslation": {
+    "text": "The organiser has sold a thousand tickets.",
+    "source": "310b6686"
+  },
+  "word/der Veranstalter/meaning": {
+    "text": "the organiser (of events)",
+    "source": "2c5157be"
+  },
+  "word/feierlich/exampleTranslation": {
+    "text": "The opening was very ceremonial.",
+    "source": "413230fa"
+  },
+  "word/feierlich/meaning": {
+    "text": "ceremonial, solemn",
+    "source": "0b296cd1"
+  },
+  "word/musizieren/exampleTranslation": {
+    "text": "They often play music together in the evening.",
+    "source": "657fc9fe"
+  },
+  "word/musizieren/meaning": {
+    "text": "to make music",
+    "source": "103d55d3"
+  },
+  "word/sich verkleiden/exampleTranslation": {
+    "text": "He’s dressing up as a pirate for carnival.",
+    "source": "44f0579e"
+  },
+  "word/sich verkleiden/meaning": {
+    "text": "to dress up (in costume)",
+    "source": "912bfeee"
+  },
+  "word/traditionell/exampleTranslation": {
+    "text": "The food at the festival is traditional.",
+    "source": "8f679f40"
+  },
+  "word/traditionell/meaning": {
+    "text": "traditional",
+    "source": "f85a50c4"
+  },
+  "word/veranstalten/exampleTranslation": {
+    "text": "The town holds a big festival every year.",
+    "source": "f81edd0c"
+  },
+  "word/veranstalten/meaning": {
+    "text": "to organise, to hold (an event)",
+    "source": "ef0853c7"
   }
 }

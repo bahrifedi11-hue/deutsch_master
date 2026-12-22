@@ -1,6 +1,390 @@
 {
+  "b2-08-lassen-sich/examples/0/translation": {
+    "text": "The heating can be controlled with your phone.",
+    "source": "0b5d8802"
+  },
+  "b2-08-lassen-sich/examples/1/translation": {
+    "text": "The old program could no longer be opened.",
+    "source": "2128144c"
+  },
+  "b2-08-lassen-sich/examples/2/translation": {
+    "text": "This water isn’t drinkable.",
+    "source": "7df43fe1"
+  },
+  "b2-08-lassen-sich/examples/3/translation": {
+    "text": "Mistakes like that can hardly be avoided.",
+    "source": "0a354aee"
+  },
+  "b2-08-lassen-sich/examples/4/translation": {
+    "text": "The password can be changed at any time.",
+    "source": "ae559055"
+  },
+  "b2-08-lassen-sich/exercises/0/explanation": {
+    "text": "The structure [[sich lassen]] + infinitive: [[lässt sich … schließen]].",
+    "source": "fbb72642"
+  },
+  "b2-08-lassen-sich/exercises/0/translation": {
+    "text": "The door won’t close.",
+    "source": "75165d64"
+  },
+  "b2-08-lassen-sich/exercises/1/explanation": {
+    "text": "[[lässt sich]] = can. Without [[sich]] the sentence is wrong, and [[muss]] means “must”.",
+    "source": "9f56c71c"
+  },
+  "b2-08-lassen-sich/exercises/1/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-08-lassen-sich/exercises/2/explanation": {
+    "text": "The stem [[ess-]] with [[-bar]] = can be eaten.",
+    "source": "052f7e5b"
+  },
+  "b2-08-lassen-sich/exercises/2/translation": {
+    "text": "This mushroom is poisonous, it isn’t edible.",
+    "source": "70bafdd7"
+  },
+  "b2-08-lassen-sich/exercises/3/explanation": {
+    "text": "[[lässt sich]], then the infinitive [[steuern]] at the end without [[zu]].",
+    "source": "75e6d22c"
+  },
+  "b2-08-lassen-sich/exercises/3/translation": {
+    "text": "The light can be controlled automatically.",
+    "source": "091d0d62"
+  },
+  "b2-08-lassen-sich/exercises/4/explanation": {
+    "text": "The stem [[bezahl-]] with [[-bar]].",
+    "source": "b06110c4"
+  },
+  "b2-08-lassen-sich/exercises/4/prompt": {
+    "text": "Write the adjective from [[bezahlen]] with [[-bar]]: [[Die Miete ist hoch, aber noch ___.]]",
+    "source": "584e0904"
+  },
+  "b2-08-lassen-sich/quiz/0/translation": {
+    "text": "The problem can be solved quickly.",
+    "source": "50efc71d"
+  },
+  "b2-08-lassen-sich/quiz/1/prompt": {
+    "text": "Which adjective means “can be avoided”?",
+    "source": "0c02d8d1"
+  },
+  "b2-08-lassen-sich/quiz/2/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-08-lassen-sich/quiz/3/translation": {
+    "text": "The computer wouldn’t start yesterday.",
+    "source": "d410a36a"
+  },
+  "b2-08-lassen-sich/quiz/4/translation": {
+    "text": "The window is easy to open.",
+    "source": "74c320a9"
+  },
+  "b2-08-lassen-sich/sections/0/body": {
+    "text": "It means “can be done”. The subject is the thing, and the infinitive is at the end without [[zu]].\nIn the past: [[ließ sich]] for the singular and [[ließen sich]] for the plural.",
+    "source": "d61f4ffb"
+  },
+  "b2-08-lassen-sich/sections/0/phrases/0/translation": {
+    "text": "The window can be opened.",
+    "source": "b6daa155"
+  },
+  "b2-08-lassen-sich/sections/0/phrases/1/translation": {
+    "text": "The devices can be connected easily.",
+    "source": "7e350cdd"
+  },
+  "b2-08-lassen-sich/sections/0/title": {
+    "text": "The structure sich lassen + infinitive",
+    "source": "7eab9051"
+  },
+  "b2-08-lassen-sich/sections/1/body": {
+    "text": "The verb stem with [[-bar]] gives an adjective meaning “-able, can be …”:",
+    "source": "ad8a2f86"
+  },
+  "b2-08-lassen-sich/sections/1/phrases/0/translation": {
+    "text": "The mistake is avoidable.",
+    "source": "3d6181c4"
+  },
+  "b2-08-lassen-sich/sections/1/phrases/1/translation": {
+    "text": "The battery is replaceable.",
+    "source": "7330c23f"
+  },
+  "b2-08-lassen-sich/sections/1/title": {
+    "text": "The suffix -bar",
+    "source": "1845ce76"
+  },
+  "b2-08-lassen-sich/sections/2/body": {
+    "text": "They all mean that the problem can be solved:",
+    "source": "220cbdbf"
+  },
+  "b2-08-lassen-sich/sections/2/phrases/0/translation": {
+    "text": "The problem can be solved.",
+    "source": "1ddf5f9d"
+  },
+  "b2-08-lassen-sich/sections/2/phrases/1/translation": {
+    "text": "The problem can be solved.",
+    "source": "1ddf5f9d"
+  },
+  "b2-08-lassen-sich/sections/2/phrases/2/translation": {
+    "text": "The problem can be solved.",
+    "source": "1ddf5f9d"
+  },
+  "b2-08-lassen-sich/sections/2/phrases/3/translation": {
+    "text": "The problem is solvable.",
+    "source": "1305a767"
+  },
+  "b2-08-lassen-sich/sections/2/title": {
+    "text": "Four structures, one meaning",
+    "source": "f22587d7"
+  },
+  "b2-08-lassen-sich/sections/3/body": {
+    "text": "If the subject is a person who gets someone else to do a job, the meaning is different:",
+    "source": "5dc20fda"
+  },
+  "b2-08-lassen-sich/sections/3/phrases/0/translation": {
+    "text": "I’m having my phone repaired.",
+    "source": "f75a1a4d"
+  },
+  "b2-08-lassen-sich/sections/3/title": {
+    "text": "Careful: another meaning of lassen",
+    "source": "167002ac"
+  },
+  "b2-08-lassen-sich/support/0/explanation": {
+    "text": "The subject is plural: [[lassen sich]].",
+    "source": "39d9c1da"
+  },
+  "b2-08-lassen-sich/support/0/translation": {
+    "text": "The photos are easy to send.",
+    "source": "386ab855"
+  },
+  "b2-08-lassen-sich/support/1/explanation": {
+    "text": "After [[sich lassen]] the infinitive has no [[zu]].",
+    "source": "7fdd4767"
+  },
+  "b2-08-lassen-sich/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-08-lassen-sich/support/10/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-08-lassen-sich/support/11/explanation": {
+    "text": "After [[lässt sich]] comes the infinitive: [[übersetzen]].",
+    "source": "ca7c9b78"
+  },
+  "b2-08-lassen-sich/support/11/prompt": {
+    "text": "Complete with one word: [[Das Wort kann übersetzt werden. → Das Wort lässt sich ___.]]",
+    "source": "b33115b4"
+  },
+  "b2-08-lassen-sich/support/12/explanation": {
+    "text": "[[früher]] is the past, and the subject is plural: [[ließen]].",
+    "source": "1166649c"
+  },
+  "b2-08-lassen-sich/support/12/translation": {
+    "text": "In the past the devices couldn’t be connected.",
+    "source": "768528fc"
+  },
+  "b2-08-lassen-sich/support/13/explanation": {
+    "text": "[[lassen]] is an irregular verb: [[ließ]].",
+    "source": "96bfabf2"
+  },
+  "b2-08-lassen-sich/support/13/prompt": {
+    "text": "What is the past of [[es lässt sich ändern]]?",
+    "source": "e434f100"
+  },
+  "b2-08-lassen-sich/support/14/explanation": {
+    "text": "[[ließ sich]], then [[nicht]], then the infinitive.",
+    "source": "091faa39"
+  },
+  "b2-08-lassen-sich/support/14/translation": {
+    "text": "The engine wouldn’t start.",
+    "source": "06f3e5cc"
+  },
+  "b2-08-lassen-sich/support/2/explanation": {
+    "text": "[[nicht]] before the infinitive at the end.",
+    "source": "0e3f5d53"
+  },
+  "b2-08-lassen-sich/support/2/translation": {
+    "text": "The appointment can’t be postponed.",
+    "source": "2e21e897"
+  },
+  "b2-08-lassen-sich/support/3/explanation": {
+    "text": "The subject is singular: [[lässt sich]].",
+    "source": "11825bec"
+  },
+  "b2-08-lassen-sich/support/3/prompt": {
+    "text": "Complete with one word: [[Man kann das Sofa nicht waschen. → Das Sofa ___ sich nicht waschen.]]",
+    "source": "d13edf42"
+  },
+  "b2-08-lassen-sich/support/4/explanation": {
+    "text": "The stem [[hör-]] with [[-bar]] = audible.",
+    "source": "3f257a79"
+  },
+  "b2-08-lassen-sich/support/4/translation": {
+    "text": "The sound was very quiet and hardly audible.",
+    "source": "2535352c"
+  },
+  "b2-08-lassen-sich/support/5/explanation": {
+    "text": "[[brauchbar]] = usable.",
+    "source": "a5348ae9"
+  },
+  "b2-08-lassen-sich/support/5/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-08-lassen-sich/support/6/explanation": {
+    "text": "The stem [[liefer-]] with [[-bar]].",
+    "source": "0d49700f"
+  },
+  "b2-08-lassen-sich/support/6/prompt": {
+    "text": "Write the adjective from [[liefern]] with [[-bar]]: [[Das Buch ist sofort ___.]]",
+    "source": "38ce443b"
+  },
+  "b2-08-lassen-sich/support/7/explanation": {
+    "text": "The adjective is at the end of the sentence, after [[nicht]].",
+    "source": "7cf17587"
+  },
+  "b2-08-lassen-sich/support/7/translation": {
+    "text": "Unfortunately this battery isn’t replaceable.",
+    "source": "eff7241b"
+  },
+  "b2-08-lassen-sich/support/8/explanation": {
+    "text": "[[ich lasse]]: someone else repairs the car for me. The other two sentences mean “can”.",
+    "source": "117acef4"
+  },
+  "b2-08-lassen-sich/support/8/prompt": {
+    "text": "Which sentence has a different meaning?",
+    "source": "0b1e2ac3"
+  },
+  "b2-08-lassen-sich/support/9/explanation": {
+    "text": "[[-bar]] expresses possibility: [[kann]].",
+    "source": "8b34f288"
+  },
+  "b2-08-lassen-sich/support/9/translation": {
+    "text": "“Die Schrift ist lesbar” means: it can be read.",
+    "source": "cc7bdc22"
+  },
   "b2-08-lassen-sich/title": {
     "text": "An alternative to the passive: sich lassen and the suffix -bar",
     "source": "55178bd6"
+  },
+  "word/ausgereift/exampleTranslation": {
+    "text": "The technology isn’t fully developed yet.",
+    "source": "e003c8ac"
+  },
+  "word/ausgereift/meaning": {
+    "text": "fully developed, mature",
+    "source": "032da894"
+  },
+  "word/austauschbar/exampleTranslation": {
+    "text": "The battery in this phone is replaceable.",
+    "source": "7edda54a"
+  },
+  "word/austauschbar/meaning": {
+    "text": "replaceable",
+    "source": "2cf7ca8b"
+  },
+  "word/automatisieren/exampleTranslation": {
+    "text": "Many jobs in the factory have been automated.",
+    "source": "d4b9688d"
+  },
+  "word/automatisieren/meaning": {
+    "text": "to automate",
+    "source": "17a1632d"
+  },
+  "word/beheben/exampleTranslation": {
+    "text": "The technician fixed the fault quickly.",
+    "source": "d0d73d91"
+  },
+  "word/beheben/meaning": {
+    "text": "to fix (a fault)",
+    "source": "4f9fc21b"
+  },
+  "word/der Datenschutz/exampleTranslation": {
+    "text": "The company makes no compromises on data protection.",
+    "source": "d2ffa94c"
+  },
+  "word/der Datenschutz/meaning": {
+    "text": "the data protection",
+    "source": "5cdb9951"
+  },
+  "word/der Sensor/exampleTranslation": {
+    "text": "A sensor measures the temperature in the room.",
+    "source": "b9520bd2"
+  },
+  "word/der Sensor/meaning": {
+    "text": "the sensor",
+    "source": "afdd9a2c"
+  },
+  "word/die Benutzeroberfläche/exampleTranslation": {
+    "text": "The new user interface is clear.",
+    "source": "b1060253"
+  },
+  "word/die Benutzeroberfläche/meaning": {
+    "text": "the user interface",
+    "source": "da9432b2"
+  },
+  "word/die Fernbedienung/exampleTranslation": {
+    "text": "Where’s the remote control for the TV?",
+    "source": "463f83c7"
+  },
+  "word/die Fernbedienung/meaning": {
+    "text": "the remote control",
+    "source": "7e33b9b5"
+  },
+  "word/die Steuerung/exampleTranslation": {
+    "text": "The machine is simple to control.",
+    "source": "e60086fa"
+  },
+  "word/die Steuerung/meaning": {
+    "text": "the control (system)",
+    "source": "61db5d56"
+  },
+  "word/die Vernetzung/exampleTranslation": {
+    "text": "Networking the devices saves energy.",
+    "source": "c8aafb75"
+  },
+  "word/die Vernetzung/meaning": {
+    "text": "the networking",
+    "source": "9c4a4a2a"
+  },
+  "word/steuerbar/exampleTranslation": {
+    "text": "The lamp can be controlled by app.",
+    "source": "ea5d5fdf"
+  },
+  "word/steuerbar/meaning": {
+    "text": "controllable",
+    "source": "658e827d"
+  },
+  "word/steuern/exampleTranslation": {
+    "text": "She controls the heating while she’s out.",
+    "source": "9d803026"
+  },
+  "word/steuern/meaning": {
+    "text": "to control, to steer",
+    "source": "2c96661b"
+  },
+  "word/vermeidbar/exampleTranslation": {
+    "text": "This accident could easily have been avoided.",
+    "source": "5d1be5c2"
+  },
+  "word/vermeidbar/meaning": {
+    "text": "avoidable",
+    "source": "b6adfaa2"
+  },
+  "word/vernetzt/exampleTranslation": {
+    "text": "All the devices in this house are connected.",
+    "source": "76860217"
+  },
+  "word/vernetzt/meaning": {
+    "text": "networked, connected",
+    "source": "3309f6fe"
+  },
+  "word/verschlüsseln/exampleTranslation": {
+    "text": "The app encrypts all messages.",
+    "source": "6fab2f3f"
+  },
+  "word/verschlüsseln/meaning": {
+    "text": "to encrypt",
+    "source": "23bc4b7d"
   }
 }

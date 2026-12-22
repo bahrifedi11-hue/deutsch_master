@@ -1,0 +1,414 @@
+{
+  "b2-53-formal-complaint-two/examples/0/translation": {
+    "text": "Dear Sir or Madam,",
+    "source": "6a109912"
+  },
+  "b2-53-formal-complaint-two/examples/1/translation": {
+    "text": "I am writing with reference to my booking of 2 June.",
+    "source": "85692a36"
+  },
+  "b2-53-formal-complaint-two/examples/2/translation": {
+    "text": "The room did not match the description in the brochure.",
+    "source": "5e09da43"
+  },
+  "b2-53-formal-complaint-two/examples/3/translation": {
+    "text": "I therefore demand compensation of 200 euros.",
+    "source": "402e39b1"
+  },
+  "b2-53-formal-complaint-two/examples/4/translation": {
+    "text": "Yours faithfully",
+    "source": "664f7c94"
+  },
+  "b2-53-formal-complaint-two/exercises/0/explanation": {
+    "text": "A standard opening: [[Hiermit beschwere ich mich über …]]",
+    "source": "766ba6e6"
+  },
+  "b2-53-formal-complaint-two/exercises/0/translation": {
+    "text": "I am writing to complain about the delay.",
+    "source": "01b45354"
+  },
+  "b2-53-formal-complaint-two/exercises/1/explanation": {
+    "text": "The phrase is fixed: [[sich gezwungen sehen]].",
+    "source": "bd31dc10"
+  },
+  "b2-53-formal-complaint-two/exercises/1/translation": {
+    "text": "I am forced to involve a lawyer.",
+    "source": "430fdf8e"
+  },
+  "b2-53-formal-complaint-two/exercises/2/explanation": {
+    "text": "In a formal complaint we use the Passiv, without insults.",
+    "source": "7394c7d6"
+  },
+  "b2-53-formal-complaint-two/exercises/2/prompt": {
+    "text": "Which sentence is objective?",
+    "source": "ae18b499"
+  },
+  "b2-53-formal-complaint-two/exercises/3/explanation": {
+    "text": "The formal verb [[erfolgte]] second, then the time.",
+    "source": "1c5f2395"
+  },
+  "b2-53-formal-complaint-two/exercises/3/translation": {
+    "text": "The repair only took place in May.",
+    "source": "27884870"
+  },
+  "b2-53-formal-complaint-two/exercises/4/explanation": {
+    "text": "The deadline with [[bis zum]] + the date.",
+    "source": "a2227e98"
+  },
+  "b2-53-formal-complaint-two/exercises/4/prompt": {
+    "text": "Complete with one word: [[Bitte überweisen Sie das Geld ___ zum 30. April.]] (the deadline)",
+    "source": "8e6e04a9"
+  },
+  "b2-53-formal-complaint-two/quiz/0/answer": {
+    "text": "the reason for writing",
+    "source": "7302a4c1"
+  },
+  "b2-53-formal-complaint-two/quiz/0/distractors/0": {
+    "text": "the threat of going to court",
+    "source": "40752b64"
+  },
+  "b2-53-formal-complaint-two/quiz/0/distractors/1": {
+    "text": "the deadline",
+    "source": "a8981091"
+  },
+  "b2-53-formal-complaint-two/quiz/0/prompt": {
+    "text": "What do we write first in a complaint?",
+    "source": "c05986d5"
+  },
+  "b2-53-formal-complaint-two/quiz/1/translation": {
+    "text": "Otherwise I will be forced to take legal action.",
+    "source": "fc6364ac"
+  },
+  "b2-53-formal-complaint-two/quiz/2/prompt": {
+    "text": "Which sentence is the firmest?",
+    "source": "6807341a"
+  },
+  "b2-53-formal-complaint-two/quiz/3/translation": {
+    "text": "The delivery took place two weeks late.",
+    "source": "f6568679"
+  },
+  "b2-53-formal-complaint-two/quiz/4/translation": {
+    "text": "My letters have not been answered so far.",
+    "source": "9214340d"
+  },
+  "b2-53-formal-complaint-two/sections/0/body": {
+    "text": "Reason for writing → what happened → the consequences → the request → the deadline:",
+    "source": "0f3f58ca"
+  },
+  "b2-53-formal-complaint-two/sections/0/phrases/0/translation": {
+    "text": "I am writing to complain about the condition of my flat.",
+    "source": "f0355bf6"
+  },
+  "b2-53-formal-complaint-two/sections/0/phrases/1/translation": {
+    "text": "Please repair the damage by 15 March.",
+    "source": "f4f37939"
+  },
+  "b2-53-formal-complaint-two/sections/0/title": {
+    "text": "The structure",
+    "source": "01b24214"
+  },
+  "b2-53-formal-complaint-two/sections/1/body": {
+    "text": "We start politely and become firmer if necessary:",
+    "source": "9c099b83"
+  },
+  "b2-53-formal-complaint-two/sections/1/phrases/0/translation": {
+    "text": "I would ask you to solve the problem.",
+    "source": "ddfa4a61"
+  },
+  "b2-53-formal-complaint-two/sections/1/phrases/1/translation": {
+    "text": "I expect an answer by Friday.",
+    "source": "6bb9205e"
+  },
+  "b2-53-formal-complaint-two/sections/1/phrases/2/translation": {
+    "text": "Otherwise I will be forced to take legal action.",
+    "source": "fc6364ac"
+  },
+  "b2-53-formal-complaint-two/sections/1/title": {
+    "text": "Getting firmer step by step",
+    "source": "f5587883"
+  },
+  "b2-53-formal-complaint-two/sections/2/body": {
+    "text": "Nominalstil and Passiv instead of direct accusations. [[erfolgen]] is a formal verb meaning “to take place”:",
+    "source": "23278906"
+  },
+  "b2-53-formal-complaint-two/sections/2/phrases/0/translation": {
+    "text": "Delivery only took place after three weeks.",
+    "source": "3b0712f5"
+  },
+  "b2-53-formal-complaint-two/sections/2/phrases/1/translation": {
+    "text": "My calls were not answered.",
+    "source": "60ec63de"
+  },
+  "b2-53-formal-complaint-two/sections/2/title": {
+    "text": "An objective style",
+    "source": "89068f67"
+  },
+  "b2-53-formal-complaint-two/sections/3/body": {
+    "text": "No insults, not too many exclamation marks and no exaggerated feelings. We write [[Sie, Ihnen, Ihr]] with a capital letter:",
+    "source": "14299484"
+  },
+  "b2-53-formal-complaint-two/sections/3/phrases/0/translation": {
+    "text": "Unfortunately the service was not satisfactory.",
+    "source": "dec8eeda"
+  },
+  "b2-53-formal-complaint-two/sections/3/title": {
+    "text": "What to avoid",
+    "source": "1924e8a2"
+  },
+  "b2-53-formal-complaint-two/support/0/answer": {
+    "text": "reason – what happened – request – deadline",
+    "source": "eae09693"
+  },
+  "b2-53-formal-complaint-two/support/0/distractors/0": {
+    "text": "deadline – greeting – reason – request",
+    "source": "e889690a"
+  },
+  "b2-53-formal-complaint-two/support/0/distractors/1": {
+    "text": "request – deadline – what happened – reason",
+    "source": "74ba7629"
+  },
+  "b2-53-formal-complaint-two/support/0/explanation": {
+    "text": "We explain the reason and what happened before making a request.",
+    "source": "18736001"
+  },
+  "b2-53-formal-complaint-two/support/0/prompt": {
+    "text": "What is the correct order?",
+    "source": "fe4c4b8b"
+  },
+  "b2-53-formal-complaint-two/support/1/explanation": {
+    "text": "The deadline with [[bis zum]].",
+    "source": "fb94337a"
+  },
+  "b2-53-formal-complaint-two/support/1/prompt": {
+    "text": "Which sentence is a request with a deadline?",
+    "source": "d1436c36"
+  },
+  "b2-53-formal-complaint-two/support/10/explanation": {
+    "text": "No insults in a formal letter.",
+    "source": "a91099d0"
+  },
+  "b2-53-formal-complaint-two/support/10/prompt": {
+    "text": "Which word doesn’t belong in a formal complaint?",
+    "source": "f30a7bbc"
+  },
+  "b2-53-formal-complaint-two/support/11/explanation": {
+    "text": "Passiv: [[wurde]] second, and [[behoben]] at the end.",
+    "source": "9aa2d12d"
+  },
+  "b2-53-formal-complaint-two/support/11/translation": {
+    "text": "The damage was not repaired.",
+    "source": "0c8a663b"
+  },
+  "b2-53-formal-complaint-two/support/12/explanation": {
+    "text": "The formal “you” with a capital letter: [[Ihnen, Ihre]].",
+    "source": "e353d398"
+  },
+  "b2-53-formal-complaint-two/support/12/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-53-formal-complaint-two/support/13/explanation": {
+    "text": "The formal “you” with a capital letter: [[Sie]].",
+    "source": "47e08de7"
+  },
+  "b2-53-formal-complaint-two/support/13/translation": {
+    "text": "Can you refund my money?",
+    "source": "c21ca927"
+  },
+  "b2-53-formal-complaint-two/support/14/explanation": {
+    "text": "The formal “you” with a capital letter, and [[mit]] with the Dativ: [[Ihrem]].",
+    "source": "6fddb5bf"
+  },
+  "b2-53-formal-complaint-two/support/14/translation": {
+    "text": "I’d like to speak to your boss, Mr Kunz.",
+    "source": "0296a20f"
+  },
+  "b2-53-formal-complaint-two/support/2/explanation": {
+    "text": "The formal phrase: [[sich beziehen auf]].",
+    "source": "8ab13a8a"
+  },
+  "b2-53-formal-complaint-two/support/2/translation": {
+    "text": "I refer to your letter of 4 March.",
+    "source": "a51b93f6"
+  },
+  "b2-53-formal-complaint-two/support/3/explanation": {
+    "text": "The ending of a formal letter: [[Mit freundlichen Grüßen]].",
+    "source": "b72f55c2"
+  },
+  "b2-53-formal-complaint-two/support/3/prompt": {
+    "text": "Complete with one word: [[Mit freundlichen ___]]",
+    "source": "ebca856e"
+  },
+  "b2-53-formal-complaint-two/support/4/explanation": {
+    "text": "[[Ich bitte Sie]] is the first, polite step.",
+    "source": "01bf31b3"
+  },
+  "b2-53-formal-complaint-two/support/4/prompt": {
+    "text": "Which sentence is the most polite?",
+    "source": "a8c77a87"
+  },
+  "b2-53-formal-complaint-two/support/5/explanation": {
+    "text": "[[erwarten]] with the Akkusativ: a firmer request.",
+    "source": "6ca4ca6c"
+  },
+  "b2-53-formal-complaint-two/support/5/translation": {
+    "text": "I expect a quick solution from you.",
+    "source": "c07541e9"
+  },
+  "b2-53-formal-complaint-two/support/6/explanation": {
+    "text": "We start politely and become firmer.",
+    "source": "5c7f8439"
+  },
+  "b2-53-formal-complaint-two/support/6/prompt": {
+    "text": "Order from the most polite to the firmest:",
+    "source": "ebeeac5e"
+  },
+  "b2-53-formal-complaint-two/support/7/explanation": {
+    "text": "The expression: [[sich gezwungen sehen]].",
+    "source": "9ccbeb72"
+  },
+  "b2-53-formal-complaint-two/support/7/prompt": {
+    "text": "Complete with a verb: [[Ich ___ mich gezwungen, den Vertrag zu kündigen.]]",
+    "source": "d74d35bb"
+  },
+  "b2-53-formal-complaint-two/support/8/explanation": {
+    "text": "The Passiv describes what happened without a direct accusation.",
+    "source": "086854f5"
+  },
+  "b2-53-formal-complaint-two/support/8/prompt": {
+    "text": "Change into objective style:",
+    "source": "dbb1d83e"
+  },
+  "b2-53-formal-complaint-two/support/9/explanation": {
+    "text": "[[erfolgen]] takes [[sein]] in the Perfekt: [[ist erfolgt]].",
+    "source": "e1e18b3c"
+  },
+  "b2-53-formal-complaint-two/support/9/translation": {
+    "text": "There has been no answer to this day.",
+    "source": "7e1e51b6"
+  },
+  "b2-53-formal-complaint-two/title": {
+    "text": "A formal complaint: firm and polite",
+    "source": "a01d33a6"
+  },
+  "word/beanstanden/exampleTranslation": {
+    "text": "You can query the bill within a week.",
+    "source": "e570f4fa"
+  },
+  "word/beanstanden/meaning": {
+    "text": "to query, to complain about (goods, a bill)",
+    "source": "c7483138"
+  },
+  "word/bemängeln/exampleTranslation": {
+    "text": "The guest complained about the cleanliness.",
+    "source": "9074b4b7"
+  },
+  "word/bemängeln/meaning": {
+    "text": "to find fault with",
+    "source": "099f0c17"
+  },
+  "word/der Beschwerdebrief/exampleTranslation": {
+    "text": "There was no reply to my letter of complaint.",
+    "source": "1520c7cf"
+  },
+  "word/der Beschwerdebrief/meaning": {
+    "text": "the letter of complaint",
+    "source": "c172704f"
+  },
+  "word/der Rechtsanwalt/exampleTranslation": {
+    "text": "My solicitor is checking the contract at the moment.",
+    "source": "a3026e71"
+  },
+  "word/der Rechtsanwalt/meaning": {
+    "text": "the lawyer, the solicitor (male)",
+    "source": "ec5c95c4"
+  },
+  "word/die Beanstandung/exampleTranslation": {
+    "text": "If you have any complaints, please call.",
+    "source": "949ef16d"
+  },
+  "word/die Beanstandung/meaning": {
+    "text": "the complaint (about a fault)",
+    "source": "c3a60012"
+  },
+  "word/die Mietminderung/exampleTranslation": {
+    "text": "He is demanding a rent reduction because of the mould.",
+    "source": "05b1471d"
+  },
+  "word/die Mietminderung/meaning": {
+    "text": "the rent reduction",
+    "source": "09bd7682"
+  },
+  "word/die Nachbesserung/exampleTranslation": {
+    "text": "The customer has a right to have the defect put right.",
+    "source": "fca2f92b"
+  },
+  "word/die Nachbesserung/meaning": {
+    "text": "the repair of defects",
+    "source": "f03b0b46"
+  },
+  "word/die Rechtsanwältin/exampleTranslation": {
+    "text": "The solicitor won the case.",
+    "source": "62d612ea"
+  },
+  "word/die Rechtsanwältin/meaning": {
+    "text": "the lawyer, the solicitor (female)",
+    "source": "06a3ef7f"
+  },
+  "word/die Zumutung/exampleTranslation": {
+    "text": "This noise is unbearable!",
+    "source": "d71db420"
+  },
+  "word/die Zumutung/meaning": {
+    "text": "the unreasonable demand, the imposition",
+    "source": "40d423c1"
+  },
+  "word/entschädigen/exampleTranslation": {
+    "text": "The airline has to compensate the travellers.",
+    "source": "1c3c134b"
+  },
+  "word/entschädigen/meaning": {
+    "text": "to compensate",
+    "source": "e3312481"
+  },
+  "word/erfolgen/exampleTranslation": {
+    "text": "Payment is made at the end of the month.",
+    "source": "a10ecfa7"
+  },
+  "word/erfolgen/meaning": {
+    "text": "to take place (formal)",
+    "source": "1863b64a"
+  },
+  "word/rechtliche Schritte/exampleTranslation": {
+    "text": "Legal action is always the last resort.",
+    "source": "c3cefb40"
+  },
+  "word/rechtliche Schritte/meaning": {
+    "text": "the legal action",
+    "source": "04da5c33"
+  },
+  "word/sich gezwungen sehen/exampleTranslation": {
+    "text": "We could be forced to end the contract.",
+    "source": "7108e9d1"
+  },
+  "word/sich gezwungen sehen/meaning": {
+    "text": "to be forced (to), to have no choice (but to)",
+    "source": "fdd73df6"
+  },
+  "word/unzumutbar/exampleTranslation": {
+    "text": "Without heating the flat is unfit to live in during winter.",
+    "source": "798735bb"
+  },
+  "word/unzumutbar/meaning": {
+    "text": "unreasonable, unacceptable",
+    "source": "249629c4"
+  },
+  "word/zumutbar/exampleTranslation": {
+    "text": "A journey of 30 minutes is reasonable.",
+    "source": "9ccef336"
+  },
+  "word/zumutbar/meaning": {
+    "text": "reasonable, acceptable",
+    "source": "8864af6a"
+  }
+}

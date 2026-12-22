@@ -1,0 +1,402 @@
+{
+  "b2-28-generalizing-relative/examples/0/translation": {
+    "text": "First come, first served. (saying)",
+    "source": "a0bff2f4"
+  },
+  "b2-28-generalizing-relative/examples/1/translation": {
+    "text": "Nothing ventured, nothing gained. (saying)",
+    "source": "4d2ea19d"
+  },
+  "b2-28-generalizing-relative/examples/2/translation": {
+    "text": "You can’t help someone who won’t take advice. (saying)",
+    "source": "fa389547"
+  },
+  "b2-28-generalizing-relative/examples/3/translation": {
+    "text": "Look after the pennies and the pounds will look after themselves. (saying)",
+    "source": "1937cd30"
+  },
+  "b2-28-generalizing-relative/examples/4/translation": {
+    "text": "If your head forgets, your legs have to work. (saying)",
+    "source": "ad308fdf"
+  },
+  "b2-28-generalizing-relative/exercises/0/explanation": {
+    "text": "The subject of the verb [[kommt]] is in the Nominativ: [[wer]].",
+    "source": "bb7897c0"
+  },
+  "b2-28-generalizing-relative/exercises/0/translation": {
+    "text": "Anyone who comes late has to wait outside.",
+    "source": "79b70082"
+  },
+  "b2-28-generalizing-relative/exercises/1/explanation": {
+    "text": "[[gehören]] with the dative: [[wem]].",
+    "source": "75c99a53"
+  },
+  "b2-28-generalizing-relative/exercises/1/translation": {
+    "text": "Whoever the book belongs to should collect it.",
+    "source": "fa21d9b9"
+  },
+  "b2-28-generalizing-relative/exercises/2/explanation": {
+    "text": "[[mitbringen]] takes the Dativ for the person, so the case is different and [[dem]] is required.",
+    "source": "8107e7cb"
+  },
+  "b2-28-generalizing-relative/exercises/2/prompt": {
+    "text": "Complete:",
+    "source": "ae3739e3"
+  },
+  "b2-28-generalizing-relative/exercises/3/explanation": {
+    "text": "The verb [[hat]] at the end of the first part, then [[kann]] straight away.",
+    "source": "3b9c138d"
+  },
+  "b2-28-generalizing-relative/exercises/3/translation": {
+    "text": "Anyone who’s hungry can start eating.",
+    "source": "0bc4655f"
+  },
+  "b2-28-generalizing-relative/exercises/4/explanation": {
+    "text": "For things and words: [[was]].",
+    "source": "98571fff"
+  },
+  "b2-28-generalizing-relative/exercises/4/prompt": {
+    "text": "Complete with one word: [[___ er sagt, ist nicht wahr.]] (whatever)",
+    "source": "250c2988"
+  },
+  "b2-28-generalizing-relative/quiz/0/translation": {
+    "text": "Anyone who wants to live healthily should do sport.",
+    "source": "9649479a"
+  },
+  "b2-28-generalizing-relative/quiz/1/translation": {
+    "text": "You don’t trust someone you don’t know.",
+    "source": "8e2658be"
+  },
+  "b2-28-generalizing-relative/quiz/2/prompt": {
+    "text": "Complete:",
+    "source": "ae3739e3"
+  },
+  "b2-28-generalizing-relative/quiz/3/translation": {
+    "text": "What you’re looking for is on the table.",
+    "source": "97568e28"
+  },
+  "b2-28-generalizing-relative/quiz/4/translation": {
+    "text": "Anyone who’s tired should go to bed.",
+    "source": "4a43f234"
+  },
+  "b2-28-generalizing-relative/sections/0/body": {
+    "text": "We’re talking about anyone, not a particular person. The verb is at the end of the first part, and the second can start with [[der]]:",
+    "source": "dc5161ab"
+  },
+  "b2-28-generalizing-relative/sections/0/phrases/0/translation": {
+    "text": "Anyone who reads a lot learns quickly.",
+    "source": "dc479071"
+  },
+  "b2-28-generalizing-relative/sections/0/phrases/1/translation": {
+    "text": "Anyone who has questions can call me.",
+    "source": "10ac9a4c"
+  },
+  "b2-28-generalizing-relative/sections/0/title": {
+    "text": "wer = whoever, anyone who",
+    "source": "59bf35c2"
+  },
+  "b2-28-generalizing-relative/sections/1/body": {
+    "text": "The case depends on the verb in the same part:\nNominativ: [[wer]] · Akkusativ: [[wen]] · Dativ: [[wem]]",
+    "source": "0dc6e16b"
+  },
+  "b2-28-generalizing-relative/sections/1/phrases/0/translation": {
+    "text": "Anyone who is interested in this should get in touch.",
+    "source": "309ed096"
+  },
+  "b2-28-generalizing-relative/sections/1/phrases/1/translation": {
+    "text": "Anyone who doesn’t like it can leave.",
+    "source": "12f6b332"
+  },
+  "b2-28-generalizing-relative/sections/1/title": {
+    "text": "The cases: wer, wen, wem",
+    "source": "a9dea6ee"
+  },
+  "b2-28-generalizing-relative/sections/2/body": {
+    "text": "If the case differs between the two parts, the pronoun is required. If it’s the same, it’s optional:",
+    "source": "d3e112e2"
+  },
+  "b2-28-generalizing-relative/sections/2/phrases/0/translation": {
+    "text": "If someone helps me, I thank them.",
+    "source": "6a6f2969"
+  },
+  "b2-28-generalizing-relative/sections/2/phrases/1/translation": {
+    "text": "Nobody likes a person who lies.",
+    "source": "e931d086"
+  },
+  "b2-28-generalizing-relative/sections/2/title": {
+    "text": "When do we have to use der / den / dem?",
+    "source": "e4b7e96b"
+  },
+  "b2-28-generalizing-relative/sections/3/body": {
+    "text": "For things we use [[was]], and [[das]] may follow:",
+    "source": "60dd8796"
+  },
+  "b2-28-generalizing-relative/sections/3/phrases/0/translation": {
+    "text": "Don’t put off until tomorrow what you can do today. (saying)",
+    "source": "9d2e6ab2"
+  },
+  "b2-28-generalizing-relative/sections/3/phrases/1/translation": {
+    "text": "What’s cheap isn’t always good.",
+    "source": "d6c3b045"
+  },
+  "b2-28-generalizing-relative/sections/3/title": {
+    "text": "was = whatever",
+    "source": "3297ad0b"
+  },
+  "b2-28-generalizing-relative/support/0/explanation": {
+    "text": "An unspecified person who is the subject: [[wer]].",
+    "source": "b27ee28e"
+  },
+  "b2-28-generalizing-relative/support/0/translation": {
+    "text": "Anyone who smokes damages their health.",
+    "source": "14864779"
+  },
+  "b2-28-generalizing-relative/support/1/explanation": {
+    "text": "[[wer]] here = anyone who.",
+    "source": "fff5847c"
+  },
+  "b2-28-generalizing-relative/support/1/prompt": {
+    "text": "Who is this sentence about?",
+    "source": "da490372"
+  },
+  "b2-28-generalizing-relative/support/10/explanation": {
+    "text": "The subject of [[muss kommen]] is in the Nominativ: [[der]].",
+    "source": "c6cda6e6"
+  },
+  "b2-28-generalizing-relative/support/10/translation": {
+    "text": "Anyone I invite has to come, too.",
+    "source": "5fa5e26e"
+  },
+  "b2-28-generalizing-relative/support/11/answer": {
+    "text": "when the case is the same in both parts",
+    "source": "5a529282"
+  },
+  "b2-28-generalizing-relative/support/11/distractors/0": {
+    "text": "when the two cases are different",
+    "source": "f6168faf"
+  },
+  "b2-28-generalizing-relative/support/11/distractors/1": {
+    "text": "when the sentence is in the past",
+    "source": "a3de7756"
+  },
+  "b2-28-generalizing-relative/support/11/explanation": {
+    "text": "For example: [[Wer viel liest, (der) lernt schnell.]]",
+    "source": "cfefbe25"
+  },
+  "b2-28-generalizing-relative/support/11/prompt": {
+    "text": "When can we leave out [[der]] at the start of the second part?",
+    "source": "34a333d1"
+  },
+  "b2-28-generalizing-relative/support/12/explanation": {
+    "text": "It’s about things: [[was]].",
+    "source": "ff46c234"
+  },
+  "b2-28-generalizing-relative/support/12/translation": {
+    "text": "What’s expensive isn’t always better.",
+    "source": "87e27c93"
+  },
+  "b2-28-generalizing-relative/support/13/explanation": {
+    "text": "The verb [[kocht]] at the end, then [[schmeckt]] straight away.",
+    "source": "367d8536"
+  },
+  "b2-28-generalizing-relative/support/13/translation": {
+    "text": "Whatever he cooks always tastes good.",
+    "source": "5e58a119"
+  },
+  "b2-28-generalizing-relative/support/14/explanation": {
+    "text": "It’s about an unspecified thing: [[was]].",
+    "source": "b5d31f81"
+  },
+  "b2-28-generalizing-relative/support/14/prompt": {
+    "text": "Complete with one word: [[___ du nicht verstehst, kannst du mich fragen.]] (whatever)",
+    "source": "1e319c15"
+  },
+  "b2-28-generalizing-relative/support/2/explanation": {
+    "text": "The verb [[macht]] at the end of the first part, then [[bleibt]].",
+    "source": "799030dc"
+  },
+  "b2-28-generalizing-relative/support/2/translation": {
+    "text": "People who do sport stay healthy longer.",
+    "source": "d548eaa4"
+  },
+  "b2-28-generalizing-relative/support/3/explanation": {
+    "text": "The verb at the end, and after the comma the main verb.",
+    "source": "1f21930d"
+  },
+  "b2-28-generalizing-relative/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-28-generalizing-relative/support/4/explanation": {
+    "text": "[[lieben]] with the accusative: [[wen]].",
+    "source": "08c7b62a"
+  },
+  "b2-28-generalizing-relative/support/4/translation": {
+    "text": "I tell the truth to those I love.",
+    "source": "3eb53028"
+  },
+  "b2-28-generalizing-relative/support/5/explanation": {
+    "text": "[[Mir ist kalt]]: with the Dativ, so [[wem]].",
+    "source": "598ea1fb"
+  },
+  "b2-28-generalizing-relative/support/5/translation": {
+    "text": "Anyone who’s cold should put on a jacket.",
+    "source": "b4a27e2a"
+  },
+  "b2-28-generalizing-relative/support/6/explanation": {
+    "text": "[[helfen]] with the dative: [[wem]].",
+    "source": "9214239f"
+  },
+  "b2-28-generalizing-relative/support/6/prompt": {
+    "text": "Complete with [[wer]], [[wen]] or [[wem]]: [[___ man hilft, der freut sich.]]",
+    "source": "445db18f"
+  },
+  "b2-28-generalizing-relative/support/7/explanation": {
+    "text": "[[treffen]] with the accusative: [[wen]].",
+    "source": "309520d3"
+  },
+  "b2-28-generalizing-relative/support/7/prompt": {
+    "text": "Complete:",
+    "source": "ae3739e3"
+  },
+  "b2-28-generalizing-relative/support/8/explanation": {
+    "text": "[[zuhören]] with the dative: [[dem]].",
+    "source": "1be9e433"
+  },
+  "b2-28-generalizing-relative/support/8/prompt": {
+    "text": "Complete:",
+    "source": "ae3739e3"
+  },
+  "b2-28-generalizing-relative/support/9/explanation": {
+    "text": "[[kennen]] with the accusative: [[den]].",
+    "source": "576caf41"
+  },
+  "b2-28-generalizing-relative/support/9/prompt": {
+    "text": "Complete:",
+    "source": "ae3739e3"
+  },
+  "b2-28-generalizing-relative/title": {
+    "text": "Whoever and whatever: wer … and was …",
+    "source": "db0a48ba"
+  },
+  "word/beherzigen/exampleTranslation": {
+    "text": "Please take my advice to heart!",
+    "source": "aa0145fe"
+  },
+  "word/beherzigen/meaning": {
+    "text": "to take to heart (advice)",
+    "source": "b1d3ab7f"
+  },
+  "word/das Sprichwort/exampleTranslation": {
+    "text": "Everyone in Germany knows this saying.",
+    "source": "c6406032"
+  },
+  "word/das Sprichwort/meaning": {
+    "text": "the proverb, the saying",
+    "source": "a51fbb9a"
+  },
+  "word/der Übermut/exampleTranslation": {
+    "text": "He jumped into the river out of sheer high spirits.",
+    "source": "1706244e"
+  },
+  "word/der Übermut/meaning": {
+    "text": "the high spirits, the recklessness",
+    "source": "7eae61b7"
+  },
+  "word/die Einsicht/exampleTranslation": {
+    "text": "Unfortunately his insight came too late.",
+    "source": "ffe4581a"
+  },
+  "word/die Einsicht/meaning": {
+    "text": "the insight, the understanding",
+    "source": "f2a3f3f4"
+  },
+  "word/die Geduldsprobe/exampleTranslation": {
+    "text": "The traffic jam was a real test of patience.",
+    "source": "2495bc99"
+  },
+  "word/die Geduldsprobe/meaning": {
+    "text": "the test of patience",
+    "source": "5480faee"
+  },
+  "word/die Lebenserfahrung/exampleTranslation": {
+    "text": "My grandmother has a lot of experience of life.",
+    "source": "99008680"
+  },
+  "word/die Lebenserfahrung/meaning": {
+    "text": "the experience of life",
+    "source": "10d04606"
+  },
+  "word/die Nachsicht/exampleTranslation": {
+    "text": "You should be patient with beginners.",
+    "source": "74611bcf"
+  },
+  "word/die Nachsicht/meaning": {
+    "text": "the leniency, the forbearance",
+    "source": "178f6aa2"
+  },
+  "word/die Redensart/exampleTranslation": {
+    "text": "This expression is only used in the north.",
+    "source": "3abab784"
+  },
+  "word/die Redensart/meaning": {
+    "text": "the idiom, the expression",
+    "source": "441a41c0"
+  },
+  "word/die Vorsicht/exampleTranslation": {
+    "text": "Caution is needed when there’s ice on the road.",
+    "source": "f04ca441"
+  },
+  "word/die Vorsicht/meaning": {
+    "text": "the caution",
+    "source": "deed7711"
+  },
+  "word/die Weisheit/exampleTranslation": {
+    "text": "There’s a lot of wisdom in this sentence.",
+    "source": "de346e11"
+  },
+  "word/die Weisheit/meaning": {
+    "text": "the wisdom",
+    "source": "8288ae9f"
+  },
+  "word/einsichtig/exampleTranslation": {
+    "text": "After the talk he admitted his mistake.",
+    "source": "2d07a6e0"
+  },
+  "word/einsichtig/meaning": {
+    "text": "understanding, willing to admit a mistake",
+    "source": "8718ee98"
+  },
+  "word/sinngemäß/exampleTranslation": {
+    "text": "I’m only translating the general meaning.",
+    "source": "73c1bc42"
+  },
+  "word/sinngemäß/meaning": {
+    "text": "in essence, not word for word",
+    "source": "3a26136e"
+  },
+  "word/weise/exampleTranslation": {
+    "text": "The wise woman gave him good advice.",
+    "source": "fc084d70"
+  },
+  "word/weise/meaning": {
+    "text": "wise",
+    "source": "6010b2b7"
+  },
+  "word/wortwörtlich/exampleTranslation": {
+    "text": "You mustn’t take that literally.",
+    "source": "3a7c3284"
+  },
+  "word/wortwörtlich/meaning": {
+    "text": "word for word, literally",
+    "source": "d9372309"
+  },
+  "word/übermütig/exampleTranslation": {
+    "text": "The children got overexcited in the evening.",
+    "source": "7249c6ea"
+  },
+  "word/übermütig/meaning": {
+    "text": "boisterous, overexcited",
+    "source": "41a01f85"
+  }
+}

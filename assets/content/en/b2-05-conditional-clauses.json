@@ -1,6 +1,386 @@
 {
+  "b2-05-conditional-clauses/examples/0/translation": {
+    "text": "If you have any questions, call me!",
+    "source": "ebc0ef67"
+  },
+  "b2-05-conditional-clauses/examples/1/translation": {
+    "text": "Provided nothing comes up, we’ll start on Monday.",
+    "source": "b8989464"
+  },
+  "b2-05-conditional-clauses/examples/2/translation": {
+    "text": "The contract continues unless you cancel it.",
+    "source": "09579fe0"
+  },
+  "b2-05-conditional-clauses/examples/3/translation": {
+    "text": "You can take my bike, provided that you ride carefully.",
+    "source": "f366f415"
+  },
+  "b2-05-conditional-clauses/examples/4/translation": {
+    "text": "Suppose there’s a fire. What do you do first?",
+    "source": "a795bf4b"
+  },
+  "b2-05-conditional-clauses/exercises/0/explanation": {
+    "text": "The train might be cancelled, and the verb [[ausfällt]] is at the end: [[falls]].",
+    "source": "1219a59c"
+  },
+  "b2-05-conditional-clauses/exercises/0/translation": {
+    "text": "If the train is cancelled, we’ll take a taxi.",
+    "source": "74ed30be"
+  },
+  "b2-05-conditional-clauses/exercises/1/explanation": {
+    "text": "After [[es sei denn]] a comma, then a main clause: subject, then verb.",
+    "source": "56900e69"
+  },
+  "b2-05-conditional-clauses/exercises/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-05-conditional-clauses/exercises/2/explanation": {
+    "text": "The verb [[haben]] is at the end: [[vorausgesetzt, dass …]].",
+    "source": "e077870a"
+  },
+  "b2-05-conditional-clauses/exercises/2/translation": {
+    "text": "You’ll get the money, provided that you have a receipt.",
+    "source": "ee556877"
+  },
+  "b2-05-conditional-clauses/exercises/3/explanation": {
+    "text": "[[sofern]] begins a subordinate clause with the verb [[informieren]] at the end.",
+    "source": "31e68340"
+  },
+  "b2-05-conditional-clauses/exercises/3/translation": {
+    "text": "We pay, provided that you inform us.",
+    "source": "a7775ef0"
+  },
+  "b2-05-conditional-clauses/exercises/4/explanation": {
+    "text": "[[angenommen]] at the start, then a comma and a main clause.",
+    "source": "dbac33a7"
+  },
+  "b2-05-conditional-clauses/exercises/4/prompt": {
+    "text": "Complete: [[___, du gewinnst im Lotto. Was machst du?]] (suppose)",
+    "source": "d3e4f5e5"
+  },
+  "b2-05-conditional-clauses/quiz/0/translation": {
+    "text": "If anyone rings, please open the door!",
+    "source": "c93568ac"
+  },
+  "b2-05-conditional-clauses/quiz/1/prompt": {
+    "text": "What does [[sofern]] mean?",
+    "source": "386af7dc"
+  },
+  "b2-05-conditional-clauses/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-05-conditional-clauses/quiz/3/translation": {
+    "text": "We’ll buy the house, provided that the bank gives us the money.",
+    "source": "86f67241"
+  },
+  "b2-05-conditional-clauses/quiz/4/translation": {
+    "text": "If you’re hungry, I’ll cook something.",
+    "source": "8d3b0bdf"
+  },
+  "b2-05-conditional-clauses/sections/0/body": {
+    "text": "Both are like [[wenn]], with the verb at the end. [[falls]] (in case, if): it may happen or not. [[sofern]] (provided that): a necessary condition, and formal:",
+    "source": "defafff1"
+  },
+  "b2-05-conditional-clauses/sections/0/phrases/0/translation": {
+    "text": "If it rains, we’ll take the car.",
+    "source": "a82793d6"
+  },
+  "b2-05-conditional-clauses/sections/0/phrases/1/translation": {
+    "text": "The insurance pays, provided that you report the damage immediately.",
+    "source": "470386c9"
+  },
+  "b2-05-conditional-clauses/sections/0/title": {
+    "text": "The conjunctions falls and sofern",
+    "source": "f51b3cc4"
+  },
+  "b2-05-conditional-clauses/sections/1/body": {
+    "text": "[[es sei denn]] means “unless”. After it we put a comma and then an ordinary main clause:",
+    "source": "8cbe9e87"
+  },
+  "b2-05-conditional-clauses/sections/1/phrases/0/translation": {
+    "text": "I’ll come unless I’m ill.",
+    "source": "ea9ca222"
+  },
+  "b2-05-conditional-clauses/sections/1/phrases/1/translation": {
+    "text": "We don’t pay unless the damage is new.",
+    "source": "282f8ee9"
+  },
+  "b2-05-conditional-clauses/sections/1/title": {
+    "text": "The phrase es sei denn",
+    "source": "13ee7636"
+  },
+  "b2-05-conditional-clauses/sections/2/body": {
+    "text": "[[vorausgesetzt]] means “provided”. It’s followed by [[dass]] with the verb at the end, or by a main clause without [[dass]]:",
+    "source": "24371f9d"
+  },
+  "b2-05-conditional-clauses/sections/2/phrases/0/translation": {
+    "text": "We’ll sign, provided that the price is right.",
+    "source": "375ebaea"
+  },
+  "b2-05-conditional-clauses/sections/2/phrases/1/translation": {
+    "text": "We’ll sign, provided the price is right.",
+    "source": "375ebaea"
+  },
+  "b2-05-conditional-clauses/sections/2/title": {
+    "text": "The word vorausgesetzt",
+    "source": "3cfff349"
+  },
+  "b2-05-conditional-clauses/sections/3/body": {
+    "text": "[[angenommen]] means “suppose”. It comes first, followed by a comma and a main clause:",
+    "source": "3f541bb4"
+  },
+  "b2-05-conditional-clauses/sections/3/phrases/0/translation": {
+    "text": "Suppose you lose the key. Who pays then?",
+    "source": "e9373754"
+  },
+  "b2-05-conditional-clauses/sections/3/title": {
+    "text": "The word angenommen",
+    "source": "22608752"
+  },
+  "b2-05-conditional-clauses/support/0/explanation": {
+    "text": "It might rain: [[falls]].",
+    "source": "3ad98168"
+  },
+  "b2-05-conditional-clauses/support/0/translation": {
+    "text": "Take an umbrella in case it rains!",
+    "source": "4ed8a647"
+  },
+  "b2-05-conditional-clauses/support/1/explanation": {
+    "text": "The verb [[kommt]] is at the end of the subordinate clause, and [[sagen]] takes the Dativ: [[mir]].",
+    "source": "a0d55341"
+  },
+  "b2-05-conditional-clauses/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-05-conditional-clauses/support/10/explanation": {
+    "text": "The phrase is fixed and doesn’t change: [[es sei denn]].",
+    "source": "387f26a2"
+  },
+  "b2-05-conditional-clauses/support/10/prompt": {
+    "text": "Complete with one word: [[Das Büro ist offen, es ___ denn, es ist Feiertag.]]",
+    "source": "93b6e564"
+  },
+  "b2-05-conditional-clauses/support/11/explanation": {
+    "text": "After the comma a main clause: subject, then verb.",
+    "source": "fbbb277c"
+  },
+  "b2-05-conditional-clauses/support/11/prompt": {
+    "text": "Where does the verb go after [[es sei denn,]]?",
+    "source": "c3479c7c"
+  },
+  "b2-05-conditional-clauses/support/12/explanation": {
+    "text": "Before [[dass]] we use [[vorausgesetzt]]. [[sofern]], on the other hand, has no [[dass]].",
+    "source": "53e19096"
+  },
+  "b2-05-conditional-clauses/support/12/translation": {
+    "text": "You can come along, provided that you’re quiet.",
+    "source": "b0306f30"
+  },
+  "b2-05-conditional-clauses/support/13/explanation": {
+    "text": "Without [[dass]] there’s a main clause; with [[dass]] the verb goes to the end.",
+    "source": "8a5519a7"
+  },
+  "b2-05-conditional-clauses/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-05-conditional-clauses/support/14/explanation": {
+    "text": "With [[dass]] the verb [[ist]] is at the end.",
+    "source": "dd8b6ffe"
+  },
+  "b2-05-conditional-clauses/support/14/translation": {
+    "text": "He’ll buy it, provided that it’s cheap.",
+    "source": "20dcc047"
+  },
+  "b2-05-conditional-clauses/support/2/explanation": {
+    "text": "The verb [[bin]] is at the end of the subordinate clause, then the command [[fangt … an]].",
+    "source": "8ae9c5ce"
+  },
+  "b2-05-conditional-clauses/support/2/translation": {
+    "text": "If I’m late, start without me.",
+    "source": "25b43604"
+  },
+  "b2-05-conditional-clauses/support/3/explanation": {
+    "text": "[[falls]]: you might need help, or you might not.",
+    "source": "4dfece21"
+  },
+  "b2-05-conditional-clauses/support/3/prompt": {
+    "text": "Complete: [[___ Sie Hilfe brauchen, fragen Sie mich!]] (if, in case; starting with [[F]])",
+    "source": "2784113b"
+  },
+  "b2-05-conditional-clauses/support/4/explanation": {
+    "text": "A necessary condition, with the verb [[besteht]] at the end: [[sofern]].",
+    "source": "9adb6560"
+  },
+  "b2-05-conditional-clauses/support/4/translation": {
+    "text": "The device will be repaired, provided it’s still under guarantee.",
+    "source": "0aa2215e"
+  },
+  "b2-05-conditional-clauses/support/5/explanation": {
+    "text": "[[sofern]] = provided that, in formal language.",
+    "source": "712667b0"
+  },
+  "b2-05-conditional-clauses/support/5/prompt": {
+    "text": "Which formal sentence expresses a condition?",
+    "source": "5e1ec6d2"
+  },
+  "b2-05-conditional-clauses/support/6/explanation": {
+    "text": "The verb [[ist]] at the end, then [[grillen]] straight away.",
+    "source": "f07dd234"
+  },
+  "b2-05-conditional-clauses/support/6/translation": {
+    "text": "Provided the weather is good, we’ll have a barbecue.",
+    "source": "8ec2c8d8"
+  },
+  "b2-05-conditional-clauses/support/7/explanation": {
+    "text": "A fixed phrase: [[es sei denn]].",
+    "source": "3c178768"
+  },
+  "b2-05-conditional-clauses/support/7/translation": {
+    "text": "We’ll go for a walk unless it rains.",
+    "source": "38f0edc0"
+  },
+  "b2-05-conditional-clauses/support/8/explanation": {
+    "text": "[[es sei denn]] names the only exception: illness.",
+    "source": "5699d34e"
+  },
+  "b2-05-conditional-clauses/support/8/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-05-conditional-clauses/support/9/explanation": {
+    "text": "After [[es sei denn]] an ordinary main clause: [[er schläft]].",
+    "source": "203b2c6f"
+  },
+  "b2-05-conditional-clauses/support/9/translation": {
+    "text": "He’ll help you unless he’s asleep.",
+    "source": "07971282"
+  },
   "b2-05-conditional-clauses/title": {
     "text": "Conditions: falls, sofern and es sei denn",
     "source": "0e8f11f4"
+  },
+  "word/abdecken/exampleTranslation": {
+    "text": "Does the insurance cover water damage too?",
+    "source": "4d17ffec"
+  },
+  "word/abdecken/meaning": {
+    "text": "to cover (insurance, costs)",
+    "source": "26f125a7"
+  },
+  "word/angenommen/exampleTranslation": {
+    "text": "Suppose you had a year off: where would you travel?",
+    "source": "0a1fb612"
+  },
+  "word/angenommen/meaning": {
+    "text": "suppose, assuming",
+    "source": "cfe88cda"
+  },
+  "word/das Kleingedruckte/exampleTranslation": {
+    "text": "Always read the small print before you sign!",
+    "source": "daa3b7eb"
+  },
+  "word/das Kleingedruckte/meaning": {
+    "text": "the small print",
+    "source": "c28d2c4a"
+  },
+  "word/der Beitragssatz/exampleTranslation": {
+    "text": "The contribution rate goes up in January.",
+    "source": "03cb4ccf"
+  },
+  "word/der Beitragssatz/meaning": {
+    "text": "the contribution rate",
+    "source": "e6922e38"
+  },
+  "word/der Schadenersatz/exampleTranslation": {
+    "text": "The tenant is demanding compensation.",
+    "source": "a1d714a1"
+  },
+  "word/der Schadenersatz/meaning": {
+    "text": "the compensation (for damage)",
+    "source": "003bfec2"
+  },
+  "word/der Versicherungsfall/exampleTranslation": {
+    "text": "In the event of a claim, please call this number.",
+    "source": "18c4a8d9"
+  },
+  "word/der Versicherungsfall/meaning": {
+    "text": "the insured event",
+    "source": "4dc6a6bc"
+  },
+  "word/die Haftpflichtversicherung/exampleTranslation": {
+    "text": "You’re not allowed to drive a car without liability insurance.",
+    "source": "6364a0fe"
+  },
+  "word/die Haftpflichtversicherung/meaning": {
+    "text": "the liability insurance",
+    "source": "af73d614"
+  },
+  "word/die Haftung/exampleTranslation": {
+    "text": "We accept no liability for valuables.",
+    "source": "d4b94e8c"
+  },
+  "word/die Haftung/meaning": {
+    "text": "the (legal) liability",
+    "source": "a47aa4f5"
+  },
+  "word/die Klausel/exampleTranslation": {
+    "text": "I don’t understand this clause in the contract.",
+    "source": "a7801939"
+  },
+  "word/die Klausel/meaning": {
+    "text": "the clause (in a contract)",
+    "source": "23819cde"
+  },
+  "word/die Vertragslaufzeit/exampleTranslation": {
+    "text": "The contract period is two years.",
+    "source": "f0d3eccc"
+  },
+  "word/die Vertragslaufzeit/meaning": {
+    "text": "the contract period",
+    "source": "0bda0008"
+  },
+  "word/es sei denn/exampleTranslation": {
+    "text": "I’ll walk, unless it’s too far.",
+    "source": "8c560962"
+  },
+  "word/es sei denn/meaning": {
+    "text": "unless",
+    "source": "ba1e8f6e"
+  },
+  "word/haften/exampleTranslation": {
+    "text": "Parents are liable for their children.",
+    "source": "351cb082"
+  },
+  "word/haften/meaning": {
+    "text": "to be (legally) liable",
+    "source": "30666914"
+  },
+  "word/sofern/exampleTranslation": {
+    "text": "We’ll help you, provided it’s possible.",
+    "source": "cf109fd7"
+  },
+  "word/sofern/meaning": {
+    "text": "provided that, if",
+    "source": "cf0bcc78"
+  },
+  "word/versichern/exampleTranslation": {
+    "text": "He has insured his house against fire.",
+    "source": "d7515e99"
+  },
+  "word/versichern/meaning": {
+    "text": "to insure",
+    "source": "92b024d2"
+  },
+  "word/vorausgesetzt/exampleTranslation": {
+    "text": "I’ll come along, provided you wait for me.",
+    "source": "829fd67c"
+  },
+  "word/vorausgesetzt/meaning": {
+    "text": "provided (that)",
+    "source": "595b0222"
   }
 }

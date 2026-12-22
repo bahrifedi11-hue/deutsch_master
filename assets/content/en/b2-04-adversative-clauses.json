@@ -1,6 +1,382 @@
 {
+  "b2-04-adversative-clauses/examples/0/translation": {
+    "text": "While our grandparents had eight children, we have only one.",
+    "source": "1a7a69d9"
+  },
+  "b2-04-adversative-clauses/examples/1/translation": {
+    "text": "The young ones use their phones. The older ones, on the other hand, read the newspaper.",
+    "source": "d56c7a5d"
+  },
+  "b2-04-adversative-clauses/examples/2/translation": {
+    "text": "My brother is quiet, whereas my sister talks a lot.",
+    "source": "2774d974"
+  },
+  "b2-04-adversative-clauses/examples/3/translation": {
+    "text": "Unlike you, I like getting up early.",
+    "source": "9715aa10"
+  },
+  "b2-04-adversative-clauses/examples/4/translation": {
+    "text": "It often rains in the north; in the south, by contrast, it rarely does.",
+    "source": "d0a057c5"
+  },
+  "b2-04-adversative-clauses/exercises/0/explanation": {
+    "text": "A subordinate clause with the verb [[ist]] at the end: [[während]].",
+    "source": "e7c4c5ae"
+  },
+  "b2-04-adversative-clauses/exercises/0/translation": {
+    "text": "While my mother is strict, my father allows almost everything.",
+    "source": "eec19c02"
+  },
+  "b2-04-adversative-clauses/exercises/1/explanation": {
+    "text": "Here we compare two different people: he saves and she spends.",
+    "source": "ffe3933a"
+  },
+  "b2-04-adversative-clauses/exercises/1/prompt": {
+    "text": "Which sentence shows contrast, not time?",
+    "source": "05270dd9"
+  },
+  "b2-04-adversative-clauses/exercises/2/explanation": {
+    "text": "After [[im Gegensatz zu]] comes the Dativ: [[seinem Bruder]].",
+    "source": "6b206e86"
+  },
+  "b2-04-adversative-clauses/exercises/2/translation": {
+    "text": "Unlike his brother, he doesn’t play an instrument.",
+    "source": "92e466d8"
+  },
+  "b2-04-adversative-clauses/exercises/3/explanation": {
+    "text": "The verb [[arbeitet]] is at the end of the subordinate clause, then [[ist]] straight away.",
+    "source": "672c0fe9"
+  },
+  "b2-04-adversative-clauses/exercises/3/translation": {
+    "text": "While she works, he is unemployed.",
+    "source": "e3ce2012"
+  },
+  "b2-04-adversative-clauses/exercises/4/explanation": {
+    "text": "The verb [[mag]] is at the end, and the second part is a contrast: [[wohingegen]].",
+    "source": "ee3d825f"
+  },
+  "b2-04-adversative-clauses/exercises/4/prompt": {
+    "text": "Complete: [[Ich mag Tee, ___ meine Frau Kaffee mag.]] (formal, starting with [[wo]])",
+    "source": "bf1b6648"
+  },
+  "b2-04-adversative-clauses/quiz/0/translation": {
+    "text": "While the father works, the grandfather is already retired.",
+    "source": "11321900"
+  },
+  "b2-04-adversative-clauses/quiz/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-04-adversative-clauses/quiz/2/translation": {
+    "text": "People used to write letters, whereas today they send emails.",
+    "source": "adcb365a"
+  },
+  "b2-04-adversative-clauses/quiz/3/translation": {
+    "text": "Unlike her sister, she’s sporty.",
+    "source": "26097dad"
+  },
+  "b2-04-adversative-clauses/quiz/4/translation": {
+    "text": "While he earns a lot, she has little money.",
+    "source": "d7892e76"
+  },
+  "b2-04-adversative-clauses/sections/0/body": {
+    "text": "[[während]] has two meanings. Time: two actions at the same time. Contrast: two different things. In both cases the verb goes to the end.\nHow do we tell? With contrast we compare two different people or things.",
+    "source": "d9a2c644"
+  },
+  "b2-04-adversative-clauses/sections/0/phrases/0/translation": {
+    "text": "While he likes travelling, she prefers to stay at home.",
+    "source": "d581a94c"
+  },
+  "b2-04-adversative-clauses/sections/0/phrases/1/translation": {
+    "text": "While I’m cooking, I listen to music.",
+    "source": "98ff3f0c"
+  },
+  "b2-04-adversative-clauses/sections/0/title": {
+    "text": "The conjunction während for contrast",
+    "source": "b1c80af4"
+  },
+  "b2-04-adversative-clauses/sections/1/body": {
+    "text": "Both are adverbs in a main clause meaning “by contrast, on the other hand”. They come after the verb or right after the word being compared:",
+    "source": "d8dea1fc"
+  },
+  "b2-04-adversative-clauses/sections/1/phrases/0/translation": {
+    "text": "He likes travelling. She, on the other hand, stays at home.",
+    "source": "7cd96ed0"
+  },
+  "b2-04-adversative-clauses/sections/1/phrases/1/translation": {
+    "text": "People used to marry young. Today, by contrast, they wait longer.",
+    "source": "3a964f4a"
+  },
+  "b2-04-adversative-clauses/sections/1/title": {
+    "text": "The words hingegen and dagegen",
+    "source": "6452b3a9"
+  },
+  "b2-04-adversative-clauses/sections/2/body": {
+    "text": "[[wohingegen]] is formal. It’s always in the second part, with the verb at the end:",
+    "source": "71082f3c"
+  },
+  "b2-04-adversative-clauses/sections/2/phrases/0/translation": {
+    "text": "My grandfather writes letters, whereas I only send messages.",
+    "source": "af1b33a2"
+  },
+  "b2-04-adversative-clauses/sections/2/title": {
+    "text": "The conjunction wohingegen",
+    "source": "d2eb806e"
+  },
+  "b2-04-adversative-clauses/sections/3/body": {
+    "text": "After [[im Gegensatz zu]] (unlike, in contrast to) comes a noun or pronoun in the Dativ:",
+    "source": "2c22834d"
+  },
+  "b2-04-adversative-clauses/sections/3/phrases/0/translation": {
+    "text": "Unlike my parents, I live in the city.",
+    "source": "5894b49e"
+  },
+  "b2-04-adversative-clauses/sections/3/title": {
+    "text": "The phrase im Gegensatz zu",
+    "source": "e752226f"
+  },
+  "b2-04-adversative-clauses/support/0/explanation": {
+    "text": "A comparison in a subordinate clause, with the verb [[wächst]] at the end.",
+    "source": "d1fb8bdd"
+  },
+  "b2-04-adversative-clauses/support/0/translation": {
+    "text": "While the city is growing, the villages are getting smaller.",
+    "source": "6c715b6b"
+  },
+  "b2-04-adversative-clauses/support/1/explanation": {
+    "text": "One person is doing two things at the same time: that’s time.",
+    "source": "fb548da7"
+  },
+  "b2-04-adversative-clauses/support/1/prompt": {
+    "text": "Which sentence is about time?",
+    "source": "01b9f04d"
+  },
+  "b2-04-adversative-clauses/support/10/explanation": {
+    "text": "[[ausgibt]] is a separable verb, written as one word at the end of the subordinate clause.",
+    "source": "07a61cc4"
+  },
+  "b2-04-adversative-clauses/support/10/translation": {
+    "text": "I save, whereas he spends everything.",
+    "source": "3c04ea76"
+  },
+  "b2-04-adversative-clauses/support/11/explanation": {
+    "text": "The phrase is fixed: [[im Gegensatz zu]].",
+    "source": "571e9c37"
+  },
+  "b2-04-adversative-clauses/support/11/translation": {
+    "text": "In contrast to the past, more women work today.",
+    "source": "e94229ce"
+  },
+  "b2-04-adversative-clauses/support/12/explanation": {
+    "text": "After [[zu]] comes the Dativ: [[mir]].",
+    "source": "6691040d"
+  },
+  "b2-04-adversative-clauses/support/12/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-04-adversative-clauses/support/13/explanation": {
+    "text": "The phrase: [[im Gegensatz zu]], with a capital letter for the noun.",
+    "source": "a1ec69d0"
+  },
+  "b2-04-adversative-clauses/support/13/prompt": {
+    "text": "Complete: [[Im ___ zu dir habe ich keine Angst.]] (unlike)",
+    "source": "3325100c"
+  },
+  "b2-04-adversative-clauses/support/14/explanation": {
+    "text": "The phrase in first position, then the verb [[rauche]].",
+    "source": "c2f43a4d"
+  },
+  "b2-04-adversative-clauses/support/14/translation": {
+    "text": "Unlike him, I don’t smoke.",
+    "source": "41d98f9f"
+  },
+  "b2-04-adversative-clauses/support/2/explanation": {
+    "text": "The verb [[liest]] at the end, then [[sieht]] straight away.",
+    "source": "a7408b67"
+  },
+  "b2-04-adversative-clauses/support/2/translation": {
+    "text": "While she reads a lot, he just watches TV.",
+    "source": "3f48c0e4"
+  },
+  "b2-04-adversative-clauses/support/3/explanation": {
+    "text": "[[während]] begins a subordinate clause, so the verb is at the end.",
+    "source": "ea0a49f7"
+  },
+  "b2-04-adversative-clauses/support/3/prompt": {
+    "text": "Where does the verb go in a [[während]] clause?",
+    "source": "be26e5da"
+  },
+  "b2-04-adversative-clauses/support/4/explanation": {
+    "text": "The verb is in second position, so it’s a main clause: [[hingegen]].",
+    "source": "718b0e11"
+  },
+  "b2-04-adversative-clauses/support/4/translation": {
+    "text": "My father likes dancing. I, on the other hand, never dance.",
+    "source": "b0a25672"
+  },
+  "b2-04-adversative-clauses/support/5/explanation": {
+    "text": "[[hingegen]] and [[dagegen]] have the same meaning: by contrast.",
+    "source": "446d80b3"
+  },
+  "b2-04-adversative-clauses/support/5/prompt": {
+    "text": "Which word means the same as [[hingegen]]?",
+    "source": "4e5e90e9"
+  },
+  "b2-04-adversative-clauses/support/6/explanation": {
+    "text": "[[hingegen]] comes after the word being compared, with the verb [[ist]] right after it, not at the end.",
+    "source": "392076ed"
+  },
+  "b2-04-adversative-clauses/support/6/translation": {
+    "text": "It’s warm during the day; at night, by contrast, it’s cold.",
+    "source": "3bcb81a9"
+  },
+  "b2-04-adversative-clauses/support/7/explanation": {
+    "text": "[[hingegen]] right after [[sie]], then the verb.",
+    "source": "c254d483"
+  },
+  "b2-04-adversative-clauses/support/7/prompt": {
+    "text": "Complete: [[Er ist laut. Sie ___ ist leise.]] (she, by contrast; starting with [[h]])",
+    "source": "21963e49"
+  },
+  "b2-04-adversative-clauses/support/8/explanation": {
+    "text": "The verb [[lebt]] is at the end, so it’s a subordinate clause: [[wohingegen]].",
+    "source": "8a6ead58"
+  },
+  "b2-04-adversative-clauses/support/8/translation": {
+    "text": "He still lives with his parents, whereas she already lives on her own.",
+    "source": "b921e264"
+  },
+  "b2-04-adversative-clauses/support/9/explanation": {
+    "text": "[[wohingegen]] doesn’t start the sentence; it comes in the second part.",
+    "source": "c17fc131"
+  },
+  "b2-04-adversative-clauses/support/9/prompt": {
+    "text": "Where does the [[wohingegen]] clause go?",
+    "source": "040b1e42"
+  },
   "b2-04-adversative-clauses/title": {
     "text": "Contrast: während, hingegen and wohingegen",
     "source": "17632e46"
+  },
+  "word/altersgerecht/exampleTranslation": {
+    "text": "The bathroom was converted to suit older people.",
+    "source": "381e1861"
+  },
+  "word/altersgerecht/meaning": {
+    "text": "suitable for (old) age",
+    "source": "22cedcb6"
+  },
+  "word/der Generationenkonflikt/exampleTranslation": {
+    "text": "Phones often cause conflict between the generations.",
+    "source": "63a2d20b"
+  },
+  "word/der Generationenkonflikt/meaning": {
+    "text": "the generation gap, the conflict between generations",
+    "source": "95a23ed7"
+  },
+  "word/der Nachwuchs/exampleTranslation": {
+    "text": "The club is delighted about its new young members.",
+    "source": "0153c4ec"
+  },
+  "word/der Nachwuchs/meaning": {
+    "text": "the new generation, the offspring",
+    "source": "a597002d"
+  },
+  "word/der Ruhestand/exampleTranslation": {
+    "text": "After forty years’ work she retired.",
+    "source": "0a32e304"
+  },
+  "word/der Ruhestand/meaning": {
+    "text": "the retirement",
+    "source": "977d010b"
+  },
+  "word/die Altersarmut/exampleTranslation": {
+    "text": "People who earn little fear poverty in old age.",
+    "source": "e3553129"
+  },
+  "word/die Altersarmut/meaning": {
+    "text": "the poverty in old age",
+    "source": "6072acc1"
+  },
+  "word/die Großfamilie/exampleTranslation": {
+    "text": "Three generations live together in our extended family.",
+    "source": "627cf1a5"
+  },
+  "word/die Großfamilie/meaning": {
+    "text": "the extended family",
+    "source": "afdb78d4"
+  },
+  "word/die Kluft/exampleTranslation": {
+    "text": "The gap between rich and poor is widening.",
+    "source": "f8ad2ce5"
+  },
+  "word/die Kluft/meaning": {
+    "text": "the gap, the gulf",
+    "source": "f1d16da0"
+  },
+  "word/die Lebenserwartung/exampleTranslation": {
+    "text": "Life expectancy has risen sharply in a hundred years.",
+    "source": "cc42d312"
+  },
+  "word/die Lebenserwartung/meaning": {
+    "text": "the life expectancy",
+    "source": "8ad9f013"
+  },
+  "word/die Wertvorstellung/exampleTranslation": {
+    "text": "Every generation has its own values.",
+    "source": "3b78fcdc"
+  },
+  "word/die Wertvorstellung/meaning": {
+    "text": "the values, the moral concept",
+    "source": "c95bc294"
+  },
+  "word/hingegen/exampleTranslation": {
+    "text": "She’s quiet; he, on the other hand, talks constantly.",
+    "source": "1404afb3"
+  },
+  "word/hingegen/meaning": {
+    "text": "by contrast, on the other hand",
+    "source": "32ae712d"
+  },
+  "word/im Gegensatz zu/exampleTranslation": {
+    "text": "In contrast to yesterday, it’s warm today.",
+    "source": "ec8dfd26"
+  },
+  "word/im Gegensatz zu/meaning": {
+    "text": "unlike, in contrast to",
+    "source": "1fdd5b29"
+  },
+  "word/rüstig/exampleTranslation": {
+    "text": "My grandad is still very sprightly at ninety.",
+    "source": "6a2c96ec"
+  },
+  "word/rüstig/meaning": {
+    "text": "sprightly (despite old age)",
+    "source": "01dc9a9e"
+  },
+  "word/wohingegen/exampleTranslation": {
+    "text": "He drives, whereas she takes the bike.",
+    "source": "cbc36b69"
+  },
+  "word/wohingegen/meaning": {
+    "text": "whereas (formal)",
+    "source": "96360b42"
+  },
+  "word/zeitgemäß/exampleTranslation": {
+    "text": "This rule is no longer up to date.",
+    "source": "60ece915"
+  },
+  "word/zeitgemäß/meaning": {
+    "text": "in keeping with the times, up to date",
+    "source": "275cf79e"
+  },
+  "word/überliefern/exampleTranslation": {
+    "text": "These songs have been handed down over centuries.",
+    "source": "3267a054"
+  },
+  "word/überliefern/meaning": {
+    "text": "to hand down, to pass down",
+    "source": "8986beda"
   }
 }

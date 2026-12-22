@@ -1,6 +1,382 @@
 {
+  "b2-07-sein-zu/examples/0/translation": {
+    "text": "The text can’t be understood without a dictionary.",
+    "source": "75858131"
+  },
+  "b2-07-sein-zu/examples/1/translation": {
+    "text": "Windows and doors must be closed in the evening.",
+    "source": "8915de52"
+  },
+  "b2-07-sein-zu/examples/2/translation": {
+    "text": "The form must be handed in by Friday.",
+    "source": "e0c9b273"
+  },
+  "b2-07-sein-zu/examples/3/translation": {
+    "text": "The noise was almost unbearable.",
+    "source": "03f9fec6"
+  },
+  "b2-07-sein-zu/examples/4/translation": {
+    "text": "The machine must be checked once a year.",
+    "source": "ee917222"
+  },
+  "b2-07-sein-zu/exercises/0/explanation": {
+    "text": "After [[sein]] comes [[zu]] with the infinitive: [[ist zu schließen]].",
+    "source": "3627982f"
+  },
+  "b2-07-sein-zu/exercises/0/translation": {
+    "text": "The door must always be closed.",
+    "source": "2130a544"
+  },
+  "b2-07-sein-zu/exercises/1/explanation": {
+    "text": "Instructions at work: the meaning is “must”.",
+    "source": "11c5ab29"
+  },
+  "b2-07-sein-zu/exercises/1/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-07-sein-zu/exercises/2/explanation": {
+    "text": "In a separable verb [[zu]] goes in the middle: [[auszuschalten]].",
+    "source": "64ebe9b0"
+  },
+  "b2-07-sein-zu/exercises/2/translation": {
+    "text": "The devices must be switched off after work.",
+    "source": "a27e0340"
+  },
+  "b2-07-sein-zu/exercises/3/explanation": {
+    "text": "[[ist]] is in second position and [[zu verstehen]] at the end.",
+    "source": "b8bf2d7a"
+  },
+  "b2-07-sein-zu/exercises/3/translation": {
+    "text": "The instructions are easy to understand.",
+    "source": "dd091383"
+  },
+  "b2-07-sein-zu/exercises/4/explanation": {
+    "text": "The object [[die Rechnung]] has become the subject, with [[zu bezahlen]] at the end.",
+    "source": "6567c6ce"
+  },
+  "b2-07-sein-zu/exercises/4/prompt": {
+    "text": "Rewrite with [[sein + zu]]: [[Man muss die Rechnung sofort bezahlen. → Die Rechnung ist sofort ___.]] (two words)",
+    "source": "d9193002"
+  },
+  "b2-07-sein-zu/quiz/0/translation": {
+    "text": "This problem can be solved quickly.",
+    "source": "aa5dbaf7"
+  },
+  "b2-07-sein-zu/quiz/1/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-07-sein-zu/quiz/2/translation": {
+    "text": "The forms must be handed in today.",
+    "source": "323382bc"
+  },
+  "b2-07-sein-zu/quiz/3/translation": {
+    "text": "The accident couldn’t be prevented. It all happened too fast.",
+    "source": "04cfe047"
+  },
+  "b2-07-sein-zu/quiz/4/translation": {
+    "text": "The rules must be followed exactly.",
+    "source": "6e3ee5f1"
+  },
+  "b2-07-sein-zu/sections/0/body": {
+    "text": "[[sein + zu]] with an infinitive means a Passiv with a modal verb. The subject is the thing that something is done to. There are two meanings, can or must:",
+    "source": "281ad43e"
+  },
+  "b2-07-sein-zu/sections/0/phrases/0/translation": {
+    "text": "The task is easy to solve.",
+    "source": "db4d0d30"
+  },
+  "b2-07-sein-zu/sections/0/phrases/1/translation": {
+    "text": "The rules must be observed.",
+    "source": "962249ea"
+  },
+  "b2-07-sein-zu/sections/0/title": {
+    "text": "What does this structure mean?",
+    "source": "8b02cdaa"
+  },
+  "b2-07-sein-zu/sections/1/body": {
+    "text": "The context decides. With [[leicht]], [[schwer]] and [[kaum]] it usually means “can”. In instructions and rules it usually means “must”.\nIn instructions this structure is formal. In everyday speech we usually say [[man muss]] or [[man kann]].",
+    "source": "69edf32d"
+  },
+  "b2-07-sein-zu/sections/1/phrases/0/translation": {
+    "text": "The writing can hardly be read.",
+    "source": "a08e1794"
+  },
+  "b2-07-sein-zu/sections/1/phrases/1/translation": {
+    "text": "The helmet must be worn at all times.",
+    "source": "db818212"
+  },
+  "b2-07-sein-zu/sections/1/title": {
+    "text": "Can or must?",
+    "source": "99a786b4"
+  },
+  "b2-07-sein-zu/sections/2/body": {
+    "text": "[[zu]] goes between the two parts, written as one word:",
+    "source": "4f6e8e99"
+  },
+  "b2-07-sein-zu/sections/2/phrases/0/translation": {
+    "text": "The light must be switched off.",
+    "source": "7c35bd65"
+  },
+  "b2-07-sein-zu/sections/2/title": {
+    "text": "With separable verbs",
+    "source": "bc10ca9a"
+  },
+  "b2-07-sein-zu/sections/3/body": {
+    "text": "We only change [[sein]]:",
+    "source": "46ee8213"
+  },
+  "b2-07-sein-zu/sections/3/phrases/0/translation": {
+    "text": "There was nothing that could be done about it.",
+    "source": "fed33356"
+  },
+  "b2-07-sein-zu/sections/3/title": {
+    "text": "in the past",
+    "source": "437165ba"
+  },
+  "b2-07-sein-zu/support/0/explanation": {
+    "text": "With [[zu]] + infinitive in a passive sense we use [[sein]]: [[sind zu waschen]].",
+    "source": "426013e4"
+  },
+  "b2-07-sein-zu/support/0/translation": {
+    "text": "Hands must be washed before work.",
+    "source": "9a1d77ae"
+  },
+  "b2-07-sein-zu/support/1/explanation": {
+    "text": "[[zu]] with the infinitive: [[zu machen]].",
+    "source": "a7cb3d6f"
+  },
+  "b2-07-sein-zu/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-07-sein-zu/support/10/explanation": {
+    "text": "[[zu]] between [[aus]] and [[füllen]]: [[auszufüllen]].",
+    "source": "4cf4164a"
+  },
+  "b2-07-sein-zu/support/10/prompt": {
+    "text": "Rewrite with [[sein + zu]]: [[Man muss das Formular ausfüllen. → Das Formular ist ___.]] (one word)",
+    "source": "e39679fe"
+  },
+  "b2-07-sein-zu/support/11/explanation": {
+    "text": "The past of [[ist zu hören]] is [[war zu hören]].",
+    "source": "ca2c653d"
+  },
+  "b2-07-sein-zu/support/11/translation": {
+    "text": "The music could be heard all over the building until the police came.",
+    "source": "90e09152"
+  },
+  "b2-07-sein-zu/support/12/explanation": {
+    "text": "We only change [[sein]]: [[war]].",
+    "source": "a7889741"
+  },
+  "b2-07-sein-zu/support/12/prompt": {
+    "text": "Which sentence is in the past?",
+    "source": "99874b81"
+  },
+  "b2-07-sein-zu/support/13/explanation": {
+    "text": "The subject is plural and [[gestern]] is the past: [[waren]].",
+    "source": "a61e78ec"
+  },
+  "b2-07-sein-zu/support/13/prompt": {
+    "text": "Complete with one word: [[Die Schmerzen ___ gestern kaum auszuhalten.]] (sein)",
+    "source": "97385660"
+  },
+  "b2-07-sein-zu/support/14/explanation": {
+    "text": "[[war]] is in second position and [[zu lesen]] at the end.",
+    "source": "f0527bd1"
+  },
+  "b2-07-sein-zu/support/14/translation": {
+    "text": "The letter was hard to read.",
+    "source": "73e4da94"
+  },
+  "b2-07-sein-zu/support/2/explanation": {
+    "text": "[[zu finden]] at the end of the sentence.",
+    "source": "b7b0866e"
+  },
+  "b2-07-sein-zu/support/2/translation": {
+    "text": "The way is easy to find.",
+    "source": "cd6e1149"
+  },
+  "b2-07-sein-zu/support/3/explanation": {
+    "text": "[[übersetzen]] meaning “to translate” is inseparable, so [[zu]] comes before it.",
+    "source": "89c55690"
+  },
+  "b2-07-sein-zu/support/3/prompt": {
+    "text": "Complete with two words: [[Man kann das Wort schwer übersetzen. → Das Wort ist schwer ___.]]",
+    "source": "99366960"
+  },
+  "b2-07-sein-zu/support/4/explanation": {
+    "text": "In instructions the meaning is “must”: [[muss getragen werden]].",
+    "source": "f9af9c69"
+  },
+  "b2-07-sein-zu/support/4/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-07-sein-zu/support/5/explanation": {
+    "text": "With [[leicht]] the meaning is “can”. The other two sentences are instructions.",
+    "source": "1f0f5640"
+  },
+  "b2-07-sein-zu/support/5/prompt": {
+    "text": "Which sentence expresses possibility?",
+    "source": "8113fb49"
+  },
+  "b2-07-sein-zu/support/6/explanation": {
+    "text": "With [[nicht]] the meaning here is that it’s impossible: [[kann nicht]].",
+    "source": "88e0a423"
+  },
+  "b2-07-sein-zu/support/6/translation": {
+    "text": "“Die Aufgabe ist nicht zu schaffen” means: it can’t be done.",
+    "source": "52dde3e9"
+  },
+  "b2-07-sein-zu/support/7/explanation": {
+    "text": "[[leicht zu erklären]]: it can be explained easily.",
+    "source": "d4330769"
+  },
+  "b2-07-sein-zu/support/7/translation": {
+    "text": "This mistake is easy to explain.",
+    "source": "72e65c24"
+  },
+  "b2-07-sein-zu/support/8/explanation": {
+    "text": "[[hinausbringen]] is separable: [[zu]] between the two parts.",
+    "source": "5fb2f6eb"
+  },
+  "b2-07-sein-zu/support/8/translation": {
+    "text": "The rubbish must be taken out every day.",
+    "source": "22794c7d"
+  },
+  "b2-07-sein-zu/support/9/explanation": {
+    "text": "[[mitbringen]] is separable: [[mitzubringen]], one word.",
+    "source": "3f583906"
+  },
+  "b2-07-sein-zu/support/9/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
   "b2-07-sein-zu/title": {
     "text": "An alternative to the passive: sein + zu",
     "source": "bbf929d4"
+  },
+  "word/anweisen/exampleTranslation": {
+    "text": "The boss instructed us to leave the building.",
+    "source": "9ba9ef2e"
+  },
+  "word/anweisen/meaning": {
+    "text": "to instruct (someone to do something)",
+    "source": "00885399"
+  },
+  "word/beaufsichtigen/exampleTranslation": {
+    "text": "A teacher supervises the pupils during the break.",
+    "source": "0df34bed"
+  },
+  "word/beaufsichtigen/meaning": {
+    "text": "to supervise",
+    "source": "df37d83d"
+  },
+  "word/das Betriebsgelände/exampleTranslation": {
+    "text": "Smoking is forbidden on the company premises.",
+    "source": "9064e6f0"
+  },
+  "word/das Betriebsgelände/meaning": {
+    "text": "the company premises",
+    "source": "fea7a99b"
+  },
+  "word/der Arbeitsschutz/exampleTranslation": {
+    "text": "Health and safety at work is the company’s responsibility.",
+    "source": "045f6b3a"
+  },
+  "word/der Arbeitsschutz/meaning": {
+    "text": "the health and safety at work",
+    "source": "f14b4996"
+  },
+  "word/der Feuerlöscher/exampleTranslation": {
+    "text": "The fire extinguisher hangs next to the door.",
+    "source": "2a05615f"
+  },
+  "word/der Feuerlöscher/meaning": {
+    "text": "the fire extinguisher",
+    "source": "2fdfa4f2"
+  },
+  "word/der Notausgang/exampleTranslation": {
+    "text": "The emergency exit must be kept clear at all times.",
+    "source": "c708d280"
+  },
+  "word/der Notausgang/meaning": {
+    "text": "the emergency exit",
+    "source": "9f9097c2"
+  },
+  "word/die Anweisung/exampleTranslation": {
+    "text": "Please follow the staff’s instructions.",
+    "source": "38353b6c"
+  },
+  "word/die Anweisung/meaning": {
+    "text": "the instruction",
+    "source": "1bf5b1c4"
+  },
+  "word/die Aufsicht/exampleTranslation": {
+    "text": "Children may only swim under supervision.",
+    "source": "28825550"
+  },
+  "word/die Aufsicht/meaning": {
+    "text": "the supervision",
+    "source": "3b7e9d73"
+  },
+  "word/die Schutzkleidung/exampleTranslation": {
+    "text": "Everyone wears protective clothing on the building site.",
+    "source": "4a66d7d6"
+  },
+  "word/die Schutzkleidung/meaning": {
+    "text": "the protective clothing",
+    "source": "c658229d"
+  },
+  "word/die Sorgfalt/exampleTranslation": {
+    "text": "This work requires great care.",
+    "source": "d6de1865"
+  },
+  "word/die Sorgfalt/meaning": {
+    "text": "the care, the thoroughness",
+    "source": "46642754"
+  },
+  "word/die Unfallverhütung/exampleTranslation": {
+    "text": "The accident prevention course is compulsory.",
+    "source": "f4f1e193"
+  },
+  "word/die Unfallverhütung/meaning": {
+    "text": "the accident prevention",
+    "source": "2c88c842"
+  },
+  "word/die Zuwiderhandlung/exampleTranslation": {
+    "text": "Violations may be punished.",
+    "source": "92128c3b"
+  },
+  "word/die Zuwiderhandlung/meaning": {
+    "text": "the violation, the breach (of rules)",
+    "source": "24b25d88"
+  },
+  "word/fahrlässig/exampleTranslation": {
+    "text": "It was negligent to leave the candle burning.",
+    "source": "67b9a6f1"
+  },
+  "word/fahrlässig/meaning": {
+    "text": "negligent",
+    "source": "8e6ea424"
+  },
+  "word/sorgfältig/exampleTranslation": {
+    "text": "Read the text through carefully!",
+    "source": "d067da54"
+  },
+  "word/sorgfältig/meaning": {
+    "text": "careful, carefully",
+    "source": "89397548"
+  },
+  "word/unverzüglich/exampleTranslation": {
+    "text": "Report every accident without delay!",
+    "source": "4b1589db"
+  },
+  "word/unverzüglich/meaning": {
+    "text": "without delay",
+    "source": "2ff3445b"
   }
 }

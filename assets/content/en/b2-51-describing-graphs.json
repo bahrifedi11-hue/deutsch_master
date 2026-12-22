@@ -1,0 +1,410 @@
+{
+  "b2-51-describing-graphs/examples/0/translation": {
+    "text": "The diagram shows how the population has developed.",
+    "source": "5386fc89"
+  },
+  "b2-51-describing-graphs/examples/1/translation": {
+    "text": "The number of inhabitants has shrunk from 2000 to 1500.",
+    "source": "7a24b97b"
+  },
+  "b2-51-describing-graphs/examples/2/translation": {
+    "text": "Families with one child make up the largest share.",
+    "source": "d039e8ff"
+  },
+  "b2-51-describing-graphs/examples/3/translation": {
+    "text": "Consumption has fallen by a third.",
+    "source": "e85542ac"
+  },
+  "b2-51-describing-graphs/examples/4/translation": {
+    "text": "On average we read for 20 minutes a day.",
+    "source": "32068f1f"
+  },
+  "b2-51-describing-graphs/exercises/0/explanation": {
+    "text": "The difference between the two numbers: [[um]].",
+    "source": "d4a955d1"
+  },
+  "b2-51-describing-graphs/exercises/0/translation": {
+    "text": "The number rose from 100 to 120. So it rose by 20.",
+    "source": "2aa81124"
+  },
+  "b2-51-describing-graphs/exercises/1/explanation": {
+    "text": "From 50 to 100: twice as many, so [[sich verdoppeln]].",
+    "source": "1c3b51a1"
+  },
+  "b2-51-describing-graphs/exercises/1/translation": {
+    "text": "In 2010 there were 50; today there are 100. The number has doubled.",
+    "source": "6f5ea13b"
+  },
+  "b2-51-describing-graphs/exercises/2/explanation": {
+    "text": "In the introduction we give the topic of the graph, without an opinion.",
+    "source": "305eabb9"
+  },
+  "b2-51-describing-graphs/exercises/2/prompt": {
+    "text": "Which sentence suits the introduction?",
+    "source": "b3b4eb2b"
+  },
+  "b2-51-describing-graphs/exercises/3/explanation": {
+    "text": "The verb [[stammen]] second, then the source with [[aus]] + Dativ.",
+    "source": "926338e0"
+  },
+  "b2-51-describing-graphs/exercises/3/translation": {
+    "text": "The data come from a recent study.",
+    "source": "5a0e724a"
+  },
+  "b2-51-describing-graphs/exercises/4/explanation": {
+    "text": "The start is [[von]] and the end is [[auf]].",
+    "source": "b385eef9"
+  },
+  "b2-51-describing-graphs/exercises/4/prompt": {
+    "text": "Complete with a preposition: [[Der Preis fiel von 80 ___ 60 Euro.]]",
+    "source": "7fb54157"
+  },
+  "b2-51-describing-graphs/quiz/0/translation": {
+    "text": "There used to be 300; now there are 500. The number has risen to 500.",
+    "source": "9369e30d"
+  },
+  "b2-51-describing-graphs/quiz/1/prompt": {
+    "text": "What is the opposite of [[zunehmen]]?",
+    "source": "bf5c0cd5"
+  },
+  "b2-51-describing-graphs/quiz/2/translation": {
+    "text": "There are 40 in Bonn and 80 in Cologne. There are twice as many in Cologne as in Bonn.",
+    "source": "acfb1347"
+  },
+  "b2-51-describing-graphs/quiz/3/translation": {
+    "text": "The graph shows how rents have developed.",
+    "source": "566a9eb0"
+  },
+  "b2-51-describing-graphs/quiz/4/translation": {
+    "text": "Compared with the previous year, prices have stayed the same.",
+    "source": "bd5251f3"
+  },
+  "b2-51-describing-graphs/sections/0/body": {
+    "text": "First we give the topic of the graph, then the source of the data:",
+    "source": "d850840c"
+  },
+  "b2-51-describing-graphs/sections/0/phrases/0/translation": {
+    "text": "The graph shows how many people live alone.",
+    "source": "aa6634b0"
+  },
+  "b2-51-describing-graphs/sections/0/phrases/1/translation": {
+    "text": "The data are from 2020.",
+    "source": "d4ae31f3"
+  },
+  "b2-51-describing-graphs/sections/0/title": {
+    "text": "The introduction: topic and source",
+    "source": "04566cd7"
+  },
+  "b2-51-describing-graphs/sections/1/body": {
+    "text": "[[um]] gives the difference, [[auf]] gives the final result, and [[von … auf]] gives the start and end:",
+    "source": "3703f070"
+  },
+  "b2-51-describing-graphs/sections/1/phrases/0/translation": {
+    "text": "The number has risen by 10 per cent.",
+    "source": "af4cfbd9"
+  },
+  "b2-51-describing-graphs/sections/1/phrases/1/translation": {
+    "text": "The number has risen to 500.",
+    "source": "6ba3db7c"
+  },
+  "b2-51-describing-graphs/sections/1/phrases/2/translation": {
+    "text": "The share fell from 30 to 20 per cent.",
+    "source": "e67c0fc8"
+  },
+  "b2-51-describing-graphs/sections/1/title": {
+    "text": "The trend: um or auf?",
+    "source": "a4ba2c68"
+  },
+  "b2-51-describing-graphs/sections/2/phrases/0/translation": {
+    "text": "The number of cyclists has doubled.",
+    "source": "4f9a5b27"
+  },
+  "b2-51-describing-graphs/sections/2/phrases/1/translation": {
+    "text": "The price has stayed the same.",
+    "source": "b9e5784c"
+  },
+  "b2-51-describing-graphs/sections/2/title": {
+    "text": "More verbs for trends",
+    "source": "5f7df220"
+  },
+  "b2-51-describing-graphs/sections/3/phrases/0/translation": {
+    "text": "Twice as many people live in the city as in the country.",
+    "source": "1458d28a"
+  },
+  "b2-51-describing-graphs/sections/3/phrases/1/translation": {
+    "text": "Compared with the previous year there are fewer accidents.",
+    "source": "47e4dd46"
+  },
+  "b2-51-describing-graphs/sections/3/title": {
+    "text": "Comparison",
+    "source": "8afe086e"
+  },
+  "b2-51-describing-graphs/support/0/explanation": {
+    "text": "The difference: [[um zwei Euro]].",
+    "source": "29d1fb8d"
+  },
+  "b2-51-describing-graphs/support/0/translation": {
+    "text": "It used to cost 10 euros, now it’s 12. The price has gone up by two euros.",
+    "source": "bd537379"
+  },
+  "b2-51-describing-graphs/support/1/explanation": {
+    "text": "The start with [[von]] and the end with [[auf]].",
+    "source": "a64a8add"
+  },
+  "b2-51-describing-graphs/support/1/prompt": {
+    "text": "Complete with a preposition: [[Der Anteil stieg ___ 20 auf 25 Prozent.]]",
+    "source": "53b55d84"
+  },
+  "b2-51-describing-graphs/support/10/explanation": {
+    "text": "[[den Anteil haben]]: an object in the Akkusativ, and the subject is [[das Auto]].",
+    "source": "451d6629"
+  },
+  "b2-51-describing-graphs/support/10/translation": {
+    "text": "The car has the largest share with 60 per cent.",
+    "source": "2778588d"
+  },
+  "b2-51-describing-graphs/support/11/explanation": {
+    "text": "We only describe the data, without personal stories.",
+    "source": "a4ca5cbf"
+  },
+  "b2-51-describing-graphs/support/11/prompt": {
+    "text": "Which sentence doesn’t belong in a description of a graph?",
+    "source": "beae45d1"
+  },
+  "b2-51-describing-graphs/support/12/explanation": {
+    "text": "The source with [[stammen aus]].",
+    "source": "b2f0e4eb"
+  },
+  "b2-51-describing-graphs/support/12/translation": {
+    "text": "The data come from a survey of 1000 people.",
+    "source": "4c5d6085"
+  },
+  "b2-51-describing-graphs/support/13/explanation": {
+    "text": "The usual sentence: [[Die Grafik zeigt …]]",
+    "source": "7bde1e02"
+  },
+  "b2-51-describing-graphs/support/13/prompt": {
+    "text": "Complete with a verb: [[Die Grafik ___, wie alt die Menschen werden.]] (shows)",
+    "source": "2459e201"
+  },
+  "b2-51-describing-graphs/support/14/answer": {
+    "text": "the topic and the source",
+    "source": "98402cac"
+  },
+  "b2-51-describing-graphs/support/14/distractors/0": {
+    "text": "our personal opinion",
+    "source": "ae8ab0d0"
+  },
+  "b2-51-describing-graphs/support/14/distractors/1": {
+    "text": "the smallest number",
+    "source": "828a1ad4"
+  },
+  "b2-51-describing-graphs/support/14/explanation": {
+    "text": "The introduction: the topic, then the source, then the details.",
+    "source": "693e454a"
+  },
+  "b2-51-describing-graphs/support/14/prompt": {
+    "text": "What do we give first?",
+    "source": "a38bc4de"
+  },
+  "b2-51-describing-graphs/support/2/answer": {
+    "text": "the difference is 50",
+    "source": "3b0cec9d"
+  },
+  "b2-51-describing-graphs/support/2/distractors/0": {
+    "text": "the number is now 50",
+    "source": "1df4d6f1"
+  },
+  "b2-51-describing-graphs/support/2/distractors/1": {
+    "text": "the number was 50 at the start",
+    "source": "88af3904"
+  },
+  "b2-51-describing-graphs/support/2/explanation": {
+    "text": "[[um]] only gives the difference.",
+    "source": "c5cea45a"
+  },
+  "b2-51-describing-graphs/support/2/prompt": {
+    "text": "What do we learn from this sentence?",
+    "source": "2495f678"
+  },
+  "b2-51-describing-graphs/support/3/explanation": {
+    "text": "[[auf]] gives the final result.",
+    "source": "7bbe9319"
+  },
+  "b2-51-describing-graphs/support/3/translation": {
+    "text": "Turnover fell to two million euros.",
+    "source": "628efcb8"
+  },
+  "b2-51-describing-graphs/support/4/explanation": {
+    "text": "No change: [[gleich bleiben]].",
+    "source": "505ba1f9"
+  },
+  "b2-51-describing-graphs/support/4/translation": {
+    "text": "2015: 30 per cent, 2020: 30 per cent. The share has stayed the same.",
+    "source": "7306b260"
+  },
+  "b2-51-describing-graphs/support/5/explanation": {
+    "text": "The opposite of [[wachsen]] is [[schrumpfen]].",
+    "source": "9d2caa9e"
+  },
+  "b2-51-describing-graphs/support/5/translation": {
+    "text": "The village has fewer and fewer inhabitants. It’s shrinking.",
+    "source": "89eaefd0"
+  },
+  "b2-51-describing-graphs/support/6/explanation": {
+    "text": "[[zunehmen]] = to increase.",
+    "source": "46cf5508"
+  },
+  "b2-51-describing-graphs/support/6/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-51-describing-graphs/support/7/explanation": {
+    "text": "[[ver-]] is inseparable, so there’s no [[ge-]].",
+    "source": "889e573e"
+  },
+  "b2-51-describing-graphs/support/7/prompt": {
+    "text": "Complete with the Partizip II of [[sich verdoppeln]]: [[Die Kosten haben sich ___.]]",
+    "source": "6b6785c0"
+  },
+  "b2-51-describing-graphs/support/8/explanation": {
+    "text": "5 is half of 10: [[halb so viele wie]].",
+    "source": "100581dc"
+  },
+  "b2-51-describing-graphs/support/8/translation": {
+    "text": "Tim reads 10 books, Eva 5. Eva reads half as many books as Tim.",
+    "source": "aa79f1e6"
+  },
+  "b2-51-describing-graphs/support/9/explanation": {
+    "text": "After the Komparativ [[mehr]] we use [[als]].",
+    "source": "3700cfe5"
+  },
+  "b2-51-describing-graphs/support/9/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-51-describing-graphs/title": {
+    "text": "Describing a graph",
+    "source": "ee502c97"
+  },
+  "word/das Diagramm/exampleTranslation": {
+    "text": "The diagram is on page twelve.",
+    "source": "5aff62e3"
+  },
+  "word/das Diagramm/meaning": {
+    "text": "the diagram, the chart",
+    "source": "d7af11f3"
+  },
+  "word/das Kreisdiagramm/exampleTranslation": {
+    "text": "You can see the shares well in the pie chart.",
+    "source": "60d30da6"
+  },
+  "word/das Kreisdiagramm/meaning": {
+    "text": "the pie chart",
+    "source": "1bfd6f93"
+  },
+  "word/das Säulendiagramm/exampleTranslation": {
+    "text": "The bar chart has five bars.",
+    "source": "e0384a90"
+  },
+  "word/das Säulendiagramm/meaning": {
+    "text": "the bar chart",
+    "source": "ba50292b"
+  },
+  "word/der Anteil/exampleTranslation": {
+    "text": "The proportion of women is 40 per cent.",
+    "source": "e1b88cb1"
+  },
+  "word/der Anteil/meaning": {
+    "text": "the share, the proportion",
+    "source": "cb84c448"
+  },
+  "word/der Durchschnitt/exampleTranslation": {
+    "text": "Our school is above average.",
+    "source": "45b0032f"
+  },
+  "word/der Durchschnitt/meaning": {
+    "text": "the average",
+    "source": "83cbc108"
+  },
+  "word/der Schwerpunkt/exampleTranslation": {
+    "text": "The main focus of the course is speaking.",
+    "source": "5a733d47"
+  },
+  "word/der Schwerpunkt/meaning": {
+    "text": "the main focus",
+    "source": "121caa52"
+  },
+  "word/die Abnahme/exampleTranslation": {
+    "text": "The decrease in bees is a problem.",
+    "source": "d2fd4d8f"
+  },
+  "word/die Abnahme/meaning": {
+    "text": "the decrease",
+    "source": "c259921c"
+  },
+  "word/die Grafik/exampleTranslation": {
+    "text": "The graph compares three countries.",
+    "source": "469e60f1"
+  },
+  "word/die Grafik/meaning": {
+    "text": "the graph",
+    "source": "9f33e6f5"
+  },
+  "word/die Statistik/exampleTranslation": {
+    "text": "According to the statistics there are fewer accidents.",
+    "source": "99fceaa2"
+  },
+  "word/die Statistik/meaning": {
+    "text": "the statistics",
+    "source": "f3c3f7b9"
+  },
+  "word/die Verdopplung/exampleTranslation": {
+    "text": "It’s unlikely that the number will double.",
+    "source": "17d4ab3c"
+  },
+  "word/die Verdopplung/meaning": {
+    "text": "the doubling",
+    "source": "274f34be"
+  },
+  "word/die Zunahme/exampleTranslation": {
+    "text": "The increase in traffic is making many people ill.",
+    "source": "79c80b17"
+  },
+  "word/die Zunahme/meaning": {
+    "text": "the increase",
+    "source": "66e5ab0b"
+  },
+  "word/durchschnittlich/exampleTranslation": {
+    "text": "He sleeps seven hours on average.",
+    "source": "cc47766e"
+  },
+  "word/durchschnittlich/meaning": {
+    "text": "on average",
+    "source": "93787f5c"
+  },
+  "word/schrumpfen/exampleTranslation": {
+    "text": "The population of the village is shrinking.",
+    "source": "aa352455"
+  },
+  "word/schrumpfen/meaning": {
+    "text": "to shrink",
+    "source": "f8cdad57"
+  },
+  "word/sich verdoppeln/exampleTranslation": {
+    "text": "Prices have doubled since 2005.",
+    "source": "f2625c0c"
+  },
+  "word/sich verdoppeln/meaning": {
+    "text": "to double",
+    "source": "b800c1da"
+  },
+  "word/veranschaulichen/exampleTranslation": {
+    "text": "An example illustrates the rule.",
+    "source": "7098c306"
+  },
+  "word/veranschaulichen/meaning": {
+    "text": "to illustrate",
+    "source": "880441bc"
+  }
+}

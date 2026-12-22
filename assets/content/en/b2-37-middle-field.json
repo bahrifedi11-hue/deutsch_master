@@ -1,0 +1,390 @@
+{
+  "b2-37-middle-field/examples/0/translation": {
+    "text": "Can you explain that to me, please?",
+    "source": "04a9f4e2"
+  },
+  "b2-37-middle-field/examples/1/translation": {
+    "text": "The father reads the children a story every evening.",
+    "source": "7fa7f7b1"
+  },
+  "b2-37-middle-field/examples/2/translation": {
+    "text": "He hasn’t told her yet.",
+    "source": "9cf93239"
+  },
+  "b2-37-middle-field/examples/3/translation": {
+    "text": "We’re walking to school today.",
+    "source": "a1a537da"
+  },
+  "b2-37-middle-field/examples/4/translation": {
+    "text": "She watched the film on her own.",
+    "source": "6bab4073"
+  },
+  "b2-37-middle-field/exercises/0/explanation": {
+    "text": "The pronoun [[dir]] comes before the noun [[die Wohnung]].",
+    "source": "98a19b7e"
+  },
+  "b2-37-middle-field/exercises/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/exercises/1/explanation": {
+    "text": "Two pronouns: Akkusativ [[es]] before Dativ [[ihr]].",
+    "source": "ba60052d"
+  },
+  "b2-37-middle-field/exercises/1/translation": {
+    "text": "Did you give Mia the money? – Yes, I gave it to her.",
+    "source": "988474a0"
+  },
+  "b2-37-middle-field/exercises/2/explanation": {
+    "text": "When, [[heute]], then how, [[mit dem Bus]].",
+    "source": "920c3c76"
+  },
+  "b2-37-middle-field/exercises/2/translation": {
+    "text": "He’s going by bus today.",
+    "source": "55343f0e"
+  },
+  "b2-37-middle-field/exercises/3/explanation": {
+    "text": "The new information, [[ein Auto]], comes after the adverb.",
+    "source": "55eec557"
+  },
+  "b2-37-middle-field/exercises/3/translation": {
+    "text": "I bought a car yesterday. It’s red.",
+    "source": "873fda70"
+  },
+  "b2-37-middle-field/exercises/4/explanation": {
+    "text": "Akkusativ [[ihn]] before Dativ [[ihm]].",
+    "source": "4133d3db"
+  },
+  "b2-37-middle-field/exercises/4/prompt": {
+    "text": "Replace the two nouns with pronouns: [[Ich gebe dem Mann den Schlüssel. → Ich gebe ___.]] (two words)",
+    "source": "05c18b70"
+  },
+  "b2-37-middle-field/quiz/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/quiz/1/translation": {
+    "text": "The letter? I’ve already sent it to him.",
+    "source": "d7b34c17"
+  },
+  "b2-37-middle-field/quiz/2/translation": {
+    "text": "We’re flying to Rome in the summer.",
+    "source": "8ca63a3b"
+  },
+  "b2-37-middle-field/quiz/3/prompt": {
+    "text": "Which is the TeKaMoLo order?",
+    "source": "4cb8dd85"
+  },
+  "b2-37-middle-field/quiz/4/prompt": {
+    "text": "The new information is the present. Which order fits?",
+    "source": "76329f8e"
+  },
+  "b2-37-middle-field/sections/0/body": {
+    "text": "Two nouns: Dativ before Akkusativ. A pronoun comes before a noun. Two pronouns: Akkusativ before Dativ:",
+    "source": "c40c0700"
+  },
+  "b2-37-middle-field/sections/0/phrases/0/translation": {
+    "text": "I give the child the book.",
+    "source": "7fcfb4f2"
+  },
+  "b2-37-middle-field/sections/0/phrases/1/translation": {
+    "text": "I give him the book.",
+    "source": "200752f6"
+  },
+  "b2-37-middle-field/sections/0/phrases/2/translation": {
+    "text": "I give it to the child.",
+    "source": "82870b71"
+  },
+  "b2-37-middle-field/sections/0/phrases/3/translation": {
+    "text": "I give it to him.",
+    "source": "774a856a"
+  },
+  "b2-37-middle-field/sections/0/title": {
+    "text": "Noun and pronoun",
+    "source": "989f5098"
+  },
+  "b2-37-middle-field/sections/1/body": {
+    "text": "What is known ([[der, das, dieser]]) comes early, and what is new ([[ein, kein]]) comes late:",
+    "source": "df4cff71"
+  },
+  "b2-37-middle-field/sections/1/phrases/0/translation": {
+    "text": "I bought the car yesterday.",
+    "source": "874758f3"
+  },
+  "b2-37-middle-field/sections/1/phrases/1/translation": {
+    "text": "I bought a car yesterday.",
+    "source": "bf4b2aeb"
+  },
+  "b2-37-middle-field/sections/1/title": {
+    "text": "Known before new",
+    "source": "d614bc6b"
+  },
+  "b2-37-middle-field/sections/2/body": {
+    "text": "[[temporal]] (when?) → [[kausal]] (why?) → [[modal]] (how?) → [[lokal]] (where?)",
+    "source": "34dec3ef"
+  },
+  "b2-37-middle-field/sections/2/phrases/0/translation": {
+    "text": "She’s going to Bonn by train tomorrow because of work.",
+    "source": "60d29fd3"
+  },
+  "b2-37-middle-field/sections/2/title": {
+    "text": "Adverbials: TeKaMoLo",
+    "source": "95f22cdd"
+  },
+  "b2-37-middle-field/sections/3/body": {
+    "text": "What we want to stress goes in first position or near the end. This order is a strong habit, not a strict law:",
+    "source": "092a2b3b"
+  },
+  "b2-37-middle-field/sections/3/phrases/0/translation": {
+    "text": "It’s Bonn she’s going to tomorrow, not Cologne.",
+    "source": "8d8355ac"
+  },
+  "b2-37-middle-field/sections/3/title": {
+    "text": "Emphasis",
+    "source": "bccca248"
+  },
+  "b2-37-middle-field/support/0/explanation": {
+    "text": "Two nouns: Dativ [[den Gästen]] before Akkusativ [[die Karte]].",
+    "source": "03d85d32"
+  },
+  "b2-37-middle-field/support/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/support/1/explanation": {
+    "text": "The person is in the Dativ and comes before the thing.",
+    "source": "0425a175"
+  },
+  "b2-37-middle-field/support/1/translation": {
+    "text": "I’m buying my sister new shoes.",
+    "source": "19a14a9a"
+  },
+  "b2-37-middle-field/support/10/explanation": {
+    "text": "[[heute]] is time, [[ins Kino]] is place and [[gemeinsam]] is manner.",
+    "source": "a744a62d"
+  },
+  "b2-37-middle-field/support/10/prompt": {
+    "text": "Which word answers the question “how?” in the sentence?",
+    "source": "dbf14f0f"
+  },
+  "b2-37-middle-field/support/11/explanation": {
+    "text": "Place comes last: [[lokal]].",
+    "source": "91613645"
+  },
+  "b2-37-middle-field/support/11/prompt": {
+    "text": "Complete with the name of the last part: [[temporal – kausal – modal – ___]]",
+    "source": "875b553f"
+  },
+  "b2-37-middle-field/support/12/explanation": {
+    "text": "Time, [[seit Mai]], before place, [[in Berlin]].",
+    "source": "efce1221"
+  },
+  "b2-37-middle-field/support/12/prompt": {
+    "text": "Which word order is correct?",
+    "source": "b3999682"
+  },
+  "b2-37-middle-field/support/13/explanation": {
+    "text": "[[es]] in the Akkusativ before [[dir]] in the Dativ.",
+    "source": "af5dd9e5"
+  },
+  "b2-37-middle-field/support/13/translation": {
+    "text": "The bike? I’m giving it to you.",
+    "source": "a32c6fb6"
+  },
+  "b2-37-middle-field/support/14/explanation": {
+    "text": "The two pronouns come early, after [[hat]], then the adverb.",
+    "source": "44db1134"
+  },
+  "b2-37-middle-field/support/14/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/support/2/explanation": {
+    "text": "The Dativ [[dem Schüler]] first, with the new information [[eine Aufgabe]] at the end.",
+    "source": "a36ee090"
+  },
+  "b2-37-middle-field/support/2/translation": {
+    "text": "She’s explaining a task to the pupil.",
+    "source": "08b703a3"
+  },
+  "b2-37-middle-field/support/3/explanation": {
+    "text": "For example: [[Ich gebe dem Kind das Buch.]]",
+    "source": "1cbe8b9b"
+  },
+  "b2-37-middle-field/support/3/prompt": {
+    "text": "Which noun usually comes first in the middle of the sentence?",
+    "source": "45e8592c"
+  },
+  "b2-37-middle-field/support/4/explanation": {
+    "text": "Two pronouns: Akkusativ before Dativ.",
+    "source": "9022b1ee"
+  },
+  "b2-37-middle-field/support/4/translation": {
+    "text": "Where’s the book? – I gave it back to them.",
+    "source": "9d1b9169"
+  },
+  "b2-37-middle-field/support/5/explanation": {
+    "text": "[[das Problem → es]], and [[der Frau → ihr]], in this order: Akkusativ first.",
+    "source": "c1380467"
+  },
+  "b2-37-middle-field/support/5/prompt": {
+    "text": "Use two pronouns: [[Er erklärt der Frau das Problem. → Er erklärt ___.]] (two words)",
+    "source": "7bd3360d"
+  },
+  "b2-37-middle-field/support/6/explanation": {
+    "text": "The subject [[du]], then [[es]], then [[mir]].",
+    "source": "f861062d"
+  },
+  "b2-37-middle-field/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/support/7/explanation": {
+    "text": "The pronoun [[ihr]] comes before the noun [[die Stadt]].",
+    "source": "a2e15cb2"
+  },
+  "b2-37-middle-field/support/7/translation": {
+    "text": "I’m showing her the city.",
+    "source": "8efd0e5f"
+  },
+  "b2-37-middle-field/support/8/explanation": {
+    "text": "Time first, then manner, then place.",
+    "source": "5a8d1277"
+  },
+  "b2-37-middle-field/support/8/translation": {
+    "text": "She’s going to Vienna by train tomorrow.",
+    "source": "327742da"
+  },
+  "b2-37-middle-field/support/9/explanation": {
+    "text": "Time, [[heute]], before place, [[zu Hause]].",
+    "source": "43d4e052"
+  },
+  "b2-37-middle-field/support/9/translation": {
+    "text": "He’s staying at home today.",
+    "source": "72284ed3"
+  },
+  "b2-37-middle-field/title": {
+    "text": "Word order in the middle of the sentence",
+    "source": "ca59e838"
+  },
+  "word/adoptieren/exampleTranslation": {
+    "text": "The couple would like to adopt a child.",
+    "source": "27c91e94"
+  },
+  "word/adoptieren/meaning": {
+    "text": "to adopt (a child)",
+    "source": "c08ca4cf"
+  },
+  "word/alleinerziehend/exampleTranslation": {
+    "text": "Single mothers have little time for themselves.",
+    "source": "76615ca9"
+  },
+  "word/alleinerziehend/meaning": {
+    "text": "single (raising children alone)",
+    "source": "a7c954ad"
+  },
+  "word/das Adoptivkind/exampleTranslation": {
+    "text": "Their adopted child comes from Peru.",
+    "source": "ec971f01"
+  },
+  "word/das Adoptivkind/meaning": {
+    "text": "the adopted child",
+    "source": "e7add4ea"
+  },
+  "word/das Rollenbild/exampleTranslation": {
+    "text": "This old stereotype no longer applies today.",
+    "source": "2e922780"
+  },
+  "word/das Rollenbild/meaning": {
+    "text": "the role model, the role stereotype",
+    "source": "49100864"
+  },
+  "word/das Sorgerecht/exampleTranslation": {
+    "text": "After the divorce both share custody.",
+    "source": "53754272"
+  },
+  "word/das Sorgerecht/meaning": {
+    "text": "the custody (of children)",
+    "source": "74fb8746"
+  },
+  "word/der Haushaltsplan/exampleTranslation": {
+    "text": "The household rota says who’s cooking today.",
+    "source": "81b9db66"
+  },
+  "word/der Haushaltsplan/meaning": {
+    "text": "the household rota",
+    "source": "9e33e859"
+  },
+  "word/die Adoption/exampleTranslation": {
+    "text": "An adoption often takes several years.",
+    "source": "7a311017"
+  },
+  "word/die Adoption/meaning": {
+    "text": "the adoption",
+    "source": "7b2cf114"
+  },
+  "word/die Doppelbelastung/exampleTranslation": {
+    "text": "A job and caring for someone are a double burden.",
+    "source": "e7fcc787"
+  },
+  "word/die Doppelbelastung/meaning": {
+    "text": "the double burden",
+    "source": "4a5c4273"
+  },
+  "word/die Geborgenheit/exampleTranslation": {
+    "text": "Children need a feeling of security.",
+    "source": "de9a8297"
+  },
+  "word/die Geborgenheit/meaning": {
+    "text": "the feeling of security",
+    "source": "0c7051d2"
+  },
+  "word/die Kindererziehung/exampleTranslation": {
+    "text": "Both parents look after bringing up the children.",
+    "source": "69c7098b"
+  },
+  "word/die Kindererziehung/meaning": {
+    "text": "the bringing up of children",
+    "source": "78af762a"
+  },
+  "word/die Patchworkfamilie/exampleTranslation": {
+    "text": "A blended family often includes children from two marriages.",
+    "source": "73739e43"
+  },
+  "word/die Patchworkfamilie/meaning": {
+    "text": "the blended family",
+    "source": "ca1b56f6"
+  },
+  "word/die Rollenverteilung/exampleTranslation": {
+    "text": "The division of roles in the family has changed.",
+    "source": "4b4fde14"
+  },
+  "word/die Rollenverteilung/meaning": {
+    "text": "the division of roles",
+    "source": "18896f83"
+  },
+  "word/die Vereinbarkeit/exampleTranslation": {
+    "text": "It’s hard to balance family and work.",
+    "source": "e440cc67"
+  },
+  "word/die Vereinbarkeit/meaning": {
+    "text": "the balance, the compatibility (work and family)",
+    "source": "5eb79a8c"
+  },
+  "word/geborgen/exampleTranslation": {
+    "text": "I feel safe and secure at my gran’s.",
+    "source": "02905388"
+  },
+  "word/geborgen/meaning": {
+    "text": "safe, secure",
+    "source": "5c9d0e35"
+  },
+  "word/gleichgestellt/exampleTranslation": {
+    "text": "Women and men are equal before the law.",
+    "source": "86d1cadb"
+  },
+  "word/gleichgestellt/meaning": {
+    "text": "having equal rights",
+    "source": "5c36b07b"
+  }
+}

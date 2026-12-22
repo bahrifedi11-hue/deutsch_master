@@ -1,0 +1,374 @@
+{
+  "b2-22-nominal-temporal/examples/0/translation": {
+    "text": "There were long discussions before the minister’s resignation.",
+    "source": "7ac792f2"
+  },
+  "b2-22-nominal-temporal/examples/1/translation": {
+    "text": "A lot changed after the takeover of the company.",
+    "source": "9f91c2a3"
+  },
+  "b2-22-nominal-temporal/examples/2/translation": {
+    "text": "She has earned more since her promotion.",
+    "source": "38fc1346"
+  },
+  "b2-22-nominal-temporal/examples/3/translation": {
+    "text": "He wrote books until his death.",
+    "source": "12c0f4d3"
+  },
+  "b2-22-nominal-temporal/examples/4/translation": {
+    "text": "You switch off the light when leaving the office.",
+    "source": "cb4f13d0"
+  },
+  "b2-22-nominal-temporal/exercises/0/explanation": {
+    "text": "[[vor]] for time takes the Dativ: [[dem Beginn]].",
+    "source": "584fbc3b"
+  },
+  "b2-22-nominal-temporal/exercises/0/translation": {
+    "text": "Before the exam starts … → Before the start of the exam …",
+    "source": "ed8b8730"
+  },
+  "b2-22-nominal-temporal/exercises/1/explanation": {
+    "text": "The subject [[er]] becomes [[sein-]], with the feminine Dativ: [[seiner]].",
+    "source": "36777db0"
+  },
+  "b2-22-nominal-temporal/exercises/1/translation": {
+    "text": "After he had returned … → After his return …",
+    "source": "af64e1b1"
+  },
+  "b2-22-nominal-temporal/exercises/2/explanation": {
+    "text": "[[seitdem → seit]] with the dative: [[ihrem Umzug]].",
+    "source": "97587c09"
+  },
+  "b2-22-nominal-temporal/exercises/2/prompt": {
+    "text": "Rewrite with a noun:",
+    "source": "79d5999d"
+  },
+  "b2-22-nominal-temporal/exercises/3/explanation": {
+    "text": "The preposition and noun in first position, then the verb.",
+    "source": "81f54d3e"
+  },
+  "b2-22-nominal-temporal/exercises/3/translation": {
+    "text": "After the meal we’re going for a walk.",
+    "source": "eda5f932"
+  },
+  "b2-22-nominal-temporal/exercises/4/explanation": {
+    "text": "[[als]] for the same moment becomes [[bei]] + Dativ.",
+    "source": "88afb60a"
+  },
+  "b2-22-nominal-temporal/exercises/4/prompt": {
+    "text": "Complete with a preposition: [[Als sie ankam, regnete es. → ___ ihrer Ankunft regnete es.]]",
+    "source": "d29fbe4f"
+  },
+  "b2-22-nominal-temporal/quiz/0/translation": {
+    "text": "Before they got married … → Before their wedding …",
+    "source": "d9ec9e9b"
+  },
+  "b2-22-nominal-temporal/quiz/1/translation": {
+    "text": "After the boss had resigned … → After the boss’s resignation …",
+    "source": "2c5ff8f2"
+  },
+  "b2-22-nominal-temporal/quiz/2/prompt": {
+    "text": "Rewrite with a noun:",
+    "source": "79d5999d"
+  },
+  "b2-22-nominal-temporal/quiz/3/translation": {
+    "text": "Since his promotion he has had little free time.",
+    "source": "fdd9b3b8"
+  },
+  "b2-22-nominal-temporal/quiz/4/translation": {
+    "text": "The company has been growing since it was founded.",
+    "source": "ccd0bfd7"
+  },
+  "b2-22-nominal-temporal/sections/0/body": {
+    "text": "Every time conjunction has a preposition with the same meaning:\n[[bevor → vor]] · [[nachdem → nach]] · [[als / wenn → bei]] · [[seitdem → seit]] · [[bis → bis zu]]\nAll these prepositions take the Dativ.",
+    "source": "46a6e31b"
+  },
+  "b2-22-nominal-temporal/sections/0/phrases/0/translation": {
+    "text": "Before he left … → Before his departure …",
+    "source": "9a20c0f9"
+  },
+  "b2-22-nominal-temporal/sections/0/phrases/1/translation": {
+    "text": "After she had arrived … → After her arrival …",
+    "source": "81b7fc9d"
+  },
+  "b2-22-nominal-temporal/sections/0/title": {
+    "text": "From conjunction to preposition",
+    "source": "8bb454d9"
+  },
+  "b2-22-nominal-temporal/sections/1/body": {
+    "text": "If the subject is a pronoun, it becomes a possessive: [[er kam an → seine Ankunft]].\nIf it’s a noun, it becomes a Genitiv: [[die Firma wurde gegründet → die Gründung der Firma]].",
+    "source": "19e595c9"
+  },
+  "b2-22-nominal-temporal/sections/1/phrases/0/translation": {
+    "text": "She has led the team since the company was founded.",
+    "source": "bda11f5e"
+  },
+  "b2-22-nominal-temporal/sections/1/title": {
+    "text": "What happens to the subject?",
+    "source": "d6aae907"
+  },
+  "b2-22-nominal-temporal/sections/2/phrases/0/translation": {
+    "text": "Everyone was there when the director was appointed.",
+    "source": "4e05614c"
+  },
+  "b2-22-nominal-temporal/sections/2/title": {
+    "text": "The object becomes a Genitiv too",
+    "source": "60b3907d"
+  },
+  "b2-22-nominal-temporal/sections/3/body": {
+    "text": "[[während]] is also a preposition, but with the Genitiv:",
+    "source": "3653bb25"
+  },
+  "b2-22-nominal-temporal/sections/3/phrases/0/translation": {
+    "text": "Two schools were built during his term of office.",
+    "source": "7590c1c7"
+  },
+  "b2-22-nominal-temporal/sections/3/title": {
+    "text": "während for time",
+    "source": "12d7ada7"
+  },
+  "b2-22-nominal-temporal/support/0/explanation": {
+    "text": "[[bevor → vor]]: before.",
+    "source": "f06bea5c"
+  },
+  "b2-22-nominal-temporal/support/0/prompt": {
+    "text": "Which preposition matches [[bevor]]?",
+    "source": "040f0269"
+  },
+  "b2-22-nominal-temporal/support/1/explanation": {
+    "text": "[[seitdem → seit]]: since.",
+    "source": "0be8900c"
+  },
+  "b2-22-nominal-temporal/support/1/translation": {
+    "text": "Since he was ill, he has eaten healthily. → Since his illness he has eaten healthily.",
+    "source": "7c093204"
+  },
+  "b2-22-nominal-temporal/support/10/explanation": {
+    "text": "The change is: [[gründen → die Gründung]].",
+    "source": "05a5b2ec"
+  },
+  "b2-22-nominal-temporal/support/10/prompt": {
+    "text": "Turn the verb into a noun: [[Die Firma wurde 1990 gegründet. → die ___ der Firma]]",
+    "source": "242fdb65"
+  },
+  "b2-22-nominal-temporal/support/11/explanation": {
+    "text": "The same meaning: [[vor der Reise]] = [[bevor sie reist]].",
+    "source": "a5d8eaca"
+  },
+  "b2-22-nominal-temporal/support/11/translation": {
+    "text": "She packs her suitcase before the trip.",
+    "source": "7280a2b3"
+  },
+  "b2-22-nominal-temporal/support/12/explanation": {
+    "text": "[[der Abschluss]] in the dative: [[seinem]].",
+    "source": "1c8a9a2c"
+  },
+  "b2-22-nominal-temporal/support/12/translation": {
+    "text": "After graduating he’s looking for work.",
+    "source": "1c6f2d93"
+  },
+  "b2-22-nominal-temporal/support/13/explanation": {
+    "text": "[[während]] with the Genitiv, feminine: [[ihrer]].",
+    "source": "552156be"
+  },
+  "b2-22-nominal-temporal/support/13/translation": {
+    "text": "Wages rose during her term of office.",
+    "source": "c0589ecd"
+  },
+  "b2-22-nominal-temporal/support/14/explanation": {
+    "text": "[[seit]] with the masculine Dativ: [[dem Umzug]].",
+    "source": "b7953238"
+  },
+  "b2-22-nominal-temporal/support/14/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-22-nominal-temporal/support/2/explanation": {
+    "text": "[[bis]] with a clause becomes [[bis zu]] + Dativ.",
+    "source": "e26a1c85"
+  },
+  "b2-22-nominal-temporal/support/2/prompt": {
+    "text": "Complete with two words: [[Er arbeitete, bis er starb. → Er arbeitete ___ seinem Tod.]]",
+    "source": "145b708e"
+  },
+  "b2-22-nominal-temporal/support/3/explanation": {
+    "text": "The change is [[wenn → bei]]: [[bei dem = beim]].",
+    "source": "2d8d4149"
+  },
+  "b2-22-nominal-temporal/support/3/translation": {
+    "text": "When you cross the road … → When crossing the road …",
+    "source": "7d08cfd2"
+  },
+  "b2-22-nominal-temporal/support/4/explanation": {
+    "text": "The subject becomes a Genitiv: [[des Kindes]].",
+    "source": "2a90e346"
+  },
+  "b2-22-nominal-temporal/support/4/translation": {
+    "text": "When the child was born … → At the birth of the child …",
+    "source": "5f848aec"
+  },
+  "b2-22-nominal-temporal/support/5/explanation": {
+    "text": "[[sie → ihr-]], with the feminine Dativ: [[ihrer]].",
+    "source": "7b033099"
+  },
+  "b2-22-nominal-temporal/support/5/translation": {
+    "text": "After she had left … → After her departure …",
+    "source": "172039e1"
+  },
+  "b2-22-nominal-temporal/support/6/explanation": {
+    "text": "[[ich → mein-]], with [[die Abfahrt]] in the Dativ: [[meiner]].",
+    "source": "77239fa7"
+  },
+  "b2-22-nominal-temporal/support/6/prompt": {
+    "text": "Complete with a possessive: [[Bevor ich abfahre, … → Vor ___ Abfahrt …]]",
+    "source": "ed552569"
+  },
+  "b2-22-nominal-temporal/support/7/explanation": {
+    "text": "The subject noun becomes a Genitiv: [[des Ministers]].",
+    "source": "0dc14290"
+  },
+  "b2-22-nominal-temporal/support/7/prompt": {
+    "text": "What does the subject become if it’s a noun?",
+    "source": "cfc39ee4"
+  },
+  "b2-22-nominal-temporal/support/8/explanation": {
+    "text": "[[vor Beginn]] is a common phrase without an article, followed by the Genitiv.",
+    "source": "183c596b"
+  },
+  "b2-22-nominal-temporal/support/8/prompt": {
+    "text": "Rewrite with a noun:",
+    "source": "79d5999d"
+  },
+  "b2-22-nominal-temporal/support/9/explanation": {
+    "text": "[[nach → nachdem]], and [[seiner → er]].",
+    "source": "84556cef"
+  },
+  "b2-22-nominal-temporal/support/9/prompt": {
+    "text": "Change into a clause:",
+    "source": "9fda12ea"
+  },
+  "b2-22-nominal-temporal/title": {
+    "text": "Time with a noun: vor, nach, bei and seit",
+    "source": "0b35e14f"
+  },
+  "word/befördern/exampleTranslation": {
+    "text": "She was promoted last month.",
+    "source": "e9fbc885"
+  },
+  "word/befördern/meaning": {
+    "text": "to promote",
+    "source": "a500c443"
+  },
+  "word/der Amtsantritt/exampleTranslation": {
+    "text": "He was only 35 when he took office.",
+    "source": "6ed91906"
+  },
+  "word/der Amtsantritt/meaning": {
+    "text": "the taking of office",
+    "source": "6848f844"
+  },
+  "word/der Gründer/exampleTranslation": {
+    "text": "The company’s founder is already 90 years old.",
+    "source": "85a65249"
+  },
+  "word/der Gründer/meaning": {
+    "text": "the founder (male)",
+    "source": "1ecdb271"
+  },
+  "word/der Nachfolger/exampleTranslation": {
+    "text": "The boss’s successor comes from Bremen.",
+    "source": "c324f059"
+  },
+  "word/der Nachfolger/meaning": {
+    "text": "the successor",
+    "source": "a4a5a5db"
+  },
+  "word/der Rücktritt/exampleTranslation": {
+    "text": "Many people called for the minister’s resignation.",
+    "source": "4fca4930"
+  },
+  "word/der Rücktritt/meaning": {
+    "text": "the resignation (from office)",
+    "source": "2a9b13c7"
+  },
+  "word/der Vorgänger/exampleTranslation": {
+    "text": "My predecessor explained everything to me.",
+    "source": "159308dd"
+  },
+  "word/der Vorgänger/meaning": {
+    "text": "the predecessor",
+    "source": "ff1c4e74"
+  },
+  "word/die Amtszeit/exampleTranslation": {
+    "text": "Her term of office ends next year.",
+    "source": "c7fdb2d1"
+  },
+  "word/die Amtszeit/meaning": {
+    "text": "the term of office",
+    "source": "68027c8a"
+  },
+  "word/die Beförderung/exampleTranslation": {
+    "text": "He celebrated his promotion with his colleagues.",
+    "source": "4638fe66"
+  },
+  "word/die Beförderung/meaning": {
+    "text": "the promotion",
+    "source": "0e26587b"
+  },
+  "word/die Ernennung/exampleTranslation": {
+    "text": "The appointment of the new minister came as a surprise.",
+    "source": "a429103f"
+  },
+  "word/die Ernennung/meaning": {
+    "text": "the appointment (to a post)",
+    "source": "4c19444f"
+  },
+  "word/die Gründerin/exampleTranslation": {
+    "text": "The founder still runs the company herself.",
+    "source": "3f7773f5"
+  },
+  "word/die Gründerin/meaning": {
+    "text": "the founder (female)",
+    "source": "b713f75f"
+  },
+  "word/die Gründung/exampleTranslation": {
+    "text": "The club was founded in 1985.",
+    "source": "460fba51"
+  },
+  "word/die Gründung/meaning": {
+    "text": "the founding",
+    "source": "be4a1489"
+  },
+  "word/die Laufbahn/exampleTranslation": {
+    "text": "His career began in a small office.",
+    "source": "4da19e73"
+  },
+  "word/die Laufbahn/meaning": {
+    "text": "the career",
+    "source": "fd419706"
+  },
+  "word/die Übernahme/exampleTranslation": {
+    "text": "After the takeover the company got a new name.",
+    "source": "ebadc090"
+  },
+  "word/die Übernahme/meaning": {
+    "text": "the takeover (of a company)",
+    "source": "5d92ac97"
+  },
+  "word/ernennen/exampleTranslation": {
+    "text": "She was appointed director.",
+    "source": "25787c50"
+  },
+  "word/ernennen/meaning": {
+    "text": "to appoint",
+    "source": "a3256e67"
+  },
+  "word/übernehmen/exampleTranslation": {
+    "text": "Who’s taking charge tomorrow?",
+    "source": "56e99af3"
+  },
+  "word/übernehmen/meaning": {
+    "text": "to take over, to take on",
+    "source": "563621f8"
+  }
+}

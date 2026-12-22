@@ -1,0 +1,398 @@
+{
+  "b2-38-after-field/examples/0/translation": {
+    "text": "Our team played better than the opponents.",
+    "source": "c7e41224"
+  },
+  "b2-38-after-field/examples/1/translation": {
+    "text": "He swam just as fast as his brother.",
+    "source": "c70abd83"
+  },
+  "b2-38-after-field/examples/2/translation": {
+    "text": "She decided to take part in the competition.",
+    "source": "8b36f439"
+  },
+  "b2-38-after-field/examples/3/translation": {
+    "text": "I met the man who won the race.",
+    "source": "4b4842d5"
+  },
+  "b2-38-after-field/examples/4/translation": {
+    "text": "We stopped earlier than planned.",
+    "source": "9f1e1974"
+  },
+  "b2-38-after-field/exercises/0/explanation": {
+    "text": "The comparison, [[als er]], after the final verb.",
+    "source": "dabacf3a"
+  },
+  "b2-38-after-field/exercises/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/exercises/1/explanation": {
+    "text": "After the Komparativ we use [[als]], and [[sein Bruder]] is a subject like [[er]].",
+    "source": "efe82c81"
+  },
+  "b2-38-after-field/exercises/1/translation": {
+    "text": "He scored more goals than his brother.",
+    "source": "41c92455"
+  },
+  "b2-38-after-field/exercises/2/explanation": {
+    "text": "The infinitive with [[zu]] comes after the final verb [[beschlossen]].",
+    "source": "dbff8635"
+  },
+  "b2-38-after-field/exercises/2/translation": {
+    "text": "We decided to train tomorrow.",
+    "source": "b72319d1"
+  },
+  "b2-38-after-field/exercises/3/explanation": {
+    "text": "[[gespielt]] first, then the comparison [[als sein Gegner]].",
+    "source": "c5e5a43b"
+  },
+  "b2-38-after-field/exercises/3/translation": {
+    "text": "He played better than his opponent.",
+    "source": "ddb73c81"
+  },
+  "b2-38-after-field/exercises/4/explanation": {
+    "text": "With [[genauso]] we use [[wie]].",
+    "source": "c6b72ea9"
+  },
+  "b2-38-after-field/exercises/4/prompt": {
+    "text": "Complete with one word: [[Sie ist genauso weit gesprungen ___ ihre Freundin.]]",
+    "source": "06c3e932"
+  },
+  "b2-38-after-field/quiz/0/translation": {
+    "text": "I slept less than usual.",
+    "source": "d325abf2"
+  },
+  "b2-38-after-field/quiz/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/quiz/2/prompt": {
+    "text": "Which sentence is informal and not used in a formal letter?",
+    "source": "0279da91"
+  },
+  "b2-38-after-field/quiz/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/quiz/4/translation": {
+    "text": "She told us that she had won.",
+    "source": "bd864f7b"
+  },
+  "b2-38-after-field/sections/0/body": {
+    "text": "German sentences often have a verb in two parts, and the second part usually marks the end of the sentence. But some parts come after it:",
+    "source": "1da9ab58"
+  },
+  "b2-38-after-field/sections/0/phrases/0/translation": {
+    "text": "I trained for a long time yesterday.",
+    "source": "da5ca53e"
+  },
+  "b2-38-after-field/sections/0/title": {
+    "text": "The end of the sentence",
+    "source": "a063a199"
+  },
+  "b2-38-after-field/sections/1/body": {
+    "text": "They come after the final verb:",
+    "source": "06130062"
+  },
+  "b2-38-after-field/sections/1/phrases/0/translation": {
+    "text": "He trained more than I did.",
+    "source": "b23fd1b4"
+  },
+  "b2-38-after-field/sections/1/phrases/1/translation": {
+    "text": "She ran faster than ever before.",
+    "source": "e11491f2"
+  },
+  "b2-38-after-field/sections/1/title": {
+    "text": "Comparisons with als and wie",
+    "source": "379fc119"
+  },
+  "b2-38-after-field/sections/2/body": {
+    "text": "Subordinate clauses and the infinitive with [[zu]] come after the final verb, which makes the sentence easier:",
+    "source": "6a644231"
+  },
+  "b2-38-after-field/sections/2/phrases/0/translation": {
+    "text": "He said that he wants to stop.",
+    "source": "17e5f4e4"
+  },
+  "b2-38-after-field/sections/2/phrases/1/translation": {
+    "text": "We tried to win the game.",
+    "source": "a5d2fc46"
+  },
+  "b2-38-after-field/sections/2/title": {
+    "text": "Subordinate clauses",
+    "source": "aa661dd0"
+  },
+  "b2-38-after-field/sections/3/body": {
+    "text": "A long list comes at the end after a colon or with [[und zwar]]. In everyday speech we also hear a preposition after the verb, but we don’t write that in a formal text:",
+    "source": "bd741c27"
+  },
+  "b2-38-after-field/sections/3/phrases/0/translation": {
+    "text": "The following is needed: shoes, water and a towel.",
+    "source": "eb64ecdf"
+  },
+  "b2-38-after-field/sections/3/phrases/1/translation": {
+    "text": "I arrived yesterday by train. (informal)",
+    "source": "72b56bd0"
+  },
+  "b2-38-after-field/sections/3/title": {
+    "text": "Lists, and everyday speech",
+    "source": "5b0c16cf"
+  },
+  "b2-38-after-field/support/0/explanation": {
+    "text": "For example: [[Er hat mehr gegessen als ich.]]",
+    "source": "6abc64dd"
+  },
+  "b2-38-after-field/support/0/prompt": {
+    "text": "Where does the comparison with [[als]] usually go?",
+    "source": "0863d982"
+  },
+  "b2-38-after-field/support/1/explanation": {
+    "text": "With [[so]] we use [[wie]].",
+    "source": "ddcd9aa1"
+  },
+  "b2-38-after-field/support/1/translation": {
+    "text": "The fans sang louder than ever before.",
+    "source": "56f601e3"
+  },
+  "b2-38-after-field/support/10/explanation": {
+    "text": "The preposition and noun move back to before the final verb.",
+    "source": "0ccec4c0"
+  },
+  "b2-38-after-field/support/10/prompt": {
+    "text": "Change into formal style:",
+    "source": "71afcb6b"
+  },
+  "b2-38-after-field/support/11/explanation": {
+    "text": "The list at the end after a colon.",
+    "source": "b9f51135"
+  },
+  "b2-38-after-field/support/11/translation": {
+    "text": "We still need three things: balls, water and a whistle.",
+    "source": "b6a5cfc5"
+  },
+  "b2-38-after-field/support/12/explanation": {
+    "text": "A list at the end is easier to understand.",
+    "source": "0e9fcd2e"
+  },
+  "b2-38-after-field/support/12/prompt": {
+    "text": "Where do we put a long list?",
+    "source": "ca1c70dd"
+  },
+  "b2-38-after-field/support/13/explanation": {
+    "text": "The sentence first, then a colon and the list.",
+    "source": "cedd5fb1"
+  },
+  "b2-38-after-field/support/13/translation": {
+    "text": "I like three sports: tennis, judo and swimming.",
+    "source": "2d3eadf8"
+  },
+  "b2-38-after-field/support/14/explanation": {
+    "text": "The sentence ends with the verb, then comes the list.",
+    "source": "7762afc7"
+  },
+  "b2-38-after-field/support/14/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/support/2/explanation": {
+    "text": "[[geübt]], then the comparison [[als ich]].",
+    "source": "7539310e"
+  },
+  "b2-38-after-field/support/2/translation": {
+    "text": "You practised more than I did.",
+    "source": "69593382"
+  },
+  "b2-38-after-field/support/3/explanation": {
+    "text": "After the Komparativ: [[länger … als]].",
+    "source": "635dbcb4"
+  },
+  "b2-38-after-field/support/3/prompt": {
+    "text": "Complete with one word: [[Das Spiel hat länger gedauert ___ gedacht.]]",
+    "source": "8aba80a7"
+  },
+  "b2-38-after-field/support/4/explanation": {
+    "text": "The subordinate clause after the final verb is easier and clearer.",
+    "source": "12027351"
+  },
+  "b2-38-after-field/support/4/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/support/5/explanation": {
+    "text": "The infinitive with [[zu]] after [[vergessen]], and the verb is separable.",
+    "source": "de35e23e"
+  },
+  "b2-38-after-field/support/5/translation": {
+    "text": "He forgot to switch off the light.",
+    "source": "edf47b05"
+  },
+  "b2-38-after-field/support/6/explanation": {
+    "text": "The subordinate clause after [[gefragt]].",
+    "source": "a33e5689"
+  },
+  "b2-38-after-field/support/6/translation": {
+    "text": "She asked if we would join in the game.",
+    "source": "ebe40abb"
+  },
+  "b2-38-after-field/support/7/explanation": {
+    "text": "The relative clause after [[gelesen]], with its verb at the end.",
+    "source": "b35ebc5f"
+  },
+  "b2-38-after-field/support/7/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/support/8/explanation": {
+    "text": "In a formal text the preposition stays before the final verb.",
+    "source": "4ab9604b"
+  },
+  "b2-38-after-field/support/8/prompt": {
+    "text": "Which sentence suits a formal text?",
+    "source": "ede58fe0"
+  },
+  "b2-38-after-field/support/9/answer": {
+    "text": "informal, spoken",
+    "source": "58fc0db9"
+  },
+  "b2-38-after-field/support/9/distractors/0": {
+    "text": "formal",
+    "source": "80d32162"
+  },
+  "b2-38-after-field/support/9/distractors/1": {
+    "text": "literary",
+    "source": "187c9c16"
+  },
+  "b2-38-after-field/support/9/explanation": {
+    "text": "[[im Stadion]] after the final verb is everyday speech.",
+    "source": "3f3562aa"
+  },
+  "b2-38-after-field/support/9/prompt": {
+    "text": "What style is this sentence?",
+    "source": "3e0e4ee7"
+  },
+  "b2-38-after-field/title": {
+    "text": "After the end of the sentence",
+    "source": "8e3238e6"
+  },
+  "word/anfeuern/exampleTranslation": {
+    "text": "The fans cheered their team on.",
+    "source": "6528a3aa"
+  },
+  "word/anfeuern/meaning": {
+    "text": "to cheer on",
+    "source": "8a782f3b"
+  },
+  "word/das Doping/exampleTranslation": {
+    "text": "He lost his medal because of doping.",
+    "source": "49731bba"
+  },
+  "word/das Doping/meaning": {
+    "text": "the doping",
+    "source": "9a9e8f84"
+  },
+  "word/das Spitzenniveau/exampleTranslation": {
+    "text": "She has been playing at top level for years.",
+    "source": "2fc31538"
+  },
+  "word/das Spitzenniveau/meaning": {
+    "text": "the top level (in sport)",
+    "source": "4b036eca"
+  },
+  "word/der Amateur/exampleTranslation": {
+    "text": "As an amateur he earns nothing from the sport.",
+    "source": "cb906369"
+  },
+  "word/der Amateur/meaning": {
+    "text": "the amateur",
+    "source": "e65f4c9b"
+  },
+  "word/der Anhänger/exampleTranslation": {
+    "text": "The club’s supporters celebrated all night.",
+    "source": "e1101475"
+  },
+  "word/der Anhänger/meaning": {
+    "text": "the supporter",
+    "source": "26437c21"
+  },
+  "word/der Ehrgeiz/exampleTranslation": {
+    "text": "He made it to the final with a lot of ambition.",
+    "source": "0e53a810"
+  },
+  "word/der Ehrgeiz/meaning": {
+    "text": "the ambition",
+    "source": "50313a54"
+  },
+  "word/der Profisportler/exampleTranslation": {
+    "text": "A professional athlete trains almost every day.",
+    "source": "344df56f"
+  },
+  "word/der Profisportler/meaning": {
+    "text": "the professional athlete",
+    "source": "8ae6219d"
+  },
+  "word/der Teamgeist/exampleTranslation": {
+    "text": "You can’t win a game without team spirit.",
+    "source": "6a2136bf"
+  },
+  "word/der Teamgeist/meaning": {
+    "text": "the team spirit",
+    "source": "963e04d1"
+  },
+  "word/der Wettbewerb/exampleTranslation": {
+    "text": "50 schools are taking part in the competition.",
+    "source": "71898249"
+  },
+  "word/der Wettbewerb/meaning": {
+    "text": "the competition, the contest",
+    "source": "6c067113"
+  },
+  "word/die Fairness/exampleTranslation": {
+    "text": "Fair play is more important than winning.",
+    "source": "644c1450"
+  },
+  "word/die Fairness/meaning": {
+    "text": "the fairness, the fair play",
+    "source": "2326ce83"
+  },
+  "word/die Spielregel/exampleTranslation": {
+    "text": "Can you explain the rules of the game to me?",
+    "source": "061ef6b7"
+  },
+  "word/die Spielregel/meaning": {
+    "text": "the rule of the game",
+    "source": "30073d47"
+  },
+  "word/fair/exampleTranslation": {
+    "text": "That was a fair game.",
+    "source": "29a5fb3c"
+  },
+  "word/fair/meaning": {
+    "text": "fair",
+    "source": "088b447c"
+  },
+  "word/gedopt/exampleTranslation": {
+    "text": "The winner was doped.",
+    "source": "47eac3ea"
+  },
+  "word/gedopt/meaning": {
+    "text": "doped",
+    "source": "2248af21"
+  },
+  "word/unterlegen/exampleTranslation": {
+    "text": "Our team was clearly the weaker side.",
+    "source": "9db636cd"
+  },
+  "word/unterlegen/meaning": {
+    "text": "inferior, weaker (than the opponent)",
+    "source": "4d376b04"
+  },
+  "word/überlegen/exampleTranslation": {
+    "text": "She’s better than everyone at swimming.",
+    "source": "5ed63374"
+  },
+  "word/überlegen/meaning": {
+    "text": "superior (to)",
+    "source": "b479929a"
+  }
+}

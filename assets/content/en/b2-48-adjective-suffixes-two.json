@@ -1,0 +1,386 @@
+{
+  "b2-48-adjective-suffixes-two/examples/0/translation": {
+    "text": "The book is really worth reading.",
+    "source": "1db5d932"
+  },
+  "b2-48-adjective-suffixes-two/examples/1/translation": {
+    "text": "Our trip was very eventful.",
+    "source": "b4d04da0"
+  },
+  "b2-48-adjective-suffixes-two/examples/2/translation": {
+    "text": "I only buy low-fat milk.",
+    "source": "aae0f04f"
+  },
+  "b2-48-adjective-suffixes-two/examples/3/translation": {
+    "text": "The ride is free.",
+    "source": "b7adcae3"
+  },
+  "b2-48-adjective-suffixes-two/examples/4/translation": {
+    "text": "My neighbour is very helpful.",
+    "source": "10b9954d"
+  },
+  "b2-48-adjective-suffixes-two/exercises/0/explanation": {
+    "text": "It deserves to be seen: [[-wert]].",
+    "source": "0c56f39c"
+  },
+  "b2-48-adjective-suffixes-two/exercises/0/translation": {
+    "text": "You have to see this museum. It’s worth seeing.",
+    "source": "f0a4cf10"
+  },
+  "b2-48-adjective-suffixes-two/exercises/1/explanation": {
+    "text": "There’s no sugar at all, and that’s positive: [[-frei]].",
+    "source": "a929a164"
+  },
+  "b2-48-adjective-suffixes-two/exercises/1/translation": {
+    "text": "There’s no sugar in this drink. It’s sugar-free.",
+    "source": "743322d3"
+  },
+  "b2-48-adjective-suffixes-two/exercises/2/explanation": {
+    "text": "The ending [[-arm]] = there’s little of it.",
+    "source": "b2c2cc88"
+  },
+  "b2-48-adjective-suffixes-two/exercises/2/prompt": {
+    "text": "What does [[fettarm]] mean?",
+    "source": "35e153fe"
+  },
+  "b2-48-adjective-suffixes-two/exercises/3/explanation": {
+    "text": "The subject with its place, then the verb, with the adjective at the end.",
+    "source": "e2fa99a0"
+  },
+  "b2-48-adjective-suffixes-two/exercises/3/translation": {
+    "text": "The restaurant at the harbour is highly recommended.",
+    "source": "f99a8ebe"
+  },
+  "b2-48-adjective-suffixes-two/exercises/4/explanation": {
+    "text": "It has this quality: [[-haft]]. [[-los]], however, means without mistakes.",
+    "source": "e21ac710"
+  },
+  "b2-48-adjective-suffixes-two/exercises/4/prompt": {
+    "text": "Write the adjective: [[Der Brief hat Fehler. Er ist fehler___.]] ([[-haft]] or [[-los]]? the whole word)",
+    "source": "9a23d0fb"
+  },
+  "b2-48-adjective-suffixes-two/quiz/0/translation": {
+    "text": "Oranges have a lot of vitamins. They’re rich in vitamins.",
+    "source": "7810f813"
+  },
+  "b2-48-adjective-suffixes-two/quiz/1/translation": {
+    "text": "He never laughs at jokes. He’s humourless.",
+    "source": "b09c785c"
+  },
+  "b2-48-adjective-suffixes-two/quiz/2/translation": {
+    "text": "The book is great, so it’s worth reading.",
+    "source": "de03cc6c"
+  },
+  "b2-48-adjective-suffixes-two/quiz/3/prompt": {
+    "text": "What does [[hilfsbereit]] mean?",
+    "source": "26ae9834"
+  },
+  "b2-48-adjective-suffixes-two/quiz/4/translation": {
+    "text": "The outing was long and eventful.",
+    "source": "797c9c15"
+  },
+  "b2-48-adjective-suffixes-two/sections/0/body": {
+    "text": "[[-reich / -voll]]: there’s a lot of it. [[-arm]]: there’s little of it. [[-frei / -los]]: there’s none:",
+    "source": "c0cae2ab"
+  },
+  "b2-48-adjective-suffixes-two/sections/0/phrases/0/translation": {
+    "text": "rich in vitamins, useful (makes sense)",
+    "source": "371ba178"
+  },
+  "b2-48-adjective-suffixes-two/sections/0/phrases/1/translation": {
+    "text": "low-fat, alcohol-free, humourless",
+    "source": "27048f95"
+  },
+  "b2-48-adjective-suffixes-two/sections/0/title": {
+    "text": "A lot, a little or none?",
+    "source": "0385fe35"
+  },
+  "b2-48-adjective-suffixes-two/sections/1/body": {
+    "text": "[[-frei]] is usually positive: something unwanted isn’t there. [[-los]] is neutral or negative: something is missing:",
+    "source": "e857c51d"
+  },
+  "b2-48-adjective-suffixes-two/sections/1/phrases/0/translation": {
+    "text": "The flat is smoke-free. He’s unemployed.",
+    "source": "95a8f836"
+  },
+  "b2-48-adjective-suffixes-two/sections/1/title": {
+    "text": "-frei or -los?",
+    "source": "5e33c8a9"
+  },
+  "b2-48-adjective-suffixes-two/sections/2/body": {
+    "text": "[[-wert]]: worth doing. [[-mäßig]]: in terms of, or according to. [[-haft]]: having this quality:",
+    "source": "fa974988"
+  },
+  "b2-48-adjective-suffixes-two/sections/2/phrases/0/translation": {
+    "text": "The film is worth seeing.",
+    "source": "bb0b71b2"
+  },
+  "b2-48-adjective-suffixes-two/sections/2/phrases/1/translation": {
+    "text": "The text has mistakes in it.",
+    "source": "d6ef1560"
+  },
+  "b2-48-adjective-suffixes-two/sections/2/phrases/2/translation": {
+    "text": "He often goes to Prague for his job.",
+    "source": "b6736614"
+  },
+  "b2-48-adjective-suffixes-two/sections/2/title": {
+    "text": "-wert, -mäßig and -haft",
+    "source": "9b26edc5"
+  },
+  "b2-48-adjective-suffixes-two/sections/3/body": {
+    "text": "Able to, willing to, addicted to:",
+    "source": "b75dac68"
+  },
+  "b2-48-adjective-suffixes-two/sections/3/phrases/0/translation": {
+    "text": "able to learn, helpful, addicted to gambling",
+    "source": "dea7319a"
+  },
+  "b2-48-adjective-suffixes-two/sections/3/title": {
+    "text": "-fähig, -bereit and -süchtig",
+    "source": "8cd46ef3"
+  },
+  "b2-48-adjective-suffixes-two/support/0/explanation": {
+    "text": "[[-reich]] is a lot and [[-arm]] is a little.",
+    "source": "89f2f9a0"
+  },
+  "b2-48-adjective-suffixes-two/support/0/prompt": {
+    "text": "What is the opposite of [[kalorienreich]]?",
+    "source": "0480d3eb"
+  },
+  "b2-48-adjective-suffixes-two/support/1/explanation": {
+    "text": "It has sense and purpose: [[-voll]].",
+    "source": "385daefe"
+  },
+  "b2-48-adjective-suffixes-two/support/1/translation": {
+    "text": "This discussion helps us. It’s useful.",
+    "source": "08daef51"
+  },
+  "b2-48-adjective-suffixes-two/support/10/explanation": {
+    "text": "The verb [[ist]] second, with the adjective at the end.",
+    "source": "1d71b3ed"
+  },
+  "b2-48-adjective-suffixes-two/support/10/translation": {
+    "text": "The old novel is still worth reading.",
+    "source": "c92419e7"
+  },
+  "b2-48-adjective-suffixes-two/support/11/explanation": {
+    "text": "[[-fähig]] = able to.",
+    "source": "5bbe28ee"
+  },
+  "b2-48-adjective-suffixes-two/support/11/prompt": {
+    "text": "What does [[arbeitsfähig]] mean?",
+    "source": "e02ba758"
+  },
+  "b2-48-adjective-suffixes-two/support/12/explanation": {
+    "text": "He can’t stop: [[-süchtig]].",
+    "source": "9d33a65a"
+  },
+  "b2-48-adjective-suffixes-two/support/12/translation": {
+    "text": "He plays for money every day. He’s addicted to gambling.",
+    "source": "fa66f6dc"
+  },
+  "b2-48-adjective-suffixes-two/support/13/explanation": {
+    "text": "[[-mäßig]] = in terms of, or according to.",
+    "source": "4dd7a35d"
+  },
+  "b2-48-adjective-suffixes-two/support/13/prompt": {
+    "text": "What does [[gefühlsmäßig]] mean?",
+    "source": "0ef7cc3b"
+  },
+  "b2-48-adjective-suffixes-two/support/14/explanation": {
+    "text": "Willing to: [[-bereit]].",
+    "source": "949cf8df"
+  },
+  "b2-48-adjective-suffixes-two/support/14/translation": {
+    "text": "My colleague is always helpful. She never says no.",
+    "source": "88e324bc"
+  },
+  "b2-48-adjective-suffixes-two/support/2/explanation": {
+    "text": "There’s little of it: [[-arm]].",
+    "source": "067871cb"
+  },
+  "b2-48-adjective-suffixes-two/support/2/prompt": {
+    "text": "Write the adjective: [[Das Land hat wenig Wasser. Es ist wasser___.]] (the whole word)",
+    "source": "f6df3b77"
+  },
+  "b2-48-adjective-suffixes-two/support/3/explanation": {
+    "text": "Something is missing: [[-los]]. [[arbeitsfrei]], however, means a day off.",
+    "source": "c0c86993"
+  },
+  "b2-48-adjective-suffixes-two/support/3/translation": {
+    "text": "He has no work and has been unemployed since May.",
+    "source": "be823c87"
+  },
+  "b2-48-adjective-suffixes-two/support/4/explanation": {
+    "text": "[[-frei]]: something unwanted isn’t there.",
+    "source": "e2f698ab"
+  },
+  "b2-48-adjective-suffixes-two/support/4/prompt": {
+    "text": "Which word is usually positive?",
+    "source": "b2ceada0"
+  },
+  "b2-48-adjective-suffixes-two/support/5/explanation": {
+    "text": "Free of alcohol: [[-frei]].",
+    "source": "00c93f22"
+  },
+  "b2-48-adjective-suffixes-two/support/5/prompt": {
+    "text": "Write the adjective: [[Das Bier hat keinen Alkohol. Es ist alkohol___.]] (the whole word)",
+    "source": "737cbc8a"
+  },
+  "b2-48-adjective-suffixes-two/support/6/explanation": {
+    "text": "Without cost: [[-los]].",
+    "source": "bb807200"
+  },
+  "b2-48-adjective-suffixes-two/support/6/translation": {
+    "text": "The ticket costs nothing. It’s free.",
+    "source": "b06a99ba"
+  },
+  "b2-48-adjective-suffixes-two/support/7/explanation": {
+    "text": "[[-wert]] = worth noticing.",
+    "source": "c1d04b6e"
+  },
+  "b2-48-adjective-suffixes-two/support/7/prompt": {
+    "text": "What does [[bemerkenswert]] mean?",
+    "source": "d93cd2f1"
+  },
+  "b2-48-adjective-suffixes-two/support/8/explanation": {
+    "text": "It deserves to be seen: [[-wert]].",
+    "source": "254f4ae7"
+  },
+  "b2-48-adjective-suffixes-two/support/8/translation": {
+    "text": "The old town is really worth seeing.",
+    "source": "56505110"
+  },
+  "b2-48-adjective-suffixes-two/support/9/explanation": {
+    "text": "It deserves to be recommended: [[-wert]].",
+    "source": "3591191c"
+  },
+  "b2-48-adjective-suffixes-two/support/9/prompt": {
+    "text": "Write the adjective: [[Man kann das Hotel empfehlen. Es ist empfehlens___.]] (the whole word)",
+    "source": "ed66beb4"
+  },
+  "b2-48-adjective-suffixes-two/title": {
+    "text": "Compound adjectives: -reich, -arm and -wert",
+    "source": "9cbad2ff"
+  },
+  "word/abwechslungsreich/exampleTranslation": {
+    "text": "My work is very varied.",
+    "source": "5b845d13"
+  },
+  "word/abwechslungsreich/meaning": {
+    "text": "varied",
+    "source": "7ad3e8af"
+  },
+  "word/der Massentourismus/exampleTranslation": {
+    "text": "Mass tourism is harming the island.",
+    "source": "1afe36ea"
+  },
+  "word/der Massentourismus/meaning": {
+    "text": "the mass tourism",
+    "source": "5e571dc6"
+  },
+  "word/der Pauschaltourist/exampleTranslation": {
+    "text": "The package tourist rarely leaves the hotel.",
+    "source": "802c88ec"
+  },
+  "word/der Pauschaltourist/meaning": {
+    "text": "the package tourist",
+    "source": "a17ce803"
+  },
+  "word/die Entdeckungsreise/exampleTranslation": {
+    "text": "As a child he dreamed of voyages of discovery.",
+    "source": "eec927a3"
+  },
+  "word/die Entdeckungsreise/meaning": {
+    "text": "the voyage of discovery",
+    "source": "c9571828"
+  },
+  "word/die Regelmäßigkeit/exampleTranslation": {
+    "text": "With sport, regularity is what matters most.",
+    "source": "4ebf0a5b"
+  },
+  "word/die Regelmäßigkeit/meaning": {
+    "text": "the regularity",
+    "source": "2386e042"
+  },
+  "word/empfehlenswert/exampleTranslation": {
+    "text": "A visit in winter is not recommended.",
+    "source": "1a108374"
+  },
+  "word/empfehlenswert/meaning": {
+    "text": "recommended, advisable",
+    "source": "5cb17e13"
+  },
+  "word/ereignisreich/exampleTranslation": {
+    "text": "That was an eventful year.",
+    "source": "60c418e4"
+  },
+  "word/ereignisreich/meaning": {
+    "text": "eventful",
+    "source": "ca40cb59"
+  },
+  "word/erkunden/exampleTranslation": {
+    "text": "We like exploring the city on foot best.",
+    "source": "e277bd88"
+  },
+  "word/erkunden/meaning": {
+    "text": "to explore",
+    "source": "b176c2cb"
+  },
+  "word/fehlerhaft/exampleTranslation": {
+    "text": "The translation had mistakes in it.",
+    "source": "effc61de"
+  },
+  "word/fehlerhaft/meaning": {
+    "text": "faulty, full of mistakes",
+    "source": "80773099"
+  },
+  "word/lesenswert/exampleTranslation": {
+    "text": "The article is short but worth reading.",
+    "source": "18409c2f"
+  },
+  "word/lesenswert/meaning": {
+    "text": "worth reading",
+    "source": "0d2ca370"
+  },
+  "word/reiselustig/exampleTranslation": {
+    "text": "Our travel-loving grandparents are in Spain at the moment.",
+    "source": "3e1f52f6"
+  },
+  "word/reiselustig/meaning": {
+    "text": "fond of travelling",
+    "source": "fbca8772"
+  },
+  "word/sehenswert/exampleTranslation": {
+    "text": "The old church is worth seeing.",
+    "source": "bff6890d"
+  },
+  "word/sehenswert/meaning": {
+    "text": "worth seeing",
+    "source": "dca651a4"
+  },
+  "word/sinnvoll/exampleTranslation": {
+    "text": "It makes sense to book early.",
+    "source": "71ebf1e3"
+  },
+  "word/sinnvoll/meaning": {
+    "text": "sensible, meaningful, useful",
+    "source": "aadfdd21"
+  },
+  "word/unberührt/exampleTranslation": {
+    "text": "You can still find unspoilt nature here.",
+    "source": "17d94df2"
+  },
+  "word/unberührt/meaning": {
+    "text": "untouched, unspoilt",
+    "source": "cbc3d984"
+  },
+  "word/überlaufen/exampleTranslation": {
+    "text": "The beach is completely overcrowded in August.",
+    "source": "5d4f07ec"
+  },
+  "word/überlaufen/meaning": {
+    "text": "overcrowded, overrun",
+    "source": "fbce5a6f"
+  }
+}

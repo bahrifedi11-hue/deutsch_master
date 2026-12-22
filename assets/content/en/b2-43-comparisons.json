@@ -1,0 +1,378 @@
+{
+  "b2-43-comparisons/examples/0/translation": {
+    "text": "Depending on how much it costs, I’ll buy one or two.",
+    "source": "cedea329"
+  },
+  "b2-43-comparisons/examples/1/translation": {
+    "text": "Please reply as soon as possible.",
+    "source": "48c69638"
+  },
+  "b2-43-comparisons/examples/2/translation": {
+    "text": "Devices are getting smaller and lighter all the time.",
+    "source": "c1e5080f"
+  },
+  "b2-43-comparisons/examples/3/translation": {
+    "text": "It’s all the nicer when everyone’s there.",
+    "source": "0b30c2d3"
+  },
+  "b2-43-comparisons/examples/4/translation": {
+    "text": "We have a fairly big problem.",
+    "source": "38e1f488"
+  },
+  "b2-43-comparisons/exercises/0/explanation": {
+    "text": "The choice depends on something: [[je nachdem, ob]].",
+    "source": "f3eb6a9c"
+  },
+  "b2-43-comparisons/exercises/0/translation": {
+    "text": "Depending on whether it’s raining, we’ll take the car or the bikes.",
+    "source": "ef330be4"
+  },
+  "b2-43-comparisons/exercises/1/explanation": {
+    "text": "Between [[so]] and [[wie]] the adjective is in its basic form.",
+    "source": "9062387c"
+  },
+  "b2-43-comparisons/exercises/1/translation": {
+    "text": "Drive as slowly as possible!",
+    "source": "472ca9fe"
+  },
+  "b2-43-comparisons/exercises/2/explanation": {
+    "text": "An absolute comparative: fairly young.",
+    "source": "e3a55425"
+  },
+  "b2-43-comparisons/exercises/2/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-43-comparisons/exercises/3/explanation": {
+    "text": "[[immer]] + Komparativ: a steady increase.",
+    "source": "dfbefb5f"
+  },
+  "b2-43-comparisons/exercises/3/translation": {
+    "text": "Rents are getting higher and higher.",
+    "source": "c881700a"
+  },
+  "b2-43-comparisons/exercises/4/explanation": {
+    "text": "The phrase: [[Umso besser!]]",
+    "source": "ec167ced"
+  },
+  "b2-43-comparisons/exercises/4/prompt": {
+    "text": "Complete with one word: [[Es kostet nichts? ___ besser!]] (all the better)",
+    "source": "7bfe99d6"
+  },
+  "b2-43-comparisons/quiz/0/translation": {
+    "text": "Depending on how much time we have, we’ll visit the castle too.",
+    "source": "c09e35e4"
+  },
+  "b2-43-comparisons/quiz/1/translation": {
+    "text": "I’ll come as early as possible.",
+    "source": "d5f575c7"
+  },
+  "b2-43-comparisons/quiz/2/translation": {
+    "text": "The child is getting bigger and bigger.",
+    "source": "e97cfa05"
+  },
+  "b2-43-comparisons/quiz/3/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-43-comparisons/quiz/4/translation": {
+    "text": "Please speak as loudly as possible.",
+    "source": "69d15b32"
+  },
+  "b2-43-comparisons/sections/0/body": {
+    "text": "A question word or [[ob]] follows, with the verb at the end:",
+    "source": "ba107cfb"
+  },
+  "b2-43-comparisons/sections/0/phrases/0/translation": {
+    "text": "Depending on what the weather’s like, we’ll go hiking or to the cinema.",
+    "source": "38be2863"
+  },
+  "b2-43-comparisons/sections/0/phrases/1/translation": {
+    "text": "He’ll come along or not, depending on whether he has time.",
+    "source": "ec0d4bff"
+  },
+  "b2-43-comparisons/sections/0/title": {
+    "text": "je nachdem = depending on",
+    "source": "1a201fab"
+  },
+  "b2-43-comparisons/sections/1/body": {
+    "text": "The adjective between the two words is in its basic form. We can also say [[möglichst]] + adjective:",
+    "source": "47217c38"
+  },
+  "b2-43-comparisons/sections/1/phrases/0/translation": {
+    "text": "Come as quickly as possible!",
+    "source": "88f21476"
+  },
+  "b2-43-comparisons/sections/2/body": {
+    "text": "[[immer]] + Komparativ: a steady increase. [[umso]] + Komparativ: “all the more”, which [[als]] or [[wenn]] may follow:",
+    "source": "ea51854b"
+  },
+  "b2-43-comparisons/sections/2/phrases/0/translation": {
+    "text": "Everything is getting more and more expensive.",
+    "source": "93100300"
+  },
+  "b2-43-comparisons/sections/2/phrases/1/translation": {
+    "text": "You’re coming along? All the better!",
+    "source": "cd53adf6"
+  },
+  "b2-43-comparisons/sections/3/body": {
+    "text": "A Komparativ without a real comparison: the meaning is weaker, not stronger:",
+    "source": "e77b3a2d"
+  },
+  "b2-43-comparisons/sections/3/phrases/0/translation": {
+    "text": "An elderly lady was sitting in the park. (not young, but not very old)",
+    "source": "4437b64c"
+  },
+  "b2-43-comparisons/sections/3/phrases/1/translation": {
+    "text": "He was ill for quite some time.",
+    "source": "b07a6663"
+  },
+  "b2-43-comparisons/sections/3/title": {
+    "text": "The absolute comparative",
+    "source": "85ad5a88"
+  },
+  "b2-43-comparisons/support/0/explanation": {
+    "text": "After [[je nachdem]] a question word: [[wann]].",
+    "source": "19c2c1bf"
+  },
+  "b2-43-comparisons/support/0/translation": {
+    "text": "Depending on when she comes, we’ll eat earlier or later.",
+    "source": "a761de11"
+  },
+  "b2-43-comparisons/support/1/explanation": {
+    "text": "The verb goes to the end, then the main verb straight away.",
+    "source": "3297f854"
+  },
+  "b2-43-comparisons/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-43-comparisons/support/10/explanation": {
+    "text": "A steady increase: [[immer]] + Komparativ.",
+    "source": "88ec5281"
+  },
+  "b2-43-comparisons/support/10/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-43-comparisons/support/11/explanation": {
+    "text": "The absolute comparative is weaker: [[älter]] is less than [[alt]].",
+    "source": "33c6cda1"
+  },
+  "b2-43-comparisons/support/11/prompt": {
+    "text": "Who is probably older?",
+    "source": "3bd45773"
+  },
+  "b2-43-comparisons/support/12/explanation": {
+    "text": "[[größere Stadt]] = a fairly big city, without [[als]].",
+    "source": "82737632"
+  },
+  "b2-43-comparisons/support/12/prompt": {
+    "text": "Which sentence has no real comparison?",
+    "source": "9849dc94"
+  },
+  "b2-43-comparisons/support/13/explanation": {
+    "text": "An absolute comparative: [[längere Zeit]] = quite some time.",
+    "source": "10c75bec"
+  },
+  "b2-43-comparisons/support/13/translation": {
+    "text": "She was abroad for quite some time, almost a year.",
+    "source": "45789c07"
+  },
+  "b2-43-comparisons/support/14/explanation": {
+    "text": "[[älterer]] without [[als]]: an absolute comparative.",
+    "source": "382b00b9"
+  },
+  "b2-43-comparisons/support/14/translation": {
+    "text": "An elderly gentleman asked the way.",
+    "source": "3804f92c"
+  },
+  "b2-43-comparisons/support/2/explanation": {
+    "text": "The fixed phrase: [[je nachdem]].",
+    "source": "7abcd4e5"
+  },
+  "b2-43-comparisons/support/2/prompt": {
+    "text": "Complete with one word: [[Je ___, ob du Hunger hast, koche ich etwas.]]",
+    "source": "0d48b7cf"
+  },
+  "b2-43-comparisons/support/3/explanation": {
+    "text": "[[Je nachdem]] on its own = it depends.",
+    "source": "d51e105e"
+  },
+  "b2-43-comparisons/support/3/prompt": {
+    "text": "What does the answer mean?",
+    "source": "4e27fd1b"
+  },
+  "b2-43-comparisons/support/4/explanation": {
+    "text": "[[so]] + basic form + [[wie möglich]].",
+    "source": "e6da78df"
+  },
+  "b2-43-comparisons/support/4/translation": {
+    "text": "Write as clearly as possible!",
+    "source": "2eeda823"
+  },
+  "b2-43-comparisons/support/5/explanation": {
+    "text": "The same meaning: [[möglichst schnell]] = [[so schnell wie möglich]].",
+    "source": "21a9f2aa"
+  },
+  "b2-43-comparisons/support/5/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-43-comparisons/support/6/explanation": {
+    "text": "The form: [[so … wie möglich]].",
+    "source": "1b13929c"
+  },
+  "b2-43-comparisons/support/6/prompt": {
+    "text": "Complete with one word: [[Komm so bald ___ möglich nach Hause!]]",
+    "source": "c644bb44"
+  },
+  "b2-43-comparisons/support/7/explanation": {
+    "text": "The same meaning, [[immer]] + Komparativ: [[kürzer]].",
+    "source": "38be45dd"
+  },
+  "b2-43-comparisons/support/7/translation": {
+    "text": "The days get shorter and shorter in the autumn.",
+    "source": "f2b855dc"
+  },
+  "b2-43-comparisons/support/8/explanation": {
+    "text": "[[immer besser]] at the end of the sentence.",
+    "source": "cadbdf89"
+  },
+  "b2-43-comparisons/support/8/translation": {
+    "text": "His German is getting better and better.",
+    "source": "f2b0b1e7"
+  },
+  "b2-43-comparisons/support/9/explanation": {
+    "text": "[[umso]] + Komparativ: the result is greater for a known reason.",
+    "source": "b0b05c85"
+  },
+  "b2-43-comparisons/support/9/translation": {
+    "text": "Everyone’s helping? Then we’ll be finished all the faster.",
+    "source": "7b975ab7"
+  },
+  "b2-43-comparisons/title": {
+    "text": "Advanced comparisons: je nachdem, umso and so … wie möglich",
+    "source": "f0e86dd8"
+  },
+  "word/das Gütesiegel/exampleTranslation": {
+    "text": "Look for the quality label when you buy.",
+    "source": "c727703e"
+  },
+  "word/das Gütesiegel/meaning": {
+    "text": "the quality label",
+    "source": "30b3c29e"
+  },
+  "word/das Preis-Leistungs-Verhältnis/exampleTranslation": {
+    "text": "It’s very good value for money.",
+    "source": "984afe87"
+  },
+  "word/das Preis-Leistungs-Verhältnis/meaning": {
+    "text": "the value for money",
+    "source": "06acfb26"
+  },
+  "word/der Testsieger/exampleTranslation": {
+    "text": "The test winner costs only 80 euros.",
+    "source": "db810903"
+  },
+  "word/der Testsieger/meaning": {
+    "text": "the test winner (product)",
+    "source": "95ae2e2a"
+  },
+  "word/die Auswahl/exampleTranslation": {
+    "text": "The shop has a big selection of cheese.",
+    "source": "1498700a"
+  },
+  "word/die Auswahl/meaning": {
+    "text": "the selection, the choice",
+    "source": "38afc7a5"
+  },
+  "word/die Langlebigkeit/exampleTranslation": {
+    "text": "Durability is important to me with furniture.",
+    "source": "cfdd1b29"
+  },
+  "word/die Langlebigkeit/meaning": {
+    "text": "the durability",
+    "source": "97509647"
+  },
+  "word/die Wegwerfgesellschaft/exampleTranslation": {
+    "text": "Hardly anyone repairs anything in a throwaway society.",
+    "source": "ce11a29a"
+  },
+  "word/die Wegwerfgesellschaft/meaning": {
+    "text": "the throwaway society",
+    "source": "1f8adc71"
+  },
+  "word/erschwinglich/exampleTranslation": {
+    "text": "The flats here are still affordable.",
+    "source": "6d6aeb8a"
+  },
+  "word/erschwinglich/meaning": {
+    "text": "affordable",
+    "source": "d91fcc4b"
+  },
+  "word/gleichwertig/exampleTranslation": {
+    "text": "Both products are of equal quality.",
+    "source": "208369c4"
+  },
+  "word/gleichwertig/meaning": {
+    "text": "of equal value",
+    "source": "ef37724d"
+  },
+  "word/hochwertig/exampleTranslation": {
+    "text": "These shoes are high-quality and comfortable.",
+    "source": "fbb9ae84"
+  },
+  "word/hochwertig/meaning": {
+    "text": "high-quality",
+    "source": "cb402bd4"
+  },
+  "word/je nachdem/exampleTranslation": {
+    "text": "Depending on who comes, we’ll need more chairs.",
+    "source": "7beab781"
+  },
+  "word/je nachdem/meaning": {
+    "text": "depending on",
+    "source": "44317b1a"
+  },
+  "word/kostspielig/exampleTranslation": {
+    "text": "That’s a costly hobby.",
+    "source": "d135e17b"
+  },
+  "word/kostspielig/meaning": {
+    "text": "costly",
+    "source": "66c72238"
+  },
+  "word/langlebig/exampleTranslation": {
+    "text": "This battery is especially long-lasting.",
+    "source": "319a04c5"
+  },
+  "word/langlebig/meaning": {
+    "text": "long-lasting",
+    "source": "18ee00eb"
+  },
+  "word/minderwertig/exampleTranslation": {
+    "text": "Poor-quality goods break quickly.",
+    "source": "2a158b01"
+  },
+  "word/minderwertig/meaning": {
+    "text": "inferior, poor-quality",
+    "source": "76c96ef7"
+  },
+  "word/umso/exampleTranslation": {
+    "text": "When it rains, it’s all the cosier in here.",
+    "source": "fc6fc070"
+  },
+  "word/umso/meaning": {
+    "text": "all the more",
+    "source": "8ee472a0"
+  },
+  "word/vergleichbar/exampleTranslation": {
+    "text": "The prices can hardly be compared.",
+    "source": "f16bd0f9"
+  },
+  "word/vergleichbar/meaning": {
+    "text": "comparable",
+    "source": "cc6b1fbd"
+  }
+}

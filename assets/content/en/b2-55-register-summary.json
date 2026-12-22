@@ -1,0 +1,418 @@
+{
+  "b2-55-register-summary/examples/0/translation": {
+    "text": "In the first paragraph the author describes her schooldays.",
+    "source": "8fab35b9"
+  },
+  "b2-55-register-summary/examples/1/translation": {
+    "text": "In conclusion he stresses the importance of further training.",
+    "source": "b41666a6"
+  },
+  "b2-55-register-summary/examples/2/translation": {
+    "text": "The article deals with lifelong learning.",
+    "source": "457e36ae"
+  },
+  "b2-55-register-summary/examples/3/translation": {
+    "text": "Could you please give me some information? (formal)",
+    "source": "90a4d942"
+  },
+  "b2-55-register-summary/examples/4/translation": {
+    "text": "Hey, do you know that? (informal)",
+    "source": "a3388b37"
+  },
+  "b2-55-register-summary/exercises/0/explanation": {
+    "text": "The order: [[kriegen]] informal, [[bekommen]] neutral, [[erhalten]] formal.",
+    "source": "a7c6ca04"
+  },
+  "b2-55-register-summary/exercises/0/prompt": {
+    "text": "Which word is the most formal?",
+    "source": "102aab06"
+  },
+  "b2-55-register-summary/exercises/1/explanation": {
+    "text": "To start a summary: [[handeln von]] + Dativ.",
+    "source": "70042e4b"
+  },
+  "b2-55-register-summary/exercises/1/translation": {
+    "text": "The text is about a trip to Iceland.",
+    "source": "cd1028d0"
+  },
+  "b2-55-register-summary/exercises/2/explanation": {
+    "text": "A summary is in the present and has no opinions.",
+    "source": "e1b9c2ee"
+  },
+  "b2-55-register-summary/exercises/2/prompt": {
+    "text": "Which sentence suits a summary?",
+    "source": "0dfc916b"
+  },
+  "b2-55-register-summary/exercises/3/explanation": {
+    "text": "The expression: [[eine Meinung vertreten]].",
+    "source": "dad7b367"
+  },
+  "b2-55-register-summary/exercises/3/translation": {
+    "text": "The author holds a clear opinion.",
+    "source": "e65b9203"
+  },
+  "b2-55-register-summary/exercises/4/explanation": {
+    "text": "The change: [[weil → wegen]] + Genitiv.",
+    "source": "65d1a595"
+  },
+  "b2-55-register-summary/exercises/4/prompt": {
+    "text": "Change into noun style: [[Weil sie krank ist, … → ___ ihrer Krankheit …]]",
+    "source": "e73768f8"
+  },
+  "b2-55-register-summary/quiz/0/prompt": {
+    "text": "Which word is informal?",
+    "source": "4aa99256"
+  },
+  "b2-55-register-summary/quiz/1/translation": {
+    "text": "The article is about bringing up children.",
+    "source": "da3a50e0"
+  },
+  "b2-55-register-summary/quiz/2/answer": {
+    "text": "our personal opinion",
+    "source": "ae8ab0d0"
+  },
+  "b2-55-register-summary/quiz/2/distractors/0": {
+    "text": "the main idea",
+    "source": "6944023d"
+  },
+  "b2-55-register-summary/quiz/2/distractors/1": {
+    "text": "the topic of the text",
+    "source": "6ad833ba"
+  },
+  "b2-55-register-summary/quiz/2/prompt": {
+    "text": "What do we not write in a summary?",
+    "source": "1f2a44cf"
+  },
+  "b2-55-register-summary/quiz/3/prompt": {
+    "text": "Change into Nominalstil:",
+    "source": "d79d5988"
+  },
+  "b2-55-register-summary/quiz/4/translation": {
+    "text": "The problem can easily be solved.",
+    "source": "f86c5213"
+  },
+  "b2-55-register-summary/sections/0/body": {
+    "text": "We choose the word to suit the situation: informal → neutral → formal:",
+    "source": "b6015dc1"
+  },
+  "b2-55-register-summary/sections/0/phrases/0/translation": {
+    "text": "to get, to receive (informal → neutral → formal)",
+    "source": "e0f01161"
+  },
+  "b2-55-register-summary/sections/0/phrases/1/translation": {
+    "text": "I got your parcel. (informal)",
+    "source": "0a4feee4"
+  },
+  "b2-55-register-summary/sections/0/phrases/2/translation": {
+    "text": "We have received your letter. (formal)",
+    "source": "a13cb8f8"
+  },
+  "b2-55-register-summary/sections/0/title": {
+    "text": "One meaning, different styles",
+    "source": "85f808c5"
+  },
+  "b2-55-register-summary/sections/1/body": {
+    "text": "In the present (Präsens), in our own words, without opinions or small details:",
+    "source": "0214d7ad"
+  },
+  "b2-55-register-summary/sections/1/phrases/0/translation": {
+    "text": "The text is about work in the future.",
+    "source": "9cf46c14"
+  },
+  "b2-55-register-summary/sections/1/phrases/1/translation": {
+    "text": "The author takes the view that we should work less.",
+    "source": "d177694d"
+  },
+  "b2-55-register-summary/sections/1/title": {
+    "text": "Summarising",
+    "source": "0c19e7fc"
+  },
+  "b2-55-register-summary/sections/2/body": {
+    "text": "A sentence with a verb is easier in speech, and the noun style is for formal texts (unit 5):",
+    "source": "8b8c6673"
+  },
+  "b2-55-register-summary/sections/2/phrases/0/translation": {
+    "text": "Because it was raining heavily, the class was cancelled.",
+    "source": "9a817011"
+  },
+  "b2-55-register-summary/sections/2/phrases/1/translation": {
+    "text": "The class was cancelled because of heavy rain.",
+    "source": "c1a849b2"
+  },
+  "b2-55-register-summary/sections/2/title": {
+    "text": "Verbalstil and Nominalstil",
+    "source": "0b0ddfda"
+  },
+  "b2-55-register-summary/sections/3/body": {
+    "text": "The same meaning with forms we learned in B2:",
+    "source": "798b8109"
+  },
+  "b2-55-register-summary/sections/3/phrases/0/translation": {
+    "text": "That can easily be explained.",
+    "source": "13163e5e"
+  },
+  "b2-55-register-summary/sections/3/phrases/1/translation": {
+    "text": "People say he is ill.",
+    "source": "af9cf417"
+  },
+  "b2-55-register-summary/sections/3/title": {
+    "text": "Level revision",
+    "source": "ca7fca8d"
+  },
+  "b2-55-register-summary/support/0/explanation": {
+    "text": "[[loslegen]] and [[losgehen]] are everyday speech.",
+    "source": "fbb04ec2"
+  },
+  "b2-55-register-summary/support/0/prompt": {
+    "text": "Which word is the most formal?",
+    "source": "102aab06"
+  },
+  "b2-55-register-summary/support/1/answer": {
+    "text": "to an authority or a company",
+    "source": "acdeef7a"
+  },
+  "b2-55-register-summary/support/1/distractors/0": {
+    "text": "to a friend",
+    "source": "c8110132"
+  },
+  "b2-55-register-summary/support/1/distractors/1": {
+    "text": "to a little brother",
+    "source": "103e1918"
+  },
+  "b2-55-register-summary/support/1/explanation": {
+    "text": "[[hiermit]] and [[mitteilen]] are formal style.",
+    "source": "baef8515"
+  },
+  "b2-55-register-summary/support/1/prompt": {
+    "text": "Who do we write this sentence to?",
+    "source": "3f7a0747"
+  },
+  "b2-55-register-summary/support/10/explanation": {
+    "text": "A deliberate reason with a noun: [[aus Freundschaft]].",
+    "source": "ae487ed4"
+  },
+  "b2-55-register-summary/support/10/translation": {
+    "text": "We help because we’re friends. → We help out of friendship.",
+    "source": "84d32d4a"
+  },
+  "b2-55-register-summary/support/11/explanation": {
+    "text": "[[sollen]] for passing on what people say (lesson 16).",
+    "source": "224d7f46"
+  },
+  "b2-55-register-summary/support/11/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-55-register-summary/support/12/explanation": {
+    "text": "[[sein + zu]] for a Passiv meaning with obligation (lesson 7).",
+    "source": "a78bec9b"
+  },
+  "b2-55-register-summary/support/12/translation": {
+    "text": "The rules must be followed.",
+    "source": "962249ea"
+  },
+  "b2-55-register-summary/support/13/explanation": {
+    "text": "The Partizip II as an extended adjective (lesson 27).",
+    "source": "ad153547"
+  },
+  "b2-55-register-summary/support/13/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-55-register-summary/support/14/explanation": {
+    "text": "[[als ob]] with the Konjunktiv II (lesson 19).",
+    "source": "e96c1e1a"
+  },
+  "b2-55-register-summary/support/14/translation": {
+    "text": "He acts as if he knew everything.",
+    "source": "49841e42"
+  },
+  "b2-55-register-summary/support/2/explanation": {
+    "text": "[[kriegen]] and [[du]] are everyday speech.",
+    "source": "855b149c"
+  },
+  "b2-55-register-summary/support/2/prompt": {
+    "text": "Change into informal style:",
+    "source": "d6d585da"
+  },
+  "b2-55-register-summary/support/3/explanation": {
+    "text": "The word that suits every situation: [[bekommen]].",
+    "source": "1a8f93ab"
+  },
+  "b2-55-register-summary/support/3/prompt": {
+    "text": "Write the neutral verb (neither informal nor formal): [[kriegen / ___ / erhalten]]",
+    "source": "21c20be4"
+  },
+  "b2-55-register-summary/support/4/explanation": {
+    "text": "The same meaning, [[handeln von]] + Dativ: [[einem alten Lehrer]].",
+    "source": "e14e2e4b"
+  },
+  "b2-55-register-summary/support/4/translation": {
+    "text": "The text is about an old teacher.",
+    "source": "d1ad88fe"
+  },
+  "b2-55-register-summary/support/5/explanation": {
+    "text": "We write a summary in the present, even if the text is in the past.",
+    "source": "145aeda9"
+  },
+  "b2-55-register-summary/support/5/prompt": {
+    "text": "Which tense do we use for a summary?",
+    "source": "1faa34aa"
+  },
+  "b2-55-register-summary/support/6/explanation": {
+    "text": "The expression: [[die Meinung vertreten]].",
+    "source": "4e28d150"
+  },
+  "b2-55-register-summary/support/6/translation": {
+    "text": "The author takes the view that reading makes you clever.",
+    "source": "4a57ef4f"
+  },
+  "b2-55-register-summary/support/7/explanation": {
+    "text": "The verb with its preposition: [[handeln von]].",
+    "source": "3c5c6ef8"
+  },
+  "b2-55-register-summary/support/7/prompt": {
+    "text": "Complete with a preposition: [[Der Bericht handelt ___ einem Unfall.]]",
+    "source": "8a585333"
+  },
+  "b2-55-register-summary/support/8/explanation": {
+    "text": "The meaning is in a noun with a preposition, not in a subordinate clause.",
+    "source": "612b48ef"
+  },
+  "b2-55-register-summary/support/8/prompt": {
+    "text": "Which sentence is in Nominalstil?",
+    "source": "a7c09ac9"
+  },
+  "b2-55-register-summary/support/9/explanation": {
+    "text": "The change is: [[bei → wenn]].",
+    "source": "61dcbc43"
+  },
+  "b2-55-register-summary/support/9/prompt": {
+    "text": "Change into Verbalstil:",
+    "source": "66c0ad1c"
+  },
+  "b2-55-register-summary/title": {
+    "text": "Style, summarising and level revision",
+    "source": "8a258d3e"
+  },
+  "word/bildungsfern/exampleTranslation": {
+    "text": "The project helps children from educationally disadvantaged families.",
+    "source": "7e3176a0"
+  },
+  "word/bildungsfern/meaning": {
+    "text": "educationally disadvantaged",
+    "source": "054e9733"
+  },
+  "word/das Fachwissen/exampleTranslation": {
+    "text": "You need a lot of specialist knowledge for this work.",
+    "source": "b326671a"
+  },
+  "word/das Fachwissen/meaning": {
+    "text": "the specialist knowledge",
+    "source": "ff46a121"
+  },
+  "word/der Bildungsweg/exampleTranslation": {
+    "text": "Everyone has a different educational path.",
+    "source": "b5654be4"
+  },
+  "word/der Bildungsweg/meaning": {
+    "text": "the educational path",
+    "source": "9d721916"
+  },
+  "word/der Lernerfolg/exampleTranslation": {
+    "text": "Regular breaks improve your learning.",
+    "source": "0783a2a2"
+  },
+  "word/der Lernerfolg/meaning": {
+    "text": "the learning progress",
+    "source": "7f22972e"
+  },
+  "word/der Stil/exampleTranslation": {
+    "text": "I like this author’s style.",
+    "source": "4a78468f"
+  },
+  "word/der Stil/meaning": {
+    "text": "the style",
+    "source": "ca2a7049"
+  },
+  "word/die Allgemeinbildung/exampleTranslation": {
+    "text": "This quiz tests your general knowledge.",
+    "source": "847f214d"
+  },
+  "word/die Allgemeinbildung/meaning": {
+    "text": "the general knowledge",
+    "source": "ff5ecef0"
+  },
+  "word/die Erwachsenenbildung/exampleTranslation": {
+    "text": "My aunt works in adult education.",
+    "source": "d716ee91"
+  },
+  "word/die Erwachsenenbildung/meaning": {
+    "text": "the adult education",
+    "source": "0947aea2"
+  },
+  "word/die Fortbildung/exampleTranslation": {
+    "text": "The training course takes place online.",
+    "source": "19e04d44"
+  },
+  "word/die Fortbildung/meaning": {
+    "text": "the training course, the further training",
+    "source": "baad7a4a"
+  },
+  "word/die Zusammenfassung/exampleTranslation": {
+    "text": "Write a summary of the article!",
+    "source": "e766b057"
+  },
+  "word/die Zusammenfassung/meaning": {
+    "text": "the summary",
+    "source": "be79bc11"
+  },
+  "word/gehoben/exampleTranslation": {
+    "text": "He used elevated language in his speech.",
+    "source": "85b14deb"
+  },
+  "word/gehoben/meaning": {
+    "text": "elevated, refined (style)",
+    "source": "165d1c82"
+  },
+  "word/lebenslang/exampleTranslation": {
+    "text": "Lifelong learning keeps your mind fit.",
+    "source": "e4c88073"
+  },
+  "word/lebenslang/meaning": {
+    "text": "lifelong",
+    "source": "7fa601a2"
+  },
+  "word/sich fortbilden/exampleTranslation": {
+    "text": "Doctors have to do further training regularly.",
+    "source": "f8ca557c"
+  },
+  "word/sich fortbilden/meaning": {
+    "text": "to do further training",
+    "source": "6b3f3539"
+  },
+  "word/stilistisch/exampleTranslation": {
+    "text": "Stylistically the text is very good.",
+    "source": "aa97a4e1"
+  },
+  "word/stilistisch/meaning": {
+    "text": "stylistically",
+    "source": "891f31c7"
+  },
+  "word/wiedergeben/exampleTranslation": {
+    "text": "Give the content in your own words!",
+    "source": "cc376942"
+  },
+  "word/wiedergeben/meaning": {
+    "text": "to convey, to give an account of",
+    "source": "76e130ce"
+  },
+  "word/zusammenfassen/exampleTranslation": {
+    "text": "Could you summarise that briefly, please?",
+    "source": "2040a574"
+  },
+  "word/zusammenfassen/meaning": {
+    "text": "to summarise",
+    "source": "c0d3b97c"
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "b2-17-subjective-past/examples/0/translation": {
+    "text": "The find must be over a thousand years old.",
+    "source": "6dba1c89"
+  },
+  "b2-17-subjective-past/examples/1/translation": {
+    "text": "The ruler probably died young.",
+    "source": "c4b6e909"
+  },
+  "b2-17-subjective-past/examples/2/translation": {
+    "text": "The fire could have destroyed the city.",
+    "source": "c97aa8b4"
+  },
+  "b2-17-subjective-past/examples/3/translation": {
+    "text": "He may be a good researcher, but he’s wrong here.",
+    "source": "ffd87dcd"
+  },
+  "b2-17-subjective-past/examples/4/translation": {
+    "text": "Possibly only soldiers lived here.",
+    "source": "4d543314"
+  },
+  "b2-17-subjective-past/exercises/0/explanation": {
+    "text": "Almost certain: the strongest degree is [[müssen]].",
+    "source": "cc50709f"
+  },
+  "b2-17-subjective-past/exercises/0/translation": {
+    "text": "The lights are off. I’m almost certain: they must be asleep already.",
+    "source": "4aedf338"
+  },
+  "b2-17-subjective-past/exercises/1/explanation": {
+    "text": "The past of [[sein]]: [[gewesen sein]].",
+    "source": "d720097a"
+  },
+  "b2-17-subjective-past/exercises/1/translation": {
+    "text": "The king must have been very rich.",
+    "source": "1f11fdd2"
+  },
+  "b2-17-subjective-past/exercises/2/explanation": {
+    "text": "[[dürfte]] = [[wahrscheinlich]], and the sentence is in the past.",
+    "source": "c8fbfc72"
+  },
+  "b2-17-subjective-past/exercises/2/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-17-subjective-past/exercises/3/explanation": {
+    "text": "[[könnte]] second, and [[sein]] at the end.",
+    "source": "2808c10d"
+  },
+  "b2-17-subjective-past/exercises/3/translation": {
+    "text": "The find could be very old.",
+    "source": "e6af7f59"
+  },
+  "b2-17-subjective-past/exercises/4/explanation": {
+    "text": "[[mag … aber]]: we accept the idea, then object to it.",
+    "source": "0cb7298b"
+  },
+  "b2-17-subjective-past/exercises/4/prompt": {
+    "text": "Complete: [[Das ___ stimmen, aber ich glaube es nicht.]] (may be, mögen)",
+    "source": "c03f039f"
+  },
+  "b2-17-subjective-past/quiz/0/prompt": {
+    "text": "Which sentence is the strongest (almost certain)?",
+    "source": "cae980b8"
+  },
+  "b2-17-subjective-past/quiz/1/translation": {
+    "text": "People must have baked bread here.",
+    "source": "0d5a375f"
+  },
+  "b2-17-subjective-past/quiz/2/translation": {
+    "text": "He may be clever, but he isn’t friendly.",
+    "source": "24e3a4fd"
+  },
+  "b2-17-subjective-past/quiz/3/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-17-subjective-past/quiz/4/translation": {
+    "text": "The grave must have been empty.",
+    "source": "69954cf1"
+  },
+  "b2-17-subjective-past/sections/0/body": {
+    "text": "From strongest to weakest:\n[[muss]] (almost certain) → [[dürfte]] (probable) → [[könnte]] (possible) → [[mag]] (may be).",
+    "source": "8c97774f"
+  },
+  "b2-17-subjective-past/sections/0/phrases/0/translation": {
+    "text": "That must be an old grave.",
+    "source": "3d2c08d4"
+  },
+  "b2-17-subjective-past/sections/0/phrases/1/translation": {
+    "text": "That’s probably an old grave.",
+    "source": "1dfb7fc0"
+  },
+  "b2-17-subjective-past/sections/0/phrases/2/translation": {
+    "text": "That could be an old grave.",
+    "source": "92969882"
+  },
+  "b2-17-subjective-past/sections/0/title": {
+    "text": "Degrees of certainty",
+    "source": "cf7ca294"
+  },
+  "b2-17-subjective-past/sections/1/body": {
+    "text": "The modal verb stays the same, with the Partizip II and [[haben]] or [[sein]] at the end:",
+    "source": "e06b46c7"
+  },
+  "b2-17-subjective-past/sections/1/phrases/0/translation": {
+    "text": "Many people must have lived here.",
+    "source": "4a522996"
+  },
+  "b2-17-subjective-past/sections/1/phrases/1/translation": {
+    "text": "The city was probably very rich.",
+    "source": "a8691af7"
+  },
+  "b2-17-subjective-past/sections/1/title": {
+    "text": "in the past",
+    "source": "437165ba"
+  },
+  "b2-17-subjective-past/sections/2/body": {
+    "text": "We accept the other person’s idea, then give a different opinion with [[aber]]:",
+    "source": "52beb41f"
+  },
+  "b2-17-subjective-past/sections/2/phrases/0/translation": {
+    "text": "That may be true, but there’s no proof.",
+    "source": "2094556f"
+  },
+  "b2-17-subjective-past/sections/2/title": {
+    "text": "mag: that may be true, but …",
+    "source": "ada9ae20"
+  },
+  "b2-17-subjective-past/sections/3/body": {
+    "text": "[[bestimmt / sicher]] is like [[muss]], [[wahrscheinlich]] like [[dürfte]], and [[möglicherweise / vielleicht]] like [[könnte]]. There’s also: [[es ist denkbar, dass …]]",
+    "source": "4f17188b"
+  },
+  "b2-17-subjective-past/sections/3/phrases/0/translation": {
+    "text": "He was probably a king.",
+    "source": "8b36fe2a"
+  },
+  "b2-17-subjective-past/sections/3/phrases/1/translation": {
+    "text": "It’s conceivable that the people fled from here.",
+    "source": "2a4d9a3c"
+  },
+  "b2-17-subjective-past/sections/3/title": {
+    "text": "Alternatives without a modal verb",
+    "source": "0065173a"
+  },
+  "b2-17-subjective-past/support/0/explanation": {
+    "text": "Strong evidence and great certainty: [[muss]].",
+    "source": "adfcd877"
+  },
+  "b2-17-subjective-past/support/0/translation": {
+    "text": "I’m almost certain: that must be her brother. They look exactly alike.",
+    "source": "019cc3b8"
+  },
+  "b2-17-subjective-past/support/1/explanation": {
+    "text": "[[könnte]]: just a possibility.",
+    "source": "66974a3b"
+  },
+  "b2-17-subjective-past/support/1/prompt": {
+    "text": "Which sentence is the weakest?",
+    "source": "5361d13b"
+  },
+  "b2-17-subjective-past/support/10/explanation": {
+    "text": "[[mag]] in the first part, then [[aber]] in the second.",
+    "source": "65bb07aa"
+  },
+  "b2-17-subjective-past/support/10/translation": {
+    "text": "That may be true, but it’s expensive.",
+    "source": "bba0f5bc"
+  },
+  "b2-17-subjective-past/support/11/explanation": {
+    "text": "The same meaning: [[muss]] = [[bestimmt]].",
+    "source": "6969a6b3"
+  },
+  "b2-17-subjective-past/support/11/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-17-subjective-past/support/12/explanation": {
+    "text": "The expression: [[es ist denkbar, dass …]].",
+    "source": "9a1fa13c"
+  },
+  "b2-17-subjective-past/support/12/translation": {
+    "text": "It’s conceivable that a house stood here.",
+    "source": "b04f9a4f"
+  },
+  "b2-17-subjective-past/support/13/explanation": {
+    "text": "The same meaning: [[dürfte]] = [[wahrscheinlich]].",
+    "source": "3a4c750a"
+  },
+  "b2-17-subjective-past/support/13/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-17-subjective-past/support/14/explanation": {
+    "text": "[[möglicherweise]] = possibly.",
+    "source": "211f0b1b"
+  },
+  "b2-17-subjective-past/support/14/prompt": {
+    "text": "Which word means the same as [[könnte]]?",
+    "source": "8bd5c6d0"
+  },
+  "b2-17-subjective-past/support/2/explanation": {
+    "text": "[[muss]], then [[dürfte]], then [[könnte]].",
+    "source": "7e3cd95e"
+  },
+  "b2-17-subjective-past/support/2/prompt": {
+    "text": "Order from strongest to weakest:",
+    "source": "dfcd5ffc"
+  },
+  "b2-17-subjective-past/support/3/explanation": {
+    "text": "[[dürfte]] is in second position and [[sein]] at the end.",
+    "source": "eb943c70"
+  },
+  "b2-17-subjective-past/support/3/translation": {
+    "text": "That’s probably very expensive.",
+    "source": "58cfc1ad"
+  },
+  "b2-17-subjective-past/support/4/explanation": {
+    "text": "The Passiv in the past: [[zerstört worden sein]].",
+    "source": "9d12ae7f"
+  },
+  "b2-17-subjective-past/support/4/translation": {
+    "text": "The city could have been destroyed in the war.",
+    "source": "73a25ca0"
+  },
+  "b2-17-subjective-past/support/5/explanation": {
+    "text": "[[verpassen]] with [[haben]].",
+    "source": "5590e559"
+  },
+  "b2-17-subjective-past/support/5/prompt": {
+    "text": "Complete: [[Sie muss den Bus verpasst ___.]] (in the past)",
+    "source": "1bf8f72a"
+  },
+  "b2-17-subjective-past/support/6/explanation": {
+    "text": "[[sterben]] with [[sein]].",
+    "source": "606b88d8"
+  },
+  "b2-17-subjective-past/support/6/translation": {
+    "text": "The ruler probably died here.",
+    "source": "3b7717fb"
+  },
+  "b2-17-subjective-past/support/7/explanation": {
+    "text": "The order: [[gewesen]], then [[sein]].",
+    "source": "31635c29"
+  },
+  "b2-17-subjective-past/support/7/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-17-subjective-past/support/8/explanation": {
+    "text": "[[Das mag sein, aber …]] is a common phrase.",
+    "source": "2d8abf4a"
+  },
+  "b2-17-subjective-past/support/8/translation": {
+    "text": "That may be, but I’m still against it.",
+    "source": "251f94a2"
+  },
+  "b2-17-subjective-past/support/9/explanation": {
+    "text": "Here [[mag]] doesn’t mean “to like” but “may”.",
+    "source": "6640c315"
+  },
+  "b2-17-subjective-past/support/9/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-17-subjective-past/title": {
+    "text": "Guesses about the past: muss, dürfte and mag",
+    "source": "261d0b2d"
+  },
+  "word/ausgraben/exampleTranslation": {
+    "text": "An old city has been excavated here.",
+    "source": "d27f1ee8"
+  },
+  "word/ausgraben/meaning": {
+    "text": "to excavate, to dig up",
+    "source": "422c0f3d"
+  },
+  "word/das Altertum/exampleTranslation": {
+    "text": "In ancient times people wrote on papyrus.",
+    "source": "88e884d3"
+  },
+  "word/das Altertum/meaning": {
+    "text": "the ancient times",
+    "source": "5ff681c9"
+  },
+  "word/das Grab/exampleTranslation": {
+    "text": "There was a lot of gold in the grave.",
+    "source": "e3223701"
+  },
+  "word/das Grab/meaning": {
+    "text": "the grave",
+    "source": "8254ef9d"
+  },
+  "word/das Reich/exampleTranslation": {
+    "text": "The empire was bigger than the whole of Europe.",
+    "source": "5cfaaaef"
+  },
+  "word/das Reich/meaning": {
+    "text": "the empire",
+    "source": "56b434cd"
+  },
+  "word/der Archäologe/exampleTranslation": {
+    "text": "The archaeologist is looking for old coins.",
+    "source": "12addd33"
+  },
+  "word/der Archäologe/meaning": {
+    "text": "the archaeologist (male)",
+    "source": "9ca11726"
+  },
+  "word/der Fund/exampleTranslation": {
+    "text": "The find is now in a museum.",
+    "source": "7afff018"
+  },
+  "word/der Fund/meaning": {
+    "text": "the find",
+    "source": "9091cd0f"
+  },
+  "word/der Herrscher/exampleTranslation": {
+    "text": "The ruler had a palace built.",
+    "source": "c927b083"
+  },
+  "word/der Herrscher/meaning": {
+    "text": "the ruler",
+    "source": "039fb021"
+  },
+  "word/der Untergang/exampleTranslation": {
+    "text": "The fall of the empire took a long time.",
+    "source": "fc1ff502"
+  },
+  "word/der Untergang/meaning": {
+    "text": "the fall, the downfall",
+    "source": "993aa0e9"
+  },
+  "word/die Antike/exampleTranslation": {
+    "text": "There were already big theatres in classical antiquity.",
+    "source": "fc86ab07"
+  },
+  "word/die Antike/meaning": {
+    "text": "the classical antiquity",
+    "source": "9d098263"
+  },
+  "word/die Archäologin/exampleTranslation": {
+    "text": "The archaeologist has been working in Egypt for years.",
+    "source": "2fc6d2f9"
+  },
+  "word/die Archäologin/meaning": {
+    "text": "the archaeologist (female)",
+    "source": "ae764927"
+  },
+  "word/die Ausgrabung/exampleTranslation": {
+    "text": "Many students helped with the excavation.",
+    "source": "2ecd1b55"
+  },
+  "word/die Ausgrabung/meaning": {
+    "text": "the excavation",
+    "source": "1156412e"
+  },
+  "word/die Eroberung/exampleTranslation": {
+    "text": "Life changed after the conquest.",
+    "source": "3f1f542e"
+  },
+  "word/die Eroberung/meaning": {
+    "text": "the conquest",
+    "source": "8a6137bd"
+  },
+  "word/die Schriftrolle/exampleTranslation": {
+    "text": "The scroll is over 2000 years old.",
+    "source": "5e67f7bd"
+  },
+  "word/die Schriftrolle/meaning": {
+    "text": "the scroll",
+    "source": "465b1304"
+  },
+  "word/erobern/exampleTranslation": {
+    "text": "The soldiers conquered the city in winter.",
+    "source": "d6fe7086"
+  },
+  "word/erobern/meaning": {
+    "text": "to conquer",
+    "source": "fb50a617"
+  },
+  "word/überdauern/exampleTranslation": {
+    "text": "The walls have survived many wars.",
+    "source": "dabca1a2"
+  },
+  "word/überdauern/meaning": {
+    "text": "to survive, to outlast",
+    "source": "40459d39"
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "b2-21-nominal-causal/examples/0/translation": {
+    "text": "Because of inflation many families are saving.",
+    "source": "19f9d99c"
+  },
+  "b2-21-nominal-causal/examples/1/translation": {
+    "text": "Out of love for her husband she moved to Cologne.",
+    "source": "fc689b00"
+  },
+  "b2-21-nominal-causal/examples/2/translation": {
+    "text": "The children were shouting for joy.",
+    "source": "b88dd30c"
+  },
+  "b2-21-nominal-causal/examples/3/translation": {
+    "text": "Because of falling demand, sales are going down.",
+    "source": "b1c4ef33"
+  },
+  "b2-21-nominal-causal/examples/4/translation": {
+    "text": "Data was lost through an error in the system.",
+    "source": "c1fdd0c1"
+  },
+  "b2-21-nominal-causal/exercises/0/explanation": {
+    "text": "[[wegen]] with the Genitiv: [[des starken Regens]].",
+    "source": "490da376"
+  },
+  "b2-21-nominal-causal/exercises/0/translation": {
+    "text": "Because it’s raining heavily, the match is off. → Because of the heavy rain, the match is off.",
+    "source": "f420be1e"
+  },
+  "b2-21-nominal-causal/exercises/1/explanation": {
+    "text": "Crying here is a reaction we can’t control: [[vor Glück]].",
+    "source": "7dcdbf8d"
+  },
+  "b2-21-nominal-causal/exercises/1/translation": {
+    "text": "She cried with happiness.",
+    "source": "fcb70fad"
+  },
+  "b2-21-nominal-causal/exercises/2/explanation": {
+    "text": "[[infolge]] with the Genitiv, and the verb has become a noun: [[des Anstiegs]].",
+    "source": "e7e012b7"
+  },
+  "b2-21-nominal-causal/exercises/2/prompt": {
+    "text": "Rewrite with a noun:",
+    "source": "79d5999d"
+  },
+  "b2-21-nominal-causal/exercises/3/explanation": {
+    "text": "[[durch den Unfall]] in first position, then the verb straight away.",
+    "source": "6bbf1844"
+  },
+  "b2-21-nominal-causal/exercises/3/translation": {
+    "text": "The accident caused a long traffic jam.",
+    "source": "2573b3d1"
+  },
+  "b2-21-nominal-causal/exercises/4/explanation": {
+    "text": "A feeling made him do something he chose to do: [[aus]].",
+    "source": "94c58146"
+  },
+  "b2-21-nominal-causal/exercises/4/prompt": {
+    "text": "Complete with a preposition: [[Er half ihr ___ Mitleid.]] (a deliberate act)",
+    "source": "cf305667"
+  },
+  "b2-21-nominal-causal/quiz/0/translation": {
+    "text": "The company is closing because of heavy losses.",
+    "source": "6ecfabaf"
+  },
+  "b2-21-nominal-causal/quiz/1/translation": {
+    "text": "He couldn’t sleep for the pain.",
+    "source": "c0dc5c6d"
+  },
+  "b2-21-nominal-causal/quiz/2/prompt": {
+    "text": "Rewrite with a noun:",
+    "source": "79d5999d"
+  },
+  "b2-21-nominal-causal/quiz/3/translation": {
+    "text": "She’s only lying out of fear of punishment.",
+    "source": "d12f38cd"
+  },
+  "b2-21-nominal-causal/quiz/4/translation": {
+    "text": "The road became slippery because of the rain.",
+    "source": "2f88e679"
+  },
+  "b2-21-nominal-causal/sections/0/body": {
+    "text": "In formal texts and the news we give the reason with a noun instead of a whole clause. [[wegen]], [[aufgrund]] and [[infolge]] take the Genitiv:",
+    "source": "efad9d71"
+  },
+  "b2-21-nominal-causal/sections/0/phrases/0/translation": {
+    "text": "Because prices are rising, people are buying less.",
+    "source": "82b153c0"
+  },
+  "b2-21-nominal-causal/sections/0/phrases/1/translation": {
+    "text": "Because of rising prices, people are buying less.",
+    "source": "bb00150b"
+  },
+  "b2-21-nominal-causal/sections/0/phrases/2/translation": {
+    "text": "As a result of the rise in prices, people are buying less.",
+    "source": "a0e1eef4"
+  },
+  "b2-21-nominal-causal/sections/0/title": {
+    "text": "From clause to noun",
+    "source": "03bdbce6"
+  },
+  "b2-21-nominal-causal/sections/1/body": {
+    "text": "The verb becomes a noun: [[ansteigen → der Anstieg]], and the subject becomes a Genitiv: [[der Anstieg der Preise]].\nThe adjective stays an adjective before the noun: [[weil das Wetter schlecht ist → wegen des schlechten Wetters]].",
+    "source": "52845d74"
+  },
+  "b2-21-nominal-causal/sections/1/phrases/0/translation": {
+    "text": "The shop is closing because of high costs.",
+    "source": "74b7edd7"
+  },
+  "b2-21-nominal-causal/sections/1/title": {
+    "text": "How do we change it?",
+    "source": "f3a6fc1f"
+  },
+  "b2-21-nominal-causal/sections/2/body": {
+    "text": "Both take the Dativ with no article:\n[[aus]]: a feeling makes us do something we choose to do. [[vor]]: a physical reaction that we can’t control.",
+    "source": "a2c13ffe"
+  },
+  "b2-21-nominal-causal/sections/2/phrases/0/translation": {
+    "text": "He kept quiet out of fear.",
+    "source": "17a5fdec"
+  },
+  "b2-21-nominal-causal/sections/2/phrases/1/translation": {
+    "text": "He was trembling with fear.",
+    "source": "2f6f6a01"
+  },
+  "b2-21-nominal-causal/sections/2/title": {
+    "text": "aus or vor?",
+    "source": "7db07ead"
+  },
+  "b2-21-nominal-causal/sections/3/body": {
+    "text": "[[durch]] with the Akkusativ:",
+    "source": "6b072a1f"
+  },
+  "b2-21-nominal-causal/sections/3/phrases/0/translation": {
+    "text": "The company lost a lot of money through the strike.",
+    "source": "35249da2"
+  },
+  "b2-21-nominal-causal/sections/3/title": {
+    "text": "durch: the means or direct cause",
+    "source": "d8208097"
+  },
+  "b2-21-nominal-causal/support/0/explanation": {
+    "text": "[[infolge]] with the Genitiv plural: [[der Regenfälle]].",
+    "source": "0bc05353"
+  },
+  "b2-21-nominal-causal/support/0/translation": {
+    "text": "The river rose as a result of the rain.",
+    "source": "62a5fcba"
+  },
+  "b2-21-nominal-causal/support/1/explanation": {
+    "text": "[[der Streik]] in the Genitiv: [[des Streiks]].",
+    "source": "54824f16"
+  },
+  "b2-21-nominal-causal/support/1/prompt": {
+    "text": "Complete with the Genitiv article: [[Wegen ___ Streiks fährt heute kein Zug.]]",
+    "source": "85cd7816"
+  },
+  "b2-21-nominal-causal/support/10/explanation": {
+    "text": "The noun [[Krankheit]] becomes the adjective [[krank]] with [[sein]].",
+    "source": "71061b33"
+  },
+  "b2-21-nominal-causal/support/10/prompt": {
+    "text": "Change into a clause with [[weil]]:",
+    "source": "f93eec3a"
+  },
+  "b2-21-nominal-causal/support/11/explanation": {
+    "text": "The change is: [[ansteigen → der Anstieg]].",
+    "source": "254bc3cd"
+  },
+  "b2-21-nominal-causal/support/11/prompt": {
+    "text": "Turn the verb into a noun: [[Die Preise steigen an. → der ___ der Preise]]",
+    "source": "fef766bb"
+  },
+  "b2-21-nominal-causal/support/12/explanation": {
+    "text": "A direct cause with the Akkusativ: [[durch einen Sturm]].",
+    "source": "f150319a"
+  },
+  "b2-21-nominal-causal/support/12/translation": {
+    "text": "A storm caused a power cut.",
+    "source": "985b23f6"
+  },
+  "b2-21-nominal-causal/support/13/explanation": {
+    "text": "[[durch]] with the accusative: [[den Brand]].",
+    "source": "d5d97f49"
+  },
+  "b2-21-nominal-causal/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-21-nominal-causal/support/14/explanation": {
+    "text": "[[durch seine Hilfe]] first, then the verb [[fand]].",
+    "source": "728fac05"
+  },
+  "b2-21-nominal-causal/support/14/translation": {
+    "text": "She found work through his help.",
+    "source": "90552cf5"
+  },
+  "b2-21-nominal-causal/support/2/explanation": {
+    "text": "[[wegen]] + Genitiv in first position, then the verb.",
+    "source": "05942f01"
+  },
+  "b2-21-nominal-causal/support/2/translation": {
+    "text": "Everyone is saving because of the high prices.",
+    "source": "fabf8f6d"
+  },
+  "b2-21-nominal-causal/support/3/explanation": {
+    "text": "The reason is a noun with a preposition, not a clause with a verb.",
+    "source": "bf030e84"
+  },
+  "b2-21-nominal-causal/support/3/prompt": {
+    "text": "Which sentence is in noun style?",
+    "source": "61ddd256"
+  },
+  "b2-21-nominal-causal/support/4/explanation": {
+    "text": "A physical reaction: [[vor Wut]].",
+    "source": "3cd411df"
+  },
+  "b2-21-nominal-causal/support/4/translation": {
+    "text": "He went red with anger.",
+    "source": "e4b8fb84"
+  },
+  "b2-21-nominal-causal/support/5/explanation": {
+    "text": "The feeling made her do something she chose to do: [[aus Neugier]].",
+    "source": "724c0eb6"
+  },
+  "b2-21-nominal-causal/support/5/translation": {
+    "text": "Out of curiosity she opened the letter.",
+    "source": "cc186898"
+  },
+  "b2-21-nominal-causal/support/6/explanation": {
+    "text": "[[vor]] has no article here: [[vor Freude]].",
+    "source": "c62bdbfc"
+  },
+  "b2-21-nominal-causal/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-21-nominal-causal/support/7/explanation": {
+    "text": "Trembling is a physical reaction: [[vor Kälte]].",
+    "source": "cb228325"
+  },
+  "b2-21-nominal-causal/support/7/prompt": {
+    "text": "Complete with a preposition: [[Wir zitterten ___ Kälte.]]",
+    "source": "44e55ea1"
+  },
+  "b2-21-nominal-causal/support/8/explanation": {
+    "text": "The masculine singular in the Genitiv ends in [[-s]]: [[des Gewinns]].",
+    "source": "8259da1e"
+  },
+  "b2-21-nominal-causal/support/8/translation": {
+    "text": "Because profits have risen, … → Because of the increased profits …",
+    "source": "81d291f8"
+  },
+  "b2-21-nominal-causal/support/9/explanation": {
+    "text": "The adjective moves to before the noun.",
+    "source": "4fc5c563"
+  },
+  "b2-21-nominal-causal/support/9/prompt": {
+    "text": "Rewrite with a noun:",
+    "source": "79d5999d"
+  },
+  "b2-21-nominal-causal/title": {
+    "text": "Reasons with a noun: wegen, aus, vor and durch",
+    "source": "2ebd0637"
+  },
+  "word/ansteigen/exampleTranslation": {
+    "text": "Temperatures will rise next week.",
+    "source": "88c32330"
+  },
+  "word/ansteigen/meaning": {
+    "text": "to rise, to increase",
+    "source": "af8e473d"
+  },
+  "word/der Anstieg/exampleTranslation": {
+    "text": "The rise in rents worries many people.",
+    "source": "3ea7a3e9"
+  },
+  "word/der Anstieg/meaning": {
+    "text": "the rise, the increase",
+    "source": "dc16ad36"
+  },
+  "word/der Gewinn/exampleTranslation": {
+    "text": "The company made no profit last year.",
+    "source": "3b8d3c77"
+  },
+  "word/der Gewinn/meaning": {
+    "text": "the profit",
+    "source": "59e90d69"
+  },
+  "word/der Rückgang/exampleTranslation": {
+    "text": "The decline in births is clear.",
+    "source": "1eaa5624"
+  },
+  "word/der Rückgang/meaning": {
+    "text": "the decline",
+    "source": "90939a52"
+  },
+  "word/der Umsatz/exampleTranslation": {
+    "text": "Sales rose by ten per cent.",
+    "source": "b277705d"
+  },
+  "word/der Umsatz/meaning": {
+    "text": "the turnover, the sales",
+    "source": "d4ef5661"
+  },
+  "word/der Verlust/exampleTranslation": {
+    "text": "The loss was bigger than expected.",
+    "source": "97aca655"
+  },
+  "word/der Verlust/meaning": {
+    "text": "the loss",
+    "source": "dbbd6b7f"
+  },
+  "word/der Wohlstand/exampleTranslation": {
+    "text": "Not everyone benefits from prosperity.",
+    "source": "6c9e7387"
+  },
+  "word/der Wohlstand/meaning": {
+    "text": "the prosperity",
+    "source": "9eba6cb5"
+  },
+  "word/die Inflation/exampleTranslation": {
+    "text": "Inflation is making everything more expensive.",
+    "source": "904fbadb"
+  },
+  "word/die Inflation/meaning": {
+    "text": "the inflation",
+    "source": "05e90797"
+  },
+  "word/die Kaufkraft/exampleTranslation": {
+    "text": "Families’ purchasing power is falling.",
+    "source": "fc58b7b4"
+  },
+  "word/die Kaufkraft/meaning": {
+    "text": "the purchasing power",
+    "source": "ddfa51c5"
+  },
+  "word/die Konkurrenz/exampleTranslation": {
+    "text": "There’s strong competition from abroad.",
+    "source": "bf692610"
+  },
+  "word/die Konkurrenz/meaning": {
+    "text": "the competition (in business)",
+    "source": "892d9a56"
+  },
+  "word/die Nachfrage/exampleTranslation": {
+    "text": "There’s a big demand for bicycles.",
+    "source": "67f2eef7"
+  },
+  "word/die Nachfrage/meaning": {
+    "text": "the demand (for goods)",
+    "source": "cce49d0e"
+  },
+  "word/die Wirtschaft/exampleTranslation": {
+    "text": "The economy is growing again.",
+    "source": "0f65c505"
+  },
+  "word/die Wirtschaft/meaning": {
+    "text": "the economy",
+    "source": "623c3c3a"
+  },
+  "word/infolge/exampleTranslation": {
+    "text": "Many trains were cancelled as a result of the storm.",
+    "source": "81239710"
+  },
+  "word/infolge/meaning": {
+    "text": "as a result of",
+    "source": "176b22f0"
+  },
+  "word/konkurrenzfähig/exampleTranslation": {
+    "text": "Small businesses find it hard to stay competitive.",
+    "source": "5f8c7056"
+  },
+  "word/konkurrenzfähig/meaning": {
+    "text": "competitive",
+    "source": "3fa20589"
+  },
+  "word/wirtschaftlich/exampleTranslation": {
+    "text": "The country has serious economic problems.",
+    "source": "95b94cf2"
+  },
+  "word/wirtschaftlich/meaning": {
+    "text": "economic",
+    "source": "34b53ce1"
+  }
+}

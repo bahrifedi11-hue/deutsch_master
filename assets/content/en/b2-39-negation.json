@@ -1,0 +1,390 @@
+{
+  "b2-39-negation/examples/0/translation": {
+    "text": "He didn’t give me the book back.",
+    "source": "7cc3750d"
+  },
+  "b2-39-negation/examples/1/translation": {
+    "text": "Not everyone agreed.",
+    "source": "2db05943"
+  },
+  "b2-39-negation/examples/2/translation": {
+    "text": "You should never talk about that at meals.",
+    "source": "974a60a2"
+  },
+  "b2-39-negation/examples/3/translation": {
+    "text": "I could hardly sleep.",
+    "source": "2682ca87"
+  },
+  "b2-39-negation/examples/4/translation": {
+    "text": "His question was inappropriate.",
+    "source": "3792ec1b"
+  },
+  "b2-39-negation/exercises/0/explanation": {
+    "text": "[[nicht]] before the Partizip II.",
+    "source": "0c84dc94"
+  },
+  "b2-39-negation/exercises/0/prompt": {
+    "text": "Make the whole sentence negative:",
+    "source": "f0e6751c"
+  },
+  "b2-39-negation/exercises/1/explanation": {
+    "text": "We only negate [[am Montag]], with [[nicht]] right before it.",
+    "source": "3a958d27"
+  },
+  "b2-39-negation/exercises/1/translation": {
+    "text": "I’m not coming on Monday but on Tuesday.",
+    "source": "b75e1126"
+  },
+  "b2-39-negation/exercises/2/explanation": {
+    "text": "Negating the place: [[nirgendwo]].",
+    "source": "338ca9a2"
+  },
+  "b2-39-negation/exercises/2/translation": {
+    "text": "I couldn’t find my glasses anywhere.",
+    "source": "a6782713"
+  },
+  "b2-39-negation/exercises/3/explanation": {
+    "text": "[[keineswegs]] comes before the adjective [[einfach]].",
+    "source": "7bfdfb40"
+  },
+  "b2-39-negation/exercises/3/translation": {
+    "text": "This question is by no means simple.",
+    "source": "7332c17e"
+  },
+  "b2-39-negation/exercises/4/explanation": {
+    "text": "The prefix [[un-]] gives the opposite.",
+    "source": "f0f5dca5"
+  },
+  "b2-39-negation/exercises/4/prompt": {
+    "text": "Write the opposite with a prefix: [[höflich → ___]]",
+    "source": "c2b44bab"
+  },
+  "b2-39-negation/quiz/0/prompt": {
+    "text": "Make the whole sentence negative:",
+    "source": "f0e6751c"
+  },
+  "b2-39-negation/quiz/1/translation": {
+    "text": "It wasn’t Tim who called, but Tom.",
+    "source": "7b9e2f8a"
+  },
+  "b2-39-negation/quiz/2/translation": {
+    "text": "I’ll never forget that!",
+    "source": "c6fccb75"
+  },
+  "b2-39-negation/quiz/3/prompt": {
+    "text": "What is the opposite of [[tolerant]]?",
+    "source": "4d1f9b54"
+  },
+  "b2-39-negation/quiz/4/translation": {
+    "text": "We didn’t buy the house.",
+    "source": "3efd23d1"
+  },
+  "b2-39-negation/sections/0/body": {
+    "text": "[[nicht]] goes near the end: after the object, and before the second part of the verb, before an adjective, and before a place or preposition:",
+    "source": "3d791386"
+  },
+  "b2-39-negation/sections/0/phrases/0/translation": {
+    "text": "I don’t know this man.",
+    "source": "4f3d7541"
+  },
+  "b2-39-negation/sections/0/phrases/1/translation": {
+    "text": "I didn’t know that.",
+    "source": "a3594750"
+  },
+  "b2-39-negation/sections/0/phrases/2/translation": {
+    "text": "That’s not right. He doesn’t live here.",
+    "source": "aaddb134"
+  },
+  "b2-39-negation/sections/0/title": {
+    "text": "Negating the whole sentence",
+    "source": "bc43a5f5"
+  },
+  "b2-39-negation/sections/1/body": {
+    "text": "[[nicht]] goes right before the word, often followed by [[sondern]]:",
+    "source": "3ac89d42"
+  },
+  "b2-39-negation/sections/1/phrases/0/translation": {
+    "text": "He’s not the one coming, she is.",
+    "source": "e6d6506f"
+  },
+  "b2-39-negation/sections/1/phrases/1/translation": {
+    "text": "We’re not meeting today but tomorrow.",
+    "source": "5ca00ff9"
+  },
+  "b2-39-negation/sections/1/title": {
+    "text": "Negating one word",
+    "source": "285cd79a"
+  },
+  "b2-39-negation/sections/2/body": {
+    "text": "[[niemals]] (never) · [[nirgends / nirgendwo]] (nowhere) · [[keinesfalls]] (under no circumstances) · [[keineswegs]] (by no means) · [[kaum]] (hardly):",
+    "source": "d0fe8e22"
+  },
+  "b2-39-negation/sections/2/phrases/0/translation": {
+    "text": "That’s by no means certain.",
+    "source": "3dfbabce"
+  },
+  "b2-39-negation/sections/2/phrases/1/translation": {
+    "text": "I haven’t seen him anywhere.",
+    "source": "8b9a3c43"
+  },
+  "b2-39-negation/sections/2/title": {
+    "text": "Other negative words",
+    "source": "cc00309d"
+  },
+  "b2-39-negation/sections/3/body": {
+    "text": "[[un-]] · [[miss-]] · [[in-]] · [[a-]] at the beginning, and [[-los]] and [[-frei]] at the end:",
+    "source": "284b9cf7"
+  },
+  "b2-39-negation/sections/3/phrases/0/translation": {
+    "text": "impossible, intolerant, atypical, unemployed, sugar-free",
+    "source": "07a6fe73"
+  },
+  "b2-39-negation/sections/3/title": {
+    "text": "Prefixes and suffixes",
+    "source": "0e0f9b87"
+  },
+  "b2-39-negation/support/0/explanation": {
+    "text": "Negating the sentence: [[nicht]] before the infinitive.",
+    "source": "7544c890"
+  },
+  "b2-39-negation/support/0/translation": {
+    "text": "She can’t come today.",
+    "source": "e0e4ada1"
+  },
+  "b2-39-negation/support/1/explanation": {
+    "text": "[[nicht]] before the adjective.",
+    "source": "df7f213d"
+  },
+  "b2-39-negation/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-39-negation/support/10/explanation": {
+    "text": "[[niemals]] = never, stronger than [[nie]].",
+    "source": "0f969bb8"
+  },
+  "b2-39-negation/support/10/prompt": {
+    "text": "Complete with a word that negates time, starts with [[nie]] and ends with [[-s]]: [[Ich war noch ___ in Japan.]]",
+    "source": "15e97cd3"
+  },
+  "b2-39-negation/support/11/explanation": {
+    "text": "The ending [[-los]] = without.",
+    "source": "2eb6fcef"
+  },
+  "b2-39-negation/support/11/translation": {
+    "text": "He has no work. He’s unemployed.",
+    "source": "a54e6f76"
+  },
+  "b2-39-negation/support/12/explanation": {
+    "text": "The ending [[-frei]] = free of.",
+    "source": "5568824a"
+  },
+  "b2-39-negation/support/12/prompt": {
+    "text": "Which word means “without alcohol”?",
+    "source": "5efa8d16"
+  },
+  "b2-39-negation/support/13/explanation": {
+    "text": "With most German adjectives: [[un-]].",
+    "source": "f6df5a56"
+  },
+  "b2-39-negation/support/13/prompt": {
+    "text": "Write the opposite with a prefix: [[möglich → ___]]",
+    "source": "42cc0d3d"
+  },
+  "b2-39-negation/support/14/explanation": {
+    "text": "[[il-]] is a form of [[in-]] before [[l]]: [[illegal]] = illegal.",
+    "source": "539b8db2"
+  },
+  "b2-39-negation/support/14/prompt": {
+    "text": "Which word contains a negative?",
+    "source": "ce0bd996"
+  },
+  "b2-39-negation/support/2/explanation": {
+    "text": "[[nicht]] at the end of the sentence, after the object.",
+    "source": "84af9ea0"
+  },
+  "b2-39-negation/support/2/translation": {
+    "text": "I don’t understand this text.",
+    "source": "b9407e8d"
+  },
+  "b2-39-negation/support/3/explanation": {
+    "text": "[[nicht]] before the Partizip II.",
+    "source": "0c84dc94"
+  },
+  "b2-39-negation/support/3/prompt": {
+    "text": "Complete with one word: [[Er hat ___ angerufen.]] (ordinary negation of the sentence)",
+    "source": "f9660b15"
+  },
+  "b2-39-negation/support/4/explanation": {
+    "text": "[[nicht]] right before [[ich]].",
+    "source": "74fc5096"
+  },
+  "b2-39-negation/support/4/prompt": {
+    "text": "What are we negating here?",
+    "source": "0f1437a5"
+  },
+  "b2-39-negation/support/5/explanation": {
+    "text": "After negating one word: [[sondern]].",
+    "source": "fc3b5d33"
+  },
+  "b2-39-negation/support/5/translation": {
+    "text": "She doesn’t drink tea but coffee.",
+    "source": "7d7958b0"
+  },
+  "b2-39-negation/support/6/explanation": {
+    "text": "[[nicht]] right before [[nach Rom]].",
+    "source": "8549a0bc"
+  },
+  "b2-39-negation/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-39-negation/support/7/explanation": {
+    "text": "A strong negative in a warning: [[keinesfalls]].",
+    "source": "bd82aef9"
+  },
+  "b2-39-negation/support/7/translation": {
+    "text": "Do not open the door under any circumstances!",
+    "source": "c4cfa169"
+  },
+  "b2-39-negation/support/8/explanation": {
+    "text": "[[kaum]] = hardly.",
+    "source": "11bfc71a"
+  },
+  "b2-39-negation/support/8/translation": {
+    "text": "It was so loud that I could hardly understand him.",
+    "source": "b4cccf7e"
+  },
+  "b2-39-negation/support/9/explanation": {
+    "text": "[[nirgends = nirgendwo]]: nowhere.",
+    "source": "da36e4ca"
+  },
+  "b2-39-negation/support/9/prompt": {
+    "text": "What does [[nirgends]] mean?",
+    "source": "9c6faa13"
+  },
+  "b2-39-negation/title": {
+    "text": "Negation and the position of nicht",
+    "source": "8f80c4d2"
+  },
+  "word/angebracht/exampleTranslation": {
+    "text": "A little criticism would be appropriate.",
+    "source": "9aaede13"
+  },
+  "word/angebracht/meaning": {
+    "text": "appropriate, called for",
+    "source": "007fa1bb"
+  },
+  "word/das Fehlverhalten/exampleTranslation": {
+    "text": "He apologised for his misconduct.",
+    "source": "63fbae91"
+  },
+  "word/das Fehlverhalten/meaning": {
+    "text": "the misconduct",
+    "source": "0a2e72d8"
+  },
+  "word/das Tabu/exampleTranslation": {
+    "text": "Talking about money is a taboo here.",
+    "source": "5eeda768"
+  },
+  "word/das Tabu/meaning": {
+    "text": "the taboo",
+    "source": "0e53554e"
+  },
+  "word/der Anstand/exampleTranslation": {
+    "text": "He said nothing out of decency.",
+    "source": "4c734060"
+  },
+  "word/der Anstand/meaning": {
+    "text": "the decency",
+    "source": "cafc105b"
+  },
+  "word/die Hemmung/exampleTranslation": {
+    "text": "He feels shy about speaking German.",
+    "source": "d46ceb6d"
+  },
+  "word/die Hemmung/meaning": {
+    "text": "the inhibition",
+    "source": "2577c522"
+  },
+  "word/die Umgangsform/exampleTranslation": {
+    "text": "You learn good manners at home.",
+    "source": "77d17218"
+  },
+  "word/die Umgangsform/meaning": {
+    "text": "the manners",
+    "source": "5d0fd8a2"
+  },
+  "word/hemmungslos/exampleTranslation": {
+    "text": "She laughed uncontrollably at the film.",
+    "source": "046f6dfb"
+  },
+  "word/hemmungslos/meaning": {
+    "text": "unrestrained, without restraint",
+    "source": "3fc7123f"
+  },
+  "word/keinesfalls/exampleTranslation": {
+    "text": "You must not go alone under any circumstances.",
+    "source": "4cd8b260"
+  },
+  "word/keinesfalls/meaning": {
+    "text": "under no circumstances",
+    "source": "42ba842e"
+  },
+  "word/keineswegs/exampleTranslation": {
+    "text": "The exam was by no means easy.",
+    "source": "d6c17c7c"
+  },
+  "word/keineswegs/meaning": {
+    "text": "by no means",
+    "source": "3922c81b"
+  },
+  "word/niemals/exampleTranslation": {
+    "text": "I would never say something like that.",
+    "source": "602a58c3"
+  },
+  "word/niemals/meaning": {
+    "text": "never",
+    "source": "2428990a"
+  },
+  "word/nirgendwo/exampleTranslation": {
+    "text": "I don’t feel as comfortable anywhere as I do here.",
+    "source": "d344c902"
+  },
+  "word/nirgendwo/meaning": {
+    "text": "nowhere",
+    "source": "8f60a55c"
+  },
+  "word/tabuisieren/exampleTranslation": {
+    "text": "Many families treat the subject of death as taboo.",
+    "source": "86727278"
+  },
+  "word/tabuisieren/meaning": {
+    "text": "to treat as taboo",
+    "source": "8a4d32d7"
+  },
+  "word/unangebracht/exampleTranslation": {
+    "text": "Your joke was out of place here.",
+    "source": "bec0fb40"
+  },
+  "word/unangebracht/meaning": {
+    "text": "inappropriate, out of place",
+    "source": "0a82ea0f"
+  },
+  "word/unsittlich/exampleTranslation": {
+    "text": "In the past that was considered indecent.",
+    "source": "4b1d7dc5"
+  },
+  "word/unsittlich/meaning": {
+    "text": "immoral, indecent",
+    "source": "38e1a57b"
+  },
+  "word/verpönt/exampleTranslation": {
+    "text": "Talking loudly on the phone is frowned upon on trains.",
+    "source": "df4f38c9"
+  },
+  "word/verpönt/meaning": {
+    "text": "frowned upon",
+    "source": "6882062e"
+  }
+}

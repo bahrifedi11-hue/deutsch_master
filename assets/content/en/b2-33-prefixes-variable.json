@@ -1,0 +1,402 @@
+{
+  "b2-33-prefixes-variable/examples/0/translation": {
+    "text": "He always interrupts me.",
+    "source": "dccfc893"
+  },
+  "b2-33-prefixes-variable/examples/1/translation": {
+    "text": "She only leafs through the magazine briefly.",
+    "source": "e149696b"
+  },
+  "b2-33-prefixes-variable/examples/2/translation": {
+    "text": "Please paraphrase the word if you don’t know it.",
+    "source": "2eb28421"
+  },
+  "b2-33-prefixes-variable/examples/3/translation": {
+    "text": "The sun sets at eight o’clock today.",
+    "source": "d6a83638"
+  },
+  "b2-33-prefixes-variable/examples/4/translation": {
+    "text": "I only skimmed the article.",
+    "source": "5d553347"
+  },
+  "b2-33-prefixes-variable/exercises/0/explanation": {
+    "text": "“To translate” is inseparable, so there’s no [[ge-]]: [[übersetzt]].",
+    "source": "ba44543f"
+  },
+  "b2-33-prefixes-variable/exercises/0/translation": {
+    "text": "She translated the book from Spanish.",
+    "source": "893aa846"
+  },
+  "b2-33-prefixes-variable/exercises/1/explanation": {
+    "text": "Movement in space: separable, with [[ge]] in the middle.",
+    "source": "e659b95d"
+  },
+  "b2-33-prefixes-variable/exercises/1/translation": {
+    "text": "We moved all the furniture around yesterday.",
+    "source": "4fdeb4e0"
+  },
+  "b2-33-prefixes-variable/exercises/2/explanation": {
+    "text": "Inseparable: to drive around something.",
+    "source": "d16e5272"
+  },
+  "b2-33-prefixes-variable/exercises/2/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-33-prefixes-variable/exercises/3/explanation": {
+    "text": "[[unterbrechen]] is inseparable, so it stays one word in second position.",
+    "source": "a90bd1b1"
+  },
+  "b2-33-prefixes-variable/exercises/3/translation": {
+    "text": "He’s constantly interrupting me.",
+    "source": "c6a9408f"
+  },
+  "b2-33-prefixes-variable/exercises/4/explanation": {
+    "text": "Inseparable: [[zu]] comes before the verb, not in the middle.",
+    "source": "8db885df"
+  },
+  "b2-33-prefixes-variable/exercises/4/prompt": {
+    "text": "Complete with [[zu]] + infinitive: [[Es ist schwer, Gedichte ___.]] (übersetzen)",
+    "source": "5546a647"
+  },
+  "b2-33-prefixes-variable/quiz/0/translation": {
+    "text": "Sorry, I interrupted you.",
+    "source": "300fb150"
+  },
+  "b2-33-prefixes-variable/quiz/1/translation": {
+    "text": "The sun sets early in winter.",
+    "source": "181243b8"
+  },
+  "b2-33-prefixes-variable/quiz/2/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-33-prefixes-variable/quiz/3/prompt": {
+    "text": "Where is the stress in [[übersetzen]] meaning “to translate”?",
+    "source": "5efca7e9"
+  },
+  "b2-33-prefixes-variable/quiz/4/translation": {
+    "text": "She’s leafing through the catalogue.",
+    "source": "bc986f36"
+  },
+  "b2-33-prefixes-variable/sections/0/body": {
+    "text": "These prefixes sometimes separate. If the stress is on the prefix, the verb is separable. If it’s on the verb, it’s inseparable:",
+    "source": "42da438a"
+  },
+  "b2-33-prefixes-variable/sections/0/phrases/0/translation": {
+    "text": "I’m moving the sofa. (úmstellen)",
+    "source": "96f276b8"
+  },
+  "b2-33-prefixes-variable/sections/0/phrases/1/translation": {
+    "text": "He’s translating the text. (übersétzen)",
+    "source": "d6ca6207"
+  },
+  "b2-33-prefixes-variable/sections/0/title": {
+    "text": "The stress decides",
+    "source": "475b5515"
+  },
+  "b2-33-prefixes-variable/sections/1/body": {
+    "text": "With a literal meaning (movement) the verb is usually separable; with a figurative meaning it’s usually inseparable:",
+    "source": "b0957cfc"
+  },
+  "b2-33-prefixes-variable/sections/1/phrases/0/translation": {
+    "text": "The boat takes us across to the other bank.",
+    "source": "4fb964f3"
+  },
+  "b2-33-prefixes-variable/sections/1/phrases/1/translation": {
+    "text": "She’s translating the letter into Arabic.",
+    "source": "e5e74c51"
+  },
+  "b2-33-prefixes-variable/sections/1/title": {
+    "text": "The meaning helps",
+    "source": "268f60fa"
+  },
+  "b2-33-prefixes-variable/sections/2/body": {
+    "text": "[[umfahren]] is one of the best-known examples:",
+    "source": "9c5a2180"
+  },
+  "b2-33-prefixes-variable/sections/2/phrases/0/translation": {
+    "text": "He knocks down the sign.",
+    "source": "2885de66"
+  },
+  "b2-33-prefixes-variable/sections/2/phrases/1/translation": {
+    "text": "He drives around the sign.",
+    "source": "876baf7f"
+  },
+  "b2-33-prefixes-variable/sections/2/title": {
+    "text": "One verb with two meanings",
+    "source": "771ba99e"
+  },
+  "b2-33-prefixes-variable/sections/3/body": {
+    "text": "Separable: [[umgestellt, umzustellen]]. Inseparable without [[ge-]]: [[übersetzt, zu übersetzen]].",
+    "source": "838f55bc"
+  },
+  "b2-33-prefixes-variable/sections/3/phrases/0/translation": {
+    "text": "I’ve moved the furniture around.",
+    "source": "f9366d73"
+  },
+  "b2-33-prefixes-variable/sections/3/phrases/1/translation": {
+    "text": "I’ve translated the text.",
+    "source": "43669c2e"
+  },
+  "b2-33-prefixes-variable/sections/3/title": {
+    "text": "The Partizip II and the infinitive with zu",
+    "source": "a756e844"
+  },
+  "b2-33-prefixes-variable/support/0/explanation": {
+    "text": "[[unterschreiben]] is inseparable: no [[ge-]].",
+    "source": "fac95804"
+  },
+  "b2-33-prefixes-variable/support/0/translation": {
+    "text": "He has already signed the contract.",
+    "source": "6482d6db"
+  },
+  "b2-33-prefixes-variable/support/1/explanation": {
+    "text": "Separable, so [[ge]] goes between the two parts.",
+    "source": "db4ad89b"
+  },
+  "b2-33-prefixes-variable/support/1/prompt": {
+    "text": "Write the Partizip II: [[durchblättern (trennbar) → ich habe das Heft ___]]",
+    "source": "6fbf5c66"
+  },
+  "b2-33-prefixes-variable/support/10/explanation": {
+    "text": "[[umschreiben]] is inseparable = to say in other words.",
+    "source": "2f530e47"
+  },
+  "b2-33-prefixes-variable/support/10/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-33-prefixes-variable/support/11/explanation": {
+    "text": "[[úmfahren]] is separable = to hit and knock over.",
+    "source": "071c604f"
+  },
+  "b2-33-prefixes-variable/support/11/translation": {
+    "text": "The sign is in the way. Don’t knock it down!",
+    "source": "fcd2df9b"
+  },
+  "b2-33-prefixes-variable/support/12/answer": {
+    "text": "separable",
+    "source": "da784b68"
+  },
+  "b2-33-prefixes-variable/support/12/distractors/0": {
+    "text": "inseparable",
+    "source": "2a9d78e4"
+  },
+  "b2-33-prefixes-variable/support/12/distractors/1": {
+    "text": "reflexive",
+    "source": "f94b50a2"
+  },
+  "b2-33-prefixes-variable/support/12/explanation": {
+    "text": "For example: [[úmsteigen → ich steige um]].",
+    "source": "6930a5f4"
+  },
+  "b2-33-prefixes-variable/support/12/prompt": {
+    "text": "If the stress is on the prefix, the verb is:",
+    "source": "62cf2ae8"
+  },
+  "b2-33-prefixes-variable/support/13/explanation": {
+    "text": "The verb is separable, so the stress is on the prefix.",
+    "source": "9137ad59"
+  },
+  "b2-33-prefixes-variable/support/13/prompt": {
+    "text": "Where is the stress in [[umstellen]] meaning “to move around”?",
+    "source": "95871a20"
+  },
+  "b2-33-prefixes-variable/support/14/explanation": {
+    "text": "The verb is inseparable, so the stress is on the verb itself.",
+    "source": "f619f132"
+  },
+  "b2-33-prefixes-variable/support/14/prompt": {
+    "text": "Where is the stress in [[unterbrechen]]?",
+    "source": "6e12d4d3"
+  },
+  "b2-33-prefixes-variable/support/2/explanation": {
+    "text": "[[überlegen]] meaning “to think about” is inseparable.",
+    "source": "a84433bd"
+  },
+  "b2-33-prefixes-variable/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-33-prefixes-variable/support/3/explanation": {
+    "text": "Inseparable: [[zu]] before the verb.",
+    "source": "65e9d49d"
+  },
+  "b2-33-prefixes-variable/support/3/translation": {
+    "text": "It’s important not to interrupt anyone.",
+    "source": "ca66b008"
+  },
+  "b2-33-prefixes-variable/support/4/explanation": {
+    "text": "[[umziehen]] is separable, with [[um]] at the end.",
+    "source": "ad09022e"
+  },
+  "b2-33-prefixes-variable/support/4/translation": {
+    "text": "We’re moving to a new flat tomorrow.",
+    "source": "5f82f755"
+  },
+  "b2-33-prefixes-variable/support/5/explanation": {
+    "text": "[[Ich steige um]]: the prefix goes to the end.",
+    "source": "4ef3c3a8"
+  },
+  "b2-33-prefixes-variable/support/5/prompt": {
+    "text": "Which verb is separable?",
+    "source": "aa75ee93"
+  },
+  "b2-33-prefixes-variable/support/6/explanation": {
+    "text": "[[untergehen]] is separable, with [[unter]] at the end.",
+    "source": "985fe002"
+  },
+  "b2-33-prefixes-variable/support/6/translation": {
+    "text": "The ship is sinking in the storm.",
+    "source": "da7c1256"
+  },
+  "b2-33-prefixes-variable/support/7/explanation": {
+    "text": "The separable prefix goes to the end of the sentence.",
+    "source": "f6466f98"
+  },
+  "b2-33-prefixes-variable/support/7/prompt": {
+    "text": "Complete with one word: [[In Köln steigen wir ___.]] (umsteigen)",
+    "source": "6fe1a0eb"
+  },
+  "b2-33-prefixes-variable/support/8/explanation": {
+    "text": "The meaning is figurative: quick reading.",
+    "source": "fcd845a7"
+  },
+  "b2-33-prefixes-variable/support/8/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-33-prefixes-variable/support/9/explanation": {
+    "text": "A literal meaning with a separable verb: [[setzt … über]].",
+    "source": "fc7efa04"
+  },
+  "b2-33-prefixes-variable/support/9/prompt": {
+    "text": "Which has a literal meaning (movement in space)?",
+    "source": "d4ad08c4"
+  },
+  "b2-33-prefixes-variable/title": {
+    "text": "Separable or not? über-, um-, durch- and unter-",
+    "source": "7cb7c9f3"
+  },
+  "word/der Dolmetscher/exampleTranslation": {
+    "text": "An interpreter helped us at the doctor’s.",
+    "source": "ae761a6e"
+  },
+  "word/der Dolmetscher/meaning": {
+    "text": "the interpreter (male)",
+    "source": "14c82163"
+  },
+  "word/der Wortlaut/exampleTranslation": {
+    "text": "The exact wording of the letter is unknown.",
+    "source": "c84edc26"
+  },
+  "word/der Wortlaut/meaning": {
+    "text": "the exact wording",
+    "source": "531c29e6"
+  },
+  "word/der Übersetzer/exampleTranslation": {
+    "text": "The translator works at home.",
+    "source": "f67aa681"
+  },
+  "word/der Übersetzer/meaning": {
+    "text": "the translator (male)",
+    "source": "8e1dbd65"
+  },
+  "word/die Dolmetscherin/exampleTranslation": {
+    "text": "The interpreter is sitting next to the president.",
+    "source": "2442a03a"
+  },
+  "word/die Dolmetscherin/meaning": {
+    "text": "the interpreter (female)",
+    "source": "4cd28fa1"
+  },
+  "word/die Mehrsprachigkeit/exampleTranslation": {
+    "text": "Being multilingual is an advantage at work.",
+    "source": "6e3b016d"
+  },
+  "word/die Mehrsprachigkeit/meaning": {
+    "text": "the multilingualism",
+    "source": "7cd744de"
+  },
+  "word/die Umschreibung/exampleTranslation": {
+    "text": "A good paraphrase often helps more than a dictionary.",
+    "source": "4fe9187b"
+  },
+  "word/die Umschreibung/meaning": {
+    "text": "the paraphrase",
+    "source": "d8b192b3"
+  },
+  "word/die Unterbrechung/exampleTranslation": {
+    "text": "The film continued after a short interruption.",
+    "source": "cef173c6"
+  },
+  "word/die Unterbrechung/meaning": {
+    "text": "the interruption",
+    "source": "b1748ed2"
+  },
+  "word/die Übersetzerin/exampleTranslation": {
+    "text": "The translator knows both cultures well.",
+    "source": "550aa895"
+  },
+  "word/die Übersetzerin/meaning": {
+    "text": "the translator (female)",
+    "source": "18d26a98"
+  },
+  "word/die Übersetzung/exampleTranslation": {
+    "text": "The translation of the novel is very good.",
+    "source": "ad0e44b9"
+  },
+  "word/die Übersetzung/meaning": {
+    "text": "the translation",
+    "source": "815a621a"
+  },
+  "word/dolmetschen/exampleTranslation": {
+    "text": "Can you interpret at the meeting?",
+    "source": "aba12da3"
+  },
+  "word/dolmetschen/meaning": {
+    "text": "to interpret",
+    "source": "7c4dfafd"
+  },
+  "word/durchblättern/exampleTranslation": {
+    "text": "He leafed through old magazines in the waiting room.",
+    "source": "e290c892"
+  },
+  "word/durchblättern/meaning": {
+    "text": "to leaf through",
+    "source": "6ee30d10"
+  },
+  "word/mehrsprachig/exampleTranslation": {
+    "text": "The children are growing up multilingual.",
+    "source": "d9fdf93f"
+  },
+  "word/mehrsprachig/meaning": {
+    "text": "multilingual",
+    "source": "c0bd23a4"
+  },
+  "word/umfahren/exampleTranslation": {
+    "text": "You can avoid the traffic jam on the country road.",
+    "source": "27b1a456"
+  },
+  "word/umfahren/meaning": {
+    "text": "to drive around, to bypass",
+    "source": "f0026a7a"
+  },
+  "word/umschreiben/exampleTranslation": {
+    "text": "Please paraphrase the word!",
+    "source": "1bf73133"
+  },
+  "word/umschreiben/meaning": {
+    "text": "to paraphrase",
+    "source": "d3a28b94"
+  },
+  "word/überfliegen/exampleTranslation": {
+    "text": "She skimmed the text before the meeting.",
+    "source": "691d2b09"
+  },
+  "word/überfliegen/meaning": {
+    "text": "to skim (a text)",
+    "source": "6a501bdb"
+  }
+}

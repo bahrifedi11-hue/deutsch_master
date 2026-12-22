@@ -1,0 +1,426 @@
+{
+  "b2-54-presentations/examples/0/translation": {
+    "text": "First I’ll give you an overview of the topic.",
+    "source": "f49ae420"
+  },
+  "b2-54-presentations/examples/1/translation": {
+    "text": "The second part is about the costs.",
+    "source": "e32b0d0f"
+  },
+  "b2-54-presentations/examples/2/translation": {
+    "text": "As you can see here, the market is growing.",
+    "source": "2ee7d3ab"
+  },
+  "b2-54-presentations/examples/3/translation": {
+    "text": "Let’s now move on to the third point.",
+    "source": "356a00f0"
+  },
+  "b2-54-presentations/examples/4/translation": {
+    "text": "I’ll be happy to answer questions at the end.",
+    "source": "8a397765"
+  },
+  "b2-54-presentations/exercises/0/explanation": {
+    "text": "To present the outline: [[sich gliedern in]] + Akkusativ.",
+    "source": "d3cce7e4"
+  },
+  "b2-54-presentations/exercises/0/translation": {
+    "text": "My talk is divided into four parts.",
+    "source": "8335d4ed"
+  },
+  "b2-54-presentations/exercises/1/explanation": {
+    "text": "The phrase for moving on: [[Damit komme ich zu …]]",
+    "source": "5feefff7"
+  },
+  "b2-54-presentations/exercises/1/translation": {
+    "text": "That brings me to the last point.",
+    "source": "4e954052"
+  },
+  "b2-54-presentations/exercises/2/answer": {
+    "text": "at the end of the talk",
+    "source": "7936fd8b"
+  },
+  "b2-54-presentations/exercises/2/distractors/0": {
+    "text": "before the greeting",
+    "source": "993a6c68"
+  },
+  "b2-54-presentations/exercises/2/distractors/1": {
+    "text": "when changing slides",
+    "source": "ecfdf0c9"
+  },
+  "b2-54-presentations/exercises/2/explanation": {
+    "text": "We thank the audience at the end.",
+    "source": "2b9b6c0e"
+  },
+  "b2-54-presentations/exercises/2/prompt": {
+    "text": "When do we say this sentence?",
+    "source": "30daf000"
+  },
+  "b2-54-presentations/exercises/3/explanation": {
+    "text": "[[eingehen auf]] is separable: [[ein]] at the end of the sentence.",
+    "source": "72bf5d95"
+  },
+  "b2-54-presentations/exercises/3/translation": {
+    "text": "I’ll come to that question later.",
+    "source": "9900cb43"
+  },
+  "b2-54-presentations/exercises/4/explanation": {
+    "text": "To start the conclusion: [[zum Schluss]].",
+    "source": "998bc191"
+  },
+  "b2-54-presentations/exercises/4/prompt": {
+    "text": "Complete with one word: [[Zum ___ fasse ich alles kurz zusammen.]] (finally)",
+    "source": "1cdec21f"
+  },
+  "b2-54-presentations/quiz/0/answer": {
+    "text": "the greeting and the topic",
+    "source": "1b3ce31a"
+  },
+  "b2-54-presentations/quiz/0/distractors/0": {
+    "text": "the questions",
+    "source": "426856e9"
+  },
+  "b2-54-presentations/quiz/0/distractors/1": {
+    "text": "the summary",
+    "source": "f5e84014"
+  },
+  "b2-54-presentations/quiz/0/prompt": {
+    "text": "What do we start a talk with?",
+    "source": "38b94199"
+  },
+  "b2-54-presentations/quiz/1/translation": {
+    "text": "The topic is divided into three points.",
+    "source": "578c1c3a"
+  },
+  "b2-54-presentations/quiz/2/translation": {
+    "text": "Let’s move on to the next topic!",
+    "source": "3b98b83e"
+  },
+  "b2-54-presentations/quiz/3/prompt": {
+    "text": "A difficult question during the talk. What is the polite answer?",
+    "source": "999bdb34"
+  },
+  "b2-54-presentations/quiz/4/translation": {
+    "text": "Finally, thank you for your attention.",
+    "source": "70d50abc"
+  },
+  "b2-54-presentations/sections/0/body": {
+    "text": "Greeting, then topic, then outline:",
+    "source": "69e494df"
+  },
+  "b2-54-presentations/sections/0/phrases/0/translation": {
+    "text": "Hello! My topic today is the future of work.",
+    "source": "7e1937a3"
+  },
+  "b2-54-presentations/sections/0/phrases/1/translation": {
+    "text": "My talk is divided into three parts.",
+    "source": "ad178e7c"
+  },
+  "b2-54-presentations/sections/0/title": {
+    "text": "The opening",
+    "source": "565d9c40"
+  },
+  "b2-54-presentations/sections/1/body": {
+    "text": "We always tell the audience where we are:",
+    "source": "96770452"
+  },
+  "b2-54-presentations/sections/1/phrases/0/translation": {
+    "text": "That brings me to the next point.",
+    "source": "1d2e3ed0"
+  },
+  "b2-54-presentations/sections/1/phrases/1/translation": {
+    "text": "On this slide you can see an example.",
+    "source": "aed8764b"
+  },
+  "b2-54-presentations/sections/1/title": {
+    "text": "Moving on",
+    "source": "3375d9ee"
+  },
+  "b2-54-presentations/sections/2/body": {
+    "text": "We can politely put off a question:",
+    "source": "9dcb923e"
+  },
+  "b2-54-presentations/sections/2/phrases/0/translation": {
+    "text": "I’ll come to that later.",
+    "source": "4c037758"
+  },
+  "b2-54-presentations/sections/2/phrases/1/translation": {
+    "text": "That’s a good question. Unfortunately I don’t know exactly.",
+    "source": "c65fb3f2"
+  },
+  "b2-54-presentations/sections/2/title": {
+    "text": "Questions",
+    "source": "668e7831"
+  },
+  "b2-54-presentations/sections/3/body": {
+    "text": "Summary → thanks → questions:",
+    "source": "6571fa31"
+  },
+  "b2-54-presentations/sections/3/phrases/0/translation": {
+    "text": "Finally I’d like to sum up the main points.",
+    "source": "8da7b805"
+  },
+  "b2-54-presentations/sections/3/phrases/1/translation": {
+    "text": "Thank you very much for your attention! Do you have any questions?",
+    "source": "c3ca668f"
+  },
+  "b2-54-presentations/sections/3/title": {
+    "text": "The conclusion",
+    "source": "3b10ca01"
+  },
+  "b2-54-presentations/support/0/explanation": {
+    "text": "To present something to an audience: [[vorstellen]].",
+    "source": "e480d2e4"
+  },
+  "b2-54-presentations/support/0/translation": {
+    "text": "Today I’d like to present our project to you.",
+    "source": "b2a9e0f8"
+  },
+  "b2-54-presentations/support/1/explanation": {
+    "text": "We say how many parts there are at the beginning.",
+    "source": "071fcac8"
+  },
+  "b2-54-presentations/support/1/prompt": {
+    "text": "Which sentence gives the outline of the talk?",
+    "source": "e533c552"
+  },
+  "b2-54-presentations/support/10/explanation": {
+    "text": "The object [[Fragen]] first, then the verb.",
+    "source": "6c9bfac0"
+  },
+  "b2-54-presentations/support/10/translation": {
+    "text": "I’ll be happy to answer questions at the end.",
+    "source": "8a397765"
+  },
+  "b2-54-presentations/support/11/explanation": {
+    "text": "The usual phrase at the end of a talk.",
+    "source": "54be8a6b"
+  },
+  "b2-54-presentations/support/11/translation": {
+    "text": "Thank you very much for your attention!",
+    "source": "28aec18e"
+  },
+  "b2-54-presentations/support/12/answer": {
+    "text": "summary – thanks – questions",
+    "source": "7d98eef3"
+  },
+  "b2-54-presentations/support/12/distractors/0": {
+    "text": "questions – greeting – topic",
+    "source": "0d7fe831"
+  },
+  "b2-54-presentations/support/12/distractors/1": {
+    "text": "thanks – outline – summary",
+    "source": "eb989527"
+  },
+  "b2-54-presentations/support/12/explanation": {
+    "text": "We sum up the main points, then say thank you, then take questions.",
+    "source": "75bbe207"
+  },
+  "b2-54-presentations/support/12/prompt": {
+    "text": "What is the order of the conclusion?",
+    "source": "738dc977"
+  },
+  "b2-54-presentations/support/13/explanation": {
+    "text": "We open the floor to questions at the end.",
+    "source": "f2fa7368"
+  },
+  "b2-54-presentations/support/13/prompt": {
+    "text": "Complete with one word: [[Haben Sie noch ___?]] (questions)",
+    "source": "a23b09de"
+  },
+  "b2-54-presentations/support/14/explanation": {
+    "text": "The summary is part of the conclusion.",
+    "source": "6ce50528"
+  },
+  "b2-54-presentations/support/14/prompt": {
+    "text": "Which sentence suits the conclusion?",
+    "source": "e607785e"
+  },
+  "b2-54-presentations/support/2/explanation": {
+    "text": "The phrase: [[einen Überblick geben über]] + Akkusativ.",
+    "source": "eaaa61cf"
+  },
+  "b2-54-presentations/support/2/prompt": {
+    "text": "Complete with a preposition: [[Zuerst gebe ich einen Überblick ___ das Thema.]]",
+    "source": "2a467ce0"
+  },
+  "b2-54-presentations/support/3/explanation": {
+    "text": "The topic first, then the verb [[ist]].",
+    "source": "134808d3"
+  },
+  "b2-54-presentations/support/3/translation": {
+    "text": "My topic today is environmental protection.",
+    "source": "f5d272e8"
+  },
+  "b2-54-presentations/support/4/explanation": {
+    "text": "A page in a presentation is called [[die Folie]].",
+    "source": "41ff7fcd"
+  },
+  "b2-54-presentations/support/4/translation": {
+    "text": "On the next slide you can see a graph.",
+    "source": "e1d11331"
+  },
+  "b2-54-presentations/support/5/explanation": {
+    "text": "[[Damit komme ich zu …]] takes us to the next part.",
+    "source": "a88407f9"
+  },
+  "b2-54-presentations/support/5/prompt": {
+    "text": "Which sentence is for moving on?",
+    "source": "234e8c19"
+  },
+  "b2-54-presentations/support/6/explanation": {
+    "text": "To refer to the slide: [[Wie Sie hier sehen, …]]",
+    "source": "92a6a936"
+  },
+  "b2-54-presentations/support/6/prompt": {
+    "text": "Complete with one word: [[___ Sie hier sehen, steigt die Zahl.]] (as)",
+    "source": "814c0d10"
+  },
+  "b2-54-presentations/support/7/explanation": {
+    "text": "The verb: [[eingehen auf]].",
+    "source": "14250fde"
+  },
+  "b2-54-presentations/support/7/translation": {
+    "text": "I’ll come to this problem in a moment.",
+    "source": "fd35f828"
+  },
+  "b2-54-presentations/support/8/explanation": {
+    "text": "We politely admit that we don’t know.",
+    "source": "955856cf"
+  },
+  "b2-54-presentations/support/8/prompt": {
+    "text": "You don’t know the answer. What do you say?",
+    "source": "bcdbba8b"
+  },
+  "b2-54-presentations/support/9/explanation": {
+    "text": "A polite request with the Konjunktiv II.",
+    "source": "a00b9784"
+  },
+  "b2-54-presentations/support/9/prompt": {
+    "text": "You didn’t understand the question. What do you say?",
+    "source": "defd8813"
+  },
+  "b2-54-presentations/title": {
+    "text": "Giving a talk to an audience",
+    "source": "187b362a"
+  },
+  "word/das Lampenfieber/exampleTranslation": {
+    "text": "He gets stage fright before every performance.",
+    "source": "9aff893e"
+  },
+  "word/das Lampenfieber/meaning": {
+    "text": "the stage fright",
+    "source": "d7a6204c"
+  },
+  "word/das Start-up/exampleTranslation": {
+    "text": "Two students founded a start-up.",
+    "source": "c1c5f3b0"
+  },
+  "word/das Start-up/meaning": {
+    "text": "the start-up",
+    "source": "98de9028"
+  },
+  "word/der Vortrag/exampleTranslation": {
+    "text": "The talk lasts twenty minutes.",
+    "source": "e116e470"
+  },
+  "word/der Vortrag/meaning": {
+    "text": "the talk, the lecture",
+    "source": "415f0a7c"
+  },
+  "word/der Zuhörer/exampleTranslation": {
+    "text": "A listener in the back row fell asleep.",
+    "source": "6e28b940"
+  },
+  "word/der Zuhörer/meaning": {
+    "text": "the listener (male)",
+    "source": "b3e371ed"
+  },
+  "word/der Überblick/exampleTranslation": {
+    "text": "Here you can get an overview of the prices.",
+    "source": "89b87faf"
+  },
+  "word/der Überblick/meaning": {
+    "text": "the overview",
+    "source": "52b3c2bb"
+  },
+  "word/die Folie/exampleTranslation": {
+    "text": "There’s only one sentence on each slide.",
+    "source": "341c29f8"
+  },
+  "word/die Folie/meaning": {
+    "text": "the slide",
+    "source": "6489c13a"
+  },
+  "word/die Gliederung/exampleTranslation": {
+    "text": "A clear structure helps the audience.",
+    "source": "36e0d82b"
+  },
+  "word/die Gliederung/meaning": {
+    "text": "the outline, the structure",
+    "source": "4e579524"
+  },
+  "word/die Innovation/exampleTranslation": {
+    "text": "This innovation saves a lot of energy.",
+    "source": "cc80dad6"
+  },
+  "word/die Innovation/meaning": {
+    "text": "the innovation",
+    "source": "7ce4fad0"
+  },
+  "word/die Marktlücke/exampleTranslation": {
+    "text": "She found a gap in the market with her product.",
+    "source": "c1861d96"
+  },
+  "word/die Marktlücke/meaning": {
+    "text": "the gap in the market",
+    "source": "49f26657"
+  },
+  "word/die Stichwortkarte/exampleTranslation": {
+    "text": "Write only a few words on the cue card!",
+    "source": "9891cafe"
+  },
+  "word/die Stichwortkarte/meaning": {
+    "text": "the cue card",
+    "source": "c43c2e15"
+  },
+  "word/die Zuhörerin/exampleTranslation": {
+    "text": "A listener asked a clever question.",
+    "source": "d77c093d"
+  },
+  "word/die Zuhörerin/meaning": {
+    "text": "the listener (female)",
+    "source": "43a739b2"
+  },
+  "word/eingehen auf/exampleTranslation": {
+    "text": "He didn’t want to respond to my criticism.",
+    "source": "ecc86279"
+  },
+  "word/eingehen auf/meaning": {
+    "text": "to address, to respond to (a point)",
+    "source": "948c3e45"
+  },
+  "word/innovativ/exampleTranslation": {
+    "text": "The company is known for its innovative ideas.",
+    "source": "13839299"
+  },
+  "word/innovativ/meaning": {
+    "text": "innovative",
+    "source": "9182fb46"
+  },
+  "word/sich gliedern/exampleTranslation": {
+    "text": "The book is divided into ten chapters.",
+    "source": "2a949a16"
+  },
+  "word/sich gliedern/meaning": {
+    "text": "to be divided (into parts)",
+    "source": "4a107c79"
+  },
+  "word/vortragen/exampleTranslation": {
+    "text": "She recited her poem without notes.",
+    "source": "7d8f1067"
+  },
+  "word/vortragen/meaning": {
+    "text": "to recite, to present (to an audience)",
+    "source": "ebe9ba9c"
+  }
+}

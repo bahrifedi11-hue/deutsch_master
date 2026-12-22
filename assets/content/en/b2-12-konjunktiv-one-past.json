@@ -1,0 +1,402 @@
+{
+  "b2-12-konjunktiv-one-past/examples/0/translation": {
+    "text": "The defendant says he was at home that evening.",
+    "source": "3353c9b6"
+  },
+  "b2-12-konjunktiv-one-past/examples/1/translation": {
+    "text": "The witness states that she heard a scream.",
+    "source": "90db1f09"
+  },
+  "b2-12-konjunktiv-one-past/examples/2/translation": {
+    "text": "The defence lawyer stresses that his client knew nothing.",
+    "source": "41088b56"
+  },
+  "b2-12-konjunktiv-one-past/examples/3/translation": {
+    "text": "The police report that the culprit has been caught.",
+    "source": "fe1aed77"
+  },
+  "b2-12-konjunktiv-one-past/examples/4/translation": {
+    "text": "He claims the door was open.",
+    "source": "bcbf64af"
+  },
+  "b2-12-konjunktiv-one-past/exercises/0/explanation": {
+    "text": "The verb [[sehen]] takes [[haben]]: [[er habe gesehen]].",
+    "source": "e0084887"
+  },
+  "b2-12-konjunktiv-one-past/exercises/0/translation": {
+    "text": "The witness says he saw the car clearly.",
+    "source": "d720add9"
+  },
+  "b2-12-konjunktiv-one-past/exercises/1/explanation": {
+    "text": "A verb of movement with [[sein]]: [[sie sei gefahren]].",
+    "source": "a4abb894"
+  },
+  "b2-12-konjunktiv-one-past/exercises/1/translation": {
+    "text": "She says she went home straight away.",
+    "source": "a0beabc8"
+  },
+  "b2-12-konjunktiv-one-past/exercises/2/explanation": {
+    "text": "The direct speech is in the past: [[habe]] + Partizip II.",
+    "source": "2886d168"
+  },
+  "b2-12-konjunktiv-one-past/exercises/2/prompt": {
+    "text": "Change into reported speech:",
+    "source": "0e2774fe"
+  },
+  "b2-12-konjunktiv-one-past/exercises/3/explanation": {
+    "text": "In the Passiv: [[sei]] in second position, then [[gestohlen worden]] at the end.",
+    "source": "94f9df1b"
+  },
+  "b2-12-konjunktiv-one-past/exercises/3/translation": {
+    "text": "He says the money was stolen.",
+    "source": "4e847e34"
+  },
+  "b2-12-konjunktiv-one-past/exercises/4/explanation": {
+    "text": "The Konjunktiv I of [[haben]] with [[sie]] (singular): [[habe]].",
+    "source": "7fccde23"
+  },
+  "b2-12-konjunktiv-one-past/exercises/4/prompt": {
+    "text": "Change into reported speech: [[„Ich habe geschlafen.“ → Sie sagt, sie ___ geschlafen.]]",
+    "source": "d79c8a46"
+  },
+  "b2-12-konjunktiv-one-past/quiz/0/translation": {
+    "text": "The man says he found the money.",
+    "source": "807382bb"
+  },
+  "b2-12-konjunktiv-one-past/quiz/1/translation": {
+    "text": "The witness says the culprit ran away quickly.",
+    "source": "afb460eb"
+  },
+  "b2-12-konjunktiv-one-past/quiz/2/prompt": {
+    "text": "Change into reported speech:",
+    "source": "0e2774fe"
+  },
+  "b2-12-konjunktiv-one-past/quiz/3/translation": {
+    "text": "He says he was hit in the street.",
+    "source": "560712ce"
+  },
+  "b2-12-konjunktiv-one-past/quiz/4/translation": {
+    "text": "He says he didn’t hear anything.",
+    "source": "f4dd85a5"
+  },
+  "b2-12-konjunktiv-one-past/sections/0/body": {
+    "text": "Reported speech has only one form for the past: the Konjunktiv I of [[haben]] or [[sein]] with the Partizip II.",
+    "source": "ce07acb0"
+  },
+  "b2-12-konjunktiv-one-past/sections/0/phrases/0/translation": {
+    "text": "He says he didn’t see anything.",
+    "source": "77bb1cd2"
+  },
+  "b2-12-konjunktiv-one-past/sections/0/phrases/1/translation": {
+    "text": "She says she left early.",
+    "source": "ddbeeeab"
+  },
+  "b2-12-konjunktiv-one-past/sections/0/title": {
+    "text": "One tense for the past",
+    "source": "93581fee"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/body": {
+    "text": "The Präteritum, Perfekt and Plusquamperfekt of direct speech all have the same form in reported speech:",
+    "source": "5f02d0b6"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/phrases/0/translation": {
+    "text": "“I saw him.” → He says he saw him.",
+    "source": "3d957ba7"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/phrases/1/translation": {
+    "text": "“I have seen him.” → He says he saw him.",
+    "source": "7fb7899c"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/phrases/2/translation": {
+    "text": "“I had seen him.” → He says he saw him.",
+    "source": "197e8b4e"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/title": {
+    "text": "Three tenses become one",
+    "source": "7b54c4b5"
+  },
+  "b2-12-konjunktiv-one-past/sections/2/body": {
+    "text": "The rule is the same as in the Perfekt: verbs of movement and change of state with [[sein]], the rest with [[haben]].\nIn the plural: [[sie seien gegangen]]. For [[haben]] in the plural we use [[hätten]] (lesson 14).",
+    "source": "f3e31cf9"
+  },
+  "b2-12-konjunktiv-one-past/sections/2/phrases/0/translation": {
+    "text": "The witness says the men ran away.",
+    "source": "097908d5"
+  },
+  "b2-12-konjunktiv-one-past/sections/2/title": {
+    "text": "haben or sein?",
+    "source": "0aaab024"
+  },
+  "b2-12-konjunktiv-one-past/sections/3/body": {
+    "text": "We use [[sei]] + Partizip II + [[worden]]:",
+    "source": "d9686b5a"
+  },
+  "b2-12-konjunktiv-one-past/sections/3/phrases/0/translation": {
+    "text": "She says she was seen.",
+    "source": "4701a39a"
+  },
+  "b2-12-konjunktiv-one-past/sections/3/phrases/1/translation": {
+    "text": "He says the money was stolen.",
+    "source": "4e847e34"
+  },
+  "b2-12-konjunktiv-one-past/sections/3/title": {
+    "text": "In the Passiv",
+    "source": "9cd6a6ca"
+  },
+  "b2-12-konjunktiv-one-past/support/0/explanation": {
+    "text": "[[rufen]] with [[haben]]: [[sie habe gerufen]].",
+    "source": "2bee4ef9"
+  },
+  "b2-12-konjunktiv-one-past/support/0/translation": {
+    "text": "The woman says she called the police.",
+    "source": "5cbbf762"
+  },
+  "b2-12-konjunktiv-one-past/support/1/explanation": {
+    "text": "With [[er]]: [[habe]].",
+    "source": "4659b343"
+  },
+  "b2-12-konjunktiv-one-past/support/1/prompt": {
+    "text": "Complete: [[Er sagt, er ___ den Brief gestern geschrieben.]] (haben)",
+    "source": "b8e97a08"
+  },
+  "b2-12-konjunktiv-one-past/support/10/answer": {
+    "text": "one",
+    "source": "3e465740"
+  },
+  "b2-12-konjunktiv-one-past/support/10/distractors/0": {
+    "text": "two",
+    "source": "3d6a639a"
+  },
+  "b2-12-konjunktiv-one-past/support/10/distractors/1": {
+    "text": "three",
+    "source": "fc98bd05"
+  },
+  "b2-12-konjunktiv-one-past/support/10/explanation": {
+    "text": "The three tenses of direct speech become one form.",
+    "source": "4e0aa5fd"
+  },
+  "b2-12-konjunktiv-one-past/support/10/prompt": {
+    "text": "How many past forms are there in reported speech?",
+    "source": "3d017102"
+  },
+  "b2-12-konjunktiv-one-past/support/11/explanation": {
+    "text": "The past: [[habe]] + the Partizip II of [[haben]]: [[gehabt]].",
+    "source": "5bf1cac1"
+  },
+  "b2-12-konjunktiv-one-past/support/11/translation": {
+    "text": "“I was lucky.” → He says he was lucky.",
+    "source": "da8716c8"
+  },
+  "b2-12-konjunktiv-one-past/support/12/explanation": {
+    "text": "The Passiv in the past: [[sei … worden]].",
+    "source": "21a10368"
+  },
+  "b2-12-konjunktiv-one-past/support/12/translation": {
+    "text": "She says her car has been repaired.",
+    "source": "2e3bfebd"
+  },
+  "b2-12-konjunktiv-one-past/support/13/explanation": {
+    "text": "In the Passiv we use [[worden]] without [[ge-]].",
+    "source": "600b8f2a"
+  },
+  "b2-12-konjunktiv-one-past/support/13/prompt": {
+    "text": "Complete: [[Der Mann sagt, er sei gestern verhaftet ___.]] (Passiv)",
+    "source": "0b1aa57e"
+  },
+  "b2-12-konjunktiv-one-past/support/14/explanation": {
+    "text": "Passiv: nobody asked her.",
+    "source": "b12fa4d2"
+  },
+  "b2-12-konjunktiv-one-past/support/14/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "b2-12-konjunktiv-one-past/support/2/explanation": {
+    "text": "[[habe]] in second position, and the Partizip II at the end.",
+    "source": "5a20abaa"
+  },
+  "b2-12-konjunktiv-one-past/support/2/translation": {
+    "text": "She says she has forgotten everything.",
+    "source": "06fa753d"
+  },
+  "b2-12-konjunktiv-one-past/support/3/explanation": {
+    "text": "[[warten]] takes [[haben]], then the Partizip II: [[gewartet]].",
+    "source": "8bc12f38"
+  },
+  "b2-12-konjunktiv-one-past/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-12-konjunktiv-one-past/support/4/explanation": {
+    "text": "[[ankommen]] with [[sein]]: [[sei angekommen]].",
+    "source": "7b49fd04"
+  },
+  "b2-12-konjunktiv-one-past/support/4/translation": {
+    "text": "Tom says the train arrived on time.",
+    "source": "9bdcfe4d"
+  },
+  "b2-12-konjunktiv-one-past/support/5/explanation": {
+    "text": "[[bleiben]] with [[sein]]: [[sie sei geblieben]].",
+    "source": "498028ad"
+  },
+  "b2-12-konjunktiv-one-past/support/5/prompt": {
+    "text": "Complete: [[Sie sagt, sie ___ im Büro geblieben.]] (sein)",
+    "source": "58e5f836"
+  },
+  "b2-12-konjunktiv-one-past/support/6/explanation": {
+    "text": "The subject is plural: [[seien gegangen]].",
+    "source": "16adeb5b"
+  },
+  "b2-12-konjunktiv-one-past/support/6/translation": {
+    "text": "The teacher says the children have already left.",
+    "source": "470e2549"
+  },
+  "b2-12-konjunktiv-one-past/support/7/explanation": {
+    "text": "With [[dass]] the conjugated verb [[sei]] goes to the end.",
+    "source": "45c21288"
+  },
+  "b2-12-konjunktiv-one-past/support/7/translation": {
+    "text": "He says that she came yesterday.",
+    "source": "4fd832d4"
+  },
+  "b2-12-konjunktiv-one-past/support/8/explanation": {
+    "text": "[[habe … gehabt]] is the past, which is [[hatte]] in direct speech.",
+    "source": "e3df6c82"
+  },
+  "b2-12-konjunktiv-one-past/support/8/prompt": {
+    "text": "What did the man actually say?",
+    "source": "7c394872"
+  },
+  "b2-12-konjunktiv-one-past/support/9/explanation": {
+    "text": "The past with a verb of movement: [[sei gegangen]].",
+    "source": "56fa24c6"
+  },
+  "b2-12-konjunktiv-one-past/support/9/prompt": {
+    "text": "Change into reported speech:",
+    "source": "0e2774fe"
+  },
+  "b2-12-konjunktiv-one-past/title": {
+    "text": "Reported speech in the past: Konjunktiv I",
+    "source": "301f6cb7"
+  },
+  "word/anklagen/exampleTranslation": {
+    "text": "He was charged with theft.",
+    "source": "1fd207c4"
+  },
+  "word/anklagen/meaning": {
+    "text": "to charge, to accuse",
+    "source": "90fb635c"
+  },
+  "word/aussagen/exampleTranslation": {
+    "text": "The last witness will testify tomorrow.",
+    "source": "72ca7c4c"
+  },
+  "word/aussagen/meaning": {
+    "text": "to testify",
+    "source": "afc2a888"
+  },
+  "word/das Geständnis/exampleTranslation": {
+    "text": "After two hours he made a confession.",
+    "source": "9f5f321d"
+  },
+  "word/das Geständnis/meaning": {
+    "text": "the confession",
+    "source": "e041fee9"
+  },
+  "word/das Urteil/exampleTranslation": {
+    "text": "The verdict is coming on Friday.",
+    "source": "cd100bf8"
+  },
+  "word/das Urteil/meaning": {
+    "text": "the verdict, the judgment",
+    "source": "c63911bc"
+  },
+  "word/der Angeklagte/exampleTranslation": {
+    "text": "The defendant is sitting next to his lawyer.",
+    "source": "5d4eaf75"
+  },
+  "word/der Angeklagte/meaning": {
+    "text": "the defendant",
+    "source": "848eb771"
+  },
+  "word/der Freispruch/exampleTranslation": {
+    "text": "The acquittal surprised everyone.",
+    "source": "9a3b2e7e"
+  },
+  "word/der Freispruch/meaning": {
+    "text": "the acquittal",
+    "source": "2198174e"
+  },
+  "word/der Staatsanwalt/exampleTranslation": {
+    "text": "The prosecutor is calling for three years in prison.",
+    "source": "9697cecb"
+  },
+  "word/der Staatsanwalt/meaning": {
+    "text": "the public prosecutor (male)",
+    "source": "b3797683"
+  },
+  "word/der Verteidiger/exampleTranslation": {
+    "text": "The defence lawyer asks the witness a question.",
+    "source": "825fa6bb"
+  },
+  "word/der Verteidiger/meaning": {
+    "text": "the defence lawyer",
+    "source": "06868e89"
+  },
+  "word/die Anklage/exampleTranslation": {
+    "text": "The charge is theft.",
+    "source": "781592a3"
+  },
+  "word/die Anklage/meaning": {
+    "text": "the charge (in court)",
+    "source": "28400493"
+  },
+  "word/die Aussage/exampleTranslation": {
+    "text": "Her statement was very important.",
+    "source": "423059a8"
+  },
+  "word/die Aussage/meaning": {
+    "text": "the statement, the testimony",
+    "source": "12e48163"
+  },
+  "word/die Staatsanwältin/exampleTranslation": {
+    "text": "The prosecutor shows the court the evidence.",
+    "source": "6e731e40"
+  },
+  "word/die Staatsanwältin/meaning": {
+    "text": "the public prosecutor (female)",
+    "source": "546c8f60"
+  },
+  "word/die Verhandlung/exampleTranslation": {
+    "text": "The hearing lasted all day.",
+    "source": "cfd016d9"
+  },
+  "word/die Verhandlung/meaning": {
+    "text": "the hearing, the trial",
+    "source": "013f3917"
+  },
+  "word/freisprechen/exampleTranslation": {
+    "text": "The court wants to acquit the young woman.",
+    "source": "193a5414"
+  },
+  "word/freisprechen/meaning": {
+    "text": "to acquit",
+    "source": "5a3a65eb"
+  },
+  "word/gestehen/exampleTranslation": {
+    "text": "The thief confessed to the crime.",
+    "source": "d6a361da"
+  },
+  "word/gestehen/meaning": {
+    "text": "to confess",
+    "source": "8980ad9f"
+  },
+  "word/leugnen/exampleTranslation": {
+    "text": "She denies having taken the money.",
+    "source": "c8126e91"
+  },
+  "word/leugnen/meaning": {
+    "text": "to deny",
+    "source": "3457e7ba"
+  }
+}

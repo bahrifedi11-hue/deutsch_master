@@ -1,0 +1,382 @@
+{
+  "b2-45-modal-clauses/examples/0/translation": {
+    "text": "She saves money by cooking herself.",
+    "source": "73e8c147"
+  },
+  "b2-45-modal-clauses/examples/1/translation": {
+    "text": "Because the milk is chilled, it stays fresh longer.",
+    "source": "dbcda548"
+  },
+  "b2-45-modal-clauses/examples/2/translation": {
+    "text": "The company changed the recipe without the customers knowing.",
+    "source": "cb485d20"
+  },
+  "b2-45-modal-clauses/examples/3/translation": {
+    "text": "Boiling destroys many bacteria.",
+    "source": "9efda102"
+  },
+  "b2-45-modal-clauses/examples/4/translation": {
+    "text": "He was so hungry that he ate three platefuls.",
+    "source": "56d2a6d4"
+  },
+  "b2-45-modal-clauses/exercises/0/explanation": {
+    "text": "We say how we do something: [[indem]].",
+    "source": "8048d16a"
+  },
+  "b2-45-modal-clauses/exercises/0/translation": {
+    "text": "You can save energy by turning off the light.",
+    "source": "c5116d57"
+  },
+  "b2-45-modal-clauses/exercises/1/explanation": {
+    "text": "The subjects are different ([[sie]] and [[jemand]]): [[ohne dass]].",
+    "source": "c9fcc812"
+  },
+  "b2-45-modal-clauses/exercises/1/translation": {
+    "text": "She left the house without anyone seeing her.",
+    "source": "839615c4"
+  },
+  "b2-45-modal-clauses/exercises/2/explanation": {
+    "text": "The means with a noun: [[durch]] + Akkusativ.",
+    "source": "761d5e30"
+  },
+  "b2-45-modal-clauses/exercises/2/prompt": {
+    "text": "Rewrite with a noun:",
+    "source": "79d5999d"
+  },
+  "b2-45-modal-clauses/exercises/3/explanation": {
+    "text": "The verb [[liest]] is at the end of the [[indem]] clause.",
+    "source": "690cf67f"
+  },
+  "b2-45-modal-clauses/exercises/3/translation": {
+    "text": "He learns German by reading a lot.",
+    "source": "a137918f"
+  },
+  "b2-45-modal-clauses/exercises/4/explanation": {
+    "text": "[[derart …, dass]]: so much that.",
+    "source": "07147bad"
+  },
+  "b2-45-modal-clauses/exercises/4/prompt": {
+    "text": "Complete with one word: [[Der Film war ___ langweilig, dass ich einschlief.]] (a formal word, stronger than so)",
+    "source": "a0056e9d"
+  },
+  "b2-45-modal-clauses/quiz/0/translation": {
+    "text": "He got rich by selling houses.",
+    "source": "94e99831"
+  },
+  "b2-45-modal-clauses/quiz/1/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-45-modal-clauses/quiz/2/translation": {
+    "text": "The child plays with the phone without the parents noticing.",
+    "source": "61d74349"
+  },
+  "b2-45-modal-clauses/quiz/3/translation": {
+    "text": "It was so cold that the lake froze over.",
+    "source": "d9934478"
+  },
+  "b2-45-modal-clauses/quiz/4/translation": {
+    "text": "She got better through a lot of practice.",
+    "source": "4535a510"
+  },
+  "b2-45-modal-clauses/sections/0/body": {
+    "text": "[[indem]] and [[dadurch, dass]] have the same meaning, with the verb at the end:",
+    "source": "4ca33936"
+  },
+  "b2-45-modal-clauses/sections/0/phrases/0/translation": {
+    "text": "You stay healthy by eating lots of vegetables.",
+    "source": "52cb276d"
+  },
+  "b2-45-modal-clauses/sections/0/phrases/1/translation": {
+    "text": "You stay healthy by eating lots of vegetables.",
+    "source": "52cb276d"
+  },
+  "b2-45-modal-clauses/sections/0/title": {
+    "text": "The means: how?",
+    "source": "85ba0072"
+  },
+  "b2-45-modal-clauses/sections/1/phrases/0/translation": {
+    "text": "You learn faster through regular practice.",
+    "source": "e2e853db"
+  },
+  "b2-45-modal-clauses/sections/1/title": {
+    "text": "The noun form: durch",
+    "source": "8d48092c"
+  },
+  "b2-45-modal-clauses/sections/2/body": {
+    "text": "When the two clauses have different subjects. If the subject is the same, we use [[ohne … zu]] and [[anstatt … zu]]:",
+    "source": "641b4c14"
+  },
+  "b2-45-modal-clauses/sections/2/phrases/0/translation": {
+    "text": "He left without my noticing.",
+    "source": "7b56fcc2"
+  },
+  "b2-45-modal-clauses/sections/2/phrases/1/translation": {
+    "text": "He left without saying goodbye.",
+    "source": "563b092b"
+  },
+  "b2-45-modal-clauses/sections/2/phrases/2/translation": {
+    "text": "Instead of helping me, he’s watching TV.",
+    "source": "dae3f9d1"
+  },
+  "b2-45-modal-clauses/sections/2/title": {
+    "text": "ohne dass and anstatt dass",
+    "source": "8fffb2b3"
+  },
+  "b2-45-modal-clauses/sections/3/body": {
+    "text": "[[derart]] is stronger and more formal than [[so]]:",
+    "source": "c2a46bed"
+  },
+  "b2-45-modal-clauses/sections/3/phrases/0/translation": {
+    "text": "The food was so salty that nobody ate it.",
+    "source": "37aace39"
+  },
+  "b2-45-modal-clauses/sections/3/title": {
+    "text": "Degree and result: so / derart …, dass",
+    "source": "a4d3a93e"
+  },
+  "b2-45-modal-clauses/support/0/explanation": {
+    "text": "The method: [[indem]].",
+    "source": "b39e227d"
+  },
+  "b2-45-modal-clauses/support/0/translation": {
+    "text": "You can improve the salad by adding a little lemon.",
+    "source": "1dfb636a"
+  },
+  "b2-45-modal-clauses/support/1/explanation": {
+    "text": "The form: [[dadurch, dass]].",
+    "source": "24b58110"
+  },
+  "b2-45-modal-clauses/support/1/prompt": {
+    "text": "Complete with one word: [[Sie half ihm ___, dass sie ihm Geld gab.]] (by doing something)",
+    "source": "b647d356"
+  },
+  "b2-45-modal-clauses/support/10/explanation": {
+    "text": "[[ohne dass]], then the subject, with the verb at the end.",
+    "source": "7904a5a9"
+  },
+  "b2-45-modal-clauses/support/10/translation": {
+    "text": "He came in without anyone ringing the bell.",
+    "source": "6a19af89"
+  },
+  "b2-45-modal-clauses/support/11/explanation": {
+    "text": "With [[dass]] for the result: [[derart]] or [[so]].",
+    "source": "b158b3ec"
+  },
+  "b2-45-modal-clauses/support/11/translation": {
+    "text": "The soup was so hot that he burnt himself.",
+    "source": "4840517c"
+  },
+  "b2-45-modal-clauses/support/12/explanation": {
+    "text": "The same meaning: [[derart … dass]] = [[so … dass]].",
+    "source": "33212d28"
+  },
+  "b2-45-modal-clauses/support/12/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "b2-45-modal-clauses/support/13/explanation": {
+    "text": "The degree, then the result: [[so … dass]].",
+    "source": "a574b045"
+  },
+  "b2-45-modal-clauses/support/13/prompt": {
+    "text": "Complete with a two-letter word: [[Es war ___ laut, dass ich nichts verstand.]]",
+    "source": "c408f72e"
+  },
+  "b2-45-modal-clauses/support/14/explanation": {
+    "text": "[[so]] with [[dass]], and the verb at the end.",
+    "source": "0843b790"
+  },
+  "b2-45-modal-clauses/support/14/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-45-modal-clauses/support/2/explanation": {
+    "text": "After [[indem]] comes the subject, with the conjugated verb at the end.",
+    "source": "6b9d442f"
+  },
+  "b2-45-modal-clauses/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-45-modal-clauses/support/3/explanation": {
+    "text": "The main clause, then [[indem]], with the verb at the end.",
+    "source": "21864ccd"
+  },
+  "b2-45-modal-clauses/support/3/translation": {
+    "text": "She calms the child by singing.",
+    "source": "71f1d2a7"
+  },
+  "b2-45-modal-clauses/support/4/explanation": {
+    "text": "A noun follows, not a clause: [[durch]].",
+    "source": "1c49a1e4"
+  },
+  "b2-45-modal-clauses/support/4/translation": {
+    "text": "Yeast makes the bread light.",
+    "source": "51b67234"
+  },
+  "b2-45-modal-clauses/support/5/explanation": {
+    "text": "[[durch]] + noun = [[indem]] + clause.",
+    "source": "8fecd13b"
+  },
+  "b2-45-modal-clauses/support/5/prompt": {
+    "text": "Change into a clause:",
+    "source": "9fda12ea"
+  },
+  "b2-45-modal-clauses/support/6/explanation": {
+    "text": "The means with a noun: [[durch]].",
+    "source": "67ab1a41"
+  },
+  "b2-45-modal-clauses/support/6/prompt": {
+    "text": "Complete with a preposition: [[Man lernt Kochen nur ___ Kochen.]] (the means)",
+    "source": "4ccb316d"
+  },
+  "b2-45-modal-clauses/support/7/explanation": {
+    "text": "After [[ohne dass]] there is a subject, with the conjugated verb at the end.",
+    "source": "b4249b23"
+  },
+  "b2-45-modal-clauses/support/7/translation": {
+    "text": "He drove off without us saying goodbye.",
+    "source": "b7b0e84e"
+  },
+  "b2-45-modal-clauses/support/8/explanation": {
+    "text": "If the subject is the same: [[ohne … zu]].",
+    "source": "f249cb4a"
+  },
+  "b2-45-modal-clauses/support/8/prompt": {
+    "text": "The subject is the same. Which form is simpler?",
+    "source": "ef1b4511"
+  },
+  "b2-45-modal-clauses/support/9/explanation": {
+    "text": "[[anstatt dass]] = instead of.",
+    "source": "4a208218"
+  },
+  "b2-45-modal-clauses/support/9/translation": {
+    "text": "Instead of working, he sleeps all day.",
+    "source": "8854a997"
+  },
+  "b2-45-modal-clauses/title": {
+    "text": "Means and result: dadurch, dass, indem and ohne dass",
+    "source": "70e7e652"
+  },
+  "word/anstatt dass/exampleTranslation": {
+    "text": "Instead of arguing, we should talk.",
+    "source": "78ba4187"
+  },
+  "word/anstatt dass/meaning": {
+    "text": "instead of (with a different subject)",
+    "source": "fa290918"
+  },
+  "word/artgerecht/exampleTranslation": {
+    "text": "The cows on this farm live in animal-friendly conditions.",
+    "source": "32376973"
+  },
+  "word/artgerecht/meaning": {
+    "text": "species-appropriate, animal-friendly",
+    "source": "3b89edc9"
+  },
+  "word/das Konservierungsmittel/exampleTranslation": {
+    "text": "Without preservatives the juice goes off quickly.",
+    "source": "b68aefb6"
+  },
+  "word/das Konservierungsmittel/meaning": {
+    "text": "the preservative",
+    "source": "2fd7d431"
+  },
+  "word/das Lebensmittelgesetz/exampleTranslation": {
+    "text": "The food law protects consumers.",
+    "source": "b312bee0"
+  },
+  "word/das Lebensmittelgesetz/meaning": {
+    "text": "the food law",
+    "source": "98f44135"
+  },
+  "word/der Farbstoff/exampleTranslation": {
+    "text": "The colouring makes the ice cream red.",
+    "source": "6eceb237"
+  },
+  "word/der Farbstoff/meaning": {
+    "text": "the colouring",
+    "source": "562d65da"
+  },
+  "word/der Geschmacksverstärker/exampleTranslation": {
+    "text": "This soup contains no flavour enhancers.",
+    "source": "30d73af3"
+  },
+  "word/der Geschmacksverstärker/meaning": {
+    "text": "the flavour enhancer",
+    "source": "56e2a9be"
+  },
+  "word/der Schlachthof/exampleTranslation": {
+    "text": "The slaughterhouse is outside the town.",
+    "source": "adefb5a4"
+  },
+  "word/der Schlachthof/meaning": {
+    "text": "the slaughterhouse",
+    "source": "12d79fd5"
+  },
+  "word/der Zusatzstoff/exampleTranslation": {
+    "text": "There are a lot of additives in this sausage.",
+    "source": "c7c71eb2"
+  },
+  "word/der Zusatzstoff/meaning": {
+    "text": "the additive",
+    "source": "da3048c6"
+  },
+  "word/derart/exampleTranslation": {
+    "text": "The cheese smelled so strong that everyone left.",
+    "source": "6250d283"
+  },
+  "word/derart/meaning": {
+    "text": "so, to such an extent",
+    "source": "20d01f84"
+  },
+  "word/die Haltbarkeit/exampleTranslation": {
+    "text": "The shelf life is on the packaging.",
+    "source": "81fd82ba"
+  },
+  "word/die Haltbarkeit/meaning": {
+    "text": "the shelf life",
+    "source": "6f42be6d"
+  },
+  "word/die Mangelernährung/exampleTranslation": {
+    "text": "Malnutrition makes children ill.",
+    "source": "12d36653"
+  },
+  "word/die Mangelernährung/meaning": {
+    "text": "the malnutrition",
+    "source": "1fbdf2f6"
+  },
+  "word/die Massentierhaltung/exampleTranslation": {
+    "text": "Many people criticise factory farming.",
+    "source": "bfa6075d"
+  },
+  "word/die Massentierhaltung/meaning": {
+    "text": "the factory farming",
+    "source": "7aa54cf4"
+  },
+  "word/die Zutatenliste/exampleTranslation": {
+    "text": "Read the list of ingredients before you buy!",
+    "source": "48283ff8"
+  },
+  "word/die Zutatenliste/meaning": {
+    "text": "the list of ingredients",
+    "source": "d34fe7e9"
+  },
+  "word/haltbar/exampleTranslation": {
+    "text": "Dried pasta keeps for a long time.",
+    "source": "91b4840e"
+  },
+  "word/haltbar/meaning": {
+    "text": "long-life, non-perishable",
+    "source": "3c5d52d8"
+  },
+  "word/ohne dass/exampleTranslation": {
+    "text": "He paid without my knowing.",
+    "source": "cbc5552c"
+  },
+  "word/ohne dass/meaning": {
+    "text": "without (with a different subject)",
+    "source": "d49e7b88"
+  }
+}

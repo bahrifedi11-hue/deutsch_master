@@ -1,0 +1,410 @@
+{
+  "b2-49-shortening-compounds/examples/0/translation": {
+    "text": "Have you got your health insurance card with you?",
+    "source": "5fac569c"
+  },
+  "b2-49-shortening-compounds/examples/1/translation": {
+    "text": "The car was parked outside the uni.",
+    "source": "27d878b1"
+  },
+  "b2-49-shortening-compounds/examples/2/translation": {
+    "text": "Our apprentice learns very quickly.",
+    "source": "a54d4081"
+  },
+  "b2-49-shortening-compounds/examples/3/translation": {
+    "text": "The EU has 27 member states.",
+    "source": "9c8316a5"
+  },
+  "b2-49-shortening-compounds/examples/4/translation": {
+    "text": "The residence permit is valid for two years.",
+    "source": "67353f09"
+  },
+  "b2-49-shortening-compounds/exercises/0/explanation": {
+    "text": "We read from the end: [[Kopie]] is the base.",
+    "source": "1d09bd54"
+  },
+  "b2-49-shortening-compounds/exercises/0/prompt": {
+    "text": "What is [[die Haustürschlüsselkopie]]?",
+    "source": "097ade30"
+  },
+  "b2-49-shortening-compounds/exercises/1/explanation": {
+    "text": "The last word, [[die Haltestelle]], decides the article.",
+    "source": "a272d319"
+  },
+  "b2-49-shortening-compounds/exercises/1/translation": {
+    "text": "The tram stop is just around the corner.",
+    "source": "e1a82fe0"
+  },
+  "b2-49-shortening-compounds/exercises/2/explanation": {
+    "text": "From [[der Lastkraftwagen]]: [[der Lkw]].",
+    "source": "91f0d78a"
+  },
+  "b2-49-shortening-compounds/exercises/2/translation": {
+    "text": "The lorry is on the bridge.",
+    "source": "3c5631d9"
+  },
+  "b2-49-shortening-compounds/exercises/3/explanation": {
+    "text": "The verb [[läuft]] second, with [[aus]] at the end.",
+    "source": "e0df23d6"
+  },
+  "b2-49-shortening-compounds/exercises/3/translation": {
+    "text": "My subscription runs out at the end of the year.",
+    "source": "04956c07"
+  },
+  "b2-49-shortening-compounds/exercises/4/explanation": {
+    "text": "A shortened word from [[die Universität]].",
+    "source": "2de2f15f"
+  },
+  "b2-49-shortening-compounds/exercises/4/prompt": {
+    "text": "Write the full word without the article: [[die Uni = die ___]]",
+    "source": "a8b005d3"
+  },
+  "b2-49-shortening-compounds/quiz/0/translation": {
+    "text": "Everyone likes this working-time model. (das Modell)",
+    "source": "e5cc4768"
+  },
+  "b2-49-shortening-compounds/quiz/1/prompt": {
+    "text": "What is [[der Geburtstagskuchenteller]]?",
+    "source": "bb584930"
+  },
+  "b2-49-shortening-compounds/quiz/2/translation": {
+    "text": "We’re going by car. (der Wagen)",
+    "source": "fa72dfc4"
+  },
+  "b2-49-shortening-compounds/quiz/3/translation": {
+    "text": "safety + the rule → the safety rule",
+    "source": "ac642e76"
+  },
+  "b2-49-shortening-compounds/quiz/4/prompt": {
+    "text": "What is the full word for [[der Azubi]]?",
+    "source": "1c13cf69"
+  },
+  "b2-49-shortening-compounds/sections/0/body": {
+    "text": "The last word is the base, and it decides the article and plural. The words before it explain it:",
+    "source": "92e10408"
+  },
+  "b2-49-shortening-compounds/sections/0/phrases/0/translation": {
+    "text": "the health insurance card",
+    "source": "013c225b"
+  },
+  "b2-49-shortening-compounds/sections/0/phrases/1/translation": {
+    "text": "the front door lock",
+    "source": "934f5f47"
+  },
+  "b2-49-shortening-compounds/sections/0/title": {
+    "text": "Reading from the end",
+    "source": "14fe8607"
+  },
+  "b2-49-shortening-compounds/sections/1/body": {
+    "text": "We often find [[-s-]], [[-n-]] or [[-en-]] between the parts. After [[-ung, -heit, -keit, -ion, -tät, -schaft]] there is nearly always [[-s-]]:",
+    "source": "0fa08b9c"
+  },
+  "b2-49-shortening-compounds/sections/1/phrases/0/translation": {
+    "text": "the search for a flat, the security check",
+    "source": "2b7deec9"
+  },
+  "b2-49-shortening-compounds/sections/1/title": {
+    "text": "The letters between the parts",
+    "source": "9724700f"
+  },
+  "b2-49-shortening-compounds/sections/2/body": {
+    "text": "The article comes from the last word, the plural is usually [[-s]], and the stress is on the last letter:",
+    "source": "946ac685"
+  },
+  "b2-49-shortening-compounds/sections/2/phrases/0/translation": {
+    "text": "the EU = the European Union",
+    "source": "b8454038"
+  },
+  "b2-49-shortening-compounds/sections/2/phrases/1/translation": {
+    "text": "the lorry / the lorries",
+    "source": "600dff18"
+  },
+  "b2-49-shortening-compounds/sections/2/phrases/2/translation": {
+    "text": "the private limited company (Ltd)",
+    "source": "977cc77e"
+  },
+  "b2-49-shortening-compounds/sections/2/title": {
+    "text": "Abbreviations",
+    "source": "55ec86ee"
+  },
+  "b2-49-shortening-compounds/sections/3/body": {
+    "text": "In everyday speech we take part of a word, and the article is that of the full word:",
+    "source": "08239d8b"
+  },
+  "b2-49-shortening-compounds/sections/3/phrases/0/translation": {
+    "text": "the uni, the apprentice, the subscription, the info",
+    "source": "317a5723"
+  },
+  "b2-49-shortening-compounds/sections/3/title": {
+    "text": "Shortened words",
+    "source": "76e10958"
+  },
+  "b2-49-shortening-compounds/support/0/explanation": {
+    "text": "The article comes from the last word: [[das Fenster]].",
+    "source": "4d372783"
+  },
+  "b2-49-shortening-compounds/support/0/translation": {
+    "text": "The window in the children’s room is open.",
+    "source": "478f6927"
+  },
+  "b2-49-shortening-compounds/support/1/explanation": {
+    "text": "The last word decides the article: [[der Ausflug]].",
+    "source": "4f87b21a"
+  },
+  "b2-49-shortening-compounds/support/1/prompt": {
+    "text": "Complete with the article: [[___ Wochenendausflug war schön.]] (der Ausflug)",
+    "source": "12ab8b08"
+  },
+  "b2-49-shortening-compounds/support/10/explanation": {
+    "text": "After [[-schaft]] comes [[-s-]].",
+    "source": "a09293c2"
+  },
+  "b2-49-shortening-compounds/support/10/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "b2-49-shortening-compounds/support/11/explanation": {
+    "text": "A shortened word from [[das Abonnement]] = the subscription.",
+    "source": "5918d50a"
+  },
+  "b2-49-shortening-compounds/support/11/prompt": {
+    "text": "What is the full word for [[das Abo]]?",
+    "source": "44a37729"
+  },
+  "b2-49-shortening-compounds/support/12/explanation": {
+    "text": "From [[die Information]].",
+    "source": "9d9624be"
+  },
+  "b2-49-shortening-compounds/support/12/translation": {
+    "text": "I have some important info for you.",
+    "source": "33f7ad2f"
+  },
+  "b2-49-shortening-compounds/support/13/explanation": {
+    "text": "[[die Uni]], then the verb, then the time.",
+    "source": "0a2a8392"
+  },
+  "b2-49-shortening-compounds/support/13/translation": {
+    "text": "Uni doesn’t start until October.",
+    "source": "caca2f9c"
+  },
+  "b2-49-shortening-compounds/support/14/answer": {
+    "text": "in everyday speech",
+    "source": "0a33e039"
+  },
+  "b2-49-shortening-compounds/support/14/distractors/0": {
+    "text": "in legal texts",
+    "source": "ab7947ae"
+  },
+  "b2-49-shortening-compounds/support/14/distractors/1": {
+    "text": "only in old literature",
+    "source": "ae665639"
+  },
+  "b2-49-shortening-compounds/support/14/explanation": {
+    "text": "Shortened words belong to everyday speech.",
+    "source": "f9c8e516"
+  },
+  "b2-49-shortening-compounds/support/14/prompt": {
+    "text": "Where do we mostly use words like [[Uni]] and [[Azubi]]?",
+    "source": "75d49fd8"
+  },
+  "b2-49-shortening-compounds/support/2/explanation": {
+    "text": "We read from the end: [[das Personal]] means the people who work there.",
+    "source": "d279c18a"
+  },
+  "b2-49-shortening-compounds/support/2/prompt": {
+    "text": "What is [[das Autobahnraststättenpersonal]]?",
+    "source": "f592e3a5"
+  },
+  "b2-49-shortening-compounds/support/3/explanation": {
+    "text": "The last word is the base: [[die Tasche]].",
+    "source": "577f3536"
+  },
+  "b2-49-shortening-compounds/support/3/prompt": {
+    "text": "Which word is a kind of bag?",
+    "source": "6b0e7144"
+  },
+  "b2-49-shortening-compounds/support/4/explanation": {
+    "text": "From [[die Europäische Union]].",
+    "source": "ae76e327"
+  },
+  "b2-49-shortening-compounds/support/4/translation": {
+    "text": "The EU has many members. (die Union)",
+    "source": "68fa10e5"
+  },
+  "b2-49-shortening-compounds/support/5/explanation": {
+    "text": "The plural of abbreviations is usually [[-s]].",
+    "source": "79b31687"
+  },
+  "b2-49-shortening-compounds/support/5/translation": {
+    "text": "There are a lot of lorries on the motorway today.",
+    "source": "4084bb17"
+  },
+  "b2-49-shortening-compounds/support/6/explanation": {
+    "text": "The article comes from [[die Gesellschaft]].",
+    "source": "34f177ed"
+  },
+  "b2-49-shortening-compounds/support/6/prompt": {
+    "text": "Complete with the article: [[___ GmbH gehört zwei Schwestern.]] (die Gesellschaft)",
+    "source": "f2e43890"
+  },
+  "b2-49-shortening-compounds/support/7/answer": {
+    "text": "on the last letter",
+    "source": "84f39be4"
+  },
+  "b2-49-shortening-compounds/support/7/distractors/0": {
+    "text": "on the first letter",
+    "source": "5b70291a"
+  },
+  "b2-49-shortening-compounds/support/7/distractors/1": {
+    "text": "there is no stress",
+    "source": "2bbd84ac"
+  },
+  "b2-49-shortening-compounds/support/7/explanation": {
+    "text": "In abbreviations read letter by letter, the stress is on the last letter.",
+    "source": "344820a4"
+  },
+  "b2-49-shortening-compounds/support/7/prompt": {
+    "text": "Where is the stress in [[EU]] and [[Pkw]]?",
+    "source": "924e686d"
+  },
+  "b2-49-shortening-compounds/support/8/explanation": {
+    "text": "After [[-ung]] comes [[-s-]].",
+    "source": "f53b4c9d"
+  },
+  "b2-49-shortening-compounds/support/8/translation": {
+    "text": "the flat + the search → the search for a flat",
+    "source": "e0942d6d"
+  },
+  "b2-49-shortening-compounds/support/9/explanation": {
+    "text": "After [[-ung]] comes [[-s-]]: [[Prüfungstermin]].",
+    "source": "4624517e"
+  },
+  "b2-49-shortening-compounds/support/9/prompt": {
+    "text": "Write the word without the article: [[die Prüfung + der Termin → der ___]]",
+    "source": "d3930dc0"
+  },
+  "b2-49-shortening-compounds/title": {
+    "text": "Long words and abbreviations",
+    "source": "c0f88c4c"
+  },
+  "word/beitreten/exampleTranslation": {
+    "text": "The country would like to join the Union.",
+    "source": "7fef788a"
+  },
+  "word/beitreten/meaning": {
+    "text": "to join",
+    "source": "5e3c1101"
+  },
+  "word/das Abkommen/exampleTranslation": {
+    "text": "The countries signed a new agreement.",
+    "source": "d7b6b51d"
+  },
+  "word/das Abkommen/meaning": {
+    "text": "the agreement (international)",
+    "source": "180ef18c"
+  },
+  "word/das Bündnis/exampleTranslation": {
+    "text": "Three parties formed an alliance.",
+    "source": "a0d16a54"
+  },
+  "word/das Bündnis/meaning": {
+    "text": "the alliance",
+    "source": "60ec12c6"
+  },
+  "word/der Binnenmarkt/exampleTranslation": {
+    "text": "There are no customs duties in the single market.",
+    "source": "7654b304"
+  },
+  "word/der Binnenmarkt/meaning": {
+    "text": "the single market, the internal market",
+    "source": "e792e2a9"
+  },
+  "word/der Botschafter/exampleTranslation": {
+    "text": "The ambassador left yesterday.",
+    "source": "941b0bcb"
+  },
+  "word/der Botschafter/meaning": {
+    "text": "the ambassador (male)",
+    "source": "2fcce9b6"
+  },
+  "word/der Grenzübergang/exampleTranslation": {
+    "text": "The border crossing is closed at night.",
+    "source": "3da74036"
+  },
+  "word/der Grenzübergang/meaning": {
+    "text": "the border crossing",
+    "source": "87f2b124"
+  },
+  "word/der Mitgliedsstaat/exampleTranslation": {
+    "text": "Every member state has one vote.",
+    "source": "73d40df1"
+  },
+  "word/der Mitgliedsstaat/meaning": {
+    "text": "the member state",
+    "source": "0afc5ad9"
+  },
+  "word/die Außenpolitik/exampleTranslation": {
+    "text": "The country’s foreign policy has changed.",
+    "source": "4c88ae84"
+  },
+  "word/die Außenpolitik/meaning": {
+    "text": "the foreign policy",
+    "source": "7427a1ec"
+  },
+  "word/die Botschafterin/exampleTranslation": {
+    "text": "The ambassador spoke to the press.",
+    "source": "002e05c6"
+  },
+  "word/die Botschafterin/meaning": {
+    "text": "the ambassador (female)",
+    "source": "c226b639"
+  },
+  "word/die Europäische Union/exampleTranslation": {
+    "text": "The European Union has its own parliament.",
+    "source": "1995f9d2"
+  },
+  "word/die Europäische Union/meaning": {
+    "text": "the European Union",
+    "source": "b8454038"
+  },
+  "word/die Freizügigkeit/exampleTranslation": {
+    "text": "Thanks to freedom of movement she can work in Spain.",
+    "source": "1c1d6ae0"
+  },
+  "word/die Freizügigkeit/meaning": {
+    "text": "the freedom of movement",
+    "source": "7ab05655"
+  },
+  "word/die Grenzkontrolle/exampleTranslation": {
+    "text": "Many cars were waiting at the border control.",
+    "source": "c486cfe7"
+  },
+  "word/die Grenzkontrolle/meaning": {
+    "text": "the border control",
+    "source": "dc18b02a"
+  },
+  "word/die Vereinigung/exampleTranslation": {
+    "text": "The two towns were united in 1920.",
+    "source": "9dbae96f"
+  },
+  "word/die Vereinigung/meaning": {
+    "text": "the unification, the association",
+    "source": "aba92e46"
+  },
+  "word/die Verfassung/exampleTranslation": {
+    "text": "The constitution protects the rights of all citizens.",
+    "source": "cfe7753d"
+  },
+  "word/die Verfassung/meaning": {
+    "text": "the constitution",
+    "source": "10642f55"
+  },
+  "word/die Währung/exampleTranslation": {
+    "text": "The euro is the currency of many countries.",
+    "source": "54cf7b22"
+  },
+  "word/die Währung/meaning": {
+    "text": "the currency",
+    "source": "383d6e01"
+  }
+}
