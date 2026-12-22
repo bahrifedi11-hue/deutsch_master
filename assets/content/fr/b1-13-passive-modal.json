@@ -1,6 +1,410 @@
 {
+  "b1-13-passive-modal/examples/0/translation": {
+    "text": "Il faut enlever ses chaussures devant la porte.",
+    "source": "1ddc3059"
+  },
+  "b1-13-passive-modal/examples/1/translation": {
+    "text": "Il est interdit de téléphoner dans la bibliothèque.",
+    "source": "d8135d45"
+  },
+  "b1-13-passive-modal/examples/2/translation": {
+    "text": "Les billets peuvent aussi être achetés au distributeur.",
+    "source": "c7018f66"
+  },
+  "b1-13-passive-modal/examples/3/translation": {
+    "text": "L’examen a dû être repassé.",
+    "source": "00ceb9c3"
+  },
+  "b1-13-passive-modal/examples/4/translation": {
+    "text": "Il dit que le loyer doit être payé avant le trois du mois.",
+    "source": "f798cda6"
+  },
+  "b1-13-passive-modal/exercises/0/explanation": {
+    "text": "Après le verbe de modalité, l’infinitif [[werden]] est à la fin de la phrase.",
+    "source": "f3a461a8"
+  },
+  "b1-13-passive-modal/exercises/0/translation": {
+    "text": "Le formulaire doit être rendu aujourd’hui.",
+    "source": "a61ceab8"
+  },
+  "b1-13-passive-modal/exercises/1/explanation": {
+    "text": "À la fin : le Partizip II, puis [[werden]].",
+    "source": "c71c24fc"
+  },
+  "b1-13-passive-modal/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-13-passive-modal/exercises/2/explanation": {
+    "text": "[[die Hunde]] est un pluriel : [[müssen]].",
+    "source": "6395817d"
+  },
+  "b1-13-passive-modal/exercises/2/translation": {
+    "text": "Les chiens doivent être tenus en laisse.",
+    "source": "6a25b482"
+  },
+  "b1-13-passive-modal/exercises/3/explanation": {
+    "text": "[[muss]] en deuxième position, et à la fin [[unterschrieben werden]].",
+    "source": "0eb87577"
+  },
+  "b1-13-passive-modal/exercises/3/translation": {
+    "text": "La demande doit être signée par les deux parents. (Passiv)",
+    "source": "4f961e6d"
+  },
+  "b1-13-passive-modal/exercises/4/explanation": {
+    "text": "Au passé, on ne change que le verbe de modalité : [[muss → musste]].",
+    "source": "c3d2b800"
+  },
+  "b1-13-passive-modal/exercises/4/prompt": {
+    "text": "Mets au passé : [[Der Termin muss verschoben werden. → Der Termin ___ verschoben werden.]]",
+    "source": "12e35707"
+  },
+  "b1-13-passive-modal/quiz/0/translation": {
+    "text": "Il ne faut pas jeter les piles usagées à la poubelle.",
+    "source": "7829433d"
+  },
+  "b1-13-passive-modal/quiz/1/translation": {
+    "text": "Hier, le toit n’a pas pu être réparé parce qu’il pleuvait.",
+    "source": "04d51d12"
+  },
+  "b1-13-passive-modal/quiz/2/prompt": {
+    "text": "Complète : [[Ich glaube, dass das Fenster ___.]]",
+    "source": "350d8a20"
+  },
+  "b1-13-passive-modal/quiz/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-13-passive-modal/quiz/4/translation": {
+    "text": "La facture doit être payée immédiatement.",
+    "source": "b4af4fff"
+  },
+  "b1-13-passive-modal/sections/0/body": {
+    "text": "Le verbe de modalité est en deuxième position, et à la fin on met Partizip II + [[werden]].\n[[werden]] est ici un infinitif, il ne change pas. Seul le verbe de modalité se conjugue.",
+    "source": "a70473d3"
+  },
+  "b1-13-passive-modal/sections/0/phrases/0/translation": {
+    "text": "Les déchets doivent être triés.",
+    "source": "1eb9e470"
+  },
+  "b1-13-passive-modal/sections/0/phrases/1/translation": {
+    "text": "Il est interdit de fumer ici.",
+    "source": "f8964c6d"
+  },
+  "b1-13-passive-modal/sections/0/phrases/2/translation": {
+    "text": "Le formulaire peut être rempli en ligne.",
+    "source": "fb544d30"
+  },
+  "b1-13-passive-modal/sections/0/title": {
+    "text": "La forme",
+    "source": "8f398974"
+  },
+  "b1-13-passive-modal/sections/1/body": {
+    "text": "Le verbe de modalité est au Präteritum, le reste ne change pas :",
+    "source": "130356f2"
+  },
+  "b1-13-passive-modal/sections/1/phrases/0/translation": {
+    "text": "Le formulaire devait être rendu avant lundi.",
+    "source": "4c2c2eb6"
+  },
+  "b1-13-passive-modal/sections/1/phrases/1/translation": {
+    "text": "La voiture n’a pas pu être réparée.",
+    "source": "1e7c7132"
+  },
+  "b1-13-passive-modal/sections/1/title": {
+    "text": "au passé",
+    "source": "437165ba"
+  },
+  "b1-13-passive-modal/sections/2/body": {
+    "text": "Le verbe de modalité est à la fin, après [[werden]] :",
+    "source": "b8faf4b6"
+  },
+  "b1-13-passive-modal/sections/2/phrases/0/translation": {
+    "text": "Je sais que la demande doit être signée.",
+    "source": "6a10a59c"
+  },
+  "b1-13-passive-modal/sections/2/title": {
+    "text": "Dans la subordonnée",
+    "source": "b7cf6e22"
+  },
+  "b1-13-passive-modal/support/0/explanation": {
+    "text": "Après [[darf]] vient l’infinitif [[werden]].",
+    "source": "919116bd"
+  },
+  "b1-13-passive-modal/support/0/translation": {
+    "text": "La porte ne doit pas être ouverte.",
+    "source": "5a39b9db"
+  },
+  "b1-13-passive-modal/support/1/explanation": {
+    "text": "Avant [[werden]] vient le Partizip II : [[gelagert]].",
+    "source": "db3027f3"
+  },
+  "b1-13-passive-modal/support/1/translation": {
+    "text": "Les médicaments doivent être conservés au frais.",
+    "source": "3cc3e398"
+  },
+  "b1-13-passive-modal/support/10/explanation": {
+    "text": "Le verbe conjugué est le dernier mot, et [[die Blumen]] est au pluriel : [[müssen]].",
+    "source": "ecd5895d"
+  },
+  "b1-13-passive-modal/support/10/translation": {
+    "text": "Elle dit que les fleurs doivent être arrosées tous les jours.",
+    "source": "3b89cbba"
+  },
+  "b1-13-passive-modal/support/11/explanation": {
+    "text": "Dans la subordonnée : Partizip II + [[werden]] + verbe de modalité.",
+    "source": "80a6a588"
+  },
+  "b1-13-passive-modal/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-13-passive-modal/support/12/explanation": {
+    "text": "L’ordre est : [[getrennt werden muss]].",
+    "source": "71050e37"
+  },
+  "b1-13-passive-modal/support/12/prompt": {
+    "text": "Complète : [[Ich weiß, dass der Müll getrennt ___ muss.]]",
+    "source": "3e3787c2"
+  },
+  "b1-13-passive-modal/support/13/explanation": {
+    "text": "Après [[dass]], les trois verbes sont à la fin, et [[muss]] est le dernier.",
+    "source": "e66ab55e"
+  },
+  "b1-13-passive-modal/support/13/translation": {
+    "text": "Il est clair que l’erreur doit être corrigée.",
+    "source": "24665a85"
+  },
+  "b1-13-passive-modal/support/14/explanation": {
+    "text": "[[besichtigt werden kann]] : l’infinitif [[werden]] est avant le verbe de modalité.",
+    "source": "e82281a2"
+  },
+  "b1-13-passive-modal/support/14/translation": {
+    "text": "Il demande quand on peut visiter l’appartement.",
+    "source": "6c677ee3"
+  },
+  "b1-13-passive-modal/support/2/explanation": {
+    "text": "Le Partizip II de [[waschen]] est [[gewaschen]].",
+    "source": "cedd0bfe"
+  },
+  "b1-13-passive-modal/support/2/prompt": {
+    "text": "Mets au Passiv : [[Man muss das Auto waschen. → Das Auto muss ___ werden.]]",
+    "source": "fd43c525"
+  },
+  "b1-13-passive-modal/support/3/explanation": {
+    "text": "[[darf nicht]] veut dire : c’est interdit.",
+    "source": "53268940"
+  },
+  "b1-13-passive-modal/support/3/prompt": {
+    "text": "Quelle phrase interdit quelque chose ?",
+    "source": "aa645532"
+  },
+  "b1-13-passive-modal/support/4/answer": {
+    "text": "à la fin de la phrase",
+    "source": "e6672595"
+  },
+  "b1-13-passive-modal/support/4/distractors/0": {
+    "text": "en deuxième position",
+    "source": "71c06ee0"
+  },
+  "b1-13-passive-modal/support/4/distractors/1": {
+    "text": "au début de la phrase",
+    "source": "249751d9"
+  },
+  "b1-13-passive-modal/support/4/explanation": {
+    "text": "[[Der Müll muss getrennt werden.]] : le verbe de modalité en deuxième position, et [[werden]] à la fin.",
+    "source": "50b6e26b"
+  },
+  "b1-13-passive-modal/support/4/prompt": {
+    "text": "Où se place [[werden]] dans une phrase principale avec un verbe de modalité ?",
+    "source": "243614ea"
+  },
+  "b1-13-passive-modal/support/5/explanation": {
+    "text": "[[soll]] en deuxième position, et à la fin [[übersetzt werden]].",
+    "source": "9a70ba16"
+  },
+  "b1-13-passive-modal/support/5/translation": {
+    "text": "Le texte doit être traduit d’ici demain.",
+    "source": "cf8cd81b"
+  },
+  "b1-13-passive-modal/support/6/explanation": {
+    "text": "Pluriel au passé : [[mussten]].",
+    "source": "ba9e40f8"
+  },
+  "b1-13-passive-modal/support/6/translation": {
+    "text": "Il a fallu aller chercher les enfants plus tôt.",
+    "source": "dcf6faba"
+  },
+  "b1-13-passive-modal/support/7/explanation": {
+    "text": "[[das Spiel]] est au singulier ; au passé : [[konnte]].",
+    "source": "2db8daac"
+  },
+  "b1-13-passive-modal/support/7/translation": {
+    "text": "Le match n’a pas pu être terminé.",
+    "source": "154bdb6e"
+  },
+  "b1-13-passive-modal/support/8/explanation": {
+    "text": "[[dürfen]] au Präteritum : [[durfte]].",
+    "source": "b698ce89"
+  },
+  "b1-13-passive-modal/support/8/prompt": {
+    "text": "Complète au passé : [[Früher ___ im Zug geraucht werden.]] (dürfen)",
+    "source": "5ebb6aba"
+  },
+  "b1-13-passive-modal/support/9/explanation": {
+    "text": "[[musste]] est au passé, le reste ne change pas.",
+    "source": "d86af472"
+  },
+  "b1-13-passive-modal/support/9/prompt": {
+    "text": "Quelle phrase est au passé ?",
+    "source": "aeb3f2f7"
+  },
   "b1-13-passive-modal/title": {
     "text": "Lois et règlements : le passif avec les verbes de modalité",
     "source": "cd165b94"
+  },
+  "word/beachten/exampleTranslation": {
+    "text": "Veuillez respecter les panneaux !",
+    "source": "e4e3236b"
+  },
+  "word/beachten/meaning": {
+    "text": "respecter, tenir compte de",
+    "source": "59f5a3dc"
+  },
+  "word/befolgen/exampleTranslation": {
+    "text": "Les consignes doivent être suivies à la lettre.",
+    "source": "5605f20e"
+  },
+  "word/befolgen/meaning": {
+    "text": "suivre (des consignes)",
+    "source": "9c044c98"
+  },
+  "word/das Bußgeld/exampleTranslation": {
+    "text": "Celui qui roule trop vite reçoit une amende.",
+    "source": "7cf3de39"
+  },
+  "word/das Bußgeld/meaning": {
+    "text": "l’amende",
+    "source": "badf0424"
+  },
+  "word/das Gesetz/exampleTranslation": {
+    "text": "La nouvelle loi s’applique à partir de janvier.",
+    "source": "ab87e0e9"
+  },
+  "word/das Gesetz/meaning": {
+    "text": "la loi",
+    "source": "e4750612"
+  },
+  "word/das Rauchverbot/exampleTranslation": {
+    "text": "Il est interdit de fumer dans tout l’immeuble.",
+    "source": "be5ec4fa"
+  },
+  "word/das Rauchverbot/meaning": {
+    "text": "l’interdiction de fumer",
+    "source": "47cd5e08"
+  },
+  "word/das Recht/exampleTranslation": {
+    "text": "Chaque enfant a droit à l’éducation.",
+    "source": "e9b68a45"
+  },
+  "word/das Recht/meaning": {
+    "text": "le droit",
+    "source": "9df1497f"
+  },
+  "word/der Verstoß/exampleTranslation": {
+    "text": "En cas d’infraction au règlement, il faut payer.",
+    "source": "3e374756"
+  },
+  "word/der Verstoß/meaning": {
+    "text": "l’infraction",
+    "source": "a19425d4"
+  },
+  "word/die Erlaubnis/exampleTranslation": {
+    "text": "Il est interdit de construire ici sans permission.",
+    "source": "e8a58cd4"
+  },
+  "word/die Erlaubnis/meaning": {
+    "text": "la permission",
+    "source": "100ef1d7"
+  },
+  "word/die Genehmigung/exampleTranslation": {
+    "text": "Il nous faut une autorisation pour la fête de rue.",
+    "source": "13edd97f"
+  },
+  "word/die Genehmigung/meaning": {
+    "text": "l’autorisation (officielle)",
+    "source": "e873acad"
+  },
+  "word/die Kontrolle/exampleTranslation": {
+    "text": "Il y a un contrôle dans le train aujourd’hui.",
+    "source": "99019dbe"
+  },
+  "word/die Kontrolle/meaning": {
+    "text": "le contrôle",
+    "source": "43f22a2f"
+  },
+  "word/die Verpflichtung/exampleTranslation": {
+    "text": "Avec le contrat, les deux parties ont des obligations.",
+    "source": "890a80a5"
+  },
+  "word/die Verpflichtung/meaning": {
+    "text": "l’engagement, l’obligation",
+    "source": "de7c632a"
+  },
+  "word/die Vorschrift/exampleTranslation": {
+    "text": "En cuisine, il y a des règles strictes.",
+    "source": "7a3a1ca9"
+  },
+  "word/die Vorschrift/meaning": {
+    "text": "le règlement, la prescription",
+    "source": "1ae079e4"
+  },
+  "word/einhalten/exampleTranslation": {
+    "text": "Les règles doivent être respectées.",
+    "source": "c2ba1308"
+  },
+  "word/einhalten/meaning": {
+    "text": "respecter, s’en tenir à",
+    "source": "2549327e"
+  },
+  "word/gesetzlich/exampleTranslation": {
+    "text": "Le 3 octobre est un jour férié légal.",
+    "source": "a31e3683"
+  },
+  "word/gesetzlich/meaning": {
+    "text": "légal (fixé par la loi)",
+    "source": "197145ee"
+  },
+  "word/kontrollieren/exampleTranslation": {
+    "text": "Les billets sont souvent contrôlés.",
+    "source": "91e4697a"
+  },
+  "word/kontrollieren/meaning": {
+    "text": "contrôler",
+    "source": "a10c034c"
+  },
+  "word/unzulässig/exampleTranslation": {
+    "text": "L’affichage publicitaire est interdit sur ce mur.",
+    "source": "d7a2ab0b"
+  },
+  "word/unzulässig/meaning": {
+    "text": "interdit, non autorisé (officiel)",
+    "source": "57c4e45c"
+  },
+  "word/vorgeschrieben/exampleTranslation": {
+    "text": "Le casque est obligatoire sur le chantier.",
+    "source": "607e9291"
+  },
+  "word/vorgeschrieben/meaning": {
+    "text": "obligatoire (selon le règlement)",
+    "source": "6f28c28a"
+  },
+  "word/zulässig/exampleTranslation": {
+    "text": "Le stationnement est autorisé ici pendant une heure.",
+    "source": "2b99957a"
+  },
+  "word/zulässig/meaning": {
+    "text": "autorisé (officiel)",
+    "source": "1fa457e8"
   }
 }

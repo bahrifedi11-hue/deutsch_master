@@ -1,6 +1,398 @@
 {
+  "b1-19-consequence/examples/0/translation": {
+    "text": "Il y a eu une panne de courant, si bien qu’il nous a fallu des bougies.",
+    "source": "29dd563f"
+  },
+  "b1-19-consequence/examples/1/translation": {
+    "text": "La facture était si élevée que nous avons eu un choc.",
+    "source": "f47bea24"
+  },
+  "b1-19-consequence/examples/2/translation": {
+    "text": "Nous économisons l’eau en prenant des douches courtes.",
+    "source": "dbdf8494"
+  },
+  "b1-19-consequence/examples/3/translation": {
+    "text": "La maison garde si bien la chaleur qu’on n’a pas besoin de chauffage.",
+    "source": "d4e85040"
+  },
+  "b1-19-consequence/examples/4/translation": {
+    "text": "On protège l’environnement en prenant moins la voiture.",
+    "source": "39b6d3d7"
+  },
+  "b1-19-consequence/exercises/0/explanation": {
+    "text": "Aller à pied est la conséquence de l’absence du bus : [[sodass]].",
+    "source": "98afe53c"
+  },
+  "b1-19-consequence/exercises/0/translation": {
+    "text": "Le bus n’est pas venu, si bien que j’ai dû aller à pied.",
+    "source": "f38fe33b"
+  },
+  "b1-19-consequence/exercises/1/explanation": {
+    "text": "Cuisiner à la maison, c’est la manière : [[indem]].",
+    "source": "cf709647"
+  },
+  "b1-19-consequence/exercises/1/translation": {
+    "text": "On économise de l’argent en cuisinant à la maison.",
+    "source": "a4bbeaf1"
+  },
+  "b1-19-consequence/exercises/2/explanation": {
+    "text": "[[so]] devant l’adjectif, et le verbe à la fin de la phrase avec [[dass]].",
+    "source": "7051c8ad"
+  },
+  "b1-19-consequence/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-19-consequence/exercises/3/explanation": {
+    "text": "[[indem]] après la virgule, et le verbe [[abholt]] à la fin, en un seul mot.",
+    "source": "28a060aa"
+  },
+  "b1-19-consequence/exercises/3/translation": {
+    "text": "Il nous aide en allant chercher les enfants.",
+    "source": "0498f1e3"
+  },
+  "b1-19-consequence/exercises/4/explanation": {
+    "text": "[[so]] + adjectif, puis [[dass]].",
+    "source": "f4f6dbc0"
+  },
+  "b1-19-consequence/exercises/4/prompt": {
+    "text": "Complète : [[Der Film war ___ langweilig, dass ich einschlief.]]",
+    "source": "2924fc11"
+  },
+  "b1-19-consequence/quiz/0/translation": {
+    "text": "La fenêtre était ouverte, si bien qu’il s’est mis à faire froid dans la pièce.",
+    "source": "960a536a"
+  },
+  "b1-19-consequence/quiz/1/translation": {
+    "text": "Tu peux économiser de l’électricité en éteignant les appareils.",
+    "source": "a9e4ce5f"
+  },
+  "b1-19-consequence/quiz/2/prompt": {
+    "text": "Complète : [[Die Tasche war ___, dass ich sie nicht tragen konnte.]]",
+    "source": "1ca545c8"
+  },
+  "b1-19-consequence/quiz/3/prompt": {
+    "text": "Quelle est la manière ?",
+    "source": "bc6559b6"
+  },
+  "b1-19-consequence/quiz/4/translation": {
+    "text": "Il parlait si bas que personne ne l’a compris.",
+    "source": "09a25ce6"
+  },
+  "b1-19-consequence/sections/0/body": {
+    "text": "[[sodass]] (si bien que) introduit une subordonnée qui donne la conséquence de ce qui précède. Elle vient toujours après la principale :",
+    "source": "d5d23c36"
+  },
+  "b1-19-consequence/sections/0/phrases/0/translation": {
+    "text": "Il faisait très froid, si bien que nous avons allumé le chauffage.",
+    "source": "d43a571d"
+  },
+  "b1-19-consequence/sections/0/title": {
+    "text": "sodass : la conséquence",
+    "source": "4b9e5db5"
+  },
+  "b1-19-consequence/sections/1/body": {
+    "text": "Pour insister sur l’intensité de l’adjectif, on met [[so]] devant lui et [[dass]] après la virgule :",
+    "source": "8bf8fad7"
+  },
+  "b1-19-consequence/sections/1/phrases/0/translation": {
+    "text": "Il faisait si froid que nous avons allumé le chauffage.",
+    "source": "20d2785a"
+  },
+  "b1-19-consequence/sections/1/title": {
+    "text": "so … dass : la conséquence avec un adjectif",
+    "source": "a0fa7eba"
+  },
+  "b1-19-consequence/sections/2/body": {
+    "text": "[[indem]] (en faisant…) répond à la question [[Wie?]] Le verbe conjugué est à la fin :",
+    "source": "1ebacf75"
+  },
+  "b1-19-consequence/sections/2/phrases/0/translation": {
+    "text": "On économise de l’énergie en éteignant la lumière.",
+    "source": "792ded56"
+  },
+  "b1-19-consequence/sections/2/phrases/1/translation": {
+    "text": "Comment apprends-tu les mots ? – En les lisant à voix haute.",
+    "source": "359c8a22"
+  },
+  "b1-19-consequence/sections/2/title": {
+    "text": "indem : la manière",
+    "source": "7245b13f"
+  },
+  "b1-19-consequence/sections/3/body": {
+    "text": "[[Er trainiert viel, sodass er stark wird.]] La conséquence : il devient fort.\n[[Er wird stark, indem er viel trainiert.]] La manière : il s’entraîne beaucoup.",
+    "source": "6f7d9c21"
+  },
+  "b1-19-consequence/sections/3/title": {
+    "text": "Compare",
+    "source": "be5d259f"
+  },
+  "b1-19-consequence/support/0/explanation": {
+    "text": "La principale est au passé, et le verbe conjugué est à la fin : [[konnte]].",
+    "source": "21b7f53e"
+  },
+  "b1-19-consequence/support/0/translation": {
+    "text": "Il pleuvait fort, si bien que la fête n’a pas pu avoir lieu.",
+    "source": "743c2534"
+  },
+  "b1-19-consequence/support/1/explanation": {
+    "text": "Ce qui suit [[sodass]] est la conséquence.",
+    "source": "ef0210b9"
+  },
+  "b1-19-consequence/support/1/prompt": {
+    "text": "Quelle est la conséquence ?",
+    "source": "ba81a3d6"
+  },
+  "b1-19-consequence/support/10/explanation": {
+    "text": "Après [[indem]], un verbe conjugué à la fin : [[sie … macht]].",
+    "source": "68444325"
+  },
+  "b1-19-consequence/support/10/translation": {
+    "text": "Elle reste en bonne santé en faisant beaucoup de sport.",
+    "source": "db30e130"
+  },
+  "b1-19-consequence/support/11/explanation": {
+    "text": "[[indem]] explique la manière : comment ?",
+    "source": "b91b3ac1"
+  },
+  "b1-19-consequence/support/11/prompt": {
+    "text": "À quelle question répond la phrase avec [[indem]] ?",
+    "source": "5f4decf4"
+  },
+  "b1-19-consequence/support/12/explanation": {
+    "text": "La manière : [[indem]].",
+    "source": "b39e227d"
+  },
+  "b1-19-consequence/support/12/prompt": {
+    "text": "Complète : [[Ich halte das Haus warm, ___ ich die Fenster schließe.]] (en faisant…)",
+    "source": "5605326f"
+  },
+  "b1-19-consequence/support/13/explanation": {
+    "text": "[[indem]], puis [[man]], et le verbe [[spricht]] à la fin.",
+    "source": "0a0ddc9d"
+  },
+  "b1-19-consequence/support/13/translation": {
+    "text": "On apprend une langue en la parlant.",
+    "source": "a083dbbe"
+  },
+  "b1-19-consequence/support/14/explanation": {
+    "text": "La musique forte est la manière dont il me réveille.",
+    "source": "b99f8f4b"
+  },
+  "b1-19-consequence/support/14/prompt": {
+    "text": "Manière ou conséquence ? Complète : [[Er weckt mich, ___ er laut Musik macht.]]",
+    "source": "128828e5"
+  },
+  "b1-19-consequence/support/2/explanation": {
+    "text": "La conséquence : [[sodass]].",
+    "source": "906e7ad1"
+  },
+  "b1-19-consequence/support/2/prompt": {
+    "text": "Complète : [[Der Zug hatte Verspätung, ___ wir den Termin verpassten.]] (si bien que)",
+    "source": "43bb13c3"
+  },
+  "b1-19-consequence/support/3/explanation": {
+    "text": "Le verbe est à la fin, et la phrase avec [[sodass]] vient toujours en second.",
+    "source": "bb0dfdfb"
+  },
+  "b1-19-consequence/support/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-19-consequence/support/4/explanation": {
+    "text": "[[sodass]], puis le sujet [[niemand]], et le verbe [[sah]] à la fin.",
+    "source": "c3d74ae1"
+  },
+  "b1-19-consequence/support/4/translation": {
+    "text": "La lumière s’est éteinte, si bien que personne ne voyait rien.",
+    "source": "182b781c"
+  },
+  "b1-19-consequence/support/5/explanation": {
+    "text": "Avec [[dass]] après la virgule, on met [[so]] devant l’adjectif.",
+    "source": "59a6b5eb"
+  },
+  "b1-19-consequence/support/5/translation": {
+    "text": "L’eau est si froide que personne ne veut nager.",
+    "source": "82500f1b"
+  },
+  "b1-19-consequence/support/6/explanation": {
+    "text": "[[so schnell … dass]] : une intensité, puis une conséquence.",
+    "source": "865773a6"
+  },
+  "b1-19-consequence/support/6/translation": {
+    "text": "Il roulait si vite que j’ai eu peur.",
+    "source": "4abbf8cf"
+  },
+  "b1-19-consequence/support/7/explanation": {
+    "text": "[[so]] + adjectif + [[dass]].",
+    "source": "f0d46ef4"
+  },
+  "b1-19-consequence/support/7/prompt": {
+    "text": "Complète : [[Ich war so müde, ___ ich sofort einschlief.]]",
+    "source": "7654630c"
+  },
+  "b1-19-consequence/support/8/explanation": {
+    "text": "On met [[so]] devant l’adjectif, [[dass]] après la virgule, et le verbe à la fin.",
+    "source": "7128fa4c"
+  },
+  "b1-19-consequence/support/8/prompt": {
+    "text": "Transforme : [[Das Essen war sehr scharf, sodass ich viel Wasser trank.]]",
+    "source": "13b93e05"
+  },
+  "b1-19-consequence/support/9/explanation": {
+    "text": "À la fin de la phrase avec [[dass]] : l’infinitif, puis le verbe de modalité : [[aufhören kann]].",
+    "source": "b0e06d24"
+  },
+  "b1-19-consequence/support/9/translation": {
+    "text": "Le livre est si captivant que je ne peux pas m’arrêter.",
+    "source": "09ab0ac6"
+  },
   "b1-19-consequence/title": {
     "text": "Économiser l’énergie : la conséquence et la manière",
     "source": "44222b0d"
+  },
+  "word/das Kraftwerk/exampleTranslation": {
+    "text": "La vieille centrale a été fermée.",
+    "source": "095f8304"
+  },
+  "word/das Kraftwerk/meaning": {
+    "text": "la centrale électrique",
+    "source": "25c72e75"
+  },
+  "word/der Energieverbrauch/exampleTranslation": {
+    "text": "Nous voulons réduire la consommation d’énergie au bureau.",
+    "source": "bc2ecd70"
+  },
+  "word/der Energieverbrauch/meaning": {
+    "text": "la consommation d’énergie",
+    "source": "c19d8761"
+  },
+  "word/der Heizkörper/exampleTranslation": {
+    "text": "Ne mets pas de meubles devant le radiateur !",
+    "source": "170c2431"
+  },
+  "word/der Heizkörper/meaning": {
+    "text": "le radiateur",
+    "source": "44bd4b46"
+  },
+  "word/der Klimaschutz/exampleTranslation": {
+    "text": "La protection du climat commence au quotidien.",
+    "source": "0cc4cd7a"
+  },
+  "word/der Klimaschutz/meaning": {
+    "text": "la protection du climat",
+    "source": "e5262bf5"
+  },
+  "word/der Stecker/exampleTranslation": {
+    "text": "Débranche la prise, s’il te plaît !",
+    "source": "b4496f2b"
+  },
+  "word/der Stecker/meaning": {
+    "text": "la fiche, la prise (mâle)",
+    "source": "b7a65cd5"
+  },
+  "word/der Verbrauch/exampleTranslation": {
+    "text": "La consommation d’eau est plus élevée en été.",
+    "source": "863f9895"
+  },
+  "word/der Verbrauch/meaning": {
+    "text": "la consommation (quantité utilisée)",
+    "source": "f11e3fe9"
+  },
+  "word/die Energiewende/exampleTranslation": {
+    "text": "La transition énergétique demande du temps et de l’argent.",
+    "source": "be6bcd78"
+  },
+  "word/die Energiewende/meaning": {
+    "text": "la transition énergétique",
+    "source": "93ac317f"
+  },
+  "word/die Heizkosten/exampleTranslation": {
+    "text": "Les frais de chauffage ont augmenté en hiver.",
+    "source": "d48bc782"
+  },
+  "word/die Heizkosten/meaning": {
+    "text": "les frais de chauffage",
+    "source": "33d874a6"
+  },
+  "word/die Solaranlage/exampleTranslation": {
+    "text": "Nous avons une installation solaire sur le toit.",
+    "source": "ca835ba5"
+  },
+  "word/die Solaranlage/meaning": {
+    "text": "l’installation solaire",
+    "source": "b1c90e27"
+  },
+  "word/die Stromrechnung/exampleTranslation": {
+    "text": "La facture d’électricité arrive une fois par an.",
+    "source": "d2936a9a"
+  },
+  "word/die Stromrechnung/meaning": {
+    "text": "la facture d’électricité",
+    "source": "9f9bea9a"
+  },
+  "word/die Windkraft/exampleTranslation": {
+    "text": "Sur la côte, on utilise beaucoup l’énergie éolienne.",
+    "source": "6ec5a2a6"
+  },
+  "word/die Windkraft/meaning": {
+    "text": "l’énergie éolienne",
+    "source": "20298909"
+  },
+  "word/die Wärmepumpe/exampleTranslation": {
+    "text": "La nouvelle maison est chauffée par une pompe à chaleur.",
+    "source": "60612be0"
+  },
+  "word/die Wärmepumpe/meaning": {
+    "text": "la pompe à chaleur",
+    "source": "0b8acae8"
+  },
+  "word/effizient/exampleTranslation": {
+    "text": "Le nouveau chauffage est très efficace.",
+    "source": "4a12bb3d"
+  },
+  "word/effizient/meaning": {
+    "text": "efficace (peu gourmand en énergie)",
+    "source": "20264e37"
+  },
+  "word/erneuerbar/exampleTranslation": {
+    "text": "Le soleil et le vent sont des énergies renouvelables.",
+    "source": "0ddd4333"
+  },
+  "word/erneuerbar/meaning": {
+    "text": "renouvelable",
+    "source": "0c9c944f"
+  },
+  "word/indem/exampleTranslation": {
+    "text": "Il économise de l’énergie en mettant un pull.",
+    "source": "29f4a345"
+  },
+  "word/indem/meaning": {
+    "text": "en (faisant…)",
+    "source": "67aacd55"
+  },
+  "word/isolieren/exampleTranslation": {
+    "text": "Il faut mieux isoler le toit.",
+    "source": "d07f7411"
+  },
+  "word/isolieren/meaning": {
+    "text": "isoler (du froid)",
+    "source": "8029b269"
+  },
+  "word/sodass/exampleTranslation": {
+    "text": "La batterie était vide, si bien que je n’ai pas pu appeler.",
+    "source": "c9f38f8e"
+  },
+  "word/sodass/meaning": {
+    "text": "si bien que, de sorte que",
+    "source": "b023579c"
+  },
+  "word/verbrauchen/exampleTranslation": {
+    "text": "Le vieux réfrigérateur consomme beaucoup d’électricité.",
+    "source": "a6762e7c"
+  },
+  "word/verbrauchen/meaning": {
+    "text": "consommer",
+    "source": "91dc600c"
   }
 }

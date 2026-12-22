@@ -1,6 +1,406 @@
 {
+  "b1-37-infinitive/examples/0/translation": {
+    "text": "Tu entends le bébé rire ?",
+    "source": "3a6eb6aa"
+  },
+  "b1-37-infinitive/examples/1/translation": {
+    "text": "J’ai oublié d’emporter les couches.",
+    "source": "519bd6bc"
+  },
+  "b1-37-infinitive/examples/2/translation": {
+    "text": "L’après-midi, nous allons jouer avec les enfants.",
+    "source": "0a86569f"
+  },
+  "b1-37-infinitive/examples/3/translation": {
+    "text": "Elle n’a pas le temps de cuisiner tous les jours.",
+    "source": "a99dc14b"
+  },
+  "b1-37-infinitive/examples/4/translation": {
+    "text": "Vous n’avez pas besoin de ranger aujourd’hui.",
+    "source": "2cef2d31"
+  },
+  "b1-37-infinitive/exercises/0/explanation": {
+    "text": "Après [[sehen]], l’infinitif est sans [[zu]].",
+    "source": "c46b26a7"
+  },
+  "b1-37-infinitive/exercises/0/translation": {
+    "text": "Je vois les enfants jouer dans le jardin.",
+    "source": "66f29fdc"
+  },
+  "b1-37-infinitive/exercises/1/explanation": {
+    "text": "Après [[versuchen]] vient l’infinitif avec [[zu]].",
+    "source": "fb195348"
+  },
+  "b1-37-infinitive/exercises/1/translation": {
+    "text": "Il essaie de donner à manger au bébé.",
+    "source": "69923960"
+  },
+  "b1-37-infinitive/exercises/2/explanation": {
+    "text": "[[nicht brauchen]] + [[zu]] + infinitif : ne pas avoir besoin de.",
+    "source": "fcb739b4"
+  },
+  "b1-37-infinitive/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-37-infinitive/exercises/3/explanation": {
+    "text": "Après [[gehen]], l’infinitif sans [[zu]] est à la fin de la phrase.",
+    "source": "8d5833f4"
+  },
+  "b1-37-infinitive/exercises/3/translation": {
+    "text": "Aujourd’hui, nous allons nager avec les enfants.",
+    "source": "8f713a7f"
+  },
+  "b1-37-infinitive/exercises/4/explanation": {
+    "text": "Après [[Angst haben]] vient l’infinitif avec [[zu]].",
+    "source": "b7af1326"
+  },
+  "b1-37-infinitive/exercises/4/prompt": {
+    "text": "Complète : [[Sie hat Angst, allein zu Hause ___ bleiben.]]",
+    "source": "0502b812"
+  },
+  "b1-37-infinitive/quiz/0/translation": {
+    "text": "Laisse donc l’enfant dormir un peu !",
+    "source": "d3513166"
+  },
+  "b1-37-infinitive/quiz/1/translation": {
+    "text": "C’est amusant de jouer avec des enfants.",
+    "source": "13c349b1"
+  },
+  "b1-37-infinitive/quiz/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-37-infinitive/quiz/3/translation": {
+    "text": "Notre fille apprend à marcher.",
+    "source": "326d57d5"
+  },
+  "b1-37-infinitive/quiz/4/translation": {
+    "text": "J’ai oublié de fermer la porte à clé.",
+    "source": "d32d7ba8"
+  },
+  "b1-37-infinitive/sections/0/body": {
+    "text": "L’infinitif seul, à la fin de la phrase, après ces verbes :",
+    "source": "f3a30147"
+  },
+  "b1-37-infinitive/sections/0/phrases/0/translation": {
+    "text": "Je dois faire les courses. (verbes de modalité, werden et würde)",
+    "source": "7918d25c"
+  },
+  "b1-37-infinitive/sections/0/phrases/1/translation": {
+    "text": "Je laisse l’enfant dormir. (lassen)",
+    "source": "7c1029fb"
+  },
+  "b1-37-infinitive/sections/0/phrases/2/translation": {
+    "text": "J’entends le bébé crier. (hören, sehen)",
+    "source": "a2ef37ab"
+  },
+  "b1-37-infinitive/sections/0/phrases/3/translation": {
+    "text": "Nous allons nager. (gehen)",
+    "source": "b850685a"
+  },
+  "b1-37-infinitive/sections/0/phrases/4/translation": {
+    "text": "Elle apprend à lire. (lernen)",
+    "source": "434dc2b5"
+  },
+  "b1-37-infinitive/sections/0/phrases/5/translation": {
+    "text": "Il m’aide à ranger. (helfen, dans les phrases courtes)",
+    "source": "06435333"
+  },
+  "b1-37-infinitive/sections/0/title": {
+    "text": "Sans zu",
+    "source": "c38b587e"
+  },
+  "b1-37-infinitive/sections/1/body": {
+    "text": "Après beaucoup d’autres verbes et expressions, il faut [[zu]] :\n[[versuchen, anfangen, aufhören, vergessen, hoffen]]\n[[Lust / Zeit / Angst haben, es ist wichtig, es macht Spaß]]\nAvec un verbe à particule, [[zu]] se place au milieu : [[vorzulesen]].",
+    "source": "f8cec94c"
+  },
+  "b1-37-infinitive/sections/1/phrases/0/translation": {
+    "text": "J’essaie de calmer l’enfant.",
+    "source": "e8e1ffc4"
+  },
+  "b1-37-infinitive/sections/1/phrases/1/translation": {
+    "text": "C’est important de lire beaucoup d’histoires aux enfants.",
+    "source": "698a7270"
+  },
+  "b1-37-infinitive/sections/1/title": {
+    "text": "Avec zu",
+    "source": "95ccca49"
+  },
+  "b1-37-infinitive/sections/2/body": {
+    "text": "[[nicht brauchen … zu]] = ne pas avoir besoin de. Et [[nur brauchen … zu]] = il suffit de :",
+    "source": "f5fd68f6"
+  },
+  "b1-37-infinitive/sections/2/phrases/0/translation": {
+    "text": "Tu n’as pas besoin de venir.",
+    "source": "d6860e26"
+  },
+  "b1-37-infinitive/sections/2/phrases/1/translation": {
+    "text": "Il te suffit d’appeler.",
+    "source": "f9b559ed"
+  },
+  "b1-37-infinitive/support/0/explanation": {
+    "text": "Après [[hören]], l’infinitif est sans [[zu]].",
+    "source": "774a6d42"
+  },
+  "b1-37-infinitive/support/0/translation": {
+    "text": "Tu entends quelqu’un chanter ?",
+    "source": "4fa7509e"
+  },
+  "b1-37-infinitive/support/1/explanation": {
+    "text": "[[Ich lasse ihn schlafen.]] : sans [[zu]].",
+    "source": "1c846d2d"
+  },
+  "b1-37-infinitive/support/1/prompt": {
+    "text": "Après quels verbes n’utilise-t-on pas [[zu]] ?",
+    "source": "b7f74ba5"
+  },
+  "b1-37-infinitive/support/10/translation": {
+    "text": "Tu n’as pas besoin de m’aider, j’ai fini.",
+    "source": "b7d5c92b"
+  },
+  "b1-37-infinitive/support/11/explanation": {
+    "text": "[[nur brauchen … zu]] : il suffit de.",
+    "source": "2301fc21"
+  },
+  "b1-37-infinitive/support/11/prompt": {
+    "text": "Quelle phrase veut dire « il te suffit de demander » ?",
+    "source": "4dd77464"
+  },
+  "b1-37-infinitive/support/12/explanation": {
+    "text": "[[wir brauchen nicht … zu]] : nous n’avons pas besoin de.",
+    "source": "c2e48518"
+  },
+  "b1-37-infinitive/support/12/prompt": {
+    "text": "Complète : [[Morgen ist frei. Wir ___ nicht früh aufzustehen.]] (brauchen)",
+    "source": "40c7dad8"
+  },
+  "b1-37-infinitive/support/13/explanation": {
+    "text": "Avec [[zu nehmen]], seul [[braucht]] est correct ; après [[muss]] et [[soll]], il n’y a pas de [[zu]].",
+    "source": "8f7fd97a"
+  },
+  "b1-37-infinitive/support/13/translation": {
+    "text": "L’enfant est en bonne santé. Il n’a pas besoin de prendre de médicaments.",
+    "source": "974aee14"
+  },
+  "b1-37-infinitive/support/14/explanation": {
+    "text": "[[brauchen]] est en deuxième position, et [[zu bezahlen]] à la fin.",
+    "source": "c92221eb"
+  },
+  "b1-37-infinitive/support/14/translation": {
+    "text": "Vous n’avez pas besoin de payer aujourd’hui.",
+    "source": "cc118cf6"
+  },
+  "b1-37-infinitive/support/2/explanation": {
+    "text": "Après [[gehen]], l’infinitif est sans [[zu]].",
+    "source": "1b47dff3"
+  },
+  "b1-37-infinitive/support/2/prompt": {
+    "text": "Complète avec l’infinitif : [[Kommst du mit? Wir gehen ein Eis ___.]] (essen)",
+    "source": "b421b1bf"
+  },
+  "b1-37-infinitive/support/3/explanation": {
+    "text": "[[weinen]] : infinitif sans [[zu]], à la fin.",
+    "source": "cb1ba5bd"
+  },
+  "b1-37-infinitive/support/3/translation": {
+    "text": "Elle entend l’enfant pleurer dans la chambre.",
+    "source": "62b99bb8"
+  },
+  "b1-37-infinitive/support/4/explanation": {
+    "text": "Après [[helfen]], dans une phrase courte, l’infinitif est sans [[zu]].",
+    "source": "2309acbe"
+  },
+  "b1-37-infinitive/support/4/translation": {
+    "text": "Tu m’aides à mettre la table ?",
+    "source": "f5f1601a"
+  },
+  "b1-37-infinitive/support/5/explanation": {
+    "text": "Après [[hoffen]] vient l’infinitif avec [[zu]].",
+    "source": "aec27d3f"
+  },
+  "b1-37-infinitive/support/5/translation": {
+    "text": "J’espère te voir bientôt.",
+    "source": "3ce096f5"
+  },
+  "b1-37-infinitive/support/6/explanation": {
+    "text": "Après [[anfangen]] : [[zu]] + infinitif.",
+    "source": "212ee3aa"
+  },
+  "b1-37-infinitive/support/6/prompt": {
+    "text": "Complète : [[Das Baby hat angefangen ___.]]",
+    "source": "96791e19"
+  },
+  "b1-37-infinitive/support/7/explanation": {
+    "text": "Verbe à particule : [[zu]] entre la particule et le verbe.",
+    "source": "36a13365"
+  },
+  "b1-37-infinitive/support/7/prompt": {
+    "text": "Quelle est la bonne orthographe ?",
+    "source": "c14dd87b"
+  },
+  "b1-37-infinitive/support/8/explanation": {
+    "text": "Après [[Lust haben]] : [[zu]] + infinitif.",
+    "source": "f4be3ad8"
+  },
+  "b1-37-infinitive/support/8/prompt": {
+    "text": "Complète : [[Hast du Lust, ins Kino ___ gehen?]]",
+    "source": "fae56680"
+  },
+  "b1-37-infinitive/support/9/explanation": {
+    "text": "[[zu essen]] est à la fin de la phrase.",
+    "source": "3601e974"
+  },
+  "b1-37-infinitive/support/9/translation": {
+    "text": "Il n’a pas le temps de manger avec nous.",
+    "source": "be488cda"
+  },
   "b1-37-infinitive/title": {
     "text": "La garde des enfants : l’infinitif avec et sans zu",
     "source": "beba0c5b"
+  },
+  "word/beruhigen/exampleTranslation": {
+    "text": "La musique calme l’enfant.",
+    "source": "ae1570a2"
+  },
+  "word/beruhigen/meaning": {
+    "text": "calmer",
+    "source": "ac4efe2b"
+  },
+  "word/betreuen/exampleTranslation": {
+    "text": "Elle garde cinq petits enfants.",
+    "source": "55561552"
+  },
+  "word/betreuen/meaning": {
+    "text": "garder (des enfants)",
+    "source": "c3ea7066"
+  },
+  "word/das Fläschchen/exampleTranslation": {
+    "text": "Le bébé boit son biberon.",
+    "source": "0133dd26"
+  },
+  "word/das Fläschchen/meaning": {
+    "text": "le biberon",
+    "source": "009c6b7b"
+  },
+  "word/das Kindergeld/exampleTranslation": {
+    "text": "Les allocations familiales arrivent tous les mois.",
+    "source": "03da93d8"
+  },
+  "word/das Kindergeld/meaning": {
+    "text": "les allocations familiales",
+    "source": "3f91478a"
+  },
+  "word/der Babysitter/exampleTranslation": {
+    "text": "Nous cherchons un baby-sitter pour samedi.",
+    "source": "abfb9a53"
+  },
+  "word/der Babysitter/meaning": {
+    "text": "le baby-sitter",
+    "source": "9d9be9a8"
+  },
+  "word/der Kinderwagen/exampleTranslation": {
+    "text": "Il y a de la place pour une poussette dans le bus.",
+    "source": "9a272fc9"
+  },
+  "word/der Kinderwagen/meaning": {
+    "text": "la poussette, le landau",
+    "source": "ad9c97e0"
+  },
+  "word/der Schnuller/exampleTranslation": {
+    "text": "Il ne s’endort pas sans sa tétine.",
+    "source": "6c632fc0"
+  },
+  "word/der Schnuller/meaning": {
+    "text": "la tétine",
+    "source": "59c3e19f"
+  },
+  "word/die Betreuung/exampleTranslation": {
+    "text": "La garde de l’après-midi est payante en plus.",
+    "source": "3e54b5fe"
+  },
+  "word/die Betreuung/meaning": {
+    "text": "la garde (d’enfants)",
+    "source": "478cdfdd"
+  },
+  "word/die Elternzeit/exampleTranslation": {
+    "text": "Le père prend six mois de congé parental.",
+    "source": "6089d242"
+  },
+  "word/die Elternzeit/meaning": {
+    "text": "le congé parental",
+    "source": "eba7f77a"
+  },
+  "word/die Erzieherin/exampleTranslation": {
+    "text": "L’éducatrice lit une histoire à voix haute.",
+    "source": "7b4fc4c0"
+  },
+  "word/die Erzieherin/meaning": {
+    "text": "l’éducatrice (de jeunes enfants)",
+    "source": "d023ca72"
+  },
+  "word/die Kita/exampleTranslation": {
+    "text": "La crèche ouvre à sept heures.",
+    "source": "116d9617"
+  },
+  "word/die Kita/meaning": {
+    "text": "la crèche",
+    "source": "2ede4995"
+  },
+  "word/die Krabbelgruppe/exampleTranslation": {
+    "text": "Au groupe d’éveil, les parents aussi font connaissance.",
+    "source": "68ca522d"
+  },
+  "word/die Krabbelgruppe/meaning": {
+    "text": "le groupe d’éveil pour bébés",
+    "source": "9ec4029a"
+  },
+  "word/die Tagesmutter/exampleTranslation": {
+    "text": "La nounou cuisine tous les midis pour les enfants.",
+    "source": "3acde0d2"
+  },
+  "word/die Tagesmutter/meaning": {
+    "text": "l’assistante maternelle, la nounou",
+    "source": "ff111102"
+  },
+  "word/die Windel/exampleTranslation": {
+    "text": "La couche est mouillée.",
+    "source": "d56a12cd"
+  },
+  "word/die Windel/meaning": {
+    "text": "la couche",
+    "source": "9e1b87f7"
+  },
+  "word/krabbeln/exampleTranslation": {
+    "text": "À huit mois, elle marchait déjà à quatre pattes.",
+    "source": "53c68843"
+  },
+  "word/krabbeln/meaning": {
+    "text": "marcher à quatre pattes",
+    "source": "1c365bd8"
+  },
+  "word/kuscheln/exampleTranslation": {
+    "text": "Le soir, nous nous faisons des câlins sur le canapé.",
+    "source": "44cce345"
+  },
+  "word/kuscheln/meaning": {
+    "text": "se faire des câlins",
+    "source": "65e3add0"
+  },
+  "word/trösten/exampleTranslation": {
+    "text": "La mère console son fils.",
+    "source": "0554e8b1"
+  },
+  "word/trösten/meaning": {
+    "text": "consoler",
+    "source": "16e8ac60"
+  },
+  "word/wickeln/exampleTranslation": {
+    "text": "Tu peux changer le bébé, s’il te plaît ?",
+    "source": "aa67bee9"
+  },
+  "word/wickeln/meaning": {
+    "text": "changer (un bébé)",
+    "source": "858407ec"
   }
 }

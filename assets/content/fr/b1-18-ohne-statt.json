@@ -1,6 +1,406 @@
 {
+  "b1-18-ohne-statt/examples/0/translation": {
+    "text": "N’achète jamais rien sur Internet sans comparer les prix !",
+    "source": "548cbd06"
+  },
+  "b1-18-ohne-statt/examples/1/translation": {
+    "text": "Au lieu d’attendre, elle est allée dans un autre magasin.",
+    "source": "aa0674ea"
+  },
+  "b1-18-ohne-statt/examples/2/translation": {
+    "text": "Il a commandé sans vérifier l’adresse.",
+    "source": "ac4f3c6a"
+  },
+  "b1-18-ohne-statt/examples/3/translation": {
+    "text": "Au lieu d’acheter des vêtements neufs, nous en échangeons avec des amis.",
+    "source": "dd796d99"
+  },
+  "b1-18-ohne-statt/examples/4/translation": {
+    "text": "Le colis est arrivé sans que personne ne sonne.",
+    "source": "9891e845"
+  },
+  "b1-18-ohne-statt/exercises/0/explanation": {
+    "text": "On s’attendait à ce qu’elle le lise, et elle ne l’a pas fait : [[ohne … zu]].",
+    "source": "62778699"
+  },
+  "b1-18-ohne-statt/exercises/0/translation": {
+    "text": "Elle a signé sans lire le contrat.",
+    "source": "c58fa0ec"
+  },
+  "b1-18-ohne-statt/exercises/1/explanation": {
+    "text": "Il fait une chose à la place d’une autre : [[statt … zu]].",
+    "source": "03a518ba"
+  },
+  "b1-18-ohne-statt/exercises/1/translation": {
+    "text": "Au lieu de cuisiner, il commande souvent une pizza.",
+    "source": "62281ea6"
+  },
+  "b1-18-ohne-statt/exercises/2/explanation": {
+    "text": "[[ohne]] après la virgule, et [[zu kaufen]] à la fin.",
+    "source": "31d9a743"
+  },
+  "b1-18-ohne-statt/exercises/2/translation": {
+    "text": "Il a quitté le magasin sans rien acheter.",
+    "source": "3ec1515f"
+  },
+  "b1-18-ohne-statt/exercises/3/explanation": {
+    "text": "[[ohne]] avec [[zu]] + infinitif, et sans [[nicht]].",
+    "source": "b837e3fc"
+  },
+  "b1-18-ohne-statt/exercises/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-18-ohne-statt/exercises/4/explanation": {
+    "text": "Après [[ohne]] vient l’infinitif avec [[zu]].",
+    "source": "46353b03"
+  },
+  "b1-18-ohne-statt/exercises/4/prompt": {
+    "text": "Complète : [[Er las die Nachricht, ohne ___ antworten.]]",
+    "source": "777739b3"
+  },
+  "b1-18-ohne-statt/quiz/0/translation": {
+    "text": "Il ne faut rien commander sans lire les conditions.",
+    "source": "e230d498"
+  },
+  "b1-18-ohne-statt/quiz/1/translation": {
+    "text": "Au lieu de réparer le vieux canapé, ils en ont acheté un nouveau.",
+    "source": "be5c4e57"
+  },
+  "b1-18-ohne-statt/quiz/2/prompt": {
+    "text": "Complète : [[Der Preis wurde erhöht, ___ die Kunden es merkten.]]",
+    "source": "355a5080"
+  },
+  "b1-18-ohne-statt/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-18-ohne-statt/quiz/4/translation": {
+    "text": "Elle a acheté les chaussures sans les essayer.",
+    "source": "70a8e401"
+  },
+  "b1-18-ohne-statt/sections/0/body": {
+    "text": "On mentionne une chose attendue qui n’a pas eu lieu. Le sujet est le même dans les deux parties.\nOn n’utilise pas [[nicht]] avec [[ohne]] : la négation est déjà dans le mot.",
+    "source": "c24faf83"
+  },
+  "b1-18-ohne-statt/sections/0/phrases/0/translation": {
+    "text": "Il a acheté le portable sans lire les avis.",
+    "source": "eef58332"
+  },
+  "b1-18-ohne-statt/sections/0/title": {
+    "text": "ohne … zu : sans",
+    "source": "27449cfc"
+  },
+  "b1-18-ohne-statt/sections/1/body": {
+    "text": "On fait une chose à la place d’une autre.\nOn peut aussi dire [[anstatt … zu]], avec le même sens.",
+    "source": "d21b097d"
+  },
+  "b1-18-ohne-statt/sections/1/phrases/0/translation": {
+    "text": "Au lieu de réparer l’appareil, elle en a acheté un nouveau.",
+    "source": "8103af3f"
+  },
+  "b1-18-ohne-statt/sections/1/title": {
+    "text": "statt … zu : au lieu de",
+    "source": "4864c048"
+  },
+  "b1-18-ohne-statt/sections/2/body": {
+    "text": "Si le sujet est différent, on utilise [[ohne dass]], avec le verbe conjugué à la fin :",
+    "source": "5029f0c5"
+  },
+  "b1-18-ohne-statt/sections/2/phrases/0/translation": {
+    "text": "Il est parti sans que nous le remarquions.",
+    "source": "4795f292"
+  },
+  "b1-18-ohne-statt/sections/2/title": {
+    "text": "Un autre sujet : ohne dass",
+    "source": "7d45bed2"
+  },
+  "b1-18-ohne-statt/sections/3/body": {
+    "text": "On peut commencer par cette partie. Le verbe de la principale vient alors juste après la virgule : [[Ohne zu fragen, nahm er das Geld.]]",
+    "source": "edef45ca"
+  },
+  "b1-18-ohne-statt/sections/3/title": {
+    "text": "L’ordre des mots",
+    "source": "b810cd69"
+  },
+  "b1-18-ohne-statt/support/0/explanation": {
+    "text": "Après [[ohne]], [[zu]] se place devant l’infinitif, à la fin.",
+    "source": "ef97d145"
+  },
+  "b1-18-ohne-statt/support/0/translation": {
+    "text": "Il est parti en voiture sans nous attendre.",
+    "source": "75c43bf1"
+  },
+  "b1-18-ohne-statt/support/1/explanation": {
+    "text": "Ce qui suit [[ohne … zu]] n’a pas eu lieu.",
+    "source": "b96cd890"
+  },
+  "b1-18-ohne-statt/support/1/prompt": {
+    "text": "Qu’est-ce que Tom n’a pas fait ?",
+    "source": "d2a31a77"
+  },
+  "b1-18-ohne-statt/support/10/explanation": {
+    "text": "Le sujet est différent, et après le trou il y a [[dass]] : [[ohne dass]].",
+    "source": "bd48e742"
+  },
+  "b1-18-ohne-statt/support/10/translation": {
+    "text": "L’enfant est sorti sans que sa mère le voie.",
+    "source": "8d4f06b5"
+  },
+  "b1-18-ohne-statt/support/11/explanation": {
+    "text": "Avec un autre sujet : [[ohne dass]], et le verbe à la fin.",
+    "source": "8b52717a"
+  },
+  "b1-18-ohne-statt/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-18-ohne-statt/support/12/answer": {
+    "text": "quand le sujet est différent",
+    "source": "919192bc"
+  },
+  "b1-18-ohne-statt/support/12/distractors/0": {
+    "text": "quand la phrase est au présent",
+    "source": "f11fe499"
+  },
+  "b1-18-ohne-statt/support/12/distractors/1": {
+    "text": "quand le verbe est à particule",
+    "source": "a18dd2af"
+  },
+  "b1-18-ohne-statt/support/12/explanation": {
+    "text": "[[ohne … zu]] n’a pas de sujet à lui, il faut donc que le sujet soit le même.",
+    "source": "02616b72"
+  },
+  "b1-18-ohne-statt/support/12/prompt": {
+    "text": "Quand utilise-t-on [[ohne dass]] au lieu de [[ohne … zu]] ?",
+    "source": "84885af0"
+  },
+  "b1-18-ohne-statt/support/13/explanation": {
+    "text": "Après [[dass]], un verbe conjugué à la fin : [[der Chef … kennt]].",
+    "source": "24e06114"
+  },
+  "b1-18-ohne-statt/support/13/translation": {
+    "text": "Elle a démissionné sans que son chef connaisse la raison.",
+    "source": "fbe3b7d9"
+  },
+  "b1-18-ohne-statt/support/14/explanation": {
+    "text": "Le second sujet est [[jemand]], donc il faut [[ohne dass]].",
+    "source": "de1123a1"
+  },
+  "b1-18-ohne-statt/support/14/prompt": {
+    "text": "Complète : [[Er ging, ohne ___ jemand es hörte.]]",
+    "source": "b6bc6663"
+  },
+  "b1-18-ohne-statt/support/2/explanation": {
+    "text": "Verbe à particule : [[auszumachen]], en un seul mot.",
+    "source": "7bdb3545"
+  },
+  "b1-18-ohne-statt/support/2/prompt": {
+    "text": "Complète : [[Sie ging aus dem Haus, ohne ___.]]",
+    "source": "ca670946"
+  },
+  "b1-18-ohne-statt/support/3/explanation": {
+    "text": "sans : [[ohne … zu]].",
+    "source": "91b2f3b6"
+  },
+  "b1-18-ohne-statt/support/3/prompt": {
+    "text": "Complète : [[Er ging vorbei, ___ uns zu grüßen.]] (sans)",
+    "source": "5e068f9e"
+  },
+  "b1-18-ohne-statt/support/4/explanation": {
+    "text": "[[ohne]], puis le complément [[Fehler]], et [[zu machen]] à la fin.",
+    "source": "6cd3ac6d"
+  },
+  "b1-18-ohne-statt/support/4/translation": {
+    "text": "On n’apprend rien sans faire d’erreurs.",
+    "source": "d6c2d4d9"
+  },
+  "b1-18-ohne-statt/support/5/explanation": {
+    "text": "Après [[zu]] vient l’infinitif.",
+    "source": "cf366138"
+  },
+  "b1-18-ohne-statt/support/5/translation": {
+    "text": "Au lieu de prendre la voiture, elle prend le vélo.",
+    "source": "c0999b83"
+  },
+  "b1-18-ohne-statt/support/6/explanation": {
+    "text": "[[statt zu sparen]] : il pourrait économiser, mais il fait le contraire.",
+    "source": "a2d57e69"
+  },
+  "b1-18-ohne-statt/support/6/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-18-ohne-statt/support/7/explanation": {
+    "text": "au lieu de : [[statt … zu]].",
+    "source": "276f587e"
+  },
+  "b1-18-ohne-statt/support/7/prompt": {
+    "text": "Complète : [[___ zu streiten, sollten wir reden.]] (au lieu de)",
+    "source": "f38fd60f"
+  },
+  "b1-18-ohne-statt/support/8/explanation": {
+    "text": "Après la virgule vient tout de suite le verbe [[spielt]].",
+    "source": "9e0d55c4"
+  },
+  "b1-18-ohne-statt/support/8/translation": {
+    "text": "Au lieu de dormir, il joue à l’ordinateur.",
+    "source": "5dbebb7f"
+  },
+  "b1-18-ohne-statt/support/9/explanation": {
+    "text": "On choisit entre réparer et jeter : [[statt]].",
+    "source": "91d9c5a2"
+  },
+  "b1-18-ohne-statt/support/9/translation": {
+    "text": "Je répare le pantalon au lieu de le jeter.",
+    "source": "242c8d09"
+  },
   "b1-18-ohne-statt/title": {
     "text": "Acheter malin : ohne … zu et statt … zu",
     "source": "59d83025"
+  },
+  "word/bewerten/exampleTranslation": {
+    "text": "Merci d’évaluer notre service !",
+    "source": "195f5237"
+  },
+  "word/bewerten/meaning": {
+    "text": "évaluer, donner son avis sur",
+    "source": "bbd60b96"
+  },
+  "word/das Rückgaberecht/exampleTranslation": {
+    "text": "Ce magasin offre un droit de retour de 30 jours.",
+    "source": "25693ef6"
+  },
+  "word/das Rückgaberecht/meaning": {
+    "text": "le droit de retour (d’un achat)",
+    "source": "d2657b66"
+  },
+  "word/der Fehlkauf/exampleTranslation": {
+    "text": "Les chaussures bon marché étaient un mauvais achat.",
+    "source": "d6edb8f2"
+  },
+  "word/der Fehlkauf/meaning": {
+    "text": "le mauvais achat",
+    "source": "568e6d5e"
+  },
+  "word/der Gutscheincode/exampleTranslation": {
+    "text": "Saisissez ici votre code promo !",
+    "source": "63090f17"
+  },
+  "word/der Gutscheincode/meaning": {
+    "text": "le code promo",
+    "source": "39c39ad1"
+  },
+  "word/der Kassenbon/exampleTranslation": {
+    "text": "Sans ticket de caisse, on ne peut rien échanger.",
+    "source": "e010c354"
+  },
+  "word/der Kassenbon/meaning": {
+    "text": "le ticket de caisse",
+    "source": "13197861"
+  },
+  "word/der Kaufvertrag/exampleTranslation": {
+    "text": "Quand on achète une voiture, on signe un contrat de vente.",
+    "source": "d6d85bb3"
+  },
+  "word/der Kaufvertrag/meaning": {
+    "text": "le contrat de vente",
+    "source": "0d63bf15"
+  },
+  "word/der Konsum/exampleTranslation": {
+    "text": "Notre consommation a augmenté ces dernières années.",
+    "source": "6bec69f9"
+  },
+  "word/der Konsum/meaning": {
+    "text": "la consommation (achats)",
+    "source": "a66d6eeb"
+  },
+  "word/der Mangel/exampleTranslation": {
+    "text": "L’appareil a un petit défaut.",
+    "source": "6cfd3048"
+  },
+  "word/der Mangel/meaning": {
+    "text": "le défaut (d’une marchandise)",
+    "source": "13554c1a"
+  },
+  "word/der Verbraucher/exampleTranslation": {
+    "text": "Aujourd’hui, les consommateurs font plus attention à la qualité.",
+    "source": "4d918fa6"
+  },
+  "word/der Verbraucher/meaning": {
+    "text": "le consommateur",
+    "source": "14c6c249"
+  },
+  "word/der Widerruf/exampleTranslation": {
+    "text": "La rétractation est possible dans un délai de 14 jours.",
+    "source": "fe48eb21"
+  },
+  "word/der Widerruf/meaning": {
+    "text": "la rétractation (annulation d’un achat)",
+    "source": "7fd1b700"
+  },
+  "word/die Bewertung/exampleTranslation": {
+    "text": "L’hôtel a de bons avis sur Internet.",
+    "source": "fbb537dd"
+  },
+  "word/die Bewertung/meaning": {
+    "text": "l’évaluation, l’avis (client)",
+    "source": "f18fb966"
+  },
+  "word/die Erstattung/exampleTranslation": {
+    "text": "J’ai attendu le remboursement pendant trois semaines.",
+    "source": "bffffb04"
+  },
+  "word/die Erstattung/meaning": {
+    "text": "le remboursement",
+    "source": "191cd701"
+  },
+  "word/die Lieferadresse/exampleTranslation": {
+    "text": "L’adresse de livraison n’est pas celle de mon domicile.",
+    "source": "f200029f"
+  },
+  "word/die Lieferadresse/meaning": {
+    "text": "l’adresse de livraison",
+    "source": "631b2440"
+  },
+  "word/die Reklamation/exampleTranslation": {
+    "text": "Pour une réclamation, il vous faut la facture.",
+    "source": "15f97e42"
+  },
+  "word/die Reklamation/meaning": {
+    "text": "la réclamation",
+    "source": "efcc81da"
+  },
+  "word/die Rücksendung/exampleTranslation": {
+    "text": "Le retour est gratuit.",
+    "source": "e15e216d"
+  },
+  "word/die Rücksendung/meaning": {
+    "text": "le renvoi (d’un colis), le retour",
+    "source": "25569900"
+  },
+  "word/mangelhaft/exampleTranslation": {
+    "text": "En cas de marchandise défectueuse, on est remboursé.",
+    "source": "227342be"
+  },
+  "word/mangelhaft/meaning": {
+    "text": "défectueux",
+    "source": "ca792d21"
+  },
+  "word/reklamieren/exampleTranslation": {
+    "text": "J’ai fait une réclamation pour la lampe cassée.",
+    "source": "d60d31d8"
+  },
+  "word/reklamieren/meaning": {
+    "text": "faire une réclamation (pour)",
+    "source": "e64c3d4a"
+  },
+  "word/versandkostenfrei/exampleTranslation": {
+    "text": "La livraison est gratuite à partir de 50 euros.",
+    "source": "67051eae"
+  },
+  "word/versandkostenfrei/meaning": {
+    "text": "livré gratuitement",
+    "source": "c5abfee8"
   }
 }

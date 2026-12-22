@@ -1,6 +1,402 @@
 {
+  "b1-08-n-declension/examples/0/translation": {
+    "text": "La reporter parle avec le président.",
+    "source": "220b59a4"
+  },
+  "b1-08-n-declension/examples/1/translation": {
+    "text": "Tu connais ce garçon là-bas ?",
+    "source": "737856e8"
+  },
+  "b1-08-n-declension/examples/2/translation": {
+    "text": "J’ai rencontré M. Lang hier.",
+    "source": "a80835ef"
+  },
+  "b1-08-n-declension/examples/3/translation": {
+    "text": "Les questions du journaliste étaient difficiles.",
+    "source": "fcc1f9a3"
+  },
+  "b1-08-n-declension/examples/4/translation": {
+    "text": "Nous avons oublié le nom de l’hôtel.",
+    "source": "a1d74f37"
+  },
+  "b1-08-n-declension/exercises/0/explanation": {
+    "text": "[[der Junge]] est masculin et se termine par [[-e]] : il prend [[-n]] à l’Akkusativ.",
+    "source": "f188ed19"
+  },
+  "b1-08-n-declension/exercises/0/translation": {
+    "text": "J’ai demandé mon chemin au garçon.",
+    "source": "36f41189"
+  },
+  "b1-08-n-declension/exercises/1/explanation": {
+    "text": "[[der Student]] est le sujet (Nominativ), donc pas de terminaison.",
+    "source": "0dc38441"
+  },
+  "b1-08-n-declension/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-08-n-declension/exercises/2/explanation": {
+    "text": "Après [[helfen]] vient le Dativ, et [[der Nachbar]] prend [[-n]].",
+    "source": "aa2416cf"
+  },
+  "b1-08-n-declension/exercises/2/translation": {
+    "text": "Nous aidons notre voisin.",
+    "source": "4e265af6"
+  },
+  "b1-08-n-declension/exercises/3/explanation": {
+    "text": "Après [[mit]] vient le Dativ : [[der Herr → Herrn]].",
+    "source": "4356a8fe"
+  },
+  "b1-08-n-declension/exercises/3/prompt": {
+    "text": "Complète : [[Guten Tag! Ich möchte mit ___ Weber sprechen.]] (monsieur)",
+    "source": "6603343b"
+  },
+  "b1-08-n-declension/exercises/4/explanation": {
+    "text": "Le sujet [[der Reporter]] n’a pas de terminaison, et [[dem Präsidenten]] est au Dativ avec [[-en]].",
+    "source": "c8ececcc"
+  },
+  "b1-08-n-declension/exercises/4/translation": {
+    "text": "Le reporter pose une question au président.",
+    "source": "22615b0d"
+  },
+  "b1-08-n-declension/quiz/0/translation": {
+    "text": "Le cadeau est pour mon collègue Tim.",
+    "source": "fddc5893"
+  },
+  "b1-08-n-declension/quiz/1/translation": {
+    "text": "Au zoo, nous avons vu un lion.",
+    "source": "ccb9b1cb"
+  },
+  "b1-08-n-declension/quiz/2/prompt": {
+    "text": "Quel nom prend [[-en]] à l’Akkusativ ?",
+    "source": "cc28770a"
+  },
+  "b1-08-n-declension/quiz/3/prompt": {
+    "text": "Complète : [[Der Anfang des ___ ist ein A.]] (der Name)",
+    "source": "2d3d0fce"
+  },
+  "b1-08-n-declension/quiz/4/prompt": {
+    "text": "Complète : [[Kennen Sie ___ Müller?]] (monsieur)",
+    "source": "0f04ecca"
+  },
+  "b1-08-n-declension/sections/0/body": {
+    "text": "Certains noms masculins prennent [[-n]] ou [[-en]] à tous les cas, sauf au Nominativ singulier :",
+    "source": "a499e679"
+  },
+  "b1-08-n-declension/sections/0/phrases/0/translation": {
+    "text": "Le collègue est sympa. (Nominativ)",
+    "source": "be67f698"
+  },
+  "b1-08-n-declension/sections/0/phrases/1/translation": {
+    "text": "Je connais le collègue. (Akkusativ)",
+    "source": "6626c6bc"
+  },
+  "b1-08-n-declension/sections/0/phrases/2/translation": {
+    "text": "J’aide le collègue. (Dativ)",
+    "source": "bf72d84f"
+  },
+  "b1-08-n-declension/sections/0/phrases/3/translation": {
+    "text": "le bureau du collègue (Genitiv)",
+    "source": "097d264a"
+  },
+  "b1-08-n-declension/sections/0/title": {
+    "text": "Qu’est-ce que la n-Deklination ?",
+    "source": "fefe316f"
+  },
+  "b1-08-n-declension/sections/1/body": {
+    "text": "1. Les personnes et animaux masculins qui se terminent par [[-e]] : [[der Junge]], [[der Kunde]], [[der Löwe]].\n2. Les mots à terminaison étrangère : [[-ist]], [[-ent]], [[-ant]], [[-at]] : [[der Journalist]], [[der Student]], [[der Diplomat]].\n3. Quelques mots courts : [[der Mensch]], [[der Herr]], [[der Nachbar]], [[der Bauer]].",
+    "source": "98dff229"
+  },
+  "b1-08-n-declension/sections/1/title": {
+    "text": "Quels noms ?",
+    "source": "293a053e"
+  },
+  "b1-08-n-declension/sections/2/body": {
+    "text": "[[der Herr]] prend [[-n]] au singulier et [[-en]] au pluriel : [[den Herrn]], [[die Herren]].\nCertains noms prennent [[-ns]] au Genitiv : [[der Name → des Namens]], [[der Gedanke → des Gedankens]], [[der Glaube → des Glaubens]].\nLe féminin ne change pas : [[die Kollegin → der Kollegin]].",
+    "source": "efff9f39"
+  },
+  "b1-08-n-declension/sections/2/title": {
+    "text": "Cas particuliers",
+    "source": "a6560246"
+  },
+  "b1-08-n-declension/support/0/explanation": {
+    "text": "Après [[mit]] vient le Dativ : [[einem Experten]].",
+    "source": "f4db3380"
+  },
+  "b1-08-n-declension/support/0/translation": {
+    "text": "Nous parlons avec un expert.",
+    "source": "e7d53b9e"
+  },
+  "b1-08-n-declension/support/1/explanation": {
+    "text": "[[der Polizist]] se termine par [[-ist]] : il prend [[-en]] à l’Akkusativ.",
+    "source": "998b49b3"
+  },
+  "b1-08-n-declension/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-08-n-declension/support/10/explanation": {
+    "text": "Au Genitiv aussi : [[-n]], sans [[-s]] : [[des Nachbarn]].",
+    "source": "abd1ec71"
+  },
+  "b1-08-n-declension/support/10/prompt": {
+    "text": "Complète : [[das Haus des ___]] (der Nachbar)",
+    "source": "b2f18aca"
+  },
+  "b1-08-n-declension/support/11/explanation": {
+    "text": "[[der Glaube]] prend [[-ns]] au Genitiv : [[des Glaubens]].",
+    "source": "9c5483b2"
+  },
+  "b1-08-n-declension/support/11/translation": {
+    "text": "La force de sa foi l’a aidé.",
+    "source": "1f625e42"
+  },
+  "b1-08-n-declension/support/12/explanation": {
+    "text": "[[der Gedanke]] est un cas particulier qui prend [[-ns]] : [[des Gedankens]].",
+    "source": "3059394b"
+  },
+  "b1-08-n-declension/support/12/prompt": {
+    "text": "Écris le Genitiv : [[der Gedanke → des ___]]",
+    "source": "2fbbc2c1"
+  },
+  "b1-08-n-declension/support/13/explanation": {
+    "text": "Au pluriel, [[-en]] : [[die Herren]]. Au singulier : [[den Herrn]].",
+    "source": "e7d5ad3b"
+  },
+  "b1-08-n-declension/support/13/prompt": {
+    "text": "Complète : [[Zwei ___ warten am Eingang.]] (der Herr)",
+    "source": "9b978db6"
+  },
+  "b1-08-n-declension/support/14/explanation": {
+    "text": "[[-ist]] prend [[-en]] au Genitiv aussi, sans [[-s]].",
+    "source": "4caf8bff"
+  },
+  "b1-08-n-declension/support/14/translation": {
+    "text": "La réponse du journaliste était claire.",
+    "source": "5ff141c7"
+  },
+  "b1-08-n-declension/support/2/explanation": {
+    "text": "[[helfen]] + Dativ, et [[-ent]] prend [[-en]].",
+    "source": "3ba43040"
+  },
+  "b1-08-n-declension/support/2/translation": {
+    "text": "Le médecin aide le patient.",
+    "source": "ac607460"
+  },
+  "b1-08-n-declension/support/3/explanation": {
+    "text": "[[der Kunde]] à l’accusatif : [[einen Kunden]].",
+    "source": "4a37c237"
+  },
+  "b1-08-n-declension/support/3/prompt": {
+    "text": "Complète : [[Ich treffe heute einen ___.]] (der Kunde)",
+    "source": "bf0a81a7"
+  },
+  "b1-08-n-declension/support/4/explanation": {
+    "text": "[[dem Kunden]] au Dativ avec [[-n]], puis la chose : [[eine E-Mail]].",
+    "source": "954a3040"
+  },
+  "b1-08-n-declension/support/4/translation": {
+    "text": "Elle écrit un e-mail au client.",
+    "source": "6549ef81"
+  },
+  "b1-08-n-declension/support/5/explanation": {
+    "text": "Ici, le nom est sujet au Nominativ, donc pas de terminaison.",
+    "source": "7678616c"
+  },
+  "b1-08-n-declension/support/5/translation": {
+    "text": "Le président donne une interview.",
+    "source": "662a39f9"
+  },
+  "b1-08-n-declension/support/6/explanation": {
+    "text": "[[der Freund → den Freund]] : un nom ordinaire, qui ne change pas.",
+    "source": "0de356e2"
+  },
+  "b1-08-n-declension/support/6/prompt": {
+    "text": "Quel nom ne prend ni [[-n]] ni [[-en]] à l’Akkusativ singulier ?",
+    "source": "3eff9859"
+  },
+  "b1-08-n-declension/support/7/explanation": {
+    "text": "Comme [[der Tourist → den Touristen]]. Par contre, [[der Lehrer]] et [[der Autor]] ne changent pas à l’Akkusativ et au Dativ singulier.",
+    "source": "4df80660"
+  },
+  "b1-08-n-declension/support/7/prompt": {
+    "text": "Quelle terminaison est typique de la n-Deklination ?",
+    "source": "451edfcf"
+  },
+  "b1-08-n-declension/support/8/answer": {
+    "text": "masculins",
+    "source": "d7d2ba21"
+  },
+  "b1-08-n-declension/support/8/distractors/0": {
+    "text": "féminins",
+    "source": "10b45a8c"
+  },
+  "b1-08-n-declension/support/8/distractors/1": {
+    "text": "féminins et neutres",
+    "source": "1eee0274"
+  },
+  "b1-08-n-declension/support/8/explanation": {
+    "text": "Presque tous sont masculins : [[der Kollege]], [[der Mensch]].",
+    "source": "525976a2"
+  },
+  "b1-08-n-declension/support/8/prompt": {
+    "text": "Quel est le genre des noms de la n-Deklination ?",
+    "source": "557437ca"
+  },
+  "b1-08-n-declension/support/9/explanation": {
+    "text": "Le féminin ne suit pas cette règle : [[meine Kollegin]].",
+    "source": "71b04cf9"
+  },
+  "b1-08-n-declension/support/9/translation": {
+    "text": "Je demande à ma collègue Lisa.",
+    "source": "62414afd"
+  },
   "b1-08-n-declension/title": {
     "text": "Entretiens avec des personnalités : les noms qui prennent -n",
     "source": "cb14c977"
+  },
+  "word/der Architekt/exampleTranslation": {
+    "text": "Le plan de l’architecte nous plaît.",
+    "source": "780a5b95"
+  },
+  "word/der Architekt/meaning": {
+    "text": "l’architecte (homme)",
+    "source": "6b5b40d6"
+  },
+  "word/der Bauer/exampleTranslation": {
+    "text": "Nous achetons les légumes directement à l’agriculteur.",
+    "source": "003251df"
+  },
+  "word/der Bauer/meaning": {
+    "text": "l’agriculteur, le paysan",
+    "source": "fc0f176c"
+  },
+  "word/der Diplomat/exampleTranslation": {
+    "text": "Le diplomate parle cinq langues.",
+    "source": "27d743c6"
+  },
+  "word/der Diplomat/meaning": {
+    "text": "le diplomate",
+    "source": "7cd1a1a9"
+  },
+  "word/der Experte/exampleTranslation": {
+    "text": "Nous demandons à un expert en informatique.",
+    "source": "4e3df88a"
+  },
+  "word/der Experte/meaning": {
+    "text": "l’expert",
+    "source": "e1012aa7"
+  },
+  "word/der Gedanke/exampleTranslation": {
+    "text": "Penser à l’examen me rend nerveux.",
+    "source": "bb3be137"
+  },
+  "word/der Gedanke/meaning": {
+    "text": "la pensée, l’idée",
+    "source": "41d08414"
+  },
+  "word/der Glaube/exampleTranslation": {
+    "text": "La foi est très importante pour mes grands-parents.",
+    "source": "b1cce3e9"
+  },
+  "word/der Glaube/meaning": {
+    "text": "la foi",
+    "source": "41692f15"
+  },
+  "word/der Kandidat/exampleTranslation": {
+    "text": "Nous avons parlé avec le plus jeune candidat.",
+    "source": "5547172e"
+  },
+  "word/der Kandidat/meaning": {
+    "text": "le candidat",
+    "source": "134b3979"
+  },
+  "word/der Komponist/exampleTranslation": {
+    "text": "Tout le monde connaît la chanson du compositeur.",
+    "source": "0a72238f"
+  },
+  "word/der Komponist/meaning": {
+    "text": "le compositeur",
+    "source": "968899e4"
+  },
+  "word/der Löwe/exampleTranslation": {
+    "text": "Le lion dort à l’ombre.",
+    "source": "95ae9a8f"
+  },
+  "word/der Löwe/meaning": {
+    "text": "le lion",
+    "source": "7678b2d0"
+  },
+  "word/der Präsident/exampleTranslation": {
+    "text": "Le président visite une école aujourd’hui.",
+    "source": "004315c7"
+  },
+  "word/der Präsident/meaning": {
+    "text": "le président",
+    "source": "0595549e"
+  },
+  "word/der Psychologe/exampleTranslation": {
+    "text": "Il a parlé de son angoisse avec un psychologue.",
+    "source": "02c0f15f"
+  },
+  "word/der Psychologe/meaning": {
+    "text": "le psychologue",
+    "source": "f68fa6a2"
+  },
+  "word/der Soldat/exampleTranslation": {
+    "text": "Le soldat rentre chez lui le week-end.",
+    "source": "43de253e"
+  },
+  "word/der Soldat/meaning": {
+    "text": "le soldat",
+    "source": "2de30954"
+  },
+  "word/die Architektin/exampleTranslation": {
+    "text": "Une jeune architecte a conçu le musée.",
+    "source": "e49b966e"
+  },
+  "word/die Architektin/meaning": {
+    "text": "l’architecte (femme)",
+    "source": "4fc3f2c8"
+  },
+  "word/die Diplomatin/exampleTranslation": {
+    "text": "La diplomate travaille à l’ambassade.",
+    "source": "10c0e737"
+  },
+  "word/die Diplomatin/meaning": {
+    "text": "la diplomate",
+    "source": "88cc207e"
+  },
+  "word/die Expertin/exampleTranslation": {
+    "text": "Elle est experte en alimentation saine.",
+    "source": "53d1652c"
+  },
+  "word/die Expertin/meaning": {
+    "text": "l’experte",
+    "source": "5db7ea0c"
+  },
+  "word/die Kandidatin/exampleTranslation": {
+    "text": "La candidate répond à toutes les questions.",
+    "source": "787d1c9e"
+  },
+  "word/die Kandidatin/meaning": {
+    "text": "la candidate",
+    "source": "8393ff2e"
+  },
+  "word/die Präsidentin/exampleTranslation": {
+    "text": "La présidente fait un court discours.",
+    "source": "2fa87215"
+  },
+  "word/die Präsidentin/meaning": {
+    "text": "la présidente",
+    "source": "e9f59201"
+  },
+  "word/die Psychologin/exampleTranslation": {
+    "text": "La psychologue écoute attentivement ses patients.",
+    "source": "7b288f80"
+  },
+  "word/die Psychologin/meaning": {
+    "text": "la psychologue",
+    "source": "386c5e44"
   }
 }

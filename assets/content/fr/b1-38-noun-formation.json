@@ -1,6 +1,418 @@
 {
+  "b1-38-noun-formation/examples/0/translation": {
+    "text": "La décision était bonne.",
+    "source": "6453cbca"
+  },
+  "b1-38-noun-formation/examples/1/translation": {
+    "text": "La santé est plus importante que l’argent.",
+    "source": "ec685a56"
+  },
+  "b1-38-noun-formation/examples/2/translation": {
+    "text": "Notre amitié dure depuis vingt ans déjà.",
+    "source": "d4f4d469"
+  },
+  "b1-38-noun-formation/examples/3/translation": {
+    "text": "Il y a beaucoup de possibilités d’aider les autres.",
+    "source": "f9a8ac81"
+  },
+  "b1-38-noun-formation/examples/4/translation": {
+    "text": "Merci pour l’invitation et la belle fête !",
+    "source": "07a6eca1"
+  },
+  "b1-38-noun-formation/exercises/0/explanation": {
+    "text": "À partir du verbe, on forme le nom avec [[-ung]].",
+    "source": "3619f819"
+  },
+  "b1-38-noun-formation/exercises/0/translation": {
+    "text": "décider → la décision",
+    "source": "0e9ccddf"
+  },
+  "b1-38-noun-formation/exercises/1/explanation": {
+    "text": "Après [[-lich]] vient [[-keit]].",
+    "source": "31b8eb12"
+  },
+  "b1-38-noun-formation/exercises/1/translation": {
+    "text": "aimable → l’amabilité",
+    "source": "bf438a4e"
+  },
+  "b1-38-noun-formation/exercises/2/explanation": {
+    "text": "[[-ung, -heit, -keit, -schaft]] : tous sont féminins.",
+    "source": "85cde65a"
+  },
+  "b1-38-noun-formation/exercises/2/prompt": {
+    "text": "Quel est l’article des noms en [[-schaft]] ?",
+    "source": "fdc44ff9"
+  },
+  "b1-38-noun-formation/exercises/3/explanation": {
+    "text": "Un adjectif simple : [[krank + heit]].",
+    "source": "ae804d5f"
+  },
+  "b1-38-noun-formation/exercises/3/prompt": {
+    "text": "Forme le nom à partir de [[krank]] : [[die ___]]",
+    "source": "c945b6b1"
+  },
+  "b1-38-noun-formation/exercises/4/explanation": {
+    "text": "[[die Gesundheit]] est féminin singulier, et le verbe [[ist]] est en deuxième position.",
+    "source": "40f1d761"
+  },
+  "b1-38-noun-formation/exercises/4/translation": {
+    "text": "La santé des enfants est importante pour nous.",
+    "source": "276d23a8"
+  },
+  "b1-38-noun-formation/quiz/0/prompt": {
+    "text": "De quel verbe vient [[die Wohnung]] ?",
+    "source": "4e90cecf"
+  },
+  "b1-38-noun-formation/quiz/1/prompt": {
+    "text": "Quel est le nom formé à partir de [[möglich]] ?",
+    "source": "613e6959"
+  },
+  "b1-38-noun-formation/quiz/2/translation": {
+    "text": "L’amitié avec elle est importante pour moi.",
+    "source": "4ce251f7"
+  },
+  "b1-38-noun-formation/quiz/3/prompt": {
+    "text": "Forme le nom à partir de [[einladen]] : [[die ___]]",
+    "source": "db8faac8"
+  },
+  "b1-38-noun-formation/quiz/4/prompt": {
+    "text": "Quel adjectif prend [[-heit]] ?",
+    "source": "6f15b70e"
+  },
+  "b1-38-noun-formation/sections/0/body": {
+    "text": "On prend le radical du verbe et on ajoute [[-ung]] :",
+    "source": "965701d4"
+  },
+  "b1-38-noun-formation/sections/0/phrases/0/translation": {
+    "text": "décider → la décision",
+    "source": "0e9ccddf"
+  },
+  "b1-38-noun-formation/sections/0/phrases/1/translation": {
+    "text": "habiter → l’appartement",
+    "source": "8d9f98fe"
+  },
+  "b1-38-noun-formation/sections/0/phrases/2/translation": {
+    "text": "inviter → l’invitation",
+    "source": "807316c7"
+  },
+  "b1-38-noun-formation/sections/0/title": {
+    "text": "À partir du verbe : -ung",
+    "source": "157268bb"
+  },
+  "b1-38-noun-formation/sections/1/body": {
+    "text": "Les deux servent à former des noms abstraits. [[-keit]] vient après [[-ig, -lich, -bar, -sam]], et [[-heit]] avec la plupart des autres adjectifs :",
+    "source": "edb8e12a"
+  },
+  "b1-38-noun-formation/sections/1/phrases/0/translation": {
+    "text": "sain → la santé",
+    "source": "edece141"
+  },
+  "b1-38-noun-formation/sections/1/phrases/1/translation": {
+    "text": "libre → la liberté",
+    "source": "d1b8c30f"
+  },
+  "b1-38-noun-formation/sections/1/phrases/2/translation": {
+    "text": "possible → la possibilité",
+    "source": "c46dd3fd"
+  },
+  "b1-38-noun-formation/sections/1/phrases/3/translation": {
+    "text": "seul → la solitude",
+    "source": "141dc667"
+  },
+  "b1-38-noun-formation/sections/1/title": {
+    "text": "À partir de l’adjectif : -heit et -keit",
+    "source": "73763c80"
+  },
+  "b1-38-noun-formation/sections/2/body": {
+    "text": "Cette terminaison vient le plus souvent après un nom de personne :",
+    "source": "c1f96f51"
+  },
+  "b1-38-noun-formation/sections/2/phrases/0/translation": {
+    "text": "l’ami → l’amitié",
+    "source": "5531aa5a"
+  },
+  "b1-38-noun-formation/sections/2/phrases/1/translation": {
+    "text": "le voisin → le voisinage",
+    "source": "77f86272"
+  },
+  "b1-38-noun-formation/sections/2/title": {
+    "text": "-schaft : un groupe ou une relation",
+    "source": "e0a94eab"
+  },
+  "b1-38-noun-formation/sections/3/body": {
+    "text": "Tous les noms en [[-ung, -heit, -keit, -schaft]] sont féminins, et leur pluriel est en [[-en]] : [[die Einladung → die Einladungen]].\nEt si tu connais le mot de base, tu comprends le nouveau mot sans dictionnaire.",
+    "source": "0898244b"
+  },
+  "b1-38-noun-formation/sections/3/title": {
+    "text": "La règle d’or",
+    "source": "f7bf2cc2"
+  },
+  "b1-38-noun-formation/support/0/explanation": {
+    "text": "Le radical [[prüf-]] + [[-ung]].",
+    "source": "d6cc3eea"
+  },
+  "b1-38-noun-formation/support/0/prompt": {
+    "text": "Forme le nom à partir de [[prüfen]] : [[die ___]]",
+    "source": "2f724f06"
+  },
+  "b1-38-noun-formation/support/1/explanation": {
+    "text": "À partir du verbe, avec [[-ung]], et le nom est féminin.",
+    "source": "9490c75b"
+  },
+  "b1-38-noun-formation/support/1/prompt": {
+    "text": "Quel est le nom formé à partir de [[erklären]] ?",
+    "source": "0cc8363c"
+  },
+  "b1-38-noun-formation/support/10/explanation": {
+    "text": "[[-schaft]] est féminin : [[eine Nachbarschaft]].",
+    "source": "cfc782e0"
+  },
+  "b1-38-noun-formation/support/10/translation": {
+    "text": "Nous avions un voisinage agréable.",
+    "source": "f984f59c"
+  },
+  "b1-38-noun-formation/support/11/explanation": {
+    "text": "Le pluriel de ces noms est en [[-en]].",
+    "source": "59f8cfbf"
+  },
+  "b1-38-noun-formation/support/11/prompt": {
+    "text": "Quel est le pluriel de [[die Krankheit]] ?",
+    "source": "9bbf8475"
+  },
+  "b1-38-noun-formation/support/12/explanation": {
+    "text": "[[-ung]] est féminin, et à l’Akkusativ : [[die]].",
+    "source": "7c1e337f"
+  },
+  "b1-38-noun-formation/support/12/translation": {
+    "text": "L’invitation me fait plaisir.",
+    "source": "bb13aeb0"
+  },
+  "b1-38-noun-formation/support/13/explanation": {
+    "text": "[[die Lösung]] vient de [[lösen]], et les noms en [[-ung]] sont féminins.",
+    "source": "6d1bcc83"
+  },
+  "b1-38-noun-formation/support/13/prompt": {
+    "text": "Écris l’article : [[___ Lösung des Problems ist einfach.]]",
+    "source": "65f3c35f"
+  },
+  "b1-38-noun-formation/support/14/explanation": {
+    "text": "[[-keit]] indique toujours un féminin.",
+    "source": "1f6bf97c"
+  },
+  "b1-38-noun-formation/support/14/prompt": {
+    "text": "Quel mot est féminin ?",
+    "source": "ebf1c151"
+  },
+  "b1-38-noun-formation/support/2/explanation": {
+    "text": "À partir du verbe : [[-ung]].",
+    "source": "f96a3257"
+  },
+  "b1-38-noun-formation/support/2/translation": {
+    "text": "postuler → la candidature",
+    "source": "c26e804a"
+  },
+  "b1-38-noun-formation/support/3/explanation": {
+    "text": "[[ändern → die Änderung]] : le changement.",
+    "source": "02fddf32"
+  },
+  "b1-38-noun-formation/support/3/prompt": {
+    "text": "Que veut dire [[die Änderung]] ? Le verbe [[ändern]] signifie « changer, modifier ».",
+    "source": "af8e6c2f"
+  },
+  "b1-38-noun-formation/support/4/explanation": {
+    "text": "[[üben → die Übung]] : s’exercer → l’exercice.",
+    "source": "c2e74340"
+  },
+  "b1-38-noun-formation/support/4/prompt": {
+    "text": "De quel verbe vient [[die Übung]] ?",
+    "source": "5d47730e"
+  },
+  "b1-38-noun-formation/support/5/explanation": {
+    "text": "Après [[-ig]] vient [[-keit]].",
+    "source": "c477bdc2"
+  },
+  "b1-38-noun-formation/support/5/translation": {
+    "text": "triste → la tristesse",
+    "source": "865053f6"
+  },
+  "b1-38-noun-formation/support/6/explanation": {
+    "text": "Un adjectif simple : [[-heit]].",
+    "source": "ca60537e"
+  },
+  "b1-38-noun-formation/support/6/translation": {
+    "text": "beau → la beauté",
+    "source": "f82931c1"
+  },
+  "b1-38-noun-formation/support/7/explanation": {
+    "text": "Après [[-lich]] : [[-keit]].",
+    "source": "0a507442"
+  },
+  "b1-38-noun-formation/support/7/prompt": {
+    "text": "Forme le nom à partir de [[pünktlich]] : [[die ___]]",
+    "source": "5062437a"
+  },
+  "b1-38-noun-formation/support/8/explanation": {
+    "text": "Après [[-ig, -lich, -bar, -sam]] : par exemple [[dankbar → die Dankbarkeit]].",
+    "source": "4a748962"
+  },
+  "b1-38-noun-formation/support/8/prompt": {
+    "text": "Après quelle terminaison utilise-t-on [[-keit]] ?",
+    "source": "49b633e0"
+  },
+  "b1-38-noun-formation/support/9/explanation": {
+    "text": "[[dunkel + heit]] : l’obscurité.",
+    "source": "6e8deae9"
+  },
+  "b1-38-noun-formation/support/9/prompt": {
+    "text": "De quel adjectif vient [[die Dunkelheit]] ?",
+    "source": "a8a6dc9e"
+  },
   "b1-38-noun-formation/title": {
     "text": "Société et valeurs : comment former les noms ?",
     "source": "769a5470"
+  },
+  "word/das Vorurteil/exampleTranslation": {
+    "text": "Le dialogue aide à lutter contre les préjugés.",
+    "source": "ab44a1ea"
+  },
+  "word/das Vorurteil/meaning": {
+    "text": "le préjugé",
+    "source": "ba3dff04"
+  },
+  "word/der Respekt/exampleTranslation": {
+    "text": "J’ai beaucoup de respect pour ton travail.",
+    "source": "c87ca3fa"
+  },
+  "word/der Respekt/meaning": {
+    "text": "le respect",
+    "source": "89655171"
+  },
+  "word/der Zusammenhalt/exampleTranslation": {
+    "text": "La cohésion est forte au village.",
+    "source": "d4ce7f63"
+  },
+  "word/der Zusammenhalt/meaning": {
+    "text": "la solidarité, la cohésion (entre les gens)",
+    "source": "c9903f62"
+  },
+  "word/die Ehrlichkeit/exampleTranslation": {
+    "text": "L’honnêteté est la base d’une amitié.",
+    "source": "7706948b"
+  },
+  "word/die Ehrlichkeit/meaning": {
+    "text": "l’honnêteté",
+    "source": "c9f7b7b0"
+  },
+  "word/die Gerechtigkeit/exampleTranslation": {
+    "text": "Tout le monde souhaite plus de justice.",
+    "source": "5fd09c42"
+  },
+  "word/die Gerechtigkeit/meaning": {
+    "text": "la justice",
+    "source": "a8b1d19c"
+  },
+  "word/die Gesellschaft/exampleTranslation": {
+    "text": "Les personnes âgées sont importantes pour la société.",
+    "source": "7ff56e7e"
+  },
+  "word/die Gesellschaft/meaning": {
+    "text": "la société",
+    "source": "b3499918"
+  },
+  "word/die Gleichberechtigung/exampleTranslation": {
+    "text": "L’égalité des droits entre femmes et hommes est un objectif.",
+    "source": "8c85b53c"
+  },
+  "word/die Gleichberechtigung/meaning": {
+    "text": "l’égalité des droits",
+    "source": "9c016e69"
+  },
+  "word/die Mehrheit/exampleTranslation": {
+    "text": "La majorité a voté oui.",
+    "source": "2b52ce25"
+  },
+  "word/die Mehrheit/meaning": {
+    "text": "la majorité",
+    "source": "5f736ce3"
+  },
+  "word/die Meinungsfreiheit/exampleTranslation": {
+    "text": "Dans ce pays, il y a la liberté d’expression.",
+    "source": "80bdd150"
+  },
+  "word/die Meinungsfreiheit/meaning": {
+    "text": "la liberté d’expression",
+    "source": "3e2c6620"
+  },
+  "word/die Menschenrechte/exampleTranslation": {
+    "text": "Les droits de l’homme sont valables pour tous.",
+    "source": "c2c319e7"
+  },
+  "word/die Menschenrechte/meaning": {
+    "text": "les droits de l’homme",
+    "source": "35b4d146"
+  },
+  "word/die Minderheit/exampleTranslation": {
+    "text": "Seule une minorité était contre.",
+    "source": "f1557de6"
+  },
+  "word/die Minderheit/meaning": {
+    "text": "la minorité",
+    "source": "250e13a0"
+  },
+  "word/die Sicherheit/exampleTranslation": {
+    "text": "La sécurité des enfants est ce qu’il y a de plus important.",
+    "source": "e84d2280"
+  },
+  "word/die Sicherheit/meaning": {
+    "text": "la sécurité",
+    "source": "e4e69a4c"
+  },
+  "word/die Solidarität/exampleTranslation": {
+    "text": "Après la catastrophe, la solidarité a été grande.",
+    "source": "ac9022de"
+  },
+  "word/die Solidarität/meaning": {
+    "text": "la solidarité (entraide)",
+    "source": "74788631"
+  },
+  "word/die Toleranz/exampleTranslation": {
+    "text": "La vie en commun demande de la tolérance.",
+    "source": "985c5058"
+  },
+  "word/die Toleranz/meaning": {
+    "text": "la tolérance",
+    "source": "a9aca932"
+  },
+  "word/die Vielfalt/exampleTranslation": {
+    "text": "La diversité des cultures rend la ville intéressante.",
+    "source": "a75de9e3"
+  },
+  "word/die Vielfalt/meaning": {
+    "text": "la diversité",
+    "source": "aef47f1c"
+  },
+  "word/gerecht/exampleTranslation": {
+    "text": "Notre professeure est sévère mais juste.",
+    "source": "4fe33635"
+  },
+  "word/gerecht/meaning": {
+    "text": "juste, équitable",
+    "source": "e0e51ea7"
+  },
+  "word/respektieren/exampleTranslation": {
+    "text": "Merci de respecter ma décision !",
+    "source": "47412a68"
+  },
+  "word/respektieren/meaning": {
+    "text": "respecter",
+    "source": "980b6a3a"
+  },
+  "word/tolerant/exampleTranslation": {
+    "text": "Elle est tolérante envers les autres opinions.",
+    "source": "940373df"
+  },
+  "word/tolerant/meaning": {
+    "text": "tolérant",
+    "source": "4ca6b814"
   }
 }

@@ -1,6 +1,430 @@
 {
+  "b1-40-compounds/examples/0/translation": {
+    "text": "La piste cyclable longe la rivière.",
+    "source": "63ec449b"
+  },
+  "b1-40-compounds/examples/1/translation": {
+    "text": "Il est interdit de téléphoner en conduisant.",
+    "source": "1f1b4c82"
+  },
+  "b1-40-compounds/examples/2/translation": {
+    "text": "Pour travailler, j’ai besoin de calme.",
+    "source": "6d5bbb7a"
+  },
+  "b1-40-compounds/examples/3/translation": {
+    "text": "La longue attente à la gare était ennuyeuse.",
+    "source": "c20f8ef5"
+  },
+  "b1-40-compounds/examples/4/translation": {
+    "text": "L’arrêt de tram est juste au coin de la rue.",
+    "source": "e5c86051"
+  },
+  "b1-40-compounds/exercises/0/explanation": {
+    "text": "L’article vient du dernier mot : [[der Schlüssel]].",
+    "source": "b30a0731"
+  },
+  "b1-40-compounds/exercises/0/prompt": {
+    "text": "Quel est l’article de [[Fahrradschlüssel]] ([[das Fahrrad + der Schlüssel]]) ?",
+    "source": "5e3a8b98"
+  },
+  "b1-40-compounds/exercises/1/explanation": {
+    "text": "pendant : [[beim]] + infinitif employé comme nom.",
+    "source": "8a29855f"
+  },
+  "b1-40-compounds/exercises/1/translation": {
+    "text": "J’aime écouter de la musique en cuisinant.",
+    "source": "1b391fa4"
+  },
+  "b1-40-compounds/exercises/2/explanation": {
+    "text": "Les deux mots réunis en un seul : [[der Stadtpark]].",
+    "source": "d90951c5"
+  },
+  "b1-40-compounds/exercises/2/prompt": {
+    "text": "Forme le mot composé : [[die Stadt + der Park → der ___]]",
+    "source": "bb833012"
+  },
+  "b1-40-compounds/exercises/3/explanation": {
+    "text": "[[das Parken]] est un nom formé à partir de l’infinitif, et le verbe [[ist]] est en deuxième position.",
+    "source": "55edb14c"
+  },
+  "b1-40-compounds/exercises/3/translation": {
+    "text": "Il est interdit de se garer dans cette rue.",
+    "source": "a707d496"
+  },
+  "b1-40-compounds/exercises/4/explanation": {
+    "text": "pour : [[zum]] + infinitif employé comme nom.",
+    "source": "765284d6"
+  },
+  "b1-40-compounds/exercises/4/translation": {
+    "text": "J’ai besoin de mes lunettes pour lire.",
+    "source": "fbf73b50"
+  },
+  "b1-40-compounds/quiz/0/prompt": {
+    "text": "Quel est l’article de [[Busfahrkarte]] ([[der Bus + die Fahrkarte]]) ?",
+    "source": "1a5dfc7e"
+  },
+  "b1-40-compounds/quiz/1/translation": {
+    "text": "Il s’est blessé en jouant au foot.",
+    "source": "735b4ab5"
+  },
+  "b1-40-compounds/quiz/2/prompt": {
+    "text": "Quelle est la bonne orthographe ?",
+    "source": "c14dd87b"
+  },
+  "b1-40-compounds/quiz/3/prompt": {
+    "text": "Quel mot veut dire « porte de la maison » ?",
+    "source": "ce48d165"
+  },
+  "b1-40-compounds/quiz/4/translation": {
+    "text": "J’ai du mal à me lever tôt.",
+    "source": "a73e219f"
+  },
+  "b1-40-compounds/sections/0/body": {
+    "text": "L’article et le pluriel viennent du dernier mot, celui qui dit ce qu’est la chose. Le premier le précise.\nL’accent tombe sur le premier mot : [[RADweg]].",
+    "source": "79558840"
+  },
+  "b1-40-compounds/sections/0/phrases/0/translation": {
+    "text": "moyen de transport",
+    "source": "6b0cfa59"
+  },
+  "b1-40-compounds/sections/0/phrases/1/translation": {
+    "text": "piste cyclable",
+    "source": "0ceb1d0e"
+  },
+  "b1-40-compounds/sections/0/phrases/2/translation": {
+    "text": "plan de la ville",
+    "source": "6cf5df6f"
+  },
+  "b1-40-compounds/sections/0/title": {
+    "text": "C’est le dernier mot qui décide",
+    "source": "5b62037a"
+  },
+  "b1-40-compounds/sections/1/body": {
+    "text": "On trouve parfois [[-s-]] ou [[-n-]] entre les deux mots. [[-s-]] vient toujours après [[-ung, -heit, -keit, -schaft]] :",
+    "source": "6b93837d"
+  },
+  "b1-40-compounds/sections/1/phrases/0/translation": {
+    "text": "porte de l’appartement",
+    "source": "012372ee"
+  },
+  "b1-40-compounds/sections/1/phrases/1/translation": {
+    "text": "tramway",
+    "source": "68984927"
+  },
+  "b1-40-compounds/sections/1/title": {
+    "text": "Une lettre entre les deux mots",
+    "source": "5e7be2f6"
+  },
+  "b1-40-compounds/sections/2/body": {
+    "text": "Tout infinitif peut devenir un nom : on l’écrit avec une majuscule, et il est toujours neutre et sans pluriel :",
+    "source": "c6d2b2dd"
+  },
+  "b1-40-compounds/sections/2/phrases/0/translation": {
+    "text": "(le fait de) conduire",
+    "source": "3eafeb9e"
+  },
+  "b1-40-compounds/sections/2/phrases/1/translation": {
+    "text": "Il est interdit de fumer ici.",
+    "source": "3e932801"
+  },
+  "b1-40-compounds/sections/2/title": {
+    "text": "L’infinitif comme nom",
+    "source": "f9d0a9ec"
+  },
+  "b1-40-compounds/sections/3/body": {
+    "text": "Avec un infinitif employé comme nom, [[beim]] veut dire « pendant », et [[zum]] « pour » :",
+    "source": "7697b415"
+  },
+  "b1-40-compounds/sections/3/phrases/0/translation": {
+    "text": "en conduisant",
+    "source": "55b0163b"
+  },
+  "b1-40-compounds/sections/3/phrases/1/translation": {
+    "text": "pour apprendre",
+    "source": "011298b1"
+  },
+  "b1-40-compounds/sections/3/title": {
+    "text": "beim et zum",
+    "source": "e6593527"
+  },
+  "b1-40-compounds/support/0/explanation": {
+    "text": "Le dernier mot, [[das Ticket]], décide.",
+    "source": "0ceeee92"
+  },
+  "b1-40-compounds/support/0/prompt": {
+    "text": "Quel est l’article de [[Zugticket]] ([[der Zug + das Ticket]]) ?",
+    "source": "e6228a94"
+  },
+  "b1-40-compounds/support/1/explanation": {
+    "text": "[[Verkehr + s + Schild]] : panneau de signalisation.",
+    "source": "0a742e5c"
+  },
+  "b1-40-compounds/support/1/prompt": {
+    "text": "Forme le mot composé avec [[-s-]] : [[der Verkehr + das Schild → das ___]]",
+    "source": "a66b841f"
+  },
+  "b1-40-compounds/support/10/explanation": {
+    "text": "pendant : [[beim]].",
+    "source": "dc5c4a81"
+  },
+  "b1-40-compounds/support/10/translation": {
+    "text": "On ne parle pas la bouche pleine en mangeant.",
+    "source": "9db2f7e4"
+  },
+  "b1-40-compounds/support/11/explanation": {
+    "text": "Pour le but : [[zum Schreiben]].",
+    "source": "51a7b583"
+  },
+  "b1-40-compounds/support/11/translation": {
+    "text": "Tu as de quoi écrire ?",
+    "source": "275d09d0"
+  },
+  "b1-40-compounds/support/12/explanation": {
+    "text": "[[beim]] = pendant, en (faisant).",
+    "source": "9012f534"
+  },
+  "b1-40-compounds/support/12/prompt": {
+    "text": "Que veut dire [[beim Arbeiten]] ?",
+    "source": "5b752e7a"
+  },
+  "b1-40-compounds/support/13/explanation": {
+    "text": "[[bei + dem = beim]] + infinitif employé comme nom.",
+    "source": "08e4458e"
+  },
+  "b1-40-compounds/support/13/prompt": {
+    "text": "Complète : [[Sie hat sich ___ Kochen verbrannt.]] (en, pendant)",
+    "source": "c0f88fd9"
+  },
+  "b1-40-compounds/support/14/explanation": {
+    "text": "Le but : [[zum]] + infinitif employé comme nom.",
+    "source": "97f93138"
+  },
+  "b1-40-compounds/support/14/prompt": {
+    "text": "Complète : [[Wir gehen in den Park, ___.]] (le but)",
+    "source": "cbe820d9"
+  },
+  "b1-40-compounds/support/2/answer": {
+    "text": "un deux-roues à moteur",
+    "source": "27346863"
+  },
+  "b1-40-compounds/support/2/distractors/0": {
+    "text": "un moteur de vélo",
+    "source": "8b7afead"
+  },
+  "b1-40-compounds/support/2/distractors/1": {
+    "text": "un magasin de vélos",
+    "source": "b7ccf07f"
+  },
+  "b1-40-compounds/support/2/explanation": {
+    "text": "Le dernier mot, [[das Rad]], dit ce qu’est la chose.",
+    "source": "5d32bc93"
+  },
+  "b1-40-compounds/support/2/prompt": {
+    "text": "Qu’est-ce que [[das Motorrad]] ?",
+    "source": "82c1a4e4"
+  },
+  "b1-40-compounds/support/3/explanation": {
+    "text": "Après [[-ung]], on ajoute [[-s-]], et l’article vient de [[der Artikel]].",
+    "source": "b4006f0a"
+  },
+  "b1-40-compounds/support/3/prompt": {
+    "text": "Quel mot est correct ?",
+    "source": "d8d3c487"
+  },
+  "b1-40-compounds/support/4/explanation": {
+    "text": "[[das Auto + der Schlüssel]] : l’article est [[der]].",
+    "source": "f23e1dd9"
+  },
+  "b1-40-compounds/support/4/translation": {
+    "text": "Où est la clé de la voiture ?",
+    "source": "c7f0c228"
+  },
+  "b1-40-compounds/support/5/explanation": {
+    "text": "L’infinitif employé comme nom est toujours neutre : [[das Rauchen]].",
+    "source": "9e8f029f"
+  },
+  "b1-40-compounds/support/5/translation": {
+    "text": "Fumer nuit à la santé.",
+    "source": "75222921"
+  },
+  "b1-40-compounds/support/6/explanation": {
+    "text": "Neutre et avec une majuscule.",
+    "source": "895d3424"
+  },
+  "b1-40-compounds/support/6/prompt": {
+    "text": "Quel est le nom formé à partir de [[lesen]] ?",
+    "source": "a990c05b"
+  },
+  "b1-40-compounds/support/7/explanation": {
+    "text": "[[das Reisen]] : le fait de voyager, avec une majuscule.",
+    "source": "cb900c53"
+  },
+  "b1-40-compounds/support/7/prompt": {
+    "text": "Transforme l’infinitif en nom : [[reisen → das ___]]",
+    "source": "43138ee0"
+  },
+  "b1-40-compounds/support/8/explanation": {
+    "text": "Ici, [[Schwimmen]] est un nom : la natation.",
+    "source": "90da8cc8"
+  },
+  "b1-40-compounds/support/8/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "06f18fec"
+  },
+  "b1-40-compounds/support/9/explanation": {
+    "text": "[[langes Sitzen]] : neutre sans article, donc l’adjectif prend [[-es]].",
+    "source": "e6b2159e"
+  },
+  "b1-40-compounds/support/9/translation": {
+    "text": "Rester longtemps assis n’est pas bon pour le dos.",
+    "source": "fcbd542d"
+  },
   "b1-40-compounds/title": {
     "text": "Transports durables : les mots composés",
     "source": "2660bf96"
+  },
+  "word/das Carsharing/exampleTranslation": {
+    "text": "Avec l’autopartage, on n’a pas besoin de sa propre voiture.",
+    "source": "0399745f"
+  },
+  "word/das Carsharing/meaning": {
+    "text": "l’autopartage",
+    "source": "40fafa17"
+  },
+  "word/das Elektroauto/exampleTranslation": {
+    "text": "La voiture électrique est très silencieuse.",
+    "source": "4936103d"
+  },
+  "word/das Elektroauto/meaning": {
+    "text": "la voiture électrique",
+    "source": "ba645978"
+  },
+  "word/das Lastenrad/exampleTranslation": {
+    "text": "Elle emmène les enfants à l’école en vélo cargo.",
+    "source": "98d171af"
+  },
+  "word/das Lastenrad/meaning": {
+    "text": "le vélo cargo",
+    "source": "049297e8"
+  },
+  "word/das Radfahren/exampleTranslation": {
+    "text": "Faire du vélo est bon pour la santé et pas cher.",
+    "source": "9768f1da"
+  },
+  "word/das Radfahren/meaning": {
+    "text": "le vélo (l’activité)",
+    "source": "a577636f"
+  },
+  "word/das Tempolimit/exampleTranslation": {
+    "text": "Il y a une limitation de vitesse sur cette route.",
+    "source": "d465e135"
+  },
+  "word/das Tempolimit/meaning": {
+    "text": "la limitation de vitesse",
+    "source": "3bdcd855"
+  },
+  "word/das Verkehrsmittel/exampleTranslation": {
+    "text": "Quel moyen de transport préfères-tu ?",
+    "source": "eb5aab15"
+  },
+  "word/das Verkehrsmittel/meaning": {
+    "text": "le moyen de transport",
+    "source": "6b0cfa59"
+  },
+  "word/der Abgaswert/exampleTranslation": {
+    "text": "Les émissions de la voiture sont trop élevées.",
+    "source": "430f5bdb"
+  },
+  "word/der Abgaswert/meaning": {
+    "text": "le taux d’émission (gaz d’échappement)",
+    "source": "69c8557f"
+  },
+  "word/der Berufsverkehr/exampleTranslation": {
+    "text": "Aux heures de pointe, on est souvent dans les embouteillages.",
+    "source": "8326656b"
+  },
+  "word/der Berufsverkehr/meaning": {
+    "text": "la circulation aux heures de pointe",
+    "source": "e43657fb"
+  },
+  "word/der Fahrradweg/exampleTranslation": {
+    "text": "Il est interdit de se garer sur la piste cyclable.",
+    "source": "4047b5a1"
+  },
+  "word/der Fahrradweg/meaning": {
+    "text": "la piste cyclable",
+    "source": "3ce12a86"
+  },
+  "word/der Fernverkehr/exampleTranslation": {
+    "text": "Dans les trains longue distance, il faut réserver sa place.",
+    "source": "e9f4ba7b"
+  },
+  "word/der Fernverkehr/meaning": {
+    "text": "les transports longue distance",
+    "source": "1738c76e"
+  },
+  "word/der Nahverkehr/exampleTranslation": {
+    "text": "Les transports en commun de cette ville sont très bons.",
+    "source": "37ca92dc"
+  },
+  "word/der Nahverkehr/meaning": {
+    "text": "les transports urbains et régionaux",
+    "source": "205004f0"
+  },
+  "word/der Umstieg/exampleTranslation": {
+    "text": "Passer au vélo a été facile pour moi.",
+    "source": "79297826"
+  },
+  "word/der Umstieg/meaning": {
+    "text": "le changement, le passage (à un autre transport)",
+    "source": "f88f119a"
+  },
+  "word/die Fahrbahn/exampleTranslation": {
+    "text": "Il y avait un arbre sur la chaussée.",
+    "source": "5df04db4"
+  },
+  "word/die Fahrbahn/meaning": {
+    "text": "la chaussée",
+    "source": "3cef34a8"
+  },
+  "word/die Fahrgemeinschaft/exampleTranslation": {
+    "text": "Je vais au travail en covoiturage.",
+    "source": "96b0fcc3"
+  },
+  "word/die Fahrgemeinschaft/meaning": {
+    "text": "le covoiturage (régulier)",
+    "source": "ed57d232"
+  },
+  "word/die Ladestation/exampleTranslation": {
+    "text": "On peut recharger deux voitures à la borne.",
+    "source": "12d7571f"
+  },
+  "word/die Ladestation/meaning": {
+    "text": "la borne de recharge",
+    "source": "b8f07278"
+  },
+  "word/die Mitfahrgelegenheit/exampleTranslation": {
+    "text": "Je cherche un covoiturage pour Essen.",
+    "source": "80c98f5e"
+  },
+  "word/die Mitfahrgelegenheit/meaning": {
+    "text": "la place en covoiturage (pour un voyage)",
+    "source": "ba1c8407"
+  },
+  "word/die Monatskarte/exampleTranslation": {
+    "text": "Avec la carte mensuelle, je voyage pour moins cher.",
+    "source": "853632e9"
+  },
+  "word/die Monatskarte/meaning": {
+    "text": "l’abonnement mensuel, la carte mensuelle",
+    "source": "c254af12"
+  },
+  "word/überholen/exampleTranslation": {
+    "text": "Il est interdit de doubler ici.",
+    "source": "2e5b9a9e"
+  },
+  "word/überholen/meaning": {
+    "text": "dépasser, doubler",
+    "source": "1857ce9a"
   }
 }

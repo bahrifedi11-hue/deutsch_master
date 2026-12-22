@@ -1,6 +1,414 @@
 {
+  "b1-09-adjective-endings/examples/0/translation": {
+    "text": "Mon nouveau chef est quelqu’un d’honnête.",
+    "source": "2ce25d89"
+  },
+  "b1-09-adjective-endings/examples/1/translation": {
+    "text": "C’est le bureau du collègue sympathique.",
+    "source": "90c3ab1b"
+  },
+  "b1-09-adjective-endings/examples/2/translation": {
+    "text": "Elle a un frère drôle et intelligent.",
+    "source": "749d55ee"
+  },
+  "b1-09-adjective-endings/examples/3/translation": {
+    "text": "On n’apprend pas bien quand on est de mauvaise humeur.",
+    "source": "aeabfb1e"
+  },
+  "b1-09-adjective-endings/examples/4/translation": {
+    "text": "À cause du mauvais temps, nous sommes restés à la maison.",
+    "source": "61ac2bd5"
+  },
+  "b1-09-adjective-endings/exercises/0/explanation": {
+    "text": "Au Genitiv, après [[meines]], l’adjectif prend toujours [[-en]].",
+    "source": "bf11e197"
+  },
+  "b1-09-adjective-endings/exercises/0/translation": {
+    "text": "C’est la fille de mon nouveau chef.",
+    "source": "2efc3e1d"
+  },
+  "b1-09-adjective-endings/exercises/1/explanation": {
+    "text": "[[ein]] ne montre pas le masculin, c’est donc l’adjectif qui le montre : [[ein ruhiger Mensch]].",
+    "source": "16218b7c"
+  },
+  "b1-09-adjective-endings/exercises/1/translation": {
+    "text": "C’est quelqu’un de calme.",
+    "source": "39f4fa2b"
+  },
+  "b1-09-adjective-endings/exercises/2/explanation": {
+    "text": "Masculin à l’Akkusativ : [[einen geduldigen Lehrer]].",
+    "source": "a009c05b"
+  },
+  "b1-09-adjective-endings/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-09-adjective-endings/exercises/3/explanation": {
+    "text": "[[die alte Frau]] après [[die]] : [[-e]]. Et [[ein gutes Herz]] est neutre : [[-es]].",
+    "source": "782562ee"
+  },
+  "b1-09-adjective-endings/exercises/3/translation": {
+    "text": "La vieille dame a bon cœur.",
+    "source": "def35f32"
+  },
+  "b1-09-adjective-endings/exercises/4/explanation": {
+    "text": "Pluriel au Dativ après [[den]] : [[-en]].",
+    "source": "46733b1c"
+  },
+  "b1-09-adjective-endings/exercises/4/prompt": {
+    "text": "Complète : [[Wir sprechen mit den ___ Nachbarn.]] (nett)",
+    "source": "61f0fc10"
+  },
+  "b1-09-adjective-endings/quiz/0/translation": {
+    "text": "La jeune professeure a une voix douce.",
+    "source": "a7a34a0f"
+  },
+  "b1-09-adjective-endings/quiz/1/translation": {
+    "text": "Elle est mariée avec un homme aimable.",
+    "source": "db178c04"
+  },
+  "b1-09-adjective-endings/quiz/2/prompt": {
+    "text": "Complète : [[Das ist ein ___ Kind.]]",
+    "source": "5e177a4c"
+  },
+  "b1-09-adjective-endings/quiz/3/translation": {
+    "text": "J’aime les gens qui ont de l’humour.",
+    "source": "9313484e"
+  },
+  "b1-09-adjective-endings/quiz/4/translation": {
+    "text": "Malgré le mauvais temps, il était de bonne humeur.",
+    "source": "045ad327"
+  },
+  "b1-09-adjective-endings/sections/0/body": {
+    "text": "Deux terminaisons seulement : [[-e]] et [[-en]]. On met [[-e]] au Nominativ singulier, et à l’Akkusativ au féminin et au neutre. Partout ailleurs, [[-en]] :",
+    "source": "ba7bab65"
+  },
+  "b1-09-adjective-endings/sections/0/phrases/1/translation": {
+    "text": "Akkusativ masculin",
+    "source": "f7d56943"
+  },
+  "b1-09-adjective-endings/sections/0/title": {
+    "text": "Après der / die / das",
+    "source": "ad616f42"
+  },
+  "b1-09-adjective-endings/sections/1/body": {
+    "text": "Quand [[ein]] ne montre pas le genre du nom, c’est l’adjectif qui le montre. Dans les autres cas, [[-en]] :",
+    "source": "2d97fd24"
+  },
+  "b1-09-adjective-endings/sections/1/phrases/0/translation": {
+    "text": "masculin au Nominativ",
+    "source": "9bd328ac"
+  },
+  "b1-09-adjective-endings/sections/1/phrases/1/translation": {
+    "text": "neutre au Nominativ et à l’Akkusativ",
+    "source": "9ae48277"
+  },
+  "b1-09-adjective-endings/sections/1/phrases/2/translation": {
+    "text": "féminin au Nominativ et à l’Akkusativ",
+    "source": "4fa70d87"
+  },
+  "b1-09-adjective-endings/sections/1/phrases/3/translation": {
+    "text": "avec un homme sympathique (Dativ) · d’un homme sympathique (Genitiv)",
+    "source": "ad591611"
+  },
+  "b1-09-adjective-endings/sections/1/title": {
+    "text": "Après ein / kein / mein",
+    "source": "d9fa1acd"
+  },
+  "b1-09-adjective-endings/sections/2/body": {
+    "text": "L’adjectif prend la terminaison de l’article : [[frischer Kaffee]] (comme [[der]]), [[kaltes Wasser]] (comme [[das]]), [[mit großer Freude]] (comme [[der]] au Dativ), [[nette Leute]] (comme [[die]]).\nException : au Genitiv masculin et neutre, on met [[-en]] : [[trotz starken Regens]].",
+    "source": "99048f0a"
+  },
+  "b1-09-adjective-endings/sections/2/title": {
+    "text": "Sans article",
+    "source": "ee7d8e35"
+  },
+  "b1-09-adjective-endings/sections/3/body": {
+    "text": "Deux adjectifs qui se suivent prennent la même terminaison : [[ein großer, geduldiger Lehrer]], [[mit einer ruhigen, freundlichen Stimme]].",
+    "source": "74c5c79a"
+  },
+  "b1-09-adjective-endings/sections/3/title": {
+    "text": "Deux adjectifs ensemble",
+    "source": "120d54b0"
+  },
+  "b1-09-adjective-endings/support/0/explanation": {
+    "text": "Après [[des]], l’adjectif prend [[-en]].",
+    "source": "1c2082f8"
+  },
+  "b1-09-adjective-endings/support/0/translation": {
+    "text": "La voiture du vieux voisin est en panne.",
+    "source": "66200b88"
+  },
+  "b1-09-adjective-endings/support/1/explanation": {
+    "text": "Nominativ après [[der]] : [[-e]].",
+    "source": "21557509"
+  },
+  "b1-09-adjective-endings/support/1/translation": {
+    "text": "Le collègue sympathique aide tout le monde.",
+    "source": "4e6497e5"
+  },
+  "b1-09-adjective-endings/support/10/explanation": {
+    "text": "Au pluriel sans article, on met la terminaison de [[die]] : [[-e]].",
+    "source": "bf0d71b4"
+  },
+  "b1-09-adjective-endings/support/10/translation": {
+    "text": "On a toujours plaisir à voir des gens sympathiques.",
+    "source": "54c0e51a"
+  },
+  "b1-09-adjective-endings/support/11/explanation": {
+    "text": "[[das Wetter]] au Dativ sans article : la terminaison de [[dem]], c’est-à-dire [[-em]].",
+    "source": "7f71a55e"
+  },
+  "b1-09-adjective-endings/support/11/translation": {
+    "text": "Quand il fait beau, nous nous installons dans le jardin.",
+    "source": "5dfd7e7e"
+  },
+  "b1-09-adjective-endings/support/12/explanation": {
+    "text": "[[der Tee]] à l’Akkusativ sans article : la terminaison de [[den]], c’est-à-dire [[-en]].",
+    "source": "c7f346dd"
+  },
+  "b1-09-adjective-endings/support/12/prompt": {
+    "text": "Complète : [[Ich trinke gern ___ Tee.]]",
+    "source": "ce06ec39"
+  },
+  "b1-09-adjective-endings/support/13/explanation": {
+    "text": "[[die Geduld]] au Dativ sans article : la terminaison de [[der]], c’est-à-dire [[-er]].",
+    "source": "e989043a"
+  },
+  "b1-09-adjective-endings/support/13/prompt": {
+    "text": "Complète : [[Er arbeitet mit ___ Geduld.]] (groß)",
+    "source": "65b84245"
+  },
+  "b1-09-adjective-endings/support/14/answer": {
+    "text": "Il prend la terminaison de l’article",
+    "source": "2287e844"
+  },
+  "b1-09-adjective-endings/support/14/distractors/0": {
+    "text": "Il prend toujours [[-en]]",
+    "source": "ee71bb61"
+  },
+  "b1-09-adjective-endings/support/14/distractors/1": {
+    "text": "Il reste sans terminaison",
+    "source": "d1c85804"
+  },
+  "b1-09-adjective-endings/support/14/explanation": {
+    "text": "Comme [[das Wasser → kaltes Wasser]] : la terminaison [[-es]] vient de [[das]].",
+    "source": "4c018345"
+  },
+  "b1-09-adjective-endings/support/14/prompt": {
+    "text": "Que fait l’adjectif quand il n’y a pas d’article ?",
+    "source": "e018a357"
+  },
+  "b1-09-adjective-endings/support/2/explanation": {
+    "text": "Féminin à l’Akkusativ après [[die]] : [[-e]].",
+    "source": "4dfb5381"
+  },
+  "b1-09-adjective-endings/support/2/prompt": {
+    "text": "Complète : [[Ich mag die ___ Frau.]]",
+    "source": "50d1af41"
+  },
+  "b1-09-adjective-endings/support/3/explanation": {
+    "text": "Dativ après [[dem]] : [[-en]].",
+    "source": "378d66f7"
+  },
+  "b1-09-adjective-endings/support/3/prompt": {
+    "text": "Complète : [[Sie sitzt neben dem ___ Mann.]] (klein)",
+    "source": "ae4e6719"
+  },
+  "b1-09-adjective-endings/support/4/explanation": {
+    "text": "Pluriel au Genitiv après [[der]] : [[-en]].",
+    "source": "3b8485a6"
+  },
+  "b1-09-adjective-endings/support/4/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-09-adjective-endings/support/5/explanation": {
+    "text": "Féminin à l’Akkusativ après [[eine]] : [[-e]].",
+    "source": "19e18f24"
+  },
+  "b1-09-adjective-endings/support/5/translation": {
+    "text": "Il a une belle voix.",
+    "source": "b060bcc3"
+  },
+  "b1-09-adjective-endings/support/6/explanation": {
+    "text": "[[der Plan]] est masculin : [[kein guter Plan]].",
+    "source": "cb5567df"
+  },
+  "b1-09-adjective-endings/support/6/translation": {
+    "text": "Ce n’est pas un bon plan.",
+    "source": "168b8b47"
+  },
+  "b1-09-adjective-endings/support/7/explanation": {
+    "text": "Masculin à l’Akkusativ : [[einen großen Hund]].",
+    "source": "d2d89bf7"
+  },
+  "b1-09-adjective-endings/support/7/prompt": {
+    "text": "Complète : [[Wir haben einen ___ Hund.]] (groß)",
+    "source": "4366607b"
+  },
+  "b1-09-adjective-endings/support/8/explanation": {
+    "text": "Genitiv après [[eines]] : toujours [[-en]].",
+    "source": "6fe0cb5a"
+  },
+  "b1-09-adjective-endings/support/8/prompt": {
+    "text": "Complète : [[der Rat ___]]",
+    "source": "636a4db0"
+  },
+  "b1-09-adjective-endings/support/9/explanation": {
+    "text": "[[mein]] et [[ein]] ne montrent pas le masculin, donc les deux adjectifs prennent [[-er]].",
+    "source": "fb9af657"
+  },
+  "b1-09-adjective-endings/support/9/translation": {
+    "text": "Mon petit frère est un élève paresseux.",
+    "source": "aa2490c9"
+  },
   "b1-09-adjective-endings/title": {
     "text": "Caractère et personnalité : toutes les terminaisons de l’adjectif",
     "source": "9cdf7c81"
+  },
+  "word/aufmerksam/exampleTranslation": {
+    "text": "Les élèves attentifs posent beaucoup de questions.",
+    "source": "44ba4765"
+  },
+  "word/aufmerksam/meaning": {
+    "text": "attentif",
+    "source": "13922fb6"
+  },
+  "word/bescheiden/exampleTranslation": {
+    "text": "Malgré son succès, elle est restée modeste.",
+    "source": "4877e3ac"
+  },
+  "word/bescheiden/meaning": {
+    "text": "modeste",
+    "source": "20061640"
+  },
+  "word/chaotisch/exampleTranslation": {
+    "text": "Dans sa chambre en désordre, il ne trouve rien.",
+    "source": "3fa9fd0f"
+  },
+  "word/chaotisch/meaning": {
+    "text": "désordonné, chaotique",
+    "source": "e277b53a"
+  },
+  "word/der Wesenszug/exampleTranslation": {
+    "text": "La patience est un beau trait de caractère.",
+    "source": "10497a73"
+  },
+  "word/der Wesenszug/meaning": {
+    "text": "le trait de caractère",
+    "source": "9bc8ea00"
+  },
+  "word/ehrgeizig/exampleTranslation": {
+    "text": "Ma sœur, qui est ambitieuse, veut devenir médecin.",
+    "source": "d963a0d3"
+  },
+  "word/ehrgeizig/meaning": {
+    "text": "ambitieux",
+    "source": "50313a54"
+  },
+  "word/eitel/exampleTranslation": {
+    "text": "Il est coquet et passe une heure devant le miroir tous les matins.",
+    "source": "57193997"
+  },
+  "word/eitel/meaning": {
+    "text": "vaniteux, coquet",
+    "source": "a865ba1d"
+  },
+  "word/empfindlich/exampleTranslation": {
+    "text": "Fais attention, il est très sensible.",
+    "source": "33f0f2c9"
+  },
+  "word/empfindlich/meaning": {
+    "text": "sensible, susceptible",
+    "source": "12292d59"
+  },
+  "word/feige/exampleTranslation": {
+    "text": "Il a été lâche et n’a pas dit la vérité.",
+    "source": "0fdade56"
+  },
+  "word/feige/meaning": {
+    "text": "lâche",
+    "source": "34e33fbb"
+  },
+  "word/gelassen/exampleTranslation": {
+    "text": "Même stressée, elle reste calme.",
+    "source": "ef44f65e"
+  },
+  "word/gelassen/meaning": {
+    "text": "calme, serein",
+    "source": "f3597795"
+  },
+  "word/gesellig/exampleTranslation": {
+    "text": "Oncle Karl est quelqu’un de sociable.",
+    "source": "b150b47a"
+  },
+  "word/gesellig/meaning": {
+    "text": "sociable",
+    "source": "83796f05"
+  },
+  "word/humorvoll/exampleTranslation": {
+    "text": "Elle a épousé un homme plein d’humour.",
+    "source": "4ad1004a"
+  },
+  "word/humorvoll/meaning": {
+    "text": "plein d’humour",
+    "source": "670ef818"
+  },
+  "word/launisch/exampleTranslation": {
+    "text": "C’est dur de travailler avec un chef lunatique.",
+    "source": "5f8b95ca"
+  },
+  "word/launisch/meaning": {
+    "text": "lunatique, d’humeur changeante",
+    "source": "948b43f6"
+  },
+  "word/misstrauisch/exampleTranslation": {
+    "text": "Ne sois pas si méfiant, il ne te veut que du bien !",
+    "source": "cee8458f"
+  },
+  "word/misstrauisch/meaning": {
+    "text": "méfiant",
+    "source": "28511f06"
+  },
+  "word/nachtragend/exampleTranslation": {
+    "text": "Je me suis excusé, mais il est rancunier.",
+    "source": "0f8f6f93"
+  },
+  "word/nachtragend/meaning": {
+    "text": "rancunier",
+    "source": "21dc7e52"
+  },
+  "word/stur/exampleTranslation": {
+    "text": "Mon frère est têtu et n’écoute personne.",
+    "source": "9804e766"
+  },
+  "word/stur/meaning": {
+    "text": "têtu",
+    "source": "ad577d13"
+  },
+  "word/tapfer/exampleTranslation": {
+    "text": "L’enfant courageux n’a pas pleuré chez le médecin.",
+    "source": "2b6c2a61"
+  },
+  "word/tapfer/meaning": {
+    "text": "courageux",
+    "source": "00ca02cb"
+  },
+  "word/warmherzig/exampleTranslation": {
+    "text": "Notre voisine au grand cœur cuisine souvent pour tout le monde.",
+    "source": "50bc35eb"
+  },
+  "word/warmherzig/meaning": {
+    "text": "chaleureux, au grand cœur",
+    "source": "536d2e99"
+  },
+  "word/zurückhaltend/exampleTranslation": {
+    "text": "Au début, le nouveau collègue était très réservé.",
+    "source": "7e333e0d"
+  },
+  "word/zurückhaltend/meaning": {
+    "text": "réservé",
+    "source": "41e2e48e"
   }
 }

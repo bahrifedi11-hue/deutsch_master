@@ -1,6 +1,406 @@
 {
+  "b1-34-past-subjunctive/examples/0/translation": {
+    "text": "Si je m’étais levé plus tôt, je n’aurais pas raté le bus.",
+    "source": "7768d49a"
+  },
+  "b1-34-past-subjunctive/examples/1/translation": {
+    "text": "Sans ton aide, je n’y serais pas arrivé.",
+    "source": "e1e88d3f"
+  },
+  "b1-34-past-subjunctive/examples/2/translation": {
+    "text": "Je t’aurais aidé avec plaisir, mais j’étais malade.",
+    "source": "1547691f"
+  },
+  "b1-34-past-subjunctive/examples/3/translation": {
+    "text": "Nous aurions dû partir plus tôt.",
+    "source": "0c0f8aa5"
+  },
+  "b1-34-past-subjunctive/examples/4/translation": {
+    "text": "Si seulement j’étais resté à la maison !",
+    "source": "1384a32a"
+  },
+  "b1-34-past-subjunctive/exercises/0/explanation": {
+    "text": "[[wissen]] se conjugue avec [[haben]] au Perfekt : [[gewusst hätte]].",
+    "source": "4920766d"
+  },
+  "b1-34-past-subjunctive/exercises/0/translation": {
+    "text": "Si j’avais su cela, je ne serais pas venu.",
+    "source": "ea717bee"
+  },
+  "b1-34-past-subjunctive/exercises/1/explanation": {
+    "text": "[[bleiben]] avec [[sein]] : [[wären geblieben]].",
+    "source": "b55f5108"
+  },
+  "b1-34-past-subjunctive/exercises/1/translation": {
+    "text": "Nous serions bien restés plus longtemps, mais il était tard.",
+    "source": "5558e746"
+  },
+  "b1-34-past-subjunctive/exercises/2/explanation": {
+    "text": "Le regret sur le passé : [[hätte]] + infinitif + [[sollen]].",
+    "source": "7949c2bd"
+  },
+  "b1-34-past-subjunctive/exercises/2/prompt": {
+    "text": "Quelle phrase exprime un regret ?",
+    "source": "f8a9ea38"
+  },
+  "b1-34-past-subjunctive/exercises/3/explanation": {
+    "text": "[[gefragt hätte]] à la fin de la première partie, puis [[hätte]] juste après la virgule.",
+    "source": "57cd907d"
+  },
+  "b1-34-past-subjunctive/exercises/3/translation": {
+    "text": "S’il avait demandé, j’aurais aidé.",
+    "source": "a969d9c3"
+  },
+  "b1-34-past-subjunctive/exercises/4/explanation": {
+    "text": "Pour un regret ou un reproche : [[hättest … sagen sollen]].",
+    "source": "359ab58b"
+  },
+  "b1-34-past-subjunctive/exercises/4/prompt": {
+    "text": "Complète : [[Du hättest mir die Wahrheit sagen ___.]] (tu aurais dû)",
+    "source": "bc67a272"
+  },
+  "b1-34-past-subjunctive/quiz/0/translation": {
+    "text": "Sans les embouteillages, nous serions arrivés à l’heure.",
+    "source": "61ab0665"
+  },
+  "b1-34-past-subjunctive/quiz/1/translation": {
+    "text": "Je t’aurais appelé, mais ma batterie était vide.",
+    "source": "09a609b0"
+  },
+  "b1-34-past-subjunctive/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-34-past-subjunctive/quiz/3/prompt": {
+    "text": "Complète : [[Wir hätten ein Taxi ___.]] (nous aurions dû prendre)",
+    "source": "6e25c482"
+  },
+  "b1-34-past-subjunctive/quiz/4/translation": {
+    "text": "Tu n’aurais pas dû acheter la veste.",
+    "source": "197536e0"
+  },
+  "b1-34-past-subjunctive/sections/0/body": {
+    "text": "On imagine que le passé a été différent. On utilise [[hätte]] ou [[wäre]] + Partizip II.\nOn choisit [[hätte]] ou [[wäre]] selon la même règle qu’au Perfekt : [[ich habe gekauft → ich hätte gekauft]], [[ich bin gekommen → ich wäre gekommen]].",
+    "source": "557176d1"
+  },
+  "b1-34-past-subjunctive/sections/0/phrases/0/translation": {
+    "text": "J’aurais acheté la maison. (mais je ne l’ai pas achetée)",
+    "source": "2df9caa2"
+  },
+  "b1-34-past-subjunctive/sections/0/phrases/1/translation": {
+    "text": "Je serais venu plus tôt. (mais je ne suis pas venu)",
+    "source": "8a82d3fd"
+  },
+  "b1-34-past-subjunctive/sections/0/title": {
+    "text": "La forme",
+    "source": "8f398974"
+  },
+  "b1-34-past-subjunctive/sections/1/body": {
+    "text": "Le Konjunktiv II dans les deux parties.\nIci, on n’utilise pas [[würde]].",
+    "source": "5a01401d"
+  },
+  "b1-34-past-subjunctive/sections/1/phrases/0/translation": {
+    "text": "Si j’avais révisé, j’aurais réussi l’examen.",
+    "source": "46365aac"
+  },
+  "b1-34-past-subjunctive/sections/1/phrases/1/translation": {
+    "text": "S’il avait roulé plus lentement, rien ne serait arrivé.",
+    "source": "3571813a"
+  },
+  "b1-34-past-subjunctive/sections/1/title": {
+    "text": "La condition au passé",
+    "source": "1d11d292"
+  },
+  "b1-34-past-subjunctive/sections/2/body": {
+    "text": "Pour exprimer un regret, on dit [[hätte … sollen]]. Les deux infinitifs sont à la fin :",
+    "source": "e71b6cd4"
+  },
+  "b1-34-past-subjunctive/sections/2/phrases/0/translation": {
+    "text": "J’aurais dû réviser davantage.",
+    "source": "a0bbf1a3"
+  },
+  "b1-34-past-subjunctive/sections/2/phrases/1/translation": {
+    "text": "Tu aurais pu m’appeler.",
+    "source": "147c88df"
+  },
+  "b1-34-past-subjunctive/sections/2/title": {
+    "text": "Le regret",
+    "source": "1a31827d"
+  },
+  "b1-34-past-subjunctive/support/0/explanation": {
+    "text": "[[verpassen]] avec [[haben]] : [[hätte verpasst]].",
+    "source": "b889d67b"
+  },
+  "b1-34-past-subjunctive/support/0/translation": {
+    "text": "J’ai failli rater le train !",
+    "source": "ae6adef6"
+  },
+  "b1-34-past-subjunctive/support/1/explanation": {
+    "text": "[[fallen]] avec [[sein]] : [[wäre gefallen]].",
+    "source": "249c59c8"
+  },
+  "b1-34-past-subjunctive/support/1/translation": {
+    "text": "L’enfant a failli tomber.",
+    "source": "36052d8b"
+  },
+  "b1-34-past-subjunctive/support/10/explanation": {
+    "text": "Avec un verbe de modalité, deux infinitifs sont à la fin : [[mitnehmen sollen]].",
+    "source": "8c71ca7c"
+  },
+  "b1-34-past-subjunctive/support/10/translation": {
+    "text": "J’aurais dû emporter mon manteau.",
+    "source": "02958468"
+  },
+  "b1-34-past-subjunctive/support/11/explanation": {
+    "text": "Il était possible d’appeler, mais cela n’a pas été fait.",
+    "source": "2a4c8d41"
+  },
+  "b1-34-past-subjunctive/support/11/prompt": {
+    "text": "Que dit la personne ?",
+    "source": "30238257"
+  },
+  "b1-34-past-subjunctive/support/12/prompt": {
+    "text": "Complète : [[Wir hätten früher fragen ___.]] (nous aurions pu)",
+    "source": "f40ada2f"
+  },
+  "b1-34-past-subjunctive/support/13/explanation": {
+    "text": "Les deux infinitifs à la fin : [[fahren]], puis [[sollen]].",
+    "source": "81d6604e"
+  },
+  "b1-34-past-subjunctive/support/13/translation": {
+    "text": "Il aurait dû rouler plus lentement.",
+    "source": "6dfe1be3"
+  },
+  "b1-34-past-subjunctive/support/14/explanation": {
+    "text": "Avec les verbes de modalité, toujours [[hätte]], et avec [[ihr]] : [[hättet]].",
+    "source": "370ff819"
+  },
+  "b1-34-past-subjunctive/support/14/translation": {
+    "text": "Vous auriez dû nous prévenir !",
+    "source": "9c1cf116"
+  },
+  "b1-34-past-subjunctive/support/2/explanation": {
+    "text": "[[sein]] se conjugue avec [[sein]] au Perfekt : [[wäre gewesen]].",
+    "source": "af208155"
+  },
+  "b1-34-past-subjunctive/support/2/prompt": {
+    "text": "Complète : [[An deinem Geburtstag ___ ich gern dabei gewesen.]]",
+    "source": "ba59f604"
+  },
+  "b1-34-past-subjunctive/support/3/explanation": {
+    "text": "[[werden]] avec [[sein]] : [[wäre geworden]].",
+    "source": "1ef8a16a"
+  },
+  "b1-34-past-subjunctive/support/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-34-past-subjunctive/support/4/explanation": {
+    "text": "[[hätte]] est en deuxième position, et [[genommen]] à la fin.",
+    "source": "fc90319f"
+  },
+  "b1-34-past-subjunctive/support/4/translation": {
+    "text": "Je n’aurais jamais pris l’argent.",
+    "source": "0bdd33ab"
+  },
+  "b1-34-past-subjunctive/support/5/explanation": {
+    "text": "[[regnen]] avec [[haben]] : [[geregnet hätte]].",
+    "source": "6296b09c"
+  },
+  "b1-34-past-subjunctive/support/5/translation": {
+    "text": "S’il n’avait pas plu, nous aurions fait un barbecue.",
+    "source": "796bce23"
+  },
+  "b1-34-past-subjunctive/support/6/explanation": {
+    "text": "[[mitkommen]] avec [[sein]] : [[mitgekommen wärst]].",
+    "source": "0233794a"
+  },
+  "b1-34-past-subjunctive/support/6/translation": {
+    "text": "Si tu étais venu avec nous, tu aurais beaucoup ri.",
+    "source": "d9af5eba"
+  },
+  "b1-34-past-subjunctive/support/7/answer": {
+    "text": "Elle n’a pas lu la lettre et n’a pas répondu.",
+    "source": "a24e41a8"
+  },
+  "b1-34-past-subjunctive/support/7/distractors/0": {
+    "text": "Elle a lu la lettre et a répondu.",
+    "source": "90efbd04"
+  },
+  "b1-34-past-subjunctive/support/7/distractors/1": {
+    "text": "Elle a lu la lettre et n’a pas répondu.",
+    "source": "7b4b84bf"
+  },
+  "b1-34-past-subjunctive/support/7/explanation": {
+    "text": "On imagine le contraire de ce qui s’est passé.",
+    "source": "88d86087"
+  },
+  "b1-34-past-subjunctive/support/7/prompt": {
+    "text": "Que s’est-il passé en réalité ?",
+    "source": "e133a9f0"
+  },
+  "b1-34-past-subjunctive/support/8/explanation": {
+    "text": "[[haben]] au passé irréel : [[gehabt hätte]].",
+    "source": "463c1300"
+  },
+  "b1-34-past-subjunctive/support/8/prompt": {
+    "text": "Complète : [[Wenn ich mehr Geld gehabt ___, hätte ich das Rad gekauft.]]",
+    "source": "2e68c519"
+  },
+  "b1-34-past-subjunctive/support/9/explanation": {
+    "text": "[[hätte]] + Partizip II pour le passé.",
+    "source": "6064b2c9"
+  },
+  "b1-34-past-subjunctive/support/9/prompt": {
+    "text": "Quelle phrase parle du passé ?",
+    "source": "f7b02ffc"
+  },
   "b1-34-past-subjunctive/title": {
     "text": "Décisions et regrets : si j’avais fait …",
     "source": "8139cb21"
+  },
+  "word/ahnen/exampleTranslation": {
+    "text": "Personne ne pouvait s’en douter.",
+    "source": "03d0db5e"
+  },
+  "word/ahnen/meaning": {
+    "text": "se douter de, pressentir",
+    "source": "eab5f3d4"
+  },
+  "word/bereuen/exampleTranslation": {
+    "text": "Je ne regrette pas ma décision.",
+    "source": "ba568f3f"
+  },
+  "word/bereuen/meaning": {
+    "text": "regretter",
+    "source": "1a20eb4a"
+  },
+  "word/das Risiko/exampleTranslation": {
+    "text": "Le risque était trop grand pour moi.",
+    "source": "8accd81d"
+  },
+  "word/das Risiko/meaning": {
+    "text": "le risque",
+    "source": "6c1dd3a5"
+  },
+  "word/das Schicksal/exampleTranslation": {
+    "text": "Elle croit au destin.",
+    "source": "d025360f"
+  },
+  "word/das Schicksal/meaning": {
+    "text": "le destin",
+    "source": "a6f5e49c"
+  },
+  "word/der Irrtum/exampleTranslation": {
+    "text": "Excusez-moi, c’était une erreur.",
+    "source": "42a9ccd7"
+  },
+  "word/der Irrtum/meaning": {
+    "text": "l’erreur (de jugement), le malentendu",
+    "source": "e19f505e"
+  },
+  "word/der Vorwurf/exampleTranslation": {
+    "text": "Ne te fais pas de reproches !",
+    "source": "9194ff4d"
+  },
+  "word/der Vorwurf/meaning": {
+    "text": "le reproche",
+    "source": "b083327f"
+  },
+  "word/der Wendepunkt/exampleTranslation": {
+    "text": "Le déménagement a été un tournant dans sa vie.",
+    "source": "35a6c1c8"
+  },
+  "word/der Wendepunkt/meaning": {
+    "text": "le tournant",
+    "source": "419fb33a"
+  },
+  "word/der Zufall/exampleTranslation": {
+    "text": "Par hasard, j’ai rencontré un vieil ami.",
+    "source": "13f694b5"
+  },
+  "word/der Zufall/meaning": {
+    "text": "le hasard",
+    "source": "47e9cdbe"
+  },
+  "word/die Gelegenheit/exampleTranslation": {
+    "text": "C’était une bonne occasion de parler.",
+    "source": "a7c9c10c"
+  },
+  "word/die Gelegenheit/meaning": {
+    "text": "l’occasion",
+    "source": "a55e7766"
+  },
+  "word/die Konsequenz/exampleTranslation": {
+    "text": "Pense aux conséquences !",
+    "source": "3ffdcf6e"
+  },
+  "word/die Konsequenz/meaning": {
+    "text": "la conséquence (d’une décision)",
+    "source": "048cf93c"
+  },
+  "word/die Reue/exampleTranslation": {
+    "text": "Il n’a montré aucun remords devant le tribunal.",
+    "source": "31439f83"
+  },
+  "word/die Reue/meaning": {
+    "text": "le remords",
+    "source": "724c1f35"
+  },
+  "word/im Nachhinein/exampleTranslation": {
+    "text": "Après coup, on est toujours plus malin.",
+    "source": "e628d4b0"
+  },
+  "word/im Nachhinein/meaning": {
+    "text": "après coup",
+    "source": "abf7e00c"
+  },
+  "word/leichtsinnig/exampleTranslation": {
+    "text": "Rouler sans casque, c’est imprudent.",
+    "source": "95a776a2"
+  },
+  "word/leichtsinnig/meaning": {
+    "text": "imprudent",
+    "source": "41a01f85"
+  },
+  "word/riskieren/exampleTranslation": {
+    "text": "Pour le film, il a risqué tout son argent.",
+    "source": "3d01a9f4"
+  },
+  "word/riskieren/meaning": {
+    "text": "risquer",
+    "source": "b1ade920"
+  },
+  "word/rückblickend/exampleTranslation": {
+    "text": "Avec le recul, l’année a été très belle.",
+    "source": "8e0ea394"
+  },
+  "word/rückblickend/meaning": {
+    "text": "avec le recul",
+    "source": "82296024"
+  },
+  "word/vernünftig/exampleTranslation": {
+    "text": "C’était une décision raisonnable.",
+    "source": "4c1f081f"
+  },
+  "word/vernünftig/meaning": {
+    "text": "raisonnable",
+    "source": "2d064089"
+  },
+  "word/versäumen/exampleTranslation": {
+    "text": "Elle a manqué le premier jour.",
+    "source": "2e79baaf"
+  },
+  "word/versäumen/meaning": {
+    "text": "manquer, laisser passer",
+    "source": "96b6a299"
+  },
+  "word/vorwerfen/exampleTranslation": {
+    "text": "Elle lui reproche de ne jamais écouter.",
+    "source": "b3b596d1"
+  },
+  "word/vorwerfen/meaning": {
+    "text": "reprocher",
+    "source": "d2b04275"
   }
 }

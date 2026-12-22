@@ -1,6 +1,398 @@
 {
+  "b1-20-two-part-connectors/examples/0/translation": {
+    "text": "Le film est à la fois triste et drôle.",
+    "source": "bc3ba598"
+  },
+  "b1-20-two-part-connectors/examples/1/translation": {
+    "text": "Je n’ai ni le temps ni l’argent pour aller à l’opéra.",
+    "source": "1ee34c35"
+  },
+  "b1-20-two-part-connectors/examples/2/translation": {
+    "text": "Soit tu viens avec nous, soit tu restes à la maison.",
+    "source": "29554f63"
+  },
+  "b1-20-two-part-connectors/examples/3/translation": {
+    "text": "Non seulement elle peint des tableaux, mais elle écrit aussi des livres.",
+    "source": "c345539d"
+  },
+  "b1-20-two-part-connectors/examples/4/translation": {
+    "text": "Les billets sont chers, certes, mais les places sont très bonnes.",
+    "source": "141b3ad7"
+  },
+  "b1-20-two-part-connectors/exercises/0/explanation": {
+    "text": "Le connecteur double est [[weder … noch]].",
+    "source": "be1ee5dc"
+  },
+  "b1-20-two-part-connectors/exercises/0/translation": {
+    "text": "Il ne parle ni anglais ni français.",
+    "source": "bd55d9c9"
+  },
+  "b1-20-two-part-connectors/exercises/1/explanation": {
+    "text": "Avec [[oder]], on utilise [[entweder]].",
+    "source": "b60ae3d2"
+  },
+  "b1-20-two-part-connectors/exercises/1/translation": {
+    "text": "Nous y allons soit en bus, soit en train.",
+    "source": "c889382f"
+  },
+  "b1-20-two-part-connectors/exercises/2/explanation": {
+    "text": "[[sowohl … als auch]] : les deux à la fois.",
+    "source": "3892d80d"
+  },
+  "b1-20-two-part-connectors/exercises/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-20-two-part-connectors/exercises/3/explanation": {
+    "text": "[[nicht nur]] devant le premier adjectif, et [[sondern auch]] après la virgule.",
+    "source": "d801f6b6"
+  },
+  "b1-20-two-part-connectors/exercises/3/translation": {
+    "text": "La pièce était non seulement longue, mais aussi ennuyeuse.",
+    "source": "ec65ab9b"
+  },
+  "b1-20-two-part-connectors/exercises/4/explanation": {
+    "text": "[[zwar … aber]] : on admet un point, puis on dit ce qui s’y oppose.",
+    "source": "f01d01e8"
+  },
+  "b1-20-two-part-connectors/exercises/4/prompt": {
+    "text": "Complète : [[Die Wohnung ist zwar klein, ___ schön.]]",
+    "source": "d401b2a2"
+  },
+  "b1-20-two-part-connectors/quiz/0/translation": {
+    "text": "Elle est à la fois peintre et musicienne.",
+    "source": "c3057f24"
+  },
+  "b1-20-two-part-connectors/quiz/1/translation": {
+    "text": "Je ne mange ni viande ni poisson.",
+    "source": "7ae55586"
+  },
+  "b1-20-two-part-connectors/quiz/2/translation": {
+    "text": "Le musée est petit, certes, mais très intéressant.",
+    "source": "ebefee74"
+  },
+  "b1-20-two-part-connectors/quiz/3/prompt": {
+    "text": "Complète : [[Er kann nicht nur singen, ___ tanzen.]]",
+    "source": "415aabdc"
+  },
+  "b1-20-two-part-connectors/quiz/4/translation": {
+    "text": "Soit nous y allons aujourd’hui, soit nous y allons demain.",
+    "source": "7590d779"
+  },
+  "b1-20-two-part-connectors/sections/0/phrases/0/translation": {
+    "text": "les deux (à la fois ceci et cela)",
+    "source": "99a4d485"
+  },
+  "b1-20-two-part-connectors/sections/0/phrases/1/translation": {
+    "text": "non seulement … mais aussi",
+    "source": "c789343c"
+  },
+  "b1-20-two-part-connectors/sections/0/title": {
+    "text": "Réunir deux choses",
+    "source": "d65200fd"
+  },
+  "b1-20-two-part-connectors/sections/1/body": {
+    "text": "[[Er mag weder Opern noch Ballett.]] Après [[weder … noch]], on n’utilise ni [[nicht]] ni [[kein]].\n[[Wir gehen entweder ins Theater oder ins Konzert.]]",
+    "source": "92a69ca1"
+  },
+  "b1-20-two-part-connectors/sections/1/phrases/0/translation": {
+    "text": "ni ceci ni cela",
+    "source": "3a097e70"
+  },
+  "b1-20-two-part-connectors/sections/1/phrases/1/translation": {
+    "text": "soit l’un, soit l’autre",
+    "source": "ba3c2549"
+  },
+  "b1-20-two-part-connectors/sections/1/title": {
+    "text": "La négation et le choix",
+    "source": "b185d3d0"
+  },
+  "b1-20-two-part-connectors/sections/2/body": {
+    "text": "[[zwar …, aber]] (certes … mais) : on admet un point, puis on dit ce qui s’y oppose :\n[[Das Stück war zwar lang, aber spannend.]]",
+    "source": "b71edbba"
+  },
+  "b1-20-two-part-connectors/sections/2/title": {
+    "text": "L’opposition",
+    "source": "18a93f04"
+  },
+  "b1-20-two-part-connectors/sections/3/body": {
+    "text": "Si [[entweder]] ou [[zwar]] est en tête de phrase, le verbe vient juste après : [[Zwar war es teuer, aber es hat sich gelohnt.]]\nAprès [[noch]] aussi, le verbe vient tout de suite : [[Er hat weder angerufen, noch hat er geschrieben.]]\nMais [[oder]] et [[aber]] ne changent pas l’ordre des mots.",
+    "source": "fb1a82a7"
+  },
+  "b1-20-two-part-connectors/sections/3/title": {
+    "text": "Avec deux phrases complètes",
+    "source": "698bb5d7"
+  },
+  "b1-20-two-part-connectors/support/0/explanation": {
+    "text": "Avec [[als auch]], on utilise [[sowohl]].",
+    "source": "8d636a63"
+  },
+  "b1-20-two-part-connectors/support/0/translation": {
+    "text": "Le livre plaît aussi bien aux enfants qu’aux adultes.",
+    "source": "a144a3ef"
+  },
+  "b1-20-two-part-connectors/support/1/explanation": {
+    "text": "[[nicht nur … sondern auch]] : les deux sont vrais, et on insiste sur le second.",
+    "source": "e50088e9"
+  },
+  "b1-20-two-part-connectors/support/1/prompt": {
+    "text": "Quelle phrase veut dire « non seulement … mais aussi » ?",
+    "source": "39442138"
+  },
+  "b1-20-two-part-connectors/support/10/answer": {
+    "text": "Le concert lui a plu, bien qu’il ait été court.",
+    "source": "201e2dde"
+  },
+  "b1-20-two-part-connectors/support/10/distractors/0": {
+    "text": "Le concert ne lui a pas plu, parce qu’il était court.",
+    "source": "bf9284d9"
+  },
+  "b1-20-two-part-connectors/support/10/distractors/1": {
+    "text": "Le concert était long et merveilleux.",
+    "source": "c47b24fb"
+  },
+  "b1-20-two-part-connectors/support/10/explanation": {
+    "text": "L’avis important vient après [[aber]].",
+    "source": "6eb4400b"
+  },
+  "b1-20-two-part-connectors/support/10/prompt": {
+    "text": "Que dit la personne ?",
+    "source": "30238257"
+  },
+  "b1-20-two-part-connectors/support/11/explanation": {
+    "text": "[[zwar]] va avec [[aber]].",
+    "source": "0e695195"
+  },
+  "b1-20-two-part-connectors/support/11/translation": {
+    "text": "Il est jeune, certes, mais il a beaucoup d’expérience.",
+    "source": "6a55af5a"
+  },
+  "b1-20-two-part-connectors/support/12/explanation": {
+    "text": "certes … mais : [[zwar … aber]].",
+    "source": "2bb0a537"
+  },
+  "b1-20-two-part-connectors/support/12/prompt": {
+    "text": "Complète : [[Ich bin ___ müde, aber ich komme mit.]] (certes)",
+    "source": "e84c7054"
+  },
+  "b1-20-two-part-connectors/support/13/explanation": {
+    "text": "[[zwar]] en tête, puis le verbe ; après [[aber]], l’ordre est normal.",
+    "source": "412417d3"
+  },
+  "b1-20-two-part-connectors/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-20-two-part-connectors/support/14/explanation": {
+    "text": "[[zwar]] devant le premier adjectif, et [[aber]] après la virgule.",
+    "source": "9cb4ab11"
+  },
+  "b1-20-two-part-connectors/support/14/translation": {
+    "text": "Le chemin est long, certes, mais très beau.",
+    "source": "9e478663"
+  },
+  "b1-20-two-part-connectors/support/2/prompt": {
+    "text": "Complète : [[Sie hat nicht nur Talent, ___ auch Geduld.]]",
+    "source": "4d6e439b"
+  },
+  "b1-20-two-part-connectors/support/3/explanation": {
+    "text": "Le connecteur complet : [[nicht nur … sondern auch]].",
+    "source": "929c6693"
+  },
+  "b1-20-two-part-connectors/support/3/translation": {
+    "text": "Il travaille non seulement le jour, mais aussi la nuit.",
+    "source": "166599e2"
+  },
+  "b1-20-two-part-connectors/support/4/explanation": {
+    "text": "[[sowohl]] devant la première langue, et [[als auch]] devant la seconde.",
+    "source": "295ab839"
+  },
+  "b1-20-two-part-connectors/support/4/translation": {
+    "text": "Elle parle à la fois allemand et arabe.",
+    "source": "86d61b3b"
+  },
+  "b1-20-two-part-connectors/support/5/explanation": {
+    "text": "[[weder … noch]] : ni l’un ni l’autre.",
+    "source": "ea70652d"
+  },
+  "b1-20-two-part-connectors/support/5/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-20-two-part-connectors/support/6/explanation": {
+    "text": "La négation est déjà dans [[weder]], on n’ajoute donc ni [[nicht]] ni [[kein]].",
+    "source": "d37687cb"
+  },
+  "b1-20-two-part-connectors/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-20-two-part-connectors/support/7/explanation": {
+    "text": "Un choix entre deux choses avec [[oder]] : [[entweder]].",
+    "source": "18ae8696"
+  },
+  "b1-20-two-part-connectors/support/7/translation": {
+    "text": "Tu peux soit appeler, soit écrire un e-mail.",
+    "source": "c701fe4b"
+  },
+  "b1-20-two-part-connectors/support/8/prompt": {
+    "text": "Complète : [[Das ist weder gut ___ schlecht.]]",
+    "source": "5d06ba0f"
+  },
+  "b1-20-two-part-connectors/support/9/explanation": {
+    "text": "[[weder]] devant le premier mot, et [[noch]] devant le second.",
+    "source": "a36d6987"
+  },
+  "b1-20-two-part-connectors/support/9/translation": {
+    "text": "Il ne boit ni café ni thé.",
+    "source": "92a1b085"
+  },
   "b1-20-two-part-connectors/title": {
     "text": "Théâtre et arts : les connecteurs doubles",
     "source": "8308b039"
+  },
+  "word/das Gemälde/exampleTranslation": {
+    "text": "Le tableau a été vendu un million.",
+    "source": "5421a529"
+  },
+  "word/das Gemälde/meaning": {
+    "text": "le tableau, la peinture",
+    "source": "1c76fdb3"
+  },
+  "word/das Orchester/exampleTranslation": {
+    "text": "Quatre-vingts musiciens jouent dans l’orchestre.",
+    "source": "2dce0330"
+  },
+  "word/das Orchester/meaning": {
+    "text": "l’orchestre",
+    "source": "1174dd99"
+  },
+  "word/das Publikum/exampleTranslation": {
+    "text": "Le public a ri aux éclats.",
+    "source": "2a3dc699"
+  },
+  "word/das Publikum/meaning": {
+    "text": "le public",
+    "source": "45e9eb61"
+  },
+  "word/das Theaterstück/exampleTranslation": {
+    "text": "La pièce de théâtre parle de deux sœurs.",
+    "source": "00bee1f3"
+  },
+  "word/das Theaterstück/meaning": {
+    "text": "la pièce de théâtre",
+    "source": "e4f5f0e6"
+  },
+  "word/der Applaus/exampleTranslation": {
+    "text": "Après le concert, il y a eu de longs applaudissements.",
+    "source": "2f867198"
+  },
+  "word/der Applaus/meaning": {
+    "text": "les applaudissements",
+    "source": "dc5a8af2"
+  },
+  "word/der Künstler/exampleTranslation": {
+    "text": "L’artiste travaille dans une ancienne usine.",
+    "source": "e33665be"
+  },
+  "word/der Künstler/meaning": {
+    "text": "l’artiste (homme)",
+    "source": "cf7125e8"
+  },
+  "word/der Schauspieler/exampleTranslation": {
+    "text": "L’acteur a oublié son texte.",
+    "source": "e8bc86ca"
+  },
+  "word/der Schauspieler/meaning": {
+    "text": "l’acteur",
+    "source": "64775553"
+  },
+  "word/die Aufführung/exampleTranslation": {
+    "text": "La représentation a duré presque trois heures.",
+    "source": "44b4fa2b"
+  },
+  "word/die Aufführung/meaning": {
+    "text": "la représentation",
+    "source": "f836c91a"
+  },
+  "word/die Bühne/exampleTranslation": {
+    "text": "À la fin, tout le monde était sur scène.",
+    "source": "b69403ea"
+  },
+  "word/die Bühne/meaning": {
+    "text": "la scène (de théâtre)",
+    "source": "fa686467"
+  },
+  "word/die Künstlerin/exampleTranslation": {
+    "text": "L’artiste expose ses tableaux à Cologne.",
+    "source": "7e80cafd"
+  },
+  "word/die Künstlerin/meaning": {
+    "text": "l’artiste (femme)",
+    "source": "148097bb"
+  },
+  "word/die Oper/exampleTranslation": {
+    "text": "Nous avions des billets pour l’opéra.",
+    "source": "625eec8c"
+  },
+  "word/die Oper/meaning": {
+    "text": "l’opéra",
+    "source": "72c2e303"
+  },
+  "word/die Premiere/exampleTranslation": {
+    "text": "Beaucoup de journalistes sont venus à la première.",
+    "source": "7538da06"
+  },
+  "word/die Premiere/meaning": {
+    "text": "la première (d’un spectacle)",
+    "source": "871444ce"
+  },
+  "word/die Schauspielerin/exampleTranslation": {
+    "text": "L’actrice joue une vieille reine.",
+    "source": "80185afb"
+  },
+  "word/die Schauspielerin/meaning": {
+    "text": "l’actrice",
+    "source": "07cbc7e8"
+  },
+  "word/entweder … oder/exampleTranslation": {
+    "text": "On se voit soit aujourd’hui, soit demain.",
+    "source": "d43fe735"
+  },
+  "word/entweder … oder/meaning": {
+    "text": "soit … soit",
+    "source": "db1fff11"
+  },
+  "word/nicht nur … sondern auch/exampleTranslation": {
+    "text": "Il est non seulement gentil, mais aussi serviable.",
+    "source": "fa916f13"
+  },
+  "word/nicht nur … sondern auch/meaning": {
+    "text": "non seulement … mais aussi",
+    "source": "c789343c"
+  },
+  "word/sowohl … als auch/exampleTranslation": {
+    "text": "Elle aime à la fois le théâtre et le cinéma.",
+    "source": "62cae0f2"
+  },
+  "word/sowohl … als auch/meaning": {
+    "text": "à la fois … et, aussi bien … que",
+    "source": "bd683808"
+  },
+  "word/weder … noch/exampleTranslation": {
+    "text": "Je ne connais ni le film ni le livre.",
+    "source": "6b661c8c"
+  },
+  "word/weder … noch/meaning": {
+    "text": "ni … ni",
+    "source": "3a097e70"
+  },
+  "word/zwar … aber/exampleTranslation": {
+    "text": "Le tableau est ancien, certes, mais il n’a pas de valeur.",
+    "source": "132c0bb3"
+  },
+  "word/zwar … aber/meaning": {
+    "text": "certes … mais",
+    "source": "cff1eabf"
   }
 }

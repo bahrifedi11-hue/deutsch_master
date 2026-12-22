@@ -1,6 +1,402 @@
 {
+  "b1-35-advice/examples/0/translation": {
+    "text": "À ta place, je ferais une pause.",
+    "source": "e17c26bc"
+  },
+  "b1-35-advice/examples/1/translation": {
+    "text": "Vous ne devriez pas boire autant de café.",
+    "source": "fb6e3e19"
+  },
+  "b1-35-advice/examples/2/translation": {
+    "text": "Que dirais-tu d’un week-end de libre ?",
+    "source": "7af6e8a8"
+  },
+  "b1-35-advice/examples/3/translation": {
+    "text": "Il vaudrait mieux que tu éteignes ton portable.",
+    "source": "76d4bf80"
+  },
+  "b1-35-advice/examples/4/translation": {
+    "text": "Tu pourrais parler avec ton chef.",
+    "source": "6d09c3fe"
+  },
+  "b1-35-advice/exercises/0/explanation": {
+    "text": "[[die Stelle]] est féminin, et [[an]] demande ici le Dativ : [[an deiner Stelle]].",
+    "source": "16a602e0"
+  },
+  "b1-35-advice/exercises/0/translation": {
+    "text": "À ta place, je me coucherais plus tôt.",
+    "source": "6e76b4d9"
+  },
+  "b1-35-advice/exercises/1/explanation": {
+    "text": "Un conseil poli, avec le Konjunktiv II : [[solltest]].",
+    "source": "f9e67b32"
+  },
+  "b1-35-advice/exercises/1/translation": {
+    "text": "Tu devrais travailler moins, tu as l’air fatigué.",
+    "source": "820132f4"
+  },
+  "b1-35-advice/exercises/2/prompt": {
+    "text": "Complète la proposition : [[Wie wäre es ___?]]",
+    "source": "7618b2fa"
+  },
+  "b1-35-advice/exercises/3/explanation": {
+    "text": "Après [[an deiner Stelle]] vient tout de suite [[würde]].",
+    "source": "cd9f1883"
+  },
+  "b1-35-advice/exercises/3/translation": {
+    "text": "À ta place, je demanderais au chef.",
+    "source": "52e246c3"
+  },
+  "b1-35-advice/exercises/4/explanation": {
+    "text": "Un conseil poli : [[es wäre besser, wenn …]]",
+    "source": "289d4357"
+  },
+  "b1-35-advice/exercises/4/prompt": {
+    "text": "Complète : [[Es ___ besser, wenn du mehr schlafen würdest.]] (sein)",
+    "source": "44064509"
+  },
+  "b1-35-advice/quiz/0/translation": {
+    "text": "À votre place, je consulterais un avocat.",
+    "source": "0628ba98"
+  },
+  "b1-35-advice/quiz/1/translation": {
+    "text": "Vous devriez boire plus d’eau.",
+    "source": "71920f1a"
+  },
+  "b1-35-advice/quiz/2/prompt": {
+    "text": "Quelle phrase est une proposition polie ?",
+    "source": "a4d5a6c9"
+  },
+  "b1-35-advice/quiz/3/prompt": {
+    "text": "Complète : [[Hast du schon mal daran gedacht, ___?]]",
+    "source": "2ef43415"
+  },
+  "b1-35-advice/quiz/4/translation": {
+    "text": "Si j’étais toi, je démissionnerais.",
+    "source": "5cfb8475"
+  },
+  "b1-35-advice/sections/0/body": {
+    "text": "Toutes avec le Konjunktiv II, plus poli que l’impératif :",
+    "source": "47916f94"
+  },
+  "b1-35-advice/sections/0/phrases/0/translation": {
+    "text": "Tu devrais dormir plus.",
+    "source": "59d591f7"
+  },
+  "b1-35-advice/sections/0/phrases/1/translation": {
+    "text": "À ta place, j’irais chez le médecin.",
+    "source": "21bc4e5b"
+  },
+  "b1-35-advice/sections/0/phrases/2/translation": {
+    "text": "Si j’étais toi, je travaillerais moins.",
+    "source": "275ff100"
+  },
+  "b1-35-advice/sections/0/phrases/3/translation": {
+    "text": "Il vaudrait mieux que tu parles avec elle.",
+    "source": "db37d13d"
+  },
+  "b1-35-advice/sections/0/title": {
+    "text": "Quatre façons de donner un conseil",
+    "source": "22170de0"
+  },
+  "b1-35-advice/sections/1/body": {
+    "text": "Pour proposer quelque chose à un ami ou à un collègue, on utilise ces phrases :",
+    "source": "63081d19"
+  },
+  "b1-35-advice/sections/1/phrases/0/translation": {
+    "text": "Tu pourrais faire une promenade.",
+    "source": "64e69a0f"
+  },
+  "b1-35-advice/sections/1/phrases/1/translation": {
+    "text": "Que dirais-tu d’un café ? (mit + Dativ)",
+    "source": "764b3390"
+  },
+  "b1-35-advice/sections/1/phrases/2/translation": {
+    "text": "As-tu déjà pensé à faire du yoga ?",
+    "source": "613059be"
+  },
+  "b1-35-advice/sections/1/title": {
+    "text": "Faire des propositions",
+    "source": "76f1f89f"
+  },
+  "b1-35-advice/sections/2/body": {
+    "text": "Après [[an deiner Stelle]], le verbe vient tout de suite : [[An deiner Stelle würde ich …]]\nEt on change le mot selon la personne : [[an deiner / Ihrer / seiner Stelle]].",
+    "source": "22158ad2"
+  },
+  "b1-35-advice/sections/2/title": {
+    "text": "L’ordre des mots",
+    "source": "b810cd69"
+  },
+  "b1-35-advice/sections/3/title": {
+    "text": "Répondre",
+    "source": "197286e5"
+  },
+  "b1-35-advice/support/0/explanation": {
+    "text": "[[wenn ich du wäre]] : une formule fixe pour donner un conseil.",
+    "source": "a2a4b441"
+  },
+  "b1-35-advice/support/0/translation": {
+    "text": "Si j’étais toi, j’accepterais l’offre.",
+    "source": "8ae95d87"
+  },
+  "b1-35-advice/support/1/explanation": {
+    "text": "Le verbe vient juste après [[an deiner Stelle]], et l’infinitif est sans [[zu]].",
+    "source": "f3c2f6c8"
+  },
+  "b1-35-advice/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-35-advice/support/10/explanation": {
+    "text": "[[gute Idee]] veut dire qu’on accepte.",
+    "source": "70868715"
+  },
+  "b1-35-advice/support/10/prompt": {
+    "text": "Quelle réponse accepte la proposition ?",
+    "source": "2e6e4f24"
+  },
+  "b1-35-advice/support/11/explanation": {
+    "text": "Une formule fixe : [[Wie wäre es mit …?]]",
+    "source": "f174325f"
+  },
+  "b1-35-advice/support/11/prompt": {
+    "text": "Complète : [[Wie ___ es mit einem Film?]]",
+    "source": "ebe9b092"
+  },
+  "b1-35-advice/support/12/explanation": {
+    "text": "[[könntest]] en deuxième position, et l’infinitif [[nehmen]] à la fin.",
+    "source": "56ab925b"
+  },
+  "b1-35-advice/support/12/translation": {
+    "text": "Tu pourrais prendre un jour de congé.",
+    "source": "aa494756"
+  },
+  "b1-35-advice/support/13/explanation": {
+    "text": "Le verbe [[würdest]] est à la fin de la phrase avec [[wenn]].",
+    "source": "db38435f"
+  },
+  "b1-35-advice/support/13/prompt": {
+    "text": "Complète : [[Es wäre gut, ___.]]",
+    "source": "177c02cd"
+  },
+  "b1-35-advice/support/14/explanation": {
+    "text": "[[lieb gemeint, aber …]] : un refus poli.",
+    "source": "74fa3112"
+  },
+  "b1-35-advice/support/14/prompt": {
+    "text": "Quelle réponse refuse poliment la proposition ?",
+    "source": "58ff1845"
+  },
+  "b1-35-advice/support/2/explanation": {
+    "text": "Avec [[Sie]] : [[an Ihrer Stelle]].",
+    "source": "c39b60b9"
+  },
+  "b1-35-advice/support/2/prompt": {
+    "text": "Complète (vouvoiement) : [[An ___ Stelle würde ich das nicht unterschreiben.]]",
+    "source": "1dafee3c"
+  },
+  "b1-35-advice/support/3/explanation": {
+    "text": "[[wäre]] juste après [[an seiner Stelle]].",
+    "source": "a4283423"
+  },
+  "b1-35-advice/support/3/translation": {
+    "text": "À sa place, je serais fâché aussi.",
+    "source": "69d4ef99"
+  },
+  "b1-35-advice/support/4/explanation": {
+    "text": "[[man]] se conjugue comme [[er]] : [[sollte]].",
+    "source": "3f04059b"
+  },
+  "b1-35-advice/support/4/translation": {
+    "text": "On ne devrait pas faire des heures supplémentaires tous les jours.",
+    "source": "eca2d3dd"
+  },
+  "b1-35-advice/support/5/explanation": {
+    "text": "[[solltest]] est un conseil ; l’impératif est plus fort.",
+    "source": "d229795e"
+  },
+  "b1-35-advice/support/5/prompt": {
+    "text": "Quelle phrase est la plus polie ?",
+    "source": "43a46a4f"
+  },
+  "b1-35-advice/support/6/explanation": {
+    "text": "Avec [[Sie]] : [[sollten]].",
+    "source": "31c24c94"
+  },
+  "b1-35-advice/support/6/prompt": {
+    "text": "Complète : [[Sie ___ sich ausruhen, Herr Lang.]] (vous devriez)",
+    "source": "370b0d2a"
+  },
+  "b1-35-advice/support/7/explanation": {
+    "text": "[[solltest]] est en deuxième position, et [[nehmen]] à la fin.",
+    "source": "00f44d1e"
+  },
+  "b1-35-advice/support/7/translation": {
+    "text": "Tu devrais prendre plus de temps pour toi.",
+    "source": "6967bb05"
+  },
+  "b1-35-advice/support/8/explanation": {
+    "text": "Une proposition polie avec le Konjunktiv II : [[könnten]].",
+    "source": "7211df30"
+  },
+  "b1-35-advice/support/8/translation": {
+    "text": "Nous pourrions cuisiner ensemble. Qu’en penses-tu ?",
+    "source": "42dfe414"
+  },
+  "b1-35-advice/support/9/explanation": {
+    "text": "[[mit]] + datif, et [[die Tasse]] est féminin : [[einer Tasse]].",
+    "source": "82910e4a"
+  },
+  "b1-35-advice/support/9/translation": {
+    "text": "Que dirais-tu d’une tasse de thé ?",
+    "source": "16bb4676"
+  },
   "b1-35-advice/title": {
     "text": "Conseils contre le stress : à ta place, je …",
     "source": "5e3d20fa"
+  },
+  "word/abwägen/exampleTranslation": {
+    "text": "Il faut peser les avantages et les inconvénients.",
+    "source": "589a9ad7"
+  },
+  "word/abwägen/meaning": {
+    "text": "peser (le pour et le contre)",
+    "source": "3769301c"
+  },
+  "word/das Burnout/exampleTranslation": {
+    "text": "Après son burn-out, il ne travaille plus qu’à mi-temps.",
+    "source": "3329cc15"
+  },
+  "word/das Burnout/meaning": {
+    "text": "le burn-out",
+    "source": "5bb83271"
+  },
+  "word/der Berater/exampleTranslation": {
+    "text": "Le conseiller a donné de bons conseils.",
+    "source": "66036832"
+  },
+  "word/der Berater/meaning": {
+    "text": "le conseiller",
+    "source": "3273a206"
+  },
+  "word/der Druck/exampleTranslation": {
+    "text": "Avant les examens, la pression est forte.",
+    "source": "2f3fba5d"
+  },
+  "word/der Druck/meaning": {
+    "text": "la pression",
+    "source": "1048ede4"
+  },
+  "word/der Vorschlag/exampleTranslation": {
+    "text": "Ta proposition me plaît.",
+    "source": "e0b24c4c"
+  },
+  "word/der Vorschlag/meaning": {
+    "text": "la proposition",
+    "source": "3659a490"
+  },
+  "word/die Alternative/exampleTranslation": {
+    "text": "Y a-t-il une alternative à ce médicament ?",
+    "source": "26c96205"
+  },
+  "word/die Alternative/meaning": {
+    "text": "l’alternative",
+    "source": "61de97ae"
+  },
+  "word/die Auszeit/exampleTranslation": {
+    "text": "Après dix ans de travail, il a fait un break.",
+    "source": "ef952959"
+  },
+  "word/die Auszeit/meaning": {
+    "text": "la pause prolongée, le break",
+    "source": "add6a862"
+  },
+  "word/die Beraterin/exampleTranslation": {
+    "text": "J’ai rendez-vous demain avec la conseillère.",
+    "source": "f1905e77"
+  },
+  "word/die Beraterin/meaning": {
+    "text": "la conseillère",
+    "source": "5fc82529"
+  },
+  "word/die Beratungsstelle/exampleTranslation": {
+    "text": "Le centre de conseil aide gratuitement.",
+    "source": "c6fa8789"
+  },
+  "word/die Beratungsstelle/meaning": {
+    "text": "le centre de conseil",
+    "source": "7d00a551"
+  },
+  "word/die Empfehlung/exampleTranslation": {
+    "text": "Sur la recommandation d’une amie, je suis allée au yoga.",
+    "source": "1003878e"
+  },
+  "word/die Empfehlung/meaning": {
+    "text": "la recommandation",
+    "source": "f175b515"
+  },
+  "word/die Entspannung/exampleTranslation": {
+    "text": "Pour se détendre, elle va nager.",
+    "source": "899f538b"
+  },
+  "word/die Entspannung/meaning": {
+    "text": "la détente",
+    "source": "fb748238"
+  },
+  "word/die Erschöpfung/exampleTranslation": {
+    "text": "D’épuisement, il s’est endormi dans le bus.",
+    "source": "748e3883"
+  },
+  "word/die Erschöpfung/meaning": {
+    "text": "l’épuisement",
+    "source": "5d7f7743"
+  },
+  "word/die Überforderung/exampleTranslation": {
+    "text": "À la longue, le surmenage rend malade.",
+    "source": "5db07b19"
+  },
+  "word/die Überforderung/meaning": {
+    "text": "le surmenage",
+    "source": "82725994"
+  },
+  "word/erschöpft/exampleTranslation": {
+    "text": "Après son travail de nuit, elle était complètement épuisée.",
+    "source": "f8fe2d20"
+  },
+  "word/erschöpft/meaning": {
+    "text": "épuisé",
+    "source": "029974cc"
+  },
+  "word/sich entspannen/exampleTranslation": {
+    "text": "J’arrive bien à me détendre avec de la musique.",
+    "source": "4795a753"
+  },
+  "word/sich entspannen/meaning": {
+    "text": "se détendre",
+    "source": "0aab6d7b"
+  },
+  "word/sich erholen/exampleTranslation": {
+    "text": "Je me suis bien reposé pendant les vacances.",
+    "source": "1dd30c65"
+  },
+  "word/sich erholen/meaning": {
+    "text": "se reposer, récupérer",
+    "source": "6c9e9f01"
+  },
+  "word/vorschlagen/exampleTranslation": {
+    "text": "Elle propose une promenade.",
+    "source": "45ede74a"
+  },
+  "word/vorschlagen/meaning": {
+    "text": "proposer",
+    "source": "2b6fbacf"
+  },
+  "word/überfordert/exampleTranslation": {
+    "text": "Avec deux emplois, il était dépassé.",
+    "source": "2c667ba1"
+  },
+  "word/überfordert/meaning": {
+    "text": "dépassé, surmené",
+    "source": "3040cfa3"
   }
 }

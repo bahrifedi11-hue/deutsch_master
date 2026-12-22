@@ -1,6 +1,374 @@
 {
+  "b1-28-relative-prepositions/examples/0/translation": {
+    "text": "C’est l’ordinateur avec lequel je travaille tous les jours.",
+    "source": "1b6e3be0"
+  },
+  "b1-28-relative-prepositions/examples/1/translation": {
+    "text": "L’appli dont tout le monde parle est gratuite.",
+    "source": "1568e020"
+  },
+  "b1-28-relative-prepositions/examples/2/translation": {
+    "text": "Le collègue que nous attendons est coincé dans les embouteillages.",
+    "source": "a95fc2fa"
+  },
+  "b1-28-relative-prepositions/examples/3/translation": {
+    "text": "Le sac où se trouvait mon portable a disparu.",
+    "source": "84fb8fab"
+  },
+  "b1-28-relative-prepositions/examples/4/translation": {
+    "text": "Ce sont les amis avec qui je joue en ligne.",
+    "source": "eb0a98fa"
+  },
+  "b1-28-relative-prepositions/exercises/0/explanation": {
+    "text": "[[mit]] + Dativ, et [[das Handy]] est neutre : [[dem]].",
+    "source": "ccde833f"
+  },
+  "b1-28-relative-prepositions/exercises/0/translation": {
+    "text": "Le portable avec lequel je prends des photos est vieux.",
+    "source": "658b7ba2"
+  },
+  "b1-28-relative-prepositions/exercises/1/explanation": {
+    "text": "Le verbe est [[warten auf]], et la préposition est en tête de la relative.",
+    "source": "4791b092"
+  },
+  "b1-28-relative-prepositions/exercises/1/translation": {
+    "text": "La lettre que j’attends arrive demain.",
+    "source": "7b8ca7c3"
+  },
+  "b1-28-relative-prepositions/exercises/2/explanation": {
+    "text": "La préposition [[bei]] se place devant le pronom, en tête de la relative.",
+    "source": "387ceadb"
+  },
+  "b1-28-relative-prepositions/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-28-relative-prepositions/exercises/3/explanation": {
+    "text": "[[über den]] après la virgule, et le verbe [[sprechen]] avant la seconde virgule.",
+    "source": "b4fef8ee"
+  },
+  "b1-28-relative-prepositions/exercises/3/translation": {
+    "text": "Le film dont nous parlons est nouveau.",
+    "source": "2760ec05"
+  },
+  "b1-28-relative-prepositions/exercises/4/prompt": {
+    "text": "Complète : [[Die Frau, ___ der ich telefoniert habe, war nett.]] (avec)",
+    "source": "657c34e7"
+  },
+  "b1-28-relative-prepositions/quiz/0/translation": {
+    "text": "Les collègues avec qui je mange sont drôles.",
+    "source": "56de7702"
+  },
+  "b1-28-relative-prepositions/quiz/1/translation": {
+    "text": "Le sujet dont nous discutons est difficile.",
+    "source": "76054ecb"
+  },
+  "b1-28-relative-prepositions/quiz/2/prompt": {
+    "text": "Complète : [[Der Stuhl, ___ ich sitze, ist kaputt.]]",
+    "source": "65414d73"
+  },
+  "b1-28-relative-prepositions/quiz/3/prompt": {
+    "text": "Relie les deux phrases : [[Das ist Lena. Ich habe mich in sie verliebt.]]",
+    "source": "66b6a57b"
+  },
+  "b1-28-relative-prepositions/quiz/4/translation": {
+    "text": "Le programme avec lequel il travaille est gratuit.",
+    "source": "b0144bb5"
+  },
+  "b1-28-relative-prepositions/sections/0/body": {
+    "text": "Si le verbe de la relative demande une préposition, celle-ci se place en tête de la relative, suivie du pronom.\nC’est comme en français : « avec lequel », « pour lequel ».",
+    "source": "cd31530e"
+  },
+  "b1-28-relative-prepositions/sections/0/phrases/0/translation": {
+    "text": "l’appareil avec lequel je travaille",
+    "source": "90820d2a"
+  },
+  "b1-28-relative-prepositions/sections/0/phrases/1/translation": {
+    "text": "la batterie que j’attends",
+    "source": "b6f9e1bb"
+  },
+  "b1-28-relative-prepositions/sections/0/title": {
+    "text": "La préposition d’abord",
+    "source": "b6350ab3"
+  },
+  "b1-28-relative-prepositions/sections/1/body": {
+    "text": "C’est la préposition qui décide du cas : [[mit, von, aus, bei, zu]] avec le Dativ, [[für, ohne, um]] avec l’Akkusativ.\nAvec [[in, an, auf, über]] : Dativ pour le lieu ([[Wo?]]), Akkusativ pour la direction ([[Wohin?]]) :",
+    "source": "0cbb61ec"
+  },
+  "b1-28-relative-prepositions/sections/1/phrases/0/translation": {
+    "text": "l’entreprise où elle travaille",
+    "source": "0f33a29c"
+  },
+  "b1-28-relative-prepositions/sections/1/phrases/1/translation": {
+    "text": "le programme pour lequel j’ai payé",
+    "source": "ca33daa3"
+  },
+  "b1-28-relative-prepositions/sections/1/phrases/2/translation": {
+    "text": "le dossier dans lequel se trouvent les photos",
+    "source": "ac16bf5a"
+  },
+  "b1-28-relative-prepositions/sections/1/title": {
+    "text": "Quel cas ?",
+    "source": "1d842b26"
+  },
+  "b1-28-relative-prepositions/sections/2/body": {
+    "text": "On garde la préposition du verbe et son cas (leçons 22 et 23) :\n[[das Problem, über das wir gesprochen haben]] (le problème dont nous avons parlé)\n[[der Kurs, an dem ich teilnehme]] (le cours auquel je participe)",
+    "source": "f531cba1"
+  },
+  "b1-28-relative-prepositions/sections/2/title": {
+    "text": "Avec les verbes à préposition fixe",
+    "source": "1184f8e6"
+  },
+  "b1-28-relative-prepositions/support/0/explanation": {
+    "text": "[[für]] + Akkusativ, masculin : [[den]].",
+    "source": "0591adb4"
+  },
+  "b1-28-relative-prepositions/support/0/translation": {
+    "text": "L’ami pour qui j’achète le cadeau va avoir trente ans.",
+    "source": "e6acb6a3"
+  },
+  "b1-28-relative-prepositions/support/1/explanation": {
+    "text": "Un lieu ([[Wo?]]) avec [[in]] + Dativ, féminin : [[der]].",
+    "source": "a13efc83"
+  },
+  "b1-28-relative-prepositions/support/1/translation": {
+    "text": "La ville où j’habite est petite.",
+    "source": "60235303"
+  },
+  "b1-28-relative-prepositions/support/10/prompt": {
+    "text": "Complète : [[Das Kind, ___ das sie sich kümmert, ist krank.]]",
+    "source": "c067a95e"
+  },
+  "b1-28-relative-prepositions/support/11/explanation": {
+    "text": "La préposition [[mit]] est en tête de la relative, et le pronom est au Dativ.",
+    "source": "0566a198"
+  },
+  "b1-28-relative-prepositions/support/11/prompt": {
+    "text": "Relie les deux phrases : [[Das ist der Stift. Ich schreibe mit dem Stift.]]",
+    "source": "fc581001"
+  },
+  "b1-28-relative-prepositions/support/12/translation": {
+    "text": "Le chien dont elle a peur est petit.",
+    "source": "3f31e386"
+  },
+  "b1-28-relative-prepositions/support/13/explanation": {
+    "text": "[[auf die]] juste après la virgule, et le verbe [[warte]] à la fin de la relative.",
+    "source": "d1b951bf"
+  },
+  "b1-28-relative-prepositions/support/13/translation": {
+    "text": "La réponse que j’attends est importante.",
+    "source": "b3efdc23"
+  },
+  "b1-28-relative-prepositions/support/14/explanation": {
+    "text": "Le verbe est [[denken an]], et la personne à qui je pense, c’est l’ami.",
+    "source": "5dad9894"
+  },
+  "b1-28-relative-prepositions/support/14/prompt": {
+    "text": "Quelle est la phrase de départ ?",
+    "source": "9b27eb38"
+  },
+  "b1-28-relative-prepositions/support/2/explanation": {
+    "text": "[[das Haus]] est neutre, et [[in]] pour un lieu prend le Dativ : [[dem]].",
+    "source": "0511643f"
+  },
+  "b1-28-relative-prepositions/support/2/prompt": {
+    "text": "Complète : [[Das Haus, in ___ wir wohnen, ist alt.]]",
+    "source": "c7242c68"
+  },
+  "b1-28-relative-prepositions/support/3/explanation": {
+    "text": "[[mit]] + datif, et [[der Zug]] est masculin : [[dem]].",
+    "source": "03485001"
+  },
+  "b1-28-relative-prepositions/support/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-28-relative-prepositions/support/4/explanation": {
+    "text": "[[von]] + Dativ, pluriel : [[denen]].",
+    "source": "4d221428"
+  },
+  "b1-28-relative-prepositions/support/4/translation": {
+    "text": "Les gens dont je t’ai parlé viennent aujourd’hui.",
+    "source": "2e7c6d6f"
+  },
+  "b1-28-relative-prepositions/support/5/explanation": {
+    "text": "Une direction ([[Wohin?]]) : [[in]] + Akkusativ : [[in die]].",
+    "source": "87b95520"
+  },
+  "b1-28-relative-prepositions/support/5/translation": {
+    "text": "L’école où elle va est grande.",
+    "source": "0ea5d121"
+  },
+  "b1-28-relative-prepositions/support/6/explanation": {
+    "text": "Un lieu : [[in]] + Dativ, masculin : [[dem]].",
+    "source": "b1ac379c"
+  },
+  "b1-28-relative-prepositions/support/6/translation": {
+    "text": "L’armoire où se trouvent les livres est en bois.",
+    "source": "8b1aee18"
+  },
+  "b1-28-relative-prepositions/support/7/translation": {
+    "text": "Le cours auquel je participe commence à huit heures.",
+    "source": "711a78b0"
+  },
+  "b1-28-relative-prepositions/support/8/translation": {
+    "text": "Le voyage que j’attends avec impatience commence demain.",
+    "source": "72b1f42c"
+  },
+  "b1-28-relative-prepositions/support/9/explanation": {
+    "text": "[[das Gerät, mit dem ich arbeite]] : d’abord la préposition, puis le pronom.",
+    "source": "5789c771"
+  },
+  "b1-28-relative-prepositions/support/9/prompt": {
+    "text": "Où se place la préposition ?",
+    "source": "76ad7165"
+  },
   "b1-28-relative-prepositions/title": {
     "text": "Appareils et technologie : le pronom relatif avec préposition",
     "source": "1ec17598"
+  },
+  "word/abstürzen/exampleTranslation": {
+    "text": "Le programme a encore planté.",
+    "source": "90909085"
+  },
+  "word/abstürzen/meaning": {
+    "text": "planter (un programme)",
+    "source": "f86f0237"
+  },
+  "word/aufladen/exampleTranslation": {
+    "text": "Je dois encore recharger mon portable.",
+    "source": "f5c0b304"
+  },
+  "word/aufladen/meaning": {
+    "text": "recharger (une batterie)",
+    "source": "be6d9ba0"
+  },
+  "word/das Gerät/exampleTranslation": {
+    "text": "Cet appareil est très facile à utiliser.",
+    "source": "d8fdfcc0"
+  },
+  "word/das Gerät/meaning": {
+    "text": "l’appareil",
+    "source": "862e7d96"
+  },
+  "word/das Ladekabel/exampleTranslation": {
+    "text": "Tu as un câble de chargement sur toi ?",
+    "source": "4acabd50"
+  },
+  "word/das Ladekabel/meaning": {
+    "text": "le câble de chargement",
+    "source": "4d2a7e83"
+  },
+  "word/das Update/exampleTranslation": {
+    "text": "La mise à jour prend dix minutes.",
+    "source": "24b16901"
+  },
+  "word/das Update/meaning": {
+    "text": "la mise à jour",
+    "source": "81b25047"
+  },
+  "word/der Benutzername/exampleTranslation": {
+    "text": "J’ai oublié mon nom d’utilisateur.",
+    "source": "b741ea4a"
+  },
+  "word/der Benutzername/meaning": {
+    "text": "le nom d’utilisateur",
+    "source": "32896ad9"
+  },
+  "word/der Lautsprecher/exampleTranslation": {
+    "text": "Le haut-parleur gauche est cassé.",
+    "source": "d80b5f15"
+  },
+  "word/der Lautsprecher/meaning": {
+    "text": "le haut-parleur",
+    "source": "2a5f8d06"
+  },
+  "word/der Router/exampleTranslation": {
+    "text": "Éteins la box et rallume-la !",
+    "source": "7e5b2b59"
+  },
+  "word/der Router/meaning": {
+    "text": "le routeur, la box",
+    "source": "a143a9f1"
+  },
+  "word/der Speicher/exampleTranslation": {
+    "text": "La mémoire de mon portable est pleine.",
+    "source": "7027b4a6"
+  },
+  "word/der Speicher/meaning": {
+    "text": "la mémoire (d’un appareil)",
+    "source": "f85011f2"
+  },
+  "word/die Datei/exampleTranslation": {
+    "text": "Je n’arrive pas à ouvrir le fichier.",
+    "source": "e5775b64"
+  },
+  "word/die Datei/meaning": {
+    "text": "le fichier",
+    "source": "31c7813b"
+  },
+  "word/die Einstellung/exampleTranslation": {
+    "text": "On peut changer la langue dans les paramètres.",
+    "source": "a298172f"
+  },
+  "word/die Einstellung/meaning": {
+    "text": "le réglage, le paramètre",
+    "source": "050dbc73"
+  },
+  "word/die Fehlermeldung/exampleTranslation": {
+    "text": "Il y a un message d’erreur à l’écran.",
+    "source": "7caaa127"
+  },
+  "word/die Fehlermeldung/meaning": {
+    "text": "le message d’erreur",
+    "source": "0469a3b6"
+  },
+  "word/die Festplatte/exampleTranslation": {
+    "text": "Toutes les photos sont sur le disque dur.",
+    "source": "acd432e0"
+  },
+  "word/die Festplatte/meaning": {
+    "text": "le disque dur",
+    "source": "155f89bc"
+  },
+  "word/die Software/exampleTranslation": {
+    "text": "Le nouveau logiciel marche bien.",
+    "source": "54ed5089"
+  },
+  "word/die Software/meaning": {
+    "text": "le logiciel",
+    "source": "f9a6fdd4"
+  },
+  "word/hochladen/exampleTranslation": {
+    "text": "Tu peux mettre l’image en ligne ici.",
+    "source": "a398af43"
+  },
+  "word/hochladen/meaning": {
+    "text": "mettre en ligne, téléverser",
+    "source": "0f2bb245"
+  },
+  "word/installieren/exampleTranslation": {
+    "text": "Il installe un nouveau programme.",
+    "source": "8c69bdbf"
+  },
+  "word/installieren/meaning": {
+    "text": "installer (un programme)",
+    "source": "8d449380"
+  },
+  "word/sichern/exampleTranslation": {
+    "text": "Je sauvegarde mes données toutes les semaines.",
+    "source": "346221ec"
+  },
+  "word/sichern/meaning": {
+    "text": "sauvegarder",
+    "source": "5e075f79"
+  },
+  "word/verbinden/exampleTranslation": {
+    "text": "Branchez le câble sur le téléviseur !",
+    "source": "34d72418"
+  },
+  "word/verbinden/meaning": {
+    "text": "relier, brancher",
+    "source": "ea917401"
   }
 }

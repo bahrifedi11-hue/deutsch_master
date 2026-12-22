@@ -1,6 +1,406 @@
 {
+  "b1-03-past-mixed/examples/0/translation": {
+    "text": "La chercheuse Clara Wendt se levait tous les jours à cinq heures.",
+    "source": "54f6bc4d"
+  },
+  "b1-03-past-mixed/examples/1/translation": {
+    "text": "Elle pensait jour et nuit à son travail.",
+    "source": "b3285fdb"
+  },
+  "b1-03-past-mixed/examples/2/translation": {
+    "text": "À l’époque, personne ne connaissait son nom.",
+    "source": "25a1dcc1"
+  },
+  "b1-03-past-mixed/examples/3/translation": {
+    "text": "En 1930, elle participa à un concours.",
+    "source": "cb240640"
+  },
+  "b1-03-past-mixed/examples/4/translation": {
+    "text": "Quand elle arriva à Vienne, elle ne savait encore rien de son succès.",
+    "source": "101dbcfe"
+  },
+  "b1-03-past-mixed/exercises/0/explanation": {
+    "text": "[[kennen → kannte]] : le radical change, avec [[-te]].",
+    "source": "9d7aeda6"
+  },
+  "b1-03-past-mixed/exercises/0/translation": {
+    "text": "Personne ne connaissait le jeune inventeur.",
+    "source": "cd7ca0eb"
+  },
+  "b1-03-past-mixed/exercises/1/explanation": {
+    "text": "Le verbe [[stand]] est en deuxième position, et la particule [[auf]] à la fin.",
+    "source": "f6bd5190"
+  },
+  "b1-03-past-mixed/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-03-past-mixed/exercises/2/explanation": {
+    "text": "Après [[als]], le verbe est à la fin, en un seul mot : [[ankam]].",
+    "source": "09b563ff"
+  },
+  "b1-03-past-mixed/exercises/2/translation": {
+    "text": "Quand il arriva à Vienne, il faisait déjà nuit.",
+    "source": "683b4d75"
+  },
+  "b1-03-past-mixed/exercises/3/explanation": {
+    "text": "[[anrufen → rief … an]] : la particule est à la fin.",
+    "source": "20da9af2"
+  },
+  "b1-03-past-mixed/exercises/3/translation": {
+    "text": "Elle a appelé son frère.",
+    "source": "ca2cfae5"
+  },
+  "b1-03-past-mixed/exercises/4/explanation": {
+    "text": "[[wissen → wusste]], et avec [[wir]] la terminaison est [[-n]].",
+    "source": "38cfcdf8"
+  },
+  "b1-03-past-mixed/exercises/4/prompt": {
+    "text": "Complète : [[Wir ___ die Antwort nicht.]] (wissen, Präteritum)",
+    "source": "a9edcf04"
+  },
+  "b1-03-past-mixed/quiz/0/translation": {
+    "text": "Le chercheur pensait toujours à son travail.",
+    "source": "ac7690b6"
+  },
+  "b1-03-past-mixed/quiz/1/translation": {
+    "text": "Sa collègue lui a apporté les livres au bureau.",
+    "source": "4244aa72"
+  },
+  "b1-03-past-mixed/quiz/2/translation": {
+    "text": "L’inventeur se levait toujours à cinq heures.",
+    "source": "01ed64be"
+  },
+  "b1-03-past-mixed/quiz/3/translation": {
+    "text": "La chercheuse a participé au concours.",
+    "source": "29ff19d4"
+  },
+  "b1-03-past-mixed/quiz/4/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-03-past-mixed/sections/0/body": {
+    "text": "Certains verbes combinent les deux : le radical change, et ils prennent aussi [[-te]]. Les terminaisons sont celles des verbes réguliers ([[ich wusste, du wusstest, wir wussten]]) :",
+    "source": "5133a70c"
+  },
+  "b1-03-past-mixed/sections/0/phrases/0/translation": {
+    "text": "penser",
+    "source": "1bb4d619"
+  },
+  "b1-03-past-mixed/sections/0/phrases/1/translation": {
+    "text": "apporter",
+    "source": "25ec657c"
+  },
+  "b1-03-past-mixed/sections/0/phrases/2/translation": {
+    "text": "connaître (une personne, un lieu)",
+    "source": "cced8e90"
+  },
+  "b1-03-past-mixed/sections/0/phrases/3/translation": {
+    "text": "savoir (une information)",
+    "source": "de65ff9d"
+  },
+  "b1-03-past-mixed/sections/0/phrases/4/translation": {
+    "text": "nommer, appeler",
+    "source": "724471e8"
+  },
+  "b1-03-past-mixed/sections/0/title": {
+    "text": "Les verbes mixtes",
+    "source": "88e66a5a"
+  },
+  "b1-03-past-mixed/sections/1/body": {
+    "text": "Comme au présent : le verbe est en deuxième position, et la particule à la fin de la phrase :",
+    "source": "fa80f74b"
+  },
+  "b1-03-past-mixed/sections/1/phrases/0/translation": {
+    "text": "Il s’est levé tôt. (aufstehen)",
+    "source": "16974eac"
+  },
+  "b1-03-past-mixed/sections/1/phrases/1/translation": {
+    "text": "Elle est arrivée à Berlin en 1990. (ankommen)",
+    "source": "f408df87"
+  },
+  "b1-03-past-mixed/sections/1/title": {
+    "text": "Les verbes à particule",
+    "source": "36fe0d05"
+  },
+  "b1-03-past-mixed/sections/2/body": {
+    "text": "Après [[als]], [[weil]] et [[dass]], le verbe est à la fin, et la particule se colle à lui en un seul mot :\n[[Als sie in Berlin ankam, war sie zwanzig.]]\n[[Er war müde, weil er immer früh aufstand.]]",
+    "source": "1970cdb8"
+  },
+  "b1-03-past-mixed/sections/2/title": {
+    "text": "Dans la subordonnée",
+    "source": "b7cf6e22"
+  },
+  "b1-03-past-mixed/support/0/translation": {
+    "text": "Je ne savais pas que tu étais malade.",
+    "source": "d0229bfd"
+  },
+  "b1-03-past-mixed/support/1/prompt": {
+    "text": "Quel est le prétérit de [[bringen]] avec [[er]] ?",
+    "source": "64f192b8"
+  },
+  "b1-03-past-mixed/support/10/explanation": {
+    "text": "Après [[weil]], le verbe est à la fin, en un seul mot : [[aufstand]].",
+    "source": "7754bf87"
+  },
+  "b1-03-past-mixed/support/10/translation": {
+    "text": "Il était fatigué parce qu’il s’était levé à quatre heures.",
+    "source": "22e46361"
+  },
+  "b1-03-past-mixed/support/11/explanation": {
+    "text": "Dans la phrase avec [[als]], la particule se colle au verbe : [[anfing]].",
+    "source": "e2b19ceb"
+  },
+  "b1-03-past-mixed/support/11/prompt": {
+    "text": "Complète : [[Als der Kurs ___, war ich nervös.]] (anfangen)",
+    "source": "e0ac3076"
+  },
+  "b1-03-past-mixed/support/12/explanation": {
+    "text": "[[rief … an]] devient dans la subordonnée : [[anrief]].",
+    "source": "349b76ec"
+  },
+  "b1-03-past-mixed/support/12/prompt": {
+    "text": "Complète : [[Ich freute mich, als er mich ___.]] (anrufen, Präteritum)",
+    "source": "465940fb"
+  },
+  "b1-03-past-mixed/support/13/explanation": {
+    "text": "[[ankam]] est à la fin de la phrase avec [[als]], puis le verbe [[regnete]] vient après la virgule.",
+    "source": "e8a06264"
+  },
+  "b1-03-past-mixed/support/13/translation": {
+    "text": "Quand le train est arrivé, il pleuvait.",
+    "source": "62ebecbb"
+  },
+  "b1-03-past-mixed/support/14/answer": {
+    "text": "Dans la subordonnée",
+    "source": "b7cf6e22"
+  },
+  "b1-03-past-mixed/support/14/distractors/0": {
+    "text": "dans la phrase principale",
+    "source": "58ae4e73"
+  },
+  "b1-03-past-mixed/support/14/distractors/1": {
+    "text": "toujours dans les questions",
+    "source": "e70ee1f2"
+  },
+  "b1-03-past-mixed/support/14/explanation": {
+    "text": "[[Sie kam an.]] mais [[…, als sie ankam.]]",
+    "source": "9b5d05bd"
+  },
+  "b1-03-past-mixed/support/14/prompt": {
+    "text": "Quand la particule se colle-t-elle au verbe au Präteritum ?",
+    "source": "c8ead9aa"
+  },
+  "b1-03-past-mixed/support/2/explanation": {
+    "text": "[[kennen → kannte]], et avec [[wir]] : [[kannten]].",
+    "source": "e437c5c2"
+  },
+  "b1-03-past-mixed/support/2/prompt": {
+    "text": "Complète : [[Wir ___ die Stadt gut.]] (kennen, Präteritum)",
+    "source": "0f4b5c3f"
+  },
+  "b1-03-past-mixed/support/3/explanation": {
+    "text": "[[nennen → nannte]], et le sujet est au pluriel : [[nannten]].",
+    "source": "627f98f4"
+  },
+  "b1-03-past-mixed/support/3/translation": {
+    "text": "Les parents ont appelé leur fille Clara.",
+    "source": "1e564f63"
+  },
+  "b1-03-past-mixed/support/4/answer": {
+    "text": "Le radical change et on ajoute [[-te]]",
+    "source": "9d614756"
+  },
+  "b1-03-past-mixed/support/4/distractors/0": {
+    "text": "Le radical change, sans [[-te]]",
+    "source": "171377c5"
+  },
+  "b1-03-past-mixed/support/4/distractors/1": {
+    "text": "Le radical ne change pas du tout",
+    "source": "d7e2cbba"
+  },
+  "b1-03-past-mixed/support/4/prompt": {
+    "text": "Que se passe-t-il avec les verbes mixtes comme [[denken]] ?",
+    "source": "6d4bd30b"
+  },
+  "b1-03-past-mixed/support/5/translation": {
+    "text": "Le film a commencé à huit heures.",
+    "source": "464e4242"
+  },
+  "b1-03-past-mixed/support/6/explanation": {
+    "text": "[[kam]] est en deuxième position, et [[an]] à la fin de la phrase.",
+    "source": "3ae09b17"
+  },
+  "b1-03-past-mixed/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-03-past-mixed/support/7/explanation": {
+    "text": "[[aufmachen]] est régulier : [[machte … auf]].",
+    "source": "29ca40a8"
+  },
+  "b1-03-past-mixed/support/7/prompt": {
+    "text": "Complète : [[Sie ___ das Fenster auf.]] (aufmachen, elle, Präteritum)",
+    "source": "2c38af05"
+  },
+  "b1-03-past-mixed/support/8/explanation": {
+    "text": "[[einladen → lud … ein]], et avec [[wir]] : [[luden]].",
+    "source": "a31be228"
+  },
+  "b1-03-past-mixed/support/8/translation": {
+    "text": "Nous avons invité nos voisins.",
+    "source": "9ab3ceca"
+  },
+  "b1-03-past-mixed/support/9/translation": {
+    "text": "Le train est parti à neuf heures.",
+    "source": "8e7ee06b"
+  },
   "b1-03-past-mixed/title": {
     "text": "Inventeurs et chercheurs : verbes mixtes et à particule",
     "source": "20ef3d41"
+  },
+  "word/das Jahrhundert/exampleTranslation": {
+    "text": "Les premiers trains ont circulé ici au XIXe siècle.",
+    "source": "fdc4d1e3"
+  },
+  "word/das Jahrhundert/meaning": {
+    "text": "le siècle",
+    "source": "b94839a9"
+  },
+  "word/das Jahrzehnt/exampleTranslation": {
+    "text": "Elle a travaillé trente ans à l’université.",
+    "source": "cf32ee34"
+  },
+  "word/das Jahrzehnt/meaning": {
+    "text": "la décennie",
+    "source": "6e810bb7"
+  },
+  "word/das Talent/exampleTranslation": {
+    "text": "Enfant déjà, elle montrait un grand talent.",
+    "source": "3de74411"
+  },
+  "word/das Talent/meaning": {
+    "text": "le talent",
+    "source": "36aca1b5"
+  },
+  "word/der Durchbruch/exampleTranslation": {
+    "text": "Au bout de dix ans, le succès est enfin arrivé.",
+    "source": "f1eb95cd"
+  },
+  "word/der Durchbruch/meaning": {
+    "text": "la percée, le succès décisif",
+    "source": "d1b41995"
+  },
+  "word/der Erfinder/exampleTranslation": {
+    "text": "L’inventeur avait de nouvelles idées tous les jours.",
+    "source": "506715a3"
+  },
+  "word/der Erfinder/meaning": {
+    "text": "l’inventeur",
+    "source": "4144555f"
+  },
+  "word/der Forscher/exampleTranslation": {
+    "text": "Le chercheur travaillait jour et nuit.",
+    "source": "3d3489e0"
+  },
+  "word/der Forscher/meaning": {
+    "text": "le chercheur",
+    "source": "fb94de92"
+  },
+  "word/der Tod/exampleTranslation": {
+    "text": "Après sa mort, tout le monde connaissait son nom.",
+    "source": "560d02ac"
+  },
+  "word/der Tod/meaning": {
+    "text": "la mort",
+    "source": "cd59483c"
+  },
+  "word/die Auszeichnung/exampleTranslation": {
+    "text": "Elle a reçu une distinction pour son travail.",
+    "source": "af9fa019"
+  },
+  "word/die Auszeichnung/meaning": {
+    "text": "la distinction, le prix",
+    "source": "84ad0339"
+  },
+  "word/die Biografie/exampleTranslation": {
+    "text": "J’ai lu la biographie d’un inventeur.",
+    "source": "fe7b92a4"
+  },
+  "word/die Biografie/meaning": {
+    "text": "la biographie",
+    "source": "6b636e0d"
+  },
+  "word/die Entdeckung/exampleTranslation": {
+    "text": "Cette découverte a aidé beaucoup de malades.",
+    "source": "cb9cd254"
+  },
+  "word/die Entdeckung/meaning": {
+    "text": "la découverte",
+    "source": "2b25edd5"
+  },
+  "word/die Epoche/exampleTranslation": {
+    "text": "Beaucoup d’artistes célèbres ont vécu à cette époque.",
+    "source": "8279ebc3"
+  },
+  "word/die Epoche/meaning": {
+    "text": "l’époque",
+    "source": "4d1a85a2"
+  },
+  "word/die Erfindung/exampleTranslation": {
+    "text": "Le téléphone a été une invention importante.",
+    "source": "e213c1e2"
+  },
+  "word/die Erfindung/meaning": {
+    "text": "l’invention",
+    "source": "65aabef1"
+  },
+  "word/die Forscherin/exampleTranslation": {
+    "text": "La chercheuse a écrit un livre sur les plantes.",
+    "source": "48e27f6a"
+  },
+  "word/die Forscherin/meaning": {
+    "text": "la chercheuse",
+    "source": "3392fc75"
+  },
+  "word/die Leistung/exampleTranslation": {
+    "text": "Ses collègues ont salué son travail.",
+    "source": "0123ea2c"
+  },
+  "word/die Leistung/meaning": {
+    "text": "la performance, le travail accompli",
+    "source": "b7656c1f"
+  },
+  "word/entdecken/exampleTranslation": {
+    "text": "Pendant son voyage, il a découvert une petite île.",
+    "source": "4fc42ca6"
+  },
+  "word/entdecken/meaning": {
+    "text": "découvrir",
+    "source": "88187b1a"
+  },
+  "word/erfinden/exampleTranslation": {
+    "text": "Il a inventé une nouvelle machine.",
+    "source": "24c3b10a"
+  },
+  "word/erfinden/meaning": {
+    "text": "inventer",
+    "source": "aa3bf5de"
+  },
+  "word/genial/exampleTranslation": {
+    "text": "C’était une idée géniale !",
+    "source": "1ca95190"
+  },
+  "word/genial/meaning": {
+    "text": "génial, brillant",
+    "source": "423c33cd"
+  },
+  "word/veröffentlichen/exampleTranslation": {
+    "text": "Elle a publié son premier livre en 1925.",
+    "source": "dafd648c"
+  },
+  "word/veröffentlichen/meaning": {
+    "text": "publier",
+    "source": "30af3d17"
   }
 }

@@ -1,6 +1,422 @@
 {
+  "b1-05-time-clauses/examples/0/translation": {
+    "text": "Après avoir réussi l’examen, j’ai fait la fête avec des amis.",
+    "source": "fbaa85ce"
+  },
+  "b1-05-time-clauses/examples/1/translation": {
+    "text": "Avant de déménager, nous avons longtemps cherché un appartement.",
+    "source": "2ac2964a"
+  },
+  "b1-05-time-clauses/examples/2/translation": {
+    "text": "Depuis qu’elle travaille à Bonn, nous nous voyons rarement.",
+    "source": "a8ed3b80"
+  },
+  "b1-05-time-clauses/examples/3/translation": {
+    "text": "Je reste avec toi jusqu’à ce que le médecin arrive.",
+    "source": "8acfb4df"
+  },
+  "b1-05-time-clauses/examples/4/translation": {
+    "text": "Après avoir emménagé, nous avons fait la connaissance des voisins.",
+    "source": "e497d417"
+  },
+  "b1-05-time-clauses/exercises/0/explanation": {
+    "text": "La phrase principale est au passé, donc après [[nachdem]] vient le Plusquamperfekt : [[gegessen hatte]].",
+    "source": "0cee02f4"
+  },
+  "b1-05-time-clauses/exercises/0/translation": {
+    "text": "Après avoir mangé, je suis allé me promener.",
+    "source": "9e16efa0"
+  },
+  "b1-05-time-clauses/exercises/1/explanation": {
+    "text": "L’attente dure jusqu’à l’arrivée du bus : [[bis]].",
+    "source": "6dc67117"
+  },
+  "b1-05-time-clauses/exercises/1/prompt": {
+    "text": "Quel mot de liaison convient ? [[Warte hier, ___ der Bus kommt!]]",
+    "source": "4664dcbe"
+  },
+  "b1-05-time-clauses/exercises/2/explanation": {
+    "text": "avant que / avant de : [[bevor]].",
+    "source": "4340416b"
+  },
+  "b1-05-time-clauses/exercises/2/translation": {
+    "text": "Avant de m’installer à Vienne, je vivais à Tunis.",
+    "source": "19296c9b"
+  },
+  "b1-05-time-clauses/exercises/3/explanation": {
+    "text": "Le verbe [[wohne]] est avant la virgule, le verbe [[lerne]] juste après.",
+    "source": "5a9efaba"
+  },
+  "b1-05-time-clauses/exercises/3/translation": {
+    "text": "Depuis que j’habite ici, j’apprends l’allemand.",
+    "source": "9cca55a9"
+  },
+  "b1-05-time-clauses/exercises/4/explanation": {
+    "text": "[[ankommen]] avec [[sein]] : [[angekommen waren]].",
+    "source": "ab84e4fc"
+  },
+  "b1-05-time-clauses/exercises/4/prompt": {
+    "text": "Complète : [[Nachdem wir angekommen ___, tranken wir Tee.]] (sein)",
+    "source": "1f688611"
+  },
+  "b1-05-time-clauses/quiz/0/translation": {
+    "text": "Quand le dernier invité est parti, nous avons rangé.",
+    "source": "5e20b066"
+  },
+  "b1-05-time-clauses/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-05-time-clauses/quiz/2/translation": {
+    "text": "Avant de partir, éteins la lumière, s’il te plaît !",
+    "source": "5ce08bb4"
+  },
+  "b1-05-time-clauses/quiz/3/translation": {
+    "text": "Depuis qu’il travaille à Cologne, nous le voyons rarement.",
+    "source": "c5cbf218"
+  },
+  "b1-05-time-clauses/quiz/4/translation": {
+    "text": "Je reste ici jusqu’à ce que tu reviennes.",
+    "source": "2ce4d8a0"
+  },
+  "b1-05-time-clauses/sections/0/body": {
+    "text": "Ce qui suit [[nachdem]] s’est passé en premier. Si la phrase principale est au passé, on utilise le Plusquamperfekt :\n[[Nachdem ich angekommen war, rief ich meine Eltern an.]]\nSi elle est au présent, on utilise le Perfekt :\n[[Nachdem ich gegessen habe, lerne ich Deutsch.]]",
+    "source": "38d5ab6c"
+  },
+  "b1-05-time-clauses/sections/0/title": {
+    "text": "nachdem : après que",
+    "source": "c206f077"
+  },
+  "b1-05-time-clauses/sections/1/body": {
+    "text": "Avec ces mots de liaison, pas besoin du Plusquamperfekt :",
+    "source": "dbc80828"
+  },
+  "b1-05-time-clauses/sections/1/phrases/0/translation": {
+    "text": "Avant de venir en Allemagne, j’ai appris l’allemand.",
+    "source": "0427cc40"
+  },
+  "b1-05-time-clauses/sections/1/phrases/1/translation": {
+    "text": "Attends que je revienne !",
+    "source": "cdc14c54"
+  },
+  "b1-05-time-clauses/sections/1/phrases/2/translation": {
+    "text": "Depuis que j’habite ici, je fais du vélo. (C’est toujours vrai : présent)",
+    "source": "805a349f"
+  },
+  "b1-05-time-clauses/sections/1/title": {
+    "text": "bevor, bis et seitdem",
+    "source": "58fcee0e"
+  },
+  "b1-05-time-clauses/sections/2/body": {
+    "text": "Le verbe conjugué est à la fin de la subordonnée. Si on commence par elle, le verbe de la principale vient juste après la virgule :\n[[Bevor ich gehe, trinke ich einen Kaffee.]]\n[[Ich trinke einen Kaffee, bevor ich gehe.]]",
+    "source": "b351e17b"
+  },
+  "b1-05-time-clauses/sections/2/title": {
+    "text": "L’ordre des mots",
+    "source": "f391cf2f"
+  },
+  "b1-05-time-clauses/support/0/explanation": {
+    "text": "[[finden]] avec [[haben]] : [[gefunden hatten]].",
+    "source": "cbd4a2ee"
+  },
+  "b1-05-time-clauses/support/0/translation": {
+    "text": "Après avoir trouvé l’appartement, nous avons fait la fête.",
+    "source": "23595ae2"
+  },
+  "b1-05-time-clauses/support/1/answer": {
+    "text": "Il a terminé le cours",
+    "source": "b55b142b"
+  },
+  "b1-05-time-clauses/support/1/distractors/0": {
+    "text": "Il a trouvé du travail",
+    "source": "7216878e"
+  },
+  "b1-05-time-clauses/support/1/distractors/1": {
+    "text": "Les deux en même temps",
+    "source": "ce4a1bf9"
+  },
+  "b1-05-time-clauses/support/1/explanation": {
+    "text": "Ce qui suit [[nachdem]] se passe en premier.",
+    "source": "bdac996c"
+  },
+  "b1-05-time-clauses/support/1/prompt": {
+    "text": "Que s’est-il passé en premier ?",
+    "source": "d8c286c9"
+  },
+  "b1-05-time-clauses/support/10/explanation": {
+    "text": "[[koche]] à la fin de la subordonnée, et [[kaufe]] juste après la virgule.",
+    "source": "fb3df7cf"
+  },
+  "b1-05-time-clauses/support/10/translation": {
+    "text": "Avant de cuisiner, je fais les courses.",
+    "source": "8310e18f"
+  },
+  "b1-05-time-clauses/support/11/explanation": {
+    "text": "C’est encore vrai maintenant, donc on utilise le présent : [[schlafe ich]].",
+    "source": "c3725f23"
+  },
+  "b1-05-time-clauses/support/11/translation": {
+    "text": "Depuis que je fais du sport, je dors mieux.",
+    "source": "a76d8045"
+  },
+  "b1-05-time-clauses/support/12/answer": {
+    "text": "pour quelque chose qui a commencé dans le passé et qui continue",
+    "source": "64aae664"
+  },
+  "b1-05-time-clauses/support/12/distractors/0": {
+    "text": "pour quelque chose qui aura lieu demain",
+    "source": "b5c102ad"
+  },
+  "b1-05-time-clauses/support/12/distractors/1": {
+    "text": "pour quelque chose qui s’est passé une seule fois",
+    "source": "1c87b604"
+  },
+  "b1-05-time-clauses/support/12/explanation": {
+    "text": "[[Seitdem ich hier wohne, …]] : j’habite toujours ici.",
+    "source": "b0569247"
+  },
+  "b1-05-time-clauses/support/12/prompt": {
+    "text": "Quand utilise-t-on [[seitdem]] ?",
+    "source": "73f62e09"
+  },
+  "b1-05-time-clauses/support/13/explanation": {
+    "text": "depuis que : [[seitdem]].",
+    "source": "e11b28cd"
+  },
+  "b1-05-time-clauses/support/13/prompt": {
+    "text": "Complète : [[___ wir ein Kind haben, schlafen wir wenig.]] (depuis que)",
+    "source": "1b48619c"
+  },
+  "b1-05-time-clauses/support/14/explanation": {
+    "text": "[[ist]] à la fin de la subordonnée, et [[lacht]] après la virgule.",
+    "source": "9e6ff678"
+  },
+  "b1-05-time-clauses/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-05-time-clauses/support/2/explanation": {
+    "text": "[[aufstehen]] avec [[sein]] : [[aufgestanden war]].",
+    "source": "b0dc3e4d"
+  },
+  "b1-05-time-clauses/support/2/prompt": {
+    "text": "Complète : [[Nachdem ich aufgestanden ___, machte ich Frühstück.]] (sein)",
+    "source": "c6acbdfc"
+  },
+  "b1-05-time-clauses/support/3/explanation": {
+    "text": "La phrase principale est au présent ([[gehe]]), donc on utilise le Perfekt : [[gegessen habe]].",
+    "source": "74d42dc6"
+  },
+  "b1-05-time-clauses/support/3/prompt": {
+    "text": "Complète (au présent) : [[Nachdem ich gegessen ___, gehe ich los.]]",
+    "source": "2b8fc3b0"
+  },
+  "b1-05-time-clauses/support/4/explanation": {
+    "text": "[[war]] à la fin de la subordonnée, puis [[weinte]] tout de suite après.",
+    "source": "aea5e373"
+  },
+  "b1-05-time-clauses/support/4/translation": {
+    "text": "Après son départ, elle a pleuré.",
+    "source": "db446179"
+  },
+  "b1-05-time-clauses/support/5/explanation": {
+    "text": "D’abord l’arrivée, puis l’appel : [[nachdem]].",
+    "source": "3157611b"
+  },
+  "b1-05-time-clauses/support/5/translation": {
+    "text": "Après son arrivée, elle a appelé sa mère.",
+    "source": "93231a1f"
+  },
+  "b1-05-time-clauses/support/6/answer": {
+    "text": "avant que",
+    "source": "08e28663"
+  },
+  "b1-05-time-clauses/support/6/distractors/0": {
+    "text": "après que",
+    "source": "9ba4a717"
+  },
+  "b1-05-time-clauses/support/6/distractors/1": {
+    "text": "depuis que",
+    "source": "5b881a8a"
+  },
+  "b1-05-time-clauses/support/6/explanation": {
+    "text": "[[Bevor ich schlafe, lese ich.]] : je lis d’abord, puis je dors.",
+    "source": "dfaa8a2e"
+  },
+  "b1-05-time-clauses/support/6/prompt": {
+    "text": "Que veut dire [[bevor]] ?",
+    "source": "d2da15cb"
+  },
+  "b1-05-time-clauses/support/7/explanation": {
+    "text": "On se lave d’abord les mains, puis on mange : [[bevor]].",
+    "source": "46ded750"
+  },
+  "b1-05-time-clauses/support/7/translation": {
+    "text": "Lave-toi les mains avant de manger !",
+    "source": "832c95be"
+  },
+  "b1-05-time-clauses/support/8/explanation": {
+    "text": "L’attente a duré jusqu’à la fin de la pluie : [[bis]].",
+    "source": "40b35038"
+  },
+  "b1-05-time-clauses/support/8/translation": {
+    "text": "Nous avons attendu que la pluie s’arrête.",
+    "source": "844b770f"
+  },
+  "b1-05-time-clauses/support/9/explanation": {
+    "text": "jusqu’à ce que : [[bis]].",
+    "source": "ceb9ea28"
+  },
+  "b1-05-time-clauses/support/9/prompt": {
+    "text": "Complète : [[Ich übe, ___ ich es kann.]] (jusqu’à ce que)",
+    "source": "13a56122"
+  },
   "b1-05-time-clauses/title": {
     "text": "Un nouveau départ : les propositions de temps",
     "source": "04c3c643"
+  },
+  "word/allmählich/exampleTranslation": {
+    "text": "Peu à peu, j’ai mieux compris les gens.",
+    "source": "89d1a1e4"
+  },
+  "word/allmählich/meaning": {
+    "text": "peu à peu",
+    "source": "99d82384"
+  },
+  "word/anfangs/exampleTranslation": {
+    "text": "Au début, je ne connaissais personne ici.",
+    "source": "fe359f20"
+  },
+  "word/anfangs/meaning": {
+    "text": "au début",
+    "source": "9cd12fb8"
+  },
+  "word/befremdlich/exampleTranslation": {
+    "text": "Au début, je trouvais certaines règles étranges.",
+    "source": "11ba4696"
+  },
+  "word/befremdlich/meaning": {
+    "text": "déconcertant, étrange",
+    "source": "877cf802"
+  },
+  "word/bevor/exampleTranslation": {
+    "text": "Avant de faire les courses, j’écris une liste.",
+    "source": "74d4059f"
+  },
+  "word/bevor/meaning": {
+    "text": "avant que, avant de",
+    "source": "08e28663"
+  },
+  "word/die Anpassung/exampleTranslation": {
+    "text": "L’adaptation a duré quelques mois.",
+    "source": "e4ce89ec"
+  },
+  "word/die Anpassung/meaning": {
+    "text": "l’adaptation",
+    "source": "0ce61330"
+  },
+  "word/die Einreise/exampleTranslation": {
+    "text": "Pour entrer dans le pays, il nous fallait un visa.",
+    "source": "771f7a67"
+  },
+  "word/die Einreise/meaning": {
+    "text": "l’entrée (dans un pays)",
+    "source": "d87c756d"
+  },
+  "word/die Sehnsucht/exampleTranslation": {
+    "text": "Ma famille me manquait souvent.",
+    "source": "51d04aaf"
+  },
+  "word/die Sehnsucht/meaning": {
+    "text": "le manque, la nostalgie",
+    "source": "f4736353"
+  },
+  "word/die Umstellung/exampleTranslation": {
+    "text": "Le déménagement a été un grand changement pour tout le monde.",
+    "source": "310bdf19"
+  },
+  "word/die Umstellung/meaning": {
+    "text": "le grand changement (de vie)",
+    "source": "02f48f32"
+  },
+  "word/mittlerweile/exampleTranslation": {
+    "text": "Maintenant, je parle bien allemand.",
+    "source": "699a661a"
+  },
+  "word/mittlerweile/meaning": {
+    "text": "entre-temps, maintenant (avec le temps)",
+    "source": "ccc41d44"
+  },
+  "word/nachdem/exampleTranslation": {
+    "text": "Après m’être douché, je suis allé me coucher.",
+    "source": "19e21276"
+  },
+  "word/nachdem/meaning": {
+    "text": "après que, après avoir…",
+    "source": "9ba4a717"
+  },
+  "word/seitdem/exampleTranslation": {
+    "text": "Depuis que j’habite ici, je me suis fait beaucoup d’amis.",
+    "source": "64ead729"
+  },
+  "word/seitdem/meaning": {
+    "text": "depuis que",
+    "source": "5b881a8a"
+  },
+  "word/sich anpassen/exampleTranslation": {
+    "text": "Les enfants se sont vite adaptés.",
+    "source": "ea5aa99e"
+  },
+  "word/sich anpassen/meaning": {
+    "text": "s’adapter",
+    "source": "8365b833"
+  },
+  "word/sich einleben/exampleTranslation": {
+    "text": "Nous nous sentons maintenant chez nous à Hambourg.",
+    "source": "bd0719eb"
+  },
+  "word/sich einleben/meaning": {
+    "text": "s’acclimater, prendre ses marques",
+    "source": "3898f318"
+  },
+  "word/sich gewöhnen/exampleTranslation": {
+    "text": "Je me suis habitué au temps qu’il fait ici.",
+    "source": "f6705287"
+  },
+  "word/sich gewöhnen/meaning": {
+    "text": "s’habituer (à)",
+    "source": "8c210fdc"
+  },
+  "word/sich zurechtfinden/exampleTranslation": {
+    "text": "Dans la nouvelle ville, je me suis vite débrouillé.",
+    "source": "785d3fe7"
+  },
+  "word/sich zurechtfinden/meaning": {
+    "text": "se repérer, se débrouiller (dans un lieu)",
+    "source": "ae1d502a"
+  },
+  "word/ungewohnt/exampleTranslation": {
+    "text": "Dîner si tôt était inhabituel pour nous.",
+    "source": "3b067b6c"
+  },
+  "word/ungewohnt/meaning": {
+    "text": "inhabituel",
+    "source": "1a41f642"
+  },
+  "word/vertraut/exampleTranslation": {
+    "text": "Au bout d’un an, la ville m’était familière.",
+    "source": "2df997a9"
+  },
+  "word/vertraut/meaning": {
+    "text": "familier",
+    "source": "53e2d028"
+  },
+  "word/zunächst/exampleTranslation": {
+    "text": "Nous avons d’abord habité chez des amis, puis nous avons trouvé un appartement.",
+    "source": "47eb739e"
+  },
+  "word/zunächst/meaning": {
+    "text": "d’abord, dans un premier temps",
+    "source": "c830e5c8"
   }
 }

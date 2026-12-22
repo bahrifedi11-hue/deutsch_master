@@ -1,6 +1,390 @@
 {
+  "b1-22-verbs-prep-acc/examples/0/translation": {
+    "text": "Je pense tous les jours à ma famille.",
+    "source": "2b16d4d1"
+  },
+  "b1-22-verbs-prep-acc/examples/1/translation": {
+    "text": "Elle est tombée amoureuse de son voisin.",
+    "source": "3786b437"
+  },
+  "b1-22-verbs-prep-acc/examples/2/translation": {
+    "text": "Je peux toujours compter sur ma meilleure amie.",
+    "source": "69c79baf"
+  },
+  "b1-22-verbs-prep-acc/examples/3/translation": {
+    "text": "Nous attendons le mariage avec impatience.",
+    "source": "9a9dc01c"
+  },
+  "b1-22-verbs-prep-acc/examples/4/translation": {
+    "text": "Cette longue dispute l’énerve.",
+    "source": "9fc7fca5"
+  },
+  "b1-22-verbs-prep-acc/exercises/0/explanation": {
+    "text": "Cela n’a pas encore eu lieu, on dit donc [[sich freuen auf]].",
+    "source": "edc770e2"
+  },
+  "b1-22-verbs-prep-acc/exercises/0/translation": {
+    "text": "J’attends avec impatience le week-end prochain.",
+    "source": "246173c5"
+  },
+  "b1-22-verbs-prep-acc/exercises/1/translation": {
+    "text": "Tu penses encore souvent à ton ex ?",
+    "source": "2ce2c028"
+  },
+  "b1-22-verbs-prep-acc/exercises/2/explanation": {
+    "text": "Le verbe avec sa préposition fixe : [[sich kümmern um]].",
+    "source": "85370162"
+  },
+  "b1-22-verbs-prep-acc/exercises/2/prompt": {
+    "text": "Quelle préposition convient ? [[Er kümmert sich ___ seine kranke Frau.]]",
+    "source": "593d1212"
+  },
+  "b1-22-verbs-prep-acc/exercises/3/explanation": {
+    "text": "[[auf ihren Mann]] forme un bloc à la fin de la phrase.",
+    "source": "e37eca09"
+  },
+  "b1-22-verbs-prep-acc/exercises/3/translation": {
+    "text": "Elle attend son mari depuis une heure.",
+    "source": "af28b0e4"
+  },
+  "b1-22-verbs-prep-acc/exercises/4/prompt": {
+    "text": "Complète : [[Ich habe mich ___ ihn verliebt.]]",
+    "source": "760ed8b1"
+  },
+  "b1-22-verbs-prep-acc/quiz/0/translation": {
+    "text": "Est-ce que je peux compter sur toi ?",
+    "source": "ea38027c"
+  },
+  "b1-22-verbs-prep-acc/quiz/1/translation": {
+    "text": "Lena s’énerve contre son frère.",
+    "source": "34caa940"
+  },
+  "b1-22-verbs-prep-acc/quiz/2/prompt": {
+    "text": "Complète : [[Danke für die Blumen! Ich freue mich sehr ___.]]",
+    "source": "76d12904"
+  },
+  "b1-22-verbs-prep-acc/quiz/3/translation": {
+    "text": "Qui s’occupe du bébé aujourd’hui ?",
+    "source": "bb84a64a"
+  },
+  "b1-22-verbs-prep-acc/quiz/4/translation": {
+    "text": "Il pense toujours au lendemain.",
+    "source": "cf8697b8"
+  },
+  "b1-22-verbs-prep-acc/sections/0/body": {
+    "text": "Beaucoup de verbes s’emploient avec une préposition fixe, qu’on ne peut pas deviner à partir du français. On l’apprend avec le verbe, comme un seul mot :",
+    "source": "3932d8e4"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/0/translation": {
+    "text": "penser à",
+    "source": "df0d483a"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/1/translation": {
+    "text": "se réjouir de, attendre avec impatience (une chose à venir)",
+    "source": "754e86c7"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/2/translation": {
+    "text": "être content de (une chose arrivée)",
+    "source": "248ff0db"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/3/translation": {
+    "text": "tomber amoureux de",
+    "source": "5ce16658"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/4/translation": {
+    "text": "compter sur",
+    "source": "a57f714c"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/5/translation": {
+    "text": "s’occuper de",
+    "source": "3f9f688c"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/6/translation": {
+    "text": "s’énerver à cause de",
+    "source": "2e2c8c4d"
+  },
+  "b1-22-verbs-prep-acc/sections/0/phrases/7/translation": {
+    "text": "attendre",
+    "source": "f33e7494"
+  },
+  "b1-22-verbs-prep-acc/sections/0/title": {
+    "text": "La préposition fait partie du verbe",
+    "source": "69c5faf3"
+  },
+  "b1-22-verbs-prep-acc/sections/1/body": {
+    "text": "Avec ces verbes, le nom qui suit la préposition est à l’Akkusativ :\n[[Ich denke oft an meinen Freund.]]\n[[Er hat sich in die neue Kollegin verliebt.]]",
+    "source": "fa02633b"
+  },
+  "b1-22-verbs-prep-acc/sections/1/title": {
+    "text": "Le cas : Akkusativ",
+    "source": "14689db2"
+  },
+  "b1-22-verbs-prep-acc/sections/2/body": {
+    "text": "[[sich freuen auf]] pour quelque chose qui n’a pas encore eu lieu : [[Ich freue mich auf den Urlaub.]]\n[[sich freuen über]] pour quelque chose qui est là ou qui a eu lieu : [[Ich freue mich über das Geschenk.]]",
+    "source": "3c5169fc"
+  },
+  "b1-22-verbs-prep-acc/sections/2/title": {
+    "text": "auf ou über ?",
+    "source": "856a2f0f"
+  },
+  "b1-22-verbs-prep-acc/sections/3/body": {
+    "text": "La préposition et son nom forment un bloc, qui se place souvent vers la fin de la phrase : [[Wir kümmern uns heute um die Kinder.]]",
+    "source": "c0202a7a"
+  },
+  "b1-22-verbs-prep-acc/sections/3/title": {
+    "text": "L’ordre des mots",
+    "source": "b810cd69"
+  },
+  "b1-22-verbs-prep-acc/support/0/translation": {
+    "text": "Nous attendons ta réponse.",
+    "source": "567e153a"
+  },
+  "b1-22-verbs-prep-acc/support/1/explanation": {
+    "text": "[[denken an]] : penser à.",
+    "source": "06de3516"
+  },
+  "b1-22-verbs-prep-acc/support/1/prompt": {
+    "text": "Quelle préposition va avec [[denken]] ?",
+    "source": "11179f45"
+  },
+  "b1-22-verbs-prep-acc/support/10/answer": {
+    "text": "pour une chose à venir",
+    "source": "c0fa340e"
+  },
+  "b1-22-verbs-prep-acc/support/10/distractors/0": {
+    "text": "pour une chose qui s’est passée hier",
+    "source": "8f4c9843"
+  },
+  "b1-22-verbs-prep-acc/support/10/distractors/1": {
+    "text": "pour une chose que je tiens maintenant dans la main",
+    "source": "63d7ce68"
+  },
+  "b1-22-verbs-prep-acc/support/10/explanation": {
+    "text": "[[Ich freue mich auf den Sommer.]] : l’été n’est pas encore là.",
+    "source": "8a72d707"
+  },
+  "b1-22-verbs-prep-acc/support/10/prompt": {
+    "text": "Quand dit-on [[sich freuen auf]] ?",
+    "source": "376e07cc"
+  },
+  "b1-22-verbs-prep-acc/support/11/explanation": {
+    "text": "[[nächste Woche]] : cela n’a pas encore eu lieu, donc [[auf]].",
+    "source": "d7a4aab4"
+  },
+  "b1-22-verbs-prep-acc/support/11/translation": {
+    "text": "Les enfants attendent avec impatience leur anniversaire la semaine prochaine.",
+    "source": "1ffd1ad5"
+  },
+  "b1-22-verbs-prep-acc/support/12/explanation": {
+    "text": "La visite a eu lieu : [[über]].",
+    "source": "a314601a"
+  },
+  "b1-22-verbs-prep-acc/support/12/translation": {
+    "text": "Elle était contente de la visite d’hier.",
+    "source": "b87e7fd7"
+  },
+  "b1-22-verbs-prep-acc/support/13/explanation": {
+    "text": "Le voyage est demain, donc [[auf]] + Akkusativ.",
+    "source": "6645ca5f"
+  },
+  "b1-22-verbs-prep-acc/support/13/prompt": {
+    "text": "Complète : [[Morgen fahren wir ans Meer. Wir freuen uns ___.]]",
+    "source": "0883121e"
+  },
+  "b1-22-verbs-prep-acc/support/14/explanation": {
+    "text": "La note est déjà là : [[sich freuen über]].",
+    "source": "e698a861"
+  },
+  "b1-22-verbs-prep-acc/support/14/prompt": {
+    "text": "Complète : [[Ich habe die Prüfung bestanden und freue mich ___ die gute Note.]]",
+    "source": "ad5d7fd1"
+  },
+  "b1-22-verbs-prep-acc/support/2/explanation": {
+    "text": "[[sich ärgern über]] : s’énerver à cause de.",
+    "source": "bf77de17"
+  },
+  "b1-22-verbs-prep-acc/support/2/prompt": {
+    "text": "Complète : [[Ich ärgere mich ___ das Wetter.]]",
+    "source": "44c2ce9a"
+  },
+  "b1-22-verbs-prep-acc/support/3/translation": {
+    "text": "Paul est tombé amoureux d’une médecin.",
+    "source": "71421aae"
+  },
+  "b1-22-verbs-prep-acc/support/4/explanation": {
+    "text": "[[auf mich]] vient avant l’infinitif [[verlassen]], qui est à la fin.",
+    "source": "79c0c512"
+  },
+  "b1-22-verbs-prep-acc/support/4/translation": {
+    "text": "Tu peux toujours compter sur moi.",
+    "source": "74f49363"
+  },
+  "b1-22-verbs-prep-acc/support/5/translation": {
+    "text": "J’attends le bus.",
+    "source": "bfcc899a"
+  },
+  "b1-22-verbs-prep-acc/support/6/translation": {
+    "text": "Elle s’occupe de son père.",
+    "source": "6e415719"
+  },
+  "b1-22-verbs-prep-acc/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-22-verbs-prep-acc/support/8/prompt": {
+    "text": "Complète : [[Ich verlasse mich auf ___.]] (du)",
+    "source": "2ed454cc"
+  },
+  "b1-22-verbs-prep-acc/support/9/translation": {
+    "text": "Nous sommes ravis de cette belle lettre.",
+    "source": "302488df"
+  },
   "b1-22-verbs-prep-acc/title": {
     "text": "Amour et relations : verbes avec préposition (accusatif)",
     "source": "9dab7784"
+  },
+  "word/der Heiratsantrag/exampleTranslation": {
+    "text": "Il l’a demandée en mariage sur la plage.",
+    "source": "75d46e5d"
+  },
+  "word/der Heiratsantrag/meaning": {
+    "text": "la demande en mariage",
+    "source": "32f734ad"
+  },
+  "word/der Lebenspartner/exampleTranslation": {
+    "text": "Son compagnon vient d’Espagne.",
+    "source": "ca1e36a2"
+  },
+  "word/der Lebenspartner/meaning": {
+    "text": "le compagnon (de vie)",
+    "source": "0818bc69"
+  },
+  "word/der Liebeskummer/exampleTranslation": {
+    "text": "Une bonne conversation aide contre un chagrin d’amour.",
+    "source": "00209581"
+  },
+  "word/der Liebeskummer/meaning": {
+    "text": "le chagrin d’amour",
+    "source": "a2ea516d"
+  },
+  "word/die Ehe/exampleTranslation": {
+    "text": "Mes grands-parents forment un couple heureux.",
+    "source": "4275a735"
+  },
+  "word/die Ehe/meaning": {
+    "text": "le mariage (la vie à deux)",
+    "source": "1d7e0fb7"
+  },
+  "word/die Eifersucht/exampleTranslation": {
+    "text": "Sa jalousie gâche tout.",
+    "source": "9bf55e58"
+  },
+  "word/die Eifersucht/meaning": {
+    "text": "la jalousie",
+    "source": "fdab9020"
+  },
+  "word/die Fernbeziehung/exampleTranslation": {
+    "text": "Ils ont une relation à distance depuis deux ans.",
+    "source": "634316c0"
+  },
+  "word/die Fernbeziehung/meaning": {
+    "text": "la relation à distance",
+    "source": "aa36fb0c"
+  },
+  "word/die Lebenspartnerin/exampleTranslation": {
+    "text": "Il habite à Kiel avec sa compagne.",
+    "source": "c9701e84"
+  },
+  "word/die Lebenspartnerin/meaning": {
+    "text": "la compagne (de vie)",
+    "source": "c779c264"
+  },
+  "word/die Partnerschaft/exampleTranslation": {
+    "text": "Dans un couple qui va bien, on se parle franchement.",
+    "source": "a86602cc"
+  },
+  "word/die Partnerschaft/meaning": {
+    "text": "la relation de couple",
+    "source": "a3c1b193"
+  },
+  "word/die Romanze/exampleTranslation": {
+    "text": "L’idylle de vacances est devenue un long amour.",
+    "source": "5d16165b"
+  },
+  "word/die Romanze/meaning": {
+    "text": "l’idylle, l’aventure",
+    "source": "4bb8f50c"
+  },
+  "word/die Scheidung/exampleTranslation": {
+    "text": "Après le divorce, ils sont restés amis.",
+    "source": "908eafb4"
+  },
+  "word/die Scheidung/meaning": {
+    "text": "le divorce",
+    "source": "0a39b9f3"
+  },
+  "word/die Trennung/exampleTranslation": {
+    "text": "La séparation a été difficile pour les deux.",
+    "source": "e3fb450e"
+  },
+  "word/die Trennung/meaning": {
+    "text": "la séparation",
+    "source": "d85f3f9e"
+  },
+  "word/die Treue/exampleTranslation": {
+    "text": "Pour moi, la fidélité est très importante.",
+    "source": "836b31c2"
+  },
+  "word/die Treue/meaning": {
+    "text": "la fidélité",
+    "source": "146b7cf8"
+  },
+  "word/die Zuneigung/exampleTranslation": {
+    "text": "Les enfants ont besoin de beaucoup d’affection.",
+    "source": "b39cfd50"
+  },
+  "word/die Zuneigung/meaning": {
+    "text": "l’affection",
+    "source": "dddf7972"
+  },
+  "word/flirten/exampleTranslation": {
+    "text": "À la fête, il a flirté avec une collègue.",
+    "source": "e93072a3"
+  },
+  "word/flirten/meaning": {
+    "text": "flirter",
+    "source": "c15e242e"
+  },
+  "word/sich sehnen/exampleTranslation": {
+    "text": "Il se languit de sa copine.",
+    "source": "0817eab0"
+  },
+  "word/sich sehnen/meaning": {
+    "text": "se languir (de), avoir envie de revoir",
+    "source": "93abdaa9"
+  },
+  "word/sich versöhnen/exampleTranslation": {
+    "text": "Après la dispute, ils se sont vite réconciliés.",
+    "source": "bc4c3146"
+  },
+  "word/sich versöhnen/meaning": {
+    "text": "se réconcilier",
+    "source": "16fb7dd8"
+  },
+  "word/treu/exampleTranslation": {
+    "text": "Il lui est toujours resté fidèle.",
+    "source": "e1d2c711"
+  },
+  "word/treu/meaning": {
+    "text": "fidèle",
+    "source": "2102b26b"
+  },
+  "word/vergeben/exampleTranslation": {
+    "text": "Elle lui a pardonné son erreur.",
+    "source": "09f2155a"
+  },
+  "word/vergeben/meaning": {
+    "text": "pardonner",
+    "source": "e988d507"
   }
 }

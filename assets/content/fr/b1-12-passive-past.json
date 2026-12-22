@@ -1,6 +1,398 @@
 {
+  "b1-12-passive-past/examples/0/translation": {
+    "text": "Dans la nuit, une caisse a été volée dans un magasin.",
+    "source": "3899a96e"
+  },
+  "b1-12-passive-past/examples/1/translation": {
+    "text": "La rue a été fermée par la police.",
+    "source": "97353602"
+  },
+  "b1-12-passive-past/examples/2/translation": {
+    "text": "Personne n’a été blessé.",
+    "source": "fff9da1e"
+  },
+  "b1-12-passive-past/examples/3/translation": {
+    "text": "Mon vélo a été volé hier.",
+    "source": "ec2247d2"
+  },
+  "b1-12-passive-past/examples/4/translation": {
+    "text": "Les papiers ont été retrouvés dans le parc.",
+    "source": "36e42b2f"
+  },
+  "b1-12-passive-past/exercises/0/explanation": {
+    "text": "[[die Nachbarn]] est au pluriel ; au Passiv Präteritum : [[wurden befragt]].",
+    "source": "32b55960"
+  },
+  "b1-12-passive-past/exercises/0/translation": {
+    "text": "Les voisins ont été interrogés par la police. (Passiv)",
+    "source": "946a6b28"
+  },
+  "b1-12-passive-past/exercises/1/explanation": {
+    "text": "Passiv au Perfekt : [[ist gefunden worden]].",
+    "source": "cd7252b4"
+  },
+  "b1-12-passive-past/exercises/1/translation": {
+    "text": "Ma valise a été retrouvée hier.",
+    "source": "832b6e66"
+  },
+  "b1-12-passive-past/exercises/2/explanation": {
+    "text": "L’auxiliaire est [[sein]], et à la fin on met [[worden]], sans [[ge-]].",
+    "source": "bf8b1ed7"
+  },
+  "b1-12-passive-past/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-12-passive-past/exercises/3/explanation": {
+    "text": "[[wurde]] est en deuxième position, et [[gebaut]] à la fin.",
+    "source": "f2fe27e6"
+  },
+  "b1-12-passive-past/exercises/3/translation": {
+    "text": "La vieille maison a été construite en 1920.",
+    "source": "ce9101d4"
+  },
+  "b1-12-passive-past/exercises/4/explanation": {
+    "text": "[[wird]] au présent devient [[wurde]] au Präteritum.",
+    "source": "a76f597b"
+  },
+  "b1-12-passive-past/exercises/4/prompt": {
+    "text": "Mets au Präteritum : [[Die Bank wird geschlossen. → Die Bank ___ geschlossen.]]",
+    "source": "82e2b734"
+  },
+  "b1-12-passive-past/quiz/0/translation": {
+    "text": "Hier, trois voitures ont été volées dans notre rue.",
+    "source": "433d5ad9"
+  },
+  "b1-12-passive-past/quiz/1/translation": {
+    "text": "Les fenêtres ont déjà été nettoyées.",
+    "source": "33f77316"
+  },
+  "b1-12-passive-past/quiz/2/prompt": {
+    "text": "Quelle phrase est au Passiv Perfekt ?",
+    "source": "e29728f6"
+  },
+  "b1-12-passive-past/quiz/3/prompt": {
+    "text": "Mets au Passiv : [[Man brachte den Mann ins Krankenhaus.]]",
+    "source": "0c1dc18d"
+  },
+  "b1-12-passive-past/quiz/4/translation": {
+    "text": "La clé n’a pas encore été retrouvée.",
+    "source": "b01b3e18"
+  },
+  "b1-12-passive-past/sections/0/body": {
+    "text": "On utilise [[wurde]] avec le Partizip II.\nConjugaison : [[ich wurde, du wurdest, er wurde, wir wurden, ihr wurdet, sie wurden]].",
+    "source": "2f2c7d26"
+  },
+  "b1-12-passive-past/sections/0/phrases/0/translation": {
+    "text": "Le voleur a été retrouvé hier.",
+    "source": "9c590b70"
+  },
+  "b1-12-passive-past/sections/0/phrases/1/translation": {
+    "text": "Deux voitures ont été volées.",
+    "source": "d82554d6"
+  },
+  "b1-12-passive-past/sections/0/title": {
+    "text": "Le Präteritum : dans les informations écrites",
+    "source": "0cb1dc5a"
+  },
+  "b1-12-passive-past/sections/1/body": {
+    "text": "On utilise [[ist / sind]] + Partizip II + [[worden]] :",
+    "source": "06bb09a6"
+  },
+  "b1-12-passive-past/sections/1/phrases/0/translation": {
+    "text": "La fenêtre a été réparée.",
+    "source": "8d658d74"
+  },
+  "b1-12-passive-past/sections/1/phrases/1/translation": {
+    "text": "Les sacs ont été retrouvés.",
+    "source": "d4bc673f"
+  },
+  "b1-12-passive-past/sections/1/title": {
+    "text": "Le Perfekt : à l’oral",
+    "source": "6a44101d"
+  },
+  "b1-12-passive-past/sections/2/body": {
+    "text": "[[geworden]] vient de [[werden]] au sens de « devenir » : [[Er ist Arzt geworden.]]\nMais au Passiv, on dit [[worden]] : [[Er ist gefragt worden.]] Et l’auxiliaire est toujours [[sein]], jamais [[haben]].",
+    "source": "c73bd70b"
+  },
+  "b1-12-passive-past/sections/2/title": {
+    "text": "Attention : worden, pas geworden",
+    "source": "3b9c20fb"
+  },
+  "b1-12-passive-past/support/0/explanation": {
+    "text": "Avec [[ich]] au Präteritum : [[wurde]].",
+    "source": "1ed0e4f9"
+  },
+  "b1-12-passive-past/support/0/translation": {
+    "text": "J’ai été appelé par une voisine. (Passiv)",
+    "source": "f1154753"
+  },
+  "b1-12-passive-past/support/1/explanation": {
+    "text": "[[diese Kirche]] est au singulier : [[wurde gebaut]].",
+    "source": "7f0f2850"
+  },
+  "b1-12-passive-past/support/1/translation": {
+    "text": "Quand cette église a-t-elle été construite ?",
+    "source": "b1f414b8"
+  },
+  "b1-12-passive-past/support/10/explanation": {
+    "text": "[[worden]] est le dernier mot, juste après le Partizip II.",
+    "source": "128f7f82"
+  },
+  "b1-12-passive-past/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-12-passive-past/support/11/explanation": {
+    "text": "Ici, [[werden]] veut dire « devenir », ce n’est pas le Passiv : on dit donc [[geworden]].",
+    "source": "5a532d7c"
+  },
+  "b1-12-passive-past/support/11/prompt": {
+    "text": "Complète : [[Lena ist Ärztin ___.]]",
+    "source": "77120364"
+  },
+  "b1-12-passive-past/support/12/answer": {
+    "text": "À l’oral",
+    "source": "3b8c95ba"
+  },
+  "b1-12-passive-past/support/12/distractors/0": {
+    "text": "dans les informations écrites",
+    "source": "53a04011"
+  },
+  "b1-12-passive-past/support/12/distractors/1": {
+    "text": "dans les histoires",
+    "source": "10324ed3"
+  },
+  "b1-12-passive-past/support/12/explanation": {
+    "text": "À l’oral : [[Er ist gefragt worden.]], et à l’écrit : [[Er wurde gefragt.]]",
+    "source": "04ab2102"
+  },
+  "b1-12-passive-past/support/12/prompt": {
+    "text": "Où utilise-t-on le plus le Passiv Perfekt ?",
+    "source": "86467a83"
+  },
+  "b1-12-passive-past/support/13/explanation": {
+    "text": "[[ist]] en deuxième position, et à la fin [[renoviert worden]].",
+    "source": "8ad56ad0"
+  },
+  "b1-12-passive-past/support/13/translation": {
+    "text": "La mairie a été rénovée l’année dernière.",
+    "source": "5577f38d"
+  },
+  "b1-12-passive-past/support/14/explanation": {
+    "text": "[[wurden]] devient [[sind … worden]].",
+    "source": "e0249bc2"
+  },
+  "b1-12-passive-past/support/14/prompt": {
+    "text": "Mets au Perfekt : [[Die Briefe wurden geschrieben.]]",
+    "source": "a614d95e"
+  },
+  "b1-12-passive-past/support/2/explanation": {
+    "text": "[[die Türen]] est un pluriel : [[wurden]].",
+    "source": "3acae7f7"
+  },
+  "b1-12-passive-past/support/2/prompt": {
+    "text": "Complète : [[Die Türen ___ um 20 Uhr geschlossen.]] (werden au Präteritum)",
+    "source": "11cc20cb"
+  },
+  "b1-12-passive-past/support/3/explanation": {
+    "text": "Dans les informations écrites sur le passé, on utilise le Präteritum.",
+    "source": "e0cb2cec"
+  },
+  "b1-12-passive-past/support/3/prompt": {
+    "text": "Quel temps utilise-t-on d’habitude dans une information écrite ?",
+    "source": "97923a36"
+  },
+  "b1-12-passive-past/support/4/explanation": {
+    "text": "[[wird → wurde]], et le Partizip II reste tel quel.",
+    "source": "390e5b90"
+  },
+  "b1-12-passive-past/support/4/prompt": {
+    "text": "Mets au Präteritum : [[Das Geld wird gezählt.]]",
+    "source": "193bb96e"
+  },
+  "b1-12-passive-past/support/5/explanation": {
+    "text": "[[bei dem Unfall]] en première position, puis [[wurde]], et [[verletzt]] à la fin.",
+    "source": "9e91fa1a"
+  },
+  "b1-12-passive-past/support/5/translation": {
+    "text": "Personne n’a été blessé dans l’accident.",
+    "source": "eb7e6885"
+  },
+  "b1-12-passive-past/support/6/explanation": {
+    "text": "Au Passiv, après [[wurde]] vient le Partizip II : [[gedreht]].",
+    "source": "c9f370d2"
+  },
+  "b1-12-passive-past/support/6/translation": {
+    "text": "Le film a été tourné à Vienne.",
+    "source": "4a89040f"
+  },
+  "b1-12-passive-past/support/7/explanation": {
+    "text": "Le Passiv au Perfekt se forme toujours avec [[sein]].",
+    "source": "9d53caf8"
+  },
+  "b1-12-passive-past/support/7/translation": {
+    "text": "Nous n’avons pas été invités.",
+    "source": "6ce66061"
+  },
+  "b1-12-passive-past/support/8/explanation": {
+    "text": "Au Passiv, on utilise [[worden]], sans [[ge-]].",
+    "source": "600b8f2a"
+  },
+  "b1-12-passive-past/support/8/translation": {
+    "text": "Le pain a été cuit ce matin.",
+    "source": "a8f46571"
+  },
+  "b1-12-passive-past/support/9/prompt": {
+    "text": "Complète : [[Das Paket ist gestern geliefert ___.]]",
+    "source": "7e26ec74"
+  },
   "b1-12-passive-past/title": {
     "text": "Faits divers : le passif au passé",
     "source": "f828af3c"
+  },
+  "word/berichten/exampleTranslation": {
+    "text": "Le journal parle de l’accident.",
+    "source": "230cff71"
+  },
+  "word/berichten/meaning": {
+    "text": "rapporter, informer",
+    "source": "8d427e66"
+  },
+  "word/das Gefängnis/exampleTranslation": {
+    "text": "Il est en prison depuis trois ans.",
+    "source": "2d305e50"
+  },
+  "word/das Gefängnis/meaning": {
+    "text": "la prison",
+    "source": "373b6d27"
+  },
+  "word/das Gericht/exampleTranslation": {
+    "text": "L’affaire passera devant le tribunal en mars.",
+    "source": "8b5339d0"
+  },
+  "word/das Gericht/meaning": {
+    "text": "le tribunal",
+    "source": "b1818f01"
+  },
+  "word/das Opfer/exampleTranslation": {
+    "text": "La victime a été transportée à l’hôpital.",
+    "source": "37ed6afa"
+  },
+  "word/das Opfer/meaning": {
+    "text": "la victime",
+    "source": "4de1a136"
+  },
+  "word/der Diebstahl/exampleTranslation": {
+    "text": "Le vol a été signalé tout de suite.",
+    "source": "491c8974"
+  },
+  "word/der Diebstahl/meaning": {
+    "text": "le vol",
+    "source": "60b2421b"
+  },
+  "word/der Einbrecher/exampleTranslation": {
+    "text": "Le cambrioleur est entré par la fenêtre.",
+    "source": "83780c2d"
+  },
+  "word/der Einbrecher/meaning": {
+    "text": "le cambrioleur",
+    "source": "a696ee11"
+  },
+  "word/der Einbruch/exampleTranslation": {
+    "text": "Après le cambriolage, elle a acheté une nouvelle serrure.",
+    "source": "e514dc17"
+  },
+  "word/der Einbruch/meaning": {
+    "text": "le cambriolage",
+    "source": "1a13cee4"
+  },
+  "word/der Täter/exampleTranslation": {
+    "text": "Le coupable n’a pas encore été retrouvé.",
+    "source": "7e0b553d"
+  },
+  "word/der Täter/meaning": {
+    "text": "le coupable, l’auteur (des faits)",
+    "source": "868a91c4"
+  },
+  "word/der Überfall/exampleTranslation": {
+    "text": "Personne n’a été blessé lors du braquage de la banque.",
+    "source": "ceb9a727"
+  },
+  "word/der Überfall/meaning": {
+    "text": "l’attaque à main armée, le braquage",
+    "source": "2c4eca4c"
+  },
+  "word/die Ermittlung/exampleTranslation": {
+    "text": "L’enquête est toujours en cours.",
+    "source": "09a9400a"
+  },
+  "word/die Ermittlung/meaning": {
+    "text": "l’enquête",
+    "source": "821d140f"
+  },
+  "word/die Haftstrafe/exampleTranslation": {
+    "text": "Le voleur a été condamné à un an de prison.",
+    "source": "934c6dbc"
+  },
+  "word/die Haftstrafe/meaning": {
+    "text": "la peine de prison",
+    "source": "32bc1fdb"
+  },
+  "word/die Meldung/exampleTranslation": {
+    "text": "La nouvelle est passée à la radio ce matin.",
+    "source": "1bb34789"
+  },
+  "word/die Meldung/meaning": {
+    "text": "l’information, la brève",
+    "source": "61319404"
+  },
+  "word/die Reportage/exampleTranslation": {
+    "text": "Il y a un reportage sur la police à la télé.",
+    "source": "4b34efa6"
+  },
+  "word/die Reportage/meaning": {
+    "text": "le reportage",
+    "source": "879e51b4"
+  },
+  "word/einbrechen/exampleTranslation": {
+    "text": "La pharmacie a été cambriolée dans la nuit.",
+    "source": "bf3d5432"
+  },
+  "word/einbrechen/meaning": {
+    "text": "cambrioler, entrer par effraction",
+    "source": "67eb809c"
+  },
+  "word/ermitteln/exampleTranslation": {
+    "text": "La police enquête sur cette affaire.",
+    "source": "2c6cbc0f"
+  },
+  "word/ermitteln/meaning": {
+    "text": "enquêter",
+    "source": "682d5d80"
+  },
+  "word/festnehmen/exampleTranslation": {
+    "text": "Deux hommes ont été interpellés hier.",
+    "source": "1102d076"
+  },
+  "word/festnehmen/meaning": {
+    "text": "arrêter, interpeller",
+    "source": "dfbde3f1"
+  },
+  "word/verhaften/exampleTranslation": {
+    "text": "L’homme a été arrêté à l’aéroport.",
+    "source": "e6fe7d05"
+  },
+  "word/verhaften/meaning": {
+    "text": "arrêter (sur mandat)",
+    "source": "972c0b3d"
+  },
+  "word/verurteilen/exampleTranslation": {
+    "text": "Il a été condamné à deux ans de prison.",
+    "source": "9544d743"
+  },
+  "word/verurteilen/meaning": {
+    "text": "condamner",
+    "source": "2bd2ffb9"
   }
 }

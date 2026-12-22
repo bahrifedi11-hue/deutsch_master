@@ -1,6 +1,386 @@
 {
+  "b1-45-sentence-structure/examples/0/translation": {
+    "text": "Depuis mai, il travaille avec grand plaisir dans une boulangerie.",
+    "source": "f4da2633"
+  },
+  "b1-45-sentence-structure/examples/1/translation": {
+    "text": "Bien que le travail soit dur, il me plaît.",
+    "source": "24439440"
+  },
+  "b1-45-sentence-structure/examples/2/translation": {
+    "text": "L’entreprise où je suis apprenti compte trente employés.",
+    "source": "31f7ded8"
+  },
+  "b1-45-sentence-structure/examples/3/translation": {
+    "text": "Je crois que le métier que tu as choisi te convient bien.",
+    "source": "71aa9888"
+  },
+  "b1-45-sentence-structure/examples/4/translation": {
+    "text": "Après avoir fini l’école, elle a cherché un emploi.",
+    "source": "19e618bf"
+  },
+  "b1-45-sentence-structure/exercises/0/explanation": {
+    "text": "Le temps ([[am Montag]]), puis la manière ([[mit dem Bus]]), puis le lieu ([[nach Linz]]).",
+    "source": "8c288e4d"
+  },
+  "b1-45-sentence-structure/exercises/0/prompt": {
+    "text": "Quel est le meilleur ordre ?",
+    "source": "2ab41e31"
+  },
+  "b1-45-sentence-structure/exercises/1/explanation": {
+    "text": "La subordonnée est en première position, donc le verbe vient juste après la virgule.",
+    "source": "f06eb99e"
+  },
+  "b1-45-sentence-structure/exercises/1/translation": {
+    "text": "Comme il travaille bien, il est mieux payé.",
+    "source": "32b3a249"
+  },
+  "b1-45-sentence-structure/exercises/2/explanation": {
+    "text": "La relative se place juste après [[der Mann]], entre deux virgules, puis vient [[ist]].",
+    "source": "1f6e405e"
+  },
+  "b1-45-sentence-structure/exercises/2/translation": {
+    "text": "L’homme qui est là-bas est mon maître d’apprentissage.",
+    "source": "9419d1ab"
+  },
+  "b1-45-sentence-structure/exercises/3/explanation": {
+    "text": "Le dernier verbe se rapporte à [[das Buch]] dans la phrase avec [[dass]] : [[steht]].",
+    "source": "fc4c2044"
+  },
+  "b1-45-sentence-structure/exercises/3/translation": {
+    "text": "Je sais que le livre que tu cherches est sur l’étagère.",
+    "source": "64788c41"
+  },
+  "b1-45-sentence-structure/exercises/4/explanation": {
+    "text": "Le verbe vient juste après la virgule, au Präteritum : [[lernte]].",
+    "source": "30e7dc22"
+  },
+  "b1-45-sentence-structure/exercises/4/prompt": {
+    "text": "Complète : [[Obwohl ich müde war, ___ ich weiter.]] (lernen, Präteritum)",
+    "source": "7caa25dc"
+  },
+  "b1-45-sentence-structure/quiz/0/prompt": {
+    "text": "Quel est le meilleur ordre ?",
+    "source": "2ab41e31"
+  },
+  "b1-45-sentence-structure/quiz/1/translation": {
+    "text": "Quand l’apprentissage sera terminé, je voyagerai pendant six mois.",
+    "source": "bd3d7a2a"
+  },
+  "b1-45-sentence-structure/quiz/2/prompt": {
+    "text": "Où se place la relative ?",
+    "source": "5a90eb30"
+  },
+  "b1-45-sentence-structure/quiz/3/translation": {
+    "text": "J’espère que l’emploi que j’ai trouvé est bien.",
+    "source": "12551d2e"
+  },
+  "b1-45-sentence-structure/quiz/4/translation": {
+    "text": "Il va tous les jours au travail à vélo.",
+    "source": "e4dadf2f"
+  },
+  "b1-45-sentence-structure/sections/0/body": {
+    "text": "Quand il y a beaucoup d’informations au milieu de la phrase, on les range en général ainsi :\nle temps ([[temporal: wann?]]) → la cause ([[kausal: warum?]]) → la manière ([[modal: wie?]]) → le lieu ([[lokal: wo? wohin?]]).\nOn peut mettre l’une d’elles en première position, et les autres gardent leur ordre : [[Morgen fahre ich wegen der Prüfung mit dem Zug nach Graz.]]",
+    "source": "2ac3c204"
+  },
+  "b1-45-sentence-structure/sections/0/phrases/0/translation": {
+    "text": "Demain, je vais à Graz en train à cause de l’examen.",
+    "source": "adf5fb1d"
+  },
+  "b1-45-sentence-structure/sections/0/title": {
+    "text": "TeKaMoLo : l’ordre au milieu de la phrase",
+    "source": "45cae1c7"
+  },
+  "b1-45-sentence-structure/sections/1/body": {
+    "text": "En tête de phrase, la subordonnée occupe toute la première position : le verbe vient donc juste après la virgule :",
+    "source": "c2020eeb"
+  },
+  "b1-45-sentence-structure/sections/1/phrases/0/translation": {
+    "text": "Comme j’étais malade, je n’ai pas pu venir.",
+    "source": "725f8eab"
+  },
+  "b1-45-sentence-structure/sections/1/title": {
+    "text": "La subordonnée en premier",
+    "source": "752bc8ed"
+  },
+  "b1-45-sentence-structure/sections/2/body": {
+    "text": "Une relative à l’intérieur d’une autre phrase : on la place juste après son nom, entre deux virgules, puis on termine la première phrase.\nConseil : lis d’abord ce qui est en dehors des virgules, puis ce qu’il y a entre elles.",
+    "source": "45ac522c"
+  },
+  "b1-45-sentence-structure/sections/2/phrases/0/translation": {
+    "text": "J’espère réussir l’apprentissage que j’ai commencé.",
+    "source": "71971d9f"
+  },
+  "b1-45-sentence-structure/sections/2/title": {
+    "text": "Des phrases imbriquées",
+    "source": "4c54a576"
+  },
+  "b1-45-sentence-structure/support/0/explanation": {
+    "text": "TeKaMoLo : le temps en premier et le lieu en dernier.",
+    "source": "413e6e75"
+  },
+  "b1-45-sentence-structure/support/0/prompt": {
+    "text": "Qu’est-ce qui vient en premier au milieu de la phrase, en général ?",
+    "source": "30e1fa37"
+  },
+  "b1-45-sentence-structure/support/1/explanation": {
+    "text": "Le temps, puis la cause, puis le lieu.",
+    "source": "eaf62e67"
+  },
+  "b1-45-sentence-structure/support/1/prompt": {
+    "text": "Quelle phrase a le meilleur ordre ?",
+    "source": "1c702fee"
+  },
+  "b1-45-sentence-structure/support/10/explanation": {
+    "text": "Le sujet est [[der Kurs]], et son verbe vient après la seconde virgule : [[dauert]].",
+    "source": "83179f9f"
+  },
+  "b1-45-sentence-structure/support/10/translation": {
+    "text": "Le cours que je suis dure jusqu’en juin.",
+    "source": "ece49650"
+  },
+  "b1-45-sentence-structure/support/11/explanation": {
+    "text": "On enlève ce qu’il y a entre les deux virgules, et il reste la phrase principale.",
+    "source": "3a216535"
+  },
+  "b1-45-sentence-structure/support/11/prompt": {
+    "text": "Quelle est la phrase principale ?",
+    "source": "a1622e58"
+  },
+  "b1-45-sentence-structure/support/12/explanation": {
+    "text": "La relative est entre deux virgules, puis vient le verbe de la principale : [[gefällt]].",
+    "source": "2b49d13c"
+  },
+  "b1-45-sentence-structure/support/12/translation": {
+    "text": "La robe que tu portes me plaît beaucoup.",
+    "source": "00b72dd9"
+  },
+  "b1-45-sentence-structure/support/13/explanation": {
+    "text": "L’homme est le sujet de la relative : [[der]].",
+    "source": "2a0a18ec"
+  },
+  "b1-45-sentence-structure/support/13/prompt": {
+    "text": "Complète : [[Ich glaube, dass der Mann, ___ uns geholfen hat, Arzt ist.]]",
+    "source": "ece34c50"
+  },
+  "b1-45-sentence-structure/support/14/explanation": {
+    "text": "[[ist]] à la fin de la phrase avec [[dass]], après la relative.",
+    "source": "ec75cd5b"
+  },
+  "b1-45-sentence-structure/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-45-sentence-structure/support/2/explanation": {
+    "text": "Le temps, [[heute]], puis la manière, [[in Ruhe]], puis le lieu, [[zu Hause]].",
+    "source": "a6b79152"
+  },
+  "b1-45-sentence-structure/support/2/translation": {
+    "text": "Aujourd’hui, nous travaillons au calme à la maison.",
+    "source": "d33ad2ef"
+  },
+  "b1-45-sentence-structure/support/3/explanation": {
+    "text": "Le temps (temporal) répond à la question [[wann?]] et vient en premier au milieu de la phrase.",
+    "source": "0a72aab1"
+  },
+  "b1-45-sentence-structure/support/3/prompt": {
+    "text": "Quel mot interrogatif correspond à [[am Montag]] ? [[___ fährst du nach Bern? – Am Montag.]]",
+    "source": "82208da0"
+  },
+  "b1-45-sentence-structure/support/4/explanation": {
+    "text": "La manière ([[modal]]) : comment ?",
+    "source": "598e193a"
+  },
+  "b1-45-sentence-structure/support/4/prompt": {
+    "text": "À quelle question répond [[mit großer Mühe]] ?",
+    "source": "c2cfb8d2"
+  },
+  "b1-45-sentence-structure/support/5/explanation": {
+    "text": "Le verbe vient juste après la virgule, au passé.",
+    "source": "b20c4b88"
+  },
+  "b1-45-sentence-structure/support/5/translation": {
+    "text": "À seize ans, j’ai commencé une formation.",
+    "source": "35b913c0"
+  },
+  "b1-45-sentence-structure/support/6/explanation": {
+    "text": "Le verbe est à la fin de la subordonnée, puis vient tout de suite l’impératif.",
+    "source": "6743749f"
+  },
+  "b1-45-sentence-structure/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-45-sentence-structure/support/7/explanation": {
+    "text": "[[liebt]] avant la virgule, et [[wird]] après.",
+    "source": "8dba05c9"
+  },
+  "b1-45-sentence-structure/support/7/translation": {
+    "text": "Comme elle aime les animaux, elle va devenir vétérinaire.",
+    "source": "5359142d"
+  },
+  "b1-45-sentence-structure/support/8/explanation": {
+    "text": "Après la subordonnée, le verbe vient tout de suite : [[trinkt er]].",
+    "source": "e49c25c4"
+  },
+  "b1-45-sentence-structure/support/8/prompt": {
+    "text": "Complète : [[Bevor er zur Arbeit geht, ___ er Kaffee.]] (trinken)",
+    "source": "839fe1e0"
+  },
+  "b1-45-sentence-structure/support/9/explanation": {
+    "text": "Toute la phrase avec [[dass]] est le sujet, et le verbe vient juste après, au singulier.",
+    "source": "bf9e1d18"
+  },
+  "b1-45-sentence-structure/support/9/translation": {
+    "text": "Je suis ravi que tu aies réussi l’examen.",
+    "source": "e4ac1f5c"
+  },
   "b1-45-sentence-structure/title": {
     "text": "La formation professionnelle : l’ordre des mots dans la phrase longue",
     "source": "4d893c2f"
+  },
+  "word/das Handwerk/exampleTranslation": {
+    "text": "L’artisanat a besoin de jeunes.",
+    "source": "bce2d612"
+  },
+  "word/das Handwerk/meaning": {
+    "text": "l’artisanat",
+    "source": "d3bd934c"
+  },
+  "word/der Ausbilder/exampleTranslation": {
+    "text": "Le formateur nous montre toutes les machines.",
+    "source": "21d7a507"
+  },
+  "word/der Ausbilder/meaning": {
+    "text": "le formateur",
+    "source": "87e88123"
+  },
+  "word/der Ausbildungsplatz/exampleTranslation": {
+    "text": "Il a trouvé une place d’apprentissage dans une banque.",
+    "source": "240d9b8d"
+  },
+  "word/der Ausbildungsplatz/meaning": {
+    "text": "la place d’apprentissage",
+    "source": "81687c3a"
+  },
+  "word/der Fachkräftemangel/exampleTranslation": {
+    "text": "À cause de la pénurie de main-d’œuvre, on attend longtemps l’électricien.",
+    "source": "788423d9"
+  },
+  "word/der Fachkräftemangel/meaning": {
+    "text": "la pénurie de main-d’œuvre qualifiée",
+    "source": "bc26ce8f"
+  },
+  "word/der Fachmann/exampleTranslation": {
+    "text": "Pour le chauffage, il nous faut un professionnel.",
+    "source": "119069a6"
+  },
+  "word/der Fachmann/meaning": {
+    "text": "le spécialiste, le professionnel",
+    "source": "4f821897"
+  },
+  "word/der Geselle/exampleTranslation": {
+    "text": "Au bout de trois ans, il est devenu compagnon.",
+    "source": "bc81d546"
+  },
+  "word/der Geselle/meaning": {
+    "text": "le compagnon (artisan diplômé)",
+    "source": "0bb20dc5"
+  },
+  "word/der Handwerksbetrieb/exampleTranslation": {
+    "text": "L’entreprise artisanale appartient à ma tante.",
+    "source": "48b19d17"
+  },
+  "word/der Handwerksbetrieb/meaning": {
+    "text": "l’entreprise artisanale",
+    "source": "b7c0d256"
+  },
+  "word/der Lehrling/exampleTranslation": {
+    "text": "Le soir, l’apprenti balaie l’atelier.",
+    "source": "543bafb8"
+  },
+  "word/der Lehrling/meaning": {
+    "text": "l’apprenti (dans l’artisanat)",
+    "source": "4062c4bb"
+  },
+  "word/die Ausbilderin/exampleTranslation": {
+    "text": "Ma formatrice explique tout avec beaucoup de patience.",
+    "source": "5583643b"
+  },
+  "word/die Ausbilderin/meaning": {
+    "text": "la formatrice",
+    "source": "c70fee71"
+  },
+  "word/die Ausbildungsvergütung/exampleTranslation": {
+    "text": "La rémunération des apprentis augmente chaque année.",
+    "source": "ac4811d6"
+  },
+  "word/die Ausbildungsvergütung/meaning": {
+    "text": "la rémunération des apprentis",
+    "source": "fa0c245d"
+  },
+  "word/die Berufsschule/exampleTranslation": {
+    "text": "Il va deux jours par semaine à l’école professionnelle.",
+    "source": "2a6b1954"
+  },
+  "word/die Berufsschule/meaning": {
+    "text": "l’école professionnelle",
+    "source": "b6eb6920"
+  },
+  "word/die Fachkraft/exampleTranslation": {
+    "text": "L’hôpital manque de personnel qualifié.",
+    "source": "9b0a63f2"
+  },
+  "word/die Fachkraft/meaning": {
+    "text": "le travailleur qualifié",
+    "source": "19ccd42c"
+  },
+  "word/die Kompetenz/exampleTranslation": {
+    "text": "Elle a la compétence nécessaire pour cette tâche.",
+    "source": "86d521ed"
+  },
+  "word/die Kompetenz/meaning": {
+    "text": "la compétence",
+    "source": "bf8d8976"
+  },
+  "word/die Lehre/exampleTranslation": {
+    "text": "Elle fait un apprentissage de menuisière.",
+    "source": "0fd27acc"
+  },
+  "word/die Lehre/meaning": {
+    "text": "l’apprentissage (d’un métier)",
+    "source": "38197c18"
+  },
+  "word/die Meisterprüfung/exampleTranslation": {
+    "text": "Avec l’examen de maîtrise, on peut créer sa propre entreprise.",
+    "source": "3754e44f"
+  },
+  "word/die Meisterprüfung/meaning": {
+    "text": "l’examen de maîtrise (artisanat)",
+    "source": "52e0439a"
+  },
+  "word/die Umschulung/exampleTranslation": {
+    "text": "Après sa reconversion, il travaille comme programmeur.",
+    "source": "71623bec"
+  },
+  "word/die Umschulung/meaning": {
+    "text": "la reconversion",
+    "source": "68064af2"
+  },
+  "word/qualifiziert/exampleTranslation": {
+    "text": "Nous cherchons des employés qualifiés.",
+    "source": "b49211a7"
+  },
+  "word/qualifiziert/meaning": {
+    "text": "qualifié",
+    "source": "1b6f56df"
+  },
+  "word/sich weiterbilden/exampleTranslation": {
+    "text": "Elle aimerait continuer à se former dans son métier.",
+    "source": "d8d4c641"
+  },
+  "word/sich weiterbilden/meaning": {
+    "text": "se perfectionner, continuer à se former",
+    "source": "a324e985"
   }
 }

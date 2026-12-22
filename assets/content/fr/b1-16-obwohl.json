@@ -1,6 +1,410 @@
 {
+  "b1-16-obwohl/examples/0/translation": {
+    "text": "Il a continué à jouer bien qu’il soit blessé.",
+    "source": "5d287bf1"
+  },
+  "b1-16-obwohl/examples/1/translation": {
+    "text": "Nous avons perdu alors que nous avions bien joué.",
+    "source": "d83782f9"
+  },
+  "b1-16-obwohl/examples/2/translation": {
+    "text": "Il faisait très chaud. Tout le monde a quand même couru jusqu’à l’arrivée.",
+    "source": "b3830530"
+  },
+  "b1-16-obwohl/examples/3/translation": {
+    "text": "Elle s’entraîne tous les jours, bien qu’elle ait peu de temps.",
+    "source": "1d1a8090"
+  },
+  "b1-16-obwohl/examples/4/translation": {
+    "text": "Malgré le froid, il nage dans le lac.",
+    "source": "45d420a6"
+  },
+  "b1-16-obwohl/exercises/0/explanation": {
+    "text": "La pluie ne l’arrête pas, et après le trou, le verbe est à la fin : [[obwohl]].",
+    "source": "a1a080bf"
+  },
+  "b1-16-obwohl/exercises/0/translation": {
+    "text": "Il fait son jogging bien qu’il pleuve fort.",
+    "source": "af511c3e"
+  },
+  "b1-16-obwohl/exercises/1/explanation": {
+    "text": "Le verbe [[joggt]] vient juste après le trou, c’est donc une phrase principale : [[trotzdem]].",
+    "source": "f027ead8"
+  },
+  "b1-16-obwohl/exercises/1/translation": {
+    "text": "Il pleut fort. Il fait quand même son jogging au parc.",
+    "source": "65a72251"
+  },
+  "b1-16-obwohl/exercises/2/explanation": {
+    "text": "Le verbe [[ist]] est à la fin de la subordonnée, puis le verbe [[arbeitet]] vient juste après la virgule.",
+    "source": "b498a2f5"
+  },
+  "b1-16-obwohl/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-16-obwohl/exercises/3/explanation": {
+    "text": "[[obwohl]] après la virgule, et le verbe [[hatten]] à la fin.",
+    "source": "d15cc971"
+  },
+  "b1-16-obwohl/exercises/3/translation": {
+    "text": "Nous avons gagné bien que nous ayons eu moins de joueurs.",
+    "source": "0315ed10"
+  },
+  "b1-16-obwohl/exercises/4/explanation": {
+    "text": "quand même : [[trotzdem]], suivi tout de suite du verbe [[macht]].",
+    "source": "1540a873"
+  },
+  "b1-16-obwohl/exercises/4/prompt": {
+    "text": "Complète : [[Das Training ist hart. ___ macht es Spaß.]] (quand même)",
+    "source": "1b1942d0"
+  },
+  "b1-16-obwohl/quiz/0/translation": {
+    "text": "Le match était ennuyeux, mais nous sommes restés jusqu’à la fin.",
+    "source": "dff7409d"
+  },
+  "b1-16-obwohl/quiz/1/translation": {
+    "text": "Le billet était cher. Je l’ai quand même acheté.",
+    "source": "db25550e"
+  },
+  "b1-16-obwohl/quiz/2/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "06f18fec"
+  },
+  "b1-16-obwohl/quiz/3/prompt": {
+    "text": "Complète : [[___ des schlechten Wetters kamen viele Zuschauer.]]",
+    "source": "c186c1bc"
+  },
+  "b1-16-obwohl/quiz/4/translation": {
+    "text": "Je suis en forme bien que je m’entraîne peu.",
+    "source": "d92d66c0"
+  },
+  "b1-16-obwohl/sections/0/body": {
+    "text": "[[obwohl]] introduit une subordonnée, avec le verbe conjugué à la fin :",
+    "source": "ace42859"
+  },
+  "b1-16-obwohl/sections/0/phrases/0/translation": {
+    "text": "Je vais à l’entraînement bien que je sois fatigué.",
+    "source": "786a68f9"
+  },
+  "b1-16-obwohl/sections/0/phrases/1/translation": {
+    "text": "Bien que je sois fatigué, je vais à l’entraînement.",
+    "source": "01266aad"
+  },
+  "b1-16-obwohl/sections/0/title": {
+    "text": "obwohl : bien que",
+    "source": "b979a6a1"
+  },
+  "b1-16-obwohl/sections/1/body": {
+    "text": "[[trotzdem]] se trouve dans la phrase principale. S’il est en tête, le verbe vient juste après :",
+    "source": "3dba7697"
+  },
+  "b1-16-obwohl/sections/1/phrases/0/translation": {
+    "text": "Je suis fatigué. Je vais quand même à l’entraînement.",
+    "source": "96b4f740"
+  },
+  "b1-16-obwohl/sections/1/phrases/1/translation": {
+    "text": "Je suis fatigué. Je vais à l’entraînement malgré tout.",
+    "source": "75de58f3"
+  },
+  "b1-16-obwohl/sections/1/title": {
+    "text": "trotzdem : quand même",
+    "source": "41088e17"
+  },
+  "b1-16-obwohl/sections/2/body": {
+    "text": "[[obwohl]] accompagne l’information qui devrait empêcher quelque chose, et [[trotzdem]] le résultat inattendu. [[trotz]], lui, est suivi d’un nom au Genitiv.\nLe contraire de [[obwohl]], c’est [[weil]] : la cause qui explique le résultat.",
+    "source": "0c585f5d"
+  },
+  "b1-16-obwohl/sections/2/phrases/0/translation": {
+    "text": "bien qu’il pleuve (phrase)",
+    "source": "463702da"
+  },
+  "b1-16-obwohl/sections/2/phrases/1/translation": {
+    "text": "malgré la pluie (nom)",
+    "source": "cd64942b"
+  },
+  "b1-16-obwohl/sections/2/title": {
+    "text": "Ne pas confondre",
+    "source": "3dbf9aec"
+  },
+  "b1-16-obwohl/support/0/explanation": {
+    "text": "Le verbe conjugué est à la fin de la subordonnée : [[sie … hat]].",
+    "source": "541baa06"
+  },
+  "b1-16-obwohl/support/0/translation": {
+    "text": "Elle vient avec nous bien qu’elle n’en ait pas envie.",
+    "source": "eff1b3a0"
+  },
+  "b1-16-obwohl/support/1/explanation": {
+    "text": "Le verbe à particule s’écrit en un seul mot à la fin de la subordonnée : [[wehtut]].",
+    "source": "f01f15eb"
+  },
+  "b1-16-obwohl/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-16-obwohl/support/10/explanation": {
+    "text": "[[trotz des Regens]] : préposition + nom.",
+    "source": "5ce5181c"
+  },
+  "b1-16-obwohl/support/10/prompt": {
+    "text": "Quel mot est suivi d’un nom au Genitiv ?",
+    "source": "503ba56b"
+  },
+  "b1-16-obwohl/support/11/explanation": {
+    "text": "Après le trou, il y a seulement un nom, sans verbe : [[trotz]] + Genitiv.",
+    "source": "2b879045"
+  },
+  "b1-16-obwohl/support/11/translation": {
+    "text": "Malgré sa blessure, elle a continué à jouer.",
+    "source": "b004d01c"
+  },
+  "b1-16-obwohl/support/12/explanation": {
+    "text": "La maladie est une raison logique de rester à la maison, donc on utilise [[weil]].",
+    "source": "f2be439c"
+  },
+  "b1-16-obwohl/support/12/prompt": {
+    "text": "Complète : [[Er bleibt zu Hause, ___ er krank ist.]]",
+    "source": "cefde99c"
+  },
+  "b1-16-obwohl/support/13/explanation": {
+    "text": "[[obwohl]] accompagne la première information ([[klein]]), et le verbe est à la fin.",
+    "source": "55f81dd1"
+  },
+  "b1-16-obwohl/support/13/prompt": {
+    "text": "Fais une phrase avec [[obwohl]] : [[Sie ist klein. Trotzdem spielt sie gut Basketball.]]",
+    "source": "cf233b70"
+  },
+  "b1-16-obwohl/support/14/explanation": {
+    "text": "L’entraînement est la cause de la victoire : [[weil]].",
+    "source": "feb0bf5f"
+  },
+  "b1-16-obwohl/support/14/translation": {
+    "text": "Il a gagné parce qu’il s’est beaucoup entraîné.",
+    "source": "76de9a0b"
+  },
+  "b1-16-obwohl/support/2/answer": {
+    "text": "Il a dormi longtemps, et pourtant il était fatigué.",
+    "source": "8737666d"
+  },
+  "b1-16-obwohl/support/2/distractors/0": {
+    "text": "Il était fatigué parce qu’il avait peu dormi.",
+    "source": "51d18a19"
+  },
+  "b1-16-obwohl/support/2/distractors/1": {
+    "text": "Il a dormi longtemps, donc il n’était pas fatigué.",
+    "source": "4503dd2f"
+  },
+  "b1-16-obwohl/support/2/explanation": {
+    "text": "[[obwohl]] : le résultat est le contraire de ce qu’on attend.",
+    "source": "d5b9a8fc"
+  },
+  "b1-16-obwohl/support/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-16-obwohl/support/3/explanation": {
+    "text": "bien que : [[obwohl]], avec le verbe [[kommt]] à la fin.",
+    "source": "e3433d2e"
+  },
+  "b1-16-obwohl/support/3/prompt": {
+    "text": "Complète : [[Ich mag ihn, ___ er oft zu spät kommt.]] (bien que)",
+    "source": "a8c747dd"
+  },
+  "b1-16-obwohl/support/4/explanation": {
+    "text": "[[ist]] est le dernier mot de la subordonnée.",
+    "source": "c9c91311"
+  },
+  "b1-16-obwohl/support/4/translation": {
+    "text": "Il achète le vélo bien qu’il soit cher.",
+    "source": "c2460d12"
+  },
+  "b1-16-obwohl/support/5/explanation": {
+    "text": "Le verbe vient juste après [[trotzdem]], et avec [[ich]] : [[springe]].",
+    "source": "33f39e1f"
+  },
+  "b1-16-obwohl/support/5/translation": {
+    "text": "J’ai peur. Je saute quand même à l’eau.",
+    "source": "ef9db6a5"
+  },
+  "b1-16-obwohl/support/6/explanation": {
+    "text": "[[trotzdem]] en première position, et le verbe en deuxième.",
+    "source": "ad7598ea"
+  },
+  "b1-16-obwohl/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-16-obwohl/support/7/explanation": {
+    "text": "[[trotzdem]], puis [[haben]], puis le sujet [[wir]], et le Partizip II à la fin.",
+    "source": "f1d7fb71"
+  },
+  "b1-16-obwohl/support/7/translation": {
+    "text": "Malgré tout, nous n’avons pas abandonné.",
+    "source": "e0e1897d"
+  },
+  "b1-16-obwohl/support/8/explanation": {
+    "text": "[[trotzdem]] peut aussi venir après le verbe.",
+    "source": "3814d877"
+  },
+  "b1-16-obwohl/support/8/translation": {
+    "text": "L’équipe a perdu. Les supporters sont quand même contents.",
+    "source": "0990320b"
+  },
+  "b1-16-obwohl/support/9/explanation": {
+    "text": "quand même : [[trotzdem]].",
+    "source": "d92d60b4"
+  },
+  "b1-16-obwohl/support/9/prompt": {
+    "text": "Complète : [[Es ist spät. Wir üben ___ weiter.]] (quand même)",
+    "source": "5effd6d5"
+  },
   "b1-16-obwohl/title": {
     "text": "Du sport malgré la fatigue : obwohl et trotzdem",
     "source": "91214f7a"
+  },
+  "word/antreten/exampleTranslation": {
+    "text": "Elle affronte la meilleure joueuse.",
+    "source": "5b11f725"
+  },
+  "word/antreten/meaning": {
+    "text": "se mesurer (à), participer (à une compétition)",
+    "source": "e217a33e"
+  },
+  "word/das Unentschieden/exampleTranslation": {
+    "text": "Le match s’est terminé sur un match nul.",
+    "source": "75e43f55"
+  },
+  "word/das Unentschieden/meaning": {
+    "text": "le match nul",
+    "source": "fe1ef941"
+  },
+  "word/der Gegner/exampleTranslation": {
+    "text": "L’adversaire était plus fort que nous.",
+    "source": "9d480d5f"
+  },
+  "word/der Gegner/meaning": {
+    "text": "l’adversaire",
+    "source": "f489dc96"
+  },
+  "word/der Muskel/exampleTranslation": {
+    "text": "Après l’entraînement, tous mes muscles me font mal.",
+    "source": "4ffa1d8a"
+  },
+  "word/der Muskel/meaning": {
+    "text": "le muscle",
+    "source": "d5895422"
+  },
+  "word/der Muskelkater/exampleTranslation": {
+    "text": "Hier, j’ai fait de l’escalade ; aujourd’hui, j’ai des courbatures.",
+    "source": "0f36b8a8"
+  },
+  "word/der Muskelkater/meaning": {
+    "text": "les courbatures",
+    "source": "33760e24"
+  },
+  "word/der Pokal/exampleTranslation": {
+    "text": "L’équipe a remporté la coupe.",
+    "source": "a886e9f3"
+  },
+  "word/der Pokal/meaning": {
+    "text": "la coupe (trophée)",
+    "source": "57ad92ae"
+  },
+  "word/der Schiedsrichter/exampleTranslation": {
+    "text": "L’arbitre a sorti le carton rouge.",
+    "source": "812a9826"
+  },
+  "word/der Schiedsrichter/meaning": {
+    "text": "l’arbitre",
+    "source": "d365c438"
+  },
+  "word/der Wettkampf/exampleTranslation": {
+    "text": "La compétition a lieu samedi.",
+    "source": "46f9e330"
+  },
+  "word/der Wettkampf/meaning": {
+    "text": "la compétition",
+    "source": "6e105d9c"
+  },
+  "word/die Ausdauer/exampleTranslation": {
+    "text": "Il faut beaucoup d’endurance pour nager.",
+    "source": "392c41f8"
+  },
+  "word/die Ausdauer/meaning": {
+    "text": "l’endurance",
+    "source": "a66eaf6f"
+  },
+  "word/die Bestzeit/exampleTranslation": {
+    "text": "Il a couru le 100 mètres en améliorant son record.",
+    "source": "ce55bb72"
+  },
+  "word/die Bestzeit/meaning": {
+    "text": "le meilleur temps, le record personnel",
+    "source": "f1648190"
+  },
+  "word/die Kraft/exampleTranslation": {
+    "text": "À la fin, je n’avais plus de force.",
+    "source": "86f8fbca"
+  },
+  "word/die Kraft/meaning": {
+    "text": "la force",
+    "source": "a04d64ca"
+  },
+  "word/die Medaille/exampleTranslation": {
+    "text": "Le deuxième reçoit une médaille d’argent.",
+    "source": "c814fb9e"
+  },
+  "word/die Medaille/meaning": {
+    "text": "la médaille",
+    "source": "95f09039"
+  },
+  "word/die Meisterschaft/exampleTranslation": {
+    "text": "Le championnat dure deux semaines.",
+    "source": "d78f565f"
+  },
+  "word/die Meisterschaft/meaning": {
+    "text": "le championnat",
+    "source": "58839947"
+  },
+  "word/die Müdigkeit/exampleTranslation": {
+    "text": "L’air frais aide à lutter contre la fatigue.",
+    "source": "4965f596"
+  },
+  "word/die Müdigkeit/meaning": {
+    "text": "la fatigue",
+    "source": "3b2f0b3f"
+  },
+  "word/durchhalten/exampleTranslation": {
+    "text": "Tiens bon, il ne reste que deux kilomètres !",
+    "source": "6a622006"
+  },
+  "word/durchhalten/meaning": {
+    "text": "tenir bon (jusqu’au bout)",
+    "source": "2821b6f1"
+  },
+  "word/obwohl/exampleTranslation": {
+    "text": "Bien qu’il fasse froid, il ne porte pas de veste.",
+    "source": "be4cf1ea"
+  },
+  "word/obwohl/meaning": {
+    "text": "bien que",
+    "source": "f0557d3a"
+  },
+  "word/sich dehnen/exampleTranslation": {
+    "text": "Après la course, je m’étire pendant dix minutes.",
+    "source": "a81126dc"
+  },
+  "word/sich dehnen/meaning": {
+    "text": "s’étirer",
+    "source": "8ee93fea"
+  },
+  "word/siegen/exampleTranslation": {
+    "text": "Notre équipe l’a emporté 3 à 1.",
+    "source": "eab5078b"
+  },
+  "word/siegen/meaning": {
+    "text": "gagner, l’emporter",
+    "source": "e5b2466b"
   }
 }

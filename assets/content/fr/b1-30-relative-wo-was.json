@@ -1,6 +1,414 @@
 {
+  "b1-30-relative-wo-was/examples/0/translation": {
+    "text": "C’est l’endroit où nous nous retrouvons toujours.",
+    "source": "c1e2b0ea"
+  },
+  "b1-30-relative-wo-was/examples/1/translation": {
+    "text": "J’ai acheté tout ce qui est sur la liste.",
+    "source": "f314b49e"
+  },
+  "b1-30-relative-wo-was/examples/2/translation": {
+    "text": "Elle s’est installée à Graz, où elle a trouvé du travail.",
+    "source": "1e9bc9d2"
+  },
+  "b1-30-relative-wo-was/examples/3/translation": {
+    "text": "À la campagne, c’est calme, ce qui me plaît beaucoup.",
+    "source": "e5116e1d"
+  },
+  "b1-30-relative-wo-was/examples/4/translation": {
+    "text": "Ce qu’il y a de mieux ici, c’est l’air pur.",
+    "source": "adf1b7a7"
+  },
+  "b1-30-relative-wo-was/exercises/0/explanation": {
+    "text": "Le village est le lieu où ils vivent : [[wo]] (ou [[in dem]]).",
+    "source": "dfa77211"
+  },
+  "b1-30-relative-wo-was/exercises/0/translation": {
+    "text": "C’est le village où vivent mes grands-parents.",
+    "source": "49a9dd1f"
+  },
+  "b1-30-relative-wo-was/exercises/1/explanation": {
+    "text": "Après [[alles]], on utilise [[was]].",
+    "source": "e0c66dad"
+  },
+  "b1-30-relative-wo-was/exercises/1/translation": {
+    "text": "C’est tout ce que j’ai.",
+    "source": "bb59184a"
+  },
+  "b1-30-relative-wo-was/exercises/2/explanation": {
+    "text": "On parle de toute la phrase (la réussite) : [[was]].",
+    "source": "9d575056"
+  },
+  "b1-30-relative-wo-was/exercises/2/prompt": {
+    "text": "Complète : [[Sie hat die Prüfung bestanden, ___.]]",
+    "source": "1d829fd5"
+  },
+  "b1-30-relative-wo-was/exercises/3/explanation": {
+    "text": "Après [[nichts]] vient [[was]], et le verbe [[kann]] à la fin.",
+    "source": "691a8b9b"
+  },
+  "b1-30-relative-wo-was/exercises/3/translation": {
+    "text": "Il n’y a rien qu’il ne sache faire.",
+    "source": "2f7610cb"
+  },
+  "b1-30-relative-wo-was/exercises/4/explanation": {
+    "text": "Après un nom de ville sans article : [[wo]].",
+    "source": "b3f48c07"
+  },
+  "b1-30-relative-wo-was/exercises/4/prompt": {
+    "text": "Complète : [[Er wohnt in Köln, ___ auch sein Bruder lebt.]]",
+    "source": "407ec291"
+  },
+  "b1-30-relative-wo-was/quiz/0/translation": {
+    "text": "J’aime les endroits calmes.",
+    "source": "098127ab"
+  },
+  "b1-30-relative-wo-was/quiz/1/translation": {
+    "text": "Tu as besoin de quelque chose ?",
+    "source": "c644da17"
+  },
+  "b1-30-relative-wo-was/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-30-relative-wo-was/quiz/3/translation": {
+    "text": "Le parc qui se trouve à côté de l’école est nouveau.",
+    "source": "1e2a005b"
+  },
+  "b1-30-relative-wo-was/quiz/4/translation": {
+    "text": "C’est la plus belle chose que j’aie jamais vue.",
+    "source": "c85030e3"
+  },
+  "b1-30-relative-wo-was/sections/0/body": {
+    "text": "Après un lieu, on peut utiliser [[wo]] au lieu de la préposition + pronom.\nAvec les noms de villes et de pays sans article, seul [[wo]] est possible : [[Er lebt in Bremen, wo seine Eltern ein Geschäft haben.]]",
+    "source": "42c405be"
+  },
+  "b1-30-relative-wo-was/sections/0/phrases/0/translation": {
+    "text": "la ville où je suis né",
+    "source": "8cfba24f"
+  },
+  "b1-30-relative-wo-was/sections/0/phrases/1/translation": {
+    "text": "la ville dans laquelle je suis né (même sens)",
+    "source": "0f9c3fc4"
+  },
+  "b1-30-relative-wo-was/sections/0/title": {
+    "text": "wo : après un lieu",
+    "source": "267f3159"
+  },
+  "b1-30-relative-wo-was/sections/1/body": {
+    "text": "Après [[alles, nichts, etwas, vieles, das]], on utilise [[was]].\nAprès un superlatif employé comme nom aussi : [[Das Schönste, was ich gesehen habe, war das Meer.]]",
+    "source": "946f8013"
+  },
+  "b1-30-relative-wo-was/sections/1/phrases/0/translation": {
+    "text": "C’est tout ce que je sais.",
+    "source": "6e933a51"
+  },
+  "b1-30-relative-wo-was/sections/1/phrases/1/translation": {
+    "text": "Il n’y a rien qui lui plaise.",
+    "source": "f870a3e6"
+  },
+  "b1-30-relative-wo-was/sections/1/title": {
+    "text": "was : après des mots généraux",
+    "source": "d2abd023"
+  },
+  "b1-30-relative-wo-was/sections/2/body": {
+    "text": "Quand on parle de toute la phrase, et pas d’un seul nom, on utilise [[was]] (ce qui / ce que) :",
+    "source": "0a8f334d"
+  },
+  "b1-30-relative-wo-was/sections/2/phrases/0/translation": {
+    "text": "Il est arrivé en retard, ce qui m’a énervé.",
+    "source": "6ea610b9"
+  },
+  "b1-30-relative-wo-was/sections/2/title": {
+    "text": "was : après une phrase entière",
+    "source": "c7025f1b"
+  },
+  "b1-30-relative-wo-was/sections/3/body": {
+    "text": "Après un nom ordinaire, on n’utilise pas [[was]] : on dit [[das Haus, das ich kaufe]], et pas [[das Haus, was ich kaufe]].",
+    "source": "3dbdf401"
+  },
+  "b1-30-relative-wo-was/sections/3/title": {
+    "text": "Attention",
+    "source": "ea7fb5d1"
+  },
+  "b1-30-relative-wo-was/support/0/explanation": {
+    "text": "Après un nom de pays sans article : [[wo]].",
+    "source": "d9ed0ed7"
+  },
+  "b1-30-relative-wo-was/support/0/translation": {
+    "text": "Nous allons en Italie, où il fait toujours soleil.",
+    "source": "98c97b44"
+  },
+  "b1-30-relative-wo-was/support/1/explanation": {
+    "text": "Ici, [[wo]] = [[in dem]] : le lieu où nous nous retrouvons.",
+    "source": "6db5d4ef"
+  },
+  "b1-30-relative-wo-was/support/1/prompt": {
+    "text": "Quelle expression a le même sens ?",
+    "source": "a7b9c37e"
+  },
+  "b1-30-relative-wo-was/support/10/explanation": {
+    "text": "On parle de toute la phrase : [[was]].",
+    "source": "cd3df8ac"
+  },
+  "b1-30-relative-wo-was/support/10/prompt": {
+    "text": "Complète : [[Er hat Deutsch gelernt, ___ ihm im Beruf hilft.]]",
+    "source": "88fb7a92"
+  },
+  "b1-30-relative-wo-was/support/11/explanation": {
+    "text": "[[was]] après la virgule, et le verbe [[macht]] à la fin.",
+    "source": "1eacd0d6"
+  },
+  "b1-30-relative-wo-was/support/11/translation": {
+    "text": "Il n’appelle jamais, ce qui me rend triste.",
+    "source": "7be59c40"
+  },
+  "b1-30-relative-wo-was/support/12/explanation": {
+    "text": "Après un nom ordinaire, on utilise le pronom relatif [[das]], pas [[was]].",
+    "source": "f2b28052"
+  },
+  "b1-30-relative-wo-was/support/12/translation": {
+    "text": "Le livre que je lis est captivant.",
+    "source": "78ef991a"
+  },
+  "b1-30-relative-wo-was/support/13/explanation": {
+    "text": "Ici, la ville est le sujet ([[die Stadt gefällt mir]]), pas un lieu où il se passe quelque chose.",
+    "source": "5eda6417"
+  },
+  "b1-30-relative-wo-was/support/13/prompt": {
+    "text": "Quel mot convient ? [[Die Stadt, ___ mir am besten gefällt, ist Wien.]]",
+    "source": "6fd02d69"
+  },
+  "b1-30-relative-wo-was/support/14/explanation": {
+    "text": "[[das Haus]] est le complément du verbe [[kaufen]] : [[das]].",
+    "source": "e0644f35"
+  },
+  "b1-30-relative-wo-was/support/14/translation": {
+    "text": "La maison que je veux acheter a un jardin.",
+    "source": "e1ff5ca3"
+  },
+  "b1-30-relative-wo-was/support/2/explanation": {
+    "text": "Un lieu : [[wo]].",
+    "source": "a8d63285"
+  },
+  "b1-30-relative-wo-was/support/2/prompt": {
+    "text": "Complète : [[Das ist die Straße, ___ ich als Kind gespielt habe.]] (où)",
+    "source": "cdee6e40"
+  },
+  "b1-30-relative-wo-was/support/3/explanation": {
+    "text": "[[wo]] après la virgule, et à la fin [[essen kann]].",
+    "source": "c8bf44ec"
+  },
+  "b1-30-relative-wo-was/support/3/translation": {
+    "text": "Tu connais un endroit où on mange bien ?",
+    "source": "870ec8f7"
+  },
+  "b1-30-relative-wo-was/support/4/explanation": {
+    "text": "Après [[vieles]], on utilise [[was]].",
+    "source": "aae297fc"
+  },
+  "b1-30-relative-wo-was/support/4/translation": {
+    "text": "Beaucoup de choses écrites dans le journal sont intéressantes.",
+    "source": "454d09e9"
+  },
+  "b1-30-relative-wo-was/support/5/explanation": {
+    "text": "Après [[das]] (cela) : [[was]].",
+    "source": "3962e8f6"
+  },
+  "b1-30-relative-wo-was/support/5/translation": {
+    "text": "Ce que tu dis est vrai.",
+    "source": "8ffae03d"
+  },
+  "b1-30-relative-wo-was/support/6/explanation": {
+    "text": "Après [[nichts]] : [[was]], et le verbe à la fin.",
+    "source": "44a2eff8"
+  },
+  "b1-30-relative-wo-was/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-30-relative-wo-was/support/7/explanation": {
+    "text": "Après un superlatif employé comme nom : [[was]].",
+    "source": "0666fe0a"
+  },
+  "b1-30-relative-wo-was/support/7/prompt": {
+    "text": "Complète : [[Das Wichtigste, ___ ich gelernt habe, ist Geduld.]]",
+    "source": "f79918eb"
+  },
+  "b1-30-relative-wo-was/support/8/explanation": {
+    "text": "C’est la situation entière qui m’a rendu nerveux, pas le bus : [[was]].",
+    "source": "f0c51307"
+  },
+  "b1-30-relative-wo-was/support/8/translation": {
+    "text": "Le bus n’est pas venu, ce qui m’a rendu nerveux.",
+    "source": "5e5de4c4"
+  },
+  "b1-30-relative-wo-was/support/9/answer": {
+    "text": "à toute la phrase",
+    "source": "6d62fbdb"
+  },
+  "b1-30-relative-wo-was/support/9/distractors/0": {
+    "text": "à [[sie]]",
+    "source": "a08b2d92"
+  },
+  "b1-30-relative-wo-was/support/9/distractors/1": {
+    "text": "à [[mir]]",
+    "source": "9d4be41d"
+  },
+  "b1-30-relative-wo-was/support/9/explanation": {
+    "text": "Ce qui est gentil, c’est qu’elle m’aide toujours.",
+    "source": "2e0748ef"
+  },
+  "b1-30-relative-wo-was/support/9/prompt": {
+    "text": "À quoi renvoie [[was]] ?",
+    "source": "a7ca9f67"
+  },
   "b1-30-relative-wo-was/title": {
     "text": "Ville et campagne : wo et was",
     "source": "366ae8b4"
+  },
+  "word/abgelegen/exampleTranslation": {
+    "text": "La maison isolée n’a pas de voisins.",
+    "source": "c0e0745f"
+  },
+  "word/abgelegen/meaning": {
+    "text": "isolé, à l’écart",
+    "source": "3a8591b4"
+  },
+  "word/belebt/exampleTranslation": {
+    "text": "La place du marché est très animée le samedi.",
+    "source": "1a0fe150"
+  },
+  "word/belebt/meaning": {
+    "text": "animé",
+    "source": "6dd073da"
+  },
+  "word/das Landleben/exampleTranslation": {
+    "text": "Beaucoup de familles rêvent de la vie à la campagne.",
+    "source": "b25c4727"
+  },
+  "word/das Landleben/meaning": {
+    "text": "la vie à la campagne",
+    "source": "7460a33f"
+  },
+  "word/das Stadtleben/exampleTranslation": {
+    "text": "La vie en ville est parfois trop bruyante pour moi.",
+    "source": "83685a17"
+  },
+  "word/das Stadtleben/meaning": {
+    "text": "la vie en ville",
+    "source": "db4d5df1"
+  },
+  "word/der Lieblingsort/exampleTranslation": {
+    "text": "Mon endroit préféré est le banc au bord du lac.",
+    "source": "b30f0b42"
+  },
+  "word/der Lieblingsort/meaning": {
+    "text": "l’endroit préféré",
+    "source": "8f47aafe"
+  },
+  "word/der Pendler/exampleTranslation": {
+    "text": "Beaucoup de navetteurs lisent dans le train.",
+    "source": "46839f81"
+  },
+  "word/der Pendler/meaning": {
+    "text": "le navetteur (qui fait la navette)",
+    "source": "c70fa75c"
+  },
+  "word/der Stadtrand/exampleTranslation": {
+    "text": "En périphérie, les appartements sont moins chers.",
+    "source": "9a8cd9e5"
+  },
+  "word/der Stadtrand/meaning": {
+    "text": "la périphérie",
+    "source": "7f70e87b"
+  },
+  "word/der Vorort/exampleTranslation": {
+    "text": "Ils habitent dans la banlieue de Munich.",
+    "source": "e561cb7d"
+  },
+  "word/der Vorort/meaning": {
+    "text": "la (ville de) banlieue",
+    "source": "d8593e31"
+  },
+  "word/die Anonymität/exampleTranslation": {
+    "text": "Certains aiment l’anonymat de la grande ville.",
+    "source": "a9118530"
+  },
+  "word/die Anonymität/meaning": {
+    "text": "l’anonymat",
+    "source": "bad6a93a"
+  },
+  "word/die Atmosphäre/exampleTranslation": {
+    "text": "Le café a une ambiance chaleureuse.",
+    "source": "64d74c34"
+  },
+  "word/die Atmosphäre/meaning": {
+    "text": "l’atmosphère, l’ambiance",
+    "source": "cd0301c9"
+  },
+  "word/die Heimatstadt/exampleTranslation": {
+    "text": "Dans ma ville natale, je connais toutes les rues.",
+    "source": "4ed21e88"
+  },
+  "word/die Heimatstadt/meaning": {
+    "text": "la ville natale",
+    "source": "69614ba0"
+  },
+  "word/die Idylle/exampleTranslation": {
+    "text": "Le petit village au bord du lac est un lieu idyllique.",
+    "source": "deaa3835"
+  },
+  "word/die Idylle/meaning": {
+    "text": "le lieu idyllique",
+    "source": "8a2d2cf5"
+  },
+  "word/die Kneipe/exampleTranslation": {
+    "text": "Le soir, les voisins se retrouvent au bistrot.",
+    "source": "4479b68f"
+  },
+  "word/die Kneipe/meaning": {
+    "text": "le bistrot, le bar",
+    "source": "23b953cf"
+  },
+  "word/die Wohngegend/exampleTranslation": {
+    "text": "C’est un quartier résidentiel calme avec beaucoup d’arbres.",
+    "source": "399b9821"
+  },
+  "word/die Wohngegend/meaning": {
+    "text": "le quartier résidentiel",
+    "source": "5bc39a49"
+  },
+  "word/multikulturell/exampleTranslation": {
+    "text": "Notre quartier est multiculturel et vivant.",
+    "source": "07826cbe"
+  },
+  "word/multikulturell/meaning": {
+    "text": "multiculturel",
+    "source": "8539608e"
+  },
+  "word/pendeln/exampleTranslation": {
+    "text": "Il fait la navette tous les jours entre Bonn et Cologne.",
+    "source": "d8b26d95"
+  },
+  "word/pendeln/meaning": {
+    "text": "faire la navette",
+    "source": "e3217dbc"
+  },
+  "word/städtisch/exampleTranslation": {
+    "text": "La piscine municipale ouvre en mai.",
+    "source": "635317e2"
+  },
+  "word/städtisch/meaning": {
+    "text": "municipal",
+    "source": "78018c67"
+  },
+  "word/vielfältig/exampleTranslation": {
+    "text": "L’offre de cours est très variée.",
+    "source": "a7d92478"
+  },
+  "word/vielfältig/meaning": {
+    "text": "varié",
+    "source": "a578c742"
   }
 }

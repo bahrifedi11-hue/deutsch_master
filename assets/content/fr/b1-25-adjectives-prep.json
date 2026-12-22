@@ -1,6 +1,378 @@
 {
+  "b1-25-adjectives-prep/examples/0/translation": {
+    "text": "Notre groupe est fier du nouveau projet.",
+    "source": "fe67bc64"
+  },
+  "b1-25-adjectives-prep/examples/1/translation": {
+    "text": "Mme Klein est responsable de la caisse.",
+    "source": "1eedd89e"
+  },
+  "b1-25-adjectives-prep/examples/2/translation": {
+    "text": "Le travail avec les enfants m’intéresse.",
+    "source": "310cf69b"
+  },
+  "b1-25-adjectives-prep/examples/3/translation": {
+    "text": "Êtes-vous satisfait du résultat ?",
+    "source": "1bc37dc0"
+  },
+  "b1-25-adjectives-prep/examples/4/translation": {
+    "text": "Tout le monde était enthousiasmé par l’idée.",
+    "source": "8716e94b"
+  },
+  "b1-25-adjectives-prep/exercises/0/translation": {
+    "text": "Je suis très fier de toi.",
+    "source": "424c410c"
+  },
+  "b1-25-adjectives-prep/exercises/1/translation": {
+    "text": "L’association dépend de l’aide de la ville.",
+    "source": "1a68932f"
+  },
+  "b1-25-adjectives-prep/exercises/2/prompt": {
+    "text": "Quelle préposition convient ? [[Wer ist ___ die Einladungen verantwortlich?]]",
+    "source": "dddcc3f6"
+  },
+  "b1-25-adjectives-prep/exercises/3/explanation": {
+    "text": "[[mit unserer neuen Wohnung]] se place devant l’adjectif [[zufrieden]].",
+    "source": "4b35d02a"
+  },
+  "b1-25-adjectives-prep/exercises/3/translation": {
+    "text": "Nous sommes très contents de notre nouvel appartement.",
+    "source": "8389b8e5"
+  },
+  "b1-25-adjectives-prep/exercises/4/explanation": {
+    "text": "Devant une phrase avec [[dass]], on dit [[davon]].",
+    "source": "481b8c4a"
+  },
+  "b1-25-adjectives-prep/exercises/4/prompt": {
+    "text": "Complète : [[Ich bin ___ überzeugt, dass du es schaffst.]] (von)",
+    "source": "85ecb10a"
+  },
+  "b1-25-adjectives-prep/quiz/0/translation": {
+    "text": "Un stage t’intéresse ?",
+    "source": "85e9789b"
+  },
+  "b1-25-adjectives-prep/quiz/1/translation": {
+    "text": "Elle est fière de son fils.",
+    "source": "ffd5eb0c"
+  },
+  "b1-25-adjectives-prep/quiz/2/translation": {
+    "text": "Il est toujours prêt à aider.",
+    "source": "2aa825ad"
+  },
+  "b1-25-adjectives-prep/quiz/3/prompt": {
+    "text": "Complète : [[Sie ist ___, dass viele Leute kommen.]]",
+    "source": "8e453eeb"
+  },
+  "b1-25-adjectives-prep/quiz/4/translation": {
+    "text": "Les enfants adorent le clown.",
+    "source": "21defc1e"
+  },
+  "b1-25-adjectives-prep/sections/0/body": {
+    "text": "Comme les verbes, beaucoup d’adjectifs ont une préposition fixe :",
+    "source": "c7cc9701"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/0/translation": {
+    "text": "fier de",
+    "source": "d97b5550"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/1/translation": {
+    "text": "responsable de",
+    "source": "d134a15e"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/2/translation": {
+    "text": "satisfait de",
+    "source": "911951d9"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/3/translation": {
+    "text": "intéressé par",
+    "source": "fb752e6a"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/4/translation": {
+    "text": "dépendant de",
+    "source": "b842e46b"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/5/translation": {
+    "text": "enthousiasmé par",
+    "source": "927a1539"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/6/translation": {
+    "text": "convaincu de",
+    "source": "9898d447"
+  },
+  "b1-25-adjectives-prep/sections/0/phrases/7/translation": {
+    "text": "prêt à",
+    "source": "6979bf8c"
+  },
+  "b1-25-adjectives-prep/sections/0/title": {
+    "text": "L’adjectif et sa préposition",
+    "source": "0ef09817"
+  },
+  "b1-25-adjectives-prep/sections/1/body": {
+    "text": "Avec [[sein]], l’adjectif est souvent à la fin ; la préposition et son nom se placent avant ou après :\n[[Sie ist für das Projekt verantwortlich.]]\n[[Sie ist verantwortlich für das Projekt.]]",
+    "source": "1fe91488"
+  },
+  "b1-25-adjectives-prep/sections/1/title": {
+    "text": "L’ordre des mots",
+    "source": "b810cd69"
+  },
+  "b1-25-adjectives-prep/sections/2/body": {
+    "text": "On utilise [[da(r)]] + préposition, comme dans la leçon 24 :",
+    "source": "15e9c119"
+  },
+  "b1-25-adjectives-prep/sections/2/phrases/0/translation": {
+    "text": "Je suis fier que nous ayons récolté autant d’argent.",
+    "source": "7ba39e11"
+  },
+  "b1-25-adjectives-prep/sections/2/phrases/1/translation": {
+    "text": "Nous sommes convaincus que ça marchera.",
+    "source": "88229be7"
+  },
+  "b1-25-adjectives-prep/sections/2/title": {
+    "text": "Avec une phrase entière",
+    "source": "a9dcfd91"
+  },
+  "b1-25-adjectives-prep/support/0/translation": {
+    "text": "Tu es content de ta note ?",
+    "source": "a23e7a1b"
+  },
+  "b1-25-adjectives-prep/support/1/explanation": {
+    "text": "[[stolz auf]] : fier de.",
+    "source": "b8129958"
+  },
+  "b1-25-adjectives-prep/support/1/prompt": {
+    "text": "Quelle préposition va avec [[stolz]] ?",
+    "source": "840b5ad2"
+  },
+  "b1-25-adjectives-prep/support/10/explanation": {
+    "text": "Devant une phrase avec [[dass]] : [[darauf]].",
+    "source": "85e2f925"
+  },
+  "b1-25-adjectives-prep/support/10/translation": {
+    "text": "Il est fier que sa fille fasse des études.",
+    "source": "df923a47"
+  },
+  "b1-25-adjectives-prep/support/11/explanation": {
+    "text": "[[zufrieden mit]] devant une phrase : [[damit zufrieden]].",
+    "source": "522e2a5a"
+  },
+  "b1-25-adjectives-prep/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-25-adjectives-prep/support/12/explanation": {
+    "text": "[[verantwortlich für]] devant une phrase avec [[dass]] : [[dafür]].",
+    "source": "76bb897b"
+  },
+  "b1-25-adjectives-prep/support/12/prompt": {
+    "text": "Complète : [[Wer ist ___ verantwortlich, dass die Tür zu ist?]] (für)",
+    "source": "a38d19a0"
+  },
+  "b1-25-adjectives-prep/support/13/explanation": {
+    "text": "Question sur une chose, avec [[auf]] : [[worauf]].",
+    "source": "38f1dcab"
+  },
+  "b1-25-adjectives-prep/support/13/prompt": {
+    "text": "Complète la question sur une chose : [[___ bist du so stolz? – Auf mein Zeugnis.]]",
+    "source": "09f999e8"
+  },
+  "b1-25-adjectives-prep/support/14/explanation": {
+    "text": "Le repas est une chose : [[von dem Essen → davon]].",
+    "source": "a481a411"
+  },
+  "b1-25-adjectives-prep/support/14/translation": {
+    "text": "Le repas était bon. Tout le monde a adoré.",
+    "source": "a045670f"
+  },
+  "b1-25-adjectives-prep/support/2/explanation": {
+    "text": "[[überzeugt von]] : convaincu de.",
+    "source": "1393f259"
+  },
+  "b1-25-adjectives-prep/support/2/prompt": {
+    "text": "Complète : [[Wir sind ___ deiner Idee überzeugt.]]",
+    "source": "476ea0c3"
+  },
+  "b1-25-adjectives-prep/support/3/explanation": {
+    "text": "On dit [[abhängig von]], et pas [[auf]].",
+    "source": "0c904225"
+  },
+  "b1-25-adjectives-prep/support/3/translation": {
+    "text": "Un bébé dépend de ses parents.",
+    "source": "abfc0334"
+  },
+  "b1-25-adjectives-prep/support/4/explanation": {
+    "text": "[[für seine Klasse]], puis l’adjectif à la fin.",
+    "source": "cf9ba26a"
+  },
+  "b1-25-adjectives-prep/support/4/translation": {
+    "text": "Le professeur est responsable de sa classe.",
+    "source": "df830bb3"
+  },
+  "b1-25-adjectives-prep/support/5/translation": {
+    "text": "Il est satisfait de son travail.",
+    "source": "10967cdc"
+  },
+  "b1-25-adjectives-prep/support/6/translation": {
+    "text": "C’est nous qui nous occupons du gâteau.",
+    "source": "21cb4717"
+  },
+  "b1-25-adjectives-prep/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-25-adjectives-prep/support/8/prompt": {
+    "text": "Complète : [[Meine Eltern sind stolz auf ___.]] (ich)",
+    "source": "9519eb2b"
+  },
+  "b1-25-adjectives-prep/support/9/translation": {
+    "text": "Elle adore son nouveau travail.",
+    "source": "e13d5ec6"
+  },
   "b1-25-adjectives-prep/title": {
     "text": "Le bénévolat : les adjectifs avec préposition",
     "source": "0397a967"
+  },
+  "word/abhängig/exampleTranslation": {
+    "text": "Beaucoup d’associations dépendent des dons.",
+    "source": "8f89c65f"
+  },
+  "word/abhängig/meaning": {
+    "text": "dépendant (de)",
+    "source": "58cce540"
+  },
+  "word/bedürftig/exampleTranslation": {
+    "text": "Les vêtements vont à des familles dans le besoin.",
+    "source": "d23e03cd"
+  },
+  "word/bedürftig/meaning": {
+    "text": "dans le besoin",
+    "source": "637a5947"
+  },
+  "word/begeistert/exampleTranslation": {
+    "text": "Le public enthousiaste a applaudi longtemps.",
+    "source": "3dc5b510"
+  },
+  "word/begeistert/meaning": {
+    "text": "enthousiaste",
+    "source": "fa0c4adf"
+  },
+  "word/bereit/exampleTranslation": {
+    "text": "Nous sommes prêts à vous aider.",
+    "source": "fee16730"
+  },
+  "word/bereit/meaning": {
+    "text": "prêt, disposé (à)",
+    "source": "fcb7a3a8"
+  },
+  "word/das Engagement/exampleTranslation": {
+    "text": "Merci pour votre grand engagement !",
+    "source": "64940ad5"
+  },
+  "word/das Engagement/meaning": {
+    "text": "l’engagement (pour une cause)",
+    "source": "9920ddc0"
+  },
+  "word/der Spender/exampleTranslation": {
+    "text": "Les noms des donateurs sont sur la liste.",
+    "source": "fb14e3cb"
+  },
+  "word/der Spender/meaning": {
+    "text": "le donateur",
+    "source": "fb0aa027"
+  },
+  "word/die Begeisterung/exampleTranslation": {
+    "text": "Les enfants dessinaient avec beaucoup d’enthousiasme.",
+    "source": "f918acf0"
+  },
+  "word/die Begeisterung/meaning": {
+    "text": "l’enthousiasme",
+    "source": "9d3325c4"
+  },
+  "word/die Hilfsorganisation/exampleTranslation": {
+    "text": "Elle travaille pour une organisation humanitaire à Berne.",
+    "source": "697a9192"
+  },
+  "word/die Hilfsorganisation/meaning": {
+    "text": "l’organisation humanitaire",
+    "source": "5fb755bb"
+  },
+  "word/die Spendenaktion/exampleTranslation": {
+    "text": "La collecte de dons a rapporté 5 000 euros.",
+    "source": "e201df2f"
+  },
+  "word/die Spendenaktion/meaning": {
+    "text": "la collecte de dons",
+    "source": "35df7c31"
+  },
+  "word/die Unterstützung/exampleTranslation": {
+    "text": "Sans votre soutien, c’est impossible.",
+    "source": "36d43be8"
+  },
+  "word/die Unterstützung/meaning": {
+    "text": "le soutien",
+    "source": "4b573d39"
+  },
+  "word/die Zuständigkeit/exampleTranslation": {
+    "text": "La cuisine relève de M. Wolf.",
+    "source": "26f901ba"
+  },
+  "word/die Zuständigkeit/meaning": {
+    "text": "la compétence, la responsabilité (de qui ça relève)",
+    "source": "bf6fe70e"
+  },
+  "word/engagiert/exampleTranslation": {
+    "text": "Notre association cherche des personnes engagées.",
+    "source": "71da2ec8"
+  },
+  "word/engagiert/meaning": {
+    "text": "engagé (pour une cause)",
+    "source": "fc05c64c"
+  },
+  "word/gemeinnützig/exampleTranslation": {
+    "text": "L’association est à but non lucratif et ne fait aucun bénéfice.",
+    "source": "b5ecab35"
+  },
+  "word/gemeinnützig/meaning": {
+    "text": "d’utilité publique, à but non lucratif",
+    "source": "30febab4"
+  },
+  "word/interessiert/exampleTranslation": {
+    "text": "Les visiteurs intéressés ont posé beaucoup de questions.",
+    "source": "1c8fdfd9"
+  },
+  "word/interessiert/meaning": {
+    "text": "intéressé",
+    "source": "f8d82279"
+  },
+  "word/sich engagieren/exampleTranslation": {
+    "text": "Il s’engage pour les personnes âgées.",
+    "source": "15a454fb"
+  },
+  "word/sich engagieren/meaning": {
+    "text": "s’engager (pour une cause)",
+    "source": "86f29438"
+  },
+  "word/unabhängig/exampleTranslation": {
+    "text": "Avec son propre argent, elle se sent indépendante.",
+    "source": "d6d5642d"
+  },
+  "word/unabhängig/meaning": {
+    "text": "indépendant",
+    "source": "3e846d14"
+  },
+  "word/unterstützen/exampleTranslation": {
+    "text": "Nous aidons les élèves à faire leurs devoirs.",
+    "source": "21a08d6d"
+  },
+  "word/unterstützen/meaning": {
+    "text": "soutenir, aider",
+    "source": "2af6cf0a"
+  },
+  "word/überzeugend/exampleTranslation": {
+    "text": "Sa réponse n’était pas très convaincante.",
+    "source": "c512849a"
+  },
+  "word/überzeugend/meaning": {
+    "text": "convaincant",
+    "source": "77cf6a58"
   }
 }

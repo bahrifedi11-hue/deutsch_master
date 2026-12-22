@@ -1,6 +1,426 @@
 {
+  "b1-26-noun-verb/examples/0/translation": {
+    "text": "Chez nous, l’âge n’a pas d’importance.",
+    "source": "11f0549f"
+  },
+  "b1-26-noun-verb/examples/1/translation": {
+    "text": "La salle de réunion est disponible jusqu’à midi.",
+    "source": "ecbe9c6d"
+  },
+  "b1-26-noun-verb/examples/2/translation": {
+    "text": "Déménager n’est pas envisageable pour moi.",
+    "source": "087cf784"
+  },
+  "b1-26-noun-verb/examples/3/translation": {
+    "text": "Merci de penser à vos collègues !",
+    "source": "8d148197"
+  },
+  "b1-26-noun-verb/examples/4/translation": {
+    "text": "La cheffe a donné son avis sur la proposition.",
+    "source": "8938fac5"
+  },
+  "b1-26-noun-verb/exercises/0/explanation": {
+    "text": "L’expression complète : [[eine Rolle spielen]].",
+    "source": "15dd84d5"
+  },
+  "b1-26-noun-verb/exercises/0/translation": {
+    "text": "Le prix joue un grand rôle.",
+    "source": "0c366bea"
+  },
+  "b1-26-noun-verb/exercises/1/explanation": {
+    "text": "L’expression complète : [[zur Verfügung stehen]].",
+    "source": "7e97eaa3"
+  },
+  "b1-26-noun-verb/exercises/1/translation": {
+    "text": "Un ordinateur portable est à votre disposition au bureau.",
+    "source": "37bc2c6d"
+  },
+  "b1-26-noun-verb/exercises/2/explanation": {
+    "text": "Le nom a l’article [[ein]], on le nie donc avec [[kein]].",
+    "source": "e225a783"
+  },
+  "b1-26-noun-verb/exercises/2/prompt": {
+    "text": "Quelle est la négation ? [[Das spielt ___.]]",
+    "source": "5248f6dc"
+  },
+  "b1-26-noun-verb/exercises/3/explanation": {
+    "text": "[[macht]] est en deuxième position, et [[große Fortschritte]] à la fin.",
+    "source": "9782e0d2"
+  },
+  "b1-26-noun-verb/exercises/3/translation": {
+    "text": "Elle fait de gros progrès en allemand.",
+    "source": "2bef8614"
+  },
+  "b1-26-noun-verb/exercises/4/explanation": {
+    "text": "L’expression : [[Rücksicht nehmen auf]].",
+    "source": "95845953"
+  },
+  "b1-26-noun-verb/exercises/4/prompt": {
+    "text": "Complète : [[Bitte ___ Sie Rücksicht auf die Nachbarn!]]",
+    "source": "65086a31"
+  },
+  "b1-26-noun-verb/quiz/0/translation": {
+    "text": "Quand vas-tu enfin déposer une demande ?",
+    "source": "17e4916d"
+  },
+  "b1-26-noun-verb/quiz/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-26-noun-verb/quiz/2/translation": {
+    "text": "Je comprends ta situation.",
+    "source": "bfa9e0b2"
+  },
+  "b1-26-noun-verb/quiz/3/translation": {
+    "text": "Le dernier jour, nous avons fait nos adieux aux collègues.",
+    "source": "1739e9c5"
+  },
+  "b1-26-noun-verb/quiz/4/translation": {
+    "text": "La cuisine est à la disposition de tous.",
+    "source": "8dfd4a6e"
+  },
+  "b1-26-noun-verb/sections/0/body": {
+    "text": "Un nom et un verbe qui forment ensemble un seul sens. Le verbe seul ne donne pas le sens : on apprend donc les deux ensemble :",
+    "source": "c95fde04"
+  },
+  "b1-26-noun-verb/sections/0/phrases/0/translation": {
+    "text": "jouer un rôle, être important",
+    "source": "44d5c373"
+  },
+  "b1-26-noun-verb/sections/0/phrases/1/translation": {
+    "text": "être disponible",
+    "source": "5d2c416b"
+  },
+  "b1-26-noun-verb/sections/0/phrases/2/translation": {
+    "text": "être envisageable",
+    "source": "d44de1b1"
+  },
+  "b1-26-noun-verb/sections/0/phrases/3/translation": {
+    "text": "tenir compte de, avoir des égards pour",
+    "source": "59f5a3dc"
+  },
+  "b1-26-noun-verb/sections/0/phrases/4/translation": {
+    "text": "donner son avis sur, prendre position sur",
+    "source": "c7a1465e"
+  },
+  "b1-26-noun-verb/sections/0/title": {
+    "text": "De quoi s’agit-il ?",
+    "source": "652f78d0"
+  },
+  "b1-26-noun-verb/sections/1/body": {
+    "text": "Il existe souvent un verbe simple équivalent. L’expression composée convient mieux aux lettres et aux réunions :",
+    "source": "2c6926fc"
+  },
+  "b1-26-noun-verb/sections/1/phrases/0/translation": {
+    "text": "déposer une demande",
+    "source": "d69ae861"
+  },
+  "b1-26-noun-verb/sections/1/phrases/1/translation": {
+    "text": "exprimer",
+    "source": "7dbe4634"
+  },
+  "b1-26-noun-verb/sections/1/phrases/2/translation": {
+    "text": "faire ses adieux, prendre congé",
+    "source": "7b20e62b"
+  },
+  "b1-26-noun-verb/sections/1/title": {
+    "text": "Plus formel",
+    "source": "d8904545"
+  },
+  "b1-26-noun-verb/sections/2/body": {
+    "text": "Seul le verbe se conjugue et garde sa place habituelle ; le nom est vers la fin de la phrase :\n[[Der Raum steht uns ab neun Uhr zur Verfügung.]]\nDans la subordonnée, ils se retrouvent à la fin : [[…, weil der Preis eine große Rolle spielt.]]",
+    "source": "966adb0a"
+  },
+  "b1-26-noun-verb/sections/2/title": {
+    "text": "L’ordre des mots",
+    "source": "b810cd69"
+  },
+  "b1-26-noun-verb/sections/3/body": {
+    "text": "Si le nom a l’article [[ein]] ou pas d’article, on le nie le plus souvent avec [[kein]] : [[Das spielt keine Rolle.]] · [[Er nimmt keine Rücksicht.]]\nAvec une préposition, on nie avec [[nicht]] : [[Das kommt nicht in Frage.]]",
+    "source": "a71f84a3"
+  },
+  "b1-26-noun-verb/sections/3/title": {
+    "text": "La négation",
+    "source": "4a8c1c0f"
+  },
+  "b1-26-noun-verb/support/0/explanation": {
+    "text": "[[Einfluss nehmen auf]] + Akkusativ : influencer, influer sur.",
+    "source": "9d237a41"
+  },
+  "b1-26-noun-verb/support/0/translation": {
+    "text": "La ville veut influer sur les prix.",
+    "source": "f20cbfd0"
+  },
+  "b1-26-noun-verb/support/1/explanation": {
+    "text": "[[in Frage kommen]] : être envisageable.",
+    "source": "42e9c253"
+  },
+  "b1-26-noun-verb/support/1/translation": {
+    "text": "Ta proposition nous paraît envisageable.",
+    "source": "1044cfa8"
+  },
+  "b1-26-noun-verb/support/10/translation": {
+    "text": "Il faut avoir des égards pour les personnes âgées.",
+    "source": "fab3c05d"
+  },
+  "b1-26-noun-verb/support/11/explanation": {
+    "text": "[[in Anspruch nehmen]] : recourir à, profiter de (un service).",
+    "source": "38286c99"
+  },
+  "b1-26-noun-verb/support/11/translation": {
+    "text": "Vous pouvez profiter gratuitement de notre service.",
+    "source": "c1b10d91"
+  },
+  "b1-26-noun-verb/support/12/explanation": {
+    "text": "[[Verständnis haben für]] : se montrer compréhensif.",
+    "source": "1e22f950"
+  },
+  "b1-26-noun-verb/support/12/prompt": {
+    "text": "Complète : [[Mein Chef hat kein ___ für meine Probleme.]] (compréhension)",
+    "source": "afbdf693"
+  },
+  "b1-26-noun-verb/support/13/prompt": {
+    "text": "Complète : [[Der Betrieb hat zu der Kritik ___ genommen.]]",
+    "source": "87db1755"
+  },
+  "b1-26-noun-verb/support/14/explanation": {
+    "text": "[[hat]] est en deuxième position, et [[viel Verständnis]] à la fin.",
+    "source": "e9a96d5b"
+  },
+  "b1-26-noun-verb/support/14/translation": {
+    "text": "Le chef est très compréhensif envers les parents.",
+    "source": "144fbb0d"
+  },
+  "b1-26-noun-verb/support/2/explanation": {
+    "text": "[[eine Rolle spielen]], et le sujet est au singulier : [[spielt]].",
+    "source": "ae7be1bd"
+  },
+  "b1-26-noun-verb/support/2/prompt": {
+    "text": "Complète : [[Das Wetter ___ heute keine Rolle.]]",
+    "source": "e9904bee"
+  },
+  "b1-26-noun-verb/support/3/explanation": {
+    "text": "[[zum Ausdruck bringen]] : exprimer.",
+    "source": "161a64d5"
+  },
+  "b1-26-noun-verb/support/3/prompt": {
+    "text": "Quel verbe convient ? [[Er will seinen Dank zum Ausdruck ___.]]",
+    "source": "4bdbd3b0"
+  },
+  "b1-26-noun-verb/support/4/explanation": {
+    "text": "[[Fortschritte machen]] : le verbe en deuxième position, le nom à la fin.",
+    "source": "7dd6d07c"
+  },
+  "b1-26-noun-verb/support/4/translation": {
+    "text": "Il fait de bons progrès tous les mois.",
+    "source": "95979699"
+  },
+  "b1-26-noun-verb/support/5/explanation": {
+    "text": "[[einen Antrag stellen]] = [[beantragen]] : faire une demande officielle.",
+    "source": "2ea63e13"
+  },
+  "b1-26-noun-verb/support/5/prompt": {
+    "text": "Quel verbe a le même sens ? [[einen Antrag stellen]]",
+    "source": "5e7b39fe"
+  },
+  "b1-26-noun-verb/support/6/answer": {
+    "text": "faire ses adieux",
+    "source": "7b20e62b"
+  },
+  "b1-26-noun-verb/support/6/distractors/0": {
+    "text": "accueillir",
+    "source": "3eb2f8b7"
+  },
+  "b1-26-noun-verb/support/6/distractors/1": {
+    "text": "emprunter",
+    "source": "be603b4e"
+  },
+  "b1-26-noun-verb/support/6/prompt": {
+    "text": "Que veut dire [[Abschied nehmen]] ?",
+    "source": "6556a46b"
+  },
+  "b1-26-noun-verb/support/7/explanation": {
+    "text": "[[zur Verfügung stehen]] : être à disposition.",
+    "source": "069f3ddb"
+  },
+  "b1-26-noun-verb/support/7/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-26-noun-verb/support/8/answer": {
+    "text": "Elle donne son avis sur un sujet",
+    "source": "68df2eae"
+  },
+  "b1-26-noun-verb/support/8/distractors/0": {
+    "text": "Elle reste debout à sa place",
+    "source": "7458a494"
+  },
+  "b1-26-noun-verb/support/8/distractors/1": {
+    "text": "Elle cherche un emploi",
+    "source": "2d54990f"
+  },
+  "b1-26-noun-verb/support/8/explanation": {
+    "text": "[[Stellung nehmen zu]] : donner son avis sur.",
+    "source": "8055e6f6"
+  },
+  "b1-26-noun-verb/support/8/prompt": {
+    "text": "Que fait une personne qui [[nimmt Stellung]] ?",
+    "source": "eef30585"
+  },
+  "b1-26-noun-verb/support/9/explanation": {
+    "text": "[[keine Rolle spielen]] : n’avoir aucune importance.",
+    "source": "0d64d28b"
+  },
+  "b1-26-noun-verb/support/9/prompt": {
+    "text": "Quelle phrase veut dire « ça n’a pas d’importance » ?",
+    "source": "c5209c9a"
+  },
   "b1-26-noun-verb/title": {
     "text": "Réunions de travail : les expressions nom + verbe",
     "source": "35e13806"
+  },
+  "word/Abschied nehmen/exampleTranslation": {
+    "text": "En juin, nous avons dû faire nos adieux à notre professeure.",
+    "source": "521ff7e5"
+  },
+  "word/Abschied nehmen/meaning": {
+    "text": "prendre congé, faire ses adieux",
+    "source": "7b20e62b"
+  },
+  "word/Einfluss nehmen/exampleTranslation": {
+    "text": "Les employés veulent influer sur le projet.",
+    "source": "2ae0aba7"
+  },
+  "word/Einfluss nehmen/meaning": {
+    "text": "influer (sur)",
+    "source": "2473db52"
+  },
+  "word/Fortschritte machen/exampleTranslation": {
+    "text": "Tu vas vite faire des progrès.",
+    "source": "4a9262b6"
+  },
+  "word/Fortschritte machen/meaning": {
+    "text": "faire des progrès",
+    "source": "b0f1553b"
+  },
+  "word/Rücksicht nehmen/exampleTranslation": {
+    "text": "Les automobilistes doivent faire attention aux enfants.",
+    "source": "d6ace2b4"
+  },
+  "word/Rücksicht nehmen/meaning": {
+    "text": "avoir des égards (pour)",
+    "source": "427855a6"
+  },
+  "word/Stellung nehmen/exampleTranslation": {
+    "text": "Le directeur n’a pas voulu prendre position sur l’affaire.",
+    "source": "c1b204a3"
+  },
+  "word/Stellung nehmen/meaning": {
+    "text": "prendre position",
+    "source": "d847c571"
+  },
+  "word/Verständnis haben/exampleTranslation": {
+    "text": "Je peux comprendre sa réaction.",
+    "source": "8426fd49"
+  },
+  "word/Verständnis haben/meaning": {
+    "text": "se montrer compréhensif",
+    "source": "de6d1a2a"
+  },
+  "word/der Beschluss/exampleTranslation": {
+    "text": "La décision s’applique à partir du mois prochain.",
+    "source": "13074820"
+  },
+  "word/der Beschluss/meaning": {
+    "text": "la décision (après un vote), la résolution",
+    "source": "8544ba4d"
+  },
+  "word/der Tagesordnungspunkt/exampleTranslation": {
+    "text": "Nous en arrivons au dernier point à l’ordre du jour.",
+    "source": "000d0739"
+  },
+  "word/der Tagesordnungspunkt/meaning": {
+    "text": "le point à l’ordre du jour",
+    "source": "07d403bb"
+  },
+  "word/die Sitzung/exampleTranslation": {
+    "text": "La réunion a duré plus longtemps que prévu.",
+    "source": "bc76b9ab"
+  },
+  "word/die Sitzung/meaning": {
+    "text": "la séance, la réunion",
+    "source": "fb04c7aa"
+  },
+  "word/die Tagesordnung/exampleTranslation": {
+    "text": "L’ordre du jour a été envoyé à tout le monde.",
+    "source": "83bef330"
+  },
+  "word/die Tagesordnung/meaning": {
+    "text": "l’ordre du jour",
+    "source": "83be1c08"
+  },
+  "word/einberufen/exampleTranslation": {
+    "text": "Le comité directeur va convoquer une assemblée.",
+    "source": "bb272c67"
+  },
+  "word/einberufen/meaning": {
+    "text": "convoquer (une réunion)",
+    "source": "77ee4c1b"
+  },
+  "word/eine Rolle spielen/exampleTranslation": {
+    "text": "L’argent joue un grand rôle dans cette décision.",
+    "source": "e32c3970"
+  },
+  "word/eine Rolle spielen/meaning": {
+    "text": "jouer un rôle, compter",
+    "source": "3ae4052c"
+  },
+  "word/einen Antrag stellen/exampleTranslation": {
+    "text": "Pour l’allocation parentale, il faut déposer une demande.",
+    "source": "de08d7dc"
+  },
+  "word/einen Antrag stellen/meaning": {
+    "text": "déposer une demande",
+    "source": "48fbc085"
+  },
+  "word/in Anspruch nehmen/exampleTranslation": {
+    "text": "Vous pouvez profiter de nos conseils.",
+    "source": "e5a6db9b"
+  },
+  "word/in Anspruch nehmen/meaning": {
+    "text": "avoir recours à, profiter de (un service)",
+    "source": "3bc5109f"
+  },
+  "word/in Frage kommen/exampleTranslation": {
+    "text": "Deux personnes sont envisageables pour le poste.",
+    "source": "5e5bccfb"
+  },
+  "word/in Frage kommen/meaning": {
+    "text": "être envisageable, entrer en ligne de compte",
+    "source": "c02dbe98"
+  },
+  "word/vertagen/exampleTranslation": {
+    "text": "La discussion a été reportée à demain.",
+    "source": "dcd72d67"
+  },
+  "word/vertagen/meaning": {
+    "text": "reporter (une séance)",
+    "source": "fc423a01"
+  },
+  "word/zum Ausdruck bringen/exampleTranslation": {
+    "text": "Avec ces fleurs, il veut exprimer sa gratitude.",
+    "source": "3d3ea706"
+  },
+  "word/zum Ausdruck bringen/meaning": {
+    "text": "exprimer",
+    "source": "7dbe4634"
+  },
+  "word/zur Verfügung stehen/exampleTranslation": {
+    "text": "À partir de lundi, un nouvel ordinateur sera à votre disposition.",
+    "source": "46917459"
+  },
+  "word/zur Verfügung stehen/meaning": {
+    "text": "être à disposition, être disponible",
+    "source": "5d2c416b"
   }
 }

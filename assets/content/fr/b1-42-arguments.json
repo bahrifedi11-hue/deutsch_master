@@ -1,6 +1,410 @@
 {
+  "b1-42-arguments/examples/0/translation": {
+    "text": "À mon avis, les enfants ont trop de devoirs.",
+    "source": "35ef84cd"
+  },
+  "b1-42-arguments/examples/1/translation": {
+    "text": "Je suis d’avis que tout le monde devrait apprendre à jouer d’un instrument.",
+    "source": "0afe187d"
+  },
+  "b1-42-arguments/examples/2/translation": {
+    "text": "D’un côté, j’aime l’école, de l’autre, je suis souvent fatigué.",
+    "source": "e3143832"
+  },
+  "b1-42-arguments/examples/3/translation": {
+    "text": "Là, je ne suis pas d’accord avec vous.",
+    "source": "511aac72"
+  },
+  "b1-42-arguments/examples/4/translation": {
+    "text": "Beaucoup de parents sont pour, mais les professeurs sont contre.",
+    "source": "64fcb000"
+  },
+  "b1-42-arguments/exercises/0/explanation": {
+    "text": "Une expression fixe au Dativ : [[meiner Meinung nach]].",
+    "source": "3fc107fe"
+  },
+  "b1-42-arguments/exercises/0/translation": {
+    "text": "À mon avis, ce n’est pas une bonne idée.",
+    "source": "6a8cc400"
+  },
+  "b1-42-arguments/exercises/1/explanation": {
+    "text": "La seconde partie de [[einerseits]] est [[andererseits]].",
+    "source": "39052080"
+  },
+  "b1-42-arguments/exercises/1/translation": {
+    "text": "D’un côté, c’est pratique, de l’autre, c’est cher.",
+    "source": "d5644961"
+  },
+  "b1-42-arguments/exercises/2/explanation": {
+    "text": "L’expression est en première position, donc le verbe est en deuxième.",
+    "source": "25d1e535"
+  },
+  "b1-42-arguments/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-42-arguments/exercises/3/explanation": {
+    "text": "Après [[dass]], le verbe conjugué [[sollten]] est à la fin.",
+    "source": "dc053bff"
+  },
+  "b1-42-arguments/exercises/3/translation": {
+    "text": "Je suis d’avis que les enfants devraient jouer davantage.",
+    "source": "304f015d"
+  },
+  "b1-42-arguments/exercises/4/explanation": {
+    "text": "Le verbe [[zustimmen]] est à particule, et la particule est à la fin.",
+    "source": "afc7b38c"
+  },
+  "b1-42-arguments/exercises/4/prompt": {
+    "text": "Complète : [[Da stimme ich dir ___.]] (je suis d’accord)",
+    "source": "9d045274"
+  },
+  "b1-42-arguments/quiz/0/translation": {
+    "text": "Je suis d’avis que les cours devraient commencer plus tard.",
+    "source": "a847eeea"
+  },
+  "b1-42-arguments/quiz/1/prompt": {
+    "text": "Complète : [[Einerseits ist das Zimmer billig, ___.]]",
+    "source": "e4dc941c"
+  },
+  "b1-42-arguments/quiz/2/prompt": {
+    "text": "Quelle phrase exprime l’accord ?",
+    "source": "4f8b47b0"
+  },
+  "b1-42-arguments/quiz/3/translation": {
+    "text": "Je suis d’accord avec vous, madame Maier.",
+    "source": "ed1f1346"
+  },
+  "b1-42-arguments/quiz/4/translation": {
+    "text": "À mon avis, le bus devrait être gratuit.",
+    "source": "90ea2d4d"
+  },
+  "b1-42-arguments/sections/0/body": {
+    "text": "Après [[meiner Meinung nach]], le verbe vient tout de suite, car l’expression occupe la première position.",
+    "source": "54f37138"
+  },
+  "b1-42-arguments/sections/0/phrases/0/translation": {
+    "text": "À mon avis, c’est faux.",
+    "source": "2a465de7"
+  },
+  "b1-42-arguments/sections/0/phrases/1/translation": {
+    "text": "Je suis d’avis que c’est faux.",
+    "source": "9e562ed0"
+  },
+  "b1-42-arguments/sections/0/phrases/2/translation": {
+    "text": "Je trouve bien que nous en parlions.",
+    "source": "3acd6a15"
+  },
+  "b1-42-arguments/sections/0/title": {
+    "text": "L’opinion",
+    "source": "73c42f28"
+  },
+  "b1-42-arguments/sections/1/body": {
+    "text": "[[einerseits …, andererseits …]] (d’un côté … de l’autre). Après chacun des deux, le verbe vient tout de suite :",
+    "source": "36645092"
+  },
+  "b1-42-arguments/sections/1/phrases/0/translation": {
+    "text": "D’un côté, on gagne du temps, de l’autre, ça coûte cher.",
+    "source": "7c58f7ed"
+  },
+  "b1-42-arguments/sections/1/phrases/1/translation": {
+    "text": "Le prix est un avantage, la qualité est un inconvénient.",
+    "source": "fbee225c"
+  },
+  "b1-42-arguments/sections/1/title": {
+    "text": "Peser le pour et le contre",
+    "source": "78f14a65"
+  },
+  "b1-42-arguments/sections/2/body": {
+    "text": "On commence par une réponse courte, puis on explique la raison :",
+    "source": "fc8109a3"
+  },
+  "b1-42-arguments/sections/2/phrases/0/translation": {
+    "text": "Là, je suis d’accord avec toi. (Dativ)",
+    "source": "c8397cd9"
+  },
+  "b1-42-arguments/sections/2/phrases/1/translation": {
+    "text": "Là, tu as raison.",
+    "source": "3f11ea80"
+  },
+  "b1-42-arguments/sections/2/phrases/2/translation": {
+    "text": "Je vois ça autrement, parce que …",
+    "source": "96b74d11"
+  },
+  "b1-42-arguments/sections/2/phrases/3/translation": {
+    "text": "Je suis contre. / Je suis pour.",
+    "source": "7d85c1b6"
+  },
+  "b1-42-arguments/sections/2/title": {
+    "text": "Être d’accord ou non",
+    "source": "e80556ae"
+  },
+  "b1-42-arguments/sections/3/body": {
+    "text": "Une opinion, puis une raison, puis un exemple : [[Ich bin dafür, weil … . Zum Beispiel …]]",
+    "source": "5eea7581"
+  },
+  "b1-42-arguments/sections/3/title": {
+    "text": "Construire son opinion",
+    "source": "cc982de9"
+  },
+  "b1-42-arguments/support/0/explanation": {
+    "text": "[[ich finde es gut, dass …]] : [[es]] annonce la phrase avec [[dass]].",
+    "source": "9f5dcf65"
+  },
+  "b1-42-arguments/support/0/translation": {
+    "text": "Je trouve bien qu’il y ait une cantine à l’école.",
+    "source": "49bf6642"
+  },
+  "b1-42-arguments/support/1/explanation": {
+    "text": "Une formule fixe : [[Ich bin der Ansicht, dass …]]",
+    "source": "af3a0323"
+  },
+  "b1-42-arguments/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-42-arguments/support/10/explanation": {
+    "text": "[[anders]] = autrement.",
+    "source": "a5ae0f97"
+  },
+  "b1-42-arguments/support/10/prompt": {
+    "text": "Quelle phrase exprime le désaccord ?",
+    "source": "14fb461c"
+  },
+  "b1-42-arguments/support/11/explanation": {
+    "text": "[[dagegen]] : contre cela.",
+    "source": "2360961e"
+  },
+  "b1-42-arguments/support/11/translation": {
+    "text": "Tu veux raccourcir la pause ? Je suis contre.",
+    "source": "88c4c784"
+  },
+  "b1-42-arguments/support/12/explanation": {
+    "text": "[[dafür sein]] : être pour.",
+    "source": "e0fe95c3"
+  },
+  "b1-42-arguments/support/12/prompt": {
+    "text": "Complète : [[Das ist eine tolle Idee, ich bin ___!]] (quand même)",
+    "source": "e1e6a909"
+  },
+  "b1-42-arguments/support/13/prompt": {
+    "text": "Quelle réponse convient ?",
+    "source": "7a4f8179"
+  },
+  "b1-42-arguments/support/14/explanation": {
+    "text": "Après [[weil]], le verbe [[sind]] est à la fin.",
+    "source": "8b77d7c1"
+  },
+  "b1-42-arguments/support/14/translation": {
+    "text": "Je vois ça autrement, parce que beaucoup d’enfants se réveillent tôt.",
+    "source": "7db4d0ea"
+  },
+  "b1-42-arguments/support/2/explanation": {
+    "text": "Une expression fixe : [[meiner Meinung nach]].",
+    "source": "cae5edc1"
+  },
+  "b1-42-arguments/support/2/prompt": {
+    "text": "Complète : [[Meiner Meinung ___ ist das zu teuer.]]",
+    "source": "484bb355"
+  },
+  "b1-42-arguments/support/3/explanation": {
+    "text": "[[es]] annonce la suite, et après [[dass]], le verbe est à la fin.",
+    "source": "d4d0d2c6"
+  },
+  "b1-42-arguments/support/3/translation": {
+    "text": "Je trouve que ce n’est pas bien que les enfants aient des notes.",
+    "source": "6268eea1"
+  },
+  "b1-42-arguments/support/4/explanation": {
+    "text": "[[ich finde]] exprime une opinion.",
+    "source": "f417288c"
+  },
+  "b1-42-arguments/support/4/prompt": {
+    "text": "Quelle phrase est une opinion, et non une information ?",
+    "source": "d4c1e77a"
+  },
+  "b1-42-arguments/support/5/explanation": {
+    "text": "Avec [[andererseits]], on commence par [[einerseits]].",
+    "source": "73fecfbc"
+  },
+  "b1-42-arguments/support/5/translation": {
+    "text": "D’un côté, on apprend beaucoup, de l’autre, on a peu de temps libre.",
+    "source": "d2e13a98"
+  },
+  "b1-42-arguments/support/6/explanation": {
+    "text": "Ne pas payer est une chose positive : [[der Vorteil]].",
+    "source": "0db718e7"
+  },
+  "b1-42-arguments/support/6/translation": {
+    "text": "Un avantage du vélo, c’est qu’on n’a pas besoin d’argent pour l’essence.",
+    "source": "0b3cd40a"
+  },
+  "b1-42-arguments/support/7/prompt": {
+    "text": "Complète : [[Einerseits regnet es oft, ___ ist alles grün.]]",
+    "source": "6fb616e8"
+  },
+  "b1-42-arguments/support/8/explanation": {
+    "text": "[[andererseits ist es teuer]] : le verbe vient juste après.",
+    "source": "3dc8e9d6"
+  },
+  "b1-42-arguments/support/8/prompt": {
+    "text": "Où se place le verbe après [[andererseits]] ?",
+    "source": "73ba6dbb"
+  },
+  "b1-42-arguments/support/9/explanation": {
+    "text": "Le verbe vient juste après [[einerseits]], et aussi juste après [[andererseits]].",
+    "source": "a434b2df"
+  },
+  "b1-42-arguments/support/9/translation": {
+    "text": "D’un côté, elle est sévère, de l’autre, elle aide tout le monde.",
+    "source": "76be745b"
+  },
   "b1-42-arguments/title": {
     "text": "Débats sur l’école : arguments et opinions",
     "source": "33289328"
+  },
+  "word/ablehnen/exampleTranslation": {
+    "text": "La majorité rejette la proposition.",
+    "source": "e0848cf3"
+  },
+  "word/ablehnen/meaning": {
+    "text": "refuser, rejeter",
+    "source": "7d721229"
+  },
+  "word/andererseits/exampleTranslation": {
+    "text": "Le travail est intéressant, mais d’un autre côté très stressant.",
+    "source": "f5434036"
+  },
+  "word/andererseits/meaning": {
+    "text": "d’un autre côté",
+    "source": "99fef8cf"
+  },
+  "word/argumentieren/exampleTranslation": {
+    "text": "Elle sait argumenter calmement et clairement.",
+    "source": "d3743a90"
+  },
+  "word/argumentieren/meaning": {
+    "text": "argumenter",
+    "source": "c231b0ae"
+  },
+  "word/befürworten/exampleTranslation": {
+    "text": "Beaucoup de parents sont favorables à la nouvelle règle.",
+    "source": "8a40f0de"
+  },
+  "word/befürworten/meaning": {
+    "text": "être favorable à, approuver",
+    "source": "5ed0941e"
+  },
+  "word/dagegen/exampleTranslation": {
+    "text": "Tout le monde était pour, seul mon père était contre.",
+    "source": "a54d5a99"
+  },
+  "word/dagegen/meaning": {
+    "text": "contre (cela)",
+    "source": "a9e3921d"
+  },
+  "word/das Argument/exampleTranslation": {
+    "text": "C’est un bon argument.",
+    "source": "c1128f72"
+  },
+  "word/das Argument/meaning": {
+    "text": "l’argument",
+    "source": "b0cdea2b"
+  },
+  "word/das Gegenargument/exampleTranslation": {
+    "text": "Il n’a rien su répondre à ce contre-argument.",
+    "source": "b685dc4f"
+  },
+  "word/das Gegenargument/meaning": {
+    "text": "le contre-argument",
+    "source": "44929580"
+  },
+  "word/das Schulsystem/exampleTranslation": {
+    "text": "Le système scolaire est différent dans chaque pays.",
+    "source": "7fe62cf7"
+  },
+  "word/das Schulsystem/meaning": {
+    "text": "le système scolaire",
+    "source": "903a4a3d"
+  },
+  "word/der Einwand/exampleTranslation": {
+    "text": "Quelqu’un a-t-il une objection au plan ?",
+    "source": "8f6e2cfd"
+  },
+  "word/der Einwand/meaning": {
+    "text": "l’objection",
+    "source": "f345ee69"
+  },
+  "word/der Kompromiss/exampleTranslation": {
+    "text": "Après une longue discussion, ils ont trouvé un compromis.",
+    "source": "15261ed8"
+  },
+  "word/der Kompromiss/meaning": {
+    "text": "le compromis",
+    "source": "37ed3eca"
+  },
+  "word/der Standpunkt/exampleTranslation": {
+    "text": "Il a expliqué sa position en détail.",
+    "source": "81b0be66"
+  },
+  "word/der Standpunkt/meaning": {
+    "text": "le point de vue, la position",
+    "source": "2678c4bb"
+  },
+  "word/die Ansicht/exampleTranslation": {
+    "text": "Nous ne sommes pas du même avis.",
+    "source": "e542793f"
+  },
+  "word/die Ansicht/meaning": {
+    "text": "l’avis, l’opinion",
+    "source": "1c57da27"
+  },
+  "word/die Behauptung/exampleTranslation": {
+    "text": "Tu n’as aucune preuve de ce que tu affirmes.",
+    "source": "a2f82f75"
+  },
+  "word/die Behauptung/meaning": {
+    "text": "l’affirmation (sans preuve)",
+    "source": "1f68fa96"
+  },
+  "word/die Ganztagsschule/exampleTranslation": {
+    "text": "À l’école à journée continue, les enfants mangent ensemble.",
+    "source": "a0eac70b"
+  },
+  "word/die Ganztagsschule/meaning": {
+    "text": "l’école à journée continue",
+    "source": "d7521f08"
+  },
+  "word/die Schuluniform/exampleTranslation": {
+    "text": "Dans cette école, tout le monde porte un uniforme.",
+    "source": "9f9e2958"
+  },
+  "word/die Schuluniform/meaning": {
+    "text": "l’uniforme scolaire",
+    "source": "b112be14"
+  },
+  "word/einerseits/exampleTranslation": {
+    "text": "D’un côté, je veux voyager, de l’autre, je n’ai pas l’argent.",
+    "source": "8c71a246"
+  },
+  "word/einerseits/meaning": {
+    "text": "d’un côté, d’une part",
+    "source": "b35644e3"
+  },
+  "word/widerlegen/exampleTranslation": {
+    "text": "L’étude réfute cette opinion.",
+    "source": "03d4e2dc"
+  },
+  "word/widerlegen/meaning": {
+    "text": "réfuter",
+    "source": "4102ddbe"
+  },
+  "word/überzeugen/exampleTranslation": {
+    "text": "Ton idée m’a convaincu.",
+    "source": "c40d3a32"
+  },
+  "word/überzeugen/meaning": {
+    "text": "convaincre",
+    "source": "ed4cd265"
   }
 }

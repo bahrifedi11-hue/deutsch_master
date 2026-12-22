@@ -1,6 +1,406 @@
 {
+  "b1-17-purpose/examples/0/translation": {
+    "text": "Elle économise pour étudier un an à l’étranger.",
+    "source": "f5d5ba12"
+  },
+  "b1-17-purpose/examples/1/translation": {
+    "text": "Je note tout pour ne rien oublier.",
+    "source": "21490e44"
+  },
+  "b1-17-purpose/examples/2/translation": {
+    "text": "La professeure parle fort pour que tout le monde l’entende.",
+    "source": "d1e68a9d"
+  },
+  "b1-17-purpose/examples/3/translation": {
+    "text": "Il se lève tôt pour arriver à l’heure.",
+    "source": "4e995781"
+  },
+  "b1-17-purpose/examples/4/translation": {
+    "text": "Ferme la porte, s’il te plaît, pour qu’on puisse travailler au calme !",
+    "source": "9a049cf7"
+  },
+  "b1-17-purpose/exercises/0/explanation": {
+    "text": "Le sujet est le même, et à la fin on a [[auszuleihen]] avec [[zu]] : [[um … zu]].",
+    "source": "7b8814ff"
+  },
+  "b1-17-purpose/exercises/0/translation": {
+    "text": "Je vais à la bibliothèque pour emprunter un livre.",
+    "source": "fd3713a5"
+  },
+  "b1-17-purpose/exercises/1/explanation": {
+    "text": "Le sujet est différent ([[ich]] et [[du]]) : [[damit]].",
+    "source": "aa279e87"
+  },
+  "b1-17-purpose/exercises/1/translation": {
+    "text": "Je te prête mon livre pour que tu puisses mieux apprendre.",
+    "source": "1b26a57c"
+  },
+  "b1-17-purpose/exercises/2/explanation": {
+    "text": "[[um]] après la virgule, et [[zu bekommen]] à la fin.",
+    "source": "23596245"
+  },
+  "b1-17-purpose/exercises/2/translation": {
+    "text": "Il travaille beaucoup pour avoir de bonnes notes.",
+    "source": "ebe5c9e0"
+  },
+  "b1-17-purpose/exercises/3/explanation": {
+    "text": "Avec [[um]], il faut [[zu]] + infinitif, sans répéter le sujet.",
+    "source": "3ec96423"
+  },
+  "b1-17-purpose/exercises/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-17-purpose/exercises/4/explanation": {
+    "text": "On demande le but avec [[wozu]].",
+    "source": "9a86c41c"
+  },
+  "b1-17-purpose/exercises/4/prompt": {
+    "text": "Complète la question sur le but : [[___ brauchst du den Laptop? – Um zu arbeiten.]]",
+    "source": "d193f751"
+  },
+  "b1-17-purpose/quiz/0/translation": {
+    "text": "Elle va à Bonn pour rendre visite à ses parents.",
+    "source": "7fc94843"
+  },
+  "b1-17-purpose/quiz/1/translation": {
+    "text": "Le professeur écrit au tableau pour que tous puissent prendre des notes.",
+    "source": "29a923fa"
+  },
+  "b1-17-purpose/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-17-purpose/quiz/3/prompt": {
+    "text": "Complète (but) : [[Er nimmt ein Taxi, ___.]]",
+    "source": "c7278412"
+  },
+  "b1-17-purpose/quiz/4/translation": {
+    "text": "Nous nous levons tôt pour prendre le train.",
+    "source": "80f5b3db"
+  },
+  "b1-17-purpose/sections/0/body": {
+    "text": "Pour exprimer le but, on utilise [[um … zu]] + infinitif quand le sujet est le même dans les deux parties. On ne répète pas le sujet.\nAvec les verbes à particule, [[zu]] se place au milieu : [[um früher anzukommen]].\nEt avec un verbe de modalité, juste avant lui : [[um gut schlafen zu können]].",
+    "source": "949b4536"
+  },
+  "b1-17-purpose/sections/0/phrases/0/translation": {
+    "text": "J’apprends l’allemand pour étudier à Vienne.",
+    "source": "0b62e1b3"
+  },
+  "b1-17-purpose/sections/0/title": {
+    "text": "um … zu : le même sujet",
+    "source": "25a9d0f9"
+  },
+  "b1-17-purpose/sections/1/body": {
+    "text": "[[damit]] introduit une subordonnée, avec le verbe conjugué à la fin.\nAvec le même sujet, les deux sont possibles, mais [[um … zu]] est plus élégant. Avec deux sujets différents, seul [[damit]] est correct.",
+    "source": "c7bd11e4"
+  },
+  "b1-17-purpose/sections/1/phrases/0/translation": {
+    "text": "Je l’explique lentement pour que tu comprennes.",
+    "source": "5143d6b0"
+  },
+  "b1-17-purpose/sections/1/title": {
+    "text": "damit : deux sujets différents",
+    "source": "bd2bffb0"
+  },
+  "b1-17-purpose/sections/2/body": {
+    "text": "[[Wozu?]] (dans quel but ?) ou [[Wofür?]] (pour quoi ?) :",
+    "source": "7a8370d8"
+  },
+  "b1-17-purpose/sections/2/phrases/0/translation": {
+    "text": "Pourquoi as-tu besoin du livre ? – Pour préparer l’examen.",
+    "source": "350bbf1d"
+  },
+  "b1-17-purpose/sections/2/title": {
+    "text": "La question sur le but",
+    "source": "d704c523"
+  },
+  "b1-17-purpose/sections/3/body": {
+    "text": "[[weil]] indique la cause (ce qui était là avant), et [[um … zu]] le but (ce qu’on veut obtenir) :\n[[Ich lerne, weil ich morgen eine Prüfung habe.]]\n[[Ich lerne, um die Prüfung zu bestehen.]]",
+    "source": "63244ea6"
+  },
+  "b1-17-purpose/sections/3/title": {
+    "text": "um … zu ou weil ?",
+    "source": "cb3496c5"
+  },
+  "b1-17-purpose/support/0/explanation": {
+    "text": "[[zu]] se place entre le verbe et le verbe de modalité : [[schreiben zu können]].",
+    "source": "b4e3de2a"
+  },
+  "b1-17-purpose/support/0/translation": {
+    "text": "Je suis un cours pour pouvoir mieux écrire.",
+    "source": "21e4fc49"
+  },
+  "b1-17-purpose/support/1/explanation": {
+    "text": "Verbe à particule : [[zu]] entre la particule et le verbe : [[anzufangen]].",
+    "source": "3af9f832"
+  },
+  "b1-17-purpose/support/1/prompt": {
+    "text": "Complète : [[Er steht um fünf auf, um ___.]]",
+    "source": "292aa404"
+  },
+  "b1-17-purpose/support/10/answer": {
+    "text": "quand les deux sujets sont différents",
+    "source": "a6f40203"
+  },
+  "b1-17-purpose/support/10/distractors/0": {
+    "text": "quand le verbe est à particule",
+    "source": "a18dd2af"
+  },
+  "b1-17-purpose/support/10/distractors/1": {
+    "text": "quand la phrase est courte",
+    "source": "8d33b45a"
+  },
+  "b1-17-purpose/support/10/explanation": {
+    "text": "[[um … zu]] n’a pas de sujet à lui, il faut donc que le sujet soit le même.",
+    "source": "6e31f437"
+  },
+  "b1-17-purpose/support/10/prompt": {
+    "text": "Quand ne peut-on pas utiliser [[um … zu]] ?",
+    "source": "da8ff344"
+  },
+  "b1-17-purpose/support/11/explanation": {
+    "text": "Le second sujet est [[frische Luft]], et le verbe est conjugué : [[damit]].",
+    "source": "8a379eb8"
+  },
+  "b1-17-purpose/support/11/translation": {
+    "text": "J’ouvre la fenêtre pour que l’air frais entre.",
+    "source": "f7fcf82c"
+  },
+  "b1-17-purpose/support/12/explanation": {
+    "text": "Ici, on a [[zu bekommen]] et le même sujet : [[um]].",
+    "source": "06c1ac2c"
+  },
+  "b1-17-purpose/support/12/translation": {
+    "text": "J’ouvre la fenêtre pour avoir de l’air frais.",
+    "source": "a2c17df5"
+  },
+  "b1-17-purpose/support/13/explanation": {
+    "text": "La maladie d’hier est une cause, pas un but : [[weil]].",
+    "source": "6c210919"
+  },
+  "b1-17-purpose/support/13/prompt": {
+    "text": "Cause ou but ? Complète : [[Ich lerne heute, ___ ich gestern krank war.]]",
+    "source": "20edfe5e"
+  },
+  "b1-17-purpose/support/14/explanation": {
+    "text": "[[wozu]] : dans quel but ?",
+    "source": "605efffd"
+  },
+  "b1-17-purpose/support/14/prompt": {
+    "text": "Quelle question porte sur le but ?",
+    "source": "d631b56e"
+  },
+  "b1-17-purpose/support/2/explanation": {
+    "text": "Même sujet, avec [[zu]] + infinitif : [[um]].",
+    "source": "1d269f4c"
+  },
+  "b1-17-purpose/support/2/prompt": {
+    "text": "Complète : [[Sie lernt Englisch, ___ in London zu arbeiten.]] (pour)",
+    "source": "7c4efe14"
+  },
+  "b1-17-purpose/support/3/explanation": {
+    "text": "D’abord [[um]], puis [[mich]], et [[zu konzentrieren]] à la fin.",
+    "source": "1b502b95"
+  },
+  "b1-17-purpose/support/3/translation": {
+    "text": "J’ai besoin de calme pour me concentrer.",
+    "source": "0b900e74"
+  },
+  "b1-17-purpose/support/4/explanation": {
+    "text": "Ce qui suit [[um … zu]] est le but.",
+    "source": "654f3d7f"
+  },
+  "b1-17-purpose/support/4/prompt": {
+    "text": "Quel est le but ?",
+    "source": "fc68cae8"
+  },
+  "b1-17-purpose/support/5/explanation": {
+    "text": "Après [[damit]], un verbe conjugué à la fin : [[du … weißt]].",
+    "source": "b954b56b"
+  },
+  "b1-17-purpose/support/5/translation": {
+    "text": "Je t’envoie le plan pour que tu saches tout.",
+    "source": "8c3f05b5"
+  },
+  "b1-17-purpose/support/6/explanation": {
+    "text": "Deux sujets différents : [[damit]].",
+    "source": "2db12594"
+  },
+  "b1-17-purpose/support/6/translation": {
+    "text": "Les parents travaillent beaucoup pour que leurs enfants puissent faire des études.",
+    "source": "68c9bd49"
+  },
+  "b1-17-purpose/support/7/explanation": {
+    "text": "Le verbe conjugué est à la fin de la phrase avec [[damit]].",
+    "source": "d6d0c8c1"
+  },
+  "b1-17-purpose/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-17-purpose/support/8/explanation": {
+    "text": "Le sujet est différent ([[wir]] et [[das Baby]]) : [[damit]].",
+    "source": "b069c7d0"
+  },
+  "b1-17-purpose/support/8/prompt": {
+    "text": "Complète : [[Wir sind leise, ___ das Baby schläft.]] (pour)",
+    "source": "fb1d490a"
+  },
+  "b1-17-purpose/support/9/explanation": {
+    "text": "[[damit]], puis le sujet [[ihr]], et le verbe [[macht]] à la fin.",
+    "source": "3d85a20b"
+  },
+  "b1-17-purpose/support/9/translation": {
+    "text": "J’appelle pour que vous ne vous inquiétiez pas.",
+    "source": "8fb2d4a7"
+  },
   "b1-17-purpose/title": {
     "text": "Les études à l’université : dans quel but ?",
     "source": "857042ab"
+  },
+  "word/damit/exampleTranslation": {
+    "text": "Note-le pour ne pas l’oublier !",
+    "source": "e568368c"
+  },
+  "word/damit/meaning": {
+    "text": "pour que, afin que",
+    "source": "3808165b"
+  },
+  "word/das Referat/exampleTranslation": {
+    "text": "Demain, je fais un exposé sur Vienne.",
+    "source": "429e36bf"
+  },
+  "word/das Referat/meaning": {
+    "text": "l’exposé",
+    "source": "60a213e3"
+  },
+  "word/das Seminar/exampleTranslation": {
+    "text": "Il n’y a que vingt étudiants qui discutent au séminaire.",
+    "source": "f2ee7602"
+  },
+  "word/das Seminar/meaning": {
+    "text": "le séminaire",
+    "source": "d215ec23"
+  },
+  "word/das Stipendium/exampleTranslation": {
+    "text": "Elle a obtenu une bourse d’un an.",
+    "source": "4e30ce55"
+  },
+  "word/das Stipendium/meaning": {
+    "text": "la bourse (d’études)",
+    "source": "89f4e446"
+  },
+  "word/der Bachelor/exampleTranslation": {
+    "text": "Elle a obtenu sa licence au bout de trois ans.",
+    "source": "d497ce2c"
+  },
+  "word/der Bachelor/meaning": {
+    "text": "la licence (Bachelor)",
+    "source": "2b515fb7"
+  },
+  "word/der Dozent/exampleTranslation": {
+    "text": "L’enseignant répond aux questions après le séminaire.",
+    "source": "589fc7c6"
+  },
+  "word/der Dozent/meaning": {
+    "text": "l’enseignant (à l’université)",
+    "source": "de04b36c"
+  },
+  "word/der Hörsaal/exampleTranslation": {
+    "text": "L’amphithéâtre est plein aujourd’hui.",
+    "source": "355d763d"
+  },
+  "word/der Hörsaal/meaning": {
+    "text": "l’amphithéâtre",
+    "source": "360b691f"
+  },
+  "word/der Kommilitone/exampleTranslation": {
+    "text": "Je révise l’examen avec un camarade d’université.",
+    "source": "f99fa3a0"
+  },
+  "word/der Kommilitone/meaning": {
+    "text": "le camarade d’université",
+    "source": "dea2590f"
+  },
+  "word/der Master/exampleTranslation": {
+    "text": "Il va à Leipzig pour son master.",
+    "source": "5b1f42a4"
+  },
+  "word/der Master/meaning": {
+    "text": "le master",
+    "source": "80a6e56e"
+  },
+  "word/der Professor/exampleTranslation": {
+    "text": "Le professeur reçoit les étudiants tous les mardis.",
+    "source": "a6d5e500"
+  },
+  "word/der Professor/meaning": {
+    "text": "le professeur (d’université)",
+    "source": "3b8912d9"
+  },
+  "word/der Studiengang/exampleTranslation": {
+    "text": "Le cursus dure six semestres.",
+    "source": "cde949ad"
+  },
+  "word/der Studiengang/meaning": {
+    "text": "la filière, le cursus",
+    "source": "e70bc6ce"
+  },
+  "word/die Hausarbeit/exampleTranslation": {
+    "text": "Le devoir écrit doit faire quinze pages.",
+    "source": "2c1c970a"
+  },
+  "word/die Hausarbeit/meaning": {
+    "text": "le mémoire, le devoir écrit (à l’université)",
+    "source": "9bc51db2"
+  },
+  "word/die Hochschule/exampleTranslation": {
+    "text": "On peut étudier l’art dans cet établissement.",
+    "source": "a07314cf"
+  },
+  "word/die Hochschule/meaning": {
+    "text": "l’établissement d’enseignement supérieur",
+    "source": "d89be4d8"
+  },
+  "word/die Professorin/exampleTranslation": {
+    "text": "La professeure a écrit trois livres.",
+    "source": "19dff2e6"
+  },
+  "word/die Professorin/meaning": {
+    "text": "la professeure (d’université)",
+    "source": "e22ef75f"
+  },
+  "word/die Vorlesung/exampleTranslation": {
+    "text": "Le cours commence à huit heures et quart.",
+    "source": "b5069ff7"
+  },
+  "word/die Vorlesung/meaning": {
+    "text": "le cours magistral",
+    "source": "05fa6daf"
+  },
+  "word/die Zulassung/exampleTranslation": {
+    "text": "Sans admission, on ne peut pas faire d’études.",
+    "source": "91cf8bb5"
+  },
+  "word/die Zulassung/meaning": {
+    "text": "l’admission",
+    "source": "2eab3ce5"
+  },
+  "word/sich einschreiben/exampleTranslation": {
+    "text": "Il faut s’inscrire avant la fin septembre.",
+    "source": "2af1cd34"
+  },
+  "word/sich einschreiben/meaning": {
+    "text": "s’inscrire (à l’université)",
+    "source": "ade9ca7f"
+  },
+  "word/wozu/exampleTranslation": {
+    "text": "Pourquoi as-tu besoin d’autant de cahiers ?",
+    "source": "66a9c23a"
+  },
+  "word/wozu/meaning": {
+    "text": "dans quel but, pour quoi faire",
+    "source": "7b21d6e7"
   }
 }

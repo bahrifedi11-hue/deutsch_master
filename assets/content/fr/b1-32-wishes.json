@@ -1,6 +1,406 @@
 {
+  "b1-32-wishes/examples/0/translation": {
+    "text": "J’aimerais avoir une maison au bord de la mer.",
+    "source": "2bd20aec"
+  },
+  "b1-32-wishes/examples/1/translation": {
+    "text": "Si seulement c’était déjà l’été !",
+    "source": "858d4ca4"
+  },
+  "b1-32-wishes/examples/2/translation": {
+    "text": "Si seulement je n’étais pas aussi fatigué !",
+    "source": "990a2659"
+  },
+  "b1-32-wishes/examples/3/translation": {
+    "text": "J’aimerais que tu puisses être là.",
+    "source": "7979ebf6"
+  },
+  "b1-32-wishes/examples/4/translation": {
+    "text": "Si seulement il y avait plus de jours de congé !",
+    "source": "7c6e9326"
+  },
+  "b1-32-wishes/exercises/0/explanation": {
+    "text": "Un souhait irréel avec [[haben]] : [[hätte]].",
+    "source": "7ffc1a96"
+  },
+  "b1-32-wishes/exercises/0/translation": {
+    "text": "Je n’ai pas de voiture. Si seulement j’en avais une !",
+    "source": "a59c3aaf"
+  },
+  "b1-32-wishes/exercises/1/explanation": {
+    "text": "[[am Strand sein]], et le Konjunktiv II de [[sein]] : [[wäre]].",
+    "source": "5a57328f"
+  },
+  "b1-32-wishes/exercises/1/translation": {
+    "text": "J’aimerais être à la plage.",
+    "source": "1a6b9556"
+  },
+  "b1-32-wishes/exercises/2/explanation": {
+    "text": "[[würde]] est à la fin de la phrase avec [[wenn]], après l’infinitif.",
+    "source": "c03ae75b"
+  },
+  "b1-32-wishes/exercises/2/prompt": {
+    "text": "Quel souhait est correct ?",
+    "source": "b496aad3"
+  },
+  "b1-32-wishes/exercises/3/explanation": {
+    "text": "Après [[ich wünschte]], une phrase principale : [[könnte]] en deuxième position, l’infinitif à la fin.",
+    "source": "0670555b"
+  },
+  "b1-32-wishes/exercises/3/translation": {
+    "text": "J’aimerais pouvoir dormir plus longtemps.",
+    "source": "c219b51e"
+  },
+  "b1-32-wishes/exercises/4/explanation": {
+    "text": "Sans [[wenn]], le verbe vient en premier : [[Hätte ich nur …!]]",
+    "source": "d589b32c"
+  },
+  "b1-32-wishes/exercises/4/prompt": {
+    "text": "Complète (sans [[wenn]]) : [[___ ich nur mehr Geduld!]] (haben)",
+    "source": "6ab343c1"
+  },
+  "b1-32-wishes/quiz/0/translation": {
+    "text": "Il n’est pas là. J’aimerais qu’il soit là.",
+    "source": "3362b7e9"
+  },
+  "b1-32-wishes/quiz/1/translation": {
+    "text": "Si seulement nous pouvions rester plus longtemps !",
+    "source": "55bb9b62"
+  },
+  "b1-32-wishes/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-32-wishes/quiz/3/translation": {
+    "text": "Si seulement je connaissais son adresse !",
+    "source": "9833b935"
+  },
+  "b1-32-wishes/quiz/4/translation": {
+    "text": "Si seulement il pleuvait enfin !",
+    "source": "0d6873e7"
+  },
+  "b1-32-wishes/sections/0/body": {
+    "text": "On souhaite une chose qui n’existe pas maintenant. On utilise ces formes :",
+    "source": "3ad796ce"
+  },
+  "b1-32-wishes/sections/0/phrases/0/translation": {
+    "text": "de sein",
+    "source": "f90c8283"
+  },
+  "b1-32-wishes/sections/0/phrases/1/translation": {
+    "text": "de haben",
+    "source": "5a7bef94"
+  },
+  "b1-32-wishes/sections/0/phrases/2/translation": {
+    "text": "des verbes de modalité",
+    "source": "b769bf47"
+  },
+  "b1-32-wishes/sections/0/phrases/3/translation": {
+    "text": "avec les autres verbes",
+    "source": "eb440af3"
+  },
+  "b1-32-wishes/sections/0/title": {
+    "text": "Le Konjunktiv II pour les souhaits",
+    "source": "058d4f06"
+  },
+  "b1-32-wishes/sections/1/body": {
+    "text": "On commence par [[wenn]], on ajoute [[doch]] ou [[nur]], et le verbe est à la fin.\nOn peut aussi supprimer [[wenn]] : le verbe vient alors en premier :",
+    "source": "eae9a9c3"
+  },
+  "b1-32-wishes/sections/1/phrases/0/translation": {
+    "text": "Si seulement j’avais plus de temps !",
+    "source": "da31f5cc"
+  },
+  "b1-32-wishes/sections/1/phrases/1/translation": {
+    "text": "Si seulement il était là !",
+    "source": "2371fcc8"
+  },
+  "b1-32-wishes/sections/1/phrases/2/translation": {
+    "text": "Si seulement j’avais plus d’argent !",
+    "source": "9c1a9f6e"
+  },
+  "b1-32-wishes/sections/2/body": {
+    "text": "Après [[ich wünschte]] (j’aimerais), on met une phrase principale au Konjunktiv II :",
+    "source": "54a9b536"
+  },
+  "b1-32-wishes/sections/2/phrases/0/translation": {
+    "text": "J’aimerais pouvoir voler.",
+    "source": "48473e77"
+  },
+  "b1-32-wishes/sections/3/body": {
+    "text": "Certains verbes courants ont une forme spéciale qu’on utilise à la place de [[würde]] :\n[[kommen → käme]], [[gehen → ginge]], [[wissen → wüsste]], [[es gibt → es gäbe]].\n[[Wenn ich nur die Antwort wüsste!]]",
+    "source": "3ccc883e"
+  },
+  "b1-32-wishes/sections/3/title": {
+    "text": "Des formes spéciales courantes",
+    "source": "b53ff9a8"
+  },
+  "b1-32-wishes/support/0/explanation": {
+    "text": "[[wir]] avec le Konjunktiv II de [[haben]] : [[hätten]].",
+    "source": "0f65af7c"
+  },
+  "b1-32-wishes/support/0/translation": {
+    "text": "J’aimerais que nous ayons un jardin.",
+    "source": "50a6ce5b"
+  },
+  "b1-32-wishes/support/1/explanation": {
+    "text": "Avec [[du]] : [[würdest]] + infinitif.",
+    "source": "469f5daf"
+  },
+  "b1-32-wishes/support/1/translation": {
+    "text": "Si seulement tu habitais plus près !",
+    "source": "4e81e10f"
+  },
+  "b1-32-wishes/support/10/explanation": {
+    "text": "Le Konjunktiv II de [[kommen]] : [[käme]].",
+    "source": "93fa07fe"
+  },
+  "b1-32-wishes/support/10/translation": {
+    "text": "Si seulement le bus arrivait plus vite !",
+    "source": "557cd8e6"
+  },
+  "b1-32-wishes/support/11/translation": {
+    "text": "J’aimerais qu’il n’y ait pas de guerre.",
+    "source": "dc03925b"
+  },
+  "b1-32-wishes/support/12/prompt": {
+    "text": "Complète avec la forme spéciale de [[wissen]] : [[Wenn ich nur mehr ___!]]",
+    "source": "ade1a411"
+  },
+  "b1-32-wishes/support/13/explanation": {
+    "text": "[[ging]] est le Präteritum, et [[ginge]] le Konjunktiv II.",
+    "source": "6b5bb7a7"
+  },
+  "b1-32-wishes/support/13/prompt": {
+    "text": "Quel est le Konjunktiv II de [[gehen]] ?",
+    "source": "6fed33c2"
+  },
+  "b1-32-wishes/support/14/explanation": {
+    "text": "La forme spéciale remplace [[würde]] + infinitif.",
+    "source": "1d00f78e"
+  },
+  "b1-32-wishes/support/14/prompt": {
+    "text": "Quelles sont les deux formes de même sens ?",
+    "source": "b90670b1"
+  },
+  "b1-32-wishes/support/2/explanation": {
+    "text": "Le Konjunktiv II de [[sein]] : [[wäre]].",
+    "source": "c9b2123f"
+  },
+  "b1-32-wishes/support/2/prompt": {
+    "text": "Complète : [[Wenn ich doch reich ___!]] (sein)",
+    "source": "fe32e862"
+  },
+  "b1-32-wishes/support/3/prompt": {
+    "text": "Quelle phrase exprime un souhait irréel ?",
+    "source": "d929f442"
+  },
+  "b1-32-wishes/support/4/answer": {
+    "text": "La personne ne sait pas nager.",
+    "source": "05240a81"
+  },
+  "b1-32-wishes/support/4/distractors/0": {
+    "text": "La personne nage bien.",
+    "source": "953ea08c"
+  },
+  "b1-32-wishes/support/4/distractors/1": {
+    "text": "La personne a nagé hier.",
+    "source": "a86db92c"
+  },
+  "b1-32-wishes/support/4/explanation": {
+    "text": "Avec le Konjunktiv II, on souhaite ce qui n’existe pas maintenant.",
+    "source": "2f263e28"
+  },
+  "b1-32-wishes/support/4/prompt": {
+    "text": "Quelle est la réalité ?",
+    "source": "f02a3877"
+  },
+  "b1-32-wishes/support/5/explanation": {
+    "text": "[[wenn]] introduit une subordonnée, donc le verbe est à la fin.",
+    "source": "047c162f"
+  },
+  "b1-32-wishes/support/5/prompt": {
+    "text": "Où se place le verbe après [[wenn]] ?",
+    "source": "39f25be2"
+  },
+  "b1-32-wishes/support/6/explanation": {
+    "text": "Sans [[wenn]], le verbe vient en premier, et [[größer sein]] se construit avec [[sein]] : [[wäre]].",
+    "source": "a29e5e12"
+  },
+  "b1-32-wishes/support/6/translation": {
+    "text": "Si seulement j’étais plus grand !",
+    "source": "c1cfb916"
+  },
+  "b1-32-wishes/support/7/explanation": {
+    "text": "[[könnte]] est le dernier mot, juste après l’infinitif [[fliegen]].",
+    "source": "a296b11c"
+  },
+  "b1-32-wishes/support/7/translation": {
+    "text": "Si seulement je pouvais voler !",
+    "source": "6eabc5a6"
+  },
+  "b1-32-wishes/support/8/explanation": {
+    "text": "Après [[ich wünschte]], on garde l’ordre de la phrase principale.",
+    "source": "fe150185"
+  },
+  "b1-32-wishes/support/8/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-32-wishes/support/9/explanation": {
+    "text": "D’abord le verbe [[hätte]], puis le sujet [[ich]].",
+    "source": "7ab924ef"
+  },
+  "b1-32-wishes/support/9/translation": {
+    "text": "Si seulement j’avais un peu plus de courage !",
+    "source": "0b462105"
+  },
   "b1-32-wishes/title": {
     "text": "Rêves et souhaits : si seulement je pouvais !",
     "source": "e4d63312"
+  },
+  "word/berühmt werden/exampleTranslation": {
+    "text": "Enfant déjà, il voulait devenir célèbre.",
+    "source": "4db6e3c9"
+  },
+  "word/berühmt werden/meaning": {
+    "text": "devenir célèbre",
+    "source": "b13eda2b"
+  },
+  "word/das Paradies/exampleTranslation": {
+    "text": "Cette île est un paradis.",
+    "source": "da6d48c6"
+  },
+  "word/das Paradies/meaning": {
+    "text": "le paradis",
+    "source": "5babcc8b"
+  },
+  "word/das Traumhaus/exampleTranslation": {
+    "text": "La maison de nos rêves est à la lisière de la forêt.",
+    "source": "82d23ef0"
+  },
+  "word/das Traumhaus/meaning": {
+    "text": "la maison de rêve",
+    "source": "1daeb0a4"
+  },
+  "word/das Vermögen/exampleTranslation": {
+    "text": "Il a gagné une fortune avec une appli.",
+    "source": "0ecd72e6"
+  },
+  "word/das Vermögen/meaning": {
+    "text": "la fortune",
+    "source": "513adcd1"
+  },
+  "word/der Lottogewinn/exampleTranslation": {
+    "text": "Beaucoup de gens rêvent de gagner au loto.",
+    "source": "0549bbe9"
+  },
+  "word/der Lottogewinn/meaning": {
+    "text": "le gain au loto",
+    "source": "39766747"
+  },
+  "word/der Luxus/exampleTranslation": {
+    "text": "Pour nous, avoir sa propre chambre était un luxe.",
+    "source": "c1c95fb0"
+  },
+  "word/der Luxus/meaning": {
+    "text": "le luxe",
+    "source": "10654bb2"
+  },
+  "word/der Reichtum/exampleTranslation": {
+    "text": "La richesse ne rend pas toujours heureux.",
+    "source": "23ec53df"
+  },
+  "word/der Reichtum/meaning": {
+    "text": "la richesse",
+    "source": "e87d925a"
+  },
+  "word/der Traumberuf/exampleTranslation": {
+    "text": "Pilote, c’est le métier de ses rêves.",
+    "source": "63f33e4b"
+  },
+  "word/der Traumberuf/meaning": {
+    "text": "le métier de rêve",
+    "source": "2ba41f61"
+  },
+  "word/die Armut/exampleTranslation": {
+    "text": "Beaucoup de familles vivent dans la pauvreté.",
+    "source": "6c37d560"
+  },
+  "word/die Armut/meaning": {
+    "text": "la pauvreté",
+    "source": "2150301b"
+  },
+  "word/die Fantasie/exampleTranslation": {
+    "text": "Les enfants ont beaucoup d’imagination.",
+    "source": "7755b618"
+  },
+  "word/die Fantasie/meaning": {
+    "text": "l’imagination",
+    "source": "9c693f8c"
+  },
+  "word/die Freiheit/exampleTranslation": {
+    "text": "Pour elle, la liberté est ce qu’il y a de plus important.",
+    "source": "4328c7cb"
+  },
+  "word/die Freiheit/meaning": {
+    "text": "la liberté",
+    "source": "3260d8ef"
+  },
+  "word/die Villa/exampleTranslation": {
+    "text": "La villa a dix pièces et une piscine.",
+    "source": "815274b9"
+  },
+  "word/die Villa/meaning": {
+    "text": "la villa",
+    "source": "6cde52b6"
+  },
+  "word/die Weltreise/exampleTranslation": {
+    "text": "Après leurs études, ils font le tour du monde.",
+    "source": "84b0dfc9"
+  },
+  "word/die Weltreise/meaning": {
+    "text": "le tour du monde",
+    "source": "6c5517e3"
+  },
+  "word/faulenzen/exampleTranslation": {
+    "text": "Le dimanche, je veux juste ne rien faire.",
+    "source": "3b77fcc9"
+  },
+  "word/faulenzen/meaning": {
+    "text": "paresser, ne rien faire",
+    "source": "af176a14"
+  },
+  "word/luxuriös/exampleTranslation": {
+    "text": "L’hôtel était très luxueux.",
+    "source": "07e5c2fd"
+  },
+  "word/luxuriös/meaning": {
+    "text": "luxueux",
+    "source": "9464c1b7"
+  },
+  "word/sich leisten/exampleTranslation": {
+    "text": "Nous n’avons pas les moyens d’acheter une nouvelle voiture.",
+    "source": "59df2afc"
+  },
+  "word/sich leisten/meaning": {
+    "text": "s’offrir, avoir les moyens de",
+    "source": "f902b551"
+  },
+  "word/sorgenfrei/exampleTranslation": {
+    "text": "Enfants, nous étions insouciants.",
+    "source": "60934d62"
+  },
+  "word/sorgenfrei/meaning": {
+    "text": "insouciant",
+    "source": "34b75db6"
+  },
+  "word/wünschte/exampleTranslation": {
+    "text": "J’aimerais que tu sois là.",
+    "source": "28557386"
+  },
+  "word/wünschte/meaning": {
+    "text": "j’aimerais que (avec ich)",
+    "source": "a0b74447"
   }
 }

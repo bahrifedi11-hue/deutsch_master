@@ -1,6 +1,394 @@
 {
+  "b1-02-past-irregular/examples/0/translation": {
+    "text": "Il était une fois un roi qui avait trois filles.",
+    "source": "916dbc86"
+  },
+  "b1-02-past-irregular/examples/1/translation": {
+    "text": "La princesse alla seule dans la forêt.",
+    "source": "e12328e5"
+  },
+  "b1-02-past-irregular/examples/2/translation": {
+    "text": "Là, elle vit un petit nain.",
+    "source": "22d7eb03"
+  },
+  "b1-02-past-irregular/examples/3/translation": {
+    "text": "Le nain lui parla et lui donna une bague.",
+    "source": "1498c0e7"
+  },
+  "b1-02-past-irregular/examples/4/translation": {
+    "text": "À la fin, ils retrouvèrent le chemin de la maison.",
+    "source": "e7765af1"
+  },
+  "b1-02-past-irregular/exercises/0/explanation": {
+    "text": "[[kommen → kam]] : le radical change, et il n’y a pas de [[-te]].",
+    "source": "2939cde2"
+  },
+  "b1-02-past-irregular/exercises/0/translation": {
+    "text": "Le prince arriva à cheval.",
+    "source": "b99a84a6"
+  },
+  "b1-02-past-irregular/exercises/1/explanation": {
+    "text": "[[finden → fand]], et avec [[wir]] la terminaison [[-en]] : [[fanden]].",
+    "source": "38542626"
+  },
+  "b1-02-past-irregular/exercises/1/prompt": {
+    "text": "Quel est le prétérit de [[finden]] avec [[wir]] ?",
+    "source": "a8ffd33c"
+  },
+  "b1-02-past-irregular/exercises/2/explanation": {
+    "text": "Avec [[sie]] (elle), pas de terminaison : [[sprach]].",
+    "source": "b8be99e0"
+  },
+  "b1-02-past-irregular/exercises/2/translation": {
+    "text": "La reine ne dit pas un mot.",
+    "source": "d77febff"
+  },
+  "b1-02-past-irregular/exercises/3/explanation": {
+    "text": "[[schlafen → schlief]], et le verbe est en deuxième position.",
+    "source": "25b39cf5"
+  },
+  "b1-02-past-irregular/exercises/3/translation": {
+    "text": "Le géant dormait sous un arbre.",
+    "source": "3c44071a"
+  },
+  "b1-02-past-irregular/exercises/4/explanation": {
+    "text": "[[sehen → sah]], sans terminaison avec [[es]].",
+    "source": "0ee8984b"
+  },
+  "b1-02-past-irregular/exercises/4/prompt": {
+    "text": "Complète : [[Das Mädchen ___ einen alten Mann.]] (sehen, Präteritum)",
+    "source": "151ca6b6"
+  },
+  "b1-02-past-irregular/quiz/0/translation": {
+    "text": "La sorcière donna une pomme à l’enfant.",
+    "source": "e1ffa9cf"
+  },
+  "b1-02-past-irregular/quiz/1/translation": {
+    "text": "Les enfants traversèrent seuls la forêt.",
+    "source": "8c43df49"
+  },
+  "b1-02-past-irregular/quiz/2/prompt": {
+    "text": "Quelles sont les trois formes correctes de [[fliegen]] ?",
+    "source": "4424f40e"
+  },
+  "b1-02-past-irregular/quiz/3/translation": {
+    "text": "Le dragon vola au-dessus du château.",
+    "source": "637f4a6c"
+  },
+  "b1-02-past-irregular/quiz/4/translation": {
+    "text": "À l’époque, tu ne m’as pas écrit de lettre.",
+    "source": "6cb3f759"
+  },
+  "b1-02-past-irregular/sections/0/body": {
+    "text": "Les verbes irréguliers ne prennent pas [[-te]] : c’est leur radical qui change. On apprend la forme avec chaque verbe :",
+    "source": "bb50b6f7"
+  },
+  "b1-02-past-irregular/sections/0/phrases/0/translation": {
+    "text": "aller · venir",
+    "source": "a78e7b78"
+  },
+  "b1-02-past-irregular/sections/0/phrases/1/translation": {
+    "text": "voir · donner",
+    "source": "1ed35c00"
+  },
+  "b1-02-past-irregular/sections/0/phrases/2/translation": {
+    "text": "trouver · parler",
+    "source": "f3db6ba2"
+  },
+  "b1-02-past-irregular/sections/0/phrases/3/translation": {
+    "text": "écrire · aller (en véhicule), conduire",
+    "source": "e95e81e2"
+  },
+  "b1-02-past-irregular/sections/0/phrases/4/translation": {
+    "text": "dormir · voler (en avion)",
+    "source": "c117bb51"
+  },
+  "b1-02-past-irregular/sections/0/title": {
+    "text": "Le radical change",
+    "source": "39f48daf"
+  },
+  "b1-02-past-irregular/sections/1/body": {
+    "text": "Pas de terminaison avec [[ich]] et [[er/sie/es]]. Les autres terminaisons sont celles du présent :",
+    "source": "eb14924a"
+  },
+  "b1-02-past-irregular/sections/1/phrases/0/translation": {
+    "text": "pas de terminaison",
+    "source": "12a84fad"
+  },
+  "b1-02-past-irregular/sections/1/phrases/1/translation": {
+    "text": "terminaisons [[-st]] et [[-t]]",
+    "source": "0a7e5e11"
+  },
+  "b1-02-past-irregular/sections/1/phrases/2/translation": {
+    "text": "terminaison [[-en]]",
+    "source": "c41c9737"
+  },
+  "b1-02-past-irregular/sections/1/title": {
+    "text": "Les terminaisons",
+    "source": "9292dd6f"
+  },
+  "b1-02-past-irregular/sections/2/body": {
+    "text": "On apprend le verbe avec ses trois formes : l’infinitif, le Präteritum, puis le Perfekt :\n[[fliegen – flog – ist geflogen]]\n[[finden – fand – hat gefunden]]\nEt les contes commencent en général par [[Es war einmal …]] (il était une fois).",
+    "source": "2f78af2b"
+  },
+  "b1-02-past-irregular/sections/2/title": {
+    "text": "Trois formes pour chaque verbe",
+    "source": "6f95b6c9"
+  },
+  "b1-02-past-irregular/support/0/prompt": {
+    "text": "Quel est le prétérit de [[gehen]] avec [[er]] ?",
+    "source": "10d44a2c"
+  },
+  "b1-02-past-irregular/support/1/explanation": {
+    "text": "[[fahren → fuhr]], sans [[-te]].",
+    "source": "c75000f0"
+  },
+  "b1-02-past-irregular/support/1/translation": {
+    "text": "Le garçon est allé en train chez sa mamie.",
+    "source": "3e01cfac"
+  },
+  "b1-02-past-irregular/support/10/explanation": {
+    "text": "[[finden – fand – hat gefunden]] : trois voyelles : i – a – u.",
+    "source": "e7e4374f"
+  },
+  "b1-02-past-irregular/support/10/prompt": {
+    "text": "Quelles sont les trois formes correctes de [[finden]] ?",
+    "source": "5dace1ca"
+  },
+  "b1-02-past-irregular/support/11/prompt": {
+    "text": "Complète les trois formes : [[sprechen – sprach – hat ___]]",
+    "source": "77445c24"
+  },
+  "b1-02-past-irregular/support/12/prompt": {
+    "text": "Quelle forme manque ? [[schreiben – ___ – hat geschrieben]]",
+    "source": "6fd417d0"
+  },
+  "b1-02-past-irregular/support/13/explanation": {
+    "text": "Après [[ist]], il faut la troisième forme : [[geflogen]].",
+    "source": "635fd01a"
+  },
+  "b1-02-past-irregular/support/13/translation": {
+    "text": "L’oiseau s’est envolé vers le sud.",
+    "source": "4cc6ebdb"
+  },
+  "b1-02-past-irregular/support/14/prompt": {
+    "text": "Complète les trois formes : [[kommen – ___ – ist gekommen]]",
+    "source": "14150f78"
+  },
+  "b1-02-past-irregular/support/2/prompt": {
+    "text": "Complète : [[Sie ___ den Schlüssel unter dem Bett.]] (finden, Präteritum)",
+    "source": "3dd7f023"
+  },
+  "b1-02-past-irregular/support/3/translation": {
+    "text": "La princesse dormit cent ans.",
+    "source": "3cd4d309"
+  },
+  "b1-02-past-irregular/support/4/explanation": {
+    "text": "[[schreiben → schrieb]], et le verbe est en deuxième position.",
+    "source": "77ab1d92"
+  },
+  "b1-02-past-irregular/support/4/translation": {
+    "text": "Le roi écrivit une longue lettre.",
+    "source": "a524f1f6"
+  },
+  "b1-02-past-irregular/support/5/explanation": {
+    "text": "Avec [[ich]], pas de terminaison : [[ich sah]].",
+    "source": "873d7c0e"
+  },
+  "b1-02-past-irregular/support/5/translation": {
+    "text": "J’ai vu un bon film hier.",
+    "source": "e4ef679b"
+  },
+  "b1-02-past-irregular/support/6/explanation": {
+    "text": "Avec [[ihr]], la terminaison est [[-t]] : [[kamt]].",
+    "source": "74921069"
+  },
+  "b1-02-past-irregular/support/6/prompt": {
+    "text": "Quel est le prétérit de [[kommen]] avec [[ihr]] ?",
+    "source": "591e4b9a"
+  },
+  "b1-02-past-irregular/support/7/explanation": {
+    "text": "Avec [[wir]], la terminaison est [[-en]] : [[sprachen]].",
+    "source": "d35307e2"
+  },
+  "b1-02-past-irregular/support/7/translation": {
+    "text": "Nous avons parlé longtemps avec le magicien.",
+    "source": "75bbe53e"
+  },
+  "b1-02-past-irregular/support/8/explanation": {
+    "text": "Avec [[du]], la terminaison est [[-st]] : [[kamst]].",
+    "source": "6f8c836b"
+  },
+  "b1-02-past-irregular/support/8/prompt": {
+    "text": "Complète : [[Du ___ zu spät.]] (kommen, Präteritum)",
+    "source": "6255d177"
+  },
+  "b1-02-past-irregular/support/9/answer": {
+    "text": "avec [[ich]] et [[er/sie/es]]",
+    "source": "49b77f67"
+  },
+  "b1-02-past-irregular/support/9/distractors/0": {
+    "text": "avec [[du]] et [[ihr]]",
+    "source": "60a30c39"
+  },
+  "b1-02-past-irregular/support/9/distractors/1": {
+    "text": "avec [[wir]] et [[sie]] (ils)",
+    "source": "ef27f04f"
+  },
+  "b1-02-past-irregular/support/9/explanation": {
+    "text": "[[ich ging]], [[er ging]], mais [[wir gingen]].",
+    "source": "e07d4c02"
+  },
+  "b1-02-past-irregular/support/9/prompt": {
+    "text": "Avec quels pronoms [[ging]] n’a-t-il pas de terminaison ?",
+    "source": "3f29c781"
+  },
   "b1-02-past-irregular/title": {
     "text": "Contes populaires : le prétérit irrégulier",
     "source": "79be0941"
+  },
+  "word/befreien/exampleTranslation": {
+    "text": "Le prince délivra la princesse.",
+    "source": "b2937cbd"
+  },
+  "word/befreien/meaning": {
+    "text": "libérer, délivrer",
+    "source": "5fc2a2d7"
+  },
+  "word/das Märchen/exampleTranslation": {
+    "text": "Ma mamie nous racontait un conte tous les soirs.",
+    "source": "a4dcb824"
+  },
+  "word/das Märchen/meaning": {
+    "text": "le conte",
+    "source": "97330962"
+  },
+  "word/der Drache/exampleTranslation": {
+    "text": "Le dragon vola au-dessus de la ville.",
+    "source": "1003501d"
+  },
+  "word/der Drache/meaning": {
+    "text": "le dragon",
+    "source": "89b810ba"
+  },
+  "word/der Fluch/exampleTranslation": {
+    "text": "La malédiction dura sept ans.",
+    "source": "17b865e3"
+  },
+  "word/der Fluch/meaning": {
+    "text": "la malédiction",
+    "source": "4d37913b"
+  },
+  "word/der Held/exampleTranslation": {
+    "text": "À la fin, c’est le petit garçon qui fut le héros.",
+    "source": "571d1251"
+  },
+  "word/der Held/meaning": {
+    "text": "le héros",
+    "source": "bf319955"
+  },
+  "word/der König/exampleTranslation": {
+    "text": "Le roi vivait dans un grand château.",
+    "source": "3836329b"
+  },
+  "word/der König/meaning": {
+    "text": "le roi",
+    "source": "b891f872"
+  },
+  "word/der Prinz/exampleTranslation": {
+    "text": "Le prince arriva sur un cheval blanc.",
+    "source": "799f63b2"
+  },
+  "word/der Prinz/meaning": {
+    "text": "le prince",
+    "source": "29f17f0a"
+  },
+  "word/der Riese/exampleTranslation": {
+    "text": "Le géant était grand comme une maison.",
+    "source": "60d76ef3"
+  },
+  "word/der Riese/meaning": {
+    "text": "le géant",
+    "source": "0cba46d7"
+  },
+  "word/der Zauberer/exampleTranslation": {
+    "text": "Le magicien portait un long manteau.",
+    "source": "ac68b039"
+  },
+  "word/der Zauberer/meaning": {
+    "text": "le magicien",
+    "source": "84fab87d"
+  },
+  "word/der Zwerg/exampleTranslation": {
+    "text": "Les nains travaillaient toute la journée.",
+    "source": "4ab594bb"
+  },
+  "word/der Zwerg/meaning": {
+    "text": "le nain",
+    "source": "3ca71096"
+  },
+  "word/die Belohnung/exampleTranslation": {
+    "text": "En récompense, le garçon reçut une bague.",
+    "source": "91f2b848"
+  },
+  "word/die Belohnung/meaning": {
+    "text": "la récompense",
+    "source": "8dbf0422"
+  },
+  "word/die Fee/exampleTranslation": {
+    "text": "La fée aida la pauvre jeune fille.",
+    "source": "04109545"
+  },
+  "word/die Fee/meaning": {
+    "text": "la fée",
+    "source": "6b746ff3"
+  },
+  "word/die Hexe/exampleTranslation": {
+    "text": "La sorcière habitait seule dans la forêt.",
+    "source": "b82e04d9"
+  },
+  "word/die Hexe/meaning": {
+    "text": "la sorcière",
+    "source": "4d1d53a2"
+  },
+  "word/die Königin/exampleTranslation": {
+    "text": "La reine parlait gentiment aux gens.",
+    "source": "f0cecc54"
+  },
+  "word/die Königin/meaning": {
+    "text": "la reine",
+    "source": "0ab35f95"
+  },
+  "word/die Prinzessin/exampleTranslation": {
+    "text": "La princesse dormit cent ans.",
+    "source": "3cd4d309"
+  },
+  "word/die Prinzessin/meaning": {
+    "text": "la princesse",
+    "source": "1f9af82d"
+  },
+  "word/fliehen/exampleTranslation": {
+    "text": "La sorcière s’enfuit dans la forêt.",
+    "source": "98038f13"
+  },
+  "word/fliehen/meaning": {
+    "text": "fuir, s’enfuir",
+    "source": "6ecc5cd0"
+  },
+  "word/sich verwandeln/exampleTranslation": {
+    "text": "L’animal se transforma en prince.",
+    "source": "d78ace4c"
+  },
+  "word/sich verwandeln/meaning": {
+    "text": "se transformer (en qqch)",
+    "source": "7e61593d"
+  },
+  "word/zaubern/exampleTranslation": {
+    "text": "La vieille femme savait faire de la magie.",
+    "source": "925e8ef6"
+  },
+  "word/zaubern/meaning": {
+    "text": "faire de la magie",
+    "source": "2f27be6b"
   }
 }

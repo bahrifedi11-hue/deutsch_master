@@ -1,6 +1,426 @@
 {
+  "b1-04-past-perfect/examples/0/translation": {
+    "text": "Quand je suis arrivé à la gare, le train était déjà parti.",
+    "source": "8dc2163e"
+  },
+  "b1-04-past-perfect/examples/1/translation": {
+    "text": "J’étais fatigué parce que j’avais mal dormi.",
+    "source": "0fe05f61"
+  },
+  "b1-04-past-perfect/examples/2/translation": {
+    "text": "La rue était mouillée, car il avait plu.",
+    "source": "83ab0aa9"
+  },
+  "b1-04-past-perfect/examples/3/translation": {
+    "text": "Nous étions devant la porte : j’avais oublié la clé.",
+    "source": "a629c0a2"
+  },
+  "b1-04-past-perfect/examples/4/translation": {
+    "text": "Le portable est tombé dans l’eau. Je venais juste de l’acheter !",
+    "source": "9195ec65"
+  },
+  "b1-04-past-perfect/exercises/0/explanation": {
+    "text": "[[essen]] se conjugue avec [[haben]]. Au Plusquamperfekt : [[gegessen hatte]].",
+    "source": "c3efbd90"
+  },
+  "b1-04-past-perfect/exercises/0/translation": {
+    "text": "Je n’avais pas faim, parce que j’avais déjà mangé.",
+    "source": "59f84a7b"
+  },
+  "b1-04-past-perfect/exercises/1/answer": {
+    "text": "Lena a cuisiné",
+    "source": "2470a53c"
+  },
+  "b1-04-past-perfect/exercises/1/distractors/0": {
+    "text": "Nous sommes arrivés",
+    "source": "10ce3aec"
+  },
+  "b1-04-past-perfect/exercises/1/distractors/1": {
+    "text": "Les deux en même temps",
+    "source": "ce4a1bf9"
+  },
+  "b1-04-past-perfect/exercises/1/explanation": {
+    "text": "[[hatte gekocht]] est le premier événement, [[kamen]] vient après.",
+    "source": "0fc6e10a"
+  },
+  "b1-04-past-perfect/exercises/1/prompt": {
+    "text": "Que s’est-il passé en premier ?",
+    "source": "d8c286c9"
+  },
+  "b1-04-past-perfect/exercises/2/explanation": {
+    "text": "[[abfahren]] exprime un déplacement, donc avec [[sein]] : [[war abgefahren]].",
+    "source": "09d29e7b"
+  },
+  "b1-04-past-perfect/exercises/2/translation": {
+    "text": "Le bus était déjà parti quand je suis arrivé.",
+    "source": "b09ed3e4"
+  },
+  "b1-04-past-perfect/exercises/3/explanation": {
+    "text": "[[hatte]] est en deuxième position, et [[gesehen]] à la fin.",
+    "source": "6f04e3f8"
+  },
+  "b1-04-past-perfect/exercises/3/translation": {
+    "text": "Il n’avait pas vu la voiture.",
+    "source": "2cd0d505"
+  },
+  "b1-04-past-perfect/exercises/4/explanation": {
+    "text": "Après [[weil]], l’auxiliaire est à la fin : [[hatte]].",
+    "source": "d5d03e21"
+  },
+  "b1-04-past-perfect/exercises/4/prompt": {
+    "text": "Complète : [[Sie war müde, weil sie lange gearbeitet ___.]] (haben)",
+    "source": "78fc7b46"
+  },
+  "b1-04-past-perfect/quiz/0/translation": {
+    "text": "Nous venions de laver la voiture quand il s’est mis à pleuvoir.",
+    "source": "c0632f83"
+  },
+  "b1-04-past-perfect/quiz/1/translation": {
+    "text": "Les enfants s’étaient déjà endormis quand le film a commencé.",
+    "source": "5a8ec59f"
+  },
+  "b1-04-past-perfect/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-04-past-perfect/quiz/3/answer": {
+    "text": "Paul est parti",
+    "source": "83bd3e0d"
+  },
+  "b1-04-past-perfect/quiz/3/distractors/0": {
+    "text": "J’ai appelé Paul",
+    "source": "3c07c60d"
+  },
+  "b1-04-past-perfect/quiz/3/distractors/1": {
+    "text": "Les deux en même temps",
+    "source": "ce4a1bf9"
+  },
+  "b1-04-past-perfect/quiz/3/prompt": {
+    "text": "Que s’est-il passé en premier ?",
+    "source": "d8c286c9"
+  },
+  "b1-04-past-perfect/quiz/4/translation": {
+    "text": "Le train était déjà parti.",
+    "source": "86691140"
+  },
+  "b1-04-past-perfect/sections/0/body": {
+    "text": "Le Plusquamperfekt ressemble au Perfekt, mais l’auxiliaire est au Präteritum : [[hatte]] ou [[war]] + Partizip II à la fin :",
+    "source": "11a57c23"
+  },
+  "b1-04-past-perfect/sections/0/phrases/0/translation": {
+    "text": "J’avais mangé.",
+    "source": "fc00af16"
+  },
+  "b1-04-past-perfect/sections/0/phrases/1/translation": {
+    "text": "Le train était parti.",
+    "source": "86691140"
+  },
+  "b1-04-past-perfect/sections/0/title": {
+    "text": "La forme",
+    "source": "8f398974"
+  },
+  "b1-04-past-perfect/sections/1/body": {
+    "text": "La règle est la même qu’au Perfekt : [[war]] avec les verbes de déplacement et de changement d’état, [[hatte]] avec les autres :\n[[Sie war schon gegangen.]] · [[Er war eingeschlafen.]]\n[[Wir hatten alles vergessen.]]",
+    "source": "82226d95"
+  },
+  "b1-04-past-perfect/sections/1/title": {
+    "text": "hatte ou war ?",
+    "source": "23105a67"
+  },
+  "b1-04-past-perfect/sections/2/body": {
+    "text": "On l’utilise pour ce qui s’est passé en premier. Le second événement est au Präteritum (ou au Perfekt à l’oral) :\n[[Als ich ankam, war der Zug schon abgefahren.]]\nLe train est parti d’abord, puis je suis arrivé. On trouve souvent aussi [[schon]] (déjà) ou [[gerade]] (tout juste).",
+    "source": "cce5ce68"
+  },
+  "b1-04-past-perfect/sections/2/title": {
+    "text": "Deux événements dans le passé",
+    "source": "1537fe65"
+  },
+  "b1-04-past-perfect/support/0/explanation": {
+    "text": "[[habe]] devient [[hatte]], et le Partizip II ne change pas.",
+    "source": "82032093"
+  },
+  "b1-04-past-perfect/support/0/prompt": {
+    "text": "Quel est le Plusquamperfekt de [[ich habe gekauft]] ?",
+    "source": "e1a59152"
+  },
+  "b1-04-past-perfect/support/1/explanation": {
+    "text": "Après [[hattest]] vient le Partizip II : [[vergessen]].",
+    "source": "d65ba402"
+  },
+  "b1-04-past-perfect/support/1/translation": {
+    "text": "Tu avais encore oublié le rendez-vous.",
+    "source": "f82e3dce"
+  },
+  "b1-04-past-perfect/support/10/answer": {
+    "text": "Elle a perdu sa bague",
+    "source": "a980528f"
+  },
+  "b1-04-past-perfect/support/10/distractors/0": {
+    "text": "Elle a pleuré",
+    "source": "cc0743ef"
+  },
+  "b1-04-past-perfect/support/10/distractors/1": {
+    "text": "Les deux en même temps",
+    "source": "ce4a1bf9"
+  },
+  "b1-04-past-perfect/support/10/explanation": {
+    "text": "Le premier événement est au Plusquamperfekt : [[verloren hatte]].",
+    "source": "18119a90"
+  },
+  "b1-04-past-perfect/support/10/prompt": {
+    "text": "Que s’est-il passé en premier ?",
+    "source": "d8c286c9"
+  },
+  "b1-04-past-perfect/support/11/explanation": {
+    "text": "Le conducteur s’est enfui avant l’arrivée de la police : [[war weggelaufen]].",
+    "source": "7c243be8"
+  },
+  "b1-04-past-perfect/support/11/translation": {
+    "text": "Quand la police est arrivée, le conducteur s’était déjà enfui.",
+    "source": "8ef03a5e"
+  },
+  "b1-04-past-perfect/support/12/answer": {
+    "text": "Pour ce qui s’est passé avant un autre événement du passé",
+    "source": "13b00a17"
+  },
+  "b1-04-past-perfect/support/12/distractors/0": {
+    "text": "Pour tout ce qui s’est passé hier",
+    "source": "b547fc51"
+  },
+  "b1-04-past-perfect/support/12/distractors/1": {
+    "text": "Pour ce qui se passera demain",
+    "source": "5dd92002"
+  },
+  "b1-04-past-perfect/support/12/prompt": {
+    "text": "Quand utilise-t-on le Plusquamperfekt ?",
+    "source": "00834e71"
+  },
+  "b1-04-past-perfect/support/13/explanation": {
+    "text": "Le film a commencé d’abord : [[hatte angefangen]], puis je suis arrivé : [[kam]].",
+    "source": "bfbafb71"
+  },
+  "b1-04-past-perfect/support/13/prompt": {
+    "text": "Je suis arrivé après le début du film. Quelle phrase dit cela ?",
+    "source": "1c2c999d"
+  },
+  "b1-04-past-perfect/support/14/explanation": {
+    "text": "Après la phrase avec [[als]], le verbe [[hatten]] vient en premier, et [[gegessen]] à la fin.",
+    "source": "b4ce3e7a"
+  },
+  "b1-04-past-perfect/support/14/translation": {
+    "text": "Quand nous sommes arrivés, les invités avaient déjà mangé.",
+    "source": "6358d788"
+  },
+  "b1-04-past-perfect/support/2/explanation": {
+    "text": "Avec [[ihr]] : [[hattet]].",
+    "source": "d28f305d"
+  },
+  "b1-04-past-perfect/support/2/prompt": {
+    "text": "Complète : [[Ihr ___ schon angefangen.]] (haben, Plusquamperfekt)",
+    "source": "c0d8e75e"
+  },
+  "b1-04-past-perfect/support/3/explanation": {
+    "text": "[[hatte]] en deuxième position, et [[verloren]] à la fin de la phrase.",
+    "source": "229a23c8"
+  },
+  "b1-04-past-perfect/support/3/translation": {
+    "text": "Elle avait perdu son passeport.",
+    "source": "df1d5908"
+  },
+  "b1-04-past-perfect/support/4/explanation": {
+    "text": "Le sujet [[sein Team]] est au singulier : [[hatte]] à la fin de la phrase avec [[weil]].",
+    "source": "993f2a6b"
+  },
+  "b1-04-past-perfect/support/4/translation": {
+    "text": "Il était triste parce que son équipe avait perdu.",
+    "source": "4f908e35"
+  },
+  "b1-04-past-perfect/support/5/explanation": {
+    "text": "[[gehen]] exprime un déplacement : [[war gegangen]].",
+    "source": "7dfe392f"
+  },
+  "b1-04-past-perfect/support/5/translation": {
+    "text": "Maria était déjà rentrée chez elle.",
+    "source": "d6f6bf8a"
+  },
+  "b1-04-past-perfect/support/6/explanation": {
+    "text": "[[Sie war angekommen.]] mais [[Sie hatte geschrieben.]]",
+    "source": "4816c2fa"
+  },
+  "b1-04-past-perfect/support/6/prompt": {
+    "text": "Quel verbe se conjugue avec [[war]] au Plusquamperfekt ?",
+    "source": "0f75e0b0"
+  },
+  "b1-04-past-perfect/support/7/explanation": {
+    "text": "[[bezahlen]] avec [[haben]] : [[hatten bezahlt]].",
+    "source": "c73e4c59"
+  },
+  "b1-04-past-perfect/support/7/translation": {
+    "text": "Nous avions déjà payé l’addition.",
+    "source": "a7c08d03"
+  },
+  "b1-04-past-perfect/support/8/explanation": {
+    "text": "[[aufstehen]] avec [[sein]] : [[war aufgestanden]].",
+    "source": "6ed37d39"
+  },
+  "b1-04-past-perfect/support/8/prompt": {
+    "text": "Complète : [[Ich ___ zu spät aufgestanden.]] (hatte / war)",
+    "source": "f668592e"
+  },
+  "b1-04-past-perfect/support/9/explanation": {
+    "text": "[[fahren]] est un déplacement : [[war gefahren]].",
+    "source": "1bd0d762"
+  },
+  "b1-04-past-perfect/support/9/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
   "b1-04-past-perfect/title": {
     "text": "Petits accidents : ce qui s’est passé avant",
     "source": "8b7c9604"
+  },
+  "word/abschleppen/exampleTranslation": {
+    "text": "Le garage a remorqué notre voiture.",
+    "source": "6262e0c6"
+  },
+  "word/abschleppen/meaning": {
+    "text": "remorquer",
+    "source": "fbaca4d2"
+  },
+  "word/ausrutschen/exampleTranslation": {
+    "text": "Il a glissé sur le sol mouillé.",
+    "source": "a3c941f0"
+  },
+  "word/ausrutschen/meaning": {
+    "text": "glisser",
+    "source": "5a1ed9a1"
+  },
+  "word/bremsen/exampleTranslation": {
+    "text": "Le conducteur a freiné trop tard.",
+    "source": "99166b3d"
+  },
+  "word/bremsen/meaning": {
+    "text": "freiner",
+    "source": "6b9cd2b0"
+  },
+  "word/das Missgeschick/exampleTranslation": {
+    "text": "Hier, il m’est arrivé une petite mésaventure.",
+    "source": "b1ae2a63"
+  },
+  "word/das Missgeschick/meaning": {
+    "text": "la mésaventure, la maladresse",
+    "source": "75b8c007"
+  },
+  "word/der Augenzeuge/exampleTranslation": {
+    "text": "Un témoin oculaire a appelé la police.",
+    "source": "9e3be4a5"
+  },
+  "word/der Augenzeuge/meaning": {
+    "text": "le témoin oculaire",
+    "source": "8310a6a1"
+  },
+  "word/der Kratzer/exampleTranslation": {
+    "text": "La voiture avait une rayure sur la portière.",
+    "source": "d37f9755"
+  },
+  "word/der Kratzer/meaning": {
+    "text": "la rayure",
+    "source": "3537b3be"
+  },
+  "word/der Sachschaden/exampleTranslation": {
+    "text": "Heureusement, il n’y a eu que des dégâts matériels.",
+    "source": "a8ee3ec4"
+  },
+  "word/der Sachschaden/meaning": {
+    "text": "les dégâts matériels",
+    "source": "bc3f36d6"
+  },
+  "word/der Sturz/exampleTranslation": {
+    "text": "Après sa chute, elle avait mal au genou.",
+    "source": "d62837a5"
+  },
+  "word/der Sturz/meaning": {
+    "text": "la chute",
+    "source": "6226fae7"
+  },
+  "word/der Zusammenstoß/exampleTranslation": {
+    "text": "La police est arrivée après la collision.",
+    "source": "0f1d405b"
+  },
+  "word/der Zusammenstoß/meaning": {
+    "text": "la collision",
+    "source": "9dcbf342"
+  },
+  "word/die Beule/exampleTranslation": {
+    "text": "Après l’accident, la voiture avait une grosse bosse.",
+    "source": "84c49ba1"
+  },
+  "word/die Beule/meaning": {
+    "text": "la bosse (sur une voiture)",
+    "source": "ccfa0b77"
+  },
+  "word/die Schuld/exampleTranslation": {
+    "text": "L’accident n’était pas de ma faute.",
+    "source": "8105b916"
+  },
+  "word/die Schuld/meaning": {
+    "text": "la faute (responsabilité)",
+    "source": "69e9451c"
+  },
+  "word/die Ursache/exampleTranslation": {
+    "text": "La police ne connaît pas encore la cause.",
+    "source": "d144242d"
+  },
+  "word/die Ursache/meaning": {
+    "text": "la cause",
+    "source": "754d0470"
+  },
+  "word/die Zeugin/exampleTranslation": {
+    "text": "La témoin avait tout vu en détail.",
+    "source": "c4b3b7f0"
+  },
+  "word/die Zeugin/meaning": {
+    "text": "la témoin (d’un accident)",
+    "source": "8f8ce4ab"
+  },
+  "word/rechtzeitig/exampleTranslation": {
+    "text": "Heureusement, elle avait freiné à temps.",
+    "source": "8d486f92"
+  },
+  "word/rechtzeitig/meaning": {
+    "text": "à temps",
+    "source": "5d29aa69"
+  },
+  "word/stolpern/exampleTranslation": {
+    "text": "J’ai trébuché sur mon sac.",
+    "source": "ea3ea93e"
+  },
+  "word/stolpern/meaning": {
+    "text": "trébucher",
+    "source": "fb35a92b"
+  },
+  "word/verschütten/exampleTranslation": {
+    "text": "J’ai renversé le café sur le tapis.",
+    "source": "22732d3b"
+  },
+  "word/verschütten/meaning": {
+    "text": "renverser (un liquide)",
+    "source": "8f2b5a18"
+  },
+  "word/zerbrechen/exampleTranslation": {
+    "text": "Le verre est tombé par terre et s’est cassé.",
+    "source": "ae01da3b"
+  },
+  "word/zerbrechen/meaning": {
+    "text": "se casser, se briser",
+    "source": "0a6ffa0f"
+  },
+  "word/zusammenstoßen/exampleTranslation": {
+    "text": "Deux voitures sont entrées en collision au carrefour.",
+    "source": "288f14db"
+  },
+  "word/zusammenstoßen/meaning": {
+    "text": "entrer en collision",
+    "source": "b4e3fdc1"
   }
 }

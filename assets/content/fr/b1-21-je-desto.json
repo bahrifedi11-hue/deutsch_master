@@ -1,6 +1,390 @@
 {
+  "b1-21-je-desto/examples/0/translation": {
+    "text": "Plus les fruits sont frais, meilleurs ils sont.",
+    "source": "95e2690c"
+  },
+  "b1-21-je-desto/examples/1/translation": {
+    "text": "Plus tu manges de sucre, plus tu as soif.",
+    "source": "160fba55"
+  },
+  "b1-21-je-desto/examples/2/translation": {
+    "text": "Plus il vieillit, plus il cuisine sainement.",
+    "source": "6328ba66"
+  },
+  "b1-21-je-desto/examples/3/translation": {
+    "text": "Moins je dors, plus je mange.",
+    "source": "b428aaf3"
+  },
+  "b1-21-je-desto/examples/4/translation": {
+    "text": "Je viens à quelle heure ? – Le plus tôt sera le mieux.",
+    "source": "62208248"
+  },
+  "b1-21-je-desto/exercises/0/explanation": {
+    "text": "Après la phrase avec [[je]] vient [[desto]] + comparatif.",
+    "source": "c19620b5"
+  },
+  "b1-21-je-desto/exercises/0/translation": {
+    "text": "Plus tu t’exerces, meilleur tu deviens.",
+    "source": "78f57e56"
+  },
+  "b1-21-je-desto/exercises/1/explanation": {
+    "text": "Après [[je]], on utilise le Komparativ : [[wärmer]].",
+    "source": "b79a128e"
+  },
+  "b1-21-je-desto/exercises/1/translation": {
+    "text": "Plus il fait chaud, plus nous buvons.",
+    "source": "1e1631cf"
+  },
+  "b1-21-je-desto/exercises/2/explanation": {
+    "text": "Le verbe est à la fin de la première partie, et juste après le comparatif dans la seconde.",
+    "source": "d4e695eb"
+  },
+  "b1-21-je-desto/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-21-je-desto/exercises/3/explanation": {
+    "text": "[[je älter … ist]], puis [[desto härter]], puis [[wird]].",
+    "source": "38dc966b"
+  },
+  "b1-21-je-desto/exercises/3/translation": {
+    "text": "Plus le pain est vieux, plus il devient dur.",
+    "source": "941b83f4"
+  },
+  "b1-21-je-desto/exercises/4/explanation": {
+    "text": "Une phrase courte et courante : [[je …, desto …]].",
+    "source": "dea03441"
+  },
+  "b1-21-je-desto/exercises/4/prompt": {
+    "text": "Complète : [[Je schneller, ___ besser!]]",
+    "source": "1607ecec"
+  },
+  "b1-21-je-desto/quiz/0/translation": {
+    "text": "Plus tu marches lentement, plus tu mets de temps.",
+    "source": "b6c86517"
+  },
+  "b1-21-je-desto/quiz/1/prompt": {
+    "text": "Complète : [[Je mehr ich lese, desto ___.]]",
+    "source": "f89bca63"
+  },
+  "b1-21-je-desto/quiz/2/translation": {
+    "text": "Plus le restaurant est cher, plus les portions sont petites !",
+    "source": "716447aa"
+  },
+  "b1-21-je-desto/quiz/3/translation": {
+    "text": "Plus le plat est salé, plus je le trouve bon. (gut)",
+    "source": "5e059aee"
+  },
+  "b1-21-je-desto/quiz/4/translation": {
+    "text": "Plus il est tard, plus je suis fatigué.",
+    "source": "159d2175"
+  },
+  "b1-21-je-desto/sections/0/body": {
+    "text": "[[je]] + comparatif + subordonnée (verbe à la fin), puis [[desto]] + comparatif + verbe tout de suite après.\nOn peut utiliser [[umso]] à la place de [[desto]], avec le même sens.",
+    "source": "2bf245f6"
+  },
+  "b1-21-je-desto/sections/0/phrases/0/translation": {
+    "text": "Plus tu manges de légumes, plus tu es en bonne santé.",
+    "source": "42e8a35d"
+  },
+  "b1-21-je-desto/sections/0/phrases/1/translation": {
+    "text": "Plus j’attends, plus je suis nerveux.",
+    "source": "3e204f8c"
+  },
+  "b1-21-je-desto/sections/0/title": {
+    "text": "La forme",
+    "source": "8f398974"
+  },
+  "b1-21-je-desto/sections/1/body": {
+    "text": "Après [[je]] et après [[desto]], on utilise le Komparativ, pas l’adjectif simple :",
+    "source": "7ed26351"
+  },
+  "b1-21-je-desto/sections/1/phrases/0/translation": {
+    "text": "formes spéciales",
+    "source": "4a7352ed"
+  },
+  "b1-21-je-desto/sections/1/phrases/1/translation": {
+    "text": "avec Umlaut",
+    "source": "c40a7aac"
+  },
+  "b1-21-je-desto/sections/1/title": {
+    "text": "Toujours le comparatif",
+    "source": "9fefc3e0"
+  },
+  "b1-21-je-desto/sections/2/body": {
+    "text": "Dans la première partie, le verbe est à la fin. Dans la seconde, le verbe vient après le comparatif, puis le sujet :\n[[Je schneller du isst, desto später merkst du, dass du satt bist.]]",
+    "source": "c777e4a2"
+  },
+  "b1-21-je-desto/sections/2/title": {
+    "text": "L’ordre des mots",
+    "source": "b810cd69"
+  },
+  "b1-21-je-desto/sections/3/body": {
+    "text": "Dans des phrases courtes et courantes, pas besoin de verbe : [[Je früher, desto besser.]] (le plus tôt sera le mieux).",
+    "source": "dd49a34f"
+  },
+  "b1-21-je-desto/sections/3/title": {
+    "text": "Sans verbe",
+    "source": "4cccdaa3"
+  },
+  "b1-21-je-desto/support/0/explanation": {
+    "text": "Après [[je]], toujours le Komparativ : [[größer]].",
+    "source": "75d2af10"
+  },
+  "b1-21-je-desto/support/0/translation": {
+    "text": "Plus l’enfant grandit, plus il mange.",
+    "source": "12e39f01"
+  },
+  "b1-21-je-desto/support/1/explanation": {
+    "text": "[[gut → besser]] : une forme spéciale.",
+    "source": "a44f0f88"
+  },
+  "b1-21-je-desto/support/1/prompt": {
+    "text": "Écris le comparatif : [[Je gesünder ich esse, desto ___ fühle ich mich.]] (gut)",
+    "source": "eb1a67ca"
+  },
+  "b1-21-je-desto/support/10/explanation": {
+    "text": "La seconde partie commence par [[desto]].",
+    "source": "3159c68a"
+  },
+  "b1-21-je-desto/support/10/translation": {
+    "text": "Plus tu bois d’eau, mieux c’est.",
+    "source": "7d240c67"
+  },
+  "b1-21-je-desto/support/11/prompt": {
+    "text": "Quel mot a le même sens que [[desto]] ?",
+    "source": "b742f3d1"
+  },
+  "b1-21-je-desto/support/12/explanation": {
+    "text": "[[je]] + Komparativ dans la première partie.",
+    "source": "0709fa80"
+  },
+  "b1-21-je-desto/support/12/prompt": {
+    "text": "Complète : [[___ kleiner die Stücke sind, desto schneller sind sie gar.]] (plus…)",
+    "source": "91eb3708"
+  },
+  "b1-21-je-desto/support/13/explanation": {
+    "text": "Le plus tôt sera le mieux.",
+    "source": "0de07d9f"
+  },
+  "b1-21-je-desto/support/13/prompt": {
+    "text": "Que veut dire [[Je früher, desto besser.]] ?",
+    "source": "132cc0f1"
+  },
+  "b1-21-je-desto/support/14/explanation": {
+    "text": "Une phrase courte sans verbe : [[je … desto]].",
+    "source": "cc1834e0"
+  },
+  "b1-21-je-desto/support/14/translation": {
+    "text": "Plus on s’exerce, moins on fait d’erreurs.",
+    "source": "c582f450"
+  },
+  "b1-21-je-desto/support/2/explanation": {
+    "text": "Le comparatif dans les deux parties : [[wärmer]] et [[weniger]].",
+    "source": "b996252d"
+  },
+  "b1-21-je-desto/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-21-je-desto/support/3/explanation": {
+    "text": "Komparativ avec Umlaut : [[stark → stärker]].",
+    "source": "c155eed3"
+  },
+  "b1-21-je-desto/support/3/translation": {
+    "text": "Plus je nage souvent, plus je deviens fort.",
+    "source": "cb160c35"
+  },
+  "b1-21-je-desto/support/4/prompt": {
+    "text": "Complète : [[Je ___ Geld man hat, desto mehr gibt man aus.]] (viel)",
+    "source": "13f57db5"
+  },
+  "b1-21-je-desto/support/5/explanation": {
+    "text": "Après le comparatif vient tout de suite le verbe, puis le sujet.",
+    "source": "6e9f296f"
+  },
+  "b1-21-je-desto/support/5/prompt": {
+    "text": "Où se place le verbe après [[desto besser]] ?",
+    "source": "bce899f9"
+  },
+  "b1-21-je-desto/support/6/explanation": {
+    "text": "Le verbe vient juste après [[ruhiger]], et avec [[ich]] : [[schlafe]].",
+    "source": "f703f470"
+  },
+  "b1-21-je-desto/support/6/translation": {
+    "text": "Moins je suis stressé, mieux je dors.",
+    "source": "0879652a"
+  },
+  "b1-21-je-desto/support/7/explanation": {
+    "text": "Le verbe [[isst]] est avant la virgule, et [[wird]] après [[dicker]].",
+    "source": "bb0125a3"
+  },
+  "b1-21-je-desto/support/7/translation": {
+    "text": "Plus il mange, plus il grossit.",
+    "source": "7ce46c8a"
+  },
+  "b1-21-je-desto/support/8/explanation": {
+    "text": "Le verbe est à la fin de la première partie, et après le comparatif dans la seconde.",
+    "source": "1be5aa37"
+  },
+  "b1-21-je-desto/support/8/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-21-je-desto/support/9/explanation": {
+    "text": "[[wartest]] à la fin de la première partie, puis [[desto kälter wird]].",
+    "source": "66b82ab6"
+  },
+  "b1-21-je-desto/support/9/translation": {
+    "text": "Plus tu attends, plus la soupe refroidit.",
+    "source": "8e33dfcf"
+  },
   "b1-21-je-desto/title": {
     "text": "Bien manger : plus … plus",
     "source": "852f4523"
+  },
+  "word/ausgewogen/exampleTranslation": {
+    "text": "Une alimentation équilibrée maintient en bonne santé.",
+    "source": "81e4723e"
+  },
+  "word/ausgewogen/meaning": {
+    "text": "équilibré",
+    "source": "4fd6f214"
+  },
+  "word/das Eiweiß/exampleTranslation": {
+    "text": "Les œufs et le poisson contiennent beaucoup de protéines.",
+    "source": "19f4c895"
+  },
+  "word/das Eiweiß/meaning": {
+    "text": "la protéine",
+    "source": "3048da91"
+  },
+  "word/das Fertiggericht/exampleTranslation": {
+    "text": "Les plats préparés contiennent souvent trop de sel.",
+    "source": "45af48b9"
+  },
+  "word/das Fertiggericht/meaning": {
+    "text": "le plat préparé",
+    "source": "343fc525"
+  },
+  "word/das Fett/exampleTranslation": {
+    "text": "Les noix contiennent de bonnes graisses.",
+    "source": "24606ad8"
+  },
+  "word/das Fett/meaning": {
+    "text": "la graisse, le gras",
+    "source": "0785b77b"
+  },
+  "word/das Kohlenhydrat/exampleTranslation": {
+    "text": "Le pain et les pâtes contiennent beaucoup de glucides.",
+    "source": "2e72fb13"
+  },
+  "word/das Kohlenhydrat/meaning": {
+    "text": "le glucide",
+    "source": "b55e7375"
+  },
+  "word/der Ballaststoff/exampleTranslation": {
+    "text": "Le pain complet est riche en fibres.",
+    "source": "16385271"
+  },
+  "word/der Ballaststoff/meaning": {
+    "text": "les fibres (alimentaires)",
+    "source": "1a1ea93a"
+  },
+  "word/der Heißhunger/exampleTranslation": {
+    "text": "Le soir, j’ai des fringales de sucré.",
+    "source": "a66f7299"
+  },
+  "word/der Heißhunger/meaning": {
+    "text": "la fringale",
+    "source": "940f7e95"
+  },
+  "word/der Nährstoff/exampleTranslation": {
+    "text": "Les légumes frais contiennent beaucoup de nutriments.",
+    "source": "19d901e2"
+  },
+  "word/der Nährstoff/meaning": {
+    "text": "le nutriment",
+    "source": "22f7a22c"
+  },
+  "word/die Essgewohnheit/exampleTranslation": {
+    "text": "On ne change pas facilement ses vieilles habitudes alimentaires.",
+    "source": "6967ae39"
+  },
+  "word/die Essgewohnheit/meaning": {
+    "text": "l’habitude alimentaire",
+    "source": "7bab4302"
+  },
+  "word/die Hülsenfrucht/exampleTranslation": {
+    "text": "Les lentilles et les haricots sont des légumes secs.",
+    "source": "8cfafa51"
+  },
+  "word/die Hülsenfrucht/meaning": {
+    "text": "le légume sec",
+    "source": "039badfe"
+  },
+  "word/die Portion/exampleTranslation": {
+    "text": "La portion était si grande que je n’ai pas pu tout manger.",
+    "source": "3bd644b2"
+  },
+  "word/die Portion/meaning": {
+    "text": "la portion",
+    "source": "317ca5cd"
+  },
+  "word/die Rohkost/exampleTranslation": {
+    "text": "À midi, il y a de la soupe et des crudités.",
+    "source": "2786d09e"
+  },
+  "word/die Rohkost/meaning": {
+    "text": "les crudités",
+    "source": "60b156ac"
+  },
+  "word/je … desto/exampleTranslation": {
+    "text": "Plus le jour est long, plus la nuit est courte.",
+    "source": "13b2d3e5"
+  },
+  "word/je … desto/meaning": {
+    "text": "plus … plus",
+    "source": "ee664de6"
+  },
+  "word/kalorienarm/exampleTranslation": {
+    "text": "Les concombres sont très pauvres en calories.",
+    "source": "810de968"
+  },
+  "word/kalorienarm/meaning": {
+    "text": "pauvre en calories",
+    "source": "097cb2ad"
+  },
+  "word/kalorienreich/exampleTranslation": {
+    "text": "Le gâteau à la crème est très calorique.",
+    "source": "34c922c0"
+  },
+  "word/kalorienreich/meaning": {
+    "text": "riche en calories",
+    "source": "3f360e26"
+  },
+  "word/naschen/exampleTranslation": {
+    "text": "Devant la télé, il aime grignoter du chocolat.",
+    "source": "3c042a3d"
+  },
+  "word/naschen/meaning": {
+    "text": "grignoter (des sucreries)",
+    "source": "26d4c115"
+  },
+  "word/sättigend/exampleTranslation": {
+    "text": "Les flocons d’avoine sont bon marché et nourrissants.",
+    "source": "dd8655d8"
+  },
+  "word/sättigend/meaning": {
+    "text": "nourrissant, qui cale",
+    "source": "dd391ba1"
+  },
+  "word/vegan/exampleTranslation": {
+    "text": "Cette glace est vegan et délicieuse.",
+    "source": "08464ae2"
+  },
+  "word/vegan/meaning": {
+    "text": "végétalien, vegan",
+    "source": "7d1b069a"
   }
 }

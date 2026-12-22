@@ -1,6 +1,406 @@
 {
+  "b1-11-passive-present/examples/0/translation": {
+    "text": "Des vélos sont fabriqués dans cette usine.",
+    "source": "db5e4021"
+  },
+  "b1-11-passive-present/examples/1/translation": {
+    "text": "Les fruits sont livrés frais tous les matins.",
+    "source": "ac7e52d0"
+  },
+  "b1-11-passive-present/examples/2/translation": {
+    "text": "Les colis sont pesés par une machine.",
+    "source": "d8924368"
+  },
+  "b1-11-passive-present/examples/3/translation": {
+    "text": "Le fromage est fait avec du lait.",
+    "source": "3833e5fc"
+  },
+  "b1-11-passive-present/examples/4/translation": {
+    "text": "Quand est-ce que la rue sera réparée ?",
+    "source": "002f31e4"
+  },
+  "b1-11-passive-present/exercises/0/explanation": {
+    "text": "[[der Kaffee]] est au singulier, et le Passiv présent se forme avec [[werden]] : [[wird serviert]].",
+    "source": "4ccb52a1"
+  },
+  "b1-11-passive-present/exercises/0/translation": {
+    "text": "Le café est servi dans de petites tasses.",
+    "source": "92aa3af0"
+  },
+  "b1-11-passive-present/exercises/1/explanation": {
+    "text": "Au Passiv, le Partizip II est à la fin : [[gebaut]].",
+    "source": "1928bfd6"
+  },
+  "b1-11-passive-present/exercises/1/prompt": {
+    "text": "Complète : [[Hier werden jeden Tag 200 Autos ___.]]",
+    "source": "5b1b53db"
+  },
+  "b1-11-passive-present/exercises/2/explanation": {
+    "text": "[[werden]] en deuxième position, puis l’auteur de l’action avec [[von]], et [[geschrieben]] à la fin.",
+    "source": "ad114583"
+  },
+  "b1-11-passive-present/exercises/2/translation": {
+    "text": "Les lettres sont écrites par la secrétaire.",
+    "source": "2b14c43c"
+  },
+  "b1-11-passive-present/exercises/3/explanation": {
+    "text": "Après [[von]] vient le Dativ : [[meinem Vater]].",
+    "source": "301383ad"
+  },
+  "b1-11-passive-present/exercises/3/translation": {
+    "text": "Le repas est préparé par mon père.",
+    "source": "46b6d772"
+  },
+  "b1-11-passive-present/exercises/4/explanation": {
+    "text": "[[die Tür]] est devenu le sujet, au singulier : [[wird geöffnet]].",
+    "source": "a0620886"
+  },
+  "b1-11-passive-present/exercises/4/prompt": {
+    "text": "Complète : [[Man öffnet die Tür. → Die Tür ___ geöffnet.]]",
+    "source": "0cbc91b4"
+  },
+  "b1-11-passive-present/quiz/0/translation": {
+    "text": "Les fenêtres sont nettoyées toutes les semaines.",
+    "source": "479f6e4f"
+  },
+  "b1-11-passive-present/quiz/1/prompt": {
+    "text": "Quelle phrase est au Passiv ?",
+    "source": "dc2e6f47"
+  },
+  "b1-11-passive-present/quiz/2/prompt": {
+    "text": "Mets au Passiv : [[Man repariert den Computer.]]",
+    "source": "86d74d8e"
+  },
+  "b1-11-passive-present/quiz/3/translation": {
+    "text": "C’est leur tante qui vient chercher les enfants. (Passiv)",
+    "source": "f9b88df6"
+  },
+  "b1-11-passive-present/quiz/4/translation": {
+    "text": "Dans ce pays, on boit beaucoup de thé.",
+    "source": "4a267533"
+  },
+  "b1-11-passive-present/sections/0/body": {
+    "text": "On conjugue [[werden]] en deuxième position, et on met le Partizip II à la fin de la phrase.\nRappel : [[ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden]].",
+    "source": "16016091"
+  },
+  "b1-11-passive-present/sections/0/phrases/0/translation": {
+    "text": "Le pain est cuit tous les matins.",
+    "source": "1cee0984"
+  },
+  "b1-11-passive-present/sections/0/phrases/1/translation": {
+    "text": "Les voitures sont fabriquées ici.",
+    "source": "21a62309"
+  },
+  "b1-11-passive-present/sections/0/title": {
+    "text": "La forme",
+    "source": "8f398974"
+  },
+  "b1-11-passive-present/sections/1/body": {
+    "text": "Ce qui compte, c’est l’action, pas la personne qui la fait. On l’emploie beaucoup pour décrire le travail, la production et les règles.\nPour dire qui fait l’action, on utilise [[von]] + Dativ :",
+    "source": "ff64f26d"
+  },
+  "b1-11-passive-present/sections/1/phrases/0/translation": {
+    "text": "Les voitures sont peintes par des robots.",
+    "source": "627e6085"
+  },
+  "b1-11-passive-present/sections/1/title": {
+    "text": "Pourquoi le Passiv ?",
+    "source": "cbdfbee1"
+  },
+  "b1-11-passive-present/sections/2/body": {
+    "text": "Le complément à l’Akkusativ devient le sujet au Nominativ, et [[man]] disparaît :",
+    "source": "4b32d73d"
+  },
+  "b1-11-passive-present/sections/2/phrases/0/translation": {
+    "text": "On fabrique l’armoire en Pologne. (actif)",
+    "source": "46f68747"
+  },
+  "b1-11-passive-present/sections/2/phrases/1/translation": {
+    "text": "L’armoire est fabriquée en Pologne. (Passiv)",
+    "source": "cecafd16"
+  },
+  "b1-11-passive-present/sections/2/title": {
+    "text": "De la phrase active au Passiv",
+    "source": "b524881f"
+  },
+  "b1-11-passive-present/support/0/explanation": {
+    "text": "Avec [[ich]] : [[werde]] + Partizip II.",
+    "source": "1ee4fe31"
+  },
+  "b1-11-passive-present/support/0/translation": {
+    "text": "On me demande souvent mon chemin.",
+    "source": "56b94b9c"
+  },
+  "b1-11-passive-present/support/1/explanation": {
+    "text": "[[das Geschäft]] est au singulier : [[wird geöffnet]].",
+    "source": "267ada98"
+  },
+  "b1-11-passive-present/support/1/translation": {
+    "text": "Le magasin est ouvert à huit heures.",
+    "source": "4f46cd86"
+  },
+  "b1-11-passive-present/support/10/explanation": {
+    "text": "Le complément à l’Akkusativ [[den Brief]] devient Nominativ : [[der Brief]].",
+    "source": "6f842530"
+  },
+  "b1-11-passive-present/support/10/translation": {
+    "text": "On apporte la lettre. → La lettre est apportée.",
+    "source": "3991bf23"
+  },
+  "b1-11-passive-present/support/11/explanation": {
+    "text": "Dans la phrase active, le nom repasse à l’Akkusativ : [[den Müll]].",
+    "source": "6f146deb"
+  },
+  "b1-11-passive-present/support/11/prompt": {
+    "text": "Fais une phrase avec [[man]] : [[Der Müll wird abgeholt.]]",
+    "source": "1ae25954"
+  },
+  "b1-11-passive-present/support/12/explanation": {
+    "text": "[[die Karten]] est un pluriel : [[werden]].",
+    "source": "0bf54152"
+  },
+  "b1-11-passive-present/support/12/prompt": {
+    "text": "Mets au Passiv : [[Man verkauft die Karten. → Die Karten ___ verkauft.]]",
+    "source": "d7532df1"
+  },
+  "b1-11-passive-present/support/13/explanation": {
+    "text": "[[das Fleisch]] devient le sujet, et [[die Köchin]] vient après [[von]] au Dativ.",
+    "source": "6b074541"
+  },
+  "b1-11-passive-present/support/13/prompt": {
+    "text": "Mets au Passiv : [[Die Köchin schneidet das Fleisch.]]",
+    "source": "41b2a20b"
+  },
+  "b1-11-passive-present/support/14/explanation": {
+    "text": "[[der Tisch]] au Nominativ, puis [[wird]], et [[gebaut]] à la fin.",
+    "source": "5569c513"
+  },
+  "b1-11-passive-present/support/14/translation": {
+    "text": "La table est fabriquée en Italie.",
+    "source": "2e152b3b"
+  },
+  "b1-11-passive-present/support/2/explanation": {
+    "text": "Le Partizip II de [[drucken]] est [[gedruckt]].",
+    "source": "2914b23b"
+  },
+  "b1-11-passive-present/support/2/prompt": {
+    "text": "Complète : [[Die Zeitungen werden nachts ___.]] (drucken)",
+    "source": "e7462812"
+  },
+  "b1-11-passive-present/support/3/explanation": {
+    "text": "[[wird]] en deuxième position, et le Partizip II à la fin de la phrase.",
+    "source": "a6ab9886"
+  },
+  "b1-11-passive-present/support/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-11-passive-present/support/4/answer": {
+    "text": "l’action, ce qui se passe",
+    "source": "42d92757"
+  },
+  "b1-11-passive-present/support/4/distractors/0": {
+    "text": "le nom de celui qui agit",
+    "source": "0cfbac84"
+  },
+  "b1-11-passive-present/support/4/distractors/1": {
+    "text": "seulement le temps",
+    "source": "6f861562"
+  },
+  "b1-11-passive-present/support/4/explanation": {
+    "text": "[[Das Haus wird gebaut.]] : peu importe qui la construit.",
+    "source": "19e71b39"
+  },
+  "b1-11-passive-present/support/4/prompt": {
+    "text": "Qu’est-ce qui est important dans une phrase au Passiv ?",
+    "source": "c8c36976"
+  },
+  "b1-11-passive-present/support/5/explanation": {
+    "text": "[[werden]] est au pluriel à cause de [[viele Sprachen]], et [[gesprochen]] est à la fin.",
+    "source": "6d2323a8"
+  },
+  "b1-11-passive-present/support/5/translation": {
+    "text": "Ici, on parle beaucoup de langues.",
+    "source": "6df4a5bd"
+  },
+  "b1-11-passive-present/support/6/explanation": {
+    "text": "[[von + dem = vom]] : l’auteur de l’action est au Dativ.",
+    "source": "895d0b82"
+  },
+  "b1-11-passive-present/support/6/translation": {
+    "text": "L’enfant est examiné par le médecin. (Passiv)",
+    "source": "5eb222c3"
+  },
+  "b1-11-passive-present/support/7/explanation": {
+    "text": "La personne qui agit vient après [[von]].",
+    "source": "4777e701"
+  },
+  "b1-11-passive-present/support/7/prompt": {
+    "text": "Qui écrit la lettre ?",
+    "source": "b709d64f"
+  },
+  "b1-11-passive-present/support/8/explanation": {
+    "text": "[[von]] + datif, et [[die Nachbarin]] est féminin : [[unserer]].",
+    "source": "32d9cb14"
+  },
+  "b1-11-passive-present/support/8/translation": {
+    "text": "Les fleurs sont arrosées par notre voisine. (Passiv)",
+    "source": "fee46d66"
+  },
+  "b1-11-passive-present/support/9/explanation": {
+    "text": "Au Passiv, on indique l’auteur de l’action avec [[von]].",
+    "source": "cc953ee3"
+  },
+  "b1-11-passive-present/support/9/prompt": {
+    "text": "Complète : [[Die Suppe wird ___ meiner Oma gekocht.]]",
+    "source": "80a1b87b"
+  },
   "b1-11-passive-present/title": {
     "text": "À l’usine : le passif au présent",
     "source": "d43202b3"
+  },
+  "word/das Fließband/exampleTranslation": {
+    "text": "Ma tante travaille à la chaîne.",
+    "source": "a9eb0815"
+  },
+  "word/das Fließband/meaning": {
+    "text": "la chaîne de production",
+    "source": "a732734c"
+  },
+  "word/das Lager/exampleTranslation": {
+    "text": "Il y a mille caisses dans l’entrepôt.",
+    "source": "d5f7b1f1"
+  },
+  "word/das Lager/meaning": {
+    "text": "l’entrepôt",
+    "source": "be90c604"
+  },
+  "word/das Produkt/exampleTranslation": {
+    "text": "Le nouveau produit sera vendu en mai.",
+    "source": "ef840671"
+  },
+  "word/das Produkt/meaning": {
+    "text": "le produit",
+    "source": "89e12e25"
+  },
+  "word/der Hersteller/exampleTranslation": {
+    "text": "Le fabricant donne une garantie de deux ans.",
+    "source": "b9319ca4"
+  },
+  "word/der Hersteller/meaning": {
+    "text": "le fabricant",
+    "source": "692d6467"
+  },
+  "word/der Roboter/exampleTranslation": {
+    "text": "Le robot travaille sans pause.",
+    "source": "11b88903"
+  },
+  "word/der Roboter/meaning": {
+    "text": "le robot",
+    "source": "00f3918c"
+  },
+  "word/der Rohstoff/exampleTranslation": {
+    "text": "Le bois est une matière première importante.",
+    "source": "301ffcf2"
+  },
+  "word/der Rohstoff/meaning": {
+    "text": "la matière première",
+    "source": "053a8957"
+  },
+  "word/die Fertigung/exampleTranslation": {
+    "text": "Il travaille à la fabrication, pas au bureau.",
+    "source": "650c7c02"
+  },
+  "word/die Fertigung/meaning": {
+    "text": "l’atelier de fabrication",
+    "source": "56054215"
+  },
+  "word/die Herstellung/exampleTranslation": {
+    "text": "La fabrication du fromage prend beaucoup de temps.",
+    "source": "a181d744"
+  },
+  "word/die Herstellung/meaning": {
+    "text": "la fabrication (d’un produit)",
+    "source": "bdd1e08a"
+  },
+  "word/die Massenproduktion/exampleTranslation": {
+    "text": "Grâce à la production de masse, les voitures sont devenues moins chères.",
+    "source": "9b95c149"
+  },
+  "word/die Massenproduktion/meaning": {
+    "text": "la production de masse",
+    "source": "bde04bc5"
+  },
+  "word/die Produktion/exampleTranslation": {
+    "text": "La production commence à six heures du matin.",
+    "source": "00466822"
+  },
+  "word/die Produktion/meaning": {
+    "text": "la production",
+    "source": "6b28c9bc"
+  },
+  "word/die Ware/exampleTranslation": {
+    "text": "La marchandise arrive par camion.",
+    "source": "7cf78724"
+  },
+  "word/die Ware/meaning": {
+    "text": "la marchandise",
+    "source": "c9c42c22"
+  },
+  "word/exportieren/exampleTranslation": {
+    "text": "Les machines sont exportées vers l’Asie.",
+    "source": "452d6afa"
+  },
+  "word/exportieren/meaning": {
+    "text": "exporter",
+    "source": "515271cd"
+  },
+  "word/herstellen/exampleTranslation": {
+    "text": "L’entreprise fabrique des meubles en bois.",
+    "source": "ef06bcc2"
+  },
+  "word/herstellen/meaning": {
+    "text": "fabriquer",
+    "source": "d1af45f5"
+  },
+  "word/lackieren/exampleTranslation": {
+    "text": "À la fin, les portes sont laquées.",
+    "source": "f7973a53"
+  },
+  "word/lackieren/meaning": {
+    "text": "laquer, vernir",
+    "source": "03f3f046"
+  },
+  "word/produzieren/exampleTranslation": {
+    "text": "L’usine produit des téléviseurs.",
+    "source": "81cf896e"
+  },
+  "word/produzieren/meaning": {
+    "text": "produire",
+    "source": "30dd5463"
+  },
+  "word/transportieren/exampleTranslation": {
+    "text": "Les meubles sont transportés par le train.",
+    "source": "e9a55a76"
+  },
+  "word/transportieren/meaning": {
+    "text": "transporter",
+    "source": "c28e91c7"
+  },
+  "word/verarbeiten/exampleTranslation": {
+    "text": "Ici, le lait est transformé en yaourt.",
+    "source": "755ceee6"
+  },
+  "word/verarbeiten/meaning": {
+    "text": "transformer (une matière)",
+    "source": "f7d6cfd6"
+  },
+  "word/verpacken/exampleTranslation": {
+    "text": "Les verres sont emballés avec soin.",
+    "source": "184c8bd7"
+  },
+  "word/verpacken/meaning": {
+    "text": "emballer",
+    "source": "0879a86d"
   }
 }

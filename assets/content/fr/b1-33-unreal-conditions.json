@@ -1,6 +1,410 @@
 {
+  "b1-33-unreal-conditions/examples/0/translation": {
+    "text": "Si l’essence était plus chère, beaucoup de gens prendraient le bus.",
+    "source": "adc95d33"
+  },
+  "b1-33-unreal-conditions/examples/1/translation": {
+    "text": "Si nous produisions moins de déchets, la mer serait plus propre.",
+    "source": "a351b884"
+  },
+  "b1-33-unreal-conditions/examples/2/translation": {
+    "text": "Que ferais-tu si tu étais maire ?",
+    "source": "118c6c06"
+  },
+  "b1-33-unreal-conditions/examples/3/translation": {
+    "text": "Si nous avions plus d’arbres, il ferait plus frais en ville.",
+    "source": "3d8ee75e"
+  },
+  "b1-33-unreal-conditions/examples/4/translation": {
+    "text": "Je prendrais le train s’il était moins cher.",
+    "source": "a6ad611a"
+  },
+  "b1-33-unreal-conditions/exercises/0/explanation": {
+    "text": "La condition est irréelle, et [[reich sein]] se construit avec [[sein]] : [[wäre]].",
+    "source": "16d81ed8"
+  },
+  "b1-33-unreal-conditions/exercises/0/translation": {
+    "text": "Si j’étais riche, je planterais beaucoup d’arbres.",
+    "source": "ec4099e6"
+  },
+  "b1-33-unreal-conditions/exercises/1/explanation": {
+    "text": "Le résultat est aussi au Konjunktiv II : [[würde … verkaufen]].",
+    "source": "072dfb97"
+  },
+  "b1-33-unreal-conditions/exercises/1/translation": {
+    "text": "S’il y avait plus de bus, je vendrais la voiture.",
+    "source": "5a9718e7"
+  },
+  "b1-33-unreal-conditions/exercises/2/explanation": {
+    "text": "Konjunktiv II : la condition n’est pas remplie maintenant.",
+    "source": "7450f3a8"
+  },
+  "b1-33-unreal-conditions/exercises/2/prompt": {
+    "text": "Quelle phrase veut dire que je n’ai pas le temps ?",
+    "source": "60ab0c60"
+  },
+  "b1-33-unreal-conditions/exercises/3/explanation": {
+    "text": "[[fliegen würden]] à la fin de la phrase avec [[wenn]], puis [[wäre]] tout de suite.",
+    "source": "122c7a97"
+  },
+  "b1-33-unreal-conditions/exercises/3/translation": {
+    "text": "Si nous prenions moins l’avion, l’air serait meilleur.",
+    "source": "2c3300da"
+  },
+  "b1-33-unreal-conditions/exercises/4/explanation": {
+    "text": "Sans [[wenn]], le verbe vient en premier : [[Hätte ich …]]",
+    "source": "ca1ff27c"
+  },
+  "b1-33-unreal-conditions/exercises/4/prompt": {
+    "text": "Complète (sans [[wenn]]) : [[___ ich ein Haus, würde ich Solarenergie nutzen.]] (haben)",
+    "source": "ec7725ac"
+  },
+  "b1-33-unreal-conditions/quiz/0/translation": {
+    "text": "Si la ville avait plus de pistes cyclables, plus de gens feraient du vélo.",
+    "source": "ecf919b1"
+  },
+  "b1-33-unreal-conditions/quiz/1/prompt": {
+    "text": "Quelle condition est réelle et possible ?",
+    "source": "f80be9ff"
+  },
+  "b1-33-unreal-conditions/quiz/2/translation": {
+    "text": "Que ferais-tu si tu n’avais pas de portable ?",
+    "source": "e4714f87"
+  },
+  "b1-33-unreal-conditions/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-33-unreal-conditions/quiz/4/translation": {
+    "text": "Si j’avais plus d’argent, je travaillerais moins.",
+    "source": "c13197be"
+  },
+  "b1-33-unreal-conditions/sections/0/body": {
+    "text": "Tu connais la condition réelle : [[Wenn es regnet, bleiben wir zu Hause.]] (il est possible qu’il pleuve).\nSi la condition n’est pas remplie maintenant, on utilise le Konjunktiv II dans les deux parties :",
+    "source": "5e8f3278"
+  },
+  "b1-33-unreal-conditions/sections/0/phrases/0/translation": {
+    "text": "Si j’avais le temps, je t’aiderais. (mais je n’ai pas le temps)",
+    "source": "68a4d4a0"
+  },
+  "b1-33-unreal-conditions/sections/0/phrases/1/translation": {
+    "text": "Si tout le monde se déplaçait à vélo, l’air serait plus pur.",
+    "source": "89a952c9"
+  },
+  "b1-33-unreal-conditions/sections/0/title": {
+    "text": "Réel ou irréel ?",
+    "source": "05191251"
+  },
+  "b1-33-unreal-conditions/sections/1/body": {
+    "text": "Avec [[sein]], [[haben]] et les verbes de modalité, on utilise [[wäre, hätte, könnte, müsste]]. Avec les autres verbes, [[würde]] + infinitif.",
+    "source": "a2b5cb31"
+  },
+  "b1-33-unreal-conditions/sections/1/title": {
+    "text": "Quelle forme ?",
+    "source": "a099f0af"
+  },
+  "b1-33-unreal-conditions/sections/2/body": {
+    "text": "On peut supprimer [[wenn]] : le verbe conjugué vient alors en premier. La seconde partie commence souvent par [[dann]] :",
+    "source": "4f38ac44"
+  },
+  "b1-33-unreal-conditions/sections/2/phrases/0/translation": {
+    "text": "Si tout le monde se déplaçait à vélo, il y aurait moins d’embouteillages.",
+    "source": "6e5ac639"
+  },
+  "b1-33-unreal-conditions/sections/2/phrases/1/translation": {
+    "text": "Si j’avais le temps, j’aiderais.",
+    "source": "197ae3c2"
+  },
+  "b1-33-unreal-conditions/sections/2/title": {
+    "text": "Sans wenn",
+    "source": "883c465f"
+  },
+  "b1-33-unreal-conditions/sections/3/body": {
+    "text": "Le verbe est à la fin de la phrase avec [[wenn]], et le verbe de la principale vient juste après la virgule. On peut inverser les deux parties : [[Ich würde dir helfen, wenn ich Zeit hätte.]]",
+    "source": "c4308c27"
+  },
+  "b1-33-unreal-conditions/sections/3/title": {
+    "text": "L’ordre des mots",
+    "source": "b810cd69"
+  },
+  "b1-33-unreal-conditions/support/0/explanation": {
+    "text": "[[alle]] est un pluriel : [[würden]] + infinitif.",
+    "source": "ed676563"
+  },
+  "b1-33-unreal-conditions/support/0/translation": {
+    "text": "Si tout le monde éteignait la lumière, nous économiserions de l’électricité.",
+    "source": "bef52b7e"
+  },
+  "b1-33-unreal-conditions/support/1/explanation": {
+    "text": "Le résultat irréel : [[würde]] + infinitif.",
+    "source": "69c4665d"
+  },
+  "b1-33-unreal-conditions/support/1/translation": {
+    "text": "Je t’aiderais si je pouvais.",
+    "source": "88fbfb7a"
+  },
+  "b1-33-unreal-conditions/support/10/explanation": {
+    "text": "Sans [[wenn]], le verbe vient en premier. Le Konjunktiv II de [[wohnen]] est [[wohntest]] (comme au Präteritum).",
+    "source": "d725a516"
+  },
+  "b1-33-unreal-conditions/support/10/translation": {
+    "text": "Si tu habitais plus près, nous pourrions nous voir plus souvent.",
+    "source": "395674bb"
+  },
+  "b1-33-unreal-conditions/support/11/explanation": {
+    "text": "Le verbe en premier, au Konjunktiv II : [[könnte]].",
+    "source": "38886e06"
+  },
+  "b1-33-unreal-conditions/support/11/translation": {
+    "text": "Si je pouvais voler, je serais vite chez toi.",
+    "source": "7e7f2611"
+  },
+  "b1-33-unreal-conditions/support/12/explanation": {
+    "text": "Sans [[wenn]] : [[Wären wir …]]",
+    "source": "7df77724"
+  },
+  "b1-33-unreal-conditions/support/12/prompt": {
+    "text": "Complète : [[___ wir in der Stadt, bräuchten wir kein Auto.]] (si nous étions : sein)",
+    "source": "bb6146f2"
+  },
+  "b1-33-unreal-conditions/support/13/explanation": {
+    "text": "D’abord le verbe, puis le sujet.",
+    "source": "a9cf78c3"
+  },
+  "b1-33-unreal-conditions/support/13/prompt": {
+    "text": "Supprime [[wenn]] : [[Wenn er Hilfe hätte, wäre er froh.]]",
+    "source": "c6eebfb7"
+  },
+  "b1-33-unreal-conditions/support/14/explanation": {
+    "text": "[[wäre]] en premier, et [[würde]] après la virgule.",
+    "source": "0184cb5a"
+  },
+  "b1-33-unreal-conditions/support/14/translation": {
+    "text": "Si le pain était moins cher, j’en achèterais plus.",
+    "source": "97d43675"
+  },
+  "b1-33-unreal-conditions/support/2/explanation": {
+    "text": "Le Konjunktiv II de [[sein]] : [[wäre]].",
+    "source": "c9b2123f"
+  },
+  "b1-33-unreal-conditions/support/2/prompt": {
+    "text": "Complète : [[Wenn es weniger Autos gäbe, ___ es leiser.]] (sein)",
+    "source": "d46a1c50"
+  },
+  "b1-33-unreal-conditions/support/3/explanation": {
+    "text": "Après la virgule, le verbe vient tout de suite.",
+    "source": "4f4991c1"
+  },
+  "b1-33-unreal-conditions/support/3/prompt": {
+    "text": "Complète : [[Wenn ich du wäre, ___.]]",
+    "source": "1934e5a0"
+  },
+  "b1-33-unreal-conditions/support/4/explanation": {
+    "text": "[[wäre]] à la fin de la première partie, et [[dürfte]] après la virgule.",
+    "source": "0819ba5f"
+  },
+  "b1-33-unreal-conditions/support/4/translation": {
+    "text": "Si j’étais plus âgé, j’aurais le droit de conduire.",
+    "source": "b99bc610"
+  },
+  "b1-33-unreal-conditions/support/5/answer": {
+    "text": "La personne n’a pas de jardin.",
+    "source": "b5c75d5d"
+  },
+  "b1-33-unreal-conditions/support/5/distractors/0": {
+    "text": "La personne a un grand jardin.",
+    "source": "25426015"
+  },
+  "b1-33-unreal-conditions/support/5/distractors/1": {
+    "text": "La personne avait un jardin.",
+    "source": "2d12db4e"
+  },
+  "b1-33-unreal-conditions/support/5/explanation": {
+    "text": "[[hätte]] : la condition n’est pas remplie maintenant.",
+    "source": "657a4651"
+  },
+  "b1-33-unreal-conditions/support/5/prompt": {
+    "text": "Quelle est la réalité ?",
+    "source": "f02a3877"
+  },
+  "b1-33-unreal-conditions/support/6/explanation": {
+    "text": "La condition est possible, et le résultat est au présent, [[gehen]] : on met [[hast]].",
+    "source": "7f60680b"
+  },
+  "b1-33-unreal-conditions/support/6/translation": {
+    "text": "Si tu as le temps demain, nous irons au musée.",
+    "source": "8c57884a"
+  },
+  "b1-33-unreal-conditions/support/7/explanation": {
+    "text": "La personne est malade, donc le résultat est irréel : [[würde]].",
+    "source": "2892d896"
+  },
+  "b1-33-unreal-conditions/support/7/prompt": {
+    "text": "Complète : [[Schade, ich bin krank. Wenn ich gesund wäre, ___.]]",
+    "source": "b0b64ef9"
+  },
+  "b1-33-unreal-conditions/support/8/explanation": {
+    "text": "Le présent pour une condition possible, le Konjunktiv II pour une condition imaginaire.",
+    "source": "5fee7d92"
+  },
+  "b1-33-unreal-conditions/support/8/prompt": {
+    "text": "Quelle est la différence entre [[wenn es schneit]] et [[wenn es schneien würde]] ?",
+    "source": "bcd8e0bc"
+  },
+  "b1-33-unreal-conditions/support/9/explanation": {
+    "text": "La Terre n’est pas plate : [[wäre]].",
+    "source": "432cfc3f"
+  },
+  "b1-33-unreal-conditions/support/9/prompt": {
+    "text": "Complète (irréel) : [[Wenn die Erde eine Scheibe ___, würden wir hinunterfallen.]] (sein)",
+    "source": "98dde194"
+  },
   "b1-33-unreal-conditions/title": {
     "text": "Environnement et climat : si … (condition irréelle)",
     "source": "d4db0464"
+  },
+  "word/das Artensterben/exampleTranslation": {
+    "text": "L’extinction des espèces est un grand problème.",
+    "source": "c9084e5c"
+  },
+  "word/das Artensterben/meaning": {
+    "text": "l’extinction des espèces",
+    "source": "83d6f515"
+  },
+  "word/das Kohlendioxid/exampleTranslation": {
+    "text": "Les arbres absorbent du dioxyde de carbone.",
+    "source": "f3dec7da"
+  },
+  "word/das Kohlendioxid/meaning": {
+    "text": "le dioxyde de carbone",
+    "source": "c9fa2bee"
+  },
+  "word/das Treibhausgas/exampleTranslation": {
+    "text": "Les vaches produisent aussi des gaz à effet de serre.",
+    "source": "7a49354a"
+  },
+  "word/das Treibhausgas/meaning": {
+    "text": "le gaz à effet de serre",
+    "source": "320d8cb5"
+  },
+  "word/der Ausstoß/exampleTranslation": {
+    "text": "Les émissions des voitures doivent baisser.",
+    "source": "0fed648e"
+  },
+  "word/der Ausstoß/meaning": {
+    "text": "l’émission (de gaz)",
+    "source": "d758abf5"
+  },
+  "word/der Gletscher/exampleTranslation": {
+    "text": "Le glacier rétrécit chaque année.",
+    "source": "281dad66"
+  },
+  "word/der Gletscher/meaning": {
+    "text": "le glacier",
+    "source": "57827a1f"
+  },
+  "word/der Meeresspiegel/exampleTranslation": {
+    "text": "Le niveau de la mer monte lentement.",
+    "source": "641fbc91"
+  },
+  "word/der Meeresspiegel/meaning": {
+    "text": "le niveau de la mer",
+    "source": "6c9e00aa"
+  },
+  "word/der Waldbrand/exampleTranslation": {
+    "text": "En août, il y a eu un grand feu de forêt.",
+    "source": "7b19893f"
+  },
+  "word/der Waldbrand/meaning": {
+    "text": "le feu de forêt",
+    "source": "2b016bab"
+  },
+  "word/die Dürre/exampleTranslation": {
+    "text": "À cause de la sécheresse, il y a eu peu de céréales.",
+    "source": "a6fded2c"
+  },
+  "word/die Dürre/meaning": {
+    "text": "la sécheresse",
+    "source": "1c599d08"
+  },
+  "word/die Erderwärmung/exampleTranslation": {
+    "text": "Le réchauffement climatique modifie le temps.",
+    "source": "a2b7dbee"
+  },
+  "word/die Erderwärmung/meaning": {
+    "text": "le réchauffement climatique",
+    "source": "ee9f906e"
+  },
+  "word/die Folge/exampleTranslation": {
+    "text": "La tempête a eu de graves conséquences.",
+    "source": "2cc1a19c"
+  },
+  "word/die Folge/meaning": {
+    "text": "la conséquence",
+    "source": "5b682c57"
+  },
+  "word/die Hitzewelle/exampleTranslation": {
+    "text": "Pendant une canicule, il faut boire beaucoup.",
+    "source": "92dce557"
+  },
+  "word/die Hitzewelle/meaning": {
+    "text": "la vague de chaleur, la canicule",
+    "source": "455824b1"
+  },
+  "word/die Katastrophe/exampleTranslation": {
+    "text": "L’inondation a été une catastrophe.",
+    "source": "b32428b6"
+  },
+  "word/die Katastrophe/meaning": {
+    "text": "la catastrophe",
+    "source": "90d31449"
+  },
+  "word/die Klimakrise/exampleTranslation": {
+    "text": "La crise climatique concerne tous les pays.",
+    "source": "2ce66365"
+  },
+  "word/die Klimakrise/meaning": {
+    "text": "la crise climatique",
+    "source": "9658b9e3"
+  },
+  "word/die Maßnahme/exampleTranslation": {
+    "text": "La ville prévoit des mesures contre le bruit.",
+    "source": "5a22d101"
+  },
+  "word/die Maßnahme/meaning": {
+    "text": "la mesure (action)",
+    "source": "73ecf413"
+  },
+  "word/die Nachhaltigkeit/exampleTranslation": {
+    "text": "À l’école, nous parlons de développement durable.",
+    "source": "80170e7f"
+  },
+  "word/die Nachhaltigkeit/meaning": {
+    "text": "la durabilité, le développement durable",
+    "source": "fe37d106"
+  },
+  "word/die Überschwemmung/exampleTranslation": {
+    "text": "Après la pluie est venue l’inondation.",
+    "source": "76e98440"
+  },
+  "word/die Überschwemmung/meaning": {
+    "text": "l’inondation",
+    "source": "4547a830"
+  },
+  "word/nachhaltig/exampleTranslation": {
+    "text": "Les vêtements durables tiennent plus longtemps.",
+    "source": "41aae46a"
+  },
+  "word/nachhaltig/meaning": {
+    "text": "durable, respectueux de l’environnement",
+    "source": "2ad7cc9a"
+  },
+  "word/schmelzen/exampleTranslation": {
+    "text": "La glace fond au soleil.",
+    "source": "53364563"
+  },
+  "word/schmelzen/meaning": {
+    "text": "fondre",
+    "source": "93793173"
   }
 }

@@ -1,6 +1,430 @@
 {
+  "b1-36-assumptions/examples/0/translation": {
+    "text": "La lumière est allumée. Il doit y avoir quelqu’un.",
+    "source": "b1f5e66c"
+  },
+  "b1-36-assumptions/examples/1/translation": {
+    "text": "Le voleur est peut-être passé par la cuisine.",
+    "source": "3e3203df"
+  },
+  "b1-36-assumptions/examples/2/translation": {
+    "text": "Elle ne peut pas être la coupable, elle était à Rome.",
+    "source": "daf3fa20"
+  },
+  "b1-36-assumptions/examples/3/translation": {
+    "text": "Il dort sans doute encore.",
+    "source": "363f84cc"
+  },
+  "b1-36-assumptions/examples/4/translation": {
+    "text": "Personne n’aurait rien vu, paraît-il.",
+    "source": "8d95c84d"
+  },
+  "b1-36-assumptions/exercises/0/explanation": {
+    "text": "Presque impossible : [[kann nicht]].",
+    "source": "6a3cd24f"
+  },
+  "b1-36-assumptions/exercises/0/translation": {
+    "text": "Toutes les fenêtres sont sombres. Elle ne peut pas être chez elle.",
+    "source": "29a50bd5"
+  },
+  "b1-36-assumptions/exercises/1/explanation": {
+    "text": "[[muss]] : la personne est presque sûre.",
+    "source": "a66ae822"
+  },
+  "b1-36-assumptions/exercises/1/prompt": {
+    "text": "Quelle phrase exprime la plus grande certitude ?",
+    "source": "119f0819"
+  },
+  "b1-36-assumptions/exercises/2/explanation": {
+    "text": "[[werden]] + [[wohl]] : une supposition sur le présent.",
+    "source": "4f0b0387"
+  },
+  "b1-36-assumptions/exercises/2/translation": {
+    "text": "Il ne répond pas. Il est sans doute à l’entraînement.",
+    "source": "b240829a"
+  },
+  "b1-36-assumptions/exercises/3/explanation": {
+    "text": "Une supposition sur le passé : à la fin [[gehabt haben]].",
+    "source": "b02e08d9"
+  },
+  "b1-36-assumptions/exercises/3/translation": {
+    "text": "Le coupable devait avoir une clé.",
+    "source": "3f252ef0"
+  },
+  "b1-36-assumptions/exercises/4/explanation": {
+    "text": "Une possibilité : [[könnte]].",
+    "source": "bca6ad02"
+  },
+  "b1-36-assumptions/exercises/4/prompt": {
+    "text": "Complète (possible) : [[Das ___ der Hund gewesen sein.]] (können, Konjunktiv II)",
+    "source": "65f70ff8"
+  },
+  "b1-36-assumptions/quiz/0/translation": {
+    "text": "Il est mouillé. Il doit pleuvoir dehors.",
+    "source": "254bf467"
+  },
+  "b1-36-assumptions/quiz/1/prompt": {
+    "text": "Quelle phrase est une supposition sur le passé ?",
+    "source": "2b837797"
+  },
+  "b1-36-assumptions/quiz/2/translation": {
+    "text": "Il a peut-être raté le train.",
+    "source": "fe5b19aa"
+  },
+  "b1-36-assumptions/quiz/3/answer": {
+    "text": "Anna est probablement au bureau en ce moment.",
+    "source": "c7783998"
+  },
+  "b1-36-assumptions/quiz/3/distractors/0": {
+    "text": "Il est certain qu’Anna n’est pas au bureau.",
+    "source": "5e9aa7e9"
+  },
+  "b1-36-assumptions/quiz/3/distractors/1": {
+    "text": "Anna était au bureau hier.",
+    "source": "def49b34"
+  },
+  "b1-36-assumptions/quiz/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-36-assumptions/quiz/4/translation": {
+    "text": "La clé est probablement dans ton sac.",
+    "source": "2235649c"
+  },
+  "b1-36-assumptions/sections/0/body": {
+    "text": "Les verbes de modalité expriment aussi à quel point on est sûr.\nOn donne souvent la raison de la supposition : [[Das Licht ist an. Er muss zu Hause sein.]]",
+    "source": "c6c54c9f"
+  },
+  "b1-36-assumptions/sections/0/phrases/0/translation": {
+    "text": "Il doit être chez lui. (presque sûr)",
+    "source": "12f50535"
+  },
+  "b1-36-assumptions/sections/0/phrases/1/translation": {
+    "text": "Il est probablement chez lui.",
+    "source": "183a8c5c"
+  },
+  "b1-36-assumptions/sections/0/phrases/2/translation": {
+    "text": "Il pourrait être chez lui. (possible)",
+    "source": "613a472a"
+  },
+  "b1-36-assumptions/sections/0/phrases/3/translation": {
+    "text": "Il ne peut pas être chez lui. (impossible)",
+    "source": "2cbf3f85"
+  },
+  "b1-36-assumptions/sections/0/title": {
+    "text": "Les degrés de certitude",
+    "source": "6d3a1389"
+  },
+  "b1-36-assumptions/sections/1/body": {
+    "text": "Verbe de modalité + Partizip II + [[haben]] ou [[sein]] :",
+    "source": "e7a006b3"
+  },
+  "b1-36-assumptions/sections/1/phrases/0/translation": {
+    "text": "Il a dû ouvrir la fenêtre.",
+    "source": "20057230"
+  },
+  "b1-36-assumptions/sections/1/phrases/1/translation": {
+    "text": "Elle est peut-être déjà partie.",
+    "source": "aa058d65"
+  },
+  "b1-36-assumptions/sections/1/title": {
+    "text": "Sur le passé",
+    "source": "091e3465"
+  },
+  "b1-36-assumptions/sections/2/body": {
+    "text": "Le Futur I avec [[wohl]] n’exprime pas ici le futur, mais une supposition sur le présent :",
+    "source": "1a9bd92d"
+  },
+  "b1-36-assumptions/sections/2/phrases/0/translation": {
+    "text": "Elle est sans doute malade.",
+    "source": "57669ab6"
+  },
+  "b1-36-assumptions/sections/3/body": {
+    "text": "[[vermutlich]] et [[wahrscheinlich]] (probablement), [[vielleicht]] (peut-être), [[angeblich]] (soi-disant : on le dit, mais je n’en suis pas sûr).",
+    "source": "79704be7"
+  },
+  "b1-36-assumptions/sections/3/title": {
+    "text": "Des mots utiles",
+    "source": "3e258f86"
+  },
+  "b1-36-assumptions/support/0/explanation": {
+    "text": "[[könnte]] : une simple possibilité.",
+    "source": "e7ea5588"
+  },
+  "b1-36-assumptions/support/0/prompt": {
+    "text": "La personne n’est pas sûre, mais c’est possible. Que dit-elle ?",
+    "source": "61c64d60"
+  },
+  "b1-36-assumptions/support/1/explanation": {
+    "text": "Une impossibilité : [[kann nicht]].",
+    "source": "c6a36a2f"
+  },
+  "b1-36-assumptions/support/1/translation": {
+    "text": "Elle était à Paris hier. Elle ne peut pas être la voleuse.",
+    "source": "15fce5a3"
+  },
+  "b1-36-assumptions/support/10/explanation": {
+    "text": "Une supposition avec [[werden]] + [[wohl]] + infinitif à la fin.",
+    "source": "e4ab8691"
+  },
+  "b1-36-assumptions/support/10/translation": {
+    "text": "Le magasin est sans doute déjà fermé.",
+    "source": "496608d1"
+  },
+  "b1-36-assumptions/support/11/explanation": {
+    "text": "[[die Kinder]] est un pluriel : [[werden]].",
+    "source": "5765851a"
+  },
+  "b1-36-assumptions/support/11/prompt": {
+    "text": "Complète : [[Die Kinder ___ wohl im Garten spielen.]] (werden)",
+    "source": "afdb8980"
+  },
+  "b1-36-assumptions/support/12/explanation": {
+    "text": "[[wird wohl]] = probablement, maintenant.",
+    "source": "a7f9075c"
+  },
+  "b1-36-assumptions/support/12/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "06f18fec"
+  },
+  "b1-36-assumptions/support/13/explanation": {
+    "text": "[[angeblich]] : on le dit, mais je n’en suis pas sûr.",
+    "source": "7f0850f2"
+  },
+  "b1-36-assumptions/support/13/prompt": {
+    "text": "Quel mot montre que la personne rapporte des paroles sans y croire tout à fait ?",
+    "source": "1c356034"
+  },
+  "b1-36-assumptions/support/14/explanation": {
+    "text": "[[wird wohl]], puis à la fin [[verpasst haben]] : une supposition sur le passé.",
+    "source": "206c727d"
+  },
+  "b1-36-assumptions/support/14/translation": {
+    "text": "Elle a sans doute raté le bus.",
+    "source": "267fc67a"
+  },
+  "b1-36-assumptions/support/2/explanation": {
+    "text": "Il y a un indice, et la personne est sûre : [[muss]].",
+    "source": "921c933a"
+  },
+  "b1-36-assumptions/support/2/prompt": {
+    "text": "Complète (presque sûr) : [[Sein Auto steht hier. Er ___ da sein.]]",
+    "source": "eabadb3e"
+  },
+  "b1-36-assumptions/support/3/answer": {
+    "text": "probablement",
+    "source": "e0379682"
+  },
+  "b1-36-assumptions/support/3/distractors/0": {
+    "text": "impossible",
+    "source": "6a3674c5"
+  },
+  "b1-36-assumptions/support/3/distractors/1": {
+    "text": "interdit",
+    "source": "679914c8"
+  },
+  "b1-36-assumptions/support/3/explanation": {
+    "text": "Dans une supposition, [[dürfte]] veut dire « probablement », pas « avoir le droit ».",
+    "source": "90897f24"
+  },
+  "b1-36-assumptions/support/3/prompt": {
+    "text": "Quel est le degré de certitude ?",
+    "source": "73f77b05"
+  },
+  "b1-36-assumptions/support/4/explanation": {
+    "text": "[[muss]] est en deuxième position, et [[sein]] à la fin.",
+    "source": "d4b64796"
+  },
+  "b1-36-assumptions/support/4/translation": {
+    "text": "La femme sur la photo doit être sa sœur.",
+    "source": "b086e60b"
+  },
+  "b1-36-assumptions/support/5/explanation": {
+    "text": "[[rauchen]] avec [[haben]] : [[geraucht haben]].",
+    "source": "cef6d70f"
+  },
+  "b1-36-assumptions/support/5/translation": {
+    "text": "Quelqu’un a dû fumer ici.",
+    "source": "6278fda4"
+  },
+  "b1-36-assumptions/support/6/explanation": {
+    "text": "[[steigen]] exprime un déplacement, avec [[sein]] : [[gestiegen sein]].",
+    "source": "02c498df"
+  },
+  "b1-36-assumptions/support/6/translation": {
+    "text": "L’homme est peut-être entré par la fenêtre.",
+    "source": "4d6c3e8b"
+  },
+  "b1-36-assumptions/support/7/explanation": {
+    "text": "[[vergessen]] se conjugue avec [[haben]], et c’est une supposition sur le passé.",
+    "source": "6646e18c"
+  },
+  "b1-36-assumptions/support/7/prompt": {
+    "text": "Complète : [[Sie muss es vergessen ___.]]",
+    "source": "1563205f"
+  },
+  "b1-36-assumptions/support/8/explanation": {
+    "text": "Le Partizip II, puis [[haben]] à la fin.",
+    "source": "2dcd70b5"
+  },
+  "b1-36-assumptions/support/8/prompt": {
+    "text": "Quel ordre est correct ?",
+    "source": "c0f8f288"
+  },
+  "b1-36-assumptions/support/9/explanation": {
+    "text": "À la fin : [[gewesen sein]].",
+    "source": "f989a302"
+  },
+  "b1-36-assumptions/support/9/translation": {
+    "text": "Le voleur a dû être très silencieux.",
+    "source": "c67f0e69"
+  },
   "b1-36-assumptions/title": {
     "text": "Énigmes et histoires policières : les suppositions",
     "source": "175f286b"
+  },
+  "word/angeblich/exampleTranslation": {
+    "text": "Il aurait été chez lui toute la nuit.",
+    "source": "af23783a"
+  },
+  "word/angeblich/meaning": {
+    "text": "soi-disant, paraît-il",
+    "source": "a76e9c97"
+  },
+  "word/aufklären/exampleTranslation": {
+    "text": "L’affaire a été élucidée au bout d’un an.",
+    "source": "f6786c39"
+  },
+  "word/aufklären/meaning": {
+    "text": "élucider (une affaire)",
+    "source": "a8027758"
+  },
+  "word/beweisen/exampleTranslation": {
+    "text": "Tu peux le prouver ?",
+    "source": "685b4f2b"
+  },
+  "word/beweisen/meaning": {
+    "text": "prouver",
+    "source": "90c1f235"
+  },
+  "word/das Alibi/exampleTranslation": {
+    "text": "Elle avait un alibi pour la soirée.",
+    "source": "16f09a42"
+  },
+  "word/das Alibi/meaning": {
+    "text": "l’alibi",
+    "source": "cf34ade2"
+  },
+  "word/das Geheimnis/exampleTranslation": {
+    "text": "Tu sais garder un secret ?",
+    "source": "ac263637"
+  },
+  "word/das Geheimnis/meaning": {
+    "text": "le secret",
+    "source": "fcd18311"
+  },
+  "word/das Rätsel/exampleTranslation": {
+    "text": "L’énigme n’est pas facile à résoudre.",
+    "source": "0107ce28"
+  },
+  "word/das Rätsel/meaning": {
+    "text": "l’énigme, la devinette",
+    "source": "7f5ef7b8"
+  },
+  "word/der Beweis/exampleTranslation": {
+    "text": "Sans preuves, on ne peut condamner personne.",
+    "source": "cb63e8b1"
+  },
+  "word/der Beweis/meaning": {
+    "text": "la preuve",
+    "source": "1364a297"
+  },
+  "word/der Detektiv/exampleTranslation": {
+    "text": "Le détective a posé beaucoup de questions.",
+    "source": "97ec7055"
+  },
+  "word/der Detektiv/meaning": {
+    "text": "le détective",
+    "source": "123b3b2c"
+  },
+  "word/der Fingerabdruck/exampleTranslation": {
+    "text": "Il y avait une empreinte digitale sur le verre.",
+    "source": "407d053a"
+  },
+  "word/der Fingerabdruck/meaning": {
+    "text": "l’empreinte digitale",
+    "source": "2614e61e"
+  },
+  "word/der Verdacht/exampleTranslation": {
+    "text": "Aucun soupçon ne pesait sur lui.",
+    "source": "86601413"
+  },
+  "word/der Verdacht/meaning": {
+    "text": "le soupçon",
+    "source": "3a39c45b"
+  },
+  "word/die Spur/exampleTranslation": {
+    "text": "Ils ont trouvé une trace dans la neige.",
+    "source": "aec2d404"
+  },
+  "word/die Spur/meaning": {
+    "text": "la trace, la piste",
+    "source": "c959f492"
+  },
+  "word/die Vermutung/exampleTranslation": {
+    "text": "Ce n’est qu’une supposition, pas une preuve.",
+    "source": "712a1c0c"
+  },
+  "word/die Vermutung/meaning": {
+    "text": "la supposition",
+    "source": "3cf68958"
+  },
+  "word/geheim/exampleTranslation": {
+    "text": "Le plan était top secret.",
+    "source": "b3b0d2dc"
+  },
+  "word/geheim/meaning": {
+    "text": "secret (adjectif)",
+    "source": "bc4b8a16"
+  },
+  "word/rätselhaft/exampleTranslation": {
+    "text": "Il y avait une lettre mystérieuse sur la table.",
+    "source": "86da5505"
+  },
+  "word/rätselhaft/meaning": {
+    "text": "mystérieux",
+    "source": "65586a7a"
+  },
+  "word/verdächtig/exampleTranslation": {
+    "text": "Une voiture suspecte était garée devant la maison.",
+    "source": "e9b3f5ed"
+  },
+  "word/verdächtig/meaning": {
+    "text": "suspect",
+    "source": "0fc74d0e"
+  },
+  "word/vermuten/exampleTranslation": {
+    "text": "La police suppose qu’il connaît le coupable.",
+    "source": "04a83a1b"
+  },
+  "word/vermuten/meaning": {
+    "text": "supposer",
+    "source": "1ba52e70"
+  },
+  "word/vermutlich/exampleTranslation": {
+    "text": "Il a probablement oublié le rendez-vous.",
+    "source": "b3cf4d56"
+  },
+  "word/vermutlich/meaning": {
+    "text": "probablement",
+    "source": "e0379682"
+  },
+  "word/verschwinden/exampleTranslation": {
+    "text": "Les bijoux ont soudain disparu.",
+    "source": "4ad5f355"
+  },
+  "word/verschwinden/meaning": {
+    "text": "disparaître",
+    "source": "3a34783f"
   }
 }

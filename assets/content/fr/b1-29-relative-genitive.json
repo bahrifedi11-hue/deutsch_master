@@ -1,6 +1,406 @@
 {
+  "b1-29-relative-genitive/examples/0/translation": {
+    "text": "C’est l’écrivain dont j’adore les livres.",
+    "source": "d7b64b89"
+  },
+  "b1-29-relative-genitive/examples/1/translation": {
+    "text": "La poétesse dont nous lisons les textes vit à Prague.",
+    "source": "2ba71a34"
+  },
+  "b1-29-relative-genitive/examples/2/translation": {
+    "text": "Je connais une fille dont le père est acteur.",
+    "source": "51b16e29"
+  },
+  "b1-29-relative-genitive/examples/3/translation": {
+    "text": "Les auteurs dont les romans sont adaptés au cinéma gagnent souvent bien leur vie.",
+    "source": "c76afe35"
+  },
+  "b1-29-relative-genitive/examples/4/translation": {
+    "text": "Un livre dont on connaît la fin n’est pas captivant.",
+    "source": "38b80854"
+  },
+  "b1-29-relative-genitive/exercises/0/explanation": {
+    "text": "Le propriétaire de la voiture, [[der Mann]], est masculin : [[dessen]].",
+    "source": "d68d6c5b"
+  },
+  "b1-29-relative-genitive/exercises/0/translation": {
+    "text": "L’homme dont la voiture est garée ici est mon chef.",
+    "source": "8733dd92"
+  },
+  "b1-29-relative-genitive/exercises/1/explanation": {
+    "text": "L’autrice du roman est au féminin : [[deren]].",
+    "source": "127c2390"
+  },
+  "b1-29-relative-genitive/exercises/1/translation": {
+    "text": "L’autrice dont je lis le roman vient de Zurich.",
+    "source": "db3d14eb"
+  },
+  "b1-29-relative-genitive/exercises/2/explanation": {
+    "text": "Neutre : [[dessen]], et le nom qui suit est sans article.",
+    "source": "235576ac"
+  },
+  "b1-29-relative-genitive/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-29-relative-genitive/exercises/3/explanation": {
+    "text": "[[dessen Titel]] après la virgule, et à la fin [[vergessen habe]].",
+    "source": "88bdf060"
+  },
+  "b1-29-relative-genitive/exercises/3/translation": {
+    "text": "Je cherche le livre dont j’ai oublié le titre.",
+    "source": "73bcb358"
+  },
+  "b1-29-relative-genitive/exercises/4/explanation": {
+    "text": "Les propriétaires du chien sont au pluriel : [[deren]].",
+    "source": "5c2847df"
+  },
+  "b1-29-relative-genitive/exercises/4/prompt": {
+    "text": "Complète : [[Die Nachbarn, ___ Hund immer bellt, ziehen um.]]",
+    "source": "79845d2e"
+  },
+  "b1-29-relative-genitive/quiz/0/translation": {
+    "text": "Le chanteur dont tout le monde connaît les chansons donne un concert.",
+    "source": "fc93e331"
+  },
+  "b1-29-relative-genitive/quiz/1/translation": {
+    "text": "Les élèves qui ont de bonnes notes reçoivent un prix.",
+    "source": "6cbc744a"
+  },
+  "b1-29-relative-genitive/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-29-relative-genitive/quiz/3/prompt": {
+    "text": "Relie les deux phrases : [[Das ist Herr Adam. Seine Tochter ist Ärztin.]]",
+    "source": "be8e64e2"
+  },
+  "b1-29-relative-genitive/quiz/4/translation": {
+    "text": "La famille dont la maison brûle est dans la rue.",
+    "source": "46db7c9c"
+  },
+  "b1-29-relative-genitive/sections/0/body": {
+    "text": "Pour exprimer la possession, on utilise [[dessen]] et [[deren]] (dont) :",
+    "source": "32a8fecb"
+  },
+  "b1-29-relative-genitive/sections/0/phrases/0/translation": {
+    "text": "l’auteur dont je lis le roman (masculin)",
+    "source": "ac22f3df"
+  },
+  "b1-29-relative-genitive/sections/0/phrases/1/translation": {
+    "text": "l’enfant dont les parents travaillent (neutre)",
+    "source": "57544dbf"
+  },
+  "b1-29-relative-genitive/sections/0/phrases/2/translation": {
+    "text": "l’autrice dont je lis le livre (féminin)",
+    "source": "1c721bc5"
+  },
+  "b1-29-relative-genitive/sections/0/phrases/3/translation": {
+    "text": "les gens dont la maison est vieille (pluriel)",
+    "source": "97f061cc"
+  },
+  "b1-29-relative-genitive/sections/0/title": {
+    "text": "La possession dans la relative",
+    "source": "fa9fc29c"
+  },
+  "b1-29-relative-genitive/sections/1/body": {
+    "text": "[[Der Autor ist berühmt. Sein Roman ist neu.]]\n[[Der Autor, dessen Roman neu ist, ist berühmt.]]\n[[sein]] devient [[dessen]], et [[ihr]] devient [[deren]].",
+    "source": "c9fa54b7"
+  },
+  "b1-29-relative-genitive/sections/1/title": {
+    "text": "D’où viennent ces formes ?",
+    "source": "457a1938"
+  },
+  "b1-29-relative-genitive/sections/2/body": {
+    "text": "Après [[dessen]] et [[deren]], le nom est toujours sans article, et l’adjectif prend les terminaisons sans article : [[der Autor, dessen neuer Roman …]]",
+    "source": "601f4208"
+  },
+  "b1-29-relative-genitive/sections/2/title": {
+    "text": "Sans article",
+    "source": "ee7d8e35"
+  },
+  "b1-29-relative-genitive/sections/3/body": {
+    "text": "On choisit [[dessen]] ou [[deren]] selon le possesseur (avant la virgule), pas selon la chose possédée :\n[[die Frau, deren Sohn …]] : la femme est au féminin, donc [[deren]], même si [[Sohn]] est masculin.",
+    "source": "71ab1739"
+  },
+  "b1-29-relative-genitive/sections/3/title": {
+    "text": "Le pronom regarde en arrière",
+    "source": "239873b4"
+  },
+  "b1-29-relative-genitive/support/0/explanation": {
+    "text": "[[das Hotel]] est neutre : [[dessen]].",
+    "source": "90199dd5"
+  },
+  "b1-29-relative-genitive/support/0/translation": {
+    "text": "L’hôtel dont les chambres étaient si petites était cher.",
+    "source": "6793f1fa"
+  },
+  "b1-29-relative-genitive/support/1/explanation": {
+    "text": "L’amie est au féminin : [[deren]], même si [[Bruder]] est masculin.",
+    "source": "8dc62d54"
+  },
+  "b1-29-relative-genitive/support/1/translation": {
+    "text": "Mon amie, dont le frère vit à Vienne, y va souvent.",
+    "source": "763729c9"
+  },
+  "b1-29-relative-genitive/support/10/explanation": {
+    "text": "[[ihr]] devient [[deren]], et le verbe est à la fin.",
+    "source": "d6b5c602"
+  },
+  "b1-29-relative-genitive/support/10/prompt": {
+    "text": "Relie : [[Die Frau ist nett. Ihr Mann arbeitet hier.]]",
+    "source": "01a2bace"
+  },
+  "b1-29-relative-genitive/support/11/explanation": {
+    "text": "[[sein]] devient [[dessen]].",
+    "source": "08ef16d7"
+  },
+  "b1-29-relative-genitive/support/11/prompt": {
+    "text": "Relie : [[Der Junge weint. Sein Rad ist weg. → Der Junge, ___ Rad weg ist, weint.]]",
+    "source": "25472f86"
+  },
+  "b1-29-relative-genitive/support/12/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-29-relative-genitive/support/13/explanation": {
+    "text": "Le verbe conjugué est le dernier mot : [[gesehen habe]].",
+    "source": "ed080854"
+  },
+  "b1-29-relative-genitive/support/13/translation": {
+    "text": "C’est l’actrice dont j’ai vu le film hier.",
+    "source": "f6ca4643"
+  },
+  "b1-29-relative-genitive/support/14/explanation": {
+    "text": "D’abord [[dessen Praxis]], et [[ist]] à la fin.",
+    "source": "7853fc7f"
+  },
+  "b1-29-relative-genitive/support/14/translation": {
+    "text": "C’est le médecin dont le cabinet est fermé.",
+    "source": "a0e9cba7"
+  },
+  "b1-29-relative-genitive/support/2/explanation": {
+    "text": "On regarde le possesseur, avant la virgule.",
+    "source": "de7ef24d"
+  },
+  "b1-29-relative-genitive/support/2/prompt": {
+    "text": "En fonction de quoi choisit-on [[dessen]] ou [[deren]] ?",
+    "source": "58bcffeb"
+  },
+  "b1-29-relative-genitive/support/3/explanation": {
+    "text": "Masculin : [[dessen]].",
+    "source": "c28ae254"
+  },
+  "b1-29-relative-genitive/support/3/prompt": {
+    "text": "Complète : [[Der Student, ___ Laptop kaputt ist, braucht Hilfe.]]",
+    "source": "60652ad2"
+  },
+  "b1-29-relative-genitive/support/4/explanation": {
+    "text": "[[die Stadt]] est féminin : [[deren]].",
+    "source": "9d41df53"
+  },
+  "b1-29-relative-genitive/support/4/prompt": {
+    "text": "Complète : [[die Stadt, ___ Geschichte ich erzähle]]",
+    "source": "459e80c2"
+  },
+  "b1-29-relative-genitive/support/5/explanation": {
+    "text": "Le pluriel : [[deren]].",
+    "source": "f30ec328"
+  },
+  "b1-29-relative-genitive/support/5/translation": {
+    "text": "Les parents dont les enfants sont petits dorment peu.",
+    "source": "e7432e90"
+  },
+  "b1-29-relative-genitive/support/6/explanation": {
+    "text": "Sans article, l’adjectif prend la terminaison de [[das]] : [[neues]].",
+    "source": "731794b9"
+  },
+  "b1-29-relative-genitive/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "b1-29-relative-genitive/support/7/explanation": {
+    "text": "Après [[dessen]], le nom est sans article.",
+    "source": "422859ec"
+  },
+  "b1-29-relative-genitive/support/7/translation": {
+    "text": "Le peintre dont les tableaux sont accrochés ici est jeune.",
+    "source": "4f9ea4e4"
+  },
+  "b1-29-relative-genitive/support/8/answer": {
+    "text": "un article comme [[die]]",
+    "source": "199ecb09"
+  },
+  "b1-29-relative-genitive/support/8/distractors/0": {
+    "text": "un adjectif",
+    "source": "8e49a977"
+  },
+  "b1-29-relative-genitive/support/8/distractors/1": {
+    "text": "un nom au pluriel",
+    "source": "25a6a4cc"
+  },
+  "b1-29-relative-genitive/support/8/explanation": {
+    "text": "[[deren Buch]], et pas [[deren das Buch]].",
+    "source": "79d83889"
+  },
+  "b1-29-relative-genitive/support/8/prompt": {
+    "text": "Qu’est-ce qui est impossible après [[deren]] ?",
+    "source": "c47ed8c6"
+  },
+  "b1-29-relative-genitive/support/9/explanation": {
+    "text": "[[deren]], puis l’adjectif et le nom sans article : [[neue Lieder]].",
+    "source": "2a61c587"
+  },
+  "b1-29-relative-genitive/support/9/translation": {
+    "text": "Le groupe dont j’aime les nouvelles chansons joue aujourd’hui.",
+    "source": "ef1c15d2"
+  },
   "b1-29-relative-genitive/title": {
     "text": "Livres et littérature : dessen et deren",
     "source": "37e3ece1"
+  },
+  "word/das Gedicht/exampleTranslation": {
+    "text": "Je connais ce poème par cœur.",
+    "source": "6522456f"
+  },
+  "word/das Gedicht/meaning": {
+    "text": "le poème",
+    "source": "b81be414"
+  },
+  "word/das Kapitel/exampleTranslation": {
+    "text": "Le dernier chapitre est le meilleur.",
+    "source": "f0e2bf2b"
+  },
+  "word/das Kapitel/meaning": {
+    "text": "le chapitre",
+    "source": "46856a4a"
+  },
+  "word/der Autor/exampleTranslation": {
+    "text": "L’auteur lit aujourd’hui des extraits de son livre.",
+    "source": "931e6db8"
+  },
+  "word/der Autor/meaning": {
+    "text": "l’auteur",
+    "source": "4933a266"
+  },
+  "word/der Bestseller/exampleTranslation": {
+    "text": "Son premier roman est tout de suite devenu un best-seller.",
+    "source": "a73bb736"
+  },
+  "word/der Bestseller/meaning": {
+    "text": "le best-seller",
+    "source": "9c0fb130"
+  },
+  "word/der Dichter/exampleTranslation": {
+    "text": "Le poète écrivait surtout sur la nature.",
+    "source": "fc2d6a67"
+  },
+  "word/der Dichter/meaning": {
+    "text": "le poète",
+    "source": "6ad66d1c"
+  },
+  "word/der Krimi/exampleTranslation": {
+    "text": "En vacances, j’aime lire un roman policier.",
+    "source": "7d40562e"
+  },
+  "word/der Krimi/meaning": {
+    "text": "le roman policier",
+    "source": "5699d566"
+  },
+  "word/der Leser/exampleTranslation": {
+    "text": "Beaucoup de lecteurs attendent la suite.",
+    "source": "857b8245"
+  },
+  "word/der Leser/meaning": {
+    "text": "le lecteur",
+    "source": "7c5c1222"
+  },
+  "word/der Roman/exampleTranslation": {
+    "text": "Le roman fait plus de cinq cents pages.",
+    "source": "58e8c716"
+  },
+  "word/der Roman/meaning": {
+    "text": "le roman",
+    "source": "13e7748e"
+  },
+  "word/der Schriftsteller/exampleTranslation": {
+    "text": "L’écrivain préfère travailler la nuit.",
+    "source": "dbaf7a58"
+  },
+  "word/der Schriftsteller/meaning": {
+    "text": "l’écrivain",
+    "source": "bdd3745e"
+  },
+  "word/der Verlag/exampleTranslation": {
+    "text": "La maison d’édition a refusé le livre.",
+    "source": "f8f21daa"
+  },
+  "word/der Verlag/meaning": {
+    "text": "la maison d’édition",
+    "source": "9dfa305a"
+  },
+  "word/deren/exampleTranslation": {
+    "text": "La femme dont l’enfant dort parle à voix basse.",
+    "source": "ce14b301"
+  },
+  "word/deren/meaning": {
+    "text": "dont (féminin et pluriel)",
+    "source": "1359f6b6"
+  },
+  "word/dessen/exampleTranslation": {
+    "text": "Le voisin dont le chat a disparu cherche partout.",
+    "source": "8d4be60a"
+  },
+  "word/dessen/meaning": {
+    "text": "dont (masculin et neutre)",
+    "source": "c8d3f3ff"
+  },
+  "word/die Autorin/exampleTranslation": {
+    "text": "L’autrice écrit un livre par an.",
+    "source": "e79412be"
+  },
+  "word/die Autorin/meaning": {
+    "text": "l’autrice",
+    "source": "b4393cc9"
+  },
+  "word/die Handlung/exampleTranslation": {
+    "text": "L’action se passe dans un petit village.",
+    "source": "bc7d4db0"
+  },
+  "word/die Handlung/meaning": {
+    "text": "l’intrigue, l’action",
+    "source": "96823dd2"
+  },
+  "word/die Hauptfigur/exampleTranslation": {
+    "text": "Le personnage principal est un vieux professeur.",
+    "source": "5a1ca31b"
+  },
+  "word/die Hauptfigur/meaning": {
+    "text": "le personnage principal",
+    "source": "ed186b53"
+  },
+  "word/die Leserin/exampleTranslation": {
+    "text": "Une lectrice a écrit une lettre au journal.",
+    "source": "6989ad40"
+  },
+  "word/die Leserin/meaning": {
+    "text": "la lectrice",
+    "source": "bdc24a65"
+  },
+  "word/die Lesung/exampleTranslation": {
+    "text": "Après la lecture, on pouvait poser des questions.",
+    "source": "388228e7"
+  },
+  "word/die Lesung/meaning": {
+    "text": "la lecture publique",
+    "source": "e1ad8c30"
+  },
+  "word/die Literatur/exampleTranslation": {
+    "text": "Elle étudie la littérature allemande à Iéna.",
+    "source": "72161ac0"
+  },
+  "word/die Literatur/meaning": {
+    "text": "la littérature",
+    "source": "0823c511"
   }
 }

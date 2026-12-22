@@ -1,6 +1,446 @@
 {
+  "b1-07-genitive-prepositions/examples/0/translation": {
+    "text": "À cause de la neige, le train a vingt minutes de retard.",
+    "source": "53cb65a1"
+  },
+  "b1-07-genitive-prepositions/examples/1/translation": {
+    "text": "Malgré le froid, beaucoup de gens attendent sur le quai.",
+    "source": "c481c20a"
+  },
+  "b1-07-genitive-prepositions/examples/2/translation": {
+    "text": "Pendant le trajet, il est interdit de parler au conducteur.",
+    "source": "91589e19"
+  },
+  "b1-07-genitive-prepositions/examples/3/translation": {
+    "text": "En ville, on roule à 50 au maximum.",
+    "source": "d64b609f"
+  },
+  "b1-07-genitive-prepositions/examples/4/translation": {
+    "text": "Aujourd’hui, il y a un bus au lieu d’un train.",
+    "source": "488319e1"
+  },
+  "b1-07-genitive-prepositions/exercises/0/explanation": {
+    "text": "Après [[wegen]] vient le Genitiv : [[der Streik → des Streiks]].",
+    "source": "6d488b1b"
+  },
+  "b1-07-genitive-prepositions/exercises/0/translation": {
+    "text": "À cause de la grève, il n’y a pas de bus aujourd’hui.",
+    "source": "15a55428"
+  },
+  "b1-07-genitive-prepositions/exercises/1/answer": {
+    "text": "Il pleut, mais les enfants jouent quand même dehors.",
+    "source": "28540597"
+  },
+  "b1-07-genitive-prepositions/exercises/1/distractors/0": {
+    "text": "Les enfants ne jouent pas dehors à cause de la pluie.",
+    "source": "0585fcf2"
+  },
+  "b1-07-genitive-prepositions/exercises/1/distractors/1": {
+    "text": "Les enfants jouent dehors parce qu’il fait beau.",
+    "source": "9ae59a47"
+  },
+  "b1-07-genitive-prepositions/exercises/1/explanation": {
+    "text": "[[trotz]] veut dire « malgré » : il pleut, mais cela n’empêche pas de jouer.",
+    "source": "6e9497a8"
+  },
+  "b1-07-genitive-prepositions/exercises/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b1-07-genitive-prepositions/exercises/2/explanation": {
+    "text": "pendant : [[während]] + Genitiv.",
+    "source": "6af6e62c"
+  },
+  "b1-07-genitive-prepositions/exercises/2/translation": {
+    "text": "Pendant la pause, nous buvons un café.",
+    "source": "202fbfad"
+  },
+  "b1-07-genitive-prepositions/exercises/3/explanation": {
+    "text": "[[innerhalb einer Stunde]] est en première position, puis vient le verbe [[waren]].",
+    "source": "9c7ef78a"
+  },
+  "b1-07-genitive-prepositions/exercises/3/translation": {
+    "text": "En une heure, toutes les places étaient parties.",
+    "source": "53cf8bb7"
+  },
+  "b1-07-genitive-prepositions/exercises/4/explanation": {
+    "text": "[[das Wetter]] est neutre : [[des Wetters]].",
+    "source": "ce3020a4"
+  },
+  "b1-07-genitive-prepositions/exercises/4/prompt": {
+    "text": "Complète : [[Trotz ___ Wetters fahren wir los.]] (das Wetter)",
+    "source": "66d3a713"
+  },
+  "b1-07-genitive-prepositions/quiz/0/translation": {
+    "text": "La rue est fermée à cause des travaux.",
+    "source": "2ec07e60"
+  },
+  "b1-07-genitive-prepositions/quiz/1/translation": {
+    "text": "Malgré la neige, tout le monde est arrivé à l’heure.",
+    "source": "f2462d43"
+  },
+  "b1-07-genitive-prepositions/quiz/2/prompt": {
+    "text": "Complète : [[Wir wohnen ___ der Stadt, in einem ruhigen Dorf.]]",
+    "source": "bca60aa6"
+  },
+  "b1-07-genitive-prepositions/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte à l’écrit ?",
+    "source": "bfcd7194"
+  },
+  "b1-07-genitive-prepositions/quiz/4/translation": {
+    "text": "Au lieu d’une lettre, elle a écrit un e-mail.",
+    "source": "a2cba973"
+  },
+  "b1-07-genitive-prepositions/sections/0/body": {
+    "text": "[[wegen]] (à cause de) est suivi du Genitiv. [[aufgrund]] a le même sens, mais il est plus formel :",
+    "source": "b80b46f5"
+  },
+  "b1-07-genitive-prepositions/sections/0/phrases/0/translation": {
+    "text": "Le train est supprimé à cause de la grève.",
+    "source": "6c8d3b7a"
+  },
+  "b1-07-genitive-prepositions/sections/0/phrases/1/translation": {
+    "text": "En raison d’une panne, aucun S-Bahn ne circule aujourd’hui.",
+    "source": "3147f69f"
+  },
+  "b1-07-genitive-prepositions/sections/0/title": {
+    "text": "La cause : wegen et aufgrund",
+    "source": "f3dbc049"
+  },
+  "b1-07-genitive-prepositions/sections/1/body": {
+    "text": "[[trotz]] (malgré) est le contraire de [[wegen]] : la cause existe, mais le résultat est inattendu. Et [[statt]] (au lieu de) :",
+    "source": "9903e224"
+  },
+  "b1-07-genitive-prepositions/sections/1/phrases/0/translation": {
+    "text": "Nous faisons du vélo malgré la pluie.",
+    "source": "1cd8c8da"
+  },
+  "b1-07-genitive-prepositions/sections/1/phrases/1/translation": {
+    "text": "Il y a un bus à la place du train.",
+    "source": "46f6f16b"
+  },
+  "b1-07-genitive-prepositions/sections/1/title": {
+    "text": "trotz et statt",
+    "source": "73058edd"
+  },
+  "b1-07-genitive-prepositions/sections/2/body": {
+    "text": "[[während]] (pendant), [[innerhalb]] (à l’intérieur de / en l’espace de) et [[außerhalb]] (en dehors de) :",
+    "source": "93bfebea"
+  },
+  "b1-07-genitive-prepositions/sections/2/phrases/0/translation": {
+    "text": "pendant le trajet",
+    "source": "8fe8061a"
+  },
+  "b1-07-genitive-prepositions/sections/2/phrases/1/translation": {
+    "text": "en l’espace d’une heure",
+    "source": "c92e65fa"
+  },
+  "b1-07-genitive-prepositions/sections/2/phrases/2/translation": {
+    "text": "en dehors de la ville",
+    "source": "0e5bf393"
+  },
+  "b1-07-genitive-prepositions/sections/2/title": {
+    "text": "Le temps et le lieu",
+    "source": "2081c067"
+  },
+  "b1-07-genitive-prepositions/sections/3/body": {
+    "text": "Au quotidien, on entend parfois le Dativ après [[wegen]] : [[wegen dem Regen]]. Mais à l’écrit et à l’examen, on utilise le Genitiv : [[wegen des Regens]].",
+    "source": "a5fee5e4"
+  },
+  "b1-07-genitive-prepositions/sections/3/title": {
+    "text": "À l’oral",
+    "source": "3b8c95ba"
+  },
+  "b1-07-genitive-prepositions/support/0/explanation": {
+    "text": "[[die Verspätung]] est féminin : [[der Verspätung]].",
+    "source": "be3fc7fc"
+  },
+  "b1-07-genitive-prepositions/support/0/translation": {
+    "text": "Malgré le retard, nous étions là à temps.",
+    "source": "ee5c0106"
+  },
+  "b1-07-genitive-prepositions/support/1/explanation": {
+    "text": "[[der Urlaub]] est masculin : [[des Urlaubs]].",
+    "source": "2f972646"
+  },
+  "b1-07-genitive-prepositions/support/1/translation": {
+    "text": "Pendant les vacances, j’ai beaucoup lu.",
+    "source": "21509159"
+  },
+  "b1-07-genitive-prepositions/support/10/explanation": {
+    "text": "La tempête est la cause de l’annulation : [[aufgrund]] (en raison de, formel).",
+    "source": "9abbccef"
+  },
+  "b1-07-genitive-prepositions/support/10/prompt": {
+    "text": "Quelle préposition convient à une annonce officielle ? [[___ des Sturms fährt heute kein Zug.]]",
+    "source": "982e9956"
+  },
+  "b1-07-genitive-prepositions/support/11/explanation": {
+    "text": "malgré : [[trotz]] + Genitiv.",
+    "source": "9a158c52"
+  },
+  "b1-07-genitive-prepositions/support/11/prompt": {
+    "text": "Complète : [[___ des Regens gehen wir spazieren.]] (malgré)",
+    "source": "14ca438c"
+  },
+  "b1-07-genitive-prepositions/support/12/answer": {
+    "text": "pas dans le centre-ville",
+    "source": "c0f3fdec"
+  },
+  "b1-07-genitive-prepositions/support/12/distractors/0": {
+    "text": "dans le centre-ville",
+    "source": "06da8ec7"
+  },
+  "b1-07-genitive-prepositions/support/12/distractors/1": {
+    "text": "près de la gare centrale",
+    "source": "ee811f85"
+  },
+  "b1-07-genitive-prepositions/support/12/explanation": {
+    "text": "[[außerhalb]] veut dire « en dehors de ».",
+    "source": "e213ebae"
+  },
+  "b1-07-genitive-prepositions/support/12/prompt": {
+    "text": "Où habite Tom ?",
+    "source": "6c002d43"
+  },
+  "b1-07-genitive-prepositions/support/13/explanation": {
+    "text": "au lieu de : [[statt]].",
+    "source": "e585e31f"
+  },
+  "b1-07-genitive-prepositions/support/13/translation": {
+    "text": "Aujourd’hui, je prends du poisson à la place de la viande.",
+    "source": "60bcd98a"
+  },
+  "b1-07-genitive-prepositions/support/14/explanation": {
+    "text": "D’abord [[trotz der Müdigkeit]], puis le verbe [[arbeitete]], et la particule [[weiter]] à la fin.",
+    "source": "9972a082"
+  },
+  "b1-07-genitive-prepositions/support/14/translation": {
+    "text": "Malgré la fatigue, il a continué à travailler.",
+    "source": "213460b5"
+  },
+  "b1-07-genitive-prepositions/support/2/explanation": {
+    "text": "Masculin au Genitiv : l’article est [[des]], et le nom prend [[-s]].",
+    "source": "58ec1a65"
+  },
+  "b1-07-genitive-prepositions/support/2/prompt": {
+    "text": "Complète : [[wegen ___]]",
+    "source": "71ed933e"
+  },
+  "b1-07-genitive-prepositions/support/3/explanation": {
+    "text": "[[die Krankheit]] est féminin : on dit [[ihrer Krankheit]].",
+    "source": "8984c363"
+  },
+  "b1-07-genitive-prepositions/support/3/prompt": {
+    "text": "Complète : [[Wegen ___ Krankheit bleibt sie zu Hause.]] (ihr)",
+    "source": "4dc8b84b"
+  },
+  "b1-07-genitive-prepositions/support/4/explanation": {
+    "text": "[[die Woche]] est féminin : [[innerhalb einer Woche]].",
+    "source": "8d64c2e7"
+  },
+  "b1-07-genitive-prepositions/support/4/translation": {
+    "text": "Vous recevrez une réponse dans un délai d’une semaine.",
+    "source": "2a18c539"
+  },
+  "b1-07-genitive-prepositions/support/5/explanation": {
+    "text": "[[statt]] + Genitiv. Ici, la voiture est au neutre singulier : [[das Auto → des Autos]].",
+    "source": "acf7330b"
+  },
+  "b1-07-genitive-prepositions/support/5/prompt": {
+    "text": "Quelle phrase est correcte à l’écrit ?",
+    "source": "bfcd7194"
+  },
+  "b1-07-genitive-prepositions/support/6/explanation": {
+    "text": "[[wegen des Sturms]] est en première position, et le verbe vient après.",
+    "source": "7b0ec5ab"
+  },
+  "b1-07-genitive-prepositions/support/6/translation": {
+    "text": "À cause de la tempête, nous restons à la maison aujourd’hui.",
+    "source": "958f6a32"
+  },
+  "b1-07-genitive-prepositions/support/7/answer": {
+    "text": "malgré",
+    "source": "b661eb2e"
+  },
+  "b1-07-genitive-prepositions/support/7/distractors/0": {
+    "text": "à cause de",
+    "source": "af0b9d04"
+  },
+  "b1-07-genitive-prepositions/support/7/distractors/1": {
+    "text": "pendant",
+    "source": "6fcd5044"
+  },
+  "b1-07-genitive-prepositions/support/7/explanation": {
+    "text": "[[Trotz der Hitze arbeitet er.]] : il travaille malgré la chaleur.",
+    "source": "446f9432"
+  },
+  "b1-07-genitive-prepositions/support/7/prompt": {
+    "text": "Que veut dire [[trotz]] ?",
+    "source": "283e1ac2"
+  },
+  "b1-07-genitive-prepositions/support/8/explanation": {
+    "text": "La cause, c’est la chaleur : [[wegen]].",
+    "source": "76421a07"
+  },
+  "b1-07-genitive-prepositions/support/8/translation": {
+    "text": "Je dors mal à cause de la chaleur.",
+    "source": "dee7bdbd"
+  },
+  "b1-07-genitive-prepositions/support/9/explanation": {
+    "text": "pendant : [[während]].",
+    "source": "64893b8b"
+  },
+  "b1-07-genitive-prepositions/support/9/translation": {
+    "text": "Pendant le film, il est interdit de téléphoner.",
+    "source": "f8832ab5"
+  },
   "b1-07-genitive-prepositions/title": {
     "text": "Perturbations dans les transports : les prépositions avec le génitif",
     "source": "820e2f01"
+  },
+  "word/aufgrund/exampleTranslation": {
+    "text": "En raison de la tempête, le pont reste fermé.",
+    "source": "a12f4c0d"
+  },
+  "word/aufgrund/meaning": {
+    "text": "en raison de (formel)",
+    "source": "514765da"
+  },
+  "word/außerhalb/exampleTranslation": {
+    "text": "L’aéroport est en dehors de la ville.",
+    "source": "ae8436cb"
+  },
+  "word/außerhalb/meaning": {
+    "text": "en dehors de",
+    "source": "f40ccd91"
+  },
+  "word/das Glatteis/exampleTranslation": {
+    "text": "Attention, il y a du verglas sur les routes aujourd’hui !",
+    "source": "e656d535"
+  },
+  "word/das Glatteis/meaning": {
+    "text": "le verglas",
+    "source": "2c86e918"
+  },
+  "word/das Unwetter/exampleTranslation": {
+    "text": "La tempête a duré toute la nuit.",
+    "source": "a9c220cd"
+  },
+  "word/das Unwetter/meaning": {
+    "text": "les intempéries, la violente tempête",
+    "source": "ed15d758"
+  },
+  "word/der Ausfall/exampleTranslation": {
+    "text": "À cause d’une annulation, j’ai dû attendre deux heures.",
+    "source": "388d6dd8"
+  },
+  "word/der Ausfall/meaning": {
+    "text": "la suppression, l’annulation (d’un train)",
+    "source": "63f64520"
+  },
+  "word/der Ersatzbus/exampleTranslation": {
+    "text": "Le bus de remplacement part devant la gare.",
+    "source": "b0ea3c9b"
+  },
+  "word/der Ersatzbus/meaning": {
+    "text": "le bus de remplacement",
+    "source": "31603179"
+  },
+  "word/der Lokführer/exampleTranslation": {
+    "text": "Le conducteur de train attend le feu vert.",
+    "source": "d5cd15a9"
+  },
+  "word/der Lokführer/meaning": {
+    "text": "le conducteur de train",
+    "source": "404505b0"
+  },
+  "word/der Schneefall/exampleTranslation": {
+    "text": "Quand il neige beaucoup, les bus roulent plus lentement.",
+    "source": "9a377a5f"
+  },
+  "word/der Schneefall/meaning": {
+    "text": "la chute de neige",
+    "source": "78f0b43b"
+  },
+  "word/die Signalstörung/exampleTranslation": {
+    "text": "À cause d’une panne de signalisation, le train est arrêté avant la gare.",
+    "source": "1582642f"
+  },
+  "word/die Signalstörung/meaning": {
+    "text": "la panne de signalisation",
+    "source": "0be13133"
+  },
+  "word/die Sperrung/exampleTranslation": {
+    "text": "La fermeture de la route dure jusqu’à vendredi.",
+    "source": "ad840174"
+  },
+  "word/die Sperrung/meaning": {
+    "text": "la fermeture (d’une route, d’une ligne)",
+    "source": "5b73e763"
+  },
+  "word/die Verzögerung/exampleTranslation": {
+    "text": "Il y a malheureusement un retard de dix minutes.",
+    "source": "5ca3a24c"
+  },
+  "word/die Verzögerung/meaning": {
+    "text": "le retard, le contretemps",
+    "source": "02dfbcd1"
+  },
+  "word/die Weiterfahrt/exampleTranslation": {
+    "text": "Le train ne pourra repartir que dans une heure.",
+    "source": "3c469d1e"
+  },
+  "word/die Weiterfahrt/meaning": {
+    "text": "la poursuite du voyage",
+    "source": "f243e9d2"
+  },
+  "word/innerhalb/exampleTranslation": {
+    "text": "Merci de répondre dans un délai d’une semaine.",
+    "source": "0ab674bb"
+  },
+  "word/innerhalb/meaning": {
+    "text": "à l’intérieur de, en l’espace de",
+    "source": "75ede2fa"
+  },
+  "word/statt/exampleTranslation": {
+    "text": "Nous prenons le métro à la place du bus.",
+    "source": "9e560643"
+  },
+  "word/statt/meaning": {
+    "text": "au lieu de, à la place de",
+    "source": "2ccdfcb5"
+  },
+  "word/trotz/exampleTranslation": {
+    "text": "Malgré les embouteillages, nous sommes arrivés à l’heure.",
+    "source": "fff5a43d"
+  },
+  "word/trotz/meaning": {
+    "text": "malgré",
+    "source": "b661eb2e"
+  },
+  "word/voraussichtlich/exampleTranslation": {
+    "text": "Le train arrivera probablement à neuf heures.",
+    "source": "f9cbd5f9"
+  },
+  "word/voraussichtlich/meaning": {
+    "text": "selon les prévisions, probablement",
+    "source": "05cecdcf"
+  },
+  "word/wegen/exampleTranslation": {
+    "text": "À cause des travaux, nous prenons un autre chemin.",
+    "source": "f645cb82"
+  },
+  "word/wegen/meaning": {
+    "text": "à cause de",
+    "source": "af0b9d04"
+  },
+  "word/während/exampleTranslation": {
+    "text": "J’ai beaucoup dormi pendant le voyage.",
+    "source": "93998c73"
+  },
+  "word/während/meaning": {
+    "text": "pendant",
+    "source": "6fcd5044"
   }
 }
