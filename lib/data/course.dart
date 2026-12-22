@@ -237,8 +237,11 @@ import 'lessons/b2_subjective_sollen_wollen.dart';
 import 'lessons/b2_temporal_clauses.dart';
 import 'lessons/b2_unreal_consequence.dart';
 import 'lessons/b2_verbs_prep_two.dart';
+import 'lessons/c1_academic_style.dart';
 import 'lessons/c1_apposition_complex.dart';
+import 'lessons/c1_cause_effect_science.dart';
 import 'lessons/c1_collocations.dart';
+import 'lessons/c1_defining_classifying.dart';
 import 'lessons/c1_ellipsis.dart';
 import 'lessons/c1_euphemisms.dart';
 import 'lessons/c1_functional_verb_advanced.dart';
@@ -254,10 +257,12 @@ import 'lessons/c1_let_alone.dart';
 import 'lessons/c1_long_sentences.dart';
 import 'lessons/c1_multi_part_attributes.dart';
 import 'lessons/c1_nominal_style_complex.dart';
+import 'lessons/c1_numbers_data_language.dart';
 import 'lessons/c1_participial_clauses.dart';
 import 'lessons/c1_particles_advanced.dart';
 import 'lessons/c1_politeness_conflict.dart';
 import 'lessons/c1_punctuation.dart';
+import 'lessons/c1_quoting_sources.dart';
 import 'lessons/c1_rare_genitive_prepositions.dart';
 import 'lessons/c1_rare_relatives.dart';
 import 'lessons/c1_register_youth_slang.dart';
@@ -642,6 +647,11 @@ abstract final class Course {
         c1RegisterYouthSlang,
         c1ParticlesAdvanced,
         c1PolitenessConflict,
+        c1AcademicStyle,
+        c1QuotingSources,
+        c1DefiningClassifying,
+        c1CauseEffectScience,
+        c1NumbersDataLanguage,
       ],
     ),
   ];
