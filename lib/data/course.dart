@@ -193,7 +193,11 @@ import 'lessons/b2_nominal_conditional.dart';
 import 'lessons/b2_nominal_temporal.dart';
 import 'lessons/b2_noun_verb_two.dart';
 import 'lessons/b2_passive_all_tenses.dart';
+import 'lessons/b2_prefixes_be_ent_er.dart';
+import 'lessons/b2_prefixes_variable.dart';
+import 'lessons/b2_prefixes_ver_zer_miss.dart';
 import 'lessons/b2_receive_passive.dart';
+import 'lessons/b2_reflexive_dative.dart';
 import 'lessons/b2_reported_questions.dart';
 import 'lessons/b2_reported_substitutes.dart';
 import 'lessons/b2_sein_zu.dart';
@@ -201,6 +205,7 @@ import 'lessons/b2_subjective_past.dart';
 import 'lessons/b2_subjective_sollen_wollen.dart';
 import 'lessons/b2_temporal_clauses.dart';
 import 'lessons/b2_unreal_consequence.dart';
+import 'lessons/b2_verbs_prep_two.dart';
 
 /// تعريف مستوى بلا تقدّم (التقدّم يتحسب في ProgressController).
 class LevelDefinition {
@@ -490,6 +495,11 @@ abstract final class Course {
         b2GeneralizingRelative,
         b2Apposition,
         b2AdjectivesCases,
+        b2PrefixesBeEntEr,
+        b2PrefixesVerZerMiss,
+        b2PrefixesVariable,
+        b2VerbsPrepTwo,
+        b2ReflexiveDative,
       ],
     ),
     LevelDefinition(
