@@ -1,0 +1,390 @@
+{
+  "b2-39-negation/examples/0/translation": {
+    "text": "Il ne m’a pas rendu le livre.",
+    "source": "7cc3750d"
+  },
+  "b2-39-negation/examples/1/translation": {
+    "text": "Tout le monde n’était pas d’accord.",
+    "source": "2db05943"
+  },
+  "b2-39-negation/examples/2/translation": {
+    "text": "On ne parle en aucun cas de cela à table.",
+    "source": "974a60a2"
+  },
+  "b2-39-negation/examples/3/translation": {
+    "text": "J’ai à peine pu dormir.",
+    "source": "2682ca87"
+  },
+  "b2-39-negation/examples/4/translation": {
+    "text": "Sa question était déplacée.",
+    "source": "3792ec1b"
+  },
+  "b2-39-negation/exercises/0/explanation": {
+    "text": "[[nicht]] devant le Partizip II.",
+    "source": "0c84dc94"
+  },
+  "b2-39-negation/exercises/0/prompt": {
+    "text": "Mets toute la phrase à la forme négative :",
+    "source": "f0e6751c"
+  },
+  "b2-39-negation/exercises/1/explanation": {
+    "text": "On nie seulement [[am Montag]], avec [[nicht]] juste devant.",
+    "source": "3a958d27"
+  },
+  "b2-39-negation/exercises/1/translation": {
+    "text": "Je ne viens pas lundi, mais mardi.",
+    "source": "b75e1126"
+  },
+  "b2-39-negation/exercises/2/explanation": {
+    "text": "La négation du lieu : [[nirgendwo]].",
+    "source": "338ca9a2"
+  },
+  "b2-39-negation/exercises/2/translation": {
+    "text": "Je n’ai trouvé mes lunettes nulle part.",
+    "source": "a6782713"
+  },
+  "b2-39-negation/exercises/3/explanation": {
+    "text": "[[keineswegs]] se place devant l’adjectif [[einfach]].",
+    "source": "7bfdfb40"
+  },
+  "b2-39-negation/exercises/3/translation": {
+    "text": "Cette question n’est pas du tout simple.",
+    "source": "7332c17e"
+  },
+  "b2-39-negation/exercises/4/explanation": {
+    "text": "Le préfixe [[un-]] donne le contraire.",
+    "source": "f0f5dca5"
+  },
+  "b2-39-negation/exercises/4/prompt": {
+    "text": "Écris le contraire avec un préfixe : [[höflich → ___]]",
+    "source": "c2b44bab"
+  },
+  "b2-39-negation/quiz/0/prompt": {
+    "text": "Mets toute la phrase à la forme négative :",
+    "source": "f0e6751c"
+  },
+  "b2-39-negation/quiz/1/translation": {
+    "text": "Ce n’est pas Tim qui a appelé, mais Tom.",
+    "source": "7b9e2f8a"
+  },
+  "b2-39-negation/quiz/2/translation": {
+    "text": "Je ne l’oublierai jamais !",
+    "source": "c6fccb75"
+  },
+  "b2-39-negation/quiz/3/prompt": {
+    "text": "Quel est le contraire de [[tolerant]] ?",
+    "source": "4d1f9b54"
+  },
+  "b2-39-negation/quiz/4/translation": {
+    "text": "Nous n’avons pas acheté la maison.",
+    "source": "3efd23d1"
+  },
+  "b2-39-negation/sections/0/body": {
+    "text": "[[nicht]] se place vers la fin : après l’objet, et devant la seconde partie du verbe, devant l’adjectif, devant le lieu ou la préposition :",
+    "source": "3d791386"
+  },
+  "b2-39-negation/sections/0/phrases/0/translation": {
+    "text": "Je ne connais pas cet homme.",
+    "source": "4f3d7541"
+  },
+  "b2-39-negation/sections/0/phrases/1/translation": {
+    "text": "Je ne le savais pas.",
+    "source": "a3594750"
+  },
+  "b2-39-negation/sections/0/phrases/2/translation": {
+    "text": "Ce n’est pas exact. Il n’habite pas ici.",
+    "source": "aaddb134"
+  },
+  "b2-39-negation/sections/0/title": {
+    "text": "Nier toute la phrase",
+    "source": "bc43a5f5"
+  },
+  "b2-39-negation/sections/1/body": {
+    "text": "[[nicht]] juste devant le mot, souvent suivi de [[sondern]] :",
+    "source": "3ac89d42"
+  },
+  "b2-39-negation/sections/1/phrases/0/translation": {
+    "text": "Ce n’est pas lui qui vient, mais elle.",
+    "source": "e6d6506f"
+  },
+  "b2-39-negation/sections/1/phrases/1/translation": {
+    "text": "Nous ne nous voyons pas aujourd’hui, mais demain.",
+    "source": "5ca00ff9"
+  },
+  "b2-39-negation/sections/1/title": {
+    "text": "Nier un seul mot",
+    "source": "285cd79a"
+  },
+  "b2-39-negation/sections/2/body": {
+    "text": "[[niemals]] (jamais) · [[nirgends / nirgendwo]] (nulle part) · [[keinesfalls]] (en aucun cas) · [[keineswegs]] (pas du tout) · [[kaum]] (à peine) :",
+    "source": "d0fe8e22"
+  },
+  "b2-39-negation/sections/2/phrases/0/translation": {
+    "text": "Ce n’est pas du tout sûr.",
+    "source": "3dfbabce"
+  },
+  "b2-39-negation/sections/2/phrases/1/translation": {
+    "text": "Je ne l’ai vu nulle part.",
+    "source": "8b9a3c43"
+  },
+  "b2-39-negation/sections/2/title": {
+    "text": "D’autres mots de négation",
+    "source": "cc00309d"
+  },
+  "b2-39-negation/sections/3/body": {
+    "text": "[[un-]] · [[miss-]] · [[in-]] · [[a-]] au début, et [[-los]] et [[-frei]] à la fin :",
+    "source": "284b9cf7"
+  },
+  "b2-39-negation/sections/3/phrases/0/translation": {
+    "text": "impossible, intolérant, atypique, au chômage, sans sucre",
+    "source": "07a6fe73"
+  },
+  "b2-39-negation/sections/3/title": {
+    "text": "Les préfixes et les suffixes",
+    "source": "0e0f9b87"
+  },
+  "b2-39-negation/support/0/explanation": {
+    "text": "La négation de la phrase : [[nicht]] devant l’infinitif.",
+    "source": "7544c890"
+  },
+  "b2-39-negation/support/0/translation": {
+    "text": "Elle ne peut pas venir aujourd’hui.",
+    "source": "e0e4ada1"
+  },
+  "b2-39-negation/support/1/explanation": {
+    "text": "[[nicht]] devant l’adjectif.",
+    "source": "df7f213d"
+  },
+  "b2-39-negation/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-39-negation/support/10/explanation": {
+    "text": "[[niemals]] = jamais, plus fort que [[nie]].",
+    "source": "0f969bb8"
+  },
+  "b2-39-negation/support/10/prompt": {
+    "text": "Complète avec un mot qui nie le temps, commence par [[nie]] et se termine par [[-s]] : [[Ich war noch ___ in Japan.]]",
+    "source": "15e97cd3"
+  },
+  "b2-39-negation/support/11/explanation": {
+    "text": "Le suffixe [[-los]] = sans.",
+    "source": "2eb6fcef"
+  },
+  "b2-39-negation/support/11/translation": {
+    "text": "Il n’a pas de travail. Il est au chômage.",
+    "source": "a54e6f76"
+  },
+  "b2-39-negation/support/12/explanation": {
+    "text": "Le suffixe [[-frei]] = exempt de.",
+    "source": "5568824a"
+  },
+  "b2-39-negation/support/12/prompt": {
+    "text": "Quel mot veut dire « sans alcool » ?",
+    "source": "5efa8d16"
+  },
+  "b2-39-negation/support/13/explanation": {
+    "text": "Avec la plupart des adjectifs allemands : [[un-]].",
+    "source": "f6df5a56"
+  },
+  "b2-39-negation/support/13/prompt": {
+    "text": "Écris le contraire avec un préfixe : [[möglich → ___]]",
+    "source": "42cc0d3d"
+  },
+  "b2-39-negation/support/14/explanation": {
+    "text": "[[il-]] est une forme de [[in-]] devant [[l]] : [[illegal]] = illégal.",
+    "source": "539b8db2"
+  },
+  "b2-39-negation/support/14/prompt": {
+    "text": "Quel mot contient une négation ?",
+    "source": "ce0bd996"
+  },
+  "b2-39-negation/support/2/explanation": {
+    "text": "[[nicht]] à la fin de la phrase, après l’objet.",
+    "source": "84af9ea0"
+  },
+  "b2-39-negation/support/2/translation": {
+    "text": "Je ne comprends pas ce texte.",
+    "source": "b9407e8d"
+  },
+  "b2-39-negation/support/3/explanation": {
+    "text": "[[nicht]] devant le Partizip II.",
+    "source": "0c84dc94"
+  },
+  "b2-39-negation/support/3/prompt": {
+    "text": "Complète avec un seul mot : [[Er hat ___ angerufen.]] (négation simple de la phrase)",
+    "source": "f9660b15"
+  },
+  "b2-39-negation/support/4/explanation": {
+    "text": "[[nicht]] juste devant [[ich]].",
+    "source": "74fc5096"
+  },
+  "b2-39-negation/support/4/prompt": {
+    "text": "Que nie-t-on ici ?",
+    "source": "0f1437a5"
+  },
+  "b2-39-negation/support/5/explanation": {
+    "text": "Après la négation d’un seul mot : [[sondern]].",
+    "source": "fc3b5d33"
+  },
+  "b2-39-negation/support/5/translation": {
+    "text": "Elle ne boit pas de thé, mais du café.",
+    "source": "7d7958b0"
+  },
+  "b2-39-negation/support/6/explanation": {
+    "text": "[[nicht]] juste devant [[nach Rom]].",
+    "source": "8549a0bc"
+  },
+  "b2-39-negation/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-39-negation/support/7/explanation": {
+    "text": "Une négation forte dans un avertissement : [[keinesfalls]].",
+    "source": "bd82aef9"
+  },
+  "b2-39-negation/support/7/translation": {
+    "text": "N’ouvrez la porte en aucun cas !",
+    "source": "c4cfa169"
+  },
+  "b2-39-negation/support/8/explanation": {
+    "text": "[[kaum]] = à peine.",
+    "source": "11bfc71a"
+  },
+  "b2-39-negation/support/8/translation": {
+    "text": "Il y avait tant de bruit que je le comprenais à peine.",
+    "source": "b4cccf7e"
+  },
+  "b2-39-negation/support/9/explanation": {
+    "text": "[[nirgends = nirgendwo]] : nulle part.",
+    "source": "da36e4ca"
+  },
+  "b2-39-negation/support/9/prompt": {
+    "text": "Que veut dire [[nirgends]] ?",
+    "source": "9c6faa13"
+  },
+  "b2-39-negation/title": {
+    "text": "La négation et la place de nicht",
+    "source": "8f80c4d2"
+  },
+  "word/angebracht/exampleTranslation": {
+    "text": "Un peu de critique serait approprié.",
+    "source": "9aaede13"
+  },
+  "word/angebracht/meaning": {
+    "text": "approprié, opportun",
+    "source": "007fa1bb"
+  },
+  "word/das Fehlverhalten/exampleTranslation": {
+    "text": "Il s’est excusé de son comportement.",
+    "source": "63fbae91"
+  },
+  "word/das Fehlverhalten/meaning": {
+    "text": "le comportement fautif",
+    "source": "0a2e72d8"
+  },
+  "word/das Tabu/exampleTranslation": {
+    "text": "Parler d’argent est un tabou ici.",
+    "source": "5eeda768"
+  },
+  "word/das Tabu/meaning": {
+    "text": "le tabou",
+    "source": "0e53554e"
+  },
+  "word/der Anstand/exampleTranslation": {
+    "text": "Par politesse, il n’a rien dit.",
+    "source": "4c734060"
+  },
+  "word/der Anstand/meaning": {
+    "text": "la décence, la bienséance",
+    "source": "cafc105b"
+  },
+  "word/die Hemmung/exampleTranslation": {
+    "text": "Il n’ose pas parler allemand.",
+    "source": "d46ceb6d"
+  },
+  "word/die Hemmung/meaning": {
+    "text": "l’inhibition, la gêne",
+    "source": "2577c522"
+  },
+  "word/die Umgangsform/exampleTranslation": {
+    "text": "Les bonnes manières s’apprennent à la maison.",
+    "source": "77d17218"
+  },
+  "word/die Umgangsform/meaning": {
+    "text": "les bonnes manières, le savoir-vivre",
+    "source": "5d0fd8a2"
+  },
+  "word/hemmungslos/exampleTranslation": {
+    "text": "Elle a ri sans retenue en regardant le film.",
+    "source": "046f6dfb"
+  },
+  "word/hemmungslos/meaning": {
+    "text": "sans retenue",
+    "source": "3fc7123f"
+  },
+  "word/keinesfalls/exampleTranslation": {
+    "text": "Tu ne dois en aucun cas y aller seul.",
+    "source": "4cd8b260"
+  },
+  "word/keinesfalls/meaning": {
+    "text": "en aucun cas",
+    "source": "42ba842e"
+  },
+  "word/keineswegs/exampleTranslation": {
+    "text": "L’examen n’était pas du tout facile.",
+    "source": "d6c17c7c"
+  },
+  "word/keineswegs/meaning": {
+    "text": "pas du tout, nullement",
+    "source": "3922c81b"
+  },
+  "word/niemals/exampleTranslation": {
+    "text": "Je ne dirais jamais une chose pareille.",
+    "source": "602a58c3"
+  },
+  "word/niemals/meaning": {
+    "text": "jamais",
+    "source": "2428990a"
+  },
+  "word/nirgendwo/exampleTranslation": {
+    "text": "Nulle part je ne me sens aussi bien qu’ici.",
+    "source": "d344c902"
+  },
+  "word/nirgendwo/meaning": {
+    "text": "nulle part",
+    "source": "8f60a55c"
+  },
+  "word/tabuisieren/exampleTranslation": {
+    "text": "Pour beaucoup de familles, la mort est un sujet tabou.",
+    "source": "86727278"
+  },
+  "word/tabuisieren/meaning": {
+    "text": "faire (de qqch.) un tabou",
+    "source": "8a4d32d7"
+  },
+  "word/unangebracht/exampleTranslation": {
+    "text": "Ta blague était déplacée ici.",
+    "source": "bec0fb40"
+  },
+  "word/unangebracht/meaning": {
+    "text": "déplacé (dans cette situation)",
+    "source": "0a82ea0f"
+  },
+  "word/unsittlich/exampleTranslation": {
+    "text": "Autrefois, c’était considéré comme immoral.",
+    "source": "4b1d7dc5"
+  },
+  "word/unsittlich/meaning": {
+    "text": "immoral, contraire aux bonnes mœurs",
+    "source": "38e1a57b"
+  },
+  "word/verpönt/exampleTranslation": {
+    "text": "Téléphoner à voix haute est mal vu dans le train.",
+    "source": "df4f38c9"
+  },
+  "word/verpönt/meaning": {
+    "text": "mal vu (par la société)",
+    "source": "6882062e"
+  }
+}

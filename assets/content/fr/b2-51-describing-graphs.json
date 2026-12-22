@@ -1,0 +1,410 @@
+{
+  "b2-51-describing-graphs/examples/0/translation": {
+    "text": "Le diagramme montre l’évolution de la population.",
+    "source": "5386fc89"
+  },
+  "b2-51-describing-graphs/examples/1/translation": {
+    "text": "Le nombre d’habitants est passé de 2000 à 1500.",
+    "source": "7a24b97b"
+  },
+  "b2-51-describing-graphs/examples/2/translation": {
+    "text": "Ce sont les familles avec un enfant qui représentent la plus grande part.",
+    "source": "d039e8ff"
+  },
+  "b2-51-describing-graphs/examples/3/translation": {
+    "text": "La consommation a diminué d’un tiers.",
+    "source": "e85542ac"
+  },
+  "b2-51-describing-graphs/examples/4/translation": {
+    "text": "En moyenne, nous lisons 20 minutes par jour.",
+    "source": "32068f1f"
+  },
+  "b2-51-describing-graphs/exercises/0/explanation": {
+    "text": "La différence entre les deux chiffres : [[um]].",
+    "source": "d4a955d1"
+  },
+  "b2-51-describing-graphs/exercises/0/translation": {
+    "text": "Le nombre est passé de 100 à 120. Il a donc augmenté de 20.",
+    "source": "2aa81124"
+  },
+  "b2-51-describing-graphs/exercises/1/explanation": {
+    "text": "De 50 à 100 : deux fois plus, donc [[sich verdoppeln]].",
+    "source": "1c3b51a1"
+  },
+  "b2-51-describing-graphs/exercises/1/translation": {
+    "text": "En 2010, il y en avait 50, aujourd’hui 100. Le nombre a doublé.",
+    "source": "6f5ea13b"
+  },
+  "b2-51-describing-graphs/exercises/2/explanation": {
+    "text": "Dans l’introduction, on indique le sujet du graphique, sans donner d’avis.",
+    "source": "305eabb9"
+  },
+  "b2-51-describing-graphs/exercises/2/prompt": {
+    "text": "Quelle phrase convient à l’introduction ?",
+    "source": "b3b4eb2b"
+  },
+  "b2-51-describing-graphs/exercises/3/explanation": {
+    "text": "Le verbe [[stammen]] en deuxième, puis la source avec [[aus]] + Dativ.",
+    "source": "926338e0"
+  },
+  "b2-51-describing-graphs/exercises/3/translation": {
+    "text": "Les données proviennent d’une étude récente.",
+    "source": "5a0e724a"
+  },
+  "b2-51-describing-graphs/exercises/4/explanation": {
+    "text": "Le début avec [[von]] et la fin avec [[auf]].",
+    "source": "b385eef9"
+  },
+  "b2-51-describing-graphs/exercises/4/prompt": {
+    "text": "Complète avec une préposition : [[Der Preis fiel von 80 ___ 60 Euro.]]",
+    "source": "7fb54157"
+  },
+  "b2-51-describing-graphs/quiz/0/translation": {
+    "text": "Avant, il y en avait 300, aujourd’hui 500. Le nombre est passé à 500.",
+    "source": "9369e30d"
+  },
+  "b2-51-describing-graphs/quiz/1/prompt": {
+    "text": "Quel est le contraire de [[zunehmen]] ?",
+    "source": "bf5c0cd5"
+  },
+  "b2-51-describing-graphs/quiz/2/translation": {
+    "text": "À Bonn, il y en a 40, à Cologne 80. Il y en a deux fois plus à Cologne qu’à Bonn.",
+    "source": "acfb1347"
+  },
+  "b2-51-describing-graphs/quiz/3/translation": {
+    "text": "Le graphique montre l’évolution des loyers.",
+    "source": "566a9eb0"
+  },
+  "b2-51-describing-graphs/quiz/4/translation": {
+    "text": "Par rapport à l’année précédente, les prix sont restés les mêmes.",
+    "source": "bd5251f3"
+  },
+  "b2-51-describing-graphs/sections/0/body": {
+    "text": "On indique d’abord le sujet du graphique, puis la source des données :",
+    "source": "d850840c"
+  },
+  "b2-51-describing-graphs/sections/0/phrases/0/translation": {
+    "text": "Le graphique montre combien de personnes vivent seules.",
+    "source": "aa6634b0"
+  },
+  "b2-51-describing-graphs/sections/0/phrases/1/translation": {
+    "text": "Les données datent de 2020.",
+    "source": "d4ae31f3"
+  },
+  "b2-51-describing-graphs/sections/0/title": {
+    "text": "L’introduction : le sujet et la source",
+    "source": "04566cd7"
+  },
+  "b2-51-describing-graphs/sections/1/body": {
+    "text": "[[um]] donne la différence, [[auf]] donne le résultat final, et [[von … auf]] le début et la fin :",
+    "source": "3703f070"
+  },
+  "b2-51-describing-graphs/sections/1/phrases/0/translation": {
+    "text": "Le nombre a augmenté de 10 pour cent.",
+    "source": "af4cfbd9"
+  },
+  "b2-51-describing-graphs/sections/1/phrases/1/translation": {
+    "text": "Le nombre est passé à 500.",
+    "source": "6ba3db7c"
+  },
+  "b2-51-describing-graphs/sections/1/phrases/2/translation": {
+    "text": "La part est passée de 30 à 20 pour cent.",
+    "source": "e67c0fc8"
+  },
+  "b2-51-describing-graphs/sections/1/title": {
+    "text": "L’évolution : um ou auf ?",
+    "source": "a4ba2c68"
+  },
+  "b2-51-describing-graphs/sections/2/phrases/0/translation": {
+    "text": "Le nombre de cyclistes a doublé.",
+    "source": "4f9a5b27"
+  },
+  "b2-51-describing-graphs/sections/2/phrases/1/translation": {
+    "text": "Le prix est resté le même.",
+    "source": "b9e5784c"
+  },
+  "b2-51-describing-graphs/sections/2/title": {
+    "text": "D’autres verbes pour l’évolution",
+    "source": "5f7df220"
+  },
+  "b2-51-describing-graphs/sections/3/phrases/0/translation": {
+    "text": "Il y a deux fois plus d’habitants en ville qu’à la campagne.",
+    "source": "1458d28a"
+  },
+  "b2-51-describing-graphs/sections/3/phrases/1/translation": {
+    "text": "Par rapport à l’année précédente, il y a moins d’accidents.",
+    "source": "47e4dd46"
+  },
+  "b2-51-describing-graphs/sections/3/title": {
+    "text": "La comparaison",
+    "source": "8afe086e"
+  },
+  "b2-51-describing-graphs/support/0/explanation": {
+    "text": "La différence : [[um zwei Euro]].",
+    "source": "29d1fb8d"
+  },
+  "b2-51-describing-graphs/support/0/translation": {
+    "text": "Avant, ça coûtait 10 euros, maintenant 12. Le prix a augmenté de deux euros.",
+    "source": "bd537379"
+  },
+  "b2-51-describing-graphs/support/1/explanation": {
+    "text": "Le début avec [[von]] et la fin avec [[auf]].",
+    "source": "a64a8add"
+  },
+  "b2-51-describing-graphs/support/1/prompt": {
+    "text": "Complète avec une préposition : [[Der Anteil stieg ___ 20 auf 25 Prozent.]]",
+    "source": "53b55d84"
+  },
+  "b2-51-describing-graphs/support/10/explanation": {
+    "text": "[[den Anteil haben]] : un objet à l’Akkusativ, et le sujet est [[das Auto]].",
+    "source": "451d6629"
+  },
+  "b2-51-describing-graphs/support/10/translation": {
+    "text": "C’est la voiture qui a la plus grande part, avec 60 pour cent.",
+    "source": "2778588d"
+  },
+  "b2-51-describing-graphs/support/11/explanation": {
+    "text": "On décrit seulement les données, sans histoires personnelles.",
+    "source": "a4ca5cbf"
+  },
+  "b2-51-describing-graphs/support/11/prompt": {
+    "text": "Quelle phrase n’a pas sa place dans la description d’un graphique ?",
+    "source": "beae45d1"
+  },
+  "b2-51-describing-graphs/support/12/explanation": {
+    "text": "La source avec [[stammen aus]].",
+    "source": "b2f0e4eb"
+  },
+  "b2-51-describing-graphs/support/12/translation": {
+    "text": "Les données proviennent d’une enquête auprès de 1000 personnes.",
+    "source": "4c5d6085"
+  },
+  "b2-51-describing-graphs/support/13/explanation": {
+    "text": "La phrase habituelle : [[Die Grafik zeigt …]]",
+    "source": "7bde1e02"
+  },
+  "b2-51-describing-graphs/support/13/prompt": {
+    "text": "Complète avec un verbe : [[Die Grafik ___, wie alt die Menschen werden.]] (montre)",
+    "source": "2459e201"
+  },
+  "b2-51-describing-graphs/support/14/answer": {
+    "text": "le sujet et la source",
+    "source": "98402cac"
+  },
+  "b2-51-describing-graphs/support/14/distractors/0": {
+    "text": "notre avis personnel",
+    "source": "ae8ab0d0"
+  },
+  "b2-51-describing-graphs/support/14/distractors/1": {
+    "text": "le chiffre le plus petit",
+    "source": "828a1ad4"
+  },
+  "b2-51-describing-graphs/support/14/explanation": {
+    "text": "L’introduction : le sujet, puis la source, puis les détails.",
+    "source": "693e454a"
+  },
+  "b2-51-describing-graphs/support/14/prompt": {
+    "text": "Qu’indique-t-on en premier ?",
+    "source": "a38bc4de"
+  },
+  "b2-51-describing-graphs/support/2/answer": {
+    "text": "la différence est de 50",
+    "source": "3b0cec9d"
+  },
+  "b2-51-describing-graphs/support/2/distractors/0": {
+    "text": "le nombre est maintenant de 50",
+    "source": "1df4d6f1"
+  },
+  "b2-51-describing-graphs/support/2/distractors/1": {
+    "text": "le nombre était de 50 au début",
+    "source": "88af3904"
+  },
+  "b2-51-describing-graphs/support/2/explanation": {
+    "text": "[[um]] donne seulement la différence.",
+    "source": "c5cea45a"
+  },
+  "b2-51-describing-graphs/support/2/prompt": {
+    "text": "Que nous apprend cette phrase ?",
+    "source": "2495f678"
+  },
+  "b2-51-describing-graphs/support/3/explanation": {
+    "text": "[[auf]] donne le résultat final.",
+    "source": "7bbe9319"
+  },
+  "b2-51-describing-graphs/support/3/translation": {
+    "text": "Le chiffre d’affaires est tombé à deux millions d’euros.",
+    "source": "628efcb8"
+  },
+  "b2-51-describing-graphs/support/4/explanation": {
+    "text": "Pas de changement : [[gleich bleiben]].",
+    "source": "505ba1f9"
+  },
+  "b2-51-describing-graphs/support/4/translation": {
+    "text": "2015 : 30 pour cent, 2020 : 30 pour cent. La part est restée la même.",
+    "source": "7306b260"
+  },
+  "b2-51-describing-graphs/support/5/explanation": {
+    "text": "Le contraire de [[wachsen]] est [[schrumpfen]].",
+    "source": "9d2caa9e"
+  },
+  "b2-51-describing-graphs/support/5/translation": {
+    "text": "Le village a de moins en moins d’habitants. Il se dépeuple.",
+    "source": "89eaefd0"
+  },
+  "b2-51-describing-graphs/support/6/explanation": {
+    "text": "[[zunehmen]] = augmenter.",
+    "source": "46cf5508"
+  },
+  "b2-51-describing-graphs/support/6/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-51-describing-graphs/support/7/explanation": {
+    "text": "[[ver-]] est inséparable, donc sans [[ge-]].",
+    "source": "889e573e"
+  },
+  "b2-51-describing-graphs/support/7/prompt": {
+    "text": "Complète avec le Partizip II de [[sich verdoppeln]] : [[Die Kosten haben sich ___.]]",
+    "source": "6b6785c0"
+  },
+  "b2-51-describing-graphs/support/8/explanation": {
+    "text": "5 est la moitié de 10 : [[halb so viele wie]].",
+    "source": "100581dc"
+  },
+  "b2-51-describing-graphs/support/8/translation": {
+    "text": "Tim lit 10 livres, Eva 5. Eva lit deux fois moins de livres que Tim.",
+    "source": "aa79f1e6"
+  },
+  "b2-51-describing-graphs/support/9/explanation": {
+    "text": "Après le Komparativ [[mehr]], on utilise [[als]].",
+    "source": "3700cfe5"
+  },
+  "b2-51-describing-graphs/support/9/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-51-describing-graphs/title": {
+    "text": "Décrire un graphique",
+    "source": "ee502c97"
+  },
+  "word/das Diagramm/exampleTranslation": {
+    "text": "Le diagramme se trouve à la page douze.",
+    "source": "5aff62e3"
+  },
+  "word/das Diagramm/meaning": {
+    "text": "le diagramme",
+    "source": "d7af11f3"
+  },
+  "word/das Kreisdiagramm/exampleTranslation": {
+    "text": "Sur le diagramme circulaire, on voit bien les parts.",
+    "source": "60d30da6"
+  },
+  "word/das Kreisdiagramm/meaning": {
+    "text": "le diagramme circulaire, le camembert",
+    "source": "1bfd6f93"
+  },
+  "word/das Säulendiagramm/exampleTranslation": {
+    "text": "Le diagramme en bâtons a cinq colonnes.",
+    "source": "e0384a90"
+  },
+  "word/das Säulendiagramm/meaning": {
+    "text": "le diagramme en bâtons",
+    "source": "ba50292b"
+  },
+  "word/der Anteil/exampleTranslation": {
+    "text": "La part des femmes est de 40 pour cent.",
+    "source": "e1b88cb1"
+  },
+  "word/der Anteil/meaning": {
+    "text": "la part, la proportion",
+    "source": "cb84c448"
+  },
+  "word/der Durchschnitt/exampleTranslation": {
+    "text": "Notre école est au-dessus de la moyenne.",
+    "source": "45b0032f"
+  },
+  "word/der Durchschnitt/meaning": {
+    "text": "la moyenne",
+    "source": "83cbc108"
+  },
+  "word/der Schwerpunkt/exampleTranslation": {
+    "text": "Le cours met l’accent sur l’oral.",
+    "source": "5a733d47"
+  },
+  "word/der Schwerpunkt/meaning": {
+    "text": "le point central, l’accent (mis sur)",
+    "source": "121caa52"
+  },
+  "word/die Abnahme/exampleTranslation": {
+    "text": "La diminution du nombre d’abeilles est un problème.",
+    "source": "d2fd4d8f"
+  },
+  "word/die Abnahme/meaning": {
+    "text": "la diminution",
+    "source": "c259921c"
+  },
+  "word/die Grafik/exampleTranslation": {
+    "text": "Le graphique compare trois pays.",
+    "source": "469e60f1"
+  },
+  "word/die Grafik/meaning": {
+    "text": "le graphique",
+    "source": "9f33e6f5"
+  },
+  "word/die Statistik/exampleTranslation": {
+    "text": "D’après les statistiques, il y a moins d’accidents.",
+    "source": "99fceaa2"
+  },
+  "word/die Statistik/meaning": {
+    "text": "la statistique",
+    "source": "f3c3f7b9"
+  },
+  "word/die Verdopplung/exampleTranslation": {
+    "text": "Un doublement du nombre est improbable.",
+    "source": "17d4ab3c"
+  },
+  "word/die Verdopplung/meaning": {
+    "text": "le doublement",
+    "source": "274f34be"
+  },
+  "word/die Zunahme/exampleTranslation": {
+    "text": "L’augmentation du trafic rend beaucoup de gens malades.",
+    "source": "79c80b17"
+  },
+  "word/die Zunahme/meaning": {
+    "text": "l’augmentation",
+    "source": "66e5ab0b"
+  },
+  "word/durchschnittlich/exampleTranslation": {
+    "text": "Il dort en moyenne sept heures.",
+    "source": "cc47766e"
+  },
+  "word/durchschnittlich/meaning": {
+    "text": "en moyenne",
+    "source": "93787f5c"
+  },
+  "word/schrumpfen/exampleTranslation": {
+    "text": "La population du village diminue.",
+    "source": "aa352455"
+  },
+  "word/schrumpfen/meaning": {
+    "text": "diminuer, se réduire",
+    "source": "f8cdad57"
+  },
+  "word/sich verdoppeln/exampleTranslation": {
+    "text": "Les prix ont doublé depuis 2005.",
+    "source": "f2625c0c"
+  },
+  "word/sich verdoppeln/meaning": {
+    "text": "doubler (être multiplié par deux)",
+    "source": "b800c1da"
+  },
+  "word/veranschaulichen/exampleTranslation": {
+    "text": "Un exemple illustre la règle.",
+    "source": "7098c306"
+  },
+  "word/veranschaulichen/meaning": {
+    "text": "illustrer",
+    "source": "880441bc"
+  }
+}

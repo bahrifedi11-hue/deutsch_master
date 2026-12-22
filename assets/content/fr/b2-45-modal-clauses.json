@@ -1,0 +1,382 @@
+{
+  "b2-45-modal-clauses/examples/0/translation": {
+    "text": "Elle fait des économies en cuisinant elle-même.",
+    "source": "73e8c147"
+  },
+  "b2-45-modal-clauses/examples/1/translation": {
+    "text": "Comme le lait est réfrigéré, il reste frais plus longtemps.",
+    "source": "dbcda548"
+  },
+  "b2-45-modal-clauses/examples/2/translation": {
+    "text": "L’entreprise a changé la recette sans que les clients le sachent.",
+    "source": "cb485d20"
+  },
+  "b2-45-modal-clauses/examples/3/translation": {
+    "text": "La cuisson détruit beaucoup de bactéries.",
+    "source": "9efda102"
+  },
+  "b2-45-modal-clauses/examples/4/translation": {
+    "text": "Il avait si faim qu’il a mangé trois assiettes.",
+    "source": "56d2a6d4"
+  },
+  "b2-45-modal-clauses/exercises/0/explanation": {
+    "text": "On dit comment on fait la chose : [[indem]].",
+    "source": "8048d16a"
+  },
+  "b2-45-modal-clauses/exercises/0/translation": {
+    "text": "On peut économiser de l’énergie en éteignant la lumière.",
+    "source": "c5116d57"
+  },
+  "b2-45-modal-clauses/exercises/1/explanation": {
+    "text": "Le sujet est différent ([[sie]] et [[jemand]]) : [[ohne dass]].",
+    "source": "c9fcc812"
+  },
+  "b2-45-modal-clauses/exercises/1/translation": {
+    "text": "Elle a quitté la maison sans que personne la voie.",
+    "source": "839615c4"
+  },
+  "b2-45-modal-clauses/exercises/2/explanation": {
+    "text": "Le moyen avec un nom : [[durch]] + Akkusativ.",
+    "source": "761d5e30"
+  },
+  "b2-45-modal-clauses/exercises/2/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-45-modal-clauses/exercises/3/explanation": {
+    "text": "Le verbe [[liest]] est à la fin de la phrase avec [[indem]].",
+    "source": "690cf67f"
+  },
+  "b2-45-modal-clauses/exercises/3/translation": {
+    "text": "Il apprend l’allemand en lisant beaucoup.",
+    "source": "a137918f"
+  },
+  "b2-45-modal-clauses/exercises/4/explanation": {
+    "text": "[[derart …, dass]] : tellement que.",
+    "source": "07147bad"
+  },
+  "b2-45-modal-clauses/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Der Film war ___ langweilig, dass ich einschlief.]] (un mot soutenu, plus fort que so)",
+    "source": "a0056e9d"
+  },
+  "b2-45-modal-clauses/quiz/0/translation": {
+    "text": "Il est devenu riche en vendant des maisons.",
+    "source": "94e99831"
+  },
+  "b2-45-modal-clauses/quiz/1/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-45-modal-clauses/quiz/2/translation": {
+    "text": "L’enfant joue avec le portable sans que les parents le remarquent.",
+    "source": "61d74349"
+  },
+  "b2-45-modal-clauses/quiz/3/translation": {
+    "text": "Il faisait si froid que le lac a gelé.",
+    "source": "d9934478"
+  },
+  "b2-45-modal-clauses/quiz/4/translation": {
+    "text": "À force d’entraînement, elle s’est améliorée.",
+    "source": "4535a510"
+  },
+  "b2-45-modal-clauses/sections/0/body": {
+    "text": "[[indem]] et [[dadurch, dass]] ont le même sens, avec le verbe à la fin :",
+    "source": "4ca33936"
+  },
+  "b2-45-modal-clauses/sections/0/phrases/0/translation": {
+    "text": "On reste en bonne santé en mangeant beaucoup de légumes.",
+    "source": "52cb276d"
+  },
+  "b2-45-modal-clauses/sections/0/phrases/1/translation": {
+    "text": "On reste en bonne santé en mangeant beaucoup de légumes.",
+    "source": "52cb276d"
+  },
+  "b2-45-modal-clauses/sections/0/title": {
+    "text": "Le moyen : comment ?",
+    "source": "85ba0072"
+  },
+  "b2-45-modal-clauses/sections/1/phrases/0/translation": {
+    "text": "En s’entraînant régulièrement, on apprend plus vite.",
+    "source": "e2e853db"
+  },
+  "b2-45-modal-clauses/sections/1/title": {
+    "text": "La forme nominale : durch",
+    "source": "8d48092c"
+  },
+  "b2-45-modal-clauses/sections/2/body": {
+    "text": "Quand les deux phrases ont un sujet différent. Si le sujet est le même, on utilise [[ohne … zu]] et [[anstatt … zu]] :",
+    "source": "641b4c14"
+  },
+  "b2-45-modal-clauses/sections/2/phrases/0/translation": {
+    "text": "Il est parti sans que je le remarque.",
+    "source": "7b56fcc2"
+  },
+  "b2-45-modal-clauses/sections/2/phrases/1/translation": {
+    "text": "Il est parti sans dire au revoir.",
+    "source": "563b092b"
+  },
+  "b2-45-modal-clauses/sections/2/phrases/2/translation": {
+    "text": "Au lieu de m’aider, il regarde la télé.",
+    "source": "dae3f9d1"
+  },
+  "b2-45-modal-clauses/sections/2/title": {
+    "text": "ohne dass et anstatt dass",
+    "source": "8fffb2b3"
+  },
+  "b2-45-modal-clauses/sections/3/body": {
+    "text": "[[derart]] est plus fort et plus soutenu que [[so]] :",
+    "source": "c2a46bed"
+  },
+  "b2-45-modal-clauses/sections/3/phrases/0/translation": {
+    "text": "Le plat était tellement salé que personne ne l’a mangé.",
+    "source": "37aace39"
+  },
+  "b2-45-modal-clauses/sections/3/title": {
+    "text": "Le degré et la conséquence : so / derart …, dass",
+    "source": "a4d3a93e"
+  },
+  "b2-45-modal-clauses/support/0/explanation": {
+    "text": "La manière : [[indem]].",
+    "source": "b39e227d"
+  },
+  "b2-45-modal-clauses/support/0/translation": {
+    "text": "On améliore la salade en ajoutant un peu de citron.",
+    "source": "1dfb636a"
+  },
+  "b2-45-modal-clauses/support/1/explanation": {
+    "text": "La forme : [[dadurch, dass]].",
+    "source": "24b58110"
+  },
+  "b2-45-modal-clauses/support/1/prompt": {
+    "text": "Complète avec un seul mot : [[Sie half ihm ___, dass sie ihm Geld gab.]] (en faisant quelque chose)",
+    "source": "b647d356"
+  },
+  "b2-45-modal-clauses/support/10/explanation": {
+    "text": "[[ohne dass]], puis le sujet, avec le verbe à la fin.",
+    "source": "7904a5a9"
+  },
+  "b2-45-modal-clauses/support/10/translation": {
+    "text": "Il est entré sans que personne sonne.",
+    "source": "6a19af89"
+  },
+  "b2-45-modal-clauses/support/11/explanation": {
+    "text": "Avec [[dass]] pour la conséquence : [[derart]] ou [[so]].",
+    "source": "b158b3ec"
+  },
+  "b2-45-modal-clauses/support/11/translation": {
+    "text": "La soupe était tellement chaude qu’il s’est brûlé.",
+    "source": "4840517c"
+  },
+  "b2-45-modal-clauses/support/12/explanation": {
+    "text": "Le même sens : [[derart … dass]] = [[so … dass]].",
+    "source": "33212d28"
+  },
+  "b2-45-modal-clauses/support/12/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-45-modal-clauses/support/13/explanation": {
+    "text": "Le degré, puis la conséquence : [[so … dass]].",
+    "source": "a574b045"
+  },
+  "b2-45-modal-clauses/support/13/prompt": {
+    "text": "Complète avec un mot de deux lettres : [[Es war ___ laut, dass ich nichts verstand.]]",
+    "source": "c408f72e"
+  },
+  "b2-45-modal-clauses/support/14/explanation": {
+    "text": "[[so]] avec [[dass]], et le verbe à la fin.",
+    "source": "0843b790"
+  },
+  "b2-45-modal-clauses/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-45-modal-clauses/support/2/explanation": {
+    "text": "Après [[indem]], le sujet, puis le verbe conjugué à la fin.",
+    "source": "6b9d442f"
+  },
+  "b2-45-modal-clauses/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-45-modal-clauses/support/3/explanation": {
+    "text": "D’abord la principale, puis [[indem]], avec le verbe à la fin.",
+    "source": "21864ccd"
+  },
+  "b2-45-modal-clauses/support/3/translation": {
+    "text": "Elle calme l’enfant en chantant.",
+    "source": "71f1d2a7"
+  },
+  "b2-45-modal-clauses/support/4/explanation": {
+    "text": "Il est suivi d’un nom, pas d’une phrase : [[durch]].",
+    "source": "1c49a1e4"
+  },
+  "b2-45-modal-clauses/support/4/translation": {
+    "text": "C’est la levure qui rend le pain moelleux.",
+    "source": "51b67234"
+  },
+  "b2-45-modal-clauses/support/5/explanation": {
+    "text": "[[durch]] + nom = [[indem]] + phrase.",
+    "source": "8fecd13b"
+  },
+  "b2-45-modal-clauses/support/5/prompt": {
+    "text": "Transforme en phrase :",
+    "source": "9fda12ea"
+  },
+  "b2-45-modal-clauses/support/6/explanation": {
+    "text": "Le moyen avec un nom : [[durch]].",
+    "source": "67ab1a41"
+  },
+  "b2-45-modal-clauses/support/6/prompt": {
+    "text": "Complète avec une préposition : [[Man lernt Kochen nur ___ Kochen.]] (le moyen)",
+    "source": "4ccb316d"
+  },
+  "b2-45-modal-clauses/support/7/explanation": {
+    "text": "Après [[ohne dass]], un sujet et le verbe conjugué à la fin.",
+    "source": "b4249b23"
+  },
+  "b2-45-modal-clauses/support/7/translation": {
+    "text": "Il est parti sans que nous nous soyons dit au revoir.",
+    "source": "b7b0e84e"
+  },
+  "b2-45-modal-clauses/support/8/explanation": {
+    "text": "Si le sujet est le même : [[ohne … zu]].",
+    "source": "f249cb4a"
+  },
+  "b2-45-modal-clauses/support/8/prompt": {
+    "text": "Le sujet est le même. Quelle forme est la plus simple ?",
+    "source": "ef1b4511"
+  },
+  "b2-45-modal-clauses/support/9/explanation": {
+    "text": "[[anstatt dass]] = au lieu de, au lieu que.",
+    "source": "4a208218"
+  },
+  "b2-45-modal-clauses/support/9/translation": {
+    "text": "Au lieu de travailler, il dort toute la journée.",
+    "source": "8854a997"
+  },
+  "b2-45-modal-clauses/title": {
+    "text": "Le moyen et la conséquence : dadurch, dass, indem et ohne dass",
+    "source": "70e7e652"
+  },
+  "word/anstatt dass/exampleTranslation": {
+    "text": "Au lieu de nous disputer, nous devrions parler.",
+    "source": "78ba4187"
+  },
+  "word/anstatt dass/meaning": {
+    "text": "au lieu que (avec un autre sujet)",
+    "source": "fa290918"
+  },
+  "word/artgerecht/exampleTranslation": {
+    "text": "Dans cette ferme, les vaches vivent dans de bonnes conditions.",
+    "source": "32376973"
+  },
+  "word/artgerecht/meaning": {
+    "text": "respectueux des besoins de l’animal",
+    "source": "3b89edc9"
+  },
+  "word/das Konservierungsmittel/exampleTranslation": {
+    "text": "Sans conservateur, le jus s’abîme vite.",
+    "source": "b68aefb6"
+  },
+  "word/das Konservierungsmittel/meaning": {
+    "text": "le conservateur (alimentaire)",
+    "source": "2fd7d431"
+  },
+  "word/das Lebensmittelgesetz/exampleTranslation": {
+    "text": "La loi sur les denrées alimentaires protège les consommateurs.",
+    "source": "b312bee0"
+  },
+  "word/das Lebensmittelgesetz/meaning": {
+    "text": "la loi sur les denrées alimentaires",
+    "source": "98f44135"
+  },
+  "word/der Farbstoff/exampleTranslation": {
+    "text": "Le colorant rend la glace rouge.",
+    "source": "6eceb237"
+  },
+  "word/der Farbstoff/meaning": {
+    "text": "le colorant",
+    "source": "562d65da"
+  },
+  "word/der Geschmacksverstärker/exampleTranslation": {
+    "text": "Cette soupe ne contient pas d’exhausteur de goût.",
+    "source": "30d73af3"
+  },
+  "word/der Geschmacksverstärker/meaning": {
+    "text": "l’exhausteur de goût",
+    "source": "56e2a9be"
+  },
+  "word/der Schlachthof/exampleTranslation": {
+    "text": "L’abattoir se trouve en dehors de la ville.",
+    "source": "adefb5a4"
+  },
+  "word/der Schlachthof/meaning": {
+    "text": "l’abattoir",
+    "source": "12d79fd5"
+  },
+  "word/der Zusatzstoff/exampleTranslation": {
+    "text": "Il y a beaucoup d’additifs dans cette saucisse.",
+    "source": "c7c71eb2"
+  },
+  "word/der Zusatzstoff/meaning": {
+    "text": "l’additif (alimentaire)",
+    "source": "da3048c6"
+  },
+  "word/derart/exampleTranslation": {
+    "text": "Le fromage sentait tellement fort que tout le monde est parti.",
+    "source": "6250d283"
+  },
+  "word/derart/meaning": {
+    "text": "tellement, à tel point",
+    "source": "20d01f84"
+  },
+  "word/die Haltbarkeit/exampleTranslation": {
+    "text": "La durée de conservation est indiquée sur l’emballage.",
+    "source": "81fd82ba"
+  },
+  "word/die Haltbarkeit/meaning": {
+    "text": "la durée de conservation",
+    "source": "6f42be6d"
+  },
+  "word/die Mangelernährung/exampleTranslation": {
+    "text": "La malnutrition rend les enfants malades.",
+    "source": "12d36653"
+  },
+  "word/die Mangelernährung/meaning": {
+    "text": "la malnutrition",
+    "source": "1fbdf2f6"
+  },
+  "word/die Massentierhaltung/exampleTranslation": {
+    "text": "Beaucoup de gens critiquent l’élevage intensif.",
+    "source": "bfa6075d"
+  },
+  "word/die Massentierhaltung/meaning": {
+    "text": "l’élevage intensif",
+    "source": "7aa54cf4"
+  },
+  "word/die Zutatenliste/exampleTranslation": {
+    "text": "Lisez la liste des ingrédients avant d’acheter !",
+    "source": "48283ff8"
+  },
+  "word/die Zutatenliste/meaning": {
+    "text": "la liste des ingrédients",
+    "source": "d34fe7e9"
+  },
+  "word/haltbar/exampleTranslation": {
+    "text": "Les pâtes sèches se conservent longtemps.",
+    "source": "91b4840e"
+  },
+  "word/haltbar/meaning": {
+    "text": "qui se conserve longtemps",
+    "source": "3c5d52d8"
+  },
+  "word/ohne dass/exampleTranslation": {
+    "text": "Il a payé sans que je le sache.",
+    "source": "cbc5552c"
+  },
+  "word/ohne dass/meaning": {
+    "text": "sans que (avec un autre sujet)",
+    "source": "d49e7b88"
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "b2-32-prefixes-ver-zer-miss/examples/0/translation": {
+    "text": "Pardon, ma langue a fourché.",
+    "source": "9e12dea2"
+  },
+  "b2-32-prefixes-ver-zer-miss/examples/1/translation": {
+    "text": "La nouvelle route raccourcit le trajet de dix minutes.",
+    "source": "10d78fd7"
+  },
+  "b2-32-prefixes-ver-zer-miss/examples/2/translation": {
+    "text": "Le temps s’est soudain dégradé.",
+    "source": "68abb7d7"
+  },
+  "b2-32-prefixes-ver-zer-miss/examples/3/translation": {
+    "text": "Le vieux mur tombe lentement en ruine.",
+    "source": "64660713"
+  },
+  "b2-32-prefixes-ver-zer-miss/examples/4/translation": {
+    "text": "Il a abusé de notre confiance.",
+    "source": "e2e1baa0"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/0/explanation": {
+    "text": "[[sich verfahren]] = se perdre en conduisant.",
+    "source": "564c5cfa"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/0/translation": {
+    "text": "Nous sommes en retard parce que nous nous sommes perdus en route.",
+    "source": "624963e7"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/1/explanation": {
+    "text": "À partir du comparatif [[kürzer]] avec [[ver-]] : [[verkürzen]].",
+    "source": "9ba2cb10"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/1/translation": {
+    "text": "plus court → Nous devons raccourcir le texte.",
+    "source": "82733b08"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/2/explanation": {
+    "text": "La chose est en morceaux : [[zerrissen]].",
+    "source": "19453903"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/2/prompt": {
+    "text": "Quel préfixe convient ?",
+    "source": "a777c477"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/3/explanation": {
+    "text": "[[ist]] en deuxième, et le Partizip II [[misslungen]] à la fin.",
+    "source": "d3e78243"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/3/translation": {
+    "text": "Malheureusement, l’expérience a échoué.",
+    "source": "a3bba65e"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/4/explanation": {
+    "text": "À partir de l’adjectif [[einfach]] avec [[ver-]] : [[vereinfachen]].",
+    "source": "0b9a2fdb"
+  },
+  "b2-32-prefixes-ver-zer-miss/exercises/4/prompt": {
+    "text": "Écris le verbe : [[einfacher machen = ver___]] (le mot entier)",
+    "source": "716d7d12"
+  },
+  "b2-32-prefixes-ver-zer-miss/quiz/0/translation": {
+    "text": "Le compte n’est pas bon. Je me suis trompé.",
+    "source": "265bcd0f"
+  },
+  "b2-32-prefixes-ver-zer-miss/quiz/1/translation": {
+    "text": "Le musée voudrait prolonger ses horaires d’ouverture.",
+    "source": "a6c1f1e7"
+  },
+  "b2-32-prefixes-ver-zer-miss/quiz/2/translation": {
+    "text": "De colère, elle a déchiré la photo.",
+    "source": "6ab374d3"
+  },
+  "b2-32-prefixes-ver-zer-miss/quiz/3/prompt": {
+    "text": "Que veut dire [[missachten]] ?",
+    "source": "10a8c7fc"
+  },
+  "b2-32-prefixes-ver-zer-miss/quiz/4/translation": {
+    "text": "Ses notes ont beaucoup baissé.",
+    "source": "44df406f"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/0/body": {
+    "text": "[[sich]] + [[ver-]] + verbe veut souvent dire qu’on s’est trompé en faisant l’action :",
+    "source": "cf7de674"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/0/phrases/0/translation": {
+    "text": "Je me suis perdu en voiture.",
+    "source": "8cb9a382"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/0/phrases/1/translation": {
+    "text": "Tu t’es trompé dans tes calculs.",
+    "source": "1be4d90e"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/0/title": {
+    "text": "Le préfixe ver- : l’erreur",
+    "source": "67e2325c"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/1/body": {
+    "text": "À partir d’un adjectif (souvent au comparatif), on forme un verbe qui veut dire « rendre plus… » :",
+    "source": "e549a1bc"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/1/phrases/0/translation": {
+    "text": "plus long → prolonger : nous prolongeons le contrat.",
+    "source": "4bbfea23"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/1/phrases/1/translation": {
+    "text": "meilleur → améliorer : elle améliore son allemand.",
+    "source": "16b858ea"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/1/title": {
+    "text": "Le préfixe ver- : le changement",
+    "source": "775fec30"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/2/body": {
+    "text": "La chose se casse en morceaux ou s’abîme :",
+    "source": "c3a7445f"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/2/phrases/0/translation": {
+    "text": "Il a déchiré la lettre.",
+    "source": "5852ea05"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/2/phrases/1/translation": {
+    "text": "Le verre s’est brisé.",
+    "source": "fe07731d"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/2/title": {
+    "text": "Le préfixe zer-",
+    "source": "5820e694"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/3/body": {
+    "text": "Un sens négatif ou un échec :",
+    "source": "c83264c8"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/3/phrases/0/translation": {
+    "text": "J’ai raté mon gâteau.",
+    "source": "324f7c6c"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/3/phrases/1/translation": {
+    "text": "Il ne respecte pas les règles.",
+    "source": "d4d3e925"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/3/title": {
+    "text": "Le préfixe miss-",
+    "source": "8f8e58f7"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/4/body": {
+    "text": "Comme [[be-, ent-, er-]] : ils ne se séparent pas, et le Partizip II est sans [[ge-]].",
+    "source": "54d8b555"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/4/phrases/0/translation": {
+    "text": "Le texte a été beaucoup simplifié.",
+    "source": "adffb8db"
+  },
+  "b2-32-prefixes-ver-zer-miss/sections/4/title": {
+    "text": "Inséparables",
+    "source": "c75b8de7"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/0/explanation": {
+    "text": "[[sich versprechen]] = faire une erreur en parlant.",
+    "source": "63b30379"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/0/translation": {
+    "text": "Pardon, c’était faux. Je me suis trompé de mot.",
+    "source": "2da1b7c5"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/1/explanation": {
+    "text": "[[sich ver-]] + verbe = se tromper en faisant l’action.",
+    "source": "450e6c01"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/10/explanation": {
+    "text": "Le contraire de [[gelungen]] est [[misslungen]], sans [[ge-]].",
+    "source": "1606d35d"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/10/translation": {
+    "text": "Malheureusement, son plan a échoué.",
+    "source": "233963eb"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/11/explanation": {
+    "text": "[[miss-]] donne un sens négatif : ne pas faire confiance.",
+    "source": "a08782e3"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/11/prompt": {
+    "text": "Quel verbe est le contraire de [[vertrauen]] ?",
+    "source": "caf5d5f6"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/12/explanation": {
+    "text": "Un mauvais usage : [[missbrauchen]].",
+    "source": "745267d2"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/12/translation": {
+    "text": "On n’a pas le droit d’abuser de son pouvoir.",
+    "source": "ba560be1"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/13/explanation": {
+    "text": "[[misslingen]] = échouer, et la personne est au Dativ.",
+    "source": "5f307595"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/13/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/14/explanation": {
+    "text": "Passiv : [[wurde]] en deuxième, et [[verkürzt]] à la fin.",
+    "source": "fbab5e4f"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/14/translation": {
+    "text": "La pause a été raccourcie de dix minutes.",
+    "source": "3117bc6e"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/2/explanation": {
+    "text": "[[sich verrechnen]], et le Partizip II sans [[ge-]].",
+    "source": "cd6a27ad"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/2/prompt": {
+    "text": "Complète avec un verbe qui commence par [[ver-]] : [[Ich habe falsch gerechnet. = Ich habe mich ___.]]",
+    "source": "3db55c88"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/3/explanation": {
+    "text": "[[haben uns]], puis le lieu, et le Partizip II à la fin.",
+    "source": "58735498"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/3/translation": {
+    "text": "Nous nous sommes perdus dans la forêt.",
+    "source": "ea4b63a8"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/4/explanation": {
+    "text": "À partir du comparatif [[größer]] avec [[ver-]].",
+    "source": "39edab60"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/4/translation": {
+    "text": "plus grand → Nous voudrions agrandir le magasin.",
+    "source": "8b125a37"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/5/explanation": {
+    "text": "[[ver-]] + le comparatif + [[-n]].",
+    "source": "4d034b8e"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/5/prompt": {
+    "text": "Écris le verbe : [[schlechter → sich ___]]",
+    "source": "3226b6d5"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/6/explanation": {
+    "text": "[[ver-]] est inséparable, et le Partizip II est sans [[ge-]].",
+    "source": "c98f944e"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/7/explanation": {
+    "text": "[[zerfallen]] = tomber en morceaux.",
+    "source": "a0c2ece1"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/7/translation": {
+    "text": "Le papier est mouillé et se défait en petits morceaux.",
+    "source": "dfcd357d"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/8/answer": {
+    "text": "La chose est réduite en morceaux.",
+    "source": "e7bbd5bd"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/8/distractors/0": {
+    "text": "L’action se répète.",
+    "source": "0973bf72"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/8/distractors/1": {
+    "text": "L’action commence.",
+    "source": "a235afa2"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/8/explanation": {
+    "text": "Avec les trois verbes, la chose est réduite en morceaux.",
+    "source": "5264a65d"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/8/prompt": {
+    "text": "Que veut dire [[zer-]] ?",
+    "source": "c28d517b"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/9/explanation": {
+    "text": "Le vase est en morceaux : [[zerbrochen]].",
+    "source": "3236a14f"
+  },
+  "b2-32-prefixes-ver-zer-miss/support/9/prompt": {
+    "text": "Complète avec un verbe qui commence par [[zer-]] : [[Die Vase ist gefallen und ___brochen.]] (le mot entier)",
+    "source": "d937d6b9"
+  },
+  "b2-32-prefixes-ver-zer-miss/title": {
+    "text": "Les préfixes ver-, zer- et miss-",
+    "source": "3487a1ff"
+  },
+  "word/der Missbrauch/exampleTranslation": {
+    "text": "L’abus de médicaments est dangereux.",
+    "source": "c2c1d768"
+  },
+  "word/der Missbrauch/meaning": {
+    "text": "l’abus",
+    "source": "2231c47d"
+  },
+  "word/der Versprecher/exampleTranslation": {
+    "text": "Toute la salle a ri de son lapsus.",
+    "source": "089ab07b"
+  },
+  "word/der Versprecher/meaning": {
+    "text": "le lapsus",
+    "source": "ce66b26f"
+  },
+  "word/die Vereinfachung/exampleTranslation": {
+    "text": "Nous avons besoin d’une simplification des règles.",
+    "source": "f15c3d7e"
+  },
+  "word/die Vereinfachung/meaning": {
+    "text": "la simplification",
+    "source": "5bfc4264"
+  },
+  "word/die Verschlechterung/exampleTranslation": {
+    "text": "Une dégradation du temps est possible.",
+    "source": "54a1f59e"
+  },
+  "word/die Verschlechterung/meaning": {
+    "text": "la dégradation, l’aggravation",
+    "source": "69602414"
+  },
+  "word/missachten/exampleTranslation": {
+    "text": "Celui qui ne respecte pas les règles doit partir.",
+    "source": "dab25b13"
+  },
+  "word/missachten/meaning": {
+    "text": "ne pas respecter (une règle)",
+    "source": "67a0abda"
+  },
+  "word/missbrauchen/exampleTranslation": {
+    "text": "Il a abusé de sa fonction à des fins privées.",
+    "source": "d3437bd3"
+  },
+  "word/missbrauchen/meaning": {
+    "text": "abuser de",
+    "source": "0a72313a"
+  },
+  "word/misslingen/exampleTranslation": {
+    "text": "Le premier essai peut aussi échouer.",
+    "source": "f016c63b"
+  },
+  "word/misslingen/meaning": {
+    "text": "échouer, rater (une action)",
+    "source": "02828f84"
+  },
+  "word/sich verfahren/exampleTranslation": {
+    "text": "Sans GPS, je me trompe tout le temps de route.",
+    "source": "c48f8a39"
+  },
+  "word/sich verfahren/meaning": {
+    "text": "se tromper de route (en voiture)",
+    "source": "36795573"
+  },
+  "word/sich verrechnen/exampleTranslation": {
+    "text": "Le serveur s’est trompé dans l’addition.",
+    "source": "dae47e2a"
+  },
+  "word/sich verrechnen/meaning": {
+    "text": "se tromper dans ses calculs",
+    "source": "803b4f2f"
+  },
+  "word/sich versprechen/exampleTranslation": {
+    "text": "Dans son émotion, elle s’est trompée trois fois.",
+    "source": "6e749e12"
+  },
+  "word/sich versprechen/meaning": {
+    "text": "se tromper en parlant, faire un lapsus",
+    "source": "33b0e32e"
+  },
+  "word/vereinfachen/exampleTranslation": {
+    "text": "L’application simplifie le paiement.",
+    "source": "01df5c53"
+  },
+  "word/vereinfachen/meaning": {
+    "text": "simplifier",
+    "source": "45e2ba6c"
+  },
+  "word/verkürzen/exampleTranslation": {
+    "text": "Le chef veut écourter la réunion.",
+    "source": "4ff2835f"
+  },
+  "word/verkürzen/meaning": {
+    "text": "raccourcir, écourter",
+    "source": "fd240a14"
+  },
+  "word/verschlechtern/exampleTranslation": {
+    "text": "Le stress peut aggraver la maladie.",
+    "source": "493667c9"
+  },
+  "word/verschlechtern/meaning": {
+    "text": "aggraver",
+    "source": "18a1ef68"
+  },
+  "word/zerfallen/exampleTranslation": {
+    "text": "Le vieux livre tombe presque en morceaux entre mes mains.",
+    "source": "c1a4a104"
+  },
+  "word/zerfallen/meaning": {
+    "text": "se désagréger, tomber en ruine",
+    "source": "a8d34b37"
+  },
+  "word/zerreißen/exampleTranslation": {
+    "text": "Ne déchire pas le papier, s’il te plaît !",
+    "source": "aa3fb153"
+  },
+  "word/zerreißen/meaning": {
+    "text": "déchirer",
+    "source": "16814e0b"
+  }
+}

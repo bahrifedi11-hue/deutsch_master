@@ -1,0 +1,402 @@
+{
+  "b2-33-prefixes-variable/examples/0/translation": {
+    "text": "Il m’interrompt toujours.",
+    "source": "dccfc893"
+  },
+  "b2-33-prefixes-variable/examples/1/translation": {
+    "text": "Elle ne fait que feuilleter la revue.",
+    "source": "e149696b"
+  },
+  "b2-33-prefixes-variable/examples/2/translation": {
+    "text": "Décrivez le mot avec d’autres mots si vous ne le connaissez pas.",
+    "source": "2eb28421"
+  },
+  "b2-33-prefixes-variable/examples/3/translation": {
+    "text": "Aujourd’hui, le soleil se couche à huit heures.",
+    "source": "d6a83638"
+  },
+  "b2-33-prefixes-variable/examples/4/translation": {
+    "text": "J’ai seulement parcouru l’article.",
+    "source": "5d553347"
+  },
+  "b2-33-prefixes-variable/exercises/0/explanation": {
+    "text": "« Traduire » est inséparable, donc pas de [[ge-]] : [[übersetzt]].",
+    "source": "ba44543f"
+  },
+  "b2-33-prefixes-variable/exercises/0/translation": {
+    "text": "Elle a traduit le livre de l’espagnol.",
+    "source": "893aa846"
+  },
+  "b2-33-prefixes-variable/exercises/1/explanation": {
+    "text": "Un déplacement : séparable, avec [[ge]] au milieu.",
+    "source": "e659b95d"
+  },
+  "b2-33-prefixes-variable/exercises/1/translation": {
+    "text": "Hier, nous avons déplacé tous les meubles.",
+    "source": "4fdeb4e0"
+  },
+  "b2-33-prefixes-variable/exercises/2/explanation": {
+    "text": "Inséparable : contourner quelque chose.",
+    "source": "d16e5272"
+  },
+  "b2-33-prefixes-variable/exercises/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-33-prefixes-variable/exercises/3/explanation": {
+    "text": "[[unterbrechen]] est inséparable : il reste en un seul mot, en deuxième position.",
+    "source": "a90bd1b1"
+  },
+  "b2-33-prefixes-variable/exercises/3/translation": {
+    "text": "Il m’interrompt sans arrêt.",
+    "source": "c6a9408f"
+  },
+  "b2-33-prefixes-variable/exercises/4/explanation": {
+    "text": "Inséparable : [[zu]] se place devant le verbe, pas au milieu.",
+    "source": "8db885df"
+  },
+  "b2-33-prefixes-variable/exercises/4/prompt": {
+    "text": "Complète avec [[zu]] + infinitif : [[Es ist schwer, Gedichte ___.]] (übersetzen)",
+    "source": "5546a647"
+  },
+  "b2-33-prefixes-variable/quiz/0/translation": {
+    "text": "Pardon, je vous ai interrompu.",
+    "source": "300fb150"
+  },
+  "b2-33-prefixes-variable/quiz/1/translation": {
+    "text": "En hiver, le soleil se couche tôt.",
+    "source": "181243b8"
+  },
+  "b2-33-prefixes-variable/quiz/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-33-prefixes-variable/quiz/3/prompt": {
+    "text": "Où est l’accent dans [[übersetzen]] au sens de « traduire » ?",
+    "source": "5efca7e9"
+  },
+  "b2-33-prefixes-variable/quiz/4/translation": {
+    "text": "Elle feuillette le catalogue.",
+    "source": "bc986f36"
+  },
+  "b2-33-prefixes-variable/sections/0/body": {
+    "text": "Ces préfixes sont parfois séparables. Si l’accent est sur le préfixe, le verbe est séparable. S’il est sur le verbe, il est inséparable :",
+    "source": "42da438a"
+  },
+  "b2-33-prefixes-variable/sections/0/phrases/0/translation": {
+    "text": "Je déplace le canapé. (úmstellen)",
+    "source": "96f276b8"
+  },
+  "b2-33-prefixes-variable/sections/0/phrases/1/translation": {
+    "text": "Il traduit le texte. (übersétzen)",
+    "source": "d6ca6207"
+  },
+  "b2-33-prefixes-variable/sections/0/title": {
+    "text": "C’est l’accent qui décide",
+    "source": "475b5515"
+  },
+  "b2-33-prefixes-variable/sections/1/body": {
+    "text": "Au sens propre (un déplacement), le verbe est en général séparable ; au sens figuré, il est en général inséparable :",
+    "source": "b0957cfc"
+  },
+  "b2-33-prefixes-variable/sections/1/phrases/0/translation": {
+    "text": "Le bateau nous transporte sur l’autre rive.",
+    "source": "4fb964f3"
+  },
+  "b2-33-prefixes-variable/sections/1/phrases/1/translation": {
+    "text": "Elle traduit la lettre en arabe.",
+    "source": "e5e74c51"
+  },
+  "b2-33-prefixes-variable/sections/1/title": {
+    "text": "Le sens aide",
+    "source": "268f60fa"
+  },
+  "b2-33-prefixes-variable/sections/2/body": {
+    "text": "[[umfahren]] est l’exemple le plus connu :",
+    "source": "9c5a2180"
+  },
+  "b2-33-prefixes-variable/sections/2/phrases/0/translation": {
+    "text": "Il renverse le panneau en voiture.",
+    "source": "2885de66"
+  },
+  "b2-33-prefixes-variable/sections/2/phrases/1/translation": {
+    "text": "Il contourne le panneau.",
+    "source": "876baf7f"
+  },
+  "b2-33-prefixes-variable/sections/2/title": {
+    "text": "Un verbe, deux sens",
+    "source": "771ba99e"
+  },
+  "b2-33-prefixes-variable/sections/3/body": {
+    "text": "Séparable : [[umgestellt, umzustellen]]. Inséparable, sans [[ge-]] : [[übersetzt, zu übersetzen]].",
+    "source": "838f55bc"
+  },
+  "b2-33-prefixes-variable/sections/3/phrases/0/translation": {
+    "text": "J’ai déplacé les meubles.",
+    "source": "f9366d73"
+  },
+  "b2-33-prefixes-variable/sections/3/phrases/1/translation": {
+    "text": "J’ai traduit le texte.",
+    "source": "43669c2e"
+  },
+  "b2-33-prefixes-variable/sections/3/title": {
+    "text": "Le Partizip II et l’infinitif avec zu",
+    "source": "a756e844"
+  },
+  "b2-33-prefixes-variable/support/0/explanation": {
+    "text": "[[unterschreiben]] est inséparable : pas de [[ge-]].",
+    "source": "fac95804"
+  },
+  "b2-33-prefixes-variable/support/0/translation": {
+    "text": "Il a déjà signé le contrat.",
+    "source": "6482d6db"
+  },
+  "b2-33-prefixes-variable/support/1/explanation": {
+    "text": "Séparable : [[ge]] se place entre les deux parties.",
+    "source": "db4ad89b"
+  },
+  "b2-33-prefixes-variable/support/1/prompt": {
+    "text": "Écris le Partizip II : [[durchblättern (trennbar) → ich habe das Heft ___]]",
+    "source": "6fbf5c66"
+  },
+  "b2-33-prefixes-variable/support/10/explanation": {
+    "text": "[[umschreiben]] est inséparable = dire avec d’autres mots.",
+    "source": "2f530e47"
+  },
+  "b2-33-prefixes-variable/support/10/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-33-prefixes-variable/support/11/explanation": {
+    "text": "[[úmfahren]] est séparable = heurter et renverser.",
+    "source": "071c604f"
+  },
+  "b2-33-prefixes-variable/support/11/translation": {
+    "text": "Le panneau est sur ton chemin. Ne le renverse pas !",
+    "source": "fcd2df9b"
+  },
+  "b2-33-prefixes-variable/support/12/answer": {
+    "text": "séparable",
+    "source": "da784b68"
+  },
+  "b2-33-prefixes-variable/support/12/distractors/0": {
+    "text": "inséparable",
+    "source": "2a9d78e4"
+  },
+  "b2-33-prefixes-variable/support/12/distractors/1": {
+    "text": "réfléchi",
+    "source": "f94b50a2"
+  },
+  "b2-33-prefixes-variable/support/12/explanation": {
+    "text": "Par exemple : [[úmsteigen → ich steige um]].",
+    "source": "6930a5f4"
+  },
+  "b2-33-prefixes-variable/support/12/prompt": {
+    "text": "Si l’accent est sur le préfixe, le verbe est :",
+    "source": "62cf2ae8"
+  },
+  "b2-33-prefixes-variable/support/13/explanation": {
+    "text": "Le verbe est séparable, l’accent est donc sur le préfixe.",
+    "source": "9137ad59"
+  },
+  "b2-33-prefixes-variable/support/13/prompt": {
+    "text": "Où est l’accent dans [[umstellen]] au sens de « déplacer » ?",
+    "source": "95871a20"
+  },
+  "b2-33-prefixes-variable/support/14/explanation": {
+    "text": "Le verbe est inséparable, l’accent est donc sur le verbe lui-même.",
+    "source": "f619f132"
+  },
+  "b2-33-prefixes-variable/support/14/prompt": {
+    "text": "Où est l’accent dans [[unterbrechen]] ?",
+    "source": "6e12d4d3"
+  },
+  "b2-33-prefixes-variable/support/2/explanation": {
+    "text": "[[überlegen]] au sens de « réfléchir » est inséparable.",
+    "source": "a84433bd"
+  },
+  "b2-33-prefixes-variable/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-33-prefixes-variable/support/3/explanation": {
+    "text": "Inséparable : [[zu]] devant le verbe.",
+    "source": "65e9d49d"
+  },
+  "b2-33-prefixes-variable/support/3/translation": {
+    "text": "Il est important de n’interrompre personne.",
+    "source": "ca66b008"
+  },
+  "b2-33-prefixes-variable/support/4/explanation": {
+    "text": "[[umziehen]] est séparable, avec [[um]] à la fin.",
+    "source": "ad09022e"
+  },
+  "b2-33-prefixes-variable/support/4/translation": {
+    "text": "Demain, nous emménageons dans un nouvel appartement.",
+    "source": "5f82f755"
+  },
+  "b2-33-prefixes-variable/support/5/explanation": {
+    "text": "[[Ich steige um]] : le préfixe va à la fin.",
+    "source": "4ef3c3a8"
+  },
+  "b2-33-prefixes-variable/support/5/prompt": {
+    "text": "Quel verbe est séparable ?",
+    "source": "aa75ee93"
+  },
+  "b2-33-prefixes-variable/support/6/explanation": {
+    "text": "[[untergehen]] est séparable, avec [[unter]] à la fin.",
+    "source": "985fe002"
+  },
+  "b2-33-prefixes-variable/support/6/translation": {
+    "text": "Le navire coule dans la tempête.",
+    "source": "da7c1256"
+  },
+  "b2-33-prefixes-variable/support/7/explanation": {
+    "text": "Le préfixe séparable est à la fin de la phrase.",
+    "source": "f6466f98"
+  },
+  "b2-33-prefixes-variable/support/7/prompt": {
+    "text": "Complète avec un seul mot : [[In Köln steigen wir ___.]] (umsteigen)",
+    "source": "6fe1a0eb"
+  },
+  "b2-33-prefixes-variable/support/8/explanation": {
+    "text": "Le sens est figuré : une lecture rapide.",
+    "source": "fcd845a7"
+  },
+  "b2-33-prefixes-variable/support/8/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-33-prefixes-variable/support/9/explanation": {
+    "text": "Le sens propre avec un verbe séparable : [[setzt … über]].",
+    "source": "fc7efa04"
+  },
+  "b2-33-prefixes-variable/support/9/prompt": {
+    "text": "Quelle phrase a un sens propre (un déplacement) ?",
+    "source": "d4ad08c4"
+  },
+  "b2-33-prefixes-variable/title": {
+    "text": "Séparable ou non ? über-, um-, durch- et unter-",
+    "source": "7cb7c9f3"
+  },
+  "word/der Dolmetscher/exampleTranslation": {
+    "text": "Un interprète nous a aidés chez le médecin.",
+    "source": "ae761a6e"
+  },
+  "word/der Dolmetscher/meaning": {
+    "text": "l’interprète (homme)",
+    "source": "14c82163"
+  },
+  "word/der Wortlaut/exampleTranslation": {
+    "text": "On ne connaît pas les termes exacts de la lettre.",
+    "source": "c84edc26"
+  },
+  "word/der Wortlaut/meaning": {
+    "text": "le texte exact, les termes exacts",
+    "source": "531c29e6"
+  },
+  "word/der Übersetzer/exampleTranslation": {
+    "text": "Le traducteur travaille chez lui.",
+    "source": "f67aa681"
+  },
+  "word/der Übersetzer/meaning": {
+    "text": "le traducteur",
+    "source": "8e1dbd65"
+  },
+  "word/die Dolmetscherin/exampleTranslation": {
+    "text": "L’interprète est assise à côté du président.",
+    "source": "2442a03a"
+  },
+  "word/die Dolmetscherin/meaning": {
+    "text": "l’interprète (femme)",
+    "source": "4cd28fa1"
+  },
+  "word/die Mehrsprachigkeit/exampleTranslation": {
+    "text": "Parler plusieurs langues est un atout professionnel.",
+    "source": "6e3b016d"
+  },
+  "word/die Mehrsprachigkeit/meaning": {
+    "text": "le plurilinguisme",
+    "source": "7cd744de"
+  },
+  "word/die Umschreibung/exampleTranslation": {
+    "text": "Une bonne périphrase aide souvent plus qu’un dictionnaire.",
+    "source": "4fe9187b"
+  },
+  "word/die Umschreibung/meaning": {
+    "text": "la périphrase, la reformulation",
+    "source": "d8b192b3"
+  },
+  "word/die Unterbrechung/exampleTranslation": {
+    "text": "Après une courte interruption, le film a repris.",
+    "source": "cef173c6"
+  },
+  "word/die Unterbrechung/meaning": {
+    "text": "l’interruption",
+    "source": "b1748ed2"
+  },
+  "word/die Übersetzerin/exampleTranslation": {
+    "text": "La traductrice connaît bien les deux cultures.",
+    "source": "550aa895"
+  },
+  "word/die Übersetzerin/meaning": {
+    "text": "la traductrice",
+    "source": "18d26a98"
+  },
+  "word/die Übersetzung/exampleTranslation": {
+    "text": "La traduction du roman est très bonne.",
+    "source": "ad0e44b9"
+  },
+  "word/die Übersetzung/meaning": {
+    "text": "la traduction (écrite)",
+    "source": "815a621a"
+  },
+  "word/dolmetschen/exampleTranslation": {
+    "text": "Tu peux faire l’interprète pendant l’entretien ?",
+    "source": "aba12da3"
+  },
+  "word/dolmetschen/meaning": {
+    "text": "traduire à l’oral, faire l’interprète",
+    "source": "7c4dfafd"
+  },
+  "word/durchblättern/exampleTranslation": {
+    "text": "Dans la salle d’attente, il a feuilleté de vieilles revues.",
+    "source": "e290c892"
+  },
+  "word/durchblättern/meaning": {
+    "text": "feuilleter",
+    "source": "6ee30d10"
+  },
+  "word/mehrsprachig/exampleTranslation": {
+    "text": "Les enfants grandissent avec plusieurs langues.",
+    "source": "d9fdf93f"
+  },
+  "word/mehrsprachig/meaning": {
+    "text": "plurilingue",
+    "source": "c0bd23a4"
+  },
+  "word/umfahren/exampleTranslation": {
+    "text": "On peut contourner l’embouteillage par la route départementale.",
+    "source": "27b1a456"
+  },
+  "word/umfahren/meaning": {
+    "text": "contourner (en voiture)",
+    "source": "f0026a7a"
+  },
+  "word/umschreiben/exampleTranslation": {
+    "text": "Expliquez le mot autrement, s’il vous plaît !",
+    "source": "1bf73133"
+  },
+  "word/umschreiben/meaning": {
+    "text": "expliquer avec d’autres mots",
+    "source": "d3a28b94"
+  },
+  "word/überfliegen/exampleTranslation": {
+    "text": "Avant la réunion, elle a parcouru le texte.",
+    "source": "691d2b09"
+  },
+  "word/überfliegen/meaning": {
+    "text": "parcourir, lire en diagonale",
+    "source": "6a501bdb"
+  }
+}

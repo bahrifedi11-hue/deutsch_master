@@ -1,0 +1,398 @@
+{
+  "b2-29-apposition/examples/0/translation": {
+    "text": "Mme Adler, la fondatrice de la fondation, fête aujourd’hui ses 70 ans.",
+    "source": "2542ddf8"
+  },
+  "b2-29-apposition/examples/1/translation": {
+    "text": "Nous remercions M. Lang, notre parrain.",
+    "source": "c5c9ffcf"
+  },
+  "b2-29-apposition/examples/2/translation": {
+    "text": "L’interview d’Eva Sommer, la lauréate, paraîtra demain.",
+    "source": "a03387a8"
+  },
+  "b2-29-apposition/examples/3/translation": {
+    "text": "Elle est journaliste indépendante.",
+    "source": "4672c893"
+  },
+  "b2-29-apposition/examples/4/translation": {
+    "text": "La réunion a lieu le vendredi 12 juin.",
+    "source": "c0884075"
+  },
+  "b2-29-apposition/exercises/0/explanation": {
+    "text": "[[bei]] avec le Dativ, et l’apposition au même cas : [[einer Ärztin]].",
+    "source": "5db050b1"
+  },
+  "b2-29-apposition/exercises/0/translation": {
+    "text": "J’habite chez ma tante, une médecin de Cologne.",
+    "source": "20399a08"
+  },
+  "b2-29-apposition/exercises/1/explanation": {
+    "text": "[[besuchen]] avec l’accusatif : [[unseren alten Nachbarn]].",
+    "source": "1d3be7f3"
+  },
+  "b2-29-apposition/exercises/1/translation": {
+    "text": "Nous rendons visite à M. Kurz, notre ancien voisin.",
+    "source": "effb83d3"
+  },
+  "b2-29-apposition/exercises/2/explanation": {
+    "text": "Après [[am Dienstag]], la date est au Dativ : [[dem]].",
+    "source": "cf11bf8f"
+  },
+  "b2-29-apposition/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-29-apposition/exercises/3/explanation": {
+    "text": "L’apposition entre deux virgules après le nom, puis le verbe.",
+    "source": "454ef64f"
+  },
+  "b2-29-apposition/exercises/3/translation": {
+    "text": "Mme Berg, la nouvelle cheffe, arrive plus tard.",
+    "source": "7c003257"
+  },
+  "b2-29-apposition/exercises/4/explanation": {
+    "text": "Le métier ou la fonction : [[als]] sans article.",
+    "source": "65366cc1"
+  },
+  "b2-29-apposition/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Mein Bruder arbeitet ___ Koch.]] (en tant que)",
+    "source": "4486cc93"
+  },
+  "b2-29-apposition/quiz/0/translation": {
+    "text": "Il remercie Mme Wolf, la directrice du musée.",
+    "source": "ae04fd78"
+  },
+  "b2-29-apposition/quiz/1/translation": {
+    "text": "Voici M. Simon, le président de l’entreprise.",
+    "source": "3fc9cce7"
+  },
+  "b2-29-apposition/quiz/2/translation": {
+    "text": "L’examen a lieu le mercredi 8 avril.",
+    "source": "659561f4"
+  },
+  "b2-29-apposition/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-29-apposition/quiz/4/translation": {
+    "text": "Tim, mon meilleur ami, habite à Graz.",
+    "source": "b1930b5f"
+  },
+  "b2-29-apposition/sections/0/body": {
+    "text": "Après un nom, on met un autre nom qui l’explique, entre deux virgules :",
+    "source": "0fb2e89b"
+  },
+  "b2-29-apposition/sections/0/phrases/0/translation": {
+    "text": "M. Roth, le directeur, accueille les invités.",
+    "source": "0d706bae"
+  },
+  "b2-29-apposition/sections/0/title": {
+    "text": "Un nom qui explique un autre nom",
+    "source": "c214fea1"
+  },
+  "b2-29-apposition/sections/1/body": {
+    "text": "L’apposition prend le cas du nom qu’elle explique :",
+    "source": "c3c332bf"
+  },
+  "b2-29-apposition/sections/1/phrases/0/translation": {
+    "text": "Je parle avec Mme Kern, la nouvelle directrice.",
+    "source": "7efdc1b5"
+  },
+  "b2-29-apposition/sections/1/phrases/1/translation": {
+    "text": "Tu connais Tom, le frère de Lisa ?",
+    "source": "3b9c1f1f"
+  },
+  "b2-29-apposition/sections/1/phrases/2/translation": {
+    "text": "C’est la voiture de M. Roth, le directeur.",
+    "source": "4e9ca19c"
+  },
+  "b2-29-apposition/sections/1/title": {
+    "text": "Le même cas",
+    "source": "38f3a57e"
+  },
+  "b2-29-apposition/sections/2/body": {
+    "text": "« En tant que ». Au même cas aussi, et en général sans article :",
+    "source": "cd7f982a"
+  },
+  "b2-29-apposition/sections/2/phrases/0/translation": {
+    "text": "En tant que médecin, je te le déconseille.",
+    "source": "5d3a27b0"
+  },
+  "b2-29-apposition/sections/2/phrases/1/translation": {
+    "text": "Tout le monde lui fait confiance, car c’est un professeur expérimenté.",
+    "source": "7718f2d2"
+  },
+  "b2-29-apposition/sections/2/title": {
+    "text": "als + nom",
+    "source": "65cd3026"
+  },
+  "b2-29-apposition/sections/3/body": {
+    "text": "Après [[am]] + jour, la date est au Dativ avec [[dem]] (on trouve aussi parfois [[den]]) :",
+    "source": "f9a2dbf6"
+  },
+  "b2-29-apposition/sections/3/phrases/0/translation": {
+    "text": "La fête a lieu le lundi 3 mai.",
+    "source": "33728e39"
+  },
+  "b2-29-apposition/sections/3/title": {
+    "text": "Les dates",
+    "source": "acd8a1e1"
+  },
+  "b2-29-apposition/support/0/explanation": {
+    "text": "[[mit]] avec le datif : [[einem Freund]].",
+    "source": "99ca4a3a"
+  },
+  "b2-29-apposition/support/0/translation": {
+    "text": "Je pars avec Jan, un ami de l’école.",
+    "source": "6501110c"
+  },
+  "b2-29-apposition/support/1/explanation": {
+    "text": "[[sehen]] avec l’Akkusativ, au féminin : [[die]].",
+    "source": "272b847b"
+  },
+  "b2-29-apposition/support/1/translation": {
+    "text": "Tu vois Mme Hahn, l’entraîneuse ?",
+    "source": "501d8e81"
+  },
+  "b2-29-apposition/support/10/explanation": {
+    "text": "[[als Kind]] en première position, puis le verbe.",
+    "source": "8a2be318"
+  },
+  "b2-29-apposition/support/10/translation": {
+    "text": "Enfant, elle vivait en Pologne.",
+    "source": "4238ab54"
+  },
+  "b2-29-apposition/support/11/explanation": {
+    "text": "L’apposition est entre deux virgules, une avant et une après.",
+    "source": "9f06c1f1"
+  },
+  "b2-29-apposition/support/11/prompt": {
+    "text": "Où les virgules sont-elles bien placées ?",
+    "source": "2414de4a"
+  },
+  "b2-29-apposition/support/12/explanation": {
+    "text": "Le nom, puis l’apposition entre deux virgules, puis le verbe.",
+    "source": "1dcd1026"
+  },
+  "b2-29-apposition/support/12/translation": {
+    "text": "M. Vogt, le concierge, a la clé.",
+    "source": "9e579615"
+  },
+  "b2-29-apposition/support/13/explanation": {
+    "text": "L’apposition explique le nom qui la précède juste avant.",
+    "source": "71bd6792"
+  },
+  "b2-29-apposition/support/13/prompt": {
+    "text": "Qui est le concierge ?",
+    "source": "423fc84a"
+  },
+  "b2-29-apposition/support/14/answer": {
+    "text": "Elle explique le nom qui la précède.",
+    "source": "6bcda29b"
+  },
+  "b2-29-apposition/support/14/distractors/0": {
+    "text": "Elle remplace le verbe.",
+    "source": "4f4d5664"
+  },
+  "b2-29-apposition/support/14/distractors/1": {
+    "text": "Elle met la phrase à la forme négative.",
+    "source": "67d652d0"
+  },
+  "b2-29-apposition/support/14/explanation": {
+    "text": "Par exemple : [[Frau Kern, die Leiterin]].",
+    "source": "b6f57ebc"
+  },
+  "b2-29-apposition/support/14/prompt": {
+    "text": "À quoi sert l’apposition ?",
+    "source": "ac0ee942"
+  },
+  "b2-29-apposition/support/2/explanation": {
+    "text": "[[von]] avec le datif : [[dem Mann]].",
+    "source": "948341f5"
+  },
+  "b2-29-apposition/support/2/prompt": {
+    "text": "Complète avec un article : [[Das ist ein Geschenk von Peter, ___ Mann meiner Schwester.]]",
+    "source": "ca2f9533"
+  },
+  "b2-29-apposition/support/3/explanation": {
+    "text": "[[helfen]] se construit avec le Dativ, et l’apposition aussi.",
+    "source": "d4eff122"
+  },
+  "b2-29-apposition/support/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-29-apposition/support/4/explanation": {
+    "text": "Ici, c’est le Nominativ : [[Heute ist Montag, der 6. Juli.]]",
+    "source": "35831692"
+  },
+  "b2-29-apposition/support/4/translation": {
+    "text": "Aujourd’hui, nous sommes le lundi 6 juillet.",
+    "source": "2bdec133"
+  },
+  "b2-29-apposition/support/5/explanation": {
+    "text": "Après [[am]], la date est au Dativ.",
+    "source": "58bebf43"
+  },
+  "b2-29-apposition/support/5/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-29-apposition/support/6/explanation": {
+    "text": "[[am Sonntag]] est au Dativ, donc la date aussi : [[dem]].",
+    "source": "c6404832"
+  },
+  "b2-29-apposition/support/6/prompt": {
+    "text": "Complète avec un article au Dativ : [[Das Fest ist am Sonntag, ___ 1. August.]]",
+    "source": "a0c3fce5"
+  },
+  "b2-29-apposition/support/7/explanation": {
+    "text": "Le vrai métier de la personne, avec [[als]].",
+    "source": "2ccac5fe"
+  },
+  "b2-29-apposition/support/7/translation": {
+    "text": "Elle travaille comme ingénieure dans une grande entreprise.",
+    "source": "66d7f29b"
+  },
+  "b2-29-apposition/support/8/explanation": {
+    "text": "[[als]] + nom = en tant que.",
+    "source": "deaa0e7f"
+  },
+  "b2-29-apposition/support/8/prompt": {
+    "text": "Que veut dire [[als]] ici ?",
+    "source": "636761cb"
+  },
+  "b2-29-apposition/support/9/explanation": {
+    "text": "[[ihn]] est à l’Akkusativ, l’adjectif est donc [[guten]].",
+    "source": "7e5315bf"
+  },
+  "b2-29-apposition/support/9/translation": {
+    "text": "On le connaît comme un bon médecin.",
+    "source": "0129dc07"
+  },
+  "b2-29-apposition/title": {
+    "text": "L’apposition : Herr Roth, der Direktor",
+    "source": "75d7f7b6"
+  },
+  "word/angesehen/exampleTranslation": {
+    "text": "C’était un juge respecté.",
+    "source": "2cee2b00"
+  },
+  "word/angesehen/meaning": {
+    "text": "respecté, réputé",
+    "source": "291f2528"
+  },
+  "word/der Aufsichtsrat/exampleTranslation": {
+    "text": "Le conseil de surveillance contrôle le travail du directoire.",
+    "source": "1339e9de"
+  },
+  "word/der Aufsichtsrat/meaning": {
+    "text": "le conseil de surveillance",
+    "source": "49cb5a4d"
+  },
+  "word/der Ehrengast/exampleTranslation": {
+    "text": "L’invité d’honneur était assis au premier rang.",
+    "source": "455ca768"
+  },
+  "word/der Ehrengast/meaning": {
+    "text": "l’invité d’honneur",
+    "source": "bd03a0f7"
+  },
+  "word/der Förderer/exampleTranslation": {
+    "text": "Sans ses mécènes, le théâtre n’existerait pas.",
+    "source": "80abf722"
+  },
+  "word/der Förderer/meaning": {
+    "text": "le mécène, le soutien (financier)",
+    "source": "0c89be89"
+  },
+  "word/der Geschäftsführer/exampleTranslation": {
+    "text": "Le directeur général signe tous les contrats.",
+    "source": "a397e1ff"
+  },
+  "word/der Geschäftsführer/meaning": {
+    "text": "le gérant, le directeur général",
+    "source": "e51d4696"
+  },
+  "word/der Gesellschafter/exampleTranslation": {
+    "text": "L’entreprise a trois associés.",
+    "source": "ee65b4c9"
+  },
+  "word/der Gesellschafter/meaning": {
+    "text": "l’associé (d’une entreprise)",
+    "source": "dde3f07b"
+  },
+  "word/der Preisträger/exampleTranslation": {
+    "text": "Le lauréat a remercié sa famille.",
+    "source": "7c5b850a"
+  },
+  "word/der Preisträger/meaning": {
+    "text": "le lauréat",
+    "source": "d473317c"
+  },
+  "word/der Schirmherr/exampleTranslation": {
+    "text": "Le maire est le parrain de la fête.",
+    "source": "66d8179f"
+  },
+  "word/der Schirmherr/meaning": {
+    "text": "le parrain (d’un événement)",
+    "source": "ebef447e"
+  },
+  "word/der Vorstand/exampleTranslation": {
+    "text": "Le directoire se réunit tous les mardis.",
+    "source": "fc9c9bd0"
+  },
+  "word/der Vorstand/meaning": {
+    "text": "le directoire, le comité directeur",
+    "source": "9bf3554d"
+  },
+  "word/die Förderung/exampleTranslation": {
+    "text": "Le projet bénéficie d’une aide de l’État.",
+    "source": "dca05e64"
+  },
+  "word/die Förderung/meaning": {
+    "text": "l’aide, le soutien (financier, éducatif)",
+    "source": "b47c82f5"
+  },
+  "word/die Geschäftsführerin/exampleTranslation": {
+    "text": "La directrice générale a parlé avec les employés.",
+    "source": "9a808065"
+  },
+  "word/die Geschäftsführerin/meaning": {
+    "text": "la gérante, la directrice générale",
+    "source": "33317c96"
+  },
+  "word/die Leiterin/exampleTranslation": {
+    "text": "La directrice de l’école s’appelle Mme Kern.",
+    "source": "30fb466e"
+  },
+  "word/die Leiterin/meaning": {
+    "text": "la directrice, la responsable",
+    "source": "7d54edad"
+  },
+  "word/die Stiftung/exampleTranslation": {
+    "text": "La fondation aide les enfants malades.",
+    "source": "23fb5059"
+  },
+  "word/die Stiftung/meaning": {
+    "text": "la fondation (organisme)",
+    "source": "402e2e58"
+  },
+  "word/fördern/exampleTranslation": {
+    "text": "L’association soutient de jeunes musiciens.",
+    "source": "83a4cec2"
+  },
+  "word/fördern/meaning": {
+    "text": "soutenir, encourager",
+    "source": "55fb3dfc"
+  },
+  "word/namhaft/exampleTranslation": {
+    "text": "Plusieurs chercheurs renommés ont participé.",
+    "source": "a214df2c"
+  },
+  "word/namhaft/meaning": {
+    "text": "renommé, reconnu",
+    "source": "c2e21ca4"
+  }
+}

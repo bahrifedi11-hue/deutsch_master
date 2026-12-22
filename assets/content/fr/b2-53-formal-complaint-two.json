@@ -1,0 +1,414 @@
+{
+  "b2-53-formal-complaint-two/examples/0/translation": {
+    "text": "Mesdames, Messieurs,",
+    "source": "6a109912"
+  },
+  "b2-53-formal-complaint-two/examples/1/translation": {
+    "text": "Je me réfère à ma réservation du 2 juin.",
+    "source": "85692a36"
+  },
+  "b2-53-formal-complaint-two/examples/2/translation": {
+    "text": "La chambre ne correspondait pas à la description de la brochure.",
+    "source": "5e09da43"
+  },
+  "b2-53-formal-complaint-two/examples/3/translation": {
+    "text": "Je demande donc une indemnisation de 200 euros.",
+    "source": "402e39b1"
+  },
+  "b2-53-formal-complaint-two/examples/4/translation": {
+    "text": "Cordialement",
+    "source": "664f7c94"
+  },
+  "b2-53-formal-complaint-two/exercises/0/explanation": {
+    "text": "Un début habituel : [[Hiermit beschwere ich mich über …]]",
+    "source": "766ba6e6"
+  },
+  "b2-53-formal-complaint-two/exercises/0/translation": {
+    "text": "Par la présente, je me plains du retard.",
+    "source": "01b45354"
+  },
+  "b2-53-formal-complaint-two/exercises/1/explanation": {
+    "text": "L’expression est fixe : [[sich gezwungen sehen]].",
+    "source": "bd31dc10"
+  },
+  "b2-53-formal-complaint-two/exercises/1/translation": {
+    "text": "Je me vois contraint de faire appel à un avocat.",
+    "source": "430fdf8e"
+  },
+  "b2-53-formal-complaint-two/exercises/2/explanation": {
+    "text": "Dans une réclamation officielle, on utilise le Passiv, sans insultes.",
+    "source": "7394c7d6"
+  },
+  "b2-53-formal-complaint-two/exercises/2/prompt": {
+    "text": "Quelle phrase est objective ?",
+    "source": "ae18b499"
+  },
+  "b2-53-formal-complaint-two/exercises/3/explanation": {
+    "text": "Le verbe soutenu [[erfolgte]] en deuxième, puis le temps.",
+    "source": "1c5f2395"
+  },
+  "b2-53-formal-complaint-two/exercises/3/translation": {
+    "text": "La réparation n’a eu lieu qu’en mai.",
+    "source": "27884870"
+  },
+  "b2-53-formal-complaint-two/exercises/4/explanation": {
+    "text": "Le délai avec [[bis zum]] + la date.",
+    "source": "a2227e98"
+  },
+  "b2-53-formal-complaint-two/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Bitte überweisen Sie das Geld ___ zum 30. April.]] (le délai)",
+    "source": "8e6e04a9"
+  },
+  "b2-53-formal-complaint-two/quiz/0/answer": {
+    "text": "le motif de la lettre",
+    "source": "7302a4c1"
+  },
+  "b2-53-formal-complaint-two/quiz/0/distractors/0": {
+    "text": "la menace d’aller au tribunal",
+    "source": "40752b64"
+  },
+  "b2-53-formal-complaint-two/quiz/0/distractors/1": {
+    "text": "le délai",
+    "source": "a8981091"
+  },
+  "b2-53-formal-complaint-two/quiz/0/prompt": {
+    "text": "Qu’écrit-on en premier dans une réclamation ?",
+    "source": "c05986d5"
+  },
+  "b2-53-formal-complaint-two/quiz/1/translation": {
+    "text": "Dans le cas contraire, je me verrai contraint d’engager des poursuites.",
+    "source": "fc6364ac"
+  },
+  "b2-53-formal-complaint-two/quiz/2/prompt": {
+    "text": "Quelle phrase est la plus ferme ?",
+    "source": "6807341a"
+  },
+  "b2-53-formal-complaint-two/quiz/3/translation": {
+    "text": "La livraison a eu lieu deux semaines trop tard.",
+    "source": "f6568679"
+  },
+  "b2-53-formal-complaint-two/quiz/4/translation": {
+    "text": "Jusqu’ici, mes lettres sont restées sans réponse.",
+    "source": "9214340d"
+  },
+  "b2-53-formal-complaint-two/sections/0/body": {
+    "text": "Motif de la lettre → les faits → les conséquences → la demande → le délai :",
+    "source": "0f3f58ca"
+  },
+  "b2-53-formal-complaint-two/sections/0/phrases/0/translation": {
+    "text": "Par la présente, je me plains de l’état de mon appartement.",
+    "source": "f0355bf6"
+  },
+  "b2-53-formal-complaint-two/sections/0/phrases/1/translation": {
+    "text": "Veuillez réparer les dégâts avant le 15 mars.",
+    "source": "f4f37939"
+  },
+  "b2-53-formal-complaint-two/sections/0/title": {
+    "text": "La structure",
+    "source": "01b24214"
+  },
+  "b2-53-formal-complaint-two/sections/1/body": {
+    "text": "On commence poliment, et on devient plus ferme si nécessaire :",
+    "source": "9c099b83"
+  },
+  "b2-53-formal-complaint-two/sections/1/phrases/0/translation": {
+    "text": "Je vous prie de résoudre le problème.",
+    "source": "ddfa4a61"
+  },
+  "b2-53-formal-complaint-two/sections/1/phrases/1/translation": {
+    "text": "J’attends une réponse d’ici vendredi.",
+    "source": "6bb9205e"
+  },
+  "b2-53-formal-complaint-two/sections/1/phrases/2/translation": {
+    "text": "Dans le cas contraire, je me verrai contraint d’engager des poursuites.",
+    "source": "fc6364ac"
+  },
+  "b2-53-formal-complaint-two/sections/1/title": {
+    "text": "De plus en plus ferme",
+    "source": "f5587883"
+  },
+  "b2-53-formal-complaint-two/sections/2/body": {
+    "text": "Le Nominalstil et le Passiv au lieu d’accuser directement. [[erfolgen]] est un verbe soutenu qui veut dire « avoir lieu, se faire » :",
+    "source": "23278906"
+  },
+  "b2-53-formal-complaint-two/sections/2/phrases/0/translation": {
+    "text": "La livraison n’a eu lieu qu’au bout de trois semaines.",
+    "source": "3b0712f5"
+  },
+  "b2-53-formal-complaint-two/sections/2/phrases/1/translation": {
+    "text": "On n’a pas répondu à mes appels.",
+    "source": "60ec63de"
+  },
+  "b2-53-formal-complaint-two/sections/2/title": {
+    "text": "Un style objectif",
+    "source": "89068f67"
+  },
+  "b2-53-formal-complaint-two/sections/3/body": {
+    "text": "Pas d’insultes, pas trop de points d’exclamation, pas d’émotions exagérées. On écrit [[Sie, Ihnen, Ihr]] avec une majuscule :",
+    "source": "14299484"
+  },
+  "b2-53-formal-complaint-two/sections/3/phrases/0/translation": {
+    "text": "Malheureusement, le service n’était pas satisfaisant.",
+    "source": "dec8eeda"
+  },
+  "b2-53-formal-complaint-two/sections/3/title": {
+    "text": "Ce qu’il faut éviter",
+    "source": "1924e8a2"
+  },
+  "b2-53-formal-complaint-two/support/0/answer": {
+    "text": "motif – faits – demande – délai",
+    "source": "eae09693"
+  },
+  "b2-53-formal-complaint-two/support/0/distractors/0": {
+    "text": "délai – salutation – motif – demande",
+    "source": "e889690a"
+  },
+  "b2-53-formal-complaint-two/support/0/distractors/1": {
+    "text": "demande – délai – faits – motif",
+    "source": "74ba7629"
+  },
+  "b2-53-formal-complaint-two/support/0/explanation": {
+    "text": "On explique le motif et les faits avant de demander.",
+    "source": "18736001"
+  },
+  "b2-53-formal-complaint-two/support/0/prompt": {
+    "text": "Quel est l’ordre correct ?",
+    "source": "fe4c4b8b"
+  },
+  "b2-53-formal-complaint-two/support/1/explanation": {
+    "text": "Le délai avec [[bis zum]].",
+    "source": "fb94337a"
+  },
+  "b2-53-formal-complaint-two/support/1/prompt": {
+    "text": "Quelle phrase est une demande avec un délai ?",
+    "source": "d1436c36"
+  },
+  "b2-53-formal-complaint-two/support/10/explanation": {
+    "text": "Pas d’insultes dans une lettre officielle.",
+    "source": "a91099d0"
+  },
+  "b2-53-formal-complaint-two/support/10/prompt": {
+    "text": "Quel mot n’a pas sa place dans une réclamation officielle ?",
+    "source": "f30a7bbc"
+  },
+  "b2-53-formal-complaint-two/support/11/explanation": {
+    "text": "Passiv : [[wurde]] en deuxième, et [[behoben]] à la fin.",
+    "source": "9aa2d12d"
+  },
+  "b2-53-formal-complaint-two/support/11/translation": {
+    "text": "Les dégâts n’ont pas été réparés.",
+    "source": "0c8a663b"
+  },
+  "b2-53-formal-complaint-two/support/12/explanation": {
+    "text": "Le vouvoiement avec une majuscule : [[Ihnen, Ihre]].",
+    "source": "e353d398"
+  },
+  "b2-53-formal-complaint-two/support/12/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-53-formal-complaint-two/support/13/explanation": {
+    "text": "Le vouvoiement avec une majuscule : [[Sie]].",
+    "source": "47e08de7"
+  },
+  "b2-53-formal-complaint-two/support/13/translation": {
+    "text": "Pouvez-vous me rembourser ?",
+    "source": "c21ca927"
+  },
+  "b2-53-formal-complaint-two/support/14/explanation": {
+    "text": "Le vouvoiement avec une majuscule, et [[mit]] avec le Dativ : [[Ihrem]].",
+    "source": "6fddb5bf"
+  },
+  "b2-53-formal-complaint-two/support/14/translation": {
+    "text": "Je voudrais parler à votre chef, M. Kunz.",
+    "source": "0296a20f"
+  },
+  "b2-53-formal-complaint-two/support/2/explanation": {
+    "text": "L’expression soutenue : [[sich beziehen auf]].",
+    "source": "8ab13a8a"
+  },
+  "b2-53-formal-complaint-two/support/2/translation": {
+    "text": "Je me réfère à votre lettre du 4 mars.",
+    "source": "a51b93f6"
+  },
+  "b2-53-formal-complaint-two/support/3/explanation": {
+    "text": "La formule finale d’une lettre officielle : [[Mit freundlichen Grüßen]].",
+    "source": "b72f55c2"
+  },
+  "b2-53-formal-complaint-two/support/3/prompt": {
+    "text": "Complète avec un seul mot : [[Mit freundlichen ___]]",
+    "source": "ebca856e"
+  },
+  "b2-53-formal-complaint-two/support/4/explanation": {
+    "text": "[[Ich bitte Sie]] est la première étape, polie.",
+    "source": "01bf31b3"
+  },
+  "b2-53-formal-complaint-two/support/4/prompt": {
+    "text": "Quelle phrase est la plus polie ?",
+    "source": "a8c77a87"
+  },
+  "b2-53-formal-complaint-two/support/5/explanation": {
+    "text": "[[erwarten]] avec l’Akkusativ : une demande plus ferme.",
+    "source": "6ca4ca6c"
+  },
+  "b2-53-formal-complaint-two/support/5/translation": {
+    "text": "J’attends de vous une solution rapide.",
+    "source": "c07541e9"
+  },
+  "b2-53-formal-complaint-two/support/6/explanation": {
+    "text": "On commence poliment et on devient plus ferme.",
+    "source": "5c7f8439"
+  },
+  "b2-53-formal-complaint-two/support/6/prompt": {
+    "text": "Classe du plus poli au plus ferme :",
+    "source": "ebeeac5e"
+  },
+  "b2-53-formal-complaint-two/support/7/explanation": {
+    "text": "L’expression : [[sich gezwungen sehen]].",
+    "source": "9ccbeb72"
+  },
+  "b2-53-formal-complaint-two/support/7/prompt": {
+    "text": "Complète avec un verbe : [[Ich ___ mich gezwungen, den Vertrag zu kündigen.]]",
+    "source": "d74d35bb"
+  },
+  "b2-53-formal-complaint-two/support/8/explanation": {
+    "text": "Le Passiv décrit les faits sans accuser directement.",
+    "source": "086854f5"
+  },
+  "b2-53-formal-complaint-two/support/8/prompt": {
+    "text": "Transforme en style objectif :",
+    "source": "dbb1d83e"
+  },
+  "b2-53-formal-complaint-two/support/9/explanation": {
+    "text": "[[erfolgen]] se conjugue avec [[sein]] au Perfekt : [[ist erfolgt]].",
+    "source": "e1e18b3c"
+  },
+  "b2-53-formal-complaint-two/support/9/translation": {
+    "text": "À ce jour, je n’ai reçu aucune réponse.",
+    "source": "7e1e51b6"
+  },
+  "b2-53-formal-complaint-two/title": {
+    "text": "Une réclamation officielle, ferme et polie",
+    "source": "a01d33a6"
+  },
+  "word/beanstanden/exampleTranslation": {
+    "text": "Vous pouvez contester la facture dans un délai d’une semaine.",
+    "source": "e570f4fa"
+  },
+  "word/beanstanden/meaning": {
+    "text": "contester, faire une réclamation sur",
+    "source": "c7483138"
+  },
+  "word/bemängeln/exampleTranslation": {
+    "text": "Le client a critiqué la propreté.",
+    "source": "9074b4b7"
+  },
+  "word/bemängeln/meaning": {
+    "text": "critiquer (un défaut)",
+    "source": "099f0c17"
+  },
+  "word/der Beschwerdebrief/exampleTranslation": {
+    "text": "Ma lettre de réclamation est restée sans réponse.",
+    "source": "1520c7cf"
+  },
+  "word/der Beschwerdebrief/meaning": {
+    "text": "la lettre de réclamation",
+    "source": "c172704f"
+  },
+  "word/der Rechtsanwalt/exampleTranslation": {
+    "text": "Mon avocat examine le contrat en ce moment.",
+    "source": "a3026e71"
+  },
+  "word/der Rechtsanwalt/meaning": {
+    "text": "l’avocat (inscrit au barreau)",
+    "source": "ec5c95c4"
+  },
+  "word/die Beanstandung/exampleTranslation": {
+    "text": "En cas de réclamation, veuillez appeler.",
+    "source": "949ef16d"
+  },
+  "word/die Beanstandung/meaning": {
+    "text": "la réclamation (sur un défaut)",
+    "source": "c3a60012"
+  },
+  "word/die Mietminderung/exampleTranslation": {
+    "text": "À cause de la moisissure, il demande une réduction de loyer.",
+    "source": "05b1471d"
+  },
+  "word/die Mietminderung/meaning": {
+    "text": "la réduction de loyer",
+    "source": "09bd7682"
+  },
+  "word/die Nachbesserung/exampleTranslation": {
+    "text": "Le client a droit à la correction du défaut.",
+    "source": "fca2f92b"
+  },
+  "word/die Nachbesserung/meaning": {
+    "text": "la remise en état, la correction (d’un défaut)",
+    "source": "f03b0b46"
+  },
+  "word/die Rechtsanwältin/exampleTranslation": {
+    "text": "L’avocate a gagné l’affaire.",
+    "source": "62d612ea"
+  },
+  "word/die Rechtsanwältin/meaning": {
+    "text": "l’avocate (inscrite au barreau)",
+    "source": "06a3ef7f"
+  },
+  "word/die Zumutung/exampleTranslation": {
+    "text": "Ce bruit est insupportable !",
+    "source": "d71db420"
+  },
+  "word/die Zumutung/meaning": {
+    "text": "la chose inacceptable, insupportable",
+    "source": "40d423c1"
+  },
+  "word/entschädigen/exampleTranslation": {
+    "text": "La compagnie aérienne doit indemniser les voyageurs.",
+    "source": "1c3c134b"
+  },
+  "word/entschädigen/meaning": {
+    "text": "indemniser, dédommager",
+    "source": "e3312481"
+  },
+  "word/erfolgen/exampleTranslation": {
+    "text": "Le paiement s’effectue à la fin du mois.",
+    "source": "a10ecfa7"
+  },
+  "word/erfolgen/meaning": {
+    "text": "avoir lieu, s’effectuer (soutenu)",
+    "source": "1863b64a"
+  },
+  "word/rechtliche Schritte/exampleTranslation": {
+    "text": "Les poursuites sont toujours le dernier recours.",
+    "source": "c3cefb40"
+  },
+  "word/rechtliche Schritte/meaning": {
+    "text": "les poursuites (judiciaires)",
+    "source": "04da5c33"
+  },
+  "word/sich gezwungen sehen/exampleTranslation": {
+    "text": "Nous pourrions nous voir contraints de mettre fin au contrat.",
+    "source": "7108e9d1"
+  },
+  "word/sich gezwungen sehen/meaning": {
+    "text": "se voir contraint (de)",
+    "source": "fdd73df6"
+  },
+  "word/unzumutbar/exampleTranslation": {
+    "text": "Sans chauffage, l’appartement est invivable en hiver.",
+    "source": "798735bb"
+  },
+  "word/unzumutbar/meaning": {
+    "text": "inacceptable, intolérable",
+    "source": "249629c4"
+  },
+  "word/zumutbar/exampleTranslation": {
+    "text": "Un trajet de 30 minutes est acceptable.",
+    "source": "9ccef336"
+  },
+  "word/zumutbar/meaning": {
+    "text": "acceptable, raisonnable",
+    "source": "8864af6a"
+  }
+}

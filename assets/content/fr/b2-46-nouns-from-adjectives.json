@@ -1,0 +1,386 @@
+{
+  "b2-46-nouns-from-adjectives/examples/0/translation": {
+    "text": "Le saut dans l’eau était courageux.",
+    "source": "655b122a"
+  },
+  "b2-46-nouns-from-adjectives/examples/1/translation": {
+    "text": "Le lac a une profondeur de 80 mètres.",
+    "source": "b7d2b8a7"
+  },
+  "b2-46-nouns-from-adjectives/examples/2/translation": {
+    "text": "N’écoute pas les ragots des gens !",
+    "source": "f6056574"
+  },
+  "b2-46-nouns-from-adjectives/examples/3/translation": {
+    "text": "Ce qu’il y avait de beau dans ce voyage, c’était le calme.",
+    "source": "6cea6fc9"
+  },
+  "b2-46-nouns-from-adjectives/examples/4/translation": {
+    "text": "Y a-t-il du nouveau ?",
+    "source": "21f19ecd"
+  },
+  "b2-46-nouns-from-adjectives/exercises/0/explanation": {
+    "text": "Les noms tirés du radical du verbe sont en général masculins : [[der Sprung]].",
+    "source": "a074b7e4"
+  },
+  "b2-46-nouns-from-adjectives/exercises/0/translation": {
+    "text": "sauter → Le saut faisait presque sept mètres.",
+    "source": "a885331a"
+  },
+  "b2-46-nouns-from-adjectives/exercises/1/explanation": {
+    "text": "À partir de [[hoch]] avec [[-e]] : [[die Höhe]].",
+    "source": "2e3664d3"
+  },
+  "b2-46-nouns-from-adjectives/exercises/1/translation": {
+    "text": "La hauteur de la tour est de 120 mètres. (haut)",
+    "source": "a7e31e7d"
+  },
+  "b2-46-nouns-from-adjectives/exercises/2/explanation": {
+    "text": "La forme [[Ge-…-e]] indique en général une répétition agaçante.",
+    "source": "14750f43"
+  },
+  "b2-46-nouns-from-adjectives/exercises/2/prompt": {
+    "text": "Quel mot exprime un sentiment négatif et une répétition ?",
+    "source": "67dbeee2"
+  },
+  "b2-46-nouns-from-adjectives/exercises/3/explanation": {
+    "text": "[[das Wesentliche]] est un nom tiré d’un adjectif, suivi directement du verbe.",
+    "source": "a3a254e7"
+  },
+  "b2-46-nouns-from-adjectives/exercises/3/translation": {
+    "text": "L’essentiel est à la première page.",
+    "source": "9ce4def4"
+  },
+  "b2-46-nouns-from-adjectives/exercises/4/explanation": {
+    "text": "La voyelle change : [[werfen → der Wurf]].",
+    "source": "4a0db297"
+  },
+  "b2-46-nouns-from-adjectives/exercises/4/prompt": {
+    "text": "Écris le nom sans article : [[werfen → der ___]]",
+    "source": "43912e15"
+  },
+  "b2-46-nouns-from-adjectives/quiz/0/translation": {
+    "text": "voler → Le vol pour Rome a du retard.",
+    "source": "f38f58e3"
+  },
+  "b2-46-nouns-from-adjectives/quiz/1/translation": {
+    "text": "Quelle est la largeur de la table ? – 90 centimètres. (large)",
+    "source": "6fc2bafb"
+  },
+  "b2-46-nouns-from-adjectives/quiz/2/translation": {
+    "text": "Je n’ai rien entendu de nouveau.",
+    "source": "7772f5ad"
+  },
+  "b2-46-nouns-from-adjectives/quiz/3/prompt": {
+    "text": "Que veut dire [[das Geschrei]] ?",
+    "source": "021ea0a9"
+  },
+  "b2-46-nouns-from-adjectives/quiz/4/translation": {
+    "text": "Le meilleur vient toujours à la fin.",
+    "source": "2779e369"
+  },
+  "b2-46-nouns-from-adjectives/sections/0/body": {
+    "text": "On prend le radical du verbe sans terminaison. Le nom est en général masculin, et la voyelle change souvent :",
+    "source": "15011f7e"
+  },
+  "b2-46-nouns-from-adjectives/sections/0/phrases/0/translation": {
+    "text": "voler → le vol · sauter → le saut · lancer → le lancer",
+    "source": "a11c6b3a"
+  },
+  "b2-46-nouns-from-adjectives/sections/0/phrases/1/translation": {
+    "text": "Le vol dure deux heures.",
+    "source": "8d21162e"
+  },
+  "b2-46-nouns-from-adjectives/sections/0/title": {
+    "text": "À partir du radical du verbe",
+    "source": "7debb8c1"
+  },
+  "b2-46-nouns-from-adjectives/sections/1/body": {
+    "text": "Le nom est féminin, et la voyelle change en général ([[a → ä, o → ö, u → ü]]) :",
+    "source": "58c16120"
+  },
+  "b2-46-nouns-from-adjectives/sections/1/phrases/0/translation": {
+    "text": "grand → la taille · haut → la hauteur · profond → la profondeur",
+    "source": "d7356650"
+  },
+  "b2-46-nouns-from-adjectives/sections/1/title": {
+    "text": "À partir de l’adjectif avec -e",
+    "source": "9e9434bf"
+  },
+  "b2-46-nouns-from-adjectives/sections/2/body": {
+    "text": "Le nom est neutre et exprime un sentiment négatif :",
+    "source": "fa791dd5"
+  },
+  "b2-46-nouns-from-adjectives/sections/2/phrases/0/translation": {
+    "text": "parler → le bavardage · crier → les cris",
+    "source": "28871cef"
+  },
+  "b2-46-nouns-from-adjectives/sections/2/phrases/1/translation": {
+    "text": "Ce bavardage m’énerve.",
+    "source": "ea8f3e23"
+  },
+  "b2-46-nouns-from-adjectives/sections/2/title": {
+    "text": "Ge-…-e : une répétition agaçante",
+    "source": "4615c09a"
+  },
+  "b2-46-nouns-from-adjectives/sections/3/body": {
+    "text": "L’adjectif devient un nom neutre avec une majuscule et une terminaison d’adjectif. Après [[etwas, nichts, viel]], la terminaison est [[-es]] :",
+    "source": "27f27beb"
+  },
+  "b2-46-nouns-from-adjectives/sections/3/phrases/0/translation": {
+    "text": "Le plus important, c’est la santé.",
+    "source": "f6e144cc"
+  },
+  "b2-46-nouns-from-adjectives/sections/3/phrases/1/translation": {
+    "text": "Je te souhaite bonne chance et beaucoup de belles choses.",
+    "source": "4101b00d"
+  },
+  "b2-46-nouns-from-adjectives/sections/3/title": {
+    "text": "das + adjectif : un sens général",
+    "source": "ed2a2028"
+  },
+  "b2-46-nouns-from-adjectives/support/0/explanation": {
+    "text": "La voyelle change : [[greifen → der Griff]].",
+    "source": "58a412ae"
+  },
+  "b2-46-nouns-from-adjectives/support/0/prompt": {
+    "text": "Écris le nom sans article : [[greifen → der ___]]",
+    "source": "68f68cea"
+  },
+  "b2-46-nouns-from-adjectives/support/1/explanation": {
+    "text": "De [[schwingen]] : un nom masculin sans terminaison.",
+    "source": "04d0ed8f"
+  },
+  "b2-46-nouns-from-adjectives/support/1/translation": {
+    "text": "Le geste du joueur de tennis était parfait.",
+    "source": "f405c866"
+  },
+  "b2-46-nouns-from-adjectives/support/10/explanation": {
+    "text": "Le pire : [[das Schlimmste]] est neutre et prend une majuscule.",
+    "source": "ee67427d"
+  },
+  "b2-46-nouns-from-adjectives/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-46-nouns-from-adjectives/support/11/explanation": {
+    "text": "La forme [[Ge-…-e]] : des allées et venues agaçantes.",
+    "source": "f601a14d"
+  },
+  "b2-46-nouns-from-adjectives/support/11/prompt": {
+    "text": "Quel mot exprime une répétition agaçante ?",
+    "source": "25b962de"
+  },
+  "b2-46-nouns-from-adjectives/support/12/explanation": {
+    "text": "Les noms en [[Ge-…-e]] sont neutres, et après [[mit]] vient le Dativ : [[dem]].",
+    "source": "0d57d9ae"
+  },
+  "b2-46-nouns-from-adjectives/support/12/translation": {
+    "text": "Arrête avec ces bavardages !",
+    "source": "07eea6e5"
+  },
+  "b2-46-nouns-from-adjectives/support/13/explanation": {
+    "text": "Les noms en [[Ge-]] qui expriment la répétition d’une action sont neutres.",
+    "source": "97e8d822"
+  },
+  "b2-46-nouns-from-adjectives/support/13/prompt": {
+    "text": "Quel est l’article de [[Geschrei]] et [[Gerede]] ?",
+    "source": "0e694d78"
+  },
+  "b2-46-nouns-from-adjectives/support/14/explanation": {
+    "text": "[[der Wurf]] vient de [[werfen]], suivi du verbe [[ging]].",
+    "source": "7afcfba6"
+  },
+  "b2-46-nouns-from-adjectives/support/14/translation": {
+    "text": "Malheureusement, le lancer a manqué sa cible.",
+    "source": "07dc4e13"
+  },
+  "b2-46-nouns-from-adjectives/support/2/explanation": {
+    "text": "Le radical du verbe sans terminaison, au masculin.",
+    "source": "7011e8fb"
+  },
+  "b2-46-nouns-from-adjectives/support/2/prompt": {
+    "text": "Quel est le nom formé à partir de [[beginnen]] ?",
+    "source": "7e3f84a8"
+  },
+  "b2-46-nouns-from-adjectives/support/3/explanation": {
+    "text": "[[gehen → der Gang]] : le radical change.",
+    "source": "96c06bf4"
+  },
+  "b2-46-nouns-from-adjectives/support/3/prompt": {
+    "text": "De quel verbe vient [[der Gang]] ?",
+    "source": "eb6e749e"
+  },
+  "b2-46-nouns-from-adjectives/support/4/explanation": {
+    "text": "À partir de [[tief]] avec [[-e]] : [[die Tiefe]].",
+    "source": "9450c52a"
+  },
+  "b2-46-nouns-from-adjectives/support/4/translation": {
+    "text": "Personne ne connaît exactement la profondeur du lac. (profond)",
+    "source": "3b43f820"
+  },
+  "b2-46-nouns-from-adjectives/support/5/explanation": {
+    "text": "Avec [[-e]], [[a]] devient [[ä]] : [[die Länge]].",
+    "source": "78848ada"
+  },
+  "b2-46-nouns-from-adjectives/support/5/prompt": {
+    "text": "Écris le nom sans article : [[lang → die ___]]",
+    "source": "240d0b23"
+  },
+  "b2-46-nouns-from-adjectives/support/6/explanation": {
+    "text": "Les noms tirés d’un adjectif avec [[-e]] sont féminins.",
+    "source": "5c0713c8"
+  },
+  "b2-46-nouns-from-adjectives/support/6/prompt": {
+    "text": "Quel est l’article des noms comme [[Größe, Höhe, Breite]] ?",
+    "source": "dc0a905f"
+  },
+  "b2-46-nouns-from-adjectives/support/7/explanation": {
+    "text": "Le nom avec le Genitiv, puis le verbe, et [[aus]] à la fin.",
+    "source": "023f051d"
+  },
+  "b2-46-nouns-from-adjectives/support/7/translation": {
+    "text": "La largeur de la rue ne suffit pas.",
+    "source": "1782c238"
+  },
+  "b2-46-nouns-from-adjectives/support/8/explanation": {
+    "text": "Après [[etwas]] : l’adjectif avec une majuscule et [[-es]].",
+    "source": "34426acb"
+  },
+  "b2-46-nouns-from-adjectives/support/8/translation": {
+    "text": "Il a dit quelque chose d’important.",
+    "source": "311eeb91"
+  },
+  "b2-46-nouns-from-adjectives/support/9/explanation": {
+    "text": "Après [[alles]], la terminaison est [[-e]] : [[alles Gute]].",
+    "source": "d1108f62"
+  },
+  "b2-46-nouns-from-adjectives/support/9/prompt": {
+    "text": "Complète avec le nom tiré de [[gut]] : [[Ich wünsche dir alles ___!]]",
+    "source": "26bcab7f"
+  },
+  "b2-46-nouns-from-adjectives/title": {
+    "text": "Des noms sans suffixe : der Flug et das Gute",
+    "source": "1abcc4fa"
+  },
+  "word/das Gerede/exampleTranslation": {
+    "text": "Ces ragots sur ses vêtements sont stupides.",
+    "source": "ebb1f95d"
+  },
+  "word/das Gerede/meaning": {
+    "text": "les ragots, le bavardage (creux)",
+    "source": "4e411dfd"
+  },
+  "word/das Weltall/exampleTranslation": {
+    "text": "Il y a d’innombrables étoiles dans l’univers.",
+    "source": "5daf5f00"
+  },
+  "word/das Weltall/meaning": {
+    "text": "l’univers, l’espace",
+    "source": "54880f2c"
+  },
+  "word/der Astronaut/exampleTranslation": {
+    "text": "L’astronaute est resté six mois là-haut.",
+    "source": "88c98760"
+  },
+  "word/der Astronaut/meaning": {
+    "text": "l’astronaute (homme)",
+    "source": "38e7544e"
+  },
+  "word/der Griff/exampleTranslation": {
+    "text": "La poignée de la porte est cassée.",
+    "source": "8303e252"
+  },
+  "word/der Griff/meaning": {
+    "text": "la poignée",
+    "source": "e564a0b6"
+  },
+  "word/der Satellit/exampleTranslation": {
+    "text": "Le satellite fournit des images du temps.",
+    "source": "b789754b"
+  },
+  "word/der Satellit/meaning": {
+    "text": "le satellite",
+    "source": "5e168040"
+  },
+  "word/der Schwung/exampleTranslation": {
+    "text": "Après les vacances, elle est revenue avec un nouvel élan.",
+    "source": "78b66ebb"
+  },
+  "word/der Schwung/meaning": {
+    "text": "l’élan, l’énergie",
+    "source": "3b883fe2"
+  },
+  "word/der Sprung/exampleTranslation": {
+    "text": "D’un bond, le chat était sur la table.",
+    "source": "1bd40af1"
+  },
+  "word/der Sprung/meaning": {
+    "text": "le saut, le bond",
+    "source": "3b3300b1"
+  },
+  "word/der Wurf/exampleTranslation": {
+    "text": "Le dernier lancer a apporté la victoire.",
+    "source": "9063643c"
+  },
+  "word/der Wurf/meaning": {
+    "text": "le lancer, le jet",
+    "source": "d9d62e64"
+  },
+  "word/die Astronautin/exampleTranslation": {
+    "text": "L’astronaute a fait signe à la caméra.",
+    "source": "e971d116"
+  },
+  "word/die Astronautin/meaning": {
+    "text": "l’astronaute (femme)",
+    "source": "3fb2120b"
+  },
+  "word/die Breite/exampleTranslation": {
+    "text": "L’armoire a une largeur de deux mètres.",
+    "source": "b1b11699"
+  },
+  "word/die Breite/meaning": {
+    "text": "la largeur",
+    "source": "a41ca721"
+  },
+  "word/die Höhe/exampleTranslation": {
+    "text": "À cette altitude, plus aucun arbre ne pousse.",
+    "source": "9aa22500"
+  },
+  "word/die Höhe/meaning": {
+    "text": "la hauteur, l’altitude",
+    "source": "b46574e7"
+  },
+  "word/die Raumfahrt/exampleTranslation": {
+    "text": "L’exploration spatiale coûte très cher.",
+    "source": "732b41f5"
+  },
+  "word/die Raumfahrt/meaning": {
+    "text": "l’exploration spatiale",
+    "source": "09c2daac"
+  },
+  "word/die Schwerkraft/exampleTranslation": {
+    "text": "Sans pesanteur, tout flotte.",
+    "source": "deb32524"
+  },
+  "word/die Schwerkraft/meaning": {
+    "text": "la pesanteur, la gravité",
+    "source": "4120b668"
+  },
+  "word/die Tiefe/exampleTranslation": {
+    "text": "Dans les profondeurs de la mer, il fait noir.",
+    "source": "6fd93a25"
+  },
+  "word/die Tiefe/meaning": {
+    "text": "la profondeur",
+    "source": "29573b2f"
+  },
+  "word/die Umlaufbahn/exampleTranslation": {
+    "text": "La station est en orbite autour de la Terre.",
+    "source": "a0026234"
+  },
+  "word/die Umlaufbahn/meaning": {
+    "text": "l’orbite",
+    "source": "93c10f90"
+  }
+}

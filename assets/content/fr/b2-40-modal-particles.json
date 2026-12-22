@@ -1,0 +1,466 @@
+{
+  "b2-40-modal-particles/examples/0/translation": {
+    "text": "Mais c’est super !",
+    "source": "ff5d23e9"
+  },
+  "b2-40-modal-particles/examples/1/translation": {
+    "text": "Assieds-toi donc !",
+    "source": "6e83c9f5"
+  },
+  "b2-40-modal-particles/examples/2/translation": {
+    "text": "Les enfants, ça fait du bruit, c’est comme ça.",
+    "source": "29b686e9"
+  },
+  "b2-40-modal-particles/examples/3/translation": {
+    "text": "Mais qu’est-ce que tu fais ici ?",
+    "source": "a362087b"
+  },
+  "b2-40-modal-particles/examples/4/translation": {
+    "text": "Elle a sans doute raté le bus.",
+    "source": "eaa986bc"
+  },
+  "b2-40-modal-particles/exercises/0/explanation": {
+    "text": "Dans une question, pour montrer de l’intérêt : [[denn]].",
+    "source": "4d56ab1d"
+  },
+  "b2-40-modal-particles/exercises/0/translation": {
+    "text": "D’où viens-tu donc ? Ton accent est intéressant !",
+    "source": "5138990f"
+  },
+  "b2-40-modal-particles/exercises/1/explanation": {
+    "text": "On ne peut rien y changer : [[halt]].",
+    "source": "078624ff"
+  },
+  "b2-40-modal-particles/exercises/1/translation": {
+    "text": "Il pleut. Eh bien, nous restons à la maison. On n’y peut rien.",
+    "source": "223c78d8"
+  },
+  "b2-40-modal-particles/exercises/2/explanation": {
+    "text": "[[wohl]] = une supposition.",
+    "source": "2572b1f5"
+  },
+  "b2-40-modal-particles/exercises/2/prompt": {
+    "text": "Que veut dire [[wohl]] ici ?",
+    "source": "719c2c2b"
+  },
+  "b2-40-modal-particles/exercises/3/explanation": {
+    "text": "[[doch]] au milieu de la phrase, pas au début.",
+    "source": "b466f044"
+  },
+  "b2-40-modal-particles/exercises/3/translation": {
+    "text": "Mais je l’ai déjà dit !",
+    "source": "6e09eb71"
+  },
+  "b2-40-modal-particles/exercises/4/explanation": {
+    "text": "[[mal]] rend l’ordre plus aimable.",
+    "source": "0207472a"
+  },
+  "b2-40-modal-particles/exercises/4/prompt": {
+    "text": "Complète avec un mot de trois lettres qui rend la demande plus aimable : [[Hör ___ zu!]]",
+    "source": "b11a8a4f"
+  },
+  "b2-40-modal-particles/quiz/0/translation": {
+    "text": "Quelle heure est-il donc ?",
+    "source": "702ae3cd"
+  },
+  "b2-40-modal-particles/quiz/1/answer": {
+    "text": "une information que les deux connaissent",
+    "source": "72e19f24"
+  },
+  "b2-40-modal-particles/quiz/1/distractors/0": {
+    "text": "la réponse à une question",
+    "source": "f3750cbc"
+  },
+  "b2-40-modal-particles/quiz/1/distractors/1": {
+    "text": "une demande aimable",
+    "source": "264b04c2"
+  },
+  "b2-40-modal-particles/quiz/1/prompt": {
+    "text": "À quoi sert [[ja]] ici ?",
+    "source": "306cfa25"
+  },
+  "b2-40-modal-particles/quiz/2/translation": {
+    "text": "J’ai raté le train. Bon, eh bien, je prendrai le suivant.",
+    "source": "790325a4"
+  },
+  "b2-40-modal-particles/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-40-modal-particles/quiz/4/translation": {
+    "text": "Il n’a sans doute pas le temps.",
+    "source": "1d781627"
+  },
+  "b2-40-modal-particles/sections/0/body": {
+    "text": "On les appelle Modalpartikeln. Ils donnent un ton et un sentiment à la phrase, sans changer l’information. Ils ne se mettent pas en tête de phrase, ne sont pas accentués et se placent au milieu. On les utilise à l’oral.",
+    "source": "0f41ce32"
+  },
+  "b2-40-modal-particles/sections/0/phrases/0/translation": {
+    "text": "Viens ! → Viens voir un peu ! (plus aimable)",
+    "source": "bd5ac776"
+  },
+  "b2-40-modal-particles/sections/0/title": {
+    "text": "Que sont ces mots ?",
+    "source": "8a8ae39f"
+  },
+  "b2-40-modal-particles/sections/1/body": {
+    "text": "[[ja]] : une information que les deux connaissent, ou l’étonnement. [[doch]] : un rappel ou une incitation :",
+    "source": "d7210a6a"
+  },
+  "b2-40-modal-particles/sections/1/phrases/0/translation": {
+    "text": "Tu le sais bien.",
+    "source": "df3dc603"
+  },
+  "b2-40-modal-particles/sections/1/phrases/1/translation": {
+    "text": "Tiens, tu as de nouvelles chaussures !",
+    "source": "f43dc69f"
+  },
+  "b2-40-modal-particles/sections/1/phrases/2/translation": {
+    "text": "Mais je te l’ai dit !",
+    "source": "9dd1c557"
+  },
+  "b2-40-modal-particles/sections/1/title": {
+    "text": "ja et doch",
+    "source": "175a4649"
+  },
+  "b2-40-modal-particles/sections/2/body": {
+    "text": "Le sens est le même : c’est comme ça, on ne peut rien y changer. [[halt]] est plus fréquent dans le sud :",
+    "source": "3cd8df41"
+  },
+  "b2-40-modal-particles/sections/2/phrases/0/translation": {
+    "text": "C’est comme ça.",
+    "source": "5bd58a52"
+  },
+  "b2-40-modal-particles/sections/2/phrases/1/translation": {
+    "text": "Alors, il ne nous reste plus qu’à attendre.",
+    "source": "9bc49b52"
+  },
+  "b2-40-modal-particles/sections/2/title": {
+    "text": "halt et eben",
+    "source": "f71f82b5"
+  },
+  "b2-40-modal-particles/sections/3/body": {
+    "text": "[[wohl]] : une supposition. [[denn]] : l’intérêt, seulement dans une question. [[mal]] : une demande plus aimable :",
+    "source": "7699a6ae"
+  },
+  "b2-40-modal-particles/sections/3/phrases/0/translation": {
+    "text": "Il est sans doute malade.",
+    "source": "df4b6104"
+  },
+  "b2-40-modal-particles/sections/3/phrases/1/translation": {
+    "text": "Et toi, comment tu t’appelles ?",
+    "source": "d248c51c"
+  },
+  "b2-40-modal-particles/sections/3/phrases/2/translation": {
+    "text": "Tu peux m’aider un instant ?",
+    "source": "8fddf634"
+  },
+  "b2-40-modal-particles/sections/3/title": {
+    "text": "wohl, denn et mal",
+    "source": "0c5affbe"
+  },
+  "b2-40-modal-particles/support/0/explanation": {
+    "text": "Une question qui montre de l’intérêt : [[denn]].",
+    "source": "cc3ddaea"
+  },
+  "b2-40-modal-particles/support/0/translation": {
+    "text": "Et où habites-tu maintenant ?",
+    "source": "c8ccd899"
+  },
+  "b2-40-modal-particles/support/1/answer": {
+    "text": "dans une question",
+    "source": "f620bed5"
+  },
+  "b2-40-modal-particles/support/1/distractors/0": {
+    "text": "dans un ordre",
+    "source": "1a4069f4"
+  },
+  "b2-40-modal-particles/support/1/distractors/1": {
+    "text": "dans une phrase affirmative",
+    "source": "5d108ab5"
+  },
+  "b2-40-modal-particles/support/1/explanation": {
+    "text": "Par exemple : [[Was ist denn passiert?]]",
+    "source": "e53f3d62"
+  },
+  "b2-40-modal-particles/support/1/prompt": {
+    "text": "Dans quel type de phrase utilise-t-on [[denn]] dans ce sens ?",
+    "source": "5418aa5e"
+  },
+  "b2-40-modal-particles/support/10/explanation": {
+    "text": "[[halt]] après le verbe, au milieu de la phrase.",
+    "source": "269e866c"
+  },
+  "b2-40-modal-particles/support/10/translation": {
+    "text": "Il est encore très jeune, voilà tout.",
+    "source": "cbfa33a3"
+  },
+  "b2-40-modal-particles/support/11/explanation": {
+    "text": "[[ja]] après le verbe, au milieu de la phrase.",
+    "source": "1108401e"
+  },
+  "b2-40-modal-particles/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-40-modal-particles/support/12/answer": {
+    "text": "en tête de phrase",
+    "source": "247917d3"
+  },
+  "b2-40-modal-particles/support/12/distractors/0": {
+    "text": "au milieu de la phrase",
+    "source": "2bd396d3"
+  },
+  "b2-40-modal-particles/support/12/distractors/1": {
+    "text": "après le verbe",
+    "source": "e266067d"
+  },
+  "b2-40-modal-particles/support/12/explanation": {
+    "text": "Ils se placent au milieu de la phrase, sans accent.",
+    "source": "145a37c7"
+  },
+  "b2-40-modal-particles/support/12/prompt": {
+    "text": "Où ces mots ne peuvent-ils pas se placer ?",
+    "source": "8fb97c8f"
+  },
+  "b2-40-modal-particles/support/13/explanation": {
+    "text": "[[mal]] après le sujet et le pronom.",
+    "source": "e6ca7edf"
+  },
+  "b2-40-modal-particles/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-40-modal-particles/support/14/answer": {
+    "text": "dans une lettre officielle",
+    "source": "f698807f"
+  },
+  "b2-40-modal-particles/support/14/distractors/0": {
+    "text": "dans une lettre à un ami",
+    "source": "650b74a3"
+  },
+  "b2-40-modal-particles/support/14/distractors/1": {
+    "text": "dans une conversation courante",
+    "source": "c0d9ff13"
+  },
+  "b2-40-modal-particles/support/14/explanation": {
+    "text": "Ils appartiennent à la langue parlée.",
+    "source": "ca701408"
+  },
+  "b2-40-modal-particles/support/14/prompt": {
+    "text": "Dans quel texte n’utilise-t-on normalement pas ces mots ?",
+    "source": "3fc4f82b"
+  },
+  "b2-40-modal-particles/support/2/explanation": {
+    "text": "[[Was ist denn los?]] est une question très courante.",
+    "source": "d552eaa1"
+  },
+  "b2-40-modal-particles/support/2/prompt": {
+    "text": "Complète avec un mot qui montre de l’intérêt : [[Was ist ___ los?]]",
+    "source": "324175bf"
+  },
+  "b2-40-modal-particles/support/3/explanation": {
+    "text": "[[denn]] après le verbe et le sujet, pas en tête de phrase.",
+    "source": "fbaf7c14"
+  },
+  "b2-40-modal-particles/support/3/translation": {
+    "text": "Mais pourquoi tu pleures ?",
+    "source": "0242a75b"
+  },
+  "b2-40-modal-particles/support/4/explanation": {
+    "text": "Une information que les deux connaissent : [[ja]].",
+    "source": "cfb68d97"
+  },
+  "b2-40-modal-particles/support/4/translation": {
+    "text": "Tu le sais bien, nous en avons souvent parlé.",
+    "source": "425502e8"
+  },
+  "b2-40-modal-particles/support/5/answer": {
+    "text": "une incitation",
+    "source": "deeaede4"
+  },
+  "b2-40-modal-particles/support/5/distractors/0": {
+    "text": "une supposition",
+    "source": "a838276c"
+  },
+  "b2-40-modal-particles/support/5/distractors/1": {
+    "text": "la tristesse",
+    "source": "b9619f87"
+  },
+  "b2-40-modal-particles/support/5/explanation": {
+    "text": "Dans une demande, [[doch]] essaie de convaincre gentiment.",
+    "source": "cd94bf19"
+  },
+  "b2-40-modal-particles/support/5/prompt": {
+    "text": "À quoi sert [[doch]] ici ?",
+    "source": "13a6ed04"
+  },
+  "b2-40-modal-particles/support/6/explanation": {
+    "text": "On rappelle une raison que l’autre connaît : [[doch]].",
+    "source": "4fa59e20"
+  },
+  "b2-40-modal-particles/support/6/translation": {
+    "text": "Tu ne peux pas partir. Tu as de la fièvre, voyons !",
+    "source": "3fb9aab0"
+  },
+  "b2-40-modal-particles/support/7/answer": {
+    "text": "quand on est étonné",
+    "source": "8c951808"
+  },
+  "b2-40-modal-particles/support/7/distractors/0": {
+    "text": "quand on donne un ordre",
+    "source": "cc1ff24a"
+  },
+  "b2-40-modal-particles/support/7/distractors/1": {
+    "text": "quand on doute",
+    "source": "bcd91d10"
+  },
+  "b2-40-modal-particles/support/7/explanation": {
+    "text": "Ici, [[ja]] exprime l’étonnement.",
+    "source": "8e81a9be"
+  },
+  "b2-40-modal-particles/support/7/prompt": {
+    "text": "Quand dit-on cette phrase ?",
+    "source": "30daf000"
+  },
+  "b2-40-modal-particles/support/8/explanation": {
+    "text": "On ne peut rien y changer : [[eben]].",
+    "source": "d8fce396"
+  },
+  "b2-40-modal-particles/support/8/translation": {
+    "text": "C’est la vie.",
+    "source": "f30f4e0b"
+  },
+  "b2-40-modal-particles/support/9/explanation": {
+    "text": "[[halt]] et [[eben]] ont le même sens, et [[halt]] est plus fréquent dans le sud.",
+    "source": "fc653383"
+  },
+  "b2-40-modal-particles/support/9/prompt": {
+    "text": "Quel mot a ici le même sens que [[eben]] ?",
+    "source": "bb8b0a98"
+  },
+  "b2-40-modal-particles/title": {
+    "text": "De petits mots : ja, doch, halt et eben",
+    "source": "c13f5c00"
+  },
+  "word/betonen/exampleTranslation": {
+    "text": "Accentuez la fin du mot !",
+    "source": "17efd334"
+  },
+  "word/betonen/meaning": {
+    "text": "accentuer, souligner",
+    "source": "13bedfc0"
+  },
+  "word/das Geplauder/exampleTranslation": {
+    "text": "Le bavardage de la table voisine le dérangeait.",
+    "source": "19befdf6"
+  },
+  "word/das Geplauder/meaning": {
+    "text": "le bavardage",
+    "source": "3e7a5e69"
+  },
+  "word/der Akzent/exampleTranslation": {
+    "text": "Il parle allemand avec un léger accent.",
+    "source": "fc59494c"
+  },
+  "word/der Akzent/meaning": {
+    "text": "l’accent (d’une personne)",
+    "source": "a2040054"
+  },
+  "word/der Dialekt/exampleTranslation": {
+    "text": "En Bavière, beaucoup de gens parlent un dialecte.",
+    "source": "73d60778"
+  },
+  "word/der Dialekt/meaning": {
+    "text": "le dialecte",
+    "source": "565eafdb"
+  },
+  "word/der Tonfall/exampleTranslation": {
+    "text": "Son ton est soudain devenu très froid.",
+    "source": "9cc1d052"
+  },
+  "word/der Tonfall/meaning": {
+    "text": "le ton (de la voix)",
+    "source": "eb4d2ff0"
+  },
+  "word/der Wortschatz/exampleTranslation": {
+    "text": "La lecture enrichit le vocabulaire.",
+    "source": "19f15cd0"
+  },
+  "word/der Wortschatz/meaning": {
+    "text": "le vocabulaire",
+    "source": "a2d8d685"
+  },
+  "word/die Betonung/exampleTranslation": {
+    "text": "L’accent est sur la première syllabe.",
+    "source": "ec10a6e3"
+  },
+  "word/die Betonung/meaning": {
+    "text": "l’accent tonique, l’accentuation",
+    "source": "8654de9f"
+  },
+  "word/die Hochsprache/exampleTranslation": {
+    "text": "Aux informations, on entend la langue standard.",
+    "source": "fc402ba2"
+  },
+  "word/die Hochsprache/meaning": {
+    "text": "la langue standard",
+    "source": "ea914bb7"
+  },
+  "word/die Mundart/exampleTranslation": {
+    "text": "Seuls les gens de la vallée comprennent ce patois.",
+    "source": "378dea6d"
+  },
+  "word/die Mundart/meaning": {
+    "text": "le parler local, le patois",
+    "source": "ac6ebd23"
+  },
+  "word/die Umgangssprache/exampleTranslation": {
+    "text": "Ce mot appartient à la langue familière.",
+    "source": "7f4032c1"
+  },
+  "word/die Umgangssprache/meaning": {
+    "text": "la langue familière",
+    "source": "6319fb42"
+  },
+  "word/eben/exampleTranslation": {
+    "text": "Si tu ne veux pas, eh bien, j’irai seul.",
+    "source": "c0123a57"
+  },
+  "word/eben/meaning": {
+    "text": "eh bien (il n’y a pas d’autre solution)",
+    "source": "e578b106"
+  },
+  "word/halt/exampleTranslation": {
+    "text": "C’est tout simplement le prix de la liberté.",
+    "source": "801d1d6b"
+  },
+  "word/halt/meaning": {
+    "text": "c’est comme ça (on n’y peut rien)",
+    "source": "a832f494"
+  },
+  "word/nuscheln/exampleTranslation": {
+    "text": "Je ne te comprends pas, tu marmonnes.",
+    "source": "af211a02"
+  },
+  "word/nuscheln/meaning": {
+    "text": "marmonner, mal articuler",
+    "source": "7a146e0e"
+  },
+  "word/plaudern/exampleTranslation": {
+    "text": "Nous avons bavardé autour d’une tasse de thé.",
+    "source": "eb1739e8"
+  },
+  "word/plaudern/meaning": {
+    "text": "bavarder",
+    "source": "c759daa1"
+  },
+  "word/umgangssprachlich/exampleTranslation": {
+    "text": "La lettre a un ton trop familier.",
+    "source": "54d5b96c"
+  },
+  "word/umgangssprachlich/meaning": {
+    "text": "familier, de la langue parlée",
+    "source": "93c61fe3"
+  }
+}

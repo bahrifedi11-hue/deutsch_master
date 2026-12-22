@@ -1,6 +1,386 @@
 {
+  "b2-01-temporal-clauses/examples/0/translation": {
+    "text": "Dès que le film est fini, nous allons nous coucher.",
+    "source": "c62f3133"
+  },
+  "b2-01-temporal-clauses/examples/1/translation": {
+    "text": "Tant que le soleil brille, nous restons dehors.",
+    "source": "15952115"
+  },
+  "b2-01-temporal-clauses/examples/2/translation": {
+    "text": "Chaque fois qu’elle va à Vienne, elle rend visite à sa tante.",
+    "source": "765356a1"
+  },
+  "b2-01-temporal-clauses/examples/3/translation": {
+    "text": "Il a lu attentivement le contrat avant de le signer.",
+    "source": "71e76d26"
+  },
+  "b2-01-temporal-clauses/examples/4/translation": {
+    "text": "Dès qu’elle aura économisé l’argent, elle s’achètera un vélo.",
+    "source": "5ce197a7"
+  },
+  "b2-01-temporal-clauses/exercises/0/explanation": {
+    "text": "L’envoi suit tout de suite l’arrivée : [[sobald]].",
+    "source": "eefedca7"
+  },
+  "b2-01-temporal-clauses/exercises/0/translation": {
+    "text": "Dès que je suis à la maison, je t’envoie les photos.",
+    "source": "b98b8214"
+  },
+  "b2-01-temporal-clauses/exercises/1/explanation": {
+    "text": "Les deux actions durent aussi longtemps l’une que l’autre : [[solange]].",
+    "source": "feeff869"
+  },
+  "b2-01-temporal-clauses/exercises/1/translation": {
+    "text": "Tant que le bébé dort, nous pouvons parler tranquillement. Après, ce ne sera plus possible.",
+    "source": "d48f79db"
+  },
+  "b2-01-temporal-clauses/exercises/2/explanation": {
+    "text": "Le verbe [[sehe]] est à la fin de la subordonnée, puis [[lacht]] vient juste après la virgule.",
+    "source": "ffff39cb"
+  },
+  "b2-01-temporal-clauses/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-01-temporal-clauses/exercises/3/explanation": {
+    "text": "[[ehe]] = [[bevor]] : le verbe [[kochst]] est à la fin de la subordonnée.",
+    "source": "863e317c"
+  },
+  "b2-01-temporal-clauses/exercises/3/translation": {
+    "text": "Avant de cuisiner, tu dois faire les courses.",
+    "source": "790c75c4"
+  },
+  "b2-01-temporal-clauses/exercises/4/explanation": {
+    "text": "D’abord la lecture, puis tout de suite la réponse : [[sobald]].",
+    "source": "5a9a2ebd"
+  },
+  "b2-01-temporal-clauses/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[___ ich den Brief gelesen habe, antworte ich.]] (dès que)",
+    "source": "217c4c0a"
+  },
+  "b2-01-temporal-clauses/quiz/0/translation": {
+    "text": "Dès que la pluie s’est arrêtée, nous partons.",
+    "source": "90039e9b"
+  },
+  "b2-01-temporal-clauses/quiz/1/translation": {
+    "text": "Tant que tu as de la fièvre, tu ne peux pas aller nager.",
+    "source": "edb994e4"
+  },
+  "b2-01-temporal-clauses/quiz/2/prompt": {
+    "text": "Que veut dire [[sooft]] dans cette phrase ?",
+    "source": "597b4ffd"
+  },
+  "b2-01-temporal-clauses/quiz/3/translation": {
+    "text": "Avant de partir, il boit un café.",
+    "source": "02adff87"
+  },
+  "b2-01-temporal-clauses/quiz/4/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-01-temporal-clauses/sections/0/body": {
+    "text": "Elles introduisent toutes une subordonnée : le verbe conjugué est donc à la fin.\nSi la subordonnée vient en premier, le verbe de la principale suit juste après la virgule.",
+    "source": "8366b8d3"
+  },
+  "b2-01-temporal-clauses/sections/0/phrases/0/translation": {
+    "text": "Dès qu’il fait jour, je me lève.",
+    "source": "b9da1f35"
+  },
+  "b2-01-temporal-clauses/sections/0/phrases/1/translation": {
+    "text": "Tant que tu habites ici, tu aides à la maison.",
+    "source": "8fe94e07"
+  },
+  "b2-01-temporal-clauses/sections/0/phrases/2/translation": {
+    "text": "Chaque fois que je peux, j’y vais à pied.",
+    "source": "c6fa83ce"
+  },
+  "b2-01-temporal-clauses/sections/0/phrases/3/translation": {
+    "text": "Avant de partir, j’éteins la lumière.",
+    "source": "d031f051"
+  },
+  "b2-01-temporal-clauses/sections/0/title": {
+    "text": "Quatre nouvelles conjonctions de temps",
+    "source": "4594a5d5"
+  },
+  "b2-01-temporal-clauses/sections/1/body": {
+    "text": "[[sobald]] : une action commence juste après l’autre. [[solange]] : deux actions durent aussi longtemps l’une que l’autre. [[sooft]] : à chaque fois. [[ehe]] est comme [[bevor]], mais plutôt à l’écrit.",
+    "source": "b27f7c9c"
+  },
+  "b2-01-temporal-clauses/sections/1/title": {
+    "text": "Quelle conjonction pour quel sens ?",
+    "source": "f57734e9"
+  },
+  "b2-01-temporal-clauses/sections/2/body": {
+    "text": "Avec [[solange]], on utilise le même temps dans les deux parties. Avec [[sobald]], la première action est souvent au Perfekt et la seconde au présent :",
+    "source": "cad5a624"
+  },
+  "b2-01-temporal-clauses/sections/2/phrases/0/translation": {
+    "text": "Dès que je suis arrivé, je t’appelle.",
+    "source": "9568a6c5"
+  },
+  "b2-01-temporal-clauses/sections/2/phrases/1/translation": {
+    "text": "Tant qu’il était malade, il est resté au lit.",
+    "source": "920efec5"
+  },
+  "b2-01-temporal-clauses/sections/2/title": {
+    "text": "Les temps",
+    "source": "43c36810"
+  },
+  "b2-01-temporal-clauses/sections/3/body": {
+    "text": "La conjonction s’écrit en un mot : [[solange du lernst]]. Dans une question ou une description, on écrit deux mots : [[so lange]] (si longtemps) et [[so oft]] (si souvent) :",
+    "source": "d220e136"
+  },
+  "b2-01-temporal-clauses/sections/3/phrases/0/translation": {
+    "text": "Pourquoi est-ce que ça a duré si longtemps ?",
+    "source": "53855e16"
+  },
+  "b2-01-temporal-clauses/sections/3/title": {
+    "text": "Attention : un mot ou deux ?",
+    "source": "d3d535c3"
+  },
+  "b2-01-temporal-clauses/support/0/explanation": {
+    "text": "D’abord, je le sais, puis j’appelle tout de suite : [[sobald]].",
+    "source": "9c8ed350"
+  },
+  "b2-01-temporal-clauses/support/0/translation": {
+    "text": "Je t’appelle dès que j’en sais plus.",
+    "source": "1fd90212"
+  },
+  "b2-01-temporal-clauses/support/1/explanation": {
+    "text": "[[sobald]] : on commence à manger juste après.",
+    "source": "667076d0"
+  },
+  "b2-01-temporal-clauses/support/1/prompt": {
+    "text": "Quelle phrase veut dire « dès que » ?",
+    "source": "6d0535c2"
+  },
+  "b2-01-temporal-clauses/support/10/explanation": {
+    "text": "[[ehe]] et [[bevor]] ont le même sens : avant que.",
+    "source": "17d96c34"
+  },
+  "b2-01-temporal-clauses/support/10/prompt": {
+    "text": "Quel mot a le même sens que [[ehe]] ?",
+    "source": "a9e7176c"
+  },
+  "b2-01-temporal-clauses/support/11/explanation": {
+    "text": "[[abfahren]] est un verbe à particule ; dans la subordonnée, il s’écrit en un mot à la fin.",
+    "source": "f66e9ccd"
+  },
+  "b2-01-temporal-clauses/support/11/translation": {
+    "text": "Avant de partir, nous prenons encore de l’essence.",
+    "source": "32a15be1"
+  },
+  "b2-01-temporal-clauses/support/12/explanation": {
+    "text": "Le verbe à la fin de la subordonnée, puis tout de suite celui de la principale.",
+    "source": "9977d33e"
+  },
+  "b2-01-temporal-clauses/support/12/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-01-temporal-clauses/support/13/explanation": {
+    "text": "Le même temps dans les deux parties, et le verbe conjugué à la fin : [[ist]].",
+    "source": "27cb21b6"
+  },
+  "b2-01-temporal-clauses/support/13/translation": {
+    "text": "Tant que le magasin est ouvert, tu peux faire tes courses.",
+    "source": "5a600997"
+  },
+  "b2-01-temporal-clauses/support/14/explanation": {
+    "text": "Les deux verbes se suivent, séparés par une virgule : [[frage, sagt]].",
+    "source": "14b12fcc"
+  },
+  "b2-01-temporal-clauses/support/14/translation": {
+    "text": "Chaque fois que je lui pose une question, il ne dit rien.",
+    "source": "8b9c2ea8"
+  },
+  "b2-01-temporal-clauses/support/2/explanation": {
+    "text": "Le verbe [[kommt]] est à la fin de la subordonnée, puis [[steigen]] vient tout de suite.",
+    "source": "28258318"
+  },
+  "b2-01-temporal-clauses/support/2/translation": {
+    "text": "Dès que le bus arrive, nous montons.",
+    "source": "f168e6bd"
+  },
+  "b2-01-temporal-clauses/support/3/explanation": {
+    "text": "L’attente dure aussi longtemps que je suis dans le magasin : [[solange]].",
+    "source": "06149b79"
+  },
+  "b2-01-temporal-clauses/support/3/translation": {
+    "text": "Attends ici tant que je suis dans le magasin, s’il te plaît.",
+    "source": "ba9ca7af"
+  },
+  "b2-01-temporal-clauses/support/4/explanation": {
+    "text": "La conjonction s’écrit en un seul mot : [[solange]].",
+    "source": "0280cf33"
+  },
+  "b2-01-temporal-clauses/support/4/prompt": {
+    "text": "Complète avec un seul mot : [[___ ich lebe, vergesse ich das nicht.]] (tant que)",
+    "source": "327466a8"
+  },
+  "b2-01-temporal-clauses/support/5/explanation": {
+    "text": "Ici, il n’y a pas de subordonnée, mais une durée : [[so lange]]. La conjonction [[solange]] s’écrit en un mot.",
+    "source": "8d02de47"
+  },
+  "b2-01-temporal-clauses/support/5/prompt": {
+    "text": "Où faut-il écrire deux mots séparés ?",
+    "source": "56ba1285"
+  },
+  "b2-01-temporal-clauses/support/6/explanation": {
+    "text": "[[immer]] indique la répétition : [[sooft]].",
+    "source": "1f0138bb"
+  },
+  "b2-01-temporal-clauses/support/6/translation": {
+    "text": "Chaque fois que nous nous voyons, nous parlons de foot. C’est toujours comme ça.",
+    "source": "6e6fd6ab"
+  },
+  "b2-01-temporal-clauses/support/7/explanation": {
+    "text": "À chaque fois que tu veux : [[sooft]].",
+    "source": "4e140945"
+  },
+  "b2-01-temporal-clauses/support/7/prompt": {
+    "text": "Complète avec un seul mot : [[Du darfst mich besuchen, ___ du willst.]] (chaque fois que)",
+    "source": "fd52de4f"
+  },
+  "b2-01-temporal-clauses/support/8/explanation": {
+    "text": "[[sooft]] = à chaque fois que.",
+    "source": "a0aa2cb5"
+  },
+  "b2-01-temporal-clauses/support/8/prompt": {
+    "text": "Quelle phrase exprime la répétition ?",
+    "source": "74bbe705"
+  },
+  "b2-01-temporal-clauses/support/9/explanation": {
+    "text": "D’abord se laver les mains, puis manger : [[ehe]].",
+    "source": "849d6430"
+  },
+  "b2-01-temporal-clauses/support/9/translation": {
+    "text": "Lave-toi les mains avant de manger !",
+    "source": "832c95be"
+  },
   "b2-01-temporal-clauses/title": {
     "text": "Les propositions de temps : sobald, solange, sooft et ehe",
     "source": "2342a8a9"
+  },
+  "word/aufschieben/exampleTranslation": {
+    "text": "Tu ne devrais pas repousser plus longtemps ta visite chez le médecin.",
+    "source": "d98aabb9"
+  },
+  "word/aufschieben/meaning": {
+    "text": "repousser, remettre à plus tard",
+    "source": "6a50c53d"
+  },
+  "word/dauerhaft/exampleTranslation": {
+    "text": "Nous cherchons une solution durable.",
+    "source": "91b5c76a"
+  },
+  "word/dauerhaft/meaning": {
+    "text": "durable, permanent",
+    "source": "addf3679"
+  },
+  "word/der Rhythmus/exampleTranslation": {
+    "text": "Après les vacances, il a du mal à retrouver son rythme.",
+    "source": "2f4b50dc"
+  },
+  "word/der Rhythmus/meaning": {
+    "text": "le rythme",
+    "source": "8a0b9690"
+  },
+  "word/der Zeitraum/exampleTranslation": {
+    "text": "Pendant cette période, il n’y a eu aucun problème.",
+    "source": "6c8b4386"
+  },
+  "word/der Zeitraum/meaning": {
+    "text": "la période",
+    "source": "664df618"
+  },
+  "word/die Gelassenheit/exampleTranslation": {
+    "text": "Elle a réagi avec beaucoup de calme.",
+    "source": "22c08596"
+  },
+  "word/die Gelassenheit/meaning": {
+    "text": "le calme, la sérénité",
+    "source": "8cd4c304"
+  },
+  "word/die Hektik/exampleTranslation": {
+    "text": "Dans la précipitation, j’ai oublié ma clé.",
+    "source": "57e70c6b"
+  },
+  "word/die Hektik/meaning": {
+    "text": "l’agitation, la précipitation",
+    "source": "7ec1cbe5"
+  },
+  "word/die Zeitverschwendung/exampleTranslation": {
+    "text": "Cette réunion était une pure perte de temps.",
+    "source": "76d8c8c8"
+  },
+  "word/die Zeitverschwendung/meaning": {
+    "text": "la perte de temps",
+    "source": "b2eda846"
+  },
+  "word/hektisch/exampleTranslation": {
+    "text": "Le matin, c’est toujours la course chez nous.",
+    "source": "8e8bbeb7"
+  },
+  "word/hektisch/meaning": {
+    "text": "agité, trépidant",
+    "source": "4bf34006"
+  },
+  "word/sich verspäten/exampleTranslation": {
+    "text": "Excusez-moi d’être en retard.",
+    "source": "24aa5abf"
+  },
+  "word/sich verspäten/meaning": {
+    "text": "être en retard (à un rendez-vous)",
+    "source": "883c2d9e"
+  },
+  "word/sobald/exampleTranslation": {
+    "text": "Dès que j’ai le temps, je te fais signe.",
+    "source": "f52c0ba4"
+  },
+  "word/sobald/meaning": {
+    "text": "dès que",
+    "source": "fd382071"
+  },
+  "word/solange/exampleTranslation": {
+    "text": "Tant qu’il fait jour, nous travaillons au jardin.",
+    "source": "042be248"
+  },
+  "word/solange/meaning": {
+    "text": "tant que",
+    "source": "cb3059db"
+  },
+  "word/sooft/exampleTranslation": {
+    "text": "Chaque fois que je l’appelle, c’est occupé.",
+    "source": "26796e6b"
+  },
+  "word/sooft/meaning": {
+    "text": "chaque fois que",
+    "source": "1e0fc538"
+  },
+  "word/trödeln/exampleTranslation": {
+    "text": "Ne traîne pas, le bus n’attend pas !",
+    "source": "34f774a3"
+  },
+  "word/trödeln/meaning": {
+    "text": "traîner, lambiner",
+    "source": "fca6d509"
+  },
+  "word/vorübergehend/exampleTranslation": {
+    "text": "Le bureau est fermé temporairement.",
+    "source": "0e75455f"
+  },
+  "word/vorübergehend/meaning": {
+    "text": "provisoire(ment), temporaire(ment)",
+    "source": "8f79cb4f"
+  },
+  "word/zeitgleich/exampleTranslation": {
+    "text": "Les deux trains sont arrivés en même temps.",
+    "source": "02014719"
+  },
+  "word/zeitgleich/meaning": {
+    "text": "simultané, en même temps",
+    "source": "d24ca69c"
   }
 }

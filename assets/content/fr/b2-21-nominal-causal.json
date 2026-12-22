@@ -1,0 +1,386 @@
+{
+  "b2-21-nominal-causal/examples/0/translation": {
+    "text": "En raison de l’inflation, beaucoup de familles économisent.",
+    "source": "19f9d99c"
+  },
+  "b2-21-nominal-causal/examples/1/translation": {
+    "text": "Par amour pour son mari, elle est partie vivre à Cologne.",
+    "source": "fc689b00"
+  },
+  "b2-21-nominal-causal/examples/2/translation": {
+    "text": "Les enfants criaient de joie.",
+    "source": "b88dd30c"
+  },
+  "b2-21-nominal-causal/examples/3/translation": {
+    "text": "À cause du recul de la demande, le chiffre d’affaires baisse.",
+    "source": "b1c4ef33"
+  },
+  "b2-21-nominal-causal/examples/4/translation": {
+    "text": "Une erreur du système a fait perdre des données.",
+    "source": "c1fdd0c1"
+  },
+  "b2-21-nominal-causal/exercises/0/explanation": {
+    "text": "[[wegen]] avec le Genitiv : [[des starken Regens]].",
+    "source": "490da376"
+  },
+  "b2-21-nominal-causal/exercises/0/translation": {
+    "text": "Comme il pleut fort, le match est annulé. → À cause de la forte pluie, le match est annulé.",
+    "source": "f420be1e"
+  },
+  "b2-21-nominal-causal/exercises/1/explanation": {
+    "text": "Ici, pleurer est une réaction qu’on ne contrôle pas : [[vor Glück]].",
+    "source": "7dcdbf8d"
+  },
+  "b2-21-nominal-causal/exercises/1/translation": {
+    "text": "Elle pleurait de bonheur.",
+    "source": "fcb70fad"
+  },
+  "b2-21-nominal-causal/exercises/2/explanation": {
+    "text": "[[infolge]] avec le Genitiv, et le verbe est devenu un nom : [[des Anstiegs]].",
+    "source": "e7e012b7"
+  },
+  "b2-21-nominal-causal/exercises/2/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-21-nominal-causal/exercises/3/explanation": {
+    "text": "[[durch den Unfall]] en première position, puis tout de suite le verbe.",
+    "source": "6bbf1844"
+  },
+  "b2-21-nominal-causal/exercises/3/translation": {
+    "text": "L’accident a provoqué un long embouteillage.",
+    "source": "2573b3d1"
+  },
+  "b2-21-nominal-causal/exercises/4/explanation": {
+    "text": "Un sentiment l’a poussé à agir par choix : [[aus]].",
+    "source": "94c58146"
+  },
+  "b2-21-nominal-causal/exercises/4/prompt": {
+    "text": "Complète avec une préposition : [[Er half ihr ___ Mitleid.]] (cause volontaire)",
+    "source": "cf305667"
+  },
+  "b2-21-nominal-causal/quiz/0/translation": {
+    "text": "L’entreprise ferme en raison de lourdes pertes.",
+    "source": "6ecfabaf"
+  },
+  "b2-21-nominal-causal/quiz/1/translation": {
+    "text": "De douleur, il n’arrivait pas à dormir.",
+    "source": "c0dc5c6d"
+  },
+  "b2-21-nominal-causal/quiz/2/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-21-nominal-causal/quiz/3/translation": {
+    "text": "Elle ment seulement par peur de la punition.",
+    "source": "d12f38cd"
+  },
+  "b2-21-nominal-causal/quiz/4/translation": {
+    "text": "La pluie a rendu la route glissante.",
+    "source": "2f88e679"
+  },
+  "b2-21-nominal-causal/sections/0/body": {
+    "text": "Dans les textes officiels et les informations, on exprime la cause par un nom plutôt que par une phrase entière. [[wegen]], [[aufgrund]] et [[infolge]] se construisent avec le Genitiv :",
+    "source": "efad9d71"
+  },
+  "b2-21-nominal-causal/sections/0/phrases/0/translation": {
+    "text": "Comme les prix augmentent, les gens achètent moins.",
+    "source": "82b153c0"
+  },
+  "b2-21-nominal-causal/sections/0/phrases/1/translation": {
+    "text": "À cause de la hausse des prix, les gens achètent moins.",
+    "source": "bb00150b"
+  },
+  "b2-21-nominal-causal/sections/0/phrases/2/translation": {
+    "text": "À la suite de la hausse des prix, les gens achètent moins.",
+    "source": "a0e1eef4"
+  },
+  "b2-21-nominal-causal/sections/0/title": {
+    "text": "De la phrase au nom",
+    "source": "03bdbce6"
+  },
+  "b2-21-nominal-causal/sections/1/body": {
+    "text": "Le verbe devient un nom : [[ansteigen → der Anstieg]], et le sujet passe au Genitiv : [[der Anstieg der Preise]].\nL’adjectif reste un adjectif devant le nom : [[weil das Wetter schlecht ist → wegen des schlechten Wetters]].",
+    "source": "52845d74"
+  },
+  "b2-21-nominal-causal/sections/1/phrases/0/translation": {
+    "text": "Le magasin ferme en raison des coûts élevés.",
+    "source": "74b7edd7"
+  },
+  "b2-21-nominal-causal/sections/1/title": {
+    "text": "Comment transformer ?",
+    "source": "f3a6fc1f"
+  },
+  "b2-21-nominal-causal/sections/2/body": {
+    "text": "Les deux se construisent avec le Dativ, sans article :\n[[aus]] : un sentiment nous pousse à faire quelque chose volontairement. [[vor]] : une réaction du corps qu’on ne contrôle pas.",
+    "source": "a2c13ffe"
+  },
+  "b2-21-nominal-causal/sections/2/phrases/0/translation": {
+    "text": "Il s’est tu par peur.",
+    "source": "17a5fdec"
+  },
+  "b2-21-nominal-causal/sections/2/phrases/1/translation": {
+    "text": "Il tremblait de peur.",
+    "source": "2f6f6a01"
+  },
+  "b2-21-nominal-causal/sections/2/title": {
+    "text": "aus ou vor ?",
+    "source": "7db07ead"
+  },
+  "b2-21-nominal-causal/sections/3/body": {
+    "text": "[[durch]] avec l’Akkusativ :",
+    "source": "6b072a1f"
+  },
+  "b2-21-nominal-causal/sections/3/phrases/0/translation": {
+    "text": "La grève a fait perdre beaucoup d’argent à l’entreprise.",
+    "source": "35249da2"
+  },
+  "b2-21-nominal-causal/sections/3/title": {
+    "text": "durch : le moyen ou la cause directe",
+    "source": "d8208097"
+  },
+  "b2-21-nominal-causal/support/0/explanation": {
+    "text": "[[infolge]] avec le Genitiv pluriel : [[der Regenfälle]].",
+    "source": "0bc05353"
+  },
+  "b2-21-nominal-causal/support/0/translation": {
+    "text": "À la suite des pluies, la rivière est montée.",
+    "source": "62a5fcba"
+  },
+  "b2-21-nominal-causal/support/1/explanation": {
+    "text": "[[der Streik]] au Genitiv : [[des Streiks]].",
+    "source": "54824f16"
+  },
+  "b2-21-nominal-causal/support/1/prompt": {
+    "text": "Complète avec l’article au Genitiv : [[Wegen ___ Streiks fährt heute kein Zug.]]",
+    "source": "85cd7816"
+  },
+  "b2-21-nominal-causal/support/10/explanation": {
+    "text": "Le nom [[Krankheit]] devient l’adjectif [[krank]] avec [[sein]].",
+    "source": "71061b33"
+  },
+  "b2-21-nominal-causal/support/10/prompt": {
+    "text": "Transforme en phrase avec [[weil]] :",
+    "source": "f93eec3a"
+  },
+  "b2-21-nominal-causal/support/11/explanation": {
+    "text": "On transforme ainsi : [[ansteigen → der Anstieg]].",
+    "source": "254bc3cd"
+  },
+  "b2-21-nominal-causal/support/11/prompt": {
+    "text": "Transforme le verbe en nom : [[Die Preise steigen an. → der ___ der Preise]]",
+    "source": "fef766bb"
+  },
+  "b2-21-nominal-causal/support/12/explanation": {
+    "text": "Une cause directe avec l’Akkusativ : [[durch einen Sturm]].",
+    "source": "f150319a"
+  },
+  "b2-21-nominal-causal/support/12/translation": {
+    "text": "Une tempête a provoqué une coupure de courant.",
+    "source": "985b23f6"
+  },
+  "b2-21-nominal-causal/support/13/explanation": {
+    "text": "[[durch]] avec l’accusatif : [[den Brand]].",
+    "source": "d5d97f49"
+  },
+  "b2-21-nominal-causal/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-21-nominal-causal/support/14/explanation": {
+    "text": "[[durch seine Hilfe]] en premier, puis le verbe [[fand]].",
+    "source": "728fac05"
+  },
+  "b2-21-nominal-causal/support/14/translation": {
+    "text": "Grâce à son aide, elle a trouvé du travail.",
+    "source": "90552cf5"
+  },
+  "b2-21-nominal-causal/support/2/explanation": {
+    "text": "[[wegen]] + Genitiv en première position, puis le verbe.",
+    "source": "05942f01"
+  },
+  "b2-21-nominal-causal/support/2/translation": {
+    "text": "À cause des prix élevés, tout le monde économise.",
+    "source": "fabf8f6d"
+  },
+  "b2-21-nominal-causal/support/3/explanation": {
+    "text": "La cause est un nom avec une préposition, pas une phrase avec un verbe.",
+    "source": "bf030e84"
+  },
+  "b2-21-nominal-causal/support/3/prompt": {
+    "text": "Quelle phrase est construite avec un nom ?",
+    "source": "61ddd256"
+  },
+  "b2-21-nominal-causal/support/4/explanation": {
+    "text": "Une réaction du corps : [[vor Wut]].",
+    "source": "3cd411df"
+  },
+  "b2-21-nominal-causal/support/4/translation": {
+    "text": "Il est devenu rouge de colère.",
+    "source": "e4b8fb84"
+  },
+  "b2-21-nominal-causal/support/5/explanation": {
+    "text": "Le sentiment l’a poussée à agir par choix : [[aus Neugier]].",
+    "source": "724c0eb6"
+  },
+  "b2-21-nominal-causal/support/5/translation": {
+    "text": "Par curiosité, elle a ouvert la lettre.",
+    "source": "cc186898"
+  },
+  "b2-21-nominal-causal/support/6/explanation": {
+    "text": "Ici, [[vor]] s’emploie sans article : [[vor Freude]].",
+    "source": "c62bdbfc"
+  },
+  "b2-21-nominal-causal/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-21-nominal-causal/support/7/explanation": {
+    "text": "Trembler est une réaction du corps : [[vor Kälte]].",
+    "source": "cb228325"
+  },
+  "b2-21-nominal-causal/support/7/prompt": {
+    "text": "Complète avec une préposition : [[Wir zitterten ___ Kälte.]]",
+    "source": "44e55ea1"
+  },
+  "b2-21-nominal-causal/support/8/explanation": {
+    "text": "Au Genitiv, le masculin singulier se termine par [[-s]] : [[des Gewinns]].",
+    "source": "8259da1e"
+  },
+  "b2-21-nominal-causal/support/8/translation": {
+    "text": "Comme le bénéfice a augmenté, … → En raison de la hausse du bénéfice, …",
+    "source": "81d291f8"
+  },
+  "b2-21-nominal-causal/support/9/explanation": {
+    "text": "L’adjectif passe devant le nom.",
+    "source": "4fc5c563"
+  },
+  "b2-21-nominal-causal/support/9/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-21-nominal-causal/title": {
+    "text": "La cause avec un nom : wegen, aus, vor et durch",
+    "source": "2ebd0637"
+  },
+  "word/ansteigen/exampleTranslation": {
+    "text": "Les températures montent la semaine prochaine.",
+    "source": "88c32330"
+  },
+  "word/ansteigen/meaning": {
+    "text": "augmenter, monter",
+    "source": "af8e473d"
+  },
+  "word/der Anstieg/exampleTranslation": {
+    "text": "La hausse des loyers inquiète beaucoup de gens.",
+    "source": "3ea7a3e9"
+  },
+  "word/der Anstieg/meaning": {
+    "text": "la hausse",
+    "source": "dc16ad36"
+  },
+  "word/der Gewinn/exampleTranslation": {
+    "text": "L’entreprise n’a pas fait de bénéfices l’an dernier.",
+    "source": "3b8d3c77"
+  },
+  "word/der Gewinn/meaning": {
+    "text": "le bénéfice, le gain",
+    "source": "59e90d69"
+  },
+  "word/der Rückgang/exampleTranslation": {
+    "text": "Le recul des naissances est net.",
+    "source": "1eaa5624"
+  },
+  "word/der Rückgang/meaning": {
+    "text": "le recul, la baisse",
+    "source": "90939a52"
+  },
+  "word/der Umsatz/exampleTranslation": {
+    "text": "Le chiffre d’affaires a augmenté de dix pour cent.",
+    "source": "b277705d"
+  },
+  "word/der Umsatz/meaning": {
+    "text": "le chiffre d’affaires",
+    "source": "d4ef5661"
+  },
+  "word/der Verlust/exampleTranslation": {
+    "text": "La perte a été plus importante que prévu.",
+    "source": "97aca655"
+  },
+  "word/der Verlust/meaning": {
+    "text": "la perte",
+    "source": "dbbd6b7f"
+  },
+  "word/der Wohlstand/exampleTranslation": {
+    "text": "Tout le monde ne profite pas de la prospérité.",
+    "source": "6c9e7387"
+  },
+  "word/der Wohlstand/meaning": {
+    "text": "la prospérité",
+    "source": "9eba6cb5"
+  },
+  "word/die Inflation/exampleTranslation": {
+    "text": "Avec l’inflation, tout devient plus cher.",
+    "source": "904fbadb"
+  },
+  "word/die Inflation/meaning": {
+    "text": "l’inflation",
+    "source": "05e90797"
+  },
+  "word/die Kaufkraft/exampleTranslation": {
+    "text": "Le pouvoir d’achat des familles baisse.",
+    "source": "fc58b7b4"
+  },
+  "word/die Kaufkraft/meaning": {
+    "text": "le pouvoir d’achat",
+    "source": "ddfa51c5"
+  },
+  "word/die Konkurrenz/exampleTranslation": {
+    "text": "La concurrence étrangère est forte.",
+    "source": "bf692610"
+  },
+  "word/die Konkurrenz/meaning": {
+    "text": "la concurrence",
+    "source": "892d9a56"
+  },
+  "word/die Nachfrage/exampleTranslation": {
+    "text": "La demande de vélos est forte.",
+    "source": "67f2eef7"
+  },
+  "word/die Nachfrage/meaning": {
+    "text": "la demande (sur le marché)",
+    "source": "cce49d0e"
+  },
+  "word/die Wirtschaft/exampleTranslation": {
+    "text": "L’économie est de nouveau en croissance.",
+    "source": "0f65c505"
+  },
+  "word/die Wirtschaft/meaning": {
+    "text": "l’économie",
+    "source": "623c3c3a"
+  },
+  "word/infolge/exampleTranslation": {
+    "text": "À la suite de la tempête, de nombreux trains ont été supprimés.",
+    "source": "81239710"
+  },
+  "word/infolge/meaning": {
+    "text": "à la suite de",
+    "source": "176b22f0"
+  },
+  "word/konkurrenzfähig/exampleTranslation": {
+    "text": "Les petites entreprises ont du mal à rester compétitives.",
+    "source": "5f8c7056"
+  },
+  "word/konkurrenzfähig/meaning": {
+    "text": "compétitif",
+    "source": "3fa20589"
+  },
+  "word/wirtschaftlich/exampleTranslation": {
+    "text": "Le pays a de gros problèmes économiques.",
+    "source": "95b94cf2"
+  },
+  "word/wirtschaftlich/meaning": {
+    "text": "économique",
+    "source": "34b53ce1"
+  }
+}

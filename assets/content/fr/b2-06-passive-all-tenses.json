@@ -1,6 +1,382 @@
 {
+  "b2-06-passive-all-tenses/examples/0/translation": {
+    "text": "La plaie avait déjà été nettoyée quand le médecin est arrivé.",
+    "source": "4a552120"
+  },
+  "b2-06-passive-all-tenses/examples/1/translation": {
+    "text": "Le médicament n’a pas pu être livré.",
+    "source": "a9d7a8aa"
+  },
+  "b2-06-passive-all-tenses/examples/2/translation": {
+    "text": "Il a fallu examiner les patients.",
+    "source": "b88bf6d1"
+  },
+  "b2-06-passive-all-tenses/examples/3/translation": {
+    "text": "Je ne sais pas pourquoi il n’a pas été soigné.",
+    "source": "6fe51c79"
+  },
+  "b2-06-passive-all-tenses/examples/4/translation": {
+    "text": "Après avoir été examinée, elle a pu rentrer chez elle.",
+    "source": "b67be61c"
+  },
+  "b2-06-passive-all-tenses/exercises/0/explanation": {
+    "text": "L’examen a eu lieu avant l’arrivée, et le Passiv se construit avec [[sein]] : [[war … worden]].",
+    "source": "42187df3"
+  },
+  "b2-06-passive-all-tenses/exercises/0/translation": {
+    "text": "Quand je suis arrivé, mon père avait déjà été examiné.",
+    "source": "414982d6"
+  },
+  "b2-06-passive-all-tenses/exercises/1/explanation": {
+    "text": "Après le verbe de modalité : Partizip II, puis l’infinitif [[werden]] à la fin.",
+    "source": "58baec27"
+  },
+  "b2-06-passive-all-tenses/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-06-passive-all-tenses/exercises/2/explanation": {
+    "text": "Au Perfekt, le verbe de modalité est à l’infinitif, à la fin : [[hat … werden müssen]].",
+    "source": "38154d07"
+  },
+  "b2-06-passive-all-tenses/exercises/2/translation": {
+    "text": "Il a fallu opérer la jambe.",
+    "source": "46140f86"
+  },
+  "b2-06-passive-all-tenses/exercises/3/explanation": {
+    "text": "Le verbe de modalité en deuxième position, puis [[verschoben werden]] à la fin.",
+    "source": "afd6566b"
+  },
+  "b2-06-passive-all-tenses/exercises/3/translation": {
+    "text": "Il a fallu reporter le rendez-vous.",
+    "source": "9ca61d16"
+  },
+  "b2-06-passive-all-tenses/exercises/4/explanation": {
+    "text": "Au Passiv, on dit [[worden]], et non [[geworden]].",
+    "source": "39868a4c"
+  },
+  "b2-06-passive-all-tenses/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Das Kind ist gestern geimpft ___.]] (Perfekt Passiv)",
+    "source": "91589ea1"
+  },
+  "b2-06-passive-all-tenses/quiz/0/translation": {
+    "text": "Après avoir été examiné, il est rentré chez lui.",
+    "source": "8a15c6b2"
+  },
+  "b2-06-passive-all-tenses/quiz/1/translation": {
+    "text": "Le blessé a pu être sauvé.",
+    "source": "c39e21e2"
+  },
+  "b2-06-passive-all-tenses/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-06-passive-all-tenses/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-06-passive-all-tenses/quiz/4/translation": {
+    "text": "Il a fallu recoudre la plaie.",
+    "source": "8ad5df3a"
+  },
+  "b2-06-passive-all-tenses/sections/0/body": {
+    "text": "On connaît le présent, le [[Präteritum]] et le [[Perfekt]]. Au Perfekt, on utilise [[sein]] avec [[worden]], et non [[geworden]] :",
+    "source": "992c41f9"
+  },
+  "b2-06-passive-all-tenses/sections/0/phrases/0/translation": {
+    "text": "Le patient est opéré.",
+    "source": "2ed0c3b8"
+  },
+  "b2-06-passive-all-tenses/sections/0/phrases/1/translation": {
+    "text": "Le patient a été opéré.",
+    "source": "7d40c4b0"
+  },
+  "b2-06-passive-all-tenses/sections/0/phrases/2/translation": {
+    "text": "Le patient a été opéré.",
+    "source": "7d40c4b0"
+  },
+  "b2-06-passive-all-tenses/sections/0/title": {
+    "text": "Petite révision",
+    "source": "0c545d9e"
+  },
+  "b2-06-passive-all-tenses/sections/1/body": {
+    "text": "Une action au passif avant une autre action passée : [[war]] + Partizip II + [[worden]] :",
+    "source": "510c2a72"
+  },
+  "b2-06-passive-all-tenses/sections/1/phrases/0/translation": {
+    "text": "Il avait déjà été opéré quand sa femme est arrivée.",
+    "source": "3055350c"
+  },
+  "b2-06-passive-all-tenses/sections/1/title": {
+    "text": "Du nouveau : le Plusquamperfekt",
+    "source": "fae34cf5"
+  },
+  "b2-06-passive-all-tenses/sections/2/body": {
+    "text": "Le plus simple et le plus courant est le Präteritum : le verbe de modalité au passé, et à la fin Partizip II + [[werden]].\nAu Perfekt, on utilise [[hat]] et trois verbes à la fin : le Partizip II, puis [[werden]], puis l’infinitif du verbe de modalité :",
+    "source": "2bf80ab8"
+  },
+  "b2-06-passive-all-tenses/sections/2/phrases/0/translation": {
+    "text": "Il a fallu l’opérer tout de suite.",
+    "source": "5cb707c6"
+  },
+  "b2-06-passive-all-tenses/sections/2/phrases/1/translation": {
+    "text": "Il a fallu l’opérer.",
+    "source": "b76d889b"
+  },
+  "b2-06-passive-all-tenses/sections/2/title": {
+    "text": "Avec un verbe de modalité (Modalverb) au passé",
+    "source": "2b9f6672"
+  },
+  "b2-06-passive-all-tenses/sections/3/body": {
+    "text": "Le verbe conjugué est à la fin :",
+    "source": "13ef7f75"
+  },
+  "b2-06-passive-all-tenses/sections/3/phrases/0/translation": {
+    "text": "Il est resté à l’hôpital parce qu’il devait être opéré.",
+    "source": "8bf04329"
+  },
+  "b2-06-passive-all-tenses/sections/3/title": {
+    "text": "Dans la subordonnée",
+    "source": "b7cf6e22"
+  },
+  "b2-06-passive-all-tenses/support/0/translation": {
+    "text": "Les comprimés avaient déjà été vendus quand je suis arrivé.",
+    "source": "51460543"
+  },
+  "b2-06-passive-all-tenses/support/1/explanation": {
+    "text": "La forme est [[war … worden]].",
+    "source": "7264fa7a"
+  },
+  "b2-06-passive-all-tenses/support/1/prompt": {
+    "text": "Quelle phrase est au Plusquamperfekt Passiv ?",
+    "source": "8ff6afc6"
+  },
+  "b2-06-passive-all-tenses/support/10/explanation": {
+    "text": "[[hat]] en deuxième position, et les trois verbes à la fin.",
+    "source": "371fa403"
+  },
+  "b2-06-passive-all-tenses/support/10/translation": {
+    "text": "Elle n’a pas pu être opérée.",
+    "source": "cae5245c"
+  },
+  "b2-06-passive-all-tenses/support/11/explanation": {
+    "text": "Le sujet est [[er]], et le verbe conjugué est à la fin de la subordonnée : [[muss]].",
+    "source": "f1caf9e1"
+  },
+  "b2-06-passive-all-tenses/support/11/translation": {
+    "text": "Il reste ici parce qu’il doit encore être examiné.",
+    "source": "48d7c60a"
+  },
+  "b2-06-passive-all-tenses/support/12/explanation": {
+    "text": "Le verbe conjugué [[wurde]] est à la fin de la subordonnée.",
+    "source": "a507b38d"
+  },
+  "b2-06-passive-all-tenses/support/12/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-06-passive-all-tenses/support/13/explanation": {
+    "text": "Le sauvetage a eu lieu avant la joie : [[gerettet worden war]], avec le verbe conjugué à la fin.",
+    "source": "c121718d"
+  },
+  "b2-06-passive-all-tenses/support/13/prompt": {
+    "text": "Complète avec un seul mot : [[Sie war froh, dass ihr Sohn gerettet worden ___.]] (Plusquamperfekt)",
+    "source": "3e85429e"
+  },
+  "b2-06-passive-all-tenses/support/14/explanation": {
+    "text": "À la fin : [[geimpft]], puis [[werden]], puis [[muss]].",
+    "source": "653f0bb0"
+  },
+  "b2-06-passive-all-tenses/support/14/translation": {
+    "text": "Il sait qu’il doit être vacciné.",
+    "source": "9a06112a"
+  },
+  "b2-06-passive-all-tenses/support/2/explanation": {
+    "text": "Féminin singulier au Passiv Plusquamperfekt : [[war]].",
+    "source": "43cc7630"
+  },
+  "b2-06-passive-all-tenses/support/2/prompt": {
+    "text": "Complète avec un seul mot : [[Die Ärztin ___ schon informiert worden, als ich anrief.]] (Plusquamperfekt)",
+    "source": "343935ab"
+  },
+  "b2-06-passive-all-tenses/support/3/explanation": {
+    "text": "[[war]] est en deuxième position, et [[worden]] à la fin.",
+    "source": "da3fa2ce"
+  },
+  "b2-06-passive-all-tenses/support/3/translation": {
+    "text": "Elle avait déjà été examinée.",
+    "source": "fe0b9ff3"
+  },
+  "b2-06-passive-all-tenses/support/4/explanation": {
+    "text": "[[früher]] indique le passé, et le sujet est au pluriel : [[konnten]].",
+    "source": "c6280de5"
+  },
+  "b2-06-passive-all-tenses/support/4/translation": {
+    "text": "Autrefois, beaucoup de maladies ne pouvaient pas être guéries.",
+    "source": "b0902337"
+  },
+  "b2-06-passive-all-tenses/support/5/explanation": {
+    "text": "[[musste]] exprime l’obligation au passé.",
+    "source": "397491c3"
+  },
+  "b2-06-passive-all-tenses/support/5/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-06-passive-all-tenses/support/6/explanation": {
+    "text": "[[gerufen werden]] est à la fin de la phrase.",
+    "source": "64a27154"
+  },
+  "b2-06-passive-all-tenses/support/6/translation": {
+    "text": "Il a fallu appeler le médecin.",
+    "source": "872f5034"
+  },
+  "b2-06-passive-all-tenses/support/7/explanation": {
+    "text": "Après le verbe de modalité, l’infinitif [[werden]] est à la fin.",
+    "source": "b463ce50"
+  },
+  "b2-06-passive-all-tenses/support/7/prompt": {
+    "text": "Complète avec un seul mot : [[Das Rezept muss noch vom Arzt unterschrieben ___.]]",
+    "source": "ac15a6b7"
+  },
+  "b2-06-passive-all-tenses/support/8/explanation": {
+    "text": "Avec un verbe de modalité, le Perfekt se forme avec [[haben]], même au Passiv.",
+    "source": "25e0dc5b"
+  },
+  "b2-06-passive-all-tenses/support/8/translation": {
+    "text": "Il a fallu reporter l’opération.",
+    "source": "36d1a891"
+  },
+  "b2-06-passive-all-tenses/support/9/explanation": {
+    "text": "Le Partizip II, puis [[werden]], puis le verbe de modalité.",
+    "source": "b841a783"
+  },
+  "b2-06-passive-all-tenses/support/9/prompt": {
+    "text": "Quel est l’ordre des verbes à la fin ?",
+    "source": "fa635df3"
+  },
   "b2-06-passive-all-tenses/title": {
     "text": "Le passif à tous les temps et avec les verbes de modalité",
     "source": "a8bc3845"
+  },
+  "word/ambulant/exampleTranslation": {
+    "text": "Il a été soigné en ambulatoire et est rentré chez lui le jour même.",
+    "source": "7cd1b82d"
+  },
+  "word/ambulant/meaning": {
+    "text": "en ambulatoire, sans hospitalisation",
+    "source": "36852682"
+  },
+  "word/chronisch/exampleTranslation": {
+    "text": "Elle souffre de douleurs chroniques au dos.",
+    "source": "6d29073e"
+  },
+  "word/chronisch/meaning": {
+    "text": "chronique",
+    "source": "2a3d17cc"
+  },
+  "word/der Befund/exampleTranslation": {
+    "text": "Le résultat du laboratoire arrive demain.",
+    "source": "6fe4d47c"
+  },
+  "word/der Befund/meaning": {
+    "text": "le résultat (médical)",
+    "source": "44d14cdc"
+  },
+  "word/der Eingriff/exampleTranslation": {
+    "text": "L’intervention ne dure que vingt minutes.",
+    "source": "ba4d1194"
+  },
+  "word/der Eingriff/meaning": {
+    "text": "l’intervention (chirurgicale)",
+    "source": "96d41bbb"
+  },
+  "word/der Facharzt/exampleTranslation": {
+    "text": "Mon médecin de famille m’a envoyé chez un spécialiste.",
+    "source": "369d0642"
+  },
+  "word/der Facharzt/meaning": {
+    "text": "le médecin spécialiste",
+    "source": "644040b2"
+  },
+  "word/der Krankheitsverlauf/exampleTranslation": {
+    "text": "Heureusement, la maladie a évolué sans gravité.",
+    "source": "f1a3a78e"
+  },
+  "word/der Krankheitsverlauf/meaning": {
+    "text": "l’évolution de la maladie",
+    "source": "caba334d"
+  },
+  "word/diagnostizieren/exampleTranslation": {
+    "text": "Le médecin a diagnostiqué une allergie.",
+    "source": "498e81a8"
+  },
+  "word/diagnostizieren/meaning": {
+    "text": "diagnostiquer",
+    "source": "20ffa849"
+  },
+  "word/die Diagnose/exampleTranslation": {
+    "text": "Le diagnostic a surpris tout le monde.",
+    "source": "a7d44754"
+  },
+  "word/die Diagnose/meaning": {
+    "text": "le diagnostic",
+    "source": "b7328ea9"
+  },
+  "word/die Genesung/exampleTranslation": {
+    "text": "Nous te souhaitons un prompt rétablissement !",
+    "source": "c32f6f6c"
+  },
+  "word/die Genesung/meaning": {
+    "text": "la guérison, le rétablissement",
+    "source": "6188bacd"
+  },
+  "word/die Narkose/exampleTranslation": {
+    "text": "Après l’anesthésie, elle avait un peu la nausée.",
+    "source": "79b874cd"
+  },
+  "word/die Narkose/meaning": {
+    "text": "l’anesthésie générale",
+    "source": "2f38ef12"
+  },
+  "word/die Nebenwirkung/exampleTranslation": {
+    "text": "Le médicament n’a presque pas d’effets secondaires.",
+    "source": "ead8d628"
+  },
+  "word/die Nebenwirkung/meaning": {
+    "text": "l’effet secondaire",
+    "source": "f10baf63"
+  },
+  "word/die Vorsorgeuntersuchung/exampleTranslation": {
+    "text": "Faites un bilan de santé une fois par an !",
+    "source": "72b6191f"
+  },
+  "word/die Vorsorgeuntersuchung/meaning": {
+    "text": "l’examen de dépistage, le bilan de santé",
+    "source": "2b7bfaef"
+  },
+  "word/genesen/exampleTranslation": {
+    "text": "Au bout de trois semaines, il était complètement rétabli.",
+    "source": "5bca1ca1"
+  },
+  "word/genesen/meaning": {
+    "text": "guérir, se rétablir",
+    "source": "13abdea2"
+  },
+  "word/lindern/exampleTranslation": {
+    "text": "Cette pommade soulage la douleur.",
+    "source": "19bbc804"
+  },
+  "word/lindern/meaning": {
+    "text": "soulager (la douleur)",
+    "source": "94f4e95b"
+  },
+  "word/stationär/exampleTranslation": {
+    "text": "Elle a été hospitalisée pendant une semaine.",
+    "source": "00f182b0"
+  },
+  "word/stationär/meaning": {
+    "text": "avec hospitalisation",
+    "source": "f31d264e"
   }
 }

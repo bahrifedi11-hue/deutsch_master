@@ -1,6 +1,386 @@
 {
+  "b2-02-causal-clauses/examples/0/translation": {
+    "text": "Comme il y a peu de travail à la campagne, beaucoup de jeunes s’en vont.",
+    "source": "c5bb2088"
+  },
+  "b2-02-causal-clauses/examples/1/translation": {
+    "text": "Je prends l’appartement, d’autant plus qu’il a un balcon.",
+    "source": "89572db6"
+  },
+  "b2-02-causal-clauses/examples/2/translation": {
+    "text": "Il ne vient pas aujourd’hui, c’est qu’il est malade.",
+    "source": "6ea91ba3"
+  },
+  "b2-02-causal-clauses/examples/3/translation": {
+    "text": "Comme le bus ne passe que deux fois par jour, nous avons besoin d’une voiture.",
+    "source": "a345fe85"
+  },
+  "b2-02-causal-clauses/examples/4/translation": {
+    "text": "Nous cherchons plus grand. C’est que nous attendons un enfant.",
+    "source": "c594c81f"
+  },
+  "b2-02-causal-clauses/exercises/0/explanation": {
+    "text": "Une raison connue en début de phrase, avec le verbe [[hat]] à la fin : [[da]].",
+    "source": "61d91e02"
+  },
+  "b2-02-causal-clauses/exercises/0/translation": {
+    "text": "Comme le village n’a pas de médecin, les gens doivent aller loin.",
+    "source": "ba3e656d"
+  },
+  "b2-02-causal-clauses/exercises/1/explanation": {
+    "text": "[[nämlich]] vient après le verbe, jamais en tête de phrase.",
+    "source": "8181ffe2"
+  },
+  "b2-02-causal-clauses/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-02-causal-clauses/exercises/2/explanation": {
+    "text": "[[zumal]] ajoute une raison forte, et le verbe [[ist]] est à la fin. Après [[denn]], le verbe est en deuxième position.",
+    "source": "b56cbbf9"
+  },
+  "b2-02-causal-clauses/exercises/2/translation": {
+    "text": "La maison nous plaît, d’autant plus qu’elle est bon marché.",
+    "source": "de5c8b73"
+  },
+  "b2-02-causal-clauses/exercises/3/explanation": {
+    "text": "Après la subordonnée, le verbe [[fährt]] vient tout de suite.",
+    "source": "cf5aad7a"
+  },
+  "b2-02-causal-clauses/exercises/3/translation": {
+    "text": "Comme il neige, aucun train ne circule.",
+    "source": "da69fbcd"
+  },
+  "b2-02-causal-clauses/exercises/4/explanation": {
+    "text": "Après le verbe [[hat]], dans une principale : [[nämlich]].",
+    "source": "a704041e"
+  },
+  "b2-02-causal-clauses/exercises/4/prompt": {
+    "text": "Complète : [[Sie lernt viel, sie hat ___ bald eine Prüfung.]] (donne la raison)",
+    "source": "3a6ee621"
+  },
+  "b2-02-causal-clauses/quiz/0/translation": {
+    "text": "Comme le loyer était trop élevé, la famille a déménagé.",
+    "source": "4ea5316d"
+  },
+  "b2-02-causal-clauses/quiz/1/translation": {
+    "text": "Je reste à la maison, d’autant plus qu’il pleut aujourd’hui.",
+    "source": "4a86c1a1"
+  },
+  "b2-02-causal-clauses/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-02-causal-clauses/quiz/3/prompt": {
+    "text": "Où se place le verbe conjugué après [[da]] et [[zumal]] ?",
+    "source": "f34fba68"
+  },
+  "b2-02-causal-clauses/quiz/4/translation": {
+    "text": "Comme elle cherche le calme, elle habite à la campagne.",
+    "source": "7a33d85f"
+  },
+  "b2-02-causal-clauses/sections/0/body": {
+    "text": "[[da]] est comme [[weil]] : le verbe est à la fin. Elle se place souvent en début de phrase, quand l’interlocuteur connaît déjà la raison. On l’emploie surtout à l’écrit.\nÀ la question [[warum?]], on répond avec [[weil]], pas avec [[da]].",
+    "source": "dbb3f0a2"
+  },
+  "b2-02-causal-clauses/sections/0/phrases/0/translation": {
+    "text": "Comme les loyers sont élevés, beaucoup de gens partent à la campagne.",
+    "source": "94837cf9"
+  },
+  "b2-02-causal-clauses/sections/0/title": {
+    "text": "La conjonction da",
+    "source": "01dfdeb8"
+  },
+  "b2-02-causal-clauses/sections/1/body": {
+    "text": "[[zumal]] (d’autant plus que) ajoute une raison forte. Elle vient après la principale, et le verbe est à la fin :",
+    "source": "fc305c34"
+  },
+  "b2-02-causal-clauses/sections/1/phrases/0/translation": {
+    "text": "Nous restons ici, d’autant plus que l’école est juste au coin de la rue.",
+    "source": "a80bcb30"
+  },
+  "b2-02-causal-clauses/sections/1/title": {
+    "text": "La conjonction zumal",
+    "source": "7737b194"
+  },
+  "b2-02-causal-clauses/sections/2/body": {
+    "text": "[[nämlich]] explique la raison dans une nouvelle principale. Il ne se met jamais en tête de phrase, mais après le verbe (et après le pronom si celui-ci suit le verbe) :",
+    "source": "947081d4"
+  },
+  "b2-02-causal-clauses/sections/2/phrases/0/translation": {
+    "text": "Je dois partir, j’ai un rendez-vous en fait.",
+    "source": "299c3dd2"
+  },
+  "b2-02-causal-clauses/sections/2/phrases/1/translation": {
+    "text": "Elle déménage. C’est que la ville est trop bruyante pour elle.",
+    "source": "eba214b3"
+  },
+  "b2-02-causal-clauses/sections/2/title": {
+    "text": "Le mot nämlich",
+    "source": "5a173c7f"
+  },
+  "b2-02-causal-clauses/sections/3/body": {
+    "text": "Trois façons d’exprimer la même raison ; c’est la place du verbe qui change :",
+    "source": "5fa47527"
+  },
+  "b2-02-causal-clauses/sections/3/phrases/0/translation": {
+    "text": "Comme je suis fatigué, je m’en vais.",
+    "source": "9611866b"
+  },
+  "b2-02-causal-clauses/sections/3/phrases/1/translation": {
+    "text": "Je m’en vais, car je suis fatigué.",
+    "source": "2650bf81"
+  },
+  "b2-02-causal-clauses/sections/3/phrases/2/translation": {
+    "text": "Je m’en vais : c’est que je suis fatigué.",
+    "source": "85b2e359"
+  },
+  "b2-02-causal-clauses/sections/3/title": {
+    "text": "Petite comparaison",
+    "source": "88e9967f"
+  },
+  "b2-02-causal-clauses/support/0/explanation": {
+    "text": "Une raison connue de tous, et le verbe [[ist]] à la fin : [[da]].",
+    "source": "38dca5c3"
+  },
+  "b2-02-causal-clauses/support/0/translation": {
+    "text": "Comme c’est dimanche aujourd’hui, les magasins sont fermés.",
+    "source": "3b4e9c0a"
+  },
+  "b2-02-causal-clauses/support/1/explanation": {
+    "text": "À la question [[warum?]], on répond avec [[weil]].",
+    "source": "22819e9b"
+  },
+  "b2-02-causal-clauses/support/1/prompt": {
+    "text": "Quelle réponse convient ?",
+    "source": "a7bb0073"
+  },
+  "b2-02-causal-clauses/support/10/explanation": {
+    "text": "[[nämlich]] juste après le verbe [[ist]].",
+    "source": "5d9868a0"
+  },
+  "b2-02-causal-clauses/support/10/translation": {
+    "text": "C’est mon frère, en fait.",
+    "source": "42d7f578"
+  },
+  "b2-02-causal-clauses/support/11/explanation": {
+    "text": "Le verbe à la fin de la phrase avec [[da]], puis tout de suite celui de la principale.",
+    "source": "da28130f"
+  },
+  "b2-02-causal-clauses/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-02-causal-clauses/support/12/explanation": {
+    "text": "Le verbe conjugué avec [[er]] à la fin de la phrase : [[hat]].",
+    "source": "abbed2ad"
+  },
+  "b2-02-causal-clauses/support/12/translation": {
+    "text": "Il reste au village, d’autant plus qu’il y a du travail.",
+    "source": "9352da85"
+  },
+  "b2-02-causal-clauses/support/13/explanation": {
+    "text": "[[denn]] ne change pas l’ordre des mots : le sujet, puis le verbe.",
+    "source": "d4659670"
+  },
+  "b2-02-causal-clauses/support/13/prompt": {
+    "text": "Quelle phrase avec [[denn]] est correcte ?",
+    "source": "52e4c371"
+  },
+  "b2-02-causal-clauses/support/14/explanation": {
+    "text": "Les deux verbes se suivent, séparés par une virgule : [[ist, kostet]].",
+    "source": "f8f07ad4"
+  },
+  "b2-02-causal-clauses/support/14/translation": {
+    "text": "Comme la maison est vieille, elle ne coûte pas cher.",
+    "source": "42dc8d4a"
+  },
+  "b2-02-causal-clauses/support/2/explanation": {
+    "text": "Le verbe [[hat]] est à la fin de la subordonnée, puis [[nimmt]] vient tout de suite.",
+    "source": "354aa9cb"
+  },
+  "b2-02-causal-clauses/support/2/translation": {
+    "text": "Comme il n’a pas de voiture, il prend le bus.",
+    "source": "43502213"
+  },
+  "b2-02-causal-clauses/support/3/explanation": {
+    "text": "[[da]] en début de phrase, et le verbe [[bin]] à la fin.",
+    "source": "1e322478"
+  },
+  "b2-02-causal-clauses/support/3/prompt": {
+    "text": "Complète avec un mot de deux lettres : [[___ ich krank bin, bleibe ich im Bett.]] (comme, puisque)",
+    "source": "26c21acd"
+  },
+  "b2-02-causal-clauses/support/4/explanation": {
+    "text": "Le verbe [[scheint]] est à la fin, et c’est une raison supplémentaire : [[zumal]].",
+    "source": "a5ce523d"
+  },
+  "b2-02-causal-clauses/support/4/translation": {
+    "text": "Nous prenons le vélo, d’autant plus que le soleil brille.",
+    "source": "fa79ff06"
+  },
+  "b2-02-causal-clauses/support/5/explanation": {
+    "text": "[[zumal]] = d’autant plus que : une raison supplémentaire forte.",
+    "source": "9102c8e5"
+  },
+  "b2-02-causal-clauses/support/5/prompt": {
+    "text": "Que veut dire [[zumal]] ?",
+    "source": "2575fc3a"
+  },
+  "b2-02-causal-clauses/support/6/explanation": {
+    "text": "D’abord la principale, puis [[zumal]], et le verbe à la fin.",
+    "source": "c3039f0f"
+  },
+  "b2-02-causal-clauses/support/6/translation": {
+    "text": "J’achète le livre, d’autant plus qu’il ne coûte pas cher.",
+    "source": "afffd56c"
+  },
+  "b2-02-causal-clauses/support/7/explanation": {
+    "text": "Après le verbe dans une principale : [[nämlich]].",
+    "source": "488f47ab"
+  },
+  "b2-02-causal-clauses/support/7/translation": {
+    "text": "Il ne faut pas faire de bruit, c’est que le bébé dort.",
+    "source": "56eea7cf"
+  },
+  "b2-02-causal-clauses/support/8/explanation": {
+    "text": "[[nämlich]] vient après le verbe [[bin]].",
+    "source": "7141041c"
+  },
+  "b2-02-causal-clauses/support/8/prompt": {
+    "text": "Complète : [[Ich esse kein Fleisch, ich bin ___ Vegetarier.]] (donne la raison)",
+    "source": "ec965f04"
+  },
+  "b2-02-causal-clauses/support/9/explanation": {
+    "text": "[[nämlich]] ne commence pas la phrase : [[ich habe nämlich Zeit]].",
+    "source": "39aba30d"
+  },
+  "b2-02-causal-clauses/support/9/prompt": {
+    "text": "Où se place [[nämlich]] ?",
+    "source": "6269c389"
+  },
   "b2-02-causal-clauses/title": {
     "text": "La cause : da, zumal et nämlich",
     "source": "0d7d5394"
+  },
+  "word/besiedelt/exampleTranslation": {
+    "text": "Le nord du pays est très peu peuplé.",
+    "source": "2f415755"
+  },
+  "word/besiedelt/meaning": {
+    "text": "peuplé",
+    "source": "7a008017"
+  },
+  "word/der Ballungsraum/exampleTranslation": {
+    "text": "Des millions de personnes vivent dans l’agglomération de Francfort.",
+    "source": "a145f763"
+  },
+  "word/der Ballungsraum/meaning": {
+    "text": "l’agglomération, la zone très peuplée",
+    "source": "1138c506"
+  },
+  "word/der Leerstand/exampleTranslation": {
+    "text": "Au centre-ville, il y a de plus en plus de locaux vides.",
+    "source": "95f3938c"
+  },
+  "word/der Leerstand/meaning": {
+    "text": "les logements vides, la vacance (des locaux)",
+    "source": "97dd5314"
+  },
+  "word/der Wohnungsmangel/exampleTranslation": {
+    "text": "Beaucoup de grandes villes connaissent une pénurie de logements.",
+    "source": "b9b73400"
+  },
+  "word/der Wohnungsmangel/meaning": {
+    "text": "la pénurie de logements",
+    "source": "a442835b"
+  },
+  "word/der Zuzug/exampleTranslation": {
+    "text": "L’arrivée de familles a sauvé l’école.",
+    "source": "a4f97b11"
+  },
+  "word/der Zuzug/meaning": {
+    "text": "l’arrivée (de nouveaux habitants)",
+    "source": "90e0ed2f"
+  },
+  "word/die Abwanderung/exampleTranslation": {
+    "text": "Le départ des jeunes est un problème pour le village.",
+    "source": "575c18d6"
+  },
+  "word/die Abwanderung/meaning": {
+    "text": "le départ (des habitants), l’exode",
+    "source": "6253b28c"
+  },
+  "word/die Grundversorgung/exampleTranslation": {
+    "text": "Un magasin et un médecin font partie des services de base.",
+    "source": "c0bd046a"
+  },
+  "word/die Grundversorgung/meaning": {
+    "text": "les services de base",
+    "source": "976f3f4d"
+  },
+  "word/die Infrastruktur/exampleTranslation": {
+    "text": "Une bonne infrastructure comprend des routes et un Internet rapide.",
+    "source": "5e223608"
+  },
+  "word/die Infrastruktur/meaning": {
+    "text": "l’infrastructure",
+    "source": "1c18c265"
+  },
+  "word/die Landflucht/exampleTranslation": {
+    "text": "À cause de l’exode rural, beaucoup de maisons sont vides.",
+    "source": "9a7161ce"
+  },
+  "word/die Landflucht/meaning": {
+    "text": "l’exode rural",
+    "source": "38387413"
+  },
+  "word/die Lebensqualität/exampleTranslation": {
+    "text": "Les parcs améliorent la qualité de vie en ville.",
+    "source": "b98f5114"
+  },
+  "word/die Lebensqualität/meaning": {
+    "text": "la qualité de vie",
+    "source": "f2ba4c14"
+  },
+  "word/die Verstädterung/exampleTranslation": {
+    "text": "À cause de l’urbanisation, beaucoup de champs disparaissent.",
+    "source": "5e6f027d"
+  },
+  "word/die Verstädterung/meaning": {
+    "text": "l’urbanisation",
+    "source": "26cba575"
+  },
+  "word/nämlich/exampleTranslation": {
+    "text": "Nous partons tôt, c’est que nous devons travailler demain.",
+    "source": "976aba9b"
+  },
+  "word/nämlich/meaning": {
+    "text": "en effet, c’est que (après le verbe)",
+    "source": "df557473"
+  },
+  "word/sich niederlassen/exampleTranslation": {
+    "text": "De nombreux artisans se sont installés ici.",
+    "source": "86816c94"
+  },
+  "word/sich niederlassen/meaning": {
+    "text": "s’installer (quelque part)",
+    "source": "420a25a9"
+  },
+  "word/veröden/exampleTranslation": {
+    "text": "Sans magasins, les villages se vident.",
+    "source": "17179853"
+  },
+  "word/veröden/meaning": {
+    "text": "se vider, se désertifier",
+    "source": "779f8461"
+  },
+  "word/zumal/exampleTranslation": {
+    "text": "J’aime prendre le train, d’autant plus que je peux y lire.",
+    "source": "e9aecacf"
+  },
+  "word/zumal/meaning": {
+    "text": "d’autant plus que",
+    "source": "b6c028b0"
   }
 }

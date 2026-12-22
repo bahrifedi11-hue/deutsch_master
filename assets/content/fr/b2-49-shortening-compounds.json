@@ -1,0 +1,410 @@
+{
+  "b2-49-shortening-compounds/examples/0/translation": {
+    "text": "Tu as ta carte d’assurance maladie sur toi ?",
+    "source": "5fac569c"
+  },
+  "b2-49-shortening-compounds/examples/1/translation": {
+    "text": "La voiture était garée devant la fac.",
+    "source": "27d878b1"
+  },
+  "b2-49-shortening-compounds/examples/2/translation": {
+    "text": "Notre apprenti apprend très vite.",
+    "source": "a54d4081"
+  },
+  "b2-49-shortening-compounds/examples/3/translation": {
+    "text": "L’UE compte 27 États membres.",
+    "source": "9c8316a5"
+  },
+  "b2-49-shortening-compounds/examples/4/translation": {
+    "text": "Le permis de séjour est valable deux ans.",
+    "source": "67353f09"
+  },
+  "b2-49-shortening-compounds/exercises/0/explanation": {
+    "text": "On lit en partant de la fin : [[Kopie]] est la base.",
+    "source": "1d09bd54"
+  },
+  "b2-49-shortening-compounds/exercises/0/prompt": {
+    "text": "Qu’est-ce que [[die Haustürschlüsselkopie]] ?",
+    "source": "097ade30"
+  },
+  "b2-49-shortening-compounds/exercises/1/explanation": {
+    "text": "Le dernier mot, [[die Haltestelle]], donne l’article.",
+    "source": "a272d319"
+  },
+  "b2-49-shortening-compounds/exercises/1/translation": {
+    "text": "L’arrêt de tram est juste au coin.",
+    "source": "e1a82fe0"
+  },
+  "b2-49-shortening-compounds/exercises/2/explanation": {
+    "text": "De [[der Lastkraftwagen]] : [[der Lkw]].",
+    "source": "91f0d78a"
+  },
+  "b2-49-shortening-compounds/exercises/2/translation": {
+    "text": "Le camion est sur le pont.",
+    "source": "3c5631d9"
+  },
+  "b2-49-shortening-compounds/exercises/3/explanation": {
+    "text": "Le verbe [[läuft]] en deuxième, et [[aus]] à la fin.",
+    "source": "e0df23d6"
+  },
+  "b2-49-shortening-compounds/exercises/3/translation": {
+    "text": "Mon abonnement se termine à la fin de l’année.",
+    "source": "04956c07"
+  },
+  "b2-49-shortening-compounds/exercises/4/explanation": {
+    "text": "Un mot tronqué, de [[die Universität]].",
+    "source": "2de2f15f"
+  },
+  "b2-49-shortening-compounds/exercises/4/prompt": {
+    "text": "Écris le mot entier sans article : [[die Uni = die ___]]",
+    "source": "a8b005d3"
+  },
+  "b2-49-shortening-compounds/quiz/0/translation": {
+    "text": "Ce modèle d’horaires plaît à tout le monde. (das Modell)",
+    "source": "e5cc4768"
+  },
+  "b2-49-shortening-compounds/quiz/1/prompt": {
+    "text": "Qu’est-ce que [[der Geburtstagskuchenteller]] ?",
+    "source": "bb584930"
+  },
+  "b2-49-shortening-compounds/quiz/2/translation": {
+    "text": "Nous y allons en voiture. (der Wagen)",
+    "source": "fa72dfc4"
+  },
+  "b2-49-shortening-compounds/quiz/3/translation": {
+    "text": "la sécurité + la règle → la consigne de sécurité",
+    "source": "ac642e76"
+  },
+  "b2-49-shortening-compounds/quiz/4/prompt": {
+    "text": "Quel est le mot entier de [[der Azubi]] ?",
+    "source": "1c13cf69"
+  },
+  "b2-49-shortening-compounds/sections/0/body": {
+    "text": "Le dernier mot est la base : c’est lui qui donne l’article et le pluriel. Les mots qui précèdent l’expliquent :",
+    "source": "92e10408"
+  },
+  "b2-49-shortening-compounds/sections/0/phrases/0/translation": {
+    "text": "la carte d’assurance maladie",
+    "source": "013c225b"
+  },
+  "b2-49-shortening-compounds/sections/0/phrases/1/translation": {
+    "text": "la serrure de la porte de la maison",
+    "source": "934f5f47"
+  },
+  "b2-49-shortening-compounds/sections/0/title": {
+    "text": "On lit en partant de la fin",
+    "source": "14fe8607"
+  },
+  "b2-49-shortening-compounds/sections/1/body": {
+    "text": "On trouve souvent [[-s-]], [[-n-]] ou [[-en-]] entre les parties. Après [[-ung, -heit, -keit, -ion, -tät, -schaft]], il y a presque toujours [[-s-]] :",
+    "source": "0fa08b9c"
+  },
+  "b2-49-shortening-compounds/sections/1/phrases/0/translation": {
+    "text": "la recherche d’un logement, le contrôle de sécurité",
+    "source": "2b7deec9"
+  },
+  "b2-49-shortening-compounds/sections/1/title": {
+    "text": "Les lettres entre les parties",
+    "source": "9724700f"
+  },
+  "b2-49-shortening-compounds/sections/2/body": {
+    "text": "L’article est celui du dernier mot, le pluriel est en général en [[-s]], et l’accent est sur la dernière lettre :",
+    "source": "946ac685"
+  },
+  "b2-49-shortening-compounds/sections/2/phrases/0/translation": {
+    "text": "l’UE = l’Union européenne",
+    "source": "b8454038"
+  },
+  "b2-49-shortening-compounds/sections/2/phrases/1/translation": {
+    "text": "le camion / les camions",
+    "source": "600dff18"
+  },
+  "b2-49-shortening-compounds/sections/2/phrases/2/translation": {
+    "text": "la SARL (société à responsabilité limitée)",
+    "source": "977cc77e"
+  },
+  "b2-49-shortening-compounds/sections/2/title": {
+    "text": "Les abréviations",
+    "source": "55ec86ee"
+  },
+  "b2-49-shortening-compounds/sections/3/body": {
+    "text": "À l’oral, on prend une partie du mot, avec l’article du mot entier :",
+    "source": "08239d8b"
+  },
+  "b2-49-shortening-compounds/sections/3/phrases/0/translation": {
+    "text": "la fac, l’apprenti, l’abonnement, l’info",
+    "source": "317a5723"
+  },
+  "b2-49-shortening-compounds/sections/3/title": {
+    "text": "Les mots tronqués",
+    "source": "76e10958"
+  },
+  "b2-49-shortening-compounds/support/0/explanation": {
+    "text": "L’article vient du dernier mot : [[das Fenster]].",
+    "source": "4d372783"
+  },
+  "b2-49-shortening-compounds/support/0/translation": {
+    "text": "La fenêtre de la chambre des enfants est ouverte.",
+    "source": "478f6927"
+  },
+  "b2-49-shortening-compounds/support/1/explanation": {
+    "text": "Le dernier mot donne l’article : [[der Ausflug]].",
+    "source": "4f87b21a"
+  },
+  "b2-49-shortening-compounds/support/1/prompt": {
+    "text": "Complète avec l’article : [[___ Wochenendausflug war schön.]] (der Ausflug)",
+    "source": "12ab8b08"
+  },
+  "b2-49-shortening-compounds/support/10/explanation": {
+    "text": "Après [[-schaft]] vient [[-s-]].",
+    "source": "a09293c2"
+  },
+  "b2-49-shortening-compounds/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-49-shortening-compounds/support/11/explanation": {
+    "text": "Un mot tronqué, de [[das Abonnement]] = l’abonnement.",
+    "source": "5918d50a"
+  },
+  "b2-49-shortening-compounds/support/11/prompt": {
+    "text": "Quel est le mot entier de [[das Abo]] ?",
+    "source": "44a37729"
+  },
+  "b2-49-shortening-compounds/support/12/explanation": {
+    "text": "De [[die Information]].",
+    "source": "9d9624be"
+  },
+  "b2-49-shortening-compounds/support/12/translation": {
+    "text": "J’ai une info importante pour toi.",
+    "source": "33f7ad2f"
+  },
+  "b2-49-shortening-compounds/support/13/explanation": {
+    "text": "[[die Uni]], puis le verbe, puis le temps.",
+    "source": "0a2a8392"
+  },
+  "b2-49-shortening-compounds/support/13/translation": {
+    "text": "La fac ne commence qu’en octobre.",
+    "source": "caca2f9c"
+  },
+  "b2-49-shortening-compounds/support/14/answer": {
+    "text": "dans la conversation de tous les jours",
+    "source": "0a33e039"
+  },
+  "b2-49-shortening-compounds/support/14/distractors/0": {
+    "text": "dans les textes de loi",
+    "source": "ab7947ae"
+  },
+  "b2-49-shortening-compounds/support/14/distractors/1": {
+    "text": "seulement dans la littérature ancienne",
+    "source": "ae665639"
+  },
+  "b2-49-shortening-compounds/support/14/explanation": {
+    "text": "Les mots tronqués appartiennent à la langue courante.",
+    "source": "f9c8e516"
+  },
+  "b2-49-shortening-compounds/support/14/prompt": {
+    "text": "Où utilise-t-on surtout des mots comme [[Uni]] et [[Azubi]] ?",
+    "source": "75d49fd8"
+  },
+  "b2-49-shortening-compounds/support/2/explanation": {
+    "text": "On lit en partant de la fin : [[das Personal]], ce sont les gens qui y travaillent.",
+    "source": "d279c18a"
+  },
+  "b2-49-shortening-compounds/support/2/prompt": {
+    "text": "Qu’est-ce que [[das Autobahnraststättenpersonal]] ?",
+    "source": "f592e3a5"
+  },
+  "b2-49-shortening-compounds/support/3/explanation": {
+    "text": "Le dernier mot est la base : [[die Tasche]].",
+    "source": "577f3536"
+  },
+  "b2-49-shortening-compounds/support/3/prompt": {
+    "text": "Quel mot désigne une sorte de sac ?",
+    "source": "6b0e7144"
+  },
+  "b2-49-shortening-compounds/support/4/explanation": {
+    "text": "De [[die Europäische Union]].",
+    "source": "ae76e327"
+  },
+  "b2-49-shortening-compounds/support/4/translation": {
+    "text": "L’UE a beaucoup de membres. (die Union)",
+    "source": "68fa10e5"
+  },
+  "b2-49-shortening-compounds/support/5/explanation": {
+    "text": "Le pluriel des abréviations est en général en [[-s]].",
+    "source": "79b31687"
+  },
+  "b2-49-shortening-compounds/support/5/translation": {
+    "text": "Il y a beaucoup de camions sur l’autoroute aujourd’hui.",
+    "source": "4084bb17"
+  },
+  "b2-49-shortening-compounds/support/6/explanation": {
+    "text": "L’article vient de [[die Gesellschaft]].",
+    "source": "34f177ed"
+  },
+  "b2-49-shortening-compounds/support/6/prompt": {
+    "text": "Complète avec l’article : [[___ GmbH gehört zwei Schwestern.]] (die Gesellschaft)",
+    "source": "f2e43890"
+  },
+  "b2-49-shortening-compounds/support/7/answer": {
+    "text": "sur la dernière lettre",
+    "source": "84f39be4"
+  },
+  "b2-49-shortening-compounds/support/7/distractors/0": {
+    "text": "sur la première lettre",
+    "source": "5b70291a"
+  },
+  "b2-49-shortening-compounds/support/7/distractors/1": {
+    "text": "il n’y a pas d’accent",
+    "source": "2bbd84ac"
+  },
+  "b2-49-shortening-compounds/support/7/explanation": {
+    "text": "Dans les abréviations qu’on lit lettre par lettre, l’accent est sur la dernière.",
+    "source": "344820a4"
+  },
+  "b2-49-shortening-compounds/support/7/prompt": {
+    "text": "Où est l’accent dans [[EU]] et [[Pkw]] ?",
+    "source": "924e686d"
+  },
+  "b2-49-shortening-compounds/support/8/explanation": {
+    "text": "Après [[-ung]] vient [[-s-]].",
+    "source": "f53b4c9d"
+  },
+  "b2-49-shortening-compounds/support/8/translation": {
+    "text": "le logement + la recherche → la recherche de logement",
+    "source": "e0942d6d"
+  },
+  "b2-49-shortening-compounds/support/9/explanation": {
+    "text": "Après [[-ung]], on met [[-s-]] : [[Prüfungstermin]].",
+    "source": "4624517e"
+  },
+  "b2-49-shortening-compounds/support/9/prompt": {
+    "text": "Écris le mot sans article : [[die Prüfung + der Termin → der ___]]",
+    "source": "d3930dc0"
+  },
+  "b2-49-shortening-compounds/title": {
+    "text": "Mots longs et abréviations",
+    "source": "c0f88c4c"
+  },
+  "word/beitreten/exampleTranslation": {
+    "text": "Le pays voudrait adhérer à l’Union.",
+    "source": "7fef788a"
+  },
+  "word/beitreten/meaning": {
+    "text": "adhérer à, rejoindre",
+    "source": "5e3c1101"
+  },
+  "word/das Abkommen/exampleTranslation": {
+    "text": "Les pays ont signé un nouvel accord.",
+    "source": "d7b6b51d"
+  },
+  "word/das Abkommen/meaning": {
+    "text": "l’accord (international)",
+    "source": "180ef18c"
+  },
+  "word/das Bündnis/exampleTranslation": {
+    "text": "Trois partis ont formé une alliance.",
+    "source": "a0d16a54"
+  },
+  "word/das Bündnis/meaning": {
+    "text": "l’alliance",
+    "source": "60ec12c6"
+  },
+  "word/der Binnenmarkt/exampleTranslation": {
+    "text": "Dans le marché intérieur, il n’y a pas de droits de douane.",
+    "source": "7654b304"
+  },
+  "word/der Binnenmarkt/meaning": {
+    "text": "le marché intérieur",
+    "source": "e792e2a9"
+  },
+  "word/der Botschafter/exampleTranslation": {
+    "text": "L’ambassadeur est reparti hier.",
+    "source": "941b0bcb"
+  },
+  "word/der Botschafter/meaning": {
+    "text": "l’ambassadeur",
+    "source": "2fcce9b6"
+  },
+  "word/der Grenzübergang/exampleTranslation": {
+    "text": "Le poste-frontière est fermé la nuit.",
+    "source": "3da74036"
+  },
+  "word/der Grenzübergang/meaning": {
+    "text": "le poste-frontière",
+    "source": "87f2b124"
+  },
+  "word/der Mitgliedsstaat/exampleTranslation": {
+    "text": "Chaque État membre a une voix.",
+    "source": "73d40df1"
+  },
+  "word/der Mitgliedsstaat/meaning": {
+    "text": "l’État membre",
+    "source": "0afc5ad9"
+  },
+  "word/die Außenpolitik/exampleTranslation": {
+    "text": "La politique étrangère du pays a changé.",
+    "source": "4c88ae84"
+  },
+  "word/die Außenpolitik/meaning": {
+    "text": "la politique étrangère",
+    "source": "7427a1ec"
+  },
+  "word/die Botschafterin/exampleTranslation": {
+    "text": "L’ambassadrice a parlé à la presse.",
+    "source": "002e05c6"
+  },
+  "word/die Botschafterin/meaning": {
+    "text": "l’ambassadrice",
+    "source": "c226b639"
+  },
+  "word/die Europäische Union/exampleTranslation": {
+    "text": "L’Union européenne a son propre parlement.",
+    "source": "1995f9d2"
+  },
+  "word/die Europäische Union/meaning": {
+    "text": "l’Union européenne",
+    "source": "b8454038"
+  },
+  "word/die Freizügigkeit/exampleTranslation": {
+    "text": "Grâce à la libre circulation, elle peut travailler en Espagne.",
+    "source": "1c1d6ae0"
+  },
+  "word/die Freizügigkeit/meaning": {
+    "text": "la libre circulation (des personnes)",
+    "source": "7ab05655"
+  },
+  "word/die Grenzkontrolle/exampleTranslation": {
+    "text": "Beaucoup de voitures attendaient au contrôle à la frontière.",
+    "source": "c486cfe7"
+  },
+  "word/die Grenzkontrolle/meaning": {
+    "text": "le contrôle aux frontières",
+    "source": "dc18b02a"
+  },
+  "word/die Vereinigung/exampleTranslation": {
+    "text": "L’unification des deux villes a eu lieu en 1920.",
+    "source": "9dbae96f"
+  },
+  "word/die Vereinigung/meaning": {
+    "text": "l’unification, l’association",
+    "source": "aba92e46"
+  },
+  "word/die Verfassung/exampleTranslation": {
+    "text": "La constitution protège les droits de tous les citoyens.",
+    "source": "cfe7753d"
+  },
+  "word/die Verfassung/meaning": {
+    "text": "la constitution",
+    "source": "10642f55"
+  },
+  "word/die Währung/exampleTranslation": {
+    "text": "L’euro est la monnaie de nombreux pays.",
+    "source": "54cf7b22"
+  },
+  "word/die Währung/meaning": {
+    "text": "la monnaie (d’un pays)",
+    "source": "383d6e01"
+  }
+}

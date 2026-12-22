@@ -1,0 +1,390 @@
+{
+  "b2-37-middle-field/examples/0/translation": {
+    "text": "Tu peux m’expliquer ça, s’il te plaît ?",
+    "source": "04a9f4e2"
+  },
+  "b2-37-middle-field/examples/1/translation": {
+    "text": "Le père lit tous les soirs une histoire aux enfants.",
+    "source": "7fa7f7b1"
+  },
+  "b2-37-middle-field/examples/2/translation": {
+    "text": "Il ne le lui a pas encore dit.",
+    "source": "9cf93239"
+  },
+  "b2-37-middle-field/examples/3/translation": {
+    "text": "Aujourd’hui, nous allons à l’école à pied.",
+    "source": "a1a537da"
+  },
+  "b2-37-middle-field/examples/4/translation": {
+    "text": "Elle a regardé le film toute seule.",
+    "source": "6bab4073"
+  },
+  "b2-37-middle-field/exercises/0/explanation": {
+    "text": "Le pronom [[dir]] vient avant le nom [[die Wohnung]].",
+    "source": "98a19b7e"
+  },
+  "b2-37-middle-field/exercises/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/exercises/1/explanation": {
+    "text": "Deux pronoms : l’Akkusativ [[es]] avant le Dativ [[ihr]].",
+    "source": "ba60052d"
+  },
+  "b2-37-middle-field/exercises/1/translation": {
+    "text": "Tu as donné l’argent à Mia ? – Oui, je le lui ai donné.",
+    "source": "988474a0"
+  },
+  "b2-37-middle-field/exercises/2/explanation": {
+    "text": "Quand, [[heute]], puis comment, [[mit dem Bus]].",
+    "source": "920c3c76"
+  },
+  "b2-37-middle-field/exercises/2/translation": {
+    "text": "Aujourd’hui, il prend le bus.",
+    "source": "55343f0e"
+  },
+  "b2-37-middle-field/exercises/3/explanation": {
+    "text": "L’information nouvelle, [[ein Auto]], vient après le complément de temps.",
+    "source": "55eec557"
+  },
+  "b2-37-middle-field/exercises/3/translation": {
+    "text": "Hier, j’ai acheté une voiture. Elle est rouge.",
+    "source": "873fda70"
+  },
+  "b2-37-middle-field/exercises/4/explanation": {
+    "text": "L’Akkusativ [[ihn]] avant le Dativ [[ihm]].",
+    "source": "4133d3db"
+  },
+  "b2-37-middle-field/exercises/4/prompt": {
+    "text": "Remplace les deux noms par des pronoms : [[Ich gebe dem Mann den Schlüssel. → Ich gebe ___.]] (deux mots)",
+    "source": "05c18b70"
+  },
+  "b2-37-middle-field/quiz/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/quiz/1/translation": {
+    "text": "La lettre ? Je la lui ai déjà envoyée.",
+    "source": "d7b34c17"
+  },
+  "b2-37-middle-field/quiz/2/translation": {
+    "text": "Cet été, nous allons à Rome en avion.",
+    "source": "8ca63a3b"
+  },
+  "b2-37-middle-field/quiz/3/prompt": {
+    "text": "Quel est l’ordre TeKaMoLo ?",
+    "source": "4cb8dd85"
+  },
+  "b2-37-middle-field/quiz/4/prompt": {
+    "text": "L’information nouvelle, c’est le cadeau. Quel ordre convient ?",
+    "source": "76329f8e"
+  },
+  "b2-37-middle-field/sections/0/body": {
+    "text": "Deux noms : le Dativ avant l’Akkusativ. Le pronom vient avant le nom. Deux pronoms : l’Akkusativ avant le Dativ :",
+    "source": "c40c0700"
+  },
+  "b2-37-middle-field/sections/0/phrases/0/translation": {
+    "text": "Je donne le livre à l’enfant.",
+    "source": "7fcfb4f2"
+  },
+  "b2-37-middle-field/sections/0/phrases/1/translation": {
+    "text": "Je lui donne le livre.",
+    "source": "200752f6"
+  },
+  "b2-37-middle-field/sections/0/phrases/2/translation": {
+    "text": "Je le donne à l’enfant.",
+    "source": "82870b71"
+  },
+  "b2-37-middle-field/sections/0/phrases/3/translation": {
+    "text": "Je le lui donne.",
+    "source": "774a856a"
+  },
+  "b2-37-middle-field/sections/0/title": {
+    "text": "Le nom et le pronom",
+    "source": "989f5098"
+  },
+  "b2-37-middle-field/sections/1/body": {
+    "text": "Ce qui est connu ([[der, das, dieser]]) vient tôt, et ce qui est nouveau ([[ein, kein]]) vient tard :",
+    "source": "df4cff71"
+  },
+  "b2-37-middle-field/sections/1/phrases/0/translation": {
+    "text": "J’ai acheté la voiture hier.",
+    "source": "874758f3"
+  },
+  "b2-37-middle-field/sections/1/phrases/1/translation": {
+    "text": "Hier, j’ai acheté une voiture.",
+    "source": "bf4b2aeb"
+  },
+  "b2-37-middle-field/sections/1/title": {
+    "text": "Le connu avant le nouveau",
+    "source": "d614bc6b"
+  },
+  "b2-37-middle-field/sections/2/body": {
+    "text": "[[temporal]] (quand ?) → [[kausal]] (pourquoi ?) → [[modal]] (comment ?) → [[lokal]] (où ?)",
+    "source": "34dec3ef"
+  },
+  "b2-37-middle-field/sections/2/phrases/0/translation": {
+    "text": "Demain, elle va à Bonn en train pour le travail.",
+    "source": "60d29fd3"
+  },
+  "b2-37-middle-field/sections/2/title": {
+    "text": "Les compléments : TeKaMoLo",
+    "source": "95f22cdd"
+  },
+  "b2-37-middle-field/sections/3/body": {
+    "text": "Ce qu’on veut souligner se met en première position ou vers la fin. Cet ordre est une forte tendance, pas une règle absolue :",
+    "source": "092a2b3b"
+  },
+  "b2-37-middle-field/sections/3/phrases/0/translation": {
+    "text": "C’est à Bonn qu’elle va demain, pas à Cologne.",
+    "source": "8d8355ac"
+  },
+  "b2-37-middle-field/sections/3/title": {
+    "text": "La mise en valeur",
+    "source": "bccca248"
+  },
+  "b2-37-middle-field/support/0/explanation": {
+    "text": "Deux noms : le Dativ [[den Gästen]] avant l’Akkusativ [[die Karte]].",
+    "source": "03d85d32"
+  },
+  "b2-37-middle-field/support/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/support/1/explanation": {
+    "text": "La personne est au Dativ et vient avant la chose.",
+    "source": "0425a175"
+  },
+  "b2-37-middle-field/support/1/translation": {
+    "text": "J’achète de nouvelles chaussures à ma sœur.",
+    "source": "19a14a9a"
+  },
+  "b2-37-middle-field/support/10/explanation": {
+    "text": "[[heute]] est le temps, [[ins Kino]] le lieu, et [[gemeinsam]] la manière.",
+    "source": "a744a62d"
+  },
+  "b2-37-middle-field/support/10/prompt": {
+    "text": "Quel mot répond à la question « comment ? » dans la phrase ?",
+    "source": "dbf14f0f"
+  },
+  "b2-37-middle-field/support/11/explanation": {
+    "text": "Le lieu vient à la fin : [[lokal]].",
+    "source": "91613645"
+  },
+  "b2-37-middle-field/support/11/prompt": {
+    "text": "Complète avec le nom de la dernière partie : [[temporal – kausal – modal – ___]]",
+    "source": "875b553f"
+  },
+  "b2-37-middle-field/support/12/explanation": {
+    "text": "Le temps, [[seit Mai]], avant le lieu, [[in Berlin]].",
+    "source": "efce1221"
+  },
+  "b2-37-middle-field/support/12/prompt": {
+    "text": "Quel ordre est correct ?",
+    "source": "b3999682"
+  },
+  "b2-37-middle-field/support/13/explanation": {
+    "text": "[[es]] à l’Akkusativ avant [[dir]] au Dativ.",
+    "source": "af5dd9e5"
+  },
+  "b2-37-middle-field/support/13/translation": {
+    "text": "Le vélo ? Je te l’offre.",
+    "source": "a32c6fb6"
+  },
+  "b2-37-middle-field/support/14/explanation": {
+    "text": "Les deux pronoms viennent tôt, après [[hat]], puis le complément.",
+    "source": "44db1134"
+  },
+  "b2-37-middle-field/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/support/2/explanation": {
+    "text": "D’abord le Dativ [[dem Schüler]], et l’information nouvelle [[eine Aufgabe]] à la fin.",
+    "source": "a36ee090"
+  },
+  "b2-37-middle-field/support/2/translation": {
+    "text": "Elle explique un exercice à l’élève.",
+    "source": "08b703a3"
+  },
+  "b2-37-middle-field/support/3/explanation": {
+    "text": "Par exemple : [[Ich gebe dem Kind das Buch.]]",
+    "source": "1cbe8b9b"
+  },
+  "b2-37-middle-field/support/3/prompt": {
+    "text": "Quel nom vient en général en premier au milieu de la phrase ?",
+    "source": "45e8592c"
+  },
+  "b2-37-middle-field/support/4/explanation": {
+    "text": "Deux pronoms : l’Akkusativ avant le Dativ.",
+    "source": "9022b1ee"
+  },
+  "b2-37-middle-field/support/4/translation": {
+    "text": "Où est le livre ? – Je le leur ai rendu.",
+    "source": "9d1b9169"
+  },
+  "b2-37-middle-field/support/5/explanation": {
+    "text": "[[das Problem → es]], et [[der Frau → ihr]], dans l’ordre : l’Akkusativ en premier.",
+    "source": "c1380467"
+  },
+  "b2-37-middle-field/support/5/prompt": {
+    "text": "Mets deux pronoms : [[Er erklärt der Frau das Problem. → Er erklärt ___.]] (deux mots)",
+    "source": "7bd3360d"
+  },
+  "b2-37-middle-field/support/6/explanation": {
+    "text": "Le sujet [[du]], puis [[es]], puis [[mir]].",
+    "source": "f861062d"
+  },
+  "b2-37-middle-field/support/6/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-37-middle-field/support/7/explanation": {
+    "text": "Le pronom [[ihr]] vient avant le nom [[die Stadt]].",
+    "source": "a2e15cb2"
+  },
+  "b2-37-middle-field/support/7/translation": {
+    "text": "Je lui montre la ville.",
+    "source": "8efd0e5f"
+  },
+  "b2-37-middle-field/support/8/explanation": {
+    "text": "D’abord le temps, puis la manière, puis le lieu.",
+    "source": "5a8d1277"
+  },
+  "b2-37-middle-field/support/8/translation": {
+    "text": "Demain, elle va à Vienne en train.",
+    "source": "327742da"
+  },
+  "b2-37-middle-field/support/9/explanation": {
+    "text": "Le temps, [[heute]], avant le lieu, [[zu Hause]].",
+    "source": "43d4e052"
+  },
+  "b2-37-middle-field/support/9/translation": {
+    "text": "Aujourd’hui, il reste à la maison.",
+    "source": "72284ed3"
+  },
+  "b2-37-middle-field/title": {
+    "text": "L’ordre des mots au milieu de la phrase",
+    "source": "ca59e838"
+  },
+  "word/adoptieren/exampleTranslation": {
+    "text": "Le couple aimerait adopter un enfant.",
+    "source": "27c91e94"
+  },
+  "word/adoptieren/meaning": {
+    "text": "adopter (un enfant)",
+    "source": "c08ca4cf"
+  },
+  "word/alleinerziehend/exampleTranslation": {
+    "text": "Les mères célibataires ont peu de temps pour elles.",
+    "source": "76615ca9"
+  },
+  "word/alleinerziehend/meaning": {
+    "text": "qui élève seul ses enfants",
+    "source": "a7c954ad"
+  },
+  "word/das Adoptivkind/exampleTranslation": {
+    "text": "Leur enfant adoptif vient du Pérou.",
+    "source": "ec971f01"
+  },
+  "word/das Adoptivkind/meaning": {
+    "text": "l’enfant adoptif",
+    "source": "e7add4ea"
+  },
+  "word/das Rollenbild/exampleTranslation": {
+    "text": "Ce vieux modèle n’a plus cours aujourd’hui.",
+    "source": "2e922780"
+  },
+  "word/das Rollenbild/meaning": {
+    "text": "l’image d’un rôle, le modèle (stéréotypé)",
+    "source": "49100864"
+  },
+  "word/das Sorgerecht/exampleTranslation": {
+    "text": "Après le divorce, les deux parents se partagent la garde.",
+    "source": "53754272"
+  },
+  "word/das Sorgerecht/meaning": {
+    "text": "la garde des enfants (juridique)",
+    "source": "74fb8746"
+  },
+  "word/der Haushaltsplan/exampleTranslation": {
+    "text": "Le planning indique qui cuisine aujourd’hui.",
+    "source": "81b9db66"
+  },
+  "word/der Haushaltsplan/meaning": {
+    "text": "le planning des tâches ménagères",
+    "source": "9e33e859"
+  },
+  "word/die Adoption/exampleTranslation": {
+    "text": "Une adoption prend souvent plusieurs années.",
+    "source": "7a311017"
+  },
+  "word/die Adoption/meaning": {
+    "text": "l’adoption",
+    "source": "7b2cf114"
+  },
+  "word/die Doppelbelastung/exampleTranslation": {
+    "text": "Travailler et s’occuper d’un proche est une double charge.",
+    "source": "e7fcc787"
+  },
+  "word/die Doppelbelastung/meaning": {
+    "text": "la double charge",
+    "source": "4a5c4273"
+  },
+  "word/die Geborgenheit/exampleTranslation": {
+    "text": "Les enfants ont besoin de se sentir en sécurité.",
+    "source": "de9a8297"
+  },
+  "word/die Geborgenheit/meaning": {
+    "text": "le sentiment de sécurité (et de chaleur)",
+    "source": "0c7051d2"
+  },
+  "word/die Kindererziehung/exampleTranslation": {
+    "text": "Les deux parents s’occupent de l’éducation des enfants.",
+    "source": "69c7098b"
+  },
+  "word/die Kindererziehung/meaning": {
+    "text": "l’éducation des enfants",
+    "source": "78af762a"
+  },
+  "word/die Patchworkfamilie/exampleTranslation": {
+    "text": "Dans une famille recomposée vivent souvent des enfants de deux mariages.",
+    "source": "73739e43"
+  },
+  "word/die Patchworkfamilie/meaning": {
+    "text": "la famille recomposée",
+    "source": "ca1b56f6"
+  },
+  "word/die Rollenverteilung/exampleTranslation": {
+    "text": "La répartition des rôles dans la famille a changé.",
+    "source": "4b4fde14"
+  },
+  "word/die Rollenverteilung/meaning": {
+    "text": "la répartition des rôles",
+    "source": "18896f83"
+  },
+  "word/die Vereinbarkeit/exampleTranslation": {
+    "text": "Il est difficile de concilier famille et travail.",
+    "source": "e440cc67"
+  },
+  "word/die Vereinbarkeit/meaning": {
+    "text": "la conciliation (travail et famille)",
+    "source": "5eb79a8c"
+  },
+  "word/geborgen/exampleTranslation": {
+    "text": "Chez ma grand-mère, je me sens en sécurité.",
+    "source": "02905388"
+  },
+  "word/geborgen/meaning": {
+    "text": "en sécurité, protégé",
+    "source": "5c9d0e35"
+  },
+  "word/gleichgestellt/exampleTranslation": {
+    "text": "Les femmes et les hommes sont égaux devant la loi.",
+    "source": "86d1cadb"
+  },
+  "word/gleichgestellt/meaning": {
+    "text": "égal en droits",
+    "source": "5c36b07b"
+  }
+}

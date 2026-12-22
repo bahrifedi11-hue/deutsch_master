@@ -1,0 +1,394 @@
+{
+  "b2-20-unreal-consequence/examples/0/translation": {
+    "text": "Le courant était trop fort pour que nous puissions nager.",
+    "source": "15583fb7"
+  },
+  "b2-20-unreal-consequence/examples/1/translation": {
+    "text": "Le temps est trop mauvais pour faire l’ascension de la montagne.",
+    "source": "d624638a"
+  },
+  "b2-20-unreal-consequence/examples/2/translation": {
+    "text": "L’alpiniste a failli mourir de froid.",
+    "source": "c375b4a3"
+  },
+  "b2-20-unreal-consequence/examples/3/translation": {
+    "text": "L’équipement est trop cher pour que je puisse l’acheter.",
+    "source": "5b5b1236"
+  },
+  "b2-20-unreal-consequence/examples/4/translation": {
+    "text": "L’avalanche a failli nous toucher.",
+    "source": "21f06f86"
+  },
+  "b2-20-unreal-consequence/exercises/0/explanation": {
+    "text": "Il est suivi d’une phrase avec un autre sujet, [[man]] : [[als dass]].",
+    "source": "964da1ab"
+  },
+  "b2-20-unreal-consequence/exercises/0/translation": {
+    "text": "La rivière est trop profonde pour qu’on la traverse à pied.",
+    "source": "2827b363"
+  },
+  "b2-20-unreal-consequence/exercises/1/explanation": {
+    "text": "Le sujet est le même, et il est suivi de [[zu]] + infinitif : [[um]].",
+    "source": "909982ff"
+  },
+  "b2-20-unreal-consequence/exercises/1/translation": {
+    "text": "Elle est trop malade pour travailler.",
+    "source": "d8752b6b"
+  },
+  "b2-20-unreal-consequence/exercises/2/explanation": {
+    "text": "[[beinahe]] avec le Konjunktiv II : cela a failli arriver, mais n’est pas arrivé.",
+    "source": "e75b92a1"
+  },
+  "b2-20-unreal-consequence/exercises/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-20-unreal-consequence/exercises/3/explanation": {
+    "text": "[[wäre]] en deuxième, et le Partizip II à la fin.",
+    "source": "cc96b851"
+  },
+  "b2-20-unreal-consequence/exercises/3/translation": {
+    "text": "Il a failli tomber de cheval.",
+    "source": "e2fb31f1"
+  },
+  "b2-20-unreal-consequence/exercises/4/explanation": {
+    "text": "[[verpassen]] avec [[haben]] : [[hätte verpasst]].",
+    "source": "b889d67b"
+  },
+  "b2-20-unreal-consequence/exercises/4/prompt": {
+    "text": "Complète avec le Konjunktiv II : [[Ich ___ beinahe den Bus verpasst.]] (haben)",
+    "source": "e64a4dd8"
+  },
+  "b2-20-unreal-consequence/quiz/0/translation": {
+    "text": "La montagne est trop haute pour que des débutants puissent la gravir.",
+    "source": "83dab0fc"
+  },
+  "b2-20-unreal-consequence/quiz/1/translation": {
+    "text": "L’eau est trop froide pour y nager.",
+    "source": "5783347f"
+  },
+  "b2-20-unreal-consequence/quiz/2/translation": {
+    "text": "Nous avons failli nous perdre dans la forêt.",
+    "source": "45352a9d"
+  },
+  "b2-20-unreal-consequence/quiz/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-20-unreal-consequence/quiz/4/translation": {
+    "text": "Elle a failli arriver en retard.",
+    "source": "578025f3"
+  },
+  "b2-20-unreal-consequence/sections/0/body": {
+    "text": "Le degré est trop élevé, la conséquence est donc impossible. Le verbe est à la fin, au Konjunktiv II :",
+    "source": "7440303a"
+  },
+  "b2-20-unreal-consequence/sections/0/phrases/0/translation": {
+    "text": "Il fait trop froid pour qu’on puisse se baigner.",
+    "source": "6e63dc33"
+  },
+  "b2-20-unreal-consequence/sections/0/phrases/1/translation": {
+    "text": "Le chemin est trop raide pour que les enfants y arrivent.",
+    "source": "7378116c"
+  },
+  "b2-20-unreal-consequence/sections/1/body": {
+    "text": "Quand le sujet est le même, on utilise en général [[zu … um … zu]], qui est plus simple :",
+    "source": "23483b25"
+  },
+  "b2-20-unreal-consequence/sections/1/phrases/0/translation": {
+    "text": "Je suis trop fatigué pour continuer à marcher.",
+    "source": "5fb6dbf7"
+  },
+  "b2-20-unreal-consequence/sections/1/phrases/1/translation": {
+    "text": "Il est trop intelligent pour croire ça.",
+    "source": "b2795ad3"
+  },
+  "b2-20-unreal-consequence/sections/1/title": {
+    "text": "Le même sujet : um … zu",
+    "source": "e7657355"
+  },
+  "b2-20-unreal-consequence/sections/2/body": {
+    "text": "La seconde partie n’a pas de [[nicht]], car son sens est déjà négatif :",
+    "source": "30330597"
+  },
+  "b2-20-unreal-consequence/sections/2/phrases/0/translation": {
+    "text": "Il est trop jeune pour avoir le droit de voyager seul.",
+    "source": "d2e54015"
+  },
+  "b2-20-unreal-consequence/sections/2/title": {
+    "text": "La négation est dans le sens",
+    "source": "fe880dad"
+  },
+  "b2-20-unreal-consequence/sections/3/body": {
+    "text": "Une chose a failli arriver, mais n’est pas arrivée. On utilise le Konjunktiv II au passé :",
+    "source": "a9e87281"
+  },
+  "b2-20-unreal-consequence/sections/3/phrases/0/translation": {
+    "text": "J’ai failli tomber.",
+    "source": "5ec40f76"
+  },
+  "b2-20-unreal-consequence/sections/3/phrases/1/translation": {
+    "text": "Nous avons failli nous perdre.",
+    "source": "6aef555d"
+  },
+  "b2-20-unreal-consequence/sections/3/title": {
+    "text": "beinahe et fast",
+    "source": "70a8d4c4"
+  },
+  "b2-20-unreal-consequence/support/0/explanation": {
+    "text": "Une phrase qui a son propre sujet, [[wir]], avec le Konjunktiv II : [[als dass]].",
+    "source": "4e43740b"
+  },
+  "b2-20-unreal-consequence/support/0/translation": {
+    "text": "Il fait trop sombre pour que nous trouvions le chemin.",
+    "source": "95129dac"
+  },
+  "b2-20-unreal-consequence/support/1/explanation": {
+    "text": "Le verbe conjugué [[könnte]] est à la fin de la phrase avec [[als dass]].",
+    "source": "1566a1ec"
+  },
+  "b2-20-unreal-consequence/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-20-unreal-consequence/support/10/explanation": {
+    "text": "[[fallen]] avec [[sein]] : [[wäre gefallen]].",
+    "source": "249c59c8"
+  },
+  "b2-20-unreal-consequence/support/10/prompt": {
+    "text": "Complète avec le Konjunktiv II : [[Das Kind ___ beinahe ins Wasser gefallen.]] (sein)",
+    "source": "07603fed"
+  },
+  "b2-20-unreal-consequence/support/11/explanation": {
+    "text": "[[hätten]] en deuxième, et le Partizip II à la fin.",
+    "source": "64cc45ea"
+  },
+  "b2-20-unreal-consequence/support/11/translation": {
+    "text": "Nous avons failli gagner.",
+    "source": "ca7c675a"
+  },
+  "b2-20-unreal-consequence/support/12/explanation": {
+    "text": "[[fast]] avec le Konjunktiv II : la chose n’est pas arrivée.",
+    "source": "670a6632"
+  },
+  "b2-20-unreal-consequence/support/12/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-20-unreal-consequence/support/13/explanation": {
+    "text": "[[zu … als dass]] : la conséquence est impossible.",
+    "source": "d1f78c78"
+  },
+  "b2-20-unreal-consequence/support/13/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-20-unreal-consequence/support/14/explanation": {
+    "text": "[[zu alt, um]] = il ne peut pas venir.",
+    "source": "e7c1f013"
+  },
+  "b2-20-unreal-consequence/support/14/prompt": {
+    "text": "Où le sens est-il négatif sans le mot [[nicht]] ?",
+    "source": "57c42a0d"
+  },
+  "b2-20-unreal-consequence/support/2/explanation": {
+    "text": "Après [[zu]] + adjectif, et avec un nouveau sujet : [[als dass]].",
+    "source": "55e70d64"
+  },
+  "b2-20-unreal-consequence/support/2/prompt": {
+    "text": "Complète avec deux mots : [[Der Koffer ist zu groß, ___ er ins Auto passen würde.]]",
+    "source": "16b724ad"
+  },
+  "b2-20-unreal-consequence/support/3/explanation": {
+    "text": "[[als dass]], puis le sujet, et [[käme]] à la fin.",
+    "source": "8c73f6c1"
+  },
+  "b2-20-unreal-consequence/support/3/translation": {
+    "text": "Il est trop tard pour qu’elle vienne.",
+    "source": "e1038db5"
+  },
+  "b2-20-unreal-consequence/support/4/explanation": {
+    "text": "[[um … zu]] avec l’infinitif : [[zu lesen]].",
+    "source": "e0025606"
+  },
+  "b2-20-unreal-consequence/support/4/translation": {
+    "text": "Je suis trop fatigué pour lire encore.",
+    "source": "dc3ca92d"
+  },
+  "b2-20-unreal-consequence/support/5/answer": {
+    "text": "quand le sujet est le même",
+    "source": "638f28c3"
+  },
+  "b2-20-unreal-consequence/support/5/distractors/0": {
+    "text": "quand les deux sujets sont différents",
+    "source": "a6f40203"
+  },
+  "b2-20-unreal-consequence/support/5/distractors/1": {
+    "text": "quand la phrase est une question",
+    "source": "5b675a01"
+  },
+  "b2-20-unreal-consequence/support/5/explanation": {
+    "text": "Le même sujet dans les deux parties : [[Ich bin zu müde, um zu lesen.]]",
+    "source": "14986f6d"
+  },
+  "b2-20-unreal-consequence/support/5/prompt": {
+    "text": "Quand utilise-t-on [[um … zu]] après [[zu]] + adjectif ?",
+    "source": "f63e893b"
+  },
+  "b2-20-unreal-consequence/support/6/explanation": {
+    "text": "[[mitspielen]] est séparable : [[mitzuspielen]].",
+    "source": "46bf4a03"
+  },
+  "b2-20-unreal-consequence/support/6/translation": {
+    "text": "Il est trop petit pour jouer avec nous.",
+    "source": "3d95b1bc"
+  },
+  "b2-20-unreal-consequence/support/7/explanation": {
+    "text": "Le sujet est le même, et le blanc est suivi de [[zu]] + infinitif : [[um]].",
+    "source": "b0c3a804"
+  },
+  "b2-20-unreal-consequence/support/7/prompt": {
+    "text": "Complète avec un seul mot : [[Er ist zu müde, ___ weiterzufahren.]]",
+    "source": "672b9925"
+  },
+  "b2-20-unreal-consequence/support/8/explanation": {
+    "text": "[[einschlafen]] avec [[sein]] : [[wäre eingeschlafen]].",
+    "source": "c8de1e02"
+  },
+  "b2-20-unreal-consequence/support/8/translation": {
+    "text": "Il a failli s’endormir.",
+    "source": "696cac52"
+  },
+  "b2-20-unreal-consequence/support/9/explanation": {
+    "text": "[[vergessen]] avec [[haben]] : [[hätte vergessen]].",
+    "source": "a03a36a6"
+  },
+  "b2-20-unreal-consequence/support/9/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-20-unreal-consequence/title": {
+    "text": "Une conséquence qui n’a pas lieu : zu … als dass et beinahe",
+    "source": "65477189"
+  },
+  "word/abenteuerlustig/exampleTranslation": {
+    "text": "Ma tante aventureuse voyage seule à travers l’Asie.",
+    "source": "81db6d16"
+  },
+  "word/abenteuerlustig/meaning": {
+    "text": "aventureux",
+    "source": "3e641c15"
+  },
+  "word/beinahe/exampleTranslation": {
+    "text": "J’ai failli oublier mon passeport.",
+    "source": "1a3870d4"
+  },
+  "word/beinahe/meaning": {
+    "text": "presque (faillir)",
+    "source": "8389ca30"
+  },
+  "word/bergen/exampleTranslation": {
+    "text": "Les secouristes ont pu mettre tout le monde en sécurité.",
+    "source": "300d5b04"
+  },
+  "word/bergen/meaning": {
+    "text": "récupérer, secourir (après un accident)",
+    "source": "eb23449e"
+  },
+  "word/bezwingen/exampleTranslation": {
+    "text": "Elle a vaincu la montagne après trois tentatives.",
+    "source": "26f30b71"
+  },
+  "word/bezwingen/meaning": {
+    "text": "vaincre (une montagne)",
+    "source": "78647b6d"
+  },
+  "word/der Bergsteiger/exampleTranslation": {
+    "text": "L’alpiniste attend une météo meilleure.",
+    "source": "64cb545d"
+  },
+  "word/der Bergsteiger/meaning": {
+    "text": "l’alpiniste",
+    "source": "63262ce4"
+  },
+  "word/der Proviant/exampleTranslation": {
+    "text": "Les provisions suffisent pour trois jours.",
+    "source": "ff63a461"
+  },
+  "word/der Proviant/meaning": {
+    "text": "les provisions (de voyage)",
+    "source": "2a9da6a7"
+  },
+  "word/die Ausrüstung/exampleTranslation": {
+    "text": "Vérifiez votre équipement avant la randonnée !",
+    "source": "d2b077ec"
+  },
+  "word/die Ausrüstung/meaning": {
+    "text": "l’équipement",
+    "source": "58371778"
+  },
+  "word/die Bergung/exampleTranslation": {
+    "text": "Le sauvetage des blessés a été dangereux.",
+    "source": "290750f1"
+  },
+  "word/die Bergung/meaning": {
+    "text": "le sauvetage, la récupération (après un accident)",
+    "source": "e82a7606"
+  },
+  "word/die Expedition/exampleTranslation": {
+    "text": "L’expédition au pôle Sud a duré quatre mois.",
+    "source": "6fa315fb"
+  },
+  "word/die Expedition/meaning": {
+    "text": "l’expédition",
+    "source": "9935c0b1"
+  },
+  "word/die Lawine/exampleTranslation": {
+    "text": "Une avalanche a bloqué la route.",
+    "source": "bc6708ea"
+  },
+  "word/die Lawine/meaning": {
+    "text": "l’avalanche",
+    "source": "36ee9fa1"
+  },
+  "word/die Schlucht/exampleTranslation": {
+    "text": "Un vieux pont traverse la gorge.",
+    "source": "4e20256b"
+  },
+  "word/die Schlucht/meaning": {
+    "text": "la gorge, le ravin",
+    "source": "77ebb1fa"
+  },
+  "word/die Strömung/exampleTranslation": {
+    "text": "La baignade est interdite à cause du fort courant.",
+    "source": "1a445068"
+  },
+  "word/die Strömung/meaning": {
+    "text": "le courant (de l’eau)",
+    "source": "5bf7fcbf"
+  },
+  "word/erfrieren/exampleTranslation": {
+    "text": "Sans tente, ils seraient morts de froid là-bas.",
+    "source": "eca8c9d6"
+  },
+  "word/erfrieren/meaning": {
+    "text": "mourir de froid",
+    "source": "ea2824ca"
+  },
+  "word/ertrinken/exampleTranslation": {
+    "text": "L’été dernier, deux hommes se sont noyés ici.",
+    "source": "f60e08b0"
+  },
+  "word/ertrinken/meaning": {
+    "text": "se noyer",
+    "source": "a1441580"
+  },
+  "word/wagen/exampleTranslation": {
+    "text": "Personne n’a osé sauter dans l’eau froide.",
+    "source": "8ded2426"
+  },
+  "word/wagen/meaning": {
+    "text": "oser",
+    "source": "ade2280b"
+  }
+}

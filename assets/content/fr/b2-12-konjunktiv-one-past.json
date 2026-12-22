@@ -1,0 +1,402 @@
+{
+  "b2-12-konjunktiv-one-past/examples/0/translation": {
+    "text": "L’accusé dit qu’il était chez lui ce soir-là.",
+    "source": "3353c9b6"
+  },
+  "b2-12-konjunktiv-one-past/examples/1/translation": {
+    "text": "La témoin déclare avoir entendu un cri.",
+    "source": "90db1f09"
+  },
+  "b2-12-konjunktiv-one-past/examples/2/translation": {
+    "text": "L’avocat de la défense souligne que son client n’était au courant de rien.",
+    "source": "41088b56"
+  },
+  "b2-12-konjunktiv-one-past/examples/3/translation": {
+    "text": "La police annonce que le coupable a été arrêté.",
+    "source": "fe1aed77"
+  },
+  "b2-12-konjunktiv-one-past/examples/4/translation": {
+    "text": "Il affirme que la porte était ouverte.",
+    "source": "bcbf64af"
+  },
+  "b2-12-konjunktiv-one-past/exercises/0/explanation": {
+    "text": "Le verbe [[sehen]] se conjugue avec [[haben]] : [[er habe gesehen]].",
+    "source": "e0084887"
+  },
+  "b2-12-konjunktiv-one-past/exercises/0/translation": {
+    "text": "Le témoin dit qu’il a bien vu la voiture.",
+    "source": "d720add9"
+  },
+  "b2-12-konjunktiv-one-past/exercises/1/explanation": {
+    "text": "Un verbe de mouvement avec [[sein]] : [[sie sei gefahren]].",
+    "source": "a4abb894"
+  },
+  "b2-12-konjunktiv-one-past/exercises/1/translation": {
+    "text": "Elle dit qu’elle est rentrée tout de suite chez elle.",
+    "source": "a0beabc8"
+  },
+  "b2-12-konjunktiv-one-past/exercises/2/explanation": {
+    "text": "Le discours direct est au passé : [[habe]] + Partizip II.",
+    "source": "2886d168"
+  },
+  "b2-12-konjunktiv-one-past/exercises/2/prompt": {
+    "text": "Mets au discours rapporté :",
+    "source": "0e2774fe"
+  },
+  "b2-12-konjunktiv-one-past/exercises/3/explanation": {
+    "text": "Au Passiv : [[sei]] en deuxième position, puis [[gestohlen worden]] à la fin.",
+    "source": "94f9df1b"
+  },
+  "b2-12-konjunktiv-one-past/exercises/3/translation": {
+    "text": "Il dit que l’argent a été volé.",
+    "source": "4e847e34"
+  },
+  "b2-12-konjunktiv-one-past/exercises/4/explanation": {
+    "text": "Le Konjunktiv I de [[haben]] avec [[sie]] (singulier) : [[habe]].",
+    "source": "7fccde23"
+  },
+  "b2-12-konjunktiv-one-past/exercises/4/prompt": {
+    "text": "Mets au discours rapporté : [[„Ich habe geschlafen.“ → Sie sagt, sie ___ geschlafen.]]",
+    "source": "d79c8a46"
+  },
+  "b2-12-konjunktiv-one-past/quiz/0/translation": {
+    "text": "L’homme dit qu’il a trouvé l’argent.",
+    "source": "807382bb"
+  },
+  "b2-12-konjunktiv-one-past/quiz/1/translation": {
+    "text": "La témoin dit que le coupable s’est vite enfui.",
+    "source": "afb460eb"
+  },
+  "b2-12-konjunktiv-one-past/quiz/2/prompt": {
+    "text": "Mets au discours rapporté :",
+    "source": "0e2774fe"
+  },
+  "b2-12-konjunktiv-one-past/quiz/3/translation": {
+    "text": "Il dit qu’il a été frappé dans la rue.",
+    "source": "560712ce"
+  },
+  "b2-12-konjunktiv-one-past/quiz/4/translation": {
+    "text": "Il dit qu’il n’a rien entendu.",
+    "source": "f4dd85a5"
+  },
+  "b2-12-konjunktiv-one-past/sections/0/body": {
+    "text": "Au discours rapporté, il n’y a qu’une forme pour le passé : le Konjunktiv I de [[haben]] ou [[sein]] avec le Partizip II.",
+    "source": "ce07acb0"
+  },
+  "b2-12-konjunktiv-one-past/sections/0/phrases/0/translation": {
+    "text": "Il dit qu’il n’a rien vu.",
+    "source": "77bb1cd2"
+  },
+  "b2-12-konjunktiv-one-past/sections/0/phrases/1/translation": {
+    "text": "Elle dit qu’elle est partie tôt.",
+    "source": "ddbeeeab"
+  },
+  "b2-12-konjunktiv-one-past/sections/0/title": {
+    "text": "Un seul temps pour le passé",
+    "source": "93581fee"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/body": {
+    "text": "Le Präteritum, le Perfekt et le Plusquamperfekt du discours direct ont la même forme au discours rapporté :",
+    "source": "5f02d0b6"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/phrases/0/translation": {
+    "text": "« Je l’ai vu. » → Il dit qu’il l’a vu.",
+    "source": "3d957ba7"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/phrases/1/translation": {
+    "text": "« Je l’ai vu. » → Il dit qu’il l’a vu.",
+    "source": "7fb7899c"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/phrases/2/translation": {
+    "text": "« Je l’avais vu. » → Il dit qu’il l’avait vu.",
+    "source": "197e8b4e"
+  },
+  "b2-12-konjunktiv-one-past/sections/1/title": {
+    "text": "Trois temps qui n’en font plus qu’un",
+    "source": "7b54c4b5"
+  },
+  "b2-12-konjunktiv-one-past/sections/2/body": {
+    "text": "C’est la même règle qu’au Perfekt : les verbes de mouvement et de changement d’état avec [[sein]], les autres avec [[haben]].\nAu pluriel : [[sie seien gegangen]]. Pour [[haben]] au pluriel, on utilise [[hätten]] (leçon 14).",
+    "source": "f3e31cf9"
+  },
+  "b2-12-konjunktiv-one-past/sections/2/phrases/0/translation": {
+    "text": "Le témoin dit que les hommes se sont enfuis.",
+    "source": "097908d5"
+  },
+  "b2-12-konjunktiv-one-past/sections/2/title": {
+    "text": "haben ou sein ?",
+    "source": "0aaab024"
+  },
+  "b2-12-konjunktiv-one-past/sections/3/body": {
+    "text": "On utilise [[sei]] + Partizip II + [[worden]] :",
+    "source": "d9686b5a"
+  },
+  "b2-12-konjunktiv-one-past/sections/3/phrases/0/translation": {
+    "text": "Elle dit qu’on l’a vue.",
+    "source": "4701a39a"
+  },
+  "b2-12-konjunktiv-one-past/sections/3/phrases/1/translation": {
+    "text": "Il dit que l’argent a été volé.",
+    "source": "4e847e34"
+  },
+  "b2-12-konjunktiv-one-past/sections/3/title": {
+    "text": "Au Passiv",
+    "source": "9cd6a6ca"
+  },
+  "b2-12-konjunktiv-one-past/support/0/explanation": {
+    "text": "[[rufen]] avec [[haben]] : [[sie habe gerufen]].",
+    "source": "2bee4ef9"
+  },
+  "b2-12-konjunktiv-one-past/support/0/translation": {
+    "text": "La femme dit qu’elle a appelé la police.",
+    "source": "5cbbf762"
+  },
+  "b2-12-konjunktiv-one-past/support/1/explanation": {
+    "text": "Avec [[er]] : [[habe]].",
+    "source": "4659b343"
+  },
+  "b2-12-konjunktiv-one-past/support/1/prompt": {
+    "text": "Complète : [[Er sagt, er ___ den Brief gestern geschrieben.]] (haben)",
+    "source": "b8e97a08"
+  },
+  "b2-12-konjunktiv-one-past/support/10/answer": {
+    "text": "une",
+    "source": "3e465740"
+  },
+  "b2-12-konjunktiv-one-past/support/10/distractors/0": {
+    "text": "deux",
+    "source": "3d6a639a"
+  },
+  "b2-12-konjunktiv-one-past/support/10/distractors/1": {
+    "text": "trois",
+    "source": "fc98bd05"
+  },
+  "b2-12-konjunktiv-one-past/support/10/explanation": {
+    "text": "Les trois temps du discours direct n’ont plus qu’une seule forme.",
+    "source": "4e0aa5fd"
+  },
+  "b2-12-konjunktiv-one-past/support/10/prompt": {
+    "text": "Combien de formes du passé y a-t-il au discours rapporté ?",
+    "source": "3d017102"
+  },
+  "b2-12-konjunktiv-one-past/support/11/explanation": {
+    "text": "Le passé : [[habe]] + le Partizip II de [[haben]], [[gehabt]].",
+    "source": "5bf1cac1"
+  },
+  "b2-12-konjunktiv-one-past/support/11/translation": {
+    "text": "« J’ai eu de la chance. » → Il dit qu’il a eu de la chance.",
+    "source": "da8716c8"
+  },
+  "b2-12-konjunktiv-one-past/support/12/explanation": {
+    "text": "Passiv au passé : [[sei … worden]].",
+    "source": "21a10368"
+  },
+  "b2-12-konjunktiv-one-past/support/12/translation": {
+    "text": "Elle dit que sa voiture a été réparée.",
+    "source": "2e3bfebd"
+  },
+  "b2-12-konjunktiv-one-past/support/13/explanation": {
+    "text": "Au Passiv, on utilise [[worden]], sans [[ge-]].",
+    "source": "600b8f2a"
+  },
+  "b2-12-konjunktiv-one-past/support/13/prompt": {
+    "text": "Complète : [[Der Mann sagt, er sei gestern verhaftet ___.]] (Passiv)",
+    "source": "0b1aa57e"
+  },
+  "b2-12-konjunktiv-one-past/support/14/explanation": {
+    "text": "Passiv : personne ne l’a interrogée.",
+    "source": "b12fa4d2"
+  },
+  "b2-12-konjunktiv-one-past/support/14/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-12-konjunktiv-one-past/support/2/explanation": {
+    "text": "[[habe]] en deuxième position, et le Partizip II à la fin.",
+    "source": "5a20abaa"
+  },
+  "b2-12-konjunktiv-one-past/support/2/translation": {
+    "text": "Elle dit qu’elle a tout oublié.",
+    "source": "06fa753d"
+  },
+  "b2-12-konjunktiv-one-past/support/3/explanation": {
+    "text": "[[warten]] se conjugue avec [[haben]], puis le Partizip II : [[gewartet]].",
+    "source": "8bc12f38"
+  },
+  "b2-12-konjunktiv-one-past/support/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-12-konjunktiv-one-past/support/4/explanation": {
+    "text": "[[ankommen]] avec [[sein]] : [[sei angekommen]].",
+    "source": "7b49fd04"
+  },
+  "b2-12-konjunktiv-one-past/support/4/translation": {
+    "text": "Tom dit que le train est arrivé à l’heure.",
+    "source": "9bdcfe4d"
+  },
+  "b2-12-konjunktiv-one-past/support/5/explanation": {
+    "text": "[[bleiben]] avec [[sein]] : [[sie sei geblieben]].",
+    "source": "498028ad"
+  },
+  "b2-12-konjunktiv-one-past/support/5/prompt": {
+    "text": "Complète : [[Sie sagt, sie ___ im Büro geblieben.]] (sein)",
+    "source": "58e5f836"
+  },
+  "b2-12-konjunktiv-one-past/support/6/explanation": {
+    "text": "Le sujet est au pluriel : [[seien gegangen]].",
+    "source": "16adeb5b"
+  },
+  "b2-12-konjunktiv-one-past/support/6/translation": {
+    "text": "Le professeur dit que les enfants sont déjà partis.",
+    "source": "470e2549"
+  },
+  "b2-12-konjunktiv-one-past/support/7/explanation": {
+    "text": "Avec [[dass]], le verbe conjugué [[sei]] est à la fin.",
+    "source": "45c21288"
+  },
+  "b2-12-konjunktiv-one-past/support/7/translation": {
+    "text": "Il dit qu’elle est arrivée hier.",
+    "source": "4fd832d4"
+  },
+  "b2-12-konjunktiv-one-past/support/8/explanation": {
+    "text": "[[habe … gehabt]] exprime le passé, donc [[hatte]] au discours direct.",
+    "source": "e3df6c82"
+  },
+  "b2-12-konjunktiv-one-past/support/8/prompt": {
+    "text": "Qu’a dit l’homme exactement ?",
+    "source": "7c394872"
+  },
+  "b2-12-konjunktiv-one-past/support/9/explanation": {
+    "text": "Le passé d’un verbe de mouvement : [[sei gegangen]].",
+    "source": "56fa24c6"
+  },
+  "b2-12-konjunktiv-one-past/support/9/prompt": {
+    "text": "Mets au discours rapporté :",
+    "source": "0e2774fe"
+  },
+  "b2-12-konjunktiv-one-past/title": {
+    "text": "Rapporter des paroles au passé : Konjunktiv I",
+    "source": "301f6cb7"
+  },
+  "word/anklagen/exampleTranslation": {
+    "text": "On l’a accusé de vol.",
+    "source": "1fd207c4"
+  },
+  "word/anklagen/meaning": {
+    "text": "accuser, inculper",
+    "source": "90fb635c"
+  },
+  "word/aussagen/exampleTranslation": {
+    "text": "Le dernier témoin dépose demain.",
+    "source": "72ca7c4c"
+  },
+  "word/aussagen/meaning": {
+    "text": "témoigner, faire une déposition",
+    "source": "afc2a888"
+  },
+  "word/das Geständnis/exampleTranslation": {
+    "text": "Au bout de deux heures, il est passé aux aveux.",
+    "source": "9f5f321d"
+  },
+  "word/das Geständnis/meaning": {
+    "text": "les aveux",
+    "source": "e041fee9"
+  },
+  "word/das Urteil/exampleTranslation": {
+    "text": "Le verdict sera rendu vendredi.",
+    "source": "cd100bf8"
+  },
+  "word/das Urteil/meaning": {
+    "text": "le jugement, le verdict",
+    "source": "c63911bc"
+  },
+  "word/der Angeklagte/exampleTranslation": {
+    "text": "L’accusé est assis à côté de son avocat.",
+    "source": "5d4eaf75"
+  },
+  "word/der Angeklagte/meaning": {
+    "text": "l’accusé",
+    "source": "848eb771"
+  },
+  "word/der Freispruch/exampleTranslation": {
+    "text": "L’acquittement a surpris tout le monde.",
+    "source": "9a3b2e7e"
+  },
+  "word/der Freispruch/meaning": {
+    "text": "l’acquittement",
+    "source": "2198174e"
+  },
+  "word/der Staatsanwalt/exampleTranslation": {
+    "text": "Le procureur requiert trois ans de prison.",
+    "source": "9697cecb"
+  },
+  "word/der Staatsanwalt/meaning": {
+    "text": "le procureur",
+    "source": "b3797683"
+  },
+  "word/der Verteidiger/exampleTranslation": {
+    "text": "L’avocat de la défense pose une question au témoin.",
+    "source": "825fa6bb"
+  },
+  "word/der Verteidiger/meaning": {
+    "text": "l’avocat de la défense",
+    "source": "06868e89"
+  },
+  "word/die Anklage/exampleTranslation": {
+    "text": "Le chef d’accusation est le vol.",
+    "source": "781592a3"
+  },
+  "word/die Anklage/meaning": {
+    "text": "l’inculpation, le chef d’accusation",
+    "source": "28400493"
+  },
+  "word/die Aussage/exampleTranslation": {
+    "text": "Sa déposition a été très importante.",
+    "source": "423059a8"
+  },
+  "word/die Aussage/meaning": {
+    "text": "la déposition, le témoignage",
+    "source": "12e48163"
+  },
+  "word/die Staatsanwältin/exampleTranslation": {
+    "text": "La procureure montre les preuves au tribunal.",
+    "source": "6e731e40"
+  },
+  "word/die Staatsanwältin/meaning": {
+    "text": "la procureure",
+    "source": "546c8f60"
+  },
+  "word/die Verhandlung/exampleTranslation": {
+    "text": "L’audience a duré toute la journée.",
+    "source": "cfd016d9"
+  },
+  "word/die Verhandlung/meaning": {
+    "text": "l’audience (au tribunal)",
+    "source": "013f3917"
+  },
+  "word/freisprechen/exampleTranslation": {
+    "text": "Le tribunal veut acquitter la jeune femme.",
+    "source": "193a5414"
+  },
+  "word/freisprechen/meaning": {
+    "text": "acquitter",
+    "source": "5a3a65eb"
+  },
+  "word/gestehen/exampleTranslation": {
+    "text": "Le voleur a avoué les faits.",
+    "source": "d6a361da"
+  },
+  "word/gestehen/meaning": {
+    "text": "avouer",
+    "source": "8980ad9f"
+  },
+  "word/leugnen/exampleTranslation": {
+    "text": "Elle nie avoir pris l’argent.",
+    "source": "c8126e91"
+  },
+  "word/leugnen/meaning": {
+    "text": "nier",
+    "source": "3457e7ba"
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "b2-36-functions-of-es/examples/0/translation": {
+    "text": "Chez nous, il grêle rarement.",
+    "source": "15af1873"
+  },
+  "b2-36-functions-of-es/examples/1/translation": {
+    "text": "C’est dommage que l’excursion soit annulée.",
+    "source": "03727638"
+  },
+  "b2-36-functions-of-es/examples/2/translation": {
+    "text": "Le jour baisse déjà.",
+    "source": "84488006"
+  },
+  "b2-36-functions-of-es/examples/3/translation": {
+    "text": "Le film parle d’un volcan.",
+    "source": "aa232f59"
+  },
+  "b2-36-functions-of-es/examples/4/translation": {
+    "text": "Beaucoup de volontaires se sont présentés.",
+    "source": "e5d82f2e"
+  },
+  "b2-36-functions-of-es/exercises/0/explanation": {
+    "text": "Avec les verbes de météo, on garde toujours [[es]].",
+    "source": "c15078c7"
+  },
+  "b2-36-functions-of-es/exercises/0/translation": {
+    "text": "En hiver, il neige beaucoup ici.",
+    "source": "ec73294b"
+  },
+  "b2-36-functions-of-es/exercises/1/explanation": {
+    "text": "Ici, [[es]] remplit seulement la première position, il disparaît donc.",
+    "source": "8c03a513"
+  },
+  "b2-36-functions-of-es/exercises/1/prompt": {
+    "text": "Commence par [[gestern]] :",
+    "source": "53cc1319"
+  },
+  "b2-36-functions-of-es/exercises/2/explanation": {
+    "text": "L’expression [[es geht um]] est fixe, on ne supprime pas [[es]].",
+    "source": "5757fc7e"
+  },
+  "b2-36-functions-of-es/exercises/2/translation": {
+    "text": "Ce texte parle du temps qu’il fait.",
+    "source": "bceda9b6"
+  },
+  "b2-36-functions-of-es/exercises/3/explanation": {
+    "text": "[[es]] en première position, et le verbe [[kamen]] s’accorde avec [[viele Leute]].",
+    "source": "1354d566"
+  },
+  "b2-36-functions-of-es/exercises/3/translation": {
+    "text": "Beaucoup de gens sont venus au concert.",
+    "source": "e6950116"
+  },
+  "b2-36-functions-of-es/exercises/4/explanation": {
+    "text": "[[es gibt]] est une expression fixe, on ne supprime pas [[es]].",
+    "source": "b1815992"
+  },
+  "b2-36-functions-of-es/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Morgen gibt ___ ein Gewitter.]]",
+    "source": "258631c2"
+  },
+  "b2-36-functions-of-es/quiz/0/translation": {
+    "text": "J’espère qu’il ne pleuvra pas demain.",
+    "source": "d0c5c3a6"
+  },
+  "b2-36-functions-of-es/quiz/1/prompt": {
+    "text": "Commence par la subordonnée :",
+    "source": "59fcdaec"
+  },
+  "b2-36-functions-of-es/quiz/2/translation": {
+    "text": "Trois fenêtres étaient ouvertes.",
+    "source": "1d42e2bf"
+  },
+  "b2-36-functions-of-es/quiz/3/prompt": {
+    "text": "Commence par [[viele Kinder]] :",
+    "source": "06ce5df9"
+  },
+  "b2-36-functions-of-es/quiz/4/translation": {
+    "text": "Malheureusement, il n’y a pas de pain aujourd’hui.",
+    "source": "cbfc3bc8"
+  },
+  "b2-36-functions-of-es/sections/0/body": {
+    "text": "Il remplace un nom neutre ou toute une phrase :",
+    "source": "6b9698f6"
+  },
+  "b2-36-functions-of-es/sections/0/phrases/0/translation": {
+    "text": "Où est le livre ? – Il est sur la table.",
+    "source": "9701d021"
+  },
+  "b2-36-functions-of-es/sections/0/title": {
+    "text": "es, pronom",
+    "source": "de92d57f"
+  },
+  "b2-36-functions-of-es/sections/1/body": {
+    "text": "Pour le temps qu’il fait, l’heure et certaines expressions fixes. On garde [[es]] même si la phrase commence par un autre mot :",
+    "source": "aa21d597"
+  },
+  "b2-36-functions-of-es/sections/1/phrases/0/translation": {
+    "text": "Il pleut. → Aujourd’hui, il pleut.",
+    "source": "f26a31ab"
+  },
+  "b2-36-functions-of-es/sections/1/phrases/1/translation": {
+    "text": "Il s’agit de l’environnement. → Ici, il s’agit de l’environnement.",
+    "source": "c07fe525"
+  },
+  "b2-36-functions-of-es/sections/1/phrases/2/translation": {
+    "text": "Il y a un problème. → Malheureusement, il y a un problème.",
+    "source": "6fc12b5b"
+  },
+  "b2-36-functions-of-es/sections/1/title": {
+    "text": "es, sujet formel : on le garde",
+    "source": "2fcf8e61"
+  },
+  "b2-36-functions-of-es/sections/2/body": {
+    "text": "[[es]] annonce une phrase qui vient après. Si on commence par cette phrase, [[es]] disparaît :",
+    "source": "114b6967"
+  },
+  "b2-36-functions-of-es/sections/2/phrases/0/translation": {
+    "text": "Je suis content que tu viennes.",
+    "source": "b18202fc"
+  },
+  "b2-36-functions-of-es/sections/2/phrases/1/translation": {
+    "text": "Que tu viennes, ça me fait plaisir.",
+    "source": "26861a7e"
+  },
+  "b2-36-functions-of-es/sections/2/title": {
+    "text": "es annonce une phrase",
+    "source": "c98559d2"
+  },
+  "b2-36-functions-of-es/sections/3/body": {
+    "text": "Ici, il n’a pas de sens, et le verbe s’accorde avec le vrai sujet. Si un autre mot vient en premier, [[es]] disparaît :",
+    "source": "07958fff"
+  },
+  "b2-36-functions-of-es/sections/3/phrases/0/translation": {
+    "text": "Beaucoup d’invités sont venus.",
+    "source": "4e0e17e0"
+  },
+  "b2-36-functions-of-es/sections/3/phrases/1/translation": {
+    "text": "On a beaucoup dansé. → Hier, on a beaucoup dansé.",
+    "source": "d1523ba9"
+  },
+  "b2-36-functions-of-es/sections/3/title": {
+    "text": "es remplit la première position",
+    "source": "8c5752e6"
+  },
+  "b2-36-functions-of-es/support/0/explanation": {
+    "text": "On ne connaît pas le sujet : [[es klingelt]] est un sujet formel fixe.",
+    "source": "309e59fe"
+  },
+  "b2-36-functions-of-es/support/0/translation": {
+    "text": "À huit heures, on a sonné à la porte.",
+    "source": "d61561c8"
+  },
+  "b2-36-functions-of-es/support/1/explanation": {
+    "text": "L’expression [[es geht mir gut]] : [[es]] reste.",
+    "source": "9c4c32bb"
+  },
+  "b2-36-functions-of-es/support/1/prompt": {
+    "text": "Complète avec un seul mot : [[Mir geht ___ heute besser.]]",
+    "source": "777e62d8"
+  },
+  "b2-36-functions-of-es/support/10/explanation": {
+    "text": "Un autre mot est en première position, [[es]] disparaît donc.",
+    "source": "081f5532"
+  },
+  "b2-36-functions-of-es/support/10/prompt": {
+    "text": "Commence par [[niemand]] :",
+    "source": "3c58fabb"
+  },
+  "b2-36-functions-of-es/support/11/explanation": {
+    "text": "[[es]] en premier, et le verbe [[fehlen]] au pluriel avec [[zwei Stühle]].",
+    "source": "a60ef9c4"
+  },
+  "b2-36-functions-of-es/support/11/translation": {
+    "text": "Il manque encore deux chaises.",
+    "source": "7e20a8ed"
+  },
+  "b2-36-functions-of-es/support/12/explanation": {
+    "text": "[[das Handy]] est neutre, et le pronom est [[es]].",
+    "source": "fe2c7aea"
+  },
+  "b2-36-functions-of-es/support/12/translation": {
+    "text": "Où est mon portable ? – Il est dans la voiture.",
+    "source": "2ff4b151"
+  },
+  "b2-36-functions-of-es/support/13/explanation": {
+    "text": "Pour le temps qu’il fait, on garde toujours [[es]].",
+    "source": "972945ff"
+  },
+  "b2-36-functions-of-es/support/13/prompt": {
+    "text": "Dans quelle phrase ne peut-on pas supprimer [[es]] ?",
+    "source": "3888fcaa"
+  },
+  "b2-36-functions-of-es/support/14/explanation": {
+    "text": "[[Jemand wartet auf dich.]] est correct sans [[es]].",
+    "source": "458f3b62"
+  },
+  "b2-36-functions-of-es/support/14/prompt": {
+    "text": "Dans quelle phrase [[es]] remplit-il seulement la première position ?",
+    "source": "a278e010"
+  },
+  "b2-36-functions-of-es/support/2/explanation": {
+    "text": "Pour le temps qu’il fait, il faut le sujet formel [[es]].",
+    "source": "46b16d50"
+  },
+  "b2-36-functions-of-es/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-36-functions-of-es/support/3/explanation": {
+    "text": "Après [[hat]] vient [[es]], car c’est un sujet formel.",
+    "source": "1f563391"
+  },
+  "b2-36-functions-of-es/support/3/translation": {
+    "text": "Cette nuit, il a beaucoup tonné.",
+    "source": "2aab9ec3"
+  },
+  "b2-36-functions-of-es/support/4/explanation": {
+    "text": "Si la phrase avec [[dass]] vient en premier, [[es]] disparaît.",
+    "source": "99ec47c1"
+  },
+  "b2-36-functions-of-es/support/4/prompt": {
+    "text": "Commence par la subordonnée :",
+    "source": "59fcdaec"
+  },
+  "b2-36-functions-of-es/support/5/explanation": {
+    "text": "[[es]] annonce la phrase avec [[dass]].",
+    "source": "44e715c4"
+  },
+  "b2-36-functions-of-es/support/5/translation": {
+    "text": "Nous sommes contents que tout se soit bien passé.",
+    "source": "e25ed05c"
+  },
+  "b2-36-functions-of-es/support/6/explanation": {
+    "text": "La subordonnée est le sujet, on n’a donc pas besoin de [[es]].",
+    "source": "9ba0ede2"
+  },
+  "b2-36-functions-of-es/support/6/translation": {
+    "text": "Je suis désolé qu’elle soit malade.",
+    "source": "b8115479"
+  },
+  "b2-36-functions-of-es/support/7/explanation": {
+    "text": "[[es]] en première position annonce la phrase avec [[dass]].",
+    "source": "47d2990e"
+  },
+  "b2-36-functions-of-es/support/7/prompt": {
+    "text": "Complète avec un seul mot : [[___ ist wichtig, dass du kommst.]]",
+    "source": "5a455c95"
+  },
+  "b2-36-functions-of-es/support/8/explanation": {
+    "text": "Le verbe s’accorde avec le vrai sujet, [[zwei Unfälle]] : pluriel.",
+    "source": "259f7264"
+  },
+  "b2-36-functions-of-es/support/8/translation": {
+    "text": "Hier, il y a eu deux accidents.",
+    "source": "e292f598"
+  },
+  "b2-36-functions-of-es/support/9/explanation": {
+    "text": "[[es]] remplit seulement la première position, et le verbe est au pluriel avec [[viele Gäste]].",
+    "source": "b7866b30"
+  },
+  "b2-36-functions-of-es/support/9/prompt": {
+    "text": "Quel est le vrai sujet de cette phrase ?",
+    "source": "d24d471e"
+  },
+  "b2-36-functions-of-es/title": {
+    "text": "Le mot es : quand le garder, quand le supprimer ?",
+    "source": "fb554c39"
+  },
+  "word/das Erdbeben/exampleTranslation": {
+    "text": "Le tremblement de terre n’a duré que dix secondes.",
+    "source": "e4e19c67"
+  },
+  "word/das Erdbeben/meaning": {
+    "text": "le tremblement de terre",
+    "source": "1a4dd37c"
+  },
+  "word/der Ausbruch/exampleTranslation": {
+    "text": "Les habitants ont fui avant l’éruption.",
+    "source": "9d60a1c9"
+  },
+  "word/der Ausbruch/meaning": {
+    "text": "l’éruption (d’un volcan)",
+    "source": "5d418068"
+  },
+  "word/der Hagel/exampleTranslation": {
+    "text": "La grêle a abîmé notre voiture.",
+    "source": "56e9a56f"
+  },
+  "word/der Hagel/meaning": {
+    "text": "la grêle",
+    "source": "8e08c58b"
+  },
+  "word/der Orkan/exampleTranslation": {
+    "text": "L’ouragan a arraché beaucoup d’arbres.",
+    "source": "a11ee9b5"
+  },
+  "word/der Orkan/meaning": {
+    "text": "l’ouragan",
+    "source": "a7765287"
+  },
+  "word/der Vulkan/exampleTranslation": {
+    "text": "Le volcan est calme depuis 100 ans.",
+    "source": "7770816d"
+  },
+  "word/der Vulkan/meaning": {
+    "text": "le volcan",
+    "source": "b7a4640c"
+  },
+  "word/der Wetterumschwung/exampleTranslation": {
+    "text": "Quand le temps change brusquement, elle a mal à la tête.",
+    "source": "7905700a"
+  },
+  "word/der Wetterumschwung/meaning": {
+    "text": "le changement brusque de temps",
+    "source": "b525da6e"
+  },
+  "word/die Dämmerung/exampleTranslation": {
+    "text": "Au crépuscule, on voit mal.",
+    "source": "62779b20"
+  },
+  "word/die Dämmerung/meaning": {
+    "text": "le crépuscule",
+    "source": "f52a76b1"
+  },
+  "word/die Luftfeuchtigkeit/exampleTranslation": {
+    "text": "Dans la salle de bains, l’humidité est élevée.",
+    "source": "62745076"
+  },
+  "word/die Luftfeuchtigkeit/meaning": {
+    "text": "l’humidité de l’air",
+    "source": "219b7640"
+  },
+  "word/die Naturgewalt/exampleTranslation": {
+    "text": "Face à de telles forces de la nature, l’homme est faible.",
+    "source": "627c7863"
+  },
+  "word/die Naturgewalt/meaning": {
+    "text": "la force de la nature",
+    "source": "01566190"
+  },
+  "word/die Vorhersage/exampleTranslation": {
+    "text": "Les prévisions pour le week-end sont bonnes.",
+    "source": "05f50f03"
+  },
+  "word/die Vorhersage/meaning": {
+    "text": "les prévisions",
+    "source": "5e3c5593"
+  },
+  "word/donnern/exampleTranslation": {
+    "text": "Quand il y a du tonnerre, le chien a peur.",
+    "source": "7388a1c9"
+  },
+  "word/donnern/meaning": {
+    "text": "tonner",
+    "source": "5a40a87b"
+  },
+  "word/dämmern/exampleTranslation": {
+    "text": "En hiver, il commence à faire nuit dès quatre heures.",
+    "source": "96309110"
+  },
+  "word/dämmern/meaning": {
+    "text": "commencer à faire nuit (ou jour)",
+    "source": "3dfa1637"
+  },
+  "word/hageln/exampleTranslation": {
+    "text": "Hier, il a beaucoup grêlé.",
+    "source": "dfca3f4b"
+  },
+  "word/hageln/meaning": {
+    "text": "grêler",
+    "source": "880ccfa8"
+  },
+  "word/schwül/exampleTranslation": {
+    "text": "Avant l’orage, il faisait très lourd.",
+    "source": "bd6fdd0a"
+  },
+  "word/schwül/meaning": {
+    "text": "lourd (chaud et humide)",
+    "source": "008a1131"
+  },
+  "word/vorhersagen/exampleTranslation": {
+    "text": "Personne n’a pu prévoir le tremblement de terre.",
+    "source": "93a95389"
+  },
+  "word/vorhersagen/meaning": {
+    "text": "prévoir, prédire",
+    "source": "e75306fa"
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "b2-38-after-field/examples/0/translation": {
+    "text": "Notre équipe a mieux joué que l’adversaire.",
+    "source": "c7e41224"
+  },
+  "b2-38-after-field/examples/1/translation": {
+    "text": "Il a nagé aussi vite que son frère.",
+    "source": "c70abd83"
+  },
+  "b2-38-after-field/examples/2/translation": {
+    "text": "Elle a décidé de participer à la compétition.",
+    "source": "8b36f439"
+  },
+  "b2-38-after-field/examples/3/translation": {
+    "text": "J’ai rencontré l’homme qui a gagné la course.",
+    "source": "4b4842d5"
+  },
+  "b2-38-after-field/examples/4/translation": {
+    "text": "Nous avons arrêté plus tôt que prévu.",
+    "source": "9f1e1974"
+  },
+  "b2-38-after-field/exercises/0/explanation": {
+    "text": "La comparaison, [[als er]], après le dernier verbe.",
+    "source": "dabacf3a"
+  },
+  "b2-38-after-field/exercises/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/exercises/1/explanation": {
+    "text": "Après le Komparativ, on utilise [[als]], et [[sein Bruder]] est sujet, comme [[er]].",
+    "source": "efe82c81"
+  },
+  "b2-38-after-field/exercises/1/translation": {
+    "text": "Il a marqué plus de buts que son frère.",
+    "source": "41c92455"
+  },
+  "b2-38-after-field/exercises/2/explanation": {
+    "text": "L’infinitif avec [[zu]] vient après le dernier verbe, [[beschlossen]].",
+    "source": "dbff8635"
+  },
+  "b2-38-after-field/exercises/2/translation": {
+    "text": "Nous avons décidé de nous entraîner demain.",
+    "source": "b72319d1"
+  },
+  "b2-38-after-field/exercises/3/explanation": {
+    "text": "D’abord [[gespielt]], puis la comparaison [[als sein Gegner]].",
+    "source": "c5e5a43b"
+  },
+  "b2-38-after-field/exercises/3/translation": {
+    "text": "Il a mieux joué que son adversaire.",
+    "source": "ddb73c81"
+  },
+  "b2-38-after-field/exercises/4/explanation": {
+    "text": "Avec [[genauso]], on utilise [[wie]].",
+    "source": "c6b72ea9"
+  },
+  "b2-38-after-field/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Sie ist genauso weit gesprungen ___ ihre Freundin.]]",
+    "source": "06c3e932"
+  },
+  "b2-38-after-field/quiz/0/translation": {
+    "text": "J’ai moins dormi que d’habitude.",
+    "source": "d325abf2"
+  },
+  "b2-38-after-field/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/quiz/2/prompt": {
+    "text": "Quelle phrase est familière et ne s’écrit pas dans une lettre officielle ?",
+    "source": "0279da91"
+  },
+  "b2-38-after-field/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/quiz/4/translation": {
+    "text": "Elle nous a raconté qu’elle avait gagné.",
+    "source": "bd864f7b"
+  },
+  "b2-38-after-field/sections/0/body": {
+    "text": "La phrase allemande a souvent un verbe en deux parties, et la seconde marque en général la fin de la phrase. Mais certains éléments viennent après :",
+    "source": "1da9ab58"
+  },
+  "b2-38-after-field/sections/0/phrases/0/translation": {
+    "text": "Hier, je me suis entraîné longtemps.",
+    "source": "da5ca53e"
+  },
+  "b2-38-after-field/sections/0/title": {
+    "text": "La fin de la phrase",
+    "source": "a063a199"
+  },
+  "b2-38-after-field/sections/1/body": {
+    "text": "Elle vient après le dernier verbe :",
+    "source": "06130062"
+  },
+  "b2-38-after-field/sections/1/phrases/0/translation": {
+    "text": "Il s’est entraîné plus que moi.",
+    "source": "b23fd1b4"
+  },
+  "b2-38-after-field/sections/1/phrases/1/translation": {
+    "text": "Elle a couru plus vite que jamais.",
+    "source": "e11491f2"
+  },
+  "b2-38-after-field/sections/1/title": {
+    "text": "La comparaison avec als et wie",
+    "source": "379fc119"
+  },
+  "b2-38-after-field/sections/2/body": {
+    "text": "La subordonnée et l’infinitif avec [[zu]] viennent après le dernier verbe, ce qui rend la phrase plus simple :",
+    "source": "6a644231"
+  },
+  "b2-38-after-field/sections/2/phrases/0/translation": {
+    "text": "Il a dit qu’il voulait arrêter.",
+    "source": "17e5f4e4"
+  },
+  "b2-38-after-field/sections/2/phrases/1/translation": {
+    "text": "Nous avons essayé de gagner le match.",
+    "source": "a5d2fc46"
+  },
+  "b2-38-after-field/sections/2/title": {
+    "text": "Les subordonnées",
+    "source": "aa661dd0"
+  },
+  "b2-38-after-field/sections/3/body": {
+    "text": "Une longue liste vient à la fin, après deux-points ou avec [[und zwar]]. À l’oral, on entend aussi une préposition après le verbe, mais on ne l’écrit pas dans un texte officiel :",
+    "source": "bd741c27"
+  },
+  "b2-38-after-field/sections/3/phrases/0/translation": {
+    "text": "Il faut les choses suivantes : des chaussures, de l’eau et une serviette.",
+    "source": "eb64ecdf"
+  },
+  "b2-38-after-field/sections/3/phrases/1/translation": {
+    "text": "Je suis arrivé hier en train. (familier)",
+    "source": "72b56bd0"
+  },
+  "b2-38-after-field/sections/3/title": {
+    "text": "Les listes, et à l’oral",
+    "source": "5b0c16cf"
+  },
+  "b2-38-after-field/support/0/explanation": {
+    "text": "Par exemple : [[Er hat mehr gegessen als ich.]]",
+    "source": "6abc64dd"
+  },
+  "b2-38-after-field/support/0/prompt": {
+    "text": "Où se place en général la comparaison avec [[als]] ?",
+    "source": "0863d982"
+  },
+  "b2-38-after-field/support/1/explanation": {
+    "text": "Avec [[so]], on utilise [[wie]].",
+    "source": "ddcd9aa1"
+  },
+  "b2-38-after-field/support/1/translation": {
+    "text": "Les supporters ont chanté plus fort que jamais.",
+    "source": "56f601e3"
+  },
+  "b2-38-after-field/support/10/explanation": {
+    "text": "La préposition et le nom reviennent devant le dernier verbe.",
+    "source": "0ccec4c0"
+  },
+  "b2-38-after-field/support/10/prompt": {
+    "text": "Transforme en style soutenu :",
+    "source": "71afcb6b"
+  },
+  "b2-38-after-field/support/11/explanation": {
+    "text": "La liste à la fin, après deux-points.",
+    "source": "b9f51135"
+  },
+  "b2-38-after-field/support/11/translation": {
+    "text": "Il nous faut encore trois choses : des ballons, de l’eau et un sifflet.",
+    "source": "b6a5cfc5"
+  },
+  "b2-38-after-field/support/12/explanation": {
+    "text": "Une liste à la fin, c’est plus facile à comprendre.",
+    "source": "0e9fcd2e"
+  },
+  "b2-38-after-field/support/12/prompt": {
+    "text": "Où place-t-on une longue liste ?",
+    "source": "ca1c70dd"
+  },
+  "b2-38-after-field/support/13/explanation": {
+    "text": "D’abord la phrase, puis deux-points et la liste.",
+    "source": "cedd5fb1"
+  },
+  "b2-38-after-field/support/13/translation": {
+    "text": "J’aime trois sports : le tennis, le judo et la natation.",
+    "source": "2d3eadf8"
+  },
+  "b2-38-after-field/support/14/explanation": {
+    "text": "La phrase se termine par le verbe, puis vient la liste.",
+    "source": "7762afc7"
+  },
+  "b2-38-after-field/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/support/2/explanation": {
+    "text": "[[geübt]], puis la comparaison [[als ich]].",
+    "source": "7539310e"
+  },
+  "b2-38-after-field/support/2/translation": {
+    "text": "Tu t’es plus entraîné que moi.",
+    "source": "69593382"
+  },
+  "b2-38-after-field/support/3/explanation": {
+    "text": "Après le Komparativ : [[länger … als]].",
+    "source": "635dbcb4"
+  },
+  "b2-38-after-field/support/3/prompt": {
+    "text": "Complète avec un seul mot : [[Das Spiel hat länger gedauert ___ gedacht.]]",
+    "source": "8aba80a7"
+  },
+  "b2-38-after-field/support/4/explanation": {
+    "text": "La subordonnée après le dernier verbe : c’est plus simple et plus clair.",
+    "source": "12027351"
+  },
+  "b2-38-after-field/support/4/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/support/5/explanation": {
+    "text": "L’infinitif avec [[zu]] après [[vergessen]], et le verbe est à particule.",
+    "source": "de35e23e"
+  },
+  "b2-38-after-field/support/5/translation": {
+    "text": "Il a oublié d’éteindre la lumière.",
+    "source": "edf47b05"
+  },
+  "b2-38-after-field/support/6/explanation": {
+    "text": "La subordonnée après [[gefragt]].",
+    "source": "a33e5689"
+  },
+  "b2-38-after-field/support/6/translation": {
+    "text": "Elle a demandé si nous jouions avec eux.",
+    "source": "ebe40abb"
+  },
+  "b2-38-after-field/support/7/explanation": {
+    "text": "La relative après [[gelesen]], avec son verbe à la fin.",
+    "source": "b35ebc5f"
+  },
+  "b2-38-after-field/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-38-after-field/support/8/explanation": {
+    "text": "Dans un texte officiel, la préposition reste devant le dernier verbe.",
+    "source": "4ab9604b"
+  },
+  "b2-38-after-field/support/8/prompt": {
+    "text": "Quelle phrase convient à un texte officiel ?",
+    "source": "ede58fe0"
+  },
+  "b2-38-after-field/support/9/answer": {
+    "text": "familier, oral",
+    "source": "58fc0db9"
+  },
+  "b2-38-after-field/support/9/distractors/0": {
+    "text": "officiel",
+    "source": "80d32162"
+  },
+  "b2-38-after-field/support/9/distractors/1": {
+    "text": "littéraire",
+    "source": "187c9c16"
+  },
+  "b2-38-after-field/support/9/explanation": {
+    "text": "[[im Stadion]] après le dernier verbe appartient à la langue parlée.",
+    "source": "3f3562aa"
+  },
+  "b2-38-after-field/support/9/prompt": {
+    "text": "Quel est le style de cette phrase ?",
+    "source": "3e0e4ee7"
+  },
+  "b2-38-after-field/title": {
+    "text": "Ce qui vient après la fin de la phrase",
+    "source": "8e3238e6"
+  },
+  "word/anfeuern/exampleTranslation": {
+    "text": "Les supporters ont encouragé leur équipe.",
+    "source": "6528a3aa"
+  },
+  "word/anfeuern/meaning": {
+    "text": "encourager (une équipe)",
+    "source": "8a782f3b"
+  },
+  "word/das Doping/exampleTranslation": {
+    "text": "Il a perdu sa médaille pour dopage.",
+    "source": "49731bba"
+  },
+  "word/das Doping/meaning": {
+    "text": "le dopage",
+    "source": "9a9e8f84"
+  },
+  "word/das Spitzenniveau/exampleTranslation": {
+    "text": "Elle joue au plus haut niveau depuis des années.",
+    "source": "2fc31538"
+  },
+  "word/das Spitzenniveau/meaning": {
+    "text": "le plus haut niveau (sportif)",
+    "source": "4b036eca"
+  },
+  "word/der Amateur/exampleTranslation": {
+    "text": "Comme amateur, le sport ne lui rapporte rien.",
+    "source": "cb906369"
+  },
+  "word/der Amateur/meaning": {
+    "text": "l’amateur (non professionnel)",
+    "source": "e65f4c9b"
+  },
+  "word/der Anhänger/exampleTranslation": {
+    "text": "Les supporters du club ont fait la fête toute la nuit.",
+    "source": "e1101475"
+  },
+  "word/der Anhänger/meaning": {
+    "text": "le supporter",
+    "source": "26437c21"
+  },
+  "word/der Ehrgeiz/exampleTranslation": {
+    "text": "Avec beaucoup d’ambition, il est arrivé en finale.",
+    "source": "0e53a810"
+  },
+  "word/der Ehrgeiz/meaning": {
+    "text": "l’ambition",
+    "source": "50313a54"
+  },
+  "word/der Profisportler/exampleTranslation": {
+    "text": "Un sportif professionnel s’entraîne presque tous les jours.",
+    "source": "344df56f"
+  },
+  "word/der Profisportler/meaning": {
+    "text": "le sportif professionnel",
+    "source": "8ae6219d"
+  },
+  "word/der Teamgeist/exampleTranslation": {
+    "text": "Sans esprit d’équipe, on ne gagne aucun match.",
+    "source": "6a2136bf"
+  },
+  "word/der Teamgeist/meaning": {
+    "text": "l’esprit d’équipe",
+    "source": "963e04d1"
+  },
+  "word/der Wettbewerb/exampleTranslation": {
+    "text": "50 écoles participent au concours.",
+    "source": "71898249"
+  },
+  "word/der Wettbewerb/meaning": {
+    "text": "la compétition, le concours",
+    "source": "6c067113"
+  },
+  "word/die Fairness/exampleTranslation": {
+    "text": "Le fair-play est plus important que la victoire.",
+    "source": "644c1450"
+  },
+  "word/die Fairness/meaning": {
+    "text": "le fair-play",
+    "source": "2326ce83"
+  },
+  "word/die Spielregel/exampleTranslation": {
+    "text": "Tu peux m’expliquer les règles du jeu ?",
+    "source": "061ef6b7"
+  },
+  "word/die Spielregel/meaning": {
+    "text": "la règle du jeu",
+    "source": "30073d47"
+  },
+  "word/fair/exampleTranslation": {
+    "text": "C’était un match loyal.",
+    "source": "29a5fb3c"
+  },
+  "word/fair/meaning": {
+    "text": "loyal, juste",
+    "source": "088b447c"
+  },
+  "word/gedopt/exampleTranslation": {
+    "text": "Le vainqueur était dopé.",
+    "source": "47eac3ea"
+  },
+  "word/gedopt/meaning": {
+    "text": "dopé",
+    "source": "2248af21"
+  },
+  "word/unterlegen/exampleTranslation": {
+    "text": "Notre équipe était nettement dominée.",
+    "source": "9db636cd"
+  },
+  "word/unterlegen/meaning": {
+    "text": "inférieur, dominé (par l’adversaire)",
+    "source": "4d376b04"
+  },
+  "word/überlegen/exampleTranslation": {
+    "text": "En natation, elle est supérieure à tous.",
+    "source": "5ed63374"
+  },
+  "word/überlegen/meaning": {
+    "text": "supérieur (à)",
+    "source": "b479929a"
+  }
+}

@@ -1,6 +1,382 @@
 {
+  "b2-04-adversative-clauses/examples/0/translation": {
+    "text": "Alors que nos grands-parents avaient huit enfants, nous n’en avons qu’un.",
+    "source": "1a7a69d9"
+  },
+  "b2-04-adversative-clauses/examples/1/translation": {
+    "text": "Les jeunes utilisent leur portable. Les plus âgés, en revanche, lisent le journal.",
+    "source": "d56c7a5d"
+  },
+  "b2-04-adversative-clauses/examples/2/translation": {
+    "text": "Mon frère est calme, alors que ma sœur parle beaucoup.",
+    "source": "2774d974"
+  },
+  "b2-04-adversative-clauses/examples/3/translation": {
+    "text": "Contrairement à toi, j’aime me lever tôt.",
+    "source": "9715aa10"
+  },
+  "b2-04-adversative-clauses/examples/4/translation": {
+    "text": "Dans le nord, il pleut souvent ; dans le sud, en revanche, rarement.",
+    "source": "d0a057c5"
+  },
+  "b2-04-adversative-clauses/exercises/0/explanation": {
+    "text": "Une subordonnée, avec le verbe [[ist]] à la fin : [[während]].",
+    "source": "e7c4c5ae"
+  },
+  "b2-04-adversative-clauses/exercises/0/translation": {
+    "text": "Alors que ma mère est sévère, mon père permet presque tout.",
+    "source": "eec19c02"
+  },
+  "b2-04-adversative-clauses/exercises/1/explanation": {
+    "text": "Ici, on compare deux personnes : lui économise, elle dépense.",
+    "source": "ffe3933a"
+  },
+  "b2-04-adversative-clauses/exercises/1/prompt": {
+    "text": "Quelle phrase exprime une opposition, et non le temps ?",
+    "source": "05270dd9"
+  },
+  "b2-04-adversative-clauses/exercises/2/explanation": {
+    "text": "Après [[im Gegensatz zu]] vient le Dativ : [[seinem Bruder]].",
+    "source": "6b206e86"
+  },
+  "b2-04-adversative-clauses/exercises/2/translation": {
+    "text": "Contrairement à son frère, il ne joue d’aucun instrument.",
+    "source": "92e466d8"
+  },
+  "b2-04-adversative-clauses/exercises/3/explanation": {
+    "text": "Le verbe [[arbeitet]] est à la fin de la subordonnée, puis [[ist]] vient tout de suite.",
+    "source": "672c0fe9"
+  },
+  "b2-04-adversative-clauses/exercises/3/translation": {
+    "text": "Alors qu’elle travaille, lui est au chômage.",
+    "source": "e3ce2012"
+  },
+  "b2-04-adversative-clauses/exercises/4/explanation": {
+    "text": "Le verbe [[mag]] est à la fin, et la seconde partie exprime une opposition : [[wohingegen]].",
+    "source": "ee3d825f"
+  },
+  "b2-04-adversative-clauses/exercises/4/prompt": {
+    "text": "Complète : [[Ich mag Tee, ___ meine Frau Kaffee mag.]] (soutenu, commence par [[wo]])",
+    "source": "bf1b6648"
+  },
+  "b2-04-adversative-clauses/quiz/0/translation": {
+    "text": "Alors que le père travaille, le grand-père est déjà à la retraite.",
+    "source": "11321900"
+  },
+  "b2-04-adversative-clauses/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-04-adversative-clauses/quiz/2/translation": {
+    "text": "Autrefois, on écrivait des lettres, alors qu’aujourd’hui, on envoie des e-mails.",
+    "source": "adcb365a"
+  },
+  "b2-04-adversative-clauses/quiz/3/translation": {
+    "text": "Contrairement à sa sœur, elle est sportive.",
+    "source": "26097dad"
+  },
+  "b2-04-adversative-clauses/quiz/4/translation": {
+    "text": "Alors que lui gagne beaucoup, elle a peu d’argent.",
+    "source": "d7892e76"
+  },
+  "b2-04-adversative-clauses/sections/0/body": {
+    "text": "[[während]] a deux sens. Le temps : deux actions en même temps. L’opposition : deux choses différentes. Dans les deux cas, le verbe est à la fin.\nComment les distinguer ? Dans l’opposition, on compare deux personnes ou deux choses différentes.",
+    "source": "d9a2c644"
+  },
+  "b2-04-adversative-clauses/sections/0/phrases/0/translation": {
+    "text": "Alors qu’il aime voyager, elle préfère rester à la maison.",
+    "source": "d581a94c"
+  },
+  "b2-04-adversative-clauses/sections/0/phrases/1/translation": {
+    "text": "Pendant que je cuisine, j’écoute de la musique.",
+    "source": "98ff3f0c"
+  },
+  "b2-04-adversative-clauses/sections/0/title": {
+    "text": "La conjonction während pour opposer",
+    "source": "b1c80af4"
+  },
+  "b2-04-adversative-clauses/sections/1/body": {
+    "text": "Ce sont deux adverbes dans une principale, au sens de « en revanche, quant à ». Ils se placent après le verbe ou juste après le mot que l’on compare :",
+    "source": "d8dea1fc"
+  },
+  "b2-04-adversative-clauses/sections/1/phrases/0/translation": {
+    "text": "Il aime voyager. Elle, en revanche, reste à la maison.",
+    "source": "7cd96ed0"
+  },
+  "b2-04-adversative-clauses/sections/1/phrases/1/translation": {
+    "text": "Autrefois, on se mariait jeune. Aujourd’hui, en revanche, on attend plus longtemps.",
+    "source": "3a964f4a"
+  },
+  "b2-04-adversative-clauses/sections/1/title": {
+    "text": "Les mots hingegen et dagegen",
+    "source": "6452b3a9"
+  },
+  "b2-04-adversative-clauses/sections/2/body": {
+    "text": "[[wohingegen]] est soutenu. Elle est toujours dans la seconde partie, et le verbe est à la fin :",
+    "source": "71082f3c"
+  },
+  "b2-04-adversative-clauses/sections/2/phrases/0/translation": {
+    "text": "Mon grand-père écrit des lettres, alors que moi, je n’envoie que des messages.",
+    "source": "af1b33a2"
+  },
+  "b2-04-adversative-clauses/sections/2/title": {
+    "text": "La conjonction wohingegen",
+    "source": "d2eb806e"
+  },
+  "b2-04-adversative-clauses/sections/3/body": {
+    "text": "Après [[im Gegensatz zu]] (contrairement à), on met un nom ou un pronom au Dativ :",
+    "source": "2c22834d"
+  },
+  "b2-04-adversative-clauses/sections/3/phrases/0/translation": {
+    "text": "Contrairement à mes parents, j’habite en ville.",
+    "source": "5894b49e"
+  },
+  "b2-04-adversative-clauses/sections/3/title": {
+    "text": "L’expression im Gegensatz zu",
+    "source": "e752226f"
+  },
+  "b2-04-adversative-clauses/support/0/explanation": {
+    "text": "Une comparaison dans une subordonnée, avec le verbe [[wächst]] à la fin.",
+    "source": "d1fb8bdd"
+  },
+  "b2-04-adversative-clauses/support/0/translation": {
+    "text": "Alors que la ville grandit, les villages rapetissent.",
+    "source": "6c715b6b"
+  },
+  "b2-04-adversative-clauses/support/1/explanation": {
+    "text": "Une seule personne fait deux choses en même temps : c’est le temps.",
+    "source": "fb548da7"
+  },
+  "b2-04-adversative-clauses/support/1/prompt": {
+    "text": "Quelle phrase exprime le temps ?",
+    "source": "01b9f04d"
+  },
+  "b2-04-adversative-clauses/support/10/explanation": {
+    "text": "[[ausgibt]] est un verbe à particule, qui s’écrit en un mot à la fin de la subordonnée.",
+    "source": "07a61cc4"
+  },
+  "b2-04-adversative-clauses/support/10/translation": {
+    "text": "J’économise, alors que lui dépense tout.",
+    "source": "3c04ea76"
+  },
+  "b2-04-adversative-clauses/support/11/explanation": {
+    "text": "L’expression est fixe : [[im Gegensatz zu]].",
+    "source": "571e9c37"
+  },
+  "b2-04-adversative-clauses/support/11/translation": {
+    "text": "Contrairement à autrefois, plus de femmes travaillent aujourd’hui.",
+    "source": "e94229ce"
+  },
+  "b2-04-adversative-clauses/support/12/explanation": {
+    "text": "Après [[zu]] vient le Dativ : [[mir]].",
+    "source": "6691040d"
+  },
+  "b2-04-adversative-clauses/support/12/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-04-adversative-clauses/support/13/explanation": {
+    "text": "L’expression : [[im Gegensatz zu]], et le nom prend une majuscule.",
+    "source": "a1ec69d0"
+  },
+  "b2-04-adversative-clauses/support/13/prompt": {
+    "text": "Complète : [[Im ___ zu dir habe ich keine Angst.]] (contrairement à)",
+    "source": "3325100c"
+  },
+  "b2-04-adversative-clauses/support/14/explanation": {
+    "text": "L’expression en première position, puis le verbe [[rauche]].",
+    "source": "c2f43a4d"
+  },
+  "b2-04-adversative-clauses/support/14/translation": {
+    "text": "Contrairement à lui, je ne fume pas.",
+    "source": "41d98f9f"
+  },
+  "b2-04-adversative-clauses/support/2/explanation": {
+    "text": "Le verbe [[liest]] à la fin, puis [[sieht]] tout de suite.",
+    "source": "a7408b67"
+  },
+  "b2-04-adversative-clauses/support/2/translation": {
+    "text": "Alors qu’elle lit beaucoup, lui ne fait que regarder la télé.",
+    "source": "3f48c0e4"
+  },
+  "b2-04-adversative-clauses/support/3/explanation": {
+    "text": "[[während]] introduit une subordonnée, donc le verbe est à la fin.",
+    "source": "ea0a49f7"
+  },
+  "b2-04-adversative-clauses/support/3/prompt": {
+    "text": "Où se place le verbe dans une phrase avec [[während]] ?",
+    "source": "be26e5da"
+  },
+  "b2-04-adversative-clauses/support/4/explanation": {
+    "text": "Le verbe est en deuxième position, c’est donc une principale : [[hingegen]].",
+    "source": "718b0e11"
+  },
+  "b2-04-adversative-clauses/support/4/translation": {
+    "text": "Mon père aime danser. Moi, en revanche, je ne danse jamais.",
+    "source": "b0a25672"
+  },
+  "b2-04-adversative-clauses/support/5/explanation": {
+    "text": "[[hingegen]] et [[dagegen]] ont le même sens : en revanche.",
+    "source": "446d80b3"
+  },
+  "b2-04-adversative-clauses/support/5/prompt": {
+    "text": "Quel mot a le même sens que [[hingegen]] ?",
+    "source": "4e5e90e9"
+  },
+  "b2-04-adversative-clauses/support/6/explanation": {
+    "text": "[[hingegen]] vient après le mot que l’on compare, et le verbe [[ist]] juste après, pas à la fin.",
+    "source": "392076ed"
+  },
+  "b2-04-adversative-clauses/support/6/translation": {
+    "text": "Le jour, il fait chaud ; la nuit, en revanche, il fait froid.",
+    "source": "3bcb81a9"
+  },
+  "b2-04-adversative-clauses/support/7/explanation": {
+    "text": "[[hingegen]] juste après [[sie]], puis le verbe.",
+    "source": "c254d483"
+  },
+  "b2-04-adversative-clauses/support/7/prompt": {
+    "text": "Complète : [[Er ist laut. Sie ___ ist leise.]] (elle, en revanche ; commence par [[h]])",
+    "source": "21963e49"
+  },
+  "b2-04-adversative-clauses/support/8/explanation": {
+    "text": "Le verbe [[lebt]] est à la fin, c’est donc une subordonnée : [[wohingegen]].",
+    "source": "8a6ead58"
+  },
+  "b2-04-adversative-clauses/support/8/translation": {
+    "text": "Il habite encore chez ses parents, alors qu’elle vit déjà seule.",
+    "source": "b921e264"
+  },
+  "b2-04-adversative-clauses/support/9/explanation": {
+    "text": "[[wohingegen]] ne commence pas la phrase : elle vient dans la seconde partie.",
+    "source": "c17fc131"
+  },
+  "b2-04-adversative-clauses/support/9/prompt": {
+    "text": "Où se place la phrase avec [[wohingegen]] ?",
+    "source": "040b1e42"
+  },
   "b2-04-adversative-clauses/title": {
     "text": "Le contraste : während, hingegen et wohingegen",
     "source": "17632e46"
+  },
+  "word/altersgerecht/exampleTranslation": {
+    "text": "La salle de bains a été adaptée aux personnes âgées.",
+    "source": "381e1861"
+  },
+  "word/altersgerecht/meaning": {
+    "text": "adapté à l’âge, adapté aux personnes âgées",
+    "source": "22cedcb6"
+  },
+  "word/der Generationenkonflikt/exampleTranslation": {
+    "text": "Le portable est souvent un sujet de conflit entre générations.",
+    "source": "63a2d20b"
+  },
+  "word/der Generationenkonflikt/meaning": {
+    "text": "le conflit de générations",
+    "source": "95a23ed7"
+  },
+  "word/der Nachwuchs/exampleTranslation": {
+    "text": "L’association se réjouit d’avoir une relève.",
+    "source": "0153c4ec"
+  },
+  "word/der Nachwuchs/meaning": {
+    "text": "la relève, la jeune génération, les enfants",
+    "source": "a597002d"
+  },
+  "word/der Ruhestand/exampleTranslation": {
+    "text": "Après quarante ans de travail, elle a pris sa retraite.",
+    "source": "0a32e304"
+  },
+  "word/der Ruhestand/meaning": {
+    "text": "la retraite",
+    "source": "977d010b"
+  },
+  "word/die Altersarmut/exampleTranslation": {
+    "text": "Quand on gagne peu, on craint la pauvreté à la retraite.",
+    "source": "e3553129"
+  },
+  "word/die Altersarmut/meaning": {
+    "text": "la pauvreté des personnes âgées",
+    "source": "6072acc1"
+  },
+  "word/die Großfamilie/exampleTranslation": {
+    "text": "Dans notre grande famille, trois générations vivent ensemble.",
+    "source": "627cf1a5"
+  },
+  "word/die Großfamilie/meaning": {
+    "text": "la famille nombreuse, la grande famille",
+    "source": "afdb78d4"
+  },
+  "word/die Kluft/exampleTranslation": {
+    "text": "Le fossé entre riches et pauvres se creuse.",
+    "source": "f8ad2ce5"
+  },
+  "word/die Kluft/meaning": {
+    "text": "le fossé (grande différence)",
+    "source": "f1d16da0"
+  },
+  "word/die Lebenserwartung/exampleTranslation": {
+    "text": "L’espérance de vie a beaucoup augmenté en cent ans.",
+    "source": "cc42d312"
+  },
+  "word/die Lebenserwartung/meaning": {
+    "text": "l’espérance de vie",
+    "source": "8ad9f013"
+  },
+  "word/die Wertvorstellung/exampleTranslation": {
+    "text": "Chaque génération a ses propres valeurs.",
+    "source": "3b78fcdc"
+  },
+  "word/die Wertvorstellung/meaning": {
+    "text": "la valeur, la conception morale",
+    "source": "c95bc294"
+  },
+  "word/hingegen/exampleTranslation": {
+    "text": "Elle est calme ; lui, en revanche, parle sans arrêt.",
+    "source": "1404afb3"
+  },
+  "word/hingegen/meaning": {
+    "text": "en revanche, quant à (pour opposer)",
+    "source": "32ae712d"
+  },
+  "word/im Gegensatz zu/exampleTranslation": {
+    "text": "Contrairement à hier, il fait doux aujourd’hui.",
+    "source": "ec8dfd26"
+  },
+  "word/im Gegensatz zu/meaning": {
+    "text": "contrairement à",
+    "source": "1fdd5b29"
+  },
+  "word/rüstig/exampleTranslation": {
+    "text": "À quatre-vingt-dix ans, mon grand-père est encore en pleine forme.",
+    "source": "6a2c96ec"
+  },
+  "word/rüstig/meaning": {
+    "text": "alerte, en pleine forme (malgré l’âge)",
+    "source": "01dc9a9e"
+  },
+  "word/wohingegen/exampleTranslation": {
+    "text": "Il va en voiture, alors qu’elle prend le vélo.",
+    "source": "cbc36b69"
+  },
+  "word/wohingegen/meaning": {
+    "text": "alors que, tandis que (soutenu)",
+    "source": "96360b42"
+  },
+  "word/zeitgemäß/exampleTranslation": {
+    "text": "Cette règle n’est plus de notre temps.",
+    "source": "60ece915"
+  },
+  "word/zeitgemäß/meaning": {
+    "text": "moderne, en phase avec son époque",
+    "source": "275cf79e"
+  },
+  "word/überliefern/exampleTranslation": {
+    "text": "Ces chansons ont été transmises pendant des siècles.",
+    "source": "3267a054"
+  },
+  "word/überliefern/meaning": {
+    "text": "transmettre (de génération en génération)",
+    "source": "8986beda"
   }
 }

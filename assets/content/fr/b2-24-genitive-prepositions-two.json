@@ -1,0 +1,418 @@
+{
+  "b2-24-genitive-prepositions-two/examples/0/translation": {
+    "text": "Vu le grand nombre de demandes, le traitement prend plus de temps.",
+    "source": "dfe39335"
+  },
+  "b2-24-genitive-prepositions-two/examples/1/translation": {
+    "text": "L’administration examine le dossier à partir des documents.",
+    "source": "c20ada2a"
+  },
+  "b2-24-genitive-prepositions-two/examples/2/translation": {
+    "text": "À l’occasion de son anniversaire, il a invité tout le monde.",
+    "source": "35f560dd"
+  },
+  "b2-24-genitive-prepositions-two/examples/3/translation": {
+    "text": "Elle a renoncé à la maison en faveur de son frère.",
+    "source": "286cc8f3"
+  },
+  "b2-24-genitive-prepositions-two/examples/4/translation": {
+    "text": "Concernant les coûts, rien n’est encore décidé.",
+    "source": "5586cbb4"
+  },
+  "b2-24-genitive-prepositions-two/exercises/0/explanation": {
+    "text": "Un exemple sur lequel on s’appuie pour expliquer : [[anhand]].",
+    "source": "ed6cfb84"
+  },
+  "b2-24-genitive-prepositions-two/exercises/0/translation": {
+    "text": "Le professeur explique la règle à partir d’un exemple.",
+    "source": "292f70f1"
+  },
+  "b2-24-genitive-prepositions-two/exercises/1/explanation": {
+    "text": "[[anlässlich]] avec le Genitiv, au féminin : [[ihrer]].",
+    "source": "bfcc0d65"
+  },
+  "b2-24-genitive-prepositions-two/exercises/1/translation": {
+    "text": "À l’occasion de leur mariage, ils ont reçu beaucoup de cadeaux.",
+    "source": "bf450282"
+  },
+  "b2-24-genitive-prepositions-two/exercises/2/explanation": {
+    "text": "[[anstelle]] = à la place de.",
+    "source": "858072e4"
+  },
+  "b2-24-genitive-prepositions-two/exercises/2/prompt": {
+    "text": "Que veut dire [[anstelle]] ?",
+    "source": "7b3c61f1"
+  },
+  "b2-24-genitive-prepositions-two/exercises/3/explanation": {
+    "text": "La préposition avec le Genitiv en première position, puis le verbe.",
+    "source": "86c7f756"
+  },
+  "b2-24-genitive-prepositions-two/exercises/3/translation": {
+    "text": "Elle traduit le texte à l’aide d’un dictionnaire.",
+    "source": "d595d29d"
+  },
+  "b2-24-genitive-prepositions-two/exercises/4/explanation": {
+    "text": "Avec un pluriel sans article : [[mithilfe von]] + Dativ.",
+    "source": "27134c3f"
+  },
+  "b2-24-genitive-prepositions-two/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Er lernt mithilfe ___ Videos.]] (pluriel sans article)",
+    "source": "21b5d70d"
+  },
+  "b2-24-genitive-prepositions-two/quiz/0/translation": {
+    "text": "En raison de la forte tempête, toutes les écoles restent fermées.",
+    "source": "71b69f5d"
+  },
+  "b2-24-genitive-prepositions-two/quiz/1/translation": {
+    "text": "Au lieu du café, il a pris du thé.",
+    "source": "d02908b3"
+  },
+  "b2-24-genitive-prepositions-two/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-24-genitive-prepositions-two/quiz/3/translation": {
+    "text": "Le don est destiné à des enfants malades.",
+    "source": "f76d1e29"
+  },
+  "b2-24-genitive-prepositions-two/quiz/4/translation": {
+    "text": "Concernant le prix, nous sommes d’accord.",
+    "source": "7274aba3"
+  },
+  "b2-24-genitive-prepositions-two/sections/0/body": {
+    "text": "[[angesichts]] (vu, face à) et [[mangels]] (faute de) :",
+    "source": "06cc9484"
+  },
+  "b2-24-genitive-prepositions-two/sections/0/phrases/0/translation": {
+    "text": "Vu la situation, nous devons faire des économies.",
+    "source": "3a6d88de"
+  },
+  "b2-24-genitive-prepositions-two/sections/0/phrases/1/translation": {
+    "text": "Il a été acquitté faute de preuves.",
+    "source": "ee0d0e1e"
+  },
+  "b2-24-genitive-prepositions-two/sections/0/title": {
+    "text": "La cause et la situation",
+    "source": "ee6d1e4b"
+  },
+  "b2-24-genitive-prepositions-two/sections/1/body": {
+    "text": "[[anhand]] (à l’aide de, en s’appuyant sur) et [[mithilfe]] (avec l’aide de) :",
+    "source": "b34bc5e0"
+  },
+  "b2-24-genitive-prepositions-two/sections/1/phrases/0/translation": {
+    "text": "Elle l’explique à partir d’un exemple.",
+    "source": "be92a374"
+  },
+  "b2-24-genitive-prepositions-two/sections/1/phrases/1/translation": {
+    "text": "Il trouve le chemin à l’aide d’une application.",
+    "source": "1cee7901"
+  },
+  "b2-24-genitive-prepositions-two/sections/1/title": {
+    "text": "Le moyen",
+    "source": "86ca2964"
+  },
+  "b2-24-genitive-prepositions-two/sections/2/body": {
+    "text": "[[hinsichtlich]] (concernant) et [[anlässlich]] (à l’occasion de) :",
+    "source": "29432353"
+  },
+  "b2-24-genitive-prepositions-two/sections/2/phrases/0/translation": {
+    "text": "J’ai une question concernant le rendez-vous.",
+    "source": "46b3377e"
+  },
+  "b2-24-genitive-prepositions-two/sections/2/phrases/1/translation": {
+    "text": "À l’occasion de l’anniversaire, il y a une fête.",
+    "source": "e1608692"
+  },
+  "b2-24-genitive-prepositions-two/sections/2/title": {
+    "text": "Le sujet et l’occasion",
+    "source": "0acf064d"
+  },
+  "b2-24-genitive-prepositions-two/sections/3/body": {
+    "text": "[[zugunsten]] (en faveur de) et [[anstelle]] (à la place de) :",
+    "source": "f4edeaee"
+  },
+  "b2-24-genitive-prepositions-two/sections/3/phrases/0/translation": {
+    "text": "La ville a décidé en faveur des familles.",
+    "source": "6ab6c0a3"
+  },
+  "b2-24-genitive-prepositions-two/sections/3/phrases/1/translation": {
+    "text": "Au lieu d’une lettre, il a envoyé un e-mail.",
+    "source": "d3e96417"
+  },
+  "b2-24-genitive-prepositions-two/sections/3/title": {
+    "text": "Choisir entre deux choses",
+    "source": "b58daa60"
+  },
+  "b2-24-genitive-prepositions-two/sections/4/body": {
+    "text": "Avec un nom pluriel sans article ni adjectif, on utilise [[von]] + Dativ. Après [[mangels]], le Dativ vient directement :",
+    "source": "98373d60"
+  },
+  "b2-24-genitive-prepositions-two/sections/4/phrases/0/translation": {
+    "text": "Il le montre à partir d’exemples.",
+    "source": "725b0ebc"
+  },
+  "b2-24-genitive-prepositions-two/sections/4/phrases/1/translation": {
+    "text": "Avec l’aide d’amis, elle a trouvé un appartement.",
+    "source": "23d9bf82"
+  },
+  "b2-24-genitive-prepositions-two/sections/4/title": {
+    "text": "Sans article au pluriel",
+    "source": "a7e44cb7"
+  },
+  "b2-24-genitive-prepositions-two/support/0/explanation": {
+    "text": "Une occasion : [[anlässlich]].",
+    "source": "a525070f"
+  },
+  "b2-24-genitive-prepositions-two/support/0/translation": {
+    "text": "Le bureau reste fermé à l’occasion du jour férié.",
+    "source": "78979dfc"
+  },
+  "b2-24-genitive-prepositions-two/support/1/explanation": {
+    "text": "[[der Mangel]] = le manque, donc [[mangels]] = faute de.",
+    "source": "87a5e92b"
+  },
+  "b2-24-genitive-prepositions-two/support/1/prompt": {
+    "text": "Que veut dire [[mangels]] ?",
+    "source": "f993b9f2"
+  },
+  "b2-24-genitive-prepositions-two/support/10/explanation": {
+    "text": "Un pluriel sans article : [[anhand von Fotos]].",
+    "source": "f02544ac"
+  },
+  "b2-24-genitive-prepositions-two/support/10/translation": {
+    "text": "On a reconnu le coupable grâce à des photos.",
+    "source": "f70558f2"
+  },
+  "b2-24-genitive-prepositions-two/support/11/explanation": {
+    "text": "Un pluriel sans article ni adjectif : [[mithilfe von]].",
+    "source": "b748bdba"
+  },
+  "b2-24-genitive-prepositions-two/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-24-genitive-prepositions-two/support/12/answer": {
+    "text": "avec un pluriel sans article",
+    "source": "cc0db127"
+  },
+  "b2-24-genitive-prepositions-two/support/12/distractors/0": {
+    "text": "avec un singulier qui a un article",
+    "source": "3baf3683"
+  },
+  "b2-24-genitive-prepositions-two/support/12/distractors/1": {
+    "text": "dans tous les cas",
+    "source": "adf5eb53"
+  },
+  "b2-24-genitive-prepositions-two/support/12/explanation": {
+    "text": "[[anhand eines Beispiels]], mais [[anhand von Beispielen]].",
+    "source": "de45c98e"
+  },
+  "b2-24-genitive-prepositions-two/support/12/prompt": {
+    "text": "Quand met-on [[von]] après [[anhand]] ?",
+    "source": "34f6e573"
+  },
+  "b2-24-genitive-prepositions-two/support/13/explanation": {
+    "text": "[[Blumen]] est un pluriel sans article : [[anstelle von]].",
+    "source": "47aa3dc4"
+  },
+  "b2-24-genitive-prepositions-two/support/13/prompt": {
+    "text": "Complète avec un seul mot : [[Anstelle ___ Blumen brachte er Schokolade mit.]]",
+    "source": "086822c9"
+  },
+  "b2-24-genitive-prepositions-two/support/14/explanation": {
+    "text": "[[anhand von Zahlen]] en premier, puis le verbe.",
+    "source": "dc5e69bb"
+  },
+  "b2-24-genitive-prepositions-two/support/14/translation": {
+    "text": "Il montre le problème à partir de chiffres.",
+    "source": "b4c87023"
+  },
+  "b2-24-genitive-prepositions-two/support/2/explanation": {
+    "text": "L’ordinateur est un outil : [[mithilfe]].",
+    "source": "f390a9bf"
+  },
+  "b2-24-genitive-prepositions-two/support/2/translation": {
+    "text": "Elle résout vite l’exercice à l’aide d’un ordinateur.",
+    "source": "70262319"
+  },
+  "b2-24-genitive-prepositions-two/support/3/explanation": {
+    "text": "[[hinsichtlich]] = concernant.",
+    "source": "a97dbd55"
+  },
+  "b2-24-genitive-prepositions-two/support/3/prompt": {
+    "text": "Que veut dire [[hinsichtlich]] ?",
+    "source": "d0f1f6bb"
+  },
+  "b2-24-genitive-prepositions-two/support/4/explanation": {
+    "text": "[[anstelle]] = [[statt]], tous deux avec le Genitiv.",
+    "source": "249ebe19"
+  },
+  "b2-24-genitive-prepositions-two/support/4/prompt": {
+    "text": "Complète avec un seul mot : [[Statt des Buches kaufte er eine Zeitung. = ___ des Buches kaufte er eine Zeitung.]] (commence par [[An]])",
+    "source": "c3c862a9"
+  },
+  "b2-24-genitive-prepositions-two/support/5/explanation": {
+    "text": "[[das Problem]] au Genitiv : [[dieses Problems]].",
+    "source": "363c28be"
+  },
+  "b2-24-genitive-prepositions-two/support/5/translation": {
+    "text": "Face à ce problème, nous avons besoin d’aide.",
+    "source": "b511e177"
+  },
+  "b2-24-genitive-prepositions-two/support/6/explanation": {
+    "text": "[[die Liste]] au Genitiv : [[der Liste]].",
+    "source": "7b27485b"
+  },
+  "b2-24-genitive-prepositions-two/support/6/translation": {
+    "text": "Il vérifie les noms à partir de la liste.",
+    "source": "95831847"
+  },
+  "b2-24-genitive-prepositions-two/support/7/explanation": {
+    "text": "[[zugunsten]] avec le Genitiv pluriel : [[der Armen]].",
+    "source": "0184cf9a"
+  },
+  "b2-24-genitive-prepositions-two/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-24-genitive-prepositions-two/support/8/explanation": {
+    "text": "[[der Vertrag]] au Genitiv : [[des Vertrags]].",
+    "source": "84fd2c98"
+  },
+  "b2-24-genitive-prepositions-two/support/8/prompt": {
+    "text": "Complète avec l’article au Genitiv : [[Hinsichtlich ___ Vertrags gibt es Fragen.]]",
+    "source": "2a31d377"
+  },
+  "b2-24-genitive-prepositions-two/support/9/explanation": {
+    "text": "D’abord la préposition avec le Genitiv, puis le verbe [[spricht]].",
+    "source": "62e9730f"
+  },
+  "b2-24-genitive-prepositions-two/support/9/translation": {
+    "text": "À l’occasion des élections, le maire prend la parole.",
+    "source": "64fe0326"
+  },
+  "b2-24-genitive-prepositions-two/title": {
+    "text": "Des prépositions soutenues avec le Genitiv",
+    "source": "b647d3d0"
+  },
+  "word/angesichts/exampleTranslation": {
+    "text": "Vu les coûts, nous reportons le voyage.",
+    "source": "c0bba2ab"
+  },
+  "word/angesichts/meaning": {
+    "text": "vu, face à",
+    "source": "86471b7c"
+  },
+  "word/anhand/exampleTranslation": {
+    "text": "Nous trouvons le chemin à partir de la carte.",
+    "source": "c5fa64ce"
+  },
+  "word/anhand/meaning": {
+    "text": "à partir de, en s’appuyant sur",
+    "source": "77f65b88"
+  },
+  "word/anlässlich/exampleTranslation": {
+    "text": "À l’occasion de la visite, on a décoré la mairie.",
+    "source": "96c41f9c"
+  },
+  "word/anlässlich/meaning": {
+    "text": "à l’occasion de",
+    "source": "c7066967"
+  },
+  "word/anstelle/exampleTranslation": {
+    "text": "À la place de l’ancien cinéma, il y a maintenant un hôtel.",
+    "source": "e8215fca"
+  },
+  "word/anstelle/meaning": {
+    "text": "à la place de (soutenu)",
+    "source": "0c8f18b1"
+  },
+  "word/bürokratisch/exampleTranslation": {
+    "text": "La procédure est lente et bureaucratique.",
+    "source": "1d47d66b"
+  },
+  "word/bürokratisch/meaning": {
+    "text": "bureaucratique",
+    "source": "1506f98f"
+  },
+  "word/der Antragsteller/exampleTranslation": {
+    "text": "Le demandeur doit signer ici.",
+    "source": "f2fbb2e7"
+  },
+  "word/der Antragsteller/meaning": {
+    "text": "le demandeur (d’un dossier)",
+    "source": "405cc68b"
+  },
+  "word/der Vordruck/exampleTranslation": {
+    "text": "Veuillez remplir ce formulaire.",
+    "source": "c6d91d0f"
+  },
+  "word/der Vordruck/meaning": {
+    "text": "le formulaire (imprimé)",
+    "source": "c9ec5d7e"
+  },
+  "word/die Amtssprache/exampleTranslation": {
+    "text": "En Suisse, il y a quatre langues officielles.",
+    "source": "7685b1fd"
+  },
+  "word/die Amtssprache/meaning": {
+    "text": "la langue officielle",
+    "source": "9da38e30"
+  },
+  "word/die Bürokratie/exampleTranslation": {
+    "text": "Beaucoup se plaignent d’un excès de bureaucratie.",
+    "source": "c8ea5b69"
+  },
+  "word/die Bürokratie/meaning": {
+    "text": "la bureaucratie",
+    "source": "effa134c"
+  },
+  "word/die Sachbearbeitung/exampleTranslation": {
+    "text": "M. Vogt est chargé du traitement des dossiers.",
+    "source": "8fe3ff8a"
+  },
+  "word/die Sachbearbeitung/meaning": {
+    "text": "le traitement des dossiers",
+    "source": "ddd55edd"
+  },
+  "word/die Verwaltung/exampleTranslation": {
+    "text": "Les services de la ville ont de nouveaux horaires.",
+    "source": "5509a823"
+  },
+  "word/die Verwaltung/meaning": {
+    "text": "l’administration",
+    "source": "d3808ae1"
+  },
+  "word/hinsichtlich/exampleTranslation": {
+    "text": "Concernant l’heure, il n’y a pas de changement.",
+    "source": "5162a53d"
+  },
+  "word/hinsichtlich/meaning": {
+    "text": "concernant",
+    "source": "374dcc26"
+  },
+  "word/mangels/exampleTranslation": {
+    "text": "Le cours est annulé faute de participants.",
+    "source": "08c1cade"
+  },
+  "word/mangels/meaning": {
+    "text": "faute de",
+    "source": "a4b31e65"
+  },
+  "word/mithilfe/exampleTranslation": {
+    "text": "Avec l’aide d’un ami, il a réparé la voiture.",
+    "source": "4d45720f"
+  },
+  "word/mithilfe/meaning": {
+    "text": "à l’aide de",
+    "source": "e1268086"
+  },
+  "word/zugunsten/exampleTranslation": {
+    "text": "Le concert a lieu au profit d’un foyer pour enfants.",
+    "source": "55aad6e0"
+  },
+  "word/zugunsten/meaning": {
+    "text": "en faveur de, au profit de",
+    "source": "d17ec384"
+  }
+}

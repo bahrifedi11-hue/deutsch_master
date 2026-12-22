@@ -1,0 +1,378 @@
+{
+  "b2-23-nominal-conditional/examples/0/translation": {
+    "text": "Pour toute question, adressez-vous au secrétariat de la faculté.",
+    "source": "71dd59bb"
+  },
+  "b2-23-nominal-conditional/examples/1/translation": {
+    "text": "Sans l’aide du professeur, je n’y serais pas arrivé.",
+    "source": "5a941f89"
+  },
+  "b2-23-nominal-conditional/examples/2/translation": {
+    "text": "Malgré sa maladie, elle a rédigé son mémoire.",
+    "source": "cb380389"
+  },
+  "b2-23-nominal-conditional/examples/3/translation": {
+    "text": "En dépit des frais élevés, beaucoup de gens étudient ici.",
+    "source": "6e7b9d51"
+  },
+  "b2-23-nominal-conditional/examples/4/translation": {
+    "text": "Pour étudier, elle va à la bibliothèque.",
+    "source": "afba860d"
+  },
+  "b2-23-nominal-conditional/exercises/0/explanation": {
+    "text": "[[wenn → bei]] avec le datif : [[bei Problemen]].",
+    "source": "4a25fd46"
+  },
+  "b2-23-nominal-conditional/exercises/0/translation": {
+    "text": "Quand on a des problèmes, … → En cas de problèmes, l’institut apporte son aide.",
+    "source": "33c6bce4"
+  },
+  "b2-23-nominal-conditional/exercises/1/explanation": {
+    "text": "[[trotz]] avec le Genitiv : [[seiner Müdigkeit]].",
+    "source": "da114e20"
+  },
+  "b2-23-nominal-conditional/exercises/1/translation": {
+    "text": "Bien qu’il ait été fatigué, … → Malgré sa fatigue, il a continué à étudier.",
+    "source": "a0c51116"
+  },
+  "b2-23-nominal-conditional/exercises/2/explanation": {
+    "text": "[[wenn … nicht / kein]] devient [[ohne]].",
+    "source": "d677ad0e"
+  },
+  "b2-23-nominal-conditional/exercises/2/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-23-nominal-conditional/exercises/3/explanation": {
+    "text": "[[trotz]] + Genitiv en première position, puis tout de suite le verbe.",
+    "source": "7e9f708b"
+  },
+  "b2-23-nominal-conditional/exercises/3/translation": {
+    "text": "Malgré la pluie, les enfants ont joué dehors.",
+    "source": "cf956991"
+  },
+  "b2-23-nominal-conditional/exercises/4/explanation": {
+    "text": "Le but avec un nom : [[zu dem = zum]].",
+    "source": "e0e15078"
+  },
+  "b2-23-nominal-conditional/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Um zu schlafen, braucht er Ruhe. → ___ Schlafen braucht er Ruhe.]]",
+    "source": "f4e99848"
+  },
+  "b2-23-nominal-conditional/quiz/0/translation": {
+    "text": "Quand il fait beau, … → Par beau temps, nous mangeons dans le jardin.",
+    "source": "c530ce9d"
+  },
+  "b2-23-nominal-conditional/quiz/1/translation": {
+    "text": "Bien qu’il y ait eu beaucoup de fautes, … → Malgré ses nombreuses fautes, elle a réussi l’examen.",
+    "source": "233fb21d"
+  },
+  "b2-23-nominal-conditional/quiz/2/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-23-nominal-conditional/quiz/3/translation": {
+    "text": "Il suit un cours pour améliorer ses notes.",
+    "source": "89a6d6fd"
+  },
+  "b2-23-nominal-conditional/quiz/4/translation": {
+    "text": "En dépit des critiques, elle est restée calme.",
+    "source": "b386423a"
+  },
+  "b2-23-nominal-conditional/sections/0/body": {
+    "text": "[[wenn → bei]] avec le Dativ, et [[wenn … nicht → ohne]] avec l’Akkusativ :",
+    "source": "24fc40b3"
+  },
+  "b2-23-nominal-conditional/sections/0/phrases/0/translation": {
+    "text": "S’il pleut, nous restons ici. → En cas de pluie, nous restons ici.",
+    "source": "85130fee"
+  },
+  "b2-23-nominal-conditional/sections/0/phrases/1/translation": {
+    "text": "Si on n’a pas de carte d’identité, on n’entre pas. → Sans carte d’identité, on n’entre pas.",
+    "source": "a5a3f5e6"
+  },
+  "b2-23-nominal-conditional/sections/0/title": {
+    "text": "La condition : bei et ohne",
+    "source": "cc8651ea"
+  },
+  "b2-23-nominal-conditional/sections/1/body": {
+    "text": "[[obwohl → trotz / ungeachtet]] avec le Genitiv. [[ungeachtet]] est très soutenu :",
+    "source": "c40ca2a7"
+  },
+  "b2-23-nominal-conditional/sections/1/phrases/0/translation": {
+    "text": "Bien qu’il ait fait froid, il est allé nager. → Malgré le froid, il est allé nager.",
+    "source": "ef3e3e10"
+  },
+  "b2-23-nominal-conditional/sections/1/title": {
+    "text": "La concession : trotz et ungeachtet",
+    "source": "a339e126"
+  },
+  "b2-23-nominal-conditional/sections/2/body": {
+    "text": "[[damit / um … zu → zu]] avec le Dativ, et [[zwecks]] avec le Genitiv (langue administrative) :",
+    "source": "96d6f747"
+  },
+  "b2-23-nominal-conditional/sections/2/phrases/0/translation": {
+    "text": "Il a besoin de calme pour se reposer. → Il a besoin de calme pour son repos.",
+    "source": "dd59f167"
+  },
+  "b2-23-nominal-conditional/sections/2/phrases/1/translation": {
+    "text": "Pour la prolongation du visa, nous avons besoin de votre passeport.",
+    "source": "edabae48"
+  },
+  "b2-23-nominal-conditional/sections/2/title": {
+    "text": "Le but : zu et zwecks",
+    "source": "73efa50b"
+  },
+  "b2-23-nominal-conditional/sections/3/phrases/0/translation": {
+    "text": "Avec de bonnes notes, on obtient une bourse.",
+    "source": "0dafe0c1"
+  },
+  "b2-23-nominal-conditional/sections/3/title": {
+    "text": "Tableau de transformation",
+    "source": "43e29f82"
+  },
+  "b2-23-nominal-conditional/support/0/explanation": {
+    "text": "[[wenn → bei]] avec le Dativ.",
+    "source": "7f12dedc"
+  },
+  "b2-23-nominal-conditional/support/0/translation": {
+    "text": "S’il y a un danger, … → En cas de danger, appelez la police !",
+    "source": "80fba3bf"
+  },
+  "b2-23-nominal-conditional/support/1/explanation": {
+    "text": "[[wenn … nicht → ohne]] avec l’Akkusativ.",
+    "source": "3e6c89e9"
+  },
+  "b2-23-nominal-conditional/support/1/prompt": {
+    "text": "Complète avec un seul mot : [[Wenn du mir nicht hilfst, schaffe ich es nicht. → ___ deine Hilfe schaffe ich es nicht.]]",
+    "source": "36655a69"
+  },
+  "b2-23-nominal-conditional/support/10/explanation": {
+    "text": "Le but : [[zu der = zur]].",
+    "source": "7e05e1da"
+  },
+  "b2-23-nominal-conditional/support/10/translation": {
+    "text": "Il est venu pour discuter du projet.",
+    "source": "9da91fc3"
+  },
+  "b2-23-nominal-conditional/support/11/explanation": {
+    "text": "[[zwecks]] = en vue de. On l’utilise dans la langue administrative.",
+    "source": "1dda568c"
+  },
+  "b2-23-nominal-conditional/support/11/prompt": {
+    "text": "Que veut dire [[zwecks]] ?",
+    "source": "6345084a"
+  },
+  "b2-23-nominal-conditional/support/12/explanation": {
+    "text": "[[um … zu → zu]] avec le datif : [[zur Erholung]].",
+    "source": "c263e895"
+  },
+  "b2-23-nominal-conditional/support/12/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-23-nominal-conditional/support/13/explanation": {
+    "text": "Le but, [[zur Vorbereitung]], en premier, puis le verbe.",
+    "source": "ac801c62"
+  },
+  "b2-23-nominal-conditional/support/13/translation": {
+    "text": "Pour se préparer, elle lit d’anciens sujets d’examen.",
+    "source": "c4f45b5c"
+  },
+  "b2-23-nominal-conditional/support/14/explanation": {
+    "text": "L’infinitif est devenu un nom neutre : [[zum Arbeiten]].",
+    "source": "463741cf"
+  },
+  "b2-23-nominal-conditional/support/14/prompt": {
+    "text": "Complète avec un seul mot : [[Er fährt nach Bonn, um zu arbeiten. → Er fährt ___ Arbeiten nach Bonn.]]",
+    "source": "e659ad86"
+  },
+  "b2-23-nominal-conditional/support/2/explanation": {
+    "text": "Une condition positive : [[bei]].",
+    "source": "90cf8ae2"
+  },
+  "b2-23-nominal-conditional/support/2/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-23-nominal-conditional/support/3/explanation": {
+    "text": "[[ohne Anmeldung]] en premier, puis le verbe.",
+    "source": "3f4e8d6d"
+  },
+  "b2-23-nominal-conditional/support/3/translation": {
+    "text": "Sans inscription, on n’a pas de place.",
+    "source": "f393191c"
+  },
+  "b2-23-nominal-conditional/support/4/explanation": {
+    "text": "On transforme ainsi : [[bei → wenn]].",
+    "source": "61dcbc43"
+  },
+  "b2-23-nominal-conditional/support/4/prompt": {
+    "text": "Transforme en phrase :",
+    "source": "9fda12ea"
+  },
+  "b2-23-nominal-conditional/support/5/explanation": {
+    "text": "Le sens est la concession : [[trotz]] avec le Genitiv.",
+    "source": "1aa2c4bc"
+  },
+  "b2-23-nominal-conditional/support/5/translation": {
+    "text": "Malgré son âge, il court tous les jours.",
+    "source": "662f7182"
+  },
+  "b2-23-nominal-conditional/support/6/explanation": {
+    "text": "[[ungeachtet]] + Genitiv appartient à la langue des textes officiels.",
+    "source": "df4dd1af"
+  },
+  "b2-23-nominal-conditional/support/6/prompt": {
+    "text": "Quelle tournure est la plus soutenue ?",
+    "source": "501f4352"
+  },
+  "b2-23-nominal-conditional/support/7/explanation": {
+    "text": "[[das Wetter]] au Genitiv : [[des schlechten Wetters]].",
+    "source": "c57ca472"
+  },
+  "b2-23-nominal-conditional/support/7/translation": {
+    "text": "Malgré le mauvais temps, nous sommes allés à la mer.",
+    "source": "3ff791ad"
+  },
+  "b2-23-nominal-conditional/support/8/explanation": {
+    "text": "On transforme ainsi : [[trotz → obwohl]].",
+    "source": "bb458d3f"
+  },
+  "b2-23-nominal-conditional/support/8/prompt": {
+    "text": "Transforme en phrase :",
+    "source": "9fda12ea"
+  },
+  "b2-23-nominal-conditional/support/9/explanation": {
+    "text": "La concession avec un nom au Genitiv : [[trotz]].",
+    "source": "1fab04e1"
+  },
+  "b2-23-nominal-conditional/support/9/prompt": {
+    "text": "Complète avec une préposition : [[Obwohl es laut war, schlief er. → ___ des Lärms schlief er.]]",
+    "source": "dda8bda5"
+  },
+  "b2-23-nominal-conditional/title": {
+    "text": "La condition et la concession avec un nom : bei, ohne et trotz",
+    "source": "f8b0d7b8"
+  },
+  "word/das Institut/exampleTranslation": {
+    "text": "L’institut cherche deux nouveaux collaborateurs.",
+    "source": "aa7c5e34"
+  },
+  "word/das Institut/meaning": {
+    "text": "l’institut",
+    "source": "9d287189"
+  },
+  "word/das Nebenfach/exampleTranslation": {
+    "text": "Elle étudie la musique en matière secondaire.",
+    "source": "08f70b47"
+  },
+  "word/das Nebenfach/meaning": {
+    "text": "la matière secondaire (à l’université)",
+    "source": "7be7c7c4"
+  },
+  "word/der Doktorand/exampleTranslation": {
+    "text": "Le doctorant travaille souvent la nuit au laboratoire.",
+    "source": "83143db6"
+  },
+  "word/der Doktorand/meaning": {
+    "text": "le doctorant",
+    "source": "95a229a8"
+  },
+  "word/der Studienabschluss/exampleTranslation": {
+    "text": "Elle a un diplôme de physique.",
+    "source": "7c232f95"
+  },
+  "word/der Studienabschluss/meaning": {
+    "text": "le diplôme universitaire",
+    "source": "89e38c7a"
+  },
+  "word/die Abschlussarbeit/exampleTranslation": {
+    "text": "Mon mémoire fait 60 pages.",
+    "source": "fd3ea603"
+  },
+  "word/die Abschlussarbeit/meaning": {
+    "text": "le mémoire (de fin d’études)",
+    "source": "79a26d64"
+  },
+  "word/die Exmatrikulation/exampleTranslation": {
+    "text": "Après la désinscription, la carte d’étudiant n’est plus valable.",
+    "source": "f3d1e2b5"
+  },
+  "word/die Exmatrikulation/meaning": {
+    "text": "la désinscription (de l’université)",
+    "source": "a9be53f8"
+  },
+  "word/die Fakultät/exampleTranslation": {
+    "text": "La faculté de médecine est au bord du fleuve.",
+    "source": "18539d65"
+  },
+  "word/die Fakultät/meaning": {
+    "text": "la faculté",
+    "source": "f4b61622"
+  },
+  "word/die Immatrikulation/exampleTranslation": {
+    "text": "Pour l’inscription, tu as besoin de ton diplôme.",
+    "source": "d58471bc"
+  },
+  "word/die Immatrikulation/meaning": {
+    "text": "l’inscription (à l’université)",
+    "source": "da478338"
+  },
+  "word/die Promotion/exampleTranslation": {
+    "text": "Son doctorat a duré quatre ans.",
+    "source": "cac487ac"
+  },
+  "word/die Promotion/meaning": {
+    "text": "le doctorat",
+    "source": "43f4bec5"
+  },
+  "word/die Prüfungsordnung/exampleTranslation": {
+    "text": "Les règles figurent dans le règlement des examens.",
+    "source": "6fd802fc"
+  },
+  "word/die Prüfungsordnung/meaning": {
+    "text": "le règlement des examens",
+    "source": "846d49de"
+  },
+  "word/die Regelstudienzeit/exampleTranslation": {
+    "text": "La durée normale des études est de six semestres.",
+    "source": "1fde8e69"
+  },
+  "word/die Regelstudienzeit/meaning": {
+    "text": "la durée normale des études",
+    "source": "5017e58e"
+  },
+  "word/die Studiengebühr/exampleTranslation": {
+    "text": "Les frais de scolarité sont bas ici.",
+    "source": "c0e6ac7f"
+  },
+  "word/die Studiengebühr/meaning": {
+    "text": "les frais de scolarité",
+    "source": "642499c1"
+  },
+  "word/promovieren/exampleTranslation": {
+    "text": "Il fait son doctorat à l’université de Vienne.",
+    "source": "bc9820c4"
+  },
+  "word/promovieren/meaning": {
+    "text": "faire un doctorat",
+    "source": "64fb9a72"
+  },
+  "word/ungeachtet/exampleTranslation": {
+    "text": "En dépit de l’avertissement, il a continué.",
+    "source": "8776bf9e"
+  },
+  "word/ungeachtet/meaning": {
+    "text": "en dépit de (soutenu)",
+    "source": "7d92f3d8"
+  },
+  "word/zwecks/exampleTranslation": {
+    "text": "Nous nous réunissons en vue de planifier le projet.",
+    "source": "a797951f"
+  },
+  "word/zwecks/meaning": {
+    "text": "en vue de",
+    "source": "7eb14387"
+  }
+}

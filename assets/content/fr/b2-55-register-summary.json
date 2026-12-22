@@ -1,0 +1,418 @@
+{
+  "b2-55-register-summary/examples/0/translation": {
+    "text": "Dans le premier paragraphe, l’autrice décrit ses années d’école.",
+    "source": "8fab35b9"
+  },
+  "b2-55-register-summary/examples/1/translation": {
+    "text": "Pour conclure, il souligne l’importance de la formation continue.",
+    "source": "b41666a6"
+  },
+  "b2-55-register-summary/examples/2/translation": {
+    "text": "L’article traite de l’apprentissage tout au long de la vie.",
+    "source": "457e36ae"
+  },
+  "b2-55-register-summary/examples/3/translation": {
+    "text": "Pourriez-vous me renseigner, s’il vous plaît ? (soutenu)",
+    "source": "90a4d942"
+  },
+  "b2-55-register-summary/examples/4/translation": {
+    "text": "Dis donc, tu le sais ? (familier)",
+    "source": "a3388b37"
+  },
+  "b2-55-register-summary/exercises/0/explanation": {
+    "text": "L’ordre : [[kriegen]] familier, [[bekommen]] courant, [[erhalten]] soutenu.",
+    "source": "a7c6ca04"
+  },
+  "b2-55-register-summary/exercises/0/prompt": {
+    "text": "Quel est le mot le plus soutenu ?",
+    "source": "102aab06"
+  },
+  "b2-55-register-summary/exercises/1/explanation": {
+    "text": "Pour commencer un résumé : [[handeln von]] + Dativ.",
+    "source": "70042e4b"
+  },
+  "b2-55-register-summary/exercises/1/translation": {
+    "text": "Le texte parle d’un voyage en Islande.",
+    "source": "cd1028d0"
+  },
+  "b2-55-register-summary/exercises/2/explanation": {
+    "text": "Le résumé est au présent et sans avis.",
+    "source": "e1b9c2ee"
+  },
+  "b2-55-register-summary/exercises/2/prompt": {
+    "text": "Quelle phrase convient à un résumé ?",
+    "source": "0dfc916b"
+  },
+  "b2-55-register-summary/exercises/3/explanation": {
+    "text": "L’expression : [[eine Meinung vertreten]].",
+    "source": "dad7b367"
+  },
+  "b2-55-register-summary/exercises/3/translation": {
+    "text": "L’autrice défend une opinion claire.",
+    "source": "e65b9203"
+  },
+  "b2-55-register-summary/exercises/4/explanation": {
+    "text": "La transformation : [[weil → wegen]] + Genitiv.",
+    "source": "65d1a595"
+  },
+  "b2-55-register-summary/exercises/4/prompt": {
+    "text": "Transforme en style nominal : [[Weil sie krank ist, … → ___ ihrer Krankheit …]]",
+    "source": "e73768f8"
+  },
+  "b2-55-register-summary/quiz/0/prompt": {
+    "text": "Quel est le mot familier ?",
+    "source": "4aa99256"
+  },
+  "b2-55-register-summary/quiz/1/translation": {
+    "text": "L’article parle de l’éducation.",
+    "source": "da3a50e0"
+  },
+  "b2-55-register-summary/quiz/2/answer": {
+    "text": "notre avis personnel",
+    "source": "ae8ab0d0"
+  },
+  "b2-55-register-summary/quiz/2/distractors/0": {
+    "text": "l’idée principale",
+    "source": "6944023d"
+  },
+  "b2-55-register-summary/quiz/2/distractors/1": {
+    "text": "le sujet du texte",
+    "source": "6ad833ba"
+  },
+  "b2-55-register-summary/quiz/2/prompt": {
+    "text": "Qu’est-ce qu’on n’écrit pas dans un résumé ?",
+    "source": "1f2a44cf"
+  },
+  "b2-55-register-summary/quiz/3/prompt": {
+    "text": "Transforme en Nominalstil :",
+    "source": "d79d5988"
+  },
+  "b2-55-register-summary/quiz/4/translation": {
+    "text": "Le problème est facile à résoudre.",
+    "source": "f86c5213"
+  },
+  "b2-55-register-summary/sections/0/body": {
+    "text": "On choisit le mot selon la situation : familier → courant → soutenu :",
+    "source": "b6015dc1"
+  },
+  "b2-55-register-summary/sections/0/phrases/0/translation": {
+    "text": "recevoir, avoir (familier → courant → soutenu)",
+    "source": "e0f01161"
+  },
+  "b2-55-register-summary/sections/0/phrases/1/translation": {
+    "text": "J’ai eu ton colis. (familier)",
+    "source": "0a4feee4"
+  },
+  "b2-55-register-summary/sections/0/phrases/2/translation": {
+    "text": "Nous avons bien reçu votre lettre. (soutenu)",
+    "source": "a13cb8f8"
+  },
+  "b2-55-register-summary/sections/0/title": {
+    "text": "Un même sens, des styles différents",
+    "source": "85f808c5"
+  },
+  "b2-55-register-summary/sections/1/body": {
+    "text": "Au présent (Präsens), avec nos propres mots, sans avis ni petits détails :",
+    "source": "0214d7ad"
+  },
+  "b2-55-register-summary/sections/1/phrases/0/translation": {
+    "text": "Le texte parle du travail dans l’avenir.",
+    "source": "9cf46c14"
+  },
+  "b2-55-register-summary/sections/1/phrases/1/translation": {
+    "text": "L’auteur est d’avis que nous devrions moins travailler.",
+    "source": "d177694d"
+  },
+  "b2-55-register-summary/sections/1/title": {
+    "text": "Le résumé",
+    "source": "0c19e7fc"
+  },
+  "b2-55-register-summary/sections/2/body": {
+    "text": "La phrase avec un verbe est plus simple à l’oral, et le style nominal convient aux textes officiels (unité 5) :",
+    "source": "8b8c6673"
+  },
+  "b2-55-register-summary/sections/2/phrases/0/translation": {
+    "text": "Comme il pleuvait beaucoup, le cours a été annulé.",
+    "source": "9a817011"
+  },
+  "b2-55-register-summary/sections/2/phrases/1/translation": {
+    "text": "En raison de fortes pluies, le cours a été annulé.",
+    "source": "c1a849b2"
+  },
+  "b2-55-register-summary/sections/2/title": {
+    "text": "Verbalstil et Nominalstil",
+    "source": "0b0ddfda"
+  },
+  "b2-55-register-summary/sections/3/body": {
+    "text": "Le même sens avec des formes apprises en B2 :",
+    "source": "798b8109"
+  },
+  "b2-55-register-summary/sections/3/phrases/0/translation": {
+    "text": "On peut facilement expliquer cela.",
+    "source": "13163e5e"
+  },
+  "b2-55-register-summary/sections/3/phrases/1/translation": {
+    "text": "On dit qu’il est malade.",
+    "source": "af9cf417"
+  },
+  "b2-55-register-summary/sections/3/title": {
+    "text": "Révision du niveau",
+    "source": "ca7fca8d"
+  },
+  "b2-55-register-summary/support/0/explanation": {
+    "text": "[[loslegen]] et [[losgehen]] appartiennent à la langue familière.",
+    "source": "fbb04ec2"
+  },
+  "b2-55-register-summary/support/0/prompt": {
+    "text": "Quel est le mot le plus soutenu ?",
+    "source": "102aab06"
+  },
+  "b2-55-register-summary/support/1/answer": {
+    "text": "à une administration ou à une entreprise",
+    "source": "acdeef7a"
+  },
+  "b2-55-register-summary/support/1/distractors/0": {
+    "text": "à un ami",
+    "source": "c8110132"
+  },
+  "b2-55-register-summary/support/1/distractors/1": {
+    "text": "à un petit frère",
+    "source": "103e1918"
+  },
+  "b2-55-register-summary/support/1/explanation": {
+    "text": "[[hiermit]] et [[mitteilen]] appartiennent au style officiel.",
+    "source": "baef8515"
+  },
+  "b2-55-register-summary/support/1/prompt": {
+    "text": "À qui écrit-on cette phrase ?",
+    "source": "3f7a0747"
+  },
+  "b2-55-register-summary/support/10/explanation": {
+    "text": "Une raison volontaire avec un nom : [[aus Freundschaft]].",
+    "source": "ae487ed4"
+  },
+  "b2-55-register-summary/support/10/translation": {
+    "text": "Nous aidons parce que nous sommes amis. → Nous aidons par amitié.",
+    "source": "84d32d4a"
+  },
+  "b2-55-register-summary/support/11/explanation": {
+    "text": "[[sollen]] pour rapporter ce qu’on dit (leçon 16).",
+    "source": "224d7f46"
+  },
+  "b2-55-register-summary/support/11/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-55-register-summary/support/12/explanation": {
+    "text": "[[sein + zu]] : un sens Passiv avec une obligation (leçon 7).",
+    "source": "a78bec9b"
+  },
+  "b2-55-register-summary/support/12/translation": {
+    "text": "Les règles doivent être respectées.",
+    "source": "962249ea"
+  },
+  "b2-55-register-summary/support/13/explanation": {
+    "text": "Le Partizip II comme épithète élargie (leçon 27).",
+    "source": "ad153547"
+  },
+  "b2-55-register-summary/support/13/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-55-register-summary/support/14/explanation": {
+    "text": "[[als ob]] avec le Konjunktiv II (leçon 19).",
+    "source": "e96c1e1a"
+  },
+  "b2-55-register-summary/support/14/translation": {
+    "text": "Il fait comme s’il savait tout.",
+    "source": "49841e42"
+  },
+  "b2-55-register-summary/support/2/explanation": {
+    "text": "[[kriegen]] et [[du]] appartiennent à la langue familière.",
+    "source": "855b149c"
+  },
+  "b2-55-register-summary/support/2/prompt": {
+    "text": "Transforme en style familier :",
+    "source": "d6d585da"
+  },
+  "b2-55-register-summary/support/3/explanation": {
+    "text": "Le mot qui convient à toutes les situations : [[bekommen]].",
+    "source": "1a8f93ab"
+  },
+  "b2-55-register-summary/support/3/prompt": {
+    "text": "Écris le verbe courant (ni familier, ni soutenu) : [[kriegen / ___ / erhalten]]",
+    "source": "21c20be4"
+  },
+  "b2-55-register-summary/support/4/explanation": {
+    "text": "Le même sens, [[handeln von]] + Dativ : [[einem alten Lehrer]].",
+    "source": "e14e2e4b"
+  },
+  "b2-55-register-summary/support/4/translation": {
+    "text": "Le texte parle d’un vieux professeur.",
+    "source": "d1ad88fe"
+  },
+  "b2-55-register-summary/support/5/explanation": {
+    "text": "On écrit le résumé au présent, même si le texte est au passé.",
+    "source": "145aeda9"
+  },
+  "b2-55-register-summary/support/5/prompt": {
+    "text": "À quel temps écrit-on un résumé ?",
+    "source": "1faa34aa"
+  },
+  "b2-55-register-summary/support/6/explanation": {
+    "text": "L’expression : [[die Meinung vertreten]].",
+    "source": "4e28d150"
+  },
+  "b2-55-register-summary/support/6/translation": {
+    "text": "L’auteur est d’avis que la lecture rend intelligent.",
+    "source": "4a57ef4f"
+  },
+  "b2-55-register-summary/support/7/explanation": {
+    "text": "Le verbe avec sa préposition : [[handeln von]].",
+    "source": "3c5c6ef8"
+  },
+  "b2-55-register-summary/support/7/prompt": {
+    "text": "Complète avec une préposition : [[Der Bericht handelt ___ einem Unfall.]]",
+    "source": "8a585333"
+  },
+  "b2-55-register-summary/support/8/explanation": {
+    "text": "Le sens est dans un nom avec une préposition, pas dans une subordonnée.",
+    "source": "612b48ef"
+  },
+  "b2-55-register-summary/support/8/prompt": {
+    "text": "Quelle phrase est en Nominalstil ?",
+    "source": "a7c09ac9"
+  },
+  "b2-55-register-summary/support/9/explanation": {
+    "text": "On transforme ainsi : [[bei → wenn]].",
+    "source": "61dcbc43"
+  },
+  "b2-55-register-summary/support/9/prompt": {
+    "text": "Transforme en Verbalstil :",
+    "source": "66c0ad1c"
+  },
+  "b2-55-register-summary/title": {
+    "text": "Le style, le résumé et la révision du niveau",
+    "source": "8a258d3e"
+  },
+  "word/bildungsfern/exampleTranslation": {
+    "text": "Le projet aide des enfants de familles peu instruites.",
+    "source": "7e3176a0"
+  },
+  "word/bildungsfern/meaning": {
+    "text": "éloigné du monde de l’école, peu instruit (milieu)",
+    "source": "054e9733"
+  },
+  "word/das Fachwissen/exampleTranslation": {
+    "text": "Ce travail demande beaucoup de connaissances spécialisées.",
+    "source": "b326671a"
+  },
+  "word/das Fachwissen/meaning": {
+    "text": "les connaissances spécialisées",
+    "source": "ff46a121"
+  },
+  "word/der Bildungsweg/exampleTranslation": {
+    "text": "Chacun a un parcours différent.",
+    "source": "b5654be4"
+  },
+  "word/der Bildungsweg/meaning": {
+    "text": "le parcours scolaire, la formation suivie",
+    "source": "9d721916"
+  },
+  "word/der Lernerfolg/exampleTranslation": {
+    "text": "Des pauses régulières améliorent les progrès.",
+    "source": "0783a2a2"
+  },
+  "word/der Lernerfolg/meaning": {
+    "text": "les progrès (dans l’apprentissage)",
+    "source": "7f22972e"
+  },
+  "word/der Stil/exampleTranslation": {
+    "text": "J’aime le style de cet auteur.",
+    "source": "4a78468f"
+  },
+  "word/der Stil/meaning": {
+    "text": "le style",
+    "source": "ca2a7049"
+  },
+  "word/die Allgemeinbildung/exampleTranslation": {
+    "text": "Ce quiz teste la culture générale.",
+    "source": "847f214d"
+  },
+  "word/die Allgemeinbildung/meaning": {
+    "text": "la culture générale",
+    "source": "ff5ecef0"
+  },
+  "word/die Erwachsenenbildung/exampleTranslation": {
+    "text": "Ma tante travaille dans la formation pour adultes.",
+    "source": "d716ee91"
+  },
+  "word/die Erwachsenenbildung/meaning": {
+    "text": "la formation pour adultes",
+    "source": "0947aea2"
+  },
+  "word/die Fortbildung/exampleTranslation": {
+    "text": "La formation a lieu en ligne.",
+    "source": "19e04d44"
+  },
+  "word/die Fortbildung/meaning": {
+    "text": "le stage de formation, la formation continue",
+    "source": "baad7a4a"
+  },
+  "word/die Zusammenfassung/exampleTranslation": {
+    "text": "Écrivez un résumé de l’article !",
+    "source": "e766b057"
+  },
+  "word/die Zusammenfassung/meaning": {
+    "text": "le résumé",
+    "source": "be79bc11"
+  },
+  "word/gehoben/exampleTranslation": {
+    "text": "Dans son discours, il a utilisé une langue soutenue.",
+    "source": "85b14deb"
+  },
+  "word/gehoben/meaning": {
+    "text": "soutenu, élevé (style)",
+    "source": "165d1c82"
+  },
+  "word/lebenslang/exampleTranslation": {
+    "text": "Apprendre toute sa vie garde l’esprit en forme.",
+    "source": "e4c88073"
+  },
+  "word/lebenslang/meaning": {
+    "text": "tout au long de la vie, à vie",
+    "source": "7fa601a2"
+  },
+  "word/sich fortbilden/exampleTranslation": {
+    "text": "Les médecins doivent se former régulièrement.",
+    "source": "f8ca557c"
+  },
+  "word/sich fortbilden/meaning": {
+    "text": "se former, suivre une formation continue",
+    "source": "6b3f3539"
+  },
+  "word/stilistisch/exampleTranslation": {
+    "text": "Du point de vue du style, le texte est très bon.",
+    "source": "aa97a4e1"
+  },
+  "word/stilistisch/meaning": {
+    "text": "du point de vue du style",
+    "source": "891f31c7"
+  },
+  "word/wiedergeben/exampleTranslation": {
+    "text": "Restituez le contenu avec vos propres mots !",
+    "source": "cc376942"
+  },
+  "word/wiedergeben/meaning": {
+    "text": "rapporter, restituer (un contenu)",
+    "source": "76e130ce"
+  },
+  "word/zusammenfassen/exampleTranslation": {
+    "text": "Pouvez-vous résumer cela brièvement, s’il vous plaît ?",
+    "source": "2040a574"
+  },
+  "word/zusammenfassen/meaning": {
+    "text": "résumer",
+    "source": "c0d3b97c"
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "b2-44-concessive-conditional/examples/0/translation": {
+    "text": "Même si tu es fatigué, tu dois encore étudier.",
+    "source": "9a55e64b"
+  },
+  "b2-44-concessive-conditional/examples/1/translation": {
+    "text": "Qui que ce soit au téléphone, je ne suis pas là.",
+    "source": "2e258302"
+  },
+  "b2-44-concessive-conditional/examples/2/translation": {
+    "text": "Il a eu beau s’efforcer, il n’y est pas arrivé.",
+    "source": "8f03080d"
+  },
+  "b2-44-concessive-conditional/examples/3/translation": {
+    "text": "Même si nous perdons, nous n’abandonnons pas.",
+    "source": "b03f65fa"
+  },
+  "b2-44-concessive-conditional/examples/4/translation": {
+    "text": "Quoi qu’il arrive, je t’aide.",
+    "source": "718a7717"
+  },
+  "b2-44-concessive-conditional/exercises/0/explanation": {
+    "text": "La condition ne change pas le résultat : [[selbst wenn]].",
+    "source": "489f4330"
+  },
+  "b2-44-concessive-conditional/exercises/0/translation": {
+    "text": "Même s’il s’excuse, je reste fâché.",
+    "source": "6c098a32"
+  },
+  "b2-44-concessive-conditional/exercises/1/explanation": {
+    "text": "« Si … que » : [[wie … auch]].",
+    "source": "79c17108"
+  },
+  "b2-44-concessive-conditional/exercises/1/translation": {
+    "text": "Si difficile que ce soit, j’y arriverai.",
+    "source": "e1d5da99"
+  },
+  "b2-44-concessive-conditional/exercises/2/explanation": {
+    "text": "Après « quoi que », la principale garde son ordre normal.",
+    "source": "0eda3814"
+  },
+  "b2-44-concessive-conditional/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-44-concessive-conditional/exercises/3/explanation": {
+    "text": "Après la phrase avec [[auch wenn]], le verbe [[gehen]] vient tout de suite.",
+    "source": "654a76f7"
+  },
+  "b2-44-concessive-conditional/exercises/3/translation": {
+    "text": "Même s’il fait froid, nous sortons.",
+    "source": "d33a922b"
+  },
+  "b2-44-concessive-conditional/exercises/4/explanation": {
+    "text": "L’expression : [[egal, ob … oder nicht]].",
+    "source": "20c828d2"
+  },
+  "b2-44-concessive-conditional/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[___, ob du kommst oder nicht, ich gehe hin.]] (peu importe)",
+    "source": "9b23f329"
+  },
+  "b2-44-concessive-conditional/quiz/0/translation": {
+    "text": "Je viens, même si je ne peux rester qu’un moment.",
+    "source": "7e0cdf3a"
+  },
+  "b2-44-concessive-conditional/quiz/1/prompt": {
+    "text": "Il pleut vraiment en ce moment. Quel mot convient ?",
+    "source": "cfd71307"
+  },
+  "b2-44-concessive-conditional/quiz/2/translation": {
+    "text": "Où que tu sois, je te trouverai.",
+    "source": "39a0576b"
+  },
+  "b2-44-concessive-conditional/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-44-concessive-conditional/quiz/4/translation": {
+    "text": "Même si nous perdons, nous ferons la fête.",
+    "source": "8392b7b1"
+  },
+  "b2-44-concessive-conditional/sections/0/body": {
+    "text": "La condition ne change pas le résultat. Le verbe est à la fin :",
+    "source": "e77f06ab"
+  },
+  "b2-44-concessive-conditional/sections/0/phrases/0/translation": {
+    "text": "Même s’il pleut, je vais courir.",
+    "source": "9a636f16"
+  },
+  "b2-44-concessive-conditional/sections/0/phrases/1/translation": {
+    "text": "Je continue, même si c’est difficile.",
+    "source": "f6dd246c"
+  },
+  "b2-44-concessive-conditional/sections/0/title": {
+    "text": "selbst wenn et auch wenn = même si",
+    "source": "2411cab0"
+  },
+  "b2-44-concessive-conditional/sections/1/body": {
+    "text": "[[obwohl]] : la chose est réelle. [[selbst wenn]] : la chose est possible ou imaginée :",
+    "source": "a6c2659e"
+  },
+  "b2-44-concessive-conditional/sections/1/phrases/0/translation": {
+    "text": "J’y vais bien qu’il pleuve. (il pleut en ce moment)",
+    "source": "25bcdbf5"
+  },
+  "b2-44-concessive-conditional/sections/1/phrases/1/translation": {
+    "text": "Même s’il pleuvait, j’irais. (imaginé)",
+    "source": "ed75127d"
+  },
+  "b2-44-concessive-conditional/sections/1/title": {
+    "text": "selbst wenn ou obwohl ?",
+    "source": "c66a90b7"
+  },
+  "b2-44-concessive-conditional/sections/2/body": {
+    "text": "[[wie … auch]] · [[was … auch]] · [[wer … auch]] · [[wo … auch]], avec le verbe à la fin :",
+    "source": "c4f16fa1"
+  },
+  "b2-44-concessive-conditional/sections/2/phrases/0/translation": {
+    "text": "Quoi que tu dises, je ne te crois pas.",
+    "source": "7bc1cbac"
+  },
+  "b2-44-concessive-conditional/sections/2/phrases/1/translation": {
+    "text": "Où qu’il soit, il m’appelle tous les jours.",
+    "source": "630fd0d6"
+  },
+  "b2-44-concessive-conditional/sections/2/title": {
+    "text": "Quoi que, où que : mot interrogatif + auch (immer)",
+    "source": "3493a4ae"
+  },
+  "b2-44-concessive-conditional/sections/3/body": {
+    "text": "Après « quoi que » et [[egal, ob]], la principale garde son ordre normal : le sujet, puis le verbe. Après [[selbst wenn]], en revanche, le verbe vient en général tout de suite :",
+    "source": "d3079dc3"
+  },
+  "b2-44-concessive-conditional/sections/3/phrases/0/translation": {
+    "text": "Peu importe le prix, je l’achète.",
+    "source": "e48777d4"
+  },
+  "b2-44-concessive-conditional/sections/3/phrases/1/translation": {
+    "text": "Que ça marche ou non, nous essayons.",
+    "source": "75ec1faa"
+  },
+  "b2-44-concessive-conditional/sections/3/title": {
+    "text": "L’ordre des mots dans la principale",
+    "source": "9f3e52a2"
+  },
+  "b2-44-concessive-conditional/support/0/explanation": {
+    "text": "Une condition imaginée qui ne change pas le résultat : [[selbst wenn]].",
+    "source": "e2be4ea1"
+  },
+  "b2-44-concessive-conditional/support/0/translation": {
+    "text": "Même si j’étais millionnaire, je continuerais à travailler.",
+    "source": "80191196"
+  },
+  "b2-44-concessive-conditional/support/1/explanation": {
+    "text": "Le même sens : [[selbst wenn]] = [[auch wenn]].",
+    "source": "abd59bb2"
+  },
+  "b2-44-concessive-conditional/support/1/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-44-concessive-conditional/support/10/explanation": {
+    "text": "[[was]], puis le sujet, puis [[auch]], avec le verbe à la fin.",
+    "source": "b23daa3f"
+  },
+  "b2-44-concessive-conditional/support/10/translation": {
+    "text": "Quoi que tu cuisines, j’aime ça.",
+    "source": "205481ad"
+  },
+  "b2-44-concessive-conditional/support/11/explanation": {
+    "text": "Après [[egal, wie]], le verbe est à la fin.",
+    "source": "c0870065"
+  },
+  "b2-44-concessive-conditional/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-44-concessive-conditional/support/12/explanation": {
+    "text": "Après [[egal]], l’ordre reste normal : le sujet, puis le verbe.",
+    "source": "0131d409"
+  },
+  "b2-44-concessive-conditional/support/12/translation": {
+    "text": "Quoi qu’il dise, je ne le crois pas.",
+    "source": "aef3487d"
+  },
+  "b2-44-concessive-conditional/support/13/explanation": {
+    "text": "Après la phrase avec [[selbst wenn]], le verbe vient en premier : [[fährt er]].",
+    "source": "ae34a9b5"
+  },
+  "b2-44-concessive-conditional/support/13/translation": {
+    "text": "Même s’il neige, il y va à vélo.",
+    "source": "db720838"
+  },
+  "b2-44-concessive-conditional/support/14/explanation": {
+    "text": "Le verbe [[bin]] à la fin, puis la principale dans son ordre normal.",
+    "source": "1a4a3dd7"
+  },
+  "b2-44-concessive-conditional/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-44-concessive-conditional/support/2/explanation": {
+    "text": "L’expression : [[selbst wenn]].",
+    "source": "ee1ffde5"
+  },
+  "b2-44-concessive-conditional/support/2/prompt": {
+    "text": "Complète avec un seul mot : [[Selbst ___ du recht hast, sag jetzt nichts.]]",
+    "source": "fd296014"
+  },
+  "b2-44-concessive-conditional/support/3/explanation": {
+    "text": "D’abord la principale, puis [[auch wenn]], avec le verbe à la fin.",
+    "source": "75f17e29"
+  },
+  "b2-44-concessive-conditional/support/3/translation": {
+    "text": "Je t’aide, même si je suis fatigué.",
+    "source": "e934d538"
+  },
+  "b2-44-concessive-conditional/support/4/explanation": {
+    "text": "[[obwohl]] avec une chose réelle.",
+    "source": "8db5df2a"
+  },
+  "b2-44-concessive-conditional/support/4/prompt": {
+    "text": "Quelle est la différence ? Quelle phrase veut dire qu’il est vraiment malade ?",
+    "source": "e03bc222"
+  },
+  "b2-44-concessive-conditional/support/5/explanation": {
+    "text": "[[hätte]] et [[käme]] : Konjunktiv II pour l’imaginaire.",
+    "source": "78257799"
+  },
+  "b2-44-concessive-conditional/support/5/prompt": {
+    "text": "Dans quelle phrase y a-t-il une chose imaginée ?",
+    "source": "dba38813"
+  },
+  "b2-44-concessive-conditional/support/6/explanation": {
+    "text": "Il a vraiment révisé : [[obwohl]].",
+    "source": "c71eac62"
+  },
+  "b2-44-concessive-conditional/support/6/translation": {
+    "text": "Il n’a pas réussi le test, bien qu’il ait beaucoup révisé.",
+    "source": "02dc2639"
+  },
+  "b2-44-concessive-conditional/support/7/explanation": {
+    "text": "L’expression : [[wer auch immer]].",
+    "source": "b13f710f"
+  },
+  "b2-44-concessive-conditional/support/7/translation": {
+    "text": "Qui que ce soit qui ait fait ça, il doit s’excuser.",
+    "source": "2cc37d86"
+  },
+  "b2-44-concessive-conditional/support/8/explanation": {
+    "text": "« Quoi qu’il arrive » : le résultat ne change pas.",
+    "source": "1d7a1880"
+  },
+  "b2-44-concessive-conditional/support/8/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "75a7fa1f"
+  },
+  "b2-44-concessive-conditional/support/9/explanation": {
+    "text": "« Aussi longtemps que cela dure » : [[wie lange … auch]].",
+    "source": "6c684eee"
+  },
+  "b2-44-concessive-conditional/support/9/prompt": {
+    "text": "Complète avec un seul mot : [[Wie lange es ___ dauert, wir warten.]]",
+    "source": "0cbb3739"
+  },
+  "b2-44-concessive-conditional/title": {
+    "text": "Même si et quoi que : selbst wenn et wie … auch",
+    "source": "5fedd780"
+  },
+  "word/beharrlich/exampleTranslation": {
+    "text": "Celui qui s’entraîne avec persévérance progresse.",
+    "source": "7fc7cfc6"
+  },
+  "word/beharrlich/meaning": {
+    "text": "persévérant, avec persévérance",
+    "source": "e75c9a14"
+  },
+  "word/das Durchhaltevermögen/exampleTranslation": {
+    "text": "Un marathon demande de l’endurance.",
+    "source": "7b8d1765"
+  },
+  "word/das Durchhaltevermögen/meaning": {
+    "text": "l’endurance, la ténacité",
+    "source": "60d34938"
+  },
+  "word/das Hindernis/exampleTranslation": {
+    "text": "Au début, la langue était un grand obstacle.",
+    "source": "4b22e2ff"
+  },
+  "word/das Hindernis/meaning": {
+    "text": "l’obstacle",
+    "source": "3ab8e632"
+  },
+  "word/die Ermutigung/exampleTranslation": {
+    "text": "Quelques mots d’encouragement aident souvent.",
+    "source": "383c6293"
+  },
+  "word/die Ermutigung/meaning": {
+    "text": "l’encouragement",
+    "source": "8fedf2eb"
+  },
+  "word/die Hartnäckigkeit/exampleTranslation": {
+    "text": "À force d’obstination, elle a atteint son but.",
+    "source": "ae507b1f"
+  },
+  "word/die Hartnäckigkeit/meaning": {
+    "text": "l’obstination, la persévérance",
+    "source": "a0768965"
+  },
+  "word/die Niedergeschlagenheit/exampleTranslation": {
+    "text": "Après le match, l’abattement était grand.",
+    "source": "2c3d4308"
+  },
+  "word/die Niedergeschlagenheit/meaning": {
+    "text": "l’abattement",
+    "source": "dbf57b6d"
+  },
+  "word/die Überwindung/exampleTranslation": {
+    "text": "Cet appel m’a demandé un gros effort.",
+    "source": "3c2f07a6"
+  },
+  "word/die Überwindung/meaning": {
+    "text": "l’effort sur soi-même",
+    "source": "9566ad07"
+  },
+  "word/entmutigen/exampleTranslation": {
+    "text": "Ne te laisse pas décourager par une erreur !",
+    "source": "545a81d6"
+  },
+  "word/entmutigen/meaning": {
+    "text": "décourager",
+    "source": "91db1c07"
+  },
+  "word/ermutigen/exampleTranslation": {
+    "text": "Ma professeure m’a encouragé à faire des études.",
+    "source": "cb4c86c4"
+  },
+  "word/ermutigen/meaning": {
+    "text": "encourager (à faire)",
+    "source": "91a96930"
+  },
+  "word/hartnäckig/exampleTranslation": {
+    "text": "Le reporter a continué à poser des questions avec insistance.",
+    "source": "b0b69af3"
+  },
+  "word/hartnäckig/meaning": {
+    "text": "tenace, avec insistance",
+    "source": "c6d631dc"
+  },
+  "word/niedergeschlagen/exampleTranslation": {
+    "text": "Aujourd’hui, il avait l’air très abattu.",
+    "source": "d8268309"
+  },
+  "word/niedergeschlagen/meaning": {
+    "text": "abattu, déprimé",
+    "source": "e1bd40ca"
+  },
+  "word/scheitern/exampleTranslation": {
+    "text": "Beaucoup de petites entreprises échouent la première année.",
+    "source": "d54f8fd1"
+  },
+  "word/scheitern/meaning": {
+    "text": "échouer (personne, projet)",
+    "source": "45bc3722"
+  },
+  "word/selbst wenn/exampleTranslation": {
+    "text": "Même si tu m’en pries, je ne viendrai pas.",
+    "source": "9e86d3c1"
+  },
+  "word/selbst wenn/meaning": {
+    "text": "même si",
+    "source": "54607976"
+  },
+  "word/wie auch immer/exampleTranslation": {
+    "text": "Quoi qu’il en soit, nous devons commencer maintenant.",
+    "source": "18cd8575"
+  },
+  "word/wie auch immer/meaning": {
+    "text": "quoi qu’il en soit",
+    "source": "d39578d0"
+  },
+  "word/überwinden/exampleTranslation": {
+    "text": "Elle a surmonté sa peur de l’eau.",
+    "source": "7a8245ab"
+  },
+  "word/überwinden/meaning": {
+    "text": "surmonter",
+    "source": "6090937f"
+  }
+}

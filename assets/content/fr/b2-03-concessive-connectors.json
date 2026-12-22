@@ -1,6 +1,382 @@
 {
+  "b2-03-concessive-connectors/examples/0/translation": {
+    "text": "Je n’ai pas besoin de nouvelles chaussures, j’en ai pourtant acheté.",
+    "source": "3b44e7d3"
+  },
+  "b2-03-concessive-connectors/examples/1/translation": {
+    "text": "L’appareil est pratique, mais assez bruyant.",
+    "source": "85119114"
+  },
+  "b2-03-concessive-connectors/examples/2/translation": {
+    "text": "Beaucoup de gens connaissent l’entreprise, mais peu y achètent.",
+    "source": "2b9b0f7f"
+  },
+  "b2-03-concessive-connectors/examples/3/translation": {
+    "text": "L’annonce était grande. Elle n’a cependant eu aucun succès.",
+    "source": "c517257b"
+  },
+  "b2-03-concessive-connectors/examples/4/translation": {
+    "text": "Il avait peu d’argent. Pourtant, il aidait tout le monde.",
+    "source": "bf5a9591"
+  },
+  "b2-03-concessive-connectors/exercises/0/explanation": {
+    "text": "Un résultat inattendu, avec le verbe [[habe]] juste après : [[dennoch]].",
+    "source": "56effe2c"
+  },
+  "b2-03-concessive-connectors/exercises/0/translation": {
+    "text": "Le pull n’était pas bon marché. Je l’ai pris quand même.",
+    "source": "15188f79"
+  },
+  "b2-03-concessive-connectors/exercises/1/explanation": {
+    "text": "[[dennoch]] en première position, et le verbe en deuxième.",
+    "source": "cb1002cc"
+  },
+  "b2-03-concessive-connectors/exercises/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-03-concessive-connectors/exercises/2/explanation": {
+    "text": "Un défaut qui nuance le compliment, avec le verbe [[ist]] juste après : [[allerdings]].",
+    "source": "47589bc9"
+  },
+  "b2-03-concessive-connectors/exercises/2/translation": {
+    "text": "La veste est jolie, mais elle est trop grande pour moi.",
+    "source": "3bf78202"
+  },
+  "b2-03-concessive-connectors/exercises/3/explanation": {
+    "text": "Après [[jedoch]] en tête de phrase vient le verbe [[kennt]].",
+    "source": "fae72a45"
+  },
+  "b2-03-concessive-connectors/exercises/3/translation": {
+    "text": "Le produit est bon, mais personne ne le connaît.",
+    "source": "ca364ee8"
+  },
+  "b2-03-concessive-connectors/exercises/4/explanation": {
+    "text": "[[dennoch]] = [[trotzdem]], et le verbe vient juste après.",
+    "source": "359be79b"
+  },
+  "b2-03-concessive-connectors/exercises/4/prompt": {
+    "text": "Complète : [[Er ist krank, ___ geht er zur Arbeit.]] (pourtant, mot soutenu qui commence par [[d]])",
+    "source": "fdcc0c72"
+  },
+  "b2-03-concessive-connectors/quiz/0/translation": {
+    "text": "La publicité est bête. Elle marche pourtant.",
+    "source": "9eff3fc4"
+  },
+  "b2-03-concessive-connectors/quiz/1/translation": {
+    "text": "L’hôtel est bon marché, mais il est loin de la plage.",
+    "source": "024a247a"
+  },
+  "b2-03-concessive-connectors/quiz/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-03-concessive-connectors/quiz/3/translation": {
+    "text": "Il est tard, elle continue pourtant à travailler.",
+    "source": "fbf4107a"
+  },
+  "b2-03-concessive-connectors/quiz/4/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-03-concessive-connectors/sections/0/body": {
+    "text": "[[dennoch]] veut dire [[trotzdem]], en plus soutenu. Il exprime un résultat inattendu. S’il est en tête de phrase, le verbe vient juste après :",
+    "source": "de5e125b"
+  },
+  "b2-03-concessive-connectors/sections/0/phrases/0/translation": {
+    "text": "Le portable est cher. Pourtant, beaucoup de gens l’achètent.",
+    "source": "fe42de5d"
+  },
+  "b2-03-concessive-connectors/sections/0/title": {
+    "text": "Le mot dennoch",
+    "source": "38beab2e"
+  },
+  "b2-03-concessive-connectors/sections/1/body": {
+    "text": "[[allerdings]] (mais, toutefois) apporte une réserve : ce qu’on a dit est vrai, mais il y a un défaut ou une condition :",
+    "source": "93cbb66f"
+  },
+  "b2-03-concessive-connectors/sections/1/phrases/0/translation": {
+    "text": "L’offre est bonne, mais elle n’est valable qu’aujourd’hui.",
+    "source": "08f46367"
+  },
+  "b2-03-concessive-connectors/sections/1/title": {
+    "text": "Le mot allerdings",
+    "source": "c3b54dda"
+  },
+  "b2-03-concessive-connectors/sections/2/body": {
+    "text": "[[jedoch]] est comme [[aber]], mais plus soutenu. Il se place en tête de phrase ou au milieu, après le verbe :",
+    "source": "2f38f77e"
+  },
+  "b2-03-concessive-connectors/sections/2/phrases/0/translation": {
+    "text": "La publicité est drôle, mais tout le monde ne la comprend pas.",
+    "source": "5075a0fe"
+  },
+  "b2-03-concessive-connectors/sections/2/phrases/1/translation": {
+    "text": "La publicité est drôle. Cependant, tout le monde ne la comprend pas.",
+    "source": "cde78186"
+  },
+  "b2-03-concessive-connectors/sections/2/title": {
+    "text": "Le mot jedoch",
+    "source": "1c0546b8"
+  },
+  "b2-03-concessive-connectors/sections/3/body": {
+    "text": "[[obwohl]] introduit une subordonnée, avec le verbe à la fin. [[dennoch]], lui, se trouve dans une principale, dans la seconde partie :",
+    "source": "77aa2b9d"
+  },
+  "b2-03-concessive-connectors/sections/3/phrases/0/translation": {
+    "text": "Bien que ce soit cher, je l’achète.",
+    "source": "14ce2e13"
+  },
+  "b2-03-concessive-connectors/sections/3/phrases/1/translation": {
+    "text": "C’est cher, je l’achète quand même.",
+    "source": "2d7c3366"
+  },
+  "b2-03-concessive-connectors/sections/3/title": {
+    "text": "À ne pas confondre avec obwohl",
+    "source": "36499a50"
+  },
+  "b2-03-concessive-connectors/support/0/explanation": {
+    "text": "Après une défaite, on ne s’attend pas à une belle journée : [[dennoch]].",
+    "source": "65ca8082"
+  },
+  "b2-03-concessive-connectors/support/0/translation": {
+    "text": "Nous avons perdu. C’était quand même une belle journée.",
+    "source": "b68e04a4"
+  },
+  "b2-03-concessive-connectors/support/1/explanation": {
+    "text": "[[dennoch]] et [[trotzdem]] ont le même sens : pourtant, malgré cela.",
+    "source": "eeac8eaf"
+  },
+  "b2-03-concessive-connectors/support/1/prompt": {
+    "text": "Quel mot a le même sens que [[dennoch]] ?",
+    "source": "afa32947"
+  },
+  "b2-03-concessive-connectors/support/10/explanation": {
+    "text": "Ici, [[jedoch]] vient après le verbe conjugué [[hat]].",
+    "source": "bf357688"
+  },
+  "b2-03-concessive-connectors/support/10/translation": {
+    "text": "Elle n’a cependant pas répondu.",
+    "source": "144eef43"
+  },
+  "b2-03-concessive-connectors/support/11/explanation": {
+    "text": "Quand [[jedoch]] est en première position, le verbe vient juste après.",
+    "source": "a008ac7f"
+  },
+  "b2-03-concessive-connectors/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-03-concessive-connectors/support/12/explanation": {
+    "text": "Le verbe [[ist]] est à la fin, c’est donc une subordonnée : [[obwohl]].",
+    "source": "db0fe64b"
+  },
+  "b2-03-concessive-connectors/support/12/translation": {
+    "text": "Bien que l’offre soit bonne, je n’achète rien.",
+    "source": "b8c27499"
+  },
+  "b2-03-concessive-connectors/support/13/explanation": {
+    "text": "Le verbe conjugué avec [[es]], juste après [[dennoch]] : [[hat]].",
+    "source": "f0655716"
+  },
+  "b2-03-concessive-connectors/support/13/prompt": {
+    "text": "Complète : [[Das Essen war kalt, dennoch ___ es uns geschmeckt.]] (l’auxiliaire [[haben]])",
+    "source": "a5689272"
+  },
+  "b2-03-concessive-connectors/support/14/explanation": {
+    "text": "[[dennoch]] en premier, puis le verbe, puis le sujet.",
+    "source": "ed2b46a5"
+  },
+  "b2-03-concessive-connectors/support/14/translation": {
+    "text": "Il reste pourtant toujours aimable.",
+    "source": "d7f60b65"
+  },
+  "b2-03-concessive-connectors/support/2/explanation": {
+    "text": "Le verbe [[fliegt]] juste après [[dennoch]].",
+    "source": "1719c726"
+  },
+  "b2-03-concessive-connectors/support/2/translation": {
+    "text": "Elle a peur, elle prend pourtant l’avion.",
+    "source": "da9d8e26"
+  },
+  "b2-03-concessive-connectors/support/3/explanation": {
+    "text": "Quand on est fatigué, on ne s’attend pas à ce qu’il étudie : [[dennoch]].",
+    "source": "f6bbc259"
+  },
+  "b2-03-concessive-connectors/support/3/prompt": {
+    "text": "Quelle phrase exprime un résultat inattendu ?",
+    "source": "c7f137e6"
+  },
+  "b2-03-concessive-connectors/support/4/explanation": {
+    "text": "Le verbe vient juste après, et le sens est une réserve : [[allerdings]].",
+    "source": "9ff1c294"
+  },
+  "b2-03-concessive-connectors/support/4/translation": {
+    "text": "Le film est captivant, mais il dure trois heures.",
+    "source": "f78fff65"
+  },
+  "b2-03-concessive-connectors/support/5/explanation": {
+    "text": "La consommation d’essence est un défaut qui nuance le compliment.",
+    "source": "e1d98da2"
+  },
+  "b2-03-concessive-connectors/support/5/prompt": {
+    "text": "À quoi sert [[allerdings]] ?",
+    "source": "3f1a9d69"
+  },
+  "b2-03-concessive-connectors/support/6/explanation": {
+    "text": "[[allerdings]] en première position, puis le verbe [[habe]].",
+    "source": "42c60c05"
+  },
+  "b2-03-concessive-connectors/support/6/translation": {
+    "text": "Mais je n’ai pas le temps.",
+    "source": "0ea2fe7a"
+  },
+  "b2-03-concessive-connectors/support/7/explanation": {
+    "text": "Le verbe [[findet]] vient juste après, c’est donc une principale : [[jedoch]].",
+    "source": "9c52bf48"
+  },
+  "b2-03-concessive-connectors/support/7/translation": {
+    "text": "Le magasin est petit, mais on y trouve de tout.",
+    "source": "1b59441d"
+  },
+  "b2-03-concessive-connectors/support/8/explanation": {
+    "text": "[[jedoch]] = [[aber]] dans un style soutenu.",
+    "source": "cd0ba676"
+  },
+  "b2-03-concessive-connectors/support/8/prompt": {
+    "text": "Quel mot a le même sens que [[jedoch]] ?",
+    "source": "3b4e2f85"
+  },
+  "b2-03-concessive-connectors/support/9/explanation": {
+    "text": "[[jedoch]] peut se placer au milieu de la phrase, après le verbe.",
+    "source": "ddea1fc2"
+  },
+  "b2-03-concessive-connectors/support/9/prompt": {
+    "text": "Complète : [[Das klingt gut. Es ist ___ nicht wahr.]] (cependant, mot soutenu qui commence par [[j]])",
+    "source": "a96b1d3b"
+  },
   "b2-03-concessive-connectors/title": {
     "text": "L’opposition : dennoch, allerdings et jedoch",
     "source": "ce19b7b3"
+  },
+  "word/allerdings/exampleTranslation": {
+    "text": "Je viens volontiers, mais pas avant huit heures.",
+    "source": "6878c4d0"
+  },
+  "word/allerdings/meaning": {
+    "text": "toutefois, mais (réserve)",
+    "source": "aae32709"
+  },
+  "word/anpreisen/exampleTranslation": {
+    "text": "Au marché, les vendeurs vantent leurs fruits à haute voix.",
+    "source": "c1fac413"
+  },
+  "word/anpreisen/meaning": {
+    "text": "vanter (une marchandise)",
+    "source": "d41354c2"
+  },
+  "word/beeinflussen/exampleTranslation": {
+    "text": "La publicité peut nous influencer sans que nous le remarquions.",
+    "source": "67f80fa1"
+  },
+  "word/beeinflussen/meaning": {
+    "text": "influencer",
+    "source": "aab393af"
+  },
+  "word/dennoch/exampleTranslation": {
+    "text": "C’était dangereux, il a pourtant sauté dans l’eau.",
+    "source": "b0dee1aa"
+  },
+  "word/dennoch/meaning": {
+    "text": "pourtant, malgré cela",
+    "source": "0467102a"
+  },
+  "word/der Markenname/exampleTranslation": {
+    "text": "Le nom de la marque est écrit en grand sur le sac.",
+    "source": "b85d9fe2"
+  },
+  "word/der Markenname/meaning": {
+    "text": "le nom de marque",
+    "source": "3ea646c2"
+  },
+  "word/der Slogan/exampleTranslation": {
+    "text": "Tous les enfants connaissent ce slogan.",
+    "source": "f64c3791"
+  },
+  "word/der Slogan/meaning": {
+    "text": "le slogan",
+    "source": "360ebde0"
+  },
+  "word/der Werbespot/exampleTranslation": {
+    "text": "Le spot ne dure que vingt secondes.",
+    "source": "aca3ed3f"
+  },
+  "word/der Werbespot/meaning": {
+    "text": "le spot publicitaire",
+    "source": "b04bc8b5"
+  },
+  "word/die Kaufentscheidung/exampleTranslation": {
+    "text": "Le prix est important dans la décision d’achat.",
+    "source": "2bbda528"
+  },
+  "word/die Kaufentscheidung/meaning": {
+    "text": "la décision d’achat",
+    "source": "a3685a20"
+  },
+  "word/die Werbekampagne/exampleTranslation": {
+    "text": "La campagne publicitaire a coûté un million d’euros.",
+    "source": "38d82346"
+  },
+  "word/die Werbekampagne/meaning": {
+    "text": "la campagne publicitaire",
+    "source": "665c3be9"
+  },
+  "word/die Zielgruppe/exampleTranslation": {
+    "text": "Le public cible de cette revue, ce sont les jeunes parents.",
+    "source": "b0f99b8a"
+  },
+  "word/die Zielgruppe/meaning": {
+    "text": "le public cible, le groupe cible",
+    "source": "812151a7"
+  },
+  "word/irreführend/exampleTranslation": {
+    "text": "L’image sur l’emballage est trompeuse.",
+    "source": "ff7a3584"
+  },
+  "word/irreführend/meaning": {
+    "text": "trompeur",
+    "source": "bd0d46d6"
+  },
+  "word/jedoch/exampleTranslation": {
+    "text": "Le plan était bon, mais l’argent manquait.",
+    "source": "68a44195"
+  },
+  "word/jedoch/meaning": {
+    "text": "cependant (soutenu)",
+    "source": "047628f5"
+  },
+  "word/verlocken/exampleTranslation": {
+    "text": "Les couleurs vives donnent envie aux enfants d’acheter.",
+    "source": "5147299e"
+  },
+  "word/verlocken/meaning": {
+    "text": "tenter, attirer",
+    "source": "70c4ce50"
+  },
+  "word/werben/exampleTranslation": {
+    "text": "L’entreprise fait de la publicité pour sa nouvelle boisson.",
+    "source": "162db84f"
+  },
+  "word/werben/meaning": {
+    "text": "faire de la publicité",
+    "source": "3f68fe0d"
+  },
+  "word/übertreiben/exampleTranslation": {
+    "text": "Dans la publicité, on exagère souvent.",
+    "source": "57479a47"
+  },
+  "word/übertreiben/meaning": {
+    "text": "exagérer",
+    "source": "fb29b718"
   }
 }

@@ -1,0 +1,402 @@
+{
+  "b2-31-prefixes-be-ent-er/examples/0/translation": {
+    "text": "Veuillez justifier votre réponse.",
+    "source": "7afa4394"
+  },
+  "b2-31-prefixes-be-ent-er/examples/1/translation": {
+    "text": "Le nouveau programme facilite le travail des employés.",
+    "source": "357706b7"
+  },
+  "b2-31-prefixes-be-ent-er/examples/2/translation": {
+    "text": "Elle a établi une liste hier.",
+    "source": "322c57df"
+  },
+  "b2-31-prefixes-be-ent-er/examples/3/translation": {
+    "text": "On lui a retiré son permis de conduire.",
+    "source": "245fa890"
+  },
+  "b2-31-prefixes-be-ent-er/examples/4/translation": {
+    "text": "L’incendie a causé de gros dégâts.",
+    "source": "6b20b3c1"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/0/explanation": {
+    "text": "L’objet [[die E-Mail]] est sans préposition, on utilise donc [[beantworten]].",
+    "source": "9582d36d"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/0/translation": {
+    "text": "Tu peux répondre à l’e-mail, s’il te plaît ?",
+    "source": "2a307af8"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/1/explanation": {
+    "text": "Après [[er-]], il n’y a pas de [[ge-]] : [[erstellt]].",
+    "source": "29e7a8b7"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/1/translation": {
+    "text": "Il a fait le tableau hier.",
+    "source": "4ca2684d"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/2/explanation": {
+    "text": "[[be-]] avec l’Akkusativ, sans préposition.",
+    "source": "bed0fd3a"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/3/explanation": {
+    "text": "[[ist]] en deuxième, et le Partizip II [[entkommen]] à la fin.",
+    "source": "aa05b2ec"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/3/translation": {
+    "text": "Le coupable s’est échappé la nuit dernière.",
+    "source": "1d283562"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/4/explanation": {
+    "text": "Le préfixe [[be-]] est inséparable, donc pas de [[ge-]].",
+    "source": "c4123101"
+  },
+  "b2-31-prefixes-be-ent-er/exercises/4/prompt": {
+    "text": "Écris le Partizip II : [[begründen → sie hat ___]]",
+    "source": "016ff952"
+  },
+  "b2-31-prefixes-be-ent-er/quiz/0/translation": {
+    "text": "Veuillez répondre à toutes les questions par écrit !",
+    "source": "12d5504e"
+  },
+  "b2-31-prefixes-be-ent-er/quiz/1/translation": {
+    "text": "Le chien s’est échappé du jardin.",
+    "source": "6a0075b1"
+  },
+  "b2-31-prefixes-be-ent-er/quiz/2/prompt": {
+    "text": "Quel préfixe indique ici l’éloignement ?",
+    "source": "b9930f26"
+  },
+  "b2-31-prefixes-be-ent-er/quiz/3/prompt": {
+    "text": "Quel verbe exprime un résultat auquel on est parvenu ?",
+    "source": "fcef5bf1"
+  },
+  "b2-31-prefixes-be-ent-er/quiz/4/translation": {
+    "text": "Elle a bien justifié sa décision.",
+    "source": "d5d117dc"
+  },
+  "b2-31-prefixes-be-ent-er/sections/0/body": {
+    "text": "Avec lui, le verbe prend l’Akkusativ sans préposition :",
+    "source": "55b72fa3"
+  },
+  "b2-31-prefixes-be-ent-er/sections/0/phrases/0/translation": {
+    "text": "Je réponds à la question.",
+    "source": "c0fa99a4"
+  },
+  "b2-31-prefixes-be-ent-er/sections/0/phrases/1/translation": {
+    "text": "Il gravit la montagne.",
+    "source": "b56bf64e"
+  },
+  "b2-31-prefixes-be-ent-er/sections/0/title": {
+    "text": "Le préfixe be-",
+    "source": "3cbead94"
+  },
+  "b2-31-prefixes-be-ent-er/sections/1/body": {
+    "text": "Il a deux sens : l’éloignement ou la suppression, et le début :",
+    "source": "885afcfd"
+  },
+  "b2-31-prefixes-be-ent-er/sections/1/phrases/0/translation": {
+    "text": "Le voleur a échappé à la police.",
+    "source": "2dc10055"
+  },
+  "b2-31-prefixes-be-ent-er/sections/1/phrases/1/translation": {
+    "text": "C’est ainsi que naît un nouveau problème.",
+    "source": "1559d2ba"
+  },
+  "b2-31-prefixes-be-ent-er/sections/1/title": {
+    "text": "Le préfixe ent-",
+    "source": "fba12a00"
+  },
+  "b2-31-prefixes-be-ent-er/sections/2/body": {
+    "text": "En général, un résultat auquel on parvient :",
+    "source": "1d102f9e"
+  },
+  "b2-31-prefixes-be-ent-er/sections/2/phrases/0/translation": {
+    "text": "Nous avons atteint l’objectif.",
+    "source": "5f8874c3"
+  },
+  "b2-31-prefixes-be-ent-er/sections/2/phrases/1/translation": {
+    "text": "Qui a inventé le téléphone ?",
+    "source": "cfea060f"
+  },
+  "b2-31-prefixes-be-ent-er/sections/2/title": {
+    "text": "Le préfixe er-",
+    "source": "68d9f726"
+  },
+  "b2-31-prefixes-be-ent-er/sections/3/body": {
+    "text": "Ces préfixes ne se séparent jamais, ils ne sont pas accentués, et le Partizip II est sans [[ge-]]. [[zu]] se place devant le verbe :",
+    "source": "aa8b12aa"
+  },
+  "b2-31-prefixes-be-ent-er/sections/3/phrases/0/translation": {
+    "text": "Elle a répondu à toutes les questions.",
+    "source": "152f15c8"
+  },
+  "b2-31-prefixes-be-ent-er/sections/3/phrases/1/translation": {
+    "text": "Il essaie de soulager l’équipe.",
+    "source": "d62dc398"
+  },
+  "b2-31-prefixes-be-ent-er/sections/3/title": {
+    "text": "Inséparables",
+    "source": "c75b8de7"
+  },
+  "b2-31-prefixes-be-ent-er/support/0/explanation": {
+    "text": "[[betreten]] avec l’Akkusativ sans préposition : entrer dans la pièce.",
+    "source": "b02215c6"
+  },
+  "b2-31-prefixes-be-ent-er/support/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-31-prefixes-be-ent-er/support/1/explanation": {
+    "text": "On transforme ainsi : [[sprechen über → besprechen]] + Akkusativ.",
+    "source": "380eac2c"
+  },
+  "b2-31-prefixes-be-ent-er/support/1/translation": {
+    "text": "Nous parlons du problème.",
+    "source": "f64ca3f1"
+  },
+  "b2-31-prefixes-be-ent-er/support/10/explanation": {
+    "text": "Le Partizip II de [[erwerben]] est [[erworben]].",
+    "source": "3872de38"
+  },
+  "b2-31-prefixes-be-ent-er/support/10/translation": {
+    "text": "L’entreprise a acquis la maison l’an dernier.",
+    "source": "b5780e0a"
+  },
+  "b2-31-prefixes-be-ent-er/support/11/explanation": {
+    "text": "Pas de [[ge-]] avec le préfixe [[er-]].",
+    "source": "906f01e0"
+  },
+  "b2-31-prefixes-be-ent-er/support/11/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-31-prefixes-be-ent-er/support/12/explanation": {
+    "text": "[[be-]] est inséparable : [[bewirkt]].",
+    "source": "6139751d"
+  },
+  "b2-31-prefixes-be-ent-er/support/12/prompt": {
+    "text": "Écris le Partizip II : [[bewirken → das hat viel ___]]",
+    "source": "9cdd29b4"
+  },
+  "b2-31-prefixes-be-ent-er/support/13/explanation": {
+    "text": "Le préfixe ne se sépare pas, [[zu]] se place donc devant tout le verbe.",
+    "source": "27513c85"
+  },
+  "b2-31-prefixes-be-ent-er/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-31-prefixes-be-ent-er/support/14/explanation": {
+    "text": "[[hat]] en deuxième, et le Partizip II [[bewirkt]] à la fin.",
+    "source": "50cacc81"
+  },
+  "b2-31-prefixes-be-ent-er/support/14/translation": {
+    "text": "La discussion n’a servi à rien.",
+    "source": "aa0312bf"
+  },
+  "b2-31-prefixes-be-ent-er/support/2/explanation": {
+    "text": "[[be-]] supprime la préposition : [[beantworten]].",
+    "source": "3780a814"
+  },
+  "b2-31-prefixes-be-ent-er/support/2/prompt": {
+    "text": "Ajoute le bon préfixe et écris l’infinitif : [[auf eine Frage antworten = eine Frage ___]]",
+    "source": "91be48d6"
+  },
+  "b2-31-prefixes-be-ent-er/support/3/explanation": {
+    "text": "L’impératif de politesse : le verbe, puis [[Sie]], puis l’objet.",
+    "source": "c2f212d2"
+  },
+  "b2-31-prefixes-be-ent-er/support/3/translation": {
+    "text": "Veuillez répondre à ma question !",
+    "source": "724fcac7"
+  },
+  "b2-31-prefixes-be-ent-er/support/4/explanation": {
+    "text": "[[entstehen]] = naître, apparaître (un début).",
+    "source": "d88da702"
+  },
+  "b2-31-prefixes-be-ent-er/support/4/translation": {
+    "text": "La pluie a formé un petit lac.",
+    "source": "cf8ab06e"
+  },
+  "b2-31-prefixes-be-ent-er/support/5/explanation": {
+    "text": "[[ent-]] = enlever : [[die Last]], c’est la charge.",
+    "source": "ae847a7d"
+  },
+  "b2-31-prefixes-be-ent-er/support/5/prompt": {
+    "text": "Que veut dire [[entlasten]] ?",
+    "source": "170346c9"
+  },
+  "b2-31-prefixes-be-ent-er/support/6/explanation": {
+    "text": "[[entziehen]] = retirer quelque chose à quelqu’un.",
+    "source": "fbe67a07"
+  },
+  "b2-31-prefixes-be-ent-er/support/6/translation": {
+    "text": "Le médecin veut lui supprimer ce médicament.",
+    "source": "4f659258"
+  },
+  "b2-31-prefixes-be-ent-er/support/7/answer": {
+    "text": "un résultat nouveau",
+    "source": "17e2f9b8"
+  },
+  "b2-31-prefixes-be-ent-er/support/7/distractors/0": {
+    "text": "l’éloignement",
+    "source": "23f672d9"
+  },
+  "b2-31-prefixes-be-ent-er/support/7/distractors/1": {
+    "text": "la répétition",
+    "source": "3dff0a12"
+  },
+  "b2-31-prefixes-be-ent-er/support/7/explanation": {
+    "text": "[[erfinden]] : on parvient à quelque chose de nouveau.",
+    "source": "621a24e0"
+  },
+  "b2-31-prefixes-be-ent-er/support/7/prompt": {
+    "text": "Que veut dire [[er-]] dans cette phrase ?",
+    "source": "05272c3c"
+  },
+  "b2-31-prefixes-be-ent-er/support/8/explanation": {
+    "text": "[[erreichen]] = atteindre un but, avec l’Akkusativ.",
+    "source": "ee54d98d"
+  },
+  "b2-31-prefixes-be-ent-er/support/8/translation": {
+    "text": "Au bout de trois heures, nous avons atteint le sommet.",
+    "source": "7e93a074"
+  },
+  "b2-31-prefixes-be-ent-er/support/9/explanation": {
+    "text": "[[erreichen]], et le Partizip II sans [[ge-]] : [[erreicht]].",
+    "source": "9c2fd8b1"
+  },
+  "b2-31-prefixes-be-ent-er/support/9/prompt": {
+    "text": "Complète avec un verbe qui commence par [[er-]] : [[Nach langer Arbeit haben sie ihr Ziel ___.]] (ils y sont arrivés)",
+    "source": "dcdb1851"
+  },
+  "b2-31-prefixes-be-ent-er/title": {
+    "text": "Les préfixes be-, ent- et er-",
+    "source": "38c3a172"
+  },
+  "word/beantworten/exampleTranslation": {
+    "text": "Pouvez-vous répondre à une de mes questions ?",
+    "source": "1d81a4fd"
+  },
+  "word/beantworten/meaning": {
+    "text": "répondre à (une question)",
+    "source": "306b85c5"
+  },
+  "word/begründen/exampleTranslation": {
+    "text": "Veuillez justifier votre opinion !",
+    "source": "54b91b5a"
+  },
+  "word/begründen/meaning": {
+    "text": "justifier, donner les raisons de",
+    "source": "b2aa995b"
+  },
+  "word/bewirken/exampleTranslation": {
+    "text": "Un sourire peut faire beaucoup.",
+    "source": "7ec968d4"
+  },
+  "word/bewirken/meaning": {
+    "text": "provoquer, avoir (un effet)",
+    "source": "b9228c82"
+  },
+  "word/die Bearbeitung/exampleTranslation": {
+    "text": "Le traitement de votre demande prend deux semaines.",
+    "source": "d55e04f0"
+  },
+  "word/die Bearbeitung/meaning": {
+    "text": "le traitement (d’une demande, d’un dossier)",
+    "source": "bef77b03"
+  },
+  "word/die Begründung/exampleTranslation": {
+    "text": "La justification ne m’a pas convaincu.",
+    "source": "bf9b9d5e"
+  },
+  "word/die Begründung/meaning": {
+    "text": "la justification, l’explication",
+    "source": "c45bbc1b"
+  },
+  "word/die Entlastung/exampleTranslation": {
+    "text": "La nouvelle collègue nous soulage beaucoup.",
+    "source": "a757e49f"
+  },
+  "word/die Entlastung/meaning": {
+    "text": "le soulagement (d’une charge)",
+    "source": "ade1e67a"
+  },
+  "word/die Entstehung/exampleTranslation": {
+    "text": "Le livre explique l’origine du langage.",
+    "source": "3de00c60"
+  },
+  "word/die Entstehung/meaning": {
+    "text": "l’origine, la naissance (de qqch.)",
+    "source": "d0596a84"
+  },
+  "word/die Ergänzung/exampleTranslation": {
+    "text": "En complément, je recommande ce livre.",
+    "source": "d9809dbb"
+  },
+  "word/die Ergänzung/meaning": {
+    "text": "le complément",
+    "source": "11dc1be1"
+  },
+  "word/entkommen/exampleTranslation": {
+    "text": "Personne ne peut échapper à ce bruit.",
+    "source": "492be758"
+  },
+  "word/entkommen/meaning": {
+    "text": "échapper à",
+    "source": "6d18f268"
+  },
+  "word/entlasten/exampleTranslation": {
+    "text": "Une aide à la maison nous soulagerait.",
+    "source": "513fd9ae"
+  },
+  "word/entlasten/meaning": {
+    "text": "soulager (d’une charge)",
+    "source": "79d9d7f2"
+  },
+  "word/entstehen/exampleTranslation": {
+    "text": "Une petite idée a donné naissance à une entreprise.",
+    "source": "e3e545d6"
+  },
+  "word/entstehen/meaning": {
+    "text": "naître, se former, apparaître",
+    "source": "feeb1d08"
+  },
+  "word/entziehen/exampleTranslation": {
+    "text": "Le tribunal peut lui retirer l’autorisation.",
+    "source": "66cf918b"
+  },
+  "word/entziehen/meaning": {
+    "text": "retirer (un droit, un permis)",
+    "source": "77d3aeb6"
+  },
+  "word/erfassen/exampleTranslation": {
+    "text": "Le système enregistre chaque heure de travail.",
+    "source": "bfd57ee9"
+  },
+  "word/erfassen/meaning": {
+    "text": "enregistrer, saisir (des données)",
+    "source": "7c2dec95"
+  },
+  "word/erstellen/exampleTranslation": {
+    "text": "Veuillez établir un plan pour la semaine prochaine.",
+    "source": "eb4b842b"
+  },
+  "word/erstellen/meaning": {
+    "text": "établir, rédiger (un document, une liste)",
+    "source": "fdb93cf3"
+  },
+  "word/erwerben/exampleTranslation": {
+    "text": "Elle aimerait acquérir une petite maison.",
+    "source": "9914891b"
+  },
+  "word/erwerben/meaning": {
+    "text": "acquérir, acheter",
+    "source": "1a41ba5d"
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "b2-26-extended-participle-one/examples/0/translation": {
+    "text": "La ville, qui grandit vite, a besoin de plus de logements.",
+    "source": "e85232b2"
+  },
+  "b2-26-extended-participle-one/examples/1/translation": {
+    "text": "Les riverains qui protestent contre le projet de construction se sont réunis dans le parc.",
+    "source": "a9223c36"
+  },
+  "b2-26-extended-participle-one/examples/2/translation": {
+    "text": "On parle du problème, qui devient de plus en plus grand.",
+    "source": "1912e1c7"
+  },
+  "b2-26-extended-participle-one/examples/3/translation": {
+    "text": "Le parc situé à côté de l’école va être agrandi.",
+    "source": "54bf16b5"
+  },
+  "b2-26-extended-participle-one/examples/4/translation": {
+    "text": "Les gens qui habitent à la périphérie de la ville n’ont pas de bus.",
+    "source": "c4bc07bf"
+  },
+  "b2-26-extended-participle-one/exercises/0/explanation": {
+    "text": "L’infinitif [[spielen]] avec [[-d]], et la terminaison du pluriel après [[die]] : [[-en]].",
+    "source": "fd0bd5a8"
+  },
+  "b2-26-extended-participle-one/exercises/0/translation": {
+    "text": "les enfants qui jouent bruyamment",
+    "source": "dd82175d"
+  },
+  "b2-26-extended-participle-one/exercises/1/explanation": {
+    "text": "Après [[der]] au Nominativ, la terminaison est [[-e]] : [[fallende]].",
+    "source": "8b7ec4b5"
+  },
+  "b2-26-extended-participle-one/exercises/1/translation": {
+    "text": "La pluie qui tombe depuis des heures fatigue tout le monde.",
+    "source": "7973eea1"
+  },
+  "b2-26-extended-participle-one/exercises/2/explanation": {
+    "text": "Le nom [[Haus]] est le sujet, et l’action est au présent.",
+    "source": "00c0e031"
+  },
+  "b2-26-extended-participle-one/exercises/2/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-26-extended-participle-one/exercises/3/explanation": {
+    "text": "L’article, puis l’adjectif étendu, puis le nom, suivi du verbe.",
+    "source": "1aeb77f8"
+  },
+  "b2-26-extended-participle-one/exercises/3/translation": {
+    "text": "La hausse constante des loyers agace beaucoup de gens.",
+    "source": "00fe8e77"
+  },
+  "b2-26-extended-participle-one/exercises/4/explanation": {
+    "text": "L’infinitif avec [[-d]] : [[lachend]].",
+    "source": "488b6727"
+  },
+  "b2-26-extended-participle-one/exercises/4/prompt": {
+    "text": "Mets le verbe au Partizip I sans terminaison : [[lachen → ___]]",
+    "source": "ff84a6c6"
+  },
+  "b2-26-extended-participle-one/quiz/0/translation": {
+    "text": "les gens qui dorment dans le parc",
+    "source": "68af06f9"
+  },
+  "b2-26-extended-participle-one/quiz/1/translation": {
+    "text": "Il aide la femme qui attend sous la pluie.",
+    "source": "28b80535"
+  },
+  "b2-26-extended-participle-one/quiz/2/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-26-extended-participle-one/quiz/3/translation": {
+    "text": "Le chien qui aboie fort est à nos voisins.",
+    "source": "dae06c02"
+  },
+  "b2-26-extended-participle-one/quiz/4/prompt": {
+    "text": "Transforme en adjectif étendu :",
+    "source": "c50e670c"
+  },
+  "b2-26-extended-participle-one/sections/0/body": {
+    "text": "Le Partizip I, c’est l’infinitif avec [[-d]] : [[steigen → steigend]]. On le place devant le nom avec la terminaison de l’adjectif, et on y ajoute d’autres informations :",
+    "source": "6d626e1d"
+  },
+  "b2-26-extended-participle-one/sections/0/phrases/0/translation": {
+    "text": "les prix qui augmentent sans cesse",
+    "source": "2643a0ae"
+  },
+  "b2-26-extended-participle-one/sections/0/phrases/1/translation": {
+    "text": "les prix en hausse constante",
+    "source": "b5c2b672"
+  },
+  "b2-26-extended-participle-one/sections/0/title": {
+    "text": "De la relative à l’adjectif",
+    "source": "1db9e6e1"
+  },
+  "b2-26-extended-participle-one/sections/1/body": {
+    "text": "L’action a lieu en même temps, et le nom en est le sujet :",
+    "source": "9e8fb5f5"
+  },
+  "b2-26-extended-participle-one/sections/1/phrases/0/translation": {
+    "text": "les familles qui vivent en ville",
+    "source": "bda9cfc5"
+  },
+  "b2-26-extended-participle-one/sections/1/title": {
+    "text": "Le sens",
+    "source": "0b229789"
+  },
+  "b2-26-extended-participle-one/sections/2/body": {
+    "text": "On commence par l’article, on saute jusqu’au nom, puis on lit ce qu’il y a entre les deux. La terminaison dépend du nom, comme pour tout adjectif :",
+    "source": "f7e93f49"
+  },
+  "b2-26-extended-participle-one/sections/2/phrases/0/translation": {
+    "text": "l’investisseur qui attend devant la maison",
+    "source": "f4bcdb0d"
+  },
+  "b2-26-extended-participle-one/sections/2/phrases/1/translation": {
+    "text": "Je parle avec l’investisseur qui attend devant la maison.",
+    "source": "e70c68ee"
+  },
+  "b2-26-extended-participle-one/sections/2/title": {
+    "text": "Comment lire ?",
+    "source": "e43ea7f7"
+  },
+  "b2-26-extended-participle-one/sections/3/body": {
+    "text": "Dans les journaux et les textes scientifiques ou officiels. À l’oral, on utilise la relative, plus simple :",
+    "source": "2a03fe4d"
+  },
+  "b2-26-extended-participle-one/sections/3/phrases/0/translation": {
+    "text": "La maison, vide depuis des années, est en vente.",
+    "source": "352395cf"
+  },
+  "b2-26-extended-participle-one/sections/3/phrases/1/translation": {
+    "text": "La maison, vide depuis des années, est en vente.",
+    "source": "352395cf"
+  },
+  "b2-26-extended-participle-one/sections/3/title": {
+    "text": "Où l’utilise-t-on ?",
+    "source": "ddf80610"
+  },
+  "b2-26-extended-participle-one/support/0/explanation": {
+    "text": "L’infinitif [[wachsen]] avec [[-d]].",
+    "source": "97eb4607"
+  },
+  "b2-26-extended-participle-one/support/0/prompt": {
+    "text": "Mets le verbe au Partizip I sans terminaison : [[wachsen → ___]]",
+    "source": "17f662f2"
+  },
+  "b2-26-extended-participle-one/support/1/explanation": {
+    "text": "L’infinitif avec [[-d]], et la terminaison après [[das]] : [[-e]].",
+    "source": "aec2c223"
+  },
+  "b2-26-extended-participle-one/support/1/translation": {
+    "text": "l’enfant qui pleure",
+    "source": "43202746"
+  },
+  "b2-26-extended-participle-one/support/10/explanation": {
+    "text": "L’action a lieu maintenant : Partizip I.",
+    "source": "2d8b12e0"
+  },
+  "b2-26-extended-participle-one/support/10/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-26-extended-participle-one/support/11/explanation": {
+    "text": "[[das Haus, das leer steht]] : l’action est au présent.",
+    "source": "433a2520"
+  },
+  "b2-26-extended-participle-one/support/11/translation": {
+    "text": "La maison vide doit être rénovée.",
+    "source": "fc9e9e24"
+  },
+  "b2-26-extended-participle-one/support/12/explanation": {
+    "text": "[[dort]] devant le Partizip I, et le nom après.",
+    "source": "41ef0e1b"
+  },
+  "b2-26-extended-participle-one/support/12/translation": {
+    "text": "Les enfants qui jouent là-bas sont mes neveux.",
+    "source": "b4e99e18"
+  },
+  "b2-26-extended-participle-one/support/13/explanation": {
+    "text": "Les informations se placent entre l’article et le Partizip I, et le nom à la fin.",
+    "source": "37a0e787"
+  },
+  "b2-26-extended-participle-one/support/13/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-26-extended-participle-one/support/14/explanation": {
+    "text": "On saute de l’article au nom qui est à la fin : [[der … Platz]].",
+    "source": "eee50b8c"
+  },
+  "b2-26-extended-participle-one/support/14/prompt": {
+    "text": "À quel nom se rapporte le premier article [[der]] ?",
+    "source": "bb39f6f1"
+  },
+  "b2-26-extended-participle-one/support/2/explanation": {
+    "text": "Le Partizip I se termine par [[-d]].",
+    "source": "d4f11c1c"
+  },
+  "b2-26-extended-participle-one/support/2/prompt": {
+    "text": "Quel mot est un Partizip I ?",
+    "source": "ad60af75"
+  },
+  "b2-26-extended-participle-one/support/3/explanation": {
+    "text": "[[steigend]] avec la terminaison du pluriel après [[die]] : [[-en]].",
+    "source": "634bb310"
+  },
+  "b2-26-extended-participle-one/support/3/translation": {
+    "text": "La hausse des prix inquiète beaucoup de gens.",
+    "source": "d118d148"
+  },
+  "b2-26-extended-participle-one/support/4/explanation": {
+    "text": "Après [[ein]] avec un nom neutre, la terminaison est [[-es]].",
+    "source": "cf8b4d69"
+  },
+  "b2-26-extended-participle-one/support/4/translation": {
+    "text": "une voiture garée devant le magasin",
+    "source": "4b3de14a"
+  },
+  "b2-26-extended-participle-one/support/5/explanation": {
+    "text": "Après [[den]] au Dativ pluriel : [[-en]].",
+    "source": "7e9b1aec"
+  },
+  "b2-26-extended-participle-one/support/5/translation": {
+    "text": "Nous parlons avec les familles qui habitent dans l’immeuble.",
+    "source": "7205814c"
+  },
+  "b2-26-extended-participle-one/support/6/explanation": {
+    "text": "Après [[der]] au Nominativ : [[arbeitende]].",
+    "source": "89717b57"
+  },
+  "b2-26-extended-participle-one/support/6/prompt": {
+    "text": "Complète avec la bonne terminaison : [[der im Garten arbeitend___ Mann]] (une lettre)",
+    "source": "4ee6c27c"
+  },
+  "b2-26-extended-participle-one/support/7/explanation": {
+    "text": "Après [[den]] à l’Akkusativ masculin : [[-en]].",
+    "source": "408a854d"
+  },
+  "b2-26-extended-participle-one/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-26-extended-participle-one/support/8/explanation": {
+    "text": "C’est le nom [[Mann]] qui lit.",
+    "source": "f4a0ad57"
+  },
+  "b2-26-extended-participle-one/support/8/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-26-extended-participle-one/support/9/explanation": {
+    "text": "Le nom placé après le Partizip I est le sujet.",
+    "source": "413ccc04"
+  },
+  "b2-26-extended-participle-one/support/9/prompt": {
+    "text": "Qui proteste ici ?",
+    "source": "6d31411f"
+  },
+  "b2-26-extended-participle-one/title": {
+    "text": "L’adjectif étendu avec le Partizip I",
+    "source": "8369ea82"
+  },
+  "word/das Bauvorhaben/exampleTranslation": {
+    "text": "Le projet de construction coûte deux millions d’euros.",
+    "source": "ece357fe"
+  },
+  "word/das Bauvorhaben/meaning": {
+    "text": "le projet de construction",
+    "source": "715e5c57"
+  },
+  "word/der Anwohner/exampleTranslation": {
+    "text": "Les riverains se plaignent du bruit.",
+    "source": "d1d505a1"
+  },
+  "word/der Anwohner/meaning": {
+    "text": "le riverain",
+    "source": "7c482d12"
+  },
+  "word/der Investor/exampleTranslation": {
+    "text": "Un investisseur a acheté tout l’immeuble.",
+    "source": "47c1e0aa"
+  },
+  "word/der Investor/meaning": {
+    "text": "l’investisseur",
+    "source": "e3ece29c"
+  },
+  "word/die Bürgerinitiative/exampleTranslation": {
+    "text": "Un comité de citoyens se bat pour le vieux parc.",
+    "source": "d25b24e2"
+  },
+  "word/die Bürgerinitiative/meaning": {
+    "text": "l’initiative citoyenne, le comité de citoyens",
+    "source": "36fbbef9"
+  },
+  "word/die Grünfläche/exampleTranslation": {
+    "text": "Notre quartier manque d’espaces verts.",
+    "source": "e6ddf71e"
+  },
+  "word/die Grünfläche/meaning": {
+    "text": "l’espace vert",
+    "source": "1bedfb9c"
+  },
+  "word/die Investition/exampleTranslation": {
+    "text": "L’éducation est le meilleur investissement.",
+    "source": "f84d9cef"
+  },
+  "word/die Investition/meaning": {
+    "text": "l’investissement",
+    "source": "96fd14ca"
+  },
+  "word/die Mietpreisbremse/exampleTranslation": {
+    "text": "L’encadrement des loyers doit empêcher les loyers trop élevés.",
+    "source": "f3c1607e"
+  },
+  "word/die Mietpreisbremse/meaning": {
+    "text": "l’encadrement des loyers",
+    "source": "422cab9a"
+  },
+  "word/die Sanierung/exampleTranslation": {
+    "text": "Pendant la rénovation, nous logeons chez des amis.",
+    "source": "265b4c92"
+  },
+  "word/die Sanierung/meaning": {
+    "text": "la rénovation (d’un bâtiment)",
+    "source": "1c7c7893"
+  },
+  "word/die Stadtplanung/exampleTranslation": {
+    "text": "Aujourd’hui, l’urbanisme tient compte des cyclistes.",
+    "source": "85e8fc24"
+  },
+  "word/die Stadtplanung/meaning": {
+    "text": "l’urbanisme",
+    "source": "042bad9e"
+  },
+  "word/die Verdrängung/exampleTranslation": {
+    "text": "L’éviction des familles modestes est un grand problème.",
+    "source": "80cd6c5b"
+  },
+  "word/die Verdrängung/meaning": {
+    "text": "l’éviction (des anciens habitants)",
+    "source": "62d0af0f"
+  },
+  "word/die Wohnungsnot/exampleTranslation": {
+    "text": "À cause de la crise du logement, beaucoup cherchent pendant des mois.",
+    "source": "17820af7"
+  },
+  "word/die Wohnungsnot/meaning": {
+    "text": "la crise du logement",
+    "source": "1bf034db"
+  },
+  "word/investieren/exampleTranslation": {
+    "text": "La ville investit beaucoup d’argent dans de nouvelles écoles.",
+    "source": "a7c75418"
+  },
+  "word/investieren/meaning": {
+    "text": "investir",
+    "source": "ac4c6fd9"
+  },
+  "word/leer stehend/exampleTranslation": {
+    "text": "Il y a trois maisons vides dans cette rue.",
+    "source": "6dac8db6"
+  },
+  "word/leer stehend/meaning": {
+    "text": "vide, inoccupé (logement)",
+    "source": "d4f7910b"
+  },
+  "word/sanieren/exampleTranslation": {
+    "text": "La ville veut rénover le vieux théâtre.",
+    "source": "2b6b25ac"
+  },
+  "word/sanieren/meaning": {
+    "text": "rénover, réhabiliter",
+    "source": "d63dbeeb"
+  },
+  "word/verdrängen/exampleTranslation": {
+    "text": "Les boutiques chères chassent les petits commerces.",
+    "source": "a3c6db86"
+  },
+  "word/verdrängen/meaning": {
+    "text": "évincer, chasser",
+    "source": "72c3d588"
+  }
+}

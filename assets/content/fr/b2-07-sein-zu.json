@@ -1,6 +1,382 @@
 {
+  "b2-07-sein-zu/examples/0/translation": {
+    "text": "Le texte est incompréhensible sans dictionnaire.",
+    "source": "75858131"
+  },
+  "b2-07-sein-zu/examples/1/translation": {
+    "text": "Le soir, il faut fermer les fenêtres et les portes.",
+    "source": "8915de52"
+  },
+  "b2-07-sein-zu/examples/2/translation": {
+    "text": "Le formulaire est à remettre avant vendredi.",
+    "source": "e0c9b273"
+  },
+  "b2-07-sein-zu/examples/3/translation": {
+    "text": "Le bruit était à peine supportable.",
+    "source": "03f9fec6"
+  },
+  "b2-07-sein-zu/examples/4/translation": {
+    "text": "La machine doit être contrôlée une fois par an.",
+    "source": "ee917222"
+  },
+  "b2-07-sein-zu/exercises/0/explanation": {
+    "text": "Après [[sein]], on met [[zu]] avec l’infinitif : [[ist zu schließen]].",
+    "source": "3627982f"
+  },
+  "b2-07-sein-zu/exercises/0/translation": {
+    "text": "La porte doit toujours être fermée.",
+    "source": "2130a544"
+  },
+  "b2-07-sein-zu/exercises/1/explanation": {
+    "text": "Une consigne au travail : le sens est « on doit ».",
+    "source": "11c5ab29"
+  },
+  "b2-07-sein-zu/exercises/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-07-sein-zu/exercises/2/explanation": {
+    "text": "Dans un verbe à particule, [[zu]] est au milieu : [[auszuschalten]].",
+    "source": "64ebe9b0"
+  },
+  "b2-07-sein-zu/exercises/2/translation": {
+    "text": "Il faut éteindre les appareils après le travail.",
+    "source": "a27e0340"
+  },
+  "b2-07-sein-zu/exercises/3/explanation": {
+    "text": "[[ist]] est en deuxième position, et [[zu verstehen]] à la fin.",
+    "source": "b8bf2d7a"
+  },
+  "b2-07-sein-zu/exercises/3/translation": {
+    "text": "Le mode d’emploi est facile à comprendre.",
+    "source": "dd091383"
+  },
+  "b2-07-sein-zu/exercises/4/explanation": {
+    "text": "L’objet [[die Rechnung]] est devenu le sujet, avec [[zu bezahlen]] à la fin.",
+    "source": "6567c6ce"
+  },
+  "b2-07-sein-zu/exercises/4/prompt": {
+    "text": "Transforme avec [[sein + zu]] : [[Man muss die Rechnung sofort bezahlen. → Die Rechnung ist sofort ___.]] (deux mots)",
+    "source": "d9193002"
+  },
+  "b2-07-sein-zu/quiz/0/translation": {
+    "text": "Ce problème peut être résolu rapidement.",
+    "source": "aa5dbaf7"
+  },
+  "b2-07-sein-zu/quiz/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-07-sein-zu/quiz/2/translation": {
+    "text": "Les formulaires sont à remettre aujourd’hui.",
+    "source": "323382bc"
+  },
+  "b2-07-sein-zu/quiz/3/translation": {
+    "text": "L’accident était inévitable. Tout est allé trop vite.",
+    "source": "04cfe047"
+  },
+  "b2-07-sein-zu/quiz/4/translation": {
+    "text": "Les règles doivent être respectées à la lettre.",
+    "source": "6e3ee5f1"
+  },
+  "b2-07-sein-zu/sections/0/body": {
+    "text": "[[sein + zu]] avec un infinitif a le sens d’un Passiv avec un verbe de modalité. Le sujet est la chose dont il s’agit. Il y a deux sens, « on peut » ou « on doit » :",
+    "source": "281ad43e"
+  },
+  "b2-07-sein-zu/sections/0/phrases/0/translation": {
+    "text": "L’exercice est facile à résoudre.",
+    "source": "db4d0d30"
+  },
+  "b2-07-sein-zu/sections/0/phrases/1/translation": {
+    "text": "Les règles doivent être respectées.",
+    "source": "962249ea"
+  },
+  "b2-07-sein-zu/sections/0/title": {
+    "text": "Que veut dire cette tournure ?",
+    "source": "8b02cdaa"
+  },
+  "b2-07-sein-zu/sections/1/body": {
+    "text": "C’est le contexte qui décide. Avec [[leicht]], [[schwer]] et [[kaum]], le sens est en général « on peut ». Dans les consignes et les règlements, c’est en général « on doit ».\nDans les consignes, cette tournure est officielle. À l’oral, on dit plutôt [[man muss]] ou [[man kann]].",
+    "source": "69edf32d"
+  },
+  "b2-07-sein-zu/sections/1/phrases/0/translation": {
+    "text": "L’écriture est à peine lisible.",
+    "source": "a08e1794"
+  },
+  "b2-07-sein-zu/sections/1/phrases/1/translation": {
+    "text": "Le casque doit toujours être porté.",
+    "source": "db818212"
+  },
+  "b2-07-sein-zu/sections/1/title": {
+    "text": "Pouvoir ou devoir ?",
+    "source": "99a786b4"
+  },
+  "b2-07-sein-zu/sections/2/body": {
+    "text": "[[zu]] se place entre les deux parties, et le tout s’écrit en un mot :",
+    "source": "4f6e8e99"
+  },
+  "b2-07-sein-zu/sections/2/phrases/0/translation": {
+    "text": "Il faut éteindre la lumière.",
+    "source": "7c35bd65"
+  },
+  "b2-07-sein-zu/sections/2/title": {
+    "text": "Avec les verbes à particule",
+    "source": "bc10ca9a"
+  },
+  "b2-07-sein-zu/sections/3/body": {
+    "text": "On ne change que [[sein]] :",
+    "source": "46ee8213"
+  },
+  "b2-07-sein-zu/sections/3/phrases/0/translation": {
+    "text": "On ne pouvait rien y changer.",
+    "source": "fed33356"
+  },
+  "b2-07-sein-zu/sections/3/title": {
+    "text": "au passé",
+    "source": "437165ba"
+  },
+  "b2-07-sein-zu/support/0/explanation": {
+    "text": "Avec [[zu]] + infinitif au sens passif, on utilise [[sein]] : [[sind zu waschen]].",
+    "source": "426013e4"
+  },
+  "b2-07-sein-zu/support/0/translation": {
+    "text": "Il faut se laver les mains avant le travail.",
+    "source": "9a1d77ae"
+  },
+  "b2-07-sein-zu/support/1/explanation": {
+    "text": "[[zu]] avec l’infinitif : [[zu machen]].",
+    "source": "a7cb3d6f"
+  },
+  "b2-07-sein-zu/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-07-sein-zu/support/10/explanation": {
+    "text": "[[zu]] entre [[aus]] et [[füllen]] : [[auszufüllen]].",
+    "source": "4cf4164a"
+  },
+  "b2-07-sein-zu/support/10/prompt": {
+    "text": "Transforme avec [[sein + zu]] : [[Man muss das Formular ausfüllen. → Das Formular ist ___.]] (un seul mot)",
+    "source": "e39679fe"
+  },
+  "b2-07-sein-zu/support/11/explanation": {
+    "text": "Le passé de [[ist zu hören]] est [[war zu hören]].",
+    "source": "ca2c653d"
+  },
+  "b2-07-sein-zu/support/11/translation": {
+    "text": "On entendait la musique dans toute la maison jusqu’à l’arrivée de la police.",
+    "source": "90e09152"
+  },
+  "b2-07-sein-zu/support/12/explanation": {
+    "text": "On ne change que [[sein]] : [[war]].",
+    "source": "a7889741"
+  },
+  "b2-07-sein-zu/support/12/prompt": {
+    "text": "Quelle phrase est au passé ?",
+    "source": "99874b81"
+  },
+  "b2-07-sein-zu/support/13/explanation": {
+    "text": "Le sujet est au pluriel, et [[gestern]] indique le passé : [[waren]].",
+    "source": "a61e78ec"
+  },
+  "b2-07-sein-zu/support/13/prompt": {
+    "text": "Complète avec un seul mot : [[Die Schmerzen ___ gestern kaum auszuhalten.]] (sein)",
+    "source": "97385660"
+  },
+  "b2-07-sein-zu/support/14/explanation": {
+    "text": "[[war]] est en deuxième position, et [[zu lesen]] à la fin.",
+    "source": "f0527bd1"
+  },
+  "b2-07-sein-zu/support/14/translation": {
+    "text": "La lettre était difficile à lire.",
+    "source": "73e4da94"
+  },
+  "b2-07-sein-zu/support/2/explanation": {
+    "text": "[[zu finden]] est à la fin de la phrase.",
+    "source": "b7b0866e"
+  },
+  "b2-07-sein-zu/support/2/translation": {
+    "text": "Le chemin est facile à trouver.",
+    "source": "cd6e1149"
+  },
+  "b2-07-sein-zu/support/3/explanation": {
+    "text": "[[übersetzen]] au sens de « traduire » est un verbe inséparable : [[zu]] se place donc devant.",
+    "source": "89c55690"
+  },
+  "b2-07-sein-zu/support/3/prompt": {
+    "text": "Complète avec deux mots : [[Man kann das Wort schwer übersetzen. → Das Wort ist schwer ___.]]",
+    "source": "99366960"
+  },
+  "b2-07-sein-zu/support/4/explanation": {
+    "text": "Dans une consigne, le sens est « on doit » : [[muss getragen werden]].",
+    "source": "f9af9c69"
+  },
+  "b2-07-sein-zu/support/4/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-07-sein-zu/support/5/explanation": {
+    "text": "Avec [[leicht]], le sens est « on peut ». Les deux autres phrases sont des consignes.",
+    "source": "1f0f5640"
+  },
+  "b2-07-sein-zu/support/5/prompt": {
+    "text": "Quelle phrase exprime une possibilité ?",
+    "source": "8113fb49"
+  },
+  "b2-07-sein-zu/support/6/explanation": {
+    "text": "Ici, avec [[nicht]], le sens est l’impossibilité : [[kann nicht]].",
+    "source": "88e0a423"
+  },
+  "b2-07-sein-zu/support/6/translation": {
+    "text": "« Die Aufgabe ist nicht zu schaffen » veut dire : on ne peut pas y arriver.",
+    "source": "52dde3e9"
+  },
+  "b2-07-sein-zu/support/7/explanation": {
+    "text": "[[leicht zu erklären]] : on peut l’expliquer facilement.",
+    "source": "d4330769"
+  },
+  "b2-07-sein-zu/support/7/translation": {
+    "text": "Cette erreur est facile à expliquer.",
+    "source": "72e65c24"
+  },
+  "b2-07-sein-zu/support/8/explanation": {
+    "text": "[[hinausbringen]] est à particule : [[zu]] entre les deux parties.",
+    "source": "5fb2f6eb"
+  },
+  "b2-07-sein-zu/support/8/translation": {
+    "text": "Il faut sortir les poubelles tous les jours.",
+    "source": "22794c7d"
+  },
+  "b2-07-sein-zu/support/9/explanation": {
+    "text": "[[mitbringen]] est à particule : [[mitzubringen]], en un seul mot.",
+    "source": "3f583906"
+  },
+  "b2-07-sein-zu/support/9/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
   "b2-07-sein-zu/title": {
     "text": "Alternative au passif : sein + zu",
     "source": "bbf929d4"
+  },
+  "word/anweisen/exampleTranslation": {
+    "text": "La cheffe nous a donné l’ordre de quitter le bâtiment.",
+    "source": "9ba9ef2e"
+  },
+  "word/anweisen/meaning": {
+    "text": "ordonner, donner l’instruction de",
+    "source": "00885399"
+  },
+  "word/beaufsichtigen/exampleTranslation": {
+    "text": "Une professeure surveille les élèves pendant la récréation.",
+    "source": "0df34bed"
+  },
+  "word/beaufsichtigen/meaning": {
+    "text": "surveiller",
+    "source": "df37d83d"
+  },
+  "word/das Betriebsgelände/exampleTranslation": {
+    "text": "Il est interdit de fumer sur le terrain de l’entreprise.",
+    "source": "9064e6f0"
+  },
+  "word/das Betriebsgelände/meaning": {
+    "text": "le terrain de l’entreprise",
+    "source": "fea7a99b"
+  },
+  "word/der Arbeitsschutz/exampleTranslation": {
+    "text": "La sécurité au travail relève de l’entreprise.",
+    "source": "045f6b3a"
+  },
+  "word/der Arbeitsschutz/meaning": {
+    "text": "la sécurité au travail",
+    "source": "f14b4996"
+  },
+  "word/der Feuerlöscher/exampleTranslation": {
+    "text": "L’extincteur est accroché à côté de la porte.",
+    "source": "2a05615f"
+  },
+  "word/der Feuerlöscher/meaning": {
+    "text": "l’extincteur",
+    "source": "2fdfa4f2"
+  },
+  "word/der Notausgang/exampleTranslation": {
+    "text": "La sortie de secours doit toujours rester dégagée.",
+    "source": "c708d280"
+  },
+  "word/der Notausgang/meaning": {
+    "text": "la sortie de secours",
+    "source": "9f9097c2"
+  },
+  "word/die Anweisung/exampleTranslation": {
+    "text": "Veuillez suivre les consignes du personnel.",
+    "source": "38353b6c"
+  },
+  "word/die Anweisung/meaning": {
+    "text": "la consigne, l’instruction",
+    "source": "1bf5b1c4"
+  },
+  "word/die Aufsicht/exampleTranslation": {
+    "text": "Les enfants ne peuvent se baigner que sous surveillance.",
+    "source": "28825550"
+  },
+  "word/die Aufsicht/meaning": {
+    "text": "la surveillance",
+    "source": "3b7e9d73"
+  },
+  "word/die Schutzkleidung/exampleTranslation": {
+    "text": "Sur le chantier, tout le monde porte des vêtements de protection.",
+    "source": "4a66d7d6"
+  },
+  "word/die Schutzkleidung/meaning": {
+    "text": "les vêtements de protection",
+    "source": "c658229d"
+  },
+  "word/die Sorgfalt/exampleTranslation": {
+    "text": "Ce travail demande beaucoup de soin.",
+    "source": "d6de1865"
+  },
+  "word/die Sorgfalt/meaning": {
+    "text": "le soin, la minutie",
+    "source": "46642754"
+  },
+  "word/die Unfallverhütung/exampleTranslation": {
+    "text": "Le cours sur la prévention des accidents est obligatoire.",
+    "source": "f4f1e193"
+  },
+  "word/die Unfallverhütung/meaning": {
+    "text": "la prévention des accidents",
+    "source": "2c88c842"
+  },
+  "word/die Zuwiderhandlung/exampleTranslation": {
+    "text": "Toute infraction est passible d’une amende.",
+    "source": "92128c3b"
+  },
+  "word/die Zuwiderhandlung/meaning": {
+    "text": "l’infraction",
+    "source": "24b25d88"
+  },
+  "word/fahrlässig/exampleTranslation": {
+    "text": "C’était une négligence de laisser la bougie allumée.",
+    "source": "67b9a6f1"
+  },
+  "word/fahrlässig/meaning": {
+    "text": "négligent",
+    "source": "8e6ea424"
+  },
+  "word/sorgfältig/exampleTranslation": {
+    "text": "Lisez attentivement le texte !",
+    "source": "d067da54"
+  },
+  "word/sorgfältig/meaning": {
+    "text": "soigneusement, attentivement",
+    "source": "89397548"
+  },
+  "word/unverzüglich/exampleTranslation": {
+    "text": "Signalez tout accident sans délai !",
+    "source": "4b1589db"
+  },
+  "word/unverzüglich/meaning": {
+    "text": "sans délai",
+    "source": "2ff3445b"
   }
 }

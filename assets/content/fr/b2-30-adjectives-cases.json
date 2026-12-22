@@ -1,0 +1,394 @@
+{
+  "b2-30-adjectives-cases/examples/0/translation": {
+    "text": "J’ai besoin de ton aide.",
+    "source": "c9a721fe"
+  },
+  "b2-30-adjectives-cases/examples/1/translation": {
+    "text": "Il était gêné d’arriver en retard.",
+    "source": "4e36eab4"
+  },
+  "b2-30-adjectives-cases/examples/2/translation": {
+    "text": "Beaucoup de gens étaient indignés par cette décision.",
+    "source": "11b73021"
+  },
+  "b2-30-adjectives-cases/examples/3/translation": {
+    "text": "Je sais bien que tu as raison.",
+    "source": "01a2013c"
+  },
+  "b2-30-adjectives-cases/examples/4/translation": {
+    "text": "Il n’est pas capable de vivre seul.",
+    "source": "653a7e79"
+  },
+  "b2-30-adjectives-cases/exercises/0/explanation": {
+    "text": "[[egal]] avec le datif : [[mir]].",
+    "source": "a3726aab"
+  },
+  "b2-30-adjectives-cases/exercises/0/translation": {
+    "text": "Son avis m’est égal.",
+    "source": "db60cba3"
+  },
+  "b2-30-adjectives-cases/exercises/1/explanation": {
+    "text": "L’adjectif avec sa préposition : [[neidisch auf]] + Akkusativ.",
+    "source": "5d48b4e4"
+  },
+  "b2-30-adjectives-cases/exercises/1/translation": {
+    "text": "Elle est jalouse de sa sœur.",
+    "source": "9d59d812"
+  },
+  "b2-30-adjectives-cases/exercises/2/explanation": {
+    "text": "L’adjectif avec sa préposition : [[angewiesen auf]].",
+    "source": "e51455a7"
+  },
+  "b2-30-adjectives-cases/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-30-adjectives-cases/exercises/3/explanation": {
+    "text": "[[ähnlich sehen]] avec le Dativ, et [[ähnlich]] à la fin.",
+    "source": "7c0b720c"
+  },
+  "b2-30-adjectives-cases/exercises/3/translation": {
+    "text": "Le fils ressemble beaucoup à son père.",
+    "source": "2812fda2"
+  },
+  "b2-30-adjectives-cases/exercises/4/explanation": {
+    "text": "[[verantwortlich für]], suivi d’une phrase : [[dafür, dass]].",
+    "source": "c893f407"
+  },
+  "b2-30-adjectives-cases/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Ich bin ___ verantwortlich, dass alle da sind.]]",
+    "source": "31b92394"
+  },
+  "b2-30-adjectives-cases/quiz/0/translation": {
+    "text": "Son nom le gêne.",
+    "source": "bb2d82c2"
+  },
+  "b2-30-adjectives-cases/quiz/1/translation": {
+    "text": "Qui s’occupe de la cuisine ?",
+    "source": "9a5711ff"
+  },
+  "b2-30-adjectives-cases/quiz/2/translation": {
+    "text": "Il a besoin qu’on l’aide.",
+    "source": "8e808920"
+  },
+  "b2-30-adjectives-cases/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-30-adjectives-cases/quiz/4/translation": {
+    "text": "Le résultat n’est pas important pour moi.",
+    "source": "a5589e8b"
+  },
+  "b2-30-adjectives-cases/sections/0/body": {
+    "text": "La personne concernée est au Dativ : [[egal, klar, peinlich, wichtig, fremd]].\n[[ähnlich]] et [[dankbar]] se construisent aussi avec le Dativ :",
+    "source": "294e7276"
+  },
+  "b2-30-adjectives-cases/sections/0/phrases/0/translation": {
+    "text": "Ça m’est égal.",
+    "source": "39af985b"
+  },
+  "b2-30-adjectives-cases/sections/0/phrases/1/translation": {
+    "text": "Elle était gênée par son erreur.",
+    "source": "9a1eb488"
+  },
+  "b2-30-adjectives-cases/sections/0/phrases/2/translation": {
+    "text": "Il ressemble à son père.",
+    "source": "23762793"
+  },
+  "b2-30-adjectives-cases/sections/0/title": {
+    "text": "Des adjectifs avec le Dativ",
+    "source": "caec4ed6"
+  },
+  "b2-30-adjectives-cases/sections/1/body": {
+    "text": "On apprend la préposition et le cas avec l’adjectif :\n[[neidisch auf]] (Akk.) · [[zuständig für]] (Akk.) · [[verantwortlich für]] (Akk.) · [[angewiesen auf]] (Akk.) · [[empört über]] (Akk.)\n[[fähig zu]] (Dat.) · [[zufrieden mit]] (Dat.)",
+    "source": "a78decba"
+  },
+  "b2-30-adjectives-cases/sections/1/phrases/0/translation": {
+    "text": "Il est jaloux de son frère.",
+    "source": "880254e1"
+  },
+  "b2-30-adjectives-cases/sections/1/phrases/1/translation": {
+    "text": "Elle est capable de tout.",
+    "source": "1cf8706e"
+  },
+  "b2-30-adjectives-cases/sections/1/title": {
+    "text": "Des adjectifs avec une préposition",
+    "source": "dfcf39f1"
+  },
+  "b2-30-adjectives-cases/sections/2/body": {
+    "text": "Si l’adjectif est suivi d’une phrase, on utilise [[darauf, dafür, dazu …]] :",
+    "source": "6fba4488"
+  },
+  "b2-30-adjectives-cases/sections/2/phrases/0/translation": {
+    "text": "J’ai besoin que le bus soit à l’heure.",
+    "source": "be3c66bb"
+  },
+  "b2-30-adjectives-cases/sections/2/phrases/1/translation": {
+    "text": "Qui est responsable du fait que la porte était ouverte ?",
+    "source": "aaf96f22"
+  },
+  "b2-30-adjectives-cases/sections/2/title": {
+    "text": "Avec une phrase : da(r)- + préposition",
+    "source": "a9d7a399"
+  },
+  "b2-30-adjectives-cases/sections/3/body": {
+    "text": "Ces deux verbes se construisent aussi avec le Dativ :",
+    "source": "727fe087"
+  },
+  "b2-30-adjectives-cases/sections/3/phrases/0/translation": {
+    "text": "Elle ressemble à sa mère.",
+    "source": "8a6df295"
+  },
+  "b2-30-adjectives-cases/sections/3/phrases/1/translation": {
+    "text": "Tu ressembles à ton oncle.",
+    "source": "d5aceb03"
+  },
+  "b2-30-adjectives-cases/sections/3/title": {
+    "text": "ähneln et ähnlich sehen",
+    "source": "f34eb1e0"
+  },
+  "b2-30-adjectives-cases/support/0/explanation": {
+    "text": "[[fremd]] avec le datif : [[ihr]].",
+    "source": "c52d90f3"
+  },
+  "b2-30-adjectives-cases/support/0/translation": {
+    "text": "La nourriture de là-bas lui était étrangère.",
+    "source": "a91b4ebf"
+  },
+  "b2-30-adjectives-cases/support/1/explanation": {
+    "text": "[[egal]] avec le datif : [[dir]].",
+    "source": "cb0d2976"
+  },
+  "b2-30-adjectives-cases/support/1/prompt": {
+    "text": "Complète avec un pronom au Dativ : [[Ist es ___ egal, wo wir essen?]] (du)",
+    "source": "0c5e8dc9"
+  },
+  "b2-30-adjectives-cases/support/10/explanation": {
+    "text": "[[neidisch auf]], et devant une phrase [[darauf]].",
+    "source": "190ecc62"
+  },
+  "b2-30-adjectives-cases/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-30-adjectives-cases/support/11/explanation": {
+    "text": "[[zuständig für]], suivi d’une phrase : [[dafür]].",
+    "source": "f25fb705"
+  },
+  "b2-30-adjectives-cases/support/11/prompt": {
+    "text": "Complète avec un seul mot : [[Bist du ___ zuständig, die Tür zu schließen?]]",
+    "source": "6afb85ff"
+  },
+  "b2-30-adjectives-cases/support/12/explanation": {
+    "text": "[[ähneln]] avec le Dativ féminin : [[ihrer]].",
+    "source": "9305a638"
+  },
+  "b2-30-adjectives-cases/support/12/translation": {
+    "text": "La petite fille ressemble à sa grand-mère.",
+    "source": "b9dc114e"
+  },
+  "b2-30-adjectives-cases/support/13/explanation": {
+    "text": "[[deiner Mutter]] au Dativ, et [[ähnlich]] à la fin.",
+    "source": "427479fc"
+  },
+  "b2-30-adjectives-cases/support/13/translation": {
+    "text": "Tu ressembles à ta mère.",
+    "source": "196caeb2"
+  },
+  "b2-30-adjectives-cases/support/14/explanation": {
+    "text": "[[ähneln]] = [[ähnlich sehen]] pour l’apparence.",
+    "source": "69c5fd4c"
+  },
+  "b2-30-adjectives-cases/support/14/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-30-adjectives-cases/support/2/explanation": {
+    "text": "[[klar]] avec le datif : [[uns]].",
+    "source": "903ae014"
+  },
+  "b2-30-adjectives-cases/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-30-adjectives-cases/support/3/explanation": {
+    "text": "[[dankbar]] avec le datif : [[euch]].",
+    "source": "29b30e70"
+  },
+  "b2-30-adjectives-cases/support/3/translation": {
+    "text": "Nous vous sommes très reconnaissants.",
+    "source": "ebb95218"
+  },
+  "b2-30-adjectives-cases/support/4/explanation": {
+    "text": "Avec [[zu]], c’est l’adjectif [[fähig]].",
+    "source": "f9a0381e"
+  },
+  "b2-30-adjectives-cases/support/4/translation": {
+    "text": "Elle est capable de grandes choses.",
+    "source": "286527a6"
+  },
+  "b2-30-adjectives-cases/support/5/explanation": {
+    "text": "Le même sens : [[empört über]] + Akkusativ.",
+    "source": "132e11f2"
+  },
+  "b2-30-adjectives-cases/support/5/translation": {
+    "text": "Elle est indignée par ses paroles.",
+    "source": "d306df59"
+  },
+  "b2-30-adjectives-cases/support/6/explanation": {
+    "text": "Le même sens : [[angewiesen auf]] + Akkusativ.",
+    "source": "838c6763"
+  },
+  "b2-30-adjectives-cases/support/6/prompt": {
+    "text": "Complète avec une préposition : [[Die Eltern sind für ihre Kinder verantwortlich. Das Kind ist ___ seine Eltern angewiesen.]]",
+    "source": "d9967bfb"
+  },
+  "b2-30-adjectives-cases/support/7/explanation": {
+    "text": "[[neidisch auf]] avec l’accusatif : [[den Erfolg]].",
+    "source": "be0a48d8"
+  },
+  "b2-30-adjectives-cases/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-30-adjectives-cases/support/8/explanation": {
+    "text": "[[fähig zu]], suivi d’une phrase : [[dazu]].",
+    "source": "ae871535"
+  },
+  "b2-30-adjectives-cases/support/8/translation": {
+    "text": "Elle est capable de diriger l’équipe.",
+    "source": "2fcf04a7"
+  },
+  "b2-30-adjectives-cases/support/9/explanation": {
+    "text": "Le même sens, [[empört über]] : [[darüber, dass]].",
+    "source": "f476f3e6"
+  },
+  "b2-30-adjectives-cases/support/9/translation": {
+    "text": "Il était indigné que personne ne soit venu.",
+    "source": "1305f9cd"
+  },
+  "b2-30-adjectives-cases/title": {
+    "text": "Adjectifs avec le Dativ ou une préposition",
+    "source": "95db6002"
+  },
+  "word/angewiesen/exampleTranslation": {
+    "text": "Beaucoup de personnes âgées ont besoin d’aide.",
+    "source": "65f3e9e1"
+  },
+  "word/angewiesen/meaning": {
+    "text": "dépendant de, qui a besoin de",
+    "source": "1daec754"
+  },
+  "word/der Neid/exampleTranslation": {
+    "text": "L’envie ne rend personne heureux.",
+    "source": "e29dcc9e"
+  },
+  "word/der Neid/meaning": {
+    "text": "l’envie, la jalousie",
+    "source": "fa7a6e3a"
+  },
+  "word/die Empörung/exampleTranslation": {
+    "text": "L’indignation des citoyens était grande.",
+    "source": "fb45c103"
+  },
+  "word/die Empörung/meaning": {
+    "text": "l’indignation",
+    "source": "4468847a"
+  },
+  "word/die Gleichgültigkeit/exampleTranslation": {
+    "text": "Son indifférence me blesse.",
+    "source": "143e4c5c"
+  },
+  "word/die Gleichgültigkeit/meaning": {
+    "text": "l’indifférence",
+    "source": "e1b31f39"
+  },
+  "word/die Rührung/exampleTranslation": {
+    "text": "D’émotion, il pouvait à peine parler.",
+    "source": "341d1951"
+  },
+  "word/die Rührung/meaning": {
+    "text": "l’émotion (attendrie)",
+    "source": "62d6b457"
+  },
+  "word/die Scham/exampleTranslation": {
+    "text": "De honte, il regardait par terre.",
+    "source": "1a7b6be9"
+  },
+  "word/die Scham/meaning": {
+    "text": "la honte",
+    "source": "119fbe61"
+  },
+  "word/empört/exampleTranslation": {
+    "text": "Les clients étaient indignés par les prix.",
+    "source": "221a9d64"
+  },
+  "word/empört/meaning": {
+    "text": "indigné",
+    "source": "aefdf8b3"
+  },
+  "word/fähig/exampleTranslation": {
+    "text": "C’est une médecin très compétente.",
+    "source": "4699951e"
+  },
+  "word/fähig/meaning": {
+    "text": "capable, compétent",
+    "source": "33815645"
+  },
+  "word/gerührt/exampleTranslation": {
+    "text": "Mamie était émue par notre cadeau.",
+    "source": "d67411d9"
+  },
+  "word/gerührt/meaning": {
+    "text": "ému",
+    "source": "979fc5d2"
+  },
+  "word/gleichgültig/exampleTranslation": {
+    "text": "Il a haussé les épaules avec indifférence.",
+    "source": "aa79581e"
+  },
+  "word/gleichgültig/meaning": {
+    "text": "indifférent",
+    "source": "ab069b21"
+  },
+  "word/neidisch/exampleTranslation": {
+    "text": "N’envie pas les autres !",
+    "source": "86df8536"
+  },
+  "word/neidisch/meaning": {
+    "text": "envieux, jaloux",
+    "source": "7cba36f3"
+  },
+  "word/peinlich/exampleTranslation": {
+    "text": "La situation était très gênante pour moi.",
+    "source": "5e0b96ba"
+  },
+  "word/peinlich/meaning": {
+    "text": "gênant, embarrassant",
+    "source": "ca5aebab"
+  },
+  "word/sich schämen/exampleTranslation": {
+    "text": "Elle a honte de son mensonge.",
+    "source": "85e57f54"
+  },
+  "word/sich schämen/meaning": {
+    "text": "avoir honte",
+    "source": "d3fff1ed"
+  },
+  "word/ähneln/exampleTranslation": {
+    "text": "Les deux villes se ressemblent.",
+    "source": "33dc74af"
+  },
+  "word/ähneln/meaning": {
+    "text": "ressembler à (soutenu)",
+    "source": "2046ed68"
+  },
+  "word/ähnlich sehen/exampleTranslation": {
+    "text": "On dit que nous nous ressemblons.",
+    "source": "d64ee498"
+  },
+  "word/ähnlich sehen/meaning": {
+    "text": "ressembler à (physiquement)",
+    "source": "ff9597b4"
+  }
+}

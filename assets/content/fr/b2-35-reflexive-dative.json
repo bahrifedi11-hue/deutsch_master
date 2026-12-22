@@ -1,0 +1,382 @@
+{
+  "b2-35-reflexive-dative/examples/0/translation": {
+    "text": "Tu as retenu le numéro de téléphone ?",
+    "source": "4c8abced"
+  },
+  "b2-35-reflexive-dative/examples/1/translation": {
+    "text": "J’ai décidé de m’entraîner tous les jours.",
+    "source": "103ec0c8"
+  },
+  "b2-35-reflexive-dative/examples/2/translation": {
+    "text": "Il a appris la langue tout seul.",
+    "source": "4fbc52ad"
+  },
+  "b2-35-reflexive-dative/examples/3/translation": {
+    "text": "Elle refuse d’en parler.",
+    "source": "55e3ed53"
+  },
+  "b2-35-reflexive-dative/examples/4/translation": {
+    "text": "Les enfants jouent paisiblement ensemble.",
+    "source": "5688e791"
+  },
+  "b2-35-reflexive-dative/exercises/0/explanation": {
+    "text": "Il y a un autre objet, [[keine Zahlen]], le pronom est donc au Dativ : [[mir]].",
+    "source": "7d458cc9"
+  },
+  "b2-35-reflexive-dative/exercises/0/translation": {
+    "text": "Je n’arrive pas à retenir les chiffres.",
+    "source": "5cea7bbd"
+  },
+  "b2-35-reflexive-dative/exercises/1/explanation": {
+    "text": "L’objet [[die Zähne]] est à l’Akkusativ, le pronom est donc [[dir]].",
+    "source": "abfef995"
+  },
+  "b2-35-reflexive-dative/exercises/1/translation": {
+    "text": "Tu te brosses les dents ?",
+    "source": "15c4394b"
+  },
+  "b2-35-reflexive-dative/exercises/2/explanation": {
+    "text": "[[einander]] : chacun fait confiance à l’autre.",
+    "source": "7585d30c"
+  },
+  "b2-35-reflexive-dative/exercises/2/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-35-reflexive-dative/exercises/3/explanation": {
+    "text": "[[sich weigern]], puis une virgule, puis [[zu]] + infinitif.",
+    "source": "3f32f1a8"
+  },
+  "b2-35-reflexive-dative/exercises/3/translation": {
+    "text": "Il refuse de signer le formulaire.",
+    "source": "c125de2a"
+  },
+  "b2-35-reflexive-dative/exercises/4/explanation": {
+    "text": "La préposition et [[einander]] forment un seul mot.",
+    "source": "ab1dc5dc"
+  },
+  "b2-35-reflexive-dative/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Sie sprechen oft ___.]] (mit + einander)",
+    "source": "23edb983"
+  },
+  "b2-35-reflexive-dative/quiz/0/translation": {
+    "text": "Tu as prévu quelque chose pour demain ?",
+    "source": "b767e4b5"
+  },
+  "b2-35-reflexive-dative/quiz/1/translation": {
+    "text": "Je refuse d’attendre plus longtemps.",
+    "source": "17396801"
+  },
+  "b2-35-reflexive-dative/quiz/2/translation": {
+    "text": "Tom et Lea se sont séparés. Ils habitent maintenant loin l’un de l’autre.",
+    "source": "6fcda29f"
+  },
+  "b2-35-reflexive-dative/quiz/3/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-35-reflexive-dative/quiz/4/translation": {
+    "text": "Nous avons visité la maison.",
+    "source": "193638b6"
+  },
+  "b2-35-reflexive-dative/sections/0/body": {
+    "text": "S’il y a un autre objet à l’Akkusativ dans la phrase, le pronom réfléchi est au Dativ : [[mir, dir, sich, uns, euch, sich]].",
+    "source": "88af3577"
+  },
+  "b2-35-reflexive-dative/sections/0/phrases/0/translation": {
+    "text": "Je me lave.",
+    "source": "ff7eaa92"
+  },
+  "b2-35-reflexive-dative/sections/0/phrases/1/translation": {
+    "text": "Je me lave les mains.",
+    "source": "38475989"
+  },
+  "b2-35-reflexive-dative/sections/0/title": {
+    "text": "Quand sich est-il au Dativ ?",
+    "source": "eebd779f"
+  },
+  "b2-35-reflexive-dative/sections/1/phrases/0/translation": {
+    "text": "Je retiens le nom.",
+    "source": "7dfe2dc1"
+  },
+  "b2-35-reflexive-dative/sections/1/phrases/1/translation": {
+    "text": "Imagine, j’ai gagné !",
+    "source": "27eb3f49"
+  },
+  "b2-35-reflexive-dative/sections/1/title": {
+    "text": "Des verbes toujours avec le Dativ",
+    "source": "aa2d045d"
+  },
+  "b2-35-reflexive-dative/sections/2/body": {
+    "text": "[[sich weigern]] · [[sich beeilen]] · [[sich konzentrieren]]. Dans ce sens, ces verbes n’existent pas sans [[sich]] :",
+    "source": "95137de2"
+  },
+  "b2-35-reflexive-dative/sections/2/phrases/0/translation": {
+    "text": "Je refuse de faire ça.",
+    "source": "2b1ceecd"
+  },
+  "b2-35-reflexive-dative/sections/2/title": {
+    "text": "Des verbes réfléchis toujours avec l’Akkusativ",
+    "source": "5d25528a"
+  },
+  "b2-35-reflexive-dative/sections/3/body": {
+    "text": "« L’un l’autre ». Avec une préposition, on écrit un seul mot :",
+    "source": "7c44befb"
+  },
+  "b2-35-reflexive-dative/sections/3/phrases/0/translation": {
+    "text": "Ils s’aident les uns les autres.",
+    "source": "e22287bd"
+  },
+  "b2-35-reflexive-dative/sections/3/phrases/1/translation": {
+    "text": "Nous apprenons ensemble, et les uns des autres.",
+    "source": "27aada39"
+  },
+  "b2-35-reflexive-dative/sections/3/title": {
+    "text": "La réciprocité : einander",
+    "source": "ea7b1e86"
+  },
+  "b2-35-reflexive-dative/support/0/explanation": {
+    "text": "L’objet [[eine Jacke]] est à l’Akkusativ, le pronom est donc [[dir]].",
+    "source": "51d0a2c2"
+  },
+  "b2-35-reflexive-dative/support/0/translation": {
+    "text": "Mets une veste chaude !",
+    "source": "b583569d"
+  },
+  "b2-35-reflexive-dative/support/1/explanation": {
+    "text": "L’objet est [[die Haare]], le pronom est donc au Dativ.",
+    "source": "4d679120"
+  },
+  "b2-35-reflexive-dative/support/1/prompt": {
+    "text": "Complète avec le pronom : [[Ich wasche ___ die Haare.]]",
+    "source": "6e8aeaea"
+  },
+  "b2-35-reflexive-dative/support/10/explanation": {
+    "text": "Le même sens : [[denken an]] + [[einander]] = [[aneinander]].",
+    "source": "4b580558"
+  },
+  "b2-35-reflexive-dative/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-35-reflexive-dative/support/11/explanation": {
+    "text": "[[streiten mit]] : [[miteinander]] à la fin.",
+    "source": "2928253f"
+  },
+  "b2-35-reflexive-dative/support/11/translation": {
+    "text": "Les frères et sœurs ne se disputent jamais.",
+    "source": "d764ba2e"
+  },
+  "b2-35-reflexive-dative/support/12/explanation": {
+    "text": "Avec [[sie]] (pluriel), le pronom réfléchi est toujours [[sich]].",
+    "source": "fae0567f"
+  },
+  "b2-35-reflexive-dative/support/12/translation": {
+    "text": "Mes parents se sont acheté une nouvelle voiture.",
+    "source": "bfd9ced9"
+  },
+  "b2-35-reflexive-dative/support/13/explanation": {
+    "text": "L’objet [[ein Eis]] est à l’Akkusativ, et [[mir]] au Dativ.",
+    "source": "f4b30d35"
+  },
+  "b2-35-reflexive-dative/support/13/prompt": {
+    "text": "À quel cas est le pronom ?",
+    "source": "34a9ef4f"
+  },
+  "b2-35-reflexive-dative/support/14/explanation": {
+    "text": "Il n’y a pas d’autre objet : [[mich]] à l’Akkusativ.",
+    "source": "27596e6d"
+  },
+  "b2-35-reflexive-dative/support/14/prompt": {
+    "text": "À quel cas est le pronom ?",
+    "source": "34a9ef4f"
+  },
+  "b2-35-reflexive-dative/support/2/explanation": {
+    "text": "[[sich etwas vorstellen]] = s’imaginer quelque chose, avec le Dativ.",
+    "source": "28ceaf11"
+  },
+  "b2-35-reflexive-dative/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-35-reflexive-dative/support/3/explanation": {
+    "text": "Le verbe en deuxième, puis [[sich]], puis l’objet.",
+    "source": "01b240e4"
+  },
+  "b2-35-reflexive-dative/support/3/translation": {
+    "text": "Elle retient chaque nouveau mot.",
+    "source": "5f8dc67f"
+  },
+  "b2-35-reflexive-dative/support/4/explanation": {
+    "text": "[[sich beeilen]] avec [[wir]] : [[uns]].",
+    "source": "650b168f"
+  },
+  "b2-35-reflexive-dative/support/4/translation": {
+    "text": "Nous devons nous dépêcher.",
+    "source": "c1283f48"
+  },
+  "b2-35-reflexive-dative/support/5/explanation": {
+    "text": "Il n’y a pas d’autre objet, le pronom est donc à l’Akkusativ : [[dich]].",
+    "source": "ebc3dffe"
+  },
+  "b2-35-reflexive-dative/support/5/translation": {
+    "text": "Concentre-toi sur l’exercice !",
+    "source": "f5cbf0fe"
+  },
+  "b2-35-reflexive-dative/support/6/explanation": {
+    "text": "[[sich weigern]] avec l’accusatif : [[dich]].",
+    "source": "74aafa03"
+  },
+  "b2-35-reflexive-dative/support/6/prompt": {
+    "text": "Complète avec le pronom : [[Du weigerst ___ immer, mir zu helfen.]]",
+    "source": "bcba5224"
+  },
+  "b2-35-reflexive-dative/support/7/explanation": {
+    "text": "Sans autre objet : [[mich]] à l’Akkusativ.",
+    "source": "d70cebbc"
+  },
+  "b2-35-reflexive-dative/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-35-reflexive-dative/support/8/explanation": {
+    "text": "[[helfen]] s’emploie sans préposition, on dit donc simplement [[einander]].",
+    "source": "96491b34"
+  },
+  "b2-35-reflexive-dative/support/8/translation": {
+    "text": "Les bons voisins s’entraident.",
+    "source": "9d7069cd"
+  },
+  "b2-35-reflexive-dative/support/9/explanation": {
+    "text": "La préposition [[von]] et [[einander]] forment un seul mot.",
+    "source": "83055b6d"
+  },
+  "b2-35-reflexive-dative/support/9/prompt": {
+    "text": "Complète avec un seul mot : [[Wir haben lange nichts ___ gehört.]] (von + einander)",
+    "source": "7e5adefd"
+  },
+  "b2-35-reflexive-dative/title": {
+    "text": "Les verbes réfléchis avec le Dativ, et einander",
+    "source": "bf87e10b"
+  },
+  "word/begreifen/exampleTranslation": {
+    "text": "Je ne comprends pas pourquoi il est parti.",
+    "source": "f8aece98"
+  },
+  "word/begreifen/meaning": {
+    "text": "saisir, comprendre",
+    "source": "2e5076b3"
+  },
+  "word/das Erinnerungsvermögen/exampleTranslation": {
+    "text": "Avec l’âge, on se souvient moins bien.",
+    "source": "6d412a51"
+  },
+  "word/das Erinnerungsvermögen/meaning": {
+    "text": "la faculté de se souvenir",
+    "source": "204de548"
+  },
+  "word/das Gedächtnis/exampleTranslation": {
+    "text": "J’ai une mauvaise mémoire des noms.",
+    "source": "faff1a44"
+  },
+  "word/das Gedächtnis/meaning": {
+    "text": "la mémoire (humaine)",
+    "source": "6bc45db2"
+  },
+  "word/die Eselsbrücke/exampleTranslation": {
+    "text": "Avec un moyen mnémotechnique, on apprend plus facilement les règles.",
+    "source": "24f703e0"
+  },
+  "word/die Eselsbrücke/meaning": {
+    "text": "le moyen mnémotechnique",
+    "source": "414cc326"
+  },
+  "word/die Konzentration/exampleTranslation": {
+    "text": "Le bruit gêne la concentration quand on étudie.",
+    "source": "5f03847d"
+  },
+  "word/die Konzentration/meaning": {
+    "text": "la concentration",
+    "source": "98eb8355"
+  },
+  "word/die Vergesslichkeit/exampleTranslation": {
+    "text": "Contre les oublis, une liste est utile.",
+    "source": "91555a1b"
+  },
+  "word/die Vergesslichkeit/meaning": {
+    "text": "l’étourderie, la tendance à oublier",
+    "source": "fab58817"
+  },
+  "word/einander/exampleTranslation": {
+    "text": "Les amis s’écrivent chaque semaine.",
+    "source": "8bc4c51c"
+  },
+  "word/einander/meaning": {
+    "text": "l’un l’autre, les uns les autres",
+    "source": "5ca966d6"
+  },
+  "word/einprägen/exampleTranslation": {
+    "text": "Il faut bien graver ces mots dans sa mémoire.",
+    "source": "38395596"
+  },
+  "word/einprägen/meaning": {
+    "text": "graver (dans la mémoire)",
+    "source": "382dccbb"
+  },
+  "word/miteinander/exampleTranslation": {
+    "text": "Parlez-vous donc !",
+    "source": "f572bd41"
+  },
+  "word/miteinander/meaning": {
+    "text": "ensemble, l’un avec l’autre",
+    "source": "4a19fbfb"
+  },
+  "word/sich aneignen/exampleTranslation": {
+    "text": "On peut acquérir ces connaissances tout seul.",
+    "source": "9e419650"
+  },
+  "word/sich aneignen/meaning": {
+    "text": "acquérir (des connaissances)",
+    "source": "575fae0d"
+  },
+  "word/sich merken/exampleTranslation": {
+    "text": "Je retiens facilement cette règle.",
+    "source": "1720b54c"
+  },
+  "word/sich merken/meaning": {
+    "text": "retenir (dans sa mémoire)",
+    "source": "5a92b175"
+  },
+  "word/sich vornehmen/exampleTranslation": {
+    "text": "J’ai pris beaucoup de résolutions pour la nouvelle année.",
+    "source": "37cbaefb"
+  },
+  "word/sich vornehmen/meaning": {
+    "text": "se proposer de, prendre la résolution de",
+    "source": "3b99e000"
+  },
+  "word/sich weigern/exampleTranslation": {
+    "text": "Le garçon refuse de manger des légumes.",
+    "source": "9d2d6082"
+  },
+  "word/sich weigern/meaning": {
+    "text": "refuser (de faire)",
+    "source": "a9b76a3d"
+  },
+  "word/vergesslich/exampleTranslation": {
+    "text": "Mon grand-père commence à oublier les choses.",
+    "source": "966ed858"
+  },
+  "word/vergesslich/meaning": {
+    "text": "étourdi, qui oublie facilement",
+    "source": "0bb7abb7"
+  },
+  "word/voneinander/exampleTranslation": {
+    "text": "Les enfants apprennent beaucoup les uns des autres.",
+    "source": "1276a0b8"
+  },
+  "word/voneinander/meaning": {
+    "text": "l’un de l’autre",
+    "source": "283c15d4"
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "b2-13-reported-questions/examples/0/translation": {
+    "text": "Le recruteur lui a demandé si elle avait l’esprit d’équipe.",
+    "source": "1f54c823"
+  },
+  "b2-13-reported-questions/examples/1/translation": {
+    "text": "Elle voulait savoir quand commençait la journée d’essai.",
+    "source": "1910634b"
+  },
+  "b2-13-reported-questions/examples/2/translation": {
+    "text": "Il a demandé à la candidate combien elle voulait gagner.",
+    "source": "278bad79"
+  },
+  "b2-13-reported-questions/examples/3/translation": {
+    "text": "La cheffe lui a dit d’apporter ses certificats.",
+    "source": "d0227a97"
+  },
+  "b2-13-reported-questions/examples/4/translation": {
+    "text": "On l’a prié d’attendre un instant dans le couloir.",
+    "source": "ed652498"
+  },
+  "b2-13-reported-questions/exercises/0/explanation": {
+    "text": "Une question sans mot interrogatif se rapporte avec [[ob]].",
+    "source": "111ac4f3"
+  },
+  "b2-13-reported-questions/exercises/0/translation": {
+    "text": "Le chef lui a demandé si elle parlait anglais.",
+    "source": "e4d40208"
+  },
+  "b2-13-reported-questions/exercises/1/explanation": {
+    "text": "Un ordre se rapporte avec [[sollen]] : [[sie solle]].",
+    "source": "c1e6da25"
+  },
+  "b2-13-reported-questions/exercises/1/translation": {
+    "text": "« Soyez à l’heure ! » → Il lui a dit d’être à l’heure.",
+    "source": "2b0e8c41"
+  },
+  "b2-13-reported-questions/exercises/2/explanation": {
+    "text": "[[wo]] reste, et le verbe est à la fin.",
+    "source": "eb268831"
+  },
+  "b2-13-reported-questions/exercises/2/prompt": {
+    "text": "Mets au discours rapporté :",
+    "source": "0e2774fe"
+  },
+  "b2-13-reported-questions/exercises/3/explanation": {
+    "text": "D’abord le mot interrogatif [[wann]], et le verbe [[beginne]] à la fin.",
+    "source": "0b44903f"
+  },
+  "b2-13-reported-questions/exercises/3/translation": {
+    "text": "Il a demandé quand l’entretien commençait.",
+    "source": "cadba7f4"
+  },
+  "b2-13-reported-questions/exercises/4/explanation": {
+    "text": "Une demande polie se rapporte avec [[möge]].",
+    "source": "4a5987b9"
+  },
+  "b2-13-reported-questions/exercises/4/prompt": {
+    "text": "Complète : [[„Setzen Sie sich bitte!“ → Er bat sie, sie ___ sich setzen.]] (demande polie, mögen)",
+    "source": "21bcf304"
+  },
+  "b2-13-reported-questions/quiz/0/translation": {
+    "text": "On lui a demandé s’il avait déjà de l’expérience.",
+    "source": "04ebcd4d"
+  },
+  "b2-13-reported-questions/quiz/1/translation": {
+    "text": "Elle lui a demandé pourquoi il voulait démissionner.",
+    "source": "fd9e0cd0"
+  },
+  "b2-13-reported-questions/quiz/2/translation": {
+    "text": "« Appelez demain ! » → Elle lui a dit d’appeler le lendemain.",
+    "source": "219c6f38"
+  },
+  "b2-13-reported-questions/quiz/3/prompt": {
+    "text": "Le directeur a dit cela un lundi, et on le rapporte une semaine plus tard. Quelle version est correcte ?",
+    "source": "63b9d7ee"
+  },
+  "b2-13-reported-questions/quiz/4/prompt": {
+    "text": "Mets au discours rapporté :",
+    "source": "0e2774fe"
+  },
+  "b2-13-reported-questions/sections/0/body": {
+    "text": "Une question à laquelle on répond par oui ou non se rapporte avec [[ob]], et le verbe est à la fin, au Konjunktiv I :",
+    "source": "054f8771"
+  },
+  "b2-13-reported-questions/sections/0/phrases/0/translation": {
+    "text": "« Avez-vous le temps ? » → Elle lui a demandé s’il avait le temps.",
+    "source": "2d6c5d45"
+  },
+  "b2-13-reported-questions/sections/0/title": {
+    "text": "La question sans mot interrogatif",
+    "source": "2d3c1f75"
+  },
+  "b2-13-reported-questions/sections/1/body": {
+    "text": "Le mot interrogatif reste, et le verbe est à la fin :",
+    "source": "76f45802"
+  },
+  "b2-13-reported-questions/sections/1/phrases/0/translation": {
+    "text": "« Où habitez-vous ? » → Elle lui a demandé où il habitait.",
+    "source": "289793aa"
+  },
+  "b2-13-reported-questions/sections/1/phrases/1/translation": {
+    "text": "« Pourquoi êtes-vous parti ? » → Elle lui a demandé pourquoi il était parti.",
+    "source": "2c0253cf"
+  },
+  "b2-13-reported-questions/sections/1/title": {
+    "text": "La question avec mot interrogatif",
+    "source": "5b0223cd"
+  },
+  "b2-13-reported-questions/sections/2/body": {
+    "text": "Un ordre se rapporte avec [[sollen]], et une demande polie avec [[mögen]] (soutenu) :",
+    "source": "11341c2e"
+  },
+  "b2-13-reported-questions/sections/2/phrases/0/translation": {
+    "text": "« Attendez ! » → Il lui a dit d’attendre.",
+    "source": "68f41bc1"
+  },
+  "b2-13-reported-questions/sections/2/phrases/1/translation": {
+    "text": "« Attendez, s’il vous plaît ! » → Il l’a priée d’attendre.",
+    "source": "fc2d502d"
+  },
+  "b2-13-reported-questions/sections/2/title": {
+    "text": "L’ordre et la demande",
+    "source": "03496a9a"
+  },
+  "b2-13-reported-questions/sections/3/body": {
+    "text": "Si on rapporte les paroles à un autre moment ou depuis un autre lieu, certains mots changent :\n[[heute → an diesem Tag]] · [[morgen → am nächsten Tag]] · [[gestern → am Tag davor]] · [[hier → dort]]",
+    "source": "1f0f27ac"
+  },
+  "b2-13-reported-questions/sections/3/phrases/0/translation": {
+    "text": "« Je commence ici demain. » → Il a dit qu’il commençait là-bas le lendemain.",
+    "source": "39c2edcc"
+  },
+  "b2-13-reported-questions/sections/3/title": {
+    "text": "Le temps et le lieu",
+    "source": "19cd7298"
+  },
+  "b2-13-reported-questions/support/0/explanation": {
+    "text": "Une question à laquelle on répond par oui ou non : [[ob]].",
+    "source": "5970bb71"
+  },
+  "b2-13-reported-questions/support/0/translation": {
+    "text": "Elle m’a demandé si le poste était encore libre.",
+    "source": "5a072ad0"
+  },
+  "b2-13-reported-questions/support/1/explanation": {
+    "text": "Il n’y a pas de mot interrogatif, on utilise donc [[ob]].",
+    "source": "81efee17"
+  },
+  "b2-13-reported-questions/support/1/prompt": {
+    "text": "Complète avec un seul mot : [[„Haben Sie Fragen?“ → Er fragte, ___ sie Fragen habe.]]",
+    "source": "8d1fd6a8"
+  },
+  "b2-13-reported-questions/support/10/explanation": {
+    "text": "[[solle]] rapporte un ordre.",
+    "source": "246537f0"
+  },
+  "b2-13-reported-questions/support/10/prompt": {
+    "text": "Qu’a-t-il dit exactement ?",
+    "source": "f00ae0ac"
+  },
+  "b2-13-reported-questions/support/11/explanation": {
+    "text": "[[solle]] en deuxième position, et l’infinitif à la fin.",
+    "source": "73b0adf3"
+  },
+  "b2-13-reported-questions/support/11/translation": {
+    "text": "Il lui a dit de l’appeler.",
+    "source": "aee32a2a"
+  },
+  "b2-13-reported-questions/support/12/explanation": {
+    "text": "Si on rapporte les paroles depuis un autre lieu, le mot change : [[hier → dort]].",
+    "source": "14a76369"
+  },
+  "b2-13-reported-questions/support/12/prompt": {
+    "text": "On rapporte les paroles depuis un autre lieu. Que devient [[hier]] ?",
+    "source": "2307899e"
+  },
+  "b2-13-reported-questions/support/13/explanation": {
+    "text": "On a rapporté les paroles plus tard : [[heute → an diesem Tag]].",
+    "source": "1a1289bd"
+  },
+  "b2-13-reported-questions/support/13/translation": {
+    "text": "En mai, il a dit : « Je suis en congé aujourd’hui. » → Il a dit qu’il était en congé ce jour-là.",
+    "source": "28e0fd0a"
+  },
+  "b2-13-reported-questions/support/14/explanation": {
+    "text": "[[gestern]], c’est la veille : [[am Tag davor]].",
+    "source": "59f4ab53"
+  },
+  "b2-13-reported-questions/support/14/prompt": {
+    "text": "On rapporte les paroles un mois plus tard. Que devient [[gestern]] ?",
+    "source": "8b3a690d"
+  },
+  "b2-13-reported-questions/support/2/explanation": {
+    "text": "[[ob]] en premier, et le verbe [[wohne]] à la fin.",
+    "source": "29346b70"
+  },
+  "b2-13-reported-questions/support/2/translation": {
+    "text": "Il lui a demandé si elle habitait seule.",
+    "source": "aa229fb2"
+  },
+  "b2-13-reported-questions/support/3/explanation": {
+    "text": "[[ob]] indique une question à laquelle on répond par oui ou non.",
+    "source": "aafa8ddd"
+  },
+  "b2-13-reported-questions/support/3/prompt": {
+    "text": "Qu’a-t-elle dit exactement ?",
+    "source": "a9b12b5a"
+  },
+  "b2-13-reported-questions/support/4/explanation": {
+    "text": "Le mot interrogatif reste : [[wann]].",
+    "source": "7dc9cc31"
+  },
+  "b2-13-reported-questions/support/4/translation": {
+    "text": "« Quand commence le cours ? » → Il a demandé quand le cours commençait.",
+    "source": "9cf22e47"
+  },
+  "b2-13-reported-questions/support/5/explanation": {
+    "text": "Le verbe est à la fin : [[wie sie heiße]].",
+    "source": "4aed38aa"
+  },
+  "b2-13-reported-questions/support/5/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-13-reported-questions/support/6/explanation": {
+    "text": "[[wo]] en premier, et [[sei]] à la fin.",
+    "source": "eeec6df1"
+  },
+  "b2-13-reported-questions/support/6/translation": {
+    "text": "Elle a demandé où se trouvait le bureau.",
+    "source": "9f980089"
+  },
+  "b2-13-reported-questions/support/7/explanation": {
+    "text": "Le passé avec [[haben]] : [[gemacht habe]].",
+    "source": "1924e470"
+  },
+  "b2-13-reported-questions/support/7/translation": {
+    "text": "Le recruteur lui a demandé ce qu’elle avait fait jusque-là.",
+    "source": "0ff5bc64"
+  },
+  "b2-13-reported-questions/support/8/explanation": {
+    "text": "Un ordre se rapporte avec [[solle]].",
+    "source": "7cf6eea7"
+  },
+  "b2-13-reported-questions/support/8/translation": {
+    "text": "« Entrez ! » → Il lui a dit d’entrer.",
+    "source": "d6c438f1"
+  },
+  "b2-13-reported-questions/support/9/explanation": {
+    "text": "Le Konjunktiv I de [[sollen]] : [[er solle]].",
+    "source": "9e1463f5"
+  },
+  "b2-13-reported-questions/support/9/prompt": {
+    "text": "Complète : [[„Schreiben Sie mir!“ → Sie sagte, er ___ ihr schreiben.]] (ordre, sollen)",
+    "source": "3e86f72f"
+  },
+  "b2-13-reported-questions/title": {
+    "text": "Rapporter des questions et des ordres",
+    "source": "532de5ad"
+  },
+  "word/aufgeschlossen/exampleTranslation": {
+    "text": "Notre équipe est jeune et ouverte.",
+    "source": "afde0b22"
+  },
+  "word/aufgeschlossen/meaning": {
+    "text": "ouvert (à la nouveauté)",
+    "source": "8339e629"
+  },
+  "word/belastbar/exampleTranslation": {
+    "text": "À l’hôpital, il faut savoir résister au stress.",
+    "source": "1bee059d"
+  },
+  "word/belastbar/meaning": {
+    "text": "résistant au stress",
+    "source": "5263216a"
+  },
+  "word/der Personaler/exampleTranslation": {
+    "text": "Le recruteur lit chaque jour de nombreuses candidatures.",
+    "source": "b00eaa96"
+  },
+  "word/der Personaler/meaning": {
+    "text": "le recruteur, le responsable du personnel",
+    "source": "3c88579c"
+  },
+  "word/der Quereinsteiger/exampleTranslation": {
+    "text": "Venu d’un autre métier, il a tout appris dans l’entreprise.",
+    "source": "52a928be"
+  },
+  "word/der Quereinsteiger/meaning": {
+    "text": "la personne en reconversion",
+    "source": "1a712ae5"
+  },
+  "word/der Werdegang/exampleTranslation": {
+    "text": "Parlez-nous brièvement de votre parcours.",
+    "source": "effbafc5"
+  },
+  "word/der Werdegang/meaning": {
+    "text": "le parcours (professionnel)",
+    "source": "c82c7f0d"
+  },
+  "word/die Absage/exampleTranslation": {
+    "text": "Après le troisième refus, il était triste.",
+    "source": "9709e95a"
+  },
+  "word/die Absage/meaning": {
+    "text": "le refus, la réponse négative",
+    "source": "7accafee"
+  },
+  "word/die Belastbarkeit/exampleTranslation": {
+    "text": "Dans ce test, on évalue la résistance au stress des candidats.",
+    "source": "d50fd9fc"
+  },
+  "word/die Belastbarkeit/meaning": {
+    "text": "la résistance au stress",
+    "source": "dc985466"
+  },
+  "word/die Einarbeitung/exampleTranslation": {
+    "text": "La mise au courant dure environ quatre semaines.",
+    "source": "12fbf2a0"
+  },
+  "word/die Einarbeitung/meaning": {
+    "text": "la mise au courant (d’un nouvel employé)",
+    "source": "bfeaa0a8"
+  },
+  "word/die Flexibilität/exampleTranslation": {
+    "text": "Ce travail exige de la flexibilité dans les horaires.",
+    "source": "35d52156"
+  },
+  "word/die Flexibilität/meaning": {
+    "text": "la flexibilité",
+    "source": "8de87a95"
+  },
+  "word/die Gehaltsvorstellung/exampleTranslation": {
+    "text": "Veuillez nous indiquer vos prétentions salariales.",
+    "source": "2070d0eb"
+  },
+  "word/die Gehaltsvorstellung/meaning": {
+    "text": "les prétentions salariales",
+    "source": "1f96e394"
+  },
+  "word/die Probearbeit/exampleTranslation": {
+    "text": "Après l’entretien, il y a eu une journée d’essai au magasin.",
+    "source": "477e37f9"
+  },
+  "word/die Probearbeit/meaning": {
+    "text": "la journée d’essai",
+    "source": "0de6ccec"
+  },
+  "word/die Teamfähigkeit/exampleTranslation": {
+    "text": "L’esprit d’équipe est très important dans ce métier.",
+    "source": "fa8be48f"
+  },
+  "word/die Teamfähigkeit/meaning": {
+    "text": "l’esprit d’équipe",
+    "source": "bb107733"
+  },
+  "word/die Zusage/exampleTranslation": {
+    "text": "Hier, j’ai enfin reçu une réponse positive.",
+    "source": "79dd9fa3"
+  },
+  "word/die Zusage/meaning": {
+    "text": "la réponse positive (pour un poste)",
+    "source": "f8c344f5"
+  },
+  "word/eigenständig/exampleTranslation": {
+    "text": "Elle aime travailler de façon autonome.",
+    "source": "81d3a214"
+  },
+  "word/eigenständig/meaning": {
+    "text": "autonome, de façon autonome",
+    "source": "ee39e441"
+  },
+  "word/teamfähig/exampleTranslation": {
+    "text": "Nous cherchons des collaborateurs qui ont l’esprit d’équipe.",
+    "source": "3895778f"
+  },
+  "word/teamfähig/meaning": {
+    "text": "qui a l’esprit d’équipe",
+    "source": "018df357"
+  }
+}

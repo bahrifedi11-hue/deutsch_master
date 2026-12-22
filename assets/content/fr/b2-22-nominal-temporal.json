@@ -1,0 +1,374 @@
+{
+  "b2-22-nominal-temporal/examples/0/translation": {
+    "text": "Avant la démission du ministre, il y a eu de longues discussions.",
+    "source": "7ac792f2"
+  },
+  "b2-22-nominal-temporal/examples/1/translation": {
+    "text": "Après le rachat de l’entreprise, beaucoup de choses ont changé.",
+    "source": "9f91c2a3"
+  },
+  "b2-22-nominal-temporal/examples/2/translation": {
+    "text": "Depuis sa promotion, elle gagne plus.",
+    "source": "38fc1346"
+  },
+  "b2-22-nominal-temporal/examples/3/translation": {
+    "text": "Il a écrit des livres jusqu’à sa mort.",
+    "source": "12c0f4d3"
+  },
+  "b2-22-nominal-temporal/examples/4/translation": {
+    "text": "On éteint la lumière en quittant le bureau.",
+    "source": "cb4f13d0"
+  },
+  "b2-22-nominal-temporal/exercises/0/explanation": {
+    "text": "[[vor]] pour le temps se construit avec le Dativ : [[dem Beginn]].",
+    "source": "584fbc3b"
+  },
+  "b2-22-nominal-temporal/exercises/0/translation": {
+    "text": "Avant que l’examen commence, … → Avant le début de l’examen, …",
+    "source": "ed8b8730"
+  },
+  "b2-22-nominal-temporal/exercises/1/explanation": {
+    "text": "Le sujet [[er]] devient [[sein-]], et le Dativ féminin est [[seiner]].",
+    "source": "36777db0"
+  },
+  "b2-22-nominal-temporal/exercises/1/translation": {
+    "text": "Après être rentré, … → Après son retour, …",
+    "source": "af64e1b1"
+  },
+  "b2-22-nominal-temporal/exercises/2/explanation": {
+    "text": "[[seitdem → seit]] avec le datif : [[ihrem Umzug]].",
+    "source": "97587c09"
+  },
+  "b2-22-nominal-temporal/exercises/2/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-22-nominal-temporal/exercises/3/explanation": {
+    "text": "La préposition et le nom en première position, puis le verbe.",
+    "source": "81f54d3e"
+  },
+  "b2-22-nominal-temporal/exercises/3/translation": {
+    "text": "Après le repas, nous allons nous promener.",
+    "source": "eda5f932"
+  },
+  "b2-22-nominal-temporal/exercises/4/explanation": {
+    "text": "[[als]] pour un même instant devient [[bei]] + Dativ.",
+    "source": "88afb60a"
+  },
+  "b2-22-nominal-temporal/exercises/4/prompt": {
+    "text": "Complète avec une préposition : [[Als sie ankam, regnete es. → ___ ihrer Ankunft regnete es.]]",
+    "source": "d29fbe4f"
+  },
+  "b2-22-nominal-temporal/quiz/0/translation": {
+    "text": "Avant de se marier, … → Avant leur mariage, …",
+    "source": "d9ec9e9b"
+  },
+  "b2-22-nominal-temporal/quiz/1/translation": {
+    "text": "Après que le chef a démissionné, … → Après la démission du chef, …",
+    "source": "2c5ff8f2"
+  },
+  "b2-22-nominal-temporal/quiz/2/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-22-nominal-temporal/quiz/3/translation": {
+    "text": "Depuis sa promotion, il a peu de temps libre.",
+    "source": "fdd9b3b8"
+  },
+  "b2-22-nominal-temporal/quiz/4/translation": {
+    "text": "Depuis sa création, l’entreprise grandit.",
+    "source": "ccd0bfd7"
+  },
+  "b2-22-nominal-temporal/sections/0/body": {
+    "text": "À chaque conjonction de temps correspond une préposition de même sens :\n[[bevor → vor]] · [[nachdem → nach]] · [[als / wenn → bei]] · [[seitdem → seit]] · [[bis → bis zu]]\nToutes ces prépositions se construisent avec le Dativ.",
+    "source": "46a6e31b"
+  },
+  "b2-22-nominal-temporal/sections/0/phrases/0/translation": {
+    "text": "Avant de partir, … → Avant son départ, …",
+    "source": "9a20c0f9"
+  },
+  "b2-22-nominal-temporal/sections/0/phrases/1/translation": {
+    "text": "Après être arrivée, … → Après son arrivée, …",
+    "source": "81b7fc9d"
+  },
+  "b2-22-nominal-temporal/sections/0/title": {
+    "text": "De la conjonction à la préposition",
+    "source": "8bb454d9"
+  },
+  "b2-22-nominal-temporal/sections/1/body": {
+    "text": "Si le sujet est un pronom, il devient un possessif : [[er kam an → seine Ankunft]].\nSi c’est un nom, il passe au Genitiv : [[die Firma wurde gegründet → die Gründung der Firma]].",
+    "source": "19e595c9"
+  },
+  "b2-22-nominal-temporal/sections/1/phrases/0/translation": {
+    "text": "Elle dirige l’équipe depuis la création de l’entreprise.",
+    "source": "bda11f5e"
+  },
+  "b2-22-nominal-temporal/sections/1/title": {
+    "text": "Que devient le sujet ?",
+    "source": "d6aae907"
+  },
+  "b2-22-nominal-temporal/sections/2/phrases/0/translation": {
+    "text": "Tout le monde était présent à la nomination du directeur.",
+    "source": "4e05614c"
+  },
+  "b2-22-nominal-temporal/sections/2/title": {
+    "text": "L’objet aussi passe au Genitiv",
+    "source": "60b3907d"
+  },
+  "b2-22-nominal-temporal/sections/3/body": {
+    "text": "[[während]] est aussi une préposition, mais avec le Genitiv :",
+    "source": "3653bb25"
+  },
+  "b2-22-nominal-temporal/sections/3/phrases/0/translation": {
+    "text": "Pendant son mandat, on a construit deux écoles.",
+    "source": "7590c1c7"
+  },
+  "b2-22-nominal-temporal/sections/3/title": {
+    "text": "während pour le temps",
+    "source": "12d7ada7"
+  },
+  "b2-22-nominal-temporal/support/0/explanation": {
+    "text": "[[bevor → vor]] : avant.",
+    "source": "f06bea5c"
+  },
+  "b2-22-nominal-temporal/support/0/prompt": {
+    "text": "Quelle préposition correspond à [[bevor]] ?",
+    "source": "040f0269"
+  },
+  "b2-22-nominal-temporal/support/1/explanation": {
+    "text": "[[seitdem → seit]] : depuis.",
+    "source": "0be8900c"
+  },
+  "b2-22-nominal-temporal/support/1/translation": {
+    "text": "Depuis qu’il a été malade, il mange sainement. → Depuis sa maladie, il mange sainement.",
+    "source": "7c093204"
+  },
+  "b2-22-nominal-temporal/support/10/explanation": {
+    "text": "On transforme ainsi : [[gründen → die Gründung]].",
+    "source": "05a5b2ec"
+  },
+  "b2-22-nominal-temporal/support/10/prompt": {
+    "text": "Transforme le verbe en nom : [[Die Firma wurde 1990 gegründet. → die ___ der Firma]]",
+    "source": "242fdb65"
+  },
+  "b2-22-nominal-temporal/support/11/explanation": {
+    "text": "Le même sens : [[vor der Reise]] = [[bevor sie reist]].",
+    "source": "a5d8eaca"
+  },
+  "b2-22-nominal-temporal/support/11/translation": {
+    "text": "Avant le voyage, elle fait sa valise.",
+    "source": "7280a2b3"
+  },
+  "b2-22-nominal-temporal/support/12/explanation": {
+    "text": "[[der Abschluss]] au datif : [[seinem]].",
+    "source": "1c8a9a2c"
+  },
+  "b2-22-nominal-temporal/support/12/translation": {
+    "text": "Après son diplôme, il cherche du travail.",
+    "source": "1c6f2d93"
+  },
+  "b2-22-nominal-temporal/support/13/explanation": {
+    "text": "[[während]] avec le Genitiv, au féminin : [[ihrer]].",
+    "source": "552156be"
+  },
+  "b2-22-nominal-temporal/support/13/translation": {
+    "text": "Pendant son mandat, les salaires ont augmenté.",
+    "source": "c0589ecd"
+  },
+  "b2-22-nominal-temporal/support/14/explanation": {
+    "text": "[[seit]] avec le Dativ masculin : [[dem Umzug]].",
+    "source": "b7953238"
+  },
+  "b2-22-nominal-temporal/support/14/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-22-nominal-temporal/support/2/explanation": {
+    "text": "[[bis]] avec une phrase devient [[bis zu]] + Dativ.",
+    "source": "e26a1c85"
+  },
+  "b2-22-nominal-temporal/support/2/prompt": {
+    "text": "Complète avec deux mots : [[Er arbeitete, bis er starb. → Er arbeitete ___ seinem Tod.]]",
+    "source": "145b708e"
+  },
+  "b2-22-nominal-temporal/support/3/explanation": {
+    "text": "On transforme ainsi : [[wenn → bei]] : [[bei dem = beim]].",
+    "source": "2d8d4149"
+  },
+  "b2-22-nominal-temporal/support/3/translation": {
+    "text": "Quand on traverse la rue, … → En traversant la rue, …",
+    "source": "7d08cfd2"
+  },
+  "b2-22-nominal-temporal/support/4/explanation": {
+    "text": "Le sujet passe au Genitiv : [[des Kindes]].",
+    "source": "2a90e346"
+  },
+  "b2-22-nominal-temporal/support/4/translation": {
+    "text": "Quand l’enfant est né, … → À la naissance de l’enfant, …",
+    "source": "5f848aec"
+  },
+  "b2-22-nominal-temporal/support/5/explanation": {
+    "text": "[[sie → ihr-]], et le Dativ féminin est [[ihrer]].",
+    "source": "7b033099"
+  },
+  "b2-22-nominal-temporal/support/5/translation": {
+    "text": "Après être partie, … → Après son départ, …",
+    "source": "172039e1"
+  },
+  "b2-22-nominal-temporal/support/6/explanation": {
+    "text": "[[ich → mein-]], et [[die Abfahrt]] au Dativ : [[meiner]].",
+    "source": "77239fa7"
+  },
+  "b2-22-nominal-temporal/support/6/prompt": {
+    "text": "Complète avec un possessif : [[Bevor ich abfahre, … → Vor ___ Abfahrt …]]",
+    "source": "ed552569"
+  },
+  "b2-22-nominal-temporal/support/7/explanation": {
+    "text": "Le nom sujet passe au Genitiv : [[des Ministers]].",
+    "source": "0dc14290"
+  },
+  "b2-22-nominal-temporal/support/7/prompt": {
+    "text": "Que devient le sujet quand c’est un nom ?",
+    "source": "cfc39ee4"
+  },
+  "b2-22-nominal-temporal/support/8/explanation": {
+    "text": "[[vor Beginn]] est une expression courante sans article, suivie du Genitiv.",
+    "source": "183c596b"
+  },
+  "b2-22-nominal-temporal/support/8/prompt": {
+    "text": "Transforme avec un nom :",
+    "source": "79d5999d"
+  },
+  "b2-22-nominal-temporal/support/9/explanation": {
+    "text": "[[nach → nachdem]], et [[seiner → er]].",
+    "source": "84556cef"
+  },
+  "b2-22-nominal-temporal/support/9/prompt": {
+    "text": "Transforme en phrase :",
+    "source": "9fda12ea"
+  },
+  "b2-22-nominal-temporal/title": {
+    "text": "Le temps avec un nom : vor, nach, bei et seit",
+    "source": "0b35e14f"
+  },
+  "word/befördern/exampleTranslation": {
+    "text": "Elle a été promue le mois dernier.",
+    "source": "e9fbc885"
+  },
+  "word/befördern/meaning": {
+    "text": "promouvoir",
+    "source": "a500c443"
+  },
+  "word/der Amtsantritt/exampleTranslation": {
+    "text": "Lors de sa prise de fonctions, il n’avait que 35 ans.",
+    "source": "6ed91906"
+  },
+  "word/der Amtsantritt/meaning": {
+    "text": "la prise de fonctions",
+    "source": "6848f844"
+  },
+  "word/der Gründer/exampleTranslation": {
+    "text": "Le fondateur de l’entreprise a déjà 90 ans.",
+    "source": "85a65249"
+  },
+  "word/der Gründer/meaning": {
+    "text": "le fondateur",
+    "source": "1ecdb271"
+  },
+  "word/der Nachfolger/exampleTranslation": {
+    "text": "Le successeur du chef vient de Brême.",
+    "source": "c324f059"
+  },
+  "word/der Nachfolger/meaning": {
+    "text": "le successeur",
+    "source": "a4a5a5db"
+  },
+  "word/der Rücktritt/exampleTranslation": {
+    "text": "Beaucoup ont demandé la démission du ministre.",
+    "source": "4fca4930"
+  },
+  "word/der Rücktritt/meaning": {
+    "text": "la démission (d’une fonction)",
+    "source": "2a9b13c7"
+  },
+  "word/der Vorgänger/exampleTranslation": {
+    "text": "Mon prédécesseur m’a tout expliqué.",
+    "source": "159308dd"
+  },
+  "word/der Vorgänger/meaning": {
+    "text": "le prédécesseur",
+    "source": "ff1c4e74"
+  },
+  "word/die Amtszeit/exampleTranslation": {
+    "text": "Son mandat se termine l’an prochain.",
+    "source": "c7fdb2d1"
+  },
+  "word/die Amtszeit/meaning": {
+    "text": "le mandat (durée)",
+    "source": "68027c8a"
+  },
+  "word/die Beförderung/exampleTranslation": {
+    "text": "Il a fêté sa promotion avec ses collègues.",
+    "source": "4638fe66"
+  },
+  "word/die Beförderung/meaning": {
+    "text": "la promotion (professionnelle)",
+    "source": "0e26587b"
+  },
+  "word/die Ernennung/exampleTranslation": {
+    "text": "La nomination de la nouvelle ministre a été une surprise.",
+    "source": "a429103f"
+  },
+  "word/die Ernennung/meaning": {
+    "text": "la nomination",
+    "source": "4c19444f"
+  },
+  "word/die Gründerin/exampleTranslation": {
+    "text": "La fondatrice dirige encore elle-même l’entreprise.",
+    "source": "3f7773f5"
+  },
+  "word/die Gründerin/meaning": {
+    "text": "la fondatrice",
+    "source": "b713f75f"
+  },
+  "word/die Gründung/exampleTranslation": {
+    "text": "L’association a été créée en 1985.",
+    "source": "460fba51"
+  },
+  "word/die Gründung/meaning": {
+    "text": "la fondation, la création",
+    "source": "be4a1489"
+  },
+  "word/die Laufbahn/exampleTranslation": {
+    "text": "Sa carrière a commencé dans un petit bureau.",
+    "source": "4da19e73"
+  },
+  "word/die Laufbahn/meaning": {
+    "text": "la carrière, le parcours",
+    "source": "fd419706"
+  },
+  "word/die Übernahme/exampleTranslation": {
+    "text": "Après le rachat, l’entreprise a changé de nom.",
+    "source": "ebadc090"
+  },
+  "word/die Übernahme/meaning": {
+    "text": "le rachat (d’une entreprise)",
+    "source": "5d92ac97"
+  },
+  "word/ernennen/exampleTranslation": {
+    "text": "On l’a nommée directrice.",
+    "source": "25787c50"
+  },
+  "word/ernennen/meaning": {
+    "text": "nommer (à un poste)",
+    "source": "a3256e67"
+  },
+  "word/übernehmen/exampleTranslation": {
+    "text": "Qui prend la direction demain ?",
+    "source": "56e99af3"
+  },
+  "word/übernehmen/meaning": {
+    "text": "se charger de, prendre en charge",
+    "source": "563621f8"
+  }
+}

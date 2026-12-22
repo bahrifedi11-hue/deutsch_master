@@ -1,0 +1,402 @@
+{
+  "b2-50-idioms/examples/0/translation": {
+    "text": "À cause de la pluie, la fête est tombée à l’eau.",
+    "source": "60654858"
+  },
+  "b2-50-idioms/examples/1/translation": {
+    "text": "Tu as vraiment eu du bol !",
+    "source": "a5d6eef3"
+  },
+  "b2-50-idioms/examples/2/translation": {
+    "text": "Au milieu de son discours, elle a perdu le fil.",
+    "source": "0fa88348"
+  },
+  "b2-50-idioms/examples/3/translation": {
+    "text": "Sa blague a brisé la glace.",
+    "source": "7271af18"
+  },
+  "b2-50-idioms/examples/4/translation": {
+    "text": "Arrête de tourner autour du pot !",
+    "source": "1aceef53"
+  },
+  "b2-50-idioms/exercises/0/explanation": {
+    "text": "L’expression est fixe : [[die Daumen drücken]].",
+    "source": "896c60f6"
+  },
+  "b2-50-idioms/exercises/0/translation": {
+    "text": "Ton examen est demain ? Je croise les doigts pour toi !",
+    "source": "b4eca2db"
+  },
+  "b2-50-idioms/exercises/1/explanation": {
+    "text": "[[ins Wasser fallen]] = être annulé, tomber à l’eau.",
+    "source": "73db58a1"
+  },
+  "b2-50-idioms/exercises/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-50-idioms/exercises/2/explanation": {
+    "text": "L’expression est fixe : [[unter vier Augen]] = à deux, sans témoins.",
+    "source": "a1cb27e8"
+  },
+  "b2-50-idioms/exercises/2/translation": {
+    "text": "Je voudrais te parler en tête à tête.",
+    "source": "0abfe331"
+  },
+  "b2-50-idioms/exercises/3/explanation": {
+    "text": "L’objet [[den Faden]] devant le Partizip II.",
+    "source": "daa72d94"
+  },
+  "b2-50-idioms/exercises/3/translation": {
+    "text": "Il a perdu le fil.",
+    "source": "b17e67d5"
+  },
+  "b2-50-idioms/exercises/4/explanation": {
+    "text": "L’expression : [[Schwein haben]] = avoir de la chance.",
+    "source": "14e28bf4"
+  },
+  "b2-50-idioms/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Das war knapp! Da haben wir ___ gehabt.]] (un animal, au sens de « chance »)",
+    "source": "a2b9c47a"
+  },
+  "b2-50-idioms/quiz/0/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-50-idioms/quiz/1/translation": {
+    "text": "J’en ai ras le bol de ce bruit !",
+    "source": "5cd217f3"
+  },
+  "b2-50-idioms/quiz/2/prompt": {
+    "text": "Dans quelle situation dit-on cela ?",
+    "source": "ef855338"
+  },
+  "b2-50-idioms/quiz/3/prompt": {
+    "text": "Quelle phrase convient à une lettre officielle ?",
+    "source": "38fc12f8"
+  },
+  "b2-50-idioms/quiz/4/translation": {
+    "text": "Le professeur a fermé les yeux.",
+    "source": "fbd892fe"
+  },
+  "b2-50-idioms/sections/0/body": {
+    "text": "L’expression a un sens à elle, qui n’est pas la somme de ses mots. On l’apprend en entier, sans changer le nom :",
+    "source": "d64558ca"
+  },
+  "b2-50-idioms/sections/0/phrases/0/translation": {
+    "text": "Je croise les doigts pour toi ! (mot à mot : je te presse les pouces)",
+    "source": "e9296100"
+  },
+  "b2-50-idioms/sections/0/phrases/1/translation": {
+    "text": "Notre pique-nique est tombé à l’eau.",
+    "source": "47d80246"
+  },
+  "b2-50-idioms/sections/0/title": {
+    "text": "Un tout",
+    "source": "b331d0d2"
+  },
+  "b2-50-idioms/sections/1/body": {
+    "text": "On conjugue le verbe et on change le pronom, le reste est fixe :",
+    "source": "986171d8"
+  },
+  "b2-50-idioms/sections/1/phrases/0/translation": {
+    "text": "Il a fermé les yeux là-dessus.",
+    "source": "02cc2afe"
+  },
+  "b2-50-idioms/sections/1/phrases/1/translation": {
+    "text": "Elle me fait toujours marcher.",
+    "source": "51bd4167"
+  },
+  "b2-50-idioms/sections/1/title": {
+    "text": "Le verbe change comme d’habitude",
+    "source": "3d7cbdf2"
+  },
+  "b2-50-idioms/sections/2/body": {
+    "text": "La plupart appartiennent à la langue familière. On ne les utilise pas dans une lettre officielle :",
+    "source": "7e81a171"
+  },
+  "b2-50-idioms/sections/2/phrases/0/translation": {
+    "text": "J’en ai ras le bol ! (familier)",
+    "source": "18e16cc4"
+  },
+  "b2-50-idioms/sections/2/phrases/1/translation": {
+    "text": "Je n’en suis pas satisfait. (soutenu)",
+    "source": "bc1cd6ac"
+  },
+  "b2-50-idioms/sections/2/title": {
+    "text": "Où l’utilise-t-on ?",
+    "source": "ddf80610"
+  },
+  "b2-50-idioms/sections/3/body": {
+    "text": "On ne traduit pas mot à mot, on retient une situation :",
+    "source": "6396bdc5"
+  },
+  "b2-50-idioms/sections/3/phrases/0/translation": {
+    "text": "Juste avant le mariage, il a eu peur et a hésité.",
+    "source": "769cf8f0"
+  },
+  "b2-50-idioms/sections/3/phrases/1/translation": {
+    "text": "Pouvons-nous parler en tête à tête ?",
+    "source": "754f83e4"
+  },
+  "b2-50-idioms/sections/3/title": {
+    "text": "On les apprend avec une situation",
+    "source": "16f9700a"
+  },
+  "b2-50-idioms/support/0/explanation": {
+    "text": "[[auf Wolke sieben]] = au comble du bonheur, en général par amour.",
+    "source": "4d0d25d1"
+  },
+  "b2-50-idioms/support/0/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-50-idioms/support/1/explanation": {
+    "text": "Comme l’autruche : ignorer le problème.",
+    "source": "596b6f18"
+  },
+  "b2-50-idioms/support/1/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-50-idioms/support/10/explanation": {
+    "text": "[[ein Auge zudrücken]] = fermer les yeux sur une faute.",
+    "source": "98ca8009"
+  },
+  "b2-50-idioms/support/10/prompt": {
+    "text": "Le policier ne t’a pas mis d’amende. Qu’a-t-il fait ?",
+    "source": "30142e46"
+  },
+  "b2-50-idioms/support/11/answer": {
+    "text": "la langue familière",
+    "source": "488b8b7a"
+  },
+  "b2-50-idioms/support/11/distractors/0": {
+    "text": "une lettre à une administration",
+    "source": "c456d1a2"
+  },
+  "b2-50-idioms/support/11/distractors/1": {
+    "text": "un texte de loi",
+    "source": "6b99173f"
+  },
+  "b2-50-idioms/support/11/explanation": {
+    "text": "Une expression familière au sens de [[Glück haben]].",
+    "source": "e1a001cb"
+  },
+  "b2-50-idioms/support/11/prompt": {
+    "text": "Quel style convient à [[Schwein haben]] ?",
+    "source": "8c666d73"
+  },
+  "b2-50-idioms/support/12/explanation": {
+    "text": "[[Glück haben]] convient à tous les styles.",
+    "source": "daebe653"
+  },
+  "b2-50-idioms/support/12/prompt": {
+    "text": "Quelle phrase est la plus soutenue ?",
+    "source": "2e9b3ccd"
+  },
+  "b2-50-idioms/support/13/explanation": {
+    "text": "En style soutenu : [[absagen]].",
+    "source": "43604a0e"
+  },
+  "b2-50-idioms/support/13/prompt": {
+    "text": "Transforme en style soutenu :",
+    "source": "71afcb6b"
+  },
+  "b2-50-idioms/support/14/explanation": {
+    "text": "L’expression : [[den Faden verlieren]].",
+    "source": "7d588c13"
+  },
+  "b2-50-idioms/support/14/translation": {
+    "text": "Il a perdu le fil et ne savait plus comment continuer.",
+    "source": "c6d9ac1e"
+  },
+  "b2-50-idioms/support/2/explanation": {
+    "text": "[[aus allen Wolken fallen]] = être complètement surpris.",
+    "source": "65645780"
+  },
+  "b2-50-idioms/support/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-50-idioms/support/3/explanation": {
+    "text": "L’expression est fixe : [[um den heißen Brei reden]].",
+    "source": "c126ebd6"
+  },
+  "b2-50-idioms/support/3/translation": {
+    "text": "Ne tourne pas autour du pot ! Dis ce que tu veux !",
+    "source": "ec633ce9"
+  },
+  "b2-50-idioms/support/4/explanation": {
+    "text": "L’expression : [[kalte Füße bekommen]] = avoir peur et hésiter.",
+    "source": "d1d3db61"
+  },
+  "b2-50-idioms/support/4/translation": {
+    "text": "Avant le saut, il a eu peur.",
+    "source": "fd6c4086"
+  },
+  "b2-50-idioms/support/5/explanation": {
+    "text": "L’expression : [[das Eis brechen]].",
+    "source": "09dce9c0"
+  },
+  "b2-50-idioms/support/5/prompt": {
+    "text": "Complète avec un seul mot : [[Sein Lachen hat das ___ gebrochen.]] (il a détendu l’atmosphère)",
+    "source": "00f4fd75"
+  },
+  "b2-50-idioms/support/6/explanation": {
+    "text": "La personne au Dativ, [[ihrem Bruder]], puis [[die Daumen]].",
+    "source": "7cf6e44b"
+  },
+  "b2-50-idioms/support/6/translation": {
+    "text": "Elle croise les doigts pour son frère.",
+    "source": "07f50d8b"
+  },
+  "b2-50-idioms/support/7/explanation": {
+    "text": "On souhaite bonne chance avec [[die Daumen drücken]].",
+    "source": "3715253d"
+  },
+  "b2-50-idioms/support/7/prompt": {
+    "text": "Que dis-tu à un ami avant un examen important ?",
+    "source": "f7e00610"
+  },
+  "b2-50-idioms/support/8/explanation": {
+    "text": "[[ins Wasser fallen]] = être annulé, tomber à l’eau.",
+    "source": "73db58a1"
+  },
+  "b2-50-idioms/support/8/prompt": {
+    "text": "La pluie est arrivée et la fête a été annulée. Que dit-on ?",
+    "source": "f192a5d9"
+  },
+  "b2-50-idioms/support/9/explanation": {
+    "text": "[[Schwein haben]] = avoir une chance inattendue.",
+    "source": "96ef180f"
+  },
+  "b2-50-idioms/support/9/prompt": {
+    "text": "Tu allais rater le train, mais il a eu du retard. Que dis-tu ?",
+    "source": "6fead958"
+  },
+  "b2-50-idioms/title": {
+    "text": "Expressions et images : Redewendungen",
+    "source": "486818b0"
+  },
+  "word/Schwein haben/exampleTranslation": {
+    "text": "Passer le contrôle sans billet ? Il faut vraiment avoir du bol !",
+    "source": "a396a036"
+  },
+  "word/Schwein haben/meaning": {
+    "text": "avoir du bol (familier)",
+    "source": "2cd90cc0"
+  },
+  "word/Tomaten auf den Augen haben/exampleTranslation": {
+    "text": "Mais la clé est là ! Tu ne vois vraiment rien !",
+    "source": "e0073fd0"
+  },
+  "word/Tomaten auf den Augen haben/meaning": {
+    "text": "ne pas voir ce qu’on a sous le nez",
+    "source": "e282d2e7"
+  },
+  "word/auf Wolke sieben/exampleTranslation": {
+    "text": "Depuis leur première rencontre, il est sur un petit nuage.",
+    "source": "ffdbf71e"
+  },
+  "word/auf Wolke sieben/meaning": {
+    "text": "sur un petit nuage (par amour)",
+    "source": "b81d29fc"
+  },
+  "word/auf den Arm nehmen/exampleTranslation": {
+    "text": "Tu veux me faire marcher ?",
+    "source": "b39c8810"
+  },
+  "word/auf den Arm nehmen/meaning": {
+    "text": "faire marcher (quelqu’un)",
+    "source": "eda5853b"
+  },
+  "word/aus allen Wolken fallen/exampleTranslation": {
+    "text": "Quand il entendra ça, il tombera des nues.",
+    "source": "c18232df"
+  },
+  "word/aus allen Wolken fallen/meaning": {
+    "text": "tomber des nues",
+    "source": "ac9da0c4"
+  },
+  "word/das Eis brechen/exampleTranslation": {
+    "text": "Une petite blague peut briser la glace.",
+    "source": "5ccfee81"
+  },
+  "word/das Eis brechen/meaning": {
+    "text": "briser la glace",
+    "source": "a85051b8"
+  },
+  "word/den Faden verlieren/exampleTranslation": {
+    "text": "Pendant un exposé, tout le monde peut perdre le fil.",
+    "source": "d53d5817"
+  },
+  "word/den Faden verlieren/meaning": {
+    "text": "perdre le fil",
+    "source": "6bae2c27"
+  },
+  "word/den Kopf in den Sand stecken/exampleTranslation": {
+    "text": "Ça ne sert à rien de faire l’autruche.",
+    "source": "6db99551"
+  },
+  "word/den Kopf in den Sand stecken/meaning": {
+    "text": "faire l’autruche",
+    "source": "f5f42940"
+  },
+  "word/die Daumen drücken/exampleTranslation": {
+    "text": "Nous croiserons tous les doigts pour toi.",
+    "source": "3702e2dd"
+  },
+  "word/die Daumen drücken/meaning": {
+    "text": "croiser les doigts (pour quelqu’un)",
+    "source": "b8995d1f"
+  },
+  "word/die Nase voll haben/exampleTranslation": {
+    "text": "Un jour, elle en aura ras le bol.",
+    "source": "99e6bd28"
+  },
+  "word/die Nase voll haben/meaning": {
+    "text": "en avoir ras le bol",
+    "source": "8afe89a4"
+  },
+  "word/ein Auge zudrücken/exampleTranslation": {
+    "text": "Pouvez-vous fermer les yeux aujourd’hui ?",
+    "source": "cab6a0bc"
+  },
+  "word/ein Auge zudrücken/meaning": {
+    "text": "fermer les yeux (sur une faute)",
+    "source": "abdb628d"
+  },
+  "word/ins Wasser fallen/exampleTranslation": {
+    "text": "Espérons que la fête ne tombera pas à l’eau.",
+    "source": "972b66ed"
+  },
+  "word/ins Wasser fallen/meaning": {
+    "text": "tomber à l’eau (projet)",
+    "source": "44f60633"
+  },
+  "word/kalte Füße bekommen/exampleTranslation": {
+    "text": "Avant un déménagement, on peut très bien prendre peur.",
+    "source": "aea33aa5"
+  },
+  "word/kalte Füße bekommen/meaning": {
+    "text": "prendre peur, se dégonfler",
+    "source": "e1746e88"
+  },
+  "word/um den heißen Brei reden/exampleTranslation": {
+    "text": "Tu n’as pas besoin de tourner autour du pot.",
+    "source": "c908a1e7"
+  },
+  "word/um den heißen Brei reden/meaning": {
+    "text": "tourner autour du pot",
+    "source": "30d285e4"
+  },
+  "word/unter vier Augen/exampleTranslation": {
+    "text": "Il vaut mieux en discuter en tête à tête.",
+    "source": "15859fd0"
+  },
+  "word/unter vier Augen/meaning": {
+    "text": "en tête à tête, entre quatre yeux",
+    "source": "cf667078"
+  }
+}

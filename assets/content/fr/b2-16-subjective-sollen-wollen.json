@@ -1,0 +1,390 @@
+{
+  "b2-16-subjective-sollen-wollen/examples/0/translation": {
+    "text": "L’homme aurait escroqué beaucoup de gens.",
+    "source": "4c710ac8"
+  },
+  "b2-16-subjective-sollen-wollen/examples/1/translation": {
+    "text": "Elle prétend ne pas avoir falsifié la signature.",
+    "source": "f6723f42"
+  },
+  "b2-16-subjective-sollen-wollen/examples/2/translation": {
+    "text": "Il paraît que le tableau est un faux.",
+    "source": "6d6d3a4c"
+  },
+  "b2-16-subjective-sollen-wollen/examples/3/translation": {
+    "text": "Il prétend avoir été malade hier.",
+    "source": "7ad4d728"
+  },
+  "b2-16-subjective-sollen-wollen/examples/4/translation": {
+    "text": "Les escrocs se seraient enfuis à l’étranger.",
+    "source": "1afaeb97"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/0/explanation": {
+    "text": "Ce sont les autres qui le disent de lui : [[soll]].",
+    "source": "3373c957"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/0/translation": {
+    "text": "On dit que le nouveau chef est sévère. → Il paraît que le nouveau chef est sévère.",
+    "source": "68298184"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/1/explanation": {
+    "text": "Il le dit de lui-même : [[will]].",
+    "source": "9c5b5c7b"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/1/translation": {
+    "text": "Il dit qu’il ne savait rien. Je ne le crois pas. → Il prétend n’avoir rien su.",
+    "source": "f92fff05"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/2/explanation": {
+    "text": "[[soll]] avec [[gewesen sein]] : une rumeur sur le passé.",
+    "source": "804fce87"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/3/explanation": {
+    "text": "[[will]] est en deuxième position, et [[gesehen haben]] à la fin.",
+    "source": "91f442a4"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/3/translation": {
+    "text": "Il prétend avoir vu le voleur.",
+    "source": "4de7db7b"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/4/explanation": {
+    "text": "Le passé après [[soll]] : Partizip II avec [[haben]].",
+    "source": "a4e683c1"
+  },
+  "b2-16-subjective-sollen-wollen/exercises/4/prompt": {
+    "text": "Complète : [[Man sagt, dass er im Lotto gewonnen hat. → Er soll im Lotto gewonnen ___.]]",
+    "source": "b72dfa2b"
+  },
+  "b2-16-subjective-sollen-wollen/quiz/0/translation": {
+    "text": "Le journal écrit que la star est malade. → Il paraît que la star est malade.",
+    "source": "391f56e4"
+  },
+  "b2-16-subjective-sollen-wollen/quiz/1/translation": {
+    "text": "Elle affirme connaître le voleur. → Elle prétend connaître le voleur.",
+    "source": "65a4c14d"
+  },
+  "b2-16-subjective-sollen-wollen/quiz/2/translation": {
+    "text": "Le coupable se serait enfui en train.",
+    "source": "2312a22b"
+  },
+  "b2-16-subjective-sollen-wollen/quiz/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-16-subjective-sollen-wollen/quiz/4/translation": {
+    "text": "Il paraît qu’elle a trompé son mari.",
+    "source": "fc17ae86"
+  },
+  "b2-16-subjective-sollen-wollen/sections/0/body": {
+    "text": "On rapporte une information entendue ou lue, dont on n’est pas sûr. On parle de quelqu’un d’autre ou d’une chose :",
+    "source": "3c650383"
+  },
+  "b2-16-subjective-sollen-wollen/sections/0/phrases/0/translation": {
+    "text": "On dit qu’elle est très riche.",
+    "source": "d7821b91"
+  },
+  "b2-16-subjective-sollen-wollen/sections/0/phrases/1/translation": {
+    "text": "Il paraît que l’hôtel est bien.",
+    "source": "e5232f1e"
+  },
+  "b2-16-subjective-sollen-wollen/sections/0/title": {
+    "text": "sollen : on dit de quelqu’un que…",
+    "source": "bf50cf0e"
+  },
+  "b2-16-subjective-sollen-wollen/sections/1/body": {
+    "text": "La personne dit quelque chose sur elle-même, et nous n’y croyons pas tout à fait :",
+    "source": "3153e556"
+  },
+  "b2-16-subjective-sollen-wollen/sections/1/phrases/0/translation": {
+    "text": "Il prétend être un médecin connu.",
+    "source": "a4075cdd"
+  },
+  "b2-16-subjective-sollen-wollen/sections/1/title": {
+    "text": "wollen : quelqu’un prétend quelque chose sur lui-même",
+    "source": "635d9f7a"
+  },
+  "b2-16-subjective-sollen-wollen/sections/2/body": {
+    "text": "Le verbe de modalité reste au présent, suivi du Partizip II avec [[haben]] ou [[sein]] :",
+    "source": "0883f1d3"
+  },
+  "b2-16-subjective-sollen-wollen/sections/2/phrases/0/translation": {
+    "text": "Il prétend n’avoir rien vu.",
+    "source": "0b617690"
+  },
+  "b2-16-subjective-sollen-wollen/sections/2/phrases/1/translation": {
+    "text": "Il paraît qu’elle est partie vivre au Canada.",
+    "source": "9eee3a8f"
+  },
+  "b2-16-subjective-sollen-wollen/sections/2/title": {
+    "text": "au passé",
+    "source": "437165ba"
+  },
+  "b2-16-subjective-sollen-wollen/sections/3/body": {
+    "text": "C’est le contexte qui décide. Si le verbe de modalité est suivi d’un Partizip II avec [[haben]] ou [[sein]], il s’agit en général d’une prétention ou d’une rumeur :",
+    "source": "65452462"
+  },
+  "b2-16-subjective-sollen-wollen/sections/3/phrases/0/translation": {
+    "text": "Il veut apprendre l’allemand.",
+    "source": "4a68ffe8"
+  },
+  "b2-16-subjective-sollen-wollen/sections/3/phrases/1/translation": {
+    "text": "Il prétend avoir appris l’allemand en un mois.",
+    "source": "a0982f1f"
+  },
+  "b2-16-subjective-sollen-wollen/sections/3/phrases/2/translation": {
+    "text": "Tu dois dormir plus, dit le médecin.",
+    "source": "deaf0d35"
+  },
+  "b2-16-subjective-sollen-wollen/sections/3/title": {
+    "text": "Sens ordinaire ou prétention ?",
+    "source": "43f8e1e4"
+  },
+  "b2-16-subjective-sollen-wollen/support/0/explanation": {
+    "text": "Une information entendue au sujet d’une chose : [[soll]].",
+    "source": "345a1aba"
+  },
+  "b2-16-subjective-sollen-wollen/support/0/translation": {
+    "text": "J’ai entendu dire que le restaurant était cher. → Il paraît que le restaurant est cher.",
+    "source": "7cadc4cf"
+  },
+  "b2-16-subjective-sollen-wollen/support/1/explanation": {
+    "text": "[[soll]] en deuxième position, et [[sein]] à la fin.",
+    "source": "ca4b81ac"
+  },
+  "b2-16-subjective-sollen-wollen/support/1/translation": {
+    "text": "Il paraît que le film est très captivant.",
+    "source": "15e8976b"
+  },
+  "b2-16-subjective-sollen-wollen/support/10/explanation": {
+    "text": "L’ordre : le Partizip II, puis [[haben]] à la fin.",
+    "source": "08f25085"
+  },
+  "b2-16-subjective-sollen-wollen/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-16-subjective-sollen-wollen/support/11/explanation": {
+    "text": "[[verkauft haben]] ensemble à la fin.",
+    "source": "1f5d8e29"
+  },
+  "b2-16-subjective-sollen-wollen/support/11/translation": {
+    "text": "Il paraît qu’il a vendu sa voiture.",
+    "source": "4f7a52ad"
+  },
+  "b2-16-subjective-sollen-wollen/support/12/explanation": {
+    "text": "[[gewesen sein]] renvoie au passé : c’est une prétention, pas une volonté.",
+    "source": "2074a846"
+  },
+  "b2-16-subjective-sollen-wollen/support/12/prompt": {
+    "text": "Quelle phrase exprime une prétention ?",
+    "source": "c3c0fa3d"
+  },
+  "b2-16-subjective-sollen-wollen/support/13/explanation": {
+    "text": "Ici, [[Du sollst …]] est une demande faite par quelqu’un d’autre.",
+    "source": "c7bee9bc"
+  },
+  "b2-16-subjective-sollen-wollen/support/13/prompt": {
+    "text": "Quelle phrase est une demande, et non une rumeur ?",
+    "source": "4cfe2417"
+  },
+  "b2-16-subjective-sollen-wollen/support/14/explanation": {
+    "text": "Une information rapportée sur une chose : il paraît que.",
+    "source": "d4ee4aec"
+  },
+  "b2-16-subjective-sollen-wollen/support/14/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-16-subjective-sollen-wollen/support/2/explanation": {
+    "text": "Une rumeur sur l’entreprise : [[soll]].",
+    "source": "f19b0c17"
+  },
+  "b2-16-subjective-sollen-wollen/support/2/prompt": {
+    "text": "Complète avec le verbe de modalité : [[Man sagt, dass die Firma pleite ist. → Die Firma ___ pleite sein.]]",
+    "source": "383df4df"
+  },
+  "b2-16-subjective-sollen-wollen/support/3/explanation": {
+    "text": "[[soll]] : ce sont les autres qui le disent de lui.",
+    "source": "0620eea3"
+  },
+  "b2-16-subjective-sollen-wollen/support/3/prompt": {
+    "text": "Qui donne cette information ?",
+    "source": "96173d29"
+  },
+  "b2-16-subjective-sollen-wollen/support/4/explanation": {
+    "text": "Une prétention sur soi-même : [[will]].",
+    "source": "eb9e967e"
+  },
+  "b2-16-subjective-sollen-wollen/support/4/translation": {
+    "text": "Il dit qu’il est pilote, mais ce n’est sans doute pas vrai. → Il prétend être pilote.",
+    "source": "3e3e5c83"
+  },
+  "b2-16-subjective-sollen-wollen/support/5/explanation": {
+    "text": "[[will]] : la personne le prétend d’elle-même.",
+    "source": "dc74dd93"
+  },
+  "b2-16-subjective-sollen-wollen/support/5/prompt": {
+    "text": "Qui donne cette information ?",
+    "source": "96173d29"
+  },
+  "b2-16-subjective-sollen-wollen/support/6/explanation": {
+    "text": "[[will]] en deuxième position, et [[erkannt haben]] à la fin.",
+    "source": "884f2f12"
+  },
+  "b2-16-subjective-sollen-wollen/support/6/translation": {
+    "text": "Il prétend avoir reconnu sa voix.",
+    "source": "72bd8922"
+  },
+  "b2-16-subjective-sollen-wollen/support/7/explanation": {
+    "text": "Tim le dit de lui-même : [[will]].",
+    "source": "92750c49"
+  },
+  "b2-16-subjective-sollen-wollen/support/7/prompt": {
+    "text": "Complète avec le verbe de modalité : [[Tim behauptet, dass er krank war. → Tim ___ krank gewesen sein.]]",
+    "source": "84bdbe55"
+  },
+  "b2-16-subjective-sollen-wollen/support/8/explanation": {
+    "text": "[[stehlen]] se conjugue avec [[haben]] au passé.",
+    "source": "6a05e424"
+  },
+  "b2-16-subjective-sollen-wollen/support/8/translation": {
+    "text": "L’escroc aurait volé beaucoup d’argent.",
+    "source": "c2584b4f"
+  },
+  "b2-16-subjective-sollen-wollen/support/9/explanation": {
+    "text": "[[gehen]] est un verbe de mouvement, avec [[sein]].",
+    "source": "c1529e3f"
+  },
+  "b2-16-subjective-sollen-wollen/support/9/translation": {
+    "text": "Il prétend être rentré chez lui à dix heures.",
+    "source": "a02492d1"
+  },
+  "b2-16-subjective-sollen-wollen/title": {
+    "text": "La prétention et la rumeur : sollen et wollen",
+    "source": "6f0dda24"
+  },
+  "word/betrügen/exampleTranslation": {
+    "text": "Il a escroqué ses clients pendant des années.",
+    "source": "0366f5de"
+  },
+  "word/betrügen/meaning": {
+    "text": "tromper, escroquer",
+    "source": "a668b6e1"
+  },
+  "word/der Betrug/exampleTranslation": {
+    "text": "Il est en prison pour escroquerie.",
+    "source": "48989e0d"
+  },
+  "word/der Betrug/meaning": {
+    "text": "l’escroquerie, la fraude",
+    "source": "dcfe7866"
+  },
+  "word/der Betrüger/exampleTranslation": {
+    "text": "L’escroc téléphonait à des personnes âgées.",
+    "source": "7d801ce9"
+  },
+  "word/der Betrüger/meaning": {
+    "text": "l’escroc",
+    "source": "0d76004e"
+  },
+  "word/der Hochstapler/exampleTranslation": {
+    "text": "L’imposteur se faisait passer pour un médecin.",
+    "source": "c434a744"
+  },
+  "word/der Hochstapler/meaning": {
+    "text": "l’imposteur",
+    "source": "2982f9f5"
+  },
+  "word/die Ausrede/exampleTranslation": {
+    "text": "Ce n’est qu’une excuse !",
+    "source": "9a12501e"
+  },
+  "word/die Ausrede/meaning": {
+    "text": "l’excuse, le prétexte (faux)",
+    "source": "84784182"
+  },
+  "word/die Fälschung/exampleTranslation": {
+    "text": "Le tableau si cher était un faux.",
+    "source": "03409604"
+  },
+  "word/die Fälschung/meaning": {
+    "text": "le faux, la contrefaçon",
+    "source": "b2585141"
+  },
+  "word/die Masche/exampleTranslation": {
+    "text": "La police met en garde contre une nouvelle arnaque.",
+    "source": "d39f3359"
+  },
+  "word/die Masche/meaning": {
+    "text": "la combine, le truc (d’escroc)",
+    "source": "43fcf3d7"
+  },
+  "word/die Täuschung/exampleTranslation": {
+    "text": "La tromperie n’a été découverte que plus tard.",
+    "source": "9d990ef5"
+  },
+  "word/die Täuschung/meaning": {
+    "text": "la tromperie",
+    "source": "e1e55680"
+  },
+  "word/erschleichen/exampleTranslation": {
+    "text": "Elle voulait obtenir de l’argent avec de faux papiers.",
+    "source": "16c8e5ad"
+  },
+  "word/erschleichen/meaning": {
+    "text": "obtenir par la ruse",
+    "source": "dbf7d624"
+  },
+  "word/fälschen/exampleTranslation": {
+    "text": "Quelqu’un a imité ma signature.",
+    "source": "1a31839b"
+  },
+  "word/fälschen/meaning": {
+    "text": "falsifier, contrefaire",
+    "source": "ae1f690c"
+  },
+  "word/gutgläubig/exampleTranslation": {
+    "text": "Ma grand-mère est parfois trop crédule.",
+    "source": "07f002ea"
+  },
+  "word/gutgläubig/meaning": {
+    "text": "crédule, trop confiant",
+    "source": "72290c9c"
+  },
+  "word/hereinfallen/exampleTranslation": {
+    "text": "Beaucoup sont tombés dans le piège.",
+    "source": "270b58bd"
+  },
+  "word/hereinfallen/meaning": {
+    "text": "se faire avoir, tomber dans le piège",
+    "source": "d7e28348"
+  },
+  "word/täuschen/exampleTranslation": {
+    "text": "Ne te laisse pas tromper par l’image !",
+    "source": "44ebc3a2"
+  },
+  "word/täuschen/meaning": {
+    "text": "tromper, induire en erreur",
+    "source": "976ef2d2"
+  },
+  "word/vertrauenswürdig/exampleTranslation": {
+    "text": "Ce site Internet n’inspire pas confiance.",
+    "source": "fb364f01"
+  },
+  "word/vertrauenswürdig/meaning": {
+    "text": "digne de confiance",
+    "source": "d4984805"
+  },
+  "word/vortäuschen/exampleTranslation": {
+    "text": "Il a simulé une maladie.",
+    "source": "12cb51b2"
+  },
+  "word/vortäuschen/meaning": {
+    "text": "simuler, feindre",
+    "source": "e64ea677"
+  }
+}

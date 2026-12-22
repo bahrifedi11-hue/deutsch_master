@@ -1,0 +1,426 @@
+{
+  "b2-54-presentations/examples/0/translation": {
+    "text": "Je vais d’abord vous donner une vue d’ensemble du sujet.",
+    "source": "f49ae420"
+  },
+  "b2-54-presentations/examples/1/translation": {
+    "text": "La deuxième partie porte sur les coûts.",
+    "source": "e32b0d0f"
+  },
+  "b2-54-presentations/examples/2/translation": {
+    "text": "Comme vous le voyez ici, le marché se développe.",
+    "source": "2ee7d3ab"
+  },
+  "b2-54-presentations/examples/3/translation": {
+    "text": "Passons maintenant au troisième point.",
+    "source": "356a00f0"
+  },
+  "b2-54-presentations/examples/4/translation": {
+    "text": "Je répondrai volontiers aux questions à la fin.",
+    "source": "8a397765"
+  },
+  "b2-54-presentations/exercises/0/explanation": {
+    "text": "Pour présenter le plan : [[sich gliedern in]] + Akkusativ.",
+    "source": "d3cce7e4"
+  },
+  "b2-54-presentations/exercises/0/translation": {
+    "text": "Mon exposé se divise en quatre parties.",
+    "source": "8335d4ed"
+  },
+  "b2-54-presentations/exercises/1/explanation": {
+    "text": "La phrase de transition : [[Damit komme ich zu …]]",
+    "source": "5feefff7"
+  },
+  "b2-54-presentations/exercises/1/translation": {
+    "text": "J’en viens ainsi au dernier point.",
+    "source": "4e954052"
+  },
+  "b2-54-presentations/exercises/2/answer": {
+    "text": "à la fin de l’exposé",
+    "source": "7936fd8b"
+  },
+  "b2-54-presentations/exercises/2/distractors/0": {
+    "text": "avant la salutation",
+    "source": "993a6c68"
+  },
+  "b2-54-presentations/exercises/2/distractors/1": {
+    "text": "en changeant de diapositive",
+    "source": "ecfdf0c9"
+  },
+  "b2-54-presentations/exercises/2/explanation": {
+    "text": "On remercie le public dans la conclusion.",
+    "source": "2b9b6c0e"
+  },
+  "b2-54-presentations/exercises/2/prompt": {
+    "text": "Quand dit-on cette phrase ?",
+    "source": "30daf000"
+  },
+  "b2-54-presentations/exercises/3/explanation": {
+    "text": "[[eingehen auf]] est à particule : [[ein]] à la fin de la phrase.",
+    "source": "72bf5d95"
+  },
+  "b2-54-presentations/exercises/3/translation": {
+    "text": "Je reviendrai plus tard sur cette question.",
+    "source": "9900cb43"
+  },
+  "b2-54-presentations/exercises/4/explanation": {
+    "text": "Pour commencer la conclusion : [[zum Schluss]].",
+    "source": "998bc191"
+  },
+  "b2-54-presentations/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Zum ___ fasse ich alles kurz zusammen.]] (pour finir)",
+    "source": "1cdec21f"
+  },
+  "b2-54-presentations/quiz/0/answer": {
+    "text": "par la salutation et le sujet",
+    "source": "1b3ce31a"
+  },
+  "b2-54-presentations/quiz/0/distractors/0": {
+    "text": "par les questions",
+    "source": "426856e9"
+  },
+  "b2-54-presentations/quiz/0/distractors/1": {
+    "text": "par le résumé",
+    "source": "f5e84014"
+  },
+  "b2-54-presentations/quiz/0/prompt": {
+    "text": "Par quoi commence-t-on un exposé ?",
+    "source": "38b94199"
+  },
+  "b2-54-presentations/quiz/1/translation": {
+    "text": "Le sujet se divise en trois points.",
+    "source": "578c1c3a"
+  },
+  "b2-54-presentations/quiz/2/translation": {
+    "text": "Passons maintenant au sujet suivant !",
+    "source": "3b98b83e"
+  },
+  "b2-54-presentations/quiz/3/prompt": {
+    "text": "Une question difficile pendant l’exposé. Quelle est la réponse polie ?",
+    "source": "999bdb34"
+  },
+  "b2-54-presentations/quiz/4/translation": {
+    "text": "Pour finir, je vous remercie de votre attention.",
+    "source": "70d50abc"
+  },
+  "b2-54-presentations/sections/0/body": {
+    "text": "Salutation, puis sujet, puis plan :",
+    "source": "69e494df"
+  },
+  "b2-54-presentations/sections/0/phrases/0/translation": {
+    "text": "Bonjour ! Mon sujet aujourd’hui est l’avenir du travail.",
+    "source": "7e1937a3"
+  },
+  "b2-54-presentations/sections/0/phrases/1/translation": {
+    "text": "Mon exposé se divise en trois parties.",
+    "source": "ad178e7c"
+  },
+  "b2-54-presentations/sections/0/title": {
+    "text": "L’ouverture",
+    "source": "565d9c40"
+  },
+  "b2-54-presentations/sections/1/body": {
+    "text": "On dit toujours au public où on en est :",
+    "source": "96770452"
+  },
+  "b2-54-presentations/sections/1/phrases/0/translation": {
+    "text": "J’en viens ainsi au point suivant.",
+    "source": "1d2e3ed0"
+  },
+  "b2-54-presentations/sections/1/phrases/1/translation": {
+    "text": "Sur cette diapositive, vous voyez un exemple.",
+    "source": "aed8764b"
+  },
+  "b2-54-presentations/sections/1/title": {
+    "text": "Les transitions",
+    "source": "3375d9ee"
+  },
+  "b2-54-presentations/sections/2/body": {
+    "text": "On peut remettre une question à plus tard, poliment :",
+    "source": "9dcb923e"
+  },
+  "b2-54-presentations/sections/2/phrases/0/translation": {
+    "text": "J’y reviendrai plus tard.",
+    "source": "4c037758"
+  },
+  "b2-54-presentations/sections/2/phrases/1/translation": {
+    "text": "C’est une bonne question. Malheureusement, je ne le sais pas exactement.",
+    "source": "c65fb3f2"
+  },
+  "b2-54-presentations/sections/2/title": {
+    "text": "Les questions",
+    "source": "668e7831"
+  },
+  "b2-54-presentations/sections/3/body": {
+    "text": "Résumé → remerciements → questions :",
+    "source": "6571fa31"
+  },
+  "b2-54-presentations/sections/3/phrases/0/translation": {
+    "text": "Pour finir, je voudrais résumer l’essentiel.",
+    "source": "8da7b805"
+  },
+  "b2-54-presentations/sections/3/phrases/1/translation": {
+    "text": "Merci beaucoup de votre attention ! Avez-vous des questions ?",
+    "source": "c3ca668f"
+  },
+  "b2-54-presentations/sections/3/title": {
+    "text": "La conclusion",
+    "source": "3b10ca01"
+  },
+  "b2-54-presentations/support/0/explanation": {
+    "text": "Présenter quelque chose au public : [[vorstellen]].",
+    "source": "e480d2e4"
+  },
+  "b2-54-presentations/support/0/translation": {
+    "text": "Aujourd’hui, je voudrais vous présenter notre projet.",
+    "source": "b2a9e0f8"
+  },
+  "b2-54-presentations/support/1/explanation": {
+    "text": "On indique le nombre de parties au début.",
+    "source": "071fcac8"
+  },
+  "b2-54-presentations/support/1/prompt": {
+    "text": "Quelle phrase présente le plan de l’exposé ?",
+    "source": "e533c552"
+  },
+  "b2-54-presentations/support/10/explanation": {
+    "text": "L’objet [[Fragen]] en premier, puis le verbe.",
+    "source": "6c9bfac0"
+  },
+  "b2-54-presentations/support/10/translation": {
+    "text": "Je répondrai volontiers aux questions à la fin.",
+    "source": "8a397765"
+  },
+  "b2-54-presentations/support/11/explanation": {
+    "text": "La phrase habituelle à la fin d’un exposé.",
+    "source": "54be8a6b"
+  },
+  "b2-54-presentations/support/11/translation": {
+    "text": "Merci beaucoup de votre attention !",
+    "source": "28aec18e"
+  },
+  "b2-54-presentations/support/12/answer": {
+    "text": "résumé – remerciements – questions",
+    "source": "7d98eef3"
+  },
+  "b2-54-presentations/support/12/distractors/0": {
+    "text": "questions – salutation – sujet",
+    "source": "0d7fe831"
+  },
+  "b2-54-presentations/support/12/distractors/1": {
+    "text": "remerciements – plan – résumé",
+    "source": "eb989527"
+  },
+  "b2-54-presentations/support/12/explanation": {
+    "text": "On résume l’essentiel, puis on remercie, puis on prend les questions.",
+    "source": "75bbe207"
+  },
+  "b2-54-presentations/support/12/prompt": {
+    "text": "Quel est l’ordre de la conclusion ?",
+    "source": "738dc977"
+  },
+  "b2-54-presentations/support/13/explanation": {
+    "text": "On laisse la place aux questions à la fin.",
+    "source": "f2fa7368"
+  },
+  "b2-54-presentations/support/13/prompt": {
+    "text": "Complète avec un seul mot : [[Haben Sie noch ___?]] (des questions)",
+    "source": "a23b09de"
+  },
+  "b2-54-presentations/support/14/explanation": {
+    "text": "Le résumé fait partie de la conclusion.",
+    "source": "6ce50528"
+  },
+  "b2-54-presentations/support/14/prompt": {
+    "text": "Quelle phrase convient à la conclusion ?",
+    "source": "e607785e"
+  },
+  "b2-54-presentations/support/2/explanation": {
+    "text": "L’expression : [[einen Überblick geben über]] + Akkusativ.",
+    "source": "eaaa61cf"
+  },
+  "b2-54-presentations/support/2/prompt": {
+    "text": "Complète avec une préposition : [[Zuerst gebe ich einen Überblick ___ das Thema.]]",
+    "source": "2a467ce0"
+  },
+  "b2-54-presentations/support/3/explanation": {
+    "text": "D’abord le sujet de l’exposé, puis le verbe [[ist]].",
+    "source": "134808d3"
+  },
+  "b2-54-presentations/support/3/translation": {
+    "text": "Mon sujet aujourd’hui est la protection de l’environnement.",
+    "source": "f5d272e8"
+  },
+  "b2-54-presentations/support/4/explanation": {
+    "text": "Une page de présentation s’appelle [[die Folie]].",
+    "source": "41ff7fcd"
+  },
+  "b2-54-presentations/support/4/translation": {
+    "text": "Sur la diapositive suivante, vous voyez un graphique.",
+    "source": "e1d11331"
+  },
+  "b2-54-presentations/support/5/explanation": {
+    "text": "[[Damit komme ich zu …]] nous fait passer à la partie suivante.",
+    "source": "a88407f9"
+  },
+  "b2-54-presentations/support/5/prompt": {
+    "text": "Quelle phrase sert de transition ?",
+    "source": "234e8c19"
+  },
+  "b2-54-presentations/support/6/explanation": {
+    "text": "Pour renvoyer à la diapositive : [[Wie Sie hier sehen, …]]",
+    "source": "92a6a936"
+  },
+  "b2-54-presentations/support/6/prompt": {
+    "text": "Complète avec un seul mot : [[___ Sie hier sehen, steigt die Zahl.]] (comme)",
+    "source": "814c0d10"
+  },
+  "b2-54-presentations/support/7/explanation": {
+    "text": "Le verbe : [[eingehen auf]].",
+    "source": "14250fde"
+  },
+  "b2-54-presentations/support/7/translation": {
+    "text": "Je reviens tout de suite sur ce problème.",
+    "source": "fd35f828"
+  },
+  "b2-54-presentations/support/8/explanation": {
+    "text": "On reconnaît poliment qu’on ne sait pas.",
+    "source": "955856cf"
+  },
+  "b2-54-presentations/support/8/prompt": {
+    "text": "Tu ne connais pas la réponse. Que dis-tu ?",
+    "source": "bcdbba8b"
+  },
+  "b2-54-presentations/support/9/explanation": {
+    "text": "Une demande polie avec le Konjunktiv II.",
+    "source": "a00b9784"
+  },
+  "b2-54-presentations/support/9/prompt": {
+    "text": "Tu n’as pas compris la question. Que dis-tu ?",
+    "source": "defd8813"
+  },
+  "b2-54-presentations/title": {
+    "text": "Faire un exposé devant un public",
+    "source": "187b362a"
+  },
+  "word/das Lampenfieber/exampleTranslation": {
+    "text": "Il a le trac avant chaque représentation.",
+    "source": "9aff893e"
+  },
+  "word/das Lampenfieber/meaning": {
+    "text": "le trac",
+    "source": "d7a6204c"
+  },
+  "word/das Start-up/exampleTranslation": {
+    "text": "Deux étudiantes ont fondé une start-up.",
+    "source": "c1c5f3b0"
+  },
+  "word/das Start-up/meaning": {
+    "text": "la start-up",
+    "source": "98de9028"
+  },
+  "word/der Vortrag/exampleTranslation": {
+    "text": "L’exposé dure vingt minutes.",
+    "source": "e116e470"
+  },
+  "word/der Vortrag/meaning": {
+    "text": "l’exposé, la conférence",
+    "source": "415f0a7c"
+  },
+  "word/der Zuhörer/exampleTranslation": {
+    "text": "Un auditeur s’est endormi au dernier rang.",
+    "source": "6e28b940"
+  },
+  "word/der Zuhörer/meaning": {
+    "text": "l’auditeur",
+    "source": "b3e371ed"
+  },
+  "word/der Überblick/exampleTranslation": {
+    "text": "Vous trouverez ici un aperçu des prix.",
+    "source": "89b87faf"
+  },
+  "word/der Überblick/meaning": {
+    "text": "la vue d’ensemble, l’aperçu",
+    "source": "52b3c2bb"
+  },
+  "word/die Folie/exampleTranslation": {
+    "text": "Il n’y a qu’une phrase sur chaque diapositive.",
+    "source": "341c29f8"
+  },
+  "word/die Folie/meaning": {
+    "text": "la diapositive",
+    "source": "6489c13a"
+  },
+  "word/die Gliederung/exampleTranslation": {
+    "text": "Un plan clair aide le public.",
+    "source": "36e0d82b"
+  },
+  "word/die Gliederung/meaning": {
+    "text": "le plan, la structure (d’un texte)",
+    "source": "4e579524"
+  },
+  "word/die Innovation/exampleTranslation": {
+    "text": "Cette innovation économise beaucoup d’énergie.",
+    "source": "cc80dad6"
+  },
+  "word/die Innovation/meaning": {
+    "text": "l’innovation",
+    "source": "7ce4fad0"
+  },
+  "word/die Marktlücke/exampleTranslation": {
+    "text": "Avec son produit, elle a trouvé un créneau.",
+    "source": "c1861d96"
+  },
+  "word/die Marktlücke/meaning": {
+    "text": "le créneau (sur le marché)",
+    "source": "49f26657"
+  },
+  "word/die Stichwortkarte/exampleTranslation": {
+    "text": "N’écris que quelques mots sur la fiche !",
+    "source": "9891cafe"
+  },
+  "word/die Stichwortkarte/meaning": {
+    "text": "la fiche (de notes)",
+    "source": "c43c2e15"
+  },
+  "word/die Zuhörerin/exampleTranslation": {
+    "text": "Une auditrice a posé une question intelligente.",
+    "source": "d77c093d"
+  },
+  "word/die Zuhörerin/meaning": {
+    "text": "l’auditrice",
+    "source": "43a739b2"
+  },
+  "word/eingehen auf/exampleTranslation": {
+    "text": "Il n’a pas voulu répondre à ma critique.",
+    "source": "ecc86279"
+  },
+  "word/eingehen auf/meaning": {
+    "text": "aborder, revenir sur, répondre à (un point)",
+    "source": "948c3e45"
+  },
+  "word/innovativ/exampleTranslation": {
+    "text": "L’entreprise est connue pour ses idées innovantes.",
+    "source": "13839299"
+  },
+  "word/innovativ/meaning": {
+    "text": "innovant",
+    "source": "9182fb46"
+  },
+  "word/sich gliedern/exampleTranslation": {
+    "text": "Le livre se divise en dix chapitres.",
+    "source": "2a949a16"
+  },
+  "word/sich gliedern/meaning": {
+    "text": "se diviser (en parties)",
+    "source": "4a107c79"
+  },
+  "word/vortragen/exampleTranslation": {
+    "text": "Elle a récité son poème sans papier.",
+    "source": "7d8f1067"
+  },
+  "word/vortragen/meaning": {
+    "text": "réciter, présenter (devant un public)",
+    "source": "ebe9ba9c"
+  }
+}

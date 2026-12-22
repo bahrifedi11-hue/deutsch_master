@@ -1,0 +1,382 @@
+{
+  "b2-42-haben-zu-brauchen/examples/0/translation": {
+    "text": "Tous les volontaires doivent se présenter à l’entrée.",
+    "source": "ba0e7073"
+  },
+  "b2-42-haben-zu-brauchen/examples/1/translation": {
+    "text": "Nous n’avons pas de temps à perdre aujourd’hui.",
+    "source": "fe1444ea"
+  },
+  "b2-42-haben-zu-brauchen/examples/2/translation": {
+    "text": "Tu n’as pas à avoir peur.",
+    "source": "a0fbb161"
+  },
+  "b2-42-haben-zu-brauchen/examples/3/translation": {
+    "text": "Les secouristes doivent soigner immédiatement le blessé.",
+    "source": "e8e297ac"
+  },
+  "b2-42-haben-zu-brauchen/examples/4/translation": {
+    "text": "Vous n’avez qu’à attendre.",
+    "source": "802c3379"
+  },
+  "b2-42-haben-zu-brauchen/exercises/0/explanation": {
+    "text": "Le sujet fait lui-même l’action, suivi de [[zu]] : [[hat … zu]].",
+    "source": "27fba1d7"
+  },
+  "b2-42-haben-zu-brauchen/exercises/0/translation": {
+    "text": "Chaque employé doit être à l’heure.",
+    "source": "a2f89498"
+  },
+  "b2-42-haben-zu-brauchen/exercises/1/explanation": {
+    "text": "Avec une négation et [[zu]] : [[brauchen]]. Après [[müssen]], il n’y a pas de [[zu]].",
+    "source": "9480e1f8"
+  },
+  "b2-42-haben-zu-brauchen/exercises/1/translation": {
+    "text": "Tu n’as pas besoin de t’excuser.",
+    "source": "f93cc420"
+  },
+  "b2-42-haben-zu-brauchen/exercises/2/explanation": {
+    "text": "Le même sens : [[haben + zu]] = [[müssen]].",
+    "source": "a06136c1"
+  },
+  "b2-42-haben-zu-brauchen/exercises/2/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-42-haben-zu-brauchen/exercises/3/explanation": {
+    "text": "[[brauchen]] avec [[nur]], et [[zu]] + infinitif à la fin.",
+    "source": "cbc588bd"
+  },
+  "b2-42-haben-zu-brauchen/exercises/3/translation": {
+    "text": "Il vous suffit de signer ici.",
+    "source": "e2689460"
+  },
+  "b2-42-haben-zu-brauchen/exercises/4/explanation": {
+    "text": "Le verbe est à particule, [[zu]] est donc au milieu : [[aufzustehen]].",
+    "source": "551f29a1"
+  },
+  "b2-42-haben-zu-brauchen/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Heute ist Sonntag. Du brauchst nicht früh ___.]] (aufstehen avec zu)",
+    "source": "85bb865c"
+  },
+  "b2-42-haben-zu-brauchen/quiz/0/translation": {
+    "text": "Les visiteurs doivent ouvrir leurs sacs.",
+    "source": "f05ad30f"
+  },
+  "b2-42-haben-zu-brauchen/quiz/1/translation": {
+    "text": "Les sacs doivent être ouverts à l’entrée.",
+    "source": "d4b3dc13"
+  },
+  "b2-42-haben-zu-brauchen/quiz/2/translation": {
+    "text": "Demain, c’est congé, vous n’avez pas besoin de travailler.",
+    "source": "fa684c24"
+  },
+  "b2-42-haben-zu-brauchen/quiz/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-42-haben-zu-brauchen/quiz/4/translation": {
+    "text": "Nous avons beaucoup de choses à discuter.",
+    "source": "39487510"
+  },
+  "b2-42-haben-zu-brauchen/sections/0/body": {
+    "text": "Le sujet est celui qui fait l’action. Le style est officiel, avec une idée d’ordre :",
+    "source": "2132b000"
+  },
+  "b2-42-haben-zu-brauchen/sections/0/phrases/0/translation": {
+    "text": "Vous devez respecter les règles.",
+    "source": "d2855626"
+  },
+  "b2-42-haben-zu-brauchen/sections/0/phrases/1/translation": {
+    "text": "J’ai encore beaucoup à faire.",
+    "source": "dadc688f"
+  },
+  "b2-42-haben-zu-brauchen/sections/0/title": {
+    "text": "haben + zu = devoir",
+    "source": "a10ca4a7"
+  },
+  "b2-42-haben-zu-brauchen/sections/1/body": {
+    "text": "[[haben + zu]] est actif : qui fait l’action. [[sein + zu]] est passif : ce qui est fait (leçon 7) :",
+    "source": "293404f5"
+  },
+  "b2-42-haben-zu-brauchen/sections/1/phrases/0/translation": {
+    "text": "Le conducteur doit présenter sa carte d’identité.",
+    "source": "b88b80ff"
+  },
+  "b2-42-haben-zu-brauchen/sections/1/phrases/1/translation": {
+    "text": "La carte d’identité doit être présentée.",
+    "source": "c904b4b0"
+  },
+  "b2-42-haben-zu-brauchen/sections/1/title": {
+    "text": "haben + zu ou sein + zu ?",
+    "source": "3f9ecc60"
+  },
+  "b2-42-haben-zu-brauchen/sections/2/body": {
+    "text": "Une expression forte qui veut dire « tu n’as pas le droit » ou « rien » :",
+    "source": "e7929f6c"
+  },
+  "b2-42-haben-zu-brauchen/sections/2/phrases/0/translation": {
+    "text": "Tu n’as rien à faire ici !",
+    "source": "ebc2f99f"
+  },
+  "b2-42-haben-zu-brauchen/sections/2/phrases/1/translation": {
+    "text": "Il n’a pas d’ordres à nous donner.",
+    "source": "4542e7d6"
+  },
+  "b2-42-haben-zu-brauchen/sections/3/body": {
+    "text": "Avec une négation ou avec [[nur]]. Le sens est « pas besoin de » ou « il suffit de » :",
+    "source": "3a7af5fc"
+  },
+  "b2-42-haben-zu-brauchen/sections/3/phrases/0/translation": {
+    "text": "Tu n’as pas besoin de venir.",
+    "source": "d6860e26"
+  },
+  "b2-42-haben-zu-brauchen/sections/3/phrases/1/translation": {
+    "text": "Il vous suffit d’appeler.",
+    "source": "7929ee59"
+  },
+  "b2-42-haben-zu-brauchen/support/0/explanation": {
+    "text": "Le sujet écrit lui-même, suivi de [[zu]] : [[habe … zu]].",
+    "source": "c5320a52"
+  },
+  "b2-42-haben-zu-brauchen/support/0/translation": {
+    "text": "J’ai encore deux lettres à écrire aujourd’hui.",
+    "source": "26760163"
+  },
+  "b2-42-haben-zu-brauchen/support/1/explanation": {
+    "text": "[[müssen]] = [[haben + zu]], et avec [[ihr]] : [[habt]].",
+    "source": "89729691"
+  },
+  "b2-42-haben-zu-brauchen/support/1/prompt": {
+    "text": "Complète avec un verbe d’un seul mot : [[Ihr müsst leise sein. = Ihr ___ leise zu sein.]]",
+    "source": "cf2ae628"
+  },
+  "b2-42-haben-zu-brauchen/support/10/explanation": {
+    "text": "Une expression forte : vous n’avez rien à faire ici.",
+    "source": "af12ad98"
+  },
+  "b2-42-haben-zu-brauchen/support/10/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-42-haben-zu-brauchen/support/11/explanation": {
+    "text": "L’expression : [[nichts zu tun haben mit]].",
+    "source": "adeed897"
+  },
+  "b2-42-haben-zu-brauchen/support/11/translation": {
+    "text": "Ça n’a rien à voir avec toi.",
+    "source": "99184c7e"
+  },
+  "b2-42-haben-zu-brauchen/support/12/explanation": {
+    "text": "[[nichts zu verlieren haben]] = nous ne risquons rien.",
+    "source": "a761b08c"
+  },
+  "b2-42-haben-zu-brauchen/support/12/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-42-haben-zu-brauchen/support/13/explanation": {
+    "text": "[[nichts]], puis [[zu sagen]] à la fin.",
+    "source": "60ef9b8a"
+  },
+  "b2-42-haben-zu-brauchen/support/13/translation": {
+    "text": "Il n’a rien à dire ici.",
+    "source": "ccbbcd6f"
+  },
+  "b2-42-haben-zu-brauchen/support/14/explanation": {
+    "text": "Ce sont les passagers qui font l’action : [[haben … zu]].",
+    "source": "9dc37b64"
+  },
+  "b2-42-haben-zu-brauchen/support/14/translation": {
+    "text": "Les passagers doivent présenter leurs billets.",
+    "source": "e7cbfc31"
+  },
+  "b2-42-haben-zu-brauchen/support/2/explanation": {
+    "text": "Le verbe est à particule : [[zu]] au milieu.",
+    "source": "51d178e7"
+  },
+  "b2-42-haben-zu-brauchen/support/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-42-haben-zu-brauchen/support/3/explanation": {
+    "text": "Les ordures ne font pas l’action, elles la subissent : [[ist … zu]].",
+    "source": "e0d5d42e"
+  },
+  "b2-42-haben-zu-brauchen/support/3/translation": {
+    "text": "Il faut sortir les poubelles tous les soirs.",
+    "source": "139f5a7e"
+  },
+  "b2-42-haben-zu-brauchen/support/4/explanation": {
+    "text": "Avec [[haben + zu]], le sujet est celui qui fait l’action.",
+    "source": "24e30ee6"
+  },
+  "b2-42-haben-zu-brauchen/support/4/prompt": {
+    "text": "Quelle phrase dit qui fait l’action ?",
+    "source": "5a9dd653"
+  },
+  "b2-42-haben-zu-brauchen/support/5/explanation": {
+    "text": "[[den Antrag]] devient le sujet, et le verbe est à particule : [[abzugeben]].",
+    "source": "c4043736"
+  },
+  "b2-42-haben-zu-brauchen/support/5/prompt": {
+    "text": "Transforme avec [[sein + zu]] :",
+    "source": "5624975f"
+  },
+  "b2-42-haben-zu-brauchen/support/6/explanation": {
+    "text": "Avec une négation et [[zu]] : [[brauchen]].",
+    "source": "9e18ca40"
+  },
+  "b2-42-haben-zu-brauchen/support/6/translation": {
+    "text": "Vous n’avez pas à vous inquiéter.",
+    "source": "ef7f810d"
+  },
+  "b2-42-haben-zu-brauchen/support/7/explanation": {
+    "text": "[[nicht müssen]] = [[nicht brauchen zu]] : pas besoin de.",
+    "source": "b36cd776"
+  },
+  "b2-42-haben-zu-brauchen/support/7/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-42-haben-zu-brauchen/support/8/explanation": {
+    "text": "[[brauchen]] avec [[nur]] : il suffit de.",
+    "source": "ea34e881"
+  },
+  "b2-42-haben-zu-brauchen/support/8/prompt": {
+    "text": "Complète avec un seul mot : [[Du brauchst ___ zu klingeln, dann öffne ich.]] (seulement)",
+    "source": "ec1a1cbf"
+  },
+  "b2-42-haben-zu-brauchen/support/9/explanation": {
+    "text": "[[nicht]] devant [[zu helfen]].",
+    "source": "5fce5f16"
+  },
+  "b2-42-haben-zu-brauchen/support/9/translation": {
+    "text": "Tu n’as pas besoin de m’aider.",
+    "source": "54f41578"
+  },
+  "b2-42-haben-zu-brauchen/title": {
+    "text": "Devoir et ne pas avoir besoin : haben + zu et brauchen + zu",
+    "source": "d4ee9b97"
+  },
+  "word/der Einsatz/exampleTranslation": {
+    "text": "L’intervention des pompiers a duré trois heures.",
+    "source": "51c68f5c"
+  },
+  "word/der Einsatz/meaning": {
+    "text": "l’intervention (de secours)",
+    "source": "146e6ce2"
+  },
+  "word/der Freiwillige/exampleTranslation": {
+    "text": "Un bénévole distribue les repas aujourd’hui.",
+    "source": "926ad310"
+  },
+  "word/der Freiwillige/meaning": {
+    "text": "le volontaire, le bénévole",
+    "source": "323eb1ec"
+  },
+  "word/der Freiwilligendienst/exampleTranslation": {
+    "text": "Après l’école, elle a fait un service volontaire au Pérou.",
+    "source": "7252e2be"
+  },
+  "word/der Freiwilligendienst/meaning": {
+    "text": "le service volontaire",
+    "source": "e81f2852"
+  },
+  "word/der Katastrophenschutz/exampleTranslation": {
+    "text": "La protection civile distribue des couvertures et de l’eau.",
+    "source": "6920c0a2"
+  },
+  "word/der Katastrophenschutz/meaning": {
+    "text": "la protection civile",
+    "source": "c0e2b5d4"
+  },
+  "word/der Rettungsdienst/exampleTranslation": {
+    "text": "Les secours étaient là au bout de cinq minutes.",
+    "source": "46860ef7"
+  },
+  "word/der Rettungsdienst/meaning": {
+    "text": "les secours, le service de secours",
+    "source": "588b1697"
+  },
+  "word/der Sanitäter/exampleTranslation": {
+    "text": "Un secouriste a aidé l’homme blessé.",
+    "source": "0728a958"
+  },
+  "word/der Sanitäter/meaning": {
+    "text": "le secouriste",
+    "source": "aa6c3bc3"
+  },
+  "word/der Zivildienst/exampleTranslation": {
+    "text": "Il a fait son service civil dans une maison de retraite.",
+    "source": "f473607c"
+  },
+  "word/der Zivildienst/meaning": {
+    "text": "le service civil (à la place de l’armée)",
+    "source": "f0315711"
+  },
+  "word/die Bereitschaft/exampleTranslation": {
+    "text": "Merci d’être prêt à aider !",
+    "source": "a772826b"
+  },
+  "word/die Bereitschaft/meaning": {
+    "text": "la disponibilité, la volonté (de faire)",
+    "source": "63c1d2fd"
+  },
+  "word/die Bundeswehr/exampleTranslation": {
+    "text": "Mon cousin travaille dans l’armée allemande.",
+    "source": "a1ffef23"
+  },
+  "word/die Bundeswehr/meaning": {
+    "text": "l’armée allemande",
+    "source": "5a8f1d69"
+  },
+  "word/die Einsatzkraft/exampleTranslation": {
+    "text": "Plus de cent secouristes ont cherché l’enfant.",
+    "source": "fc913871"
+  },
+  "word/die Einsatzkraft/meaning": {
+    "text": "le membre des secours",
+    "source": "9b85b6cb"
+  },
+  "word/die Sanitäterin/exampleTranslation": {
+    "text": "La secouriste reste toujours calme.",
+    "source": "fb2032b9"
+  },
+  "word/die Sanitäterin/meaning": {
+    "text": "la secouriste",
+    "source": "99c48ff8"
+  },
+  "word/die Wehrpflicht/exampleTranslation": {
+    "text": "Dans certains pays, le service militaire est obligatoire.",
+    "source": "10c82285"
+  },
+  "word/die Wehrpflicht/meaning": {
+    "text": "le service militaire obligatoire",
+    "source": "7e6a75fb"
+  },
+  "word/evakuieren/exampleTranslation": {
+    "text": "À cause de l’incendie, on a évacué l’hôtel.",
+    "source": "13bc596e"
+  },
+  "word/evakuieren/meaning": {
+    "text": "évacuer",
+    "source": "4aa14c3f"
+  },
+  "word/sich melden/exampleTranslation": {
+    "text": "Veuillez vous présenter à la réception !",
+    "source": "b5af6934"
+  },
+  "word/sich melden/meaning": {
+    "text": "se présenter, se signaler",
+    "source": "dc579978"
+  },
+  "word/verpflichten/exampleTranslation": {
+    "text": "Le contrat engage les deux parties.",
+    "source": "cdb1d352"
+  },
+  "word/verpflichten/meaning": {
+    "text": "obliger, engager",
+    "source": "ac463bd3"
+  }
+}

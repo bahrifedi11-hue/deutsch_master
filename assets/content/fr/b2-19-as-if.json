@@ -1,0 +1,426 @@
+{
+  "b2-19-as-if/examples/0/translation": {
+    "text": "Il fait semblant de ne pas me connaître.",
+    "source": "a24a14a7"
+  },
+  "b2-19-as-if/examples/1/translation": {
+    "text": "On dirait que tu n’as pas dormi.",
+    "source": "5d8a6a6f"
+  },
+  "b2-19-as-if/examples/2/translation": {
+    "text": "Elle parlait tout bas, comme si elle avait peur.",
+    "source": "753e8a00"
+  },
+  "b2-19-as-if/examples/3/translation": {
+    "text": "On dirait que le magasin est fermé.",
+    "source": "f20415c4"
+  },
+  "b2-19-as-if/examples/4/translation": {
+    "text": "Il a hoché la tête comme s’il avait tout compris.",
+    "source": "5fde45f7"
+  },
+  "b2-19-as-if/exercises/0/explanation": {
+    "text": "Avec [[als ob]], le verbe est à la fin, au Konjunktiv II : [[hätte]].",
+    "source": "c95660f3"
+  },
+  "b2-19-as-if/exercises/0/translation": {
+    "text": "Il fait comme s’il n’avait pas le temps.",
+    "source": "25087e8f"
+  },
+  "b2-19-as-if/exercises/1/explanation": {
+    "text": "Après [[als]] seul, le verbe vient tout de suite : [[als wäre sie]].",
+    "source": "a6e40de5"
+  },
+  "b2-19-as-if/exercises/1/translation": {
+    "text": "Elle parle comme si c’était ma cheffe.",
+    "source": "b2216335"
+  },
+  "b2-19-as-if/exercises/2/explanation": {
+    "text": "Avec [[als ob]], le verbe est à la fin.",
+    "source": "3cc5e79c"
+  },
+  "b2-19-as-if/exercises/2/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-19-as-if/exercises/3/explanation": {
+    "text": "Le verbe [[wüsste]] juste après [[als]].",
+    "source": "b65ca181"
+  },
+  "b2-19-as-if/exercises/3/translation": {
+    "text": "Elle fait comme si elle ne savait rien.",
+    "source": "1e4cf7ce"
+  },
+  "b2-19-as-if/exercises/4/explanation": {
+    "text": "Sans [[ob]], le verbe passe juste après [[als]].",
+    "source": "e98c9144"
+  },
+  "b2-19-as-if/exercises/4/prompt": {
+    "text": "Transforme avec [[als]] seul : [[Er tut so, als ob er krank wäre. → Er tut so, als ___ er krank.]]",
+    "source": "be6a4ac6"
+  },
+  "b2-19-as-if/quiz/0/translation": {
+    "text": "On dirait que tu as faim.",
+    "source": "84d7e667"
+  },
+  "b2-19-as-if/quiz/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-19-as-if/quiz/2/translation": {
+    "text": "Il fait comme s’il n’avait pas entendu la question.",
+    "source": "5d24a3ed"
+  },
+  "b2-19-as-if/quiz/3/translation": {
+    "text": "Il marche comme s’il avait mal.",
+    "source": "4f4f7bff"
+  },
+  "b2-19-as-if/quiz/4/answer": {
+    "text": "En réalité, il n’est pas riche.",
+    "source": "19510dcc"
+  },
+  "b2-19-as-if/quiz/4/distractors/0": {
+    "text": "Il est vraiment riche.",
+    "source": "57b3125c"
+  },
+  "b2-19-as-if/quiz/4/distractors/1": {
+    "text": "Il veut devenir riche.",
+    "source": "d356d86e"
+  },
+  "b2-19-as-if/quiz/4/prompt": {
+    "text": "Que comprend-on dans cette phrase ?",
+    "source": "719ea03e"
+  },
+  "b2-19-as-if/sections/0/body": {
+    "text": "On compare à quelque chose d’irréel. Le verbe est à la fin, au Konjunktiv II. [[als wenn]] a le même sens :",
+    "source": "038e088f"
+  },
+  "b2-19-as-if/sections/0/phrases/0/translation": {
+    "text": "Il fait semblant de dormir.",
+    "source": "5b5b0c0a"
+  },
+  "b2-19-as-if/sections/0/phrases/1/translation": {
+    "text": "Elle a l’air malade.",
+    "source": "d80786eb"
+  },
+  "b2-19-as-if/sections/0/title": {
+    "text": "als ob : le verbe à la fin",
+    "source": "33b331a8"
+  },
+  "b2-19-as-if/sections/1/body": {
+    "text": "Sans [[ob]], le verbe conjugué vient juste après [[als]] :",
+    "source": "e70fbf77"
+  },
+  "b2-19-as-if/sections/1/phrases/0/translation": {
+    "text": "On dirait qu’elle est malade.",
+    "source": "d80786eb"
+  },
+  "b2-19-as-if/sections/1/phrases/1/translation": {
+    "text": "Il parle comme s’il savait tout.",
+    "source": "194eeeeb"
+  },
+  "b2-19-as-if/sections/1/title": {
+    "text": "als seul : le verbe juste après",
+    "source": "1c322159"
+  },
+  "b2-19-as-if/sections/2/body": {
+    "text": "[[hätte]] ou [[wäre]] avec le Partizip II :",
+    "source": "62a1394e"
+  },
+  "b2-19-as-if/sections/2/phrases/0/translation": {
+    "text": "Il fait comme si de rien n’était.",
+    "source": "494d650d"
+  },
+  "b2-19-as-if/sections/2/phrases/1/translation": {
+    "text": "Elle sourit comme si elle avait gagné.",
+    "source": "d50812e0"
+  },
+  "b2-19-as-if/sections/2/title": {
+    "text": "au passé",
+    "source": "437165ba"
+  },
+  "b2-19-as-if/sections/3/body": {
+    "text": "Le plus souvent après [[so tun]], [[aussehen]], [[sich anhören]], [[sich fühlen]] et [[es scheint (so)]] :",
+    "source": "dd58a86d"
+  },
+  "b2-19-as-if/sections/3/phrases/0/translation": {
+    "text": "On dirait que quelqu’un pleure.",
+    "source": "6c4e141d"
+  },
+  "b2-19-as-if/sections/3/phrases/1/translation": {
+    "text": "J’ai l’impression d’avoir de la fièvre.",
+    "source": "95b2f07b"
+  },
+  "b2-19-as-if/sections/3/title": {
+    "text": "Après quels verbes ?",
+    "source": "10aae854"
+  },
+  "b2-19-as-if/support/0/explanation": {
+    "text": "Après l’infinitif [[sehen]], on utilise [[würde]].",
+    "source": "24bc930c"
+  },
+  "b2-19-as-if/support/0/translation": {
+    "text": "Elle fait semblant de ne pas me voir.",
+    "source": "4c316282"
+  },
+  "b2-19-as-if/support/1/explanation": {
+    "text": "[[sein]] au Konjunktiv II avec [[er]] : [[wäre]].",
+    "source": "257a6be7"
+  },
+  "b2-19-as-if/support/1/prompt": {
+    "text": "Complète avec le Konjunktiv II : [[Er sieht aus, als ob er traurig ___.]] (sein)",
+    "source": "c8621a67"
+  },
+  "b2-19-as-if/support/10/explanation": {
+    "text": "La comparaison est irréelle : en réalité, il s’est passé quelque chose.",
+    "source": "43e12e8a"
+  },
+  "b2-19-as-if/support/10/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-19-as-if/support/11/explanation": {
+    "text": "[[hätte]] après [[als]], et le Partizip II à la fin.",
+    "source": "35c71059"
+  },
+  "b2-19-as-if/support/11/translation": {
+    "text": "Il mange comme s’il avait eu faim pendant des jours.",
+    "source": "9cf1ee9f"
+  },
+  "b2-19-as-if/support/12/answer": {
+    "text": "Elle ne parle pas français.",
+    "source": "9487f81e"
+  },
+  "b2-19-as-if/support/12/distractors/0": {
+    "text": "Elle parle bien français.",
+    "source": "37429b23"
+  },
+  "b2-19-as-if/support/12/distractors/1": {
+    "text": "Elle apprend le français.",
+    "source": "96858643"
+  },
+  "b2-19-as-if/support/12/explanation": {
+    "text": "[[so tun, als ob]] : elle fait seulement semblant.",
+    "source": "70588b4d"
+  },
+  "b2-19-as-if/support/12/prompt": {
+    "text": "Que comprend-on dans cette phrase ?",
+    "source": "719ea03e"
+  },
+  "b2-19-as-if/support/13/answer": {
+    "text": "Il n’est pas né à Berlin.",
+    "source": "c157b5a2"
+  },
+  "b2-19-as-if/support/13/distractors/0": {
+    "text": "Il est né à Berlin.",
+    "source": "cb932618"
+  },
+  "b2-19-as-if/support/13/distractors/1": {
+    "text": "Il ne parle pas allemand.",
+    "source": "43122398"
+  },
+  "b2-19-as-if/support/13/explanation": {
+    "text": "Une comparaison irréelle : il parle simplement très bien.",
+    "source": "a0043adf"
+  },
+  "b2-19-as-if/support/13/prompt": {
+    "text": "Que comprend-on dans cette phrase ?",
+    "source": "719ea03e"
+  },
+  "b2-19-as-if/support/14/explanation": {
+    "text": "[[so … wie]] est une comparaison réelle, sans Konjunktiv II.",
+    "source": "57b31bd4"
+  },
+  "b2-19-as-if/support/14/prompt": {
+    "text": "Quelle phrase est une comparaison réelle ?",
+    "source": "d446c894"
+  },
+  "b2-19-as-if/support/2/explanation": {
+    "text": "[[hätte]] à la fin de la phrase avec [[als ob]].",
+    "source": "27df7819"
+  },
+  "b2-19-as-if/support/2/translation": {
+    "text": "Il parle comme s’il avait peur.",
+    "source": "6fdeb578"
+  },
+  "b2-19-as-if/support/3/explanation": {
+    "text": "Le verbe est à la fin, et le sens est « comme si » : [[als ob]].",
+    "source": "d13c986f"
+  },
+  "b2-19-as-if/support/3/translation": {
+    "text": "On dirait que la voiture est en panne.",
+    "source": "0aa9302c"
+  },
+  "b2-19-as-if/support/4/explanation": {
+    "text": "Après [[als]] seul vient le verbe : [[als wäre er]].",
+    "source": "ea3a9578"
+  },
+  "b2-19-as-if/support/4/translation": {
+    "text": "Il se comporte comme si c’était lui le chef.",
+    "source": "8f666a33"
+  },
+  "b2-19-as-if/support/5/explanation": {
+    "text": "Le verbe [[hätte]] juste après [[als]].",
+    "source": "bd328050"
+  },
+  "b2-19-as-if/support/5/prompt": {
+    "text": "Transforme : [[Sie tut so, als ob sie Zeit hätte. → Sie tut so, als ___ sie Zeit.]]",
+    "source": "e8449b44"
+  },
+  "b2-19-as-if/support/6/explanation": {
+    "text": "[[wäre]] juste après [[als]], puis le sujet.",
+    "source": "8608e3cf"
+  },
+  "b2-19-as-if/support/6/translation": {
+    "text": "Tu parles comme si j’étais sourd.",
+    "source": "df5cf344"
+  },
+  "b2-19-as-if/support/7/explanation": {
+    "text": "L’ordre : [[als]], puis le verbe, puis le sujet.",
+    "source": "7e218a14"
+  },
+  "b2-19-as-if/support/7/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-19-as-if/support/8/explanation": {
+    "text": "[[weinen]] avec [[haben]] : [[hätte geweint]].",
+    "source": "1f1b240b"
+  },
+  "b2-19-as-if/support/8/translation": {
+    "text": "On dirait qu’il vient de se lever. On dirait qu’elle vient de pleurer.",
+    "source": "6b630cd5"
+  },
+  "b2-19-as-if/support/9/explanation": {
+    "text": "[[gehen]] se conjugue avec [[sein]], et le sujet est au pluriel : [[wären]].",
+    "source": "9633647a"
+  },
+  "b2-19-as-if/support/9/translation": {
+    "text": "C’est si calme, on dirait que tout le monde est parti.",
+    "source": "4bb3a1d1"
+  },
+  "b2-19-as-if/title": {
+    "text": "Comme si : als ob et als",
+    "source": "00333287"
+  },
+  "word/als ob/exampleTranslation": {
+    "text": "Il fait semblant de dormir.",
+    "source": "5b5b0c0a"
+  },
+  "word/als ob/meaning": {
+    "text": "comme si",
+    "source": "8e1da8d5"
+  },
+  "word/das Selbstbewusstsein/exampleTranslation": {
+    "text": "Le cours renforce la confiance en soi.",
+    "source": "3b918e4b"
+  },
+  "word/das Selbstbewusstsein/meaning": {
+    "text": "la confiance en soi",
+    "source": "835e291c"
+  },
+  "word/der Blickkontakt/exampleTranslation": {
+    "text": "Gardez toujours le contact visuel pendant l’entretien !",
+    "source": "dfd9eab1"
+  },
+  "word/der Blickkontakt/meaning": {
+    "text": "le contact visuel",
+    "source": "98ca3228"
+  },
+  "word/der Gesichtsausdruck/exampleTranslation": {
+    "text": "À l’expression de son visage, j’ai vu qu’elle était triste.",
+    "source": "31590819"
+  },
+  "word/der Gesichtsausdruck/meaning": {
+    "text": "l’expression du visage",
+    "source": "5b79d4dd"
+  },
+  "word/die Geste/exampleTranslation": {
+    "text": "D’un geste, elle a demandé le silence.",
+    "source": "7ddbc272"
+  },
+  "word/die Geste/meaning": {
+    "text": "le geste",
+    "source": "dcc0fb17"
+  },
+  "word/die Gestik/exampleTranslation": {
+    "text": "Il parle beaucoup avec les mains.",
+    "source": "20a2eaa2"
+  },
+  "word/die Gestik/meaning": {
+    "text": "la gestuelle",
+    "source": "a6d26e6e"
+  },
+  "word/die Haltung/exampleTranslation": {
+    "text": "Se tenir droit donne l’air sûr de soi.",
+    "source": "de800e60"
+  },
+  "word/die Haltung/meaning": {
+    "text": "la posture, le maintien",
+    "source": "18531fc0"
+  },
+  "word/die Körpersprache/exampleTranslation": {
+    "text": "Son langage corporel montre qu’il est nerveux.",
+    "source": "7dcefe68"
+  },
+  "word/die Körpersprache/meaning": {
+    "text": "le langage corporel",
+    "source": "1d49ba3f"
+  },
+  "word/die Mimik/exampleTranslation": {
+    "text": "L’acteur ne joue qu’avec ses mimiques, sans paroles.",
+    "source": "423dfd62"
+  },
+  "word/die Mimik/meaning": {
+    "text": "la mimique, les jeux de physionomie",
+    "source": "14d36feb"
+  },
+  "word/erröten/exampleTranslation": {
+    "text": "Elle a rougi quand il l’a regardée.",
+    "source": "571d1a3c"
+  },
+  "word/erröten/meaning": {
+    "text": "rougir (de honte, de gêne)",
+    "source": "11afcf58"
+  },
+  "word/nachahmen/exampleTranslation": {
+    "text": "L’enfant imite son père.",
+    "source": "9200cad1"
+  },
+  "word/nachahmen/meaning": {
+    "text": "imiter",
+    "source": "2b043c33"
+  },
+  "word/nicken/exampleTranslation": {
+    "text": "Tout le monde a hoché la tête, personne n’a rien dit.",
+    "source": "830c9f47"
+  },
+  "word/nicken/meaning": {
+    "text": "hocher la tête (pour dire oui)",
+    "source": "cca3a789"
+  },
+  "word/sich verstellen/exampleTranslation": {
+    "text": "Avec moi, tu n’as pas besoin de jouer la comédie.",
+    "source": "ae3662f7"
+  },
+  "word/sich verstellen/meaning": {
+    "text": "jouer la comédie, dissimuler sa nature",
+    "source": "3b28dabc"
+  },
+  "word/zögern/exampleTranslation": {
+    "text": "Il a hésité un instant, puis a dit oui.",
+    "source": "21e07c61"
+  },
+  "word/zögern/meaning": {
+    "text": "hésiter",
+    "source": "c1fcfe19"
+  },
+  "word/überspielen/exampleTranslation": {
+    "text": "Il a masqué sa peur par une plaisanterie.",
+    "source": "6c22a333"
+  },
+  "word/überspielen/meaning": {
+    "text": "masquer (ses sentiments)",
+    "source": "c368f616"
+  }
+}

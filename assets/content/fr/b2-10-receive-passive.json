@@ -1,6 +1,382 @@
 {
+  "b2-10-receive-passive/examples/0/translation": {
+    "text": "On nous livre les meubles à domicile.",
+    "source": "4da69fe0"
+  },
+  "b2-10-receive-passive/examples/1/translation": {
+    "text": "La cliente a été remboursée.",
+    "source": "6e530aa8"
+  },
+  "b2-10-receive-passive/examples/2/translation": {
+    "text": "On t’a offert ce livre ?",
+    "source": "39bb19ce"
+  },
+  "b2-10-receive-passive/examples/3/translation": {
+    "text": "On m’a tout expliqué en détail.",
+    "source": "b01c7eef"
+  },
+  "b2-10-receive-passive/examples/4/translation": {
+    "text": "On apporte tous les jours le journal à mon grand-père.",
+    "source": "c9c62e3b"
+  },
+  "b2-10-receive-passive/exercises/0/explanation": {
+    "text": "[[bekommen]] + Partizip II à la fin : [[geschickt]].",
+    "source": "55b43696"
+  },
+  "b2-10-receive-passive/exercises/0/translation": {
+    "text": "Chaque semaine, on lui envoie des fleurs.",
+    "source": "867c41fb"
+  },
+  "b2-10-receive-passive/exercises/1/explanation": {
+    "text": "Le Dativ [[dem Nachbarn]] devient le sujet : [[der Nachbar]].",
+    "source": "b95477fe"
+  },
+  "b2-10-receive-passive/exercises/1/prompt": {
+    "text": "Transforme avec [[bekommen]].",
+    "source": "5fb4d21e"
+  },
+  "b2-10-receive-passive/exercises/2/explanation": {
+    "text": "La personne qui reçoit est le sujet : [[er]].",
+    "source": "4880d3cd"
+  },
+  "b2-10-receive-passive/exercises/2/translation": {
+    "text": "On lui offre un vélo.",
+    "source": "ad7d6d8b"
+  },
+  "b2-10-receive-passive/exercises/3/explanation": {
+    "text": "[[bekommen]] en deuxième position, et le Partizip II à la fin.",
+    "source": "215c9b5a"
+  },
+  "b2-10-receive-passive/exercises/3/translation": {
+    "text": "On nous apporte à manger.",
+    "source": "8fa2d1ef"
+  },
+  "b2-10-receive-passive/exercises/4/explanation": {
+    "text": "Au Perfekt, [[bekommen]] est à la fin de la phrase.",
+    "source": "56005148"
+  },
+  "b2-10-receive-passive/exercises/4/prompt": {
+    "text": "Complète avec une forme de [[bekommen]] : [[Ich habe die Regeln erklärt ___.]] (Perfekt)",
+    "source": "6b2f053a"
+  },
+  "b2-10-receive-passive/quiz/0/translation": {
+    "text": "On répare la voiture de mon frère.",
+    "source": "e283132b"
+  },
+  "b2-10-receive-passive/quiz/1/translation": {
+    "text": "On lui montre le chemin.",
+    "source": "0e5743d1"
+  },
+  "b2-10-receive-passive/quiz/2/prompt": {
+    "text": "Transforme avec [[bekommen]].",
+    "source": "5fb4d21e"
+  },
+  "b2-10-receive-passive/quiz/3/translation": {
+    "text": "Hier, on m’a apporté un colis.",
+    "source": "c3056b96"
+  },
+  "b2-10-receive-passive/quiz/4/translation": {
+    "text": "On lui livre les fleurs.",
+    "source": "05ad035c"
+  },
+  "b2-10-receive-passive/sections/0/body": {
+    "text": "Dans cette tournure, on met en avant la personne qui reçoit quelque chose, pas celle qui donne. [[bekommen]] est en deuxième position, et le Partizip II à la fin.\nDans la langue familière, on dit aussi [[kriegen]] :",
+    "source": "506574da"
+  },
+  "b2-10-receive-passive/sections/0/phrases/0/translation": {
+    "text": "On lui envoie le colis.",
+    "source": "46dd1d6c"
+  },
+  "b2-10-receive-passive/sections/0/phrases/1/translation": {
+    "text": "On m’apporte à manger.",
+    "source": "d45dff3f"
+  },
+  "b2-10-receive-passive/sections/0/title": {
+    "text": "L’idée",
+    "source": "8c261fab"
+  },
+  "b2-10-receive-passive/sections/1/body": {
+    "text": "La personne au Dativ devient le sujet, et l’Akkusativ reste tel quel.\nCompare avec le Passiv ordinaire, où la personne reste au Dativ :",
+    "source": "96ba6307"
+  },
+  "b2-10-receive-passive/sections/1/phrases/0/translation": {
+    "text": "On lui offre un livre.",
+    "source": "4861aeed"
+  },
+  "b2-10-receive-passive/sections/1/phrases/1/translation": {
+    "text": "On lui offre un livre.",
+    "source": "4861aeed"
+  },
+  "b2-10-receive-passive/sections/1/title": {
+    "text": "Comment transformer la phrase ?",
+    "source": "dccc55df"
+  },
+  "b2-10-receive-passive/sections/2/body": {
+    "text": "On ne change que [[bekommen]], et le Partizip II reste :",
+    "source": "5bf19eae"
+  },
+  "b2-10-receive-passive/sections/2/phrases/0/translation": {
+    "text": "On lui a apporté la clé.",
+    "source": "b8cbfee0"
+  },
+  "b2-10-receive-passive/sections/2/phrases/1/translation": {
+    "text": "On lui a apporté la clé.",
+    "source": "b8cbfee0"
+  },
+  "b2-10-receive-passive/sections/2/title": {
+    "text": "Les temps",
+    "source": "43c36810"
+  },
+  "b2-10-receive-passive/sections/3/body": {
+    "text": "Très souvent à l’oral, avec des verbes comme [[schicken]], [[schenken]], [[bringen]], [[erklären]] et [[zeigen]]. Dans un texte officiel, on préfère le Passiv ordinaire.",
+    "source": "d3cef854"
+  },
+  "b2-10-receive-passive/sections/3/title": {
+    "text": "Où l’utilise-t-on ?",
+    "source": "ddf80610"
+  },
+  "b2-10-receive-passive/support/0/explanation": {
+    "text": "Le sujet est au pluriel, et c’est lui qui reçoit : [[bekommen]].",
+    "source": "4510598f"
+  },
+  "b2-10-receive-passive/support/0/translation": {
+    "text": "On lit un livre aux enfants.",
+    "source": "1721c96c"
+  },
+  "b2-10-receive-passive/support/1/explanation": {
+    "text": "Le Partizip II à la fin : [[erklärt]].",
+    "source": "71cd6c53"
+  },
+  "b2-10-receive-passive/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-10-receive-passive/support/10/explanation": {
+    "text": "[[mir]] devient [[ich]], et l’Akkusativ [[die Regel]] reste.",
+    "source": "bbbd83ac"
+  },
+  "b2-10-receive-passive/support/10/prompt": {
+    "text": "Transforme avec [[bekommen]].",
+    "source": "5fb4d21e"
+  },
+  "b2-10-receive-passive/support/11/explanation": {
+    "text": "Perfekt : [[hat]] … Partizip II, puis [[bekommen]].",
+    "source": "8cf5f715"
+  },
+  "b2-10-receive-passive/support/11/translation": {
+    "text": "Il a été remboursé.",
+    "source": "b68426da"
+  },
+  "b2-10-receive-passive/support/12/explanation": {
+    "text": "[[bekam]] est le Präteritum de [[bekommen]].",
+    "source": "aa8fa280"
+  },
+  "b2-10-receive-passive/support/12/prompt": {
+    "text": "Quelle phrase est au passé ?",
+    "source": "99874b81"
+  },
+  "b2-10-receive-passive/support/13/explanation": {
+    "text": "Le Präteritum de [[bekommen]] avec [[wir]] : [[bekamen]].",
+    "source": "e0a349f9"
+  },
+  "b2-10-receive-passive/support/13/prompt": {
+    "text": "Complète avec une forme de [[bekommen]] : [[Letztes Jahr ___ wir den Umzug bezahlt.]] (Präteritum)",
+    "source": "5e869cc9"
+  },
+  "b2-10-receive-passive/support/14/explanation": {
+    "text": "À la fin : le Partizip II, puis [[bekommen]].",
+    "source": "73e56387"
+  },
+  "b2-10-receive-passive/support/14/translation": {
+    "text": "On m’a tout montré.",
+    "source": "436ede65"
+  },
+  "b2-10-receive-passive/support/2/explanation": {
+    "text": "Le Partizip II [[geschnitten]] est à la fin.",
+    "source": "aa36e012"
+  },
+  "b2-10-receive-passive/support/2/translation": {
+    "text": "On lui coupe les cheveux.",
+    "source": "b2620f72"
+  },
+  "b2-10-receive-passive/support/3/explanation": {
+    "text": "[[schenken]] est un verbe régulier : [[geschenkt]].",
+    "source": "cd56858f"
+  },
+  "b2-10-receive-passive/support/3/prompt": {
+    "text": "Complète avec le Partizip II de [[schenken]] : [[Sie bekommt einen Ring ___.]]",
+    "source": "7e106d07"
+  },
+  "b2-10-receive-passive/support/4/explanation": {
+    "text": "Celui qui reçoit est le sujet, au Nominativ : [[wir]].",
+    "source": "3bf3f337"
+  },
+  "b2-10-receive-passive/support/4/translation": {
+    "text": "On nous envoie les lettres.",
+    "source": "f06cb638"
+  },
+  "b2-10-receive-passive/support/5/explanation": {
+    "text": "Dans cette tournure, le sujet est celui qui reçoit.",
+    "source": "115ca4ed"
+  },
+  "b2-10-receive-passive/support/5/prompt": {
+    "text": "Qui reçoit ?",
+    "source": "0f96abc7"
+  },
+  "b2-10-receive-passive/support/6/explanation": {
+    "text": "[[der Kunde]] est le sujet, au Nominativ.",
+    "source": "ce3794ef"
+  },
+  "b2-10-receive-passive/support/6/translation": {
+    "text": "Le client est remboursé.",
+    "source": "7aa23241"
+  },
+  "b2-10-receive-passive/support/7/explanation": {
+    "text": "[[ihm]] devient [[er]], et la personne qui voit la chambre reste la même.",
+    "source": "e84e92d6"
+  },
+  "b2-10-receive-passive/support/7/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-10-receive-passive/support/8/explanation": {
+    "text": "Le sujet est [[wir]], et le temps est le présent : [[bekommen]].",
+    "source": "162c85ed"
+  },
+  "b2-10-receive-passive/support/8/prompt": {
+    "text": "Complète avec une forme de [[bekommen]] : [[Man liefert uns die Möbel. → Wir ___ die Möbel geliefert.]]",
+    "source": "cf586434"
+  },
+  "b2-10-receive-passive/support/9/explanation": {
+    "text": "C’est le Passiv ordinaire : la personne reste au Dativ, [[ihm]].",
+    "source": "8ab3f186"
+  },
+  "b2-10-receive-passive/support/9/translation": {
+    "text": "On lui offre un livre.",
+    "source": "4861aeed"
+  },
   "b2-10-receive-passive/title": {
     "text": "La tournure bekommen + Partizip II",
     "source": "9d74d444"
+  },
+  "word/aushändigen/exampleTranslation": {
+    "text": "Le concierge vous remettra les clés.",
+    "source": "2fceedff"
+  },
+  "word/aushändigen/meaning": {
+    "text": "remettre (en mains propres)",
+    "source": "1ae57093"
+  },
+  "word/beauftragen/exampleTranslation": {
+    "text": "Elle a pris un avocat.",
+    "source": "028ad990"
+  },
+  "word/beauftragen/meaning": {
+    "text": "charger (quelqu’un d’une mission), mandater",
+    "source": "104b61a7"
+  },
+  "word/das Entgelt/exampleTranslation": {
+    "text": "La rémunération est versée à la fin du mois.",
+    "source": "2518491f"
+  },
+  "word/das Entgelt/meaning": {
+    "text": "la rémunération, la contrepartie financière",
+    "source": "4b374758"
+  },
+  "word/das Porto/exampleTranslation": {
+    "text": "L’affranchissement de la lettre coûte un euro.",
+    "source": "738b9b9a"
+  },
+  "word/das Porto/meaning": {
+    "text": "les frais de port",
+    "source": "eeb0bd29"
+  },
+  "word/der Aufpreis/exampleTranslation": {
+    "text": "Pour une livraison rapide, on paie un supplément.",
+    "source": "15e5bd33"
+  },
+  "word/der Aufpreis/meaning": {
+    "text": "le supplément",
+    "source": "5af9ac26"
+  },
+  "word/der Dienstleister/exampleTranslation": {
+    "text": "Nous travaillons avec un nouveau prestataire.",
+    "source": "eecf02f0"
+  },
+  "word/der Dienstleister/meaning": {
+    "text": "le prestataire de services",
+    "source": "424b79a9"
+  },
+  "word/der Kundendienst/exampleTranslation": {
+    "text": "Le service après-vente vient demain réparer la cuisinière.",
+    "source": "d4cedb5f"
+  },
+  "word/der Kundendienst/meaning": {
+    "text": "le service après-vente",
+    "source": "2618c694"
+  },
+  "word/der Kurier/exampleTranslation": {
+    "text": "Le livreur a sonné deux fois.",
+    "source": "d5564016"
+  },
+  "word/der Kurier/meaning": {
+    "text": "le coursier, le livreur",
+    "source": "4a5e0739"
+  },
+  "word/die Abholstation/exampleTranslation": {
+    "text": "Le colis est au point de retrait de la gare.",
+    "source": "018778ac"
+  },
+  "word/die Abholstation/meaning": {
+    "text": "le point de retrait (de colis)",
+    "source": "6c9e504a"
+  },
+  "word/die Dienstleistung/exampleTranslation": {
+    "text": "L’entreprise propose de nombreux services.",
+    "source": "8331fcc3"
+  },
+  "word/die Dienstleistung/meaning": {
+    "text": "le service, la prestation",
+    "source": "2ad254ba"
+  },
+  "word/die Sendungsnummer/exampleTranslation": {
+    "text": "Grâce au numéro de suivi, vous retrouvez votre colis.",
+    "source": "b3d24d5e"
+  },
+  "word/die Sendungsnummer/meaning": {
+    "text": "le numéro de suivi",
+    "source": "aa9f64b2"
+  },
+  "word/die Zustellung/exampleTranslation": {
+    "text": "La distribution prend deux jours.",
+    "source": "2d0ca45d"
+  },
+  "word/die Zustellung/meaning": {
+    "text": "la distribution (du courrier)",
+    "source": "34509009"
+  },
+  "word/die Zuverlässigkeit/exampleTranslation": {
+    "text": "Nos clients apprécient la fiabilité de l’entreprise.",
+    "source": "cf42da9b"
+  },
+  "word/die Zuverlässigkeit/meaning": {
+    "text": "la fiabilité",
+    "source": "33f9babd"
+  },
+  "word/frankieren/exampleTranslation": {
+    "text": "Tu as déjà timbré la lettre ?",
+    "source": "89db1b5d"
+  },
+  "word/frankieren/meaning": {
+    "text": "affranchir, timbrer",
+    "source": "10ca8146"
+  },
+  "word/zustellen/exampleTranslation": {
+    "text": "La poste distribue aussi les colis le samedi.",
+    "source": "588ee754"
+  },
+  "word/zustellen/meaning": {
+    "text": "distribuer, livrer (le courrier)",
+    "source": "58344cd6"
   }
 }

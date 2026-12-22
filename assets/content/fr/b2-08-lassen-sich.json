@@ -1,6 +1,390 @@
 {
+  "b2-08-lassen-sich/examples/0/translation": {
+    "text": "Le chauffage se commande avec le portable.",
+    "source": "0b5d8802"
+  },
+  "b2-08-lassen-sich/examples/1/translation": {
+    "text": "Il n’était plus possible d’ouvrir l’ancien programme.",
+    "source": "2128144c"
+  },
+  "b2-08-lassen-sich/examples/2/translation": {
+    "text": "Cette eau n’est pas potable.",
+    "source": "7df43fe1"
+  },
+  "b2-08-lassen-sich/examples/3/translation": {
+    "text": "Il est presque impossible d’éviter de telles erreurs.",
+    "source": "0a354aee"
+  },
+  "b2-08-lassen-sich/examples/4/translation": {
+    "text": "Le mot de passe est modifiable à tout moment.",
+    "source": "ae559055"
+  },
+  "b2-08-lassen-sich/exercises/0/explanation": {
+    "text": "La tournure [[sich lassen]] + infinitif : [[lässt sich … schließen]].",
+    "source": "fbb72642"
+  },
+  "b2-08-lassen-sich/exercises/0/translation": {
+    "text": "Impossible de fermer la porte.",
+    "source": "75165d64"
+  },
+  "b2-08-lassen-sich/exercises/1/explanation": {
+    "text": "[[lässt sich]] = on peut. Sans [[sich]], la phrase est fausse, et [[muss]] veut dire « on doit ».",
+    "source": "9f56c71c"
+  },
+  "b2-08-lassen-sich/exercises/1/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-08-lassen-sich/exercises/2/explanation": {
+    "text": "Le radical [[ess-]] avec [[-bar]] = qu’on peut manger.",
+    "source": "052f7e5b"
+  },
+  "b2-08-lassen-sich/exercises/2/translation": {
+    "text": "Ce champignon est toxique, il n’est pas comestible.",
+    "source": "70bafdd7"
+  },
+  "b2-08-lassen-sich/exercises/3/explanation": {
+    "text": "[[lässt sich]], puis l’infinitif [[steuern]] à la fin, sans [[zu]].",
+    "source": "75e6d22c"
+  },
+  "b2-08-lassen-sich/exercises/3/translation": {
+    "text": "La lumière peut se commander automatiquement.",
+    "source": "091d0d62"
+  },
+  "b2-08-lassen-sich/exercises/4/explanation": {
+    "text": "Le radical [[bezahl-]] avec [[-bar]].",
+    "source": "b06110c4"
+  },
+  "b2-08-lassen-sich/exercises/4/prompt": {
+    "text": "Écris l’adjectif formé à partir de [[bezahlen]] avec [[-bar]] : [[Die Miete ist hoch, aber noch ___.]]",
+    "source": "584e0904"
+  },
+  "b2-08-lassen-sich/quiz/0/translation": {
+    "text": "Le problème peut se résoudre rapidement.",
+    "source": "50efc71d"
+  },
+  "b2-08-lassen-sich/quiz/1/prompt": {
+    "text": "Quel adjectif veut dire « qu’on peut éviter » ?",
+    "source": "0c02d8d1"
+  },
+  "b2-08-lassen-sich/quiz/2/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-08-lassen-sich/quiz/3/translation": {
+    "text": "Hier, impossible de démarrer l’ordinateur.",
+    "source": "d410a36a"
+  },
+  "b2-08-lassen-sich/quiz/4/translation": {
+    "text": "La fenêtre s’ouvre facilement.",
+    "source": "74c320a9"
+  },
+  "b2-08-lassen-sich/sections/0/body": {
+    "text": "Elle veut dire « peut être fait ». Le sujet est la chose, et l’infinitif est à la fin, sans [[zu]].\nAu passé : [[ließ sich]] au singulier et [[ließen sich]] au pluriel.",
+    "source": "d61f4ffb"
+  },
+  "b2-08-lassen-sich/sections/0/phrases/0/translation": {
+    "text": "La fenêtre peut s’ouvrir.",
+    "source": "b6daa155"
+  },
+  "b2-08-lassen-sich/sections/0/phrases/1/translation": {
+    "text": "Les appareils se connectent facilement.",
+    "source": "7e350cdd"
+  },
+  "b2-08-lassen-sich/sections/0/title": {
+    "text": "La tournure sich lassen + infinitif",
+    "source": "7eab9051"
+  },
+  "b2-08-lassen-sich/sections/1/body": {
+    "text": "Le radical du verbe avec [[-bar]] donne un adjectif au sens de « qu’on peut… » :",
+    "source": "ad8a2f86"
+  },
+  "b2-08-lassen-sich/sections/1/phrases/0/translation": {
+    "text": "L’erreur est évitable.",
+    "source": "3d6181c4"
+  },
+  "b2-08-lassen-sich/sections/1/phrases/1/translation": {
+    "text": "La pile est remplaçable.",
+    "source": "7330c23f"
+  },
+  "b2-08-lassen-sich/sections/1/title": {
+    "text": "Le suffixe -bar",
+    "source": "1845ce76"
+  },
+  "b2-08-lassen-sich/sections/2/body": {
+    "text": "Elles veulent toutes dire que le problème peut être résolu :",
+    "source": "220cbdbf"
+  },
+  "b2-08-lassen-sich/sections/2/phrases/0/translation": {
+    "text": "Le problème peut être résolu.",
+    "source": "1ddf5f9d"
+  },
+  "b2-08-lassen-sich/sections/2/phrases/1/translation": {
+    "text": "On peut résoudre le problème.",
+    "source": "1ddf5f9d"
+  },
+  "b2-08-lassen-sich/sections/2/phrases/2/translation": {
+    "text": "Le problème peut se résoudre.",
+    "source": "1ddf5f9d"
+  },
+  "b2-08-lassen-sich/sections/2/phrases/3/translation": {
+    "text": "Le problème est soluble.",
+    "source": "1305a767"
+  },
+  "b2-08-lassen-sich/sections/2/title": {
+    "text": "Quatre tournures pour un seul sens",
+    "source": "f22587d7"
+  },
+  "b2-08-lassen-sich/sections/3/body": {
+    "text": "Si le sujet est une personne qui confie un travail à quelqu’un d’autre, le sens est différent :",
+    "source": "5dc20fda"
+  },
+  "b2-08-lassen-sich/sections/3/phrases/0/translation": {
+    "text": "Je fais réparer mon portable.",
+    "source": "f75a1a4d"
+  },
+  "b2-08-lassen-sich/sections/3/title": {
+    "text": "Attention : un autre sens de lassen",
+    "source": "167002ac"
+  },
+  "b2-08-lassen-sich/support/0/explanation": {
+    "text": "Le sujet est au pluriel : [[lassen sich]].",
+    "source": "39d9c1da"
+  },
+  "b2-08-lassen-sich/support/0/translation": {
+    "text": "Les photos s’envoient facilement.",
+    "source": "386ab855"
+  },
+  "b2-08-lassen-sich/support/1/explanation": {
+    "text": "Après [[sich lassen]], l’infinitif est sans [[zu]].",
+    "source": "7fdd4767"
+  },
+  "b2-08-lassen-sich/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-08-lassen-sich/support/10/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-08-lassen-sich/support/11/explanation": {
+    "text": "Après [[lässt sich]] vient l’infinitif : [[übersetzen]].",
+    "source": "ca7c9b78"
+  },
+  "b2-08-lassen-sich/support/11/prompt": {
+    "text": "Complète avec un seul mot : [[Das Wort kann übersetzt werden. → Das Wort lässt sich ___.]]",
+    "source": "b33115b4"
+  },
+  "b2-08-lassen-sich/support/12/explanation": {
+    "text": "[[früher]] indique le passé, et le sujet est au pluriel : [[ließen]].",
+    "source": "1166649c"
+  },
+  "b2-08-lassen-sich/support/12/translation": {
+    "text": "Autrefois, on ne pouvait pas connecter les appareils.",
+    "source": "768528fc"
+  },
+  "b2-08-lassen-sich/support/13/explanation": {
+    "text": "[[lassen]] est un verbe irrégulier : [[ließ]].",
+    "source": "96bfabf2"
+  },
+  "b2-08-lassen-sich/support/13/prompt": {
+    "text": "Quel est le passé de [[es lässt sich ändern]] ?",
+    "source": "e434f100"
+  },
+  "b2-08-lassen-sich/support/14/explanation": {
+    "text": "[[ließ sich]], puis [[nicht]], puis l’infinitif.",
+    "source": "091faa39"
+  },
+  "b2-08-lassen-sich/support/14/translation": {
+    "text": "Impossible de démarrer le moteur.",
+    "source": "06f3e5cc"
+  },
+  "b2-08-lassen-sich/support/2/explanation": {
+    "text": "[[nicht]] devant l’infinitif, qui est à la fin.",
+    "source": "0e3f5d53"
+  },
+  "b2-08-lassen-sich/support/2/translation": {
+    "text": "Il n’est pas possible de reporter le rendez-vous.",
+    "source": "2e21e897"
+  },
+  "b2-08-lassen-sich/support/3/explanation": {
+    "text": "Le sujet est au singulier : [[lässt sich]].",
+    "source": "11825bec"
+  },
+  "b2-08-lassen-sich/support/3/prompt": {
+    "text": "Complète avec un seul mot : [[Man kann das Sofa nicht waschen. → Das Sofa ___ sich nicht waschen.]]",
+    "source": "d13edf42"
+  },
+  "b2-08-lassen-sich/support/4/explanation": {
+    "text": "Le radical [[hör-]] avec [[-bar]] = audible.",
+    "source": "3f257a79"
+  },
+  "b2-08-lassen-sich/support/4/translation": {
+    "text": "Le son était très faible et à peine audible.",
+    "source": "2535352c"
+  },
+  "b2-08-lassen-sich/support/5/explanation": {
+    "text": "[[brauchbar]] = utilisable.",
+    "source": "a5348ae9"
+  },
+  "b2-08-lassen-sich/support/5/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-08-lassen-sich/support/6/explanation": {
+    "text": "Le radical [[liefer-]] avec [[-bar]].",
+    "source": "0d49700f"
+  },
+  "b2-08-lassen-sich/support/6/prompt": {
+    "text": "Écris l’adjectif formé à partir de [[liefern]] avec [[-bar]] : [[Das Buch ist sofort ___.]]",
+    "source": "38ce443b"
+  },
+  "b2-08-lassen-sich/support/7/explanation": {
+    "text": "L’adjectif est à la fin de la phrase, après [[nicht]].",
+    "source": "7cf17587"
+  },
+  "b2-08-lassen-sich/support/7/translation": {
+    "text": "Malheureusement, cette pile n’est pas remplaçable.",
+    "source": "eff7241b"
+  },
+  "b2-08-lassen-sich/support/8/explanation": {
+    "text": "[[ich lasse]] : quelqu’un d’autre répare la voiture pour moi. Les deux autres phrases veulent dire « on peut ».",
+    "source": "117acef4"
+  },
+  "b2-08-lassen-sich/support/8/prompt": {
+    "text": "Quelle phrase a un sens différent ?",
+    "source": "0b1e2ac3"
+  },
+  "b2-08-lassen-sich/support/9/explanation": {
+    "text": "[[-bar]] exprime la possibilité : [[kann]].",
+    "source": "8b34f288"
+  },
+  "b2-08-lassen-sich/support/9/translation": {
+    "text": "« Die Schrift ist lesbar » veut dire : on peut la lire.",
+    "source": "cc7bdc22"
+  },
   "b2-08-lassen-sich/title": {
     "text": "Alternative au passif : sich lassen et le suffixe -bar",
     "source": "55178bd6"
+  },
+  "word/ausgereift/exampleTranslation": {
+    "text": "La technique n’est pas encore au point.",
+    "source": "e003c8ac"
+  },
+  "word/ausgereift/meaning": {
+    "text": "au point, abouti (technique)",
+    "source": "032da894"
+  },
+  "word/austauschbar/exampleTranslation": {
+    "text": "Sur ce portable, la batterie est remplaçable.",
+    "source": "7edda54a"
+  },
+  "word/austauschbar/meaning": {
+    "text": "remplaçable, interchangeable",
+    "source": "2cf7ca8b"
+  },
+  "word/automatisieren/exampleTranslation": {
+    "text": "De nombreuses tâches de l’usine ont été automatisées.",
+    "source": "d4b9688d"
+  },
+  "word/automatisieren/meaning": {
+    "text": "automatiser",
+    "source": "17a1632d"
+  },
+  "word/beheben/exampleTranslation": {
+    "text": "Le technicien a vite réparé la panne.",
+    "source": "d0d73d91"
+  },
+  "word/beheben/meaning": {
+    "text": "réparer, éliminer (une panne)",
+    "source": "4f9fc21b"
+  },
+  "word/der Datenschutz/exampleTranslation": {
+    "text": "L’entreprise ne fait aucun compromis sur la protection des données.",
+    "source": "d2ffa94c"
+  },
+  "word/der Datenschutz/meaning": {
+    "text": "la protection des données",
+    "source": "5cdb9951"
+  },
+  "word/der Sensor/exampleTranslation": {
+    "text": "Un capteur mesure la température de la pièce.",
+    "source": "b9520bd2"
+  },
+  "word/der Sensor/meaning": {
+    "text": "le capteur",
+    "source": "afdd9a2c"
+  },
+  "word/die Benutzeroberfläche/exampleTranslation": {
+    "text": "La nouvelle interface est claire.",
+    "source": "b1060253"
+  },
+  "word/die Benutzeroberfläche/meaning": {
+    "text": "l’interface utilisateur",
+    "source": "da9432b2"
+  },
+  "word/die Fernbedienung/exampleTranslation": {
+    "text": "Où est la télécommande de la télé ?",
+    "source": "463f83c7"
+  },
+  "word/die Fernbedienung/meaning": {
+    "text": "la télécommande",
+    "source": "7e33b9b5"
+  },
+  "word/die Steuerung/exampleTranslation": {
+    "text": "La commande de la machine est simple.",
+    "source": "e60086fa"
+  },
+  "word/die Steuerung/meaning": {
+    "text": "la commande, le pilotage (d’un appareil)",
+    "source": "61db5d56"
+  },
+  "word/die Vernetzung/exampleTranslation": {
+    "text": "La mise en réseau des appareils économise de l’énergie.",
+    "source": "c8aafb75"
+  },
+  "word/die Vernetzung/meaning": {
+    "text": "la mise en réseau",
+    "source": "9c4a4a2a"
+  },
+  "word/steuerbar/exampleTranslation": {
+    "text": "La lampe se commande par une application.",
+    "source": "ea5d5fdf"
+  },
+  "word/steuerbar/meaning": {
+    "text": "qu’on peut commander, pilotable",
+    "source": "658e827d"
+  },
+  "word/steuern/exampleTranslation": {
+    "text": "Elle commande le chauffage à distance.",
+    "source": "9d803026"
+  },
+  "word/steuern/meaning": {
+    "text": "commander, piloter",
+    "source": "2c96661b"
+  },
+  "word/vermeidbar/exampleTranslation": {
+    "text": "Cet accident était facilement évitable.",
+    "source": "5d1be5c2"
+  },
+  "word/vermeidbar/meaning": {
+    "text": "évitable",
+    "source": "b6adfaa2"
+  },
+  "word/vernetzt/exampleTranslation": {
+    "text": "Dans cette maison, tous les appareils sont connectés.",
+    "source": "76860217"
+  },
+  "word/vernetzt/meaning": {
+    "text": "connecté, en réseau",
+    "source": "3309f6fe"
+  },
+  "word/verschlüsseln/exampleTranslation": {
+    "text": "L’application chiffre tous les messages.",
+    "source": "6fab2f3f"
+  },
+  "word/verschlüsseln/meaning": {
+    "text": "chiffrer, crypter",
+    "source": "23bc4b7d"
   }
 }

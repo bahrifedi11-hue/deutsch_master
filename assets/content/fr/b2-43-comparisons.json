@@ -1,0 +1,378 @@
+{
+  "b2-43-comparisons/examples/0/translation": {
+    "text": "Selon le prix, j’en achète un ou deux.",
+    "source": "cedea329"
+  },
+  "b2-43-comparisons/examples/1/translation": {
+    "text": "Merci de répondre dès que possible.",
+    "source": "48c69638"
+  },
+  "b2-43-comparisons/examples/2/translation": {
+    "text": "Les appareils sont de plus en plus petits et légers.",
+    "source": "c1e5080f"
+  },
+  "b2-43-comparisons/examples/3/translation": {
+    "text": "C’est d’autant plus agréable quand tout le monde est là.",
+    "source": "0b30c2d3"
+  },
+  "b2-43-comparisons/examples/4/translation": {
+    "text": "Nous avons un assez gros problème.",
+    "source": "38e1f488"
+  },
+  "b2-43-comparisons/exercises/0/explanation": {
+    "text": "Le choix dépend de quelque chose : [[je nachdem, ob]].",
+    "source": "f3eb6a9c"
+  },
+  "b2-43-comparisons/exercises/0/translation": {
+    "text": "Selon qu’il pleut ou non, nous prenons la voiture ou le vélo.",
+    "source": "ef330be4"
+  },
+  "b2-43-comparisons/exercises/1/explanation": {
+    "text": "Entre [[so]] et [[wie]], l’adjectif est à sa forme simple.",
+    "source": "9062387c"
+  },
+  "b2-43-comparisons/exercises/1/translation": {
+    "text": "Roule aussi lentement que possible !",
+    "source": "472ca9fe"
+  },
+  "b2-43-comparisons/exercises/2/explanation": {
+    "text": "Le comparatif absolu : assez jeune.",
+    "source": "e3a55425"
+  },
+  "b2-43-comparisons/exercises/2/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-43-comparisons/exercises/3/explanation": {
+    "text": "[[immer]] + Komparativ : une augmentation continue.",
+    "source": "dfbefb5f"
+  },
+  "b2-43-comparisons/exercises/3/translation": {
+    "text": "Les loyers sont de plus en plus élevés.",
+    "source": "c881700a"
+  },
+  "b2-43-comparisons/exercises/4/explanation": {
+    "text": "L’expression : [[Umso besser!]]",
+    "source": "ec167ced"
+  },
+  "b2-43-comparisons/exercises/4/prompt": {
+    "text": "Complète avec un seul mot : [[Es kostet nichts? ___ besser!]] (tant mieux)",
+    "source": "7bfe99d6"
+  },
+  "b2-43-comparisons/quiz/0/translation": {
+    "text": "Selon le temps que nous aurons, nous visiterons aussi le château.",
+    "source": "c09e35e4"
+  },
+  "b2-43-comparisons/quiz/1/translation": {
+    "text": "Je viens aussi tôt que possible.",
+    "source": "d5f575c7"
+  },
+  "b2-43-comparisons/quiz/2/translation": {
+    "text": "L’enfant grandit de plus en plus.",
+    "source": "e97cfa05"
+  },
+  "b2-43-comparisons/quiz/3/prompt": {
+    "text": "Que veut dire cette phrase ?",
+    "source": "80e979bb"
+  },
+  "b2-43-comparisons/quiz/4/translation": {
+    "text": "Parlez aussi fort que possible, s’il vous plaît.",
+    "source": "69d15b32"
+  },
+  "b2-43-comparisons/sections/0/body": {
+    "text": "Il est suivi d’un mot interrogatif ou de [[ob]], avec le verbe à la fin :",
+    "source": "ba107cfb"
+  },
+  "b2-43-comparisons/sections/0/phrases/0/translation": {
+    "text": "Selon le temps qu’il fera, nous irons marcher ou au cinéma.",
+    "source": "38be2863"
+  },
+  "b2-43-comparisons/sections/0/phrases/1/translation": {
+    "text": "Il viendra ou non, selon qu’il aura le temps.",
+    "source": "ec0d4bff"
+  },
+  "b2-43-comparisons/sections/0/title": {
+    "text": "je nachdem = selon, ça dépend",
+    "source": "1a201fab"
+  },
+  "b2-43-comparisons/sections/1/body": {
+    "text": "Entre les deux mots, on met l’adjectif à sa forme simple. On peut aussi dire [[möglichst]] + adjectif :",
+    "source": "47217c38"
+  },
+  "b2-43-comparisons/sections/1/phrases/0/translation": {
+    "text": "Viens aussi vite que possible !",
+    "source": "88f21476"
+  },
+  "b2-43-comparisons/sections/2/body": {
+    "text": "[[immer]] + Komparativ : une augmentation continue. [[umso]] + Komparativ : « d’autant plus », parfois suivi de [[als]] ou [[wenn]] :",
+    "source": "ea51854b"
+  },
+  "b2-43-comparisons/sections/2/phrases/0/translation": {
+    "text": "Tout devient de plus en plus cher.",
+    "source": "93100300"
+  },
+  "b2-43-comparisons/sections/2/phrases/1/translation": {
+    "text": "Tu viens avec nous ? Tant mieux !",
+    "source": "cd53adf6"
+  },
+  "b2-43-comparisons/sections/3/body": {
+    "text": "Un Komparativ sans vraie comparaison : le sens est plus faible, pas plus fort :",
+    "source": "e77b3a2d"
+  },
+  "b2-43-comparisons/sections/3/phrases/0/translation": {
+    "text": "Une dame d’un certain âge était assise dans le parc. (pas jeune, mais pas très vieille)",
+    "source": "4437b64c"
+  },
+  "b2-43-comparisons/sections/3/phrases/1/translation": {
+    "text": "Il a été malade assez longtemps.",
+    "source": "b07a6663"
+  },
+  "b2-43-comparisons/sections/3/title": {
+    "text": "Le comparatif absolu",
+    "source": "85ad5a88"
+  },
+  "b2-43-comparisons/support/0/explanation": {
+    "text": "Après [[je nachdem]], un mot interrogatif : [[wann]].",
+    "source": "19c2c1bf"
+  },
+  "b2-43-comparisons/support/0/translation": {
+    "text": "Selon l’heure à laquelle elle arrive, nous mangeons plus tôt ou plus tard.",
+    "source": "a761de11"
+  },
+  "b2-43-comparisons/support/1/explanation": {
+    "text": "Le verbe est à la fin, puis celui de la principale vient tout de suite.",
+    "source": "3297f854"
+  },
+  "b2-43-comparisons/support/1/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-43-comparisons/support/10/explanation": {
+    "text": "L’augmentation continue : [[immer]] + Komparativ.",
+    "source": "88ec5281"
+  },
+  "b2-43-comparisons/support/10/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "6b719ba9"
+  },
+  "b2-43-comparisons/support/11/explanation": {
+    "text": "Le comparatif absolu est plus faible : [[älter]] est moins que [[alt]].",
+    "source": "33c6cda1"
+  },
+  "b2-43-comparisons/support/11/prompt": {
+    "text": "Qui est probablement le plus âgé ?",
+    "source": "3bd45773"
+  },
+  "b2-43-comparisons/support/12/explanation": {
+    "text": "[[größere Stadt]] = une assez grande ville, sans [[als]].",
+    "source": "82737632"
+  },
+  "b2-43-comparisons/support/12/prompt": {
+    "text": "Dans quelle phrase n’y a-t-il pas de vraie comparaison ?",
+    "source": "9849dc94"
+  },
+  "b2-43-comparisons/support/13/explanation": {
+    "text": "Le comparatif absolu : [[längere Zeit]] = assez longtemps.",
+    "source": "10c75bec"
+  },
+  "b2-43-comparisons/support/13/translation": {
+    "text": "Elle a été assez longtemps à l’étranger, presque un an.",
+    "source": "45789c07"
+  },
+  "b2-43-comparisons/support/14/explanation": {
+    "text": "[[älterer]] sans [[als]] : un comparatif absolu.",
+    "source": "382b00b9"
+  },
+  "b2-43-comparisons/support/14/translation": {
+    "text": "Un monsieur d’un certain âge a demandé son chemin.",
+    "source": "3804f92c"
+  },
+  "b2-43-comparisons/support/2/explanation": {
+    "text": "L’expression fixe : [[je nachdem]].",
+    "source": "7abcd4e5"
+  },
+  "b2-43-comparisons/support/2/prompt": {
+    "text": "Complète avec un seul mot : [[Je ___, ob du Hunger hast, koche ich etwas.]]",
+    "source": "0d48b7cf"
+  },
+  "b2-43-comparisons/support/3/explanation": {
+    "text": "[[Je nachdem]] seul = ça dépend.",
+    "source": "d51e105e"
+  },
+  "b2-43-comparisons/support/3/prompt": {
+    "text": "Que veut dire la réponse ?",
+    "source": "4e27fd1b"
+  },
+  "b2-43-comparisons/support/4/explanation": {
+    "text": "[[so]] + la forme simple + [[wie möglich]].",
+    "source": "e6da78df"
+  },
+  "b2-43-comparisons/support/4/translation": {
+    "text": "Écris aussi lisiblement que possible !",
+    "source": "2eeda823"
+  },
+  "b2-43-comparisons/support/5/explanation": {
+    "text": "Le même sens : [[möglichst schnell]] = [[so schnell wie möglich]].",
+    "source": "21a9f2aa"
+  },
+  "b2-43-comparisons/support/5/prompt": {
+    "text": "Quelle phrase a le même sens ?",
+    "source": "f10dcf1e"
+  },
+  "b2-43-comparisons/support/6/explanation": {
+    "text": "La forme : [[so … wie möglich]].",
+    "source": "1b13929c"
+  },
+  "b2-43-comparisons/support/6/prompt": {
+    "text": "Complète avec un seul mot : [[Komm so bald ___ möglich nach Hause!]]",
+    "source": "c644bb44"
+  },
+  "b2-43-comparisons/support/7/explanation": {
+    "text": "Le même sens, [[immer]] + Komparativ : [[kürzer]].",
+    "source": "38be45dd"
+  },
+  "b2-43-comparisons/support/7/translation": {
+    "text": "En automne, les jours raccourcissent de plus en plus.",
+    "source": "f2b855dc"
+  },
+  "b2-43-comparisons/support/8/explanation": {
+    "text": "[[immer besser]] est à la fin de la phrase.",
+    "source": "cadbdf89"
+  },
+  "b2-43-comparisons/support/8/translation": {
+    "text": "Son allemand s’améliore de plus en plus.",
+    "source": "f2b0b1e7"
+  },
+  "b2-43-comparisons/support/9/explanation": {
+    "text": "[[umso]] + Komparativ : le résultat est renforcé par une raison connue.",
+    "source": "b0b05c85"
+  },
+  "b2-43-comparisons/support/9/translation": {
+    "text": "Tout le monde aide ? Alors, nous aurons fini d’autant plus vite.",
+    "source": "7b975ab7"
+  },
+  "b2-43-comparisons/title": {
+    "text": "Comparaisons avancées : je nachdem, umso et so … wie möglich",
+    "source": "f0e86dd8"
+  },
+  "word/das Gütesiegel/exampleTranslation": {
+    "text": "Faites attention au label de qualité quand vous achetez.",
+    "source": "c727703e"
+  },
+  "word/das Gütesiegel/meaning": {
+    "text": "le label de qualité",
+    "source": "30b3c29e"
+  },
+  "word/das Preis-Leistungs-Verhältnis/exampleTranslation": {
+    "text": "Le rapport qualité-prix est très bon.",
+    "source": "984afe87"
+  },
+  "word/das Preis-Leistungs-Verhältnis/meaning": {
+    "text": "le rapport qualité-prix",
+    "source": "06acfb26"
+  },
+  "word/der Testsieger/exampleTranslation": {
+    "text": "Le vainqueur du test ne coûte que 80 euros.",
+    "source": "db810903"
+  },
+  "word/der Testsieger/meaning": {
+    "text": "le vainqueur du test (produit)",
+    "source": "95ae2e2a"
+  },
+  "word/die Auswahl/exampleTranslation": {
+    "text": "Le magasin a un grand choix de fromages.",
+    "source": "1498700a"
+  },
+  "word/die Auswahl/meaning": {
+    "text": "le choix, la sélection",
+    "source": "38afc7a5"
+  },
+  "word/die Langlebigkeit/exampleTranslation": {
+    "text": "Pour les meubles, la longévité est importante pour moi.",
+    "source": "cfdd1b29"
+  },
+  "word/die Langlebigkeit/meaning": {
+    "text": "la longévité (d’un produit)",
+    "source": "97509647"
+  },
+  "word/die Wegwerfgesellschaft/exampleTranslation": {
+    "text": "Dans une société du jetable, presque personne ne répare rien.",
+    "source": "ce11a29a"
+  },
+  "word/die Wegwerfgesellschaft/meaning": {
+    "text": "la société du jetable",
+    "source": "1f8adc71"
+  },
+  "word/erschwinglich/exampleTranslation": {
+    "text": "Ici, les appartements sont encore abordables.",
+    "source": "6d6aeb8a"
+  },
+  "word/erschwinglich/meaning": {
+    "text": "abordable, accessible",
+    "source": "d91fcc4b"
+  },
+  "word/gleichwertig/exampleTranslation": {
+    "text": "Les deux produits se valent.",
+    "source": "208369c4"
+  },
+  "word/gleichwertig/meaning": {
+    "text": "de même valeur, équivalent",
+    "source": "ef37724d"
+  },
+  "word/hochwertig/exampleTranslation": {
+    "text": "Ces chaussures sont de grande qualité et confortables.",
+    "source": "fbb9ae84"
+  },
+  "word/hochwertig/meaning": {
+    "text": "de grande qualité, haut de gamme",
+    "source": "cb402bd4"
+  },
+  "word/je nachdem/exampleTranslation": {
+    "text": "Selon qui viendra, il nous faudra plus de chaises.",
+    "source": "7beab781"
+  },
+  "word/je nachdem/meaning": {
+    "text": "selon, ça dépend",
+    "source": "44317b1a"
+  },
+  "word/kostspielig/exampleTranslation": {
+    "text": "C’est un loisir coûteux.",
+    "source": "d135e17b"
+  },
+  "word/kostspielig/meaning": {
+    "text": "coûteux",
+    "source": "66c72238"
+  },
+  "word/langlebig/exampleTranslation": {
+    "text": "Cette batterie dure particulièrement longtemps.",
+    "source": "319a04c5"
+  },
+  "word/langlebig/meaning": {
+    "text": "durable, qui dure longtemps",
+    "source": "18ee00eb"
+  },
+  "word/minderwertig/exampleTranslation": {
+    "text": "Les produits de mauvaise qualité s’abîment vite.",
+    "source": "2a158b01"
+  },
+  "word/minderwertig/meaning": {
+    "text": "de mauvaise qualité",
+    "source": "76c96ef7"
+  },
+  "word/umso/exampleTranslation": {
+    "text": "Quand il pleut, on est d’autant mieux ici à l’intérieur.",
+    "source": "fc6fc070"
+  },
+  "word/umso/meaning": {
+    "text": "d’autant plus",
+    "source": "8ee472a0"
+  },
+  "word/vergleichbar/exampleTranslation": {
+    "text": "Les prix sont difficilement comparables.",
+    "source": "f16bd0f9"
+  },
+  "word/vergleichbar/meaning": {
+    "text": "comparable",
+    "source": "cc6b1fbd"
+  }
+}
