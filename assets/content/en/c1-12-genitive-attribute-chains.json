@@ -1,0 +1,374 @@
+{
+  "c1-12-genitive-attribute-chains/examples/0/translation": {
+    "text": "The losses caused by the crisis are high.",
+    "source": "53966982"
+  },
+  "c1-12-genitive-attribute-chains/examples/1/translation": {
+    "text": "Parts are missing because of the supply chain, which has been interrupted for months.",
+    "source": "e89231df"
+  },
+  "c1-12-genitive-attribute-chains/examples/2/translation": {
+    "text": "Outsourcing production to other countries saves costs.",
+    "source": "d15ef015"
+  },
+  "c1-12-genitive-attribute-chains/examples/3/translation": {
+    "text": "The free trade agreement signed in March applies from July.",
+    "source": "21863329"
+  },
+  "c1-12-genitive-attribute-chains/examples/4/translation": {
+    "text": "The effects of the decline in world trade can be seen everywhere.",
+    "source": "1d3eb8ef"
+  },
+  "c1-12-genitive-attribute-chains/exercises/0/explanation": {
+    "text": "The article [[der]] goes with the last noun in the chain: [[der … Vertrag]].",
+    "source": "87953320"
+  },
+  "c1-12-genitive-attribute-chains/exercises/0/prompt": {
+    "text": "What is the main noun?",
+    "source": "9ce191f5"
+  },
+  "c1-12-genitive-attribute-chains/exercises/1/explanation": {
+    "text": "The meaning is passive: Partizip II + adjective ending.",
+    "source": "f7b16a93"
+  },
+  "c1-12-genitive-attribute-chains/exercises/1/translation": {
+    "text": "The report that was published yesterday … → the report published yesterday",
+    "source": "de92f21c"
+  },
+  "c1-12-genitive-attribute-chains/exercises/2/explanation": {
+    "text": "The article goes with [[Gerät]], not with [[Firma]].",
+    "source": "59a3a562"
+  },
+  "c1-12-genitive-attribute-chains/exercises/2/translation": {
+    "text": "the device developed by the company",
+    "source": "05a3bd74"
+  },
+  "c1-12-genitive-attribute-chains/exercises/3/explanation": {
+    "text": "The relative pronoun [[die]] with the Passiv, and the verb at the end.",
+    "source": "8217ef1b"
+  },
+  "c1-12-genitive-attribute-chains/exercises/3/prompt": {
+    "text": "Change into a relative clause:",
+    "source": "dbf14677"
+  },
+  "c1-12-genitive-attribute-chains/exercises/4/explanation": {
+    "text": "The object of [[schaden]] is in the Dativ: [[der Konjunktur]].",
+    "source": "1e7902ba"
+  },
+  "c1-12-genitive-attribute-chains/exercises/4/translation": {
+    "text": "The increased prices are harming the economy.",
+    "source": "ac9d540e"
+  },
+  "c1-12-genitive-attribute-chains/quiz/0/prompt": {
+    "text": "What is the main noun?",
+    "source": "9ce191f5"
+  },
+  "c1-12-genitive-attribute-chains/quiz/1/translation": {
+    "text": "the building work delayed by many mistakes",
+    "source": "a93b4734"
+  },
+  "c1-12-genitive-attribute-chains/quiz/2/translation": {
+    "text": "The goods that come from China … → the goods coming from China",
+    "source": "8ed6080b"
+  },
+  "c1-12-genitive-attribute-chains/quiz/3/prompt": {
+    "text": "Who did it?",
+    "source": "ac27b0ac"
+  },
+  "c1-12-genitive-attribute-chains/quiz/4/translation": {
+    "text": "The signed agreement applies from May.",
+    "source": "ea6862fd"
+  },
+  "c1-12-genitive-attribute-chains/sections/0/body": {
+    "text": "First we look for the article, then its noun. Between them is an extended adjective, and after the noun a Genitiv, a preposition or a relative clause:",
+    "source": "559cf780"
+  },
+  "c1-12-genitive-attribute-chains/sections/0/phrases/0/translation": {
+    "text": "the draft of a new law presented by the government in May",
+    "source": "56580915"
+  },
+  "c1-12-genitive-attribute-chains/sections/0/title": {
+    "text": "Starting from the main noun",
+    "source": "9b684de5"
+  },
+  "c1-12-genitive-attribute-chains/sections/1/body": {
+    "text": "What is it? [[der Entwurf]] · What happened to it? [[vorgelegt]] · Who did it? [[von der Regierung]] · When? [[im Mai]] · Of what? [[eines neuen Gesetzes]]",
+    "source": "d84a8ee0"
+  },
+  "c1-12-genitive-attribute-chains/sections/1/phrases/0/translation": {
+    "text": "the prices of raw materials, which rose sharply last year",
+    "source": "2a2ff05d"
+  },
+  "c1-12-genitive-attribute-chains/sections/1/title": {
+    "text": "Questions for reading",
+    "source": "ed6c0732"
+  },
+  "c1-12-genitive-attribute-chains/sections/2/body": {
+    "text": "We turn the extended adjective into a relative clause or a separate sentence:",
+    "source": "0478da7d"
+  },
+  "c1-12-genitive-attribute-chains/sections/2/phrases/0/translation": {
+    "text": "The prices that rose sharply last year are falling again.",
+    "source": "6437072c"
+  },
+  "c1-12-genitive-attribute-chains/sections/2/title": {
+    "text": "Splitting a long sentence",
+    "source": "92fc61d3"
+  },
+  "c1-12-genitive-attribute-chains/sections/3/body": {
+    "text": "The article belongs to the main noun, not the nearest one. So does the adjective ending:",
+    "source": "e57cf6ad"
+  },
+  "c1-12-genitive-attribute-chains/sections/3/phrases/0/translation": {
+    "text": "the agreement criticised by many companies",
+    "source": "40506cf7"
+  },
+  "c1-12-genitive-attribute-chains/sections/3/title": {
+    "text": "The article and the ending",
+    "source": "f23b31a6"
+  },
+  "c1-12-genitive-attribute-chains/support/0/explanation": {
+    "text": "The article [[das]] is waiting for its noun: [[Verbot]].",
+    "source": "5e2cbdfe"
+  },
+  "c1-12-genitive-attribute-chains/support/0/prompt": {
+    "text": "What is the main noun?",
+    "source": "9ce191f5"
+  },
+  "c1-12-genitive-attribute-chains/support/1/explanation": {
+    "text": "What follows the first noun explains it: a Genitiv, then a preposition.",
+    "source": "bbe994b4"
+  },
+  "c1-12-genitive-attribute-chains/support/1/prompt": {
+    "text": "What is the main noun?",
+    "source": "9ce191f5"
+  },
+  "c1-12-genitive-attribute-chains/support/10/explanation": {
+    "text": "The time inside the extended adjective refers to the signing.",
+    "source": "1bfe32e3"
+  },
+  "c1-12-genitive-attribute-chains/support/10/prompt": {
+    "text": "When did that happen?",
+    "source": "de1ec942"
+  },
+  "c1-12-genitive-attribute-chains/support/11/explanation": {
+    "text": "[[Rückgang]] is a noun for “to go down”, and its subject is in the Genitiv: [[der Ausfuhr]].",
+    "source": "0cc675e2"
+  },
+  "c1-12-genitive-attribute-chains/support/11/prompt": {
+    "text": "What went down?",
+    "source": "7a402fb4"
+  },
+  "c1-12-genitive-attribute-chains/support/12/explanation": {
+    "text": "The subject with [[von]] inside the attribute.",
+    "source": "7e6ff149"
+  },
+  "c1-12-genitive-attribute-chains/support/12/prompt": {
+    "text": "Who organised the conference?",
+    "source": "d092a8c5"
+  },
+  "c1-12-genitive-attribute-chains/support/13/explanation": {
+    "text": "The article first, then the description, then the noun, then the verb.",
+    "source": "c575a25c"
+  },
+  "c1-12-genitive-attribute-chains/support/13/translation": {
+    "text": "The reform begun in May costs a lot.",
+    "source": "bce196fc"
+  },
+  "c1-12-genitive-attribute-chains/support/14/explanation": {
+    "text": "[[der … Preis]] is the subject in the Nominativ.",
+    "source": "35289acb"
+  },
+  "c1-12-genitive-attribute-chains/support/14/translation": {
+    "text": "The increased price surprised the customers.",
+    "source": "3c7096de"
+  },
+  "c1-12-genitive-attribute-chains/support/2/explanation": {
+    "text": "[[der … Schlüssel]], with a description in between.",
+    "source": "37f6b34d"
+  },
+  "c1-12-genitive-attribute-chains/support/2/prompt": {
+    "text": "Write the main noun: [[der nach langer Suche gefundene Schlüssel]]",
+    "source": "59392e19"
+  },
+  "c1-12-genitive-attribute-chains/support/3/explanation": {
+    "text": "The article goes with [[Preis]]: masculine.",
+    "source": "c2c94cf0"
+  },
+  "c1-12-genitive-attribute-chains/support/3/translation": {
+    "text": "the price paid by the customers",
+    "source": "fcc39881"
+  },
+  "c1-12-genitive-attribute-chains/support/4/explanation": {
+    "text": "[[das Buch]], and [[Schülerin]] is only part of the description.",
+    "source": "f2122a88"
+  },
+  "c1-12-genitive-attribute-chains/support/4/prompt": {
+    "text": "Complete with an article: [[___ von einer Schülerin geschriebene Buch]]",
+    "source": "16bd9233"
+  },
+  "c1-12-genitive-attribute-chains/support/5/explanation": {
+    "text": "The same meaning, [[mit]] + Dativ: [[dem … gekauften Auto]].",
+    "source": "b781954b"
+  },
+  "c1-12-genitive-attribute-chains/support/5/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-12-genitive-attribute-chains/support/6/explanation": {
+    "text": "Partizip II for the passive meaning + the ending [[-e]].",
+    "source": "badaddcd"
+  },
+  "c1-12-genitive-attribute-chains/support/6/translation": {
+    "text": "The factory that was closed … → the closed factory",
+    "source": "5b137a88"
+  },
+  "c1-12-genitive-attribute-chains/support/7/explanation": {
+    "text": "An ongoing action: Partizip I + [[-en]] in the plural.",
+    "source": "6cb6f1bd"
+  },
+  "c1-12-genitive-attribute-chains/support/7/translation": {
+    "text": "Prices are rising. → the rising prices",
+    "source": "bd82f240"
+  },
+  "c1-12-genitive-attribute-chains/support/8/explanation": {
+    "text": "What follows [[von]] becomes the subject: [[er]].",
+    "source": "5baada17"
+  },
+  "c1-12-genitive-attribute-chains/support/8/prompt": {
+    "text": "Change into a relative clause:",
+    "source": "dbf14677"
+  },
+  "c1-12-genitive-attribute-chains/support/9/explanation": {
+    "text": "A separable verb: [[aus-ge-lagert]], and from it the adjective: [[die ausgelagerte Produktion]].",
+    "source": "cf0b0750"
+  },
+  "c1-12-genitive-attribute-chains/support/9/prompt": {
+    "text": "Complete with the Partizip II of [[auslagern]]: [[Die Firma hat die Produktion ins Ausland ___.]]",
+    "source": "fda92ebc"
+  },
+  "c1-12-genitive-attribute-chains/title": {
+    "text": "Reading chains of Genitiv and attributes",
+    "source": "641c7478"
+  },
+  "word/auslagern/exampleTranslation": {
+    "text": "The company wants to outsource its production.",
+    "source": "b3e96ec7"
+  },
+  "word/auslagern/meaning": {
+    "text": "to outsource, to relocate (production)",
+    "source": "2d173c81"
+  },
+  "word/das Bruttoinlandsprodukt/exampleTranslation": {
+    "text": "Gross domestic product rose by one per cent.",
+    "source": "919dfdb1"
+  },
+  "word/das Bruttoinlandsprodukt/meaning": {
+    "text": "the gross domestic product",
+    "source": "d3f9fae8"
+  },
+  "word/das Freihandelsabkommen/exampleTranslation": {
+    "text": "Both countries concluded a free trade agreement.",
+    "source": "3ad40503"
+  },
+  "word/das Freihandelsabkommen/meaning": {
+    "text": "the free trade agreement",
+    "source": "fb118f18"
+  },
+  "word/das Schwellenland/exampleTranslation": {
+    "text": "Brazil is regarded as an emerging country.",
+    "source": "8116dc6d"
+  },
+  "word/das Schwellenland/meaning": {
+    "text": "the emerging country",
+    "source": "c2265cb1"
+  },
+  "word/der Absatzmarkt/exampleTranslation": {
+    "text": "Europe is an important market for the company.",
+    "source": "d196b1a7"
+  },
+  "word/der Absatzmarkt/meaning": {
+    "text": "the market (for sales)",
+    "source": "142ffdc1"
+  },
+  "word/der Standortvorteil/exampleTranslation": {
+    "text": "The harbour is a great locational advantage.",
+    "source": "decd173d"
+  },
+  "word/der Standortvorteil/meaning": {
+    "text": "the locational advantage",
+    "source": "b45c8bd0"
+  },
+  "word/der Welthandel/exampleTranslation": {
+    "text": "World trade is growing more slowly than before.",
+    "source": "5b5b8751"
+  },
+  "word/der Welthandel/meaning": {
+    "text": "the world trade",
+    "source": "f412bfa7"
+  },
+  "word/die Auslagerung/exampleTranslation": {
+    "text": "Jobs were lost here through outsourcing.",
+    "source": "a6360e0c"
+  },
+  "word/die Auslagerung/meaning": {
+    "text": "the outsourcing, the relocation (of production)",
+    "source": "ae8572d7"
+  },
+  "word/die Globalisierung/exampleTranslation": {
+    "text": "Globalisation has winners and losers.",
+    "source": "d0c4106a"
+  },
+  "word/die Globalisierung/meaning": {
+    "text": "the globalisation",
+    "source": "2df5ddfb"
+  },
+  "word/die Konjunktur/exampleTranslation": {
+    "text": "The economy is recovering slowly.",
+    "source": "6cb9448d"
+  },
+  "word/die Konjunktur/meaning": {
+    "text": "the economic situation, the economy",
+    "source": "01dd31b0"
+  },
+  "word/die Lieferkette/exampleTranslation": {
+    "text": "An interrupted supply chain costs millions.",
+    "source": "6ae22b55"
+  },
+  "word/die Lieferkette/meaning": {
+    "text": "the supply chain",
+    "source": "0d10112c"
+  },
+  "word/die Rezession/exampleTranslation": {
+    "text": "The country is in recession.",
+    "source": "a16aa50b"
+  },
+  "word/die Rezession/meaning": {
+    "text": "the recession",
+    "source": "c672c75e"
+  },
+  "word/die Rohstoffknappheit/exampleTranslation": {
+    "text": "The shortage of raw materials is making building more expensive.",
+    "source": "0d40cc62"
+  },
+  "word/die Rohstoffknappheit/meaning": {
+    "text": "the shortage of raw materials",
+    "source": "99331131"
+  },
+  "word/die Wettbewerbsfähigkeit/exampleTranslation": {
+    "text": "Research strengthens competitiveness.",
+    "source": "a3cb27ef"
+  },
+  "word/die Wettbewerbsfähigkeit/meaning": {
+    "text": "the competitiveness",
+    "source": "81f65c3e"
+  },
+  "word/globalisiert/exampleTranslation": {
+    "text": "The clothing market has long been globalised.",
+    "source": "b9b35e73"
+  },
+  "word/globalisiert/meaning": {
+    "text": "globalised",
+    "source": "aa736ea7"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "c1-30-punctuation/examples/0/translation": {
+    "text": "It’s important to read carefully.",
+    "source": "01e6e9e1"
+  },
+  "c1-30-punctuation/examples/1/translation": {
+    "text": "She read the manuscript to find typing errors.",
+    "source": "e32a52a7"
+  },
+  "c1-30-punctuation/examples/2/translation": {
+    "text": "I hope the parcel you’re sending will come soon.",
+    "source": "7282abe4"
+  },
+  "c1-30-punctuation/examples/3/translation": {
+    "text": "Three things are missing: salt, oil and bread.",
+    "source": "c890e706"
+  },
+  "c1-30-punctuation/examples/4/translation": {
+    "text": "I didn’t know that at all.",
+    "source": "2c8531d1"
+  },
+  "c1-30-punctuation/exercises/0/explanation": {
+    "text": "We can’t use [[welches]]: it’s the conjunction [[dass]].",
+    "source": "70d3fda5"
+  },
+  "c1-30-punctuation/exercises/0/translation": {
+    "text": "I think he’s asleep.",
+    "source": "edd88ea9"
+  },
+  "c1-30-punctuation/exercises/1/explanation": {
+    "text": "A relative pronoun ([[= welches]]): [[das]].",
+    "source": "dcfd453a"
+  },
+  "c1-30-punctuation/exercises/1/translation": {
+    "text": "The dress she’s wearing is new.",
+    "source": "f4c0ce1a"
+  },
+  "c1-30-punctuation/exercises/2/explanation": {
+    "text": "The comma before [[um … zu]].",
+    "source": "7c770ba6"
+  },
+  "c1-30-punctuation/exercises/2/prompt": {
+    "text": "Where is the comma correct?",
+    "source": "6408cb78"
+  },
+  "c1-30-punctuation/exercises/3/explanation": {
+    "text": "The comma before [[ohne]], and the infinitive with [[zu]] at the end.",
+    "source": "0177d009"
+  },
+  "c1-30-punctuation/exercises/3/translation": {
+    "text": "She left without saying a word.",
+    "source": "c3e48f9a"
+  },
+  "c1-30-punctuation/exercises/4/explanation": {
+    "text": "[[zu Hause]] is two words, the second with a capital letter.",
+    "source": "2a7f2f1b"
+  },
+  "c1-30-punctuation/exercises/4/prompt": {
+    "text": "Write it correctly (one word or two?): [[Ich bin heute ___.]] (at home)",
+    "source": "d07c9256"
+  },
+  "c1-30-punctuation/quiz/0/translation": {
+    "text": "It’s nice that you’re here.",
+    "source": "1de169b3"
+  },
+  "c1-30-punctuation/quiz/1/prompt": {
+    "text": "Where is the comma correct?",
+    "source": "6408cb78"
+  },
+  "c1-30-punctuation/quiz/2/prompt": {
+    "text": "Which spelling is correct?",
+    "source": "c14dd87b"
+  },
+  "c1-30-punctuation/quiz/3/answer": {
+    "text": "the colon",
+    "source": "c8d56954"
+  },
+  "c1-30-punctuation/quiz/3/distractors/0": {
+    "text": "the semicolon",
+    "source": "646c2c74"
+  },
+  "c1-30-punctuation/quiz/3/distractors/1": {
+    "text": "the closing bracket",
+    "source": "751365b4"
+  },
+  "c1-30-punctuation/quiz/3/prompt": {
+    "text": "Which mark goes before a list or an explanation?",
+    "source": "0fa7c0ab"
+  },
+  "c1-30-punctuation/quiz/4/translation": {
+    "text": "The photo hanging here is old.",
+    "source": "c7cf37e5"
+  },
+  "c1-30-punctuation/sections/0/body": {
+    "text": "It is required with [[um / ohne / statt / außer … zu]], with a word that points ahead ([[daran, es]]) and with a noun before it ([[der Plan, … zu …]]):",
+    "source": "43289cec"
+  },
+  "c1-30-punctuation/sections/0/phrases/0/translation": {
+    "text": "She left without saying goodbye.",
+    "source": "9a608424"
+  },
+  "c1-30-punctuation/sections/0/phrases/1/translation": {
+    "text": "He’s thinking of selling the house.",
+    "source": "f0b3045f"
+  },
+  "c1-30-punctuation/sections/0/title": {
+    "text": "The comma with infinitives",
+    "source": "0902169b"
+  },
+  "c1-30-punctuation/sections/1/body": {
+    "text": "If we can use [[dieses]] or [[welches]], we write [[das]]; otherwise [[dass]]:",
+    "source": "2b3192df"
+  },
+  "c1-30-punctuation/sections/1/phrases/0/translation": {
+    "text": "The book that I’m reading is good.",
+    "source": "729255a4"
+  },
+  "c1-30-punctuation/sections/1/phrases/1/translation": {
+    "text": "I know that you’re right.",
+    "source": "49e2147c"
+  },
+  "c1-30-punctuation/sections/1/title": {
+    "text": "das or dass?",
+    "source": "37895ce6"
+  },
+  "c1-30-punctuation/sections/2/body": {
+    "text": "[[kennenlernen, sodass, zurzeit]] (at the moment) as one word · [[zu Hause, gar nicht, auf einmal]] separately:",
+    "source": "aeed779a"
+  },
+  "c1-30-punctuation/sections/2/phrases/0/translation": {
+    "text": "At the moment I’m living at home.",
+    "source": "75b404f1"
+  },
+  "c1-30-punctuation/sections/2/title": {
+    "text": "One word or two?",
+    "source": "248d89ee"
+  },
+  "c1-30-punctuation/sections/3/body": {
+    "text": "The colon before an explanation or direct speech, the semicolon between two closely related sentences, and German quotation marks: the first low, the second high [[„…“]]:",
+    "source": "701101da"
+  },
+  "c1-30-punctuation/sections/3/phrases/0/translation": {
+    "text": "He shouted: “Come here, everyone!”",
+    "source": "3afcfffd"
+  },
+  "c1-30-punctuation/sections/3/title": {
+    "text": "Other punctuation marks",
+    "source": "9904fd8b"
+  },
+  "c1-30-punctuation/support/0/explanation": {
+    "text": "An article before the noun [[Kleid]]: we can use [[dieses]].",
+    "source": "9f1afec3"
+  },
+  "c1-30-punctuation/support/0/translation": {
+    "text": "He says the dress is too expensive.",
+    "source": "edd1f638"
+  },
+  "c1-30-punctuation/support/1/explanation": {
+    "text": "A conjunction after [[hoffen]].",
+    "source": "9c4bde0b"
+  },
+  "c1-30-punctuation/support/1/prompt": {
+    "text": "Write [[das]] or [[dass]]: [[Ich hoffe, ___ es klappt.]]",
+    "source": "0157958a"
+  },
+  "c1-30-punctuation/support/10/explanation": {
+    "text": "[[sodass]] contains [[dass]], so it has a double s.",
+    "source": "dab0b886"
+  },
+  "c1-30-punctuation/support/10/prompt": {
+    "text": "Which spelling is correct?",
+    "source": "c14dd87b"
+  },
+  "c1-30-punctuation/support/11/explanation": {
+    "text": "The first is low, the second high.",
+    "source": "af258abb"
+  },
+  "c1-30-punctuation/support/11/prompt": {
+    "text": "Where are the German quotation marks correct?",
+    "source": "efe91fd2"
+  },
+  "c1-30-punctuation/support/12/answer": {
+    "text": "the semicolon",
+    "source": "646c2c74"
+  },
+  "c1-30-punctuation/support/12/distractors/0": {
+    "text": "the exclamation mark",
+    "source": "0bf575b2"
+  },
+  "c1-30-punctuation/support/12/distractors/1": {
+    "text": "brackets",
+    "source": "b159d7e4"
+  },
+  "c1-30-punctuation/support/12/explanation": {
+    "text": "Stronger than a comma and weaker than a full stop.",
+    "source": "5b5b6aed"
+  },
+  "c1-30-punctuation/support/12/prompt": {
+    "text": "Which mark links two sentences that are close in meaning?",
+    "source": "000d04cd"
+  },
+  "c1-30-punctuation/support/13/explanation": {
+    "text": "The colon after a complete sentence and before the list.",
+    "source": "febbb167"
+  },
+  "c1-30-punctuation/support/13/prompt": {
+    "text": "Where is the colon correct?",
+    "source": "d107fb76"
+  },
+  "c1-30-punctuation/support/14/explanation": {
+    "text": "The exclamation mark inside the quotation marks, and the comma after them.",
+    "source": "1e9a4676"
+  },
+  "c1-30-punctuation/support/14/prompt": {
+    "text": "Which sentence is written correctly?",
+    "source": "0c5ce018"
+  },
+  "c1-30-punctuation/support/2/explanation": {
+    "text": "The first is a conjunction, the second a pronoun ([[dieses]]).",
+    "source": "700f2394"
+  },
+  "c1-30-punctuation/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-30-punctuation/support/3/explanation": {
+    "text": "[[dass]] links the clauses, and [[das]] is the article of [[Wetter]].",
+    "source": "06e2e432"
+  },
+  "c1-30-punctuation/support/3/translation": {
+    "text": "I hope the weather stays fine.",
+    "source": "74075766"
+  },
+  "c1-30-punctuation/support/4/explanation": {
+    "text": "The whole [[statt … zu]] phrase, then the comma.",
+    "source": "64b29c86"
+  },
+  "c1-30-punctuation/support/4/prompt": {
+    "text": "Where is the comma correct?",
+    "source": "6408cb78"
+  },
+  "c1-30-punctuation/support/5/answer": {
+    "text": "the infinitive explains a noun",
+    "source": "50fa0f80"
+  },
+  "c1-30-punctuation/support/5/distractors/0": {
+    "text": "the infinitive is short",
+    "source": "eb44baa6"
+  },
+  "c1-30-punctuation/support/5/distractors/1": {
+    "text": "the sentence is negative",
+    "source": "3a6f161c"
+  },
+  "c1-30-punctuation/support/5/explanation": {
+    "text": "The infinitive depends on the noun [[Plan]].",
+    "source": "933b3b53"
+  },
+  "c1-30-punctuation/support/5/prompt": {
+    "text": "Why is the comma required here?",
+    "source": "635fc338"
+  },
+  "c1-30-punctuation/support/6/explanation": {
+    "text": "The word [[es]] points ahead to the infinitive after the comma.",
+    "source": "26cb6fa6"
+  },
+  "c1-30-punctuation/support/6/prompt": {
+    "text": "Where is the comma correct?",
+    "source": "6408cb78"
+  },
+  "c1-30-punctuation/support/7/explanation": {
+    "text": "The comma before [[um]].",
+    "source": "772e3e77"
+  },
+  "c1-30-punctuation/support/7/translation": {
+    "text": "He came to repair the bicycle.",
+    "source": "2ded6eba"
+  },
+  "c1-30-punctuation/support/8/explanation": {
+    "text": "[[kennenlernen]] is one word with a small letter.",
+    "source": "2179b06e"
+  },
+  "c1-30-punctuation/support/8/prompt": {
+    "text": "Which spelling is correct?",
+    "source": "c14dd87b"
+  },
+  "c1-30-punctuation/support/9/explanation": {
+    "text": "[[zurzeit]] = now, one word.",
+    "source": "33743f57"
+  },
+  "c1-30-punctuation/support/9/prompt": {
+    "text": "Write a word that means “at the moment”: [[___ habe ich keine Zeit.]] (begins with Zur)",
+    "source": "89716e54"
+  },
+  "c1-30-punctuation/title": {
+    "text": "Punctuation and spelling",
+    "source": "e88d6cc5"
+  },
+  "word/Korrektur lesen/exampleTranslation": {
+    "text": "Can you proofread my paper?",
+    "source": "c7c7a4df"
+  },
+  "word/Korrektur lesen/meaning": {
+    "text": "to proofread",
+    "source": "b804b4a7"
+  },
+  "word/das Anführungszeichen/exampleTranslation": {
+    "text": "There’s a quotation mark missing here.",
+    "source": "f94a9750"
+  },
+  "word/das Anführungszeichen/meaning": {
+    "text": "the quotation mark",
+    "source": "a9c707e9"
+  },
+  "word/das Komma/exampleTranslation": {
+    "text": "There is a comma before “dass”.",
+    "source": "45993e62"
+  },
+  "word/das Komma/meaning": {
+    "text": "the comma",
+    "source": "f5b5a89b"
+  },
+  "word/das Lektorat/exampleTranslation": {
+    "text": "The editing will take another two weeks.",
+    "source": "ff8406bf"
+  },
+  "word/das Lektorat/meaning": {
+    "text": "the editing (at a publisher’s)",
+    "source": "33f5aafc"
+  },
+  "word/das Manuskript/exampleTranslation": {
+    "text": "He sent his manuscript to five publishers.",
+    "source": "51726906"
+  },
+  "word/das Manuskript/meaning": {
+    "text": "the manuscript",
+    "source": "7dc2e81b"
+  },
+  "word/das Semikolon/exampleTranslation": {
+    "text": "The semicolon is seldom used.",
+    "source": "d5fe8c3f"
+  },
+  "word/das Semikolon/meaning": {
+    "text": "the semicolon",
+    "source": "25262a14"
+  },
+  "word/der Absatz/exampleTranslation": {
+    "text": "The second paragraph is too long.",
+    "source": "b1ab61d8"
+  },
+  "word/der Absatz/meaning": {
+    "text": "the paragraph",
+    "source": "8ba5e3f0"
+  },
+  "word/der Bindestrich/exampleTranslation": {
+    "text": "“E-Mail” is written with a hyphen.",
+    "source": "ff26f0dc"
+  },
+  "word/der Bindestrich/meaning": {
+    "text": "the hyphen",
+    "source": "bd6392cb"
+  },
+  "word/der Doppelpunkt/exampleTranslation": {
+    "text": "The list follows after the colon.",
+    "source": "87fbf51d"
+  },
+  "word/der Doppelpunkt/meaning": {
+    "text": "the colon",
+    "source": "d01539dc"
+  },
+  "word/der Gedankenstrich/exampleTranslation": {
+    "text": "A dash makes a pause.",
+    "source": "74270f35"
+  },
+  "word/der Gedankenstrich/meaning": {
+    "text": "the dash",
+    "source": "4b5b185c"
+  },
+  "word/der Tippfehler/exampleTranslation": {
+    "text": "There’s a typing error on page one.",
+    "source": "c34aee81"
+  },
+  "word/der Tippfehler/meaning": {
+    "text": "the typing error",
+    "source": "f27eec02"
+  },
+  "word/die Klammer/exampleTranslation": {
+    "text": "There’s a bracket missing at the end of the sentence.",
+    "source": "d05cd880"
+  },
+  "word/die Klammer/meaning": {
+    "text": "the bracket",
+    "source": "4eaa4e6e"
+  },
+  "word/die Rechtschreibung/exampleTranslation": {
+    "text": "Spelling is important here.",
+    "source": "6e292ea7"
+  },
+  "word/die Rechtschreibung/meaning": {
+    "text": "the spelling",
+    "source": "c7afc993"
+  },
+  "word/die Zeichensetzung/exampleTranslation": {
+    "text": "I often make mistakes with punctuation.",
+    "source": "135739e6"
+  },
+  "word/die Zeichensetzung/meaning": {
+    "text": "the punctuation",
+    "source": "5a3d0c6a"
+  },
+  "word/lektorieren/exampleTranslation": {
+    "text": "She has to edit three chapters by Friday.",
+    "source": "90041025"
+  },
+  "word/lektorieren/meaning": {
+    "text": "to edit (a manuscript)",
+    "source": "d676c183"
+  }
+}

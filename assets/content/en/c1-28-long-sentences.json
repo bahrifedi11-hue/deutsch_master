@@ -1,0 +1,410 @@
+{
+  "c1-28-long-sentences/examples/0/translation": {
+    "text": "I know that the woman standing there is a philosopher.",
+    "source": "323de300"
+  },
+  "c1-28-long-sentences/examples/1/translation": {
+    "text": "He said he would come as soon as he could.",
+    "source": "0be20463"
+  },
+  "c1-28-long-sentences/examples/2/translation": {
+    "text": "Anyone who claims that everything is predetermined denies free will.",
+    "source": "ca8bab90"
+  },
+  "c1-28-long-sentences/examples/3/translation": {
+    "text": "The thought that existence has no meaning frightens many people.",
+    "source": "c2f02c16"
+  },
+  "c1-28-long-sentences/examples/4/translation": {
+    "text": "Because she knew that he was lying, she said nothing.",
+    "source": "bdf9acab"
+  },
+  "c1-28-long-sentences/exercises/0/explanation": {
+    "text": "We take out what is between the commas.",
+    "source": "ef090dac"
+  },
+  "c1-28-long-sentences/exercises/0/prompt": {
+    "text": "What is the basic sentence?",
+    "source": "aa2d31f3"
+  },
+  "c1-28-long-sentences/exercises/1/explanation": {
+    "text": "The verb of the [[dass]] clause is at the end, and its subject is [[das Kind]].",
+    "source": "570eeae3"
+  },
+  "c1-28-long-sentences/exercises/1/translation": {
+    "text": "I think the child crying over there is looking for its mother.",
+    "source": "301ffda4"
+  },
+  "c1-28-long-sentences/exercises/2/explanation": {
+    "text": "[[in]] + neuter Dativ: [[in dem]].",
+    "source": "55ed50a0"
+  },
+  "c1-28-long-sentences/exercises/2/translation": {
+    "text": "The house in which he was born is empty.",
+    "source": "4ff2b1af"
+  },
+  "c1-28-long-sentences/exercises/3/explanation": {
+    "text": "The main clause, then [[dass]], then [[wenn]].",
+    "source": "110baa09"
+  },
+  "c1-28-long-sentences/exercises/3/translation": {
+    "text": "I know that he’ll come if he can.",
+    "source": "45fffd61"
+  },
+  "c1-28-long-sentences/exercises/4/explanation": {
+    "text": "The [[dass]] clause explains the noun [[Idee]].",
+    "source": "10b09add"
+  },
+  "c1-28-long-sentences/exercises/4/prompt": {
+    "text": "Complete with a conjunction: [[Die Idee, ___ alle Menschen gleich sind, ist alt.]]",
+    "source": "222dd703"
+  },
+  "c1-28-long-sentences/quiz/0/prompt": {
+    "text": "What is the basic sentence?",
+    "source": "aa2d31f3"
+  },
+  "c1-28-long-sentences/quiz/1/translation": {
+    "text": "She says that the text she read was difficult.",
+    "source": "513fbc01"
+  },
+  "c1-28-long-sentences/quiz/2/prompt": {
+    "text": "How do we simplify the sentence?",
+    "source": "a827cdca"
+  },
+  "c1-28-long-sentences/quiz/3/translation": {
+    "text": "The thought that he might be left alone tormented him.",
+    "source": "fdbce317"
+  },
+  "c1-28-long-sentences/quiz/4/translation": {
+    "text": "He asks whether the person ringing the bell can wait.",
+    "source": "1a0d3a3a"
+  },
+  "c1-28-long-sentences/sections/0/body": {
+    "text": "First we look for the main verb in second position, then the conjunctions, then the verb at the end of each subordinate clause:",
+    "source": "5a621363"
+  },
+  "c1-28-long-sentences/sections/0/phrases/0/translation": {
+    "text": "The philosopher believes that human beings, although they often err, must seek the truth.",
+    "source": "38285ac9"
+  },
+  "c1-28-long-sentences/sections/0/title": {
+    "text": "How do we read it?",
+    "source": "55c7d8c7"
+  },
+  "c1-28-long-sentences/sections/1/body": {
+    "text": "The inner clause stands between two commas, with its own verb at the end:",
+    "source": "f7ae0c0b"
+  },
+  "c1-28-long-sentences/sections/1/phrases/0/translation": {
+    "text": "The book that he wrote when he was ill became famous.",
+    "source": "aa40ff27"
+  },
+  "c1-28-long-sentences/sections/1/title": {
+    "text": "A clause inside a clause",
+    "source": "dd46f214"
+  },
+  "c1-28-long-sentences/sections/2/body": {
+    "text": "We take out the inner clauses, and the basic sentence is left: [[Das Buch wurde berühmt.]] Then we add the rest:",
+    "source": "58a5c2d4"
+  },
+  "c1-28-long-sentences/sections/2/phrases/0/translation": {
+    "text": "Which book? The one he wrote. When? When he was ill.",
+    "source": "4974f9ee"
+  },
+  "c1-28-long-sentences/sections/2/title": {
+    "text": "Taking the pieces one by one",
+    "source": "92b7fc1c"
+  },
+  "c1-28-long-sentences/sections/3/body": {
+    "text": "Two levels at most. Otherwise we spread the meaning over two or three sentences:",
+    "source": "107bebb9"
+  },
+  "c1-28-long-sentences/sections/3/phrases/0/translation": {
+    "text": "He was ill when he wrote the book. Later it became famous.",
+    "source": "9a527f54"
+  },
+  "c1-28-long-sentences/sections/3/title": {
+    "text": "How do we write it?",
+    "source": "a7da36d5"
+  },
+  "c1-28-long-sentences/support/0/explanation": {
+    "text": "We take out the [[das …]] and [[als …]] clauses.",
+    "source": "ebcc94a4"
+  },
+  "c1-28-long-sentences/support/0/prompt": {
+    "text": "What is the basic sentence?",
+    "source": "aa2d31f3"
+  },
+  "c1-28-long-sentences/support/1/explanation": {
+    "text": "The main clause comes after the last comma: [[lernt schnell]].",
+    "source": "b7b1a436"
+  },
+  "c1-28-long-sentences/support/1/prompt": {
+    "text": "What is the main verb?",
+    "source": "9e7656ff"
+  },
+  "c1-28-long-sentences/support/10/answer": {
+    "text": "two levels at most",
+    "source": "93edc803"
+  },
+  "c1-28-long-sentences/support/10/distractors/0": {
+    "text": "at least four",
+    "source": "9de89462"
+  },
+  "c1-28-long-sentences/support/10/distractors/1": {
+    "text": "there is no limit",
+    "source": "585585bd"
+  },
+  "c1-28-long-sentences/support/10/explanation": {
+    "text": "With more than that the reader gets lost.",
+    "source": "2a383210"
+  },
+  "c1-28-long-sentences/support/10/prompt": {
+    "text": "How many levels are enough in a sentence we write?",
+    "source": "90b29855"
+  },
+  "c1-28-long-sentences/support/11/explanation": {
+    "text": "We spread the meaning over two short sentences.",
+    "source": "e1e750d5"
+  },
+  "c1-28-long-sentences/support/11/prompt": {
+    "text": "How do we simplify the sentence?",
+    "source": "a827cdca"
+  },
+  "c1-28-long-sentences/support/12/answer": {
+    "text": "so that it is understood at first reading",
+    "source": "264e3572"
+  },
+  "c1-28-long-sentences/support/12/distractors/0": {
+    "text": "because subordinate clauses are wrong",
+    "source": "27e9abaa"
+  },
+  "c1-28-long-sentences/support/12/distractors/1": {
+    "text": "to make the text longer",
+    "source": "de67d3be"
+  },
+  "c1-28-long-sentences/support/12/explanation": {
+    "text": "Clarity matters more than complexity.",
+    "source": "36ec49a8"
+  },
+  "c1-28-long-sentences/support/12/prompt": {
+    "text": "Why do we split a long sentence?",
+    "source": "dc4ad24d"
+  },
+  "c1-28-long-sentences/support/13/explanation": {
+    "text": "The relative clause between two commas, then the main verb.",
+    "source": "5a2373f5"
+  },
+  "c1-28-long-sentences/support/13/translation": {
+    "text": "The book that he wrote was difficult.",
+    "source": "73d02ea0"
+  },
+  "c1-28-long-sentences/support/14/explanation": {
+    "text": "The inner clause is always between two commas.",
+    "source": "74b64bf6"
+  },
+  "c1-28-long-sentences/support/14/prompt": {
+    "text": "Where do the two commas go?",
+    "source": "87befd2d"
+  },
+  "c1-28-long-sentences/support/2/explanation": {
+    "text": "The subject is [[der Hund]], and its verb comes after the inner clauses.",
+    "source": "487b829b"
+  },
+  "c1-28-long-sentences/support/2/prompt": {
+    "text": "Write the main verb: [[Der Hund, der bellte, weil es klingelte, schläft jetzt.]]",
+    "source": "44e95e83"
+  },
+  "c1-28-long-sentences/support/3/answer": {
+    "text": "two",
+    "source": "3d6a639a"
+  },
+  "c1-28-long-sentences/support/3/distractors/0": {
+    "text": "one",
+    "source": "3e465740"
+  },
+  "c1-28-long-sentences/support/3/distractors/1": {
+    "text": "three",
+    "source": "fc98bd05"
+  },
+  "c1-28-long-sentences/support/3/explanation": {
+    "text": "[[dass du kommst]] and [[wenn du Zeit hast]].",
+    "source": "c1ebe36c"
+  },
+  "c1-28-long-sentences/support/3/prompt": {
+    "text": "How many subordinate clauses are there in this sentence?",
+    "source": "4961352b"
+  },
+  "c1-28-long-sentences/support/4/explanation": {
+    "text": "The subject [[die Leute]] is plural: [[mögen]].",
+    "source": "953c34ec"
+  },
+  "c1-28-long-sentences/support/4/translation": {
+    "text": "He knows that the people who live here don’t like him.",
+    "source": "d435e99e"
+  },
+  "c1-28-long-sentences/support/5/explanation": {
+    "text": "The main verb comes after the last comma, and its subject is [[das Bild]].",
+    "source": "f98e6c61"
+  },
+  "c1-28-long-sentences/support/5/translation": {
+    "text": "The picture that she painted before she died hangs in the museum.",
+    "source": "2ebccdea"
+  },
+  "c1-28-long-sentences/support/6/explanation": {
+    "text": "Every subordinate clause has its verb at the end.",
+    "source": "432233fc"
+  },
+  "c1-28-long-sentences/support/6/translation": {
+    "text": "She says that she’ll wait until he comes.",
+    "source": "87dbb923"
+  },
+  "c1-28-long-sentences/support/7/explanation": {
+    "text": "After [[hoffen]] comes [[dass]].",
+    "source": "e1cf61ce"
+  },
+  "c1-28-long-sentences/support/7/translation": {
+    "text": "He hopes that he’ll be well when the holidays begin.",
+    "source": "87ce1e45"
+  },
+  "c1-28-long-sentences/support/8/explanation": {
+    "text": "The feminine relative pronoun in the Nominativ: [[die]].",
+    "source": "fdd84803"
+  },
+  "c1-28-long-sentences/support/8/prompt": {
+    "text": "Complete with an article: [[Die Philosophin, ___ das Buch schrieb, lebt in Zürich.]]",
+    "source": "12ecd21e"
+  },
+  "c1-28-long-sentences/support/9/explanation": {
+    "text": "A clause that explains the noun [[Tatsache]]: [[dass]].",
+    "source": "99700021"
+  },
+  "c1-28-long-sentences/support/9/translation": {
+    "text": "The fact that nobody asked surprised her.",
+    "source": "46be24a0"
+  },
+  "c1-28-long-sentences/title": {
+    "text": "Sentences within sentences",
+    "source": "004efb5d"
+  },
+  "word/das Bewusstsein/exampleTranslation": {
+    "text": "He lost consciousness after the fall.",
+    "source": "5e9093fc"
+  },
+  "word/das Bewusstsein/meaning": {
+    "text": "the consciousness",
+    "source": "508c6d98"
+  },
+  "word/das Dasein/exampleTranslation": {
+    "text": "She thought about existence for a long time.",
+    "source": "53470719"
+  },
+  "word/das Dasein/meaning": {
+    "text": "the existence",
+    "source": "05b3e804"
+  },
+  "word/das Unterbewusstsein/exampleTranslation": {
+    "text": "Much lies deep in the subconscious.",
+    "source": "0e564807"
+  },
+  "word/das Unterbewusstsein/meaning": {
+    "text": "the subconscious",
+    "source": "e14f4f00"
+  },
+  "word/der Philosoph/exampleTranslation": {
+    "text": "The philosopher lived in a small house.",
+    "source": "c1b08950"
+  },
+  "word/der Philosoph/meaning": {
+    "text": "the philosopher (male)",
+    "source": "a6cecd4f"
+  },
+  "word/der Verstand/exampleTranslation": {
+    "text": "She has a sharp mind.",
+    "source": "de22e90d"
+  },
+  "word/der Verstand/meaning": {
+    "text": "the mind, the intellect",
+    "source": "6068be56"
+  },
+  "word/die Erkenntnistheorie/exampleTranslation": {
+    "text": "Epistemology asks what we can know.",
+    "source": "78e14ee6"
+  },
+  "word/die Erkenntnistheorie/meaning": {
+    "text": "the epistemology, the theory of knowledge",
+    "source": "22f9a13c"
+  },
+  "word/die Moral/exampleTranslation": {
+    "text": "Every society has its own morality.",
+    "source": "8f4dff18"
+  },
+  "word/die Moral/meaning": {
+    "text": "the morality, the morals",
+    "source": "eded2ec0"
+  },
+  "word/die Philosophie/exampleTranslation": {
+    "text": "He is in his third semester of philosophy.",
+    "source": "f914d119"
+  },
+  "word/die Philosophie/meaning": {
+    "text": "the philosophy",
+    "source": "af9bbb0e"
+  },
+  "word/die Philosophin/exampleTranslation": {
+    "text": "The philosopher writes about freedom.",
+    "source": "5c6c344a"
+  },
+  "word/die Philosophin/meaning": {
+    "text": "the philosopher (female)",
+    "source": "64f95814"
+  },
+  "word/die Vernunft/exampleTranslation": {
+    "text": "Listen to the voice of reason!",
+    "source": "9587fa4a"
+  },
+  "word/die Vernunft/meaning": {
+    "text": "the reason, the good sense",
+    "source": "638b5301"
+  },
+  "word/die Wahrheitssuche/exampleTranslation": {
+    "text": "The search for truth never ends.",
+    "source": "d6d8facc"
+  },
+  "word/die Wahrheitssuche/meaning": {
+    "text": "the search for truth",
+    "source": "955509cc"
+  },
+  "word/die Willensfreiheit/exampleTranslation": {
+    "text": "Is there really such a thing as free will?",
+    "source": "8ac1be89"
+  },
+  "word/die Willensfreiheit/meaning": {
+    "text": "the free will",
+    "source": "52969fb6"
+  },
+  "word/moralisch/exampleTranslation": {
+    "text": "It’s allowed but morally wrong.",
+    "source": "589f014f"
+  },
+  "word/moralisch/meaning": {
+    "text": "moral, morally",
+    "source": "1c5410b3"
+  },
+  "word/philosophisch/exampleTranslation": {
+    "text": "In the evening the conversation became philosophical.",
+    "source": "78c29c3e"
+  },
+  "word/philosophisch/meaning": {
+    "text": "philosophical",
+    "source": "0847deb6"
+  },
+  "word/unbewusst/exampleTranslation": {
+    "text": "She hurt him unintentionally.",
+    "source": "f10110eb"
+  },
+  "word/unbewusst/meaning": {
+    "text": "unconscious, unintentionally",
+    "source": "aaf97169"
+  }
+}

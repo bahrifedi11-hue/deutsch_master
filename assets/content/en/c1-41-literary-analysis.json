@@ -1,0 +1,422 @@
+{
+  "c1-41-literary-analysis/examples/0/translation": {
+    "text": "The short story begins in the middle of the action.",
+    "source": "fb44e0da"
+  },
+  "c1-41-literary-analysis/examples/1/translation": {
+    "text": "The house stands for lost childhood.",
+    "source": "eaa3dd1b"
+  },
+  "c1-41-literary-analysis/examples/2/translation": {
+    "text": "The protagonist remains nameless.",
+    "source": "25fc6be7"
+  },
+  "c1-41-literary-analysis/examples/3/translation": {
+    "text": "The open ending allows several interpretations.",
+    "source": "8a2bfe72"
+  },
+  "c1-41-literary-analysis/examples/4/translation": {
+    "text": "The narrator knows less than the reader.",
+    "source": "134e91ee"
+  },
+  "c1-41-literary-analysis/exercises/0/explanation": {
+    "text": "[[sich bedienen]] with the Genitiv.",
+    "source": "f644fd19"
+  },
+  "c1-41-literary-analysis/exercises/0/translation": {
+    "text": "The author uses simple language.",
+    "source": "55ca69ee"
+  },
+  "c1-41-literary-analysis/exercises/1/explanation": {
+    "text": "The pronoun [[ich]] tells its own story.",
+    "source": "5eb1bcb6"
+  },
+  "c1-41-literary-analysis/exercises/1/prompt": {
+    "text": "Which narrator is this?",
+    "source": "5d22e47d"
+  },
+  "c1-41-literary-analysis/exercises/2/explanation": {
+    "text": "[[stehen für]] + Akkusativ = to stand for.",
+    "source": "7d7523ca"
+  },
+  "c1-41-literary-analysis/exercises/2/translation": {
+    "text": "The empty chair stands for the dead father.",
+    "source": "68b9f6d1"
+  },
+  "c1-41-literary-analysis/exercises/3/explanation": {
+    "text": "[[könnte]] expresses a cautious interpretation.",
+    "source": "488cf7da"
+  },
+  "c1-41-literary-analysis/exercises/3/translation": {
+    "text": "The rain could stand for grief.",
+    "source": "4ce46b81"
+  },
+  "c1-41-literary-analysis/exercises/4/explanation": {
+    "text": "We always separate the author from the narrator.",
+    "source": "6c29f4c9"
+  },
+  "c1-41-literary-analysis/exercises/4/prompt": {
+    "text": "Complete with one word: [[Nicht der Autor, sondern der ___ spricht im Text.]] (the one who tells the story)",
+    "source": "ded770d2"
+  },
+  "c1-41-literary-analysis/quiz/0/prompt": {
+    "text": "Which narrator is this?",
+    "source": "5d22e47d"
+  },
+  "c1-41-literary-analysis/quiz/1/prompt": {
+    "text": "The author is young, and the text begins like this. What do we write in the analysis?",
+    "source": "e2b532ff"
+  },
+  "c1-41-literary-analysis/quiz/2/prompt": {
+    "text": "Which sentence is an interpretation, not a description?",
+    "source": "3741df94"
+  },
+  "c1-41-literary-analysis/quiz/3/translation": {
+    "text": "The text makes use of irony.",
+    "source": "97cff72f"
+  },
+  "c1-41-literary-analysis/quiz/4/translation": {
+    "text": "The dark house stands for fear.",
+    "source": "79ec9be8"
+  },
+  "c1-41-literary-analysis/sections/0/body": {
+    "text": "Three narrators: [[Ich-Erzähler]] tells his or her own story · [[auktorialer Erzähler]] knows everything and comments · [[personaler Erzähler]] sees through one character’s eyes:",
+    "source": "6dbda880"
+  },
+  "c1-41-literary-analysis/sections/0/phrases/0/translation": {
+    "text": "I didn’t know who was at the door. (first-person narrator)",
+    "source": "d9d7aef7"
+  },
+  "c1-41-literary-analysis/sections/0/phrases/1/translation": {
+    "text": "Lena had no idea yet that she would never see him again. (omniscient narrator)",
+    "source": "3a1711b8"
+  },
+  "c1-41-literary-analysis/sections/0/title": {
+    "text": "Who is telling the story?",
+    "source": "b1c0e0e6"
+  },
+  "c1-41-literary-analysis/sections/1/body": {
+    "text": "The narrator is a character invented by the author. We write [[der Erzähler berichtet]], not [[der Autor erlebt]]:",
+    "source": "ec80eb28"
+  },
+  "c1-41-literary-analysis/sections/1/phrases/0/translation": {
+    "text": "The narrator is an old fisherman; the author is thirty.",
+    "source": "bda0de97"
+  },
+  "c1-41-literary-analysis/sections/1/title": {
+    "text": "The author is not the narrator",
+    "source": "580408b3"
+  },
+  "c1-41-literary-analysis/sections/2/body": {
+    "text": "First we say what is in the text, then what it means, cautiously:",
+    "source": "6117673b"
+  },
+  "c1-41-literary-analysis/sections/2/phrases/0/translation": {
+    "text": "It rains constantly in the text. The rain could stand for grief.",
+    "source": "c5af9013"
+  },
+  "c1-41-literary-analysis/sections/2/title": {
+    "text": "Describing, then interpreting",
+    "source": "0a599dc8"
+  },
+  "c1-41-literary-analysis/sections/3/phrases/0/translation": {
+    "text": "The author uses a metaphor to illustrate fear.",
+    "source": "1613b905"
+  },
+  "c1-41-literary-analysis/sections/3/title": {
+    "text": "The language of analysis",
+    "source": "c4692971"
+  },
+  "c1-41-literary-analysis/support/0/explanation": {
+    "text": "We know only this character’s thoughts.",
+    "source": "8748bb74"
+  },
+  "c1-41-literary-analysis/support/0/prompt": {
+    "text": "Which narrator sees through one character’s eyes and uses [[er / sie]]?",
+    "source": "55590bd1"
+  },
+  "c1-41-literary-analysis/support/1/explanation": {
+    "text": "He knows everything about everyone.",
+    "source": "e76cf199"
+  },
+  "c1-41-literary-analysis/support/1/prompt": {
+    "text": "Which narrator knows the future and comments?",
+    "source": "8e26ce96"
+  },
+  "c1-41-literary-analysis/support/10/explanation": {
+    "text": "The pattern: [[stehen für]].",
+    "source": "b8b06d88"
+  },
+  "c1-41-literary-analysis/support/10/translation": {
+    "text": "The image stands for freedom.",
+    "source": "08708b26"
+  },
+  "c1-41-literary-analysis/support/11/explanation": {
+    "text": "[[sich bedienen]] + neuter Genitiv: [[eines]].",
+    "source": "1a22a0b1"
+  },
+  "c1-41-literary-analysis/support/11/translation": {
+    "text": "The poet uses an old word.",
+    "source": "c3b83e58"
+  },
+  "c1-41-literary-analysis/support/12/explanation": {
+    "text": "[[deuten als]] = to interpret as.",
+    "source": "b252554c"
+  },
+  "c1-41-literary-analysis/support/12/prompt": {
+    "text": "Complete with one word: [[Man kann den Traum ___ Warnung deuten.]]",
+    "source": "893df1ba"
+  },
+  "c1-41-literary-analysis/support/13/explanation": {
+    "text": "The same meaning: [[verdeutlichen]] + Akkusativ.",
+    "source": "a41a25a9"
+  },
+  "c1-41-literary-analysis/support/13/translation": {
+    "text": "In this way the author makes his fear clear.",
+    "source": "30b11925"
+  },
+  "c1-41-literary-analysis/support/14/answer": {
+    "text": "a direct beginning and an open ending",
+    "source": "b1c965a6"
+  },
+  "c1-41-literary-analysis/support/14/distractors/0": {
+    "text": "hundreds of pages",
+    "source": "2912c39f"
+  },
+  "c1-41-literary-analysis/support/14/distractors/1": {
+    "text": "always a happy ending",
+    "source": "be564007"
+  },
+  "c1-41-literary-analysis/support/14/explanation": {
+    "text": "It goes straight into the action and leaves questions.",
+    "source": "db6fe5b6"
+  },
+  "c1-41-literary-analysis/support/14/prompt": {
+    "text": "What is typical of many short stories?",
+    "source": "d5fbdcfc"
+  },
+  "c1-41-literary-analysis/support/2/explanation": {
+    "text": "[[Ich-Erzähler]] = first-person narrator.",
+    "source": "2f56034e"
+  },
+  "c1-41-literary-analysis/support/2/prompt": {
+    "text": "Complete with one word: [[Wenn „ich“ erzählt, ist es ein ___-Erzähler.]]",
+    "source": "1546984f"
+  },
+  "c1-41-literary-analysis/support/3/answer": {
+    "text": "the narrator is an invented character",
+    "source": "98a0e35b"
+  },
+  "c1-41-literary-analysis/support/3/distractors/0": {
+    "text": "the author is lying",
+    "source": "4c7ca1b9"
+  },
+  "c1-41-literary-analysis/support/3/distractors/1": {
+    "text": "the text is wrong",
+    "source": "40d7efbd"
+  },
+  "c1-41-literary-analysis/support/3/explanation": {
+    "text": "The author is not the narrator.",
+    "source": "ef9c5cd2"
+  },
+  "c1-41-literary-analysis/support/3/prompt": {
+    "text": "The author is 30 and the narrator is old. What does this mean?",
+    "source": "d0193ca4"
+  },
+  "c1-41-literary-analysis/support/4/explanation": {
+    "text": "The dog doesn’t write; it narrates within the story.",
+    "source": "c1a8f185"
+  },
+  "c1-41-literary-analysis/support/4/translation": {
+    "text": "The narrator of the novel is a dog that observes everything.",
+    "source": "41628f28"
+  },
+  "c1-41-literary-analysis/support/5/answer": {
+    "text": "the author writes and the narrator tells",
+    "source": "5bc8499f"
+  },
+  "c1-41-literary-analysis/support/5/distractors/0": {
+    "text": "the narrator writes and the reader tells",
+    "source": "83afc2ff"
+  },
+  "c1-41-literary-analysis/support/5/distractors/1": {
+    "text": "they are always the same person",
+    "source": "c46647ee"
+  },
+  "c1-41-literary-analysis/support/5/explanation": {
+    "text": "A basic rule of analysis.",
+    "source": "52121d1f"
+  },
+  "c1-41-literary-analysis/support/5/prompt": {
+    "text": "Who writes and who narrates?",
+    "source": "2260036f"
+  },
+  "c1-41-literary-analysis/support/6/explanation": {
+    "text": "Information we can see directly in the text.",
+    "source": "0784c675"
+  },
+  "c1-41-literary-analysis/support/6/prompt": {
+    "text": "Which sentence is only a description?",
+    "source": "38982592"
+  },
+  "c1-41-literary-analysis/support/7/explanation": {
+    "text": "A cautious interpretation: [[kann man … deuten]].",
+    "source": "a1135654"
+  },
+  "c1-41-literary-analysis/support/7/translation": {
+    "text": "That can be interpreted as a sign of hope.",
+    "source": "da646803"
+  },
+  "c1-41-literary-analysis/support/8/answer": {
+    "text": "evidence from the text",
+    "source": "50038b9c"
+  },
+  "c1-41-literary-analysis/support/8/distractors/0": {
+    "text": "the author’s opinion",
+    "source": "4bf9a92d"
+  },
+  "c1-41-literary-analysis/support/8/distractors/1": {
+    "text": "a picture",
+    "source": "37b4dda1"
+  },
+  "c1-41-literary-analysis/support/8/explanation": {
+    "text": "We quote a line that supports the interpretation.",
+    "source": "29b2a731"
+  },
+  "c1-41-literary-analysis/support/8/prompt": {
+    "text": "What does every interpretation need?",
+    "source": "684565ec"
+  },
+  "c1-41-literary-analysis/support/9/explanation": {
+    "text": "[[könnte]] leaves room for another interpretation.",
+    "source": "894852d1"
+  },
+  "c1-41-literary-analysis/support/9/translation": {
+    "text": "The colour white could mean innocence.",
+    "source": "c9bd4d60"
+  },
+  "c1-41-literary-analysis/title": {
+    "text": "Analysing a literary text",
+    "source": "dc50f26e"
+  },
+  "word/das Leitmotiv/exampleTranslation": {
+    "text": "Water is the leitmotif of the novel.",
+    "source": "ea6e59fd"
+  },
+  "word/das Leitmotiv/meaning": {
+    "text": "the leitmotif",
+    "source": "1cc9a280"
+  },
+  "word/das Symbol/exampleTranslation": {
+    "text": "The heart is a symbol of love.",
+    "source": "19c04c57"
+  },
+  "word/das Symbol/meaning": {
+    "text": "the symbol",
+    "source": "365e8b6a"
+  },
+  "word/der Erzähler/exampleTranslation": {
+    "text": "The narrator here is a child.",
+    "source": "1717938d"
+  },
+  "word/der Erzähler/meaning": {
+    "text": "the narrator",
+    "source": "725f99bc"
+  },
+  "word/der Gegenspieler/exampleTranslation": {
+    "text": "His opponent is cleverer than he is.",
+    "source": "87c26d70"
+  },
+  "word/der Gegenspieler/meaning": {
+    "text": "the opponent, the antagonist",
+    "source": "c21d2e99"
+  },
+  "word/der Protagonist/exampleTranslation": {
+    "text": "The protagonist loses everything.",
+    "source": "ffe296ad"
+  },
+  "word/der Protagonist/meaning": {
+    "text": "the protagonist (male)",
+    "source": "45122253"
+  },
+  "word/die Erzählperspektive/exampleTranslation": {
+    "text": "The narrative perspective changes in the second part.",
+    "source": "e45857ca"
+  },
+  "word/die Erzählperspektive/meaning": {
+    "text": "the narrative perspective",
+    "source": "5046f5e5"
+  },
+  "word/die Interpretation/exampleTranslation": {
+    "text": "This interpretation doesn’t convince me.",
+    "source": "1d8069d6"
+  },
+  "word/die Interpretation/meaning": {
+    "text": "the interpretation",
+    "source": "c11ff971"
+  },
+  "word/die Kurzgeschichte/exampleTranslation": {
+    "text": "This short story is only two pages long.",
+    "source": "1cf50a34"
+  },
+  "word/die Kurzgeschichte/meaning": {
+    "text": "the short story",
+    "source": "8a1c4997"
+  },
+  "word/die Metapher/exampleTranslation": {
+    "text": "“Life is a journey” is a metaphor.",
+    "source": "90410873"
+  },
+  "word/die Metapher/meaning": {
+    "text": "the metaphor",
+    "source": "3a8ba71e"
+  },
+  "word/die Protagonistin/exampleTranslation": {
+    "text": "The protagonist flees to the mountains.",
+    "source": "7361b037"
+  },
+  "word/die Protagonistin/meaning": {
+    "text": "the protagonist (female)",
+    "source": "7139ad62"
+  },
+  "word/die Symbolik/exampleTranslation": {
+    "text": "The symbolism of the colours is easy to see.",
+    "source": "2c03538a"
+  },
+  "word/die Symbolik/meaning": {
+    "text": "the symbolism",
+    "source": "7cf09366"
+  },
+  "word/interpretieren/exampleTranslation": {
+    "text": "The poem can be interpreted in different ways.",
+    "source": "e9320093"
+  },
+  "word/interpretieren/meaning": {
+    "text": "to interpret",
+    "source": "8052bae2"
+  },
+  "word/metaphorisch/exampleTranslation": {
+    "text": "That is to be understood metaphorically.",
+    "source": "f6a94dc7"
+  },
+  "word/metaphorisch/meaning": {
+    "text": "metaphorical, metaphorically",
+    "source": "47d78753"
+  },
+  "word/symbolisieren/exampleTranslation": {
+    "text": "The ring is meant to symbolise faithfulness.",
+    "source": "1766caa2"
+  },
+  "word/symbolisieren/meaning": {
+    "text": "to symbolise",
+    "source": "036e2bfb"
+  },
+  "word/verdeutlichen/exampleTranslation": {
+    "text": "An example should make this clear.",
+    "source": "ef4606a0"
+  },
+  "word/verdeutlichen/meaning": {
+    "text": "to illustrate, to make clear",
+    "source": "b9992f26"
+  }
+}

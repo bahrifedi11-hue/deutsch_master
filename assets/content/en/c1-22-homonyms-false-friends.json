@@ -1,0 +1,414 @@
+{
+  "c1-22-homonyms-false-friends/examples/0/translation": {
+    "text": "The text has 200 words.",
+    "source": "71a5b572"
+  },
+  "c1-22-homonyms-false-friends/examples/1/translation": {
+    "text": "The third volume of the series is out of print.",
+    "source": "27992751"
+  },
+  "c1-22-homonyms-false-friends/examples/2/translation": {
+    "text": "There are new benches in the park.",
+    "source": "07aa897b"
+  },
+  "c1-22-homonyms-false-friends/examples/3/translation": {
+    "text": "This is a sensitive subject.",
+    "source": "d458b401"
+  },
+  "c1-22-homonyms-false-friends/examples/4/translation": {
+    "text": "The grandfather left a small estate.",
+    "source": "806df9b7"
+  },
+  "c1-22-homonyms-false-friends/exercises/0/explanation": {
+    "text": "The same result with less effort: [[effizient]].",
+    "source": "526afcb8"
+  },
+  "c1-22-homonyms-false-friends/exercises/0/translation": {
+    "text": "The new machine uses half as much electricity. It’s very efficient.",
+    "source": "35e623fd"
+  },
+  "c1-22-homonyms-false-friends/exercises/1/explanation": {
+    "text": "A music group: [[die Band]].",
+    "source": "c34e0815"
+  },
+  "c1-22-homonyms-false-friends/exercises/1/translation": {
+    "text": "The band is playing at the club today.",
+    "source": "3b9494e2"
+  },
+  "c1-22-homonyms-false-friends/exercises/2/explanation": {
+    "text": "[[die Bank]] for money: [[die Banken]].",
+    "source": "32ad70d6"
+  },
+  "c1-22-homonyms-false-friends/exercises/2/prompt": {
+    "text": "Which plural is correct? (for money)",
+    "source": "3b7bb298"
+  },
+  "c1-22-homonyms-false-friends/exercises/3/explanation": {
+    "text": "[[jemandem etwas vererben]]: Dativ, then Akkusativ.",
+    "source": "4caf96c7"
+  },
+  "c1-22-homonyms-false-friends/exercises/3/translation": {
+    "text": "He left his daughter the old house.",
+    "source": "a693e47d"
+  },
+  "c1-22-homonyms-false-friends/exercises/4/explanation": {
+    "text": "The heir is a person, masculine: [[der Erbe]].",
+    "source": "021480b4"
+  },
+  "c1-22-homonyms-false-friends/exercises/4/prompt": {
+    "text": "Complete with an article: [[Mein Bruder ist ___ Erbe. Er bekommt alles.]]",
+    "source": "5683b8e2"
+  },
+  "c1-22-homonyms-false-friends/quiz/0/translation": {
+    "text": "Please write 150 words about your town.",
+    "source": "b1eb592b"
+  },
+  "c1-22-homonyms-false-friends/quiz/1/translation": {
+    "text": "The ribbon round the present is red.",
+    "source": "008924ed"
+  },
+  "c1-22-homonyms-false-friends/quiz/2/prompt": {
+    "text": "Which word fits a person who is easily affected?",
+    "source": "2594228f"
+  },
+  "c1-22-homonyms-false-friends/quiz/3/translation": {
+    "text": "The rich uncle wanted to disinherit his nephew because he hated him.",
+    "source": "1f8c8156"
+  },
+  "c1-22-homonyms-false-friends/quiz/4/translation": {
+    "text": "The children are inheriting the house together.",
+    "source": "87a94105"
+  },
+  "c1-22-homonyms-false-friends/sections/0/body": {
+    "text": "[[effektiv]]: achieves the aim. [[effizient]]: achieves it with the least effort. [[sensibel]]: sensitive (person, topic). [[sensitiv]]: reacts precisely (device, skin):",
+    "source": "e724d255"
+  },
+  "c1-22-homonyms-false-friends/sections/0/phrases/0/translation": {
+    "text": "The product is effective but expensive.",
+    "source": "cd316218"
+  },
+  "c1-22-homonyms-false-friends/sections/0/phrases/1/translation": {
+    "text": "He works efficiently and goes home early.",
+    "source": "6910173f"
+  },
+  "c1-22-homonyms-false-friends/sections/0/title": {
+    "text": "Similar words",
+    "source": "244ef629"
+  },
+  "c1-22-homonyms-false-friends/sections/1/body": {
+    "text": "The article changes the meaning: [[der Band]] the volume · [[das Band]] the ribbon · [[die Band]] the music group. And [[der Erbe]] the heir · [[das Erbe]] the inheritance:",
+    "source": "48756d9d"
+  },
+  "c1-22-homonyms-false-friends/sections/1/phrases/0/translation": {
+    "text": "The heir sold the whole inheritance.",
+    "source": "124189e3"
+  },
+  "c1-22-homonyms-false-friends/sections/1/title": {
+    "text": "One word, two articles",
+    "source": "04aae022"
+  },
+  "c1-22-homonyms-false-friends/sections/2/body": {
+    "text": "[[die Bank]]: [[die Banken]] for money, and [[die Bänke]] for sitting on. [[das Wort]]: [[die Wörter]] are single words, and [[die Worte]] is speech with a meaning:",
+    "source": "9f702bca"
+  },
+  "c1-22-homonyms-false-friends/sections/2/phrases/0/translation": {
+    "text": "With these words he left the room.",
+    "source": "f99026a2"
+  },
+  "c1-22-homonyms-false-friends/sections/2/title": {
+    "text": "Two plurals, two meanings",
+    "source": "a7d70db3"
+  },
+  "c1-22-homonyms-false-friends/sections/3/body": {
+    "text": "[[erben]] to inherit · [[vererben]] to bequeath · [[enterben]] to disinherit:",
+    "source": "4cdcd423"
+  },
+  "c1-22-homonyms-false-friends/sections/3/phrases/0/translation": {
+    "text": "She left him the house, and he inherited the debts as well.",
+    "source": "6f3372bc"
+  },
+  "c1-22-homonyms-false-friends/sections/3/title": {
+    "text": "Similar verbs",
+    "source": "fdd36d8d"
+  },
+  "c1-22-homonyms-false-friends/support/0/explanation": {
+    "text": "The aim was achieved: [[effektiv]].",
+    "source": "87f623d1"
+  },
+  "c1-22-homonyms-false-friends/support/0/translation": {
+    "text": "The advertising was effective: sales rose at once.",
+    "source": "fe88a5b7"
+  },
+  "c1-22-homonyms-false-friends/support/1/answer": {
+    "text": "the first achieves the aim, the second does so with little effort",
+    "source": "1a35aaa8"
+  },
+  "c1-22-homonyms-false-friends/support/1/distractors/0": {
+    "text": "the first is for people, the second for animals",
+    "source": "543940a2"
+  },
+  "c1-22-homonyms-false-friends/support/1/distractors/1": {
+    "text": "there is no difference",
+    "source": "c022ba75"
+  },
+  "c1-22-homonyms-false-friends/support/1/explanation": {
+    "text": "[[effizient]] = a good result with less time and money.",
+    "source": "a802a556"
+  },
+  "c1-22-homonyms-false-friends/support/1/prompt": {
+    "text": "What is the difference between [[effektiv]] and [[effizient]]?",
+    "source": "c8f8a3cc"
+  },
+  "c1-22-homonyms-false-friends/support/10/explanation": {
+    "text": "Banks for money: [[die Banken]].",
+    "source": "678e26f1"
+  },
+  "c1-22-homonyms-false-friends/support/10/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-22-homonyms-false-friends/support/11/explanation": {
+    "text": "He is the one who receives: [[erben]].",
+    "source": "095d33a3"
+  },
+  "c1-22-homonyms-false-friends/support/11/translation": {
+    "text": "He inherited 10,000 euros from his aunt. Now he’s happy.",
+    "source": "e67be4c4"
+  },
+  "c1-22-homonyms-false-friends/support/12/explanation": {
+    "text": "She is the one who gives: [[vererben]].",
+    "source": "dfa01c87"
+  },
+  "c1-22-homonyms-false-friends/support/12/translation": {
+    "text": "She left her piano to the music school. It was collected after her death.",
+    "source": "0295a26f"
+  },
+  "c1-22-homonyms-false-friends/support/13/answer": {
+    "text": "he won’t inherit anything from his father",
+    "source": "0732064d"
+  },
+  "c1-22-homonyms-false-friends/support/13/distractors/0": {
+    "text": "he inherited everything",
+    "source": "ecc53c01"
+  },
+  "c1-22-homonyms-false-friends/support/13/distractors/1": {
+    "text": "his father inherited from him",
+    "source": "5364a365"
+  },
+  "c1-22-homonyms-false-friends/support/13/explanation": {
+    "text": "[[enterben]] = to disinherit.",
+    "source": "eb2362f6"
+  },
+  "c1-22-homonyms-false-friends/support/13/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-22-homonyms-false-friends/support/14/explanation": {
+    "text": "[[hinterlassen]] is inseparable: [[hinterließ]].",
+    "source": "432eed40"
+  },
+  "c1-22-homonyms-false-friends/support/14/translation": {
+    "text": "She left her children a lot of debts.",
+    "source": "234af2a4"
+  },
+  "c1-22-homonyms-false-friends/support/2/explanation": {
+    "text": "For skin: [[empfindlich]] (or [[sensitiv]] on packaging).",
+    "source": "396eab6c"
+  },
+  "c1-22-homonyms-false-friends/support/2/translation": {
+    "text": "My skin is sensitive. I can’t tolerate soap.",
+    "source": "eac01b61"
+  },
+  "c1-22-homonyms-false-friends/support/3/explanation": {
+    "text": "A volume: [[der Band]].",
+    "source": "ce61351d"
+  },
+  "c1-22-homonyms-false-friends/support/3/translation": {
+    "text": "The first volume of the encyclopedia goes from A to C.",
+    "source": "679061a5"
+  },
+  "c1-22-homonyms-false-friends/support/4/explanation": {
+    "text": "The money and things: [[das Erbe]].",
+    "source": "e58e407e"
+  },
+  "c1-22-homonyms-false-friends/support/4/prompt": {
+    "text": "Complete with an article: [[___ Erbe war klein: ein Sofa und 200 Euro.]]",
+    "source": "c117b866"
+  },
+  "c1-22-homonyms-false-friends/support/5/answer": {
+    "text": "the person who inherits",
+    "source": "41469c38"
+  },
+  "c1-22-homonyms-false-friends/support/5/distractors/0": {
+    "text": "the money that is inherited",
+    "source": "4e79461d"
+  },
+  "c1-22-homonyms-false-friends/support/5/distractors/1": {
+    "text": "the will",
+    "source": "c10e22a5"
+  },
+  "c1-22-homonyms-false-friends/support/5/explanation": {
+    "text": "[[der Erbe]] is a person, and [[das Erbe]] is what that person inherits.",
+    "source": "982e74bc"
+  },
+  "c1-22-homonyms-false-friends/support/5/prompt": {
+    "text": "What do we mean by [[der Erbe]]?",
+    "source": "a4b3942a"
+  },
+  "c1-22-homonyms-false-friends/support/6/explanation": {
+    "text": "The music group: [[die Band]].",
+    "source": "2fb64b2b"
+  },
+  "c1-22-homonyms-false-friends/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-22-homonyms-false-friends/support/7/explanation": {
+    "text": "Benches: [[die Bänke]], and in the Dativ [[den Bänken]].",
+    "source": "32944d24"
+  },
+  "c1-22-homonyms-false-friends/support/7/translation": {
+    "text": "Old people are sitting on the benches in the park.",
+    "source": "5a792cab"
+  },
+  "c1-22-homonyms-false-friends/support/8/explanation": {
+    "text": "Speech with a meaning: [[die Worte]].",
+    "source": "b6ba73d3"
+  },
+  "c1-22-homonyms-false-friends/support/8/translation": {
+    "text": "She explained everything in a few words.",
+    "source": "70a53a9c"
+  },
+  "c1-22-homonyms-false-friends/support/9/explanation": {
+    "text": "Single words that we can count: [[Wörter]].",
+    "source": "83b43d83"
+  },
+  "c1-22-homonyms-false-friends/support/9/prompt": {
+    "text": "Complete with the plural: [[In der Liste stehen zwanzig ___.]] (das Wort)",
+    "source": "14a864de"
+  },
+  "c1-22-homonyms-false-friends/title": {
+    "text": "Confusing pairs: effektiv or effizient?",
+    "source": "b9969720"
+  },
+  "word/der Ahne/exampleTranslation": {
+    "text": "One of our family’s ancestors was a miller.",
+    "source": "e5afa9fa"
+  },
+  "word/der Ahne/meaning": {
+    "text": "the ancestor",
+    "source": "b6a48638"
+  },
+  "word/der Hinterbliebene/exampleTranslation": {
+    "text": "Each of the bereaved received a letter.",
+    "source": "60608153"
+  },
+  "word/der Hinterbliebene/meaning": {
+    "text": "the bereaved (relative)",
+    "source": "6ec499db"
+  },
+  "word/der Nachlass/exampleTranslation": {
+    "text": "Old letters were found in the estate.",
+    "source": "fced50ac"
+  },
+  "word/der Nachlass/meaning": {
+    "text": "the estate (of a dead person)",
+    "source": "8dab3e8f"
+  },
+  "word/der Vormund/exampleTranslation": {
+    "text": "After the accident the uncle became her guardian.",
+    "source": "db33fec5"
+  },
+  "word/der Vormund/meaning": {
+    "text": "the guardian (of a minor)",
+    "source": "6b3ecbf3"
+  },
+  "word/die Ahnenforschung/exampleTranslation": {
+    "text": "She found relatives in Poland through genealogy.",
+    "source": "83b665f8"
+  },
+  "word/die Ahnenforschung/meaning": {
+    "text": "the genealogy, the ancestry research",
+    "source": "55a2e0aa"
+  },
+  "word/die Effizienz/exampleTranslation": {
+    "text": "The heating has become more efficient.",
+    "source": "95e14c93"
+  },
+  "word/die Effizienz/meaning": {
+    "text": "the efficiency",
+    "source": "bf8d8976"
+  },
+  "word/die Enterbung/exampleTranslation": {
+    "text": "He hadn’t expected to be disinherited.",
+    "source": "fc72140c"
+  },
+  "word/die Enterbung/meaning": {
+    "text": "the disinheritance",
+    "source": "c2466fe4"
+  },
+  "word/die Erbschaft/exampleTranslation": {
+    "text": "She bought a boat with her inheritance.",
+    "source": "3588ac18"
+  },
+  "word/die Erbschaft/meaning": {
+    "text": "the inheritance, the legacy",
+    "source": "903acf2e"
+  },
+  "word/die Sensibilität/exampleTranslation": {
+    "text": "The subject calls for great sensitivity.",
+    "source": "6f4ba6ae"
+  },
+  "word/die Sensibilität/meaning": {
+    "text": "the sensitivity",
+    "source": "40b03920"
+  },
+  "word/die Vormundschaft/exampleTranslation": {
+    "text": "The court gave him guardianship.",
+    "source": "4269f1b0"
+  },
+  "word/die Vormundschaft/meaning": {
+    "text": "the guardianship",
+    "source": "b26532f6"
+  },
+  "word/effektiv/exampleTranslation": {
+    "text": "Washing your hands is simple and effective.",
+    "source": "7d1ee52e"
+  },
+  "word/effektiv/meaning": {
+    "text": "effective",
+    "source": "bea18616"
+  },
+  "word/enterben/exampleTranslation": {
+    "text": "She threatened to disinherit her sons.",
+    "source": "01f41f94"
+  },
+  "word/enterben/meaning": {
+    "text": "to disinherit",
+    "source": "a4679dd2"
+  },
+  "word/hinterlassen/exampleTranslation": {
+    "text": "He will leave no children.",
+    "source": "4761bbbb"
+  },
+  "word/hinterlassen/meaning": {
+    "text": "to leave (behind)",
+    "source": "51d53219"
+  },
+  "word/sensibel/exampleTranslation": {
+    "text": "My son is very sensitive.",
+    "source": "b3b05764"
+  },
+  "word/sensibel/meaning": {
+    "text": "sensitive",
+    "source": "12292d59"
+  },
+  "word/vererben/exampleTranslation": {
+    "text": "Diseases can be passed on, too.",
+    "source": "d33c6e95"
+  },
+  "word/vererben/meaning": {
+    "text": "to bequeath, to pass on",
+    "source": "4462d349"
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "c1-31-irony/examples/0/translation": {
+    "text": "Lovely weather today! All you need is a boat.",
+    "source": "238c53ff"
+  },
+  "c1-31-irony/examples/1/translation": {
+    "text": "Punctual as ever: he was only two hours late.",
+    "source": "70f44deb"
+  },
+  "c1-31-irony/examples/2/translation": {
+    "text": "That’s just typical.",
+    "source": "7c95e4fc"
+  },
+  "c1-31-irony/examples/3/translation": {
+    "text": "He’s not necessarily a genius.",
+    "source": "dca30b4d"
+  },
+  "c1-31-irony/examples/4/translation": {
+    "text": "A fine friend you are!",
+    "source": "7ef71def"
+  },
+  "c1-31-irony/exercises/0/answer": {
+    "text": "the house is bad",
+    "source": "3ce25e0a"
+  },
+  "c1-31-irony/exercises/0/distractors/0": {
+    "text": "the house is wonderful",
+    "source": "e3f36cff"
+  },
+  "c1-31-irony/exercises/0/distractors/1": {
+    "text": "the house is new",
+    "source": "efacf03b"
+  },
+  "c1-31-irony/exercises/0/explanation": {
+    "text": "The reality is negative and the words are positive: irony.",
+    "source": "e0d9bc21"
+  },
+  "c1-31-irony/exercises/0/prompt": {
+    "text": "What does the speaker mean?",
+    "source": "7d88f649"
+  },
+  "c1-31-irony/exercises/1/answer": {
+    "text": "it was expensive",
+    "source": "40aa0b99"
+  },
+  "c1-31-irony/exercises/1/distractors/0": {
+    "text": "it was cheap",
+    "source": "bc6b3039"
+  },
+  "c1-31-irony/exercises/1/distractors/1": {
+    "text": "it was free",
+    "source": "221af009"
+  },
+  "c1-31-irony/exercises/1/explanation": {
+    "text": "We say less than we mean: [[nicht gerade billig]] = expensive.",
+    "source": "f83fb767"
+  },
+  "c1-31-irony/exercises/1/prompt": {
+    "text": "What does the speaker mean?",
+    "source": "7d88f649"
+  },
+  "c1-31-irony/exercises/2/explanation": {
+    "text": "A fixed ironic phrase: [[na toll!]]",
+    "source": "71c12cab"
+  },
+  "c1-31-irony/exercises/2/translation": {
+    "text": "Oh great, now the battery’s dead too!",
+    "source": "e3800628"
+  },
+  "c1-31-irony/exercises/3/explanation": {
+    "text": "The word [[ja]] together with the tone reveals the irony.",
+    "source": "61ccf66c"
+  },
+  "c1-31-irony/exercises/3/translation": {
+    "text": "Well, you managed that beautifully! (ironic)",
+    "source": "c3e81e7e"
+  },
+  "c1-31-irony/exercises/4/explanation": {
+    "text": "[[mal wieder]] expresses annoyance at something that keeps happening.",
+    "source": "735c201a"
+  },
+  "c1-31-irony/exercises/4/prompt": {
+    "text": "Complete with one word: [[Der Bus kommt ___ wieder zu spät.]] (as usual, annoyed)",
+    "source": "55e262c1"
+  },
+  "c1-31-irony/quiz/0/prompt": {
+    "text": "Which sentence is ironic?",
+    "source": "f6521f7a"
+  },
+  "c1-31-irony/quiz/1/answer": {
+    "text": "he is slow",
+    "source": "017645f5"
+  },
+  "c1-31-irony/quiz/1/distractors/0": {
+    "text": "he is very fast",
+    "source": "c62c1650"
+  },
+  "c1-31-irony/quiz/1/distractors/1": {
+    "text": "he is the fastest",
+    "source": "c823bda8"
+  },
+  "c1-31-irony/quiz/1/prompt": {
+    "text": "What does the speaker mean?",
+    "source": "7d88f649"
+  },
+  "c1-31-irony/quiz/2/prompt": {
+    "text": "Which sentence contains an exaggeration?",
+    "source": "53a73e19"
+  },
+  "c1-31-irony/quiz/3/answer": {
+    "text": "the quotation marks and the long time",
+    "source": "d88159cd"
+  },
+  "c1-31-irony/quiz/3/distractors/0": {
+    "text": "the tense of the verb",
+    "source": "84ee35fa"
+  },
+  "c1-31-irony/quiz/3/distractors/1": {
+    "text": "the word [[Rede]] on its own",
+    "source": "d009ddf9"
+  },
+  "c1-31-irony/quiz/3/prompt": {
+    "text": "What reveals the irony here?",
+    "source": "2302ffdd"
+  },
+  "c1-31-irony/quiz/4/translation": {
+    "text": "That’s just typical again!",
+    "source": "8395f001"
+  },
+  "c1-31-irony/sections/0/body": {
+    "text": "The words are positive and the reality is negative. The signs: exaggeration, [[ja]], [[mal wieder]] and [[na toll]]:",
+    "source": "7ac16d87"
+  },
+  "c1-31-irony/sections/0/phrases/0/translation": {
+    "text": "Well, you did a great job there!",
+    "source": "ef7c4101"
+  },
+  "c1-31-irony/sections/0/phrases/1/translation": {
+    "text": "Oh great, the train is late yet again.",
+    "source": "8c4bc191"
+  },
+  "c1-31-irony/sections/0/title": {
+    "text": "How do we recognise irony?",
+    "source": "938616be"
+  },
+  "c1-31-irony/sections/1/body": {
+    "text": "[[die Untertreibung]]: mild words for something big, often with a negative:",
+    "source": "d43a8681"
+  },
+  "c1-31-irony/sections/1/phrases/0/translation": {
+    "text": "The car wasn’t exactly cheap. (= it was very expensive)",
+    "source": "bdff5b33"
+  },
+  "c1-31-irony/sections/1/phrases/1/translation": {
+    "text": "He’s not exactly the hardest worker. (= he’s lazy)",
+    "source": "cdc9758a"
+  },
+  "c1-31-irony/sections/1/title": {
+    "text": "Saying less than we mean",
+    "source": "1567b943"
+  },
+  "c1-31-irony/sections/2/body": {
+    "text": "[[die Übertreibung]]: an exaggeration that nobody believes:",
+    "source": "47c8ac9c"
+  },
+  "c1-31-irony/sections/2/phrases/0/translation": {
+    "text": "I’ve told you that a thousand times!",
+    "source": "93a97da8"
+  },
+  "c1-31-irony/sections/2/title": {
+    "text": "Saying more than we mean",
+    "source": "a972a709"
+  },
+  "c1-31-irony/sections/3/body": {
+    "text": "We can’t hear the tone, so we compare the words with reality. Quotation marks may be a sign of irony:",
+    "source": "d423b53f"
+  },
+  "c1-31-irony/sections/3/phrases/0/translation": {
+    "text": "Our “luxury hotel” had no hot water.",
+    "source": "e398c7db"
+  },
+  "c1-31-irony/sections/3/title": {
+    "text": "In a written text",
+    "source": "03b63577"
+  },
+  "c1-31-irony/support/0/answer": {
+    "text": "I’m annoyed that you’re late",
+    "source": "714061d5"
+  },
+  "c1-31-irony/support/0/distractors/0": {
+    "text": "I’m happy that you came early",
+    "source": "3e75f828"
+  },
+  "c1-31-irony/support/0/distractors/1": {
+    "text": "thank you for the invitation",
+    "source": "19842e57"
+  },
+  "c1-31-irony/support/0/explanation": {
+    "text": "[[auch schon]] hints at the lateness.",
+    "source": "4c544769"
+  },
+  "c1-31-irony/support/0/prompt": {
+    "text": "What does the speaker mean?",
+    "source": "7d88f649"
+  },
+  "c1-31-irony/support/1/answer": {
+    "text": "the contradiction with reality",
+    "source": "936f030b"
+  },
+  "c1-31-irony/support/1/distractors/0": {
+    "text": "the tense of the verb",
+    "source": "84ee35fa"
+  },
+  "c1-31-irony/support/1/distractors/1": {
+    "text": "the length of the sentence",
+    "source": "23e7a0cc"
+  },
+  "c1-31-irony/support/1/explanation": {
+    "text": "The words are the opposite of what we see.",
+    "source": "4f5b2e63"
+  },
+  "c1-31-irony/support/1/prompt": {
+    "text": "What reveals the irony?",
+    "source": "fd34ae27"
+  },
+  "c1-31-irony/support/10/explanation": {
+    "text": "[[eine Ewigkeit]] = an eternity, a common exaggeration.",
+    "source": "588b5ade"
+  },
+  "c1-31-irony/support/10/prompt": {
+    "text": "Complete with one word: [[Ich warte schon eine ___!]] (an eternity)",
+    "source": "6a571af5"
+  },
+  "c1-31-irony/support/11/answer": {
+    "text": "the writer doesn’t regard him as an expert",
+    "source": "4e6d1e66"
+  },
+  "c1-31-irony/support/11/distractors/0": {
+    "text": "he’s a well-known expert",
+    "source": "8aa2d63f"
+  },
+  "c1-31-irony/support/11/distractors/1": {
+    "text": "this is the title of a book",
+    "source": "ac057656"
+  },
+  "c1-31-irony/support/11/explanation": {
+    "text": "The quotation marks mock the word.",
+    "source": "521f7abe"
+  },
+  "c1-31-irony/support/11/prompt": {
+    "text": "What do the quotation marks show here?",
+    "source": "cb2e6b68"
+  },
+  "c1-31-irony/support/12/answer": {
+    "text": "we compare the words with the reality in the text",
+    "source": "a4e7ad93"
+  },
+  "c1-31-irony/support/12/distractors/0": {
+    "text": "we count the words",
+    "source": "4478e79a"
+  },
+  "c1-31-irony/support/12/distractors/1": {
+    "text": "we always look for a special sign",
+    "source": "bd85256c"
+  },
+  "c1-31-irony/support/12/explanation": {
+    "text": "There is no tone in writing, so the context is the clue.",
+    "source": "4e01d650"
+  },
+  "c1-31-irony/support/12/prompt": {
+    "text": "How do we recognise irony in a written text?",
+    "source": "8fc70042"
+  },
+  "c1-31-irony/support/13/explanation": {
+    "text": "Without a window there is no view: the words are the opposite of reality.",
+    "source": "e649d239"
+  },
+  "c1-31-irony/support/13/prompt": {
+    "text": "Which sentence is ironic here?",
+    "source": "775584a6"
+  },
+  "c1-31-irony/support/14/explanation": {
+    "text": "The quotation marks reveal the irony.",
+    "source": "147a437f"
+  },
+  "c1-31-irony/support/14/translation": {
+    "text": "Our “sea view” was a small poster.",
+    "source": "d2240f96"
+  },
+  "c1-31-irony/support/2/explanation": {
+    "text": "[[ja]] gives the ironic tone.",
+    "source": "b20e9016"
+  },
+  "c1-31-irony/support/2/prompt": {
+    "text": "Complete with a small word: [[Das fängt ___ gut an!]] (irony)",
+    "source": "1a252d7f"
+  },
+  "c1-31-irony/support/3/answer": {
+    "text": "you didn’t help me",
+    "source": "3381406e"
+  },
+  "c1-31-irony/support/3/distractors/0": {
+    "text": "you helped me a lot",
+    "source": "55a37bd7"
+  },
+  "c1-31-irony/support/3/distractors/1": {
+    "text": "you’re good-looking",
+    "source": "a09f31e7"
+  },
+  "c1-31-irony/support/3/explanation": {
+    "text": "[[ein schöner …]] in this tone means the opposite.",
+    "source": "8b66fa62"
+  },
+  "c1-31-irony/support/3/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-31-irony/support/4/explanation": {
+    "text": "[[nicht gerade]] softens a negative judgement.",
+    "source": "8a023c13"
+  },
+  "c1-31-irony/support/4/translation": {
+    "text": "He’s not exactly a good cook. Everything was burnt.",
+    "source": "cc887be5"
+  },
+  "c1-31-irony/support/5/explanation": {
+    "text": "Mild words for something big.",
+    "source": "8974289a"
+  },
+  "c1-31-irony/support/5/prompt": {
+    "text": "Which sentence says less than it means?",
+    "source": "acd6591c"
+  },
+  "c1-31-irony/support/6/explanation": {
+    "text": "Denying something negative is mild praise.",
+    "source": "e2db388f"
+  },
+  "c1-31-irony/support/6/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-31-irony/support/7/explanation": {
+    "text": "[[nicht gerade]] before the adjective.",
+    "source": "bc026da1"
+  },
+  "c1-31-irony/support/7/translation": {
+    "text": "The film wasn’t exactly exciting.",
+    "source": "e70a5df4"
+  },
+  "c1-31-irony/support/8/answer": {
+    "text": "an exaggeration",
+    "source": "6687076a"
+  },
+  "c1-31-irony/support/8/distractors/0": {
+    "text": "an understatement",
+    "source": "d427807a"
+  },
+  "c1-31-irony/support/8/distractors/1": {
+    "text": "exact information",
+    "source": "591cb5ca"
+  },
+  "c1-31-irony/support/8/explanation": {
+    "text": "Nobody believes that the suitcase weighs a ton.",
+    "source": "8f63c17e"
+  },
+  "c1-31-irony/support/8/prompt": {
+    "text": "Which device is used here?",
+    "source": "3329babd"
+  },
+  "c1-31-irony/support/9/explanation": {
+    "text": "An exaggerated number to express anger.",
+    "source": "36899a4f"
+  },
+  "c1-31-irony/support/9/translation": {
+    "text": "I’ve called a thousand times, and you never answer!",
+    "source": "1eb28bbd"
+  },
+  "c1-31-irony/title": {
+    "text": "Irony and hints",
+    "source": "c65be27b"
+  },
+  "word/das Kabarett/exampleTranslation": {
+    "text": "In cabaret we laugh at ourselves.",
+    "source": "fe17d2fd"
+  },
+  "word/das Kabarett/meaning": {
+    "text": "the cabaret (satirical show)",
+    "source": "fafbda4c"
+  },
+  "word/der Galgenhumor/exampleTranslation": {
+    "text": "His gallows humour helped him in hospital.",
+    "source": "4b34d0de"
+  },
+  "word/der Galgenhumor/meaning": {
+    "text": "the gallows humour",
+    "source": "90ff644f"
+  },
+  "word/der Kabarettist/exampleTranslation": {
+    "text": "The cabaret artist plays a tired minister.",
+    "source": "b28b3f1d"
+  },
+  "word/der Kabarettist/meaning": {
+    "text": "the cabaret artist (male)",
+    "source": "32f5c1e0"
+  },
+  "word/der Sarkasmus/exampleTranslation": {
+    "text": "Her sarcasm sometimes hurts.",
+    "source": "a0feac05"
+  },
+  "word/der Sarkasmus/meaning": {
+    "text": "the sarcasm",
+    "source": "8902cb44"
+  },
+  "word/der Spott/exampleTranslation": {
+    "text": "He reacted with mockery and laughter.",
+    "source": "2b2745af"
+  },
+  "word/der Spott/meaning": {
+    "text": "the mockery",
+    "source": "2149f33f"
+  },
+  "word/die Ironie/exampleTranslation": {
+    "text": "Many people don’t understand his irony.",
+    "source": "9985f556"
+  },
+  "word/die Ironie/meaning": {
+    "text": "the irony",
+    "source": "d05f1ddf"
+  },
+  "word/die Kabarettistin/exampleTranslation": {
+    "text": "The cabaret artist is performing in Graz tomorrow.",
+    "source": "1521b916"
+  },
+  "word/die Kabarettistin/meaning": {
+    "text": "the cabaret artist (female)",
+    "source": "ea4e2409"
+  },
+  "word/die Satire/exampleTranslation": {
+    "text": "The satire makes fun of politicians.",
+    "source": "00989009"
+  },
+  "word/die Satire/meaning": {
+    "text": "the satire",
+    "source": "ee386ad8"
+  },
+  "word/die Untertreibung/exampleTranslation": {
+    "text": "“A little chilly” was an understatement.",
+    "source": "0f6f8b3d"
+  },
+  "word/die Untertreibung/meaning": {
+    "text": "the understatement",
+    "source": "7ca2cbac"
+  },
+  "word/die Übertreibung/exampleTranslation": {
+    "text": "“A hundred times” is certainly an exaggeration.",
+    "source": "4fd083da"
+  },
+  "word/die Übertreibung/meaning": {
+    "text": "the exaggeration",
+    "source": "6687076a"
+  },
+  "word/ironisch/exampleTranslation": {
+    "text": "That was meant ironically.",
+    "source": "f1f124fa"
+  },
+  "word/ironisch/meaning": {
+    "text": "ironic",
+    "source": "d13f5735"
+  },
+  "word/sarkastisch/exampleTranslation": {
+    "text": "“How clever of you,” he said sarcastically.",
+    "source": "5f03f4e1"
+  },
+  "word/sarkastisch/meaning": {
+    "text": "sarcastic",
+    "source": "97549edd"
+  },
+  "word/satirisch/exampleTranslation": {
+    "text": "The tone of the novel is satirical.",
+    "source": "f7840871"
+  },
+  "word/satirisch/meaning": {
+    "text": "satirical",
+    "source": "1f7e0cee"
+  },
+  "word/spöttisch/exampleTranslation": {
+    "text": "His smile was mocking.",
+    "source": "233aef28"
+  },
+  "word/spöttisch/meaning": {
+    "text": "mocking",
+    "source": "5a5399c9"
+  },
+  "word/verspotten/exampleTranslation": {
+    "text": "You shouldn’t mock anyone for their language.",
+    "source": "d952a599"
+  },
+  "word/verspotten/meaning": {
+    "text": "to mock",
+    "source": "f3c35716"
+  }
+}

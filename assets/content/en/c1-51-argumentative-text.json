@@ -1,0 +1,422 @@
+{
+  "c1-51-argumentative-text/examples/0/translation": {
+    "text": "It seems obvious to ask about the causes first.",
+    "source": "88680a69"
+  },
+  "c1-51-argumentative-text/examples/1/translation": {
+    "text": "Not least, the public’s trust plays a part.",
+    "source": "42acf377"
+  },
+  "c1-51-argumentative-text/examples/2/translation": {
+    "text": "Admittedly, some people feel safer that way.",
+    "source": "9c5626b2"
+  },
+  "c1-51-argumentative-text/examples/3/translation": {
+    "text": "One person’s freedom ends where another’s begins.",
+    "source": "844d764a"
+  },
+  "c1-51-argumentative-text/examples/4/translation": {
+    "text": "In the end what matters is the right balance.",
+    "source": "04b3bb3f"
+  },
+  "c1-51-argumentative-text/exercises/0/explanation": {
+    "text": "The pattern: [[dem ist entgegenzuhalten, dass]].",
+    "source": "e87cb8c3"
+  },
+  "c1-51-argumentative-text/exercises/0/translation": {
+    "text": "Against this it can be said that cameras make mistakes too.",
+    "source": "2933dd07"
+  },
+  "c1-51-argumentative-text/exercises/1/answer": {
+    "text": "thesis, arguments, reply to the other side, position",
+    "source": "f9c6cd25"
+  },
+  "c1-51-argumentative-text/exercises/1/distractors/0": {
+    "text": "position, joke, thesis, arguments",
+    "source": "f1f0121a"
+  },
+  "c1-51-argumentative-text/exercises/1/distractors/1": {
+    "text": "only the opposing argument",
+    "source": "b0d0ec46"
+  },
+  "c1-51-argumentative-text/exercises/1/explanation": {
+    "text": "We lead the reader step by step to the position.",
+    "source": "393baa8e"
+  },
+  "c1-51-argumentative-text/exercises/1/prompt": {
+    "text": "What is the best order for the essay?",
+    "source": "0cf60468"
+  },
+  "c1-51-argumentative-text/exercises/2/explanation": {
+    "text": "[[es liegt nahe]] = it seems obvious.",
+    "source": "931ade24"
+  },
+  "c1-51-argumentative-text/exercises/2/translation": {
+    "text": "It seems obvious to ask the public themselves.",
+    "source": "b720c4af"
+  },
+  "c1-51-argumentative-text/exercises/3/explanation": {
+    "text": "[[hinzu kommt, dass]] adds an argument.",
+    "source": "ed7d3915"
+  },
+  "c1-51-argumentative-text/exercises/3/translation": {
+    "text": "In addition to this, the technology is expensive.",
+    "source": "ef611dec"
+  },
+  "c1-51-argumentative-text/exercises/4/explanation": {
+    "text": "[[nicht zuletzt]] introduces an important argument.",
+    "source": "d172968a"
+  },
+  "c1-51-argumentative-text/exercises/4/prompt": {
+    "text": "Complete with one word: [[Nicht ___ geht es um Vertrauen.]] (not least)",
+    "source": "04711ff5"
+  },
+  "c1-51-argumentative-text/quiz/0/translation": {
+    "text": "It seems obvious to check the rules.",
+    "source": "ca73ba5d"
+  },
+  "c1-51-argumentative-text/quiz/1/prompt": {
+    "text": "Which sentence answers the opposing argument?",
+    "source": "ed9db391"
+  },
+  "c1-51-argumentative-text/quiz/2/prompt": {
+    "text": "Which sentence can be a thesis?",
+    "source": "dd7d916d"
+  },
+  "c1-51-argumentative-text/quiz/3/prompt": {
+    "text": "Which position is balanced?",
+    "source": "531d7652"
+  },
+  "c1-51-argumentative-text/quiz/4/translation": {
+    "text": "Not least, money plays a part too.",
+    "source": "e826cb5c"
+  },
+  "c1-51-argumentative-text/sections/0/body": {
+    "text": "Thesis ← arguments (from weakest to strongest) ← the opposing argument and the reply to it ← a balanced position:",
+    "source": "c670b001"
+  },
+  "c1-51-argumentative-text/sections/0/phrases/0/translation": {
+    "text": "More cameras don’t automatically mean more security. (thesis)",
+    "source": "14b2b10d"
+  },
+  "c1-51-argumentative-text/sections/0/title": {
+    "text": "The structure",
+    "source": "01b24214"
+  },
+  "c1-51-argumentative-text/sections/1/body": {
+    "text": "We present the argument fairly, then reply:",
+    "source": "c932f507"
+  },
+  "c1-51-argumentative-text/sections/1/phrases/0/translation": {
+    "text": "Supporters point to crimes that have been solved. Against this it can be said that many crimes are solved without cameras.",
+    "source": "69e6ff9b"
+  },
+  "c1-51-argumentative-text/sections/1/title": {
+    "text": "Answering the other side",
+    "source": "f0bce842"
+  },
+  "c1-51-argumentative-text/sections/2/body": {
+    "text": "[[nicht zuletzt]] not least · [[es liegt nahe, … zu …]] it seems obvious to · [[hinzu kommt, dass]] in addition to this:",
+    "source": "f16756f5"
+  },
+  "c1-51-argumentative-text/sections/2/phrases/0/translation": {
+    "text": "In addition to this, the systems are expensive.",
+    "source": "48e90c0e"
+  },
+  "c1-51-argumentative-text/sections/2/title": {
+    "text": "Moving on",
+    "source": "3375d9ee"
+  },
+  "c1-51-argumentative-text/sections/3/body": {
+    "text": "No absolute “yes” or “no”, and without repeating [[ich finde]]:",
+    "source": "90c027f0"
+  },
+  "c1-51-argumentative-text/sections/3/phrases/0/translation": {
+    "text": "Cameras make sense where there is a specific danger.",
+    "source": "feee2c5d"
+  },
+  "c1-51-argumentative-text/sections/3/title": {
+    "text": "A balanced position",
+    "source": "ea03149d"
+  },
+  "c1-51-argumentative-text/support/0/answer": {
+    "text": "the opinion the text defends",
+    "source": "4a5b54d5"
+  },
+  "c1-51-argumentative-text/support/0/distractors/0": {
+    "text": "an example from life",
+    "source": "5d25146b"
+  },
+  "c1-51-argumentative-text/support/0/distractors/1": {
+    "text": "the bibliography",
+    "source": "3a4c1477"
+  },
+  "c1-51-argumentative-text/support/0/explanation": {
+    "text": "One clear sentence at the beginning.",
+    "source": "0eb28b83"
+  },
+  "c1-51-argumentative-text/support/0/prompt": {
+    "text": "What is the thesis?",
+    "source": "4278e101"
+  },
+  "c1-51-argumentative-text/support/1/answer": {
+    "text": "last among the arguments",
+    "source": "e2b6f736"
+  },
+  "c1-51-argumentative-text/support/1/distractors/0": {
+    "text": "in the title",
+    "source": "17fecbc3"
+  },
+  "c1-51-argumentative-text/support/1/distractors/1": {
+    "text": "we don’t mention it",
+    "source": "ec34e836"
+  },
+  "c1-51-argumentative-text/support/1/explanation": {
+    "text": "What is read last stays in the memory.",
+    "source": "da74c5b4"
+  },
+  "c1-51-argumentative-text/support/1/prompt": {
+    "text": "Where do we usually put the strongest argument?",
+    "source": "fa7af274"
+  },
+  "c1-51-argumentative-text/support/10/explanation": {
+    "text": "An objective style without repeating “I”.",
+    "source": "97f2415f"
+  },
+  "c1-51-argumentative-text/support/10/prompt": {
+    "text": "How can we replace [[Ich finde]]?",
+    "source": "7df3c6b3"
+  },
+  "c1-51-argumentative-text/support/11/explanation": {
+    "text": "We state where the opinion applies.",
+    "source": "f1a6cf1c"
+  },
+  "c1-51-argumentative-text/support/11/prompt": {
+    "text": "Which sentence qualifies the position?",
+    "source": "9140e14c"
+  },
+  "c1-51-argumentative-text/support/12/explanation": {
+    "text": "[[letztlich]] = in the end.",
+    "source": "24c358ec"
+  },
+  "c1-51-argumentative-text/support/12/translation": {
+    "text": "In the end what matters is whether the measure works.",
+    "source": "58c965bb"
+  },
+  "c1-51-argumentative-text/support/13/explanation": {
+    "text": "A position limited by a condition.",
+    "source": "89e083b6"
+  },
+  "c1-51-argumentative-text/support/13/translation": {
+    "text": "Cameras only make sense in dangerous places.",
+    "source": "a5f1ec0e"
+  },
+  "c1-51-argumentative-text/support/14/explanation": {
+    "text": "The fixed phrase: [[nicht zuletzt]].",
+    "source": "5768855e"
+  },
+  "c1-51-argumentative-text/support/14/translation": {
+    "text": "Not least, the environment is affected as well.",
+    "source": "a30fa8f4"
+  },
+  "c1-51-argumentative-text/support/2/explanation": {
+    "text": "“It has always been like that” is a habit, not evidence.",
+    "source": "1f912189"
+  },
+  "c1-51-argumentative-text/support/2/prompt": {
+    "text": "What is not a valid argument?",
+    "source": "47577866"
+  },
+  "c1-51-argumentative-text/support/3/explanation": {
+    "text": "[[hinzu kommt, dass]] = in addition to this.",
+    "source": "3e4c8ff8"
+  },
+  "c1-51-argumentative-text/support/3/translation": {
+    "text": "In addition to this, many people don’t know the rules.",
+    "source": "6f538239"
+  },
+  "c1-51-argumentative-text/support/4/explanation": {
+    "text": "[[naheliegen]]: logical, the first thing that comes to mind.",
+    "source": "3803966c"
+  },
+  "c1-51-argumentative-text/support/4/prompt": {
+    "text": "Complete with one word: [[Es liegt ___, zuerst mit den Nachbarn zu reden.]] (it seems obvious)",
+    "source": "2748b4be"
+  },
+  "c1-51-argumentative-text/support/5/explanation": {
+    "text": "After [[es liegt nahe]] comes [[zu]] + infinitive.",
+    "source": "77feff00"
+  },
+  "c1-51-argumentative-text/support/5/translation": {
+    "text": "It seems obvious to ask for the reasons.",
+    "source": "563bccf1"
+  },
+  "c1-51-argumentative-text/support/6/explanation": {
+    "text": "The same meaning: [[jemandem etwas entgegenhalten]]: Dativ [[dem]].",
+    "source": "3704cc61"
+  },
+  "c1-51-argumentative-text/support/6/translation": {
+    "text": "Against this it can be said that not everyone has a mobile phone.",
+    "source": "c573f659"
+  },
+  "c1-51-argumentative-text/support/7/explanation": {
+    "text": "We admit a point, then reply.",
+    "source": "2d37b114"
+  },
+  "c1-51-argumentative-text/support/7/translation": {
+    "text": "Admittedly, the plan is expensive. But it saves lives.",
+    "source": "c6c3ccec"
+  },
+  "c1-51-argumentative-text/support/8/answer": {
+    "text": "fairly and without mockery",
+    "source": "d55b4156"
+  },
+  "c1-51-argumentative-text/support/8/distractors/0": {
+    "text": "wrongly, so that it’s easier to answer",
+    "source": "a9e83aaa"
+  },
+  "c1-51-argumentative-text/support/8/distractors/1": {
+    "text": "we never mention it",
+    "source": "f5b20f7b"
+  },
+  "c1-51-argumentative-text/support/8/explanation": {
+    "text": "A fair reply is more convincing.",
+    "source": "9f58964e"
+  },
+  "c1-51-argumentative-text/support/8/prompt": {
+    "text": "How do we present the opposing argument?",
+    "source": "c320c761"
+  },
+  "c1-51-argumentative-text/support/9/explanation": {
+    "text": "The same meaning: [[verweisen auf]] + Akkusativ.",
+    "source": "e3adf57f"
+  },
+  "c1-51-argumentative-text/support/9/translation": {
+    "text": "Supporters point to the low costs.",
+    "source": "9c8969a3"
+  },
+  "c1-51-argumentative-text/title": {
+    "text": "The advanced argumentative essay",
+    "source": "d4c12f3d"
+  },
+  "word/das Spannungsfeld/exampleTranslation": {
+    "text": "We live with the tension between freedom and security.",
+    "source": "b64da812"
+  },
+  "word/das Spannungsfeld/meaning": {
+    "text": "the area of conflict (between two values)",
+    "source": "d317d07e"
+  },
+  "word/der Terrorismus/exampleTranslation": {
+    "text": "All countries condemn terrorism.",
+    "source": "a05c0b16"
+  },
+  "word/der Terrorismus/meaning": {
+    "text": "the terrorism",
+    "source": "aaac8e00"
+  },
+  "word/der Terrorist/exampleTranslation": {
+    "text": "The terrorist was put on trial.",
+    "source": "4d9a33c7"
+  },
+  "word/der Terrorist/meaning": {
+    "text": "the terrorist",
+    "source": "ad882a7b"
+  },
+  "word/die Abwägung/exampleTranslation": {
+    "text": "After weighing up all the arguments, she agreed.",
+    "source": "d966d03a"
+  },
+  "word/die Abwägung/meaning": {
+    "text": "the weighing up",
+    "source": "ee7984a2"
+  },
+  "word/die Bürgerrechte/exampleTranslation": {
+    "text": "Civil rights are laid down in the Basic Law.",
+    "source": "4175b080"
+  },
+  "word/die Bürgerrechte/meaning": {
+    "text": "the civil rights",
+    "source": "85f971cd"
+  },
+  "word/die Verhältnismäßigkeit/exampleTranslation": {
+    "text": "The court examines whether the punishment is proportionate.",
+    "source": "8299072c"
+  },
+  "word/die Verhältnismäßigkeit/meaning": {
+    "text": "the proportionality",
+    "source": "0ca208c8"
+  },
+  "word/die Überwachung/exampleTranslation": {
+    "text": "Surveillance of employees is prohibited.",
+    "source": "12d33228"
+  },
+  "word/die Überwachung/meaning": {
+    "text": "the surveillance",
+    "source": "37289afd"
+  },
+  "word/die Überwachungskamera/exampleTranslation": {
+    "text": "There’s a surveillance camera above the door.",
+    "source": "96c7d97e"
+  },
+  "word/die Überwachungskamera/meaning": {
+    "text": "the surveillance camera",
+    "source": "281fed2d"
+  },
+  "word/entgegenhalten/exampleTranslation": {
+    "text": "What can one say against this argument?",
+    "source": "ced92b49"
+  },
+  "word/entgegenhalten/meaning": {
+    "text": "to object, to say in reply",
+    "source": "22fa2005"
+  },
+  "word/freiheitlich/exampleTranslation": {
+    "text": "The constitution is liberal and democratic.",
+    "source": "271d74a1"
+  },
+  "word/freiheitlich/meaning": {
+    "text": "liberal, based on freedom",
+    "source": "1fda8fc6"
+  },
+  "word/naheliegend/exampleTranslation": {
+    "text": "This solution is simple and obvious.",
+    "source": "81d4ffbe"
+  },
+  "word/naheliegend/meaning": {
+    "text": "obvious, natural",
+    "source": "470d67d4"
+  },
+  "word/nicht zuletzt/exampleTranslation": {
+    "text": "I thank everyone, not least my mother.",
+    "source": "4dc51254"
+  },
+  "word/nicht zuletzt/meaning": {
+    "text": "not least",
+    "source": "9b36e0a8"
+  },
+  "word/unverhältnismäßig/exampleTranslation": {
+    "text": "Ten years in prison would be disproportionate.",
+    "source": "1ee75f58"
+  },
+  "word/unverhältnismäßig/meaning": {
+    "text": "disproportionate",
+    "source": "f62f9cea"
+  },
+  "word/verhältnismäßig/exampleTranslation": {
+    "text": "The police reaction was proportionate.",
+    "source": "27b34b14"
+  },
+  "word/verhältnismäßig/meaning": {
+    "text": "proportionate (or: relatively)",
+    "source": "b0e61d0d"
+  },
+  "word/überwachen/exampleTranslation": {
+    "text": "Two cameras monitor the entrance.",
+    "source": "0f30b58b"
+  },
+  "word/überwachen/meaning": {
+    "text": "to monitor, to keep under surveillance",
+    "source": "47b24591"
+  }
+}

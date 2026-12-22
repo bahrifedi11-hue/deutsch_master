@@ -1,0 +1,398 @@
+{
+  "c1-03-restrictive-connectors/examples/0/translation": {
+    "text": "The draft is good, except that it’s too long.",
+    "source": "dadbfce9"
+  },
+  "c1-03-restrictive-connectors/examples/1/translation": {
+    "text": "Everyone agreed, although two members had doubts.",
+    "source": "40932f83"
+  },
+  "c1-03-restrictive-connectors/examples/2/translation": {
+    "text": "The office is open, except when it’s a public holiday.",
+    "source": "0cfc5d20"
+  },
+  "c1-03-restrictive-connectors/examples/3/translation": {
+    "text": "At best, only the rich benefit from the law.",
+    "source": "12ed1c4b"
+  },
+  "c1-03-restrictive-connectors/examples/4/translation": {
+    "text": "He said nothing, except that he was tired.",
+    "source": "6f16c253"
+  },
+  "c1-03-restrictive-connectors/exercises/0/explanation": {
+    "text": "[[nur dass]] introduces one negative point.",
+    "source": "7ae5c640"
+  },
+  "c1-03-restrictive-connectors/exercises/0/translation": {
+    "text": "The flat is nice, except that it’s on the fifth floor.",
+    "source": "a45ec5a0"
+  },
+  "c1-03-restrictive-connectors/exercises/1/explanation": {
+    "text": "An exception with a condition: [[außer wenn]].",
+    "source": "e5e31e74"
+  },
+  "c1-03-restrictive-connectors/exercises/1/translation": {
+    "text": "We eat outside, except when it’s cold.",
+    "source": "ad15b2df"
+  },
+  "c1-03-restrictive-connectors/exercises/2/explanation": {
+    "text": "In written language the verb after [[wobei]] goes to the end of the clause.",
+    "source": "b9217be7"
+  },
+  "c1-03-restrictive-connectors/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-03-restrictive-connectors/exercises/3/explanation": {
+    "text": "After [[nur dass]] a subordinate clause: the verb goes to the end.",
+    "source": "ea93df87"
+  },
+  "c1-03-restrictive-connectors/exercises/3/translation": {
+    "text": "Everything is right, except that a date is missing.",
+    "source": "7ca1e83f"
+  },
+  "c1-03-restrictive-connectors/exercises/4/explanation": {
+    "text": "[[allenfalls]] = [[höchstens]]: at most.",
+    "source": "d4fd015e"
+  },
+  "c1-03-restrictive-connectors/exercises/4/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-03-restrictive-connectors/quiz/0/translation": {
+    "text": "I know nothing about him, except that he’s a doctor.",
+    "source": "7a6f3789"
+  },
+  "c1-03-restrictive-connectors/quiz/1/translation": {
+    "text": "The room was good, except that it was a bit noisy.",
+    "source": "b1622694"
+  },
+  "c1-03-restrictive-connectors/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-03-restrictive-connectors/quiz/3/translation": {
+    "text": "He isn’t rich. He has 200 euros in his account at most.",
+    "source": "6d778535"
+  },
+  "c1-03-restrictive-connectors/quiz/4/translation": {
+    "text": "She always comes, except when she’s working.",
+    "source": "a397aca1"
+  },
+  "c1-03-restrictive-connectors/sections/0/body": {
+    "text": "An exception to the rule. [[außer wenn]] = except when, and [[außer dass]] = except that. The verb goes to the end:",
+    "source": "f07e721a"
+  },
+  "c1-03-restrictive-connectors/sections/0/phrases/0/translation": {
+    "text": "I walk every day, except when it rains.",
+    "source": "be683fa4"
+  },
+  "c1-03-restrictive-connectors/sections/0/phrases/1/translation": {
+    "text": "I know nothing, except that he lives in Vienna.",
+    "source": "ad58da57"
+  },
+  "c1-03-restrictive-connectors/sections/0/title": {
+    "text": "außer wenn and außer dass",
+    "source": "356c5ae7"
+  },
+  "c1-03-restrictive-connectors/sections/1/body": {
+    "text": "Everything is as we said, except for one point:",
+    "source": "e05a1953"
+  },
+  "c1-03-restrictive-connectors/sections/1/phrases/0/translation": {
+    "text": "Everything was fine, except that there was no money.",
+    "source": "1aa94b5f"
+  },
+  "c1-03-restrictive-connectors/sections/2/body": {
+    "text": "It adds a comment or reservation to what went before. In written language the verb goes to the end:",
+    "source": "a6b8d076"
+  },
+  "c1-03-restrictive-connectors/sections/2/phrases/0/translation": {
+    "text": "The law applies from May, although there are exceptions.",
+    "source": "558e39d4"
+  },
+  "c1-03-restrictive-connectors/sections/3/body": {
+    "text": "[[allenfalls]] and [[höchstens]] = at most, and [[zumindest]] = at least:",
+    "source": "5d206409"
+  },
+  "c1-03-restrictive-connectors/sections/3/phrases/0/translation": {
+    "text": "That helps for a short time at best.",
+    "source": "5cccae74"
+  },
+  "c1-03-restrictive-connectors/sections/3/phrases/1/translation": {
+    "text": "You should read the text at least once.",
+    "source": "a1d9c24c"
+  },
+  "c1-03-restrictive-connectors/sections/3/title": {
+    "text": "allenfalls, höchstens and zumindest",
+    "source": "1168e80f"
+  },
+  "c1-03-restrictive-connectors/support/0/explanation": {
+    "text": "An exception with a condition: [[außer wenn]].",
+    "source": "e5e31e74"
+  },
+  "c1-03-restrictive-connectors/support/0/prompt": {
+    "text": "Complete with one word: [[Das Geschäft ist immer offen, außer ___ Feiertag ist.]] (except when)",
+    "source": "addb3cf4"
+  },
+  "c1-03-restrictive-connectors/support/1/explanation": {
+    "text": "A real event, not a condition: [[außer dass]].",
+    "source": "9304cf96"
+  },
+  "c1-03-restrictive-connectors/support/1/translation": {
+    "text": "Nothing happened, except that we got wet.",
+    "source": "f2310b60"
+  },
+  "c1-03-restrictive-connectors/support/10/explanation": {
+    "text": "[[wobei]] adds information that limits the first sentence.",
+    "source": "1014eeaa"
+  },
+  "c1-03-restrictive-connectors/support/10/prompt": {
+    "text": "Complete with one word: [[Alle dürfen kommen, ___ man sich vorher anmelden muss.]] (although, note that)",
+    "source": "16aba8e7"
+  },
+  "c1-03-restrictive-connectors/support/11/explanation": {
+    "text": "“Not older” gives the upper limit: [[höchstens]].",
+    "source": "2082ca6b"
+  },
+  "c1-03-restrictive-connectors/support/11/translation": {
+    "text": "He’s 30 at most, certainly not older.",
+    "source": "895b2bab"
+  },
+  "c1-03-restrictive-connectors/support/12/explanation": {
+    "text": "The least we expect: [[zumindest]].",
+    "source": "a907e545"
+  },
+  "c1-03-restrictive-connectors/support/12/translation": {
+    "text": "You could at least call if you’re not coming!",
+    "source": "67f8d9f6"
+  },
+  "c1-03-restrictive-connectors/support/13/explanation": {
+    "text": "[[allenfalls]] sets a ceiling: no more than that.",
+    "source": "e8ae5a4b"
+  },
+  "c1-03-restrictive-connectors/support/13/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-03-restrictive-connectors/support/14/explanation": {
+    "text": "The highest possible limit: [[allenfalls]].",
+    "source": "418861e1"
+  },
+  "c1-03-restrictive-connectors/support/14/translation": {
+    "text": "Without money we’ll get to the next town at most.",
+    "source": "05cd017d"
+  },
+  "c1-03-restrictive-connectors/support/2/explanation": {
+    "text": "The verb goes to the end after [[außer wenn]].",
+    "source": "43049d84"
+  },
+  "c1-03-restrictive-connectors/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-03-restrictive-connectors/support/3/explanation": {
+    "text": "One negative point after a positive description: [[nur dass]].",
+    "source": "2ca4c0aa"
+  },
+  "c1-03-restrictive-connectors/support/3/translation": {
+    "text": "The shoes fit, except that they’re expensive.",
+    "source": "97c991b6"
+  },
+  "c1-03-restrictive-connectors/support/4/explanation": {
+    "text": "[[nur dass]] gives the only difference.",
+    "source": "284bc392"
+  },
+  "c1-03-restrictive-connectors/support/4/prompt": {
+    "text": "Complete with two words: [[Es war wie früher, ___ alle älter waren.]] (except that)",
+    "source": "fa4df363"
+  },
+  "c1-03-restrictive-connectors/support/5/explanation": {
+    "text": "The verb [[fehltest]] is at the end.",
+    "source": "0632ffec"
+  },
+  "c1-03-restrictive-connectors/support/5/translation": {
+    "text": "It was lovely, except that you weren’t there.",
+    "source": "8e6138f6"
+  },
+  "c1-03-restrictive-connectors/support/6/answer": {
+    "text": "the film is good and its only fault is its length",
+    "source": "626b70c3"
+  },
+  "c1-03-restrictive-connectors/support/6/distractors/0": {
+    "text": "the film is bad because it’s long",
+    "source": "691baeca"
+  },
+  "c1-03-restrictive-connectors/support/6/distractors/1": {
+    "text": "the film is good because it’s long",
+    "source": "12fd9fe8"
+  },
+  "c1-03-restrictive-connectors/support/6/explanation": {
+    "text": "[[nur dass]] introduces the only fault.",
+    "source": "2809d5c9"
+  },
+  "c1-03-restrictive-connectors/support/6/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-03-restrictive-connectors/support/7/explanation": {
+    "text": "An extra comment on what went before: [[wobei]].",
+    "source": "1a7da278"
+  },
+  "c1-03-restrictive-connectors/support/7/translation": {
+    "text": "The rule applies to everyone, although children pay less.",
+    "source": "e0a51cae"
+  },
+  "c1-03-restrictive-connectors/support/8/answer": {
+    "text": "it adds a reservation",
+    "source": "c61dfe60"
+  },
+  "c1-03-restrictive-connectors/support/8/distractors/0": {
+    "text": "it gives the reason",
+    "source": "ba2edf8b"
+  },
+  "c1-03-restrictive-connectors/support/8/distractors/1": {
+    "text": "it gives the aim",
+    "source": "a2ac1bf1"
+  },
+  "c1-03-restrictive-connectors/support/8/explanation": {
+    "text": "[[wobei]] softens the previous judgement.",
+    "source": "48090d84"
+  },
+  "c1-03-restrictive-connectors/support/8/prompt": {
+    "text": "What does [[wobei]] do in this sentence?",
+    "source": "7a0da047"
+  },
+  "c1-03-restrictive-connectors/support/9/explanation": {
+    "text": "In writing the verb after [[wobei]] is at the end of the clause.",
+    "source": "adf6132a"
+  },
+  "c1-03-restrictive-connectors/support/9/translation": {
+    "text": "She agreed, although she hesitated a little.",
+    "source": "b1c1259c"
+  },
+  "c1-03-restrictive-connectors/title": {
+    "text": "Qualifying a statement: nur dass, wobei and außer",
+    "source": "59c22e40"
+  },
+  "word/allenfalls/exampleTranslation": {
+    "text": "That’s a small mistake at most.",
+    "source": "4de994e6"
+  },
+  "word/allenfalls/meaning": {
+    "text": "at most, at best",
+    "source": "0785457d"
+  },
+  "word/das Gesetzgebungsverfahren/exampleTranslation": {
+    "text": "The legislative process often takes months.",
+    "source": "1c0af6ba"
+  },
+  "word/das Gesetzgebungsverfahren/meaning": {
+    "text": "the legislative process",
+    "source": "8c8e3212"
+  },
+  "word/das Grundgesetz/exampleTranslation": {
+    "text": "The Basic Law guarantees the freedom of the press.",
+    "source": "22b9e9fa"
+  },
+  "word/das Grundgesetz/meaning": {
+    "text": "the Basic Law (German constitution)",
+    "source": "3c7512c4"
+  },
+  "word/der Gesetzentwurf/exampleTranslation": {
+    "text": "The bill was presented yesterday.",
+    "source": "c6ec75b5"
+  },
+  "word/der Gesetzentwurf/meaning": {
+    "text": "the bill, the draft law",
+    "source": "426ccbd1"
+  },
+  "word/der Paragraf/exampleTranslation": {
+    "text": "Section 5 deals with the costs.",
+    "source": "48cebbeb"
+  },
+  "word/der Paragraf/meaning": {
+    "text": "the section (of a law)",
+    "source": "a56780e1"
+  },
+  "word/der Vorbehalt/exampleTranslation": {
+    "text": "She agreed only with reservations.",
+    "source": "9520a925"
+  },
+  "word/der Vorbehalt/meaning": {
+    "text": "the reservation",
+    "source": "81d78b1c"
+  },
+  "word/die Ausnahmeregelung/exampleTranslation": {
+    "text": "There is a special provision for pregnant women.",
+    "source": "e6454543"
+  },
+  "word/die Ausnahmeregelung/meaning": {
+    "text": "the exemption, the special provision",
+    "source": "c88c3439"
+  },
+  "word/die Gesetzeslücke/exampleTranslation": {
+    "text": "The company exploited a legal loophole.",
+    "source": "dd1b1540"
+  },
+  "word/die Gesetzeslücke/meaning": {
+    "text": "the legal loophole",
+    "source": "740d1e69"
+  },
+  "word/die Rechtslage/exampleTranslation": {
+    "text": "The legal position is not clear.",
+    "source": "f6c1e4c4"
+  },
+  "word/die Rechtslage/meaning": {
+    "text": "the legal position",
+    "source": "2a13eb67"
+  },
+  "word/die Verordnung/exampleTranslation": {
+    "text": "The new regulation applies from Monday.",
+    "source": "5c4ba00f"
+  },
+  "word/die Verordnung/meaning": {
+    "text": "the regulation, the decree",
+    "source": "e45240ea"
+  },
+  "word/nur dass/exampleTranslation": {
+    "text": "The house is the same, except that the door is red.",
+    "source": "49b26eb8"
+  },
+  "word/nur dass/meaning": {
+    "text": "except that",
+    "source": "041e28f2"
+  },
+  "word/rechtskräftig/exampleTranslation": {
+    "text": "The judgement has been final since yesterday.",
+    "source": "5056d9e2"
+  },
+  "word/rechtskräftig/meaning": {
+    "text": "legally binding, final (judgement)",
+    "source": "37dc696d"
+  },
+  "word/verabschieden/exampleTranslation": {
+    "text": "Parliament wants to pass the law in June.",
+    "source": "93abce1f"
+  },
+  "word/verabschieden/meaning": {
+    "text": "to pass (a law)",
+    "source": "9211b2d1"
+  },
+  "word/vorbehaltlich/exampleTranslation": {
+    "text": "The appointment is subject to your approval.",
+    "source": "3215411b"
+  },
+  "word/vorbehaltlich/meaning": {
+    "text": "subject to",
+    "source": "e0ad3630"
+  },
+  "word/wobei/exampleTranslation": {
+    "text": "We’re leaving early, although Tim is still asleep.",
+    "source": "73727161"
+  },
+  "word/wobei/meaning": {
+    "text": "although, bearing in mind that",
+    "source": "e1524e68"
+  }
+}

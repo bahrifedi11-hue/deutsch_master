@@ -1,0 +1,430 @@
+{
+  "c1-19-participial-clauses/examples/0/translation": {
+    "text": "Driven by wanderlust, he left the village.",
+    "source": "a4012980"
+  },
+  "c1-19-participial-clauses/examples/1/translation": {
+    "text": "Humming a tune, she packed her suitcase.",
+    "source": "4b6cade2"
+  },
+  "c1-19-participial-clauses/examples/2/translation": {
+    "text": "Strictly speaking, this isn’t a novel.",
+    "source": "11c51946"
+  },
+  "c1-19-participial-clauses/examples/3/translation": {
+    "text": "He had hardly fallen asleep when he was woken up.",
+    "source": "758f1852"
+  },
+  "c1-19-participial-clauses/examples/4/translation": {
+    "text": "Leaning on his stick, the old man walked on.",
+    "source": "7f8884b3"
+  },
+  "c1-19-participial-clauses/exercises/0/explanation": {
+    "text": "The arrival is finished before the sleeping: Partizip II.",
+    "source": "87a2a044"
+  },
+  "c1-19-participial-clauses/exercises/0/translation": {
+    "text": "He had hardly got home when he fell asleep.",
+    "source": "d3e46e39"
+  },
+  "c1-19-participial-clauses/exercises/1/explanation": {
+    "text": "At the same time: Partizip I.",
+    "source": "f98a40d8"
+  },
+  "c1-19-participial-clauses/exercises/1/translation": {
+    "text": "Laughing loudly, the children ran into the water.",
+    "source": "48ba62f8"
+  },
+  "c1-19-participial-clauses/exercises/2/explanation": {
+    "text": "The subject of the [[Partizip]] is [[er]], the subject of the main clause.",
+    "source": "bdf31d23"
+  },
+  "c1-19-participial-clauses/exercises/2/prompt": {
+    "text": "Which sentence corresponds?",
+    "source": "843fca75"
+  },
+  "c1-19-participial-clauses/exercises/3/explanation": {
+    "text": "A fixed phrase, then the verb, then the subject.",
+    "source": "e64c107f"
+  },
+  "c1-19-participial-clauses/exercises/3/translation": {
+    "text": "Frankly, I don’t feel like it.",
+    "source": "e1d29f41"
+  },
+  "c1-19-participial-clauses/exercises/4/explanation": {
+    "text": "The same meaning: [[abgesehen von]] + Dativ.",
+    "source": "2cecdb1d"
+  },
+  "c1-19-participial-clauses/exercises/4/prompt": {
+    "text": "Complete with a preposition: [[Abgesehen ___ einem kleinen Fehler ist alles richtig.]]",
+    "source": "25189022"
+  },
+  "c1-19-participial-clauses/quiz/0/translation": {
+    "text": "Exhausted from the journey, she lay down.",
+    "source": "acb89272"
+  },
+  "c1-19-participial-clauses/quiz/1/prompt": {
+    "text": "Which sentence is logical?",
+    "source": "7a5b7e44"
+  },
+  "c1-19-participial-clauses/quiz/2/translation": {
+    "text": "Frankly, the film was bad.",
+    "source": "c720e8bf"
+  },
+  "c1-19-participial-clauses/quiz/3/translation": {
+    "text": "Apart from the price, I like the flat.",
+    "source": "bcf84a39"
+  },
+  "c1-19-participial-clauses/quiz/4/translation": {
+    "text": "The plane had hardly taken off when it landed again.",
+    "source": "33dd51ae"
+  },
+  "c1-19-participial-clauses/sections/0/body": {
+    "text": "We drop the subject and the auxiliary, and the [[Partizip]] stays at the end of the phrase:",
+    "source": "3ee03895"
+  },
+  "c1-19-participial-clauses/sections/0/phrases/0/translation": {
+    "text": "No sooner had she arrived than she phoned.",
+    "source": "f4baee4b"
+  },
+  "c1-19-participial-clauses/sections/0/phrases/1/translation": {
+    "text": "Loved by all, he died in 1890.",
+    "source": "b457cdcd"
+  },
+  "c1-19-participial-clauses/sections/0/title": {
+    "text": "A clause without a conjunction or subject",
+    "source": "e790fde1"
+  },
+  "c1-19-participial-clauses/sections/1/body": {
+    "text": "The subject of the [[Partizip]] is the same as that of the main clause. Otherwise the sentence is wrong or funny:",
+    "source": "12ae6113"
+  },
+  "c1-19-participial-clauses/sections/1/phrases/0/translation": {
+    "text": "Singing loudly, he ran through the rain.",
+    "source": "ebdffd57"
+  },
+  "c1-19-participial-clauses/sections/1/title": {
+    "text": "Who is the subject?",
+    "source": "49612f54"
+  },
+  "c1-19-participial-clauses/sections/2/body": {
+    "text": "Partizip I: at the same time ([[singend]]). Partizip II: a finished action or a passive meaning ([[angekommen, geliebt]]):",
+    "source": "00bab6f2"
+  },
+  "c1-19-participial-clauses/sections/2/phrases/0/translation": {
+    "text": "Born in Rome, she grew up in Vienna.",
+    "source": "385eacab"
+  },
+  "c1-19-participial-clauses/sections/2/title": {
+    "text": "Partizip I or II?",
+    "source": "29003ecf"
+  },
+  "c1-19-participial-clauses/sections/3/body": {
+    "text": "They don’t follow the subject rule: [[genau betrachtet]] · [[offen gesagt]] · [[streng genommen]] · [[abgesehen von]] + Dativ:",
+    "source": "c855eea7"
+  },
+  "c1-19-participial-clauses/sections/3/phrases/0/translation": {
+    "text": "Frankly, I don’t like the book.",
+    "source": "e281a56b"
+  },
+  "c1-19-participial-clauses/sections/3/phrases/1/translation": {
+    "text": "Apart from the weather, the trip was lovely.",
+    "source": "57ae7337"
+  },
+  "c1-19-participial-clauses/sections/3/title": {
+    "text": "Fixed phrases",
+    "source": "b04575e2"
+  },
+  "c1-19-participial-clauses/support/0/explanation": {
+    "text": "Both actions happen at the same time: Partizip I.",
+    "source": "25587647"
+  },
+  "c1-19-participial-clauses/support/0/translation": {
+    "text": "Crying softly, she left the room.",
+    "source": "70a9377e"
+  },
+  "c1-19-participial-clauses/support/1/explanation": {
+    "text": "A passive meaning: Partizip II.",
+    "source": "8c136988"
+  },
+  "c1-19-participial-clauses/support/1/translation": {
+    "text": "Abandoned by everyone, he sat alone at the table.",
+    "source": "22669bc7"
+  },
+  "c1-19-participial-clauses/support/10/explanation": {
+    "text": "The phrase first, then the verb.",
+    "source": "96f10c0d"
+  },
+  "c1-19-participial-clauses/support/10/translation": {
+    "text": "Strictly speaking, you’re absolutely right.",
+    "source": "8c0735a8"
+  },
+  "c1-19-participial-clauses/support/11/explanation": {
+    "text": "The change is: [[von dem → vom]].",
+    "source": "2d46ad7c"
+  },
+  "c1-19-participial-clauses/support/11/translation": {
+    "text": "Apart from the noise, the hotel was good.",
+    "source": "d243e248"
+  },
+  "c1-19-participial-clauses/support/12/answer": {
+    "text": "only Tim didn’t come",
+    "source": "8935dc99"
+  },
+  "c1-19-participial-clauses/support/12/distractors/0": {
+    "text": "only Tim came",
+    "source": "44b557e1"
+  },
+  "c1-19-participial-clauses/support/12/distractors/1": {
+    "text": "Tim came with everyone else",
+    "source": "26d02f85"
+  },
+  "c1-19-participial-clauses/support/12/explanation": {
+    "text": "[[abgesehen von]] = except for.",
+    "source": "1c29d0bd"
+  },
+  "c1-19-participial-clauses/support/12/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-19-participial-clauses/support/13/explanation": {
+    "text": "The expression: [[abgesehen von]].",
+    "source": "4d788fab"
+  },
+  "c1-19-participial-clauses/support/13/prompt": {
+    "text": "Complete with one word: [[___ von den Kosten ist die Idee gut.]]",
+    "source": "e6b2ac22"
+  },
+  "c1-19-participial-clauses/support/14/explanation": {
+    "text": "The phrase first, then the verb [[bin]].",
+    "source": "0cf494e9"
+  },
+  "c1-19-participial-clauses/support/14/translation": {
+    "text": "Apart from Mondays, I’m always here.",
+    "source": "40778880"
+  },
+  "c1-19-participial-clauses/support/2/explanation": {
+    "text": "An action finished before the drinking: [[angekommen]].",
+    "source": "77bf3b2f"
+  },
+  "c1-19-participial-clauses/support/2/prompt": {
+    "text": "Complete with the Partizip II of [[ankommen]]: [[Endlich ___, tranken wir Tee.]]",
+    "source": "daa8cd4d"
+  },
+  "c1-19-participial-clauses/support/3/explanation": {
+    "text": "There is no subject inside the [[Partizip]] phrase.",
+    "source": "f3f40b9e"
+  },
+  "c1-19-participial-clauses/support/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-19-participial-clauses/support/4/answer": {
+    "text": "she is",
+    "source": "a784116e"
+  },
+  "c1-19-participial-clauses/support/4/distractors/0": {
+    "text": "her brother is",
+    "source": "f1d90b26"
+  },
+  "c1-19-participial-clauses/support/4/distractors/1": {
+    "text": "both are",
+    "source": "15496548"
+  },
+  "c1-19-participial-clauses/support/4/explanation": {
+    "text": "The subject of the main clause: [[sie]].",
+    "source": "152e5452"
+  },
+  "c1-19-participial-clauses/support/4/prompt": {
+    "text": "Who is singing?",
+    "source": "df91313f"
+  },
+  "c1-19-participial-clauses/support/5/answer": {
+    "text": "it sounds as if the speaker is barking",
+    "source": "cab12b82"
+  },
+  "c1-19-participial-clauses/support/5/distractors/0": {
+    "text": "the verb isn’t at the end",
+    "source": "6443c5a0"
+  },
+  "c1-19-participial-clauses/support/5/distractors/1": {
+    "text": "the tense is wrong",
+    "source": "f471c1aa"
+  },
+  "c1-19-participial-clauses/support/5/explanation": {
+    "text": "The subject of the [[Partizip]] is [[ich]], which makes no sense.",
+    "source": "99e4886c"
+  },
+  "c1-19-participial-clauses/support/5/prompt": {
+    "text": "Why is this sentence wrong?",
+    "source": "56367620"
+  },
+  "c1-19-participial-clauses/support/6/explanation": {
+    "text": "The relative clause shows that it’s the dog that is barking.",
+    "source": "030e09b0"
+  },
+  "c1-19-participial-clauses/support/6/prompt": {
+    "text": "How do we correct the sentence?",
+    "source": "e5ef60ab"
+  },
+  "c1-19-participial-clauses/support/7/explanation": {
+    "text": "The expression: [[streng genommen]].",
+    "source": "2f333f1b"
+  },
+  "c1-19-participial-clauses/support/7/prompt": {
+    "text": "Complete with one word: [[Streng ___ ist das keine Pause.]]",
+    "source": "5481f2ec"
+  },
+  "c1-19-participial-clauses/support/8/answer": {
+    "text": "if we look closely",
+    "source": "bcc214a4"
+  },
+  "c1-19-participial-clauses/support/8/distractors/0": {
+    "text": "if we don’t look",
+    "source": "76f96635"
+  },
+  "c1-19-participial-clauses/support/8/distractors/1": {
+    "text": "frankly",
+    "source": "b47d7728"
+  },
+  "c1-19-participial-clauses/support/8/explanation": {
+    "text": "[[genau betrachtet]] = on closer inspection.",
+    "source": "1668b8eb"
+  },
+  "c1-19-participial-clauses/support/8/prompt": {
+    "text": "What does the phrase mean?",
+    "source": "3674ed33"
+  },
+  "c1-19-participial-clauses/support/9/explanation": {
+    "text": "The phrase is fixed, with Partizip II: [[offen gesagt]].",
+    "source": "e58dbb1b"
+  },
+  "c1-19-participial-clauses/support/9/translation": {
+    "text": "Frankly, I’m scared.",
+    "source": "39747558"
+  },
+  "c1-19-participial-clauses/title": {
+    "text": "Partizip clauses: kaum angekommen, …",
+    "source": "08080655"
+  },
+  "word/abgesehen von/exampleTranslation": {
+    "text": "Apart from one day, the sun always shone.",
+    "source": "3e706bac"
+  },
+  "word/abgesehen von/meaning": {
+    "text": "apart from",
+    "source": "c624109f"
+  },
+  "word/das Fernweh/exampleTranslation": {
+    "text": "In winter I’m seized by wanderlust.",
+    "source": "8072a33c"
+  },
+  "word/das Fernweh/meaning": {
+    "text": "the wanderlust",
+    "source": "ed184d63"
+  },
+  "word/das Lebenswerk/exampleTranslation": {
+    "text": "The garden is his life’s work.",
+    "source": "8b7c9b8d"
+  },
+  "word/das Lebenswerk/meaning": {
+    "text": "the life’s work",
+    "source": "9a90f3b9"
+  },
+  "word/das Reisetagebuch/exampleTranslation": {
+    "text": "She writes in her travel diary every evening.",
+    "source": "51a6566e"
+  },
+  "word/das Reisetagebuch/meaning": {
+    "text": "the travel diary",
+    "source": "2116c04b"
+  },
+  "word/der Weggefährte/exampleTranslation": {
+    "text": "An old companion gave the speech.",
+    "source": "cc431b32"
+  },
+  "word/der Weggefährte/meaning": {
+    "text": "the companion (male), the fellow traveller",
+    "source": "b02ee8ae"
+  },
+  "word/der Weltenbummler/exampleTranslation": {
+    "text": "My uncle is a real globetrotter.",
+    "source": "d56db2b3"
+  },
+  "word/der Weltenbummler/meaning": {
+    "text": "the globetrotter",
+    "source": "74ddb9d6"
+  },
+  "word/die Memoiren/exampleTranslation": {
+    "text": "She wrote her memoirs at 80.",
+    "source": "0be38668"
+  },
+  "word/die Memoiren/meaning": {
+    "text": "the memoirs",
+    "source": "6c328e7a"
+  },
+  "word/die Rastlosigkeit/exampleTranslation": {
+    "text": "Her restlessness drove her from city to city.",
+    "source": "c8680780"
+  },
+  "word/die Rastlosigkeit/meaning": {
+    "text": "the restlessness",
+    "source": "c70f9b3d"
+  },
+  "word/die Wanderschaft/exampleTranslation": {
+    "text": "After his apprenticeship he went travelling.",
+    "source": "2a79e6ae"
+  },
+  "word/die Wanderschaft/meaning": {
+    "text": "the travels, the years on the road",
+    "source": "c76e0a67"
+  },
+  "word/die Weggefährtin/exampleTranslation": {
+    "text": "She was his companion for fifty years.",
+    "source": "790f25bb"
+  },
+  "word/die Weggefährtin/meaning": {
+    "text": "the companion (female)",
+    "source": "d2a3c0c3"
+  },
+  "word/offen gesagt/exampleTranslation": {
+    "text": "Frankly, I don’t understand him.",
+    "source": "a1a7f0ed"
+  },
+  "word/offen gesagt/meaning": {
+    "text": "frankly",
+    "source": "b47d7728"
+  },
+  "word/rastlos/exampleTranslation": {
+    "text": "She was restless all her life.",
+    "source": "c195388e"
+  },
+  "word/rastlos/meaning": {
+    "text": "restless",
+    "source": "7e8a359b"
+  },
+  "word/schildern/exampleTranslation": {
+    "text": "He can describe the journey very vividly.",
+    "source": "3bca0618"
+  },
+  "word/schildern/meaning": {
+    "text": "to describe (in detail)",
+    "source": "b2df61d0"
+  },
+  "word/streng genommen/exampleTranslation": {
+    "text": "Strictly speaking, parking is not allowed here.",
+    "source": "aabf062c"
+  },
+  "word/streng genommen/meaning": {
+    "text": "strictly speaking (by the rules)",
+    "source": "28e18314"
+  },
+  "word/umherziehen/exampleTranslation": {
+    "text": "In the past musicians had to travel around the country.",
+    "source": "315b6620"
+  },
+  "word/umherziehen/meaning": {
+    "text": "to travel around",
+    "source": "48c82083"
+  }
+}

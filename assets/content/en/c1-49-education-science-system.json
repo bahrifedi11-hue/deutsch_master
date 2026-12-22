@@ -1,0 +1,414 @@
+{
+  "c1-49-education-science-system/examples/0/translation": {
+    "text": "Attendance is compulsory for the course.",
+    "source": "8e9aa79a"
+  },
+  "c1-49-education-science-system/examples/1/translation": {
+    "text": "Yours sincerely, Samir Haddad",
+    "source": "22122eb5"
+  },
+  "c1-49-education-science-system/examples/2/translation": {
+    "text": "I would be grateful for an appointment during your office hours.",
+    "source": "e0f5234d"
+  },
+  "c1-49-education-science-system/examples/3/translation": {
+    "text": "The project is financed by external funding.",
+    "source": "543998a3"
+  },
+  "c1-49-education-science-system/examples/4/translation": {
+    "text": "After completing her master’s she began her doctorate.",
+    "source": "8ec4eafb"
+  },
+  "c1-49-education-science-system/exercises/0/explanation": {
+    "text": "The same meaning: [[sich bewerben um]] + Akkusativ.",
+    "source": "e0588f12"
+  },
+  "c1-49-education-science-system/exercises/0/translation": {
+    "text": "He is applying for a scholarship.",
+    "source": "48be0f9b"
+  },
+  "c1-49-education-science-system/exercises/1/explanation": {
+    "text": "The last part is the base: [[die Vergabe]].",
+    "source": "09678c3e"
+  },
+  "c1-49-education-science-system/exercises/1/prompt": {
+    "text": "What is the basic meaning of the word?",
+    "source": "bf8927aa"
+  },
+  "c1-49-education-science-system/exercises/2/explanation": {
+    "text": "The formal greeting with the title.",
+    "source": "9209bceb"
+  },
+  "c1-49-education-science-system/exercises/2/prompt": {
+    "text": "Which opening suits a letter to a professor?",
+    "source": "0f5bd8b7"
+  },
+  "c1-49-education-science-system/exercises/3/explanation": {
+    "text": "[[jemanden um etwas bitten]]: Akkusativ, then [[um]].",
+    "source": "d18d80a1"
+  },
+  "c1-49-education-science-system/exercises/3/translation": {
+    "text": "I would like to ask you for a reference.",
+    "source": "5996b19f"
+  },
+  "c1-49-education-science-system/exercises/4/explanation": {
+    "text": "A CV uses noun style.",
+    "source": "a558de36"
+  },
+  "c1-49-education-science-system/exercises/4/prompt": {
+    "text": "Complete with the noun from [[studieren]]: [[2018–2021: ___ der Physik]]",
+    "source": "5dd4639e"
+  },
+  "c1-49-education-science-system/quiz/0/translation": {
+    "text": "The new examination regulations apply from October.",
+    "source": "3ec73e93"
+  },
+  "c1-49-education-science-system/quiz/1/prompt": {
+    "text": "Which closing suits a letter to a professor?",
+    "source": "5f5244e8"
+  },
+  "c1-49-education-science-system/quiz/2/prompt": {
+    "text": "Which line suits a CV?",
+    "source": "880ca784"
+  },
+  "c1-49-education-science-system/quiz/3/translation": {
+    "text": "The student was admitted to the degree course.",
+    "source": "e4d8ca53"
+  },
+  "c1-49-education-science-system/quiz/4/translation": {
+    "text": "I would be grateful for an appointment.",
+    "source": "9dec73a1"
+  },
+  "c1-49-education-science-system/sections/0/body": {
+    "text": "We start at the end: the last part is the basic meaning and gives the article:",
+    "source": "a51dc78d"
+  },
+  "c1-49-education-science-system/sections/0/phrases/0/translation": {
+    "text": "the entitlement to go to university",
+    "source": "82946cfd"
+  },
+  "c1-49-education-science-system/sections/0/phrases/1/translation": {
+    "text": "the procedure by which people are selected",
+    "source": "2f87b895"
+  },
+  "c1-49-education-science-system/sections/0/title": {
+    "text": "Long compound words",
+    "source": "fec6aabc"
+  },
+  "c1-49-education-science-system/sections/1/body": {
+    "text": "The greeting with the title, then who I am, then the request, then the closing:",
+    "source": "4818e462"
+  },
+  "c1-49-education-science-system/sections/1/phrases/0/translation": {
+    "text": "Dear Professor Lang,",
+    "source": "7c60e06f"
+  },
+  "c1-49-education-science-system/sections/1/phrases/1/translation": {
+    "text": "I am in my fourth semester of biology and would like to ask you for a reference.",
+    "source": "36a139e5"
+  },
+  "c1-49-education-science-system/sections/1/title": {
+    "text": "A letter to a professor",
+    "source": "22829797"
+  },
+  "c1-49-education-science-system/sections/2/body": {
+    "text": "In a CV without verbs: noun + time:",
+    "source": "46bf6763"
+  },
+  "c1-49-education-science-system/sections/2/phrases/0/translation": {
+    "text": "2019–2022: Degree in chemistry at the University of Lauental",
+    "source": "ad7ac6b1"
+  },
+  "c1-49-education-science-system/sections/2/title": {
+    "text": "Your studies in noun style",
+    "source": "0c550ed0"
+  },
+  "c1-49-education-science-system/sections/3/phrases/0/translation": {
+    "text": "She has applied for a scholarship.",
+    "source": "198e1f6c"
+  },
+  "c1-49-education-science-system/sections/3/title": {
+    "text": "Useful phrases",
+    "source": "c89003a0"
+  },
+  "c1-49-education-science-system/support/0/explanation": {
+    "text": "The last part gives the article: [[das Gespräch]].",
+    "source": "0265e386"
+  },
+  "c1-49-education-science-system/support/0/translation": {
+    "text": "The selection interview takes twenty minutes.",
+    "source": "3450c149"
+  },
+  "c1-49-education-science-system/support/1/answer": {
+    "text": "the end-of-semester party",
+    "source": "88151624"
+  },
+  "c1-49-education-science-system/support/1/distractors/0": {
+    "text": "the end-of-semester exam",
+    "source": "56d37cdb"
+  },
+  "c1-49-education-science-system/support/1/distractors/1": {
+    "text": "the start of the semester",
+    "source": "5d2d400b"
+  },
+  "c1-49-education-science-system/support/1/explanation": {
+    "text": "We read from the end: [[Feier]], then [[Abschluss]], then [[Semester]].",
+    "source": "a8e1b2b4"
+  },
+  "c1-49-education-science-system/support/1/prompt": {
+    "text": "What does this word mean?",
+    "source": "17531525"
+  },
+  "c1-49-education-science-system/support/10/explanation": {
+    "text": "The Partizip II of [[sich bewerben]]: [[beworben]].",
+    "source": "a364f01e"
+  },
+  "c1-49-education-science-system/support/10/translation": {
+    "text": "He has applied for a scholarship.",
+    "source": "1dc0d982"
+  },
+  "c1-49-education-science-system/support/11/explanation": {
+    "text": "[[eine Prüfung ablegen]] = to take an exam (formal).",
+    "source": "4b2b55d3"
+  },
+  "c1-49-education-science-system/support/11/translation": {
+    "text": "She has to take three exams in July.",
+    "source": "52a18ace"
+  },
+  "c1-49-education-science-system/support/12/explanation": {
+    "text": "The same meaning: [[sich bewerben um]] + Akkusativ.",
+    "source": "e0588f12"
+  },
+  "c1-49-education-science-system/support/12/prompt": {
+    "text": "Complete with a preposition: [[Er bewirbt sich ___ einen Studienplatz.]]",
+    "source": "21dfd802"
+  },
+  "c1-49-education-science-system/support/13/explanation": {
+    "text": "The Passiv with [[von]] + Dativ.",
+    "source": "5a50bab6"
+  },
+  "c1-49-education-science-system/support/13/translation": {
+    "text": "The project is financed by a foundation.",
+    "source": "ab8362ed"
+  },
+  "c1-49-education-science-system/support/14/answer": {
+    "text": "we split it up and start at the end",
+    "source": "9a674956"
+  },
+  "c1-49-education-science-system/support/14/distractors/0": {
+    "text": "we translate the first two letters",
+    "source": "ed7ebf74"
+  },
+  "c1-49-education-science-system/support/14/distractors/1": {
+    "text": "we ignore it",
+    "source": "e99a2a51"
+  },
+  "c1-49-education-science-system/support/14/explanation": {
+    "text": "The base is at the end, and what comes before explains it.",
+    "source": "aaf86848"
+  },
+  "c1-49-education-science-system/support/14/prompt": {
+    "text": "How do we understand a long compound word?",
+    "source": "0a8fed59"
+  },
+  "c1-49-education-science-system/support/2/explanation": {
+    "text": "The last part is the base.",
+    "source": "8e95337a"
+  },
+  "c1-49-education-science-system/support/2/prompt": {
+    "text": "Write the base word: [[die Hochschulzugangsberechtigung → die ___]]",
+    "source": "4c885f36"
+  },
+  "c1-49-education-science-system/support/3/answer": {
+    "text": "greeting, who I am, request, closing",
+    "source": "0c635ce5"
+  },
+  "c1-49-education-science-system/support/3/distractors/0": {
+    "text": "request, closing, greeting, who I am",
+    "source": "d64a144b"
+  },
+  "c1-49-education-science-system/support/3/distractors/1": {
+    "text": "who I am, closing, greeting, request",
+    "source": "5f0a573f"
+  },
+  "c1-49-education-science-system/support/3/explanation": {
+    "text": "From introducing yourself to the request.",
+    "source": "67130cf9"
+  },
+  "c1-49-education-science-system/support/3/prompt": {
+    "text": "Put the parts of the letter in order:",
+    "source": "b355321a"
+  },
+  "c1-49-education-science-system/support/4/explanation": {
+    "text": "The same meaning: [[bitten um]] + Akkusativ.",
+    "source": "6ec99c55"
+  },
+  "c1-49-education-science-system/support/4/translation": {
+    "text": "I would like to ask you for an appointment.",
+    "source": "0b9b842e"
+  },
+  "c1-49-education-science-system/support/5/explanation": {
+    "text": "No commands in a letter of request.",
+    "source": "60e7325f"
+  },
+  "c1-49-education-science-system/support/5/prompt": {
+    "text": "What does not suit a letter to a professor?",
+    "source": "a25fe510"
+  },
+  "c1-49-education-science-system/support/6/explanation": {
+    "text": "We introduce ourselves at the beginning of the letter.",
+    "source": "66118ece"
+  },
+  "c1-49-education-science-system/support/6/translation": {
+    "text": "I am in my third semester of medicine.",
+    "source": "61fa94b3"
+  },
+  "c1-49-education-science-system/support/7/explanation": {
+    "text": "In a CV: noun + [[als]].",
+    "source": "ddfa2f58"
+  },
+  "c1-49-education-science-system/support/7/prompt": {
+    "text": "What is the noun style?",
+    "source": "1fb15d9e"
+  },
+  "c1-49-education-science-system/support/8/explanation": {
+    "text": "The same meaning: [[die Teilnahme an]] + Dativ.",
+    "source": "0f2a22b4"
+  },
+  "c1-49-education-science-system/support/8/prompt": {
+    "text": "Complete with the noun from [[teilnehmen]]: [[2021: ___ an einem Sprachkurs]]",
+    "source": "97495faa"
+  },
+  "c1-49-education-science-system/support/9/explanation": {
+    "text": "Time + noun, without an opinion.",
+    "source": "af2599c4"
+  },
+  "c1-49-education-science-system/support/9/prompt": {
+    "text": "Which line suits a CV?",
+    "source": "880ca784"
+  },
+  "c1-49-education-science-system/title": {
+    "text": "University and research in the German-speaking countries",
+    "source": "cd26ccc9"
+  },
+  "word/das Auslandssemester/exampleTranslation": {
+    "text": "He’s doing a semester abroad in Vienna.",
+    "source": "8d2f9062"
+  },
+  "word/das Auslandssemester/meaning": {
+    "text": "the semester abroad",
+    "source": "77444201"
+  },
+  "word/das Auswahlverfahren/exampleTranslation": {
+    "text": "The selection procedure takes three months.",
+    "source": "3c7c6310"
+  },
+  "word/das Auswahlverfahren/meaning": {
+    "text": "the selection procedure (for applicants)",
+    "source": "a062010a"
+  },
+  "word/der Auslandsaufenthalt/exampleTranslation": {
+    "text": "A stay abroad makes you independent.",
+    "source": "a1bee728"
+  },
+  "word/der Auslandsaufenthalt/meaning": {
+    "text": "the stay abroad",
+    "source": "8629fa12"
+  },
+  "word/der Numerus clausus/exampleTranslation": {
+    "text": "There are strict admission limits for medicine.",
+    "source": "f5358278"
+  },
+  "word/der Numerus clausus/meaning": {
+    "text": "the numerus clausus, the restricted admission",
+    "source": "1961b56d"
+  },
+  "word/der Stipendiat/exampleTranslation": {
+    "text": "Every scholarship holder gets 900 euros a month.",
+    "source": "46a789d1"
+  },
+  "word/der Stipendiat/meaning": {
+    "text": "the scholarship holder (male)",
+    "source": "eca54e08"
+  },
+  "word/die Anwesenheitspflicht/exampleTranslation": {
+    "text": "Attendance is compulsory in this seminar.",
+    "source": "dfd49b19"
+  },
+  "word/die Anwesenheitspflicht/meaning": {
+    "text": "the compulsory attendance",
+    "source": "f1235069"
+  },
+  "word/die Dozentin/exampleTranslation": {
+    "text": "The lecturer explains everything very calmly.",
+    "source": "7ee5ca83"
+  },
+  "word/die Dozentin/meaning": {
+    "text": "the lecturer (female)",
+    "source": "34cfae13"
+  },
+  "word/die Drittmittel/exampleTranslation": {
+    "text": "Without external funding there is no project.",
+    "source": "377f0169"
+  },
+  "word/die Drittmittel/meaning": {
+    "text": "the external funding (for research)",
+    "source": "03a6e2ea"
+  },
+  "word/die Exzellenz/exampleTranslation": {
+    "text": "The university is known for its excellence.",
+    "source": "5ce4b4ac"
+  },
+  "word/die Exzellenz/meaning": {
+    "text": "the excellence",
+    "source": "ffa903c0"
+  },
+  "word/die Habilitation/exampleTranslation": {
+    "text": "A doctorate is often followed by the habilitation.",
+    "source": "6422a09b"
+  },
+  "word/die Habilitation/meaning": {
+    "text": "the habilitation (qualification for a professorship)",
+    "source": "cbdc7267"
+  },
+  "word/die Hochschulreife/exampleTranslation": {
+    "text": "With the entrance qualification you can go to university.",
+    "source": "b4586b8a"
+  },
+  "word/die Hochschulreife/meaning": {
+    "text": "the university entrance qualification",
+    "source": "e6246fa2"
+  },
+  "word/die Kommilitonin/exampleTranslation": {
+    "text": "A fellow student gave me her notes.",
+    "source": "977c1c5e"
+  },
+  "word/die Kommilitonin/meaning": {
+    "text": "the fellow student (female)",
+    "source": "37af1f9c"
+  },
+  "word/die Mensa/exampleTranslation": {
+    "text": "We meet in the canteen at lunchtime.",
+    "source": "e253721f"
+  },
+  "word/die Mensa/meaning": {
+    "text": "the university canteen",
+    "source": "d210a892"
+  },
+  "word/die Sprechzeit/exampleTranslation": {
+    "text": "Her office hours are on Tuesdays at ten.",
+    "source": "034c5dfa"
+  },
+  "word/die Sprechzeit/meaning": {
+    "text": "the office hours (of a lecturer)",
+    "source": "f44370ad"
+  },
+  "word/die Stipendiatin/exampleTranslation": {
+    "text": "The scholarship holder comes from Morocco.",
+    "source": "c00940d3"
+  },
+  "word/die Stipendiatin/meaning": {
+    "text": "the scholarship holder (female)",
+    "source": "1e6ae4fb"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "c1-38-defining-classifying/examples/0/translation": {
+    "text": "Evolution means the slow development of living things.",
+    "source": "4962f3d1"
+  },
+  "c1-38-defining-classifying/examples/1/translation": {
+    "text": "The group comprises about 40 species.",
+    "source": "dc22cbd7"
+  },
+  "c1-38-defining-classifying/examples/2/translation": {
+    "text": "Snakes belong to the reptiles.",
+    "source": "899cd65c"
+  },
+  "c1-38-defining-classifying/examples/3/translation": {
+    "text": "Birds don’t have this feature.",
+    "source": "e2e95a18"
+  },
+  "c1-38-defining-classifying/examples/4/translation": {
+    "text": "“Fruit” is the generic term for apples, pears and plums.",
+    "source": "51fa9d64"
+  },
+  "c1-38-defining-classifying/exercises/0/explanation": {
+    "text": "The pattern: [[unter … versteht man …]]",
+    "source": "e182f14b"
+  },
+  "c1-38-defining-classifying/exercises/0/translation": {
+    "text": "By a reptile we mean an animal with dry skin.",
+    "source": "528cecb5"
+  },
+  "c1-38-defining-classifying/exercises/1/explanation": {
+    "text": "The same meaning: [[zählen zu]] + Dativ.",
+    "source": "492a4719"
+  },
+  "c1-38-defining-classifying/exercises/1/translation": {
+    "text": "The dolphin is one of the mammals.",
+    "source": "f3e75041"
+  },
+  "c1-38-defining-classifying/exercises/2/explanation": {
+    "text": "The same meaning: [[einteilen in]] + Akkusativ.",
+    "source": "e3d4df57"
+  },
+  "c1-38-defining-classifying/exercises/2/translation": {
+    "text": "Plants can be divided into several groups.",
+    "source": "26fc3e25"
+  },
+  "c1-38-defining-classifying/exercises/3/explanation": {
+    "text": "The general category ([[Werkzeug]]), then the difference ([[zum Schneiden]]).",
+    "source": "2e106e5a"
+  },
+  "c1-38-defining-classifying/exercises/3/prompt": {
+    "text": "Which definition is good?",
+    "source": "78d858bd"
+  },
+  "c1-38-defining-classifying/exercises/4/explanation": {
+    "text": "The same meaning: [[gelten als]] + Nominativ.",
+    "source": "a550119c"
+  },
+  "c1-38-defining-classifying/exercises/4/translation": {
+    "text": "The lion is regarded as the king of the animals.",
+    "source": "fa040372"
+  },
+  "c1-38-defining-classifying/quiz/0/translation": {
+    "text": "The bat is described as a mammal.",
+    "source": "5a948350"
+  },
+  "c1-38-defining-classifying/quiz/1/translation": {
+    "text": "An ecosystem means the unit formed by living things and their environment.",
+    "source": "96d14df4"
+  },
+  "c1-38-defining-classifying/quiz/2/translation": {
+    "text": "Roses belong to the flowers.",
+    "source": "d700b3c1"
+  },
+  "c1-38-defining-classifying/quiz/3/answer": {
+    "text": "it defines the word with itself",
+    "source": "2c6af267"
+  },
+  "c1-38-defining-classifying/quiz/3/distractors/0": {
+    "text": "it’s too long",
+    "source": "72b886db"
+  },
+  "c1-38-defining-classifying/quiz/3/distractors/1": {
+    "text": "it contains a source",
+    "source": "816007bb"
+  },
+  "c1-38-defining-classifying/quiz/3/prompt": {
+    "text": "What is wrong with this definition?",
+    "source": "49542b34"
+  },
+  "c1-38-defining-classifying/quiz/4/translation": {
+    "text": "The list includes all known species.",
+    "source": "b6d4db10"
+  },
+  "c1-38-defining-classifying/sections/0/body": {
+    "text": "Three fixed patterns:",
+    "source": "1b8c5c91"
+  },
+  "c1-38-defining-classifying/sections/0/phrases/0/translation": {
+    "text": "By a mammal we mean an animal that feeds its young with milk.",
+    "source": "31ec790c"
+  },
+  "c1-38-defining-classifying/sections/0/phrases/1/translation": {
+    "text": "The whale is described as a mammal.",
+    "source": "fd1c4eb9"
+  },
+  "c1-38-defining-classifying/sections/0/phrases/2/translation": {
+    "text": "Dogs are regarded as loyal.",
+    "source": "7230b9f2"
+  },
+  "c1-38-defining-classifying/sections/0/title": {
+    "text": "The definition",
+    "source": "65a883b6"
+  },
+  "c1-38-defining-classifying/sections/1/body": {
+    "text": "The general category first, then what makes it different:",
+    "source": "5e41bc77"
+  },
+  "c1-38-defining-classifying/sections/1/phrases/0/translation": {
+    "text": "A chair is a piece of furniture on which one person can sit.",
+    "source": "5bb843a3"
+  },
+  "c1-38-defining-classifying/sections/1/title": {
+    "text": "A good definition",
+    "source": "5dff49e2"
+  },
+  "c1-38-defining-classifying/sections/2/body": {
+    "text": "[[sich einteilen lassen in]] + Akkusativ · [[umfassen]] + Akkusativ · [[zählen zu]] and [[gehören zu]] + Dativ:",
+    "source": "54fddd8e"
+  },
+  "c1-38-defining-classifying/sections/2/phrases/0/translation": {
+    "text": "Animals can be divided into two groups.",
+    "source": "0cb53d8a"
+  },
+  "c1-38-defining-classifying/sections/2/phrases/1/translation": {
+    "text": "The cat is one of the predators.",
+    "source": "e29c6042"
+  },
+  "c1-38-defining-classifying/sections/2/title": {
+    "text": "Classification",
+    "source": "2ee07a4e"
+  },
+  "c1-38-defining-classifying/sections/3/body": {
+    "text": "We don’t define a word with itself, or only with an example:",
+    "source": "91d9c233"
+  },
+  "c1-38-defining-classifying/sections/3/phrases/0/translation": {
+    "text": "Wrong: a teacher is someone who teaches.",
+    "source": "115a64d6"
+  },
+  "c1-38-defining-classifying/sections/3/title": {
+    "text": "Common mistakes",
+    "source": "43f5edd4"
+  },
+  "c1-38-defining-classifying/support/0/explanation": {
+    "text": "The same meaning: [[gelten als]].",
+    "source": "2c88878a"
+  },
+  "c1-38-defining-classifying/support/0/translation": {
+    "text": "He is regarded as the greatest expert on birds.",
+    "source": "9d3bdeb5"
+  },
+  "c1-38-defining-classifying/support/1/explanation": {
+    "text": "The pattern: [[unter … versteht man]].",
+    "source": "8cd4425b"
+  },
+  "c1-38-defining-classifying/support/1/prompt": {
+    "text": "Complete with one word: [[Unter Lyrik ___ man Gedichte.]]",
+    "source": "47111ddd"
+  },
+  "c1-38-defining-classifying/support/10/explanation": {
+    "text": "They are all musical instruments.",
+    "source": "d2c988f9"
+  },
+  "c1-38-defining-classifying/support/10/prompt": {
+    "text": "What is the generic term for [[Geige, Flöte, Trommel]]?",
+    "source": "f3e27799"
+  },
+  "c1-38-defining-classifying/support/11/explanation": {
+    "text": "The distinguishing feature isn’t found in others.",
+    "source": "5f8a0e25"
+  },
+  "c1-38-defining-classifying/support/11/prompt": {
+    "text": "What makes birds different?",
+    "source": "040217ac"
+  },
+  "c1-38-defining-classifying/support/12/answer": {
+    "text": "it gives an example without a definition",
+    "source": "7a13484c"
+  },
+  "c1-38-defining-classifying/support/12/distractors/0": {
+    "text": "it defines the word with itself",
+    "source": "2c6af267"
+  },
+  "c1-38-defining-classifying/support/12/distractors/1": {
+    "text": "there’s nothing wrong with it",
+    "source": "495f511e"
+  },
+  "c1-38-defining-classifying/support/12/explanation": {
+    "text": "The example comes after the definition, not instead of it.",
+    "source": "fd95462e"
+  },
+  "c1-38-defining-classifying/support/12/prompt": {
+    "text": "What is wrong with this definition?",
+    "source": "49542b34"
+  },
+  "c1-38-defining-classifying/support/13/explanation": {
+    "text": "The difference is in a relative clause, and the relative pronoun is a masculine subject.",
+    "source": "1dba9d6e"
+  },
+  "c1-38-defining-classifying/support/13/translation": {
+    "text": "The penguin is a bird that can’t fly.",
+    "source": "9a0059e6"
+  },
+  "c1-38-defining-classifying/support/14/explanation": {
+    "text": "[[nach]] + Dativ = according to (the criterion).",
+    "source": "00b8c691"
+  },
+  "c1-38-defining-classifying/support/14/translation": {
+    "text": "The animals can be grouped by size.",
+    "source": "83890f01"
+  },
+  "c1-38-defining-classifying/support/2/explanation": {
+    "text": "The Passiv with [[als]]: [[wird als … bezeichnet]].",
+    "source": "2c470a23"
+  },
+  "c1-38-defining-classifying/support/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-38-defining-classifying/support/3/explanation": {
+    "text": "[[unter]] + Dativ, then the verb, then [[man]].",
+    "source": "f2d480d0"
+  },
+  "c1-38-defining-classifying/support/3/translation": {
+    "text": "By a forest we mean a lot of trees.",
+    "source": "3caa1e45"
+  },
+  "c1-38-defining-classifying/support/4/explanation": {
+    "text": "The same meaning: [[einteilen in]] + Akkusativ.",
+    "source": "e3d4df57"
+  },
+  "c1-38-defining-classifying/support/4/translation": {
+    "text": "Books can be divided into novels and non-fiction.",
+    "source": "56e2445e"
+  },
+  "c1-38-defining-classifying/support/5/explanation": {
+    "text": "[[umfassen]] + Akkusativ = to comprise.",
+    "source": "d2b0c0ff"
+  },
+  "c1-38-defining-classifying/support/5/translation": {
+    "text": "The course comprises ten units.",
+    "source": "0e81a87f"
+  },
+  "c1-38-defining-classifying/support/6/explanation": {
+    "text": "The same meaning: [[zählen zu]] + Dativ.",
+    "source": "492a4719"
+  },
+  "c1-38-defining-classifying/support/6/translation": {
+    "text": "Austria is one of the Alpine countries.",
+    "source": "62a13537"
+  },
+  "c1-38-defining-classifying/support/7/explanation": {
+    "text": "[[gehören zu]] + Dativ = to belong to.",
+    "source": "d22c0c4a"
+  },
+  "c1-38-defining-classifying/support/7/prompt": {
+    "text": "Complete with a preposition: [[Der Tee gehört ___ den Getränken.]]",
+    "source": "ff997f91"
+  },
+  "c1-38-defining-classifying/support/8/answer": {
+    "text": "general category + difference",
+    "source": "af2061d3"
+  },
+  "c1-38-defining-classifying/support/8/distractors/0": {
+    "text": "only an example",
+    "source": "0d077c26"
+  },
+  "c1-38-defining-classifying/support/8/distractors/1": {
+    "text": "opinion + example",
+    "source": "c5abf078"
+  },
+  "c1-38-defining-classifying/support/8/explanation": {
+    "text": "[[Oberbegriff]], then [[Merkmal]].",
+    "source": "d6826c4e"
+  },
+  "c1-38-defining-classifying/support/8/prompt": {
+    "text": "What does a good definition consist of?",
+    "source": "cbc9a7d4"
+  },
+  "c1-38-defining-classifying/support/9/explanation": {
+    "text": "The general category [[Handwerker]], then the difference.",
+    "source": "79f77dca"
+  },
+  "c1-38-defining-classifying/support/9/prompt": {
+    "text": "Which definition is good?",
+    "source": "78d858bd"
+  },
+  "c1-38-defining-classifying/title": {
+    "text": "Defining and classifying",
+    "source": "ee7ec034"
+  },
+  "word/das Merkmal/exampleTranslation": {
+    "text": "The most important feature is the colour.",
+    "source": "5659ddd8"
+  },
+  "word/das Merkmal/meaning": {
+    "text": "the feature, the characteristic",
+    "source": "c4c5b823"
+  },
+  "word/das Reptil/exampleTranslation": {
+    "text": "A crocodile is a reptile.",
+    "source": "5da43a38"
+  },
+  "word/das Reptil/meaning": {
+    "text": "the reptile",
+    "source": "0eaa5e73"
+  },
+  "word/das Säugetier/exampleTranslation": {
+    "text": "The blue whale is the largest mammal.",
+    "source": "faff4834"
+  },
+  "word/das Säugetier/meaning": {
+    "text": "the mammal",
+    "source": "7237776b"
+  },
+  "word/das Ökosystem/exampleTranslation": {
+    "text": "The lake is a delicate ecosystem.",
+    "source": "deeec259"
+  },
+  "word/das Ökosystem/meaning": {
+    "text": "the ecosystem",
+    "source": "9041e551"
+  },
+  "word/definieren/exampleTranslation": {
+    "text": "Please define the term first.",
+    "source": "e5d0f077"
+  },
+  "word/definieren/meaning": {
+    "text": "to define",
+    "source": "5a5fdff8"
+  },
+  "word/der Oberbegriff/exampleTranslation": {
+    "text": "“Furniture” is a generic term.",
+    "source": "5536df96"
+  },
+  "word/der Oberbegriff/meaning": {
+    "text": "the generic term",
+    "source": "94a3d1fd"
+  },
+  "word/die Artenvielfalt/exampleTranslation": {
+    "text": "The diversity of species in the rainforest is huge.",
+    "source": "593ae82e"
+  },
+  "word/die Artenvielfalt/meaning": {
+    "text": "the diversity of species",
+    "source": "98b5a0d1"
+  },
+  "word/die Definition/exampleTranslation": {
+    "text": "A good definition is short.",
+    "source": "2f57df2c"
+  },
+  "word/die Definition/meaning": {
+    "text": "the definition",
+    "source": "fac4d98e"
+  },
+  "word/die Einteilung/exampleTranslation": {
+    "text": "Division by age makes sense.",
+    "source": "0fa8a110"
+  },
+  "word/die Einteilung/meaning": {
+    "text": "the division (into groups)",
+    "source": "de4eb6e4"
+  },
+  "word/die Evolution/exampleTranslation": {
+    "text": "Evolution takes millions of years.",
+    "source": "637639af"
+  },
+  "word/die Evolution/meaning": {
+    "text": "the evolution",
+    "source": "f839d815"
+  },
+  "word/die Gattung/exampleTranslation": {
+    "text": "The horse and the donkey belong to the same genus.",
+    "source": "f9ca9e9c"
+  },
+  "word/die Gattung/meaning": {
+    "text": "the genus, the genre",
+    "source": "9249f466"
+  },
+  "word/die Klassifikation/exampleTranslation": {
+    "text": "This classification of plants is very old.",
+    "source": "4293e285"
+  },
+  "word/die Klassifikation/meaning": {
+    "text": "the classification",
+    "source": "0377fe90"
+  },
+  "word/einteilen/exampleTranslation": {
+    "text": "We have to divide the pupils into groups.",
+    "source": "fdc3eea1"
+  },
+  "word/einteilen/meaning": {
+    "text": "to divide (into groups)",
+    "source": "a215009c"
+  },
+  "word/klassifizieren/exampleTranslation": {
+    "text": "Stars can be classified by colour.",
+    "source": "7e3cb098"
+  },
+  "word/klassifizieren/meaning": {
+    "text": "to classify",
+    "source": "0f58fa7e"
+  },
+  "word/umfassen/exampleTranslation": {
+    "text": "The work is to comprise twelve volumes.",
+    "source": "a7284219"
+  },
+  "word/umfassen/meaning": {
+    "text": "to comprise",
+    "source": "9b0a4708"
+  }
+}

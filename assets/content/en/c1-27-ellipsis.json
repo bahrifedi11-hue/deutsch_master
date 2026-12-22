@@ -1,0 +1,410 @@
+{
+  "c1-27-ellipsis/examples/0/translation": {
+    "text": "My father is a cook, my mother a doctor.",
+    "source": "c5de15e1"
+  },
+  "c1-27-ellipsis/examples/1/translation": {
+    "text": "Fruit and vegetable sellers are open longer today.",
+    "source": "a515808d"
+  },
+  "c1-27-ellipsis/examples/2/translation": {
+    "text": "Train derailed: nobody injured",
+    "source": "e3a6010d"
+  },
+  "c1-27-ellipsis/examples/3/translation": {
+    "text": "Are you coming? – Yes, I’d love to, but not until eight.",
+    "source": "3c9330ab"
+  },
+  "c1-27-ellipsis/examples/4/translation": {
+    "text": "I help and support her.",
+    "source": "dfdcc846"
+  },
+  "c1-27-ellipsis/exercises/0/explanation": {
+    "text": "The shared part [[-fahrt]] is in the second word: [[Hinfahrt und Rückfahrt]].",
+    "source": "a54fc8be"
+  },
+  "c1-27-ellipsis/exercises/0/translation": {
+    "text": "The journey there and back costs 40 euros altogether.",
+    "source": "4c647513"
+  },
+  "c1-27-ellipsis/exercises/1/explanation": {
+    "text": "The headline has no articles and is in the present.",
+    "source": "3714da91"
+  },
+  "c1-27-ellipsis/exercises/1/prompt": {
+    "text": "Which is the correct headline?",
+    "source": "b6d7f5d7"
+  },
+  "c1-27-ellipsis/exercises/2/explanation": {
+    "text": "[[sehen]] with the Akkusativ and [[helfen]] with the Dativ: we don’t leave out the pronoun.",
+    "source": "f7c1bdc2"
+  },
+  "c1-27-ellipsis/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-27-ellipsis/exercises/3/explanation": {
+    "text": "The verb [[spielt]] is shared and mentioned only once.",
+    "source": "8dd9dd5b"
+  },
+  "c1-27-ellipsis/exercises/3/translation": {
+    "text": "He plays the guitar and she the piano.",
+    "source": "341c35fd"
+  },
+  "c1-27-ellipsis/exercises/4/explanation": {
+    "text": "The hyphen replaces [[-reifen]].",
+    "source": "30cf19d4"
+  },
+  "c1-27-ellipsis/exercises/4/prompt": {
+    "text": "Write out the full word: [[Sommer- und Winterreifen = ___ und Winterreifen]]",
+    "source": "8c72cddf"
+  },
+  "c1-27-ellipsis/quiz/0/translation": {
+    "text": "My brother lives in Kiel, my sister in Ulm.",
+    "source": "6fe625b8"
+  },
+  "c1-27-ellipsis/quiz/1/prompt": {
+    "text": "Which short form is correct?",
+    "source": "55bbcf43"
+  },
+  "c1-27-ellipsis/quiz/2/prompt": {
+    "text": "Which is the correct headline?",
+    "source": "b6d7f5d7"
+  },
+  "c1-27-ellipsis/quiz/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "c1-27-ellipsis/quiz/4/translation": {
+    "text": "Tim is bringing bread and Lea cheese.",
+    "source": "317a224a"
+  },
+  "c1-27-ellipsis/sections/0/body": {
+    "text": "We mention a shared verb or subject only once:",
+    "source": "15449d0a"
+  },
+  "c1-27-ellipsis/sections/0/phrases/0/translation": {
+    "text": "He drinks tea and she coffee.",
+    "source": "47a4af2e"
+  },
+  "c1-27-ellipsis/sections/0/phrases/1/translation": {
+    "text": "She came, looked around and left again.",
+    "source": "5bf61415"
+  },
+  "c1-27-ellipsis/sections/0/title": {
+    "text": "Leaving out what is repeated",
+    "source": "b4171e82"
+  },
+  "c1-27-ellipsis/sections/1/body": {
+    "text": "A hyphen replaces the shared part of the word:",
+    "source": "9991305c"
+  },
+  "c1-27-ellipsis/sections/1/phrases/0/translation": {
+    "text": "We have to load and unload the crates.",
+    "source": "765ac3c6"
+  },
+  "c1-27-ellipsis/sections/1/phrases/1/translation": {
+    "text": "The main and side entrances are closed.",
+    "source": "bc9a4f4b"
+  },
+  "c1-27-ellipsis/sections/1/title": {
+    "text": "Part of a word",
+    "source": "4cf14fb3"
+  },
+  "c1-27-ellipsis/sections/2/body": {
+    "text": "Without an article or auxiliary, often in the present or with Partizip II:",
+    "source": "2ddf3399"
+  },
+  "c1-27-ellipsis/sections/2/phrases/0/translation": {
+    "text": "Minister resigns",
+    "source": "e127309e"
+  },
+  "c1-27-ellipsis/sections/2/phrases/1/translation": {
+    "text": "Thief steals police car",
+    "source": "403b2f43"
+  },
+  "c1-27-ellipsis/sections/2/title": {
+    "text": "Headlines",
+    "source": "aa5c3369"
+  },
+  "c1-27-ellipsis/sections/3/body": {
+    "text": "If the case or number is different, we repeat the word:",
+    "source": "c15a605f"
+  },
+  "c1-27-ellipsis/sections/3/phrases/0/translation": {
+    "text": "I know him and trust him. (Akkusativ, then Dativ)",
+    "source": "61588b69"
+  },
+  "c1-27-ellipsis/sections/3/title": {
+    "text": "What we can’t leave out",
+    "source": "94f96670"
+  },
+  "c1-27-ellipsis/support/0/explanation": {
+    "text": "The verb is left out: [[lernt]] is shared.",
+    "source": "aa0d3753"
+  },
+  "c1-27-ellipsis/support/0/translation": {
+    "text": "He is learning Spanish and his friend Italian.",
+    "source": "8a2f32e5"
+  },
+  "c1-27-ellipsis/support/1/explanation": {
+    "text": "The same verb with [[du]]: [[du nimmst]].",
+    "source": "2363c1dc"
+  },
+  "c1-27-ellipsis/support/1/prompt": {
+    "text": "What was left out?",
+    "source": "e5d3d1dd"
+  },
+  "c1-27-ellipsis/support/10/answer": {
+    "text": "the two cases are different",
+    "source": "f763cf13"
+  },
+  "c1-27-ellipsis/support/10/distractors/0": {
+    "text": "the subject is different",
+    "source": "5e0fb2e1"
+  },
+  "c1-27-ellipsis/support/10/distractors/1": {
+    "text": "the tense is different",
+    "source": "1f542d1f"
+  },
+  "c1-27-ellipsis/support/10/explanation": {
+    "text": "[[begrüßen]] + Akkusativ, and [[gratulieren]] + Dativ.",
+    "source": "54847b81"
+  },
+  "c1-27-ellipsis/support/10/prompt": {
+    "text": "Why don’t we leave out the pronoun here?",
+    "source": "158fb0d7"
+  },
+  "c1-27-ellipsis/support/11/explanation": {
+    "text": "[[suchen]] with the Akkusativ and [[helfen]] with the Dativ: the case is different.",
+    "source": "f53eb95c"
+  },
+  "c1-27-ellipsis/support/11/prompt": {
+    "text": "Which ellipsis is wrong?",
+    "source": "f65a3b7f"
+  },
+  "c1-27-ellipsis/support/12/explanation": {
+    "text": "The number is different: we write the verb again.",
+    "source": "c45d363f"
+  },
+  "c1-27-ellipsis/support/12/translation": {
+    "text": "The cook is new, the waiters are old.",
+    "source": "6802aa16"
+  },
+  "c1-27-ellipsis/support/13/explanation": {
+    "text": "[[helfen]] with the dative: [[ihm]].",
+    "source": "113bdab2"
+  },
+  "c1-27-ellipsis/support/13/prompt": {
+    "text": "Complete with a pronoun: [[Sie ruft ihren Opa an und hilft ___.]]",
+    "source": "47d2c159"
+  },
+  "c1-27-ellipsis/support/14/explanation": {
+    "text": "There are two different verbs here: we leave nothing out.",
+    "source": "8c4da514"
+  },
+  "c1-27-ellipsis/support/14/translation": {
+    "text": "He’s cooking and she’s laying the table.",
+    "source": "d577358f"
+  },
+  "c1-27-ellipsis/support/2/explanation": {
+    "text": "The subject [[sie]] is shared, so we don’t repeat it.",
+    "source": "6270527d"
+  },
+  "c1-27-ellipsis/support/2/translation": {
+    "text": "She stood up and left the room.",
+    "source": "abdec6ee"
+  },
+  "c1-27-ellipsis/support/3/explanation": {
+    "text": "The hyphen replaces [[-steigen]].",
+    "source": "69d441c2"
+  },
+  "c1-27-ellipsis/support/3/prompt": {
+    "text": "Write out the full word: [[ein- und aussteigen = ___ und aussteigen]]",
+    "source": "44972d64"
+  },
+  "c1-27-ellipsis/support/4/explanation": {
+    "text": "The shared part [[-mittag]] stays in the second word.",
+    "source": "a704a82c"
+  },
+  "c1-27-ellipsis/support/4/prompt": {
+    "text": "Which short form is correct?",
+    "source": "55bbcf43"
+  },
+  "c1-27-ellipsis/support/5/explanation": {
+    "text": "The change: [[Kaffeetassen und Teetassen]] → [[Kaffee- und Teetassen]].",
+    "source": "cd706f44"
+  },
+  "c1-27-ellipsis/support/5/translation": {
+    "text": "The coffee cups and teacups are in the cupboard.",
+    "source": "347e0550"
+  },
+  "c1-27-ellipsis/support/6/explanation": {
+    "text": "Without an article and in the present.",
+    "source": "e9fbab6a"
+  },
+  "c1-27-ellipsis/support/6/prompt": {
+    "text": "Turn it into a headline:",
+    "source": "1dc5946e"
+  },
+  "c1-27-ellipsis/support/7/explanation": {
+    "text": "We add the article and the auxiliary [[sein]].",
+    "source": "d4981d19"
+  },
+  "c1-27-ellipsis/support/7/prompt": {
+    "text": "What is the full sentence for this headline?",
+    "source": "76030ad9"
+  },
+  "c1-27-ellipsis/support/8/answer": {
+    "text": "to save space and catch the eye",
+    "source": "9a9d08d2"
+  },
+  "c1-27-ellipsis/support/8/distractors/0": {
+    "text": "because they are wrong",
+    "source": "259114b8"
+  },
+  "c1-27-ellipsis/support/8/distractors/1": {
+    "text": "because the noun has no gender",
+    "source": "82231aa8"
+  },
+  "c1-27-ellipsis/support/8/explanation": {
+    "text": "A short headline can be read at a glance.",
+    "source": "6bc3fc26"
+  },
+  "c1-27-ellipsis/support/8/prompt": {
+    "text": "Why do headlines leave out articles?",
+    "source": "b97a6763"
+  },
+  "c1-27-ellipsis/support/9/explanation": {
+    "text": "[[danken]] with the Dativ and [[lieben]] with the Akkusativ: we mention both pronouns.",
+    "source": "ae1a1e0d"
+  },
+  "c1-27-ellipsis/support/9/translation": {
+    "text": "I thank you and love you.",
+    "source": "4f0b05c6"
+  },
+  "c1-27-ellipsis/title": {
+    "text": "Ellipsis: leaving words out",
+    "source": "8e2b87f5"
+  },
+  "word/anspielen/exampleTranslation": {
+    "text": "What are you alluding to?",
+    "source": "97e8970c"
+  },
+  "word/anspielen/meaning": {
+    "text": "to allude (to)",
+    "source": "2bf65790"
+  },
+  "word/aufsehenerregend/exampleTranslation": {
+    "text": "The trial was sensational.",
+    "source": "5e9ba5d6"
+  },
+  "word/aufsehenerregend/meaning": {
+    "text": "sensational",
+    "source": "b3dace71"
+  },
+  "word/das Aufsehen/exampleTranslation": {
+    "text": "His resignation caused a great stir.",
+    "source": "cadce4c8"
+  },
+  "word/das Aufsehen/meaning": {
+    "text": "the stir, the sensation",
+    "source": "ce606447"
+  },
+  "word/das Schlagwort/exampleTranslation": {
+    "text": "“Freedom” was the catchword of the evening.",
+    "source": "aacfe0db"
+  },
+  "word/das Schlagwort/meaning": {
+    "text": "the slogan, the catchword",
+    "source": "4b7efe36"
+  },
+  "word/das Wortspiel/exampleTranslation": {
+    "text": "This pun can’t be translated.",
+    "source": "fae82bd3"
+  },
+  "word/das Wortspiel/meaning": {
+    "text": "the pun, the wordplay",
+    "source": "c33e968c"
+  },
+  "word/der Aufhänger/exampleTranslation": {
+    "text": "A row on a bus was the hook for the article.",
+    "source": "7f4ff33b"
+  },
+  "word/der Aufhänger/meaning": {
+    "text": "the hook (of an article)",
+    "source": "4d96fc93"
+  },
+  "word/der Blickfang/exampleTranslation": {
+    "text": "The red door is an eye-catcher.",
+    "source": "d5fc2fdb"
+  },
+  "word/der Blickfang/meaning": {
+    "text": "the eye-catcher",
+    "source": "d5a02b82"
+  },
+  "word/der Untertitel/exampleTranslation": {
+    "text": "The subtitle explains what the book is about.",
+    "source": "fb5c24a2"
+  },
+  "word/der Untertitel/meaning": {
+    "text": "the subtitle",
+    "source": "e9042c88"
+  },
+  "word/der Werbetexter/exampleTranslation": {
+    "text": "A copywriter often spends days looking for one word.",
+    "source": "244cc46e"
+  },
+  "word/der Werbetexter/meaning": {
+    "text": "the copywriter",
+    "source": "43340bee"
+  },
+  "word/die Anspielung/exampleTranslation": {
+    "text": "The title is an allusion to a fairy tale.",
+    "source": "6e9eff6d"
+  },
+  "word/die Anspielung/meaning": {
+    "text": "the allusion",
+    "source": "bc85b9b0"
+  },
+  "word/die Bildunterschrift/exampleTranslation": {
+    "text": "The caption gives the place.",
+    "source": "b6db2ce7"
+  },
+  "word/die Bildunterschrift/meaning": {
+    "text": "the caption",
+    "source": "6067b92b"
+  },
+  "word/die Überschrift/exampleTranslation": {
+    "text": "The heading is too long.",
+    "source": "df325d6d"
+  },
+  "word/die Überschrift/meaning": {
+    "text": "the heading, the headline",
+    "source": "ac33e8c4"
+  },
+  "word/einprägsam/exampleTranslation": {
+    "text": "The tune is short and catchy.",
+    "source": "a63d4628"
+  },
+  "word/einprägsam/meaning": {
+    "text": "memorable, catchy",
+    "source": "4acaf1c9"
+  },
+  "word/plakativ/exampleTranslation": {
+    "text": "The poster looks very bold.",
+    "source": "1696b20b"
+  },
+  "word/plakativ/meaning": {
+    "text": "bold, eye-catching (advertising)",
+    "source": "edf126ca"
+  },
+  "word/reißerisch/exampleTranslation": {
+    "text": "The title sounds sensationalist.",
+    "source": "d4b5d2b3"
+  },
+  "word/reißerisch/meaning": {
+    "text": "lurid, sensationalist",
+    "source": "95c259f8"
+  }
+}

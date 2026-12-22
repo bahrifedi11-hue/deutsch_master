@@ -1,0 +1,414 @@
+{
+  "c1-36-academic-style/examples/0/translation": {
+    "text": "The method is set out in the first chapter.",
+    "source": "6c47ba10"
+  },
+  "c1-36-academic-style/examples/1/translation": {
+    "text": "It can be concluded from this that sleep helps learning.",
+    "source": "418529a7"
+  },
+  "c1-36-academic-style/examples/2/translation": {
+    "text": "This assumption is based on a mistake.",
+    "source": "1f516d5c"
+  },
+  "c1-36-academic-style/examples/3/translation": {
+    "text": "Two forms are distinguished.",
+    "source": "fed025bc"
+  },
+  "c1-36-academic-style/examples/4/translation": {
+    "text": "The study was carried out in 2019.",
+    "source": "c5347726"
+  },
+  "c1-36-academic-style/exercises/0/explanation": {
+    "text": "The verb [[beruhen]] with [[auf]] + Dativ.",
+    "source": "afeedb0a"
+  },
+  "c1-36-academic-style/exercises/0/translation": {
+    "text": "The theory is based on old data.",
+    "source": "ab271c2e"
+  },
+  "c1-36-academic-style/exercises/1/explanation": {
+    "text": "Without a personal opinion or exaggeration.",
+    "source": "2630f522"
+  },
+  "c1-36-academic-style/exercises/1/prompt": {
+    "text": "Which sentence suits an academic text?",
+    "source": "15719116"
+  },
+  "c1-36-academic-style/exercises/2/explanation": {
+    "text": "[[lässt sich]] + infinitive = can be done.",
+    "source": "47dd919b"
+  },
+  "c1-36-academic-style/exercises/2/translation": {
+    "text": "The problem can easily be solved.",
+    "source": "fc0be0fb"
+  },
+  "c1-36-academic-style/exercises/3/explanation": {
+    "text": "Verbs with [[be-]] have no [[ge-]]: [[befragt]].",
+    "source": "6ce9bf7c"
+  },
+  "c1-36-academic-style/exercises/3/prompt": {
+    "text": "Complete with the Partizip II of [[befragen]]: [[Im Juni wurden 90 Personen ___.]]",
+    "source": "63796ca5"
+  },
+  "c1-36-academic-style/exercises/4/explanation": {
+    "text": "[[die vorliegende Arbeit]] = the paper in front of us.",
+    "source": "64ba4f37"
+  },
+  "c1-36-academic-style/exercises/4/translation": {
+    "text": "The present paper examines sleeping habits.",
+    "source": "163839fb"
+  },
+  "c1-36-academic-style/quiz/0/translation": {
+    "text": "The thesis is based on a long study.",
+    "source": "f1eca174"
+  },
+  "c1-36-academic-style/quiz/1/prompt": {
+    "text": "How do we say it in academic style?",
+    "source": "10c2cf7f"
+  },
+  "c1-36-academic-style/quiz/2/translation": {
+    "text": "The interviews were carried out last summer.",
+    "source": "6110b0dd"
+  },
+  "c1-36-academic-style/quiz/3/prompt": {
+    "text": "Which word suits an academic text?",
+    "source": "4a64ae90"
+  },
+  "c1-36-academic-style/quiz/4/translation": {
+    "text": "Several conclusions can be drawn from this.",
+    "source": "4cc8f3dd"
+  },
+  "c1-36-academic-style/sections/0/body": {
+    "text": "Academic texts focus on the subject, not on the writer: Passiv, [[man]], [[lassen sich]] and [[die vorliegende Arbeit]]:",
+    "source": "8a09764f"
+  },
+  "c1-36-academic-style/sections/0/phrases/0/translation": {
+    "text": "The data were collected in May.",
+    "source": "819efe4c"
+  },
+  "c1-36-academic-style/sections/0/phrases/1/translation": {
+    "text": "The present paper examines reading in old age.",
+    "source": "ca09b31f"
+  },
+  "c1-36-academic-style/sections/0/title": {
+    "text": "Without “I”",
+    "source": "682a22ac"
+  },
+  "c1-36-academic-style/sections/1/body": {
+    "text": "[[analysieren]] to analyse · [[darlegen]] to set out in detail · [[beruhen auf]] + Dativ to be based on:",
+    "source": "645b600c"
+  },
+  "c1-36-academic-style/sections/1/phrases/0/translation": {
+    "text": "The result is based on 400 interviews.",
+    "source": "bfa9dae1"
+  },
+  "c1-36-academic-style/sections/1/title": {
+    "text": "Precise verbs",
+    "source": "2d590896"
+  },
+  "c1-36-academic-style/sections/2/body": {
+    "text": "The present for general findings, and the past for what we did ourselves:",
+    "source": "48da6f81"
+  },
+  "c1-36-academic-style/sections/2/phrases/0/translation": {
+    "text": "80 people were surveyed. The results show that music is calming.",
+    "source": "76c01ff2"
+  },
+  "c1-36-academic-style/sections/2/title": {
+    "text": "The tense",
+    "source": "dd205fae"
+  },
+  "c1-36-academic-style/sections/3/body": {
+    "text": "No emotional words and no exaggeration. We write [[deutlich]], not [[wahnsinnig]], and [[es zeigt sich]], not [[jeder weiß]]:",
+    "source": "73018b81"
+  },
+  "c1-36-academic-style/sections/3/phrases/0/translation": {
+    "text": "A clear difference can be seen.",
+    "source": "8de75114"
+  },
+  "c1-36-academic-style/sections/3/title": {
+    "text": "Caution and clarity",
+    "source": "e9a5702f"
+  },
+  "c1-36-academic-style/support/0/explanation": {
+    "text": "[[lässt sich]] + infinitive.",
+    "source": "18d1b3e3"
+  },
+  "c1-36-academic-style/support/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-36-academic-style/support/1/explanation": {
+    "text": "[[man]] is a general subject without a particular person.",
+    "source": "d73b0a0f"
+  },
+  "c1-36-academic-style/support/1/translation": {
+    "text": "Two groups can be distinguished.",
+    "source": "2aa8e057"
+  },
+  "c1-36-academic-style/support/10/explanation": {
+    "text": "What happened in the study: Präteritum Passiv.",
+    "source": "28126941"
+  },
+  "c1-36-academic-style/support/10/translation": {
+    "text": "The participants were divided into two groups.",
+    "source": "64cebe2f"
+  },
+  "c1-36-academic-style/support/11/answer": {
+    "text": "exclamation marks and exaggeration",
+    "source": "431aa630"
+  },
+  "c1-36-academic-style/support/11/distractors/0": {
+    "text": "defined terms",
+    "source": "09d4808d"
+  },
+  "c1-36-academic-style/support/11/distractors/1": {
+    "text": "figures and sources",
+    "source": "6e7a3f2e"
+  },
+  "c1-36-academic-style/support/11/explanation": {
+    "text": "The style is calm and objective.",
+    "source": "bb0ab8e0"
+  },
+  "c1-36-academic-style/support/11/prompt": {
+    "text": "What does not suit an academic text?",
+    "source": "15bd2829"
+  },
+  "c1-36-academic-style/support/12/explanation": {
+    "text": "A neutral, precise adjective: [[erheblich]].",
+    "source": "9e96779a"
+  },
+  "c1-36-academic-style/support/12/translation": {
+    "text": "The difference is considerable.",
+    "source": "8b6588b3"
+  },
+  "c1-36-academic-style/support/13/explanation": {
+    "text": "A source and a precise phrase instead of an emotional judgement.",
+    "source": "c40b430d"
+  },
+  "c1-36-academic-style/support/13/prompt": {
+    "text": "How can we improve this sentence?",
+    "source": "b8848785"
+  },
+  "c1-36-academic-style/support/14/answer": {
+    "text": "the text rests on evidence, not on opinion",
+    "source": "ab49a59f"
+  },
+  "c1-36-academic-style/support/14/distractors/0": {
+    "text": "because [[ich]] is a grammar mistake",
+    "source": "83fc158c"
+  },
+  "c1-36-academic-style/support/14/distractors/1": {
+    "text": "because it’s long",
+    "source": "3a1f71a6"
+  },
+  "c1-36-academic-style/support/14/explanation": {
+    "text": "Evidence matters more than personal opinion.",
+    "source": "09056e3a"
+  },
+  "c1-36-academic-style/support/14/prompt": {
+    "text": "Why do we avoid [[ich finde]]?",
+    "source": "d2ef5521"
+  },
+  "c1-36-academic-style/support/2/explanation": {
+    "text": "The paper is the subject, not the writer.",
+    "source": "b1d9d134"
+  },
+  "c1-36-academic-style/support/2/prompt": {
+    "text": "How do we say it in academic style?",
+    "source": "10c2cf7f"
+  },
+  "c1-36-academic-style/support/3/explanation": {
+    "text": "[[darlegen]] is separable: [[legt … dar]].",
+    "source": "8a55d9d1"
+  },
+  "c1-36-academic-style/support/3/translation": {
+    "text": "The author sets out his reasons in detail.",
+    "source": "e4db0fa1"
+  },
+  "c1-36-academic-style/support/4/explanation": {
+    "text": "The same meaning: [[beruhen auf]] + Dativ.",
+    "source": "73155c1f"
+  },
+  "c1-36-academic-style/support/4/prompt": {
+    "text": "Complete with a preposition: [[Das Urteil beruht ___ Tatsachen.]]",
+    "source": "d8fbea2b"
+  },
+  "c1-36-academic-style/support/5/explanation": {
+    "text": "[[analysieren]] = to analyse.",
+    "source": "0852acbd"
+  },
+  "c1-36-academic-style/support/5/prompt": {
+    "text": "Which verb means “to examine in detail”?",
+    "source": "f6b85788"
+  },
+  "c1-36-academic-style/support/6/explanation": {
+    "text": "The same meaning: [[analysieren]] + Akkusativ.",
+    "source": "1ddb4f32"
+  },
+  "c1-36-academic-style/support/6/translation": {
+    "text": "The report analyses the situation on the job market.",
+    "source": "654f45bf"
+  },
+  "c1-36-academic-style/support/7/answer": {
+    "text": "the present",
+    "source": "7bf7eef8"
+  },
+  "c1-36-academic-style/support/7/distractors/0": {
+    "text": "the Plusquamperfekt",
+    "source": "3c776c2e"
+  },
+  "c1-36-academic-style/support/7/distractors/1": {
+    "text": "the future",
+    "source": "285c2726"
+  },
+  "c1-36-academic-style/support/7/explanation": {
+    "text": "[[Die Ergebnisse zeigen …]]: a general truth.",
+    "source": "08027dbe"
+  },
+  "c1-36-academic-style/support/7/prompt": {
+    "text": "Which tense for a general finding?",
+    "source": "ad36987b"
+  },
+  "c1-36-academic-style/support/8/explanation": {
+    "text": "What we did in the past: Präteritum.",
+    "source": "71007b84"
+  },
+  "c1-36-academic-style/support/8/translation": {
+    "text": "In 2015 the team analysed 300 letters.",
+    "source": "dfa37e4c"
+  },
+  "c1-36-academic-style/support/9/explanation": {
+    "text": "A general finding: the present.",
+    "source": "3c3801c4"
+  },
+  "c1-36-academic-style/support/9/translation": {
+    "text": "The 2018 study comes to a clear conclusion: coffee doesn’t make you stupid.",
+    "source": "5899df7b"
+  },
+  "c1-36-academic-style/title": {
+    "text": "The style of academic texts",
+    "source": "65cb511c"
+  },
+  "word/analysieren/exampleTranslation": {
+    "text": "We want to analyse the text closely.",
+    "source": "bc5b6a14"
+  },
+  "word/analysieren/meaning": {
+    "text": "to analyse",
+    "source": "37000a6f"
+  },
+  "word/beruhen/exampleTranslation": {
+    "text": "Much of this is probably due to chance.",
+    "source": "3a3852d7"
+  },
+  "word/beruhen/meaning": {
+    "text": "to be based (on)",
+    "source": "c0d95ffd"
+  },
+  "word/darlegen/exampleTranslation": {
+    "text": "Can you briefly set out your reasons?",
+    "source": "a348ba5e"
+  },
+  "word/darlegen/meaning": {
+    "text": "to set out (in detail)",
+    "source": "8301dd99"
+  },
+  "word/der Forschungsstand/exampleTranslation": {
+    "text": "The book sums up the state of research.",
+    "source": "793f323c"
+  },
+  "word/der Forschungsstand/meaning": {
+    "text": "the state of research",
+    "source": "7fe3859f"
+  },
+  "word/die Analyse/exampleTranslation": {
+    "text": "The analysis of the data took a year.",
+    "source": "b400756c"
+  },
+  "word/die Analyse/meaning": {
+    "text": "the analysis",
+    "source": "7e7b0fef"
+  },
+  "word/die Darlegung/exampleTranslation": {
+    "text": "His explanation was clear and logical.",
+    "source": "8e87149f"
+  },
+  "word/die Darlegung/meaning": {
+    "text": "the explanation, the account",
+    "source": "7e58cdfb"
+  },
+  "word/die Empirie/exampleTranslation": {
+    "text": "Theory and empirical research belong together.",
+    "source": "3ea3b3fe"
+  },
+  "word/die Empirie/meaning": {
+    "text": "the empirical research",
+    "source": "4f2fef4c"
+  },
+  "word/die Forschungslücke/exampleTranslation": {
+    "text": "This study closes a research gap.",
+    "source": "8e2513d8"
+  },
+  "word/die Forschungslücke/meaning": {
+    "text": "the research gap",
+    "source": "f964e60f"
+  },
+  "word/die Fragestellung/exampleTranslation": {
+    "text": "A clear research question comes first.",
+    "source": "e38253bb"
+  },
+  "word/die Fragestellung/meaning": {
+    "text": "the research question",
+    "source": "9c33c154"
+  },
+  "word/die Methode/exampleTranslation": {
+    "text": "This method is simple but precise.",
+    "source": "078c3da2"
+  },
+  "word/die Methode/meaning": {
+    "text": "the method",
+    "source": "19126098"
+  },
+  "word/die Methodik/exampleTranslation": {
+    "text": "The methodology is explained in the second chapter.",
+    "source": "d5fe64f1"
+  },
+  "word/die Methodik/meaning": {
+    "text": "the methodology",
+    "source": "a258f512"
+  },
+  "word/die Variable/exampleTranslation": {
+    "text": "Age is the most important variable here.",
+    "source": "ce0f0546"
+  },
+  "word/die Variable/meaning": {
+    "text": "the variable",
+    "source": "ba298ec0"
+  },
+  "word/die Versuchsperson/exampleTranslation": {
+    "text": "Each test subject received ten euros.",
+    "source": "97088917"
+  },
+  "word/die Versuchsperson/meaning": {
+    "text": "the test subject",
+    "source": "bee9cfd4"
+  },
+  "word/empirisch/exampleTranslation": {
+    "text": "This question can only be settled empirically.",
+    "source": "cd66ca49"
+  },
+  "word/empirisch/meaning": {
+    "text": "empirical, empirically",
+    "source": "e1e75607"
+  },
+  "word/methodisch/exampleTranslation": {
+    "text": "The paper is methodologically sound.",
+    "source": "a82b29a7"
+  },
+  "word/methodisch/meaning": {
+    "text": "methodical, methodologically",
+    "source": "25e66ac7"
+  }
+}

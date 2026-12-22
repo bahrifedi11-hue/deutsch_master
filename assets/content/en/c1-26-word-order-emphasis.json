@@ -1,0 +1,434 @@
+{
+  "c1-26-word-order-emphasis/examples/0/translation": {
+    "text": "That’s exactly the word I was looking for.",
+    "source": "8323724f"
+  },
+  "c1-26-word-order-emphasis/examples/1/translation": {
+    "text": "As for the future, I’m optimistic.",
+    "source": "de1ee25b"
+  },
+  "c1-26-word-order-emphasis/examples/2/translation": {
+    "text": "It’s the little things that count.",
+    "source": "bf831f0d"
+  },
+  "c1-26-word-order-emphasis/examples/3/translation": {
+    "text": "A day couldn’t start better.",
+    "source": "25282e09"
+  },
+  "c1-26-word-order-emphasis/examples/4/translation": {
+    "text": "Which of us has never told a lie?",
+    "source": "71b1f415"
+  },
+  "c1-26-word-order-emphasis/exercises/0/explanation": {
+    "text": "The fixed phrase: [[was … betrifft]].",
+    "source": "f82f51bd"
+  },
+  "c1-26-word-order-emphasis/exercises/0/translation": {
+    "text": "As far as the costs are concerned, there is good news.",
+    "source": "374bbddd"
+  },
+  "c1-26-word-order-emphasis/exercises/1/explanation": {
+    "text": "The relative pronoun goes with [[der Nachbar]] and is the subject: [[der]].",
+    "source": "0d82b021"
+  },
+  "c1-26-word-order-emphasis/exercises/1/translation": {
+    "text": "It was the neighbour who called the police.",
+    "source": "c60c01ec"
+  },
+  "c1-26-word-order-emphasis/exercises/2/answer": {
+    "text": "when I’m going",
+    "source": "f87a3b7d"
+  },
+  "c1-26-word-order-emphasis/exercises/2/distractors/0": {
+    "text": "who is going",
+    "source": "3e1206f6"
+  },
+  "c1-26-word-order-emphasis/exercises/2/distractors/1": {
+    "text": "how I’m going",
+    "source": "7cd28cf4"
+  },
+  "c1-26-word-order-emphasis/exercises/2/explanation": {
+    "text": "The first position is for the time: [[morgen]].",
+    "source": "7f0da63f"
+  },
+  "c1-26-word-order-emphasis/exercises/2/prompt": {
+    "text": "What does this sentence stress?",
+    "source": "def6d7e5"
+  },
+  "c1-26-word-order-emphasis/exercises/3/explanation": {
+    "text": "The object in first position for emphasis, then the verb, then the subject.",
+    "source": "e0c7c154"
+  },
+  "c1-26-word-order-emphasis/exercises/3/translation": {
+    "text": "I’ve already seen this film.",
+    "source": "268d9f1d"
+  },
+  "c1-26-word-order-emphasis/exercises/4/explanation": {
+    "text": "[[was mich betrifft]] = as for me.",
+    "source": "87ff2092"
+  },
+  "c1-26-word-order-emphasis/exercises/4/prompt": {
+    "text": "Complete with a verb: [[Was mich ___, habe ich keine Fragen mehr.]] (as for me)",
+    "source": "73b3ab1d"
+  },
+  "c1-26-word-order-emphasis/quiz/0/translation": {
+    "text": "As for the food, everything was perfect.",
+    "source": "c93797bc"
+  },
+  "c1-26-word-order-emphasis/quiz/1/translation": {
+    "text": "It’s the children who suffer most.",
+    "source": "ee43b23b"
+  },
+  "c1-26-word-order-emphasis/quiz/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-26-word-order-emphasis/quiz/3/prompt": {
+    "text": "Which sentence answers the question “Who did he give the book to?”",
+    "source": "b2d1c82b"
+  },
+  "c1-26-word-order-emphasis/quiz/4/prompt": {
+    "text": "Which sentence is a rhetorical question?",
+    "source": "55377dfc"
+  },
+  "c1-26-word-order-emphasis/sections/0/body": {
+    "text": "At the beginning we put what is known or what we want to stress. The verb stays second:",
+    "source": "ae5d1aea"
+  },
+  "c1-26-word-order-emphasis/sections/0/phrases/0/translation": {
+    "text": "I’ll never make this mistake again.",
+    "source": "8281dbae"
+  },
+  "c1-26-word-order-emphasis/sections/0/phrases/1/translation": {
+    "text": "Nobody told me that.",
+    "source": "7ce61b1d"
+  },
+  "c1-26-word-order-emphasis/sections/0/title": {
+    "text": "The first position",
+    "source": "652cd5f6"
+  },
+  "c1-26-word-order-emphasis/sections/1/body": {
+    "text": "[[was … betrifft, …]] “as for …”, and [[es ist / war …, der / die / das …]] “it is … who …”:",
+    "source": "a31e836c"
+  },
+  "c1-26-word-order-emphasis/sections/1/phrases/0/translation": {
+    "text": "As far as the price is concerned, we agree.",
+    "source": "57e73807"
+  },
+  "c1-26-word-order-emphasis/sections/1/phrases/1/translation": {
+    "text": "It was my sister who phoned.",
+    "source": "520030a0"
+  },
+  "c1-26-word-order-emphasis/sections/1/title": {
+    "text": "Highlighting one part",
+    "source": "c374ea83"
+  },
+  "c1-26-word-order-emphasis/sections/2/body": {
+    "text": "What is known comes early, and the new information at the end of the middle field:",
+    "source": "ff16c17f"
+  },
+  "c1-26-word-order-emphasis/sections/2/phrases/0/translation": {
+    "text": "He gave his daughter a horse. (new: a horse)",
+    "source": "0f4618dc"
+  },
+  "c1-26-word-order-emphasis/sections/2/phrases/1/translation": {
+    "text": "He gave the horse to his daughter. (new: to whom)",
+    "source": "ab9aea2e"
+  },
+  "c1-26-word-order-emphasis/sections/2/title": {
+    "text": "The important part at the end",
+    "source": "016fbd8b"
+  },
+  "c1-26-word-order-emphasis/sections/3/body": {
+    "text": "Repetition, the rhetorical question and three parts in a row:",
+    "source": "7714a844"
+  },
+  "c1-26-word-order-emphasis/sections/3/phrases/0/translation": {
+    "text": "We need courage, we need patience, we need each other.",
+    "source": "de5fecfb"
+  },
+  "c1-26-word-order-emphasis/sections/3/title": {
+    "text": "The speaker’s tools",
+    "source": "cf9ebb49"
+  },
+  "c1-26-word-order-emphasis/support/0/explanation": {
+    "text": "The verb at the end of the subordinate clause: [[betrifft]].",
+    "source": "d337f613"
+  },
+  "c1-26-word-order-emphasis/support/0/translation": {
+    "text": "As far as school is concerned, she has no problems.",
+    "source": "0f2fd846"
+  },
+  "c1-26-word-order-emphasis/support/1/explanation": {
+    "text": "The same meaning: [[was … betrifft]] + Akkusativ.",
+    "source": "346131f0"
+  },
+  "c1-26-word-order-emphasis/support/1/prompt": {
+    "text": "Complete with one word: [[___ den Termin betrifft, rufe ich Sie an.]]",
+    "source": "0920ac9d"
+  },
+  "c1-26-word-order-emphasis/support/10/explanation": {
+    "text": "The new part [[eine Rose]] is at the end.",
+    "source": "1c1b03b6"
+  },
+  "c1-26-word-order-emphasis/support/10/prompt": {
+    "text": "Which sentence answers the question “What did he give his mother?”",
+    "source": "cf327be7"
+  },
+  "c1-26-word-order-emphasis/support/11/answer": {
+    "text": "a rhetorical question that expects no answer",
+    "source": "b7b4e755"
+  },
+  "c1-26-word-order-emphasis/support/11/distractors/0": {
+    "text": "a question to get information",
+    "source": "80e53e24"
+  },
+  "c1-26-word-order-emphasis/support/11/distractors/1": {
+    "text": "a command",
+    "source": "99722e19"
+  },
+  "c1-26-word-order-emphasis/support/11/explanation": {
+    "text": "The answer is known: everyone wants to be.",
+    "source": "2d7186de"
+  },
+  "c1-26-word-order-emphasis/support/11/prompt": {
+    "text": "Which rhetorical device is used here?",
+    "source": "b6891685"
+  },
+  "c1-26-word-order-emphasis/support/12/answer": {
+    "text": "three parts with repetition",
+    "source": "44ae862f"
+  },
+  "c1-26-word-order-emphasis/support/12/distractors/0": {
+    "text": "a rhetorical question",
+    "source": "8f218efd"
+  },
+  "c1-26-word-order-emphasis/support/12/distractors/1": {
+    "text": "a comparison",
+    "source": "a8322ad6"
+  },
+  "c1-26-word-order-emphasis/support/12/explanation": {
+    "text": "Repetition makes the effect stronger.",
+    "source": "276717d1"
+  },
+  "c1-26-word-order-emphasis/support/12/prompt": {
+    "text": "Which rhetorical device is used here?",
+    "source": "b6891685"
+  },
+  "c1-26-word-order-emphasis/support/13/explanation": {
+    "text": "We repeat the same word three times.",
+    "source": "a111a435"
+  },
+  "c1-26-word-order-emphasis/support/13/translation": {
+    "text": "More pay, more time, more respect: that’s what we demand!",
+    "source": "6271745d"
+  },
+  "c1-26-word-order-emphasis/support/14/explanation": {
+    "text": "The speaker answers the question and doesn’t wait for a reply.",
+    "source": "573c388e"
+  },
+  "c1-26-word-order-emphasis/support/14/prompt": {
+    "text": "Which sentence is a rhetorical question?",
+    "source": "55377dfc"
+  },
+  "c1-26-word-order-emphasis/support/2/explanation": {
+    "text": "The subordinate clause first, then the verb [[bin]].",
+    "source": "9145877b"
+  },
+  "c1-26-word-order-emphasis/support/2/translation": {
+    "text": "As for me, I’m satisfied.",
+    "source": "2c9aded6"
+  },
+  "c1-26-word-order-emphasis/support/3/explanation": {
+    "text": "The relative pronoun is the subject and goes with [[der Ton]].",
+    "source": "7adac927"
+  },
+  "c1-26-word-order-emphasis/support/3/translation": {
+    "text": "It’s the tone that bothers me.",
+    "source": "a221d7e8"
+  },
+  "c1-26-word-order-emphasis/support/4/explanation": {
+    "text": "Highlighting: [[es war …, der …]]",
+    "source": "b71bb121"
+  },
+  "c1-26-word-order-emphasis/support/4/prompt": {
+    "text": "Complete with one word: [[___ war mein Vater, der das Haus gebaut hat.]]",
+    "source": "917bf8c9"
+  },
+  "c1-26-word-order-emphasis/support/5/answer": {
+    "text": "Tom and no one else",
+    "source": "ed238c42"
+  },
+  "c1-26-word-order-emphasis/support/5/distractors/0": {
+    "text": "the door and nothing else",
+    "source": "00c3ddca"
+  },
+  "c1-26-word-order-emphasis/support/5/distractors/1": {
+    "text": "when the door was opened",
+    "source": "48bf0c5b"
+  },
+  "c1-26-word-order-emphasis/support/5/explanation": {
+    "text": "[[es war …, der]] highlights the person.",
+    "source": "230d4de0"
+  },
+  "c1-26-word-order-emphasis/support/5/prompt": {
+    "text": "What does the sentence stress?",
+    "source": "d554d60d"
+  },
+  "c1-26-word-order-emphasis/support/6/explanation": {
+    "text": "The object at the front stays in the Akkusativ, and the verb is second.",
+    "source": "ff92475e"
+  },
+  "c1-26-word-order-emphasis/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-26-word-order-emphasis/support/7/explanation": {
+    "text": "[[sagen]] with the Dativ: [[mir]] at the beginning for emphasis.",
+    "source": "7ac83bc1"
+  },
+  "c1-26-word-order-emphasis/support/7/translation": {
+    "text": "He told me nothing, only his brother.",
+    "source": "66deb5fa"
+  },
+  "c1-26-word-order-emphasis/support/8/explanation": {
+    "text": "The object first, then [[werde]], then the subject.",
+    "source": "bae813da"
+  },
+  "c1-26-word-order-emphasis/support/8/translation": {
+    "text": "I’ll never forget this city.",
+    "source": "01f4d80f"
+  },
+  "c1-26-word-order-emphasis/support/9/explanation": {
+    "text": "The new information is at the end of the middle field.",
+    "source": "f18af3ed"
+  },
+  "c1-26-word-order-emphasis/support/9/prompt": {
+    "text": "Which part is the important new information?",
+    "source": "81969a39"
+  },
+  "c1-26-word-order-emphasis/title": {
+    "text": "Word order and emphasis",
+    "source": "cf54f963"
+  },
+  "word/appellieren/exampleTranslation": {
+    "text": "We appeal to your good sense.",
+    "source": "ced95d69"
+  },
+  "word/appellieren/meaning": {
+    "text": "to appeal",
+    "source": "a9405ab9"
+  },
+  "word/das Charisma/exampleTranslation": {
+    "text": "The old politician had a lot of charisma.",
+    "source": "21a2ae85"
+  },
+  "word/das Charisma/meaning": {
+    "text": "the charisma",
+    "source": "ca8d3074"
+  },
+  "word/das Plädoyer/exampleTranslation": {
+    "text": "The lawyer’s closing speech lasted two hours.",
+    "source": "d2771810"
+  },
+  "word/das Plädoyer/meaning": {
+    "text": "the closing speech (in court), the plea",
+    "source": "6a8197bd"
+  },
+  "word/der Appell/exampleTranslation": {
+    "text": "His appeal to young people was short.",
+    "source": "97ac639a"
+  },
+  "word/der Appell/meaning": {
+    "text": "the appeal, the call",
+    "source": "72d12c64"
+  },
+  "word/der Redner/exampleTranslation": {
+    "text": "The speaker pauses briefly.",
+    "source": "b2b1946b"
+  },
+  "word/der Redner/meaning": {
+    "text": "the speaker (male)",
+    "source": "89d006b1"
+  },
+  "word/die Eloquenz/exampleTranslation": {
+    "text": "She impresses everyone with her eloquence.",
+    "source": "1fb2d9a0"
+  },
+  "word/die Eloquenz/meaning": {
+    "text": "the eloquence",
+    "source": "d7c9f059"
+  },
+  "word/die Redewendung/exampleTranslation": {
+    "text": "This idiom comes from seafaring.",
+    "source": "bf13c434"
+  },
+  "word/die Redewendung/meaning": {
+    "text": "the idiom, the turn of phrase",
+    "source": "12d13dbe"
+  },
+  "word/die Rednerin/exampleTranslation": {
+    "text": "The speaker looks at the audience.",
+    "source": "796b5ab4"
+  },
+  "word/die Rednerin/meaning": {
+    "text": "the speaker (female)",
+    "source": "e33398c6"
+  },
+  "word/die Rhetorik/exampleTranslation": {
+    "text": "In the past they learned rhetoric at school.",
+    "source": "899a16f1"
+  },
+  "word/die Rhetorik/meaning": {
+    "text": "the rhetoric",
+    "source": "2c59a9ab"
+  },
+  "word/die Wortwahl/exampleTranslation": {
+    "text": "Watch your choice of words!",
+    "source": "ee198e9c"
+  },
+  "word/die Wortwahl/meaning": {
+    "text": "the choice of words",
+    "source": "f4a64f0f"
+  },
+  "word/die Überzeugungskraft/exampleTranslation": {
+    "text": "Her powers of persuasion are enormous.",
+    "source": "451daa63"
+  },
+  "word/die Überzeugungskraft/meaning": {
+    "text": "the power of persuasion",
+    "source": "3e171a6e"
+  },
+  "word/mitreißend/exampleTranslation": {
+    "text": "The music was simply thrilling.",
+    "source": "df0cedf1"
+  },
+  "word/mitreißend/meaning": {
+    "text": "rousing, thrilling",
+    "source": "8351b823"
+  },
+  "word/plädieren/exampleTranslation": {
+    "text": "Many people argue for a ban.",
+    "source": "843babf8"
+  },
+  "word/plädieren/meaning": {
+    "text": "to argue for, to plead for",
+    "source": "540adfd7"
+  },
+  "word/rhetorisch/exampleTranslation": {
+    "text": "That was only meant rhetorically.",
+    "source": "32122faf"
+  },
+  "word/rhetorisch/meaning": {
+    "text": "rhetorical, rhetorically",
+    "source": "9ed1c910"
+  },
+  "word/wortgewandt/exampleTranslation": {
+    "text": "He is young but very articulate.",
+    "source": "a8193ae6"
+  },
+  "word/wortgewandt/meaning": {
+    "text": "articulate",
+    "source": "acae3b34"
+  }
+}

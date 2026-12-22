@@ -1,0 +1,394 @@
+{
+  "c1-05-text-connectors/examples/0/translation": {
+    "text": "He is the only witness and therefore especially important.",
+    "source": "0981066f"
+  },
+  "c1-05-text-connectors/examples/1/translation": {
+    "text": "The proposal is expensive; nonetheless it deserves attention.",
+    "source": "d01aedee"
+  },
+  "c1-05-text-connectors/examples/2/translation": {
+    "text": "Furthermore, the author demands more money for schools.",
+    "source": "08356e4d"
+  },
+  "c1-05-text-connectors/examples/3/translation": {
+    "text": "Reference should also be made to the guest article on page three.",
+    "source": "ee680105"
+  },
+  "c1-05-text-connectors/examples/4/translation": {
+    "text": "Many talk about saving; spending, however, is rising.",
+    "source": "a89e250c"
+  },
+  "c1-05-text-connectors/exercises/0/explanation": {
+    "text": "The lack of snow is the cause and the cancellation is the result: [[infolgedessen]].",
+    "source": "4fa70a36"
+  },
+  "c1-05-text-connectors/exercises/0/translation": {
+    "text": "There was no snow. As a result the race was cancelled.",
+    "source": "289e856e"
+  },
+  "c1-05-text-connectors/exercises/1/explanation": {
+    "text": "An unexpected result: [[gleichwohl]].",
+    "source": "a210dc9d"
+  },
+  "c1-05-text-connectors/exercises/1/translation": {
+    "text": "The book is difficult. Nevertheless it sells well.",
+    "source": "9187c415"
+  },
+  "c1-05-text-connectors/exercises/2/explanation": {
+    "text": "[[somit]] is an adverb in first position: the verb comes straight after.",
+    "source": "6e3cabcf"
+  },
+  "c1-05-text-connectors/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-05-text-connectors/exercises/3/explanation": {
+    "text": "With a friend the style is simple: [[trotzdem]].",
+    "source": "31222d36"
+  },
+  "c1-05-text-connectors/exercises/3/prompt": {
+    "text": "Which word suits a letter to a friend?",
+    "source": "ce892c18"
+  },
+  "c1-05-text-connectors/exercises/4/explanation": {
+    "text": "[[überdies]] first, then the verb [[fehlt]].",
+    "source": "54649d40"
+  },
+  "c1-05-text-connectors/exercises/4/translation": {
+    "text": "Moreover there is a lack of good teachers.",
+    "source": "7a58dd96"
+  },
+  "c1-05-text-connectors/quiz/0/translation": {
+    "text": "Both angles are equal, and thus the sides are equal too.",
+    "source": "9e922293"
+  },
+  "c1-05-text-connectors/quiz/1/translation": {
+    "text": "Everyone advised him against it. Nonetheless he bought the ship.",
+    "source": "8eaa96c9"
+  },
+  "c1-05-text-connectors/quiz/2/translation": {
+    "text": "The flat is bright and big, and moreover it’s central.",
+    "source": "a833078d"
+  },
+  "c1-05-text-connectors/quiz/3/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-05-text-connectors/quiz/4/prompt": {
+    "text": "Which sentence has an elevated style (for a newspaper commentary)?",
+    "source": "e44d97e1"
+  },
+  "c1-05-text-connectors/sections/0/body": {
+    "text": "[[mithin]], [[somit]] and [[infolgedessen]] = consequently. They are adverbs, not conjunctions: if they come first, the verb follows straight after:",
+    "source": "7c3c2b66"
+  },
+  "c1-05-text-connectors/sections/0/phrases/0/translation": {
+    "text": "The figures are wrong, and thus so is the conclusion.",
+    "source": "fde70803"
+  },
+  "c1-05-text-connectors/sections/0/phrases/1/translation": {
+    "text": "The river burst its banks. As a result the road was closed.",
+    "source": "ccf321a8"
+  },
+  "c1-05-text-connectors/sections/0/title": {
+    "text": "Result",
+    "source": "442e26d4"
+  },
+  "c1-05-text-connectors/sections/1/body": {
+    "text": "[[gleichwohl]] and [[nichtsdestotrotz]] = nevertheless, and [[indes]] = however:",
+    "source": "1fa661a3"
+  },
+  "c1-05-text-connectors/sections/1/phrases/0/translation": {
+    "text": "The film is long. Nevertheless it is never boring.",
+    "source": "75349319"
+  },
+  "c1-05-text-connectors/sections/1/phrases/1/translation": {
+    "text": "The critics praised it. The public, however, stayed at home.",
+    "source": "a2a45cbd"
+  },
+  "c1-05-text-connectors/sections/1/title": {
+    "text": "Contrast",
+    "source": "18a93f04"
+  },
+  "c1-05-text-connectors/sections/2/body": {
+    "text": "[[überdies]], [[des Weiteren]] and [[ferner]] = furthermore:",
+    "source": "f24a77fa"
+  },
+  "c1-05-text-connectors/sections/2/phrases/0/translation": {
+    "text": "The device is expensive, and moreover it’s heavy.",
+    "source": "e534e029"
+  },
+  "c1-05-text-connectors/sections/2/title": {
+    "text": "Adding",
+    "source": "fc9b40a0"
+  },
+  "c1-05-text-connectors/sections/3/body": {
+    "text": "These words are for articles, commentaries and formal texts. With a friend we say [[also]], [[trotzdem]] and [[außerdem]]:",
+    "source": "f6c492db"
+  },
+  "c1-05-text-connectors/sections/3/phrases/0/translation": {
+    "text": "I’m tired, but I’m coming anyway.",
+    "source": "98444b2c"
+  },
+  "c1-05-text-connectors/sections/3/title": {
+    "text": "Register",
+    "source": "4297df03"
+  },
+  "c1-05-text-connectors/support/0/explanation": {
+    "text": "[[somit]] = thus, consequently.",
+    "source": "b6ce7172"
+  },
+  "c1-05-text-connectors/support/0/prompt": {
+    "text": "Complete with a word that means “thus” and starts with [[s]]: [[Er ist 17 und ___ noch nicht volljährig.]]",
+    "source": "c18dd5f2"
+  },
+  "c1-05-text-connectors/support/1/explanation": {
+    "text": "A logical result: [[mithin]].",
+    "source": "7e410c8a"
+  },
+  "c1-05-text-connectors/support/1/translation": {
+    "text": "The witness is silent, and hence the final piece of evidence is missing.",
+    "source": "d948026a"
+  },
+  "c1-05-text-connectors/support/10/explanation": {
+    "text": "[[indes]] can come in the middle of the sentence after the verb.",
+    "source": "ffe1732b"
+  },
+  "c1-05-text-connectors/support/10/translation": {
+    "text": "The author, however, has no evidence.",
+    "source": "c542cfe2"
+  },
+  "c1-05-text-connectors/support/11/explanation": {
+    "text": "After [[des Weiteren]] the conjugated verb is in second position.",
+    "source": "be483ceb"
+  },
+  "c1-05-text-connectors/support/11/translation": {
+    "text": "Furthermore, the company is looking for new staff.",
+    "source": "ca345235"
+  },
+  "c1-05-text-connectors/support/12/explanation": {
+    "text": "In everyday speech: [[außerdem]].",
+    "source": "61cdfd60"
+  },
+  "c1-05-text-connectors/support/12/prompt": {
+    "text": "Which word suits an ordinary chat with the neighbours?",
+    "source": "896d7ad6"
+  },
+  "c1-05-text-connectors/support/13/explanation": {
+    "text": "[[mithin]] = [[also]] in elevated language.",
+    "source": "c7f79ffc"
+  },
+  "c1-05-text-connectors/support/13/prompt": {
+    "text": "Which elevated word corresponds to [[also]]?",
+    "source": "484aa771"
+  },
+  "c1-05-text-connectors/support/14/explanation": {
+    "text": "The same meaning (adding) in formal style: [[ferner]].",
+    "source": "22585f38"
+  },
+  "c1-05-text-connectors/support/14/translation": {
+    "text": "In a contract you often find “ferner” instead of “außerdem”.",
+    "source": "59d4fcd3"
+  },
+  "c1-05-text-connectors/support/2/explanation": {
+    "text": "[[infolgedessen]] introduces the result.",
+    "source": "63f73a52"
+  },
+  "c1-05-text-connectors/support/2/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-05-text-connectors/support/3/explanation": {
+    "text": "The opposite of what we expect: [[nichtsdestotrotz]].",
+    "source": "34bfa561"
+  },
+  "c1-05-text-connectors/support/3/translation": {
+    "text": "The soup was cold; nonetheless he ate it all.",
+    "source": "4662e577"
+  },
+  "c1-05-text-connectors/support/4/answer": {
+    "text": "the parents were enthusiastic, the children weren’t",
+    "source": "a3dd29b1"
+  },
+  "c1-05-text-connectors/support/4/distractors/0": {
+    "text": "the parents and the children were enthusiastic",
+    "source": "91c78ac4"
+  },
+  "c1-05-text-connectors/support/4/distractors/1": {
+    "text": "nobody was enthusiastic",
+    "source": "2e0eb688"
+  },
+  "c1-05-text-connectors/support/4/explanation": {
+    "text": "[[indes]] contrasts two sides.",
+    "source": "41d2e545"
+  },
+  "c1-05-text-connectors/support/4/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-05-text-connectors/support/5/explanation": {
+    "text": "[[gleichwohl]] first, then the verb, then the subject.",
+    "source": "01b64a78"
+  },
+  "c1-05-text-connectors/support/5/translation": {
+    "text": "Nevertheless she stayed until the end.",
+    "source": "7e3e3f43"
+  },
+  "c1-05-text-connectors/support/6/explanation": {
+    "text": "The phrase [[des Weiteren]] with a capital W.",
+    "source": "36a7be26"
+  },
+  "c1-05-text-connectors/support/6/prompt": {
+    "text": "Complete with one word: [[Des ___ möchten wir auf die Kosten hinweisen.]] (furthermore)",
+    "source": "53001280"
+  },
+  "c1-05-text-connectors/support/7/explanation": {
+    "text": "One more point in the list: [[ferner]].",
+    "source": "7d0ed705"
+  },
+  "c1-05-text-connectors/support/7/translation": {
+    "text": "The author criticises the schools. He also calls for smaller classes.",
+    "source": "10402d77"
+  },
+  "c1-05-text-connectors/support/8/explanation": {
+    "text": "[[gleichwohl]] is for contrast: “nevertheless”.",
+    "source": "b2ec362f"
+  },
+  "c1-05-text-connectors/support/8/prompt": {
+    "text": "Which word does not add something?",
+    "source": "c038ea79"
+  },
+  "c1-05-text-connectors/support/9/explanation": {
+    "text": "[[infolgedessen]] is an adverb: the verb comes straight after.",
+    "source": "654b9a89"
+  },
+  "c1-05-text-connectors/support/9/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-05-text-connectors/title": {
+    "text": "Elevated connectors: mithin, indes and gleichwohl",
+    "source": "5906a61a"
+  },
+  "word/das Feuilleton/exampleTranslation": {
+    "text": "The arts section has texts about art and theatre.",
+    "source": "0649adf4"
+  },
+  "word/das Feuilleton/meaning": {
+    "text": "the arts section (of a newspaper)",
+    "source": "56897bac"
+  },
+  "word/der Gastbeitrag/exampleTranslation": {
+    "text": "A doctor wrote the guest article.",
+    "source": "73ea8204"
+  },
+  "word/der Gastbeitrag/meaning": {
+    "text": "the guest article",
+    "source": "ca7793c6"
+  },
+  "word/der Kolumnist/exampleTranslation": {
+    "text": "The columnist writes about politics every Saturday.",
+    "source": "dd1a919d"
+  },
+  "word/der Kolumnist/meaning": {
+    "text": "the columnist (male)",
+    "source": "9b1b34a3"
+  },
+  "word/des Weiteren/exampleTranslation": {
+    "text": "Furthermore, we need more staff.",
+    "source": "ae12fd6c"
+  },
+  "word/des Weiteren/meaning": {
+    "text": "furthermore",
+    "source": "1013a1e5"
+  },
+  "word/die Glosse/exampleTranslation": {
+    "text": "His satirical piece about the weather was very funny.",
+    "source": "c35a8890"
+  },
+  "word/die Glosse/meaning": {
+    "text": "the satirical commentary",
+    "source": "8a4b0303"
+  },
+  "word/die Kolumnistin/exampleTranslation": {
+    "text": "The columnist gets a lot of readers’ letters.",
+    "source": "370b12bb"
+  },
+  "word/die Kolumnistin/meaning": {
+    "text": "the columnist (female)",
+    "source": "4b75d4ba"
+  },
+  "word/ferner/exampleTranslation": {
+    "text": "It also includes two gardens.",
+    "source": "08128093"
+  },
+  "word/ferner/meaning": {
+    "text": "in addition, also (in a list)",
+    "source": "0f37cc62"
+  },
+  "word/gleichwohl/exampleTranslation": {
+    "text": "It was dangerous; nevertheless he went on.",
+    "source": "efefef70"
+  },
+  "word/gleichwohl/meaning": {
+    "text": "nevertheless (formal)",
+    "source": "09d55a70"
+  },
+  "word/indes/exampleTranslation": {
+    "text": "She talked a lot; he, however, was silent.",
+    "source": "473e74dc"
+  },
+  "word/indes/meaning": {
+    "text": "however, meanwhile",
+    "source": "59d4cb1e"
+  },
+  "word/infolgedessen/exampleTranslation": {
+    "text": "As a result the plant had to close.",
+    "source": "4823b395"
+  },
+  "word/infolgedessen/meaning": {
+    "text": "as a result",
+    "source": "818207eb"
+  },
+  "word/mithin/exampleTranslation": {
+    "text": "He is the oldest and hence the boss.",
+    "source": "778364eb"
+  },
+  "word/mithin/meaning": {
+    "text": "hence, consequently (formal)",
+    "source": "5c66a7d7"
+  },
+  "word/nichtsdestotrotz/exampleTranslation": {
+    "text": "Nonetheless we learned a lot.",
+    "source": "e8a9b94e"
+  },
+  "word/nichtsdestotrotz/meaning": {
+    "text": "nonetheless",
+    "source": "52545443"
+  },
+  "word/pointiert/exampleTranslation": {
+    "text": "Her comment was short and incisive.",
+    "source": "3f6034da"
+  },
+  "word/pointiert/meaning": {
+    "text": "pointed, incisive",
+    "source": "803bb335"
+  },
+  "word/somit/exampleTranslation": {
+    "text": "Thus the task is solved.",
+    "source": "55d66635"
+  },
+  "word/somit/meaning": {
+    "text": "thus",
+    "source": "64b95196"
+  },
+  "word/überdies/exampleTranslation": {
+    "text": "The hotel is noisy and moreover dirty.",
+    "source": "0286edde"
+  },
+  "word/überdies/meaning": {
+    "text": "moreover",
+    "source": "9303ae91"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "c1-35-politeness-conflict/examples/0/translation": {
+    "text": "I would like us to talk more openly.",
+    "source": "c22af01e"
+  },
+  "c1-35-politeness-conflict/examples/1/translation": {
+    "text": "That turned out well, only the introduction is still a bit long.",
+    "source": "ccce0c29"
+  },
+  "c1-35-politeness-conflict/examples/2/translation": {
+    "text": "I understand why you’re annoyed.",
+    "source": "62843f62"
+  },
+  "c1-35-politeness-conflict/examples/3/translation": {
+    "text": "Perhaps we’ll find a way that everyone can live with.",
+    "source": "6eb80708"
+  },
+  "c1-35-politeness-conflict/examples/4/translation": {
+    "text": "I hadn’t seen it that way before.",
+    "source": "b9616515"
+  },
+  "c1-35-politeness-conflict/exercises/0/explanation": {
+    "text": "We talk about our feelings, without blame and without [[immer]].",
+    "source": "4910e777"
+  },
+  "c1-35-politeness-conflict/exercises/0/prompt": {
+    "text": "Which sentence is an “I” message?",
+    "source": "b37b442a"
+  },
+  "c1-35-politeness-conflict/exercises/1/explanation": {
+    "text": "[[den Eindruck haben, dass]] = I have the impression.",
+    "source": "5972f4b8"
+  },
+  "c1-35-politeness-conflict/exercises/1/translation": {
+    "text": "I have the feeling that something is wrong.",
+    "source": "9082c907"
+  },
+  "c1-35-politeness-conflict/exercises/2/answer": {
+    "text": "a suggestion for the future",
+    "source": "9fcea0cf"
+  },
+  "c1-35-politeness-conflict/exercises/2/distractors/0": {
+    "text": "a new accusation",
+    "source": "fb0fb6b2"
+  },
+  "c1-35-politeness-conflict/exercises/2/distractors/1": {
+    "text": "a punishment",
+    "source": "b15b5fc4"
+  },
+  "c1-35-politeness-conflict/exercises/2/explanation": {
+    "text": "Observation, then effect; the suggestion is still missing.",
+    "source": "47764239"
+  },
+  "c1-35-politeness-conflict/exercises/2/prompt": {
+    "text": "Which step is missing?",
+    "source": "700978d0"
+  },
+  "c1-35-politeness-conflict/exercises/3/explanation": {
+    "text": "[[mir ist aufgefallen, dass]] = I’ve noticed that.",
+    "source": "60869462"
+  },
+  "c1-35-politeness-conflict/exercises/3/translation": {
+    "text": "I’ve noticed that some data is missing.",
+    "source": "20c06623"
+  },
+  "c1-35-politeness-conflict/exercises/4/explanation": {
+    "text": "A fixed phrase for accepting criticism: [[da ist etwas dran]].",
+    "source": "7997d781"
+  },
+  "c1-35-politeness-conflict/exercises/4/prompt": {
+    "text": "Complete with one word: [[Da ist etwas ___.]] (there’s something in that)",
+    "source": "5a139387"
+  },
+  "c1-35-politeness-conflict/quiz/0/prompt": {
+    "text": "Which sentence is better with a colleague who is late?",
+    "source": "cc0082ea"
+  },
+  "c1-35-politeness-conflict/quiz/1/prompt": {
+    "text": "Which sentence describes the effect?",
+    "source": "fe3df278"
+  },
+  "c1-35-politeness-conflict/quiz/2/translation": {
+    "text": "Thanks for the tip; I’ll gladly take it on board.",
+    "source": "1e89d063"
+  },
+  "c1-35-politeness-conflict/quiz/3/prompt": {
+    "text": "Which sentence lets everyone save face?",
+    "source": "c9d6d46a"
+  },
+  "c1-35-politeness-conflict/quiz/4/translation": {
+    "text": "I’d like to have more time.",
+    "source": "8076d4e7"
+  },
+  "c1-35-politeness-conflict/sections/0/body": {
+    "text": "We talk about our feelings and what we notice, not about the other person’s faults. We avoid [[immer]] and [[nie]]:",
+    "source": "37c0954d"
+  },
+  "c1-35-politeness-conflict/sections/0/phrases/0/translation": {
+    "text": "I have the feeling that we’re talking at cross purposes.",
+    "source": "598e3fe6"
+  },
+  "c1-35-politeness-conflict/sections/0/phrases/1/translation": {
+    "text": "I’ve noticed that the report is still missing.",
+    "source": "7aa8c41e"
+  },
+  "c1-35-politeness-conflict/sections/0/title": {
+    "text": "“I” messages",
+    "source": "97c21c20"
+  },
+  "c1-35-politeness-conflict/sections/1/body": {
+    "text": "Observation ← effect ← suggestion:",
+    "source": "68d03307"
+  },
+  "c1-35-politeness-conflict/sections/1/phrases/0/translation": {
+    "text": "The report came too late. Because of that everyone had to wait. Could we agree on a fixed day in future?",
+    "source": "43011289"
+  },
+  "c1-35-politeness-conflict/sections/1/title": {
+    "text": "Three steps",
+    "source": "7f6346de"
+  },
+  "c1-35-politeness-conflict/sections/2/body": {
+    "text": "We don’t defend ourselves straight away:",
+    "source": "03b084eb"
+  },
+  "c1-35-politeness-conflict/sections/2/phrases/0/translation": {
+    "text": "There’s something in that.",
+    "source": "208ab081"
+  },
+  "c1-35-politeness-conflict/sections/2/phrases/1/translation": {
+    "text": "Thank you for pointing that out; I’ll gladly take it on board.",
+    "source": "16d289fe"
+  },
+  "c1-35-politeness-conflict/sections/2/title": {
+    "text": "Accepting criticism",
+    "source": "2fa57b17"
+  },
+  "c1-35-politeness-conflict/sections/3/body": {
+    "text": "We leave the other person and ourselves a way out:",
+    "source": "62cb7db7"
+  },
+  "c1-35-politeness-conflict/sections/3/phrases/0/translation": {
+    "text": "I didn’t express myself clearly.",
+    "source": "ff91b78b"
+  },
+  "c1-35-politeness-conflict/sections/3/title": {
+    "text": "Backing down and saving face",
+    "source": "21a219a3"
+  },
+  "c1-35-politeness-conflict/support/0/explanation": {
+    "text": "My feelings instead of blaming the other person.",
+    "source": "6a377ea6"
+  },
+  "c1-35-politeness-conflict/support/0/prompt": {
+    "text": "How can we improve this sentence?",
+    "source": "b8848785"
+  },
+  "c1-35-politeness-conflict/support/1/explanation": {
+    "text": "A gently expressed wish: [[ich würde mir wünschen]].",
+    "source": "22e78bff"
+  },
+  "c1-35-politeness-conflict/support/1/translation": {
+    "text": "I would like us to talk to each other more.",
+    "source": "322345d8"
+  },
+  "c1-35-politeness-conflict/support/10/explanation": {
+    "text": "We admit a small mistake in how we put it.",
+    "source": "b97a563f"
+  },
+  "c1-35-politeness-conflict/support/10/prompt": {
+    "text": "How do we back down without losing face?",
+    "source": "06b28d23"
+  },
+  "c1-35-politeness-conflict/support/11/answer": {
+    "text": "so that you can still work together afterwards",
+    "source": "7a058755"
+  },
+  "c1-35-politeness-conflict/support/11/distractors/0": {
+    "text": "to win quickly",
+    "source": "0b6590dc"
+  },
+  "c1-35-politeness-conflict/support/11/distractors/1": {
+    "text": "to end the conversation",
+    "source": "a342d705"
+  },
+  "c1-35-politeness-conflict/support/11/explanation": {
+    "text": "The aim is a solution, not a victory.",
+    "source": "8ed63fb7"
+  },
+  "c1-35-politeness-conflict/support/11/prompt": {
+    "text": "Why do we leave the other person a way out?",
+    "source": "7c46f72a"
+  },
+  "c1-35-politeness-conflict/support/12/explanation": {
+    "text": "[[mit etwas leben können]] = to be able to accept it.",
+    "source": "013eec6f"
+  },
+  "c1-35-politeness-conflict/support/12/translation": {
+    "text": "Let’s find a solution that everyone can live with.",
+    "source": "481a253d"
+  },
+  "c1-35-politeness-conflict/support/13/explanation": {
+    "text": "[[wir]] shares the responsibility between both sides.",
+    "source": "ed6a8408"
+  },
+  "c1-35-politeness-conflict/support/13/translation": {
+    "text": "Perhaps we simply misunderstood each other.",
+    "source": "f17ce5c7"
+  },
+  "c1-35-politeness-conflict/support/14/explanation": {
+    "text": "A calm start that respects the other person.",
+    "source": "fa24f9d3"
+  },
+  "c1-35-politeness-conflict/support/14/prompt": {
+    "text": "Which is the better way to start a difficult conversation?",
+    "source": "a2ceee73"
+  },
+  "c1-35-politeness-conflict/support/2/explanation": {
+    "text": "Exaggeration makes the other person defensive.",
+    "source": "9d8a44c1"
+  },
+  "c1-35-politeness-conflict/support/2/prompt": {
+    "text": "Which word do we avoid when criticising?",
+    "source": "816d9e1f"
+  },
+  "c1-35-politeness-conflict/support/3/answer": {
+    "text": "observation, effect, suggestion",
+    "source": "cef29e3b"
+  },
+  "c1-35-politeness-conflict/support/3/distractors/0": {
+    "text": "suggestion, accusation, effect",
+    "source": "2f3f3a2d"
+  },
+  "c1-35-politeness-conflict/support/3/distractors/1": {
+    "text": "effect, punishment, observation",
+    "source": "75614fb7"
+  },
+  "c1-35-politeness-conflict/support/3/explanation": {
+    "text": "We start with what happened and end with a solution.",
+    "source": "b70e630e"
+  },
+  "c1-35-politeness-conflict/support/3/prompt": {
+    "text": "Put the steps in order:",
+    "source": "5cb5749b"
+  },
+  "c1-35-politeness-conflict/support/4/explanation": {
+    "text": "An observation is facts without judgement.",
+    "source": "186ebf20"
+  },
+  "c1-35-politeness-conflict/support/4/prompt": {
+    "text": "Which sentence is a factual observation?",
+    "source": "948591c3"
+  },
+  "c1-35-politeness-conflict/support/5/explanation": {
+    "text": "A suggestion in the form of a polite question.",
+    "source": "ab46c742"
+  },
+  "c1-35-politeness-conflict/support/5/translation": {
+    "text": "Could we agree on a fixed date in future?",
+    "source": "1709b124"
+  },
+  "c1-35-politeness-conflict/support/6/explanation": {
+    "text": "We open the door to the other person’s idea.",
+    "source": "d2c94722"
+  },
+  "c1-35-politeness-conflict/support/6/prompt": {
+    "text": "Which reply accepts the criticism?",
+    "source": "a2682924"
+  },
+  "c1-35-politeness-conflict/support/7/explanation": {
+    "text": "[[aufnehmen]] here = to take the comment on board.",
+    "source": "1a2e7de1"
+  },
+  "c1-35-politeness-conflict/support/7/prompt": {
+    "text": "Complete with one word: [[Da haben Sie einen Punkt. Das nehme ich gern ___.]]",
+    "source": "327a9a85"
+  },
+  "c1-35-politeness-conflict/support/8/explanation": {
+    "text": "The fixed phrase: [[da ist etwas dran]].",
+    "source": "61e8f58e"
+  },
+  "c1-35-politeness-conflict/support/8/translation": {
+    "text": "You’re right, there’s something in that.",
+    "source": "a4592dd0"
+  },
+  "c1-35-politeness-conflict/support/9/explanation": {
+    "text": "We say thank you for the openness before replying.",
+    "source": "a2d8a5f4"
+  },
+  "c1-35-politeness-conflict/support/9/translation": {
+    "text": "Thank you for raising this openly.",
+    "source": "32b712da"
+  },
+  "c1-35-politeness-conflict/title": {
+    "text": "Tactful criticism and handling conflict",
+    "source": "ac249576"
+  },
+  "word/das Arbeitszeugnis/exampleTranslation": {
+    "text": "He was given a good job reference when he left.",
+    "source": "613372ac"
+  },
+  "word/das Arbeitszeugnis/meaning": {
+    "text": "the job reference",
+    "source": "d5a0a94a"
+  },
+  "word/das Betriebsklima/exampleTranslation": {
+    "text": "The working atmosphere has improved.",
+    "source": "2dd6f4fe"
+  },
+  "word/das Betriebsklima/meaning": {
+    "text": "the working atmosphere",
+    "source": "d8d5aa45"
+  },
+  "word/das Mitspracherecht/exampleTranslation": {
+    "text": "The staff are demanding a say.",
+    "source": "7f39637e"
+  },
+  "word/das Mitspracherecht/meaning": {
+    "text": "the right to have a say",
+    "source": "fd332ee7"
+  },
+  "word/delegieren/exampleTranslation": {
+    "text": "A good boss can delegate tasks.",
+    "source": "dd637fa7"
+  },
+  "word/delegieren/meaning": {
+    "text": "to delegate",
+    "source": "81324976"
+  },
+  "word/der Führungsstil/exampleTranslation": {
+    "text": "Her management style is open and fair.",
+    "source": "667f2df3"
+  },
+  "word/der Führungsstil/meaning": {
+    "text": "the management style",
+    "source": "0b8c09c0"
+  },
+  "word/destruktiv/exampleTranslation": {
+    "text": "Constant complaining is destructive.",
+    "source": "3b6a353f"
+  },
+  "word/destruktiv/meaning": {
+    "text": "destructive",
+    "source": "6cefcd69"
+  },
+  "word/die Eigeninitiative/exampleTranslation": {
+    "text": "We value people who use their initiative.",
+    "source": "06b9d456"
+  },
+  "word/die Eigeninitiative/meaning": {
+    "text": "the initiative (of one’s own)",
+    "source": "209edf6e"
+  },
+  "word/die Fluktuation/exampleTranslation": {
+    "text": "The high staff turnover costs a lot of money.",
+    "source": "70036165"
+  },
+  "word/die Fluktuation/meaning": {
+    "text": "the staff turnover",
+    "source": "8ea264cd"
+  },
+  "word/die Führungskraft/exampleTranslation": {
+    "text": "Every manager must be able to listen.",
+    "source": "1eaed04d"
+  },
+  "word/die Führungskraft/meaning": {
+    "text": "the manager, the executive",
+    "source": "0753e180"
+  },
+  "word/die Hierarchie/exampleTranslation": {
+    "text": "There’s hardly any hierarchy in our company.",
+    "source": "3f4a386b"
+  },
+  "word/die Hierarchie/meaning": {
+    "text": "the hierarchy",
+    "source": "cdd943fb"
+  },
+  "word/die Meinungsverschiedenheit/exampleTranslation": {
+    "text": "A difference of opinion is no tragedy.",
+    "source": "eeea9c70"
+  },
+  "word/die Meinungsverschiedenheit/meaning": {
+    "text": "the difference of opinion",
+    "source": "5b7c29df"
+  },
+  "word/die Mitarbeiterführung/exampleTranslation": {
+    "text": "Managing staff can be learned.",
+    "source": "f9d64d23"
+  },
+  "word/die Mitarbeiterführung/meaning": {
+    "text": "the staff management",
+    "source": "a9af7bc5"
+  },
+  "word/die Schlichtung/exampleTranslation": {
+    "text": "The arbitration brought the two sides together.",
+    "source": "69db36be"
+  },
+  "word/die Schlichtung/meaning": {
+    "text": "the arbitration, the mediation",
+    "source": "8d2d7196"
+  },
+  "word/hierarchisch/exampleTranslation": {
+    "text": "The military is organised in a strict hierarchy.",
+    "source": "68a4d851"
+  },
+  "word/hierarchisch/meaning": {
+    "text": "hierarchical",
+    "source": "4fc8c86b"
+  },
+  "word/konstruktiv/exampleTranslation": {
+    "text": "Thank you very much for your criticism; it was constructive.",
+    "source": "a061396d"
+  },
+  "word/konstruktiv/meaning": {
+    "text": "constructive",
+    "source": "6d1bac1e"
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "c1-29-text-reference/examples/0/translation": {
+    "text": "There are several studies on this.",
+    "source": "5ba7d7b5"
+  },
+  "c1-29-text-reference/examples/1/translation": {
+    "text": "Furthermore, income plays a part.",
+    "source": "a1735ca2"
+  },
+  "c1-29-text-reference/examples/2/translation": {
+    "text": "It’s about freedom and security. The latter matters more to many people.",
+    "source": "0026b0d7"
+  },
+  "c1-29-text-reference/examples/3/translation": {
+    "text": "A few people dropped by.",
+    "source": "c44d5ef3"
+  },
+  "c1-29-text-reference/examples/4/translation": {
+    "text": "Rents are rising. This problem affects the middle class too.",
+    "source": "076a4c63"
+  },
+  "c1-29-text-reference/exercises/0/explanation": {
+    "text": "The money is last in the list: [[Letzteres]].",
+    "source": "9ebd3225"
+  },
+  "c1-29-text-reference/exercises/0/translation": {
+    "text": "He has courage and money. The latter he inherited from his father: 5,000 euros.",
+    "source": "7cb94361"
+  },
+  "c1-29-text-reference/exercises/1/explanation": {
+    "text": "It points to what comes after the colon.",
+    "source": "27ae6db5"
+  },
+  "c1-29-text-reference/exercises/1/translation": {
+    "text": "I’d like to say the following: we’ve won!",
+    "source": "68edd5e1"
+  },
+  "c1-29-text-reference/exercises/2/explanation": {
+    "text": "A general noun that sums up what came before: an ongoing development.",
+    "source": "7fca9e06"
+  },
+  "c1-29-text-reference/exercises/2/prompt": {
+    "text": "What can replace the first sentence?",
+    "source": "23da8dd6"
+  },
+  "c1-29-text-reference/exercises/3/explanation": {
+    "text": "The linking word first, then the verb.",
+    "source": "08b38cfb"
+  },
+  "c1-29-text-reference/exercises/3/translation": {
+    "text": "Furthermore, there is a shortage of teachers.",
+    "source": "2dd742bb"
+  },
+  "c1-29-text-reference/exercises/4/explanation": {
+    "text": "A reference forward, written with a capital letter.",
+    "source": "3f1a4f89"
+  },
+  "c1-29-text-reference/exercises/4/prompt": {
+    "text": "Complete with one word: [[Beachten Sie ___: Rauchen ist verboten.]] (the following)",
+    "source": "9ac26456"
+  },
+  "c1-29-text-reference/quiz/0/translation": {
+    "text": "She speaks Turkish and Russian. The former she learned first, as a child at home in Ankara.",
+    "source": "5e40ab31"
+  },
+  "c1-29-text-reference/quiz/1/translation": {
+    "text": "Please read the following: pages 5 to 9.",
+    "source": "adfd0f48"
+  },
+  "c1-29-text-reference/quiz/2/translation": {
+    "text": "It rains a lot in the north. By contrast, the south is very dry.",
+    "source": "347639be"
+  },
+  "c1-29-text-reference/quiz/3/prompt": {
+    "text": "What can replace the first sentence?",
+    "source": "23da8dd6"
+  },
+  "c1-29-text-reference/quiz/4/translation": {
+    "text": "I have another question about this.",
+    "source": "9c9770d1"
+  },
+  "c1-29-text-reference/sections/0/body": {
+    "text": "[[dieser]] near · [[jener]] far · [[Ersteres]] the former · [[Letzteres]] the latter · [[besagter]] the one mentioned:",
+    "source": "efa04514"
+  },
+  "c1-29-text-reference/sections/0/phrases/0/translation": {
+    "text": "There’s the bus and the train. The latter is faster.",
+    "source": "49286de7"
+  },
+  "c1-29-text-reference/sections/0/phrases/1/translation": {
+    "text": "He collects watches and books; the former is expensive.",
+    "source": "9d521105"
+  },
+  "c1-29-text-reference/sections/0/title": {
+    "text": "Pointing back",
+    "source": "b57d9ec3"
+  },
+  "c1-29-text-reference/sections/1/body": {
+    "text": "[[Folgendes]] and [[dies]] point to what comes after the colon:",
+    "source": "78a39157"
+  },
+  "c1-29-text-reference/sections/1/phrases/0/translation": {
+    "text": "Please note the following: the doors close at eight.",
+    "source": "12e767d8"
+  },
+  "c1-29-text-reference/sections/1/title": {
+    "text": "Pointing forward",
+    "source": "d9eee883"
+  },
+  "c1-29-text-reference/sections/2/body": {
+    "text": "[[darüber hinaus]] furthermore · [[demgegenüber]] by contrast · [[hierzu]] on this subject · [[dabei]] and yet / at the same time:",
+    "source": "41476162"
+  },
+  "c1-29-text-reference/sections/2/phrases/0/translation": {
+    "text": "The cities are growing. By contrast, the villages are losing inhabitants.",
+    "source": "707b3ec5"
+  },
+  "c1-29-text-reference/sections/2/title": {
+    "text": "Links between paragraphs",
+    "source": "2f36c2ba"
+  },
+  "c1-29-text-reference/sections/3/body": {
+    "text": "Instead of repeating the word we use a general noun: [[dieser Vorgang, diese Entwicklung, dieses Problem]]:",
+    "source": "41c71de9"
+  },
+  "c1-29-text-reference/sections/3/phrases/0/translation": {
+    "text": "More and more people live alone. This development began decades ago.",
+    "source": "e1058a9d"
+  },
+  "c1-29-text-reference/sections/3/title": {
+    "text": "Replacing the noun",
+    "source": "1e45c61a"
+  },
+  "c1-29-text-reference/support/0/explanation": {
+    "text": "[[Letzteres]] = the last thing mentioned.",
+    "source": "b6a16edd"
+  },
+  "c1-29-text-reference/support/0/prompt": {
+    "text": "What does [[Letzteres]] refer to?",
+    "source": "55d26f4a"
+  },
+  "c1-29-text-reference/support/1/explanation": {
+    "text": "The first thing mentioned: [[Gold]].",
+    "source": "f370d88c"
+  },
+  "c1-29-text-reference/support/1/prompt": {
+    "text": "Complete with one word: [[Gold und Silber: ___ ist gelb.]] (the former)",
+    "source": "fca5645b"
+  },
+  "c1-29-text-reference/support/10/explanation": {
+    "text": "Dismissing people is a decision: [[Entscheidung]].",
+    "source": "990d0f06"
+  },
+  "c1-29-text-reference/support/10/prompt": {
+    "text": "What can replace the first sentence?",
+    "source": "23da8dd6"
+  },
+  "c1-29-text-reference/support/11/answer": {
+    "text": "to avoid repetition and link the sentences",
+    "source": "bdbc4404"
+  },
+  "c1-29-text-reference/support/11/distractors/0": {
+    "text": "to make the text longer",
+    "source": "8451e3de"
+  },
+  "c1-29-text-reference/support/11/distractors/1": {
+    "text": "to hide the meaning",
+    "source": "9309bf03"
+  },
+  "c1-29-text-reference/support/11/explanation": {
+    "text": "This is how a text holds together.",
+    "source": "ef50624f"
+  },
+  "c1-29-text-reference/support/11/prompt": {
+    "text": "Why do we replace the noun with a synonym or a general noun?",
+    "source": "929a307b"
+  },
+  "c1-29-text-reference/support/12/explanation": {
+    "text": "The lack of flats is a problem.",
+    "source": "abd0d064"
+  },
+  "c1-29-text-reference/support/12/prompt": {
+    "text": "What can replace the first sentence?",
+    "source": "23da8dd6"
+  },
+  "c1-29-text-reference/support/13/explanation": {
+    "text": "The object first, then the verb, then the subject.",
+    "source": "869effef"
+  },
+  "c1-29-text-reference/support/13/translation": {
+    "text": "I consider the latter especially important.",
+    "source": "9c8e6bf0"
+  },
+  "c1-29-text-reference/support/14/explanation": {
+    "text": "The water was mentioned last.",
+    "source": "149ddccf"
+  },
+  "c1-29-text-reference/support/14/translation": {
+    "text": "She bought wine and water. She only drank the latter herself, because she doesn’t like alcohol.",
+    "source": "0db283c2"
+  },
+  "c1-29-text-reference/support/2/explanation": {
+    "text": "A reference to a man we’ve just mentioned.",
+    "source": "358d053b"
+  },
+  "c1-29-text-reference/support/2/translation": {
+    "text": "A man came in. This man was wearing a red hat.",
+    "source": "f8a2e6f0"
+  },
+  "c1-29-text-reference/support/3/answer": {
+    "text": "to what comes next",
+    "source": "1cdf2f46"
+  },
+  "c1-29-text-reference/support/3/distractors/0": {
+    "text": "to what came before",
+    "source": "f62ae94e"
+  },
+  "c1-29-text-reference/support/3/distractors/1": {
+    "text": "to something outside the text",
+    "source": "dbccf1e3"
+  },
+  "c1-29-text-reference/support/3/explanation": {
+    "text": "It is often followed by a colon.",
+    "source": "7a4d4fbb"
+  },
+  "c1-29-text-reference/support/3/prompt": {
+    "text": "Where does [[Folgendes]] point?",
+    "source": "42b29973"
+  },
+  "c1-29-text-reference/support/4/explanation": {
+    "text": "The explanation comes after the colon.",
+    "source": "b2c755e1"
+  },
+  "c1-29-text-reference/support/4/translation": {
+    "text": "This is what happened: the dog ate the cake.",
+    "source": "c3142b1f"
+  },
+  "c1-29-text-reference/support/5/explanation": {
+    "text": "[[Folgendes]] before the Partizip II, and the explanation afterwards.",
+    "source": "166810e9"
+  },
+  "c1-29-text-reference/support/5/translation": {
+    "text": "The following happened to me yesterday.",
+    "source": "ac3295d0"
+  },
+  "c1-29-text-reference/support/6/explanation": {
+    "text": "Adding another advantage: [[darüber hinaus]].",
+    "source": "60258555"
+  },
+  "c1-29-text-reference/support/6/translation": {
+    "text": "The house is big. What’s more, it has a garden.",
+    "source": "12e09601"
+  },
+  "c1-29-text-reference/support/7/answer": {
+    "text": "the contrast between two things",
+    "source": "2d9f9509"
+  },
+  "c1-29-text-reference/support/7/distractors/0": {
+    "text": "Adding",
+    "source": "fc9b40a0"
+  },
+  "c1-29-text-reference/support/7/distractors/1": {
+    "text": "the reason",
+    "source": "fca35234"
+  },
+  "c1-29-text-reference/support/7/explanation": {
+    "text": "[[demgegenüber]] = by contrast.",
+    "source": "035ab0f7"
+  },
+  "c1-29-text-reference/support/7/prompt": {
+    "text": "What does [[demgegenüber]] express?",
+    "source": "b87149ef"
+  },
+  "c1-29-text-reference/support/8/explanation": {
+    "text": "[[hierzu]] = on this subject.",
+    "source": "2686fbe0"
+  },
+  "c1-29-text-reference/support/8/prompt": {
+    "text": "Complete with one word: [[Das Thema ist wichtig. ___ gibt es viele Studien.]] (on this subject, begins with hier)",
+    "source": "7b7c5939"
+  },
+  "c1-29-text-reference/support/9/explanation": {
+    "text": "A general noun that sums up an event: [[Vorgang]].",
+    "source": "43bb4be6"
+  },
+  "c1-29-text-reference/support/9/translation": {
+    "text": "Many birds fly south in autumn. This process is easy to observe.",
+    "source": "5bc069e2"
+  },
+  "c1-29-text-reference/title": {
+    "text": "Reference within a text",
+    "source": "5a3f3c2d"
+  },
+  "word/Ersteres/exampleTranslation": {
+    "text": "Reading and writing: the former comes easily to him.",
+    "source": "a9b0df22"
+  },
+  "word/Ersteres/meaning": {
+    "text": "the former",
+    "source": "4c24f731"
+  },
+  "word/Letzteres/exampleTranslation": {
+    "text": "Coffee or tea? The latter, please.",
+    "source": "006a5a46"
+  },
+  "word/Letzteres/meaning": {
+    "text": "the latter",
+    "source": "34a24e77"
+  },
+  "word/darüber hinaus/exampleTranslation": {
+    "text": "He works a lot and helps at the club as well.",
+    "source": "3f1215b3"
+  },
+  "word/darüber hinaus/meaning": {
+    "text": "furthermore, in addition",
+    "source": "186e221b"
+  },
+  "word/das Gemeinwohl/exampleTranslation": {
+    "text": "Anyone who pays taxes serves the common good.",
+    "source": "853ed57f"
+  },
+  "word/das Gemeinwohl/meaning": {
+    "text": "the common good",
+    "source": "80fa2a67"
+  },
+  "word/demgegenüber/exampleTranslation": {
+    "text": "He saves. She, by contrast, spends everything.",
+    "source": "1bf4568e"
+  },
+  "word/demgegenüber/meaning": {
+    "text": "by contrast",
+    "source": "3c7bb582"
+  },
+  "word/der Individualismus/exampleTranslation": {
+    "text": "Individualism is strong in the West.",
+    "source": "2f9d77f7"
+  },
+  "word/der Individualismus/meaning": {
+    "text": "the individualism",
+    "source": "6adce49f"
+  },
+  "word/der Soziologe/exampleTranslation": {
+    "text": "The sociologist surveyed 500 families.",
+    "source": "1577b9ef"
+  },
+  "word/der Soziologe/meaning": {
+    "text": "the sociologist (male)",
+    "source": "b78d1fcf"
+  },
+  "word/der Wertewandel/exampleTranslation": {
+    "text": "The change in values can also be seen at work.",
+    "source": "5a4ef933"
+  },
+  "word/der Wertewandel/meaning": {
+    "text": "the change in values",
+    "source": "9190106b"
+  },
+  "word/die Individualisierung/exampleTranslation": {
+    "text": "Families are getting smaller because of individualisation.",
+    "source": "7e530078"
+  },
+  "word/die Individualisierung/meaning": {
+    "text": "the individualisation",
+    "source": "f9eb2a51"
+  },
+  "word/die Mittelschicht/exampleTranslation": {
+    "text": "The middle class is shrinking.",
+    "source": "856bf71c"
+  },
+  "word/die Mittelschicht/meaning": {
+    "text": "the middle class",
+    "source": "db8a338f"
+  },
+  "word/die Oberschicht/exampleTranslation": {
+    "text": "His family belongs to the upper class.",
+    "source": "f2fbd0f9"
+  },
+  "word/die Oberschicht/meaning": {
+    "text": "the upper class",
+    "source": "d6fbc598"
+  },
+  "word/die Soziologie/exampleTranslation": {
+    "text": "Sociology studies how we live together.",
+    "source": "ae1d9dbc"
+  },
+  "word/die Soziologie/meaning": {
+    "text": "the sociology",
+    "source": "0f730318"
+  },
+  "word/die Soziologin/exampleTranslation": {
+    "text": "The sociologist does research on friendship.",
+    "source": "d182921e"
+  },
+  "word/die Soziologin/meaning": {
+    "text": "the sociologist (female)",
+    "source": "e82a227a"
+  },
+  "word/die soziale Schicht/exampleTranslation": {
+    "text": "Social class influences education.",
+    "source": "89d4fc1d"
+  },
+  "word/die soziale Schicht/meaning": {
+    "text": "the social class",
+    "source": "c40115eb"
+  },
+  "word/hierzu/exampleTranslation": {
+    "text": "I don’t want to say anything about this.",
+    "source": "c3d8ddce"
+  },
+  "word/hierzu/meaning": {
+    "text": "on this subject, about this",
+    "source": "7f904a4a"
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "c1-16-multi-part-attributes/examples/0/translation": {
+    "text": "The magnificent, richly decorated hall is open again.",
+    "source": "70adc562"
+  },
+  "c1-16-multi-part-attributes/examples/1/translation": {
+    "text": "The recently restored façade shines in the sun.",
+    "source": "b3b0aa51"
+  },
+  "c1-16-multi-part-attributes/examples/2/translation": {
+    "text": "He bought an old, half-ruined farmhouse.",
+    "source": "b1d2afe8"
+  },
+  "c1-16-multi-part-attributes/examples/3/translation": {
+    "text": "The vault, often overlooked by tourists, is 600 years old.",
+    "source": "9e411bd3"
+  },
+  "c1-16-multi-part-attributes/examples/4/translation": {
+    "text": "She lives in a small but very beautiful tower.",
+    "source": "9fc33354"
+  },
+  "c1-16-multi-part-attributes/exercises/0/explanation": {
+    "text": "The waiting is still going on: Partizip I + the ending [[-en]].",
+    "source": "df04aec8"
+  },
+  "c1-16-multi-part-attributes/exercises/0/translation": {
+    "text": "the residents who have been waiting for months and are protesting loudly",
+    "source": "e55c30f6"
+  },
+  "c1-16-multi-part-attributes/exercises/1/explanation": {
+    "text": "The building is finished: Partizip II + the ending [[-e]].",
+    "source": "5deb3da8"
+  },
+  "c1-16-multi-part-attributes/exercises/1/translation": {
+    "text": "the castle built in 1750 and later destroyed",
+    "source": "678425ee"
+  },
+  "c1-16-multi-part-attributes/exercises/2/explanation": {
+    "text": "We can say [[alt und dunkel]]: the comma goes between the adjectives.",
+    "source": "75dac11f"
+  },
+  "c1-16-multi-part-attributes/exercises/2/prompt": {
+    "text": "Where is the comma correct?",
+    "source": "6408cb78"
+  },
+  "c1-16-multi-part-attributes/exercises/3/explanation": {
+    "text": "The article, then the description, then the noun, then the verb.",
+    "source": "6ad07ade"
+  },
+  "c1-16-multi-part-attributes/exercises/3/translation": {
+    "text": "The freshly restored façade is plain.",
+    "source": "ec5a470d"
+  },
+  "c1-16-multi-part-attributes/exercises/4/explanation": {
+    "text": "[[ver-]] is inseparable, so there’s no [[ge-]]: the form is like the infinitive.",
+    "source": "4f631064"
+  },
+  "c1-16-multi-part-attributes/exercises/4/prompt": {
+    "text": "Complete with the Partizip II of [[verfallen]]: [[Das alte Haus ist völlig ___.]]",
+    "source": "93b11834"
+  },
+  "c1-16-multi-part-attributes/quiz/0/translation": {
+    "text": "the palace that was damaged in the war and is now empty",
+    "source": "7deff051"
+  },
+  "c1-16-multi-part-attributes/quiz/1/prompt": {
+    "text": "Where is the comma correct?",
+    "source": "6408cb78"
+  },
+  "c1-16-multi-part-attributes/quiz/2/prompt": {
+    "text": "Change into a relative clause:",
+    "source": "dbf14677"
+  },
+  "c1-16-multi-part-attributes/quiz/3/translation": {
+    "text": "with an old, richly decorated gate",
+    "source": "3a612095"
+  },
+  "c1-16-multi-part-attributes/quiz/4/translation": {
+    "text": "The empty building belongs to the city.",
+    "source": "31739804"
+  },
+  "c1-16-multi-part-attributes/sections/0/body": {
+    "text": "Before the noun there may be two or more extended adjectives, each with its own ending:",
+    "source": "b6e11212"
+  },
+  "c1-16-multi-part-attributes/sections/0/phrases/0/translation": {
+    "text": "the house that has stood empty for years and is now dilapidated",
+    "source": "693b1c10"
+  },
+  "c1-16-multi-part-attributes/sections/0/title": {
+    "text": "More than one description",
+    "source": "d112360d"
+  },
+  "c1-16-multi-part-attributes/sections/1/body": {
+    "text": "We put a comma if we could say [[und]] between the two. There’s no comma if the second forms one unit with the noun:",
+    "source": "9b2024dd"
+  },
+  "c1-16-multi-part-attributes/sections/1/phrases/0/translation": {
+    "text": "a plain, bright room",
+    "source": "1ee1f24e"
+  },
+  "c1-16-multi-part-attributes/sections/1/phrases/1/translation": {
+    "text": "a famous Gothic building",
+    "source": "dc66ba2f"
+  },
+  "c1-16-multi-part-attributes/sections/1/title": {
+    "text": "The comma between adjectives",
+    "source": "1a9773bd"
+  },
+  "c1-16-multi-part-attributes/sections/2/body": {
+    "text": "Each extended adjective becomes a relative clause, and we join them with [[und]]:",
+    "source": "d645c3cb"
+  },
+  "c1-16-multi-part-attributes/sections/2/phrases/0/translation": {
+    "text": "the house that has stood empty for years and has fallen into ruin",
+    "source": "1d49be22"
+  },
+  "c1-16-multi-part-attributes/sections/2/title": {
+    "text": "Changing into relative clauses",
+    "source": "f8931403"
+  },
+  "c1-16-multi-part-attributes/sections/3/body": {
+    "text": "Partizip I: the action is going on ([[leer stehend]]). Partizip II: the action is finished ([[restauriert]]):",
+    "source": "09f21945"
+  },
+  "c1-16-multi-part-attributes/sections/3/phrases/0/translation": {
+    "text": "the hall built in 1890 and now a listed building",
+    "source": "cd07c7e5"
+  },
+  "c1-16-multi-part-attributes/sections/3/title": {
+    "text": "Which Partizip?",
+    "source": "9a707bb9"
+  },
+  "c1-16-multi-part-attributes/support/0/explanation": {
+    "text": "The action is going on: Partizip I + [[-e]].",
+    "source": "40caff57"
+  },
+  "c1-16-multi-part-attributes/support/0/translation": {
+    "text": "the bell that is still ringing",
+    "source": "03622c5c"
+  },
+  "c1-16-multi-part-attributes/support/1/explanation": {
+    "text": "The picture has been painted: Partizip II + [[-es]].",
+    "source": "0ffd6056"
+  },
+  "c1-16-multi-part-attributes/support/1/translation": {
+    "text": "a picture painted by hand",
+    "source": "c69dc2a7"
+  },
+  "c1-16-multi-part-attributes/support/10/explanation": {
+    "text": "After [[dem]] the adjective ends in [[-en]].",
+    "source": "e1660d72"
+  },
+  "c1-16-multi-part-attributes/support/10/translation": {
+    "text": "in the theatre that has been closed for years",
+    "source": "2db18eb0"
+  },
+  "c1-16-multi-part-attributes/support/11/explanation": {
+    "text": "After [[ein]] with a neuter noun: [[-es]] for both adjectives.",
+    "source": "d9363887"
+  },
+  "c1-16-multi-part-attributes/support/11/translation": {
+    "text": "a plain but well-furnished room",
+    "source": "a0b431cb"
+  },
+  "c1-16-multi-part-attributes/support/12/explanation": {
+    "text": "Genitiv plural after [[der]]: [[-en]].",
+    "source": "623840f1"
+  },
+  "c1-16-multi-part-attributes/support/12/prompt": {
+    "text": "Complete with the ending: [[wegen der hohen, ständig steigend___ Kosten]]",
+    "source": "fa316e68"
+  },
+  "c1-16-multi-part-attributes/support/13/explanation": {
+    "text": "[[der … Saal]] with the ending [[-e]].",
+    "source": "14c8c3dc"
+  },
+  "c1-16-multi-part-attributes/support/13/translation": {
+    "text": "The magnificent hall was recently renovated.",
+    "source": "a11a17cf"
+  },
+  "c1-16-multi-part-attributes/support/14/explanation": {
+    "text": "After [[die]] in the plural: [[-en]].",
+    "source": "076ef033"
+  },
+  "c1-16-multi-part-attributes/support/14/translation": {
+    "text": "the two old, long-abandoned factories",
+    "source": "983bfccf"
+  },
+  "c1-16-multi-part-attributes/support/2/answer": {
+    "text": "the bridge is still being built",
+    "source": "2e3bec02"
+  },
+  "c1-16-multi-part-attributes/support/2/distractors/0": {
+    "text": "the bridge is finished",
+    "source": "f60b9463"
+  },
+  "c1-16-multi-part-attributes/support/2/distractors/1": {
+    "text": "the bridge has been pulled down",
+    "source": "0d2a3856"
+  },
+  "c1-16-multi-part-attributes/support/2/explanation": {
+    "text": "Partizip I: the state is still going on now.",
+    "source": "104a2c2d"
+  },
+  "c1-16-multi-part-attributes/support/2/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-16-multi-part-attributes/support/3/explanation": {
+    "text": "Verbs ending in [[-ieren]] have no [[ge-]].",
+    "source": "ee8ead14"
+  },
+  "c1-16-multi-part-attributes/support/3/prompt": {
+    "text": "Complete with the Partizip II of [[restaurieren]]: [[Die Halle ist frisch ___.]]",
+    "source": "e143a22b"
+  },
+  "c1-16-multi-part-attributes/support/4/explanation": {
+    "text": "[[ruhig und billig]] is possible, but [[deutscher Film]] and [[italienisches Eis]] are each one unit.",
+    "source": "1a25764b"
+  },
+  "c1-16-multi-part-attributes/support/4/prompt": {
+    "text": "Where do we need a comma?",
+    "source": "403b0e7c"
+  },
+  "c1-16-multi-part-attributes/support/5/answer": {
+    "text": "the second adjective says what kind of study it is",
+    "source": "6b0e1f9f"
+  },
+  "c1-16-multi-part-attributes/support/5/distractors/0": {
+    "text": "the two adjectives are equal",
+    "source": "ce0ea9f6"
+  },
+  "c1-16-multi-part-attributes/support/5/distractors/1": {
+    "text": "the noun is feminine",
+    "source": "df6ecbdf"
+  },
+  "c1-16-multi-part-attributes/support/5/explanation": {
+    "text": "[[medizinische Studie]] is one unit.",
+    "source": "3a6b30ac"
+  },
+  "c1-16-multi-part-attributes/support/5/prompt": {
+    "text": "Why is there no comma here?",
+    "source": "7328c237"
+  },
+  "c1-16-multi-part-attributes/support/6/explanation": {
+    "text": "The comma only between the two adjectives.",
+    "source": "e2cd6b8a"
+  },
+  "c1-16-multi-part-attributes/support/6/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-16-multi-part-attributes/support/7/explanation": {
+    "text": "Partizip I = present active.",
+    "source": "db813c0c"
+  },
+  "c1-16-multi-part-attributes/support/7/prompt": {
+    "text": "Change into a relative clause:",
+    "source": "dbf14677"
+  },
+  "c1-16-multi-part-attributes/support/8/explanation": {
+    "text": "The Passiv in the past = Partizip II, with the time before the adjective.",
+    "source": "f68a6f6e"
+  },
+  "c1-16-multi-part-attributes/support/8/prompt": {
+    "text": "Change into an extended adjective:",
+    "source": "c50e670c"
+  },
+  "c1-16-multi-part-attributes/support/9/explanation": {
+    "text": "The relative clause between two commas, then the main verb.",
+    "source": "5a2373f5"
+  },
+  "c1-16-multi-part-attributes/support/9/translation": {
+    "text": "The house that stands empty is being sold.",
+    "source": "e75f14d3"
+  },
+  "c1-16-multi-part-attributes/title": {
+    "text": "Several attributes before one noun",
+    "source": "08e639b7"
+  },
+  "word/architektonisch/exampleTranslation": {
+    "text": "The museum is architecturally interesting.",
+    "source": "fce3d3bc"
+  },
+  "word/architektonisch/meaning": {
+    "text": "architectural, architecturally",
+    "source": "142cc55b"
+  },
+  "word/das Bauwerk/exampleTranslation": {
+    "text": "The building attracts many visitors.",
+    "source": "b187e700"
+  },
+  "word/das Bauwerk/meaning": {
+    "text": "the building, the edifice",
+    "source": "55bb3aa0"
+  },
+  "word/das Gewölbe/exampleTranslation": {
+    "text": "There’s an old vault under the church.",
+    "source": "ba653ec7"
+  },
+  "word/das Gewölbe/meaning": {
+    "text": "the vault (arched ceiling)",
+    "source": "3b5e164d"
+  },
+  "word/das Weltkulturerbe/exampleTranslation": {
+    "text": "The old town is part of the world heritage.",
+    "source": "558a1d91"
+  },
+  "word/das Weltkulturerbe/meaning": {
+    "text": "the world heritage",
+    "source": "801192a2"
+  },
+  "word/denkmalgeschützt/exampleTranslation": {
+    "text": "Our house is a listed building.",
+    "source": "185046fa"
+  },
+  "word/denkmalgeschützt/meaning": {
+    "text": "listed (as a historic building)",
+    "source": "67fb0af3"
+  },
+  "word/der Baustil/exampleTranslation": {
+    "text": "The architectural style dates from the 18th century.",
+    "source": "4fb191e6"
+  },
+  "word/der Baustil/meaning": {
+    "text": "the architectural style",
+    "source": "2fb0fc76"
+  },
+  "word/der Denkmalschutz/exampleTranslation": {
+    "text": "New windows are not allowed because the building is protected.",
+    "source": "1b33d656"
+  },
+  "word/der Denkmalschutz/meaning": {
+    "text": "the protection of historic buildings",
+    "source": "cb6f6a1d"
+  },
+  "word/der Verfall/exampleTranslation": {
+    "text": "The decay of the castle must be stopped.",
+    "source": "e5eb3328"
+  },
+  "word/der Verfall/meaning": {
+    "text": "the decay",
+    "source": "021d1e42"
+  },
+  "word/die Architektur/exampleTranslation": {
+    "text": "The architecture of this city is unique.",
+    "source": "6fe319c0"
+  },
+  "word/die Architektur/meaning": {
+    "text": "the architecture",
+    "source": "55de55d2"
+  },
+  "word/die Fassade/exampleTranslation": {
+    "text": "The façade is being painted yellow.",
+    "source": "ca6d51e3"
+  },
+  "word/die Fassade/meaning": {
+    "text": "the façade",
+    "source": "b6b8fb20"
+  },
+  "word/die Restaurierung/exampleTranslation": {
+    "text": "The restoration of the painting took a year.",
+    "source": "fb21c01c"
+  },
+  "word/die Restaurierung/meaning": {
+    "text": "the restoration",
+    "source": "e6cc94e3"
+  },
+  "word/die Säule/exampleTranslation": {
+    "text": "Each column is eight metres high.",
+    "source": "17afd0ff"
+  },
+  "word/die Säule/meaning": {
+    "text": "the column, the pillar",
+    "source": "2e8bde77"
+  },
+  "word/prunkvoll/exampleTranslation": {
+    "text": "The banqueting hall is especially magnificent.",
+    "source": "ce11e6b5"
+  },
+  "word/prunkvoll/meaning": {
+    "text": "magnificent, splendid",
+    "source": "9464c1b7"
+  },
+  "word/schlicht/exampleTranslation": {
+    "text": "The room is plain but cosy.",
+    "source": "54fde738"
+  },
+  "word/schlicht/meaning": {
+    "text": "plain, simple",
+    "source": "bd3cf04f"
+  },
+  "word/verfallen/exampleTranslation": {
+    "text": "Without care the castle will fall into disrepair.",
+    "source": "207496ac"
+  },
+  "word/verfallen/meaning": {
+    "text": "to fall into disrepair",
+    "source": "28f13e79"
+  }
+}

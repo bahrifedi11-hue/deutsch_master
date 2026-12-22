@@ -1,0 +1,390 @@
+{
+  "c1-02-let-alone/examples/0/translation": {
+    "text": "Many people can’t pay their rent, let alone save.",
+    "source": "1b476fa2"
+  },
+  "c1-02-let-alone/examples/1/translation": {
+    "text": "He doesn’t read a newspaper, let alone a book.",
+    "source": "8fcb8c86"
+  },
+  "c1-02-let-alone/examples/2/translation": {
+    "text": "The food was expensive, not to mention the wine.",
+    "source": "dfe3b8f1"
+  },
+  "c1-02-let-alone/examples/3/translation": {
+    "text": "Now I’m definitely staying!",
+    "source": "303bba3f"
+  },
+  "c1-02-let-alone/examples/4/translation": {
+    "text": "She hardly had money for bread, let alone for meat.",
+    "source": "b4e8c83b"
+  },
+  "c1-02-let-alone/exercises/0/explanation": {
+    "text": "After the negative and with a noun in the same case: [[geschweige denn ein Haus]].",
+    "source": "a282cb79"
+  },
+  "c1-02-let-alone/exercises/0/translation": {
+    "text": "He doesn’t have a flat, let alone a house.",
+    "source": "5cb27e62"
+  },
+  "c1-02-let-alone/exercises/1/explanation": {
+    "text": "The phrase is fixed: [[ganz zu schweigen von]] + Dativ.",
+    "source": "43760086"
+  },
+  "c1-02-let-alone/exercises/1/translation": {
+    "text": "The pay is low, not to mention the working hours.",
+    "source": "4ebb3c79"
+  },
+  "c1-02-let-alone/exercises/2/explanation": {
+    "text": "The negative only comes before [[geschweige denn]], and we don’t repeat it after.",
+    "source": "fcdbc534"
+  },
+  "c1-02-let-alone/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-02-let-alone/exercises/3/explanation": {
+    "text": "The sentence is negative with [[niemandem]], so we continue with [[geschweige denn]].",
+    "source": "5dc8209a"
+  },
+  "c1-02-let-alone/exercises/3/prompt": {
+    "text": "Complete with two words: [[Er spricht mit niemandem, ___ mit mir.]] (let alone)",
+    "source": "221d5f24"
+  },
+  "c1-02-let-alone/exercises/4/explanation": {
+    "text": "The more likely first ([[Lehrer]]), then the less likely ([[Schüler]]).",
+    "source": "1a31771f"
+  },
+  "c1-02-let-alone/exercises/4/translation": {
+    "text": "No teacher understands that, let alone a pupil.",
+    "source": "60faac09"
+  },
+  "c1-02-let-alone/quiz/0/translation": {
+    "text": "I don’t have a minute, let alone an hour.",
+    "source": "0c1d9798"
+  },
+  "c1-02-let-alone/quiz/1/prompt": {
+    "text": "Which order is logical?",
+    "source": "d0c4abae"
+  },
+  "c1-02-let-alone/quiz/2/translation": {
+    "text": "The roads are bad, not to mention the traffic.",
+    "source": "893e2be2"
+  },
+  "c1-02-let-alone/quiz/3/translation": {
+    "text": "If even the master can’t do it, I certainly can’t.",
+    "source": "ee0772d4"
+  },
+  "c1-02-let-alone/quiz/4/translation": {
+    "text": "I don’t have a euro, let alone a million.",
+    "source": "f27ab9de"
+  },
+  "c1-02-let-alone/sections/0/body": {
+    "text": "It comes after a negative or a negative meaning: if the easier thing isn’t possible, the harder one certainly isn’t. We name the easier thing first, then the harder:",
+    "source": "b015f31d"
+  },
+  "c1-02-let-alone/sections/0/phrases/0/translation": {
+    "text": "He can hardly walk, let alone run.",
+    "source": "4c1217e1"
+  },
+  "c1-02-let-alone/sections/0/phrases/1/translation": {
+    "text": "She doesn’t have a bike, let alone a car.",
+    "source": "d05af27d"
+  },
+  "c1-02-let-alone/sections/1/body": {
+    "text": "The same kind of word as before: verb with verb, noun with noun in the same case, and no second negative:",
+    "source": "a6eed82f"
+  },
+  "c1-02-let-alone/sections/1/phrases/0/translation": {
+    "text": "He didn’t talk to a friend, let alone to a stranger.",
+    "source": "815d2743"
+  },
+  "c1-02-let-alone/sections/1/title": {
+    "text": "What follows it?",
+    "source": "09ed129f"
+  },
+  "c1-02-let-alone/sections/2/body": {
+    "text": "With the Dativ, after a positive or negative statement: “not to mention”:",
+    "source": "5e5b9361"
+  },
+  "c1-02-let-alone/sections/2/phrases/0/translation": {
+    "text": "The rent is high, not to mention the heating costs.",
+    "source": "e9188129"
+  },
+  "c1-02-let-alone/sections/3/body": {
+    "text": "“All the more so”: with a negative [[erst recht nicht]], without a negative [[erst recht]]:",
+    "source": "2749328c"
+  },
+  "c1-02-let-alone/sections/3/phrases/0/translation": {
+    "text": "If adults don’t understand it, children certainly won’t.",
+    "source": "f8f01978"
+  },
+  "c1-02-let-alone/support/0/explanation": {
+    "text": "Verb with verb after a negative: [[geschweige denn]].",
+    "source": "fec9daa6"
+  },
+  "c1-02-let-alone/support/0/translation": {
+    "text": "The dog can’t sit, let alone dance.",
+    "source": "586ef29a"
+  },
+  "c1-02-let-alone/support/1/explanation": {
+    "text": "The same case before and after: [[helfen]] with the Dativ.",
+    "source": "9ae4e99b"
+  },
+  "c1-02-let-alone/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-02-let-alone/support/10/explanation": {
+    "text": "The sentence has no negative: [[geschweige denn]] doesn’t fit, and [[ganz zu schweigen]] needs [[von]].",
+    "source": "a1746d58"
+  },
+  "c1-02-let-alone/support/10/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-02-let-alone/support/11/explanation": {
+    "text": "“Now more than ever”: [[erst recht]].",
+    "source": "f1d32285"
+  },
+  "c1-02-let-alone/support/11/translation": {
+    "text": "If it’s forbidden, he does it all the more!",
+    "source": "4137b257"
+  },
+  "c1-02-let-alone/support/12/explanation": {
+    "text": "The expression: [[erst recht nicht]].",
+    "source": "031330e8"
+  },
+  "c1-02-let-alone/support/12/prompt": {
+    "text": "Complete with one word: [[Ich mag keinen Tee, und kalten Tee erst ___ nicht.]]",
+    "source": "6bfaac74"
+  },
+  "c1-02-let-alone/support/13/explanation": {
+    "text": "[[erst recht nicht]] = certainly not.",
+    "source": "57886a1d"
+  },
+  "c1-02-let-alone/support/13/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-02-let-alone/support/14/explanation": {
+    "text": "[[erst recht]] at the end of the sentence for emphasis.",
+    "source": "0c8266d8"
+  },
+  "c1-02-let-alone/support/14/translation": {
+    "text": "Now I’m definitely going to do it.",
+    "source": "9c952cb7"
+  },
+  "c1-02-let-alone/support/2/explanation": {
+    "text": "The phrase has two words: [[geschweige denn]].",
+    "source": "d805eb1a"
+  },
+  "c1-02-let-alone/support/2/prompt": {
+    "text": "Complete with one word: [[Wir haben kein Brot, ___ denn Kuchen.]]",
+    "source": "ee2a41d0"
+  },
+  "c1-02-let-alone/support/3/answer": {
+    "text": "he hardly says hello and never talks",
+    "source": "43d1a759"
+  },
+  "c1-02-let-alone/support/3/distractors/0": {
+    "text": "he says hello and talks a lot",
+    "source": "2c54bd69"
+  },
+  "c1-02-let-alone/support/3/distractors/1": {
+    "text": "he talks but doesn’t say hello",
+    "source": "4308d341"
+  },
+  "c1-02-let-alone/support/3/explanation": {
+    "text": "[[kaum]] has a negative meaning, and the harder thing ([[reden]]) certainly doesn’t happen.",
+    "source": "41e63268"
+  },
+  "c1-02-let-alone/support/3/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-02-let-alone/support/4/explanation": {
+    "text": "The easier thing first (a kilometre), then the harder (a marathon).",
+    "source": "dff72532"
+  },
+  "c1-02-let-alone/support/4/prompt": {
+    "text": "Which order is logical?",
+    "source": "d0c4abae"
+  },
+  "c1-02-let-alone/support/5/explanation": {
+    "text": "The second is more expensive and further out of reach than the first.",
+    "source": "896a6cdd"
+  },
+  "c1-02-let-alone/support/5/translation": {
+    "text": "I can’t afford a bike, let alone a car.",
+    "source": "74cdfe8a"
+  },
+  "c1-02-let-alone/support/6/answer": {
+    "text": "the easier or more likely thing",
+    "source": "c4fd860e"
+  },
+  "c1-02-let-alone/support/6/distractors/0": {
+    "text": "the harder thing",
+    "source": "4c43b138"
+  },
+  "c1-02-let-alone/support/6/distractors/1": {
+    "text": "what happened first",
+    "source": "4e2dfac7"
+  },
+  "c1-02-let-alone/support/6/explanation": {
+    "text": "If the easier thing is impossible, the harder one certainly is.",
+    "source": "9e7fbcd9"
+  },
+  "c1-02-let-alone/support/6/prompt": {
+    "text": "What do we name first with [[geschweige denn]]?",
+    "source": "dcc26015"
+  },
+  "c1-02-let-alone/support/7/explanation": {
+    "text": "[[ganz zu schweigen von]] with the Dativ.",
+    "source": "e5e93fbf"
+  },
+  "c1-02-let-alone/support/7/prompt": {
+    "text": "Complete with a preposition: [[Das Hotel war laut, ganz zu schweigen ___ dem Essen.]]",
+    "source": "4e48a395"
+  },
+  "c1-02-let-alone/support/8/explanation": {
+    "text": "[[von]] with the dative: [[der Garten → dem Garten]].",
+    "source": "eb537e70"
+  },
+  "c1-02-let-alone/support/8/translation": {
+    "text": "The house is old, not to mention the garden.",
+    "source": "c70e6ac1"
+  },
+  "c1-02-let-alone/support/9/explanation": {
+    "text": "The phrase after the comma: [[ganz zu schweigen von]].",
+    "source": "bfed067d"
+  },
+  "c1-02-let-alone/support/9/translation": {
+    "text": "The trip was expensive, not to mention the hotel.",
+    "source": "7ef8d381"
+  },
+  "c1-02-let-alone/title": {
+    "text": "Let alone: geschweige denn",
+    "source": "a4221acb"
+  },
+  "word/benachteiligen/exampleTranslation": {
+    "text": "The law must not disadvantage anyone.",
+    "source": "3b3b9528"
+  },
+  "word/benachteiligen/meaning": {
+    "text": "to disadvantage, to discriminate against",
+    "source": "029cbefc"
+  },
+  "word/das Existenzminimum/exampleTranslation": {
+    "text": "The family lives below subsistence level.",
+    "source": "865095cf"
+  },
+  "word/das Existenzminimum/meaning": {
+    "text": "the subsistence level",
+    "source": "0e28ac36"
+  },
+  "word/der Niedriglohn/exampleTranslation": {
+    "text": "Nobody can live on such a low wage.",
+    "source": "71ec586a"
+  },
+  "word/der Niedriglohn/meaning": {
+    "text": "the low wage",
+    "source": "858cf247"
+  },
+  "word/der Sozialstaat/exampleTranslation": {
+    "text": "A strong welfare state protects the weak.",
+    "source": "eb141071"
+  },
+  "word/der Sozialstaat/meaning": {
+    "text": "the welfare state",
+    "source": "a1a62933"
+  },
+  "word/die Benachteiligung/exampleTranslation": {
+    "text": "She is suing for discrimination at work.",
+    "source": "8c72d44a"
+  },
+  "word/die Benachteiligung/meaning": {
+    "text": "the discrimination, the disadvantage",
+    "source": "5f0f0301"
+  },
+  "word/die Chancengleichheit/exampleTranslation": {
+    "text": "There are no equal opportunities without good schools.",
+    "source": "ce6d3ab4"
+  },
+  "word/die Chancengleichheit/meaning": {
+    "text": "the equal opportunities",
+    "source": "ea2d73e6"
+  },
+  "word/die Existenzangst/exampleTranslation": {
+    "text": "Many artists know what it is to fear for their livelihood.",
+    "source": "82ee7019"
+  },
+  "word/die Existenzangst/meaning": {
+    "text": "the fear for one’s livelihood",
+    "source": "48a67c71"
+  },
+  "word/die Grundsicherung/exampleTranslation": {
+    "text": "He has been getting basic income support since March.",
+    "source": "3ffcb06e"
+  },
+  "word/die Grundsicherung/meaning": {
+    "text": "the basic income support",
+    "source": "eed8b8f5"
+  },
+  "word/die Teilhabe/exampleTranslation": {
+    "text": "Education is important for participation in society.",
+    "source": "24a9b453"
+  },
+  "word/die Teilhabe/meaning": {
+    "text": "the participation (in society)",
+    "source": "82d96fc3"
+  },
+  "word/die Umverteilung/exampleTranslation": {
+    "text": "The party is calling for redistribution from top to bottom.",
+    "source": "43a69b44"
+  },
+  "word/die Umverteilung/meaning": {
+    "text": "the redistribution (of wealth)",
+    "source": "ccba404d"
+  },
+  "word/erst recht/exampleTranslation": {
+    "text": "After the criticism she’s working on more than ever.",
+    "source": "e49bb16c"
+  },
+  "word/erst recht/meaning": {
+    "text": "all the more, more than ever",
+    "source": "27b2e4e4"
+  },
+  "word/ganz zu schweigen von/exampleTranslation": {
+    "text": "The room was small, not to mention the bathroom.",
+    "source": "1ac1e56a"
+  },
+  "word/ganz zu schweigen von/meaning": {
+    "text": "not to mention",
+    "source": "2d05d6c0"
+  },
+  "word/geschweige denn/exampleTranslation": {
+    "text": "He doesn’t have the time, let alone the inclination.",
+    "source": "5287cbd9"
+  },
+  "word/geschweige denn/meaning": {
+    "text": "let alone (after a negative)",
+    "source": "e52b3ae0"
+  },
+  "word/prekär/exampleTranslation": {
+    "text": "Her financial situation has been precarious for years.",
+    "source": "d2dc1390"
+  },
+  "word/prekär/meaning": {
+    "text": "precarious",
+    "source": "0c8562ff"
+  },
+  "word/verelenden/exampleTranslation": {
+    "text": "Without help whole villages would sink into poverty.",
+    "source": "09338fc4"
+  },
+  "word/verelenden/meaning": {
+    "text": "to sink into poverty",
+    "source": "fca961cc"
+  }
+}

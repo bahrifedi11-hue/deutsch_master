@@ -1,0 +1,402 @@
+{
+  "c1-04-zero-conditional-inversion/examples/0/translation": {
+    "text": "Should the power fail, please stay calm.",
+    "source": "8393905f"
+  },
+  "c1-04-zero-conditional-inversion/examples/1/translation": {
+    "text": "Had the alarm come earlier, nobody would have been injured.",
+    "source": "e41f663d"
+  },
+  "c1-04-zero-conditional-inversion/examples/2/translation": {
+    "text": "The situation may be difficult, but we won’t give up.",
+    "source": "c8cacca1"
+  },
+  "c1-04-zero-conditional-inversion/examples/3/translation": {
+    "text": "If there’s no solution, the crisis team will meet again.",
+    "source": "7dab045c"
+  },
+  "c1-04-zero-conditional-inversion/examples/4/translation": {
+    "text": "Any help is welcome, whether money or time.",
+    "source": "9043f9f4"
+  },
+  "c1-04-zero-conditional-inversion/exercises/0/explanation": {
+    "text": "A condition without [[wenn]]: [[Sollten Sie …]] at the start of the sentence.",
+    "source": "3ee6661d"
+  },
+  "c1-04-zero-conditional-inversion/exercises/0/translation": {
+    "text": "Should you need help, press this button.",
+    "source": "d87adf8c"
+  },
+  "c1-04-zero-conditional-inversion/exercises/1/explanation": {
+    "text": "The verb [[hätte]] moves into the place of [[wenn]].",
+    "source": "dc7de109"
+  },
+  "c1-04-zero-conditional-inversion/exercises/1/prompt": {
+    "text": "Leave out [[wenn]]:",
+    "source": "a194f017"
+  },
+  "c1-04-zero-conditional-inversion/exercises/2/explanation": {
+    "text": "Concession: [[mag … auch]].",
+    "source": "d606ca46"
+  },
+  "c1-04-zero-conditional-inversion/exercises/2/translation": {
+    "text": "The house may be old, but it’s cosy.",
+    "source": "b7835a66"
+  },
+  "c1-04-zero-conditional-inversion/exercises/3/explanation": {
+    "text": "The verb [[regnet]] first instead of [[wenn]], and after the comma the verb of the main clause.",
+    "source": "cd4af332"
+  },
+  "c1-04-zero-conditional-inversion/exercises/3/translation": {
+    "text": "If it rains tomorrow, we’ll stay at home.",
+    "source": "4eb5edd7"
+  },
+  "c1-04-zero-conditional-inversion/exercises/4/explanation": {
+    "text": "The pair: [[sei es … sei es …]]",
+    "source": "8f36f049"
+  },
+  "c1-04-zero-conditional-inversion/exercises/4/prompt": {
+    "text": "Complete with one word: [[Er ist nie pünktlich, sei es im Beruf, ___ es privat.]]",
+    "source": "d136d93f"
+  },
+  "c1-04-zero-conditional-inversion/quiz/0/translation": {
+    "text": "Should the weather turn bad, we’ll cancel the party.",
+    "source": "9a7bff7c"
+  },
+  "c1-04-zero-conditional-inversion/quiz/1/prompt": {
+    "text": "Leave out [[wenn]]:",
+    "source": "a194f017"
+  },
+  "c1-04-zero-conditional-inversion/quiz/2/translation": {
+    "text": "He may be tired, but he carries on working.",
+    "source": "06359af9"
+  },
+  "c1-04-zero-conditional-inversion/quiz/3/translation": {
+    "text": "We need everyone, whether as a driver or as a cook.",
+    "source": "bd1a13d7"
+  },
+  "c1-04-zero-conditional-inversion/quiz/4/translation": {
+    "text": "If we had money, we would buy the house.",
+    "source": "3928d027"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/body": {
+    "text": "We drop [[wenn]] and put the verb at the start of the sentence. The style is formal or written:",
+    "source": "fcea2954"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/phrases/0/translation": {
+    "text": "Should you have any questions, please call.",
+    "source": "b35026e5"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/phrases/1/translation": {
+    "text": "Had I known that, I would have come.",
+    "source": "9dc3eba7"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/phrases/2/translation": {
+    "text": "If the water keeps rising, the village will have to be evacuated.",
+    "source": "d7c44316"
+  },
+  "c1-04-zero-conditional-inversion/sections/0/title": {
+    "text": "The verb first instead of wenn",
+    "source": "f9553357"
+  },
+  "c1-04-zero-conditional-inversion/sections/1/body": {
+    "text": "[[mögen]] first and [[auch]] after the subject: “however …, although …”. The main clause keeps its normal order:",
+    "source": "89c83cb1"
+  },
+  "c1-04-zero-conditional-inversion/sections/1/phrases/0/translation": {
+    "text": "He may be rich, but he isn’t happy.",
+    "source": "2fecc5a3"
+  },
+  "c1-04-zero-conditional-inversion/sections/1/title": {
+    "text": "mag … auch: concession",
+    "source": "d85f6a88"
+  },
+  "c1-04-zero-conditional-inversion/sections/2/body": {
+    "text": "“Whether … or …”, for naming possibilities that don’t change the result:",
+    "source": "8628cc1b"
+  },
+  "c1-04-zero-conditional-inversion/sections/2/phrases/0/translation": {
+    "text": "He always helps, whether by day or by night.",
+    "source": "48958055"
+  },
+  "c1-04-zero-conditional-inversion/sections/3/body": {
+    "text": "The verb first can also be a question. In a condition a comma follows, then the main clause with its verb first (sometimes after [[so]] or [[dann]]):",
+    "source": "dd24b996"
+  },
+  "c1-04-zero-conditional-inversion/sections/3/phrases/0/translation": {
+    "text": "If he doesn’t come, we’ll start without him.",
+    "source": "0d30e2f1"
+  },
+  "c1-04-zero-conditional-inversion/sections/3/title": {
+    "text": "Don’t mix them up",
+    "source": "92c8ad3d"
+  },
+  "c1-04-zero-conditional-inversion/support/0/explanation": {
+    "text": "With [[Sie]]: [[Sollten Sie …]]",
+    "source": "b065b039"
+  },
+  "c1-04-zero-conditional-inversion/support/0/prompt": {
+    "text": "Complete with the verb [[sollen]]: [[___ Sie Fragen haben, schreiben Sie uns.]]",
+    "source": "6bd03905"
+  },
+  "c1-04-zero-conditional-inversion/support/1/explanation": {
+    "text": "The verb first with a main clause after it = [[wenn]].",
+    "source": "16a2d39e"
+  },
+  "c1-04-zero-conditional-inversion/support/1/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-04-zero-conditional-inversion/support/10/answer": {
+    "text": "he’s fair in spite of being strict",
+    "source": "e0de1b7a"
+  },
+  "c1-04-zero-conditional-inversion/support/10/distractors/0": {
+    "text": "he’s strict because he’s fair",
+    "source": "28aac65a"
+  },
+  "c1-04-zero-conditional-inversion/support/10/distractors/1": {
+    "text": "he’s neither fair nor strict",
+    "source": "325e9a54"
+  },
+  "c1-04-zero-conditional-inversion/support/10/explanation": {
+    "text": "[[mag … auch]] = “although”.",
+    "source": "73e5a655"
+  },
+  "c1-04-zero-conditional-inversion/support/10/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-04-zero-conditional-inversion/support/11/explanation": {
+    "text": "We repeat [[sei es]] before each possibility.",
+    "source": "8affd66e"
+  },
+  "c1-04-zero-conditional-inversion/support/11/prompt": {
+    "text": "Complete with two words: [[Sie reist viel, ___ beruflich, sei es privat.]]",
+    "source": "de1f4dd4"
+  },
+  "c1-04-zero-conditional-inversion/support/12/explanation": {
+    "text": "The phrase is fixed on both sides: [[sei es …, sei es …]]",
+    "source": "d1003ebb"
+  },
+  "c1-04-zero-conditional-inversion/support/12/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-04-zero-conditional-inversion/support/13/explanation": {
+    "text": "[[es sei denn]] means “unless”, and here we name two possibilities.",
+    "source": "a8ce0fbe"
+  },
+  "c1-04-zero-conditional-inversion/support/13/translation": {
+    "text": "He always finds a reason, be it the weather or the traffic.",
+    "source": "3254558b"
+  },
+  "c1-04-zero-conditional-inversion/support/14/explanation": {
+    "text": "Two possibilities after the comma, each with [[sei es]] before it.",
+    "source": "a3e31ebc"
+  },
+  "c1-04-zero-conditional-inversion/support/14/translation": {
+    "text": "You learn everywhere, whether at home or on the move.",
+    "source": "45507bcd"
+  },
+  "c1-04-zero-conditional-inversion/support/2/explanation": {
+    "text": "[[findet]] first instead of [[wenn]].",
+    "source": "c6d8b719"
+  },
+  "c1-04-zero-conditional-inversion/support/2/translation": {
+    "text": "If you find the key, please call.",
+    "source": "352b10dc"
+  },
+  "c1-04-zero-conditional-inversion/support/3/explanation": {
+    "text": "An unlikely condition: [[würde]] at the start of the sentence instead of [[wenn]].",
+    "source": "2d53561f"
+  },
+  "c1-04-zero-conditional-inversion/support/3/translation": {
+    "text": "If the dam were to break, the town would be in danger.",
+    "source": "77179f27"
+  },
+  "c1-04-zero-conditional-inversion/support/4/explanation": {
+    "text": "The Partizip II [[geahnt]] with [[haben]]: [[hätte … geahnt]].",
+    "source": "ec1f43d7"
+  },
+  "c1-04-zero-conditional-inversion/support/4/translation": {
+    "text": "Had I suspected that, I would have warned you.",
+    "source": "b7193060"
+  },
+  "c1-04-zero-conditional-inversion/support/5/explanation": {
+    "text": "[[fahren]] is a verb of movement with [[sein]]: [[wäre … gefahren]].",
+    "source": "cd1b726d"
+  },
+  "c1-04-zero-conditional-inversion/support/5/translation": {
+    "text": "Had she driven more slowly, nothing would have happened.",
+    "source": "25a2ccdc"
+  },
+  "c1-04-zero-conditional-inversion/support/6/answer": {
+    "text": "he didn’t ask, so I didn’t help",
+    "source": "abb14317"
+  },
+  "c1-04-zero-conditional-inversion/support/6/distractors/0": {
+    "text": "he asked and I helped him",
+    "source": "77be578e"
+  },
+  "c1-04-zero-conditional-inversion/support/6/distractors/1": {
+    "text": "he will ask and I’ll help him",
+    "source": "0167f6f9"
+  },
+  "c1-04-zero-conditional-inversion/support/6/explanation": {
+    "text": "Konjunktiv II in the past: it didn’t happen.",
+    "source": "d6ce159a"
+  },
+  "c1-04-zero-conditional-inversion/support/6/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-04-zero-conditional-inversion/support/7/explanation": {
+    "text": "[[anfangen]] with [[haben]]: [[hätten … angefangen]].",
+    "source": "8275a04a"
+  },
+  "c1-04-zero-conditional-inversion/support/7/prompt": {
+    "text": "Complete with a verb: [[___ wir früher angefangen, wären wir jetzt fertig.]]",
+    "source": "443d737f"
+  },
+  "c1-04-zero-conditional-inversion/support/8/explanation": {
+    "text": "[[mag]] is a modal verb: the infinitive [[sein]] is at the end.",
+    "source": "e2ddf9b6"
+  },
+  "c1-04-zero-conditional-inversion/support/8/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-04-zero-conditional-inversion/support/9/explanation": {
+    "text": "In the plural: [[mögen … auch]].",
+    "source": "06befa86"
+  },
+  "c1-04-zero-conditional-inversion/support/9/translation": {
+    "text": "Prices may go up, but people keep on buying.",
+    "source": "7dfef361"
+  },
+  "c1-04-zero-conditional-inversion/title": {
+    "text": "Conditions without wenn and other forms",
+    "source": "46dc31f9"
+  },
+  "word/das Krisenmanagement/exampleTranslation": {
+    "text": "The city’s crisis management was exemplary.",
+    "source": "71048187"
+  },
+  "word/das Krisenmanagement/meaning": {
+    "text": "the crisis management",
+    "source": "093d3878"
+  },
+  "word/deeskalieren/exampleTranslation": {
+    "text": "The police tried to de-escalate the situation.",
+    "source": "7d8e900a"
+  },
+  "word/deeskalieren/meaning": {
+    "text": "to de-escalate",
+    "source": "b7876635"
+  },
+  "word/der Engpass/exampleTranslation": {
+    "text": "There is a shortage of medicines.",
+    "source": "58d6d6cd"
+  },
+  "word/der Engpass/meaning": {
+    "text": "the shortage, the bottleneck",
+    "source": "bcce61c4"
+  },
+  "word/der Ernstfall/exampleTranslation": {
+    "text": "In a real emergency every minute counts.",
+    "source": "fe445133"
+  },
+  "word/der Ernstfall/meaning": {
+    "text": "the real emergency",
+    "source": "757d698d"
+  },
+  "word/der Krisenstab/exampleTranslation": {
+    "text": "The crisis team meets every morning.",
+    "source": "5664838f"
+  },
+  "word/der Krisenstab/meaning": {
+    "text": "the crisis team",
+    "source": "20cb3602"
+  },
+  "word/der Notstand/exampleTranslation": {
+    "text": "The government declared a state of emergency.",
+    "source": "805924b8"
+  },
+  "word/der Notstand/meaning": {
+    "text": "the state of emergency",
+    "source": "7f22957c"
+  },
+  "word/die Eindämmung/exampleTranslation": {
+    "text": "Everyone is working on containing the disease.",
+    "source": "c10493cc"
+  },
+  "word/die Eindämmung/meaning": {
+    "text": "the containment",
+    "source": "0dd9c4e6"
+  },
+  "word/die Eskalation/exampleTranslation": {
+    "text": "Both countries want to avoid an escalation.",
+    "source": "fe71dc9c"
+  },
+  "word/die Eskalation/meaning": {
+    "text": "the escalation",
+    "source": "d3a46b01"
+  },
+  "word/die Notlage/exampleTranslation": {
+    "text": "The family is in financial hardship.",
+    "source": "b16bbf05"
+  },
+  "word/die Notlage/meaning": {
+    "text": "the predicament, the hardship",
+    "source": "8776e7e8"
+  },
+  "word/die Resilienz/exampleTranslation": {
+    "text": "Resilience can be trained.",
+    "source": "385086f2"
+  },
+  "word/die Resilienz/meaning": {
+    "text": "the resilience",
+    "source": "f024e3ae"
+  },
+  "word/eindämmen/exampleTranslation": {
+    "text": "The fire brigade managed to contain the fire.",
+    "source": "590c405c"
+  },
+  "word/eindämmen/meaning": {
+    "text": "to contain (stop spreading)",
+    "source": "ad3af816"
+  },
+  "word/eskalieren/exampleTranslation": {
+    "text": "The argument could quickly escalate.",
+    "source": "1f809513"
+  },
+  "word/eskalieren/meaning": {
+    "text": "to escalate",
+    "source": "43f51186"
+  },
+  "word/gewappnet/exampleTranslation": {
+    "text": "We’re prepared for the winter.",
+    "source": "6c59f68b"
+  },
+  "word/gewappnet/meaning": {
+    "text": "prepared, equipped (for a danger)",
+    "source": "f770c7ff"
+  },
+  "word/sei es/exampleTranslation": {
+    "text": "We’re happy to help, be it with money or with advice.",
+    "source": "5e1e8edf"
+  },
+  "word/sei es/meaning": {
+    "text": "be it, whether",
+    "source": "e382ffc1"
+  },
+  "word/sich zuspitzen/exampleTranslation": {
+    "text": "The conflict could intensify further.",
+    "source": "f2cda725"
+  },
+  "word/sich zuspitzen/meaning": {
+    "text": "to come to a head, to intensify",
+    "source": "40905d4e"
+  }
+}

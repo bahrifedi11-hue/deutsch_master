@@ -1,0 +1,430 @@
+{
+  "c1-47-regional-spoken/examples/0/translation": {
+    "text": "Fancy an ice cream?",
+    "source": "696e80e8"
+  },
+  "c1-47-regional-spoken/examples/1/translation": {
+    "text": "The book’s on the table.",
+    "source": "d5d7d739"
+  },
+  "c1-47-regional-spoken/examples/2/translation": {
+    "text": "Hello, what can I get you?",
+    "source": "06e03941"
+  },
+  "c1-47-regional-spoken/examples/3/translation": {
+    "text": "We had a little chat.",
+    "source": "1bd1de70"
+  },
+  "c1-47-regional-spoken/examples/4/translation": {
+    "text": "In Cologne people eat “Himmel un Ääd”: apples and potatoes.",
+    "source": "0171021e"
+  },
+  "c1-47-regional-spoken/exercises/0/explanation": {
+    "text": "The same meaning: [[haste]] = [[hast du]].",
+    "source": "e1dc739a"
+  },
+  "c1-47-regional-spoken/exercises/0/prompt": {
+    "text": "What is the written form?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/exercises/1/explanation": {
+    "text": "In writing, possession is with the Genitiv or [[von]].",
+    "source": "481f1485"
+  },
+  "c1-47-regional-spoken/exercises/1/prompt": {
+    "text": "What is the written form?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/exercises/2/explanation": {
+    "text": "[[Moin]] is the greeting of the north.",
+    "source": "18a8370d"
+  },
+  "c1-47-regional-spoken/exercises/2/translation": {
+    "text": "In Hamburg people say “Moin” all day long.",
+    "source": "602790ca"
+  },
+  "c1-47-regional-spoken/exercises/3/explanation": {
+    "text": "In writing: the verb at the end of the [[weil]] clause.",
+    "source": "f50097cb"
+  },
+  "c1-47-regional-spoken/exercises/3/translation": {
+    "text": "He’s staying at home because he’s ill.",
+    "source": "c36e1ca8"
+  },
+  "c1-47-regional-spoken/exercises/4/explanation": {
+    "text": "The apostrophe replaces [[e]].",
+    "source": "1f3dd2ba"
+  },
+  "c1-47-regional-spoken/exercises/4/prompt": {
+    "text": "Write the full form: [[gibt's = gibt ___]]",
+    "source": "f8e92783"
+  },
+  "c1-47-regional-spoken/quiz/0/prompt": {
+    "text": "What is the written form?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/quiz/1/prompt": {
+    "text": "Which sentence is suitable for writing?",
+    "source": "436f6cd0"
+  },
+  "c1-47-regional-spoken/quiz/2/prompt": {
+    "text": "What is the written form?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/quiz/3/translation": {
+    "text": "In Zurich people greet each other with “Grüezi”.",
+    "source": "983420e0"
+  },
+  "c1-47-regional-spoken/quiz/4/translation": {
+    "text": "We’re staying here because the weather is lovely.",
+    "source": "b82b3b25"
+  },
+  "c1-47-regional-spoken/sections/0/body": {
+    "text": "[[haste = hast du]] · [['nen = einen]] · [[gibt's = gibt es]] · [[aufm = auf dem]]. We understand them and only write them in private messages:",
+    "source": "db6d241d"
+  },
+  "c1-47-regional-spoken/sections/0/phrases/0/translation": {
+    "text": "Got a pen?",
+    "source": "63e5a2c6"
+  },
+  "c1-47-regional-spoken/sections/0/phrases/1/translation": {
+    "text": "What’s new?",
+    "source": "1bb27bc8"
+  },
+  "c1-47-regional-spoken/sections/0/title": {
+    "text": "Short forms in speech",
+    "source": "bf46f7c0"
+  },
+  "c1-47-regional-spoken/sections/1/body": {
+    "text": "In speech we hear a pause after [[weil]] and then a main clause. In writing the verb is at the end:",
+    "source": "45ddbd86"
+  },
+  "c1-47-regional-spoken/sections/1/phrases/0/translation": {
+    "text": "I’m off now, because … I’ve still got loads to do.",
+    "source": "69ff023e"
+  },
+  "c1-47-regional-spoken/sections/1/phrases/1/translation": {
+    "text": "In writing: …, because I still have a lot to do. (verb at the end)",
+    "source": "6049be1f"
+  },
+  "c1-47-regional-spoken/sections/1/title": {
+    "text": "weil in speech",
+    "source": "0281304d"
+  },
+  "c1-47-regional-spoken/sections/2/body": {
+    "text": "We often hear them but don’t write them: [[dem Peter sein Auto = Peters Auto]] · [[ich tu gerade kochen = ich koche gerade]]:",
+    "source": "1e71f8b2"
+  },
+  "c1-47-regional-spoken/sections/2/phrases/0/translation": {
+    "text": "Whose dog is that? (spoken) = Whose dog is that? (written)",
+    "source": "777394e7"
+  },
+  "c1-47-regional-spoken/sections/2/title": {
+    "text": "Possession with the Dativ, and tun",
+    "source": "bdb4ebcb"
+  },
+  "c1-47-regional-spoken/sections/3/body": {
+    "text": "[[Moin]] in the north (all day long) · [[Grüß Gott / Servus]] in Bavaria and Austria · [[Grüezi]] in Switzerland:",
+    "source": "8f3bb99e"
+  },
+  "c1-47-regional-spoken/sections/3/phrases/0/translation": {
+    "text": "Hi there! So, how are things?",
+    "source": "6dcbcfd8"
+  },
+  "c1-47-regional-spoken/sections/3/title": {
+    "text": "Greetings",
+    "source": "d64c6344"
+  },
+  "c1-47-regional-spoken/support/0/explanation": {
+    "text": "The same meaning: [['s]] = [[es]].",
+    "source": "5d76c31a"
+  },
+  "c1-47-regional-spoken/support/0/prompt": {
+    "text": "Write the full form: [[Was gibt's? = Was gibt ___?]]",
+    "source": "1c300fdf"
+  },
+  "c1-47-regional-spoken/support/1/explanation": {
+    "text": "The same meaning: [[aufm]] = [[auf dem]].",
+    "source": "9e5e31f7"
+  },
+  "c1-47-regional-spoken/support/1/prompt": {
+    "text": "What is the written form?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/support/10/answer": {
+    "text": "in Bavaria and Austria",
+    "source": "dca7879d"
+  },
+  "c1-47-regional-spoken/support/10/distractors/0": {
+    "text": "in Hamburg",
+    "source": "10999cab"
+  },
+  "c1-47-regional-spoken/support/10/distractors/1": {
+    "text": "in Kiel",
+    "source": "73459c9e"
+  },
+  "c1-47-regional-spoken/support/10/explanation": {
+    "text": "The greeting of the south.",
+    "source": "919a5062"
+  },
+  "c1-47-regional-spoken/support/10/prompt": {
+    "text": "Where do people say [[Grüß Gott]]?",
+    "source": "ba7cb92d"
+  },
+  "c1-47-regional-spoken/support/11/answer": {
+    "text": "at any time of day",
+    "source": "29f7322f"
+  },
+  "c1-47-regional-spoken/support/11/distractors/0": {
+    "text": "only at night",
+    "source": "278d3185"
+  },
+  "c1-47-regional-spoken/support/11/distractors/1": {
+    "text": "when saying goodbye in court",
+    "source": "87c55b25"
+  },
+  "c1-47-regional-spoken/support/11/explanation": {
+    "text": "It looks like [[Morgen]], but it can be used all day long.",
+    "source": "0dbc6589"
+  },
+  "c1-47-regional-spoken/support/11/prompt": {
+    "text": "When do we say [[Moin]]?",
+    "source": "5d6e3999"
+  },
+  "c1-47-regional-spoken/support/12/explanation": {
+    "text": "[[Grüezi]] = hello in Switzerland.",
+    "source": "3a7f00f2"
+  },
+  "c1-47-regional-spoken/support/12/prompt": {
+    "text": "Which greeting suits a traveller to Switzerland?",
+    "source": "a4df071c"
+  },
+  "c1-47-regional-spoken/support/13/explanation": {
+    "text": "[[is = ist]] and [['n = ein]].",
+    "source": "9a22e55d"
+  },
+  "c1-47-regional-spoken/support/13/prompt": {
+    "text": "What is the written form?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/support/14/explanation": {
+    "text": "Only the conjugated verb is at the end.",
+    "source": "c1467008"
+  },
+  "c1-47-regional-spoken/support/14/translation": {
+    "text": "In writing: I’m staying because I like it here.",
+    "source": "f49100da"
+  },
+  "c1-47-regional-spoken/support/2/explanation": {
+    "text": "The same meaning: [[kannste]] = [[kannst du]].",
+    "source": "e77006da"
+  },
+  "c1-47-regional-spoken/support/2/prompt": {
+    "text": "What is the written form?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/support/3/answer": {
+    "text": "in everyday speech",
+    "source": "0a33e039"
+  },
+  "c1-47-regional-spoken/support/3/distractors/0": {
+    "text": "in laws",
+    "source": "2a659d40"
+  },
+  "c1-47-regional-spoken/support/3/distractors/1": {
+    "text": "in school books",
+    "source": "670bf9b3"
+  },
+  "c1-47-regional-spoken/support/3/explanation": {
+    "text": "In writing the verb is always at the end.",
+    "source": "1e6bf829"
+  },
+  "c1-47-regional-spoken/support/3/prompt": {
+    "text": "Where do we hear a main clause after [[weil]]?",
+    "source": "99488f42"
+  },
+  "c1-47-regional-spoken/support/4/explanation": {
+    "text": "The conjugated verb at the end of the clause.",
+    "source": "67540331"
+  },
+  "c1-47-regional-spoken/support/4/translation": {
+    "text": "In writing: she’s laughing because the joke is good.",
+    "source": "991cc8ee"
+  },
+  "c1-47-regional-spoken/support/5/explanation": {
+    "text": "The written order: [[habe]] at the end.",
+    "source": "bd5a4184"
+  },
+  "c1-47-regional-spoken/support/5/translation": {
+    "text": "I’m calling because I have a question.",
+    "source": "ae3502d9"
+  },
+  "c1-47-regional-spoken/support/6/explanation": {
+    "text": "Possession with the Genitiv.",
+    "source": "15372e09"
+  },
+  "c1-47-regional-spoken/support/6/prompt": {
+    "text": "What is the written form?",
+    "source": "2ca80bf9"
+  },
+  "c1-47-regional-spoken/support/7/explanation": {
+    "text": "The question is about the owner: [[wessen]].",
+    "source": "ff8a9279"
+  },
+  "c1-47-regional-spoken/support/7/translation": {
+    "text": "Instead of “Wem sein Hut ist das?” you write “Wessen Hut ist das?”.",
+    "source": "1cf2c536"
+  },
+  "c1-47-regional-spoken/support/8/answer": {
+    "text": "in a message to a friend",
+    "source": "93ff9f58"
+  },
+  "c1-47-regional-spoken/support/8/distractors/0": {
+    "text": "in a job application",
+    "source": "c670aac4"
+  },
+  "c1-47-regional-spoken/support/8/distractors/1": {
+    "text": "in an academic article",
+    "source": "71ea494c"
+  },
+  "c1-47-regional-spoken/support/8/explanation": {
+    "text": "Short forms are for private messages.",
+    "source": "6fec6dd3"
+  },
+  "c1-47-regional-spoken/support/8/prompt": {
+    "text": "Where can we write [[haste]]?",
+    "source": "03ff106f"
+  },
+  "c1-47-regional-spoken/support/9/explanation": {
+    "text": "We write the verb directly without [[tun]].",
+    "source": "f4799e4c"
+  },
+  "c1-47-regional-spoken/support/9/translation": {
+    "text": "I’m making soup at the moment.",
+    "source": "6f57fd0e"
+  },
+  "c1-47-regional-spoken/title": {
+    "text": "Regional spoken German",
+    "source": "240ec75f"
+  },
+  "word/Moin/exampleTranslation": {
+    "text": "Hello, is this seat free?",
+    "source": "8da9fa15"
+  },
+  "word/Moin/meaning": {
+    "text": "hello (in the north)",
+    "source": "7e6fa95a"
+  },
+  "word/bodenständig/exampleTranslation": {
+    "text": "She stayed down-to-earth despite her success.",
+    "source": "318e5a81"
+  },
+  "word/bodenständig/meaning": {
+    "text": "down-to-earth",
+    "source": "d2d2ae76"
+  },
+  "word/das Wirtshaus/exampleTranslation": {
+    "text": "There’s roast meat at the inn today.",
+    "source": "e5603f96"
+  },
+  "word/das Wirtshaus/meaning": {
+    "text": "the inn, the traditional restaurant",
+    "source": "950e1649"
+  },
+  "word/deftig/exampleTranslation": {
+    "text": "The food in the mountains is hearty.",
+    "source": "d939f881"
+  },
+  "word/deftig/meaning": {
+    "text": "hearty, substantial (food)",
+    "source": "31613c3f"
+  },
+  "word/der Kiez/exampleTranslation": {
+    "text": "Everyone knows everyone in our neighbourhood.",
+    "source": "577b7023"
+  },
+  "word/der Kiez/meaning": {
+    "text": "the neighbourhood (in Berlin and Hamburg)",
+    "source": "8a8e7e3d"
+  },
+  "word/der Plausch/exampleTranslation": {
+    "text": "Do stay for a chat!",
+    "source": "f5b11272"
+  },
+  "word/der Plausch/meaning": {
+    "text": "the chat",
+    "source": "d63da668"
+  },
+  "word/der Schrebergarten/exampleTranslation": {
+    "text": "They’re at their allotment at the weekend.",
+    "source": "9f8a38be"
+  },
+  "word/der Schrebergarten/meaning": {
+    "text": "the allotment garden",
+    "source": "1aff151e"
+  },
+  "word/der Stammtisch/exampleTranslation": {
+    "text": "The regulars meet every Tuesday.",
+    "source": "9d2e69b2"
+  },
+  "word/der Stammtisch/meaning": {
+    "text": "the regulars’ table, the regular get-together",
+    "source": "9a07c5b3"
+  },
+  "word/die Bodenständigkeit/exampleTranslation": {
+    "text": "People like his down-to-earth manner.",
+    "source": "eabea66d"
+  },
+  "word/die Bodenständigkeit/meaning": {
+    "text": "the down-to-earth manner",
+    "source": "0a6272e8"
+  },
+  "word/die Eigenart/exampleTranslation": {
+    "text": "Every region has its own character.",
+    "source": "dee23333"
+  },
+  "word/die Eigenart/meaning": {
+    "text": "the peculiarity, the special character",
+    "source": "12b7ffc4"
+  },
+  "word/eigenartig/exampleTranslation": {
+    "text": "This cheese smells peculiar.",
+    "source": "be570cf4"
+  },
+  "word/eigenartig/meaning": {
+    "text": "strange, peculiar",
+    "source": "d9ef67b2"
+  },
+  "word/heimatverbunden/exampleTranslation": {
+    "text": "The people here are very attached to their region.",
+    "source": "2b655456"
+  },
+  "word/heimatverbunden/meaning": {
+    "text": "attached to one’s home region",
+    "source": "6cece7ff"
+  },
+  "word/schnacken/exampleTranslation": {
+    "text": "The neighbours are chatting over the fence.",
+    "source": "17ef63ed"
+  },
+  "word/schnacken/meaning": {
+    "text": "to chat (in the north)",
+    "source": "50899d95"
+  },
+  "word/schwätzen/exampleTranslation": {
+    "text": "You’re not supposed to chatter at school.",
+    "source": "71711920"
+  },
+  "word/schwätzen/meaning": {
+    "text": "to chatter (in the south-west)",
+    "source": "3e41bfd2"
+  },
+  "word/urig/exampleTranslation": {
+    "text": "The hut is small and rustic.",
+    "source": "c1355cba"
+  },
+  "word/urig/meaning": {
+    "text": "rustic, full of old-world charm",
+    "source": "d3e149e0"
+  }
+}

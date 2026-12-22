@@ -1,0 +1,402 @@
+{
+  "c1-01-insofar-clauses/examples/0/translation": {
+    "text": "The criticism is justified in so far as important data are missing.",
+    "source": "0de0885e"
+  },
+  "c1-01-insofar-clauses/examples/1/translation": {
+    "text": "The researchers are checking to what extent the results can be transferred.",
+    "source": "68b02b14"
+  },
+  "c1-01-insofar-clauses/examples/2/translation": {
+    "text": "As far as is known, nobody was injured.",
+    "source": "8e066ddc"
+  },
+  "c1-01-insofar-clauses/examples/3/translation": {
+    "text": "Can you explain in what way the two models differ?",
+    "source": "b0361ca3"
+  },
+  "c1-01-insofar-clauses/examples/4/translation": {
+    "text": "The text is short, so it’s worth reading even in the evening.",
+    "source": "4156601c"
+  },
+  "c1-01-insofar-clauses/exercises/0/explanation": {
+    "text": "After [[insofern]] comes the subordinate clause with [[als]].",
+    "source": "2c4b2264"
+  },
+  "c1-01-insofar-clauses/exercises/0/translation": {
+    "text": "The objection is wrong in that it uses old figures.",
+    "source": "9a2a08fc"
+  },
+  "c1-01-insofar-clauses/exercises/1/explanation": {
+    "text": "An indirect question after [[diskutieren]]: we need a question word starting with [[in-wie-]].",
+    "source": "881d18ae"
+  },
+  "c1-01-insofar-clauses/exercises/1/translation": {
+    "text": "People debate to what extent human beings are free.",
+    "source": "982aea37"
+  },
+  "c1-01-insofar-clauses/exercises/2/explanation": {
+    "text": "[[soweit]] starts a subordinate clause with the verb at the end, and the main verb comes straight after.",
+    "source": "2991c335"
+  },
+  "c1-01-insofar-clauses/exercises/2/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-01-insofar-clauses/exercises/3/explanation": {
+    "text": "The [[soweit]] clause first, then the verb [[wohnt]] before the subject.",
+    "source": "8eb21868"
+  },
+  "c1-01-insofar-clauses/exercises/3/translation": {
+    "text": "As far as I know, he still lives here.",
+    "source": "3376bbb2"
+  },
+  "c1-01-insofar-clauses/exercises/4/explanation": {
+    "text": "The fixed pair: [[insofern …, als …]]",
+    "source": "f89db4a9"
+  },
+  "c1-01-insofar-clauses/exercises/4/prompt": {
+    "text": "Complete with one word: [[Die These ist insofern neu, ___ niemand sie bisher geprüft hat.]]",
+    "source": "090a1d4a"
+  },
+  "c1-01-insofar-clauses/quiz/0/translation": {
+    "text": "The book is useful in that it contains many examples.",
+    "source": "3363a9c2"
+  },
+  "c1-01-insofar-clauses/quiz/1/translation": {
+    "text": "I’d like to know in what way your method is better.",
+    "source": "cd6729a7"
+  },
+  "c1-01-insofar-clauses/quiz/2/translation": {
+    "text": "As far as I can see, all the questions have been answered.",
+    "source": "59019891"
+  },
+  "c1-01-insofar-clauses/quiz/3/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-01-insofar-clauses/quiz/4/translation": {
+    "text": "As far as we know, the building is empty.",
+    "source": "171fc19a"
+  },
+  "c1-01-insofar-clauses/sections/0/body": {
+    "text": "We say in what respect an idea is true. [[insofern]] (or [[insoweit]]) is in the main clause, and [[als]] starts the subordinate clause, with the verb at the end:",
+    "source": "766dce70"
+  },
+  "c1-01-insofar-clauses/sections/0/phrases/0/translation": {
+    "text": "This is important in so far as it affects everyone.",
+    "source": "e6b8dbca"
+  },
+  "c1-01-insofar-clauses/sections/0/phrases/1/translation": {
+    "text": "The comparison helps to the extent that it shows the problem.",
+    "source": "b7361ec9"
+  },
+  "c1-01-insofar-clauses/sections/1/body": {
+    "text": "In direct and indirect questions. [[inwiefern]] = in what way, and [[inwieweit]] = to what extent:",
+    "source": "9c941591"
+  },
+  "c1-01-insofar-clauses/sections/1/phrases/0/translation": {
+    "text": "It’s unclear to what extent that is true.",
+    "source": "6a131b0e"
+  },
+  "c1-01-insofar-clauses/sections/1/phrases/1/translation": {
+    "text": "In what way has the situation changed?",
+    "source": "13424f0a"
+  },
+  "c1-01-insofar-clauses/sections/1/title": {
+    "text": "inwiefern and inwieweit",
+    "source": "c86e5f7e"
+  },
+  "c1-01-insofar-clauses/sections/2/body": {
+    "text": "A conjunction that limits what we say, with the verb at the end of its clause:",
+    "source": "b79511b7"
+  },
+  "c1-01-insofar-clauses/sections/2/phrases/0/translation": {
+    "text": "As far as I know, the study hasn’t been published yet.",
+    "source": "7fc56995"
+  },
+  "c1-01-insofar-clauses/sections/2/title": {
+    "text": "soweit: as far as",
+    "source": "142422dc"
+  },
+  "c1-01-insofar-clauses/sections/3/body": {
+    "text": "Without [[als]] it means “so” or “in this respect” and comes at the start or in the middle of the sentence:",
+    "source": "cd30a031"
+  },
+  "c1-01-insofar-clauses/sections/3/phrases/0/translation": {
+    "text": "He was there. So he can tell us about it.",
+    "source": "16678fb7"
+  },
+  "c1-01-insofar-clauses/sections/3/title": {
+    "text": "insofern on its own",
+    "source": "0b62d905"
+  },
+  "c1-01-insofar-clauses/support/0/explanation": {
+    "text": "[[insofern]] in the main clause and [[als]] in the subordinate clause.",
+    "source": "b8b25685"
+  },
+  "c1-01-insofar-clauses/support/0/prompt": {
+    "text": "Complete with one word: [[Sein Rat war insofern gut, ___ er uns Zeit gespart hat.]]",
+    "source": "69f7bf81"
+  },
+  "c1-01-insofar-clauses/support/1/explanation": {
+    "text": "The [[als]] clause is subordinate: the verb [[gibt]] is at the end.",
+    "source": "6a541756"
+  },
+  "c1-01-insofar-clauses/support/1/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-01-insofar-clauses/support/10/answer": {
+    "text": "I think she’s away, but I’m not completely sure",
+    "source": "d8038dd2"
+  },
+  "c1-01-insofar-clauses/support/10/distractors/0": {
+    "text": "I’m sure she’s away",
+    "source": "0b8b5ceb"
+  },
+  "c1-01-insofar-clauses/support/10/distractors/1": {
+    "text": "I don’t know anything about her",
+    "source": "08e19bbd"
+  },
+  "c1-01-insofar-clauses/support/10/explanation": {
+    "text": "[[soweit ich weiß]] means “to my knowledge”.",
+    "source": "8d5ca97b"
+  },
+  "c1-01-insofar-clauses/support/10/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-01-insofar-clauses/support/11/explanation": {
+    "text": "After [[soweit bekannt]] the verb comes before the subject.",
+    "source": "6ce70b8f"
+  },
+  "c1-01-insofar-clauses/support/11/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-01-insofar-clauses/support/12/explanation": {
+    "text": "Without [[als]], [[insofern]] means “in this respect”, and the verb comes straight after.",
+    "source": "a7d0d21b"
+  },
+  "c1-01-insofar-clauses/support/12/translation": {
+    "text": "She speaks Polish. In that respect she can help us.",
+    "source": "5acf79fd"
+  },
+  "c1-01-insofar-clauses/support/13/explanation": {
+    "text": "[[insofern]] in first position, then the verb.",
+    "source": "eb7cd094"
+  },
+  "c1-01-insofar-clauses/support/13/translation": {
+    "text": "In that respect she’s absolutely right.",
+    "source": "b2b96bf6"
+  },
+  "c1-01-insofar-clauses/support/14/explanation": {
+    "text": "[[es bleibt offen]] is followed by an indirect question.",
+    "source": "db7dd121"
+  },
+  "c1-01-insofar-clauses/support/14/translation": {
+    "text": "It remains open to what extent the figures are correct.",
+    "source": "52ef66cd"
+  },
+  "c1-01-insofar-clauses/support/2/explanation": {
+    "text": "Before [[…, als]] we use [[insofern]]; [[inwiefern]], however, is for questions.",
+    "source": "b6306035"
+  },
+  "c1-01-insofar-clauses/support/2/translation": {
+    "text": "The plan is risky in that it costs a lot of money.",
+    "source": "e4530274"
+  },
+  "c1-01-insofar-clauses/support/3/answer": {
+    "text": "the reform only helps to save time",
+    "source": "12625b17"
+  },
+  "c1-01-insofar-clauses/support/3/distractors/0": {
+    "text": "the reform doesn’t help at all",
+    "source": "451b3ac2"
+  },
+  "c1-01-insofar-clauses/support/3/distractors/1": {
+    "text": "the reform helps with everything",
+    "source": "c56ef079"
+  },
+  "c1-01-insofar-clauses/support/3/explanation": {
+    "text": "[[insoweit …, als …]] sets the limits of the benefit.",
+    "source": "25912d0e"
+  },
+  "c1-01-insofar-clauses/support/3/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-01-insofar-clauses/support/4/explanation": {
+    "text": "After [[sagen]] an indirect question: [[inwieweit]].",
+    "source": "0a18f5ed"
+  },
+  "c1-01-insofar-clauses/support/4/translation": {
+    "text": "Nobody can say to what extent the climate affects the harvest.",
+    "source": "cc202d13"
+  },
+  "c1-01-insofar-clauses/support/5/explanation": {
+    "text": "A direct question: the question word [[inwiefern]].",
+    "source": "20ba27f8"
+  },
+  "c1-01-insofar-clauses/support/5/translation": {
+    "text": "In what way do the two texts differ?",
+    "source": "fc2d105c"
+  },
+  "c1-01-insofar-clauses/support/6/explanation": {
+    "text": "An indirect question is a subordinate clause: the verb goes to the end.",
+    "source": "95107ce8"
+  },
+  "c1-01-insofar-clauses/support/6/translation": {
+    "text": "He asks in what way the plan is new.",
+    "source": "ba466b7b"
+  },
+  "c1-01-insofar-clauses/support/7/explanation": {
+    "text": "The verb is at the end of the indirect question, and the word is [[inwieweit]].",
+    "source": "ed761f96"
+  },
+  "c1-01-insofar-clauses/support/7/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-01-insofar-clauses/support/8/explanation": {
+    "text": "To limit what we say: [[soweit mir bekannt ist]].",
+    "source": "9a8f2b20"
+  },
+  "c1-01-insofar-clauses/support/8/translation": {
+    "text": "As far as I know, the course starts in May.",
+    "source": "6c267c10"
+  },
+  "c1-01-insofar-clauses/support/9/explanation": {
+    "text": "[[soweit]] starts a subordinate clause: the verb [[kann]] is at the end.",
+    "source": "991af0a2"
+  },
+  "c1-01-insofar-clauses/support/9/prompt": {
+    "text": "Complete with one word: [[___ ich das beurteilen kann, ist die Arbeit gut.]] (as far as)",
+    "source": "496a41e6"
+  },
+  "c1-01-insofar-clauses/title": {
+    "text": "To what extent? insofern, inwieweit and soweit",
+    "source": "d1012996"
+  },
+  "word/der Diskurs/exampleTranslation": {
+    "text": "The discourse on poverty has changed.",
+    "source": "3d1d8f3f"
+  },
+  "word/der Diskurs/meaning": {
+    "text": "the discourse",
+    "source": "1d8a66c9"
+  },
+  "word/der Trugschluss/exampleTranslation": {
+    "text": "That’s a very common fallacy.",
+    "source": "3821f020"
+  },
+  "word/der Trugschluss/meaning": {
+    "text": "the fallacy",
+    "source": "55221391"
+  },
+  "word/die Kontroverse/exampleTranslation": {
+    "text": "There was a long controversy over the book.",
+    "source": "1e5db65c"
+  },
+  "word/die Kontroverse/meaning": {
+    "text": "the controversy",
+    "source": "85fd969e"
+  },
+  "word/die Plausibilität/exampleTranslation": {
+    "text": "There are doubts about the plausibility of the data.",
+    "source": "6ab26b4a"
+  },
+  "word/die Plausibilität/meaning": {
+    "text": "the plausibility",
+    "source": "e33e2d9b"
+  },
+  "word/die Prämisse/exampleTranslation": {
+    "text": "Even the first premise is wrong.",
+    "source": "36214fbd"
+  },
+  "word/die Prämisse/meaning": {
+    "text": "the premise",
+    "source": "7aade9bf"
+  },
+  "word/differenziert/exampleTranslation": {
+    "text": "The question has to be looked at in a nuanced way.",
+    "source": "5ee68108"
+  },
+  "word/differenziert/meaning": {
+    "text": "nuanced, in a nuanced way",
+    "source": "8aa028e0"
+  },
+  "word/entkräften/exampleTranslation": {
+    "text": "She was able to refute every argument.",
+    "source": "be1668ab"
+  },
+  "word/entkräften/meaning": {
+    "text": "to refute, to invalidate",
+    "source": "c6e6ff73"
+  },
+  "word/insofern/exampleTranslation": {
+    "text": "It’s difficult in so far as we have little time.",
+    "source": "f2a624d4"
+  },
+  "word/insofern/meaning": {
+    "text": "in so far as",
+    "source": "7e607802"
+  },
+  "word/insoweit/exampleTranslation": {
+    "text": "To that extent I agree with you.",
+    "source": "b7f840e4"
+  },
+  "word/insoweit/meaning": {
+    "text": "to that extent",
+    "source": "2df037fe"
+  },
+  "word/inwiefern/exampleTranslation": {
+    "text": "In what way does that concern me?",
+    "source": "804954b9"
+  },
+  "word/inwiefern/meaning": {
+    "text": "in what way, in what respect",
+    "source": "40218e61"
+  },
+  "word/inwieweit/exampleTranslation": {
+    "text": "We’re checking to what extent that is possible.",
+    "source": "7edab371"
+  },
+  "word/inwieweit/meaning": {
+    "text": "to what extent",
+    "source": "05491754"
+  },
+  "word/kontrovers/exampleTranslation": {
+    "text": "The subject is highly controversial.",
+    "source": "53fd4cb0"
+  },
+  "word/kontrovers/meaning": {
+    "text": "controversial",
+    "source": "103013f1"
+  },
+  "word/plausibel/exampleTranslation": {
+    "text": "Her explanation sounds plausible.",
+    "source": "6959f7e5"
+  },
+  "word/plausibel/meaning": {
+    "text": "plausible",
+    "source": "a038fb72"
+  },
+  "word/soweit/exampleTranslation": {
+    "text": "As far as I know, he’s married.",
+    "source": "8c34c39a"
+  },
+  "word/soweit/meaning": {
+    "text": "as far as",
+    "source": "41247bad"
+  },
+  "word/untermauern/exampleTranslation": {
+    "text": "You can back up a thesis with figures.",
+    "source": "98384f15"
+  },
+  "word/untermauern/meaning": {
+    "text": "to back up, to support (with evidence)",
+    "source": "e9b439a5"
+  }
+}

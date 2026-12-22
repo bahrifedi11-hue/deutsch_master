@@ -1,0 +1,446 @@
+{
+  "c1-42-poetic-language/examples/0/translation": {
+    "text": "The light of day dies in the valley.",
+    "source": "c86f427a"
+  },
+  "c1-42-poetic-language/examples/1/translation": {
+    "text": "The moon stands still, the world grows wide.",
+    "source": "631a06bf"
+  },
+  "c1-42-poetic-language/examples/2/translation": {
+    "text": "Cold and clear came the morning.",
+    "source": "20c77926"
+  },
+  "c1-42-poetic-language/examples/3/translation": {
+    "text": "His head was grey, his heart still young.",
+    "source": "5d614cc4"
+  },
+  "c1-42-poetic-language/examples/4/translation": {
+    "text": "Wind and waves weave a song. (repetition of the sound [[W]])",
+    "source": "3248a2b7"
+  },
+  "c1-42-poetic-language/exercises/0/explanation": {
+    "text": "In poetry the Genitiv may come before the noun.",
+    "source": "6fd11e27"
+  },
+  "c1-42-poetic-language/exercises/0/prompt": {
+    "text": "What is the normal order?",
+    "source": "da66e8a3"
+  },
+  "c1-42-poetic-language/exercises/1/explanation": {
+    "text": "The same ending: [[-aus]].",
+    "source": "a1ed308a"
+  },
+  "c1-42-poetic-language/exercises/1/prompt": {
+    "text": "Which word rhymes with [[Haus]]?",
+    "source": "0594c8c8"
+  },
+  "c1-42-poetic-language/exercises/2/explanation": {
+    "text": "[[ward]] is an old form of [[wurde]].",
+    "source": "8c941442"
+  },
+  "c1-42-poetic-language/exercises/2/translation": {
+    "text": "It grew dark, and the birds fell silent. (old form)",
+    "source": "07dcf8a7"
+  },
+  "c1-42-poetic-language/exercises/3/explanation": {
+    "text": "The two adjectives in first position, then the verb.",
+    "source": "f9e7f52d"
+  },
+  "c1-42-poetic-language/exercises/3/translation": {
+    "text": "Still and dark lay the lake.",
+    "source": "dc9009e1"
+  },
+  "c1-42-poetic-language/exercises/4/explanation": {
+    "text": "[[das Antlitz]] is an old poetic word for the face.",
+    "source": "2df964a4"
+  },
+  "c1-42-poetic-language/exercises/4/prompt": {
+    "text": "Write the modern word: [[Antlitz = ___]]",
+    "source": "6c15da41"
+  },
+  "c1-42-poetic-language/quiz/0/prompt": {
+    "text": "What is the normal order?",
+    "source": "da66e8a3"
+  },
+  "c1-42-poetic-language/quiz/1/prompt": {
+    "text": "Which sound device is used here?",
+    "source": "67897aaf"
+  },
+  "c1-42-poetic-language/quiz/2/answer": {
+    "text": "towards",
+    "source": "1254dcb4"
+  },
+  "c1-42-poetic-language/quiz/2/distractors/0": {
+    "text": "against",
+    "source": "e4e77188"
+  },
+  "c1-42-poetic-language/quiz/2/distractors/1": {
+    "text": "away from",
+    "source": "109dc2f7"
+  },
+  "c1-42-poetic-language/quiz/2/prompt": {
+    "text": "What does the word mean?",
+    "source": "6ebecc83"
+  },
+  "c1-42-poetic-language/quiz/3/translation": {
+    "text": "Dark it grew upon the sea.",
+    "source": "19b2f201"
+  },
+  "c1-42-poetic-language/quiz/4/answer": {
+    "text": "we put it back into normal order",
+    "source": "39f9d812"
+  },
+  "c1-42-poetic-language/quiz/4/distractors/0": {
+    "text": "we translate each word on its own",
+    "source": "834982a0"
+  },
+  "c1-42-poetic-language/quiz/4/distractors/1": {
+    "text": "we leave it and read only the title",
+    "source": "758f0aa8"
+  },
+  "c1-42-poetic-language/quiz/4/prompt": {
+    "text": "What do we do first with a line whose word order is difficult?",
+    "source": "6c4fce7e"
+  },
+  "c1-42-poetic-language/sections/0/body": {
+    "text": "The poet moves words around and puts the Genitiv before the noun, with no article after it:",
+    "source": "ff75d560"
+  },
+  "c1-42-poetic-language/sections/0/phrases/0/translation": {
+    "text": "the course of life",
+    "source": "f2258004"
+  },
+  "c1-42-poetic-language/sections/0/phrases/1/translation": {
+    "text": "Still lies the lake. = The lake lies still.",
+    "source": "4f11d66e"
+  },
+  "c1-42-poetic-language/sections/0/title": {
+    "text": "Free word order",
+    "source": "189a4719"
+  },
+  "c1-42-poetic-language/sections/1/body": {
+    "text": "[[der Reim]]: similar endings ([[Nacht – Pracht]]). [[die Alliteration]]: similar beginnings ([[Wind und Wetter]]). And the rhythm comes from strong and weak syllables:",
+    "source": "c7db2048"
+  },
+  "c1-42-poetic-language/sections/1/phrases/0/translation": {
+    "text": "How softly lies the land in light!",
+    "source": "1eb9a3a2"
+  },
+  "c1-42-poetic-language/sections/1/title": {
+    "text": "Sound",
+    "source": "d76e7365"
+  },
+  "c1-42-poetic-language/sections/2/phrases/0/translation": {
+    "text": "Evening fell, and they journeyed south.",
+    "source": "f46a84e8"
+  },
+  "c1-42-poetic-language/sections/2/title": {
+    "text": "Old words",
+    "source": "874eea1b"
+  },
+  "c1-42-poetic-language/sections/3/body": {
+    "text": "We read it aloud, then put the sentence back into normal order, then ask about images and feelings:",
+    "source": "c07e10ee"
+  },
+  "c1-42-poetic-language/sections/3/phrases/0/translation": {
+    "text": "Dark was the forest. → The forest was dark.",
+    "source": "0d40500f"
+  },
+  "c1-42-poetic-language/sections/3/title": {
+    "text": "How do we read a poem?",
+    "source": "7d478ac6"
+  },
+  "c1-42-poetic-language/support/0/explanation": {
+    "text": "The subject first, then the verb, then the adverb.",
+    "source": "7344b69d"
+  },
+  "c1-42-poetic-language/support/0/prompt": {
+    "text": "What is the normal order?",
+    "source": "da66e8a3"
+  },
+  "c1-42-poetic-language/support/1/explanation": {
+    "text": "The masculine Genitiv: [[des Herbstes]].",
+    "source": "b7157c52"
+  },
+  "c1-42-poetic-language/support/1/translation": {
+    "text": "Cold blows the autumn wind. (der Herbst)",
+    "source": "e72c8410"
+  },
+  "c1-42-poetic-language/support/10/answer": {
+    "text": "more than once and aloud",
+    "source": "8faa5ed3"
+  },
+  "c1-42-poetic-language/support/10/distractors/0": {
+    "text": "we don’t read it",
+    "source": "1aeb7031"
+  },
+  "c1-42-poetic-language/support/10/distractors/1": {
+    "text": "once, quickly",
+    "source": "68ddee24"
+  },
+  "c1-42-poetic-language/support/10/explanation": {
+    "text": "Sound is part of the meaning.",
+    "source": "42f00ae9"
+  },
+  "c1-42-poetic-language/support/10/prompt": {
+    "text": "How often do we read the poem before analysing it?",
+    "source": "23e202b3"
+  },
+  "c1-42-poetic-language/support/11/answer": {
+    "text": "to find the subject and verb easily",
+    "source": "e8b6b6a6"
+  },
+  "c1-42-poetic-language/support/11/distractors/0": {
+    "text": "to make the poem more beautiful",
+    "source": "be64b7ac"
+  },
+  "c1-42-poetic-language/support/11/distractors/1": {
+    "text": "because the poet made a mistake",
+    "source": "ca4966c0"
+  },
+  "c1-42-poetic-language/support/11/explanation": {
+    "text": "Then we go back to the original order and ask about its effect.",
+    "source": "ee299ce7"
+  },
+  "c1-42-poetic-language/support/11/prompt": {
+    "text": "Why do we put a line of poetry back into normal order?",
+    "source": "4eeb3886"
+  },
+  "c1-42-poetic-language/support/12/explanation": {
+    "text": "We ask about images and feelings.",
+    "source": "90e57c00"
+  },
+  "c1-42-poetic-language/support/12/prompt": {
+    "text": "Which question suits a poem?",
+    "source": "6ebcf98e"
+  },
+  "c1-42-poetic-language/support/13/explanation": {
+    "text": "The two adjectives first, then the verb, then the subject.",
+    "source": "0531fab5"
+  },
+  "c1-42-poetic-language/support/13/translation": {
+    "text": "Clear and cold came the night.",
+    "source": "b4f540bb"
+  },
+  "c1-42-poetic-language/support/14/explanation": {
+    "text": "[[vorlesen]] is separable: [[vor]] at the end.",
+    "source": "291ebea5"
+  },
+  "c1-42-poetic-language/support/14/translation": {
+    "text": "Read the poem aloud first!",
+    "source": "12f646f2"
+  },
+  "c1-42-poetic-language/support/2/answer": {
+    "text": "for rhythm and emphasis",
+    "source": "61f5050c"
+  },
+  "c1-42-poetic-language/support/2/distractors/0": {
+    "text": "because he doesn’t know the grammar",
+    "source": "5445854e"
+  },
+  "c1-42-poetic-language/support/2/distractors/1": {
+    "text": "to make the text shorter",
+    "source": "e8d3e064"
+  },
+  "c1-42-poetic-language/support/2/explanation": {
+    "text": "The order serves the sound and the meaning.",
+    "source": "ce2a6e7a"
+  },
+  "c1-42-poetic-language/support/2/prompt": {
+    "text": "Why does the poet change the word order?",
+    "source": "324469e7"
+  },
+  "c1-42-poetic-language/support/3/explanation": {
+    "text": "The same ending: [[-acht]].",
+    "source": "153b106d"
+  },
+  "c1-42-poetic-language/support/3/prompt": {
+    "text": "Which word rhymes with [[Nacht]]?",
+    "source": "d4c40b75"
+  },
+  "c1-42-poetic-language/support/4/explanation": {
+    "text": "The same beginning: [[H – H]].",
+    "source": "f9bb6acf"
+  },
+  "c1-42-poetic-language/support/4/prompt": {
+    "text": "Which phrase contains an [[Alliteration]]?",
+    "source": "0d299e36"
+  },
+  "c1-42-poetic-language/support/5/explanation": {
+    "text": "The same meaning: [[Rose – Hose]].",
+    "source": "ac60f03c"
+  },
+  "c1-42-poetic-language/support/5/prompt": {
+    "text": "Complete with a word that rhymes with [[Rose]]: [[Ich schenke dir die rote Rose / und finde Geld in meiner ___.]] (a garment with two legs)",
+    "source": "bbd3f897"
+  },
+  "c1-42-poetic-language/support/6/answer": {
+    "text": "the head",
+    "source": "c4c88042"
+  },
+  "c1-42-poetic-language/support/6/distractors/0": {
+    "text": "the hand",
+    "source": "49f640d3"
+  },
+  "c1-42-poetic-language/support/6/distractors/1": {
+    "text": "the sword",
+    "source": "bfb48601"
+  },
+  "c1-42-poetic-language/support/6/explanation": {
+    "text": "[[das Haupt]] is an old word for the head.",
+    "source": "92143b6a"
+  },
+  "c1-42-poetic-language/support/6/prompt": {
+    "text": "What does the word mean?",
+    "source": "6ebecc83"
+  },
+  "c1-42-poetic-language/support/7/explanation": {
+    "text": "The same meaning: [[ward]] = [[wurde]].",
+    "source": "de89b251"
+  },
+  "c1-42-poetic-language/support/7/prompt": {
+    "text": "What is the modern form?",
+    "source": "f531c6c3"
+  },
+  "c1-42-poetic-language/support/8/explanation": {
+    "text": "[[gen]] = [[nach]] with the points of the compass.",
+    "source": "1cf01c5e"
+  },
+  "c1-42-poetic-language/support/8/translation": {
+    "text": "The ships sailed north. (old form)",
+    "source": "03940f1c"
+  },
+  "c1-42-poetic-language/support/9/explanation": {
+    "text": "[[Haupt]] survives in words like [[Hauptstadt]].",
+    "source": "e286a0da"
+  },
+  "c1-42-poetic-language/support/9/prompt": {
+    "text": "Write the modern word: [[das Haupt = der ___]]",
+    "source": "80fa65e0"
+  },
+  "c1-42-poetic-language/title": {
+    "text": "The language of poetry",
+    "source": "37fd3d2b"
+  },
+  "word/das Antlitz/exampleTranslation": {
+    "text": "Her countenance was as pale as the moon.",
+    "source": "90afffa4"
+  },
+  "word/das Antlitz/meaning": {
+    "text": "the countenance (poetic)",
+    "source": "1fdf9594"
+  },
+  "word/das Versmaß/exampleTranslation": {
+    "text": "The metre is regular.",
+    "source": "0cb2354a"
+  },
+  "word/das Versmaß/meaning": {
+    "text": "the metre (in poetry)",
+    "source": "b63efb87"
+  },
+  "word/der Lyriker/exampleTranslation": {
+    "text": "The poet wrote about autumn.",
+    "source": "4684ae76"
+  },
+  "word/der Lyriker/meaning": {
+    "text": "the poet (male, lyric)",
+    "source": "87a97d98"
+  },
+  "word/der Reim/exampleTranslation": {
+    "text": "This rhyme is very simple.",
+    "source": "0c8a5abd"
+  },
+  "word/der Reim/meaning": {
+    "text": "the rhyme",
+    "source": "a9774cad"
+  },
+  "word/der Vers/exampleTranslation": {
+    "text": "The last line is the most beautiful.",
+    "source": "71239ff8"
+  },
+  "word/der Vers/meaning": {
+    "text": "the line (of verse)",
+    "source": "43e6d8c0"
+  },
+  "word/die Lyrik/exampleTranslation": {
+    "text": "The poetry of this period is dark.",
+    "source": "b09c4985"
+  },
+  "word/die Lyrik/meaning": {
+    "text": "the poetry (genre)",
+    "source": "6d8fea3a"
+  },
+  "word/die Lyrikerin/exampleTranslation": {
+    "text": "The poet is reading her new poems today.",
+    "source": "aaad9f59"
+  },
+  "word/die Lyrikerin/meaning": {
+    "text": "the poet (female)",
+    "source": "8ec9cb3f"
+  },
+  "word/die Melancholie/exampleTranslation": {
+    "text": "A gentle melancholy lies over the song.",
+    "source": "0eb75cfc"
+  },
+  "word/die Melancholie/meaning": {
+    "text": "the melancholy",
+    "source": "0a7e333d"
+  },
+  "word/die Strophe/exampleTranslation": {
+    "text": "Each stanza has four lines.",
+    "source": "7038da83"
+  },
+  "word/die Strophe/meaning": {
+    "text": "the verse, the stanza",
+    "source": "84e3f027"
+  },
+  "word/die Wehmut/exampleTranslation": {
+    "text": "Full of wistfulness, he thought of his childhood.",
+    "source": "27ebc07d"
+  },
+  "word/die Wehmut/meaning": {
+    "text": "the wistfulness, the nostalgic sadness",
+    "source": "b9b46546"
+  },
+  "word/lyrisch/exampleTranslation": {
+    "text": "Her new novel sounds almost lyrical.",
+    "source": "07eb6fa4"
+  },
+  "word/lyrisch/meaning": {
+    "text": "lyrical",
+    "source": "65a6557e"
+  },
+  "word/melancholisch/exampleTranslation": {
+    "text": "I often get melancholy in autumn.",
+    "source": "48c2aacd"
+  },
+  "word/melancholisch/meaning": {
+    "text": "melancholy (adjective)",
+    "source": "537430a0"
+  },
+  "word/sehnsüchtig/exampleTranslation": {
+    "text": "He looked longingly at the sea.",
+    "source": "92902b7e"
+  },
+  "word/sehnsüchtig/meaning": {
+    "text": "longing, longingly",
+    "source": "07f24c03"
+  },
+  "word/sich reimen/exampleTranslation": {
+    "text": "“Baum” and “Traum” rhyme.",
+    "source": "822a1d97"
+  },
+  "word/sich reimen/meaning": {
+    "text": "to rhyme",
+    "source": "5e5e1f2c"
+  },
+  "word/wehmütig/exampleTranslation": {
+    "text": "She smiled wistfully.",
+    "source": "69ed5efc"
+  },
+  "word/wehmütig/meaning": {
+    "text": "wistful, wistfully",
+    "source": "afb0bd36"
+  }
+}

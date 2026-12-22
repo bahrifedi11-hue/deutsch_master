@@ -1,0 +1,426 @@
+{
+  "c1-52-summarizing-multiple-sources/examples/0/translation": {
+    "text": "Unlike text A, text B gives no figures.",
+    "source": "b9e761ae"
+  },
+  "c1-52-summarizing-multiple-sources/examples/1/translation": {
+    "text": "Both sources warn against too little sleep.",
+    "source": "3d95a767"
+  },
+  "c1-52-summarizing-multiple-sources/examples/2/translation": {
+    "text": "Opinions differ on one point.",
+    "source": "68e5ca9b"
+  },
+  "c1-52-summarizing-multiple-sources/examples/3/translation": {
+    "text": "The author takes the view that prevention is cheaper.",
+    "source": "39ec320e"
+  },
+  "c1-52-summarizing-multiple-sources/examples/4/translation": {
+    "text": "Overall, the picture is mixed.",
+    "source": "ecaad70d"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/0/explanation": {
+    "text": "[[während]] contrasts two sources.",
+    "source": "62270cfc"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/0/translation": {
+    "text": "While text A is in favour, text B is against.",
+    "source": "09f28821"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/1/explanation": {
+    "text": "The same meaning, [[übereinstimmen in]]: [[darin …, dass]].",
+    "source": "d1b241ac"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/1/translation": {
+    "text": "Both texts agree that sport helps.",
+    "source": "fc227d13"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/answer": {
+    "text": "by topic",
+    "source": "9f60fbb1"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/distractors/0": {
+    "text": "all of text A, then all of text B",
+    "source": "c51e7e83"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/distractors/1": {
+    "text": "by the length of the sentences",
+    "source": "ba9e2df3"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/explanation": {
+    "text": "This makes it one text.",
+    "source": "797bfc65"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/2/prompt": {
+    "text": "How do we organise the summary?",
+    "source": "37f258a1"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/3/explanation": {
+    "text": "[[offen bleibt]] for what we don’t know yet.",
+    "source": "cbcf08bc"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/3/translation": {
+    "text": "Who will bear the costs remains open.",
+    "source": "02894788"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/4/explanation": {
+    "text": "[[anders als]] = unlike.",
+    "source": "73a00fea"
+  },
+  "c1-52-summarizing-multiple-sources/exercises/4/prompt": {
+    "text": "Complete with one word: [[Anders ___ Text A lobt Text B die Reform.]]",
+    "source": "2f6e0aed"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/0/translation": {
+    "text": "She takes the view that children should sleep more.",
+    "source": "3ce06433"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/1/prompt": {
+    "text": "Which sentence states a point of agreement?",
+    "source": "dc2c37f2"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/2/prompt": {
+    "text": "Which sentence does not suit a neutral summary?",
+    "source": "fd4c7b7b"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/3/translation": {
+    "text": "Unlike the first study, the second found no effect.",
+    "source": "d504332d"
+  },
+  "c1-52-summarizing-multiple-sources/quiz/4/translation": {
+    "text": "The second text says nothing on this point.",
+    "source": "62d32a47"
+  },
+  "c1-52-summarizing-multiple-sources/sections/0/body": {
+    "text": "[[während]], [[beide Texte stimmen darin überein, dass]] and [[anders als]]:",
+    "source": "da0183d4"
+  },
+  "c1-52-summarizing-multiple-sources/sections/0/phrases/0/translation": {
+    "text": "While text A stresses the advantages, text B takes the view that the risks are greater.",
+    "source": "b9320418"
+  },
+  "c1-52-summarizing-multiple-sources/sections/0/title": {
+    "text": "Comparing",
+    "source": "7b9e0bf8"
+  },
+  "c1-52-summarizing-multiple-sources/sections/1/body": {
+    "text": "What do they agree on? Where do they differ? What don’t we know yet?",
+    "source": "0a1c9c41"
+  },
+  "c1-52-summarizing-multiple-sources/sections/1/phrases/0/translation": {
+    "text": "Both authors agree that exercise is healthy.",
+    "source": "2c413e8b"
+  },
+  "c1-52-summarizing-multiple-sources/sections/1/phrases/1/translation": {
+    "text": "How much exercise is needed remains open.",
+    "source": "58df0b56"
+  },
+  "c1-52-summarizing-multiple-sources/sections/1/title": {
+    "text": "Three questions",
+    "source": "161051ae"
+  },
+  "c1-52-summarizing-multiple-sources/sections/2/body": {
+    "text": "We organise by topic, not “text A, then text B”. One style, and in our own words:",
+    "source": "482f2fd7"
+  },
+  "c1-52-summarizing-multiple-sources/sections/2/phrases/0/translation": {
+    "text": "Only text B says anything about the costs.",
+    "source": "7c5ef279"
+  },
+  "c1-52-summarizing-multiple-sources/sections/2/title": {
+    "text": "One single text",
+    "source": "62909b3b"
+  },
+  "c1-52-summarizing-multiple-sources/sections/3/body": {
+    "text": "A summary presents other people’s opinions. Our own comes afterwards, if asked for:",
+    "source": "79128b69"
+  },
+  "c1-52-summarizing-multiple-sources/sections/3/phrases/0/translation": {
+    "text": "The author doubts that the figures are correct.",
+    "source": "a49c121d"
+  },
+  "c1-52-summarizing-multiple-sources/sections/3/title": {
+    "text": "Without an opinion",
+    "source": "bea6ff92"
+  },
+  "c1-52-summarizing-multiple-sources/support/0/explanation": {
+    "text": "The same meaning: [[eine Auffassung vertreten]] + Akkusativ.",
+    "source": "45046c7e"
+  },
+  "c1-52-summarizing-multiple-sources/support/0/translation": {
+    "text": "The author takes the view that vaccinations are important.",
+    "source": "c935cb9a"
+  },
+  "c1-52-summarizing-multiple-sources/support/1/explanation": {
+    "text": "The same meaning: [[nach Auffassung]] + Genitiv.",
+    "source": "ad694f51"
+  },
+  "c1-52-summarizing-multiple-sources/support/1/prompt": {
+    "text": "Which sentence presents the author’s opinion?",
+    "source": "56da67a0"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/answer": {
+    "text": "what remains open",
+    "source": "034f24cf"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/distractors/0": {
+    "text": "a joke",
+    "source": "bfd3b947"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/distractors/1": {
+    "text": "the author’s biography",
+    "source": "d90a2d46"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/explanation": {
+    "text": "The same meaning: [[offen bleibt, …]]",
+    "source": "8faf0caf"
+  },
+  "c1-52-summarizing-multiple-sources/support/10/prompt": {
+    "text": "What do we mention at the end of the summary?",
+    "source": "cf2c9242"
+  },
+  "c1-52-summarizing-multiple-sources/support/11/explanation": {
+    "text": "The topic first: [[zu den Risiken]].",
+    "source": "b599e247"
+  },
+  "c1-52-summarizing-multiple-sources/support/11/translation": {
+    "text": "Only text B says anything about the risks.",
+    "source": "68160bb1"
+  },
+  "c1-52-summarizing-multiple-sources/support/12/explanation": {
+    "text": "We present the opinion without judging it.",
+    "source": "07e2e361"
+  },
+  "c1-52-summarizing-multiple-sources/support/12/prompt": {
+    "text": "Which sentence is neutral?",
+    "source": "6cf94635"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/answer": {
+    "text": "after the summary and if it is asked for",
+    "source": "8b6c6a53"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/distractors/0": {
+    "text": "in every sentence",
+    "source": "10866277"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/distractors/1": {
+    "text": "always between the two texts",
+    "source": "f1fddf1e"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/explanation": {
+    "text": "We separate presentation and opinion.",
+    "source": "88768ed6"
+  },
+  "c1-52-summarizing-multiple-sources/support/13/prompt": {
+    "text": "When do we write our own opinion?",
+    "source": "b1cc7d6e"
+  },
+  "c1-52-summarizing-multiple-sources/support/14/explanation": {
+    "text": "The other two carry a negative judgement.",
+    "source": "d44d7a4c"
+  },
+  "c1-52-summarizing-multiple-sources/support/14/prompt": {
+    "text": "Which verb is neutral for presenting an opinion?",
+    "source": "b05ec8ca"
+  },
+  "c1-52-summarizing-multiple-sources/support/2/explanation": {
+    "text": "The same meaning: [[eine Auffassung vertreten, er vertritt]].",
+    "source": "c3703bd9"
+  },
+  "c1-52-summarizing-multiple-sources/support/2/prompt": {
+    "text": "Complete with a verb: [[Sie ___ die Auffassung, dass Lachen gesund ist.]]",
+    "source": "74febc0c"
+  },
+  "c1-52-summarizing-multiple-sources/support/3/explanation": {
+    "text": "[[übereinstimmen]] is separable: [[überein]] at the end.",
+    "source": "a0bf5657"
+  },
+  "c1-52-summarizing-multiple-sources/support/3/translation": {
+    "text": "The texts agree on this point.",
+    "source": "f33584ea"
+  },
+  "c1-52-summarizing-multiple-sources/support/4/explanation": {
+    "text": "Agreement in opinion.",
+    "source": "2a096504"
+  },
+  "c1-52-summarizing-multiple-sources/support/4/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-52-summarizing-multiple-sources/support/5/explanation": {
+    "text": "[[beide]] for what they share.",
+    "source": "d45fa664"
+  },
+  "c1-52-summarizing-multiple-sources/support/5/translation": {
+    "text": "Both texts mention the same problem.",
+    "source": "dd39e9ec"
+  },
+  "c1-52-summarizing-multiple-sources/support/6/explanation": {
+    "text": "[[hingegen]] for a contrast.",
+    "source": "75e88a53"
+  },
+  "c1-52-summarizing-multiple-sources/support/6/translation": {
+    "text": "Text A praises the plan; text B, on the other hand, criticises it.",
+    "source": "e18f74d4"
+  },
+  "c1-52-summarizing-multiple-sources/support/7/explanation": {
+    "text": "[[auseinandergehen]] = to differ.",
+    "source": "91020d60"
+  },
+  "c1-52-summarizing-multiple-sources/support/7/translation": {
+    "text": "Opinions differ on this question.",
+    "source": "1722b6da"
+  },
+  "c1-52-summarizing-multiple-sources/support/8/explanation": {
+    "text": "The other two are for similarity.",
+    "source": "cb6c9233"
+  },
+  "c1-52-summarizing-multiple-sources/support/8/prompt": {
+    "text": "Which connector expresses a difference between two sources?",
+    "source": "be56b598"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/answer": {
+    "text": "two summaries side by side without a comparison",
+    "source": "8c6e4c27"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/distractors/0": {
+    "text": "the text is very short",
+    "source": "3d098b11"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/distractors/1": {
+    "text": "nothing is wrong with it",
+    "source": "8244472c"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/explanation": {
+    "text": "What is required is one text organised by topic.",
+    "source": "50f6eb1a"
+  },
+  "c1-52-summarizing-multiple-sources/support/9/prompt": {
+    "text": "What is wrong with “first text A, then text B”?",
+    "source": "f988106d"
+  },
+  "c1-52-summarizing-multiple-sources/title": {
+    "text": "Summarising several sources",
+    "source": "9be57c37"
+  },
+  "word/ansteckend/exampleTranslation": {
+    "text": "A cold is infectious.",
+    "source": "a12bb20a"
+  },
+  "word/ansteckend/meaning": {
+    "text": "infectious, contagious",
+    "source": "e3d188f3"
+  },
+  "word/das Gesundheitswesen/exampleTranslation": {
+    "text": "There’s a lack of staff in the health service.",
+    "source": "ee6b8bbc"
+  },
+  "word/das Gesundheitswesen/meaning": {
+    "text": "the health service, the health sector",
+    "source": "e0744622"
+  },
+  "word/der Erreger/exampleTranslation": {
+    "text": "The pathogen is transmitted by water.",
+    "source": "6b7f0831"
+  },
+  "word/der Erreger/meaning": {
+    "text": "the pathogen",
+    "source": "6205ad34"
+  },
+  "word/die Ansteckung/exampleTranslation": {
+    "text": "Washing your hands protects you from infection.",
+    "source": "89d72898"
+  },
+  "word/die Ansteckung/meaning": {
+    "text": "the infection",
+    "source": "8aff4ab0"
+  },
+  "word/die Auffassung/exampleTranslation": {
+    "text": "I don’t share this view.",
+    "source": "feedfdd0"
+  },
+  "word/die Auffassung/meaning": {
+    "text": "the view, the opinion",
+    "source": "12debcf1"
+  },
+  "word/die Diskrepanz/exampleTranslation": {
+    "text": "There is a discrepancy between the plan and reality.",
+    "source": "f306b8d1"
+  },
+  "word/die Diskrepanz/meaning": {
+    "text": "the discrepancy",
+    "source": "0a952896"
+  },
+  "word/die Epidemie/exampleTranslation": {
+    "text": "The epidemic remained limited to one region.",
+    "source": "8dad7c1f"
+  },
+  "word/die Epidemie/meaning": {
+    "text": "the epidemic",
+    "source": "7c51e72c"
+  },
+  "word/die Immunität/exampleTranslation": {
+    "text": "There is usually immunity after the illness.",
+    "source": "7cecc9a3"
+  },
+  "word/die Immunität/meaning": {
+    "text": "the immunity",
+    "source": "85013695"
+  },
+  "word/die Impfpflicht/exampleTranslation": {
+    "text": "Compulsory vaccination was debated for a long time.",
+    "source": "ac3e669b"
+  },
+  "word/die Impfpflicht/meaning": {
+    "text": "the compulsory vaccination",
+    "source": "b97f0246"
+  },
+  "word/die Pandemie/exampleTranslation": {
+    "text": "Many people worked at home during the pandemic.",
+    "source": "0091fc6a"
+  },
+  "word/die Pandemie/meaning": {
+    "text": "the pandemic",
+    "source": "fd99f0aa"
+  },
+  "word/die Quarantäne/exampleTranslation": {
+    "text": "The travellers had to go into quarantine.",
+    "source": "beaedf7c"
+  },
+  "word/die Quarantäne/meaning": {
+    "text": "the quarantine",
+    "source": "fd97e49e"
+  },
+  "word/die Volkskrankheit/exampleTranslation": {
+    "text": "Back pain is a widespread complaint.",
+    "source": "db46cedd"
+  },
+  "word/die Volkskrankheit/meaning": {
+    "text": "the widespread disease",
+    "source": "79d499db"
+  },
+  "word/die Übereinstimmung/exampleTranslation": {
+    "text": "There is agreement on many points.",
+    "source": "c123feef"
+  },
+  "word/die Übereinstimmung/meaning": {
+    "text": "the agreement, the match",
+    "source": "92972bb0"
+  },
+  "word/immun/exampleTranslation": {
+    "text": "I’m immune to measles.",
+    "source": "75a60a7d"
+  },
+  "word/immun/meaning": {
+    "text": "immune",
+    "source": "f53391b4"
+  },
+  "word/übereinstimmen/exampleTranslation": {
+    "text": "His statements must match the files.",
+    "source": "9eaac79c"
+  },
+  "word/übereinstimmen/meaning": {
+    "text": "to agree, to match",
+    "source": "96841461"
+  }
+}

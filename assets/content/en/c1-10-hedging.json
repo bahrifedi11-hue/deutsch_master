@@ -1,0 +1,418 @@
+{
+  "c1-10-hedging/examples/0/translation": {
+    "text": "In the narrow sense the result is no surprise.",
+    "source": "fb4a21d8"
+  },
+  "c1-10-hedging/examples/1/translation": {
+    "text": "He is in a way the father of the project.",
+    "source": "fd5804a2"
+  },
+  "c1-10-hedging/examples/2/translation": {
+    "text": "In some circumstances the patient has to stay longer.",
+    "source": "078cc5b3"
+  },
+  "c1-10-hedging/examples/3/translation": {
+    "text": "Everything suggests that she’s right.",
+    "source": "9fddbac0"
+  },
+  "c1-10-hedging/examples/4/translation": {
+    "text": "Women tend to see a doctor sooner.",
+    "source": "c8aceab9"
+  },
+  "c1-10-hedging/exercises/0/explanation": {
+    "text": "The separable verb: [[hindeuten auf]], and the clause with [[darauf hin, dass]].",
+    "source": "0d2c3643"
+  },
+  "c1-10-hedging/exercises/0/translation": {
+    "text": "The figures suggest that the therapy helps.",
+    "source": "548525bd"
+  },
+  "c1-10-hedging/exercises/1/explanation": {
+    "text": "The fixed phrase: [[genau genommen]].",
+    "source": "6b179b1c"
+  },
+  "c1-10-hedging/exercises/1/translation": {
+    "text": "Strictly speaking, the whale isn’t a fish.",
+    "source": "25847a70"
+  },
+  "c1-10-hedging/exercises/2/explanation": {
+    "text": "[[es deutet darauf hin]] doesn’t claim certainty.",
+    "source": "0f891059"
+  },
+  "c1-10-hedging/exercises/2/prompt": {
+    "text": "Which sentence is more cautious?",
+    "source": "ef4946d2"
+  },
+  "c1-10-hedging/exercises/3/explanation": {
+    "text": "[[unter Umständen]] first, then the verb.",
+    "source": "74523ef1"
+  },
+  "c1-10-hedging/exercises/3/translation": {
+    "text": "In some circumstances the operation takes longer.",
+    "source": "4bbf5c18"
+  },
+  "c1-10-hedging/exercises/4/explanation": {
+    "text": "[[sprich]] explains what came before, like [[das heißt]].",
+    "source": "5891ff80"
+  },
+  "c1-10-hedging/exercises/4/prompt": {
+    "text": "Complete with one word that means “that is”: [[Sie ist Veganerin, ___, sie isst auch keine Eier.]]",
+    "source": "c6553104"
+  },
+  "c1-10-hedging/quiz/0/translation": {
+    "text": "Children in cities tend to move less, but not all of them.",
+    "source": "6727ad54"
+  },
+  "c1-10-hedging/quiz/1/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-10-hedging/quiz/2/translation": {
+    "text": "In the narrow sense that’s not a lie.",
+    "source": "61cd4715"
+  },
+  "c1-10-hedging/quiz/3/prompt": {
+    "text": "Which sentence hedges too much?",
+    "source": "4b44667d"
+  },
+  "c1-10-hedging/quiz/4/translation": {
+    "text": "Everything suggests that he’s lying.",
+    "source": "4a127a78"
+  },
+  "c1-10-hedging/sections/0/body": {
+    "text": "[[tendenziell]] tending to · [[gewissermaßen]] in a way · [[unter Umständen]] in some circumstances · [[es deutet darauf hin, dass …]] this suggests that:",
+    "source": "e20b843d"
+  },
+  "c1-10-hedging/sections/0/phrases/0/translation": {
+    "text": "Older people tend to sleep less.",
+    "source": "7db46fb1"
+  },
+  "c1-10-hedging/sections/0/phrases/1/translation": {
+    "text": "The data suggest that the drug works.",
+    "source": "cd0e5910"
+  },
+  "c1-10-hedging/sections/0/title": {
+    "text": "Hedging when we aren’t sure",
+    "source": "5a4e0728"
+  },
+  "c1-10-hedging/sections/1/body": {
+    "text": "[[im engeren Sinne]] in the narrow sense · [[genau genommen]] strictly speaking · [[sprich]] that is:",
+    "source": "dbb32721"
+  },
+  "c1-10-hedging/sections/1/phrases/0/translation": {
+    "text": "Strictly speaking, a tomato is a fruit.",
+    "source": "605acbe4"
+  },
+  "c1-10-hedging/sections/1/phrases/1/translation": {
+    "text": "He’s a vegetarian, that is, he doesn’t eat meat.",
+    "source": "4fc10b1e"
+  },
+  "c1-10-hedging/sections/1/title": {
+    "text": "Being precise when the meaning is broad",
+    "source": "085dae81"
+  },
+  "c1-10-hedging/sections/2/body": {
+    "text": "One hedge per sentence is enough. Three hedges leave the sentence with no meaning:",
+    "source": "012453ec"
+  },
+  "c1-10-hedging/sections/2/phrases/0/translation": {
+    "text": "The drug may cause tiredness in some circumstances.",
+    "source": "a6be10e6"
+  },
+  "c1-10-hedging/sections/2/title": {
+    "text": "Don’t overdo it",
+    "source": "a4c1e4d2"
+  },
+  "c1-10-hedging/sections/3/body": {
+    "text": "[[Das beweist, dass …]] is stronger than [[Das zeigt, dass …]], and that is stronger than [[Das deutet darauf hin, dass …]]:",
+    "source": "7cc99f30"
+  },
+  "c1-10-hedging/sections/3/phrases/0/translation": {
+    "text": "A single experiment proves nothing yet.",
+    "source": "90bfb7e3"
+  },
+  "c1-10-hedging/sections/3/title": {
+    "text": "How strong is the claim?",
+    "source": "1768637d"
+  },
+  "c1-10-hedging/support/0/explanation": {
+    "text": "A comparison, not a fact: [[gewissermaßen]].",
+    "source": "9ecd3fb7"
+  },
+  "c1-10-hedging/support/0/translation": {
+    "text": "He is in a way my second father.",
+    "source": "da0c4b05"
+  },
+  "c1-10-hedging/support/1/explanation": {
+    "text": "The expression: [[unter Umständen]].",
+    "source": "a7ee4b03"
+  },
+  "c1-10-hedging/support/1/prompt": {
+    "text": "Complete with one word: [[___ Umständen müssen wir umziehen.]]",
+    "source": "5d2d2b28"
+  },
+  "c1-10-hedging/support/10/explanation": {
+    "text": "The strong claim [[beweisen]] needs a lot of evidence.",
+    "source": "972f3892"
+  },
+  "c1-10-hedging/support/10/translation": {
+    "text": "This experiment proves nothing yet; we need more data.",
+    "source": "601d2d54"
+  },
+  "c1-10-hedging/support/11/explanation": {
+    "text": "[[beweisen]] = to prove beyond doubt.",
+    "source": "b1e78e00"
+  },
+  "c1-10-hedging/support/11/prompt": {
+    "text": "Which sentence is the strongest?",
+    "source": "8941f5ca"
+  },
+  "c1-10-hedging/support/12/explanation": {
+    "text": "The change: [[hindeuten auf]] → [[darauf … hin]].",
+    "source": "57e4e4f7"
+  },
+  "c1-10-hedging/support/12/translation": {
+    "text": "A lot suggests that the picture is genuine.",
+    "source": "d40ce6ab"
+  },
+  "c1-10-hedging/support/13/explanation": {
+    "text": "[[hindeuten auf]] with the Akkusativ.",
+    "source": "0d779a49"
+  },
+  "c1-10-hedging/support/13/prompt": {
+    "text": "Complete with the separable part: [[Die Spuren deuten auf einen Einbruch ___.]]",
+    "source": "d4f0efc7"
+  },
+  "c1-10-hedging/support/14/explanation": {
+    "text": "A moderate claim: [[zeigt nur eine Tendenz]].",
+    "source": "4708ba76"
+  },
+  "c1-10-hedging/support/14/translation": {
+    "text": "The study only shows a tendency.",
+    "source": "8d4a600c"
+  },
+  "c1-10-hedging/support/2/answer": {
+    "text": "in general rich people live longer",
+    "source": "0cecd866"
+  },
+  "c1-10-hedging/support/2/distractors/0": {
+    "text": "every rich person lives a long time",
+    "source": "c9f34c72"
+  },
+  "c1-10-hedging/support/2/distractors/1": {
+    "text": "rich people don’t live long",
+    "source": "558dc8ac"
+  },
+  "c1-10-hedging/support/2/explanation": {
+    "text": "[[tendenziell]] = a general trend with exceptions.",
+    "source": "f6229666"
+  },
+  "c1-10-hedging/support/2/prompt": {
+    "text": "What does this sentence mean?",
+    "source": "80e979bb"
+  },
+  "c1-10-hedging/support/3/explanation": {
+    "text": "The phrase for being precise: [[genau genommen]].",
+    "source": "222dcbea"
+  },
+  "c1-10-hedging/support/3/translation": {
+    "text": "Strictly speaking it’s only 58 minutes, not an hour.",
+    "source": "b89b4035"
+  },
+  "c1-10-hedging/support/4/explanation": {
+    "text": "[[im engeren Sinne]] in the narrow sense.",
+    "source": "3d60e69a"
+  },
+  "c1-10-hedging/support/4/prompt": {
+    "text": "Complete with one word: [[Im engeren ___ gehört nur die Familie dazu.]]",
+    "source": "f242498a"
+  },
+  "c1-10-hedging/support/5/answer": {
+    "text": "an explanation of what came before",
+    "source": "ccbed1ed"
+  },
+  "c1-10-hedging/support/5/distractors/0": {
+    "text": "the reason for what came before",
+    "source": "a8fd0230"
+  },
+  "c1-10-hedging/support/5/distractors/1": {
+    "text": "the opposite of what came before",
+    "source": "70ce8640"
+  },
+  "c1-10-hedging/support/5/explanation": {
+    "text": "[[sprich]] = [[das heißt]]: that is.",
+    "source": "7857f581"
+  },
+  "c1-10-hedging/support/5/prompt": {
+    "text": "What comes after [[sprich]]?",
+    "source": "1a638d4c"
+  },
+  "c1-10-hedging/support/6/explanation": {
+    "text": "The phrase first, then the verb, then the subject.",
+    "source": "ec5c6199"
+  },
+  "c1-10-hedging/support/6/translation": {
+    "text": "Strictly speaking, the house belongs to the bank.",
+    "source": "24797233"
+  },
+  "c1-10-hedging/support/7/explanation": {
+    "text": "One hedge is enough.",
+    "source": "187b4eae"
+  },
+  "c1-10-hedging/support/7/prompt": {
+    "text": "How can we improve this sentence?",
+    "source": "b8848785"
+  },
+  "c1-10-hedging/support/8/answer": {
+    "text": "the sentence has no clear meaning left",
+    "source": "4fa1f8c6"
+  },
+  "c1-10-hedging/support/8/distractors/0": {
+    "text": "the sentence moves into the past",
+    "source": "b4e6f178"
+  },
+  "c1-10-hedging/support/8/distractors/1": {
+    "text": "it’s against the law",
+    "source": "75668fe5"
+  },
+  "c1-10-hedging/support/8/explanation": {
+    "text": "The reader no longer knows what we mean.",
+    "source": "88b65b10"
+  },
+  "c1-10-hedging/support/8/prompt": {
+    "text": "Why do we avoid three hedges in one sentence?",
+    "source": "74c80d0e"
+  },
+  "c1-10-hedging/support/9/explanation": {
+    "text": "[[dürfte]] is enough on its own.",
+    "source": "997aa138"
+  },
+  "c1-10-hedging/support/9/prompt": {
+    "text": "Which sentence is balanced (one hedge)?",
+    "source": "0e5833d6"
+  },
+  "c1-10-hedging/title": {
+    "text": "Hedging and precision",
+    "source": "187ef78b"
+  },
+  "word/das Erbgut/exampleTranslation": {
+    "text": "Genetic material is in every cell.",
+    "source": "82aecf67"
+  },
+  "word/das Erbgut/meaning": {
+    "text": "the genetic material",
+    "source": "ea216e3c"
+  },
+  "word/der Tierversuch/exampleTranslation": {
+    "text": "This cream wasn’t tested on animals.",
+    "source": "ad01bb8d"
+  },
+  "word/der Tierversuch/meaning": {
+    "text": "the animal experiment",
+    "source": "9a6d09e3"
+  },
+  "word/die Ethik/exampleTranslation": {
+    "text": "Ethics asks what is right.",
+    "source": "3f259d81"
+  },
+  "word/die Ethik/meaning": {
+    "text": "the ethics",
+    "source": "0772b20f"
+  },
+  "word/die Gentechnik/exampleTranslation": {
+    "text": "Genetic engineering changes plants.",
+    "source": "7187d3ee"
+  },
+  "word/die Gentechnik/meaning": {
+    "text": "the genetic engineering",
+    "source": "a167616d"
+  },
+  "word/die Organspende/exampleTranslation": {
+    "text": "An organ donation can save lives.",
+    "source": "68dda288"
+  },
+  "word/die Organspende/meaning": {
+    "text": "the organ donation",
+    "source": "4c8a4471"
+  },
+  "word/die Patientenverfügung/exampleTranslation": {
+    "text": "My mother has written a living will.",
+    "source": "bfae7d74"
+  },
+  "word/die Patientenverfügung/meaning": {
+    "text": "the living will",
+    "source": "a887070f"
+  },
+  "word/die Stammzelle/exampleTranslation": {
+    "text": "Other cells can develop from a stem cell.",
+    "source": "5c4b4bfa"
+  },
+  "word/die Stammzelle/meaning": {
+    "text": "the stem cell",
+    "source": "95aea337"
+  },
+  "word/die Sterbehilfe/exampleTranslation": {
+    "text": "Assisted dying has been debated for years.",
+    "source": "6ab434d0"
+  },
+  "word/die Sterbehilfe/meaning": {
+    "text": "the assisted dying, the euthanasia",
+    "source": "1247b2d6"
+  },
+  "word/ethisch/exampleTranslation": {
+    "text": "Is that ethically acceptable?",
+    "source": "77610a3d"
+  },
+  "word/ethisch/meaning": {
+    "text": "ethical, ethically",
+    "source": "c2dda165"
+  },
+  "word/genau genommen/exampleTranslation": {
+    "text": "Strictly speaking, he didn’t lie.",
+    "source": "51bac283"
+  },
+  "word/genau genommen/meaning": {
+    "text": "strictly speaking",
+    "source": "ec61da41"
+  },
+  "word/gentechnisch/exampleTranslation": {
+    "text": "This maize is genetically modified.",
+    "source": "cadfd177"
+  },
+  "word/gentechnisch/meaning": {
+    "text": "genetically (engineered)",
+    "source": "5c4d9af6"
+  },
+  "word/gewissermaßen/exampleTranslation": {
+    "text": "The book is in a way a diary.",
+    "source": "d2666241"
+  },
+  "word/gewissermaßen/meaning": {
+    "text": "in a way, so to speak",
+    "source": "24272ceb"
+  },
+  "word/im engeren Sinne/exampleTranslation": {
+    "text": "In the narrow sense this isn’t an illness.",
+    "source": "1acf5d1f"
+  },
+  "word/im engeren Sinne/meaning": {
+    "text": "in the narrow sense",
+    "source": "c10486d7"
+  },
+  "word/tendenziell/exampleTranslation": {
+    "text": "Prices are tending to rise further.",
+    "source": "3045ab91"
+  },
+  "word/tendenziell/meaning": {
+    "text": "tending to, by tendency",
+    "source": "106bffd6"
+  },
+  "word/unter Umständen/exampleTranslation": {
+    "text": "That can be dangerous in some circumstances.",
+    "source": "11d876f5"
+  },
+  "word/unter Umständen/meaning": {
+    "text": "in some circumstances, possibly",
+    "source": "feb047cb"
+  }
+}

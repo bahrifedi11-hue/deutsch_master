@@ -1,0 +1,382 @@
+{
+  "c1-14-verb-or-noun-balance/examples/0/translation": {
+    "text": "There are pictures for better understanding. → There are pictures so that people understand everything better.",
+    "source": "e3a563d7"
+  },
+  "c1-14-verb-or-noun-balance/examples/1/translation": {
+    "text": "The fact that there was no money led her to resign.",
+    "source": "4e4ee471"
+  },
+  "c1-14-verb-or-noun-balance/examples/2/translation": {
+    "text": "You get better through daily practice. → You get better by practising every day.",
+    "source": "f744cff3"
+  },
+  "c1-14-verb-or-noun-balance/examples/3/translation": {
+    "text": "After the meal he fell asleep. → After he had eaten, he fell asleep.",
+    "source": "bb2a152b"
+  },
+  "c1-14-verb-or-noun-balance/examples/4/translation": {
+    "text": "Easy language has short sentences without foreign words.",
+    "source": "80447829"
+  },
+  "c1-14-verb-or-noun-balance/exercises/0/explanation": {
+    "text": "[[trotz]] corresponds to [[obwohl]].",
+    "source": "fdceb35d"
+  },
+  "c1-14-verb-or-noun-balance/exercises/0/translation": {
+    "text": "Despite her illness she came. → Although she was ill, she came.",
+    "source": "f25b6ad2"
+  },
+  "c1-14-verb-or-noun-balance/exercises/1/explanation": {
+    "text": "[[vor]] corresponds to [[bevor]].",
+    "source": "32d695ca"
+  },
+  "c1-14-verb-or-noun-balance/exercises/1/translation": {
+    "text": "Before his departure he checked everything. → Before he left, he checked everything.",
+    "source": "c0ae8cb4"
+  },
+  "c1-14-verb-or-noun-balance/exercises/2/explanation": {
+    "text": "The reason with [[weil]] and a real verb: [[schneite]].",
+    "source": "708a740d"
+  },
+  "c1-14-verb-or-noun-balance/exercises/2/prompt": {
+    "text": "Change into verbal style:",
+    "source": "58e0b7e7"
+  },
+  "c1-14-verb-or-noun-balance/exercises/3/explanation": {
+    "text": "The [[dass]] clause between two commas, then the main verb.",
+    "source": "871210fa"
+  },
+  "c1-14-verb-or-noun-balance/exercises/3/translation": {
+    "text": "The fact that she lies is well known.",
+    "source": "3c559985"
+  },
+  "c1-14-verb-or-noun-balance/exercises/4/explanation": {
+    "text": "The means: [[durch → indem]].",
+    "source": "3de5e6bf"
+  },
+  "c1-14-verb-or-noun-balance/exercises/4/prompt": {
+    "text": "Complete with a conjunction: [[Durch Sparen wird man reich. → ___ man spart, wird man reich.]]",
+    "source": "af8ac2d7"
+  },
+  "c1-14-verb-or-noun-balance/quiz/0/translation": {
+    "text": "After her arrival she phoned. → After she had arrived, she phoned.",
+    "source": "78e88e9b"
+  },
+  "c1-14-verb-or-noun-balance/quiz/1/translation": {
+    "text": "Because of his tiredness he went home. → Because he was tired, he went home.",
+    "source": "920b3fd8"
+  },
+  "c1-14-verb-or-noun-balance/quiz/2/prompt": {
+    "text": "Which sentence suits a text in easy language?",
+    "source": "762abc49"
+  },
+  "c1-14-verb-or-noun-balance/quiz/3/translation": {
+    "text": "The fact that nobody came made him sad.",
+    "source": "c9524521"
+  },
+  "c1-14-verb-or-noun-balance/quiz/4/translation": {
+    "text": "Although she searched for a long time, she found nothing.",
+    "source": "d90cdfa0"
+  },
+  "c1-14-verb-or-noun-balance/sections/0/body": {
+    "text": "The preposition becomes a conjunction, the noun becomes a verb, and we decide on the subject and tense:",
+    "source": "12241848"
+  },
+  "c1-14-verb-or-noun-balance/sections/0/phrases/0/translation": {
+    "text": "Despite an intensive search, the ring was never found.",
+    "source": "27b7cfb0"
+  },
+  "c1-14-verb-or-noun-balance/sections/0/phrases/1/translation": {
+    "text": "Although people had searched intensively, the ring was never found.",
+    "source": "1f7cd1c5"
+  },
+  "c1-14-verb-or-noun-balance/sections/0/title": {
+    "text": "Changing in three steps",
+    "source": "be3bef1d"
+  },
+  "c1-14-verb-or-noun-balance/sections/1/phrases/0/translation": {
+    "text": "In the event of rain we’ll stay here. → If it rains, we’ll stay here.",
+    "source": "625d0b0d"
+  },
+  "c1-14-verb-or-noun-balance/sections/1/title": {
+    "text": "A quick table",
+    "source": "fe87ebc2"
+  },
+  "c1-14-verb-or-noun-balance/sections/2/body": {
+    "text": "A report or a headline: noun style. Explaining to a child or easy language: verbal style and short sentences:",
+    "source": "536ae991"
+  },
+  "c1-14-verb-or-noun-balance/sections/2/phrases/0/translation": {
+    "text": "Failure to comply may result in a fine. → Anyone who doesn’t follow this has to pay.",
+    "source": "31b5330a"
+  },
+  "c1-14-verb-or-noun-balance/sections/2/title": {
+    "text": "Choosing for the reader",
+    "source": "c8a85ed1"
+  },
+  "c1-14-verb-or-noun-balance/sections/3/body": {
+    "text": "We attach a whole clause to a noun: [[die Tatsache, dass …]] · [[der Umstand, dass …]]",
+    "source": "0d008e28"
+  },
+  "c1-14-verb-or-noun-balance/sections/3/phrases/0/translation": {
+    "text": "The fact that he says nothing says a lot.",
+    "source": "04b96f03"
+  },
+  "c1-14-verb-or-noun-balance/support/0/explanation": {
+    "text": "A repeated habit: [[bei → wenn]].",
+    "source": "8ef01958"
+  },
+  "c1-14-verb-or-noun-balance/support/0/translation": {
+    "text": "While cooking he listens to the radio. → When he cooks, he listens to the radio.",
+    "source": "a42fa433"
+  },
+  "c1-14-verb-or-noun-balance/support/1/explanation": {
+    "text": "The change is: [[vor → bevor]].",
+    "source": "cbe26cd8"
+  },
+  "c1-14-verb-or-noun-balance/support/1/prompt": {
+    "text": "Complete with a conjunction: [[Vor dem Schlafen liest sie. → ___ sie schläft, liest sie.]]",
+    "source": "7106dcc1"
+  },
+  "c1-14-verb-or-noun-balance/support/10/explanation": {
+    "text": "Clear verbal style: [[wer …, darf …]]",
+    "source": "410b2414"
+  },
+  "c1-14-verb-or-noun-balance/support/10/translation": {
+    "text": "Anyone who doesn’t understand this is welcome to ask.",
+    "source": "c0589f74"
+  },
+  "c1-14-verb-or-noun-balance/support/11/explanation": {
+    "text": "[[der Umstand, dass …]] = the fact that.",
+    "source": "0527ae47"
+  },
+  "c1-14-verb-or-noun-balance/support/11/translation": {
+    "text": "The fact that he was young helped him.",
+    "source": "73bb47af"
+  },
+  "c1-14-verb-or-noun-balance/support/12/explanation": {
+    "text": "After [[die Tatsache]] comes a [[dass]] clause.",
+    "source": "670075f5"
+  },
+  "c1-14-verb-or-noun-balance/support/12/prompt": {
+    "text": "Complete with one word: [[Die Tatsache, ___ es Fehler gab, blieb geheim.]]",
+    "source": "c27e7855"
+  },
+  "c1-14-verb-or-noun-balance/support/13/explanation": {
+    "text": "The verb is at the end of the [[dass]] clause.",
+    "source": "753e9a9a"
+  },
+  "c1-14-verb-or-noun-balance/support/13/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "6b719ba9"
+  },
+  "c1-14-verb-or-noun-balance/support/14/explanation": {
+    "text": "[[der Umstand, dass]] turns the whole clause into a subject.",
+    "source": "8fa7e7cd"
+  },
+  "c1-14-verb-or-noun-balance/support/14/prompt": {
+    "text": "Which sentence has the same meaning?",
+    "source": "f10dcf1e"
+  },
+  "c1-14-verb-or-noun-balance/support/2/explanation": {
+    "text": "[[nach → nachdem]] with an earlier tense.",
+    "source": "42b593d2"
+  },
+  "c1-14-verb-or-noun-balance/support/2/prompt": {
+    "text": "Change into verbal style:",
+    "source": "58e0b7e7"
+  },
+  "c1-14-verb-or-noun-balance/support/3/explanation": {
+    "text": "The earlier event in the past: Plusquamperfekt.",
+    "source": "b31bd20b"
+  },
+  "c1-14-verb-or-noun-balance/support/3/prompt": {
+    "text": "Which tense fits in the subordinate clause?",
+    "source": "45e72320"
+  },
+  "c1-14-verb-or-noun-balance/support/4/explanation": {
+    "text": "The change is: [[trotz → obwohl]].",
+    "source": "bb458d3f"
+  },
+  "c1-14-verb-or-noun-balance/support/4/translation": {
+    "text": "They played despite the rain. → Although it was raining, they played.",
+    "source": "4125573e"
+  },
+  "c1-14-verb-or-noun-balance/support/5/explanation": {
+    "text": "The change is: [[aufgrund → weil]].",
+    "source": "3fd8dcd8"
+  },
+  "c1-14-verb-or-noun-balance/support/5/prompt": {
+    "text": "Complete with a conjunction: [[Aufgrund der Hitze schwitzten alle. → ___ es heiß war, schwitzten alle.]]",
+    "source": "07847397"
+  },
+  "c1-14-verb-or-noun-balance/support/6/explanation": {
+    "text": "The reason: [[wegen]] + Genitiv.",
+    "source": "dc82852d"
+  },
+  "c1-14-verb-or-noun-balance/support/6/prompt": {
+    "text": "Rewrite with a noun:",
+    "source": "79d5999d"
+  },
+  "c1-14-verb-or-noun-balance/support/7/answer": {
+    "text": "residents of a building reading the house rules",
+    "source": "626a3c4d"
+  },
+  "c1-14-verb-or-noun-balance/support/7/distractors/0": {
+    "text": "a five-year-old child",
+    "source": "0772a5f7"
+  },
+  "c1-14-verb-or-noun-balance/support/7/distractors/1": {
+    "text": "a friend in a short message",
+    "source": "34d522f4"
+  },
+  "c1-14-verb-or-noun-balance/support/7/explanation": {
+    "text": "Noun style is for regulations and administration.",
+    "source": "a11056df"
+  },
+  "c1-14-verb-or-noun-balance/support/7/prompt": {
+    "text": "Which reader does this sentence suit?",
+    "source": "36b36eb2"
+  },
+  "c1-14-verb-or-noun-balance/support/8/explanation": {
+    "text": "A clear subject and a simple verb.",
+    "source": "08d63929"
+  },
+  "c1-14-verb-or-noun-balance/support/8/prompt": {
+    "text": "How do we explain it to a child?",
+    "source": "9a0d8804"
+  },
+  "c1-14-verb-or-noun-balance/support/9/explanation": {
+    "text": "Headlines prefer short noun style.",
+    "source": "3472b7dd"
+  },
+  "c1-14-verb-or-noun-balance/support/9/prompt": {
+    "text": "Which headline suits a newspaper?",
+    "source": "cedf6413"
+  },
+  "c1-14-verb-or-noun-balance/title": {
+    "text": "From noun style to verbal style",
+    "source": "d50643da"
+  },
+  "word/barrierefrei/exampleTranslation": {
+    "text": "Is the station accessible?",
+    "source": "5c40b32d"
+  },
+  "word/barrierefrei/meaning": {
+    "text": "accessible, barrier-free",
+    "source": "4b576931"
+  },
+  "word/das Amtsdeutsch/exampleTranslation": {
+    "text": "Hardly anyone understands this officialese.",
+    "source": "1d7c03cc"
+  },
+  "word/das Amtsdeutsch/meaning": {
+    "text": "the officialese",
+    "source": "b21a56b5"
+  },
+  "word/der Umstand/exampleTranslation": {
+    "text": "We were not aware of this circumstance.",
+    "source": "c1d61c1f"
+  },
+  "word/der Umstand/meaning": {
+    "text": "the circumstance",
+    "source": "4997f900"
+  },
+  "word/die Barrierefreiheit/exampleTranslation": {
+    "text": "Accessibility also helps parents with pushchairs.",
+    "source": "ab16414b"
+  },
+  "word/die Barrierefreiheit/meaning": {
+    "text": "the accessibility",
+    "source": "dd5220d0"
+  },
+  "word/die Formulierung/exampleTranslation": {
+    "text": "This wording is not clear.",
+    "source": "71c21e28"
+  },
+  "word/die Formulierung/meaning": {
+    "text": "the wording",
+    "source": "e10a4e69"
+  },
+  "word/die Inklusion/exampleTranslation": {
+    "text": "Inclusion begins at nursery school.",
+    "source": "89146abd"
+  },
+  "word/die Inklusion/meaning": {
+    "text": "the inclusion",
+    "source": "0d997aeb"
+  },
+  "word/die Leichte Sprache/exampleTranslation": {
+    "text": "Easy language helps many people in everyday life.",
+    "source": "c98c24ee"
+  },
+  "word/die Leichte Sprache/meaning": {
+    "text": "the easy language (easy-to-read German)",
+    "source": "86497915"
+  },
+  "word/die Satzlänge/exampleTranslation": {
+    "text": "The ideal sentence length is twelve words.",
+    "source": "e34d4e4d"
+  },
+  "word/die Satzlänge/meaning": {
+    "text": "the sentence length",
+    "source": "23e7a0cc"
+  },
+  "word/die Tatsache/exampleTranslation": {
+    "text": "It is a fact that the earth is round.",
+    "source": "f73403b5"
+  },
+  "word/die Tatsache/meaning": {
+    "text": "the fact",
+    "source": "7ea233b9"
+  },
+  "word/die Verständlichkeit/exampleTranslation": {
+    "text": "Short sentences make a text easier to understand.",
+    "source": "76f11463"
+  },
+  "word/die Verständlichkeit/meaning": {
+    "text": "the comprehensibility",
+    "source": "29b2545d"
+  },
+  "word/formulieren/exampleTranslation": {
+    "text": "Can you phrase the question differently?",
+    "source": "145fb048"
+  },
+  "word/formulieren/meaning": {
+    "text": "to phrase, to formulate",
+    "source": "2055531e"
+  },
+  "word/inklusiv/exampleTranslation": {
+    "text": "Our school is inclusive.",
+    "source": "ae74aa22"
+  },
+  "word/inklusiv/meaning": {
+    "text": "inclusive",
+    "source": "abfcec44"
+  },
+  "word/veranlassen/exampleTranslation": {
+    "text": "What could have prompted him to take this step?",
+    "source": "6891d42c"
+  },
+  "word/veranlassen/meaning": {
+    "text": "to cause, to prompt",
+    "source": "ca591c85"
+  },
+  "word/verklausuliert/exampleTranslation": {
+    "text": "The contract is deliberately convoluted.",
+    "source": "e8670f60"
+  },
+  "word/verklausuliert/meaning": {
+    "text": "convoluted, full of complicated clauses",
+    "source": "a98be1bc"
+  },
+  "word/verständlich/exampleTranslation": {
+    "text": "Please speak loudly and clearly.",
+    "source": "d4c03d13"
+  },
+  "word/verständlich/meaning": {
+    "text": "comprehensible, clear",
+    "source": "07f5b38d"
+  }
+}
