@@ -1,0 +1,120 @@
+import '../../models/word.dart';
+
+const _der = Article.der;
+const _die = Article.die;
+
+/// كلمات الدرس 13 من B2: المقابلة الوظيفية.
+const b2ReportedQuestionsWords = <Word>[
+  Word.noun(
+    _der,
+    'Werdegang',
+    'Werdegänge',
+    'مسار (مهني)',
+    'Erzählen Sie uns bitte kurz von Ihrem Werdegang.',
+    'حدّثنا باختصار عن مسارك المهني من فضلك.',
+  ),
+  Word(
+    'teamfähig',
+    'متعاون في الفريق',
+    'Wir suchen teamfähige Mitarbeiter.',
+    'نبحث عن موظّفين متعاونين في الفريق.',
+  ),
+  Word.noun(
+    _die,
+    'Teamfähigkeit',
+    null,
+    'القدرة على العمل ضمن فريق',
+    'Teamfähigkeit ist in diesem Beruf sehr wichtig.',
+    'القدرة على العمل ضمن فريق مهمّة جداً في هذه المهنة.',
+  ),
+  Word(
+    'belastbar',
+    'قادر على تحمّل الضغط',
+    'Im Krankenhaus muss man belastbar sein.',
+    'في المستشفى يجب أن يكون المرء قادراً على تحمّل الضغط.',
+  ),
+  Word.noun(
+    _die,
+    'Belastbarkeit',
+    null,
+    'تحمّل الضغط',
+    'In dem Test prüft man die Belastbarkeit der Bewerber.',
+    'في الاختبار تُفحص قدرة المتقدّمين على تحمّل الضغط.',
+  ),
+  Word.noun(
+    _die,
+    'Gehaltsvorstellung',
+    'Gehaltsvorstellungen',
+    'الراتب المطلوب',
+    'Nennen Sie uns bitte Ihre Gehaltsvorstellung.',
+    'اذكر لنا من فضلك الراتب الذي تطلبه.',
+  ),
+  Word(
+    'eigenständig',
+    'باستقلالية',
+    'Sie arbeitet gern eigenständig.',
+    'تحبّ العمل باستقلالية.',
+  ),
+  Word.noun(
+    _die,
+    'Flexibilität',
+    null,
+    'مرونة',
+    'Der Job verlangt Flexibilität bei den Arbeitszeiten.',
+    'يتطلّب العمل مرونة في أوقات الدوام.',
+  ),
+  Word.noun(
+    _der,
+    'Personaler',
+    'Personaler',
+    'مسؤول التوظيف',
+    'Der Personaler liest jeden Tag viele Bewerbungen.',
+    'يقرأ مسؤول التوظيف طلبات كثيرة كل يوم.',
+  ),
+  Word.noun(
+    _die,
+    'Zusage',
+    'Zusagen',
+    'قبول (في وظيفة)',
+    'Gestern bekam ich endlich die Zusage.',
+    'أمس وصلني أخيراً القبول.',
+  ),
+  Word.noun(
+    _die,
+    'Absage',
+    'Absagen',
+    'رفض (لطلب)',
+    'Nach der dritten Absage war er traurig.',
+    'بعد الرفض الثالث كان حزيناً.',
+  ),
+  Word(
+    'aufgeschlossen',
+    'منفتح (على الجديد)',
+    'Unser Team ist jung und aufgeschlossen.',
+    'فريقنا شابّ ومنفتح.',
+  ),
+  Word.noun(
+    _die,
+    'Einarbeitung',
+    null,
+    'تدريب الموظّف الجديد',
+    'Die Einarbeitung dauert etwa vier Wochen.',
+    'يستغرق تدريب الموظّف الجديد نحو أربعة أسابيع.',
+  ),
+  Word.noun(
+    _der,
+    'Quereinsteiger',
+    'Quereinsteiger',
+    'منتقل من مهنة أخرى',
+    'Als Quereinsteiger lernte er alles im Betrieb.',
+    'كان قادماً من مهنة أخرى، فتعلّم كل شيء في الشركة.',
+  ),
+  Word.noun(
+    _die,
+    'Probearbeit',
+    'Probearbeiten',
+    'يوم عمل تجريبي',
+    'Nach dem Gespräch kam die Probearbeit im Laden.',
+    'بعد المقابلة جاء يوم العمل التجريبي في المحلّ.',
+  ),
+];

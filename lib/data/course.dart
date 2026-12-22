@@ -173,12 +173,17 @@ import 'lessons/b1_verbs_prep_dat.dart';
 import 'lessons/b1_wishes.dart';
 import 'lessons/b2_adversative_clauses.dart';
 import 'lessons/b2_causal_clauses.dart';
+import 'lessons/b2_citing_sources.dart';
 import 'lessons/b2_concessive_connectors.dart';
 import 'lessons/b2_conditional_clauses.dart';
 import 'lessons/b2_impersonal_passive.dart';
+import 'lessons/b2_konjunktiv_one_past.dart';
+import 'lessons/b2_konjunktiv_one_present.dart';
 import 'lessons/b2_lassen_sich.dart';
 import 'lessons/b2_passive_all_tenses.dart';
 import 'lessons/b2_receive_passive.dart';
+import 'lessons/b2_reported_questions.dart';
+import 'lessons/b2_reported_substitutes.dart';
 import 'lessons/b2_sein_zu.dart';
 import 'lessons/b2_temporal_clauses.dart';
 
@@ -450,6 +455,11 @@ abstract final class Course {
         b2LassenSich,
         b2ImpersonalPassive,
         b2ReceivePassive,
+        b2KonjunktivOnePresent,
+        b2KonjunktivOnePast,
+        b2ReportedQuestions,
+        b2ReportedSubstitutes,
+        b2CitingSources,
       ],
     ),
     LevelDefinition(
