@@ -1,0 +1,30 @@
+{
+  "firestore": {
+    "database": "(default)",
+    "location": "europe-west9",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "emulators": {
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": false
+    },
+    "singleProjectMode": true
+  },
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "deutsch-master-dev",
+          "configurations": {
+            "android": "1:713550954707:android:c29dc318b7b8afceaf9426",
+            "ios": "1:713550954707:ios:b55f7d1ef5c19aecaf9426"
+          }
+        }
+      }
+    }
+  }
+}

@@ -2081,4 +2081,140 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get comingSoonShort => 'قريباً';
+
+  @override
+  String get accountTitle => 'الحساب';
+
+  @override
+  String get accountOptional =>
+      'الحساب اختياري. تقدّمك محفوظ على هذا الهاتف، سواء دخلت إلى حسابك أم لا. حفظه في حسابك يصل قريباً.';
+
+  @override
+  String get accountSignInOrUp => 'الدخول أو إنشاء حساب';
+
+  @override
+  String get accountManage => 'إدارة الحساب';
+
+  @override
+  String get accountSignIn => 'الدخول';
+
+  @override
+  String get accountRegister => 'إنشاء حساب';
+
+  @override
+  String get accountEmail => 'البريد الإلكتروني';
+
+  @override
+  String get accountPassword => 'كلمة السر';
+
+  @override
+  String get accountPasswordHint => '8 أحرف على الأقل.';
+
+  @override
+  String get accountShowPassword => 'إظهار كلمة السر';
+
+  @override
+  String get accountHidePassword => 'إخفاء كلمة السر';
+
+  @override
+  String get accountForgot => 'نسيت كلمة السر؟';
+
+  @override
+  String get accountHaveOne => 'عندي حساب: الدخول';
+
+  @override
+  String get accountHaveNone => 'ليس عندي حساب: إنشاء حساب';
+
+  @override
+  String get accountGoogle => 'المتابعة بحساب Google';
+
+  @override
+  String get accountPrivacy =>
+      'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر فقط. يمكنك حذف الحساب من هنا في أي وقت.';
+
+  @override
+  String get accountFillBoth => 'اكتب البريد الإلكتروني وكلمة السر.';
+
+  @override
+  String get accountEmailFirst =>
+      'اكتب بريدك الإلكتروني أولاً، ثم اضغط «نسيت كلمة السر؟».';
+
+  @override
+  String get accountResetSent =>
+      'إذا كان لهذا البريد حساب، فستصلك رسالة لتغيير كلمة السر. ابحث أيضاً في البريد غير المرغوب فيه.';
+
+  @override
+  String get accountSignedInAs => 'أنت داخل بحساب';
+
+  @override
+  String get accountVerifyNote =>
+      'أرسلنا رسالة إلى بريدك. افتح الرابط الذي فيها لتأكيد البريد، ثم ارجع إلى هنا.';
+
+  @override
+  String get accountVerifyDone => 'أكّدت بريدي';
+
+  @override
+  String get accountVerifyResend => 'إعادة إرسال الرسالة';
+
+  @override
+  String get accountVerifySent => 'أُرسلت الرسالة.';
+
+  @override
+  String get accountNotVerifiedYet =>
+      'لم يُؤكَّد البريد بعد. افتح الرابط في الرسالة ثم حاول مرّة أخرى.';
+
+  @override
+  String get accountSignOut => 'الخروج من الحساب';
+
+  @override
+  String get accountDelete => 'حذف الحساب';
+
+  @override
+  String get accountDeleteTitle => 'حذف الحساب نهائياً؟';
+
+  @override
+  String get accountDeleteBody =>
+      'يُحذف حسابك وبريدك من الخادم، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
+
+  @override
+  String get accountDeleteGoogle => 'سيطلب منك Google اختيار حسابك للتأكيد.';
+
+  @override
+  String get accountDeleted => 'حُذف حسابك. تقدّمك باقٍ على هذا الهاتف.';
+
+  @override
+  String get authInvalidEmail => 'البريد الإلكتروني غير صحيح.';
+
+  @override
+  String get authWrongCredentials =>
+      'البريد الإلكتروني أو كلمة السر غير صحيحة.';
+
+  @override
+  String get authEmailInUse =>
+      'يوجد حساب بهذا البريد. ادخل إليه أو استعد كلمة السر.';
+
+  @override
+  String get authWeakPassword => 'كلمة السر ضعيفة: اختر 8 أحرف على الأقل.';
+
+  @override
+  String get authTooManyRequests =>
+      'محاولات كثيرة. انتظر قليلاً ثم حاول مرّة أخرى.';
+
+  @override
+  String get authNetwork =>
+      'لا يوجد اتصال بالإنترنت. تقدّمك محفوظ على الهاتف؛ حاول الدخول لاحقاً.';
+
+  @override
+  String get authDisabled => 'هذا الحساب موقوف.';
+
+  @override
+  String get authGoogleUnavailable =>
+      'الدخول بحساب Google غير متاح الآن. جرّب البريد وكلمة السر.';
+
+  @override
+  String get authOtherAccount =>
+      'اخترت حساباً آخر. اختر الحساب نفسه الذي دخلت به.';
+
+  @override
+  String get authUnknown => 'حدث خطأ. حاول مرّة أخرى.';
 }

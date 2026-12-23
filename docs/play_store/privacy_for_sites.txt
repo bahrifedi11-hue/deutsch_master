@@ -1,13 +1,16 @@
 سياسة الخصوصية لتطبيق Deutsch Master
 
-آخر تحديث: 12 ديسمبر 2026
+آخر تحديث: 23 ديسمبر 2026
 
 يحترم تطبيق Deutsch Master («التطبيق») خصوصيتك. توضّح هذه الصفحة البيانات التي يستعملها التطبيق، وأين تُحفظ، ولماذا.
 
-1. لا حسابات ولا خوادم
+1. الحساب (اختياري)
 
-• لا يطلب التطبيق إنشاء حساب، ولا يطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك.
-• ليس للتطبيق خادم خاص به، ولا يرسل بياناتك إلينا.
+• الحساب اختياري. كل الدروس والامتحانات تعمل من غير حساب، ومن غير أن نعرف من أنت.
+• إذا أنشأت حساباً، تحفظ خدمة Firebase Authentication من Google بريدك الإلكتروني، ومعرّفاً للحساب، وتاريخ إنشائه وآخر دخول، وعنوان IP عند الدخول للحماية من إساءة الاستعمال. كلمة السر تُحفظ مشفّرة ولا نراها.
+• إذا دخلت بحساب Google، تصل إلى Firebase أيضاً بيانات ملفك الأساسية في Google (الاسم ورابط الصورة). لا يعرضها التطبيق ولا يستعملها.
+• نستعمل هذه البيانات للدخول إلى حسابك وتأكيد بريدك واستعادة كلمة السر فقط. لا نبيعها ولا نستعملها للإعلانات. قد تعالجها Google على خوادم خارج بلدك.
+• يمكنك حذف حسابك في أي وقت من «حسابي» ← «الحساب» ← «حذف الحساب»، أو بطلب على بريد التواصل في القسم الأخير إذا لم يعد التطبيق عندك.
 • لا يحتوي التطبيق على إعلانات، ولا على أدوات تحليل أو تتبّع.
 
 2. البيانات المحفوظة على هاتفك فقط
@@ -18,7 +21,7 @@
 • خطة الدراسة التي اخترتها (الهدف، والوقت اليومي، وأيام الدراسة ووقتها).
 • نقاط XP والسلسلة والشارات ودفتر الأخطاء.
 
-لا تخرج هذه البيانات من هاتفك. عند حذف التطبيق أو مسح بياناته من إعدادات الهاتف، تُحذف كلها نهائياً.
+لا تخرج هذه البيانات من هاتفك، حتى إذا كان لك حساب. عند حذف التطبيق أو مسح بياناته من إعدادات الهاتف، تُحذف كلها نهائياً.
 
 3. الميكروفون (النطق والقراءة بالصوت)
 
@@ -39,11 +42,11 @@
 
 6. الأطفال
 
-التطبيق موجّه لمتعلّمي اللغة الألمانية عموماً، ولا يجمع أي بيانات شخصية من أي مستخدم، بمن فيهم الأطفال.
+التطبيق موجّه لمتعلّمي اللغة الألمانية من عمر 13 سنة فما فوق. لا يجمع أي بيانات شخصية من غير حساب، ولا ينبغي لمن هو أصغر من 13 سنة إنشاء حساب.
 
 7. التغييرات على هذه السياسة
 
-إذا أُضيفت في المستقبل ميزات تحتاج إلى بيانات أخرى (مثل الحسابات أو المزامنة)، فستُحدَّث هذه الصفحة قبل ذلك، ويُذكر التغيير في وصف التحديث.
+إذا أُضيفت في المستقبل ميزات تحتاج إلى بيانات أخرى (مثل حفظ التقدّم في الخادم)، فستُحدَّث هذه الصفحة قبل ذلك، ويُذكر التغيير في وصف التحديث.
 
 8. التواصل
 
@@ -53,13 +56,13 @@
 
 Privacy Policy – Deutsch Master (English summary)
 
-Last updated: December 12, 2026
+Last updated: December 23, 2026
 
-• No accounts, no servers: the app does not ask for your name, email or phone number, has no server of its own, and sends no data to us. It contains no ads and no analytics or tracking tools.
-• Stored on your phone only: your lesson progress, results, vocabulary reviews, study plan, XP, streak, badges and mistake notebook stay in the app's private storage. Uninstalling the app or clearing its data deletes them permanently.
+• Optional account: everything in the app works without an account. If you create one, Google's Firebase Authentication stores your email, an account ID, creation and last sign-in dates, and the IP address used to sign in (abuse protection). Passwords are stored hashed; we never see them. If you use Google sign-in, Firebase also receives your basic Google profile (name and photo link), which the app does not show or use. This data is used only to sign you in, confirm your email and recover your password; it is never sold or used for ads, and Google may process it outside your country. Delete your account at any time in the app (Profile → Account → Delete account) or by writing to the contact address. No ads, no analytics or tracking tools.
+• Stored on your phone only: your lesson progress, results, vocabulary reviews, study plan, XP, streak, badges and mistake notebook stay in the app's private storage. Uninstalling the app or clearing its data deletes them permanently. They do not leave your phone, even if you have an account.
 • Microphone: requested only when you use pronunciation practice or read a text aloud. Audio is used to recognise German speech and compare it with the text; the app does not record, store or send it to us. Recognition is done by the speech service installed on your phone (on most Android phones, Google), which may process audio on its servers according to your phone settings and its own privacy policy. You can deny or revoke the permission at any time; the app keeps working without the read-aloud step.
 • Notifications: study reminders are scheduled on your phone according to the days and time you choose; nothing is sent from a server. You can turn them off in your phone settings.
 • Text-to-speech: the phone's built-in engine speaks lesson content only.
-• Children: the app is for German learners in general and collects no personal data from anyone, including children.
-• Changes: if future features need other data (such as accounts or sync), this page will be updated beforehand and the change noted in the release notes.
+• Children: the app is for learners aged 13 and over. It collects no personal data without an account, and children under 13 should not create one.
+• Changes: if future features need other data (such as saving progress to a server), this page will be updated beforehand and the change noted in the release notes.
 • Contact: bahrifedi11@gmail.com

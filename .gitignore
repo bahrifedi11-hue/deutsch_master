@@ -53,3 +53,8 @@ android/upload-keystore.jks
 
 # ملفات Kotlin المؤقتة (جلسات المترجم).
 android/.kotlin/
+
+# تستات قواعد Firestore ومحاكي Firebase.
+test_rules/node_modules/
+.firebase/
+*-debug.log

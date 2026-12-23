@@ -3,8 +3,11 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'app.dart';
+import 'services/firebase_auth_service.dart';
+import 'services/firebase_config.dart';
 import 'services/licenses.dart';
 import 'services/reminders.dart';
+import 'state/account_controller.dart';
 import 'state/progress_controller.dart';
 
 Future<void> main() async {
@@ -13,5 +16,13 @@ Future<void> main() async {
   final progress = await ProgressController.load();
   progress.reminders = LocalReminders();
   unawaited(progress.rescheduleReminders());
-  runApp(DeutschMasterApp(progress: progress));
+  // الحساب اختياري: كان Firebase ما خدمش ولا بطى، التطبيق يبدا بلا حسابات.
+  final auth = await FirebaseAuthService.start(FirebaseConfig.current)
+      .timeout(const Duration(seconds: 3), onTimeout: () => null);
+  runApp(
+    DeutschMasterApp(
+      progress: progress,
+      account: auth == null ? null : AccountController(auth),
+    ),
+  );
 }

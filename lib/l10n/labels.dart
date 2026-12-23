@@ -7,6 +7,7 @@ import '../models/motivation.dart';
 import '../models/placement.dart';
 import '../models/study_plan.dart';
 import '../models/word.dart';
+import '../services/auth_service.dart';
 import 'generated/app_localizations.dart';
 
 extension ModelLabels on AppLocalizations {
@@ -90,6 +91,23 @@ extension MotivationLabels on AppLocalizations {
 
 /// رمز لاتيني (A1) وسط نص RTL: معزول باش الترقيم يقعد في بلاصتو.
 String _isolate(String latin) => '\u2066$latin\u2069';
+
+extension AuthLabels on AppLocalizations {
+  /// رسالة الخطأ في الحساب، ولا null كي الطالب لغى وحدو.
+  String? authProblem(AuthProblem problem) => switch (problem) {
+    AuthProblem.invalidEmail => authInvalidEmail,
+    AuthProblem.wrongCredentials => authWrongCredentials,
+    AuthProblem.emailInUse => authEmailInUse,
+    AuthProblem.weakPassword => authWeakPassword,
+    AuthProblem.tooManyRequests => authTooManyRequests,
+    AuthProblem.network => authNetwork,
+    AuthProblem.disabled => authDisabled,
+    AuthProblem.cancelled => null,
+    AuthProblem.googleUnavailable => authGoogleUnavailable,
+    AuthProblem.otherAccount => authOtherAccount,
+    AuthProblem.unknown => authUnknown,
+  };
+}
 
 extension ExamLabels on AppLocalizations {
   String sectionKind(ExamSectionKind kind) => switch (kind) {

@@ -2977,6 +2977,252 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'قريباً'**
   String get comingSoonShort;
+
+  /// No description provided for @accountTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحساب'**
+  String get accountTitle;
+
+  /// No description provided for @accountOptional.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحساب اختياري. تقدّمك محفوظ على هذا الهاتف، سواء دخلت إلى حسابك أم لا. حفظه في حسابك يصل قريباً.'**
+  String get accountOptional;
+
+  /// No description provided for @accountSignInOrUp.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدخول أو إنشاء حساب'**
+  String get accountSignInOrUp;
+
+  /// No description provided for @accountManage.
+  ///
+  /// In ar, this message translates to:
+  /// **'إدارة الحساب'**
+  String get accountManage;
+
+  /// No description provided for @accountSignIn.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدخول'**
+  String get accountSignIn;
+
+  /// No description provided for @accountRegister.
+  ///
+  /// In ar, this message translates to:
+  /// **'إنشاء حساب'**
+  String get accountRegister;
+
+  /// No description provided for @accountEmail.
+  ///
+  /// In ar, this message translates to:
+  /// **'البريد الإلكتروني'**
+  String get accountEmail;
+
+  /// No description provided for @accountPassword.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة السر'**
+  String get accountPassword;
+
+  /// No description provided for @accountPasswordHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'8 أحرف على الأقل.'**
+  String get accountPasswordHint;
+
+  /// No description provided for @accountShowPassword.
+  ///
+  /// In ar, this message translates to:
+  /// **'إظهار كلمة السر'**
+  String get accountShowPassword;
+
+  /// No description provided for @accountHidePassword.
+  ///
+  /// In ar, this message translates to:
+  /// **'إخفاء كلمة السر'**
+  String get accountHidePassword;
+
+  /// No description provided for @accountForgot.
+  ///
+  /// In ar, this message translates to:
+  /// **'نسيت كلمة السر؟'**
+  String get accountForgot;
+
+  /// No description provided for @accountHaveOne.
+  ///
+  /// In ar, this message translates to:
+  /// **'عندي حساب: الدخول'**
+  String get accountHaveOne;
+
+  /// No description provided for @accountHaveNone.
+  ///
+  /// In ar, this message translates to:
+  /// **'ليس عندي حساب: إنشاء حساب'**
+  String get accountHaveNone;
+
+  /// No description provided for @accountGoogle.
+  ///
+  /// In ar, this message translates to:
+  /// **'المتابعة بحساب Google'**
+  String get accountGoogle;
+
+  /// No description provided for @accountPrivacy.
+  ///
+  /// In ar, this message translates to:
+  /// **'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر فقط. يمكنك حذف الحساب من هنا في أي وقت.'**
+  String get accountPrivacy;
+
+  /// No description provided for @accountFillBoth.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب البريد الإلكتروني وكلمة السر.'**
+  String get accountFillBoth;
+
+  /// No description provided for @accountEmailFirst.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب بريدك الإلكتروني أولاً، ثم اضغط «نسيت كلمة السر؟».'**
+  String get accountEmailFirst;
+
+  /// No description provided for @accountResetSent.
+  ///
+  /// In ar, this message translates to:
+  /// **'إذا كان لهذا البريد حساب، فستصلك رسالة لتغيير كلمة السر. ابحث أيضاً في البريد غير المرغوب فيه.'**
+  String get accountResetSent;
+
+  /// No description provided for @accountSignedInAs.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنت داخل بحساب'**
+  String get accountSignedInAs;
+
+  /// No description provided for @accountVerifyNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'أرسلنا رسالة إلى بريدك. افتح الرابط الذي فيها لتأكيد البريد، ثم ارجع إلى هنا.'**
+  String get accountVerifyNote;
+
+  /// No description provided for @accountVerifyDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكّدت بريدي'**
+  String get accountVerifyDone;
+
+  /// No description provided for @accountVerifyResend.
+  ///
+  /// In ar, this message translates to:
+  /// **'إعادة إرسال الرسالة'**
+  String get accountVerifyResend;
+
+  /// No description provided for @accountVerifySent.
+  ///
+  /// In ar, this message translates to:
+  /// **'أُرسلت الرسالة.'**
+  String get accountVerifySent;
+
+  /// No description provided for @accountNotVerifiedYet.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يُؤكَّد البريد بعد. افتح الرابط في الرسالة ثم حاول مرّة أخرى.'**
+  String get accountNotVerifiedYet;
+
+  /// No description provided for @accountSignOut.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخروج من الحساب'**
+  String get accountSignOut;
+
+  /// No description provided for @accountDelete.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف الحساب'**
+  String get accountDelete;
+
+  /// No description provided for @accountDeleteTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف الحساب نهائياً؟'**
+  String get accountDeleteTitle;
+
+  /// No description provided for @accountDeleteBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُحذف حسابك وبريدك من الخادم، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
+  String get accountDeleteBody;
+
+  /// No description provided for @accountDeleteGoogle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيطلب منك Google اختيار حسابك للتأكيد.'**
+  String get accountDeleteGoogle;
+
+  /// No description provided for @accountDeleted.
+  ///
+  /// In ar, this message translates to:
+  /// **'حُذف حسابك. تقدّمك باقٍ على هذا الهاتف.'**
+  String get accountDeleted;
+
+  /// No description provided for @authInvalidEmail.
+  ///
+  /// In ar, this message translates to:
+  /// **'البريد الإلكتروني غير صحيح.'**
+  String get authInvalidEmail;
+
+  /// No description provided for @authWrongCredentials.
+  ///
+  /// In ar, this message translates to:
+  /// **'البريد الإلكتروني أو كلمة السر غير صحيحة.'**
+  String get authWrongCredentials;
+
+  /// No description provided for @authEmailInUse.
+  ///
+  /// In ar, this message translates to:
+  /// **'يوجد حساب بهذا البريد. ادخل إليه أو استعد كلمة السر.'**
+  String get authEmailInUse;
+
+  /// No description provided for @authWeakPassword.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمة السر ضعيفة: اختر 8 أحرف على الأقل.'**
+  String get authWeakPassword;
+
+  /// No description provided for @authTooManyRequests.
+  ///
+  /// In ar, this message translates to:
+  /// **'محاولات كثيرة. انتظر قليلاً ثم حاول مرّة أخرى.'**
+  String get authTooManyRequests;
+
+  /// No description provided for @authNetwork.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يوجد اتصال بالإنترنت. تقدّمك محفوظ على الهاتف؛ حاول الدخول لاحقاً.'**
+  String get authNetwork;
+
+  /// No description provided for @authDisabled.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا الحساب موقوف.'**
+  String get authDisabled;
+
+  /// No description provided for @authGoogleUnavailable.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدخول بحساب Google غير متاح الآن. جرّب البريد وكلمة السر.'**
+  String get authGoogleUnavailable;
+
+  /// No description provided for @authOtherAccount.
+  ///
+  /// In ar, this message translates to:
+  /// **'اخترت حساباً آخر. اختر الحساب نفسه الذي دخلت به.'**
+  String get authOtherAccount;
+
+  /// No description provided for @authUnknown.
+  ///
+  /// In ar, this message translates to:
+  /// **'حدث خطأ. حاول مرّة أخرى.'**
+  String get authUnknown;
 }
 
 class _AppLocalizationsDelegate

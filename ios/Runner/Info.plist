@@ -2,6 +2,16 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 	<dict>
+		<!-- الدخول بـ Google (مشروع deutsch-master-dev): iosClientId مقلوب. -->
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>com.googleusercontent.apps.713550954707-m4l2hdmde8vcj8l9tr8m137rqop8li9b</string>
+				</array>
+			</dict>
+		</array>
 		<key>NSMicrophoneUsageDescription</key>
 		<string>يستعمل التطبيق الميكروفون لتقرأ النصوص والكلمات بصوتك ويقيّم نطقك.</string>
 		<key>NSSpeechRecognitionUsageDescription</key>

@@ -2018,4 +2018,142 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get comingSoonShort => 'Soon';
+
+  @override
+  String get accountTitle => 'Account';
+
+  @override
+  String get accountOptional =>
+      'An account is optional. Your progress is saved on this phone whether you are signed in or not. Saving it to your account is coming soon.';
+
+  @override
+  String get accountSignInOrUp => 'Sign in or create an account';
+
+  @override
+  String get accountManage => 'Manage account';
+
+  @override
+  String get accountSignIn => 'Sign in';
+
+  @override
+  String get accountRegister => 'Create account';
+
+  @override
+  String get accountEmail => 'Email';
+
+  @override
+  String get accountPassword => 'Password';
+
+  @override
+  String get accountPasswordHint => 'At least 8 characters.';
+
+  @override
+  String get accountShowPassword => 'Show password';
+
+  @override
+  String get accountHidePassword => 'Hide password';
+
+  @override
+  String get accountForgot => 'Forgot your password?';
+
+  @override
+  String get accountHaveOne => 'I already have an account: sign in';
+
+  @override
+  String get accountHaveNone => 'I don’t have an account: create one';
+
+  @override
+  String get accountGoogle => 'Continue with Google';
+
+  @override
+  String get accountPrivacy =>
+      'Your email is used only to sign you in and to recover your password. You can delete your account here at any time.';
+
+  @override
+  String get accountFillBoth => 'Enter your email and password.';
+
+  @override
+  String get accountEmailFirst =>
+      'Enter your email first, then tap “Forgot your password?”.';
+
+  @override
+  String get accountResetSent =>
+      'If this email has an account, you will receive a message to change your password. Check your spam folder too.';
+
+  @override
+  String get accountSignedInAs => 'You are signed in as';
+
+  @override
+  String get accountVerifyNote =>
+      'We sent you an email. Open the link in it to confirm your address, then come back here.';
+
+  @override
+  String get accountVerifyDone => 'I confirmed my email';
+
+  @override
+  String get accountVerifyResend => 'Resend the email';
+
+  @override
+  String get accountVerifySent => 'Email sent.';
+
+  @override
+  String get accountNotVerifiedYet =>
+      'Your email is not confirmed yet. Open the link in the message, then try again.';
+
+  @override
+  String get accountSignOut => 'Sign out';
+
+  @override
+  String get accountDelete => 'Delete account';
+
+  @override
+  String get accountDeleteTitle => 'Permanently delete your account?';
+
+  @override
+  String get accountDeleteBody =>
+      'Your account and email will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
+
+  @override
+  String get accountDeleteGoogle =>
+      'Google will ask you to choose your account to confirm.';
+
+  @override
+  String get accountDeleted =>
+      'Your account has been deleted. Your progress is still on this phone.';
+
+  @override
+  String get authInvalidEmail => 'This email address is not valid.';
+
+  @override
+  String get authWrongCredentials => 'The email or password is incorrect.';
+
+  @override
+  String get authEmailInUse =>
+      'An account with this email already exists. Sign in or reset your password.';
+
+  @override
+  String get authWeakPassword =>
+      'This password is too weak: use at least 8 characters.';
+
+  @override
+  String get authTooManyRequests =>
+      'Too many attempts. Wait a little, then try again.';
+
+  @override
+  String get authNetwork =>
+      'No internet connection. Your progress is saved on the phone; try again later.';
+
+  @override
+  String get authDisabled => 'This account is disabled.';
+
+  @override
+  String get authGoogleUnavailable =>
+      'Google sign-in is not available right now. Try your email and password.';
+
+  @override
+  String get authOtherAccount =>
+      'You chose a different account. Choose the one you are signed in with.';
+
+  @override
+  String get authUnknown => 'Something went wrong. Try again.';
 }

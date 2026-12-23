@@ -1,0 +1,28 @@
+rules_version = '2';
+
+// قواعد الأمان متاع Firestore (docs/firebase_plan.md، القسم 5).
+// كل مرحلة تفتح كان الوثائق اللي تستعملها. المرحلة 1 (الحسابات) ما تكتب
+// حتى حاجة في Firestore: المتاح توّا هو بيانات الطالب نفسو، للمرحلة 2.
+// التستات في test_rules/ (المحاكي). الترتيب (leaderboards) يجي في المرحلة 3.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+
+      match /progress/{part} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && part in ['core', 'vocab', 'mistakes', 'writing'];
+      }
+    }
+
+    // الباقي الكل مقفول.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

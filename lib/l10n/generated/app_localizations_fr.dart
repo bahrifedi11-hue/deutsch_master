@@ -2022,4 +2022,144 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get comingSoonShort => 'Bientôt';
+
+  @override
+  String get accountTitle => 'Compte';
+
+  @override
+  String get accountOptional =>
+      'Le compte est facultatif. Ta progression est enregistrée sur ce téléphone, que tu sois connecté ou non. La sauvegarde dans ton compte arrive bientôt.';
+
+  @override
+  String get accountSignInOrUp => 'Se connecter ou créer un compte';
+
+  @override
+  String get accountManage => 'Gérer le compte';
+
+  @override
+  String get accountSignIn => 'Se connecter';
+
+  @override
+  String get accountRegister => 'Créer un compte';
+
+  @override
+  String get accountEmail => 'Adresse e-mail';
+
+  @override
+  String get accountPassword => 'Mot de passe';
+
+  @override
+  String get accountPasswordHint => 'Au moins 8 caractères.';
+
+  @override
+  String get accountShowPassword => 'Afficher le mot de passe';
+
+  @override
+  String get accountHidePassword => 'Masquer le mot de passe';
+
+  @override
+  String get accountForgot => 'Mot de passe oublié ?';
+
+  @override
+  String get accountHaveOne => 'J’ai déjà un compte : se connecter';
+
+  @override
+  String get accountHaveNone => 'Je n’ai pas de compte : en créer un';
+
+  @override
+  String get accountGoogle => 'Continuer avec Google';
+
+  @override
+  String get accountPrivacy =>
+      'Ton adresse e-mail sert uniquement à te connecter et à récupérer ton mot de passe. Tu peux supprimer ton compte ici à tout moment.';
+
+  @override
+  String get accountFillBoth =>
+      'Saisis ton adresse e-mail et ton mot de passe.';
+
+  @override
+  String get accountEmailFirst =>
+      'Saisis d’abord ton adresse e-mail, puis appuie sur « Mot de passe oublié ? ».';
+
+  @override
+  String get accountResetSent =>
+      'Si un compte existe pour cette adresse, tu recevras un message pour changer ton mot de passe. Vérifie aussi les spams.';
+
+  @override
+  String get accountSignedInAs => 'Tu es connecté avec';
+
+  @override
+  String get accountVerifyNote =>
+      'Nous t’avons envoyé un e-mail. Ouvre le lien qu’il contient pour confirmer ton adresse, puis reviens ici.';
+
+  @override
+  String get accountVerifyDone => 'J’ai confirmé mon adresse';
+
+  @override
+  String get accountVerifyResend => 'Renvoyer l’e-mail';
+
+  @override
+  String get accountVerifySent => 'E-mail envoyé.';
+
+  @override
+  String get accountNotVerifiedYet =>
+      'L’adresse n’est pas encore confirmée. Ouvre le lien de l’e-mail, puis réessaie.';
+
+  @override
+  String get accountSignOut => 'Se déconnecter';
+
+  @override
+  String get accountDelete => 'Supprimer le compte';
+
+  @override
+  String get accountDeleteTitle => 'Supprimer définitivement le compte ?';
+
+  @override
+  String get accountDeleteBody =>
+      'Ton compte et ton adresse e-mail seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
+
+  @override
+  String get accountDeleteGoogle =>
+      'Google te demandera de choisir ton compte pour confirmer.';
+
+  @override
+  String get accountDeleted =>
+      'Ton compte est supprimé. Ta progression reste sur ce téléphone.';
+
+  @override
+  String get authInvalidEmail => 'L’adresse e-mail n’est pas valide.';
+
+  @override
+  String get authWrongCredentials =>
+      'L’adresse e-mail ou le mot de passe est incorrect.';
+
+  @override
+  String get authEmailInUse =>
+      'Un compte existe déjà avec cette adresse. Connecte-toi ou récupère ton mot de passe.';
+
+  @override
+  String get authWeakPassword =>
+      'Mot de passe trop faible : choisis au moins 8 caractères.';
+
+  @override
+  String get authTooManyRequests =>
+      'Trop de tentatives. Attends un peu, puis réessaie.';
+
+  @override
+  String get authNetwork =>
+      'Pas de connexion Internet. Ta progression est enregistrée sur le téléphone ; réessaie plus tard.';
+
+  @override
+  String get authDisabled => 'Ce compte est désactivé.';
+
+  @override
+  String get authGoogleUnavailable =>
+      'La connexion avec Google n’est pas disponible pour le moment. Essaie avec ton e-mail et un mot de passe.';
+
+  @override
+  String get authOtherAccount =>
+      'Tu as choisi un autre compte. Choisis celui avec lequel tu es connecté.';
+
+  @override
+  String get authUnknown => 'Une erreur est survenue. Réessaie.';
 }

@@ -7,8 +7,10 @@ import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
 import 'package:deutsch_master/services/android_speech.dart';
+import 'package:deutsch_master/services/auth_service.dart';
 import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/services/speech_recognizer.dart';
+import 'package:deutsch_master/state/account_controller.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:deutsch_master/widgets/speak_button.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -19,6 +21,107 @@ import 'package:shared_preferences/shared_preferences.dart';
 DateTime testNow = DateTime(2026, 12, 3, 12);
 
 DateTime testClock() => testNow;
+
+/// حسابات وهمية في الذاكرة. [failWith] يخلّي العملية الجاية تفشل.
+class FakeAuth implements AuthService {
+  FakeAuth({this._user});
+
+  final _controller = StreamController<AuthUser?>.broadcast();
+  final passwords = <String, String>{};
+  final calls = <String>[];
+  AuthUser? _user;
+  AuthProblem? failWith;
+
+  /// البريد تأكّد في الخادم؛ يبان بعد [reload].
+  bool verifiedOnServer = false;
+
+  @override
+  AuthUser? get currentUser => _user;
+
+  @override
+  Stream<AuthUser?> get changes => _controller.stream;
+
+  void _set(AuthUser? user) => _controller.add(_user = user);
+
+  void _call(String name) {
+    calls.add(name);
+    final problem = failWith;
+    failWith = null;
+    if (problem != null) throw AuthFailure(problem);
+  }
+
+  @override
+  Future<void> signIn(String email, String password) async {
+    _call('signIn');
+    if (passwords[email] != password) {
+      throw const AuthFailure(AuthProblem.wrongCredentials);
+    }
+    _set(AuthUser(uid: email, email: email));
+  }
+
+  @override
+  Future<void> register(String email, String password) async {
+    _call('register');
+    if (passwords.containsKey(email)) {
+      throw const AuthFailure(AuthProblem.emailInUse);
+    }
+    passwords[email] = password;
+    _set(AuthUser(uid: email, email: email));
+  }
+
+  @override
+  Future<void> signInWithGoogle() async {
+    _call('google');
+    _set(
+      const AuthUser(
+        uid: 'g',
+        email: 'lina@example.com',
+        emailVerified: true,
+        usesPassword: false,
+      ),
+    );
+  }
+
+  @override
+  Future<void> sendVerification(String language) async =>
+      _call('verify:$language');
+
+  @override
+  Future<void> sendPasswordReset(String email, String language) async =>
+      _call('reset:$email:$language');
+
+  @override
+  Future<void> reload() async {
+    _call('reload');
+    final user = _user;
+    if (user == null) return;
+    _set(
+      AuthUser(
+        uid: user.uid,
+        email: user.email,
+        emailVerified: verifiedOnServer,
+        usesPassword: user.usesPassword,
+      ),
+    );
+  }
+
+  @override
+  Future<void> signOut() async {
+    _call('signOut');
+    _set(null);
+  }
+
+  @override
+  Future<void> deleteAccount({String? password}) async {
+    _call('delete');
+    final user = _user!;
+    if (user.usesPassword && passwords[user.email] != password) {
+      throw const AuthFailure(AuthProblem.wrongCredentials);
+    }
+    passwords.remove(user.email);
+    _set(null);
+  }
+}
 
 class FakeSpeaker implements Speaker {
   final spoken = <List<String>>[];
@@ -153,13 +256,18 @@ Future<ProgressController> pumpApp(
   WidgetTester tester, [
   Map<String, Object> saved = const {},
   bool onboarded = true,
+  AuthService? auth,
 ]) async {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);
   useFakeSpeakButtons();
   final controller = await makeController(saved, onboarded);
-  await tester.pumpWidget(DeutschMasterApp(progress: controller));
+  final account = auth == null ? null : AccountController(auth);
+  if (account != null) addTearDown(account.dispose);
+  await tester.pumpWidget(
+    DeutschMasterApp(progress: controller, account: account),
+  );
   await tester.pumpAndSettle();
   return controller;
 }

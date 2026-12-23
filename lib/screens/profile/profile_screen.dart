@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../widgets/tab_page.dart';
+import '../account/account_tile.dart';
 import '../motivation/motivation_cards.dart';
 import '../onboarding/study_plan_tile.dart';
 import '../placement/placement_cards.dart';
@@ -24,6 +25,7 @@ class ProfileScreen extends StatelessWidget {
         SizedBox(height: 12),
         MistakesTile(),
         SizedBox(height: 12),
+        AccountTile(),
         StudyPlanTile(),
         SizedBox(height: 12),
         LanguageTile(),
