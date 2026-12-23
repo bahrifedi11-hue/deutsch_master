@@ -66,7 +66,7 @@ void main() {
             // الجملة تبدا بحرف كبير ولا رقم ولا علامة (موش وسط جملة).
             final first = words
                 .firstWhere((w) => normalizeWord(w).isNotEmpty)
-                .replaceAll(RegExp('^[„“"«»–(]+'), '');
+                .replaceAll(RegExp('^[„“‚"«»–(]+'), '');
             expect(
               RegExp(r'^[A-ZÄÖÜ0-9]').hasMatch(first),
               isTrue,
