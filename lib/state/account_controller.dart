@@ -3,21 +3,39 @@ import 'dart:async';
 import 'package:flutter/widgets.dart';
 
 import '../services/auth_service.dart';
+import '../services/progress_backend.dart';
+import 'progress_controller.dart';
+import 'sync_controller.dart';
 
-/// حساب الطالب (اختياري). ما يمسّش التقدّم: الخروج وحذف الحساب يخلّيو كل
-/// شي على الهاتف.
+/// حساب الطالب (اختياري)، والمزامنة متاعو ([sync]). الخروج وحذف الحساب
+/// يخلّيو التقدّم الكل على الهاتف.
 class AccountController extends ChangeNotifier {
-  AccountController(this._auth) : _user = _auth.currentUser {
+  /// [backend] null = حساب بلا مزامنة.
+  AccountController(
+    this._auth, {
+    ProgressController? progress,
+    ProgressBackend? backend,
+  }) : _user = _auth.currentUser,
+       sync = progress == null || backend == null
+           ? null
+           : SyncController(
+               progress: progress,
+               backend: backend,
+               checkAccount: _auth.reload,
+             ) {
     _changes = _auth.changes.listen((user) {
       _user = user;
+      sync?.userChanged(user?.uid);
       notifyListeners();
     });
+    sync?.userChanged(_user?.uid);
   }
 
   /// أقصر كلمة سر في حساب جديد.
   static const minPasswordLength = 8;
 
   final AuthService _auth;
+  final SyncController? sync;
   late final StreamSubscription<AuthUser?> _changes;
   AuthUser? _user;
 
@@ -50,14 +68,31 @@ class AccountController extends ChangeNotifier {
 
   Future<void> reload() => _auth.reload();
 
-  Future<void> signOut() => _auth.signOut();
+  Future<void> signOut() async {
+    await sync?.flush();
+    await _auth.signOut();
+  }
 
+  /// يحذف التقدّم من الخادم ومن بعد الحساب.
   Future<void> deleteAccount({String? password}) =>
-      _auth.deleteAccount(password: password);
+      _auth.deleteAccount(password: password, erase: _erase);
+
+  Future<void> _erase(Future<void> Function() deleteUser) async {
+    try {
+      await (sync?.eraseThen(deleteUser) ?? deleteUser());
+    } on SyncFailure catch (e) {
+      throw AuthFailure(
+        e.problem == SyncProblem.offline
+            ? AuthProblem.network
+            : AuthProblem.unknown,
+      );
+    }
+  }
 
   @override
   void dispose() {
     unawaited(_changes.cancel());
+    sync?.dispose();
     super.dispose();
   }
 }

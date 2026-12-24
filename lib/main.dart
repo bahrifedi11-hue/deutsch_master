@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'app.dart';
 import 'services/firebase_auth_service.dart';
 import 'services/firebase_config.dart';
+import 'services/firestore_backend.dart';
 import 'services/licenses.dart';
 import 'services/reminders.dart';
 import 'state/account_controller.dart';
@@ -22,7 +23,13 @@ Future<void> main() async {
   runApp(
     DeutschMasterApp(
       progress: progress,
-      account: auth == null ? null : AccountController(auth),
+      account: auth == null
+          ? null
+          : AccountController(
+              auth,
+              progress: progress,
+              backend: FirestoreBackend(),
+            ),
     ),
   );
 }

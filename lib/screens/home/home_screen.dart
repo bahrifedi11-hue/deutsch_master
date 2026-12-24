@@ -1,10 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
+import '../../state/account_controller.dart';
 import '../../state/progress_controller.dart';
 import '../../widgets/continue_card.dart';
 import '../../widgets/level_map.dart';
 import '../../widgets/tab_page.dart';
+import '../account/account_offer_card.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
 import '../motivation/motivation_cards.dart';
@@ -40,6 +42,13 @@ class HomeScreen extends StatelessWidget {
               ? () => ExamScreen.open(context, exam)
               : null,
         ),
+        if (AccountOfferCard.shouldShow(
+          AccountScope.maybeOf(context),
+          progress,
+        )) ...[
+          const SizedBox(height: 16),
+          const AccountOfferCard(),
+        ],
         const SizedBox(height: 32),
         SectionHeading(
           title: context.l10n.homeLevelMapTitle,

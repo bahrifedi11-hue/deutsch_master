@@ -1,6 +1,6 @@
 سياسة الخصوصية لتطبيق Deutsch Master
 
-آخر تحديث: 23 ديسمبر 2026
+آخر تحديث: 24 ديسمبر 2026
 
 يحترم تطبيق Deutsch Master («التطبيق») خصوصيتك. توضّح هذه الصفحة البيانات التي يستعملها التطبيق، وأين تُحفظ، ولماذا.
 
@@ -9,19 +9,21 @@
 • الحساب اختياري. كل الدروس والامتحانات تعمل من غير حساب، ومن غير أن نعرف من أنت.
 • إذا أنشأت حساباً، تحفظ خدمة Firebase Authentication من Google بريدك الإلكتروني، ومعرّفاً للحساب، وتاريخ إنشائه وآخر دخول، وعنوان IP عند الدخول للحماية من إساءة الاستعمال. كلمة السر تُحفظ مشفّرة ولا نراها.
 • إذا دخلت بحساب Google، تصل إلى Firebase أيضاً بيانات ملفك الأساسية في Google (الاسم ورابط الصورة). لا يعرضها التطبيق ولا يستعملها.
-• نستعمل هذه البيانات للدخول إلى حسابك وتأكيد بريدك واستعادة كلمة السر فقط. لا نبيعها ولا نستعملها للإعلانات. قد تعالجها Google على خوادم خارج بلدك.
+• نستعمل بيانات الحساب للدخول وتأكيد بريدك واستعادة كلمة السر، والتقدّم المحفوظ لتجده على هواتفك فقط. لا نبيعها ولا نستعملها للإعلانات. قد تعالجها Google على خوادم خارج بلدك.
+• إذا دخلت إلى حسابك، تُحفظ فيه نسخة من تقدّمك (البيانات المذكورة في القسم 2، ومنها نصوص الكتابة) في خدمة Cloud Firestore من Google، على خوادم في الاتحاد الأوروبي (باريس). لا يقرؤها من داخل التطبيق إلا صاحب الحساب.
 • يمكنك حذف حسابك في أي وقت من «حسابي» ← «الحساب» ← «حذف الحساب»، أو بطلب على بريد التواصل في القسم الأخير إذا لم يعد التطبيق عندك.
 • لا يحتوي التطبيق على إعلانات، ولا على أدوات تحليل أو تتبّع.
 
-2. البيانات المحفوظة على هاتفك فقط
+2. تقدّمك في التعلّم
 
 يحفظ التطبيق على هاتفك، داخل مساحة التطبيق الخاصة:
 • تقدّمك في الدروس والاختبارات والامتحانات ونتائجها.
 • الكلمات التي تراجعها ومواعيد مراجعتها.
 • خطة الدراسة التي اخترتها (الهدف، والوقت اليومي، وأيام الدراسة ووقتها).
 • نقاط XP والسلسلة والشارات ودفتر الأخطاء.
+• النصوص التي تكتبها في تمارين الكتابة، ولغة الشرح التي اخترتها.
 
-لا تخرج هذه البيانات من هاتفك، حتى إذا كان لك حساب. عند حذف التطبيق أو مسح بياناته من إعدادات الهاتف، تُحذف كلها نهائياً.
+من غير حساب، لا تخرج هذه البيانات من هاتفك، وعند حذف التطبيق أو مسح بياناته من إعدادات الهاتف تُحذف كلها نهائياً. إذا دخلت إلى حسابك، تُحفظ نسخة منها فيه (القسم 1) حتى تحذف الحساب. حذف الحساب يحذف هذه النسخة، ويبقى التقدّم على هاتفك.
 
 3. الميكروفون (النطق والقراءة بالصوت)
 
@@ -46,7 +48,7 @@
 
 7. التغييرات على هذه السياسة
 
-إذا أُضيفت في المستقبل ميزات تحتاج إلى بيانات أخرى (مثل حفظ التقدّم في الخادم)، فستُحدَّث هذه الصفحة قبل ذلك، ويُذكر التغيير في وصف التحديث.
+إذا أُضيفت في المستقبل ميزات تحتاج إلى بيانات أخرى (مثل ترتيب المتعلّمين)، فستُحدَّث هذه الصفحة قبل ذلك، ويُذكر التغيير في وصف التحديث.
 
 8. التواصل
 
@@ -56,13 +58,13 @@
 
 Privacy Policy – Deutsch Master (English summary)
 
-Last updated: December 23, 2026
+Last updated: December 24, 2026
 
-• Optional account: everything in the app works without an account. If you create one, Google's Firebase Authentication stores your email, an account ID, creation and last sign-in dates, and the IP address used to sign in (abuse protection). Passwords are stored hashed; we never see them. If you use Google sign-in, Firebase also receives your basic Google profile (name and photo link), which the app does not show or use. This data is used only to sign you in, confirm your email and recover your password; it is never sold or used for ads, and Google may process it outside your country. Delete your account at any time in the app (Profile → Account → Delete account) or by writing to the contact address. No ads, no analytics or tracking tools.
-• Stored on your phone only: your lesson progress, results, vocabulary reviews, study plan, XP, streak, badges and mistake notebook stay in the app's private storage. Uninstalling the app or clearing its data deletes them permanently. They do not leave your phone, even if you have an account.
+• Optional account: everything in the app works without an account. If you create one, Google's Firebase Authentication stores your email, an account ID, creation and last sign-in dates, and the IP address used to sign in (abuse protection). Passwords are stored hashed; we never see them. If you use Google sign-in, Firebase also receives your basic Google profile (name and photo link), which the app does not show or use. While you are signed in, a copy of your learning progress (see below, including the texts you write in writing exercises) is saved in Google's Cloud Firestore on servers in the European Union (Paris); within the app only the account owner can read it. This data is used only to sign you in, confirm your email, recover your password and make your progress available on your phones; it is never sold or used for ads, and Google may process it outside your country. Delete your account at any time in the app (Profile → Account → Delete account) or by writing to the contact address. No ads, no analytics or tracking tools.
+• Learning progress: your lesson progress, results, vocabulary reviews, study plan, XP, streak, badges, mistake notebook, written texts and chosen language are stored in the app's private storage. Without an account they never leave your phone, and uninstalling the app or clearing its data deletes them permanently. If you sign in, a copy is kept in your account until you delete the account; deleting it removes that copy and leaves the progress on your phone.
 • Microphone: requested only when you use pronunciation practice or read a text aloud. Audio is used to recognise German speech and compare it with the text; the app does not record, store or send it to us. Recognition is done by the speech service installed on your phone (on most Android phones, Google), which may process audio on its servers according to your phone settings and its own privacy policy. You can deny or revoke the permission at any time; the app keeps working without the read-aloud step.
 • Notifications: study reminders are scheduled on your phone according to the days and time you choose; nothing is sent from a server. You can turn them off in your phone settings.
 • Text-to-speech: the phone's built-in engine speaks lesson content only.
 • Children: the app is for learners aged 13 and over. It collects no personal data without an account, and children under 13 should not create one.
-• Changes: if future features need other data (such as saving progress to a server), this page will be updated beforehand and the change noted in the release notes.
+• Changes: if future features need other data (such as a learner ranking), this page will be updated beforehand and the change noted in the release notes.
 • Contact: bahrifedi11@gmail.com

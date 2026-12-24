@@ -13,11 +13,18 @@ import {
   doc,
   getDoc,
   getDocs,
+  serverTimestamp,
   setDoc,
 } from 'firebase/firestore';
 
 let env;
 const as = (uid) => env.authenticatedContext(uid).firestore();
+const part = (more = {}) => ({
+  schema: 1,
+  data: '{}',
+  updatedAt: serverTimestamp(),
+  ...more,
+});
 const guest = () => env.unauthenticatedContext().firestore();
 
 before(async () => {
@@ -31,23 +38,20 @@ before(async () => {
 beforeEach(async () => {
   await env.clearFirestore();
   await env.withSecurityRulesDisabled(async (ctx) => {
-    await setDoc(doc(ctx.firestore(), 'users/lina'), { language: 'ar' });
-    await setDoc(doc(ctx.firestore(), 'users/lina/progress/core'), { v: 1 });
+    await setDoc(doc(ctx.firestore(), 'users/lina/progress/core'), part());
   });
 });
 after(() => env?.cleanup());
 
-test('الطالب يقرا ويكتب ويحذف بياناتو', async () => {
+test('الطالب يقرا ويكتب ويحذف تقدّمو', async () => {
   const db = as('lina');
-  await assertSucceeds(getDoc(doc(db, 'users/lina')));
-  await assertSucceeds(setDoc(doc(db, 'users/lina'), { language: 'fr' }));
-  for (const part of ['core', 'vocab', 'mistakes', 'writing']) {
-    await assertSucceeds(setDoc(doc(db, `users/lina/progress/${part}`), { v: 2 }));
-    await assertSucceeds(getDoc(doc(db, `users/lina/progress/${part}`)));
-    await assertSucceeds(deleteDoc(doc(db, `users/lina/progress/${part}`)));
+  for (const name of ['core', 'vocab', 'mistakes', 'writing']) {
+    const ref = doc(db, `users/lina/progress/${name}`);
+    await assertSucceeds(getDoc(ref));
+    await assertSucceeds(setDoc(ref, part({ data: '{"a":1}' })));
+    await assertSucceeds(deleteDoc(ref));
   }
   await assertSucceeds(getDocs(collection(db, 'users/lina/progress')));
-  await assertSucceeds(deleteDoc(doc(db, 'users/lina')));
 });
 
 for (const [name, db] of [
@@ -55,24 +59,49 @@ for (const [name, db] of [
   ['بلا حساب', guest],
 ]) {
   test(`${name}: ما يقراش وما يكتبش وما يحذفش`, async () => {
-    for (const path of ['users/lina', 'users/lina/progress/core']) {
-      await assertFails(getDoc(doc(db(), path)));
-      await assertFails(setDoc(doc(db(), path), { v: 9 }));
-      await assertFails(deleteDoc(doc(db(), path)));
-    }
+    const ref = doc(db(), 'users/lina/progress/core');
+    await assertFails(getDoc(ref));
+    await assertFails(setDoc(ref, part()));
+    await assertFails(deleteDoc(ref));
     await assertFails(getDocs(collection(db(), 'users')));
     await assertFails(getDocs(collection(db(), 'users/lina/progress')));
   });
 }
 
-test('وثيقة موش معروفة في progress: ممنوعة', async () => {
-  await assertFails(setDoc(doc(as('lina'), 'users/lina/progress/other'), { v: 1 }));
+test('شكل غالط: ممنوع', async () => {
+  const ref = doc(as('lina'), 'users/lina/progress/vocab');
+  for (const bad of [
+    { v: 1 },
+    part({ extra: 1 }),
+    part({ data: { a: 1 } }),
+    part({ schema: '1' }),
+    part({ schema: 0 }),
+    part({ updatedAt: new Date(2020, 1, 1) }),
+    part({ data: 'x'.repeat(900001) }),
+  ]) {
+    await assertFails(setDoc(ref, bad));
+  }
+  await assertSucceeds(setDoc(ref, part({ data: 'x'.repeat(900000) })));
 });
 
-test('الباقي الكل مقفول، حتى الترتيب (قبل المرحلة 3)', async () => {
+test('نسخة قديمة ما تكتبش فوق شكل أحدث', async () => {
+  const ref = doc(as('lina'), 'users/lina/progress/core');
+  await assertSucceeds(setDoc(ref, part({ schema: 2 })));
+  await assertFails(setDoc(ref, part({ schema: 1 })));
+});
+
+test('الباقي الكل مقفول، حتى الملف والترتيب (قبل المرحلة 3)', async () => {
   const db = as('lina');
-  for (const path of ['leaderboards/A1_2027-W05/entries/lina', 'other/x', 'users/lina/secret/x']) {
+  for (const path of [
+    'users/lina',
+    'users/lina/progress/other',
+    'users/lina/secret/x',
+    'leaderboards/A1_2027-W05/entries/lina',
+    'other/x',
+  ]) {
+    await assertFails(setDoc(doc(db, path), part()));
+  }
+  for (const path of ['users/lina', 'users/lina/secret/x', 'other/x']) {
     await assertFails(getDoc(doc(db, path)));
-    await assertFails(setDoc(doc(db, path), { v: 1 }));
   }
 });

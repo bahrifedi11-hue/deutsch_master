@@ -2024,7 +2024,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountOptional =>
-      'An account is optional. Your progress is saved on this phone whether you are signed in or not. Saving it to your account is coming soon.';
+      'An account is optional. Your progress is always saved on this phone; the account keeps a copy so you can find it on another phone.';
 
   @override
   String get accountSignInOrUp => 'Sign in or create an account';
@@ -2067,7 +2067,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'Your email is used only to sign you in and to recover your password. You can delete your account here at any time.';
+      'Your email is used to sign you in and to recover your password, and your progress is saved in your account. You can delete your account and its contents here at any time.';
 
   @override
   String get accountFillBoth => 'Enter your email and password.';
@@ -2111,7 +2111,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Your account and email will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
+      'Your account, your email and the progress saved in it will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
 
   @override
   String get accountDeleteGoogle =>
@@ -2156,4 +2156,66 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authUnknown => 'Something went wrong. Try again.';
+
+  @override
+  String get syncTitle => 'Saving to your account';
+
+  @override
+  String get syncSaving => 'Saving your progress to your account…';
+
+  @override
+  String get syncSaved => 'Your progress is saved in your account.';
+
+  @override
+  String get syncWaiting =>
+      'No connection. Your progress is saved on the phone, and we will save it to your account when you are back online.';
+
+  @override
+  String get syncFailed =>
+      'Saving to your account failed. Your progress is saved on the phone, and we will try again.';
+
+  @override
+  String get syncUpdateNeeded =>
+      'The progress in your account comes from a newer version. Update the app to continue saving.';
+
+  @override
+  String get syncNow => 'Save now';
+
+  @override
+  String get syncOther =>
+      'The progress on this phone is linked to another account, so we have not saved it to yours. What would you like to do?';
+
+  @override
+  String get syncOtherShort =>
+      'The progress on this phone is linked to another account. Open “Manage account” to choose.';
+
+  @override
+  String get syncOtherAdd => 'Add it to my account';
+
+  @override
+  String get syncOtherReplace => 'Use my account’s progress';
+
+  @override
+  String get syncReplaceTitle => 'Replace the progress on this phone?';
+
+  @override
+  String get syncReplaceBody =>
+      'The progress on this phone will be deleted and replaced by the progress in your account. Anything that was not saved to the other account will be lost for good.';
+
+  @override
+  String get syncReplaceConfirm => 'Replace';
+
+  @override
+  String get syncReplaceFailed =>
+      'Your account’s progress could not be loaded. Nothing has changed on this phone.';
+
+  @override
+  String get accountOfferTitle => 'Save your progress in an account';
+
+  @override
+  String get accountOfferBody =>
+      'If you change phones or delete the app, you will find your progress in your account. The account is optional.';
+
+  @override
+  String get accountOfferLater => 'Later';
 }

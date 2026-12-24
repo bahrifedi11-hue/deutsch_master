@@ -4,7 +4,7 @@
 
 ## الحالة الحالية
 
-- Firebase مرحلة بمرحلة على branch ‏`firebase` (`docs/firebase_plan.md`). المرحلة 1 (الحسابات) مكتوبة؛ المزامنة والترتيب مازالو. محتوى الكورس في `lib/data/course.dart` و`lib/data/lessons/`، وتقدّم الطالب يتحفظ على الهاتف بـ`shared_preferences`.
+- Firebase مرحلة بمرحلة على branch ‏`firebase` (`docs/firebase_plan.md`). المرحلة 1 (الحسابات) والمرحلة 2 (المزامنة) مكتوبين؛ الترتيب مازال. محتوى الكورس في `lib/data/course.dart` و`lib/data/lessons/`، وتقدّم الطالب يتحفظ على الهاتف بـ`shared_preferences`.
 - A0 فيه 10 دروس كاملين (الحروف، التحية، التعارف، الأرقام 0–20، الألوان، الأيام والشهور، العائلة، الضمائر، sein/haben، W-Fragen) و300 كلمة. B2 وC1 فيهم الدروس الـ55 الكل.
 - **برنامج A1** في `docs/a1_syllabus.md`: 35 درس (23 كلمة لكل درس، 805 كلمة جديدة ما تتعاودش مع A0). المعرّفات `a1-01-numbers` … `a1-35-past-sein-haben`. الدروس الـ35 الكل مكتوبة (`lib/data/lessons/a1_*.dart`)، والامتحانات الشاملة العشرة كذلك. الاسم اللي يتستعمل في الجمع برك يتكتب `Word.pluralOnly` (ما يتسألش على أداتو).
 - **برنامج A2** في `docs/a2_syllabus.md`: 35 درس (23 كلمة لكل درس، 805 كلمة جديدة ما تتعاودش مع A0 وA1). الدروس الـ35 الكل مكتوبة (`lib/data/lessons/a2_*.dart`، المعرّفات في `A2Lesson`)، والامتحانات الشاملة العشرة كذلك. الأفعال العادية ما تتستعملش في الـPräteritum في A2 (تتأجّل لـB1): مسموح war/hatte/es gab/wurde والـModalverben.
@@ -95,10 +95,13 @@
 
 - `AuthService` (`lib/services/auth_service.dart`) هي الواجهة؛ `FirebaseAuthService` التنفيذ الوحيد اللي يعرف Firebase، والأخطاء تتحوّل لـ`AuthProblem` (النص بـ`l10n.authProblem`). `AccountController` + `AccountScope.maybeOf(context)`: null = الحسابات موش متاحة وما تظهر حتى حاجة. مشروع Firebase في `FirebaseConfig.current` (`lib/services/firebase_config.dart`).
 - «حسابي»: `AccountTile` ← `AccountScreen` (بريد وكلمة سر من 8 حروف، Google، تأكيد البريد، نسيان كلمة السر، الخروج، الحذف). ما فماش طلب حساب في البداية، وحتى شاشة ما تستنّى الشبكة.
-- الخروج وحذف الحساب **ما يمسّوش التقدّم على الهاتف**. ما نقولوش «احفظ تقدّمك في حسابك» قبل ما تخدم المزامنة.
+- الخروج وحذف الحساب **ما يمسّوش التقدّم على الهاتف**؛ الحذف ينحّي التقدّم من الخادم قبل الحساب (`SyncController.eraseThen`).
+- **المزامنة** (`SyncController` في `lib/state/sync_controller.dart`، موجودة في `AccountController.sync`): `ProgressStore` هو المصدر، و`ProgressBackend` (`FirestoreBackend`) الخادم: `users/{uid}/progress/{core|vocab|mistakes|writing}` = `{schema, data (نص JSON), updatedAt}`. كل كتابة transaction (قراءة، دمج، كتابة). يرفع بعد 30 ثانية من آخر تغيير وفي الخلفية وقبل الخروج؛ ويقرا عند الدخول وفتح التطبيق.
+- **الدمج** (`mergeProgress` في `lib/models/progress_merge.dart`، بلا Firebase) بثلاثة أطراف: `base` (آخر نسخة تزامنت، `sync.base.*`)، الهاتف، والخادم. **مفتاح جديد في `ProgressStore` لازم يتزاد في `exportPart`/`importPart` وفي `mergeProgress`**، ويتكتب بـ`_saved`، وإلا ما يتزامنش. شكل ما تفهموش النسخ القديمة: كبّر `progressSchema`.
+- حساب آخر على نفس الهاتف (`sync.owner`): ما يتزامن شي حتى يختار الطالب (`SyncCard`). اقتراح الحساب في الرئيسية بعد أوّل درس (`AccountOfferCard`).
 - المشروع: `deutsch-master-dev` (Firestore في `europe-west9`). `lib/firebase_options.dart` من `flutterfire configure`؛ الإعدادات في Dart برك، بلا `google-services.json` وبلا plugin متاع Gradle (كان `flutterfire` زادهم، نحّيهم). نسخة **release بلا حسابات** حتى يتعمل مشروع الإنتاج ويتزاد في `FirebaseConfig.current`.
-- قواعد Firestore في `firestore.rules`، وتستاتها في `test_rules/` (المحاكي، يحتاج Java): `cd test_rules && npm install && npm test`، ومن بعد `firebase deploy --only firestore:rules --project deutsch-master-dev`. كل مرحلة تفتح كان الوثائق اللي تستعملها.
-- في التستات: `FakeAuth` في `test/helpers.dart` (`pumpApp(tester, saved, onboarded, auth)`)؛ بلا `auth` التطبيق بلا حسابات.
+- قواعد Firestore في `firestore.rules`، وتستاتها في `test_rules/` (المحاكي، يحتاج Java): `cd test_rules && npm install && npm test`، ومن بعد `firebase deploy --only firestore --project deutsch-master-dev`. كل مرحلة تفتح كان الوثائق اللي تستعملها.
+- في التستات: `FakeAuth` في `test/helpers.dart` و`FakeBackend` (`pumpApp(tester, saved, onboarded, auth, backend)`)؛ بلا `auth` التطبيق بلا حسابات، وبلا `backend` بلا مزامنة.
 
 ### ضدّ الغش
 

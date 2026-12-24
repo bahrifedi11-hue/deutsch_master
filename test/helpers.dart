@@ -5,9 +5,11 @@ import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/exercise.dart';
+import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
 import 'package:deutsch_master/services/android_speech.dart';
 import 'package:deutsch_master/services/auth_service.dart';
+import 'package:deutsch_master/services/progress_backend.dart';
 import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/services/speech_recognizer.dart';
 import 'package:deutsch_master/state/account_controller.dart';
@@ -31,6 +33,9 @@ class FakeAuth implements AuthService {
   final calls = <String>[];
   AuthUser? _user;
   AuthProblem? failWith;
+
+  /// الحساب اللي يدخل بـ [signIn] (كان uid معيّن يلزم).
+  AuthUser? nextUser;
 
   /// البريد تأكّد في الخادم؛ يبان بعد [reload].
   bool verifiedOnServer = false;
@@ -56,7 +61,7 @@ class FakeAuth implements AuthService {
     if (passwords[email] != password) {
       throw const AuthFailure(AuthProblem.wrongCredentials);
     }
-    _set(AuthUser(uid: email, email: email));
+    _set(nextUser ?? AuthUser(uid: email, email: email));
   }
 
   @override
@@ -112,14 +117,58 @@ class FakeAuth implements AuthService {
   }
 
   @override
-  Future<void> deleteAccount({String? password}) async {
+  Future<void> deleteAccount({
+    String? password,
+    Future<void> Function(Future<void> Function() deleteUser)? erase,
+  }) async {
     _call('delete');
     final user = _user!;
     if (user.usesPassword && passwords[user.email] != password) {
       throw const AuthFailure(AuthProblem.wrongCredentials);
     }
-    passwords.remove(user.email);
-    _set(null);
+    Future<void> delete() async {
+      passwords.remove(user.email);
+      _set(null);
+    }
+
+    await (erase == null ? delete() : erase(delete));
+  }
+}
+
+/// خادم وهمي في الذاكرة. [failWith] يقعد حتى يتنحّى (null).
+class FakeBackend implements ProgressBackend {
+  final docs = <(String, SyncPart), RemotePart>{};
+  SyncProblem? failWith;
+  int reads = 0;
+  int writes = 0;
+
+  /// يتنادى بعد الكتابة وقبل ما يوصل الجواب (الطالب يجاوب في وسط الرفع).
+  Future<void> Function()? beforeReply;
+
+  @override
+  Future<void> update(
+    String uid,
+    SyncPart part,
+    String? Function(RemotePart? remote) merge,
+  ) async {
+    await Future<void>.value();
+    if (failWith case final p?) throw SyncFailure(p);
+    reads++;
+    final next = merge(docs[(uid, part)]);
+    if (next != null) {
+      writes++;
+      docs[(uid, part)] = RemotePart(schema: progressSchema, data: next);
+    }
+    final hook = beforeReply;
+    beforeReply = null;
+    await hook?.call();
+  }
+
+  @override
+  Future<void> deleteAll(String uid) async {
+    await Future<void>.value();
+    if (failWith case final p?) throw SyncFailure(p);
+    docs.removeWhere((key, _) => key.$1 == uid);
   }
 }
 
@@ -257,13 +306,16 @@ Future<ProgressController> pumpApp(
   Map<String, Object> saved = const {},
   bool onboarded = true,
   AuthService? auth,
+  ProgressBackend? backend,
 ]) async {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);
   useFakeSpeakButtons();
   final controller = await makeController(saved, onboarded);
-  final account = auth == null ? null : AccountController(auth);
+  final account = auth == null
+      ? null
+      : AccountController(auth, progress: controller, backend: backend);
   if (account != null) addTearDown(account.dispose);
   await tester.pumpWidget(
     DeutschMasterApp(progress: controller, account: account),

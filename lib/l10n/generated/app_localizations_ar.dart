@@ -2087,7 +2087,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountOptional =>
-      'الحساب اختياري. تقدّمك محفوظ على هذا الهاتف، سواء دخلت إلى حسابك أم لا. حفظه في حسابك يصل قريباً.';
+      'الحساب اختياري. تقدّمك محفوظ على هذا الهاتف دائماً، والحساب يحفظ نسخة منه لتجدها على هاتف آخر.';
 
   @override
   String get accountSignInOrUp => 'الدخول أو إنشاء حساب';
@@ -2130,7 +2130,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر فقط. يمكنك حذف الحساب من هنا في أي وقت.';
+      'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.';
 
   @override
   String get accountFillBoth => 'اكتب البريد الإلكتروني وكلمة السر.';
@@ -2174,7 +2174,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'يُحذف حسابك وبريدك من الخادم، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
+      'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
 
   @override
   String get accountDeleteGoogle => 'سيطلب منك Google اختيار حسابك للتأكيد.';
@@ -2217,4 +2217,66 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get authUnknown => 'حدث خطأ. حاول مرّة أخرى.';
+
+  @override
+  String get syncTitle => 'حفظ التقدّم في الحساب';
+
+  @override
+  String get syncSaving => 'جارٍ حفظ تقدّمك في حسابك…';
+
+  @override
+  String get syncSaved => 'تقدّمك محفوظ في حسابك.';
+
+  @override
+  String get syncWaiting =>
+      'لا يوجد اتصال. تقدّمك محفوظ على الهاتف، وسنحفظه في حسابك عندما يعود الاتصال.';
+
+  @override
+  String get syncFailed =>
+      'تعذّر الحفظ في حسابك. تقدّمك محفوظ على الهاتف، وسنحاول مرّة أخرى.';
+
+  @override
+  String get syncUpdateNeeded =>
+      'تقدّمك في حسابك محفوظ من نسخة أحدث. حدّث التطبيق لمتابعة الحفظ.';
+
+  @override
+  String get syncNow => 'احفظ الآن';
+
+  @override
+  String get syncOther =>
+      'التقدّم على هذا الهاتف مرتبط بحساب آخر، لذلك لم نحفظه في حسابك. ماذا تريد أن تفعل؟';
+
+  @override
+  String get syncOtherShort =>
+      'التقدّم على هذا الهاتف مرتبط بحساب آخر. افتح «إدارة الحساب» للاختيار.';
+
+  @override
+  String get syncOtherAdd => 'إضافته إلى حسابي';
+
+  @override
+  String get syncOtherReplace => 'استعمال تقدّم حسابي';
+
+  @override
+  String get syncReplaceTitle => 'تعويض التقدّم على هذا الهاتف؟';
+
+  @override
+  String get syncReplaceBody =>
+      'يُحذف التقدّم الموجود على هذا الهاتف، ويحلّ محلّه التقدّم المحفوظ في حسابك. ما لم يُحفظ في الحساب الآخر يضيع نهائياً.';
+
+  @override
+  String get syncReplaceConfirm => 'تعويض';
+
+  @override
+  String get syncReplaceFailed =>
+      'تعذّر تحميل التقدّم من حسابك. لم يتغيّر شيء على هذا الهاتف.';
+
+  @override
+  String get accountOfferTitle => 'احفظ تقدّمك في حساب';
+
+  @override
+  String get accountOfferBody =>
+      'إذا غيّرت هاتفك أو حذفت التطبيق، تجد تقدّمك في حسابك. الحساب اختياري.';
+
+  @override
+  String get accountOfferLater => 'لاحقاً';
 }

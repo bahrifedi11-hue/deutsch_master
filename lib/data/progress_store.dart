@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models/exam.dart';
 import '../models/motivation.dart';
 import '../models/placement.dart';
+import '../models/progress_merge.dart';
 import '../models/reading.dart';
 import '../models/study_plan.dart';
 
@@ -32,11 +33,22 @@ class ProgressStore {
   static const _motivationKey = 'motivation';
   static const _mistakesKey = 'mistakes';
   static const _languageKey = 'settings.explanationLanguage';
+  static const _accountOfferKey = 'account.offer_dismissed';
+  static const _syncOwnerKey = 'sync.owner';
+  static const _syncBasePrefix = 'sync.base.';
 
   final SharedPreferences _prefs;
 
   static Future<ProgressStore> open() async =>
       ProgressStore._(await SharedPreferences.getInstance());
+
+  /// يتنادى مع كل كتابة لتقدّم الطالب (المزامنة تستنّى بيه).
+  void Function()? onSaved;
+
+  Future<void> _saved(Future<bool> write) {
+    onSaved?.call();
+    return write;
+  }
 
   // ── JSON ──────────────────────────────────────────────────────────────
 
@@ -52,7 +64,7 @@ class ProgressStore {
   }
 
   Future<void> _writeJson(String key, Object value) =>
-      _prefs.setString(key, jsonEncode(value));
+      _saved(_prefs.setString(key, jsonEncode(value)));
 
   /// كل المفاتيح اللي تبدا بـ [prefix]، بلا الـ prefix.
   Map<String, Map<String, Object?>> _readAll(String prefix) => {
@@ -66,7 +78,7 @@ class ProgressStore {
       (_prefs.getStringList(_completedKey) ?? const []).toSet();
 
   Future<void> saveCompleted(Set<String> ids) =>
-      _prefs.setStringList(_completedKey, ids.toList()..sort());
+      _saved(_prefs.setStringList(_completedKey, ids.toList()..sort()));
 
   /// يوم إكمال كل درس (`2026-12-03`)، للحدّ اليومي.
   Map<String, String> loadCompletedOn() => {
@@ -103,7 +115,7 @@ class ProgressStore {
       (_prefs.getStringList(_passedLevelsKey) ?? const []).toSet();
 
   Future<void> savePassedLevels(Set<String> codes) =>
-      _prefs.setStringList(_passedLevelsKey, codes.toList()..sort());
+      _saved(_prefs.setStringList(_passedLevelsKey, codes.toList()..sort()));
 
   /// آخر نتيجة في كل امتحان، حسب الـ id.
   Map<String, ExamResult> loadExamResults() => _loadResults(_examResultPrefix);
@@ -142,7 +154,7 @@ class ProgressStore {
       _prefs.getString('$_writingPrefix$examId.$taskId');
 
   Future<void> saveWriting(String examId, String taskId, String text) =>
-      _prefs.setString('$_writingPrefix$examId.$taskId', text);
+      _saved(_prefs.setString('$_writingPrefix$examId.$taskId', text));
 
   // ── المفردات ──────────────────────────────────────────────────────────
 
@@ -196,13 +208,13 @@ class ProgressStore {
   String? loadPlacementLevel() => _prefs.getString(_placementLevelKey);
 
   Future<void> savePlacementLevel(String code) =>
-      _prefs.setString(_placementLevelKey, code);
+      _saved(_prefs.setString(_placementLevelKey, code));
 
   /// فوّت الاختبار وبدا من الأول.
   bool loadPlacementSkipped() => _prefs.getBool(_placementSkippedKey) ?? false;
 
   Future<void> savePlacementSkipped() =>
-      _prefs.setBool(_placementSkippedKey, true);
+      _saved(_prefs.setBool(_placementSkippedKey, true));
 
   // ── البداية ───────────────────────────────────────────────────────────
 
@@ -219,13 +231,21 @@ class ProgressStore {
   Future<void> saveStudyPlan(StudyPlan plan) =>
       _writeJson(_studyPlanKey, plan.toJson());
 
+  // ── اقتراح الحساب ─────────────────────────────────────────────────────
+
+  /// ما يحبّش اقتراح الحساب في الرئيسية (على الهاتف هذا برك).
+  bool loadAccountOfferDismissed() => _prefs.getBool(_accountOfferKey) ?? false;
+
+  Future<void> saveAccountOfferDismissed() =>
+      _prefs.setBool(_accountOfferKey, true);
+
   // ── لغة الشرح ─────────────────────────────────────────────────────────
 
   /// رمز لغة الشرح ([AppLanguage.code])، ولا null كان ما اختارش بعد.
   String? loadLanguage() => _prefs.getString(_languageKey);
 
   Future<void> saveLanguage(String code) =>
-      _prefs.setString(_languageKey, code);
+      _saved(_prefs.setString(_languageKey, code));
 
   // ── التحفيز ودفتر الأخطاء ─────────────────────────────────────────────
 
@@ -259,4 +279,159 @@ class ProgressStore {
     _mistakesKey,
     {for (final e in mistakes.entries) e.key: e.value.toJson()},
   );
+
+  // ── المزامنة مع الحساب ────────────────────────────────────────────────
+
+  /// الـ uid متاع الحساب اللي التقدّم على الهاتف تزامن معاه، ولا null.
+  String? get syncOwner => _prefs.getString(_syncOwnerKey);
+
+  Future<void> saveSyncOwner(String uid) =>
+      _prefs.setString(_syncOwnerKey, uid);
+
+  /// آخر نسخة تزامنت من [part] ([compactBase])، ولا null.
+  Json? loadSyncBase(SyncPart part) =>
+      _readJson('$_syncBasePrefix${part.name}');
+
+  Future<void> saveSyncBase(SyncPart part, Json base) =>
+      _prefs.setString('$_syncBasePrefix${part.name}', jsonEncode(base));
+
+  Future<void> removeSyncBase(SyncPart part) =>
+      _prefs.remove('$_syncBasePrefix${part.name}');
+
+  /// ينسى الحساب (تحذف، ولا الطالب اختار حساب آخر). التقدّم يقعد.
+  Future<void> clearSync() => Future.wait([
+    _prefs.remove(_syncOwnerKey),
+    for (final part in SyncPart.values) removeSyncBase(part),
+  ]);
+
+  /// القوائم اللي كل عنصر فيها عندو مفتاح وحدو: الاسم في الخادم ← الـ prefix.
+  static const _corePrefixes = {
+    'tracks': _trackPrefix,
+    'examLast': _examResultPrefix,
+    'examBest': _bestExamResultPrefix,
+    'attempts': _levelAttemptsPrefix,
+  };
+
+  static const _coreJson = {
+    'completedOn': _completedOnKey,
+    'levelStarts': _levelStartedKey,
+    'readings': _readingResultsKey,
+    'placement': _placementResultKey,
+    'plan': _studyPlanKey,
+  };
+
+  /// كل المحفوظ في [part]، كـ JSON بلا القيم الفارغة.
+  Json exportPart(SyncPart part) => switch (part) {
+    SyncPart.core => _exportCore(),
+    SyncPart.vocab => _readJson(_wordReviewsKey) ?? {},
+    SyncPart.mistakes => _readJson(_mistakesKey) ?? {},
+    SyncPart.writing => {
+      for (final key in _prefs.getKeys())
+        if (key.startsWith(_writingPrefix))
+          key.substring(_writingPrefix.length): _prefs.getString(key),
+    },
+  };
+
+  Json _exportCore() {
+    final motivation = _readJson(_motivationKey) ?? const {};
+    return withoutEmpty({
+      'completed': loadCompleted().toList()..sort(),
+      'passedLevels': loadPassedLevels().toList()..sort(),
+      'scores': {
+        for (final key in _prefs.getKeys())
+          if (key.startsWith(_scorePrefix))
+            key.substring(_scorePrefix.length): _prefs.getInt(key),
+      },
+      for (final e in _corePrefixes.entries) e.key: _readAll(e.value),
+      for (final e in _coreJson.entries) e.key: _readJson(e.value),
+      'placementLevel': loadPlacementLevel(),
+      'placementSkipped': loadPlacementSkipped() ? true : null,
+      'language': loadLanguage(),
+      'motivation': withoutEmpty({
+        ...motivation,
+        'keys': [...?(motivation['keys'] as List?)?.cast<String>()]..sort(),
+      }),
+    });
+  }
+
+  /// يعوّض [part] بـ [data] (نتيجة الدمج). القيم تتبدّل في الذاكرة في الحين
+  /// (قبل الـ await)، وما يناديش [onSaved].
+  Future<void> importPart(SyncPart part, Json data) {
+    final now = exportPart(part);
+    final writes = <Future<bool>>[];
+
+    void single(String name, String key, Future<bool> Function(Object v) set) {
+      final value = data[name];
+      if (sameJson(value, now[name])) return;
+      writes.add(value == null ? _prefs.remove(key) : set(value));
+    }
+
+    void each(
+      Json next,
+      Json old,
+      String prefix,
+      Future<bool> Function(String key, Object v) set,
+    ) {
+      for (final id in {...old.keys, ...next.keys}) {
+        final value = next[id];
+        if (sameJson(value, old[id])) continue;
+        final key = '$prefix$id';
+        writes.add(value == null ? _prefs.remove(key) : set(key, value));
+      }
+    }
+
+    Future<bool> json(String key, Object v) =>
+        _prefs.setString(key, jsonEncode(v));
+    Json map(Object? v) => v is Map ? v.cast<String, Object?>() : const {};
+
+    switch (part) {
+      case SyncPart.core:
+        for (final (name, key) in [
+          ('completed', _completedKey),
+          ('passedLevels', _passedLevelsKey),
+        ]) {
+          single(
+            name,
+            key,
+            (v) => _prefs.setStringList(key, (v as List).cast<String>()),
+          );
+        }
+        for (final (name, key) in [
+          ('placementLevel', _placementLevelKey),
+          ('language', _languageKey),
+        ]) {
+          single(name, key, (v) => _prefs.setString(key, '$v'));
+        }
+        single(
+          'placementSkipped',
+          _placementSkippedKey,
+          (v) => _prefs.setBool(_placementSkippedKey, v == true),
+        );
+        single('motivation', _motivationKey, (v) => json(_motivationKey, v));
+        for (final e in _coreJson.entries) {
+          single(e.key, e.value, (v) => json(e.value, v));
+        }
+        for (final e in _corePrefixes.entries) {
+          each(map(data[e.key]), map(now[e.key]), e.value, json);
+        }
+        each(
+          map(data['scores']),
+          map(now['scores']),
+          _scorePrefix,
+          (key, v) => _prefs.setInt(key, (v as num).toInt()),
+        );
+      case SyncPart.vocab:
+        if (!sameJson(data, now)) writes.add(json(_wordReviewsKey, data));
+      case SyncPart.mistakes:
+        if (!sameJson(data, now)) writes.add(json(_mistakesKey, data));
+      case SyncPart.writing:
+        each(
+          data,
+          now,
+          _writingPrefix,
+          (key, v) => _prefs.setString(key, '$v'),
+        );
+    }
+    return Future.wait(writes);
+  }
 }

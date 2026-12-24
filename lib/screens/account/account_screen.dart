@@ -5,6 +5,7 @@ import '../../services/auth_service.dart';
 import '../../state/account_controller.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/step_layout.dart';
+import 'sync_card.dart';
 
 /// الحساب الاختياري: الدخول والتسجيل كان الطالب برّا، وإدارة الحساب
 /// (تأكيد البريد، الخروج، الحذف) كان داخل.
@@ -247,11 +248,13 @@ class _AccountScreenState extends State<AccountScreen> {
               textAlign: TextAlign.start,
               style: textTheme.bodyLarge,
             ),
-            const SizedBox(height: 8),
-            Text(l10n.accountOptional, style: textTheme.bodySmall),
           ],
         ),
       ),
+      if (account.sync case final sync?) ...[
+        const SizedBox(height: 12),
+        SyncCard(sync: sync),
+      ],
       if (!user.emailVerified) ...[
         const SizedBox(height: 12),
         AppCard(

@@ -109,7 +109,10 @@ class FirebaseAuthService implements AuthService {
   });
 
   @override
-  Future<void> deleteAccount({String? password}) => _guard(() async {
+  Future<void> deleteAccount({
+    String? password,
+    Future<void> Function(Future<void> Function() deleteUser)? erase,
+  }) => _guard(() async {
     final user = _auth.currentUser;
     if (user == null) return;
     final credential = password == null
@@ -119,7 +122,7 @@ class FirebaseAuthService implements AuthService {
             password: password,
           );
     await user.reauthenticateWithCredential(credential);
-    await user.delete();
+    await (erase == null ? user.delete() : erase(user.delete));
     await _forgetGoogle();
   });
 

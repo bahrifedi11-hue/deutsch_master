@@ -71,6 +71,10 @@ abstract interface class AuthService {
   Future<void> signOut();
 
   /// يحذف الحساب نهائياً. الطالب يأكّد هويتو من قبل: بـ[password]، ولا
-  /// بـ Google كان ما عندوش كلمة سر.
-  Future<void> deleteAccount({String? password});
+  /// بـ Google كان ما عندوش كلمة سر. [erase] يلفّ الحذف بعد التأكيد: يحذف
+  /// بيانات الحساب ومن بعد يناديه؛ كان رمى، الحساب يقعد.
+  Future<void> deleteAccount({
+    String? password,
+    Future<void> Function(Future<void> Function() deleteUser)? erase,
+  });
 }

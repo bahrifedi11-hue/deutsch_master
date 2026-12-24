@@ -2987,7 +2987,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountOptional.
   ///
   /// In ar, this message translates to:
-  /// **'الحساب اختياري. تقدّمك محفوظ على هذا الهاتف، سواء دخلت إلى حسابك أم لا. حفظه في حسابك يصل قريباً.'**
+  /// **'الحساب اختياري. تقدّمك محفوظ على هذا الهاتف دائماً، والحساب يحفظ نسخة منه لتجدها على هاتف آخر.'**
   String get accountOptional;
 
   /// No description provided for @accountSignInOrUp.
@@ -3071,7 +3071,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountPrivacy.
   ///
   /// In ar, this message translates to:
-  /// **'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر فقط. يمكنك حذف الحساب من هنا في أي وقت.'**
+  /// **'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.'**
   String get accountPrivacy;
 
   /// No description provided for @accountFillBoth.
@@ -3149,7 +3149,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountDeleteBody.
   ///
   /// In ar, this message translates to:
-  /// **'يُحذف حسابك وبريدك من الخادم، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
+  /// **'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
   String get accountDeleteBody;
 
   /// No description provided for @accountDeleteGoogle.
@@ -3223,6 +3223,114 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'حدث خطأ. حاول مرّة أخرى.'**
   String get authUnknown;
+
+  /// No description provided for @syncTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حفظ التقدّم في الحساب'**
+  String get syncTitle;
+
+  /// No description provided for @syncSaving.
+  ///
+  /// In ar, this message translates to:
+  /// **'جارٍ حفظ تقدّمك في حسابك…'**
+  String get syncSaving;
+
+  /// No description provided for @syncSaved.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقدّمك محفوظ في حسابك.'**
+  String get syncSaved;
+
+  /// No description provided for @syncWaiting.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يوجد اتصال. تقدّمك محفوظ على الهاتف، وسنحفظه في حسابك عندما يعود الاتصال.'**
+  String get syncWaiting;
+
+  /// No description provided for @syncFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر الحفظ في حسابك. تقدّمك محفوظ على الهاتف، وسنحاول مرّة أخرى.'**
+  String get syncFailed;
+
+  /// No description provided for @syncUpdateNeeded.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقدّمك في حسابك محفوظ من نسخة أحدث. حدّث التطبيق لمتابعة الحفظ.'**
+  String get syncUpdateNeeded;
+
+  /// No description provided for @syncNow.
+  ///
+  /// In ar, this message translates to:
+  /// **'احفظ الآن'**
+  String get syncNow;
+
+  /// No description provided for @syncOther.
+  ///
+  /// In ar, this message translates to:
+  /// **'التقدّم على هذا الهاتف مرتبط بحساب آخر، لذلك لم نحفظه في حسابك. ماذا تريد أن تفعل؟'**
+  String get syncOther;
+
+  /// No description provided for @syncOtherShort.
+  ///
+  /// In ar, this message translates to:
+  /// **'التقدّم على هذا الهاتف مرتبط بحساب آخر. افتح «إدارة الحساب» للاختيار.'**
+  String get syncOtherShort;
+
+  /// No description provided for @syncOtherAdd.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافته إلى حسابي'**
+  String get syncOtherAdd;
+
+  /// No description provided for @syncOtherReplace.
+  ///
+  /// In ar, this message translates to:
+  /// **'استعمال تقدّم حسابي'**
+  String get syncOtherReplace;
+
+  /// No description provided for @syncReplaceTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعويض التقدّم على هذا الهاتف؟'**
+  String get syncReplaceTitle;
+
+  /// No description provided for @syncReplaceBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُحذف التقدّم الموجود على هذا الهاتف، ويحلّ محلّه التقدّم المحفوظ في حسابك. ما لم يُحفظ في الحساب الآخر يضيع نهائياً.'**
+  String get syncReplaceBody;
+
+  /// No description provided for @syncReplaceConfirm.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعويض'**
+  String get syncReplaceConfirm;
+
+  /// No description provided for @syncReplaceFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تحميل التقدّم من حسابك. لم يتغيّر شيء على هذا الهاتف.'**
+  String get syncReplaceFailed;
+
+  /// No description provided for @accountOfferTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'احفظ تقدّمك في حساب'**
+  String get accountOfferTitle;
+
+  /// No description provided for @accountOfferBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'إذا غيّرت هاتفك أو حذفت التطبيق، تجد تقدّمك في حسابك. الحساب اختياري.'**
+  String get accountOfferBody;
+
+  /// No description provided for @accountOfferLater.
+  ///
+  /// In ar, this message translates to:
+  /// **'لاحقاً'**
+  String get accountOfferLater;
 }
 
 class _AppLocalizationsDelegate

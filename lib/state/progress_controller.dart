@@ -23,6 +23,7 @@ import '../services/reminders.dart';
 import '../models/level.dart';
 import '../models/quiz_track.dart';
 import '../models/placement.dart';
+import '../models/progress_merge.dart';
 import '../models/reading.dart';
 import '../models/study_plan.dart';
 import '../models/word.dart';
@@ -100,40 +101,94 @@ class ProgressController extends ChangeNotifier {
        _content = LocalizedContent.source(levels, {
          for (final e in ExamCatalog.all) e.id: e,
        }),
-       _completed = store.loadCompleted(),
-       _completedOn = store.loadCompletedOn(),
-       _passedLevels = store.loadPassedLevels(),
-       _levelStarts = store.loadLevelStarts(),
-       _examResults = store.loadExamResults(),
-       _bestExamResults = store.loadBestExamResults(),
-       _examAttempts = store.loadLevelExamAttempts(),
-       _readingResults = store.loadReadingResults(),
-       _placementResult = store.loadPlacementResult(),
-       _placementLevel = store.loadPlacementLevel(),
-       _placementSkipped = store.loadPlacementSkipped(),
-       _studyPlan = store.loadStudyPlan(),
-       _language = AppLanguage.fromCode(store.loadLanguage()),
-       _motivation = store.loadMotivation(),
-       _mistakes = store.loadMistakes() {
-    for (final level in levels) {
-      for (final lesson in level.lessons) {
-        final score = store.loadBestScore(lesson.id);
-        if (score != null) _legacyScores[lesson.id] = score;
-      }
-    }
-    store.loadTracks().forEach((key, json) {
-      _tracks[key] = QuizTrack.fromJson(json);
+       _accountOfferDismissed = store.loadAccountOfferDismissed() {
+    _readStore();
+    _ensureLevelStarts();
+    ExerciseKeys.register(levels);
+    _migrateExerciseKeys();
+  }
+
+  /// يقرا المحفوظ الكل من [_store] (في الأول، وبعد المزامنة).
+  void _readStore() {
+    void fill<K, V>(Map<K, V> map, Map<K, V> values) => map
+      ..clear()
+      ..addAll(values);
+    _completed
+      ..clear()
+      ..addAll(_store.loadCompleted());
+    _passedLevels
+      ..clear()
+      ..addAll(_store.loadPassedLevels());
+    fill(_completedOn, _store.loadCompletedOn());
+    fill(_levelStarts, _store.loadLevelStarts());
+    fill(_examResults, _store.loadExamResults());
+    fill(_bestExamResults, _store.loadBestExamResults());
+    fill(_examAttempts, _store.loadLevelExamAttempts());
+    fill(_readingResults, _store.loadReadingResults());
+    fill(_mistakes, _store.loadMistakes());
+    fill(_legacyScores, {
+      for (final level in _sourceLevels)
+        for (final lesson in level.lessons)
+          lesson.id: ?_store.loadBestScore(lesson.id),
     });
-    store.loadWordReviews().forEach((key, json) {
+    fill(_tracks, {
+      for (final e in _store.loadTracks().entries)
+        e.key: QuizTrack.fromJson(e.value),
+    });
+    _wordReviews.clear();
+    _store.loadWordReviews().forEach((key, json) {
       try {
         _wordReviews[key] = WordReview.fromJson(json);
       } on Object {
         // بيانات مكسورة: الكلمة ترجع جديدة.
       }
     });
-    _ensureLevelStarts();
-    ExerciseKeys.register(levels);
+    _placementResult = _store.loadPlacementResult();
+    _placementLevel = _store.loadPlacementLevel();
+    _placementSkipped = _store.loadPlacementSkipped();
+    _studyPlan = _store.loadStudyPlan();
+    _language = AppLanguage.fromCode(_store.loadLanguage());
+    _motivation = _store.loadMotivation();
+  }
+
+  /// المحفوظ على الهاتف، للمزامنة برك (`SyncController`).
+  ProgressStore get store => _store;
+
+  /// يعوّض [part] بنتيجة الدمج مع الحساب، والشاشات تتعاود تتبنى. القراءة من
+  /// جديد تصير قبل أي await، باش حتى كتابة قديمة ما تجي بيناتهم.
+  Future<void> applySynced(SyncPart part, Json data) async {
+    final languageBefore = language;
+    final saves = <Future<void>>[_store.importPart(part, data)];
+    _readStore();
     _migrateExerciseKeys();
+    if (part == SyncPart.core) {
+      // امتحانات تعدّاو على هاتفين ينجمو مع بعضهم يكمّلو المستوى.
+      final passed = _levels.where((l) => levelStanding(l).levelPassed);
+      if (passed.where((l) => _passedLevels.add(l.code)).isNotEmpty) {
+        saves.add(_store.savePassedLevels(_passedLevels));
+      }
+      saves
+        ..addAll(_ensureLevelStarts())
+        ..addAll(_resolveReviews());
+      final badges = _motivation.badges.length;
+      _checkBadges(today);
+      if (_motivation.badges.length != badges) {
+        saves.add(_store.saveMotivation(_motivation));
+      }
+    }
+    notifyListeners();
+    if (language != languageBefore) saves.add(refreshContent());
+    saves.add(rescheduleReminders());
+    await Future.wait(saves);
+  }
+
+  /// اقتراح الحساب في الرئيسية: بعد أوّل درس، حتى يقول «لاحقاً».
+  bool get offersAccount => !_accountOfferDismissed && _completed.isNotEmpty;
+
+  Future<void> dismissAccountOffer() async {
+    _accountOfferDismissed = true;
+    notifyListeners();
+    await _store.saveAccountOfferDismissed();
   }
 
   /// يحوّل مفاتيح التمارين القديمة (من النص العربي) في دفتر الأخطاء وفي
@@ -206,24 +261,25 @@ class ProgressController extends ChangeNotifier {
 
   /// الساعة (تتعوّض في التستات).
   final DateTime Function() clock;
-  final Set<String> _completed;
-  final Map<String, String> _completedOn;
-  final Set<String> _passedLevels;
-  final Map<String, String> _levelStarts;
+  final Set<String> _completed = {};
+  final Map<String, String> _completedOn = {};
+  final Set<String> _passedLevels = {};
+  final Map<String, String> _levelStarts = {};
   final Map<String, int> _legacyScores = {};
   final Map<String, QuizTrack> _tracks = {};
-  final Map<String, ExamResult> _examResults;
-  final Map<String, ExamResult> _bestExamResults;
-  final Map<String, LevelExamAttempts> _examAttempts;
+  final Map<String, ExamResult> _examResults = {};
+  final Map<String, ExamResult> _bestExamResults = {};
+  final Map<String, LevelExamAttempts> _examAttempts = {};
   final Map<String, WordReview> _wordReviews = {};
-  final Map<String, ReadingResult> _readingResults;
+  final Map<String, ReadingResult> _readingResults = {};
   PlacementResult? _placementResult;
   String? _placementLevel;
-  bool _placementSkipped;
+  bool _placementSkipped = false;
+  bool _accountOfferDismissed;
   StudyPlan? _studyPlan;
   AppLanguage? _language;
-  final Motivation _motivation;
-  final Map<String, Mistake> _mistakes;
+  Motivation _motivation = Motivation();
+  final Map<String, Mistake> _mistakes = {};
   bool _developerMode = false;
 
   /// يجدول التذكيرات (`main` يحطّ [LocalReminders]).

@@ -2028,7 +2028,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountOptional =>
-      'Le compte est facultatif. Ta progression est enregistrée sur ce téléphone, que tu sois connecté ou non. La sauvegarde dans ton compte arrive bientôt.';
+      'Le compte est facultatif. Ta progression est toujours enregistrée sur ce téléphone ; le compte en garde une copie pour la retrouver sur un autre téléphone.';
 
   @override
   String get accountSignInOrUp => 'Se connecter ou créer un compte';
@@ -2071,7 +2071,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'Ton adresse e-mail sert uniquement à te connecter et à récupérer ton mot de passe. Tu peux supprimer ton compte ici à tout moment.';
+      'Ton adresse e-mail sert à te connecter et à récupérer ton mot de passe, et ta progression est enregistrée dans ton compte. Tu peux supprimer ton compte et son contenu ici à tout moment.';
 
   @override
   String get accountFillBoth =>
@@ -2116,7 +2116,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Ton compte et ton adresse e-mail seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
+      'Ton compte, ton adresse e-mail et la progression qui y est enregistrée seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
 
   @override
   String get accountDeleteGoogle =>
@@ -2162,4 +2162,66 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get authUnknown => 'Une erreur est survenue. Réessaie.';
+
+  @override
+  String get syncTitle => 'Sauvegarde dans le compte';
+
+  @override
+  String get syncSaving => 'Sauvegarde de ta progression dans ton compte…';
+
+  @override
+  String get syncSaved => 'Ta progression est enregistrée dans ton compte.';
+
+  @override
+  String get syncWaiting =>
+      'Pas de connexion. Ta progression est enregistrée sur le téléphone et sera sauvegardée dans ton compte dès le retour de la connexion.';
+
+  @override
+  String get syncFailed =>
+      'La sauvegarde dans ton compte a échoué. Ta progression est enregistrée sur le téléphone et nous allons réessayer.';
+
+  @override
+  String get syncUpdateNeeded =>
+      'La progression de ton compte vient d’une version plus récente. Mets l’application à jour pour continuer la sauvegarde.';
+
+  @override
+  String get syncNow => 'Sauvegarder maintenant';
+
+  @override
+  String get syncOther =>
+      'La progression sur ce téléphone est liée à un autre compte. Nous ne l’avons donc pas enregistrée dans le tien. Que veux-tu faire ?';
+
+  @override
+  String get syncOtherShort =>
+      'La progression sur ce téléphone est liée à un autre compte. Ouvre « Gérer le compte » pour choisir.';
+
+  @override
+  String get syncOtherAdd => 'L’ajouter à mon compte';
+
+  @override
+  String get syncOtherReplace => 'Utiliser la progression de mon compte';
+
+  @override
+  String get syncReplaceTitle => 'Remplacer la progression sur ce téléphone ?';
+
+  @override
+  String get syncReplaceBody =>
+      'La progression présente sur ce téléphone sera supprimée et remplacée par celle de ton compte. Ce qui n’a pas été sauvegardé dans l’autre compte sera définitivement perdu.';
+
+  @override
+  String get syncReplaceConfirm => 'Remplacer';
+
+  @override
+  String get syncReplaceFailed =>
+      'Impossible de charger la progression de ton compte. Rien n’a changé sur ce téléphone.';
+
+  @override
+  String get accountOfferTitle => 'Sauvegarde ta progression dans un compte';
+
+  @override
+  String get accountOfferBody =>
+      'Si tu changes de téléphone ou supprimes l’application, tu retrouveras ta progression dans ton compte. Le compte est facultatif.';
+
+  @override
+  String get accountOfferLater => 'Plus tard';
 }

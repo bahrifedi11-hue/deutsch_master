@@ -1,8 +1,8 @@
 rules_version = '2';
 
 // قواعد الأمان متاع Firestore (docs/firebase_plan.md، القسم 5).
-// كل مرحلة تفتح كان الوثائق اللي تستعملها. المرحلة 1 (الحسابات) ما تكتب
-// حتى حاجة في Firestore: المتاح توّا هو بيانات الطالب نفسو، للمرحلة 2.
+// كل مرحلة تفتح كان الوثائق اللي تستعملها. المتاح توّا: تقدّم الطالب نفسو
+// (المرحلة 2). وثيقة الملف (users/{uid}) تتفتح مع الاسم المستعار، المرحلة 3.
 // التستات في test_rules/ (المحاكي). الترتيب (leaderboards) يجي في المرحلة 3.
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -10,14 +10,28 @@ service cloud.firestore {
       return request.auth != null && request.auth.uid == uid;
     }
 
-    match /users/{uid} {
-      allow read, write: if isOwner(uid);
+    // الشكل متاع FirestoreBackend: التقدّم نص JSON واحد.
+    function validPart() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['schema', 'data', 'updatedAt'])
+        && d.keys().hasAll(['schema', 'data', 'updatedAt'])
+        && d.schema is int
+        && d.schema >= 1
+        && d.data is string
+        && d.data.size() <= 900000
+        && d.updatedAt == request.time;
+    }
 
-      match /progress/{part} {
-        allow read, delete: if isOwner(uid);
-        allow create, update: if isOwner(uid)
-          && part in ['core', 'vocab', 'mistakes', 'writing'];
-      }
+    match /users/{uid}/progress/{part} {
+      allow read, delete: if isOwner(uid);
+      // نسخة قديمة من التطبيق ما تكتبش فوق شكل أحدث.
+      allow create: if isOwner(uid)
+        && part in ['core', 'vocab', 'mistakes', 'writing']
+        && validPart();
+      allow update: if isOwner(uid)
+        && part in ['core', 'vocab', 'mistakes', 'writing']
+        && validPart()
+        && request.resource.data.schema >= resource.data.schema;
     }
 
     // الباقي الكل مقفول.
