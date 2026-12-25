@@ -946,7 +946,7 @@ abstract class AppLocalizations {
   /// No description provided for @weeklyTitle.
   ///
   /// In ar, this message translates to:
-  /// **'تقرير الجمعة'**
+  /// **'تقرير الأسبوع'**
   String get weeklyTitle;
 
   /// No description provided for @weeklyRange.
@@ -964,19 +964,19 @@ abstract class AppLocalizations {
   /// No description provided for @weeklyLessons.
   ///
   /// In ar, this message translates to:
-  /// **'الدروس المكتملة'**
+  /// **'الدروس المكتملة هذا الأسبوع'**
   String get weeklyLessons;
 
   /// No description provided for @weeklyWords.
   ///
   /// In ar, this message translates to:
-  /// **'الكلمات الجديدة'**
+  /// **'الكلمات الجديدة هذا الأسبوع'**
   String get weeklyWords;
 
   /// No description provided for @weeklyXp.
   ///
   /// In ar, this message translates to:
-  /// **'نقاط XP'**
+  /// **'نقاط XP هذا الأسبوع'**
   String get weeklyXp;
 
   /// No description provided for @weeklyActiveDays.

@@ -394,7 +394,7 @@ class ProgressController extends ChangeNotifier {
   Future<void> recordSupport(Lesson lesson, LessonPart part) =>
       _updateTrack(lesson, part, track(lesson, part).afterSupport());
 
-  /// جواب على تمرين ولا سؤال اختبار: يتحسب في المهارات (تقرير الجمعة)،
+  /// جواب على تمرين ولا سؤال اختبار: يتحسب في المهارات (تقرير الأسبوع)،
   /// والغالط يدخل دفتر الأخطاء (والصحيح يخرّجو بعد يومين). التمرين
   /// ([practice]، موش سؤال اختبار) الصحيح يعطي [Xp.exercise] مرّة وحدة.
   Future<void> recordAnswer(
@@ -1085,7 +1085,7 @@ class ProgressController extends ChangeNotifier {
     return true;
   }
 
-  // ── تقرير الجمعة ──────────────────────────────────────────────────────
+  // ── تقرير الأسبوع ──────────────────────────────────────────────────────
 
   /// الأسبوع اللي يوفى آخر جمعة (اليوم كان جمعة): الدروس، الكلمات
   /// الجديدة، XP، وأضعف مهارة.

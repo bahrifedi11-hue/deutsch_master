@@ -546,7 +546,7 @@
       }
     }
   },
-  "weeklyTitle": "تقرير الجمعة",
+  "weeklyTitle": "تقرير الأسبوع",
   "weeklyRange": "من {from} إلى {to}",
   "@weeklyRange": {
     "placeholders": {
@@ -559,9 +559,9 @@
     }
   },
   "weeklyEmpty": "لا يوجد نشاط في هذا الأسبوع. ابدأ اليوم!",
-  "weeklyLessons": "الدروس المكتملة",
-  "weeklyWords": "الكلمات الجديدة",
-  "weeklyXp": "نقاط XP",
+  "weeklyLessons": "الدروس المكتملة هذا الأسبوع",
+  "weeklyWords": "الكلمات الجديدة هذا الأسبوع",
+  "weeklyXp": "نقاط XP هذا الأسبوع",
   "weeklyActiveDays": "أيام التعلّم",
   "weeklyActiveDaysValue": "{days} من {total}",
   "@weeklyActiveDaysValue": {

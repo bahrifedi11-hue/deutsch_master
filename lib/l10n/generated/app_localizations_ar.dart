@@ -770,7 +770,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get weeklyTitle => 'تقرير الجمعة';
+  String get weeklyTitle => 'تقرير الأسبوع';
 
   @override
   String weeklyRange(String from, String to) {
@@ -781,13 +781,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get weeklyEmpty => 'لا يوجد نشاط في هذا الأسبوع. ابدأ اليوم!';
 
   @override
-  String get weeklyLessons => 'الدروس المكتملة';
+  String get weeklyLessons => 'الدروس المكتملة هذا الأسبوع';
 
   @override
-  String get weeklyWords => 'الكلمات الجديدة';
+  String get weeklyWords => 'الكلمات الجديدة هذا الأسبوع';
 
   @override
-  String get weeklyXp => 'نقاط XP';
+  String get weeklyXp => 'نقاط XP هذا الأسبوع';
 
   @override
   String get weeklyActiveDays => 'أيام التعلّم';

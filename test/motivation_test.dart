@@ -223,7 +223,7 @@ void main() {
       expect(reloaded.mistakes, isEmpty);
     });
 
-    test('تقرير الجمعة: الدروس، الكلمات، XP، أضعف مهارة', () async {
+    test('تقرير الأسبوع: الدروس، الكلمات، XP، أضعف مهارة', () async {
       final c = await makeController(); // الخميس 3/12
       await completeLesson(c, a0Alphabet);
       for (var i = 0; i < 6; i++) {

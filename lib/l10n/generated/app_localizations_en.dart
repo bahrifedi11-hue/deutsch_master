@@ -682,7 +682,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get weeklyTitle => 'Friday report';
+  String get weeklyTitle => 'Weekly report';
 
   @override
   String weeklyRange(String from, String to) {
@@ -693,13 +693,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get weeklyEmpty => 'No activity this week. Start today!';
 
   @override
-  String get weeklyLessons => 'Lessons completed';
+  String get weeklyLessons => 'Lessons completed this week';
 
   @override
-  String get weeklyWords => 'New words';
+  String get weeklyWords => 'New words this week';
 
   @override
-  String get weeklyXp => 'XP points';
+  String get weeklyXp => 'XP points this week';
 
   @override
   String get weeklyActiveDays => 'Study days';

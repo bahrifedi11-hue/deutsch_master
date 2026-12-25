@@ -100,7 +100,7 @@ void main() {
     expect(problems, isEmpty);
   });
 
-  testWidgets('تقرير الجمعة: «1 من 7» من اليمين', (tester) async {
+  testWidgets('تقرير الأسبوع: «1 من 7» من اليمين', (tester) async {
     final c = await pumpApp(tester);
     await c.recordAnswer(
       a0Alphabet,

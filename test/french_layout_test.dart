@@ -3,8 +3,10 @@
 import 'dart:io';
 
 import 'package:deutsch_master/data/course.dart';
+import 'package:deutsch_master/data/lessons/a0_alphabet.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
+import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/screens/lesson/lesson_screen.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:deutsch_master/widgets/app_card.dart';
@@ -110,6 +112,49 @@ void main() {
         );
       }
     });
+
+    for (final (language, l10n) in [
+      (AppLanguage.arabic, arL10n),
+      (AppLanguage.french, fr),
+      (AppLanguage.english, en),
+    ]) {
+      testWidgets('تقرير الأسبوع (${language.name}): '
+          'عرض $width، خط ×$scale', (tester) async {
+        final c = await pumpFrench(
+          tester,
+          width: width,
+          textScale: scale,
+          language: language,
+        );
+        // بنشاط، باش يظهرو السطور موش «لا يوجد نشاط».
+        await c.recordAnswer(
+          a0Alphabet,
+          LessonPart.grammar,
+          a0Alphabet.exercises.firstWhere((e) => e is MultipleChoiceExercise),
+          correct: true,
+        );
+        testNow = testNow.add(const Duration(days: 1)); // الجمعة 4/12
+        await openTab(tester, l10n.navProfile);
+        final card = find.byKey(const ValueKey('weekly-report'));
+        await scrollTo(tester, card);
+        Finder inCard(String text) =>
+            find.descendant(of: card, matching: find.text(text));
+        final title = inCard(l10n.weeklyTitle);
+        final range = inCard(l10n.weeklyRange('28/11', '04/12'));
+        expect(
+          tester.getRect(range).top,
+          greaterThanOrEqualTo(tester.getRect(title).bottom),
+        );
+        for (final label in [
+          l10n.weeklyLessons,
+          l10n.weeklyWords,
+          l10n.weeklyXp,
+        ]) {
+          expect(inCard(label), findsOneWidget);
+        }
+        expect(truncated(tester), isEmpty);
+      });
+    }
 
     testWidgets('مربّعات الامتحانات: عرض $width، خط ×$scale', (tester) async {
       await pumpFrench(tester, width: width, textScale: scale);
