@@ -3,7 +3,9 @@
 > **للإصدار الذي فيه الحسابات** (branch ‏`firebase`). النسخة المنشورة بلا حسابات جوابها «No» في السؤال الأول.
 >
 > حساب اختياري، والتقدّم على الهاتف مع نسخة في الحساب لمن دخل (Firestore، باريس)، لا إعلانات، لا أدوات تحليل. الحزم: `firebase_auth` و`google_sign_in` (الحساب)، `cloud_firestore` (حفظ التقدّم في الحساب)، `shared_preferences` (حفظ محلي)، `flutter_tts` (محرّك النطق في الهاتف)، `speech_to_text` (خدمة التعرّف على الكلام في الهاتف)، `flutter_local_notifications` (تذكيرات محلية).
-> إذا أُضيف ترتيب أو تحليلات أو إعلانات، يجب تحديث هذه الأجوبة وسياسة الخصوصية قبل النشر.
+> الترتيب الأسبوعي داخل في هذه الأجوبة (الاسم المستعار والنقاط يراها كل مستعملي التطبيق). إذا أُضيف الذكاء الاصطناعي أو تحليلات أو إعلانات، يجب تحديث هذه الأجوبة وسياسة الخصوصية قبل النشر (`docs/phase3_ai_plan.md`، القسم 6).
+>
+> **مسودّة: لم يُرسل شيء إلى Play Console.**
 
 ## جمع البيانات ومشاركتها
 
@@ -23,11 +25,23 @@
 |---|---|
 | Personal info → Email address | Account management, App functionality |
 | Personal info → User IDs | Account management, App functionality |
-| Personal info → Name | Account management (يصل إلى Firebase مع الدخول بـ Google فقط) |
-| App activity → App interactions | App functionality (التقدّم والنتائج وخطة الدراسة، لمن دخل إلى حسابه) |
+| Personal info → Name | App functionality (الاسم المستعار في الترتيب: Google تعدّ الـ nickname اسماً)، وAccount management (الاسم الذي يصل إلى Firebase مع الدخول بـ Google) |
+| App activity → App interactions | App functionality (التقدّم والنتائج وخطة الدراسة لمن دخل إلى حسابه، ونقاط الأسبوع في الترتيب) |
 | App activity → Other user-generated content | App functionality (نصوص تمارين الكتابة، لمن دخل إلى حسابه) |
 
 راجع صفحة Google عن بيانات Firebase في Data safety قبل الإرسال.
+
+**لماذا «Not shared» مع الترتيب؟** «Shared» في الاستمارة تعني نقل البيانات إلى طرف ثالث (شركة أخرى)، والترتيب يعرضها لمستعملي التطبيق داخل التطبيق، مع شرح ذلك للطالب وزرّ لإيقافه. راجع التعريف في الاستمارة قبل الإرسال.
+
+### قبل نشر الترتيب: شرط ناقص
+
+الاسم المستعار **محتوى يكتبه المستخدم ويراه غيره** (User-generated content). سياسة Google Play تطلب لذلك:
+
+- [ ] قبول شروط الاستعمال قبل كتابة الاسم.
+- [ ] **زرّ إبلاغ عن اسم، وحظر/إخفاء صاحبه، داخل التطبيق.** (غير موجود الآن.)
+- [ ] مراجعة البلاغات وحذف الأسماء المسيئة. (الآن باليد من Firebase Console.)
+
+الموجود الآن: منع الروابط والبريد في الاسم، وقائمة كلمات ممنوعة بسيطة. **البديل الأبسط:** إلغاء الاسم المختار، ويبقى «طالب 4821» للجميع، فلا يوجد محتوى يكتبه المستخدم. السياسة: https://support.google.com/googleplay/android-developer/answer/9876937
 
 ### ما لا يُصرَّح به
 
@@ -52,7 +66,7 @@
 | Ads | No, my app does not contain ads |
 | App access | All functionality is available without special access (الحساب اختياري) |
 | Target audience | 13+ (أو 18+)؛ ليس موجّهاً للأطفال |
-| Content rating | استمارة IARC: تطبيق تعليمي، لا عنف، لا محتوى للبالغين، لا تواصل بين المستخدمين، لا مشاركة موقع، لا مشتريات |
+| Content rating | استمارة IARC: تطبيق تعليمي، لا عنف، لا محتوى للبالغين، لا مشاركة موقع. **تتغيّر مع الترتيب:** المستخدمون يرون أسماء بعضهم المستعارة (لا رسائل بينهم)، فأجب بصدق عن سؤال تفاعل المستخدمين، لا مشتريات |
 | News app | No |
 | Government app | No |
 | Financial features | None |
