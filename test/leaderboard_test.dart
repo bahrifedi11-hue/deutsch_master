@@ -83,6 +83,12 @@ Future<void> _open(WidgetTester tester) async {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  /// الأسماء مسكّرة في التطبيق؛ التستات متاع الاسم المستعار تفتحها.
+  void openNicknames() {
+    LeaderboardController.nicknames = true;
+    addTearDown(() => LeaderboardController.nicknames = false);
+  }
+
   group('الحسابات', () {
     test('الأسبوع من الاثنين، والأيام الجاية ما تتحسبش', () {
       expect(leaderboardWeek(Day(2026, 12, 6)), _week); // أحد
@@ -212,6 +218,7 @@ void main() {
     });
 
     test('الاسم والإخفاء: يتحفظو في الحساب ويتبعوه لهاتف آخر', () async {
+      openNicknames();
       final server = FakeLeaderboard();
       final backend = FakeBackend();
       final p = await _phone(server, backend: backend);
@@ -323,12 +330,12 @@ void main() {
         server,
       );
       server
-        ..add('u1', 100, name: 'سلمى')
+        ..add('u1', 100)
         ..add('u2', 4);
       await _answer(c, 0);
       expect(server.loads, 0, reason: 'الرئيسية ما تقراش من الخادم');
       await _open(tester);
-      expect(find.text('سلمى'), findsOneWidget);
+      expect(find.text('طالب ${studentNumber('u1')}'), findsOneWidget);
       expect(find.text('طالب ${studentNumber('u2')}'), findsOneWidget);
       expect(find.text(arL10n.leaderboardJoin), findsOneWidget);
       expect(_key('leaderboard-settings'), findsNothing);
@@ -364,7 +371,37 @@ void main() {
       expect(_key('leaderboard-empty'), findsOneWidget);
     });
 
+    testWidgets('الأسماء مسكّرة: «طالب» ورقم للكل، والإخفاء يخدم', (
+      tester,
+    ) async {
+      expect(LeaderboardController.nicknames, isFalse);
+      final server = FakeLeaderboard()..add('u1', 100, name: 'سلمى');
+      final c = await pumpApp(
+        tester,
+        const {},
+        true,
+        FakeAuth(user: _lina),
+        FakeBackend(),
+        server,
+      );
+      await _answer(c, 0);
+      await _open(tester);
+      expect(find.text('سلمى'), findsNothing);
+      expect(find.text('طالب ${studentNumber('u1')}'), findsOneWidget);
+      expect(
+        tester.widget<Text>(_key('leaderboard-my-name')).data,
+        'طالب ${studentNumber('lina')}',
+      );
+      expect(find.text(arL10n.leaderboardMyName), findsOneWidget);
+      expect(_key('leaderboard-edit-name'), findsNothing);
+      await tapVisible(tester, _key('leaderboard-show-me'));
+      expect(find.text(arL10n.leaderboardHiddenNote), findsOneWidget);
+      expect(server.profiles['lina']!.nickname, isEmpty);
+      await tester.pump(const Duration(minutes: 6));
+    });
+
     testWidgets('تغيير الاسم والإخفاء، والأخطاء', (tester) async {
+      openNicknames();
       final server = FakeLeaderboard();
       final c = await pumpApp(
         tester,
@@ -448,6 +485,7 @@ void main() {
 
     for (final language in AppLanguage.values) {
       testWidgets('${language.code}: بلا قصّ على شاشة صغيرة', (tester) async {
+        openNicknames();
         await tester.runAsync(() async {
           final loader = FontLoader('Tajawal');
           for (final f in Directory(

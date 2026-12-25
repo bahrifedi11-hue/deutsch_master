@@ -2067,7 +2067,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'Your email is used to sign you in and to recover your password, and your progress is saved in your account. Once your email is confirmed, your points appear on the weekly leaderboard under a nickname; you can turn this off. You can delete your account and its contents here at any time.';
+      'Your email is used to sign you in and to recover your password, and your progress is saved in your account. Once your email is confirmed, your points appear on the weekly leaderboard under a number such as “Student 4821”, without your name; you can turn this off. You can delete your account and its contents here at any time.';
 
   @override
   String get accountFillBoth => 'Enter your email and password.';
@@ -2111,7 +2111,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Your account, your email, the progress saved in it and your leaderboard nickname will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
+      'Your account, your email, the progress saved in it and your leaderboard entry will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
 
   @override
   String get accountDeleteGoogle =>
@@ -2245,7 +2245,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get leaderboardGuest =>
-      'The leaderboard shows students who have an account, under a nickname only. Your email never appears.';
+      'The leaderboard shows students who have an account, under a number only, such as “Student 4821”. Your email never appears.';
 
   @override
   String get leaderboardVerify =>
@@ -2275,6 +2275,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get leaderboardShowMe => 'Show me on the leaderboard';
+
+  @override
+  String get leaderboardMyName => 'Your name on the leaderboard';
 
   @override
   String get leaderboardName => 'Nickname';

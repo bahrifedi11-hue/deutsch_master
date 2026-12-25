@@ -20,6 +20,11 @@ class LeaderboardController extends ChangeNotifier {
     _sync.addListener(_onSync);
   }
 
+  /// الأسماء اللي يكتبها الطالب: مسكّرة، والكل «طالب 4821». قبل ما تتفتح
+  /// يلزم زرّ إبلاغ وحظر (شرط Google Play، `docs/play_store/data_safety.md`)،
+  /// و`nicknamesOpen` في `firestore.rules`. تتبدّل في التستات برك.
+  static bool nicknames = false;
+
   /// فتح الشاشة مرّة أخرى قبل المدّة هذي ما يعاودش يقرا: خطة Spark فيها
   /// 50 ألف قراءة في النهار، وكل تحميل بـ50.
   static const cacheFor = Duration(minutes: 10);

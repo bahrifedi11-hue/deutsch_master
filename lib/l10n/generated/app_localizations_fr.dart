@@ -2071,7 +2071,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'Ton adresse e-mail sert à te connecter et à récupérer ton mot de passe, et ta progression est enregistrée dans ton compte. Une fois ton adresse confirmée, tes points apparaissent dans le classement de la semaine sous un pseudonyme ; tu peux désactiver cela. Tu peux supprimer ton compte et son contenu ici à tout moment.';
+      'Ton adresse e-mail sert à te connecter et à récupérer ton mot de passe, et ta progression est enregistrée dans ton compte. Une fois ton adresse confirmée, tes points apparaissent dans le classement de la semaine sous un numéro comme « Élève 4821 », sans ton nom ; tu peux désactiver cela. Tu peux supprimer ton compte et son contenu ici à tout moment.';
 
   @override
   String get accountFillBoth =>
@@ -2116,7 +2116,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Ton compte, ton adresse e-mail, la progression qui y est enregistrée et ton pseudonyme dans le classement seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
+      'Ton compte, ton adresse e-mail, la progression qui y est enregistrée et ta place dans le classement seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
 
   @override
   String get accountDeleteGoogle =>
@@ -2252,7 +2252,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get leaderboardGuest =>
-      'Le classement montre les élèves qui ont un compte, sous un pseudonyme uniquement. Ton adresse e-mail n’apparaît jamais.';
+      'Le classement montre les élèves qui ont un compte, sous un numéro uniquement, comme « Élève 4821 ». Ton adresse e-mail n’apparaît jamais.';
 
   @override
   String get leaderboardVerify =>
@@ -2282,6 +2282,9 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get leaderboardShowMe => 'M’afficher dans le classement';
+
+  @override
+  String get leaderboardMyName => 'Ton nom dans le classement';
 
   @override
   String get leaderboardName => 'Pseudonyme';

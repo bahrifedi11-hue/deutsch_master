@@ -17,9 +17,12 @@ import '../../widgets/app_card.dart';
 import '../account/account_screen.dart';
 import 'nickname_dialog.dart';
 
-/// الاسم اللي يظهر: المستعار، ولا «طالب 4821». البريد ما يوصلش لهنا أصلاً.
+/// الاسم اللي يظهر: «طالب 4821»، ولا المستعار كان [LeaderboardController.nicknames]
+/// مفتوحة. البريد ما يوصلش لهنا أصلاً.
 String leaderboardName(AppLocalizations l10n, String uid, String name) =>
-    name.isEmpty ? l10n.leaderboardStudent(studentNumber(uid)) : name;
+    name.isEmpty || !LeaderboardController.nicknames
+    ? l10n.leaderboardStudent(studentNumber(uid))
+    : name;
 
 final _rtl = RegExp(r'[\u0590-\u08FF]');
 
@@ -329,7 +332,12 @@ class _MyCardState extends State<_MyCard> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(l10n.leaderboardName, style: textTheme.bodySmall),
+                Text(
+                  LeaderboardController.nicknames
+                      ? l10n.leaderboardName
+                      : l10n.leaderboardMyName,
+                  style: textTheme.bodySmall,
+                ),
                 Text(
                   name,
                   key: const ValueKey('leaderboard-my-name'),
@@ -339,23 +347,25 @@ class _MyCardState extends State<_MyCard> {
                       : TextAlign.end,
                   style: textTheme.titleMedium,
                 ),
-                const SizedBox(height: 8),
-                Align(
-                  alignment: AlignmentDirectional.centerStart,
-                  child: OutlinedButton.icon(
-                    key: const ValueKey('leaderboard-edit-name'),
-                    onPressed: _busy
-                        ? null
-                        : () => NicknameDialog.show(
-                            context,
-                            controller: c,
-                            profile: profile,
-                            fallback: leaderboardName(l10n, uid, ''),
-                          ),
-                    icon: const Icon(Icons.edit_outlined),
-                    label: Text(l10n.leaderboardNameEdit),
+                if (LeaderboardController.nicknames) ...[
+                  const SizedBox(height: 8),
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: OutlinedButton.icon(
+                      key: const ValueKey('leaderboard-edit-name'),
+                      onPressed: _busy
+                          ? null
+                          : () => NicknameDialog.show(
+                              context,
+                              controller: c,
+                              profile: profile,
+                              fallback: leaderboardName(l10n, uid, ''),
+                            ),
+                      icon: const Icon(Icons.edit_outlined),
+                      label: Text(l10n.leaderboardNameEdit),
+                    ),
                   ),
-                ),
+                ],
                 const SizedBox(height: 4),
                 Row(
                   children: [

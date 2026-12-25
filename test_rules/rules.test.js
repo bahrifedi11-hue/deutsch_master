@@ -35,13 +35,15 @@ const part = (more = {}) => ({
 });
 const guest = () => env.unauthenticatedContext().firestore();
 
-before(async () => {
-  env = await initializeTestEnvironment({
+const rules = readFileSync(new URL('../firestore.rules', import.meta.url), 'utf8');
+const load = (text) =>
+  initializeTestEnvironment({
     projectId: 'demo-deutsch-master',
-    firestore: {
-      rules: readFileSync(new URL('../firestore.rules', import.meta.url), 'utf8'),
-    },
+    firestore: { rules: text },
   });
+
+before(async () => {
+  env = await load(rules);
 });
 beforeEach(async () => {
   await env.clearFirestore();
@@ -127,7 +129,7 @@ const slot = (db, uid = 'lina', w = week) =>
 test('الترتيب: الطالب يكتب ويحذف كان خانتو', async () => {
   await assertSucceeds(setDoc(slot(verified('lina')), entry()));
   await assertSucceeds(
-    setDoc(slot(verified('lina')), entry({ name: 'لينا 7' })),
+    setDoc(slot(verified('lina')), entry({ xp: 10, days: [10, 0, 0, 0, 0, 0, 0] })),
   );
   await assertSucceeds(getDoc(slot(verified('lina'))));
   for (const db of [verified('omar'), guest()]) {
@@ -200,15 +202,34 @@ test('الترتيب: الأسبوع الحالي برك', async () => {
   }
 });
 
-test('الترتيب: لا بريد ولا رابط ولا حقول أخرى', async () => {
+const profile = (more = {}) => ({
+  nickname: '',
+  hidden: false,
+  week,
+  updatedAt: serverTimestamp(),
+  ...more,
+});
+
+test('الترتيب: الأسماء المكتوبة مسكّرة', async () => {
   const db = verified('lina');
-  const profile = (more = {}) => ({
-    nickname: '',
-    hidden: false,
-    week,
-    updatedAt: serverTimestamp(),
-    ...more,
+  for (const name of ['لينا', 'Lina_7', 'طالب 4821', 'lina@example.com', 7, null]) {
+    await assertFails(setDoc(slot(db), entry({ name })));
+    await assertFails(setDoc(doc(db, 'users/lina'), profile({ nickname: name })));
+  }
+  await assertSucceeds(setDoc(slot(db), entry()));
+  await assertSucceeds(setDoc(doc(db, 'users/lina'), profile()));
+});
+
+test('الترتيب: كي تتفتح الأسماء، لا بريد ولا رابط', async (t) => {
+  const open = rules.replace(/(function nicknamesOpen\(\) \{\s*return )false/, '$1true');
+  if (open === rules) throw new Error('nicknamesOpen');
+  const opened = await load(open);
+  t.after(async () => {
+    await opened.cleanup();
+    // نرجّعو القواعد الحقيقية لبقية التستات.
+    await (await load(rules)).cleanup();
   });
+  const db = verified('lina');
   for (const name of [
     'lina@example.com',
     'example.com',
@@ -230,6 +251,10 @@ test('الترتيب: لا بريد ولا رابط ولا حقول أخرى', a
       setDoc(doc(db, 'users/lina'), profile({ nickname: name })),
     );
   }
+});
+
+test('الترتيب: لا حقول أخرى، والملف لصاحبو', async () => {
+  const db = verified('lina');
   await assertFails(setDoc(slot(db), entry({ email: 'lina@example.com' })));
   await assertFails(setDoc(slot(db), entry({ updatedAt: new Date(2020, 1, 1) })));
   for (const more of [{ email: 'x' }, { hidden: 1 }, { week: 'x'.repeat(11) }]) {
@@ -241,6 +266,7 @@ test('الترتيب: لا بريد ولا رابط ولا حقول أخرى', a
     await assertFails(setDoc(doc(other, 'users/lina'), profile()));
     await assertFails(deleteDoc(doc(other, 'users/lina')));
   }
+  await assertSucceeds(setDoc(doc(db, 'users/lina'), profile()));
   await assertSucceeds(getDoc(doc(db, 'users/lina')));
   await assertSucceeds(deleteDoc(doc(db, 'users/lina')));
 });
@@ -251,7 +277,7 @@ test('الترتيب: نفس العمليات متاع FirestoreLeaderboard (أ�
     const db = ctx.firestore();
     await setDoc(slot(db, 'lina', oldWeek), entry());
     await setDoc(doc(db, 'users/lina'), {
-      nickname: 'لينا',
+      nickname: '',
       hidden: false,
       week: oldWeek,
       updatedAt: serverTimestamp(),

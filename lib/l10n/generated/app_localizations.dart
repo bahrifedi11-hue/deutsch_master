@@ -3071,7 +3071,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountPrivacy.
   ///
   /// In ar, this message translates to:
-  /// **'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. بعد تأكيد بريدك تظهر نقاطك في ترتيب الأسبوع باسم مستعار، ويمكنك إيقاف ذلك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.'**
+  /// **'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. بعد تأكيد بريدك تظهر نقاطك في ترتيب الأسبوع برقم مثل «طالب 4821» من غير اسمك، ويمكنك إيقاف ذلك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.'**
   String get accountPrivacy;
 
   /// No description provided for @accountFillBoth.
@@ -3149,7 +3149,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountDeleteBody.
   ///
   /// In ar, this message translates to:
-  /// **'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه واسمك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
+  /// **'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه وخانتك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
   String get accountDeleteBody;
 
   /// No description provided for @accountDeleteGoogle.
@@ -3377,7 +3377,7 @@ abstract class AppLocalizations {
   /// No description provided for @leaderboardGuest.
   ///
   /// In ar, this message translates to:
-  /// **'يظهر في الترتيب الطلبة الذين عندهم حساب، باسم مستعار فقط. بريدك لا يظهر أبداً.'**
+  /// **'يظهر في الترتيب الطلبة الذين عندهم حساب، برقم فقط مثل «طالب 4821». بريدك لا يظهر أبداً.'**
   String get leaderboardGuest;
 
   /// No description provided for @leaderboardVerify.
@@ -3427,6 +3427,12 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'إظهاري في الترتيب'**
   String get leaderboardShowMe;
+
+  /// No description provided for @leaderboardMyName.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسمك في الترتيب'**
+  String get leaderboardMyName;
 
   /// No description provided for @leaderboardName.
   ///

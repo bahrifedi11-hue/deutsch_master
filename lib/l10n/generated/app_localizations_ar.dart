@@ -2130,7 +2130,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. بعد تأكيد بريدك تظهر نقاطك في ترتيب الأسبوع باسم مستعار، ويمكنك إيقاف ذلك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.';
+      'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. بعد تأكيد بريدك تظهر نقاطك في ترتيب الأسبوع برقم مثل «طالب 4821» من غير اسمك، ويمكنك إيقاف ذلك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.';
 
   @override
   String get accountFillBoth => 'اكتب البريد الإلكتروني وكلمة السر.';
@@ -2174,7 +2174,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه واسمك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
+      'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه وخانتك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
 
   @override
   String get accountDeleteGoogle => 'سيطلب منك Google اختيار حسابك للتأكيد.';
@@ -2305,7 +2305,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get leaderboardGuest =>
-      'يظهر في الترتيب الطلبة الذين عندهم حساب، باسم مستعار فقط. بريدك لا يظهر أبداً.';
+      'يظهر في الترتيب الطلبة الذين عندهم حساب، برقم فقط مثل «طالب 4821». بريدك لا يظهر أبداً.';
 
   @override
   String get leaderboardVerify => 'أكّد بريدك الإلكتروني لتظهر في الترتيب.';
@@ -2333,6 +2333,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get leaderboardShowMe => 'إظهاري في الترتيب';
+
+  @override
+  String get leaderboardMyName => 'اسمك في الترتيب';
 
   @override
   String get leaderboardName => 'الاسم المستعار';
