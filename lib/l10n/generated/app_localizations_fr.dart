@@ -2071,7 +2071,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'Ton adresse e-mail sert à te connecter et à récupérer ton mot de passe, et ta progression est enregistrée dans ton compte. Tu peux supprimer ton compte et son contenu ici à tout moment.';
+      'Ton adresse e-mail sert à te connecter et à récupérer ton mot de passe, et ta progression est enregistrée dans ton compte. Une fois ton adresse confirmée, tes points apparaissent dans le classement de la semaine sous un pseudonyme ; tu peux désactiver cela. Tu peux supprimer ton compte et son contenu ici à tout moment.';
 
   @override
   String get accountFillBoth =>
@@ -2116,7 +2116,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Ton compte, ton adresse e-mail et la progression qui y est enregistrée seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
+      'Ton compte, ton adresse e-mail, la progression qui y est enregistrée et ton pseudonyme dans le classement seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
 
   @override
   String get accountDeleteGoogle =>
@@ -2224,4 +2224,100 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountOfferLater => 'Plus tard';
+
+  @override
+  String get leaderboardTitle => 'Classement de la semaine';
+
+  @override
+  String get leaderboardReset => 'Il repart de zéro chaque lundi.';
+
+  @override
+  String get leaderboardTileBody =>
+      'Les 50 premiers en points XP cette semaine.';
+
+  @override
+  String get leaderboardOpen => 'Voir le classement';
+
+  @override
+  String get leaderboardRefresh => 'Actualiser le classement';
+
+  @override
+  String leaderboardStudent(int number) {
+    return 'Élève $number';
+  }
+
+  @override
+  String get leaderboardJoin =>
+      'Connecte-toi pour apparaître dans le classement';
+
+  @override
+  String get leaderboardGuest =>
+      'Le classement montre les élèves qui ont un compte, sous un pseudonyme uniquement. Ton adresse e-mail n’apparaît jamais.';
+
+  @override
+  String get leaderboardVerify =>
+      'Confirme ton adresse e-mail pour apparaître dans le classement.';
+
+  @override
+  String get leaderboardMyRank => 'Ton rang';
+
+  @override
+  String get leaderboardYou => 'Toi';
+
+  @override
+  String get leaderboardNoXp =>
+      'Tu n’as pas encore de points cette semaine. Fais un exercice pour entrer dans le classement.';
+
+  @override
+  String get leaderboardPending =>
+      'Tes points apparaîtront dans le classement une fois ta progression enregistrée dans ton compte.';
+
+  @override
+  String get leaderboardDenied =>
+      'Impossible d’enregistrer tes points dans le classement. Vérifie la date et l’heure du téléphone.';
+
+  @override
+  String get leaderboardHiddenNote =>
+      'Tu n’apparais pas dans le classement pour le moment.';
+
+  @override
+  String get leaderboardShowMe => 'M’afficher dans le classement';
+
+  @override
+  String get leaderboardName => 'Pseudonyme';
+
+  @override
+  String get leaderboardNameEdit => 'Changer de pseudonyme';
+
+  @override
+  String leaderboardNameHint(String name) {
+    return 'De 3 à 20 caractères, visible par tous les élèves : n’écris pas ton nom complet. Si tu le laisses vide, tu apparais comme « $name ».';
+  }
+
+  @override
+  String get nicknameLength => 'Écris entre 3 et 20 caractères.';
+
+  @override
+  String get nicknameCharacters =>
+      'Utilise seulement des lettres, des chiffres, des espaces, « - » et « _ ».';
+
+  @override
+  String get nicknameForbidden =>
+      'Ce pseudonyme n’est pas accepté. Choisis-en un autre.';
+
+  @override
+  String get leaderboardSaveFailed =>
+      'Enregistrement impossible. Vérifie ta connexion Internet, puis réessaie.';
+
+  @override
+  String get leaderboardEmpty =>
+      'Personne dans le classement cette semaine pour l’instant. Prends la première place !';
+
+  @override
+  String get leaderboardOffline =>
+      'Pas de connexion Internet. Le classement a besoin d’une connexion.';
+
+  @override
+  String get leaderboardFailed =>
+      'Impossible de charger le classement. Réessaie plus tard.';
 }

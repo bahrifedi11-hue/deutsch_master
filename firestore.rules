@@ -2,8 +2,8 @@ rules_version = '2';
 
 // قواعد الأمان متاع Firestore (docs/firebase_plan.md، القسم 5).
 // كل مرحلة تفتح كان الوثائق اللي تستعملها. المتاح توّا: تقدّم الطالب نفسو
-// (المرحلة 2). وثيقة الملف (users/{uid}) تتفتح مع الاسم المستعار، المرحلة 3.
-// التستات في test_rules/ (المحاكي). الترتيب (leaderboards) يجي في المرحلة 3.
+// (المرحلة 2)، والترتيب الأسبوعي والاسم المستعار (المرحلة 3).
+// التستات في test_rules/ (المحاكي).
 service cloud.firestore {
   match /databases/{database}/documents {
     function isOwner(uid) {
@@ -32,6 +32,87 @@ service cloud.firestore {
         && part in ['core', 'vocab', 'mistakes', 'writing']
         && validPart()
         && request.resource.data.schema >= resource.data.schema;
+    }
+
+    // ── الترتيب الأسبوعي (FirestoreLeaderboard) ──
+
+    // فارغ (= «طالب 4821») ولا 3–20 حرف: حروف وأرقام ومسافة و«_» و«-» برك.
+    // بلا «@» وبلا نقطة: ما يتكتبش بريد ولا رابط.
+    function validName(name) {
+      return name is string
+        && (name == ''
+          || name.matches('^[\\p{L}\\p{M}\\p{N}_-][\\p{L}\\p{M}\\p{N} _-]{1,18}[\\p{L}\\p{M}\\p{N}_-]$'));
+    }
+
+    // الملف: الاسم المستعار، الإخفاء، وآخر أسبوع عندو فيه خانة (باش
+    // الخانة القديمة تتحذف). لصاحبو برك.
+    match /users/{uid} {
+      allow get, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['nickname', 'hidden', 'week', 'updatedAt'])
+        && request.resource.data.keys().hasAll(['nickname', 'hidden', 'week', 'updatedAt'])
+        && validName(request.resource.data.nickname)
+        && request.resource.data.hidden is bool
+        && request.resource.data.week is string
+        && request.resource.data.week.size() <= 10
+        && request.resource.data.updatedAt == request.time;
+    }
+
+    // بداية الأسبوع من اسم اللوحة: تاريخ الاثنين («2026-12-21»)، UTC.
+    function weekStart(week) {
+      let p = week.split('-');
+      return timestamp.date(int(p[0]), int(p[1]), int(p[2]));
+    }
+
+    // نهار الهاتف ينجم يسبق UTC بـ14 ساعة ولا يتأخّر عليه بـ12.
+    function openWeek(week) {
+      return week.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && weekStart(week).dayOfWeek() == 1
+        && request.time >= weekStart(week) - duration.value(14, 'h')
+        && request.time <= weekStart(week) + duration.value(180, 'h');
+    }
+
+    // XP نهار [i] (0 = الاثنين): 0–300 (Xp.dailyCap)، و0 كان النهار مازال ما
+    // بداش. فالمجموع ما يفوتش 300 × الأيام اللي بداو، حتى بتطبيق مزوّر.
+    function validDay(week, days, i) {
+      return days[i] is int
+        && days[i] >= 0
+        && days[i] <= 300
+        && (days[i] == 0
+          || request.time >= weekStart(week) + duration.value(24 * i - 14, 'h'));
+    }
+
+    function validEntry(week) {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['name', 'xp', 'days', 'updatedAt'])
+        && d.keys().hasAll(['name', 'xp', 'days', 'updatedAt'])
+        && validName(d.name)
+        && d.updatedAt == request.time
+        && d.days is list
+        && d.days.size() == 7
+        && validDay(week, d.days, 0)
+        && validDay(week, d.days, 1)
+        && validDay(week, d.days, 2)
+        && validDay(week, d.days, 3)
+        && validDay(week, d.days, 4)
+        && validDay(week, d.days, 5)
+        && validDay(week, d.days, 6)
+        && d.xp is int
+        && d.xp > 0
+        && d.xp == d.days[0] + d.days[1] + d.days[2] + d.days[3]
+          + d.days[4] + d.days[5] + d.days[6];
+    }
+
+    match /leaderboards/{week}/entries/{uid} {
+      allow get, delete: if isOwner(uid);
+      // أعلى 50 للكل، حتى بلا حساب. اللي عندو حساب يحسب بلاصتو (count
+      // بحدّ 1000).
+      allow list: if request.query.limit <= 50
+        || (request.auth != null && request.query.limit <= 1000);
+      allow create, update: if isOwner(uid)
+        && request.auth.token.email_verified == true
+        && openWeek(week)
+        && validEntry(week);
     }
 
     // الباقي الكل مقفول.

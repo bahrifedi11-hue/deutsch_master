@@ -961,6 +961,8 @@ class ProgressController extends ChangeNotifier {
 
   int get xpToday => _motivation.xpOn(today);
 
+  int xpOn(Day day) => _motivation.xpOn(day);
+
   /// الأيام المتتالية بنشاط حقيقي (حتى اليوم ولا البارح).
   int get streak => _motivation.streak(today);
 

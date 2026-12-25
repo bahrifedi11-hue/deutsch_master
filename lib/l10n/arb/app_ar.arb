@@ -2029,7 +2029,7 @@
   "accountHaveOne": "عندي حساب: الدخول",
   "accountHaveNone": "ليس عندي حساب: إنشاء حساب",
   "accountGoogle": "المتابعة بحساب Google",
-  "accountPrivacy": "نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.",
+  "accountPrivacy": "نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. بعد تأكيد بريدك تظهر نقاطك في ترتيب الأسبوع باسم مستعار، ويمكنك إيقاف ذلك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.",
   "accountFillBoth": "اكتب البريد الإلكتروني وكلمة السر.",
   "accountEmailFirst": "اكتب بريدك الإلكتروني أولاً، ثم اضغط «نسيت كلمة السر؟».",
   "accountResetSent": "إذا كان لهذا البريد حساب، فستصلك رسالة لتغيير كلمة السر. ابحث أيضاً في البريد غير المرغوب فيه.",
@@ -2042,7 +2042,7 @@
   "accountSignOut": "الخروج من الحساب",
   "accountDelete": "حذف الحساب",
   "accountDeleteTitle": "حذف الحساب نهائياً؟",
-  "accountDeleteBody": "يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.",
+  "accountDeleteBody": "يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه واسمك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.",
   "accountDeleteGoogle": "سيطلب منك Google اختيار حسابك للتأكيد.",
   "accountDeleted": "حُذف حسابك. تقدّمك باقٍ على هذا الهاتف.",
   "authInvalidEmail": "البريد الإلكتروني غير صحيح.",
@@ -2072,5 +2072,45 @@
   "syncReplaceFailed": "تعذّر تحميل التقدّم من حسابك. لم يتغيّر شيء على هذا الهاتف.",
   "accountOfferTitle": "احفظ تقدّمك في حساب",
   "accountOfferBody": "إذا غيّرت هاتفك أو حذفت التطبيق، تجد تقدّمك في حسابك. الحساب اختياري.",
-  "accountOfferLater": "لاحقاً"
+  "accountOfferLater": "لاحقاً",
+  "leaderboardTitle": "ترتيب الشرف",
+  "leaderboardReset": "يبدأ من جديد كل يوم اثنين.",
+  "leaderboardTileBody": "أعلى 50 طالباً في نقاط XP هذا الأسبوع.",
+  "leaderboardOpen": "عرض الترتيب",
+  "leaderboardRefresh": "تحديث الترتيب",
+  "leaderboardStudent": "طالب {number}",
+  "@leaderboardStudent": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "leaderboardJoin": "ادخل لتظهر في الترتيب",
+  "leaderboardGuest": "يظهر في الترتيب الطلبة الذين عندهم حساب، باسم مستعار فقط. بريدك لا يظهر أبداً.",
+  "leaderboardVerify": "أكّد بريدك الإلكتروني لتظهر في الترتيب.",
+  "leaderboardMyRank": "ترتيبك",
+  "leaderboardYou": "أنت",
+  "leaderboardNoXp": "ليس لك نقاط هذا الأسبوع بعد. أجب عن تمرين لتدخل الترتيب.",
+  "leaderboardPending": "ستظهر نقاطك في الترتيب بعد حفظ تقدّمك في حسابك.",
+  "leaderboardDenied": "تعذّر تسجيل نقاطك في الترتيب. تحقّق من تاريخ الهاتف ووقته.",
+  "leaderboardHiddenNote": "أنت لا تظهر في الترتيب الآن.",
+  "leaderboardShowMe": "إظهاري في الترتيب",
+  "leaderboardName": "الاسم المستعار",
+  "leaderboardNameEdit": "تغيير الاسم",
+  "leaderboardNameHint": "من 3 إلى 20 حرفاً، ويراه كل الطلبة: لا تكتب اسمك الكامل. إذا تركته فارغاً تظهر باسم «{name}».",
+  "@leaderboardNameHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nicknameLength": "اكتب من 3 إلى 20 حرفاً.",
+  "nicknameCharacters": "استعمل الحروف والأرقام والمسافة و«-» و«_» فقط.",
+  "nicknameForbidden": "هذا الاسم غير مقبول. اختر اسماً آخر.",
+  "leaderboardSaveFailed": "تعذّر الحفظ. تحقّق من الاتصال بالإنترنت ثم حاول مرّة أخرى.",
+  "leaderboardEmpty": "لا أحد في الترتيب هذا الأسبوع بعد. كن الأول!",
+  "leaderboardOffline": "لا يوجد اتصال بالإنترنت. الترتيب يحتاج إلى الاتصال.",
+  "leaderboardFailed": "تعذّر تحميل الترتيب. حاول لاحقاً."
 }

@@ -4,7 +4,7 @@
 
 ## الحالة الحالية
 
-- Firebase مرحلة بمرحلة على branch ‏`firebase` (`docs/firebase_plan.md`). المرحلة 1 (الحسابات) والمرحلة 2 (المزامنة) مكتوبين؛ الترتيب مازال. محتوى الكورس في `lib/data/course.dart` و`lib/data/lessons/`، وتقدّم الطالب يتحفظ على الهاتف بـ`shared_preferences`.
+- Firebase مرحلة بمرحلة على branch ‏`firebase` (`docs/firebase_plan.md`). المراحل 1 (الحسابات) و2 (المزامنة) و3 (الترتيب) مكتوبين. محتوى الكورس في `lib/data/course.dart` و`lib/data/lessons/`، وتقدّم الطالب يتحفظ على الهاتف بـ`shared_preferences`.
 - A0 فيه 10 دروس كاملين (الحروف، التحية، التعارف، الأرقام 0–20، الألوان، الأيام والشهور، العائلة، الضمائر، sein/haben، W-Fragen) و300 كلمة. B2 وC1 فيهم الدروس الـ55 الكل.
 - **برنامج A1** في `docs/a1_syllabus.md`: 35 درس (23 كلمة لكل درس، 805 كلمة جديدة ما تتعاودش مع A0). المعرّفات `a1-01-numbers` … `a1-35-past-sein-haben`. الدروس الـ35 الكل مكتوبة (`lib/data/lessons/a1_*.dart`)، والامتحانات الشاملة العشرة كذلك. الاسم اللي يتستعمل في الجمع برك يتكتب `Word.pluralOnly` (ما يتسألش على أداتو).
 - **برنامج A2** في `docs/a2_syllabus.md`: 35 درس (23 كلمة لكل درس، 805 كلمة جديدة ما تتعاودش مع A0 وA1). الدروس الـ35 الكل مكتوبة (`lib/data/lessons/a2_*.dart`، المعرّفات في `A2Lesson`)، والامتحانات الشاملة العشرة كذلك. الأفعال العادية ما تتستعملش في الـPräteritum في A2 (تتأجّل لـB1): مسموح war/hatte/es gab/wurde والـModalverben.
@@ -69,7 +69,7 @@
 - **تقرير الأسبوع** (`weeklyReport`): الأسبوع الحالي من الاثنين لليوم (`weekStart`، نفس أسبوع الترتيب): الدروس، الكلمات الجديدة، XP، أيام التعلّم، وأضعف مهارة (من 5 أجوبة على الأقل) مع تمرين مقترح.
 - **التذكيرات** (`planReminders`، `ReminderScheduler`؛ `LocalReminders` بـ`flutter_local_notifications` في `main`، `NoReminders` في التستات): 3 في النهار على الأكثر: في وقت الدراسة، بعد ساعتين، وتذكير السلسلة (يومين على الأقل) في الليل. كل واحد يقول شنوّة يستنّى (درس، بطاقات، الدفتر). تتجدول 7 أيام قدّام، وتتعاود مع أول نشاط في النهار ومع تبديل الخطة ومع فتح التطبيق. **إذن الإشعارات** (`requestPermission`) يتطلب في البداية برك، كي يكمّل الخطوة 5 (الأيام والوقت)؛ الجدولة ما تطلبش الإذن.
 - Android: `flutter_local_notifications` يحتاج `compileSdk = 37` (مكتوب في `android/app/build.gradle.kts`) وcore library desugaring، والأذونات والـ receivers في `AndroidManifest.xml`.
-- الرئيسية: السلسلة وXP (`MotivationBar`). «حسابي»: التقرير، الشارات، الدفتر. الترتيب (Leaderboard) يجي مع الحسابات.
+- الرئيسية: السلسلة وXP (`MotivationBar`). «حسابي»: التقرير، الشارات، الدفتر. الترتيب (Leaderboard) في «الحسابات» تحت.
 
 ### النطق
 
@@ -95,13 +95,19 @@
 
 - `AuthService` (`lib/services/auth_service.dart`) هي الواجهة؛ `FirebaseAuthService` التنفيذ الوحيد اللي يعرف Firebase، والأخطاء تتحوّل لـ`AuthProblem` (النص بـ`l10n.authProblem`). `AccountController` + `AccountScope.maybeOf(context)`: null = الحسابات موش متاحة وما تظهر حتى حاجة. مشروع Firebase في `FirebaseConfig.current` (`lib/services/firebase_config.dart`).
 - «حسابي»: `AccountTile` ← `AccountScreen` (بريد وكلمة سر من 8 حروف، Google، تأكيد البريد، نسيان كلمة السر، الخروج، الحذف). ما فماش طلب حساب في البداية، وحتى شاشة ما تستنّى الشبكة.
-- الخروج وحذف الحساب **ما يمسّوش التقدّم على الهاتف**؛ الحذف ينحّي التقدّم من الخادم قبل الحساب (`SyncController.eraseThen`).
+- الخروج وحذف الحساب **ما يمسّوش التقدّم على الهاتف**؛ الحذف ينحّي الخانة في الترتيب والتقدّم من الخادم قبل الحساب (`eraseThen`).
 - **المزامنة** (`SyncController` في `lib/state/sync_controller.dart`، موجودة في `AccountController.sync`): `ProgressStore` هو المصدر، و`ProgressBackend` (`FirestoreBackend`) الخادم: `users/{uid}/progress/{core|vocab|mistakes|writing}` = `{schema, data (نص JSON), updatedAt}`. كل كتابة transaction (قراءة، دمج، كتابة). يرفع بعد 30 ثانية من آخر تغيير وفي الخلفية وقبل الخروج؛ ويقرا عند الدخول وفتح التطبيق.
 - **الدمج** (`mergeProgress` في `lib/models/progress_merge.dart`، بلا Firebase) بثلاثة أطراف: `base` (آخر نسخة تزامنت، `sync.base.*`)، الهاتف، والخادم. **مفتاح جديد في `ProgressStore` لازم يتزاد في `exportPart`/`importPart` وفي `mergeProgress`**، ويتكتب بـ`_saved`، وإلا ما يتزامنش. شكل ما تفهموش النسخ القديمة: كبّر `progressSchema`.
 - حساب آخر على نفس الهاتف (`sync.owner`): ما يتزامن شي حتى يختار الطالب (`SyncCard`). اقتراح الحساب في الرئيسية بعد أوّل درس (`AccountOfferCard`).
+- **الترتيب الأسبوعي** (`LeaderboardController` في `lib/state/leaderboard_controller.dart`، موجود في `AccountController.leaderboard`؛ `LeaderboardBackend` ← `FirestoreLeaderboard`؛ الحسابات في `lib/models/leaderboard.dart`): ترتيب واحد للكل، بـXP من الاثنين. بلا Cloud Functions (خطة Spark).
+  - `leaderboards/{تاريخ الاثنين}/entries/{uid}` = `{name, xp, days, updatedAt}`، و`days` = XP كل يوم (7، من الاثنين). أسبوع جديد = لوحة جديدة. `users/{uid}` = `{nickname, hidden, week, updatedAt}`، و`week` باش الخانة القديمة تتحذف.
+  - تتكتب الخانة بعد مزامنة ناجحة برك (`SyncStatus.synced`)، وكان البريد مؤكَّد. **ضدّ الغش** في `firestore.rules`: 0–300 لكل يوم (`Xp.dailyCap`: كان يتبدّل، بدّلو في القواعد)، نهار ما بداش = 0، الأسبوع الحالي وخانتو برك.
+  - الاسم المستعار (`nicknameProblem`، نفس الشكل في القواعد: بلا `@` ولا نقطة) ولا «طالب 4821» (`studentNumber`، من الـuid: ما تبدّلش الحساب). البريد ما يتكتبش في الترتيب أبداً. الطالب ينجم يخفي روحو.
+  - القراءة: 50 وثيقة في كل تحميل، فالشاشة برك تقرا (موش الرئيسية)، بـ10 دقايق في الذاكرة. البلاصة خارج الـ50 بـ`count()` بحدّ 1000.
+  - `LeaderboardTile` في الرئيسية ← `LeaderboardScreen`. بلا حساب يتشاف برك.
 - المشروع: `deutsch-master-dev` (Firestore في `europe-west9`). `lib/firebase_options.dart` من `flutterfire configure`؛ الإعدادات في Dart برك، بلا `google-services.json` وبلا plugin متاع Gradle (كان `flutterfire` زادهم، نحّيهم). نسخة **release بلا حسابات** حتى يتعمل مشروع الإنتاج ويتزاد في `FirebaseConfig.current`.
 - قواعد Firestore في `firestore.rules`، وتستاتها في `test_rules/` (المحاكي، يحتاج Java): `cd test_rules && npm install && npm test`، ومن بعد `firebase deploy --only firestore --project deutsch-master-dev`. كل مرحلة تفتح كان الوثائق اللي تستعملها.
-- في التستات: `FakeAuth` في `test/helpers.dart` و`FakeBackend` (`pumpApp(tester, saved, onboarded, auth, backend)`)؛ بلا `auth` التطبيق بلا حسابات، وبلا `backend` بلا مزامنة.
+- في التستات: `FakeAuth` في `test/helpers.dart` و`FakeBackend` و`FakeLeaderboard` (`pumpApp(tester, saved, onboarded, auth, backend, leaderboard)`)؛ بلا `auth` التطبيق بلا حسابات، وبلا `backend` بلا مزامنة، وبلا `leaderboard` بلا ترتيب.
 
 ### ضدّ الغش
 

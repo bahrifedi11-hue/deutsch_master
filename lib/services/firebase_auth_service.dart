@@ -100,7 +100,14 @@ class FirebaseAuthService implements AuthService {
       });
 
   @override
-  Future<void> reload() => _guard(() async => _auth.currentUser?.reload());
+  Future<void> reload() => _guard(() async {
+    final before = _auth.currentUser?.emailVerified ?? false;
+    await _auth.currentUser?.reload();
+    // قواعد الترتيب تقرا التأكيد من الـ token: نجدّدوه توّا، موش بعد ساعة.
+    if (!before && (_auth.currentUser?.emailVerified ?? false)) {
+      await _auth.currentUser?.getIdToken(true);
+    }
+  });
 
   @override
   Future<void> signOut() => _guard(() async {

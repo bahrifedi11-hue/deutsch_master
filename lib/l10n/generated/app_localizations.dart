@@ -3071,7 +3071,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountPrivacy.
   ///
   /// In ar, this message translates to:
-  /// **'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.'**
+  /// **'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. بعد تأكيد بريدك تظهر نقاطك في ترتيب الأسبوع باسم مستعار، ويمكنك إيقاف ذلك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.'**
   String get accountPrivacy;
 
   /// No description provided for @accountFillBoth.
@@ -3149,7 +3149,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountDeleteBody.
   ///
   /// In ar, this message translates to:
-  /// **'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
+  /// **'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه واسمك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
   String get accountDeleteBody;
 
   /// No description provided for @accountDeleteGoogle.
@@ -3331,6 +3331,162 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'لاحقاً'**
   String get accountOfferLater;
+
+  /// No description provided for @leaderboardTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ترتيب الشرف'**
+  String get leaderboardTitle;
+
+  /// No description provided for @leaderboardReset.
+  ///
+  /// In ar, this message translates to:
+  /// **'يبدأ من جديد كل يوم اثنين.'**
+  String get leaderboardReset;
+
+  /// No description provided for @leaderboardTileBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعلى 50 طالباً في نقاط XP هذا الأسبوع.'**
+  String get leaderboardTileBody;
+
+  /// No description provided for @leaderboardOpen.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض الترتيب'**
+  String get leaderboardOpen;
+
+  /// No description provided for @leaderboardRefresh.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحديث الترتيب'**
+  String get leaderboardRefresh;
+
+  /// No description provided for @leaderboardStudent.
+  ///
+  /// In ar, this message translates to:
+  /// **'طالب {number}'**
+  String leaderboardStudent(int number);
+
+  /// No description provided for @leaderboardJoin.
+  ///
+  /// In ar, this message translates to:
+  /// **'ادخل لتظهر في الترتيب'**
+  String get leaderboardJoin;
+
+  /// No description provided for @leaderboardGuest.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر في الترتيب الطلبة الذين عندهم حساب، باسم مستعار فقط. بريدك لا يظهر أبداً.'**
+  String get leaderboardGuest;
+
+  /// No description provided for @leaderboardVerify.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكّد بريدك الإلكتروني لتظهر في الترتيب.'**
+  String get leaderboardVerify;
+
+  /// No description provided for @leaderboardMyRank.
+  ///
+  /// In ar, this message translates to:
+  /// **'ترتيبك'**
+  String get leaderboardMyRank;
+
+  /// No description provided for @leaderboardYou.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنت'**
+  String get leaderboardYou;
+
+  /// No description provided for @leaderboardNoXp.
+  ///
+  /// In ar, this message translates to:
+  /// **'ليس لك نقاط هذا الأسبوع بعد. أجب عن تمرين لتدخل الترتيب.'**
+  String get leaderboardNoXp;
+
+  /// No description provided for @leaderboardPending.
+  ///
+  /// In ar, this message translates to:
+  /// **'ستظهر نقاطك في الترتيب بعد حفظ تقدّمك في حسابك.'**
+  String get leaderboardPending;
+
+  /// No description provided for @leaderboardDenied.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تسجيل نقاطك في الترتيب. تحقّق من تاريخ الهاتف ووقته.'**
+  String get leaderboardDenied;
+
+  /// No description provided for @leaderboardHiddenNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنت لا تظهر في الترتيب الآن.'**
+  String get leaderboardHiddenNote;
+
+  /// No description provided for @leaderboardShowMe.
+  ///
+  /// In ar, this message translates to:
+  /// **'إظهاري في الترتيب'**
+  String get leaderboardShowMe;
+
+  /// No description provided for @leaderboardName.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاسم المستعار'**
+  String get leaderboardName;
+
+  /// No description provided for @leaderboardNameEdit.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيير الاسم'**
+  String get leaderboardNameEdit;
+
+  /// No description provided for @leaderboardNameHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'من 3 إلى 20 حرفاً، ويراه كل الطلبة: لا تكتب اسمك الكامل. إذا تركته فارغاً تظهر باسم «{name}».'**
+  String leaderboardNameHint(String name);
+
+  /// No description provided for @nicknameLength.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب من 3 إلى 20 حرفاً.'**
+  String get nicknameLength;
+
+  /// No description provided for @nicknameCharacters.
+  ///
+  /// In ar, this message translates to:
+  /// **'استعمل الحروف والأرقام والمسافة و«-» و«_» فقط.'**
+  String get nicknameCharacters;
+
+  /// No description provided for @nicknameForbidden.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا الاسم غير مقبول. اختر اسماً آخر.'**
+  String get nicknameForbidden;
+
+  /// No description provided for @leaderboardSaveFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر الحفظ. تحقّق من الاتصال بالإنترنت ثم حاول مرّة أخرى.'**
+  String get leaderboardSaveFailed;
+
+  /// No description provided for @leaderboardEmpty.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا أحد في الترتيب هذا الأسبوع بعد. كن الأول!'**
+  String get leaderboardEmpty;
+
+  /// No description provided for @leaderboardOffline.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يوجد اتصال بالإنترنت. الترتيب يحتاج إلى الاتصال.'**
+  String get leaderboardOffline;
+
+  /// No description provided for @leaderboardFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تحميل الترتيب. حاول لاحقاً.'**
+  String get leaderboardFailed;
 }
 
 class _AppLocalizationsDelegate

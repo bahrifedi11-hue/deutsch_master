@@ -2067,7 +2067,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'Your email is used to sign you in and to recover your password, and your progress is saved in your account. You can delete your account and its contents here at any time.';
+      'Your email is used to sign you in and to recover your password, and your progress is saved in your account. Once your email is confirmed, your points appear on the weekly leaderboard under a nickname; you can turn this off. You can delete your account and its contents here at any time.';
 
   @override
   String get accountFillBoth => 'Enter your email and password.';
@@ -2111,7 +2111,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Your account, your email and the progress saved in it will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
+      'Your account, your email, the progress saved in it and your leaderboard nickname will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
 
   @override
   String get accountDeleteGoogle =>
@@ -2218,4 +2218,99 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountOfferLater => 'Later';
+
+  @override
+  String get leaderboardTitle => 'Weekly leaderboard';
+
+  @override
+  String get leaderboardReset => 'It starts again every Monday.';
+
+  @override
+  String get leaderboardTileBody =>
+      'The top 50 students in XP points this week.';
+
+  @override
+  String get leaderboardOpen => 'See the leaderboard';
+
+  @override
+  String get leaderboardRefresh => 'Refresh the leaderboard';
+
+  @override
+  String leaderboardStudent(int number) {
+    return 'Student $number';
+  }
+
+  @override
+  String get leaderboardJoin => 'Sign in to appear on the leaderboard';
+
+  @override
+  String get leaderboardGuest =>
+      'The leaderboard shows students who have an account, under a nickname only. Your email never appears.';
+
+  @override
+  String get leaderboardVerify =>
+      'Confirm your email to appear on the leaderboard.';
+
+  @override
+  String get leaderboardMyRank => 'Your rank';
+
+  @override
+  String get leaderboardYou => 'You';
+
+  @override
+  String get leaderboardNoXp =>
+      'You have no points this week yet. Do an exercise to enter the leaderboard.';
+
+  @override
+  String get leaderboardPending =>
+      'Your points will appear on the leaderboard once your progress is saved in your account.';
+
+  @override
+  String get leaderboardDenied =>
+      'Your points could not be added to the leaderboard. Check the date and time on your phone.';
+
+  @override
+  String get leaderboardHiddenNote =>
+      'You are not shown on the leaderboard right now.';
+
+  @override
+  String get leaderboardShowMe => 'Show me on the leaderboard';
+
+  @override
+  String get leaderboardName => 'Nickname';
+
+  @override
+  String get leaderboardNameEdit => 'Change nickname';
+
+  @override
+  String leaderboardNameHint(String name) {
+    return '3 to 20 characters, visible to all students: do not write your full name. If you leave it empty, you appear as “$name”.';
+  }
+
+  @override
+  String get nicknameLength => 'Write between 3 and 20 characters.';
+
+  @override
+  String get nicknameCharacters =>
+      'Use only letters, numbers, spaces, “-” and “_”.';
+
+  @override
+  String get nicknameForbidden =>
+      'This nickname is not allowed. Choose another one.';
+
+  @override
+  String get leaderboardSaveFailed =>
+      'Could not save. Check your internet connection and try again.';
+
+  @override
+  String get leaderboardEmpty =>
+      'Nobody is on the leaderboard this week yet. Be the first!';
+
+  @override
+  String get leaderboardOffline =>
+      'No internet connection. The leaderboard needs a connection.';
+
+  @override
+  String get leaderboardFailed =>
+      'The leaderboard could not be loaded. Try again later.';
 }

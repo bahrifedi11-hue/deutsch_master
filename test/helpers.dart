@@ -4,11 +4,14 @@ import 'dart:io';
 import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
+import 'package:deutsch_master/models/day.dart';
 import 'package:deutsch_master/models/exercise.dart';
+import 'package:deutsch_master/models/leaderboard.dart';
 import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
 import 'package:deutsch_master/services/android_speech.dart';
 import 'package:deutsch_master/services/auth_service.dart';
+import 'package:deutsch_master/services/leaderboard_backend.dart';
 import 'package:deutsch_master/services/progress_backend.dart';
 import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/services/speech_recognizer.dart';
@@ -172,6 +175,82 @@ class FakeBackend implements ProgressBackend {
   }
 }
 
+/// ترتيب وهمي في الذاكرة، بنفس قواعد `FirestoreLeaderboard`.
+class FakeLeaderboard implements LeaderboardBackend {
+  /// الأسبوع ← uid ← (الاسم، XP كل يوم).
+  final weeks = <String, Map<String, (String, List<int>)>>{};
+  final profiles = <String, LeaderboardProfile>{};
+  SyncProblem? failWith;
+  int loads = 0;
+  int publishes = 0;
+
+  Future<void> _call() async {
+    await Future<void>.value();
+    if (failWith case final p?) throw SyncFailure(p);
+  }
+
+  /// يزيد طالب بـ [xp] في الأسبوع متاع [testNow].
+  void add(String uid, int xp, {String name = ''}) =>
+      (weeks[leaderboardWeek(Day.of(testNow))] ??= {})[uid] = (
+        name,
+        [xp, 0, 0, 0, 0, 0, 0],
+      );
+
+  static int _sum(List<int> days) => days.fold(0, (a, b) => a + b);
+
+  @override
+  Future<Leaderboard> load(String week, {String? uid}) async {
+    await _call();
+    loads++;
+    final all = [
+      for (final e in (weeks[week] ?? const {}).entries)
+        LeaderboardEntry(uid: e.key, name: e.value.$1, xp: _sum(e.value.$2)),
+    ]..sort((a, b) => b.xp.compareTo(a.xp));
+    final me = all.where((e) => e.uid == uid).firstOrNull;
+    return Leaderboard(
+      top: all.take(leaderboardSize).toList(),
+      me: me,
+      myRank: me == null ? null : all.where((e) => e.xp > me.xp).length + 1,
+    );
+  }
+
+  @override
+  Future<LeaderboardProfile> loadProfile(String uid) async {
+    await _call();
+    return profiles[uid] ?? const LeaderboardProfile();
+  }
+
+  @override
+  Future<LeaderboardProfile> publish(
+    String uid,
+    String week,
+    List<int> days, {
+    LeaderboardProfile? profile,
+  }) async {
+    await _call();
+    publishes++;
+    final next = profile ?? profiles[uid] ?? const LeaderboardProfile();
+    profiles[uid] = next;
+    final merged = maxDays(days, weeks[week]?[uid]?.$2 ?? const []);
+    for (final entries in weeks.values) {
+      entries.remove(uid);
+    }
+    if (!next.hidden && _sum(merged) > 0) {
+      (weeks[week] ??= {})[uid] = (next.nickname, merged);
+    }
+    return next;
+  }
+
+  @override
+  Future<void> erase(String uid, String week) async {
+    await _call();
+    profiles.remove(uid);
+    for (final entries in weeks.values) {
+      entries.remove(uid);
+    }
+  }
+}
+
 class FakeSpeaker implements Speaker {
   final spoken = <List<String>>[];
 
@@ -307,6 +386,7 @@ Future<ProgressController> pumpApp(
   bool onboarded = true,
   AuthService? auth,
   ProgressBackend? backend,
+  LeaderboardBackend? leaderboard,
 ]) async {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
@@ -315,7 +395,12 @@ Future<ProgressController> pumpApp(
   final controller = await makeController(saved, onboarded);
   final account = auth == null
       ? null
-      : AccountController(auth, progress: controller, backend: backend);
+      : AccountController(
+          auth,
+          progress: controller,
+          backend: backend,
+          leaderboard: leaderboard,
+        );
   if (account != null) addTearDown(account.dispose);
   await tester.pumpWidget(
     DeutschMasterApp(progress: controller, account: account),

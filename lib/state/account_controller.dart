@@ -3,18 +3,22 @@ import 'dart:async';
 import 'package:flutter/widgets.dart';
 
 import '../services/auth_service.dart';
+import '../services/leaderboard_backend.dart';
 import '../services/progress_backend.dart';
+import 'leaderboard_controller.dart';
 import 'progress_controller.dart';
 import 'sync_controller.dart';
 
 /// حساب الطالب (اختياري)، والمزامنة متاعو ([sync]). الخروج وحذف الحساب
 /// يخلّيو التقدّم الكل على الهاتف.
 class AccountController extends ChangeNotifier {
-  /// [backend] null = حساب بلا مزامنة.
+  /// [backend] null = حساب بلا مزامنة؛ [leaderboard] null (ولا بلا مزامنة) =
+  /// بلا ترتيب.
   AccountController(
     this._auth, {
     ProgressController? progress,
     ProgressBackend? backend,
+    LeaderboardBackend? leaderboard,
   }) : _user = _auth.currentUser,
        sync = progress == null || backend == null
            ? null
@@ -23,12 +27,21 @@ class AccountController extends ChangeNotifier {
                backend: backend,
                checkAccount: _auth.reload,
              ) {
+    if (sync case final sync? when leaderboard != null) {
+      _leaderboard = LeaderboardController(
+        progress: progress!,
+        backend: leaderboard,
+        sync: sync,
+      );
+    }
     _changes = _auth.changes.listen((user) {
       _user = user;
       sync?.userChanged(user?.uid);
+      _leaderboard?.userChanged(user);
       notifyListeners();
     });
     sync?.userChanged(_user?.uid);
+    _leaderboard?.userChanged(_user);
   }
 
   /// أقصر كلمة سر في حساب جديد.
@@ -36,6 +49,10 @@ class AccountController extends ChangeNotifier {
 
   final AuthService _auth;
   final SyncController? sync;
+
+  /// الترتيب الأسبوعي، ولا null كان موش متاح.
+  LeaderboardController? get leaderboard => _leaderboard;
+  LeaderboardController? _leaderboard;
   late final StreamSubscription<AuthUser?> _changes;
   AuthUser? _user;
 
@@ -73,13 +90,15 @@ class AccountController extends ChangeNotifier {
     await _auth.signOut();
   }
 
-  /// يحذف التقدّم من الخادم ومن بعد الحساب.
+  /// يحذف الخانة في الترتيب والتقدّم من الخادم، ومن بعد الحساب.
   Future<void> deleteAccount({String? password}) =>
       _auth.deleteAccount(password: password, erase: _erase);
 
   Future<void> _erase(Future<void> Function() deleteUser) async {
     try {
-      await (sync?.eraseThen(deleteUser) ?? deleteUser());
+      Future<void> eraseProgress() =>
+          sync?.eraseThen(deleteUser) ?? deleteUser();
+      await (leaderboard?.eraseThen(eraseProgress) ?? eraseProgress());
     } on SyncFailure catch (e) {
       throw AuthFailure(
         e.problem == SyncProblem.offline
@@ -92,6 +111,7 @@ class AccountController extends ChangeNotifier {
   @override
   void dispose() {
     unawaited(_changes.cancel());
+    leaderboard?.dispose();
     sync?.dispose();
     super.dispose();
   }

@@ -18,8 +18,6 @@ class FirestoreBackend implements ProgressBackend {
     _db.settings = const Settings(persistenceEnabled: false);
   }
 
-  static const _timeout = Duration(seconds: 20);
-
   final FirebaseFirestore _db;
 
   DocumentReference<Map<String, dynamic>> _doc(String uid, SyncPart part) =>
@@ -30,7 +28,7 @@ class FirestoreBackend implements ProgressBackend {
     String uid,
     SyncPart part,
     String? Function(RemotePart? remote) merge,
-  ) => _transaction((tx) async {
+  ) => runFirestore(_db, (tx) async {
     final ref = _doc(uid, part);
     final snapshot = await tx.get(ref);
     final json = snapshot.data();
@@ -51,26 +49,33 @@ class FirestoreBackend implements ProgressBackend {
   });
 
   @override
-  Future<void> deleteAll(String uid) => _transaction((tx) async {
+  Future<void> deleteAll(String uid) => runFirestore(_db, (tx) async {
     for (final part in SyncPart.values) {
       tx.delete(_doc(uid, part));
     }
   });
+}
 
-  Future<void> _transaction(Future<void> Function(Transaction tx) body) async {
-    try {
-      await _db
-          .runTransaction(body, timeout: _timeout)
-          .timeout(_timeout + const Duration(seconds: 5));
-    } on FirebaseException catch (e) {
-      debugPrint('Firestore: ${e.code}');
-      throw SyncFailure(syncProblemOf(e.code));
-    } on TimeoutException {
-      throw const SyncFailure(SyncProblem.offline);
-    } on Object catch (e) {
-      debugPrint('Firestore: $e');
-      throw const SyncFailure(SyncProblem.unknown);
-    }
+const _timeout = Duration(seconds: 20);
+
+/// transaction بحدّ وقت؛ كل فشل يولّي [SyncFailure].
+Future<T> runFirestore<T>(
+  FirebaseFirestore db,
+  Future<T> Function(Transaction tx) body,
+) => guardFirestore(() => db.runTransaction(body, timeout: _timeout));
+
+/// عملية على Firestore بحدّ وقت؛ كل فشل يولّي [SyncFailure].
+Future<T> guardFirestore<T>(Future<T> Function() action) async {
+  try {
+    return await action().timeout(_timeout + const Duration(seconds: 5));
+  } on FirebaseException catch (e) {
+    debugPrint('Firestore: ${e.code}');
+    throw SyncFailure(syncProblemOf(e.code));
+  } on TimeoutException {
+    throw const SyncFailure(SyncProblem.offline);
+  } on Object catch (e) {
+    debugPrint('Firestore: $e');
+    throw const SyncFailure(SyncProblem.unknown);
   }
 }
 

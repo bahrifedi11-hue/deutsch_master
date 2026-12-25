@@ -2130,7 +2130,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountPrivacy =>
-      'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.';
+      'نستعمل بريدك للدخول إلى حسابك واستعادة كلمة السر، ونحفظ تقدّمك في حسابك. بعد تأكيد بريدك تظهر نقاطك في ترتيب الأسبوع باسم مستعار، ويمكنك إيقاف ذلك. يمكنك حذف الحساب وما فيه من هنا في أي وقت.';
 
   @override
   String get accountFillBoth => 'اكتب البريد الإلكتروني وكلمة السر.';
@@ -2174,7 +2174,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
+      'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه واسمك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
 
   @override
   String get accountDeleteGoogle => 'سيطلب منك Google اختيار حسابك للتأكيد.';
@@ -2279,4 +2279,93 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountOfferLater => 'لاحقاً';
+
+  @override
+  String get leaderboardTitle => 'ترتيب الشرف';
+
+  @override
+  String get leaderboardReset => 'يبدأ من جديد كل يوم اثنين.';
+
+  @override
+  String get leaderboardTileBody => 'أعلى 50 طالباً في نقاط XP هذا الأسبوع.';
+
+  @override
+  String get leaderboardOpen => 'عرض الترتيب';
+
+  @override
+  String get leaderboardRefresh => 'تحديث الترتيب';
+
+  @override
+  String leaderboardStudent(int number) {
+    return 'طالب $number';
+  }
+
+  @override
+  String get leaderboardJoin => 'ادخل لتظهر في الترتيب';
+
+  @override
+  String get leaderboardGuest =>
+      'يظهر في الترتيب الطلبة الذين عندهم حساب، باسم مستعار فقط. بريدك لا يظهر أبداً.';
+
+  @override
+  String get leaderboardVerify => 'أكّد بريدك الإلكتروني لتظهر في الترتيب.';
+
+  @override
+  String get leaderboardMyRank => 'ترتيبك';
+
+  @override
+  String get leaderboardYou => 'أنت';
+
+  @override
+  String get leaderboardNoXp =>
+      'ليس لك نقاط هذا الأسبوع بعد. أجب عن تمرين لتدخل الترتيب.';
+
+  @override
+  String get leaderboardPending =>
+      'ستظهر نقاطك في الترتيب بعد حفظ تقدّمك في حسابك.';
+
+  @override
+  String get leaderboardDenied =>
+      'تعذّر تسجيل نقاطك في الترتيب. تحقّق من تاريخ الهاتف ووقته.';
+
+  @override
+  String get leaderboardHiddenNote => 'أنت لا تظهر في الترتيب الآن.';
+
+  @override
+  String get leaderboardShowMe => 'إظهاري في الترتيب';
+
+  @override
+  String get leaderboardName => 'الاسم المستعار';
+
+  @override
+  String get leaderboardNameEdit => 'تغيير الاسم';
+
+  @override
+  String leaderboardNameHint(String name) {
+    return 'من 3 إلى 20 حرفاً، ويراه كل الطلبة: لا تكتب اسمك الكامل. إذا تركته فارغاً تظهر باسم «$name».';
+  }
+
+  @override
+  String get nicknameLength => 'اكتب من 3 إلى 20 حرفاً.';
+
+  @override
+  String get nicknameCharacters =>
+      'استعمل الحروف والأرقام والمسافة و«-» و«_» فقط.';
+
+  @override
+  String get nicknameForbidden => 'هذا الاسم غير مقبول. اختر اسماً آخر.';
+
+  @override
+  String get leaderboardSaveFailed =>
+      'تعذّر الحفظ. تحقّق من الاتصال بالإنترنت ثم حاول مرّة أخرى.';
+
+  @override
+  String get leaderboardEmpty => 'لا أحد في الترتيب هذا الأسبوع بعد. كن الأول!';
+
+  @override
+  String get leaderboardOffline =>
+      'لا يوجد اتصال بالإنترنت. الترتيب يحتاج إلى الاتصال.';
+
+  @override
+  String get leaderboardFailed => 'تعذّر تحميل الترتيب. حاول لاحقاً.';
 }

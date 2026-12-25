@@ -8,6 +8,7 @@ import '../../widgets/level_map.dart';
 import '../../widgets/tab_page.dart';
 import '../account/account_offer_card.dart';
 import '../exams/exam_screen.dart';
+import '../leaderboard/leaderboard_tile.dart';
 import '../lesson/lesson_screen.dart';
 import '../motivation/motivation_cards.dart';
 import '../placement/placement_cards.dart';
@@ -48,6 +49,10 @@ class HomeScreen extends StatelessWidget {
         )) ...[
           const SizedBox(height: 16),
           const AccountOfferCard(),
+        ],
+        if (AccountScope.maybeOf(context)?.leaderboard != null) ...[
+          const SizedBox(height: 16),
+          const LeaderboardTile(),
         ],
         const SizedBox(height: 32),
         SectionHeading(
