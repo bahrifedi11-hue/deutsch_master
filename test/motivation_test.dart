@@ -78,10 +78,10 @@ void main() {
       expect(m.streak(day.addDays(2)), 0, reason: 'فات نهار بلا نشاط');
     });
 
-    test('آخر جمعة', () {
-      expect(lastFriday(Day(2026, 12, 4)), Day(2026, 12, 4)); // جمعة
-      expect(lastFriday(Day(2026, 12, 3)), Day(2026, 11, 27));
-      expect(lastFriday(Day(2026, 12, 5)), Day(2026, 12, 4));
+    test('الأسبوع يبدا الاثنين', () {
+      expect(weekStart(Day(2026, 12, 7)), Day(2026, 12, 7)); // اثنين
+      expect(weekStart(Day(2026, 12, 6)), Day(2026, 11, 30)); // أحد
+      expect(weekStart(Day(2027, 1, 1)), Day(2026, 12, 28)); // عام جديد
     });
 
     test('التمارين تتحفظ وتتقرا بأنواعها', () {
@@ -241,16 +241,21 @@ void main() {
       for (var i = 0; i < 5; i++) {
         await c.recordAnswer(a0Alphabet, grammar, exercise, correct: true);
       }
-      // الخميس: التقرير على الأسبوع اللي فات.
-      expect(c.weeklyReport.lessons, 0);
-      nextDay(); // الجمعة
+      // الدرس يتحسب في نهارو، والتقرير من الاثنين لليوم.
       final r = c.weeklyReport;
-      expect(r.to, Day.of(testNow));
+      expect(r.from, Day(2026, 11, 30));
+      expect(r.to, Day(2026, 12, 3));
       expect(r.lessons, 1);
       expect(r.words, a0Alphabet.words.length);
       expect(r.xp, c.totalXp);
       expect(r.activeDays, 1);
       expect(r.weakestSkill, Skill.vocabulary);
+
+      testNow = DateTime(2026, 12, 6, 23); // الأحد: نفس الأسبوع
+      expect(c.weeklyReport.lessons, 1);
+      testNow = DateTime(2026, 12, 7, 1); // الاثنين: من الصفر
+      expect(c.weeklyReport.isEmpty, isTrue);
+      expect(c.weeklyReport.from, Day(2026, 12, 7));
     });
 
     test('التذكيرات تتعاود جدولتها مع الخطة والنشاط', () async {

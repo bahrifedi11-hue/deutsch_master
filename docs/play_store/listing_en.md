@@ -45,7 +45,7 @@ Available now: levels A0, A1 and A2. Levels B1, B2 and C1 are being prepared and
 ■ Motivation and progress
 • XP points, a daily streak and badges for your achievements.
 • A mistake notebook: every question you get wrong comes back until you master it.
-• A report every Friday, and reminders at the study time you choose.
+• A weekly report, and reminders at the study time you choose.
 
 ■ Your privacy
 • No account needed, and no ads.

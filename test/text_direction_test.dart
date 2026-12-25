@@ -108,8 +108,6 @@ void main() {
       a0Alphabet.exercises.firstWhere((e) => e is MultipleChoiceExercise),
       correct: true,
     );
-    // الجمعة: التقرير على الأسبوع هذا.
-    testNow = testNow.add(const Duration(days: 1));
     expect(c.weeklyReport.activeDays, 1);
     await tester.tap(find.text(arL10n.navProfile));
     await tester.pumpAndSettle();

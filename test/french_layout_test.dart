@@ -133,14 +133,13 @@ void main() {
           a0Alphabet.exercises.firstWhere((e) => e is MultipleChoiceExercise),
           correct: true,
         );
-        testNow = testNow.add(const Duration(days: 1)); // الجمعة 4/12
         await openTab(tester, l10n.navProfile);
         final card = find.byKey(const ValueKey('weekly-report'));
         await scrollTo(tester, card);
         Finder inCard(String text) =>
             find.descendant(of: card, matching: find.text(text));
         final title = inCard(l10n.weeklyTitle);
-        final range = inCard(l10n.weeklyRange('28/11', '04/12'));
+        final range = inCard(l10n.weeklyRange('30/11', '03/12'));
         expect(
           tester.getRect(range).top,
           greaterThanOrEqualTo(tester.getRect(title).bottom),

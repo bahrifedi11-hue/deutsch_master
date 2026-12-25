@@ -45,7 +45,7 @@ Contenu disponible : les niveaux A0, A1 et A2. Les niveaux B1, B2 et C1 sont en 
 ■ Motivation et suivi
 • Des points XP, une série de jours d’affilée et des badges.
 • Un carnet d’erreurs : chaque question ratée revient jusqu’à ce que tu la maîtrises.
-• Un bilan chaque vendredi et des rappels à l’heure d’étude que tu choisis.
+• Un bilan de la semaine et des rappels à l’heure d’étude que tu choisis.
 
 ■ Ta vie privée
 • Pas de compte à créer, pas de publicité.

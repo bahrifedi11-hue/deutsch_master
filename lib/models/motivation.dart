@@ -359,12 +359,10 @@ Exercise exerciseFromJson(Map<String, Object?> j) {
 
 // ── تقرير الأسبوع ────────────────────────────────────────────────────────
 
-/// آخر جمعة (اليوم كان جمعة).
-Day lastFriday(Day today) {
-  return today.addDays(-((today.weekday - DateTime.friday) % 7));
-}
+/// أوّل يوم في الأسبوع متاع [day]: الاثنين (التقرير والترتيب).
+Day weekStart(Day day) => day.addDays(DateTime.monday - day.weekday);
 
-/// الأسبوع من السبت حتى الجمعة.
+/// الأسبوع الحالي، من الاثنين لليوم.
 class WeeklyReport {
   const WeeklyReport({
     required this.from,

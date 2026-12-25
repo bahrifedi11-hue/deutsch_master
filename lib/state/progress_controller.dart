@@ -1087,11 +1087,11 @@ class ProgressController extends ChangeNotifier {
 
   // ── تقرير الأسبوع ──────────────────────────────────────────────────────
 
-  /// الأسبوع اللي يوفى آخر جمعة (اليوم كان جمعة): الدروس، الكلمات
-  /// الجديدة، XP، وأضعف مهارة.
+  /// الأسبوع الحالي، من الاثنين لليوم: الدروس، الكلمات الجديدة، XP،
+  /// وأضعف مهارة.
   WeeklyReport get weeklyReport {
-    final to = lastFriday(today);
-    final from = to.addDays(-6);
+    final to = today;
+    final from = weekStart(to);
     final lessons = [
       for (final level in _levels)
         for (final lesson in level.lessons)

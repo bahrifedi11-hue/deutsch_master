@@ -118,7 +118,7 @@ class _Stat extends StatelessWidget {
   }
 }
 
-/// في «حسابي»: تقرير الأسبوع اللي يوفى الجمعة.
+/// في «حسابي»: تقرير الأسبوع الحالي (من الاثنين لليوم).
 class WeeklyReportCard extends StatelessWidget {
   const WeeklyReportCard({super.key});
 
