@@ -81,11 +81,13 @@
 - **Android** (`FallbackRecognizer` في `lib/services/android_speech.dart`، والكود الأصلي `SpeechBridge.kt` على القناة `deutsch_master/speech`): speech_to_text بـ`de-DE` ومن غير `onDevice`، وما نسألوش `locales()` (في Android 13+ بلا تعرّف على الجهاز ما يرجّع حتى جواب: هذا سبب Redmi). كان الخدمة الافتراضية موش متاع Google وتطبيق Google (`com.google.android.googlequicksearchbox`) موجود، نستعملو محرّكو مباشرة. النافذة تتسكّر مع أوّل سكتة، فهي حلّ بديل برك: كان التجهيز ما جاوبش، ولا جلستين متتاليتين ما جاوب فيهم المحرّك بحتى كلمة في 10 ثواني (`SpeechEnd.noResponse`؛ جلسة توفات بسرعة بغلطة ما تتحسبش) والمحرّك عمرو ما سمع شي (`FallbackRecognizer.emptySessionsBeforeDialog`): نافذة Google العادية (`ACTION_RECOGNIZE_SPEECH`)، والنص اللي ترجّعو يتصحّح (`SpeechEnd.complete`). قبل النافذة المحرّك يوقف بالكامل (`GuardedRecognizer` يستنّى `stop`، والمحرّك المباشر يتسكّر في `startDialog`) ونستنّاو الميكروفون يتسيّب (`FallbackRecognizer.micReleaseDelay`)؛ وإلا النافذة تقول «Didn't catch that». النافذة مفتوحة: ما فماش زرّ «توقّف» تحتها. المحرّك اللي خدم مرّة يقعد هو (سكتة الطالب موش عطل). السكتة اللي تسكّر الجلسة: 8 ثواني في speech_to_text (`SttRecognizer.pauseFor`) و5 في محرّك Google والنافذة (`SpeechBridge.SILENCE_MILLIS`). في التستات `useFallbackRecognizer` و`FakeNativeSpeech`.
 - **«اقرأ الآن»**: المحرّك في Android موش متواصل (يسكّر الجلسة بعد كل سكتة ويتعاود يبدا، والكلام في الوقت هاذاك يضيع). `SpeechRecognizer.start(onReady:)` يجي كي الميكروفون يسمع بالحق (`onSoundLevelChange` الأوّل في speech_to_text، `onReadyForSpeech` → `ready` في `SpeechBridge`)؛ القراءة تورّي «انتظر…» رمادي، ومن بعد «اقرأ الآن» أحمر مع اهتزاز خفيف (`_MicSignal`).
 
-### المحادثة (المحتوى برك، بلا شاشات توّا)
+### المحادثة
 
 - 12 موضوع (`ConversationCatalog` في `lib/data/conversation_catalog.dart`، ملف لكل موضوع في `lib/data/conversations/`، الـmodel في `lib/models/conversation.dart`) × A1 وA2 وB1 وB2. كل وحدة: حوار نموذجي بين زوز (6 جمل في A1/A2، 8 في B1/B2)، 10 جمل مفيدة، و5 أسئلة يجاوب عليها الطالب (بلا جواب نموذجي). المعرّفات `conv-introductions` … `conv-job-interview` ما تتبدّلش.
-- الترجمة كيف الدروس (`assets/content/<lang>/conv-<topic>.json`، `ContentWalker.conversation`)، كاملة بالفرنسية والإنجليزية. `ContentLocalizer` مازال ما يترجمهاش وحدو: يتزاد مع الشاشات. `test/conversation_content_test.dart` يتثبّت اللي كل موضوع كامل في كل مستوى ولغة وحتى جملة ما تتعاود.
-- المجموعات والتحدّيات: خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
+- الترجمة كيف الدروس (`assets/content/<lang>/conv-<topic>.json`، `ContentWalker.conversation`)، كاملة بالفرنسية والإنجليزية. `ContentLocalizer` يترجمها في `ProgressController.conversations`؛ الموضوع الناقص «قيد الترجمة». `test/conversation_content_test.dart` يتثبّت اللي كل موضوع كامل في كل مستوى ولغة وحتى جملة ما تتعاود.
+- الشاشات في `lib/screens/conversation/`: بطاقة سوداء في «تعلّم» لكل مستوى مفتوح من A1 لـB2 ← `ConversationListScreen` (الـ12 موضوع مفتوحين بأيّ ترتيب) ← `ConversationScreen`: الحوار (`DialogueView`: فقاعات بيضاء وسوداء، يتسمع كامل بصوتين ولا جملة بجملة، والترجمة تتخبّى)، الجمل (صوت و`PronunciationSheet.showSentence`)، الأسئلة (`QuestionView`: يجاوب بصوتو والتطبيق يكتب اللي سمعو **بلا تصحيح**؛ الجواب ما يتحفظش، والميكروفون موش لازم باش يكمّل).
+- الإكمال (`completeConversation`، `conversations.done_on`، المفتاح `ConversationTopic.unitKey` = `conv-family/a1`) يتزامن ويتحسب نشاط في السلسلة، **بلا XP**. `test/conversation_screen_test.dart`.
+- المجموعات والتحدّيات: خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة بـ4 خيارات من نفس النوع، على أرباع المستوى، و30 XP في النهار على الأكثر). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
 
 ### القراءة
 
@@ -189,7 +191,7 @@ lib/
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
     main_shell.dart         AppNavBar بـ4 تبويبات + IndexedStack
-    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/
+    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/
     lesson/                 lesson_screen (صفحة الدرس بمراحلو)، study_screen (شرح/كلمات/دعم)، quiz_screen
     vocabulary/             قائمة كلمات المستوى والمراجعة بالبطاقات
     reading/                قائمة نصوص المستوى وشاشة النص (سماع، فهم، قراءة بالصوت)

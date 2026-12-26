@@ -3757,6 +3757,168 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تعذّر تحميل الترتيب. حاول لاحقاً.'**
   String get leaderboardFailed;
+
+  /// No description provided for @countTopicsOblique.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} مواضيع} =1{موضوع واحد} =2{موضوعين} few{{count} مواضيع} many{{count} موضوعاً} other{{count} موضوع}}'**
+  String countTopicsOblique(int count);
+
+  /// No description provided for @conversationName.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحادثة'**
+  String get conversationName;
+
+  /// No description provided for @conversationTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحادثة {level}'**
+  String conversationTitle(String level);
+
+  /// No description provided for @conversationDoneOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت {done} من {topics}'**
+  String conversationDoneOf(int done, String topics);
+
+  /// No description provided for @conversationNext.
+  ///
+  /// In ar, this message translates to:
+  /// **'الموضوع التالي: {title}'**
+  String conversationNext(String title);
+
+  /// No description provided for @conversationAllDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت كل المواضيع في هذا المستوى'**
+  String get conversationAllDone;
+
+  /// No description provided for @conversationIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. اختر أيّ موضوع تريد.'**
+  String get conversationIntro;
+
+  /// No description provided for @conversationDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكتمل'**
+  String get conversationDone;
+
+  /// No description provided for @conversationStepDialogue.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحوار'**
+  String get conversationStepDialogue;
+
+  /// No description provided for @conversationStepPhrases.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجمل'**
+  String get conversationStepPhrases;
+
+  /// No description provided for @conversationStepQuestions.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأسئلة'**
+  String get conversationStepQuestions;
+
+  /// No description provided for @conversationDialogueHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى الحوار كاملاً، أو اضغط على جملة لتسمعها وحدها.'**
+  String get conversationDialogueHint;
+
+  /// No description provided for @conversationPlayAll.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى الحوار'**
+  String get conversationPlayAll;
+
+  /// No description provided for @conversationShowTranslation.
+  ///
+  /// In ar, this message translates to:
+  /// **'إظهار الترجمة'**
+  String get conversationShowTranslation;
+
+  /// No description provided for @conversationToPhrases.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى الجمل المفيدة'**
+  String get conversationToPhrases;
+
+  /// No description provided for @conversationToQuestions.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى الأسئلة'**
+  String get conversationToQuestions;
+
+  /// No description provided for @conversationPhrasesHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى كل جملة، ثم اضغط على الميكروفون وانطقها.'**
+  String get conversationPhrasesHint;
+
+  /// No description provided for @conversationQuestionHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجب بصوتك بجملة كاملة. لكل طالب جوابه، والتطبيق يكتب ما سمعه ولا يصحّحه.'**
+  String get conversationQuestionHint;
+
+  /// No description provided for @conversationAnswer.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجب بصوتك'**
+  String get conversationAnswer;
+
+  /// No description provided for @conversationAnswerAgain.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجب مرّة أخرى'**
+  String get conversationAnswerAgain;
+
+  /// No description provided for @conversationSpeakNow.
+  ///
+  /// In ar, this message translates to:
+  /// **'تكلّم الآن'**
+  String get conversationSpeakNow;
+
+  /// No description provided for @conversationHeard.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا ما سمعه التطبيق:'**
+  String get conversationHeard;
+
+  /// No description provided for @conversationNoMic.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكنك أن تجيب بصوتك وتنتقل إلى السؤال التالي من دون الميكروفون.'**
+  String get conversationNoMic;
+
+  /// No description provided for @conversationFinished.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! أكملت موضوع «{title}».'**
+  String conversationFinished(String title);
+
+  /// No description provided for @conversationBack.
+  ///
+  /// In ar, this message translates to:
+  /// **'العودة إلى المواضيع'**
+  String get conversationBack;
+
+  /// No description provided for @pronunciationSentenceOnly.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى الجملة ثم انطقها.'**
+  String get pronunciationSentenceOnly;
+
+  /// No description provided for @pronunciationListenOnlySentence.
+  ///
+  /// In ar, this message translates to:
+  /// **'يمكنك الآن الاستماع إلى الجملة وتكرارها بصوتك.'**
+  String get pronunciationListenOnlySentence;
 }
 
 class _AppLocalizationsDelegate

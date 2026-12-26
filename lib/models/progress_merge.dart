@@ -182,6 +182,7 @@ Json _mergeCore(Json base, Json local, Json remote) {
       (l, r) =>
           _best(l, r, ReadingResult.fromJson, (r, l) => r.isBetterThan(l)),
     ),
+    'conversations': union('conversations', _earlier),
     'placement': _mergeValue(
       null,
       local['placement'],

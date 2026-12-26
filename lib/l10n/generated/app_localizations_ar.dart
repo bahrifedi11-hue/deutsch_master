@@ -2536,4 +2536,111 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get leaderboardFailed => 'تعذّر تحميل الترتيب. حاول لاحقاً.';
+
+  @override
+  String countTopicsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count موضوع',
+      many: '$count موضوعاً',
+      few: '$count مواضيع',
+      two: 'موضوعين',
+      one: 'موضوع واحد',
+      zero: '$count مواضيع',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get conversationName => 'المحادثة';
+
+  @override
+  String conversationTitle(String level) {
+    return 'المحادثة $level';
+  }
+
+  @override
+  String conversationDoneOf(int done, String topics) {
+    return 'أكملت $done من $topics';
+  }
+
+  @override
+  String conversationNext(String title) {
+    return 'الموضوع التالي: $title';
+  }
+
+  @override
+  String get conversationAllDone => 'أكملت كل المواضيع في هذا المستوى';
+
+  @override
+  String get conversationIntro =>
+      'استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. اختر أيّ موضوع تريد.';
+
+  @override
+  String get conversationDone => 'مكتمل';
+
+  @override
+  String get conversationStepDialogue => 'الحوار';
+
+  @override
+  String get conversationStepPhrases => 'الجمل';
+
+  @override
+  String get conversationStepQuestions => 'الأسئلة';
+
+  @override
+  String get conversationDialogueHint =>
+      'استمع إلى الحوار كاملاً، أو اضغط على جملة لتسمعها وحدها.';
+
+  @override
+  String get conversationPlayAll => 'استمع إلى الحوار';
+
+  @override
+  String get conversationShowTranslation => 'إظهار الترجمة';
+
+  @override
+  String get conversationToPhrases => 'إلى الجمل المفيدة';
+
+  @override
+  String get conversationToQuestions => 'إلى الأسئلة';
+
+  @override
+  String get conversationPhrasesHint =>
+      'استمع إلى كل جملة، ثم اضغط على الميكروفون وانطقها.';
+
+  @override
+  String get conversationQuestionHint =>
+      'أجب بصوتك بجملة كاملة. لكل طالب جوابه، والتطبيق يكتب ما سمعه ولا يصحّحه.';
+
+  @override
+  String get conversationAnswer => 'أجب بصوتك';
+
+  @override
+  String get conversationAnswerAgain => 'أجب مرّة أخرى';
+
+  @override
+  String get conversationSpeakNow => 'تكلّم الآن';
+
+  @override
+  String get conversationHeard => 'هذا ما سمعه التطبيق:';
+
+  @override
+  String get conversationNoMic =>
+      'يمكنك أن تجيب بصوتك وتنتقل إلى السؤال التالي من دون الميكروفون.';
+
+  @override
+  String conversationFinished(String title) {
+    return 'أحسنت! أكملت موضوع «$title».';
+  }
+
+  @override
+  String get conversationBack => 'العودة إلى المواضيع';
+
+  @override
+  String get pronunciationSentenceOnly => 'استمع إلى الجملة ثم انطقها.';
+
+  @override
+  String get pronunciationListenOnlySentence =>
+      'يمكنك الآن الاستماع إلى الجملة وتكرارها بصوتك.';
 }

@@ -73,7 +73,7 @@
 | Government app | No |
 | Financial features | None |
 | Health | None |
-| Permissions: microphone (`RECORD_AUDIO`) | التدريب على النطق والقراءة بالصوت، عند ضغط المستخدم فقط |
+| Permissions: microphone (`RECORD_AUDIO`) | التدريب على النطق والقراءة بالصوت والإجابة في المحادثة، عند ضغط المستخدم فقط |
 | Permissions: notifications (`POST_NOTIFICATIONS`) | تذكيرات الدراسة التي يختارها المستخدم |
 | Permissions: `RECEIVE_BOOT_COMPLETED` | إعادة جدولة التذكيرات بعد إعادة تشغيل الهاتف |
 | Permissions: `INTERNET` | تطلبه حزمة `speech_to_text` (التعرّف على الكلام قد يحتاج الإنترنت)، والحساب الاختياري (Firebase) |

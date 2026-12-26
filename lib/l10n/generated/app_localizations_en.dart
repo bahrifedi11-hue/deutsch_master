@@ -2483,4 +2483,108 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get leaderboardFailed =>
       'The leaderboard could not be loaded. Try again later.';
+
+  @override
+  String countTopicsOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count topics',
+      one: '$count topic',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get conversationName => 'Conversation';
+
+  @override
+  String conversationTitle(String level) {
+    return 'Conversation $level';
+  }
+
+  @override
+  String conversationDoneOf(int done, String topics) {
+    return '$done done of $topics';
+  }
+
+  @override
+  String conversationNext(String title) {
+    return 'Next topic: $title';
+  }
+
+  @override
+  String get conversationAllDone => 'You finished every topic in this level';
+
+  @override
+  String get conversationIntro =>
+      'Listen to the dialogue, practise the useful phrases, then answer the questions out loud. Pick any topic you like.';
+
+  @override
+  String get conversationDone => 'Done';
+
+  @override
+  String get conversationStepDialogue => 'Dialogue';
+
+  @override
+  String get conversationStepPhrases => 'Phrases';
+
+  @override
+  String get conversationStepQuestions => 'Questions';
+
+  @override
+  String get conversationDialogueHint =>
+      'Listen to the whole dialogue, or tap a line to hear it on its own.';
+
+  @override
+  String get conversationPlayAll => 'Play the dialogue';
+
+  @override
+  String get conversationShowTranslation => 'Show the translation';
+
+  @override
+  String get conversationToPhrases => 'To the useful phrases';
+
+  @override
+  String get conversationToQuestions => 'To the questions';
+
+  @override
+  String get conversationPhrasesHint =>
+      'Listen to each phrase, then tap the microphone and say it.';
+
+  @override
+  String get conversationQuestionHint =>
+      'Answer out loud in a full sentence. Everyone’s answer is different: the app writes what it hears and does not correct it.';
+
+  @override
+  String get conversationAnswer => 'Answer out loud';
+
+  @override
+  String get conversationAnswerAgain => 'Answer again';
+
+  @override
+  String get conversationSpeakNow => 'Speak now';
+
+  @override
+  String get conversationHeard => 'This is what the app heard:';
+
+  @override
+  String get conversationNoMic =>
+      'You can answer out loud and go to the next question without the microphone.';
+
+  @override
+  String conversationFinished(String title) {
+    return 'Well done! You finished the topic “$title”.';
+  }
+
+  @override
+  String get conversationBack => 'Back to the topics';
+
+  @override
+  String get pronunciationSentenceOnly =>
+      'Listen to the sentence, then say it.';
+
+  @override
+  String get pronunciationListenOnlySentence =>
+      'You can still listen to the sentence and repeat it out loud.';
 }

@@ -1,4 +1,5 @@
 import '../data/course.dart';
+import '../models/conversation.dart';
 import '../models/exam.dart';
 import 'content_translations.dart';
 import 'content_walker.dart';
@@ -9,17 +10,24 @@ class LocalizedContent {
   const LocalizedContent({
     required this.levels,
     required this.practiceExams,
+    this.conversations = const [],
     this.untranslated = const {},
   });
 
   /// المحتوى بلغة المصدر، بلا تبديل.
-  LocalizedContent.source(this.levels, this.practiceExams)
-    : untranslated = const {};
+  LocalizedContent.source(
+    this.levels,
+    this.practiceExams, [
+    this.conversations = const [],
+  ]) : untranslated = const {};
 
   final List<LevelDefinition> levels;
 
   /// الامتحانات التدريبية بالمعرّف.
   final Map<String, Exam> practiceExams;
+
+  /// مواضيع المحادثة.
+  final List<ConversationTopic> conversations;
 
   /// معرّفات الدروس والامتحانات اللي فيها نص واحد على الأقل ما تترجمش
   /// (ولا ترجمتو قديمة). هاذم ما يتعرضوش بنص لغة: يتقفلو «قيد الترجمة».
@@ -34,6 +42,7 @@ class LocalizedContent {
 ///   كان نص واحد ناقص، يتسجّل في [LocalizedContent.untranslated] ونصوصو
 ///   تقعد بلغة المصدر (الواجهة تقفلو). عنوان الدرس يتعرض حتى وهو مقفول،
 ///   فيتترجم وحدو.
+/// - **موضوع المحادثة**: كيف الدرس، كامل ولا يتقفل.
 /// - **أسماء المستويات وعناوين النصوص**: الناقص يقعد بلغة المصدر.
 class ContentLocalizer {
   const ContentLocalizer(this.translations);
@@ -43,6 +52,7 @@ class ContentLocalizer {
   LocalizedContent localize(
     List<LevelDefinition> levels, {
     List<PracticeExam> practiceExams = const [],
+    List<ConversationTopic> conversations = const [],
   }) {
     final untranslated = <String>{};
     final missing = <String>{};
@@ -95,6 +105,10 @@ class ContentLocalizer {
         for (final e in practiceExams)
           e.id: complete<Exam>(e.id, e, () => walker.practiceExam(e)),
       },
+      conversations: [
+        for (final t in conversations)
+          complete(t.id, t, () => walker.conversation(t)),
+      ],
       untranslated: untranslated,
     );
   }

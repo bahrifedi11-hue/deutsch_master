@@ -2277,5 +2277,70 @@
   "leaderboardEmpty": "لا أحد في الترتيب هذا الأسبوع بعد. كن الأول!",
   "leaderboardInvite": "المنافسة أحلى مع الأصدقاء. ادعُ صديقاً وتنافسا هذا الأسبوع!",
   "leaderboardOffline": "لا يوجد اتصال بالإنترنت. الترتيب يحتاج إلى الاتصال.",
-  "leaderboardFailed": "تعذّر تحميل الترتيب. حاول لاحقاً."
+  "leaderboardFailed": "تعذّر تحميل الترتيب. حاول لاحقاً.",
+  "countTopicsOblique": "{count, plural, zero{{count} مواضيع} =1{موضوع واحد} =2{موضوعين} few{{count} مواضيع} many{{count} موضوعاً} other{{count} موضوع}}",
+  "@countTopicsOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "conversationName": "المحادثة",
+  "conversationTitle": "المحادثة {level}",
+  "@conversationTitle": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "conversationDoneOf": "أكملت {done} من {topics}",
+  "@conversationDoneOf": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "topics": {
+        "type": "String"
+      }
+    }
+  },
+  "conversationNext": "الموضوع التالي: {title}",
+  "@conversationNext": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "conversationAllDone": "أكملت كل المواضيع في هذا المستوى",
+  "conversationIntro": "استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. اختر أيّ موضوع تريد.",
+  "conversationDone": "مكتمل",
+  "conversationStepDialogue": "الحوار",
+  "conversationStepPhrases": "الجمل",
+  "conversationStepQuestions": "الأسئلة",
+  "conversationDialogueHint": "استمع إلى الحوار كاملاً، أو اضغط على جملة لتسمعها وحدها.",
+  "conversationPlayAll": "استمع إلى الحوار",
+  "conversationShowTranslation": "إظهار الترجمة",
+  "conversationToPhrases": "إلى الجمل المفيدة",
+  "conversationToQuestions": "إلى الأسئلة",
+  "conversationPhrasesHint": "استمع إلى كل جملة، ثم اضغط على الميكروفون وانطقها.",
+  "conversationQuestionHint": "أجب بصوتك بجملة كاملة. لكل طالب جوابه، والتطبيق يكتب ما سمعه ولا يصحّحه.",
+  "conversationAnswer": "أجب بصوتك",
+  "conversationAnswerAgain": "أجب مرّة أخرى",
+  "conversationSpeakNow": "تكلّم الآن",
+  "conversationHeard": "هذا ما سمعه التطبيق:",
+  "conversationNoMic": "يمكنك أن تجيب بصوتك وتنتقل إلى السؤال التالي من دون الميكروفون.",
+  "conversationFinished": "أحسنت! أكملت موضوع «{title}».",
+  "@conversationFinished": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "conversationBack": "العودة إلى المواضيع",
+  "pronunciationSentenceOnly": "استمع إلى الجملة ثم انطقها.",
+  "pronunciationListenOnlySentence": "يمكنك الآن الاستماع إلى الجملة وتكرارها بصوتك."
 }

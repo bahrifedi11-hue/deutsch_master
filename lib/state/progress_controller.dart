@@ -6,11 +6,13 @@ import 'package:material_ui/material_ui.dart';
 
 import '../content/content_localizer.dart';
 import '../content/content_translations.dart';
+import '../data/conversation_catalog.dart';
 import '../data/course.dart';
 import '../data/exams/exam_catalog.dart';
 import '../data/exercise_keys.dart';
 import '../data/progress_store.dart';
 import '../l10n/l10n.dart';
+import '../models/conversation.dart';
 import '../models/day.dart';
 import '../models/app_language.dart';
 import '../models/exam.dart';
@@ -101,7 +103,7 @@ class ProgressController extends ChangeNotifier {
        _sourceLevels = levels,
        _content = LocalizedContent.source(levels, {
          for (final e in ExamCatalog.all) e.id: e,
-       }),
+       }, ConversationCatalog.all),
        _accountOfferDismissed = store.loadAccountOfferDismissed(),
        _reminderSettings = store.loadReminderSettings(),
        _reminderOfferDismissed = store.loadReminderOfferDismissed() {
@@ -128,6 +130,7 @@ class ProgressController extends ChangeNotifier {
     fill(_bestExamResults, _store.loadBestExamResults());
     fill(_examAttempts, _store.loadLevelExamAttempts());
     fill(_readingResults, _store.loadReadingResults());
+    fill(_conversationsDone, _store.loadConversationsDone());
     fill(_mistakes, _store.loadMistakes());
     fill(_legacyScores, {
       for (final level in _sourceLevels)
@@ -275,6 +278,7 @@ class ProgressController extends ChangeNotifier {
   final Map<String, LevelExamAttempts> _examAttempts = {};
   final Map<String, WordReview> _wordReviews = {};
   final Map<String, ReadingResult> _readingResults = {};
+  final Map<String, String> _conversationsDone = {};
   PlacementResult? _placementResult;
   String? _placementLevel;
   bool _placementSkipped = false;
@@ -541,9 +545,12 @@ class ProgressController extends ChangeNotifier {
     _content = lang == AppLanguage.arabic
         ? LocalizedContent.source(_sourceLevels, {
             for (final e in practice) e.id: e,
-          })
-        : ContentLocalizer(translations)
-              .localize(_sourceLevels, practiceExams: practice);
+          }, ConversationCatalog.all)
+        : ContentLocalizer(translations).localize(
+            _sourceLevels,
+            practiceExams: practice,
+            conversations: ConversationCatalog.all,
+          );
     ExerciseKeys.register(_levels);
     notifyListeners();
   }
@@ -1370,6 +1377,31 @@ class ProgressController extends ChangeNotifier {
     await Future.wait([
       ...saves,
       if (better) _store.saveReadingResults(_readingResults),
+    ]);
+  }
+
+  // ── المحادثة ──────────────────────────────────────────────────────────
+
+  /// مواضيع المحادثة بلغة الشرح.
+  List<ConversationTopic> get conversations => _content.conversations;
+
+  bool isConversationDone(ConversationTopic topic, String levelCode) =>
+      _conversationsDone.containsKey(topic.unitKey(levelCode));
+
+  int conversationsDone(String levelCode) =>
+      conversations.where((t) => isConversationDone(t, levelCode)).length;
+
+  /// كمّل الموضوع في المستوى: نشاط في السلسلة، بلا XP.
+  Future<void> completeConversation(
+    ConversationTopic topic,
+    String levelCode,
+  ) async {
+    _conversationsDone.putIfAbsent(topic.unitKey(levelCode), () => '$today');
+    final saves = _activity(const []);
+    notifyListeners();
+    await Future.wait([
+      ...saves,
+      _store.saveConversationsDone(_conversationsDone),
     ]);
   }
 }

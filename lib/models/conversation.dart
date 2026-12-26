@@ -1,7 +1,7 @@
 import 'lesson.dart';
 
-/// مواضيع قسم المحادثة (التعارف، العائلة، المطعم…). المحتوى جاهز بلا
-/// شاشات توّا (`docs/conversation_section_plan.md`).
+/// مواضيع قسم المحادثة (التعارف، العائلة، المطعم…). الشاشات في
+/// `lib/screens/conversation/`، والخطة في `docs/conversation_section_plan.md`.
 
 /// المستويات اللي عندها محادثات، من الأسهل للأصعب.
 const conversationLevels = ['A1', 'A2', 'B1', 'B2'];
@@ -52,6 +52,9 @@ class ConversationTopic {
   final String titleGerman;
   final String title;
   final List<ConversationUnit> units;
+
+  /// مفتاح الحفظ متاع الوحدة: ما يتبدّلش.
+  String unitKey(String levelCode) => '$id/${levelCode.toLowerCase()}';
 
   ConversationUnit unit(String levelCode) =>
       units.firstWhere((u) => u.levelCode == levelCode);

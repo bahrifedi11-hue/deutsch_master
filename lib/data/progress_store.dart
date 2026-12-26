@@ -27,6 +27,7 @@ class ProgressStore {
   static const _passedLevelsKey = 'progress.passed_level_exams';
   static const _wordReviewsKey = 'vocab.reviews';
   static const _readingResultsKey = 'reading.results';
+  static const _conversationsKey = 'conversations.done_on';
   static const _placementResultKey = 'placement.result';
   static const _placementLevelKey = 'placement.level';
   static const _placementSkippedKey = 'placement.skipped';
@@ -191,6 +192,17 @@ class ProgressStore {
         for (final e in results.entries) e.key: e.value.toJson(),
       });
 
+  // ── المحادثة ──────────────────────────────────────────────────────────
+
+  /// يوم إكمال كل وحدة محادثة، بالمفتاح `<topicId>/<level>`.
+  Map<String, String> loadConversationsDone() => {
+    for (final e in (_readJson(_conversationsKey) ?? const {}).entries)
+      e.key: '${e.value}',
+  };
+
+  Future<void> saveConversationsDone(Map<String, String> days) =>
+      _writeJson(_conversationsKey, days);
+
   // ── تحديد المستوى ─────────────────────────────────────────────────────
 
   /// آخر نتيجة في اختبار تحديد المستوى، ولا null.
@@ -334,6 +346,7 @@ class ProgressStore {
     'completedOn': _completedOnKey,
     'levelStarts': _levelStartedKey,
     'readings': _readingResultsKey,
+    'conversations': _conversationsKey,
     'placement': _placementResultKey,
     'plan': _studyPlanKey,
   };

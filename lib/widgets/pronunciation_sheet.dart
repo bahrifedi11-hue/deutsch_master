@@ -13,19 +13,27 @@ import 'speech_problem.dart';
 /// النطق الممتاز: النسبة اللي من فوقها نقولو «ممتاز».
 const pronunciationGoodPercent = 90;
 
-/// التدرّب على نطق كلمة: يسمعها، ينطقها، ومن بعد ينطق جملة المثال. التعرّف
-/// على الكلام على الهاتف يعطي نسبة ويلوّن الكلمات الغالطة.
+/// التدرّب على نطق كلمة: يسمعها، ينطقها، ومن بعد ينطق جملة المثال؛ ولا جملة
+/// وحدها ([showSentence]). التعرّف على الكلام على الهاتف يعطي نسبة ويلوّن
+/// الكلمات الغالطة.
 class PronunciationSheet extends StatefulWidget {
-  const PronunciationSheet({super.key, required this.word});
+  const PronunciationSheet({super.key, required this.targets});
 
-  final Word word;
+  /// الكلمة وجملة المثال، ولا جملة وحدة.
+  final List<String> targets;
 
   static Future<void> show(BuildContext context, Word word) =>
+      _show(context, [word.display, word.example]);
+
+  static Future<void> showSentence(BuildContext context, String sentence) =>
+      _show(context, [sentence]);
+
+  static Future<void> _show(BuildContext context, List<String> targets) =>
       showModalBottomSheet<void>(
         context: context,
         isScrollControlled: true,
         showDragHandle: true,
-        builder: (_) => PronunciationSheet(word: word),
+        builder: (_) => PronunciationSheet(targets: targets),
       );
 
   @override
@@ -47,7 +55,8 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
   String _heard = '';
   final List<ReadAloudResult?> _results = [null, null];
 
-  List<String> get _targets => [widget.word.display, widget.word.example];
+  List<String> get _targets => widget.targets;
+  bool get _single => _targets.length == 1;
 
   @override
   void initState() {
@@ -132,11 +141,13 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
                   ),
                   const SizedBox(height: 12),
                   Text(
-                    context.l10n.pronunciationListenOnly,
+                    _single
+                        ? context.l10n.pronunciationListenOnlySentence
+                        : context.l10n.pronunciationListenOnly,
                     style: textTheme.bodySmall,
                   ),
                   const SizedBox(height: 8),
-                  Center(child: SpeakButton(text: widget.word.display)),
+                  Center(child: SpeakButton(text: _targets.first)),
                 ],
               },
             ],
@@ -153,7 +164,9 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
     final good = result != null && result.percent >= pronunciationGoodPercent;
     return [
       Text(
-        _stage == 0
+        _single
+            ? context.l10n.pronunciationSentenceOnly
+            : _stage == 0
             ? context.l10n.pronunciationStepWord
             : context.l10n.pronunciationStepSentence,
         style: textTheme.bodyMedium,
@@ -247,9 +260,11 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
               Expanded(
                 child: FilledButton(
                   key: const ValueKey('pronunciation-next'),
-                  onPressed: () => setState(() => _stage++),
+                  onPressed: _single ? _close : () => setState(() => _stage++),
                   child: Text(
-                    _stage == 0
+                    _single
+                        ? context.l10n.close
+                        : _stage == 0
                         ? context.l10n.pronunciationToSentence
                         : context.l10n.result,
                   ),

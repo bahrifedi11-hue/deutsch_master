@@ -94,7 +94,10 @@ void main() {
 
   testWidgets('التعرّف ما يخدمش: يسمع برك', (tester) async {
     useFakeRecognizer(available: false);
-    await pumpHost(tester, PronunciationSheet(word: word));
+    await pumpHost(
+      tester,
+      PronunciationSheet(targets: [word.display, word.example]),
+    );
     expect(
       find.byKey(const ValueKey('pronunciation-unavailable')),
       findsOneWidget,
@@ -106,7 +109,11 @@ void main() {
       tester,
     ) async {
       useSilentRecognizer();
-      await pumpHost(tester, PronunciationSheet(word: word), settle: false);
+      await pumpHost(
+        tester,
+        PronunciationSheet(targets: [word.display, word.example]),
+        settle: false,
+      );
       expect(find.byType(CircularProgressIndicator), findsOneWidget);
 
       await tester.pump(const Duration(seconds: 9));
@@ -128,7 +135,10 @@ void main() {
       tester,
     ) async {
       final silent = useSilentRecognizer(setupHangs: false);
-      await pumpHost(tester, PronunciationSheet(word: word));
+      await pumpHost(
+        tester,
+        PronunciationSheet(targets: [word.display, word.example]),
+      );
       await tapVisible(
         tester,
         find.byKey(const ValueKey('pronunciation-record')),
@@ -155,7 +165,10 @@ void main() {
       tester,
     ) async {
       final fake = useFakeRecognizer(status: SpeechStatus.noPermission);
-      await pumpHost(tester, PronunciationSheet(word: word));
+      await pumpHost(
+        tester,
+        PronunciationSheet(targets: [word.display, word.example]),
+      );
       expect(find.textContaining('الأذونات'), findsOneWidget);
 
       fake.status = SpeechStatus.noGerman;
@@ -183,7 +196,11 @@ void main() {
       stt: SilentRecognizer.new,
       native: FakeNativeSpeech(dialogText: word.display),
     );
-    await pumpHost(tester, PronunciationSheet(word: word), settle: false);
+    await pumpHost(
+      tester,
+      PronunciationSheet(targets: [word.display, word.example]),
+      settle: false,
+    );
     await tester.pump(const Duration(seconds: 11));
     await tester.pumpAndSettle();
     expect(

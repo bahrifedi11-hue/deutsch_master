@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../data/course.dart';
 import '../../l10n/l10n.dart';
+import '../../models/conversation.dart';
 import '../../models/exam.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
@@ -14,6 +15,7 @@ import '../../widgets/dev_tools_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/tab_page.dart';
 import '../../widgets/translation_gate.dart';
+import '../conversation/conversation_list_screen.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
 import '../reading/reading_list_screen.dart';
@@ -192,6 +194,10 @@ class _UnlockedLevel extends StatelessWidget {
             _ReadingsTile(level: level, progress: progress),
             const SizedBox(height: 12),
           ],
+          if (conversationLevels.contains(level.code)) ...[
+            _ConversationTile(levelCode: level.code, progress: progress),
+            const SizedBox(height: 12),
+          ],
         ],
         for (var i = 0; i < lessons.length; i++) ...[
           _LessonTile(
@@ -314,6 +320,68 @@ class _ReadingsTile extends StatelessWidget {
                       ? context.l10n.readingsAfterLessons
                       : context.l10n.readingNoneNew,
                   style: textTheme.bodySmall?.copyWith(
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const Icon(Icons.chevron_right),
+        ],
+      ),
+    );
+  }
+}
+
+/// بطاقة المحادثة: المواضيع المكتملة والموضوع الجاي.
+class _ConversationTile extends StatelessWidget {
+  const _ConversationTile({required this.levelCode, required this.progress});
+
+  final String levelCode;
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    final topics = progress.conversations;
+    final next = topics
+        .where((t) => !progress.isConversationDone(t, levelCode))
+        .firstOrNull;
+    return AppCard(
+      key: ValueKey('conversation-$levelCode'),
+      tone: CardTone.dark,
+      onTap: () => ConversationListScreen.open(context, levelCode),
+      child: Row(
+        children: [
+          const IconBubble(icon: Icons.forum_outlined),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  context.l10n.conversationName,
+                  style: textTheme.titleMedium?.copyWith(
+                    color: AppColors.onDark,
+                  ),
+                ),
+                Text(
+                  context.l10n.conversationDoneOf(
+                    progress.conversationsDone(levelCode),
+                    context.l10n.countTopicsOblique(topics.length),
+                  ),
+                  style: textTheme.bodyMedium?.copyWith(
+                    color: AppColors.onDark,
+                  ),
+                ),
+                Text(
+                  next == null
+                      ? context.l10n.conversationAllDone
+                      : progress.isTranslated(next.id)
+                      ? context.l10n.conversationNext(next.title)
+                      : context.l10n.inTranslation,
+                  style: textTheme.bodySmall?.copyWith(
+                    color: AppColors.rewardOnDark,
                     fontWeight: FontWeight.w700,
                   ),
                 ),

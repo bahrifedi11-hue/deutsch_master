@@ -13,9 +13,9 @@
 			</dict>
 		</array>
 		<key>NSMicrophoneUsageDescription</key>
-		<string>يستعمل التطبيق الميكروفون لتقرأ النصوص والكلمات بصوتك ويقيّم نطقك.</string>
+		<string>يستعمل التطبيق الميكروفون لتقرأ النصوص والكلمات بصوتك وتجيب في المحادثة، ويقيّم نطقك.</string>
 		<key>NSSpeechRecognitionUsageDescription</key>
-		<string>يستعمل التطبيق التعرّف على الكلام ليقارن قراءتك بالنص الألماني.</string>
+		<string>يستعمل التطبيق التعرّف على الكلام ليقارن قراءتك بالنص الألماني ويكتب جوابك في المحادثة.</string>
 		<key>CADisableMinimumFrameDurationOnPhone</key>
 		<true/>
 		<key>CFBundleDevelopmentRegion</key>
