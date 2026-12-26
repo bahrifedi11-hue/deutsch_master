@@ -7,6 +7,7 @@ import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/conversation.dart';
+import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/screens/conversation/conversation_list_screen.dart';
 import 'package:deutsch_master/services/read_aloud.dart';
@@ -343,11 +344,39 @@ void main() {
     }
   });
 
-  test('الإكمال نشاط في السلسلة بلا XP، ويتزامن', () async {
+  test('الإكمال يعطي 20 XP مرّة وحدة لكل مستوى، في الحدّ اليومي', () async {
+    final c = await makeController();
+    await c.completeConversation(_topic, 'A1');
+    expect(c.xpToday, 20);
+    await c.completeConversation(_topic, 'A1');
+    expect(c.xpToday, 20);
+    await c.completeConversation(_topic, 'A2');
+    expect(c.xpToday, 40);
+    for (final t in ConversationCatalog.all) {
+      await c.completeConversation(t, 'B1');
+      await c.completeConversation(t, 'B2');
+    }
+    expect(c.xpToday, Xp.dailyCap);
+  });
+
+  test('XP المحادثة: نفس الموضوع على هاتفين يتحسب مرّة وحدة', () async {
+    final c = await makeController();
+    await c.completeConversation(_topic, 'A1');
+    final core = c.store.exportPart(SyncPart.core);
+    final merged = mergeProgress(
+      SyncPart.core,
+      base: null,
+      local: core,
+      remote: core,
+    );
+    await c.applySynced(SyncPart.core, merged);
+    expect(c.xpToday, 20);
+  });
+
+  test('الإكمال نشاط في السلسلة، ويتزامن', () async {
     final c = await makeController();
     await c.completeConversation(_topic, 'A1');
     expect(c.streak, 1);
-    expect(c.store.loadMotivation().xpKeys, isEmpty);
 
     final local = c.store.exportPart(SyncPart.core);
     expect(local['conversations'], {'conv-introductions/a1': '2026-12-03'});

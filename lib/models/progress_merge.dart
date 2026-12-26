@@ -293,6 +293,7 @@ int _xpOf(String key) => switch (key.split(':').first) {
   'exam' => Xp.levelExam,
   'review' => Xp.review,
   'reading' => Xp.reading,
+  'conversation' => Xp.conversation,
   _ => 0,
 };
 

@@ -19,6 +19,7 @@ abstract final class Xp {
   static const levelExam = 100;
   static const review = 15;
   static const reading = 40;
+  static const conversation = 20;
 
   /// أقصى XP في النهار.
   static const dailyCap = 300;

@@ -1391,13 +1391,16 @@ class ProgressController extends ChangeNotifier {
   int conversationsDone(String levelCode) =>
       conversations.where((t) => isConversationDone(t, levelCode)).length;
 
-  /// كمّل الموضوع في المستوى: نشاط في السلسلة، بلا XP.
+  /// كمّل الموضوع في المستوى: نشاط في السلسلة، و[Xp.conversation] مرّة
+  /// وحدة لكل موضوع في كل مستوى.
   Future<void> completeConversation(
     ConversationTopic topic,
     String levelCode,
   ) async {
     _conversationsDone.putIfAbsent(topic.unitKey(levelCode), () => '$today');
-    final saves = _activity(const []);
+    final saves = _activity([
+      ('conversation:${topic.unitKey(levelCode)}', Xp.conversation),
+    ]);
     notifyListeners();
     await Future.wait([
       ...saves,
