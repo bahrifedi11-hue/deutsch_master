@@ -155,6 +155,7 @@ void main() {
       await _next(tester, i == last ? arL10n.finish : arL10n.next);
     }
     expect(_key('conversation-finished'), findsOneWidget);
+    expect(find.text('+20 XP'), findsOneWidget);
     expect(c.isConversationDone(_topic, 'A1'), isTrue);
     expect(c.isConversationDone(_topic, 'A2'), isFalse);
     expect(c.store.loadConversationsDone(), {
@@ -165,6 +166,62 @@ void main() {
     await _scrollUp(tester);
     expect(find.text('أكملت 1 من 12 موضوعاً'), findsOneWidget);
     expect(find.text(arL10n.conversationDone), findsOneWidget);
+  });
+
+  Future<void> finishTopic(WidgetTester tester) async {
+    await tapVisible(tester, _key('conversation-step-questions'));
+    for (var i = 1; i < _unit.questions.length; i++) {
+      await _next(tester, arL10n.next);
+    }
+    await _next(tester, arL10n.finish);
+  }
+
+  testWidgets('النهاية: «الموضوع التالي» يفتحو، و«رجوع» للقائمة', (
+    tester,
+  ) async {
+    final c = await pumpApp(tester);
+    // الثاني مكتمل: الجاي هو الثالث.
+    await c.completeConversation(ConversationCatalog.all[1], 'A1');
+    await _openList(tester);
+    await _openTopic(tester);
+    await finishTopic(tester);
+    final third = ConversationCatalog.all[2];
+    expect(find.text(arL10n.conversationNext(third.title)), findsOneWidget);
+    await tapVisible(tester, _key('conversation-next-topic'));
+    expect(_key('conversation-finished'), findsNothing);
+    expect(_key('conversation-dialogue'), findsOneWidget);
+    expect(
+      find.text(third.unit('A1').dialogue.first.german),
+      findsOneWidget,
+    );
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    expect(find.byType(ConversationListScreen), findsOneWidget);
+  });
+
+  testWidgets('النهاية: آخر موضوع يرجع لأوّل واحد ناقص', (tester) async {
+    await pumpApp(tester);
+    await _openList(tester);
+    await _openTopic(tester, ConversationCatalog.all.last.id);
+    await finishTopic(tester);
+    expect(find.text(arL10n.conversationNext(_topic.title)), findsOneWidget);
+  });
+
+  testWidgets('النهاية: الكل مكتمل ومعاودة، بلا XP وبلا موضوع جاي', (
+    tester,
+  ) async {
+    final c = await pumpApp(tester);
+    for (final t in ConversationCatalog.all) {
+      await c.completeConversation(t, 'A1');
+    }
+    await _openList(tester);
+    await _openTopic(tester);
+    await finishTopic(tester);
+    expect(_key('conversation-xp'), findsNothing);
+    expect(_key('conversation-next-topic'), findsNothing);
+    expect(find.text(arL10n.conversationAllDone), findsOneWidget);
+    await _next(tester, arL10n.conversationBack);
+    expect(find.byType(ConversationListScreen), findsOneWidget);
   });
 
   testWidgets('جواب السؤال يقعد كي يرجع ليه', (tester) async {

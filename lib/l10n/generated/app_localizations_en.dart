@@ -2578,6 +2578,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String conversationXp(int xp) {
+    return '+$xp XP';
+  }
+
+  @override
   String get conversationBack => 'Back to the topics';
 
   @override

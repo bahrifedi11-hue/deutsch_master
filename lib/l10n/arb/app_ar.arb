@@ -2340,6 +2340,15 @@
       }
     }
   },
+  "conversationXp": "+{xp} XP",
+  "@conversationXp": {
+    "description": "يتعرض LTR: الرقم وXP برك.",
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
   "conversationBack": "العودة إلى المواضيع",
   "pronunciationSentenceOnly": "استمع إلى الجملة ثم انطقها.",
   "pronunciationListenOnlySentence": "يمكنك الآن الاستماع إلى الجملة وتكرارها بصوتك."

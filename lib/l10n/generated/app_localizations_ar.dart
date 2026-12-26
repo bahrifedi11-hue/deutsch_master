@@ -2635,6 +2635,11 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String conversationXp(int xp) {
+    return '+$xp XP';
+  }
+
+  @override
   String get conversationBack => 'العودة إلى المواضيع';
 
   @override

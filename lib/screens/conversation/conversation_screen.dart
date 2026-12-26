@@ -43,6 +43,21 @@ class ConversationScreen extends StatefulWidget {
     );
   }
 
+  /// الموضوع الجاي في بلاصة هذا: «رجوع» يرجّع للقائمة ديما.
+  static void replaceWith(
+    BuildContext context,
+    ConversationTopic topic,
+    String levelCode,
+  ) {
+    if (!ensureTranslated(context, topic.id)) return;
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) =>
+            ConversationScreen(topicId: topic.id, levelCode: levelCode),
+      ),
+    );
+  }
+
   @override
   State<ConversationScreen> createState() => _ConversationScreenState();
 }
@@ -51,6 +66,9 @@ class _ConversationScreenState extends State<ConversationScreen> {
   _Step _step = _Step.dialogue;
   int _question = 0;
   bool _finished = false;
+
+  /// XP اللي خذاهم بالحق: 0 كي يعاود الموضوع ولا وصل للحدّ اليومي.
+  int _earnedXp = 0;
 
   /// اللي سمعو التطبيق في كل سؤال (ما يتحفظش: يتمسح مع الشاشة).
   final Map<int, String> _answers = {};
@@ -61,9 +79,15 @@ class _ConversationScreenState extends State<ConversationScreen> {
   });
 
   Future<void> _finish(ConversationTopic topic) async {
-    setState(() => _finished = true);
-    await ProgressScope.of(context)
-        .completeConversation(topic, widget.levelCode);
+    final progress = ProgressScope.of(context);
+    final before = progress.xpToday;
+    // الـ XP يتزاد في الحين، والانتظار للحفظ برك.
+    final saved = progress.completeConversation(topic, widget.levelCode);
+    setState(() {
+      _finished = true;
+      _earnedXp = progress.xpToday - before;
+    });
+    await saved;
   }
 
   @override
@@ -83,7 +107,11 @@ class _ConversationScreenState extends State<ConversationScreen> {
         ],
       ),
       body: _finished
-          ? _Finished(topic: topic)
+          ? _Finished(
+              topic: topic,
+              levelCode: widget.levelCode,
+              earnedXp: _earnedXp,
+            )
           : Column(
               children: [
                 _StepBar(current: _step, onSelect: _go),
@@ -271,14 +299,39 @@ class _PhraseCard extends StatelessWidget {
   }
 }
 
-/// آخر الموضوع: ذهبي مع ✓.
+/// آخر الموضوع: ذهبي مع ✓، الـ XP، والموضوع الجاي.
 class _Finished extends StatelessWidget {
-  const _Finished({required this.topic});
+  const _Finished({
+    required this.topic,
+    required this.levelCode,
+    required this.earnedXp,
+  });
 
   final ConversationTopic topic;
+  final String levelCode;
+  final int earnedXp;
+
+  /// أوّل موضوع ما كملش بعد هذا في القائمة (ومن بعد من أوّلها)، ومترجم.
+  ConversationTopic? _next(ProgressController progress) {
+    final topics = progress.conversations;
+    final at = topics.indexWhere((t) => t.id == topic.id);
+    return [...topics.skip(at + 1), ...topics.take(at)]
+        .where(
+          (t) =>
+              !progress.isConversationDone(t, levelCode) &&
+              progress.isTranslated(t.id),
+        )
+        .firstOrNull;
+  }
 
   @override
   Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final textTheme = Theme.of(context).textTheme;
+    final progress = ProgressScope.of(context);
+    final next = _next(progress);
+    final allDone =
+        progress.conversationsDone(levelCode) == progress.conversations.length;
     return SafeArea(
       child: Padding(
         padding: const EdgeInsets.all(20),
@@ -298,20 +351,57 @@ class _Finished extends StatelessWidget {
                       ),
                       const SizedBox(height: 20),
                       Text(
-                        context.l10n.conversationFinished(topic.title),
+                        l10n.conversationFinished(topic.title),
                         key: const ValueKey('conversation-finished'),
                         textAlign: TextAlign.center,
-                        style: Theme.of(context).textTheme.titleLarge,
+                        style: textTheme.titleLarge,
                       ),
+                      if (earnedXp > 0) ...[
+                        const SizedBox(height: 12),
+                        Text(
+                          l10n.conversationXp(earnedXp),
+                          key: const ValueKey('conversation-xp'),
+                          textDirection: TextDirection.ltr,
+                          style: textTheme.headlineSmall?.copyWith(
+                            color: AppColors.reward,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ],
+                      if (allDone) ...[
+                        const SizedBox(height: 12),
+                        Text(
+                          l10n.conversationAllDone,
+                          textAlign: TextAlign.center,
+                          style: textTheme.bodyMedium,
+                        ),
+                      ],
                     ],
                   ),
                 ),
               ),
             ),
-            StepButton(
-              label: context.l10n.conversationBack,
-              onPressed: () => Navigator.of(context).pop(),
-            ),
+            if (next == null)
+              StepButton(
+                label: l10n.conversationBack,
+                onPressed: () => Navigator.of(context).pop(),
+              )
+            else ...[
+              StepButton(
+                key: const ValueKey('conversation-next-topic'),
+                label: l10n.conversationNext(next.title),
+                onPressed: () => ConversationScreen.replaceWith(
+                  context,
+                  next,
+                  levelCode,
+                ),
+              ),
+              const SizedBox(height: 8),
+              TextButton(
+                onPressed: () => Navigator.of(context).pop(),
+                child: Text(l10n.conversationBack, textAlign: TextAlign.center),
+              ),
+            ],
           ],
         ),
       ),

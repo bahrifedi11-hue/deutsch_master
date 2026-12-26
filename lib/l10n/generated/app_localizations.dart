@@ -3902,6 +3902,12 @@ abstract class AppLocalizations {
   /// **'أحسنت! أكملت موضوع «{title}».'**
   String conversationFinished(String title);
 
+  /// يتعرض LTR: الرقم وXP برك.
+  ///
+  /// In ar, this message translates to:
+  /// **'+{xp} XP'**
+  String conversationXp(int xp);
+
   /// No description provided for @conversationBack.
   ///
   /// In ar, this message translates to:

@@ -202,7 +202,7 @@ class StepButton extends StatelessWidget {
       return FilledButton(
         onPressed: onPressed,
         style: style,
-        child: Text(label),
+        child: Text(label, textAlign: TextAlign.center),
       );
     }
     return FilledButton.icon(
