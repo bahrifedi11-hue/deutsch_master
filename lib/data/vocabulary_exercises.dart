@@ -114,6 +114,32 @@ abstract final class VocabularyExercises {
     ];
   }
 
+  /// سؤال تحدّي على كلمة: [kind] هو `translate` ولا `meaning` ولا
+  /// `plural`، والخيارات الغالطة [wrong] مختارة قبل (`ChallengeCatalog`): في
+  /// `meaning` مفاتيح كلمات من الدرس (يتعرض معناها)، وفي البقية الخيارات
+  /// بنصّها.
+  static Exercise challenge(
+    Lesson lesson, {
+    required String wordKey,
+    required String kind,
+    required List<String> wrong,
+    required AppLocalizations l10n,
+  }) {
+    Word word(String key) => lesson.words.firstWhere((w) => w.key == key);
+    final k = _Kind.values.firstWhere((k) => k.key == kind);
+    return _build(
+      l10n,
+      lesson,
+      word(wordKey),
+      k,
+      Random(0),
+      explain: true,
+      wrong: k == _Kind.meaningToArabic
+          ? [for (final key in wrong) word(key).meaning]
+          : wrong,
+    );
+  }
+
   // ── التوليد ──────────────────────────────────────────────────────────
 
   /// hash ثابت (String.hashCode موش مضمون يبقى نفسو).
@@ -127,6 +153,7 @@ abstract final class VocabularyExercises {
     _Kind kind,
     Random random, {
     required bool explain,
+    List<String>? wrong,
   }) {
     // الأداة والجمع للأسماء برك: البقية ياخذو المعنى.
     var k = kind;
@@ -140,22 +167,18 @@ abstract final class VocabularyExercises {
         prompt: l10n.vocabMeaningPrompt,
         german: w.display,
         answer: w.meaning,
-        distractors: _pick(
-          [for (final o in lesson.words) o.meaning],
-          w.meaning,
-          random,
-        ),
+        distractors:
+            wrong ??
+            _pick([for (final o in lesson.words) o.meaning], w.meaning, random),
         explanation: e,
         topic: w.key,
       ),
       _Kind.meaningToGerman => MultipleChoiceExercise(
         prompt: l10n.vocabTranslatePrompt(w.meaning),
         answer: w.display,
-        distractors: _pick(
-          [for (final o in lesson.words) o.display],
-          w.display,
-          random,
-        ),
+        distractors:
+            wrong ??
+            _pick([for (final o in lesson.words) o.display], w.display, random),
         optionsAreGerman: true,
         explanation: e,
         topic: w.key,
@@ -176,7 +199,7 @@ abstract final class VocabularyExercises {
         prompt: l10n.vocabPluralPrompt,
         german: w.display,
         answer: w.pluralDisplay!,
-        distractors: _wrongPlurals(w, random),
+        distractors: wrong ?? _wrongPlurals(w, random),
         optionsAreGerman: true,
         explanation: e,
         topic: w.key,
