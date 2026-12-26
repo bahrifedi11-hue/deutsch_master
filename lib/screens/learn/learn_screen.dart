@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../data/course.dart';
 import '../../l10n/l10n.dart';
+import '../../models/challenge.dart';
 import '../../models/conversation.dart';
 import '../../models/exam.dart';
 import '../../models/lesson.dart';
@@ -15,6 +16,7 @@ import '../../widgets/dev_tools_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/tab_page.dart';
 import '../../widgets/translation_gate.dart';
+import '../challenge/challenge_screen.dart';
 import '../conversation/conversation_list_screen.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
@@ -198,6 +200,10 @@ class _UnlockedLevel extends StatelessWidget {
             _ConversationTile(levelCode: level.code, progress: progress),
             const SizedBox(height: 12),
           ],
+          if (challengeLevels.contains(level.code)) ...[
+            _ChallengeTile(level: level, progress: progress),
+            const SizedBox(height: 12),
+          ],
         ],
         for (var i = 0; i < lessons.length; i++) ...[
           _LessonTile(
@@ -334,6 +340,73 @@ class _ReadingsTile extends StatelessWidget {
 }
 
 /// بطاقة المحادثة: المواضيع المكتملة والموضوع الجاي.
+class _ChallengeTile extends StatelessWidget {
+  const _ChallengeTile({required this.level, required this.progress});
+
+  final LevelDefinition level;
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final textTheme = Theme.of(context).textTheme;
+    final open = progress.openChallengeSets(level.code).isNotEmpty;
+    final best = progress.bestChallenge(level.code);
+    return AppCard(
+      key: ValueKey('challenge-${level.code}'),
+      tone: open ? CardTone.dark : CardTone.locked,
+      onTap: open ? () => ChallengeScreen.open(context, level.code) : null,
+      child: Row(
+        children: [
+          IconBubble(
+            icon: open ? Icons.timer_outlined : Icons.lock_outline,
+            background: open ? AppColors.gold : AppColors.neutralGray,
+            foreground: open ? AppColors.black : AppColors.locked,
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  l10n.challengeName,
+                  style: textTheme.titleMedium?.copyWith(
+                    color: open ? AppColors.onDark : AppColors.locked,
+                  ),
+                ),
+                Text(
+                  open
+                      ? l10n.challengeSummary(
+                          l10n.countQuestions(challengeQuestionCount),
+                          l10n.countSeconds(challengeQuestionTime.inSeconds),
+                        )
+                      : l10n.challengeLocked(
+                          l10n.countLessonsOblique(
+                            challengeQuarterEnd(level.lessons.length, 1),
+                          ),
+                        ),
+                  style: textTheme.bodyMedium?.copyWith(
+                    color: open ? AppColors.onDark : AppColors.locked,
+                  ),
+                ),
+                if (open && best != null)
+                  Text(
+                    l10n.challengeBest(best.points, challengeMaxPoints),
+                    style: textTheme.bodySmall?.copyWith(
+                      color: AppColors.rewardOnDark,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+              ],
+            ),
+          ),
+          if (open) const Icon(Icons.chevron_right),
+        ],
+      ),
+    );
+  }
+}
+
 class _ConversationTile extends StatelessWidget {
   const _ConversationTile({required this.levelCode, required this.progress});
 

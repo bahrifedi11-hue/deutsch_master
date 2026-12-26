@@ -2648,4 +2648,87 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get pronunciationListenOnlySentence =>
       'يمكنك الآن الاستماع إلى الجملة وتكرارها بصوتك.';
+
+  @override
+  String get challengeName => 'التحدّي ضدّ الوقت';
+
+  @override
+  String challengeSummary(String questions, String seconds) {
+    return '$questions، $seconds لكل سؤال';
+  }
+
+  @override
+  String challengeLocked(String lessons) {
+    return 'يُفتح بعد إكمال $lessons من هذا المستوى';
+  }
+
+  @override
+  String challengeBest(int points, int max) {
+    return 'أفضل نتيجة: $points/$max';
+  }
+
+  @override
+  String challengeRuleSource(String questions) {
+    return '$questions من الدروس التي أكملتها.';
+  }
+
+  @override
+  String challengeRuleTime(String seconds) {
+    return '$seconds لكل سؤال. إذا انتهى الوقت، يأتي السؤال التالي.';
+  }
+
+  @override
+  String challengeRulePoints(int count) {
+    return '10 نقاط لكل إجابة صحيحة، وحتى 20 نقطة إضافية للسرعة إذا أصبت في $count على الأقل.';
+  }
+
+  @override
+  String challengeRuleXp(int cap, int xp) {
+    return 'تكسب من التحدّيات حتى $cap XP في اليوم. اليوم: $xp/$cap';
+  }
+
+  @override
+  String get challengeStart => 'ابدأ التحدّي';
+
+  @override
+  String get challengeNewBest => 'أفضل نتيجة جديدة!';
+
+  @override
+  String challengeCorrect(int correct, int total) {
+    return 'الإجابات الصحيحة: $correct/$total';
+  }
+
+  @override
+  String challengeTime(String seconds) {
+    return 'الوقت: $seconds';
+  }
+
+  @override
+  String challengeSpeed(int points) {
+    return 'نقاط السرعة: $points';
+  }
+
+  @override
+  String challengeXpCapped(int cap) {
+    return 'وصلت اليوم إلى حدّ التحدّيات: $cap XP. يمكنك اللعب بلا XP.';
+  }
+
+  @override
+  String get challengeWrongAnswers => 'الإجابات الخاطئة';
+
+  @override
+  String get challengeAllCorrect => 'كل إجاباتك صحيحة. أحسنت!';
+
+  @override
+  String get challengeNoAnswer => 'لم تُجب: انتهى الوقت';
+
+  @override
+  String get challengeAgain => 'العب مرّة أخرى';
+
+  @override
+  String get challengeExitQuestion => 'الخروج من التحدّي؟';
+
+  @override
+  String get challengeExitMessage =>
+      'لن تُحسب نتيجتك في هذا التحدّي. الوقت ما زال يمرّ.';
 }

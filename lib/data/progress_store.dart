@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../models/challenge.dart';
 import '../models/exam.dart';
 import '../models/motivation.dart';
 import '../models/placement.dart';
@@ -28,6 +29,7 @@ class ProgressStore {
   static const _wordReviewsKey = 'vocab.reviews';
   static const _readingResultsKey = 'reading.results';
   static const _conversationsKey = 'conversations.done_on';
+  static const _challengesKey = 'challenges.best';
   static const _placementResultKey = 'placement.result';
   static const _placementLevelKey = 'placement.level';
   static const _placementSkippedKey = 'placement.skipped';
@@ -202,6 +204,27 @@ class ProgressStore {
 
   Future<void> saveConversationsDone(Map<String, String> days) =>
       _writeJson(_conversationsKey, days);
+
+  // ── التحدّي ضدّ الوقت (على الهاتف هذا برك، ما يتزامنش) ──────────────────
+
+  /// أحسن نتيجة في كل مجموعة أسئلة، حسب الـ id.
+  Map<String, ChallengeResult> loadChallengeResults() {
+    final results = <String, ChallengeResult>{};
+    (_readJson(_challengesKey) ?? const {}).forEach((id, json) {
+      try {
+        results[id] = ChallengeResult.fromJson((json! as Map).cast());
+      } on Object {
+        // بيانات مكسورة: نتجاهلوها.
+      }
+    });
+    return results;
+  }
+
+  Future<void> saveChallengeResults(Map<String, ChallengeResult> results) =>
+      _prefs.setString(
+        _challengesKey,
+        jsonEncode({for (final e in results.entries) e.key: e.value.toJson()}),
+      );
 
   // ── تحديد المستوى ─────────────────────────────────────────────────────
 

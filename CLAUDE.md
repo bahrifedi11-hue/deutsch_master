@@ -87,7 +87,15 @@
 - الترجمة كيف الدروس (`assets/content/<lang>/conv-<topic>.json`، `ContentWalker.conversation`)، كاملة بالفرنسية والإنجليزية. `ContentLocalizer` يترجمها في `ProgressController.conversations`؛ الموضوع الناقص «قيد الترجمة». `test/conversation_content_test.dart` يتثبّت اللي كل موضوع كامل في كل مستوى ولغة وحتى جملة ما تتعاود.
 - الشاشات في `lib/screens/conversation/`: بطاقة سوداء في «تعلّم» لكل مستوى مفتوح من A1 لـB2 ← `ConversationListScreen` (الـ12 موضوع مفتوحين بأيّ ترتيب) ← `ConversationScreen`: الحوار (`DialogueView`: فقاعات بيضاء وسوداء، يتسمع كامل بصوتين ولا جملة بجملة، والترجمة تتخبّى)، الجمل (صوت و`PronunciationSheet.showSentence`)، الأسئلة (`QuestionView`: يجاوب بصوتو والتطبيق يكتب اللي سمعو **بلا تصحيح**؛ الجواب ما يتحفظش، والميكروفون موش لازم باش يكمّل) ← النهاية «أحسنت!» (`_Finished`): الـXP اللي خذاهم بالحق (ما يظهرش كي يعاود الموضوع ولا وصل للحدّ اليومي)، و«الموضوع التالي» (أوّل واحد ناقص بعد هذا، يفتح في بلاصتو)، والعودة للقائمة.
 - الإكمال (`completeConversation`، `conversations.done_on`، المفتاح `ConversationTopic.unitKey` = `conv-family/a1`) يتزامن ويتحسب نشاط في السلسلة، ويعطي 20 XP مرّة وحدة لكل موضوع في كل مستوى (`Xp.conversation`). `test/conversation_screen_test.dart`.
-- المجموعات والتحدّيات: خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة بـ4 خيارات من نفس النوع، على أرباع المستوى، و30 XP في النهار على الأكثر). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
+- المجموعات والمعارك بين الطلبة: خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة بـ4 خيارات من نفس النوع، على أرباع المستوى، و30 XP في النهار على الأكثر). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
+
+### التحدّي ضدّ الوقت
+
+- بلا إنترنت وبلا Firestore، من A1 لـB2: بطاقة سوداء بأيقونة ذهبية في «تعلّم» تحت المحادثة ← `ChallengeScreen` (`lib/screens/challenge/challenge_screen.dart`): القواعد ← 10 أسئلة، 15 ثانية لكل واحد (ضغطة وحدة هي الجواب، بلا تصحيح وسط اللعب) ← النتيجة، والأجوبة الغالطة بالتفسير، و«العب مرّة أخرى». هو الأساس متاع المعارك بين الطلبة.
+- **الأسئلة** (`ChallengeCatalog` في `lib/data/challenge_catalog.dart`، الملفات في `lib/data/challenges/`): 80 مجموعة `a1-battle-01` … `b2-battle-20` (ما تتبدّلش)، 20 لكل مستوى، 5 لكل ربع من دروسو، و7 قواعد و3 كلمات في كل وحدة. الملف فيه مفتاح التمرين (`exerciseKey`) والخيارات المزيودة برك: خيار رابع لتمارين القواعد، والثلاثة الغالطين للكلمات (من نفس الدرس ونفس النوع)؛ البقية (النص، الترجمة، التفسير) تجي من الدرس. الخيارات المزيودة بالألماني، فما تحتاجش ترجمة. ما فماش أسئلة من اختبارات الدروس ولا الامتحانات الشاملة (`test/challenge_content_test.dart`). بعد أي تبديل: `flutter test tool/battle_questions_test.dart` يكتب `docs/battle_questions.md` للمراجعة. `ChallengeQuestion.options` بترتيب ثابت في كل هاتف ولغة (المعارك تبعث أرقام)؛ الشاشة تخلّطهم.
+- **الفتح**: المجموعة تتلعب كي دروس ربعها الكل كملت (`openChallengeSets`)؛ مستوى قبل نتيجة تحديد المستوى ولا وضع المطوّر: الكل. المجموعات الجديدة قبل اللي تلعبت.
+- **النقاط** (`lib/models/challenge.dart`، 120 على الأكثر): 10 لكل صحيح، ومع 6 صحاح على الأقل +20 في 60 ثانية و+10 حتى 100. **XP** (`challengeXp`): 10 مع 6 صحاح، 5 مع 3، و`Xp.challengeDailyCap` = 30 في النهار داخل حدّ 300. المفتاح `challenge:<اليوم>:<الرقم>:<XP>` (الدمج يقرا منو القيمة).
+- أحسن نتيجة (`challenges.best`) على الهاتف هذا برك: ما تتزامنش. الأجوبة ما تدخلش في الدفتر ولا في تقرير المهارات (الوقت الضيّق موش قياس)، أما التحدّي يتحسب نشاط في السلسلة.
 
 ### القراءة
 
@@ -183,6 +191,7 @@ lib/
   data/lessons/             محتوى كل درس (ملف لكل درس): تمارين، اختبار، دعم، كلمات
   data/words/               كلمات كل درس
   data/conversations/       مواضيع المحادثة (القائمة في conversation_catalog.dart)
+  data/challenges/          أسئلة التحدّي ضدّ الوقت (challenge_catalog.dart)
   data/lesson_exercises.dart، vocabulary_exercises.dart  تمارين كل جزء (التعلّم، الاختبار، الدعم)
   data/exams/               ExamCatalog + محتوى كل امتحان تدريبي، والامتحانات الشاملة (ملف لكل امتحان)
   services/speaker.dart     Speaker (واجهة) + TtsSpeaker فوق flutter_tts
@@ -191,7 +200,7 @@ lib/
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
     main_shell.dart         AppNavBar بـ4 تبويبات + IndexedStack
-    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/
+    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/ challenge/
     lesson/                 lesson_screen (صفحة الدرس بمراحلو)، study_screen (شرح/كلمات/دعم)، quiz_screen
     vocabulary/             قائمة كلمات المستوى والمراجعة بالبطاقات
     reading/                قائمة نصوص المستوى وشاشة النص (سماع، فهم، قراءة بالصوت)

@@ -2592,4 +2592,87 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get pronunciationListenOnlySentence =>
       'You can still listen to the sentence and repeat it out loud.';
+
+  @override
+  String get challengeName => 'Race against the clock';
+
+  @override
+  String challengeSummary(String questions, String seconds) {
+    return '$questions, $seconds each';
+  }
+
+  @override
+  String challengeLocked(String lessons) {
+    return 'Opens after $lessons of this level';
+  }
+
+  @override
+  String challengeBest(int points, int max) {
+    return 'Best score: $points/$max';
+  }
+
+  @override
+  String challengeRuleSource(String questions) {
+    return '$questions from the lessons you have finished.';
+  }
+
+  @override
+  String challengeRuleTime(String seconds) {
+    return '$seconds per question. When the time is up, the next question comes.';
+  }
+
+  @override
+  String challengeRulePoints(int count) {
+    return '10 points for each correct answer, and up to 20 extra points for speed from $count correct answers.';
+  }
+
+  @override
+  String challengeRuleXp(int cap, int xp) {
+    return 'Challenges give up to $cap XP a day. Today: $xp/$cap';
+  }
+
+  @override
+  String get challengeStart => 'Start the challenge';
+
+  @override
+  String get challengeNewBest => 'New best score!';
+
+  @override
+  String challengeCorrect(int correct, int total) {
+    return 'Correct answers: $correct/$total';
+  }
+
+  @override
+  String challengeTime(String seconds) {
+    return 'Time: $seconds';
+  }
+
+  @override
+  String challengeSpeed(int points) {
+    return 'Speed points: $points';
+  }
+
+  @override
+  String challengeXpCapped(int cap) {
+    return 'You have reached today’s challenge limit: $cap XP. You can keep playing without XP.';
+  }
+
+  @override
+  String get challengeWrongAnswers => 'Wrong answers';
+
+  @override
+  String get challengeAllCorrect => 'All your answers are correct. Well done!';
+
+  @override
+  String get challengeNoAnswer => 'No answer: time ran out';
+
+  @override
+  String get challengeAgain => 'Play again';
+
+  @override
+  String get challengeExitQuestion => 'Leave the challenge?';
+
+  @override
+  String get challengeExitMessage =>
+      'Your score will not count. The clock is still running.';
 }

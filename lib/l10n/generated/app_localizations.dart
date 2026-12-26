@@ -3925,6 +3925,126 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'يمكنك الآن الاستماع إلى الجملة وتكرارها بصوتك.'**
   String get pronunciationListenOnlySentence;
+
+  /// No description provided for @challengeName.
+  ///
+  /// In ar, this message translates to:
+  /// **'التحدّي ضدّ الوقت'**
+  String get challengeName;
+
+  /// No description provided for @challengeSummary.
+  ///
+  /// In ar, this message translates to:
+  /// **'{questions}، {seconds} لكل سؤال'**
+  String challengeSummary(String questions, String seconds);
+
+  /// No description provided for @challengeLocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح بعد إكمال {lessons} من هذا المستوى'**
+  String challengeLocked(String lessons);
+
+  /// No description provided for @challengeBest.
+  ///
+  /// In ar, this message translates to:
+  /// **'أفضل نتيجة: {points}/{max}'**
+  String challengeBest(int points, int max);
+
+  /// No description provided for @challengeRuleSource.
+  ///
+  /// In ar, this message translates to:
+  /// **'{questions} من الدروس التي أكملتها.'**
+  String challengeRuleSource(String questions);
+
+  /// No description provided for @challengeRuleTime.
+  ///
+  /// In ar, this message translates to:
+  /// **'{seconds} لكل سؤال. إذا انتهى الوقت، يأتي السؤال التالي.'**
+  String challengeRuleTime(String seconds);
+
+  /// No description provided for @challengeRulePoints.
+  ///
+  /// In ar, this message translates to:
+  /// **'10 نقاط لكل إجابة صحيحة، وحتى 20 نقطة إضافية للسرعة إذا أصبت في {count} على الأقل.'**
+  String challengeRulePoints(int count);
+
+  /// No description provided for @challengeRuleXp.
+  ///
+  /// In ar, this message translates to:
+  /// **'تكسب من التحدّيات حتى {cap} XP في اليوم. اليوم: {xp}/{cap}'**
+  String challengeRuleXp(int cap, int xp);
+
+  /// No description provided for @challengeStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ التحدّي'**
+  String get challengeStart;
+
+  /// No description provided for @challengeNewBest.
+  ///
+  /// In ar, this message translates to:
+  /// **'أفضل نتيجة جديدة!'**
+  String get challengeNewBest;
+
+  /// No description provided for @challengeCorrect.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإجابات الصحيحة: {correct}/{total}'**
+  String challengeCorrect(int correct, int total);
+
+  /// No description provided for @challengeTime.
+  ///
+  /// In ar, this message translates to:
+  /// **'الوقت: {seconds}'**
+  String challengeTime(String seconds);
+
+  /// No description provided for @challengeSpeed.
+  ///
+  /// In ar, this message translates to:
+  /// **'نقاط السرعة: {points}'**
+  String challengeSpeed(int points);
+
+  /// No description provided for @challengeXpCapped.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصلت اليوم إلى حدّ التحدّيات: {cap} XP. يمكنك اللعب بلا XP.'**
+  String challengeXpCapped(int cap);
+
+  /// No description provided for @challengeWrongAnswers.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإجابات الخاطئة'**
+  String get challengeWrongAnswers;
+
+  /// No description provided for @challengeAllCorrect.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل إجاباتك صحيحة. أحسنت!'**
+  String get challengeAllCorrect;
+
+  /// No description provided for @challengeNoAnswer.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تُجب: انتهى الوقت'**
+  String get challengeNoAnswer;
+
+  /// No description provided for @challengeAgain.
+  ///
+  /// In ar, this message translates to:
+  /// **'العب مرّة أخرى'**
+  String get challengeAgain;
+
+  /// No description provided for @challengeExitQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخروج من التحدّي؟'**
+  String get challengeExitQuestion;
+
+  /// No description provided for @challengeExitMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'لن تُحسب نتيجتك في هذا التحدّي. الوقت ما زال يمرّ.'**
+  String get challengeExitMessage;
 }
 
 class _AppLocalizationsDelegate

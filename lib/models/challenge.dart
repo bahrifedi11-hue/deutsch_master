@@ -5,6 +5,7 @@ library;
 
 import 'day.dart';
 import 'exercise.dart';
+import 'motivation.dart' show Xp;
 
 /// المستويات اللي عندها تحدّيات.
 const challengeLevels = ['A1', 'A2', 'B1', 'B2'];
@@ -34,6 +35,14 @@ int challengeSpeedBonus({required int correct, required Duration elapsed}) {
   if (elapsed <= const Duration(seconds: 100)) return 10;
   return 0;
 }
+
+/// XP التحدّي: 10 مع 6 أجوبة صحيحة على الأقل، 5 مع 3 على الأقل. أقلّ من هكا
+/// ينجم يجي بالضغط العشوائي: 0.
+int challengeXp(int correct) => correct >= challengeSpeedMinCorrect
+    ? Xp.challengeWon
+    : correct >= 3
+    ? Xp.challengeTried
+    : 0;
 
 /// عدد الدروس الأولى اللي يلزم تكمل باش يتفتح الربع [quarter] (من 1).
 int challengeQuarterEnd(int lessonCount, int quarter) =>

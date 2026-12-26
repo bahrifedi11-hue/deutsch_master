@@ -2599,4 +2599,87 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get pronunciationListenOnlySentence =>
       'Tu peux quand même écouter la phrase et la répéter à voix haute.';
+
+  @override
+  String get challengeName => 'Défi contre la montre';
+
+  @override
+  String challengeSummary(String questions, String seconds) {
+    return '$questions, $seconds par question';
+  }
+
+  @override
+  String challengeLocked(String lessons) {
+    return 'S’ouvre après $lessons de ce niveau';
+  }
+
+  @override
+  String challengeBest(int points, int max) {
+    return 'Meilleur score : $points/$max';
+  }
+
+  @override
+  String challengeRuleSource(String questions) {
+    return '$questions tirées des leçons que tu as terminées.';
+  }
+
+  @override
+  String challengeRuleTime(String seconds) {
+    return '$seconds par question. Quand le temps est écoulé, la question suivante arrive.';
+  }
+
+  @override
+  String challengeRulePoints(int count) {
+    return '10 points par bonne réponse, et jusqu’à 20 points de plus pour la vitesse, à partir de $count bonnes réponses.';
+  }
+
+  @override
+  String challengeRuleXp(int cap, int xp) {
+    return 'Les défis rapportent jusqu’à $cap XP par jour. Aujourd’hui : $xp/$cap';
+  }
+
+  @override
+  String get challengeStart => 'Commencer le défi';
+
+  @override
+  String get challengeNewBest => 'Nouveau record !';
+
+  @override
+  String challengeCorrect(int correct, int total) {
+    return 'Bonnes réponses : $correct/$total';
+  }
+
+  @override
+  String challengeTime(String seconds) {
+    return 'Temps : $seconds';
+  }
+
+  @override
+  String challengeSpeed(int points) {
+    return 'Points de vitesse : $points';
+  }
+
+  @override
+  String challengeXpCapped(int cap) {
+    return 'Tu as atteint la limite des défis pour aujourd’hui : $cap XP. Tu peux encore jouer, sans XP.';
+  }
+
+  @override
+  String get challengeWrongAnswers => 'Réponses fausses';
+
+  @override
+  String get challengeAllCorrect => 'Toutes tes réponses sont justes. Bravo !';
+
+  @override
+  String get challengeNoAnswer => 'Pas de réponse : temps écoulé';
+
+  @override
+  String get challengeAgain => 'Rejouer';
+
+  @override
+  String get challengeExitQuestion => 'Quitter le défi ?';
+
+  @override
+  String get challengeExitMessage =>
+      'Ton score ne sera pas compté. Le temps continue de passer.';
 }

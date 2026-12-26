@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:flutter/services.dart' show rootBundle;
@@ -6,12 +7,14 @@ import 'package:material_ui/material_ui.dart';
 
 import '../content/content_localizer.dart';
 import '../content/content_translations.dart';
+import '../data/challenge_catalog.dart';
 import '../data/conversation_catalog.dart';
 import '../data/course.dart';
 import '../data/exams/exam_catalog.dart';
 import '../data/exercise_keys.dart';
 import '../data/progress_store.dart';
 import '../l10n/l10n.dart';
+import '../models/challenge.dart';
 import '../models/conversation.dart';
 import '../models/day.dart';
 import '../models/app_language.dart';
@@ -104,6 +107,7 @@ class ProgressController extends ChangeNotifier {
        _content = LocalizedContent.source(levels, {
          for (final e in ExamCatalog.all) e.id: e,
        }, ConversationCatalog.all),
+       _challengeResults = store.loadChallengeResults(),
        _accountOfferDismissed = store.loadAccountOfferDismissed(),
        _reminderSettings = store.loadReminderSettings(),
        _reminderOfferDismissed = store.loadReminderOfferDismissed() {
@@ -279,6 +283,8 @@ class ProgressController extends ChangeNotifier {
   final Map<String, WordReview> _wordReviews = {};
   final Map<String, ReadingResult> _readingResults = {};
   final Map<String, String> _conversationsDone = {};
+  final Map<String, ChallengeResult> _challengeResults;
+  String? _lastChallenge;
   PlacementResult? _placementResult;
   String? _placementLevel;
   bool _placementSkipped = false;
@@ -1405,6 +1411,99 @@ class ProgressController extends ChangeNotifier {
     await Future.wait([
       ...saves,
       _store.saveConversationsDone(_conversationsDone),
+    ]);
+  }
+
+  // ── التحدّي ضدّ الوقت ──────────────────────────────────────────────────
+
+  /// المجموعات اللي ينجم يلعبهم في [levelCode]: من أرباع كمّل دروسها، باش ما
+  /// يتسألش على حاجة ما قراهاش. مستوى قبل المستوى اللي بدا منو بالاختبار
+  /// (ووضع المطوّر): الكل. الدروس اللي ما تترجمتش ما تدخلش.
+  List<ChallengeSet> openChallengeSets(String levelCode) {
+    final index = _levels.indexWhere((l) => l.code == levelCode);
+    if (index == -1 || !_isLevelUnlocked(index)) return const [];
+    final lessons = _levels[index].lessons;
+    final all = _developerMode || index < _placementIndex;
+    bool open(int quarter) =>
+        all ||
+        lessons
+            .sublist(
+              challengeQuarterEnd(lessons.length, quarter - 1),
+              challengeQuarterEnd(lessons.length, quarter),
+            )
+            .every(isCompleted);
+    return [
+      for (final set in ChallengeCatalog.forLevel(levelCode))
+        if (open(set.quarter) && set.lessonIds.every(isTranslated)) set,
+    ];
+  }
+
+  /// المجموعة الجاية: وحدة ما لعبهاش، ومن بعد أيّ وحدة موش الأخيرة.
+  ChallengeSet? nextChallengeSet(String levelCode, Random random) {
+    final open = openChallengeSets(levelCode);
+    if (open.isEmpty) return null;
+    final fresh = [
+      for (final s in open)
+        if (!_challengeResults.containsKey(s.id)) s,
+    ];
+    final others = [
+      for (final s in open)
+        if (s.id != _lastChallenge) s,
+    ];
+    final pool = fresh.isNotEmpty
+        ? fresh
+        : others.isNotEmpty
+        ? others
+        : open;
+    return pool[random.nextInt(pool.length)];
+  }
+
+  /// أحسن نتيجة في المستوى، ولا null.
+  ChallengeResult? bestChallenge(String levelCode) {
+    ChallengeResult? best;
+    for (final set in ChallengeCatalog.forLevel(levelCode)) {
+      final result = _challengeResults[set.id];
+      if (result == null) continue;
+      if (best == null || result.isBetterThan(best)) best = result;
+    }
+    return best;
+  }
+
+  Iterable<String> get _challengeKeysToday =>
+      _motivation.xpKeys.where((k) => k.startsWith('challenge:$today:'));
+
+  /// XP التحدّيات اليوم، من [Xp.challengeDailyCap].
+  int get challengeXpToday => _challengeKeysToday.fold(
+    0,
+    (sum, k) => sum + int.parse(k.split(':').last),
+  );
+
+  /// تحدّي كمل: نشاط في السلسلة، XP في حدّ التحدّيات اليومي، وأحسن نتيجة.
+  Future<void> recordChallenge(
+    ChallengeSet set, {
+    required int correct,
+    required Duration elapsed,
+  }) async {
+    final result = ChallengeResult(
+      correct: correct,
+      elapsed: elapsed,
+      on: today,
+    );
+    _lastChallenge = set.id;
+    final previous = _challengeResults[set.id];
+    final better = previous == null || result.isBetterThan(previous);
+    if (better) _challengeResults[set.id] = result;
+    final xp = min(
+      challengeXp(correct),
+      max(0, Xp.challengeDailyCap - challengeXpToday),
+    );
+    // الـ XP في المفتاح: الدمج يعرف منو قدّاش عطى العنصر.
+    final number = _challengeKeysToday.length + 1;
+    final saves = _activity([if (xp > 0) ('challenge:$today:$number:$xp', xp)]);
+    notifyListeners();
+    await Future.wait([
+      ...saves,
+      if (better) _store.saveChallengeResults(_challengeResults),
     ]);
   }
 }

@@ -2351,5 +2351,114 @@
   },
   "conversationBack": "العودة إلى المواضيع",
   "pronunciationSentenceOnly": "استمع إلى الجملة ثم انطقها.",
-  "pronunciationListenOnlySentence": "يمكنك الآن الاستماع إلى الجملة وتكرارها بصوتك."
+  "pronunciationListenOnlySentence": "يمكنك الآن الاستماع إلى الجملة وتكرارها بصوتك.",
+  "challengeName": "التحدّي ضدّ الوقت",
+  "challengeSummary": "{questions}، {seconds} لكل سؤال",
+  "@challengeSummary": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      },
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeLocked": "يُفتح بعد إكمال {lessons} من هذا المستوى",
+  "@challengeLocked": {
+    "placeholders": {
+      "lessons": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeBest": "أفضل نتيجة: {points}/{max}",
+  "@challengeBest": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeRuleSource": "{questions} من الدروس التي أكملتها.",
+  "@challengeRuleSource": {
+    "placeholders": {
+      "questions": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeRuleTime": "{seconds} لكل سؤال. إذا انتهى الوقت، يأتي السؤال التالي.",
+  "@challengeRuleTime": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeRulePoints": "10 نقاط لكل إجابة صحيحة، وحتى 20 نقطة إضافية للسرعة إذا أصبت في {count} على الأقل.",
+  "@challengeRulePoints": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeRuleXp": "تكسب من التحدّيات حتى {cap} XP في اليوم. اليوم: {xp}/{cap}",
+  "@challengeRuleXp": {
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      },
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeStart": "ابدأ التحدّي",
+  "challengeNewBest": "أفضل نتيجة جديدة!",
+  "challengeCorrect": "الإجابات الصحيحة: {correct}/{total}",
+  "@challengeCorrect": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeTime": "الوقت: {seconds}",
+  "@challengeTime": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSpeed": "نقاط السرعة: {points}",
+  "@challengeSpeed": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeXpCapped": "وصلت اليوم إلى حدّ التحدّيات: {cap} XP. يمكنك اللعب بلا XP.",
+  "@challengeXpCapped": {
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeWrongAnswers": "الإجابات الخاطئة",
+  "challengeAllCorrect": "كل إجاباتك صحيحة. أحسنت!",
+  "challengeNoAnswer": "لم تُجب: انتهى الوقت",
+  "challengeAgain": "العب مرّة أخرى",
+  "challengeExitQuestion": "الخروج من التحدّي؟",
+  "challengeExitMessage": "لن تُحسب نتيجتك في هذا التحدّي. الوقت ما زال يمرّ."
 }
