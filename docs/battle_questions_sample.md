@@ -1,13 +1,13 @@
 # عيّنة أسئلة التحدّي للمراجعة
 
-40 سؤالاً: 10 لكل مستوى من A1 إلى B2، كما يظهر تحدٍّ واحد. كلّها مأخوذة من تمارين الدروس الموجودة بلا تغيير. الطالب يرى السؤال والخيارات فقط، وعنده 15 ثانية؛ العلامة ✓ والتفسير يظهران بعد نهاية التحدّي.
+40 سؤالاً: 10 لكل مستوى من A1 إلى B2، كما يظهر تحدٍّ واحد. كلّها مأخوذة من تمارين الدروس الموجودة. الخيار المعلَّم (جديد) كُتب للتحدّي، لأنّ تمارين الدروس فيها ثلاثة خيارات فقط. الطالب يرى السؤال والخيارات فقط، وعنده 15 ثانية؛ العلامة ✓ والتفسير يظهران بعد نهاية التحدّي.
 
 ## المطلوب من المراجع
 
 1. هل الجواب المعلَّم ✓ هو **الوحيد** الصحيح؟
 2. هل 15 ثانية كافية لقراءة السؤال والجواب؟
 3. هل السؤال مناسب للمستوى، ومفهوم بلا العودة إلى الدرس؟
-4. هل ثلاثة خيارات كافية، أم نضيف خياراً رابعاً؟
+4. هل الخيار الجديد خاطئ بلا شكّ، ومن نوع الخيارات الأخرى؟
 
 اكتب رقم السؤال والملاحظة، مثلاً: «A2-4: خياران صحيحان».
 
@@ -21,9 +21,10 @@
 
 > Er \_\_\_ den Zug um acht.
 
-1. nehmt
-2. nimmt ✓
+1. nimmt ✓
+2. nehmt
 3. nimm
+4. nehme (جديد)
 
 التفسير: **nehmen** يتغيّر مع **er**: **e → i**، وتتضاعف **m**: **er nimmt**.
 
@@ -33,9 +34,10 @@
 
 أيّ سؤال صحيح؟
 
-1. Hast du ein Wörterbuch? ✓
-2. Du hast ein Wörterbuch?
+1. Du hast ein Wörterbuch?
+2. Hast du ein Wörterbuch? ✓
 3. Hast ein Wörterbuch du?
+4. Hast du Wörterbuch ein? (جديد)
 
 التفسير: في سؤال نعم/لا يأتي الفعل أولاً ثم الفاعل: **Hast du …?**
 
@@ -50,6 +52,7 @@
 1. يتوقّف / ينتهي ✓
 2. يشغّل
 3. ينطلق
+4. يستيقظ (جديد)
 
 التفسير: **aufhören** تعني «يتوقّف / ينتهي». مثال: **Die Arbeit hört um fünf auf.** — العمل ينتهي في الخامسة.
 
@@ -59,9 +62,10 @@
 
 أيّ جملة صحيحة؟
 
-1. Ich suche den Briefkasten. ✓
-2. Ich suche der Briefkasten.
-3. Ich suche dem Briefkasten.
+1. Ich suche der Briefkasten.
+2. Ich suche dem Briefkasten.
+3. Ich suche das Briefkasten. (جديد)
+4. Ich suche den Briefkasten. ✓
 
 التفسير: **der Briefkasten** مفعول به لـ**suchen**، فتصبح الأداة **den**.
 
@@ -73,9 +77,10 @@
 
 > Der Film beginnt \_\_\_ acht Uhr.
 
-1. am
-2. im
-3. um ✓
+1. um ✓
+2. am
+3. im
+4. in (جديد)
 
 التفسير: مع الساعة نستعمل **um**: **um acht Uhr**.
 
@@ -83,17 +88,16 @@
 
 ### A1-6
 
-ما أداة هذا الاسم؟
+كيف تقول «شوكة» بالألمانية؟
 
-> Polizei
+1. der Saft
+2. der Tee
+3. die Gabel ✓
+4. die Suppe (جديد)
 
-1. der
-2. das
-3. die ✓
+التفسير: **die Gabel** تعني «شوكة». مثال: **Ich brauche eine Gabel.** — أحتاج شوكة.
 
-التفسير: **Polizei** اسم مؤنّث، لذلك أداته **die**: **die Polizei**. احفظ كل اسم مع أداته، لأن الجنس في الألمانية لا يُعرف دائماً من المعنى.
-
-المصدر: في المدينة: الأمر · `a1-23-imperative/word/die Polizei/article`
+المصدر: في المطعم والمقهى · `a1-20-restaurant/word/die Gabel/translate`
 
 ### A1-7
 
@@ -102,8 +106,9 @@
 > Möchten Sie etwas trinken?
 
 1. هل تستطيع أن تشرب شيئاً؟
-2. هل تودّ أن تشرب شيئاً؟ ✓
-3. هل يجب أن تشرب شيئاً؟
+2. هل يجب أن تشرب شيئاً؟
+3. هل شربت شيئاً؟ (جديد)
+4. هل تودّ أن تشرب شيئاً؟ ✓
 
 التفسير: **möchten** للعرض أو الطلب المهذّب.
 
@@ -115,9 +120,10 @@
 
 > Wir haben die Rechnung \_\_\_.
 
-1. bezahlt ✓
-2. gebezahlt
-3. bezahlen
+1. gebezahlt
+2. bezahlen
+3. bezahlt ✓
+4. bezahle (جديد)
 
 التفسير: **be-** في الأوّل: بلا **ge-**.
 
@@ -130,6 +136,7 @@
 1. der Handschuh
 2. der Anzug ✓
 3. der Schuh
+4. der Mantel (جديد)
 
 التفسير: **der Anzug** تعني «بدلة». مثال: **Zur Hochzeit trägt er einen Anzug.** — في العرس يلبس بدلة.
 
@@ -142,8 +149,9 @@
 > Was \_\_\_ passiert?
 
 1. hat
-2. sind
-3. ist ✓
+2. ist ✓
+3. sind
+4. habe (جديد)
 
 التفسير: **passieren** مع **sein**: **ist passiert**.
 
@@ -157,9 +165,10 @@
 
 > Der Opa erzählt den \_\_\_ eine Geschichte.
 
-1. Kindern ✓
-2. Kinder
-3. Kinds
+1. Kinder
+2. Kinds
+3. Kindes (جديد)
+4. Kindern ✓
 
 التفسير: في جمع Dativ نزيد **-n** في آخر الاسم: **den Kindern**.
 
@@ -171,9 +180,10 @@
 
 > Ich helfe \_\_\_ Nachbarin.
 
-1. der ✓
-2. die
-3. den
+1. die
+2. den
+3. der ✓
+4. das (جديد)
 
 التفسير: **helfen** يأخذ Dativ: **die Nachbarin → der Nachbarin**.
 
@@ -185,9 +195,10 @@
 
 > der Schlaf
 
-1. سعرة حرارية
-2. النوم ✓
+1. النوم ✓
+2. سعرة حرارية
 3. الصحّة
+4. الألم (جديد)
 
 التفسير: **der Schlaf** تعني «النوم». مثال: **Genug Schlaf ist sehr wichtig.** — النوم الكافي مهمّ جدّاً.
 
@@ -202,6 +213,7 @@
 1. steht
 2. liegt
 3. stellt ✓
+4. sitzt (جديد)
 
 التفسير: نقل شيء قائم: **stellen → stellt**.
 
@@ -214,6 +226,7 @@
 1. besser ✓
 2. guter
 3. güter
+4. am besten (جديد)
 
 التفسير: شاذّة: **gut → besser**.
 
@@ -221,25 +234,25 @@
 
 ### A2-6
 
-ما أداة هذا الاسم؟
+كيف تقول «المحيط / الضواحي» بالألمانية؟
 
-> Landschaft
+1. die Luft
+2. die Umgebung ✓
+3. der Vorteil
+4. der Nachteil (جديد)
 
-1. die ✓
-2. der
-3. das
+التفسير: **die Umgebung** تعني «المحيط / الضواحي». مثال: **In der Umgebung gibt es schöne Dörfer.** — في الضواحي قرى جميلة.
 
-التفسير: **Landschaft** اسم مؤنّث، لذلك أداته **die**: **die Landschaft**. احفظ كل اسم مع أداته، لأن الجنس في الألمانية لا يُعرف دائماً من المعنى.
-
-المصدر: صيغة المقارنة · `a2-13-comparative/word/die Landschaft/article`
+المصدر: صيغة المقارنة · `a2-13-comparative/word/die Umgebung/translate`
 
 ### A2-7
 
 أيّ جملة صحيحة؟
 
 1. Es ist gut, dass recycelst du.
-2. Es ist gut, dass du recycelst. ✓
-3. Es ist gut, dass du recyceln.
+2. Es ist gut, dass du recyceln.
+3. Es ist gut, dass recyceln du. (جديد)
+4. Es ist gut, dass du recycelst. ✓
 
 التفسير: **dass du recycelst**.
 
@@ -252,8 +265,9 @@
 > Ich föhne \_\_\_ die Haare.
 
 1. mich
-2. sich
-3. mir ✓
+2. mir ✓
+3. sich
+4. meine (جديد)
 
 التفسير: **die Haare** مفعول، إذن **mir**.
 
@@ -266,6 +280,7 @@
 1. das Reiseziel
 2. die Ferienwohnung ✓
 3. die Bordkarte
+4. das Gepäck (جديد)
 
 التفسير: **die Ferienwohnung** تعني «شقّة عطلات». مثال: **Die Ferienwohnung hat zwei Schlafzimmer.** — في شقّة العطلات غرفتا نوم.
 
@@ -277,9 +292,10 @@
 
 > Ich hatte keine Versicherung, \_\_\_ musste ich alles bezahlen.
 
-1. trotzdem
-2. weil
-3. deshalb ✓
+1. deshalb ✓
+2. trotzdem
+3. weil
+4. denn (جديد)
 
 التفسير: نتيجة متوقّعة: **deshalb**.
 
@@ -294,8 +310,9 @@
 > Wasch dir die Hände, \_\_\_ du isst!
 
 1. seitdem
-2. nachdem
-3. bevor ✓
+2. bevor ✓
+3. nachdem
+4. während (جديد)
 
 التفسير: غسل اليدين أوّلاً ثمّ الأكل: **bevor**.
 
@@ -307,9 +324,10 @@
 
 > Innerhalb \_\_\_ Woche bekommen Sie eine Antwort.
 
-1. einer ✓
-2. eines
+1. eines
+2. einer ✓
 3. einem
+4. eine (جديد)
 
 التفسير: **die Woche** مؤنّث: **innerhalb einer Woche**.
 
@@ -319,9 +337,10 @@
 
 كيف تقول «تأخّر» بالألمانية؟
 
-1. der Ersatzbus
-2. die Weiterfahrt
-3. die Verzögerung ✓
+1. die Verzögerung ✓
+2. der Ersatzbus
+3. die Weiterfahrt
+4. der Anschluss (جديد)
 
 التفسير: **die Verzögerung** تعني «تأخّر». مثال: **Es gibt leider eine Verzögerung von zehn Minuten.** — يوجد للأسف تأخّر بعشر دقائق.
 
@@ -334,8 +353,9 @@
 > Die Mannschaft hat verloren. Die Fans sind \_\_\_ zufrieden.
 
 1. obwohl
-2. trotzdem ✓
-3. trotz
+2. trotz
+3. deshalb (جديد)
+4. trotzdem ✓
 
 التفسير: يمكن أن تأتي **trotzdem** بعد الفعل أيضاً.
 
@@ -347,9 +367,10 @@
 
 > Wir fahren \_\_\_ mit dem Bus oder mit dem Zug.
 
-1. entweder ✓
-2. weder
-3. sowohl
+1. weder
+2. sowohl
+3. zwar (جديد)
+4. entweder ✓
 
 التفسير: مع **oder** نستعمل **entweder**.
 
@@ -361,9 +382,10 @@
 
 > die Erlaubnis
 
-1. die Erlaubniser
-2. die Erlaubnisse ✓
+1. die Erlaubnisse ✓
+2. die Erlaubniser
 3. die Erlaubnise
+4. die Erlaubnissen (جديد)
 
 التفسير: جمع **die Erlaubnis** هو **die Erlaubnisse**. أداة الجمع دائماً **die**، أما نهاية الجمع فتختلف من اسم لآخر، لذلك تُحفظ مع الاسم.
 
@@ -378,6 +400,7 @@
 1. von
 2. wovon
 3. davon ✓
+4. darauf (جديد)
 
 التفسير: الطعام شيء: **von dem Essen → davon**.
 
@@ -392,6 +415,7 @@
 1. für
 2. auf ✓
 3. an
+4. über (جديد)
 
 التفسير: الفعل **warten auf**، والحرف يأتي أوّل الجملة الموصولة.
 
@@ -399,17 +423,16 @@
 
 ### B1-9
 
-ما أداة هذا الاسم؟
+كيف تقول «غيرة» بالألمانية؟
 
-> Paradies
+1. die Lebenspartnerin
+2. die Treue
+3. die Eifersucht ✓
+4. die Hochzeit (جديد)
 
-1. das ✓
-2. der
-3. die
+التفسير: **die Eifersucht** تعني «غيرة». مثال: **Seine Eifersucht macht alles kaputt.** — غيرته تفسد كلّ شيء.
 
-التفسير: **Paradies** اسم محايد، لذلك أداته **das**: **das Paradies**. احفظ كل اسم مع أداته، لأن الجنس في الألمانية لا يُعرف دائماً من المعنى.
-
-المصدر: أحلام وأمنيات: ليتني أستطيع! · `b1-32-wishes/word/das Paradies/article`
+المصدر: الحبّ والعلاقات: أفعال مع حرف جرّ (Akkusativ) · `b1-22-verbs-prep-acc/word/die Eifersucht/translate`
 
 ### B1-10
 
@@ -420,6 +443,7 @@
 1. hätte ✓
 2. wäre
 3. würde
+4. habe (جديد)
 
 التفسير: **wissen** مع **haben** في Perfekt: **gewusst hätte**.
 
@@ -434,6 +458,7 @@
 1. Sooft ich sehe ihn, lacht er.
 2. Sooft ich ihn sehe, lacht er. ✓
 3. Sooft ich ihn sehe, er lacht.
+4. Sooft sehe ich ihn, lacht er. (جديد)
 
 التفسير: الفعل **sehe** في آخر الجملة الفرعية، ثم يأتي **lacht** بعد الفاصلة مباشرة.
 
@@ -445,9 +470,10 @@
 
 > Dieser Pilz ist giftig, er ist nicht \_\_\_.
 
-1. essbar ✓
-2. gegessen
-3. zu essbar
+1. gegessen
+2. zu essbar
+3. essend (جديد)
+4. essbar ✓
 
 التفسير: الجذر **ess-** مع **-bar** = قابل للأكل.
 
@@ -458,8 +484,9 @@
 كيف تقول «يكون تحت ضغط» بالألمانية؟
 
 1. in Kraft treten
-2. Maßnahmen ergreifen
-3. unter Druck stehen ✓
+2. unter Druck stehen ✓
+3. Maßnahmen ergreifen
+4. zur Folge haben (جديد)
 
 التفسير: **unter Druck stehen** تعني «يكون تحت ضغط». مثال: **Viele Schüler sagen, dass sie unter Druck stehen.** — يقول كثير من التلاميذ إنّهم تحت ضغط.
 
@@ -474,6 +501,7 @@
 1. Er sagt, er schlafe.
 2. Er sagt, er sei geschlafen.
 3. Er sagt, er habe geschlafen. ✓
+4. Er sagt, er habe schlafen. (جديد)
 
 التفسير: الكلام المباشر في الماضي: **habe** + Partizip II.
 
@@ -488,6 +516,7 @@
 1. vor ✓
 2. aus
 3. durch
+4. von (جديد)
 
 التفسير: ردّة فعل في الجسم: **vor Wut**.
 
@@ -499,9 +528,10 @@
 
 > der Feuerlöscher
 
-1. die Feuerlöscher ✓
-2. die Feuerlöschere
+1. die Feuerlöschere
+2. die Feuerlöscher ✓
 3. die Feuerlöschers
+4. die Feuerlöschern (جديد)
 
 التفسير: جمع **der Feuerlöscher** هو **die Feuerlöscher**. أداة الجمع دائماً **die**، أما نهاية الجمع فتختلف من اسم لآخر، لذلك تُحفظ مع الاسم.
 
@@ -514,8 +544,9 @@
 > Wer mich einlädt, \_\_\_ bringe ich Blumen mit.
 
 1. der
-2. dem ✓
-3. den
+2. den
+3. dessen (جديد)
+4. dem ✓
 
 التفسير: **mitbringen** مع Dativ للشخص، فالحالة مختلفة ويجب ذكر **dem**.
 
@@ -527,9 +558,10 @@
 
 > Schreib so \_\_\_ wie möglich!
 
-1. deutlicher
-2. deutlich ✓
+1. deutlich ✓
+2. deutlicher
 3. am deutlichsten
+4. deutliche (جديد)
 
 التفسير: **so** + الصيغة العادية + **wie möglich**.
 
@@ -541,9 +573,10 @@
 
 > der Redakteur
 
-1. محرّر (في جريدة) ✓
-2. مصداقية
-3. تصريح
+1. مصداقية
+2. تصريح
+3. محرّر (في جريدة) ✓
+4. مترجم (جديد)
 
 التفسير: **der Redakteur** تعني «محرّر (في جريدة)». مثال: **Der Redakteur schreibt über Politik.** — يكتب المحرّر عن السياسة.
 
@@ -555,9 +588,10 @@
 
 > Die Zahl stieg von 100 auf 120. Sie stieg also \_\_\_ 20.
 
-1. auf
-2. von
-3. um ✓
+1. um ✓
+2. auf
+3. von
+4. bis (جديد)
 
 التفسير: الفرق بين الرقمين: **um**.
 
