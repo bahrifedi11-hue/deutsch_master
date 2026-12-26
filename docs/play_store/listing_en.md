@@ -1,6 +1,7 @@
 # بطاقة التطبيق في Google Play: الإنجليزية (en-US)
 
-> النسخة الإنجليزية من `listing.md` (الصور وبقية الحقول هناك). **لا تُنشر قبل ترجمة محتوى الدروس وفتح الإنجليزية للطلبة** (`AppLanguage.english.available`): الآن الواجهة وحدها مترجمة، والنص يقول إنّ الشرح بالإنجليزية.
+> النسخة الإنجليزية من `listing.md` (الصور وبقية الحقول هناك). **لا تُنشر قبل فتح الإنجليزية للطلبة** (`AppLanguage.english.available`): النص يقول إنّ الشرح بالإنجليزية.
+> قسم «Account and leaderboard» لنسخة فيها الحسابات فقط، كما في `listing.md`. قائمة لقطات الشاشة هناك أيضاً.
 > لا تُذكر أسماء جهات الامتحانات الرسمية في الاسم ولا في الوصف.
 
 ## اسم التطبيق (30 حرفاً على الأكثر)
@@ -12,7 +13,7 @@ Deutsch Master: Learn German
 ## الوصف القصير (80 حرفاً على الأكثر)
 
 ```
-Learn German step by step: lessons, vocabulary, reading and exams from A0
+Learn German from A0 to C1: lessons, words, conversation, challenges and exams
 ```
 
 ## الوصف الكامل (4000 حرف على الأكثر)
@@ -20,7 +21,7 @@ Learn German step by step: lessons, vocabulary, reading and exams from A0
 ```
 Deutsch Master teaches you German step by step, with clear explanations in English. You start from zero and move up through the levels of the European Framework (CEFR).
 
-Available now: levels A0, A1 and A2. Levels B1, B2 and C1 are being prepared and will be added in future updates.
+All six levels are in the app: A0, A1, A2, B1, B2 and C1. Each level opens when you pass the one before it, or you can start right at your level after the placement test.
 
 ■ Well-organised lessons
 • Every lesson has two parts: grammar first, then vocabulary.
@@ -37,6 +38,14 @@ Available now: levels A0, A1 and A2. Levels B1, B2 and C1 are being prepared and
 • Short German texts for every level, from the easiest to the hardest, using words you have already learned.
 • Listen to the text, answer the comprehension questions, then read it out loud.
 
+■ Conversation
+• 12 everyday topics from A1 to B2: getting to know people, family, the restaurant, the doctor, housing, job interviews and more.
+• Listen to a dialogue with two voices, practise saying the useful phrases, then answer the questions out loud.
+
+■ Race against the clock
+• 10 questions from the lessons you have finished, 15 seconds each, from A1 to B2. Works offline.
+• After each challenge you see your wrong answers with an explanation, and you try to beat your best score.
+
 ■ Level exams
 • Ten exams at the end of each level: grammar and vocabulary, reading, and listening, with a time limit for each section.
 • You move on to the next level when you pass the level’s exams.
@@ -45,11 +54,16 @@ Available now: levels A0, A1 and A2. Levels B1, B2 and C1 are being prepared and
 ■ Motivation and progress
 • XP points, a daily streak and badges for your achievements.
 • A mistake notebook: every question you get wrong comes back until you master it.
-• A weekly report, and reminders at the study time you choose.
+• A weekly report on your lessons, words and points.
+• Notifications at the study time you choose, and an alert before your streak ends. Nothing at night, and you can turn them off whenever you like.
+
+■ Account and leaderboard (optional)
+• Create a free account if you want to save your progress and find it on another phone.
+• Weekly leaderboard: compare your points with other students. You appear as a number, never with your name or email, and you can hide yourself.
 
 ■ Your privacy
-• No account needed, and no ads.
-• Your progress is saved on your phone only.
+• All lessons work without an account, and there are no ads.
+• Without an account, your progress stays on your phone only. With an account, a copy is saved there, and you can delete the account from the app.
 
 Start today with ten minutes, and learn German at your own pace.
 ```
