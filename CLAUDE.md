@@ -85,7 +85,7 @@
 
 - 12 موضوع (`ConversationCatalog` في `lib/data/conversation_catalog.dart`، ملف لكل موضوع في `lib/data/conversations/`، الـmodel في `lib/models/conversation.dart`) × A1 وA2 وB1 وB2. كل وحدة: حوار نموذجي بين زوز (6 جمل في A1/A2، 8 في B1/B2)، 10 جمل مفيدة، و5 أسئلة يجاوب عليها الطالب (بلا جواب نموذجي). المعرّفات `conv-introductions` … `conv-job-interview` ما تتبدّلش.
 - الترجمة كيف الدروس (`assets/content/<lang>/conv-<topic>.json`، `ContentWalker.conversation`)، كاملة بالفرنسية والإنجليزية. `ContentLocalizer` مازال ما يترجمهاش وحدو: يتزاد مع الشاشات. `test/conversation_content_test.dart` يتثبّت اللي كل موضوع كامل في كل مستوى ولغة وحتى جملة ما تتعاود.
-- المجموعات والتحدّيات: خطة على الورق برك في `docs/conversation_section_plan.md`.
+- المجموعات والتحدّيات: خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
 
 ### القراءة
 
