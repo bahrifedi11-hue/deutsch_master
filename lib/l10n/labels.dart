@@ -141,4 +141,36 @@ extension ExamLabels on AppLocalizations {
     LevelExamGuidance.acceptable => guidanceAcceptable,
     LevelExamGuidance.failed => guidanceFailed,
   };
+
+  /// تذكير وقت الدراسة (العنوان، النص)، حسب [variant].
+  (String, String) studyReminder(int variant, String waiting) =>
+      switch (variant % 7) {
+        0 => (reminderStudyTitle, waiting),
+        1 => (reminderStudyTitle2, reminderStudyBody2(waiting)),
+        2 => (reminderStudyTitle3, reminderStudyBody3(waiting)),
+        3 => (reminderStudyTitle4, reminderStudyBody4(waiting)),
+        4 => (reminderStudyTitle5, reminderStudyBody5(waiting)),
+        5 => (reminderStudyTitle6, reminderStudyBody6(waiting)),
+        _ => (reminderStudyTitle7, reminderStudyBody7(waiting)),
+      };
+
+  /// التذكير الثاني (العنوان، النص)، حسب [variant].
+  (String, String) laterReminder(int variant, String waiting) =>
+      switch (variant % 5) {
+        0 => (reminderLaterTitle, reminderLaterBody(waiting)),
+        1 => (reminderLaterTitle2, reminderLaterBody2(waiting)),
+        2 => (reminderLaterTitle3, reminderLaterBody3(waiting)),
+        3 => (reminderLaterTitle4, reminderLaterBody4(waiting)),
+        _ => (reminderLaterTitle5, reminderLaterBody5(waiting)),
+      };
+
+  /// تنبيه السلسلة (العنوان، النص)، حسب [variant].
+  (String, String) streakReminder(int variant, String days, String waiting) =>
+      switch (variant % 5) {
+        0 => (reminderStreakTitle, reminderStreakBody(days, waiting)),
+        1 => (reminderStreakTitle2, reminderStreakBody2(days, waiting)),
+        2 => (reminderStreakTitle3, reminderStreakBody3(days, waiting)),
+        3 => (reminderStreakTitle4, reminderStreakBody4(days, waiting)),
+        _ => (reminderStreakTitle5, reminderStreakBody5(days, waiting)),
+      };
 }

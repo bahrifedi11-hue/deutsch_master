@@ -4,10 +4,8 @@ library;
 
 import 'dart:math';
 
-import '../l10n/generated/app_localizations.dart';
 import 'day.dart';
 import 'exercise.dart';
-import 'study_plan.dart';
 
 export 'exercise_key.dart' show exerciseKey;
 
@@ -395,119 +393,4 @@ class WeeklyReport {
   }
 
   bool get isEmpty => lessons == 0 && xp == 0 && activeDays == 0;
-}
-
-// ── التذكيرات ───────────────────────────────────────────────────────────
-
-/// تذكير في وقت معيّن.
-class PlannedReminder {
-  const PlannedReminder({
-    required this.id,
-    required this.at,
-    required this.title,
-    required this.body,
-  });
-
-  final int id;
-  final DateTime at;
-  final String title;
-  final String body;
-
-  @override
-  String toString() => '$at $title: $body';
-}
-
-/// قناة الإشعارات (Android): الاسم والوصف في إعدادات الهاتف، بلغة الشرح.
-class ReminderChannel {
-  const ReminderChannel({required this.name, required this.description});
-
-  final String name;
-  final String description;
-}
-
-/// كم يوم نجدولو التذكيرات قدّام (تتعاود جدولتها كي يحلّ التطبيق).
-const reminderDaysAhead = 7;
-
-/// التذكير الثاني بعد وقت الدراسة كان ما تعلّمش.
-const reminderSecondDelay = Duration(hours: 2);
-
-/// تذكير السلسلة: في الساعة هذي، ولا ساعة بعد التذكير الثاني كان أبعد.
-const reminderStreakHour = 21;
-
-/// التذكيرات في الأيام الجاية حسب [plan]: 3 في النهار على الأكثر:
-/// 1. في وقت الدراسة (أيام الدراسة برك).
-/// 2. بعد ساعتين كان ما تعلّمش (أيام الدراسة برك).
-/// 3. كي السلسلة (يومين على الأقل) قريبة تنقطع: اليوم كان ما تعلّمش، ولا غدوة
-///    كان تعلّم اليوم.
-/// كل تذكير يقول شنوّة يستنّاه ([waitingToday] اليوم، [waitingLater] من بعد).
-/// النشاط في النهار يلغي التذكيرات متاعو (تتعاود الجدولة).
-List<PlannedReminder> planReminders({
-  required AppLocalizations l10n,
-  required StudyPlan plan,
-  required DateTime now,
-  required bool activeToday,
-  required int streak,
-  required String waitingToday,
-  required String waitingLater,
-}) {
-  final today = DateTime(now.year, now.month, now.day);
-  final reminders = <PlannedReminder>[];
-  for (var d = 0; d < reminderDaysAhead; d++) {
-    final date = DateTime(today.year, today.month, today.day + d);
-    final waiting = d == 0 ? waitingToday : waitingLater;
-    final skipToday = d == 0 && activeToday;
-    final first = DateTime(
-      date.year,
-      date.month,
-      date.day,
-      plan.hour,
-      plan.minute,
-    );
-    final second = first.add(reminderSecondDelay);
-    if (plan.days.contains(date.weekday) && !skipToday) {
-      reminders
-        ..add(
-          PlannedReminder(
-            id: d * 3,
-            at: first,
-            title: l10n.reminderStudyTitle,
-            body: waiting,
-          ),
-        )
-        ..add(
-          PlannedReminder(
-            id: d * 3 + 1,
-            at: second,
-            title: l10n.reminderLaterTitle,
-            body: l10n.reminderLaterBody(waiting),
-          ),
-        );
-    }
-    // السلسلة: اليوم (كان ما تعلّمش) ولا غدوة (كان تعلّم اليوم).
-    final streakDay = activeToday ? 1 : 0;
-    if (d == streakDay && streak >= 2) {
-      var at = DateTime(date.year, date.month, date.day, reminderStreakHour);
-      final afterSecond = second.add(const Duration(hours: 1));
-      if (plan.days.contains(date.weekday) && afterSecond.isAfter(at)) {
-        at = afterSecond;
-      }
-      if (at.day == date.day) {
-        reminders.add(
-          PlannedReminder(
-            id: d * 3 + 2,
-            at: at,
-            title: l10n.reminderStreakTitle,
-            body: l10n.reminderStreakBody(
-              l10n.countConsecutiveDaysOblique(streak),
-              waiting,
-            ),
-          ),
-        );
-      }
-    }
-  }
-  return [
-    for (final r in reminders)
-      if (r.at.isAfter(now)) r,
-  ];
 }

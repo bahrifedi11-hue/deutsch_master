@@ -17,7 +17,7 @@ Future<void> main() async {
   registerLicenses();
   final progress = await ProgressController.load();
   progress.reminders = LocalReminders();
-  unawaited(progress.rescheduleReminders());
+  unawaited(progress.refreshReminders());
   // الحساب اختياري: كان Firebase ما خدمش ولا بطى، التطبيق يبدا بلا حسابات.
   final auth = await FirebaseAuthService.start(FirebaseConfig.current)
       .timeout(const Duration(seconds: 3), onTimeout: () => null);

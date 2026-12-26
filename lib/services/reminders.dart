@@ -3,7 +3,7 @@ import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:timezone/data/latest.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
-import '../models/motivation.dart';
+import '../models/reminder_plan.dart';
 
 /// يجدول التذكيرات على الهاتف.
 abstract class ReminderScheduler {
@@ -14,8 +14,15 @@ abstract class ReminderScheduler {
     ReminderChannel channel,
   );
 
-  /// يطلب إذن الإشعارات (في البداية، بعد ما يختار الطالب وقت الدراسة).
-  Future<void> requestPermission();
+  /// الإشعارات مسموحة على الهاتف؟ ما يطلب شي.
+  Future<bool> isAllowed();
+
+  /// يطلب إذن الإشعارات، ويرجّع الجواب. يتنادى كان كي يوافق الطالب في
+  /// التطبيق (اقتراح الرئيسية، «حسابي»).
+  Future<bool> requestPermission();
+
+  /// يحلّ إشعارات التطبيق في إعدادات الهاتف.
+  Future<void> openSettings();
 }
 
 /// ما يجدول شي (التستات، والمنصّات اللي ما فيهاش إشعارات).
@@ -23,8 +30,13 @@ class NoReminders implements ReminderScheduler {
   /// آخر قائمة (للتستات).
   List<PlannedReminder> last = const [];
 
-  /// قدّاش مرّة تطلب الإذن (للتستات).
+  /// الإذن على الهاتف، وجواب الطالب كي يتسأل (للتستات).
+  bool allowed = true;
+  bool grants = true;
+
+  /// قدّاش مرّة تطلب الإذن، وتحلّت الإعدادات (للتستات).
   int permissionRequests = 0;
+  int settingsOpened = 0;
 
   /// آخر قناة (للتستات).
   ReminderChannel? lastChannel;
@@ -39,9 +51,16 @@ class NoReminders implements ReminderScheduler {
   }
 
   @override
-  Future<void> requestPermission() async {
+  Future<bool> isAllowed() async => allowed;
+
+  @override
+  Future<bool> requestPermission() async {
     permissionRequests++;
+    return allowed = allowed || grants;
   }
+
+  @override
+  Future<void> openSettings() async => settingsOpened++;
 }
 
 /// إشعارات محلية بـ`flutter_local_notifications`. الأوقات مطلقة (تتعاود
@@ -67,7 +86,7 @@ class LocalReminders implements ReminderScheduler {
   Future<void> _init() async {
     if (_ready) return;
     tzdata.initializeTimeZones();
-    // الإذن ما يتطلبش وقت التهيئة (حتى في iOS): يتطلب في البداية برك.
+    // الإذن ما يتطلبش وقت التهيئة (حتى في iOS): شوف [requestPermission].
     await _plugin.initialize(
       settings: const InitializationSettings(
         android: AndroidInitializationSettings('@mipmap/ic_launcher'),
@@ -81,27 +100,64 @@ class LocalReminders implements ReminderScheduler {
     _ready = true;
   }
 
+  AndroidFlutterLocalNotificationsPlugin? get _android =>
+      _plugin.resolvePlatformSpecificImplementation();
+
+  IOSFlutterLocalNotificationsPlugin? get _ios =>
+      _plugin.resolvePlatformSpecificImplementation();
+
   @override
-  Future<void> requestPermission() async {
+  Future<bool> isAllowed() async {
     try {
       await _init();
-      await _plugin
-          .resolvePlatformSpecificImplementation<
-            AndroidFlutterLocalNotificationsPlugin
-          >()
-          ?.requestNotificationsPermission();
-      await _plugin
-          .resolvePlatformSpecificImplementation<
-            IOSFlutterLocalNotificationsPlugin
-          >()
-          ?.requestPermissions(alert: true, badge: true, sound: true);
+      return await _android?.areNotificationsEnabled() ??
+          (await _ios?.checkPermissions())?.isEnabled ??
+          false;
     } on Object catch (e) {
       debugPrint('إذن الإشعارات: $e');
+      return false;
     }
   }
 
   @override
+  Future<bool> requestPermission() async {
+    try {
+      await _init();
+      return await _android?.requestNotificationsPermission() ??
+          await _ios?.requestPermissions(
+            alert: true,
+            badge: true,
+            sound: true,
+          ) ??
+          false;
+    } on Object catch (e) {
+      debugPrint('إذن الإشعارات: $e');
+      return false;
+    }
+  }
+
+  @override
+  Future<void> openSettings() async {
+    try {
+      await _init();
+      await _android?.openAppNotificationSettings();
+      await _ios?.openAppNotificationSettings();
+    } on Object catch (e) {
+      debugPrint('إعدادات الإشعارات: $e');
+    }
+  }
+
+  /// الجدولة وحدة وراء وحدة: زوز في نفس الوقت (تبديل ومن بعدو نشاط) ينجمو
+  /// يخلّيو تذكير قديم بعد ما تلغى.
+  Future<void> _queue = Future.value();
+
+  @override
   Future<void> schedule(
+    List<PlannedReminder> reminders,
+    ReminderChannel channel,
+  ) => _queue = _queue.then((_) => _schedule(reminders, channel));
+
+  Future<void> _schedule(
     List<PlannedReminder> reminders,
     ReminderChannel channel,
   ) async {

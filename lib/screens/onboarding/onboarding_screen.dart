@@ -19,23 +19,34 @@ enum _Page { language, welcome, goal, minutes, schedule, start }
 /// اختبار تحديد المستوى ولا البداية من A0. في التعديل (من «حسابي») تتعرض
 /// الاختيارات برك.
 class OnboardingScreen extends StatefulWidget {
-  const OnboardingScreen({super.key, this.editing = false});
+  const OnboardingScreen({
+    super.key,
+    this.editing = false,
+    this.scheduleOnly = false,
+  });
 
   final bool editing;
 
+  /// في التعديل: الأيام والوقت برك (الخطة موجودة).
+  final bool scheduleOnly;
+
   /// تعديل الاختيارات من «حسابي».
-  static Future<void> edit(BuildContext context) => Navigator.of(context).push(
-    MaterialPageRoute<void>(
-      builder: (_) => const OnboardingScreen(editing: true),
-    ),
-  );
+  static Future<void> edit(BuildContext context, {bool scheduleOnly = false}) =>
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) =>
+              OnboardingScreen(editing: true, scheduleOnly: scheduleOnly),
+        ),
+      );
 
   @override
   State<OnboardingScreen> createState() => _OnboardingScreenState();
 }
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
-  late final List<_Page> _pages = widget.editing
+  late final List<_Page> _pages = widget.scheduleOnly
+      ? const [_Page.schedule]
+      : widget.editing
       ? const [_Page.goal, _Page.minutes, _Page.schedule]
       : _Page.values;
   int _index = 0;
@@ -103,11 +114,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     // اللغة المعروضة (العربية ولا لغة الهاتف) تتحفظ كاختيار.
     if (_page == _Page.language && !progress.languageChosen) {
       await progress.setLanguage(progress.language);
-      if (!mounted) return;
-    }
-    // إذن الإشعارات بعد ما يختار وقت الدراسة (موش قبل، باش يفهم علاش).
-    if (_page == _Page.schedule) {
-      await progress.reminders.requestPermission();
       if (!mounted) return;
     }
     if (_index < _pages.length - 1) {

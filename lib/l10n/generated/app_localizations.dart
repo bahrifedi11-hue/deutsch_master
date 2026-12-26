@@ -889,6 +889,264 @@ abstract class AppLocalizations {
   /// **'تعلّمت {days}. {waiting} حافظ على السلسلة!'**
   String reminderStreakBody(String days, String waiting);
 
+  /// No description provided for @reminderStudyTitle2.
+  ///
+  /// In ar, this message translates to:
+  /// **'موعدك مع الألمانية'**
+  String get reminderStudyTitle2;
+
+  /// No description provided for @reminderStudyBody2.
+  ///
+  /// In ar, this message translates to:
+  /// **'بضع دقائق تكفي اليوم. {waiting}'**
+  String reminderStudyBody2(String waiting);
+
+  /// No description provided for @reminderStudyTitle3.
+  ///
+  /// In ar, this message translates to:
+  /// **'خطوة صغيرة كل يوم'**
+  String get reminderStudyTitle3;
+
+  /// No description provided for @reminderStudyBody3.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} ابدأ الآن ولو بتمرين واحد.'**
+  String reminderStudyBody3(String waiting);
+
+  /// No description provided for @reminderStudyTitle4.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل أنت مستعدّ؟'**
+  String get reminderStudyTitle4;
+
+  /// No description provided for @reminderStudyBody4.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدأ وقت الدراسة. {waiting}'**
+  String reminderStudyBody4(String waiting);
+
+  /// No description provided for @reminderStudyTitle5.
+  ///
+  /// In ar, this message translates to:
+  /// **'الألمانية تنتظرك'**
+  String get reminderStudyTitle5;
+
+  /// No description provided for @reminderStudyBody5.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكمل من حيث توقّفت. {waiting}'**
+  String reminderStudyBody5(String waiting);
+
+  /// No description provided for @reminderStudyTitle6.
+  ///
+  /// In ar, this message translates to:
+  /// **'دقائق قليلة، فرق كبير'**
+  String get reminderStudyTitle6;
+
+  /// No description provided for @reminderStudyBody6.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} التكرار هو سرّ اللغة.'**
+  String reminderStudyBody6(String waiting);
+
+  /// No description provided for @reminderStudyTitle7.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقترب من هدفك'**
+  String get reminderStudyTitle7;
+
+  /// No description provided for @reminderStudyBody7.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل درس يقرّبك من هدفك. {waiting}'**
+  String reminderStudyBody7(String waiting);
+
+  /// No description provided for @reminderLaterTitle2.
+  ///
+  /// In ar, this message translates to:
+  /// **'يومك لم ينتهِ بعد'**
+  String get reminderLaterTitle2;
+
+  /// No description provided for @reminderLaterBody2.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} بضع دقائق تكفي.'**
+  String reminderLaterBody2(String waiting);
+
+  /// No description provided for @reminderLaterTitle3.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل نسيت الألمانية اليوم؟'**
+  String get reminderLaterTitle3;
+
+  /// No description provided for @reminderLaterBody3.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا بأس، ابدأ الآن. {waiting}'**
+  String reminderLaterBody3(String waiting);
+
+  /// No description provided for @reminderLaterTitle4.
+  ///
+  /// In ar, this message translates to:
+  /// **'فرصة ثانية اليوم'**
+  String get reminderLaterTitle4;
+
+  /// No description provided for @reminderLaterBody4.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} تمرين واحد أفضل من لا شيء.'**
+  String reminderLaterBody4(String waiting);
+
+  /// No description provided for @reminderLaterTitle5.
+  ///
+  /// In ar, this message translates to:
+  /// **'استراحة مع الألمانية؟'**
+  String get reminderLaterTitle5;
+
+  /// No description provided for @reminderLaterBody5.
+  ///
+  /// In ar, this message translates to:
+  /// **'خذ لحظة وتعلّم قليلاً. {waiting}'**
+  String reminderLaterBody5(String waiting);
+
+  /// No description provided for @reminderStreakTitle2.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا تفقد سلسلتك'**
+  String get reminderStreakTitle2;
+
+  /// No description provided for @reminderStreakBody2.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت {days}. تمرين واحد قبل النوم يكفي. {waiting}'**
+  String reminderStreakBody2(String days, String waiting);
+
+  /// No description provided for @reminderStreakTitle3.
+  ///
+  /// In ar, this message translates to:
+  /// **'بقي القليل من اليوم'**
+  String get reminderStreakTitle3;
+
+  /// No description provided for @reminderStreakBody3.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت {days}، فلا تتوقّف الآن. {waiting}'**
+  String reminderStreakBody3(String days, String waiting);
+
+  /// No description provided for @reminderStreakTitle4.
+  ///
+  /// In ar, this message translates to:
+  /// **'سلسلتك تنتظرك'**
+  String get reminderStreakTitle4;
+
+  /// No description provided for @reminderStreakBody4.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعلّمت {days}. دقائق قليلة وتستمرّ السلسلة. {waiting}'**
+  String reminderStreakBody4(String days, String waiting);
+
+  /// No description provided for @reminderStreakTitle5.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنقذ سلسلتك الليلة'**
+  String get reminderStreakTitle5;
+
+  /// No description provided for @reminderStreakBody5.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} لا تتوقّف بعد أن تعلّمت {days}.'**
+  String reminderStreakBody5(String waiting, String days);
+
+  /// No description provided for @notificationsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإشعارات'**
+  String get notificationsTitle;
+
+  /// No description provided for @notificationsEnable.
+  ///
+  /// In ar, this message translates to:
+  /// **'تفعيل الإشعارات'**
+  String get notificationsEnable;
+
+  /// No description provided for @notificationsStudy.
+  ///
+  /// In ar, this message translates to:
+  /// **'تذكير بوقت الدراسة'**
+  String get notificationsStudy;
+
+  /// No description provided for @notificationsStreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'تنبيه السلسلة في المساء'**
+  String get notificationsStreak;
+
+  /// No description provided for @notificationsLimits.
+  ///
+  /// In ar, this message translates to:
+  /// **'ثلاثة إشعارات في اليوم على الأكثر، ولا شيء بين العاشرة ليلاً والثامنة صباحاً.'**
+  String get notificationsLimits;
+
+  /// No description provided for @notificationsShifted.
+  ///
+  /// In ar, this message translates to:
+  /// **'وقت دراستك {chosen}، لذلك يصلك التذكير على الساعة {time}.'**
+  String notificationsShifted(String chosen, String time);
+
+  /// No description provided for @notificationsNoPlan.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر أيام الدراسة ووقتها لتصلك التذكيرات.'**
+  String get notificationsNoPlan;
+
+  /// No description provided for @notificationsBlocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإشعارات غير مسموحة في هاتفك.'**
+  String get notificationsBlocked;
+
+  /// No description provided for @notificationsAllow.
+  ///
+  /// In ar, this message translates to:
+  /// **'السماح بالإشعارات'**
+  String get notificationsAllow;
+
+  /// No description provided for @notificationsOpenSettings.
+  ///
+  /// In ar, this message translates to:
+  /// **'فتح إعدادات الهاتف'**
+  String get notificationsOpenSettings;
+
+  /// No description provided for @notificationsChangeTime.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيير الأيام والوقت'**
+  String get notificationsChangeTime;
+
+  /// No description provided for @notificationsOfferTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل نذكّرك بوقت الدراسة؟'**
+  String get notificationsOfferTitle;
+
+  /// No description provided for @notificationsOfferBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'يصلك تذكير قصير في الأيام والوقت الذي اخترته. يمكنك إيقافه متى شئت من «حسابي».'**
+  String get notificationsOfferBody;
+
+  /// No description provided for @notificationsOfferAccept.
+  ///
+  /// In ar, this message translates to:
+  /// **'نعم، ذكّرني'**
+  String get notificationsOfferAccept;
+
+  /// No description provided for @notificationsOfferLater.
+  ///
+  /// In ar, this message translates to:
+  /// **'لاحقاً'**
+  String get notificationsOfferLater;
+
   /// No description provided for @reminderChannelName.
   ///
   /// In ar, this message translates to:

@@ -8,6 +8,7 @@ import '../onboarding/study_plan_tile.dart';
 import '../placement/placement_cards.dart';
 import 'about_screen.dart';
 import 'language_tile.dart';
+import 'notifications_tile.dart';
 
 /// «حسابي»: إعدادات الطالب ونتائجه.
 class ProfileScreen extends StatelessWidget {
@@ -27,6 +28,8 @@ class ProfileScreen extends StatelessWidget {
         SizedBox(height: 12),
         AccountTile(),
         StudyPlanTile(),
+        SizedBox(height: 12),
+        NotificationsTile(),
         SizedBox(height: 12),
         LanguageTile(),
         SizedBox(height: 12),

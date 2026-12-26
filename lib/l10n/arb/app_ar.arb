@@ -505,6 +505,169 @@
       }
     }
   },
+  "reminderStudyTitle2": "موعدك مع الألمانية",
+  "reminderStudyBody2": "بضع دقائق تكفي اليوم. {waiting}",
+  "@reminderStudyBody2": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStudyTitle3": "خطوة صغيرة كل يوم",
+  "reminderStudyBody3": "{waiting} ابدأ الآن ولو بتمرين واحد.",
+  "@reminderStudyBody3": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStudyTitle4": "هل أنت مستعدّ؟",
+  "reminderStudyBody4": "بدأ وقت الدراسة. {waiting}",
+  "@reminderStudyBody4": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStudyTitle5": "الألمانية تنتظرك",
+  "reminderStudyBody5": "أكمل من حيث توقّفت. {waiting}",
+  "@reminderStudyBody5": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStudyTitle6": "دقائق قليلة، فرق كبير",
+  "reminderStudyBody6": "{waiting} التكرار هو سرّ اللغة.",
+  "@reminderStudyBody6": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStudyTitle7": "اقترب من هدفك",
+  "reminderStudyBody7": "كل درس يقرّبك من هدفك. {waiting}",
+  "@reminderStudyBody7": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderLaterTitle2": "يومك لم ينتهِ بعد",
+  "reminderLaterBody2": "{waiting} بضع دقائق تكفي.",
+  "@reminderLaterBody2": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderLaterTitle3": "هل نسيت الألمانية اليوم؟",
+  "reminderLaterBody3": "لا بأس، ابدأ الآن. {waiting}",
+  "@reminderLaterBody3": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderLaterTitle4": "فرصة ثانية اليوم",
+  "reminderLaterBody4": "{waiting} تمرين واحد أفضل من لا شيء.",
+  "@reminderLaterBody4": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderLaterTitle5": "استراحة مع الألمانية؟",
+  "reminderLaterBody5": "خذ لحظة وتعلّم قليلاً. {waiting}",
+  "@reminderLaterBody5": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStreakTitle2": "لا تفقد سلسلتك",
+  "reminderStreakBody2": "تعلّمت {days}. تمرين واحد قبل النوم يكفي. {waiting}",
+  "@reminderStreakBody2": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStreakTitle3": "بقي القليل من اليوم",
+  "reminderStreakBody3": "تعلّمت {days}، فلا تتوقّف الآن. {waiting}",
+  "@reminderStreakBody3": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStreakTitle4": "سلسلتك تنتظرك",
+  "reminderStreakBody4": "تعلّمت {days}. دقائق قليلة وتستمرّ السلسلة. {waiting}",
+  "@reminderStreakBody4": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderStreakTitle5": "أنقذ سلسلتك الليلة",
+  "reminderStreakBody5": "{waiting} لا تتوقّف بعد أن تعلّمت {days}.",
+  "@reminderStreakBody5": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsTitle": "الإشعارات",
+  "notificationsEnable": "تفعيل الإشعارات",
+  "notificationsStudy": "تذكير بوقت الدراسة",
+  "notificationsStreak": "تنبيه السلسلة في المساء",
+  "notificationsLimits": "ثلاثة إشعارات في اليوم على الأكثر، ولا شيء بين العاشرة ليلاً والثامنة صباحاً.",
+  "notificationsShifted": "وقت دراستك {chosen}، لذلك يصلك التذكير على الساعة {time}.",
+  "@notificationsShifted": {
+    "placeholders": {
+      "chosen": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsNoPlan": "اختر أيام الدراسة ووقتها لتصلك التذكيرات.",
+  "notificationsBlocked": "الإشعارات غير مسموحة في هاتفك.",
+  "notificationsAllow": "السماح بالإشعارات",
+  "notificationsOpenSettings": "فتح إعدادات الهاتف",
+  "notificationsChangeTime": "تغيير الأيام والوقت",
+  "notificationsOfferTitle": "هل نذكّرك بوقت الدراسة؟",
+  "notificationsOfferBody": "يصلك تذكير قصير في الأيام والوقت الذي اخترته. يمكنك إيقافه متى شئت من «حسابي».",
+  "notificationsOfferAccept": "نعم، ذكّرني",
+  "notificationsOfferLater": "لاحقاً",
   "reminderChannelName": "تذكيرات الدراسة",
   "reminderChannelDescription": "تذكير في وقت الدراسة وحين تقترب السلسلة من الانقطاع",
   "waitingLesson": "ينتظرك درس «{lesson}».",

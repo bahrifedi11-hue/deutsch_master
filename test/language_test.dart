@@ -1,6 +1,6 @@
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
-import 'package:deutsch_master/models/motivation.dart';
+import 'package:deutsch_master/models/reminder_plan.dart';
 import 'package:deutsch_master/services/reminders.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:flutter_test/flutter_test.dart';

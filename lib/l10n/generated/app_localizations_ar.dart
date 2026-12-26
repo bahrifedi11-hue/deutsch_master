@@ -734,6 +734,167 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get reminderStudyTitle2 => 'موعدك مع الألمانية';
+
+  @override
+  String reminderStudyBody2(String waiting) {
+    return 'بضع دقائق تكفي اليوم. $waiting';
+  }
+
+  @override
+  String get reminderStudyTitle3 => 'خطوة صغيرة كل يوم';
+
+  @override
+  String reminderStudyBody3(String waiting) {
+    return '$waiting ابدأ الآن ولو بتمرين واحد.';
+  }
+
+  @override
+  String get reminderStudyTitle4 => 'هل أنت مستعدّ؟';
+
+  @override
+  String reminderStudyBody4(String waiting) {
+    return 'بدأ وقت الدراسة. $waiting';
+  }
+
+  @override
+  String get reminderStudyTitle5 => 'الألمانية تنتظرك';
+
+  @override
+  String reminderStudyBody5(String waiting) {
+    return 'أكمل من حيث توقّفت. $waiting';
+  }
+
+  @override
+  String get reminderStudyTitle6 => 'دقائق قليلة، فرق كبير';
+
+  @override
+  String reminderStudyBody6(String waiting) {
+    return '$waiting التكرار هو سرّ اللغة.';
+  }
+
+  @override
+  String get reminderStudyTitle7 => 'اقترب من هدفك';
+
+  @override
+  String reminderStudyBody7(String waiting) {
+    return 'كل درس يقرّبك من هدفك. $waiting';
+  }
+
+  @override
+  String get reminderLaterTitle2 => 'يومك لم ينتهِ بعد';
+
+  @override
+  String reminderLaterBody2(String waiting) {
+    return '$waiting بضع دقائق تكفي.';
+  }
+
+  @override
+  String get reminderLaterTitle3 => 'هل نسيت الألمانية اليوم؟';
+
+  @override
+  String reminderLaterBody3(String waiting) {
+    return 'لا بأس، ابدأ الآن. $waiting';
+  }
+
+  @override
+  String get reminderLaterTitle4 => 'فرصة ثانية اليوم';
+
+  @override
+  String reminderLaterBody4(String waiting) {
+    return '$waiting تمرين واحد أفضل من لا شيء.';
+  }
+
+  @override
+  String get reminderLaterTitle5 => 'استراحة مع الألمانية؟';
+
+  @override
+  String reminderLaterBody5(String waiting) {
+    return 'خذ لحظة وتعلّم قليلاً. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle2 => 'لا تفقد سلسلتك';
+
+  @override
+  String reminderStreakBody2(String days, String waiting) {
+    return 'تعلّمت $days. تمرين واحد قبل النوم يكفي. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle3 => 'بقي القليل من اليوم';
+
+  @override
+  String reminderStreakBody3(String days, String waiting) {
+    return 'تعلّمت $days، فلا تتوقّف الآن. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle4 => 'سلسلتك تنتظرك';
+
+  @override
+  String reminderStreakBody4(String days, String waiting) {
+    return 'تعلّمت $days. دقائق قليلة وتستمرّ السلسلة. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle5 => 'أنقذ سلسلتك الليلة';
+
+  @override
+  String reminderStreakBody5(String waiting, String days) {
+    return '$waiting لا تتوقّف بعد أن تعلّمت $days.';
+  }
+
+  @override
+  String get notificationsTitle => 'الإشعارات';
+
+  @override
+  String get notificationsEnable => 'تفعيل الإشعارات';
+
+  @override
+  String get notificationsStudy => 'تذكير بوقت الدراسة';
+
+  @override
+  String get notificationsStreak => 'تنبيه السلسلة في المساء';
+
+  @override
+  String get notificationsLimits =>
+      'ثلاثة إشعارات في اليوم على الأكثر، ولا شيء بين العاشرة ليلاً والثامنة صباحاً.';
+
+  @override
+  String notificationsShifted(String chosen, String time) {
+    return 'وقت دراستك $chosen، لذلك يصلك التذكير على الساعة $time.';
+  }
+
+  @override
+  String get notificationsNoPlan => 'اختر أيام الدراسة ووقتها لتصلك التذكيرات.';
+
+  @override
+  String get notificationsBlocked => 'الإشعارات غير مسموحة في هاتفك.';
+
+  @override
+  String get notificationsAllow => 'السماح بالإشعارات';
+
+  @override
+  String get notificationsOpenSettings => 'فتح إعدادات الهاتف';
+
+  @override
+  String get notificationsChangeTime => 'تغيير الأيام والوقت';
+
+  @override
+  String get notificationsOfferTitle => 'هل نذكّرك بوقت الدراسة؟';
+
+  @override
+  String get notificationsOfferBody =>
+      'يصلك تذكير قصير في الأيام والوقت الذي اخترته. يمكنك إيقافه متى شئت من «حسابي».';
+
+  @override
+  String get notificationsOfferAccept => 'نعم، ذكّرني';
+
+  @override
+  String get notificationsOfferLater => 'لاحقاً';
+
+  @override
   String get reminderChannelName => 'تذكيرات الدراسة';
 
   @override

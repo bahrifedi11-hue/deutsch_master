@@ -19,6 +19,7 @@ import '../models/exercise.dart';
 import '../models/exercise_key.dart';
 import '../models/lesson_status.dart';
 import '../models/motivation.dart';
+import '../models/reminder_plan.dart';
 import '../services/reminders.dart';
 import '../models/level.dart';
 import '../models/quiz_track.dart';
@@ -101,7 +102,9 @@ class ProgressController extends ChangeNotifier {
        _content = LocalizedContent.source(levels, {
          for (final e in ExamCatalog.all) e.id: e,
        }),
-       _accountOfferDismissed = store.loadAccountOfferDismissed() {
+       _accountOfferDismissed = store.loadAccountOfferDismissed(),
+       _reminderSettings = store.loadReminderSettings(),
+       _reminderOfferDismissed = store.loadReminderOfferDismissed() {
     _readStore();
     _ensureLevelStarts();
     ExerciseKeys.register(levels);
@@ -276,6 +279,9 @@ class ProgressController extends ChangeNotifier {
   String? _placementLevel;
   bool _placementSkipped = false;
   bool _accountOfferDismissed;
+  ReminderSettings _reminderSettings;
+  bool _reminderOfferDismissed;
+  bool _remindersAllowed = true;
   StudyPlan? _studyPlan;
   AppLanguage? _language;
   Motivation _motivation = Motivation();
@@ -1135,6 +1141,57 @@ class ProgressController extends ChangeNotifier {
     return l10n.waitingAnything;
   }
 
+  /// اختيارات الطالب في «حسابي» ← «الإشعارات».
+  ReminderSettings get reminderSettings => _reminderSettings;
+
+  Future<void> setReminderSettings(ReminderSettings settings) async {
+    _reminderSettings = settings;
+    notifyListeners();
+    await Future.wait([
+      _store.saveReminderSettings(settings),
+      rescheduleReminders(),
+    ]);
+  }
+
+  /// الهاتف يسمح بالإشعارات (آخر مرّة سألناه، [refreshReminders]).
+  bool get remindersAllowed => _remindersAllowed;
+
+  /// اقتراح التذكيرات في الرئيسية: بعد أوّل درس، والإذن ناقص، حتى يجاوب.
+  bool get offersReminders =>
+      !_remindersAllowed &&
+      !_reminderOfferDismissed &&
+      _reminderSettings.enabled &&
+      _studyPlan != null &&
+      _completed.isNotEmpty;
+
+  /// كي يتحلّ التطبيق ولا يرجع من الخلفية: الإذن ينجم يتبدّل من إعدادات
+  /// الهاتف، والتذكيرات تتجدول لأيام جداد.
+  Future<void> refreshReminders() async {
+    _setRemindersAllowed(await reminders.isAllowed());
+    await rescheduleReminders();
+  }
+
+  void _setRemindersAllowed(bool allowed) {
+    if (allowed == _remindersAllowed) return;
+    _remindersAllowed = allowed;
+    notifyListeners();
+  }
+
+  /// يطلب إذن الهاتف (الطالب وافق في التطبيق)، ويرجّع الجواب.
+  Future<bool> requestReminderPermission() async {
+    final allowed = await reminders.requestPermission();
+    _setRemindersAllowed(allowed);
+    await dismissReminderOffer();
+    if (allowed) await rescheduleReminders();
+    return allowed;
+  }
+
+  Future<void> dismissReminderOffer() async {
+    _reminderOfferDismissed = true;
+    notifyListeners();
+    await _store.saveReminderOfferDismissed();
+  }
+
   /// يعاود يجدول تذكيرات الأيام الجاية حسب أيام الدراسة ووقتها.
   Future<void> rescheduleReminders() {
     final plan = _studyPlan;
@@ -1153,6 +1210,7 @@ class ProgressController extends ChangeNotifier {
         streak: streak,
         waitingToday: _waiting(l10n, today: true),
         waitingLater: _waiting(l10n, today: false),
+        settings: _reminderSettings,
       ),
       channel,
     );

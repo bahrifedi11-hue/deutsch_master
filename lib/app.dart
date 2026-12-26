@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import 'l10n/l10n.dart';
@@ -32,7 +34,7 @@ class DeutschMasterApp extends StatelessWidget {
             locale: progress.language.locale,
             supportedLocales: AppLocalizations.supportedLocales,
             localizationsDelegates: appLocalizationsDelegates,
-            home: const _Home(),
+            home: _Home(progress: progress),
           ),
         ),
       ),
@@ -41,8 +43,34 @@ class DeutschMasterApp extends StatelessWidget {
 }
 
 /// البداية (Onboarding) لطالب جديد، ومن بعد التبويبات.
-class _Home extends StatelessWidget {
-  const _Home();
+class _Home extends StatefulWidget {
+  const _Home({required this.progress});
+
+  final ProgressController progress;
+
+  @override
+  State<_Home> createState() => _HomeState();
+}
+
+class _HomeState extends State<_Home> with WidgetsBindingObserver {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) {
+      unawaited(widget.progress.refreshReminders());
+    }
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) => ProgressScope.of(context).onboardingDone

@@ -646,6 +646,169 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get reminderStudyTitle2 => 'Your date with German';
+
+  @override
+  String reminderStudyBody2(String waiting) {
+    return 'A few minutes are enough today. $waiting';
+  }
+
+  @override
+  String get reminderStudyTitle3 => 'One small step every day';
+
+  @override
+  String reminderStudyBody3(String waiting) {
+    return '$waiting Start now, even with a single exercise.';
+  }
+
+  @override
+  String get reminderStudyTitle4 => 'Are you ready?';
+
+  @override
+  String reminderStudyBody4(String waiting) {
+    return 'It’s your study time. $waiting';
+  }
+
+  @override
+  String get reminderStudyTitle5 => 'German is waiting for you';
+
+  @override
+  String reminderStudyBody5(String waiting) {
+    return 'Carry on where you stopped. $waiting';
+  }
+
+  @override
+  String get reminderStudyTitle6 => 'A few minutes, a big difference';
+
+  @override
+  String reminderStudyBody6(String waiting) {
+    return '$waiting Repetition is the key to a language.';
+  }
+
+  @override
+  String get reminderStudyTitle7 => 'Get closer to your goal';
+
+  @override
+  String reminderStudyBody7(String waiting) {
+    return 'Every lesson brings you closer to your goal. $waiting';
+  }
+
+  @override
+  String get reminderLaterTitle2 => 'Your day isn’t over yet';
+
+  @override
+  String reminderLaterBody2(String waiting) {
+    return '$waiting A few minutes are enough.';
+  }
+
+  @override
+  String get reminderLaterTitle3 => 'Did you forget German today?';
+
+  @override
+  String reminderLaterBody3(String waiting) {
+    return 'No problem, start now. $waiting';
+  }
+
+  @override
+  String get reminderLaterTitle4 => 'A second chance today';
+
+  @override
+  String reminderLaterBody4(String waiting) {
+    return '$waiting One exercise is better than none.';
+  }
+
+  @override
+  String get reminderLaterTitle5 => 'A German break?';
+
+  @override
+  String reminderLaterBody5(String waiting) {
+    return 'Take a moment and learn a little. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle2 => 'Don’t lose your streak';
+
+  @override
+  String reminderStreakBody2(String days, String waiting) {
+    return 'You have studied $days. One exercise before bed is enough. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle3 => 'The day is almost over';
+
+  @override
+  String reminderStreakBody3(String days, String waiting) {
+    return 'You have studied $days, so don’t stop now. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle4 => 'Your streak is waiting';
+
+  @override
+  String reminderStreakBody4(String days, String waiting) {
+    return 'You have studied $days. A few minutes keep it going. $waiting';
+  }
+
+  @override
+  String get reminderStreakTitle5 => 'Save your streak tonight';
+
+  @override
+  String reminderStreakBody5(String waiting, String days) {
+    return '$waiting Don’t stop after studying $days.';
+  }
+
+  @override
+  String get notificationsTitle => 'Notifications';
+
+  @override
+  String get notificationsEnable => 'Turn on notifications';
+
+  @override
+  String get notificationsStudy => 'Study time reminder';
+
+  @override
+  String get notificationsStreak => 'Evening streak alert';
+
+  @override
+  String get notificationsLimits =>
+      'Three notifications a day at most, and nothing between 10 pm and 8 am.';
+
+  @override
+  String notificationsShifted(String chosen, String time) {
+    return 'Your study time is $chosen, so the reminder comes at $time.';
+  }
+
+  @override
+  String get notificationsNoPlan =>
+      'Choose your study days and time to get reminders.';
+
+  @override
+  String get notificationsBlocked =>
+      'Notifications are not allowed on your phone.';
+
+  @override
+  String get notificationsAllow => 'Allow notifications';
+
+  @override
+  String get notificationsOpenSettings => 'Open phone settings';
+
+  @override
+  String get notificationsChangeTime => 'Change days and time';
+
+  @override
+  String get notificationsOfferTitle => 'Shall we remind you to study?';
+
+  @override
+  String get notificationsOfferBody =>
+      'You get a short reminder on the days and at the time you chose. You can turn it off at any time in “Profile”.';
+
+  @override
+  String get notificationsOfferAccept => 'Yes, remind me';
+
+  @override
+  String get notificationsOfferLater => 'Later';
+
+  @override
   String get reminderChannelName => 'Study reminders';
 
   @override

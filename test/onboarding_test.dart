@@ -87,7 +87,7 @@ void main() {
       expect(arL10n.planGoal(reloaded.studyPlan!), 'الدراسة في النمسا');
     });
 
-    testWidgets('إذن الإشعارات يتطلب في الخطوة 5، بعد اختيار الوقت', (
+    testWidgets('إذن الإشعارات ما يتطلبش في البداية (أوّل فتحة)', (
       tester,
     ) async {
       final progress = await pumpApp(tester, const {}, false);
@@ -95,21 +95,16 @@ void main() {
       // اللغة، الترحيب، الهدف، الوقت اليومي: ما يتطلبش.
       await tapKey(tester, 'onboarding-next');
       await tapKey(tester, 'onboarding-next');
-      expect(reminders.permissionRequests, 0);
       await tapKey(tester, 'goal-travel');
       await tapKey(tester, 'onboarding-next');
-      expect(reminders.permissionRequests, 0);
       await tapKey(tester, 'minutes-20');
       await tapKey(tester, 'onboarding-next');
-      // الخطوة 5: الأيام والوقت. الإذن ما يتطلبش قبل ما يكمّلها.
       expect(find.byKey(const ValueKey('onboarding-schedule')), findsOneWidget);
       expect(find.textContaining('5 من'), findsOneWidget);
-      expect(reminders.permissionRequests, 0);
       await tapKey(tester, 'onboarding-next');
-      expect(reminders.permissionRequests, 1);
       expect(find.byKey(const ValueKey('onboarding-start')), findsOneWidget);
       await tapKey(tester, 'onboarding-a0');
-      expect(reminders.permissionRequests, 1);
+      expect(reminders.permissionRequests, 0);
     });
 
     testWidgets('البداية ← اختبار تحديد المستوى', (tester) async {

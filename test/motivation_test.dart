@@ -278,66 +278,6 @@ void main() {
     });
   });
 
-  group('planReminders', () {
-    // الخميس 3/12 الساعة 12.
-    final now = DateTime(2026, 12, 3, 12);
-
-    List<PlannedReminder> plan0({
-      bool activeToday = false,
-      int streak = 0,
-      DateTime? at,
-    }) => planReminders(
-      l10n: arL10n,
-      plan: plan,
-      now: at ?? now,
-      activeToday: activeToday,
-      streak: streak,
-      waitingToday: 'ينتظرك درس «اليوم».',
-      waitingLater: 'ينتظرك درس «غداً».',
-    );
-
-    test('في وقت الدراسة وبعد ساعتين، أيام الدراسة برك', () {
-      final r = plan0();
-      expect(r[0].at, DateTime(2026, 12, 3, 18));
-      expect(r[1].at, DateTime(2026, 12, 3, 20));
-      expect(r[0].body, 'ينتظرك درس «اليوم».');
-      expect(r[2].body, 'ينتظرك درس «غداً».');
-      // السبت والأحد بلا تذكيرات.
-      expect(r.where((x) => x.at.weekday >= 6), isEmpty);
-      // الخميس، الجمعة، والاثنين حتى الأربعاء: يومين × 5.
-      expect(r, hasLength(10));
-    });
-
-    test('النشاط اليوم يلغي تذكيرات اليوم، والوقت اللي فات ما يتجدولش', () {
-      expect(plan0(activeToday: true).where((x) => x.at.day == 3), isEmpty);
-      final evening = plan0(at: DateTime(2026, 12, 3, 19));
-      expect(evening.first.at, DateTime(2026, 12, 3, 20));
-    });
-
-    test('السلسلة: تذكير ثالث، 3 في النهار على الأكثر', () {
-      final r = plan0(streak: 5);
-      final today = r.where((x) => x.at.day == 3).toList();
-      expect(today, hasLength(3));
-      expect(today.last.at, DateTime(2026, 12, 3, 21));
-      expect(today.last.body, contains('5'));
-
-      final tomorrow = plan0(
-        activeToday: true,
-        streak: 5,
-      ).where((x) => x.at.day == 4).toList();
-      expect(tomorrow, hasLength(3));
-      expect(tomorrow.last.title, 'سلسلتك في خطر');
-
-      final counts = <int, int>{};
-      for (final x in r) {
-        counts[x.at.day] = (counts[x.at.day] ?? 0) + 1;
-      }
-      expect(counts.values.every((n) => n <= 3), isTrue);
-      final ids = r.map((x) => x.id).toSet();
-      expect(ids, hasLength(r.length));
-    });
-  });
-
   group('الواجهة', () {
     testWidgets('الرئيسية: السلسلة وXP', (tester) async {
       final c = await pumpApp(tester);

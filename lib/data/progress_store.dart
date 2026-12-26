@@ -7,6 +7,7 @@ import '../models/motivation.dart';
 import '../models/placement.dart';
 import '../models/progress_merge.dart';
 import '../models/reading.dart';
+import '../models/reminder_plan.dart';
 import '../models/study_plan.dart';
 
 /// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة، حالة اختبارات كل درس،
@@ -34,6 +35,8 @@ class ProgressStore {
   static const _mistakesKey = 'mistakes';
   static const _languageKey = 'settings.explanationLanguage';
   static const _accountOfferKey = 'account.offer_dismissed';
+  static const _reminderSettingsKey = 'reminders.settings';
+  static const _reminderOfferKey = 'reminders.offer_dismissed';
   static const _syncOwnerKey = 'sync.owner';
   static const _syncBasePrefix = 'sync.base.';
 
@@ -238,6 +241,21 @@ class ProgressStore {
 
   Future<void> saveAccountOfferDismissed() =>
       _prefs.setBool(_accountOfferKey, true);
+
+  // ── الإشعارات (على الهاتف هذا برك، ما تتزامنش) ────────────────────────
+
+  ReminderSettings loadReminderSettings() =>
+      ReminderSettings.fromJson(_readJson(_reminderSettingsKey) ?? const {});
+
+  Future<void> saveReminderSettings(ReminderSettings settings) =>
+      _prefs.setString(_reminderSettingsKey, jsonEncode(settings.toJson()));
+
+  /// جاوب على اقتراح التذكيرات في الرئيسية.
+  bool loadReminderOfferDismissed() =>
+      _prefs.getBool(_reminderOfferKey) ?? false;
+
+  Future<void> saveReminderOfferDismissed() =>
+      _prefs.setBool(_reminderOfferKey, true);
 
   // ── لغة الشرح ─────────────────────────────────────────────────────────
 

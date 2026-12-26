@@ -12,6 +12,7 @@ import '../leaderboard/leaderboard_tile.dart';
 import '../lesson/lesson_screen.dart';
 import '../motivation/motivation_cards.dart';
 import '../placement/placement_cards.dart';
+import 'notifications_offer_card.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -43,7 +44,11 @@ class HomeScreen extends StatelessWidget {
               ? () => ExamScreen.open(context, exam)
               : null,
         ),
-        if (AccountOfferCard.shouldShow(
+        // اقتراح واحد في المرّة: التذكيرات، ومن بعد الحساب.
+        if (progress.offersReminders) ...[
+          const SizedBox(height: 16),
+          const NotificationsOfferCard(),
+        ] else if (AccountOfferCard.shouldShow(
           AccountScope.maybeOf(context),
           progress,
         )) ...[
