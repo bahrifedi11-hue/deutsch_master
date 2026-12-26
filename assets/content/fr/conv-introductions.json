@@ -1,0 +1,358 @@
+{
+  "conv-introductions/title": {
+    "text": "Faire connaissance",
+    "source": "2bad2e84"
+  },
+  "conv-introductions/a1/dialogue/0/translation": {
+    "text": "Salut ! Je m’appelle Lina. Et toi, comment t’appelles-tu ?",
+    "source": "4865fea3"
+  },
+  "conv-introductions/a1/dialogue/1/translation": {
+    "text": "Je suis Tom. D’où viens-tu ?",
+    "source": "939c3446"
+  },
+  "conv-introductions/a1/dialogue/2/translation": {
+    "text": "Je viens de Tunisie. Et toi ?",
+    "source": "c1593ee6"
+  },
+  "conv-introductions/a1/dialogue/3/translation": {
+    "text": "Je viens d’Autriche. J’habite maintenant à Berlin.",
+    "source": "c2a4865f"
+  },
+  "conv-introductions/a1/dialogue/4/translation": {
+    "text": "J’apprends l’allemand ici.",
+    "source": "dc56d2f5"
+  },
+  "conv-introductions/a1/dialogue/5/translation": {
+    "text": "Super ! Enchanté, Lina.",
+    "source": "0bfef399"
+  },
+  "conv-introductions/a1/phrases/0/translation": {
+    "text": "Je m’appelle …",
+    "source": "ae726d1c"
+  },
+  "conv-introductions/a1/phrases/1/translation": {
+    "text": "Je viens du Maroc.",
+    "source": "ea0a9ec8"
+  },
+  "conv-introductions/a1/phrases/2/translation": {
+    "text": "J’habite à Hambourg.",
+    "source": "578377c0"
+  },
+  "conv-introductions/a1/phrases/3/translation": {
+    "text": "J’ai 25 ans.",
+    "source": "58e4f518"
+  },
+  "conv-introductions/a1/phrases/4/translation": {
+    "text": "Je parle arabe et français.",
+    "source": "a8ae7521"
+  },
+  "conv-introductions/a1/phrases/5/translation": {
+    "text": "J’apprends l’allemand depuis un mois.",
+    "source": "b9f29c9e"
+  },
+  "conv-introductions/a1/phrases/6/translation": {
+    "text": "Enchanté !",
+    "source": "f9cf3124"
+  },
+  "conv-introductions/a1/phrases/7/translation": {
+    "text": "Comment ça s’écrit ?",
+    "source": "bfcaa40f"
+  },
+  "conv-introductions/a1/phrases/8/translation": {
+    "text": "Parlez lentement, s’il vous plaît.",
+    "source": "bdd0cab8"
+  },
+  "conv-introductions/a1/phrases/9/translation": {
+    "text": "À bientôt !",
+    "source": "9d21c1be"
+  },
+  "conv-introductions/a1/questions/0/translation": {
+    "text": "Comment t’appelles-tu ?",
+    "source": "c0898039"
+  },
+  "conv-introductions/a1/questions/1/translation": {
+    "text": "D’où viens-tu ?",
+    "source": "dca21d52"
+  },
+  "conv-introductions/a1/questions/2/translation": {
+    "text": "Où habites-tu ?",
+    "source": "206e120d"
+  },
+  "conv-introductions/a1/questions/3/translation": {
+    "text": "Quel âge as-tu ?",
+    "source": "f6ff7b5e"
+  },
+  "conv-introductions/a1/questions/4/translation": {
+    "text": "Quelles langues parles-tu ?",
+    "source": "64106750"
+  },
+  "conv-introductions/a2/dialogue/0/translation": {
+    "text": "Salut, la place est encore libre ?",
+    "source": "8c305da5"
+  },
+  "conv-introductions/a2/dialogue/1/translation": {
+    "text": "Oui, bien sûr. Tu es nouveau dans le cours ?",
+    "source": "5f1e3088"
+  },
+  "conv-introductions/a2/dialogue/2/translation": {
+    "text": "Oui, j’ai emménagé à Leipzig la semaine dernière.",
+    "source": "566d671d"
+  },
+  "conv-introductions/a2/dialogue/3/translation": {
+    "text": "Bienvenue ! Pourquoi as-tu choisi Leipzig ?",
+    "source": "94572d5b"
+  },
+  "conv-introductions/a2/dialogue/4/translation": {
+    "text": "Parce que ma sœur travaille ici. Et toi, que fais-tu ?",
+    "source": "71d82dc8"
+  },
+  "conv-introductions/a2/dialogue/5/translation": {
+    "text": "J’étudie la musique. Après le cours, on boit souvent un café. Viens avec nous !",
+    "source": "01af8af4"
+  },
+  "conv-introductions/a2/phrases/0/translation": {
+    "text": "J’ai emménagé ici il y a deux mois.",
+    "source": "76c02318"
+  },
+  "conv-introductions/a2/phrases/1/translation": {
+    "text": "Je suis né à Tunis.",
+    "source": "c61eaf2a"
+  },
+  "conv-introductions/a2/phrases/2/translation": {
+    "text": "J’ai grandi dans une petite ville.",
+    "source": "b5fbe7ee"
+  },
+  "conv-introductions/a2/phrases/3/translation": {
+    "text": "Avant, j’ai travaillé dans un hôtel.",
+    "source": "6cd7c0e3"
+  },
+  "conv-introductions/a2/phrases/4/translation": {
+    "text": "J’apprends l’allemand parce que je veux travailler ici.",
+    "source": "4ae014e1"
+  },
+  "conv-introductions/a2/phrases/5/translation": {
+    "text": "Je peux te présenter mon ami ?",
+    "source": "41374ed8"
+  },
+  "conv-introductions/a2/phrases/6/translation": {
+    "text": "On se tutoie ?",
+    "source": "45c7b86e"
+  },
+  "conv-introductions/a2/phrases/7/translation": {
+    "text": "Depuis combien de temps vis-tu ici ?",
+    "source": "bea6f513"
+  },
+  "conv-introductions/a2/phrases/8/translation": {
+    "text": "Tu me donnes ton numéro ?",
+    "source": "bfecb09e"
+  },
+  "conv-introductions/a2/phrases/9/translation": {
+    "text": "J’ai été content de faire ta connaissance.",
+    "source": "48801077"
+  },
+  "conv-introductions/a2/questions/0/translation": {
+    "text": "Où es-tu né et où as-tu grandi ?",
+    "source": "2b04bbad"
+  },
+  "conv-introductions/a2/questions/1/translation": {
+    "text": "Pourquoi apprends-tu l’allemand ?",
+    "source": "f19f6ce5"
+  },
+  "conv-introductions/a2/questions/2/translation": {
+    "text": "Que faisais-tu avant ?",
+    "source": "9e9980c5"
+  },
+  "conv-introductions/a2/questions/3/translation": {
+    "text": "Comment as-tu rencontré ton meilleur ami ?",
+    "source": "0f98d05e"
+  },
+  "conv-introductions/a2/questions/4/translation": {
+    "text": "Qu’aimes-tu faire le week-end ?",
+    "source": "6239e7f2"
+  },
+  "conv-introductions/b1/dialogue/0/translation": {
+    "text": "Bonsoir, je crois que nous ne nous connaissons pas encore.",
+    "source": "1441848f"
+  },
+  "conv-introductions/b1/dialogue/1/translation": {
+    "text": "Bonsoir ! Karim Amri, je suis le nouveau voisin du deuxième étage.",
+    "source": "1dfcf4dd"
+  },
+  "conv-introductions/b1/dialogue/2/translation": {
+    "text": "Ah, très bien ! Vous êtes-vous déjà bien installé ?",
+    "source": "6e80b60c"
+  },
+  "conv-introductions/b1/dialogue/3/translation": {
+    "text": "Oui, merci. Au début, tout m’était étranger, mais maintenant je me sens bien.",
+    "source": "de8a82d4"
+  },
+  "conv-introductions/b1/dialogue/4/translation": {
+    "text": "Et qu’est-ce qui vous a amené dans notre ville ?",
+    "source": "a6ba6b3a"
+  },
+  "conv-introductions/b1/dialogue/5/translation": {
+    "text": "Mon entreprise m’a proposé ici un poste que je ne pouvais pas refuser.",
+    "source": "b1d83f96"
+  },
+  "conv-introductions/b1/dialogue/6/translation": {
+    "text": "Si vous avez des questions, sonnez simplement chez moi.",
+    "source": "24ca2fd1"
+  },
+  "conv-introductions/b1/dialogue/7/translation": {
+    "text": "C’est très gentil de votre part.",
+    "source": "7117cb4b"
+  },
+  "conv-introductions/b1/phrases/0/translation": {
+    "text": "Je m’intéresse surtout à la technique.",
+    "source": "1d709ef1"
+  },
+  "conv-introductions/b1/phrases/1/translation": {
+    "text": "À l’origine, je viens d’un petit village.",
+    "source": "5a6d452a"
+  },
+  "conv-introductions/b1/phrases/2/translation": {
+    "text": "Après avoir fini l’école, je suis parti à l’étranger.",
+    "source": "7244da1f"
+  },
+  "conv-introductions/b1/phrases/3/translation": {
+    "text": "Je me suis vite habitué à la vie ici.",
+    "source": "1fd09244"
+  },
+  "conv-introductions/b1/phrases/4/translation": {
+    "text": "Que faites-vous dans la vie ?",
+    "source": "fb473da4"
+  },
+  "conv-introductions/b1/phrases/5/translation": {
+    "text": "Je me décrirais comme quelqu’un de calme.",
+    "source": "ab946925"
+  },
+  "conv-introductions/b1/phrases/6/translation": {
+    "text": "Nous nous sommes rencontrés au travail.",
+    "source": "204eddd5"
+  },
+  "conv-introductions/b1/phrases/7/translation": {
+    "text": "J’aborde facilement de nouvelles personnes.",
+    "source": "e1c23cd6"
+  },
+  "conv-introductions/b1/phrases/8/translation": {
+    "text": "Ma famille me manque parfois.",
+    "source": "f4ac55f8"
+  },
+  "conv-introductions/b1/phrases/9/translation": {
+    "text": "Restons en contact.",
+    "source": "2ec5a2d7"
+  },
+  "conv-introductions/b1/questions/0/translation": {
+    "text": "Comment décrirais-tu ton caractère ?",
+    "source": "2762992c"
+  },
+  "conv-introductions/b1/questions/1/translation": {
+    "text": "Qu’est-ce qui a été difficile pour toi dans un nouveau pays ou une nouvelle ville ?",
+    "source": "cba446e4"
+  },
+  "conv-introductions/b1/questions/2/translation": {
+    "text": "Quelle personne a influencé ta vie ?",
+    "source": "191a1d08"
+  },
+  "conv-introductions/b1/questions/3/translation": {
+    "text": "À ton avis, quelle est la meilleure façon de se faire de nouveaux amis ?",
+    "source": "83653742"
+  },
+  "conv-introductions/b1/questions/4/translation": {
+    "text": "Que veux-tu réaliser dans les prochaines années ?",
+    "source": "fa9a1baf"
+  },
+  "conv-introductions/b2/dialogue/0/translation": {
+    "text": "Puis-je me présenter ? Vogt, je dirige le service de l’éducation.",
+    "source": "b71e31a5"
+  },
+  "conv-introductions/b2/dialogue/1/translation": {
+    "text": "Enchantée, Mansour. Nous avons déjà échangé par e-mail.",
+    "source": "185fc413"
+  },
+  "conv-introductions/b2/dialogue/2/translation": {
+    "text": "C’est vrai, je peux enfin mettre un visage sur ce nom. Vous faites la conférence demain, n’est-ce pas ?",
+    "source": "ed4b742e"
+  },
+  "conv-introductions/b2/dialogue/3/translation": {
+    "text": "Exactement. Il s’agit de l’influence du plurilinguisme sur le parcours professionnel.",
+    "source": "041bc241"
+  },
+  "conv-introductions/b2/dialogue/4/translation": {
+    "text": "Passionnant ! Parlez-vous d’expérience ?",
+    "source": "bcac449d"
+  },
+  "conv-introductions/b2/dialogue/5/translation": {
+    "text": "Tout à fait. J’ai grandi avec trois langues, ce qui m’a longtemps paru évident.",
+    "source": "dc783c89"
+  },
+  "conv-introductions/b2/dialogue/6/translation": {
+    "text": "J’aimerais en savoir plus. Auriez-vous le temps d’en parler après la conférence ?",
+    "source": "6a1f62f3"
+  },
+  "conv-introductions/b2/dialogue/7/translation": {
+    "text": "Très volontiers. Je vous donne tout de suite ma carte.",
+    "source": "ef05968b"
+  },
+  "conv-introductions/b2/phrases/0/translation": {
+    "text": "J’ai beaucoup entendu parler de vous.",
+    "source": "3bfc94f4"
+  },
+  "conv-introductions/b2/phrases/1/translation": {
+    "text": "Je travaille dans le domaine de la protection de l’environnement.",
+    "source": "5f1fa87a"
+  },
+  "conv-introductions/b2/phrases/2/translation": {
+    "text": "Ce qui m’a particulièrement marqué, c’est mon séjour à l’étranger.",
+    "source": "d399981d"
+  },
+  "conv-introductions/b2/phrases/3/translation": {
+    "text": "J’accorde une grande importance à l’honnêteté.",
+    "source": "5c8a12d0"
+  },
+  "conv-introductions/b2/phrases/4/translation": {
+    "text": "Au premier abord, je parais plutôt réservé.",
+    "source": "bdcec8be"
+  },
+  "conv-introductions/b2/phrases/5/translation": {
+    "text": "Nous avons des connaissances communes.",
+    "source": "051ac0e4"
+  },
+  "conv-introductions/b2/phrases/6/translation": {
+    "text": "À l’époque, je ne pouvais pas m’imaginer vivre ici.",
+    "source": "49bd476a"
+  },
+  "conv-introductions/b2/phrases/7/translation": {
+    "text": "Avec le temps, j’ai gagné beaucoup d’assurance.",
+    "source": "8f0a0835"
+  },
+  "conv-introductions/b2/phrases/8/translation": {
+    "text": "Puis-je vous demander comment vous êtes venu à ce métier ?",
+    "source": "b7b8908d"
+  },
+  "conv-introductions/b2/phrases/9/translation": {
+    "text": "J’ai été très heureux d’échanger avec vous.",
+    "source": "80900897"
+  },
+  "conv-introductions/b2/questions/0/translation": {
+    "text": "Quelles expériences t’ont le plus marqué ?",
+    "source": "22ea2667"
+  },
+  "conv-introductions/b2/questions/1/translation": {
+    "text": "Dans quelle mesure la langue influence-t-elle l’image que les autres ont de nous ?",
+    "source": "6f6e9635"
+  },
+  "conv-introductions/b2/questions/2/translation": {
+    "text": "Quelle est l’importance de la première impression, et est-elle souvent trompeuse ?",
+    "source": "ab40b72d"
+  },
+  "conv-introductions/b2/questions/3/translation": {
+    "text": "Qu’est-ce qui distingue les connaissances des vrais amis ?",
+    "source": "2fec2252"
+  },
+  "conv-introductions/b2/questions/4/translation": {
+    "text": "Choisirais-tu encore le même chemin aujourd’hui ?",
+    "source": "c3c0101b"
+  }
+}

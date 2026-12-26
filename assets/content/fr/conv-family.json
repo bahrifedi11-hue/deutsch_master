@@ -1,0 +1,358 @@
+{
+  "conv-family/title": {
+    "text": "La famille",
+    "source": "d0dd9c6b"
+  },
+  "conv-family/a1/dialogue/0/translation": {
+    "text": "C’est une photo de ta famille ?",
+    "source": "286ff3dd"
+  },
+  "conv-family/a1/dialogue/1/translation": {
+    "text": "Oui. Voici mes parents et mes frères et sœurs.",
+    "source": "315340e6"
+  },
+  "conv-family/a1/dialogue/2/translation": {
+    "text": "Combien de frères et sœurs as-tu ?",
+    "source": "9abb3e72"
+  },
+  "conv-family/a1/dialogue/3/translation": {
+    "text": "J’ai un frère et deux sœurs.",
+    "source": "15b9150f"
+  },
+  "conv-family/a1/dialogue/4/translation": {
+    "text": "Et qui est cette femme ?",
+    "source": "031fe9fb"
+  },
+  "conv-family/a1/dialogue/5/translation": {
+    "text": "C’est ma grand-mère. Elle a déjà quatre-vingts ans !",
+    "source": "eb164c67"
+  },
+  "conv-family/a1/phrases/0/translation": {
+    "text": "C’est ma mère.",
+    "source": "85954303"
+  },
+  "conv-family/a1/phrases/1/translation": {
+    "text": "Mon père s’appelle Nabil.",
+    "source": "63b44ec2"
+  },
+  "conv-family/a1/phrases/2/translation": {
+    "text": "J’ai deux frères.",
+    "source": "6eb8dcde"
+  },
+  "conv-family/a1/phrases/3/translation": {
+    "text": "Je n’ai pas de frères et sœurs.",
+    "source": "eb899b4c"
+  },
+  "conv-family/a1/phrases/4/translation": {
+    "text": "Ma sœur est mariée.",
+    "source": "9cce4cdf"
+  },
+  "conv-family/a1/phrases/5/translation": {
+    "text": "Il a un fils et une fille.",
+    "source": "71520c82"
+  },
+  "conv-family/a1/phrases/6/translation": {
+    "text": "Mes grands-parents habitent à la campagne.",
+    "source": "c41c7050"
+  },
+  "conv-family/a1/phrases/7/translation": {
+    "text": "Notre famille est grande.",
+    "source": "1654947b"
+  },
+  "conv-family/a1/phrases/8/translation": {
+    "text": "Le dimanche, nous mangeons ensemble.",
+    "source": "65ec4e21"
+  },
+  "conv-family/a1/phrases/9/translation": {
+    "text": "Mon frère est plus âgé que moi.",
+    "source": "7c0e659f"
+  },
+  "conv-family/a1/questions/0/translation": {
+    "text": "As-tu des frères et sœurs ?",
+    "source": "540f8c7f"
+  },
+  "conv-family/a1/questions/1/translation": {
+    "text": "Comment s’appellent tes parents ?",
+    "source": "fe0dc3a6"
+  },
+  "conv-family/a1/questions/2/translation": {
+    "text": "Où habite ta famille ?",
+    "source": "36b5482a"
+  },
+  "conv-family/a1/questions/3/translation": {
+    "text": "Quel âge a ton père ou ta mère ?",
+    "source": "98126cf9"
+  },
+  "conv-family/a1/questions/4/translation": {
+    "text": "Que faites-vous ensemble le dimanche ?",
+    "source": "0629ca6d"
+  },
+  "conv-family/a2/dialogue/0/translation": {
+    "text": "Comment était la fête de famille samedi ?",
+    "source": "075bf176"
+  },
+  "conv-family/a2/dialogue/1/translation": {
+    "text": "Très bien ! Ma grand-mère a eu soixante-dix ans, et tout le monde est venu.",
+    "source": "95ffb812"
+  },
+  "conv-family/a2/dialogue/2/translation": {
+    "text": "Que lui avez-vous offert ?",
+    "source": "bc8a833b"
+  },
+  "conv-family/a2/dialogue/3/translation": {
+    "text": "Nous lui avons fait un album avec de vieilles photos. Elle était très contente.",
+    "source": "6d434740"
+  },
+  "conv-family/a2/dialogue/4/translation": {
+    "text": "Tu t’entends bien avec tes cousins ?",
+    "source": "38dd38bb"
+  },
+  "conv-family/a2/dialogue/5/translation": {
+    "text": "Oui, surtout avec Paul. Enfants, nous étions toujours ensemble.",
+    "source": "5dc83ec9"
+  },
+  "conv-family/a2/phrases/0/translation": {
+    "text": "Je m’entends bien avec ma sœur.",
+    "source": "2308e0e4"
+  },
+  "conv-family/a2/phrases/1/translation": {
+    "text": "Mes parents sont mariés depuis trente ans.",
+    "source": "c3c214c4"
+  },
+  "conv-family/a2/phrases/2/translation": {
+    "text": "Ma cousine s’est mariée l’année dernière.",
+    "source": "31aac5c5"
+  },
+  "conv-family/a2/phrases/3/translation": {
+    "text": "Nous rendons visite à nos proches pendant les vacances.",
+    "source": "bb70fd9f"
+  },
+  "conv-family/a2/phrases/4/translation": {
+    "text": "Mon petit frère va encore à l’école.",
+    "source": "fa95f212"
+  },
+  "conv-family/a2/phrases/5/translation": {
+    "text": "Je ressemble à mon père.",
+    "source": "b5229574"
+  },
+  "conv-family/a2/phrases/6/translation": {
+    "text": "Enfant, je devais aider à la maison.",
+    "source": "bb54d5c9"
+  },
+  "conv-family/a2/phrases/7/translation": {
+    "text": "Ma tante a eu trois enfants.",
+    "source": "6339b6d3"
+  },
+  "conv-family/a2/phrases/8/translation": {
+    "text": "Nous nous téléphonons chaque semaine.",
+    "source": "8580d86b"
+  },
+  "conv-family/a2/phrases/9/translation": {
+    "text": "Ma famille est très importante pour moi.",
+    "source": "627de9a6"
+  },
+  "conv-family/a2/questions/0/translation": {
+    "text": "Avec qui t’entends-tu le mieux dans ta famille ?",
+    "source": "bdf20580"
+  },
+  "conv-family/a2/questions/1/translation": {
+    "text": "Comment avez-vous fêté la dernière fête de famille ?",
+    "source": "af8851ac"
+  },
+  "conv-family/a2/questions/2/translation": {
+    "text": "À qui ressembles-tu ?",
+    "source": "d73cf9a3"
+  },
+  "conv-family/a2/questions/3/translation": {
+    "text": "Qu’est-ce que tu n’avais pas le droit de faire, enfant ?",
+    "source": "495cce73"
+  },
+  "conv-family/a2/questions/4/translation": {
+    "text": "À quelle fréquence vois-tu tes proches ?",
+    "source": "56dd5469"
+  },
+  "conv-family/b1/dialogue/0/translation": {
+    "text": "Tu as l’air fatigué. Tout va bien ?",
+    "source": "172c2602"
+  },
+  "conv-family/b1/dialogue/1/translation": {
+    "text": "Pour être honnête, je me dispute souvent avec mon père en ce moment.",
+    "source": "21cd368b"
+  },
+  "conv-family/b1/dialogue/2/translation": {
+    "text": "C’est à quel sujet ?",
+    "source": "96077f8c"
+  },
+  "conv-family/b1/dialogue/3/translation": {
+    "text": "Il veut que je reprenne l’entreprise, alors que j’ai d’autres projets.",
+    "source": "bf331ae4"
+  },
+  "conv-family/b1/dialogue/4/translation": {
+    "text": "Lui as-tu déjà expliqué ce que tu veux ?",
+    "source": "ae6ea7e4"
+  },
+  "conv-family/b1/dialogue/5/translation": {
+    "text": "J’ai essayé, mais il se met tout de suite en colère.",
+    "source": "f5a64ca3"
+  },
+  "conv-family/b1/dialogue/6/translation": {
+    "text": "À ta place, je lui écrirais une lettre. Cela m’a aidée une fois.",
+    "source": "df472a40"
+  },
+  "conv-family/b1/dialogue/7/translation": {
+    "text": "C’est une bonne idée. Merci de m’écouter.",
+    "source": "6706b27a"
+  },
+  "conv-family/b1/phrases/0/translation": {
+    "text": "Mes parents m’ont toujours soutenu.",
+    "source": "d32744fa"
+  },
+  "conv-family/b1/phrases/1/translation": {
+    "text": "Nous avons une relation très proche.",
+    "source": "655fd5d8"
+  },
+  "conv-family/b1/phrases/2/translation": {
+    "text": "Mes frères et sœurs et moi nous sommes souvent disputés.",
+    "source": "203350d1"
+  },
+  "conv-family/b1/phrases/3/translation": {
+    "text": "Après la dispute, nous nous sommes réconciliés.",
+    "source": "00bcbcb9"
+  },
+  "conv-family/b1/phrases/4/translation": {
+    "text": "J’ai grandi chez mes grands-parents.",
+    "source": "092b6d3b"
+  },
+  "conv-family/b1/phrases/5/translation": {
+    "text": "Ma sœur élève seule ses enfants.",
+    "source": "849761c4"
+  },
+  "conv-family/b1/phrases/6/translation": {
+    "text": "Chez nous, tout le monde partage les tâches ménagères.",
+    "source": "998fdc61"
+  },
+  "conv-family/b1/phrases/7/translation": {
+    "text": "Je peux compter sur mon frère.",
+    "source": "098a0517"
+  },
+  "conv-family/b1/phrases/8/translation": {
+    "text": "Il n’est pas facile de concilier famille et travail.",
+    "source": "ecdf173d"
+  },
+  "conv-family/b1/phrases/9/translation": {
+    "text": "Plus je vieillis, mieux je comprends mes parents.",
+    "source": "b32a4a96"
+  },
+  "conv-family/b1/questions/0/translation": {
+    "text": "À propos de quoi se dispute-t-on parfois dans ta famille ?",
+    "source": "5887c596"
+  },
+  "conv-family/b1/questions/1/translation": {
+    "text": "Comment était ta relation avec tes parents quand tu étais plus jeune ?",
+    "source": "eca6eab7"
+  },
+  "conv-family/b1/questions/2/translation": {
+    "text": "Qui devrait s’occuper du ménage ?",
+    "source": "db87a708"
+  },
+  "conv-family/b1/questions/3/translation": {
+    "text": "Que ferais-tu autrement dans l’éducation des enfants ?",
+    "source": "d6e5b60e"
+  },
+  "conv-family/b1/questions/4/translation": {
+    "text": "Une grande famille vaut-elle mieux qu’une petite ? Pourquoi ?",
+    "source": "6a0392f6"
+  },
+  "conv-family/b2/dialogue/0/translation": {
+    "text": "Ma mère va bientôt avoir besoin de soins, et nous ne savons pas comment faire.",
+    "source": "a2c8afb9"
+  },
+  "conv-family/b2/dialogue/1/translation": {
+    "text": "Je suis désolé. Une maison de retraite est-elle envisageable pour vous ?",
+    "source": "b3650492"
+  },
+  "conv-family/b2/dialogue/2/translation": {
+    "text": "Seulement en cas d’urgence. Elle a clairement dit qu’elle voulait rester chez elle.",
+    "source": "f8642e66"
+  },
+  "conv-family/b2/dialogue/3/translation": {
+    "text": "Dans mon pays, il va de soi que les enfants prennent en charge les soins.",
+    "source": "97b492fc"
+  },
+  "conv-family/b2/dialogue/4/translation": {
+    "text": "En principe, je trouve cela juste, mais je travaille à temps plein.",
+    "source": "36eed10b"
+  },
+  "conv-family/b2/dialogue/5/translation": {
+    "text": "Pourriez-vous vous répartir les tâches entre frères et sœurs ?",
+    "source": "6e81674e"
+  },
+  "conv-family/b2/dialogue/6/translation": {
+    "text": "C’est ce que nous prévoyons. Un service de soins à domicile viendra en plus.",
+    "source": "81842fad"
+  },
+  "conv-family/b2/dialogue/7/translation": {
+    "text": "Cela me semble une solution raisonnable, où personne n’est surchargé.",
+    "source": "5af1b513"
+  },
+  "conv-family/b2/phrases/0/translation": {
+    "text": "La répartition des rôles dans la famille a beaucoup changé.",
+    "source": "804b9b88"
+  },
+  "conv-family/b2/phrases/1/translation": {
+    "text": "De plus en plus de pères prennent un congé parental.",
+    "source": "ed66bf7f"
+  },
+  "conv-family/b2/phrases/2/translation": {
+    "text": "Je dois beaucoup à mes parents.",
+    "source": "e2962a3a"
+  },
+  "conv-family/b2/phrases/3/translation": {
+    "text": "Il y a souvent des malentendus entre les générations.",
+    "source": "14e26f6a"
+  },
+  "conv-family/b2/phrases/4/translation": {
+    "text": "Les enfants ont besoin de limites claires, mais aussi de confiance.",
+    "source": "1b56d7fb"
+  },
+  "conv-family/b2/phrases/5/translation": {
+    "text": "Nous n’avons jamais rompu le contact.",
+    "source": "edfbf743"
+  },
+  "conv-family/b2/phrases/6/translation": {
+    "text": "La décision a suscité des discussions dans la famille.",
+    "source": "fa90e97e"
+  },
+  "conv-family/b2/phrases/7/translation": {
+    "text": "On ne devrait pas simplement ignorer les attentes des parents.",
+    "source": "58a4c286"
+  },
+  "conv-family/b2/phrases/8/translation": {
+    "text": "Pour moi, la famille est plus qu’un lien de parenté.",
+    "source": "916a1039"
+  },
+  "conv-family/b2/phrases/9/translation": {
+    "text": "Malgré toutes nos différences, nous sommes solidaires.",
+    "source": "eaa58a08"
+  },
+  "conv-family/b2/questions/0/translation": {
+    "text": "Qui devrait s’occuper des personnes âgées : la famille ou l’État ?",
+    "source": "64798c09"
+  },
+  "conv-family/b2/questions/1/translation": {
+    "text": "Comment la vie de famille a-t-elle changé par rapport à autrefois ?",
+    "source": "aa1c3a85"
+  },
+  "conv-family/b2/questions/2/translation": {
+    "text": "Dans quelle mesure les parents devraient-ils influencer le choix du métier de leurs enfants ?",
+    "source": "f9948984"
+  },
+  "conv-family/b2/questions/3/translation": {
+    "text": "Quelles valeurs as-tu reçues de ta famille ?",
+    "source": "edc6ade9"
+  },
+  "conv-family/b2/questions/4/translation": {
+    "text": "Un cercle d’amis peut-il remplacer une famille ?",
+    "source": "a87bdff2"
+  }
+}

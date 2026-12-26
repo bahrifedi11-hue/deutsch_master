@@ -1,0 +1,358 @@
+{
+  "conv-travel/title": {
+    "text": "Les voyages",
+    "source": "5d66d1ed"
+  },
+  "conv-travel/a1/dialogue/0/translation": {
+    "text": "Bonjour ! Un billet pour Munich, s’il vous plaît.",
+    "source": "c3b120f8"
+  },
+  "conv-travel/a1/dialogue/1/translation": {
+    "text": "Aller simple ou aller-retour ?",
+    "source": "337147b1"
+  },
+  "conv-travel/a1/dialogue/2/translation": {
+    "text": "Aller-retour. À quelle heure part le train ?",
+    "source": "20feea27"
+  },
+  "conv-travel/a1/dialogue/3/translation": {
+    "text": "À dix heures quinze, voie trois.",
+    "source": "61bd5117"
+  },
+  "conv-travel/a1/dialogue/4/translation": {
+    "text": "Je dois changer de train ?",
+    "source": "2d53ef8d"
+  },
+  "conv-travel/a1/dialogue/5/translation": {
+    "text": "Non, le train est direct. Bon voyage !",
+    "source": "9c6711a3"
+  },
+  "conv-travel/a1/phrases/0/translation": {
+    "text": "Où est la gare ?",
+    "source": "a5af7952"
+  },
+  "conv-travel/a1/phrases/1/translation": {
+    "text": "Je prends le bus.",
+    "source": "d59fc089"
+  },
+  "conv-travel/a1/phrases/2/translation": {
+    "text": "À quelle heure arrive le train ?",
+    "source": "4162fa6d"
+  },
+  "conv-travel/a1/phrases/3/translation": {
+    "text": "Ma valise est lourde.",
+    "source": "6567fd8c"
+  },
+  "conv-travel/a1/phrases/4/translation": {
+    "text": "Je voudrais une chambre pour deux nuits.",
+    "source": "f824a0ad"
+  },
+  "conv-travel/a1/phrases/5/translation": {
+    "text": "En été, nous partons en avion en Espagne.",
+    "source": "57b476e6"
+  },
+  "conv-travel/a1/phrases/6/translation": {
+    "text": "Comment aller à l’aéroport ?",
+    "source": "adec2297"
+  },
+  "conv-travel/a1/phrases/7/translation": {
+    "text": "Voici mon passeport.",
+    "source": "865fe4ad"
+  },
+  "conv-travel/a1/phrases/8/translation": {
+    "text": "Le petit-déjeuner est-il compris ?",
+    "source": "45fc28b2"
+  },
+  "conv-travel/a1/phrases/9/translation": {
+    "text": "Le train a dix minutes de retard.",
+    "source": "29e4638f"
+  },
+  "conv-travel/a1/questions/0/translation": {
+    "text": "Aimes-tu voyager ?",
+    "source": "178a491c"
+  },
+  "conv-travel/a1/questions/1/translation": {
+    "text": "Où voudrais-tu aller ?",
+    "source": "e1fc94e9"
+  },
+  "conv-travel/a1/questions/2/translation": {
+    "text": "Préfères-tu le train ou la voiture ?",
+    "source": "68a3055a"
+  },
+  "conv-travel/a1/questions/3/translation": {
+    "text": "Qu’y a-t-il dans ta valise ?",
+    "source": "74c27031"
+  },
+  "conv-travel/a1/questions/4/translation": {
+    "text": "Quand es-tu en vacances ?",
+    "source": "441a9f33"
+  },
+  "conv-travel/a2/dialogue/0/translation": {
+    "text": "Alors, comment étaient vos vacances ?",
+    "source": "8a849e5a"
+  },
+  "conv-travel/a2/dialogue/1/translation": {
+    "text": "Merveilleuses ! Nous sommes allés en Italie en train.",
+    "source": "cba76288"
+  },
+  "conv-travel/a2/dialogue/2/translation": {
+    "text": "Et quel temps faisait-il ?",
+    "source": "fe8d3951"
+  },
+  "conv-travel/a2/dialogue/3/translation": {
+    "text": "Ensoleillé la plupart du temps. Il a plu seulement le dernier jour.",
+    "source": "6220458b"
+  },
+  "conv-travel/a2/dialogue/4/translation": {
+    "text": "Avez-vous logé à l’hôtel ?",
+    "source": "1a49bead"
+  },
+  "conv-travel/a2/dialogue/5/translation": {
+    "text": "Non, dans un appartement de vacances au bord de la mer. C’était moins cher que l’hôtel.",
+    "source": "54c05b03"
+  },
+  "conv-travel/a2/phrases/0/translation": {
+    "text": "J’ai réservé le vol en ligne.",
+    "source": "d64c6962"
+  },
+  "conv-travel/a2/phrases/1/translation": {
+    "text": "Nous avons raté la correspondance.",
+    "source": "ea67e854"
+  },
+  "conv-travel/a2/phrases/2/translation": {
+    "text": "Mes bagages ne sont pas arrivés.",
+    "source": "7c3fd091"
+  },
+  "conv-travel/a2/phrases/3/translation": {
+    "text": "Je voudrais une chambre double avec vue sur la mer.",
+    "source": "ddbe8bf4"
+  },
+  "conv-travel/a2/phrases/4/translation": {
+    "text": "N’oublie pas ton passeport !",
+    "source": "d6c4b839"
+  },
+  "conv-travel/a2/phrases/5/translation": {
+    "text": "Nous avons visité beaucoup de monuments.",
+    "source": "ebca6639"
+  },
+  "conv-travel/a2/phrases/6/translation": {
+    "text": "C’est à la plage que c’était le plus beau.",
+    "source": "f3e5ed0d"
+  },
+  "conv-travel/a2/phrases/7/translation": {
+    "text": "Combien de temps dure le trajet ?",
+    "source": "8cc2b171"
+  },
+  "conv-travel/a2/phrases/8/translation": {
+    "text": "S’il fait beau, nous ferons une excursion.",
+    "source": "3b08d132"
+  },
+  "conv-travel/a2/phrases/9/translation": {
+    "text": "La douche de la chambre est en panne.",
+    "source": "7427d31a"
+  },
+  "conv-travel/a2/questions/0/translation": {
+    "text": "Où es-tu allé lors de ton dernier voyage ?",
+    "source": "7236d33d"
+  },
+  "conv-travel/a2/questions/1/translation": {
+    "text": "Qu’y as-tu vu et fait ?",
+    "source": "58b38808"
+  },
+  "conv-travel/a2/questions/2/translation": {
+    "text": "Qu’emportes-tu toujours avec toi ?",
+    "source": "fc0e7f79"
+  },
+  "conv-travel/a2/questions/3/translation": {
+    "text": "Préfères-tu aller à la mer ou à la montagne ?",
+    "source": "1ef6b910"
+  },
+  "conv-travel/a2/questions/4/translation": {
+    "text": "Quelle ville te plaît le plus et pourquoi ?",
+    "source": "3ebd7e8a"
+  },
+  "conv-travel/b1/dialogue/0/translation": {
+    "text": "Bonjour, que puis-je faire pour vous ?",
+    "source": "fc3ffaa2"
+  },
+  "conv-travel/b1/dialogue/1/translation": {
+    "text": "Mon vol pour Vienne a été annulé. Comment puis-je y aller maintenant ?",
+    "source": "be4cdd3a"
+  },
+  "conv-travel/b1/dialogue/2/translation": {
+    "text": "Un instant, je regarde. Le prochain vol disponible n’est que demain matin.",
+    "source": "4a847e42"
+  },
+  "conv-travel/b1/dialogue/3/translation": {
+    "text": "Ce n’est pas possible. Je dois y être ce soir, car ma sœur se marie.",
+    "source": "17742cac"
+  },
+  "conv-travel/b1/dialogue/4/translation": {
+    "text": "Nous pourrions alors vous mettre dans le train. Il arrive à 19 heures.",
+    "source": "7780d3a0"
+  },
+  "conv-travel/b1/dialogue/5/translation": {
+    "text": "Ce serait formidable. Y a-t-il des frais supplémentaires ?",
+    "source": "2fbcbe85"
+  },
+  "conv-travel/b1/dialogue/6/translation": {
+    "text": "Non, la compagnie aérienne prend tout en charge.",
+    "source": "164092e9"
+  },
+  "conv-travel/b1/dialogue/7/translation": {
+    "text": "Vous m’avez beaucoup aidée, merci beaucoup !",
+    "source": "b880c8d7"
+  },
+  "conv-travel/b1/phrases/0/translation": {
+    "text": "Je voudrais annuler ma réservation.",
+    "source": "60598151"
+  },
+  "conv-travel/b1/phrases/1/translation": {
+    "text": "En raison de la grève, de nombreux trains sont supprimés.",
+    "source": "17f55ab5"
+  },
+  "conv-travel/b1/phrases/2/translation": {
+    "text": "La chambre ne correspond pas à la description.",
+    "source": "c88317ce"
+  },
+  "conv-travel/b1/phrases/3/translation": {
+    "text": "Nous avons décidé spontanément d’aller à la mer.",
+    "source": "0500c607"
+  },
+  "conv-travel/b1/phrases/4/translation": {
+    "text": "Je préfère voyager seul, car je suis plus libre.",
+    "source": "d6845b4c"
+  },
+  "conv-travel/b1/phrases/5/translation": {
+    "text": "Avant de partir, nous avons contrôlé la voiture.",
+    "source": "14ba688b"
+  },
+  "conv-travel/b1/phrases/6/translation": {
+    "text": "C’est en parlant avec les gens qu’on découvre le mieux un pays.",
+    "source": "5b059864"
+  },
+  "conv-travel/b1/phrases/7/translation": {
+    "text": "Cela vaut la peine de réserver tôt.",
+    "source": "5eb373ab"
+  },
+  "conv-travel/b1/phrases/8/translation": {
+    "text": "Y a-t-il une réduction pour les étudiants ?",
+    "source": "f7559600"
+  },
+  "conv-travel/b1/phrases/9/translation": {
+    "text": "Nous sommes tombés en panne en route.",
+    "source": "9ae291dd"
+  },
+  "conv-travel/b1/questions/0/translation": {
+    "text": "Raconte un voyage où quelque chose s’est mal passé.",
+    "source": "a8c9d9a5"
+  },
+  "conv-travel/b1/questions/1/translation": {
+    "text": "Préfères-tu voyager seul, avec des amis ou en famille ?",
+    "source": "bc51a28b"
+  },
+  "conv-travel/b1/questions/2/translation": {
+    "text": "Comment te prépares-tu à un voyage ?",
+    "source": "900bcfd6"
+  },
+  "conv-travel/b1/questions/3/translation": {
+    "text": "Quel voyage ferais-tu si l’argent n’avait pas d’importance ?",
+    "source": "ef4b33de"
+  },
+  "conv-travel/b1/questions/4/translation": {
+    "text": "Que peut-on apprendre en voyageant ?",
+    "source": "c41ef090"
+  },
+  "conv-travel/b2/dialogue/0/translation": {
+    "text": "Tu repars loin en avion cet été ?",
+    "source": "17ad4873"
+  },
+  "conv-travel/b2/dialogue/1/translation": {
+    "text": "Non, cette fois, je renonce volontairement à l’avion. Je longe le Danube à vélo.",
+    "source": "fcf08896"
+  },
+  "conv-travel/b2/dialogue/2/translation": {
+    "text": "Bravo ! Pour l’environnement ou plutôt pour économiser ?",
+    "source": "d25c8dd1"
+  },
+  "conv-travel/b2/dialogue/3/translation": {
+    "text": "Les deux. Mais je veux surtout échapper au tourisme de masse.",
+    "source": "45addae1"
+  },
+  "conv-travel/b2/dialogue/4/translation": {
+    "text": "Je comprends. L’année dernière à Venise, je pouvais à peine avancer dans les ruelles.",
+    "source": "167be5d2"
+  },
+  "conv-travel/b2/dialogue/5/translation": {
+    "text": "C’est exactement ce que je veux dire. Les habitants en souffrent, alors qu’ils en vivent.",
+    "source": "cee596ae"
+  },
+  "conv-travel/b2/dialogue/6/translation": {
+    "text": "Mais une interdiction ne serait pas une solution non plus.",
+    "source": "18171622"
+  },
+  "conv-travel/b2/dialogue/7/translation": {
+    "text": "Non, mais on pourrait limiter le nombre de visiteurs et rendre la basse saison plus attrayante.",
+    "source": "8832f233"
+  },
+  "conv-travel/b2/phrases/0/translation": {
+    "text": "Le tourisme doux respecte la nature et les gens.",
+    "source": "6763145c"
+  },
+  "conv-travel/b2/phrases/1/translation": {
+    "text": "Les voyages ouvrent l’esprit.",
+    "source": "41c8bd59"
+  },
+  "conv-travel/b2/phrases/2/translation": {
+    "text": "C’est souvent hors des sentiers battus qu’on découvre le plus beau.",
+    "source": "aff24804"
+  },
+  "conv-travel/b2/phrases/3/translation": {
+    "text": "De nombreuses régions dépendent économiquement du tourisme.",
+    "source": "c3a84823"
+  },
+  "conv-travel/b2/phrases/4/translation": {
+    "text": "Vous avez droit à une indemnisation pour le retard.",
+    "source": "f24383bf"
+  },
+  "conv-travel/b2/phrases/5/translation": {
+    "text": "Je me suis ouvert à cette culture étrangère.",
+    "source": "ac01c8a8"
+  },
+  "conv-travel/b2/phrases/6/translation": {
+    "text": "Le voyage s’est déroulé autrement que prévu.",
+    "source": "41f65b6f"
+  },
+  "conv-travel/b2/phrases/7/translation": {
+    "text": "Avec le recul, ce fut une expérience précieuse.",
+    "source": "bc29221b"
+  },
+  "conv-travel/b2/phrases/8/translation": {
+    "text": "Les vols courts pourraient facilement être remplacés par le train.",
+    "source": "a4ea5fc1"
+  },
+  "conv-travel/b2/phrases/9/translation": {
+    "text": "Il faut se renseigner à l’avance sur les coutumes du pays.",
+    "source": "4f4c2b90"
+  },
+  "conv-travel/b2/questions/0/translation": {
+    "text": "Quelles sont les conséquences du tourisme de masse pour les villes prisées ?",
+    "source": "0b9a5f9b"
+  },
+  "conv-travel/b2/questions/1/translation": {
+    "text": "Serais-tu prêt à renoncer à l’avion pour des raisons écologiques ?",
+    "source": "d16b16eb"
+  },
+  "conv-travel/b2/questions/2/translation": {
+    "text": "Qu’est-ce qui distingue un touriste d’un voyageur ?",
+    "source": "78d8ff0a"
+  },
+  "conv-travel/b2/questions/3/translation": {
+    "text": "Un voyage a-t-il déjà changé ta vision du monde ?",
+    "source": "7d43e52e"
+  },
+  "conv-travel/b2/questions/4/translation": {
+    "text": "Quelles règles les touristes devraient-ils respecter dans ton pays ?",
+    "source": "271384c1"
+  }
+}

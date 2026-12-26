@@ -1,0 +1,358 @@
+{
+  "conv-doctor/title": {
+    "text": "At the doctor’s",
+    "source": "ffefbe93"
+  },
+  "conv-doctor/a1/dialogue/0/translation": {
+    "text": "Hello! What is the matter?",
+    "source": "f56b50a9"
+  },
+  "conv-doctor/a1/dialogue/1/translation": {
+    "text": "I have a headache and a fever.",
+    "source": "74187ccb"
+  },
+  "conv-doctor/a1/dialogue/2/translation": {
+    "text": "How long have you been in pain?",
+    "source": "e0c89c73"
+  },
+  "conv-doctor/a1/dialogue/3/translation": {
+    "text": "Since yesterday. I am also very tired.",
+    "source": "25f51602"
+  },
+  "conv-doctor/a1/dialogue/4/translation": {
+    "text": "Take these tablets and drink plenty of water.",
+    "source": "53a8d687"
+  },
+  "conv-doctor/a1/dialogue/5/translation": {
+    "text": "Thank you very much, doctor.",
+    "source": "7ad6bb62"
+  },
+  "conv-doctor/a1/phrases/0/translation": {
+    "text": "I am ill.",
+    "source": "5f17a938"
+  },
+  "conv-doctor/a1/phrases/1/translation": {
+    "text": "My stomach hurts.",
+    "source": "32f1b336"
+  },
+  "conv-doctor/a1/phrases/2/translation": {
+    "text": "I have a cough.",
+    "source": "8fec3613"
+  },
+  "conv-doctor/a1/phrases/3/translation": {
+    "text": "I need a doctor.",
+    "source": "166eaa84"
+  },
+  "conv-doctor/a1/phrases/4/translation": {
+    "text": "I have an appointment at ten o’clock.",
+    "source": "fe6a666f"
+  },
+  "conv-doctor/a1/phrases/5/translation": {
+    "text": "Here is my insurance card.",
+    "source": "bfc173ea"
+  },
+  "conv-doctor/a1/phrases/6/translation": {
+    "text": "Where is the pharmacy?",
+    "source": "c0eeae99"
+  },
+  "conv-doctor/a1/phrases/7/translation": {
+    "text": "I don’t take any medicine.",
+    "source": "ce9ae5ff"
+  },
+  "conv-doctor/a1/phrases/8/translation": {
+    "text": "I feel cold.",
+    "source": "8c0d38e4"
+  },
+  "conv-doctor/a1/phrases/9/translation": {
+    "text": "Get well soon!",
+    "source": "95c6c5df"
+  },
+  "conv-doctor/a1/questions/0/translation": {
+    "text": "How are you today?",
+    "source": "873fde54"
+  },
+  "conv-doctor/a1/questions/1/translation": {
+    "text": "Where does it hurt?",
+    "source": "14245676"
+  },
+  "conv-doctor/a1/questions/2/translation": {
+    "text": "What do you do when you are ill?",
+    "source": "ba7e4dc7"
+  },
+  "conv-doctor/a1/questions/3/translation": {
+    "text": "Do you have a family doctor?",
+    "source": "30059652"
+  },
+  "conv-doctor/a1/questions/4/translation": {
+    "text": "Do you drink enough water?",
+    "source": "1b615aa9"
+  },
+  "conv-doctor/a2/dialogue/0/translation": {
+    "text": "Doctor Lang’s surgery, good morning.",
+    "source": "4b768329"
+  },
+  "conv-doctor/a2/dialogue/1/translation": {
+    "text": "Good morning, I need an appointment. I have injured my foot.",
+    "source": "9a056199"
+  },
+  "conv-doctor/a2/dialogue/2/translation": {
+    "text": "How did that happen?",
+    "source": "ba36c111"
+  },
+  "conv-doctor/a2/dialogue/3/translation": {
+    "text": "I fell on the stairs yesterday. Now my foot is swollen.",
+    "source": "e5da5c7b"
+  },
+  "conv-doctor/a2/dialogue/4/translation": {
+    "text": "Then you had better come right away. Can you walk?",
+    "source": "872926b5"
+  },
+  "conv-doctor/a2/dialogue/5/translation": {
+    "text": "Only slowly. My brother will drive me to you.",
+    "source": "f2c9b1a1"
+  },
+  "conv-doctor/a2/phrases/0/translation": {
+    "text": "I don’t feel well.",
+    "source": "9859bdce"
+  },
+  "conv-doctor/a2/phrases/1/translation": {
+    "text": "I have caught a cold.",
+    "source": "508d61a4"
+  },
+  "conv-doctor/a2/phrases/2/translation": {
+    "text": "I couldn’t sleep last night.",
+    "source": "cc167ca3"
+  },
+  "conv-doctor/a2/phrases/3/translation": {
+    "text": "How often do I have to take the tablets?",
+    "source": "6e2d3338"
+  },
+  "conv-doctor/a2/phrases/4/translation": {
+    "text": "Take the medicine before meals.",
+    "source": "a74d4e91"
+  },
+  "conv-doctor/a2/phrases/5/translation": {
+    "text": "I need a sick note for work.",
+    "source": "459adadc"
+  },
+  "conv-doctor/a2/phrases/6/translation": {
+    "text": "You should rest for a few days.",
+    "source": "e54680d2"
+  },
+  "conv-doctor/a2/phrases/7/translation": {
+    "text": "I am allergic to this medicine.",
+    "source": "5fe8212d"
+  },
+  "conv-doctor/a2/phrases/8/translation": {
+    "text": "The doctor gave me a prescription.",
+    "source": "8e761c00"
+  },
+  "conv-doctor/a2/phrases/9/translation": {
+    "text": "I have been feeling better since today.",
+    "source": "e370ee19"
+  },
+  "conv-doctor/a2/questions/0/translation": {
+    "text": "When did you last go to the doctor?",
+    "source": "dd386cec"
+  },
+  "conv-doctor/a2/questions/1/translation": {
+    "text": "Have you ever injured yourself? How?",
+    "source": "68a6542a"
+  },
+  "conv-doctor/a2/questions/2/translation": {
+    "text": "What should you do when you have a cold?",
+    "source": "a310a118"
+  },
+  "conv-doctor/a2/questions/3/translation": {
+    "text": "What do you do for your health?",
+    "source": "2890128d"
+  },
+  "conv-doctor/a2/questions/4/translation": {
+    "text": "Were you afraid of the doctor as a child?",
+    "source": "87dde235"
+  },
+  "conv-doctor/b1/dialogue/0/translation": {
+    "text": "You are complaining of back pain. How long have you had it?",
+    "source": "78f590fd"
+  },
+  "conv-doctor/b1/dialogue/1/translation": {
+    "text": "For about three weeks. It gets worse when I sit for a long time.",
+    "source": "62e6bd30"
+  },
+  "conv-doctor/b1/dialogue/2/translation": {
+    "text": "What do you do for a living?",
+    "source": "3461a44f"
+  },
+  "conv-doctor/b1/dialogue/3/translation": {
+    "text": "I work at a computer eight hours a day.",
+    "source": "15ad72a3"
+  },
+  "conv-doctor/b1/dialogue/4/translation": {
+    "text": "That explains a lot. Do you exercise regularly?",
+    "source": "2b8b1f02"
+  },
+  "conv-doctor/b1/dialogue/5/translation": {
+    "text": "Unfortunately not since I started my new job.",
+    "source": "79b6f7c3"
+  },
+  "conv-doctor/b1/dialogue/6/translation": {
+    "text": "I will prescribe physiotherapy. You should also get up briefly every hour.",
+    "source": "e9c39ff6"
+  },
+  "conv-doctor/b1/dialogue/7/translation": {
+    "text": "All right, I will try that.",
+    "source": "2e1fb7d8"
+  },
+  "conv-doctor/b1/phrases/0/translation": {
+    "text": "I have been feeling dizzy for days.",
+    "source": "a99a506e"
+  },
+  "conv-doctor/b1/phrases/1/translation": {
+    "text": "The pain occurs mainly at night.",
+    "source": "acce8f96"
+  },
+  "conv-doctor/b1/phrases/2/translation": {
+    "text": "I had an operation two years ago.",
+    "source": "06dbc978"
+  },
+  "conv-doctor/b1/phrases/3/translation": {
+    "text": "Does the medicine have any side effects?",
+    "source": "e1616923"
+  },
+  "conv-doctor/b1/phrases/4/translation": {
+    "text": "Please undress to the waist.",
+    "source": "9bb09f87"
+  },
+  "conv-doctor/b1/phrases/5/translation": {
+    "text": "I have a check-up every year.",
+    "source": "49bc3ffd"
+  },
+  "conv-doctor/b1/phrases/6/translation": {
+    "text": "We still have to test your blood.",
+    "source": "7510181d"
+  },
+  "conv-doctor/b1/phrases/7/translation": {
+    "text": "If it doesn’t get better, please come back.",
+    "source": "84591a1e"
+  },
+  "conv-doctor/b1/phrases/8/translation": {
+    "text": "I am trying to give up smoking.",
+    "source": "ac3600c6"
+  },
+  "conv-doctor/b1/phrases/9/translation": {
+    "text": "The health insurance covers the costs.",
+    "source": "453a90f0"
+  },
+  "conv-doctor/b1/questions/0/translation": {
+    "text": "What do you do about stress?",
+    "source": "30a4f3b1"
+  },
+  "conv-doctor/b1/questions/1/translation": {
+    "text": "How can you stay healthy when working at a computer?",
+    "source": "baa9403d"
+  },
+  "conv-doctor/b1/questions/2/translation": {
+    "text": "What experiences have you had with doctors?",
+    "source": "3cfab282"
+  },
+  "conv-doctor/b1/questions/3/translation": {
+    "text": "Do you believe in home remedies such as tea or honey?",
+    "source": "32bf7693"
+  },
+  "conv-doctor/b1/questions/4/translation": {
+    "text": "What would you change in order to live more healthily?",
+    "source": "67d4e0c7"
+  },
+  "conv-doctor/b2/dialogue/0/translation": {
+    "text": "The results are in. Your blood values are slightly raised, but there is no reason to panic.",
+    "source": "9cddf34b"
+  },
+  "conv-doctor/b2/dialogue/1/translation": {
+    "text": "What is that connected with?",
+    "source": "2e400f9e"
+  },
+  "conv-doctor/b2/dialogue/2/translation": {
+    "text": "Probably with diet and lack of exercise. Is there a history of illness in your family?",
+    "source": "d292dee7"
+  },
+  "conv-doctor/b2/dialogue/3/translation": {
+    "text": "My father had a heart attack. Do I now have to take medication permanently?",
+    "source": "411a3194"
+  },
+  "conv-doctor/b2/dialogue/4/translation": {
+    "text": "Not for now. I advise you to change your habits first.",
+    "source": "418d87ce"
+  },
+  "conv-doctor/b2/dialogue/5/translation": {
+    "text": "And if the values don’t improve as a result?",
+    "source": "270f66f6"
+  },
+  "conv-doctor/b2/dialogue/6/translation": {
+    "text": "Then in three months we will discuss which treatment would make sense.",
+    "source": "577d4b88"
+  },
+  "conv-doctor/b2/dialogue/7/translation": {
+    "text": "I agree with that. Thank you for the detailed explanation.",
+    "source": "dd34c9a2"
+  },
+  "conv-doctor/b2/phrases/0/translation": {
+    "text": "Prevention is better than cure.",
+    "source": "aa39cbca"
+  },
+  "conv-doctor/b2/phrases/1/translation": {
+    "text": "I would like to get a second opinion.",
+    "source": "f1c293d6"
+  },
+  "conv-doctor/b2/phrases/2/translation": {
+    "text": "The symptoms have gradually eased.",
+    "source": "d9712444"
+  },
+  "conv-doctor/b2/phrases/3/translation": {
+    "text": "I was given sufficient information about the risks.",
+    "source": "2d1b7de9"
+  },
+  "conv-doctor/b2/phrases/4/translation": {
+    "text": "Mental illnesses are often underestimated.",
+    "source": "79fcabe7"
+  },
+  "conv-doctor/b2/phrases/5/translation": {
+    "text": "There is a lack of doctors in rural areas.",
+    "source": "7d449dfa"
+  },
+  "conv-doctor/b2/phrases/6/translation": {
+    "text": "The body needs sufficient sleep to recover.",
+    "source": "8963e1a1"
+  },
+  "conv-doctor/b2/phrases/7/translation": {
+    "text": "Do not stop taking the medicine on your own initiative.",
+    "source": "15966bb2"
+  },
+  "conv-doctor/b2/phrases/8/translation": {
+    "text": "The treatment is working well.",
+    "source": "5846d621"
+  },
+  "conv-doctor/b2/phrases/9/translation": {
+    "text": "Medical confidentiality also applies to relatives.",
+    "source": "23a9e29d"
+  },
+  "conv-doctor/b2/questions/0/translation": {
+    "text": "Should medical care be free for everyone?",
+    "source": "63808cca"
+  },
+  "conv-doctor/b2/questions/1/translation": {
+    "text": "Why do some people only go to the doctor when it is too late?",
+    "source": "65936d73"
+  },
+  "conv-doctor/b2/questions/2/translation": {
+    "text": "What opportunities and risks do you see in digital medicine?",
+    "source": "16318d98"
+  },
+  "conv-doctor/b2/questions/3/translation": {
+    "text": "How could the shortage of doctors in rural areas be solved?",
+    "source": "39fb1fd7"
+  },
+  "conv-doctor/b2/questions/4/translation": {
+    "text": "How openly do people around you talk about mental health?",
+    "source": "9892f41a"
+  }
+}

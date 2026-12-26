@@ -1,0 +1,358 @@
+{
+  "conv-shopping/title": {
+    "text": "Shopping",
+    "source": "ba05c5e2"
+  },
+  "conv-shopping/a1/dialogue/0/translation": {
+    "text": "Hello! What would you like?",
+    "source": "178aa6a5"
+  },
+  "conv-shopping/a1/dialogue/1/translation": {
+    "text": "I would like a kilo of apples, please.",
+    "source": "18197cba"
+  },
+  "conv-shopping/a1/dialogue/2/translation": {
+    "text": "Certainly. Anything else?",
+    "source": "2f616f3c"
+  },
+  "conv-shopping/a1/dialogue/3/translation": {
+    "text": "Yes, six eggs. How much is that?",
+    "source": "ffd212cd"
+  },
+  "conv-shopping/a1/dialogue/4/translation": {
+    "text": "That is five euros twenty.",
+    "source": "111f5a16"
+  },
+  "conv-shopping/a1/dialogue/5/translation": {
+    "text": "Here you are. Goodbye!",
+    "source": "10cd213a"
+  },
+  "conv-shopping/a1/phrases/0/translation": {
+    "text": "How much is it?",
+    "source": "8055f38d"
+  },
+  "conv-shopping/a1/phrases/1/translation": {
+    "text": "I need bread and milk.",
+    "source": "388dd914"
+  },
+  "conv-shopping/a1/phrases/2/translation": {
+    "text": "Do you have tomatoes too?",
+    "source": "7a35f55e"
+  },
+  "conv-shopping/a1/phrases/3/translation": {
+    "text": "That is too expensive.",
+    "source": "64bbcc5e"
+  },
+  "conv-shopping/a1/phrases/4/translation": {
+    "text": "I will take it.",
+    "source": "70b4876d"
+  },
+  "conv-shopping/a1/phrases/5/translation": {
+    "text": "Where is the checkout?",
+    "source": "c913eb1c"
+  },
+  "conv-shopping/a1/phrases/6/translation": {
+    "text": "Can I pay by card?",
+    "source": "0b555f7b"
+  },
+  "conv-shopping/a1/phrases/7/translation": {
+    "text": "I am looking for a jacket.",
+    "source": "e9e5f429"
+  },
+  "conv-shopping/a1/phrases/8/translation": {
+    "text": "A bag, please.",
+    "source": "7ccf4526"
+  },
+  "conv-shopping/a1/phrases/9/translation": {
+    "text": "The shop closes at eight o’clock.",
+    "source": "5b68c653"
+  },
+  "conv-shopping/a1/questions/0/translation": {
+    "text": "What are you buying today?",
+    "source": "e4bf98b6"
+  },
+  "conv-shopping/a1/questions/1/translation": {
+    "text": "Where do you buy fruit and vegetables?",
+    "source": "7809b7c7"
+  },
+  "conv-shopping/a1/questions/2/translation": {
+    "text": "How much does a loaf of bread cost in your city?",
+    "source": "bf105d74"
+  },
+  "conv-shopping/a1/questions/3/translation": {
+    "text": "Do you pay by card or in cash?",
+    "source": "a07e9e72"
+  },
+  "conv-shopping/a1/questions/4/translation": {
+    "text": "Do you like shopping?",
+    "source": "c229107f"
+  },
+  "conv-shopping/a2/dialogue/0/translation": {
+    "text": "Can I help you?",
+    "source": "08eda5c9"
+  },
+  "conv-shopping/a2/dialogue/1/translation": {
+    "text": "Yes, I am looking for a warm coat for the winter.",
+    "source": "1456acce"
+  },
+  "conv-shopping/a2/dialogue/2/translation": {
+    "text": "What size do you take?",
+    "source": "cb0f8572"
+  },
+  "conv-shopping/a2/dialogue/3/translation": {
+    "text": "Size 38. Can I try on the blue coat?",
+    "source": "1df71610"
+  },
+  "conv-shopping/a2/dialogue/4/translation": {
+    "text": "Of course. The changing room is at the back. Does it fit you?",
+    "source": "fef7f968"
+  },
+  "conv-shopping/a2/dialogue/5/translation": {
+    "text": "It is a bit too tight. Do you have it one size bigger?",
+    "source": "7e38ffea"
+  },
+  "conv-shopping/a2/phrases/0/translation": {
+    "text": "The trousers suit you.",
+    "source": "6d6ef10e"
+  },
+  "conv-shopping/a2/phrases/1/translation": {
+    "text": "Does it come in black too?",
+    "source": "d2761bb0"
+  },
+  "conv-shopping/a2/phrases/2/translation": {
+    "text": "The shirt is on offer.",
+    "source": "f38721be"
+  },
+  "conv-shopping/a2/phrases/3/translation": {
+    "text": "I would like to exchange this.",
+    "source": "3112f072"
+  },
+  "conv-shopping/a2/phrases/4/translation": {
+    "text": "Here is the receipt.",
+    "source": "fff5cb82"
+  },
+  "conv-shopping/a2/phrases/5/translation": {
+    "text": "This jumper is cheaper than the other one.",
+    "source": "87a945d1"
+  },
+  "conv-shopping/a2/phrases/6/translation": {
+    "text": "I ordered the shoes online.",
+    "source": "5226a29e"
+  },
+  "conv-shopping/a2/phrases/7/translation": {
+    "text": "The parcel has not arrived yet.",
+    "source": "f08fb36a"
+  },
+  "conv-shopping/a2/phrases/8/translation": {
+    "text": "I don’t like the colour.",
+    "source": "1120af44"
+  },
+  "conv-shopping/a2/phrases/9/translation": {
+    "text": "I am just looking, thank you.",
+    "source": "b5666137"
+  },
+  "conv-shopping/a2/questions/0/translation": {
+    "text": "What did you buy last?",
+    "source": "1be19bf5"
+  },
+  "conv-shopping/a2/questions/1/translation": {
+    "text": "Do you prefer to buy in a shop or online?",
+    "source": "d5eee654"
+  },
+  "conv-shopping/a2/questions/2/translation": {
+    "text": "Which clothes do you like wearing most?",
+    "source": "08d07322"
+  },
+  "conv-shopping/a2/questions/3/translation": {
+    "text": "Have you ever exchanged something? Why?",
+    "source": "3551ff84"
+  },
+  "conv-shopping/a2/questions/4/translation": {
+    "text": "Who do you like buying presents for?",
+    "source": "269f8245"
+  },
+  "conv-shopping/b1/dialogue/0/translation": {
+    "text": "Hello, I would like to return this coffee machine. It broke after a week.",
+    "source": "d431817a"
+  },
+  "conv-shopping/b1/dialogue/1/translation": {
+    "text": "I am sorry about that. What exactly isn’t working?",
+    "source": "22a1c277"
+  },
+  "conv-shopping/b1/dialogue/2/translation": {
+    "text": "It no longer heats up although the light is on.",
+    "source": "23c1976a"
+  },
+  "conv-shopping/b1/dialogue/3/translation": {
+    "text": "Do you still have the receipt?",
+    "source": "385d3924"
+  },
+  "conv-shopping/b1/dialogue/4/translation": {
+    "text": "Yes, here it is. I also have a two-year guarantee.",
+    "source": "2282f15d"
+  },
+  "conv-shopping/b1/dialogue/5/translation": {
+    "text": "We can repair the machine or give you a new one.",
+    "source": "713af033"
+  },
+  "conv-shopping/b1/dialogue/6/translation": {
+    "text": "To be honest, I would rather have my money back.",
+    "source": "c2e257e0"
+  },
+  "conv-shopping/b1/dialogue/7/translation": {
+    "text": "All right. The amount will be transferred to your account.",
+    "source": "e215f5a7"
+  },
+  "conv-shopping/b1/phrases/0/translation": {
+    "text": "I would like to complain about this product.",
+    "source": "e03fc56a"
+  },
+  "conv-shopping/b1/phrases/1/translation": {
+    "text": "The quality does not match the price.",
+    "source": "cebdd619"
+  },
+  "conv-shopping/b1/phrases/2/translation": {
+    "text": "You should compare prices beforehand.",
+    "source": "32221ae1"
+  },
+  "conv-shopping/b1/phrases/3/translation": {
+    "text": "Delivery is free.",
+    "source": "0ae687d0"
+  },
+  "conv-shopping/b1/phrases/4/translation": {
+    "text": "I spend too much money on clothes.",
+    "source": "0f0e1b46"
+  },
+  "conv-shopping/b1/phrases/5/translation": {
+    "text": "I make a point of buying regional products.",
+    "source": "9cc78a86"
+  },
+  "conv-shopping/b1/phrases/6/translation": {
+    "text": "Can you recommend another model?",
+    "source": "7b07eb34"
+  },
+  "conv-shopping/b1/phrases/7/translation": {
+    "text": "I don’t like being influenced by advertising.",
+    "source": "4b771874"
+  },
+  "conv-shopping/b1/phrases/8/translation": {
+    "text": "The device will be delivered within three days.",
+    "source": "9a761421"
+  },
+  "conv-shopping/b1/phrases/9/translation": {
+    "text": "If I had more money, I would only buy organic products.",
+    "source": "f8aa0803"
+  },
+  "conv-shopping/b1/questions/0/translation": {
+    "text": "Have you ever complained about a product? Tell us about it.",
+    "source": "b7d2ab79"
+  },
+  "conv-shopping/b1/questions/1/translation": {
+    "text": "What do you pay attention to when shopping?",
+    "source": "d697f7b1"
+  },
+  "conv-shopping/b1/questions/2/translation": {
+    "text": "What are the advantages and disadvantages of online shopping?",
+    "source": "16cf980a"
+  },
+  "conv-shopping/b1/questions/3/translation": {
+    "text": "Does advertising influence you? How?",
+    "source": "e249f0c1"
+  },
+  "conv-shopping/b1/questions/4/translation": {
+    "text": "What would you never spend a lot of money on?",
+    "source": "01591566"
+  },
+  "conv-shopping/b2/dialogue/0/translation": {
+    "text": "Look, this dress costs only eight euros!",
+    "source": "a8abd5eb"
+  },
+  "conv-shopping/b2/dialogue/1/translation": {
+    "text": "At that price I wonder under what conditions it was made.",
+    "source": "ae554415"
+  },
+  "conv-shopping/b2/dialogue/2/translation": {
+    "text": "You are right, but not everyone can afford expensive fashion.",
+    "source": "5972cf77"
+  },
+  "conv-shopping/b2/dialogue/3/translation": {
+    "text": "That’s true. Still, overall we buy far more than we need.",
+    "source": "cec9f85d"
+  },
+  "conv-shopping/b2/dialogue/4/translation": {
+    "text": "I have started wearing second-hand clothes. That is easy on the wallet too.",
+    "source": "2e7aa083"
+  },
+  "conv-shopping/b2/dialogue/5/translation": {
+    "text": "A good alternative, especially as the quality is often better.",
+    "source": "71d7c6ea"
+  },
+  "conv-shopping/b2/dialogue/6/translation": {
+    "text": "Then I had better put the dress back.",
+    "source": "d53b2f2f"
+  },
+  "conv-shopping/b2/dialogue/7/translation": {
+    "text": "Come on, I’ll show you a shop that offers only fair fashion.",
+    "source": "c8971855"
+  },
+  "conv-shopping/b2/phrases/0/translation": {
+    "text": "Cheap products often have hidden costs for the environment.",
+    "source": "69eed128"
+  },
+  "conv-shopping/b2/phrases/1/translation": {
+    "text": "Consumers have more power than they think.",
+    "source": "48bba4b7"
+  },
+  "conv-shopping/b2/phrases/2/translation": {
+    "text": "I don’t like being tempted into impulse buying.",
+    "source": "87735eb7"
+  },
+  "conv-shopping/b2/phrases/3/translation": {
+    "text": "The value for money does not convince me.",
+    "source": "9c78b438"
+  },
+  "conv-shopping/b2/phrases/4/translation": {
+    "text": "Small retailers are suffering from online trade.",
+    "source": "cbd2a3c9"
+  },
+  "conv-shopping/b2/phrases/5/translation": {
+    "text": "Before I buy something new, I check whether a repair is worthwhile.",
+    "source": "a0845616"
+  },
+  "conv-shopping/b2/phrases/6/translation": {
+    "text": "According to the label, the fabric is made of recycled material.",
+    "source": "3c5f1f38"
+  },
+  "conv-shopping/b2/phrases/7/translation": {
+    "text": "I am making use of my right of withdrawal.",
+    "source": "3f628321"
+  },
+  "conv-shopping/b2/phrases/8/translation": {
+    "text": "In the long run, consumption does not make you happy.",
+    "source": "dadf3c47"
+  },
+  "conv-shopping/b2/phrases/9/translation": {
+    "text": "What matters is not the brand but the workmanship.",
+    "source": "83ddfa73"
+  },
+  "conv-shopping/b2/questions/0/translation": {
+    "text": "To what extent do you feel responsible as a consumer?",
+    "source": "83109fea"
+  },
+  "conv-shopping/b2/questions/1/translation": {
+    "text": "Should very cheap clothes be taxed more heavily?",
+    "source": "62ecc056"
+  },
+  "conv-shopping/b2/questions/2/translation": {
+    "text": "How is online trade changing our city centres?",
+    "source": "346058bb"
+  },
+  "conv-shopping/b2/questions/3/translation": {
+    "text": "Which things could you easily do without?",
+    "source": "b899f354"
+  },
+  "conv-shopping/b2/questions/4/translation": {
+    "text": "Why do people buy more than they need?",
+    "source": "2343b278"
+  }
+}

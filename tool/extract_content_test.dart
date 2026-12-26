@@ -9,13 +9,14 @@
 //   tool/import_content_test.dart.
 // - build/content/<lang>_report.txt: الناقص والقديم والزايد في كل لغة.
 //
-// ملف لكل درس (نصوصو وكلماتو)، ولكل امتحان، والنصوص (`<level>_readings`)
+// ملف لكل درس (نصوصو وكلماتو)، ولكل امتحان، ولكل موضوع محادثة، والنصوص (`<level>_readings`)
 // والمستويات (`levels`). build/ ما يدخلش لـ git.
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:deutsch_master/content/content_strings.dart';
 import 'package:deutsch_master/content/content_translations.dart';
+import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/exam_catalog.dart';
 import 'package:deutsch_master/models/app_language.dart';
@@ -25,7 +26,11 @@ const _encoder = JsonEncoder.withIndent('  ');
 
 void main() {
   test('extract content strings', () {
-    final all = courseStrings(Course.levels, practiceExams: ExamCatalog.all);
+    final all = courseStrings(
+      Course.levels,
+      practiceExams: ExamCatalog.all,
+      conversations: ConversationCatalog.all,
+    );
     final files = contentFiles(Course.levels, all);
 
     void write(String dir, Object Function(String key) entry) {

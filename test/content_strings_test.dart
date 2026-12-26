@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:deutsch_master/content/content_strings.dart';
+import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/exam_catalog.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -11,6 +12,7 @@ const _contentDirs = [
   'lib/data/words',
   'lib/data/readings',
   'lib/data/exams',
+  'lib/data/conversations',
 ];
 
 /// النصوص العربية المكتوبة في الكود (السلاسل، من غير التعليقات)، كل قطعة
@@ -32,7 +34,11 @@ Iterable<String> arabicLiterals(String source) sync* {
 }
 
 void main() {
-  final strings = courseStrings(Course.levels, practiceExams: ExamCatalog.all);
+  final strings = courseStrings(
+    Course.levels,
+    practiceExams: ExamCatalog.all,
+    conversations: ConversationCatalog.all,
+  );
 
   test('المفاتيح ثابتة الشكل، والنصوص بلغة المصدر', () {
     expect(strings.length, greaterThan(9000));

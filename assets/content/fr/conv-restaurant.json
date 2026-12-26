@@ -1,0 +1,358 @@
+{
+  "conv-restaurant/title": {
+    "text": "Au restaurant",
+    "source": "637446ab"
+  },
+  "conv-restaurant/a1/dialogue/0/translation": {
+    "text": "Bonsoir ! Avez-vous réservé ?",
+    "source": "6c2fb628"
+  },
+  "conv-restaurant/a1/dialogue/1/translation": {
+    "text": "Non. Avez-vous une table pour deux personnes ?",
+    "source": "c28f93e3"
+  },
+  "conv-restaurant/a1/dialogue/2/translation": {
+    "text": "Oui, ici près de la fenêtre. Que voulez-vous boire ?",
+    "source": "e21df005"
+  },
+  "conv-restaurant/a1/dialogue/3/translation": {
+    "text": "Une eau et un jus de pomme, s’il vous plaît.",
+    "source": "f43e00b4"
+  },
+  "conv-restaurant/a1/dialogue/4/translation": {
+    "text": "Et que voulez-vous manger ?",
+    "source": "1a072fc4"
+  },
+  "conv-restaurant/a1/dialogue/5/translation": {
+    "text": "Deux fois la soupe et le poisson avec du riz.",
+    "source": "f37f4535"
+  },
+  "conv-restaurant/a1/phrases/0/translation": {
+    "text": "La carte, s’il vous plaît !",
+    "source": "23d5b822"
+  },
+  "conv-restaurant/a1/phrases/1/translation": {
+    "text": "Je prends la salade.",
+    "source": "20265788"
+  },
+  "conv-restaurant/a1/phrases/2/translation": {
+    "text": "Je ne mange pas de viande.",
+    "source": "df8f24d2"
+  },
+  "conv-restaurant/a1/phrases/3/translation": {
+    "text": "Je ne bois pas d’alcool.",
+    "source": "6df7c4ba"
+  },
+  "conv-restaurant/a1/phrases/4/translation": {
+    "text": "C’est très bon !",
+    "source": "c6b08409"
+  },
+  "conv-restaurant/a1/phrases/5/translation": {
+    "text": "J’ai très faim.",
+    "source": "58940fb8"
+  },
+  "conv-restaurant/a1/phrases/6/translation": {
+    "text": "Encore une eau, s’il vous plaît.",
+    "source": "ea4378b8"
+  },
+  "conv-restaurant/a1/phrases/7/translation": {
+    "text": "Bon appétit !",
+    "source": "5c9e8f2d"
+  },
+  "conv-restaurant/a1/phrases/8/translation": {
+    "text": "L’addition, s’il vous plaît.",
+    "source": "8932354e"
+  },
+  "conv-restaurant/a1/phrases/9/translation": {
+    "text": "Où sont les toilettes ?",
+    "source": "b1b5f9c8"
+  },
+  "conv-restaurant/a1/questions/0/translation": {
+    "text": "Qu’aimes-tu manger ?",
+    "source": "811ad5cb"
+  },
+  "conv-restaurant/a1/questions/1/translation": {
+    "text": "Que bois-tu en mangeant ?",
+    "source": "a42ec637"
+  },
+  "conv-restaurant/a1/questions/2/translation": {
+    "text": "Qu’est-ce que tu ne manges pas ?",
+    "source": "a92363ea"
+  },
+  "conv-restaurant/a1/questions/3/translation": {
+    "text": "À quelle heure dînes-tu ?",
+    "source": "8c6dcbd9"
+  },
+  "conv-restaurant/a1/questions/4/translation": {
+    "text": "Aimes-tu cuisiner ?",
+    "source": "15dc6707"
+  },
+  "conv-restaurant/a2/dialogue/0/translation": {
+    "text": "Ça vous a plu ?",
+    "source": "0d4a5b2a"
+  },
+  "conv-restaurant/a2/dialogue/1/translation": {
+    "text": "La soupe était très bonne, mais les légumes étaient malheureusement froids.",
+    "source": "a998f5fc"
+  },
+  "conv-restaurant/a2/dialogue/2/translation": {
+    "text": "Oh, je suis désolée ! Voulez-vous un dessert ? Il est offert.",
+    "source": "d3afba27"
+  },
+  "conv-restaurant/a2/dialogue/3/translation": {
+    "text": "C’est gentil. Que pouvez-vous me conseiller ?",
+    "source": "f233e81d"
+  },
+  "conv-restaurant/a2/dialogue/4/translation": {
+    "text": "Notre gâteau aux pommes est le plus apprécié.",
+    "source": "d7e3e987"
+  },
+  "conv-restaurant/a2/dialogue/5/translation": {
+    "text": "Alors je le prends. Et ensuite, je voudrais payer.",
+    "source": "3ae350e9"
+  },
+  "conv-restaurant/a2/phrases/0/translation": {
+    "text": "Je voudrais réserver une table pour samedi soir.",
+    "source": "1bb16838"
+  },
+  "conv-restaurant/a2/phrases/1/translation": {
+    "text": "Y a-t-il du lait dans ce plat ?",
+    "source": "73481b35"
+  },
+  "conv-restaurant/a2/phrases/2/translation": {
+    "text": "Je suis allergique aux noix.",
+    "source": "b11b263d"
+  },
+  "conv-restaurant/a2/phrases/3/translation": {
+    "text": "En entrée, je prends une soupe.",
+    "source": "d66942ca"
+  },
+  "conv-restaurant/a2/phrases/4/translation": {
+    "text": "Ensemble ou séparément ?",
+    "source": "dad7a709"
+  },
+  "conv-restaurant/a2/phrases/5/translation": {
+    "text": "Gardez la monnaie.",
+    "source": "1863787e"
+  },
+  "conv-restaurant/a2/phrases/6/translation": {
+    "text": "Nous attendons depuis une demi-heure.",
+    "source": "48439817"
+  },
+  "conv-restaurant/a2/phrases/7/translation": {
+    "text": "Je n’ai pas commandé cela.",
+    "source": "21268eb6"
+  },
+  "conv-restaurant/a2/phrases/8/translation": {
+    "text": "Pouvez-vous m’apporter une autre fourchette, s’il vous plaît ?",
+    "source": "9a9a88fd"
+  },
+  "conv-restaurant/a2/phrases/9/translation": {
+    "text": "Le plat est trop épicé pour moi.",
+    "source": "0619c809"
+  },
+  "conv-restaurant/a2/questions/0/translation": {
+    "text": "Quand es-tu allé au restaurant pour la dernière fois ?",
+    "source": "57c924e1"
+  },
+  "conv-restaurant/a2/questions/1/translation": {
+    "text": "Qu’y as-tu mangé et bu ?",
+    "source": "04ea0b60"
+  },
+  "conv-restaurant/a2/questions/2/translation": {
+    "text": "Quel est ton plat préféré ?",
+    "source": "622b9b90"
+  },
+  "conv-restaurant/a2/questions/3/translation": {
+    "text": "Préfères-tu manger à la maison ou au restaurant ?",
+    "source": "eb3b4ee8"
+  },
+  "conv-restaurant/a2/questions/4/translation": {
+    "text": "Que fais-tu quand le repas ne te plaît pas ?",
+    "source": "3ecee1ca"
+  },
+  "conv-restaurant/b1/dialogue/0/translation": {
+    "text": "Où allons-nous manger ce soir ?",
+    "source": "fb0bc34e"
+  },
+  "conv-restaurant/b1/dialogue/1/translation": {
+    "text": "Que dirais-tu du nouveau restaurant végétarien au bord de la rivière ?",
+    "source": "9c7a860e"
+  },
+  "conv-restaurant/b1/dialogue/2/translation": {
+    "text": "J’y suis déjà allée. C’était délicieux, mais le service nous a fait attendre longtemps.",
+    "source": "a64ad7bc"
+  },
+  "conv-restaurant/b1/dialogue/3/translation": {
+    "text": "Alors je propose le petit restaurant où nous avons fêté l’anniversaire d’Anna.",
+    "source": "091f2eb0"
+  },
+  "conv-restaurant/b1/dialogue/4/translation": {
+    "text": "Volontiers ! Mais il faudrait appeler avant, sinon nous n’aurons pas de table.",
+    "source": "8fc3539f"
+  },
+  "conv-restaurant/b1/dialogue/5/translation": {
+    "text": "Je m’en occupe. Vingt heures, ça te convient ?",
+    "source": "96e809a8"
+  },
+  "conv-restaurant/b1/dialogue/6/translation": {
+    "text": "Parfait. Et cette fois, c’est moi qui t’invite.",
+    "source": "8fff2039"
+  },
+  "conv-restaurant/b1/dialogue/7/translation": {
+    "text": "Je ne dirai pas non !",
+    "source": "d30aad78"
+  },
+  "conv-restaurant/b1/phrases/0/translation": {
+    "text": "Pourriez-vous nous conseiller une spécialité de la région ?",
+    "source": "16c38461"
+  },
+  "conv-restaurant/b1/phrases/1/translation": {
+    "text": "La viande n’est pas assez cuite.",
+    "source": "65140637"
+  },
+  "conv-restaurant/b1/phrases/2/translation": {
+    "text": "Je mange végétarien depuis un an.",
+    "source": "ebeb85ea"
+  },
+  "conv-restaurant/b1/phrases/3/translation": {
+    "text": "Les portions sont assez grandes pour être rassasié.",
+    "source": "5c8b481d"
+  },
+  "conv-restaurant/b1/phrases/4/translation": {
+    "text": "J’aimerais goûter quelque chose que je ne connais pas encore.",
+    "source": "5d192ab3"
+  },
+  "conv-restaurant/b1/phrases/5/translation": {
+    "text": "Puis-je te remercier en t’invitant à manger ?",
+    "source": "230fb776"
+  },
+  "conv-restaurant/b1/phrases/6/translation": {
+    "text": "Il y a une erreur dans l’addition.",
+    "source": "fec8cbd7"
+  },
+  "conv-restaurant/b1/phrases/7/translation": {
+    "text": "Ce restaurant est connu pour ses plats de poisson.",
+    "source": "26df674c"
+  },
+  "conv-restaurant/b1/phrases/8/translation": {
+    "text": "À la place des frites, je préférerais une salade.",
+    "source": "7ae43bcd"
+  },
+  "conv-restaurant/b1/phrases/9/translation": {
+    "text": "On mange ici à très bon prix.",
+    "source": "7695fb7c"
+  },
+  "conv-restaurant/b1/questions/0/translation": {
+    "text": "Décris un restaurant que tu recommanderais.",
+    "source": "9a3620ee"
+  },
+  "conv-restaurant/b1/questions/1/translation": {
+    "text": "Quels plats sont typiques de ton pays ?",
+    "source": "3f499570"
+  },
+  "conv-restaurant/b1/questions/2/translation": {
+    "text": "Comment réagis-tu si le service est désagréable ?",
+    "source": "2a9fd5bc"
+  },
+  "conv-restaurant/b1/questions/3/translation": {
+    "text": "Que penses-tu de l’alimentation végétarienne ?",
+    "source": "1c10bfd6"
+  },
+  "conv-restaurant/b1/questions/4/translation": {
+    "text": "Pourquoi beaucoup de gens mangent-ils moins souvent ensemble aujourd’hui ?",
+    "source": "85525338"
+  },
+  "conv-restaurant/b2/dialogue/0/translation": {
+    "text": "Excusez-moi, pourrais-je parler à la direction ?",
+    "source": "f399f432"
+  },
+  "conv-restaurant/b2/dialogue/1/translation": {
+    "text": "Bonsoir, je dirige le restaurant. De quoi s’agit-il ?",
+    "source": "33509150"
+  },
+  "conv-restaurant/b2/dialogue/2/translation": {
+    "text": "Nous avons attendu plus d’une heure, puis on nous a servi le mauvais plat.",
+    "source": "6715fdd6"
+  },
+  "conv-restaurant/b2/dialogue/3/translation": {
+    "text": "J’en suis vraiment désolée. Il y a apparemment eu un malentendu en cuisine.",
+    "source": "6c5c96df"
+  },
+  "conv-restaurant/b2/dialogue/4/translation": {
+    "text": "Les erreurs arrivent, mais personne ne s’est excusé.",
+    "source": "714c08c7"
+  },
+  "conv-restaurant/b2/dialogue/5/translation": {
+    "text": "Vous avez tout à fait raison. Bien entendu, vous n’avez pas à payer le plat principal.",
+    "source": "0fa961f8"
+  },
+  "conv-restaurant/b2/dialogue/6/translation": {
+    "text": "J’apprécie. Il s’agissait d’ailleurs moins d’argent que de la manière de nous traiter.",
+    "source": "36b7fe86"
+  },
+  "conv-restaurant/b2/dialogue/7/translation": {
+    "text": "Merci pour votre franchise. J’en parlerai avec l’équipe.",
+    "source": "4c6fc5b4"
+  },
+  "conv-restaurant/b2/phrases/0/translation": {
+    "text": "Les ingrédients proviennent en grande partie de la région.",
+    "source": "6c439827"
+  },
+  "conv-restaurant/b2/phrases/1/translation": {
+    "text": "L’ambiance est chaleureuse sans paraître démodée.",
+    "source": "fc487313"
+  },
+  "conv-restaurant/b2/phrases/2/translation": {
+    "text": "Le service laisse malheureusement à désirer.",
+    "source": "5c94a1c9"
+  },
+  "conv-restaurant/b2/phrases/3/translation": {
+    "text": "Sur demande, tous les plats sont aussi préparés sans gluten.",
+    "source": "9df69b4d"
+  },
+  "conv-restaurant/b2/phrases/4/translation": {
+    "text": "Les repas partagés renforcent les liens.",
+    "source": "3786f8e5"
+  },
+  "conv-restaurant/b2/phrases/5/translation": {
+    "text": "La restauration souffre d’un grand manque de personnel.",
+    "source": "6287b76b"
+  },
+  "conv-restaurant/b2/phrases/6/translation": {
+    "text": "Les restes ne devraient pas finir à la poubelle.",
+    "source": "322085bf"
+  },
+  "conv-restaurant/b2/phrases/7/translation": {
+    "text": "Les avis sur Internet sont à prendre avec prudence.",
+    "source": "b4be4a13"
+  },
+  "conv-restaurant/b2/phrases/8/translation": {
+    "text": "J’aurais souhaité un peu plus d’attention.",
+    "source": "b9521768"
+  },
+  "conv-restaurant/b2/phrases/9/translation": {
+    "text": "Le plat a largement dépassé mes attentes.",
+    "source": "90fd6a43"
+  },
+  "conv-restaurant/b2/questions/0/translation": {
+    "text": "Comment se plaindre poliment mais fermement ?",
+    "source": "c4b43812"
+  },
+  "conv-restaurant/b2/questions/1/translation": {
+    "text": "Quel rôle jouent les repas partagés dans ta culture ?",
+    "source": "af51f90f"
+  },
+  "conv-restaurant/b2/questions/2/translation": {
+    "text": "Le pourboire devrait-il être obligatoire ou rester facultatif ?",
+    "source": "dcbc9ac7"
+  },
+  "conv-restaurant/b2/questions/3/translation": {
+    "text": "Comment pourrait-on réduire le gaspillage alimentaire dans les restaurants ?",
+    "source": "de7019a3"
+  },
+  "conv-restaurant/b2/questions/4/translation": {
+    "text": "À quel point te fies-tu aux avis sur Internet ?",
+    "source": "1296e0ce"
+  }
+}

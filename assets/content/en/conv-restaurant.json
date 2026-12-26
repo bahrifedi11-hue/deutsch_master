@@ -1,0 +1,358 @@
+{
+  "conv-restaurant/title": {
+    "text": "At the restaurant",
+    "source": "637446ab"
+  },
+  "conv-restaurant/a1/dialogue/0/translation": {
+    "text": "Good evening! Have you booked?",
+    "source": "6c2fb628"
+  },
+  "conv-restaurant/a1/dialogue/1/translation": {
+    "text": "No. Do you have a table for two?",
+    "source": "c28f93e3"
+  },
+  "conv-restaurant/a1/dialogue/2/translation": {
+    "text": "Yes, here by the window. What would you like to drink?",
+    "source": "e21df005"
+  },
+  "conv-restaurant/a1/dialogue/3/translation": {
+    "text": "A water and an apple juice, please.",
+    "source": "f43e00b4"
+  },
+  "conv-restaurant/a1/dialogue/4/translation": {
+    "text": "And what would you like to eat?",
+    "source": "1a072fc4"
+  },
+  "conv-restaurant/a1/dialogue/5/translation": {
+    "text": "Two soups and two fish with rice, please.",
+    "source": "f37f4535"
+  },
+  "conv-restaurant/a1/phrases/0/translation": {
+    "text": "The menu, please!",
+    "source": "23d5b822"
+  },
+  "conv-restaurant/a1/phrases/1/translation": {
+    "text": "I will have the salad.",
+    "source": "20265788"
+  },
+  "conv-restaurant/a1/phrases/2/translation": {
+    "text": "I don’t eat meat.",
+    "source": "df8f24d2"
+  },
+  "conv-restaurant/a1/phrases/3/translation": {
+    "text": "I don’t drink alcohol.",
+    "source": "6df7c4ba"
+  },
+  "conv-restaurant/a1/phrases/4/translation": {
+    "text": "This tastes very good!",
+    "source": "c6b08409"
+  },
+  "conv-restaurant/a1/phrases/5/translation": {
+    "text": "I am very hungry.",
+    "source": "58940fb8"
+  },
+  "conv-restaurant/a1/phrases/6/translation": {
+    "text": "Another water, please.",
+    "source": "ea4378b8"
+  },
+  "conv-restaurant/a1/phrases/7/translation": {
+    "text": "Enjoy your meal!",
+    "source": "5c9e8f2d"
+  },
+  "conv-restaurant/a1/phrases/8/translation": {
+    "text": "The bill, please.",
+    "source": "8932354e"
+  },
+  "conv-restaurant/a1/phrases/9/translation": {
+    "text": "Where is the toilet?",
+    "source": "b1b5f9c8"
+  },
+  "conv-restaurant/a1/questions/0/translation": {
+    "text": "What do you like to eat?",
+    "source": "811ad5cb"
+  },
+  "conv-restaurant/a1/questions/1/translation": {
+    "text": "What do you drink with your meal?",
+    "source": "a42ec637"
+  },
+  "conv-restaurant/a1/questions/2/translation": {
+    "text": "What don’t you eat?",
+    "source": "a92363ea"
+  },
+  "conv-restaurant/a1/questions/3/translation": {
+    "text": "When do you have dinner?",
+    "source": "8c6dcbd9"
+  },
+  "conv-restaurant/a1/questions/4/translation": {
+    "text": "Do you like cooking?",
+    "source": "15dc6707"
+  },
+  "conv-restaurant/a2/dialogue/0/translation": {
+    "text": "Did you enjoy your meal?",
+    "source": "0d4a5b2a"
+  },
+  "conv-restaurant/a2/dialogue/1/translation": {
+    "text": "The soup was very good, but unfortunately the vegetables were cold.",
+    "source": "a998f5fc"
+  },
+  "conv-restaurant/a2/dialogue/2/translation": {
+    "text": "Oh, I am sorry! Would you like a dessert? It is on the house.",
+    "source": "d3afba27"
+  },
+  "conv-restaurant/a2/dialogue/3/translation": {
+    "text": "That is kind. What can you recommend?",
+    "source": "f233e81d"
+  },
+  "conv-restaurant/a2/dialogue/4/translation": {
+    "text": "Our apple cake is the most popular.",
+    "source": "d7e3e987"
+  },
+  "conv-restaurant/a2/dialogue/5/translation": {
+    "text": "Then I will take that. And after that I would like to pay.",
+    "source": "3ae350e9"
+  },
+  "conv-restaurant/a2/phrases/0/translation": {
+    "text": "I would like to book a table for Saturday evening.",
+    "source": "1bb16838"
+  },
+  "conv-restaurant/a2/phrases/1/translation": {
+    "text": "Is there any milk in this dish?",
+    "source": "73481b35"
+  },
+  "conv-restaurant/a2/phrases/2/translation": {
+    "text": "I am allergic to nuts.",
+    "source": "b11b263d"
+  },
+  "conv-restaurant/a2/phrases/3/translation": {
+    "text": "I will have a soup as a starter.",
+    "source": "d66942ca"
+  },
+  "conv-restaurant/a2/phrases/4/translation": {
+    "text": "Together or separately?",
+    "source": "dad7a709"
+  },
+  "conv-restaurant/a2/phrases/5/translation": {
+    "text": "Keep the change.",
+    "source": "1863787e"
+  },
+  "conv-restaurant/a2/phrases/6/translation": {
+    "text": "We have been waiting for half an hour.",
+    "source": "48439817"
+  },
+  "conv-restaurant/a2/phrases/7/translation": {
+    "text": "I didn’t order this.",
+    "source": "21268eb6"
+  },
+  "conv-restaurant/a2/phrases/8/translation": {
+    "text": "Could you bring me another fork, please?",
+    "source": "9a9a88fd"
+  },
+  "conv-restaurant/a2/phrases/9/translation": {
+    "text": "The food is too spicy for me.",
+    "source": "0619c809"
+  },
+  "conv-restaurant/a2/questions/0/translation": {
+    "text": "When were you last at a restaurant?",
+    "source": "57c924e1"
+  },
+  "conv-restaurant/a2/questions/1/translation": {
+    "text": "What did you eat and drink there?",
+    "source": "04ea0b60"
+  },
+  "conv-restaurant/a2/questions/2/translation": {
+    "text": "What is your favourite dish?",
+    "source": "622b9b90"
+  },
+  "conv-restaurant/a2/questions/3/translation": {
+    "text": "Do you prefer to eat at home or in a restaurant?",
+    "source": "eb3b4ee8"
+  },
+  "conv-restaurant/a2/questions/4/translation": {
+    "text": "What do you do if you don’t like the food?",
+    "source": "3ecee1ca"
+  },
+  "conv-restaurant/b1/dialogue/0/translation": {
+    "text": "Where shall we go to eat tonight?",
+    "source": "fb0bc34e"
+  },
+  "conv-restaurant/b1/dialogue/1/translation": {
+    "text": "How about the new vegetarian restaurant by the river?",
+    "source": "9c7a860e"
+  },
+  "conv-restaurant/b1/dialogue/2/translation": {
+    "text": "I have been there. The food was delicious, but the staff kept us waiting a long time.",
+    "source": "a64ad7bc"
+  },
+  "conv-restaurant/b1/dialogue/3/translation": {
+    "text": "Then I suggest the little place where we celebrated Anna’s birthday.",
+    "source": "091f2eb0"
+  },
+  "conv-restaurant/b1/dialogue/4/translation": {
+    "text": "I’d love to! But we should call first, otherwise we won’t get a table.",
+    "source": "8fc3539f"
+  },
+  "conv-restaurant/b1/dialogue/5/translation": {
+    "text": "I will take care of it. Does eight o’clock suit you?",
+    "source": "96e809a8"
+  },
+  "conv-restaurant/b1/dialogue/6/translation": {
+    "text": "Perfect. And this time it’s my treat.",
+    "source": "8fff2039"
+  },
+  "conv-restaurant/b1/dialogue/7/translation": {
+    "text": "I won’t say no to that!",
+    "source": "d30aad78"
+  },
+  "conv-restaurant/b1/phrases/0/translation": {
+    "text": "Could you recommend something typical of the region?",
+    "source": "16c38461"
+  },
+  "conv-restaurant/b1/phrases/1/translation": {
+    "text": "The meat is not cooked through.",
+    "source": "65140637"
+  },
+  "conv-restaurant/b1/phrases/2/translation": {
+    "text": "I have been eating vegetarian food for a year.",
+    "source": "ebeb85ea"
+  },
+  "conv-restaurant/b1/phrases/3/translation": {
+    "text": "The portions are big enough to fill you up.",
+    "source": "5c8b481d"
+  },
+  "conv-restaurant/b1/phrases/4/translation": {
+    "text": "I would like to try something I don’t know yet.",
+    "source": "5d192ab3"
+  },
+  "conv-restaurant/b1/phrases/5/translation": {
+    "text": "May I thank you with a meal?",
+    "source": "230fb776"
+  },
+  "conv-restaurant/b1/phrases/6/translation": {
+    "text": "There is a mistake in the bill.",
+    "source": "fec8cbd7"
+  },
+  "conv-restaurant/b1/phrases/7/translation": {
+    "text": "The place is known for its fish dishes.",
+    "source": "26df674c"
+  },
+  "conv-restaurant/b1/phrases/8/translation": {
+    "text": "I would prefer a salad instead of chips.",
+    "source": "7ae43bcd"
+  },
+  "conv-restaurant/b1/phrases/9/translation": {
+    "text": "You can eat very cheaply here.",
+    "source": "7695fb7c"
+  },
+  "conv-restaurant/b1/questions/0/translation": {
+    "text": "Describe a restaurant you would recommend.",
+    "source": "9a3620ee"
+  },
+  "conv-restaurant/b1/questions/1/translation": {
+    "text": "Which dishes are typical of your country?",
+    "source": "3f499570"
+  },
+  "conv-restaurant/b1/questions/2/translation": {
+    "text": "How do you react if the staff are unfriendly?",
+    "source": "2a9fd5bc"
+  },
+  "conv-restaurant/b1/questions/3/translation": {
+    "text": "What do you think of a vegetarian diet?",
+    "source": "1c10bfd6"
+  },
+  "conv-restaurant/b1/questions/4/translation": {
+    "text": "Why do many people eat together less often today?",
+    "source": "85525338"
+  },
+  "conv-restaurant/b2/dialogue/0/translation": {
+    "text": "Excuse me, may I speak to the manager, please?",
+    "source": "f399f432"
+  },
+  "conv-restaurant/b2/dialogue/1/translation": {
+    "text": "Good evening, I manage the restaurant. What is it about?",
+    "source": "33509150"
+  },
+  "conv-restaurant/b2/dialogue/2/translation": {
+    "text": "We waited for over an hour, and then the wrong dish was served.",
+    "source": "6715fdd6"
+  },
+  "conv-restaurant/b2/dialogue/3/translation": {
+    "text": "I am very embarrassed about that. Apparently there was a misunderstanding in the kitchen.",
+    "source": "6c5c96df"
+  },
+  "conv-restaurant/b2/dialogue/4/translation": {
+    "text": "Mistakes can happen, but nobody apologised to us.",
+    "source": "714c08c7"
+  },
+  "conv-restaurant/b2/dialogue/5/translation": {
+    "text": "You are quite right. Of course you do not have to pay for the main course.",
+    "source": "0fa961f8"
+  },
+  "conv-restaurant/b2/dialogue/6/translation": {
+    "text": "I appreciate that. It was less about the money than about how we were treated.",
+    "source": "36b7fe86"
+  },
+  "conv-restaurant/b2/dialogue/7/translation": {
+    "text": "Thank you for being so open. I will discuss it with the team.",
+    "source": "4c6fc5b4"
+  },
+  "conv-restaurant/b2/phrases/0/translation": {
+    "text": "Most of the ingredients come from the region.",
+    "source": "6c439827"
+  },
+  "conv-restaurant/b2/phrases/1/translation": {
+    "text": "The atmosphere is cosy without seeming old-fashioned.",
+    "source": "fc487313"
+  },
+  "conv-restaurant/b2/phrases/2/translation": {
+    "text": "Unfortunately the service leaves something to be desired.",
+    "source": "5c94a1c9"
+  },
+  "conv-restaurant/b2/phrases/3/translation": {
+    "text": "On request, all dishes are also prepared without gluten.",
+    "source": "9df69b4d"
+  },
+  "conv-restaurant/b2/phrases/4/translation": {
+    "text": "Eating together strengthens the sense of community.",
+    "source": "3786f8e5"
+  },
+  "conv-restaurant/b2/phrases/5/translation": {
+    "text": "There is a great shortage of staff in the restaurant trade.",
+    "source": "6287b76b"
+  },
+  "conv-restaurant/b2/phrases/6/translation": {
+    "text": "Leftover food should not end up in the bin.",
+    "source": "322085bf"
+  },
+  "conv-restaurant/b2/phrases/7/translation": {
+    "text": "Online reviews should be taken with a pinch of salt.",
+    "source": "b4be4a13"
+  },
+  "conv-restaurant/b2/phrases/8/translation": {
+    "text": "I would have liked a little more attention.",
+    "source": "b9521768"
+  },
+  "conv-restaurant/b2/phrases/9/translation": {
+    "text": "The dish far exceeded my expectations.",
+    "source": "90fd6a43"
+  },
+  "conv-restaurant/b2/questions/0/translation": {
+    "text": "How do you complain politely but firmly?",
+    "source": "c4b43812"
+  },
+  "conv-restaurant/b2/questions/1/translation": {
+    "text": "What role does eating together play in your culture?",
+    "source": "af51f90f"
+  },
+  "conv-restaurant/b2/questions/2/translation": {
+    "text": "Should tipping be compulsory or remain voluntary?",
+    "source": "dcbc9ac7"
+  },
+  "conv-restaurant/b2/questions/3/translation": {
+    "text": "How could food waste in restaurants be reduced?",
+    "source": "de7019a3"
+  },
+  "conv-restaurant/b2/questions/4/translation": {
+    "text": "How much do you rely on online reviews?",
+    "source": "1296e0ce"
+  }
+}

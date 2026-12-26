@@ -1,0 +1,358 @@
+{
+  "conv-appointments/title": {
+    "text": "Appointments",
+    "source": "1d295a92"
+  },
+  "conv-appointments/a1/dialogue/0/translation": {
+    "text": "Do you have time on Saturday?",
+    "source": "b963d84d"
+  },
+  "conv-appointments/a1/dialogue/1/translation": {
+    "text": "I am working on Saturday. But I am free on Sunday.",
+    "source": "38d0df3d"
+  },
+  "conv-appointments/a1/dialogue/2/translation": {
+    "text": "Good! Shall we go to the cinema on Sunday?",
+    "source": "ad002e78"
+  },
+  "conv-appointments/a1/dialogue/3/translation": {
+    "text": "I’d love to! What time?",
+    "source": "94945ccd"
+  },
+  "conv-appointments/a1/dialogue/4/translation": {
+    "text": "At half past seven. Shall we meet at the station?",
+    "source": "61219e45"
+  },
+  "conv-appointments/a1/dialogue/5/translation": {
+    "text": "Yes, see you on Sunday!",
+    "source": "b5493ecd"
+  },
+  "conv-appointments/a1/phrases/0/translation": {
+    "text": "What time is it?",
+    "source": "8740e150"
+  },
+  "conv-appointments/a1/phrases/1/translation": {
+    "text": "It is a quarter past three.",
+    "source": "73f4a1dd"
+  },
+  "conv-appointments/a1/phrases/2/translation": {
+    "text": "I don’t have time today.",
+    "source": "3445d846"
+  },
+  "conv-appointments/a1/phrases/3/translation": {
+    "text": "Monday is fine.",
+    "source": "942be25d"
+  },
+  "conv-appointments/a1/phrases/4/translation": {
+    "text": "When shall we meet?",
+    "source": "2653d154"
+  },
+  "conv-appointments/a1/phrases/5/translation": {
+    "text": "I am coming at nine o’clock.",
+    "source": "79672ef8"
+  },
+  "conv-appointments/a1/phrases/6/translation": {
+    "text": "I have an appointment tomorrow.",
+    "source": "be66bf38"
+  },
+  "conv-appointments/a1/phrases/7/translation": {
+    "text": "I will be a bit late.",
+    "source": "e59d13e8"
+  },
+  "conv-appointments/a1/phrases/8/translation": {
+    "text": "Will you call me?",
+    "source": "50e6f6ae"
+  },
+  "conv-appointments/a1/phrases/9/translation": {
+    "text": "See you tomorrow!",
+    "source": "f4700647"
+  },
+  "conv-appointments/a1/questions/0/translation": {
+    "text": "When do you have time this week?",
+    "source": "e23f4deb"
+  },
+  "conv-appointments/a1/questions/1/translation": {
+    "text": "What are you doing on Saturday?",
+    "source": "3f708639"
+  },
+  "conv-appointments/a1/questions/2/translation": {
+    "text": "What time do you get up?",
+    "source": "d76e7989"
+  },
+  "conv-appointments/a1/questions/3/translation": {
+    "text": "Where shall we meet?",
+    "source": "0f16e529"
+  },
+  "conv-appointments/a1/questions/4/translation": {
+    "text": "What time is it now?",
+    "source": "ef814bd3"
+  },
+  "conv-appointments/a2/dialogue/0/translation": {
+    "text": "Citizens’ office, hello. What can I do for you?",
+    "source": "6b58d3f4"
+  },
+  "conv-appointments/a2/dialogue/1/translation": {
+    "text": "I have an appointment tomorrow at nine, but unfortunately I can’t come.",
+    "source": "a8a6e8ad"
+  },
+  "conv-appointments/a2/dialogue/2/translation": {
+    "text": "No problem. Would you like to move the appointment?",
+    "source": "23e108a0"
+  },
+  "conv-appointments/a2/dialogue/3/translation": {
+    "text": "Yes, please. Is an afternoon next week possible?",
+    "source": "2e0902d3"
+  },
+  "conv-appointments/a2/dialogue/4/translation": {
+    "text": "There is still a slot on Tuesday at 2:30 pm.",
+    "source": "e15be674"
+  },
+  "conv-appointments/a2/dialogue/5/translation": {
+    "text": "That suits me very well. Thank you very much!",
+    "source": "aaf6fd70"
+  },
+  "conv-appointments/a2/phrases/0/translation": {
+    "text": "I would like to make an appointment.",
+    "source": "6cc85d70"
+  },
+  "conv-appointments/a2/phrases/1/translation": {
+    "text": "Unfortunately I have to cancel the appointment.",
+    "source": "3e5a3c66"
+  },
+  "conv-appointments/a2/phrases/2/translation": {
+    "text": "Does Thursday suit you?",
+    "source": "8b92e15f"
+  },
+  "conv-appointments/a2/phrases/3/translation": {
+    "text": "Something has come up.",
+    "source": "d12f9d73"
+  },
+  "conv-appointments/a2/phrases/4/translation": {
+    "text": "I will be twenty minutes late.",
+    "source": "e10aae6e"
+  },
+  "conv-appointments/a2/phrases/5/translation": {
+    "text": "Sorry you had to wait.",
+    "source": "019ebcf9"
+  },
+  "conv-appointments/a2/phrases/6/translation": {
+    "text": "I forgot the appointment.",
+    "source": "ed99041f"
+  },
+  "conv-appointments/a2/phrases/7/translation": {
+    "text": "Shall we go for a drink after work?",
+    "source": "598ddfb2"
+  },
+  "conv-appointments/a2/phrases/8/translation": {
+    "text": "I will write it in my calendar.",
+    "source": "d9a04114"
+  },
+  "conv-appointments/a2/phrases/9/translation": {
+    "text": "In the mornings I am in class.",
+    "source": "a669da92"
+  },
+  "conv-appointments/a2/questions/0/translation": {
+    "text": "What is your next appointment?",
+    "source": "37b01ba5"
+  },
+  "conv-appointments/a2/questions/1/translation": {
+    "text": "Are you always on time?",
+    "source": "e51ad7ba"
+  },
+  "conv-appointments/a2/questions/2/translation": {
+    "text": "What do you say when you have to cancel an appointment?",
+    "source": "875a0f36"
+  },
+  "conv-appointments/a2/questions/3/translation": {
+    "text": "Have you ever forgotten an important appointment?",
+    "source": "274f7c2d"
+  },
+  "conv-appointments/a2/questions/4/translation": {
+    "text": "How do you plan your week?",
+    "source": "d4aa2ca0"
+  },
+  "conv-appointments/b1/dialogue/0/translation": {
+    "text": "We were going to prepare the presentation today. Where are you?",
+    "source": "3554c561"
+  },
+  "conv-appointments/b1/dialogue/1/translation": {
+    "text": "Oh no, I completely forgot! I am really sorry.",
+    "source": "408042a0"
+  },
+  "conv-appointments/b1/dialogue/2/translation": {
+    "text": "I have been waiting outside the library for half an hour.",
+    "source": "9f14342a"
+  },
+  "conv-appointments/b1/dialogue/3/translation": {
+    "text": "If I leave right away, I will be there in twenty minutes.",
+    "source": "df7ee930"
+  },
+  "conv-appointments/b1/dialogue/4/translation": {
+    "text": "But I have to leave again at five. Should we put it off until tomorrow instead?",
+    "source": "81855188"
+  },
+  "conv-appointments/b1/dialogue/5/translation": {
+    "text": "I would actually prefer that. Then we will have more time.",
+    "source": "c683f529"
+  },
+  "conv-appointments/b1/dialogue/6/translation": {
+    "text": "Agreed, tomorrow at ten. But please be on time!",
+    "source": "3f9888dd"
+  },
+  "conv-appointments/b1/dialogue/7/translation": {
+    "text": "I promise. I will bring cake to make up for it.",
+    "source": "f58f4e1e"
+  },
+  "conv-appointments/b1/phrases/0/translation": {
+    "text": "Could we bring the meeting forward by an hour?",
+    "source": "201c3530"
+  },
+  "conv-appointments/b1/phrases/1/translation": {
+    "text": "Please let me know if anything changes.",
+    "source": "9f28e3e8"
+  },
+  "conv-appointments/b1/phrases/2/translation": {
+    "text": "I almost didn’t make it in time.",
+    "source": "77d8b858"
+  },
+  "conv-appointments/b1/phrases/3/translation": {
+    "text": "Unfortunately I am fully booked next week.",
+    "source": "58f8d8ad"
+  },
+  "conv-appointments/b1/phrases/4/translation": {
+    "text": "Let’s find a date that suits everyone.",
+    "source": "bf4f5000"
+  },
+  "conv-appointments/b1/phrases/5/translation": {
+    "text": "I will confirm the appointment in writing.",
+    "source": "990b1899"
+  },
+  "conv-appointments/b1/phrases/6/translation": {
+    "text": "I switch off my phone during the meeting.",
+    "source": "8c644815"
+  },
+  "conv-appointments/b1/phrases/7/translation": {
+    "text": "The appointment was cancelled at short notice.",
+    "source": "9d7191d4"
+  },
+  "conv-appointments/b1/phrases/8/translation": {
+    "text": "I don’t mind waiting a little.",
+    "source": "c5ed94bd"
+  },
+  "conv-appointments/b1/phrases/9/translation": {
+    "text": "Don’t plan too much at once.",
+    "source": "31b43576"
+  },
+  "conv-appointments/b1/questions/0/translation": {
+    "text": "How important is punctuality in your country?",
+    "source": "f6067e46"
+  },
+  "conv-appointments/b1/questions/1/translation": {
+    "text": "How do you react when someone keeps you waiting for a long time?",
+    "source": "66faa430"
+  },
+  "conv-appointments/b1/questions/2/translation": {
+    "text": "Do you like planning ahead or are you more spontaneous?",
+    "source": "899cf224"
+  },
+  "conv-appointments/b1/questions/3/translation": {
+    "text": "What helps you not to forget your appointments?",
+    "source": "155ef975"
+  },
+  "conv-appointments/b1/questions/4/translation": {
+    "text": "Tell us about a meeting where everything turned out differently.",
+    "source": "c898e427"
+  },
+  "conv-appointments/b2/dialogue/0/translation": {
+    "text": "I have been trying for days to get everyone involved around one table.",
+    "source": "f847ed4b"
+  },
+  "conv-appointments/b2/dialogue/1/translation": {
+    "text": "With so many full diaries, that is no easy task.",
+    "source": "a97c0636"
+  },
+  "conv-appointments/b2/dialogue/2/translation": {
+    "text": "Would it be conceivable for you to switch to the early morning?",
+    "source": "fc4fcf6b"
+  },
+  "conv-appointments/b2/dialogue/3/translation": {
+    "text": "Only reluctantly, as I take my children to school before nine.",
+    "source": "eda23b98"
+  },
+  "conv-appointments/b2/dialogue/4/translation": {
+    "text": "Understandable. Then the only option left would be to hold the meeting online.",
+    "source": "6a9b6ed5"
+  },
+  "conv-appointments/b2/dialogue/5/translation": {
+    "text": "There is nothing against that. That way everyone saves themselves the journey.",
+    "source": "ae980f0e"
+  },
+  "conv-appointments/b2/dialogue/6/translation": {
+    "text": "I will send out an invitation with the agenda today.",
+    "source": "25b41896"
+  },
+  "conv-appointments/b2/dialogue/7/translation": {
+    "text": "Excellent. Should anything come up, I will let you know immediately.",
+    "source": "513a0927"
+  },
+  "conv-appointments/b2/phrases/0/translation": {
+    "text": "I am getting back to you about your letter of 3 May.",
+    "source": "c629fa60"
+  },
+  "conv-appointments/b2/phrases/1/translation": {
+    "text": "I am afraid I have to decline because of other commitments.",
+    "source": "36638bbd"
+  },
+  "conv-appointments/b2/phrases/2/translation": {
+    "text": "Would you understand if we started later?",
+    "source": "72a0e3d1"
+  },
+  "conv-appointments/b2/phrases/3/translation": {
+    "text": "The schedule is extremely tight.",
+    "source": "b7001c03"
+  },
+  "conv-appointments/b2/phrases/4/translation": {
+    "text": "I don’t want to take up your time unnecessarily.",
+    "source": "e411d68c"
+  },
+  "conv-appointments/b2/phrases/5/translation": {
+    "text": "Being constantly available puts many people under pressure.",
+    "source": "dd78c564"
+  },
+  "conv-appointments/b2/phrases/6/translation": {
+    "text": "We agreed on a date in mid-June.",
+    "source": "f2a781c8"
+  },
+  "conv-appointments/b2/phrases/7/translation": {
+    "text": "I tend to put off unpleasant tasks.",
+    "source": "b4930fc2"
+  },
+  "conv-appointments/b2/phrases/8/translation": {
+    "text": "Punctuality is regarded as a sign of respect.",
+    "source": "aca1091e"
+  },
+  "conv-appointments/b2/phrases/9/translation": {
+    "text": "You also have to learn to say no.",
+    "source": "6cd36fec"
+  },
+  "conv-appointments/b2/questions/0/translation": {
+    "text": "Why is punctuality valued differently in different cultures?",
+    "source": "cf1d665e"
+  },
+  "conv-appointments/b2/questions/1/translation": {
+    "text": "How do you deal with time pressure?",
+    "source": "defe1801"
+  },
+  "conv-appointments/b2/questions/2/translation": {
+    "text": "Do online meetings replace talking face to face?",
+    "source": "081efa3a"
+  },
+  "conv-appointments/b2/questions/3/translation": {
+    "text": "What speaks for and against always being available?",
+    "source": "5928729e"
+  },
+  "conv-appointments/b2/questions/4/translation": {
+    "text": "Why do many people put off important tasks?",
+    "source": "a93f3ab2"
+  }
+}

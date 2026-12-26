@@ -1,0 +1,358 @@
+{
+  "conv-weather/title": {
+    "text": "La météo",
+    "source": "fb3af366"
+  },
+  "conv-weather/a1/dialogue/0/translation": {
+    "text": "Quel temps fait-il chez vous ?",
+    "source": "caa750bb"
+  },
+  "conv-weather/a1/dialogue/1/translation": {
+    "text": "Il pleut et il fait froid. Et chez toi ?",
+    "source": "bd8cf563"
+  },
+  "conv-weather/a1/dialogue/2/translation": {
+    "text": "Ici, le soleil brille ! Il fait vingt degrés.",
+    "source": "8783c03e"
+  },
+  "conv-weather/a1/dialogue/3/translation": {
+    "text": "C’est super ! Que fais-tu aujourd’hui ?",
+    "source": "943bc0cc"
+  },
+  "conv-weather/a1/dialogue/4/translation": {
+    "text": "Je vais au parc. Et toi ?",
+    "source": "168ef8ca"
+  },
+  "conv-weather/a1/dialogue/5/translation": {
+    "text": "Je reste à la maison et je bois du thé.",
+    "source": "c65120bd"
+  },
+  "conv-weather/a1/phrases/0/translation": {
+    "text": "Aujourd’hui, il fait chaud.",
+    "source": "01964522"
+  },
+  "conv-weather/a1/phrases/1/translation": {
+    "text": "Il neige.",
+    "source": "f6aac156"
+  },
+  "conv-weather/a1/phrases/2/translation": {
+    "text": "Le ciel est bleu.",
+    "source": "bf25fdd2"
+  },
+  "conv-weather/a1/phrases/3/translation": {
+    "text": "En hiver, il fait souvent froid.",
+    "source": "42ea1bc7"
+  },
+  "conv-weather/a1/phrases/4/translation": {
+    "text": "J’aime l’été.",
+    "source": "97acfc9d"
+  },
+  "conv-weather/a1/phrases/5/translation": {
+    "text": "Il y a beaucoup de vent.",
+    "source": "1c6b8149"
+  },
+  "conv-weather/a1/phrases/6/translation": {
+    "text": "Prends un parapluie !",
+    "source": "fe7e61b9"
+  },
+  "conv-weather/a1/phrases/7/translation": {
+    "text": "Demain, il y aura du soleil.",
+    "source": "71f65cfe"
+  },
+  "conv-weather/a1/phrases/8/translation": {
+    "text": "J’ai trop chaud.",
+    "source": "25ddaa2d"
+  },
+  "conv-weather/a1/phrases/9/translation": {
+    "text": "Quelle belle journée !",
+    "source": "c7f116d4"
+  },
+  "conv-weather/a1/questions/0/translation": {
+    "text": "Quel temps fait-il aujourd’hui ?",
+    "source": "74d8b25c"
+  },
+  "conv-weather/a1/questions/1/translation": {
+    "text": "Quelle est ta saison préférée ?",
+    "source": "5fe9bca2"
+  },
+  "conv-weather/a1/questions/2/translation": {
+    "text": "Que fais-tu quand il pleut ?",
+    "source": "81840396"
+  },
+  "conv-weather/a1/questions/3/translation": {
+    "text": "Neige-t-il dans ta ville ?",
+    "source": "64131efe"
+  },
+  "conv-weather/a1/questions/4/translation": {
+    "text": "Que portes-tu en hiver ?",
+    "source": "7bade901"
+  },
+  "conv-weather/a2/dialogue/0/translation": {
+    "text": "As-tu vu la météo ? Il devrait faire beau ce week-end.",
+    "source": "dbae7b5d"
+  },
+  "conv-weather/a2/dialogue/1/translation": {
+    "text": "Enfin ! La semaine dernière, il a plu presque tous les jours.",
+    "source": "b453fc00"
+  },
+  "conv-weather/a2/dialogue/2/translation": {
+    "text": "On va au lac ?",
+    "source": "08d387da"
+  },
+  "conv-weather/a2/dialogue/3/translation": {
+    "text": "Bonne idée ! Mais l’eau est sûrement encore plus froide qu’en juillet.",
+    "source": "6f8ca86d"
+  },
+  "conv-weather/a2/dialogue/4/translation": {
+    "text": "Alors on se promène seulement et on fait un barbecue après.",
+    "source": "241db610"
+  },
+  "conv-weather/a2/dialogue/5/translation": {
+    "text": "Parfait. J’apporte une salade et toi le pain.",
+    "source": "69b00fbb"
+  },
+  "conv-weather/a2/phrases/0/translation": {
+    "text": "Demain, il fera plus froid qu’aujourd’hui.",
+    "source": "676eb65a"
+  },
+  "conv-weather/a2/phrases/1/translation": {
+    "text": "Hier, il a plu toute la journée.",
+    "source": "a1280dc2"
+  },
+  "conv-weather/a2/phrases/2/translation": {
+    "text": "Dans le nord, il y a beaucoup de vent.",
+    "source": "5a7ada50"
+  },
+  "conv-weather/a2/phrases/3/translation": {
+    "text": "En cas d’orage, nous préférons rester à l’intérieur.",
+    "source": "93759580"
+  },
+  "conv-weather/a2/phrases/4/translation": {
+    "text": "Habille-toi chaudement !",
+    "source": "f9847fd5"
+  },
+  "conv-weather/a2/phrases/5/translation": {
+    "text": "L’automne est la plus belle saison.",
+    "source": "5055371c"
+  },
+  "conv-weather/a2/phrases/6/translation": {
+    "text": "Quand le soleil brille, je suis de bonne humeur.",
+    "source": "50cae866"
+  },
+  "conv-weather/a2/phrases/7/translation": {
+    "text": "Les routes sont glissantes aujourd’hui.",
+    "source": "6917b919"
+  },
+  "conv-weather/a2/phrases/8/translation": {
+    "text": "Il fait moins cinq.",
+    "source": "9c5a6871"
+  },
+  "conv-weather/a2/phrases/9/translation": {
+    "text": "J’ai oublié mon parapluie dans le bus.",
+    "source": "2a544023"
+  },
+  "conv-weather/a2/questions/0/translation": {
+    "text": "Quel temps a-t-il fait la semaine dernière ?",
+    "source": "70dbe374"
+  },
+  "conv-weather/a2/questions/1/translation": {
+    "text": "Quel temps préfères-tu ?",
+    "source": "f788c682"
+  },
+  "conv-weather/a2/questions/2/translation": {
+    "text": "Que fais-tu quand il fait très chaud ?",
+    "source": "6fb7694e"
+  },
+  "conv-weather/a2/questions/3/translation": {
+    "text": "Fait-il plus chaud dans ton pays qu’en Allemagne ?",
+    "source": "8855c4d2"
+  },
+  "conv-weather/a2/questions/4/translation": {
+    "text": "Qu’as-tu fait lors de la dernière belle journée ?",
+    "source": "2639fbee"
+  },
+  "conv-weather/b1/dialogue/0/translation": {
+    "text": "As-tu entendu parler de la tempête de cette nuit ?",
+    "source": "49dcae38"
+  },
+  "conv-weather/b1/dialogue/1/translation": {
+    "text": "Entendu ? Je n’ai pas fermé l’œil tellement c’était bruyant !",
+    "source": "dfbbda36"
+  },
+  "conv-weather/b1/dialogue/2/translation": {
+    "text": "Chez nous, un arbre est tombé sur une voiture. Heureusement, il n’y avait personne dedans.",
+    "source": "1f33b7e9"
+  },
+  "conv-weather/b1/dialogue/3/translation": {
+    "text": "Chez nous, l’électricité a été coupée pendant deux heures.",
+    "source": "3e9d4fde"
+  },
+  "conv-weather/b1/dialogue/4/translation": {
+    "text": "Autrefois, de telles tempêtes étaient bien plus rares.",
+    "source": "7e7191f7"
+  },
+  "conv-weather/b1/dialogue/5/translation": {
+    "text": "Oui, le climat change. On le remarque aussi aux étés très chauds.",
+    "source": "225eef76"
+  },
+  "conv-weather/b1/dialogue/6/translation": {
+    "text": "Il devrait encore pleuvoir cet après-midi.",
+    "source": "90cd025f"
+  },
+  "conv-weather/b1/dialogue/7/translation": {
+    "text": "Alors je préfère laisser le vélo et prendre le bus.",
+    "source": "e383500b"
+  },
+  "conv-weather/b1/phrases/0/translation": {
+    "text": "Malgré la pluie, nous sommes allés nous promener.",
+    "source": "75e7eacf"
+  },
+  "conv-weather/b1/phrases/1/translation": {
+    "text": "Selon la météo, il devrait y avoir de la tempête demain.",
+    "source": "2b47eda0"
+  },
+  "conv-weather/b1/phrases/2/translation": {
+    "text": "Plus il fait chaud, moins j’arrive à me concentrer.",
+    "source": "ce59ddb6"
+  },
+  "conv-weather/b1/phrases/3/translation": {
+    "text": "Le match a été annulé à cause du mauvais temps.",
+    "source": "23f1b2af"
+  },
+  "conv-weather/b1/phrases/4/translation": {
+    "text": "La nuit, les températures descendent en dessous de zéro.",
+    "source": "523a978f"
+  },
+  "conv-weather/b1/phrases/5/translation": {
+    "text": "J’ai d’abord dû m’habituer au climat froid.",
+    "source": "1ab93623"
+  },
+  "conv-weather/b1/phrases/6/translation": {
+    "text": "On dirait qu’il va pleuvoir.",
+    "source": "f0c92868"
+  },
+  "conv-weather/b1/phrases/7/translation": {
+    "text": "Il n’a pas plu depuis des semaines.",
+    "source": "227cde04"
+  },
+  "conv-weather/b1/phrases/8/translation": {
+    "text": "En cas de brouillard, il faut rouler lentement.",
+    "source": "fd884223"
+  },
+  "conv-weather/b1/phrases/9/translation": {
+    "text": "S’il n’avait pas autant plu, nous serions restés.",
+    "source": "11003973"
+  },
+  "conv-weather/b1/questions/0/translation": {
+    "text": "Comment le temps influence-t-il ton humeur ?",
+    "source": "cb7ac3b5"
+  },
+  "conv-weather/b1/questions/1/translation": {
+    "text": "As-tu déjà vécu de fortes intempéries ?",
+    "source": "c4310e2a"
+  },
+  "conv-weather/b1/questions/2/translation": {
+    "text": "Le climat a-t-il changé dans ta région ?",
+    "source": "64ea42cf"
+  },
+  "conv-weather/b1/questions/3/translation": {
+    "text": "Sous quel climat aimerais-tu le plus vivre ?",
+    "source": "2aaa7bb2"
+  },
+  "conv-weather/b1/questions/4/translation": {
+    "text": "Pourquoi les gens aiment-ils tant parler du temps ?",
+    "source": "79cc213f"
+  },
+  "conv-weather/b2/dialogue/0/translation": {
+    "text": "Troisième été consécutif sans pluie suffisante : quelle est la gravité de la situation ?",
+    "source": "62536bf7"
+  },
+  "conv-weather/b2/dialogue/1/translation": {
+    "text": "Une partie de la récolte a déjà séché. Nous nous attendons à des pertes considérables.",
+    "source": "23104839"
+  },
+  "conv-weather/b2/dialogue/2/translation": {
+    "text": "Que faites-vous contre cela ?",
+    "source": "1ac2b51c"
+  },
+  "conv-weather/b2/dialogue/3/translation": {
+    "text": "Nous cultivons des plantes moins gourmandes en eau et n’arrosons plus que la nuit.",
+    "source": "c7a701c7"
+  },
+  "conv-weather/b2/dialogue/4/translation": {
+    "text": "Cela suffit-il pour s’adapter au changement climatique ?",
+    "source": "58d67a6c"
+  },
+  "conv-weather/b2/dialogue/5/translation": {
+    "text": "À long terme, non. Sans soutien politique, beaucoup d’exploitations abandonneront.",
+    "source": "c68ef4e2"
+  },
+  "conv-weather/b2/dialogue/6/translation": {
+    "text": "Qu’attendez-vous des consommateurs ?",
+    "source": "b32ee9c1"
+  },
+  "conv-weather/b2/dialogue/7/translation": {
+    "text": "Qu’ils apprécient les produits régionaux, même s’ils sont un peu plus chers.",
+    "source": "fe97c3d7"
+  },
+  "conv-weather/b2/phrases/0/translation": {
+    "text": "Les phénomènes météorologiques extrêmes augmentent dans le monde entier.",
+    "source": "19ef2f6c"
+  },
+  "conv-weather/b2/phrases/1/translation": {
+    "text": "La canicule a fait de nombreuses victimes.",
+    "source": "e370fa27"
+  },
+  "conv-weather/b2/phrases/2/translation": {
+    "text": "Le niveau de la mer monte plus vite que prévu.",
+    "source": "f4972822"
+  },
+  "conv-weather/b2/phrases/3/translation": {
+    "text": "Les prévisions météo sont aujourd’hui bien plus fiables qu’avant.",
+    "source": "319ae241"
+  },
+  "conv-weather/b2/phrases/4/translation": {
+    "text": "On confond souvent météo et climat.",
+    "source": "015117d1"
+  },
+  "conv-weather/b2/phrases/5/translation": {
+    "text": "Davantage d’espaces verts pourraient rafraîchir les villes en été.",
+    "source": "c023a8c1"
+  },
+  "conv-weather/b2/phrases/6/translation": {
+    "text": "La population a été avertie à temps de l’inondation.",
+    "source": "ee8e5a92"
+  },
+  "conv-weather/b2/phrases/7/translation": {
+    "text": "Les températures varient fortement entre le jour et la nuit.",
+    "source": "fe94b617"
+  },
+  "conv-weather/b2/phrases/8/translation": {
+    "text": "Chacun peut contribuer à la protection du climat.",
+    "source": "8123eedb"
+  },
+  "conv-weather/b2/phrases/9/translation": {
+    "text": "Nier le problème, c’est le reporter sur la génération suivante.",
+    "source": "c7db4551"
+  },
+  "conv-weather/b2/questions/0/translation": {
+    "text": "Quelles conséquences du changement climatique se font déjà sentir dans ton pays ?",
+    "source": "828d9549"
+  },
+  "conv-weather/b2/questions/1/translation": {
+    "text": "Qui porte la plus grande responsabilité : l’individu ou la politique ?",
+    "source": "d25ef0a7"
+  },
+  "conv-weather/b2/questions/2/translation": {
+    "text": "Comment les villes devraient-elles se préparer aux canicules ?",
+    "source": "f2dc1ca2"
+  },
+  "conv-weather/b2/questions/3/translation": {
+    "text": "À quoi renoncerais-tu pour le climat ?",
+    "source": "5d223b5a"
+  },
+  "conv-weather/b2/questions/4/translation": {
+    "text": "Les jeunes comprennent-ils mieux la question du climat que leurs aînés ?",
+    "source": "757f3e18"
+  }
+}

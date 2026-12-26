@@ -81,6 +81,12 @@
 - **Android** (`FallbackRecognizer` في `lib/services/android_speech.dart`، والكود الأصلي `SpeechBridge.kt` على القناة `deutsch_master/speech`): speech_to_text بـ`de-DE` ومن غير `onDevice`، وما نسألوش `locales()` (في Android 13+ بلا تعرّف على الجهاز ما يرجّع حتى جواب: هذا سبب Redmi). كان الخدمة الافتراضية موش متاع Google وتطبيق Google (`com.google.android.googlequicksearchbox`) موجود، نستعملو محرّكو مباشرة. النافذة تتسكّر مع أوّل سكتة، فهي حلّ بديل برك: كان التجهيز ما جاوبش، ولا جلستين متتاليتين ما جاوب فيهم المحرّك بحتى كلمة في 10 ثواني (`SpeechEnd.noResponse`؛ جلسة توفات بسرعة بغلطة ما تتحسبش) والمحرّك عمرو ما سمع شي (`FallbackRecognizer.emptySessionsBeforeDialog`): نافذة Google العادية (`ACTION_RECOGNIZE_SPEECH`)، والنص اللي ترجّعو يتصحّح (`SpeechEnd.complete`). قبل النافذة المحرّك يوقف بالكامل (`GuardedRecognizer` يستنّى `stop`، والمحرّك المباشر يتسكّر في `startDialog`) ونستنّاو الميكروفون يتسيّب (`FallbackRecognizer.micReleaseDelay`)؛ وإلا النافذة تقول «Didn't catch that». النافذة مفتوحة: ما فماش زرّ «توقّف» تحتها. المحرّك اللي خدم مرّة يقعد هو (سكتة الطالب موش عطل). السكتة اللي تسكّر الجلسة: 8 ثواني في speech_to_text (`SttRecognizer.pauseFor`) و5 في محرّك Google والنافذة (`SpeechBridge.SILENCE_MILLIS`). في التستات `useFallbackRecognizer` و`FakeNativeSpeech`.
 - **«اقرأ الآن»**: المحرّك في Android موش متواصل (يسكّر الجلسة بعد كل سكتة ويتعاود يبدا، والكلام في الوقت هاذاك يضيع). `SpeechRecognizer.start(onReady:)` يجي كي الميكروفون يسمع بالحق (`onSoundLevelChange` الأوّل في speech_to_text، `onReadyForSpeech` → `ready` في `SpeechBridge`)؛ القراءة تورّي «انتظر…» رمادي، ومن بعد «اقرأ الآن» أحمر مع اهتزاز خفيف (`_MicSignal`).
 
+### المحادثة (المحتوى برك، بلا شاشات توّا)
+
+- 12 موضوع (`ConversationCatalog` في `lib/data/conversation_catalog.dart`، ملف لكل موضوع في `lib/data/conversations/`، الـmodel في `lib/models/conversation.dart`) × A1 وA2 وB1 وB2. كل وحدة: حوار نموذجي بين زوز (6 جمل في A1/A2، 8 في B1/B2)، 10 جمل مفيدة، و5 أسئلة يجاوب عليها الطالب (بلا جواب نموذجي). المعرّفات `conv-introductions` … `conv-job-interview` ما تتبدّلش.
+- الترجمة كيف الدروس (`assets/content/<lang>/conv-<topic>.json`، `ContentWalker.conversation`)، كاملة بالفرنسية والإنجليزية. `ContentLocalizer` مازال ما يترجمهاش وحدو: يتزاد مع الشاشات. `test/conversation_content_test.dart` يتثبّت اللي كل موضوع كامل في كل مستوى ولغة وحتى جملة ما تتعاود.
+- المجموعات والتحدّيات: خطة على الورق برك في `docs/conversation_section_plan.md`.
+
 ### القراءة
 
 - نصوص أصلية لكل مستوى (`LevelDefinition.readings`، `ReadingPassage` في `lib/models/reading.dart`، المحتوى في `lib/data/readings/`): A0 عشرة (نص بعد كل درس)، A1 وA2 وB1 وB2 وC1 عشرين لكل واحد. المعرّفات `a0-reading-01` … ما تتبدّلش.
@@ -174,6 +180,7 @@ lib/
   data/course.dart          المستويات ودروسها بالترتيب
   data/lessons/             محتوى كل درس (ملف لكل درس): تمارين، اختبار، دعم، كلمات
   data/words/               كلمات كل درس
+  data/conversations/       مواضيع المحادثة (القائمة في conversation_catalog.dart)
   data/lesson_exercises.dart، vocabulary_exercises.dart  تمارين كل جزء (التعلّم، الاختبار، الدعم)
   data/exams/               ExamCatalog + محتوى كل امتحان تدريبي، والامتحانات الشاملة (ملف لكل امتحان)
   services/speaker.dart     Speaker (واجهة) + TtsSpeaker فوق flutter_tts

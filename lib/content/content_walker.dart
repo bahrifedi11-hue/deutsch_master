@@ -1,4 +1,5 @@
 import '../data/course.dart';
+import '../models/conversation.dart';
 import '../models/exam.dart';
 import '../models/exercise.dart';
 import '../models/lesson.dart';
@@ -28,6 +29,8 @@ bool isSourceText(String text) => _arabic.hasMatch(text);
 ///   `<examId>/<section>/<part>/<questionId>/question|options/<j>|statement`،
 ///   `<examId>/writing/<taskId>/title|instruction|prompt|points/<j>`
 /// - `level/<code>/title|description`
+/// - `<topicId>/title`،
+///   `<topicId>/<level>/dialogue|phrases|questions/<i>/translation` (المحادثة)
 ///
 /// المسار بالرقم: تمرين جديد يتزاد في آخر القائمة، كيف مفاتيح الدفتر.
 class ContentWalker {
@@ -153,6 +156,33 @@ class ContentWalker {
     text: r.text,
     questions: r.questions,
   );
+
+  // ── المحادثة ─────────────────────────────────────────────────────────
+
+  ConversationTopic conversation(ConversationTopic t) => ConversationTopic(
+    id: t.id,
+    titleGerman: t.titleGerman,
+    title: _s('${t.id}/title', t.title),
+    units: [
+      for (final u in t.units)
+        _conversationUnit('${t.id}/${u.levelCode.toLowerCase()}', u),
+    ],
+  );
+
+  ConversationUnit _conversationUnit(String key, ConversationUnit u) =>
+      ConversationUnit(
+        levelCode: u.levelCode,
+        dialogue: [
+          for (final (i, d) in u.dialogue.indexed)
+            DialogueLine(
+              d.speaker,
+              d.german,
+              _s('$key/dialogue/$i/translation', d.translation),
+            ),
+        ],
+        phrases: _phrases('$key/phrases', u.phrases),
+        questions: _phrases('$key/questions', u.questions),
+      );
 
   // ── الامتحانات ───────────────────────────────────────────────────────
 

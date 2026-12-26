@@ -5,6 +5,7 @@ import 'dart:io';
 
 import 'package:deutsch_master/content/content_strings.dart';
 import 'package:deutsch_master/content/content_translations.dart';
+import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/exam_catalog.dart';
 import 'package:deutsch_master/models/app_language.dart';
@@ -55,7 +56,11 @@ void main() {
   });
 
   group('ملفات assets/content', () {
-    final all = courseStrings(Course.levels, practiceExams: ExamCatalog.all);
+    final all = courseStrings(
+      Course.levels,
+      practiceExams: ExamCatalog.all,
+      conversations: ConversationCatalog.all,
+    );
     final languages = [
       for (final l in AppLanguage.values)
         if (l != AppLanguage.arabic) l,

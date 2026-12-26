@@ -1,4 +1,5 @@
 import '../data/course.dart';
+import '../models/conversation.dart';
 import '../models/exam.dart';
 import '../models/lesson.dart';
 import 'content_walker.dart';
@@ -6,11 +7,12 @@ import 'content_walker.dart';
 export 'content_walker.dart' show isSourceText;
 
 /// النصوص اللي تتترجم في المحتوى (الدروس، الكلمات، النصوص، الامتحانات،
-/// المستويات)، كل واحد بمفتاحو الثابت (الشكل في [ContentWalker]). نفس
+/// المحادثة، المستويات)، كل واحد بمفتاحو الثابت (الشكل في [ContentWalker]). نفس
 /// المرور اللي يعوّضهم بالترجمة، فالمفاتيح ديما نفسها.
 Map<String, String> courseStrings(
   List<LevelDefinition> levels, {
   List<Exam> practiceExams = const [],
+  List<ConversationTopic> conversations = const [],
 }) {
   final out = _Strings();
   final walker = ContentWalker(out.add);
@@ -19,6 +21,9 @@ Map<String, String> courseStrings(
   }
   for (final exam in practiceExams) {
     walker.exam(exam);
+  }
+  for (final topic in conversations) {
+    walker.conversation(topic);
   }
   return out.map;
 }

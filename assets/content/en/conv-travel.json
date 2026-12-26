@@ -1,0 +1,358 @@
+{
+  "conv-travel/title": {
+    "text": "Travel",
+    "source": "5d66d1ed"
+  },
+  "conv-travel/a1/dialogue/0/translation": {
+    "text": "Hello! A ticket to Munich, please.",
+    "source": "c3b120f8"
+  },
+  "conv-travel/a1/dialogue/1/translation": {
+    "text": "Single or return?",
+    "source": "337147b1"
+  },
+  "conv-travel/a1/dialogue/2/translation": {
+    "text": "Return. When does the train leave?",
+    "source": "20feea27"
+  },
+  "conv-travel/a1/dialogue/3/translation": {
+    "text": "At ten fifteen from platform three.",
+    "source": "61bd5117"
+  },
+  "conv-travel/a1/dialogue/4/translation": {
+    "text": "Do I have to change?",
+    "source": "2d53ef8d"
+  },
+  "conv-travel/a1/dialogue/5/translation": {
+    "text": "No, the train is direct. Have a good trip!",
+    "source": "9c6711a3"
+  },
+  "conv-travel/a1/phrases/0/translation": {
+    "text": "Where is the station?",
+    "source": "a5af7952"
+  },
+  "conv-travel/a1/phrases/1/translation": {
+    "text": "I go by bus.",
+    "source": "d59fc089"
+  },
+  "conv-travel/a1/phrases/2/translation": {
+    "text": "When does the train arrive?",
+    "source": "4162fa6d"
+  },
+  "conv-travel/a1/phrases/3/translation": {
+    "text": "My suitcase is heavy.",
+    "source": "6567fd8c"
+  },
+  "conv-travel/a1/phrases/4/translation": {
+    "text": "I would like a room for two nights.",
+    "source": "f824a0ad"
+  },
+  "conv-travel/a1/phrases/5/translation": {
+    "text": "We are flying to Spain in summer.",
+    "source": "57b476e6"
+  },
+  "conv-travel/a1/phrases/6/translation": {
+    "text": "How do I get to the airport?",
+    "source": "adec2297"
+  },
+  "conv-travel/a1/phrases/7/translation": {
+    "text": "Here is my passport.",
+    "source": "865fe4ad"
+  },
+  "conv-travel/a1/phrases/8/translation": {
+    "text": "Is breakfast included?",
+    "source": "45fc28b2"
+  },
+  "conv-travel/a1/phrases/9/translation": {
+    "text": "The train is ten minutes late.",
+    "source": "29e4638f"
+  },
+  "conv-travel/a1/questions/0/translation": {
+    "text": "Do you like travelling?",
+    "source": "178a491c"
+  },
+  "conv-travel/a1/questions/1/translation": {
+    "text": "Where would you like to go?",
+    "source": "e1fc94e9"
+  },
+  "conv-travel/a1/questions/2/translation": {
+    "text": "Do you prefer to travel by train or by car?",
+    "source": "68a3055a"
+  },
+  "conv-travel/a1/questions/3/translation": {
+    "text": "What is in your suitcase?",
+    "source": "74c27031"
+  },
+  "conv-travel/a1/questions/4/translation": {
+    "text": "When are your holidays?",
+    "source": "441a9f33"
+  },
+  "conv-travel/a2/dialogue/0/translation": {
+    "text": "So, how was your holiday?",
+    "source": "8a849e5a"
+  },
+  "conv-travel/a2/dialogue/1/translation": {
+    "text": "Wonderful! We went to Italy by train.",
+    "source": "cba76288"
+  },
+  "conv-travel/a2/dialogue/2/translation": {
+    "text": "And what was the weather like?",
+    "source": "fe8d3951"
+  },
+  "conv-travel/a2/dialogue/3/translation": {
+    "text": "Mostly sunny. It only rained on the last day.",
+    "source": "6220458b"
+  },
+  "conv-travel/a2/dialogue/4/translation": {
+    "text": "Did you stay in a hotel?",
+    "source": "1a49bead"
+  },
+  "conv-travel/a2/dialogue/5/translation": {
+    "text": "No, in a holiday flat right by the sea. It was cheaper than a hotel.",
+    "source": "54c05b03"
+  },
+  "conv-travel/a2/phrases/0/translation": {
+    "text": "I booked the flight online.",
+    "source": "d64c6962"
+  },
+  "conv-travel/a2/phrases/1/translation": {
+    "text": "We missed our connecting train.",
+    "source": "ea67e854"
+  },
+  "conv-travel/a2/phrases/2/translation": {
+    "text": "My luggage has not arrived.",
+    "source": "7c3fd091"
+  },
+  "conv-travel/a2/phrases/3/translation": {
+    "text": "I would like a double room with a view of the sea.",
+    "source": "ddbe8bf4"
+  },
+  "conv-travel/a2/phrases/4/translation": {
+    "text": "Don’t forget your passport!",
+    "source": "d6c4b839"
+  },
+  "conv-travel/a2/phrases/5/translation": {
+    "text": "We visited a lot of sights.",
+    "source": "ebca6639"
+  },
+  "conv-travel/a2/phrases/6/translation": {
+    "text": "The beach was the nicest part.",
+    "source": "f3e5ed0d"
+  },
+  "conv-travel/a2/phrases/7/translation": {
+    "text": "How long does the journey take?",
+    "source": "8cc2b171"
+  },
+  "conv-travel/a2/phrases/8/translation": {
+    "text": "If the weather is good, we will go on a trip.",
+    "source": "3b08d132"
+  },
+  "conv-travel/a2/phrases/9/translation": {
+    "text": "The shower in the room is broken.",
+    "source": "7427d31a"
+  },
+  "conv-travel/a2/questions/0/translation": {
+    "text": "Where did you travel to last?",
+    "source": "7236d33d"
+  },
+  "conv-travel/a2/questions/1/translation": {
+    "text": "What did you see and do there?",
+    "source": "58b38808"
+  },
+  "conv-travel/a2/questions/2/translation": {
+    "text": "What do you always take with you?",
+    "source": "fc0e7f79"
+  },
+  "conv-travel/a2/questions/3/translation": {
+    "text": "Do you prefer going to the sea or to the mountains?",
+    "source": "1ef6b910"
+  },
+  "conv-travel/a2/questions/4/translation": {
+    "text": "Which city do you like best and why?",
+    "source": "3ebd7e8a"
+  },
+  "conv-travel/b1/dialogue/0/translation": {
+    "text": "Hello, what can I do for you?",
+    "source": "fc3ffaa2"
+  },
+  "conv-travel/b1/dialogue/1/translation": {
+    "text": "My flight to Vienna has been cancelled. How do I get there now?",
+    "source": "be4cdd3a"
+  },
+  "conv-travel/b1/dialogue/2/translation": {
+    "text": "One moment, I will check. The next available flight is not until tomorrow morning.",
+    "source": "4a847e42"
+  },
+  "conv-travel/b1/dialogue/3/translation": {
+    "text": "That won’t work. I have to be there tonight because my sister is getting married.",
+    "source": "17742cac"
+  },
+  "conv-travel/b1/dialogue/4/translation": {
+    "text": "Then we could rebook you onto the train. It arrives at 7 pm.",
+    "source": "7780d3a0"
+  },
+  "conv-travel/b1/dialogue/5/translation": {
+    "text": "That would be great. Are there any extra costs?",
+    "source": "2fbcbe85"
+  },
+  "conv-travel/b1/dialogue/6/translation": {
+    "text": "No, the airline covers everything.",
+    "source": "164092e9"
+  },
+  "conv-travel/b1/dialogue/7/translation": {
+    "text": "You have been a great help, thank you very much!",
+    "source": "b880c8d7"
+  },
+  "conv-travel/b1/phrases/0/translation": {
+    "text": "I would like to cancel my booking.",
+    "source": "60598151"
+  },
+  "conv-travel/b1/phrases/1/translation": {
+    "text": "Many trains are cancelled because of the strike.",
+    "source": "17f55ab5"
+  },
+  "conv-travel/b1/phrases/2/translation": {
+    "text": "The room does not match the description.",
+    "source": "c88317ce"
+  },
+  "conv-travel/b1/phrases/3/translation": {
+    "text": "We spontaneously decided to go to the seaside.",
+    "source": "0500c607"
+  },
+  "conv-travel/b1/phrases/4/translation": {
+    "text": "I like travelling alone best because I am more flexible then.",
+    "source": "d6845b4c"
+  },
+  "conv-travel/b1/phrases/5/translation": {
+    "text": "Before we set off, we checked the car.",
+    "source": "14ba688b"
+  },
+  "conv-travel/b1/phrases/6/translation": {
+    "text": "The best way to get to know a country is to talk to the people.",
+    "source": "5b059864"
+  },
+  "conv-travel/b1/phrases/7/translation": {
+    "text": "It is worth booking early.",
+    "source": "5eb373ab"
+  },
+  "conv-travel/b1/phrases/8/translation": {
+    "text": "Is there a discount for students?",
+    "source": "f7559600"
+  },
+  "conv-travel/b1/phrases/9/translation": {
+    "text": "We broke down on the way.",
+    "source": "9ae291dd"
+  },
+  "conv-travel/b1/questions/0/translation": {
+    "text": "Tell us about a trip on which something went wrong.",
+    "source": "a8c9d9a5"
+  },
+  "conv-travel/b1/questions/1/translation": {
+    "text": "Do you prefer to travel alone, with friends or with your family?",
+    "source": "bc51a28b"
+  },
+  "conv-travel/b1/questions/2/translation": {
+    "text": "How do you prepare for a trip?",
+    "source": "900bcfd6"
+  },
+  "conv-travel/b1/questions/3/translation": {
+    "text": "What trip would you take if money were no object?",
+    "source": "ef4b33de"
+  },
+  "conv-travel/b1/questions/4/translation": {
+    "text": "What can you learn from travelling?",
+    "source": "c41ef090"
+  },
+  "conv-travel/b2/dialogue/0/translation": {
+    "text": "Are you flying far away again this summer?",
+    "source": "17ad4873"
+  },
+  "conv-travel/b2/dialogue/1/translation": {
+    "text": "No, this time I am deliberately not flying. I am cycling along the Danube.",
+    "source": "fcf08896"
+  },
+  "conv-travel/b2/dialogue/2/translation": {
+    "text": "Respect! For environmental reasons or rather to save money?",
+    "source": "d25c8dd1"
+  },
+  "conv-travel/b2/dialogue/3/translation": {
+    "text": "Both. But above all I want to escape mass tourism.",
+    "source": "45addae1"
+  },
+  "conv-travel/b2/dialogue/4/translation": {
+    "text": "I can understand that. In Venice last year I could hardly get through the lanes.",
+    "source": "167be5d2"
+  },
+  "conv-travel/b2/dialogue/5/translation": {
+    "text": "That is exactly what I mean. The locals suffer from it even though they live on it.",
+    "source": "cee596ae"
+  },
+  "conv-travel/b2/dialogue/6/translation": {
+    "text": "But a ban wouldn’t be a solution either.",
+    "source": "18171622"
+  },
+  "conv-travel/b2/dialogue/7/translation": {
+    "text": "No, but visitor numbers could be limited and the low season made more attractive.",
+    "source": "8832f233"
+  },
+  "conv-travel/b2/phrases/0/translation": {
+    "text": "Sustainable tourism shows consideration for nature and people.",
+    "source": "6763145c"
+  },
+  "conv-travel/b2/phrases/1/translation": {
+    "text": "Travel broadens the mind.",
+    "source": "41c8bd59"
+  },
+  "conv-travel/b2/phrases/2/translation": {
+    "text": "You often discover the best things off the beaten track.",
+    "source": "aff24804"
+  },
+  "conv-travel/b2/phrases/3/translation": {
+    "text": "Many regions are economically dependent on tourism.",
+    "source": "c3a84823"
+  },
+  "conv-travel/b2/phrases/4/translation": {
+    "text": "You are entitled to compensation for the delay.",
+    "source": "f24383bf"
+  },
+  "conv-travel/b2/phrases/5/translation": {
+    "text": "I opened myself up to the foreign culture.",
+    "source": "ac01c8a8"
+  },
+  "conv-travel/b2/phrases/6/translation": {
+    "text": "The trip went differently from what was planned.",
+    "source": "41f65b6f"
+  },
+  "conv-travel/b2/phrases/7/translation": {
+    "text": "Looking back, it was a valuable experience.",
+    "source": "bc29221b"
+  },
+  "conv-travel/b2/phrases/8/translation": {
+    "text": "Short-haul flights could easily be replaced by trains.",
+    "source": "a4ea5fc1"
+  },
+  "conv-travel/b2/phrases/9/translation": {
+    "text": "You should find out about the country’s customs in advance.",
+    "source": "4f4c2b90"
+  },
+  "conv-travel/b2/questions/0/translation": {
+    "text": "What consequences does mass tourism have for popular cities?",
+    "source": "0b9a5f9b"
+  },
+  "conv-travel/b2/questions/1/translation": {
+    "text": "Would you be willing to give up flying for environmental reasons?",
+    "source": "d16b16eb"
+  },
+  "conv-travel/b2/questions/2/translation": {
+    "text": "What is the difference between a tourist and a traveller?",
+    "source": "78d8ff0a"
+  },
+  "conv-travel/b2/questions/3/translation": {
+    "text": "Has a trip ever changed your view of the world?",
+    "source": "7d43e52e"
+  },
+  "conv-travel/b2/questions/4/translation": {
+    "text": "Which rules should tourists follow in your country?",
+    "source": "271384c1"
+  }
+}
