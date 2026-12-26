@@ -2366,6 +2366,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get leaderboardEmpty => 'لا أحد في الترتيب هذا الأسبوع بعد. كن الأول!';
 
   @override
+  String get leaderboardInvite =>
+      'المنافسة أحلى مع الأصدقاء. ادعُ صديقاً وتنافسا هذا الأسبوع!';
+
+  @override
   String get leaderboardOffline =>
       'لا يوجد اتصال بالإنترنت. الترتيب يحتاج إلى الاتصال.';
 

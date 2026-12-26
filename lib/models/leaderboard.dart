@@ -10,6 +10,9 @@ import 'motivation.dart';
 /// قدّاش طالب يظهر في الترتيب.
 const leaderboardSize = 50;
 
+/// تحت العدد هذا، الترتيب يعرض جملة «ادعُ صديقاً».
+const leaderboardFewStudents = 5;
+
 /// بعد البلاصة هذي نقولو «+1000» (ونفس الحدّ في `firestore.rules`).
 const leaderboardMaxRank = 1000;
 

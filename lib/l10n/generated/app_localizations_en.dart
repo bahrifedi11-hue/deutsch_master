@@ -2310,6 +2310,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Nobody is on the leaderboard this week yet. Be the first!';
 
   @override
+  String get leaderboardInvite =>
+      'Learning is more fun with friends. Invite a friend and compete this week!';
+
+  @override
   String get leaderboardOffline =>
       'No internet connection. The leaderboard needs a connection.';
 

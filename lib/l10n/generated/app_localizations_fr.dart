@@ -2317,6 +2317,10 @@ class AppLocalizationsFr extends AppLocalizations {
       'Personne dans le classement cette semaine pour l’instant. Prends la première place !';
 
   @override
+  String get leaderboardInvite =>
+      'C’est plus motivant entre amis. Invite un ami et relevez le défi ensemble cette semaine !';
+
+  @override
   String get leaderboardOffline =>
       'Pas de connexion Internet. Le classement a besoin d’une connexion.';
 

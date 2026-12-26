@@ -462,6 +462,31 @@ void main() {
       expect(_key('leaderboard-u1'), findsOneWidget);
     });
 
+    testWidgets('طلبة قلال: «ادعُ صديقاً» تحت القائمة، ومن 5 تتنحّى', (
+      tester,
+    ) async {
+      final server = FakeLeaderboard()..add('u1', 100);
+      await pumpApp(tester, const {}, true, FakeAuth(), FakeBackend(), server);
+      await _open(tester);
+      expect(find.text(arL10n.leaderboardInvite), findsOneWidget);
+      expect(
+        tester.getTopLeft(_key('leaderboard-invite')).dy,
+        greaterThan(tester.getBottomLeft(_key('leaderboard-u1')).dy),
+      );
+      for (var i = 2; i < leaderboardFewStudents; i++) {
+        server.add('u$i', 100 - i);
+      }
+      testNow = testNow.add(const Duration(minutes: 1));
+      await tapVisible(tester, _key('leaderboard-refresh'));
+      expect(_key('leaderboard-u4'), findsOneWidget);
+      expect(_key('leaderboard-invite'), findsOneWidget);
+      server.add('u9', 1);
+      testNow = testNow.add(const Duration(minutes: 1));
+      await tapVisible(tester, _key('leaderboard-refresh'));
+      expect(_key('leaderboard-u9'), findsOneWidget);
+      expect(_key('leaderboard-invite'), findsNothing);
+    });
+
     testWidgets('خارج الـ50: القائمة 50، وبلاصتو تبان', (tester) async {
       final server = FakeLeaderboard();
       final c = await pumpApp(

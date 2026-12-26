@@ -172,6 +172,26 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
               mine: entry.uid == board.me?.uid,
             ),
           ),
+      // وحدو ولا مع طلبة قلال: نشجّعوه يجيب أصحابو.
+      if (board != null && board.top.length < leaderboardFewStudents) ...[
+        const SizedBox(height: 8),
+        AppCard(
+          key: const ValueKey('leaderboard-invite'),
+          tone: CardTone.gold,
+          child: Row(
+            children: [
+              const Icon(Icons.group_add_outlined, color: AppColors.reward),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Text(
+                  l10n.leaderboardInvite,
+                  style: Theme.of(context).textTheme.bodyMedium,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ],
     ];
   }
 }

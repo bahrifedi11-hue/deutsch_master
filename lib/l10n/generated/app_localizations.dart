@@ -3482,6 +3482,12 @@ abstract class AppLocalizations {
   /// **'لا أحد في الترتيب هذا الأسبوع بعد. كن الأول!'**
   String get leaderboardEmpty;
 
+  /// No description provided for @leaderboardInvite.
+  ///
+  /// In ar, this message translates to:
+  /// **'المنافسة أحلى مع الأصدقاء. ادعُ صديقاً وتنافسا هذا الأسبوع!'**
+  String get leaderboardInvite;
+
   /// No description provided for @leaderboardOffline.
   ///
   /// In ar, this message translates to:
