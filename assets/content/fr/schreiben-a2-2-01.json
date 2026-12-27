@@ -1,0 +1,46 @@
+{
+  "schreiben-a2-2-01/title": {
+    "text": "Changer une date d’examen",
+    "source": "23012c69"
+  },
+  "schreiben-a2-2-01/situation": {
+    "text": "Vous avez un examen lundi à l’école de langues, mais vous devez travailler ce jour-là. Écrivez un e-mail à Mme [[Keller]] de l’école.",
+    "source": "7cff0eb6"
+  },
+  "schreiben-a2-2-01/points/0/translation": {
+    "text": "Expliquez votre problème.",
+    "source": "66d62de9"
+  },
+  "schreiben-a2-2-01/points/1/translation": {
+    "text": "Demandez une nouvelle date.",
+    "source": "413dc3d7"
+  },
+  "schreiben-a2-2-01/points/2/translation": {
+    "text": "Écrivez quand vous êtes disponible.",
+    "source": "a0b54ba2"
+  },
+  "schreiben-a2-2-01/modelTranslation": {
+    "text": "Madame Keller, j’ai un examen lundi, mais je dois travailler ce jour-là. Y a-t-il une autre date ? Je suis libre mercredi à partir de 15 heures. Merci beaucoup pour votre aide. Cordialement, Walid Jebali",
+    "source": "dac9d25a"
+  },
+  "schreiben-a2-2-01/choices/0/explanation": {
+    "text": "[[Herr]] est masculin : [[Sehr geehrter]] ; avec [[Frau]] on écrit [[Sehr geehrte]]. Après le nom, une virgule.",
+    "source": "d16a14b0"
+  },
+  "schreiben-a2-2-01/choices/0/prompt": {
+    "text": "Quelle salutation est correcte dans un message formel à M. [[Winkler]] ?",
+    "source": "d163fb95"
+  },
+  "schreiben-a2-2-01/gaps/0/explanation": {
+    "text": "[[der Termin]] est masculin, et [[haben]] demande l’[[Akkusativ]] : [[einen Termin]].",
+    "source": "cf6683e6"
+  },
+  "schreiben-a2-2-01/gaps/1/explanation": {
+    "text": "Avec [[ich]] : [[muss]], et après [[weil]] il se place à la fin.",
+    "source": "51083509"
+  },
+  "schreiben-a2-2-01/gaps/2/explanation": {
+    "text": "La demande polie se fait avec [[Könnten Sie …?]] ; [[konnten]] est au passé.",
+    "source": "2a4c04df"
+  }
+}

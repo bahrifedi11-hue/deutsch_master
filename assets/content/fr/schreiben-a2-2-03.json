@@ -1,0 +1,46 @@
+{
+  "schreiben-a2-2-03/title": {
+    "text": "Invitation à la fête d’été",
+    "source": "a26d2b90"
+  },
+  "schreiben-a2-2-03/situation": {
+    "text": "Votre cheffe, Mme [[Lindner]], vous a invité à la fête d’été de l’entreprise. Écrivez-lui un e-mail.",
+    "source": "7b246adf"
+  },
+  "schreiben-a2-2-03/points/0/translation": {
+    "text": "Remerciez-la et dites que vous venez.",
+    "source": "710eab0c"
+  },
+  "schreiben-a2-2-03/points/1/translation": {
+    "text": "Demandez si vous pouvez amener quelqu’un.",
+    "source": "11b8532f"
+  },
+  "schreiben-a2-2-03/points/2/translation": {
+    "text": "Demandez le chemin.",
+    "source": "0fe1c467"
+  },
+  "schreiben-a2-2-03/modelTranslation": {
+    "text": "Madame Lindner, merci beaucoup pour l’invitation à la fête d’été. Je viendrai avec grand plaisir. Puis-je amener mon mari ? Et pourriez-vous me dire comment aller au parc en bus, s’il vous plaît ? Cordialement, Rania Fakhri",
+    "source": "54f48ab4"
+  },
+  "schreiben-a2-2-03/choices/0/explanation": {
+    "text": "[[danken für]] demande l’[[Akkusativ]], et [[Ihre]] prend une majuscule dans l’adresse formelle.",
+    "source": "161ae440"
+  },
+  "schreiben-a2-2-03/choices/0/prompt": {
+    "text": "Comment remerciez-vous votre cheffe pour l’invitation ?",
+    "source": "0aa270d3"
+  },
+  "schreiben-a2-2-03/gaps/0/explanation": {
+    "text": "[[Dank für]] demande l’[[Akkusativ]] : [[für die Einladung]].",
+    "source": "d696d188"
+  },
+  "schreiben-a2-2-03/gaps/1/explanation": {
+    "text": "Le verbe [[bin]] est en deuxième place, donc [[denn]] et non [[weil]].",
+    "source": "a730da63"
+  },
+  "schreiben-a2-2-03/gaps/2/explanation": {
+    "text": "Après [[Ich hoffe]] vient une phrase avec [[dass]], le verbe à la fin.",
+    "source": "936e6809"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-1-01/title": {
+    "text": "La semaine de quatre jours",
+    "source": "2f032745"
+  },
+  "schreiben-b2-1-01/situation": {
+    "text": "Vous écrivez une contribution sur un forum à propos de la semaine de quatre jours.",
+    "source": "98b4dc3f"
+  },
+  "schreiben-b2-1-01/points/0/translation": {
+    "text": "Donnez votre avis sur la semaine de quatre jours.",
+    "source": "0380044b"
+  },
+  "schreiben-b2-1-01/points/1/translation": {
+    "text": "Dites pourquoi beaucoup d’employés la souhaitent.",
+    "source": "bb8d91ff"
+  },
+  "schreiben-b2-1-01/points/2/translation": {
+    "text": "Citez des métiers où c’est difficile.",
+    "source": "65eda125"
+  },
+  "schreiben-b2-1-01/points/3/translation": {
+    "text": "Proposez une autre solution.",
+    "source": "d97848e1"
+  },
+  "schreiben-b2-1-01/choices/0/explanation": {
+    "text": "L’introduction présente le sujet. [[Hinzu kommt]] ajoute un argument ; [[Zusammenfassend]] et [[Aus all diesen Gründen]] concluent.",
+    "source": "0253f31d"
+  },
+  "schreiben-b2-1-01/choices/0/prompt": {
+    "text": "Quelle phrase peut servir d’introduction à une contribution ?",
+    "source": "26715cff"
+  },
+  "schreiben-b2-1-01/gaps/0/explanation": {
+    "text": "[[um … zu]] exprime le but quand le sujet est le même.",
+    "source": "75d1afd5"
+  },
+  "schreiben-b2-1-01/gaps/1/explanation": {
+    "text": "[[allerdings]] nuance l’idée précédente à l’intérieur de la phrase. [[sondern]] suit une négation.",
+    "source": "96ec87d3"
+  },
+  "schreiben-b2-1-01/gaps/2/explanation": {
+    "text": "Devant un nom au [[Genitiv]], [[trotz]] marque l’opposition ; [[obwohl]] demande une phrase.",
+    "source": "f1876882"
+  }
+}

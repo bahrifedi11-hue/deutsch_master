@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-3-03/title": {
+    "text": "Un message à l’entraîneur",
+    "source": "1d924fc6"
+  },
+  "schreiben-b1-3-03/situation": {
+    "text": "Votre entraîneur au club de sport, M. [[Schulte]], cherche des bénévoles pour un tournoi samedi. Vous voulez aider, mais vous n’êtes libre que le matin. Écrivez-lui un e-mail.",
+    "source": "78320f35"
+  },
+  "schreiben-b1-3-03/points/0/translation": {
+    "text": "Écrivez que vous aidez volontiers.",
+    "source": "bd0b4692"
+  },
+  "schreiben-b1-3-03/points/1/translation": {
+    "text": "Expliquez pourquoi vous ne pouvez que le matin.",
+    "source": "accdd7e1"
+  },
+  "schreiben-b1-3-03/points/2/translation": {
+    "text": "Demandez quelle sera votre tâche.",
+    "source": "0af70809"
+  },
+  "schreiben-b1-3-03/modelTranslation": {
+    "text": "Monsieur Schulte, j’ai lu que vous cherchiez encore des bénévoles pour le tournoi. J’aide volontiers. Malheureusement, je ne suis libre que jusqu’à 13 heures, parce que je dois travailler l’après-midi. Pourriez-vous m’écrire ce que je dois préparer, s’il vous plaît ? Cordialement, Hichem Louati",
+    "source": "5cd9d9ae"
+  },
+  "schreiben-b1-3-03/choices/0/explanation": {
+    "text": "[[sich freuen auf]] pour quelque chose à venir, et [[Ihre]] pour l’adresse formelle.",
+    "source": "8ad30073"
+  },
+  "schreiben-b1-3-03/choices/0/prompt": {
+    "text": "Par quelle phrase terminer un message formel avant la formule finale ?",
+    "source": "4eaca457"
+  },
+  "schreiben-b1-3-03/gaps/0/explanation": {
+    "text": "[[verlassen]] prend un complément : [[den Kurs verlassen]] ; [[weggehen]] n’en prend pas.",
+    "source": "614799e4"
+  },
+  "schreiben-b1-3-03/gaps/1/explanation": {
+    "text": "[[Der Grund ist, dass …]] : la cause est déjà dite, on ne répète pas [[weil]].",
+    "source": "435159e0"
+  },
+  "schreiben-b1-3-03/gaps/2/explanation": {
+    "text": "La demande polie : [[Konjunktiv II]] avec [[Sie]] : [[Könnten Sie …?]]",
+    "source": "ced39908"
+  }
+}

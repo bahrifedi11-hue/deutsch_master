@@ -19,6 +19,7 @@ import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/exam_catalog.dart';
+import 'package:deutsch_master/data/writing_catalog.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -30,6 +31,7 @@ void main() {
       Course.levels,
       practiceExams: ExamCatalog.all,
       conversations: ConversationCatalog.all,
+      writing: WritingCatalog.all,
     );
     final files = contentFiles(Course.levels, all);
 

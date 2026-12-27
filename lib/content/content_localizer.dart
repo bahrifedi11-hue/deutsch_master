@@ -1,6 +1,7 @@
 import '../data/course.dart';
 import '../models/conversation.dart';
 import '../models/exam.dart';
+import '../models/writing.dart';
 import 'content_translations.dart';
 import 'content_walker.dart';
 
@@ -11,6 +12,7 @@ class LocalizedContent {
     required this.levels,
     required this.practiceExams,
     this.conversations = const [],
+    this.writing = const [],
     this.untranslated = const {},
   });
 
@@ -19,6 +21,7 @@ class LocalizedContent {
     this.levels,
     this.practiceExams, [
     this.conversations = const [],
+    this.writing = const [],
   ]) : untranslated = const {};
 
   final List<LevelDefinition> levels;
@@ -28,6 +31,9 @@ class LocalizedContent {
 
   /// مواضيع المحادثة.
   final List<ConversationTopic> conversations;
+
+  /// أجزاء الكتابة ومهامها.
+  final List<WritingPart> writing;
 
   /// معرّفات الدروس والامتحانات اللي فيها نص واحد على الأقل ما تترجمش
   /// (ولا ترجمتو قديمة). هاذم ما يتعرضوش بنص لغة: يتقفلو «قيد الترجمة».
@@ -43,6 +49,8 @@ class LocalizedContent {
 ///   تقعد بلغة المصدر (الواجهة تقفلو). عنوان الدرس يتعرض حتى وهو مقفول،
 ///   فيتترجم وحدو.
 /// - **موضوع المحادثة**: كيف الدرس، كامل ولا يتقفل.
+/// - **مهمّة الكتابة**: نفس الشي؛ وكان الجمل الجاهزة متاع الجزء ناقصة،
+///   مهامو الكل يتقفلو.
 /// - **أسماء المستويات وعناوين النصوص**: الناقص يقعد بلغة المصدر.
 class ContentLocalizer {
   const ContentLocalizer(this.translations);
@@ -53,6 +61,7 @@ class ContentLocalizer {
     List<LevelDefinition> levels, {
     List<PracticeExam> practiceExams = const [],
     List<ConversationTopic> conversations = const [],
+    List<WritingPart> writing = const [],
   }) {
     final untranslated = <String>{};
     final missing = <String>{};
@@ -99,6 +108,17 @@ class ContentLocalizer {
           readings: [for (final r in level.readings) walker.reading(r)],
         ),
     ];
+    WritingPart writingPart(WritingPart p) {
+      final units = [
+        for (final u in p.units) complete(u.id, u, () => walker.writingUnit(u)),
+      ];
+      final part = complete(p.id, p, () => walker.writingPart(p, units: units));
+      if (untranslated.contains(p.id)) {
+        untranslated.addAll([for (final u in p.units) u.id]);
+      }
+      return part;
+    }
+
     return LocalizedContent(
       levels: localizedLevels,
       practiceExams: {
@@ -109,6 +129,7 @@ class ContentLocalizer {
         for (final t in conversations)
           complete(t.id, t, () => walker.conversation(t)),
       ],
+      writing: [for (final p in writing) writingPart(p)],
       untranslated: untranslated,
     );
   }

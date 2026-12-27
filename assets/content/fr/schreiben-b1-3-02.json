@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-3-02/title": {
+    "text": "Une demande à la propriétaire",
+    "source": "bc708301"
+  },
+  "schreiben-b1-3-02/situation": {
+    "text": "Votre sœur veut vous rendre visite pendant trois semaines. Il vous faut l’accord de votre propriétaire, Mme [[Krüger]]. Écrivez-lui un e-mail.",
+    "source": "5054b4df"
+  },
+  "schreiben-b1-3-02/points/0/translation": {
+    "text": "Expliquez la situation.",
+    "source": "c06a800e"
+  },
+  "schreiben-b1-3-02/points/1/translation": {
+    "text": "Demandez poliment l’autorisation.",
+    "source": "da22ddca"
+  },
+  "schreiben-b1-3-02/points/2/translation": {
+    "text": "Demandez une réponse rapide.",
+    "source": "269943e2"
+  },
+  "schreiben-b1-3-02/modelTranslation": {
+    "text": "Madame Krüger, ma sœur vit à Tunis et voudrait me rendre visite en juillet pendant trois semaines. Je voulais vous demander si elle peut habiter chez moi pendant cette période. Je serais heureux de recevoir une réponse rapide, parce qu’elle doit réserver son vol. Cordialement, Mounir Zaidi",
+    "source": "fd90e057"
+  },
+  "schreiben-b1-3-02/choices/0/explanation": {
+    "text": "[[Ich wollte Sie fragen, ob …]] est une question indirecte polie, avec [[darf]] à la fin.",
+    "source": "22bfc344"
+  },
+  "schreiben-b1-3-02/choices/0/prompt": {
+    "text": "Comment demander poliment une autorisation ?",
+    "source": "d72f0573"
+  },
+  "schreiben-b1-3-02/gaps/0/explanation": {
+    "text": "Après [[möchte]], l’infinitif sans [[zu]] à la fin.",
+    "source": "70ed4990"
+  },
+  "schreiben-b1-3-02/gaps/1/explanation": {
+    "text": "Adresse formelle avec majuscule, et [[die Erlaubnis]] est féminin : [[Ihre]].",
+    "source": "db73c39c"
+  },
+  "schreiben-b1-3-02/gaps/2/explanation": {
+    "text": "Avec [[Sie]] on utilise la forme du pluriel : [[Sie sind]].",
+    "source": "15bfbf60"
+  }
+}

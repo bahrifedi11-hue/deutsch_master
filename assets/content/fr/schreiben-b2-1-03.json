@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-1-03/title": {
+    "text": "Le bénévolat",
+    "source": "e8776af3"
+  },
+  "schreiben-b2-1-03/situation": {
+    "text": "Vous écrivez une contribution sur un forum sur le bénévolat après l’école.",
+    "source": "1f35e829"
+  },
+  "schreiben-b2-1-03/points/0/translation": {
+    "text": "Donnez votre avis sur une année de bénévolat après l’école.",
+    "source": "01eda365"
+  },
+  "schreiben-b2-1-03/points/1/translation": {
+    "text": "Dites pourquoi des jeunes font ce choix.",
+    "source": "626dc5fe"
+  },
+  "schreiben-b2-1-03/points/2/translation": {
+    "text": "Citez des difficultés possibles.",
+    "source": "02c41045"
+  },
+  "schreiben-b2-1-03/points/3/translation": {
+    "text": "Proposez des moyens d’attirer plus de jeunes.",
+    "source": "623a1bce"
+  },
+  "schreiben-b2-1-03/choices/0/explanation": {
+    "text": "[[problematisch]] introduit une difficulté ; [[positiv]], [[dafür spricht]] et [[vorteilhaft]] introduisent des avantages.",
+    "source": "65ee51cc"
+  },
+  "schreiben-b2-1-03/choices/0/prompt": {
+    "text": "Quelle phrase cite une difficulté possible ?",
+    "source": "b1178833"
+  },
+  "schreiben-b2-1-03/gaps/0/explanation": {
+    "text": "Quand le relatif reprend toute la phrase, on utilise [[was]].",
+    "source": "7949f33c"
+  },
+  "schreiben-b2-1-03/gaps/1/explanation": {
+    "text": "Passif avec un verbe modal : [[müssen … gefüttert werden]].",
+    "source": "3136da3a"
+  },
+  "schreiben-b2-1-03/gaps/2/explanation": {
+    "text": "Le conseil au [[Konjunktiv II]] : [[sollten]], et le verbe vient juste après le groupe [[anstatt … zu]].",
+    "source": "23886da1"
+  }
+}

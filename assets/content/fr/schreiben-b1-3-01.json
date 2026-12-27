@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-3-01/title": {
+    "text": "Reporter un entretien",
+    "source": "61ef0577"
+  },
+  "schreiben-b1-3-01/situation": {
+    "text": "La professeure de votre fille, Mme [[Hoffmann]], vous a invité à un entretien mardi. Vous ne pouvez pas venir. Écrivez-lui un e-mail.",
+    "source": "21b3ab00"
+  },
+  "schreiben-b1-3-01/points/0/translation": {
+    "text": "Excusez-vous poliment.",
+    "source": "275a28f0"
+  },
+  "schreiben-b1-3-01/points/1/translation": {
+    "text": "Expliquez pourquoi vous ne pouvez pas venir.",
+    "source": "80240073"
+  },
+  "schreiben-b1-3-01/points/2/translation": {
+    "text": "Demandez un autre rendez-vous.",
+    "source": "71452653"
+  },
+  "schreiben-b1-3-01/modelTranslation": {
+    "text": "Madame Hoffmann, merci beaucoup pour votre invitation. Malheureusement, je ne peux pas venir à l’entretien mardi. Je dois aller ce jour-là à Hambourg pour mon entreprise. Serait-il possible de reporter le rendez-vous à jeudi ? Je vous remercie de votre compréhension. Cordialement, Sonia Gharbi",
+    "source": "3a9d59b5"
+  },
+  "schreiben-b1-3-01/choices/0/explanation": {
+    "text": "En style formel, on utilise [[Sie]] et une phrase complète. [[Entschuldige]] et [[Sei]] sont des formes de [[du]].",
+    "source": "14ab69ec"
+  },
+  "schreiben-b1-3-01/choices/0/prompt": {
+    "text": "Quelle excuse convient à un message formel ?",
+    "source": "54738eb5"
+  },
+  "schreiben-b1-3-01/gaps/0/explanation": {
+    "text": "[[absagen]] = annuler, [[zusagen]] = accepter : le préfixe change le sens.",
+    "source": "67071d7d"
+  },
+  "schreiben-b1-3-01/gaps/1/explanation": {
+    "text": "Après [[kann]] vient l’infinitif sans [[zu]].",
+    "source": "a3eef568"
+  },
+  "schreiben-b1-3-01/gaps/2/explanation": {
+    "text": "Question indirecte à réponse oui/non : [[ob]].",
+    "source": "577f111f"
+  }
+}

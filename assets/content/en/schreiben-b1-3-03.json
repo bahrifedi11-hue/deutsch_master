@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-3-03/title": {
+    "text": "A message to the coach",
+    "source": "1d924fc6"
+  },
+  "schreiben-b1-3-03/situation": {
+    "text": "Your coach at the sports club, Mr [[Schulte]], is looking for helpers for a tournament on Saturday. You want to help but only have time in the morning. Write him an email.",
+    "source": "78320f35"
+  },
+  "schreiben-b1-3-03/points/0/translation": {
+    "text": "Write that you are happy to help.",
+    "source": "bd0b4692"
+  },
+  "schreiben-b1-3-03/points/1/translation": {
+    "text": "Explain why you can only come in the morning.",
+    "source": "accdd7e1"
+  },
+  "schreiben-b1-3-03/points/2/translation": {
+    "text": "Ask what your job will be.",
+    "source": "0af70809"
+  },
+  "schreiben-b1-3-03/modelTranslation": {
+    "text": "Dear Mr Schulte, I read that you are still looking for helpers for the tournament. I am happy to help. Unfortunately I only have time until 1 p.m. because I have to work in the afternoon. Could you please write and tell me what I should prepare? Kind regards, Hichem Louati",
+    "source": "5cd9d9ae"
+  },
+  "schreiben-b1-3-03/choices/0/explanation": {
+    "text": "[[sich freuen auf]] is for something to come, and [[Ihre]] is formal address.",
+    "source": "8ad30073"
+  },
+  "schreiben-b1-3-03/choices/0/prompt": {
+    "text": "Which sentence ends a formal message before the closing?",
+    "source": "4eaca457"
+  },
+  "schreiben-b1-3-03/gaps/0/explanation": {
+    "text": "[[verlassen]] takes an object: [[den Kurs verlassen]]; [[weggehen]] doesn’t.",
+    "source": "614799e4"
+  },
+  "schreiben-b1-3-03/gaps/1/explanation": {
+    "text": "[[Der Grund ist, dass …]]: the reason is already named, so we don’t repeat [[weil]].",
+    "source": "435159e0"
+  },
+  "schreiben-b1-3-03/gaps/2/explanation": {
+    "text": "A polite request: [[Konjunktiv II]] with [[Sie]]: [[Könnten Sie …?]]",
+    "source": "ced39908"
+  }
+}

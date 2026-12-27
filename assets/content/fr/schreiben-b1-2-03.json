@@ -1,0 +1,42 @@
+{
+  "schreiben-b1-2-03/title": {
+    "text": "Travailler à la maison",
+    "source": "80e74c63"
+  },
+  "schreiben-b1-2-03/situation": {
+    "text": "Vous avez lu un article sur le travail à la maison. Sous l’article, il y a ce commentaire. Écrivez maintenant votre avis sur le sujet.",
+    "source": "dd0d2338"
+  },
+  "schreiben-b1-2-03/points/0/translation": {
+    "text": "Écrivez si vous partagez l’avis d’[[Oliver]].",
+    "source": "c78bbd25"
+  },
+  "schreiben-b1-2-03/points/1/translation": {
+    "text": "Justifiez votre avis et parlez de votre expérience.",
+    "source": "77ab8240"
+  },
+  "schreiben-b1-2-03/modelTranslation": {
+    "text": "Oliver écrit qu’il n’y a rien de mieux que le travail à la maison. Je ne suis d’accord qu’en partie. D’un côté, on gagne beaucoup de temps, parce qu’on n’a pas besoin d’aller au travail. Cela me plaît aussi. De l’autre, le contact avec les collègues manque. L’année dernière, j’ai travaillé trois mois uniquement chez moi et je me suis souvent senti seul. En plus, ce n’est pas possible pour tout le monde : une médecin ou un chauffeur de bus ne peut pas travailler à la maison. Le mieux est donc, à mon avis, un mélange : deux jours à la maison et trois jours au bureau.",
+    "source": "bb520a7e"
+  },
+  "schreiben-b1-2-03/choices/0/explanation": {
+    "text": "[[zum Teil]] veut dire « en partie », et [[einverstanden sein mit]] donne [[damit]] pour une chose.",
+    "source": "0e957d76"
+  },
+  "schreiben-b1-2-03/choices/0/prompt": {
+    "text": "Quelle phrase dit que vous êtes d’accord en partie ?",
+    "source": "6c93c502"
+  },
+  "schreiben-b1-2-03/gaps/0/explanation": {
+    "text": "Opposition avec le verbe à la fin : [[obwohl]]. Après [[trotzdem]], le verbe suit tout de suite.",
+    "source": "1d2f48a1"
+  },
+  "schreiben-b1-2-03/gaps/1/explanation": {
+    "text": "[[sich konzentrieren]] avec [[ich]] : [[mich]] à l’[[Akkusativ]].",
+    "source": "fb32a2ee"
+  },
+  "schreiben-b1-2-03/gaps/2/explanation": {
+    "text": "Le verbe [[sollte]] suit directement, donc [[trotzdem]].",
+    "source": "49897fbf"
+  }
+}

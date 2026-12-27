@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-3-01/title": {
+    "text": "Postponing a meeting",
+    "source": "61ef0577"
+  },
+  "schreiben-b1-3-01/situation": {
+    "text": "Your daughter’s teacher, Ms [[Hoffmann]], has invited you to a meeting on Tuesday. You can’t come. Write her an email.",
+    "source": "21b3ab00"
+  },
+  "schreiben-b1-3-01/points/0/translation": {
+    "text": "Apologise politely.",
+    "source": "275a28f0"
+  },
+  "schreiben-b1-3-01/points/1/translation": {
+    "text": "Explain why you can’t come.",
+    "source": "80240073"
+  },
+  "schreiben-b1-3-01/points/2/translation": {
+    "text": "Ask for another appointment.",
+    "source": "71452653"
+  },
+  "schreiben-b1-3-01/modelTranslation": {
+    "text": "Dear Ms Hoffmann, thank you very much for your invitation. Unfortunately I can’t come to the meeting on Tuesday. I have to go to Hamburg for my company that day. Would it be possible to postpone the appointment to Thursday? Thank you for your understanding. Kind regards, Sonia Gharbi",
+    "source": "3a9d59b5"
+  },
+  "schreiben-b1-3-01/choices/0/explanation": {
+    "text": "In formal style we use [[Sie]] and a full sentence. [[Entschuldige]] and [[Sei]] are [[du]] forms.",
+    "source": "14ab69ec"
+  },
+  "schreiben-b1-3-01/choices/0/prompt": {
+    "text": "Which apology suits a formal message?",
+    "source": "54738eb5"
+  },
+  "schreiben-b1-3-01/gaps/0/explanation": {
+    "text": "[[absagen]] = to cancel, [[zusagen]] = to accept: the prefix changes the meaning.",
+    "source": "67071d7d"
+  },
+  "schreiben-b1-3-01/gaps/1/explanation": {
+    "text": "After [[kann]] comes the infinitive without [[zu]].",
+    "source": "a3eef568"
+  },
+  "schreiben-b1-3-01/gaps/2/explanation": {
+    "text": "An indirect yes/no question: [[ob]].",
+    "source": "577f111f"
+  }
+}

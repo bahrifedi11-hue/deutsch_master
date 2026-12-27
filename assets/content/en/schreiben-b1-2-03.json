@@ -1,0 +1,42 @@
+{
+  "schreiben-b1-2-03/title": {
+    "text": "Working from home",
+    "source": "80e74c63"
+  },
+  "schreiben-b1-2-03/situation": {
+    "text": "You read an article about working from home. Below the article there is this comment. Now write your own opinion on the topic.",
+    "source": "dd0d2338"
+  },
+  "schreiben-b1-2-03/points/0/translation": {
+    "text": "Write whether you share [[Oliver]]’s opinion.",
+    "source": "c78bbd25"
+  },
+  "schreiben-b1-2-03/points/1/translation": {
+    "text": "Give reasons and talk about your own experience.",
+    "source": "77ab8240"
+  },
+  "schreiben-b1-2-03/modelTranslation": {
+    "text": "Oliver writes that there is nothing better than working at home. I only partly agree. On the one hand, you save a lot of time because you don’t have to travel to work. I like that too. On the other hand, contact with colleagues is missing. Last year I worked only at home for three months and often felt lonely. Besides, it isn’t possible for everyone: a doctor or a bus driver can’t work from home. So in my opinion a mixture is best: two days at home and three days in the office.",
+    "source": "bb520a7e"
+  },
+  "schreiben-b1-2-03/choices/0/explanation": {
+    "text": "[[zum Teil]] means “partly”, and [[einverstanden sein mit]] becomes [[damit]] for a thing.",
+    "source": "0e957d76"
+  },
+  "schreiben-b1-2-03/choices/0/prompt": {
+    "text": "Which sentence says that you partly agree?",
+    "source": "6c93c502"
+  },
+  "schreiben-b1-2-03/gaps/0/explanation": {
+    "text": "Contrast with the verb at the end: [[obwohl]]. After [[trotzdem]] the verb follows directly.",
+    "source": "1d2f48a1"
+  },
+  "schreiben-b1-2-03/gaps/1/explanation": {
+    "text": "[[sich konzentrieren]] with [[ich]]: [[mich]] in the [[Akkusativ]].",
+    "source": "fb32a2ee"
+  },
+  "schreiben-b1-2-03/gaps/2/explanation": {
+    "text": "The verb [[sollte]] follows directly, so it is [[trotzdem]].",
+    "source": "49897fbf"
+  }
+}

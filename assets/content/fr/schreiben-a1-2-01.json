@@ -1,0 +1,46 @@
+{
+  "schreiben-a1-2-01/title": {
+    "text": "Malade le jour du cours",
+    "source": "8ac6c05a"
+  },
+  "schreiben-a1-2-01/situation": {
+    "text": "Vous êtes malade et ne pouvez pas venir au cours d’allemand aujourd’hui. Écrivez à votre professeure, Mme [[Berger]].",
+    "source": "579b64d8"
+  },
+  "schreiben-a1-2-01/points/0/translation": {
+    "text": "Pourquoi écrivez-vous ?",
+    "source": "c8ee9357"
+  },
+  "schreiben-a1-2-01/points/1/translation": {
+    "text": "Quand revenez-vous ?",
+    "source": "225fed71"
+  },
+  "schreiben-a1-2-01/points/2/translation": {
+    "text": "Demandez quels sont les devoirs.",
+    "source": "19f55a3c"
+  },
+  "schreiben-a1-2-01/modelTranslation": {
+    "text": "Chère Madame Berger, malheureusement je ne peux pas venir au cours aujourd’hui, car je suis malade. Je reviens jeudi. Pouvez-vous m’envoyer les devoirs, s’il vous plaît ? Bien des salutations, Amira Ben Salah",
+    "source": "669011db"
+  },
+  "schreiben-a1-2-01/choices/0/explanation": {
+    "text": "Pour une femme on écrit [[Liebe]], pour un homme [[Lieber]], puis [[Frau]] ou [[Herr]] et le nom de famille.",
+    "source": "d12bf880"
+  },
+  "schreiben-a1-2-01/choices/0/prompt": {
+    "text": "Vous écrivez à votre professeure, Mme [[Berger]]. Quelle salutation est correcte ?",
+    "source": "700dce81"
+  },
+  "schreiben-a1-2-01/gaps/0/explanation": {
+    "text": "Avec [[ich]] : [[ich kann]].",
+    "source": "4181b078"
+  },
+  "schreiben-a1-2-01/gaps/1/explanation": {
+    "text": "[[der Arzt]] est masculin : [[zu + dem = zum]].",
+    "source": "f14f9e1b"
+  },
+  "schreiben-a1-2-01/gaps/2/explanation": {
+    "text": "[[wiederkommen]] veut dire revenir ; [[wieder]] se place à la fin.",
+    "source": "dfc1e424"
+  }
+}

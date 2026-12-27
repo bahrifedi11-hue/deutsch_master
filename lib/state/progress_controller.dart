@@ -9,6 +9,7 @@ import '../content/content_localizer.dart';
 import '../content/content_translations.dart';
 import '../data/challenge_catalog.dart';
 import '../data/conversation_catalog.dart';
+import '../data/writing_catalog.dart';
 import '../data/course.dart';
 import '../data/exams/exam_catalog.dart';
 import '../data/exercise_keys.dart';
@@ -16,6 +17,7 @@ import '../data/progress_store.dart';
 import '../l10n/l10n.dart';
 import '../models/challenge.dart';
 import '../models/conversation.dart';
+import '../models/writing.dart';
 import '../models/day.dart';
 import '../models/app_language.dart';
 import '../models/exam.dart';
@@ -104,9 +106,12 @@ class ProgressController extends ChangeNotifier {
     this.clock = DateTime.now,
   }) : _store = store,
        _sourceLevels = levels,
-       _content = LocalizedContent.source(levels, {
-         for (final e in ExamCatalog.all) e.id: e,
-       }, ConversationCatalog.all),
+       _content = LocalizedContent.source(
+         levels,
+         {for (final e in ExamCatalog.all) e.id: e},
+         ConversationCatalog.all,
+         WritingCatalog.all,
+       ),
        _challengeResults = store.loadChallengeResults(),
        _accountOfferDismissed = store.loadAccountOfferDismissed(),
        _reminderSettings = store.loadReminderSettings(),
@@ -135,6 +140,7 @@ class ProgressController extends ChangeNotifier {
     fill(_examAttempts, _store.loadLevelExamAttempts());
     fill(_readingResults, _store.loadReadingResults());
     fill(_conversationsDone, _store.loadConversationsDone());
+    fill(_writingDone, _store.loadWritingDone());
     fill(_mistakes, _store.loadMistakes());
     fill(_legacyScores, {
       for (final level in _sourceLevels)
@@ -283,6 +289,7 @@ class ProgressController extends ChangeNotifier {
   final Map<String, WordReview> _wordReviews = {};
   final Map<String, ReadingResult> _readingResults = {};
   final Map<String, String> _conversationsDone = {};
+  final Map<String, String> _writingDone = {};
   final Map<String, ChallengeResult> _challengeResults;
   String? _lastChallenge;
   PlacementResult? _placementResult;
@@ -549,13 +556,17 @@ class ProgressController extends ChangeNotifier {
     _contentLanguage = lang;
     final practice = ExamCatalog.all;
     _content = lang == AppLanguage.arabic
-        ? LocalizedContent.source(_sourceLevels, {
-            for (final e in practice) e.id: e,
-          }, ConversationCatalog.all)
+        ? LocalizedContent.source(
+            _sourceLevels,
+            {for (final e in practice) e.id: e},
+            ConversationCatalog.all,
+            WritingCatalog.all,
+          )
         : ContentLocalizer(translations).localize(
             _sourceLevels,
             practiceExams: practice,
             conversations: ConversationCatalog.all,
+            writing: WritingCatalog.all,
           );
     ExerciseKeys.register(_levels);
     notifyListeners();
@@ -1412,6 +1423,39 @@ class ProgressController extends ChangeNotifier {
       ...saves,
       _store.saveConversationsDone(_conversationsDone),
     ]);
+  }
+
+  // ── الكتابة ──────────────────────────────────────────────────────────
+
+  /// أجزاء الكتابة في [levelCode] بلغة الشرح.
+  List<WritingPart> writingParts(String levelCode) => [
+    for (final p in _content.writing)
+      if (p.levelCode == levelCode) p,
+  ];
+
+  bool isWritingDone(WritingUnit unit) => _writingDone.containsKey(unit.id);
+
+  int writingDone(String levelCode) =>
+      writingParts(levelCode)
+          .expand((p) => p.units)
+          .where(isWritingDone)
+          .length;
+
+  /// المسودّة: نفس خزنة الكتابة في الامتحانات (تتزامن).
+  static const _writingDrafts = 'practice';
+
+  String? writingDraft(WritingUnit unit) =>
+      _store.loadWriting(_writingDrafts, unit.id);
+
+  Future<void> saveWritingDraft(WritingUnit unit, String text) =>
+      _store.saveWriting(_writingDrafts, unit.id, text);
+
+  /// كمّل المهمّة: نشاط في السلسلة، و[Xp.writing] مرّة وحدة.
+  Future<void> completeWriting(WritingUnit unit) async {
+    _writingDone.putIfAbsent(unit.id, () => '$today');
+    final saves = _activity([('writing:${unit.id}', Xp.writing)]);
+    notifyListeners();
+    await Future.wait([...saves, _store.saveWritingDone(_writingDone)]);
   }
 
   // ── التحدّي ضدّ الوقت ──────────────────────────────────────────────────

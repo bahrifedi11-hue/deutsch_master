@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-2-01/title": {
+    "text": "Reporter une formation",
+    "source": "2e6f813f"
+  },
+  "schreiben-b2-2-01/situation": {
+    "text": "Vous travaillez dans une agence de voyages. Votre supérieure, Mme [[Albrecht]], vous a inscrit à une formation la semaine prochaine, mais vous ne pouvez pas participer. Écrivez-lui un message.",
+    "source": "2f1bf0a3"
+  },
+  "schreiben-b2-2-01/points/0/translation": {
+    "text": "Demandez de la compréhension pour votre absence.",
+    "source": "14c0a984"
+  },
+  "schreiben-b2-2-01/points/1/translation": {
+    "text": "Décrivez pourquoi vous ne pouvez pas participer.",
+    "source": "725ff65d"
+  },
+  "schreiben-b2-2-01/points/2/translation": {
+    "text": "Montrez que la formation est importante pour vous.",
+    "source": "1aa05307"
+  },
+  "schreiben-b2-2-01/points/3/translation": {
+    "text": "Proposez une date ultérieure.",
+    "source": "db4b1eb7"
+  },
+  "schreiben-b2-2-01/choices/0/explanation": {
+    "text": "[[bedauern]] est un verbe formel suivi de [[dass]]. Les autres phrases sont familières ou impolies.",
+    "source": "0e32215a"
+  },
+  "schreiben-b2-2-01/choices/0/prompt": {
+    "text": "Quelle phrase exprime un regret dans un style formel ?",
+    "source": "98aa6f0d"
+  },
+  "schreiben-b2-2-01/gaps/0/explanation": {
+    "text": "[[aufgrund]] demande le [[Genitiv]] : [[die Erkrankung]], [[einer Erkrankung]].",
+    "source": "bbc0726d"
+  },
+  "schreiben-b2-2-01/gaps/1/explanation": {
+    "text": "Après [[Ich wäre dankbar, wenn]] vient le [[Konjunktiv II]].",
+    "source": "e806b1ad"
+  },
+  "schreiben-b2-2-01/gaps/2/explanation": {
+    "text": "Après [[möchte]], l’infinitif sans [[zu]].",
+    "source": "759b35b4"
+  }
+}

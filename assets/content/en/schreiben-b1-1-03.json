@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-1-03/title": {
+    "text": "A new hobby",
+    "source": "ef91f5f7"
+  },
+  "schreiben-b1-1-03/situation": {
+    "text": "You have been taking a cookery course for two months. Your friend [[Helena]] is also looking for a new hobby. Write her an email.",
+    "source": "1f07d7a3"
+  },
+  "schreiben-b1-1-03/points/0/translation": {
+    "text": "Describe: what do you do in the course?",
+    "source": "c745251a"
+  },
+  "schreiben-b1-1-03/points/1/translation": {
+    "text": "Give reasons: why did you choose this hobby?",
+    "source": "e0ce1aaa"
+  },
+  "schreiben-b1-1-03/points/2/translation": {
+    "text": "Invite [[Helena]] to one of the sessions.",
+    "source": "13c25585"
+  },
+  "schreiben-b1-1-03/modelTranslation": {
+    "text": "Dear Helena, you wrote to me that you are looking for a new hobby. Maybe I have an idea for you! For two months I’ve been going to a cookery course every Tuesday. We cook dishes from different countries in small groups, and afterwards we all eat together. I chose the course because I didn’t want to sit alone at home after work. Besides, I now cook much more healthily. Just come along next Tuesday! The first session is free. I look forward to your answer. Warm wishes, Malek",
+    "source": "4734193c"
+  },
+  "schreiben-b1-1-03/choices/0/explanation": {
+    "text": "A reason uses [[weil]]. [[obwohl]] shows contrast, [[bevor]] time, and [[damit]] purpose.",
+    "source": "2e96a766"
+  },
+  "schreiben-b1-1-03/choices/0/prompt": {
+    "text": "Which sentence gives a reason for your choice?",
+    "source": "927a32b3"
+  },
+  "schreiben-b1-1-03/gaps/0/explanation": {
+    "text": "[[sondern]] only follows a negation; there is none here, so it is [[aber]].",
+    "source": "bdf4e6a9"
+  },
+  "schreiben-b1-1-03/gaps/1/explanation": {
+    "text": "Purpose: [[damit]] + subject with the verb at the end; [[um]] needs [[zu]] and the infinitive.",
+    "source": "f6270ccb"
+  },
+  "schreiben-b1-1-03/gaps/2/explanation": {
+    "text": "[[sich interessieren für]] takes the [[Akkusativ]].",
+    "source": "909b97b9"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schreiben-a1-1-02/title": {
+    "text": "Joining a sports club",
+    "source": "56d4ffba"
+  },
+  "schreiben-a1-1-02/situation": {
+    "text": "Your neighbour [[Lena Vogt]] is 34 and wants to swim at the sports club. Her daughter [[Mia]] is seven and wants to join in too. [[Lena]] works Monday to Friday until 6 p.m.; she only has time on Saturday. She wants to start on 1 March. Her phone number is 0341 55 27 80. She has no bank account in [[Leipzig]] and always pays in cash. Help her and write the five missing pieces of information in the form.",
+    "source": "fbe3aa15"
+  },
+  "schreiben-a1-1-02/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-02/fields/1/label": {
+    "text": "Sport",
+    "source": "4585b9a8"
+  },
+  "schreiben-a1-1-02/fields/1/explanation": {
+    "text": "The verb [[schwimmen]] becomes a noun with a capital letter: [[das Schwimmen]].",
+    "source": "e1e0c1c2"
+  },
+  "schreiben-a1-1-02/fields/2/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-02/fields/2/explanation": {
+    "text": "[[auch]] means “also”: the daughter joins her mother, so 2 people.",
+    "source": "e85e5719"
+  },
+  "schreiben-a1-1-02/fields/3/label": {
+    "text": "Age of the child",
+    "source": "4da1b773"
+  },
+  "schreiben-a1-1-02/fields/4/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-02/fields/4/explanation": {
+    "text": "[[nur am Samstag]]: [[nur]] means “only”, and with days we use [[am]].",
+    "source": "d157cd3b"
+  },
+  "schreiben-a1-1-02/fields/5/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-02/fields/5/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the starting date.",
+    "source": "fcb64ef1"
+  },
+  "schreiben-a1-1-02/fields/6/label": {
+    "text": "Phone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-02/fields/7/label": {
+    "text": "Method of payment (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-02/fields/7/explanation": {
+    "text": "[[bar bezahlen]] means to pay in cash.",
+    "source": "5c814d77"
+  },
+  "schreiben-a1-1-02/choices/0/explanation": {
+    "text": "[[die Anzahl]] means the number of something, so the answer is a figure.",
+    "source": "95aa3265"
+  },
+  "schreiben-a1-1-02/choices/0/prompt": {
+    "text": "What do you write in the field [[Anzahl der Personen]]?",
+    "source": "1ea5555d"
+  },
+  "schreiben-a1-1-02/choices/1/explanation": {
+    "text": "[[der Familienstand]] is marital status: [[ledig]] or [[verheiratet]].",
+    "source": "76938243"
+  },
+  "schreiben-a1-1-02/choices/1/prompt": {
+    "text": "What do you write in the field [[Familienstand]]?",
+    "source": "8d44ba81"
+  }
+}

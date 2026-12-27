@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-2-03/title": {
+    "text": "Une présentation pendant le stage",
+    "source": "d10903cf"
+  },
+  "schreiben-b2-2-03/situation": {
+    "text": "Vous êtes stagiaire dans un cabinet d’architectes et devez faire une présentation vendredi. Vous n’avez pas encore fini. Écrivez un message à votre tutrice, Mme [[Seidel]].",
+    "source": "17346e5d"
+  },
+  "schreiben-b2-2-03/points/0/translation": {
+    "text": "Informez-la du problème.",
+    "source": "89a6e666"
+  },
+  "schreiben-b2-2-03/points/1/translation": {
+    "text": "Décrivez ce que vous avez déjà fait.",
+    "source": "94675493"
+  },
+  "schreiben-b2-2-03/points/2/translation": {
+    "text": "Demandez une aide précise.",
+    "source": "75bc3ca9"
+  },
+  "schreiben-b2-2-03/points/3/translation": {
+    "text": "Proposez une nouvelle date.",
+    "source": "24fcfdf3"
+  },
+  "schreiben-b2-2-03/choices/0/explanation": {
+    "text": "Une demande claire nomme la chose : [[den Plan schicken]], et la politesse passe par [[Könnten Sie]].",
+    "source": "8301b546"
+  },
+  "schreiben-b2-2-03/choices/0/prompt": {
+    "text": "Quelle phrase demande poliment une aide précise ?",
+    "source": "7f481943"
+  },
+  "schreiben-b2-2-03/gaps/0/explanation": {
+    "text": "[[arbeiten an]] demande le [[Dativ]] : [[an dem Bericht]].",
+    "source": "88051f6d"
+  },
+  "schreiben-b2-2-03/gaps/1/explanation": {
+    "text": "Le sujet [[die Tabellen]] est au pluriel, le verbe aussi : [[fehlen]].",
+    "source": "2702f0e5"
+  },
+  "schreiben-b2-2-03/gaps/2/explanation": {
+    "text": "Avec un verbe séparable, [[zu]] se place au milieu : [[durchzugehen]].",
+    "source": "e963d70c"
+  }
+}

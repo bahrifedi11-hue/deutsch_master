@@ -1,0 +1,46 @@
+{
+  "schreiben-a2-2-01/title": {
+    "text": "Changing an exam date",
+    "source": "23012c69"
+  },
+  "schreiben-a2-2-01/situation": {
+    "text": "You have an exam at the language school on Monday, but you have to work that day. Write an email to Ms [[Keller]] at the school.",
+    "source": "7cff0eb6"
+  },
+  "schreiben-a2-2-01/points/0/translation": {
+    "text": "Explain your problem.",
+    "source": "66d62de9"
+  },
+  "schreiben-a2-2-01/points/1/translation": {
+    "text": "Ask for a new date.",
+    "source": "413dc3d7"
+  },
+  "schreiben-a2-2-01/points/2/translation": {
+    "text": "Write when you are available.",
+    "source": "a0b54ba2"
+  },
+  "schreiben-a2-2-01/modelTranslation": {
+    "text": "Dear Ms Keller, I have an exam on Monday, but I have to work that day. Is there another date? I am free on Wednesday from 3 p.m. Thank you very much for your help. Kind regards, Walid Jebali",
+    "source": "dac9d25a"
+  },
+  "schreiben-a2-2-01/choices/0/explanation": {
+    "text": "[[Herr]] is masculine: [[Sehr geehrter]]; with [[Frau]] we write [[Sehr geehrte]]. A comma follows the name.",
+    "source": "d16a14b0"
+  },
+  "schreiben-a2-2-01/choices/0/prompt": {
+    "text": "Which greeting is correct in a formal message to Mr [[Winkler]]?",
+    "source": "d163fb95"
+  },
+  "schreiben-a2-2-01/gaps/0/explanation": {
+    "text": "[[der Termin]] is masculine and [[haben]] takes the [[Akkusativ]]: [[einen Termin]].",
+    "source": "cf6683e6"
+  },
+  "schreiben-a2-2-01/gaps/1/explanation": {
+    "text": "With [[ich]]: [[muss]], and after [[weil]] it goes at the end.",
+    "source": "51083509"
+  },
+  "schreiben-a2-2-01/gaps/2/explanation": {
+    "text": "A polite request uses [[Könnten Sie …?]]; [[konnten]] is past tense.",
+    "source": "2a4c04df"
+  }
+}

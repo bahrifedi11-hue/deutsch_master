@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-2-02/title": {
+    "text": "Trop d’équipes du soir",
+    "source": "d70f1142"
+  },
+  "schreiben-b2-2-02/situation": {
+    "text": "Vous travaillez dans un supermarché et, le mois dernier, vous avez travaillé presque uniquement le soir. Écrivez un message à votre directeur, M. [[Dietrich]].",
+    "source": "cf096f71"
+  },
+  "schreiben-b2-2-02/points/0/translation": {
+    "text": "Expliquez la raison de votre message.",
+    "source": "a262374b"
+  },
+  "schreiben-b2-2-02/points/1/translation": {
+    "text": "Décrivez les conséquences sur votre quotidien.",
+    "source": "f13a8b77"
+  },
+  "schreiben-b2-2-02/points/2/translation": {
+    "text": "Montrez de la compréhension pour la situation du magasin.",
+    "source": "60aad671"
+  },
+  "schreiben-b2-2-02/points/3/translation": {
+    "text": "Faites une proposition pour le prochain planning.",
+    "source": "71bdacbb"
+  },
+  "schreiben-b2-2-02/choices/0/explanation": {
+    "text": "[[Mir ist bewusst, dass …]] veut dire « je suis conscient que » et adoucit la plainte avant la demande.",
+    "source": "e430b221"
+  },
+  "schreiben-b2-2-02/choices/0/prompt": {
+    "text": "Quelle phrase montre de la compréhension pour la situation du chef ?",
+    "source": "41c9d5a4"
+  },
+  "schreiben-b2-2-02/gaps/0/explanation": {
+    "text": "Passif présent : [[das Programm wird benutzt]], au singulier.",
+    "source": "fff6dbb2"
+  },
+  "schreiben-b2-2-02/gaps/1/explanation": {
+    "text": "[[sich gewöhnen an]] avec [[muss]] : l’infinitif sans [[zu]].",
+    "source": "f88b1c65"
+  },
+  "schreiben-b2-2-02/gaps/2/explanation": {
+    "text": "[[eventuell]] veut dire « peut-être » et rend la proposition plus polie. [[kaum]] nie presque l’idée.",
+    "source": "1eb04d6a"
+  }
+}

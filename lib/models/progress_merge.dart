@@ -183,6 +183,7 @@ Json _mergeCore(Json base, Json local, Json remote) {
           _best(l, r, ReadingResult.fromJson, (r, l) => r.isBetterThan(l)),
     ),
     'conversations': union('conversations', _earlier),
+    'writingDone': union('writingDone', _earlier),
     'placement': _mergeValue(
       null,
       local['placement'],
@@ -294,6 +295,7 @@ int _xpOf(String key) => switch (key.split(':').first) {
   'review' => Xp.review,
   'reading' => Xp.reading,
   'conversation' => Xp.conversation,
+  'writing' => Xp.writing,
   // `challenge:<اليوم>:<الرقم>:<XP>`، والمعارك `battle-<الرمز>` و`win-<الرمز>`
   // في بلاصة الرقم.
   'challenge' => int.tryParse(key.split(':').last) ?? 0,

@@ -1,0 +1,46 @@
+{
+  "schreiben-a1-2-02/title": {
+    "text": "Invitation to a meal",
+    "source": "946113b1"
+  },
+  "schreiben-a1-2-02/situation": {
+    "text": "You have a new job and want to celebrate with your friend [[Paul]]. Write him an email.",
+    "source": "7ec14eb5"
+  },
+  "schreiben-a1-2-02/points/0/translation": {
+    "text": "Why are you celebrating?",
+    "source": "8e8879cb"
+  },
+  "schreiben-a1-2-02/points/1/translation": {
+    "text": "When and where?",
+    "source": "6a292044"
+  },
+  "schreiben-a1-2-02/points/2/translation": {
+    "text": "What should Paul bring?",
+    "source": "78be1cb4"
+  },
+  "schreiben-a1-2-02/modelTranslation": {
+    "text": "Dear Paul, I have a new job and want to celebrate! I’m cooking on Saturday at 7 p.m. at my place. Could you please bring a salad? Do you have time? Best wishes, Nadia",
+    "source": "83376bfb"
+  },
+  "schreiben-a1-2-02/choices/0/explanation": {
+    "text": "With friends: [[Viele Grüße]] or [[Liebe Grüße]]. [[Mit freundlichen Grüßen]] is formal and [[Auf Wiederhören]] is for the phone.",
+    "source": "6606c5a8"
+  },
+  "schreiben-a1-2-02/choices/0/prompt": {
+    "text": "You are writing to your friend [[Paul]]. Which closing fits?",
+    "source": "f4fc259e"
+  },
+  "schreiben-a1-2-02/gaps/0/explanation": {
+    "text": "With days: [[am Sonntag]].",
+    "source": "a23e6577"
+  },
+  "schreiben-a1-2-02/gaps/1/explanation": {
+    "text": "With clock times: [[um 18 Uhr]].",
+    "source": "fd18c07e"
+  },
+  "schreiben-a1-2-02/gaps/2/explanation": {
+    "text": "After [[kannst]] the second verb is an infinitive at the end: [[mitbringen]].",
+    "source": "7f74e1ff"
+  }
+}

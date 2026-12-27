@@ -29,6 +29,7 @@ class ProgressStore {
   static const _wordReviewsKey = 'vocab.reviews';
   static const _readingResultsKey = 'reading.results';
   static const _conversationsKey = 'conversations.done_on';
+  static const _writingDoneKey = 'writing.done_on';
   static const _challengesKey = 'challenges.best';
   static const _placementResultKey = 'placement.result';
   static const _placementLevelKey = 'placement.level';
@@ -205,6 +206,17 @@ class ProgressStore {
   Future<void> saveConversationsDone(Map<String, String> days) =>
       _writeJson(_conversationsKey, days);
 
+  // ── الكتابة ───────────────────────────────────────────────────────────
+
+  /// يوم إكمال كل مهمّة كتابة، بمعرّفها.
+  Map<String, String> loadWritingDone() => {
+    for (final e in (_readJson(_writingDoneKey) ?? const {}).entries)
+      e.key: '${e.value}',
+  };
+
+  Future<void> saveWritingDone(Map<String, String> days) =>
+      _writeJson(_writingDoneKey, days);
+
   // ── التحدّي ضدّ الوقت (على الهاتف هذا برك، ما يتزامنش) ──────────────────
 
   /// أحسن نتيجة في كل مجموعة أسئلة، حسب الـ id.
@@ -370,6 +382,7 @@ class ProgressStore {
     'levelStarts': _levelStartedKey,
     'readings': _readingResultsKey,
     'conversations': _conversationsKey,
+    'writingDone': _writingDoneKey,
     'placement': _placementResultKey,
     'plan': _studyPlanKey,
   };

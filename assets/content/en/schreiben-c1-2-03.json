@@ -1,0 +1,46 @@
+{
+  "schreiben-c1-2-03/title": {
+    "text": "A project is delayed",
+    "source": "13773148"
+  },
+  "schreiben-c1-2-03/situation": {
+    "text": "You are managing a project for an important client. The agreed deadline cannot be met. Write to the client’s contact person, Dr [[Brehm]].",
+    "source": "6ff1a36d"
+  },
+  "schreiben-c1-2-03/points/0/translation": {
+    "text": "Inform her about the delay and apologise.",
+    "source": "efb43d8b"
+  },
+  "schreiben-c1-2-03/points/1/translation": {
+    "text": "Explain the causes.",
+    "source": "086c2709"
+  },
+  "schreiben-c1-2-03/points/2/translation": {
+    "text": "Describe what steps you have already taken.",
+    "source": "e8ab67c4"
+  },
+  "schreiben-c1-2-03/points/3/translation": {
+    "text": "Suggest a new schedule.",
+    "source": "9a95ffe0"
+  },
+  "schreiben-c1-2-03/choices/0/explanation": {
+    "text": "[[um Entschuldigung bitten für]]: [[um]] with the [[Akkusativ]], [[für]] with the reason.",
+    "source": "79178002"
+  },
+  "schreiben-c1-2-03/choices/0/prompt": {
+    "text": "Which sentence apologises in a highly formal style?",
+    "source": "d60ec8a6"
+  },
+  "schreiben-c1-2-03/gaps/0/explanation": {
+    "text": "[[bedürfen]] takes the [[Genitiv]]: [[einer rechtlichen Prüfung]].",
+    "source": "b839a4f0"
+  },
+  "schreiben-c1-2-03/gaps/1/explanation": {
+    "text": "A completed state: [[sein]] with the [[Partizip II]] of [[abschließen]].",
+    "source": "57e428f2"
+  },
+  "schreiben-c1-2-03/gaps/2/explanation": {
+    "text": "After [[ein wenig]] a noun with a capital letter follows here: [[die Geduld]].",
+    "source": "405e8dc1"
+  }
+}

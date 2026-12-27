@@ -1,0 +1,46 @@
+{
+  "schreiben-a2-2-02/title": {
+    "text": "Le chauffage est en panne",
+    "source": "43710d17"
+  },
+  "schreiben-a2-2-02/situation": {
+    "text": "Dans votre appartement, le chauffage ne marche pas. Écrivez un e-mail à votre propriétaire, M. [[Brandt]].",
+    "source": "976112c4"
+  },
+  "schreiben-a2-2-02/points/0/translation": {
+    "text": "Expliquez quel est le problème.",
+    "source": "f2dc5099"
+  },
+  "schreiben-a2-2-02/points/1/translation": {
+    "text": "Demandez de l’aide.",
+    "source": "25c3733b"
+  },
+  "schreiben-a2-2-02/points/2/translation": {
+    "text": "Écrivez quand vous êtes chez vous.",
+    "source": "3fec5204"
+  },
+  "schreiben-a2-2-02/modelTranslation": {
+    "text": "Monsieur Brandt, depuis hier, le chauffage de mon appartement ne marche pas. Il fait froid. Pourriez-vous envoyer rapidement un technicien, s’il vous plaît ? Je suis chez moi demain à partir de 16 heures. Merci d’avance. Cordialement, Ibrahim Saleh",
+    "source": "6568615d"
+  },
+  "schreiben-a2-2-02/choices/0/explanation": {
+    "text": "Dans un message formel : [[Könnten Sie bitte …?]]. L’impératif et [[du]] ne conviennent pas à un propriétaire.",
+    "source": "ed622a28"
+  },
+  "schreiben-a2-2-02/choices/0/prompt": {
+    "text": "Quelle phrase est une demande polie au propriétaire ?",
+    "source": "62675aec"
+  },
+  "schreiben-a2-2-02/gaps/0/explanation": {
+    "text": "[[das Licht]] est au singulier : le verbe finit par [[-t]].",
+    "source": "b40d2b50"
+  },
+  "schreiben-a2-2-02/gaps/1/explanation": {
+    "text": "[[aber]] oppose deux phrases, et le verbe reste en deuxième place : [[es ist]].",
+    "source": "9b4dcfff"
+  },
+  "schreiben-a2-2-02/gaps/2/explanation": {
+    "text": "[[anrufen]] demande l’[[Akkusativ]] : [[Rufen Sie mich an]].",
+    "source": "ac4e3bd5"
+  }
+}

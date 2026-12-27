@@ -1,0 +1,46 @@
+{
+  "schreiben-a1-2-03/title": {
+    "text": "Question sur un cours de natation",
+    "source": "edacc91c"
+  },
+  "schreiben-a1-2-03/situation": {
+    "text": "Vous voulez apprendre à nager. Sur Internet, vous trouvez le centre sportif [[Blauwasser]]. Écrivez un e-mail.",
+    "source": "c5e2cbbc"
+  },
+  "schreiben-a1-2-03/points/0/translation": {
+    "text": "Quelle est la raison de votre message ?",
+    "source": "d1a753d0"
+  },
+  "schreiben-a1-2-03/points/1/translation": {
+    "text": "Demandez quand a lieu le cours.",
+    "source": "3b9c32d2"
+  },
+  "schreiben-a1-2-03/points/2/translation": {
+    "text": "Demandez le prix.",
+    "source": "a1bd9422"
+  },
+  "schreiben-a1-2-03/modelTranslation": {
+    "text": "Mesdames, Messieurs, je voudrais apprendre à nager et je cherche un cours. Quand commence le prochain cours ? Et combien coûte le cours ? Merci beaucoup pour votre réponse. Cordialement, Youssef Mansour",
+    "source": "3706b814"
+  },
+  "schreiben-a1-2-03/choices/0/explanation": {
+    "text": "Sans nom et dans un message formel : [[Sehr geehrte Damen und Herren]], puis une virgule.",
+    "source": "c0a0311d"
+  },
+  "schreiben-a1-2-03/choices/0/prompt": {
+    "text": "Vous ne connaissez pas le nom de la personne qui lira votre message. Quelle salutation est correcte ?",
+    "source": "f38bf7ea"
+  },
+  "schreiben-a1-2-03/gaps/0/explanation": {
+    "text": "[[für September]] : pour quelle période j’ai besoin de la chambre.",
+    "source": "aa894b69"
+  },
+  "schreiben-a1-2-03/gaps/1/explanation": {
+    "text": "On demande le prix avec [[Wie viel kostet …?]].",
+    "source": "617e561b"
+  },
+  "schreiben-a1-2-03/gaps/2/explanation": {
+    "text": "[[schicken]] demande la personne au [[Dativ]] : [[mir]].",
+    "source": "e85054aa"
+  }
+}

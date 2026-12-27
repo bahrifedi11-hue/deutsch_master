@@ -1,0 +1,46 @@
+{
+  "schreiben-a2-1-03/title": {
+    "text": "Tickets for a concert",
+    "source": "79ca83cd"
+  },
+  "schreiben-a2-1-03/situation": {
+    "text": "You have won two tickets for a concert. Write your friend [[Greta]] a text message.",
+    "source": "33911a7a"
+  },
+  "schreiben-a2-1-03/points/0/translation": {
+    "text": "Tell her about the tickets.",
+    "source": "d8d02ef9"
+  },
+  "schreiben-a2-1-03/points/1/translation": {
+    "text": "Invite Greta.",
+    "source": "4319e132"
+  },
+  "schreiben-a2-1-03/points/2/translation": {
+    "text": "Suggest where and when to meet.",
+    "source": "acf533b0"
+  },
+  "schreiben-a2-1-03/modelTranslation": {
+    "text": "Hi Greta, I’ve won two tickets for a jazz concert on Friday! Would you like to come along? We can meet at 7 p.m. at the station. Let me know! Warm wishes, Bilal",
+    "source": "546c4d57"
+  },
+  "schreiben-a2-1-03/choices/0/explanation": {
+    "text": "A friendly invitation: [[Hast du Lust, …?]]. We say [[Ich lade dich ein]] because [[einladen]] takes the [[Akkusativ]].",
+    "source": "2a3357e6"
+  },
+  "schreiben-a2-1-03/choices/0/prompt": {
+    "text": "How do you invite your friend?",
+    "source": "ae381916"
+  },
+  "schreiben-a2-1-03/gaps/0/explanation": {
+    "text": "[[mitkommen]] is separable: [[Ich komme gern mit]].",
+    "source": "d4702e6c"
+  },
+  "schreiben-a2-1-03/gaps/1/explanation": {
+    "text": "After [[soll]] the second verb is an infinitive at the end.",
+    "source": "b7d80451"
+  },
+  "schreiben-a2-1-03/gaps/2/explanation": {
+    "text": "[[sich freuen auf]] is for something still to come, [[sich freuen über]] for something that has happened.",
+    "source": "8b9b4805"
+  }
+}

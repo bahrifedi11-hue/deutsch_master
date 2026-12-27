@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-1-02/title": {
+    "text": "A weekend in the mountains",
+    "source": "338cdf26"
+  },
+  "schreiben-b1-1-02/situation": {
+    "text": "You spent the weekend in the mountains with a group. Your friend [[Lukas]] couldn’t come because he had to work. Write him an email.",
+    "source": "c2be192a"
+  },
+  "schreiben-b1-1-02/points/0/translation": {
+    "text": "Describe: what did you do?",
+    "source": "d165dde9"
+  },
+  "schreiben-b1-1-02/points/1/translation": {
+    "text": "Give reasons: what was the best moment for you, and why?",
+    "source": "f10f3832"
+  },
+  "schreiben-b1-1-02/points/2/translation": {
+    "text": "Suggest a trip together.",
+    "source": "8c4afaab"
+  },
+  "schreiben-b1-1-02/modelTranslation": {
+    "text": "Dear Lukas, what a pity you couldn’t be there at the weekend! On Saturday we hiked for six hours, and in the evening we cooked together in the hut. The best moment for me was Sunday morning. We got up early because we wanted to see the sunrise. I’ve never experienced anything like it! Do you have time next month? We could go to a lake together and camp there. Let me know if you like the idea! Best wishes, Karim",
+    "source": "3b0473cb"
+  },
+  "schreiben-b1-1-02/choices/0/explanation": {
+    "text": "We suggest with the [[Konjunktiv II]]: [[Wir könnten …]]. [[musst]] is an order, [[sind … gegangen]] is past tense.",
+    "source": "838b52e5"
+  },
+  "schreiben-b1-1-02/choices/0/prompt": {
+    "text": "Which sentence is a suggestion to a friend?",
+    "source": "a86c693f"
+  },
+  "schreiben-b1-1-02/gaps/0/explanation": {
+    "text": "[[gefallen]] takes the [[Dativ]]: [[Es hat mir gefallen]].",
+    "source": "69eea0bd"
+  },
+  "schreiben-b1-1-02/gaps/1/explanation": {
+    "text": "[[gehen]] is a verb of movement: [[Perfekt]] with [[sein]].",
+    "source": "c13d86f8"
+  },
+  "schreiben-b1-1-02/gaps/2/explanation": {
+    "text": "Unreal condition: [[wenn]] with the [[Konjunktiv II]] ([[wärst]], [[könnten]]).",
+    "source": "a19f36f1"
+  }
+}

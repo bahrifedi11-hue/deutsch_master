@@ -1,0 +1,42 @@
+{
+  "schreiben-b1-2-02/title": {
+    "text": "Le bus gratuit",
+    "source": "a20e017e"
+  },
+  "schreiben-b1-2-02/situation": {
+    "text": "Dans votre ville, on discute de bus et de trains gratuits. Vous lisez cette opinion sur un forum. Écrivez maintenant votre avis sur le sujet.",
+    "source": "b70b3f67"
+  },
+  "schreiben-b1-2-02/points/0/translation": {
+    "text": "Écrivez ce que vous pensez de l’idée.",
+    "source": "848f9470"
+  },
+  "schreiben-b1-2-02/points/1/translation": {
+    "text": "Donnez un avantage et un inconvénient.",
+    "source": "d6b0ca23"
+  },
+  "schreiben-b1-2-02/modelTranslation": {
+    "text": "Renate écrit qu’à la fin, tout le monde paie pour les bus gratuits. J’ai un autre avis sur ce sujet. Je trouve l’idée très bonne, car plus de gens laisseraient alors leur voiture à la maison. Un grand avantage serait un meilleur air en ville. En plus, les familles qui ont peu d’argent pourraient sortir plus souvent. Bien sûr, il y a aussi un inconvénient : le matin, les bus seraient encore plus pleins qu’aujourd’hui. La ville devrait donc d’abord acheter plus de bus. Si cela marche, je suis sûr que Renate aussi prendra volontiers le bus !",
+    "source": "894f5f89"
+  },
+  "schreiben-b1-2-02/choices/0/explanation": {
+    "text": "[[dagegen]] = contre l’idée, [[dafür]] = pour. [[der Vorteil]] est un avantage, [[der Nachteil]] un inconvénient.",
+    "source": "ca66cc28"
+  },
+  "schreiben-b1-2-02/choices/0/prompt": {
+    "text": "Quelle phrase donne un inconvénient ?",
+    "source": "e119f768"
+  },
+  "schreiben-b1-2-02/gaps/0/explanation": {
+    "text": "[[einerseits … andererseits]] : les deux côtés d’une question.",
+    "source": "5129c27c"
+  },
+  "schreiben-b1-2-02/gaps/1/explanation": {
+    "text": "On nie un nom sans article avec [[kein]] ; [[der Parkplatz]] à l’[[Akkusativ]] : [[keinen]].",
+    "source": "28bab4cd"
+  },
+  "schreiben-b1-2-02/gaps/2/explanation": {
+    "text": "Condition irréelle : [[wäre]] dans la phrase avec [[wenn]] et [[würde]] dans l’autre.",
+    "source": "aa880c53"
+  }
+}

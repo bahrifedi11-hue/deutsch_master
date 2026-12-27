@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-1-01/title": {
+    "text": "Le premier jour au nouveau travail",
+    "source": "55a81748"
+  },
+  "schreiben-b1-1-01/situation": {
+    "text": "Vous avez commencé un nouveau travail il y a une semaine. Votre amie [[Johanna]] veut savoir comment ça se passe. Écrivez-lui un e-mail.",
+    "source": "1948d717"
+  },
+  "schreiben-b1-1-01/points/0/translation": {
+    "text": "Décrivez : comment s’est passé votre premier jour ?",
+    "source": "38111013"
+  },
+  "schreiben-b1-1-01/points/1/translation": {
+    "text": "Justifiez : qu’est-ce qui vous plaît particulièrement et pourquoi ?",
+    "source": "b0ffbcfb"
+  },
+  "schreiben-b1-1-01/points/2/translation": {
+    "text": "Proposez une rencontre.",
+    "source": "af5ee6e7"
+  },
+  "schreiben-b1-1-01/modelTranslation": {
+    "text": "Chère Johanna, merci beaucoup pour ton message ! Depuis une semaine, je travaille dans une boulangerie. Le premier jour, j’étais très nerveuse. D’abord, ma cheffe m’a tout montré, ensuite j’ai déjà vendu du pain. Ce qui me plaît le plus, ce sont mes collègues, parce qu’ils sont très gentils et m’aident toujours. C’est pourquoi le travail me plaît beaucoup. Aurais-tu envie de prendre le petit-déjeuner avec moi dimanche ? J’apporte des petits pains frais ! Écris-moi vite. Chaleureusement, Samira",
+    "source": "36e1e74f"
+  },
+  "schreiben-b1-1-01/choices/0/explanation": {
+    "text": "Avec une amie on utilise [[du]] et on remercie. [[Ihnen]] et [[Ihr]] sont formels, [[zum Schluss]] annonce la fin.",
+    "source": "c71d3fd8"
+  },
+  "schreiben-b1-1-01/choices/0/prompt": {
+    "text": "Quelle phrase convient au début d’un message à une amie ?",
+    "source": "d81c19d9"
+  },
+  "schreiben-b1-1-01/gaps/0/explanation": {
+    "text": "[[aber]] oppose deux idées et le verbe [[hat]] reste deuxième ; [[obwohl]] met le verbe à la fin.",
+    "source": "fa67138b"
+  },
+  "schreiben-b1-1-01/gaps/1/explanation": {
+    "text": "Le verbe [[liegt]] est à la fin, donc [[weil]].",
+    "source": "a8127031"
+  },
+  "schreiben-b1-1-01/gaps/2/explanation": {
+    "text": "Après [[Lust haben]] vient l’infinitif avec [[zu]].",
+    "source": "c5ff96f1"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-3-02/title": {
+    "text": "A request to the landlady",
+    "source": "bc708301"
+  },
+  "schreiben-b1-3-02/situation": {
+    "text": "Your sister wants to visit you for three weeks. You need permission from your landlady, Ms [[Krüger]]. Write her an email.",
+    "source": "5054b4df"
+  },
+  "schreiben-b1-3-02/points/0/translation": {
+    "text": "Explain the situation.",
+    "source": "c06a800e"
+  },
+  "schreiben-b1-3-02/points/1/translation": {
+    "text": "Ask politely for permission.",
+    "source": "da22ddca"
+  },
+  "schreiben-b1-3-02/points/2/translation": {
+    "text": "Ask for a quick answer.",
+    "source": "269943e2"
+  },
+  "schreiben-b1-3-02/modelTranslation": {
+    "text": "Dear Ms Krüger, my sister lives in Tunis and would like to visit me for three weeks in July. I wanted to ask you whether she may stay with me during that time. I would be glad to receive a quick answer because she has to book her flight. Kind regards, Mounir Zaidi",
+    "source": "fd90e057"
+  },
+  "schreiben-b1-3-02/choices/0/explanation": {
+    "text": "[[Ich wollte Sie fragen, ob …]] is a polite indirect question, with [[darf]] at the end.",
+    "source": "22bfc344"
+  },
+  "schreiben-b1-3-02/choices/0/prompt": {
+    "text": "How do you ask politely for permission?",
+    "source": "d72f0573"
+  },
+  "schreiben-b1-3-02/gaps/0/explanation": {
+    "text": "After [[möchte]] comes the infinitive without [[zu]] at the end.",
+    "source": "70ed4990"
+  },
+  "schreiben-b1-3-02/gaps/1/explanation": {
+    "text": "Formal address takes a capital letter, and [[die Erlaubnis]] is feminine: [[Ihre]].",
+    "source": "db73c39c"
+  },
+  "schreiben-b1-3-02/gaps/2/explanation": {
+    "text": "With [[Sie]] we use the plural form: [[Sie sind]].",
+    "source": "15bfbf60"
+  }
+}

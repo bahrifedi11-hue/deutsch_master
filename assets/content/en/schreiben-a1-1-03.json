@@ -1,0 +1,74 @@
+{
+  "schreiben-a1-1-03/title": {
+    "text": "Booking a room",
+    "source": "7b732424"
+  },
+  "schreiben-a1-1-03/situation": {
+    "text": "Your colleague [[Sara Winter]] is going to [[Bremen]] with her husband. They arrive on Friday, 6 June and stay two nights. They want a double room with a bathroom. Ms [[Winter]] is coming by car and needs a parking space. They want to have breakfast at the hotel. In the evening they eat in town. Help Ms [[Winter]] and write the five missing pieces of information in the form.",
+    "source": "2431a97e"
+  },
+  "schreiben-a1-1-03/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-03/fields/1/label": {
+    "text": "Arrival",
+    "source": "1f2f8117"
+  },
+  "schreiben-a1-1-03/fields/1/explanation": {
+    "text": "[[ankommen]] means to arrive; the noun is [[die Ankunft]].",
+    "source": "9cb8cf39"
+  },
+  "schreiben-a1-1-03/fields/2/label": {
+    "text": "Departure",
+    "source": "8c540de9"
+  },
+  "schreiben-a1-1-03/fields/2/explanation": {
+    "text": "Two nights after 6 June: departure on 8 June.",
+    "source": "79ae2833"
+  },
+  "schreiben-a1-1-03/fields/3/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-03/fields/3/explanation": {
+    "text": "[[mit ihrem Mann]]: she and her husband, so two people.",
+    "source": "7018f309"
+  },
+  "schreiben-a1-1-03/fields/4/label": {
+    "text": "Room (single / double)",
+    "source": "0328edd3"
+  },
+  "schreiben-a1-1-03/fields/4/explanation": {
+    "text": "[[doppelt]] means double: [[das Doppelzimmer]] is for two people, [[das Einzelzimmer]] for one.",
+    "source": "c72b2a1c"
+  },
+  "schreiben-a1-1-03/fields/5/label": {
+    "text": "Parking space",
+    "source": "bc38539a"
+  },
+  "schreiben-a1-1-03/fields/6/label": {
+    "text": "Breakfast (yes / no)",
+    "source": "d778e368"
+  },
+  "schreiben-a1-1-03/fields/6/explanation": {
+    "text": "[[Sie möchten im Hotel frühstücken]]: they want breakfast; only dinner is outside the hotel.",
+    "source": "df465b72"
+  },
+  "schreiben-a1-1-03/choices/0/explanation": {
+    "text": "[[die Abreise]] is the departure, so the answer is a date.",
+    "source": "8dc343e0"
+  },
+  "schreiben-a1-1-03/choices/0/prompt": {
+    "text": "What do you write in the field [[Abreise]]?",
+    "source": "3d2f8a89"
+  },
+  "schreiben-a1-1-03/choices/1/explanation": {
+    "text": "[[PLZ]] is short for [[Postleitzahl]]: five digits before the name of the town.",
+    "source": "186d4c58"
+  },
+  "schreiben-a1-1-03/choices/1/prompt": {
+    "text": "What do you write in the field [[PLZ, Ort]]?",
+    "source": "1c0a5fb3"
+  }
+}

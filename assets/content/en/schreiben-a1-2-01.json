@@ -1,0 +1,46 @@
+{
+  "schreiben-a1-2-01/title": {
+    "text": "Ill on the day of the course",
+    "source": "8ac6c05a"
+  },
+  "schreiben-a1-2-01/situation": {
+    "text": "You are ill and can’t come to the German course today. Write to your teacher, Ms [[Berger]].",
+    "source": "579b64d8"
+  },
+  "schreiben-a1-2-01/points/0/translation": {
+    "text": "Why are you writing?",
+    "source": "c8ee9357"
+  },
+  "schreiben-a1-2-01/points/1/translation": {
+    "text": "When are you coming back?",
+    "source": "225fed71"
+  },
+  "schreiben-a1-2-01/points/2/translation": {
+    "text": "Ask about the homework.",
+    "source": "19f55a3c"
+  },
+  "schreiben-a1-2-01/modelTranslation": {
+    "text": "Dear Ms Berger, unfortunately I can’t come to the course today because I’m ill. I’ll be back on Thursday. Could you please send me the homework? Best wishes, Amira Ben Salah",
+    "source": "669011db"
+  },
+  "schreiben-a1-2-01/choices/0/explanation": {
+    "text": "For a woman we write [[Liebe]], for a man [[Lieber]], then [[Frau]] or [[Herr]] and the surname.",
+    "source": "d12bf880"
+  },
+  "schreiben-a1-2-01/choices/0/prompt": {
+    "text": "You are writing to your teacher, Ms [[Berger]]. Which greeting is correct?",
+    "source": "700dce81"
+  },
+  "schreiben-a1-2-01/gaps/0/explanation": {
+    "text": "With [[ich]]: [[ich kann]].",
+    "source": "4181b078"
+  },
+  "schreiben-a1-2-01/gaps/1/explanation": {
+    "text": "[[der Arzt]] is masculine: [[zu + dem = zum]].",
+    "source": "f14f9e1b"
+  },
+  "schreiben-a1-2-01/gaps/2/explanation": {
+    "text": "[[wiederkommen]] means to come back; [[wieder]] goes at the end.",
+    "source": "dfc1e424"
+  }
+}

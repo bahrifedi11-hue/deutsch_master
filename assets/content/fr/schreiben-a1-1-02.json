@@ -1,0 +1,78 @@
+{
+  "schreiben-a1-1-02/title": {
+    "text": "Inscription dans un club de sport",
+    "source": "56d4ffba"
+  },
+  "schreiben-a1-1-02/situation": {
+    "text": "Votre voisine [[Lena Vogt]] a 34 ans et veut nager au club de sport. Sa fille [[Mia]] a sept ans et veut participer aussi. [[Lena]] travaille du lundi au vendredi jusqu’à 18 heures, elle n’a le temps que le samedi. Elle veut commencer le 1er mars. Son numéro de téléphone est le 0341 55 27 80. Elle n’a pas de compte bancaire à [[Leipzig]] et paie toujours en espèces. Aidez-la et écrivez les cinq informations manquantes dans le formulaire.",
+    "source": "fbe3aa15"
+  },
+  "schreiben-a1-1-02/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-02/fields/1/label": {
+    "text": "Sport",
+    "source": "4585b9a8"
+  },
+  "schreiben-a1-1-02/fields/1/explanation": {
+    "text": "Le verbe [[schwimmen]] devient un nom avec une majuscule : [[das Schwimmen]].",
+    "source": "e1e0c1c2"
+  },
+  "schreiben-a1-1-02/fields/2/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-02/fields/2/explanation": {
+    "text": "[[auch]] veut dire « aussi » : la fille participe avec sa mère, donc 2 personnes.",
+    "source": "e85e5719"
+  },
+  "schreiben-a1-1-02/fields/3/label": {
+    "text": "Âge de l’enfant",
+    "source": "4da1b773"
+  },
+  "schreiben-a1-1-02/fields/4/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-02/fields/4/explanation": {
+    "text": "[[nur am Samstag]] : [[nur]] veut dire « seulement », et avec les jours on utilise [[am]].",
+    "source": "d157cd3b"
+  },
+  "schreiben-a1-1-02/fields/5/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-02/fields/5/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens ; [[der Beginn]] est la date de début.",
+    "source": "fcb64ef1"
+  },
+  "schreiben-a1-1-02/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-02/fields/7/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-02/fields/7/explanation": {
+    "text": "[[bar bezahlen]] veut dire payer en espèces.",
+    "source": "5c814d77"
+  },
+  "schreiben-a1-1-02/choices/0/explanation": {
+    "text": "[[die Anzahl]] veut dire le nombre : la réponse est un chiffre.",
+    "source": "95aa3265"
+  },
+  "schreiben-a1-1-02/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Anzahl der Personen]] ?",
+    "source": "1ea5555d"
+  },
+  "schreiben-a1-1-02/choices/1/explanation": {
+    "text": "[[der Familienstand]] est la situation de famille : [[ledig]] ou [[verheiratet]].",
+    "source": "76938243"
+  },
+  "schreiben-a1-1-02/choices/1/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Familienstand]] ?",
+    "source": "8d44ba81"
+  }
+}

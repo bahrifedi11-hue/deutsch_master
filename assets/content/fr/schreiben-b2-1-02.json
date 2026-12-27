@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-1-02/title": {
+    "text": "Acheter sur Internet",
+    "source": "41e29686"
+  },
+  "schreiben-b2-1-02/situation": {
+    "text": "Vous écrivez une contribution sur un forum à propos des achats sur Internet.",
+    "source": "7f09392a"
+  },
+  "schreiben-b2-1-02/points/0/translation": {
+    "text": "Donnez votre avis sur les achats sur Internet.",
+    "source": "3630389e"
+  },
+  "schreiben-b2-1-02/points/1/translation": {
+    "text": "Dites pourquoi tant de gens achètent en ligne.",
+    "source": "8da3e6fd"
+  },
+  "schreiben-b2-1-02/points/2/translation": {
+    "text": "Citez des conséquences pour les magasins en ville.",
+    "source": "f4e62d5b"
+  },
+  "schreiben-b2-1-02/points/3/translation": {
+    "text": "Proposez des moyens de soutenir les magasins.",
+    "source": "7ca7876c"
+  },
+  "schreiben-b2-1-02/choices/0/explanation": {
+    "text": "[[wodurch]] introduit une conséquence. [[weil]] donne la cause, [[obwohl]] l’opposition, [[bevor]] le temps.",
+    "source": "2483e580"
+  },
+  "schreiben-b2-1-02/choices/0/prompt": {
+    "text": "Quelle phrase exprime une conséquence ?",
+    "source": "308083a8"
+  },
+  "schreiben-b2-1-02/gaps/0/explanation": {
+    "text": "[[sodass]] exprime un résultat réel ; [[damit]] un but voulu.",
+    "source": "528d5f02"
+  },
+  "schreiben-b2-1-02/gaps/1/explanation": {
+    "text": "[[sich bewusst sein]] demande le [[Genitiv]] : [[dessen sich … bewusst sind]].",
+    "source": "b115c5cb"
+  },
+  "schreiben-b2-1-02/gaps/2/explanation": {
+    "text": "[[je … desto]] : deux comparatifs qui évoluent ensemble.",
+    "source": "76ccaad9"
+  }
+}

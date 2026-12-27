@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-1-01/title": {
+    "text": "The four-day week",
+    "source": "2f032745"
+  },
+  "schreiben-b2-1-01/situation": {
+    "text": "You are writing a forum post about the four-day week.",
+    "source": "98b4dc3f"
+  },
+  "schreiben-b2-1-01/points/0/translation": {
+    "text": "Give your opinion on the four-day week.",
+    "source": "0380044b"
+  },
+  "schreiben-b2-1-01/points/1/translation": {
+    "text": "Give reasons why many employees want it.",
+    "source": "bb8d91ff"
+  },
+  "schreiben-b2-1-01/points/2/translation": {
+    "text": "Name jobs in which it is difficult.",
+    "source": "65eda125"
+  },
+  "schreiben-b2-1-01/points/3/translation": {
+    "text": "Suggest another solution.",
+    "source": "d97848e1"
+  },
+  "schreiben-b2-1-01/choices/0/explanation": {
+    "text": "An introduction presents the topic. [[Hinzu kommt]] adds an argument; [[Zusammenfassend]] and [[Aus all diesen Gründen]] conclude.",
+    "source": "0253f31d"
+  },
+  "schreiben-b2-1-01/choices/0/prompt": {
+    "text": "Which sentence works as an introduction to a forum post?",
+    "source": "26715cff"
+  },
+  "schreiben-b2-1-01/gaps/0/explanation": {
+    "text": "[[um … zu]] expresses purpose when the subject is the same.",
+    "source": "75d1afd5"
+  },
+  "schreiben-b2-1-01/gaps/1/explanation": {
+    "text": "[[allerdings]] qualifies the previous idea inside the clause. [[sondern]] needs a negation before it.",
+    "source": "96ec87d3"
+  },
+  "schreiben-b2-1-01/gaps/2/explanation": {
+    "text": "Before a noun in the [[Genitiv]], [[trotz]] shows contrast; [[obwohl]] needs a clause.",
+    "source": "f1876882"
+  }
+}

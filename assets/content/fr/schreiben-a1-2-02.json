@@ -1,0 +1,46 @@
+{
+  "schreiben-a1-2-02/title": {
+    "text": "Invitation à manger",
+    "source": "946113b1"
+  },
+  "schreiben-a1-2-02/situation": {
+    "text": "Vous avez un nouveau travail et voulez fêter cela avec votre ami [[Paul]]. Écrivez-lui un e-mail.",
+    "source": "7ec14eb5"
+  },
+  "schreiben-a1-2-02/points/0/translation": {
+    "text": "Que fêtez-vous ?",
+    "source": "8e8879cb"
+  },
+  "schreiben-a1-2-02/points/1/translation": {
+    "text": "Quand et où ?",
+    "source": "6a292044"
+  },
+  "schreiben-a1-2-02/points/2/translation": {
+    "text": "Que doit apporter Paul ?",
+    "source": "78be1cb4"
+  },
+  "schreiben-a1-2-02/modelTranslation": {
+    "text": "Cher Paul, j’ai un nouveau travail et je veux fêter ça ! Je cuisine samedi à 19 heures chez moi. Peux-tu apporter une salade, s’il te plaît ? As-tu le temps ? Bien des salutations, Nadia",
+    "source": "83376bfb"
+  },
+  "schreiben-a1-2-02/choices/0/explanation": {
+    "text": "Avec des amis : [[Viele Grüße]] ou [[Liebe Grüße]]. [[Mit freundlichen Grüßen]] est formel et [[Auf Wiederhören]] se dit au téléphone.",
+    "source": "6606c5a8"
+  },
+  "schreiben-a1-2-02/choices/0/prompt": {
+    "text": "Vous écrivez à votre ami [[Paul]]. Quelle formule finale convient ?",
+    "source": "f4fc259e"
+  },
+  "schreiben-a1-2-02/gaps/0/explanation": {
+    "text": "Avec les jours : [[am Sonntag]].",
+    "source": "a23e6577"
+  },
+  "schreiben-a1-2-02/gaps/1/explanation": {
+    "text": "Avec l’heure : [[um 18 Uhr]].",
+    "source": "fd18c07e"
+  },
+  "schreiben-a1-2-02/gaps/2/explanation": {
+    "text": "Après [[kannst]], le deuxième verbe est à l’infinitif à la fin : [[mitbringen]].",
+    "source": "7f74e1ff"
+  }
+}

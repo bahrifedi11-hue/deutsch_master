@@ -1,0 +1,46 @@
+{
+  "schreiben-a1-2-03/title": {
+    "text": "A question about a swimming course",
+    "source": "edacc91c"
+  },
+  "schreiben-a1-2-03/situation": {
+    "text": "You want to learn to swim. On the internet you find the sports centre [[Blauwasser]]. Write an email.",
+    "source": "c5e2cbbc"
+  },
+  "schreiben-a1-2-03/points/0/translation": {
+    "text": "What is the reason for your message?",
+    "source": "d1a753d0"
+  },
+  "schreiben-a1-2-03/points/1/translation": {
+    "text": "Ask when the course is.",
+    "source": "3b9c32d2"
+  },
+  "schreiben-a1-2-03/points/2/translation": {
+    "text": "Ask about the price.",
+    "source": "a1bd9422"
+  },
+  "schreiben-a1-2-03/modelTranslation": {
+    "text": "Dear Sir or Madam, I would like to learn to swim and am looking for a course. When does the next course start? And how much does the course cost? Thank you very much for your answer. Kind regards, Youssef Mansour",
+    "source": "3706b814"
+  },
+  "schreiben-a1-2-03/choices/0/explanation": {
+    "text": "Without a name in a formal message: [[Sehr geehrte Damen und Herren]], then a comma.",
+    "source": "c0a0311d"
+  },
+  "schreiben-a1-2-03/choices/0/prompt": {
+    "text": "You don’t know the name of the person who will read your message. Which greeting is correct?",
+    "source": "f38bf7ea"
+  },
+  "schreiben-a1-2-03/gaps/0/explanation": {
+    "text": "[[für September]]: the period I need the room for.",
+    "source": "aa894b69"
+  },
+  "schreiben-a1-2-03/gaps/1/explanation": {
+    "text": "We ask for a price with [[Wie viel kostet …?]].",
+    "source": "617e561b"
+  },
+  "schreiben-a1-2-03/gaps/2/explanation": {
+    "text": "[[schicken]] takes the person in the [[Dativ]]: [[mir]].",
+    "source": "e85054aa"
+  }
+}

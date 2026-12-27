@@ -1,0 +1,42 @@
+{
+  "schreiben-b1-2-02/title": {
+    "text": "Free buses",
+    "source": "a20e017e"
+  },
+  "schreiben-b1-2-02/situation": {
+    "text": "People in your town are discussing free buses and trains. You read this opinion in a forum. Now write your own opinion on the topic.",
+    "source": "b70b3f67"
+  },
+  "schreiben-b1-2-02/points/0/translation": {
+    "text": "Write what you think of the idea.",
+    "source": "848f9470"
+  },
+  "schreiben-b1-2-02/points/1/translation": {
+    "text": "Give one advantage and one disadvantage.",
+    "source": "d6b0ca23"
+  },
+  "schreiben-b1-2-02/modelTranslation": {
+    "text": "Renate writes that in the end everyone pays for free buses. I have a different opinion on this topic. I think the idea is very good, because then more people would leave their car at home. A big advantage would be better air in the city. Besides, families with little money could go out more often. Of course there is also a disadvantage: in the morning the buses would be even fuller than today. So the city would first have to buy more buses. If that works, I’m sure that Renate, too, will be happy to take the bus!",
+    "source": "894f5f89"
+  },
+  "schreiben-b1-2-02/choices/0/explanation": {
+    "text": "[[dagegen]] = against the idea, [[dafür]] = for it. [[der Vorteil]] is an advantage, [[der Nachteil]] a disadvantage.",
+    "source": "ca66cc28"
+  },
+  "schreiben-b1-2-02/choices/0/prompt": {
+    "text": "Which sentence states a disadvantage?",
+    "source": "e119f768"
+  },
+  "schreiben-b1-2-02/gaps/0/explanation": {
+    "text": "[[einerseits … andererseits]]: the two sides of a question.",
+    "source": "5129c27c"
+  },
+  "schreiben-b1-2-02/gaps/1/explanation": {
+    "text": "A noun without an article is negated with [[kein]]; [[der Parkplatz]] in the [[Akkusativ]]: [[keinen]].",
+    "source": "28bab4cd"
+  },
+  "schreiben-b1-2-02/gaps/2/explanation": {
+    "text": "Unreal condition: [[wäre]] in the [[wenn]] clause and [[würde]] in the other.",
+    "source": "aa880c53"
+  }
+}

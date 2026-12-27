@@ -5,6 +5,7 @@ import '../models/exercise.dart';
 import '../models/lesson.dart';
 import '../models/reading.dart';
 import '../models/word.dart';
+import '../models/writing.dart';
 
 /// تحويل نص من المحتوى: [key] مفتاحو الثابت و[text] النص بلغة المصدر.
 typedef ContentText = String Function(String key, String text);
@@ -31,6 +32,8 @@ bool isSourceText(String text) => _arabic.hasMatch(text);
 /// - `level/<code>/title|description`
 /// - `<topicId>/title`،
 ///   `<topicId>/<level>/dialogue|phrases|questions/<i>/translation` (المحادثة)
+/// - `<partId>/opening|body|closing/<i>/translation`، `<partId>/checklist/<i>`،
+///   و`<taskId>/title|situation|points/<i>/…` (الكتابة، [writingUnit])
 ///
 /// المسار بالرقم: تمرين جديد يتزاد في آخر القائمة، كيف مفاتيح الدفتر.
 class ContentWalker {
@@ -184,6 +187,66 @@ class ContentWalker {
         phrases: _phrases('$key/phrases', u.phrases),
         questions: _phrases('$key/questions', u.questions),
       );
+
+  // ── الكتابة ──────────────────────────────────────────────────────────
+
+  /// الجزء بلا مهامو: كل مهمّة وحدها بـ[writingUnit].
+  WritingPart writingPart(WritingPart p, {required List<WritingUnit> units}) =>
+      WritingPart(
+        id: p.id,
+        levelCode: p.levelCode,
+        number: p.number,
+        kind: p.kind,
+        minWords: p.minWords,
+        maxWords: p.maxWords,
+        minutes: p.minutes,
+        opening: _phrases('${p.id}/opening', p.opening),
+        body: _phrases('${p.id}/body', p.body),
+        closing: _phrases('${p.id}/closing', p.closing),
+        checklist: _l('${p.id}/checklist', p.checklist),
+        orderRule: _o('${p.id}/orderRule', p.orderRule),
+        units: units,
+      );
+
+  WritingUnit writingUnit(WritingUnit u) {
+    final id = u.id;
+    return WritingUnit(
+      id: id,
+      titleGerman: u.titleGerman,
+      title: _s('$id/title', u.title),
+      situation: Phrase(
+        u.situation.german,
+        _s('$id/situation', u.situation.translation),
+      ),
+      quote: u.quote,
+      points: _phrases('$id/points', u.points),
+      model: u.model,
+      modelTranslation: _o('$id/modelTranslation', u.modelTranslation),
+      fields: [
+        for (final (i, f) in u.fields.indexed)
+          WritingField(
+            f.label,
+            _s('$id/fields/$i/label', f.translation),
+            given: f.given,
+            answers: f.answers,
+            explanation: _o('$id/fields/$i/explanation', f.explanation),
+          ),
+      ],
+      choices: [
+        for (final (i, c) in u.choices.indexed)
+          exercise('$id/choices/$i', c) as MultipleChoiceExercise,
+      ],
+      message: u.message,
+      gaps: [
+        for (final (i, g) in u.gaps.indexed)
+          WritingGap(
+            answer: g.answer,
+            distractors: g.distractors,
+            explanation: _s('$id/gaps/$i/explanation', g.explanation),
+          ),
+      ],
+    );
+  }
 
   // ── الامتحانات ───────────────────────────────────────────────────────
 

@@ -1,0 +1,46 @@
+{
+  "schreiben-c1-2-03/title": {
+    "text": "Un projet prend du retard",
+    "source": "13773148"
+  },
+  "schreiben-c1-2-03/situation": {
+    "text": "Vous dirigez un projet pour un client important. Le délai convenu ne peut pas être respecté. Écrivez à l’interlocutrice du client, Mme [[Brehm]].",
+    "source": "6ff1a36d"
+  },
+  "schreiben-c1-2-03/points/0/translation": {
+    "text": "Informez-la du retard et excusez-vous.",
+    "source": "efb43d8b"
+  },
+  "schreiben-c1-2-03/points/1/translation": {
+    "text": "Expliquez les causes.",
+    "source": "086c2709"
+  },
+  "schreiben-c1-2-03/points/2/translation": {
+    "text": "Décrivez ce que vous avez déjà entrepris.",
+    "source": "e8ab67c4"
+  },
+  "schreiben-c1-2-03/points/3/translation": {
+    "text": "Proposez un nouveau calendrier.",
+    "source": "9a95ffe0"
+  },
+  "schreiben-c1-2-03/choices/0/explanation": {
+    "text": "[[um Entschuldigung bitten für]] : [[um]] avec l’[[Akkusativ]], [[für]] avec le motif.",
+    "source": "79178002"
+  },
+  "schreiben-c1-2-03/choices/0/prompt": {
+    "text": "Quelle phrase présente des excuses dans un style très formel ?",
+    "source": "d60ec8a6"
+  },
+  "schreiben-c1-2-03/gaps/0/explanation": {
+    "text": "[[bedürfen]] demande le [[Genitiv]] : [[einer rechtlichen Prüfung]].",
+    "source": "b839a4f0"
+  },
+  "schreiben-c1-2-03/gaps/1/explanation": {
+    "text": "État achevé : [[sein]] avec le [[Partizip II]] de [[abschließen]].",
+    "source": "57e428f2"
+  },
+  "schreiben-c1-2-03/gaps/2/explanation": {
+    "text": "Après [[ein wenig]] vient ici un nom avec majuscule : [[die Geduld]].",
+    "source": "405e8dc1"
+  }
+}

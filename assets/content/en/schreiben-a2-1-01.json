@@ -1,0 +1,46 @@
+{
+  "schreiben-a2-1-01/title": {
+    "text": "Late for a meeting",
+    "source": "32a47654"
+  },
+  "schreiben-a2-1-01/situation": {
+    "text": "You are meeting your friend [[Mara]] at a café today, but your bus isn’t coming. Write her a text message.",
+    "source": "36475d27"
+  },
+  "schreiben-a2-1-01/points/0/translation": {
+    "text": "Apologise and say why you will be late.",
+    "source": "23c00b21"
+  },
+  "schreiben-a2-1-01/points/1/translation": {
+    "text": "Write when you will be there.",
+    "source": "47677362"
+  },
+  "schreiben-a2-1-01/points/2/translation": {
+    "text": "Suggest something for the waiting time.",
+    "source": "401cae60"
+  },
+  "schreiben-a2-1-01/modelTranslation": {
+    "text": "Hi Mara, sorry, I’ll be late because my bus isn’t running. I’ll be there at half past four. Go ahead and order a coffee, it’s on me! See you soon, Tarek",
+    "source": "1766c0a4"
+  },
+  "schreiben-a2-1-01/choices/0/explanation": {
+    "text": "With friends we use [[du]] and short sentences: [[Tut mir leid]]. [[Sie]] is formal.",
+    "source": "c1ea8154"
+  },
+  "schreiben-a2-1-01/choices/0/prompt": {
+    "text": "You are texting a friend. Which apology fits?",
+    "source": "ec15bae1"
+  },
+  "schreiben-a2-1-01/gaps/0/explanation": {
+    "text": "The verb [[ist]] is at the end, so it is [[weil]]. After [[denn]] the verb stays in second position.",
+    "source": "330a906e"
+  },
+  "schreiben-a2-1-01/gaps/1/explanation": {
+    "text": "[[sich treffen]] with [[wir]]: [[wir treffen uns]].",
+    "source": "ed52918f"
+  },
+  "schreiben-a2-1-01/gaps/2/explanation": {
+    "text": "[[anrufen]] takes the [[Akkusativ]]: [[Ich rufe dich an]].",
+    "source": "86a36873"
+  }
+}

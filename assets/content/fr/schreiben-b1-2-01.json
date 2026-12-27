@@ -1,0 +1,42 @@
+{
+  "schreiben-b1-2-01/title": {
+    "text": "Les téléphones à l’école",
+    "source": "e7b20510"
+  },
+  "schreiben-b1-2-01/situation": {
+    "text": "Vous avez entendu à la radio une discussion sur l’interdiction du téléphone à l’école. Sur le site de l’émission, vous trouvez cette opinion. Écrivez maintenant votre avis sur le sujet.",
+    "source": "12d1ba0d"
+  },
+  "schreiben-b1-2-01/points/0/translation": {
+    "text": "Écrivez si vous trouvez cette opinion juste.",
+    "source": "906a509d"
+  },
+  "schreiben-b1-2-01/points/1/translation": {
+    "text": "Donnez des raisons et un exemple.",
+    "source": "95f282c2"
+  },
+  "schreiben-b1-2-01/modelTranslation": {
+    "text": "J’ai lu la contribution de Patrick. Le sujet est important, parce que presque tous les enfants ont aujourd’hui un téléphone. À mon avis, Patrick a raison : pendant les récréations, les enfants doivent jouer et se parler. En plus, ils se concentrent mieux en classe quand le téléphone est éteint. Pourtant, je ne trouve pas bien une interdiction totale. Mon fils, par exemple, a un long trajet pour aller à l’école et doit parfois m’appeler. C’est pourquoi je propose une règle simple : le téléphone peut rester dans le sac, mais il est éteint jusqu’à la fin des cours.",
+    "source": "6cf306ea"
+  },
+  "schreiben-b1-2-01/choices/0/explanation": {
+    "text": "[[nach]] demande le [[Dativ]] : [[meiner Meinung nach]], puis le verbe en deuxième place.",
+    "source": "d9c778aa"
+  },
+  "schreiben-b1-2-01/choices/0/prompt": {
+    "text": "Quelle phrase exprime votre avis ?",
+    "source": "145e39dd"
+  },
+  "schreiben-b1-2-01/gaps/0/explanation": {
+    "text": "Après [[Ich bin der Meinung]] vient une phrase avec [[dass]].",
+    "source": "dd91e7ea"
+  },
+  "schreiben-b1-2-01/gaps/1/explanation": {
+    "text": "On ajoute un argument dans le même sens : [[außerdem]]. [[trotzdem]] marque l’opposition.",
+    "source": "35d2e267"
+  },
+  "schreiben-b1-2-01/gaps/2/explanation": {
+    "text": "La conséquence : [[deshalb]] dans la phrase principale ; [[denn]] et [[weil]] donnent la cause.",
+    "source": "2b9135a7"
+  }
+}

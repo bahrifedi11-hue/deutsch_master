@@ -1,0 +1,46 @@
+{
+  "schreiben-a2-1-02/title": {
+    "text": "Borrowing a bike",
+    "source": "965090c9"
+  },
+  "schreiben-a2-1-02/situation": {
+    "text": "Your bike is broken, but you want to go on a trip at the weekend. Write your friend [[Emil]] a text message.",
+    "source": "984ec5d4"
+  },
+  "schreiben-a2-1-02/points/0/translation": {
+    "text": "Say what you are doing at the weekend.",
+    "source": "1d264712"
+  },
+  "schreiben-a2-1-02/points/1/translation": {
+    "text": "Ask Emil for his bike.",
+    "source": "75f401aa"
+  },
+  "schreiben-a2-1-02/points/2/translation": {
+    "text": "Write when you will bring it back.",
+    "source": "fa380510"
+  },
+  "schreiben-a2-1-02/modelTranslation": {
+    "text": "Hi Emil, on Saturday I’m going on a trip, but my bike is broken. Could you please lend me your bike? I’ll bring it back on Sunday evening. Warm wishes, Salma",
+    "source": "66f57c08"
+  },
+  "schreiben-a2-1-02/choices/0/explanation": {
+    "text": "[[Kannst du … bitte]] is a polite request with [[du]], and [[helfen]] takes the [[Dativ]]: [[mir]].",
+    "source": "23fd9ff6"
+  },
+  "schreiben-a2-1-02/choices/0/prompt": {
+    "text": "Which sentence is a polite request to a friend?",
+    "source": "f0992dbf"
+  },
+  "schreiben-a2-1-02/gaps/0/explanation": {
+    "text": "[[Zeit haben]] with [[du]]: [[Hast du Zeit?]]",
+    "source": "cd4c4f83"
+  },
+  "schreiben-a2-1-02/gaps/1/explanation": {
+    "text": "[[anfangen]] is separable: [[wir fangen … an]].",
+    "source": "e53196f4"
+  },
+  "schreiben-a2-1-02/gaps/2/explanation": {
+    "text": "[[zum Essen einladen]]: [[zu + dem = zum]] because [[das Essen]] is neuter.",
+    "source": "401a97db"
+  }
+}

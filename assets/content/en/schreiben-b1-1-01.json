@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-1-01/title": {
+    "text": "The first day in the new job",
+    "source": "55a81748"
+  },
+  "schreiben-b1-1-01/situation": {
+    "text": "You started a new job a week ago. Your friend [[Johanna]] wants to know how you are getting on. Write her an email.",
+    "source": "1948d717"
+  },
+  "schreiben-b1-1-01/points/0/translation": {
+    "text": "Describe: how was your first day?",
+    "source": "38111013"
+  },
+  "schreiben-b1-1-01/points/1/translation": {
+    "text": "Give reasons: what do you particularly like, and why?",
+    "source": "b0ffbcfb"
+  },
+  "schreiben-b1-1-01/points/2/translation": {
+    "text": "Suggest meeting up.",
+    "source": "af5ee6e7"
+  },
+  "schreiben-b1-1-01/modelTranslation": {
+    "text": "Dear Johanna, thank you very much for your message! I’ve been working in a bakery for a week now. On the first day I was very nervous. First my boss showed me everything, and after that I was already selling bread. I like my colleagues best because they are so friendly and always help me. That’s why I really enjoy the work. Would you like to have breakfast with me on Sunday? I’ll bring fresh rolls! Write to me soon. Warm regards, Samira",
+    "source": "36e1e74f"
+  },
+  "schreiben-b1-1-01/choices/0/explanation": {
+    "text": "With a friend we use [[du]] and thank her. [[Ihnen]] and [[Ihr]] are formal, and [[zum Schluss]] belongs at the end.",
+    "source": "c71d3fd8"
+  },
+  "schreiben-b1-1-01/choices/0/prompt": {
+    "text": "Which sentence suits the start of a message to a friend?",
+    "source": "d81c19d9"
+  },
+  "schreiben-b1-1-01/gaps/0/explanation": {
+    "text": "[[aber]] contrasts two ideas and the verb [[hat]] stays second; [[obwohl]] sends the verb to the end.",
+    "source": "fa67138b"
+  },
+  "schreiben-b1-1-01/gaps/1/explanation": {
+    "text": "The verb [[liegt]] is at the end, so it is [[weil]].",
+    "source": "a8127031"
+  },
+  "schreiben-b1-1-01/gaps/2/explanation": {
+    "text": "After [[Lust haben]] comes the infinitive with [[zu]].",
+    "source": "c5ff96f1"
+  }
+}

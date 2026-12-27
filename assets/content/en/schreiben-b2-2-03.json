@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-2-03/title": {
+    "text": "A presentation during an internship",
+    "source": "d10903cf"
+  },
+  "schreiben-b2-2-03/situation": {
+    "text": "You are an intern in an architect’s office and have to give a presentation on Friday. You are not finished yet. Write a message to your supervisor, Dr [[Seidel]].",
+    "source": "17346e5d"
+  },
+  "schreiben-b2-2-03/points/0/translation": {
+    "text": "Inform her about the problem.",
+    "source": "89a6e666"
+  },
+  "schreiben-b2-2-03/points/1/translation": {
+    "text": "Describe what you have already done.",
+    "source": "94675493"
+  },
+  "schreiben-b2-2-03/points/2/translation": {
+    "text": "Ask for specific help.",
+    "source": "75bc3ca9"
+  },
+  "schreiben-b2-2-03/points/3/translation": {
+    "text": "Suggest a new date.",
+    "source": "24fcfdf3"
+  },
+  "schreiben-b2-2-03/choices/0/explanation": {
+    "text": "A clear request names the thing: [[den Plan schicken]], and politeness comes from [[Könnten Sie]].",
+    "source": "8301b546"
+  },
+  "schreiben-b2-2-03/choices/0/prompt": {
+    "text": "Which sentence politely asks for specific help?",
+    "source": "7f481943"
+  },
+  "schreiben-b2-2-03/gaps/0/explanation": {
+    "text": "[[arbeiten an]] takes the [[Dativ]]: [[an dem Bericht]].",
+    "source": "88051f6d"
+  },
+  "schreiben-b2-2-03/gaps/1/explanation": {
+    "text": "The subject [[die Tabellen]] is plural, and so is the verb: [[fehlen]].",
+    "source": "2702f0e5"
+  },
+  "schreiben-b2-2-03/gaps/2/explanation": {
+    "text": "With a separable verb, [[zu]] goes in the middle: [[durchzugehen]].",
+    "source": "e963d70c"
+  }
+}

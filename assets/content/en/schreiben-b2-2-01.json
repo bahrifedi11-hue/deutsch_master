@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-2-01/title": {
+    "text": "Postponing a training course",
+    "source": "2e6f813f"
+  },
+  "schreiben-b2-2-01/situation": {
+    "text": "You work in a travel agency. Your manager, Ms [[Albrecht]], has registered you for a training course next week, but you can’t take part. Write her a message.",
+    "source": "2f1bf0a3"
+  },
+  "schreiben-b2-2-01/points/0/translation": {
+    "text": "Ask for understanding for your cancellation.",
+    "source": "14c0a984"
+  },
+  "schreiben-b2-2-01/points/1/translation": {
+    "text": "Describe why you can’t take part.",
+    "source": "725ff65d"
+  },
+  "schreiben-b2-2-01/points/2/translation": {
+    "text": "Show that the course is important to you.",
+    "source": "1aa05307"
+  },
+  "schreiben-b2-2-01/points/3/translation": {
+    "text": "Suggest a later date.",
+    "source": "db4b1eb7"
+  },
+  "schreiben-b2-2-01/choices/0/explanation": {
+    "text": "[[bedauern]] is a formal verb followed by [[dass]]. The other sentences are colloquial or impolite.",
+    "source": "0e32215a"
+  },
+  "schreiben-b2-2-01/choices/0/prompt": {
+    "text": "Which sentence expresses regret in a formal style?",
+    "source": "98aa6f0d"
+  },
+  "schreiben-b2-2-01/gaps/0/explanation": {
+    "text": "[[aufgrund]] takes the [[Genitiv]]: [[die Erkrankung]], [[einer Erkrankung]].",
+    "source": "bbc0726d"
+  },
+  "schreiben-b2-2-01/gaps/1/explanation": {
+    "text": "After [[Ich wäre dankbar, wenn]] comes the [[Konjunktiv II]].",
+    "source": "e806b1ad"
+  },
+  "schreiben-b2-2-01/gaps/2/explanation": {
+    "text": "After [[möchte]] comes the infinitive without [[zu]].",
+    "source": "759b35b4"
+  }
+}

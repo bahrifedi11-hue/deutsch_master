@@ -1,0 +1,74 @@
+{
+  "schreiben-a1-1-01/title": {
+    "text": "Inscription à un cours de langue",
+    "source": "47c54661"
+  },
+  "schreiben-a1-1-01/situation": {
+    "text": "Votre ami Karim Haddad vient de Tunisie et habite depuis trois mois à [[Leipzig]], [[Gartenstraße]] 12. Il est né le 14 mai 1998 à Sousse et travaille comme cuisinier. Il veut suivre un cours d’allemand. Il travaille le matin, il veut donc apprendre le soir. Il paie par carte. Aidez-le et écrivez les cinq informations manquantes dans le formulaire.",
+    "source": "636c7088"
+  },
+  "schreiben-a1-1-01/fields/0/label": {
+    "text": "Nom de famille, prénom",
+    "source": "791cdb53"
+  },
+  "schreiben-a1-1-01/fields/1/label": {
+    "text": "Date de naissance (jour, mois, année)",
+    "source": "7f4b053b"
+  },
+  "schreiben-a1-1-01/fields/1/explanation": {
+    "text": "En allemand, la date s’écrit jour, mois, année, séparés par un point.",
+    "source": "fd74d5bc"
+  },
+  "schreiben-a1-1-01/fields/2/label": {
+    "text": "Lieu de naissance (ville)",
+    "source": "fe3d958a"
+  },
+  "schreiben-a1-1-01/fields/2/explanation": {
+    "text": "[[geboren in]] indique le lieu de naissance, pas le domicile actuel.",
+    "source": "3324806d"
+  },
+  "schreiben-a1-1-01/fields/3/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-01/fields/4/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-01/fields/4/explanation": {
+    "text": "[[Wohnort]] est la ville où il habite : [[wohnt … in Leipzig]].",
+    "source": "e6cfbf8c"
+  },
+  "schreiben-a1-1-01/fields/5/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-01/fields/5/explanation": {
+    "text": "Après [[arbeitet als]] vient la profession, sans article.",
+    "source": "e1c159c3"
+  },
+  "schreiben-a1-1-01/fields/6/label": {
+    "text": "Horaire du cours (matin / soir)",
+    "source": "abed2d2f"
+  },
+  "schreiben-a1-1-01/fields/6/explanation": {
+    "text": "Il travaille le matin ; [[deshalb]] relie la cause à la conséquence : il apprend le soir.",
+    "source": "e3ad4da3"
+  },
+  "schreiben-a1-1-01/choices/0/explanation": {
+    "text": "[[der Ort]] est le lieu : on écrit une ville, pas une date ni une nationalité.",
+    "source": "e0598c2f"
+  },
+  "schreiben-a1-1-01/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Geburtsort]] ?",
+    "source": "6af930a1"
+  },
+  "schreiben-a1-1-01/choices/1/explanation": {
+    "text": "La nationalité est un adjectif formé sur le pays : [[Marokko]], [[marokkanisch]].",
+    "source": "c2f6bf6f"
+  },
+  "schreiben-a1-1-01/choices/1/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Staatsangehörigkeit]] ?",
+    "source": "db4c5a01"
+  }
+}

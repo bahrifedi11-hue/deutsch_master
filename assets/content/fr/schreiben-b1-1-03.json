@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-1-03/title": {
+    "text": "Un nouveau loisir",
+    "source": "ef91f5f7"
+  },
+  "schreiben-b1-1-03/situation": {
+    "text": "Vous suivez depuis deux mois un cours de cuisine. Votre amie [[Helena]] cherche aussi un nouveau loisir. Écrivez-lui un e-mail.",
+    "source": "1f07d7a3"
+  },
+  "schreiben-b1-1-03/points/0/translation": {
+    "text": "Décrivez : que faites-vous dans le cours ?",
+    "source": "c745251a"
+  },
+  "schreiben-b1-1-03/points/1/translation": {
+    "text": "Justifiez : pourquoi avez-vous choisi ce loisir ?",
+    "source": "e0ce1aaa"
+  },
+  "schreiben-b1-1-03/points/2/translation": {
+    "text": "Invitez [[Helena]] à une séance du cours.",
+    "source": "13c25585"
+  },
+  "schreiben-b1-1-03/modelTranslation": {
+    "text": "Chère Helena, tu m’as écrit que tu cherchais un nouveau loisir. J’ai peut-être une idée pour toi ! Depuis deux mois, je vais tous les mardis à un cours de cuisine. Nous préparons en petits groupes des plats de différents pays, puis nous mangeons tous ensemble. J’ai choisi ce cours parce que je ne voulais pas rester seul à la maison après le travail. En plus, je cuisine maintenant beaucoup plus sainement. Viens donc avec moi mardi prochain ! La première séance est gratuite. J’attends ta réponse avec plaisir. Affectueusement, Malek",
+    "source": "4734193c"
+  },
+  "schreiben-b1-1-03/choices/0/explanation": {
+    "text": "La cause s’exprime avec [[weil]]. [[obwohl]] marque l’opposition, [[bevor]] le temps, [[damit]] le but.",
+    "source": "2e96a766"
+  },
+  "schreiben-b1-1-03/choices/0/prompt": {
+    "text": "Quelle phrase justifie votre choix ?",
+    "source": "927a32b3"
+  },
+  "schreiben-b1-1-03/gaps/0/explanation": {
+    "text": "[[sondern]] vient seulement après une négation ; ici il n’y en a pas, donc [[aber]].",
+    "source": "bdf4e6a9"
+  },
+  "schreiben-b1-1-03/gaps/1/explanation": {
+    "text": "Le but : [[damit]] + sujet, verbe à la fin ; [[um]] demande [[zu]] et l’infinitif.",
+    "source": "f6270ccb"
+  },
+  "schreiben-b1-1-03/gaps/2/explanation": {
+    "text": "[[sich interessieren für]] demande l’[[Akkusativ]].",
+    "source": "909b97b9"
+  }
+}

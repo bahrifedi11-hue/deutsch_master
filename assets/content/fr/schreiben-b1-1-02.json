@@ -1,0 +1,46 @@
+{
+  "schreiben-b1-1-02/title": {
+    "text": "Un week-end à la montagne",
+    "source": "338cdf26"
+  },
+  "schreiben-b1-1-02/situation": {
+    "text": "Vous avez passé le week-end à la montagne avec un groupe. Votre ami [[Lukas]] n’a pas pu venir parce qu’il devait travailler. Écrivez-lui un e-mail.",
+    "source": "c2be192a"
+  },
+  "schreiben-b1-1-02/points/0/translation": {
+    "text": "Décrivez : qu’avez-vous fait ?",
+    "source": "d165dde9"
+  },
+  "schreiben-b1-1-02/points/1/translation": {
+    "text": "Justifiez : quel a été pour vous le plus beau moment et pourquoi ?",
+    "source": "f10f3832"
+  },
+  "schreiben-b1-1-02/points/2/translation": {
+    "text": "Proposez une excursion ensemble.",
+    "source": "8c4afaab"
+  },
+  "schreiben-b1-1-02/modelTranslation": {
+    "text": "Cher Lukas, dommage que tu n’aies pas pu être là ce week-end ! Samedi, nous avons marché six heures, et le soir nous avons cuisiné ensemble au refuge. Le plus beau moment, pour moi, c’était dimanche matin. Nous nous sommes levés tôt parce que nous voulions voir le lever du soleil. Je n’avais jamais vécu cela ! As-tu le temps le mois prochain ? Nous pourrions aller ensemble au bord d’un lac et y camper. Dis-moi si l’idée te plaît ! Bien des salutations, Karim",
+    "source": "3b0473cb"
+  },
+  "schreiben-b1-1-02/choices/0/explanation": {
+    "text": "On propose avec le [[Konjunktiv II]] : [[Wir könnten …]]. [[musst]] est un ordre, [[sind … gegangen]] est au passé.",
+    "source": "838b52e5"
+  },
+  "schreiben-b1-1-02/choices/0/prompt": {
+    "text": "Quelle phrase est une proposition à un ami ?",
+    "source": "a86c693f"
+  },
+  "schreiben-b1-1-02/gaps/0/explanation": {
+    "text": "[[gefallen]] demande le [[Dativ]] : [[Es hat mir gefallen]].",
+    "source": "69eea0bd"
+  },
+  "schreiben-b1-1-02/gaps/1/explanation": {
+    "text": "[[gehen]] est un verbe de mouvement : [[Perfekt]] avec [[sein]].",
+    "source": "c13d86f8"
+  },
+  "schreiben-b1-1-02/gaps/2/explanation": {
+    "text": "Condition irréelle : [[wenn]] avec le [[Konjunktiv II]] ([[wärst]], [[könnten]]).",
+    "source": "a19f36f1"
+  }
+}

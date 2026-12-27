@@ -1,0 +1,46 @@
+{
+  "schreiben-a2-2-02/title": {
+    "text": "The heating is broken",
+    "source": "43710d17"
+  },
+  "schreiben-a2-2-02/situation": {
+    "text": "The heating in your flat isn’t working. Write an email to your landlord, Mr [[Brandt]].",
+    "source": "976112c4"
+  },
+  "schreiben-a2-2-02/points/0/translation": {
+    "text": "Explain what the problem is.",
+    "source": "f2dc5099"
+  },
+  "schreiben-a2-2-02/points/1/translation": {
+    "text": "Ask for help.",
+    "source": "25c3733b"
+  },
+  "schreiben-a2-2-02/points/2/translation": {
+    "text": "Write when you are at home.",
+    "source": "3fec5204"
+  },
+  "schreiben-a2-2-02/modelTranslation": {
+    "text": "Dear Mr Brandt, the heating in my flat hasn’t been working since yesterday. It is cold. Could you please send a technician quickly? I’ll be at home tomorrow from 4 p.m.. Thank you in advance. Kind regards, Ibrahim Saleh",
+    "source": "6568615d"
+  },
+  "schreiben-a2-2-02/choices/0/explanation": {
+    "text": "In formal writing: [[Könnten Sie bitte …?]]. Commands and [[du]] don’t suit a landlord.",
+    "source": "ed622a28"
+  },
+  "schreiben-a2-2-02/choices/0/prompt": {
+    "text": "Which sentence is a polite request to the landlord?",
+    "source": "62675aec"
+  },
+  "schreiben-a2-2-02/gaps/0/explanation": {
+    "text": "[[das Licht]] is singular, so the verb ends in [[-t]].",
+    "source": "b40d2b50"
+  },
+  "schreiben-a2-2-02/gaps/1/explanation": {
+    "text": "[[aber]] contrasts two sentences and the verb stays in second position: [[es ist]].",
+    "source": "9b4dcfff"
+  },
+  "schreiben-a2-2-02/gaps/2/explanation": {
+    "text": "[[anrufen]] takes the [[Akkusativ]]: [[Rufen Sie mich an]].",
+    "source": "ac4e3bd5"
+  }
+}

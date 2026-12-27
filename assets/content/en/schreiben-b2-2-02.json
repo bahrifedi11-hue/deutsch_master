@@ -1,0 +1,46 @@
+{
+  "schreiben-b2-2-02/title": {
+    "text": "Too many late shifts",
+    "source": "d70f1142"
+  },
+  "schreiben-b2-2-02/situation": {
+    "text": "You work in a supermarket, and last month you worked almost only late shifts. Write a message to your branch manager, Mr [[Dietrich]].",
+    "source": "cf096f71"
+  },
+  "schreiben-b2-2-02/points/0/translation": {
+    "text": "Explain the reason for your message.",
+    "source": "a262374b"
+  },
+  "schreiben-b2-2-02/points/1/translation": {
+    "text": "Describe the consequences for your daily life.",
+    "source": "f13a8b77"
+  },
+  "schreiben-b2-2-02/points/2/translation": {
+    "text": "Show understanding for the shop’s situation.",
+    "source": "60aad671"
+  },
+  "schreiben-b2-2-02/points/3/translation": {
+    "text": "Make a suggestion for the next rota.",
+    "source": "71bdacbb"
+  },
+  "schreiben-b2-2-02/choices/0/explanation": {
+    "text": "[[Mir ist bewusst, dass …]] means “I am aware that” and softens the complaint before the request.",
+    "source": "e430b221"
+  },
+  "schreiben-b2-2-02/choices/0/prompt": {
+    "text": "Which sentence shows understanding for the manager’s situation?",
+    "source": "41c9d5a4"
+  },
+  "schreiben-b2-2-02/gaps/0/explanation": {
+    "text": "Present passive: [[das Programm wird benutzt]], singular.",
+    "source": "fff6dbb2"
+  },
+  "schreiben-b2-2-02/gaps/1/explanation": {
+    "text": "[[sich gewöhnen an]] with [[muss]]: the infinitive without [[zu]].",
+    "source": "f88b1c65"
+  },
+  "schreiben-b2-2-02/gaps/2/explanation": {
+    "text": "[[eventuell]] means “possibly” and makes the suggestion more polite. [[kaum]] almost negates it.",
+    "source": "1eb04d6a"
+  }
+}

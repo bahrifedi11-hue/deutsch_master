@@ -1,0 +1,46 @@
+{
+  "schreiben-c1-2-02/title": {
+    "text": "Proposition au gestionnaire de l’immeuble",
+    "source": "f0885151"
+  },
+  "schreiben-c1-2-02/situation": {
+    "text": "Dans la cage d’escalier de votre immeuble, il y a de plus en plus de vélos et de poussettes. Écrivez à la responsable de la gestion, Mme [[Mertens]].",
+    "source": "8908aaff"
+  },
+  "schreiben-c1-2-02/points/0/translation": {
+    "text": "Indiquez poliment le motif de votre lettre.",
+    "source": "a306fca4"
+  },
+  "schreiben-c1-2-02/points/1/translation": {
+    "text": "Décrivez les dangers qui en résultent.",
+    "source": "fad06ff3"
+  },
+  "schreiben-c1-2-02/points/2/translation": {
+    "text": "Montrez de la compréhension pour les voisins.",
+    "source": "2cb97c78"
+  },
+  "schreiben-c1-2-02/points/3/translation": {
+    "text": "Faites une proposition concrète.",
+    "source": "8520eaa1"
+  },
+  "schreiben-c1-2-02/choices/0/explanation": {
+    "text": "[[Es wäre zu überlegen, ob …]] = on pourrait réfléchir à… : [[Konjunktiv II]] avec [[zu + Infinitiv]].",
+    "source": "8472db75"
+  },
+  "schreiben-c1-2-02/choices/0/prompt": {
+    "text": "Quelle phrase fait une proposition avec tact ?",
+    "source": "94ac3bfc"
+  },
+  "schreiben-c1-2-02/gaps/0/explanation": {
+    "text": "[[sich einigen auf]] : [[haben sich darauf geeinigt]] ; [[vereinbaren]] s’emploie sans [[sich]].",
+    "source": "37b9ecf3"
+  },
+  "schreiben-c1-2-02/gaps/1/explanation": {
+    "text": "[[zur Verfügung stellen]] = mettre à disposition, avec le verbe [[stellen]].",
+    "source": "96b39049"
+  },
+  "schreiben-c1-2-02/gaps/2/explanation": {
+    "text": "[[es begrüßen, wenn]] = se réjouir que ; après [[würden]] vient l’infinitif.",
+    "source": "f832a477"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schreiben-a1-1-03/title": {
+    "text": "Réserver une chambre",
+    "source": "7b732424"
+  },
+  "schreiben-a1-1-03/situation": {
+    "text": "Votre collègue [[Sara Winter]] va à [[Bremen]] avec son mari. Ils arrivent le vendredi 6 juin et restent deux nuits. Ils veulent une chambre double avec salle de bains. Mme [[Winter]] vient en voiture et a besoin d’une place de parking. Ils veulent prendre le petit-déjeuner à l’hôtel. Le soir, ils mangent en ville. Aidez Mme [[Winter]] et écrivez les cinq informations manquantes dans le formulaire.",
+    "source": "2431a97e"
+  },
+  "schreiben-a1-1-03/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-03/fields/1/label": {
+    "text": "Arrivée",
+    "source": "1f2f8117"
+  },
+  "schreiben-a1-1-03/fields/1/explanation": {
+    "text": "[[ankommen]] veut dire arriver ; le nom est [[die Ankunft]].",
+    "source": "9cb8cf39"
+  },
+  "schreiben-a1-1-03/fields/2/label": {
+    "text": "Départ",
+    "source": "8c540de9"
+  },
+  "schreiben-a1-1-03/fields/2/explanation": {
+    "text": "Deux nuits après le 6 juin : départ le 8 juin.",
+    "source": "79ae2833"
+  },
+  "schreiben-a1-1-03/fields/3/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-03/fields/3/explanation": {
+    "text": "[[mit ihrem Mann]] : elle et son mari, donc deux personnes.",
+    "source": "7018f309"
+  },
+  "schreiben-a1-1-03/fields/4/label": {
+    "text": "Chambre (simple / double)",
+    "source": "0328edd3"
+  },
+  "schreiben-a1-1-03/fields/4/explanation": {
+    "text": "[[doppelt]] veut dire double : [[das Doppelzimmer]] est pour deux personnes, [[das Einzelzimmer]] pour une.",
+    "source": "c72b2a1c"
+  },
+  "schreiben-a1-1-03/fields/5/label": {
+    "text": "Place de parking",
+    "source": "bc38539a"
+  },
+  "schreiben-a1-1-03/fields/6/label": {
+    "text": "Petit-déjeuner (oui / non)",
+    "source": "d778e368"
+  },
+  "schreiben-a1-1-03/fields/6/explanation": {
+    "text": "[[Sie möchten im Hotel frühstücken]] : ils veulent le petit-déjeuner ; seul le dîner est hors de l’hôtel.",
+    "source": "df465b72"
+  },
+  "schreiben-a1-1-03/choices/0/explanation": {
+    "text": "[[die Abreise]] est le départ : la réponse est une date.",
+    "source": "8dc343e0"
+  },
+  "schreiben-a1-1-03/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Abreise]] ?",
+    "source": "3d2f8a89"
+  },
+  "schreiben-a1-1-03/choices/1/explanation": {
+    "text": "[[PLZ]] est l’abréviation de [[Postleitzahl]] : cinq chiffres avant le nom de la ville.",
+    "source": "186d4c58"
+  },
+  "schreiben-a1-1-03/choices/1/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[PLZ, Ort]] ?",
+    "source": "1c0a5fb3"
+  }
+}
