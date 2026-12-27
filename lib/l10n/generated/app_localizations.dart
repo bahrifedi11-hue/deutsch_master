@@ -4655,7 +4655,7 @@ abstract class AppLocalizations {
   /// No description provided for @plusTileBody.
   ///
   /// In ar, this message translates to:
-  /// **'المزيد من التصحيح والمحادثة مع الذكاء الاصطناعي.'**
+  /// **'كل المستويات من ⁨A1⁩ إلى ⁨C1⁩.'**
   String get plusTileBody;
 
   /// No description provided for @plusActive.
@@ -4673,32 +4673,62 @@ abstract class AppLocalizations {
   /// No description provided for @plusHeadline.
   ///
   /// In ar, this message translates to:
-  /// **'تدرّب أكثر كل يوم'**
+  /// **'واصل من ⁨A1⁩ إلى ⁨C1⁩'**
   String get plusHeadline;
+
+  /// No description provided for @plusBenefitLessons.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل دروس المستويات من ⁨A1⁩ إلى ⁨C1⁩ وامتحاناتها'**
+  String get plusBenefitLessons;
+
+  /// No description provided for @plusBenefitPractice.
+  ///
+  /// In ar, this message translates to:
+  /// **'القراءة والمحادثة ومراجعة الكلمات والمعارك في هذه المستويات'**
+  String get plusBenefitPractice;
 
   /// No description provided for @plusBenefitCorrection.
   ///
   /// In ar, this message translates to:
-  /// **'تصحيح جمل أكثر في اليوم، مع شرح الأخطاء'**
+  /// **'تصحيح جملك بالذكاء الاصطناعي مع شرح الأخطاء (يحتاج حساباً مجانياً)'**
   String get plusBenefitCorrection;
 
   /// No description provided for @plusBenefitPartner.
   ///
   /// In ar, this message translates to:
-  /// **'رسائل أكثر مع شريك المحادثة'**
+  /// **'شريك محادثة بالذكاء الاصطناعي، من 18 سنة (يحتاج حساباً مجانياً)'**
   String get plusBenefitPartner;
 
   /// No description provided for @plusBenefitPronunciation.
   ///
   /// In ar, this message translates to:
-  /// **'تقييم أكثر للنطق عبر الإنترنت'**
+  /// **'تقييم النطق عبر الإنترنت إذا لم يعمل التعرّف على الكلام في هاتفك (يحتاج حساباً مجانياً)'**
   String get plusBenefitPronunciation;
 
   /// No description provided for @plusFreeStays.
   ///
   /// In ar, this message translates to:
-  /// **'بلا اشتراك تبقى الدروس والامتحانات والقراءة والمراجعة والمعارك مجانية.'**
+  /// **'بلا اشتراك يبقى المستوى ⁨A0⁩ مجانياً كاملاً، ويبقى تقدّمك محفوظاً في كل المستويات.'**
   String get plusFreeStays;
+
+  /// No description provided for @plusLevelNeeded.
+  ///
+  /// In ar, this message translates to:
+  /// **'المستوى {level} بالاشتراك.'**
+  String plusLevelNeeded(String level);
+
+  /// No description provided for @plusAiNeeded.
+  ///
+  /// In ar, this message translates to:
+  /// **'الذكاء الاصطناعي بالاشتراك.'**
+  String get plusAiNeeded;
+
+  /// No description provided for @plusSee.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض الاشتراك'**
+  String get plusSee;
 
   /// No description provided for @plusMonthly.
   ///

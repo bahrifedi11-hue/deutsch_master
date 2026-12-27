@@ -2629,14 +2629,26 @@
   "aiProblemOffline": "لم يصل الجواب. تحقّق من الاتصال وأعد المحاولة.",
   "aiProblemUnknown": "حدث خطأ. حاول لاحقاً.",
   "plusName": "الاشتراك",
-  "plusTileBody": "المزيد من التصحيح والمحادثة مع الذكاء الاصطناعي.",
+  "plusTileBody": "كل المستويات من ⁨A1⁩ إلى ⁨C1⁩.",
   "plusActive": "اشتراكك فعّال.",
   "plusActiveManage": "اشتراكك فعّال. يمكنك إدارته أو إلغاؤه من Google Play.",
-  "plusHeadline": "تدرّب أكثر كل يوم",
-  "plusBenefitCorrection": "تصحيح جمل أكثر في اليوم، مع شرح الأخطاء",
-  "plusBenefitPartner": "رسائل أكثر مع شريك المحادثة",
-  "plusBenefitPronunciation": "تقييم أكثر للنطق عبر الإنترنت",
-  "plusFreeStays": "بلا اشتراك تبقى الدروس والامتحانات والقراءة والمراجعة والمعارك مجانية.",
+  "plusHeadline": "واصل من ⁨A1⁩ إلى ⁨C1⁩",
+  "plusBenefitLessons": "كل دروس المستويات من ⁨A1⁩ إلى ⁨C1⁩ وامتحاناتها",
+  "plusBenefitPractice": "القراءة والمحادثة ومراجعة الكلمات والمعارك في هذه المستويات",
+  "plusBenefitCorrection": "تصحيح جملك بالذكاء الاصطناعي مع شرح الأخطاء (يحتاج حساباً مجانياً)",
+  "plusBenefitPartner": "شريك محادثة بالذكاء الاصطناعي، من 18 سنة (يحتاج حساباً مجانياً)",
+  "plusBenefitPronunciation": "تقييم النطق عبر الإنترنت إذا لم يعمل التعرّف على الكلام في هاتفك (يحتاج حساباً مجانياً)",
+  "plusFreeStays": "بلا اشتراك يبقى المستوى ⁨A0⁩ مجانياً كاملاً، ويبقى تقدّمك محفوظاً في كل المستويات.",
+  "plusLevelNeeded": "المستوى {level} بالاشتراك.",
+  "@plusLevelNeeded": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "plusAiNeeded": "الذكاء الاصطناعي بالاشتراك.",
+  "plusSee": "عرض الاشتراك",
   "plusMonthly": "شهري",
   "plusYearly": "سنوي",
   "plusPerMonth": "⁨{price}⁩ كل شهر",

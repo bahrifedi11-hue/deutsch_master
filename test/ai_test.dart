@@ -17,6 +17,7 @@ import 'package:deutsch_master/services/auth_service.dart';
 import 'package:deutsch_master/services/functions_ai.dart';
 import 'package:deutsch_master/services/speech_recognizer.dart';
 import 'package:deutsch_master/services/voice_recorder.dart';
+import 'package:deutsch_master/state/account_controller.dart';
 import 'package:deutsch_master/state/ai_controller.dart';
 import 'package:deutsch_master/widgets/app_nav_bar.dart';
 import 'package:deutsch_master/widgets/pronunciation_sheet.dart';
@@ -147,6 +148,11 @@ void main() {
     expect(card, findsOneWidget);
   }
 
+  // الشاشات الكل تتجرّب؛ النسخة اللي تتنشر تبدا بالتصحيح وحدو (تحت).
+  final shipped = AppFeatures.aiFeatures;
+  setUp(() => AppFeatures.aiFeatures = AiFeature.values.toSet());
+  tearDown(() => AppFeatures.aiFeatures = shipped);
+
   setUpAll(() async {
     final loader = FontLoader('Tajawal');
     for (final f in Directory('assets/fonts').listSync().whereType<File>()) {
@@ -158,6 +164,51 @@ void main() {
 
   test('المفتاح مطفي في النسخة اللي تتنشر', () {
     expect(AppFeatures.ai, isFalse);
+    expect(shipped, {AiFeature.sentence});
+  });
+
+  testWidgets('نبداو بالتصحيح وحدو: لا شريك ولا نطق', (tester) async {
+    AppFeatures.aiFeatures = shipped;
+    useFakeRecognizer().status = SpeechStatus.noService;
+    final backend = FakeAi();
+    await pumpApp(
+      tester,
+      {
+        'placement.level': 'A1',
+        'ai.consent': jsonEncode({
+          'uid': 'u1',
+          'features': ['sentence', 'conversation'],
+        }),
+      },
+      true,
+      FakeAuth(user: _user),
+      null,
+      null,
+      null,
+      backend,
+    );
+    await openLearn(tester);
+    expect(find.byKey(const ValueKey('ai-correction')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ai-partner')), findsNothing);
+    final context = tester.element(find.byType(AppNavBar));
+    final ai = AccountScope.maybeOf(context)!.ai!;
+    await expectLater(
+      ai.say(
+        topicId: 'conv-family',
+        level: 'A1',
+        message: 'Hallo',
+        turns: const [],
+        language: 'ar',
+      ),
+      throwsA(
+        isA<AiFailure>().having((e) => e.problem, 'problem', AiProblem.off),
+      ),
+    );
+    expect(backend.calls, isEmpty);
+    PronunciationSheet.showSentence(context, 'Hallo').ignore();
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('ai-agree')), findsNothing);
+    expect(find.byKey(const ValueKey('ai-pronunciation')), findsNothing);
   });
 
   test('مواقف الخادم هي مواضيع المحادثة', () {

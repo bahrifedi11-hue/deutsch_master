@@ -13,10 +13,10 @@ class PlanOffer {
   final String id;
   final PlanPeriod period;
 
-  /// كيف يتعرض («6,99 €»).
+  /// كيف يتعرض («12,99 €»).
   final String price;
 
-  /// بالملايين (6.99 = 6990000)، باش نحسبو التوفير برك.
+  /// بالملايين (12.99 = 12990000)، باش نحسبو التوفير برك.
   final int priceMicros;
 }
 
@@ -47,6 +47,8 @@ abstract interface class SubscriptionService {
   /// يتبعث كي يتبدّل الاشتراك (تجديد، انتهاء، شراء على هاتف آخر).
   Stream<bool> get changes;
 
+  /// لازم يجاوب من الذاكرة كي ما فماش إنترنت: false يسكّر المستويات من A1
+  /// على طالب خلّص.
   Future<bool> isActive();
 
   /// فارغة كان المتجر ما يخدمش.

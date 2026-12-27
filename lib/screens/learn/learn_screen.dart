@@ -10,6 +10,7 @@ import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
 import '../../state/account_controller.dart';
 import '../../state/progress_controller.dart';
+import '../../state/subscription_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
@@ -24,6 +25,7 @@ import '../conversation/conversation_list_screen.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
 import '../reading/reading_list_screen.dart';
+import '../subscription/plus_gate.dart';
 import '../vocabulary/vocabulary_screen.dart';
 
 /// تبويب «تعلّم»: المستويات المفتوحة بدروسها ومفرداتها وامتحاناتها
@@ -184,6 +186,13 @@ class _UnlockedLevel extends StatelessWidget {
           ),
         ],
         const SizedBox(height: 16),
+        if (!SubscriptionScope.isLevelOpen(context, level.code)) ...[
+          PlusNeededCard.level(
+            level.code,
+            key: ValueKey('plus-needed-${level.code}'),
+          ),
+          const SizedBox(height: 12),
+        ],
         if (lessons.isEmpty)
           AppCard(
             tone: CardTone.red,

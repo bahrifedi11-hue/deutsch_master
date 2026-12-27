@@ -1,3 +1,5 @@
+import 'services/ai_backend.dart';
+
 /// ميزات مكتوبة وما تتفتحش للطلبة بعد. المفتاح المطفي ما يورّي حتى حاجة:
 /// لا بطاقة، لا زرّ، لا طلب للشبكة. التستات تنجم تشعلها (وترجّعها).
 ///
@@ -7,7 +9,12 @@ abstract final class AppFeatures {
   /// في `functions/` منشورة (Blaze، المفاتيح، App Check).
   static bool ai = false;
 
-  /// الاشتراك وشاشتو. مطفي = الطلبة الكل عندهم كل شي مجاناً. يحتاج متجر
+  /// شنوّة يظهر كي [ai] مشعول. نبداو بالتصحيح وحدو؛ النطق بعد تجربة الـ50
+  /// تسجيل. الخادم عندو مفاتيحو وحدو (`config/ai`).
+  static Set<AiFeature> aiFeatures = {AiFeature.sentence};
+
+  /// الاشتراك وشاشتو. مطفي = الطلبة الكل عندهم كل شي مجاناً. مشعول =
+  /// A0 مجاني، ومن A1 لـC1 والذكاء الاصطناعي بالاشتراك. يحتاج متجر
   /// حقيقي بلاصة `NoSubscriptions` (`docs/subscription_plan.md`).
   static bool subscription = false;
 }

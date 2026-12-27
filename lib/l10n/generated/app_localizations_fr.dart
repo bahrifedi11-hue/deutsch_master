@@ -3038,8 +3038,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get plusName => 'Abonnement';
 
   @override
-  String get plusTileBody =>
-      'Plus de corrections et de conversation avec l’intelligence artificielle.';
+  String get plusTileBody => 'Tous les niveaux, de A1 à C1.';
 
   @override
   String get plusActive => 'Ton abonnement est actif.';
@@ -3049,23 +3048,43 @@ class AppLocalizationsFr extends AppLocalizations {
       'Ton abonnement est actif. Tu peux le gérer ou l’annuler dans Google Play.';
 
   @override
-  String get plusHeadline => 'Entraîne-toi plus chaque jour';
+  String get plusHeadline => 'Continue de A1 à C1';
+
+  @override
+  String get plusBenefitLessons =>
+      'Toutes les leçons et tous les examens, de A1 à C1';
+
+  @override
+  String get plusBenefitPractice =>
+      'La lecture, la conversation, la révision des mots et les duels de ces niveaux';
 
   @override
   String get plusBenefitCorrection =>
-      'Plus de phrases corrigées par jour, avec l’explication des fautes';
+      'La correction de tes phrases par l’intelligence artificielle, avec l’explication des fautes (compte gratuit nécessaire)';
 
   @override
   String get plusBenefitPartner =>
-      'Plus de messages avec le partenaire de conversation';
+      'Un partenaire de conversation par intelligence artificielle, dès 18 ans (compte gratuit nécessaire)';
 
   @override
   String get plusBenefitPronunciation =>
-      'Plus d’évaluations de ta prononciation en ligne';
+      'L’évaluation de ta prononciation en ligne si la reconnaissance vocale de ton téléphone ne marche pas (compte gratuit nécessaire)';
 
   @override
   String get plusFreeStays =>
-      'Sans abonnement, les leçons, les examens, la lecture, la révision et les duels restent gratuits.';
+      'Sans abonnement, le niveau A0 reste entièrement gratuit et ta progression est conservée à tous les niveaux.';
+
+  @override
+  String plusLevelNeeded(String level) {
+    return 'Le niveau $level fait partie de l’abonnement.';
+  }
+
+  @override
+  String get plusAiNeeded =>
+      'L’intelligence artificielle fait partie de l’abonnement.';
+
+  @override
+  String get plusSee => 'Voir l’abonnement';
 
   @override
   String get plusMonthly => 'Mensuel';

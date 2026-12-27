@@ -3073,7 +3073,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get plusName => 'الاشتراك';
 
   @override
-  String get plusTileBody => 'المزيد من التصحيح والمحادثة مع الذكاء الاصطناعي.';
+  String get plusTileBody => 'كل المستويات من ⁨A1⁩ إلى ⁨C1⁩.';
 
   @override
   String get plusActive => 'اشتراكك فعّال.';
@@ -3083,20 +3083,42 @@ class AppLocalizationsAr extends AppLocalizations {
       'اشتراكك فعّال. يمكنك إدارته أو إلغاؤه من Google Play.';
 
   @override
-  String get plusHeadline => 'تدرّب أكثر كل يوم';
+  String get plusHeadline => 'واصل من ⁨A1⁩ إلى ⁨C1⁩';
 
   @override
-  String get plusBenefitCorrection => 'تصحيح جمل أكثر في اليوم، مع شرح الأخطاء';
+  String get plusBenefitLessons =>
+      'كل دروس المستويات من ⁨A1⁩ إلى ⁨C1⁩ وامتحاناتها';
 
   @override
-  String get plusBenefitPartner => 'رسائل أكثر مع شريك المحادثة';
+  String get plusBenefitPractice =>
+      'القراءة والمحادثة ومراجعة الكلمات والمعارك في هذه المستويات';
 
   @override
-  String get plusBenefitPronunciation => 'تقييم أكثر للنطق عبر الإنترنت';
+  String get plusBenefitCorrection =>
+      'تصحيح جملك بالذكاء الاصطناعي مع شرح الأخطاء (يحتاج حساباً مجانياً)';
+
+  @override
+  String get plusBenefitPartner =>
+      'شريك محادثة بالذكاء الاصطناعي، من 18 سنة (يحتاج حساباً مجانياً)';
+
+  @override
+  String get plusBenefitPronunciation =>
+      'تقييم النطق عبر الإنترنت إذا لم يعمل التعرّف على الكلام في هاتفك (يحتاج حساباً مجانياً)';
 
   @override
   String get plusFreeStays =>
-      'بلا اشتراك تبقى الدروس والامتحانات والقراءة والمراجعة والمعارك مجانية.';
+      'بلا اشتراك يبقى المستوى ⁨A0⁩ مجانياً كاملاً، ويبقى تقدّمك محفوظاً في كل المستويات.';
+
+  @override
+  String plusLevelNeeded(String level) {
+    return 'المستوى $level بالاشتراك.';
+  }
+
+  @override
+  String get plusAiNeeded => 'الذكاء الاصطناعي بالاشتراك.';
+
+  @override
+  String get plusSee => 'عرض الاشتراك';
 
   @override
   String get plusMonthly => 'شهري';

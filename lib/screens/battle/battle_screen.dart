@@ -18,6 +18,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/step_layout.dart';
 import '../challenge/challenge_play.dart';
+import '../subscription/plus_gate.dart';
 import 'battles_screen.dart';
 
 typedef BattleStatus = ({
@@ -90,12 +91,13 @@ class BattleScreen extends StatefulWidget {
 
   final String battleId;
 
-  static Future<void> open(BuildContext context, String battleId) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(
-          builder: (_) => BattleScreen(battleId: battleId),
-        ),
-      );
+  static Future<void> open(BuildContext context, String battleId) async {
+    // المعارك الكل من A1 لفوق: حتى وحدة ما هي مجانية.
+    if (!ensurePlus(context, challengeLevels.first)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => BattleScreen(battleId: battleId)),
+    );
+  }
 
   @override
   State<BattleScreen> createState() => _BattleScreenState();

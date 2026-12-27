@@ -7,6 +7,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
+import '../subscription/plus_gate.dart';
 import 'reading_screen.dart';
 
 /// نصوص القراءة في مستوى، من الأسهل للأصعب. النص يتفتح بعد الدرس متاعو.
@@ -15,12 +16,12 @@ class ReadingListScreen extends StatelessWidget {
 
   final LevelDefinition level;
 
-  static Future<void> open(BuildContext context, LevelDefinition level) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(
-          builder: (_) => ReadingListScreen(level: level),
-        ),
-      );
+  static Future<void> open(BuildContext context, LevelDefinition level) async {
+    if (!ensurePlus(context, level.code)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => ReadingListScreen(level: level)),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {

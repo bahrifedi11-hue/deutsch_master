@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../models/conversation.dart';
+import '../../services/ai_backend.dart';
 import '../../state/account_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
@@ -17,21 +18,23 @@ class AiLearnTiles extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (AccountScope.maybeOf(context)?.ai == null) {
-      return const SizedBox.shrink();
-    }
+    final ai = AccountScope.maybeOf(context)?.ai;
+    if (ai == null) return const SizedBox.shrink();
     final l10n = context.l10n;
     return Column(
       children: [
-        _Tile(
-          key: const ValueKey('ai-correction'),
-          icon: Icons.spellcheck,
-          title: l10n.aiCorrectionTitle,
-          body: l10n.aiCorrectionBody,
-          onTap: () => AiCorrectionScreen.open(context),
-        ),
-        const SizedBox(height: 12),
-        if (conversationLevels.contains(levelCode)) ...[
+        if (ai.offers(AiFeature.sentence)) ...[
+          _Tile(
+            key: const ValueKey('ai-correction'),
+            icon: Icons.spellcheck,
+            title: l10n.aiCorrectionTitle,
+            body: l10n.aiCorrectionBody,
+            onTap: () => AiCorrectionScreen.open(context),
+          ),
+          const SizedBox(height: 12),
+        ],
+        if (ai.offers(AiFeature.conversation) &&
+            conversationLevels.contains(levelCode)) ...[
           _Tile(
             key: const ValueKey('ai-partner'),
             icon: Icons.forum_outlined,

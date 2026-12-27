@@ -4,9 +4,21 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:deutsch_master/app_features.dart';
+import 'package:deutsch_master/data/course.dart';
+import 'package:deutsch_master/data/exams/exam_catalog.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
+import 'package:deutsch_master/screens/ai/ai_correction_screen.dart';
+import 'package:deutsch_master/screens/battle/battles_screen.dart';
+import 'package:deutsch_master/screens/challenge/challenge_screen.dart';
+import 'package:deutsch_master/screens/conversation/conversation_list_screen.dart';
+import 'package:deutsch_master/screens/exams/exam_screen.dart';
+import 'package:deutsch_master/screens/lesson/lesson_screen.dart';
+import 'package:deutsch_master/screens/reading/reading_list_screen.dart';
 import 'package:deutsch_master/screens/subscription/paywall_screen.dart';
+import 'package:deutsch_master/screens/vocabulary/review_screen.dart';
+import 'package:deutsch_master/screens/vocabulary/vocabulary_screen.dart';
+import 'package:deutsch_master/services/auth_service.dart';
 import 'package:deutsch_master/services/subscription_service.dart';
 import 'package:deutsch_master/state/subscription_controller.dart';
 import 'package:deutsch_master/widgets/app_nav_bar.dart';
@@ -15,19 +27,20 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'ai_test.dart' show FakeAi;
 import 'helpers.dart';
 
 const _month = PlanOffer(
   id: 'm',
   period: PlanPeriod.monthly,
-  price: '6,99 €',
-  priceMicros: 6990000,
+  price: '12,99 €',
+  priceMicros: 12990000,
 );
 const _year = PlanOffer(
   id: 'y',
   period: PlanPeriod.yearly,
-  price: '39,99 €',
-  priceMicros: 39990000,
+  price: '79,99 €',
+  priceMicros: 79990000,
 );
 
 class FakeStore implements SubscriptionService {
@@ -76,7 +89,25 @@ void main() {
   });
 
   test('التوفير السنوي', () {
-    expect(yearlySaving(const [_month, _year]), 52);
+    expect(yearlySaving(const [_month, _year]), 48);
+    // تونس: 39 و239 د.ت.
+    expect(
+      yearlySaving(const [
+        PlanOffer(
+          id: 'm',
+          period: PlanPeriod.monthly,
+          price: '',
+          priceMicros: 39000000,
+        ),
+        PlanOffer(
+          id: 'y',
+          period: PlanPeriod.yearly,
+          price: '',
+          priceMicros: 239000000,
+        ),
+      ]),
+      48,
+    );
     expect(yearlySaving(const [_month]), isNull);
     expect(
       yearlySaving(const [
@@ -85,7 +116,7 @@ void main() {
           id: 'y',
           period: PlanPeriod.yearly,
           price: '',
-          priceMicros: 6990000 * 12,
+          priceMicros: 12990000 * 12,
         ),
       ]),
       isNull,
@@ -128,6 +159,9 @@ void main() {
     final context = tester.element(find.byType(AppNavBar));
     expect(SubscriptionScope.maybeOf(context), isNull);
     expect(SubscriptionScope.hasPlus(context), isTrue);
+    for (final level in Course.levels) {
+      expect(SubscriptionScope.isLevelOpen(context, level.code), isTrue);
+    }
     await tester.tap(find.byIcon(Icons.person_outline).last);
     await tester.pumpAndSettle();
     await scrollTo(tester, find.byKey(const ValueKey('about-tile')));
@@ -178,6 +212,9 @@ void main() {
       check('tile');
       await tapVisible(tester, _key('subscription-tile'));
       check('top');
+      expect(find.text(l10n.plusBenefitLessons), findsOneWidget);
+      // بلا ذكاء اصطناعي: ما نبيعوهش.
+      expect(find.text(l10n.plusBenefitCorrection), findsNothing);
 
       final list = find.descendant(
         of: find.byType(PaywallScreen),
@@ -190,10 +227,10 @@ void main() {
       }
 
       await to('plus-yearly');
-      expect(find.text(l10n.plusSaving(52)), findsOneWidget);
+      expect(find.text(l10n.plusSaving(48)), findsOneWidget);
       // السعر والتجديد مكتوبين للخطة المختارة، قبل الشراء.
       await to('plus-terms');
-      expect(find.text(l10n.plusTermsYearly('39,99 €')), findsOneWidget);
+      expect(find.text(l10n.plusTermsYearly('79,99 €')), findsOneWidget);
       await to('plus-free');
       await tapVisible(tester, _key('plus-restore'));
       check('nothing to restore');
@@ -208,6 +245,124 @@ void main() {
       expect(_key('plus-buy'), findsNothing);
     });
   }
+
+  testWidgets('بلا اشتراك: A0 برك مفتوح، والباقي يحلّ شاشة الاشتراك', (
+    tester,
+  ) async {
+    final store = FakeStore();
+    final progress = await pumpApp(
+      tester,
+      {'placement.level': 'A1'},
+      true,
+      null,
+      null,
+      null,
+      null,
+      null,
+      store,
+    );
+    // بطاقة المتابعة تقولها قبل الضغط.
+    await tapVisible(tester, find.text(arL10n.plusSee));
+    expect(find.byType(PaywallScreen), findsOneWidget);
+    expect(find.byType(LessonScreen), findsNothing);
+
+    final context = tester.element(find.byType(AppNavBar, skipOffstage: false));
+    final nav = Navigator.of(context);
+    Future<void> back() async {
+      nav.popUntil((r) => r.isFirst);
+      await tester.pumpAndSettle();
+    }
+
+    LevelDefinition level(String code) =>
+        progress.levelDefinitions.firstWhere((l) => l.code == code);
+    await back();
+    final opens = <String, void Function(String code)>{
+      'lesson': (c) => LessonScreen.open(context, level(c).lessons.first),
+      'exam': (c) => ExamScreen.open(context, level(c).levelExams.first),
+      'words': (c) => VocabularyScreen.open(context, level(c)),
+      'review': (c) => ReviewScreen.open(context, level(c)),
+      'readings': (c) => ReadingListScreen.open(context, level(c)),
+      'conversation': (c) => ConversationListScreen.open(context, c),
+      'challenge': (c) => ChallengeScreen.open(context, c),
+      'battles': (c) => BattlesScreen.open(context, c),
+    };
+    for (final MapEntry(key: name, value: open) in opens.entries) {
+      for (final code in ['A1', 'C1']) {
+        open(code);
+        await tester.pumpAndSettle();
+        expect(
+          find.byType(PaywallScreen),
+          findsOneWidget,
+          reason: '$name $code',
+        );
+        await back();
+      }
+    }
+    ExamScreen.open(context, ExamCatalog.all.first).ignore();
+    await tester.pumpAndSettle();
+    expect(find.byType(PaywallScreen), findsOneWidget);
+    await back();
+    for (final name in ['lesson', 'exam', 'words', 'review', 'readings']) {
+      opens[name]!('A0');
+      await tester.pumpAndSettle();
+      expect(find.byType(PaywallScreen), findsNothing, reason: name);
+      expect(nav.canPop(), isTrue, reason: name);
+      await back();
+    }
+
+    await tester.tap(find.byIcon(Icons.menu_book_outlined).last);
+    await tester.pumpAndSettle();
+    expect(_key('plus-needed-A0'), findsNothing);
+    final list = find.byType(Scrollable).hitTestable().first;
+    await tester.scrollUntilVisible(
+      _key('plus-needed-A1'),
+      300,
+      scrollable: list,
+    );
+    // الاشتراك يفتح في الحين، والانتهاء يسكّر.
+    store.push(true);
+    await tester.pumpAndSettle();
+    expect(_key('plus-needed-A1'), findsNothing);
+    LessonScreen.open(context, level('A1').lessons.first).ignore();
+    await tester.pumpAndSettle();
+    expect(find.byType(LessonScreen), findsOneWidget);
+    await back();
+    store.push(false);
+    await tester.pumpAndSettle();
+    expect(_key('plus-needed-A1'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('الذكاء الاصطناعي بالاشتراك، والشاشة تذكر التصحيح برك', (
+    tester,
+  ) async {
+    final store = FakeStore();
+    await pumpApp(
+      tester,
+      const {},
+      true,
+      FakeAuth(
+        user: const AuthUser(uid: 'u', email: 'a@b.de', emailVerified: true),
+      ),
+      null,
+      null,
+      null,
+      FakeAi(),
+      store,
+    );
+    final context = tester.element(find.byType(AppNavBar));
+    AiCorrectionScreen.open(context).ignore();
+    await tester.pumpAndSettle();
+    expect(_key('ai-consent-sentence'), findsNothing);
+    await tapVisible(tester, find.text(arL10n.plusSee));
+    expect(find.text(arL10n.plusBenefitCorrection), findsOneWidget);
+    expect(find.text(arL10n.plusBenefitPartner), findsNothing);
+    expect(find.text(arL10n.plusBenefitPronunciation), findsNothing);
+    await tapVisible(tester, _key('plus-buy'));
+    Navigator.of(tester.element(find.byType(PaywallScreen))).pop();
+    await tester.pumpAndSettle();
+    expect(_key('ai-consent-sentence'), findsOneWidget);
+  });
 
   testWidgets('المتجر ما يجاوبش: تنبيه وعاود', (tester) async {
     final store = FakeStore()..broken = true;

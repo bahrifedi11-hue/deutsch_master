@@ -7,6 +7,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/step_layout.dart';
 import '../lesson/exercise_view.dart';
+import '../subscription/plus_gate.dart';
 
 /// دفتر الأخطاء: الأسئلة اللي غلط فيها، حسب الدرس. السؤال يخرج بعد جوابين
 /// صحيحين في يومين مختلفين.
@@ -20,14 +21,15 @@ class MistakesScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
-    final mistakes = progress.mistakes;
+    final mistakes = openMistakes(context);
+    final closed = progress.mistakes.where((m) => !mistakes.contains(m));
     final byLesson = <String, List<Mistake>>{};
     for (final m in mistakes) {
       byLesson.putIfAbsent(m.lessonId, () => []).add(m);
     }
     return Scaffold(
       appBar: AppBar(title: Text(context.l10n.mistakesTitle)),
-      body: mistakes.isEmpty
+      body: mistakes.isEmpty && closed.isEmpty
           ? Center(
               child: Padding(
                 padding: const EdgeInsets.all(32),
@@ -50,18 +52,26 @@ class MistakesScreen extends StatelessWidget {
               children: [
                 Text(context.l10n.mistakesRule, style: textTheme.bodyMedium),
                 const SizedBox(height: 12),
-                FilledButton.icon(
-                  key: const ValueKey('mistakes-practice'),
-                  onPressed: () => Navigator.of(context).push(
-                    MaterialPageRoute<void>(
-                      builder: (_) => SecureScreen(
-                        child: _MistakesPractice(mistakes: mistakes),
+                if (closed.isNotEmpty) ...[
+                  PlusNeededCard.level(
+                    mistakeLevel(closed.first),
+                    key: const ValueKey('mistakes-closed'),
+                  ),
+                  const SizedBox(height: 12),
+                ],
+                if (mistakes.isNotEmpty)
+                  FilledButton.icon(
+                    key: const ValueKey('mistakes-practice'),
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => SecureScreen(
+                          child: _MistakesPractice(mistakes: mistakes),
+                        ),
                       ),
                     ),
+                    icon: const Icon(Icons.replay),
+                    label: Text(context.l10n.mistakesPractice(mistakes.length)),
                   ),
-                  icon: const Icon(Icons.replay),
-                  label: Text(context.l10n.mistakesPractice(mistakes.length)),
-                ),
                 const SizedBox(height: 16),
                 for (final e in byLesson.entries)
                   Card(

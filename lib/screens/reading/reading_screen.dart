@@ -18,6 +18,7 @@ import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/speech_problem.dart';
 import '../../widgets/step_layout.dart';
+import '../subscription/plus_gate.dart';
 
 enum _Step { read, quiz, aloud, result }
 
@@ -31,12 +32,14 @@ class ReadingScreen extends StatefulWidget {
   /// بلاصة شرح الأغلاط بالذكاء الاصطناعي (توّا ما فماش).
   static MistakeExplainer Function() createExplainer = NoMistakeExplainer.new;
 
-  static Future<void> open(BuildContext context, ReadingPassage passage) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(
-          builder: (_) => SecureScreen(child: ReadingScreen(passage: passage)),
-        ),
-      );
+  static Future<void> open(BuildContext context, ReadingPassage passage) async {
+    if (!ensurePlus(context, passage.levelCode)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => SecureScreen(child: ReadingScreen(passage: passage)),
+      ),
+    );
+  }
 
   @override
   State<ReadingScreen> createState() => _ReadingScreenState();

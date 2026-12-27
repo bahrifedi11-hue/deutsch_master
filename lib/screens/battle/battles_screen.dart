@@ -17,6 +17,7 @@ import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../account/account_screen.dart';
 import '../challenge/challenge_play.dart';
+import '../subscription/plus_gate.dart';
 import 'battle_screen.dart';
 
 /// «طالب 4821»، نفس الرقم في الترتيب. ما فماش أسماء يكتبها الطالب.
@@ -50,12 +51,14 @@ class BattlesScreen extends StatefulWidget {
 
   final String levelCode;
 
-  static Future<void> open(BuildContext context, String levelCode) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(
-          builder: (_) => BattlesScreen(levelCode: levelCode),
-        ),
-      );
+  static Future<void> open(BuildContext context, String levelCode) async {
+    if (!ensurePlus(context, levelCode)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => BattlesScreen(levelCode: levelCode),
+      ),
+    );
+  }
 
   @override
   State<BattlesScreen> createState() => _BattlesScreenState();

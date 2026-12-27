@@ -12,6 +12,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/step_layout.dart';
+import '../subscription/plus_gate.dart';
 import 'challenge_play.dart';
 
 /// «التحدّي ضدّ الوقت»: القواعد، ومن بعد 10 أسئلة بـ15 ثانية لكل واحد، ومن
@@ -25,12 +26,14 @@ class ChallengeScreen extends StatefulWidget {
   /// يختار المجموعة ويخلّط الخيارات (التستات تنجم تبدّلو).
   static Random Function() createRandom = Random.new;
 
-  static Future<void> open(BuildContext context, String levelCode) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(
-          builder: (_) => ChallengeScreen(levelCode: levelCode),
-        ),
-      );
+  static Future<void> open(BuildContext context, String levelCode) async {
+    if (!ensurePlus(context, levelCode)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => ChallengeScreen(levelCode: levelCode),
+      ),
+    );
+  }
 
   @override
   State<ChallengeScreen> createState() => _ChallengeScreenState();

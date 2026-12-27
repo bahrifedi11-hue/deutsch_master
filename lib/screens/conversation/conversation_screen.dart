@@ -12,6 +12,7 @@ import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/translation_gate.dart';
+import '../subscription/plus_gate.dart';
 import 'dialogue_view.dart';
 import 'question_view.dart';
 
@@ -34,6 +35,7 @@ class ConversationScreen extends StatefulWidget {
     ConversationTopic topic,
     String levelCode,
   ) async {
+    if (!ensurePlus(context, levelCode)) return;
     if (!ensureTranslated(context, topic.id)) return;
     await Navigator.of(context).push(
       MaterialPageRoute<void>(
@@ -49,6 +51,7 @@ class ConversationScreen extends StatefulWidget {
     ConversationTopic topic,
     String levelCode,
   ) {
+    if (!ensurePlus(context, levelCode)) return;
     if (!ensureTranslated(context, topic.id)) return;
     Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(
@@ -390,11 +393,8 @@ class _Finished extends StatelessWidget {
               StepButton(
                 key: const ValueKey('conversation-next-topic'),
                 label: l10n.conversationNext(next.title),
-                onPressed: () => ConversationScreen.replaceWith(
-                  context,
-                  next,
-                  levelCode,
-                ),
+                onPressed: () =>
+                    ConversationScreen.replaceWith(context, next, levelCode),
               ),
               const SizedBox(height: 8),
               TextButton(

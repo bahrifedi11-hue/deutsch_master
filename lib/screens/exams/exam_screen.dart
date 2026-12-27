@@ -12,6 +12,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/translation_gate.dart';
+import '../subscription/plus_gate.dart';
 import 'exam_result_view.dart';
 import 'exam_widgets.dart';
 
@@ -32,6 +33,11 @@ class ExamScreen extends StatefulWidget {
   /// يفتح [exam] بلغة الشرح (`ProgressController.localizedExam`)، كان
   /// مترجم (وإلا تنبيه، شوف [ensureTranslated]).
   static Future<void> open(BuildContext context, Exam exam) async {
+    final level = switch (exam) {
+      PracticeExam(:final levelCode) => levelCode,
+      LevelExam(:final levelCode) => levelCode,
+    };
+    if (!ensurePlus(context, level)) return;
     if (!ensureTranslated(context, exam.id)) return;
     final localized = ProgressScope.of(context).localizedExam(exam);
     await Navigator.of(context).push(

@@ -6,6 +6,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
+import '../subscription/plus_gate.dart';
 import 'conversation_screen.dart';
 
 /// أيقونة كل موضوع، حسب المعرّف.
@@ -31,12 +32,14 @@ class ConversationListScreen extends StatelessWidget {
 
   final String levelCode;
 
-  static Future<void> open(BuildContext context, String levelCode) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(
-          builder: (_) => ConversationListScreen(levelCode: levelCode),
-        ),
-      );
+  static Future<void> open(BuildContext context, String levelCode) async {
+    if (!ensurePlus(context, levelCode)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => ConversationListScreen(levelCode: levelCode),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {

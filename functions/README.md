@@ -26,13 +26,15 @@ npm run test:e2e         # الدوال كاملة في المحاكي، بذك�
 
 ```json
 {
-  "sentence":      { "enabled": true, "perDay": 20, "globalPerDay": 1000 },
+  "sentence":      { "enabled": true, "perDay": 20, "globalPerDay": 500 },
   "conversation":  { "enabled": false, "perDay": 30, "globalPerDay": 1000 },
   "pronunciation": { "enabled": false, "perDay": 30, "globalPerDay": 1000 },
   "perMinute": 6,
   "audioSecondsPerDay": 300
 }
 ```
+
+القرار (27 ديسمبر 2026): نبداو بالتصحيح وحدو. 500 جملة في اليوم للكل ≈ 5 دولارات في الشهر على الأكثر عند Anthropic (0.00034 للجملة)، تحت تنبيه الـ10 دولارات. ميزة تتشعل هنا ما تظهرش قبل ما تتزاد في `AppFeatures.aiFeatures` زادة.
 
 `enabled` ما هوش `true` بالضبط = مطفي. التبديل يخدم في الحين، بلا نشر.
 
@@ -45,3 +47,4 @@ npm run test:e2e         # الدوال كاملة في المحاكي، بذك�
 5. سياسة TTL على `expireAt` في `days` و`aiTotals` (تحتاج Blaze)، باش العدّادات القديمة تتحذف.
 6. حذف الحساب ما يمسّش `usage/{uid}` (فيه أرقام برك، وتتحذف بالـ TTL)؛ يتذكر في سياسة الخصوصية.
 7. `privacy_policy.md` و`data_safety.md`، ومن بعد `AppFeatures.ai = true`.
+8. **قبل تشغيل الاشتراك:** الخادم يلزمو يتثبّت من الاشتراك. توّا ما يسألش عليه: أيّ حساب مؤكَّد يستعمل حصّتو.

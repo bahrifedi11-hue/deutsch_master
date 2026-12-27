@@ -9,6 +9,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/translation_gate.dart';
+import '../subscription/plus_gate.dart';
 import 'quiz_screen.dart';
 import 'study_screen.dart';
 
@@ -26,6 +27,7 @@ class LessonScreen extends StatelessWidget {
   /// يفتح [lesson]، كان مترجم للغة الشرح (وإلا تنبيه، شوف
   /// [ensureTranslated]).
   static Future<void> open(BuildContext context, Lesson lesson) async {
+    if (!ensurePlus(context, lesson.levelCode)) return;
     if (!ensureTranslated(context, lesson.id)) return;
     await Navigator.of(context).push(
       MaterialPageRoute<void>(builder: (_) => LessonScreen(lesson: lesson)),
@@ -34,6 +36,7 @@ class LessonScreen extends StatelessWidget {
 
   /// يفتح [lesson] بلاصة الشاشة الحالية («الدرس التالي»).
   static void replaceWith(BuildContext context, Lesson lesson) {
+    if (!ensurePlus(context, lesson.levelCode)) return;
     if (!ensureTranslated(context, lesson.id)) return;
     Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(builder: (_) => LessonScreen(lesson: lesson)),

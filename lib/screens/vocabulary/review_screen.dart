@@ -11,6 +11,7 @@ import '../../widgets/speak_button.dart';
 import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/word_image.dart';
+import '../subscription/plus_gate.dart';
 
 /// المراجعة اليومية بالبطاقات: الكلمة بالألماني، ومن بعد قلب البطاقة
 /// (المعنى، الجمع، المثال)، والطالب يقول تذكّرها ولا لا.
@@ -19,10 +20,12 @@ class ReviewScreen extends StatefulWidget {
 
   final LevelDefinition level;
 
-  static Future<void> open(BuildContext context, LevelDefinition level) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(builder: (_) => ReviewScreen(level: level)),
-      );
+  static Future<void> open(BuildContext context, LevelDefinition level) async {
+    if (!ensurePlus(context, level.code)) return;
+    await Navigator.of(
+      context,
+    ).push(MaterialPageRoute<void>(builder: (_) => ReviewScreen(level: level)));
+  }
 
   @override
   State<ReviewScreen> createState() => _ReviewScreenState();

@@ -10,6 +10,7 @@ import '../../widgets/app_card.dart';
 
 import '../reading/reading_list_screen.dart';
 import '../vocabulary/review_screen.dart';
+import '../subscription/plus_gate.dart';
 import 'mistakes_screen.dart';
 
 String _shortDate(Day day) {
@@ -380,7 +381,7 @@ class MistakesTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final count = ProgressScope.of(context).mistakes.length;
+    final count = openMistakes(context).length;
     return AppCard(
       key: const ValueKey('mistakes-tile'),
       onTap: () => MistakesScreen.open(context),

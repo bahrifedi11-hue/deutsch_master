@@ -107,4 +107,10 @@ class SubscriptionScope extends InheritedNotifier<SubscriptionController> {
 
   /// الطالب عندو كل شي؟ بلا اشتراك في النسخة هذي: إيه، للكل.
   static bool hasPlus(BuildContext context) => maybeOf(context)?.active ?? true;
+
+  /// المستويات المجانية؛ الباقي (والذكاء الاصطناعي) بالاشتراك.
+  static const freeLevels = {'A0'};
+
+  static bool isLevelOpen(BuildContext context, String levelCode) =>
+      freeLevels.contains(levelCode) || hasPlus(context);
 }

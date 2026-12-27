@@ -14,6 +14,7 @@ import '../../widgets/speak_button.dart';
 import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/word_image.dart';
+import '../subscription/plus_gate.dart';
 import 'exercise_view.dart';
 
 sealed class _Step {
@@ -76,7 +77,8 @@ class StudyScreen extends StatefulWidget {
     Lesson lesson,
     LessonPart part, {
     bool replace = false,
-  }) {
+  }) async {
+    if (!ensurePlus(context, lesson.levelCode)) return;
     final exercises = LessonExercises.practice(lesson, part, context.l10n);
     final steps = <_Step>[
       if (part == LessonPart.grammar) ...[
@@ -91,7 +93,7 @@ class StudyScreen extends StatefulWidget {
           context.l10n.exerciseOf(i + 1, exercises.length),
         ),
     ];
-    return _open(
+    await _open(
       context,
       replace: replace,
       screen: StudyScreen._(
@@ -113,7 +115,8 @@ class StudyScreen extends StatefulWidget {
     Lesson lesson,
     LessonPart part, {
     bool replace = false,
-  }) {
+  }) async {
+    if (!ensurePlus(context, lesson.levelCode)) return;
     final topics = ProgressScope.of(context).track(lesson, part).weakTopics;
     final exercises = LessonExercises.support(
       lesson,
@@ -121,7 +124,7 @@ class StudyScreen extends StatefulWidget {
       topics,
       context.l10n,
     );
-    return _open(
+    await _open(
       context,
       replace: replace,
       screen: StudyScreen._(

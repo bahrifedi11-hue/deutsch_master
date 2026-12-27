@@ -19,6 +19,7 @@ class ContinueCard extends StatelessWidget {
     required this.next,
     this.pendingExam,
     this.translated = true,
+    this.needsPlus = false,
     this.onContinue,
   });
 
@@ -28,6 +29,9 @@ class ContinueCard extends StatelessWidget {
   /// الدرس [next] (ولا [pendingExam]) مترجم للغة الشرح. وإلا البطاقة تقول
   /// «قيد الترجمة» بلا زرّ.
   final bool translated;
+
+  /// المستوى يحتاج الاشتراك: الزرّ يقولها قبل الضغط.
+  final bool needsPlus;
 
   /// يحلّ الدرس [next]، ولا الامتحان [pendingExam] كان ما فماش درس.
   final VoidCallback? onContinue;
@@ -85,7 +89,7 @@ class ContinueCard extends StatelessWidget {
             const SizedBox(height: 16),
             if (translated)
               _ActionButton(
-                label: l10n.continueStartExam,
+                label: needsPlus ? l10n.plusSee : l10n.continueStartExam,
                 onPressed: onContinue,
               )
             else
@@ -127,7 +131,10 @@ class ContinueCard extends StatelessWidget {
             if (!translated)
               const _InTranslation()
             else if (next.availableToday)
-              _ActionButton(label: l10n.continueAction, onPressed: onContinue)
+              _ActionButton(
+                label: needsPlus ? l10n.plusSee : l10n.continueAction,
+                onPressed: onContinue,
+              )
             else
               Text(
                 l10n.continueTomorrow,

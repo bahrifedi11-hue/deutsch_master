@@ -3026,8 +3026,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get plusName => 'Subscription';
 
   @override
-  String get plusTileBody =>
-      'More corrections and conversation with artificial intelligence.';
+  String get plusTileBody => 'All levels from A1 to C1.';
 
   @override
   String get plusActive => 'Your subscription is active.';
@@ -3037,22 +3036,42 @@ class AppLocalizationsEn extends AppLocalizations {
       'Your subscription is active. You can manage or cancel it in Google Play.';
 
   @override
-  String get plusHeadline => 'Practice more every day';
+  String get plusHeadline => 'Keep going from A1 to C1';
+
+  @override
+  String get plusBenefitLessons => 'All lessons and exams from A1 to C1';
+
+  @override
+  String get plusBenefitPractice =>
+      'Reading, conversation, word review and battles for these levels';
 
   @override
   String get plusBenefitCorrection =>
-      'More sentences corrected per day, with the mistakes explained';
+      'Your sentences corrected by artificial intelligence, with the mistakes explained (needs a free account)';
 
   @override
   String get plusBenefitPartner =>
-      'More messages with the conversation partner';
+      'A conversation partner powered by artificial intelligence, from age 18 (needs a free account)';
 
   @override
-  String get plusBenefitPronunciation => 'More online pronunciation checks';
+  String get plusBenefitPronunciation =>
+      'Online pronunciation checks if speech recognition doesn’t work on your phone (needs a free account)';
 
   @override
   String get plusFreeStays =>
-      'Without a subscription, the lessons, exams, reading, review and battles stay free.';
+      'Without a subscription, level A0 stays completely free, and your progress is kept at every level.';
+
+  @override
+  String plusLevelNeeded(String level) {
+    return 'Level $level is part of the subscription.';
+  }
+
+  @override
+  String get plusAiNeeded =>
+      'Artificial intelligence is part of the subscription.';
+
+  @override
+  String get plusSee => 'See the subscription';
 
   @override
   String get plusMonthly => 'Monthly';

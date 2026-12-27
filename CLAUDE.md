@@ -114,6 +114,7 @@
 
 ### الذكاء الاصطناعي (مكتوب، مطفي، ما تنشرش)
 
+- **نبداو بالتصحيح وحدو**: `AppFeatures.aiFeatures = {sentence}` (`AiController.offers`)؛ الشريك (18+) والنطق (بعد تجربة 50 تسجيل) ما يظهروش حتى كي `ai` مشعول.
 - المفتاح `AppFeatures.ai` (`lib/app_features.dart`، `false`): `main` ما يعطيش `AiBackend` ← `AccountController.ai` = null ← حتى بطاقة ولا زرّ ما يظهر. ما يتشعلش قبل قائمة «قبل النشر» في `functions/README.md` (Blaze، App Check اللي مازال ما تزادش في التطبيق، المفاتيح، السياسة).
 - **الخادم** في `functions/` (TypeScript، `europe-west9`): `correctSentence` و`conversationTurn` (Claude Haiku 5.5)، `checkPronunciation` (`gpt-transcribe`)، `reportReply`. حساب ببريد مؤكَّد، حصّة لكل طالب وحدّ عام (`config/ai`، ناقصة = مطفي). المفاتيح من Secret Manager برك. ينشر بـ`firebase.functions.json` وحدو، موش `firebase.json`. التستات: `npm test`، `test:emulator`، `test:e2e` في `functions/`.
 - **التطبيق**: `AiBackend` ← `FunctionsAi`، و`AiController`. الموافقة لكل ميزة ولكل حساب (`ai.consent`، الهاتف هذا برك)، والشريك يلزمو 18 سنة. الشاشات في `lib/screens/ai/`: `AiGate` (الحساب والموافقة)، التصحيح، الشريك، `AiPronunciation` في `PronunciationSheet` كي تعرّف الهاتف ما يخدمش برك، و`AiConsentTile` في «حسابي». زرّ بلاغ تحت كل جواب. لا XP، ولا دفتر، ولا حفظ.
@@ -121,8 +122,9 @@
 
 ### الاشتراك (أساس برك، مطفي)
 
-- الاقتراح (مجاني/بالاشتراك، الأسعار) في `docs/subscription_plan.md`، يستنّى القرار. توّا **الطلبة الكل عندهم كل شي مجاناً**: `AppFeatures.subscription = false` ← `SubscriptionScope` فارغ ← `hasPlus(context)` = true، وبطاقة «حسابي» ما تظهرش.
+- القرار في `docs/subscription_plan.md`: **A0 برك مجاني**، ومن A1 لـC1 والذكاء الاصطناعي بالاشتراك (تونس 39/239 د.ت، أوروبا 12.99/79.99 €؛ الأسعار في Play Console برك). توّا **الطلبة الكل عندهم كل شي مجاناً**: `AppFeatures.subscription = false` ← `SubscriptionScope` فارغ ← `hasPlus(context)` = true، وبطاقة «حسابي» ما تظهرش.
 - `SubscriptionService` (الواجهة؛ `NoSubscriptions` بلا متجر، ما فماش RevenueCat) ← `SubscriptionController` ← `PaywallScreen` (`lib/screens/subscription/`): السعر من المتجر برك، والتجديد والإلغاء مكتوبين قبل الشراء. الخادم لازم يتثبّت من الاشتراك وحدو كي يتربط. في التستات `FakeStore` (آخر معامل في `pumpApp`)، `test/subscription_test.dart`.
+- كي يتشعل: `SubscriptionScope.isLevelOpen` (`freeLevels`). **كل شاشة جديدة تفتح محتوى مستوى تبدا بـ`ensurePlus(context, levelCode)`** (`plus_gate.dart`)، والذكاء الاصطناعي في `AiGate`. الانتهاء يسكّر وما يمسحش التقدّم. تحديد المستوى مجاني، ونتيجة A1+ تحلّ شاشة الاشتراك؛ دفتر الأخطاء بـ`openMistakes`. `test/subscription_access_test.dart` يمرّ على كل باب في كل مستوى (باب جديد يتزاد في `_doors`). شاشة الاشتراك تذكر ميزات الذكاء الاصطناعي المشعولة برك.
 - القرارات المفتوحة الكل في `docs/decisions_pending.md`.
 
 ### القراءة

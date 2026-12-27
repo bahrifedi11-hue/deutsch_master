@@ -13,6 +13,7 @@ import '../../widgets/german_text.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/translation_gate.dart';
 import '../exams/exam_screen.dart';
+import '../subscription/plus_gate.dart';
 
 /// اختبار تحديد المستوى: مقدّمة، 40 سؤال يتكيّفو، ومن بعد «مستواك …».
 class PlacementScreen extends StatefulWidget {
@@ -286,7 +287,11 @@ class _PlacementScreenState extends State<PlacementScreen> {
       bottom: StepButton(
         key: const ValueKey('placement-done'),
         label: l10n.placementStartLearning,
-        onPressed: () => Navigator.of(context).pop(),
+        // الاختبار مجاني؛ المستوى اللي طلعلو (من A1) بالاشتراك.
+        onPressed: () {
+          final navigator = Navigator.of(context)..pop();
+          ensurePlus(navigator.context, result.levelCode);
+        },
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,

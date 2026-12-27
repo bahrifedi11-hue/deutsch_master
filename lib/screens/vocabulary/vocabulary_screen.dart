@@ -8,6 +8,7 @@ import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../lesson/study_screen.dart';
+import '../subscription/plus_gate.dart';
 import 'review_screen.dart';
 
 /// قائمة كلمات مستوى، حسب الدروس، مع عدد الكلمات المحفوظة وزرّ المراجعة
@@ -17,10 +18,12 @@ class VocabularyScreen extends StatelessWidget {
 
   final LevelDefinition level;
 
-  static Future<void> open(BuildContext context, LevelDefinition level) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(builder: (_) => VocabularyScreen(level: level)),
-      );
+  static Future<void> open(BuildContext context, LevelDefinition level) async {
+    if (!ensurePlus(context, level.code)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => VocabularyScreen(level: level)),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {

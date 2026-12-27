@@ -3,7 +3,9 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
+import '../../services/ai_backend.dart';
 import '../../services/subscription_service.dart';
+import '../../state/account_controller.dart';
 import '../../state/subscription_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
@@ -200,6 +202,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
   }
 }
 
+/// اللي يتباع برك: ميزة ذكاء اصطناعي مطفية ما تتذكرش.
 class _Benefits extends StatelessWidget {
   const _Benefits();
 
@@ -207,6 +210,8 @@ class _Benefits extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final textTheme = Theme.of(context).textTheme;
+    final ai = AccountScope.maybeOf(context)?.ai;
+    bool offers(AiFeature f) => ai?.offers(f) ?? false;
     return AppCard(
       tone: CardTone.dark,
       child: Column(
@@ -228,9 +233,11 @@ class _Benefits extends StatelessWidget {
           ),
           const SizedBox(height: 14),
           for (final text in [
-            l10n.plusBenefitCorrection,
-            l10n.plusBenefitPartner,
-            l10n.plusBenefitPronunciation,
+            l10n.plusBenefitLessons,
+            l10n.plusBenefitPractice,
+            if (offers(AiFeature.sentence)) l10n.plusBenefitCorrection,
+            if (offers(AiFeature.conversation)) l10n.plusBenefitPartner,
+            if (offers(AiFeature.pronunciation)) l10n.plusBenefitPronunciation,
           ])
             Padding(
               padding: const EdgeInsets.only(bottom: 10),

@@ -4,11 +4,13 @@ import '../../l10n/l10n.dart';
 import '../../services/ai_backend.dart';
 import '../../state/account_controller.dart';
 import '../../state/ai_controller.dart';
+import '../../state/subscription_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../account/account_screen.dart';
+import '../subscription/plus_gate.dart';
 
-/// قبل أيّ ميزة ذكاء اصطناعي: حساب مؤكَّد، ومن بعد موافقة صريحة تقول شنوّة
+/// قبل أيّ ميزة ذكاء اصطناعي: الاشتراك (كي يتشعل)، وحساب مؤكَّد، ومن بعد موافقة صريحة تقول شنوّة
 /// يخرج ولوين. ومن بعد [builder].
 class AiGate extends StatelessWidget {
   const AiGate({super.key, required this.feature, required this.builder});
@@ -19,7 +21,10 @@ class AiGate extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ai = AccountScope.maybeOf(context)?.ai;
-    if (ai == null) return const SizedBox.shrink();
+    if (ai == null || !ai.offers(feature)) return const SizedBox.shrink();
+    if (!SubscriptionScope.hasPlus(context)) {
+      return const PlusNeededCard.ai(key: ValueKey('plus-needed-ai'));
+    }
     return ListenableBuilder(
       listenable: ai,
       builder: (context, _) => !ai.canUse

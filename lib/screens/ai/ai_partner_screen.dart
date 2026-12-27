@@ -6,6 +6,7 @@ import '../../services/ai_backend.dart';
 import '../../state/account_controller.dart';
 import '../../state/ai_controller.dart';
 import '../../state/progress_controller.dart';
+import '../../state/subscription_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
@@ -227,9 +228,11 @@ class AiGateBody extends StatelessWidget {
   Widget build(BuildContext context) {
     final ai = AccountScope.maybeOf(context)?.ai;
     if (ai == null) return const SizedBox.shrink();
+    // الموافقة القديمة ما تكفيش: الميزة مشعولة والاشتراك خدّام زادة.
+    final open = ai.offers(feature) && SubscriptionScope.hasPlus(context);
     return ListenableBuilder(
       listenable: ai,
-      builder: (context, _) => ai.canUse && ai.hasConsent(feature)
+      builder: (context, _) => open && ai.canUse && ai.hasConsent(feature)
           ? builder(context, ai)
           : ListView(
               padding: AppSpacing.page,

@@ -11,6 +11,7 @@ import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/step_layout.dart';
+import '../subscription/plus_gate.dart';
 import 'exercise_view.dart';
 import 'lesson_screen.dart';
 import 'study_screen.dart';
@@ -27,11 +28,14 @@ class QuizScreen extends StatefulWidget {
     BuildContext context,
     Lesson lesson,
     LessonPart part,
-  ) => Navigator.of(context).push(
-    MaterialPageRoute<void>(
-      builder: (_) => QuizScreen(lesson: lesson, part: part),
-    ),
-  );
+  ) async {
+    if (!ensurePlus(context, lesson.levelCode)) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => QuizScreen(lesson: lesson, part: part),
+      ),
+    );
+  }
 
   /// يرتّب الأسئلة في كل محاولة. التستات تنجم تثبّتو.
   static Random Function() createRandom = Random.new;

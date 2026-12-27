@@ -24,7 +24,8 @@ class AiPronunciation extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (AccountScope.maybeOf(context)?.ai == null) {
+    final ai = AccountScope.maybeOf(context)?.ai;
+    if (ai == null || !ai.offers(AiFeature.pronunciation)) {
       return const SizedBox.shrink();
     }
     return Padding(

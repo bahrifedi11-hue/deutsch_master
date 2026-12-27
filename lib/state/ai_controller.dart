@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../app_features.dart';
 import '../services/ai_backend.dart';
 import '../services/auth_service.dart';
 
@@ -23,6 +24,9 @@ class AiController extends ChangeNotifier {
   AuthUser? _user;
   Map<String, Object?> _saved = const {};
   final _remaining = <AiFeature, int>{};
+
+  /// الميزة تظهر في النسخة هذي ([AppFeatures.aiFeatures]).
+  bool offers(AiFeature feature) => AppFeatures.aiFeatures.contains(feature);
 
   /// حساب ببريد مؤكَّد (الخادم يرفض غيرو).
   bool get canUse => _user?.emailVerified ?? false;
@@ -73,6 +77,7 @@ class AiController extends ChangeNotifier {
   }
 
   Future<T> _use<T>(AiFeature feature, Future<T> Function() call) async {
+    if (!offers(feature)) throw const AiFailure(AiProblem.off);
     if (!canUse || !hasConsent(feature)) {
       throw const AiFailure(AiProblem.account);
     }
