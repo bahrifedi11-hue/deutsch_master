@@ -3,6 +3,7 @@
 > **للإصدار الذي فيه الحسابات** (branch ‏`firebase`). النسخة المنشورة بلا حسابات جوابها «No» في السؤال الأول.
 >
 > حساب اختياري، والتقدّم على الهاتف مع نسخة في الحساب لمن دخل (Firestore، باريس)، لا إعلانات، لا أدوات تحليل. الحزم: `firebase_auth` و`google_sign_in` (الحساب)، `cloud_firestore` (حفظ التقدّم في الحساب)، `shared_preferences` (حفظ محلي)، `flutter_tts` (محرّك النطق في الهاتف)، `speech_to_text` (خدمة التعرّف على الكلام في الهاتف)، `flutter_local_notifications` (تذكيرات محلية).
+> المعارك بين الطلبة داخلة أيضاً في هذه الأجوبة: الخصم يرى رقماً مثل «طالب 4821» ونقاط المعركة، بلا اسم ولا رسائل.
 > الترتيب الأسبوعي داخل في هذه الأجوبة (النقاط يراها كل مستعملي التطبيق، برقم مثل «طالب 4821»). إذا أُضيف الذكاء الاصطناعي أو تحليلات أو إعلانات، يجب تحديث هذه الأجوبة وسياسة الخصوصية قبل النشر (`docs/phase3_ai_plan.md`، القسم 6).
 >
 > **مسودّة: لم يُرسل شيء إلى Play Console.**
@@ -26,7 +27,7 @@
 | Personal info → Email address | Account management, App functionality |
 | Personal info → User IDs | Account management, App functionality |
 | Personal info → Name | Account management (الاسم الذي يصل إلى Firebase مع الدخول بـ Google) |
-| App activity → App interactions | App functionality (التقدّم والنتائج وخطة الدراسة لمن دخل إلى حسابه، ونقاط الأسبوع في الترتيب) |
+| App activity → App interactions | App functionality (التقدّم والنتائج وخطة الدراسة لمن دخل إلى حسابه، ونقاط الأسبوع في الترتيب، ونتائج المعارك) |
 | App activity → Other user-generated content | App functionality (نصوص تمارين الكتابة، لمن دخل إلى حسابه) |
 
 راجع صفحة Google عن بيانات Firebase في Data safety قبل الإرسال.
@@ -68,7 +69,7 @@
 | Ads | No, my app does not contain ads |
 | App access | All functionality is available without special access (الحساب اختياري) |
 | Target audience | 13+ (أو 18+)؛ ليس موجّهاً للأطفال |
-| Content rating | استمارة IARC: تطبيق تعليمي، لا عنف، لا محتوى للبالغين، لا مشاركة موقع. **تتغيّر مع الترتيب:** المستخدمون يرون نقاط بعضهم برقم (لا أسماء مكتوبة ولا رسائل بينهم)، فأجب بصدق عن سؤال تفاعل المستخدمين، لا مشتريات |
+| Content rating | استمارة IARC: تطبيق تعليمي، لا عنف، لا محتوى للبالغين، لا مشاركة موقع. **تتغيّر مع الترتيب والمعارك:** المستخدمون يرون نقاط بعضهم برقم ويلعبون معارك غير مباشرة (لا أسماء مكتوبة ولا رسائل بينهم)، فأجب بصدق عن سؤال تفاعل المستخدمين، لا مشتريات |
 | News app | No |
 | Government app | No |
 | Financial features | None |

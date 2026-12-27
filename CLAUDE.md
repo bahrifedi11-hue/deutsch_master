@@ -87,16 +87,28 @@
 - الترجمة كيف الدروس (`assets/content/<lang>/conv-<topic>.json`، `ContentWalker.conversation`)، كاملة بالفرنسية والإنجليزية. `ContentLocalizer` يترجمها في `ProgressController.conversations`؛ الموضوع الناقص «قيد الترجمة». `test/conversation_content_test.dart` يتثبّت اللي كل موضوع كامل في كل مستوى ولغة وحتى جملة ما تتعاود.
 - الشاشات في `lib/screens/conversation/`: بطاقة سوداء في «تعلّم» لكل مستوى مفتوح من A1 لـB2 ← `ConversationListScreen` (الـ12 موضوع مفتوحين بأيّ ترتيب) ← `ConversationScreen`: الحوار (`DialogueView`: فقاعات بيضاء وسوداء، يتسمع كامل بصوتين ولا جملة بجملة، والترجمة تتخبّى)، الجمل (صوت و`PronunciationSheet.showSentence`)، الأسئلة (`QuestionView`: يجاوب بصوتو والتطبيق يكتب اللي سمعو **بلا تصحيح**؛ الجواب ما يتحفظش، والميكروفون موش لازم باش يكمّل) ← النهاية «أحسنت!» (`_Finished`): الـXP اللي خذاهم بالحق (ما يظهرش كي يعاود الموضوع ولا وصل للحدّ اليومي)، و«الموضوع التالي» (أوّل واحد ناقص بعد هذا، يفتح في بلاصتو)، والعودة للقائمة.
 - الإكمال (`completeConversation`، `conversations.done_on`، المفتاح `ConversationTopic.unitKey` = `conv-family/a1`) يتزامن ويتحسب نشاط في السلسلة، ويعطي 20 XP مرّة وحدة لكل موضوع في كل مستوى (`Xp.conversation`). `test/conversation_screen_test.dart`.
-- المجموعات والمعارك بين الطلبة: خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة بـ4 خيارات من نفس النوع، على أرباع المستوى، و30 XP في النهار على الأكثر). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
+- المعارك بين الطلبة مكتوبة (تحت)؛ المجموعات خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة بـ4 خيارات من نفس النوع، على أرباع المستوى، و30 XP في النهار على الأكثر). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
 
 ### التحدّي ضدّ الوقت
 
-- بلا إنترنت وبلا Firestore، من A1 لـB2: بطاقة سوداء بأيقونة ذهبية في «تعلّم» تحت المحادثة ← `ChallengeScreen` (`lib/screens/challenge/challenge_screen.dart`): القواعد ← 10 أسئلة، 15 ثانية لكل واحد (ضغطة وحدة هي الجواب، بلا تصحيح وسط اللعب) ← النتيجة، والأجوبة الغالطة بالتفسير، و«العب مرّة أخرى». هو الأساس متاع المعارك بين الطلبة.
+- بلا إنترنت وبلا Firestore، من A1 لـB2: بطاقة سوداء بأيقونة ذهبية في «تعلّم» تحت المحادثة ← `ChallengeScreen` (`lib/screens/challenge/challenge_screen.dart`): القواعد ← 10 أسئلة، 15 ثانية لكل واحد (ضغطة وحدة هي الجواب، بلا تصحيح وسط اللعب) ← النتيجة، والأجوبة الغالطة بالتفسير، و«العب مرّة أخرى». نفس الأسئلة والنقاط في المعارك (تحت).
 - **الأسئلة** (`ChallengeCatalog` في `lib/data/challenge_catalog.dart`، الملفات في `lib/data/challenges/`): 80 مجموعة `a1-battle-01` … `b2-battle-20` (ما تتبدّلش)، 20 لكل مستوى، 5 لكل ربع من دروسو، و7 قواعد و3 كلمات في كل وحدة. الملف فيه مفتاح التمرين (`exerciseKey`) والخيارات المزيودة برك: خيار رابع لتمارين القواعد، والثلاثة الغالطين للكلمات (من نفس الدرس ونفس النوع)؛ البقية (النص، الترجمة، التفسير) تجي من الدرس. الخيارات المزيودة بالألماني، فما تحتاجش ترجمة. ما فماش أسئلة من اختبارات الدروس ولا الامتحانات الشاملة (`test/challenge_content_test.dart`). بعد أي تبديل: `flutter test tool/battle_questions_test.dart` يكتب `docs/battle_questions.md` للمراجعة. `ChallengeQuestion.options` بترتيب ثابت في كل هاتف ولغة (المعارك تبعث أرقام)؛ الشاشة تخلّطهم.
 - **الترجمة ما تظهرش وقت اللعب** (جملة الفراغ، `_QuestionText.showTranslation`)، وتظهر في النتيجة مع كل سؤال غالط. فالجواب لازم يكون وحدو الصحيح بلا ترجمة: كان خيار الدرس الغالط ينجم يكون صحيح بلاها، القائمة في `lib/data/challenges/` تولّي 3 خيارات تعوّض خيارات الدرس الكل.
 - **الفتح**: المجموعة تتلعب كي دروس ربعها الكل كملت (`openChallengeSets`)؛ مستوى قبل نتيجة تحديد المستوى ولا وضع المطوّر: الكل. المجموعات الجديدة قبل اللي تلعبت.
 - **النقاط** (`lib/models/challenge.dart`، 120 على الأكثر): 10 لكل صحيح، ومع 6 صحاح على الأقل +20 في 60 ثانية و+10 حتى 100. **XP** (`challengeXp`): 10 مع 6 صحاح، 5 مع 3، و`Xp.challengeDailyCap` = 30 في النهار داخل حدّ 300. المفتاح `challenge:<اليوم>:<الرقم>:<XP>` (الدمج يقرا منو القيمة).
 - أحسن نتيجة (`challenges.best`) على الهاتف هذا برك: ما تتزامنش. الأجوبة ما تدخلش في الدفتر ولا في تقرير المهارات (الوقت الضيّق موش قياس)، أما التحدّي يتحسب نشاط في السلسلة.
+
+### المعارك بين الطلبة
+
+- بحساب مؤكَّد، من A1 لـB2: بطاقة «المعارك» تحت التحدّي في «تعلّم» ← `BattlesScreen` ← `BattleScreen` (`lib/screens/battle/`). بلا حساب: زرّ «ادخل لتلعب المعارك» برك. نسخة بلا حسابات (release توّا): البطاقة ما تظهرش. اللعب نفسو `ChallengePlay` (`lib/screens/challenge/challenge_play.dart`)، مشترك مع التحدّي.
+- غير متزامنة: كل واحد يلعب وقتاش يحبّ في 7 أيام (`battleLifetime`)، والأكثر نقاط يربح (التساوي تعادل). **صاحب**: رمز من 8 حروف (`newBattleCode`؛ `findBattleCode` يقبل الرسالة الكل)، نسخ ولا نافذة الإرسال (`shareText`، القناة `deutsch_master/share`). بلا رابط: يلزمو صفحة ويب. **عشوائية** (`pickRandomBattle`، نفس الربع): طالب لعب ويستنّى خصم ← ولا نتيجة مسجّلة (`BattleGhost`) ← ولا معركة جديدة تستنّى. في الزوز الأخيرين البلاصة تقعد مفتوحة لطالب آخر، فصاحبها ينجم يكون عندو خصمين.
+- الأسماء «طالب 4821» برك (`battleStudent`)، بلا دردشة. نتيجة الخصم ما تظهرش في الشاشة قبل ما يكمل الطالب.
+- `BattleController` (في `AccountController.battles`) ← `BattleBackend` ← `FirestoreBattles`. الوثائق: `battles/{الرمز}` (المستوى، الربع، المجموعة، ترتيب الأسئلة، الطرفين، البدايتين، النتيجتين، النتيجة المسجّلة)، و`users/{uid}/battle/answers` (أجوبة آخر معركة، يقراها كان صاحبها).
+- **ضدّ الغش في `firestore.rules`**: المجموعة والترتيب يتكتبو مع الإنشاء وما يتبدّلوش؛ بداية وحدة ونتيجة وحدة لكل طرف بوقت الخادم؛ القواعد **تصحّح الأجوبة وتحسب النقاط** (`finishesBattle`، نفس `challengePoints`)؛ 3 دقايق على الأكثر، والوقت المبعوث ما ينقصش على وقت الخادم أكثر من 15 ثانية (`battleElapsed`). اللي يخرج وسط اللعب: أجوبتو تتبعث والباقي غالط.
+- **مفاتيح التصحيح** في `firestore.rules` تتولّد: بعد أي تبديل في `lib/data/challenges/` ولا في تمرين مستعمل فيها، `flutter test tool/battle_rules_test.dart` ونشر القواعد (`test/battle_rules_test.dart` يرسب كان نسيناها). مجموعة منشورة: ما نبدّلوش جوابها، النسخ القديمة تترفض نتايجها.
+- **XP**: 5 من 3 أجوبة صحيحة (`recordBattle`)، و5 أخرى للربح (`claimBattleWin`، تنجم تجي بعد أيام وما تتحسبش نشاط)، الكل في `Xp.challengeDailyCap` = 30. المفاتيح `challenge:<اليوم>:battle-<الرمز>:<XP>` و`win-<الرمز>`.
+- المعارك تتقرا كي تتحلّ الشاشة برك (دقيقتين في الذاكرة)، والأقدم من 30 يوم تتحذف. حذف الحساب يبدّل المعرّف بـ«deleted» ونتيجة الخصم تقعد.
+- القوائم المرتّبة تحتاج `firestore.indexes.json` (المحاكي ما يتثبّتش منهم). في التستات `FakeBattles` (آخر معامل في `pumpApp`).
 
 ### القراءة
 
@@ -123,7 +135,7 @@
   - القراءة: 50 وثيقة في كل تحميل، فالشاشة برك تقرا (موش الرئيسية)، بـ10 دقايق في الذاكرة. البلاصة خارج الـ50 بـ`count()` بحدّ 1000.
   - `LeaderboardTile` في الرئيسية ← `LeaderboardScreen`. بلا حساب يتشاف برك. أقل من 5 طلبة (`leaderboardFewStudents`): جملة «ادعُ صديقاً» تحت القائمة.
 - المشروع: `deutsch-master-dev` (Firestore في `europe-west9`). `lib/firebase_options.dart` من `flutterfire configure`؛ الإعدادات في Dart برك، بلا `google-services.json` وبلا plugin متاع Gradle (كان `flutterfire` زادهم، نحّيهم). نسخة **release بلا حسابات** حتى يتعمل مشروع الإنتاج ويتزاد في `FirebaseConfig.current`.
-- قواعد Firestore في `firestore.rules`، وتستاتها في `test_rules/` (المحاكي، يحتاج Java): `cd test_rules && npm install && npm test`، ومن بعد `firebase deploy --only firestore --project deutsch-master-dev`. كل مرحلة تفتح كان الوثائق اللي تستعملها.
+- قواعد Firestore في `firestore.rules`، وتستاتها في `test_rules/` (المحاكي، يحتاج Java): `cd test_rules && npm install && npm test` (Java من Android Studio: `jbr/bin` في الـPATH)، ومن بعد `firebase deploy --only firestore --project deutsch-master-dev`. كل مرحلة تفتح كان الوثائق اللي تستعملها.
 - في التستات: `FakeAuth` في `test/helpers.dart` و`FakeBackend` و`FakeLeaderboard` (`pumpApp(tester, saved, onboarded, auth, backend, leaderboard)`)؛ بلا `auth` التطبيق بلا حسابات، وبلا `backend` بلا مزامنة، وبلا `leaderboard` بلا ترتيب.
 
 ### ضدّ الغش
@@ -201,7 +213,7 @@ lib/
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
     main_shell.dart         AppNavBar بـ4 تبويبات + IndexedStack
-    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/ challenge/
+    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/ challenge/ battle/
     lesson/                 lesson_screen (صفحة الدرس بمراحلو)، study_screen (شرح/كلمات/دعم)، quiz_screen
     vocabulary/             قائمة كلمات المستوى والمراجعة بالبطاقات
     reading/                قائمة نصوص المستوى وشاشة النص (سماع، فهم، قراءة بالصوت)
