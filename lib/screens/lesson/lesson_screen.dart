@@ -58,7 +58,8 @@ class LessonScreen extends StatelessWidget {
             tooltip: l10n.lessonClose,
             onPressed: () => Navigator.of(context).pop(),
           ),
-          title: Text(lesson.title),
+          // العنوان الكامل تحت: هنا يتقصّ على الشاشات الصغار.
+          title: Text(l10n.lessonNumber(progress.lessonNumber(lesson))),
         ),
         body: ListView(
           // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
@@ -69,10 +70,6 @@ class LessonScreen extends StatelessWidget {
             24 + MediaQuery.paddingOf(context).bottom,
           ),
           children: [
-            Text(
-              l10n.lessonNumber(progress.lessonNumber(lesson)),
-              style: textTheme.bodySmall,
-            ),
             Text(lesson.title, style: textTheme.headlineSmall),
             GermanText(
               lesson.titleGerman,

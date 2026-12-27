@@ -118,6 +118,7 @@ class ContentWalker {
       ),
       WordOrderExercise() => WordOrderExercise(
         sentence: e.sentence,
+        alsoCorrect: e.alsoCorrect,
         translation: _s('$key/translation', e.translation),
         explanation: explanation,
         topic: e.topic,

@@ -211,6 +211,7 @@ const b1Advice = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Du solltest dir mehr Zeit für dich nehmen.',
+      alsoCorrect: ['Du solltest dir für dich mehr Zeit nehmen.'],
       translation: 'ينبغي أن تخصّص وقتاً أكثر لنفسك.',
       topic: 'solltest',
       explanation: '[[solltest]] في المكان الثاني، و[[nehmen]] في الآخر.',

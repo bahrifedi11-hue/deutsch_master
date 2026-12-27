@@ -64,6 +64,7 @@ class WordOrderExercise extends Exercise {
   const WordOrderExercise({
     required this.sentence,
     required this.translation,
+    this.alsoCorrect = const [],
     super.explanation,
     super.topic,
   });
@@ -71,7 +72,14 @@ class WordOrderExercise extends Exercise {
   final String sentence;
   final String translation;
 
+  /// ترتيبات أخرى صحيحة بنفس الكلمات بالضبط (`Er hat gestern das …` كيف
+  /// `Er hat das … gestern`): تتقبل، و[sentence] هي اللي تتعرض.
+  final List<String> alsoCorrect;
+
   List<String> get words => sentence.split(' ');
+
+  bool accepts(String order) =>
+      order == sentence || alsoCorrect.contains(order);
 }
 
 /// كتابة: الطالب يكتب [answer] بالألماني.

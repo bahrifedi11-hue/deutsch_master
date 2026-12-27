@@ -298,6 +298,7 @@ Map<String, Object?> exerciseToJson(Exercise e) => {
       'type': 'order',
       'sentence': e.sentence,
       'translation': e.translation,
+      if (e.alsoCorrect.isNotEmpty) 'alsoCorrect': e.alsoCorrect,
     },
     TypingExercise() => {
       'type': 'type',
@@ -340,6 +341,7 @@ Exercise exerciseFromJson(Map<String, Object?> j) {
     'order' => WordOrderExercise(
       sentence: s('sentence'),
       translation: s('translation'),
+      alsoCorrect: j['alsoCorrect'] == null ? const [] : list('alsoCorrect'),
       explanation: explanation,
       topic: topic,
     ),

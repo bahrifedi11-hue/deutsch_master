@@ -102,6 +102,11 @@ void main() {
           distractors: ['bist'],
         ),
         WordOrderExercise(sentence: 'Ich bin Anna.', translation: 'x'),
+        WordOrderExercise(
+          sentence: 'Er kommt heute.',
+          translation: 'x',
+          alsoCorrect: ['Heute kommt er.'],
+        ),
         TypingExercise(prompt: 'اكتب', answer: 'Haus'),
         ListeningExercise(audio: 'Hallo', answer: 'Hallo', distractors: ['Ja']),
       ];
@@ -111,6 +116,9 @@ void main() {
         expect(exerciseKey(back), exerciseKey(e));
         expect(back.explanation, e.explanation);
         expect(back.topic, e.topic);
+        if (e is WordOrderExercise) {
+          expect((back as WordOrderExercise).alsoCorrect, e.alsoCorrect);
+        }
       }
     });
   });

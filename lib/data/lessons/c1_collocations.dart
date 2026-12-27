@@ -112,7 +112,7 @@ const c1Collocations = Lesson(
       sentence: 'Er leidet an ___ Fieber.',
       translation: 'يعاني من حمّى عالية.',
       answer: 'hohem',
-      distractors: ['großem', 'starkem'],
+      distractors: ['großem', 'tiefem'],
       topic: 'adjective',
     ),
     FillBlankExercise(
@@ -125,7 +125,7 @@ const c1Collocations = Lesson(
     MultipleChoiceExercise(
       prompt: 'أيّ زوج صحيح؟',
       answer: 'starker Raucher',
-      distractors: ['harter Raucher', 'schwerer Raucher'],
+      distractors: ['harter Raucher', 'tiefer Raucher'],
       optionsAreGerman: true,
       topic: 'intensity',
     ),

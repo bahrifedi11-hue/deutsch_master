@@ -143,6 +143,10 @@ const c1KonjunktivTwoPolite = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Ich würde gern etwas dazu sagen.',
+      alsoCorrect: [
+        'Ich würde gern dazu etwas sagen.',
+        'Ich würde dazu gern etwas sagen.',
+      ],
       translation: 'أودّ أن أقول شيئاً في هذا الشأن.',
       topic: 'soften',
     ),

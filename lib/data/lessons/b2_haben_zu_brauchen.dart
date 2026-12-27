@@ -94,6 +94,7 @@ const b2HabenZuBrauchen = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Sie brauchen nur hier zu unterschreiben.',
+      alsoCorrect: ['Sie brauchen hier nur zu unterschreiben.'],
       translation: 'يكفي أن توقّعوا هنا.',
       explanation: '[[brauchen]] مع [[nur]]، و[[zu]] + المصدر في الآخر.',
     ),

@@ -243,6 +243,7 @@ const b1AdjectiveFormation = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Er ist im Moment beruflich in Hamburg.',
+      alsoCorrect: ['Er ist beruflich im Moment in Hamburg.'],
       translation: 'هو الآن في هامبورغ بحكم عمله.',
       topic: 'lich-ig',
       explanation: '[[beruflich]] قبل المكان [[in Hamburg]].',

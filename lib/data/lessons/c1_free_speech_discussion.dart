@@ -86,6 +86,10 @@ const c1FreeSpeechDiscussion = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Darf ich dazu kurz etwas sagen?',
+      alsoCorrect: [
+        'Darf ich kurz etwas dazu sagen?',
+        'Darf ich kurz dazu etwas sagen?',
+      ],
       translation: 'هل لي أن أقول شيئاً قصيراً عن هذا؟',
       explanation: 'الفعل في الآخر بعد [[dürfen]].',
     ),
@@ -128,6 +132,7 @@ const c1FreeSpeechDiscussion = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Darf ich an dieser Stelle etwas ergänzen?',
+      alsoCorrect: ['Darf ich etwas an dieser Stelle ergänzen?'],
       translation: 'هل لي أن أضيف شيئاً هنا؟',
       topic: 'interrupt',
     ),

@@ -63,7 +63,7 @@ class _ExerciseViewState extends State<ExerciseView> {
       WordOrderExercise() || TypingExercise() => const [],
     };
     _bank = switch (e) {
-      WordOrderExercise() => _shuffledWords(e.words),
+      WordOrderExercise() => _shuffledWords(e),
       _ => const [],
     };
     _typed.addListener(() => setState(() {}));
@@ -76,12 +76,12 @@ class _ExerciseViewState extends State<ExerciseView> {
   }
 
   /// يخلّط الكلمات ويتأكّد إنها ما قعدتش بالترتيب الصحيح.
-  List<int> _shuffledWords(List<String> words) {
+  List<int> _shuffledWords(WordOrderExercise e) {
+    final words = e.words;
     final order = List.generate(words.length, (i) => i);
-    final correct = words.join(' ');
     for (var tries = 0; tries < 20; tries++) {
       order.shuffle(_random);
-      if (order.map((i) => words[i]).join(' ') != correct) break;
+      if (!e.accepts(order.map((i) => words[i]).join(' '))) break;
     }
     return order;
   }
@@ -108,8 +108,9 @@ class _ExerciseViewState extends State<ExerciseView> {
       MultipleChoiceExercise(:final answer) => _selected == answer,
       FillBlankExercise(:final answer) => _selected == answer,
       ListeningExercise(:final answer) => _selected == answer,
-      WordOrderExercise(:final words, :final sentence) =>
-        _picked.map((i) => words[i]).join(' ') == sentence,
+      final WordOrderExercise e => e.accepts(
+        _picked.map((i) => e.words[i]).join(' '),
+      ),
       final TypingExercise e => e.accepts(_typed.text),
     };
     FocusScope.of(context).unfocus();

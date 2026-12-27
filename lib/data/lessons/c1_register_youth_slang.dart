@@ -227,6 +227,7 @@ const c1RegisterYouthSlang = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Er hat das Programm gestern heruntergeladen.',
+      alsoCorrect: ['Er hat gestern das Programm heruntergeladen.'],
       translation: 'حمّل البرنامج أمس.',
       topic: 'english',
       explanation: 'المقابل الألماني لـ[[downloaden]]: [[herunterladen]].',

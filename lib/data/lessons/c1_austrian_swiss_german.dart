@@ -99,6 +99,7 @@ const c1AustrianSwissGerman = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Wir sind im Jänner in Wien gewesen.',
+      alsoCorrect: ['Wir sind in Wien im Jänner gewesen.'],
       translation: 'كنّا في فيينا في يناير.',
       explanation: '[[der Jänner]] نمساوية، و[[im]] مع الشهور.',
     ),
@@ -261,6 +262,7 @@ const c1AustrianSwissGerman = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Er ist ein Jahr im Spital gelegen.',
+      alsoCorrect: ['Er ist im Spital ein Jahr gelegen.'],
       translation: 'بقي سنة في المستشفى.',
       topic: 'verbs',
       explanation: 'هكذا يقال في النمسا: [[ist gelegen]].',

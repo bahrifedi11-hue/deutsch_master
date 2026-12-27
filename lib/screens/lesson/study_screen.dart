@@ -54,14 +54,14 @@ class _ExerciseStep extends _Step {
 /// المرحلة ويرجع الطالب للدرس.
 class StudyScreen extends StatefulWidget {
   const StudyScreen._({
-    required this.title,
+    required this.lesson,
     required this._steps,
     required this.finishLabel,
     required this.onFinished,
     required this.onAnswer,
   });
 
-  final String title;
+  final Lesson lesson;
   final List<_Step> _steps;
   final String finishLabel;
   final Future<void> Function(ProgressController progress) onFinished;
@@ -95,7 +95,7 @@ class StudyScreen extends StatefulWidget {
       context,
       replace: replace,
       screen: StudyScreen._(
-        title: lesson.title,
+        lesson: lesson,
         steps: steps,
         finishLabel: part == LessonPart.grammar
             ? context.l10n.studyFinishGrammar
@@ -125,7 +125,7 @@ class StudyScreen extends StatefulWidget {
       context,
       replace: replace,
       screen: StudyScreen._(
-        title: lesson.title,
+        lesson: lesson,
         steps: [
           _IntroStep(
             context.l10n.stageSupport,
@@ -189,7 +189,11 @@ class _StudyScreenState extends State<StudyScreen> {
             tooltip: l10n.close,
             onPressed: () => Navigator.of(context).pop(),
           ),
-          title: Text(widget.title),
+          title: Text(
+            l10n.lessonNumber(
+              ProgressScope.of(context).lessonNumber(widget.lesson),
+            ),
+          ),
           bottom: PreferredSize(
             preferredSize: const Size.fromHeight(6),
             child: Padding(

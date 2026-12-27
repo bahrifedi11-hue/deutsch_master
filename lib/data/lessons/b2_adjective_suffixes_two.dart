@@ -224,6 +224,7 @@ const b2AdjectiveSuffixesTwo = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Der alte Roman ist immer noch lesenswert.',
+      alsoCorrect: ['Der alte Roman ist noch immer lesenswert.'],
       translation: 'ما زالت الرواية القديمة تستحقّ القراءة.',
       topic: 'wert',
       explanation: 'الفعل [[ist]] ثانياً، والصفة في الآخر.',

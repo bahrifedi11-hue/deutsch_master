@@ -101,6 +101,7 @@ const b1Infinitive = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Wir gehen heute mit den Kindern schwimmen.',
+      alsoCorrect: ['Wir gehen mit den Kindern heute schwimmen.'],
       translation: 'نذهب اليوم للسباحة مع الأطفال.',
       explanation: 'بعد [[gehen]] المصدر بلا [[zu]] في آخر الجملة.',
     ),
@@ -171,6 +172,7 @@ const b1Infinitive = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Sie hört das Kind im Zimmer weinen.',
+      alsoCorrect: ['Sie hört im Zimmer das Kind weinen.'],
       translation: 'تسمع الطفل يبكي في الغرفة.',
       topic: 'without-zu',
       explanation: '[[weinen]] مصدر بلا [[zu]] في الآخر.',

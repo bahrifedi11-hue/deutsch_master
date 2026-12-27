@@ -245,6 +245,7 @@ const c1QuotingSources = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Er hat ganze Seiten ohne Quelle abgeschrieben.',
+      alsoCorrect: ['Er hat ohne Quelle ganze Seiten abgeschrieben.'],
       translation: 'نقل صفحات كاملة بلا مصدر.',
       topic: 'plag',
       explanation: 'النقل بلا مصدر سرقة علمية.',

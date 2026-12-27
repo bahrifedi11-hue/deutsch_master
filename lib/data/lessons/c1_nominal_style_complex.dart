@@ -108,6 +108,7 @@ const c1NominalStyleComplex = Lesson(
     ),
     WordOrderExercise(
       sentence: 'Das Amt führt die Kontrolle morgen durch.',
+      alsoCorrect: ['Das Amt führt morgen die Kontrolle durch.'],
       translation: 'يجري المكتب التفتيش غداً.',
       explanation: 'أسلوب فعلي: [[durchführen]] منفصل، والبادئة في الآخر.',
     ),
