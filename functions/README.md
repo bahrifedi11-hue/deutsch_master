@@ -41,7 +41,7 @@ npm run test:e2e         # الدوال كاملة في المحاكي، بذك�
 ## قبل النشر (كي يقرّر صاحب المشروع)
 
 1. Blaze، حدود المصاريف، والحسابات (الخطة، القسمين 4 و5).
-2. **App Check**: الدوال ترفض كل طلب بلاه، والتطبيق **ما فيهش بعد**: يتزاد `firebase_app_check` ويتسجّل التطبيق في Firebase Console (Play Integrity، ومفتاح debug للتجربة).
+2. **App Check**: الدوال ترفض كل طلب بلاه. الكود موجود في التطبيق (`lib/services/app_check.dart`) ويتشغّل وحدو مع `AppFeatures.ai`، أما **ما تجرّبش**. يلزم في Firebase Console ← App Check: تسجيل التطبيق (Play Integrity)، وللتجربة مفتاح debug: يتكتب في logcat أوّل مرّة (`adb logcat | grep -i DebugAppCheck`) ويتزاد في «Manage debug tokens». ما تشغّلش «Enforce» على Firestore قبل ما النسخ الكل فيها App Check.
 3. المفاتيح في Secret Manager برك (`firebase functions:secrets:set …`): ما تتكتب في حتى ملف.
 4. `firebase deploy --only functions --config firebase.functions.json --project deutsch-master-dev`، وقواعد Firestore الجديدة. الدوال موش في `firebase.json` بالعاني: `firebase deploy` العادي ما ينشرهاش.
 5. سياسة TTL على `expireAt` في `days` و`aiTotals` (تحتاج Blaze)، باش العدّادات القديمة تتحذف.

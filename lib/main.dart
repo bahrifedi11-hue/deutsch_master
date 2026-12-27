@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'app.dart';
 import 'app_features.dart';
+import 'services/app_check.dart';
 import 'services/firebase_auth_service.dart';
 import 'services/firebase_config.dart';
 import 'services/firestore_backend.dart';
@@ -26,6 +27,10 @@ Future<void> main() async {
   // الحساب اختياري: كان Firebase ما خدمش ولا بطى، التطبيق يبدا بلا حسابات.
   final auth = await FirebaseAuthService.start(FirebaseConfig.current)
       .timeout(const Duration(seconds: 3), onTimeout: () => null);
+  // قبل أوّل طلب لـ Firestore ولا الدوال.
+  if (auth != null && AppFeatures.ai) {
+    await startAppCheck().timeout(const Duration(seconds: 2), onTimeout: () {});
+  }
   runApp(
     DeutschMasterApp(
       progress: progress,
