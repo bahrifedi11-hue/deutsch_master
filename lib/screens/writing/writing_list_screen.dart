@@ -5,6 +5,7 @@ import '../../models/writing.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
 import '../subscription/plus_gate.dart';
 import 'writing_screen.dart';
@@ -33,7 +34,8 @@ String writingTarget(BuildContext context, WritingPart part) {
   ].join(' · ');
 }
 
-/// مهام الكتابة في مستوى، مقسومة على أجزاء الامتحان: الكل مفتوحة.
+/// مهام الكتابة في مستوى: مهمّة جديدة كل نهار (في A1 استمارة ورسالة)، واللي
+/// كملت تتعاود.
 class WritingListScreen extends StatelessWidget {
   const WritingListScreen({super.key, required this.levelCode});
 
@@ -56,6 +58,7 @@ class WritingListScreen extends StatelessWidget {
     final parts = progress.writingParts(levelCode);
     final total = parts.fold(0, (n, p) => n + p.units.length);
     final done = progress.writingDone(levelCode);
+    final tasks = progress.dailyWriting(levelCode);
 
     return Scaffold(
       appBar: AppBar(
@@ -87,6 +90,8 @@ class WritingListScreen extends StatelessWidget {
                   onDark: true,
                 ),
                 const SizedBox(height: 10),
+                DailyRemaining(tasks, color: AppColors.onDark),
+                const SizedBox(height: 4),
                 Text(
                   l10n.writingListIntro,
                   style: textTheme.bodySmall?.copyWith(
@@ -96,19 +101,24 @@ class WritingListScreen extends StatelessWidget {
               ],
             ),
           ),
-          for (final part in parts) ...[
-            const SizedBox(height: 20),
-            Text(
-              '${l10n.writingPart(part.number)} · ${l10n.writingKind(part.kind)}',
-              style: textTheme.titleLarge,
+          ...dailySections(
+            context,
+            tasks: tasks,
+            tile: (set, locked) => Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (final (i, (part, unit)) in set.indexed) ...[
+                  if (i > 0) const SizedBox(height: 10),
+                  _UnitTile(
+                    part: part,
+                    unit: unit,
+                    progress: progress,
+                    locked: locked,
+                  ),
+                ],
+              ],
             ),
-            Text(writingTarget(context, part), style: textTheme.bodySmall),
-            const SizedBox(height: 10),
-            for (final unit in part.units) ...[
-              _UnitTile(part: part, unit: unit, progress: progress),
-              const SizedBox(height: 10),
-            ],
-          ],
+          ),
         ],
       ),
     );
@@ -120,38 +130,52 @@ class _UnitTile extends StatelessWidget {
     required this.part,
     required this.unit,
     required this.progress,
+    this.locked,
   });
 
   final WritingPart part;
   final WritingUnit unit;
   final ProgressController progress;
 
+  /// علاش المهمّة مقفولة، ولا null كان مفتوحة.
+  final String? locked;
+
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final translated = progress.isTranslated(unit.id);
     final done = progress.isWritingDone(unit);
-    final status = !translated
-        ? context.l10n.inTranslation
-        : done
-        ? context.l10n.conversationDone
-        : null;
+    final open = translated && locked == null;
+    final l10n = context.l10n;
+    final status =
+        locked ??
+        (!translated
+            ? context.l10n.inTranslation
+            : done
+            ? context.l10n.conversationDone
+            : null);
 
     return AppCard(
       key: ValueKey('writing-${unit.id}'),
-      tone: translated ? CardTone.white : CardTone.locked,
-      onTap: () => WritingScreen.open(context, part, unit),
+      tone: open ? CardTone.white : CardTone.locked,
+      onTap: locked != null
+          ? null
+          : () => WritingScreen.open(context, part, unit),
       child: Row(
         children: [
           // المكتمل ✓ أحمر، والباقي أيقونة النوع.
           IconBubble(
-            icon: done ? Icons.check : writingIcon(part.kind),
-            background: !translated
+            icon: locked != null
+                ? Icons.lock_outline
+                : done
+                ? Icons.check
+                : writingIcon(part.kind),
+            background: !open
                 ? AppColors.neutralGray
                 : done
                 ? AppColors.doneSoft
                 : AppColors.red,
-            foreground: !translated
+            foreground: !open
                 ? AppColors.locked
                 : done
                 ? AppColors.done
@@ -164,18 +188,24 @@ class _UnitTile extends StatelessWidget {
               children: [
                 GermanText(unit.titleGerman, style: textTheme.titleMedium),
                 if (translated) Text(unit.title, style: textTheme.bodyMedium),
+                Text(
+                  '${l10n.writingPart(part.number)} · '
+                  '${l10n.writingKind(part.kind)} · '
+                  '${writingTarget(context, part)}',
+                  style: textTheme.bodySmall,
+                ),
                 if (status != null)
                   Text(
                     status,
                     style: textTheme.bodySmall?.copyWith(
-                      color: translated ? AppColors.done : null,
+                      color: open ? AppColors.done : null,
                       fontWeight: FontWeight.w700,
                     ),
                   ),
               ],
             ),
           ),
-          const Icon(Icons.chevron_right),
+          if (locked == null) const Icon(Icons.chevron_right),
         ],
       ),
     );

@@ -38,7 +38,8 @@ class ConversationUnit {
   final List<Phrase> questions;
 }
 
-/// موضوع محادثة، بوحدة لكل مستوى من [conversationLevels].
+/// موضوع محادثة، بوحدة في مستوى ولا أكثر (الـ12 الأوائل في المستويات
+/// الأربعة، والبقية كل واحد في مستواه).
 class ConversationTopic {
   const ConversationTopic({
     required this.id,
@@ -55,6 +56,8 @@ class ConversationTopic {
 
   /// مفتاح الحفظ متاع الوحدة: ما يتبدّلش.
   String unitKey(String levelCode) => '$id/${levelCode.toLowerCase()}';
+
+  bool hasLevel(String levelCode) => units.any((u) => u.levelCode == levelCode);
 
   ConversationUnit unit(String levelCode) =>
       units.firstWhere((u) => u.levelCode == levelCode);

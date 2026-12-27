@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../models/lesson.dart';
+import '../../models/daily_tasks.dart';
 import '../../models/writing.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -388,26 +389,27 @@ class _Finished extends StatelessWidget {
   final int earnedXp;
   final VoidCallback onBackToText;
 
-  /// أوّل مهمّة ناقصة بعد هذي (ومن بعد من أوّل القائمة)، ومترجمة.
-  (WritingPart, WritingUnit)? _next(ProgressController progress) {
-    final all = [
-      for (final p in progress.writingParts(part.levelCode))
-        for (final u in p.units) (p, u),
-    ];
-    final at = all.indexWhere((e) => e.$2.id == unit.id);
-    return [...all.skip(at + 1), ...all.take(at)]
-        .where(
-          (e) =>
-              !progress.isWritingDone(e.$2) && progress.isTranslated(e.$2.id),
-        )
-        .firstOrNull;
-  }
+  /// مهمّة ناقصة من مهام اليوم (في A1: الرسالة بعد الاستمارة)، ومترجمة.
+  (WritingPart, WritingUnit)? _next(
+    DailyTasks<WritingSet> tasks,
+    ProgressController progress,
+  ) => tasks.today
+      .expand((set) => set)
+      .where(
+        (e) =>
+            e.$2.id != unit.id &&
+            !progress.isWritingDone(e.$2) &&
+            progress.isTranslated(e.$2.id),
+      )
+      .firstOrNull;
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final textTheme = Theme.of(context).textTheme;
-    final next = _next(ProgressScope.of(context));
+    final progress = ProgressScope.of(context);
+    final tasks = progress.dailyWriting(part.levelCode);
+    final next = _next(tasks, progress);
     return SafeArea(
       // موش ListView: التصحيح ما يتمسحش كي يهبّط الطالب لتحت.
       child: SingleChildScrollView(
@@ -446,7 +448,10 @@ class _Finished extends StatelessWidget {
             ],
             if (next == null) ...[
               const SizedBox(height: 8),
-              Text(l10n.writingAllDone, textAlign: TextAlign.center),
+              Text(
+                tasks.remaining == 0 ? l10n.writingAllDone : l10n.dailyTomorrow,
+                textAlign: TextAlign.center,
+              ),
             ],
             const SizedBox(height: 20),
             if (unit.model.isNotEmpty) ...[

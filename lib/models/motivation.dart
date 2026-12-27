@@ -55,11 +55,13 @@ class Motivation {
     Set<String>? activeDays,
     Map<String, String>? badges,
     Map<String, Map<String, List<int>>>? tallies,
+    Map<String, List<int>>? studyDays,
   }) : xpKeys = xpKeys ?? {},
        xpByDay = xpByDay ?? {},
        activeDays = activeDays ?? {},
        badges = badges ?? {},
-       tallies = tallies ?? {};
+       tallies = tallies ?? {},
+       studyDays = studyDays ?? {};
 
   factory Motivation.fromJson(Map<String, Object?> json) => Motivation(
     xpKeys: {...?(json['keys'] as List?)?.cast<String>()},
@@ -78,6 +80,10 @@ class Motivation {
             ],
         },
     },
+    studyDays: {
+      for (final e in ((json['studyDays'] as Map?) ?? const {}).entries)
+        e.key as String: [for (final d in e.value as List) (d as num).toInt()],
+    },
   );
 
   /// العناصر اللي خذات XP (`lesson:a0-01…`): ما تعطيش مرّة أخرى.
@@ -94,6 +100,10 @@ class Motivation {
 
   /// الإجابات حسب اليوم والمهارة: `[صحيحة، المجموع]`.
   final Map<String, Map<String, List<int>>> tallies;
+
+  /// أيام الدراسة ([DateTime.weekday]) من كل تاريخ تبدّلت فيه: تبديل الخطة
+  /// ما يبدّلش السلسلة متاع الأيام اللي فاتت.
+  final Map<String, List<int>> studyDays;
 
   int get totalXp => xpByDay.values.fold(0, (a, b) => a + b);
 
@@ -116,17 +126,49 @@ class Motivation {
     return give;
   }
 
-  /// الأيام المتتالية بنشاط، حتى اليوم (ولا البارح، كان اليوم مازال ما
-  /// تعلّمش: السلسلة ما تنقطعش حتى يفوت النهار).
-  int streak(Day today) {
-    var day = isActive(today) ? today : today.addDays(-1);
-    var count = 0;
-    while (isActive(day)) {
-      count++;
-      day = day.addDays(-1);
+  /// آخر يوم تعلّم فيه حتى [today]، ولا null.
+  Day? lastActive(Day today) {
+    String? last;
+    for (final d in activeDays) {
+      if (d.compareTo('$today') > 0) continue;
+      if (last == null || d.compareTo(last) > 0) last = d;
     }
-    return count;
+    return last == null ? null : Day.parse(last);
   }
+
+  /// السلسلة في [today] ([StreakState]). [defaultDays] أيام الدراسة كان ما
+  /// فماش [studyDays] (الفارغة = كل يوم).
+  StreakState streakState(Day today, {Set<int> defaultDays = const {}}) {
+    if (activeDays.isEmpty) return const StreakState();
+    final plans = [
+      for (final from in studyDays.keys.toList()..sort())
+        (Day.parse(from), studyDays[from]!.toSet()),
+    ];
+    Set<int> daysOn(Day day) {
+      // قبل أوّل خطة محفوظة: هي بيدها.
+      var days = plans.firstOrNull?.$2 ?? defaultDays;
+      for (final (from, set) in plans) {
+        if (from <= day) days = set;
+      }
+      return days;
+    }
+
+    var state = const StreakState();
+    final first = activeDays.reduce((a, b) => a.compareTo(b) <= 0 ? a : b);
+    for (var d = Day.parse(first); d <= today; d = d.addDays(1)) {
+      if (isActive(d)) {
+        state = state._learned();
+      } else if (d != today) {
+        // اليوم ما يقطعش السلسلة قبل ما يفوت.
+        final days = daysOn(d);
+        if (days.isEmpty || days.contains(d.weekday)) state = state._missed(d);
+      }
+    }
+    return state;
+  }
+
+  int streak(Day today, {Set<int> defaultDays = const {}}) =>
+      streakState(today, defaultDays: defaultDays).days;
 
   void tally(Day day, Skill skill, Tally t) {
     final list = tallies.putIfAbsent('$day', () => {})[skill.name] ??= [0, 0];
@@ -164,7 +206,50 @@ class Motivation {
     'active': activeDays.toList()..sort(),
     'badges': badges,
     'tallies': tallies,
+    'studyDays': studyDays,
   };
+}
+
+/// أيام متتالية باش يربح «حماية السلسلة».
+const streakShieldAfter = 7;
+
+/// السلسلة: الأيام اللي تعلّم فيها بلا ما يغيب نهار من أيام الدراسة متاعو
+/// (نهار الراحة ما يقطعهاش وما يزيدهاش).
+///
+/// «حماية السلسلة»: كل [streakShieldAfter] أيام متتالية تعطي وحدة (وحدة على
+/// الأكثر)، وتحمي نهار غياب واحد. بعدها يلزم [streakShieldAfter] أيام أخرى،
+/// فما تنجمش تتستعمل مرّتين في نفس الجمعة.
+class StreakState {
+  const StreakState({
+    this.days = 0,
+    this.shield = false,
+    this.shieldedOn,
+    this.run = 0,
+  });
+
+  final int days;
+
+  /// عندو حماية جاهزة.
+  final bool shield;
+
+  /// آخر نهار غياب حماتو الحماية في السلسلة هذي.
+  final Day? shieldedOn;
+
+  /// الأيام المتتالية من آخر حماية (ربحها ولا استعملها).
+  final int run;
+
+  StreakState _learned() {
+    final earned = run + 1 >= streakShieldAfter;
+    return StreakState(
+      days: days + 1,
+      shield: shield || earned,
+      shieldedOn: shieldedOn,
+      run: earned ? 0 : run + 1,
+    );
+  }
+
+  StreakState _missed(Day day) =>
+      shield ? StreakState(days: days, shieldedOn: day) : const StreakState();
 }
 
 // ── الشارات ─────────────────────────────────────────────────────────────

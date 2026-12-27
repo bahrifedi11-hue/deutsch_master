@@ -726,11 +726,11 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get reminderStreakTitle => 'سلسلتك في خطر';
+  String get reminderStreakTitle => 'سلسلتك مستمرّة';
 
   @override
   String reminderStreakBody(String days, String waiting) {
-    return 'تعلّمت $days. $waiting حافظ على السلسلة!';
+    return 'تعلّمت $days. $waiting دقائق قليلة تكفي لتستمرّ.';
   }
 
   @override
@@ -814,19 +814,19 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get reminderStreakTitle2 => 'لا تفقد سلسلتك';
+  String get reminderStreakTitle2 => 'سلسلة جميلة، أكملها';
 
   @override
   String reminderStreakBody2(String days, String waiting) {
-    return 'تعلّمت $days. تمرين واحد قبل النوم يكفي. $waiting';
+    return 'تعلّمت $days. تمرين واحد يكفي اليوم. $waiting';
   }
 
   @override
-  String get reminderStreakTitle3 => 'بقي القليل من اليوم';
+  String get reminderStreakTitle3 => 'يوم آخر في سلسلتك';
 
   @override
   String reminderStreakBody3(String days, String waiting) {
-    return 'تعلّمت $days، فلا تتوقّف الآن. $waiting';
+    return 'تعلّمت $days، أحسنت! $waiting';
   }
 
   @override
@@ -838,11 +838,11 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get reminderStreakTitle5 => 'أنقذ سلسلتك الليلة';
+  String get reminderStreakTitle5 => 'أضف يوماً إلى سلسلتك';
 
   @override
   String reminderStreakBody5(String waiting, String days) {
-    return '$waiting لا تتوقّف بعد أن تعلّمت $days.';
+    return '$waiting تعلّمت $days، واليوم فرصة ليوم آخر.';
   }
 
   @override
@@ -923,7 +923,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get streakStart => 'ابدأ سلسلتك اليوم';
 
   @override
-  String get streakKeep => 'تعلّم اليوم حتى لا تنقطع';
+  String get streakKeep => 'تعلّم اليوم لتستمرّ سلسلتك';
 
   @override
   String xpToday(int cap, int total) {
@@ -1577,7 +1577,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String readingIntro(int quizPercent, int aloudPercent) {
-    return 'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ($quizPercent% للنجاح)، ثم اقرأه بصوتك ($aloudPercent% للنجاح). يُفتح كل نص بعد إكمال الدرس الذي يسبقه.';
+    return 'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ($quizPercent% للنجاح)، ثم اقرأه بصوتك ($aloudPercent% للنجاح). يُفتح نص جديد كل يوم، بعد إكمال الدرس الذي يسبقه.';
   }
 
   @override
@@ -2575,7 +2575,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get conversationIntro =>
-      'استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. اختر أيّ موضوع تريد.';
+      'استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. يُفتح موضوع جديد كل يوم.';
 
   @override
   String get conversationDone => 'مكتمل';
@@ -3180,7 +3180,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get writingListIntro =>
-      'تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. اختر أيّ مهمّة تريد.';
+      'تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. تُفتح مهمّة جديدة كل يوم.';
 
   @override
   String writingPart(int number) {
@@ -3389,4 +3389,168 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get writingCorrectedText => 'نصّك بعد التصحيح';
+
+  @override
+  String get reminderComebackTitle => 'اشتقنا إليك';
+
+  @override
+  String reminderComebackBody(String waiting) {
+    return 'كل شيء في مكانه كما تركته. $waiting';
+  }
+
+  @override
+  String get reminderComebackTitle2 => 'أهلاً بعودتك متى شئت';
+
+  @override
+  String reminderComebackBody2(String waiting) {
+    return '$waiting خمس دقائق بداية جيدة.';
+  }
+
+  @override
+  String get reminderComebackTitle3 => 'نبدأ بشيء سهل؟';
+
+  @override
+  String reminderComebackBody3(String waiting) {
+    return 'راجع كلمة أو كلمتين، ثم أكمل. $waiting';
+  }
+
+  @override
+  String get reminderComebackTitle4 => 'ما تعلّمته ما زال معك';
+
+  @override
+  String reminderComebackBody4(String waiting) {
+    return 'الاستراحة لا تمحو تقدّمك. $waiting';
+  }
+
+  @override
+  String get reminderComebackTitle5 => 'يوم جديد، بداية جديدة';
+
+  @override
+  String reminderComebackBody5(String waiting) {
+    return '$waiting نحن هنا لنساعدك.';
+  }
+
+  @override
+  String get reminderEveningTitle => 'مساء الخير';
+
+  @override
+  String reminderEveningBody(String waiting) {
+    return 'جملة ألمانية واحدة تكفي لتختم يومك. $waiting';
+  }
+
+  @override
+  String get reminderEveningTitle2 => 'لحظة هادئة للألمانية';
+
+  @override
+  String reminderEveningBody2(String waiting) {
+    return '$waiting خذ وقتك.';
+  }
+
+  @override
+  String get reminderEveningTitle3 => 'كيف كان يومك؟';
+
+  @override
+  String reminderEveningBody3(String waiting) {
+    return 'إن بقيت لك دقائق، فتمرين قصير يكفي. $waiting';
+  }
+
+  @override
+  String get reminderEveningTitle4 => 'قبل أن ينتهي اليوم';
+
+  @override
+  String reminderEveningBody4(String waiting) {
+    return '$waiting وإن كنت متعباً، فغداً يوم آخر.';
+  }
+
+  @override
+  String get reminderEveningTitle5 => 'استمع قليلاً إلى الألمانية';
+
+  @override
+  String reminderEveningBody5(String waiting) {
+    return 'الاستماع أيضاً تعلّم. $waiting';
+  }
+
+  @override
+  String get reminderWeeklyTitle => 'مكانك محفوظ';
+
+  @override
+  String reminderWeeklyBody(String waiting) {
+    return 'عُد متى كنت مستعداً. $waiting';
+  }
+
+  @override
+  String get reminderWeeklyTitle2 => 'تحية من الألمانية';
+
+  @override
+  String reminderWeeklyBody2(String waiting) {
+    return '$waiting لا تحتاج إلى البدء من جديد.';
+  }
+
+  @override
+  String get reminderWeeklyTitle3 => 'هل عندك خمس دقائق هذا الأسبوع؟';
+
+  @override
+  String reminderWeeklyBody3(String waiting) {
+    return 'مرّة واحدة في الأسبوع أفضل من لا شيء. $waiting';
+  }
+
+  @override
+  String get reminderWeeklyTitle4 => 'هدفك ما زال ممكناً';
+
+  @override
+  String reminderWeeklyBody4(String waiting) {
+    return 'خطوة صغيرة تكفي للعودة. $waiting';
+  }
+
+  @override
+  String get streakShieldReady => 'حماية السلسلة جاهزة: تحمي يوم غياب واحداً';
+
+  @override
+  String get streakShieldUsed => 'حماية السلسلة حفظت سلسلتك';
+
+  @override
+  String dailyToday(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'مهامّ اليوم',
+      two: 'مهمّتا اليوم',
+      one: 'مهمّة اليوم',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String dailyTodayNamed(String title) {
+    return 'مهمّة اليوم: $title';
+  }
+
+  @override
+  String get dailyTomorrow => 'المهمّة الجديدة غداً';
+
+  @override
+  String get dailyTomorrowBody =>
+      'أكملت مهمّة اليوم. تُفتح مهمّة جديدة كل يوم، وما أكملته تعيده متى شئت.';
+
+  @override
+  String dailyRemaining(int count) {
+    return 'المتبقّي: $count';
+  }
+
+  @override
+  String get dailyDone => 'أكملتها';
+
+  @override
+  String get dailyUpcoming => 'القادمة';
+
+  @override
+  String get dailyLocked => 'تُفتح لاحقاً، واحدة كل يوم';
+
+  @override
+  String get dailyOpensTomorrow => 'تُفتح غداً';
+
+  @override
+  String leaderboardOvertaken(String name) {
+    return '$name فاتك، ارجع!';
+  }
 }

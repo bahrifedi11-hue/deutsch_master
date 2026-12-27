@@ -182,6 +182,7 @@ Json _mergeCore(Json base, Json local, Json remote) {
       (l, r) =>
           _best(l, r, ReadingResult.fromJson, (r, l) => r.isBetterThan(l)),
     ),
+    'readingDone': union('readingDone', _earlier),
     'conversations': union('conversations', _earlier),
     'writingDone': union('writingDone', _earlier),
     'placement': _mergeValue(
@@ -282,6 +283,13 @@ Json _mergeMotivation(Json base, Json local, Json remote) {
     }.toList()..sort(),
     'badges': badges,
     'tallies': tallies,
+    // زوز خطط في نفس النهار: متاع الهاتف هذا، كيف `plan`.
+    'studyDays': _mergeMaps(
+      _map(base['studyDays']),
+      _map(local['studyDays']),
+      _map(remote['studyDays']),
+      _mine,
+    ),
   });
   return merged;
 }

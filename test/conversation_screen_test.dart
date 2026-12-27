@@ -26,10 +26,38 @@ import 'helpers.dart';
 final _arabic = RegExp(r'[\u0600-\u06FF]');
 final _topic = ConversationCatalog.all.first;
 final _unit = _topic.unit('A1');
+final _a1 = _topicsOf('A1');
+
+List<ConversationTopic> _topicsOf(String level) => [
+  for (final t in ConversationCatalog.all)
+    if (t.hasLevel(level)) t,
+];
+
+Future<void> _scrollToKey(WidgetTester tester, String key) async {
+  await tester.scrollUntilVisible(
+    _key(key),
+    400,
+    scrollable: find.byType(Scrollable).hitTestable().last,
+  );
+  await tester.drag(
+    find.byType(ListView).hitTestable().last,
+    const Offset(0, -300),
+  );
+  await tester.pumpAndSettle();
+}
 
 Finder _key(String key) => find.byKey(ValueKey(key));
 
+/// القائمة بالمواضيع الكل مفتوحة (وضع المطوّر): الحدّ اليومي في
+/// `daily_tasks_test.dart`.
 Future<void> _openList(WidgetTester tester, {String level = 'A1'}) async {
+  tester
+          .element(find.byType(AppNavBar))
+          .getInheritedWidgetOfExactType<ProgressScope>()!
+          .notifier!
+          .developerMode =
+      true;
+  await tester.pump();
   ConversationListScreen.open(
     tester.element(find.byType(AppNavBar)),
     level,
@@ -93,18 +121,23 @@ void main() {
     );
     await tester.pumpAndSettle();
     await scrollTo(tester, _key('conversation-A1'));
-    expect(find.text('أكملت 0 من 12 موضوعاً'), findsOneWidget);
-    expect(find.text('الموضوع التالي: ${_topic.title}'), findsOneWidget);
+    expect(
+      find.text('أكملت 0 من ${arL10n.countTopicsOblique(_a1.length)}'),
+      findsOneWidget,
+    );
+    expect(find.text('مهمّة اليوم: ${_topic.title}'), findsOneWidget);
     expect(_key('conversation-A0'), findsNothing);
     await tapVisible(tester, _key('conversation-A1'));
     expect(_key('conversations-done'), findsOneWidget);
   });
 
-  testWidgets('المواضيع الـ12 الكل تتفتح، في كل مستوى', (tester) async {
+  testWidgets('مواضيع كل مستوى تتفتح', (tester) async {
     await pumpApp(tester);
     for (final level in conversationLevels) {
       await _openList(tester, level: level);
-      for (final t in ConversationCatalog.all) {
+      // عيّنة: الـ12 الأوائل، ومن بعد واحد من كل عشرة.
+      for (final (i, t) in _topicsOf(level).indexed) {
+        if (i >= 12 && i % 10 != 0) continue;
         await _openTopic(tester, t.id);
         expect(
           find.text(t.unit(level).dialogue.first.german),
@@ -164,7 +197,11 @@ void main() {
 
     await _next(tester, arL10n.conversationBack);
     await _scrollUp(tester);
-    expect(find.text('أكملت 1 من 12 موضوعاً'), findsOneWidget);
+    expect(
+      find.text('أكملت 1 من ${arL10n.countTopicsOblique(_a1.length)}'),
+      findsOneWidget,
+    );
+    await _scrollToKey(tester, 'daily-done');
     expect(find.text(arL10n.conversationDone), findsOneWidget);
   });
 
@@ -190,10 +227,7 @@ void main() {
     await tapVisible(tester, _key('conversation-next-topic'));
     expect(_key('conversation-finished'), findsNothing);
     expect(_key('conversation-dialogue'), findsOneWidget);
-    expect(
-      find.text(third.unit('A1').dialogue.first.german),
-      findsOneWidget,
-    );
+    expect(find.text(third.unit('A1').dialogue.first.german), findsOneWidget);
     await tester.tap(find.byType(BackButton));
     await tester.pumpAndSettle();
     expect(find.byType(ConversationListScreen), findsOneWidget);
@@ -202,7 +236,7 @@ void main() {
   testWidgets('النهاية: آخر موضوع يرجع لأوّل واحد ناقص', (tester) async {
     await pumpApp(tester);
     await _openList(tester);
-    await _openTopic(tester, ConversationCatalog.all.last.id);
+    await _openTopic(tester, _a1.last.id);
     await finishTopic(tester);
     expect(find.text(arL10n.conversationNext(_topic.title)), findsOneWidget);
   });
@@ -211,7 +245,7 @@ void main() {
     tester,
   ) async {
     final c = await pumpApp(tester);
-    for (final t in ConversationCatalog.all) {
+    for (final t in _a1) {
       await c.completeConversation(t, 'A1');
     }
     await _openList(tester);
@@ -409,8 +443,10 @@ void main() {
     expect(c.xpToday, 20);
     await c.completeConversation(_topic, 'A2');
     expect(c.xpToday, 40);
-    for (final t in ConversationCatalog.all) {
+    for (final t in _topicsOf('B1')) {
       await c.completeConversation(t, 'B1');
+    }
+    for (final t in _topicsOf('B2')) {
       await c.completeConversation(t, 'B2');
     }
     expect(c.xpToday, Xp.dailyCap);

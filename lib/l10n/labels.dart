@@ -205,6 +205,35 @@ extension ExamLabels on AppLocalizations {
         _ => (reminderLaterTitle5, reminderLaterBody5(waiting)),
       };
 
+  /// أوّل تذكير في النهار بعد غياب نهار ولا أكثر (العنوان، النص)، حسب [variant].
+  (String, String) comebackReminder(int variant, String waiting) =>
+      switch (variant % 5) {
+        0 => (reminderComebackTitle, reminderComebackBody(waiting)),
+        1 => (reminderComebackTitle2, reminderComebackBody2(waiting)),
+        2 => (reminderComebackTitle3, reminderComebackBody3(waiting)),
+        3 => (reminderComebackTitle4, reminderComebackBody4(waiting)),
+        _ => (reminderComebackTitle5, reminderComebackBody5(waiting)),
+      };
+
+  /// آخر تذكير في النهار، من ثالث نهار غياب (العنوان، النص)، حسب [variant].
+  (String, String) eveningReminder(int variant, String waiting) =>
+      switch (variant % 5) {
+        0 => (reminderEveningTitle, reminderEveningBody(waiting)),
+        1 => (reminderEveningTitle2, reminderEveningBody2(waiting)),
+        2 => (reminderEveningTitle3, reminderEveningBody3(waiting)),
+        3 => (reminderEveningTitle4, reminderEveningBody4(waiting)),
+        _ => (reminderEveningTitle5, reminderEveningBody5(waiting)),
+      };
+
+  /// تذكير الأسبوع كي طال الغياب (العنوان، النص)، حسب [variant].
+  (String, String) weeklyReminder(int variant, String waiting) =>
+      switch (variant % 4) {
+        0 => (reminderWeeklyTitle, reminderWeeklyBody(waiting)),
+        1 => (reminderWeeklyTitle2, reminderWeeklyBody2(waiting)),
+        2 => (reminderWeeklyTitle3, reminderWeeklyBody3(waiting)),
+        _ => (reminderWeeklyTitle4, reminderWeeklyBody4(waiting)),
+      };
+
   /// تنبيه السلسلة (العنوان، النص)، حسب [variant].
   (String, String) streakReminder(int variant, String days, String waiting) =>
       switch (variant % 5) {

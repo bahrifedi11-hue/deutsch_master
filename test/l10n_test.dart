@@ -120,7 +120,10 @@ void main() {
     expect(en.countQuestions(0), '0 questions');
     expect(en.countQuestions(1), '1 question');
     expect(en.countWords(805), '805 words');
-    expect(en.examUnanswered(1), startsWith('You haven’t answered 1 question.'));
+    expect(
+      en.examUnanswered(1),
+      startsWith('You haven’t answered 1 question.'),
+    );
     expect(AppLanguage.english.available, isFalse);
     expect(en.comingSoon, AppLanguage.english.comingSoon);
   });

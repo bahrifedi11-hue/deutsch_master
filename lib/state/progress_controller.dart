@@ -18,6 +18,7 @@ import '../l10n/l10n.dart';
 import '../models/challenge.dart';
 import '../models/conversation.dart';
 import '../models/writing.dart';
+import '../models/daily_tasks.dart';
 import '../models/day.dart';
 import '../models/app_language.dart';
 import '../models/exam.dart';
@@ -27,6 +28,7 @@ import '../models/exercise_key.dart';
 import '../models/lesson_status.dart';
 import '../models/motivation.dart';
 import '../models/reminder_plan.dart';
+import '../services/device_clock.dart';
 import '../services/reminders.dart';
 import '../models/level.dart';
 import '../models/quiz_track.dart';
@@ -139,6 +141,7 @@ class ProgressController extends ChangeNotifier {
     fill(_bestExamResults, _store.loadBestExamResults());
     fill(_examAttempts, _store.loadLevelExamAttempts());
     fill(_readingResults, _store.loadReadingResults());
+    fill(_readingDone, _store.loadReadingDone());
     fill(_conversationsDone, _store.loadConversationsDone());
     fill(_writingDone, _store.loadWritingDone());
     fill(_mistakes, _store.loadMistakes());
@@ -288,6 +291,7 @@ class ProgressController extends ChangeNotifier {
   final Map<String, LevelExamAttempts> _examAttempts = {};
   final Map<String, WordReview> _wordReviews = {};
   final Map<String, ReadingResult> _readingResults = {};
+  final Map<String, String> _readingDone = {};
   final Map<String, String> _conversationsDone = {};
   final Map<String, String> _writingDone = {};
   final Map<String, ChallengeResult> _challengeResults;
@@ -308,7 +312,37 @@ class ProgressController extends ChangeNotifier {
   /// يجدول التذكيرات (`main` يحطّ [LocalReminders]).
   ReminderScheduler reminders = NoReminders();
 
+  /// وقت ما يتبدّلش مع ساعة الهاتف (`main` يحطّ [PlatformDeviceClock]).
+  DeviceClock? deviceClock;
+
+  /// قدّاش الساعة مقدّمة على الوقت الحقيقي ([refreshClock]).
+  Duration _clockAhead = Duration.zero;
+
   Day get today => Day.of(clock());
+
+  /// اليوم للمهام اليومية: تقديم ساعة الهاتف ما يفتح شي.
+  Day get taskDay => Day.of(clock().subtract(_clockAhead));
+
+  /// يقارن الساعة مع وقت الهاتف الداخلي. كي يتحلّ التطبيق ولا يرجع من
+  /// الخلفية: تبديل الساعة يصير في الإعدادات.
+  Future<void> refreshClock() async {
+    final device = await deviceClock?.read();
+    if (device == null) return;
+    final wall = clock();
+    final ahead = clockAhead(
+      wall,
+      device,
+      ClockAnchor.tryParse(_store.loadClockAnchor()),
+    );
+    if (ahead == Duration.zero) {
+      await _store.saveClockAnchor(
+        '${ClockAnchor(wall: wall, elapsed: device.elapsed, boot: device.boot)}',
+      );
+    }
+    if (ahead == _clockAhead) return;
+    _clockAhead = ahead;
+    notifyListeners();
+  }
 
   // ── وضع المطوّر ───────────────────────────────────────────────────────
 
@@ -994,7 +1028,14 @@ class ProgressController extends ChangeNotifier {
   int xpOn(Day day) => _motivation.xpOn(day);
 
   /// الأيام المتتالية بنشاط حقيقي (حتى اليوم ولا البارح).
-  int get streak => _motivation.streak(today);
+  int get streak => streakState.days;
+
+  /// السلسلة، وحماية السلسلة.
+  StreakState get streakState => _streakOn(today);
+
+  /// أيام الراحة في خطة الطالب ما تقطعش السلسلة.
+  StreakState _streakOn(Day day) =>
+      _motivation.streakState(day, defaultDays: _studyPlan?.days ?? const {});
 
   /// تعلّم اليوم (نشاط حقيقي، موش فتح التطبيق برك).
   bool get activeToday => _motivation.isActive(today);
@@ -1031,7 +1072,7 @@ class ProgressController extends ChangeNotifier {
   }
 
   void _checkBadges(Day t) {
-    final streakNow = _motivation.streak(t);
+    final streakNow = _streakOn(t).days;
     final words = learnedWordCount;
     final earned = <String>{
       if (_completed.isNotEmpty) 'first-lesson',
@@ -1191,6 +1232,7 @@ class ProgressController extends ChangeNotifier {
   /// كي يتحلّ التطبيق ولا يرجع من الخلفية: الإذن ينجم يتبدّل من إعدادات
   /// الهاتف، والتذكيرات تتجدول لأيام جداد.
   Future<void> refreshReminders() async {
+    await refreshClock();
     _setRemindersAllowed(await reminders.isAllowed());
     await rescheduleReminders();
   }
@@ -1230,13 +1272,89 @@ class ProgressController extends ChangeNotifier {
         l10n: l10n,
         plan: plan,
         now: clock(),
-        activeToday: activeToday,
-        streak: streak,
+        lastActive: _motivation.lastActive(today),
+        streakOn: (day) => _streakOn(day).days,
         waitingToday: _waiting(l10n, today: true),
         waitingLater: _waiting(l10n, today: false),
         settings: _reminderSettings,
       ),
       channel,
+    );
+  }
+
+  // ── المهام اليومية ────────────────────────────────────────────────────
+
+  /// قدّاش مهمّة جديدة مفتوحة اليوم في مهارة، في المستويات الكل مع بعضهم.
+  /// null = بلا حدّ (وضع المطوّر). تبدا من أوّل يوم في أوّل مستوى فيه
+  /// المهارة ([levelCodes]).
+  int? _dailyOpen(Iterable<String> levelCodes, Iterable<String?> doneOn) {
+    if (_developerMode) return null;
+    var start = taskDay;
+    for (final code in levelCodes) {
+      final from = _levelStarts[code];
+      if (from == null) continue;
+      final day = Day.parse(from);
+      if (day <= start) start = day;
+    }
+    return dailyAvailable(
+      today: taskDay,
+      start: start,
+      done: [
+        for (final d in doneOn)
+          if (d != null) Day.parse(d),
+      ],
+    );
+  }
+
+  /// نصوص [level] كيف تتعرض اليوم. النص اللي جرّبو (نجح ولا لا) يقعد مفتوح؛
+  /// الجديد يلزمو كذلك الدرس متاعو.
+  DailyTasks<ReadingPassage> dailyReadings(LevelDefinition level) =>
+      DailyTasks.of(
+        level.readings,
+        available: _dailyOpen([
+          for (final l in _levels) l.code,
+        ], _readingDone.values),
+        isDone: (r) => _readingResults.containsKey(r.id),
+        canOpen: isReadingUnlocked,
+      );
+
+  /// النص ينجم يتقرا توّا: جرّبو قبل، ولا من نصوص اليوم.
+  bool isReadingOpen(ReadingPassage passage) {
+    final level = _level(passage.levelCode);
+    if (level == null) return false;
+    if (_readingResults.containsKey(passage.id)) return true;
+    return dailyReadings(level).today.any((r) => r.id == passage.id);
+  }
+
+  DailyTasks<ConversationTopic> dailyConversations(String levelCode) =>
+      DailyTasks.of(
+        conversationsFor(levelCode),
+        available: _dailyOpen(conversationLevels, _conversationsDone.values),
+        isDone: (t) => isConversationDone(t, levelCode),
+        canOpen: (t) => isTranslated(t.id),
+      );
+
+  /// مهام الكتابة مجمّعة حسب النهار ([dailyWritingSets]): في A1 استمارة
+  /// ورسالة مع بعضهم.
+  DailyTasks<WritingSet> dailyWriting(String levelCode) {
+    final sets = {
+      for (final code in writingLevels)
+        code: dailyWritingSets(writingParts(code)),
+    };
+    // النهار كمل كي تكمل مهامو الكل: يوم آخر وحدة.
+    String? doneOn(WritingSet set) {
+      final days = [for (final (_, u) in set) _writingDone[u.id]];
+      if (days.contains(null)) return null;
+      return days.cast<String>().reduce((a, b) => a.compareTo(b) >= 0 ? a : b);
+    }
+
+    return DailyTasks.of(
+      sets[levelCode] ?? const [],
+      available: _dailyOpen(writingLevels, [
+        for (final set in sets.values.expand((s) => s)) doneOn(set),
+      ]),
+      isDone: (set) => doneOn(set) != null,
+      canOpen: (set) => set.every((e) => isTranslated(e.$2.id)),
     );
   }
 
@@ -1282,9 +1400,20 @@ class ProgressController extends ChangeNotifier {
   bool get onboardingDone => _studyPlan != null || _completed.isNotEmpty;
 
   Future<void> saveStudyPlan(StudyPlan plan) async {
+    // الأيام الجديدة من اليوم برك: السلسلة اللي فاتت تقعد كيف ما هي.
+    final days = _motivation.studyDays;
+    final old = _studyPlan;
+    if (days.isEmpty && old != null) {
+      days['${today.addDays(-1)}'] = old.days.toList()..sort();
+    }
+    days['$today'] = plan.days.toList()..sort();
     _studyPlan = plan;
     notifyListeners();
-    await Future.wait([_store.saveStudyPlan(plan), rescheduleReminders()]);
+    await Future.wait([
+      _store.saveStudyPlan(plan),
+      _store.saveMotivation(_motivation),
+      rescheduleReminders(),
+    ]);
   }
 
   // ── لغة الشرح ─────────────────────────────────────────────────────────
@@ -1386,6 +1515,7 @@ class ProgressController extends ChangeNotifier {
     );
     final previous = _readingResults[passage.id];
     final better = previous == null || result.isBetterThan(previous);
+    if (previous == null) _readingDone[passage.id] = '$taskDay';
     if (better) _readingResults[passage.id] = result;
     final saves = _activity([
       if (result.passed) ('reading:${passage.id}', Xp.reading),
@@ -1393,6 +1523,7 @@ class ProgressController extends ChangeNotifier {
     notifyListeners();
     await Future.wait([
       ...saves,
+      if (previous == null) _store.saveReadingDone(_readingDone),
       if (better) _store.saveReadingResults(_readingResults),
     ]);
   }
@@ -1405,8 +1536,16 @@ class ProgressController extends ChangeNotifier {
   bool isConversationDone(ConversationTopic topic, String levelCode) =>
       _conversationsDone.containsKey(topic.unitKey(levelCode));
 
+  /// مواضيع [levelCode] بالترتيب.
+  List<ConversationTopic> conversationsFor(String levelCode) => [
+    for (final t in conversations)
+      if (t.hasLevel(levelCode)) t,
+  ];
+
   int conversationsDone(String levelCode) =>
-      conversations.where((t) => isConversationDone(t, levelCode)).length;
+      conversationsFor(levelCode)
+          .where((t) => isConversationDone(t, levelCode))
+          .length;
 
   /// كمّل الموضوع في المستوى: نشاط في السلسلة، و[Xp.conversation] مرّة
   /// وحدة لكل موضوع في كل مستوى.
@@ -1414,7 +1553,7 @@ class ProgressController extends ChangeNotifier {
     ConversationTopic topic,
     String levelCode,
   ) async {
-    _conversationsDone.putIfAbsent(topic.unitKey(levelCode), () => '$today');
+    _conversationsDone.putIfAbsent(topic.unitKey(levelCode), () => '$taskDay');
     final saves = _activity([
       ('conversation:${topic.unitKey(levelCode)}', Xp.conversation),
     ]);
@@ -1452,7 +1591,7 @@ class ProgressController extends ChangeNotifier {
 
   /// كمّل المهمّة: نشاط في السلسلة، و[Xp.writing] مرّة وحدة.
   Future<void> completeWriting(WritingUnit unit) async {
-    _writingDone.putIfAbsent(unit.id, () => '$today');
+    _writingDone.putIfAbsent(unit.id, () => '$taskDay');
     final saves = _activity([('writing:${unit.id}', Xp.writing)]);
     notifyListeners();
     await Future.wait([...saves, _store.saveWritingDone(_writingDone)]);

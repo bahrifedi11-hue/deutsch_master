@@ -880,13 +880,13 @@ abstract class AppLocalizations {
   /// No description provided for @reminderStreakTitle.
   ///
   /// In ar, this message translates to:
-  /// **'سلسلتك في خطر'**
+  /// **'سلسلتك مستمرّة'**
   String get reminderStreakTitle;
 
   /// No description provided for @reminderStreakBody.
   ///
   /// In ar, this message translates to:
-  /// **'تعلّمت {days}. {waiting} حافظ على السلسلة!'**
+  /// **'تعلّمت {days}. {waiting} دقائق قليلة تكفي لتستمرّ.'**
   String reminderStreakBody(String days, String waiting);
 
   /// No description provided for @reminderStudyTitle2.
@@ -1012,25 +1012,25 @@ abstract class AppLocalizations {
   /// No description provided for @reminderStreakTitle2.
   ///
   /// In ar, this message translates to:
-  /// **'لا تفقد سلسلتك'**
+  /// **'سلسلة جميلة، أكملها'**
   String get reminderStreakTitle2;
 
   /// No description provided for @reminderStreakBody2.
   ///
   /// In ar, this message translates to:
-  /// **'تعلّمت {days}. تمرين واحد قبل النوم يكفي. {waiting}'**
+  /// **'تعلّمت {days}. تمرين واحد يكفي اليوم. {waiting}'**
   String reminderStreakBody2(String days, String waiting);
 
   /// No description provided for @reminderStreakTitle3.
   ///
   /// In ar, this message translates to:
-  /// **'بقي القليل من اليوم'**
+  /// **'يوم آخر في سلسلتك'**
   String get reminderStreakTitle3;
 
   /// No description provided for @reminderStreakBody3.
   ///
   /// In ar, this message translates to:
-  /// **'تعلّمت {days}، فلا تتوقّف الآن. {waiting}'**
+  /// **'تعلّمت {days}، أحسنت! {waiting}'**
   String reminderStreakBody3(String days, String waiting);
 
   /// No description provided for @reminderStreakTitle4.
@@ -1048,13 +1048,13 @@ abstract class AppLocalizations {
   /// No description provided for @reminderStreakTitle5.
   ///
   /// In ar, this message translates to:
-  /// **'أنقذ سلسلتك الليلة'**
+  /// **'أضف يوماً إلى سلسلتك'**
   String get reminderStreakTitle5;
 
   /// No description provided for @reminderStreakBody5.
   ///
   /// In ar, this message translates to:
-  /// **'{waiting} لا تتوقّف بعد أن تعلّمت {days}.'**
+  /// **'{waiting} تعلّمت {days}، واليوم فرصة ليوم آخر.'**
   String reminderStreakBody5(String waiting, String days);
 
   /// No description provided for @notificationsTitle.
@@ -1192,7 +1192,7 @@ abstract class AppLocalizations {
   /// No description provided for @streakKeep.
   ///
   /// In ar, this message translates to:
-  /// **'تعلّم اليوم حتى لا تنقطع'**
+  /// **'تعلّم اليوم لتستمرّ سلسلتك'**
   String get streakKeep;
 
   /// الجملة تبدا بكلمة من اللغة (موش XP) باش الأرقام يقعدو في بلاصتهم.
@@ -2217,7 +2217,7 @@ abstract class AppLocalizations {
   /// No description provided for @readingIntro.
   ///
   /// In ar, this message translates to:
-  /// **'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ({quizPercent}% للنجاح)، ثم اقرأه بصوتك ({aloudPercent}% للنجاح). يُفتح كل نص بعد إكمال الدرس الذي يسبقه.'**
+  /// **'استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ({quizPercent}% للنجاح)، ثم اقرأه بصوتك ({aloudPercent}% للنجاح). يُفتح نص جديد كل يوم، بعد إكمال الدرس الذي يسبقه.'**
   String readingIntro(int quizPercent, int aloudPercent);
 
   /// No description provided for @readingAfterLesson.
@@ -3797,7 +3797,7 @@ abstract class AppLocalizations {
   /// No description provided for @conversationIntro.
   ///
   /// In ar, this message translates to:
-  /// **'استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. اختر أيّ موضوع تريد.'**
+  /// **'استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. يُفتح موضوع جديد كل يوم.'**
   String get conversationIntro;
 
   /// No description provided for @conversationDone.
@@ -4823,7 +4823,7 @@ abstract class AppLocalizations {
   /// No description provided for @writingListIntro.
   ///
   /// In ar, this message translates to:
-  /// **'تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. اختر أيّ مهمّة تريد.'**
+  /// **'تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. تُفتح مهمّة جديدة كل يوم.'**
   String get writingListIntro;
 
   /// No description provided for @writingPart.
@@ -5173,6 +5173,246 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'نصّك بعد التصحيح'**
   String get writingCorrectedText;
+
+  /// No description provided for @reminderComebackTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اشتقنا إليك'**
+  String get reminderComebackTitle;
+
+  /// No description provided for @reminderComebackBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل شيء في مكانه كما تركته. {waiting}'**
+  String reminderComebackBody(String waiting);
+
+  /// No description provided for @reminderComebackTitle2.
+  ///
+  /// In ar, this message translates to:
+  /// **'أهلاً بعودتك متى شئت'**
+  String get reminderComebackTitle2;
+
+  /// No description provided for @reminderComebackBody2.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} خمس دقائق بداية جيدة.'**
+  String reminderComebackBody2(String waiting);
+
+  /// No description provided for @reminderComebackTitle3.
+  ///
+  /// In ar, this message translates to:
+  /// **'نبدأ بشيء سهل؟'**
+  String get reminderComebackTitle3;
+
+  /// No description provided for @reminderComebackBody3.
+  ///
+  /// In ar, this message translates to:
+  /// **'راجع كلمة أو كلمتين، ثم أكمل. {waiting}'**
+  String reminderComebackBody3(String waiting);
+
+  /// No description provided for @reminderComebackTitle4.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما تعلّمته ما زال معك'**
+  String get reminderComebackTitle4;
+
+  /// No description provided for @reminderComebackBody4.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاستراحة لا تمحو تقدّمك. {waiting}'**
+  String reminderComebackBody4(String waiting);
+
+  /// No description provided for @reminderComebackTitle5.
+  ///
+  /// In ar, this message translates to:
+  /// **'يوم جديد، بداية جديدة'**
+  String get reminderComebackTitle5;
+
+  /// No description provided for @reminderComebackBody5.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} نحن هنا لنساعدك.'**
+  String reminderComebackBody5(String waiting);
+
+  /// No description provided for @reminderEveningTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'مساء الخير'**
+  String get reminderEveningTitle;
+
+  /// No description provided for @reminderEveningBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'جملة ألمانية واحدة تكفي لتختم يومك. {waiting}'**
+  String reminderEveningBody(String waiting);
+
+  /// No description provided for @reminderEveningTitle2.
+  ///
+  /// In ar, this message translates to:
+  /// **'لحظة هادئة للألمانية'**
+  String get reminderEveningTitle2;
+
+  /// No description provided for @reminderEveningBody2.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} خذ وقتك.'**
+  String reminderEveningBody2(String waiting);
+
+  /// No description provided for @reminderEveningTitle3.
+  ///
+  /// In ar, this message translates to:
+  /// **'كيف كان يومك؟'**
+  String get reminderEveningTitle3;
+
+  /// No description provided for @reminderEveningBody3.
+  ///
+  /// In ar, this message translates to:
+  /// **'إن بقيت لك دقائق، فتمرين قصير يكفي. {waiting}'**
+  String reminderEveningBody3(String waiting);
+
+  /// No description provided for @reminderEveningTitle4.
+  ///
+  /// In ar, this message translates to:
+  /// **'قبل أن ينتهي اليوم'**
+  String get reminderEveningTitle4;
+
+  /// No description provided for @reminderEveningBody4.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} وإن كنت متعباً، فغداً يوم آخر.'**
+  String reminderEveningBody4(String waiting);
+
+  /// No description provided for @reminderEveningTitle5.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع قليلاً إلى الألمانية'**
+  String get reminderEveningTitle5;
+
+  /// No description provided for @reminderEveningBody5.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاستماع أيضاً تعلّم. {waiting}'**
+  String reminderEveningBody5(String waiting);
+
+  /// No description provided for @reminderWeeklyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكانك محفوظ'**
+  String get reminderWeeklyTitle;
+
+  /// No description provided for @reminderWeeklyBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'عُد متى كنت مستعداً. {waiting}'**
+  String reminderWeeklyBody(String waiting);
+
+  /// No description provided for @reminderWeeklyTitle2.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحية من الألمانية'**
+  String get reminderWeeklyTitle2;
+
+  /// No description provided for @reminderWeeklyBody2.
+  ///
+  /// In ar, this message translates to:
+  /// **'{waiting} لا تحتاج إلى البدء من جديد.'**
+  String reminderWeeklyBody2(String waiting);
+
+  /// No description provided for @reminderWeeklyTitle3.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل عندك خمس دقائق هذا الأسبوع؟'**
+  String get reminderWeeklyTitle3;
+
+  /// No description provided for @reminderWeeklyBody3.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرّة واحدة في الأسبوع أفضل من لا شيء. {waiting}'**
+  String reminderWeeklyBody3(String waiting);
+
+  /// No description provided for @reminderWeeklyTitle4.
+  ///
+  /// In ar, this message translates to:
+  /// **'هدفك ما زال ممكناً'**
+  String get reminderWeeklyTitle4;
+
+  /// No description provided for @reminderWeeklyBody4.
+  ///
+  /// In ar, this message translates to:
+  /// **'خطوة صغيرة تكفي للعودة. {waiting}'**
+  String reminderWeeklyBody4(String waiting);
+
+  /// No description provided for @streakShieldReady.
+  ///
+  /// In ar, this message translates to:
+  /// **'حماية السلسلة جاهزة: تحمي يوم غياب واحداً'**
+  String get streakShieldReady;
+
+  /// No description provided for @streakShieldUsed.
+  ///
+  /// In ar, this message translates to:
+  /// **'حماية السلسلة حفظت سلسلتك'**
+  String get streakShieldUsed;
+
+  /// No description provided for @dailyToday.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, one{مهمّة اليوم} two{مهمّتا اليوم} other{مهامّ اليوم}}'**
+  String dailyToday(int count);
+
+  /// No description provided for @dailyTodayNamed.
+  ///
+  /// In ar, this message translates to:
+  /// **'مهمّة اليوم: {title}'**
+  String dailyTodayNamed(String title);
+
+  /// No description provided for @dailyTomorrow.
+  ///
+  /// In ar, this message translates to:
+  /// **'المهمّة الجديدة غداً'**
+  String get dailyTomorrow;
+
+  /// No description provided for @dailyTomorrowBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت مهمّة اليوم. تُفتح مهمّة جديدة كل يوم، وما أكملته تعيده متى شئت.'**
+  String get dailyTomorrowBody;
+
+  /// No description provided for @dailyRemaining.
+  ///
+  /// In ar, this message translates to:
+  /// **'المتبقّي: {count}'**
+  String dailyRemaining(int count);
+
+  /// No description provided for @dailyDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملتها'**
+  String get dailyDone;
+
+  /// No description provided for @dailyUpcoming.
+  ///
+  /// In ar, this message translates to:
+  /// **'القادمة'**
+  String get dailyUpcoming;
+
+  /// No description provided for @dailyLocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُفتح لاحقاً، واحدة كل يوم'**
+  String get dailyLocked;
+
+  /// No description provided for @dailyOpensTomorrow.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُفتح غداً'**
+  String get dailyOpensTomorrow;
+
+  /// No description provided for @leaderboardOvertaken.
+  ///
+  /// In ar, this message translates to:
+  /// **'{name} فاتك، ارجع!'**
+  String leaderboardOvertaken(String name);
 }
 
 class _AppLocalizationsDelegate

@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'exercise.dart';
 import 'lesson.dart';
 
@@ -146,6 +148,29 @@ class WritingField {
         TypingExercise.normalize(s).replaceAll(RegExp(r'\s+'), '');
     return answers.any((a) => clean(a) == clean(input));
   }
+}
+
+/// مهام نهار واحد، كل وحدة بالجزء متاعها.
+typedef WritingSet = List<(WritingPart, WritingUnit)>;
+
+/// أجزاء مستوى [parts] مقسومة على الأيام. A1: الاستمارة والرسالة مع بعضهم
+/// (قصار، والامتحان فيه الزوز). من A2: مهمّة وحدة، والأجزاء تتداول.
+List<WritingSet> dailyWritingSets(List<WritingPart> parts) {
+  final rounds = parts.fold(0, (n, p) => max(n, p.units.length));
+  return [
+    for (var i = 0; i < rounds; i++)
+      ...switch ([
+        for (final p in parts)
+          if (i < p.units.length) (p, p.units[i]),
+      ]) {
+        final round when parts.any((p) => p.kind == WritingKind.form) => [
+          round,
+        ],
+        final round => [
+          for (final task in round) [task],
+        ],
+      },
+  ];
 }
 
 /// الكلمات كيف يعدّوها في الامتحان: كل مجموعة حروف فيها حرف ولا رقم.

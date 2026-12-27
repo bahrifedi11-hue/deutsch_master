@@ -27,9 +27,10 @@ StudyPlan _plan(
 /// الخميس 3/12 الساعة 12.
 final _now = DateTime(2026, 12, 3, 12);
 
+/// [away]: قدّاش من نهار فات من آخر نهار تعلّم فيه (1 = البارح).
 List<PlannedReminder> _reminders({
   StudyPlan? plan,
-  bool activeToday = false,
+  int away = 1,
   int streak = 0,
   DateTime? now,
   AppLocalizations? l10n,
@@ -38,8 +39,10 @@ List<PlannedReminder> _reminders({
   l10n: l10n ?? arL10n,
   plan: plan ?? _plan(18),
   now: now ?? _now,
-  activeToday: activeToday,
-  streak: streak,
+  lastActive: Day.of(now ?? _now).addDays(-away),
+  // السلسلة تعيش أوّل نهار غياب برك.
+  streakOn: (day) =>
+      day.daysSince(Day.of(now ?? _now).addDays(-away)) == 1 ? streak : 0,
   waitingToday: 'ينتظرك درس «اليوم».',
   waitingLater: 'ينتظرك درس «غداً».',
   settings: settings,
@@ -77,65 +80,108 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   group('planReminders', () {
-    test('في وقت الدراسة وبعد ساعتين، أيام الدراسة برك', () {
+    test('يكثرو مع الغياب: 1، 2، 3، ومن بعد أسبوع واحد في الجمعة', () {
+      // الخميس 3/12؛ آخر نهار تعلّم فيه البارح، وكل الأيام دراسة.
+      final r = _reminders(plan: _plan(14, 0, {...weekdays}));
+      List<int> hours(int d) => [for (final t in _on(r, d)) t.hour];
+      expect(hours(3), [14]);
+      expect(hours(4), [14, 16]);
+      expect(hours(5), [14, 16, 21]);
+      expect(hours(9), [14, 16, 21]);
+      // 8 أيام بعد 2/12: واحد كل أسبوع.
+      final weekly = [
+        for (final x in r)
+          if (x.at.isAfter(DateTime(2026, 12, 10))) x.at,
+      ];
+      expect(weekly, [
+        DateTime(2026, 12, 10, 14),
+        DateTime(2026, 12, 17, 14),
+        DateTime(2026, 12, 24, 14),
+        DateTime(2026, 12, 31, 14),
+      ]);
+      expect(r.first.body, contains('«اليوم»'));
+      expect(r[1].body, contains('«غداً»'));
+    });
+
+    test('أيام الدراسة برك، والعدد يتحسب عليهم', () {
       final r = _reminders();
-      expect(r[0].at, DateTime(2026, 12, 3, 18));
-      expect(r[1].at, DateTime(2026, 12, 3, 20));
-      expect(r[0].body, contains('«اليوم»'));
-      expect(r[2].body, contains('«غداً»'));
       expect(r.where((x) => x.at.weekday >= 6), isEmpty);
-      expect(r, hasLength(10));
+      // الخميس 1، الجمعة 2، الاثنين 3.
+      expect(_on(r, 3), hasLength(1));
+      expect(_on(r, 4), hasLength(2));
+      expect(_on(r, 7), hasLength(3));
     });
 
-    test('النشاط اليوم يلغي تذكيرات اليوم، والوقت اللي فات ما يتجدولش', () {
-      expect(_on(_reminders(activeToday: true), 3), isEmpty);
-      final evening = _reminders(now: DateTime(2026, 12, 3, 19));
-      expect(evening.first.at, DateTime(2026, 12, 3, 20));
+    test('تعلّم اليوم: الجاي غدوة، والوقت اللي فات ما يتجدولش', () {
+      expect(_on(_reminders(away: 0), 3), isEmpty);
+      expect(_on(_reminders(away: 0), 4), hasLength(1));
+      expect(_on(_reminders(now: DateTime(2026, 12, 3, 19)), 3), isEmpty);
+      // ثالث نهار غياب في 19:00: يبقاو زوز.
+      expect(
+        _on(
+          _reminders(
+            away: 3,
+            now: DateTime(2026, 12, 3, 17),
+            plan: _plan(16, 0, {...weekdays}),
+          ),
+          3,
+        ),
+        [DateTime(2026, 12, 3, 18), DateTime(2026, 12, 3, 21)],
+      );
     });
 
-    test('السلسلة في الليل: اليوم كان ما تعلّمش، وإلا غدوة', () {
+    test('طوّل في الغياب وحلّ التطبيق: يقعد واحد في الجمعة', () {
+      final r = _reminders(away: 20, plan: _plan(18, 0, {...weekdays}));
+      expect(r.length, inInclusiveRange(4, 5));
+      for (var i = 1; i < r.length; i++) {
+        expect(r[i].at.difference(r[i - 1].at).inDays, 7);
+      }
+    });
+
+    test('السلسلة: آخر تذكير في النهار عليها', () {
       final today = _reminders(streak: 5).where((r) => r.at.day == 3);
-      expect(today.last.at, DateTime(2026, 12, 3, 21));
-      expect(today.last.body, contains('5'));
-      final tomorrow = _reminders(activeToday: true, streak: 5);
-      expect(_on(tomorrow, 3), isEmpty);
-      expect(_on(tomorrow, 4).last, DateTime(2026, 12, 4, 21));
-      // نهار بلا دراسة: السلسلة برك.
-      final weekend = _reminders(streak: 5, now: DateTime(2026, 12, 5, 12));
-      expect(_on(weekend, 5), [DateTime(2026, 12, 5, 21)]);
+      expect(today.single.body, contains('5'));
     });
 
     test('أي وقت: 3 في النهار، ساعة بيناتهم، وحتى شي بين 22:00 و08:00', () {
       for (var h = 0; h < 24; h++) {
         for (final m in [0, 1, 30, 59]) {
-          for (final active in [false, true]) {
+          for (final away in [0, 1, 2, 5, 30]) {
             final r = _reminders(
               plan: _plan(h, m, {...weekdays}),
               streak: 5,
-              activeToday: active,
+              away: away,
               now: DateTime(2026, 12, 3),
             );
-            final reason = '$h:$m';
+            final reason = '$h:$m، غياب $away';
+            expect(r, isNotEmpty);
             expect(r.map((x) => x.id).toSet(), hasLength(r.length));
-            for (var day = active ? 4 : 3; day < 10; day++) {
-              final times = _on(r, day);
-              expect(times.length, inInclusiveRange(1, 3), reason: reason);
-              for (final (i, t) in times.indexed) {
-                expect(t.hour, greaterThanOrEqualTo(reminderQuietEnd));
-                // Android ينجم يأخّر ساعة: حتى معاها قبل 22:00.
-                final latest = t.add(const Duration(hours: 1));
+            for (final (i, x) in r.indexed) {
+              expect(x.at.hour, greaterThanOrEqualTo(reminderQuietEnd));
+              // Android ينجم يأخّر ساعة: حتى معاها قبل 22:00.
+              expect(
+                x.at.hour * 60 + x.at.minute,
+                lessThanOrEqualTo(reminderLatestHour * 60),
+                reason: reason,
+              );
+              if (i > 0) {
                 expect(
-                  latest.isAfter(DateTime(2026, 12, day, reminderQuietStart)),
-                  isFalse,
+                  x.at.difference(r[i - 1].at),
+                  greaterThanOrEqualTo(reminderGap),
                   reason: reason,
                 );
-                if (i > 0) {
-                  expect(
-                    t.difference(times[i - 1]),
-                    greaterThanOrEqualTo(const Duration(hours: 1)),
-                    reason: reason,
-                  );
-                }
+              }
+            }
+            for (var d = 0; d < reminderDaysAhead; d++) {
+              final date = DateTime(2026, 12, 3 + d);
+              final count = r.where((x) => Day.of(x.at) == Day.of(date)).length;
+              final n = away + d;
+              if (n == 0) {
+                expect(count, 0, reason: reason);
+              } else if (n <= reminderDailyFor) {
+                expect(count, n.clamp(1, 3), reason: '$reason، نهار $n');
+              } else {
+                expect(count, lessThanOrEqualTo(1), reason: reason);
               }
             }
           }
@@ -148,10 +194,6 @@ void main() {
       expect(reminderTimeLabel(_plan(6, 30)), '08:00');
       expect(reminderTimeLabel(_plan(0, 15)), '08:00');
       expect(reminderTimeLabel(_plan(20, 45)), '20:45');
-      // قريب من تنبيه السلسلة: تنبيه واحد برك.
-      expect(_on(_reminders(plan: _plan(20, 45), streak: 3), 3), [
-        DateTime(2026, 12, 3, 20, 45),
-      ]);
     });
 
     test('الإعدادات: الكل، الدراسة، السلسلة', () {
@@ -161,39 +203,43 @@ void main() {
         _reminders(streak: 5, settings: const ReminderSettings(enabled: false)),
         isEmpty,
       );
-      expect(today(const ReminderSettings(study: false)), [
-        DateTime(2026, 12, 3, 21),
-      ]);
-      expect(today(const ReminderSettings(streak: false)), [
-        DateTime(2026, 12, 3, 18),
-        DateTime(2026, 12, 3, 20),
-      ]);
+      // السلسلة وحدها: في الليل، وما فماش كي ما فماش سلسلة.
+      const streakOnly = ReminderSettings(study: false);
+      expect(today(streakOnly), [DateTime(2026, 12, 3, 21)]);
+      expect(_reminders(settings: streakOnly), isEmpty);
+      final studyOnly = _reminders(
+        streak: 5,
+        settings: const ReminderSettings(streak: false),
+      );
+      expect(studyOnly.first.body, isNot(contains('5')));
     });
 
-    test('الجملة تتبدّل كل نهار، بالثلاث لغات، وثابتة لنفس النهار', () {
+    test('الجمل تتبدّل بين الأيام، بالثلاث لغات، وبلا تخويف', () {
+      final threats = RegExp(
+        r'خطر|تفقد|تخسر|أنقذ|danger|perds|casse|sauve ta|\blose|break your|last chance',
+        caseSensitive: false,
+      );
       for (final locale in AppLocalizations.supportedLocales) {
         final l10n = lookupAppLocalizations(locale);
-        final r = _reminders(l10n: l10n, plan: _plan(18, 0, {...weekdays}));
-        String text(PlannedReminder x) => '${x.title} ${x.body}';
-        final study = [
-          for (final x in r)
-            if (x.at.hour == 18) text(x),
-        ];
-        final later = [
-          for (final x in r)
-            if (x.at.hour == 20) text(x),
-        ];
-        expect(study.toSet(), hasLength(7));
-        for (var i = 1; i < later.length; i++) {
-          expect(later[i], isNot(later[i - 1]));
+        for (final (count, text) in [
+          (7, l10n.studyReminder),
+          (5, l10n.laterReminder),
+          (5, l10n.comebackReminder),
+          (5, l10n.eveningReminder),
+          (4, l10n.weeklyReminder),
+          (5, (int i, String w) => l10n.streakReminder(i, 'D', w)),
+        ]) {
+          final all = {for (var i = 0; i < count; i++) text(i, 'W')};
+          expect(all, hasLength(count));
+          for (final (title, body) in all) {
+            expect(title, isNotEmpty);
+            expect(body, contains('W'));
+            expect('$title $body', isNot(contains(threats)));
+          }
         }
-        final streak = {
-          for (var i = 0; i < 5; i++) l10n.streakReminder(i, 'D', 'W'),
-        };
-        expect(streak, hasLength(5));
-        for (final (title, body) in streak) {
-          expect(title, isNotEmpty);
-          expect(body, allOf(contains('D'), contains('W')));
+        final r = _reminders(l10n: l10n, plan: _plan(18, 0, {...weekdays}));
+        for (var i = 1; i < r.length; i++) {
+          expect(r[i].title, isNot(r[i - 1].title));
         }
       }
       expect(

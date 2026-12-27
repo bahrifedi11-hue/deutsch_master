@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'app.dart';
 import 'app_features.dart';
 import 'services/app_check.dart';
+import 'services/device_clock.dart';
 import 'services/firebase_auth_service.dart';
 import 'services/firebase_config.dart';
 import 'services/firestore_backend.dart';
@@ -22,7 +23,9 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   registerLicenses();
   final progress = await ProgressController.load();
-  progress.reminders = LocalReminders();
+  progress
+    ..reminders = LocalReminders()
+    ..deviceClock = const PlatformDeviceClock();
   unawaited(progress.refreshReminders());
   // الحساب اختياري: كان Firebase ما خدمش ولا بطى، التطبيق يبدا بلا حسابات.
   final auth = await FirebaseAuthService.start(FirebaseConfig.current)

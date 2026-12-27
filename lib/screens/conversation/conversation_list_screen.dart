@@ -5,6 +5,7 @@ import '../../models/conversation.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
 import '../subscription/plus_gate.dart';
 import 'conversation_screen.dart';
@@ -26,7 +27,7 @@ IconData conversationIcon(String topicId) => switch (topicId) {
   _ => Icons.forum_outlined,
 };
 
-/// مواضيع المحادثة في مستوى: الكل مفتوحة، بأيّ ترتيب.
+/// مواضيع المحادثة في مستوى: موضوع جديد كل نهار، واللي كمل يتعاود.
 class ConversationListScreen extends StatelessWidget {
   const ConversationListScreen({super.key, required this.levelCode});
 
@@ -45,7 +46,8 @@ class ConversationListScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
-    final topics = progress.conversations;
+    final topics = progress.conversationsFor(levelCode);
+    final tasks = progress.dailyConversations(levelCode);
     final done = progress.conversationsDone(levelCode);
 
     return Scaffold(
@@ -83,6 +85,8 @@ class ConversationListScreen extends StatelessWidget {
                   onDark: true,
                 ),
                 const SizedBox(height: 10),
+                DailyRemaining(tasks, color: AppColors.onDark),
+                const SizedBox(height: 4),
                 Text(
                   context.l10n.conversationIntro,
                   style: textTheme.bodySmall?.copyWith(
@@ -92,11 +96,16 @@ class ConversationListScreen extends StatelessWidget {
               ],
             ),
           ),
-          const SizedBox(height: 16),
-          for (final topic in topics) ...[
-            _TopicTile(topic: topic, levelCode: levelCode, progress: progress),
-            const SizedBox(height: 10),
-          ],
+          ...dailySections(
+            context,
+            tasks: tasks,
+            tile: (topic, locked) => _TopicTile(
+              topic: topic,
+              levelCode: levelCode,
+              progress: progress,
+              locked: locked,
+            ),
+          ),
         ],
       ),
     );
@@ -108,38 +117,51 @@ class _TopicTile extends StatelessWidget {
     required this.topic,
     required this.levelCode,
     required this.progress,
+    this.locked,
   });
 
   final ConversationTopic topic;
   final String levelCode;
   final ProgressController progress;
 
+  /// علاش الموضوع مقفول، ولا null كان مفتوح.
+  final String? locked;
+
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final translated = progress.isTranslated(topic.id);
     final done = progress.isConversationDone(topic, levelCode);
-    final status = !translated
-        ? context.l10n.inTranslation
-        : done
-        ? context.l10n.conversationDone
-        : null;
+    final open = translated && locked == null;
+    final status =
+        locked ??
+        (!translated
+            ? context.l10n.inTranslation
+            : done
+            ? context.l10n.conversationDone
+            : null);
 
     return AppCard(
       key: ValueKey('topic-${topic.id}'),
-      tone: translated ? CardTone.white : CardTone.locked,
-      onTap: () => ConversationScreen.open(context, topic, levelCode),
+      tone: open ? CardTone.white : CardTone.locked,
+      onTap: locked != null
+          ? null
+          : () => ConversationScreen.open(context, topic, levelCode),
       child: Row(
         children: [
           // المكتمل ✓ أحمر، والباقي أيقونة الموضوع.
           IconBubble(
-            icon: done ? Icons.check : conversationIcon(topic.id),
-            background: !translated
+            icon: locked != null
+                ? Icons.lock_outline
+                : done
+                ? Icons.check
+                : conversationIcon(topic.id),
+            background: !open
                 ? AppColors.neutralGray
                 : done
                 ? AppColors.doneSoft
                 : AppColors.red,
-            foreground: !translated
+            foreground: !open
                 ? AppColors.locked
                 : done
                 ? AppColors.done
@@ -156,14 +178,14 @@ class _TopicTile extends StatelessWidget {
                   Text(
                     status,
                     style: textTheme.bodySmall?.copyWith(
-                      color: translated ? AppColors.done : null,
+                      color: open ? AppColors.done : null,
                       fontWeight: FontWeight.w700,
                     ),
                   ),
               ],
             ),
           ),
-          const Icon(Icons.chevron_right),
+          if (locked == null) const Icon(Icons.chevron_right),
         ],
       ),
     );

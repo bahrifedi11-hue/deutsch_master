@@ -308,7 +308,75 @@ void main() {
     expect(p.board.board!.top.single.uid, 'u1');
   });
 
+  test('طالب فاتو: يبان بعد المزامنة، وما يتعاودش بعد الزيارة', () async {
+    final server = FakeLeaderboard()
+      ..add('top', 100)
+      ..add('low', 1);
+    final p = await _phone(server);
+    await _answer(p.progress, 0);
+    await p.sync();
+    expect(server.peeks, 0, reason: 'ما زارش الترتيب: ما نقراو شي');
+    await p.board.refresh(force: true);
+    expect(p.board.board!.me!.xp, 5);
+    expect(p.board.overtakenBy, isNull, reason: 'أوّل زيارة');
+
+    server.add('low', 50);
+    testNow = testNow.add(LeaderboardController.overtakenEvery);
+    await p.sync();
+    expect(server.peeks, 1);
+    expect(p.board.overtakenBy?.uid, 'low');
+    // مرّة أخرى في الحين: بلا قراءة.
+    await p.sync();
+    expect(server.peeks, 1);
+
+    // الزيارة تورّيها، والزيارة اللي بعدها لا.
+    testNow = testNow.add(LeaderboardController.cacheFor);
+    await p.board.refresh();
+    expect(p.board.overtakenBy?.uid, 'low');
+    testNow = testNow.add(LeaderboardController.cacheFor);
+    await p.board.refresh();
+    expect(p.board.overtakenBy, isNull);
+
+    // طالب جديد فات الكل، وأسبوع جديد من الصفر.
+    server.add('new', 200);
+    testNow = testNow.add(LeaderboardController.cacheFor);
+    await p.board.refresh();
+    expect(p.board.overtakenBy?.uid, 'new');
+    testNow = testNow.add(const Duration(days: 7));
+    await p.sync();
+    await p.board.refresh();
+    expect(p.board.overtakenBy, isNull);
+  });
+
   group('الشاشة', () {
+    testWidgets('«طالب فاتك، ارجع!» في الرئيسية وفي الترتيب', (tester) async {
+      final server = FakeLeaderboard()
+        ..add('top', 100)
+        ..add('low', 1);
+      final c = await pumpApp(
+        tester,
+        const {},
+        true,
+        FakeAuth(user: _lina),
+        FakeBackend(),
+        server,
+      );
+      await _answer(c, 0);
+      await tester.pump(const Duration(seconds: 40));
+      await tester.pumpAndSettle();
+      await _open(tester);
+      expect(_key('leaderboard-overtaken'), findsNothing);
+      server.add('low', 50);
+      testNow = testNow.add(LeaderboardController.cacheFor);
+      await tapVisible(tester, _key('leaderboard-refresh'));
+      final text = arL10n.leaderboardOvertaken('طالب ${studentNumber('low')}');
+      expect(_key('leaderboard-overtaken'), findsOneWidget);
+      expect(find.text(text), findsOneWidget);
+      await tester.tap(find.byType(BackButton));
+      await tester.pumpAndSettle();
+      expect(find.text(text), findsOneWidget);
+    });
+
     testWidgets('بلا Firebase ولا ترتيب: ما يظهرش', (tester) async {
       await pumpApp(tester);
       expect(_key('leaderboard-tile'), findsNothing);

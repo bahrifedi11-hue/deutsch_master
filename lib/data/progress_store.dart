@@ -28,6 +28,9 @@ class ProgressStore {
   static const _passedLevelsKey = 'progress.passed_level_exams';
   static const _wordReviewsKey = 'vocab.reviews';
   static const _readingResultsKey = 'reading.results';
+  static const _readingDoneKey = 'reading.done_on';
+  static const _clockAnchorKey = 'clock.anchor';
+  static const _leaderboardAheadKey = 'leaderboard.ahead';
   static const _conversationsKey = 'conversations.done_on';
   static const _writingDoneKey = 'writing.done_on';
   static const _challengesKey = 'challenges.best';
@@ -194,6 +197,32 @@ class ProgressStore {
       _writeJson(_readingResultsKey, {
         for (final e in results.entries) e.key: e.value.toJson(),
       });
+
+  /// يوم أوّل نتيجة في كل نص (باش نعرفو قدّاش نص جديد خذا في النهار).
+  Map<String, String> loadReadingDone() => {
+    for (final e in (_readJson(_readingDoneKey) ?? const {}).entries)
+      e.key: '${e.value}',
+  };
+
+  Future<void> saveReadingDone(Map<String, String> days) =>
+      _writeJson(_readingDoneKey, days);
+
+  // ── الهاتف هذا برك، ما يتزامنش ─────────────────────────────────────────
+
+  /// آخر وقت معروف (`ClockAnchor`).
+  String? loadClockAnchor() => _prefs.getString(_clockAnchorKey);
+
+  Future<void> saveClockAnchor(String anchor) =>
+      _prefs.setString(_clockAnchorKey, anchor);
+
+  /// الترتيب وقت آخر زيارة: `key` (الأسبوع والحساب) و`ahead` (اللي قبلو).
+  Json? loadLeaderboardAhead() => _readJson(_leaderboardAheadKey);
+
+  Future<void> saveLeaderboardAhead(String key, Set<String> ahead) =>
+      _prefs.setString(
+        _leaderboardAheadKey,
+        jsonEncode({'key': key, 'ahead': ahead.toList()}),
+      );
 
   // ── المحادثة ──────────────────────────────────────────────────────────
 
@@ -381,6 +410,7 @@ class ProgressStore {
     'completedOn': _completedOnKey,
     'levelStarts': _levelStartedKey,
     'readings': _readingResultsKey,
+    'readingDone': _readingDoneKey,
     'conversations': _conversationsKey,
     'writingDone': _writingDoneKey,
     'placement': _placementResultKey,

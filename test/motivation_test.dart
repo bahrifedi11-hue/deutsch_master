@@ -78,6 +78,54 @@ void main() {
       expect(m.streak(day.addDays(2)), 0, reason: 'فات نهار بلا نشاط');
     });
 
+    test('أيام الراحة ما تقطعهاش، ويوم الدراسة يقطعها', () {
+      const work = {1, 2, 3, 4, 5};
+      // الجمعة 4/12 والاثنين 7/12.
+      final m = Motivation(activeDays: {'2026-12-04', '2026-12-07'});
+      expect(m.streak(Day(2026, 12, 7), defaultDays: work), 2);
+      expect(m.streak(Day(2026, 12, 7)), 1, reason: 'بلا خطة: كل يوم');
+      expect(m.streak(Day(2026, 12, 9), defaultDays: work), 0);
+      // تبديل الخطة من بعد ما يصلّحش اللي فات.
+      m.studyDays['2026-12-08'] = [1, 2, 3, 4, 5];
+      m.studyDays['2026-12-09'] = [1];
+      expect(m.streak(Day(2026, 12, 9)), 0);
+    });
+
+    test('حماية السلسلة: بعد 7 أيام، نهار غياب واحد، ومن بعد 7 أخرى', () {
+      Motivation active(Iterable<int> days) =>
+          Motivation(activeDays: {for (final d in days) '${Day(2026, 11, d)}'});
+      Iterable<int> range(int a, int b) => [for (var i = a; i <= b; i++) i];
+      StreakState at(Motivation m, int d) => m.streakState(Day(2026, 11, d));
+
+      expect(at(active(range(1, 6)), 6).shield, isFalse);
+      expect(at(active(range(1, 6)), 8).days, 0);
+      final week = active(range(1, 7));
+      expect(at(week, 7).shield, isTrue);
+      final saved = at(week, 9);
+      expect(saved.days, 7);
+      expect(saved.shield, isFalse);
+      expect(saved.shieldedOn, Day(2026, 11, 8));
+      expect(at(week, 10).days, 0, reason: 'نهار ثاني ما تحميهش');
+      // 6 أيام بعد الحماية: مازال ما ربح وحدة أخرى.
+      expect(at(active([...range(1, 7), ...range(9, 14)]), 16).days, 0);
+      expect(at(active([...range(1, 7), ...range(9, 15)]), 17).days, 14);
+      // وحدة على الأكثر، حتى بعد 20 نهار.
+      expect(at(active(range(1, 20)), 22).days, 20);
+      expect(at(active(range(1, 20)), 23).days, 0);
+    });
+
+    test('الغياب ما ينقّصش الـ XP، وأيام الدراسة تتحفظ', () {
+      final m = Motivation()..markActive(day);
+      m.award('lesson:a', 20, day);
+      m.studyDays['$day'] = [1, 3];
+      final back = Motivation.fromJson(m.toJson());
+      expect(back.streak(day.addDays(30)), 0);
+      expect(back.totalXp, 20);
+      expect(back.studyDays, {
+        '$day': [1, 3],
+      });
+    });
+
     test('الأسبوع يبدا الاثنين', () {
       expect(weekStart(Day(2026, 12, 7)), Day(2026, 12, 7)); // اثنين
       expect(weekStart(Day(2026, 12, 6)), Day(2026, 11, 30)); // أحد
@@ -182,7 +230,11 @@ void main() {
       expect(c.activeToday, isFalse);
       await c.recordAnswer(a0Alphabet, grammar, exercise, correct: false);
       expect(c.streak, 2);
-      nextDay();
+      // السبت والأحد راحة في الخطة: ما يقطعوهاش. الاثنين يقطعها.
+      for (var i = 0; i < 3; i++) {
+        nextDay();
+      }
+      expect(c.streak, 2);
       nextDay();
       expect(c.streak, 0);
     });
@@ -274,7 +326,7 @@ void main() {
       final today = scheduler.last.where(
         (r) => Day.of(r.at) == Day.of(testNow),
       );
-      expect(today, hasLength(2));
+      expect(today, hasLength(1));
       expect(today.first.body, contains(a0Alphabet.title));
 
       await c.recordStudy(a0Alphabet, grammar);

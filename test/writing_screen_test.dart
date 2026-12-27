@@ -179,13 +179,11 @@ void main() {
     expect(_key('writing-xp'), findsNothing);
     expect(progress.xpToday - before, Xp.writing);
 
-    await tapVisible(tester, _key('writing-next-task'));
-    expect(
-      tester.widget<WritingScreen>(find.byType(WritingScreen)).unitId,
-      'schreiben-a2-1-02',
-    );
-    Navigator.of(tester.element(find.byType(WritingScreen))).pop();
-    await tester.pumpAndSettle();
+    // الجديدة غدوة.
+    expect(_key('writing-next-task'), findsNothing);
+    expect(find.text(tester.l10n.dailyTomorrow), findsOneWidget);
+    await tapVisible(tester, _key('writing-back-to-list'));
+    expect(_key('daily-tomorrow'), findsOneWidget);
     expect(find.byType(WritingListScreen), findsOneWidget);
     expect(progress.writingDone('A2'), 1);
   });

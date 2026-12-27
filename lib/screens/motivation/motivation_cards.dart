@@ -26,7 +26,12 @@ class MotivationBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final progress = ProgressScope.of(context);
-    final streak = progress.streak;
+    final state = progress.streakState;
+    final streak = state.days;
+    final shielded = state.shieldedOn;
+    // الحماية خدمت البارح ولا قبلو: نقولولو علاش السلسلة ما وقفتش.
+    final justShielded =
+        shielded != null && progress.today.daysSince(shielded) <= 2;
     return IntrinsicHeight(
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -43,6 +48,11 @@ class MotivationBar extends StatelessWidget {
                   : progress.activeToday
                   ? context.l10n.countConsecutiveDaysWord(streak)
                   : context.l10n.streakKeep,
+              note: justShielded
+                  ? context.l10n.streakShieldUsed
+                  : state.shield
+                  ? context.l10n.streakShieldReady
+                  : null,
             ),
           ),
           const SizedBox(width: 12),
@@ -71,6 +81,7 @@ class _Stat extends StatelessWidget {
     required this.color,
     required this.value,
     required this.label,
+    this.note,
     this.dark = false,
   });
 
@@ -78,6 +89,9 @@ class _Stat extends StatelessWidget {
   final Color color;
   final String value;
   final String label;
+
+  /// سطر حماية السلسلة، بأيقونة ذهبية.
+  final String? note;
   final bool dark;
 
   @override
@@ -110,6 +124,22 @@ class _Stat extends StatelessWidget {
                     color: dark ? AppColors.onDarkMuted : null,
                   ),
                 ),
+                if (note case final note?) ...[
+                  const SizedBox(height: 6),
+                  Row(
+                    key: const ValueKey('streak-shield'),
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Icon(
+                        Icons.shield_outlined,
+                        size: 16,
+                        color: AppColors.reward,
+                      ),
+                      const SizedBox(width: 4),
+                      Expanded(child: Text(note, style: textTheme.bodySmall)),
+                    ],
+                  ),
+                ],
               ],
             ),
           ),

@@ -72,8 +72,18 @@ class ReminderSettings {
   };
 }
 
-/// كم يوم نجدولو التذكيرات قدّام (تتعاود جدولتها كي يحلّ التطبيق).
-const reminderDaysAhead = 7;
+/// كم يوم نجدولو التذكيرات قدّام (تتعاود جدولتها كي يحلّ التطبيق): فيهم
+/// التذكيرات الأسبوعية للطالب اللي طوّل في الغياب.
+const reminderDaysAhead = 35;
+
+/// بعد هالأيام من الغياب التذكيرات تقلّ لواحد في الأسبوع.
+const reminderDailyFor = 7;
+
+/// أقصى عدد في النهار.
+const reminderMaxPerDay = 3;
+
+/// أقلّ مدّة بين زوز تذكيرات.
+const reminderGap = Duration(hours: 1);
 
 /// التذكير الثاني بعد وقت الدراسة كان ما تعلّمش.
 const reminderSecondDelay = Duration(hours: 2);
@@ -101,65 +111,125 @@ String reminderTimeLabel(StudyPlan plan) {
   return '${'$h'.padLeft(2, '0')}:${'$m'.padLeft(2, '0')}';
 }
 
-/// التذكيرات في الأيام الجاية حسب [plan] و[settings]: 3 في النهار على
-/// الأكثر، وبين كل اثنين ساعة على الأقل:
-/// 1. في وقت الدراسة (أيام الدراسة برك).
-/// 2. بعد ساعتين كان ما تعلّمش (أيام الدراسة برك).
-/// 3. في [reminderLatestHour] كي السلسلة (يومين على الأقل) قريبة تنقطع:
-///    اليوم كان ما تعلّمش، ولا غدوة كان تعلّم اليوم. كان وقت الدراسة قريب
-///    منها، يتبعث تنبيه السلسلة وحدو في وقت الدراسة.
+/// أوقات تذكيرات نهار، [count] على الأكثر: وقت الدراسة، بعدو بساعتين، وفي
+/// [reminderLatestHour]. كي وقت الدراسة في الليل وما يبقاش بلاصة بعدو،
+/// نكمّلو العدد بأوقات قبلو.
+List<DateTime> _reminderTimes(DateTime first, int count) {
+  final day = DateTime(first.year, first.month, first.day);
+  final earliest = day.add(const Duration(hours: reminderQuietEnd));
+  final latest = day.add(const Duration(hours: reminderLatestHour));
+  final times = [first];
+  for (final t in [
+    first.add(reminderSecondDelay),
+    latest,
+    first.subtract(reminderSecondDelay),
+    first.subtract(reminderSecondDelay * 2),
+  ]) {
+    if (times.length == count) break;
+    if (t.isBefore(earliest) || t.isAfter(latest)) continue;
+    if (times.any((x) => x.difference(t).abs() < reminderGap)) continue;
+    times.add(t);
+  }
+  return times..sort();
+}
+
+/// التذكيرات في الأيام الجاية حسب [plan] و[settings]، كان الطالب ما يرجعش.
+/// كي يتعلّم، تتعاود الجدولة من الأوّل.
+///
+/// أيام الدراسة برك، والعدد يكثر مع الغياب من بعد [lastActive]: أوّل نهار
+/// واحد، الثاني زوز، ومن الثالث [reminderMaxPerDay]. بعد [reminderDailyFor]
+/// أيام: واحد في الأسبوع. كي عندو سلسلة (يومين على الأقل، [streakOn]) آخر
+/// تذكير في النهار عليها.
+///
 /// كل تذكير يقول شنوّة يستنّاه ([waitingToday] اليوم، [waitingLater] من
-/// بعد)، والجملة تتبدّل كل نهار. النشاط في النهار يلغي التذكيرات متاعو
-/// (تتعاود الجدولة).
+/// بعد)، والجملة تتبدّل كل نهار.
 List<PlannedReminder> planReminders({
   required AppLocalizations l10n,
   required StudyPlan plan,
   required DateTime now,
-  required bool activeToday,
-  required int streak,
+  required Day? lastActive,
+  required int Function(Day day) streakOn,
   required String waitingToday,
   required String waitingLater,
   ReminderSettings settings = const ReminderSettings(),
 }) {
-  if (!settings.enabled) return const [];
-  const gap = Duration(hours: 1);
+  if (!settings.enabled || (!settings.study && !settings.streak)) {
+    return const [];
+  }
   final (hour, minute) = reminderTime(plan);
+  final today = Day.of(now);
+  // ما تعلّم حتى نهار: كأنّو بدا البارح.
+  final last = lastActive ?? today.addDays(-1);
   final reminders = <PlannedReminder>[];
-  for (var d = 0; d < reminderDaysAhead; d++) {
-    if (d == 0 && activeToday) continue;
-    final date = DateTime(now.year, now.month, now.day + d);
-    final waiting = d == 0 ? waitingToday : waitingLater;
+
+  void add(Day day, DateTime at, (String, String) text) => reminders.add(
+    PlannedReminder(
+      id:
+          day.daysSince(today) * reminderMaxPerDay +
+          reminders.where((r) => Day.of(r.at) == day).length,
+      at: at,
+      title: text.$1,
+      body: text.$2,
+    ),
+  );
+
+  var absence = 0;
+  int? remindedWeek;
+  final end = today.addDays(reminderDaysAhead);
+  for (
+    var day = last.addDays(1);
+    day.compareTo(end) < 0;
+    day = day.addDays(1)
+  ) {
+    if (!plan.days.contains(day.weekday)) continue;
+    absence++;
+    final daysAway = day.daysSince(last);
+    final week = (daysAway - 1) ~/ reminderDailyFor;
+    final weekly = week > 0;
+    if (weekly && week == remindedWeek) continue;
+    remindedWeek = week;
+    if (day.compareTo(today) < 0) continue;
+
     // نفس اليوم = نفس الجملة، مهما تعاودت الجدولة.
-    final variant = Day.of(date).daysSince(Day(2026, 1, 1));
-
-    void add(int slot, DateTime at, (String, String) text) => reminders.add(
-      PlannedReminder(id: d * 3 + slot, at: at, title: text.$1, body: text.$2),
-    );
-
-    final last = DateTime(date.year, date.month, date.day, reminderLatestHour);
+    final variant = day.daysSince(Day(2026, 1, 1));
+    final waiting = day == today ? waitingToday : waitingLater;
+    final date = DateTime(now.year, now.month, now.day + day.daysSince(today));
     final first = DateTime(date.year, date.month, date.day, hour, minute);
-    final second = first.add(reminderSecondDelay);
-    final studies = settings.study && plan.days.contains(date.weekday);
-    // السلسلة: اليوم (كان ما تعلّمش) ولا غدوة (كان تعلّم اليوم).
-    final streakDay =
-        settings.streak && streak >= 2 && d == (activeToday ? 1 : 0);
-    final streakText = l10n.streakReminder(
-      variant,
-      l10n.countConsecutiveDaysOblique(streak),
-      waiting,
-    );
+    final streak = settings.streak && !weekly ? streakOn(day) : 0;
+    final streakText = streak < 2
+        ? null
+        : l10n.streakReminder(
+            variant,
+            l10n.countConsecutiveDaysOblique(streak),
+            waiting,
+          );
 
-    if (studies && streakDay && last.difference(first) < gap) {
-      add(2, first, streakText);
+    if (!settings.study) {
+      if (streakText != null) {
+        final night = DateTime(
+          date.year,
+          date.month,
+          date.day,
+          reminderLatestHour,
+        );
+        add(day, night, streakText);
+      }
       continue;
     }
-    if (studies) {
-      add(0, first, l10n.studyReminder(variant, waiting));
-      if (!second.isAfter(streakDay ? last.subtract(gap) : last)) {
-        add(1, second, l10n.laterReminder(variant, waiting));
-      }
+    final times = _reminderTimes(
+      first,
+      weekly ? 1 : absence.clamp(1, reminderMaxPerDay),
+    );
+    for (final (i, at) in times.indexed) {
+      add(day, at, switch (i) {
+        _ when weekly => l10n.weeklyReminder(week, waiting),
+        _ when i == times.length - 1 && streakText != null => streakText,
+        0 when absence == 1 => l10n.studyReminder(variant, waiting),
+        0 => l10n.comebackReminder(variant, waiting),
+        1 => l10n.laterReminder(variant, waiting),
+        _ => l10n.eveningReminder(variant, waiting),
+      });
     }
-    if (streakDay) add(2, last, streakText);
   }
   return [
     for (final r in reminders)

@@ -26,6 +26,7 @@ import '../challenge/challenge_screen.dart';
 import '../conversation/conversation_list_screen.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
+import '../../widgets/daily_section.dart';
 import '../reading/reading_list_screen.dart';
 import '../subscription/plus_gate.dart';
 import '../vocabulary/vocabulary_screen.dart';
@@ -318,12 +319,6 @@ class _ReadingsTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final readings = level.readings;
-    final open = readings.where(progress.isReadingUnlocked).length;
-    final next = readings
-        .where(
-          (r) => progress.isReadingUnlocked(r) && !progress.isReadingPassed(r),
-        )
-        .firstOrNull;
     return AppCard(
       key: ValueKey('readings-${level.code}'),
       tone: CardTone.gold,
@@ -349,11 +344,13 @@ class _ReadingsTile extends StatelessWidget {
                   style: textTheme.bodyMedium,
                 ),
                 Text(
-                  next != null
-                      ? context.l10n.readingNext(GermanText.isolate(next.title))
-                      : open == 0
-                      ? context.l10n.readingsAfterLessons
-                      : context.l10n.readingNoneNew,
+                  dailySummary(
+                    context,
+                    progress.dailyReadings(level),
+                    title: (r) => GermanText.isolate(r.title),
+                    lockedBy: (r) => readingLockedBy(context, r),
+                    allDone: context.l10n.readingNoneNew,
+                  ),
                   style: textTheme.bodySmall?.copyWith(
                     fontWeight: FontWeight.w700,
                   ),
@@ -509,10 +506,7 @@ class _ConversationTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    final topics = progress.conversations;
-    final next = topics
-        .where((t) => !progress.isConversationDone(t, levelCode))
-        .firstOrNull;
+    final topics = progress.conversationsFor(levelCode);
     return AppCard(
       key: ValueKey('conversation-$levelCode'),
       tone: CardTone.dark,
@@ -541,11 +535,12 @@ class _ConversationTile extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  next == null
-                      ? context.l10n.conversationAllDone
-                      : progress.isTranslated(next.id)
-                      ? context.l10n.conversationNext(next.title)
-                      : context.l10n.inTranslation,
+                  dailySummary(
+                    context,
+                    progress.dailyConversations(levelCode),
+                    title: (t) => progress.isTranslated(t.id) ? t.title : null,
+                    allDone: context.l10n.conversationAllDone,
+                  ),
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.rewardOnDark,
                     fontWeight: FontWeight.w700,
@@ -574,7 +569,6 @@ class _WritingTile extends StatelessWidget {
     final units = [
       for (final p in progress.writingParts(levelCode)) ...p.units,
     ];
-    final next = units.where((u) => !progress.isWritingDone(u)).firstOrNull;
     return AppCard(
       key: ValueKey('writing-$levelCode'),
       tone: CardTone.dark,
@@ -603,11 +597,18 @@ class _WritingTile extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  next == null
-                      ? l10n.writingAllDone
-                      : progress.isTranslated(next.id)
-                      ? l10n.writingNext(next.title)
-                      : l10n.inTranslation,
+                  dailySummary(
+                    context,
+                    progress.dailyWriting(levelCode),
+                    title: (set) {
+                      final (_, unit) = set.firstWhere(
+                        (e) => !progress.isWritingDone(e.$2),
+                        orElse: () => set.first,
+                      );
+                      return progress.isTranslated(unit.id) ? unit.title : null;
+                    },
+                    allDone: l10n.writingAllDone,
+                  ),
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.rewardOnDark,
                     fontWeight: FontWeight.w700,

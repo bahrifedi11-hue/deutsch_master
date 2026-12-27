@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../models/conversation.dart';
+import '../../models/daily_tasks.dart';
 import '../../models/lesson.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -314,27 +315,22 @@ class _Finished extends StatelessWidget {
   final String levelCode;
   final int earnedXp;
 
-  /// أوّل موضوع ما كملش بعد هذا في القائمة (ومن بعد من أوّلها)، ومترجم.
-  ConversationTopic? _next(ProgressController progress) {
-    final topics = progress.conversations;
-    final at = topics.indexWhere((t) => t.id == topic.id);
-    return [...topics.skip(at + 1), ...topics.take(at)]
-        .where(
-          (t) =>
-              !progress.isConversationDone(t, levelCode) &&
-              progress.isTranslated(t.id),
-        )
-        .firstOrNull;
-  }
+  /// موضوع آخر من مواضيع اليوم، ومترجم.
+  ConversationTopic? _next(
+    DailyTasks<ConversationTopic> tasks,
+    bool Function(String) translated,
+  ) => tasks.today
+      .where((t) => t.id != topic.id && translated(t.id))
+      .firstOrNull;
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
-    final next = _next(progress);
-    final allDone =
-        progress.conversationsDone(levelCode) == progress.conversations.length;
+    final tasks = progress.dailyConversations(levelCode);
+    final next = _next(tasks, progress.isTranslated);
+    final allDone = tasks.remaining == 0;
     return SafeArea(
       child: Padding(
         padding: const EdgeInsets.all(20),
@@ -375,6 +371,14 @@ class _Finished extends StatelessWidget {
                         const SizedBox(height: 12),
                         Text(
                           l10n.conversationAllDone,
+                          textAlign: TextAlign.center,
+                          style: textTheme.bodyMedium,
+                        ),
+                      ] else if (next == null) ...[
+                        const SizedBox(height: 12),
+                        Text(
+                          l10n.dailyTomorrow,
+                          key: const ValueKey('daily-tomorrow'),
                           textAlign: TextAlign.center,
                           style: textTheme.bodyMedium,
                         ),

@@ -1,10 +1,14 @@
 package com.deutschmaster.deutsch_master
 
 import android.content.Intent
+import android.os.Build
+import android.os.SystemClock
+import android.provider.Settings
 import android.view.WindowManager
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
+import java.time.DateTimeException
 
 class MainActivity : FlutterActivity() {
     private var speech: SpeechBridge? = null
@@ -41,11 +45,40 @@ class MainActivity : FlutterActivity() {
                     result.success(null)
                 }
             }
+        // وقت ما يتبدّلش مع ساعة الهاتف (DeviceClock في Dart).
+        MethodChannel(messenger, "deutsch_master/clock")
+            .setMethodCallHandler { call, result ->
+                if (call.method != "now") {
+                    result.notImplemented()
+                } else {
+                    result.success(
+                        mapOf(
+                            "network" to networkTime(),
+                            "elapsed" to SystemClock.elapsedRealtime(),
+                            "boot" to Settings.Global.getInt(
+                                contentResolver,
+                                Settings.Global.BOOT_COUNT,
+                                0,
+                            ),
+                        ),
+                    )
+                }
+            }
         // بدائل التعرّف على الكلام (NativeSpeech في Dart).
         val channel = MethodChannel(messenger, "deutsch_master/speech")
         val bridge = SpeechBridge(this, channel)
         speech = bridge
         channel.setMethodCallHandler(bridge::handle)
+    }
+
+    /** وقت الشبكة عند النظام، ولا null (قبل Android 13، ولا ما عندوش). */
+    private fun networkTime(): Long? {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return null
+        return try {
+            SystemClock.currentNetworkTimeClock().millis()
+        } catch (_: DateTimeException) {
+            null
+        }
     }
 
     @Deprecated("Needed for the speech dialog result")

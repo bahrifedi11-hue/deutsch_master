@@ -114,7 +114,7 @@ class _AiPartnerScreenState extends State<AiPartnerScreen> {
       children: [
         Text(context.l10n.aiPartnerChoose, style: textTheme.bodyLarge),
         const SizedBox(height: 12),
-        for (final t in progress.conversations)
+        for (final t in progress.conversationsFor(widget.level))
           if (progress.isTranslated(t.id)) ...[
             AppCard(
               key: ValueKey('ai-topic-${t.id}'),

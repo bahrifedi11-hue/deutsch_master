@@ -120,6 +120,27 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                   _MyCard(user: user, controller: controller)
                 else
                   const _GuestCard(),
+                if (controller.overtakenBy case final e?) ...[
+                  const SizedBox(height: 12),
+                  AppCard(
+                    key: const ValueKey('leaderboard-overtaken'),
+                    tone: CardTone.gold,
+                    child: Row(
+                      children: [
+                        const Icon(Icons.trending_up, color: AppColors.reward),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
+                            l10n.leaderboardOvertaken(
+                              leaderboardName(l10n, e.uid, e.name),
+                            ),
+                            style: Theme.of(context).textTheme.titleMedium,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
                 const SizedBox(height: 16),
                 ..._board(context, controller),
               ],

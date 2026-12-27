@@ -493,8 +493,8 @@
       }
     }
   },
-  "reminderStreakTitle": "سلسلتك في خطر",
-  "reminderStreakBody": "تعلّمت {days}. {waiting} حافظ على السلسلة!",
+  "reminderStreakTitle": "سلسلتك مستمرّة",
+  "reminderStreakBody": "تعلّمت {days}. {waiting} دقائق قليلة تكفي لتستمرّ.",
   "@reminderStreakBody": {
     "placeholders": {
       "days": {
@@ -595,8 +595,8 @@
       }
     }
   },
-  "reminderStreakTitle2": "لا تفقد سلسلتك",
-  "reminderStreakBody2": "تعلّمت {days}. تمرين واحد قبل النوم يكفي. {waiting}",
+  "reminderStreakTitle2": "سلسلة جميلة، أكملها",
+  "reminderStreakBody2": "تعلّمت {days}. تمرين واحد يكفي اليوم. {waiting}",
   "@reminderStreakBody2": {
     "placeholders": {
       "days": {
@@ -607,8 +607,8 @@
       }
     }
   },
-  "reminderStreakTitle3": "بقي القليل من اليوم",
-  "reminderStreakBody3": "تعلّمت {days}، فلا تتوقّف الآن. {waiting}",
+  "reminderStreakTitle3": "يوم آخر في سلسلتك",
+  "reminderStreakBody3": "تعلّمت {days}، أحسنت! {waiting}",
   "@reminderStreakBody3": {
     "placeholders": {
       "days": {
@@ -631,8 +631,8 @@
       }
     }
   },
-  "reminderStreakTitle5": "أنقذ سلسلتك الليلة",
-  "reminderStreakBody5": "{waiting} لا تتوقّف بعد أن تعلّمت {days}.",
+  "reminderStreakTitle5": "أضف يوماً إلى سلسلتك",
+  "reminderStreakBody5": "{waiting} تعلّمت {days}، واليوم فرصة ليوم آخر.",
   "@reminderStreakBody5": {
     "placeholders": {
       "waiting": {
@@ -696,7 +696,7 @@
   },
   "waitingAnything": "راجع كلماتك أو اقرأ نصاً.",
   "streakStart": "ابدأ سلسلتك اليوم",
-  "streakKeep": "تعلّم اليوم حتى لا تنقطع",
+  "streakKeep": "تعلّم اليوم لتستمرّ سلسلتك",
   "xpToday": "نقاط XP اليوم من {cap}\nالمجموع: {total}",
   "@xpToday": {
     "description": "الجملة تبدا بكلمة من اللغة (موش XP) باش الأرقام يقعدو في بلاصتهم.",
@@ -1430,7 +1430,7 @@
       }
     }
   },
-  "readingIntro": "استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ({quizPercent}% للنجاح)، ثم اقرأه بصوتك ({aloudPercent}% للنجاح). يُفتح كل نص بعد إكمال الدرس الذي يسبقه.",
+  "readingIntro": "استمع إلى النص واقرأه، ثم أجب عن أسئلة الفهم ({quizPercent}% للنجاح)، ثم اقرأه بصوتك ({aloudPercent}% للنجاح). يُفتح نص جديد كل يوم، بعد إكمال الدرس الذي يسبقه.",
   "@readingIntro": {
     "placeholders": {
       "quizPercent": {
@@ -2315,7 +2315,7 @@
     }
   },
   "conversationAllDone": "أكملت كل المواضيع في هذا المستوى",
-  "conversationIntro": "استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. اختر أيّ موضوع تريد.",
+  "conversationIntro": "استمع إلى الحوار، ثم تدرّب على الجمل المفيدة، ثم أجب عن الأسئلة بصوتك. يُفتح موضوع جديد كل يوم.",
   "conversationDone": "مكتمل",
   "conversationStepDialogue": "الحوار",
   "conversationStepPhrases": "الجمل",
@@ -2706,7 +2706,7 @@
       }
     }
   },
-  "writingListIntro": "تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. اختر أيّ مهمّة تريد.",
+  "writingListIntro": "تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. تُفتح مهمّة جديدة كل يوم.",
   "writingPart": "الجزء {number}",
   "@writingPart": {
     "placeholders": {
@@ -2840,5 +2840,171 @@
   "writingEstimateNote": "هذا تقدير للتدريب، وليس نتيجة امتحان.",
   "writingNoErrors": "لم نجد أخطاء في نصّك.",
   "writingErrors": "الأخطاء وشرحها",
-  "writingCorrectedText": "نصّك بعد التصحيح"
+  "writingCorrectedText": "نصّك بعد التصحيح",
+  "reminderComebackTitle": "اشتقنا إليك",
+  "reminderComebackBody": "كل شيء في مكانه كما تركته. {waiting}",
+  "@reminderComebackBody": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderComebackTitle2": "أهلاً بعودتك متى شئت",
+  "reminderComebackBody2": "{waiting} خمس دقائق بداية جيدة.",
+  "@reminderComebackBody2": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderComebackTitle3": "نبدأ بشيء سهل؟",
+  "reminderComebackBody3": "راجع كلمة أو كلمتين، ثم أكمل. {waiting}",
+  "@reminderComebackBody3": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderComebackTitle4": "ما تعلّمته ما زال معك",
+  "reminderComebackBody4": "الاستراحة لا تمحو تقدّمك. {waiting}",
+  "@reminderComebackBody4": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderComebackTitle5": "يوم جديد، بداية جديدة",
+  "reminderComebackBody5": "{waiting} نحن هنا لنساعدك.",
+  "@reminderComebackBody5": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderEveningTitle": "مساء الخير",
+  "reminderEveningBody": "جملة ألمانية واحدة تكفي لتختم يومك. {waiting}",
+  "@reminderEveningBody": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderEveningTitle2": "لحظة هادئة للألمانية",
+  "reminderEveningBody2": "{waiting} خذ وقتك.",
+  "@reminderEveningBody2": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderEveningTitle3": "كيف كان يومك؟",
+  "reminderEveningBody3": "إن بقيت لك دقائق، فتمرين قصير يكفي. {waiting}",
+  "@reminderEveningBody3": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderEveningTitle4": "قبل أن ينتهي اليوم",
+  "reminderEveningBody4": "{waiting} وإن كنت متعباً، فغداً يوم آخر.",
+  "@reminderEveningBody4": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderEveningTitle5": "استمع قليلاً إلى الألمانية",
+  "reminderEveningBody5": "الاستماع أيضاً تعلّم. {waiting}",
+  "@reminderEveningBody5": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderWeeklyTitle": "مكانك محفوظ",
+  "reminderWeeklyBody": "عُد متى كنت مستعداً. {waiting}",
+  "@reminderWeeklyBody": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderWeeklyTitle2": "تحية من الألمانية",
+  "reminderWeeklyBody2": "{waiting} لا تحتاج إلى البدء من جديد.",
+  "@reminderWeeklyBody2": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderWeeklyTitle3": "هل عندك خمس دقائق هذا الأسبوع؟",
+  "reminderWeeklyBody3": "مرّة واحدة في الأسبوع أفضل من لا شيء. {waiting}",
+  "@reminderWeeklyBody3": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderWeeklyTitle4": "هدفك ما زال ممكناً",
+  "reminderWeeklyBody4": "خطوة صغيرة تكفي للعودة. {waiting}",
+  "@reminderWeeklyBody4": {
+    "placeholders": {
+      "waiting": {
+        "type": "String"
+      }
+    }
+  },
+  "streakShieldReady": "حماية السلسلة جاهزة: تحمي يوم غياب واحداً",
+  "streakShieldUsed": "حماية السلسلة حفظت سلسلتك",
+  "dailyToday": "{count, plural, one{مهمّة اليوم} two{مهمّتا اليوم} other{مهامّ اليوم}}",
+  "@dailyToday": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyTodayNamed": "مهمّة اليوم: {title}",
+  "@dailyTodayNamed": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyTomorrow": "المهمّة الجديدة غداً",
+  "dailyTomorrowBody": "أكملت مهمّة اليوم. تُفتح مهمّة جديدة كل يوم، وما أكملته تعيده متى شئت.",
+  "dailyRemaining": "المتبقّي: {count}",
+  "@dailyRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyDone": "أكملتها",
+  "dailyUpcoming": "القادمة",
+  "dailyLocked": "تُفتح لاحقاً، واحدة كل يوم",
+  "dailyOpensTomorrow": "تُفتح غداً",
+  "leaderboardOvertaken": "{name} فاتك، ارجع!",
+  "@leaderboardOvertaken": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
 }

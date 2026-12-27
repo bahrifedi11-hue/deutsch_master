@@ -6,11 +6,23 @@ import '../../models/reading.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
 import '../subscription/plus_gate.dart';
 import 'reading_screen.dart';
 
-/// نصوص القراءة في مستوى، من الأسهل للأصعب. النص يتفتح بعد الدرس متاعو.
+/// شنوّة يفتح [passage] كان الدرس متاعو ما كملش بعد، ولا null.
+String? readingLockedBy(BuildContext context, ReadingPassage passage) {
+  final progress = ProgressScope.of(context);
+  if (progress.isReadingUnlocked(passage)) return null;
+  final lesson = progress.readingLesson(passage);
+  return lesson == null
+      ? context.l10n.locked
+      : context.l10n.readingAfterLesson(progress.lessonNumber(lesson));
+}
+
+/// نصوص القراءة في مستوى، من الأسهل للأصعب: نص جديد كل نهار، بعد الدرس
+/// متاعو.
 class ReadingListScreen extends StatelessWidget {
   const ReadingListScreen({super.key, required this.level});
 
@@ -28,6 +40,7 @@ class ReadingListScreen extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final readings = level.readings;
+    final tasks = progress.dailyReadings(level);
 
     return Scaffold(
       appBar: AppBar(
@@ -57,6 +70,8 @@ class ReadingListScreen extends StatelessWidget {
                   style: textTheme.titleLarge,
                 ),
                 const SizedBox(height: 4),
+                DailyRemaining(tasks),
+                const SizedBox(height: 4),
                 Text(
                   context.l10n.readingIntro(
                     readingQuizPassPercent,
@@ -67,15 +82,17 @@ class ReadingListScreen extends StatelessWidget {
               ],
             ),
           ),
-          const SizedBox(height: 16),
-          for (var i = 0; i < readings.length; i++) ...[
-            _ReadingTile(
-              passage: readings[i],
-              number: i + 1,
+          ...dailySections(
+            context,
+            tasks: tasks,
+            lockedBy: (r) => readingLockedBy(context, r),
+            tile: (passage, locked) => _ReadingTile(
+              passage: passage,
+              number: readings.indexOf(passage) + 1,
               progress: progress,
+              locked: locked,
             ),
-            const SizedBox(height: 10),
-          ],
+          ),
         ],
       ),
     );
@@ -87,25 +104,26 @@ class _ReadingTile extends StatelessWidget {
     required this.passage,
     required this.number,
     required this.progress,
+    this.locked,
   });
 
   final ReadingPassage passage;
   final int number;
   final ProgressController progress;
 
+  /// علاش النص مقفول، ولا null كان مفتوح.
+  final String? locked;
+
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    final unlocked = progress.isReadingUnlocked(passage);
+    final unlocked = locked == null;
     final result = progress.readingResult(passage);
     final passed = result?.passed ?? false;
-    final lesson = progress.readingLesson(passage);
 
     final String status;
-    if (!unlocked) {
-      status = lesson == null
-          ? context.l10n.locked
-          : context.l10n.readingAfterLesson(progress.lessonNumber(lesson));
+    if (locked case final reason?) {
+      status = reason;
     } else if (result == null) {
       status = context.l10n.countWords(passage.wordCount);
     } else {

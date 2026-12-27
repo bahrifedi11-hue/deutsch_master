@@ -219,6 +219,24 @@ class FakeLeaderboard implements LeaderboardBackend {
     );
   }
 
+  int peeks = 0;
+
+  @override
+  Future<List<LeaderboardEntry>> justAhead(
+    String week, {
+    required int xp,
+    required int limit,
+  }) async {
+    await _call();
+    peeks++;
+    final all = [
+      for (final e in (weeks[week] ?? const {}).entries)
+        if (_sum(e.value.$2) > xp)
+          LeaderboardEntry(uid: e.key, name: e.value.$1, xp: _sum(e.value.$2)),
+    ]..sort((a, b) => a.xp.compareTo(b.xp));
+    return all.take(limit).toList();
+  }
+
   @override
   Future<LeaderboardProfile> loadProfile(String uid) async {
     await _call();

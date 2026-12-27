@@ -69,6 +69,20 @@ class FirestoreLeaderboard implements LeaderboardBackend {
       });
 
   @override
+  Future<List<LeaderboardEntry>> justAhead(
+    String week, {
+    required int xp,
+    required int limit,
+  }) => guardFirestore(() async {
+    final page = await _entries(week)
+        .where('xp', isGreaterThan: xp)
+        .orderBy('xp')
+        .limit(limit)
+        .get(const GetOptions(source: Source.server));
+    return [for (final d in page.docs) _entry(d.id, d.data())];
+  });
+
+  @override
   Future<LeaderboardProfile> loadProfile(String uid) => guardFirestore(
     () async => _profile(
       (await _user(uid).get(const GetOptions(source: Source.server))).data(),

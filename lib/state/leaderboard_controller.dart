@@ -32,6 +32,12 @@ class LeaderboardController extends ChangeNotifier {
   /// حتى بالطلب («حدّث») ولا بعد نقاط جديدة.
   static const minReload = Duration(seconds: 30);
 
+  /// قدّاش بين كل مرّتين نشوفو شكون فاتو من غير ما يحلّ الشاشة.
+  static const overtakenEvery = Duration(hours: 6);
+
+  /// قدّاش طالب نقراو في كل مرّة.
+  static const overtakenReads = 5;
+
   final ProgressController _progress;
   final LeaderboardBackend _backend;
   final SyncController _sync;
@@ -48,6 +54,9 @@ class LeaderboardController extends ChangeNotifier {
   /// آخر خانة تكتبت (الحساب، الأسبوع، المجموع): نفسها ما تتكتبش مرّتين.
   (String, String, int)? _published;
   bool _stale = false;
+  LeaderboardEntry? _overtakenBy;
+  String? _overtakenKey;
+  DateTime? _overtakenAt;
   Future<void> _queue = Future.value();
   bool _erasing = false;
   bool _disposed = false;
@@ -64,6 +73,58 @@ class LeaderboardController extends ChangeNotifier {
   /// الشاشة مفتوحة ويلزمها [refresh].
   bool get needsLoad =>
       !_loading && _loadProblem == null && (board == null || _loadedAt == null);
+
+  /// طالب كان وراه (ولا موش في الترتيب) في آخر زيارة للترتيب، وتوّا قبلو:
+  /// «طالب 4821 فاتك، ارجع!». الأقرب ليه.
+  LeaderboardEntry? get overtakenBy =>
+      _overtakenKey == _key ? _overtakenBy : null;
+
+  /// اللي كانو قبلو في آخر زيارة هذا الأسبوع، ولا null.
+  Set<String>? get _aheadBefore {
+    final saved = _progress.store.loadLeaderboardAhead();
+    if (saved?['key'] != _key) return null;
+    return {...?(saved?['ahead'] as List?)?.cast<String>()};
+  }
+
+  /// يقارن [ahead] (من الأقرب ليه) مع آخر زيارة.
+  void _setOvertaken(Iterable<LeaderboardEntry> ahead) {
+    final before = _aheadBefore;
+    _overtakenKey = _key;
+    _overtakenBy = before == null
+        ? null
+        : ahead.where((e) => !before.contains(e.uid)).firstOrNull;
+  }
+
+  /// بعد المزامنة (التطبيق تحلّ): قراءات قلال، مرّة كل [overtakenEvery]،
+  /// كان الطالب زار الترتيب هذا الأسبوع برك.
+  Future<void> _checkOvertaken() async {
+    final now = _progress.clock();
+    if (_disposed ||
+        _user == null ||
+        weekXp == 0 ||
+        (_profile?.hidden ?? false) ||
+        _aheadBefore == null) {
+      return;
+    }
+    if (_overtakenAt case final at?
+        when now.difference(at).abs() < overtakenEvery) {
+      return;
+    }
+    _overtakenAt = now;
+    final key = _key;
+    try {
+      final ahead = await _backend.justAhead(
+        _week,
+        xp: weekXp,
+        limit: overtakenReads,
+      );
+      if (_key != key || _disposed) return;
+      _setOvertaken(ahead);
+      _notify();
+    } on SyncFailure {
+      // موش مهمّة: المرّة الجاية.
+    }
+  }
 
   /// اختيارات الطالب؛ null كي مازالت ما تقراتش.
   LeaderboardProfile? get profile => _profile;
@@ -87,6 +148,8 @@ class LeaderboardController extends ChangeNotifier {
       _publishProblem = null;
       _loadProblem = null;
       _published = null;
+      _overtakenBy = null;
+      _overtakenAt = null;
     }
     _user = user;
     _notify();
@@ -94,7 +157,8 @@ class LeaderboardController extends ChangeNotifier {
   }
 
   void _onSync() {
-    if (_sync.status == SyncStatus.synced) unawaited(_publish());
+    if (_sync.status != SyncStatus.synced) return;
+    unawaited(_publish().then((_) => _checkOvertaken()));
   }
 
   bool get _canPublish =>
@@ -173,6 +237,20 @@ class LeaderboardController extends ChangeNotifier {
         _boardKey = key;
         _loadedAt = _progress.clock();
         _stale = false;
+        // خارج الـ50 ما نعرفوش شكون قبلو الكل: ما نحفظو شي.
+        if (board.me case final me? when board.top.any((e) => e.uid == uid)) {
+          final ahead = [
+            for (final e in board.top.reversed)
+              if (e.xp > me.xp) e,
+          ];
+          _setOvertaken(ahead);
+          _overtakenAt = _loadedAt;
+          unawaited(
+            _progress.store.saveLeaderboardAhead(key, {
+              for (final e in ahead) e.uid,
+            }),
+          );
+        }
       }
     } on SyncFailure catch (e) {
       _loadProblem = e.problem;

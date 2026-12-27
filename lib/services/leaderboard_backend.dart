@@ -10,6 +10,14 @@ abstract interface class LeaderboardBackend {
   /// ([uid] null).
   Future<Leaderboard> load(String week, {String? uid});
 
+  /// أقرب الطلبة قبل [xp] في [week]، [limit] على الأكثر (قراءات قلال: باش
+  /// الرئيسية تعرف شكون فاتو من غير ما تحمّل الترتيب).
+  Future<List<LeaderboardEntry>> justAhead(
+    String week, {
+    required int xp,
+    required int limit,
+  });
+
   /// اختيارات [uid] (الفارغة كان ما اختار شي).
   Future<LeaderboardProfile> loadProfile(String uid);
 
