@@ -19,7 +19,9 @@ import 'package:deutsch_master/services/progress_backend.dart';
 import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/services/speech_recognizer.dart';
 import 'package:deutsch_master/state/account_controller.dart';
+import 'package:deutsch_master/services/subscription_service.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
+import 'package:deutsch_master/state/subscription_controller.dart';
 import 'package:deutsch_master/widgets/speak_button.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -518,6 +520,7 @@ Future<ProgressController> pumpApp(
   LeaderboardBackend? leaderboard,
   BattleBackend? battles,
   AiBackend? ai,
+  SubscriptionService? store,
 ]) async {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
@@ -535,8 +538,14 @@ Future<ProgressController> pumpApp(
           ai: ai,
         );
   if (account != null) addTearDown(account.dispose);
+  final subscription = store == null ? null : SubscriptionController(store);
+  if (subscription != null) addTearDown(subscription.dispose);
   await tester.pumpWidget(
-    DeutschMasterApp(progress: controller, account: account),
+    DeutschMasterApp(
+      progress: controller,
+      account: account,
+      subscription: subscription,
+    ),
   );
   await tester.pumpAndSettle();
   return controller;

@@ -110,14 +110,20 @@
 - **مفاتيح التصحيح** في `firestore.rules` تتولّد: بعد أي تبديل في `lib/data/challenges/` ولا في تمرين مستعمل فيها، `flutter test tool/battle_rules_test.dart` ونشر القواعد (`test/battle_rules_test.dart` يرسب كان نسيناها). مجموعة منشورة: ما نبدّلوش جوابها، النسخ القديمة تترفض نتايجها.
 - **XP**: 5 من 3 أجوبة صحيحة (`recordBattle`)، و5 أخرى للربح (`claimBattleWin`، تنجم تجي بعد أيام وما تتحسبش نشاط)، الكل في `Xp.challengeDailyCap` = 30. المفاتيح `challenge:<اليوم>:battle-<الرمز>:<XP>` و`win-<الرمز>`.
 - المعارك تتقرا كي تتحلّ الشاشة برك (دقيقتين في الذاكرة)، والأقدم من 30 يوم تتحذف. حذف الحساب يبدّل المعرّف بـ«deleted» ونتيجة الخصم تقعد.
-- القوائم المرتّبة تحتاج `firestore.indexes.json` (المحاكي ما يتثبّتش منهم). في التستات `FakeBattles` (آخر معامل في `pumpApp`).
+- القوائم المرتّبة تحتاج `firestore.indexes.json` (المحاكي ما يتثبّتش منهم). في التستات `FakeBattles`.
 
 ### الذكاء الاصطناعي (مكتوب، مطفي، ما تنشرش)
 
 - المفتاح `AppFeatures.ai` (`lib/app_features.dart`، `false`): `main` ما يعطيش `AiBackend` ← `AccountController.ai` = null ← حتى بطاقة ولا زرّ ما يظهر. ما يتشعلش قبل قائمة «قبل النشر» في `functions/README.md` (Blaze، App Check اللي مازال ما تزادش في التطبيق، المفاتيح، السياسة).
 - **الخادم** في `functions/` (TypeScript، `europe-west9`): `correctSentence` و`conversationTurn` (Claude Haiku 5.5)، `checkPronunciation` (`gpt-transcribe`)، `reportReply`. حساب ببريد مؤكَّد، حصّة لكل طالب وحدّ عام (`config/ai`، ناقصة = مطفي). المفاتيح من Secret Manager برك. ينشر بـ`firebase.functions.json` وحدو، موش `firebase.json`. التستات: `npm test`، `test:emulator`، `test:e2e` في `functions/`.
 - **التطبيق**: `AiBackend` ← `FunctionsAi`، و`AiController`. الموافقة لكل ميزة ولكل حساب (`ai.consent`، الهاتف هذا برك)، والشريك يلزمو 18 سنة. الشاشات في `lib/screens/ai/`: `AiGate` (الحساب والموافقة)، التصحيح، الشريك، `AiPronunciation` في `PronunciationSheet` كي تعرّف الهاتف ما يخدمش برك، و`AiConsentTile` في «حسابي». زرّ بلاغ تحت كل جواب. لا XP، ولا دفتر، ولا حفظ.
-- موضوع محادثة جديد يتزاد في `functions/src/scenarios.ts` زادة (`test/ai_test.dart` يتثبّت). في التستات `FakeAi` (آخر معامل في `pumpApp`).
+- موضوع محادثة جديد يتزاد في `functions/src/scenarios.ts` زادة (`test/ai_test.dart` يتثبّت). في التستات `FakeAi`.
+
+### الاشتراك (أساس برك، مطفي)
+
+- الاقتراح (مجاني/بالاشتراك، الأسعار) في `docs/subscription_plan.md`، يستنّى القرار. توّا **الطلبة الكل عندهم كل شي مجاناً**: `AppFeatures.subscription = false` ← `SubscriptionScope` فارغ ← `hasPlus(context)` = true، وبطاقة «حسابي» ما تظهرش.
+- `SubscriptionService` (الواجهة؛ `NoSubscriptions` بلا متجر، ما فماش RevenueCat) ← `SubscriptionController` ← `PaywallScreen` (`lib/screens/subscription/`): السعر من المتجر برك، والتجديد والإلغاء مكتوبين قبل الشراء. الخادم لازم يتثبّت من الاشتراك وحدو كي يتربط. في التستات `FakeStore` (آخر معامل في `pumpApp`)، `test/subscription_test.dart`.
+- القرارات المفتوحة الكل في `docs/decisions_pending.md`.
 
 ### القراءة
 

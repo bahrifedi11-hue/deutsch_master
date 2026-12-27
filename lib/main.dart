@@ -12,8 +12,10 @@ import 'services/firestore_leaderboard.dart';
 import 'services/functions_ai.dart';
 import 'services/licenses.dart';
 import 'services/reminders.dart';
+import 'services/subscription_service.dart';
 import 'state/account_controller.dart';
 import 'state/progress_controller.dart';
+import 'state/subscription_controller.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -38,6 +40,9 @@ Future<void> main() async {
               battles: FirestoreBattles(),
               ai: AppFeatures.ai ? FunctionsAi() : null,
             ),
+      subscription: AppFeatures.subscription
+          ? SubscriptionController(const NoSubscriptions())
+          : null,
     ),
   );
 }

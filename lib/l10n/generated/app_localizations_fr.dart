@@ -3033,4 +3033,89 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get aiProblemUnknown => 'Une erreur est survenue. Réessaie plus tard.';
+
+  @override
+  String get plusName => 'Abonnement';
+
+  @override
+  String get plusTileBody =>
+      'Plus de corrections et de conversation avec l’intelligence artificielle.';
+
+  @override
+  String get plusActive => 'Ton abonnement est actif.';
+
+  @override
+  String get plusActiveManage =>
+      'Ton abonnement est actif. Tu peux le gérer ou l’annuler dans Google Play.';
+
+  @override
+  String get plusHeadline => 'Entraîne-toi plus chaque jour';
+
+  @override
+  String get plusBenefitCorrection =>
+      'Plus de phrases corrigées par jour, avec l’explication des fautes';
+
+  @override
+  String get plusBenefitPartner =>
+      'Plus de messages avec le partenaire de conversation';
+
+  @override
+  String get plusBenefitPronunciation =>
+      'Plus d’évaluations de ta prononciation en ligne';
+
+  @override
+  String get plusFreeStays =>
+      'Sans abonnement, les leçons, les examens, la lecture, la révision et les duels restent gratuits.';
+
+  @override
+  String get plusMonthly => 'Mensuel';
+
+  @override
+  String get plusYearly => 'Annuel';
+
+  @override
+  String plusPerMonth(String price) {
+    return '⁨$price⁩ par mois';
+  }
+
+  @override
+  String plusPerYear(String price) {
+    return '⁨$price⁩ par an';
+  }
+
+  @override
+  String plusSaving(int percent) {
+    return 'Tu économises $percent % par rapport au mensuel';
+  }
+
+  @override
+  String get plusSubscribe => 'S’abonner';
+
+  @override
+  String get plusRestore => 'Restaurer mon abonnement';
+
+  @override
+  String plusTermsMonthly(String price) {
+    return 'Tu paies ⁨$price⁩ maintenant, puis l’abonnement se renouvelle automatiquement chaque mois au même prix jusqu’à ce que tu l’annules. Tu peux l’annuler à tout moment dans Google Play ; il reste actif jusqu’à la fin de la période payée.';
+  }
+
+  @override
+  String plusTermsYearly(String price) {
+    return 'Tu paies ⁨$price⁩ maintenant, puis l’abonnement se renouvelle automatiquement chaque année au même prix jusqu’à ce que tu l’annules. Tu peux l’annuler à tout moment dans Google Play ; il reste actif jusqu’à la fin de la période payée.';
+  }
+
+  @override
+  String get plusPending =>
+      'Le paiement est en attente. L’abonnement commencera dès qu’il sera confirmé.';
+
+  @override
+  String get plusFailed => 'L’abonnement n’a pas abouti. Réessaie.';
+
+  @override
+  String get plusNothingToRestore =>
+      'Aucun abonnement actif trouvé sur ce compte Google Play.';
+
+  @override
+  String get plusNoStore =>
+      'La boutique ne répond pas pour le moment. Vérifie ta connexion.';
 }

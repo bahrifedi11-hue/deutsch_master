@@ -7,6 +7,7 @@ import '../ai/ai_tiles.dart';
 import '../motivation/motivation_cards.dart';
 import '../onboarding/study_plan_tile.dart';
 import '../placement/placement_cards.dart';
+import '../subscription/paywall_screen.dart';
 import 'about_screen.dart';
 import 'language_tile.dart';
 import 'notifications_tile.dart';
@@ -28,6 +29,7 @@ class ProfileScreen extends StatelessWidget {
         MistakesTile(),
         SizedBox(height: 12),
         AccountTile(),
+        SubscriptionTile(),
         StudyPlanTile(),
         SizedBox(height: 12),
         NotificationsTile(),

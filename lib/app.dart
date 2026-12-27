@@ -7,15 +7,24 @@ import 'screens/main_shell.dart';
 import 'screens/onboarding/onboarding_screen.dart';
 import 'state/account_controller.dart';
 import 'state/progress_controller.dart';
+import 'state/subscription_controller.dart';
 import 'theme/app_theme.dart';
 
 class DeutschMasterApp extends StatelessWidget {
-  const DeutschMasterApp({super.key, required this.progress, this.account});
+  const DeutschMasterApp({
+    super.key,
+    required this.progress,
+    this.account,
+    this.subscription,
+  });
 
   final ProgressController progress;
 
   /// null كان الحسابات موش متاحة: التطبيق يخدم كيف العادة.
   final AccountController? account;
+
+  /// null = الاشتراك مطفي (`AppFeatures.subscription`): كل شي مجاني.
+  final SubscriptionController? subscription;
 
   @override
   Widget build(BuildContext context) {
@@ -24,17 +33,20 @@ class DeutschMasterApp extends StatelessWidget {
       // لغة الشرح تتبدّل من البداية ولا من «حسابي»: التطبيق يتعاود يتبنى.
       child: AccountScope(
         controller: account,
-        child: ListenableBuilder(
-          listenable: progress,
-          builder: (context, _) => MaterialApp(
-            title: 'Deutsch Master',
-            debugShowCheckedModeBanner: false,
-            theme: AppTheme.light,
-            // لغة الشرح المختارة؛ الاتجاه (RTL/LTR) يجي منها وحدو.
-            locale: progress.language.locale,
-            supportedLocales: AppLocalizations.supportedLocales,
-            localizationsDelegates: appLocalizationsDelegates,
-            home: _Home(progress: progress),
+        child: SubscriptionScope(
+          controller: subscription,
+          child: ListenableBuilder(
+            listenable: progress,
+            builder: (context, _) => MaterialApp(
+              title: 'Deutsch Master',
+              debugShowCheckedModeBanner: false,
+              theme: AppTheme.light,
+              // لغة الشرح المختارة؛ الاتجاه (RTL/LTR) يجي منها وحدو.
+              locale: progress.language.locale,
+              supportedLocales: AppLocalizations.supportedLocales,
+              localizationsDelegates: appLocalizationsDelegates,
+              home: _Home(progress: progress),
+            ),
           ),
         ),
       ),

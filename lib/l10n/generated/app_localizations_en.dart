@@ -3021,4 +3021,88 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiProblemUnknown => 'Something went wrong. Try again later.';
+
+  @override
+  String get plusName => 'Subscription';
+
+  @override
+  String get plusTileBody =>
+      'More corrections and conversation with artificial intelligence.';
+
+  @override
+  String get plusActive => 'Your subscription is active.';
+
+  @override
+  String get plusActiveManage =>
+      'Your subscription is active. You can manage or cancel it in Google Play.';
+
+  @override
+  String get plusHeadline => 'Practice more every day';
+
+  @override
+  String get plusBenefitCorrection =>
+      'More sentences corrected per day, with the mistakes explained';
+
+  @override
+  String get plusBenefitPartner =>
+      'More messages with the conversation partner';
+
+  @override
+  String get plusBenefitPronunciation => 'More online pronunciation checks';
+
+  @override
+  String get plusFreeStays =>
+      'Without a subscription, the lessons, exams, reading, review and battles stay free.';
+
+  @override
+  String get plusMonthly => 'Monthly';
+
+  @override
+  String get plusYearly => 'Yearly';
+
+  @override
+  String plusPerMonth(String price) {
+    return '⁨$price⁩ per month';
+  }
+
+  @override
+  String plusPerYear(String price) {
+    return '⁨$price⁩ per year';
+  }
+
+  @override
+  String plusSaving(int percent) {
+    return 'Save $percent% compared with monthly';
+  }
+
+  @override
+  String get plusSubscribe => 'Subscribe';
+
+  @override
+  String get plusRestore => 'Restore my subscription';
+
+  @override
+  String plusTermsMonthly(String price) {
+    return 'You pay ⁨$price⁩ now, then the subscription renews automatically every month at the same price until you cancel. You can cancel at any time in Google Play; it stays active until the end of the paid period.';
+  }
+
+  @override
+  String plusTermsYearly(String price) {
+    return 'You pay ⁨$price⁩ now, then the subscription renews automatically every year at the same price until you cancel. You can cancel at any time in Google Play; it stays active until the end of the paid period.';
+  }
+
+  @override
+  String get plusPending =>
+      'The payment is pending. The subscription starts once it’s confirmed.';
+
+  @override
+  String get plusFailed => 'The subscription didn’t go through. Try again.';
+
+  @override
+  String get plusNothingToRestore =>
+      'No active subscription was found on this Google Play account.';
+
+  @override
+  String get plusNoStore =>
+      'The store isn’t responding right now. Check your connection.';
 }

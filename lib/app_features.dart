@@ -6,4 +6,8 @@ abstract final class AppFeatures {
   /// تصحيح الجمل، تقييم النطق على الإنترنت، وشريك المحادثة. يحتاج الدوال
   /// في `functions/` منشورة (Blaze، المفاتيح، App Check).
   static bool ai = false;
+
+  /// الاشتراك وشاشتو. مطفي = الطلبة الكل عندهم كل شي مجاناً. يحتاج متجر
+  /// حقيقي بلاصة `NoSubscriptions` (`docs/subscription_plan.md`).
+  static bool subscription = false;
 }

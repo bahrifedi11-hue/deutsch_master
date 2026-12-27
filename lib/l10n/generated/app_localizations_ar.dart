@@ -3068,4 +3068,83 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aiProblemUnknown => 'حدث خطأ. حاول لاحقاً.';
+
+  @override
+  String get plusName => 'الاشتراك';
+
+  @override
+  String get plusTileBody => 'المزيد من التصحيح والمحادثة مع الذكاء الاصطناعي.';
+
+  @override
+  String get plusActive => 'اشتراكك فعّال.';
+
+  @override
+  String get plusActiveManage =>
+      'اشتراكك فعّال. يمكنك إدارته أو إلغاؤه من Google Play.';
+
+  @override
+  String get plusHeadline => 'تدرّب أكثر كل يوم';
+
+  @override
+  String get plusBenefitCorrection => 'تصحيح جمل أكثر في اليوم، مع شرح الأخطاء';
+
+  @override
+  String get plusBenefitPartner => 'رسائل أكثر مع شريك المحادثة';
+
+  @override
+  String get plusBenefitPronunciation => 'تقييم أكثر للنطق عبر الإنترنت';
+
+  @override
+  String get plusFreeStays =>
+      'بلا اشتراك تبقى الدروس والامتحانات والقراءة والمراجعة والمعارك مجانية.';
+
+  @override
+  String get plusMonthly => 'شهري';
+
+  @override
+  String get plusYearly => 'سنوي';
+
+  @override
+  String plusPerMonth(String price) {
+    return '⁨$price⁩ كل شهر';
+  }
+
+  @override
+  String plusPerYear(String price) {
+    return '⁨$price⁩ كل سنة';
+  }
+
+  @override
+  String plusSaving(int percent) {
+    return 'توفّر $percent% مقارنةً بالشهري';
+  }
+
+  @override
+  String get plusSubscribe => 'اشترك';
+
+  @override
+  String get plusRestore => 'استرجاع اشتراكي';
+
+  @override
+  String plusTermsMonthly(String price) {
+    return 'يُدفع ⁨$price⁩ الآن، ثم يتجدّد الاشتراك تلقائياً كل شهر بالسعر نفسه حتى تلغيه. يمكنك الإلغاء في أيّ وقت من Google Play، ويبقى الاشتراك فعّالاً حتى نهاية المدّة المدفوعة.';
+  }
+
+  @override
+  String plusTermsYearly(String price) {
+    return 'يُدفع ⁨$price⁩ الآن، ثم يتجدّد الاشتراك تلقائياً كل سنة بالسعر نفسه حتى تلغيه. يمكنك الإلغاء في أيّ وقت من Google Play، ويبقى الاشتراك فعّالاً حتى نهاية المدّة المدفوعة.';
+  }
+
+  @override
+  String get plusPending => 'الدفع في الانتظار. يبدأ الاشتراك حين يتأكّد.';
+
+  @override
+  String get plusFailed => 'لم يتمّ الاشتراك. حاول مرّة أخرى.';
+
+  @override
+  String get plusNothingToRestore =>
+      'لم نجد اشتراكاً فعّالاً في حساب Google Play هذا.';
+
+  @override
+  String get plusNoStore => 'المتجر لا يستجيب الآن. تحقّق من الاتصال.';
 }

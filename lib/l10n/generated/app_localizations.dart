@@ -4645,6 +4645,138 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'حدث خطأ. حاول لاحقاً.'**
   String get aiProblemUnknown;
+
+  /// No description provided for @plusName.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاشتراك'**
+  String get plusName;
+
+  /// No description provided for @plusTileBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'المزيد من التصحيح والمحادثة مع الذكاء الاصطناعي.'**
+  String get plusTileBody;
+
+  /// No description provided for @plusActive.
+  ///
+  /// In ar, this message translates to:
+  /// **'اشتراكك فعّال.'**
+  String get plusActive;
+
+  /// No description provided for @plusActiveManage.
+  ///
+  /// In ar, this message translates to:
+  /// **'اشتراكك فعّال. يمكنك إدارته أو إلغاؤه من Google Play.'**
+  String get plusActiveManage;
+
+  /// No description provided for @plusHeadline.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدرّب أكثر كل يوم'**
+  String get plusHeadline;
+
+  /// No description provided for @plusBenefitCorrection.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصحيح جمل أكثر في اليوم، مع شرح الأخطاء'**
+  String get plusBenefitCorrection;
+
+  /// No description provided for @plusBenefitPartner.
+  ///
+  /// In ar, this message translates to:
+  /// **'رسائل أكثر مع شريك المحادثة'**
+  String get plusBenefitPartner;
+
+  /// No description provided for @plusBenefitPronunciation.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقييم أكثر للنطق عبر الإنترنت'**
+  String get plusBenefitPronunciation;
+
+  /// No description provided for @plusFreeStays.
+  ///
+  /// In ar, this message translates to:
+  /// **'بلا اشتراك تبقى الدروس والامتحانات والقراءة والمراجعة والمعارك مجانية.'**
+  String get plusFreeStays;
+
+  /// No description provided for @plusMonthly.
+  ///
+  /// In ar, this message translates to:
+  /// **'شهري'**
+  String get plusMonthly;
+
+  /// No description provided for @plusYearly.
+  ///
+  /// In ar, this message translates to:
+  /// **'سنوي'**
+  String get plusYearly;
+
+  /// No description provided for @plusPerMonth.
+  ///
+  /// In ar, this message translates to:
+  /// **'⁨{price}⁩ كل شهر'**
+  String plusPerMonth(String price);
+
+  /// No description provided for @plusPerYear.
+  ///
+  /// In ar, this message translates to:
+  /// **'⁨{price}⁩ كل سنة'**
+  String plusPerYear(String price);
+
+  /// No description provided for @plusSaving.
+  ///
+  /// In ar, this message translates to:
+  /// **'توفّر {percent}% مقارنةً بالشهري'**
+  String plusSaving(int percent);
+
+  /// No description provided for @plusSubscribe.
+  ///
+  /// In ar, this message translates to:
+  /// **'اشترك'**
+  String get plusSubscribe;
+
+  /// No description provided for @plusRestore.
+  ///
+  /// In ar, this message translates to:
+  /// **'استرجاع اشتراكي'**
+  String get plusRestore;
+
+  /// No description provided for @plusTermsMonthly.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُدفع ⁨{price}⁩ الآن، ثم يتجدّد الاشتراك تلقائياً كل شهر بالسعر نفسه حتى تلغيه. يمكنك الإلغاء في أيّ وقت من Google Play، ويبقى الاشتراك فعّالاً حتى نهاية المدّة المدفوعة.'**
+  String plusTermsMonthly(String price);
+
+  /// No description provided for @plusTermsYearly.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُدفع ⁨{price}⁩ الآن، ثم يتجدّد الاشتراك تلقائياً كل سنة بالسعر نفسه حتى تلغيه. يمكنك الإلغاء في أيّ وقت من Google Play، ويبقى الاشتراك فعّالاً حتى نهاية المدّة المدفوعة.'**
+  String plusTermsYearly(String price);
+
+  /// No description provided for @plusPending.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدفع في الانتظار. يبدأ الاشتراك حين يتأكّد.'**
+  String get plusPending;
+
+  /// No description provided for @plusFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يتمّ الاشتراك. حاول مرّة أخرى.'**
+  String get plusFailed;
+
+  /// No description provided for @plusNothingToRestore.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم نجد اشتراكاً فعّالاً في حساب Google Play هذا.'**
+  String get plusNothingToRestore;
+
+  /// No description provided for @plusNoStore.
+  ///
+  /// In ar, this message translates to:
+  /// **'المتجر لا يستجيب الآن. تحقّق من الاتصال.'**
+  String get plusNoStore;
 }
 
 class _AppLocalizationsDelegate

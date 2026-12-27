@@ -2627,5 +2627,62 @@
   "aiProblemGlobal": "انتهت حصّة اليوم لكل الطلبة. عُد غداً؛ باقي التطبيق يعمل كالعادة.",
   "aiProblemRefused": "لا يمكن الردّ على هذا النصّ. جرّب نصّاً آخر.",
   "aiProblemOffline": "لم يصل الجواب. تحقّق من الاتصال وأعد المحاولة.",
-  "aiProblemUnknown": "حدث خطأ. حاول لاحقاً."
+  "aiProblemUnknown": "حدث خطأ. حاول لاحقاً.",
+  "plusName": "الاشتراك",
+  "plusTileBody": "المزيد من التصحيح والمحادثة مع الذكاء الاصطناعي.",
+  "plusActive": "اشتراكك فعّال.",
+  "plusActiveManage": "اشتراكك فعّال. يمكنك إدارته أو إلغاؤه من Google Play.",
+  "plusHeadline": "تدرّب أكثر كل يوم",
+  "plusBenefitCorrection": "تصحيح جمل أكثر في اليوم، مع شرح الأخطاء",
+  "plusBenefitPartner": "رسائل أكثر مع شريك المحادثة",
+  "plusBenefitPronunciation": "تقييم أكثر للنطق عبر الإنترنت",
+  "plusFreeStays": "بلا اشتراك تبقى الدروس والامتحانات والقراءة والمراجعة والمعارك مجانية.",
+  "plusMonthly": "شهري",
+  "plusYearly": "سنوي",
+  "plusPerMonth": "⁨{price}⁩ كل شهر",
+  "@plusPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "plusPerYear": "⁨{price}⁩ كل سنة",
+  "@plusPerYear": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "plusSaving": "توفّر {percent}% مقارنةً بالشهري",
+  "@plusSaving": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "plusSubscribe": "اشترك",
+  "plusRestore": "استرجاع اشتراكي",
+  "plusTermsMonthly": "يُدفع ⁨{price}⁩ الآن، ثم يتجدّد الاشتراك تلقائياً كل شهر بالسعر نفسه حتى تلغيه. يمكنك الإلغاء في أيّ وقت من Google Play، ويبقى الاشتراك فعّالاً حتى نهاية المدّة المدفوعة.",
+  "@plusTermsMonthly": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "plusTermsYearly": "يُدفع ⁨{price}⁩ الآن، ثم يتجدّد الاشتراك تلقائياً كل سنة بالسعر نفسه حتى تلغيه. يمكنك الإلغاء في أيّ وقت من Google Play، ويبقى الاشتراك فعّالاً حتى نهاية المدّة المدفوعة.",
+  "@plusTermsYearly": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "plusPending": "الدفع في الانتظار. يبدأ الاشتراك حين يتأكّد.",
+  "plusFailed": "لم يتمّ الاشتراك. حاول مرّة أخرى.",
+  "plusNothingToRestore": "لم نجد اشتراكاً فعّالاً في حساب Google Play هذا.",
+  "plusNoStore": "المتجر لا يستجيب الآن. تحقّق من الاتصال."
 }
