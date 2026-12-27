@@ -83,7 +83,9 @@ const b1Arguments = Lesson(
       translation: 'في رأيي هذه ليست فكرة جيّدة.',
       answer: 'Meiner',
       distractors: ['Meine', 'Meinen'],
-      explanation: 'تعبير ثابت في Dativ: [[meiner Meinung nach]].',
+      explanation:
+          '[[nach]] هنا بعد الاسم وتطلب Dativ. [[die Meinung]] مؤنّث، فتصير '
+          '[[meine]] ← [[meiner]]: [[meiner Meinung nach]].',
     ),
     FillBlankExercise(
       sentence: 'Einerseits ist es praktisch, ___ ist es teuer.',
@@ -169,13 +171,18 @@ const b1Arguments = Lesson(
       ],
       optionsAreGerman: true,
       topic: 'opinion',
-      explanation: 'تعبير ثابت: [[Ich bin der Ansicht, dass …]]',
+      explanation:
+          'الرأي هنا بـ[[sein]] + Genitiv: [[die Ansicht → der Ansicht]]. '
+          'وبعد [[dass]] يذهب الفعل إلى الآخر: [[Ich bin der Ansicht, dass '
+          '…]]',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Meiner Meinung ___ ist das zu teuer.]]',
       answer: 'nach',
       topic: 'opinion',
-      explanation: 'تعبير ثابت: [[meiner Meinung nach]].',
+      explanation:
+          '[[nach]] هنا بعد الاسم وتطلب Dativ. [[die Meinung]] مؤنّث، فتصير '
+          '[[meine]] ← [[meiner]]: [[meiner Meinung nach]].',
     ),
     WordOrderExercise(
       sentence: 'Ich finde es falsch, dass Kinder Noten bekommen.',
@@ -215,7 +222,9 @@ const b1Arguments = Lesson(
       prompt: 'أكمل: [[Einerseits regnet es oft, ___ ist alles grün.]]',
       answer: 'andererseits',
       topic: 'balance',
-      explanation: '[[einerseits … andererseits]].',
+      explanation:
+          '[[einerseits]] للجانب الأول، و[[andererseits]] للجانب المقابل: '
+          '[[einerseits … andererseits]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أين يأتي الفعل بعد [[andererseits]]؟',

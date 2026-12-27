@@ -163,13 +163,21 @@
     "text": "What is the correct form with [[wir]]?",
     "source": "d5aa52b8"
   },
+  "a1-35-past-sein-haben/support/1/explanation": {
+    "text": "The past of [[sein]] is [[war]], and with [[wir]] we add [[-en]]: [[wir waren]].",
+    "source": "9532c14a"
+  },
   "a1-35-past-sein-haben/support/2/prompt": {
     "text": "Complete: [[Wo ___ du gestern?]] (were)",
     "source": "4f462b8b"
   },
+  "a1-35-past-sein-haben/support/2/explanation": {
+    "text": "The past of [[sein]] is [[war]], and with [[du]] we add [[-st]]: [[du warst]].",
+    "source": "74015a60"
+  },
   "a1-35-past-sein-haben/support/3/explanation": {
-    "text": "[[Damals]], then [[war]], then [[ich]].",
-    "source": "e2840719"
+    "text": "[[Damals]] is in first position, the verb [[war]] in second, and then comes the subject [[ich]].",
+    "source": "9c2b929d"
   },
   "a1-35-past-sein-haben/support/3/translation": {
     "text": "At that time I was twelve years old.",
@@ -187,6 +195,10 @@
     "text": "You were very lucky! (plural)",
     "source": "579efec2"
   },
+  "a1-35-past-sein-haben/support/5/explanation": {
+    "text": "The past of [[haben]] starts with [[hatt-]], and with [[ihr]] we add [[-et]]: [[ihr hattet]].",
+    "source": "26bcd5d9"
+  },
   "a1-35-past-sein-haben/support/6/explanation": {
     "text": "The verb comes second, and it is [[er hatte]].",
     "source": "6882ae34"
@@ -199,17 +211,29 @@
     "text": "Complete: [[Ich ___ gestern Kopfschmerzen.]] (had)",
     "source": "e7e80b3e"
   },
+  "a1-35-past-sein-haben/support/7/explanation": {
+    "text": "The past of [[haben]] starts with [[hatt-]], and with [[ich]] we add [[-e]]: [[ich hatte]].",
+    "source": "8ed1321d"
+  },
   "a1-35-past-sein-haben/support/8/translation": {
     "text": "We had no time.",
     "source": "1f4ab457"
+  },
+  "a1-35-past-sein-haben/support/8/explanation": {
+    "text": "The past of [[haben]] starts with [[hatt-]], and with [[wir]] we add [[-en]]: [[wir hatten]].",
+    "source": "764e29d9"
   },
   "a1-35-past-sein-haben/support/9/prompt": {
     "text": "What is the correct form with [[du]]?",
     "source": "039f331b"
   },
+  "a1-35-past-sein-haben/support/9/explanation": {
+    "text": "The past of [[haben]] starts with [[hatt-]], and with [[du]] we add [[-est]]: [[du hattest]].",
+    "source": "6bcb5a05"
+  },
   "a1-35-past-sein-haben/support/10/explanation": {
-    "text": "It is over: [[vor]].",
-    "source": "0db7d887"
+    "text": "An event that finished some time ago: [[vor]] + Dativ. [[seit]] is for something that still continues. [[vor zwei Jahren]].",
+    "source": "fb606394"
   },
   "a1-35-past-sein-haben/support/10/translation": {
     "text": "Two years ago I was in Berlin.",
@@ -236,8 +260,8 @@
     "source": "910b31c4"
   },
   "a1-35-past-sein-haben/support/12/explanation": {
-    "text": "Still going on: [[seit]].",
-    "source": "0c82ecc2"
+    "text": "We have lived there since then and still do (present tense verb): [[seit]]. [[vor]] is for a finished event.",
+    "source": "4a9fd837"
   },
   "a1-35-past-sein-haben/support/12/translation": {
     "text": "We have lived in Graz since 2020.",

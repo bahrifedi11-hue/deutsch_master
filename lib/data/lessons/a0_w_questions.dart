@@ -39,7 +39,7 @@ const a0WQuestions = Lesson(
     ExplanationSection(
       title: 'أسئلة تحتاجها كل يوم',
       body:
-          'هذه أسئلة جاهزة للحياة اليومية. وتذكّر أن تقول [[bitte]] (من '
+          'هذه أسئلة نحتاج إليها في الحياة اليومية. وتذكّر أن تقول [[bitte]] (من '
           'فضلك) لتكون مهذّباً.',
       phrases: [
         Phrase('Wie viel kostet das?', 'كم ثمن هذا؟'),
@@ -254,8 +254,8 @@ const a0WQuestions = Lesson(
       distractors: ['متى تأتي؟', 'كم عمرك؟'],
       topic: 'daily-questions',
       explanation:
-          '[[Wie spät ist es?]] سؤال ثابت عن الساعة (حرفياً: كم تأخّر '
-          'الوقت؟).',
+          '[[wie]] + صفة تسأل عن الدرجة، و[[spät]] تعني «متأخّر». حرفياً: كم '
+          'تأخّر الوقت؟ أي: كم الساعة؟ [[Wie spät ist es?]]',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى هذا السؤال؟',

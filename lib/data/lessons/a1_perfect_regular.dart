@@ -127,7 +127,9 @@ const a1PerfectRegular = Lesson(
       answer: 'haben',
       distractors: ['hat', 'sind'],
       topic: 'haben',
-      explanation: '[[wir haben]].',
+      explanation:
+          'الماضي التام = [[haben]] مصرَّفاً + اسم المفعول في الآخر. مع '
+          '[[wir]]: [[wir haben]].',
     ),
     FillBlankExercise(
       sentence: '___ ihr die Pflanzen gegossen?',
@@ -155,7 +157,9 @@ const a1PerfectRegular = Lesson(
       prompt: 'أكمل: [[Du ___ gespült.]]',
       answer: 'hast',
       topic: 'haben',
-      explanation: '[[du hast]].',
+      explanation:
+          'الماضي التام = [[haben]] مصرَّفاً + اسم المفعول في الآخر. مع '
+          '[[du]]: [[du hast]].',
     ),
     // ── المنتظم: ge- … -t ──
     MultipleChoiceExercise(
@@ -164,7 +168,7 @@ const a1PerfectRegular = Lesson(
       distractors: ['geputzen', 'putzt'],
       optionsAreGerman: true,
       topic: 'regular',
-      explanation: '[[ge-]] + [[putz]] + [[-t]].',
+      explanation: 'فعل منتظم: [[ge-]] + الجذر + [[-t]] ← [[ge-putz-t]].',
     ),
     FillBlankExercise(
       sentence: 'Ich habe bis acht Uhr ___.',
@@ -178,7 +182,7 @@ const a1PerfectRegular = Lesson(
       prompt: 'اكتب اسم المفعول من [[kaufen]]',
       answer: 'gekauft',
       topic: 'regular',
-      explanation: '[[ge-kauf-t]].',
+      explanation: 'فعل منتظم: [[ge-]] + الجذر + [[-t]] ← [[ge-kauf-t]].',
     ),
     FillBlankExercise(
       sentence: 'Hast du die Wäsche ___?',
@@ -186,7 +190,7 @@ const a1PerfectRegular = Lesson(
       answer: 'gebügelt',
       distractors: ['gebügeln', 'bügelt'],
       topic: 'regular',
-      explanation: '[[ge-bügel-t]].',
+      explanation: 'فعل منتظم: [[ge-]] + الجذر + [[-t]] ← [[ge-bügel-t]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما اسم المفعول من [[gießen]]؟ (شاذّ، احفظه)',
@@ -220,13 +224,16 @@ const a1PerfectRegular = Lesson(
       answer: 'aufgeräumt',
       distractors: ['geaufräumt', 'aufräumt'],
       topic: 'no-ge',
-      explanation: 'منفصل: [[auf-ge-räumt]].',
+      explanation:
+          'الفعل منفصل، فتأتي [[ge]] بين السابقة والجذر: [[auf-ge-räum-t]].',
     ),
     TypingExercise(
       prompt: 'اكتب اسم المفعول من [[reparieren]]',
       answer: 'repariert',
       topic: 'no-ge',
-      explanation: '[[-ieren]] ← [[repariert]].',
+      explanation:
+          'أفعال [[-ieren]] لا تأخذ [[ge-]]، بل النهاية [[-t]] فقط: '
+          '[[reparieren → repariert]].',
     ),
     WordOrderExercise(
       sentence: 'Hast du den Müll weggebracht?',

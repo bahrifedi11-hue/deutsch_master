@@ -163,6 +163,10 @@
     "text": "I’m stressed because I work a lot.",
     "source": "fe2fdd2b"
   },
+  "a2-18-weil/support/4/explanation": {
+    "text": "After [[weil]] comes a subordinate clause, so the conjugated verb goes to the end: [[weil ich viel arbeite]].",
+    "source": "0626a21f"
+  },
   "a2-18-weil/support/5/explanation": {
     "text": "When the [[weil]] clause comes first, the main verb follows straight away: [[…, esse ich]].",
     "source": "5d9850f6"
@@ -174,6 +178,10 @@
   "a2-18-weil/support/6/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-18-weil/support/6/explanation": {
+    "text": "After [[weil]] comes a subordinate clause, so the conjugated verb goes to the end: [[weil sie traurig ist]].",
+    "source": "1b43d728"
   },
   "a2-18-weil/support/7/explanation": {
     "text": "The verb [[bin]] is in second position, so it is [[denn]].",
@@ -219,6 +227,10 @@
     "text": "He is ill, so he isn’t coming.",
     "source": "1b2da91b"
   },
+  "a2-18-weil/support/11/explanation": {
+    "text": "[[deshalb]] is in first position, so the verb comes right after it, then the subject: [[deshalb kommt er]].",
+    "source": "0e54ac95"
+  },
   "a2-18-weil/support/12/explanation": {
     "text": "Normal word order ([[hat]] is in second position): [[denn]].",
     "source": "55baf355"
@@ -238,6 +250,10 @@
   "a2-18-weil/support/14/translation": {
     "text": "We won, so we are celebrating today.",
     "source": "32523c5c"
+  },
+  "a2-18-weil/support/14/explanation": {
+    "text": "The party is the result of the win: [[deshalb]]. The verb comes right after it, then the subject: [[deshalb feiern wir]].",
+    "source": "da422faf"
   },
   "word/weil/meaning": {
     "text": "because",

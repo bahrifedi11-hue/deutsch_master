@@ -188,7 +188,9 @@ const c1LongSentences = Lesson(
       answer: 'اثنتان',
       distractors: ['واحدة', 'ثلاث'],
       topic: 'main',
-      explanation: '[[dass du kommst]] و[[wenn du Zeit hast]].',
+      explanation:
+          'كل رابطة تفتح جملة فرعية لها فعل في آخرها: [[dass du kommst]] '
+          'و[[wenn du Zeit hast]].',
     ),
     FillBlankExercise(
       sentence: 'Er weiß, dass die Leute, die hier wohnen, ihn nicht ___.',

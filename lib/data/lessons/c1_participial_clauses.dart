@@ -108,7 +108,9 @@ const c1ParticipialClauses = Lesson(
     WordOrderExercise(
       sentence: 'Offen gesagt, habe ich keine Lust.',
       translation: 'بصراحة، ليست لي رغبة.',
-      explanation: 'تعبير ثابت، ثم الفعل، ثم الفاعل.',
+      explanation:
+          '[[offen gesagt]] جملة مختصرة (إذا قلنا بصراحة) وتأخذ المكان الأول، '
+          'فيأتي بعدها الفعل ثم الفاعل.',
     ),
     TypingExercise(
       prompt:
@@ -224,7 +226,9 @@ const c1ParticipialClauses = Lesson(
       prompt: 'أكمل بكلمة واحدة: [[Streng ___ ist das keine Pause.]]',
       answer: 'genommen',
       topic: 'fixed',
-      explanation: 'التعبير: [[streng genommen]].',
+      explanation:
+          'نختصر «إذا أخذنا الأمر بصرامة» بـPartizip II من [[nehmen]]: '
+          '[[streng genommen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ماذا تعني العبارة؟',
@@ -240,7 +244,9 @@ const c1ParticipialClauses = Lesson(
       answer: 'gesagt',
       distractors: ['sagend', 'sagen'],
       topic: 'fixed',
-      explanation: 'التعبير ثابت مع Partizip II: [[offen gesagt]].',
+      explanation:
+          'نختصر «إذا قلت بصراحة» بـPartizip II من [[sagen]]، لا بالمصدر: '
+          '[[offen gesagt]].',
     ),
     WordOrderExercise(
       sentence: 'Streng genommen hast du völlig recht.',
@@ -268,7 +274,9 @@ const c1ParticipialClauses = Lesson(
       prompt: 'أكمل بكلمة واحدة: [[___ von den Kosten ist die Idee gut.]]',
       answer: 'Abgesehen',
       topic: 'except',
-      explanation: 'التعبير: [[abgesehen von]].',
+      explanation:
+          '[[absehen von]] تعني «يستثني»، وPartizip II منها [[abgesehen]]، '
+          'وبعده [[von]] + Dativ: [[abgesehen von]].',
     ),
     WordOrderExercise(
       sentence: 'Abgesehen von Montag bin ich immer hier.',

@@ -16,8 +16,8 @@
     "source": "66a1f7fe"
   },
   "a1-26-body/sections/1/body": {
-    "text": "With [[haben]] the adjective comes before the noun and has an ending (a fixed phrase): [[Sie hat lange Haare.]] [[Er hat blaue Augen.]]\nWith [[sein]] the adjective is at the end without an ending: [[Ihre Haare sind lang.]] [[Seine Augen sind blau.]]\nWatch the verb: [[Haare]] and [[Augen]] are plural, so we say [[sind]].",
-    "source": "0567a49e"
+    "text": "With [[haben]] the adjective comes before the noun and has an ending, [[-e]] in the plural without an article: [[Sie hat lange Haare.]] [[Er hat blaue Augen.]]\nWith [[sein]] the adjective is at the end without an ending: [[Ihre Haare sind lang.]] [[Seine Augen sind blau.]]\nWatch the verb: [[Haare]] and [[Augen]] are plural, so we say [[sind]].",
+    "source": "036e4b32"
   },
   "a1-26-body/sections/2/title": {
     "text": "Possessives",
@@ -115,9 +115,17 @@
     "text": "I wash my hands.",
     "source": "38475989"
   },
+  "a1-26-body/support/0/explanation": {
+    "text": "This plural is formed with an Umlaut and [[-e]]: [[die Hand → die Hände]].",
+    "source": "fe6c3ec8"
+  },
   "a1-26-body/support/1/prompt": {
     "text": "What is the plural of [[das Auge]]?",
     "source": "cb1343d2"
+  },
+  "a1-26-body/support/1/explanation": {
+    "text": "This plural is formed with [[-n]]: [[das Auge → die Augen]].",
+    "source": "b0676797"
   },
   "a1-26-body/support/2/explanation": {
     "text": "[[der Finger / die Finger]] does not change.",
@@ -131,9 +139,17 @@
     "text": "Write the plural of [[der Mund]] (without the article)",
     "source": "f9f07cfa"
   },
+  "a1-26-body/support/3/explanation": {
+    "text": "This plural is formed with an Umlaut and [[-er]]: [[der Mund → die Münder]].",
+    "source": "ee83ba09"
+  },
   "a1-26-body/support/4/translation": {
     "text": "A human being has two legs.",
     "source": "a06f2ce3"
+  },
+  "a1-26-body/support/4/explanation": {
+    "text": "This plural is formed with [[-e]]: [[das Bein → die Beine]].",
+    "source": "1b93cdb7"
   },
   "a1-26-body/support/5/explanation": {
     "text": "[[Haare]] is plural: [[sind]].",

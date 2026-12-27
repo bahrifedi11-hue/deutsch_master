@@ -87,7 +87,9 @@ const a2FlatHunting = Lesson(
     WordOrderExercise(
       sentence: 'Das ist der Nachbar, der immer laut ist.',
       translation: 'هذا الجار الذي يكون صاخباً دائماً.',
-      explanation: '[[der Nachbar, der … ist]].',
+      explanation:
+          'الضمير الموصول يتبع جنس الاسم قبله، والفعل المصرَّف في آخر الجملة '
+          'الموصولة: [[der Nachbar, der … ist]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Die Leute, ___ hier wohnen, sind nett.]]',
@@ -222,13 +224,17 @@ const a2FlatHunting = Lesson(
       prompt: 'أكمل بالفعل: [[Das ist die Nachbarin, die oben ___.]] (wohnen)',
       answer: 'wohnt',
       topic: 'verb-end',
-      explanation: '[[die oben wohnt]].',
+      explanation:
+          'الضمير الموصول يتبع جنس الاسم قبله، والفعل المصرَّف في آخر الجملة '
+          'الموصولة: [[…, die oben wohnt]].',
     ),
     WordOrderExercise(
       sentence: 'Ich habe einen Freund, der in Hamburg wohnt.',
       translation: 'لي صديق يسكن في هامبورغ.',
       topic: 'verb-end',
-      explanation: '[[der in Hamburg wohnt]].',
+      explanation:
+          'الضمير الموصول يتبع جنس الاسم قبله، والفعل المصرَّف في آخر الجملة '
+          'الموصولة: [[…, der in Hamburg wohnt]].',
     ),
     FillBlankExercise(
       sentence: 'Das ist ein Zimmer, das man mieten ___.',

@@ -131,7 +131,8 @@ const a2PerfectSeparable = Lesson(
       answer: 'ausgedruckt',
       distractors: ['geausdruckt', 'ausdruckt'],
       topic: 'separable',
-      explanation: '[[aus-ge-druckt]].',
+      explanation:
+          'الفعل منفصل، فتأتي [[ge]] بين السابقة والجذر: [[aus-ge-druckt]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما اسم المفعول من [[einkaufen]]؟',
@@ -139,7 +140,8 @@ const a2PerfectSeparable = Lesson(
       distractors: ['geeinkauft', 'einkauft'],
       optionsAreGerman: true,
       topic: 'separable',
-      explanation: '[[ein-ge-kauft]].',
+      explanation:
+          'الفعل منفصل، فتأتي [[ge]] بين السابقة والجذر: [[ein-ge-kauft]].',
     ),
     FillBlankExercise(
       sentence: 'Der Kurs hat um neun Uhr ___.',
@@ -147,13 +149,15 @@ const a2PerfectSeparable = Lesson(
       answer: 'angefangen',
       distractors: ['geanfangen', 'anfangt'],
       topic: 'separable',
-      explanation: '[[an-ge-fangen]].',
+      explanation:
+          'الفعل منفصل، فتأتي [[ge]] بين السابقة والجذر: [[an-ge-fangen]].',
     ),
     TypingExercise(
       prompt: 'اكتب اسم المفعول من [[abschicken]]',
       answer: 'abgeschickt',
       topic: 'separable',
-      explanation: '[[ab-ge-schickt]].',
+      explanation:
+          'الفعل منفصل، فتأتي [[ge]] بين السابقة والجذر: [[ab-ge-schickt]].',
     ),
     WordOrderExercise(
       sentence: 'Ich habe das Büro aufgeräumt.',
@@ -191,7 +195,9 @@ const a2PerfectSeparable = Lesson(
       distractors: ['arbeiten', 'abholen'],
       optionsAreGerman: true,
       topic: 'inseparable',
-      explanation: '[[bearbeiten → bearbeitet]].',
+      explanation:
+          'السابقة [[be-]] لا تنفصل، فلا نضيف [[ge-]]: [[bearbeiten → '
+          'bearbeitet]].',
     ),
     FillBlankExercise(
       sentence: 'Die Kollegin hat mich ___.',
@@ -227,7 +233,9 @@ const a2PerfectSeparable = Lesson(
       distractors: ['geerzählt', 'erzählen'],
       optionsAreGerman: true,
       topic: 'inseparable',
-      explanation: '[[er-]]: [[erzählt]].',
+      explanation:
+          'السابقة [[er-]] لا تنفصل، فلا نضيف [[ge-]]: [[erzählen → '
+          'erzählt]].',
     ),
     FillBlankExercise(
       sentence: 'Die Firma hat einen neuen Drucker ___.',
@@ -235,7 +243,9 @@ const a2PerfectSeparable = Lesson(
       answer: 'bestellt',
       distractors: ['gebestellt', 'bestellen'],
       topic: 'inseparable',
-      explanation: '[[be-]]: [[bestellt]].',
+      explanation:
+          'السابقة [[be-]] لا تنفصل، فلا نضيف [[ge-]]: [[bestellen → '
+          'bestellt]].',
     ),
   ],
   words: a2PerfectSeparableWords,

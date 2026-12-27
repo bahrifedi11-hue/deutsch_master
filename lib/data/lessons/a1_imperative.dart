@@ -38,7 +38,7 @@ const a1Imperative = Lesson(
     ),
     ExplanationSection(
       title: 'وصف الطريق',
-      body: 'عبارات جاهزة لوصف الطريق:',
+      body: 'نصف الطريق بهذه الجمل:',
       phrases: [
         Phrase('Gehen Sie geradeaus.', 'امشِ مستقيماً.'),
         Phrase('Biegen Sie rechts ab.', 'انعطف يميناً.'),
@@ -92,7 +92,9 @@ const a1Imperative = Lesson(
     WordOrderExercise(
       sentence: 'Die Bank ist neben der Post.',
       translation: 'البنك بجانب البريد.',
-      explanation: '[[neben]] = بجانب، ونحفظ [[neben der Post]] كعبارة جاهزة.',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← [[neben]] (بجانب) + Dativ. [[die Post]] '
+          'مؤنّث، و[[die]] تصير [[der]]: [[neben der Post]].',
     ),
   ],
   quiz: [
@@ -158,7 +160,9 @@ const a1Imperative = Lesson(
       prompt: 'أكمل: [[___ Sie geradeaus!]] (امشِ)',
       answer: 'Gehen',
       topic: 'sie',
-      explanation: '[[Gehen Sie geradeaus!]]',
+      explanation:
+          'الأمر مع [[Sie]]: المصدر أولاً ثم [[Sie]]: [[Gehen Sie '
+          'geradeaus!]]',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى الجملة؟',
@@ -197,7 +201,9 @@ const a1Imperative = Lesson(
       prompt: 'اكتب الأمر من [[kommen]] مع [[du]]',
       answer: 'Komm',
       topic: 'du',
-      explanation: '[[du kommst]] ← [[Komm!]]',
+      explanation:
+          'الأمر مع [[du]]: نأخذ صيغة [[du]] ونحذف [[-st]] والضمير: [[du '
+          'kommst]] ← [[Komm!]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ أمر صحيح؟',
@@ -205,7 +211,9 @@ const a1Imperative = Lesson(
       distractors: ['Geb mir den Stadtplan!', 'Gibst mir den Stadtplan!'],
       optionsAreGerman: true,
       topic: 'du',
-      explanation: '[[du gibst]] ← [[Gib!]]',
+      explanation:
+          'الأمر مع [[du]]: نأخذ صيغة [[du]] ونحذف [[-st]] والضمير: [[du '
+          'gibst]] ← [[Gib!]].',
     ),
     // ── ihr والفعل المنفصل ──
     FillBlankExercise(
@@ -242,7 +250,9 @@ const a1Imperative = Lesson(
       prompt: 'أكمل: [[Ruf mich morgen ___!]] (اتّصل بي)',
       answer: 'an',
       topic: 'ihr-sep',
-      explanation: '[[anrufen]]: [[Ruf … an!]]',
+      explanation:
+          'في الأمر أيضاً ينفصل الفعل: الجذر أولاً، والسابقة في الآخر. '
+          '[[anrufen]]: [[Ruf … an!]]',
     ),
   ],
   words: a1ImperativeWords,

@@ -96,7 +96,9 @@ const c1KonjunktivOneWish = Lesson(
       german: 'Es lebe die Kunst!',
       answer: 'تمنّياً',
       distractors: ['نقلاً لكلام أحد', 'سؤالاً'],
-      explanation: '[[Es lebe …!]] صيغة تمنٍّ ثابتة.',
+      explanation:
+          'الفعل في أول الجملة وفي Konjunktiv I ([[lebe]] لا [[lebt]]): هكذا '
+          'نعبّر عن التمنّي. [[Es lebe …!]]',
     ),
     WordOrderExercise(
       sentence: 'Möge der Friede lange dauern!',
@@ -106,7 +108,9 @@ const c1KonjunktivOneWish = Lesson(
     TypingExercise(
       prompt: 'أكمل بفعل [[sein]]: [[Wie dem auch ___, wir fangen an.]]',
       answer: 'sei',
-      explanation: 'التعبير ثابت: [[wie dem auch sei]].',
+      explanation:
+          'Konjunktiv I من [[sein]] هو [[sei]]، ومعناه هنا التسليم: «مهما يكن '
+          'الأمر»: [[wie dem auch sei]].',
     ),
   ],
   quiz: [
@@ -243,7 +247,9 @@ const c1KonjunktivOneWish = Lesson(
       answer: 'dem',
       distractors: ['der', 'es dem'],
       topic: 'fixed',
-      explanation: 'التعبير ثابت وفيه Dativ: [[wie dem auch sei]].',
+      explanation:
+          'السؤال وراءها [[Wie ist dem?]]، أي «كيف الأمر بالنسبة إلى ذلك؟»، '
+          'لذلك [[das]] في Dativ: [[wie dem auch sei]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أي جملة لها المعنى نفسه؟',

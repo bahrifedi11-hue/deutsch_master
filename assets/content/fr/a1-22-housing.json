@@ -20,12 +20,12 @@
     "source": "9a3e508c"
   },
   "a1-22-housing/sections/2/title": {
-    "text": "Où ? Des expressions toutes faites",
-    "source": "86da304b"
+    "text": "Où ? in + Dativ",
+    "source": "4889e6b7"
   },
   "a1-22-housing/sections/2/body": {
-    "text": "Apprends ces expressions telles quelles (la règle vient en A2) :",
-    "source": "7415973d"
+    "text": "Avec la question [[Wo?]] (où ?), [[in]] est suivi du Dativ : [[der]] et [[das]] deviennent [[dem]], et [[die]] devient [[der]]. On dit [[in + dem = im]] :",
+    "source": "182b1d9a"
   },
   "a1-22-housing/sections/2/phrases/0/translation": {
     "text": "dans le salon",
@@ -132,8 +132,8 @@
     "source": "cd70104b"
   },
   "a1-22-housing/exercises/2/explanation": {
-    "text": "[[das Wohnzimmer]] → [[im Wohnzimmer]] (expression toute faite).",
-    "source": "e87c14a0"
+    "text": "Question [[Wo?]] (où ?) → [[in]] + Dativ. [[das Wohnzimmer]] est neutre : [[in + dem = im]], donc [[im Wohnzimmer]].",
+    "source": "c024a837"
   },
   "a1-22-housing/exercises/2/translation": {
     "text": "Le canapé est dans le salon.",
@@ -235,25 +235,37 @@
     "text": "Complète : [[Es gibt ___ Balkon.]] (article indéfini)",
     "source": "3dfb819b"
   },
+  "a1-22-housing/support/4/explanation": {
+    "text": "Après [[es gibt]] ou [[haben]], c’est l’accusatif. Seul le masculin change : [[ein]] → [[einen]] : [[einen Balkon]].",
+    "source": "a4c615b2"
+  },
   "a1-22-housing/support/5/translation": {
     "text": "Le lit est dans la chambre à coucher.",
     "source": "82c1d4c6"
+  },
+  "a1-22-housing/support/5/explanation": {
+    "text": "Question [[Wo?]] (où ?) → [[in]] + Dativ. [[das Schlafzimmer]] est neutre : [[in + dem = im]], donc [[im Schlafzimmer]].",
+    "source": "a35e3cb9"
   },
   "a1-22-housing/support/6/translation": {
     "text": "Les serviettes sont dans la salle de bains.",
     "source": "46376746"
   },
+  "a1-22-housing/support/6/explanation": {
+    "text": "Question [[Wo?]] (où ?) → [[in]] + Dativ. [[das Bad]] est neutre : [[in + dem = im]], donc [[im Bad]].",
+    "source": "69453ba5"
+  },
   "a1-22-housing/support/7/explanation": {
-    "text": "Une expression toute faite : [[im ersten Stock]].",
-    "source": "feef1060"
+    "text": "Question [[Wo?]] (où ?) → [[in]] + Dativ. [[der Stock]] est masculin : [[in + dem = im]], et l’adjectif prend [[-en]] : [[im ersten Stock]].",
+    "source": "9389cc15"
   },
   "a1-22-housing/support/7/prompt": {
     "text": "Comment dit-on « au premier étage » ?",
     "source": "6fd514e1"
   },
   "a1-22-housing/support/8/explanation": {
-    "text": "[[im Kinderzimmer]] = dans la chambre des enfants.",
-    "source": "03894ddc"
+    "text": "Question [[Wo?]] (où ?) → [[in]] + Dativ. [[das Kinderzimmer]] est neutre : [[in + dem = im]], donc [[im Kinderzimmer]].",
+    "source": "bd4bbdb1"
   },
   "a1-22-housing/support/8/translation": {
     "text": "Les enfants jouent dans leur chambre.",
@@ -262,6 +274,10 @@
   "a1-22-housing/support/9/prompt": {
     "text": "Complète : [[Wir essen ___ der Küche.]]",
     "source": "9a587ed1"
+  },
+  "a1-22-housing/support/9/explanation": {
+    "text": "Question [[Wo?]] (où ?) → [[in]] + Dativ. [[die Küche]] est féminin, et [[die]] devient [[der]] : [[in der Küche]].",
+    "source": "dc0c34a1"
   },
   "a1-22-housing/support/10/explanation": {
     "text": "[[die Nebenkosten]] s’ajoutent au loyer.",

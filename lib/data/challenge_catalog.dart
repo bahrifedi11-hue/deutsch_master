@@ -102,13 +102,18 @@ abstract final class ChallengeCatalog {
     _ => throw ArgumentError('سؤال التحدّي اختيار ولا فراغ برك'),
   };
 
-  /// نفس التمرين، مع الخيارات المزيودة [added].
+  /// نفس التمرين، مع الخيارات المزيودة [added]: خيار رابع واحد. ولا ثلاثة
+  /// يعوّضو خيارات الدرس الغالطة: الترجمة ما تظهرش وقت اللعب، وبلاها خيار
+  /// الدرس ينجم يولّي صحيح هو زادة (sollte / soll).
+  static List<String> _wrong(List<String> lesson, List<String> added) =>
+      added.length == challengeOptionCount - 1 ? added : [...lesson, ...added];
+
   static Exercise _withOption(Exercise e, List<String> added) => switch (e) {
     MultipleChoiceExercise() => MultipleChoiceExercise(
       prompt: e.prompt,
       german: e.german,
       answer: e.answer,
-      distractors: [...e.distractors, ...added],
+      distractors: _wrong(e.distractors, added),
       optionsAreGerman: e.optionsAreGerman,
       explanation: e.explanation,
       topic: e.topic,
@@ -117,7 +122,7 @@ abstract final class ChallengeCatalog {
       sentence: e.sentence,
       translation: e.translation,
       answer: e.answer,
-      distractors: [...e.distractors, ...added],
+      distractors: _wrong(e.distractors, added),
       explanation: e.explanation,
       topic: e.topic,
     ),

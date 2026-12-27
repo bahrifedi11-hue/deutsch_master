@@ -23,8 +23,11 @@ const a1Housing = Lesson(
           '[[Die Küche ist klein, aber gemütlich.]]',
     ),
     ExplanationSection(
-      title: 'أين؟ عبارات جاهزة',
-      body: 'احفظ هذه العبارات كما هي (القاعدة في A2):',
+      title: 'أين؟ in + Dativ',
+      body:
+          'مع السؤال [[Wo?]] (أين؟) يأتي بعد [[in]] الـDativ: [[der]] '
+          'و[[das]] تصيران [[dem]]، و[[die]] تصير [[der]]. ونقول [[in + dem = '
+          'im]]:',
       phrases: [
         Phrase('im Wohnzimmer', 'في غرفة الجلوس'),
         Phrase('im Schlafzimmer', 'في غرفة النوم'),
@@ -76,7 +79,9 @@ const a1Housing = Lesson(
       translation: 'الأريكة في غرفة الجلوس.',
       answer: 'im',
       distractors: ['in der', 'am'],
-      explanation: '[[das Wohnzimmer]] ← [[im Wohnzimmer]] (عبارة جاهزة).',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← [[in]] + Dativ. [[das Wohnzimmer]] محايد: '
+          '[[in + dem = im]]، إذن [[im Wohnzimmer]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -168,7 +173,9 @@ const a1Housing = Lesson(
       prompt: 'أكمل: [[Es gibt ___ Balkon.]] (أداة النكرة)',
       answer: 'einen',
       topic: 'es-gibt',
-      explanation: '[[der Balkon]] ← [[einen Balkon]].',
+      explanation:
+          'بعد [[es gibt]] أو [[haben]] يأتي Akkusativ. المذكّر فقط يتغيّر: '
+          '[[ein]] ← [[einen]]: [[einen Balkon]].',
     ),
     // ── أين؟ ──
     FillBlankExercise(
@@ -177,7 +184,9 @@ const a1Housing = Lesson(
       answer: 'im',
       distractors: ['in der', 'am'],
       topic: 'rooms',
-      explanation: '[[das Schlafzimmer]] ← [[im Schlafzimmer]].',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← [[in]] + Dativ. [[das Schlafzimmer]] '
+          'محايد: [[in + dem = im]]، إذن [[im Schlafzimmer]].',
     ),
     FillBlankExercise(
       sentence: 'Die Handtücher sind ___ Bad.',
@@ -185,7 +194,9 @@ const a1Housing = Lesson(
       answer: 'im',
       distractors: ['in der', 'auf'],
       topic: 'rooms',
-      explanation: '[[das Bad]] ← [[im Bad]].',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← [[in]] + Dativ. [[das Bad]] محايد: [[in + '
+          'dem = im]]، إذن [[im Bad]].',
     ),
     MultipleChoiceExercise(
       prompt: 'كيف تقول «في الطابق الأوّل»؟',
@@ -193,19 +204,25 @@ const a1Housing = Lesson(
       distractors: ['in der erste Stock', 'am ersten Stock'],
       optionsAreGerman: true,
       topic: 'rooms',
-      explanation: 'عبارة جاهزة: [[im ersten Stock]].',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← [[in]] + Dativ. [[der Stock]] مذكّر: [[in '
+          '+ dem = im]]، والصفة بعدها بـ[[-en]]: [[im ersten Stock]].',
     ),
     WordOrderExercise(
       sentence: 'Die Kinder spielen im Kinderzimmer.',
       translation: 'الأطفال يلعبون في غرفة الأطفال.',
       topic: 'rooms',
-      explanation: '[[im Kinderzimmer]] = في غرفة الأطفال.',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← [[in]] + Dativ. [[das Kinderzimmer]] '
+          'محايد: [[in + dem = im]]، إذن [[im Kinderzimmer]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Wir essen ___ der Küche.]]',
       answer: 'in',
       topic: 'rooms',
-      explanation: '[[die Küche]] ← [[in der Küche]].',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← [[in]] + Dativ. [[die Küche]] مؤنّث، '
+          'و[[die]] تصير [[der]]: [[in der Küche]].',
     ),
     // ── الإعلان ──
     MultipleChoiceExercise(

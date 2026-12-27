@@ -275,9 +275,17 @@
     "text": "This jacket is on offer.",
     "source": "954f9eae"
   },
+  "a1-21-shopping/support/13/explanation": {
+    "text": "[[dieser]] takes the ending of the article: [[die]] → [[diese]]. [[die Jacke]] is feminine: [[diese Jacke]].",
+    "source": "6c043f74"
+  },
   "a1-21-shopping/support/14/prompt": {
     "text": "Complete: [[___ Tisch ist neu.]] (this, with [[der Tisch]])",
     "source": "678a3292"
+  },
+  "a1-21-shopping/support/14/explanation": {
+    "text": "The word for “this” takes the ending of the article: [[der]] → [[dieser]], [[die]] → [[diese]], [[das]] → [[dieses]].",
+    "source": "07db0ade"
   },
   "word/der Markt/meaning": {
     "text": "the market",

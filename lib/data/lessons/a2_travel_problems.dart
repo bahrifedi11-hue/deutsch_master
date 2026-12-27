@@ -206,7 +206,9 @@ const a2TravelProblems = Lesson(
       answer: 'الفعل المصرَّف',
       distractors: ['الفاعل', 'المصدر'],
       topic: 'word-order',
-      explanation: '[[trotzdem fahren wir]].',
+      explanation:
+          '[[trotzdem]] في المكان الأول، فيأتي الفعل بعدها مباشرة ثم الفاعل: '
+          '[[trotzdem fahren wir]].',
     ),
     FillBlankExercise(
       sentence: 'Wir haben uns beschwert, ___ das Zimmer zu laut war.',
@@ -222,13 +224,17 @@ const a2TravelProblems = Lesson(
           '(sein، الماضي)',
       answer: 'waren',
       topic: 'word-order',
-      explanation: '[[trotzdem waren wir]].',
+      explanation:
+          '[[trotzdem]] في المكان الأول، فيأتي الفعل بعدها مباشرة ثم الفاعل: '
+          '[[trotzdem waren wir]].',
     ),
     WordOrderExercise(
       sentence: 'Der Flug fällt aus, deshalb bleiben wir im Hotel.',
       translation: 'أُلغيت الرحلة، لذلك نبقى في الفندق.',
       topic: 'word-order',
-      explanation: '[[deshalb bleiben wir]].',
+      explanation:
+          '[[deshalb]] في المكان الأول، فيأتي الفعل بعدها مباشرة ثم الفاعل: '
+          '[[deshalb bleiben wir]].',
     ),
     FillBlankExercise(
       sentence: 'Mein Pass ist abgelaufen. ___ kann ich nicht fliegen.',
@@ -247,7 +253,9 @@ const a2TravelProblems = Lesson(
       ],
       optionsAreGerman: true,
       topic: 'word-order',
-      explanation: '[[trotzdem sind wir]].',
+      explanation:
+          '[[trotzdem]] في المكان الأول، فيأتي الفعل بعدها مباشرة ثم الفاعل: '
+          '[[trotzdem sind wir]].',
     ),
     FillBlankExercise(
       sentence:
@@ -256,7 +264,9 @@ const a2TravelProblems = Lesson(
       answer: 'gehe',
       distractors: ['ich gehe', 'gehen'],
       topic: 'word-order',
-      explanation: '[[deshalb gehe ich]].',
+      explanation:
+          '[[deshalb]] في المكان الأول، فيأتي الفعل بعدها مباشرة ثم الفاعل: '
+          '[[deshalb gehe ich]].',
     ),
   ],
   words: a2TravelProblemsWords,

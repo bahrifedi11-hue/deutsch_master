@@ -28,8 +28,8 @@
     "source": "57343b65"
   },
   "a1-27-doctor/sections/1/body": {
-    "text": "Fixed phrases that a doctor says:",
-    "source": "bca7c492"
+    "text": "This is what a doctor often says:",
+    "source": "a3c87ea3"
   },
   "a1-27-doctor/sections/1/phrases/0/translation": {
     "text": "What’s the matter?",
@@ -104,8 +104,8 @@
     "source": "a4ecdb7b"
   },
   "a1-27-doctor/exercises/2/explanation": {
-    "text": "A fixed question at the doctor’s.",
-    "source": "f6e0feb4"
+    "text": "[[fehlen]] means “to be missing” and [[Ihnen]] “to you”. Literally: what is missing to you? That is: what is wrong?",
+    "source": "09118746"
   },
   "a1-27-doctor/exercises/2/prompt": {
     "text": "What does [[Was fehlt Ihnen?]] mean?",
@@ -187,6 +187,10 @@
     "text": "Complete: [[Mein Hals tut ___.]]",
     "source": "c6e83a0a"
   },
+  "a1-27-doctor/support/3/explanation": {
+    "text": "[[wehtun]] is separable: the verb stays in its place and the prefix goes to the end: [[tut … weh]].",
+    "source": "0504e5f7"
+  },
   "a1-27-doctor/support/4/explanation": {
     "text": "[[die Erkältung]] = a cold.",
     "source": "2502fc9c"
@@ -212,8 +216,8 @@
     "source": "33c35041"
   },
   "a1-27-doctor/support/7/explanation": {
-    "text": "A fixed phrase: [[Was fehlt Ihnen?]]",
-    "source": "51f82c0a"
+    "text": "The subject is [[Was]], so the verb ends in [[-t]]: [[fehlt]]. With [[fehlen]] the person is in the Dativ: [[Ihnen]].",
+    "source": "47740671"
   },
   "a1-27-doctor/support/7/translation": {
     "text": "What’s the matter?",
@@ -270,6 +274,10 @@
   "a1-27-doctor/support/14/prompt": {
     "text": "Complete: [[Ihr ___ zu Hause bleiben.]] (sollen)",
     "source": "da306edf"
+  },
+  "a1-27-doctor/support/14/explanation": {
+    "text": "With [[ihr]] the verb ends in [[-t]]: [[ihr sollt]].",
+    "source": "1a1e05a3"
   },
   "word/die Schmerzen/meaning": {
     "text": "the pain",

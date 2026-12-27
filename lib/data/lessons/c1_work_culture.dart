@@ -118,7 +118,9 @@ const c1WorkCulture = Lesson(
     TypingExercise(
       prompt: 'أكمل بكلمة واحدة: [[Für Rückfragen stehe ich gern zur ___.]]',
       answer: 'Verfügung',
-      explanation: 'عبارة ختام ثابتة: [[zur Verfügung stehen]].',
+      explanation:
+          '[[die Verfügung]] مؤنّث: [[zu + der = zur]]. والفعل [[stehen]] '
+          'يعني «يكون متاحاً»: [[zur Verfügung stehen]].',
     ),
   ],
   quiz: [

@@ -77,7 +77,9 @@ const b2Idioms = Lesson(
       translation: 'امتحانك غداً؟ أتمنّى لك الحظّ!',
       answer: 'Daumen',
       distractors: ['Hände', 'Finger'],
-      explanation: 'التعبير ثابت: [[die Daumen drücken]].',
+      explanation:
+          'نضغط الإبهام داخل اليد لنتمنّى الحظّ، والشخص في Dativ: [[jemandem '
+          'die Daumen drücken]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى هذه الجملة؟',
@@ -95,7 +97,9 @@ const b2Idioms = Lesson(
       translation: 'أريد أن أتكلّم معك على انفراد.',
       answer: 'Augen',
       distractors: ['Ohren', 'Personen'],
-      explanation: 'التعبير ثابت: [[unter vier Augen]] = شخصان فقط.',
+      explanation:
+          'شخصان لهما معاً أربع عيون، فالمعنى «على انفراد». وبعد [[unter]] '
+          'يأتي Dativ: [[unter vier Augen]].',
     ),
     WordOrderExercise(
       sentence: 'Er hat den Faden verloren.',
@@ -190,7 +194,9 @@ const b2Idioms = Lesson(
       answer: 'Brei',
       distractors: ['Tee', 'Topf'],
       topic: 'form',
-      explanation: 'التعبير ثابت: [[um den heißen Brei reden]].',
+      explanation:
+          'من يدور حول الطبق الساخن لا يأكل منه، أي لا يدخل في الموضوع. '
+          '[[um]] + Akkusativ: [[um den heißen Brei reden]].',
     ),
     FillBlankExercise(
       sentence: 'Vor dem Sprung bekam er ___ Füße.',
@@ -206,7 +212,9 @@ const b2Idioms = Lesson(
           'الحرج)',
       answer: 'Eis',
       topic: 'form',
-      explanation: 'التعبير: [[das Eis brechen]].',
+      explanation:
+          'الحرج مثل جليد بين الناس، ومن يكسره يجعل الجوّ ودّياً: [[das Eis '
+          'brechen]].',
     ),
     WordOrderExercise(
       sentence: 'Sie drückt ihrem Bruder die Daumen.',
@@ -291,7 +299,9 @@ const b2Idioms = Lesson(
       answer: 'Faden',
       distractors: ['Satz', 'Weg nach'],
       topic: 'form',
-      explanation: 'التعبير: [[den Faden verlieren]].',
+      explanation:
+          '[[der Faden]] هو الخيط الذي يربط الأفكار. من يفقده ينسى ما كان '
+          'يقول: [[den Faden verlieren]].',
     ),
   ],
   words: b2IdiomsWords,

@@ -152,7 +152,9 @@ const a1AccusativePronouns = Lesson(
       distractors: ['euch', 'unser'],
       optionsAreGerman: true,
       topic: 'pronouns',
-      explanation: '[[wir → uns]]، و[[ihr → euch]].',
+      explanation:
+          'الضمير يتغيّر عندما يكون مفعولاً به: [[wir → uns]]، و[[ihr → '
+          'euch]].',
     ),
     WordOrderExercise(
       sentence: 'Ich lerne dich gern kennen.',
@@ -164,7 +166,9 @@ const a1AccusativePronouns = Lesson(
       prompt: 'اكتب: «أحبّك» ([[lieben]])',
       answer: 'Ich liebe dich',
       topic: 'pronouns',
-      explanation: '[[Ich liebe dich.]] — [[du]] تصبح [[dich]].',
+      explanation:
+          'الشخص الذي نحبّه مفعول به، فيأتي في Akkusativ: [[du → dich]]. '
+          '[[Ich liebe dich.]]',
     ),
     // ── ihn / sie / es ──
     FillBlankExercise(

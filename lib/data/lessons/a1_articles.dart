@@ -61,8 +61,7 @@ const a1Articles = Lesson(
       answer: 'die',
       distractors: ['der', 'das'],
       optionsAreGerman: true,
-      explanation:
-          '[[Lampe]] اسم مؤنّث: [[die Lampe]]. احفظ الاسم مع أداته دائماً.',
+      explanation: 'الأسماء التي تنتهي بـ[[-e]] مؤنّثة غالباً: [[die Lampe]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما أداة [[Wohnung]]؟ انظر إلى النهاية.',

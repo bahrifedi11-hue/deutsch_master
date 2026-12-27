@@ -128,7 +128,9 @@ const a2AdjectiveIndefinite = Lesson(
       answer: 'interessantes',
       distractors: ['interessante', 'interessanter'],
       topic: 'gender-ending',
-      explanation: '[[das Buch]]: [[ein interessantes Buch]].',
+      explanation:
+          '[[ein]] لا تبيّن الجنس، فتبيّنه الصفة: [[das Buch]] محايد ← '
+          'النهاية [[-es]]: [[ein interessantes Buch]].',
     ),
     MultipleChoiceExercise(
       prompt: 'لماذا نقول [[ein netter Mann]] و[[ein nettes Kind]]؟',
@@ -171,7 +173,9 @@ const a2AdjectiveIndefinite = Lesson(
       distractors: ['faule', 'faulen'],
       optionsAreGerman: true,
       topic: 'gender-ending',
-      explanation: '[[der Schüler]]: [[ein fauler Schüler]].',
+      explanation:
+          '[[ein]] لا تبيّن الجنس، فتبيّنه الصفة: [[der Schüler]] مذكّر ← '
+          'النهاية [[-er]]: [[ein fauler Schüler]].',
     ),
     // ── Dativ والجمع ──
     FillBlankExercise(

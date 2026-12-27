@@ -36,8 +36,8 @@
     "source": "53cc1319"
   },
   "b2-36-functions-of-es/exercises/2/explanation": {
-    "text": "L’expression [[es geht um]] est fixe, on ne supprime pas [[es]].",
-    "source": "5757fc7e"
+    "text": "[[es geht um]] + Akkusativ veut dire « il s’agit de ». [[es]] est le sujet formel et il n’y en a pas d’autre, on ne peut donc pas le supprimer.",
+    "source": "b9969355"
   },
   "b2-36-functions-of-es/exercises/2/translation": {
     "text": "Ce texte parle du temps qu’il fait.",
@@ -52,8 +52,8 @@
     "source": "e6950116"
   },
   "b2-36-functions-of-es/exercises/4/explanation": {
-    "text": "[[es gibt]] est une expression fixe, on ne supprime pas [[es]].",
-    "source": "b1815992"
+    "text": "Dans [[es gibt]], le sujet est [[es]], et la chose qui existe est le complément. [[es]] reste donc même si la phrase commence par un autre mot.",
+    "source": "f6d13479"
   },
   "b2-36-functions-of-es/exercises/4/prompt": {
     "text": "Complète avec un seul mot : [[Morgen gibt ___ ein Gewitter.]]",
@@ -144,8 +144,8 @@
     "source": "8c5752e6"
   },
   "b2-36-functions-of-es/support/0/explanation": {
-    "text": "On ne connaît pas le sujet : [[es klingelt]] est un sujet formel fixe.",
-    "source": "309e59fe"
+    "text": "On ne sait pas qui sonne, et la phrase a besoin d’un sujet : [[es]]. Il reste aussi après le verbe : [[es klingelt]].",
+    "source": "8c47e5b1"
   },
   "b2-36-functions-of-es/support/0/translation": {
     "text": "À huit heures, on a sonné à la porte.",

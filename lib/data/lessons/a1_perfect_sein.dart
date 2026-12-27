@@ -96,7 +96,9 @@ const a1PerfectSein = Lesson(
     TypingExercise(
       prompt: 'أكمل: [[Er ist um sieben Uhr ___.]] (نهض، aufstehen)',
       answer: 'aufgestanden',
-      explanation: '[[aufstehen → ist aufgestanden]].',
+      explanation:
+          '[[aufstehen]] تغيّر من وضع إلى وضع، فيأخذ [[sein]]. وهو منفصل، '
+          'فتأتي [[ge]] في الوسط: [[ist auf-ge-standen]].',
     ),
     WordOrderExercise(
       sentence: 'Ich bin in Tunis geboren.',
@@ -188,7 +190,9 @@ const a1PerfectSein = Lesson(
       distractors: ['gegeht', 'gegehen'],
       optionsAreGerman: true,
       topic: 'participles',
-      explanation: '[[gehen → gegangen]].',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، ويتغيّر حرف العلّة ([[eh → '
+          'ang]]): [[gehen → gegangen]].',
     ),
     FillBlankExercise(
       sentence: 'Er ist vom Fahrrad ___.',
@@ -202,7 +206,9 @@ const a1PerfectSein = Lesson(
       prompt: 'اكتب اسم المفعول من [[kommen]]',
       answer: 'gekommen',
       topic: 'participles',
-      explanation: '[[kommen → gekommen]].',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، لا بـ[[-t]]. هنا لا يتغيّر '
+          'حرف العلّة: [[kommen → gekommen]].',
     ),
     FillBlankExercise(
       sentence: 'Wir sind letztes Jahr ___.',
@@ -235,19 +241,22 @@ const a1PerfectSein = Lesson(
       distractors: ['Wo hast du geboren?', 'Wo bist du gebort?'],
       optionsAreGerman: true,
       topic: 'geboren',
-      explanation: '[[Wo bist du geboren?]]',
+      explanation:
+          '«وُلد» في الماضي بـ[[sein]] + [[geboren]]: [[Wo bist du geboren?]]',
     ),
     WordOrderExercise(
       sentence: 'Wir sind in Algerien geboren.',
       translation: 'وُلدنا في الجزائر.',
       topic: 'geboren',
-      explanation: '[[sind … geboren]].',
+      explanation:
+          '«وُلد» في الماضي بـ[[sein]] + [[geboren]]: [[sind … geboren]]',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Ich ___ 1999 geboren.]]',
       answer: 'bin',
       topic: 'geboren',
-      explanation: '[[ich bin … geboren]].',
+      explanation:
+          '«وُلد» في الماضي بـ[[sein]] + [[geboren]]: [[ich bin … geboren]]',
     ),
     FillBlankExercise(
       sentence: 'Wann ___ Ihre Kinder geboren?',

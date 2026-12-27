@@ -127,6 +127,10 @@
     "text": "Complète : [[Er ist um sieben Uhr ___.]] (il s’est levé, aufstehen)",
     "source": "a068e21b"
   },
+  "a1-34-perfect-sein/exercises/3/explanation": {
+    "text": "[[aufstehen]] exprime un changement de position, donc [[sein]]. Il est séparable, donc [[ge]] se met au milieu : [[ist auf-ge-standen]].",
+    "source": "45c72b46"
+  },
   "a1-34-perfect-sein/exercises/4/explanation": {
     "text": "La naissance : [[bin … geboren]].",
     "source": "10c10555"
@@ -199,6 +203,10 @@
     "text": "Quel est le participe passé de [[gehen]] ?",
     "source": "61b8ec4a"
   },
+  "a1-34-perfect-sein/support/5/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]] et la voyelle change ([[eh → ang]]) : [[gehen → gegangen]].",
+    "source": "43f9357b"
+  },
   "a1-34-perfect-sein/support/6/explanation": {
     "text": "[[stürzen]] est régulier : [[gestürzt]].",
     "source": "cccd3b37"
@@ -210,6 +218,10 @@
   "a1-34-perfect-sein/support/7/prompt": {
     "text": "Écris le participe passé de [[kommen]]",
     "source": "f0bb43bf"
+  },
+  "a1-34-perfect-sein/support/7/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]], pas avec [[-t]]. Ici, la voyelle ne change pas : [[kommen → gekommen]].",
+    "source": "b5407ddb"
   },
   "a1-34-perfect-sein/support/8/explanation": {
     "text": "Verbe à particule : [[um-ge-zogen]].",
@@ -239,13 +251,25 @@
     "text": "Comment demandes-tu à ton ami où il est né ?",
     "source": "5352295e"
   },
+  "a1-34-perfect-sein/support/11/explanation": {
+    "text": "« Naître » se dit au passé avec [[sein]] + [[geboren]] : [[Wo bist du geboren?]]",
+    "source": "34fc61f6"
+  },
   "a1-34-perfect-sein/support/12/translation": {
     "text": "Nous sommes nés en Algérie.",
     "source": "0a8e68d3"
   },
+  "a1-34-perfect-sein/support/12/explanation": {
+    "text": "« Naître » se dit au passé avec [[sein]] + [[geboren]] : [[sind … geboren]]",
+    "source": "2f19b0c8"
+  },
   "a1-34-perfect-sein/support/13/prompt": {
     "text": "Complète : [[Ich ___ 1999 geboren.]]",
     "source": "b6b5357a"
+  },
+  "a1-34-perfect-sein/support/13/explanation": {
+    "text": "« Naître » se dit au passé avec [[sein]] + [[geboren]] : [[ich bin … geboren]]",
+    "source": "bae75f23"
   },
   "a1-34-perfect-sein/support/14/explanation": {
     "text": "Au pluriel : [[sind … geboren]].",

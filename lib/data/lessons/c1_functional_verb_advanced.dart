@@ -79,7 +79,10 @@ const c1FunctionalVerbAdvanced = Lesson(
       translation: 'أدّى الإضراب إلى توقّف حركة المرور.',
       answer: 'Erliegen',
       distractors: ['Erleben', 'Unterliegen'],
-      explanation: 'التعبير: [[zum Erliegen bringen / kommen]].',
+      explanation:
+          'المصدر يصير اسماً بعد [[zum]]: [[erliegen → das Erliegen]] '
+          '(التوقّف التامّ). [[bringen]] يسبّب، و[[kommen]] يحدث: [[zum '
+          'Erliegen bringen / kommen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ماذا يعني التعبير؟',
@@ -96,7 +99,9 @@ const c1FunctionalVerbAdvanced = Lesson(
     TypingExercise(
       prompt: 'أكمل بفعل: [[Man muss Abhilfe ___.]]',
       answer: 'schaffen',
-      explanation: 'التعبير ثابت: [[Abhilfe schaffen]].',
+      explanation:
+          '[[schaffen]] هنا تعني «يوجِد» حلاً لم يكن موجوداً، والاسم '
+          '[[Abhilfe]] بلا أداة: [[Abhilfe schaffen]].',
     ),
   ],
   quiz: [

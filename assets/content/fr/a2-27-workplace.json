@@ -99,9 +99,17 @@
     "text": "Il est important d’être à l’heure.",
     "source": "a5a543b4"
   },
+  "a2-27-workplace/exercises/3/explanation": {
+    "text": "Après [[Es ist wichtig]], le deuxième verbe se met avec [[zu]] + infinitif à la fin : [[…, … zu sein]].",
+    "source": "0344aba7"
+  },
   "a2-27-workplace/exercises/4/prompt": {
     "text": "Complète : [[Ich habe vor, das Meeting ___.]] (vorbereiten)",
     "source": "0ea1f840"
+  },
+  "a2-27-workplace/exercises/4/explanation": {
+    "text": "Avec le verbe séparable [[vorbereiten]], [[zu]] se met entre la particule et le radical, en un seul mot : [[vor-zu-bereiten]].",
+    "source": "49da6a3e"
   },
   "a2-27-workplace/quiz/0/translation": {
     "text": "Tu as envie d’aller au cinéma avec nous ?",
@@ -126,6 +134,10 @@
   "a2-27-workplace/support/0/translation": {
     "text": "Il est difficile de trouver un appartement.",
     "source": "4d060231"
+  },
+  "a2-27-workplace/support/0/explanation": {
+    "text": "Après [[Es ist schwer]], le deuxième verbe se met avec [[zu]] + infinitif à la fin : [[…, … zu finden]].",
+    "source": "ee51e283"
   },
   "a2-27-workplace/support/1/prompt": {
     "text": "Où se place [[zu]] + l’infinitif ?",
@@ -155,17 +167,29 @@
     "text": "Complète : [[Ich habe keine Lust, heute ___ kochen.]]",
     "source": "6e06f827"
   },
+  "a2-27-workplace/support/3/explanation": {
+    "text": "Après [[Lust haben]], le deuxième verbe se met avec [[zu]] + infinitif à la fin : [[…, … zu …]].",
+    "source": "4f8e7c9f"
+  },
   "a2-27-workplace/support/4/translation": {
     "text": "Nous commençons à planifier le projet.",
     "source": "ddd79c6e"
+  },
+  "a2-27-workplace/support/4/explanation": {
+    "text": "Après [[anfangen]], le deuxième verbe se met avec [[zu]] + infinitif à la fin : [[…, … zu planen]].",
+    "source": "5840b2b3"
   },
   "a2-27-workplace/support/5/translation": {
     "text": "N’oublie pas d’acheter du pain !",
     "source": "8e4d06f2"
   },
+  "a2-27-workplace/support/5/explanation": {
+    "text": "Après [[vergessen]], le deuxième verbe se met avec [[zu]] + infinitif à la fin : [[…, … zu kaufen]].",
+    "source": "1cecacf3"
+  },
   "a2-27-workplace/support/6/explanation": {
-    "text": "[[einhalten]] est séparable : [[einzuhalten]].",
-    "source": "6f3dc9bb"
+    "text": "Avec le verbe séparable [[einhalten]], [[zu]] se met entre la particule et le radical, en un seul mot : [[ein-zu-halten]].",
+    "source": "2c0c7578"
   },
   "a2-27-workplace/support/6/prompt": {
     "text": "Complète : [[Ich versuche, ___]]",
@@ -174,6 +198,10 @@
   "a2-27-workplace/support/7/translation": {
     "text": "J’ai l’intention de me lever tôt demain.",
     "source": "8d0274a2"
+  },
+  "a2-27-workplace/support/7/explanation": {
+    "text": "Avec le verbe séparable [[aufstehen]], [[zu]] se met entre la particule et le radical, en un seul mot : [[auf-zu-stehen]].",
+    "source": "fc7e5c32"
   },
   "a2-27-workplace/support/8/explanation": {
     "text": "[[Ich muss gehen.]], sans [[zu]].",
@@ -207,6 +235,10 @@
     "text": "Complète : [[Es ist wichtig, früh ___.]] (anfangen)",
     "source": "6d66de39"
   },
+  "a2-27-workplace/support/10/explanation": {
+    "text": "Avec le verbe séparable [[anfangen]], [[zu]] se met entre la particule et le radical, en un seul mot : [[an-zu-fangen]].",
+    "source": "841221a8"
+  },
   "a2-27-workplace/support/11/explanation": {
     "text": "Après [[möchte]], l’infinitif sans [[zu]].",
     "source": "e1700941"
@@ -219,6 +251,10 @@
     "text": "Tu as le temps de venir me chercher à la gare ?",
     "source": "925dbf70"
   },
+  "a2-27-workplace/support/12/explanation": {
+    "text": "Avec le verbe séparable [[abholen]], [[zu]] se met entre la particule et le radical, en un seul mot : [[ab-zu-holen]].",
+    "source": "f1288ba0"
+  },
   "a2-27-workplace/support/13/explanation": {
     "text": "Après [[müssen]], pas de [[zu]].",
     "source": "f97899e7"
@@ -230,6 +266,10 @@
   "a2-27-workplace/support/14/translation": {
     "text": "Il a oublié d’allumer l’imprimante.",
     "source": "b1a2c9ae"
+  },
+  "a2-27-workplace/support/14/explanation": {
+    "text": "Avec le verbe séparable [[einschalten]], [[zu]] se met entre la particule et le radical, en un seul mot : [[ein-zu-schalten]].",
+    "source": "a4d8e54c"
   },
   "word/der Arbeitsplatz/meaning": {
     "text": "le poste de travail",

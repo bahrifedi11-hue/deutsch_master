@@ -262,7 +262,9 @@ const b2AdversativeClauses = Lesson(
       answer: 'zu',
       distractors: ['mit', 'von'],
       topic: 'gegensatz',
-      explanation: 'التعبير ثابت: [[im Gegensatz zu]].',
+      explanation:
+          'الاسم [[der Gegensatz]] يأخذ حرف الجرّ [[zu]] + Dativ، لأننا نقارن '
+          'شيئاً بشيء: [[im Gegensatz zu]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أي جملة صحيحة؟',

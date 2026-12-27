@@ -139,6 +139,10 @@
     "text": "What is the Präteritum of [[gehen]] with [[er]]?",
     "source": "10d44a2c"
   },
+  "b1-02-past-irregular/support/0/explanation": {
+    "text": "Irregular verb in the Präteritum: the vowel changes, without [[-te]], and with [[ich]] and [[er]] there is no ending: [[gehen → ging]].",
+    "source": "df9c5fb0"
+  },
   "b1-02-past-irregular/support/1/explanation": {
     "text": "[[fahren → fuhr]], without [[-te]].",
     "source": "c75000f0"
@@ -159,9 +163,17 @@
     "text": "Complete the three forms: [[sprechen – sprach – hat ___]]",
     "source": "77445c24"
   },
+  "b1-02-past-irregular/support/11/explanation": {
+    "text": "Irregular verb: the vowel changes in the Präteritum, without [[-te]], and the participle ends in [[-en]]: [[sprechen – sprach – hat gesprochen]].",
+    "source": "dfb7f084"
+  },
   "b1-02-past-irregular/support/12/prompt": {
     "text": "Which form is missing? [[schreiben – ___ – hat geschrieben]]",
     "source": "6fd417d0"
+  },
+  "b1-02-past-irregular/support/12/explanation": {
+    "text": "Irregular verb: the vowel changes in the Präteritum, without [[-te]], and the participle ends in [[-en]]: [[schreiben – schrieb – hat geschrieben]].",
+    "source": "e580044f"
   },
   "b1-02-past-irregular/support/13/explanation": {
     "text": "After [[ist]] we need the third form: [[geflogen]].",
@@ -175,13 +187,25 @@
     "text": "Complete the three forms: [[kommen – ___ – ist gekommen]]",
     "source": "14150f78"
   },
+  "b1-02-past-irregular/support/14/explanation": {
+    "text": "Irregular verb: the vowel changes in the Präteritum, without [[-te]], and the participle ends in [[-en]]: [[kommen – kam – ist gekommen]].",
+    "source": "8ee30a09"
+  },
   "b1-02-past-irregular/support/2/prompt": {
     "text": "Complete: [[Sie ___ den Schlüssel unter dem Bett.]] (finden, Präteritum)",
     "source": "3dd7f023"
   },
+  "b1-02-past-irregular/support/2/explanation": {
+    "text": "Irregular verb in the Präteritum: the vowel changes, without [[-te]], and with [[ich]] and [[er]] there is no ending: [[finden → fand]].",
+    "source": "7cc55207"
+  },
   "b1-02-past-irregular/support/3/translation": {
     "text": "The princess slept for a hundred years.",
     "source": "3cd4d309"
+  },
+  "b1-02-past-irregular/support/3/explanation": {
+    "text": "Irregular verb in the Präteritum: the vowel changes, without [[-te]], and with [[ich]] and [[er]] there is no ending: [[schlafen → schlief]].",
+    "source": "16a6510a"
   },
   "b1-02-past-irregular/support/4/explanation": {
     "text": "[[schreiben → schrieb]], and the verb is in second position.",

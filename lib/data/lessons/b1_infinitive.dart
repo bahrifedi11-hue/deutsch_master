@@ -228,7 +228,9 @@ const b1Infinitive = Lesson(
       answer: 'zu',
       distractors: ['für', 'um'],
       topic: 'brauchen',
-      explanation: '[[nicht brauchen … zu]].',
+      explanation:
+          '[[brauchen]] مع النفي يعني «لا داعي»، والفعل بعده يأخذ [[zu]]: '
+          '[[nicht brauchen … zu]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة تعني: يكفي أن تسأل؟',

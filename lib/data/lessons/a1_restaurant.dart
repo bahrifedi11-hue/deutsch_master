@@ -14,7 +14,8 @@ const a1Restaurant = Lesson(
           'نطلب بأدب بإحدى هذه العبارات، والاسم بعدها في Akkusativ:\n'
           '[[Ich nehme einen Salat.]] · [[Ich möchte einen Tee.]] · '
           '[[Ich hätte gern eine Suppe.]]\n'
-          '[[Ich hätte gern]] عبارة جاهزة مهذّبة جداً، احفظها كما هي.',
+          '[[Ich hätte gern]] مهذّبة جداً، لأنّ [[hätte]] '
+          '(من [[haben]]) تجعل الطلب ألطف من [[ich will]].',
       phrases: [
         Phrase('Was möchten Sie trinken?', 'ماذا تريد أن تشرب؟'),
         Phrase('Ein Glas Wasser, bitte.', 'كأس ماء من فضلك.'),
@@ -88,7 +89,9 @@ const a1Restaurant = Lesson(
     WordOrderExercise(
       sentence: 'Ist da Fleisch drin?',
       translation: 'هل فيه لحم؟',
-      explanation: 'سؤال جاهز للسؤال عن مكوّنات الطبق.',
+      explanation:
+          'سؤال بنعم أو لا: الفعل [[ist]] أولاً. و[[drin]] تعني «في الداخل»، '
+          'وتأتي في آخر الجملة: [[Ist da … drin?]]',
     ),
   ],
   quiz: [

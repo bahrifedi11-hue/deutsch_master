@@ -243,7 +243,9 @@ const b1PastSubjunctive = Lesson(
       prompt: 'أكمل: [[Wir hätten früher fragen ___.]] (كان بإمكاننا)',
       answer: 'können',
       topic: 'modal',
-      explanation: '[[hätten … fragen können]].',
+      explanation:
+          'إمكان لم يتحقّق في الماضي: [[hätte]] + مصدر + [[können]] في الآخر: '
+          '[[hätten … fragen können]].',
     ),
     WordOrderExercise(
       sentence: 'Er hätte langsamer fahren sollen.',

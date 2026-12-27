@@ -16,8 +16,8 @@
     "source": "66a1f7fe"
   },
   "a1-26-body/sections/1/body": {
-    "text": "Avec [[haben]], l’adjectif est devant le nom et prend une terminaison (expression toute faite) : [[Sie hat lange Haare.]] [[Er hat blaue Augen.]]\nAvec [[sein]], l’adjectif est à la fin, sans terminaison : [[Ihre Haare sind lang.]] [[Seine Augen sind blau.]]\nAttention au verbe : [[Haare]] et [[Augen]] sont au pluriel, donc on dit [[sind]].",
-    "source": "0567a49e"
+    "text": "Avec [[haben]], l’adjectif est devant le nom et prend une terminaison, [[-e]] au pluriel sans article : [[Sie hat lange Haare.]] [[Er hat blaue Augen.]]\nAvec [[sein]], l’adjectif est à la fin, sans terminaison : [[Ihre Haare sind lang.]] [[Seine Augen sind blau.]]\nAttention au verbe : [[Haare]] et [[Augen]] sont au pluriel, donc on dit [[sind]].",
+    "source": "036e4b32"
   },
   "a1-26-body/sections/2/title": {
     "text": "Le possessif",
@@ -115,9 +115,17 @@
     "text": "Je me lave les mains.",
     "source": "38475989"
   },
+  "a1-26-body/support/0/explanation": {
+    "text": "Ce pluriel se forme avec un Umlaut et [[-e]] : [[die Hand → die Hände]].",
+    "source": "fe6c3ec8"
+  },
   "a1-26-body/support/1/prompt": {
     "text": "Quel est le pluriel de [[das Auge]] ?",
     "source": "cb1343d2"
+  },
+  "a1-26-body/support/1/explanation": {
+    "text": "Ce pluriel se forme avec [[-n]] : [[das Auge → die Augen]].",
+    "source": "b0676797"
   },
   "a1-26-body/support/2/explanation": {
     "text": "[[der Finger / die Finger]] ne change pas.",
@@ -131,9 +139,17 @@
     "text": "Écris le pluriel de [[der Mund]] (sans article)",
     "source": "f9f07cfa"
   },
+  "a1-26-body/support/3/explanation": {
+    "text": "Ce pluriel se forme avec un Umlaut et [[-er]] : [[der Mund → die Münder]].",
+    "source": "ee83ba09"
+  },
   "a1-26-body/support/4/translation": {
     "text": "L’être humain a deux jambes.",
     "source": "a06f2ce3"
+  },
+  "a1-26-body/support/4/explanation": {
+    "text": "Ce pluriel se forme avec [[-e]] : [[das Bein → die Beine]].",
+    "source": "1b93cdb7"
   },
   "a1-26-body/support/5/explanation": {
     "text": "[[Haare]] est un pluriel : [[sind]].",

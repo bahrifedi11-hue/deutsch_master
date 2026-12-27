@@ -8,8 +8,8 @@
     "source": "938014e6"
   },
   "a1-30-celebrations/sections/0/body": {
-    "text": "Les vœux sont des expressions toutes faites : apprends-les telles quelles.",
-    "source": "4690edb7"
+    "text": "On souhaite quelque chose à quelqu’un, donc le vœu est à l’accusatif (comme si on disait [[Ich wünsche dir …]]) :",
+    "source": "d60d621c"
   },
   "a1-30-celebrations/sections/0/phrases/0/translation": {
     "text": "Joyeux anniversaire !",
@@ -40,16 +40,16 @@
     "source": "bcda4c8d"
   },
   "a1-30-celebrations/sections/1/body": {
-    "text": "Après [[Glückwunsch]] et [[Alles Gute]], on indique l’occasion avec [[zum]] ou [[zur]] (expression toute faite) :\n[[zum Geburtstag]], [[zum Zuckerfest]] (der/das → [[zum]])\n[[zur Hochzeit]], [[zur Prüfung]] (die → [[zur]])",
-    "source": "821ab189"
+    "text": "Après [[Glückwunsch]] et [[Alles Gute]], on indique l’occasion avec [[zum]] ou [[zur]], c’est-à-dire [[zu]] + Dativ :\n[[zum Geburtstag]], [[zum Zuckerfest]] (der/das → [[zum]])\n[[zur Hochzeit]], [[zur Prüfung]] (die → [[zur]])",
+    "source": "bd3e035a"
   },
   "a1-30-celebrations/sections/2/title": {
     "text": "schenken : offrir",
     "source": "fb2fe0a3"
   },
   "a1-30-celebrations/sections/2/body": {
-    "text": "Avec [[schenken]], on nomme une personne et une chose : [[Ich schenke meiner Mutter Blumen.]] [[Was schenkst du deinem Bruder?]]\nApprends [[meiner Mutter]] et [[deinem Bruder]] comme des expressions toutes faites (la règle vient en A2).",
-    "source": "138ce8c6"
+    "text": "Avec [[schenken]], on nomme une personne et une chose : [[Ich schenke meiner Mutter Blumen.]] [[Was schenkst du deinem Bruder?]]\nLa personne est au Dativ : [[meine Mutter → meiner Mutter]], [[dein Bruder → deinem Bruder]].",
+    "source": "ae322481"
   },
   "a1-30-celebrations/sections/3/title": {
     "text": "L’invitation écrite",
@@ -111,6 +111,10 @@
     "text": "Tous nos vœux pour votre mariage !",
     "source": "f009c67d"
   },
+  "a1-30-celebrations/exercises/1/explanation": {
+    "text": "Après [[zu]], c’est le Dativ. [[die]] devient [[der]], et [[zu + der = zur]] : [[zur Hochzeit]].",
+    "source": "1cdd13f0"
+  },
   "a1-30-celebrations/exercises/2/explanation": {
     "text": "[[schenken]] avec [[ich]] : [[schenke]].",
     "source": "37205dd2"
@@ -171,9 +175,17 @@
     "text": "Joyeuse fête de l’Aïd el-Fitr !",
     "source": "a8602cfb"
   },
+  "a1-30-celebrations/support/0/explanation": {
+    "text": "Après [[zu]], c’est le Dativ. [[das]] devient [[dem]], et [[zu + dem = zum]] : [[zum Zuckerfest]].",
+    "source": "e3bec406"
+  },
   "a1-30-celebrations/support/1/prompt": {
     "text": "Ton amie a réussi son examen. Que dis-tu ?",
     "source": "6fe8c9ca"
+  },
+  "a1-30-celebrations/support/1/explanation": {
+    "text": "Après [[zu]], c’est le Dativ. [[die]] devient [[der]], et [[zu + der = zur]] : [[zur Prüfung]].",
+    "source": "f6767dc7"
   },
   "a1-30-celebrations/support/2/explanation": {
     "text": "Pour souhaiter une bonne fête : [[Frohe Weihnachten!]]",
@@ -188,8 +200,8 @@
     "source": "046bf6d0"
   },
   "a1-30-celebrations/support/4/explanation": {
-    "text": "Une expression toute faite.",
-    "source": "29411409"
+    "text": "Après [[Glückwunsch]], on indique l’occasion avec [[zu]] + Dativ. [[der Geburtstag]] est masculin : [[zu + dem = zum]].",
+    "source": "ebbcf505"
   },
   "a1-30-celebrations/support/4/translation": {
     "text": "Joyeux anniversaire !",
@@ -198,6 +210,10 @@
   "a1-30-celebrations/support/5/translation": {
     "text": "Il offre des fleurs à sa femme.",
     "source": "135d142c"
+  },
+  "a1-30-celebrations/support/5/explanation": {
+    "text": "Avec [[er]], le verbe se termine par [[-t]] : [[er schenkt]].",
+    "source": "9b20ba13"
   },
   "a1-30-celebrations/support/6/explanation": {
     "text": "[[schenken]] = offrir, et [[wir]] est le sujet.",
@@ -231,9 +247,17 @@
     "text": "Complète : [[Ich ___ dir ein Buch.]] (j’offre)",
     "source": "6505099f"
   },
+  "a1-30-celebrations/support/8/explanation": {
+    "text": "Avec [[ich]], le verbe se termine par [[-e]] : [[ich schenke]].",
+    "source": "a3ef5065"
+  },
   "a1-30-celebrations/support/9/translation": {
     "text": "Vous nous offrez un gâteau ? Merci !",
     "source": "474920da"
+  },
+  "a1-30-celebrations/support/9/explanation": {
+    "text": "Avec [[ihr]], le verbe se termine par [[-t]] : [[ihr schenkt]].",
+    "source": "615a250b"
   },
   "a1-30-celebrations/support/10/explanation": {
     "text": "[[bei mir zu Hause]] = chez moi, à la maison.",

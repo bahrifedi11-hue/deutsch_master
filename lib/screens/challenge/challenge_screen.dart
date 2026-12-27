@@ -230,7 +230,7 @@ class _ChallengeScreenState extends State<ChallengeScreen>
               key: ValueKey('challenge-question-${question.key}'),
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
               children: [
-                _QuestionText(question: question),
+                _QuestionText(question: question, showTranslation: false),
                 const SizedBox(height: 16),
                 for (final option in _options) ...[
                   _Option(
@@ -407,9 +407,13 @@ class _ClockBar extends StatelessWidget {
 
 /// نص السؤال: في التحدّي، وفي الأجوبة الغالطة.
 class _QuestionText extends StatelessWidget {
-  const _QuestionText({required this.question});
+  const _QuestionText({required this.question, this.showTranslation = true});
 
   final ChallengeQuestion question;
+
+  /// ترجمة جملة الفراغ. وقت اللعب مخبّية (تعطي الجواب)، وتظهر في النتيجة.
+  /// نص سؤال الاختيار هو التعليمة، فيقعد ديما.
+  final bool showTranslation;
 
   @override
   Widget build(BuildContext context) {
@@ -417,7 +421,7 @@ class _QuestionText extends StatelessWidget {
     final (String prompt, String? german) = switch (question.exercise) {
       MultipleChoiceExercise(:final prompt, :final german) => (prompt, german),
       FillBlankExercise(:final translation, :final sentence) => (
-        translation,
+        showTranslation ? translation : '',
         sentence,
       ),
       _ => ('', null),
@@ -425,9 +429,9 @@ class _QuestionText extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        MixedText(prompt, style: textTheme.titleMedium),
+        if (prompt.isNotEmpty) MixedText(prompt, style: textTheme.titleMedium),
         if (german != null) ...[
-          const SizedBox(height: 10),
+          if (prompt.isNotEmpty) const SizedBox(height: 10),
           Container(
             padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 16),
             decoration: BoxDecoration(

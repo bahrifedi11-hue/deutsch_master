@@ -127,6 +127,10 @@
     "text": "Complete: [[Er ist um sieben Uhr ___.]] (got up, aufstehen)",
     "source": "a068e21b"
   },
+  "a1-34-perfect-sein/exercises/3/explanation": {
+    "text": "[[aufstehen]] is a change of position, so it takes [[sein]]. It is separable, so [[ge]] goes in the middle: [[ist auf-ge-standen]].",
+    "source": "45c72b46"
+  },
   "a1-34-perfect-sein/exercises/4/explanation": {
     "text": "Birth: [[bin … geboren]].",
     "source": "10c10555"
@@ -199,6 +203,10 @@
     "text": "What is the past participle of [[gehen]]?",
     "source": "61b8ec4a"
   },
+  "a1-34-perfect-sein/support/5/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]] and the vowel changes ([[eh → ang]]): [[gehen → gegangen]].",
+    "source": "43f9357b"
+  },
   "a1-34-perfect-sein/support/6/explanation": {
     "text": "[[stürzen]] is regular: [[gestürzt]].",
     "source": "cccd3b37"
@@ -210,6 +218,10 @@
   "a1-34-perfect-sein/support/7/prompt": {
     "text": "Write the past participle of [[kommen]]",
     "source": "f0bb43bf"
+  },
+  "a1-34-perfect-sein/support/7/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]], not [[-t]]. Here the vowel does not change: [[kommen → gekommen]].",
+    "source": "b5407ddb"
   },
   "a1-34-perfect-sein/support/8/explanation": {
     "text": "Separable: [[um-ge-zogen]].",
@@ -239,13 +251,25 @@
     "text": "How do you ask your friend where they were born?",
     "source": "5352295e"
   },
+  "a1-34-perfect-sein/support/11/explanation": {
+    "text": "“To be born” is [[sein]] + [[geboren]]: [[Wo bist du geboren?]]",
+    "source": "34fc61f6"
+  },
   "a1-34-perfect-sein/support/12/translation": {
     "text": "We were born in Algeria.",
     "source": "0a8e68d3"
   },
+  "a1-34-perfect-sein/support/12/explanation": {
+    "text": "“To be born” is [[sein]] + [[geboren]]: [[sind … geboren]]",
+    "source": "2f19b0c8"
+  },
   "a1-34-perfect-sein/support/13/prompt": {
     "text": "Complete: [[Ich ___ 1999 geboren.]]",
     "source": "b6b5357a"
+  },
+  "a1-34-perfect-sein/support/13/explanation": {
+    "text": "“To be born” is [[sein]] + [[geboren]]: [[ich bin … geboren]]",
+    "source": "bae75f23"
   },
   "a1-34-perfect-sein/support/14/explanation": {
     "text": "The plural: [[sind … geboren]].",

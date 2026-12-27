@@ -88,7 +88,7 @@ const a2Challenges = <Map<String, List<String>>>[
       'die Nähe',
       'das Einkaufszentrum',
     ],
-    'a2-06-two-way-location/exercises/2': ['stellt'],
+    'a2-06-two-way-location/exercises/2': ['stellt', 'sitzt', 'hängt'],
     'a2-01-dative-articles/exercises/0': ['des'],
     'a2-02-dative-pronouns/word/der Geschmack/meaning': [
       'das Leder',
@@ -125,7 +125,7 @@ const a2Challenges = <Map<String, List<String>>>[
       'die Nachbarschafte',
       'die Nachbarschaft',
     ],
-    'a2-02-dative-pronouns/support/4': ['Ihr'],
+    'a2-02-dative-pronouns/support/4': ['Ihr', 'Sie', 'Ihre'],
     'a2-07-two-way-direction/support/5': ['das'],
   },
   // a2-battle-06 · الربع 2
@@ -161,15 +161,15 @@ const a2Challenges = <Map<String, List<String>>>[
       'die Chancer',
     ],
     'a2-17-adjective-no-article/support/14': ['verschiedenes'],
-    'a2-11-past-modal-verbs/support/12': ['konnten'],
-    'a2-11-past-modal-verbs/support/5': ['solltest'],
+    'a2-11-past-modal-verbs/support/12': ['konnte', 'konnten', 'konntet'],
+    'a2-11-past-modal-verbs/support/5': ['solltest', 'sollten', 'solltet'],
     'a2-15-adjective-definite/support/0': ['schlankes'],
     'a2-18-weil/word/die Stimmung/plural': [
       'die Stimmung',
       'die Stimmunge',
       'die Stimmungs',
     ],
-    'a2-11-past-modal-verbs/support/2': ['Durften'],
+    'a2-11-past-modal-verbs/support/2': ['Durfte', 'Durften', 'Durftet'],
     'a2-14-superlative/support/12': ['kleinstes'],
     'a2-14-superlative/word/der Westen/meaning': [
       'die Bevölkerung',
@@ -180,14 +180,14 @@ const a2Challenges = <Map<String, List<String>>>[
   },
   // a2-battle-08 · الربع 2
   {
-    'a2-12-past-narration/support/12': ['war'],
+    'a2-12-past-narration/support/12': ['bin', 'war', 'hat'],
     'a2-18-weil/exercises/2': ['dass'],
     'a2-15-adjective-definite/word/die Glatze/plural': [
       'die Glatzes',
       'die Glatzer',
       'die Glatze',
     ],
-    'a2-12-past-narration/support/10': ['seid'],
+    'a2-12-past-narration/support/10': ['haben', 'seid', 'hatten'],
     'a2-15-adjective-definite/support/14': ['großes'],
     'a2-10-perfect-mixed/support/5': ['brennen'],
     'a2-10-perfect-mixed/word/brennen/translate': [
@@ -243,7 +243,7 @@ const a2Challenges = <Map<String, List<String>>>[
     'a2-15-adjective-definite/support/5': ['attraktives'],
     'a2-18-weil/support/7': ['dass'],
     'a2-15-adjective-definite/support/9': ['kleines'],
-    'a2-12-past-narration/support/2': ['hattest'],
+    'a2-12-past-narration/support/2': ['hattest', 'war', 'hattet'],
     'a2-18-weil/word/der Grund/plural': [
       'die Grunden',
       'die Grunds',
@@ -352,7 +352,7 @@ const a2Challenges = <Map<String, List<String>>>[
   // a2-battle-15 · الربع 3
   {
     'a2-19-dass/support/7': ['sollt'],
-    'a2-23-reflexive-prepositions/support/7': ['für'],
+    'a2-23-reflexive-prepositions/support/7': ['für', 'an', 'um'],
     'a2-22-reflexive-verbs/word/die Dusche/translate': [
       'die Zahnbürste',
       'der Föhn',
@@ -442,7 +442,7 @@ const a2Challenges = <Map<String, List<String>>>[
       'die Flugs',
     ],
     'a2-33-family-celebrations/support/14': ['ihn'],
-    'a2-30-flat-hunting/support/8': ['habe'],
+    'a2-30-flat-hunting/support/8': ['habe', 'haben', 'hast'],
     'a2-35-future/word/sich vorstellen/translate': [
       'gründen',
       'vorhaben',

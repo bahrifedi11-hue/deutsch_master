@@ -52,8 +52,8 @@
     "source": "c479841f"
   },
   "a2-12-past-narration/exercises/0/explanation": {
-    "text": "In the past: [[es gab]].",
-    "source": "c10b5658"
+    "text": "The subject [[es]] is always singular, and [[geben]] is irregular in the past: [[es gibt → es gab]].",
+    "source": "686cbf19"
   },
   "a2-12-past-narration/exercises/0/translation": {
     "text": "There was no pharmacy in the village.",
@@ -115,17 +115,33 @@
     "text": "You were still a child then.",
     "source": "011e3265"
   },
+  "a2-12-past-narration/support/0/explanation": {
+    "text": "The past of [[sein]] is [[war]], and with [[du]] we add [[-st]]: [[du warst]].",
+    "source": "74015a60"
+  },
   "a2-12-past-narration/support/1/prompt": {
     "text": "What is the Präteritum of [[werden]] with [[wir]]?",
     "source": "9f129c47"
+  },
+  "a2-12-past-narration/support/1/explanation": {
+    "text": "The past of [[werden]] is [[wurd-]] + the ending. With [[wir]]: [[-en]] → [[wir wurden]].",
+    "source": "a880561d"
   },
   "a2-12-past-narration/support/2/translation": {
     "text": "In the first year she was often homesick.",
     "source": "54c97cd5"
   },
+  "a2-12-past-narration/support/2/explanation": {
+    "text": "The past of [[haben]] starts with [[hatt-]], and with [[sie]] (she) we add [[-e]]: [[sie hatte]].",
+    "source": "35cd005d"
+  },
   "a2-12-past-narration/support/3/prompt": {
     "text": "Complete: [[Er ___ mit 30 Jahren Vater.]] (became)",
     "source": "f7096330"
+  },
+  "a2-12-past-narration/support/3/explanation": {
+    "text": "The past of [[werden]] is [[wurd-]] + the ending. With [[er]]: [[-e]] → [[er wurde]].",
+    "source": "85694c59"
   },
   "a2-12-past-narration/support/4/explanation": {
     "text": "[[war]] comes second after [[Am Anfang]].",
@@ -138,6 +154,10 @@
   "a2-12-past-narration/support/5/translation": {
     "text": "There was no internet yet at that time.",
     "source": "3495fee8"
+  },
+  "a2-12-past-narration/support/5/explanation": {
+    "text": "The subject [[es]] is always singular, and [[geben]] is irregular in the past: [[es gibt → es gab]].",
+    "source": "686cbf19"
   },
   "a2-12-past-narration/support/6/explanation": {
     "text": "[[es gab]] is past.",
@@ -170,6 +190,10 @@
   "a2-12-past-narration/support/8/prompt": {
     "text": "Write the past of [[es gibt]]",
     "source": "500fabc7"
+  },
+  "a2-12-past-narration/support/8/explanation": {
+    "text": "The subject [[es]] is always singular, and [[geben]] is irregular in the past: [[es gibt → es gab]].",
+    "source": "686cbf19"
   },
   "a2-12-past-narration/support/9/explanation": {
     "text": "[[gab]] second, and [[einen Markt]] is accusative.",

@@ -99,9 +99,17 @@
     "text": "It is important to be on time.",
     "source": "a5a543b4"
   },
+  "a2-27-workplace/exercises/3/explanation": {
+    "text": "After [[Es ist wichtig]] the second verb takes [[zu]] + infinitive at the end: [[…, … zu sein]].",
+    "source": "0344aba7"
+  },
   "a2-27-workplace/exercises/4/prompt": {
     "text": "Complete: [[Ich habe vor, das Meeting ___.]] (vorbereiten)",
     "source": "0ea1f840"
+  },
+  "a2-27-workplace/exercises/4/explanation": {
+    "text": "With the separable verb [[vorbereiten]], [[zu]] goes between the prefix and the stem, all in one word: [[vor-zu-bereiten]].",
+    "source": "49da6a3e"
   },
   "a2-27-workplace/quiz/0/translation": {
     "text": "Do you feel like going to the cinema with us?",
@@ -126,6 +134,10 @@
   "a2-27-workplace/support/0/translation": {
     "text": "It is hard to find a flat.",
     "source": "4d060231"
+  },
+  "a2-27-workplace/support/0/explanation": {
+    "text": "After [[Es ist schwer]] the second verb takes [[zu]] + infinitive at the end: [[…, … zu finden]].",
+    "source": "ee51e283"
   },
   "a2-27-workplace/support/1/prompt": {
     "text": "Where does [[zu]] + infinitive go?",
@@ -155,17 +167,29 @@
     "text": "Complete: [[Ich habe keine Lust, heute ___ kochen.]]",
     "source": "6e06f827"
   },
+  "a2-27-workplace/support/3/explanation": {
+    "text": "After [[Lust haben]] the second verb takes [[zu]] + infinitive at the end: [[…, … zu …]].",
+    "source": "4f8e7c9f"
+  },
   "a2-27-workplace/support/4/translation": {
     "text": "We are starting to plan the project.",
     "source": "ddd79c6e"
+  },
+  "a2-27-workplace/support/4/explanation": {
+    "text": "After [[anfangen]] the second verb takes [[zu]] + infinitive at the end: [[…, … zu planen]].",
+    "source": "5840b2b3"
   },
   "a2-27-workplace/support/5/translation": {
     "text": "Don’t forget to buy bread!",
     "source": "8e4d06f2"
   },
+  "a2-27-workplace/support/5/explanation": {
+    "text": "After [[vergessen]] the second verb takes [[zu]] + infinitive at the end: [[…, … zu kaufen]].",
+    "source": "1cecacf3"
+  },
   "a2-27-workplace/support/6/explanation": {
-    "text": "[[einhalten]] is separable: [[einzuhalten]].",
-    "source": "6f3dc9bb"
+    "text": "With the separable verb [[einhalten]], [[zu]] goes between the prefix and the stem, all in one word: [[ein-zu-halten]].",
+    "source": "2c0c7578"
   },
   "a2-27-workplace/support/6/prompt": {
     "text": "Complete: [[Ich versuche, ___]]",
@@ -174,6 +198,10 @@
   "a2-27-workplace/support/7/translation": {
     "text": "I intend to get up early tomorrow.",
     "source": "8d0274a2"
+  },
+  "a2-27-workplace/support/7/explanation": {
+    "text": "With the separable verb [[aufstehen]], [[zu]] goes between the prefix and the stem, all in one word: [[auf-zu-stehen]].",
+    "source": "fc7e5c32"
   },
   "a2-27-workplace/support/8/explanation": {
     "text": "[[Ich muss gehen.]] without [[zu]].",
@@ -207,6 +235,10 @@
     "text": "Complete: [[Es ist wichtig, früh ___.]] (anfangen)",
     "source": "6d66de39"
   },
+  "a2-27-workplace/support/10/explanation": {
+    "text": "With the separable verb [[anfangen]], [[zu]] goes between the prefix and the stem, all in one word: [[an-zu-fangen]].",
+    "source": "841221a8"
+  },
   "a2-27-workplace/support/11/explanation": {
     "text": "After [[möchte]] the infinitive has no [[zu]].",
     "source": "e1700941"
@@ -219,6 +251,10 @@
     "text": "Do you have time to pick me up from the station?",
     "source": "925dbf70"
   },
+  "a2-27-workplace/support/12/explanation": {
+    "text": "With the separable verb [[abholen]], [[zu]] goes between the prefix and the stem, all in one word: [[ab-zu-holen]].",
+    "source": "f1288ba0"
+  },
   "a2-27-workplace/support/13/explanation": {
     "text": "After [[müssen]] there is no [[zu]].",
     "source": "f97899e7"
@@ -230,6 +266,10 @@
   "a2-27-workplace/support/14/translation": {
     "text": "He forgot to switch on the printer.",
     "source": "b1a2c9ae"
+  },
+  "a2-27-workplace/support/14/explanation": {
+    "text": "With the separable verb [[einschalten]], [[zu]] goes between the prefix and the stem, all in one word: [[ein-zu-schalten]].",
+    "source": "a4d8e54c"
   },
   "word/der Arbeitsplatz/meaning": {
     "text": "the workplace",

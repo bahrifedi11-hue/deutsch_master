@@ -123,6 +123,10 @@
     "text": "This is an interesting book.",
     "source": "0b41b1e6"
   },
+  "a2-16-adjective-indefinite/support/0/explanation": {
+    "text": "[[ein]] does not show the gender, so the adjective does: [[das Buch]] is neuter → [[-es]]: [[ein interessantes Buch]].",
+    "source": "b3279242"
+  },
   "a2-16-adjective-indefinite/support/1/explanation": {
     "text": "[[-er]] comes from [[der]], and [[-es]] from [[das]].",
     "source": "7a05c756"
@@ -178,6 +182,10 @@
   "a2-16-adjective-indefinite/support/6/prompt": {
     "text": "Complete: [[Mein Sohn ist ein ___ Schüler.]]",
     "source": "f77a597d"
+  },
+  "a2-16-adjective-indefinite/support/6/explanation": {
+    "text": "[[ein]] does not show the gender, so the adjective does: [[der Schüler]] is masculine → [[-er]]: [[ein fauler Schüler]].",
+    "source": "b5217738"
   },
   "a2-16-adjective-indefinite/support/7/translation": {
     "text": "I’m talking on the phone to my big brother.",

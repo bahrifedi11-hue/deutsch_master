@@ -167,19 +167,23 @@ const a1PastSeinHaben = Lesson(
       distractors: ['wir wart', 'wir war'],
       optionsAreGerman: true,
       topic: 'war',
-      explanation: '[[wir waren]].',
+      explanation:
+          'ماضي [[sein]] هو [[war]]، ومع [[wir]] نضيف [[-en]]: [[wir waren]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Wo ___ du gestern?]] (كنتَ)',
       answer: 'warst',
       topic: 'war',
-      explanation: '[[du warst]].',
+      explanation:
+          'ماضي [[sein]] هو [[war]]، ومع [[du]] نضيف [[-st]]: [[du warst]].',
     ),
     WordOrderExercise(
       sentence: 'Damals war ich zwölf Jahre alt.',
       translation: 'آنذاك كان عمري اثنتي عشرة سنة.',
       topic: 'war',
-      explanation: '[[Damals]] ثم [[war]] ثم [[ich]].',
+      explanation:
+          '[[Damals]] في المكان الأول، ثم الفعل [[war]] في المكان الثاني، ثم '
+          'الفاعل [[ich]].',
     ),
     FillBlankExercise(
       sentence: 'Herr Klein, wo ___ Sie im Urlaub?',
@@ -196,7 +200,9 @@ const a1PastSeinHaben = Lesson(
       answer: 'hattet',
       distractors: ['hattest', 'hatten'],
       topic: 'hatte',
-      explanation: '[[ihr hattet]].',
+      explanation:
+          'ماضي [[haben]] يبدأ بـ[[hatt-]]، ومع [[ihr]] نضيف [[-et]]: [[ihr '
+          'hattet]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -213,13 +219,17 @@ const a1PastSeinHaben = Lesson(
       prompt: 'أكمل: [[Ich ___ gestern Kopfschmerzen.]] (كان عندي)',
       answer: 'hatte',
       topic: 'hatte',
-      explanation: '[[ich hatte]].',
+      explanation:
+          'ماضي [[haben]] يبدأ بـ[[hatt-]]، ومع [[ich]] نضيف [[-e]]: [[ich '
+          'hatte]].',
     ),
     WordOrderExercise(
       sentence: 'Wir hatten keine Zeit.',
       translation: 'لم يكن عندنا وقت.',
       topic: 'hatte',
-      explanation: '[[wir hatten]].',
+      explanation:
+          'ماضي [[haben]] يبدأ بـ[[hatt-]]، ومع [[wir]] نضيف [[-en]]: [[wir '
+          'hatten]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما الصيغة الصحيحة مع [[du]]؟',
@@ -227,7 +237,9 @@ const a1PastSeinHaben = Lesson(
       distractors: ['du hattet', 'du hatte'],
       optionsAreGerman: true,
       topic: 'hatte',
-      explanation: '[[du hattest]].',
+      explanation:
+          'ماضي [[haben]] يبدأ بـ[[hatt-]]، ومع [[du]] نضيف [[-est]]: [[du '
+          'hattest]].',
     ),
     // ── seit و vor ──
     FillBlankExercise(
@@ -236,7 +248,9 @@ const a1PastSeinHaben = Lesson(
       answer: 'Vor',
       distractors: ['Seit', 'Für'],
       topic: 'seit-vor',
-      explanation: 'انتهى في الماضي: [[vor]].',
+      explanation:
+          'السفر حدث انتهى قبل مدّة: [[vor]] + Dativ. أمّا [[seit]] فلشيء ما '
+          'زال مستمرّاً. [[vor zwei Jahren]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى الجملة؟',
@@ -252,7 +266,9 @@ const a1PastSeinHaben = Lesson(
       answer: 'seit',
       distractors: ['vor', 'bis'],
       topic: 'seit-vor',
-      explanation: 'مستمرّ: [[seit]].',
+      explanation:
+          'نسكن منذ ذلك الوقت وما زلنا نسكن (الفعل في المضارع): [[seit]]. '
+          'أمّا [[vor]] فلحدث انتهى.',
     ),
     WordOrderExercise(
       sentence: 'Vor drei Tagen hatte ich Geburtstag.',

@@ -147,17 +147,33 @@
     "text": "J’ai imprimé l’e-mail.",
     "source": "87b61c7a"
   },
+  "a2-09-perfect-separable/support/0/explanation": {
+    "text": "Le verbe est séparable : [[ge]] se met entre la particule et le radical : [[aus-ge-druckt]].",
+    "source": "de6ececc"
+  },
   "a2-09-perfect-separable/support/1/prompt": {
     "text": "Quel est le participe passé de [[einkaufen]] ?",
     "source": "368b7859"
+  },
+  "a2-09-perfect-separable/support/1/explanation": {
+    "text": "Le verbe est séparable : [[ge]] se met entre la particule et le radical : [[ein-ge-kauft]].",
+    "source": "aa659d6d"
   },
   "a2-09-perfect-separable/support/2/translation": {
     "text": "Le cours a commencé à neuf heures.",
     "source": "b334a48e"
   },
+  "a2-09-perfect-separable/support/2/explanation": {
+    "text": "Le verbe est séparable : [[ge]] se met entre la particule et le radical : [[an-ge-fangen]].",
+    "source": "87a91c7c"
+  },
   "a2-09-perfect-separable/support/3/prompt": {
     "text": "Écris le participe passé de [[abschicken]]",
     "source": "2bad27b7"
+  },
+  "a2-09-perfect-separable/support/3/explanation": {
+    "text": "Le verbe est séparable : [[ge]] se met entre la particule et le radical : [[ab-ge-schickt]].",
+    "source": "8ef6f10e"
   },
   "a2-09-perfect-separable/support/4/explanation": {
     "text": "[[aufgeräumt]] est à la fin de la phrase.",
@@ -207,6 +223,10 @@
     "text": "Quel verbe a un participe passé sans [[ge]] ?",
     "source": "406950e5"
   },
+  "a2-09-perfect-separable/support/8/explanation": {
+    "text": "Le préfixe [[be-]] est inséparable, donc pas de [[ge-]] : [[bearbeiten → bearbeitet]].",
+    "source": "6b32c083"
+  },
   "a2-09-perfect-separable/support/9/explanation": {
     "text": "[[unterbrechen]] est inséparable : [[unterbrochen]].",
     "source": "663b599c"
@@ -243,9 +263,17 @@
     "text": "Quel est le participe passé de [[erzählen]] ?",
     "source": "80f2446e"
   },
+  "a2-09-perfect-separable/support/13/explanation": {
+    "text": "Le préfixe [[er-]] est inséparable, donc pas de [[ge-]] : [[erzählen → erzählt]].",
+    "source": "b34d45a4"
+  },
   "a2-09-perfect-separable/support/14/translation": {
     "text": "L’entreprise a commandé une nouvelle imprimante.",
     "source": "bf17c641"
+  },
+  "a2-09-perfect-separable/support/14/explanation": {
+    "text": "Le préfixe [[be-]] est inséparable, donc pas de [[ge-]] : [[bestellen → bestellt]].",
+    "source": "fd3e05d2"
   },
   "word/die Besprechung/meaning": {
     "text": "la réunion",

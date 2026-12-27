@@ -54,7 +54,9 @@ const a2PastNarration = Lesson(
       translation: 'لم تكن في القرية صيدلية.',
       answer: 'gab',
       distractors: ['gibt', 'gegeben'],
-      explanation: 'في الماضي: [[es gab]].',
+      explanation:
+          'الفاعل [[es]] مفرد دائماً، و[[geben]] شاذّ في الماضي: [[es gibt → '
+          'es gab]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما Präteritum من [[werden]] مع [[er]]؟',
@@ -129,7 +131,8 @@ const a2PastNarration = Lesson(
       answer: 'warst',
       distractors: ['war', 'wart'],
       topic: 'praeteritum-forms',
-      explanation: '[[du warst]].',
+      explanation:
+          'ماضي [[sein]] هو [[war]]، ومع [[du]] نضيف [[-st]]: [[du warst]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما Präteritum من [[werden]] مع [[wir]]؟',
@@ -137,7 +140,9 @@ const a2PastNarration = Lesson(
       distractors: ['wir würden', 'wir wurdet'],
       optionsAreGerman: true,
       topic: 'praeteritum-forms',
-      explanation: '[[wir wurden]].',
+      explanation:
+          'ماضي [[werden]] هو [[wurd-]] + النهاية. مع [[wir]]: [[-en]] ← '
+          '[[wir wurden]].',
     ),
     FillBlankExercise(
       sentence: 'Im ersten Jahr ___ sie oft Heimweh.',
@@ -145,13 +150,17 @@ const a2PastNarration = Lesson(
       answer: 'hatte',
       distractors: ['hat', 'hatten'],
       topic: 'praeteritum-forms',
-      explanation: '[[sie hatte]].',
+      explanation:
+          'ماضي [[haben]] يبدأ بـ[[hatt-]]، ومع [[sie]] (هي) نضيف [[-e]]: '
+          '[[sie hatte]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Er ___ mit 30 Jahren Vater.]] (أصبح)',
       answer: 'wurde',
       topic: 'praeteritum-forms',
-      explanation: '[[er wurde]].',
+      explanation:
+          'ماضي [[werden]] هو [[wurd-]] + النهاية. مع [[er]]: [[-e]] ← [[er '
+          'wurde]].',
     ),
     WordOrderExercise(
       sentence: 'Am Anfang war alles fremd.',
@@ -166,7 +175,9 @@ const a2PastNarration = Lesson(
       answer: 'gab',
       distractors: ['gibt', 'gabt'],
       topic: 'es-gab',
-      explanation: '[[es gab]].',
+      explanation:
+          'الفاعل [[es]] مفرد دائماً، و[[geben]] شاذّ في الماضي: [[es gibt → '
+          'es gab]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى [[Es gab viele Schwierigkeiten.]]؟',
@@ -187,7 +198,9 @@ const a2PastNarration = Lesson(
       prompt: 'اكتب الماضي من [[es gibt]]',
       answer: 'es gab',
       topic: 'es-gab',
-      explanation: '[[es gibt → es gab]].',
+      explanation:
+          'الفاعل [[es]] مفرد دائماً، و[[geben]] شاذّ في الماضي: [[es gibt → '
+          'es gab]].',
     ),
     WordOrderExercise(
       sentence: 'Früher gab es hier einen Markt.',

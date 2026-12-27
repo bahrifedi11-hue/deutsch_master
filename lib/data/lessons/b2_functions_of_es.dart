@@ -99,7 +99,9 @@ const b2FunctionsOfEs = Lesson(
       translation: 'موضوع هذا النص الطقس.',
       answer: 'es',
       distractors: ['er', 'sich'],
-      explanation: 'التعبير [[es geht um]] ثابت، ولا تُحذف [[es]].',
+      explanation:
+          '[[es geht um]] + Akkusativ تعني «الموضوع هو». [[es]] هي الفاعل '
+          'الشكلي، ولا يوجد فاعل آخر، فلا تُحذف.',
     ),
     WordOrderExercise(
       sentence: 'Es kamen viele Leute zum Konzert.',
@@ -110,7 +112,9 @@ const b2FunctionsOfEs = Lesson(
     TypingExercise(
       prompt: 'أكمل بكلمة واحدة: [[Morgen gibt ___ ein Gewitter.]]',
       answer: 'es',
-      explanation: '[[es gibt]] تعبير ثابت، ولا تُحذف [[es]].',
+      explanation:
+          'في [[es gibt]] الفاعل هو [[es]]، والشيء الموجود مفعول به. لذلك '
+          'تبقى [[es]] حتى إذا بدأت الجملة بكلمة أخرى.',
     ),
   ],
   quiz: [
@@ -163,7 +167,9 @@ const b2FunctionsOfEs = Lesson(
       answer: 'es',
       distractors: ['sie', 'ihn'],
       topic: 'formal',
-      explanation: 'لا نعرف الفاعل: [[es klingelt]] فاعل شكلي ثابت.',
+      explanation:
+          'لا نعرف من يدقّ الجرس، والجملة تحتاج إلى فاعل: [[es]]. وتبقى بعد '
+          'الفعل أيضاً: [[es klingelt]].',
     ),
     TypingExercise(
       prompt: 'أكمل بكلمة واحدة: [[Mir geht ___ heute besser.]]',

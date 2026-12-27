@@ -20,7 +20,7 @@ const a1Body = Lesson(
     ExplanationSection(
       title: 'الوصف بـ haben و sein',
       body:
-          'بـ[[haben]] الصفة قبل الاسم ولها نهاية (عبارة جاهزة): '
+          'بـ[[haben]] الصفة قبل الاسم ولها نهاية، وفي الجمع بلا أداة [[-e]]: '
           '[[Sie hat lange Haare.]] [[Er hat blaue Augen.]]\n'
           'وبـ[[sein]] الصفة في الآخر بلا نهاية: [[Ihre Haare sind lang.]] '
           '[[Seine Augen sind blau.]]\n'
@@ -128,7 +128,7 @@ const a1Body = Lesson(
       answer: 'Hände',
       distractors: ['Hand', 'Handen'],
       topic: 'plural',
-      explanation: '[[die Hand]] ← [[die Hände]].',
+      explanation: 'نصنع هذا الجمع بـUmlaut و[[-e]]: [[die Hand → die Hände]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما جمع [[das Auge]]؟',
@@ -136,7 +136,7 @@ const a1Body = Lesson(
       distractors: ['die Äuge', 'die Auges'],
       optionsAreGerman: true,
       topic: 'plural',
-      explanation: '[[das Auge]] ← [[die Augen]].',
+      explanation: 'نصنع هذا الجمع بـ[[-n]]: [[das Auge → die Augen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ اسم جمعه مثل مفرده؟',
@@ -150,7 +150,8 @@ const a1Body = Lesson(
       prompt: 'اكتب جمع [[der Mund]] (دون أداة)',
       answer: 'Münder',
       topic: 'plural',
-      explanation: '[[der Mund]] ← [[die Münder]].',
+      explanation:
+          'نصنع هذا الجمع بـUmlaut و[[-er]]: [[der Mund → die Münder]].',
     ),
     FillBlankExercise(
       sentence: 'Ein Mensch hat zwei ___.',
@@ -158,7 +159,7 @@ const a1Body = Lesson(
       answer: 'Beine',
       distractors: ['Bein', 'Beinen'],
       topic: 'plural',
-      explanation: '[[das Bein]] ← [[die Beine]].',
+      explanation: 'نصنع هذا الجمع بـ[[-e]]: [[das Bein → die Beine]].',
     ),
     // ── الوصف ──
     MultipleChoiceExercise(

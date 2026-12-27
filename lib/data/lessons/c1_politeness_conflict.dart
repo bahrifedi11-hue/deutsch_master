@@ -107,7 +107,9 @@ const c1PolitenessConflict = Lesson(
     TypingExercise(
       prompt: 'أكمل بكلمة واحدة: [[Da ist etwas ___.]] (في هذا شيء من الصحّة)',
       answer: 'dran',
-      explanation: 'عبارة ثابتة لقبول النقد: [[da ist etwas dran]].',
+      explanation:
+          '[[dran]] هي [[daran]] في الكلام اليومي، والمعنى «في هذا شيء صحيح». '
+          'نقبل بها النقد: [[da ist etwas dran]].',
     ),
   ],
   quiz: [
@@ -225,7 +227,9 @@ const c1PolitenessConflict = Lesson(
       answer: 'dran',
       distractors: ['drauf', 'drin'],
       topic: 'accept',
-      explanation: 'العبارة الثابتة: [[da ist etwas dran]].',
+      explanation:
+          '[[dran]] هي [[daran]] في الكلام اليومي، والمعنى «في هذا شيء صحيح». '
+          'نقبل بها النقد: [[da ist etwas dran]].',
     ),
     WordOrderExercise(
       sentence: 'Danke, dass Sie das offen ansprechen.',

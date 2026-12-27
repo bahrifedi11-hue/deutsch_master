@@ -274,7 +274,9 @@ const c1ZeroConditionalInversion = Lesson(
       ],
       optionsAreGerman: true,
       topic: 'sei',
-      explanation: 'التعبير ثابت في الطرفين: [[sei es …, sei es …]]',
+      explanation:
+          'نذكر احتمالين والنتيجة واحدة، فنكرّر [[sei es]] قبل كل احتمال: '
+          '[[sei es …, sei es …]]',
     ),
     FillBlankExercise(
       sentence:

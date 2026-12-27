@@ -83,6 +83,10 @@
     "text": "Dans la forêt, nous avons vu beaucoup d’oiseaux.",
     "source": "adeb65c2"
   },
+  "a1-33-perfect-irregular/exercises/1/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]], pas avec [[-t]]. Ici, la voyelle ne change pas : [[sehen → gesehen]].",
+    "source": "676c1d69"
+  },
   "a1-33-perfect-irregular/exercises/2/explanation": {
     "text": "Après [[Gestern]] en première position, on met [[habe]], puis [[ich]].",
     "source": "c2df084d"
@@ -94,6 +98,10 @@
   "a1-33-perfect-irregular/exercises/3/prompt": {
     "text": "Écris le participe passé de [[schreiben]]",
     "source": "d411c05b"
+  },
+  "a1-33-perfect-irregular/exercises/3/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]] et la voyelle change ([[ei → ie]]) : [[schreiben → geschrieben]].",
+    "source": "e8832073"
   },
   "a1-33-perfect-irregular/exercises/4/explanation": {
     "text": "Le moment d’abord, puis [[habe]], puis [[ich]], et [[getroffen]] à la fin.",
@@ -139,17 +147,33 @@
     "text": "Les enfants ont bu du jus.",
     "source": "5f762378"
   },
+  "a1-33-perfect-irregular/support/0/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]] et la voyelle change ([[i → u]]) : [[trinken → getrunken]].",
+    "source": "c18bbcaf"
+  },
   "a1-33-perfect-irregular/support/1/prompt": {
     "text": "Quel est le participe passé de [[treffen]] ?",
     "source": "3eddcd47"
+  },
+  "a1-33-perfect-irregular/support/1/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]] et la voyelle change ([[e → o]]) : [[treffen → getroffen]].",
+    "source": "4fe136ef"
   },
   "a1-33-perfect-irregular/support/2/prompt": {
     "text": "Écris le participe passé de [[sehen]]",
     "source": "0d451b0b"
   },
+  "a1-33-perfect-irregular/support/2/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]], pas avec [[-t]]. Ici, la voyelle ne change pas : [[sehen → gesehen]].",
+    "source": "676c1d69"
+  },
   "a1-33-perfect-irregular/support/3/translation": {
     "text": "Elle a pris un morceau de gâteau.",
     "source": "869b4781"
+  },
+  "a1-33-perfect-irregular/support/3/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]] et la voyelle change ([[e → o]]) : [[nehmen → genommen]].",
+    "source": "f5fe3c6a"
   },
   "a1-33-perfect-irregular/support/4/explanation": {
     "text": "[[gegessen]] est à la fin.",
@@ -171,9 +195,17 @@
     "text": "Écris le participe passé de [[lesen]]",
     "source": "b920dd9f"
   },
+  "a1-33-perfect-irregular/support/6/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]], pas avec [[-t]]. Ici, la voyelle ne change pas : [[lesen → gelesen]].",
+    "source": "4eadf6d1"
+  },
   "a1-33-perfect-irregular/support/7/translation": {
     "text": "Je t’ai écrit un e-mail.",
     "source": "f3f0060a"
+  },
+  "a1-33-perfect-irregular/support/7/explanation": {
+    "text": "Verbe irrégulier : le participe se forme avec [[ge-…-en]] et la voyelle change ([[ei → ie]]) : [[schreiben → geschrieben]].",
+    "source": "e8832073"
   },
   "a1-33-perfect-irregular/support/8/explanation": {
     "text": "Après le moment, le verbe est en deuxième position : [[habe ich]].",
@@ -223,9 +255,13 @@
     "text": "Complète : [[___ Woche habe ich Oma besucht.]] (la semaine dernière)",
     "source": "be19c18c"
   },
+  "a1-33-perfect-irregular/support/12/explanation": {
+    "text": "Une date sans préposition se met à l’accusatif. [[die Woche]] est féminin, et l’adjectif prend [[-e]] : [[letzte Woche]].",
+    "source": "af67ebb0"
+  },
   "a1-33-perfect-irregular/support/13/explanation": {
-    "text": "Le passé : [[Gestern]].",
-    "source": "6c1eafd1"
+    "text": "[[habe … gesehen]] est au passé, il faut donc un mot du passé : [[gestern]] (hier).",
+    "source": "2d295c8d"
   },
   "a1-33-perfect-irregular/support/13/translation": {
     "text": "Hier, j’ai vu un cheval.",

@@ -99,6 +99,10 @@
     "text": "Did you know that? – No, that was new to me.",
     "source": "452a4442"
   },
+  "a2-10-perfect-mixed/exercises/2/explanation": {
+    "text": "Mixed verb: the stem changes like an irregular verb, but the ending is [[-t]]: [[wissen → gewusst]].",
+    "source": "d8d37f98"
+  },
   "a2-10-perfect-mixed/exercises/3/explanation": {
     "text": "[[berichten]] (with the prefix [[be-]]): [[berichtet]] without [[ge-]].",
     "source": "8acdd7c4"
@@ -139,9 +143,13 @@
     "text": "He named his son Ali.",
     "source": "6cdbf2a1"
   },
+  "a2-10-perfect-mixed/support/0/explanation": {
+    "text": "Mixed verb: the stem changes like an irregular verb, but the ending is [[-t]]: [[nennen → genannt]].",
+    "source": "4ce89cb2"
+  },
   "a2-10-perfect-mixed/support/1/explanation": {
-    "text": "Mixed: [[gedacht]].",
-    "source": "a705e583"
+    "text": "Mixed verb: the stem changes like an irregular verb, but the ending is [[-t]]: [[denken → gedacht]].",
+    "source": "39fc9404"
   },
   "a2-10-perfect-mixed/support/1/prompt": {
     "text": "What is the past participle of [[denken]]?",
@@ -151,9 +159,13 @@
     "text": "I didn’t know that. Thanks for the information!",
     "source": "f5f6662f"
   },
+  "a2-10-perfect-mixed/support/2/explanation": {
+    "text": "Mixed verb: the stem changes like an irregular verb, but the ending is [[-t]]: [[wissen → gewusst]].",
+    "source": "d8d37f98"
+  },
   "a2-10-perfect-mixed/support/3/explanation": {
-    "text": "Mixed: [[gekannt]].",
-    "source": "1c6eee8f"
+    "text": "Mixed verb: the stem changes like an irregular verb, but the ending is [[-t]]: [[kennen → gekannt]].",
+    "source": "e2579684"
   },
   "a2-10-perfect-mixed/support/3/prompt": {
     "text": "Write the past participle of [[kennen]]",
@@ -163,9 +175,17 @@
     "text": "The postman brought the parcel.",
     "source": "07f5e8f6"
   },
+  "a2-10-perfect-mixed/support/4/explanation": {
+    "text": "Mixed verb: the stem changes and the ending is [[-t]]. The participle goes to the end: [[hat … gebracht]].",
+    "source": "f1be8fbe"
+  },
   "a2-10-perfect-mixed/support/5/translation": {
     "text": "There was a fire in the forest. The fire brigade came.",
     "source": "f9f8bf4b"
+  },
+  "a2-10-perfect-mixed/support/5/explanation": {
+    "text": "Mixed verb: the stem changes like an irregular verb, but the ending is [[-t]]: [[brennen → gebrannt]].",
+    "source": "51549712"
   },
   "a2-10-perfect-mixed/support/6/explanation": {
     "text": "Like [[bringen → gebracht]]: [[ge-]], [[-t]] and a new stem.",
@@ -199,29 +219,57 @@
     "text": "Which form is correct?",
     "source": "493bbdc4"
   },
+  "a2-10-perfect-mixed/support/8/explanation": {
+    "text": "Verbs in [[-ieren]] take no [[ge-]], only the ending [[-t]]: [[informieren → informiert]].",
+    "source": "bcc4657a"
+  },
   "a2-10-perfect-mixed/support/9/translation": {
     "text": "Many people commented on the report.",
     "source": "ee184f4b"
+  },
+  "a2-10-perfect-mixed/support/9/explanation": {
+    "text": "Verbs in [[-ieren]] take no [[ge-]], only the ending [[-t]]: [[kommentieren → kommentiert]].",
+    "source": "3dcd7792"
   },
   "a2-10-perfect-mixed/support/10/prompt": {
     "text": "Write the past participle of [[studieren]]",
     "source": "a1211b85"
   },
+  "a2-10-perfect-mixed/support/10/explanation": {
+    "text": "Verbs in [[-ieren]] take no [[ge-]], only the ending [[-t]]: [[studieren → studiert]].",
+    "source": "9212eeb6"
+  },
   "a2-10-perfect-mixed/support/11/translation": {
     "text": "We discussed the series for a long time.",
     "source": "fcfd65ee"
+  },
+  "a2-10-perfect-mixed/support/11/explanation": {
+    "text": "Verbs in [[-ieren]] have no [[ge-]], and the participle goes to the end: [[haben … diskutiert]].",
+    "source": "d6dffe36"
   },
   "a2-10-perfect-mixed/support/12/translation": {
     "text": "The newspaper kept us well informed.",
     "source": "21c40609"
   },
+  "a2-10-perfect-mixed/support/12/explanation": {
+    "text": "Verbs in [[-ieren]] take no [[ge-]], only the ending [[-t]]: [[informieren → informiert]].",
+    "source": "bcc4657a"
+  },
   "a2-10-perfect-mixed/support/13/prompt": {
     "text": "Which auxiliary verb does [[telefonieren]] take in the perfect?",
     "source": "27ec6b5c"
   },
+  "a2-10-perfect-mixed/support/13/explanation": {
+    "text": "[[telefonieren]] is neither movement nor a change of state, so it takes [[haben]]: [[Ich habe telefoniert.]]",
+    "source": "21901966"
+  },
   "a2-10-perfect-mixed/support/14/translation": {
     "text": "The mechanic has repaired the car.",
     "source": "38d9c0cf"
+  },
+  "a2-10-perfect-mixed/support/14/explanation": {
+    "text": "Verbs in [[-ieren]] take no [[ge-]], only the ending [[-t]]: [[reparieren → repariert]].",
+    "source": "13ede1e8"
   },
   "word/bringen/meaning": {
     "text": "to bring",

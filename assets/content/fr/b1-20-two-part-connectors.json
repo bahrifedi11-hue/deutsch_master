@@ -20,8 +20,8 @@
     "source": "141b3ad7"
   },
   "b1-20-two-part-connectors/exercises/0/explanation": {
-    "text": "Le connecteur double est [[weder … noch]].",
-    "source": "be1ee5dc"
+    "text": "La première partie nie une chose et la deuxième en nie une autre : [[weder … noch]], sans [[nicht]].",
+    "source": "bd81ebcc"
   },
   "b1-20-two-part-connectors/exercises/0/translation": {
     "text": "Il ne parle ni anglais ni français.",
@@ -195,9 +195,13 @@
     "text": "Complète : [[Sie hat nicht nur Talent, ___ auch Geduld.]]",
     "source": "4d6e439b"
   },
+  "b1-20-two-part-connectors/support/2/explanation": {
+    "text": "« Non seulement … mais aussi » : après [[nicht nur]] vient toujours [[sondern auch]] : [[nicht nur …, sondern auch]].",
+    "source": "9a2bb166"
+  },
   "b1-20-two-part-connectors/support/3/explanation": {
-    "text": "Le connecteur complet : [[nicht nur … sondern auch]].",
-    "source": "929c6693"
+    "text": "« Non seulement … mais aussi » : après [[nicht nur]] vient toujours [[sondern auch]] : [[nicht nur … sondern auch]].",
+    "source": "4a7640be"
   },
   "b1-20-two-part-connectors/support/3/translation": {
     "text": "Il travaille non seulement le jour, mais aussi la nuit.",
@@ -238,6 +242,10 @@
   "b1-20-two-part-connectors/support/8/prompt": {
     "text": "Complète : [[Das ist weder gut ___ schlecht.]]",
     "source": "5d06ba0f"
+  },
+  "b1-20-two-part-connectors/support/8/explanation": {
+    "text": "La première partie nie une chose et la deuxième en nie une autre : [[weder … noch]], sans [[nicht]].",
+    "source": "bd81ebcc"
   },
   "b1-20-two-part-connectors/support/9/explanation": {
     "text": "[[weder]] devant le premier mot, et [[noch]] devant le second.",

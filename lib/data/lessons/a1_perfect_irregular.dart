@@ -69,7 +69,9 @@ const a1PerfectIrregular = Lesson(
       translation: 'رأينا في الغابة طيوراً كثيرة.',
       answer: 'gesehen',
       distractors: ['gesieht', 'geseht'],
-      explanation: '[[sehen → gesehen]].',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، لا بـ[[-t]]. هنا لا يتغيّر '
+          'حرف العلّة: [[sehen → gesehen]].',
     ),
     FillBlankExercise(
       sentence: 'Gestern ___ ich Tee getrunken.',
@@ -81,7 +83,9 @@ const a1PerfectIrregular = Lesson(
     TypingExercise(
       prompt: 'اكتب اسم المفعول من [[schreiben]]',
       answer: 'geschrieben',
-      explanation: '[[schreiben → geschrieben]] (ei ← ie).',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، ويتغيّر حرف العلّة ([[ei → '
+          'ie]]): [[schreiben → geschrieben]].',
     ),
     WordOrderExercise(
       sentence: 'Letzte Woche habe ich Lina getroffen.',
@@ -134,7 +138,9 @@ const a1PerfectIrregular = Lesson(
       answer: 'getrunken',
       distractors: ['getrinkt', 'getrinken'],
       topic: 'irregular',
-      explanation: '[[trinken → getrunken]] (i ← u).',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، ويتغيّر حرف العلّة ([[i → '
+          'u]]): [[trinken → getrunken]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما اسم المفعول من [[treffen]]؟',
@@ -142,13 +148,17 @@ const a1PerfectIrregular = Lesson(
       distractors: ['getrefft', 'getreffen'],
       optionsAreGerman: true,
       topic: 'irregular',
-      explanation: '[[treffen → getroffen]].',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، ويتغيّر حرف العلّة ([[e → '
+          'o]]): [[treffen → getroffen]].',
     ),
     TypingExercise(
       prompt: 'اكتب اسم المفعول من [[sehen]]',
       answer: 'gesehen',
       topic: 'irregular',
-      explanation: '[[sehen → gesehen]].',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، لا بـ[[-t]]. هنا لا يتغيّر '
+          'حرف العلّة: [[sehen → gesehen]].',
     ),
     FillBlankExercise(
       sentence: 'Sie hat ein Stück Kuchen ___.',
@@ -156,7 +166,9 @@ const a1PerfectIrregular = Lesson(
       answer: 'genommen',
       distractors: ['genehmen', 'genimmt'],
       topic: 'irregular',
-      explanation: '[[nehmen → genommen]].',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، ويتغيّر حرف العلّة ([[e → '
+          'o]]): [[nehmen → genommen]].',
     ),
     WordOrderExercise(
       sentence: 'Wir haben auf dem Bauernhof gegessen.',
@@ -176,7 +188,9 @@ const a1PerfectIrregular = Lesson(
       prompt: 'اكتب اسم المفعول من [[lesen]]',
       answer: 'gelesen',
       topic: 'irregular',
-      explanation: '[[lesen → gelesen]].',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، لا بـ[[-t]]. هنا لا يتغيّر '
+          'حرف العلّة: [[lesen → gelesen]].',
     ),
     FillBlankExercise(
       sentence: 'Ich habe dir eine E-Mail ___.',
@@ -184,7 +198,9 @@ const a1PerfectIrregular = Lesson(
       answer: 'geschrieben',
       distractors: ['geschreibt', 'geschrieben hat'],
       topic: 'irregular',
-      explanation: '[[schreiben → geschrieben]].',
+      explanation:
+          'فعل شاذّ: اسم المفعول بـ[[ge-…-en]]، ويتغيّر حرف العلّة ([[ei → '
+          'ie]]): [[schreiben → geschrieben]].',
     ),
     // ── كلمات الزمن ──
     FillBlankExercise(
@@ -223,7 +239,9 @@ const a1PerfectIrregular = Lesson(
       prompt: 'أكمل: [[___ Woche habe ich Oma besucht.]] (الأسبوع الماضي)',
       answer: 'Letzte',
       topic: 'time',
-      explanation: '[[die Woche]] ← [[letzte Woche]].',
+      explanation:
+          'الزمن بلا حرف جرّ يأتي في Akkusativ. [[die Woche]] مؤنّث، والصفة '
+          'بـ[[-e]]: [[letzte Woche]].',
     ),
     FillBlankExercise(
       sentence: '___ habe ich ein Pferd gesehen.',
@@ -231,7 +249,9 @@ const a1PerfectIrregular = Lesson(
       answer: 'Gestern',
       distractors: ['Morgen', 'Jetzt'],
       topic: 'time',
-      explanation: 'الماضي: [[Gestern]].',
+      explanation:
+          '[[habe … gesehen]] ماضٍ، فتناسبه كلمة عن الماضي: [[gestern]] '
+          '(أمس).',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى [[neulich]]؟',

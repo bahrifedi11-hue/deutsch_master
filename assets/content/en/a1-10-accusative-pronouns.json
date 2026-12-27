@@ -168,8 +168,8 @@
     "source": "b4eeed1a"
   },
   "a1-10-accusative-pronouns/support/2/explanation": {
-    "text": "[[wir → uns]], and [[ihr → euch]].",
-    "source": "6d24a08e"
+    "text": "The pronoun changes when it is the object: [[wir → uns]], and [[ihr → euch]].",
+    "source": "598ecc0a"
   },
   "a1-10-accusative-pronouns/support/2/prompt": {
     "text": "What is the accusative of the pronoun [[wir]]?",
@@ -184,8 +184,8 @@
     "source": "767b12ad"
   },
   "a1-10-accusative-pronouns/support/4/explanation": {
-    "text": "[[Ich liebe dich.]] — [[du]] becomes [[dich]].",
-    "source": "3c920b11"
+    "text": "The person we love is the object, so it is in the accusative: [[du → dich]]. [[Ich liebe dich.]]",
+    "source": "d776998b"
   },
   "a1-10-accusative-pronouns/support/4/prompt": {
     "text": "Write: “I love you” ([[lieben]])",

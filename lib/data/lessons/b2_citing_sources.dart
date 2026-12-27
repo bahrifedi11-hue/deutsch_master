@@ -104,7 +104,9 @@ const b2CitingSources = Lesson(
       translation: 'حسب معلومات الشركة المنتج آمن.',
       answer: 'Angaben',
       distractors: ['Angabe', 'geben'],
-      explanation: 'التعبير الثابت بالجمع: [[nach Angaben]].',
+      explanation:
+          'المعلومات من مصدر رسمي اسمها [[die Angaben]] في الجمع، و[[nach]] '
+          'تطلب Dativ: [[nach Angaben]] + Genitiv.',
     ),
     MultipleChoiceExercise(
       prompt: 'أي جملة صحيحة؟',
@@ -124,7 +126,9 @@ const b2CitingSources = Lesson(
     TypingExercise(
       prompt: 'أكمل: [[Meiner Meinung ___ ist das eine gute Idee.]]',
       answer: 'nach',
-      explanation: 'التعبير الثابت: [[meiner Meinung nach]].',
+      explanation:
+          '[[nach]] هنا بعد الاسم وتطلب Dativ. [[die Meinung]] مؤنّث، فتصير '
+          '[[meine]] ← [[meiner]]: [[meiner Meinung nach]].',
     ),
   ],
   quiz: [

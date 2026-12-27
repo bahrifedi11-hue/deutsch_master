@@ -91,7 +91,9 @@ const c1Irony = Lesson(
       translation: 'رائع، والآن فرغت البطّارية أيضاً!',
       answer: 'toll',
       distractors: ['schlecht', 'traurig'],
-      explanation: 'عبارة ساخرة ثابتة: [[na toll!]]',
+      explanation:
+          'البطّارية فرغت، وهذا أمر سيّئ. الكلمة الإيجابية [[toll]] تقول '
+          'العكس، وهذه هي السخرية: [[na toll!]]',
     ),
     WordOrderExercise(
       sentence: 'Das hast du ja prima hingekriegt!',

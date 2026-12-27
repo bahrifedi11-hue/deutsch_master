@@ -71,6 +71,10 @@
     "text": "The Nile is the longest.",
     "source": "4c8ddba7"
   },
+  "a2-14-superlative/exercises/0/explanation": {
+    "text": "The superlative: [[am]] + adjective + [[-sten]], here with an Umlaut: [[lang → am längsten]].",
+    "source": "ff9472f9"
+  },
   "a2-14-superlative/exercises/1/explanation": {
     "text": "Irregular: [[gut → am besten]].",
     "source": "5ffcfbea"
@@ -99,6 +103,10 @@
     "text": "Complete: [[Welcher Berg ist am ___?]] (hoch)",
     "source": "ad3c25ea"
   },
+  "a2-14-superlative/exercises/4/explanation": {
+    "text": "The superlative: [[am]] + adjective + [[-sten]], here with an Umlaut: [[hoch → am höchsten]].",
+    "source": "70e25ccd"
+  },
   "a2-14-superlative/quiz/0/translation": {
     "text": "August is the hottest time here.",
     "source": "05f471c3"
@@ -122,6 +130,10 @@
   "a2-14-superlative/support/0/translation": {
     "text": "The plane is the fastest.",
     "source": "ef5ef01c"
+  },
+  "a2-14-superlative/support/0/explanation": {
+    "text": "The superlative: [[am]] + adjective + [[-sten]]: [[schnell → am schnellsten]].",
+    "source": "3b50c36f"
   },
   "a2-14-superlative/support/1/explanation": {
     "text": "Like [[am ältesten]], [[am heißesten]].",
@@ -147,9 +159,17 @@
     "text": "This lake is the deepest.",
     "source": "e9c641c5"
   },
+  "a2-14-superlative/support/2/explanation": {
+    "text": "The superlative: [[am]] + adjective + [[-sten]]: [[tief → am tiefsten]].",
+    "source": "1d6df55d"
+  },
   "a2-14-superlative/support/3/prompt": {
     "text": "Complete: [[Im Januar ist es am ___.]] (kalt)",
     "source": "611adfde"
+  },
+  "a2-14-superlative/support/3/explanation": {
+    "text": "After [[t]] or [[d]] we add [[-esten]] to make it easier to say, here with an Umlaut: [[kalt → am kältesten]].",
+    "source": "6ab41b13"
   },
   "a2-14-superlative/support/4/explanation": {
     "text": "[[am höchsten]] after the verb.",
@@ -163,21 +183,41 @@
     "text": "What I like eating best is couscous.",
     "source": "45d96267"
   },
+  "a2-14-superlative/support/5/explanation": {
+    "text": "An irregular superlative that does not follow the usual rule: [[gern → am liebsten]].",
+    "source": "dac6347c"
+  },
   "a2-14-superlative/support/6/prompt": {
     "text": "What is the superlative of [[nah]]?",
     "source": "8a700ae8"
+  },
+  "a2-14-superlative/support/6/explanation": {
+    "text": "An irregular superlative that does not follow the usual rule: [[nah → am nächsten]].",
+    "source": "9cd0aa95"
   },
   "a2-14-superlative/support/7/translation": {
     "text": "Who has the most points?",
     "source": "46537601"
   },
+  "a2-14-superlative/support/7/explanation": {
+    "text": "An irregular superlative that does not follow the usual rule: [[viel → am meisten]].",
+    "source": "7636ff4f"
+  },
   "a2-14-superlative/support/8/prompt": {
     "text": "Write the superlative of [[gut]] (with am)",
     "source": "9e7d0542"
   },
+  "a2-14-superlative/support/8/explanation": {
+    "text": "An irregular superlative that does not follow the usual rule: [[gut → besser → am besten]].",
+    "source": "ff126335"
+  },
   "a2-14-superlative/support/9/translation": {
     "text": "This hotel is the best.",
     "source": "2c55496e"
+  },
+  "a2-14-superlative/support/9/explanation": {
+    "text": "An irregular superlative that does not follow the usual rule: [[gut → am besten]].",
+    "source": "60419357"
   },
   "a2-14-superlative/support/10/explanation": {
     "text": "In the nominative: [[die größte Wüste]].",
@@ -207,9 +247,17 @@
     "text": "Complete: [[Das ist das ___ Haus im Dorf.]] (alt)",
     "source": "d92dd6cc"
   },
+  "a2-14-superlative/support/13/explanation": {
+    "text": "Before a noun: article + adjective + [[-st-]] + ending. [[das Haus]] is neuter, so [[-e]]: [[das älteste Haus]].",
+    "source": "9c661edd"
+  },
   "a2-14-superlative/support/14/translation": {
     "text": "Berlin is the biggest city in Germany.",
     "source": "3df4b73e"
+  },
+  "a2-14-superlative/support/14/explanation": {
+    "text": "Before a noun: article + adjective + [[-st-]] + ending. [[die Stadt]] is feminine, so [[-e]]: [[die größte Stadt]].",
+    "source": "400c1e6a"
   },
   "word/am meisten/meaning": {
     "text": "(the) most",

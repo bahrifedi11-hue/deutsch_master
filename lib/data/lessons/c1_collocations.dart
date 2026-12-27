@@ -92,7 +92,9 @@ const c1Collocations = Lesson(
       answer: 'scharfe',
       distractors: ['spitze', 'bittere'],
       optionsAreGerman: true,
-      explanation: '[[scharfe Kritik]] زوج ثابت.',
+      explanation:
+          '[[scharf]] (حادّ) تقوّي النقد مثل سكّين حادّ، و[[die Kritik]] '
+          'مؤنّث، فالنهاية [[-e]]: [[scharfe Kritik]].',
     ),
     WordOrderExercise(
       sentence: 'Viele hegen Zweifel an diesem Plan.',
@@ -152,7 +154,9 @@ const c1Collocations = Lesson(
       answer: 'eingefleischter',
       distractors: ['verfleischter', 'fleischiger'],
       topic: 'adjective',
-      explanation: 'الصفة الثابتة: [[eingefleischt]].',
+      explanation:
+          '[[eingefleischt]] من [[das Fleisch]]: العادة صارت جزءاً من جسمه، '
+          'أي مشجّع متحمّس لا يتغيّر. نستعملها مع [[Fan]] أو [[Junggeselle]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ زوج صحيح؟',
@@ -160,13 +164,17 @@ const c1Collocations = Lesson(
       distractors: ['blinde Hilfe', 'blinder Regen'],
       optionsAreGerman: true,
       topic: 'adjective',
-      explanation: '[[blindes Vertrauen]] زوج ثابت: ثقة عمياء.',
+      explanation:
+          '[[blind]] مع [[Vertrauen]] تعني «بلا تحقّق»، كمن لا يحتاج إلى أن '
+          'يرى: [[blindes Vertrauen]] = ثقة عمياء.',
     ),
     TypingExercise(
       prompt: 'أكمل بصفة تعني «لاذع»: [[Er übte ___ Kritik am Projekt.]]',
       answer: 'scharfe',
       topic: 'adjective',
-      explanation: '[[scharfe Kritik]] زوج ثابت.',
+      explanation:
+          '[[scharf]] (حادّ) تقوّي النقد مثل سكّين حادّ، و[[die Kritik]] '
+          'مؤنّث، فالنهاية [[-e]]: [[scharfe Kritik]].',
     ),
     FillBlankExercise(
       sentence: 'Die Polizei schöpfte ___, als sie das Licht sah.',
@@ -174,7 +182,9 @@ const c1Collocations = Lesson(
       answer: 'Verdacht',
       distractors: ['Zweifel', 'Kritik'],
       topic: 'verb',
-      explanation: '[[Verdacht schöpfen]] زوج ثابت.',
+      explanation:
+          '[[schöpfen]] تعني «يغرف» (الماء مثلاً)، ومع [[Verdacht]] تعني '
+          '«يبدأ يشكّ»: [[Verdacht schöpfen]].',
     ),
     FillBlankExercise(
       sentence: 'Bitte ___ dein Versprechen! Wir verlassen uns auf dich.',
@@ -214,7 +224,9 @@ const c1Collocations = Lesson(
       answer: 'tiefen',
       distractors: ['schweren Regen', 'hohen'],
       topic: 'intensity',
-      explanation: '[[tiefer Schlaf]] زوج ثابت.',
+      explanation:
+          'نصف النوم القويّ بـ[[tief]] (عميق)، لا بـ[[stark]]. وبعد [[in '
+          'einen]] تأخذ الصفة [[-en]]: [[in einen tiefen Schlaf]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ زوج صحيح للبرد الشديد؟',
@@ -251,7 +263,9 @@ const c1Collocations = Lesson(
       answer: 'machen',
       distractors: ['geben', 'stellen'],
       topic: 'learn',
-      explanation: 'الترجمة الحرفية قد تخدعنا: نحفظ الزوج كما هو.',
+      explanation:
+          'لكل اسم فعل يرافقه. الصورة شيء ننتجه، فنستعمل [[machen]]، أمّا '
+          '[[tun]] فللأفعال العامّة: [[ein Foto machen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة تبدو ترجمة حرفية خاطئة؟',

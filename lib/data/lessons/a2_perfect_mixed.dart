@@ -74,7 +74,9 @@ const a2PerfectMixed = Lesson(
       translation: 'هل عرفت ذلك؟ – لا، كان جديداً بالنسبة لي.',
       answer: 'gewusst',
       distractors: ['gewisst', 'geweißt'],
-      explanation: '[[wissen → gewusst]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر مثل الأفعال الشاذّة، والنهاية [[-t]] مثل '
+          'المنتظمة: [[wissen → gewusst]].',
     ),
     WordOrderExercise(
       sentence: 'Der Journalist hat über das Feuer berichtet.',
@@ -135,7 +137,9 @@ const a2PerfectMixed = Lesson(
       answer: 'genannt',
       distractors: ['genennt', 'genommen'],
       topic: 'mixed-verbs',
-      explanation: '[[nennen → genannt]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر مثل الأفعال الشاذّة، والنهاية [[-t]] مثل '
+          'المنتظمة: [[nennen → genannt]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما اسم المفعول من [[denken]]؟',
@@ -143,7 +147,9 @@ const a2PerfectMixed = Lesson(
       distractors: ['gedenkt', 'gedunken'],
       optionsAreGerman: true,
       topic: 'mixed-verbs',
-      explanation: 'مختلط: [[gedacht]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر مثل الأفعال الشاذّة، والنهاية [[-t]] مثل '
+          'المنتظمة: [[denken → gedacht]].',
     ),
     FillBlankExercise(
       sentence: 'Das habe ich nicht ___. Danke für die Information!',
@@ -151,19 +157,25 @@ const a2PerfectMixed = Lesson(
       answer: 'gewusst',
       distractors: ['gewissen', 'gewisst'],
       topic: 'mixed-verbs',
-      explanation: '[[wissen → gewusst]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر مثل الأفعال الشاذّة، والنهاية [[-t]] مثل '
+          'المنتظمة: [[wissen → gewusst]].',
     ),
     TypingExercise(
       prompt: 'اكتب اسم المفعول من [[kennen]]',
       answer: 'gekannt',
       topic: 'mixed-verbs',
-      explanation: 'مختلط: [[gekannt]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر مثل الأفعال الشاذّة، والنهاية [[-t]] مثل '
+          'المنتظمة: [[kennen → gekannt]].',
     ),
     WordOrderExercise(
       sentence: 'Der Postbote hat das Paket gebracht.',
       translation: 'ساعي البريد أحضر الطرد.',
       topic: 'mixed-verbs',
-      explanation: '[[hat … gebracht]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر والنهاية [[-t]]. واسم المفعول في آخر '
+          'الجملة: [[hat … gebracht]].',
     ),
     FillBlankExercise(
       sentence: 'Im Wald hat es ___. Die Feuerwehr ist gekommen.',
@@ -171,7 +183,9 @@ const a2PerfectMixed = Lesson(
       answer: 'gebrannt',
       distractors: ['gebrennt', 'gebrennen'],
       topic: 'mixed-verbs',
-      explanation: '[[brennen → gebrannt]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر مثل الأفعال الشاذّة، والنهاية [[-t]] مثل '
+          'المنتظمة: [[brennen → gebrannt]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ماذا يجمع الأفعال المختلطة؟',
@@ -195,7 +209,9 @@ const a2PerfectMixed = Lesson(
       distractors: ['geinformiert', 'informieret'],
       optionsAreGerman: true,
       topic: 'ieren-verbs',
-      explanation: '[[informieren → informiert]].',
+      explanation:
+          'أفعال [[-ieren]] لا تأخذ [[ge-]]، بل النهاية [[-t]] فقط: '
+          '[[informieren → informiert]].',
     ),
     FillBlankExercise(
       sentence: 'Viele Leute haben den Bericht ___.',
@@ -203,19 +219,25 @@ const a2PerfectMixed = Lesson(
       answer: 'kommentiert',
       distractors: ['gekommentiert', 'kommentieren'],
       topic: 'ieren-verbs',
-      explanation: '[[kommentieren → kommentiert]].',
+      explanation:
+          'أفعال [[-ieren]] لا تأخذ [[ge-]]، بل النهاية [[-t]] فقط: '
+          '[[kommentieren → kommentiert]].',
     ),
     TypingExercise(
       prompt: 'اكتب اسم المفعول من [[studieren]]',
       answer: 'studiert',
       topic: 'ieren-verbs',
-      explanation: '[[-ieren]]: [[studiert]].',
+      explanation:
+          'أفعال [[-ieren]] لا تأخذ [[ge-]]، بل النهاية [[-t]] فقط: '
+          '[[studieren → studiert]].',
     ),
     WordOrderExercise(
       sentence: 'Wir haben lange über die Serie diskutiert.',
       translation: 'تناقشنا طويلاً حول المسلسل.',
       topic: 'ieren-verbs',
-      explanation: '[[haben … diskutiert]].',
+      explanation:
+          'أفعال [[-ieren]] بلا [[ge-]]، واسم المفعول في آخر الجملة: [[haben '
+          '… diskutiert]].',
     ),
     FillBlankExercise(
       sentence: 'Die Zeitung hat uns gut ___.',
@@ -223,7 +245,9 @@ const a2PerfectMixed = Lesson(
       answer: 'informiert',
       distractors: ['geinformiert', 'informieren'],
       topic: 'ieren-verbs',
-      explanation: '[[informiert]].',
+      explanation:
+          'أفعال [[-ieren]] لا تأخذ [[ge-]]، بل النهاية [[-t]] فقط: '
+          '[[informieren → informiert]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما الفعل المساعد مع [[telefonieren]] في Perfekt؟',
@@ -231,7 +255,9 @@ const a2PerfectMixed = Lesson(
       distractors: ['sein', 'werden'],
       optionsAreGerman: true,
       topic: 'ieren-verbs',
-      explanation: '[[Ich habe telefoniert.]]',
+      explanation:
+          '[[telefonieren]] ليس حركة ولا تغيّر حال، فيأخذ [[haben]]: [[Ich '
+          'habe telefoniert.]]',
     ),
     FillBlankExercise(
       sentence: 'Der Mechaniker hat das Auto ___.',
@@ -239,7 +265,9 @@ const a2PerfectMixed = Lesson(
       answer: 'repariert',
       distractors: ['gerepariert', 'reparieren'],
       topic: 'ieren-verbs',
-      explanation: '[[reparieren → repariert]].',
+      explanation:
+          'أفعال [[-ieren]] لا تأخذ [[ge-]]، بل النهاية [[-t]] فقط: '
+          '[[reparieren → repariert]].',
     ),
   ],
   words: a2PerfectMixedWords,

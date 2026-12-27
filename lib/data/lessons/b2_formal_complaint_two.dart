@@ -99,7 +99,9 @@ const b2FormalComplaintTwo = Lesson(
       translation: 'أجد نفسي مضطرّاً إلى توكيل محامٍ.',
       answer: 'sehe',
       distractors: ['finde', 'mache'],
-      explanation: 'التعبير ثابت: [[sich gezwungen sehen]].',
+      explanation:
+          '[[sich gezwungen sehen]] تعني «يجد نفسه مضطرّاً». الفعل هو '
+          '[[sehen]] مع ضمير منعكس، وبعده [[zu]] + المصدر.',
     ),
     MultipleChoiceExercise(
       prompt: 'أي جملة موضوعية؟',
@@ -232,7 +234,9 @@ const b2FormalComplaintTwo = Lesson(
       prompt: 'أكمل بفعل: [[Ich ___ mich gezwungen, den Vertrag zu kündigen.]]',
       answer: 'sehe',
       topic: 'degree',
-      explanation: 'التعبير: [[sich gezwungen sehen]].',
+      explanation:
+          '[[sich gezwungen sehen]] تعني «يجد نفسه مضطرّاً». الفعل هو '
+          '[[sehen]] مع ضمير منعكس، وبعده [[zu]] + المصدر.',
     ),
     MultipleChoiceExercise(
       prompt: 'حوّل إلى أسلوب موضوعي:',

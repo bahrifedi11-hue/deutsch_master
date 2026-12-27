@@ -40,8 +40,8 @@
     "source": "065ced69"
   },
   "a1-23-imperative/sections/4/body": {
-    "text": "Fixed phrases for giving directions:",
-    "source": "e910f6ee"
+    "text": "We give directions with these sentences:",
+    "source": "1e858596"
   },
   "a1-23-imperative/sections/4/phrases/0/translation": {
     "text": "Go straight ahead.",
@@ -124,8 +124,8 @@
     "source": "c61e71b0"
   },
   "a1-23-imperative/exercises/4/explanation": {
-    "text": "[[neben]] = next to, and we learn [[neben der Post]] as a fixed phrase.",
-    "source": "45f68470"
+    "text": "The question [[Wo?]] (where?) → [[neben]] (next to) + Dativ. [[die Post]] is feminine, and [[die]] becomes [[der]]: [[neben der Post]].",
+    "source": "034b496a"
   },
   "a1-23-imperative/exercises/4/translation": {
     "text": "The bank is next to the post office.",
@@ -179,6 +179,10 @@
     "text": "Complete: [[___ Sie geradeaus!]] (Go)",
     "source": "b2cabd3e"
   },
+  "a1-23-imperative/support/3/explanation": {
+    "text": "The imperative with [[Sie]]: the infinitive first, then [[Sie]]: [[Gehen Sie geradeaus!]]",
+    "source": "16665dce"
+  },
   "a1-23-imperative/support/4/explanation": {
     "text": "[[entlang]] = along.",
     "source": "70d256fe"
@@ -227,9 +231,17 @@
     "text": "Write the imperative of [[kommen]] with [[du]]",
     "source": "4bed9e12"
   },
+  "a1-23-imperative/support/8/explanation": {
+    "text": "For the imperative with [[du]] we take the [[du]] form without [[-st]] and without the pronoun: [[du kommst]] → [[Komm!]].",
+    "source": "96c0150c"
+  },
   "a1-23-imperative/support/9/prompt": {
     "text": "Which imperative is correct?",
     "source": "112c4c88"
+  },
+  "a1-23-imperative/support/9/explanation": {
+    "text": "For the imperative with [[du]] we take the [[du]] form without [[-st]] and without the pronoun: [[du gibst]] → [[Gib!]].",
+    "source": "02e8811a"
   },
   "a1-23-imperative/support/10/explanation": {
     "text": "[[sein]] with [[ihr]]: [[Seid!]]",
@@ -266,6 +278,10 @@
   "a1-23-imperative/support/14/prompt": {
     "text": "Complete: [[Ruf mich morgen ___!]] (Call me)",
     "source": "478a42d8"
+  },
+  "a1-23-imperative/support/14/explanation": {
+    "text": "The verb separates in the imperative too: the stem first, the prefix at the end. [[anrufen]]: [[Ruf … an!]]",
+    "source": "92c05ef7"
   },
   "word/die Haltestelle/meaning": {
     "text": "the (bus) stop",

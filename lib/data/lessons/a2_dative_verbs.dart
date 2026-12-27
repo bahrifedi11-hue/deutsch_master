@@ -242,7 +242,9 @@ const a2DativeVerbs = Lesson(
       answer: 'mir',
       distractors: ['ich', 'mein'],
       topic: 'fehlen-leidtun',
-      explanation: '[[Es tut mir leid.]]',
+      explanation:
+          '[[leidtun]] يطلب Dativ للشخص، والفاعل هو [[es]]: [[Es tut mir '
+          'leid.]]',
     ),
   ],
   words: a2DativeVerbsWords,

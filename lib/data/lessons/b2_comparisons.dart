@@ -177,7 +177,9 @@ const b2Comparisons = Lesson(
           'etwas.]]',
       answer: 'nachdem',
       topic: 'jenachdem',
-      explanation: 'التعبير الثابت: [[je nachdem]].',
+      explanation:
+          '[[je nachdem]] تعني «حسب»: الاختيار يتوقّف على شيء. بعدها [[ob]] '
+          'أو أداة استفهام، والفعل في الآخر.',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى الجواب؟',

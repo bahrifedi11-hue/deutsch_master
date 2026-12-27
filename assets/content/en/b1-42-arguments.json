@@ -20,8 +20,8 @@
     "source": "64fcb000"
   },
   "b1-42-arguments/exercises/0/explanation": {
-    "text": "A fixed phrase in the Dativ: [[meiner Meinung nach]].",
-    "source": "3fc107fe"
+    "text": "Here [[nach]] comes after the noun and takes the Dativ. [[die Meinung]] is feminine, so [[meine]] → [[meiner]]: [[meiner Meinung nach]].",
+    "source": "d1ce6cff"
   },
   "b1-42-arguments/exercises/0/translation": {
     "text": "In my opinion that’s not a good idea.",
@@ -156,8 +156,8 @@
     "source": "49bf6642"
   },
   "b1-42-arguments/support/1/explanation": {
-    "text": "A fixed phrase: [[Ich bin der Ansicht, dass …]]",
-    "source": "af3a0323"
+    "text": "Here the opinion is [[sein]] + Genitiv: [[die Ansicht → der Ansicht]]. After [[dass]] the verb goes to the end: [[Ich bin der Ansicht, dass …]]",
+    "source": "9fc3210b"
   },
   "b1-42-arguments/support/1/prompt": {
     "text": "Which sentence is correct?",
@@ -200,8 +200,8 @@
     "source": "7db4d0ea"
   },
   "b1-42-arguments/support/2/explanation": {
-    "text": "A fixed phrase: [[meiner Meinung nach]].",
-    "source": "cae5edc1"
+    "text": "Here [[nach]] comes after the noun and takes the Dativ. [[die Meinung]] is feminine, so [[meine]] → [[meiner]]: [[meiner Meinung nach]].",
+    "source": "d1ce6cff"
   },
   "b1-42-arguments/support/2/prompt": {
     "text": "Complete: [[Meiner Meinung ___ ist das zu teuer.]]",
@@ -242,6 +242,10 @@
   "b1-42-arguments/support/7/prompt": {
     "text": "Complete: [[Einerseits regnet es oft, ___ ist alles grün.]]",
     "source": "6fb616e8"
+  },
+  "b1-42-arguments/support/7/explanation": {
+    "text": "[[einerseits]] gives the first side and [[andererseits]] the opposite side: [[einerseits … andererseits]].",
+    "source": "e70867e4"
   },
   "b1-42-arguments/support/8/explanation": {
     "text": "[[andererseits ist es teuer]]: the verb comes right after it.",

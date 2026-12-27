@@ -237,13 +237,17 @@ const a1Shopping = Lesson(
       sentence: 'Diese Jacke ist im Angebot.',
       translation: 'هذه السترة في التخفيض.',
       topic: 'dieser',
-      explanation: '[[die Jacke]] ← [[diese Jacke]].',
+      explanation:
+          '[[dieser]] تأخذ نهاية الأداة: [[die]] ← [[diese]]. [[die Jacke]] '
+          'مؤنّث: [[diese Jacke]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[___ Tisch ist neu.]] (هذا، مع [[der Tisch]])',
       answer: 'Dieser',
       topic: 'dieser',
-      explanation: '[[der]] ← [[dieser]].',
+      explanation:
+          'كلمة الإشارة تأخذ نهاية الأداة: [[der]] ← [[dieser]]، [[die]] ← '
+          '[[diese]]، [[das]] ← [[dieses]].',
     ),
   ],
   words: a1ShoppingWords,

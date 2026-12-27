@@ -140,7 +140,9 @@ const a2Health = Lesson(
       distractors: ['sollten', 'solltest'],
       optionsAreGerman: true,
       topic: 'forms',
-      explanation: '[[ihr solltet]].',
+      explanation:
+          'النصيحة بـ[[sollt-]] + النهاية. مع [[ihr]]: [[-et]] ← [[ihr '
+          'solltet]].',
     ),
     FillBlankExercise(
       sentence: 'Meine Mutter ___ weniger Kaffee trinken.',
@@ -154,13 +156,17 @@ const a2Health = Lesson(
       prompt: 'أكمل: [[Du ___ mehr Obst essen.]]',
       answer: 'solltest',
       topic: 'forms',
-      explanation: '[[du solltest]].',
+      explanation:
+          'النصيحة بـ[[sollt-]] + النهاية. مع [[du]]: [[-est]] ← [[du '
+          'solltest]].',
     ),
     WordOrderExercise(
       sentence: 'Wir sollten gesünder essen.',
       translation: 'علينا أن نأكل بشكل صحّي أكثر.',
       topic: 'forms',
-      explanation: '[[wir sollten]].',
+      explanation:
+          'النصيحة بـ[[sollt-]] + النهاية. مع [[wir]]: [[-en]] ← [[wir '
+          'sollten]].',
     ),
     FillBlankExercise(
       sentence: 'Herr Weber, Sie ___ Ihren Blutdruck messen.',

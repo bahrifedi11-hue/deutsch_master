@@ -241,7 +241,9 @@ const b2ConditionalClauses = Lesson(
       answer: 'denn',
       distractors: ['wenn', 'dass'],
       topic: 'denn',
-      explanation: 'تعبير ثابت: [[es sei denn]].',
+      explanation:
+          '[[es sei denn]] تعني «إلّا إذا»، وتذكر الاستثناء الوحيد. وبعد '
+          'الفاصلة جملة عادية والفعل في المكان الثاني: [[…, es regnet]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى هذه الجملة؟',
@@ -267,7 +269,9 @@ const b2ConditionalClauses = Lesson(
           'Feiertag.]]',
       answer: 'sei',
       topic: 'denn',
-      explanation: 'التعبير ثابت ولا يتغيّر: [[es sei denn]].',
+      explanation:
+          '[[sei]] هنا Konjunktiv I من [[sein]] مع [[es]]، والمعنى «إلّا إذا '
+          'كان»: [[es sei denn]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أين يأتي الفعل بعد [[es sei denn,]]؟',

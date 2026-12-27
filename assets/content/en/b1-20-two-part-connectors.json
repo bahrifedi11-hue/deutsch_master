@@ -20,8 +20,8 @@
     "source": "141b3ad7"
   },
   "b1-20-two-part-connectors/exercises/0/explanation": {
-    "text": "The two-part connector is [[weder … noch]].",
-    "source": "be1ee5dc"
+    "text": "The first part negates one thing and the second part another: [[weder … noch]], without [[nicht]].",
+    "source": "bd81ebcc"
   },
   "b1-20-two-part-connectors/exercises/0/translation": {
     "text": "He speaks neither English nor French.",
@@ -195,9 +195,13 @@
     "text": "Complete: [[Sie hat nicht nur Talent, ___ auch Geduld.]]",
     "source": "4d6e439b"
   },
+  "b1-20-two-part-connectors/support/2/explanation": {
+    "text": "“Not only … but also”: after [[nicht nur]] always comes [[sondern auch]]: [[nicht nur …, sondern auch]].",
+    "source": "9a2bb166"
+  },
   "b1-20-two-part-connectors/support/3/explanation": {
-    "text": "The full connector: [[nicht nur … sondern auch]].",
-    "source": "929c6693"
+    "text": "“Not only … but also”: after [[nicht nur]] always comes [[sondern auch]]: [[nicht nur … sondern auch]].",
+    "source": "4a7640be"
   },
   "b1-20-two-part-connectors/support/3/translation": {
     "text": "He works not only during the day but also at night.",
@@ -238,6 +242,10 @@
   "b1-20-two-part-connectors/support/8/prompt": {
     "text": "Complete: [[Das ist weder gut ___ schlecht.]]",
     "source": "5d06ba0f"
+  },
+  "b1-20-two-part-connectors/support/8/explanation": {
+    "text": "The first part negates one thing and the second part another: [[weder … noch]], without [[nicht]].",
+    "source": "bd81ebcc"
   },
   "b1-20-two-part-connectors/support/9/explanation": {
     "text": "[[weder]] before the first word and [[noch]] before the second.",

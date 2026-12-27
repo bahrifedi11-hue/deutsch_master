@@ -98,7 +98,9 @@ const c1CultureComparison = Lesson(
       translation: 'حسب تجربتي كثيرون متحفّظون في البداية.',
       answer: 'nach',
       distractors: ['mit', 'aus'],
-      explanation: 'العبارة الثابتة: [[meiner Erfahrung nach]].',
+      explanation:
+          '[[nach]] بمعنى «حسب» تأتي هنا بعد الاسم وتطلب Dativ: [[meine '
+          'Erfahrung → meiner Erfahrung nach]].',
     ),
     WordOrderExercise(
       sentence: 'Das lässt sich leider nicht verallgemeinern.',

@@ -151,7 +151,9 @@ const a2Future = Lesson(
       prompt: 'أكمل: [[Ich ___ mehr Deutsch sprechen.]] (werden)',
       answer: 'werde',
       topic: 'forms',
-      explanation: '[[ich werde]].',
+      explanation:
+          'المستقبل = [[werden]] مصرَّفاً + المصدر في الآخر. مع [[ich]] '
+          'النهاية [[-e]]: [[ich werde]].',
     ),
     WordOrderExercise(
       sentence: 'Er wird wohl noch im Büro sein.',

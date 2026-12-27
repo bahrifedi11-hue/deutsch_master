@@ -241,7 +241,9 @@ const b1VerbsPrepDat = Lesson(
       distractors: ['Akkusativ', 'Genitiv'],
       optionsAreGerman: true,
       topic: 'acc-or-dat',
-      explanation: '[[warnen vor dem Hund]]، [[sich fürchten vor dem Hund]].',
+      explanation:
+          '[[vor]] مع هذه الأفعال لا يدلّ على اتّجاه، فيأتي بعده Dativ: '
+          '[[warnen vor dem Hund]]، [[sich fürchten vor dem Hund]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Ich nehme an ___ Kurs teil.]] (ein)',

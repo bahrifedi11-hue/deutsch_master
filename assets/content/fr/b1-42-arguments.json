@@ -20,8 +20,8 @@
     "source": "64fcb000"
   },
   "b1-42-arguments/exercises/0/explanation": {
-    "text": "Une expression fixe au Dativ : [[meiner Meinung nach]].",
-    "source": "3fc107fe"
+    "text": "Ici, [[nach]] se place après le nom et demande le Dativ. [[die Meinung]] est féminin, donc [[meine]] → [[meiner]] : [[meiner Meinung nach]].",
+    "source": "d1ce6cff"
   },
   "b1-42-arguments/exercises/0/translation": {
     "text": "À mon avis, ce n’est pas une bonne idée.",
@@ -156,8 +156,8 @@
     "source": "49bf6642"
   },
   "b1-42-arguments/support/1/explanation": {
-    "text": "Une formule fixe : [[Ich bin der Ansicht, dass …]]",
-    "source": "af3a0323"
+    "text": "L’opinion s’exprime ici avec [[sein]] + Genitiv : [[die Ansicht → der Ansicht]]. Après [[dass]], le verbe va à la fin : [[Ich bin der Ansicht, dass …]]",
+    "source": "9fc3210b"
   },
   "b1-42-arguments/support/1/prompt": {
     "text": "Quelle phrase est correcte ?",
@@ -200,8 +200,8 @@
     "source": "7db4d0ea"
   },
   "b1-42-arguments/support/2/explanation": {
-    "text": "Une expression fixe : [[meiner Meinung nach]].",
-    "source": "cae5edc1"
+    "text": "Ici, [[nach]] se place après le nom et demande le Dativ. [[die Meinung]] est féminin, donc [[meine]] → [[meiner]] : [[meiner Meinung nach]].",
+    "source": "d1ce6cff"
   },
   "b1-42-arguments/support/2/prompt": {
     "text": "Complète : [[Meiner Meinung ___ ist das zu teuer.]]",
@@ -242,6 +242,10 @@
   "b1-42-arguments/support/7/prompt": {
     "text": "Complète : [[Einerseits regnet es oft, ___ ist alles grün.]]",
     "source": "6fb616e8"
+  },
+  "b1-42-arguments/support/7/explanation": {
+    "text": "[[einerseits]] introduit le premier côté et [[andererseits]] le côté opposé : [[einerseits … andererseits]].",
+    "source": "e70867e4"
   },
   "b1-42-arguments/support/8/explanation": {
     "text": "[[andererseits ist es teuer]] : le verbe vient juste après.",

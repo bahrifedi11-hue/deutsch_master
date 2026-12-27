@@ -93,7 +93,9 @@ const a1Hobbies = Lesson(
       translation: 'هل ترغب في الذهاب إلى المسرح؟',
       answer: 'Lust',
       distractors: ['Zeit', 'gern'],
-      explanation: 'عبارة جاهزة: [[Hast du Lust auf …?]]',
+      explanation:
+          '[[Lust haben auf]] + Akkusativ = يرغب في شيء. الاسم هو [[Lust]]، '
+          'والحرف معه [[auf]]: [[Hast du Lust auf …?]]',
     ),
   ],
   quiz: [
@@ -214,7 +216,9 @@ const a1Hobbies = Lesson(
       answer: 'mit',
       distractors: ['an', 'zu'],
       topic: 'invite',
-      explanation: '[[mitkommen]]: [[Kommst du mit?]]',
+      explanation:
+          '[[mitkommen]] فعل منفصل: الجذر في مكان الفعل، والسابقة في آخر '
+          'الجملة: [[Kommst du mit?]].',
     ),
     MultipleChoiceExercise(
       prompt: 'تقبل الدعوة بسرور. ماذا تقول؟',
@@ -228,7 +232,9 @@ const a1Hobbies = Lesson(
       sentence: 'Hast du Lust auf ein Spiel?',
       translation: 'هل ترغب في لعبة؟',
       topic: 'invite',
-      explanation: '[[Hast du Lust auf …?]]',
+      explanation:
+          'سؤال بنعم أو لا: الفعل [[Hast]] أولاً ثم [[du]]. ومع [[Lust]] '
+          'نستعمل [[auf]]: [[Hast du Lust auf …?]]',
     ),
     FillBlankExercise(
       sentence: '___ wir am Sonntag joggen?',

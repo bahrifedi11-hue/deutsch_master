@@ -177,7 +177,9 @@ const a2Weil = Lesson(
       sentence: 'Ich bin gestresst, weil ich viel arbeite.',
       translation: 'أنا تحت الضغط لأنّي أعمل كثيراً.',
       topic: 'weil-order',
-      explanation: '[[weil ich viel arbeite]].',
+      explanation:
+          'بعد [[weil]] جملة فرعية، فيذهب الفعل المصرَّف إلى آخرها: [[weil '
+          'ich viel arbeite]].',
     ),
     FillBlankExercise(
       sentence: 'Weil ich Hunger habe, ___ ich ein Brot.',
@@ -198,7 +200,9 @@ const a2Weil = Lesson(
       ],
       optionsAreGerman: true,
       topic: 'weil-order',
-      explanation: '[[weil sie traurig ist]].',
+      explanation:
+          'بعد [[weil]] جملة فرعية، فيذهب الفعل المصرَّف إلى آخرها: [[weil '
+          'sie traurig ist]].',
     ),
     // ── weil أم denn أم deshalb ──
     FillBlankExercise(
@@ -234,7 +238,9 @@ const a2Weil = Lesson(
       sentence: 'Er ist krank, deshalb kommt er nicht.',
       translation: 'هو مريض، لذلك لا يأتي.',
       topic: 'weil-denn-deshalb',
-      explanation: '[[deshalb kommt er]].',
+      explanation:
+          '[[deshalb]] في المكان الأول، فيأتي الفعل بعدها مباشرة ثم الفاعل: '
+          '[[deshalb kommt er]].',
     ),
     FillBlankExercise(
       sentence: 'Sie ist stolz, ___ ihr Sohn hat gewonnen.',
@@ -261,7 +267,9 @@ const a2Weil = Lesson(
       answer: 'deshalb',
       distractors: ['weil', 'denn'],
       topic: 'weil-denn-deshalb',
-      explanation: '[[deshalb feiern wir]].',
+      explanation:
+          'الاحتفال نتيجة الفوز: [[deshalb]]. وبعدها الفعل مباشرة ثم الفاعل: '
+          '[[deshalb feiern wir]].',
     ),
   ],
   words: a2WeilWords,

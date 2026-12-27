@@ -139,6 +139,10 @@
     "text": "We have cleaned the bathroom.",
     "source": "4d953f1a"
   },
+  "a1-32-perfect-regular/support/0/explanation": {
+    "text": "The perfect = the right form of [[haben]] + the participle at the end. With [[wir]]: [[wir haben]].",
+    "source": "a4097e5e"
+  },
   "a1-32-perfect-regular/support/1/explanation": {
     "text": "[[ihr habt]], and in a question [[Habt]] comes first.",
     "source": "d478c651"
@@ -167,9 +171,17 @@
     "text": "Complete: [[Du ___ gespült.]]",
     "source": "9098e693"
   },
+  "a1-32-perfect-regular/support/4/explanation": {
+    "text": "The perfect = the right form of [[haben]] + the participle at the end. With [[du]]: [[du hast]].",
+    "source": "dae895de"
+  },
   "a1-32-perfect-regular/support/5/prompt": {
     "text": "What is the past participle of [[putzen]]?",
     "source": "108e68e7"
+  },
+  "a1-32-perfect-regular/support/5/explanation": {
+    "text": "Regular verb: [[ge-]] + stem + [[-t]] → [[ge-putz-t]].",
+    "source": "2d3cdda0"
   },
   "a1-32-perfect-regular/support/6/explanation": {
     "text": "The stem ends in [[t]], so we add [[-et]]: [[gearbeitet]].",
@@ -183,9 +195,17 @@
     "text": "Write the past participle of [[kaufen]]",
     "source": "520ad37c"
   },
+  "a1-32-perfect-regular/support/7/explanation": {
+    "text": "Regular verb: [[ge-]] + stem + [[-t]] → [[ge-kauf-t]].",
+    "source": "52c9943a"
+  },
   "a1-32-perfect-regular/support/8/translation": {
     "text": "Have you ironed the laundry?",
     "source": "99ba3ed8"
+  },
+  "a1-32-perfect-regular/support/8/explanation": {
+    "text": "Regular verb: [[ge-]] + stem + [[-t]] → [[ge-bügel-t]].",
+    "source": "9d615962"
   },
   "a1-32-perfect-regular/support/9/explanation": {
     "text": "[[gießen]] is irregular: [[gegossen]]. Most verbs are regular with [[-t]].",
@@ -212,8 +232,8 @@
     "source": "41dfb571"
   },
   "a1-32-perfect-regular/support/12/explanation": {
-    "text": "Separable: [[auf-ge-räumt]].",
-    "source": "160b1b2d"
+    "text": "The verb is separable, so [[ge]] goes between the prefix and the stem: [[auf-ge-räum-t]].",
+    "source": "7b699b54"
   },
   "a1-32-perfect-regular/support/12/translation": {
     "text": "He has tidied up his room.",
@@ -222,6 +242,10 @@
   "a1-32-perfect-regular/support/13/prompt": {
     "text": "Write the past participle of [[reparieren]]",
     "source": "d9152687"
+  },
+  "a1-32-perfect-regular/support/13/explanation": {
+    "text": "Verbs in [[-ieren]] take no [[ge-]], only the ending [[-t]]: [[reparieren → repariert]].",
+    "source": "13ede1e8"
   },
   "a1-32-perfect-regular/support/14/explanation": {
     "text": "[[weg-ge-bracht]] at the end.",

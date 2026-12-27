@@ -74,7 +74,9 @@ const b1TwoPartConnectors = Lesson(
       translation: 'لا يتكلّم الإنجليزية ولا الفرنسية.',
       answer: 'noch',
       distractors: ['oder', 'auch'],
-      explanation: 'الرابط الثنائي هو [[weder … noch]].',
+      explanation:
+          'الجزء الأول ينفي شيئاً، والجزء الثاني ينفي شيئاً آخر: [[weder … '
+          'noch]]، ولا نضيف [[nicht]].',
     ),
     FillBlankExercise(
       sentence: 'Wir fahren ___ mit dem Bus oder mit dem Zug.',
@@ -164,7 +166,9 @@ const b1TwoPartConnectors = Lesson(
       prompt: 'أكمل: [[Sie hat nicht nur Talent, ___ auch Geduld.]]',
       answer: 'sondern',
       topic: 'both',
-      explanation: '[[nicht nur …, sondern auch]].',
+      explanation:
+          '«ليس فقط … بل أيضاً»: بعد [[nicht nur]] يأتي دائماً [[sondern '
+          'auch]]: [[nicht nur …, sondern auch]].',
     ),
     FillBlankExercise(
       sentence: 'Er arbeitet nicht ___ am Tag, sondern auch in der Nacht.',
@@ -172,7 +176,9 @@ const b1TwoPartConnectors = Lesson(
       answer: 'nur',
       distractors: ['weder', 'zwar'],
       topic: 'both',
-      explanation: 'الرابط الكامل: [[nicht nur … sondern auch]].',
+      explanation:
+          '«ليس فقط … بل أيضاً»: بعد [[nicht nur]] يأتي دائماً [[sondern '
+          'auch]]: [[nicht nur … sondern auch]].',
     ),
     WordOrderExercise(
       sentence: 'Sie spricht sowohl Deutsch als auch Arabisch.',
@@ -212,7 +218,9 @@ const b1TwoPartConnectors = Lesson(
       prompt: 'أكمل: [[Das ist weder gut ___ schlecht.]]',
       answer: 'noch',
       topic: 'neither-either',
-      explanation: '[[weder … noch]].',
+      explanation:
+          'الجزء الأول ينفي شيئاً، والجزء الثاني ينفي شيئاً آخر: [[weder … '
+          'noch]]، ولا نضيف [[nicht]].',
     ),
     WordOrderExercise(
       sentence: 'Er trinkt weder Kaffee noch Tee.',

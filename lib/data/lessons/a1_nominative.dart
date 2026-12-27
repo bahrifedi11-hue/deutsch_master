@@ -159,7 +159,9 @@ const a1Nominative = Lesson(
       distractors: ['sie', 'es'],
       optionsAreGerman: true,
       topic: 'pronoun',
-      explanation: '[[der]] ← [[er]]، و[[die]] ← [[sie]]، و[[das]] ← [[es]].',
+      explanation:
+          'الضمير يتبع أداة الاسم، حتى للأشياء: [[der]] ← [[er]]، و[[die]] ← '
+          '[[sie]]، و[[das]] ← [[es]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما الضمير المناسب لـ[[die Uhr]]؟',
@@ -173,7 +175,9 @@ const a1Nominative = Lesson(
       prompt: 'اكتب الضمير: [[Das Radio ist laut. ___ ist neu.]]',
       answer: 'es',
       topic: 'pronoun',
-      explanation: '[[das Radio]] ← [[es]].',
+      explanation:
+          'الضمير يتبع أداة الاسم: [[das]] ← [[es]]. [[das Radio]] محايد، إذن '
+          '[[es]].',
     ),
     // ── الصفة بعد sein ──
     FillBlankExercise(

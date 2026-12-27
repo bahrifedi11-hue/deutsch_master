@@ -159,7 +159,9 @@ const a2Wenn = Lesson(
       answer: 'hast',
       distractors: ['hat', 'habe'],
       topic: 'wenn-order',
-      explanation: '[[wenn du einen Job hast]].',
+      explanation:
+          'بعد [[wenn]] جملة فرعية، فيذهب الفعل المصرَّف إلى آخرها: [[wenn du '
+          'einen Job hast]].',
     ),
     TypingExercise(
       prompt:
@@ -216,7 +218,9 @@ const a2Wenn = Lesson(
       answer: 'musst',
       distractors: ['du musst', 'müssen'],
       topic: 'main-clause',
-      explanation: '[[…, musst du sparen]].',
+      explanation:
+          'جملة [[wenn]] كلّها في المكان الأول، فتبدأ الجملة الرئيسية بالفعل '
+          'بعد الفاصلة: [[…, musst du sparen]].',
     ),
     TypingExercise(
       prompt:
@@ -230,7 +234,9 @@ const a2Wenn = Lesson(
       sentence: 'Wenn ich Geld abhebe, nehme ich die Quittung mit.',
       translation: 'عندما أسحب المال آخذ الإيصال معي.',
       topic: 'main-clause',
-      explanation: '[[…, nehme ich … mit]].',
+      explanation:
+          'جملة [[wenn]] كلّها في المكان الأول، فتبدأ الجملة الرئيسية بالفعل '
+          'بعد الفاصلة: [[…, nehme ich … mit]].',
     ),
     FillBlankExercise(
       sentence: 'Falls Sie Hilfe brauchen, ___ Sie bitte die Hotline an.',
@@ -238,7 +244,9 @@ const a2Wenn = Lesson(
       answer: 'rufen',
       distractors: ['Sie rufen', 'ruft'],
       topic: 'main-clause',
-      explanation: '[[…, rufen Sie … an]].',
+      explanation:
+          'جملة [[falls]] كلّها في المكان الأول، فتبدأ الجملة الرئيسية بالفعل '
+          'بعد الفاصلة: [[…, rufen Sie … an]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أكمل: [[Wenn das Wetter schön ist, ___]]',
@@ -254,7 +262,9 @@ const a2Wenn = Lesson(
       answer: 'gehe',
       distractors: ['ich gehe', 'geht'],
       topic: 'main-clause',
-      explanation: '[[…, gehe ich]].',
+      explanation:
+          'جملة [[wenn]] كلّها في المكان الأول، فتبدأ الجملة الرئيسية بالفعل '
+          'بعد الفاصلة: [[…, gehe ich]].',
     ),
   ],
   words: a2WennWords,

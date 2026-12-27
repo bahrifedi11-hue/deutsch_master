@@ -79,6 +79,10 @@
     "text": "J’achète seulement des légumes frais.",
     "source": "c7d3ca27"
   },
+  "a2-17-adjective-no-article/exercises/2/explanation": {
+    "text": "Sans article, l’adjectif prend la terminaison de l’article : [[das Gemüse]] → [[-es]] : [[frisches Gemüse]].",
+    "source": "abb130ee"
+  },
   "a2-17-adjective-no-article/exercises/3/explanation": {
     "text": "Le pluriel sans article : [[alte Bücher]].",
     "source": "412536ab"
@@ -124,8 +128,8 @@
     "source": "5a54bf10"
   },
   "a2-17-adjective-no-article/support/1/explanation": {
-    "text": "[[guter Wein]], [[frische Milch]], [[neues Sofa]].",
-    "source": "e289bb43"
+    "text": "Sans article, on ne voit pas le genre, donc l’adjectif prend la terminaison de [[der/die/das]] : [[guter Wein]], [[frische Milch]], [[neues Sofa]].",
+    "source": "5e75c4b1"
   },
   "a2-17-adjective-no-article/support/1/prompt": {
     "text": "D’où vient la terminaison de l’adjectif sans article ?",
@@ -146,6 +150,10 @@
   "a2-17-adjective-no-article/support/2/translation": {
     "text": "Nous vendons des vêtements d’occasion pour enfants.",
     "source": "72ffd889"
+  },
+  "a2-17-adjective-no-article/support/2/explanation": {
+    "text": "Sans article, l’adjectif prend la terminaison de l’article : [[die Kleidung]] → [[-e]] : [[gebrauchte Kleidung]].",
+    "source": "25bc0f58"
   },
   "a2-17-adjective-no-article/support/3/explanation": {
     "text": "L’accusatif masculin ([[den]]) : [[starken Kaffee]].",
@@ -174,6 +182,10 @@
   "a2-17-adjective-no-article/support/6/prompt": {
     "text": "Complète : [[___ Brot ist gesund.]]",
     "source": "f21ba227"
+  },
+  "a2-17-adjective-no-article/support/6/explanation": {
+    "text": "Sans article, l’adjectif prend la terminaison de l’article : [[das Brot]] → [[-es]] : [[frisches Brot]].",
+    "source": "e855d718"
   },
   "a2-17-adjective-no-article/support/7/explanation": {
     "text": "[[der Garten]] au datif, sans article : [[-em]].",

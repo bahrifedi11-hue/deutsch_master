@@ -10,7 +10,11 @@ const b2Challenges = <Map<String, List<String>>>[
       'die Zuwiderhandlung',
       'die Anweisung',
     ],
-    'b2-05-conditional-clauses/support/4': ['trotzdem'],
+    'b2-05-conditional-clauses/support/4': [
+      'trotzdem',
+      'deshalb',
+      'es sei denn',
+    ],
     'b2-08-lassen-sich/support/4': ['hörend'],
     'b2-10-receive-passive/support/6': ['Des'],
     'b2-13-reported-questions/word/die Teamfähigkeit/translate': [
@@ -417,7 +421,7 @@ const b2Challenges = <Map<String, List<String>>>[
   },
   // b2-battle-17 · الربع 4
   {
-    'b2-50-idioms/support/4': ['heiße'],
+    'b2-50-idioms/support/4': ['warme', 'heiße', 'volle'],
     'b2-50-idioms/word/den Kopf in den Sand stecken/meaning': [
       'die Nase voll haben',
       'kalte Füße bekommen',
@@ -487,7 +491,7 @@ const b2Challenges = <Map<String, List<String>>>[
       'schlussfolgern',
       'einwenden',
     ],
-    'b2-53-formal-complaint-two/support/14': ['Ihrer'],
+    'b2-53-formal-complaint-two/support/14': ['Ihren', 'Ihrer', 'Ihr'],
     'b2-44-concessive-conditional/exercises/1': ['aber'],
   },
   // b2-battle-20 · الربع 4
@@ -502,7 +506,7 @@ const b2Challenges = <Map<String, List<String>>>[
     'b2-45-modal-clauses/support/5': ['obwohl man langsam isst'],
     'b2-45-modal-clauses/support/4': ['anstatt'],
     'b2-55-register-summary/exercises/1': ['erklärt'],
-    'b2-53-formal-complaint-two/support/13': ['Ihr'],
+    'b2-53-formal-complaint-two/support/13': ['Ihnen', 'Ihr', 'Ihre'],
     'b2-48-adjective-suffixes-two/exercises/1': ['zuckervoll'],
     'b2-54-presentations/word/der Vortrag/plural': [
       'die Vortragen',

@@ -87,6 +87,10 @@
     "text": "Can you tell me what time it is?",
     "source": "b922e922"
   },
+  "a2-21-indirect-questions/exercises/3/explanation": {
+    "text": "In an indirect question the conjugated verb goes to the end: [[wie spät es ist]].",
+    "source": "9a7af1db"
+  },
   "a2-21-indirect-questions/exercises/4/explanation": {
     "text": "There is no question word, so it is [[ob]].",
     "source": "f54423f5"
@@ -143,17 +147,33 @@
     "text": "Do you know why the hotline is busy?",
     "source": "60f511d7"
   },
+  "a2-21-indirect-questions/support/2/explanation": {
+    "text": "In an indirect question the conjugated verb goes to the end: [[warum die Hotline besetzt ist]].",
+    "source": "e675629e"
+  },
   "a2-21-indirect-questions/support/3/prompt": {
     "text": "Complete with the verb: [[Ich frage, wann der Techniker ___.]] (kommen)",
     "source": "d57582b3"
+  },
+  "a2-21-indirect-questions/support/3/explanation": {
+    "text": "In an indirect question the conjugated verb goes to the end: [[wann der Techniker kommt]].",
+    "source": "f4d3984e"
   },
   "a2-21-indirect-questions/support/4/translation": {
     "text": "I don’t know where my key is.",
     "source": "d7f2348e"
   },
+  "a2-21-indirect-questions/support/4/explanation": {
+    "text": "In an indirect question the conjugated verb goes to the end: [[wo mein Schlüssel ist]].",
+    "source": "b6903ec9"
+  },
   "a2-21-indirect-questions/support/5/translation": {
     "text": "Please tell me how I get to the station.",
     "source": "3523c74e"
+  },
+  "a2-21-indirect-questions/support/5/explanation": {
+    "text": "In an indirect question the conjugated verb goes to the end: [[wie ich … komme]].",
+    "source": "b4ca98a4"
   },
   "a2-21-indirect-questions/support/6/explanation": {
     "text": "[[was das kostet]]: the verb at the end.",
@@ -191,6 +211,10 @@
     "text": "I’m asking whether my parcel is already there.",
     "source": "6c43139d"
   },
+  "a2-21-indirect-questions/support/9/explanation": {
+    "text": "A question without a question word (yes or no) becomes [[ob]], with the verb at the end: [[ob mein Paket schon da ist]].",
+    "source": "feaea2c0"
+  },
   "a2-21-indirect-questions/support/10/explanation": {
     "text": "[[Darf ich hier parken?]] is a yes/no question: [[ob]].",
     "source": "d75d9f3b"
@@ -202,6 +226,10 @@
   "a2-21-indirect-questions/support/11/translation": {
     "text": "I don’t know whether I have time tomorrow.",
     "source": "d8a2e7df"
+  },
+  "a2-21-indirect-questions/support/11/explanation": {
+    "text": "A question without a question word (yes or no) becomes [[ob]], with the verb at the end: [[ob ich … habe]].",
+    "source": "dcc84e64"
   },
   "a2-21-indirect-questions/support/12/explanation": {
     "text": "The separable verb is one word at the end: [[stattfindet]].",
@@ -215,9 +243,17 @@
     "text": "Complete: [[Ich bin nicht sicher, ___]]",
     "source": "3a699beb"
   },
+  "a2-21-indirect-questions/support/13/explanation": {
+    "text": "A question without a question word (yes or no) becomes [[ob]], with the verb at the end: [[ob das stimmt]].",
+    "source": "bf18301e"
+  },
   "a2-21-indirect-questions/support/14/translation": {
     "text": "He would like to know whether you are coming along.",
     "source": "72186512"
+  },
+  "a2-21-indirect-questions/support/14/explanation": {
+    "text": "A question without a question word (yes or no) becomes [[ob]], with the verb at the end: [[ob du mitkommst]].",
+    "source": "7f03f3fc"
   },
   "word/ob/meaning": {
     "text": "whether, if (in indirect questions)",

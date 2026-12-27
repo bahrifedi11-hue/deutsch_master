@@ -93,7 +93,7 @@ const a1Challenges = <Map<String, List<String>>>[
       'die Jacke',
       'der Stiefel',
     ],
-    'a1-05-questions/support/13': ['heißen'],
+    'a1-05-questions/support/13': ['buchstabiere', 'buchstabiert', 'bedeuten'],
   },
   // a1-battle-05 · الربع 1
   {
@@ -166,7 +166,7 @@ const a1Challenges = <Map<String, List<String>>>[
       'die Eingangs',
     ],
     'a1-11-negation/support/5': ['nichts'],
-    'a1-14-separable-verbs/support/12': ['erklärst'],
+    'a1-14-separable-verbs/support/12': ['erklären', 'erklärst', 'erkläre'],
     'a1-17-modal-verbs-2/support/4': ['darfst'],
     'a1-11-negation/support/7': ['keine'],
   },
@@ -180,7 +180,7 @@ const a1Challenges = <Map<String, List<String>>>[
       'die Partyen',
     ],
     'a1-10-accusative-pronouns/support/5': ['ihr'],
-    'a1-12-possessives/support/1': ['euren'],
+    'a1-12-possessives/support/1': ['eure', 'euren', 'eurer'],
     'a1-13-time/word/die Stunde/translate': [
       'die Sekunde',
       'die Verspätung',
@@ -191,7 +191,7 @@ const a1Challenges = <Map<String, List<String>>>[
       'der Wetterbericht',
       'der Grad',
     ],
-    'a1-12-possessives/support/2': ['Ihr'],
+    'a1-12-possessives/support/2': ['deine', 'Ihr', 'Ihren'],
     'a1-18-weather/exercises/0': ['ihr'],
     'a1-15-appointments/support/12': ['beginnen'],
   },
@@ -289,7 +289,7 @@ const a1Challenges = <Map<String, List<String>>>[
       'die Kreuzung',
       'der Stadtplan',
     ],
-    'a1-23-imperative/support/11': ['zu'],
+    'a1-23-imperative/support/11': ['an', 'vor', 'mit'],
   },
   // a1-battle-13 · الربع 3
   {
@@ -450,7 +450,7 @@ const a1Challenges = <Map<String, List<String>>>[
       'das Neujahr',
       'die Überraschung',
     ],
-    'a1-35-past-sein-haben/support/12': ['für'],
+    'a1-35-past-sein-haben/support/12': ['vor', 'für', 'am'],
     'a1-30-celebrations/support/5': ['schenke'],
     'a1-28-hobbies/word/das Theater/meaning': [
       'die Ausstellung',
@@ -459,8 +459,8 @@ const a1Challenges = <Map<String, List<String>>>[
     ],
     'a1-30-celebrations/exercises/2': ['schenkst'],
     'a1-28-hobbies/support/7': ['gehst'],
-    'a1-33-perfect-irregular/support/13': ['Bald'],
-    'a1-31-travel/support/10': ['auf das'],
+    'a1-33-perfect-irregular/support/13': ['Morgen', 'Bald', 'Übermorgen'],
+    'a1-31-travel/support/10': ['auf das', 'in den', 'in das'],
   },
   // a1-battle-20 · الربع 4
   {

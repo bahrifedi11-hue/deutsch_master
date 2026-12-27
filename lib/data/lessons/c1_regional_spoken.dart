@@ -248,7 +248,9 @@ const c1RegionalSpoken = Lesson(
       distractors: ['Das ist kein Problem.', 'Das sind Probleme.'],
       optionsAreGerman: true,
       topic: 'short',
-      explanation: '[[is = ist]] و[[\'n = ein]].',
+      explanation:
+          'في الكلام السريع تسقط الحروف الضعيفة في الأول أو الآخر: [[is = '
+          'ist]] و[[\'n = ein]].',
     ),
     FillBlankExercise(
       sentence: 'Schriftlich: Ich bleibe, weil es mir hier ___.',

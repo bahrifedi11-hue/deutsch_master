@@ -82,7 +82,8 @@ const b1VerbsPrepAcc = Lesson(
       answer: 'um',
       distractors: ['für', 'auf'],
       optionsAreGerman: true,
-      explanation: 'الفعل مع حرفه الثابت: [[sich kümmern um]].',
+      explanation:
+          'مع كل فعل حرف جرّ خاصّ به، وهنا: [[sich kümmern um]] + Akkusativ.',
     ),
     WordOrderExercise(
       sentence: 'Sie wartet seit einer Stunde auf ihren Mann.',

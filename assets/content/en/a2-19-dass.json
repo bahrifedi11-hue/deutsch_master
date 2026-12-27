@@ -124,8 +124,8 @@
     "source": "f1618e48"
   },
   "a2-19-dass/support/1/explanation": {
-    "text": "[[Ich glaube, dass …]], [[Ich finde, dass …]].",
-    "source": "d8d38737"
+    "text": "[[dass]] follows verbs of opinion and knowing, because the clause after it is what we think: [[Ich glaube, dass …]], [[Ich finde, dass …]].",
+    "source": "daa91505"
   },
   "a2-19-dass/support/1/prompt": {
     "text": "Which verbs do we often use [[dass]] after?",
@@ -163,6 +163,10 @@
     "text": "I think that he is coming tomorrow.",
     "source": "72152dc2"
   },
+  "a2-19-dass/support/4/explanation": {
+    "text": "After [[dass]] comes a subordinate clause, so the conjugated verb goes to the end: [[dass er morgen kommt]].",
+    "source": "c6a41980"
+  },
   "a2-19-dass/support/5/explanation": {
     "text": "The conjugated modal verb is at the end: [[sparen müssen]].",
     "source": "ad7f7aee"
@@ -174,6 +178,10 @@
   "a2-19-dass/support/6/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
+  },
+  "a2-19-dass/support/6/explanation": {
+    "text": "After [[dass]] comes a subordinate clause, so the conjugated verb goes to the end: [[dass du recycelst]].",
+    "source": "888b9c54"
   },
   "a2-19-dass/support/7/explanation": {
     "text": "[[es]] with [[soll]], at the end.",
@@ -203,9 +211,13 @@
     "text": "Complete: [[Ich hoffe, dass der Zug pünktlich ___.]] (ankommen)",
     "source": "4028286b"
   },
+  "a2-19-dass/support/10/explanation": {
+    "text": "In the subordinate clause after [[dass]], [[ankommen]] does not separate and stands as one word at the end: [[dass der Zug ankommt]].",
+    "source": "a600ad15"
+  },
   "a2-19-dass/support/11/explanation": {
-    "text": "[[einkaufen]] is one word: [[einkauft]].",
-    "source": "dbae3edb"
+    "text": "In the subordinate clause after [[dass]], [[einkaufen]] does not separate and stands as one word at the end: [[einkauft]].",
+    "source": "2cad242f"
   },
   "a2-19-dass/support/11/translation": {
     "text": "She knows that her husband is doing the shopping today.",
@@ -214,6 +226,10 @@
   "a2-19-dass/support/12/translation": {
     "text": "It annoys me that he throws so much away.",
     "source": "21532757"
+  },
+  "a2-19-dass/support/12/explanation": {
+    "text": "In the subordinate clause after [[dass]], [[wegwerfen]] does not separate and stands as one word at the end: [[dass er … wegwirft]].",
+    "source": "560008c3"
   },
   "a2-19-dass/support/13/prompt": {
     "text": "What happens to a separable verb in a [[dass]] clause?",
@@ -234,6 +250,10 @@
   "a2-19-dass/support/14/translation": {
     "text": "I think that the course starts at nine.",
     "source": "ce598aae"
+  },
+  "a2-19-dass/support/14/explanation": {
+    "text": "In the subordinate clause after [[dass]], [[anfangen]] does not separate and stands as one word at the end: [[dass der Kurs … anfängt]].",
+    "source": "d49e8ec2"
   },
   "word/dass/meaning": {
     "text": "that (conjunction)",

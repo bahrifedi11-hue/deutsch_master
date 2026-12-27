@@ -87,7 +87,9 @@ const c1WordOrderEmphasis = Lesson(
       translation: 'أمّا بخصوص التكاليف فهناك أخبار جيّدة.',
       answer: 'Was',
       distractors: ['Wer', 'Das'],
-      explanation: 'التعبير الثابت: [[was … betrifft]].',
+      explanation:
+          '[[was]] تُدخل جملة فرعية تعلن الموضوع، والفعل [[betrifft]] في '
+          'آخرها: [[was … betrifft]] = أمّا بخصوص.',
     ),
     FillBlankExercise(
       sentence: 'Es war der Nachbar, ___ die Polizei rief.',

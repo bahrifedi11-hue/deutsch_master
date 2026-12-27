@@ -82,12 +82,16 @@ const a2Workplace = Lesson(
     WordOrderExercise(
       sentence: 'Es ist wichtig, pünktlich zu sein.',
       translation: 'من المهمّ أن تكون في الموعد.',
-      explanation: '[[Es ist wichtig, … zu sein]].',
+      explanation:
+          'بعد [[Es ist wichtig]] يأتي الفعل الثاني بـ[[zu]] + المصدر في آخر '
+          'الجملة: [[…, … zu sein]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Ich habe vor, das Meeting ___.]] (vorbereiten)',
       answer: 'vorzubereiten',
-      explanation: '[[vor]] + [[zu]] + [[bereiten]].',
+      explanation:
+          'مع الفعل المنفصل [[vorbereiten]] تأتي [[zu]] بين السابقة والجذر، '
+          'والكلّ كلمة واحدة: [[vor-zu-bereiten]].',
     ),
   ],
   quiz: [
@@ -136,7 +140,9 @@ const a2Workplace = Lesson(
       answer: 'zu',
       distractors: ['um', 'für'],
       topic: 'zu-infinitive',
-      explanation: '[[Es ist schwer, … zu finden]].',
+      explanation:
+          'بعد [[Es ist schwer]] يأتي الفعل الثاني بـ[[zu]] + المصدر في آخر '
+          'الجملة: [[…, … zu finden]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أين يأتي [[zu]] + المصدر؟',
@@ -157,13 +163,17 @@ const a2Workplace = Lesson(
       prompt: 'أكمل: [[Ich habe keine Lust, heute ___ kochen.]]',
       answer: 'zu',
       topic: 'zu-infinitive',
-      explanation: '[[Lust haben, … zu]].',
+      explanation:
+          'بعد [[Lust haben]] يأتي الفعل الثاني بـ[[zu]] + المصدر في آخر '
+          'الجملة: [[…, … zu …]].',
     ),
     WordOrderExercise(
       sentence: 'Wir fangen an, das Projekt zu planen.',
       translation: 'نبدأ بالتخطيط للمشروع.',
       topic: 'zu-infinitive',
-      explanation: '[[anfangen, … zu planen]].',
+      explanation:
+          'بعد [[anfangen]] يأتي الفعل الثاني بـ[[zu]] + المصدر في آخر '
+          'الجملة: [[…, … zu planen]].',
     ),
     FillBlankExercise(
       sentence: 'Vergiss nicht, Brot ___ kaufen!',
@@ -171,7 +181,9 @@ const a2Workplace = Lesson(
       answer: 'zu',
       distractors: ['um', 'für'],
       topic: 'zu-infinitive',
-      explanation: '[[vergessen, … zu]].',
+      explanation:
+          'بعد [[vergessen]] يأتي الفعل الثاني بـ[[zu]] + المصدر في آخر '
+          'الجملة: [[…, … zu kaufen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أكمل: [[Ich versuche, ___]]',
@@ -179,7 +191,9 @@ const a2Workplace = Lesson(
       distractors: ['die Frist zu einhalten.', 'die Frist einhalten.'],
       optionsAreGerman: true,
       topic: 'zu-infinitive',
-      explanation: '[[einhalten]] منفصل: [[einzuhalten]].',
+      explanation:
+          'مع الفعل المنفصل [[einhalten]] تأتي [[zu]] بين السابقة والجذر، '
+          'والكلّ كلمة واحدة: [[ein-zu-halten]].',
     ),
     // ── المنفصل والأفعال المساعدة ──
     FillBlankExercise(
@@ -188,7 +202,9 @@ const a2Workplace = Lesson(
       answer: 'aufzustehen',
       distractors: ['zu aufstehen', 'aufstehen'],
       topic: 'separable-modal',
-      explanation: '[[auf]] + [[zu]] + [[stehen]].',
+      explanation:
+          'مع الفعل المنفصل [[aufstehen]] تأتي [[zu]] بين السابقة والجذر، '
+          'والكلّ كلمة واحدة: [[auf-zu-stehen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'بعد أيّ فعل لا نستعمل [[zu]]؟',
@@ -209,7 +225,9 @@ const a2Workplace = Lesson(
       prompt: 'أكمل: [[Es ist wichtig, früh ___.]] (anfangen)',
       answer: 'anzufangen',
       topic: 'separable-modal',
-      explanation: '[[an]] + [[zu]] + [[fangen]].',
+      explanation:
+          'مع الفعل المنفصل [[anfangen]] تأتي [[zu]] بين السابقة والجذر، '
+          'والكلّ كلمة واحدة: [[an-zu-fangen]].',
     ),
     WordOrderExercise(
       sentence: 'Ich möchte heute früher nach Hause gehen.',
@@ -223,7 +241,9 @@ const a2Workplace = Lesson(
       answer: 'abzuholen',
       distractors: ['zu abholen', 'abholen'],
       topic: 'separable-modal',
-      explanation: '[[abholen]] → [[abzuholen]].',
+      explanation:
+          'مع الفعل المنفصل [[abholen]] تأتي [[zu]] بين السابقة والجذر، '
+          'والكلّ كلمة واحدة: [[ab-zu-holen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -242,7 +262,9 @@ const a2Workplace = Lesson(
       answer: 'einzuschalten',
       distractors: ['zu einschalten', 'einschalten'],
       topic: 'separable-modal',
-      explanation: '[[einschalten]] → [[einzuschalten]].',
+      explanation:
+          'مع الفعل المنفصل [[einschalten]] تأتي [[zu]] بين السابقة والجذر، '
+          'والكلّ كلمة واحدة: [[ein-zu-schalten]].',
     ),
   ],
   words: a2WorkplaceWords,

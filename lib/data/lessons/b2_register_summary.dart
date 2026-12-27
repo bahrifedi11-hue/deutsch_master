@@ -119,7 +119,9 @@ const b2RegisterSummary = Lesson(
     WordOrderExercise(
       sentence: 'Die Autorin vertritt eine klare Meinung.',
       translation: 'للكاتبة رأي واضح.',
-      explanation: 'التعبير: [[eine Meinung vertreten]].',
+      explanation:
+          'مع [[die Meinung]] نستعمل الفعل [[vertreten]] (يتبنّى رأياً)، وهو '
+          'غير منفصل: [[er vertritt die Meinung, dass …]]',
     ),
     TypingExercise(
       prompt:
@@ -224,7 +226,9 @@ const b2RegisterSummary = Lesson(
       answer: 'vertritt',
       distractors: ['vertreibt', 'betritt'],
       topic: 'summary',
-      explanation: 'التعبير: [[die Meinung vertreten]].',
+      explanation:
+          'مع [[die Meinung]] نستعمل الفعل [[vertreten]] (يتبنّى رأياً)، وهو '
+          'غير منفصل: [[er vertritt die Meinung, dass …]]',
     ),
     TypingExercise(
       prompt: 'أكمل بحرف جر: [[Der Bericht handelt ___ einem Unfall.]]',

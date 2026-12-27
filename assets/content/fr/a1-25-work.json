@@ -32,8 +32,8 @@
     "source": "cbfcf4f2"
   },
   "a1-25-work/sections/3/body": {
-    "text": "Des expressions toutes faites pour dire où et quand tu travailles :",
-    "source": "72b1e714"
+    "text": "Pour dire où et quand tu travailles :",
+    "source": "aed2cd3e"
   },
   "a1-25-work/sections/3/phrases/0/translation": {
     "text": "Je travaille dans une entreprise.",
@@ -104,8 +104,8 @@
     "source": "484e66d8"
   },
   "a1-25-work/exercises/3/explanation": {
-    "text": "La question toute faite : [[Was sind Sie von Beruf?]]",
-    "source": "7a79c44b"
+    "text": "On demande le métier avec [[von Beruf]], et avec une personne qu’on ne connaît pas on utilise [[Sie]] et le verbe [[sind]] : [[Was sind Sie von Beruf?]]",
+    "source": "3132f0c7"
   },
   "a1-25-work/exercises/3/prompt": {
     "text": "Comment demandes-tu poliment à quelqu’un quel est son métier ?",
@@ -207,6 +207,10 @@
     "text": "La directrice s’appelle madame Brandt.",
     "source": "ad12222e"
   },
+  "a1-25-work/support/5/explanation": {
+    "text": "Pour une femme, on ajoute [[-in]] au métier et l’article est [[die]] : [[der Chef → die Chefin]].",
+    "source": "5492d8d9"
+  },
   "a1-25-work/support/6/explanation": {
     "text": "[[-in]] → [[-innen]] au pluriel.",
     "source": "96ad9024"
@@ -224,8 +228,8 @@
     "source": "1030bfd2"
   },
   "a1-25-work/support/8/explanation": {
-    "text": "Une seule femme : [[Ingenieurin]].",
-    "source": "76982ffb"
+    "text": "Une seule femme : on ajoute [[-in]]. [[-innen]] sert pour plusieurs femmes : [[Ingenieurin]].",
+    "source": "93d48722"
   },
   "a1-25-work/support/8/translation": {
     "text": "Ma tante est ingénieure.",

@@ -158,7 +158,9 @@ const b1Advice = Lesson(
       answer: 'wäre',
       distractors: ['bin', 'hätte'],
       topic: 'stelle',
-      explanation: '[[wenn ich du wäre]]: تعبير ثابت للنصيحة.',
+      explanation:
+          'نتخيّل شيئاً غير حقيقي (أنا لست أنت)، فنستعمل Konjunktiv II من '
+          '[[sein]]: [[wenn ich du wäre]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -245,7 +247,9 @@ const b1Advice = Lesson(
       prompt: 'أكمل: [[Wie ___ es mit einem Film?]]',
       answer: 'wäre',
       topic: 'proposal',
-      explanation: 'تعبير ثابت: [[Wie wäre es mit …?]]',
+      explanation:
+          'الاقتراح اللطيف بـKonjunktiv II من [[sein]]، ثم [[mit]] + Dativ: '
+          '[[Wie wäre es mit …?]]',
     ),
     WordOrderExercise(
       sentence: 'Du könntest mal einen Tag frei nehmen.',

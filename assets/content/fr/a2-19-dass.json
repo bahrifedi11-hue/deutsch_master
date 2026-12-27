@@ -124,8 +124,8 @@
     "source": "f1618e48"
   },
   "a2-19-dass/support/1/explanation": {
-    "text": "[[Ich glaube, dass …]], [[Ich finde, dass …]].",
-    "source": "d8d38737"
+    "text": "[[dass]] suit les verbes d’opinion et de connaissance, car la phrase qui suit donne le contenu de l’opinion : [[Ich glaube, dass …]], [[Ich finde, dass …]].",
+    "source": "daa91505"
   },
   "a2-19-dass/support/1/prompt": {
     "text": "Après quels verbes utilise-t-on souvent [[dass]] ?",
@@ -163,6 +163,10 @@
     "text": "Je crois qu’il viendra demain.",
     "source": "72152dc2"
   },
+  "a2-19-dass/support/4/explanation": {
+    "text": "Après [[dass]], c’est une subordonnée : le verbe conjugué va à la fin : [[dass er morgen kommt]].",
+    "source": "c6a41980"
+  },
   "a2-19-dass/support/5/explanation": {
     "text": "Le verbe de modalité conjugué est à la fin : [[sparen müssen]].",
     "source": "ad7f7aee"
@@ -174,6 +178,10 @@
   "a2-19-dass/support/6/prompt": {
     "text": "Quelle phrase est correcte ?",
     "source": "2bbbb483"
+  },
+  "a2-19-dass/support/6/explanation": {
+    "text": "Après [[dass]], c’est une subordonnée : le verbe conjugué va à la fin : [[dass du recycelst]].",
+    "source": "888b9c54"
   },
   "a2-19-dass/support/7/explanation": {
     "text": "[[es]] avec [[soll]], à la fin.",
@@ -203,9 +211,13 @@
     "text": "Complète : [[Ich hoffe, dass der Zug pünktlich ___.]] (ankommen)",
     "source": "4028286b"
   },
+  "a2-19-dass/support/10/explanation": {
+    "text": "Dans la subordonnée après [[dass]], [[ankommen]] ne se sépare pas et se met en un seul mot à la fin : [[dass der Zug ankommt]].",
+    "source": "a600ad15"
+  },
   "a2-19-dass/support/11/explanation": {
-    "text": "[[einkaufen]] s’écrit en un seul mot : [[einkauft]].",
-    "source": "dbae3edb"
+    "text": "Dans la subordonnée après [[dass]], [[einkaufen]] ne se sépare pas et se met en un seul mot à la fin : [[einkauft]].",
+    "source": "2cad242f"
   },
   "a2-19-dass/support/11/translation": {
     "text": "Elle sait que son mari fait les courses aujourd’hui.",
@@ -214,6 +226,10 @@
   "a2-19-dass/support/12/translation": {
     "text": "Ça m’énerve qu’il jette autant de choses.",
     "source": "21532757"
+  },
+  "a2-19-dass/support/12/explanation": {
+    "text": "Dans la subordonnée après [[dass]], [[wegwerfen]] ne se sépare pas et se met en un seul mot à la fin : [[dass er … wegwirft]].",
+    "source": "560008c3"
   },
   "a2-19-dass/support/13/prompt": {
     "text": "Que devient le verbe à particule séparable dans une phrase avec [[dass]] ?",
@@ -234,6 +250,10 @@
   "a2-19-dass/support/14/translation": {
     "text": "Je crois que le cours commence à neuf heures.",
     "source": "ce598aae"
+  },
+  "a2-19-dass/support/14/explanation": {
+    "text": "Dans la subordonnée après [[dass]], [[anfangen]] ne se sépare pas et se met en un seul mot à la fin : [[dass der Kurs … anfängt]].",
+    "source": "d49e8ec2"
   },
   "word/dass/meaning": {
     "text": "que",

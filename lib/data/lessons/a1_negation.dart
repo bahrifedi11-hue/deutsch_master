@@ -164,7 +164,9 @@ const a1Negation = Lesson(
       prompt: 'أكمل: [[Das ist ___ Lösung.]] (ليس حلّاً)',
       answer: 'keine',
       topic: 'kein',
-      explanation: '[[eine Lösung]] → [[keine Lösung]].',
+      explanation:
+          'ننفي الاسم الذي معه [[ein/eine]] بـ[[kein/keine]]: [[eine Lösung]] '
+          '← [[keine Lösung]].',
     ),
     // ── nicht ──
     FillBlankExercise(

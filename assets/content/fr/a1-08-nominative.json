@@ -152,8 +152,8 @@
     "source": "a0c77fb2"
   },
   "a1-08-nominative/support/2/explanation": {
-    "text": "[[der]] → [[er]], [[die]] → [[sie]] et [[das]] → [[es]].",
-    "source": "eb05763c"
+    "text": "Le pronom suit l’article du nom, même pour les choses : [[der]] → [[er]], [[die]] → [[sie]], [[das]] → [[es]].",
+    "source": "f3afb567"
   },
   "a1-08-nominative/support/2/prompt": {
     "text": "Quel pronom remplace [[der Rucksack]] ?",
@@ -170,6 +170,10 @@
   "a1-08-nominative/support/4/prompt": {
     "text": "Écris le pronom : [[Das Radio ist laut. ___ ist neu.]]",
     "source": "2498c5c2"
+  },
+  "a1-08-nominative/support/4/explanation": {
+    "text": "Le pronom suit l’article du nom : [[das]] → [[es]]. [[das Radio]] est neutre, donc [[es]].",
+    "source": "6c185534"
   },
   "a1-08-nominative/support/5/explanation": {
     "text": "Après [[ist]], l’adjectif reste sans terminaison : [[breit]].",

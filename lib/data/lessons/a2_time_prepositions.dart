@@ -168,7 +168,9 @@ const a2TimePrepositions = Lesson(
       sentence: 'Am Dienstag habe ich um neun Uhr Unterricht.',
       translation: 'يوم الثلاثاء عندي حصّة في التاسعة.',
       topic: 'am-im-um',
-      explanation: '[[am Dienstag]] و[[um neun Uhr]].',
+      explanation:
+          'الأيام بـ[[am]]، والساعة بـ[[um]]: [[am Dienstag]] و[[um neun '
+          'Uhr]].',
     ),
     // ── vor / seit / in ──
     FillBlankExercise(
@@ -229,7 +231,7 @@ const a2TimePrepositions = Lesson(
       answer: 'bis',
       distractors: ['zu', 'nach'],
       topic: 'ab-von-bis',
-      explanation: '[[von … bis]].',
+      explanation: 'البداية بـ[[von]] والنهاية بـ[[bis]]: [[von … bis]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[___ Montag bin ich im Urlaub.]] (ابتداءً من)',
@@ -241,7 +243,9 @@ const a2TimePrepositions = Lesson(
       sentence: 'Der Kurs dauert von Mai bis Juli.',
       translation: 'الدورة تدوم من مايو إلى يوليو.',
       topic: 'ab-von-bis',
-      explanation: '[[von Mai bis Juli]].',
+      explanation:
+          'المدّة لها بداية بـ[[von]] ونهاية بـ[[bis]]، ومع الشهور لا نضع '
+          'أداة: [[von Mai bis Juli]].',
     ),
   ],
   words: a2TimePrepositionsWords,

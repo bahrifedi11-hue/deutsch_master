@@ -136,7 +136,9 @@ const a2HouseRules = Lesson(
       answer: 'مع [[du]] و[[er/sie/es]]',
       distractors: ['مع [[wir]] و[[ihr]]', 'مع كلّ الضمائر'],
       topic: 'forms',
-      explanation: '[[du lässt]]، [[er lässt]].',
+      explanation:
+          '[[lassen]] شاذّ في المضارع: [[a → ä]] مع [[du]] و[[er/sie/es]] '
+          'فقط: [[du lässt]]، [[er lässt]].',
     ),
     FillBlankExercise(
       sentence: 'Wir ___ die Kinder heute länger spielen.',

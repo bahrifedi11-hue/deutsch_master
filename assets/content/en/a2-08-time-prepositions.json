@@ -152,8 +152,8 @@
     "source": "313ee126"
   },
   "a2-08-time-prepositions/support/4/explanation": {
-    "text": "[[am Dienstag]] and [[um neun Uhr]].",
-    "source": "14664f3e"
+    "text": "Days take [[am]] and clock times take [[um]]: [[am Dienstag]] and [[um neun Uhr]].",
+    "source": "6c54c4a6"
   },
   "a2-08-time-prepositions/support/4/translation": {
     "text": "On Tuesday I have a class at nine o’clock.",
@@ -231,6 +231,10 @@
     "text": "The office hour is from 10 to 12 o’clock.",
     "source": "08a6c9fb"
   },
+  "a2-08-time-prepositions/support/12/explanation": {
+    "text": "The start takes [[von]] and the end takes [[bis]]: [[von … bis]].",
+    "source": "e24df31a"
+  },
   "a2-08-time-prepositions/support/13/explanation": {
     "text": "[[ab Montag]]: starting from Monday.",
     "source": "d4e29a80"
@@ -242,6 +246,10 @@
   "a2-08-time-prepositions/support/14/translation": {
     "text": "The course runs from May to July.",
     "source": "144adc02"
+  },
+  "a2-08-time-prepositions/support/14/explanation": {
+    "text": "A period has a start with [[von]] and an end with [[bis]], and the months take no article: [[von Mai bis Juli]].",
+    "source": "e6ee5707"
   },
   "word/die Volkshochschule/meaning": {
     "text": "the adult education centre",

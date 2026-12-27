@@ -193,7 +193,9 @@ const a2TravelPlanning = Lesson(
       distractors: ['an', 'nach'],
       optionsAreGerman: true,
       topic: 'water-islands',
-      explanation: '[[auf eine Insel]] / [[auf der Insel]].',
+      explanation:
+          'مع الجزيرة نستعمل [[auf]]: إلى أين؟ Akkusativ [[auf eine Insel]]، '
+          'أين؟ Dativ [[auf der Insel]].',
     ),
     FillBlankExercise(
       sentence: 'Am Wochenende fahren wir ___ Berge.',

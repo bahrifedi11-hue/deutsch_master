@@ -239,7 +239,9 @@ const b2NominalTemporal = Lesson(
       distractors: ['bevor er zurückkehrte', 'nachdem seine zurückgekehrt war'],
       optionsAreGerman: true,
       topic: 'transform',
-      explanation: '[[nach → nachdem]]، و[[seiner → er]].',
+      explanation:
+          'حرف الجرّ يصير رابطة، وكلمة الملكية تصير الفاعل، والاسم يصير '
+          'فعلاً: [[nach → nachdem]]، و[[seiner → er]].',
     ),
     TypingExercise(
       prompt:

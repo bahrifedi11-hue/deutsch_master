@@ -168,8 +168,8 @@
     "source": "b4eeed1a"
   },
   "a1-10-accusative-pronouns/support/2/explanation": {
-    "text": "[[wir → uns]], et [[ihr → euch]].",
-    "source": "6d24a08e"
+    "text": "Le pronom change quand il est complément d’objet : [[wir → uns]], et [[ihr → euch]].",
+    "source": "598ecc0a"
   },
   "a1-10-accusative-pronouns/support/2/prompt": {
     "text": "Quel est l’accusatif du pronom [[wir]] ?",
@@ -184,8 +184,8 @@
     "source": "767b12ad"
   },
   "a1-10-accusative-pronouns/support/4/explanation": {
-    "text": "[[Ich liebe dich.]] – [[du]] devient [[dich]].",
-    "source": "3c920b11"
+    "text": "La personne qu’on aime est complément d’objet, donc à l’accusatif : [[du → dich]]. [[Ich liebe dich.]]",
+    "source": "d776998b"
   },
   "a1-10-accusative-pronouns/support/4/prompt": {
     "text": "Écris : « je t’aime » ([[lieben]])",

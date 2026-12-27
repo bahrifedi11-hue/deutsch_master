@@ -8,8 +8,8 @@
     "source": "5973a256"
   },
   "a1-29-communication/sections/0/body": {
-    "text": "Fixed phrases for a phone call:",
-    "source": "01ca9cf2"
+    "text": "On the phone we say:",
+    "source": "3dd71819"
   },
   "a1-29-communication/sections/0/phrases/0/translation": {
     "text": "This is Sami Nasser.",
@@ -72,8 +72,8 @@
     "source": "1e891229"
   },
   "a1-29-communication/exercises/0/explanation": {
-    "text": "A fixed phrase: [[Kann ich bitte … sprechen?]]",
-    "source": "b25ffaa8"
+    "text": "We ask politely with [[Kann ich bitte …?]], and the infinitive [[sprechen]] goes to the end: [[Kann ich bitte … sprechen?]]",
+    "source": "1d112299"
   },
   "a1-29-communication/exercises/0/prompt": {
     "text": "You phone and want to speak to Mr Klein. What do you say?",
@@ -179,6 +179,10 @@
     "text": "Complete: [[Einen ___, bitte.]] (moment)",
     "source": "1d5225df"
   },
+  "a1-29-communication/support/4/explanation": {
+    "text": "A length of time is in the accusative. [[der Moment]] is masculine, so [[ein]] → [[einen]]: [[Einen Moment, bitte.]]",
+    "source": "90bf974c"
+  },
   "a1-29-communication/support/5/explanation": {
     "text": "The prefix [[zurück]] is at the end of the sentence.",
     "source": "ac94bd33"
@@ -206,6 +210,10 @@
   "a1-29-communication/support/8/prompt": {
     "text": "Complete: [[Lade das Foto ___!]] (download)",
     "source": "c90ca3e6"
+  },
+  "a1-29-communication/support/8/explanation": {
+    "text": "The imperative of the separable verb [[herunterladen]]: the stem first, the prefix at the end: [[Lade … herunter!]]",
+    "source": "5c9279a8"
   },
   "a1-29-communication/support/9/explanation": {
     "text": "[[zurück]] = back, and [[rufen]] = to call.",
@@ -262,6 +270,10 @@
   "a1-29-communication/support/14/prompt": {
     "text": "Complete: [[Sehr geehrte Damen und ___,]]",
     "source": "328dfe9e"
+  },
+  "a1-29-communication/support/14/explanation": {
+    "text": "A formal letter starts with [[Sehr geehrte …]]. [[Damen und Herren]] is plural, so the adjective takes [[-e]]: [[geehrte]].",
+    "source": "1d0c2d0b"
   },
   "word/die Nachricht/meaning": {
     "text": "the message",

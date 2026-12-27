@@ -79,6 +79,10 @@
     "text": "I only buy fresh vegetables.",
     "source": "c7d3ca27"
   },
+  "a2-17-adjective-no-article/exercises/2/explanation": {
+    "text": "Without an article the adjective takes the article’s ending: [[das Gemüse]] → [[-es]]: [[frisches Gemüse]].",
+    "source": "abb130ee"
+  },
   "a2-17-adjective-no-article/exercises/3/explanation": {
     "text": "The plural without an article: [[alte Bücher]].",
     "source": "412536ab"
@@ -124,8 +128,8 @@
     "source": "5a54bf10"
   },
   "a2-17-adjective-no-article/support/1/explanation": {
-    "text": "[[guter Wein]], [[frische Milch]], [[neues Sofa]].",
-    "source": "e289bb43"
+    "text": "Without an article the gender is not visible, so the adjective takes the ending of [[der/die/das]]: [[guter Wein]], [[frische Milch]], [[neues Sofa]].",
+    "source": "5e75c4b1"
   },
   "a2-17-adjective-no-article/support/1/prompt": {
     "text": "Where does the ending of an adjective without an article come from?",
@@ -146,6 +150,10 @@
   "a2-17-adjective-no-article/support/2/translation": {
     "text": "We sell used children’s clothes.",
     "source": "72ffd889"
+  },
+  "a2-17-adjective-no-article/support/2/explanation": {
+    "text": "Without an article the adjective takes the article’s ending: [[die Kleidung]] → [[-e]]: [[gebrauchte Kleidung]].",
+    "source": "25bc0f58"
   },
   "a2-17-adjective-no-article/support/3/explanation": {
     "text": "Masculine accusative ([[den]]): [[starken Kaffee]].",
@@ -174,6 +182,10 @@
   "a2-17-adjective-no-article/support/6/prompt": {
     "text": "Complete: [[___ Brot ist gesund.]]",
     "source": "f21ba227"
+  },
+  "a2-17-adjective-no-article/support/6/explanation": {
+    "text": "Without an article the adjective takes the article’s ending: [[das Brot]] → [[-es]]: [[frisches Brot]].",
+    "source": "e855d718"
   },
   "a2-17-adjective-no-article/support/7/explanation": {
     "text": "[[der Garten]] in the dative without an article: [[-em]].",

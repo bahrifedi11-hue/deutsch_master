@@ -59,7 +59,9 @@ const a2ReflexivePrepositions = Lesson(
       translation: 'أهتمّ بكرة القدم.',
       answer: 'für',
       distractors: ['auf', 'an'],
-      explanation: '[[sich interessieren für]].',
+      explanation:
+          'مع كل فعل حرف جرّ خاصّ به، وهنا: [[sich interessieren für]] + '
+          'Akkusativ.',
     ),
     MultipleChoiceExercise(
       prompt: 'أكمل: [[Wir freuen uns ___ die Ferien nächste Woche.]]',
@@ -73,7 +75,8 @@ const a2ReflexivePrepositions = Lesson(
       translation: 'تعتني بالأطفال.',
       answer: 'um',
       distractors: ['für', 'mit'],
-      explanation: '[[sich kümmern um]].',
+      explanation:
+          'مع كل فعل حرف جرّ خاصّ به، وهنا: [[sich kümmern um]] + Akkusativ.',
     ),
     WordOrderExercise(
       sentence: 'Ich erinnere mich gern an meine Kindheit.',
@@ -131,7 +134,8 @@ const a2ReflexivePrepositions = Lesson(
       answer: 'an',
       distractors: ['auf', 'um'],
       topic: 'preposition',
-      explanation: '[[sich erinnern an]].',
+      explanation:
+          'مع كل فعل حرف جرّ خاصّ به، وهنا: [[sich erinnern an]] + Akkusativ.',
     ),
     MultipleChoiceExercise(
       prompt: 'ما الفرق بين [[sich freuen auf]] و[[sich freuen über]]؟',
@@ -160,7 +164,9 @@ const a2ReflexivePrepositions = Lesson(
       sentence: 'Wir kümmern uns um die Senioren.',
       translation: 'نعتني بالمسنّين.',
       topic: 'preposition',
-      explanation: '[[sich kümmern um]].',
+      explanation:
+          'الضمير المنعكس مع [[wir]] هو [[uns]]، وحرف الفعل هو [[um]] + '
+          'Akkusativ: [[sich kümmern um]].',
     ),
     FillBlankExercise(
       sentence: 'Sie hat sich ___ einen Kollegen verliebt.',

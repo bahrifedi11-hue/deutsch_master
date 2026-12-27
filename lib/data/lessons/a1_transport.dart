@@ -11,7 +11,7 @@ const a1Transport = Lesson(
     ExplanationSection(
       title: 'بأيّ وسيلة؟ mit',
       body:
-          'نقول وسيلة النقل بـ[[mit]] + عبارة جاهزة (القاعدة في A2):\n'
+          'نقول وسيلة النقل بـ[[mit]]، وبعدها يأتي Dativ دائماً:\n'
           '[[mit dem Bus]]، [[mit dem Zug]]، [[mit dem Taxi]]، [[mit dem Auto]] '
           '(der/das ← [[dem]])\n'
           '[[mit der U-Bahn]]، [[mit der Straßenbahn]] (die ← [[der]])\n'
@@ -68,7 +68,9 @@ const a1Transport = Lesson(
       translation: 'أذهب بالمترو.',
       answer: 'der',
       distractors: ['dem', 'die'],
-      explanation: '[[die U-Bahn]] ← [[mit der U-Bahn]] (عبارة جاهزة).',
+      explanation:
+          'بعد [[mit]] يأتي Dativ دائماً، فتصير [[die]] ← [[der]]: [[mit der '
+          'U-Bahn]].',
     ),
     FillBlankExercise(
       sentence: 'Der Zug fährt um zehn Uhr ___.',
@@ -87,7 +89,9 @@ const a1Transport = Lesson(
     WordOrderExercise(
       sentence: 'Wann kommt der Bus an?',
       translation: 'متى تصل الحافلة؟',
-      explanation: '[[ankommen]]: [[kommt … an]].',
+      explanation:
+          '[[ankommen]] فعل منفصل: الجذر في مكان الفعل، والسابقة في آخر '
+          'الجملة: [[kommt … an]].',
     ),
     MultipleChoiceExercise(
       prompt: 'كيف تقول: «أذهب مشياً»؟',
@@ -139,7 +143,9 @@ const a1Transport = Lesson(
       answer: 'dem',
       distractors: ['der', 'das'],
       topic: 'mit',
-      explanation: '[[das Fahrrad]] ← [[mit dem Fahrrad]].',
+      explanation:
+          'بعد [[mit]] يأتي Dativ دائماً، فتصير [[das]] ← [[dem]]: [[mit dem '
+          'Fahrrad]].',
     ),
     FillBlankExercise(
       sentence: 'Sie fährt mit ___ Straßenbahn.',
@@ -147,7 +153,9 @@ const a1Transport = Lesson(
       answer: 'der',
       distractors: ['dem', 'die'],
       topic: 'mit',
-      explanation: '[[die Straßenbahn]] ← [[mit der Straßenbahn]].',
+      explanation:
+          'بعد [[mit]] يأتي Dativ دائماً، فتصير [[die]] ← [[der]]: [[mit der '
+          'Straßenbahn]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ عبارة صحيحة؟',
@@ -155,13 +163,17 @@ const a1Transport = Lesson(
       distractors: ['mit der Zug', 'mit den Zug'],
       optionsAreGerman: true,
       topic: 'mit',
-      explanation: '[[der Zug]] ← [[mit dem Zug]].',
+      explanation:
+          'بعد [[mit]] يأتي Dativ دائماً، فتصير [[der]] ← [[dem]]: [[mit dem '
+          'Zug]].',
     ),
     WordOrderExercise(
       sentence: 'Wir fahren mit dem Schiff nach Tunis.',
       translation: 'نسافر بالسفينة إلى تونس.',
       topic: 'mit',
-      explanation: '[[das Schiff]] ← [[mit dem Schiff]].',
+      explanation:
+          'بعد [[mit]] يأتي Dativ دائماً، فتصير [[das]] ← [[dem]]: [[mit dem '
+          'Schiff]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Ich gehe zu ___.]] (مشياً)',
@@ -176,7 +188,9 @@ const a1Transport = Lesson(
       answer: 'steigen',
       distractors: ['einsteigen', 'steigt'],
       topic: 'separable',
-      explanation: '[[einsteigen]] في الأمر: [[Steigen Sie … ein!]]',
+      explanation:
+          'الأمر مع [[Sie]]: الفعل أولاً ثم [[Sie]]، وسابقة [[einsteigen]] في '
+          'الآخر: [[Steigen Sie … ein!]]',
     ),
     FillBlankExercise(
       sentence: 'Wann ___ das Flugzeug an?',
@@ -184,7 +198,9 @@ const a1Transport = Lesson(
       answer: 'kommt',
       distractors: ['ankommt', 'kommen'],
       topic: 'separable',
-      explanation: '[[ankommen]]: [[kommt … an]].',
+      explanation:
+          '[[ankommen]] فعل منفصل: الجذر في مكان الفعل، والسابقة في آخر '
+          'الجملة: [[kommt … an]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -198,7 +214,9 @@ const a1Transport = Lesson(
       prompt: 'أكمل: [[Wo steige ich ___?]] (أغيّر)',
       answer: 'um',
       topic: 'separable',
-      explanation: '[[umsteigen]]: [[steige … um]].',
+      explanation:
+          '[[umsteigen]] فعل منفصل: الجذر في مكان الفعل، والسابقة في آخر '
+          'الجملة: [[steige … um]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى [[aussteigen]]؟',

@@ -72,7 +72,9 @@ const a2Hospital = Lesson(
     WordOrderExercise(
       sentence: 'Er hat sich am Knie verletzt.',
       translation: 'جُرح في ركبته.',
-      explanation: '[[sich verletzen]]: [[hat sich … verletzt]].',
+      explanation:
+          'الأفعال المنعكسة تأخذ [[haben]]، والضمير مع [[er/sie/es]] هو '
+          '[[sich]]: [[hat sich … verletzt]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Gestern hat mir der Bauch ___.]]',
@@ -145,7 +147,7 @@ const a2Hospital = Lesson(
       answer: 'uns',
       distractors: ['euch', 'sich'],
       topic: 'reflexive-dative',
-      explanation: '[[wir → uns]].',
+      explanation: 'الضمير المنعكس يتبع الفاعل: [[wir → uns]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Ich habe ___ in den Finger geschnitten.]]',
@@ -217,7 +219,9 @@ const a2Hospital = Lesson(
       answer: 'dir',
       distractors: ['du', 'dich'],
       topic: 'wehtun',
-      explanation: '[[Hat dir … wehgetan?]]',
+      explanation:
+          'مع [[wehtun]] يأتي الشخص في Dativ: [[du → dir]]. [[Hat dir … '
+          'wehgetan?]]',
     ),
     MultipleChoiceExercise(
       prompt: 'ما Perfekt من [[wehtun]]؟',

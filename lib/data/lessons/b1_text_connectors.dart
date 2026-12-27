@@ -174,7 +174,9 @@ const b1TextConnectors = Lesson(
       prompt: 'أكمل الختام: [[Mit freundlichen ___]]',
       answer: 'Grüßen',
       topic: 'letter-parts',
-      explanation: 'تعبير ثابت في Dativ الجمع: [[Grüßen]].',
+      explanation:
+          'بعد [[mit]] يأتي Dativ، وفي الجمع نضيف [[-n]] إلى الاسم: [[die '
+          'Grüße → mit … Grüßen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'كيف نبدأ السطر الأوّل بعد [[Sehr geehrte Frau Kern,]]؟',
@@ -190,7 +192,9 @@ const b1TextConnectors = Lesson(
       answer: 'Damen',
       distractors: ['Dame', 'Frauen'],
       topic: 'letter-parts',
-      explanation: 'التحية الثابتة: [[Damen und Herren]].',
+      explanation:
+          'نكتب لأشخاص لا نعرف أسماءهم، فنخاطب الجميع بالجمع: [[die Dame → '
+          'die Damen]]، ثم [[Herren]].',
     ),
     MultipleChoiceExercise(
       prompt: 'لا تعرف من سيقرأ الرسالة. أيّ تحية تختار؟',

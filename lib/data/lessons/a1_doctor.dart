@@ -24,7 +24,7 @@ const a1Doctor = Lesson(
     ),
     ExplanationSection(
       title: 'أسئلة الطبيب',
-      body: 'عبارات جاهزة يقولها الطبيب:',
+      body: 'هذا ما يقوله الطبيب عادةً:',
       phrases: [
         Phrase('Was fehlt Ihnen?', 'ممّ تشكو؟'),
         Phrase('Wo tut es weh?', 'أين يؤلمك؟'),
@@ -78,7 +78,9 @@ const a1Doctor = Lesson(
       prompt: 'ما معنى [[Was fehlt Ihnen?]]',
       answer: 'ممّ تشكو؟',
       distractors: ['ماذا تريد أن تشتري؟', 'ماذا ينقص في البيت؟'],
-      explanation: 'سؤال جاهز عند الطبيب.',
+      explanation:
+          '[[fehlen]] تعني «ينقص»، و[[Ihnen]] تعني «لحضرتك». حرفياً: ماذا '
+          'ينقصك؟ أي: ممّ تشكو؟',
     ),
     FillBlankExercise(
       sentence: 'Der Arzt sagt, ich ___ viel Wasser trinken.',
@@ -158,7 +160,9 @@ const a1Doctor = Lesson(
       prompt: 'أكمل: [[Mein Hals tut ___.]]',
       answer: 'weh',
       topic: 'pain',
-      explanation: '[[wehtun]]: [[tut weh]].',
+      explanation:
+          '[[wehtun]] فعل منفصل: الجذر في مكان الفعل، والسابقة في آخر الجملة: '
+          '[[tut … weh]].',
     ),
     FillBlankExercise(
       sentence: 'Ich habe eine ___. Ich habe Husten und Schnupfen.',
@@ -191,7 +195,9 @@ const a1Doctor = Lesson(
       answer: 'fehlt',
       distractors: ['tut', 'hat'],
       topic: 'doctor-questions',
-      explanation: 'عبارة جاهزة: [[Was fehlt Ihnen?]]',
+      explanation:
+          'الفاعل هو [[Was]]، ومعه ينتهي الفعل بـ[[-t]]: [[fehlt]]. والشخص '
+          'بعد [[fehlen]] في Dativ: [[Ihnen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'الطبيب يسأل: [[Seit wann haben Sie Fieber?]] ماذا تجيب؟',
@@ -245,7 +251,7 @@ const a1Doctor = Lesson(
       prompt: 'أكمل: [[Ihr ___ zu Hause bleiben.]] (sollen)',
       answer: 'sollt',
       topic: 'advice',
-      explanation: '[[ihr sollt]].',
+      explanation: 'مع [[ihr]] ينتهي الفعل بـ[[-t]]: [[ihr sollt]].',
     ),
   ],
   words: a1DoctorWords,

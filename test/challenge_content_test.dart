@@ -129,7 +129,8 @@ void main() {
       for (final MapEntry(:key, value: wrong) in set.items.entries) {
         final parts = key.split('/');
         if (parts[1] != 'word') {
-          expect(wrong, hasLength(1), reason: key);
+          // خيار رابع، ولا ثلاثة يعوّضو خيارات الدرس.
+          expect(wrong.length, anyOf(1, 3), reason: key);
           continue;
         }
         expect(wrong, hasLength(3), reason: key);

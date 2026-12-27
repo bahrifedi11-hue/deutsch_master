@@ -152,7 +152,9 @@ const a1SeparableVerbs = Lesson(
       answer: 'fern',
       distractors: ['an', 'aus'],
       topic: 'split',
-      explanation: '[[fernsehen]]: [[sehen … fern]].',
+      explanation:
+          '[[fernsehen]] فعل منفصل: الجذر في مكان الفعل، والسابقة في آخر '
+          'الجملة: [[sehen … fern]].',
     ),
     TypingExercise(
       prompt: 'أكمل بالسابقة: [[Räum bitte dein Zimmer ___!]] (رتّب)',

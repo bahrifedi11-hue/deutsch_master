@@ -23,7 +23,7 @@ const b1Challenges = <Map<String, List<String>>>[
       'die Urgroßvaters',
       'die Urgroßvateren',
     ],
-    'b1-12-passive-past/support/0': ['wurdest'],
+    'b1-12-passive-past/support/0': ['wurden', 'wurdest', 'worden'],
     'b1-04-past-perfect/support/1': ['vergaßen'],
     'b1-12-passive-past/exercises/1': ['werden'],
     'b1-06-genitive/support/7': ['das'],
@@ -151,7 +151,7 @@ const b1Challenges = <Map<String, List<String>>>[
     ],
     'b1-20-two-part-connectors/support/5': ['Er hat nur einen Bruder.'],
     'b1-14-state-passive/support/12': ['haben'],
-    'b1-13-passive-modal/support/6': ['muss'],
+    'b1-13-passive-modal/support/6': ['musste', 'muss', 'musst'],
   },
   // b1-battle-07 · الربع 2
   {
@@ -456,7 +456,7 @@ const b1Challenges = <Map<String, List<String>>>[
   // b1-battle-19 · الربع 4
   {
     'b1-41-adjectival-nouns/support/0': ['Krankes'],
-    'b1-42-arguments/support/11': ['daran'],
+    'b1-42-arguments/support/11': ['damit', 'davon', 'darum'],
     'b1-38-noun-formation/word/die Mehrheit/plural': [
       'die Mehrheite',
       'die Mehrheit',

@@ -91,7 +91,9 @@ const c1IdiomsAdvanced = Lesson(
     WordOrderExercise(
       sentence: 'Wir müssen in den sauren Apfel beißen.',
       translation: 'علينا أن نقبل بالأمر المزعج.',
-      explanation: 'التعبير ثابت، والفعل [[beißen]] في الآخر.',
+      explanation:
+          'مع [[müssen]] يذهب المصدر [[beißen]] إلى الآخر. و[[in]] للاتّجاه + '
+          'Akkusativ: [[in den sauren Apfel]].',
     ),
     TypingExercise(
       prompt: 'أكمل بكلمة واحدة: [[Bitte spiel mit offenen ___!]] (كن صريحاً)',
@@ -173,7 +175,9 @@ const c1IdiomsAdvanced = Lesson(
       answer: 'Messers',
       distractors: ['Schwertes', 'Nadels'],
       topic: 'form',
-      explanation: 'التعبير: [[auf Messers Schneide stehen]].',
+      explanation:
+          'حدّ السكّين رفيع، فالأمر قد يميل إلى أيّ جهة: [[auf Messers '
+          'Schneide stehen]]. و[[Messers]] Genitiv قبل الاسم.',
     ),
     FillBlankExercise(
       sentence: 'Du musst wohl in den ___ Apfel beißen.',
@@ -201,7 +205,9 @@ const c1IdiomsAdvanced = Lesson(
       answer: 'spielen',
       distractors: ['legen', 'werfen'],
       topic: 'form',
-      explanation: 'التعبير: [[mit offenen Karten spielen]].',
+      explanation:
+          'من يلعب بأوراق مكشوفة لا يخفي شيئاً، والفعل مع الأوراق هو '
+          '[[spielen]]: [[mit offenen Karten spielen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أين تناسب التعابير المجازية أقلّ؟',
@@ -247,7 +253,9 @@ const c1IdiomsAdvanced = Lesson(
       sentence: 'Er hat den Nagel auf den Kopf getroffen.',
       translation: 'أصاب كبد الحقيقة.',
       topic: 'form',
-      explanation: 'الفعل يتصرّف، والباقي ثابت.',
+      explanation:
+          'في Perfekt يتصرّف [[haben]] في المكان الثاني، و[[getroffen]] في '
+          'الآخر، وبينهما الصورة: [[den Nagel auf den Kopf]].',
     ),
   ],
   words: c1IdiomsAdvancedWords,

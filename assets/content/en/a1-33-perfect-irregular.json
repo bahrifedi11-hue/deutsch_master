@@ -83,6 +83,10 @@
     "text": "We saw lots of birds in the forest.",
     "source": "adeb65c2"
   },
+  "a1-33-perfect-irregular/exercises/1/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]], not [[-t]]. Here the vowel does not change: [[sehen → gesehen]].",
+    "source": "676c1d69"
+  },
   "a1-33-perfect-irregular/exercises/2/explanation": {
     "text": "After [[Gestern]] at the start comes [[habe]], then [[ich]].",
     "source": "c2df084d"
@@ -94,6 +98,10 @@
   "a1-33-perfect-irregular/exercises/3/prompt": {
     "text": "Write the past participle of [[schreiben]]",
     "source": "d411c05b"
+  },
+  "a1-33-perfect-irregular/exercises/3/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]] and the vowel changes ([[ei → ie]]): [[schreiben → geschrieben]].",
+    "source": "e8832073"
   },
   "a1-33-perfect-irregular/exercises/4/explanation": {
     "text": "The time first, then [[habe]], then [[ich]], and [[getroffen]] at the end.",
@@ -139,17 +147,33 @@
     "text": "The children drank juice.",
     "source": "5f762378"
   },
+  "a1-33-perfect-irregular/support/0/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]] and the vowel changes ([[i → u]]): [[trinken → getrunken]].",
+    "source": "c18bbcaf"
+  },
   "a1-33-perfect-irregular/support/1/prompt": {
     "text": "What is the past participle of [[treffen]]?",
     "source": "3eddcd47"
+  },
+  "a1-33-perfect-irregular/support/1/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]] and the vowel changes ([[e → o]]): [[treffen → getroffen]].",
+    "source": "4fe136ef"
   },
   "a1-33-perfect-irregular/support/2/prompt": {
     "text": "Write the past participle of [[sehen]]",
     "source": "0d451b0b"
   },
+  "a1-33-perfect-irregular/support/2/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]], not [[-t]]. Here the vowel does not change: [[sehen → gesehen]].",
+    "source": "676c1d69"
+  },
   "a1-33-perfect-irregular/support/3/translation": {
     "text": "She took a piece of cake.",
     "source": "869b4781"
+  },
+  "a1-33-perfect-irregular/support/3/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]] and the vowel changes ([[e → o]]): [[nehmen → genommen]].",
+    "source": "f5fe3c6a"
   },
   "a1-33-perfect-irregular/support/4/explanation": {
     "text": "[[gegessen]] at the end.",
@@ -171,9 +195,17 @@
     "text": "Write the past participle of [[lesen]]",
     "source": "b920dd9f"
   },
+  "a1-33-perfect-irregular/support/6/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]], not [[-t]]. Here the vowel does not change: [[lesen → gelesen]].",
+    "source": "4eadf6d1"
+  },
   "a1-33-perfect-irregular/support/7/translation": {
     "text": "I wrote you an email.",
     "source": "f3f0060a"
+  },
+  "a1-33-perfect-irregular/support/7/explanation": {
+    "text": "Irregular verb: the participle takes [[ge-…-en]] and the vowel changes ([[ei → ie]]): [[schreiben → geschrieben]].",
+    "source": "e8832073"
   },
   "a1-33-perfect-irregular/support/8/explanation": {
     "text": "After the time, the verb comes second: [[habe ich]].",
@@ -223,9 +255,13 @@
     "text": "Complete: [[___ Woche habe ich Oma besucht.]] (last week)",
     "source": "be19c18c"
   },
+  "a1-33-perfect-irregular/support/12/explanation": {
+    "text": "A time expression without a preposition is in the accusative. [[die Woche]] is feminine, and the adjective takes [[-e]]: [[letzte Woche]].",
+    "source": "af67ebb0"
+  },
   "a1-33-perfect-irregular/support/13/explanation": {
-    "text": "The past: [[Gestern]].",
-    "source": "6c1eafd1"
+    "text": "[[habe … gesehen]] is in the past, so we need a word for the past: [[gestern]] (yesterday).",
+    "source": "2d295c8d"
   },
   "a1-33-perfect-irregular/support/13/translation": {
     "text": "Yesterday I saw a horse.",

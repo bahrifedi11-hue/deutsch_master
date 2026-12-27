@@ -125,7 +125,9 @@ const c1InsofarClauses = Lesson(
           'أكمل بكلمة واحدة: [[Die These ist insofern neu, ___ niemand sie '
           'bisher geprüft hat.]]',
       answer: 'als',
-      explanation: 'الثنائي الثابت: [[insofern …, als …]]',
+      explanation:
+          '[[insofern]] تعلن الحدّ، و[[als]] تُدخل الجملة التي تشرحه، والفعل '
+          'في آخرها: [[insofern …, als …]]',
     ),
   ],
   quiz: [

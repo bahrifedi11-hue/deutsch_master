@@ -163,6 +163,10 @@
     "text": "Je suis stressé parce que je travaille beaucoup.",
     "source": "fe2fdd2b"
   },
+  "a2-18-weil/support/4/explanation": {
+    "text": "Après [[weil]], c’est une subordonnée : le verbe conjugué va à la fin : [[weil ich viel arbeite]].",
+    "source": "0626a21f"
+  },
   "a2-18-weil/support/5/explanation": {
     "text": "Après une phrase avec [[weil]] au début, le verbe principal vient en premier : [[…, esse ich]].",
     "source": "5d9850f6"
@@ -174,6 +178,10 @@
   "a2-18-weil/support/6/prompt": {
     "text": "Quelle phrase est correcte ?",
     "source": "2bbbb483"
+  },
+  "a2-18-weil/support/6/explanation": {
+    "text": "Après [[weil]], c’est une subordonnée : le verbe conjugué va à la fin : [[weil sie traurig ist]].",
+    "source": "1b43d728"
   },
   "a2-18-weil/support/7/explanation": {
     "text": "Le verbe [[bin]] est en deuxième position : c’est donc [[denn]].",
@@ -219,6 +227,10 @@
     "text": "Il est malade, c’est pourquoi il ne vient pas.",
     "source": "1b2da91b"
   },
+  "a2-18-weil/support/11/explanation": {
+    "text": "[[deshalb]] est en première position, donc le verbe vient juste après, puis le sujet : [[deshalb kommt er]].",
+    "source": "0e54ac95"
+  },
   "a2-18-weil/support/12/explanation": {
     "text": "L’ordre normal ([[hat]] en deuxième position) : [[denn]].",
     "source": "55baf355"
@@ -238,6 +250,10 @@
   "a2-18-weil/support/14/translation": {
     "text": "Nous avons gagné, c’est pourquoi nous faisons la fête aujourd’hui.",
     "source": "32523c5c"
+  },
+  "a2-18-weil/support/14/explanation": {
+    "text": "La fête est la conséquence de la victoire : [[deshalb]]. Le verbe vient juste après, puis le sujet : [[deshalb feiern wir]].",
+    "source": "da422faf"
   },
   "word/weil/meaning": {
     "text": "parce que",

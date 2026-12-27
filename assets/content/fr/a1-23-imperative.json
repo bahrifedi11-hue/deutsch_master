@@ -40,8 +40,8 @@
     "source": "065ced69"
   },
   "a1-23-imperative/sections/4/body": {
-    "text": "Des expressions toutes faites pour indiquer le chemin :",
-    "source": "e910f6ee"
+    "text": "Pour indiquer le chemin, on dit :",
+    "source": "1e858596"
   },
   "a1-23-imperative/sections/4/phrases/0/translation": {
     "text": "Allez tout droit.",
@@ -124,8 +124,8 @@
     "source": "c61e71b0"
   },
   "a1-23-imperative/exercises/4/explanation": {
-    "text": "[[neben]] = à côté de. Apprends [[neben der Post]] comme une expression toute faite.",
-    "source": "45f68470"
+    "text": "Question [[Wo?]] (où ?) → [[neben]] (à côté de) + Dativ. [[die Post]] est féminin, et [[die]] devient [[der]] : [[neben der Post]].",
+    "source": "034b496a"
   },
   "a1-23-imperative/exercises/4/translation": {
     "text": "La banque est à côté de la poste.",
@@ -179,6 +179,10 @@
     "text": "Complète : [[___ Sie geradeaus!]] (allez)",
     "source": "b2cabd3e"
   },
+  "a1-23-imperative/support/3/explanation": {
+    "text": "À l’impératif avec [[Sie]] : l’infinitif d’abord, puis [[Sie]] : [[Gehen Sie geradeaus!]]",
+    "source": "16665dce"
+  },
   "a1-23-imperative/support/4/explanation": {
     "text": "[[entlang]] = le long de.",
     "source": "70d256fe"
@@ -227,9 +231,17 @@
     "text": "Écris l’impératif de [[kommen]] avec [[du]]",
     "source": "4bed9e12"
   },
+  "a1-23-imperative/support/8/explanation": {
+    "text": "À l’impératif avec [[du]], on prend la forme de [[du]] sans [[-st]] et sans pronom : [[du kommst]] → [[Komm!]].",
+    "source": "96c0150c"
+  },
   "a1-23-imperative/support/9/prompt": {
     "text": "Quel impératif est correct ?",
     "source": "112c4c88"
+  },
+  "a1-23-imperative/support/9/explanation": {
+    "text": "À l’impératif avec [[du]], on prend la forme de [[du]] sans [[-st]] et sans pronom : [[du gibst]] → [[Gib!]].",
+    "source": "02e8811a"
   },
   "a1-23-imperative/support/10/explanation": {
     "text": "[[sein]] avec [[ihr]] : [[Seid!]]",
@@ -266,6 +278,10 @@
   "a1-23-imperative/support/14/prompt": {
     "text": "Complète : [[Ruf mich morgen ___!]] (appelle-moi)",
     "source": "478a42d8"
+  },
+  "a1-23-imperative/support/14/explanation": {
+    "text": "À l’impératif aussi, le verbe se sépare : le radical d’abord, la particule à la fin. [[anrufen]] : [[Ruf … an!]]",
+    "source": "92c05ef7"
   },
   "word/die Haltestelle/meaning": {
     "text": "l’arrêt (de bus)",

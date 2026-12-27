@@ -52,8 +52,8 @@
     "source": "c479841f"
   },
   "a2-12-past-narration/exercises/0/explanation": {
-    "text": "Au passé : [[es gab]].",
-    "source": "c10b5658"
+    "text": "Le sujet [[es]] est toujours au singulier, et [[geben]] est irrégulier au passé : [[es gibt → es gab]].",
+    "source": "686cbf19"
   },
   "a2-12-past-narration/exercises/0/translation": {
     "text": "Il n’y avait pas de pharmacie au village.",
@@ -115,17 +115,33 @@
     "text": "À cette époque, tu étais encore un enfant.",
     "source": "011e3265"
   },
+  "a2-12-past-narration/support/0/explanation": {
+    "text": "Le passé de [[sein]] est [[war]], et avec [[du]] on ajoute [[-st]] : [[du warst]].",
+    "source": "74015a60"
+  },
   "a2-12-past-narration/support/1/prompt": {
     "text": "Quel est le prétérit de [[werden]] avec [[wir]] ?",
     "source": "9f129c47"
+  },
+  "a2-12-past-narration/support/1/explanation": {
+    "text": "Le passé de [[werden]] est [[wurd-]] + la terminaison. Avec [[wir]] : [[-en]] → [[wir wurden]].",
+    "source": "a880561d"
   },
   "a2-12-past-narration/support/2/translation": {
     "text": "La première année, elle avait souvent le mal du pays.",
     "source": "54c97cd5"
   },
+  "a2-12-past-narration/support/2/explanation": {
+    "text": "Le passé de [[haben]] commence par [[hatt-]], et avec [[sie]] (elle) on ajoute [[-e]] : [[sie hatte]].",
+    "source": "35cd005d"
+  },
   "a2-12-past-narration/support/3/prompt": {
     "text": "Complète : [[Er ___ mit 30 Jahren Vater.]] (il est devenu)",
     "source": "f7096330"
+  },
+  "a2-12-past-narration/support/3/explanation": {
+    "text": "Le passé de [[werden]] est [[wurd-]] + la terminaison. Avec [[er]] : [[-e]] → [[er wurde]].",
+    "source": "85694c59"
   },
   "a2-12-past-narration/support/4/explanation": {
     "text": "[[war]] est en deuxième position après [[Am Anfang]].",
@@ -138,6 +154,10 @@
   "a2-12-past-narration/support/5/translation": {
     "text": "À cette époque, il n’y avait pas encore Internet.",
     "source": "3495fee8"
+  },
+  "a2-12-past-narration/support/5/explanation": {
+    "text": "Le sujet [[es]] est toujours au singulier, et [[geben]] est irrégulier au passé : [[es gibt → es gab]].",
+    "source": "686cbf19"
   },
   "a2-12-past-narration/support/6/explanation": {
     "text": "[[es gab]] est au passé.",
@@ -170,6 +190,10 @@
   "a2-12-past-narration/support/8/prompt": {
     "text": "Écris le passé de [[es gibt]]",
     "source": "500fabc7"
+  },
+  "a2-12-past-narration/support/8/explanation": {
+    "text": "Le sujet [[es]] est toujours au singulier, et [[geben]] est irrégulier au passé : [[es gibt → es gab]].",
+    "source": "686cbf19"
   },
   "a2-12-past-narration/support/9/explanation": {
     "text": "[[gab]] en deuxième position, et [[einen Markt]] à l’accusatif.",

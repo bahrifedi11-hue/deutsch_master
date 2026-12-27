@@ -2,6 +2,8 @@
 
 800 سؤال: 20 مجموعة لكل مستوى من A1 إلى B2، و5 مجموعات لكل ربع من دروس المستوى. الجواب الصحيح ✓، والخيار الذي كُتب للتحدّي (جديد): هو وحده لم يُراجَع من قبل. في أسئلة الكلمات اختيرت الخيارات الثلاثة الخاطئة من الدرس نفسه ومن النوع نفسه.
 
+ترجمة جملة الفراغ لا تظهر للطالب وقت اللعب، بل في النتيجة مع كل سؤال خاطئ. لذلك يجب أن يكون الجواب ✓ وحده صحيحاً **من غير الترجمة** أيضاً. في 25 سؤالاً تغيّرت الخيارات الثلاثة كلّها لهذا السبب (كلّها «جديد»).
+
 **المطلوب:** هل الجواب ✓ هو الوحيد الصحيح؟ وهل الخيار (جديد) خاطئ بلا شكّ؟ اكتب رقم المجموعة والسؤال، مثلاً: «a2-battle-04، السؤال 3: خياران صحيحان».
 
 > هذا الملفّ يكتبه `tool/battle_questions_test.dart`. التصحيح في `lib/data/challenges/`، ثم يُعاد توليد الملفّ.
@@ -58,7 +60,7 @@
 7. ربّما تأتي سارة اليوم. — **Vielleicht \_\_\_ Sara heute.**<br>kommst · kommt ✓ · komme (جديد) · kommen<br>`a1-04-word-order/support/2`
 8. أربعون، خمسون، ستون، سبعون — **vierzig, fünfzig, \_\_\_, siebzig**<br>sechzehn · sechzig ✓ · sechsig (جديد) · sechszig<br>`a1-01-numbers/support/2`
 9. ما معنى هذه الكلمة؟ — **das Paar**<br>سترة · زوج ✓ · سروال · جزمة<br>`a1-07-plural/word/das Paar/meaning`
-10. هل يمكنك تهجئة هذا من فضلك؟ — **Können Sie das bitte \_\_\_?**<br>buchstabieren ✓ · ankreuzen · bedeuten · heißen (جديد)<br>`a1-05-questions/support/13`
+10. هل يمكنك تهجئة هذا من فضلك؟ — **Können Sie das bitte \_\_\_?**<br>buchstabieren ✓ · buchstabiert (جديد) · buchstabiere (جديد) · bedeuten (جديد)<br>`a1-05-questions/support/13`
 
 ### a1-battle-05 · الربع 1
 
@@ -95,7 +97,7 @@
 5. ما معنى هذه الكلمة؟ — **das Gewitter**<br>عاصفة رعدية ✓ · درجة · الطقس · المناخ<br>`a1-18-weather/word/das Gewitter/meaning`
 6. ما جمع هذا الاسم؟ — **der Eingang**<br>die Eingangen · die Eingangs · die Eingange · die Eingänge ✓<br>`a1-17-modal-verbs-2/word/der Eingang/plural`
 7. لا أسكن في برلين. — **Ich wohne \_\_\_ in Berlin.**<br>keine · nicht ✓ · nichts (جديد) · kein<br>`a1-11-negation/support/5`
-8. المعلّمة تشرح المهمّة. — **Die Lehrerin \_\_\_ die Aufgabe.**<br>erklären · erklärst (جديد) · klärt · erklärt ✓<br>`a1-14-separable-verbs/support/12`
+8. المعلّمة تشرح المهمّة. — **Die Lehrerin \_\_\_ die Aufgabe.**<br>erklärst (جديد) · erkläre (جديد) · erklären (جديد) · erklärt ✓<br>`a1-14-separable-verbs/support/12`
 9. لا يُسمح للأطفال باللعب هنا. — **Kinder \_\_\_ hier nicht spielen.**<br>dürfen ✓ · darfst (جديد) · darf · dürft<br>`a1-17-modal-verbs-2/support/4`
 10. لن تأتي اليوم. — **Sie kommt heute \_\_\_.**<br>nichts · nicht ✓ · keine (جديد) · kein<br>`a1-11-negation/support/7`
 
@@ -105,10 +107,10 @@
 2. لا أستطيع السباحة. لم أتعلّمها أبداً. — **Ich \_\_\_ nicht schwimmen. Ich habe es nie gelernt.**<br>will · möchte · kann ✓ · darf (جديد)<br>`a1-16-modal-verbs-1/support/10`
 3. ما جمع هذا الاسم؟ — **die Party**<br>die Party · die Partye · die Partys ✓ · die Partyen<br>`a1-10-accusative-pronouns/word/die Party/plural`
 4. الهدية رائعة. أحبّها. — **Das Geschenk ist toll. Ich mag \_\_\_.**<br>ihr (جديد) · ihn · es ✓ · sie<br>`a1-10-accusative-pronouns/support/5`
-5. هل هذه سيارتكم يا أطفال؟ — **Ist das \_\_\_ Auto, Kinder?**<br>euer ✓ · unser · eure · euren (جديد)<br>`a1-12-possessives/support/1`
+5. هل هذه سيارتكم يا أطفال؟ — **Ist das \_\_\_ Auto, Kinder?**<br>euer ✓ · euren (جديد) · eure (جديد) · eurer (جديد)<br>`a1-12-possessives/support/1`
 6. كيف تقول «ساعة (مدّة)» بالألمانية؟<br>die Verspätung · die Sekunde · der Mittag · die Stunde ✓<br>`a1-13-time/word/die Stunde/translate`
 7. كيف تقول «المطر» بالألمانية؟<br>der Grad · der Wetterbericht · die Jahreszeit · der Regen ✓<br>`a1-18-weather/word/der Regen/translate`
-8. سيدة روت، ما رقم هاتفك؟ — **Frau Roth, wie ist \_\_\_ Telefonnummer?**<br>Ihre ✓ · ihre · deine · Ihr (جديد)<br>`a1-12-possessives/support/2`
+8. سيدة روت، ما رقم هاتفك؟ — **Frau Roth, wie ist \_\_\_ Telefonnummer?**<br>Ihre ✓ · Ihr (جديد) · deine (جديد) · Ihren (جديد)<br>`a1-12-possessives/support/2`
 9. اليوم إنها تمطر. — **Heute regnet \_\_\_.**<br>es ✓ · er · ihr (جديد) · sie<br>`a1-18-weather/exercises/0`
 10. هل يمكن أن نؤجّل الموعد إلى الجمعة؟ — **Können wir den Termin auf Freitag \_\_\_?**<br>passen · absagen · beginnen (جديد) · verschieben ✓<br>`a1-15-appointments/support/12`
 
@@ -162,7 +164,7 @@
 7. يجب ألّا تدخّن (قال الطبيب). — **Du \_\_\_ nicht rauchen.**<br>sollt (جديد) · soll · sollst ✓ · sollen<br>`a1-27-doctor/support/10`
 8. علبة طماطم من فضلك. — **Eine \_\_\_ Tomaten, bitte.**<br>Liter · Dose ✓ · Kilo · Glas (جديد)<br>`a1-21-shopping/support/1`
 9. ما معنى هذه الكلمة؟ — **der Park**<br>مفترق طرق · حديقة عامّة ✓ · خريطة المدينة · موقف (حافلة)<br>`a1-23-imperative/word/der Park/meaning`
-10. انزل عند الموقف! — **Steig an der Haltestelle \_\_\_!**<br>aus ✓ · zu (جديد) · ab · an<br>`a1-23-imperative/support/11`
+10. انزل عند الموقف! — **Steig an der Haltestelle \_\_\_!**<br>aus ✓ · mit (جديد) · an (جديد) · vor (جديد)<br>`a1-23-imperative/support/11`
 
 ### a1-battle-13 · الربع 3
 
@@ -247,13 +249,13 @@
 1. دفعنا الفاتورة. — **Wir haben die Rechnung \_\_\_.**<br>gebezahlt · bezahlen · bezahlt ✓ · bezahle (جديد)<br>`a1-32-perfect-regular/support/11`
 2. ما معنى هذه الكلمة؟ — **der Besen**<br>نبتة · مكنسة ✓ · دلو · أعمال البيت<br>`a1-32-perfect-regular/word/der Besen/meaning`
 3. ما معنى هذه الكلمة؟ — **der Kuchen**<br>رأس السنة (أوّل يوم) · مفاجأة · أغنية · كعكة ✓<br>`a1-30-celebrations/word/der Kuchen/meaning`
-4. نسكن في غراتس منذ 2020. — **Wir wohnen \_\_\_ 2020 in Graz.**<br>vor · bis · für (جديد) · seit ✓<br>`a1-35-past-sein-haben/support/12`
+4. نسكن في غراتس منذ 2020. — **Wir wohnen \_\_\_ 2020 in Graz.**<br>vor (جديد) · für (جديد) · am (جديد) · seit ✓<br>`a1-35-past-sein-haben/support/12`
 5. يهدي زوجته زهوراً. — **Er \_\_\_ seiner Frau Blumen.**<br>schenken · schenke (جديد) · schenkt ✓ · schenkst<br>`a1-30-celebrations/support/5`
 6. ما معنى هذه الكلمة؟ — **das Theater**<br>نادٍ / جمعية · مسرح ✓ · حفلة موسيقية · معرض<br>`a1-28-hobbies/word/das Theater/meaning`
 7. أهدي أبي كتاباً. — **Ich \_\_\_ meinem Vater ein Buch.**<br>schenkst (جديد) · schenkt · schenken · schenke ✓<br>`a1-30-celebrations/exercises/2`
 8. نادراً ما نذهب إلى الحفلات. — **Selten \_\_\_ wir ins Konzert.**<br>wir gehen · gehst (جديد) · geht · gehen ✓<br>`a1-28-hobbies/support/7`
-9. أمس رأيت حصاناً. — **\_\_\_ habe ich ein Pferd gesehen.**<br>Morgen · Jetzt · Bald (جديد) · Gestern ✓<br>`a1-33-perfect-irregular/support/13`
-10. جدّاي يسكنان في الريف. — **Meine Großeltern wohnen \_\_\_ Land.**<br>am · auf das (جديد) · auf dem ✓ · in den<br>`a1-31-travel/support/10`
+9. أمس رأيت حصاناً. — **\_\_\_ habe ich ein Pferd gesehen.**<br>Morgen (جديد) · Bald (جديد) · Übermorgen (جديد) · Gestern ✓<br>`a1-33-perfect-irregular/support/13`
+10. جدّاي يسكنان في الريف. — **Meine Großeltern wohnen \_\_\_ Land.**<br>auf das (جديد) · in das (جديد) · auf dem ✓ · in den (جديد)<br>`a1-31-travel/support/10`
 
 ### a1-battle-20 · الربع 4
 
@@ -315,7 +317,7 @@
 2. سترتي معلّقة في الممرّ على العلّاقة. — **Meine Jacke \_\_\_ im Flur am Haken.**<br>hängt ✓ · hängen (جديد) · steht · liegt<br>`a2-06-two-way-location/support/14`
 3. هل تذهب اليوم إلى الملعب؟ — **Gehst du heute \_\_\_ Stadion?**<br>nach · zur · beim (جديد) · zum ✓<br>`a2-04-dative-prepositions/support/13`
 4. كيف تقول «محطّة وقود» بالألمانية؟<br>das Einkaufszentrum · der Kiosk · die Tankstelle ✓ · die Nähe<br>`a2-04-dative-prepositions/word/die Tankstelle/translate`
-5. القارورة في الثلّاجة. — **Die Flasche \_\_\_ im Kühlschrank.**<br>liegt · stellt (جديد) · sitzt · steht ✓<br>`a2-06-two-way-location/exercises/2`
+5. القارورة في الثلّاجة. — **Die Flasche \_\_\_ im Kühlschrank.**<br>stellt (جديد) · hängt (جديد) · sitzt (جديد) · steht ✓<br>`a2-06-two-way-location/exercises/2`
 6. أُعطي الرجل المفتاح. — **Ich gebe \_\_\_ Mann den Schlüssel.**<br>des (جديد) · der · dem ✓ · den<br>`a2-01-dative-articles/exercises/0`
 7. ما معنى هذه الكلمة؟ — **der Geschmack**<br>ذوق / طعم ✓ · جلد · نظّارة شمسية · ربطة عنق<br>`a2-02-dative-pronouns/word/der Geschmack/meaning`
 8. في المساء أكون دائماً في البيت. — **Am Abend bin ich immer zu \_\_\_.**<br>Häuser · Haus · Hauses (جديد) · Hause ✓<br>`a2-04-dative-prepositions/support/10`
@@ -332,7 +334,7 @@
 6. ما جمع هذا الاسم؟ — **das Dach**<br>die Dächer ✓ · die Dache · die Dachen · die Dachs<br>`a2-06-two-way-location/word/das Dach/plural`
 7. بعد المباراة نذهب ساعة إلى المقهى. — **Nach \_\_\_ Spiel gehen wir für eine Stunde ins Café.**<br>den · das · der (جديد) · dem ✓<br>`a2-05-accusative-prepositions/support/7`
 8. ما جمع هذا الاسم؟ — **die Nachbarschaft**<br>die Nachbarschaft · die Nachbarschafte · die Nachbarschafts · die Nachbarschaften ✓<br>`a2-03-dative-verbs/word/die Nachbarschaft/plural`
-9. سيّد فيبر، هل أستطيع مساعدتك؟ — **Herr Weber, kann ich \_\_\_ helfen?**<br>ihnen · Ihr (جديد) · Sie · Ihnen ✓<br>`a2-02-dative-pronouns/support/4`
+9. سيّد فيبر، هل أستطيع مساعدتك؟ — **Herr Weber, kann ich \_\_\_ helfen?**<br>Sie (جديد) · Ihre (جديد) · Ihr (جديد) · Ihnen ✓<br>`a2-02-dative-pronouns/support/4`
 10. الصناديق في المطبخ. — **Die Kisten stehen schon in \_\_\_ Küche.**<br>den · der ✓ · das (جديد) · die<br>`a2-07-two-way-direction/support/5`
 
 ### a2-battle-06 · الربع 2
@@ -352,21 +354,21 @@
 
 1. ما جمع هذا الاسم؟ — **die Chance**<br>die Chancen ✓ · die Chance · die Chancer · die Chances<br>`a2-12-past-narration/word/die Chance/plural`
 2. ندفع ببطاقات مختلفة. — **Wir bezahlen mit \_\_\_ Karten.**<br>verschiedener · verschiedenen ✓ · verschiedenes (جديد) · verschiedene<br>`a2-17-adjective-no-article/support/14`
-3. لماذا لم تستطع الاتّصال؟ — **Warum \_\_\_ du nicht anrufen?**<br>konnte · kannst · konntest ✓ · konnten (جديد)<br>`a2-11-past-modal-verbs/support/12`
-4. كان عليه أن يكون في البيت في الثامنة. — **Er \_\_\_ um acht Uhr zu Hause sein.**<br>sollte ✓ · soll · solltest (جديد) · sollten<br>`a2-11-past-modal-verbs/support/5`
+3. لماذا لم تستطع الاتّصال؟ — **Warum \_\_\_ du nicht anrufen?**<br>konnte (جديد) · konnten (جديد) · konntest ✓ · konntet (جديد)<br>`a2-11-past-modal-verbs/support/12`
+4. كان عليه أن يكون في البيت في الثامنة. — **Er \_\_\_ um acht Uhr zu Hause sein.**<br>sollte ✓ · sollten (جديد) · solltet (جديد) · solltest (جديد)<br>`a2-11-past-modal-verbs/support/5`
 5. المرأة الرشيقة هي خالتي. — **Die \_\_\_ Frau ist meine Tante.**<br>schlankes (جديد) · schlanken · schlanke ✓ · schlanker<br>`a2-15-adjective-definite/support/0`
 6. ما جمع هذا الاسم؟ — **die Stimmung**<br>die Stimmungs · die Stimmungen ✓ · die Stimmung · die Stimmunge<br>`a2-18-weil/word/die Stimmung/plural`
-7. هل كان يُسمح لك بمشاهدة التلفاز كثيراً في طفولتك؟ — **\_\_\_ du als Kind viel fernsehen?**<br>Durfte · Durften (جديد) · Darfst · Durftest ✓<br>`a2-11-past-modal-verbs/support/2`
+7. هل كان يُسمح لك بمشاهدة التلفاز كثيراً في طفولتك؟ — **\_\_\_ du als Kind viel fernsehen?**<br>Durfte (جديد) · Durftet (جديد) · Durften (جديد) · Durftest ✓<br>`a2-11-past-modal-verbs/support/2`
 8. نسكن في أصغر مدينة في البلد. — **Wir wohnen in der \_\_\_ Stadt im Land.**<br>kleinstes (جديد) · kleinste · kleineste · kleinsten ✓<br>`a2-14-superlative/support/12`
 9. ما معنى هذه الكلمة؟ — **der Westen**<br>الغرب ✓ · ساحل · وادٍ · السكّان (عددهم)<br>`a2-14-superlative/word/der Westen/meaning`
 10. أبيع حاسوباً محمولاً كالجديد، عمره سنة فقط. — **Verkaufe \_\_\_ Laptop, nur ein Jahr alt.**<br>neuwertige (جديد) · neuwertiges · neuwertigen ✓ · neuwertiger<br>`a2-17-adjective-no-article/support/5`
 
 ### a2-battle-08 · الربع 2
 
-1. تعرّفت هناك على أناس لطفاء كثيرين. — **Ich \_\_\_ dort viele nette Menschen kennengelernt.**<br>hatte · habe ✓ · bin · war (جديد)<br>`a2-12-past-narration/support/12`
+1. تعرّفت هناك على أناس لطفاء كثيرين. — **Ich \_\_\_ dort viele nette Menschen kennengelernt.**<br>bin (جديد) · habe ✓ · war (جديد) · hat (جديد)<br>`a2-12-past-narration/support/12`
 2. إنّها تمطر، لذلك نبقى في البيت. — **Es regnet, \_\_\_ bleiben wir zu Hause.**<br>dass (جديد) · denn · weil · deshalb ✓<br>`a2-18-weil/exercises/2`
 3. ما جمع هذا الاسم؟ — **die Glatze**<br>die Glatzer · die Glatzen ✓ · die Glatze · die Glatzes<br>`a2-15-adjective-definite/word/die Glatze/plural`
-4. جئنا إلى ألمانيا سنة 2015. — **Wir \_\_\_ 2015 nach Deutschland gekommen.**<br>sind ✓ · haben · seid (جديد) · waren<br>`a2-12-past-narration/support/10`
+4. جئنا إلى ألمانيا سنة 2015. — **Wir \_\_\_ 2015 nach Deutschland gekommen.**<br>sind ✓ · haben (جديد) · hatten (جديد) · seid (جديد)<br>`a2-12-past-narration/support/10`
 5. أيّ رجل طويل تقصد؟ — **Welchen \_\_\_ Mann meinst du?**<br>großen ✓ · großer · großes (جديد) · große<br>`a2-15-adjective-definite/support/14`
 6. اشتعلت النار في الغابة. جاء رجال الإطفاء. — **Im Wald hat es \_\_\_. Die Feuerwehr ist gekommen.**<br>gebrennt · gebrennen · brennen (جديد) · gebrannt ✓<br>`a2-10-perfect-mixed/support/5`
 7. كيف تقول «يحترق / يشتعل» بالألمانية؟<br>diskutieren · brennen ✓ · bringen · denken<br>`a2-10-perfect-mixed/word/brennen/translate`
@@ -394,7 +396,7 @@
 3. هذا الممثّل الجذّاب مشهور جدّاً. — **Dieser \_\_\_ Schauspieler ist sehr berühmt.**<br>attraktiver · attraktives (جديد) · attraktiven · attraktive ✓<br>`a2-15-adjective-definite/support/5`
 4. أشرب القهوة لأنّي متعب. — **Ich trinke Kaffee, \_\_\_ ich bin müde.**<br>deshalb · dass (جديد) · denn ✓ · weil<br>`a2-18-weil/support/7`
 5. الأطفال الصغار يلعبون في الحديقة. — **Die \_\_\_ Kinder spielen im Park.**<br>kleiner · kleines (جديد) · kleine · kleinen ✓<br>`a2-15-adjective-definite/support/9`
-6. في السنة الأولى كانت تحنّ إلى الوطن كثيراً. — **Im ersten Jahr \_\_\_ sie oft Heimweh.**<br>hat · hatte ✓ · hatten · hattest (جديد)<br>`a2-12-past-narration/support/2`
+6. في السنة الأولى كانت تحنّ إلى الوطن كثيراً. — **Im ersten Jahr \_\_\_ sie oft Heimweh.**<br>hattest (جديد) · hatte ✓ · war (جديد) · hattet (جديد)<br>`a2-12-past-narration/support/2`
 7. ما جمع هذا الاسم؟ — **der Grund**<br>die Gründe ✓ · die Grunds · die Grunden · die Grund<br>`a2-18-weil/word/der Grund/plural`
 8. شاي بحليب ساخن، من فضلك. — **Tee mit \_\_\_ Milch, bitte.**<br>heißen (جديد) · heißem · heißer ✓ · heiße<br>`a2-17-adjective-no-article/support/9`
 9. لم يكن في قريتنا طبيب. — **In unserem Dorf gab es \_\_\_ Arzt.**<br>keine (جديد) · keiner · keinen ✓ · kein<br>`a2-12-past-narration/support/7`
@@ -455,7 +457,7 @@
 ### a2-battle-15 · الربع 3
 
 1. سمعت أنّها ستمطر غداً. — **Ich habe gehört, dass es morgen regnen \_\_\_.**<br>sollst · sollt (جديد) · sollen · soll ✓<br>`a2-19-dass/support/7`
-2. نحن متشوّقون للحفل يوم السبت. — **Wir freuen uns \_\_\_ das Fest am Samstag.**<br>für (جديد) · über · auf ✓ · an<br>`a2-23-reflexive-prepositions/support/7`
+2. نحن متشوّقون للحفل يوم السبت. — **Wir freuen uns \_\_\_ das Fest am Samstag.**<br>um (جديد) · für (جديد) · auf ✓ · an (جديد)<br>`a2-23-reflexive-prepositions/support/7`
 3. كيف تقول «دشّ» بالألمانية؟<br>die Dusche ✓ · die Zahnbürste · der Föhn · der Kamm<br>`a2-22-reflexive-verbs/word/die Dusche/translate`
 4. هل آلمك ذراعك مدّة طويلة؟ — **Hat \_\_\_ der Arm lange wehgetan?**<br>dein (جديد) · dich · dir ✓ · du<br>`a2-25-hospital/support/12`
 5. كنّا نودّ مكتباً أكبر. — **Wir \_\_\_ gern ein größeres Büro.**<br>hätte (جديد) · hättet · wären · hätten ✓<br>`a2-26-job-search/support/7`
@@ -501,7 +503,7 @@
 6. أظنّ أنّها ستثلج غداً. — **Ich glaube, dass es morgen schneien \_\_\_.**<br>werden · wird ✓ · wirst (جديد) · werde<br>`a2-35-future/support/12`
 7. ما جمع هذا الاسم؟ — **der Flug**<br>die Flüge ✓ · die Fluge · die Fluger · die Flugs<br>`a2-28-travel-planning/word/der Flug/plural`
 8. فستان العروس؟ أهدتها إيّاه أمّها. — **Das Brautkleid? Die Mutter hat \_\_\_ ihr geschenkt.**<br>es ✓ · ihn (جديد) · ihm · sie<br>`a2-33-family-celebrations/support/14`
-9. أبحث عن شقّة فيها شرفة. — **Ich suche eine Wohnung, die einen Balkon \_\_\_.**<br>habe (جديد) · hat ✓ · hatte · haben<br>`a2-30-flat-hunting/support/8`
+9. أبحث عن شقّة فيها شرفة. — **Ich suche eine Wohnung, die einen Balkon \_\_\_.**<br>hast (جديد) · hat ✓ · haben (جديد) · habe (جديد)<br>`a2-30-flat-hunting/support/8`
 10. كيف تقول «يتخيّل / يعرّف بنفسه» بالألمانية؟<br>beschließen · gründen · vorhaben · sich vorstellen ✓<br>`a2-35-future/word/sich vorstellen/translate`
 
 ### a2-battle-19 · الربع 4
@@ -540,7 +542,7 @@
 4. نظّارة من على الطاولة؟ – نظّارة جدّي. — **\_\_\_ Brille liegt auf dem Tisch? – Die von Opa.**<br>Wen · Wem · Wer (جديد) · Wessen ✓<br>`b1-06-genitive/support/14`
 5. كنّا نزور عمّتنا كلّ يوم أحد. — **Wir \_\_\_ jeden Sonntag unsere Tante.**<br>besuchtest (جديد) · besuchten ✓ · besuchte · besuchtet<br>`b1-01-past-regular/exercises/2`
 6. ما جمع هذا الاسم؟ — **der Urgroßvater**<br>die Urgroßvateren · die Urgroßvaters · die Urgroßväter ✓ · die Urgroßvaterer<br>`b1-06-genitive/word/der Urgroßvater/plural`
-7. اتّصلت بي جارة. (Passiv) — **Ich \_\_\_ von einer Nachbarin angerufen.**<br>werde · wurden · wurdest (جديد) · wurde ✓<br>`b1-12-passive-past/support/0`
+7. اتّصلت بي جارة. (Passiv) — **Ich \_\_\_ von einer Nachbarin angerufen.**<br>wurdest (جديد) · wurden (جديد) · worden (جديد) · wurde ✓<br>`b1-12-passive-past/support/0`
 8. كنت قد نسيت الموعد مرّة أخرى. — **Du hattest den Termin schon wieder \_\_\_.**<br>vergaßt · vergaßen (جديد) · vergessen ✓ · vergisst<br>`b1-04-past-perfect/support/1`
 9. عُثر على حقيبتي أمس. — **Mein Koffer ist gestern gefunden \_\_\_.**<br>worden ✓ · wurde · geworden · werden (جديد)<br>`b1-12-passive-past/exercises/1`
 10. أهل التلاميذ ينتظرون في الخارج. — **Die Eltern \_\_\_ Schüler warten draußen.**<br>das (جديد) · den · die · der ✓<br>`b1-06-genitive/support/7`
@@ -608,7 +610,7 @@
 7. ما معنى هذه الكلمة؟ — **die Schauspielerin**<br>خشبة المسرح · أوبرا · فنّان · ممثّلة ✓<br>`b1-20-two-part-connectors/word/die Schauspielerin/meaning`
 8. ما معنى الجملة؟ — **Er hat weder Bruder noch Schwester.**<br>Er hat keine Geschwister. ✓ · Er hat nur eine Schwester. · Er hat nur einen Bruder. (جديد) · Er hat viele Geschwister.<br>`b1-20-two-part-connectors/support/5`
 9. الصور معلّقة من قبل. — **Die Bilder \_\_\_ schon aufgehängt.**<br>sind ✓ · hat · haben (جديد) · ist<br>`b1-14-state-passive/support/12`
-10. كان يجب أخذ الأطفال باكراً. — **Die Kinder \_\_\_ früh abgeholt werden.**<br>musste · muss (جديد) · mussten ✓ · müssen<br>`b1-13-passive-modal/support/6`
+10. كان يجب أخذ الأطفال باكراً. — **Die Kinder \_\_\_ früh abgeholt werden.**<br>musste (جديد) · musst (جديد) · mussten ✓ · muss (جديد)<br>`b1-13-passive-modal/support/6`
 
 ### b1-battle-07 · الربع 2
 
@@ -769,7 +771,7 @@
 ### b1-battle-19 · الربع 4
 
 1. السيّدة ماير في الفراش. تتكلّم المريضة بصوت منخفض جدّاً. — **Frau Meier liegt im Bett. Die \_\_\_ spricht sehr leise.**<br>Kranken · Kranker · Kranke ✓ · Krankes (جديد)<br>`b1-41-adjectival-nouns/support/0`
-2. تريد تقصير الاستراحة؟ أنا ضدّ ذلك. — **Du willst die Pause kürzen? Ich bin \_\_\_.**<br>damit · dafür · daran (جديد) · dagegen ✓<br>`b1-42-arguments/support/11`
+2. تريد تقصير الاستراحة؟ أنا ضدّ ذلك. — **Du willst die Pause kürzen? Ich bin \_\_\_.**<br>davon (جديد) · damit (جديد) · darum (جديد) · dagegen ✓<br>`b1-42-arguments/support/11`
 3. ما جمع هذا الاسم؟ — **die Mehrheit**<br>die Mehrheite · die Mehrheits · die Mehrheit · die Mehrheiten ✓<br>`b1-38-noun-formation/word/die Mehrheit/plural`
 4. ليس له بيت ولا شقّة، فهو بلا مأوى. — **Er hat kein Haus und keine Wohnung, er ist \_\_\_.**<br>unobdach · obdachbar · obdachlos ✓ · obdachig (جديد)<br>`b1-39-adjective-formation/support/2`
 5. ما جمع هذا الاسم؟ — **die Partei**<br>die Parteis · die Parteien ✓ · die Partei · die Parteier<br>`b1-43-reported-speech/word/die Partei/plural`
@@ -797,7 +799,7 @@
 ### b2-battle-01 · الربع 1
 
 1. كيف تقول «السلامة المهنية» بالألمانية؟<br>die Zuwiderhandlung · die Schutzkleidung · die Anweisung · der Arbeitsschutz ✓<br>`b2-07-sein-zu/word/der Arbeitsschutz/translate`
-2. يُصلَّح الجهاز بشرط أن يكون الضمان ما زال سارياً. — **Das Gerät wird repariert, \_\_\_ noch Garantie besteht.**<br>sofern ✓ · obwohl · trotzdem (جديد) · es sei denn<br>`b2-05-conditional-clauses/support/4`
+2. يُصلَّح الجهاز بشرط أن يكون الضمان ما زال سارياً. — **Das Gerät wird repariert, \_\_\_ noch Garantie besteht.**<br>sofern ✓ · trotzdem (جديد) · es sei denn (جديد) · deshalb (جديد)<br>`b2-05-conditional-clauses/support/4`
 3. كان الصوت خافتاً جداً ولا يكاد يُسمع. — **Der Ton war sehr leise und kaum \_\_\_.**<br>hören · hörend (جديد) · hörbar ✓ · zu hörbar<br>`b2-08-lassen-sich/support/4`
 4. يُعاد المال إلى الزبون. — **\_\_\_ Kunde bekommt das Geld zurückgezahlt.**<br>Der ✓ · Des (جديد) · Den · Dem<br>`b2-10-receive-passive/support/6`
 5. كيف تقول «القدرة على العمل ضمن فريق» بالألمانية؟<br>die Teamfähigkeit ✓ · die Flexibilität · der Quereinsteiger · die Belastbarkeit<br>`b2-13-reported-questions/word/die Teamfähigkeit/translate`
@@ -1004,7 +1006,7 @@
 
 ### b2-battle-17 · الربع 4
 
-1. تردّد وخاف قبل القفزة. — **Vor dem Sprung bekam er \_\_\_ Füße.**<br>warme · nasse · kalte ✓ · heiße (جديد)<br>`b2-50-idioms/support/4`
+1. تردّد وخاف قبل القفزة. — **Vor dem Sprung bekam er \_\_\_ Füße.**<br>heiße (جديد) · warme (جديد) · kalte ✓ · volle (جديد)<br>`b2-50-idioms/support/4`
 2. ما معنى هذه الكلمة؟ — **den Kopf in den Sand stecken**<br>يتجاهل المشكلة ✓ · يخاف ويتردّد · يطفح كيله · يحالفه الحظّ (عامّي)<br>`b2-50-idioms/word/den Kopf in den Sand stecken/meaning`
 3. ما جمع هذا الاسم؟ — **der Schlachthof**<br>die Schlachthofen · die Schlachthofs · die Schlachthof · die Schlachthöfe ✓<br>`b2-45-modal-clauses/word/der Schlachthof/plural`
 4. أريد أن أقدّم لكم اليوم مشروعنا. — **Heute möchte ich Ihnen unser Projekt \_\_\_.**<br>verstellen · bestellen (جديد) · stellen · vorstellen ✓<br>`b2-54-presentations/support/0`
@@ -1038,7 +1040,7 @@
 6. ناقشنا الخطّة طويلاً. — **Wir haben lange über den Plan \_\_\_.**<br>diskutierten (جديد) · diskutieren · gediskutiert · diskutiert ✓<br>`b2-47-foreign-suffixes/support/10`
 7. ما معنى هذه الكلمة؟ — **die Tiefe**<br>ارتفاع (علوّ) · عمق ✓ · عرض (مقاس) · مقبض<br>`b2-46-nouns-from-adjectives/word/die Tiefe/meaning`
 8. كيف تقول «يتنمّر على» بالألمانية؟<br>erörtern · mobben ✓ · einwenden · schlussfolgern<br>`b2-52-opinion-essay/word/mobben/translate`
-9. أريد أن أتكلّم مع مديرك، سيّد كونتس. — **Ich möchte mit \_\_\_ Chef sprechen, Herr Kunz.**<br>Ihrem ✓ · Ihren · Ihrer (جديد) · ihrem<br>`b2-53-formal-complaint-two/support/14`
+9. أريد أن أتكلّم مع مديرك، سيّد كونتس. — **Ich möchte mit \_\_\_ Chef sprechen, Herr Kunz.**<br>Ihrem ✓ · Ihrer (جديد) · Ihr (جديد) · Ihren (جديد)<br>`b2-53-formal-complaint-two/support/14`
 10. سأنجح مهما كان الأمر صعباً. — **Wie schwer es \_\_\_ ist, ich schaffe das.**<br>noch nicht · aber (جديد) · sondern · auch ✓<br>`b2-44-concessive-conditional/exercises/1`
 
 ### b2-battle-20 · الربع 4
@@ -1049,7 +1051,7 @@
 4. حوّل إلى جملة: — **durch langsames Essen**<br>obwohl man langsam isst (جديد) · indem man langsam isst ✓ · ohne dass man langsam isst · bevor man langsam isst<br>`b2-45-modal-clauses/support/5`
 5. يصير الخبز طريّاً بالخميرة. — **Das Brot wird \_\_\_ Hefe locker.**<br>anstatt (جديد) · durch ✓ · indem · ohne dass<br>`b2-45-modal-clauses/support/4`
 6. يدور النص حول رحلة إلى آيسلندا. — **Der Text \_\_\_ von einer Reise nach Island.**<br>erklärt (جديد) · handelt ✓ · zeigt · geht<br>`b2-55-register-summary/exercises/1`
-7. هل يمكنكم إعادة المال إليّ؟ — **Können \_\_\_ mir das Geld zurückzahlen?**<br>Sie ✓ · Ihnen · Ihr (جديد) · sie<br>`b2-53-formal-complaint-two/support/13`
+7. هل يمكنكم إعادة المال إليّ؟ — **Können \_\_\_ mir das Geld zurückzahlen?**<br>Sie ✓ · Ihr (جديد) · Ihre (جديد) · Ihnen (جديد)<br>`b2-53-formal-complaint-two/support/13`
 8. لا سكّر في هذا المشروب. هو خالٍ من السكّر. — **In diesem Getränk ist kein Zucker. Es ist \_\_\_.**<br>zuckerreich · zuckerfrei ✓ · zuckervoll (جديد) · zuckerarm<br>`b2-48-adjective-suffixes-two/exercises/1`
 9. ما جمع هذا الاسم؟ — **der Vortrag**<br>die Vortrags · die Vortragen · die Vorträge ✓ · die Vortrager<br>`b2-54-presentations/word/der Vortrag/plural`
 10. ما جمع هذا الاسم؟ — **der Egoist**<br>die Egoists · die Egoiste · die Egoister · die Egoisten ✓<br>`b2-47-foreign-suffixes/word/der Egoist/plural`

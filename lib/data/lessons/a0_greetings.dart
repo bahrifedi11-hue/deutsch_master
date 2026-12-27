@@ -186,8 +186,8 @@ const a0Greetings = Lesson(
       distractors: ['Gute', 'Gut'],
       topic: 'time-of-day',
       explanation:
-          'نقول [[Guten Morgen]] و[[Guten Tag]] و[[Guten Abend]] بـ[[Guten]]، '
-          'ونقول [[Gute Nacht]] بـ[[Gute]]. احفظ كل تحية كاملة كما هي.',
+          '[[Morgen]] و[[Tag]] و[[Abend]] مذكّرة، فنقول [[Guten]]: [[Guten '
+          'Morgen]]. أمّا [[Nacht]] فمؤنّثة: [[Gute Nacht]].',
     ),
     MultipleChoiceExercise(
       prompt: 'متى تقول [[Guten Morgen!]]؟',
@@ -274,8 +274,8 @@ const a0Greetings = Lesson(
       distractors: ['gehst', 'ist'],
       topic: 'how-are-you',
       explanation:
-          'السؤال ثابت: [[Wie geht es dir?]] — الفعل [[geht]] بنهاية [[-t]] '
-          'لأن الفاعل هو [[es]].',
+          'في [[Wie geht es dir?]] الفاعل هو [[es]]، ومع [[es]] ينتهي الفعل '
+          'بـ[[-t]]: [[geht]].',
     ),
     FillBlankExercise(
       sentence: 'Mir geht es ___. Ich bin krank.',

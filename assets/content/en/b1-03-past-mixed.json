@@ -135,9 +135,17 @@
     "text": "I didn’t know that you were ill.",
     "source": "d0229bfd"
   },
+  "b1-03-past-mixed/support/0/explanation": {
+    "text": "Mixed verb: the stem changes and we also add [[-te]]: [[wissen → wusste]].",
+    "source": "f0d77673"
+  },
   "b1-03-past-mixed/support/1/prompt": {
     "text": "What is the Präteritum of [[bringen]] with [[er]]?",
     "source": "64f192b8"
+  },
+  "b1-03-past-mixed/support/1/explanation": {
+    "text": "Mixed verb: the stem changes and we also add [[-te]]: [[bringen → brachte]].",
+    "source": "2c3a79f1"
   },
   "b1-03-past-mixed/support/10/explanation": {
     "text": "After [[weil]] the verb is at the end as one word: [[aufstand]].",
@@ -156,8 +164,8 @@
     "source": "e0ac3076"
   },
   "b1-03-past-mixed/support/12/explanation": {
-    "text": "[[rief … an]] becomes, in the subordinate clause: [[anrief]].",
-    "source": "349b76ec"
+    "text": "In the subordinate clause the verb goes to the end and the prefix is attached to it: [[rief … an → anrief]].",
+    "source": "b3a2f4a7"
   },
   "b1-03-past-mixed/support/12/prompt": {
     "text": "Complete: [[Ich freute mich, als er mich ___.]] (anrufen, Präteritum)",
@@ -227,6 +235,10 @@
     "text": "The film started at eight o’clock.",
     "source": "464e4242"
   },
+  "b1-03-past-mixed/support/5/explanation": {
+    "text": "Separable verb: in the main clause the prefix goes to the end: [[anfangen → fing … an]].",
+    "source": "6fe145fd"
+  },
   "b1-03-past-mixed/support/6/explanation": {
     "text": "[[kam]] is in second position and [[an]] at the end of the sentence.",
     "source": "3ae09b17"
@@ -254,6 +266,10 @@
   "b1-03-past-mixed/support/9/translation": {
     "text": "The train left at nine o’clock.",
     "source": "8e7ee06b"
+  },
+  "b1-03-past-mixed/support/9/explanation": {
+    "text": "Separable verb: in the main clause the prefix goes to the end: [[abfahren → fuhr … ab]].",
+    "source": "e738163f"
   },
   "b1-03-past-mixed/title": {
     "text": "Inventors and researchers: mixed and separable verbs",

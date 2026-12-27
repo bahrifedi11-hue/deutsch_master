@@ -231,8 +231,8 @@ const a0Colors = Lesson(
       distractors: ['ist', 'bist'],
       topic: 'what-color',
       explanation:
-          'السؤال الثابت: [[Welche Farbe hat …?]] بالفعل [[hat]]. وفي الجواب '
-          'نستعمل [[ist]]: [[Der Ball ist rot.]]',
+          'نسأل: أيّ لون «عند» الشيء؟ لذلك نستعمل [[hat]]: [[Welche Farbe hat '
+          'der Ball?]] وفي الجواب نصف الشيء بـ[[ist]]: [[Der Ball ist rot.]]',
     ),
     FillBlankExercise(
       sentence: 'Das Auto ___ blau.',

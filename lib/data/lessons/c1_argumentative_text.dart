@@ -273,7 +273,9 @@ const c1ArgumentativeText = Lesson(
       answer: 'zuletzt',
       distractors: ['zuerst', 'endlich'],
       topic: 'trans',
-      explanation: 'العبارة الثابتة: [[nicht zuletzt]].',
+      explanation:
+          '[[zuletzt]] تعني «في الآخر»، ونفيها يقول: آخر ما نذكره، لكنّه مهمّ '
+          'أيضاً: [[nicht zuletzt]].',
     ),
   ],
   words: c1ArgumentativeTextWords,

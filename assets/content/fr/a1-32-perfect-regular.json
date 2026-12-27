@@ -139,6 +139,10 @@
     "text": "Nous avons nettoyé la salle de bains.",
     "source": "4d953f1a"
   },
+  "a1-32-perfect-regular/support/0/explanation": {
+    "text": "Le parfait = [[haben]] conjugué + le participe à la fin. Avec [[wir]] : [[wir haben]].",
+    "source": "a4097e5e"
+  },
   "a1-32-perfect-regular/support/1/explanation": {
     "text": "[[ihr habt]], et dans une question, [[Habt]] vient en premier.",
     "source": "d478c651"
@@ -167,9 +171,17 @@
     "text": "Complète : [[Du ___ gespült.]]",
     "source": "9098e693"
   },
+  "a1-32-perfect-regular/support/4/explanation": {
+    "text": "Le parfait = [[haben]] conjugué + le participe à la fin. Avec [[du]] : [[du hast]].",
+    "source": "dae895de"
+  },
   "a1-32-perfect-regular/support/5/prompt": {
     "text": "Quel est le participe passé de [[putzen]] ?",
     "source": "108e68e7"
+  },
+  "a1-32-perfect-regular/support/5/explanation": {
+    "text": "Verbe régulier : [[ge-]] + radical + [[-t]] → [[ge-putz-t]].",
+    "source": "2d3cdda0"
   },
   "a1-32-perfect-regular/support/6/explanation": {
     "text": "Le radical se termine par [[t]] : on ajoute [[-et]] : [[gearbeitet]].",
@@ -183,9 +195,17 @@
     "text": "Écris le participe passé de [[kaufen]]",
     "source": "520ad37c"
   },
+  "a1-32-perfect-regular/support/7/explanation": {
+    "text": "Verbe régulier : [[ge-]] + radical + [[-t]] → [[ge-kauf-t]].",
+    "source": "52c9943a"
+  },
   "a1-32-perfect-regular/support/8/translation": {
     "text": "Tu as repassé le linge ?",
     "source": "99ba3ed8"
+  },
+  "a1-32-perfect-regular/support/8/explanation": {
+    "text": "Verbe régulier : [[ge-]] + radical + [[-t]] → [[ge-bügel-t]].",
+    "source": "9d615962"
   },
   "a1-32-perfect-regular/support/9/explanation": {
     "text": "[[gießen]] est irrégulier : [[gegossen]]. La plupart des verbes sont réguliers, avec [[-t]].",
@@ -212,8 +232,8 @@
     "source": "41dfb571"
   },
   "a1-32-perfect-regular/support/12/explanation": {
-    "text": "Verbe à particule : [[auf-ge-räumt]].",
-    "source": "160b1b2d"
+    "text": "Le verbe est séparable : [[ge]] se met entre la particule et le radical : [[auf-ge-räum-t]].",
+    "source": "7b699b54"
   },
   "a1-32-perfect-regular/support/12/translation": {
     "text": "Il a rangé sa chambre.",
@@ -222,6 +242,10 @@
   "a1-32-perfect-regular/support/13/prompt": {
     "text": "Écris le participe passé de [[reparieren]]",
     "source": "d9152687"
+  },
+  "a1-32-perfect-regular/support/13/explanation": {
+    "text": "Les verbes en [[-ieren]] ne prennent pas [[ge-]], seulement la terminaison [[-t]] : [[reparieren → repariert]].",
+    "source": "13ede1e8"
   },
   "a1-32-perfect-regular/support/14/explanation": {
     "text": "[[weg-ge-bracht]] est à la fin.",

@@ -143,6 +143,10 @@
     "text": "The bank will give you a loan if you have a job.",
     "source": "e881ecc4"
   },
+  "a2-20-wenn/support/2/explanation": {
+    "text": "After [[wenn]] comes a subordinate clause, so the conjugated verb goes to the end: [[wenn du einen Job hast]].",
+    "source": "134c09ae"
+  },
   "a2-20-wenn/support/3/explanation": {
     "text": "[[wenn ich … bekomme]]: the verb at the end.",
     "source": "68848c07"
@@ -207,6 +211,10 @@
     "text": "If you have debts, you have to save.",
     "source": "958b81f3"
   },
+  "a2-20-wenn/support/9/explanation": {
+    "text": "The whole [[wenn]] clause is in first position, so the main clause starts with the verb after the comma: [[…, musst du sparen]].",
+    "source": "9e161c0e"
+  },
   "a2-20-wenn/support/10/explanation": {
     "text": "You can put [[dann]] before the main verb.",
     "source": "54e4d48a"
@@ -219,9 +227,17 @@
     "text": "When I withdraw money, I take the receipt with me.",
     "source": "4f4bc7db"
   },
+  "a2-20-wenn/support/11/explanation": {
+    "text": "The whole [[wenn]] clause is in first position, so the main clause starts with the verb after the comma: [[…, nehme ich … mit]].",
+    "source": "9fca3cfd"
+  },
   "a2-20-wenn/support/12/translation": {
     "text": "If you need help, please phone the hotline.",
     "source": "de638d84"
+  },
+  "a2-20-wenn/support/12/explanation": {
+    "text": "The whole [[falls]] clause is in first position, so the main clause starts with the verb after the comma: [[…, rufen Sie … an]].",
+    "source": "2f881b88"
   },
   "a2-20-wenn/support/13/explanation": {
     "text": "The verb [[gehen]] comes first after the comma.",
@@ -234,6 +250,10 @@
   "a2-20-wenn/support/14/translation": {
     "text": "If the machine is broken, I go into the bank.",
     "source": "3168078e"
+  },
+  "a2-20-wenn/support/14/explanation": {
+    "text": "The whole [[wenn]] clause is in first position, so the main clause starts with the verb after the comma: [[…, gehe ich]].",
+    "source": "e0983ab5"
   },
   "word/wenn/meaning": {
     "text": "if, when",

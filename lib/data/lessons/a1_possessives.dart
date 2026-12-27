@@ -140,7 +140,8 @@ const a1Possessives = Lesson(
       distractors: ['euer', 'ihr'],
       optionsAreGerman: true,
       topic: 'forms',
-      explanation: '[[wir → unser]]، و[[ihr → euer]].',
+      explanation:
+          'كلمة الملكية تتبع صاحب الشيء: [[wir → unser]]، و[[ihr → euer]].',
     ),
     FillBlankExercise(
       sentence: 'Ist das ___ Auto, Kinder?',

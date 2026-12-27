@@ -143,6 +143,10 @@
     "text": "La banque te donne un crédit si tu as un travail.",
     "source": "e881ecc4"
   },
+  "a2-20-wenn/support/2/explanation": {
+    "text": "Après [[wenn]], c’est une subordonnée : le verbe conjugué va à la fin : [[wenn du einen Job hast]].",
+    "source": "134c09ae"
+  },
   "a2-20-wenn/support/3/explanation": {
     "text": "[[wenn ich … bekomme]] : le verbe est à la fin.",
     "source": "68848c07"
@@ -207,6 +211,10 @@
     "text": "Si tu as des dettes, tu dois faire des économies.",
     "source": "958b81f3"
   },
+  "a2-20-wenn/support/9/explanation": {
+    "text": "Toute la proposition avec [[wenn]] est en première position, donc la principale commence par le verbe après la virgule : [[…, musst du sparen]].",
+    "source": "9e161c0e"
+  },
   "a2-20-wenn/support/10/explanation": {
     "text": "On peut mettre [[dann]] avant le verbe principal.",
     "source": "54e4d48a"
@@ -219,9 +227,17 @@
     "text": "Quand je retire de l’argent, je prends le reçu.",
     "source": "4f4bc7db"
   },
+  "a2-20-wenn/support/11/explanation": {
+    "text": "Toute la proposition avec [[wenn]] est en première position, donc la principale commence par le verbe après la virgule : [[…, nehme ich … mit]].",
+    "source": "9fca3cfd"
+  },
   "a2-20-wenn/support/12/translation": {
     "text": "Si vous avez besoin d’aide, appelez l’assistance téléphonique, s’il vous plaît.",
     "source": "de638d84"
+  },
+  "a2-20-wenn/support/12/explanation": {
+    "text": "Toute la proposition avec [[falls]] est en première position, donc la principale commence par le verbe après la virgule : [[…, rufen Sie … an]].",
+    "source": "2f881b88"
   },
   "a2-20-wenn/support/13/explanation": {
     "text": "Le verbe [[gehen]] vient en premier après la virgule.",
@@ -234,6 +250,10 @@
   "a2-20-wenn/support/14/translation": {
     "text": "Si le distributeur est en panne, j’entre dans la banque.",
     "source": "3168078e"
+  },
+  "a2-20-wenn/support/14/explanation": {
+    "text": "Toute la proposition avec [[wenn]] est en première position, donc la principale commence par le verbe après la virgule : [[…, gehe ich]].",
+    "source": "e0983ab5"
   },
   "word/wenn/meaning": {
     "text": "si, quand",

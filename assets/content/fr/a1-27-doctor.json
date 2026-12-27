@@ -28,8 +28,8 @@
     "source": "57343b65"
   },
   "a1-27-doctor/sections/1/body": {
-    "text": "Des expressions toutes faites que dit le médecin :",
-    "source": "bca7c492"
+    "text": "Voici ce que dit souvent le médecin :",
+    "source": "a3c87ea3"
   },
   "a1-27-doctor/sections/1/phrases/0/translation": {
     "text": "Qu’est-ce que vous avez ?",
@@ -104,8 +104,8 @@
     "source": "a4ecdb7b"
   },
   "a1-27-doctor/exercises/2/explanation": {
-    "text": "Une question toute faite chez le médecin.",
-    "source": "f6e0feb4"
+    "text": "[[fehlen]] veut dire « manquer » et [[Ihnen]] « à vous ». Mot à mot : que vous manque-t-il ? Donc : de quoi souffrez-vous ?",
+    "source": "09118746"
   },
   "a1-27-doctor/exercises/2/prompt": {
     "text": "Que veut dire [[Was fehlt Ihnen?]]",
@@ -187,6 +187,10 @@
     "text": "Complète : [[Mein Hals tut ___.]]",
     "source": "c6e83a0a"
   },
+  "a1-27-doctor/support/3/explanation": {
+    "text": "[[wehtun]] est séparable : le verbe se met à sa place et la particule va à la fin : [[tut … weh]].",
+    "source": "0504e5f7"
+  },
   "a1-27-doctor/support/4/explanation": {
     "text": "[[die Erkältung]] = le rhume, le coup de froid.",
     "source": "2502fc9c"
@@ -212,8 +216,8 @@
     "source": "33c35041"
   },
   "a1-27-doctor/support/7/explanation": {
-    "text": "Une expression toute faite : [[Was fehlt Ihnen?]]",
-    "source": "51f82c0a"
+    "text": "Le sujet est [[Was]], et le verbe se termine alors par [[-t]] : [[fehlt]]. Avec [[fehlen]], la personne est au Dativ : [[Ihnen]].",
+    "source": "47740671"
   },
   "a1-27-doctor/support/7/translation": {
     "text": "Qu’est-ce que vous avez ?",
@@ -270,6 +274,10 @@
   "a1-27-doctor/support/14/prompt": {
     "text": "Complète : [[Ihr ___ zu Hause bleiben.]] (sollen)",
     "source": "da306edf"
+  },
+  "a1-27-doctor/support/14/explanation": {
+    "text": "Avec [[ihr]], le verbe se termine par [[-t]] : [[ihr sollt]].",
+    "source": "1a1e05a3"
   },
   "word/die Schmerzen/meaning": {
     "text": "les douleurs",

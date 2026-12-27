@@ -32,8 +32,8 @@
     "source": "cbfcf4f2"
   },
   "a1-25-work/sections/3/body": {
-    "text": "The place and time of work in fixed phrases:",
-    "source": "72b1e714"
+    "text": "This is how we say where and when we work:",
+    "source": "aed2cd3e"
   },
   "a1-25-work/sections/3/phrases/0/translation": {
     "text": "I work for a company.",
@@ -104,8 +104,8 @@
     "source": "484e66d8"
   },
   "a1-25-work/exercises/3/explanation": {
-    "text": "The fixed question: [[Was sind Sie von Beruf?]]",
-    "source": "7a79c44b"
+    "text": "We ask about a job with [[von Beruf]], and with someone we don’t know we use [[Sie]] and the verb [[sind]]: [[Was sind Sie von Beruf?]]",
+    "source": "3132f0c7"
   },
   "a1-25-work/exercises/3/prompt": {
     "text": "How do you politely ask someone about their job?",
@@ -207,6 +207,10 @@
     "text": "The boss’s name is Mrs Brandt.",
     "source": "ad12222e"
   },
+  "a1-25-work/support/5/explanation": {
+    "text": "For a woman we add [[-in]] to the job and use the article [[die]]: [[der Chef → die Chefin]].",
+    "source": "5492d8d9"
+  },
   "a1-25-work/support/6/explanation": {
     "text": "[[-in]] → [[-innen]] in the plural.",
     "source": "96ad9024"
@@ -224,8 +228,8 @@
     "source": "1030bfd2"
   },
   "a1-25-work/support/8/explanation": {
-    "text": "One woman: [[Ingenieurin]].",
-    "source": "76982ffb"
+    "text": "One woman: we add [[-in]]. [[-innen]] is for several women: [[Ingenieurin]].",
+    "source": "93d48722"
   },
   "a1-25-work/support/8/translation": {
     "text": "My aunt is an engineer.",

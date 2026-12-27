@@ -147,17 +147,33 @@
     "text": "I have printed out the email.",
     "source": "87b61c7a"
   },
+  "a2-09-perfect-separable/support/0/explanation": {
+    "text": "The verb is separable, so [[ge]] goes between the prefix and the stem: [[aus-ge-druckt]].",
+    "source": "de6ececc"
+  },
   "a2-09-perfect-separable/support/1/prompt": {
     "text": "What is the past participle of [[einkaufen]]?",
     "source": "368b7859"
+  },
+  "a2-09-perfect-separable/support/1/explanation": {
+    "text": "The verb is separable, so [[ge]] goes between the prefix and the stem: [[ein-ge-kauft]].",
+    "source": "aa659d6d"
   },
   "a2-09-perfect-separable/support/2/translation": {
     "text": "The course started at nine o’clock.",
     "source": "b334a48e"
   },
+  "a2-09-perfect-separable/support/2/explanation": {
+    "text": "The verb is separable, so [[ge]] goes between the prefix and the stem: [[an-ge-fangen]].",
+    "source": "87a91c7c"
+  },
   "a2-09-perfect-separable/support/3/prompt": {
     "text": "Write the past participle of [[abschicken]]",
     "source": "2bad27b7"
+  },
+  "a2-09-perfect-separable/support/3/explanation": {
+    "text": "The verb is separable, so [[ge]] goes between the prefix and the stem: [[ab-ge-schickt]].",
+    "source": "8ef6f10e"
   },
   "a2-09-perfect-separable/support/4/explanation": {
     "text": "[[aufgeräumt]] at the end of the sentence.",
@@ -207,6 +223,10 @@
     "text": "Which verb has a past participle without [[ge]]?",
     "source": "406950e5"
   },
+  "a2-09-perfect-separable/support/8/explanation": {
+    "text": "The prefix [[be-]] is inseparable, so there is no [[ge-]]: [[bearbeiten → bearbeitet]].",
+    "source": "6b32c083"
+  },
   "a2-09-perfect-separable/support/9/explanation": {
     "text": "[[unterbrechen]] is inseparable: [[unterbrochen]].",
     "source": "663b599c"
@@ -243,9 +263,17 @@
     "text": "What is the past participle of [[erzählen]]?",
     "source": "80f2446e"
   },
+  "a2-09-perfect-separable/support/13/explanation": {
+    "text": "The prefix [[er-]] is inseparable, so there is no [[ge-]]: [[erzählen → erzählt]].",
+    "source": "b34d45a4"
+  },
   "a2-09-perfect-separable/support/14/translation": {
     "text": "The company has ordered a new printer.",
     "source": "bf17c641"
+  },
+  "a2-09-perfect-separable/support/14/explanation": {
+    "text": "The prefix [[be-]] is inseparable, so there is no [[ge-]]: [[bestellen → bestellt]].",
+    "source": "fd3e05d2"
   },
   "word/die Besprechung/meaning": {
     "text": "the (work) meeting",

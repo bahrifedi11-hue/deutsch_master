@@ -10,7 +10,7 @@ const a1Travel = Lesson(
   sections: [
     ExplanationSection(
       title: 'الحجز في الفندق',
-      body: 'عبارات جاهزة في الاستقبال:',
+      body: 'نقول في الاستقبال:',
       phrases: [
         Phrase(
           'Ich möchte ein Doppelzimmer reservieren.',
@@ -26,12 +26,12 @@ const a1Travel = Lesson(
       title: 'إلى أين؟ nach و in die',
       body:
           'للمدن والبلدان بلا أداة نقول [[nach]]: [[nach Wien]]، [[nach Spanien]]، [[nach Tunesien]].\n'
-          'وللبلدان التي لها أداة نقول [[in die]] (عبارة جاهزة): [[in die Türkei]]، '
+          'وللبلدان التي لها أداة نقول [[in die]] (الاتّجاه ← Akkusativ، فلا تتغيّر [[die]]): [[in die Türkei]]، '
           '[[in die Schweiz]]، [[in die USA]].\n'
           'والسؤال: [[Wohin fährst du in den Urlaub?]]',
     ),
     ExplanationSection(
-      title: 'أين؟ عبارات جاهزة',
+      title: 'أين؟ حرف الجرّ + Dativ',
       body: 'لوصف مكان العطلة:',
       phrases: [
         Phrase('am Meer', 'على البحر'),
@@ -89,7 +89,10 @@ const a1Travel = Lesson(
       translation: 'في العطلة نتجوّل في الجبال.',
       answer: 'in den',
       distractors: ['am', 'auf dem'],
-      explanation: 'عبارة جاهزة: [[in den Bergen]].',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← [[in]] + Dativ. [[die Berge]] جمع، '
+          'و[[die]] في الجمع تصير [[den]]، والاسم بـ[[-n]]: [[in den '
+          'Bergen]].',
     ),
     WordOrderExercise(
       sentence: 'Ich möchte ein Zimmer reservieren.',
@@ -216,7 +219,9 @@ const a1Travel = Lesson(
       answer: 'auf dem',
       distractors: ['am', 'in den'],
       topic: 'places',
-      explanation: 'عبارة جاهزة: [[auf dem Land]].',
+      explanation:
+          'السؤال [[Wo?]] (أين؟) ← Dativ. مع [[das Land]] بمعنى «الريف» '
+          'نستعمل [[auf]]، و[[das]] تصير [[dem]]: [[auf dem Land]].',
     ),
     MultipleChoiceExercise(
       prompt: 'كيف تقول «عند البحيرة»؟',

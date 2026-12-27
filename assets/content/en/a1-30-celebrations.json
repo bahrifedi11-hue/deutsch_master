@@ -8,8 +8,8 @@
     "source": "938014e6"
   },
   "a1-30-celebrations/sections/0/body": {
-    "text": "Good wishes are fixed phrases. Learn them as they are:",
-    "source": "4690edb7"
+    "text": "We wish someone something nice, so the wish is in the accusative (as if we said [[Ich wünsche dir …]]):",
+    "source": "d60d621c"
   },
   "a1-30-celebrations/sections/0/phrases/0/translation": {
     "text": "Happy birthday!",
@@ -40,16 +40,16 @@
     "source": "bcda4c8d"
   },
   "a1-30-celebrations/sections/1/body": {
-    "text": "After [[Glückwunsch]] and [[Alles Gute]] we name the occasion with [[zum]] or [[zur]] (a fixed phrase):\n[[zum Geburtstag]], [[zum Zuckerfest]] (der/das → [[zum]])\n[[zur Hochzeit]], [[zur Prüfung]] (die → [[zur]])",
-    "source": "821ab189"
+    "text": "After [[Glückwunsch]] and [[Alles Gute]] we name the occasion with [[zum]] or [[zur]], that is [[zu]] + Dativ:\n[[zum Geburtstag]], [[zum Zuckerfest]] (der/das → [[zum]])\n[[zur Hochzeit]], [[zur Prüfung]] (die → [[zur]])",
+    "source": "bd3e035a"
   },
   "a1-30-celebrations/sections/2/title": {
     "text": "schenken: to give as a present",
     "source": "fb2fe0a3"
   },
   "a1-30-celebrations/sections/2/body": {
-    "text": "[[schenken]] takes a person and a thing: [[Ich schenke meiner Mutter Blumen.]] [[Was schenkst du deinem Bruder?]]\nLearn [[meiner Mutter]] and [[deinem Bruder]] as fixed phrases (the rule comes in A2).",
-    "source": "138ce8c6"
+    "text": "[[schenken]] takes a person and a thing: [[Ich schenke meiner Mutter Blumen.]] [[Was schenkst du deinem Bruder?]]\nThe person is in the Dativ: [[meine Mutter → meiner Mutter]], [[dein Bruder → deinem Bruder]].",
+    "source": "ae322481"
   },
   "a1-30-celebrations/sections/3/title": {
     "text": "A written invitation",
@@ -111,6 +111,10 @@
     "text": "All the best for your wedding!",
     "source": "f009c67d"
   },
+  "a1-30-celebrations/exercises/1/explanation": {
+    "text": "After [[zu]] we use the Dativ. [[die]] becomes [[der]], and [[zu + der = zur]]: [[zur Hochzeit]].",
+    "source": "1cdd13f0"
+  },
   "a1-30-celebrations/exercises/2/explanation": {
     "text": "[[schenken]] with [[ich]]: [[schenke]].",
     "source": "37205dd2"
@@ -171,9 +175,17 @@
     "text": "All the best for Eid al-Fitr!",
     "source": "a8602cfb"
   },
+  "a1-30-celebrations/support/0/explanation": {
+    "text": "After [[zu]] we use the Dativ. [[das]] becomes [[dem]], and [[zu + dem = zum]]: [[zum Zuckerfest]].",
+    "source": "e3bec406"
+  },
   "a1-30-celebrations/support/1/prompt": {
     "text": "Your friend has passed her exam. What do you say?",
     "source": "6fe8c9ca"
+  },
+  "a1-30-celebrations/support/1/explanation": {
+    "text": "After [[zu]] we use the Dativ. [[die]] becomes [[der]], and [[zu + der = zur]]: [[zur Prüfung]].",
+    "source": "f6767dc7"
   },
   "a1-30-celebrations/support/2/explanation": {
     "text": "The greeting: [[Frohe Weihnachten!]]",
@@ -188,8 +200,8 @@
     "source": "046bf6d0"
   },
   "a1-30-celebrations/support/4/explanation": {
-    "text": "A fixed phrase.",
-    "source": "29411409"
+    "text": "After [[Glückwunsch]] we name the occasion with [[zu]] + Dativ. [[der Geburtstag]] is masculine: [[zu + dem = zum]].",
+    "source": "ebbcf505"
   },
   "a1-30-celebrations/support/4/translation": {
     "text": "Happy birthday!",
@@ -198,6 +210,10 @@
   "a1-30-celebrations/support/5/translation": {
     "text": "He is giving his wife flowers.",
     "source": "135d142c"
+  },
+  "a1-30-celebrations/support/5/explanation": {
+    "text": "With [[er]] the verb ends in [[-t]]: [[er schenkt]].",
+    "source": "9b20ba13"
   },
   "a1-30-celebrations/support/6/explanation": {
     "text": "[[schenken]] = to give as a present, and [[wir]] is the subject.",
@@ -231,9 +247,17 @@
     "text": "Complete: [[Ich ___ dir ein Buch.]] (give)",
     "source": "6505099f"
   },
+  "a1-30-celebrations/support/8/explanation": {
+    "text": "With [[ich]] the verb ends in [[-e]]: [[ich schenke]].",
+    "source": "a3ef5065"
+  },
   "a1-30-celebrations/support/9/translation": {
     "text": "You’re giving us a cake? Thank you!",
     "source": "474920da"
+  },
+  "a1-30-celebrations/support/9/explanation": {
+    "text": "With [[ihr]] the verb ends in [[-t]]: [[ihr schenkt]].",
+    "source": "615a250b"
   },
   "a1-30-celebrations/support/10/explanation": {
     "text": "[[bei mir zu Hause]] = at my place.",

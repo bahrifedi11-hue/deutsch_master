@@ -101,7 +101,9 @@ const c1Hedging = Lesson(
       translation: 'بالمعنى الدقيق الحوت ليس سمكة.',
       answer: 'Genau',
       distractors: ['Streng gesagt', 'Gut'],
-      explanation: 'التعبير الثابت: [[genau genommen]].',
+      explanation:
+          '[[genau]] تصف الطريقة، و[[genommen]] هو Partizip II من [[nehmen]]. '
+          'المعنى «إذا أخذنا الأمر بدقّة»: [[genau genommen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة أكثر حذراً؟',
@@ -175,7 +177,9 @@ const c1Hedging = Lesson(
       prompt: 'أكمل بكلمة واحدة: [[___ Umständen müssen wir umziehen.]]',
       answer: 'Unter',
       topic: 'hedge',
-      explanation: 'التعبير: [[unter Umständen]].',
+      explanation:
+          '[[unter]] هنا تعني «في ظلّ» وتطلب Dativ، فيأخذ الجمع [[-n]]: [[die '
+          'Umstände → unter Umständen]] (ربّما).',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى هذه الجملة؟',

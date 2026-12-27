@@ -95,7 +95,9 @@ const c1LetAlone = Lesson(
       translation: 'الأجر منخفض، ناهيك عن أوقات العمل.',
       answer: 'von',
       distractors: ['über', 'mit'],
-      explanation: 'التعبير ثابت: [[ganz zu schweigen von]] + Dativ.',
+      explanation:
+          'نقول [[schweigen von]] (يسكت عن شيء)، لذلك الحرف هنا [[von]] + '
+          'Dativ: [[ganz zu schweigen von]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أي جملة صحيحة؟',

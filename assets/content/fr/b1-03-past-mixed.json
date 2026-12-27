@@ -135,9 +135,17 @@
     "text": "Je ne savais pas que tu étais malade.",
     "source": "d0229bfd"
   },
+  "b1-03-past-mixed/support/0/explanation": {
+    "text": "Verbe mixte : le radical change et on ajoute aussi [[-te]] : [[wissen → wusste]].",
+    "source": "f0d77673"
+  },
   "b1-03-past-mixed/support/1/prompt": {
     "text": "Quel est le prétérit de [[bringen]] avec [[er]] ?",
     "source": "64f192b8"
+  },
+  "b1-03-past-mixed/support/1/explanation": {
+    "text": "Verbe mixte : le radical change et on ajoute aussi [[-te]] : [[bringen → brachte]].",
+    "source": "2c3a79f1"
   },
   "b1-03-past-mixed/support/10/explanation": {
     "text": "Après [[weil]], le verbe est à la fin, en un seul mot : [[aufstand]].",
@@ -156,8 +164,8 @@
     "source": "e0ac3076"
   },
   "b1-03-past-mixed/support/12/explanation": {
-    "text": "[[rief … an]] devient dans la subordonnée : [[anrief]].",
-    "source": "349b76ec"
+    "text": "Dans la subordonnée, le verbe va à la fin et la particule se colle à lui : [[rief … an → anrief]].",
+    "source": "b3a2f4a7"
   },
   "b1-03-past-mixed/support/12/prompt": {
     "text": "Complète : [[Ich freute mich, als er mich ___.]] (anrufen, Präteritum)",
@@ -227,6 +235,10 @@
     "text": "Le film a commencé à huit heures.",
     "source": "464e4242"
   },
+  "b1-03-past-mixed/support/5/explanation": {
+    "text": "Verbe séparable : dans la principale, la particule va à la fin : [[anfangen → fing … an]].",
+    "source": "6fe145fd"
+  },
   "b1-03-past-mixed/support/6/explanation": {
     "text": "[[kam]] est en deuxième position, et [[an]] à la fin de la phrase.",
     "source": "3ae09b17"
@@ -254,6 +266,10 @@
   "b1-03-past-mixed/support/9/translation": {
     "text": "Le train est parti à neuf heures.",
     "source": "8e7ee06b"
+  },
+  "b1-03-past-mixed/support/9/explanation": {
+    "text": "Verbe séparable : dans la principale, la particule va à la fin : [[abfahren → fuhr … ab]].",
+    "source": "e738163f"
   },
   "b1-03-past-mixed/title": {
     "text": "Inventeurs et chercheurs : verbes mixtes et à particule",

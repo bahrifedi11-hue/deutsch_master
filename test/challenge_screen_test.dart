@@ -2,9 +2,13 @@
 // الهاتف، والشاشات. الشكل بالثلاث لغات في `challenge_layout_test.dart`.
 import 'dart:math';
 
+import 'package:deutsch_master/data/challenge_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/progress_store.dart';
+import 'package:deutsch_master/l10n/l10n.dart';
+import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/challenge.dart';
+import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/screens/challenge/challenge_screen.dart';
@@ -218,6 +222,49 @@ void main() {
     expect(find.text('1 / 10'), findsOneWidget);
     expect(currentChallengeKey(tester), isNot(wrongKey));
   });
+
+  for (final lang in AppLanguage.values) {
+    testWidgets('${lang.code}: الترجمة مخبّية وقت اللعب، وتظهر مع الأغلاط', (
+      tester,
+    ) async {
+      final c = await pumpApp(tester, _saved(9));
+      await c.setLanguage(lang);
+      await tester.pumpAndSettle();
+      await openChallenge(tester);
+      await startChallenge(tester);
+      final l10n = lookupAppLocalizations(lang.locale);
+      final translations = <String, String>{};
+      for (var i = 0; i < 10; i++) {
+        final key = currentChallengeKey(tester);
+        final exercise = [
+          for (final s in c.openChallengeSets('A1'))
+            ...ChallengeCatalog.questions(s, c.levelDefinitions, l10n),
+        ].firstWhere((q) => q.key == key).exercise;
+        if (exercise is FillBlankExercise) {
+          translations[key] = exercise.translation;
+          expect(
+            find.textContaining(exercise.translation, findRichText: true),
+            findsNothing,
+            reason: key,
+          );
+        }
+        await answerChallenge(tester, c, correctly: false);
+      }
+      expect(translations, isNotEmpty);
+      await tester.pumpAndSettle();
+      final list = find.byType(Scrollable).hitTestable().last;
+      for (final MapEntry(:key, :value) in translations.entries) {
+        await tester.scrollUntilVisible(
+          find.descendant(
+            of: byKey('wrong-$key'),
+            matching: find.textContaining(value, findRichText: true),
+          ),
+          200,
+          scrollable: list,
+        );
+      }
+    });
+  }
 
   testWidgets('كل الأجوبة بالوقت الواقف: 0 نقطة وبلا XP', (tester) async {
     final c = await pumpApp(tester, _saved(9));

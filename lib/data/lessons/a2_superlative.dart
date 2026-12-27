@@ -62,7 +62,9 @@ const a2Superlative = Lesson(
       translation: 'النيل هو الأطول.',
       answer: 'längsten',
       distractors: ['langsten', 'längste'],
-      explanation: '[[lang → am längsten]].',
+      explanation:
+          'صيغة التفضيل: [[am]] + الصفة + [[-sten]]، وهنا مع Umlaut: [[lang → '
+          'am längsten]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما صيغة التفضيل من [[gut]]؟',
@@ -86,7 +88,9 @@ const a2Superlative = Lesson(
     TypingExercise(
       prompt: 'أكمل: [[Welcher Berg ist am ___?]] (hoch)',
       answer: 'höchsten',
-      explanation: '[[hoch → am höchsten]].',
+      explanation:
+          'صيغة التفضيل: [[am]] + الصفة + [[-sten]]، وهنا مع Umlaut: [[hoch → '
+          'am höchsten]].',
     ),
   ],
   quiz: [
@@ -134,7 +138,9 @@ const a2Superlative = Lesson(
       answer: 'schnellsten',
       distractors: ['schnellesten', 'schnellste'],
       topic: 'am-sten',
-      explanation: '[[schnell → am schnellsten]].',
+      explanation:
+          'صيغة التفضيل: [[am]] + الصفة + [[-sten]]: [[schnell → am '
+          'schnellsten]].',
     ),
     MultipleChoiceExercise(
       prompt: 'متى نزيد [[e]] قبل [[-sten]]؟',
@@ -149,13 +155,16 @@ const a2Superlative = Lesson(
       answer: 'tiefsten',
       distractors: ['tiefesten', 'tiefste'],
       topic: 'am-sten',
-      explanation: '[[tief → am tiefsten]].',
+      explanation:
+          'صيغة التفضيل: [[am]] + الصفة + [[-sten]]: [[tief → am tiefsten]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Im Januar ist es am ___.]] (kalt)',
       answer: 'kältesten',
       topic: 'am-sten',
-      explanation: '[[kalt → am kältesten]].',
+      explanation:
+          'بعد [[t]] أو [[d]] نضيف [[-esten]] ليسهل النطق، وهنا مع Umlaut: '
+          '[[kalt → am kältesten]].',
     ),
     WordOrderExercise(
       sentence: 'Der Turm in Dubai ist am höchsten.',
@@ -170,7 +179,8 @@ const a2Superlative = Lesson(
       answer: 'liebsten',
       distractors: ['gernsten', 'meisten'],
       topic: 'irregular',
-      explanation: '[[gern → am liebsten]].',
+      explanation:
+          'تفضيل شاذّ، لا يتبع القاعدة العادية: [[gern → am liebsten]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما صيغة التفضيل من [[nah]]؟',
@@ -178,7 +188,8 @@ const a2Superlative = Lesson(
       distractors: ['am nahsten', 'am nähesten'],
       optionsAreGerman: true,
       topic: 'irregular',
-      explanation: '[[nah → am nächsten]].',
+      explanation:
+          'تفضيل شاذّ، لا يتبع القاعدة العادية: [[nah → am nächsten]].',
     ),
     FillBlankExercise(
       sentence: 'Wer hat am ___ Punkte?',
@@ -186,19 +197,21 @@ const a2Superlative = Lesson(
       answer: 'meisten',
       distractors: ['vielsten', 'mehrsten'],
       topic: 'irregular',
-      explanation: '[[viel → am meisten]].',
+      explanation:
+          'تفضيل شاذّ، لا يتبع القاعدة العادية: [[viel → am meisten]].',
     ),
     TypingExercise(
       prompt: 'اكتب صيغة التفضيل من [[gut]] (مع am)',
       answer: 'am besten',
       topic: 'irregular',
-      explanation: '[[gut → besser → am besten]].',
+      explanation:
+          'تفضيل شاذّ، لا يتبع القاعدة العادية: [[gut → besser → am besten]].',
     ),
     WordOrderExercise(
       sentence: 'Dieses Hotel ist am besten.',
       translation: 'هذا الفندق هو الأفضل.',
       topic: 'irregular',
-      explanation: '[[am besten]].',
+      explanation: 'تفضيل شاذّ، لا يتبع القاعدة العادية: [[gut → am besten]].',
     ),
     // ── قبل الاسم ──
     FillBlankExercise(
@@ -229,13 +242,17 @@ const a2Superlative = Lesson(
       prompt: 'أكمل: [[Das ist das ___ Haus im Dorf.]] (alt)',
       answer: 'älteste',
       topic: 'before-noun',
-      explanation: '[[das älteste Haus]].',
+      explanation:
+          'قبل الاسم: الأداة + الصفة + [[-st-]] + نهاية الصفة. [[das Haus]] '
+          'محايد، فالنهاية [[-e]]: [[das älteste Haus]].',
     ),
     WordOrderExercise(
       sentence: 'Berlin ist die größte Stadt in Deutschland.',
       translation: 'برلين أكبر مدينة في ألمانيا.',
       topic: 'before-noun',
-      explanation: '[[die größte Stadt]].',
+      explanation:
+          'قبل الاسم: الأداة + الصفة + [[-st-]] + نهاية الصفة. [[die Stadt]] '
+          'مؤنّث، فالنهاية [[-e]]: [[die größte Stadt]].',
     ),
   ],
   words: a2SuperlativeWords,

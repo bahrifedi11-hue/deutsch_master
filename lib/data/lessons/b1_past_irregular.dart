@@ -138,7 +138,9 @@ const b1PastIrregular = Lesson(
       distractors: ['er gehte', 'er gang'],
       optionsAreGerman: true,
       topic: 'stem-change',
-      explanation: '[[gehen → ging]].',
+      explanation:
+          'فعل شاذّ في Präteritum: يتغيّر حرف العلّة بلا [[-te]]، ومع [[ich]] '
+          'و[[er]] لا نضيف نهاية: [[gehen → ging]].',
     ),
     FillBlankExercise(
       sentence: 'Der Junge ___ mit dem Zug zu seiner Oma.',
@@ -152,7 +154,9 @@ const b1PastIrregular = Lesson(
       prompt: 'أكمل: [[Sie ___ den Schlüssel unter dem Bett.]] (finden، Präteritum)',
       answer: 'fand',
       topic: 'stem-change',
-      explanation: '[[finden → fand]].',
+      explanation:
+          'فعل شاذّ في Präteritum: يتغيّر حرف العلّة بلا [[-te]]، ومع [[ich]] '
+          'و[[er]] لا نضيف نهاية: [[finden → fand]].',
     ),
     FillBlankExercise(
       sentence: 'Die Prinzessin ___ hundert Jahre.',
@@ -160,7 +164,9 @@ const b1PastIrregular = Lesson(
       answer: 'schlief',
       distractors: ['schlafte', 'schliefte'],
       topic: 'stem-change',
-      explanation: '[[schlafen → schlief]].',
+      explanation:
+          'فعل شاذّ في Präteritum: يتغيّر حرف العلّة بلا [[-te]]، ومع [[ich]] '
+          'و[[er]] لا نضيف نهاية: [[schlafen → schlief]].',
     ),
     WordOrderExercise(
       sentence: 'Der König schrieb einen langen Brief.',
@@ -222,7 +228,9 @@ const b1PastIrregular = Lesson(
       prompt: 'أكمل الأشكال الثلاثة: [[sprechen – sprach – hat ___]]',
       answer: 'gesprochen',
       topic: 'three-forms',
-      explanation: '[[sprechen – sprach – hat gesprochen]].',
+      explanation:
+          'فعل شاذّ: يتغيّر حرف العلّة في Präteritum بلا [[-te]]، واسم '
+          'المفعول ينتهي بـ[[-en]]: [[sprechen – sprach – hat gesprochen]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما الشكل الناقص؟ [[schreiben – ___ – hat geschrieben]]',
@@ -230,7 +238,10 @@ const b1PastIrregular = Lesson(
       distractors: ['schreibte', 'schreib'],
       optionsAreGerman: true,
       topic: 'three-forms',
-      explanation: '[[schreiben – schrieb – hat geschrieben]].',
+      explanation:
+          'فعل شاذّ: يتغيّر حرف العلّة في Präteritum بلا [[-te]]، واسم '
+          'المفعول ينتهي بـ[[-en]]: [[schreiben – schrieb – hat '
+          'geschrieben]].',
     ),
     FillBlankExercise(
       sentence: 'Der Vogel ist nach Süden ___.',
@@ -244,7 +255,9 @@ const b1PastIrregular = Lesson(
       prompt: 'أكمل الأشكال الثلاثة: [[kommen – ___ – ist gekommen]]',
       answer: 'kam',
       topic: 'three-forms',
-      explanation: '[[kommen – kam – ist gekommen]].',
+      explanation:
+          'فعل شاذّ: يتغيّر حرف العلّة في Präteritum بلا [[-te]]، واسم '
+          'المفعول ينتهي بـ[[-en]]: [[kommen – kam – ist gekommen]].',
     ),
   ],
   words: b1PastIrregularWords,

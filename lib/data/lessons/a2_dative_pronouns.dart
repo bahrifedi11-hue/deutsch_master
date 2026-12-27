@@ -152,7 +152,7 @@ const a2DativePronouns = Lesson(
       prompt: 'اكتب ضمير Dativ لـ[[ich]]',
       answer: 'mir',
       topic: 'pronoun-forms',
-      explanation: '[[ich → mir]].',
+      explanation: 'الشخص الذي نعطيه أو نساعده يأتي في Dativ: [[ich → mir]].',
     ),
     FillBlankExercise(
       sentence: 'Herr Weber, kann ich ___ helfen?',

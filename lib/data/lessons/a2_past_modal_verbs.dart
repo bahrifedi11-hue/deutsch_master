@@ -76,7 +76,9 @@ const a2PastModalVerbs = Lesson(
       translation: 'أردنا مشاهدة الفيلم، لكن لم يكن عندنا وقت.',
       answer: 'wollten',
       distractors: ['wollte', 'wolltet'],
-      explanation: '[[wir wollten]].',
+      explanation:
+          'ماضي هذه الأفعال: الجذر بلا Umlaut + [[-te]]، ثم نهاية الضمير. مع '
+          '[[wir]]: [[-ten]] ← [[wir wollten]].',
     ),
     WordOrderExercise(
       sentence: 'Früher konnte ich nicht schwimmen.',
@@ -86,7 +88,9 @@ const a2PastModalVerbs = Lesson(
     TypingExercise(
       prompt: 'أكمل: [[Du ___ doch dein Zimmer aufräumen!]] (sollen، du)',
       answer: 'solltest',
-      explanation: '[[du solltest]].',
+      explanation:
+          'ماضي هذه الأفعال: الجذر بلا Umlaut + [[-te]]، ثم نهاية الضمير. مع '
+          '[[du]]: [[-test]] ← [[du solltest]].',
     ),
   ],
   quiz: [
@@ -145,7 +149,9 @@ const a2PastModalVerbs = Lesson(
       distractors: ['wir könnten', 'wir konnte'],
       optionsAreGerman: true,
       topic: 'forms',
-      explanation: '[[wir konnten]].',
+      explanation:
+          'ماضي هذه الأفعال: الجذر بلا Umlaut + [[-te]]، ثم نهاية الضمير. مع '
+          '[[wir]]: [[-ten]] ← [[wir konnten]].',
     ),
     FillBlankExercise(
       sentence: '___ du als Kind viel fernsehen?',
@@ -153,13 +159,17 @@ const a2PastModalVerbs = Lesson(
       answer: 'Durftest',
       distractors: ['Durfte', 'Darfst'],
       topic: 'forms',
-      explanation: '[[du durftest]].',
+      explanation:
+          'ماضي هذه الأفعال: الجذر بلا Umlaut + [[-te]]، ثم نهاية الضمير. مع '
+          '[[du]]: [[-test]] ← [[du durftest]].',
     ),
     TypingExercise(
       prompt: 'اكتب Präteritum من [[wollen]] مع [[ich]]',
       answer: 'wollte',
       topic: 'forms',
-      explanation: '[[ich wollte]].',
+      explanation:
+          'ماضي هذه الأفعال: الجذر بلا Umlaut + [[-te]]، ثم نهاية الضمير. مع '
+          '[[ich]]: [[-te]] ← [[ich wollte]].',
     ),
     WordOrderExercise(
       sentence: 'Die Kinder mussten im Kindergarten schlafen.',
@@ -173,7 +183,9 @@ const a2PastModalVerbs = Lesson(
       answer: 'sollte',
       distractors: ['sollten', 'soll'],
       topic: 'forms',
-      explanation: '[[er sollte]].',
+      explanation:
+          'ماضي هذه الأفعال: الجذر بلا Umlaut + [[-te]]، ثم نهاية الضمير. مع '
+          '[[er]]: [[-te]] ← [[er sollte]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما الفرق بين [[musste]] و[[müsste]]؟',
@@ -212,7 +224,9 @@ const a2PastModalVerbs = Lesson(
       prompt: 'أكمل: [[Ich musste meiner Mutter ___.]] (يساعد)',
       answer: 'helfen',
       topic: 'word-order',
-      explanation: '[[Ich musste meiner Mutter helfen.]]',
+      explanation:
+          'بعد [[musste]] يأتي الفعل الثاني في المصدر وفي آخر الجملة: [[Ich '
+          'musste meiner Mutter helfen.]]',
     ),
     WordOrderExercise(
       sentence: 'Gestern konnte ich nicht zum Kurs kommen.',

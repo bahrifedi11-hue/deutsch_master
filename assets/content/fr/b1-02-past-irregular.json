@@ -139,6 +139,10 @@
     "text": "Quel est le prétérit de [[gehen]] avec [[er]] ?",
     "source": "10d44a2c"
   },
+  "b1-02-past-irregular/support/0/explanation": {
+    "text": "Verbe irrégulier au Präteritum : la voyelle change, sans [[-te]], et avec [[ich]] et [[er]] il n’y a pas de terminaison : [[gehen → ging]].",
+    "source": "df9c5fb0"
+  },
   "b1-02-past-irregular/support/1/explanation": {
     "text": "[[fahren → fuhr]], sans [[-te]].",
     "source": "c75000f0"
@@ -159,9 +163,17 @@
     "text": "Complète les trois formes : [[sprechen – sprach – hat ___]]",
     "source": "77445c24"
   },
+  "b1-02-past-irregular/support/11/explanation": {
+    "text": "Verbe irrégulier : la voyelle change au Präteritum, sans [[-te]], et le participe finit par [[-en]] : [[sprechen – sprach – hat gesprochen]].",
+    "source": "dfb7f084"
+  },
   "b1-02-past-irregular/support/12/prompt": {
     "text": "Quelle forme manque ? [[schreiben – ___ – hat geschrieben]]",
     "source": "6fd417d0"
+  },
+  "b1-02-past-irregular/support/12/explanation": {
+    "text": "Verbe irrégulier : la voyelle change au Präteritum, sans [[-te]], et le participe finit par [[-en]] : [[schreiben – schrieb – hat geschrieben]].",
+    "source": "e580044f"
   },
   "b1-02-past-irregular/support/13/explanation": {
     "text": "Après [[ist]], il faut la troisième forme : [[geflogen]].",
@@ -175,13 +187,25 @@
     "text": "Complète les trois formes : [[kommen – ___ – ist gekommen]]",
     "source": "14150f78"
   },
+  "b1-02-past-irregular/support/14/explanation": {
+    "text": "Verbe irrégulier : la voyelle change au Präteritum, sans [[-te]], et le participe finit par [[-en]] : [[kommen – kam – ist gekommen]].",
+    "source": "8ee30a09"
+  },
   "b1-02-past-irregular/support/2/prompt": {
     "text": "Complète : [[Sie ___ den Schlüssel unter dem Bett.]] (finden, Präteritum)",
     "source": "3dd7f023"
   },
+  "b1-02-past-irregular/support/2/explanation": {
+    "text": "Verbe irrégulier au Präteritum : la voyelle change, sans [[-te]], et avec [[ich]] et [[er]] il n’y a pas de terminaison : [[finden → fand]].",
+    "source": "7cc55207"
+  },
   "b1-02-past-irregular/support/3/translation": {
     "text": "La princesse dormit cent ans.",
     "source": "3cd4d309"
+  },
+  "b1-02-past-irregular/support/3/explanation": {
+    "text": "Verbe irrégulier au Präteritum : la voyelle change, sans [[-te]], et avec [[ich]] et [[er]] il n’y a pas de terminaison : [[schlafen → schlief]].",
+    "source": "16a6510a"
   },
   "b1-02-past-irregular/support/4/explanation": {
     "text": "[[schreiben → schrieb]], et le verbe est en deuxième position.",

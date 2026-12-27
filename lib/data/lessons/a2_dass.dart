@@ -152,7 +152,9 @@ const a2Dass = Lesson(
       answer: 'بعد أفعال الرأي مثل [[glauben]] و[[finden]]',
       distractors: ['بعد [[Warum?]]', 'بعد [[deshalb]]'],
       topic: 'dass-order',
-      explanation: '[[Ich glaube, dass …]]، [[Ich finde, dass …]].',
+      explanation:
+          '[[dass]] تأتي بعد أفعال الرأي والمعرفة، لأنّ الجملة بعدها هي مضمون '
+          'الرأي: [[Ich glaube, dass …]]، [[Ich finde, dass …]].',
     ),
     FillBlankExercise(
       sentence: 'Er sagt, dass er kein Auto ___.',
@@ -174,7 +176,9 @@ const a2Dass = Lesson(
       sentence: 'Ich glaube, dass er morgen kommt.',
       translation: 'أظنّ أنّه يأتي غداً.',
       topic: 'dass-order',
-      explanation: '[[dass er morgen kommt]].',
+      explanation:
+          'بعد [[dass]] جملة فرعية، فيذهب الفعل المصرَّف إلى آخرها: [[dass er '
+          'morgen kommt]].',
     ),
     FillBlankExercise(
       sentence: 'Wir wissen, dass wir Energie sparen ___.',
@@ -193,7 +197,9 @@ const a2Dass = Lesson(
       ],
       optionsAreGerman: true,
       topic: 'dass-order',
-      explanation: '[[dass du recycelst]].',
+      explanation:
+          'بعد [[dass]] جملة فرعية، فيذهب الفعل المصرَّف إلى آخرها: [[dass du '
+          'recycelst]].',
     ),
     FillBlankExercise(
       sentence: 'Ich habe gehört, dass es morgen regnen ___.',
@@ -227,13 +233,17 @@ const a2Dass = Lesson(
       prompt: 'أكمل: [[Ich hoffe, dass der Zug pünktlich ___.]] (ankommen)',
       answer: 'ankommt',
       topic: 'separable',
-      explanation: '[[ankommen]]: [[dass der Zug ankommt]].',
+      explanation:
+          'في الجملة الفرعية بعد [[dass]] لا ينفصل [[ankommen]]، ويأتي كلمة '
+          'واحدة في الآخر: [[dass der Zug ankommt]].',
     ),
     WordOrderExercise(
       sentence: 'Sie weiß, dass ihr Mann heute einkauft.',
       translation: 'تعرف أنّ زوجها يتسوّق اليوم.',
       topic: 'separable',
-      explanation: '[[einkaufen]] يتّصل: [[einkauft]].',
+      explanation:
+          'في الجملة الفرعية بعد [[dass]] لا ينفصل [[einkaufen]]، ويأتي كلمة '
+          'واحدة في الآخر: [[einkauft]].',
     ),
     FillBlankExercise(
       sentence: 'Es ärgert mich, dass er so viel ___.',
@@ -241,7 +251,9 @@ const a2Dass = Lesson(
       answer: 'wegwirft',
       distractors: ['wirft weg', 'wegwerfen'],
       topic: 'separable',
-      explanation: '[[wegwerfen]] → [[dass er … wegwirft]].',
+      explanation:
+          'في الجملة الفرعية بعد [[dass]] لا ينفصل [[wegwerfen]]، ويأتي كلمة '
+          'واحدة في الآخر: [[dass er … wegwirft]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ماذا يحدث للفعل المنفصل في جملة [[dass]]؟',
@@ -256,7 +268,9 @@ const a2Dass = Lesson(
       answer: 'anfängt',
       distractors: ['fängt an', 'anfangen'],
       topic: 'separable',
-      explanation: '[[anfangen]] → [[dass der Kurs … anfängt]].',
+      explanation:
+          'في الجملة الفرعية بعد [[dass]] لا ينفصل [[anfangen]]، ويأتي كلمة '
+          'واحدة في الآخر: [[dass der Kurs … anfängt]].',
     ),
   ],
   words: a2DassWords,

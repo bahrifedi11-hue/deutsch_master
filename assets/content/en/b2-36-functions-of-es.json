@@ -36,8 +36,8 @@
     "source": "53cc1319"
   },
   "b2-36-functions-of-es/exercises/2/explanation": {
-    "text": "The phrase [[es geht um]] is fixed, and [[es]] stays.",
-    "source": "5757fc7e"
+    "text": "[[es geht um]] + Akkusativ means “it is about”. [[es]] is the formal subject and there is no other subject, so it cannot be left out.",
+    "source": "b9969355"
   },
   "b2-36-functions-of-es/exercises/2/translation": {
     "text": "This text is about the weather.",
@@ -52,8 +52,8 @@
     "source": "e6950116"
   },
   "b2-36-functions-of-es/exercises/4/explanation": {
-    "text": "[[es gibt]] is a fixed phrase, and [[es]] stays.",
-    "source": "b1815992"
+    "text": "In [[es gibt]] the subject is [[es]], and the thing that exists is the object. So [[es]] stays even if the sentence starts with another word.",
+    "source": "f6d13479"
   },
   "b2-36-functions-of-es/exercises/4/prompt": {
     "text": "Complete with one word: [[Morgen gibt ___ ein Gewitter.]]",
@@ -144,8 +144,8 @@
     "source": "8c5752e6"
   },
   "b2-36-functions-of-es/support/0/explanation": {
-    "text": "We don’t know the subject: [[es klingelt]] has a fixed formal subject.",
-    "source": "309e59fe"
+    "text": "We don’t know who is ringing, and the sentence needs a subject: [[es]]. It also stays after the verb: [[es klingelt]].",
+    "source": "8c47e5b1"
   },
   "b2-36-functions-of-es/support/0/translation": {
     "text": "The doorbell rang at eight o’clock.",

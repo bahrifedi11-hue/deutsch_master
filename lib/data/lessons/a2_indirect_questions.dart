@@ -84,7 +84,9 @@ const a2IndirectQuestions = Lesson(
     WordOrderExercise(
       sentence: 'Können Sie mir sagen, wie spät es ist?',
       translation: 'هل يمكنك أن تقول لي كم الساعة؟',
-      explanation: '[[Wie spät ist es?]] ← [[wie spät es ist]].',
+      explanation:
+          'في السؤال غير المباشر يذهب الفعل المصرَّف إلى الآخر: [[wie spät es '
+          'ist]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Ich möchte wissen, ___ das Formular kostenlos ist.]]',
@@ -153,19 +155,25 @@ const a2IndirectQuestions = Lesson(
       answer: 'ist',
       distractors: ['sind', 'hat'],
       topic: 'w-question',
-      explanation: '[[warum die Hotline besetzt ist]].',
+      explanation:
+          'في السؤال غير المباشر يذهب الفعل المصرَّف إلى الآخر: [[warum die '
+          'Hotline besetzt ist]].',
     ),
     TypingExercise(
       prompt: 'أكمل بالفعل: [[Ich frage, wann der Techniker ___.]] (kommen)',
       answer: 'kommt',
       topic: 'w-question',
-      explanation: '[[wann der Techniker kommt]].',
+      explanation:
+          'في السؤال غير المباشر يذهب الفعل المصرَّف إلى الآخر: [[wann der '
+          'Techniker kommt]].',
     ),
     WordOrderExercise(
       sentence: 'Ich weiß nicht, wo mein Schlüssel ist.',
       translation: 'لا أعرف أين مفتاحي.',
       topic: 'w-question',
-      explanation: '[[wo mein Schlüssel ist]].',
+      explanation:
+          'في السؤال غير المباشر يذهب الفعل المصرَّف إلى الآخر: [[wo mein '
+          'Schlüssel ist]].',
     ),
     FillBlankExercise(
       sentence: 'Sagen Sie mir bitte, wie ich zum Bahnhof ___.',
@@ -173,7 +181,9 @@ const a2IndirectQuestions = Lesson(
       answer: 'komme',
       distractors: ['kommen', 'kommt'],
       topic: 'w-question',
-      explanation: '[[wie ich … komme]].',
+      explanation:
+          'في السؤال غير المباشر يذهب الفعل المصرَّف إلى الآخر: [[wie ich … '
+          'komme]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -208,7 +218,9 @@ const a2IndirectQuestions = Lesson(
       answer: 'ist',
       distractors: ['sind', 'hat'],
       topic: 'ob',
-      explanation: '[[ob mein Paket schon da ist]].',
+      explanation:
+          'سؤال بلا أداة استفهام (نعم أو لا) يصير بـ[[ob]]، والفعل في الآخر: '
+          '[[ob mein Paket schon da ist]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Können Sie mir sagen, ___ ich hier parken darf?]]',
@@ -220,7 +232,9 @@ const a2IndirectQuestions = Lesson(
       sentence: 'Ich weiß nicht, ob ich morgen Zeit habe.',
       translation: 'لا أعرف هل عندي وقت غداً.',
       topic: 'ob',
-      explanation: '[[ob ich … habe]].',
+      explanation:
+          'سؤال بلا أداة استفهام (نعم أو لا) يصير بـ[[ob]]، والفعل في الآخر: '
+          '[[ob ich … habe]].',
     ),
     FillBlankExercise(
       sentence: 'Wissen Sie, ob der Kurs heute ___?',
@@ -236,7 +250,9 @@ const a2IndirectQuestions = Lesson(
       distractors: ['ob stimmt das.', 'stimmt das.'],
       optionsAreGerman: true,
       topic: 'ob',
-      explanation: '[[ob das stimmt]].',
+      explanation:
+          'سؤال بلا أداة استفهام (نعم أو لا) يصير بـ[[ob]]، والفعل في الآخر: '
+          '[[ob das stimmt]].',
     ),
     FillBlankExercise(
       sentence: 'Er möchte wissen, ___ du mitkommst.',
@@ -244,7 +260,9 @@ const a2IndirectQuestions = Lesson(
       answer: 'ob',
       distractors: ['dass', 'wenn'],
       topic: 'ob',
-      explanation: '[[Kommst du mit?]] ← [[ob du mitkommst]].',
+      explanation:
+          'سؤال بلا أداة استفهام (نعم أو لا) يصير بـ[[ob]]، والفعل في الآخر: '
+          '[[ob du mitkommst]].',
     ),
   ],
   words: a2IndirectQuestionsWords,

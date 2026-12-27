@@ -176,7 +176,9 @@ const a1Food = Lesson(
       prompt: 'اكتب [[mögen]] مع [[du]]',
       answer: 'magst',
       topic: 'moegen',
-      explanation: '[[du magst]].',
+      explanation:
+          '[[mögen]] شاذّ: مع المفرد تصير [[ö]] ← [[a]]، ومع [[du]] النهاية '
+          '[[-st]]: [[du magst]].',
     ),
     // ── gern / lieber / am liebsten ──
     MultipleChoiceExercise(

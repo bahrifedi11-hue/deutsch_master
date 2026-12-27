@@ -30,7 +30,7 @@ const a1Work = Lesson(
     ),
     ExplanationSection(
       title: 'أين ومتى؟',
-      body: 'مكان العمل ووقته بعبارات جاهزة:',
+      body: 'نقول أين نعمل ومتى نعمل هكذا:',
       phrases: [
         Phrase('Ich arbeite bei einer Firma.', 'أعمل في شركة.'),
         Phrase('Ich arbeite in einem Büro.', 'أعمل في مكتب.'),
@@ -90,7 +90,9 @@ const a1Work = Lesson(
       answer: 'Was sind Sie von Beruf?',
       distractors: ['Wer sind Sie von Beruf?', 'Wo ist Ihr Beruf?'],
       optionsAreGerman: true,
-      explanation: 'السؤال الجاهز: [[Was sind Sie von Beruf?]]',
+      explanation:
+          'نسأل عن المهنة بـ[[von Beruf]]، ومع شخص لا نعرفه نستعمل [[Sie]] '
+          'والفعل [[sind]]: [[Was sind Sie von Beruf?]]',
     ),
     WordOrderExercise(
       sentence: 'Ich arbeite von acht bis vier.',
@@ -182,7 +184,9 @@ const a1Work = Lesson(
       answer: 'Chefin',
       distractors: ['Chef', 'Chefinnen'],
       topic: 'feminine',
-      explanation: '[[der Chef → die Chefin]].',
+      explanation:
+          'المهنة للمرأة: نضيف [[-in]] والأداة [[die]]: [[der Chef → die '
+          'Chefin]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما جمع [[die Ingenieurin]]؟',
@@ -204,7 +208,9 @@ const a1Work = Lesson(
       answer: 'Ingenieurin',
       distractors: ['Ingenieur', 'Ingenieurinnen'],
       topic: 'feminine',
-      explanation: 'امرأة واحدة: [[Ingenieurin]].',
+      explanation:
+          'امرأة واحدة: نضيف [[-in]]. أمّا [[-innen]] فلعدّة نساء: '
+          '[[Ingenieurin]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما المذكّر من [[die Verkäuferin]]؟',

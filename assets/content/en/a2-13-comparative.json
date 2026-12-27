@@ -131,6 +131,10 @@
     "text": "The underground is faster than the bus.",
     "source": "321ec8f2"
   },
+  "a2-13-comparative/support/0/explanation": {
+    "text": "To compare we add [[-er]] to the adjective, without [[mehr]]: [[schnell → schneller]].",
+    "source": "cfa04e56"
+  },
   "a2-13-comparative/support/1/explanation": {
     "text": "[[groß → größer]] with an umlaut.",
     "source": "d8f8a76b"
@@ -143,17 +147,33 @@
     "text": "Rents are cheaper in the country.",
     "source": "dd8b16fc"
   },
+  "a2-13-comparative/support/2/explanation": {
+    "text": "To compare we add [[-er]] to the adjective, without [[mehr]]: [[günstig → günstiger]].",
+    "source": "8d1256d4"
+  },
   "a2-13-comparative/support/3/prompt": {
     "text": "Write the comparative of [[jung]]",
     "source": "df157a93"
+  },
+  "a2-13-comparative/support/3/explanation": {
+    "text": "Many short adjectives take an Umlaut with [[-er]]: [[jung → jünger]].",
+    "source": "cf5c0447"
   },
   "a2-13-comparative/support/4/translation": {
     "text": "There is more traffic in town.",
     "source": "d719bb55"
   },
+  "a2-13-comparative/support/4/explanation": {
+    "text": "An irregular comparative, not built from the same word: [[viel → mehr]].",
+    "source": "7a5ae5b4"
+  },
   "a2-13-comparative/support/5/translation": {
     "text": "The weather is better today than yesterday.",
     "source": "627558e5"
+  },
+  "a2-13-comparative/support/5/explanation": {
+    "text": "An irregular comparative, not built from the same word: [[gut → besser]].",
+    "source": "3c972dc8"
   },
   "a2-13-comparative/support/6/explanation": {
     "text": "An adjective ending in [[-er]] drops an [[e]]: [[teurer]].",
@@ -172,8 +192,8 @@
     "source": "008bb5d3"
   },
   "a2-13-comparative/support/8/explanation": {
-    "text": "[[größer als]], but [[so groß wie]].",
-    "source": "fbd0c684"
+    "text": "For a difference, with [[-er]], we say [[als]]; for equality, [[so … wie]]: [[größer als]], and [[so groß wie]].",
+    "source": "18f31be5"
   },
   "a2-13-comparative/support/8/prompt": {
     "text": "When do we use [[als]]?",
@@ -211,17 +231,33 @@
     "text": "The air is better here than in town.",
     "source": "a89d0e04"
   },
+  "a2-13-comparative/support/11/explanation": {
+    "text": "After a comparative we say [[als]], not [[wie]]: [[besser als]].",
+    "source": "e233dd38"
+  },
   "a2-13-comparative/support/12/translation": {
     "text": "He is exactly as old as me.",
     "source": "feace00a"
+  },
+  "a2-13-comparative/support/12/explanation": {
+    "text": "For equality: [[genauso]] + the adjective without [[-er]] + [[wie]]: [[genauso … wie]].",
+    "source": "6c2882b4"
   },
   "a2-13-comparative/support/13/prompt": {
     "text": "Which sentence is correct?",
     "source": "2bbbb483"
   },
+  "a2-13-comparative/support/13/explanation": {
+    "text": "After a comparative we say [[als]], not [[wie]]: [[ruhiger als]].",
+    "source": "0ed8ff2c"
+  },
   "a2-13-comparative/support/14/translation": {
     "text": "Berlin has more inhabitants than Hamburg.",
     "source": "3c7ccf54"
+  },
+  "a2-13-comparative/support/14/explanation": {
+    "text": "After a comparative we say [[als]], not [[wie]]: [[mehr … als]].",
+    "source": "7e602994"
   },
   "word/mehr/meaning": {
     "text": "more",

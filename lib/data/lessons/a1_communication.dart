@@ -10,7 +10,7 @@ const a1Communication = Lesson(
   sections: [
     ExplanationSection(
       title: 'على الهاتف',
-      body: 'عبارات جاهزة للمكالمة:',
+      body: 'نقول في المكالمة:',
       phrases: [
         Phrase('Hier ist Sami Nasser.', 'معك سامي ناصر.'),
         Phrase(
@@ -68,7 +68,9 @@ const a1Communication = Lesson(
       answer: 'Kann ich bitte Herrn Klein sprechen?',
       distractors: ['Bin ich Herr Klein?', 'Herr Klein ist leider nicht da.'],
       optionsAreGerman: true,
-      explanation: 'عبارة جاهزة: [[Kann ich bitte … sprechen?]]',
+      explanation:
+          'نطلب بأدب بـ[[Kann ich bitte …?]]، والمصدر [[sprechen]] في آخر '
+          'الجملة: [[Kann ich bitte … sprechen?]]',
     ),
     FillBlankExercise(
       sentence: 'Ich rufe Sie morgen ___.',
@@ -169,7 +171,9 @@ const a1Communication = Lesson(
       prompt: 'أكمل: [[Einen ___, bitte.]] (لحظة)',
       answer: 'Moment',
       topic: 'phone',
-      explanation: '[[Einen Moment, bitte.]]',
+      explanation:
+          'المدّة تأتي في Akkusativ. [[der Moment]] مذكّر، فتصير [[ein]] ← '
+          '[[einen]]: [[Einen Moment, bitte.]]',
     ),
     // ── الأفعال المنفصلة ──
     MultipleChoiceExercise(
@@ -201,7 +205,9 @@ const a1Communication = Lesson(
       prompt: 'أكمل: [[Lade das Foto ___!]] (حمّل)',
       answer: 'herunter',
       topic: 'separable',
-      explanation: '[[herunterladen]]: [[Lade … herunter!]]',
+      explanation:
+          'الأمر من الفعل المنفصل [[herunterladen]]: الجذر أولاً، والسابقة في '
+          'الآخر: [[Lade … herunter!]]',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى [[zurückrufen]]؟',
@@ -247,7 +253,9 @@ const a1Communication = Lesson(
       prompt: 'أكمل: [[Sehr geehrte Damen und ___,]]',
       answer: 'Herren',
       topic: 'email',
-      explanation: '[[Sehr geehrte Damen und Herren,]]',
+      explanation:
+          'نبدأ رسالة رسمية بـ[[Sehr geehrte …]]. [[Damen und Herren]] جمع، '
+          'والصفة في الجمع بـ[[-e]]: [[geehrte]].',
     ),
   ],
   words: a1CommunicationWords,

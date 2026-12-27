@@ -26,7 +26,7 @@ const b2OpinionEssay = Lesson(
     ),
     ExplanationSection(
       title: 'حجج مع وحجج ضدّ',
-      body: 'الجمل الجاهزة تساعدنا، والفعل في آخر جملة [[dass]]:',
+      body: 'نقدّم كل حجّة بجملة قصيرة، والفعل في آخر جملة [[dass]]:',
       phrases: [
         Phrase(
           'Für ein Verbot spricht, dass Kinder besser schlafen.',
@@ -175,7 +175,9 @@ const b2OpinionEssay = Lesson(
       answer: 'spricht',
       distractors: ['redet', 'meint'],
       topic: 'argument',
-      explanation: 'الجملة الجاهزة: [[für … spricht, dass]].',
+      explanation:
+          '[[sprechen für]] تعني «يؤيّد»: الحجّة تأتي في جملة [[dass]]، ومعها '
+          'الفعل في المفرد: [[für … spricht, dass]].',
     ),
     TypingExercise(
       prompt:
@@ -241,7 +243,10 @@ const b2OpinionEssay = Lesson(
           'sollten.]] (رأي)',
       answer: 'Meinung',
       topic: 'conclusion',
-      explanation: 'الجملة الجاهزة: [[Ich bin der Meinung, dass …]]',
+      explanation:
+          'نعبّر عن الرأي بـ[[sein]] + Genitiv: [[die Meinung → der '
+          'Meinung]]. وبعد [[dass]] الفعل في الآخر: [[Ich bin der Meinung, '
+          'dass …]]',
     ),
     MultipleChoiceExercise(
       prompt: 'أي جملة رأي واضح في الخاتمة؟',

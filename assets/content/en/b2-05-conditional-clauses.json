@@ -156,8 +156,8 @@
     "source": "6b719ba9"
   },
   "b2-05-conditional-clauses/support/10/explanation": {
-    "text": "The phrase is fixed and doesn’t change: [[es sei denn]].",
-    "source": "387f26a2"
+    "text": "Here [[sei]] is the Konjunktiv I of [[sein]] with [[es]], meaning “unless”: [[es sei denn]].",
+    "source": "7d9e3fcf"
   },
   "b2-05-conditional-clauses/support/10/prompt": {
     "text": "Complete with one word: [[Das Büro ist offen, es ___ denn, es ist Feiertag.]]",
@@ -236,8 +236,8 @@
     "source": "8ec2c8d8"
   },
   "b2-05-conditional-clauses/support/7/explanation": {
-    "text": "A fixed phrase: [[es sei denn]].",
-    "source": "3c178768"
+    "text": "[[es sei denn]] means “unless” and gives the only exception. After the comma comes a normal sentence with the verb in second position: [[…, es regnet]].",
+    "source": "372aa0c2"
   },
   "b2-05-conditional-clauses/support/7/translation": {
     "text": "We’ll go for a walk unless it rains.",

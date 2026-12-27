@@ -8,8 +8,8 @@
     "source": "5973a256"
   },
   "a1-29-communication/sections/0/body": {
-    "text": "Des expressions toutes faites pour un appel :",
-    "source": "01ca9cf2"
+    "text": "Au téléphone, on dit :",
+    "source": "3dd71819"
   },
   "a1-29-communication/sections/0/phrases/0/translation": {
     "text": "Sami Nasser à l’appareil.",
@@ -72,8 +72,8 @@
     "source": "1e891229"
   },
   "a1-29-communication/exercises/0/explanation": {
-    "text": "Une expression toute faite : [[Kann ich bitte … sprechen?]]",
-    "source": "b25ffaa8"
+    "text": "On demande poliment avec [[Kann ich bitte …?]], et l’infinitif [[sprechen]] va à la fin : [[Kann ich bitte … sprechen?]]",
+    "source": "1d112299"
   },
   "a1-29-communication/exercises/0/prompt": {
     "text": "Tu appelles et tu veux parler à monsieur Klein. Que dis-tu ?",
@@ -179,6 +179,10 @@
     "text": "Complète : [[Einen ___, bitte.]] (instant)",
     "source": "1d5225df"
   },
+  "a1-29-communication/support/4/explanation": {
+    "text": "La durée se met à l’accusatif. [[der Moment]] est masculin, donc [[ein]] → [[einen]] : [[Einen Moment, bitte.]]",
+    "source": "90bf974c"
+  },
   "a1-29-communication/support/5/explanation": {
     "text": "La particule [[zurück]] est à la fin de la phrase.",
     "source": "ac94bd33"
@@ -206,6 +210,10 @@
   "a1-29-communication/support/8/prompt": {
     "text": "Complète : [[Lade das Foto ___!]] (télécharge)",
     "source": "c90ca3e6"
+  },
+  "a1-29-communication/support/8/explanation": {
+    "text": "Impératif du verbe séparable [[herunterladen]] : le radical d’abord, la particule à la fin : [[Lade … herunter!]]",
+    "source": "5c9279a8"
   },
   "a1-29-communication/support/9/explanation": {
     "text": "[[zurück]] = en retour, et [[rufen]] = appeler.",
@@ -262,6 +270,10 @@
   "a1-29-communication/support/14/prompt": {
     "text": "Complète : [[Sehr geehrte Damen und ___,]]",
     "source": "328dfe9e"
+  },
+  "a1-29-communication/support/14/explanation": {
+    "text": "Une lettre officielle commence par [[Sehr geehrte …]]. [[Damen und Herren]] est un pluriel, et l’adjectif prend [[-e]] : [[geehrte]].",
+    "source": "1d0c2d0b"
   },
   "word/die Nachricht/meaning": {
     "text": "le message",

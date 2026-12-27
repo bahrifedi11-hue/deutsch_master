@@ -83,7 +83,9 @@ const b2NounVerbTwo = Lesson(
       translation: 'متى يدخل القانون الجديد حيّز التنفيذ؟',
       answer: 'tritt',
       distractors: ['kommt', 'geht'],
-      explanation: 'التعبير الثابت: [[in Kraft treten]].',
+      explanation:
+          'نقول عن القانون إنّه «يدخل» في التنفيذ، فالفعل هو [[treten]]، ومع '
+          '[[das Gesetz]] يصير [[tritt]]: [[in Kraft treten]].',
     ),
     FillBlankExercise(
       sentence: 'Wir müssen endlich eine Entscheidung ___.',
@@ -111,7 +113,9 @@ const b2NounVerbTwo = Lesson(
           'أكمل بالاسم: [[Der Fehler hatte einen Unfall zur ___.]] (أدّى '
           'إلى)',
       answer: 'Folge',
-      explanation: 'التعبير الثابت: [[zur Folge haben]].',
+      explanation:
+          '[[die Folge]] هي النتيجة. [[zu + der = zur]]، والفعل [[haben]]: '
+          'السبب [[hat]] شيئاً «كنتيجة»: [[zur Folge haben]].',
     ),
   ],
   quiz: [
@@ -160,7 +164,9 @@ const b2NounVerbTwo = Lesson(
       answer: 'übt',
       distractors: ['tut', 'gibt'],
       topic: 'verb',
-      explanation: 'التعبير: [[Kritik üben an]].',
+      explanation:
+          'الاسم [[die Kritik]] يرافقه الفعل [[üben]]، لا [[machen]]، ومن '
+          'ننتقده يأتي بعد [[an]] + Dativ: [[Kritik üben an]].',
     ),
     FillBlankExercise(
       sentence: 'Mit diesem Brief ___ ich Bezug auf Ihre Anzeige.',
@@ -168,7 +174,9 @@ const b2NounVerbTwo = Lesson(
       answer: 'nehme',
       distractors: ['mache', 'habe'],
       topic: 'verb',
-      explanation: 'التعبير: [[Bezug nehmen auf]].',
+      explanation:
+          '[[Bezug nehmen auf]] + Akkusativ تعني «يشير إلى». الفعل [[nehmen]] '
+          'يتصرّف، والاسم [[Bezug]] بلا أداة.',
     ),
     TypingExercise(
       prompt:
@@ -176,7 +184,9 @@ const b2NounVerbTwo = Lesson(
           'نستعمله مع الهدايا)',
       answer: 'schenken',
       topic: 'verb',
-      explanation: 'التعبير الثابت: [[Vertrauen schenken]].',
+      explanation:
+          'الثقة شيء «نهديه» لشخص، فالفعل هو [[schenken]]، والشخص في Dativ: '
+          '[[jemandem Vertrauen schenken]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أي فعل مناسب؟',

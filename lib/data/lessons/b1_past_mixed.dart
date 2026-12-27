@@ -146,7 +146,8 @@ const b1PastMixed = Lesson(
       answer: 'wusste',
       distractors: ['wisste', 'wusst'],
       topic: 'mixed-verbs',
-      explanation: '[[wissen → wusste]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر ونضيف [[-te]] أيضاً: [[wissen → wusste]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما Präteritum من [[bringen]] مع [[er]]؟',
@@ -154,7 +155,9 @@ const b1PastMixed = Lesson(
       distractors: ['er bringte', 'er brach'],
       optionsAreGerman: true,
       topic: 'mixed-verbs',
-      explanation: '[[bringen → brachte]].',
+      explanation:
+          'فعل مختلط: يتغيّر الجذر ونضيف [[-te]] أيضاً: [[bringen → '
+          'brachte]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Wir ___ die Stadt gut.]] (kennen، Präteritum)',
@@ -184,7 +187,9 @@ const b1PastMixed = Lesson(
       answer: 'an',
       distractors: ['auf', 'ab'],
       topic: 'separable-past',
-      explanation: '[[anfangen → fing … an]].',
+      explanation:
+          'فعل منفصل: في الجملة الرئيسية تذهب البادئة إلى الآخر: [[anfangen → '
+          'fing … an]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -215,7 +220,9 @@ const b1PastMixed = Lesson(
       answer: 'fuhr',
       distractors: ['fahrte', 'abfuhr'],
       topic: 'separable-past',
-      explanation: '[[abfahren → fuhr … ab]].',
+      explanation:
+          'فعل منفصل: في الجملة الرئيسية تذهب البادئة إلى الآخر: [[abfahren → '
+          'fuhr … ab]].',
     ),
     // ── المنفصلة في الجملة الفرعية ──
     FillBlankExercise(
@@ -239,7 +246,9 @@ const b1PastMixed = Lesson(
           'أكمل: [[Ich freute mich, als er mich ___.]] (anrufen، Präteritum)',
       answer: 'anrief',
       topic: 'separable-subclause',
-      explanation: '[[rief … an]] في الجملة الفرعية: [[anrief]].',
+      explanation:
+          'في الجملة الفرعية يذهب الفعل إلى الآخر وتلتصق به البادئة: [[rief … '
+          'an → anrief]].',
     ),
     WordOrderExercise(
       sentence: 'Als der Zug ankam, regnete es.',

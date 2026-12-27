@@ -70,7 +70,9 @@ const a2AdjectiveNoArticle = Lesson(
       translation: 'أشتري الخضار الطازجة فقط.',
       answer: 'frisches',
       distractors: ['frische', 'frischen'],
-      explanation: '[[das Gemüse]]: [[frisches Gemüse]].',
+      explanation:
+          'بلا أداة تأخذ الصفة نهاية الأداة: [[das Gemüse]] ← [[-es]]: '
+          '[[frisches Gemüse]].',
     ),
     WordOrderExercise(
       sentence: 'Wir verkaufen alte Bücher auf dem Flohmarkt.',
@@ -135,7 +137,9 @@ const a2AdjectiveNoArticle = Lesson(
       answer: 'من نهاية الأداة نفسها (der → -er، das → -es)',
       distractors: ['دائماً [[-e]]', 'دائماً [[-en]]'],
       topic: 'nom-akk',
-      explanation: '[[guter Wein]]، [[frische Milch]]، [[neues Sofa]].',
+      explanation:
+          'بلا أداة لا يظهر الجنس، فتأخذ الصفة نهاية [[der/die/das]]: [[guter '
+          'Wein]]، [[frische Milch]]، [[neues Sofa]].',
     ),
     FillBlankExercise(
       sentence: 'Wir verkaufen ___ Kleidung für Kinder.',
@@ -143,7 +147,9 @@ const a2AdjectiveNoArticle = Lesson(
       answer: 'gebrauchte',
       distractors: ['gebrauchter', 'gebrauchtes'],
       topic: 'nom-akk',
-      explanation: '[[die Kleidung]]: [[gebrauchte Kleidung]].',
+      explanation:
+          'بلا أداة تأخذ الصفة نهاية الأداة: [[die Kleidung]] ← [[-e]]: '
+          '[[gebrauchte Kleidung]].',
     ),
     TypingExercise(
       prompt: 'أكمل: [[Ich trinke gern ___ Kaffee.]] (stark)',
@@ -171,7 +177,9 @@ const a2AdjectiveNoArticle = Lesson(
       distractors: ['Frische', 'Frischer'],
       optionsAreGerman: true,
       topic: 'nom-akk',
-      explanation: '[[das Brot]]: [[frisches Brot]].',
+      explanation:
+          'بلا أداة تأخذ الصفة نهاية الأداة: [[das Brot]] ← [[-es]]: '
+          '[[frisches Brot]].',
     ),
     // ── Dativ ──
     FillBlankExercise(

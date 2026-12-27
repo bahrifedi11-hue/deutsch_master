@@ -131,7 +131,9 @@ const a2Comparative = Lesson(
       answer: 'schneller',
       distractors: ['schnellder', 'mehr schnell'],
       topic: 'comparative-forms',
-      explanation: '[[schnell → schneller]].',
+      explanation:
+          'للمقارنة نضيف [[-er]] إلى الصفة، ولا نستعمل [[mehr]]: [[schnell → '
+          'schneller]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما صيغة المقارنة من [[groß]]؟',
@@ -147,19 +149,23 @@ const a2Comparative = Lesson(
       answer: 'günstiger',
       distractors: ['günstigerer', 'mehr günstig'],
       topic: 'comparative-forms',
-      explanation: '[[günstig → günstiger]].',
+      explanation:
+          'للمقارنة نضيف [[-er]] إلى الصفة، ولا نستعمل [[mehr]]: [[günstig → '
+          'günstiger]].',
     ),
     TypingExercise(
       prompt: 'اكتب صيغة المقارنة من [[jung]]',
       answer: 'jünger',
       topic: 'comparative-forms',
-      explanation: '[[jung → jünger]].',
+      explanation:
+          'كثير من الصفات القصيرة تأخذ Umlaut مع [[-er]]: [[jung → jünger]].',
     ),
     WordOrderExercise(
       sentence: 'In der Stadt gibt es mehr Verkehr.',
       translation: 'في المدينة حركة مرور أكثر.',
       topic: 'comparative-forms',
-      explanation: '[[viel → mehr]].',
+      explanation:
+          'مقارنة شاذّة، لا تُبنى بـ[[-er]] من الكلمة نفسها: [[viel → mehr]].',
     ),
     FillBlankExercise(
       sentence: 'Heute ist das Wetter ___ als gestern.',
@@ -167,7 +173,9 @@ const a2Comparative = Lesson(
       answer: 'besser',
       distractors: ['guter', 'güter'],
       topic: 'comparative-forms',
-      explanation: '[[gut → besser]].',
+      explanation:
+          'مقارنة شاذّة، لا تُبنى بـ[[-er]] من الكلمة نفسها: [[gut → '
+          'besser]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما صيغة المقارنة من [[teuer]]؟',
@@ -191,7 +199,9 @@ const a2Comparative = Lesson(
       answer: 'بعد صيغة المقارنة ([[-er]])',
       distractors: ['مع [[so]] للمساواة', 'مع الصفة العادية'],
       topic: 'als-wie',
-      explanation: '[[größer als]]، و[[so groß wie]].',
+      explanation:
+          'مع الاختلاف وصيغة [[-er]] نقول [[als]]، ومع التساوي [[so … wie]]: '
+          '[[größer als]]، و[[so groß wie]].',
     ),
     FillBlankExercise(
       sentence: 'Der Verkehr hier ist gefährlicher ___ im Dorf.',
@@ -211,7 +221,8 @@ const a2Comparative = Lesson(
       sentence: 'Die Luft ist hier besser als in der Stadt.',
       translation: 'الهواء هنا أفضل منه في المدينة.',
       topic: 'als-wie',
-      explanation: '[[besser als]].',
+      explanation:
+          'بعد صيغة المقارنة نقول [[als]]، لا [[wie]]: [[besser als]].',
     ),
     FillBlankExercise(
       sentence: 'Er ist genauso alt ___ ich.',
@@ -219,7 +230,9 @@ const a2Comparative = Lesson(
       answer: 'wie',
       distractors: ['als', 'von'],
       topic: 'als-wie',
-      explanation: '[[genauso … wie]].',
+      explanation:
+          'عند التساوي نقول [[genauso]] + الصفة بلا [[-er]] + [[wie]]: '
+          '[[genauso … wie]].',
     ),
     MultipleChoiceExercise(
       prompt: 'أيّ جملة صحيحة؟',
@@ -230,7 +243,8 @@ const a2Comparative = Lesson(
       ],
       optionsAreGerman: true,
       topic: 'als-wie',
-      explanation: '[[ruhiger als]].',
+      explanation:
+          'بعد صيغة المقارنة نقول [[als]]، لا [[wie]]: [[ruhiger als]].',
     ),
     FillBlankExercise(
       sentence: 'Berlin hat mehr Einwohner ___ Hamburg.',
@@ -238,7 +252,8 @@ const a2Comparative = Lesson(
       answer: 'als',
       distractors: ['wie', 'so'],
       topic: 'als-wie',
-      explanation: '[[mehr … als]].',
+      explanation:
+          'بعد صيغة المقارنة نقول [[als]]، لا [[wie]]: [[mehr … als]].',
     ),
   ],
   words: a2ComparativeWords,

@@ -71,6 +71,10 @@
     "text": "Le Nil est le plus long.",
     "source": "4c8ddba7"
   },
+  "a2-14-superlative/exercises/0/explanation": {
+    "text": "Le superlatif : [[am]] + adjectif + [[-sten]], ici avec un Umlaut : [[lang → am längsten]].",
+    "source": "ff9472f9"
+  },
   "a2-14-superlative/exercises/1/explanation": {
     "text": "Une forme irrégulière : [[gut → am besten]].",
     "source": "5ffcfbea"
@@ -99,6 +103,10 @@
     "text": "Complète : [[Welcher Berg ist am ___?]] (hoch)",
     "source": "ad3c25ea"
   },
+  "a2-14-superlative/exercises/4/explanation": {
+    "text": "Le superlatif : [[am]] + adjectif + [[-sten]], ici avec un Umlaut : [[hoch → am höchsten]].",
+    "source": "70e25ccd"
+  },
   "a2-14-superlative/quiz/0/translation": {
     "text": "C’est en août qu’il fait le plus chaud ici.",
     "source": "05f471c3"
@@ -122,6 +130,10 @@
   "a2-14-superlative/support/0/translation": {
     "text": "L’avion est le plus rapide.",
     "source": "ef5ef01c"
+  },
+  "a2-14-superlative/support/0/explanation": {
+    "text": "Le superlatif : [[am]] + adjectif + [[-sten]] : [[schnell → am schnellsten]].",
+    "source": "3b50c36f"
   },
   "a2-14-superlative/support/1/explanation": {
     "text": "Comme [[am ältesten]], [[am heißesten]].",
@@ -147,9 +159,17 @@
     "text": "Ce lac est le plus profond.",
     "source": "e9c641c5"
   },
+  "a2-14-superlative/support/2/explanation": {
+    "text": "Le superlatif : [[am]] + adjectif + [[-sten]] : [[tief → am tiefsten]].",
+    "source": "1d6df55d"
+  },
   "a2-14-superlative/support/3/prompt": {
     "text": "Complète : [[Im Januar ist es am ___.]] (kalt)",
     "source": "611adfde"
+  },
+  "a2-14-superlative/support/3/explanation": {
+    "text": "Après [[t]] ou [[d]], on ajoute [[-esten]] pour faciliter la prononciation, ici avec un Umlaut : [[kalt → am kältesten]].",
+    "source": "6ab41b13"
   },
   "a2-14-superlative/support/4/explanation": {
     "text": "[[am höchsten]] après le verbe.",
@@ -163,21 +183,41 @@
     "text": "Ce que je préfère manger, c’est le couscous.",
     "source": "45d96267"
   },
+  "a2-14-superlative/support/5/explanation": {
+    "text": "Superlatif irrégulier, il ne suit pas la règle habituelle : [[gern → am liebsten]].",
+    "source": "dac6347c"
+  },
   "a2-14-superlative/support/6/prompt": {
     "text": "Quel est le superlatif de [[nah]] ?",
     "source": "8a700ae8"
+  },
+  "a2-14-superlative/support/6/explanation": {
+    "text": "Superlatif irrégulier, il ne suit pas la règle habituelle : [[nah → am nächsten]].",
+    "source": "9cd0aa95"
   },
   "a2-14-superlative/support/7/translation": {
     "text": "Qui a le plus de points ?",
     "source": "46537601"
   },
+  "a2-14-superlative/support/7/explanation": {
+    "text": "Superlatif irrégulier, il ne suit pas la règle habituelle : [[viel → am meisten]].",
+    "source": "7636ff4f"
+  },
   "a2-14-superlative/support/8/prompt": {
     "text": "Écris le superlatif de [[gut]] (avec am)",
     "source": "9e7d0542"
   },
+  "a2-14-superlative/support/8/explanation": {
+    "text": "Superlatif irrégulier, il ne suit pas la règle habituelle : [[gut → besser → am besten]].",
+    "source": "ff126335"
+  },
   "a2-14-superlative/support/9/translation": {
     "text": "Cet hôtel est le meilleur.",
     "source": "2c55496e"
+  },
+  "a2-14-superlative/support/9/explanation": {
+    "text": "Superlatif irrégulier, il ne suit pas la règle habituelle : [[gut → am besten]].",
+    "source": "60419357"
   },
   "a2-14-superlative/support/10/explanation": {
     "text": "Au nominatif : [[die größte Wüste]].",
@@ -207,9 +247,17 @@
     "text": "Complète : [[Das ist das ___ Haus im Dorf.]] (alt)",
     "source": "d92dd6cc"
   },
+  "a2-14-superlative/support/13/explanation": {
+    "text": "Devant un nom : article + adjectif + [[-st-]] + terminaison. [[das Haus]] est neutre, donc [[-e]] : [[das älteste Haus]].",
+    "source": "9c661edd"
+  },
   "a2-14-superlative/support/14/translation": {
     "text": "Berlin est la plus grande ville d’Allemagne.",
     "source": "3df4b73e"
+  },
+  "a2-14-superlative/support/14/explanation": {
+    "text": "Devant un nom : article + adjectif + [[-st-]] + terminaison. [[die Stadt]] est féminin, donc [[-e]] : [[die größte Stadt]].",
+    "source": "400c1e6a"
   },
   "word/am meisten/meaning": {
     "text": "le plus (quantité)",

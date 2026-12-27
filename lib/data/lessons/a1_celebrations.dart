@@ -10,7 +10,9 @@ const a1Celebrations = Lesson(
   sections: [
     ExplanationSection(
       title: 'التهاني',
-      body: 'التهاني عبارات جاهزة، احفظها كما هي:',
+      body:
+          'نتمنّى للشخص شيئاً جميلاً، '
+          'لذلك التهنئة في Akkusativ (كأنّنا نقول [[Ich wünsche dir …]]):',
       phrases: [
         Phrase('Herzlichen Glückwunsch zum Geburtstag!', 'عيد ميلاد سعيد!'),
         Phrase('Alles Gute!', 'كلّ الخير لك!'),
@@ -23,7 +25,7 @@ const a1Celebrations = Lesson(
     ExplanationSection(
       title: 'zum و zur',
       body:
-          'بعد [[Glückwunsch]] و[[Alles Gute]] نقول المناسبة بـ[[zum]] أو [[zur]] (عبارة جاهزة):\n'
+          'بعد [[Glückwunsch]] و[[Alles Gute]] نقول المناسبة بـ[[zum]] أو [[zur]]، أي [[zu]] + Dativ:\n'
           '[[zum Geburtstag]]، [[zum Zuckerfest]] (der/das ← [[zum]])\n'
           '[[zur Hochzeit]]، [[zur Prüfung]] (die ← [[zur]])',
     ),
@@ -32,7 +34,8 @@ const a1Celebrations = Lesson(
       body:
           '[[schenken]] يأخذ شخصاً وشيئاً: [[Ich schenke meiner Mutter Blumen.]] '
           '[[Was schenkst du deinem Bruder?]]\n'
-          'احفظ [[meiner Mutter]] و[[deinem Bruder]] كعبارات جاهزة (القاعدة في A2).',
+          'الشخص يأتي في Dativ: [[meine Mutter → meiner Mutter]]، '
+          '[[dein Bruder → deinem Bruder]].',
     ),
     ExplanationSection(
       title: 'الدعوة المكتوبة',
@@ -79,7 +82,9 @@ const a1Celebrations = Lesson(
       translation: 'كلّ الخير لكما بمناسبة الزواج!',
       answer: 'zur',
       distractors: ['zum', 'zu'],
-      explanation: '[[die Hochzeit]] ← [[zur Hochzeit]].',
+      explanation:
+          'بعد [[zu]] يأتي Dativ. [[die]] تصير [[der]]، و[[zu + der = zur]]: '
+          '[[zur Hochzeit]].',
     ),
     FillBlankExercise(
       sentence: 'Ich ___ meinem Vater ein Buch.',
@@ -148,7 +153,9 @@ const a1Celebrations = Lesson(
       answer: 'zum',
       distractors: ['zur', 'im'],
       topic: 'wishes',
-      explanation: '[[das Zuckerfest]] ← [[zum Zuckerfest]].',
+      explanation:
+          'بعد [[zu]] يأتي Dativ. [[das]] تصير [[dem]]، و[[zu + dem = zum]]: '
+          '[[zum Zuckerfest]].',
     ),
     MultipleChoiceExercise(
       prompt: 'صديقتك نجحت في الامتحان. ماذا تقول؟',
@@ -159,7 +166,9 @@ const a1Celebrations = Lesson(
       ],
       optionsAreGerman: true,
       topic: 'wishes',
-      explanation: '[[die Prüfung]] ← [[zur Prüfung]].',
+      explanation:
+          'بعد [[zu]] يأتي Dativ. [[die]] تصير [[der]]، و[[zu + der = zur]]: '
+          '[[zur Prüfung]].',
     ),
     FillBlankExercise(
       sentence: 'Frohe ___!',
@@ -179,7 +188,9 @@ const a1Celebrations = Lesson(
       sentence: 'Herzlichen Glückwunsch zum Geburtstag!',
       translation: 'عيد ميلاد سعيد!',
       topic: 'wishes',
-      explanation: 'عبارة جاهزة.',
+      explanation:
+          'بعد [[Glückwunsch]] نقول المناسبة بـ[[zu]] + Dativ. [[der '
+          'Geburtstag]] مذكّر: [[zu + dem = zum]].',
     ),
     // ── schenken ──
     FillBlankExercise(
@@ -188,7 +199,7 @@ const a1Celebrations = Lesson(
       answer: 'schenkt',
       distractors: ['schenkst', 'schenken'],
       topic: 'schenken',
-      explanation: '[[er schenkt]].',
+      explanation: 'مع [[er]] ينتهي الفعل بـ[[-t]]: [[er schenkt]].',
     ),
     MultipleChoiceExercise(
       prompt: 'ما معنى الجملة؟',
@@ -208,7 +219,7 @@ const a1Celebrations = Lesson(
       prompt: 'أكمل: [[Ich ___ dir ein Buch.]] (أهدي)',
       answer: 'schenke',
       topic: 'schenken',
-      explanation: '[[ich schenke]].',
+      explanation: 'مع [[ich]] ينتهي الفعل بـ[[-e]]: [[ich schenke]].',
     ),
     FillBlankExercise(
       sentence: 'Ihr ___ uns einen Kuchen? Danke!',
@@ -216,7 +227,7 @@ const a1Celebrations = Lesson(
       answer: 'schenkt',
       distractors: ['schenken', 'schenkst'],
       topic: 'schenken',
-      explanation: '[[ihr schenkt]].',
+      explanation: 'مع [[ihr]] ينتهي الفعل بـ[[-t]]: [[ihr schenkt]].',
     ),
     // ── الدعوة ──
     MultipleChoiceExercise(
