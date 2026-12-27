@@ -2335,7 +2335,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه وخانتك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
+      'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه وخانتك في الترتيب ورقمك في المعارك، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.';
 
   @override
   String get accountDeleteGoogle => 'سيطلب منك Google اختيار حسابك للتأكيد.';
@@ -2731,4 +2731,191 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get challengeExitMessage =>
       'لن تُحسب نتيجتك في هذا التحدّي. الوقت ما زال يمرّ.';
+
+  @override
+  String get battleName => 'المعارك';
+
+  @override
+  String get battleTileBody => 'العب ضدّ طالب آخر على الأسئلة نفسها';
+
+  @override
+  String get battleSignIn => 'ادخل لتلعب المعارك';
+
+  @override
+  String get battleGuest =>
+      'المعارك تحتاج إلى حساب. يراك خصمك برقم فقط مثل «طالب 4821»، ولا يظهر بريدك أبداً.';
+
+  @override
+  String get battleVerify => 'أكّد بريدك الإلكتروني لتلعب المعارك.';
+
+  @override
+  String get battleMyName => 'اسمك في المعارك';
+
+  @override
+  String get battleQuarter => 'دروس الأسئلة';
+
+  @override
+  String battleQuarterLessons(int from, int to) {
+    return 'من $from إلى $to';
+  }
+
+  @override
+  String get battleRandom => 'معركة عشوائية';
+
+  @override
+  String get battleFriend => 'تحدَّ صديقاً';
+
+  @override
+  String get battleHaveCode => 'عندي رمز';
+
+  @override
+  String battleRuleSame(String days) {
+    return 'أنت وخصمك تلعبان الأسئلة نفسها بالترتيب نفسه، كل واحد متى يشاء خلال $days.';
+  }
+
+  @override
+  String get battleRuleOnce =>
+      'تُلعب المعركة مرّة واحدة. لا تتغيّر نتيجتك بعد إرسالها، ولا يتوقّف الوقت إذا تركت التطبيق.';
+
+  @override
+  String get battleRuleRandom =>
+      'في المعركة العشوائية تلعب ضدّ طالب ينتظر خصماً. إذا لم يوجد أحد، تلعب ضدّ نتيجة مسجّلة لطالب آخر.';
+
+  @override
+  String battleRuleXp(int play, int win, int xp, int cap) {
+    return '$play XP إذا أصبت في 3 أسئلة على الأقل، و$win XP أخرى إذا ربحت، ضمن حدّ التحدّيات. اليوم: $xp/$cap';
+  }
+
+  @override
+  String get battleMine => 'معاركك';
+
+  @override
+  String get battleNone => 'لا معارك بعد. ابدأ الأولى!';
+
+  @override
+  String get battleRefresh => 'تحديث المعارك';
+
+  @override
+  String battleVs(String name) {
+    return 'ضدّ $name';
+  }
+
+  @override
+  String get battleYourTurn => 'دورك';
+
+  @override
+  String get battleWaitingOpponent => 'ننتظر خصماً';
+
+  @override
+  String get battleWaitingPlay => 'ننتظر أن يلعب خصمك';
+
+  @override
+  String get battleWon => 'ربحت!';
+
+  @override
+  String get battleLost => 'خسرت';
+
+  @override
+  String get battleDraw => 'تعادل';
+
+  @override
+  String get battleRunning => 'بدأت هذه المعركة، ووقتها ما زال يمرّ.';
+
+  @override
+  String get battleForfeited => 'لم تصل نتيجتك في الوقت';
+
+  @override
+  String get battleMissed => 'انتهت المدّة ولم تلعب';
+
+  @override
+  String get battleNoOpponent => 'انتهت المدّة ولم ينضمّ أحد';
+
+  @override
+  String get battleRecorded => 'نتيجة مسجّلة';
+
+  @override
+  String get battleDidNotPlay => 'لم يُكمل';
+
+  @override
+  String get battleDeletedStudent => 'طالب حذف حسابه';
+
+  @override
+  String get battleCode => 'رمز المعركة';
+
+  @override
+  String get battleCodeHint =>
+      'أرسل الرمز إلى صديقك. يمكنك أن تلعب الآن من غير أن تنتظره.';
+
+  @override
+  String get battleCopy => 'نسخ';
+
+  @override
+  String get battleCopied => 'نُسخت الدعوة. ألصقها في رسالة إلى صديقك.';
+
+  @override
+  String get battleShare => 'إرسال';
+
+  @override
+  String battleInvite(String code) {
+    return 'أتحدّاك في Deutsch Master! افتح «تعلّم»، ثم «المعارك»، ثم «عندي رمز»، واكتب: $code';
+  }
+
+  @override
+  String get battleStart => 'ابدأ المعركة';
+
+  @override
+  String get battleExitQuestion => 'الخروج من المعركة؟';
+
+  @override
+  String get battleExitMessage =>
+      'تُرسل إجاباتك حتى الآن، وتُحسب الأسئلة الباقية خاطئة. لا يمكنك إعادة المعركة.';
+
+  @override
+  String get battleUnsentMessage =>
+      'لم تصل نتيجتك بعد. إذا خرجت الآن تخسر المعركة.';
+
+  @override
+  String get battleSending => 'نرسل نتيجتك…';
+
+  @override
+  String get battleSendFailed =>
+      'لم تصل نتيجتك. تحقّق من الاتصال وأعد المحاولة بسرعة: الوقت ما زال يمرّ.';
+
+  @override
+  String get battleAlreadyStarted =>
+      'بدأت هذه المعركة من قبل، ولا يمكن إعادتها.';
+
+  @override
+  String get battleNotAvailable =>
+      'أسئلة هذه المعركة غير متاحة في هذه النسخة أو بهذه اللغة.';
+
+  @override
+  String get battleOffline =>
+      'لا يوجد اتصال بالإنترنت. المعارك تحتاج إلى الاتصال.';
+
+  @override
+  String get battleFailed => 'تعذّر الوصول إلى المعارك. حاول لاحقاً.';
+
+  @override
+  String get battleJoinTitle => 'اكتب رمز صديقك';
+
+  @override
+  String get battleJoinHint => '8 حروف وأرقام، أو ألصق الرسالة كلها.';
+
+  @override
+  String get battleJoin => 'انضمام';
+
+  @override
+  String get battleNotFound => 'لا توجد معركة بهذا الرمز.';
+
+  @override
+  String get battleFull => 'انضمّ طالب آخر إلى هذه المعركة قبلك.';
+
+  @override
+  String get battleExpired => 'انتهت مدّة هذه المعركة.';
+
+  @override
+  String battleLocked(String level, int from, int to) {
+    return 'أسئلة هذه المعركة من دروس المستوى $level، من $from إلى $to. أكمل هذه الدروس أولاً.';
+  }
 }

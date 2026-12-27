@@ -172,8 +172,7 @@ class Battle {
   final BattleScore? guestScore;
   final BattleGhost? ghost;
 
-  bool isExpired(DateTime now) =>
-      !now.isBefore(createdAt.add(battleLifetime));
+  bool isExpired(DateTime now) => !now.isBefore(createdAt.add(battleLifetime));
 
   bool includes(String uid) => host == uid || guest == uid;
 
@@ -297,15 +296,14 @@ Duration battleElapsed(Duration answering, Duration sinceStart) {
       if (b.open && !b.includes(uid) && openSets.contains(b.setId)) b,
   ];
   // طالب يستنّى خصم، ونتيجتو جاهزة: الأقدم الأوّل.
-  final waiting =
-      [
-        for (final b in others)
-          if (b.guest.isEmpty &&
-              b.hostScore != null &&
-              b.host != deletedStudent &&
-              !b.isExpired(now))
-            b,
-      ]..sort((a, b) => a.createdAt.compareTo(b.createdAt));
+  final waiting = [
+    for (final b in others)
+      if (b.guest.isEmpty &&
+          b.hostScore != null &&
+          b.host != deletedStudent &&
+          !b.isExpired(now))
+        b,
+  ]..sort((a, b) => a.createdAt.compareTo(b.createdAt));
   if (waiting.isNotEmpty) {
     final fresh = waiting.where((b) => !playedSets.contains(b.setId));
     return (

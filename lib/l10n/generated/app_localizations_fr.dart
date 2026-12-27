@@ -2279,7 +2279,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Ton compte, ton adresse e-mail, la progression qui y est enregistrée et ta place dans le classement seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
+      'Ton compte, ton adresse e-mail, la progression qui y est enregistrée, ta place dans le classement et ton numéro dans les duels seront supprimés du serveur, sans retour possible. Ta progression sur ce téléphone reste intacte.';
 
   @override
   String get accountDeleteGoogle =>
@@ -2682,4 +2682,197 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get challengeExitMessage =>
       'Ton score ne sera pas compté. Le temps continue de passer.';
+
+  @override
+  String get battleName => 'Duels';
+
+  @override
+  String get battleTileBody =>
+      'Joue contre un autre élève, avec les mêmes questions';
+
+  @override
+  String get battleSignIn => 'Connecte-toi pour jouer des duels';
+
+  @override
+  String get battleGuest =>
+      'Il faut un compte pour les duels. Ton adversaire ne voit qu’un numéro, comme « Élève 4821 », jamais ton adresse e-mail.';
+
+  @override
+  String get battleVerify =>
+      'Confirme ton adresse e-mail pour jouer des duels.';
+
+  @override
+  String get battleMyName => 'Ton nom dans les duels';
+
+  @override
+  String get battleQuarter => 'Leçons des questions';
+
+  @override
+  String battleQuarterLessons(int from, int to) {
+    return '$from à $to';
+  }
+
+  @override
+  String get battleRandom => 'Duel au hasard';
+
+  @override
+  String get battleFriend => 'Défier un ami';
+
+  @override
+  String get battleHaveCode => 'J’ai un code';
+
+  @override
+  String battleRuleSame(String days) {
+    return 'Toi et ton adversaire avez les mêmes questions dans le même ordre. Chacun joue quand il veut, dans un délai de $days.';
+  }
+
+  @override
+  String get battleRuleOnce =>
+      'Un duel se joue une seule fois. Ton score ne change plus après l’envoi, et le temps continue si tu quittes l’application.';
+
+  @override
+  String get battleRuleRandom =>
+      'Dans un duel au hasard, tu joues contre un élève qui attend un adversaire. S’il n’y en a pas, tu joues contre le score enregistré d’un autre élève.';
+
+  @override
+  String battleRuleXp(int play, int win, int xp, int cap) {
+    return '$play XP à partir de 3 bonnes réponses, et $win XP de plus si tu gagnes, dans la limite des défis. Aujourd’hui : $xp/$cap';
+  }
+
+  @override
+  String get battleMine => 'Tes duels';
+
+  @override
+  String get battleNone => 'Pas encore de duel. Lance le premier !';
+
+  @override
+  String get battleRefresh => 'Actualiser les duels';
+
+  @override
+  String battleVs(String name) {
+    return 'Contre $name';
+  }
+
+  @override
+  String get battleYourTurn => 'À toi de jouer';
+
+  @override
+  String get battleWaitingOpponent => 'En attente d’un adversaire';
+
+  @override
+  String get battleWaitingPlay => 'Ton adversaire n’a pas encore joué';
+
+  @override
+  String get battleWon => 'Gagné !';
+
+  @override
+  String get battleLost => 'Perdu';
+
+  @override
+  String get battleDraw => 'Égalité';
+
+  @override
+  String get battleRunning =>
+      'Ce duel a commencé et le temps continue de passer.';
+
+  @override
+  String get battleForfeited => 'Ton score n’est pas arrivé à temps';
+
+  @override
+  String get battleMissed => 'Délai dépassé : tu n’as pas joué';
+
+  @override
+  String get battleNoOpponent => 'Délai dépassé : personne n’a rejoint';
+
+  @override
+  String get battleRecorded => 'Score enregistré';
+
+  @override
+  String get battleDidNotPlay => 'N’a pas terminé';
+
+  @override
+  String get battleDeletedStudent => 'Élève sans compte';
+
+  @override
+  String get battleCode => 'Code du duel';
+
+  @override
+  String get battleCodeHint =>
+      'Envoie le code à ton ami. Tu peux jouer maintenant sans l’attendre.';
+
+  @override
+  String get battleCopy => 'Copier';
+
+  @override
+  String get battleCopied =>
+      'Invitation copiée. Colle-la dans un message à ton ami.';
+
+  @override
+  String get battleShare => 'Envoyer';
+
+  @override
+  String battleInvite(String code) {
+    return 'Je te défie sur Deutsch Master ! Ouvre « Apprendre », puis « Duels », puis « J’ai un code », et écris : $code';
+  }
+
+  @override
+  String get battleStart => 'Commencer le duel';
+
+  @override
+  String get battleExitQuestion => 'Quitter le duel ?';
+
+  @override
+  String get battleExitMessage =>
+      'Tes réponses seront envoyées, et les questions restantes comptées fausses. Tu ne pourras pas rejouer ce duel.';
+
+  @override
+  String get battleUnsentMessage =>
+      'Ton score n’est pas encore arrivé. Si tu quittes maintenant, tu perds le duel.';
+
+  @override
+  String get battleSending => 'Envoi de ton score…';
+
+  @override
+  String get battleSendFailed =>
+      'Ton score n’est pas arrivé. Vérifie la connexion et réessaie vite : le temps continue de passer.';
+
+  @override
+  String get battleAlreadyStarted =>
+      'Tu as déjà commencé ce duel : il ne peut pas être rejoué.';
+
+  @override
+  String get battleNotAvailable =>
+      'Les questions de ce duel ne sont pas disponibles dans cette version ou cette langue.';
+
+  @override
+  String get battleOffline =>
+      'Pas de connexion Internet. Les duels en ont besoin.';
+
+  @override
+  String get battleFailed =>
+      'Impossible d’accéder aux duels. Réessaie plus tard.';
+
+  @override
+  String get battleJoinTitle => 'Écris le code de ton ami';
+
+  @override
+  String get battleJoinHint =>
+      '8 lettres et chiffres, ou colle tout le message.';
+
+  @override
+  String get battleJoin => 'Rejoindre';
+
+  @override
+  String get battleNotFound => 'Aucun duel avec ce code.';
+
+  @override
+  String get battleFull => 'Un autre élève a déjà rejoint ce duel.';
+
+  @override
+  String get battleExpired => 'Le délai de ce duel est dépassé.';
+
+  @override
+  String battleLocked(String level, int from, int to) {
+    return 'Les questions de ce duel viennent des leçons $from à $to du niveau $level. Termine d’abord ces leçons.';
+  }
 }

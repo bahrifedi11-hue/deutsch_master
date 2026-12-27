@@ -27,6 +27,20 @@ class MainActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+        // دعوة لمعركة: نافذة الإرسال متاع Android (shareText في Dart).
+        MethodChannel(messenger, "deutsch_master/share")
+            .setMethodCallHandler { call, result ->
+                val text = call.arguments as? String
+                if (call.method != "text" || text == null) {
+                    result.notImplemented()
+                } else {
+                    val send = Intent(Intent.ACTION_SEND)
+                        .setType("text/plain")
+                        .putExtra(Intent.EXTRA_TEXT, text)
+                    startActivity(Intent.createChooser(send, null))
+                    result.success(null)
+                }
+            }
         // بدائل التعرّف على الكلام (NativeSpeech في Dart).
         val channel = MethodChannel(messenger, "deutsch_master/speech")
         val bridge = SpeechBridge(this, channel)

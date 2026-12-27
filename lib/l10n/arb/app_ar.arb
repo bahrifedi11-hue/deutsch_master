@@ -2205,7 +2205,7 @@
   "accountSignOut": "الخروج من الحساب",
   "accountDelete": "حذف الحساب",
   "accountDeleteTitle": "حذف الحساب نهائياً؟",
-  "accountDeleteBody": "يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه وخانتك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.",
+  "accountDeleteBody": "يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه وخانتك في الترتيب ورقمك في المعارك، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.",
   "accountDeleteGoogle": "سيطلب منك Google اختيار حسابك للتأكيد.",
   "accountDeleted": "حُذف حسابك. تقدّمك باقٍ على هذا الهاتف.",
   "authInvalidEmail": "البريد الإلكتروني غير صحيح.",
@@ -2460,5 +2460,120 @@
   "challengeNoAnswer": "لم تُجب: انتهى الوقت",
   "challengeAgain": "العب مرّة أخرى",
   "challengeExitQuestion": "الخروج من التحدّي؟",
-  "challengeExitMessage": "لن تُحسب نتيجتك في هذا التحدّي. الوقت ما زال يمرّ."
+  "challengeExitMessage": "لن تُحسب نتيجتك في هذا التحدّي. الوقت ما زال يمرّ.",
+  "battleName": "المعارك",
+  "battleTileBody": "العب ضدّ طالب آخر على الأسئلة نفسها",
+  "battleSignIn": "ادخل لتلعب المعارك",
+  "battleGuest": "المعارك تحتاج إلى حساب. يراك خصمك برقم فقط مثل «طالب 4821»، ولا يظهر بريدك أبداً.",
+  "battleVerify": "أكّد بريدك الإلكتروني لتلعب المعارك.",
+  "battleMyName": "اسمك في المعارك",
+  "battleQuarter": "دروس الأسئلة",
+  "battleQuarterLessons": "من {from} إلى {to}",
+  "@battleQuarterLessons": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "battleRandom": "معركة عشوائية",
+  "battleFriend": "تحدَّ صديقاً",
+  "battleHaveCode": "عندي رمز",
+  "battleRuleSame": "أنت وخصمك تلعبان الأسئلة نفسها بالترتيب نفسه، كل واحد متى يشاء خلال {days}.",
+  "@battleRuleSame": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "battleRuleOnce": "تُلعب المعركة مرّة واحدة. لا تتغيّر نتيجتك بعد إرسالها، ولا يتوقّف الوقت إذا تركت التطبيق.",
+  "battleRuleRandom": "في المعركة العشوائية تلعب ضدّ طالب ينتظر خصماً. إذا لم يوجد أحد، تلعب ضدّ نتيجة مسجّلة لطالب آخر.",
+  "battleRuleXp": "{play} XP إذا أصبت في 3 أسئلة على الأقل، و{win} XP أخرى إذا ربحت، ضمن حدّ التحدّيات. اليوم: {xp}/{cap}",
+  "@battleRuleXp": {
+    "placeholders": {
+      "play": {
+        "type": "int"
+      },
+      "win": {
+        "type": "int"
+      },
+      "xp": {
+        "type": "int"
+      },
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "battleMine": "معاركك",
+  "battleNone": "لا معارك بعد. ابدأ الأولى!",
+  "battleRefresh": "تحديث المعارك",
+  "battleVs": "ضدّ {name}",
+  "@battleVs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "battleYourTurn": "دورك",
+  "battleWaitingOpponent": "ننتظر خصماً",
+  "battleWaitingPlay": "ننتظر أن يلعب خصمك",
+  "battleWon": "ربحت!",
+  "battleLost": "خسرت",
+  "battleDraw": "تعادل",
+  "battleRunning": "بدأت هذه المعركة، ووقتها ما زال يمرّ.",
+  "battleForfeited": "لم تصل نتيجتك في الوقت",
+  "battleMissed": "انتهت المدّة ولم تلعب",
+  "battleNoOpponent": "انتهت المدّة ولم ينضمّ أحد",
+  "battleRecorded": "نتيجة مسجّلة",
+  "battleDidNotPlay": "لم يُكمل",
+  "battleDeletedStudent": "طالب حذف حسابه",
+  "battleCode": "رمز المعركة",
+  "battleCodeHint": "أرسل الرمز إلى صديقك. يمكنك أن تلعب الآن من غير أن تنتظره.",
+  "battleCopy": "نسخ",
+  "battleCopied": "نُسخت الدعوة. ألصقها في رسالة إلى صديقك.",
+  "battleShare": "إرسال",
+  "battleInvite": "أتحدّاك في Deutsch Master! افتح «تعلّم»، ثم «المعارك»، ثم «عندي رمز»، واكتب: {code}",
+  "@battleInvite": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "battleStart": "ابدأ المعركة",
+  "battleExitQuestion": "الخروج من المعركة؟",
+  "battleExitMessage": "تُرسل إجاباتك حتى الآن، وتُحسب الأسئلة الباقية خاطئة. لا يمكنك إعادة المعركة.",
+  "battleUnsentMessage": "لم تصل نتيجتك بعد. إذا خرجت الآن تخسر المعركة.",
+  "battleSending": "نرسل نتيجتك…",
+  "battleSendFailed": "لم تصل نتيجتك. تحقّق من الاتصال وأعد المحاولة بسرعة: الوقت ما زال يمرّ.",
+  "battleAlreadyStarted": "بدأت هذه المعركة من قبل، ولا يمكن إعادتها.",
+  "battleNotAvailable": "أسئلة هذه المعركة غير متاحة في هذه النسخة أو بهذه اللغة.",
+  "battleOffline": "لا يوجد اتصال بالإنترنت. المعارك تحتاج إلى الاتصال.",
+  "battleFailed": "تعذّر الوصول إلى المعارك. حاول لاحقاً.",
+  "battleJoinTitle": "اكتب رمز صديقك",
+  "battleJoinHint": "8 حروف وأرقام، أو ألصق الرسالة كلها.",
+  "battleJoin": "انضمام",
+  "battleNotFound": "لا توجد معركة بهذا الرمز.",
+  "battleFull": "انضمّ طالب آخر إلى هذه المعركة قبلك.",
+  "battleExpired": "انتهت مدّة هذه المعركة.",
+  "battleLocked": "أسئلة هذه المعركة من دروس المستوى {level}، من {from} إلى {to}. أكمل هذه الدروس أولاً.",
+  "@battleLocked": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  }
 }

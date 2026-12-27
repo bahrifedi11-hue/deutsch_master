@@ -8,6 +8,7 @@ import '../../models/conversation.dart';
 import '../../models/exam.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
+import '../../state/account_controller.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
@@ -16,6 +17,7 @@ import '../../widgets/dev_tools_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/tab_page.dart';
 import '../../widgets/translation_gate.dart';
+import '../battle/battles_screen.dart';
 import '../challenge/challenge_screen.dart';
 import '../conversation/conversation_list_screen.dart';
 import '../exams/exam_screen.dart';
@@ -203,6 +205,16 @@ class _UnlockedLevel extends StatelessWidget {
           if (challengeLevels.contains(level.code)) ...[
             _ChallengeTile(level: level, progress: progress),
             const SizedBox(height: 12),
+            // بلا حسابات في النسخة هذي (release توّا): ما فماش معارك.
+            if (AccountScope.maybeOf(context) case final account?
+                when account.battles != null) ...[
+              _BattleTile(
+                levelCode: level.code,
+                open: progress.battleQuarters(level.code).isNotEmpty,
+                signedIn: account.user != null,
+              ),
+              const SizedBox(height: 12),
+            ],
           ],
         ],
         for (var i = 0; i < lessons.length; i++) ...[
@@ -392,6 +404,70 @@ class _ChallengeTile extends StatelessWidget {
                 if (open && best != null)
                   Text(
                     l10n.challengeBest(best.points, challengeMaxPoints),
+                    style: textTheme.bodySmall?.copyWith(
+                      color: AppColors.rewardOnDark,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+              ],
+            ),
+          ),
+          if (open) const Icon(Icons.chevron_right),
+        ],
+      ),
+    );
+  }
+}
+
+/// بطاقة المعارك بين الطلبة، حذا التحدّي ضدّ الوقت.
+class _BattleTile extends StatelessWidget {
+  const _BattleTile({
+    required this.levelCode,
+    required this.open,
+    required this.signedIn,
+  });
+
+  final String levelCode;
+
+  /// كمّل دروس ربع على الأقل.
+  final bool open;
+  final bool signedIn;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final textTheme = Theme.of(context).textTheme;
+    return AppCard(
+      key: ValueKey('battles-$levelCode'),
+      tone: open ? CardTone.dark : CardTone.locked,
+      onTap: open ? () => BattlesScreen.open(context, levelCode) : null,
+      child: Row(
+        children: [
+          IconBubble(
+            icon: open ? Icons.sports_kabaddi : Icons.lock_outline,
+            background: open ? AppColors.red : AppColors.neutralGray,
+            foreground: open ? AppColors.white : AppColors.locked,
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  l10n.battleName,
+                  style: textTheme.titleMedium?.copyWith(
+                    color: open ? AppColors.onDark : AppColors.locked,
+                  ),
+                ),
+                Text(
+                  l10n.battleTileBody,
+                  style: textTheme.bodyMedium?.copyWith(
+                    color: open ? AppColors.onDark : AppColors.locked,
+                  ),
+                ),
+                if (open && !signedIn)
+                  Text(
+                    l10n.battleSignIn,
                     style: textTheme.bodySmall?.copyWith(
                       color: AppColors.rewardOnDark,
                       fontWeight: FontWeight.w700,

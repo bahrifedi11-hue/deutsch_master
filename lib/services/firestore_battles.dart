@@ -80,17 +80,16 @@ class FirestoreBattles implements BattleBackend {
   });
 
   @override
-  Future<List<Battle>> pool(String levelCode, int quarter) =>
-      guardFirestore(
-        () async => _all(
-          await _latest(
-            _battles
-                .where('open', isEqualTo: true)
-                .where('level', isEqualTo: levelCode)
-                .where('quarter', isEqualTo: quarter),
-          ).get(_server),
-        ),
-      );
+  Future<List<Battle>> pool(String levelCode, int quarter) => guardFirestore(
+    () async => _all(
+      await _latest(
+        _battles
+            .where('open', isEqualTo: true)
+            .where('level', isEqualTo: levelCode)
+            .where('quarter', isEqualTo: quarter),
+      ).get(_server),
+    ),
+  );
 
   @override
   Future<void> create(Battle battle) => runFirestore(_db, (tx) async {
@@ -182,23 +181,22 @@ class FirestoreBattles implements BattleBackend {
   });
 
   @override
-  Future<void> cleanUp(String uid, DateTime before) =>
-      guardFirestore(() async {
-        final batch = _db.batch();
-        var found = false;
-        for (final side in ['host', 'guest']) {
-          final old = await _latest(
-            _battles
-                .where(side, isEqualTo: uid)
-                .where('createdAt', isLessThan: Timestamp.fromDate(before)),
-          ).get(_server);
-          for (final d in old.docs) {
-            batch.delete(d.reference);
-            found = true;
-          }
-        }
-        if (found) await batch.commit();
-      });
+  Future<void> cleanUp(String uid, DateTime before) => guardFirestore(() async {
+    final batch = _db.batch();
+    var found = false;
+    for (final side in ['host', 'guest']) {
+      final old = await _latest(
+        _battles
+            .where(side, isEqualTo: uid)
+            .where('createdAt', isLessThan: Timestamp.fromDate(before)),
+      ).get(_server);
+      for (final d in old.docs) {
+        batch.delete(d.reference);
+        found = true;
+      }
+    }
+    if (found) await batch.commit();
+  });
 
   @override
   Future<void> erase(String uid) => guardFirestore(() async {

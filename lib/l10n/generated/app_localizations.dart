@@ -3407,7 +3407,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountDeleteBody.
   ///
   /// In ar, this message translates to:
-  /// **'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه وخانتك في الترتيب، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
+  /// **'يُحذف من الخادم حسابك وبريدك والتقدّم المحفوظ فيه وخانتك في الترتيب ورقمك في المعارك، ولا يمكن التراجع. تقدّمك على هذا الهاتف يبقى كما هو.'**
   String get accountDeleteBody;
 
   /// No description provided for @accountDeleteGoogle.
@@ -4045,6 +4045,336 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'لن تُحسب نتيجتك في هذا التحدّي. الوقت ما زال يمرّ.'**
   String get challengeExitMessage;
+
+  /// No description provided for @battleName.
+  ///
+  /// In ar, this message translates to:
+  /// **'المعارك'**
+  String get battleName;
+
+  /// No description provided for @battleTileBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'العب ضدّ طالب آخر على الأسئلة نفسها'**
+  String get battleTileBody;
+
+  /// No description provided for @battleSignIn.
+  ///
+  /// In ar, this message translates to:
+  /// **'ادخل لتلعب المعارك'**
+  String get battleSignIn;
+
+  /// No description provided for @battleGuest.
+  ///
+  /// In ar, this message translates to:
+  /// **'المعارك تحتاج إلى حساب. يراك خصمك برقم فقط مثل «طالب 4821»، ولا يظهر بريدك أبداً.'**
+  String get battleGuest;
+
+  /// No description provided for @battleVerify.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكّد بريدك الإلكتروني لتلعب المعارك.'**
+  String get battleVerify;
+
+  /// No description provided for @battleMyName.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسمك في المعارك'**
+  String get battleMyName;
+
+  /// No description provided for @battleQuarter.
+  ///
+  /// In ar, this message translates to:
+  /// **'دروس الأسئلة'**
+  String get battleQuarter;
+
+  /// No description provided for @battleQuarterLessons.
+  ///
+  /// In ar, this message translates to:
+  /// **'من {from} إلى {to}'**
+  String battleQuarterLessons(int from, int to);
+
+  /// No description provided for @battleRandom.
+  ///
+  /// In ar, this message translates to:
+  /// **'معركة عشوائية'**
+  String get battleRandom;
+
+  /// No description provided for @battleFriend.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحدَّ صديقاً'**
+  String get battleFriend;
+
+  /// No description provided for @battleHaveCode.
+  ///
+  /// In ar, this message translates to:
+  /// **'عندي رمز'**
+  String get battleHaveCode;
+
+  /// No description provided for @battleRuleSame.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنت وخصمك تلعبان الأسئلة نفسها بالترتيب نفسه، كل واحد متى يشاء خلال {days}.'**
+  String battleRuleSame(String days);
+
+  /// No description provided for @battleRuleOnce.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُلعب المعركة مرّة واحدة. لا تتغيّر نتيجتك بعد إرسالها، ولا يتوقّف الوقت إذا تركت التطبيق.'**
+  String get battleRuleOnce;
+
+  /// No description provided for @battleRuleRandom.
+  ///
+  /// In ar, this message translates to:
+  /// **'في المعركة العشوائية تلعب ضدّ طالب ينتظر خصماً. إذا لم يوجد أحد، تلعب ضدّ نتيجة مسجّلة لطالب آخر.'**
+  String get battleRuleRandom;
+
+  /// No description provided for @battleRuleXp.
+  ///
+  /// In ar, this message translates to:
+  /// **'{play} XP إذا أصبت في 3 أسئلة على الأقل، و{win} XP أخرى إذا ربحت، ضمن حدّ التحدّيات. اليوم: {xp}/{cap}'**
+  String battleRuleXp(int play, int win, int xp, int cap);
+
+  /// No description provided for @battleMine.
+  ///
+  /// In ar, this message translates to:
+  /// **'معاركك'**
+  String get battleMine;
+
+  /// No description provided for @battleNone.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا معارك بعد. ابدأ الأولى!'**
+  String get battleNone;
+
+  /// No description provided for @battleRefresh.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحديث المعارك'**
+  String get battleRefresh;
+
+  /// No description provided for @battleVs.
+  ///
+  /// In ar, this message translates to:
+  /// **'ضدّ {name}'**
+  String battleVs(String name);
+
+  /// No description provided for @battleYourTurn.
+  ///
+  /// In ar, this message translates to:
+  /// **'دورك'**
+  String get battleYourTurn;
+
+  /// No description provided for @battleWaitingOpponent.
+  ///
+  /// In ar, this message translates to:
+  /// **'ننتظر خصماً'**
+  String get battleWaitingOpponent;
+
+  /// No description provided for @battleWaitingPlay.
+  ///
+  /// In ar, this message translates to:
+  /// **'ننتظر أن يلعب خصمك'**
+  String get battleWaitingPlay;
+
+  /// No description provided for @battleWon.
+  ///
+  /// In ar, this message translates to:
+  /// **'ربحت!'**
+  String get battleWon;
+
+  /// No description provided for @battleLost.
+  ///
+  /// In ar, this message translates to:
+  /// **'خسرت'**
+  String get battleLost;
+
+  /// No description provided for @battleDraw.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعادل'**
+  String get battleDraw;
+
+  /// No description provided for @battleRunning.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدأت هذه المعركة، ووقتها ما زال يمرّ.'**
+  String get battleRunning;
+
+  /// No description provided for @battleForfeited.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تصل نتيجتك في الوقت'**
+  String get battleForfeited;
+
+  /// No description provided for @battleMissed.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهت المدّة ولم تلعب'**
+  String get battleMissed;
+
+  /// No description provided for @battleNoOpponent.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهت المدّة ولم ينضمّ أحد'**
+  String get battleNoOpponent;
+
+  /// No description provided for @battleRecorded.
+  ///
+  /// In ar, this message translates to:
+  /// **'نتيجة مسجّلة'**
+  String get battleRecorded;
+
+  /// No description provided for @battleDidNotPlay.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يُكمل'**
+  String get battleDidNotPlay;
+
+  /// No description provided for @battleDeletedStudent.
+  ///
+  /// In ar, this message translates to:
+  /// **'طالب حذف حسابه'**
+  String get battleDeletedStudent;
+
+  /// No description provided for @battleCode.
+  ///
+  /// In ar, this message translates to:
+  /// **'رمز المعركة'**
+  String get battleCode;
+
+  /// No description provided for @battleCodeHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'أرسل الرمز إلى صديقك. يمكنك أن تلعب الآن من غير أن تنتظره.'**
+  String get battleCodeHint;
+
+  /// No description provided for @battleCopy.
+  ///
+  /// In ar, this message translates to:
+  /// **'نسخ'**
+  String get battleCopy;
+
+  /// No description provided for @battleCopied.
+  ///
+  /// In ar, this message translates to:
+  /// **'نُسخت الدعوة. ألصقها في رسالة إلى صديقك.'**
+  String get battleCopied;
+
+  /// No description provided for @battleShare.
+  ///
+  /// In ar, this message translates to:
+  /// **'إرسال'**
+  String get battleShare;
+
+  /// No description provided for @battleInvite.
+  ///
+  /// In ar, this message translates to:
+  /// **'أتحدّاك في Deutsch Master! افتح «تعلّم»، ثم «المعارك»، ثم «عندي رمز»، واكتب: {code}'**
+  String battleInvite(String code);
+
+  /// No description provided for @battleStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ المعركة'**
+  String get battleStart;
+
+  /// No description provided for @battleExitQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخروج من المعركة؟'**
+  String get battleExitQuestion;
+
+  /// No description provided for @battleExitMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُرسل إجاباتك حتى الآن، وتُحسب الأسئلة الباقية خاطئة. لا يمكنك إعادة المعركة.'**
+  String get battleExitMessage;
+
+  /// No description provided for @battleUnsentMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تصل نتيجتك بعد. إذا خرجت الآن تخسر المعركة.'**
+  String get battleUnsentMessage;
+
+  /// No description provided for @battleSending.
+  ///
+  /// In ar, this message translates to:
+  /// **'نرسل نتيجتك…'**
+  String get battleSending;
+
+  /// No description provided for @battleSendFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تصل نتيجتك. تحقّق من الاتصال وأعد المحاولة بسرعة: الوقت ما زال يمرّ.'**
+  String get battleSendFailed;
+
+  /// No description provided for @battleAlreadyStarted.
+  ///
+  /// In ar, this message translates to:
+  /// **'بدأت هذه المعركة من قبل، ولا يمكن إعادتها.'**
+  String get battleAlreadyStarted;
+
+  /// No description provided for @battleNotAvailable.
+  ///
+  /// In ar, this message translates to:
+  /// **'أسئلة هذه المعركة غير متاحة في هذه النسخة أو بهذه اللغة.'**
+  String get battleNotAvailable;
+
+  /// No description provided for @battleOffline.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يوجد اتصال بالإنترنت. المعارك تحتاج إلى الاتصال.'**
+  String get battleOffline;
+
+  /// No description provided for @battleFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر الوصول إلى المعارك. حاول لاحقاً.'**
+  String get battleFailed;
+
+  /// No description provided for @battleJoinTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب رمز صديقك'**
+  String get battleJoinTitle;
+
+  /// No description provided for @battleJoinHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'8 حروف وأرقام، أو ألصق الرسالة كلها.'**
+  String get battleJoinHint;
+
+  /// No description provided for @battleJoin.
+  ///
+  /// In ar, this message translates to:
+  /// **'انضمام'**
+  String get battleJoin;
+
+  /// No description provided for @battleNotFound.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد معركة بهذا الرمز.'**
+  String get battleNotFound;
+
+  /// No description provided for @battleFull.
+  ///
+  /// In ar, this message translates to:
+  /// **'انضمّ طالب آخر إلى هذه المعركة قبلك.'**
+  String get battleFull;
+
+  /// No description provided for @battleExpired.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهت مدّة هذه المعركة.'**
+  String get battleExpired;
+
+  /// No description provided for @battleLocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'أسئلة هذه المعركة من دروس المستوى {level}، من {from} إلى {to}. أكمل هذه الدروس أولاً.'**
+  String battleLocked(String level, int from, int to);
 }
 
 class _AppLocalizationsDelegate

@@ -105,8 +105,10 @@ Battle _battle({
   ghost: ghost,
 );
 
-BattleScore _score(int correct, [int seconds = 50]) =>
-    BattleScore.of(correct: correct, elapsed: Duration(seconds: seconds));
+BattleScore _score(int correct, [int seconds = 50]) => BattleScore.of(
+  correct: correct,
+  elapsed: Duration(seconds: seconds),
+);
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -132,7 +134,13 @@ void main() {
         );
         expect(findBattleCode('تحدَّني في Deutsch Master: $code!'), code);
       }
-      for (final bad in ['', 'ABCD', 'ABCD1234', 'ABCDEFGHJ', 'Deutsch Master']) {
+      for (final bad in [
+        '',
+        'ABCD',
+        'ABCD1234',
+        'ABCDEFGHJ',
+        'Deutsch Master',
+      ]) {
         expect(findBattleCode(bad), isNull, reason: bad);
       }
     });
@@ -143,8 +151,11 @@ void main() {
         hostScore: _score(8),
         guestScore: _score(7),
       );
-      BattleOutcome of(Battle b, String uid, [DateTime? now]) =>
-          b.outcome(uid, b.opponentsOf(uid, now ?? _start).first, now ?? _start);
+      BattleOutcome of(Battle b, String uid, [DateTime? now]) => b.outcome(
+        uid,
+        b.opponentsOf(uid, now ?? _start).first,
+        now ?? _start,
+      );
       expect(of(b, 'lina'), BattleOutcome.won);
       expect(of(b, 'omar'), BattleOutcome.lost);
       expect(
@@ -253,35 +264,38 @@ void main() {
       expect(p.ghost!.uid, 'lina');
     });
 
-    test('الأوّل يستنّى، الثاني يدخل ضدّو، والثالث يلعب ضدّ نتيجة مسجّلة', () async {
-      final server = FakeBattles();
-      final lina = await _phone(server, 'lina');
-      final first = await lina.battles.findRandom('A1', 1);
-      expect(first.open, isTrue);
-      expect(first.ghost, isNull);
-      // ما لعبهاش: نفسها ترجع، بلا معركة جديدة.
-      expect((await lina.battles.findRandom('A1', 1)).id, first.id);
-      await lina.play(first, 8);
+    test(
+      'الأوّل يستنّى، الثاني يدخل ضدّو، والثالث يلعب ضدّ نتيجة مسجّلة',
+      () async {
+        final server = FakeBattles();
+        final lina = await _phone(server, 'lina');
+        final first = await lina.battles.findRandom('A1', 1);
+        expect(first.open, isTrue);
+        expect(first.ghost, isNull);
+        // ما لعبهاش: نفسها ترجع، بلا معركة جديدة.
+        expect((await lina.battles.findRandom('A1', 1)).id, first.id);
+        await lina.play(first, 8);
 
-      final omar = await _phone(server, 'omar');
-      final second = await omar.battles.findRandom('A1', 1);
-      expect(second.id, first.id);
-      expect(second.setId, first.setId);
-      expect(second.order, first.order);
-      await omar.play(second, 9);
+        final omar = await _phone(server, 'omar');
+        final second = await omar.battles.findRandom('A1', 1);
+        expect(second.id, first.id);
+        expect(second.setId, first.setId);
+        expect(second.order, first.order);
+        await omar.play(second, 9);
 
-      final sami = await _phone(server, 'sami');
-      final third = await sami.battles.findRandom('A1', 1);
-      expect(third.id, isNot(first.id));
-      expect(third.ghost!.battleId, first.id);
-      expect(third.setId, first.setId);
-      expect(third.order, first.order);
-      final end = await sami.play(third, 10);
-      expect(end.wonBy('sami', testNow), isTrue);
-      // بلاصة سامي مفتوحة: الرابع يلعب ضدّو هو.
-      final mona = await _phone(server, 'mona');
-      expect((await mona.battles.findRandom('A1', 1)).id, third.id);
-    });
+        final sami = await _phone(server, 'sami');
+        final third = await sami.battles.findRandom('A1', 1);
+        expect(third.id, isNot(first.id));
+        expect(third.ghost!.battleId, first.id);
+        expect(third.setId, first.setId);
+        expect(third.order, first.order);
+        final end = await sami.play(third, 10);
+        expect(end.wonBy('sami', testNow), isTrue);
+        // بلاصة سامي مفتوحة: الرابع يلعب ضدّو هو.
+        final mona = await _phone(server, 'mona');
+        expect((await mona.battles.findRandom('A1', 1)).id, third.id);
+      },
+    );
 
     test('طالب آخر سبقو للبلاصة: يلقى حاجة أخرى', () async {
       final server = _TakenBattles();
@@ -325,10 +339,7 @@ void main() {
     server.battles.addAll({
       for (final b in [
         _battle(id: 'FFFF2345', guest: 'sami'),
-        _battle(
-          id: 'PPPP2345',
-          createdAt: _start.subtract(battleLifetime),
-        ),
+        _battle(id: 'PPPP2345', createdAt: _start.subtract(battleLifetime)),
         _battle(id: 'QQQQ2345', set: 'a1-battle-06'),
       ])
         b.id: b,
@@ -397,27 +408,33 @@ void main() {
       expect(late.turnOf('lina', testNow), BattleTurn.forfeited);
     });
 
-    test('بلا شبكة: البداية اللي ما جاش جوابها تتعاود، والنتيجة كذلك', () async {
-      final server = FakeBattles();
-      final lina = await _phone(server, 'lina');
-      final b = await lina.battles.challengeFriend('A1', 1);
-      server.loseReply = true;
-      await expectLater(lina.battles.start(b.id), throwsA(isA<SyncFailure>()));
-      testNow = testNow.add(const Duration(seconds: 30));
-      expect(await lina.battles.start(b.id), isTrue);
-      testNow = testNow.add(const Duration(seconds: 50));
-      Future<Battle> send() => lina.battles.finish(
-        b.id,
-        List.filled(10, 0),
-        correct: 10,
-        answering: const Duration(seconds: 50),
-      );
-      server.loseReply = true;
-      await expectLater(send(), throwsA(isA<SyncFailure>()));
-      // 80 ثانية من البداية المسجّلة: +10 برك.
-      expect((await send()).hostScore!.points, 110);
-      expect(lina.progress.challengeXpToday, 5);
-    });
+    test(
+      'بلا شبكة: البداية اللي ما جاش جوابها تتعاود، والنتيجة كذلك',
+      () async {
+        final server = FakeBattles();
+        final lina = await _phone(server, 'lina');
+        final b = await lina.battles.challengeFriend('A1', 1);
+        server.loseReply = true;
+        await expectLater(
+          lina.battles.start(b.id),
+          throwsA(isA<SyncFailure>()),
+        );
+        testNow = testNow.add(const Duration(seconds: 30));
+        expect(await lina.battles.start(b.id), isTrue);
+        testNow = testNow.add(const Duration(seconds: 50));
+        Future<Battle> send() => lina.battles.finish(
+          b.id,
+          List.filled(10, 0),
+          correct: 10,
+          answering: const Duration(seconds: 50),
+        );
+        server.loseReply = true;
+        await expectLater(send(), throwsA(isA<SyncFailure>()));
+        // 80 ثانية من البداية المسجّلة: +10 برك.
+        expect((await send()).hostScore!.points, 110);
+        expect(lina.progress.challengeXpToday, 5);
+      },
+    );
 
     test('محاولة ما وصلتش أصلاً: الوقت من المحاولة الناجحة', () async {
       final server = FakeBattles();

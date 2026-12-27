@@ -7,7 +7,8 @@ import 'package:deutsch_master/widgets/app_nav_bar.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
-Finder byKey(String key) => find.byKey(ValueKey(key));
+Finder byKey(String key, {bool skip = true}) =>
+    find.byKey(ValueKey(key), skipOffstage: skip);
 
 Future<void> openChallenge(WidgetTester tester, {String level = 'A1'}) async {
   ChallengeScreen.open(tester.element(find.byType(AppNavBar)), level).ignore();

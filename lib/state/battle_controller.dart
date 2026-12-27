@@ -71,8 +71,7 @@ class BattleController extends ChangeNotifier {
 
   DateTime get now => _progress.clock();
 
-  Battle? battle(String id) =>
-      _battles?.where((b) => b.id == id).firstOrNull;
+  Battle? battle(String id) => _battles?.where((b) => b.id == id).firstOrNull;
 
   void _notify() {
     if (!_disposed) notifyListeners();
@@ -160,7 +159,9 @@ class BattleController extends ChangeNotifier {
     }
   }
 
-  Set<String> get _recentSets => {for (final b in _battles ?? const []) b.setId};
+  Set<String> get _recentSets => {
+    for (final b in _battles ?? const []) b.setId,
+  };
 
   Future<Battle> _create(
     String levelCode,
@@ -334,7 +335,8 @@ class BattleController extends ChangeNotifier {
   /// تترجمتش.
   ChallengeSet? setOf(Battle battle) => ChallengeCatalog.all
       .where(
-        (s) => s.id == battle.setId && s.lessonIds.every(_progress.isTranslated),
+        (s) =>
+            s.id == battle.setId && s.lessonIds.every(_progress.isTranslated),
       )
       .firstOrNull;
 

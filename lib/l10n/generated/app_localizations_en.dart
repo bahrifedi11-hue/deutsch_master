@@ -2274,7 +2274,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Your account, your email, the progress saved in it and your leaderboard entry will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
+      'Your account, your email, the progress saved in it, your leaderboard entry and your number in battles will be deleted from the server. This cannot be undone. Your progress on this phone stays as it is.';
 
   @override
   String get accountDeleteGoogle =>
@@ -2675,4 +2675,194 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get challengeExitMessage =>
       'Your score will not count. The clock is still running.';
+
+  @override
+  String get battleName => 'Battles';
+
+  @override
+  String get battleTileBody =>
+      'Play against another student with the same questions';
+
+  @override
+  String get battleSignIn => 'Sign in to play battles';
+
+  @override
+  String get battleGuest =>
+      'Battles need an account. Your opponent only sees a number such as “Student 4821”, never your email.';
+
+  @override
+  String get battleVerify => 'Confirm your email to play battles.';
+
+  @override
+  String get battleMyName => 'Your name in battles';
+
+  @override
+  String get battleQuarter => 'Lessons for the questions';
+
+  @override
+  String battleQuarterLessons(int from, int to) {
+    return '$from to $to';
+  }
+
+  @override
+  String get battleRandom => 'Random battle';
+
+  @override
+  String get battleFriend => 'Challenge a friend';
+
+  @override
+  String get battleHaveCode => 'I have a code';
+
+  @override
+  String battleRuleSame(String days) {
+    return 'You and your opponent get the same questions in the same order. Each plays at any time within $days.';
+  }
+
+  @override
+  String get battleRuleOnce =>
+      'A battle is played once. Your score cannot change after it is sent, and the clock keeps running if you leave the app.';
+
+  @override
+  String get battleRuleRandom =>
+      'In a random battle you play a student who is waiting for an opponent. If nobody is waiting, you play against another student’s recorded score.';
+
+  @override
+  String battleRuleXp(int play, int win, int xp, int cap) {
+    return '$play XP from 3 correct answers, and $win more XP if you win, within the challenge limit. Today: $xp/$cap';
+  }
+
+  @override
+  String get battleMine => 'Your battles';
+
+  @override
+  String get battleNone => 'No battles yet. Start the first one!';
+
+  @override
+  String get battleRefresh => 'Refresh battles';
+
+  @override
+  String battleVs(String name) {
+    return 'Against $name';
+  }
+
+  @override
+  String get battleYourTurn => 'Your turn';
+
+  @override
+  String get battleWaitingOpponent => 'Waiting for an opponent';
+
+  @override
+  String get battleWaitingPlay => 'Your opponent has not played yet';
+
+  @override
+  String get battleWon => 'You won!';
+
+  @override
+  String get battleLost => 'You lost';
+
+  @override
+  String get battleDraw => 'Draw';
+
+  @override
+  String get battleRunning =>
+      'This battle has started and its clock is still running.';
+
+  @override
+  String get battleForfeited => 'Your score did not arrive in time';
+
+  @override
+  String get battleMissed => 'Time is over and you did not play';
+
+  @override
+  String get battleNoOpponent => 'Time is over and nobody joined';
+
+  @override
+  String get battleRecorded => 'Recorded score';
+
+  @override
+  String get battleDidNotPlay => 'Did not finish';
+
+  @override
+  String get battleDeletedStudent => 'Student who left';
+
+  @override
+  String get battleCode => 'Battle code';
+
+  @override
+  String get battleCodeHint =>
+      'Send the code to your friend. You can play now without waiting.';
+
+  @override
+  String get battleCopy => 'Copy';
+
+  @override
+  String get battleCopied =>
+      'Invitation copied. Paste it into a message to your friend.';
+
+  @override
+  String get battleShare => 'Send';
+
+  @override
+  String battleInvite(String code) {
+    return 'I challenge you on Deutsch Master! Open “Learn”, then “Battles”, then “I have a code”, and type: $code';
+  }
+
+  @override
+  String get battleStart => 'Start the battle';
+
+  @override
+  String get battleExitQuestion => 'Leave the battle?';
+
+  @override
+  String get battleExitMessage =>
+      'Your answers so far will be sent, and the remaining questions count as wrong. You cannot replay this battle.';
+
+  @override
+  String get battleUnsentMessage =>
+      'Your score has not arrived yet. If you leave now, you lose the battle.';
+
+  @override
+  String get battleSending => 'Sending your score…';
+
+  @override
+  String get battleSendFailed =>
+      'Your score did not arrive. Check your connection and try again quickly: the clock is still running.';
+
+  @override
+  String get battleAlreadyStarted =>
+      'You have already started this battle, so it cannot be replayed.';
+
+  @override
+  String get battleNotAvailable =>
+      'The questions for this battle are not available in this version or language.';
+
+  @override
+  String get battleOffline => 'No internet connection. Battles need one.';
+
+  @override
+  String get battleFailed => 'Battles could not be reached. Try again later.';
+
+  @override
+  String get battleJoinTitle => 'Enter your friend’s code';
+
+  @override
+  String get battleJoinHint =>
+      '8 letters and digits, or paste the whole message.';
+
+  @override
+  String get battleJoin => 'Join';
+
+  @override
+  String get battleNotFound => 'There is no battle with this code.';
+
+  @override
+  String get battleFull => 'Another student has already joined this battle.';
+
+  @override
+  String get battleExpired => 'This battle is over.';
+
+  @override
+  String battleLocked(String level, int from, int to) {
+    return 'The questions of this battle come from lessons $from to $to of level $level. Finish those lessons first.';
+  }
 }
