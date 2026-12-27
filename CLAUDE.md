@@ -64,7 +64,7 @@
 ### التحفيز والتذكيرات
 
 - كل شي في `lib/models/motivation.dart` (`Motivation`، يتحفظ تحت `motivation`) والحسابات في `ProgressController` (`_activity`).
-- **XP** (`Xp`): درس 20، تمرين صحيح 5 (تمارين التعلّم والدعم والدفتر، موش أسئلة الاختبار)، اختبار ناجح 30، امتحان شامل ناجح 100، مراجعة البطاقات 15 (مرّة في النهار)، نص ناجح 40، موضوع محادثة 20. كل عنصر مرّة وحدة (`xpKeys`)، و**300 في النهار** على الأكثر.
+- **XP** (`Xp`): درس 20، تمرين صحيح 5 (تمارين التعلّم والدعم والدفتر، موش أسئلة الاختبار)، اختبار ناجح 30، امتحان شامل ناجح 100، مراجعة البطاقات 15 (مرّة في النهار)، نص ناجح 40، موضوع محادثة 20، مهمّة كتابة 30. كل عنصر مرّة وحدة (`xpKeys`)، و**300 في النهار** على الأكثر.
 - **السلسلة** (`streak`): الأيام المتتالية بنشاط حقيقي (جواب، دراسة، اختبار، مراجعة، قراءة)، موش فتح التطبيق. اليوم ما يقطعهاش قبل ما يفوت.
 - **الشارات** (`badgeCatalog`): أول درس، سلسلة 7 و30، 100 و500 كلمة (`learnedWordCount`)، كل مستوى ناجح، أول نص. تتسجّل بتاريخها وما تتنحّاش.
 - **دفتر الأخطاء** (`Mistake`، `mistakes`): كل جواب غالط في التمارين والاختبارات، وأسئلة القواعد في الامتحانات الشاملة (القراءة والاستماع لا، لأنهم يحتاجو النص)، مع الدرس. التمرين يتحفظ كامل (`exerciseToJson`)، والمفتاح ثابت من بلاصتو في الكورس، موش من النص العربي (`exerciseKey` في `lib/models/exercise_key.dart`، `ExerciseKeys` في `lib/data/exercise_keys.dart`): `<lessonId>/exercises|quiz|support/<i>` (تمرين جديد يتزاد في آخر القائمة)، `<lessonId>/word/<Word.key>/<نوع>`، `<examId>/<questionId>`. المفاتيح القديمة (من المحتوى) تتحوّل وحدها في الدفتر وXP التمارين؛ اللي ما يتلقاش تمرينو ياخو `legacy:`. يخرج بعد جوابين صحيحين في يومين مختلفين؛ غلطة جديدة ترجّع العدّ. `MistakesScreen` فيه تمارين.
@@ -91,6 +91,14 @@
 - الإكمال (`completeConversation`، `conversations.done_on`، المفتاح `ConversationTopic.unitKey` = `conv-family/a1`) يتزامن ويتحسب نشاط في السلسلة، ويعطي 20 XP مرّة وحدة لكل موضوع في كل مستوى (`Xp.conversation`). `test/conversation_screen_test.dart`.
 - المعارك بين الطلبة مكتوبة (تحت)؛ المجموعات خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة بـ4 خيارات من نفس النوع، على أرباع المستوى، و30 XP في النهار على الأكثر). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
 
+### الكتابة (Schreiben)
+
+- الشكل الرسمي (الكلمات، الوقت، المعايير، النقاط) والمصادر في `docs/schreiben_plan.md`. 33 مهمّة من A1 لـC1 (`WritingCatalog` في `lib/data/writing_catalog.dart`، ملف لكل جزء في `lib/data/writing/`، الـmodel في `lib/models/writing.dart`): 3 لكل جزء، المعرّفات `schreiben-b1-2-03` ما تتبدّلش. الجزء (`WritingPart`) فيه الجمل الجاهزة وقائمة التثبّت، والمهمّة (`WritingUnit`) المطلوب والنموذج والتمارين. نصوص أصلية، والأسماء خيالية.
+- الترجمة كيف الدروس (`schreiben-….json`، `ContentWalker.writingPart`)، كاملة بالفرنسية والإنجليزية. `test/writing_content_test.dart` يتثبّت العدد والكلمات والتكرار.
+- الشاشات في `lib/screens/writing/`: بطاقة سوداء في «تعلّم» ← `WritingListScreen` (الكل مفتوح) ← `WritingScreen` بخطوات أيقونات: المطلوب، الجمل، التمارين (اختيار، فراغات `WritingGapsView`، ترتيب `WritingOrderView`)، النموذج، الكتابة (`WritingEditor`: عدّاد، `WritingTimer` ينبّه وما يسكّرش، قائمة التثبّت، والمسودّة تتحفظ وحدها وتتزامن في `writing`). استمارة A1 (`WritingForm`) يصحّحها التطبيق، وبلا خطوة نموذج.
+- «أنهيت» يتفتح من نصف الكلمات المطلوبة (`requiredWords`، الحدّ الرسمي)؛ 30 XP مرّة وحدة (`completeWriting`، `writing.done_on`).
+- **التقييم بالذكاء الاصطناعي** (مطفي، `WritingAssessment` في شاشة النهاية): تحت.
+
 ### التحدّي ضدّ الوقت
 
 - بلا إنترنت وبلا Firestore، من A1 لـB2: بطاقة سوداء بأيقونة ذهبية في «تعلّم» تحت المحادثة ← `ChallengeScreen` (`lib/screens/challenge/challenge_screen.dart`): القواعد ← 10 أسئلة، 15 ثانية لكل واحد (ضغطة وحدة هي الجواب، بلا تصحيح وسط اللعب) ← النتيجة، والأجوبة الغالطة بالتفسير، و«العب مرّة أخرى». نفس الأسئلة والنقاط في المعارك (تحت).
@@ -114,10 +122,11 @@
 
 ### الذكاء الاصطناعي (مكتوب، مطفي، ما تنشرش)
 
-- **نبداو بالتصحيح وحدو**: `AppFeatures.aiFeatures = {sentence}` (`AiController.offers`)؛ الشريك (18+) والنطق (بعد تجربة 50 تسجيل) ما يظهروش حتى كي `ai` مشعول.
+- **نبداو بالتصحيح وحدو**: `AppFeatures.aiFeatures = {sentence, writing}` (`AiController.offers`)؛ الشريك (18+) والنطق (بعد تجربة 50 تسجيل) ما يظهروش حتى كي `ai` مشعول.
 - المفتاح `AppFeatures.ai` (`lib/app_features.dart`، `false`): `main` ما يعطيش `AiBackend` ← `AccountController.ai` = null ← حتى بطاقة ولا زرّ ما يظهر. ما يتشعلش قبل قائمة «قبل النشر» في `functions/README.md` (Blaze، تسجيل App Check في Console: الكود في `lib/services/app_check.dart` يتشغّل مع `ai` برك، المفاتيح، السياسة).
 - **الخادم** في `functions/` (TypeScript، `europe-west9`): `correctSentence` و`conversationTurn` (Claude Haiku 5.5)، `checkPronunciation` (`gpt-transcribe`)، `reportReply`. حساب ببريد مؤكَّد، حصّة لكل طالب وحدّ عام (`config/ai`، ناقصة = مطفي). المفاتيح من Secret Manager برك. ينشر بـ`firebase.functions.json` وحدو، موش `firebase.json`. التستات: `npm test`، `test:emulator`، `test:e2e` في `functions/`.
 - **التطبيق**: `AiBackend` ← `FunctionsAi`، و`AiController`. الموافقة لكل ميزة ولكل حساب (`ai.consent`، الهاتف هذا برك)، والشريك يلزمو 18 سنة. الشاشات في `lib/screens/ai/`: `AiGate` (الحساب والموافقة)، التصحيح، الشريك، `AiPronunciation` في `PronunciationSheet` كي تعرّف الهاتف ما يخدمش برك، و`AiConsentTile` في «حسابي». زرّ بلاغ تحت كل جواب. لا XP، ولا دفتر، ولا حفظ.
+- **تقييم الكتابة**: `correctWriting` (90 ثانية): التطبيق يبعث معرّف المهمّة والنص؛ المطلوب في `functions/src/writing_tasks.ts`، **يتولّد** من `lib/data/writing/` (`flutter test tool/writing_tasks_test.dart` بعد أي تبديل). النموذج يعطي التقديرات A–E والشرح والأغلاط والنص المصحّح برك؛ النقاط يحسبها `functions/src/writing.ts` من الجدول الرسمي (المهمّة E = صفر)، وتتعرض «تقديرية». `writingMaxText` = `maxWriting`.
 - موضوع محادثة جديد يتزاد في `functions/src/scenarios.ts` زادة (`test/ai_test.dart` يتثبّت). في التستات `FakeAi`.
 
 ### الاشتراك (أساس برك، مطفي)
@@ -202,7 +211,6 @@
 - **أيقونة التطبيق** (1b بالإطار الذهبي B، `docs/design/icons/icon_gold_b.png`): القبعة والكتاب وتحتهم 3 خطوط بألوان العلم (أسود، أحمر، ذهبي) على الأبيض، في إطار ذهبي معدني بزوايا مدوّرة، من غير كتيبة. الإطار والشعار الكل داخل المنطقة الآمنة متاع Android (66dp من 108) باش يقعد الإطار كامل في كل شكل (دائرة، مربّع، squircle). مرسومة بالكود في `tool/brand_assets_test.dart` (كذلك `docs/play_store/icon_512.png` لـ Google Play). بعد أي تبديل: `flutter test tool/brand_assets_test.dart` ومن بعد `dart run flutter_launcher_icons`. اسم التطبيق على الهاتف واللوغو (`BrandLogo`) والنصوص «Deutsch Master» (بمسافة، باش يتقسم في المسافة تحت الأيقونة)؛ اسم الحزمة ما يتبدّلش.
 - **شاشة البداية** (`flutter_native_splash` في `pubspec.yaml`، الصور في `assets/splash/` من `tool/brand_assets_test.dart`): خلفية بيضاء (حتى في الوضع الليلي)، الشعار كبير، وتحتو «Deutsch Master» و«من A0 إلى C1». في Android 12+ النظام يقبل كان شعار في دائرة في الوسط، فالاسم يجي تحت الشاشة (`branding`). بعد أي تبديل: `dart run flutter_native_splash:create`.
 - **الشاشات اللي مازالت ما تبناتش** (تتبنى بنفس الهوية):
-  - **Writing**: مساحة كتابة بيضاء ونص أسود؛ التصحيح والتقييم بالأحمر للغلطة والذهبي للصحيح (نفس قاعدة ✓/✗)؛ بطاقات ملاحظات واضحة (`AppCard`)؛ الإنجازات بالذهبي.
   - **Speaking**: زرّ التسجيل أحمر، أزرار الصوت (تشغيل/إيقاف) سوداء، نتيجة التقييم بالذهبي، بطاقات الملاحظات بيضاء.
   - **AI Tutor**: محادثة بالأسود والأبيض (فقاعات الطالب سوداء بنص أبيض، فقاعات المعلّم بيضاء بحدّ رمادي)، الأزرار الرئيسية حمراء، الأداء والـ XP بالذهبي، النص الألماني بـ`GermanText` داخل الفقاعات والعربي RTL.
   - **Listening** (مشغّل صوت مستقل كي يتبنى): أزرار سوداء، مؤشّر التشغيل النشط أحمر، التقدّم والـ XP بالذهبي.
@@ -221,6 +229,7 @@ lib/
   data/lessons/             محتوى كل درس (ملف لكل درس): تمارين، اختبار، دعم، كلمات
   data/words/               كلمات كل درس
   data/conversations/       مواضيع المحادثة (القائمة في conversation_catalog.dart)
+  data/writing/             مهام الكتابة (القائمة في writing_catalog.dart)
   data/challenges/          أسئلة التحدّي ضدّ الوقت (challenge_catalog.dart)
   data/lesson_exercises.dart، vocabulary_exercises.dart  تمارين كل جزء (التعلّم، الاختبار، الدعم)
   data/exams/               ExamCatalog + محتوى كل امتحان تدريبي، والامتحانات الشاملة (ملف لكل امتحان)
@@ -230,7 +239,7 @@ lib/
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
     main_shell.dart         AppNavBar بـ4 تبويبات + IndexedStack
-    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/ challenge/ battle/
+    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/ challenge/ battle/ writing/
     lesson/                 lesson_screen (صفحة الدرس بمراحلو)، study_screen (شرح/كلمات/دعم)، quiz_screen
     vocabulary/             قائمة كلمات المستوى والمراجعة بالبطاقات
     reading/                قائمة نصوص المستوى وشاشة النص (سماع، فهم، قراءة بالصوت)
