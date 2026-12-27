@@ -6,6 +6,7 @@ import 'app.dart';
 import 'services/firebase_auth_service.dart';
 import 'services/firebase_config.dart';
 import 'services/firestore_backend.dart';
+import 'services/firestore_battles.dart';
 import 'services/firestore_leaderboard.dart';
 import 'services/licenses.dart';
 import 'services/reminders.dart';
@@ -32,6 +33,7 @@ Future<void> main() async {
               // الأوّل: هو اللي يحطّ إعدادات Firestore.
               backend: FirestoreBackend(),
               leaderboard: FirestoreLeaderboard(),
+              battles: FirestoreBattles(),
             ),
     ),
   );

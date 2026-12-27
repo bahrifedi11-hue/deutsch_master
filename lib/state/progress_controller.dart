@@ -1498,6 +1498,7 @@ class ProgressController extends ChangeNotifier {
       max(0, Xp.challengeDailyCap - challengeXpToday),
     );
     // الـ XP في المفتاح: الدمج يعرف منو قدّاش عطى العنصر.
+    // المعارك عندها مفاتيحها في نفس النهار، فالرقم يكبر ديما.
     final number = _challengeKeysToday.length + 1;
     final saves = _activity([if (xp > 0) ('challenge:$today:$number:$xp', xp)]);
     notifyListeners();
@@ -1505,6 +1506,69 @@ class ProgressController extends ChangeNotifier {
       ...saves,
       if (better) _store.saveChallengeResults(_challengeResults),
     ]);
+  }
+
+  // ── المعارك بين الطلبة (`BattleController`) ──────────────────────────
+
+  /// أرباع المستوى اللي ينجم يلعب معارك منها.
+  List<int> battleQuarters(String levelCode) =>
+      {for (final s in openChallengeSets(levelCode)) s.quarter}.toList()
+        ..sort();
+
+  /// مجموعة لمعركة جديدة: موش من [avoid] ولا لعبها وحدو، كان ينجم.
+  String battleSet(
+    String levelCode,
+    int quarter,
+    Random random, {
+    Set<String> avoid = const {},
+  }) {
+    final sets = [
+      for (final s in openChallengeSets(levelCode))
+        if (s.quarter == quarter) s.id,
+    ];
+    final other = [
+      for (final id in sets)
+        if (!avoid.contains(id)) id,
+    ];
+    final fresh = [
+      for (final id in other)
+        if (!_challengeResults.containsKey(id)) id,
+    ];
+    final pool = fresh.isNotEmpty
+        ? fresh
+        : other.isNotEmpty
+        ? other
+        : sets;
+    return pool[random.nextInt(pool.length)];
+  }
+
+  /// XP المعركة [id] من نوع [kind]، مرّة وحدة وفي حدّ التحدّيات اليومي.
+  (String, int)? _battleAward(String kind, String id, int amount) {
+    final item = ':$kind-$id:';
+    if (_motivation.xpKeys.any((k) => k.contains(item))) return null;
+    final xp = min(amount, max(0, Xp.challengeDailyCap - challengeXpToday));
+    return xp == 0 ? null : ('challenge:$today$item$xp', xp);
+  }
+
+  /// كمّل معركة: نشاط في السلسلة، و[Xp.challengeTried] من 3 أجوبة صحيحة.
+  Future<void> recordBattle(String id, {required int correct}) async {
+    final award = challengeXp(correct) == 0
+        ? null
+        : _battleAward('battle', id, Xp.challengeTried);
+    final saves = _activity([?award]);
+    notifyListeners();
+    await Future.wait(saves);
+  }
+
+  /// ربح المعركة: يكمّل لـ[Xp.challengeWon]. موش نشاط: ينجم يجي كي الخصم
+  /// يلعب.
+  Future<void> claimBattleWin(String id, {required int correct}) async {
+    if (challengeXp(correct) == 0) return;
+    final award = _battleAward('win', id, Xp.challengeWon - Xp.challengeTried);
+    if (award == null) return;
+    if (_motivation.award(award.$1, award.$2, today) == 0) return;
+    notifyListeners();
+    await _store.saveMotivation(_motivation);
   }
 }
 

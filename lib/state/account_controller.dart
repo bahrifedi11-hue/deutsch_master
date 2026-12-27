@@ -3,8 +3,10 @@ import 'dart:async';
 import 'package:flutter/widgets.dart';
 
 import '../services/auth_service.dart';
+import '../services/battle_backend.dart';
 import '../services/leaderboard_backend.dart';
 import '../services/progress_backend.dart';
+import 'battle_controller.dart';
 import 'leaderboard_controller.dart';
 import 'progress_controller.dart';
 import 'sync_controller.dart';
@@ -13,12 +15,13 @@ import 'sync_controller.dart';
 /// يخلّيو التقدّم الكل على الهاتف.
 class AccountController extends ChangeNotifier {
   /// [backend] null = حساب بلا مزامنة؛ [leaderboard] null (ولا بلا مزامنة) =
-  /// بلا ترتيب.
+  /// بلا ترتيب، ونفس الشي [battles].
   AccountController(
     this._auth, {
     ProgressController? progress,
     ProgressBackend? backend,
     LeaderboardBackend? leaderboard,
+    BattleBackend? battles,
   }) : _user = _auth.currentUser,
        sync = progress == null || backend == null
            ? null
@@ -34,14 +37,23 @@ class AccountController extends ChangeNotifier {
         sync: sync,
       );
     }
+    if (sync case final sync? when battles != null) {
+      _battles = BattleController(
+        progress: progress!,
+        backend: battles,
+        sync: sync,
+      );
+    }
     _changes = _auth.changes.listen((user) {
       _user = user;
       sync?.userChanged(user?.uid);
       _leaderboard?.userChanged(user);
+      _battles?.userChanged(user);
       notifyListeners();
     });
     sync?.userChanged(_user?.uid);
     _leaderboard?.userChanged(_user);
+    _battles?.userChanged(_user);
   }
 
   /// أقصر كلمة سر في حساب جديد.
@@ -53,6 +65,10 @@ class AccountController extends ChangeNotifier {
   /// الترتيب الأسبوعي، ولا null كان موش متاح.
   LeaderboardController? get leaderboard => _leaderboard;
   LeaderboardController? _leaderboard;
+
+  /// المعارك بين الطلبة، ولا null كان موش متاحة.
+  BattleController? get battles => _battles;
+  BattleController? _battles;
   late final StreamSubscription<AuthUser?> _changes;
   AuthUser? _user;
 
@@ -90,12 +106,14 @@ class AccountController extends ChangeNotifier {
     await _auth.signOut();
   }
 
-  /// يحذف الخانة في الترتيب والتقدّم من الخادم، ومن بعد الحساب.
+  /// ينحّي الطالب من المعارك، يحذف الخانة في الترتيب والتقدّم من الخادم،
+  /// ومن بعد الحساب.
   Future<void> deleteAccount({String? password}) =>
       _auth.deleteAccount(password: password, erase: _erase);
 
   Future<void> _erase(Future<void> Function() deleteUser) async {
     try {
+      await battles?.erase();
       Future<void> eraseProgress() =>
           sync?.eraseThen(deleteUser) ?? deleteUser();
       await (leaderboard?.eraseThen(eraseProgress) ?? eraseProgress());
@@ -112,6 +130,7 @@ class AccountController extends ChangeNotifier {
   void dispose() {
     unawaited(_changes.cancel());
     leaderboard?.dispose();
+    battles?.dispose();
     sync?.dispose();
     super.dispose();
   }

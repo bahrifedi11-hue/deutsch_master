@@ -294,7 +294,8 @@ int _xpOf(String key) => switch (key.split(':').first) {
   'review' => Xp.review,
   'reading' => Xp.reading,
   'conversation' => Xp.conversation,
-  // `challenge:<اليوم>:<الرقم>:<XP>`.
+  // `challenge:<اليوم>:<الرقم>:<XP>`، والمعارك `battle-<الرمز>` و`win-<الرمز>`
+  // في بلاصة الرقم.
   'challenge' => int.tryParse(key.split(':').last) ?? 0,
   _ => 0,
 };

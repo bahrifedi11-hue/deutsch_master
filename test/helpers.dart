@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
+import 'package:deutsch_master/models/battle.dart';
 import 'package:deutsch_master/models/day.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/models/leaderboard.dart';
@@ -11,6 +12,7 @@ import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
 import 'package:deutsch_master/services/android_speech.dart';
 import 'package:deutsch_master/services/auth_service.dart';
+import 'package:deutsch_master/services/battle_backend.dart';
 import 'package:deutsch_master/services/leaderboard_backend.dart';
 import 'package:deutsch_master/services/progress_backend.dart';
 import 'package:deutsch_master/services/speaker.dart';
@@ -251,6 +253,132 @@ class FakeLeaderboard implements LeaderboardBackend {
   }
 }
 
+/// معارك وهمية في الذاكرة، بوقت [testNow]. القواعد (التصحيح، الوقت) تستاتها
+/// في `test_rules/battles.test.js`؛ هنا حدّ الوقت برك.
+class FakeBattles implements BattleBackend {
+  final battles = <String, Battle>{};
+  final answers = <String, List<int>>{};
+  SyncProblem? failWith;
+
+  /// العملية تتسجّل والجواب ما يوصلش (مرّة وحدة).
+  bool loseReply = false;
+  int loads = 0;
+
+  Future<void> _call() async {
+    await Future<void>.value();
+    if (failWith case final p?) throw SyncFailure(p);
+  }
+
+  Battle _save(Battle battle) {
+    battles[battle.id] = battle;
+    if (loseReply) {
+      loseReply = false;
+      throw const SyncFailure(SyncProblem.offline);
+    }
+    return battle;
+  }
+
+  Battle _of(String id, String uid) {
+    final battle = battles[id];
+    if (battle == null || !battle.includes(uid)) {
+      throw const SyncFailure(SyncProblem.denied);
+    }
+    return battle;
+  }
+
+  @override
+  Future<List<Battle>> mine(String uid) async {
+    await _call();
+    loads++;
+    return [
+      for (final b in battles.values)
+        if (b.includes(uid)) b,
+    ]..sort((a, b) => b.createdAt.compareTo(a.createdAt));
+  }
+
+  @override
+  Future<Battle?> load(String id) async {
+    await _call();
+    return battles[id];
+  }
+
+  @override
+  Future<List<Battle>> pool(String levelCode, int quarter) async {
+    await _call();
+    return [
+      for (final b in battles.values)
+        if (b.open && b.levelCode == levelCode && b.quarter == quarter) b,
+    ];
+  }
+
+  @override
+  Future<void> create(Battle battle) async {
+    await _call();
+    _save(battle);
+  }
+
+  @override
+  Future<Battle?> join(String id, String uid) async {
+    await _call();
+    final battle = battles[id];
+    if (battle == null || battle.includes(uid)) return battle;
+    if (battle.guest.isNotEmpty) return null;
+    return _save(battle.copyWith(guest: uid));
+  }
+
+  @override
+  Future<Battle> start(String id, String uid) async {
+    await _call();
+    final battle = _of(id, uid);
+    if (battle.startedAt(uid) != null) return battle;
+    return _save(
+      battle.host == uid
+          ? battle.copyWith(hostStartedAt: testNow)
+          : battle.copyWith(guestStartedAt: testNow),
+    );
+  }
+
+  @override
+  Future<Battle> finish(
+    String id,
+    String uid,
+    List<int> answers,
+    BattleScore score,
+  ) async {
+    await _call();
+    final battle = _of(id, uid);
+    if (battle.scoreOf(uid) != null) return battle;
+    if (testNow.difference(battle.startedAt(uid)!) > battleTimeLimit) {
+      throw const SyncFailure(SyncProblem.denied);
+    }
+    this.answers['$id/$uid'] = answers;
+    return _save(
+      battle.host == uid
+          ? battle.copyWith(hostScore: score)
+          : battle.copyWith(guestScore: score),
+    );
+  }
+
+  @override
+  Future<void> cleanUp(String uid, DateTime before) async {
+    await _call();
+    battles.removeWhere(
+      (_, b) => b.includes(uid) && b.createdAt.isBefore(before),
+    );
+  }
+
+  @override
+  Future<void> erase(String uid) async {
+    await _call();
+    for (final b in [...battles.values]) {
+      battles[b.id] = b.copyWith(
+        host: b.host == uid ? deletedStudent : null,
+        guest: b.guest == uid ? deletedStudent : null,
+      );
+    }
+  }
+}
+
 class FakeSpeaker implements Speaker {
   final spoken = <List<String>>[];
 
@@ -387,6 +515,7 @@ Future<ProgressController> pumpApp(
   AuthService? auth,
   ProgressBackend? backend,
   LeaderboardBackend? leaderboard,
+  BattleBackend? battles,
 ]) async {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
@@ -400,6 +529,7 @@ Future<ProgressController> pumpApp(
           progress: controller,
           backend: backend,
           leaderboard: leaderboard,
+          battles: battles,
         );
   if (account != null) addTearDown(account.dispose);
   await tester.pumpWidget(
