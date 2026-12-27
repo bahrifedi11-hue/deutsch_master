@@ -339,6 +339,21 @@ test('الترتيب: أعلى 50 للكل، والبلاصة بـ count للح�
   );
 });
 
+test('عدّادات الذكاء الاصطناعي: قراءة لصاحبها، وكتابة للدوال برك', async () => {
+  await env.withSecurityRulesDisabled((c) =>
+    setDoc(doc(c.firestore(), 'usage/lina/days/2027-02-03'), { sentence: 20 }),
+  );
+  const mine = doc(as('lina'), 'usage/lina/days/2027-02-03');
+  await assertSucceeds(getDoc(mine));
+  await assertFails(setDoc(mine, { sentence: 0 }));
+  await assertFails(deleteDoc(mine));
+  await assertFails(getDoc(doc(as('omar'), 'usage/lina/days/2027-02-03')));
+  for (const path of ['config/ai', 'aiTotals/2027-02-03', 'aiReports/x']) {
+    await assertFails(getDoc(doc(as('lina'), path)));
+    await assertFails(setDoc(doc(as('lina'), path), { enabled: true }));
+  }
+});
+
 test('الباقي الكل مقفول', async () => {
   const db = as('lina');
   for (const path of [

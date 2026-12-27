@@ -1,0 +1,6 @@
+node_modules/
+lib/
+# الأسرار في Secret Manager برك: حتى ملف محلّي ما يدخل لـ git.
+.env*
+.secret.local
+*.log

@@ -7,10 +7,35 @@ import '../models/motivation.dart';
 import '../models/placement.dart';
 import '../models/study_plan.dart';
 import '../models/word.dart';
+import '../services/ai_backend.dart';
 import '../services/auth_service.dart';
 import 'generated/app_localizations.dart';
 
 extension ModelLabels on AppLocalizations {
+  String aiFeature(AiFeature feature) => switch (feature) {
+    AiFeature.sentence => aiFeatureSentence,
+    AiFeature.pronunciation => aiFeaturePronunciation,
+    AiFeature.conversation => aiFeatureConversation,
+  };
+
+  /// شنوّة يخرج من الهاتف ولوين، قبل الموافقة.
+  String aiConsentData(AiFeature feature) => switch (feature) {
+    AiFeature.sentence => aiConsentSentence,
+    AiFeature.pronunciation => aiConsentPronunciation,
+    AiFeature.conversation => aiConsentConversation,
+  };
+
+  String aiProblem(AiProblem problem) => switch (problem) {
+    AiProblem.off => aiProblemOff,
+    AiProblem.account => aiNeedsAccount,
+    AiProblem.minute => aiProblemMinute,
+    AiProblem.daily => aiProblemDaily,
+    AiProblem.global => aiProblemGlobal,
+    AiProblem.refused => aiProblemRefused,
+    AiProblem.offline => aiProblemOffline,
+    AiProblem.unknown => aiProblemUnknown,
+  };
+
   /// وصف جنس الاسم («اسم مذكّر»)، في تفسير تمرين الأداة.
   String articleGender(Article article) => switch (article) {
     Article.der => articleGenderDer,

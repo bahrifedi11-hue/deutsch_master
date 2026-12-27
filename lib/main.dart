@@ -3,11 +3,13 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'app.dart';
+import 'app_features.dart';
 import 'services/firebase_auth_service.dart';
 import 'services/firebase_config.dart';
 import 'services/firestore_backend.dart';
 import 'services/firestore_battles.dart';
 import 'services/firestore_leaderboard.dart';
+import 'services/functions_ai.dart';
 import 'services/licenses.dart';
 import 'services/reminders.dart';
 import 'state/account_controller.dart';
@@ -34,6 +36,7 @@ Future<void> main() async {
               backend: FirestoreBackend(),
               leaderboard: FirestoreLeaderboard(),
               battles: FirestoreBattles(),
+              ai: AppFeatures.ai ? FunctionsAi() : null,
             ),
     ),
   );

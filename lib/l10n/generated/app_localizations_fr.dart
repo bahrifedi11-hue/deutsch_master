@@ -2875,4 +2875,162 @@ class AppLocalizationsFr extends AppLocalizations {
   String battleLocked(String level, int from, int to) {
     return 'Les questions de ce duel viennent des leçons $from à $to du niveau $level. Termine d’abord ces leçons.';
   }
+
+  @override
+  String get aiCorrectionTitle => 'Corrige ma phrase';
+
+  @override
+  String get aiCorrectionBody =>
+      'Écris une phrase en allemand : tu reçois la correction et l’explication des fautes.';
+
+  @override
+  String get aiCorrectionHint => 'Écris une ou deux phrases en allemand :';
+
+  @override
+  String get aiCorrect => 'Corriger';
+
+  @override
+  String get aiWaiting => 'Un instant…';
+
+  @override
+  String get aiSentenceRight => 'Ta phrase est correcte.';
+
+  @override
+  String get aiSentenceWrong =>
+      'Il y a une faute dans ta phrase. Regarde la correction.';
+
+  @override
+  String get aiYourSentence => 'Ta phrase';
+
+  @override
+  String get aiCorrected => 'La correction';
+
+  @override
+  String get aiPartnerTitle => 'Partenaire de conversation';
+
+  @override
+  String get aiPartnerBody =>
+      'Discute par écrit en allemand avec une intelligence artificielle, dans une situation de ton choix.';
+
+  @override
+  String get aiPartnerChoose => 'Choisis une situation :';
+
+  @override
+  String get aiPartnerIntro =>
+      'Tu parles avec une intelligence artificielle, pas avec une personne. Commence par saluer en allemand et n’écris pas d’informations personnelles. La conversation est effacée quand tu quittes.';
+
+  @override
+  String get aiYourMistake => 'Correction de ta phrase';
+
+  @override
+  String get aiSend => 'Envoyer';
+
+  @override
+  String get aiPronunciationHint =>
+      'La reconnaissance vocale ne marche pas sur ton téléphone ? Enregistre ta voix, nous l’évaluons en ligne (15 secondes maximum).';
+
+  @override
+  String get aiRecord => 'Enregistrer ma voix';
+
+  @override
+  String get aiMicProblem =>
+      'Le micro n’est pas disponible. Autorise-le dans les réglages du téléphone.';
+
+  @override
+  String get aiAutomatic => 'Réponse automatique, elle peut se tromper.';
+
+  @override
+  String aiRemaining(int count) {
+    return 'Reste aujourd’hui : $count.';
+  }
+
+  @override
+  String get aiNeedsAccount =>
+      'Cette fonction demande un compte avec une adresse e-mail confirmée.';
+
+  @override
+  String get aiConsentTitle => 'Avant de commencer';
+
+  @override
+  String get aiConsentSentence =>
+      'La phrase que tu écris est envoyée à notre serveur, puis à la société Anthropic (aux États-Unis) pour être corrigée. Ni ton nom ni ton e-mail ne sont envoyés.';
+
+  @override
+  String get aiConsentPronunciation =>
+      'L’enregistrement de ta voix est envoyé à notre serveur, puis à la société OpenAI (aux États-Unis) pour être transcrit. Ni ton nom ni ton e-mail ne sont envoyés.';
+
+  @override
+  String get aiConsentConversation =>
+      'Tes messages dans cette conversation sont envoyés à notre serveur, puis à la société Anthropic (aux États-Unis) pour écrire la réponse. Ni ton nom ni ton e-mail ne sont envoyés.';
+
+  @override
+  String get aiConsentNote =>
+      'Nous ne gardons pas ce que tu envoies. N’écris et ne dis pas d’informations personnelles. Tu peux désactiver cette fonction dans « Mon compte » à tout moment.';
+
+  @override
+  String get aiAdult => 'J’ai 18 ans ou plus.';
+
+  @override
+  String get aiAgree => 'J’accepte';
+
+  @override
+  String get aiReport => 'Signaler cette réponse';
+
+  @override
+  String get aiReportQuestion =>
+      'La réponse est fausse ou inappropriée ? Son texte nous est envoyé, sans ton nom.';
+
+  @override
+  String get aiReportSend => 'Envoyer';
+
+  @override
+  String get aiReportThanks => 'Merci, nous avons reçu ton signalement.';
+
+  @override
+  String get aiSettingsTitle => 'Intelligence artificielle';
+
+  @override
+  String get aiSettingsBody =>
+      'Les fonctions que tu as acceptées. Désactive celles que tu ne veux plus.';
+
+  @override
+  String get aiSettingsNone =>
+      'Tu n’as accepté aucune fonction : rien n’est envoyé.';
+
+  @override
+  String get aiFeatureSentence => 'Correction de phrases';
+
+  @override
+  String get aiFeaturePronunciation =>
+      'Évaluation de la prononciation en ligne';
+
+  @override
+  String get aiFeatureConversation => 'Partenaire de conversation';
+
+  @override
+  String get aiProblemOff =>
+      'Cette fonction est arrêtée pour le moment. Réessaie plus tard.';
+
+  @override
+  String get aiProblemMinute =>
+      'Trop de demandes en peu de temps. Attends une minute et réessaie.';
+
+  @override
+  String get aiProblemDaily =>
+      'Tu as atteint la limite d’aujourd’hui. Reviens demain.';
+
+  @override
+  String get aiProblemGlobal =>
+      'La limite du jour pour tous les élèves est atteinte. Reviens demain ; le reste de l’application marche normalement.';
+
+  @override
+  String get aiProblemRefused =>
+      'Impossible de répondre à ce texte. Essaie un autre texte.';
+
+  @override
+  String get aiProblemOffline =>
+      'La réponse n’est pas arrivée. Vérifie ta connexion et réessaie.';
+
+  @override
+  String get aiProblemUnknown => 'Une erreur est survenue. Réessaie plus tard.';
 }

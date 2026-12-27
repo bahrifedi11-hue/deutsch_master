@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../l10n/l10n.dart';
 import '../models/word.dart';
+import '../screens/ai/ai_pronunciation.dart';
 import '../services/read_aloud.dart';
 import '../services/speech_recognizer.dart';
 import '../theme/app_colors.dart';
@@ -148,6 +149,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
                   ),
                   const SizedBox(height: 8),
                   Center(child: SpeakButton(text: _targets.first)),
+                  AiPronunciation(target: _targets.first),
                 ],
               },
             ],
@@ -215,6 +217,7 @@ class _PronunciationSheetState extends State<PronunciationSheet> {
           onSkip: _close,
           skipLabel: context.l10n.close,
         ),
+        AiPronunciation(target: target),
       ] else ...[
         if (result != null) ...[
           ResultBanner(

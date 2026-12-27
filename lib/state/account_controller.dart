@@ -2,10 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/widgets.dart';
 
+import '../services/ai_backend.dart';
 import '../services/auth_service.dart';
 import '../services/battle_backend.dart';
 import '../services/leaderboard_backend.dart';
 import '../services/progress_backend.dart';
+import 'ai_controller.dart';
 import 'battle_controller.dart';
 import 'leaderboard_controller.dart';
 import 'progress_controller.dart';
@@ -22,6 +24,7 @@ class AccountController extends ChangeNotifier {
     ProgressBackend? backend,
     LeaderboardBackend? leaderboard,
     BattleBackend? battles,
+    AiBackend? ai,
   }) : _user = _auth.currentUser,
        sync = progress == null || backend == null
            ? null
@@ -44,11 +47,13 @@ class AccountController extends ChangeNotifier {
         sync: sync,
       );
     }
+    if (ai != null) _ai = AiController(backend: ai, user: _user);
     _changes = _auth.changes.listen((user) {
       _user = user;
       sync?.userChanged(user?.uid);
       _leaderboard?.userChanged(user);
       _battles?.userChanged(user);
+      _ai?.userChanged(user);
       notifyListeners();
     });
     sync?.userChanged(_user?.uid);
@@ -69,6 +74,10 @@ class AccountController extends ChangeNotifier {
   /// المعارك بين الطلبة، ولا null كان موش متاحة.
   BattleController? get battles => _battles;
   BattleController? _battles;
+
+  /// الذكاء الاصطناعي، ولا null كان مطفي (`AppFeatures.ai`): ما يظهر شي.
+  AiController? get ai => _ai;
+  AiController? _ai;
   late final StreamSubscription<AuthUser?> _changes;
   AuthUser? _user;
 
@@ -131,6 +140,7 @@ class AccountController extends ChangeNotifier {
     unawaited(_changes.cancel());
     leaderboard?.dispose();
     battles?.dispose();
+    ai?.dispose();
     sync?.dispose();
     super.dispose();
   }

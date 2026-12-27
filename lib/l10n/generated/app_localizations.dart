@@ -4375,6 +4375,276 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'أسئلة هذه المعركة من دروس المستوى {level}، من {from} إلى {to}. أكمل هذه الدروس أولاً.'**
   String battleLocked(String level, int from, int to);
+
+  /// No description provided for @aiCorrectionTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'صحّح جملتي'**
+  String get aiCorrectionTitle;
+
+  /// No description provided for @aiCorrectionBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب جملة بالألمانية، واحصل على تصحيحها وشرح الأخطاء.'**
+  String get aiCorrectionBody;
+
+  /// No description provided for @aiCorrectionHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب جملة أو جملتين بالألمانية:'**
+  String get aiCorrectionHint;
+
+  /// No description provided for @aiCorrect.
+  ///
+  /// In ar, this message translates to:
+  /// **'صحّح'**
+  String get aiCorrect;
+
+  /// No description provided for @aiWaiting.
+  ///
+  /// In ar, this message translates to:
+  /// **'لحظة…'**
+  String get aiWaiting;
+
+  /// No description provided for @aiSentenceRight.
+  ///
+  /// In ar, this message translates to:
+  /// **'جملتك صحيحة.'**
+  String get aiSentenceRight;
+
+  /// No description provided for @aiSentenceWrong.
+  ///
+  /// In ar, this message translates to:
+  /// **'في جملتك خطأ. انظر إلى التصحيح.'**
+  String get aiSentenceWrong;
+
+  /// No description provided for @aiYourSentence.
+  ///
+  /// In ar, this message translates to:
+  /// **'جملتك'**
+  String get aiYourSentence;
+
+  /// No description provided for @aiCorrected.
+  ///
+  /// In ar, this message translates to:
+  /// **'التصحيح'**
+  String get aiCorrected;
+
+  /// No description provided for @aiPartnerTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'شريك المحادثة'**
+  String get aiPartnerTitle;
+
+  /// No description provided for @aiPartnerBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحدّث كتابةً مع ذكاء اصطناعي بالألمانية، في موقف تختاره.'**
+  String get aiPartnerBody;
+
+  /// No description provided for @aiPartnerChoose.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر موقفاً:'**
+  String get aiPartnerChoose;
+
+  /// No description provided for @aiPartnerIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنت تتحدّث مع ذكاء اصطناعي، لا مع إنسان. ابدأ بتحية بالألمانية، ولا تكتب معلومات شخصية. لا تُحفظ المحادثة بعد الخروج.'**
+  String get aiPartnerIntro;
+
+  /// No description provided for @aiYourMistake.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصحيح جملتك'**
+  String get aiYourMistake;
+
+  /// No description provided for @aiSend.
+  ///
+  /// In ar, this message translates to:
+  /// **'إرسال'**
+  String get aiSend;
+
+  /// No description provided for @aiPronunciationHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'التعرّف على الكلام لا يعمل على هاتفك؟ سجّل صوتك ونقيّمه عبر الإنترنت (15 ثانية على الأكثر).'**
+  String get aiPronunciationHint;
+
+  /// No description provided for @aiRecord.
+  ///
+  /// In ar, this message translates to:
+  /// **'سجّل صوتي'**
+  String get aiRecord;
+
+  /// No description provided for @aiMicProblem.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن استعمال الميكروفون. اسمح به من إعدادات الهاتف.'**
+  String get aiMicProblem;
+
+  /// No description provided for @aiAutomatic.
+  ///
+  /// In ar, this message translates to:
+  /// **'جواب آلي، وقد يخطئ.'**
+  String get aiAutomatic;
+
+  /// No description provided for @aiRemaining.
+  ///
+  /// In ar, this message translates to:
+  /// **'المتبقّي اليوم: {count}.'**
+  String aiRemaining(int count);
+
+  /// No description provided for @aiNeedsAccount.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذه الميزة تحتاج إلى حساب ببريد مؤكَّد.'**
+  String get aiNeedsAccount;
+
+  /// No description provided for @aiConsentTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'قبل أن تبدأ'**
+  String get aiConsentTitle;
+
+  /// No description provided for @aiConsentSentence.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُرسل الجملة التي تكتبها إلى خادمنا، ثم إلى شركة Anthropic (في الولايات المتحدة) لتصحيحها. لا يُرسل اسمك ولا بريدك.'**
+  String get aiConsentSentence;
+
+  /// No description provided for @aiConsentPronunciation.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُرسل تسجيل صوتك إلى خادمنا، ثم إلى شركة OpenAI (في الولايات المتحدة) لتحويله إلى نصّ. لا يُرسل اسمك ولا بريدك.'**
+  String get aiConsentPronunciation;
+
+  /// No description provided for @aiConsentConversation.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُرسل رسائلك في هذه المحادثة إلى خادمنا، ثم إلى شركة Anthropic (في الولايات المتحدة) لكتابة الردّ. لا يُرسل اسمك ولا بريدك.'**
+  String get aiConsentConversation;
+
+  /// No description provided for @aiConsentNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا نحفظ ما ترسله. لا تكتب ولا تقل معلومات شخصية. يمكنك إيقاف الميزة من «حسابي» في أيّ وقت.'**
+  String get aiConsentNote;
+
+  /// No description provided for @aiAdult.
+  ///
+  /// In ar, this message translates to:
+  /// **'عمري 18 سنة أو أكثر.'**
+  String get aiAdult;
+
+  /// No description provided for @aiAgree.
+  ///
+  /// In ar, this message translates to:
+  /// **'أوافق'**
+  String get aiAgree;
+
+  /// No description provided for @aiReport.
+  ///
+  /// In ar, this message translates to:
+  /// **'أبلغ عن هذا الجواب'**
+  String get aiReport;
+
+  /// No description provided for @aiReportQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل الجواب خاطئ أو غير لائق؟ يُرسل نصّ الجواب إلينا، بلا اسمك.'**
+  String get aiReportQuestion;
+
+  /// No description provided for @aiReportSend.
+  ///
+  /// In ar, this message translates to:
+  /// **'إرسال البلاغ'**
+  String get aiReportSend;
+
+  /// No description provided for @aiReportThanks.
+  ///
+  /// In ar, this message translates to:
+  /// **'شكراً، وصل بلاغك.'**
+  String get aiReportThanks;
+
+  /// No description provided for @aiSettingsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الذكاء الاصطناعي'**
+  String get aiSettingsTitle;
+
+  /// No description provided for @aiSettingsBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'الميزات التي وافقت عليها. أوقف ما لا تريده.'**
+  String get aiSettingsBody;
+
+  /// No description provided for @aiSettingsNone.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم توافق على أيّ ميزة، ولا يُرسل شيء.'**
+  String get aiSettingsNone;
+
+  /// No description provided for @aiFeatureSentence.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصحيح الجمل'**
+  String get aiFeatureSentence;
+
+  /// No description provided for @aiFeaturePronunciation.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقييم النطق عبر الإنترنت'**
+  String get aiFeaturePronunciation;
+
+  /// No description provided for @aiFeatureConversation.
+  ///
+  /// In ar, this message translates to:
+  /// **'شريك المحادثة'**
+  String get aiFeatureConversation;
+
+  /// No description provided for @aiProblemOff.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذه الميزة متوقّفة الآن. حاول لاحقاً.'**
+  String get aiProblemOff;
+
+  /// No description provided for @aiProblemMinute.
+  ///
+  /// In ar, this message translates to:
+  /// **'طلبات كثيرة في وقت قصير. انتظر دقيقة ثم أعد المحاولة.'**
+  String get aiProblemMinute;
+
+  /// No description provided for @aiProblemDaily.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصلت إلى حدّ اليوم. عُد غداً.'**
+  String get aiProblemDaily;
+
+  /// No description provided for @aiProblemGlobal.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهت حصّة اليوم لكل الطلبة. عُد غداً؛ باقي التطبيق يعمل كالعادة.'**
+  String get aiProblemGlobal;
+
+  /// No description provided for @aiProblemRefused.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن الردّ على هذا النصّ. جرّب نصّاً آخر.'**
+  String get aiProblemRefused;
+
+  /// No description provided for @aiProblemOffline.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يصل الجواب. تحقّق من الاتصال وأعد المحاولة.'**
+  String get aiProblemOffline;
+
+  /// No description provided for @aiProblemUnknown.
+  ///
+  /// In ar, this message translates to:
+  /// **'حدث خطأ. حاول لاحقاً.'**
+  String get aiProblemUnknown;
 }
 
 class _AppLocalizationsDelegate

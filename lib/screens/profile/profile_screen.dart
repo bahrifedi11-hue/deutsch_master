@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../widgets/tab_page.dart';
 import '../account/account_tile.dart';
+import '../ai/ai_tiles.dart';
 import '../motivation/motivation_cards.dart';
 import '../onboarding/study_plan_tile.dart';
 import '../placement/placement_cards.dart';
@@ -31,6 +32,7 @@ class ProfileScreen extends StatelessWidget {
         SizedBox(height: 12),
         NotificationsTile(),
         SizedBox(height: 12),
+        AiConsentTile(),
         LanguageTile(),
         SizedBox(height: 12),
         PlacementTile(),

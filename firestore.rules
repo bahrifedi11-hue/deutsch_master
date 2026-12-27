@@ -403,6 +403,13 @@ service cloud.firestore {
         && request.time > resource.data.createdAt + duration.value(30, 'd');
     }
 
+    // ── الذكاء الاصطناعي (functions/) ──
+    // العدّادات تكتبها الدوال برك (admin يفوت القواعد)؛ الطالب يقرا
+    // متاعو. config/ai وaiTotals وaiReports مقفولين الكل.
+    match /usage/{uid}/days/{day} {
+      allow get: if isOwner(uid);
+    }
+
     // الباقي الكل مقفول.
     match /{document=**} {
       allow read, write: if false;

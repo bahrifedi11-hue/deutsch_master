@@ -2865,4 +2865,160 @@ class AppLocalizationsEn extends AppLocalizations {
   String battleLocked(String level, int from, int to) {
     return 'The questions of this battle come from lessons $from to $to of level $level. Finish those lessons first.';
   }
+
+  @override
+  String get aiCorrectionTitle => 'Correct my sentence';
+
+  @override
+  String get aiCorrectionBody =>
+      'Write a sentence in German and get it corrected, with the mistakes explained.';
+
+  @override
+  String get aiCorrectionHint => 'Write one or two sentences in German:';
+
+  @override
+  String get aiCorrect => 'Correct';
+
+  @override
+  String get aiWaiting => 'One moment…';
+
+  @override
+  String get aiSentenceRight => 'Your sentence is correct.';
+
+  @override
+  String get aiSentenceWrong =>
+      'There is a mistake in your sentence. Look at the correction.';
+
+  @override
+  String get aiYourSentence => 'Your sentence';
+
+  @override
+  String get aiCorrected => 'Correction';
+
+  @override
+  String get aiPartnerTitle => 'Conversation partner';
+
+  @override
+  String get aiPartnerBody =>
+      'Chat in German with an artificial intelligence, in a situation you choose.';
+
+  @override
+  String get aiPartnerChoose => 'Choose a situation:';
+
+  @override
+  String get aiPartnerIntro =>
+      'You are talking to an artificial intelligence, not a person. Start with a greeting in German, and don’t write personal information. The conversation is not kept after you leave.';
+
+  @override
+  String get aiYourMistake => 'Correction of your sentence';
+
+  @override
+  String get aiSend => 'Send';
+
+  @override
+  String get aiPronunciationHint =>
+      'Speech recognition doesn’t work on your phone? Record your voice and we’ll check it online (15 seconds at most).';
+
+  @override
+  String get aiRecord => 'Record my voice';
+
+  @override
+  String get aiMicProblem =>
+      'The microphone isn’t available. Allow it in your phone’s settings.';
+
+  @override
+  String get aiAutomatic => 'Automatic answer, it can be wrong.';
+
+  @override
+  String aiRemaining(int count) {
+    return 'Left today: $count.';
+  }
+
+  @override
+  String get aiNeedsAccount =>
+      'This feature needs an account with a confirmed email address.';
+
+  @override
+  String get aiConsentTitle => 'Before you start';
+
+  @override
+  String get aiConsentSentence =>
+      'The sentence you write is sent to our server, then to the company Anthropic (in the United States) to be corrected. Your name and email are not sent.';
+
+  @override
+  String get aiConsentPronunciation =>
+      'The recording of your voice is sent to our server, then to the company OpenAI (in the United States) to be turned into text. Your name and email are not sent.';
+
+  @override
+  String get aiConsentConversation =>
+      'Your messages in this conversation are sent to our server, then to the company Anthropic (in the United States) to write the reply. Your name and email are not sent.';
+
+  @override
+  String get aiConsentNote =>
+      'We don’t keep what you send. Don’t write or say personal information. You can turn this feature off in “My account” at any time.';
+
+  @override
+  String get aiAdult => 'I am 18 or older.';
+
+  @override
+  String get aiAgree => 'I agree';
+
+  @override
+  String get aiReport => 'Report this answer';
+
+  @override
+  String get aiReportQuestion =>
+      'Is the answer wrong or inappropriate? Its text is sent to us, without your name.';
+
+  @override
+  String get aiReportSend => 'Send report';
+
+  @override
+  String get aiReportThanks => 'Thank you, we got your report.';
+
+  @override
+  String get aiSettingsTitle => 'Artificial intelligence';
+
+  @override
+  String get aiSettingsBody =>
+      'The features you agreed to. Turn off the ones you don’t want.';
+
+  @override
+  String get aiSettingsNone =>
+      'You haven’t agreed to any feature, so nothing is sent.';
+
+  @override
+  String get aiFeatureSentence => 'Sentence correction';
+
+  @override
+  String get aiFeaturePronunciation => 'Online pronunciation check';
+
+  @override
+  String get aiFeatureConversation => 'Conversation partner';
+
+  @override
+  String get aiProblemOff => 'This feature is off right now. Try again later.';
+
+  @override
+  String get aiProblemMinute =>
+      'Too many requests in a short time. Wait a minute and try again.';
+
+  @override
+  String get aiProblemDaily =>
+      'You’ve reached today’s limit. Come back tomorrow.';
+
+  @override
+  String get aiProblemGlobal =>
+      'Today’s limit for all students has been reached. Come back tomorrow; the rest of the app works as usual.';
+
+  @override
+  String get aiProblemRefused =>
+      'This text can’t be answered. Try a different one.';
+
+  @override
+  String get aiProblemOffline =>
+      'The answer didn’t arrive. Check your connection and try again.';
+
+  @override
+  String get aiProblemUnknown => 'Something went wrong. Try again later.';
 }

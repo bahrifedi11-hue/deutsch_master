@@ -2918,4 +2918,154 @@ class AppLocalizationsAr extends AppLocalizations {
   String battleLocked(String level, int from, int to) {
     return 'أسئلة هذه المعركة من دروس المستوى $level، من $from إلى $to. أكمل هذه الدروس أولاً.';
   }
+
+  @override
+  String get aiCorrectionTitle => 'صحّح جملتي';
+
+  @override
+  String get aiCorrectionBody =>
+      'اكتب جملة بالألمانية، واحصل على تصحيحها وشرح الأخطاء.';
+
+  @override
+  String get aiCorrectionHint => 'اكتب جملة أو جملتين بالألمانية:';
+
+  @override
+  String get aiCorrect => 'صحّح';
+
+  @override
+  String get aiWaiting => 'لحظة…';
+
+  @override
+  String get aiSentenceRight => 'جملتك صحيحة.';
+
+  @override
+  String get aiSentenceWrong => 'في جملتك خطأ. انظر إلى التصحيح.';
+
+  @override
+  String get aiYourSentence => 'جملتك';
+
+  @override
+  String get aiCorrected => 'التصحيح';
+
+  @override
+  String get aiPartnerTitle => 'شريك المحادثة';
+
+  @override
+  String get aiPartnerBody =>
+      'تحدّث كتابةً مع ذكاء اصطناعي بالألمانية، في موقف تختاره.';
+
+  @override
+  String get aiPartnerChoose => 'اختر موقفاً:';
+
+  @override
+  String get aiPartnerIntro =>
+      'أنت تتحدّث مع ذكاء اصطناعي، لا مع إنسان. ابدأ بتحية بالألمانية، ولا تكتب معلومات شخصية. لا تُحفظ المحادثة بعد الخروج.';
+
+  @override
+  String get aiYourMistake => 'تصحيح جملتك';
+
+  @override
+  String get aiSend => 'إرسال';
+
+  @override
+  String get aiPronunciationHint =>
+      'التعرّف على الكلام لا يعمل على هاتفك؟ سجّل صوتك ونقيّمه عبر الإنترنت (15 ثانية على الأكثر).';
+
+  @override
+  String get aiRecord => 'سجّل صوتي';
+
+  @override
+  String get aiMicProblem =>
+      'لا يمكن استعمال الميكروفون. اسمح به من إعدادات الهاتف.';
+
+  @override
+  String get aiAutomatic => 'جواب آلي، وقد يخطئ.';
+
+  @override
+  String aiRemaining(int count) {
+    return 'المتبقّي اليوم: $count.';
+  }
+
+  @override
+  String get aiNeedsAccount => 'هذه الميزة تحتاج إلى حساب ببريد مؤكَّد.';
+
+  @override
+  String get aiConsentTitle => 'قبل أن تبدأ';
+
+  @override
+  String get aiConsentSentence =>
+      'تُرسل الجملة التي تكتبها إلى خادمنا، ثم إلى شركة Anthropic (في الولايات المتحدة) لتصحيحها. لا يُرسل اسمك ولا بريدك.';
+
+  @override
+  String get aiConsentPronunciation =>
+      'يُرسل تسجيل صوتك إلى خادمنا، ثم إلى شركة OpenAI (في الولايات المتحدة) لتحويله إلى نصّ. لا يُرسل اسمك ولا بريدك.';
+
+  @override
+  String get aiConsentConversation =>
+      'تُرسل رسائلك في هذه المحادثة إلى خادمنا، ثم إلى شركة Anthropic (في الولايات المتحدة) لكتابة الردّ. لا يُرسل اسمك ولا بريدك.';
+
+  @override
+  String get aiConsentNote =>
+      'لا نحفظ ما ترسله. لا تكتب ولا تقل معلومات شخصية. يمكنك إيقاف الميزة من «حسابي» في أيّ وقت.';
+
+  @override
+  String get aiAdult => 'عمري 18 سنة أو أكثر.';
+
+  @override
+  String get aiAgree => 'أوافق';
+
+  @override
+  String get aiReport => 'أبلغ عن هذا الجواب';
+
+  @override
+  String get aiReportQuestion =>
+      'هل الجواب خاطئ أو غير لائق؟ يُرسل نصّ الجواب إلينا، بلا اسمك.';
+
+  @override
+  String get aiReportSend => 'إرسال البلاغ';
+
+  @override
+  String get aiReportThanks => 'شكراً، وصل بلاغك.';
+
+  @override
+  String get aiSettingsTitle => 'الذكاء الاصطناعي';
+
+  @override
+  String get aiSettingsBody => 'الميزات التي وافقت عليها. أوقف ما لا تريده.';
+
+  @override
+  String get aiSettingsNone => 'لم توافق على أيّ ميزة، ولا يُرسل شيء.';
+
+  @override
+  String get aiFeatureSentence => 'تصحيح الجمل';
+
+  @override
+  String get aiFeaturePronunciation => 'تقييم النطق عبر الإنترنت';
+
+  @override
+  String get aiFeatureConversation => 'شريك المحادثة';
+
+  @override
+  String get aiProblemOff => 'هذه الميزة متوقّفة الآن. حاول لاحقاً.';
+
+  @override
+  String get aiProblemMinute =>
+      'طلبات كثيرة في وقت قصير. انتظر دقيقة ثم أعد المحاولة.';
+
+  @override
+  String get aiProblemDaily => 'وصلت إلى حدّ اليوم. عُد غداً.';
+
+  @override
+  String get aiProblemGlobal =>
+      'انتهت حصّة اليوم لكل الطلبة. عُد غداً؛ باقي التطبيق يعمل كالعادة.';
+
+  @override
+  String get aiProblemRefused => 'لا يمكن الردّ على هذا النصّ. جرّب نصّاً آخر.';
+
+  @override
+  String get aiProblemOffline =>
+      'لم يصل الجواب. تحقّق من الاتصال وأعد المحاولة.';
+
+  @override
+  String get aiProblemUnknown => 'حدث خطأ. حاول لاحقاً.';
 }

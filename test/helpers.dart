@@ -10,6 +10,7 @@ import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/models/leaderboard.dart';
 import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
+import 'package:deutsch_master/services/ai_backend.dart';
 import 'package:deutsch_master/services/android_speech.dart';
 import 'package:deutsch_master/services/auth_service.dart';
 import 'package:deutsch_master/services/battle_backend.dart';
@@ -516,6 +517,7 @@ Future<ProgressController> pumpApp(
   ProgressBackend? backend,
   LeaderboardBackend? leaderboard,
   BattleBackend? battles,
+  AiBackend? ai,
 ]) async {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
@@ -530,6 +532,7 @@ Future<ProgressController> pumpApp(
           backend: backend,
           leaderboard: leaderboard,
           battles: battles,
+          ai: ai,
         );
   if (account != null) addTearDown(account.dispose);
   await tester.pumpWidget(

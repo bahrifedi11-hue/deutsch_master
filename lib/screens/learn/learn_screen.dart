@@ -17,6 +17,7 @@ import '../../widgets/dev_tools_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/tab_page.dart';
 import '../../widgets/translation_gate.dart';
+import '../ai/ai_tiles.dart';
 import '../battle/battles_screen.dart';
 import '../challenge/challenge_screen.dart';
 import '../conversation/conversation_list_screen.dart';
@@ -216,6 +217,7 @@ class _UnlockedLevel extends StatelessWidget {
               const SizedBox(height: 12),
             ],
           ],
+          AiLearnTiles(levelCode: level.code),
         ],
         for (var i = 0; i < lessons.length; i++) ...[
           _LessonTile(

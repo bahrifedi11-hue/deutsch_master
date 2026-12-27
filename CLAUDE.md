@@ -112,6 +112,13 @@
 - المعارك تتقرا كي تتحلّ الشاشة برك (دقيقتين في الذاكرة)، والأقدم من 30 يوم تتحذف. حذف الحساب يبدّل المعرّف بـ«deleted» ونتيجة الخصم تقعد.
 - القوائم المرتّبة تحتاج `firestore.indexes.json` (المحاكي ما يتثبّتش منهم). في التستات `FakeBattles` (آخر معامل في `pumpApp`).
 
+### الذكاء الاصطناعي (مكتوب، مطفي، ما تنشرش)
+
+- المفتاح `AppFeatures.ai` (`lib/app_features.dart`، `false`): `main` ما يعطيش `AiBackend` ← `AccountController.ai` = null ← حتى بطاقة ولا زرّ ما يظهر. ما يتشعلش قبل قائمة «قبل النشر» في `functions/README.md` (Blaze، App Check اللي مازال ما تزادش في التطبيق، المفاتيح، السياسة).
+- **الخادم** في `functions/` (TypeScript، `europe-west9`): `correctSentence` و`conversationTurn` (Claude Haiku 5.5)، `checkPronunciation` (`gpt-transcribe`)، `reportReply`. حساب ببريد مؤكَّد، حصّة لكل طالب وحدّ عام (`config/ai`، ناقصة = مطفي). المفاتيح من Secret Manager برك. ينشر بـ`firebase.functions.json` وحدو، موش `firebase.json`. التستات: `npm test`، `test:emulator`، `test:e2e` في `functions/`.
+- **التطبيق**: `AiBackend` ← `FunctionsAi`، و`AiController`. الموافقة لكل ميزة ولكل حساب (`ai.consent`، الهاتف هذا برك)، والشريك يلزمو 18 سنة. الشاشات في `lib/screens/ai/`: `AiGate` (الحساب والموافقة)، التصحيح، الشريك، `AiPronunciation` في `PronunciationSheet` كي تعرّف الهاتف ما يخدمش برك، و`AiConsentTile` في «حسابي». زرّ بلاغ تحت كل جواب. لا XP، ولا دفتر، ولا حفظ.
+- موضوع محادثة جديد يتزاد في `functions/src/scenarios.ts` زادة (`test/ai_test.dart` يتثبّت). في التستات `FakeAi` (آخر معامل في `pumpApp`).
+
 ### القراءة
 
 - نصوص أصلية لكل مستوى (`LevelDefinition.readings`، `ReadingPassage` في `lib/models/reading.dart`، المحتوى في `lib/data/readings/`): A0 عشرة (نص بعد كل درس)، A1 وA2 وB1 وB2 وC1 عشرين لكل واحد. المعرّفات `a0-reading-01` … ما تتبدّلش.
