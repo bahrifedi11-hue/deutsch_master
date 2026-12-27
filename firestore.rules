@@ -2,7 +2,7 @@ rules_version = '2';
 
 // قواعد الأمان متاع Firestore (docs/firebase_plan.md، القسم 5).
 // كل مرحلة تفتح كان الوثائق اللي تستعملها. المتاح توّا: تقدّم الطالب نفسو
-// (المرحلة 2)، والترتيب الأسبوعي والاسم المستعار (المرحلة 3).
+// (المرحلة 2)، الترتيب الأسبوعي والاسم المستعار (المرحلة 3)، والمعارك.
 // التستات في test_rules/ (المحاكي).
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -119,6 +119,288 @@ service cloud.firestore {
         && request.auth.token.email_verified == true
         && openWeek(week)
         && validEntry(week);
+    }
+
+    // ── المعارك بين الطلبة (FirestoreBattles) ──
+    //
+    // battles/{code} = المعركة الكل، بلا أجوبة. الأسئلة وترتيبها يتكتبو مرّة
+    // وحدة مع الإنشاء، وكل طرف: بداية وحدة ونتيجة وحدة، بوقت الخادم. القواعد
+    // تصحّح الأجوبة وتحسب النقاط، فتطبيق مزوّر ما ينجمش يبعث نقاط كاذبة.
+    // users/{uid}/battle/answers = أجوبة آخر معركة، يقراها كان صاحبها.
+
+    // <battle-keys> (tool/battle_rules_test.dart)
+    function battleKeysA1() {
+      return {
+        'a1-battle-01': '3,2,1,1,0,2,2,2,3,1',
+        'a1-battle-02': '2,0,0,2,3,2,1,2,3,3',
+        'a1-battle-03': '2,2,2,1,3,2,1,0,0,1',
+        'a1-battle-04': '1,1,0,3,2,2,1,1,1,0',
+        'a1-battle-05': '3,2,1,1,1,2,3,3,0,0',
+        'a1-battle-06': '3,2,2,3,1,1,2,0,1,3',
+        'a1-battle-07': '3,0,2,0,0,3,1,3,0,1',
+        'a1-battle-08': '0,2,2,2,0,3,3,0,0,3',
+        'a1-battle-09': '3,0,1,3,2,0,0,2,3,0',
+        'a1-battle-10': '2,3,0,3,1,1,2,0,0,1',
+        'a1-battle-11': '3,3,2,0,3,1,2,3,3,1',
+        'a1-battle-12': '3,2,2,0,1,3,2,1,1,0',
+        'a1-battle-13': '0,3,1,2,0,1,0,2,3,1',
+        'a1-battle-14': '2,0,1,3,0,2,3,3,3,3',
+        'a1-battle-15': '0,3,2,3,0,1,2,1,1,1',
+        'a1-battle-16': '0,2,3,2,3,0,1,0,2,0',
+        'a1-battle-17': '0,3,3,2,3,3,2,3,2,2',
+        'a1-battle-18': '2,0,0,0,2,1,3,2,3,0',
+        'a1-battle-19': '2,1,3,3,2,1,3,3,3,2',
+        'a1-battle-20': '1,3,3,2,0,0,0,2,3,3'
+      };
+    }
+    function battleKeysA2() {
+      return {
+        'a2-battle-01': '3,2,3,0,1,2,2,1,0,1',
+        'a2-battle-02': '0,1,3,0,3,0,1,1,3,3',
+        'a2-battle-03': '2,0,2,2,2,2,2,3,3,1',
+        'a2-battle-04': '2,0,3,2,3,2,0,3,1,2',
+        'a2-battle-05': '2,3,3,2,3,0,3,3,3,1',
+        'a2-battle-06': '3,0,2,3,0,3,0,3,0,3',
+        'a2-battle-07': '0,1,2,0,2,1,3,3,0,2',
+        'a2-battle-08': '1,3,1,0,0,3,1,1,2,0',
+        'a2-battle-09': '0,2,0,1,3,1,2,2,1,1',
+        'a2-battle-10': '2,2,3,2,3,1,0,2,2,3',
+        'a2-battle-11': '3,0,0,3,3,2,0,3,1,0',
+        'a2-battle-12': '0,3,3,1,3,2,0,3,3,3',
+        'a2-battle-13': '3,3,0,3,3,0,3,2,0,3',
+        'a2-battle-14': '3,1,2,3,0,1,1,0,0,0',
+        'a2-battle-15': '3,2,0,2,3,1,3,0,1,3',
+        'a2-battle-16': '0,2,1,1,1,3,2,3,2,3',
+        'a2-battle-17': '1,0,3,1,1,2,0,2,2,2',
+        'a2-battle-18': '1,1,2,2,3,1,0,0,1,3',
+        'a2-battle-19': '0,1,3,1,2,2,2,1,3,0',
+        'a2-battle-20': '2,3,1,0,1,0,3,3,1,2'
+      };
+    }
+    function battleKeysB1() {
+      return {
+        'b1-battle-01': '0,0,2,3,1,2,3,2,0,3',
+        'b1-battle-02': '0,0,0,0,3,1,0,3,1,0',
+        'b1-battle-03': '1,1,0,3,3,1,2,0,0,3',
+        'b1-battle-04': '2,3,3,1,3,3,3,3,1,2',
+        'b1-battle-05': '2,3,0,0,0,0,0,0,3,1',
+        'b1-battle-06': '2,2,3,0,0,0,3,0,0,2',
+        'b1-battle-07': '0,1,2,2,0,1,3,1,1,1',
+        'b1-battle-08': '2,2,0,1,0,0,1,3,3,1',
+        'b1-battle-09': '3,1,0,0,1,1,3,1,3,0',
+        'b1-battle-10': '2,0,2,0,2,1,2,3,3,2',
+        'b1-battle-11': '0,2,3,2,2,1,0,3,1,3',
+        'b1-battle-12': '0,2,1,0,3,1,0,3,3,3',
+        'b1-battle-13': '0,0,3,1,3,3,1,2,0,2',
+        'b1-battle-14': '0,0,2,1,1,0,0,3,1,1',
+        'b1-battle-15': '0,1,3,3,3,0,3,2,3,3',
+        'b1-battle-16': '0,1,3,1,0,2,2,0,3,3',
+        'b1-battle-17': '2,2,1,0,1,2,3,1,0,3',
+        'b1-battle-18': '0,1,2,0,0,1,1,0,1,2',
+        'b1-battle-19': '2,3,3,2,1,0,1,2,3,3',
+        'b1-battle-20': '3,0,1,2,1,1,2,1,3,1'
+      };
+    }
+    function battleKeysB2() {
+      return {
+        'b2-battle-01': '3,0,2,0,0,0,2,0,0,0',
+        'b2-battle-02': '1,1,2,0,1,1,2,0,0,0',
+        'b2-battle-03': '2,0,2,3,3,0,3,1,1,0',
+        'b2-battle-04': '3,2,1,0,0,3,1,1,2,3',
+        'b2-battle-05': '1,0,3,1,2,2,0,0,0,2',
+        'b2-battle-06': '2,0,0,0,3,3,0,1,3,1',
+        'b2-battle-07': '1,1,1,1,3,0,2,1,1,3',
+        'b2-battle-08': '0,3,3,0,1,1,0,3,1,0',
+        'b2-battle-09': '1,3,0,3,1,2,2,3,3,3',
+        'b2-battle-10': '1,0,2,3,2,0,0,0,0,1',
+        'b2-battle-11': '2,3,3,1,2,1,1,2,0,1',
+        'b2-battle-12': '3,0,0,1,0,3,2,1,3,2',
+        'b2-battle-13': '0,3,3,3,0,2,3,1,3,0',
+        'b2-battle-14': '0,0,2,1,1,1,0,2,3,1',
+        'b2-battle-15': '2,2,1,3,2,1,1,1,2,0',
+        'b2-battle-16': '3,1,3,3,3,2,2,3,3,3',
+        'b2-battle-17': '2,0,3,3,1,2,2,0,1,3',
+        'b2-battle-18': '0,2,2,2,0,3,1,1,1,3',
+        'b2-battle-19': '2,0,2,2,0,3,1,1,0,3',
+        'b2-battle-20': '0,3,0,1,1,1,0,1,2,3'
+      };
+    }
+    // </battle-keys>
+
+    function battleKeys(level) {
+      return level == 'A1' ? battleKeysA1()
+        : level == 'A2' ? battleKeysA2()
+        : level == 'B1' ? battleKeysB1()
+        : battleKeysB2();
+    }
+
+    function verified() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    match /users/{uid}/battle/answers {
+      allow get, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['battle', 'answers', 'updatedAt'])
+        && request.resource.data.keys().hasAll(['battle', 'answers', 'updatedAt'])
+        && request.resource.data.battle is string
+        && request.resource.data.battle.size() <= 8
+        && request.resource.data.answers is list
+        && request.resource.data.answers.size() == 10
+        && request.resource.data.updatedAt == request.time;
+    }
+
+    function battlePath(code) {
+      return /databases/$(database)/documents/battles/$(code);
+    }
+
+    // نتيجة مسجّلة لطالب آخر: منقولة كيف ما هي من معركة عشوائية، بنفس
+    // الأسئلة ونفس الترتيب.
+    function validGhost(d) {
+      let g = d.ghost;
+      let from = get(battlePath(g.battle)).data;
+      return g.keys().hasOnly(['battle', 'uid', 'score'])
+        && g.keys().hasAll(['battle', 'uid', 'score'])
+        && g.score != null
+        && g.uid != request.auth.uid
+        && g.uid != 'deleted'
+        && d.open == true
+        && from.open == true
+        && from.level == d.level
+        && from.quarter == d.quarter
+        && from.set == d.set
+        && from.order == d.order
+        && (from.host == g.uid && from.hostScore == g.score
+          || from.guest == g.uid && from.guestScore == g.score);
+    }
+
+    function validBattle(code) {
+      let d = request.resource.data;
+      let fields = ['level', 'quarter', 'set', 'order', 'open', 'host', 'guest',
+        'createdAt', 'hostStartedAt', 'guestStartedAt', 'hostScore',
+        'guestScore', 'ghost'];
+      return code.matches('^[A-HJ-NP-Z2-9]{8}$')
+        && d.keys().hasOnly(fields)
+        && d.keys().hasAll(fields)
+        && d.level in ['A1', 'A2', 'B1', 'B2']
+        && d.set in battleKeys(d.level)
+        && d.quarter is int
+        // المجموعات 1–5 للربع الأوّل، 6–10 للثاني…
+        && d.quarter == (int(d.set.split('-')[2]) - 1) / 5 + 1
+        && d.order is list
+        && d.order.size() == 10
+        && d.order.hasAll([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])
+        && d.open is bool
+        && d.host == request.auth.uid
+        && d.guest == ''
+        && d.createdAt == request.time
+        && d.hostStartedAt == null
+        && d.guestStartedAt == null
+        && d.hostScore == null
+        && d.guestScore == null
+        && (d.ghost == null || validGhost(d));
+    }
+
+    function changesOnly(field) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly([field]);
+    }
+
+    // المعركة مفتوحة 7 أيام.
+    function battleRunning() {
+      return request.time < resource.data.createdAt + duration.value(7, 'd');
+    }
+
+    function joinsBattle() {
+      return changesOnly('guest')
+        && resource.data.guest == ''
+        && resource.data.host != request.auth.uid
+        && request.resource.data.guest == request.auth.uid
+        && battleRunning();
+    }
+
+    function startsBattle(side, startedAt) {
+      return resource.data[side] == request.auth.uid
+        && changesOnly(startedAt)
+        && resource.data[startedAt] == null
+        && request.resource.data[startedAt] == request.time
+        && battleRunning();
+    }
+
+    function hit(answers, key, i) {
+      return answers[i] == int(key[i]) ? 1 : 0;
+    }
+
+    // نفس challengePoints في lib/models/challenge.dart.
+    function speedBonus(correct, ms) {
+      return correct < 6 ? 0 : ms <= 60000 ? 20 : ms <= 100000 ? 10 : 0;
+    }
+
+    // نتيجة وحدة، بعد البداية بـ3 دقايق على الأكثر (150 ثانية للأسئلة
+    // والباقي للشبكة). الوقت المبعوث ما ينقصش على وقت الخادم أكثر من 15
+    // ثانية (السكتات بين الأسئلة والشبكة).
+    function finishesBattle(code, side, startedAt, score) {
+      let sent = getAfter(/databases/$(database)/documents/users/$(request.auth.uid)/battle/answers).data;
+      let a = sent.answers;
+      let key = battleKeys(resource.data.level)[resource.data.set].split(',');
+      let s = request.resource.data[score];
+      let used = request.time.toMillis() - resource.data[startedAt].toMillis();
+      let correct = hit(a, key, 0) + hit(a, key, 1) + hit(a, key, 2)
+        + hit(a, key, 3) + hit(a, key, 4) + hit(a, key, 5) + hit(a, key, 6)
+        + hit(a, key, 7) + hit(a, key, 8) + hit(a, key, 9);
+      return resource.data[side] == request.auth.uid
+        && changesOnly(score)
+        && resource.data[score] == null
+        && sent.battle == code
+        && sent.updatedAt == request.time
+        && s.keys().hasOnly(['points', 'correct', 'ms'])
+        && s.keys().hasAll(['points', 'correct', 'ms'])
+        && s.ms is int
+        && s.ms >= 0
+        && s.ms <= 180000
+        && s.ms >= used - 15000
+        && used <= 180000
+        && s.correct == correct
+        && s.points == correct * 10 + speedBonus(correct, s.ms);
+    }
+
+    // حذف الحساب: المعرّف يتبدّل بـ«deleted»، ونتيجة الخصم تقعد ليه.
+    function leavesBattle(side) {
+      return resource.data[side] == request.auth.uid
+        && changesOnly(side)
+        && request.resource.data[side] == 'deleted';
+    }
+
+    function leavesGhost() {
+      return changesOnly('ghost')
+        && resource.data.ghost.uid == request.auth.uid
+        && request.resource.data.ghost.uid == 'deleted'
+        && request.resource.data.ghost.diff(resource.data.ghost)
+          .affectedKeys().hasOnly(['uid']);
+    }
+
+    match /battles/{code} {
+      // بالرمز: أيّ حساب مؤكَّد. القوائم: معارك الطالب، ولا العشوائية.
+      allow get: if verified();
+      allow list: if request.auth != null
+        && (resource.data.host == request.auth.uid
+          || resource.data.guest == request.auth.uid
+          || resource.data.ghost.uid == request.auth.uid
+          || (verified()
+            && resource.data.open == true
+            && request.query.limit <= 20));
+      allow create: if verified() && validBattle(code);
+      allow update: if verified()
+          && (joinsBattle()
+            || startsBattle('host', 'hostStartedAt')
+            || startsBattle('guest', 'guestStartedAt')
+            || finishesBattle(code, 'host', 'hostStartedAt', 'hostScore')
+            || finishesBattle(code, 'guest', 'guestStartedAt', 'guestScore'))
+        || request.auth != null
+          && (leavesBattle('host') || leavesBattle('guest') || leavesGhost());
+      // التنظيف: بعد 30 يوم برك، فالخاسر ما يمحيش خسارتو.
+      allow delete: if request.auth != null
+        && request.auth.uid in [resource.data.host, resource.data.guest]
+        && request.time > resource.data.createdAt + duration.value(30, 'd');
     }
 
     // الباقي الكل مقفول.

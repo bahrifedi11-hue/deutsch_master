@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "firebase emulators:exec --config ../firebase.json --project demo-deutsch-master --only firestore \"node --test rules.test.js\""
+    "test": "firebase emulators:exec --config ../firebase.json --project demo-deutsch-master --only firestore \"node --test --test-concurrency=2 rules.test.js battles.test.js\""
   },
   "devDependencies": {
     "@firebase/rules-unit-testing": "^6.0.0",
