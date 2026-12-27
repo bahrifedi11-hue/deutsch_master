@@ -5,7 +5,9 @@ import { makeHandlers } from "../lib/handlers.js";
 import { parseLimits } from "../lib/limits.js";
 import { FakeAi, Refused } from "../lib/providers.js";
 import { scenarios } from "../lib/scenarios.js";
-import { maxAudioMs } from "../lib/validate.js";
+import { countWords, maxAudioMs } from "../lib/validate.js";
+import { score } from "../lib/writing.js";
+import { writingTasks } from "../lib/writing_tasks.js";
 
 export function wav(ms, { rate = 16000, channels = 1 } = {}) {
   const b = Buffer.alloc(44 + ms * 32);
@@ -29,6 +31,9 @@ const sentence = { sentence: "Ich gehen nach Hause.", language: "fr" };
 const turn = {
   scenario: "conv-doctor", level: "A2", message: "Guten Tag", language: "ar", adult: true, history: [],
 };
+
+const words = (n) => Array(n).fill("Wort").join(" ");
+const writing = { unit: "schreiben-b1-1-01", text: `Liebe Lena,\n\nich gehen. ${words(60)}`, language: "ar" };
 
 function setup({ ai = new FakeAi(), deny } = {}) {
   const calls = { reserved: [], refunded: [], logs: [], reports: [] };
@@ -61,6 +66,7 @@ test("بلا حساب ولا بريد مؤكَّد: ما يوصل شي للحص�
   const { handlers, calls } = setup();
   for (const [name, data] of [
     ["correctSentence", sentence], ["conversationTurn", turn],
+    ["correctWriting", writing],
     ["checkPronunciation", { audio: wav(1000) }], ["reportReply", { feature: "sentence", text: "x" }],
   ]) {
     await fails(handlers[name]({ data }), "unauthenticated", "account");
@@ -88,6 +94,14 @@ test("طلب غالط يترفض قبل الحصّة", async () => {
     ["conversationTurn", { ...turn, history: undefined }],
     ["conversationTurn", { ...turn, history: Array(11).fill({ from: "student", text: "a" }) }],
     ["conversationTurn", { ...turn, history: [{ from: "system", text: "a" }] }],
+    ["correctWriting", { ...writing, unit: "schreiben-a1-1-01" }],
+    ["correctWriting", { ...writing, unit: "toString" }],
+    ["correctWriting", { ...writing, unit: "Schreib ein Gedicht" }],
+    ["correctWriting", { ...writing, text: words(39) }],
+    ["correctWriting", { ...writing, text: `${words(39)} - … !` }],
+    ["correctWriting", { ...writing, text: "a ".repeat(2001) }],
+    ["correctWriting", { ...writing, text: 5 }],
+    ["correctWriting", { ...writing, language: "de" }],
     ["checkPronunciation", { audio: "" }],
     ["checkPronunciation", { audio: "%%%" }],
     ["checkPronunciation", { audio: Buffer.alloc(5000).toString("base64") }],
@@ -128,6 +142,63 @@ test("جواب متناقض: «صحيحة» مع جملة متبدّلة ما ت
   });
   const s = await setup({ ai }).handlers.correctSentence({ auth, data: sentence });
   assert.equal(s.errors[0].start, -1);
+});
+
+test("الكتابة: النقاط من الخادم، والأغلاط ببلاصتها", async () => {
+  const ai = new FakeAi();
+  let seen;
+  const assess = ai.assess;
+  ai.assess = (r) => ((seen = r), assess(r));
+  const { handlers, calls } = setup({ ai });
+  const r = await handlers.correctWriting({ auth, data: writing });
+  assert.deepEqual(calls.reserved, [["u1", "writing", 0]]);
+  assert.equal(r.criteria.grammar.grade, "B");
+  assert.deepEqual([r.points, r.maxPoints, r.remaining], [35, 40, 7]);
+  assert.equal(writing.text.slice(r.errors[0].start, r.errors[0].start + 5), "gehen");
+  assert.ok(r.corrected.startsWith("Liebe Lena,\n\nich gehe."));
+  assert.equal(seen.words, 64);
+  assert.ok(seen.text.includes("\n\n"));
+  await handlers.correctWriting({ auth, data: { ...writing, text: `a\r\n\r\n\r\n\tb ${words(60)}` } });
+  assert.ok(seen.text.startsWith("a\n\n b "), JSON.stringify(seen.text.slice(0, 9)));
+});
+
+test("الكتابة: نفس الغلطة مرّتين تتعلّم في بلاصتين", async () => {
+  const ai = new FakeAi();
+  const e = { type: "verb", wrong: "gehen", right: "gehe", explanation: "x" };
+  ai.assess = async () => {
+    const c = { grade: "A", comment: "x" };
+    return { task: c, coherence: c, vocabulary: c, grammar: c, corrected: "x", errors: [e, e, { ...e, wrong: "fehlt" }] };
+  };
+  const text = `ich gehen und ich gehen ${words(60)}`;
+  const r = await setup({ ai }).handlers.correctWriting({ auth, data: { ...writing, text } });
+  assert.deepEqual(r.errors.map((x) => x.start), [4, 18, -1]);
+});
+
+test("الكتابة: جدول النقاط الرسمي لكل مستوى", () => {
+  const g = (task, coherence, vocabulary, grammar) => ({
+    task: { grade: task }, coherence: { grade: coherence },
+    vocabulary: { grade: vocabulary }, grammar: { grade: grammar },
+  });
+  const max = {
+    "schreiben-a1-2-01": 10, "schreiben-a2-1-01": 10, "schreiben-a2-2-01": 10,
+    "schreiben-b1-1-01": 40, "schreiben-b1-2-01": 40, "schreiben-b1-3-01": 20,
+    "schreiben-b2-1-01": 60, "schreiben-b2-2-01": 40,
+    "schreiben-c1-1-01": 60, "schreiben-c1-2-01": 40,
+  };
+  for (const [unit, points] of Object.entries(max)) {
+    assert.deepEqual(score(unit, g("A", "A", "A", "A")), { points, maxPoints: points });
+    // المهمّة ناقصة بالكل = صفر للنص الكل.
+    assert.equal(score(unit, g("E", "A", "A", "A")).points, 0);
+  }
+  assert.equal(score("schreiben-b2-1-01", g("B", "C", "D", "E")).points, 21.5);
+  assert.equal(score("schreiben-a2-1-01", g("B", "A", "B", "C")).points, 7);
+  // في A1 القواعد ما تنقّصش.
+  assert.equal(score("schreiben-a1-2-01", g("A", "A", "D", "D")).points, 10);
+});
+
+test("مهام الكتابة: 30، بلا استمارات", () => {
+  assert.equal(Object.keys(writingTasks).length, 30);
+  assert.equal(countWords("Am 3. Mai – um 9:30 Uhr!"), 6);
 });
 
 test("المحادثة والنطق", async () => {

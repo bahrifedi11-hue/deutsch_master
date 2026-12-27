@@ -5,11 +5,14 @@
 | الدالة | المدخل | الجواب |
 |---|---|---|
 | `correctSentence` | `sentence` (300 حرف)، `task` (اختياري)، `language` | `correct`، `corrected`، `errors[]` (`type`، `wrong`، `right`، `explanation`، `start`)، `remaining` |
+| `correctWriting` | `unit` (معرّف مهمّة، `schreiben-b1-1-01`)، `text` (4000 حرف، وعلى الأقل نصف الكلمات المطلوبة)، `language` | `criteria` (`task`، `coherence`، `vocabulary`، `grammar`: `grade` A–E و`comment`)، `points`، `maxPoints`، `errors[]` (12)، `corrected`، `remaining` |
 | `checkPronunciation` | `audio`: WAV بـ base64 (PCM 16 بت، قناة وحدة، 16 kHz، 15 ثانية) | `heard`، `remaining` |
 | `conversationTurn` | `scenario`، `level`، `message`، `history` (10)، `language`، `adult: true` | `reply`، `correction`، `remaining` |
 | `reportReply` | `feature`، `text` | يكتب في `aiReports` بلا معرّف الطالب |
 
-الترتيب في كل دالة: حساب ببريد مؤكَّد وApp Check ← التثبّت من الشكل ← حجز الحصّة (transaction) ← المزوّد (20 ثانية) ← الجواب. النصوص والتسجيلات ما تتحفظش وما تتكتبش في الـ logs؛ البلاغ برك يتحفظ، بنصّ الجواب.
+الترتيب في كل دالة: حساب ببريد مؤكَّد وApp Check ← التثبّت من الشكل ← حجز الحصّة (transaction) ← المزوّد (20 ثانية؛ 75 للكتابة) ← الجواب. النصوص والتسجيلات ما تتحفظش وما تتكتبش في الـ logs؛ البلاغ برك يتحفظ، بنصّ الجواب.
+
+مهام الكتابة في `src/writing_tasks.ts` **تتولّد** من `lib/data/writing/`: بعد أي تبديل، `flutter test tool/writing_tasks_test.dart` (`test/ai_test.dart` يرسب كان نسيناها). النموذج يعطي التقديرات برك؛ النقاط يحسبها `src/writing.ts` من جدول الامتحان (`docs/schreiben_plan.md`).
 
 ## الاختبارات
 
@@ -27,6 +30,7 @@ npm run test:e2e         # الدوال كاملة في المحاكي، بذك�
 ```json
 {
   "sentence":      { "enabled": true, "perDay": 20, "globalPerDay": 500 },
+  "writing":       { "enabled": true, "perDay": 5, "globalPerDay": 80 },
   "conversation":  { "enabled": false, "perDay": 30, "globalPerDay": 1000 },
   "pronunciation": { "enabled": false, "perDay": 30, "globalPerDay": 1000 },
   "perMinute": 6,
@@ -35,6 +39,8 @@ npm run test:e2e         # الدوال كاملة في المحاكي، بذك�
 ```
 
 القرار (27 ديسمبر 2026): نبداو بالتصحيح وحدو. 500 جملة في اليوم للكل ≈ 5 دولارات في الشهر على الأكثر عند Anthropic (0.00034 للجملة)، تحت تنبيه الـ10 دولارات. ميزة تتشعل هنا ما تظهرش قبل ما تتزاد في `AppFeatures.aiFeatures` زادة.
+
+الكتابة: تقدير حوالي 0.002 دولار للنص (ما تقاستش بعد)، يعني 80 في اليوم ≈ 5 دولارات في الشهر على الأكثر. مع الجمل، المجموع قريب من التنبيه.
 
 `enabled` ما هوش `true` بالضبط = مطفي. التبديل يخدم في الحين، بلا نشر.
 

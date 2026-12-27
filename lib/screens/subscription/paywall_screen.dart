@@ -236,6 +236,7 @@ class _Benefits extends StatelessWidget {
             l10n.plusBenefitLessons,
             l10n.plusBenefitPractice,
             if (offers(AiFeature.sentence)) l10n.plusBenefitCorrection,
+            if (offers(AiFeature.writing)) l10n.plusBenefitWriting,
             if (offers(AiFeature.conversation)) l10n.plusBenefitPartner,
             if (offers(AiFeature.pronunciation)) l10n.plusBenefitPronunciation,
           ])

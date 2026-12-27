@@ -9,9 +9,9 @@ abstract final class AppFeatures {
   /// في `functions/` منشورة (Blaze، المفاتيح، App Check).
   static bool ai = false;
 
-  /// شنوّة يظهر كي [ai] مشعول. نبداو بالتصحيح وحدو؛ النطق بعد تجربة الـ50
+  /// شنوّة يظهر كي [ai] مشعول. نبداو بالتصحيح وحدو (الجمل ونصوص الكتابة)؛ النطق بعد تجربة الـ50
   /// تسجيل. الخادم عندو مفاتيحو وحدو (`config/ai`).
-  static Set<AiFeature> aiFeatures = {AiFeature.sentence};
+  static Set<AiFeature> aiFeatures = {AiFeature.sentence, AiFeature.writing};
 
   /// الاشتراك وشاشتو. مطفي = الطلبة الكل عندهم كل شي مجاناً. مشعول =
   /// A0 مجاني، ومن A1 لـC1 والذكاء الاصطناعي بالاشتراك. يحتاج متجر

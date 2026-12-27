@@ -38,6 +38,11 @@ const withSecret = (secret: typeof anthropicKey): CallableOptions =>
   emulated ? options : { ...options, secrets: [secret] };
 
 export const correctSentence = onCall(withSecret(anthropicKey), handlers.correctSentence);
+/** نص كامل ياخو وقت أكثر من جملة. */
+export const correctWriting = onCall(
+  { ...withSecret(anthropicKey), timeoutSeconds: 90 },
+  handlers.correctWriting,
+);
 export const conversationTurn = onCall(withSecret(anthropicKey), handlers.conversationTurn);
 export const checkPronunciation = onCall(withSecret(openAiKey), handlers.checkPronunciation);
 export const reportReply = onCall(options, handlers.reportReply);

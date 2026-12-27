@@ -2696,5 +2696,149 @@
   "plusPending": "الدفع في الانتظار. يبدأ الاشتراك حين يتأكّد.",
   "plusFailed": "لم يتمّ الاشتراك. حاول مرّة أخرى.",
   "plusNothingToRestore": "لم نجد اشتراكاً فعّالاً في حساب Google Play هذا.",
-  "plusNoStore": "المتجر لا يستجيب الآن. تحقّق من الاتصال."
+  "plusNoStore": "المتجر لا يستجيب الآن. تحقّق من الاتصال.",
+  "writingName": "الكتابة",
+  "writingTitle": "الكتابة {level}",
+  "@writingTitle": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "writingListIntro": "تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. اختر أيّ مهمّة تريد.",
+  "writingPart": "الجزء {number}",
+  "@writingPart": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "writingKindForm": "استمارة",
+  "writingKindMessage": "رسالة",
+  "writingKindPost": "رأي في منتدى",
+  "writingWordsAbout": "حوالي {words}",
+  "@writingWordsAbout": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "writingNext": "المهمّة التالية: {title}",
+  "@writingNext": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "writingAllDone": "أكملت كل المهام في هذا المستوى",
+  "writingStepTask": "المطلوب",
+  "writingStepPhrases": "الجمل الجاهزة",
+  "writingStepExercises": "تمارين موجّهة",
+  "writingStepModel": "نصّ نموذجي",
+  "writingStepWrite": "اكتب نصّك",
+  "writingFillForm": "املأ الاستمارة",
+  "writingPhrasesOpening": "للبداية",
+  "writingPhrasesBody": "للمضمون والرأي",
+  "writingPhrasesClosing": "للنهاية",
+  "writingPhrasesForm": "كلمات الاستمارة",
+  "writingToPhrases": "إلى الجمل الجاهزة",
+  "writingToExercises": "إلى التمارين",
+  "writingToModel": "إلى النصّ النموذجي",
+  "writingToWrite": "ابدأ الكتابة",
+  "writingGapsPrompt": "أكمل الرسالة: اختر الكلمة الصحيحة لكل فراغ.",
+  "writingOrderPrompt": "رتّب أجزاء النصّ: اضغط عليها بالترتيب الصحيح.",
+  "writingOrderReset": "أعد الترتيب من البداية",
+  "writingOrderRight": "الترتيب صحيح.",
+  "writingOrderWrong": "الترتيب غير صحيح. هذا هو الترتيب الصحيح:",
+  "writingModelHint": "هذا مثال واحد من أمثلة كثيرة. انتبه إلى التحية والروابط والختام.",
+  "writingEditorHint": "اكتب هنا…",
+  "writingTooShort": "اكتب {words} على الأقل. النصّ الأقصر من نصف المطلوب يأخذ صفراً في الامتحان.",
+  "@writingTooShort": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "writingTimerStart": "ابدأ الوقت ({minutes})",
+  "@writingTimerStart": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "writingTimerLeft": "الوقت المتبقّي",
+  "writingTimerDone": "انتهى الوقت. يمكنك أن تكمل نصّك.",
+  "writingChecklist": "قائمة التثبّت",
+  "writingCheckPoint": "كتبت عن هذه النقطة: {point}",
+  "@writingCheckPoint": {
+    "placeholders": {
+      "point": {
+        "type": "String"
+      }
+    }
+  },
+  "writingDraftSaved": "يُحفظ نصّك وحده.",
+  "writingFinish": "أنهيت الكتابة",
+  "writingFinished": "أحسنت! أكملت مهمّة «{title}».",
+  "@writingFinished": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "writingYourText": "نصّك",
+  "writingBackToText": "عُد إلى نصّك",
+  "writingBackToList": "العودة إلى المهام",
+  "writingFormResult": "{correct} من {total} صحيحة",
+  "@writingFormResult": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "writingFormRetry": "صحّح الخانات الخاطئة",
+  "countTasksOblique": "{count, plural, zero{{count} مهام} =1{مهمة واحدة} =2{مهمتين} few{{count} مهام} many{{count} مهمة} other{{count} مهمة}}",
+  "@countTasksOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiFeatureWriting": "تصحيح نصوص الكتابة",
+  "aiConsentWriting": "يُرسل النصّ الذي كتبته إلى خادمنا، ثم إلى شركة Anthropic (في الولايات المتحدة) لتصحيحه وتقييمه. لا يُرسل اسمك ولا بريدك، فاستعمل في النصّ أسماء خيالية.",
+  "plusBenefitWriting": "تصحيح نصوصك في الكتابة وتقييمها",
+  "writingCriterionTask": "إنجاز المهمّة",
+  "writingCriterionCoherence": "الترتيب والترابط",
+  "writingCriterionVocabulary": "المفردات",
+  "writingCriterionGrammar": "القواعد",
+  "writingAssess": "صحّح نصّي",
+  "writingAssessHint": "تصحيح بالذكاء الاصطناعي بأربعة معايير: إنجاز المهمّة، والترتيب، والمفردات، والقواعد.",
+  "writingAssessWaiting": "نقرأ نصّك… قد يستغرق ذلك دقيقة.",
+  "writingEstimate": "نتيجة تقديرية: {points} من {max}",
+  "@writingEstimate": {
+    "placeholders": {
+      "points": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "writingEstimateNote": "هذا تقدير للتدريب، وليس نتيجة امتحان.",
+  "writingNoErrors": "لم نجد أخطاء في نصّك.",
+  "writingErrors": "الأخطاء وشرحها",
+  "writingCorrectedText": "نصّك بعد التصحيح"
 }

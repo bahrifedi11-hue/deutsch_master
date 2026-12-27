@@ -3,30 +3,28 @@ import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import OpenAI, { toFile } from "openai";
 import { z } from "zod";
 import { scenarios } from "./scenarios.js";
-import type { ConversationRequest, Language, Recording, SentenceRequest } from "./validate.js";
+import type {
+  ConversationRequest,
+  Language,
+  Recording,
+  SentenceRequest,
+  WritingRequest,
+} from "./validate.js";
+import { type Assessment, assessmentSchema, errorSchema } from "./writing.js";
+import { writingTasks } from "./writing_tasks.js";
 
 // المزوّدين ورا واجهات، باش الاختبارات ما تمسّش الشبكة.
 
 export const claudeModel = "claude-haiku-5-5";
 export const transcribeModel = "gpt-transcribe";
 const timeoutMs = 20_000;
-
-export const errorTypes = [
-  "spelling", "capitalization", "article", "case", "verb",
-  "word-order", "preposition", "word-choice", "punctuation", "other",
-] as const;
+/** نص كامل بتصحيحو: أطول. الدالة عندها 90 ثانية (`index.ts`). */
+export const writingTimeoutMs = 75_000;
 
 const correctionSchema = z.object({
   correct: z.boolean(),
   corrected: z.string(),
-  errors: z.array(
-    z.object({
-      type: z.enum(errorTypes),
-      wrong: z.string(),
-      right: z.string(),
-      explanation: z.string(),
-    }),
-  ),
+  errors: z.array(errorSchema),
 });
 export type Correction = z.infer<typeof correctionSchema>;
 
@@ -39,6 +37,7 @@ export class Refused extends Error {}
 export interface Tutor {
   correct(request: SentenceRequest): Promise<Correction>;
   reply(request: ConversationRequest): Promise<Reply>;
+  assess(request: WritingRequest): Promise<Assessment>;
 }
 
 export interface Transcriber {
@@ -75,6 +74,22 @@ export const partnerPrompt = [
   "`correction`: if `message` has a German mistake, the corrected sentence and one short reason, in the language given by `explain_in`; otherwise an empty string.",
 ].join("\n");
 
+export const writingPrompt = [
+  "You assess a German text that a learner wrote as exam practice at the CEFR level in `level` (the task follows the format of a Goethe exam; the result is only an estimate for the learner).",
+  dataRule,
+  "`task` is what the student had to write, with its content points. `words` is the counted length and `expected_words` the length asked for.",
+  "Grade four criteria from A to E, against what is expected at `level`, not against native German:",
+  "`task`: are all content points covered, with enough detail and the right text type, length and register (du or Sie)? E only when the text misses the task completely.",
+  "`coherence`: greeting and closing where the text type needs them, logical order, linked sentences and paragraphs.",
+  "`vocabulary`: range and precision of words, spelling.",
+  "`grammar`: range and correctness of forms and sentence structure, punctuation.",
+  "A = fully met, a few slips are fine; B = met with small weaknesses; C = partly met, or mistakes sometimes disturb understanding; D = hardly met; E = not met.",
+  "`comment` of each criterion: 1 to 3 short sentences to the student, in the language given by `explain_in`: what works in this text and the one thing to improve next. For `task`, name any content point that is missing. Do not write the grade letter in the comment. Put German words in quotation marks.",
+  "`errors`: real mistakes only, at most 12, the most important ones, in the order they appear. `wrong` is the exact fragment copied from `text`, as short as possible (for a missing word, the word next to the gap), `right` its replacement, `explanation` one short sentence naming the rule, in the language given by `explain_in`. Swiss and Austrian standard forms are correct.",
+  "`corrected` is the whole text with every mistake corrected and the fewest possible changes; keep its line breaks, its ideas and its length, and add no new content.",
+  "If the text is not German or has nothing to do with the task, grade `task` E and say so in its comment.",
+].join("\n");
+
 /** المفتاح يجي من Secret Manager وقت النداء (`index.ts`). */
 export class ClaudeTutor implements Tutor {
   private readonly client: Anthropic;
@@ -89,6 +104,7 @@ export class ClaudeTutor implements Tutor {
     data: object,
     schema: T,
     maxTokens: number,
+    { effort = "low", timeout = timeoutMs }: { effort?: "low" | "medium"; timeout?: number } = {},
   ): Promise<z.infer<T>> {
     // `create` موش `parse`: نشوفو `stop_reason` قبل ما نقراو JSON، وإلا رفض
     // فيه نص مقصوص يتحسب غلطة شبكة.
@@ -98,8 +114,8 @@ export class ClaudeTutor implements Tutor {
       max_tokens: maxTokens,
       system,
       messages: [{ role: "user", content: JSON.stringify(data) }],
-      output_config: { effort: "low", format: zodOutputFormat(schema) },
-    });
+      output_config: { effort, format: zodOutputFormat(schema) },
+    }, { timeout });
     if (response.stop_reason === "refusal") throw new Refused();
     const text = response.content.find((b) => b.type === "text")?.text;
     if (response.stop_reason !== "end_turn" || text === undefined) {
@@ -133,6 +149,25 @@ export class ClaudeTutor implements Tutor {
       },
       replySchema,
       2000,
+    );
+  }
+
+  assess(request: WritingRequest): Promise<Assessment> {
+    const task = writingTasks[request.unit]!;
+    return this.ask(
+      writingPrompt,
+      {
+        level: task.level,
+        task: task.task,
+        expected_words:
+          task.minWords === task.maxWords ? `${task.maxWords}` : `${task.minWords}-${task.maxWords}`,
+        words: request.words,
+        explain_in: languageNames[request.language],
+        text: request.text,
+      },
+      assessmentSchema,
+      10_000,
+      { effort: "medium", timeout: writingTimeoutMs },
     );
   }
 }
@@ -169,6 +204,20 @@ export class FakeAi implements Tutor, Transcriber {
 
   async reply(): Promise<Reply> {
     return { reply: "Guten Tag! Wie geht es Ihnen?", correction: "" };
+  }
+
+  async assess({ text }: WritingRequest): Promise<Assessment> {
+    const criterion = (grade: "A" | "B") => ({ grade, comment: "Gut." });
+    return {
+      task: criterion("A"),
+      coherence: criterion("A"),
+      vocabulary: criterion("B"),
+      grammar: criterion("B"),
+      errors: text.includes("gehen")
+        ? [{ type: "verb", wrong: "gehen", right: "gehe", explanation: "ich → -e" }]
+        : [],
+      corrected: text.replaceAll("gehen", "gehe"),
+    };
   }
 
   async transcribe(): Promise<string> {

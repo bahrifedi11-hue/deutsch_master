@@ -1,7 +1,7 @@
 // حدود الاستعمال ومفاتيح الإيقاف. القيم الحقيقية في وثيقة `config/ai`، تتبدّل
 // بلا نشر؛ والوثيقة الناقصة ولا الغالطة معناها **مطفي** (الأأمن).
 
-export const features = ["sentence", "pronunciation", "conversation"] as const;
+export const features = ["sentence", "pronunciation", "conversation", "writing"] as const;
 export type Feature = (typeof features)[number];
 
 export interface FeatureLimits {
@@ -25,6 +25,7 @@ const defaults: Limits = {
     sentence: { enabled: false, perDay: 20, globalPerDay: 1000 },
     pronunciation: { enabled: false, perDay: 30, globalPerDay: 1000 },
     conversation: { enabled: false, perDay: 30, globalPerDay: 1000 },
+    writing: { enabled: false, perDay: 5, globalPerDay: 80 },
   },
   perMinute: 6,
   audioSecondsPerDay: 300,
@@ -53,6 +54,7 @@ export function parseLimits(data: unknown): Limits {
       sentence: read("sentence"),
       pronunciation: read("pronunciation"),
       conversation: read("conversation"),
+      writing: read("writing"),
     },
     perMinute: count(d["perMinute"], defaults.perMinute),
     audioSecondsPerDay: count(d["audioSecondsPerDay"], defaults.audioSecondsPerDay),

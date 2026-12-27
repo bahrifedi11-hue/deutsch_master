@@ -7,7 +7,9 @@ import {
   recordingRequest,
   reportRequest,
   sentenceRequest,
+  writingRequest,
 } from "./validate.js";
+import { locate, score } from "./writing.js";
 
 /** اللي يهمّنا من `CallableRequest`. */
 export interface Call {
@@ -88,6 +90,24 @@ export function makeHandlers(deps: Deps) {
           correct,
           corrected: correct ? request.sentence : result.corrected,
           errors,
+        };
+      });
+    },
+
+    /** تقييم نص كامل: التقديرات من النموذج، والنقاط يحسبها الخادم. */
+    async correctWriting(call: Call) {
+      const uid = student(call);
+      const request = writingRequest(call.data);
+      return run(uid, "writing", 0, async () => {
+        const result = await deps.tutor().assess(request);
+        if (result.corrected.trim() === "") throw new Error("empty correction");
+        const { task, coherence, vocabulary, grammar } = result;
+        const criteria = { task, coherence, vocabulary, grammar };
+        return {
+          criteria,
+          ...score(request.unit, criteria),
+          errors: locate(request.text, result.errors.slice(0, 12)),
+          corrected: result.corrected.trim(),
         };
       });
     },

@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 /// ميزات الذكاء الاصطناعي (نفس الأسماء في `functions/src/limits.ts`).
-enum AiFeature { sentence, pronunciation, conversation }
+enum AiFeature { sentence, pronunciation, conversation, writing }
 
 enum AiProblem {
   /// الميزة مطفية من الخادم (`config/ai`).
@@ -71,6 +71,29 @@ class AiCorrection {
   final int remaining;
 }
 
+/// معايير تقييم الكتابة، بأسماء الخادم.
+enum WritingCriterion { task, coherence, vocabulary, grammar }
+
+/// تقييم نص كتابة. النقاط يحسبها الخادم من جدول الامتحان، وتقديرية برك.
+class AiAssessment {
+  const AiAssessment({
+    required this.criteria,
+    required this.points,
+    required this.maxPoints,
+    required this.errors,
+    required this.corrected,
+    required this.remaining,
+  });
+
+  /// التقدير (A–E) والشرح بلغة الطالب.
+  final Map<WritingCriterion, (String grade, String comment)> criteria;
+  final double points;
+  final double maxPoints;
+  final List<AiError> errors;
+  final String corrected;
+  final int remaining;
+}
+
 class AiHeard {
   const AiHeard({required this.text, required this.remaining});
 
@@ -107,6 +130,13 @@ abstract interface class AiBackend {
 
   Future<AiCorrection> correctSentence(
     String sentence, {
+    required String language,
+  });
+
+  /// [unitId]: مهمّة من `WritingCatalog` (موش استمارة)؛ الخادم يعرف المطلوب.
+  Future<AiAssessment> assessWriting({
+    required String unitId,
+    required String text,
     required String language,
   });
 

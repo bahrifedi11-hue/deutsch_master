@@ -4807,6 +4807,372 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'المتجر لا يستجيب الآن. تحقّق من الاتصال.'**
   String get plusNoStore;
+
+  /// No description provided for @writingName.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكتابة'**
+  String get writingName;
+
+  /// No description provided for @writingTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكتابة {level}'**
+  String writingTitle(String level);
+
+  /// No description provided for @writingListIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. اختر أيّ مهمّة تريد.'**
+  String get writingListIntro;
+
+  /// No description provided for @writingPart.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجزء {number}'**
+  String writingPart(int number);
+
+  /// No description provided for @writingKindForm.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمارة'**
+  String get writingKindForm;
+
+  /// No description provided for @writingKindMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'رسالة'**
+  String get writingKindMessage;
+
+  /// No description provided for @writingKindPost.
+  ///
+  /// In ar, this message translates to:
+  /// **'رأي في منتدى'**
+  String get writingKindPost;
+
+  /// No description provided for @writingWordsAbout.
+  ///
+  /// In ar, this message translates to:
+  /// **'حوالي {words}'**
+  String writingWordsAbout(String words);
+
+  /// No description provided for @writingNext.
+  ///
+  /// In ar, this message translates to:
+  /// **'المهمّة التالية: {title}'**
+  String writingNext(String title);
+
+  /// No description provided for @writingAllDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت كل المهام في هذا المستوى'**
+  String get writingAllDone;
+
+  /// No description provided for @writingStepTask.
+  ///
+  /// In ar, this message translates to:
+  /// **'المطلوب'**
+  String get writingStepTask;
+
+  /// No description provided for @writingStepPhrases.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجمل الجاهزة'**
+  String get writingStepPhrases;
+
+  /// No description provided for @writingStepExercises.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمارين موجّهة'**
+  String get writingStepExercises;
+
+  /// No description provided for @writingStepModel.
+  ///
+  /// In ar, this message translates to:
+  /// **'نصّ نموذجي'**
+  String get writingStepModel;
+
+  /// No description provided for @writingStepWrite.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب نصّك'**
+  String get writingStepWrite;
+
+  /// No description provided for @writingFillForm.
+  ///
+  /// In ar, this message translates to:
+  /// **'املأ الاستمارة'**
+  String get writingFillForm;
+
+  /// No description provided for @writingPhrasesOpening.
+  ///
+  /// In ar, this message translates to:
+  /// **'للبداية'**
+  String get writingPhrasesOpening;
+
+  /// No description provided for @writingPhrasesBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'للمضمون والرأي'**
+  String get writingPhrasesBody;
+
+  /// No description provided for @writingPhrasesClosing.
+  ///
+  /// In ar, this message translates to:
+  /// **'للنهاية'**
+  String get writingPhrasesClosing;
+
+  /// No description provided for @writingPhrasesForm.
+  ///
+  /// In ar, this message translates to:
+  /// **'كلمات الاستمارة'**
+  String get writingPhrasesForm;
+
+  /// No description provided for @writingToPhrases.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى الجمل الجاهزة'**
+  String get writingToPhrases;
+
+  /// No description provided for @writingToExercises.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى التمارين'**
+  String get writingToExercises;
+
+  /// No description provided for @writingToModel.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى النصّ النموذجي'**
+  String get writingToModel;
+
+  /// No description provided for @writingToWrite.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ الكتابة'**
+  String get writingToWrite;
+
+  /// No description provided for @writingGapsPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكمل الرسالة: اختر الكلمة الصحيحة لكل فراغ.'**
+  String get writingGapsPrompt;
+
+  /// No description provided for @writingOrderPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'رتّب أجزاء النصّ: اضغط عليها بالترتيب الصحيح.'**
+  String get writingOrderPrompt;
+
+  /// No description provided for @writingOrderReset.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد الترتيب من البداية'**
+  String get writingOrderReset;
+
+  /// No description provided for @writingOrderRight.
+  ///
+  /// In ar, this message translates to:
+  /// **'الترتيب صحيح.'**
+  String get writingOrderRight;
+
+  /// No description provided for @writingOrderWrong.
+  ///
+  /// In ar, this message translates to:
+  /// **'الترتيب غير صحيح. هذا هو الترتيب الصحيح:'**
+  String get writingOrderWrong;
+
+  /// No description provided for @writingModelHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا مثال واحد من أمثلة كثيرة. انتبه إلى التحية والروابط والختام.'**
+  String get writingModelHint;
+
+  /// No description provided for @writingEditorHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب هنا…'**
+  String get writingEditorHint;
+
+  /// No description provided for @writingTooShort.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتب {words} على الأقل. النصّ الأقصر من نصف المطلوب يأخذ صفراً في الامتحان.'**
+  String writingTooShort(String words);
+
+  /// No description provided for @writingTimerStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ الوقت ({minutes})'**
+  String writingTimerStart(String minutes);
+
+  /// No description provided for @writingTimerLeft.
+  ///
+  /// In ar, this message translates to:
+  /// **'الوقت المتبقّي'**
+  String get writingTimerLeft;
+
+  /// No description provided for @writingTimerDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'انتهى الوقت. يمكنك أن تكمل نصّك.'**
+  String get writingTimerDone;
+
+  /// No description provided for @writingChecklist.
+  ///
+  /// In ar, this message translates to:
+  /// **'قائمة التثبّت'**
+  String get writingChecklist;
+
+  /// No description provided for @writingCheckPoint.
+  ///
+  /// In ar, this message translates to:
+  /// **'كتبت عن هذه النقطة: {point}'**
+  String writingCheckPoint(String point);
+
+  /// No description provided for @writingDraftSaved.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُحفظ نصّك وحده.'**
+  String get writingDraftSaved;
+
+  /// No description provided for @writingFinish.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنهيت الكتابة'**
+  String get writingFinish;
+
+  /// No description provided for @writingFinished.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! أكملت مهمّة «{title}».'**
+  String writingFinished(String title);
+
+  /// No description provided for @writingYourText.
+  ///
+  /// In ar, this message translates to:
+  /// **'نصّك'**
+  String get writingYourText;
+
+  /// No description provided for @writingBackToText.
+  ///
+  /// In ar, this message translates to:
+  /// **'عُد إلى نصّك'**
+  String get writingBackToText;
+
+  /// No description provided for @writingBackToList.
+  ///
+  /// In ar, this message translates to:
+  /// **'العودة إلى المهام'**
+  String get writingBackToList;
+
+  /// No description provided for @writingFormResult.
+  ///
+  /// In ar, this message translates to:
+  /// **'{correct} من {total} صحيحة'**
+  String writingFormResult(int correct, int total);
+
+  /// No description provided for @writingFormRetry.
+  ///
+  /// In ar, this message translates to:
+  /// **'صحّح الخانات الخاطئة'**
+  String get writingFormRetry;
+
+  /// No description provided for @countTasksOblique.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} مهام} =1{مهمة واحدة} =2{مهمتين} few{{count} مهام} many{{count} مهمة} other{{count} مهمة}}'**
+  String countTasksOblique(int count);
+
+  /// No description provided for @aiFeatureWriting.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصحيح نصوص الكتابة'**
+  String get aiFeatureWriting;
+
+  /// No description provided for @aiConsentWriting.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُرسل النصّ الذي كتبته إلى خادمنا، ثم إلى شركة Anthropic (في الولايات المتحدة) لتصحيحه وتقييمه. لا يُرسل اسمك ولا بريدك، فاستعمل في النصّ أسماء خيالية.'**
+  String get aiConsentWriting;
+
+  /// No description provided for @plusBenefitWriting.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصحيح نصوصك في الكتابة وتقييمها'**
+  String get plusBenefitWriting;
+
+  /// No description provided for @writingCriterionTask.
+  ///
+  /// In ar, this message translates to:
+  /// **'إنجاز المهمّة'**
+  String get writingCriterionTask;
+
+  /// No description provided for @writingCriterionCoherence.
+  ///
+  /// In ar, this message translates to:
+  /// **'الترتيب والترابط'**
+  String get writingCriterionCoherence;
+
+  /// No description provided for @writingCriterionVocabulary.
+  ///
+  /// In ar, this message translates to:
+  /// **'المفردات'**
+  String get writingCriterionVocabulary;
+
+  /// No description provided for @writingCriterionGrammar.
+  ///
+  /// In ar, this message translates to:
+  /// **'القواعد'**
+  String get writingCriterionGrammar;
+
+  /// No description provided for @writingAssess.
+  ///
+  /// In ar, this message translates to:
+  /// **'صحّح نصّي'**
+  String get writingAssess;
+
+  /// No description provided for @writingAssessHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصحيح بالذكاء الاصطناعي بأربعة معايير: إنجاز المهمّة، والترتيب، والمفردات، والقواعد.'**
+  String get writingAssessHint;
+
+  /// No description provided for @writingAssessWaiting.
+  ///
+  /// In ar, this message translates to:
+  /// **'نقرأ نصّك… قد يستغرق ذلك دقيقة.'**
+  String get writingAssessWaiting;
+
+  /// No description provided for @writingEstimate.
+  ///
+  /// In ar, this message translates to:
+  /// **'نتيجة تقديرية: {points} من {max}'**
+  String writingEstimate(String points, String max);
+
+  /// No description provided for @writingEstimateNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا تقدير للتدريب، وليس نتيجة امتحان.'**
+  String get writingEstimateNote;
+
+  /// No description provided for @writingNoErrors.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم نجد أخطاء في نصّك.'**
+  String get writingNoErrors;
+
+  /// No description provided for @writingErrors.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأخطاء وشرحها'**
+  String get writingErrors;
+
+  /// No description provided for @writingCorrectedText.
+  ///
+  /// In ar, this message translates to:
+  /// **'نصّك بعد التصحيح'**
+  String get writingCorrectedText;
 }
 
 class _AppLocalizationsDelegate

@@ -7,15 +7,30 @@ import '../models/motivation.dart';
 import '../models/placement.dart';
 import '../models/study_plan.dart';
 import '../models/word.dart';
+import '../models/writing.dart';
 import '../services/ai_backend.dart';
 import '../services/auth_service.dart';
 import 'generated/app_localizations.dart';
 
 extension ModelLabels on AppLocalizations {
+  String writingKind(WritingKind kind) => switch (kind) {
+    WritingKind.form => writingKindForm,
+    WritingKind.message => writingKindMessage,
+    WritingKind.post => writingKindPost,
+  };
+
   String aiFeature(AiFeature feature) => switch (feature) {
     AiFeature.sentence => aiFeatureSentence,
     AiFeature.pronunciation => aiFeaturePronunciation,
     AiFeature.conversation => aiFeatureConversation,
+    AiFeature.writing => aiFeatureWriting,
+  };
+
+  String writingCriterion(WritingCriterion criterion) => switch (criterion) {
+    WritingCriterion.task => writingCriterionTask,
+    WritingCriterion.coherence => writingCriterionCoherence,
+    WritingCriterion.vocabulary => writingCriterionVocabulary,
+    WritingCriterion.grammar => writingCriterionGrammar,
   };
 
   /// شنوّة يخرج من الهاتف ولوين، قبل الموافقة.
@@ -23,6 +38,7 @@ extension ModelLabels on AppLocalizations {
     AiFeature.sentence => aiConsentSentence,
     AiFeature.pronunciation => aiConsentPronunciation,
     AiFeature.conversation => aiConsentConversation,
+    AiFeature.writing => aiConsentWriting,
   };
 
   String aiProblem(AiProblem problem) => switch (problem) {

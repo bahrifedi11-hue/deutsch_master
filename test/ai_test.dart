@@ -9,9 +9,12 @@ import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/conversation.dart';
+import 'package:deutsch_master/models/motivation.dart';
+import 'package:deutsch_master/models/writing.dart';
 import 'package:deutsch_master/screens/ai/ai_correction_screen.dart';
 import 'package:deutsch_master/screens/ai/ai_partner_screen.dart';
 import 'package:deutsch_master/screens/ai/ai_tiles.dart';
+import 'package:deutsch_master/screens/writing/writing_screen.dart';
 import 'package:deutsch_master/services/ai_backend.dart';
 import 'package:deutsch_master/services/auth_service.dart';
 import 'package:deutsch_master/services/functions_ai.dart';
@@ -28,6 +31,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'helpers.dart';
+import 'support/writing_tasks.dart';
 
 const _user = AuthUser(uid: 'u1', email: 'a@example.com', emailVerified: true);
 
@@ -67,6 +71,33 @@ class FakeAi implements AiBackend {
           start: sentence.indexOf('gehen'),
         ),
       ],
+      remaining: --remaining,
+    );
+  }
+
+  @override
+  Future<AiAssessment> assessWriting({
+    required String unitId,
+    required String text,
+    required String language,
+  }) async {
+    _call('assess:$unitId:$language:$text');
+    return AiAssessment(
+      criteria: {
+        for (final c in WritingCriterion.values)
+          c: (c == WritingCriterion.grammar ? 'C' : 'A', 'Gut: ${c.name}'),
+      },
+      points: 31.5,
+      maxPoints: 40,
+      errors: [
+        AiError(
+          wrong: 'gehen',
+          right: 'gehe',
+          explanation: 'ich → -e',
+          start: text.indexOf('gehen'),
+        ),
+      ],
+      corrected: text.replaceFirst('gehen', 'gehe'),
       remaining: --remaining,
     );
   }
@@ -164,7 +195,7 @@ void main() {
 
   test('المفتاح مطفي في النسخة اللي تتنشر', () {
     expect(AppFeatures.ai, isFalse);
-    expect(shipped, {AiFeature.sentence});
+    expect(shipped, {AiFeature.sentence, AiFeature.writing});
   });
 
   testWidgets('نبداو بالتصحيح وحدو: لا شريك ولا نطق', (tester) async {
@@ -226,6 +257,7 @@ void main() {
     final source = File('functions/src/validate.ts').readAsStringSync();
     expect(source, contains('maxText = ${AiBackend.maxText};'));
     expect(source, contains('maxHistory = ${AiBackend.maxHistory};'));
+    expect(source, contains('maxWriting = $writingMaxText;'));
     expect(
       source.replaceAll('_', ''),
       contains('maxAudioMs = ${AiBackend.maxRecording.inMilliseconds};'),
@@ -242,6 +274,40 @@ void main() {
     expect(d.getUint32(24, Endian.little), 16000);
     // 15 ثانية كاملة تدخل في حدّ الخادم (500 KB).
     expect(44 + AiBackend.maxRecording.inSeconds * 32000, lessThan(500000));
+  });
+
+  test('مهام الكتابة في الخادم هي مهام التطبيق', () {
+    expect(
+      File('functions/src/writing_tasks.ts')
+          .readAsStringSync()
+          .replaceAll('\r\n', '\n'),
+      writingTasksSource(),
+      reason: 'flutter test tool/writing_tasks_test.dart',
+    );
+  });
+
+  test('تقييم الكتابة: ناقص ما يتعرضش', () {
+    Map<String, Object?> json() => {
+      'criteria': {
+        for (final c in WritingCriterion.values)
+          c.name: {'grade': 'B', 'comment': 'x'},
+      },
+      'points': 30,
+      'maxPoints': 40,
+      'corrected': 'a',
+      'remaining': 2,
+    };
+    final a = assessmentFromJson(json());
+    expect(a.points, 30);
+    expect(a.criteria[WritingCriterion.grammar], ('B', 'x'));
+    expect(a.errors, isEmpty);
+    for (final broken in [
+      json()..remove('points'),
+      json()..['maxPoints'] = 0,
+      json()..['criteria'] = {'task': 'A'},
+    ]) {
+      expect(() => assessmentFromJson(broken), throwsA(isA<AiFailure>()));
+    }
   });
 
   test('أسباب الرفض من الخادم', () {
@@ -388,6 +454,59 @@ void main() {
       nav.pop();
       await tester.pumpAndSettle();
 
+      // الكتابة: الموافقة وحدها، ومن بعد التقييم في آخر المهمّة.
+      final part = c.writingParts('B1').first;
+      final unit = part.units.first;
+      final text = 'Hallo Lena, ich gehen. ${'Wort ' * 60}'.trim();
+      WritingScreen.open(nav.context, part, unit).ignore();
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('writing-step-write')));
+      await tester.pumpAndSettle();
+      final field = find.byKey(const ValueKey('writing-text'));
+      await tester.ensureVisible(field);
+      await tester.enterText(field, text);
+      await tester.pump();
+      await tester.tap(find.byKey(const ValueKey('writing-finish')));
+      await tester.pumpAndSettle();
+      Future<void> show(Finder f) async {
+        await tester.ensureVisible(f);
+        await tester.pumpAndSettle();
+      }
+
+      expect(find.byKey(const ValueKey('writing-assess')), findsNothing);
+      await show(find.byKey(const ValueKey('ai-agree')));
+      check('writing consent');
+      await tapVisible(tester, find.byKey(const ValueKey('ai-agree')));
+      expect(backend.calls.last, isNot(startsWith('assess')));
+      backend.failWith = AiProblem.offline;
+      final assess = find.byKey(const ValueKey('writing-assess'));
+      await show(assess);
+      await tapVisible(tester, assess);
+      expect(find.byKey(const ValueKey('ai-problem-offline')), findsOneWidget);
+      backend.failWith = null;
+      await tapVisible(tester, assess);
+      expect(backend.calls.last, 'assess:${unit.id}:${language.code}:$text');
+      await show(find.byKey(const ValueKey('writing-points')));
+      expect(find.text(l10n.writingEstimate('31.5', '40')), findsOneWidget);
+      check('writing points');
+      await show(find.byKey(const ValueKey('writing-corrected')));
+      check('writing corrected');
+      await show(find.text(l10n.aiReport));
+      check('writing end');
+      // هبّط وطلّع: النتيجة تقعد.
+      await show(find.byKey(const ValueKey('writing-back-to-list')));
+      expect(find.byKey(const ValueKey('writing-points')), findsOneWidget);
+      await tapVisible(tester, find.text(l10n.aiReport));
+      await tapVisible(tester, find.byKey(const ValueKey('ai-report-send')));
+      expect(backend.calls.last, startsWith('report:writing:A: Gut: task'));
+      expect(backend.calls.last, isNot(contains('Wort')));
+      await tester.pump(const Duration(seconds: 5));
+      await tester.pumpAndSettle();
+      nav.pop();
+      await tester.pumpAndSettle();
+      // الـXP متاع الكتابة نفسها، موش متاع التصحيح.
+      expect(c.xpToday, Xp.writing);
+
       // الشريك: العمر إجباري.
       AiPartnerScreen.open(nav.context, 'B1').ignore();
       await tester.pumpAndSettle();
@@ -425,7 +544,7 @@ void main() {
       expect(find.text('Noch etwas'), findsOneWidget);
       nav.pop();
       await tester.pumpAndSettle();
-      expect(c.xpToday, 0);
+      expect(c.xpToday, Xp.writing);
     });
   }
 

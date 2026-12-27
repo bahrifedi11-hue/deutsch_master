@@ -3124,4 +3124,224 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get plusNoStore =>
       'The store isn’t responding right now. Check your connection.';
+
+  @override
+  String get writingName => 'Writing';
+
+  @override
+  String writingTitle(String level) {
+    return 'Writing $level';
+  }
+
+  @override
+  String get writingListIntro =>
+      'Practice in the Goethe format. Each task has useful phrases, exercises and a model text, then you write your own. Pick any task you like.';
+
+  @override
+  String writingPart(int number) {
+    return 'Part $number';
+  }
+
+  @override
+  String get writingKindForm => 'Form';
+
+  @override
+  String get writingKindMessage => 'Message';
+
+  @override
+  String get writingKindPost => 'Forum post';
+
+  @override
+  String writingWordsAbout(String words) {
+    return 'About $words';
+  }
+
+  @override
+  String writingNext(String title) {
+    return 'Next task: $title';
+  }
+
+  @override
+  String get writingAllDone => 'You have completed all tasks at this level';
+
+  @override
+  String get writingStepTask => 'The task';
+
+  @override
+  String get writingStepPhrases => 'Useful phrases';
+
+  @override
+  String get writingStepExercises => 'Guided exercises';
+
+  @override
+  String get writingStepModel => 'Model text';
+
+  @override
+  String get writingStepWrite => 'Write your text';
+
+  @override
+  String get writingFillForm => 'Fill in the form';
+
+  @override
+  String get writingPhrasesOpening => 'To begin';
+
+  @override
+  String get writingPhrasesBody => 'For content and opinion';
+
+  @override
+  String get writingPhrasesClosing => 'To finish';
+
+  @override
+  String get writingPhrasesForm => 'Words on the form';
+
+  @override
+  String get writingToPhrases => 'To the useful phrases';
+
+  @override
+  String get writingToExercises => 'To the exercises';
+
+  @override
+  String get writingToModel => 'To the model text';
+
+  @override
+  String get writingToWrite => 'Start writing';
+
+  @override
+  String get writingGapsPrompt =>
+      'Complete the message: choose the right word for each gap.';
+
+  @override
+  String get writingOrderPrompt =>
+      'Put the text in order: tap the parts in the right order.';
+
+  @override
+  String get writingOrderReset => 'Start the order again';
+
+  @override
+  String get writingOrderRight => 'The order is correct.';
+
+  @override
+  String get writingOrderWrong =>
+      'The order is not correct. This is the right order:';
+
+  @override
+  String get writingModelHint =>
+      'This is one example of many. Notice the greeting, the linking words and the ending.';
+
+  @override
+  String get writingEditorHint => 'Write here…';
+
+  @override
+  String writingTooShort(String words) {
+    return 'Write at least $words. In the exam a text shorter than half the required length scores zero.';
+  }
+
+  @override
+  String writingTimerStart(String minutes) {
+    return 'Start the timer ($minutes)';
+  }
+
+  @override
+  String get writingTimerLeft => 'Time left';
+
+  @override
+  String get writingTimerDone => 'Time is up. You can still finish your text.';
+
+  @override
+  String get writingChecklist => 'Checklist';
+
+  @override
+  String writingCheckPoint(String point) {
+    return 'I covered this point: $point';
+  }
+
+  @override
+  String get writingDraftSaved => 'Your text is saved automatically.';
+
+  @override
+  String get writingFinish => 'I have finished writing';
+
+  @override
+  String writingFinished(String title) {
+    return 'Well done! You have completed the task “$title”.';
+  }
+
+  @override
+  String get writingYourText => 'Your text';
+
+  @override
+  String get writingBackToText => 'Back to your text';
+
+  @override
+  String get writingBackToList => 'Back to the tasks';
+
+  @override
+  String writingFormResult(int correct, int total) {
+    return '$correct of $total correct';
+  }
+
+  @override
+  String get writingFormRetry => 'Fix the wrong fields';
+
+  @override
+  String countTasksOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tasks',
+      one: '$count task',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get aiFeatureWriting => 'Writing correction';
+
+  @override
+  String get aiConsentWriting =>
+      'The text you wrote is sent to our server, then to the company Anthropic (in the United States) to be corrected and assessed. Your name and email are not sent, so use made-up names in the text.';
+
+  @override
+  String get plusBenefitWriting => 'Correction and assessment of your texts';
+
+  @override
+  String get writingCriterionTask => 'Task fulfilment';
+
+  @override
+  String get writingCriterionCoherence => 'Coherence and order';
+
+  @override
+  String get writingCriterionVocabulary => 'Vocabulary';
+
+  @override
+  String get writingCriterionGrammar => 'Grammar';
+
+  @override
+  String get writingAssess => 'Correct my text';
+
+  @override
+  String get writingAssessHint =>
+      'AI correction on four criteria: task, order, vocabulary and grammar.';
+
+  @override
+  String get writingAssessWaiting =>
+      'Reading your text… this can take a minute.';
+
+  @override
+  String writingEstimate(String points, String max) {
+    return 'Estimated result: $points out of $max';
+  }
+
+  @override
+  String get writingEstimateNote =>
+      'This is an estimate for practice, not an exam result.';
+
+  @override
+  String get writingNoErrors => 'No mistakes found in your text.';
+
+  @override
+  String get writingErrors => 'Mistakes explained';
+
+  @override
+  String get writingCorrectedText => 'Your corrected text';
 }

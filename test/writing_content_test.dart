@@ -114,7 +114,7 @@ void main() {
     for (final u in parts.expand((p) => p.units)) {
       for (final text in [
         u.situation.german,
-        if (u.message case final m?) m,
+        ?u.message,
         if (u.model.isNotEmpty) u.modelText,
         for (final c in u.choices) c.answer,
       ]) {

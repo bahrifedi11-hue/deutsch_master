@@ -5,6 +5,8 @@ import '../../data/course.dart';
 import '../../l10n/l10n.dart';
 import '../../models/challenge.dart';
 import '../../models/conversation.dart';
+import '../../models/writing.dart';
+import '../writing/writing_list_screen.dart';
 import '../../models/exam.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
@@ -210,6 +212,10 @@ class _UnlockedLevel extends StatelessWidget {
           ],
           if (conversationLevels.contains(level.code)) ...[
             _ConversationTile(levelCode: level.code, progress: progress),
+            const SizedBox(height: 12),
+          ],
+          if (writingLevels.contains(level.code)) ...[
+            _WritingTile(levelCode: level.code, progress: progress),
             const SizedBox(height: 12),
           ],
           if (challengeLevels.contains(level.code)) ...[
@@ -540,6 +546,68 @@ class _ConversationTile extends StatelessWidget {
                       : progress.isTranslated(next.id)
                       ? context.l10n.conversationNext(next.title)
                       : context.l10n.inTranslation,
+                  style: textTheme.bodySmall?.copyWith(
+                    color: AppColors.rewardOnDark,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const Icon(Icons.chevron_right),
+        ],
+      ),
+    );
+  }
+}
+
+class _WritingTile extends StatelessWidget {
+  const _WritingTile({required this.levelCode, required this.progress});
+
+  final String levelCode;
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final textTheme = Theme.of(context).textTheme;
+    final units = [
+      for (final p in progress.writingParts(levelCode)) ...p.units,
+    ];
+    final next = units.where((u) => !progress.isWritingDone(u)).firstOrNull;
+    return AppCard(
+      key: ValueKey('writing-$levelCode'),
+      tone: CardTone.dark,
+      onTap: () => WritingListScreen.open(context, levelCode),
+      child: Row(
+        children: [
+          const IconBubble(icon: Icons.edit_outlined),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  l10n.writingName,
+                  style: textTheme.titleMedium?.copyWith(
+                    color: AppColors.onDark,
+                  ),
+                ),
+                Text(
+                  l10n.conversationDoneOf(
+                    progress.writingDone(levelCode),
+                    l10n.countTasksOblique(units.length),
+                  ),
+                  style: textTheme.bodyMedium?.copyWith(
+                    color: AppColors.onDark,
+                  ),
+                ),
+                Text(
+                  next == null
+                      ? l10n.writingAllDone
+                      : progress.isTranslated(next.id)
+                      ? l10n.writingNext(next.title)
+                      : l10n.inTranslation,
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.rewardOnDark,
                     fontWeight: FontWeight.w700,

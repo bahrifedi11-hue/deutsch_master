@@ -3169,4 +3169,224 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get plusNoStore => 'المتجر لا يستجيب الآن. تحقّق من الاتصال.';
+
+  @override
+  String get writingName => 'الكتابة';
+
+  @override
+  String writingTitle(String level) {
+    return 'الكتابة $level';
+  }
+
+  @override
+  String get writingListIntro =>
+      'تدريب بصيغة امتحان Goethe. لكل مهمّة جمل جاهزة وتمارين ونصّ نموذجي، ثم تكتب نصّك. اختر أيّ مهمّة تريد.';
+
+  @override
+  String writingPart(int number) {
+    return 'الجزء $number';
+  }
+
+  @override
+  String get writingKindForm => 'استمارة';
+
+  @override
+  String get writingKindMessage => 'رسالة';
+
+  @override
+  String get writingKindPost => 'رأي في منتدى';
+
+  @override
+  String writingWordsAbout(String words) {
+    return 'حوالي $words';
+  }
+
+  @override
+  String writingNext(String title) {
+    return 'المهمّة التالية: $title';
+  }
+
+  @override
+  String get writingAllDone => 'أكملت كل المهام في هذا المستوى';
+
+  @override
+  String get writingStepTask => 'المطلوب';
+
+  @override
+  String get writingStepPhrases => 'الجمل الجاهزة';
+
+  @override
+  String get writingStepExercises => 'تمارين موجّهة';
+
+  @override
+  String get writingStepModel => 'نصّ نموذجي';
+
+  @override
+  String get writingStepWrite => 'اكتب نصّك';
+
+  @override
+  String get writingFillForm => 'املأ الاستمارة';
+
+  @override
+  String get writingPhrasesOpening => 'للبداية';
+
+  @override
+  String get writingPhrasesBody => 'للمضمون والرأي';
+
+  @override
+  String get writingPhrasesClosing => 'للنهاية';
+
+  @override
+  String get writingPhrasesForm => 'كلمات الاستمارة';
+
+  @override
+  String get writingToPhrases => 'إلى الجمل الجاهزة';
+
+  @override
+  String get writingToExercises => 'إلى التمارين';
+
+  @override
+  String get writingToModel => 'إلى النصّ النموذجي';
+
+  @override
+  String get writingToWrite => 'ابدأ الكتابة';
+
+  @override
+  String get writingGapsPrompt => 'أكمل الرسالة: اختر الكلمة الصحيحة لكل فراغ.';
+
+  @override
+  String get writingOrderPrompt =>
+      'رتّب أجزاء النصّ: اضغط عليها بالترتيب الصحيح.';
+
+  @override
+  String get writingOrderReset => 'أعد الترتيب من البداية';
+
+  @override
+  String get writingOrderRight => 'الترتيب صحيح.';
+
+  @override
+  String get writingOrderWrong => 'الترتيب غير صحيح. هذا هو الترتيب الصحيح:';
+
+  @override
+  String get writingModelHint =>
+      'هذا مثال واحد من أمثلة كثيرة. انتبه إلى التحية والروابط والختام.';
+
+  @override
+  String get writingEditorHint => 'اكتب هنا…';
+
+  @override
+  String writingTooShort(String words) {
+    return 'اكتب $words على الأقل. النصّ الأقصر من نصف المطلوب يأخذ صفراً في الامتحان.';
+  }
+
+  @override
+  String writingTimerStart(String minutes) {
+    return 'ابدأ الوقت ($minutes)';
+  }
+
+  @override
+  String get writingTimerLeft => 'الوقت المتبقّي';
+
+  @override
+  String get writingTimerDone => 'انتهى الوقت. يمكنك أن تكمل نصّك.';
+
+  @override
+  String get writingChecklist => 'قائمة التثبّت';
+
+  @override
+  String writingCheckPoint(String point) {
+    return 'كتبت عن هذه النقطة: $point';
+  }
+
+  @override
+  String get writingDraftSaved => 'يُحفظ نصّك وحده.';
+
+  @override
+  String get writingFinish => 'أنهيت الكتابة';
+
+  @override
+  String writingFinished(String title) {
+    return 'أحسنت! أكملت مهمّة «$title».';
+  }
+
+  @override
+  String get writingYourText => 'نصّك';
+
+  @override
+  String get writingBackToText => 'عُد إلى نصّك';
+
+  @override
+  String get writingBackToList => 'العودة إلى المهام';
+
+  @override
+  String writingFormResult(int correct, int total) {
+    return '$correct من $total صحيحة';
+  }
+
+  @override
+  String get writingFormRetry => 'صحّح الخانات الخاطئة';
+
+  @override
+  String countTasksOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مهمة',
+      many: '$count مهمة',
+      few: '$count مهام',
+      two: 'مهمتين',
+      one: 'مهمة واحدة',
+      zero: '$count مهام',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get aiFeatureWriting => 'تصحيح نصوص الكتابة';
+
+  @override
+  String get aiConsentWriting =>
+      'يُرسل النصّ الذي كتبته إلى خادمنا، ثم إلى شركة Anthropic (في الولايات المتحدة) لتصحيحه وتقييمه. لا يُرسل اسمك ولا بريدك، فاستعمل في النصّ أسماء خيالية.';
+
+  @override
+  String get plusBenefitWriting => 'تصحيح نصوصك في الكتابة وتقييمها';
+
+  @override
+  String get writingCriterionTask => 'إنجاز المهمّة';
+
+  @override
+  String get writingCriterionCoherence => 'الترتيب والترابط';
+
+  @override
+  String get writingCriterionVocabulary => 'المفردات';
+
+  @override
+  String get writingCriterionGrammar => 'القواعد';
+
+  @override
+  String get writingAssess => 'صحّح نصّي';
+
+  @override
+  String get writingAssessHint =>
+      'تصحيح بالذكاء الاصطناعي بأربعة معايير: إنجاز المهمّة، والترتيب، والمفردات، والقواعد.';
+
+  @override
+  String get writingAssessWaiting => 'نقرأ نصّك… قد يستغرق ذلك دقيقة.';
+
+  @override
+  String writingEstimate(String points, String max) {
+    return 'نتيجة تقديرية: $points من $max';
+  }
+
+  @override
+  String get writingEstimateNote => 'هذا تقدير للتدريب، وليس نتيجة امتحان.';
+
+  @override
+  String get writingNoErrors => 'لم نجد أخطاء في نصّك.';
+
+  @override
+  String get writingErrors => 'الأخطاء وشرحها';
+
+  @override
+  String get writingCorrectedText => 'نصّك بعد التصحيح';
 }

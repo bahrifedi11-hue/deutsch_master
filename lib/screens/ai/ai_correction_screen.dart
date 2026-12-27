@@ -9,6 +9,7 @@ import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
+import 'ai_errors.dart';
 import 'ai_gate.dart';
 
 /// الطالب يكتب جملة، والخادم يصحّحها ويفسّر الأغلاط بلغة الشرح. ما
@@ -158,7 +159,7 @@ class _Result extends StatelessWidget {
             children: [
               if (!result.correct) ...[
                 Text(l10n.aiYourSentence, style: textTheme.bodySmall),
-                _Marked(sentence: sentence, errors: result.errors),
+                AiMarkedText(sentence: sentence, errors: result.errors),
                 const SizedBox(height: 10),
               ],
               Text(l10n.aiCorrected, style: textTheme.bodySmall),
@@ -181,34 +182,7 @@ class _Result extends StatelessWidget {
         ),
         for (final e in result.errors) ...[
           const SizedBox(height: 10),
-          AppCard(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                GermanText.rich(
-                  TextSpan(
-                    children: [
-                      TextSpan(
-                        text: e.wrong,
-                        style: const TextStyle(
-                          color: AppColors.wrong,
-                          decoration: TextDecoration.lineThrough,
-                        ),
-                      ),
-                      const TextSpan(text: ' → '),
-                      TextSpan(
-                        text: e.right,
-                        style: const TextStyle(color: AppColors.correct),
-                      ),
-                    ],
-                  ),
-                  style: textTheme.titleMedium,
-                ),
-                const SizedBox(height: 4),
-                Text(e.explanation, style: textTheme.bodyMedium),
-              ],
-            ),
-          ),
+          AiErrorCard(error: e),
         ],
         AiReportButton(
           ai: ai,
@@ -219,46 +193,6 @@ class _Result extends StatelessWidget {
           ].join(' | '),
         ),
       ],
-    );
-  }
-}
-
-/// جملة الطالب، والأغلاط بالأحمر في بلاصتها.
-class _Marked extends StatelessWidget {
-  const _Marked({required this.sentence, required this.errors});
-
-  final String sentence;
-  final List<AiError> errors;
-
-  @override
-  Widget build(BuildContext context) {
-    final spans = <TextSpan>[];
-    var at = 0;
-    final placed = [
-      for (final e in errors)
-        if (e.start >= 0 && e.start + e.wrong.length <= sentence.length) e,
-    ]..sort((a, b) => a.start.compareTo(b.start));
-    for (final e in placed) {
-      if (e.start < at) continue;
-      spans
-        ..add(TextSpan(text: sentence.substring(at, e.start)))
-        ..add(
-          TextSpan(
-            text: e.wrong,
-            style: const TextStyle(
-              color: AppColors.wrong,
-              fontWeight: FontWeight.w700,
-              decoration: TextDecoration.underline,
-              decorationColor: AppColors.wrong,
-            ),
-          ),
-        );
-      at = e.start + e.wrong.length;
-    }
-    spans.add(TextSpan(text: sentence.substring(at)));
-    return GermanText.rich(
-      TextSpan(children: spans),
-      style: Theme.of(context).textTheme.titleMedium,
     );
   }
 }

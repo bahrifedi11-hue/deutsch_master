@@ -13,6 +13,7 @@ import 'package:deutsch_master/models/conversation.dart';
 import 'package:deutsch_master/models/day.dart';
 import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/models/placement.dart';
+import 'package:deutsch_master/models/writing.dart';
 import 'package:deutsch_master/screens/ai/ai_correction_screen.dart';
 import 'package:deutsch_master/screens/ai/ai_partner_screen.dart';
 import 'package:deutsch_master/screens/battle/battle_screen.dart';
@@ -31,6 +32,8 @@ import 'package:deutsch_master/screens/reading/reading_screen.dart';
 import 'package:deutsch_master/screens/subscription/paywall_screen.dart';
 import 'package:deutsch_master/screens/vocabulary/review_screen.dart';
 import 'package:deutsch_master/screens/vocabulary/vocabulary_screen.dart';
+import 'package:deutsch_master/screens/writing/writing_list_screen.dart';
+import 'package:deutsch_master/screens/writing/writing_screen.dart';
 import 'package:deutsch_master/services/ai_backend.dart';
 import 'package:deutsch_master/services/auth_service.dart';
 import 'package:deutsch_master/services/speaker.dart';
@@ -88,6 +91,21 @@ final _doors = <String, (List<String>?, _Open)>{
       ProgressScope.of(c).conversations.first,
       l.code,
     ),
+  ),
+  'مهام الكتابة': (writingLevels, (c, l) => WritingListScreen.open(c, l.code)),
+  'مهمّة كتابة': (
+    writingLevels,
+    (c, l) {
+      final part = ProgressScope.of(c).writingParts(l.code).last;
+      return WritingScreen.open(c, part, part.units.first);
+    },
+  ),
+  'المهمّة التالية': (
+    writingLevels,
+    (c, l) async {
+      final part = ProgressScope.of(c).writingParts(l.code).first;
+      WritingScreen.replaceWith(c, part, part.units.last);
+    },
   ),
   'تحدّي ضدّ الوقت': (
     challengeLevels,
@@ -168,6 +186,7 @@ void main() {
     // المحادثة والتحدّي والمعارك ما فيهمش A0.
     expect(conversationLevels, isNot(contains('A0')));
     expect(challengeLevels, isNot(contains('A0')));
+    expect(writingLevels, isNot(contains('A0')));
     expect(ExamCatalog.all.map((e) => e.levelCode), isNot(contains('A0')));
   });
 
@@ -176,7 +195,8 @@ void main() {
       r'static (?:Future<void>|void) (?:open\w*|replaceWith)\(([^)]*)\)',
     );
     final content = RegExp(
-      r'\b(Lesson|Exam|LevelDefinition|ReadingPassage|ConversationTopic) \w+'
+      r'\b(Lesson|Exam|LevelDefinition|ReadingPassage|ConversationTopic|'
+      r'WritingPart|WritingUnit) \w+'
       r'|String (levelCode|level|battleId)\b',
     );
     var found = 0;
@@ -194,7 +214,7 @@ void main() {
         );
       }
     }
-    expect(found, greaterThanOrEqualTo(15));
+    expect(found, greaterThanOrEqualTo(18));
   });
 
   for (final level in Course.levels.skip(1)) {

@@ -39,7 +39,7 @@ test("من الطلب للجواب", async () => {
   const token = await signUp("b@example.com", true);
   assert.equal((await call("correctSentence", data, token)).reason, "off");
   await getFirestore().doc("config/ai").set({
-    sentence: { enabled: true, perDay: 2 }, conversation: { enabled: true },
+    sentence: { enabled: true, perDay: 2 }, conversation: { enabled: true }, writing: { enabled: true },
   });
   const r = await call("correctSentence", data, token);
   assert.deepEqual([r.corrected, r.remaining], ["Ich gehe nach Hause.", 1]);
@@ -49,6 +49,10 @@ test("من الطلب للجواب", async () => {
     scenario: "conv-family", level: "A1", message: "Hallo", history: [], language: "ar", adult: true,
   }, token);
   assert.match(turn.reply, /Guten Tag/);
+  const text = await call("correctWriting", {
+    unit: "schreiben-a2-1-01", text: "Hallo Tim, ich gehen heute nicht in den Kurs. Bis morgen!", language: "ar",
+  }, token);
+  assert.deepEqual([text.points, text.maxPoints, text.errors[0].start], [9, 10, 15]);
   assert.equal((await call("checkPronunciation", { audio: "x" }, token)).reason, "invalid");
   assert.deepEqual(await call("reportReply", { feature: "conversation", text: "x" }, token), { ok: true });
 });

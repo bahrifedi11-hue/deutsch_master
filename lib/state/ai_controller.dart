@@ -104,6 +104,17 @@ class AiController extends ChangeNotifier {
         return r;
       });
 
+  Future<AiAssessment> assess(String unitId, String text, String language) =>
+      _use(AiFeature.writing, () async {
+        final r = await _backend.assessWriting(
+          unitId: unitId,
+          text: text,
+          language: language,
+        );
+        _left(AiFeature.writing, r.remaining);
+        return r;
+      });
+
   Future<String> heard(Uint8List wav) =>
       _use(AiFeature.pronunciation, () async {
         final r = await _backend.checkPronunciation(wav);

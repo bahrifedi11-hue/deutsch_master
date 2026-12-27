@@ -1,11 +1,14 @@
 import { HttpsError } from "firebase-functions/https";
 import { type Feature, features } from "./limits.js";
 import { type Level, levels, scenarios } from "./scenarios.js";
+import { writingTasks } from "./writing_tasks.js";
 
 // التثبّت من الشكل والطول قبل أيّ تكلفة. الغلطة ما فيهاش نص الطالب.
 
 export const maxText = 300;
 export const maxHistory = 10;
+/** نفسو `writingMaxText` في التطبيق. */
+export const maxWriting = 4000;
 const maxPartnerText = 1000;
 export const maxAudioBytes = 500_000;
 export const maxAudioMs = 15_000;
@@ -36,6 +39,13 @@ export interface ConversationRequest {
 export interface Recording {
   wav: Buffer;
   ms: number;
+}
+
+export interface WritingRequest {
+  unit: string;
+  text: string;
+  words: number;
+  language: Language;
 }
 
 const invalid = (field: string): never => {
@@ -89,6 +99,29 @@ export function conversationRequest(data: unknown): ConversationRequest {
       };
     }),
   };
+}
+
+/** نفس `countWords` في التطبيق: كل مجموعة فيها حرف ولا رقم. */
+export const countWords = (text: string): number =>
+  text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+
+/**
+ * نص الكتابة: السطور تقعد (الترتيب من المعايير). أقصر من نصف المطلوب يترفض
+ * قبل التكلفة: في الامتحان ياخو صفر، والتطبيق ما يبعثوش أصلاً.
+ */
+export function writingRequest(data: unknown): WritingRequest {
+  const d = object(data);
+  const unit = oneOf(d["unit"], Object.keys(writingTasks), "unit");
+  const raw = d["text"];
+  if (typeof raw !== "string" || raw.length > maxWriting) return invalid("text");
+  const clean = raw
+    .replace(/\r\n?/g, "\n")
+    .replace(/[^\P{Cc}\n]+/gu, " ")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+  const words = countWords(clean);
+  if (words < writingTasks[unit]!.requiredWords) return invalid("text");
+  return { unit, text: clean, words, language: oneOf(d["language"], languages, "language") };
 }
 
 export function reportRequest(data: unknown): { feature: Feature; text: string } {
