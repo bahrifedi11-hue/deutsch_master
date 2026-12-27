@@ -301,12 +301,17 @@ class _ReadingScreenState extends State<ReadingScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: GermanText(passage.title)),
-      body: switch (_step) {
-        _Step.read => _buildRead(context),
-        _Step.quiz => _buildQuiz(context),
-        _Step.aloud => _buildAloud(context),
-        _Step.result => _buildResult(context),
-      },
+      // مفتاح لكل مرحلة (ولنتيجة القراءة بالصوت): كل وحدة تبدا من فوق، موش
+      // من بلاصة السكرول متاع اللي قبلها.
+      body: KeyedSubtree(
+        key: ValueKey((_step, _aloud != null)),
+        child: switch (_step) {
+          _Step.read => _buildRead(context),
+          _Step.quiz => _buildQuiz(context),
+          _Step.aloud => _buildAloud(context),
+          _Step.result => _buildResult(context),
+        },
+      ),
     );
   }
 

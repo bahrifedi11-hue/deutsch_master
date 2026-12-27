@@ -439,6 +439,40 @@ void main() {
     });
   });
 
+  testWidgets('كل مرحلة تبدا من فوق، حتى كي اللي قبلها توفات من تحت', (
+    tester,
+  ) async {
+    useFakeRecognizer(text: passage.text);
+    await pumpReading(tester, passage);
+    tester.view.physicalSize = const Size(1080, 1200);
+    await tester.pumpAndSettle();
+    ScrollPosition position() => tester
+        .state<ScrollableState>(find.byType(Scrollable).hitTestable().last)
+        .position;
+    Future<void> toEnd() async {
+      expect(position().maxScrollExtent, greaterThan(0));
+      position().jumpTo(position().maxScrollExtent);
+      await tester.pumpAndSettle();
+    }
+
+    await toEnd();
+    await tester.tap(find.byKey(const ValueKey('reading-to-quiz')));
+    await tester.pumpAndSettle();
+    expect(position().pixels, 0, reason: 'الأسئلة');
+    position().jumpTo(position().maxScrollExtent);
+    await tester.pumpAndSettle();
+    await answerQuiz(tester, passage, wrong: 0);
+    await toEnd();
+    await tester.tap(find.byKey(const ValueKey('reading-to-aloud')));
+    await tester.pumpAndSettle();
+    expect(position().pixels, 0, reason: 'القراءة بالصوت');
+    await toEnd();
+    await tester.tap(find.byKey(const ValueKey('reading-start')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('reading-aloud-result')), findsOneWidget);
+    expect(position().pixels, 0, reason: 'نتيجة القراءة');
+  });
+
   testWidgets('بطاقة القراءة في «تعلّم» تفتح قائمة النصوص', (tester) async {
     await pumpApp(tester);
     await tester.tap(find.text('تعلّم'));

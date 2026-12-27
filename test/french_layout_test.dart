@@ -83,7 +83,37 @@ void main() {
     await loader.load();
   });
 
-  for (final (width, scale) in [(320.0, 1.0), (360.0, 1.0), (360.0, 1.3)]) {
+  // 412: عرض أغلب الهواتف الجديدة، والشارات فيه عمودين.
+  for (final (width, scale) in [
+    (320.0, 1.0),
+    (360.0, 1.0),
+    (360.0, 1.3),
+    (412.0, 1.0),
+    (412.0, 1.3),
+  ]) {
+    testWidgets('العربية: حتى نص ما يتقصّ: عرض $width، خط ×$scale', (
+      tester,
+    ) async {
+      await pumpFrench(
+        tester,
+        width: width,
+        textScale: scale,
+        language: AppLanguage.arabic,
+      );
+      for (final tab in [
+        arL10n.navHome,
+        arL10n.navLearn,
+        arL10n.navExams,
+        arL10n.navProfile,
+      ]) {
+        await openTab(tester, tab);
+        await forEachScreenful(
+          tester,
+          () => expect(truncated(tester), isEmpty, reason: tab),
+        );
+      }
+    });
+
     testWidgets('حتى نص ما يتقصّ: عرض $width، خط ×$scale', (tester) async {
       await pumpFrench(tester, width: width, textScale: scale);
       for (final tab in [fr.navHome, fr.navLearn, fr.navExams, fr.navProfile]) {

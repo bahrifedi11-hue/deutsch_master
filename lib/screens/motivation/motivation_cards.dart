@@ -170,7 +170,14 @@ class WeeklyReportCard extends StatelessWidget {
                 child: OutlinedButton(
                   key: const ValueKey('weekly-suggestion'),
                   onPressed: () => _suggest(context, weakest),
-                  child: Text(_suggestionLabel(context.l10n, weakest)),
+                  child: Padding(
+                    // الجملة تولّي سطرين على الشاشات الصغار.
+                    padding: const EdgeInsets.symmetric(vertical: 10),
+                    child: Text(
+                      _suggestionLabel(context.l10n, weakest),
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
                 ),
               ),
             ],
@@ -319,56 +326,63 @@ class _BadgeTile extends StatelessWidget {
             )
           : context.l10n.badgeDescription(badge),
       child: Container(
-        height: 48,
+        // تكبر مع النص: ما نقصّوش اسم طويل ولا خط مكبّر.
+        constraints: const BoxConstraints(minHeight: 48),
         decoration: BoxDecoration(
           color: earned ? AppColors.surface : AppColors.lightGray,
           borderRadius: AppRadius.tileAll,
           border: Border.all(color: AppColors.divider),
         ),
         clipBehavior: Clip.antiAlias,
-        child: Row(
-          children: [
-            Container(
-              width: 52,
-              color: bg,
-              alignment: Alignment.center,
-              child: level != null
-                  ? Text(
-                      level,
-                      textDirection: TextDirection.ltr,
-                      style: TextStyle(
-                        color: fg,
-                        fontWeight: FontWeight.w700,
-                        fontSize: 18,
-                      ),
-                    )
-                  : Icon(icon, color: fg, size: 24),
-            ),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Text(
-                context.l10n.badgeTitle(badge),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: TextStyle(
-                  fontWeight: FontWeight.w700,
-                  color: earned
-                      ? AppColors.textPrimary
-                      : AppColors.textSecondary,
+        child: IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Container(
+                width: 52,
+                color: bg,
+                alignment: Alignment.center,
+                child: level != null
+                    ? Text(
+                        level,
+                        textDirection: TextDirection.ltr,
+                        style: TextStyle(
+                          color: fg,
+                          fontWeight: FontWeight.w700,
+                          fontSize: 18,
+                        ),
+                      )
+                    : Icon(icon, color: fg, size: 24),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Container(
+                  alignment: AlignmentDirectional.centerStart,
+                  padding: const EdgeInsets.symmetric(vertical: 4),
+                  child: Text(
+                    context.l10n.badgeTitle(badge),
+                    style: TextStyle(
+                      height: 1.15,
+                      fontWeight: FontWeight.w700,
+                      color: earned
+                          ? AppColors.textPrimary
+                          : AppColors.textSecondary,
+                    ),
+                  ),
                 ),
               ),
-            ),
-            if (!earned)
-              Padding(
-                padding: const EdgeInsetsDirectional.only(end: 10),
-                child: Icon(
-                  Icons.lock_outline,
-                  size: 20,
-                  color: AppColors.locked,
-                  semanticLabel: context.l10n.locked,
+              if (!earned)
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(end: 10),
+                  child: Icon(
+                    Icons.lock_outline,
+                    size: 20,
+                    color: AppColors.locked,
+                    semanticLabel: context.l10n.locked,
+                  ),
                 ),
-              ),
-          ],
+            ],
+          ),
         ),
       ),
     );
