@@ -1,8 +1,13 @@
 import '../../models/reading.dart';
+import 'b1_short_readings.dart';
 
-/// نصوص القراءة لمستوى B1: نص بعد كل درسين أو ثلاثة، من الأقصر للأطول.
+/// نصوص القراءة لمستوى B1 بترتيب الدروس: 20 نص طويل من الأقصر للأطول، وبيناتهم
+/// الـ64 القصار متاع كل نهار (`b1_short_readings.dart`).
 /// محتوى أصلي، والأسماء والأماكن خيالية.
 const b1Readings = <ReadingPassage>[
+  b1Reading21,
+  b1Reading22,
+  b1Reading23,
   ReadingPassage(
     id: 'b1-reading-01',
     levelCode: 'B1',
@@ -35,6 +40,8 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading24,
+  b1Reading25,
   ReadingPassage(
     id: 'b1-reading-02',
     levelCode: 'B1',
@@ -71,6 +78,9 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading26,
+  b1Reading27,
+  b1Reading28,
   ReadingPassage(
     id: 'b1-reading-03',
     levelCode: 'B1',
@@ -107,6 +117,8 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading29,
+  b1Reading30,
   ReadingPassage(
     id: 'b1-reading-04',
     levelCode: 'B1',
@@ -148,6 +160,8 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading31,
+  b1Reading32,
   ReadingPassage(
     id: 'b1-reading-05',
     levelCode: 'B1',
@@ -185,6 +199,9 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading33,
+  b1Reading34,
+  b1Reading35,
   ReadingPassage(
     id: 'b1-reading-06',
     levelCode: 'B1',
@@ -230,6 +247,9 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading36,
+  b1Reading37,
+  b1Reading38,
   ReadingPassage(
     id: 'b1-reading-07',
     levelCode: 'B1',
@@ -271,6 +291,8 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading39,
+  b1Reading40,
   ReadingPassage(
     id: 'b1-reading-08',
     levelCode: 'B1',
@@ -312,6 +334,10 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading41,
+  b1Reading42,
+  b1Reading43,
+  b1Reading44,
   ReadingPassage(
     id: 'b1-reading-09',
     levelCode: 'B1',
@@ -357,6 +383,9 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading45,
+  b1Reading46,
+  b1Reading47,
   ReadingPassage(
     id: 'b1-reading-10',
     levelCode: 'B1',
@@ -402,6 +431,8 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading48,
+  b1Reading49,
   ReadingPassage(
     id: 'b1-reading-11',
     levelCode: 'B1',
@@ -444,6 +475,9 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading50,
+  b1Reading51,
+  b1Reading52,
   ReadingPassage(
     id: 'b1-reading-12',
     levelCode: 'B1',
@@ -489,6 +523,9 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading53,
+  b1Reading54,
+  b1Reading55,
   ReadingPassage(
     id: 'b1-reading-13',
     levelCode: 'B1',
@@ -530,6 +567,9 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading56,
+  b1Reading57,
+  b1Reading58,
   ReadingPassage(
     id: 'b1-reading-14',
     levelCode: 'B1',
@@ -571,6 +611,9 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading59,
+  b1Reading60,
+  b1Reading61,
   ReadingPassage(
     id: 'b1-reading-15',
     levelCode: 'B1',
@@ -613,6 +656,10 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading62,
+  b1Reading63,
+  b1Reading64,
+  b1Reading65,
   ReadingPassage(
     id: 'b1-reading-16',
     levelCode: 'B1',
@@ -658,6 +705,10 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading66,
+  b1Reading67,
+  b1Reading68,
+  b1Reading69,
   ReadingPassage(
     id: 'b1-reading-17',
     levelCode: 'B1',
@@ -703,6 +754,11 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading70,
+  b1Reading71,
+  b1Reading72,
+  b1Reading73,
+  b1Reading74,
   ReadingPassage(
     id: 'b1-reading-18',
     levelCode: 'B1',
@@ -745,6 +801,10 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading75,
+  b1Reading76,
+  b1Reading77,
+  b1Reading78,
   ReadingPassage(
     id: 'b1-reading-19',
     levelCode: 'B1',
@@ -790,6 +850,12 @@ const b1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b1Reading79,
+  b1Reading80,
+  b1Reading81,
+  b1Reading82,
+  b1Reading83,
+  b1Reading84,
   ReadingPassage(
     id: 'b1-reading-20',
     levelCode: 'B1',
