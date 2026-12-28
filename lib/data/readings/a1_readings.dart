@@ -1,6 +1,8 @@
 import '../../models/reading.dart';
+import 'a1_short_readings.dart';
 
-/// نصوص القراءة لمستوى A1: نص بعد كل درس أو درسين، من الأقصر للأطول.
+/// نصوص القراءة لمستوى A1 بترتيب الدروس: 20 نص طويل من الأقصر للأطول، وبيناتهم
+/// الـ36 القصار متاع كل نهار (`a1_short_readings.dart`).
 /// محتوى أصلي، والأسماء والأماكن خيالية.
 const a1Readings = <ReadingPassage>[
   ReadingPassage(
@@ -176,6 +178,8 @@ const a1Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Der Gürtel passt nicht mehr.', answer: true),
     ],
   ),
+  a1Reading21,
+  a1Reading22,
   ReadingPassage(
     id: 'a1-reading-05',
     levelCode: 'A1',
@@ -226,6 +230,8 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading23,
+  a1Reading24,
   ReadingPassage(
     id: 'a1-reading-06',
     levelCode: 'A1',
@@ -272,6 +278,9 @@ const a1Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Toms Freund kommt zur Party.', answer: true),
     ],
   ),
+  a1Reading25,
+  a1Reading26,
+  a1Reading27,
   ReadingPassage(
     id: 'a1-reading-07',
     levelCode: 'A1',
@@ -317,6 +326,7 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading28,
   ReadingPassage(
     id: 'a1-reading-08',
     levelCode: 'A1',
@@ -364,6 +374,9 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading29,
+  a1Reading30,
+  a1Reading31,
   ReadingPassage(
     id: 'a1-reading-09',
     levelCode: 'A1',
@@ -419,6 +432,9 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading32,
+  a1Reading33,
+  a1Reading34,
   ReadingPassage(
     id: 'a1-reading-10',
     levelCode: 'A1',
@@ -465,6 +481,9 @@ const a1Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Am Ende scheint die Sonne.', answer: true),
     ],
   ),
+  a1Reading35,
+  a1Reading36,
+  a1Reading37,
   ReadingPassage(
     id: 'a1-reading-11',
     levelCode: 'A1',
@@ -516,6 +535,8 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading38,
+  a1Reading39,
   ReadingPassage(
     id: 'a1-reading-12',
     levelCode: 'A1',
@@ -566,6 +587,9 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading40,
+  a1Reading41,
+  a1Reading42,
   ReadingPassage(
     id: 'a1-reading-13',
     levelCode: 'A1',
@@ -625,6 +649,9 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading43,
+  a1Reading44,
+  a1Reading45,
   ReadingPassage(
     id: 'a1-reading-14',
     levelCode: 'A1',
@@ -676,6 +703,8 @@ const a1Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Jana arbeitet in einem Büro.', answer: true),
     ],
   ),
+  a1Reading46,
+  a1Reading47,
   ReadingPassage(
     id: 'a1-reading-15',
     levelCode: 'A1',
@@ -729,6 +758,7 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading48,
   ReadingPassage(
     id: 'a1-reading-16',
     levelCode: 'A1',
@@ -779,6 +809,8 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading49,
+  a1Reading50,
   ReadingPassage(
     id: 'a1-reading-17',
     levelCode: 'A1',
@@ -837,6 +869,9 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading51,
+  a1Reading52,
+  a1Reading53,
   ReadingPassage(
     id: 'a1-reading-18',
     levelCode: 'A1',
@@ -898,6 +933,8 @@ const a1Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Der Staubsauger ist kaputt.', answer: true),
     ],
   ),
+  a1Reading54,
+  a1Reading55,
   ReadingPassage(
     id: 'a1-reading-19',
     levelCode: 'A1',
@@ -950,6 +987,7 @@ const a1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a1Reading56,
   ReadingPassage(
     id: 'a1-reading-20',
     levelCode: 'A1',

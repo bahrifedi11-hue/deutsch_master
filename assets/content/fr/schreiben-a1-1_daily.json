@@ -1,0 +1,3390 @@
+{
+  "schreiben-a1-1-04/title": {
+    "text": "Carte de bibliothèque",
+    "source": "0e3d79c5"
+  },
+  "schreiben-a1-1-04/situation": {
+    "text": "Votre amie [[Elena Petrova]] vient de Bulgarie et habite à [[Mainz]], [[Rosenweg]] 7. Elle est née le 3 août 1995 et est professeure. Son numéro est le 06131 44 20 15. Elle veut emprunter des livres. La carte coûte dix euros et Elena n’a pas d’espèces, elle paie par carte.",
+    "source": "2b56513d"
+  },
+  "schreiben-a1-1-04/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-04/fields/0/explanation": {
+    "text": "[[Familienname]] est le nom de famille, il vient après le prénom : [[Elena Petrova]].",
+    "source": "d28a54b4"
+  },
+  "schreiben-a1-1-04/fields/1/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-04/fields/2/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-04/fields/2/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 3. August 1995 geboren]].",
+    "source": "29e2022f"
+  },
+  "schreiben-a1-1-04/fields/3/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-04/fields/4/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-04/fields/4/explanation": {
+    "text": "[[Wohnort]] est la ville où la personne habite, du verbe [[wohnen]] : [[wohnt in Mainz]].",
+    "source": "6b99b428"
+  },
+  "schreiben-a1-1-04/fields/5/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-04/fields/5/explanation": {
+    "text": "Après [[arbeiten als]] ou [[sein]], la profession n’a pas d’article : [[Lehrerin von Beruf]].",
+    "source": "eb172a26"
+  },
+  "schreiben-a1-1-04/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-04/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-04/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Familienname]] ?",
+    "source": "2d0a7b3a"
+  },
+  "schreiben-a1-1-04/choices/0/explanation": {
+    "text": "[[Familienname]] est le nom de famille, il vient après le prénom.",
+    "source": "32b266a8"
+  },
+  "schreiben-a1-1-05/title": {
+    "text": "Un compte bancaire",
+    "source": "bf5edfa9"
+  },
+  "schreiben-a1-1-05/situation": {
+    "text": "Votre voisin [[Diego Ramos]] veut ouvrir un compte. Il est né le 22 janvier 1990 à Lima et vient du Pérou. Il est marié et a deux filles et un fils. Diego est chauffeur dans l’entreprise [[Lenz]]. Il habite à 04109 [[Leipzig]], [[Am Ring]] 16.",
+    "source": "88bfc335"
+  },
+  "schreiben-a1-1-05/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-05/fields/1/label": {
+    "text": "Lieu de naissance",
+    "source": "2ab93d5f"
+  },
+  "schreiben-a1-1-05/fields/1/explanation": {
+    "text": "[[geboren in]] indique le lieu de naissance, pas le domicile actuel : [[in Lima geboren]].",
+    "source": "d707cdc4"
+  },
+  "schreiben-a1-1-05/fields/2/label": {
+    "text": "Pays d’origine",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-05/fields/3/label": {
+    "text": "Situation de famille (célibataire / marié)",
+    "source": "846b4efb"
+  },
+  "schreiben-a1-1-05/fields/3/explanation": {
+    "text": "[[verheiratet]] signifie marié, [[ledig]] signifie célibataire : [[Er ist verheiratet]].",
+    "source": "4616647a"
+  },
+  "schreiben-a1-1-05/fields/4/label": {
+    "text": "Nombre d’enfants",
+    "source": "921f3ebc"
+  },
+  "schreiben-a1-1-05/fields/4/explanation": {
+    "text": "[[Zahl]] signifie le nombre : on compte les fils et les filles : [[zwei Töchter und einen Sohn]].",
+    "source": "2c8febd3"
+  },
+  "schreiben-a1-1-05/fields/5/label": {
+    "text": "Code postal",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-05/fields/5/explanation": {
+    "text": "[[die Postleitzahl]] est un code de cinq chiffres devant la ville : [[in 04109 Leipzig]].",
+    "source": "a626f893"
+  },
+  "schreiben-a1-1-05/fields/6/label": {
+    "text": "Entreprise",
+    "source": "72d4ab35"
+  },
+  "schreiben-a1-1-05/fields/6/explanation": {
+    "text": "Après [[arbeiten bei]] vient le nom de l’entreprise : [[bei der Firma Lenz]].",
+    "source": "de36479b"
+  },
+  "schreiben-a1-1-05/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Familienstand]] ?",
+    "source": "8d44ba81"
+  },
+  "schreiben-a1-1-05/choices/0/explanation": {
+    "text": "[[verheiratet]] signifie marié, [[ledig]] signifie célibataire.",
+    "source": "19dcc48e"
+  },
+  "schreiben-a1-1-06/title": {
+    "text": "Un billet pour Berlin",
+    "source": "3fd2dbfb"
+  },
+  "schreiben-a1-1-06/situation": {
+    "text": "Votre collègue [[Jasmin Vogt]] va de [[Kassel]] à [[Berlin]] le 12 avril. Son mari et son fils [[Emil]], six ans, viennent avec elle. Ils veulent partir à neuf heures. Le 15 avril, ils rentrent à la maison. Jasmin paie le billet en espèces.",
+    "source": "2a51de65"
+  },
+  "schreiben-a1-1-06/fields/0/label": {
+    "text": "Départ de",
+    "source": "c522ff4f"
+  },
+  "schreiben-a1-1-06/fields/0/explanation": {
+    "text": "[[von … nach]] : la ville après [[von]] est le départ : [[von Kassel nach Berlin]].",
+    "source": "7316ebb8"
+  },
+  "schreiben-a1-1-06/fields/1/label": {
+    "text": "Destination",
+    "source": "7712be45"
+  },
+  "schreiben-a1-1-06/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-06/fields/3/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-06/fields/3/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[um neun Uhr]].",
+    "source": "46566887"
+  },
+  "schreiben-a1-1-06/fields/4/label": {
+    "text": "Adultes",
+    "source": "e3329290"
+  },
+  "schreiben-a1-1-06/fields/4/explanation": {
+    "text": "[[Erwachsene]] : les personnes de 18 ans et plus, sans les enfants : [[Jasmin … Ihr Mann]].",
+    "source": "f989db03"
+  },
+  "schreiben-a1-1-06/fields/5/label": {
+    "text": "Aller-retour (oui / non)",
+    "source": "12f8d814"
+  },
+  "schreiben-a1-1-06/fields/5/explanation": {
+    "text": "Si la personne revient aussi, on écrit [[ja]] : [[fahren sie wieder nach Hause]].",
+    "source": "3c85d00d"
+  },
+  "schreiben-a1-1-06/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-06/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt das Ticket bar]].",
+    "source": "091c771d"
+  },
+  "schreiben-a1-1-06/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Hin und zurück]] ?",
+    "source": "084d55a2"
+  },
+  "schreiben-a1-1-06/choices/0/explanation": {
+    "text": "Si la personne revient aussi, on écrit [[ja]].",
+    "source": "d7491d98"
+  },
+  "schreiben-a1-1-07/title": {
+    "text": "Chez le nouveau médecin",
+    "source": "2fbd77a5"
+  },
+  "schreiben-a1-1-07/situation": {
+    "text": "Votre ami [[Amadou Diallo]] va pour la première fois chez le docteur [[Heine]]. Il a 41 ans et est cuisinier. Il a mal au dos depuis trois jours. Il ne prend pas de médicaments. Il est assuré à la [[Nordkasse]]. Sa femme s’appelle [[Aissatou]], on peut l’appeler en cas d’urgence.",
+    "source": "0f713fbe"
+  },
+  "schreiben-a1-1-07/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-07/fields/1/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-07/fields/1/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[Er ist 41 Jahre alt]].",
+    "source": "28db4606"
+  },
+  "schreiben-a1-1-07/fields/2/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-07/fields/3/label": {
+    "text": "Douleurs (où ?)",
+    "source": "2f1f242d"
+  },
+  "schreiben-a1-1-07/fields/3/explanation": {
+    "text": "On écrit la partie du corps qui fait mal : [[tut sein Rücken weh]].",
+    "source": "41be3db6"
+  },
+  "schreiben-a1-1-07/fields/4/label": {
+    "text": "Médicaments (oui / non)",
+    "source": "18c94f8c"
+  },
+  "schreiben-a1-1-07/fields/4/explanation": {
+    "text": "Si la personne ne prend rien, on écrit [[nein]] : [[Er nimmt keine Medikamente]].",
+    "source": "53f3658c"
+  },
+  "schreiben-a1-1-07/fields/5/label": {
+    "text": "Assurance maladie",
+    "source": "8dfbefe1"
+  },
+  "schreiben-a1-1-07/fields/5/explanation": {
+    "text": "[[Krankenkasse]] est l’assurance maladie, son nom vient après [[versichert bei]] : [[bei der „Nordkasse“ versichert]].",
+    "source": "72e91999"
+  },
+  "schreiben-a1-1-07/fields/6/label": {
+    "text": "Contact en cas d’urgence",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-07/fields/6/explanation": {
+    "text": "[[im Notfall]] signifie en cas d’urgence : on écrit le nom de la personne à appeler : [[Seine Frau heißt Aissatou]].",
+    "source": "647a5a08"
+  },
+  "schreiben-a1-1-07/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Krankenkasse]] ?",
+    "source": "2e8a6ef3"
+  },
+  "schreiben-a1-1-07/choices/0/explanation": {
+    "text": "[[Krankenkasse]] est l’assurance maladie, son nom vient après [[versichert bei]].",
+    "source": "31dea625"
+  },
+  "schreiben-a1-1-08/title": {
+    "text": "Un colis pour Tunis",
+    "source": "7f780703"
+  },
+  "schreiben-a1-1-08/situation": {
+    "text": "Votre colocataire [[Nils Krug]] envoie un colis à son amie Olfa Trabelsi. Elle habite à 1002 Tunis, [[Rue de Palestine]] 30. Dans le colis, il y a des chaussures et un livre. Le colis pèse deux kilos. Nils habite à [[Trier]], [[Marktstraße]] 4. Il paie par carte à la poste.",
+    "source": "73b0969a"
+  },
+  "schreiben-a1-1-08/fields/0/label": {
+    "text": "Destinataire",
+    "source": "b9eef541"
+  },
+  "schreiben-a1-1-08/fields/0/explanation": {
+    "text": "[[Empfänger]] reçoit le colis, [[Absender]] l’envoie : [[schickt seiner Freundin Olfa Trabelsi]].",
+    "source": "b33c1e92"
+  },
+  "schreiben-a1-1-08/fields/1/label": {
+    "text": "Code postal",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-08/fields/1/explanation": {
+    "text": "[[die Postleitzahl]] est un code de cinq chiffres devant la ville : [[in 1002 Tunis]].",
+    "source": "75ee7e11"
+  },
+  "schreiben-a1-1-08/fields/2/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-08/fields/3/label": {
+    "text": "Contenu",
+    "source": "c154127d"
+  },
+  "schreiben-a1-1-08/fields/3/explanation": {
+    "text": "[[Inhalt]] : ce qu’il y a à l’intérieur : [[Im Paket sind Schuhe und ein Buch]].",
+    "source": "86843734"
+  },
+  "schreiben-a1-1-08/fields/4/label": {
+    "text": "Poids (kilos)",
+    "source": "3a05fd85"
+  },
+  "schreiben-a1-1-08/fields/4/explanation": {
+    "text": "[[wiegen]] indique le poids : [[wiegt zwei Kilo]].",
+    "source": "90b1fde8"
+  },
+  "schreiben-a1-1-08/fields/5/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-08/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-08/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[mit Karte]].",
+    "source": "9c02fc0b"
+  },
+  "schreiben-a1-1-08/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Empfänger]] ?",
+    "source": "1202a32d"
+  },
+  "schreiben-a1-1-08/choices/0/explanation": {
+    "text": "[[Empfänger]] reçoit le colis, [[Absender]] l’envoie.",
+    "source": "367be2f0"
+  },
+  "schreiben-a1-1-09/title": {
+    "text": "Un forfait mobile",
+    "source": "c0c25929"
+  },
+  "schreiben-a1-1-09/situation": {
+    "text": "Votre sœur Dorra Khemiri achète un téléphone. Elle est née le 9 février 2001 et habite à [[Essen]], [[Kirchplatz]] 2. Le téléphone est noir et coûte 180 euros. Dorra veut le contrat pour un an. Il commence le 1er juin. Son adresse e-mail est [[dorra@post.example]].",
+    "source": "667e51ed"
+  },
+  "schreiben-a1-1-09/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-09/fields/1/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-09/fields/1/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 9. Februar 2001 geboren]].",
+    "source": "d56e3710"
+  },
+  "schreiben-a1-1-09/fields/2/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-09/fields/2/explanation": {
+    "text": "[[Wohnort]] est la ville où la personne habite, du verbe [[wohnen]] : [[wohnt in Essen]].",
+    "source": "586d03c1"
+  },
+  "schreiben-a1-1-09/fields/3/label": {
+    "text": "E-mail",
+    "source": "d59e71ee"
+  },
+  "schreiben-a1-1-09/fields/4/label": {
+    "text": "Couleur",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-09/fields/4/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule : [[Das Handy ist schwarz]].",
+    "source": "cc1f42c6"
+  },
+  "schreiben-a1-1-09/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-09/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[für ein Jahr]].",
+    "source": "de7e83f9"
+  },
+  "schreiben-a1-1-09/fields/6/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-09/fields/6/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[Er beginnt am 1. Juni]].",
+    "source": "f1876bc0"
+  },
+  "schreiben-a1-1-09/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Farbe]] ?",
+    "source": "e500dc64"
+  },
+  "schreiben-a1-1-09/choices/0/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule.",
+    "source": "df2544ba"
+  },
+  "schreiben-a1-1-10/title": {
+    "text": "Cours de cuisine à deux",
+    "source": "f25078d8"
+  },
+  "schreiben-a1-1-10/situation": {
+    "text": "Votre frère Aymen Louati veut suivre un cours de cuisine avec sa femme. Ils travaillent tous les deux la journée et n’ont le temps que le soir. Le mardi, Aymen va au sport, mais le mercredi ils sont libres. Ils ne mangent pas de viande. Le cours commence le 4 septembre. Le numéro d’Aymen est le 0170 61 52 43.",
+    "source": "173003b1"
+  },
+  "schreiben-a1-1-10/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-10/fields/1/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-10/fields/1/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[mit seiner Frau]].",
+    "source": "11dbe681"
+  },
+  "schreiben-a1-1-10/fields/2/label": {
+    "text": "Horaire du cours (matin / soir)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-10/fields/2/explanation": {
+    "text": "On choisit le moment où la personne est libre, pas ses heures de travail : [[nur am Abend Zeit]].",
+    "source": "674f75ba"
+  },
+  "schreiben-a1-1-10/fields/3/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-10/fields/3/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[am Mittwoch haben sie frei]].",
+    "source": "b1371c52"
+  },
+  "schreiben-a1-1-10/fields/4/label": {
+    "text": "Repas (avec viande / végétarien)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-10/fields/4/explanation": {
+    "text": "[[vegetarisch]] signifie sans viande : [[Sie essen kein Fleisch]].",
+    "source": "5b686669"
+  },
+  "schreiben-a1-1-10/fields/5/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-10/fields/5/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[Der Kurs beginnt am 4. September]].",
+    "source": "7268b901"
+  },
+  "schreiben-a1-1-10/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-10/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Essen]] ?",
+    "source": "89b02b3a"
+  },
+  "schreiben-a1-1-10/choices/0/explanation": {
+    "text": "[[vegetarisch]] signifie sans viande.",
+    "source": "034437e1"
+  },
+  "schreiben-a1-1-11/title": {
+    "text": "À l’hôtel du lac",
+    "source": "fc862f9d"
+  },
+  "schreiben-a1-1-11/situation": {
+    "text": "Votre cheffe [[Beate Roth]] voyage seule à [[Konstanz]]. Elle arrive le 10 mai et reste trois nuits. Elle prend le train et n’a pas besoin de parking. Le matin, elle veut manger à l’hôtel. Mme [[Roth]] travaille dans l’entreprise [[Delta]]. L’entreprise paie par carte.",
+    "source": "21bca6ac"
+  },
+  "schreiben-a1-1-11/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-11/fields/1/label": {
+    "text": "Arrivée",
+    "source": "af660d09"
+  },
+  "schreiben-a1-1-11/fields/2/label": {
+    "text": "Départ",
+    "source": "655fbbb7"
+  },
+  "schreiben-a1-1-11/fields/2/explanation": {
+    "text": "[[Abreise]] est le jour du départ : l’arrivée plus le nombre de nuits : [[am 10. Mai an und bleibt drei Nächte]].",
+    "source": "b9af8b12"
+  },
+  "schreiben-a1-1-11/fields/3/label": {
+    "text": "Chambre (simple / double)",
+    "source": "b8e5107b"
+  },
+  "schreiben-a1-1-11/fields/3/explanation": {
+    "text": "[[Einzelzimmer]] est pour une personne, [[Doppelzimmer]] pour deux : [[reist allein]].",
+    "source": "7edf8f85"
+  },
+  "schreiben-a1-1-11/fields/4/label": {
+    "text": "Petit déjeuner (oui / non)",
+    "source": "d778e368"
+  },
+  "schreiben-a1-1-11/fields/4/explanation": {
+    "text": "On écrit [[ja]] si la personne veut le petit déjeuner, sinon [[nein]] : [[Am Morgen möchte sie im Hotel essen]].",
+    "source": "10a8581f"
+  },
+  "schreiben-a1-1-11/fields/5/label": {
+    "text": "Place de parking (oui / non)",
+    "source": "73b0e9a2"
+  },
+  "schreiben-a1-1-11/fields/5/explanation": {
+    "text": "Une personne en voiture a besoin d’un [[Parkplatz]] : [[braucht keinen Parkplatz]].",
+    "source": "bf38e9ea"
+  },
+  "schreiben-a1-1-11/fields/6/label": {
+    "text": "Entreprise",
+    "source": "72d4ab35"
+  },
+  "schreiben-a1-1-11/fields/6/explanation": {
+    "text": "Après [[arbeiten bei]] vient le nom de l’entreprise : [[bei der Firma Delta]].",
+    "source": "371914d8"
+  },
+  "schreiben-a1-1-11/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Zimmer]] ?",
+    "source": "4e39bf52"
+  },
+  "schreiben-a1-1-11/choices/0/explanation": {
+    "text": "[[Einzelzimmer]] est pour une personne, [[Doppelzimmer]] pour deux.",
+    "source": "02d2da37"
+  },
+  "schreiben-a1-1-12/title": {
+    "text": "Une place au jardin d’enfants",
+    "source": "5c093c61"
+  },
+  "schreiben-a1-1-12/situation": {
+    "text": "Votre voisine [[Sevgi Aydin]] cherche une place au jardin d’enfants pour son fils [[Can]]. Il est né le 30 mars 2023. À la maison, ils parlent turc. Sevgi travaille de huit heures à midi, Can doit donc venir le matin. Il peut commencer le 1er août. En cas d’urgence, on peut appeler sa grand-mère [[Fatma]].",
+    "source": "747e433e"
+  },
+  "schreiben-a1-1-12/fields/0/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-12/fields/1/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-12/fields/1/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 30. März 2023 geboren]].",
+    "source": "56084f11"
+  },
+  "schreiben-a1-1-12/fields/2/label": {
+    "text": "Sexe (masculin / féminin)",
+    "source": "d1609f29"
+  },
+  "schreiben-a1-1-12/fields/2/explanation": {
+    "text": "[[männlich]] signifie masculin, [[weiblich]] féminin : [[für ihren Sohn Can]].",
+    "source": "0b2dbab8"
+  },
+  "schreiben-a1-1-12/fields/3/label": {
+    "text": "Langue maternelle",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-12/fields/3/explanation": {
+    "text": "[[Muttersprache]] est la langue parlée à la maison depuis l’enfance : [[Zu Hause sprechen sie Türkisch]].",
+    "source": "444c7903"
+  },
+  "schreiben-a1-1-12/fields/4/label": {
+    "text": "Horaire du cours (matin / soir)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-12/fields/5/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-12/fields/5/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[am 1. August beginnen]].",
+    "source": "a3a8d789"
+  },
+  "schreiben-a1-1-12/fields/6/label": {
+    "text": "Contact en cas d’urgence",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-12/fields/6/explanation": {
+    "text": "[[im Notfall]] signifie en cas d’urgence : on écrit le nom de la personne à appeler : [[seine Oma Fatma anrufen]].",
+    "source": "c853fa34"
+  },
+  "schreiben-a1-1-12/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Geschlecht]] ?",
+    "source": "2f6a7c78"
+  },
+  "schreiben-a1-1-12/choices/0/explanation": {
+    "text": "[[männlich]] signifie masculin, [[weiblich]] féminin.",
+    "source": "cb32bec5"
+  },
+  "schreiben-a1-1-13/title": {
+    "text": "Mon sac à dos a disparu",
+    "source": "c49ccebf"
+  },
+  "schreiben-a1-1-13/situation": {
+    "text": "Votre ami [[Bogdan Ionescu]] a perdu son sac à dos hier, le 18 octobre. Il était dans le tram, ligne 7. Le sac est vert. Dedans, il y a un ordinateur portable et un pull. Bogdan habite à [[Bochum]]. On peut l’appeler au 0162 90 80 70.",
+    "source": "c7d6f492"
+  },
+  "schreiben-a1-1-13/fields/0/label": {
+    "text": "Objet",
+    "source": "9d562674"
+  },
+  "schreiben-a1-1-13/fields/0/explanation": {
+    "text": "[[Gegenstand]] est l’objet perdu : [[seinen Rucksack verloren]].",
+    "source": "0f149bdb"
+  },
+  "schreiben-a1-1-13/fields/1/label": {
+    "text": "Couleur",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-13/fields/1/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule : [[Der Rucksack ist grün]].",
+    "source": "c457a504"
+  },
+  "schreiben-a1-1-13/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-13/fields/2/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 18. Oktober]].",
+    "source": "c5031f35"
+  },
+  "schreiben-a1-1-13/fields/3/label": {
+    "text": "Où ?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-13/fields/3/explanation": {
+    "text": "[[wo]] demande le lieu : [[in der Straßenbahn Linie 7]].",
+    "source": "270b2106"
+  },
+  "schreiben-a1-1-13/fields/4/label": {
+    "text": "Contenu",
+    "source": "c154127d"
+  },
+  "schreiben-a1-1-13/fields/5/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-13/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-13/fields/6/explanation": {
+    "text": "[[die Telefonnummer]] est le numéro de téléphone : [[unter 0162 90 80 70]].",
+    "source": "5bae0a89"
+  },
+  "schreiben-a1-1-13/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Gegenstand]] ?",
+    "source": "a6c39b08"
+  },
+  "schreiben-a1-1-13/choices/0/explanation": {
+    "text": "[[Gegenstand]] est l’objet perdu.",
+    "source": "e475c5d7"
+  },
+  "schreiben-a1-1-14/title": {
+    "text": "Chercher un appartement",
+    "source": "43433fe1"
+  },
+  "schreiben-a1-1-14/situation": {
+    "text": "Vos amis [[Milan]] et [[Ana Horvat]] cherchent un appartement à [[Mannheim]]. Ils ont un bébé. Il leur faut trois pièces et un balcon. Le loyer peut coûter au maximum 900 euros. Milan est mécanicien, Ana est à la maison en ce moment. Ils veulent emménager le 1er novembre. Ils n’ont pas d’animaux.",
+    "source": "441539fe"
+  },
+  "schreiben-a1-1-14/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-14/fields/1/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-14/fields/1/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[Milan und Ana … ein Baby]].",
+    "source": "b109396d"
+  },
+  "schreiben-a1-1-14/fields/2/label": {
+    "text": "Nombre de pièces",
+    "source": "4bb40a69"
+  },
+  "schreiben-a1-1-14/fields/2/explanation": {
+    "text": "On écrit le nombre de pièces voulues : [[drei Zimmer]].",
+    "source": "d4e4fecb"
+  },
+  "schreiben-a1-1-14/fields/3/label": {
+    "text": "Loyer maximum (euros)",
+    "source": "20c8241d"
+  },
+  "schreiben-a1-1-14/fields/3/explanation": {
+    "text": "[[höchstens]] et [[bis]] indiquent le montant maximum : [[höchstens 900 Euro]].",
+    "source": "047ab6e2"
+  },
+  "schreiben-a1-1-14/fields/4/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-14/fields/4/explanation": {
+    "text": "Après [[arbeiten als]] ou [[sein]], la profession n’a pas d’article : [[arbeitet als Mechaniker]].",
+    "source": "85a215e9"
+  },
+  "schreiben-a1-1-14/fields/5/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-14/fields/5/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[am 1. November einziehen]].",
+    "source": "253176c5"
+  },
+  "schreiben-a1-1-14/fields/6/label": {
+    "text": "Où ?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-14/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Miete bis]] ?",
+    "source": "7cb789ec"
+  },
+  "schreiben-a1-1-14/choices/0/explanation": {
+    "text": "[[höchstens]] et [[bis]] indiquent le montant maximum.",
+    "source": "fb1449a5"
+  },
+  "schreiben-a1-1-15/title": {
+    "text": "Cours de natation pour enfants",
+    "source": "4eb4f14b"
+  },
+  "schreiben-a1-1-15/situation": {
+    "text": "Mme [[Lindner]] veut inscrire sa fille [[Paula]] au cours de natation. Paula a huit ans et ne sait pas encore nager. Le cours a toujours lieu le samedi à dix heures. Mme Lindner paie en espèces. Paula ne prend pas de médicaments.",
+    "source": "1b991d41"
+  },
+  "schreiben-a1-1-15/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-15/fields/1/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-15/fields/1/explanation": {
+    "text": "[[Vorname]] est le prénom : [[ihre Tochter Paula]].",
+    "source": "c14119a8"
+  },
+  "schreiben-a1-1-15/fields/2/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-15/fields/2/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[Paula ist acht Jahre alt]].",
+    "source": "500e5de7"
+  },
+  "schreiben-a1-1-15/fields/3/label": {
+    "text": "Sait nager (oui / non)",
+    "source": "232adf24"
+  },
+  "schreiben-a1-1-15/fields/3/explanation": {
+    "text": "[[können]] exprime la capacité, [[nicht]] la nie : [[kann noch nicht schwimmen]].",
+    "source": "21bac85a"
+  },
+  "schreiben-a1-1-15/fields/4/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-15/fields/4/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[immer am Samstag]].",
+    "source": "d5071c6a"
+  },
+  "schreiben-a1-1-15/fields/5/label": {
+    "text": "Médicaments (oui / non)",
+    "source": "18c94f8c"
+  },
+  "schreiben-a1-1-15/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-15/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt bar]].",
+    "source": "9f72659d"
+  },
+  "schreiben-a1-1-15/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Vorname]] ?",
+    "source": "4ba8d49c"
+  },
+  "schreiben-a1-1-15/choices/0/explanation": {
+    "text": "[[Vorname]] est le prénom.",
+    "source": "4a7b633a"
+  },
+  "schreiben-a1-1-16/title": {
+    "text": "Une table dimanche",
+    "source": "3b0f2585"
+  },
+  "schreiben-a1-1-16/situation": {
+    "text": "Votre oncle [[Rainer Pohl]] va avoir soixante-dix ans et veut fêter ça au restaurant le dimanche 14 juillet. Dix adultes et quatre enfants viennent. Ils veulent manger à midi et demi. Il fait beau et tout le monde veut être dehors. Son numéro est le 0721 33 18 09.",
+    "source": "b863f3f7"
+  },
+  "schreiben-a1-1-16/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-16/fields/1/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-16/fields/1/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[dem 14. Juli]].",
+    "source": "97aabc71"
+  },
+  "schreiben-a1-1-16/fields/2/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-16/fields/2/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[um halb eins]].",
+    "source": "ea6d2440"
+  },
+  "schreiben-a1-1-16/fields/3/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-16/fields/3/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[zehn Erwachsene und vier Kinder]].",
+    "source": "2353544b"
+  },
+  "schreiben-a1-1-16/fields/4/label": {
+    "text": "Enfants",
+    "source": "921f3ebc"
+  },
+  "schreiben-a1-1-16/fields/4/explanation": {
+    "text": "Ici, on écrit seulement le nombre d’enfants : [[vier Kinder]].",
+    "source": "74c7e074"
+  },
+  "schreiben-a1-1-16/fields/5/label": {
+    "text": "Table (intérieur / extérieur)",
+    "source": "e61f36ff"
+  },
+  "schreiben-a1-1-16/fields/5/explanation": {
+    "text": "[[draußen]] signifie dehors, [[innen]] à l’intérieur : [[alle wollen draußen sitzen]].",
+    "source": "2238618a"
+  },
+  "schreiben-a1-1-16/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-16/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Uhrzeit]] ?",
+    "source": "8d0b13d5"
+  },
+  "schreiben-a1-1-16/choices/0/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24.",
+    "source": "7d84abfa"
+  },
+  "schreiben-a1-1-17/title": {
+    "text": "Un stage au bureau",
+    "source": "b66b1a8a"
+  },
+  "schreiben-a1-1-17/situation": {
+    "text": "Votre cousin Rafik Mansour cherche un stage. Il est né le 11 juillet 2004 et est célibataire. Il vient de Tunisie, sa langue maternelle est l’arabe. Il parle aussi français et allemand. Rafik a le permis de conduire. Il peut travailler 30 heures par semaine.",
+    "source": "5d0a6b5a"
+  },
+  "schreiben-a1-1-17/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-17/fields/1/label": {
+    "text": "Situation de famille (célibataire / marié)",
+    "source": "846b4efb"
+  },
+  "schreiben-a1-1-17/fields/1/explanation": {
+    "text": "[[verheiratet]] signifie marié, [[ledig]] signifie célibataire : [[und ledig]].",
+    "source": "2f866d30"
+  },
+  "schreiben-a1-1-17/fields/2/label": {
+    "text": "Pays d’origine",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-17/fields/2/explanation": {
+    "text": "[[kommen aus]] indique le pays d’origine : [[kommt aus Tunesien]].",
+    "source": "fafabb0d"
+  },
+  "schreiben-a1-1-17/fields/3/label": {
+    "text": "Langue maternelle",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-17/fields/4/label": {
+    "text": "Langues étrangères",
+    "source": "010015d5"
+  },
+  "schreiben-a1-1-17/fields/4/explanation": {
+    "text": "[[Fremdsprachen]] : les autres langues, pas la langue maternelle : [[spricht auch Französisch und Deutsch]].",
+    "source": "97528914"
+  },
+  "schreiben-a1-1-17/fields/5/label": {
+    "text": "Permis de conduire (oui / non)",
+    "source": "ef22bf0f"
+  },
+  "schreiben-a1-1-17/fields/5/explanation": {
+    "text": "[[der Führerschein]] est le permis ; [[kein]] veut dire [[nein]] : [[hat einen Führerschein]].",
+    "source": "fca09064"
+  },
+  "schreiben-a1-1-17/fields/6/label": {
+    "text": "Heures par semaine",
+    "source": "7e5eb8ac"
+  },
+  "schreiben-a1-1-17/fields/6/explanation": {
+    "text": "[[pro Woche]] signifie par semaine : [[30 Stunden pro Woche]].",
+    "source": "f876bd23"
+  },
+  "schreiben-a1-1-17/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Fremdsprachen]] ?",
+    "source": "2f437178"
+  },
+  "schreiben-a1-1-17/choices/0/explanation": {
+    "text": "[[Fremdsprachen]] : les autres langues, pas la langue maternelle.",
+    "source": "bad187eb"
+  },
+  "schreiben-a1-1-18/title": {
+    "text": "Le chien chez le vétérinaire",
+    "source": "6ea5877d"
+  },
+  "schreiben-a1-1-18/situation": {
+    "text": "Votre voisine [[Gisela Brand]] va chez le vétérinaire avec son animal. Le chien s’appelle [[Rocky]], il a cinq ans et est marron. Il pèse 12 kilos. Il a mal à la patte. Le rendez-vous est lundi à 16 heures. Mme [[Brand]] habite [[Schulstraße]] 27.",
+    "source": "b19bab0c"
+  },
+  "schreiben-a1-1-18/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-18/fields/1/label": {
+    "text": "Type d’animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-18/fields/1/explanation": {
+    "text": "[[Tierart]] est le type d’animal, pas son nom : [[Der Hund heißt Rocky]].",
+    "source": "2cc1ad11"
+  },
+  "schreiben-a1-1-18/fields/2/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-18/fields/2/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[ist fünf Jahre alt]].",
+    "source": "1771073b"
+  },
+  "schreiben-a1-1-18/fields/3/label": {
+    "text": "Poids (kilos)",
+    "source": "3a05fd85"
+  },
+  "schreiben-a1-1-18/fields/3/explanation": {
+    "text": "[[wiegen]] indique le poids : [[Er wiegt 12 Kilo]].",
+    "source": "70c4396f"
+  },
+  "schreiben-a1-1-18/fields/4/label": {
+    "text": "Douleurs (où ?)",
+    "source": "2f1f242d"
+  },
+  "schreiben-a1-1-18/fields/4/explanation": {
+    "text": "On écrit la partie du corps qui fait mal : [[Sein Bein tut weh]].",
+    "source": "5c7002e0"
+  },
+  "schreiben-a1-1-18/fields/5/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-18/fields/6/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-18/fields/6/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[um 16 Uhr]].",
+    "source": "7cc476e0"
+  },
+  "schreiben-a1-1-18/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Tierart]] ?",
+    "source": "04d5c94d"
+  },
+  "schreiben-a1-1-18/choices/0/explanation": {
+    "text": "[[Tierart]] est le type d’animal, pas son nom.",
+    "source": "b32aab99"
+  },
+  "schreiben-a1-1-19/title": {
+    "text": "Voyage scolaire",
+    "source": "097970bc"
+  },
+  "schreiben-a1-1-19/situation": {
+    "text": "[[Leo]], le fils de Mme [[Weiss]], est en classe [[4b]]. Le 20 juin, la classe va à [[Weimar]] et y dort deux nuits. Leo a dix ans et ne mange pas de viande. Il nage bien. En cas d’urgence, l’école doit appeler son père [[Holger]].",
+    "source": "9b47b553"
+  },
+  "schreiben-a1-1-19/fields/0/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-19/fields/1/label": {
+    "text": "Classe",
+    "source": "7d1c304a"
+  },
+  "schreiben-a1-1-19/fields/1/explanation": {
+    "text": "À l’école, [[Klasse]] est la classe : [[geht in die Klasse 4b]].",
+    "source": "b198a27d"
+  },
+  "schreiben-a1-1-19/fields/2/label": {
+    "text": "Destination",
+    "source": "7712be45"
+  },
+  "schreiben-a1-1-19/fields/3/label": {
+    "text": "Nombre de nuits",
+    "source": "bf5995fb"
+  },
+  "schreiben-a1-1-19/fields/3/explanation": {
+    "text": "On compte les nuits entre l’arrivée et le départ : [[schläft zwei Nächte dort]].",
+    "source": "91c2d216"
+  },
+  "schreiben-a1-1-19/fields/4/label": {
+    "text": "Repas (avec viande / végétarien)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-19/fields/4/explanation": {
+    "text": "[[vegetarisch]] signifie sans viande : [[isst kein Fleisch]].",
+    "source": "ba739d2d"
+  },
+  "schreiben-a1-1-19/fields/5/label": {
+    "text": "Sait nager (oui / non)",
+    "source": "232adf24"
+  },
+  "schreiben-a1-1-19/fields/5/explanation": {
+    "text": "[[können]] exprime la capacité, [[nicht]] la nie : [[Er kann gut schwimmen]].",
+    "source": "c1bd64b7"
+  },
+  "schreiben-a1-1-19/fields/6/label": {
+    "text": "Contact en cas d’urgence",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-19/fields/6/explanation": {
+    "text": "[[im Notfall]] signifie en cas d’urgence : on écrit le nom de la personne à appeler : [[seinen Vater Holger anrufen]].",
+    "source": "e27fe661"
+  },
+  "schreiben-a1-1-19/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Klasse]] ?",
+    "source": "7c8d6885"
+  },
+  "schreiben-a1-1-19/choices/0/explanation": {
+    "text": "À l’école, [[Klasse]] est la classe.",
+    "source": "d0d71483"
+  },
+  "schreiben-a1-1-20/title": {
+    "text": "Une commande en ligne",
+    "source": "0109c3e5"
+  },
+  "schreiben-a1-1-20/situation": {
+    "text": "Votre mère Najet Hamdi commande deux coussins sur Internet. Elle les veut en jaune. Najet habite à 50667 [[Köln]], [[Domstraße]] 11. Elle travaille du lundi au jeudi et n’est à la maison que le vendredi. Elle n’a pas de carte de crédit et paie le livreur en espèces.",
+    "source": "f528739b"
+  },
+  "schreiben-a1-1-20/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-20/fields/1/label": {
+    "text": "Article",
+    "source": "4c67cc71"
+  },
+  "schreiben-a1-1-20/fields/1/explanation": {
+    "text": "Dans une commande, [[Artikel]] est le produit, écrit avec une majuscule : [[zwei Kissen]].",
+    "source": "7462f2c9"
+  },
+  "schreiben-a1-1-20/fields/2/label": {
+    "text": "Quantité",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-20/fields/3/label": {
+    "text": "Couleur",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-20/fields/3/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule : [[in Gelb]].",
+    "source": "54faca05"
+  },
+  "schreiben-a1-1-20/fields/4/label": {
+    "text": "Code postal",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-20/fields/4/explanation": {
+    "text": "[[die Postleitzahl]] est un code de cinq chiffres devant la ville : [[in 50667 Köln]].",
+    "source": "cd34a667"
+  },
+  "schreiben-a1-1-20/fields/5/label": {
+    "text": "Jour de livraison",
+    "source": "a9bde679"
+  },
+  "schreiben-a1-1-20/fields/5/explanation": {
+    "text": "[[liefern]] signifie livrer : on choisit le jour où la personne est chez elle : [[nur am Freitag zu Hause]].",
+    "source": "c5b256c1"
+  },
+  "schreiben-a1-1-20/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-20/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt den Fahrer bar]].",
+    "source": "19fec392"
+  },
+  "schreiben-a1-1-20/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Artikel]] ?",
+    "source": "751f7230"
+  },
+  "schreiben-a1-1-20/choices/0/explanation": {
+    "text": "Dans une commande, [[Artikel]] est le produit, écrit avec une majuscule.",
+    "source": "d0d6bf6f"
+  },
+  "schreiben-a1-1-21/title": {
+    "text": "École de musique",
+    "source": "20fae4ed"
+  },
+  "schreiben-a1-1-21/situation": {
+    "text": "M. [[Okoye]] inscrit sa fille [[Grace]] à l’école de musique. Grace a neuf ans et veut jouer du piano. Elle a école jusqu’à 15 heures. Le jeudi, elle a le temps l’après-midi, le cours commence alors à 16 heures. Un cours dure 45 minutes. Le numéro de M. [[Okoye]] est le 0231 70 14 66.",
+    "source": "a5edf676"
+  },
+  "schreiben-a1-1-21/fields/0/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-21/fields/1/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-21/fields/1/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[Grace ist neun Jahre alt]].",
+    "source": "cd239950"
+  },
+  "schreiben-a1-1-21/fields/2/label": {
+    "text": "Instrument",
+    "source": "ff9643a5"
+  },
+  "schreiben-a1-1-21/fields/2/explanation": {
+    "text": "Après [[spielen]], l’instrument n’a pas d’article : [[möchte Klavier spielen]].",
+    "source": "b68afb04"
+  },
+  "schreiben-a1-1-21/fields/3/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-21/fields/3/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[Am Donnerstag]].",
+    "source": "eec45b7b"
+  },
+  "schreiben-a1-1-21/fields/4/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-21/fields/4/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[beginnt dann um 16 Uhr]].",
+    "source": "29c5eda2"
+  },
+  "schreiben-a1-1-21/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-21/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[dauert 45 Minuten]].",
+    "source": "5e992119"
+  },
+  "schreiben-a1-1-21/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-21/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Instrument]] ?",
+    "source": "4b097df3"
+  },
+  "schreiben-a1-1-21/choices/0/explanation": {
+    "text": "Après [[spielen]], l’instrument n’a pas d’article.",
+    "source": "e63d2944"
+  },
+  "schreiben-a1-1-22/title": {
+    "text": "Déménagement à Halle",
+    "source": "6300e7e2"
+  },
+  "schreiben-a1-1-22/situation": {
+    "text": "Votre amie [[Linh Tran]] déménage. Son ancien appartement est à [[Jena]]. Le nouveau est à 06108 [[Halle]], [[Steinweg]] 19, au quatrième étage. Le déménagement est le 28 février. Linh a besoin d’une grande voiture, mais elle n’a pas le permis. Elle habite seule.",
+    "source": "567d6975"
+  },
+  "schreiben-a1-1-22/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-22/fields/1/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-22/fields/1/explanation": {
+    "text": "Dans une adresse, la rue vient avant le numéro : [[in 06108 Halle, Steinweg 19]].",
+    "source": "8e45f43c"
+  },
+  "schreiben-a1-1-22/fields/2/label": {
+    "text": "Code postal",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-22/fields/3/label": {
+    "text": "Étage",
+    "source": "c83bae9a"
+  },
+  "schreiben-a1-1-22/fields/3/explanation": {
+    "text": "[[im … Stock]] indique l’étage : [[im vierten Stock]].",
+    "source": "680eb5b1"
+  },
+  "schreiben-a1-1-22/fields/4/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-22/fields/4/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 28. Februar]].",
+    "source": "4de5e353"
+  },
+  "schreiben-a1-1-22/fields/5/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-22/fields/5/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[Sie wohnt allein]].",
+    "source": "219247cb"
+  },
+  "schreiben-a1-1-22/fields/6/label": {
+    "text": "Permis de conduire (oui / non)",
+    "source": "ef22bf0f"
+  },
+  "schreiben-a1-1-22/fields/6/explanation": {
+    "text": "[[der Führerschein]] est le permis ; [[kein]] veut dire [[nein]] : [[hat keinen Führerschein]].",
+    "source": "2325325b"
+  },
+  "schreiben-a1-1-22/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Stock]] ?",
+    "source": "169ed24a"
+  },
+  "schreiben-a1-1-22/choices/0/explanation": {
+    "text": "[[im … Stock]] indique l’étage.",
+    "source": "6fa411e0"
+  },
+  "schreiben-a1-1-23/title": {
+    "text": "L’anglais le soir",
+    "source": "d271de93"
+  },
+  "schreiben-a1-1-23/situation": {
+    "text": "Votre collègue [[Pavel Novak]] vient de Tchéquie et veut apprendre l’anglais. Il travaille de sept à quinze heures et ne peut que le soir. Le cours a lieu le mardi et commence le 15 janvier. Pavel habite à [[Zwickau]], [[Lange Gasse]] 3.",
+    "source": "ed5eb18b"
+  },
+  "schreiben-a1-1-23/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-23/fields/1/label": {
+    "text": "Pays d’origine",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-23/fields/1/explanation": {
+    "text": "[[kommen aus]] indique le pays d’origine : [[kommt aus Tschechien]].",
+    "source": "45faa4f0"
+  },
+  "schreiben-a1-1-23/fields/2/label": {
+    "text": "Cours",
+    "source": "1119c6f9"
+  },
+  "schreiben-a1-1-23/fields/2/explanation": {
+    "text": "[[möchte … lernen]] ou [[einen …kurs machen]] indique le cours voulu : [[möchte Englisch lernen]].",
+    "source": "fb48a73f"
+  },
+  "schreiben-a1-1-23/fields/3/label": {
+    "text": "Horaire du cours (matin / soir)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-23/fields/3/explanation": {
+    "text": "On choisit le moment où la personne est libre, pas ses heures de travail : [[kann nur am Abend]].",
+    "source": "9bd3c1cc"
+  },
+  "schreiben-a1-1-23/fields/4/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-23/fields/5/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-23/fields/5/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[beginnt am 15. Januar]].",
+    "source": "c5cb845b"
+  },
+  "schreiben-a1-1-23/fields/6/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-23/fields/6/explanation": {
+    "text": "[[Wohnort]] est la ville où la personne habite, du verbe [[wohnen]] : [[wohnt in Zwickau]].",
+    "source": "b94930e9"
+  },
+  "schreiben-a1-1-23/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Kurs]] ?",
+    "source": "de75ef79"
+  },
+  "schreiben-a1-1-23/choices/0/explanation": {
+    "text": "[[möchte … lernen]] ou [[einen …kurs machen]] indique le cours voulu.",
+    "source": "383b7970"
+  },
+  "schreiben-a1-1-24/title": {
+    "text": "À la salle de sport",
+    "source": "a06c78d0"
+  },
+  "schreiben-a1-1-24/situation": {
+    "text": "Votre sœur Amira Zidi veut s’entraîner à la salle de sport. Elle a 27 ans et est infirmière. Elle choisit un cours de yoga et commence le 1er septembre. Pour commencer, elle veut rester seulement trois mois. Son numéro est le 0157 12 34 09. Amira paie par carte.",
+    "source": "2d57d4ad"
+  },
+  "schreiben-a1-1-24/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-24/fields/1/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-24/fields/1/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[Sie ist 27 Jahre alt]].",
+    "source": "9ff5f554"
+  },
+  "schreiben-a1-1-24/fields/2/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-24/fields/2/explanation": {
+    "text": "Après [[arbeiten als]] ou [[sein]], la profession n’a pas d’article : [[und Krankenpflegerin]].",
+    "source": "ae6ead2d"
+  },
+  "schreiben-a1-1-24/fields/3/label": {
+    "text": "Cours",
+    "source": "1119c6f9"
+  },
+  "schreiben-a1-1-24/fields/3/explanation": {
+    "text": "[[möchte … lernen]] ou [[einen …kurs machen]] indique le cours voulu : [[nimmt einen Yogakurs]].",
+    "source": "3b911f49"
+  },
+  "schreiben-a1-1-24/fields/4/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-24/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-24/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[nur drei Monate bleiben]].",
+    "source": "da1c3927"
+  },
+  "schreiben-a1-1-24/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-24/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-24/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Alter]] ?",
+    "source": "0677c974"
+  },
+  "schreiben-a1-1-24/choices/0/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]].",
+    "source": "09d982ab"
+  },
+  "schreiben-a1-1-25/title": {
+    "text": "À l’auto-école",
+    "source": "61d69225"
+  },
+  "schreiben-a1-1-25/situation": {
+    "text": "Votre ami [[Yusuf Demir]] s’inscrit à l’auto-école. Il est né le 6 décembre 2002 à Izmir et est vendeur. Il habite à 70173 [[Stuttgart]]. Le mercredi lui convient le mieux, car il est libre ce jour-là. Yusuf parle turc et allemand.",
+    "source": "08764c4d"
+  },
+  "schreiben-a1-1-25/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-25/fields/1/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-25/fields/1/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 6. Dezember 2002]].",
+    "source": "ea35d957"
+  },
+  "schreiben-a1-1-25/fields/2/label": {
+    "text": "Lieu de naissance",
+    "source": "2ab93d5f"
+  },
+  "schreiben-a1-1-25/fields/2/explanation": {
+    "text": "[[geboren in]] indique le lieu de naissance, pas le domicile actuel : [[in Izmir geboren]].",
+    "source": "b3368d42"
+  },
+  "schreiben-a1-1-25/fields/3/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-25/fields/3/explanation": {
+    "text": "Après [[arbeiten als]] ou [[sein]], la profession n’a pas d’article : [[arbeitet als Verkäufer]].",
+    "source": "0f6bf9d9"
+  },
+  "schreiben-a1-1-25/fields/4/label": {
+    "text": "Code postal",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-25/fields/4/explanation": {
+    "text": "[[die Postleitzahl]] est un code de cinq chiffres devant la ville : [[in 70173 Stuttgart]].",
+    "source": "47468d43"
+  },
+  "schreiben-a1-1-25/fields/5/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-25/fields/5/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[passt ihm der Mittwoch]].",
+    "source": "b248931f"
+  },
+  "schreiben-a1-1-25/fields/6/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-25/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Geburtsort]] ?",
+    "source": "6af930a1"
+  },
+  "schreiben-a1-1-25/choices/0/explanation": {
+    "text": "[[geboren in]] indique le lieu de naissance, pas le domicile actuel.",
+    "source": "bfc90202"
+  },
+  "schreiben-a1-1-26/title": {
+    "text": "Louer des vélos",
+    "source": "8c10fbd3"
+  },
+  "schreiben-a1-1-26/situation": {
+    "text": "La famille [[Berg]] est en vacances à [[Husum]] et loue des vélos. Il y a deux adultes et trois enfants. Ils veulent prendre les vélos le 7 août à dix heures et les garder quatre jours. M. [[Berg]] s’appelle [[Stefan]] et paie en espèces.",
+    "source": "43694e8f"
+  },
+  "schreiben-a1-1-26/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-26/fields/1/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-26/fields/1/explanation": {
+    "text": "[[Vorname]] est le prénom : [[Herr Berg heißt Stefan]].",
+    "source": "35cef900"
+  },
+  "schreiben-a1-1-26/fields/2/label": {
+    "text": "Quantité",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-26/fields/2/explanation": {
+    "text": "[[Anzahl]] est le nombre d’articles voulus : [[zwei Erwachsene und drei Kinder]].",
+    "source": "def960de"
+  },
+  "schreiben-a1-1-26/fields/3/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-26/fields/3/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 7. August]].",
+    "source": "ff96da08"
+  },
+  "schreiben-a1-1-26/fields/4/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-26/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-26/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[vier Tage behalten]].",
+    "source": "ee8acef5"
+  },
+  "schreiben-a1-1-26/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-26/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt bar]].",
+    "source": "9f72659d"
+  },
+  "schreiben-a1-1-26/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Anzahl]] ?",
+    "source": "2d1fe634"
+  },
+  "schreiben-a1-1-26/choices/0/explanation": {
+    "text": "[[Anzahl]] est le nombre d’articles voulus.",
+    "source": "958753e6"
+  },
+  "schreiben-a1-1-27/title": {
+    "text": "Un vol pour Rome",
+    "source": "9e065e42"
+  },
+  "schreiben-a1-1-27/situation": {
+    "text": "Votre amie [[Chiara Bianchi]] réserve un vol. Le 23 décembre, elle va de [[Hannover]] à Rome, car ses parents y habitent. Elle revient le 2 janvier. Chiara voyage seule et a une valise. Elle ne mange pas de viande. Son e-mail est [[chiara@post.example]].",
+    "source": "5a1a8eec"
+  },
+  "schreiben-a1-1-27/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-27/fields/1/label": {
+    "text": "Départ de",
+    "source": "c522ff4f"
+  },
+  "schreiben-a1-1-27/fields/1/explanation": {
+    "text": "[[von … nach]] : la ville après [[von]] est le départ : [[von Hannover nach Rom]].",
+    "source": "12559810"
+  },
+  "schreiben-a1-1-27/fields/2/label": {
+    "text": "Destination",
+    "source": "7712be45"
+  },
+  "schreiben-a1-1-27/fields/2/explanation": {
+    "text": "[[nach]] indique la destination : [[nach Rom]].",
+    "source": "3a53ebef"
+  },
+  "schreiben-a1-1-27/fields/3/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-27/fields/4/label": {
+    "text": "Aller-retour (oui / non)",
+    "source": "12f8d814"
+  },
+  "schreiben-a1-1-27/fields/4/explanation": {
+    "text": "Si la personne revient aussi, on écrit [[ja]] : [[fliegt sie zurück]].",
+    "source": "2e7436aa"
+  },
+  "schreiben-a1-1-27/fields/5/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-27/fields/5/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[reist allein]].",
+    "source": "0f5084fb"
+  },
+  "schreiben-a1-1-27/fields/6/label": {
+    "text": "Repas (avec viande / végétarien)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-27/fields/6/explanation": {
+    "text": "[[vegetarisch]] signifie sans viande : [[Sie isst kein Fleisch]].",
+    "source": "d500d7b4"
+  },
+  "schreiben-a1-1-27/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Reiseziel]] ?",
+    "source": "a257dd24"
+  },
+  "schreiben-a1-1-27/choices/0/explanation": {
+    "text": "[[nach]] indique la destination.",
+    "source": "c29962fd"
+  },
+  "schreiben-a1-1-28/title": {
+    "text": "Au camping",
+    "source": "581fa2d3"
+  },
+  "schreiben-a1-1-28/situation": {
+    "text": "Vos amis [[Ole]] et [[Rike Jansen]] font du camping à la mer du Nord. Ils arrivent le 3 juillet et repartent le 8 juillet. Ils ont deux enfants et un chien. Ils viennent en voiture. Le numéro d’[[Ole]] est le 0174 20 19 18.",
+    "source": "97c9fd17"
+  },
+  "schreiben-a1-1-28/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-28/fields/0/explanation": {
+    "text": "[[Familienname]] est le nom de famille, il vient après le prénom : [[Ole und Rike Jansen]].",
+    "source": "0eafe9dd"
+  },
+  "schreiben-a1-1-28/fields/1/label": {
+    "text": "Arrivée",
+    "source": "af660d09"
+  },
+  "schreiben-a1-1-28/fields/2/label": {
+    "text": "Nombre de nuits",
+    "source": "bf5995fb"
+  },
+  "schreiben-a1-1-28/fields/2/explanation": {
+    "text": "On compte les nuits entre l’arrivée et le départ : [[am 3. Juli an und fahren am 8. Juli]].",
+    "source": "c6ef1ae9"
+  },
+  "schreiben-a1-1-28/fields/3/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-28/fields/3/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[Ole und Rike Jansen … zwei Kinder]].",
+    "source": "66e44d10"
+  },
+  "schreiben-a1-1-28/fields/4/label": {
+    "text": "Type d’animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-28/fields/4/explanation": {
+    "text": "[[Tierart]] est le type d’animal, pas son nom : [[und einen Hund]].",
+    "source": "cc3aebbe"
+  },
+  "schreiben-a1-1-28/fields/5/label": {
+    "text": "Place de parking (oui / non)",
+    "source": "73b0e9a2"
+  },
+  "schreiben-a1-1-28/fields/5/explanation": {
+    "text": "Une personne en voiture a besoin d’un [[Parkplatz]] : [[kommen mit dem Auto]].",
+    "source": "6f416244"
+  },
+  "schreiben-a1-1-28/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-28/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Zahl der Nächte]] ?",
+    "source": "718f5e55"
+  },
+  "schreiben-a1-1-28/choices/0/explanation": {
+    "text": "On compte les nuits entre l’arrivée et le départ.",
+    "source": "667313b0"
+  },
+  "schreiben-a1-1-29/title": {
+    "text": "Une veste sur Internet",
+    "source": "4b7c54c6"
+  },
+  "schreiben-a1-1-29/situation": {
+    "text": "Votre père Habib Saidi achète une veste sur Internet. Il lui faut la taille 52 et il la veut en marron. Il habite à 28195 [[Bremen]], [[Weserstraße]] 5. Le samedi, il est toujours à la maison. Il en veut deux, car son frère a aussi besoin d’une veste.",
+    "source": "7d895a16"
+  },
+  "schreiben-a1-1-29/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-29/fields/1/label": {
+    "text": "Article",
+    "source": "4c67cc71"
+  },
+  "schreiben-a1-1-29/fields/2/label": {
+    "text": "Taille",
+    "source": "642b86b8"
+  },
+  "schreiben-a1-1-29/fields/2/explanation": {
+    "text": "[[Größe]] est la taille, en chiffres ou en lettres : [[braucht Größe 52]].",
+    "source": "ebef572f"
+  },
+  "schreiben-a1-1-29/fields/3/label": {
+    "text": "Couleur",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-29/fields/3/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule : [[in Braun]].",
+    "source": "3a97e50d"
+  },
+  "schreiben-a1-1-29/fields/4/label": {
+    "text": "Quantité",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-29/fields/4/explanation": {
+    "text": "[[Anzahl]] est le nombre d’articles voulus : [[zwei Stück]].",
+    "source": "083631b3"
+  },
+  "schreiben-a1-1-29/fields/5/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-29/fields/5/explanation": {
+    "text": "Dans une adresse, la rue vient avant le numéro : [[in 28195 Bremen, Weserstraße 5]].",
+    "source": "29e7793d"
+  },
+  "schreiben-a1-1-29/fields/6/label": {
+    "text": "Jour de livraison",
+    "source": "a9bde679"
+  },
+  "schreiben-a1-1-29/fields/6/explanation": {
+    "text": "[[liefern]] signifie livrer : on choisit le jour où la personne est chez elle : [[Am Samstag ist er immer zu Hause]].",
+    "source": "3ab9da4f"
+  },
+  "schreiben-a1-1-29/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Größe]] ?",
+    "source": "892d7249"
+  },
+  "schreiben-a1-1-29/choices/0/explanation": {
+    "text": "[[Größe]] est la taille, en chiffres ou en lettres.",
+    "source": "69519fa6"
+  },
+  "schreiben-a1-1-30/title": {
+    "text": "Nouveau chez le dentiste",
+    "source": "f8f41cca"
+  },
+  "schreiben-a1-1-30/situation": {
+    "text": "Votre tante Mounira Ghali va chez un nouveau dentiste. Elle est née le 17 avril 1969. Elle est assurée à la [[Rheinkasse]] et prend un comprimé tous les jours. Elle a mal aux dents, en haut à gauche. Mounira habite à [[Bonn]] et est cuisinière.",
+    "source": "7aa43f2a"
+  },
+  "schreiben-a1-1-30/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-30/fields/1/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-30/fields/1/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 17. April 1969 geboren]].",
+    "source": "b008280a"
+  },
+  "schreiben-a1-1-30/fields/2/label": {
+    "text": "Assurance maladie",
+    "source": "8dfbefe1"
+  },
+  "schreiben-a1-1-30/fields/2/explanation": {
+    "text": "[[Krankenkasse]] est l’assurance maladie, son nom vient après [[versichert bei]] : [[bei der „Rheinkasse“ versichert]].",
+    "source": "a929b186"
+  },
+  "schreiben-a1-1-30/fields/3/label": {
+    "text": "Médicaments (oui / non)",
+    "source": "18c94f8c"
+  },
+  "schreiben-a1-1-30/fields/3/explanation": {
+    "text": "Si la personne ne prend rien, on écrit [[nein]] : [[nimmt jeden Tag eine Tablette]].",
+    "source": "9a775065"
+  },
+  "schreiben-a1-1-30/fields/4/label": {
+    "text": "Douleurs (où ?)",
+    "source": "2f1f242d"
+  },
+  "schreiben-a1-1-30/fields/5/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-30/fields/5/explanation": {
+    "text": "[[Wohnort]] est la ville où la personne habite, du verbe [[wohnen]] : [[wohnt in Bonn]].",
+    "source": "90f9ba50"
+  },
+  "schreiben-a1-1-30/fields/6/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-30/fields/6/explanation": {
+    "text": "Après [[arbeiten als]] ou [[sein]], la profession n’a pas d’article : [[arbeitet als Köchin]].",
+    "source": "605bd71e"
+  },
+  "schreiben-a1-1-30/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Schmerzen]] ?",
+    "source": "e44fb577"
+  },
+  "schreiben-a1-1-30/choices/0/explanation": {
+    "text": "On écrit la partie du corps qui fait mal.",
+    "source": "b387f6ac"
+  },
+  "schreiben-a1-1-31/title": {
+    "text": "Le club de football",
+    "source": "0aeb5ffd"
+  },
+  "schreiben-a1-1-31/situation": {
+    "text": "Mme [[Kone]] inscrit son fils [[Ismael]] au club. Ismael a onze ans et veut jouer au football. Il chausse du 37. L’entraînement est le lundi à 17 heures. En cas d’urgence, le club peut appeler sa sœur [[Mariam]].",
+    "source": "af099b82"
+  },
+  "schreiben-a1-1-31/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-31/fields/1/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-31/fields/1/explanation": {
+    "text": "[[Vorname]] est le prénom : [[ihren Sohn Ismael]].",
+    "source": "7d3972d7"
+  },
+  "schreiben-a1-1-31/fields/2/label": {
+    "text": "Sport",
+    "source": "4585b9a8"
+  },
+  "schreiben-a1-1-31/fields/2/explanation": {
+    "text": "Le nom du sport prend une majuscule car c’est un nom : [[möchte Fußball spielen]].",
+    "source": "e4504335"
+  },
+  "schreiben-a1-1-31/fields/3/label": {
+    "text": "Taille",
+    "source": "642b86b8"
+  },
+  "schreiben-a1-1-31/fields/3/explanation": {
+    "text": "[[Größe]] est la taille, en chiffres ou en lettres : [[Seine Schuhgröße ist 37]].",
+    "source": "db1597a8"
+  },
+  "schreiben-a1-1-31/fields/4/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-31/fields/4/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[ist am Montag]].",
+    "source": "7d0df826"
+  },
+  "schreiben-a1-1-31/fields/5/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-31/fields/6/label": {
+    "text": "Contact en cas d’urgence",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-31/fields/6/explanation": {
+    "text": "[[im Notfall]] signifie en cas d’urgence : on écrit le nom de la personne à appeler : [[seine Schwester Mariam anrufen]].",
+    "source": "fb388561"
+  },
+  "schreiben-a1-1-31/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Sportart]] ?",
+    "source": "f910b721"
+  },
+  "schreiben-a1-1-31/choices/0/explanation": {
+    "text": "Le nom du sport prend une majuscule car c’est un nom.",
+    "source": "fbd627cb"
+  },
+  "schreiben-a1-1-32/title": {
+    "text": "Déclaration de domicile",
+    "source": "0e64a00a"
+  },
+  "schreiben-a1-1-32/situation": {
+    "text": "Votre connaissance [[Oksana Melnyk]] habite depuis le 1er mars à 24103 [[Kiel]], [[Fördeweg]] 22. Elle est née le 25 septembre 1988 à Odessa. Elle vient d’Ukraine et est mariée. Son mari [[Taras]] et sa fille habitent aussi dans l’appartement.",
+    "source": "2f47d6f3"
+  },
+  "schreiben-a1-1-32/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-32/fields/0/explanation": {
+    "text": "[[Familienname]] est le nom de famille, il vient après le prénom : [[Oksana Melnyk]].",
+    "source": "809f6995"
+  },
+  "schreiben-a1-1-32/fields/1/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-32/fields/2/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-32/fields/2/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 25. September 1988]].",
+    "source": "078daec1"
+  },
+  "schreiben-a1-1-32/fields/3/label": {
+    "text": "Lieu de naissance",
+    "source": "2ab93d5f"
+  },
+  "schreiben-a1-1-32/fields/3/explanation": {
+    "text": "[[geboren in]] indique le lieu de naissance, pas le domicile actuel : [[in Odessa geboren]].",
+    "source": "3b4926da"
+  },
+  "schreiben-a1-1-32/fields/4/label": {
+    "text": "Situation de famille (célibataire / marié)",
+    "source": "846b4efb"
+  },
+  "schreiben-a1-1-32/fields/4/explanation": {
+    "text": "[[verheiratet]] signifie marié, [[ledig]] signifie célibataire : [[und ist verheiratet]].",
+    "source": "66aa2930"
+  },
+  "schreiben-a1-1-32/fields/5/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-32/fields/6/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-32/fields/6/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[Ihr Mann Taras und ihre Tochter]].",
+    "source": "1fb22a19"
+  },
+  "schreiben-a1-1-32/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Straße, Hausnummer]] ?",
+    "source": "e6ff65b8"
+  },
+  "schreiben-a1-1-32/choices/0/explanation": {
+    "text": "Dans une adresse, la rue vient avant le numéro.",
+    "source": "87af6ec2"
+  },
+  "schreiben-a1-1-33/title": {
+    "text": "Un cours de couture",
+    "source": "19b035dd"
+  },
+  "schreiben-a1-1-33/situation": {
+    "text": "Votre belle-mère Zohra Meddeb veut apprendre à coudre. Elle a 60 ans et n’a le temps que le matin. Le cours commence le 9 octobre et a toujours lieu le jeudi. Il dure dix semaines. Zohra habite à [[Kassel]], [[Akazienweg]] 8.",
+    "source": "db2cb759"
+  },
+  "schreiben-a1-1-33/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-33/fields/1/label": {
+    "text": "Cours",
+    "source": "1119c6f9"
+  },
+  "schreiben-a1-1-33/fields/1/explanation": {
+    "text": "[[möchte … lernen]] ou [[einen …kurs machen]] indique le cours voulu : [[möchte nähen lernen]].",
+    "source": "cbf6a9e4"
+  },
+  "schreiben-a1-1-33/fields/2/label": {
+    "text": "Horaire du cours (matin / soir)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-33/fields/2/explanation": {
+    "text": "On choisit le moment où la personne est libre, pas ses heures de travail : [[nur am Vormittag Zeit]].",
+    "source": "99173a53"
+  },
+  "schreiben-a1-1-33/fields/3/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-33/fields/3/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[beginnt am 9. Oktober]].",
+    "source": "af757aff"
+  },
+  "schreiben-a1-1-33/fields/4/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-33/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-33/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[Er dauert zehn Wochen]].",
+    "source": "7cf3fe02"
+  },
+  "schreiben-a1-1-33/fields/6/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-33/fields/6/explanation": {
+    "text": "[[Wohnort]] est la ville où la personne habite, du verbe [[wohnen]] : [[wohnt in Kassel]].",
+    "source": "7ee3ab60"
+  },
+  "schreiben-a1-1-33/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Kurszeit]] ?",
+    "source": "cda59631"
+  },
+  "schreiben-a1-1-33/choices/0/explanation": {
+    "text": "On choisit le moment où la personne est libre, pas ses heures de travail.",
+    "source": "da29a043"
+  },
+  "schreiben-a1-1-34/title": {
+    "text": "La course de la ville",
+    "source": "d16afda2"
+  },
+  "schreiben-a1-1-34/situation": {
+    "text": "Votre colocataire [[Emeka Obi]] veut participer à la course de la ville. Il est étudiant, a 23 ans et court cinq kilomètres. Il vient du Nigeria. Il lui faut un t-shirt en taille [[L]]. La course est le 11 mai. Son e-mail est [[emeka@post.example]].",
+    "source": "abebf471"
+  },
+  "schreiben-a1-1-34/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-34/fields/1/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-34/fields/1/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[23 Jahre alt]].",
+    "source": "8a235edf"
+  },
+  "schreiben-a1-1-34/fields/2/label": {
+    "text": "Sexe (masculin / féminin)",
+    "source": "d1609f29"
+  },
+  "schreiben-a1-1-34/fields/2/explanation": {
+    "text": "[[männlich]] signifie masculin, [[weiblich]] féminin : [[Er ist Student]].",
+    "source": "43ed955b"
+  },
+  "schreiben-a1-1-34/fields/3/label": {
+    "text": "Pays d’origine",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-34/fields/3/explanation": {
+    "text": "[[kommen aus]] indique le pays d’origine : [[kommt aus Nigeria]].",
+    "source": "e4b2f8df"
+  },
+  "schreiben-a1-1-34/fields/4/label": {
+    "text": "Taille",
+    "source": "642b86b8"
+  },
+  "schreiben-a1-1-34/fields/4/explanation": {
+    "text": "[[Größe]] est la taille, en chiffres ou en lettres : [[in Größe L]].",
+    "source": "9332169a"
+  },
+  "schreiben-a1-1-34/fields/5/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-34/fields/6/label": {
+    "text": "E-mail",
+    "source": "d59e71ee"
+  },
+  "schreiben-a1-1-34/fields/6/explanation": {
+    "text": "Une adresse e-mail contient toujours le signe [[@]] : [[emeka@post.example]].",
+    "source": "1abdc200"
+  },
+  "schreiben-a1-1-34/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Heimatland]] ?",
+    "source": "8e21a08f"
+  },
+  "schreiben-a1-1-34/choices/0/explanation": {
+    "text": "[[kommen aus]] indique le pays d’origine.",
+    "source": "e271abf3"
+  },
+  "schreiben-a1-1-35/title": {
+    "text": "Des fleurs pour maman",
+    "source": "08a9ee57"
+  },
+  "schreiben-a1-1-35/situation": {
+    "text": "Votre frère [[Malik Osmani]] envoie des fleurs à sa mère pour son anniversaire. Elle s’appelle [[Hanife Osmani]] et habite à [[Ulm]], [[Donauweg]] 13. Malik commande vingt roses de couleur rose. Elles doivent arriver le 5 mars. Il paie par carte.",
+    "source": "f035d1d8"
+  },
+  "schreiben-a1-1-35/fields/0/label": {
+    "text": "Destinataire",
+    "source": "b9eef541"
+  },
+  "schreiben-a1-1-35/fields/0/explanation": {
+    "text": "[[Empfänger]] reçoit le colis, [[Absender]] l’envoie : [[Sie heißt Hanife Osmani]].",
+    "source": "1de70b05"
+  },
+  "schreiben-a1-1-35/fields/1/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-35/fields/2/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-35/fields/3/label": {
+    "text": "Article",
+    "source": "4c67cc71"
+  },
+  "schreiben-a1-1-35/fields/3/explanation": {
+    "text": "Dans une commande, [[Artikel]] est le produit, écrit avec une majuscule : [[zwanzig Rosen]].",
+    "source": "6cb93c88"
+  },
+  "schreiben-a1-1-35/fields/4/label": {
+    "text": "Couleur",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-35/fields/4/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule : [[in Rosa]].",
+    "source": "6c47c0ba"
+  },
+  "schreiben-a1-1-35/fields/5/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-35/fields/5/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 5. März]].",
+    "source": "d8d7974b"
+  },
+  "schreiben-a1-1-35/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-35/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-35/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Datum]] ?",
+    "source": "280049e7"
+  },
+  "schreiben-a1-1-35/choices/0/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois.",
+    "source": "9aedb95e"
+  },
+  "schreiben-a1-1-36/title": {
+    "text": "À l’hôpital",
+    "source": "00de7096"
+  },
+  "schreiben-a1-1-36/situation": {
+    "text": "Votre voisin [[Wilhelm Stark]] doit aller à l’hôpital, car il a un problème au genou. Il a 74 ans et habite seul. Il prend des médicaments tous les matins. Il reste cinq jours à l’hôpital. Sa fille [[Petra Stark]] l’aide, on peut toujours l’appeler.",
+    "source": "c1cbea45"
+  },
+  "schreiben-a1-1-36/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-36/fields/1/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-36/fields/2/label": {
+    "text": "Douleurs (où ?)",
+    "source": "2f1f242d"
+  },
+  "schreiben-a1-1-36/fields/2/explanation": {
+    "text": "On écrit la partie du corps qui fait mal : [[sein Knie ist kaputt]].",
+    "source": "eda194dd"
+  },
+  "schreiben-a1-1-36/fields/3/label": {
+    "text": "Médicaments (oui / non)",
+    "source": "18c94f8c"
+  },
+  "schreiben-a1-1-36/fields/3/explanation": {
+    "text": "Si la personne ne prend rien, on écrit [[nein]] : [[nimmt jeden Morgen Medikamente]].",
+    "source": "75acd629"
+  },
+  "schreiben-a1-1-36/fields/4/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-36/fields/4/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[bleibt fünf Tage]].",
+    "source": "36163ddb"
+  },
+  "schreiben-a1-1-36/fields/5/label": {
+    "text": "Sexe (masculin / féminin)",
+    "source": "d1609f29"
+  },
+  "schreiben-a1-1-36/fields/5/explanation": {
+    "text": "[[männlich]] signifie masculin, [[weiblich]] féminin : [[sein Knie … Er ist 74 Jahre alt]].",
+    "source": "56feb496"
+  },
+  "schreiben-a1-1-36/fields/6/label": {
+    "text": "Contact en cas d’urgence",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-36/fields/6/explanation": {
+    "text": "[[im Notfall]] signifie en cas d’urgence : on écrit le nom de la personne à appeler : [[Seine Tochter Petra Stark]].",
+    "source": "7dc9b56b"
+  },
+  "schreiben-a1-1-36/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Medikamente]] ?",
+    "source": "c4bf1ac4"
+  },
+  "schreiben-a1-1-36/choices/0/explanation": {
+    "text": "Si la personne ne prend rien, on écrit [[nein]].",
+    "source": "d15ec7a2"
+  },
+  "schreiben-a1-1-37/title": {
+    "text": "Des places de concert",
+    "source": "c55908a3"
+  },
+  "schreiben-a1-1-37/situation": {
+    "text": "Votre collègue [[Silvia Moser]] achète des places de concert. Elle y va avec son mari et deux amies. Le concert est le 30 novembre à 20 heures à [[Graz]]. Une place coûte 25 euros. Silvia paie en espèces à la caisse.",
+    "source": "02744a32"
+  },
+  "schreiben-a1-1-37/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-37/fields/1/label": {
+    "text": "Où ?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-37/fields/1/explanation": {
+    "text": "[[wo]] demande le lieu : [[in Graz]].",
+    "source": "0450bb13"
+  },
+  "schreiben-a1-1-37/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-37/fields/2/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 30. November]].",
+    "source": "358983a3"
+  },
+  "schreiben-a1-1-37/fields/3/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-37/fields/3/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[um 20 Uhr]].",
+    "source": "04ed257b"
+  },
+  "schreiben-a1-1-37/fields/4/label": {
+    "text": "Quantité",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-37/fields/4/explanation": {
+    "text": "[[Anzahl]] est le nombre d’articles voulus : [[mit ihrem Mann und zwei Freundinnen]].",
+    "source": "4d6e6523"
+  },
+  "schreiben-a1-1-37/fields/5/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-37/fields/5/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt bar]].",
+    "source": "9f72659d"
+  },
+  "schreiben-a1-1-37/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Wo]] ?",
+    "source": "02104304"
+  },
+  "schreiben-a1-1-37/choices/0/explanation": {
+    "text": "[[wo]] demande le lieu.",
+    "source": "dc523358"
+  },
+  "schreiben-a1-1-38/title": {
+    "text": "Du soutien en maths",
+    "source": "7b12ae69"
+  },
+  "schreiben-a1-1-38/situation": {
+    "text": "M. [[Schuster]] cherche un professeur pour sa fille [[Nele]]. Nele est en classe [[6a]] et a besoin d’aide en mathématiques. Elle a le temps le mercredi après-midi, de 15 à 16 heures. La famille [[Schuster]] habite à [[Erfurt]]. M. Schuster paie chaque heure en espèces.",
+    "source": "e98d96f8"
+  },
+  "schreiben-a1-1-38/fields/0/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-38/fields/0/explanation": {
+    "text": "[[Vorname]] est le prénom : [[seine Tochter Nele]].",
+    "source": "934429c9"
+  },
+  "schreiben-a1-1-38/fields/1/label": {
+    "text": "Classe",
+    "source": "7d1c304a"
+  },
+  "schreiben-a1-1-38/fields/1/explanation": {
+    "text": "À l’école, [[Klasse]] est la classe : [[geht in die Klasse 6a]].",
+    "source": "1a8e24f4"
+  },
+  "schreiben-a1-1-38/fields/2/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-38/fields/2/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[am Mittwochnachmittag Zeit]].",
+    "source": "6c144837"
+  },
+  "schreiben-a1-1-38/fields/3/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-38/fields/4/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-38/fields/4/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[von 15 bis 16 Uhr]].",
+    "source": "5cf026da"
+  },
+  "schreiben-a1-1-38/fields/5/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-38/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-38/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[jede Stunde bar]].",
+    "source": "d27d102e"
+  },
+  "schreiben-a1-1-38/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Dauer]] ?",
+    "source": "8598caa9"
+  },
+  "schreiben-a1-1-38/choices/0/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]].",
+    "source": "243fc215"
+  },
+  "schreiben-a1-1-39/title": {
+    "text": "Le réparateur arrive",
+    "source": "a2e030f2"
+  },
+  "schreiben-a1-1-39/situation": {
+    "text": "La douche est cassée chez votre amie [[Vesna Kralj]]. Vesna habite [[Turmstraße]] 40, au deuxième étage. Elle travaille beaucoup et n’est chez elle que le lundi. Le réparateur peut venir à partir de huit heures. Le numéro de Vesna est le 0160 48 47 46.",
+    "source": "dc17d12a"
+  },
+  "schreiben-a1-1-39/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-39/fields/1/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-39/fields/1/explanation": {
+    "text": "Dans une adresse, la rue vient avant le numéro : [[in der Turmstraße 40]].",
+    "source": "6926ed9d"
+  },
+  "schreiben-a1-1-39/fields/2/label": {
+    "text": "Étage",
+    "source": "c83bae9a"
+  },
+  "schreiben-a1-1-39/fields/2/explanation": {
+    "text": "[[im … Stock]] indique l’étage : [[im zweiten Stock]].",
+    "source": "79bf4d0a"
+  },
+  "schreiben-a1-1-39/fields/3/label": {
+    "text": "Problème",
+    "source": "b62cfa79"
+  },
+  "schreiben-a1-1-39/fields/3/explanation": {
+    "text": "[[kaputt sein]] et [[nicht funktionieren]] indiquent le problème : [[ist die Dusche kaputt]].",
+    "source": "90bc2218"
+  },
+  "schreiben-a1-1-39/fields/4/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-39/fields/4/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[nur am Montag zu Hause]].",
+    "source": "42937d8a"
+  },
+  "schreiben-a1-1-39/fields/5/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-39/fields/5/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[ab acht Uhr kommen]].",
+    "source": "5b893ac9"
+  },
+  "schreiben-a1-1-39/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-39/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Problem]] ?",
+    "source": "859c8927"
+  },
+  "schreiben-a1-1-39/choices/0/explanation": {
+    "text": "[[kaputt sein]] et [[nicht funktionieren]] indiquent le problème.",
+    "source": "90aadbbd"
+  },
+  "schreiben-a1-1-40/title": {
+    "text": "L’abonnement mensuel",
+    "source": "62d672a4"
+  },
+  "schreiben-a1-1-40/situation": {
+    "text": "Votre cousine Hajer Jlassi a besoin d’un abonnement mensuel. Elle est étudiante et née le 19 novembre 2003. Elle va tous les jours à l’université en métro. L’abonnement doit être valable à partir du 1er octobre. Hajer habite à [[Nürnberg]]. Elle paie par carte.",
+    "source": "113b9f59"
+  },
+  "schreiben-a1-1-40/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-40/fields/0/explanation": {
+    "text": "[[Familienname]] est le nom de famille, il vient après le prénom : [[Hajer Jlassi]].",
+    "source": "f9242824"
+  },
+  "schreiben-a1-1-40/fields/1/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-40/fields/1/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 19. November 2003 geboren]].",
+    "source": "a37c1590"
+  },
+  "schreiben-a1-1-40/fields/2/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-40/fields/3/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-40/fields/3/explanation": {
+    "text": "Après [[arbeiten als]] ou [[sein]], la profession n’a pas d’article : [[Sie ist Studentin]].",
+    "source": "ccd36a8b"
+  },
+  "schreiben-a1-1-40/fields/4/label": {
+    "text": "Moyen de transport",
+    "source": "70419141"
+  },
+  "schreiben-a1-1-40/fields/4/explanation": {
+    "text": "Dans le texte, le transport vient avec [[mit]] ; dans le formulaire, on écrit seulement le nom : [[mit der U-Bahn]].",
+    "source": "0b604425"
+  },
+  "schreiben-a1-1-40/fields/5/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-40/fields/5/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[ab dem 1. Oktober]].",
+    "source": "e541f139"
+  },
+  "schreiben-a1-1-40/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-40/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Verkehrsmittel]] ?",
+    "source": "0eb2ced9"
+  },
+  "schreiben-a1-1-40/choices/0/explanation": {
+    "text": "Dans le texte, le transport vient avec [[mit]] ; dans le formulaire, on écrit seulement le nom.",
+    "source": "19d4e969"
+  },
+  "schreiben-a1-1-41/title": {
+    "text": "Danser à deux",
+    "source": "4bc2ae62"
+  },
+  "schreiben-a1-1-41/situation": {
+    "text": "Vos voisins [[Jutta]] et [[Werner Kuhn]] veulent suivre un cours de danse. Ils ont le temps le vendredi à 19 heures. Le cours commence le 21 février et dure six semaines. Werner paie par carte. Leur téléphone est toujours allumé : 0371 65 43 21.",
+    "source": "6a6cd4bf"
+  },
+  "schreiben-a1-1-41/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-41/fields/0/explanation": {
+    "text": "[[Familienname]] est le nom de famille, il vient après le prénom : [[Jutta und Werner Kuhn]].",
+    "source": "1c76dc44"
+  },
+  "schreiben-a1-1-41/fields/1/label": {
+    "text": "Cours",
+    "source": "1119c6f9"
+  },
+  "schreiben-a1-1-41/fields/2/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-41/fields/2/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[Jutta und Werner Kuhn]].",
+    "source": "52894913"
+  },
+  "schreiben-a1-1-41/fields/3/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-41/fields/3/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[am Freitag um 19 Uhr]].",
+    "source": "f5956295"
+  },
+  "schreiben-a1-1-41/fields/4/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-41/fields/4/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[beginnt am 21. Februar]].",
+    "source": "c16e47d0"
+  },
+  "schreiben-a1-1-41/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-41/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[dauert sechs Wochen]].",
+    "source": "cca1359c"
+  },
+  "schreiben-a1-1-41/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-41/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Anzahl der Personen]] ?",
+    "source": "1ea5555d"
+  },
+  "schreiben-a1-1-41/choices/0/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve.",
+    "source": "2ca0a45d"
+  },
+  "schreiben-a1-1-42/title": {
+    "text": "Commander une pizza",
+    "source": "d4b8fb75"
+  },
+  "schreiben-a1-1-42/situation": {
+    "text": "Votre ami [[Matteo Ricci]] commande à manger chez lui. Il veut trois pizzas, toutes sans viande. Il habite à [[Kiel]], [[Hafenstraße]] 9, au premier étage. Le livreur doit venir à 19 heures. Matteo a 40 euros et paie en espèces.",
+    "source": "c81c2d0d"
+  },
+  "schreiben-a1-1-42/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-42/fields/1/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-42/fields/2/label": {
+    "text": "Étage",
+    "source": "c83bae9a"
+  },
+  "schreiben-a1-1-42/fields/2/explanation": {
+    "text": "[[im … Stock]] indique l’étage : [[im ersten Stock]].",
+    "source": "729ec703"
+  },
+  "schreiben-a1-1-42/fields/3/label": {
+    "text": "Quantité",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-42/fields/3/explanation": {
+    "text": "[[Anzahl]] est le nombre d’articles voulus : [[drei Pizzen]].",
+    "source": "9313ff6c"
+  },
+  "schreiben-a1-1-42/fields/4/label": {
+    "text": "Repas (avec viande / végétarien)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-42/fields/4/explanation": {
+    "text": "[[vegetarisch]] signifie sans viande : [[ohne Fleisch]].",
+    "source": "2df589eb"
+  },
+  "schreiben-a1-1-42/fields/5/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-42/fields/5/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[um 19 Uhr kommen]].",
+    "source": "5f82a1bc"
+  },
+  "schreiben-a1-1-42/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-42/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt bar]].",
+    "source": "9f72659d"
+  },
+  "schreiben-a1-1-42/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Zahlungsweise]] ?",
+    "source": "16505817"
+  },
+  "schreiben-a1-1-42/choices/0/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte.",
+    "source": "224b50f4"
+  },
+  "schreiben-a1-1-43/title": {
+    "text": "Travailler dans un café",
+    "source": "73691cf5"
+  },
+  "schreiben-a1-1-43/situation": {
+    "text": "Votre colocataire Noor Khalaf veut travailler au café [[Morgenrot]]. Elle a 21 ans et est étudiante. Elle vient d’Irak. Elle a déjà travaillé un an comme serveuse. Elle peut travailler 15 heures par semaine, de préférence le matin. Elle peut commencer le 1er avril.",
+    "source": "8069391d"
+  },
+  "schreiben-a1-1-43/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-43/fields/1/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-43/fields/1/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[Sie ist 21]].",
+    "source": "5d731525"
+  },
+  "schreiben-a1-1-43/fields/2/label": {
+    "text": "Pays d’origine",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-43/fields/2/explanation": {
+    "text": "[[kommen aus]] indique le pays d’origine : [[aus dem Irak]].",
+    "source": "f565ac25"
+  },
+  "schreiben-a1-1-43/fields/3/label": {
+    "text": "Profession",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-43/fields/4/label": {
+    "text": "Heures par semaine",
+    "source": "7e5eb8ac"
+  },
+  "schreiben-a1-1-43/fields/4/explanation": {
+    "text": "[[pro Woche]] signifie par semaine : [[15 Stunden pro Woche]].",
+    "source": "1d95f124"
+  },
+  "schreiben-a1-1-43/fields/5/label": {
+    "text": "Horaire du cours (matin / soir)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-43/fields/5/explanation": {
+    "text": "On choisit le moment où la personne est libre, pas ses heures de travail : [[am liebsten am Vormittag]].",
+    "source": "17791b1e"
+  },
+  "schreiben-a1-1-43/fields/6/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-43/fields/6/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[am 1. April anfangen]].",
+    "source": "3fc7e21c"
+  },
+  "schreiben-a1-1-43/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Stunden pro Woche]] ?",
+    "source": "4fa3e0cc"
+  },
+  "schreiben-a1-1-43/choices/0/explanation": {
+    "text": "[[pro Woche]] signifie par semaine.",
+    "source": "8e9c5b10"
+  },
+  "schreiben-a1-1-44/title": {
+    "text": "Vacances à la ferme",
+    "source": "e1db37c5"
+  },
+  "schreiben-a1-1-44/situation": {
+    "text": "La famille [[Yildiz]] passe ses vacances à la ferme. Elle arrive le 25 juillet et reste sept nuits. Les parents, la grand-mère et deux enfants viennent. Tous veulent y prendre le petit déjeuner. Un chien vient aussi. M. Yildiz paie par carte.",
+    "source": "47a6b406"
+  },
+  "schreiben-a1-1-44/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-44/fields/1/label": {
+    "text": "Arrivée",
+    "source": "af660d09"
+  },
+  "schreiben-a1-1-44/fields/2/label": {
+    "text": "Nombre de nuits",
+    "source": "bf5995fb"
+  },
+  "schreiben-a1-1-44/fields/2/explanation": {
+    "text": "On compte les nuits entre l’arrivée et le départ : [[bleibt sieben Nächte]].",
+    "source": "bad9a8bf"
+  },
+  "schreiben-a1-1-44/fields/3/label": {
+    "text": "Adultes",
+    "source": "e3329290"
+  },
+  "schreiben-a1-1-44/fields/3/explanation": {
+    "text": "[[Erwachsene]] : les personnes de 18 ans et plus, sans les enfants : [[die Eltern, die Oma]].",
+    "source": "f0d344a5"
+  },
+  "schreiben-a1-1-44/fields/4/label": {
+    "text": "Enfants",
+    "source": "921f3ebc"
+  },
+  "schreiben-a1-1-44/fields/4/explanation": {
+    "text": "Ici, on écrit seulement le nombre d’enfants : [[zwei Kinder]].",
+    "source": "fe0446af"
+  },
+  "schreiben-a1-1-44/fields/5/label": {
+    "text": "Petit déjeuner (oui / non)",
+    "source": "d778e368"
+  },
+  "schreiben-a1-1-44/fields/5/explanation": {
+    "text": "On écrit [[ja]] si la personne veut le petit déjeuner, sinon [[nein]] : [[möchten dort frühstücken]].",
+    "source": "2a53159f"
+  },
+  "schreiben-a1-1-44/fields/6/label": {
+    "text": "Type d’animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-44/fields/6/explanation": {
+    "text": "[[Tierart]] est le type d’animal, pas son nom : [[Ein Hund kommt auch mit]].",
+    "source": "d3a460f5"
+  },
+  "schreiben-a1-1-44/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Kinder]] ?",
+    "source": "12341d63"
+  },
+  "schreiben-a1-1-44/choices/0/explanation": {
+    "text": "Ici, on écrit seulement le nombre d’enfants.",
+    "source": "3e5cfddd"
+  },
+  "schreiben-a1-1-45/title": {
+    "text": "Louer une voiture",
+    "source": "41d7eb4e"
+  },
+  "schreiben-a1-1-45/situation": {
+    "text": "Votre chef [[Klaus Hartmann]] loue une voiture. Il est né le 2 mai 1971 et a le permis de conduire. Il prend la voiture le 16 septembre à huit heures à [[Münster]]. Il en a besoin trois jours. Il ne veut pas de voiture blanche, mais une bleue. Il paie par carte.",
+    "source": "f561965d"
+  },
+  "schreiben-a1-1-45/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-45/fields/1/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-45/fields/1/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 2. Mai 1971 geboren]].",
+    "source": "e0ee2654"
+  },
+  "schreiben-a1-1-45/fields/2/label": {
+    "text": "Permis de conduire (oui / non)",
+    "source": "ef22bf0f"
+  },
+  "schreiben-a1-1-45/fields/2/explanation": {
+    "text": "[[der Führerschein]] est le permis ; [[kein]] veut dire [[nein]] : [[hat einen Führerschein]].",
+    "source": "fca09064"
+  },
+  "schreiben-a1-1-45/fields/3/label": {
+    "text": "Où ?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-45/fields/4/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-45/fields/4/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 16. September]].",
+    "source": "512683ae"
+  },
+  "schreiben-a1-1-45/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-45/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[braucht es drei Tage]].",
+    "source": "20b6e0c5"
+  },
+  "schreiben-a1-1-45/fields/6/label": {
+    "text": "Couleur",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-45/fields/6/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule : [[sondern ein blaues Auto]].",
+    "source": "75aceec8"
+  },
+  "schreiben-a1-1-45/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Führerschein]] ?",
+    "source": "5c2e353e"
+  },
+  "schreiben-a1-1-45/choices/0/explanation": {
+    "text": "[[der Führerschein]] est le permis ; [[kein]] veut dire [[nein]].",
+    "source": "eddedf42"
+  },
+  "schreiben-a1-1-46/title": {
+    "text": "Cherche baby-sitter",
+    "source": "10883993"
+  },
+  "schreiben-a1-1-46/situation": {
+    "text": "Mme [[Costa]] cherche un baby-sitter pour ses fils [[Luis]] et [[Tomas]]. Luis a trois ans et Tomas six ans. Le baby-sitter doit venir samedi soir de 18 à 23 heures. À la maison, la famille parle portugais. Mme Costa habite [[Sonnenstraße]] 14.",
+    "source": "248e8d9c"
+  },
+  "schreiben-a1-1-46/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-46/fields/1/label": {
+    "text": "Nombre d’enfants",
+    "source": "921f3ebc"
+  },
+  "schreiben-a1-1-46/fields/1/explanation": {
+    "text": "[[Zahl]] signifie le nombre : on compte les fils et les filles : [[ihre Söhne Luis und Tomas]].",
+    "source": "fb0c1b80"
+  },
+  "schreiben-a1-1-46/fields/2/label": {
+    "text": "Jour de la semaine",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-46/fields/2/explanation": {
+    "text": "Avec les jours on emploie [[am]], mais le nom du jour suffit dans le formulaire : [[am Samstagabend kommen]].",
+    "source": "3dfa63d1"
+  },
+  "schreiben-a1-1-46/fields/3/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-46/fields/4/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-46/fields/4/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[von 18 bis 23 Uhr]].",
+    "source": "25761821"
+  },
+  "schreiben-a1-1-46/fields/5/label": {
+    "text": "Langue maternelle",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-46/fields/5/explanation": {
+    "text": "[[Muttersprache]] est la langue parlée à la maison depuis l’enfance : [[spricht die Familie Portugiesisch]].",
+    "source": "01c1bfdf"
+  },
+  "schreiben-a1-1-46/fields/6/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-46/fields/6/explanation": {
+    "text": "Dans une adresse, la rue vient avant le numéro : [[in der Sonnenstraße 14]].",
+    "source": "ed5575fb"
+  },
+  "schreiben-a1-1-46/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Zahl der Kinder]] ?",
+    "source": "7db87167"
+  },
+  "schreiben-a1-1-46/choices/0/explanation": {
+    "text": "[[Zahl]] signifie le nombre : on compte les fils et les filles.",
+    "source": "3b71d261"
+  },
+  "schreiben-a1-1-47/title": {
+    "text": "Concours de dessin",
+    "source": "5b0f38d9"
+  },
+  "schreiben-a1-1-47/situation": {
+    "text": "La bibliothèque organise un concours de dessin. Votre nièce [[Selin Kaya]] veut y participer. Elle a sept ans et est en classe [[2c]]. Elle a peint un chat. Le dessin doit arriver avant le 31 mai. Selin habite avec sa mère à [[Ulm]].",
+    "source": "f8cf530d"
+  },
+  "schreiben-a1-1-47/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-47/fields/0/explanation": {
+    "text": "[[Familienname]] est le nom de famille, il vient après le prénom : [[Selin Kaya]].",
+    "source": "a80275f7"
+  },
+  "schreiben-a1-1-47/fields/1/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-47/fields/2/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-47/fields/2/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[Sie ist sieben Jahre alt]].",
+    "source": "81519ce1"
+  },
+  "schreiben-a1-1-47/fields/3/label": {
+    "text": "Classe",
+    "source": "7d1c304a"
+  },
+  "schreiben-a1-1-47/fields/3/explanation": {
+    "text": "À l’école, [[Klasse]] est la classe : [[geht in die Klasse 2c]].",
+    "source": "91a260ae"
+  },
+  "schreiben-a1-1-47/fields/4/label": {
+    "text": "Type d’animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-47/fields/4/explanation": {
+    "text": "[[Tierart]] est le type d’animal, pas son nom : [[eine Katze gemalt]].",
+    "source": "3884c749"
+  },
+  "schreiben-a1-1-47/fields/5/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-47/fields/6/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-47/fields/6/explanation": {
+    "text": "[[Wohnort]] est la ville où la personne habite, du verbe [[wohnen]] : [[in Ulm]].",
+    "source": "ba98b76f"
+  },
+  "schreiben-a1-1-47/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Wohnort]] ?",
+    "source": "b7d145bb"
+  },
+  "schreiben-a1-1-47/choices/0/explanation": {
+    "text": "[[Wohnort]] est la ville où la personne habite, du verbe [[wohnen]].",
+    "source": "3cf7e7a8"
+  },
+  "schreiben-a1-1-48/title": {
+    "text": "Randonnée dans les Alpes",
+    "source": "507f54d1"
+  },
+  "schreiben-a1-1-48/situation": {
+    "text": "Votre amie [[Katrin Beer]] veut faire une randonnée avec un groupe le 6 août. Le groupe se retrouve à 7 h 30 à la gare et rentre le soir à la maison. Katrin a 38 ans. Elle ne mange pas de viande. On peut appeler sa sœur [[Doris]] en cas d’urgence.",
+    "source": "c67d86ee"
+  },
+  "schreiben-a1-1-48/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-48/fields/1/label": {
+    "text": "Âge",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-48/fields/1/explanation": {
+    "text": "[[Alter]] est l’âge, il se dit avec [[sein]] : [[ist 38 Jahre alt]].",
+    "source": "a33514ef"
+  },
+  "schreiben-a1-1-48/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-48/fields/3/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-48/fields/3/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[um 7.30 Uhr am Bahnhof]].",
+    "source": "96a29f9f"
+  },
+  "schreiben-a1-1-48/fields/4/label": {
+    "text": "Nuit sur place (oui / non)",
+    "source": "03a1eb62"
+  },
+  "schreiben-a1-1-48/fields/4/explanation": {
+    "text": "[[übernachten]] signifie dormir sur place ; si l’on rentre le soir, on écrit [[nein]] : [[am Abend wieder zu Hause]].",
+    "source": "c787fc6e"
+  },
+  "schreiben-a1-1-48/fields/5/label": {
+    "text": "Repas (avec viande / végétarien)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-48/fields/5/explanation": {
+    "text": "[[vegetarisch]] signifie sans viande : [[isst kein Fleisch]].",
+    "source": "ba739d2d"
+  },
+  "schreiben-a1-1-48/fields/6/label": {
+    "text": "Contact en cas d’urgence",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-48/fields/6/explanation": {
+    "text": "[[im Notfall]] signifie en cas d’urgence : on écrit le nom de la personne à appeler : [[Ihre Schwester Doris]].",
+    "source": "3fa4e67a"
+  },
+  "schreiben-a1-1-48/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Kontakt im Notfall]] ?",
+    "source": "c4a25c38"
+  },
+  "schreiben-a1-1-48/choices/0/explanation": {
+    "text": "[[im Notfall]] signifie en cas d’urgence : on écrit le nom de la personne à appeler.",
+    "source": "b8059bed"
+  },
+  "schreiben-a1-1-49/title": {
+    "text": "L’examen A1",
+    "source": "6830e4be"
+  },
+  "schreiben-a1-1-49/situation": {
+    "text": "Votre ami [[Tesfay Haile]] veut passer l’examen [[A1]]. Il est né le 12 juin 1997 à Asmara. Il vient d’Érythrée et sa langue maternelle est le tigrigna. L’examen est le 24 janvier. Il a suivi son cours à l’école de langues [[Brücke]]. Il paie par carte.",
+    "source": "c3f59c23"
+  },
+  "schreiben-a1-1-49/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-49/fields/0/explanation": {
+    "text": "[[Familienname]] est le nom de famille, il vient après le prénom : [[Tesfay Haile]].",
+    "source": "b7959a99"
+  },
+  "schreiben-a1-1-49/fields/1/label": {
+    "text": "Prénom",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-49/fields/2/label": {
+    "text": "Date de naissance",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-49/fields/2/explanation": {
+    "text": "[[geboren am]] précède la date de naissance : jour, mois, année : [[am 12. Juni 1997]].",
+    "source": "b7ad4508"
+  },
+  "schreiben-a1-1-49/fields/3/label": {
+    "text": "Lieu de naissance",
+    "source": "2ab93d5f"
+  },
+  "schreiben-a1-1-49/fields/3/explanation": {
+    "text": "[[geboren in]] indique le lieu de naissance, pas le domicile actuel : [[in Asmara geboren]].",
+    "source": "b86dbfde"
+  },
+  "schreiben-a1-1-49/fields/4/label": {
+    "text": "Langue maternelle",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-49/fields/4/explanation": {
+    "text": "[[Muttersprache]] est la langue parlée à la maison depuis l’enfance : [[seine Muttersprache ist Tigrinya]].",
+    "source": "1f577502"
+  },
+  "schreiben-a1-1-49/fields/5/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-49/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-49/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-49/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Muttersprache]] ?",
+    "source": "11f9839f"
+  },
+  "schreiben-a1-1-49/choices/0/explanation": {
+    "text": "[[Muttersprache]] est la langue parlée à la maison depuis l’enfance.",
+    "source": "ca34b660"
+  },
+  "schreiben-a1-1-50/title": {
+    "text": "Aider à la fête d’été",
+    "source": "d4e12f61"
+  },
+  "schreiben-a1-1-50/situation": {
+    "text": "L’école organise une fête d’été le 29 juin. Votre voisine [[Magda Wozniak]] veut aider. Elle a le temps à partir de 14 heures et peut rester trois heures. Elle apporte un gâteau. Son fils [[Jakub]] est en classe [[1a]]. Son numéro est le 030 41 42 43.",
+    "source": "0cbdb82e"
+  },
+  "schreiben-a1-1-50/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-50/fields/1/label": {
+    "text": "Classe",
+    "source": "7d1c304a"
+  },
+  "schreiben-a1-1-50/fields/1/explanation": {
+    "text": "À l’école, [[Klasse]] est la classe : [[geht in die Klasse 1a]].",
+    "source": "21e8e5d9"
+  },
+  "schreiben-a1-1-50/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-50/fields/2/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 29. Juni]].",
+    "source": "ab47f84f"
+  },
+  "schreiben-a1-1-50/fields/3/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-50/fields/3/explanation": {
+    "text": "Avec l’heure on emploie [[um]], et l’après-midi on écrit les heures de 13 à 24 : [[ab 14 Uhr Zeit]].",
+    "source": "5492b03d"
+  },
+  "schreiben-a1-1-50/fields/4/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-50/fields/4/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[kann drei Stunden bleiben]].",
+    "source": "6d06b25b"
+  },
+  "schreiben-a1-1-50/fields/5/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-50/fields/6/label": {
+    "text": "Contenu",
+    "source": "c154127d"
+  },
+  "schreiben-a1-1-50/fields/6/explanation": {
+    "text": "[[Inhalt]] : ce qu’il y a à l’intérieur : [[bringt einen Kuchen mit]].",
+    "source": "411b537d"
+  },
+  "schreiben-a1-1-50/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Inhalt]] ?",
+    "source": "88c2be7e"
+  },
+  "schreiben-a1-1-50/choices/0/explanation": {
+    "text": "[[Inhalt]] : ce qu’il y a à l’intérieur.",
+    "source": "dc15f476"
+  },
+  "schreiben-a1-1-51/title": {
+    "text": "Visite guidée pour le groupe",
+    "source": "83efa546"
+  },
+  "schreiben-a1-1-51/situation": {
+    "text": "Votre professeure Mme [[Simon]] prévoit une visite de [[Dresden]]. Il y a 15 personnes dans le cours et Mme Simon vient aussi. La visite est le 8 mai à onze heures. Elle dure deux heures. Le groupe prend le bateau. Mme Simon paie par carte.",
+    "source": "f3211a68"
+  },
+  "schreiben-a1-1-51/fields/0/label": {
+    "text": "Nom de famille",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-51/fields/1/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-51/fields/1/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[15 Personen und Frau Simon]].",
+    "source": "d5280326"
+  },
+  "schreiben-a1-1-51/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-51/fields/2/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 8. Mai]].",
+    "source": "67d92307"
+  },
+  "schreiben-a1-1-51/fields/3/label": {
+    "text": "Heure",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-51/fields/4/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-51/fields/4/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[dauert zwei Stunden]].",
+    "source": "f84dc884"
+  },
+  "schreiben-a1-1-51/fields/5/label": {
+    "text": "Moyen de transport",
+    "source": "70419141"
+  },
+  "schreiben-a1-1-51/fields/5/explanation": {
+    "text": "Dans le texte, le transport vient avec [[mit]] ; dans le formulaire, on écrit seulement le nom : [[mit dem Schiff]].",
+    "source": "4a3ad3c8"
+  },
+  "schreiben-a1-1-51/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-51/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-51/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Anzahl der Personen]] ?",
+    "source": "1ea5555d"
+  },
+  "schreiben-a1-1-51/choices/0/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve.",
+    "source": "2ca0a45d"
+  },
+  "schreiben-a1-1-52/title": {
+    "text": "Se garer devant la maison",
+    "source": "fe767bc5"
+  },
+  "schreiben-a1-1-52/situation": {
+    "text": "Votre voisine [[Dagmar Fuchs]] a besoin d’une carte de stationnement. Elle habite à 65183 [[Wiesbaden]], [[Wilhelmsplatz]] 6. Sa voiture est rouge. Elle travaille dans l’entreprise [[Solaris]]. La carte doit commencer le 1er juillet et être valable un an. Elle coûte 60 euros. Dagmar paie en espèces.",
+    "source": "de897c21"
+  },
+  "schreiben-a1-1-52/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-52/fields/1/label": {
+    "text": "Code postal",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-52/fields/1/explanation": {
+    "text": "[[die Postleitzahl]] est un code de cinq chiffres devant la ville : [[in 65183 Wiesbaden]].",
+    "source": "9d4a7094"
+  },
+  "schreiben-a1-1-52/fields/2/label": {
+    "text": "Couleur",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-52/fields/2/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule : [[Ihr Auto ist rot]].",
+    "source": "7374f86f"
+  },
+  "schreiben-a1-1-52/fields/3/label": {
+    "text": "Entreprise",
+    "source": "72d4ab35"
+  },
+  "schreiben-a1-1-52/fields/4/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-52/fields/4/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[am 1. Juli beginnen]].",
+    "source": "640d7e7a"
+  },
+  "schreiben-a1-1-52/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-52/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[ein Jahr gelten]].",
+    "source": "08ea2ea3"
+  },
+  "schreiben-a1-1-52/fields/6/label": {
+    "text": "Mode de paiement (espèces / carte)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-52/fields/6/explanation": {
+    "text": "[[bar]] signifie en espèces, [[mit Karte]] par carte : [[Dagmar bezahlt bar]].",
+    "source": "40f1ba39"
+  },
+  "schreiben-a1-1-52/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Postleitzahl]] ?",
+    "source": "059b824f"
+  },
+  "schreiben-a1-1-52/choices/0/explanation": {
+    "text": "[[die Postleitzahl]] est un code de cinq chiffres devant la ville.",
+    "source": "f1698a60"
+  },
+  "schreiben-a1-1-53/title": {
+    "text": "Un chat trouvé",
+    "source": "37058292"
+  },
+  "schreiben-a1-1-53/situation": {
+    "text": "Votre connaissance [[Ivo Marek]] a trouvé un chat le 5 décembre. Il était dans le parc et avait très faim. Le chat est blanc et encore petit. Ivo habite à [[Regensburg]] et peut garder le chat une semaine. Son numéro est le 0941 58 57 56.",
+    "source": "d41db66f"
+  },
+  "schreiben-a1-1-53/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-53/fields/1/label": {
+    "text": "Type d’animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-53/fields/2/label": {
+    "text": "Où ?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-53/fields/2/explanation": {
+    "text": "[[wo]] demande le lieu : [[Sie war im Park]].",
+    "source": "af2a86c3"
+  },
+  "schreiben-a1-1-53/fields/3/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-53/fields/3/explanation": {
+    "text": "[[am]] précède la date : le jour, puis le mois : [[am 5. Dezember]].",
+    "source": "04eef4eb"
+  },
+  "schreiben-a1-1-53/fields/4/label": {
+    "text": "Couleur",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-53/fields/4/explanation": {
+    "text": "Ici, la couleur est un adjectif sans terminaison, en minuscule : [[Die Katze ist weiß]].",
+    "source": "bc5ac682"
+  },
+  "schreiben-a1-1-53/fields/5/label": {
+    "text": "Lieu de résidence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-53/fields/5/explanation": {
+    "text": "[[Wohnort]] est la ville où la personne habite, du verbe [[wohnen]] : [[wohnt in Regensburg]].",
+    "source": "23d862a5"
+  },
+  "schreiben-a1-1-53/fields/6/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-53/fields/6/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[eine Woche behalten]].",
+    "source": "cd073ead"
+  },
+  "schreiben-a1-1-53/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Beginn]] ?",
+    "source": "4e19a67b"
+  },
+  "schreiben-a1-1-53/choices/0/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début.",
+    "source": "fcb64ef1"
+  },
+  "schreiben-a1-1-54/title": {
+    "text": "Aller-retour à Vienne",
+    "source": "1112c0c8"
+  },
+  "schreiben-a1-1-54/situation": {
+    "text": "Votre frère Hamza Rezgui va en train de [[Passau]] à Vienne. Il part le 27 mars et revient le 31 mars. Son ami Ali vient aussi. À Vienne, il leur faut une chambre pour deux personnes. Hamza paie les billets par carte.",
+    "source": "d45e9eca"
+  },
+  "schreiben-a1-1-54/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-54/fields/1/label": {
+    "text": "Départ de",
+    "source": "c522ff4f"
+  },
+  "schreiben-a1-1-54/fields/1/explanation": {
+    "text": "[[von … nach]] : la ville après [[von]] est le départ : [[von Passau nach Wien]].",
+    "source": "e929f185"
+  },
+  "schreiben-a1-1-54/fields/2/label": {
+    "text": "Destination",
+    "source": "7712be45"
+  },
+  "schreiben-a1-1-54/fields/3/label": {
+    "text": "Nombre de personnes",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-54/fields/3/explanation": {
+    "text": "[[Anzahl der Personen]] : toutes les personnes, y compris celle qui réserve : [[Sein Freund Ali fährt auch mit]].",
+    "source": "8d7fb35e"
+  },
+  "schreiben-a1-1-54/fields/4/label": {
+    "text": "Aller-retour (oui / non)",
+    "source": "12f8d814"
+  },
+  "schreiben-a1-1-54/fields/4/explanation": {
+    "text": "Si la personne revient aussi, on écrit [[ja]] : [[am 31. März zurück]].",
+    "source": "89edca6e"
+  },
+  "schreiben-a1-1-54/fields/5/label": {
+    "text": "Chambre (simple / double)",
+    "source": "b8e5107b"
+  },
+  "schreiben-a1-1-54/fields/5/explanation": {
+    "text": "[[Einzelzimmer]] est pour une personne, [[Doppelzimmer]] pour deux : [[ein Zimmer für zwei Personen]].",
+    "source": "9709a1f3"
+  },
+  "schreiben-a1-1-54/fields/6/label": {
+    "text": "Moyen de transport",
+    "source": "70419141"
+  },
+  "schreiben-a1-1-54/fields/6/explanation": {
+    "text": "Dans le texte, le transport vient avec [[mit]] ; dans le formulaire, on écrit seulement le nom : [[mit dem Zug]].",
+    "source": "aad38ec7"
+  },
+  "schreiben-a1-1-54/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Abfahrt in]] ?",
+    "source": "283c53f9"
+  },
+  "schreiben-a1-1-54/choices/0/explanation": {
+    "text": "[[von … nach]] : la ville après [[von]] est le départ.",
+    "source": "c3420086"
+  },
+  "schreiben-a1-1-55/title": {
+    "text": "Le journal chaque matin",
+    "source": "19ef2639"
+  },
+  "schreiben-a1-1-55/situation": {
+    "text": "Votre grand-père [[Friedrich Haas]] veut lire la [[Neue Stadtzeitung]] tous les samedis. Il habite à 87435 [[Kempten]], [[Bachweg]] 1. Le premier journal doit arriver le 5 octobre. Pour commencer, il veut le lire trois mois. Il n’a pas d’adresse e-mail, mais un téléphone : 0831 26 25 24. Il paie en espèces.",
+    "source": "6284c30b"
+  },
+  "schreiben-a1-1-55/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-55/fields/1/label": {
+    "text": "Code postal",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-55/fields/1/explanation": {
+    "text": "[[die Postleitzahl]] est un code de cinq chiffres devant la ville : [[in 87435 Kempten]].",
+    "source": "021c5b4e"
+  },
+  "schreiben-a1-1-55/fields/2/label": {
+    "text": "Rue, numéro",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-55/fields/3/label": {
+    "text": "Jour de livraison",
+    "source": "a9bde679"
+  },
+  "schreiben-a1-1-55/fields/3/explanation": {
+    "text": "[[liefern]] signifie livrer : on choisit le jour où la personne est chez elle : [[jeden Samstag]].",
+    "source": "f4963ea3"
+  },
+  "schreiben-a1-1-55/fields/4/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-55/fields/4/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[am 5. Oktober kommen]].",
+    "source": "d59225cf"
+  },
+  "schreiben-a1-1-55/fields/5/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-55/fields/5/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[drei Monate lesen]].",
+    "source": "f87b47c2"
+  },
+  "schreiben-a1-1-55/fields/6/label": {
+    "text": "Téléphone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-55/fields/6/explanation": {
+    "text": "[[die Telefonnummer]] est le numéro de téléphone : [[ein Telefon: 0831 26 25 24]].",
+    "source": "80a48074"
+  },
+  "schreiben-a1-1-55/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[Telefon]] ?",
+    "source": "ecb479cf"
+  },
+  "schreiben-a1-1-55/choices/0/explanation": {
+    "text": "[[die Telefonnummer]] est le numéro de téléphone.",
+    "source": "f02d7b74"
+  },
+  "schreiben-a1-1-56/title": {
+    "text": "Apprendre l’allemand en Autriche",
+    "source": "d0721f05"
+  },
+  "schreiben-a1-1-56/situation": {
+    "text": "Votre amie [[Beatriz Lopes]] suit un cours d’allemand à Salzbourg cet été. Elle vient du Brésil et parle portugais. Le cours commence le 14 juillet et dure quatre semaines. Beatriz a besoin d’une chambre pour elle seule. Elle étudie le matin. Son e-mail est [[beatriz@post.example]].",
+    "source": "522ab352"
+  },
+  "schreiben-a1-1-56/fields/0/label": {
+    "text": "Nom",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-56/fields/1/label": {
+    "text": "Pays d’origine",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-56/fields/1/explanation": {
+    "text": "[[kommen aus]] indique le pays d’origine : [[kommt aus Brasilien]].",
+    "source": "b461ffa7"
+  },
+  "schreiben-a1-1-56/fields/2/label": {
+    "text": "Langue maternelle",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-56/fields/3/label": {
+    "text": "Début",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-56/fields/3/explanation": {
+    "text": "[[anfangen]] et [[beginnen]] ont le même sens, [[der Beginn]] est la date de début : [[beginnt am 14. Juli]].",
+    "source": "a6dccf21"
+  },
+  "schreiben-a1-1-56/fields/4/label": {
+    "text": "Durée",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-56/fields/4/explanation": {
+    "text": "[[Dauer]] est la durée, du verbe [[dauern]] : [[dauert vier Wochen]].",
+    "source": "baac592e"
+  },
+  "schreiben-a1-1-56/fields/5/label": {
+    "text": "Chambre (simple / double)",
+    "source": "b8e5107b"
+  },
+  "schreiben-a1-1-56/fields/5/explanation": {
+    "text": "[[Einzelzimmer]] est pour une personne, [[Doppelzimmer]] pour deux : [[ein Zimmer für sich allein]].",
+    "source": "a9b1e584"
+  },
+  "schreiben-a1-1-56/fields/6/label": {
+    "text": "E-mail",
+    "source": "d59e71ee"
+  },
+  "schreiben-a1-1-56/fields/6/explanation": {
+    "text": "Une adresse e-mail contient toujours le signe [[@]] : [[beatriz@post.example]].",
+    "source": "dcb8d510"
+  },
+  "schreiben-a1-1-56/choices/0/prompt": {
+    "text": "Qu’écrivez-vous dans la case [[E-Mail]] ?",
+    "source": "48f6066b"
+  },
+  "schreiben-a1-1-56/choices/0/explanation": {
+    "text": "Une adresse e-mail contient toujours le signe [[@]].",
+    "source": "9123858d"
+  }
+}

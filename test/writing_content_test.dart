@@ -25,10 +25,13 @@ const _official = {
   'schreiben-c1-2': (120, 120, 25, 4),
 };
 
+/// مهمّة لكل نهار في المستوى (`docs/daily_content_plan.md`)؛ الباقي 3.
+const _unitCount = {'schreiben-a1-1': 56, 'schreiben-a1-2': 56};
+
 void main() {
   const parts = WritingCatalog.all;
 
-  test('الأجزاء الـ11 بالشكل الرسمي، و3 مهام لكل جزء بمعرّف ثابت', () {
+  test('الأجزاء الـ11 بالشكل الرسمي، وعدد المهام، بمعرّف ثابت', () {
     expect([for (final p in parts) p.id], _official.keys);
     for (final p in parts) {
       final (min, max, minutes, points) = _official[p.id]!;
@@ -36,7 +39,10 @@ void main() {
       expect(p.id, 'schreiben-${p.levelCode.toLowerCase()}-${p.number}');
       expect(
         [for (final u in p.units) u.id],
-        [for (var i = 1; i <= 3; i++) '${p.id}-0$i'],
+        [
+          for (var i = 1; i <= (_unitCount[p.id] ?? 3); i++)
+            '${p.id}-${'$i'.padLeft(2, '0')}',
+        ],
       );
       for (final u in p.units) {
         expect(u.points, hasLength(points), reason: u.id);
@@ -126,14 +132,12 @@ void main() {
   for (final lang in AppLanguage.values) {
     if (lang == AppLanguage.arabic) continue;
     test('مترجم كامل: ${lang.code}', () {
-      String read(String id) =>
-          File('${ContentTranslations.folder(lang.code)}$id.json')
-              .readAsStringSync();
       final translations = ContentTranslations.parse([
-        for (final p in parts) ...[
-          read(p.id),
-          for (final u in p.units) read(u.id),
-        ],
+        for (final f in Directory(
+          ContentTranslations.folder(lang.code),
+        ).listSync().whereType<File>())
+          if (f.uri.pathSegments.last.startsWith('schreiben-'))
+            f.readAsStringSync(),
       ]);
       final walker = ContentWalker((key, text) {
         final t = translations.lookup(key, text);

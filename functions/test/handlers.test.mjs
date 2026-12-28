@@ -196,8 +196,8 @@ test("الكتابة: جدول النقاط الرسمي لكل مستوى", () 
   assert.equal(score("schreiben-a1-2-01", g("A", "A", "D", "D")).points, 10);
 });
 
-test("مهام الكتابة: 30، بلا استمارات", () => {
-  assert.equal(Object.keys(writingTasks).length, 30);
+test("مهام الكتابة: 83، بلا استمارات", () => {
+  assert.equal(Object.keys(writingTasks).length, 83);
   assert.equal(countWords("Am 3. Mai – um 9:30 Uhr!"), 6);
 });
 
@@ -264,4 +264,9 @@ test("config/ai ناقصة ولا غالطة = مطفي", () => {
   assert.equal(on.features.conversation.enabled, false);
 });
 
-test("12 موقف", () => assert.equal(Object.keys(scenarios).length, 12));
+// 12 لكل المستويات، والبقية متاع كل نهار في مستوى واحد (`conv-a1-…`).
+test("المواقف: 12، و44 في A1", () => {
+  const ids = Object.keys(scenarios);
+  assert.equal(ids.filter((id) => !/^conv-[abc]\d-/.test(id)).length, 12);
+  assert.equal(ids.filter((id) => id.startsWith("conv-a1-")).length, 44);
+});

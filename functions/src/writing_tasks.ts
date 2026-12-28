@@ -22,6 +22,218 @@ export const writingTasks: Record<string, WritingTask> = {
     level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
     task: "Sie möchten schwimmen lernen. Im Internet finden Sie das Sportzentrum „Blauwasser“. Schreiben Sie eine E-Mail.\n- Warum schreiben Sie?\n- Fragen Sie: Wann ist der Kurs?\n- Fragen Sie: Preis?",
   },
+  "schreiben-a1-2-04": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie sind krank und können heute nicht arbeiten. Schreiben Sie an Ihre Chefin, Frau Reuter.\n- Warum schreiben Sie?\n- Wie lange bleiben Sie zu Hause?\n- Wann rufen Sie an?",
+  },
+  "schreiben-a1-2-05": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie treffen heute Ihre Freundin Jana, aber Sie müssen länger arbeiten. Schreiben Sie Jana.\n- Warum schreiben Sie?\n- Neue Uhrzeit?\n- Wo treffen Sie sich?",
+  },
+  "schreiben-a1-2-06": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten im August nach Dresden fahren. Schreiben Sie an die Touristeninformation.\n- Warum schreiben Sie?\n- Bitten Sie um Informationen über die Stadt.\n- Bitten Sie um Hoteladressen.",
+  },
+  "schreiben-a1-2-07": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihr Freund Felix heiratet und lädt Sie ein. Sie können nicht kommen. Schreiben Sie ihm.\n- Danken Sie für die Einladung.\n- Warum kommen Sie nicht?\n- Was wünschen Sie Felix?",
+  },
+  "schreiben-a1-2-08": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "In Ihrer Wohnung ist es kalt, die Heizung funktioniert nicht. Schreiben Sie an Ihren Vermieter, Herrn Lorenz.\n- Warum schreiben Sie?\n- Seit wann?\n- Wann sind Sie zu Hause?",
+  },
+  "schreiben-a1-2-09": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie werden dreißig und möchten feiern. Schreiben Sie an Ihre Freunde Eva und Tim.\n- Warum schreiben Sie?\n- Wann und wo?\n- Was gibt es zu essen?",
+  },
+  "schreiben-a1-2-10": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihre Kollegin Laura hat ein Baby bekommen. Schreiben Sie ihr.\n- Gratulieren Sie.\n- Fragen Sie: Name?\n- Wann können Sie Laura besuchen?",
+  },
+  "schreiben-a1-2-11": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie machen Urlaub in Spanien. Schreiben Sie Ihrer Nachbarin, Frau Kruse, eine Postkarte.\n- Wie ist das Wetter?\n- Was machen Sie jeden Tag?\n- Wann kommen Sie zurück?",
+  },
+  "schreiben-a1-2-12": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten in der Stadtbibliothek Bücher ausleihen. Schreiben Sie eine E-Mail.\n- Warum schreiben Sie?\n- Fragen Sie: Öffnungszeiten?\n- Fragen Sie: Was brauchen Sie für den Ausweis?",
+  },
+  "schreiben-a1-2-13": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie haben am Dienstag einen Termin beim Zahnarzt, aber Sie können nicht. Schreiben Sie an die Praxis.\n- Warum schreiben Sie?\n- Nennen Sie den Grund.\n- Bitten Sie um einen neuen Termin.",
+  },
+  "schreiben-a1-2-14": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie fahren zwei Wochen weg. Ihr Nachbar Herr Yilmaz soll Ihre Blumen gießen. Schreiben Sie ihm.\n- Warum schreiben Sie?\n- Wie oft gießen?\n- Wo ist der Schlüssel?",
+  },
+  "schreiben-a1-2-15": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie lesen im Internet: „Verkaufe Damenrad, fast neu. Peter Sauer“. Schreiben Sie an Herrn Sauer.\n- Warum schreiben Sie?\n- Fragen Sie: Preis?\n- Wann können Sie das Rad sehen?",
+  },
+  "schreiben-a1-2-16": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie suchen eine Wohnung und finden eine Anzeige: zwei Zimmer, Lindenstraße, Frau Hoffmann. Schreiben Sie ihr.\n- Wer sind Sie?\n- Fragen Sie: Miete?\n- Wann können Sie die Wohnung sehen?",
+  },
+  "schreiben-a1-2-17": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie müssen am Freitagabend arbeiten und suchen jemanden für Ihre Tochter Lina. Schreiben Sie Ihrer Nachbarin Anne.\n- Warum schreiben Sie?\n- Von wann bis wann?\n- Was braucht Lina?",
+  },
+  "schreiben-a1-2-18": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten die Prüfung A1 machen. Schreiben Sie an die Sprachschule „Lingua Plus“.\n- Warum schreiben Sie?\n- Fragen Sie: Wann ist die Prüfung?\n- Fragen Sie: Preis?",
+  },
+  "schreiben-a1-2-19": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten einen Computerkurs an der Volkshochschule machen. Schreiben Sie eine E-Mail.\n- Warum schreiben Sie?\n- Wann haben Sie Zeit?\n- Fragen Sie: Anmeldung?",
+  },
+  "schreiben-a1-2-20": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie haben gestern Ihre Tasche im Zug vergessen. Schreiben Sie an das Fundbüro.\n- Wann und wo?\n- Wie sieht die Tasche aus?\n- Was ist in der Tasche?",
+  },
+  "schreiben-a1-2-21": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie haben im Internet eine Hose bestellt, aber sie ist zu klein. Schreiben Sie an das Geschäft „Modehaus Blum“.\n- Warum schreiben Sie?\n- Was möchten Sie?\n- Fragen Sie: Wohin schicken?",
+  },
+  "schreiben-a1-2-22": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten Sport machen. Schreiben Sie an das Fitnessstudio „Aktiv“.\n- Warum schreiben Sie?\n- Fragen Sie: Kurse am Abend?\n- Fragen Sie: Preis?",
+  },
+  "schreiben-a1-2-23": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Das Wetter wird schön und Sie möchten ein Picknick machen. Schreiben Sie an Ihre Freundin Klara.\n- Warum schreiben Sie?\n- Wann und wo?\n- Was bringt Klara mit?",
+  },
+  "schreiben-a1-2-24": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihr Freund Tom kommt am Wochenende zu Ihnen nach Köln. Schreiben Sie ihm.\n- Fragen Sie: Wann kommt er an?\n- Wo treffen Sie ihn?\n- Was machen Sie zusammen?",
+  },
+  "schreiben-a1-2-25": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihre Tante Ingrid hat Ihnen zum Geburtstag ein Paket geschickt. Schreiben Sie ihr.\n- Danken Sie für das Geschenk.\n- Wie war Ihr Geburtstag?\n- Laden Sie Ingrid ein.",
+  },
+  "schreiben-a1-2-26": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihre Tochter Mia ist krank und kann nicht in den Kindergarten gehen. Schreiben Sie an die Erzieherin, Frau Lang.\n- Warum schreiben Sie?\n- Was hat Mia?\n- Wann kommt sie wieder?",
+  },
+  "schreiben-a1-2-27": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie arbeiten am Samstag, aber Ihre Schwester heiratet. Schreiben Sie an Ihren Kollegen Marco.\n- Warum schreiben Sie?\n- Was soll Marco machen?\n- Wann arbeiten Sie für ihn?",
+  },
+  "schreiben-a1-2-28": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten im September Urlaub machen. Schreiben Sie an Ihren Chef, Herrn Baumann.\n- Warum schreiben Sie?\n- Von wann bis wann?\n- Wer macht Ihre Arbeit?",
+  },
+  "schreiben-a1-2-29": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihre Familie möchte im Restaurant „Zur Mühle“ essen. Schreiben Sie an das Restaurant.\n- Warum schreiben Sie?\n- Tag, Uhrzeit, Personen?\n- Fragen Sie: Essen ohne Fleisch?",
+  },
+  "schreiben-a1-2-30": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten am Mittwoch ins Kino gehen. Schreiben Sie an Ihren Freund Lukas.\n- Welcher Film?\n- Wann und wo?\n- Wer kauft die Karten?",
+  },
+  "schreiben-a1-2-31": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie bekommen eine neue Wohnung und brauchen Hilfe. Schreiben Sie an Ihre Freunde.\n- Warum schreiben Sie?\n- Wann beginnt die Arbeit?\n- Was gibt es danach?",
+  },
+  "schreiben-a1-2-32": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie wohnen jetzt in Bonn. Schreiben Sie an Ihre alte Nachbarin, Frau Engel.\n- Wie ist die Wohnung?\n- Wie ist die Adresse?\n- Laden Sie Frau Engel ein.",
+  },
+  "schreiben-a1-2-33": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Die Klasse von Ihrem Sohn macht einen Ausflug. Sie haben Fragen. Schreiben Sie an den Lehrer, Herrn Wendler.\n- Warum schreiben Sie?\n- Fragen Sie: Wann zurück?\n- Fragen Sie: Was mitbringen?",
+  },
+  "schreiben-a1-2-34": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihr Sohn möchte Fußball spielen. Schreiben Sie an den Sportverein „SV Grünfeld“.\n- Warum schreiben Sie?\n- Wie alt ist Ihr Sohn?\n- Fragen Sie: Training?",
+  },
+  "schreiben-a1-2-35": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie lesen: „Gitarrenlehrer für Anfänger – Simon Feld“. Schreiben Sie an Herrn Feld.\n- Warum schreiben Sie?\n- Fragen Sie: Preis?\n- Fragen Sie: Wo ist der Unterricht?",
+  },
+  "schreiben-a1-2-36": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihr Internet zu Hause funktioniert nicht. Schreiben Sie an die Firma „Netz24“.\n- Warum schreiben Sie?\n- Seit wann?\n- Wie kann man Sie erreichen?",
+  },
+  "schreiben-a1-2-37": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie fahren am Wochenende weg. Ihre Freundin Vera soll Ihre Katze füttern. Schreiben Sie ihr.\n- Warum schreiben Sie?\n- Was isst die Katze?\n- Wann sind Sie zurück?",
+  },
+  "schreiben-a1-2-38": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie lesen in der Zeitung: „Ich lerne Arabisch und suche einen Partner. Nina“. Schreiben Sie an Nina.\n- Wer sind Sie?\n- Was möchten Sie zusammen machen?\n- Wann haben Sie Zeit?",
+  },
+  "schreiben-a1-2-39": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Es ist Dezember. Schreiben Sie Ihren Freunden in Zürich eine Karte zum neuen Jahr.\n- Was wünschen Sie?\n- Wie war Ihr Jahr?\n- Wann sehen Sie sich?",
+  },
+  "schreiben-a1-2-40": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie sind mit drei Freunden in Hamburg und möchten eine Stadtrundfahrt machen. Schreiben Sie an „Hafen-Tours“.\n- Warum schreiben Sie?\n- Wie viele Personen?\n- Fragen Sie: Sprache?",
+  },
+  "schreiben-a1-2-41": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten mit Ihrer Schwester in Freiburg übernachten. Schreiben Sie an die Jugendherberge.\n- Wann kommen Sie?\n- Was für ein Zimmer brauchen Sie?\n- Fragen Sie: Frühstück?",
+  },
+  "schreiben-a1-2-42": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten den Führerschein machen. Schreiben Sie an die Fahrschule „Grün“.\n- Warum schreiben Sie?\n- Fragen Sie: Welche Papiere?\n- Fragen Sie: Preis?",
+  },
+  "schreiben-a1-2-43": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihr Hund Bello ist krank. Schreiben Sie an die Tierärztin, Frau Doktor Ritter.\n- Warum schreiben Sie?\n- Seit wann?\n- Bitten Sie um einen Termin.",
+  },
+  "schreiben-a1-2-44": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Die Schule lädt zum Elternabend ein. Schreiben Sie an die Lehrerin, Frau Kaiser.\n- Kommen Sie?\n- Sie sprechen nicht so gut Deutsch. Was brauchen Sie?\n- Fragen Sie: Wie lange?",
+  },
+  "schreiben-a1-2-45": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Gestern waren Sie auf der Party von Ihrer Freundin Rosa. Schreiben Sie ihr.\n- Danken Sie Rosa.\n- Was war besonders gut?\n- Was haben Sie vergessen?",
+  },
+  "schreiben-a1-2-46": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten eine Lampe aufhängen und haben keine Leiter. Schreiben Sie an Ihren Nachbarn, Herrn Sommer.\n- Warum schreiben Sie?\n- Wann brauchen Sie die Leiter?\n- Wann bringen Sie sie zurück?",
+  },
+  "schreiben-a1-2-47": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie lesen: „Supermarkt Frisch sucht Verkäufer, 20 Stunden pro Woche“. Schreiben Sie an den Supermarkt.\n- Wer sind Sie?\n- Wann können Sie arbeiten?\n- Fragen Sie: Wann beginnen?",
+  },
+  "schreiben-a1-2-48": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie fliegen am Mittwoch sehr früh und brauchen ein Taxi. Schreiben Sie an „Taxi Krause“.\n- Wann und wohin?\n- Wie viele Personen und Koffer?\n- Fragen Sie: Preis?",
+  },
+  "schreiben-a1-2-49": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie möchten im Sommer ein Praktikum im „Hotel Seeblick“ machen. Schreiben Sie an Herrn Fischer.\n- Warum schreiben Sie?\n- Wann haben Sie Zeit?\n- Welche Sprachen sprechen Sie?",
+  },
+  "schreiben-a1-2-50": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihre Freundin Sara wird 25. Sie planen eine Überraschung. Schreiben Sie an Saras Bruder Jakob.\n- Was planen Sie?\n- Wann und wo?\n- Was soll Jakob machen?",
+  },
+  "schreiben-a1-2-51": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihre Kollegin Ute wohnt in Ihrer Straße und fährt mit dem Auto zur Arbeit. Schreiben Sie ihr.\n- Warum schreiben Sie?\n- Wann beginnen Sie?\n- Was bezahlen Sie?",
+  },
+  "schreiben-a1-2-52": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Der Deutschkurs ist zu Ende. Sie möchten mit allen essen gehen. Schreiben Sie an die Gruppe.\n- Warum schreiben Sie?\n- Wann und wo?\n- Bis wann antworten?",
+  },
+  "schreiben-a1-2-53": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Sie haben noch ein Buch von Ihrem Freund Anton. Schreiben Sie ihm.\n- Warum schreiben Sie?\n- Wie war das Buch?\n- Wann geben Sie es zurück?",
+  },
+  "schreiben-a1-2-54": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihre Freundin Emilia hat einen Kuchen gebacken und Sie möchten das Rezept haben. Schreiben Sie ihr.\n- Warum schreiben Sie?\n- Für wen backen Sie?\n- Fragen Sie: Was kaufen?",
+  },
+  "schreiben-a1-2-55": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihr Nachbar Moritz hört nachts laut Musik und Sie können nicht schlafen. Schreiben Sie ihm.\n- Warum schreiben Sie?\n- Wann stehen Sie auf?\n- Was soll Moritz machen?",
+  },
+  "schreiben-a1-2-56": {
+    level: "A1", part: 2, minWords: 30, maxWords: 30, requiredWords: 15,
+    task: "Ihr Freund Jonas ist im Krankenhaus. Schreiben Sie ihm.\n- Fragen Sie: Wie geht es ihm?\n- Wann besuchen Sie ihn?\n- Was bringen Sie mit?",
+  },
   "schreiben-a2-1-01": {
     level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
     task: "Sie treffen sich heute mit Ihrer Freundin Mara im Café, aber Ihr Bus kommt nicht. Schreiben Sie Mara eine SMS.\n- Entschuldigen Sie sich und sagen Sie, warum Sie später kommen.\n- Schreiben Sie, wann Sie da sind.\n- Machen Sie einen Vorschlag für die Wartezeit.",

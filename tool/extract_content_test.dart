@@ -81,6 +81,16 @@ void main() {
   });
 }
 
+/// محتوى كل نهار مجمّع: مواضيع المحادثة متاع مستوى واحد في
+/// `conversations_<level>`، ومهام الكتابة من الرابعة في `<part>_daily`.
+String _groupFile(String id) {
+  final conversation = RegExp(r'^conv-([abc]\d)-').firstMatch(id);
+  if (conversation != null) return 'conversations_${conversation[1]}';
+  final task = RegExp(r'^(schreiben-[abc]\d-\d)-(\d+)$').firstMatch(id);
+  if (task != null && int.parse(task[2]!) > 3) return '${task[1]}_daily';
+  return id;
+}
+
 /// المفاتيح [all] مقسومة على الملفات: ملف لكل درس (نصوصو وكلماتو)، ولكل
 /// امتحان، `<level>_readings` و`levels`.
 Map<String, List<String>> contentFiles(
@@ -109,7 +119,10 @@ Map<String, List<String>> contentFiles(
     }
   }
   for (final key in all.keys) {
-    put(key.startsWith('level/') ? 'levels' : key.split('/').first, key);
+    put(
+      key.startsWith('level/') ? 'levels' : _groupFile(key.split('/').first),
+      key,
+    );
   }
   return files;
 }

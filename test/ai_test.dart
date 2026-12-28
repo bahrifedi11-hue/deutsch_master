@@ -244,7 +244,7 @@ void main() {
 
   test('مواقف الخادم هي مواضيع المحادثة', () {
     final source = File('functions/src/scenarios.ts').readAsStringSync();
-    final ids = RegExp(r'"(conv-[a-z-]+)":')
+    final ids = RegExp(r'"(conv-[a-z0-9-]+)":')
         .allMatches(source)
         .map((m) => m[1]);
     expect(ids.toSet(), {for (final t in ConversationCatalog.all) t.id});

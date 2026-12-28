@@ -53,11 +53,14 @@ void main() {
   });
 
   test('كل نص عربي في ملفات المحتوى عندو مفتاح', () {
+    // المطابقة الكاملة أوّلاً (سريعة)، والبحث في النص الكل للباقي برك.
+    final whole = strings.values.toSet();
     final collected = strings.values.join('\u0000');
     final missing = <String>[];
     for (final dir in _contentDirs) {
       for (final file in Directory(dir).listSync().whereType<File>()) {
         for (final text in arabicLiterals(file.readAsStringSync())) {
+          if (whole.contains(text)) continue;
           if (!collected.contains(text)) missing.add('${file.path}: $text');
         }
       }

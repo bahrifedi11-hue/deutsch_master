@@ -1,4 +1,5 @@
-// محتوى المحادثة: 12 موضوع، كل واحد كامل في كل مستوى (A1–B2) وبكل لغة
+// محتوى المحادثة: 12 موضوع في كل مستوى (A1–B2)، ومواضيع مستوى واحد
+// (`conv-a1-…`) باش يولّي موضوع لكل نهار؛ كل واحد كامل وبكل لغة
 // شرح (العربية في الكود، الفرنسية والإنجليزية في assets/content/).
 import 'dart:io';
 
@@ -24,6 +25,15 @@ const _ids = [
   'conv-job-interview',
 ];
 
+/// المواضيع في كل مستوى: واحد لكل نهار (`docs/daily_content_plan.md`).
+const _topicCount = {'A1': 56, 'A2': 12, 'B1': 12, 'B2': 12};
+
+/// مستويات الموضوع: `conv-a1-bakery` في A1 برك.
+List<String> _levelsOf(ConversationTopic t) {
+  final one = RegExp(r'^conv-([ab]\d)-').firstMatch(t.id);
+  return one == null ? conversationLevels : [one[1]!.toUpperCase()];
+}
+
 /// النصوص اللي تتترجم في موضوع: العنوان، ومن بعد كل وحدة.
 List<String> _texts(ConversationTopic t) => [
   t.title,
@@ -36,16 +46,21 @@ List<String> _texts(ConversationTopic t) => [
 void main() {
   const topics = ConversationCatalog.all;
 
-  test('المواضيع الـ12 بمعرّفاتها وترتيبها', () {
-    expect([for (final t in topics) t.id], _ids);
+  test('المواضيع الـ12 الأوائل بمعرّفاتها وترتيبها، والعدد في كل مستوى', () {
+    expect([for (final t in topics.take(_ids.length)) t.id], _ids);
+    expect({for (final t in topics) t.id}, hasLength(topics.length));
+    expect({
+      for (final code in conversationLevels)
+        code: topics.where((t) => _levelsOf(t).contains(code)).length,
+    }, _topicCount);
   });
 
   for (final topic in topics) {
     group(topic.id, () {
-      test('المستويات الأربعة: حوار، 10 جمل، 5 أسئلة', () {
+      test('كل مستوى: حوار، 10 جمل، 5 أسئلة', () {
         expect(topic.titleGerman.trim(), isNotEmpty);
-        expect([for (final u in topic.units) u.levelCode], conversationLevels);
-        for (final code in conversationLevels) {
+        expect([for (final u in topic.units) u.levelCode], _levelsOf(topic));
+        for (final code in _levelsOf(topic)) {
           final u = topic.unit(code);
           expect(u.dialogue.length, inInclusiveRange(6, 8), reason: code);
           expect(
@@ -80,11 +95,13 @@ void main() {
       for (final lang in AppLanguage.values) {
         if (lang == AppLanguage.arabic) continue;
         test('مترجم كامل: ${lang.code}', () {
-          final file = File(
-            '${ContentTranslations.folder(lang.code)}${topic.id}.json',
-          );
+          final levels = _levelsOf(topic);
+          final name = levels.length == 1
+              ? 'conversations_${levels.single.toLowerCase()}'
+              : topic.id;
           final translations = ContentTranslations.parse([
-            file.readAsStringSync(),
+            File('${ContentTranslations.folder(lang.code)}$name.json')
+                .readAsStringSync(),
           ]);
           final missing = <String>[];
           final translated = ContentWalker((key, text) {

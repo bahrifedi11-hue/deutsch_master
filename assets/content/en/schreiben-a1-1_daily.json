@@ -1,0 +1,3390 @@
+{
+  "schreiben-a1-1-04/title": {
+    "text": "Library membership",
+    "source": "0e3d79c5"
+  },
+  "schreiben-a1-1-04/situation": {
+    "text": "Your friend [[Elena Petrova]] comes from Bulgaria and lives in [[Mainz]], [[Rosenweg]] 7. She was born on 3 August 1995 and is a teacher. Her phone number is 06131 44 20 15. She wants to borrow books. The card costs ten euros and Elena has no cash, so she pays by card.",
+    "source": "2b56513d"
+  },
+  "schreiben-a1-1-04/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-04/fields/0/explanation": {
+    "text": "[[Familienname]] is the surname; it comes after the first name: [[Elena Petrova]].",
+    "source": "d28a54b4"
+  },
+  "schreiben-a1-1-04/fields/1/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-04/fields/2/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-04/fields/2/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 3. August 1995 geboren]].",
+    "source": "29e2022f"
+  },
+  "schreiben-a1-1-04/fields/3/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-04/fields/4/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-04/fields/4/explanation": {
+    "text": "[[Wohnort]] is the town where the person lives, from the verb [[wohnen]]: [[wohnt in Mainz]].",
+    "source": "6b99b428"
+  },
+  "schreiben-a1-1-04/fields/5/label": {
+    "text": "Occupation",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-04/fields/5/explanation": {
+    "text": "After [[arbeiten als]] or [[sein]], the job has no article: [[Lehrerin von Beruf]].",
+    "source": "eb172a26"
+  },
+  "schreiben-a1-1-04/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-04/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-04/choices/0/prompt": {
+    "text": "What do you write in the box [[Familienname]]?",
+    "source": "2d0a7b3a"
+  },
+  "schreiben-a1-1-04/choices/0/explanation": {
+    "text": "[[Familienname]] is the surname; it comes after the first name.",
+    "source": "32b266a8"
+  },
+  "schreiben-a1-1-05/title": {
+    "text": "A bank account",
+    "source": "bf5edfa9"
+  },
+  "schreiben-a1-1-05/situation": {
+    "text": "Your neighbour [[Diego Ramos]] wants to open an account. He was born on 22 January 1990 in Lima and comes from Peru. He is married and has two daughters and a son. Diego works as a driver for the company [[Lenz]]. He lives in 04109 [[Leipzig]], [[Am Ring]] 16.",
+    "source": "88bfc335"
+  },
+  "schreiben-a1-1-05/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-05/fields/1/label": {
+    "text": "Place of birth",
+    "source": "2ab93d5f"
+  },
+  "schreiben-a1-1-05/fields/1/explanation": {
+    "text": "[[geboren in]] gives the place of birth, not the current home: [[in Lima geboren]].",
+    "source": "d707cdc4"
+  },
+  "schreiben-a1-1-05/fields/2/label": {
+    "text": "Home country",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-05/fields/3/label": {
+    "text": "Marital status (single / married)",
+    "source": "846b4efb"
+  },
+  "schreiben-a1-1-05/fields/3/explanation": {
+    "text": "[[verheiratet]] means married, [[ledig]] means single: [[Er ist verheiratet]].",
+    "source": "4616647a"
+  },
+  "schreiben-a1-1-05/fields/4/label": {
+    "text": "Number of children",
+    "source": "921f3ebc"
+  },
+  "schreiben-a1-1-05/fields/4/explanation": {
+    "text": "[[Zahl]] means the number: count sons and daughters together: [[zwei Töchter und einen Sohn]].",
+    "source": "2c8febd3"
+  },
+  "schreiben-a1-1-05/fields/5/label": {
+    "text": "Postcode",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-05/fields/5/explanation": {
+    "text": "[[die Postleitzahl]] is five digits before the town: [[in 04109 Leipzig]].",
+    "source": "a626f893"
+  },
+  "schreiben-a1-1-05/fields/6/label": {
+    "text": "Company",
+    "source": "72d4ab35"
+  },
+  "schreiben-a1-1-05/fields/6/explanation": {
+    "text": "After [[arbeiten bei]] comes the name of the company: [[bei der Firma Lenz]].",
+    "source": "de36479b"
+  },
+  "schreiben-a1-1-05/choices/0/prompt": {
+    "text": "What do you write in the box [[Familienstand]]?",
+    "source": "8d44ba81"
+  },
+  "schreiben-a1-1-05/choices/0/explanation": {
+    "text": "[[verheiratet]] means married, [[ledig]] means single.",
+    "source": "19dcc48e"
+  },
+  "schreiben-a1-1-06/title": {
+    "text": "A ticket to Berlin",
+    "source": "3fd2dbfb"
+  },
+  "schreiben-a1-1-06/situation": {
+    "text": "Your colleague [[Jasmin Vogt]] is travelling from [[Kassel]] to [[Berlin]] on 12 April. Her husband and her son [[Emil]], aged six, are coming too. They want to leave at nine. They are going back home on 15 April. Jasmin pays for the ticket in cash.",
+    "source": "2a51de65"
+  },
+  "schreiben-a1-1-06/fields/0/label": {
+    "text": "Departure from",
+    "source": "c522ff4f"
+  },
+  "schreiben-a1-1-06/fields/0/explanation": {
+    "text": "[[von … nach]]: the town after [[von]] is the departure: [[von Kassel nach Berlin]].",
+    "source": "7316ebb8"
+  },
+  "schreiben-a1-1-06/fields/1/label": {
+    "text": "Destination",
+    "source": "7712be45"
+  },
+  "schreiben-a1-1-06/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-06/fields/3/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-06/fields/3/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[um neun Uhr]].",
+    "source": "46566887"
+  },
+  "schreiben-a1-1-06/fields/4/label": {
+    "text": "Adults",
+    "source": "e3329290"
+  },
+  "schreiben-a1-1-06/fields/4/explanation": {
+    "text": "[[Erwachsene]] are people of 18 and over, not the children: [[Jasmin … Ihr Mann]].",
+    "source": "f989db03"
+  },
+  "schreiben-a1-1-06/fields/5/label": {
+    "text": "Return ticket (yes / no)",
+    "source": "12f8d814"
+  },
+  "schreiben-a1-1-06/fields/5/explanation": {
+    "text": "If the person is also coming back, write [[ja]]: [[fahren sie wieder nach Hause]].",
+    "source": "3c85d00d"
+  },
+  "schreiben-a1-1-06/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-06/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt das Ticket bar]].",
+    "source": "091c771d"
+  },
+  "schreiben-a1-1-06/choices/0/prompt": {
+    "text": "What do you write in the box [[Hin und zurück]]?",
+    "source": "084d55a2"
+  },
+  "schreiben-a1-1-06/choices/0/explanation": {
+    "text": "If the person is also coming back, write [[ja]].",
+    "source": "d7491d98"
+  },
+  "schreiben-a1-1-07/title": {
+    "text": "At the new doctor’s",
+    "source": "2fbd77a5"
+  },
+  "schreiben-a1-1-07/situation": {
+    "text": "Your friend [[Amadou Diallo]] is going to Dr [[Heine]] for the first time. He is 41 and a cook. His back has been hurting for three days. He takes no medicines. Amadou is insured with [[Nordkasse]]. His wife is called [[Aissatou]], and she can be called in an emergency.",
+    "source": "0f713fbe"
+  },
+  "schreiben-a1-1-07/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-07/fields/1/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-07/fields/1/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[Er ist 41 Jahre alt]].",
+    "source": "28db4606"
+  },
+  "schreiben-a1-1-07/fields/2/label": {
+    "text": "Occupation",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-07/fields/3/label": {
+    "text": "Pain (where?)",
+    "source": "2f1f242d"
+  },
+  "schreiben-a1-1-07/fields/3/explanation": {
+    "text": "Write the part of the body that hurts: [[tut sein Rücken weh]].",
+    "source": "41be3db6"
+  },
+  "schreiben-a1-1-07/fields/4/label": {
+    "text": "Medicines (yes / no)",
+    "source": "18c94f8c"
+  },
+  "schreiben-a1-1-07/fields/4/explanation": {
+    "text": "If the person takes none, write [[nein]]: [[Er nimmt keine Medikamente]].",
+    "source": "53f3658c"
+  },
+  "schreiben-a1-1-07/fields/5/label": {
+    "text": "Health insurance",
+    "source": "8dfbefe1"
+  },
+  "schreiben-a1-1-07/fields/5/explanation": {
+    "text": "[[Krankenkasse]] is the health insurer; its name follows [[versichert bei]]: [[bei der „Nordkasse“ versichert]].",
+    "source": "72e91999"
+  },
+  "schreiben-a1-1-07/fields/6/label": {
+    "text": "Emergency contact",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-07/fields/6/explanation": {
+    "text": "[[im Notfall]] means in an emergency: write the name of the person to call: [[Seine Frau heißt Aissatou]].",
+    "source": "647a5a08"
+  },
+  "schreiben-a1-1-07/choices/0/prompt": {
+    "text": "What do you write in the box [[Krankenkasse]]?",
+    "source": "2e8a6ef3"
+  },
+  "schreiben-a1-1-07/choices/0/explanation": {
+    "text": "[[Krankenkasse]] is the health insurer; its name follows [[versichert bei]].",
+    "source": "31dea625"
+  },
+  "schreiben-a1-1-08/title": {
+    "text": "A parcel to Tunis",
+    "source": "7f780703"
+  },
+  "schreiben-a1-1-08/situation": {
+    "text": "Your flatmate [[Nils Krug]] is sending a parcel to his friend Olfa Trabelsi. She lives in 1002 Tunis, [[Rue de Palestine]] 30. There are shoes and a book in the parcel. The parcel weighs two kilos. Nils lives in [[Trier]], [[Marktstraße]] 4. He pays by card at the post office.",
+    "source": "73b0969a"
+  },
+  "schreiben-a1-1-08/fields/0/label": {
+    "text": "Recipient",
+    "source": "b9eef541"
+  },
+  "schreiben-a1-1-08/fields/0/explanation": {
+    "text": "[[Empfänger]] receives the parcel, [[Absender]] sends it: [[schickt seiner Freundin Olfa Trabelsi]].",
+    "source": "b33c1e92"
+  },
+  "schreiben-a1-1-08/fields/1/label": {
+    "text": "Postcode",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-08/fields/1/explanation": {
+    "text": "[[die Postleitzahl]] is five digits before the town: [[in 1002 Tunis]].",
+    "source": "75ee7e11"
+  },
+  "schreiben-a1-1-08/fields/2/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-08/fields/3/label": {
+    "text": "Contents",
+    "source": "c154127d"
+  },
+  "schreiben-a1-1-08/fields/3/explanation": {
+    "text": "[[Inhalt]] is what is inside: [[Im Paket sind Schuhe und ein Buch]].",
+    "source": "86843734"
+  },
+  "schreiben-a1-1-08/fields/4/label": {
+    "text": "Weight (kilos)",
+    "source": "3a05fd85"
+  },
+  "schreiben-a1-1-08/fields/4/explanation": {
+    "text": "[[wiegen]] gives the weight: [[wiegt zwei Kilo]].",
+    "source": "90b1fde8"
+  },
+  "schreiben-a1-1-08/fields/5/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-08/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-08/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[mit Karte]].",
+    "source": "9c02fc0b"
+  },
+  "schreiben-a1-1-08/choices/0/prompt": {
+    "text": "What do you write in the box [[Empfänger]]?",
+    "source": "1202a32d"
+  },
+  "schreiben-a1-1-08/choices/0/explanation": {
+    "text": "[[Empfänger]] receives the parcel, [[Absender]] sends it.",
+    "source": "367be2f0"
+  },
+  "schreiben-a1-1-09/title": {
+    "text": "A phone contract",
+    "source": "c0c25929"
+  },
+  "schreiben-a1-1-09/situation": {
+    "text": "Your sister Dorra Khemiri is buying a phone. She was born on 9 February 2001 and lives in [[Essen]], [[Kirchplatz]] 2. The phone is black and costs 180 euros. Dorra wants the contract for one year. It starts on 1 June. Her email address is [[dorra@post.example]].",
+    "source": "667e51ed"
+  },
+  "schreiben-a1-1-09/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-09/fields/1/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-09/fields/1/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 9. Februar 2001 geboren]].",
+    "source": "d56e3710"
+  },
+  "schreiben-a1-1-09/fields/2/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-09/fields/2/explanation": {
+    "text": "[[Wohnort]] is the town where the person lives, from the verb [[wohnen]]: [[wohnt in Essen]].",
+    "source": "586d03c1"
+  },
+  "schreiben-a1-1-09/fields/3/label": {
+    "text": "Email",
+    "source": "d59e71ee"
+  },
+  "schreiben-a1-1-09/fields/4/label": {
+    "text": "Colour",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-09/fields/4/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case: [[Das Handy ist schwarz]].",
+    "source": "cc1f42c6"
+  },
+  "schreiben-a1-1-09/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-09/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[für ein Jahr]].",
+    "source": "de7e83f9"
+  },
+  "schreiben-a1-1-09/fields/6/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-09/fields/6/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[Er beginnt am 1. Juni]].",
+    "source": "f1876bc0"
+  },
+  "schreiben-a1-1-09/choices/0/prompt": {
+    "text": "What do you write in the box [[Farbe]]?",
+    "source": "e500dc64"
+  },
+  "schreiben-a1-1-09/choices/0/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case.",
+    "source": "df2544ba"
+  },
+  "schreiben-a1-1-10/title": {
+    "text": "Cooking course for two",
+    "source": "f25078d8"
+  },
+  "schreiben-a1-1-10/situation": {
+    "text": "Your brother Aymen Louati wants to take a cooking course with his wife. They both work during the day and only have time in the evening. On Tuesday Aymen does sport, but on Wednesday they are free. They don’t eat meat. The course starts on 4 September. Aymen’s phone number is 0170 61 52 43.",
+    "source": "173003b1"
+  },
+  "schreiben-a1-1-10/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-10/fields/1/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-10/fields/1/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[mit seiner Frau]].",
+    "source": "11dbe681"
+  },
+  "schreiben-a1-1-10/fields/2/label": {
+    "text": "Course time (morning / evening)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-10/fields/2/explanation": {
+    "text": "Choose the time when the person is free, not the working hours: [[nur am Abend Zeit]].",
+    "source": "674f75ba"
+  },
+  "schreiben-a1-1-10/fields/3/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-10/fields/3/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[am Mittwoch haben sie frei]].",
+    "source": "b1371c52"
+  },
+  "schreiben-a1-1-10/fields/4/label": {
+    "text": "Food (with meat / vegetarian)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-10/fields/4/explanation": {
+    "text": "[[vegetarisch]] means without meat: [[Sie essen kein Fleisch]].",
+    "source": "5b686669"
+  },
+  "schreiben-a1-1-10/fields/5/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-10/fields/5/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[Der Kurs beginnt am 4. September]].",
+    "source": "7268b901"
+  },
+  "schreiben-a1-1-10/fields/6/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-10/choices/0/prompt": {
+    "text": "What do you write in the box [[Essen]]?",
+    "source": "89b02b3a"
+  },
+  "schreiben-a1-1-10/choices/0/explanation": {
+    "text": "[[vegetarisch]] means without meat.",
+    "source": "034437e1"
+  },
+  "schreiben-a1-1-11/title": {
+    "text": "At the lake hotel",
+    "source": "fc862f9d"
+  },
+  "schreiben-a1-1-11/situation": {
+    "text": "Your boss [[Beate Roth]] is travelling alone to [[Konstanz]]. She arrives on 10 May and stays three nights. She is going by train and doesn’t need a parking space. In the morning she would like to eat at the hotel. Mrs [[Roth]] works for the company [[Delta]]. The company pays by card.",
+    "source": "21bca6ac"
+  },
+  "schreiben-a1-1-11/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-11/fields/1/label": {
+    "text": "Arrival",
+    "source": "af660d09"
+  },
+  "schreiben-a1-1-11/fields/2/label": {
+    "text": "Departure",
+    "source": "655fbbb7"
+  },
+  "schreiben-a1-1-11/fields/2/explanation": {
+    "text": "[[Abreise]] is the day of departure: the arrival plus the number of nights: [[am 10. Mai an und bleibt drei Nächte]].",
+    "source": "b9af8b12"
+  },
+  "schreiben-a1-1-11/fields/3/label": {
+    "text": "Room (single / double)",
+    "source": "b8e5107b"
+  },
+  "schreiben-a1-1-11/fields/3/explanation": {
+    "text": "[[Einzelzimmer]] is for one person, [[Doppelzimmer]] for two: [[reist allein]].",
+    "source": "7edf8f85"
+  },
+  "schreiben-a1-1-11/fields/4/label": {
+    "text": "Breakfast (yes / no)",
+    "source": "d778e368"
+  },
+  "schreiben-a1-1-11/fields/4/explanation": {
+    "text": "Write [[ja]] if the person wants breakfast, otherwise [[nein]]: [[Am Morgen möchte sie im Hotel essen]].",
+    "source": "10a8581f"
+  },
+  "schreiben-a1-1-11/fields/5/label": {
+    "text": "Parking space (yes / no)",
+    "source": "73b0e9a2"
+  },
+  "schreiben-a1-1-11/fields/5/explanation": {
+    "text": "Someone coming by car needs a [[Parkplatz]]: [[braucht keinen Parkplatz]].",
+    "source": "bf38e9ea"
+  },
+  "schreiben-a1-1-11/fields/6/label": {
+    "text": "Company",
+    "source": "72d4ab35"
+  },
+  "schreiben-a1-1-11/fields/6/explanation": {
+    "text": "After [[arbeiten bei]] comes the name of the company: [[bei der Firma Delta]].",
+    "source": "371914d8"
+  },
+  "schreiben-a1-1-11/choices/0/prompt": {
+    "text": "What do you write in the box [[Zimmer]]?",
+    "source": "4e39bf52"
+  },
+  "schreiben-a1-1-11/choices/0/explanation": {
+    "text": "[[Einzelzimmer]] is for one person, [[Doppelzimmer]] for two.",
+    "source": "02d2da37"
+  },
+  "schreiben-a1-1-12/title": {
+    "text": "A place at nursery",
+    "source": "5c093c61"
+  },
+  "schreiben-a1-1-12/situation": {
+    "text": "Your neighbour [[Sevgi Aydin]] is looking for a nursery place for her son [[Can]]. He was born on 30 March 2023. They speak Turkish at home. Sevgi works from eight to twelve, so Can should come in the morning. He can start on 1 August. In an emergency you can call his grandmother [[Fatma]].",
+    "source": "747e433e"
+  },
+  "schreiben-a1-1-12/fields/0/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-12/fields/1/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-12/fields/1/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 30. März 2023 geboren]].",
+    "source": "56084f11"
+  },
+  "schreiben-a1-1-12/fields/2/label": {
+    "text": "Sex (male / female)",
+    "source": "d1609f29"
+  },
+  "schreiben-a1-1-12/fields/2/explanation": {
+    "text": "[[männlich]] means male, [[weiblich]] female: [[für ihren Sohn Can]].",
+    "source": "0b2dbab8"
+  },
+  "schreiben-a1-1-12/fields/3/label": {
+    "text": "Native language",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-12/fields/3/explanation": {
+    "text": "[[Muttersprache]] is the language spoken at home since childhood: [[Zu Hause sprechen sie Türkisch]].",
+    "source": "444c7903"
+  },
+  "schreiben-a1-1-12/fields/4/label": {
+    "text": "Course time (morning / evening)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-12/fields/5/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-12/fields/5/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[am 1. August beginnen]].",
+    "source": "a3a8d789"
+  },
+  "schreiben-a1-1-12/fields/6/label": {
+    "text": "Emergency contact",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-12/fields/6/explanation": {
+    "text": "[[im Notfall]] means in an emergency: write the name of the person to call: [[seine Oma Fatma anrufen]].",
+    "source": "c853fa34"
+  },
+  "schreiben-a1-1-12/choices/0/prompt": {
+    "text": "What do you write in the box [[Geschlecht]]?",
+    "source": "2f6a7c78"
+  },
+  "schreiben-a1-1-12/choices/0/explanation": {
+    "text": "[[männlich]] means male, [[weiblich]] female.",
+    "source": "cb32bec5"
+  },
+  "schreiben-a1-1-13/title": {
+    "text": "My rucksack is gone",
+    "source": "c49ccebf"
+  },
+  "schreiben-a1-1-13/situation": {
+    "text": "Your friend [[Bogdan Ionescu]] lost his rucksack yesterday, 18 October. He was on tram line 7. The rucksack is green. There is a laptop and a jumper in it. Bogdan lives in [[Bochum]]. You can call him on 0162 90 80 70.",
+    "source": "c7d6f492"
+  },
+  "schreiben-a1-1-13/fields/0/label": {
+    "text": "Item",
+    "source": "9d562674"
+  },
+  "schreiben-a1-1-13/fields/0/explanation": {
+    "text": "[[Gegenstand]] is the lost item: [[seinen Rucksack verloren]].",
+    "source": "0f149bdb"
+  },
+  "schreiben-a1-1-13/fields/1/label": {
+    "text": "Colour",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-13/fields/1/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case: [[Der Rucksack ist grün]].",
+    "source": "c457a504"
+  },
+  "schreiben-a1-1-13/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-13/fields/2/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 18. Oktober]].",
+    "source": "c5031f35"
+  },
+  "schreiben-a1-1-13/fields/3/label": {
+    "text": "Where?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-13/fields/3/explanation": {
+    "text": "[[wo]] asks about the place: [[in der Straßenbahn Linie 7]].",
+    "source": "270b2106"
+  },
+  "schreiben-a1-1-13/fields/4/label": {
+    "text": "Contents",
+    "source": "c154127d"
+  },
+  "schreiben-a1-1-13/fields/5/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-13/fields/6/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-13/fields/6/explanation": {
+    "text": "[[die Telefonnummer]] is the phone number: [[unter 0162 90 80 70]].",
+    "source": "5bae0a89"
+  },
+  "schreiben-a1-1-13/choices/0/prompt": {
+    "text": "What do you write in the box [[Gegenstand]]?",
+    "source": "a6c39b08"
+  },
+  "schreiben-a1-1-13/choices/0/explanation": {
+    "text": "[[Gegenstand]] is the lost item.",
+    "source": "e475c5d7"
+  },
+  "schreiben-a1-1-14/title": {
+    "text": "Looking for a flat",
+    "source": "43433fe1"
+  },
+  "schreiben-a1-1-14/situation": {
+    "text": "Your friends [[Milan]] and [[Ana Horvat]] are looking for a flat in [[Mannheim]]. They have a baby. They need three rooms and a balcony. The rent may be 900 euros at most. Milan works as a mechanic, Ana is at home at the moment. They want to move in on 1 November. They have no pets.",
+    "source": "441539fe"
+  },
+  "schreiben-a1-1-14/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-14/fields/1/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-14/fields/1/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[Milan und Ana … ein Baby]].",
+    "source": "b109396d"
+  },
+  "schreiben-a1-1-14/fields/2/label": {
+    "text": "Number of rooms",
+    "source": "4bb40a69"
+  },
+  "schreiben-a1-1-14/fields/2/explanation": {
+    "text": "Write the number of rooms the person wants: [[drei Zimmer]].",
+    "source": "d4e4fecb"
+  },
+  "schreiben-a1-1-14/fields/3/label": {
+    "text": "Rent up to (euros)",
+    "source": "20c8241d"
+  },
+  "schreiben-a1-1-14/fields/3/explanation": {
+    "text": "[[höchstens]] and [[bis]] give the maximum amount: [[höchstens 900 Euro]].",
+    "source": "047ab6e2"
+  },
+  "schreiben-a1-1-14/fields/4/label": {
+    "text": "Occupation",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-14/fields/4/explanation": {
+    "text": "After [[arbeiten als]] or [[sein]], the job has no article: [[arbeitet als Mechaniker]].",
+    "source": "85a215e9"
+  },
+  "schreiben-a1-1-14/fields/5/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-14/fields/5/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[am 1. November einziehen]].",
+    "source": "253176c5"
+  },
+  "schreiben-a1-1-14/fields/6/label": {
+    "text": "Where?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-14/choices/0/prompt": {
+    "text": "What do you write in the box [[Miete bis]]?",
+    "source": "7cb789ec"
+  },
+  "schreiben-a1-1-14/choices/0/explanation": {
+    "text": "[[höchstens]] and [[bis]] give the maximum amount.",
+    "source": "fb1449a5"
+  },
+  "schreiben-a1-1-15/title": {
+    "text": "Swimming course for children",
+    "source": "4eb4f14b"
+  },
+  "schreiben-a1-1-15/situation": {
+    "text": "Mrs [[Lindner]] wants to register her daughter [[Paula]] for the swimming course. Paula is eight and can’t swim yet. The course is always on Saturday at ten. Mrs Lindner pays in cash. Paula takes no medicines.",
+    "source": "1b991d41"
+  },
+  "schreiben-a1-1-15/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-15/fields/1/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-15/fields/1/explanation": {
+    "text": "[[Vorname]] is the first name: [[ihre Tochter Paula]].",
+    "source": "c14119a8"
+  },
+  "schreiben-a1-1-15/fields/2/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-15/fields/2/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[Paula ist acht Jahre alt]].",
+    "source": "500e5de7"
+  },
+  "schreiben-a1-1-15/fields/3/label": {
+    "text": "Can swim (yes / no)",
+    "source": "232adf24"
+  },
+  "schreiben-a1-1-15/fields/3/explanation": {
+    "text": "[[können]] expresses ability, [[nicht]] negates it: [[kann noch nicht schwimmen]].",
+    "source": "21bac85a"
+  },
+  "schreiben-a1-1-15/fields/4/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-15/fields/4/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[immer am Samstag]].",
+    "source": "d5071c6a"
+  },
+  "schreiben-a1-1-15/fields/5/label": {
+    "text": "Medicines (yes / no)",
+    "source": "18c94f8c"
+  },
+  "schreiben-a1-1-15/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-15/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt bar]].",
+    "source": "9f72659d"
+  },
+  "schreiben-a1-1-15/choices/0/prompt": {
+    "text": "What do you write in the box [[Vorname]]?",
+    "source": "4ba8d49c"
+  },
+  "schreiben-a1-1-15/choices/0/explanation": {
+    "text": "[[Vorname]] is the first name.",
+    "source": "4a7b633a"
+  },
+  "schreiben-a1-1-16/title": {
+    "text": "A table on Sunday",
+    "source": "3b0f2585"
+  },
+  "schreiben-a1-1-16/situation": {
+    "text": "Your uncle [[Rainer Pohl]] is turning seventy and wants to celebrate at the restaurant on Sunday 14 July. Ten adults and four children are coming. They want to eat at half past twelve. The weather is nice and everyone wants to sit outside. His phone number is 0721 33 18 09.",
+    "source": "b863f3f7"
+  },
+  "schreiben-a1-1-16/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-16/fields/1/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-16/fields/1/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[dem 14. Juli]].",
+    "source": "97aabc71"
+  },
+  "schreiben-a1-1-16/fields/2/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-16/fields/2/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[um halb eins]].",
+    "source": "ea6d2440"
+  },
+  "schreiben-a1-1-16/fields/3/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-16/fields/3/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[zehn Erwachsene und vier Kinder]].",
+    "source": "2353544b"
+  },
+  "schreiben-a1-1-16/fields/4/label": {
+    "text": "Children",
+    "source": "921f3ebc"
+  },
+  "schreiben-a1-1-16/fields/4/explanation": {
+    "text": "Here we write only the number of children: [[vier Kinder]].",
+    "source": "74c7e074"
+  },
+  "schreiben-a1-1-16/fields/5/label": {
+    "text": "Table (inside / outside)",
+    "source": "e61f36ff"
+  },
+  "schreiben-a1-1-16/fields/5/explanation": {
+    "text": "[[draußen]] means outside, [[innen]] inside: [[alle wollen draußen sitzen]].",
+    "source": "2238618a"
+  },
+  "schreiben-a1-1-16/fields/6/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-16/choices/0/prompt": {
+    "text": "What do you write in the box [[Uhrzeit]]?",
+    "source": "8d0b13d5"
+  },
+  "schreiben-a1-1-16/choices/0/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24.",
+    "source": "7d84abfa"
+  },
+  "schreiben-a1-1-17/title": {
+    "text": "Work experience in an office",
+    "source": "b66b1a8a"
+  },
+  "schreiben-a1-1-17/situation": {
+    "text": "Your cousin Rafik Mansour is looking for work experience. He was born on 11 July 2004 and is single. He comes from Tunisia and his native language is Arabic. He also speaks French and German. Rafik has a driving licence. He can work 30 hours a week.",
+    "source": "5d0a6b5a"
+  },
+  "schreiben-a1-1-17/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-17/fields/1/label": {
+    "text": "Marital status (single / married)",
+    "source": "846b4efb"
+  },
+  "schreiben-a1-1-17/fields/1/explanation": {
+    "text": "[[verheiratet]] means married, [[ledig]] means single: [[und ledig]].",
+    "source": "2f866d30"
+  },
+  "schreiben-a1-1-17/fields/2/label": {
+    "text": "Home country",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-17/fields/2/explanation": {
+    "text": "[[kommen aus]] gives the home country: [[kommt aus Tunesien]].",
+    "source": "fafabb0d"
+  },
+  "schreiben-a1-1-17/fields/3/label": {
+    "text": "Native language",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-17/fields/4/label": {
+    "text": "Foreign languages",
+    "source": "010015d5"
+  },
+  "schreiben-a1-1-17/fields/4/explanation": {
+    "text": "[[Fremdsprachen]] are the other languages, not the native one: [[spricht auch Französisch und Deutsch]].",
+    "source": "97528914"
+  },
+  "schreiben-a1-1-17/fields/5/label": {
+    "text": "Driving licence (yes / no)",
+    "source": "ef22bf0f"
+  },
+  "schreiben-a1-1-17/fields/5/explanation": {
+    "text": "[[der Führerschein]] is the driving licence; [[kein]] means [[nein]]: [[hat einen Führerschein]].",
+    "source": "fca09064"
+  },
+  "schreiben-a1-1-17/fields/6/label": {
+    "text": "Hours per week",
+    "source": "7e5eb8ac"
+  },
+  "schreiben-a1-1-17/fields/6/explanation": {
+    "text": "[[pro Woche]] means per week: [[30 Stunden pro Woche]].",
+    "source": "f876bd23"
+  },
+  "schreiben-a1-1-17/choices/0/prompt": {
+    "text": "What do you write in the box [[Fremdsprachen]]?",
+    "source": "2f437178"
+  },
+  "schreiben-a1-1-17/choices/0/explanation": {
+    "text": "[[Fremdsprachen]] are the other languages, not the native one.",
+    "source": "bad187eb"
+  },
+  "schreiben-a1-1-18/title": {
+    "text": "The dog at the vet’s",
+    "source": "6ea5877d"
+  },
+  "schreiben-a1-1-18/situation": {
+    "text": "Your neighbour [[Gisela Brand]] is taking her pet to the vet. The dog is called [[Rocky]], is five years old and brown. He weighs 12 kilos. His leg hurts. The appointment is on Monday at 4 p.m. Mrs [[Brand]] lives at [[Schulstraße]] 27.",
+    "source": "b19bab0c"
+  },
+  "schreiben-a1-1-18/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-18/fields/1/label": {
+    "text": "Type of animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-18/fields/1/explanation": {
+    "text": "[[Tierart]] is the kind of animal, not its name: [[Der Hund heißt Rocky]].",
+    "source": "2cc1ad11"
+  },
+  "schreiben-a1-1-18/fields/2/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-18/fields/2/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[ist fünf Jahre alt]].",
+    "source": "1771073b"
+  },
+  "schreiben-a1-1-18/fields/3/label": {
+    "text": "Weight (kilos)",
+    "source": "3a05fd85"
+  },
+  "schreiben-a1-1-18/fields/3/explanation": {
+    "text": "[[wiegen]] gives the weight: [[Er wiegt 12 Kilo]].",
+    "source": "70c4396f"
+  },
+  "schreiben-a1-1-18/fields/4/label": {
+    "text": "Pain (where?)",
+    "source": "2f1f242d"
+  },
+  "schreiben-a1-1-18/fields/4/explanation": {
+    "text": "Write the part of the body that hurts: [[Sein Bein tut weh]].",
+    "source": "5c7002e0"
+  },
+  "schreiben-a1-1-18/fields/5/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-18/fields/6/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-18/fields/6/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[um 16 Uhr]].",
+    "source": "7cc476e0"
+  },
+  "schreiben-a1-1-18/choices/0/prompt": {
+    "text": "What do you write in the box [[Tierart]]?",
+    "source": "04d5c94d"
+  },
+  "schreiben-a1-1-18/choices/0/explanation": {
+    "text": "[[Tierart]] is the kind of animal, not its name.",
+    "source": "b32aab99"
+  },
+  "schreiben-a1-1-19/title": {
+    "text": "School trip",
+    "source": "097970bc"
+  },
+  "schreiben-a1-1-19/situation": {
+    "text": "[[Leo]], Mrs [[Weiss]]’s son, is in class [[4b]]. On 20 June the class is going to [[Weimar]] and sleeping there for two nights. Leo is ten and doesn’t eat meat. He can swim well. In an emergency the school should call his father [[Holger]].",
+    "source": "9b47b553"
+  },
+  "schreiben-a1-1-19/fields/0/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-19/fields/1/label": {
+    "text": "Class",
+    "source": "7d1c304a"
+  },
+  "schreiben-a1-1-19/fields/1/explanation": {
+    "text": "At school, [[Klasse]] is the year group: [[geht in die Klasse 4b]].",
+    "source": "b198a27d"
+  },
+  "schreiben-a1-1-19/fields/2/label": {
+    "text": "Destination",
+    "source": "7712be45"
+  },
+  "schreiben-a1-1-19/fields/3/label": {
+    "text": "Number of nights",
+    "source": "bf5995fb"
+  },
+  "schreiben-a1-1-19/fields/3/explanation": {
+    "text": "Count the nights between arrival and departure: [[schläft zwei Nächte dort]].",
+    "source": "91c2d216"
+  },
+  "schreiben-a1-1-19/fields/4/label": {
+    "text": "Food (with meat / vegetarian)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-19/fields/4/explanation": {
+    "text": "[[vegetarisch]] means without meat: [[isst kein Fleisch]].",
+    "source": "ba739d2d"
+  },
+  "schreiben-a1-1-19/fields/5/label": {
+    "text": "Can swim (yes / no)",
+    "source": "232adf24"
+  },
+  "schreiben-a1-1-19/fields/5/explanation": {
+    "text": "[[können]] expresses ability, [[nicht]] negates it: [[Er kann gut schwimmen]].",
+    "source": "c1bd64b7"
+  },
+  "schreiben-a1-1-19/fields/6/label": {
+    "text": "Emergency contact",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-19/fields/6/explanation": {
+    "text": "[[im Notfall]] means in an emergency: write the name of the person to call: [[seinen Vater Holger anrufen]].",
+    "source": "e27fe661"
+  },
+  "schreiben-a1-1-19/choices/0/prompt": {
+    "text": "What do you write in the box [[Klasse]]?",
+    "source": "7c8d6885"
+  },
+  "schreiben-a1-1-19/choices/0/explanation": {
+    "text": "At school, [[Klasse]] is the year group.",
+    "source": "d0d71483"
+  },
+  "schreiben-a1-1-20/title": {
+    "text": "An online order",
+    "source": "0109c3e5"
+  },
+  "schreiben-a1-1-20/situation": {
+    "text": "Your mother Najet Hamdi is ordering two cushions online. She wants them in yellow. Najet lives in 50667 [[Köln]], [[Domstraße]] 11. She works from Monday to Thursday and is only at home on Friday. She has no credit card and pays the driver in cash.",
+    "source": "f528739b"
+  },
+  "schreiben-a1-1-20/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-20/fields/1/label": {
+    "text": "Item",
+    "source": "4c67cc71"
+  },
+  "schreiben-a1-1-20/fields/1/explanation": {
+    "text": "In an order, [[Artikel]] is the product, written with a capital letter: [[zwei Kissen]].",
+    "source": "7462f2c9"
+  },
+  "schreiben-a1-1-20/fields/2/label": {
+    "text": "Quantity",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-20/fields/3/label": {
+    "text": "Colour",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-20/fields/3/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case: [[in Gelb]].",
+    "source": "54faca05"
+  },
+  "schreiben-a1-1-20/fields/4/label": {
+    "text": "Postcode",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-20/fields/4/explanation": {
+    "text": "[[die Postleitzahl]] is five digits before the town: [[in 50667 Köln]].",
+    "source": "cd34a667"
+  },
+  "schreiben-a1-1-20/fields/5/label": {
+    "text": "Delivery day",
+    "source": "a9bde679"
+  },
+  "schreiben-a1-1-20/fields/5/explanation": {
+    "text": "[[liefern]] means deliver: choose the day when the person is at home: [[nur am Freitag zu Hause]].",
+    "source": "c5b256c1"
+  },
+  "schreiben-a1-1-20/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-20/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt den Fahrer bar]].",
+    "source": "19fec392"
+  },
+  "schreiben-a1-1-20/choices/0/prompt": {
+    "text": "What do you write in the box [[Artikel]]?",
+    "source": "751f7230"
+  },
+  "schreiben-a1-1-20/choices/0/explanation": {
+    "text": "In an order, [[Artikel]] is the product, written with a capital letter.",
+    "source": "d0d6bf6f"
+  },
+  "schreiben-a1-1-21/title": {
+    "text": "Music school",
+    "source": "20fae4ed"
+  },
+  "schreiben-a1-1-21/situation": {
+    "text": "Mr [[Okoye]] is registering his daughter [[Grace]] at the music school. Grace is nine and wants to play the piano. She has school until 3 p.m. On Thursday she has time in the afternoon, and the lesson starts at 4 p.m. One lesson lasts 45 minutes. Mr [[Okoye]]’s phone number is 0231 70 14 66.",
+    "source": "a5edf676"
+  },
+  "schreiben-a1-1-21/fields/0/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-21/fields/1/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-21/fields/1/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[Grace ist neun Jahre alt]].",
+    "source": "cd239950"
+  },
+  "schreiben-a1-1-21/fields/2/label": {
+    "text": "Instrument",
+    "source": "ff9643a5"
+  },
+  "schreiben-a1-1-21/fields/2/explanation": {
+    "text": "After [[spielen]], the instrument has no article: [[möchte Klavier spielen]].",
+    "source": "b68afb04"
+  },
+  "schreiben-a1-1-21/fields/3/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-21/fields/3/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[Am Donnerstag]].",
+    "source": "eec45b7b"
+  },
+  "schreiben-a1-1-21/fields/4/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-21/fields/4/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[beginnt dann um 16 Uhr]].",
+    "source": "29c5eda2"
+  },
+  "schreiben-a1-1-21/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-21/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[dauert 45 Minuten]].",
+    "source": "5e992119"
+  },
+  "schreiben-a1-1-21/fields/6/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-21/choices/0/prompt": {
+    "text": "What do you write in the box [[Instrument]]?",
+    "source": "4b097df3"
+  },
+  "schreiben-a1-1-21/choices/0/explanation": {
+    "text": "After [[spielen]], the instrument has no article.",
+    "source": "e63d2944"
+  },
+  "schreiben-a1-1-22/title": {
+    "text": "Moving to Halle",
+    "source": "6300e7e2"
+  },
+  "schreiben-a1-1-22/situation": {
+    "text": "Your friend [[Linh Tran]] is moving. Her old flat is in [[Jena]]. The new flat is in 06108 [[Halle]], [[Steinweg]] 19, on the fourth floor. The move is on 28 February. Linh needs a big car, but she has no driving licence. She lives alone.",
+    "source": "567d6975"
+  },
+  "schreiben-a1-1-22/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-22/fields/1/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-22/fields/1/explanation": {
+    "text": "In an address, the street comes before the house number: [[in 06108 Halle, Steinweg 19]].",
+    "source": "8e45f43c"
+  },
+  "schreiben-a1-1-22/fields/2/label": {
+    "text": "Postcode",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-22/fields/3/label": {
+    "text": "Floor",
+    "source": "c83bae9a"
+  },
+  "schreiben-a1-1-22/fields/3/explanation": {
+    "text": "[[im … Stock]] gives the floor: [[im vierten Stock]].",
+    "source": "680eb5b1"
+  },
+  "schreiben-a1-1-22/fields/4/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-22/fields/4/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 28. Februar]].",
+    "source": "4de5e353"
+  },
+  "schreiben-a1-1-22/fields/5/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-22/fields/5/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[Sie wohnt allein]].",
+    "source": "219247cb"
+  },
+  "schreiben-a1-1-22/fields/6/label": {
+    "text": "Driving licence (yes / no)",
+    "source": "ef22bf0f"
+  },
+  "schreiben-a1-1-22/fields/6/explanation": {
+    "text": "[[der Führerschein]] is the driving licence; [[kein]] means [[nein]]: [[hat keinen Führerschein]].",
+    "source": "2325325b"
+  },
+  "schreiben-a1-1-22/choices/0/prompt": {
+    "text": "What do you write in the box [[Stock]]?",
+    "source": "169ed24a"
+  },
+  "schreiben-a1-1-22/choices/0/explanation": {
+    "text": "[[im … Stock]] gives the floor.",
+    "source": "6fa411e0"
+  },
+  "schreiben-a1-1-23/title": {
+    "text": "English in the evening",
+    "source": "d271de93"
+  },
+  "schreiben-a1-1-23/situation": {
+    "text": "Your colleague [[Pavel Novak]] comes from the Czech Republic and wants to learn English. He works from seven to three and can only come in the evening. The course is on Tuesday and starts on 15 January. Pavel lives in [[Zwickau]], [[Lange Gasse]] 3.",
+    "source": "ed5eb18b"
+  },
+  "schreiben-a1-1-23/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-23/fields/1/label": {
+    "text": "Home country",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-23/fields/1/explanation": {
+    "text": "[[kommen aus]] gives the home country: [[kommt aus Tschechien]].",
+    "source": "45faa4f0"
+  },
+  "schreiben-a1-1-23/fields/2/label": {
+    "text": "Course",
+    "source": "1119c6f9"
+  },
+  "schreiben-a1-1-23/fields/2/explanation": {
+    "text": "[[möchte … lernen]] or [[einen …kurs machen]] tells you the course: [[möchte Englisch lernen]].",
+    "source": "fb48a73f"
+  },
+  "schreiben-a1-1-23/fields/3/label": {
+    "text": "Course time (morning / evening)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-23/fields/3/explanation": {
+    "text": "Choose the time when the person is free, not the working hours: [[kann nur am Abend]].",
+    "source": "9bd3c1cc"
+  },
+  "schreiben-a1-1-23/fields/4/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-23/fields/5/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-23/fields/5/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[beginnt am 15. Januar]].",
+    "source": "c5cb845b"
+  },
+  "schreiben-a1-1-23/fields/6/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-23/fields/6/explanation": {
+    "text": "[[Wohnort]] is the town where the person lives, from the verb [[wohnen]]: [[wohnt in Zwickau]].",
+    "source": "b94930e9"
+  },
+  "schreiben-a1-1-23/choices/0/prompt": {
+    "text": "What do you write in the box [[Kurs]]?",
+    "source": "de75ef79"
+  },
+  "schreiben-a1-1-23/choices/0/explanation": {
+    "text": "[[möchte … lernen]] or [[einen …kurs machen]] tells you the course.",
+    "source": "383b7970"
+  },
+  "schreiben-a1-1-24/title": {
+    "text": "At the gym",
+    "source": "a06c78d0"
+  },
+  "schreiben-a1-1-24/situation": {
+    "text": "Your sister Amira Zidi wants to train at the gym. She is 27 and a nurse. She is taking a yoga class and starts on 1 September. For now she only wants to stay for three months. Her phone number is 0157 12 34 09. Amira pays by card.",
+    "source": "2d57d4ad"
+  },
+  "schreiben-a1-1-24/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-24/fields/1/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-24/fields/1/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[Sie ist 27 Jahre alt]].",
+    "source": "9ff5f554"
+  },
+  "schreiben-a1-1-24/fields/2/label": {
+    "text": "Occupation",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-24/fields/2/explanation": {
+    "text": "After [[arbeiten als]] or [[sein]], the job has no article: [[und Krankenpflegerin]].",
+    "source": "ae6ead2d"
+  },
+  "schreiben-a1-1-24/fields/3/label": {
+    "text": "Course",
+    "source": "1119c6f9"
+  },
+  "schreiben-a1-1-24/fields/3/explanation": {
+    "text": "[[möchte … lernen]] or [[einen …kurs machen]] tells you the course: [[nimmt einen Yogakurs]].",
+    "source": "3b911f49"
+  },
+  "schreiben-a1-1-24/fields/4/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-24/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-24/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[nur drei Monate bleiben]].",
+    "source": "da1c3927"
+  },
+  "schreiben-a1-1-24/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-24/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-24/choices/0/prompt": {
+    "text": "What do you write in the box [[Alter]]?",
+    "source": "0677c974"
+  },
+  "schreiben-a1-1-24/choices/0/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]].",
+    "source": "09d982ab"
+  },
+  "schreiben-a1-1-25/title": {
+    "text": "At the driving school",
+    "source": "61d69225"
+  },
+  "schreiben-a1-1-25/situation": {
+    "text": "Your friend [[Yusuf Demir]] is registering at the driving school. He was born on 6 December 2002 in Izmir and works as a sales assistant. He lives in 70173 [[Stuttgart]]. Wednesday suits him best because he is off then. Yusuf speaks Turkish and German.",
+    "source": "08764c4d"
+  },
+  "schreiben-a1-1-25/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-25/fields/1/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-25/fields/1/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 6. Dezember 2002]].",
+    "source": "ea35d957"
+  },
+  "schreiben-a1-1-25/fields/2/label": {
+    "text": "Place of birth",
+    "source": "2ab93d5f"
+  },
+  "schreiben-a1-1-25/fields/2/explanation": {
+    "text": "[[geboren in]] gives the place of birth, not the current home: [[in Izmir geboren]].",
+    "source": "b3368d42"
+  },
+  "schreiben-a1-1-25/fields/3/label": {
+    "text": "Occupation",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-25/fields/3/explanation": {
+    "text": "After [[arbeiten als]] or [[sein]], the job has no article: [[arbeitet als Verkäufer]].",
+    "source": "0f6bf9d9"
+  },
+  "schreiben-a1-1-25/fields/4/label": {
+    "text": "Postcode",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-25/fields/4/explanation": {
+    "text": "[[die Postleitzahl]] is five digits before the town: [[in 70173 Stuttgart]].",
+    "source": "47468d43"
+  },
+  "schreiben-a1-1-25/fields/5/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-25/fields/5/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[passt ihm der Mittwoch]].",
+    "source": "b248931f"
+  },
+  "schreiben-a1-1-25/fields/6/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-25/choices/0/prompt": {
+    "text": "What do you write in the box [[Geburtsort]]?",
+    "source": "6af930a1"
+  },
+  "schreiben-a1-1-25/choices/0/explanation": {
+    "text": "[[geboren in]] gives the place of birth, not the current home.",
+    "source": "bfc90202"
+  },
+  "schreiben-a1-1-26/title": {
+    "text": "Hiring bikes",
+    "source": "8c10fbd3"
+  },
+  "schreiben-a1-1-26/situation": {
+    "text": "The [[Berg]] family is on holiday in [[Husum]] and is hiring bikes. There are two adults and three children. They want to collect the bikes on 7 August at ten and keep them for four days. Mr [[Berg]]’s first name is [[Stefan]] and he pays in cash.",
+    "source": "43694e8f"
+  },
+  "schreiben-a1-1-26/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-26/fields/1/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-26/fields/1/explanation": {
+    "text": "[[Vorname]] is the first name: [[Herr Berg heißt Stefan]].",
+    "source": "35cef900"
+  },
+  "schreiben-a1-1-26/fields/2/label": {
+    "text": "Quantity",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-26/fields/2/explanation": {
+    "text": "[[Anzahl]] is the number of items wanted: [[zwei Erwachsene und drei Kinder]].",
+    "source": "def960de"
+  },
+  "schreiben-a1-1-26/fields/3/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-26/fields/3/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 7. August]].",
+    "source": "ff96da08"
+  },
+  "schreiben-a1-1-26/fields/4/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-26/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-26/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[vier Tage behalten]].",
+    "source": "ee8acef5"
+  },
+  "schreiben-a1-1-26/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-26/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt bar]].",
+    "source": "9f72659d"
+  },
+  "schreiben-a1-1-26/choices/0/prompt": {
+    "text": "What do you write in the box [[Anzahl]]?",
+    "source": "2d1fe634"
+  },
+  "schreiben-a1-1-26/choices/0/explanation": {
+    "text": "[[Anzahl]] is the number of items wanted.",
+    "source": "958753e6"
+  },
+  "schreiben-a1-1-27/title": {
+    "text": "A flight to Rome",
+    "source": "9e065e42"
+  },
+  "schreiben-a1-1-27/situation": {
+    "text": "Your friend [[Chiara Bianchi]] is booking a flight. She is flying from [[Hannover]] to Rome on 23 December because her parents live there. She flies back on 2 January. Chiara is travelling alone and has one suitcase. She doesn’t eat meat. Her email is [[chiara@post.example]].",
+    "source": "5a1a8eec"
+  },
+  "schreiben-a1-1-27/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-27/fields/1/label": {
+    "text": "Departure from",
+    "source": "c522ff4f"
+  },
+  "schreiben-a1-1-27/fields/1/explanation": {
+    "text": "[[von … nach]]: the town after [[von]] is the departure: [[von Hannover nach Rom]].",
+    "source": "12559810"
+  },
+  "schreiben-a1-1-27/fields/2/label": {
+    "text": "Destination",
+    "source": "7712be45"
+  },
+  "schreiben-a1-1-27/fields/2/explanation": {
+    "text": "[[nach]] gives the destination: [[nach Rom]].",
+    "source": "3a53ebef"
+  },
+  "schreiben-a1-1-27/fields/3/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-27/fields/4/label": {
+    "text": "Return ticket (yes / no)",
+    "source": "12f8d814"
+  },
+  "schreiben-a1-1-27/fields/4/explanation": {
+    "text": "If the person is also coming back, write [[ja]]: [[fliegt sie zurück]].",
+    "source": "2e7436aa"
+  },
+  "schreiben-a1-1-27/fields/5/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-27/fields/5/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[reist allein]].",
+    "source": "0f5084fb"
+  },
+  "schreiben-a1-1-27/fields/6/label": {
+    "text": "Food (with meat / vegetarian)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-27/fields/6/explanation": {
+    "text": "[[vegetarisch]] means without meat: [[Sie isst kein Fleisch]].",
+    "source": "d500d7b4"
+  },
+  "schreiben-a1-1-27/choices/0/prompt": {
+    "text": "What do you write in the box [[Reiseziel]]?",
+    "source": "a257dd24"
+  },
+  "schreiben-a1-1-27/choices/0/explanation": {
+    "text": "[[nach]] gives the destination.",
+    "source": "c29962fd"
+  },
+  "schreiben-a1-1-28/title": {
+    "text": "At the campsite",
+    "source": "581fa2d3"
+  },
+  "schreiben-a1-1-28/situation": {
+    "text": "Your friends [[Ole]] and [[Rike Jansen]] are camping on the North Sea. They arrive on 3 July and leave on 8 July. They have two children and a dog. They are coming by car. [[Ole]]’s mobile number is 0174 20 19 18.",
+    "source": "97c9fd17"
+  },
+  "schreiben-a1-1-28/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-28/fields/0/explanation": {
+    "text": "[[Familienname]] is the surname; it comes after the first name: [[Ole und Rike Jansen]].",
+    "source": "0eafe9dd"
+  },
+  "schreiben-a1-1-28/fields/1/label": {
+    "text": "Arrival",
+    "source": "af660d09"
+  },
+  "schreiben-a1-1-28/fields/2/label": {
+    "text": "Number of nights",
+    "source": "bf5995fb"
+  },
+  "schreiben-a1-1-28/fields/2/explanation": {
+    "text": "Count the nights between arrival and departure: [[am 3. Juli an und fahren am 8. Juli]].",
+    "source": "c6ef1ae9"
+  },
+  "schreiben-a1-1-28/fields/3/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-28/fields/3/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[Ole und Rike Jansen … zwei Kinder]].",
+    "source": "66e44d10"
+  },
+  "schreiben-a1-1-28/fields/4/label": {
+    "text": "Type of animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-28/fields/4/explanation": {
+    "text": "[[Tierart]] is the kind of animal, not its name: [[und einen Hund]].",
+    "source": "cc3aebbe"
+  },
+  "schreiben-a1-1-28/fields/5/label": {
+    "text": "Parking space (yes / no)",
+    "source": "73b0e9a2"
+  },
+  "schreiben-a1-1-28/fields/5/explanation": {
+    "text": "Someone coming by car needs a [[Parkplatz]]: [[kommen mit dem Auto]].",
+    "source": "6f416244"
+  },
+  "schreiben-a1-1-28/fields/6/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-28/choices/0/prompt": {
+    "text": "What do you write in the box [[Zahl der Nächte]]?",
+    "source": "718f5e55"
+  },
+  "schreiben-a1-1-28/choices/0/explanation": {
+    "text": "Count the nights between arrival and departure.",
+    "source": "667313b0"
+  },
+  "schreiben-a1-1-29/title": {
+    "text": "A jacket online",
+    "source": "4b7c54c6"
+  },
+  "schreiben-a1-1-29/situation": {
+    "text": "Your father Habib Saidi is buying a jacket online. He needs size 52 and wants it in brown. He lives in 28195 [[Bremen]], [[Weserstraße]] 5. He is always at home on Saturday. He wants two because his brother needs a jacket too.",
+    "source": "7d895a16"
+  },
+  "schreiben-a1-1-29/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-29/fields/1/label": {
+    "text": "Item",
+    "source": "4c67cc71"
+  },
+  "schreiben-a1-1-29/fields/2/label": {
+    "text": "Size",
+    "source": "642b86b8"
+  },
+  "schreiben-a1-1-29/fields/2/explanation": {
+    "text": "[[Größe]] is the size, a number or a letter: [[braucht Größe 52]].",
+    "source": "ebef572f"
+  },
+  "schreiben-a1-1-29/fields/3/label": {
+    "text": "Colour",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-29/fields/3/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case: [[in Braun]].",
+    "source": "3a97e50d"
+  },
+  "schreiben-a1-1-29/fields/4/label": {
+    "text": "Quantity",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-29/fields/4/explanation": {
+    "text": "[[Anzahl]] is the number of items wanted: [[zwei Stück]].",
+    "source": "083631b3"
+  },
+  "schreiben-a1-1-29/fields/5/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-29/fields/5/explanation": {
+    "text": "In an address, the street comes before the house number: [[in 28195 Bremen, Weserstraße 5]].",
+    "source": "29e7793d"
+  },
+  "schreiben-a1-1-29/fields/6/label": {
+    "text": "Delivery day",
+    "source": "a9bde679"
+  },
+  "schreiben-a1-1-29/fields/6/explanation": {
+    "text": "[[liefern]] means deliver: choose the day when the person is at home: [[Am Samstag ist er immer zu Hause]].",
+    "source": "3ab9da4f"
+  },
+  "schreiben-a1-1-29/choices/0/prompt": {
+    "text": "What do you write in the box [[Größe]]?",
+    "source": "892d7249"
+  },
+  "schreiben-a1-1-29/choices/0/explanation": {
+    "text": "[[Größe]] is the size, a number or a letter.",
+    "source": "69519fa6"
+  },
+  "schreiben-a1-1-30/title": {
+    "text": "New at the dentist’s",
+    "source": "f8f41cca"
+  },
+  "schreiben-a1-1-30/situation": {
+    "text": "Your aunt Mounira Ghali is going to a new dentist. She was born on 17 April 1969. She is insured with [[Rheinkasse]] and takes a tablet every day. She has toothache at the top left. Mounira lives in [[Bonn]] and works as a cook.",
+    "source": "7aa43f2a"
+  },
+  "schreiben-a1-1-30/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-30/fields/1/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-30/fields/1/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 17. April 1969 geboren]].",
+    "source": "b008280a"
+  },
+  "schreiben-a1-1-30/fields/2/label": {
+    "text": "Health insurance",
+    "source": "8dfbefe1"
+  },
+  "schreiben-a1-1-30/fields/2/explanation": {
+    "text": "[[Krankenkasse]] is the health insurer; its name follows [[versichert bei]]: [[bei der „Rheinkasse“ versichert]].",
+    "source": "a929b186"
+  },
+  "schreiben-a1-1-30/fields/3/label": {
+    "text": "Medicines (yes / no)",
+    "source": "18c94f8c"
+  },
+  "schreiben-a1-1-30/fields/3/explanation": {
+    "text": "If the person takes none, write [[nein]]: [[nimmt jeden Tag eine Tablette]].",
+    "source": "9a775065"
+  },
+  "schreiben-a1-1-30/fields/4/label": {
+    "text": "Pain (where?)",
+    "source": "2f1f242d"
+  },
+  "schreiben-a1-1-30/fields/5/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-30/fields/5/explanation": {
+    "text": "[[Wohnort]] is the town where the person lives, from the verb [[wohnen]]: [[wohnt in Bonn]].",
+    "source": "90f9ba50"
+  },
+  "schreiben-a1-1-30/fields/6/label": {
+    "text": "Occupation",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-30/fields/6/explanation": {
+    "text": "After [[arbeiten als]] or [[sein]], the job has no article: [[arbeitet als Köchin]].",
+    "source": "605bd71e"
+  },
+  "schreiben-a1-1-30/choices/0/prompt": {
+    "text": "What do you write in the box [[Schmerzen]]?",
+    "source": "e44fb577"
+  },
+  "schreiben-a1-1-30/choices/0/explanation": {
+    "text": "Write the part of the body that hurts.",
+    "source": "b387f6ac"
+  },
+  "schreiben-a1-1-31/title": {
+    "text": "The football club",
+    "source": "0aeb5ffd"
+  },
+  "schreiben-a1-1-31/situation": {
+    "text": "Mrs [[Kone]] is registering her son [[Ismael]] at the club. Ismael is eleven and wants to play football. His shoe size is 37. Training is on Monday at 5 p.m. In an emergency the club can call his sister [[Mariam]].",
+    "source": "af099b82"
+  },
+  "schreiben-a1-1-31/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-31/fields/1/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-31/fields/1/explanation": {
+    "text": "[[Vorname]] is the first name: [[ihren Sohn Ismael]].",
+    "source": "7d3972d7"
+  },
+  "schreiben-a1-1-31/fields/2/label": {
+    "text": "Sport",
+    "source": "4585b9a8"
+  },
+  "schreiben-a1-1-31/fields/2/explanation": {
+    "text": "The name of the sport has a capital letter because it is a noun: [[möchte Fußball spielen]].",
+    "source": "e4504335"
+  },
+  "schreiben-a1-1-31/fields/3/label": {
+    "text": "Size",
+    "source": "642b86b8"
+  },
+  "schreiben-a1-1-31/fields/3/explanation": {
+    "text": "[[Größe]] is the size, a number or a letter: [[Seine Schuhgröße ist 37]].",
+    "source": "db1597a8"
+  },
+  "schreiben-a1-1-31/fields/4/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-31/fields/4/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[ist am Montag]].",
+    "source": "7d0df826"
+  },
+  "schreiben-a1-1-31/fields/5/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-31/fields/6/label": {
+    "text": "Emergency contact",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-31/fields/6/explanation": {
+    "text": "[[im Notfall]] means in an emergency: write the name of the person to call: [[seine Schwester Mariam anrufen]].",
+    "source": "fb388561"
+  },
+  "schreiben-a1-1-31/choices/0/prompt": {
+    "text": "What do you write in the box [[Sportart]]?",
+    "source": "f910b721"
+  },
+  "schreiben-a1-1-31/choices/0/explanation": {
+    "text": "The name of the sport has a capital letter because it is a noun.",
+    "source": "fbd627cb"
+  },
+  "schreiben-a1-1-32/title": {
+    "text": "Registering an address",
+    "source": "0e64a00a"
+  },
+  "schreiben-a1-1-32/situation": {
+    "text": "Your acquaintance [[Oksana Melnyk]] has lived in 24103 [[Kiel]], [[Fördeweg]] 22, since 1 March. She was born on 25 September 1988 in Odessa. She comes from Ukraine and is married. Her husband [[Taras]] and her daughter also live in the flat.",
+    "source": "2f47d6f3"
+  },
+  "schreiben-a1-1-32/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-32/fields/0/explanation": {
+    "text": "[[Familienname]] is the surname; it comes after the first name: [[Oksana Melnyk]].",
+    "source": "809f6995"
+  },
+  "schreiben-a1-1-32/fields/1/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-32/fields/2/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-32/fields/2/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 25. September 1988]].",
+    "source": "078daec1"
+  },
+  "schreiben-a1-1-32/fields/3/label": {
+    "text": "Place of birth",
+    "source": "2ab93d5f"
+  },
+  "schreiben-a1-1-32/fields/3/explanation": {
+    "text": "[[geboren in]] gives the place of birth, not the current home: [[in Odessa geboren]].",
+    "source": "3b4926da"
+  },
+  "schreiben-a1-1-32/fields/4/label": {
+    "text": "Marital status (single / married)",
+    "source": "846b4efb"
+  },
+  "schreiben-a1-1-32/fields/4/explanation": {
+    "text": "[[verheiratet]] means married, [[ledig]] means single: [[und ist verheiratet]].",
+    "source": "66aa2930"
+  },
+  "schreiben-a1-1-32/fields/5/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-32/fields/6/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-32/fields/6/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[Ihr Mann Taras und ihre Tochter]].",
+    "source": "1fb22a19"
+  },
+  "schreiben-a1-1-32/choices/0/prompt": {
+    "text": "What do you write in the box [[Straße, Hausnummer]]?",
+    "source": "e6ff65b8"
+  },
+  "schreiben-a1-1-32/choices/0/explanation": {
+    "text": "In an address, the street comes before the house number.",
+    "source": "87af6ec2"
+  },
+  "schreiben-a1-1-33/title": {
+    "text": "A sewing course",
+    "source": "19b035dd"
+  },
+  "schreiben-a1-1-33/situation": {
+    "text": "Your mother-in-law Zohra Meddeb wants to learn to sew. She is 60 and only has time in the morning. The course starts on 9 October and is always on Thursday. It lasts ten weeks. Zohra lives in [[Kassel]], [[Akazienweg]] 8.",
+    "source": "db2cb759"
+  },
+  "schreiben-a1-1-33/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-33/fields/1/label": {
+    "text": "Course",
+    "source": "1119c6f9"
+  },
+  "schreiben-a1-1-33/fields/1/explanation": {
+    "text": "[[möchte … lernen]] or [[einen …kurs machen]] tells you the course: [[möchte nähen lernen]].",
+    "source": "cbf6a9e4"
+  },
+  "schreiben-a1-1-33/fields/2/label": {
+    "text": "Course time (morning / evening)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-33/fields/2/explanation": {
+    "text": "Choose the time when the person is free, not the working hours: [[nur am Vormittag Zeit]].",
+    "source": "99173a53"
+  },
+  "schreiben-a1-1-33/fields/3/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-33/fields/3/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[beginnt am 9. Oktober]].",
+    "source": "af757aff"
+  },
+  "schreiben-a1-1-33/fields/4/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-33/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-33/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[Er dauert zehn Wochen]].",
+    "source": "7cf3fe02"
+  },
+  "schreiben-a1-1-33/fields/6/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-33/fields/6/explanation": {
+    "text": "[[Wohnort]] is the town where the person lives, from the verb [[wohnen]]: [[wohnt in Kassel]].",
+    "source": "7ee3ab60"
+  },
+  "schreiben-a1-1-33/choices/0/prompt": {
+    "text": "What do you write in the box [[Kurszeit]]?",
+    "source": "cda59631"
+  },
+  "schreiben-a1-1-33/choices/0/explanation": {
+    "text": "Choose the time when the person is free, not the working hours.",
+    "source": "da29a043"
+  },
+  "schreiben-a1-1-34/title": {
+    "text": "The city run",
+    "source": "d16afda2"
+  },
+  "schreiben-a1-1-34/situation": {
+    "text": "Your flatmate [[Emeka Obi]] wants to take part in the city run. He is a student, 23 years old, and is running five kilometres. He comes from Nigeria. He needs a T-shirt in size [[L]]. The run is on 11 May. His email is [[emeka@post.example]].",
+    "source": "abebf471"
+  },
+  "schreiben-a1-1-34/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-34/fields/1/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-34/fields/1/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[23 Jahre alt]].",
+    "source": "8a235edf"
+  },
+  "schreiben-a1-1-34/fields/2/label": {
+    "text": "Sex (male / female)",
+    "source": "d1609f29"
+  },
+  "schreiben-a1-1-34/fields/2/explanation": {
+    "text": "[[männlich]] means male, [[weiblich]] female: [[Er ist Student]].",
+    "source": "43ed955b"
+  },
+  "schreiben-a1-1-34/fields/3/label": {
+    "text": "Home country",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-34/fields/3/explanation": {
+    "text": "[[kommen aus]] gives the home country: [[kommt aus Nigeria]].",
+    "source": "e4b2f8df"
+  },
+  "schreiben-a1-1-34/fields/4/label": {
+    "text": "Size",
+    "source": "642b86b8"
+  },
+  "schreiben-a1-1-34/fields/4/explanation": {
+    "text": "[[Größe]] is the size, a number or a letter: [[in Größe L]].",
+    "source": "9332169a"
+  },
+  "schreiben-a1-1-34/fields/5/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-34/fields/6/label": {
+    "text": "Email",
+    "source": "d59e71ee"
+  },
+  "schreiben-a1-1-34/fields/6/explanation": {
+    "text": "An email address always contains the [[@]] sign: [[emeka@post.example]].",
+    "source": "1abdc200"
+  },
+  "schreiben-a1-1-34/choices/0/prompt": {
+    "text": "What do you write in the box [[Heimatland]]?",
+    "source": "8e21a08f"
+  },
+  "schreiben-a1-1-34/choices/0/explanation": {
+    "text": "[[kommen aus]] gives the home country.",
+    "source": "e271abf3"
+  },
+  "schreiben-a1-1-35/title": {
+    "text": "Flowers for Mum",
+    "source": "08a9ee57"
+  },
+  "schreiben-a1-1-35/situation": {
+    "text": "Your brother [[Malik Osmani]] is sending his mother flowers for her birthday. Her name is [[Hanife Osmani]] and she lives in [[Ulm]], [[Donauweg]] 13. Malik is ordering twenty pink roses. They should arrive on 5 March. He pays by card.",
+    "source": "f035d1d8"
+  },
+  "schreiben-a1-1-35/fields/0/label": {
+    "text": "Recipient",
+    "source": "b9eef541"
+  },
+  "schreiben-a1-1-35/fields/0/explanation": {
+    "text": "[[Empfänger]] receives the parcel, [[Absender]] sends it: [[Sie heißt Hanife Osmani]].",
+    "source": "1de70b05"
+  },
+  "schreiben-a1-1-35/fields/1/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-35/fields/2/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-35/fields/3/label": {
+    "text": "Item",
+    "source": "4c67cc71"
+  },
+  "schreiben-a1-1-35/fields/3/explanation": {
+    "text": "In an order, [[Artikel]] is the product, written with a capital letter: [[zwanzig Rosen]].",
+    "source": "6cb93c88"
+  },
+  "schreiben-a1-1-35/fields/4/label": {
+    "text": "Colour",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-35/fields/4/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case: [[in Rosa]].",
+    "source": "6c47c0ba"
+  },
+  "schreiben-a1-1-35/fields/5/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-35/fields/5/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 5. März]].",
+    "source": "d8d7974b"
+  },
+  "schreiben-a1-1-35/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-35/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-35/choices/0/prompt": {
+    "text": "What do you write in the box [[Datum]]?",
+    "source": "280049e7"
+  },
+  "schreiben-a1-1-35/choices/0/explanation": {
+    "text": "[[am]] comes before the date: day, then month.",
+    "source": "9aedb95e"
+  },
+  "schreiben-a1-1-36/title": {
+    "text": "Going to hospital",
+    "source": "00de7096"
+  },
+  "schreiben-a1-1-36/situation": {
+    "text": "Your neighbour [[Wilhelm Stark]] has to go to hospital because his knee is damaged. He is 74 and lives alone. He takes medicines every morning. He is staying in hospital for five days. His daughter [[Petra Stark]] helps him, and she can always be called.",
+    "source": "c1cbea45"
+  },
+  "schreiben-a1-1-36/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-36/fields/1/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-36/fields/2/label": {
+    "text": "Pain (where?)",
+    "source": "2f1f242d"
+  },
+  "schreiben-a1-1-36/fields/2/explanation": {
+    "text": "Write the part of the body that hurts: [[sein Knie ist kaputt]].",
+    "source": "eda194dd"
+  },
+  "schreiben-a1-1-36/fields/3/label": {
+    "text": "Medicines (yes / no)",
+    "source": "18c94f8c"
+  },
+  "schreiben-a1-1-36/fields/3/explanation": {
+    "text": "If the person takes none, write [[nein]]: [[nimmt jeden Morgen Medikamente]].",
+    "source": "75acd629"
+  },
+  "schreiben-a1-1-36/fields/4/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-36/fields/4/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[bleibt fünf Tage]].",
+    "source": "36163ddb"
+  },
+  "schreiben-a1-1-36/fields/5/label": {
+    "text": "Sex (male / female)",
+    "source": "d1609f29"
+  },
+  "schreiben-a1-1-36/fields/5/explanation": {
+    "text": "[[männlich]] means male, [[weiblich]] female: [[sein Knie … Er ist 74 Jahre alt]].",
+    "source": "56feb496"
+  },
+  "schreiben-a1-1-36/fields/6/label": {
+    "text": "Emergency contact",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-36/fields/6/explanation": {
+    "text": "[[im Notfall]] means in an emergency: write the name of the person to call: [[Seine Tochter Petra Stark]].",
+    "source": "7dc9b56b"
+  },
+  "schreiben-a1-1-36/choices/0/prompt": {
+    "text": "What do you write in the box [[Medikamente]]?",
+    "source": "c4bf1ac4"
+  },
+  "schreiben-a1-1-36/choices/0/explanation": {
+    "text": "If the person takes none, write [[nein]].",
+    "source": "d15ec7a2"
+  },
+  "schreiben-a1-1-37/title": {
+    "text": "Concert tickets",
+    "source": "c55908a3"
+  },
+  "schreiben-a1-1-37/situation": {
+    "text": "Your colleague [[Silvia Moser]] is buying tickets for a concert. She is going with her husband and two friends. The concert is on 30 November at 8 p.m. in [[Graz]]. A ticket costs 25 euros. Silvia pays in cash at the box office.",
+    "source": "02744a32"
+  },
+  "schreiben-a1-1-37/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-37/fields/1/label": {
+    "text": "Where?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-37/fields/1/explanation": {
+    "text": "[[wo]] asks about the place: [[in Graz]].",
+    "source": "0450bb13"
+  },
+  "schreiben-a1-1-37/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-37/fields/2/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 30. November]].",
+    "source": "358983a3"
+  },
+  "schreiben-a1-1-37/fields/3/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-37/fields/3/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[um 20 Uhr]].",
+    "source": "04ed257b"
+  },
+  "schreiben-a1-1-37/fields/4/label": {
+    "text": "Quantity",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-37/fields/4/explanation": {
+    "text": "[[Anzahl]] is the number of items wanted: [[mit ihrem Mann und zwei Freundinnen]].",
+    "source": "4d6e6523"
+  },
+  "schreiben-a1-1-37/fields/5/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-37/fields/5/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt bar]].",
+    "source": "9f72659d"
+  },
+  "schreiben-a1-1-37/choices/0/prompt": {
+    "text": "What do you write in the box [[Wo]]?",
+    "source": "02104304"
+  },
+  "schreiben-a1-1-37/choices/0/explanation": {
+    "text": "[[wo]] asks about the place.",
+    "source": "dc523358"
+  },
+  "schreiben-a1-1-38/title": {
+    "text": "Extra maths lessons",
+    "source": "7b12ae69"
+  },
+  "schreiben-a1-1-38/situation": {
+    "text": "Mr [[Schuster]] is looking for a teacher for his daughter [[Nele]]. Nele is in class [[6a]] and needs help with maths. She has time on Wednesday afternoon, from 3 to 4 p.m. The [[Schuster]] family lives in [[Erfurt]]. Mr Schuster pays for each lesson in cash.",
+    "source": "e98d96f8"
+  },
+  "schreiben-a1-1-38/fields/0/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-38/fields/0/explanation": {
+    "text": "[[Vorname]] is the first name: [[seine Tochter Nele]].",
+    "source": "934429c9"
+  },
+  "schreiben-a1-1-38/fields/1/label": {
+    "text": "Class",
+    "source": "7d1c304a"
+  },
+  "schreiben-a1-1-38/fields/1/explanation": {
+    "text": "At school, [[Klasse]] is the year group: [[geht in die Klasse 6a]].",
+    "source": "1a8e24f4"
+  },
+  "schreiben-a1-1-38/fields/2/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-38/fields/2/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[am Mittwochnachmittag Zeit]].",
+    "source": "6c144837"
+  },
+  "schreiben-a1-1-38/fields/3/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-38/fields/4/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-38/fields/4/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[von 15 bis 16 Uhr]].",
+    "source": "5cf026da"
+  },
+  "schreiben-a1-1-38/fields/5/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-38/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-38/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[jede Stunde bar]].",
+    "source": "d27d102e"
+  },
+  "schreiben-a1-1-38/choices/0/prompt": {
+    "text": "What do you write in the box [[Dauer]]?",
+    "source": "8598caa9"
+  },
+  "schreiben-a1-1-38/choices/0/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]].",
+    "source": "243fc215"
+  },
+  "schreiben-a1-1-39/title": {
+    "text": "The repairman is coming",
+    "source": "a2e030f2"
+  },
+  "schreiben-a1-1-39/situation": {
+    "text": "The shower is broken in the flat of your friend [[Vesna Kralj]]. Vesna lives at [[Turmstraße]] 40 on the second floor. She works a lot and is only at home on Monday. The repairman can come from eight o’clock. Vesna’s mobile number is 0160 48 47 46.",
+    "source": "dc17d12a"
+  },
+  "schreiben-a1-1-39/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-39/fields/1/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-39/fields/1/explanation": {
+    "text": "In an address, the street comes before the house number: [[in der Turmstraße 40]].",
+    "source": "6926ed9d"
+  },
+  "schreiben-a1-1-39/fields/2/label": {
+    "text": "Floor",
+    "source": "c83bae9a"
+  },
+  "schreiben-a1-1-39/fields/2/explanation": {
+    "text": "[[im … Stock]] gives the floor: [[im zweiten Stock]].",
+    "source": "79bf4d0a"
+  },
+  "schreiben-a1-1-39/fields/3/label": {
+    "text": "Problem",
+    "source": "b62cfa79"
+  },
+  "schreiben-a1-1-39/fields/3/explanation": {
+    "text": "[[kaputt sein]] and [[nicht funktionieren]] describe the problem: [[ist die Dusche kaputt]].",
+    "source": "90bc2218"
+  },
+  "schreiben-a1-1-39/fields/4/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-39/fields/4/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[nur am Montag zu Hause]].",
+    "source": "42937d8a"
+  },
+  "schreiben-a1-1-39/fields/5/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-39/fields/5/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[ab acht Uhr kommen]].",
+    "source": "5b893ac9"
+  },
+  "schreiben-a1-1-39/fields/6/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-39/choices/0/prompt": {
+    "text": "What do you write in the box [[Problem]]?",
+    "source": "859c8927"
+  },
+  "schreiben-a1-1-39/choices/0/explanation": {
+    "text": "[[kaputt sein]] and [[nicht funktionieren]] describe the problem.",
+    "source": "90aadbbd"
+  },
+  "schreiben-a1-1-40/title": {
+    "text": "The monthly ticket",
+    "source": "62d672a4"
+  },
+  "schreiben-a1-1-40/situation": {
+    "text": "Your cousin Hajer Jlassi needs a monthly ticket. She is a student and was born on 19 November 2003. She goes to university by underground every day. The ticket should be valid from 1 October. Hajer lives in [[Nürnberg]]. She pays by card.",
+    "source": "113b9f59"
+  },
+  "schreiben-a1-1-40/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-40/fields/0/explanation": {
+    "text": "[[Familienname]] is the surname; it comes after the first name: [[Hajer Jlassi]].",
+    "source": "f9242824"
+  },
+  "schreiben-a1-1-40/fields/1/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-40/fields/1/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 19. November 2003 geboren]].",
+    "source": "a37c1590"
+  },
+  "schreiben-a1-1-40/fields/2/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-40/fields/3/label": {
+    "text": "Occupation",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-40/fields/3/explanation": {
+    "text": "After [[arbeiten als]] or [[sein]], the job has no article: [[Sie ist Studentin]].",
+    "source": "ccd36a8b"
+  },
+  "schreiben-a1-1-40/fields/4/label": {
+    "text": "Means of transport",
+    "source": "70419141"
+  },
+  "schreiben-a1-1-40/fields/4/explanation": {
+    "text": "In the text transport comes with [[mit]]; in the form write only the noun: [[mit der U-Bahn]].",
+    "source": "0b604425"
+  },
+  "schreiben-a1-1-40/fields/5/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-40/fields/5/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[ab dem 1. Oktober]].",
+    "source": "e541f139"
+  },
+  "schreiben-a1-1-40/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-40/choices/0/prompt": {
+    "text": "What do you write in the box [[Verkehrsmittel]]?",
+    "source": "0eb2ced9"
+  },
+  "schreiben-a1-1-40/choices/0/explanation": {
+    "text": "In the text transport comes with [[mit]]; in the form write only the noun.",
+    "source": "19d4e969"
+  },
+  "schreiben-a1-1-41/title": {
+    "text": "Dancing for two",
+    "source": "4bc2ae62"
+  },
+  "schreiben-a1-1-41/situation": {
+    "text": "Your neighbours [[Jutta]] and [[Werner Kuhn]] want to take a dance course. They have time on Friday at 7 p.m. The course starts on 21 February and lasts six weeks. Werner pays by card. The phone is always on: 0371 65 43 21.",
+    "source": "6a6cd4bf"
+  },
+  "schreiben-a1-1-41/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-41/fields/0/explanation": {
+    "text": "[[Familienname]] is the surname; it comes after the first name: [[Jutta und Werner Kuhn]].",
+    "source": "1c76dc44"
+  },
+  "schreiben-a1-1-41/fields/1/label": {
+    "text": "Course",
+    "source": "1119c6f9"
+  },
+  "schreiben-a1-1-41/fields/2/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-41/fields/2/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[Jutta und Werner Kuhn]].",
+    "source": "52894913"
+  },
+  "schreiben-a1-1-41/fields/3/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-41/fields/3/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[am Freitag um 19 Uhr]].",
+    "source": "f5956295"
+  },
+  "schreiben-a1-1-41/fields/4/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-41/fields/4/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[beginnt am 21. Februar]].",
+    "source": "c16e47d0"
+  },
+  "schreiben-a1-1-41/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-41/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[dauert sechs Wochen]].",
+    "source": "cca1359c"
+  },
+  "schreiben-a1-1-41/fields/6/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-41/choices/0/prompt": {
+    "text": "What do you write in the box [[Anzahl der Personen]]?",
+    "source": "1ea5555d"
+  },
+  "schreiben-a1-1-41/choices/0/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking.",
+    "source": "2ca0a45d"
+  },
+  "schreiben-a1-1-42/title": {
+    "text": "Ordering pizza",
+    "source": "d4b8fb75"
+  },
+  "schreiben-a1-1-42/situation": {
+    "text": "Your friend [[Matteo Ricci]] is ordering food to his home. He wants three pizzas, all without meat. He lives in [[Kiel]], [[Hafenstraße]] 9, on the first floor. The driver should come at 7 p.m. Matteo has 40 euros and pays in cash.",
+    "source": "c81c2d0d"
+  },
+  "schreiben-a1-1-42/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-42/fields/1/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-42/fields/2/label": {
+    "text": "Floor",
+    "source": "c83bae9a"
+  },
+  "schreiben-a1-1-42/fields/2/explanation": {
+    "text": "[[im … Stock]] gives the floor: [[im ersten Stock]].",
+    "source": "729ec703"
+  },
+  "schreiben-a1-1-42/fields/3/label": {
+    "text": "Quantity",
+    "source": "ebc4891a"
+  },
+  "schreiben-a1-1-42/fields/3/explanation": {
+    "text": "[[Anzahl]] is the number of items wanted: [[drei Pizzen]].",
+    "source": "9313ff6c"
+  },
+  "schreiben-a1-1-42/fields/4/label": {
+    "text": "Food (with meat / vegetarian)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-42/fields/4/explanation": {
+    "text": "[[vegetarisch]] means without meat: [[ohne Fleisch]].",
+    "source": "2df589eb"
+  },
+  "schreiben-a1-1-42/fields/5/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-42/fields/5/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[um 19 Uhr kommen]].",
+    "source": "5f82a1bc"
+  },
+  "schreiben-a1-1-42/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-42/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt bar]].",
+    "source": "9f72659d"
+  },
+  "schreiben-a1-1-42/choices/0/prompt": {
+    "text": "What do you write in the box [[Zahlungsweise]]?",
+    "source": "16505817"
+  },
+  "schreiben-a1-1-42/choices/0/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card.",
+    "source": "224b50f4"
+  },
+  "schreiben-a1-1-43/title": {
+    "text": "Working in a café",
+    "source": "73691cf5"
+  },
+  "schreiben-a1-1-43/situation": {
+    "text": "Your flatmate Noor Khalaf wants to work at the café [[Morgenrot]]. She is 21 and a student. She comes from Iraq. She has already worked as a waitress for a year. She can work 15 hours a week, preferably in the morning. She can start on 1 April.",
+    "source": "8069391d"
+  },
+  "schreiben-a1-1-43/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-43/fields/1/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-43/fields/1/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[Sie ist 21]].",
+    "source": "5d731525"
+  },
+  "schreiben-a1-1-43/fields/2/label": {
+    "text": "Home country",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-43/fields/2/explanation": {
+    "text": "[[kommen aus]] gives the home country: [[aus dem Irak]].",
+    "source": "f565ac25"
+  },
+  "schreiben-a1-1-43/fields/3/label": {
+    "text": "Occupation",
+    "source": "6c08433b"
+  },
+  "schreiben-a1-1-43/fields/4/label": {
+    "text": "Hours per week",
+    "source": "7e5eb8ac"
+  },
+  "schreiben-a1-1-43/fields/4/explanation": {
+    "text": "[[pro Woche]] means per week: [[15 Stunden pro Woche]].",
+    "source": "1d95f124"
+  },
+  "schreiben-a1-1-43/fields/5/label": {
+    "text": "Course time (morning / evening)",
+    "source": "237d5b05"
+  },
+  "schreiben-a1-1-43/fields/5/explanation": {
+    "text": "Choose the time when the person is free, not the working hours: [[am liebsten am Vormittag]].",
+    "source": "17791b1e"
+  },
+  "schreiben-a1-1-43/fields/6/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-43/fields/6/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[am 1. April anfangen]].",
+    "source": "3fc7e21c"
+  },
+  "schreiben-a1-1-43/choices/0/prompt": {
+    "text": "What do you write in the box [[Stunden pro Woche]]?",
+    "source": "4fa3e0cc"
+  },
+  "schreiben-a1-1-43/choices/0/explanation": {
+    "text": "[[pro Woche]] means per week.",
+    "source": "8e9c5b10"
+  },
+  "schreiben-a1-1-44/title": {
+    "text": "Holidays on the farm",
+    "source": "e1db37c5"
+  },
+  "schreiben-a1-1-44/situation": {
+    "text": "The [[Yildiz]] family is on holiday on a farm. They arrive on 25 July and stay seven nights. The parents, the grandmother and two children are coming. They all want to have breakfast there. A dog is coming too. Mr Yildiz pays by card.",
+    "source": "47a6b406"
+  },
+  "schreiben-a1-1-44/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-44/fields/1/label": {
+    "text": "Arrival",
+    "source": "af660d09"
+  },
+  "schreiben-a1-1-44/fields/2/label": {
+    "text": "Number of nights",
+    "source": "bf5995fb"
+  },
+  "schreiben-a1-1-44/fields/2/explanation": {
+    "text": "Count the nights between arrival and departure: [[bleibt sieben Nächte]].",
+    "source": "bad9a8bf"
+  },
+  "schreiben-a1-1-44/fields/3/label": {
+    "text": "Adults",
+    "source": "e3329290"
+  },
+  "schreiben-a1-1-44/fields/3/explanation": {
+    "text": "[[Erwachsene]] are people of 18 and over, not the children: [[die Eltern, die Oma]].",
+    "source": "f0d344a5"
+  },
+  "schreiben-a1-1-44/fields/4/label": {
+    "text": "Children",
+    "source": "921f3ebc"
+  },
+  "schreiben-a1-1-44/fields/4/explanation": {
+    "text": "Here we write only the number of children: [[zwei Kinder]].",
+    "source": "fe0446af"
+  },
+  "schreiben-a1-1-44/fields/5/label": {
+    "text": "Breakfast (yes / no)",
+    "source": "d778e368"
+  },
+  "schreiben-a1-1-44/fields/5/explanation": {
+    "text": "Write [[ja]] if the person wants breakfast, otherwise [[nein]]: [[möchten dort frühstücken]].",
+    "source": "2a53159f"
+  },
+  "schreiben-a1-1-44/fields/6/label": {
+    "text": "Type of animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-44/fields/6/explanation": {
+    "text": "[[Tierart]] is the kind of animal, not its name: [[Ein Hund kommt auch mit]].",
+    "source": "d3a460f5"
+  },
+  "schreiben-a1-1-44/choices/0/prompt": {
+    "text": "What do you write in the box [[Kinder]]?",
+    "source": "12341d63"
+  },
+  "schreiben-a1-1-44/choices/0/explanation": {
+    "text": "Here we write only the number of children.",
+    "source": "3e5cfddd"
+  },
+  "schreiben-a1-1-45/title": {
+    "text": "Hiring a car",
+    "source": "41d7eb4e"
+  },
+  "schreiben-a1-1-45/situation": {
+    "text": "Your boss [[Klaus Hartmann]] is hiring a car. He was born on 2 May 1971 and has a driving licence. He is collecting the car on 16 September at eight in [[Münster]]. He needs it for three days. He doesn’t want a white car but a blue one. He pays by card.",
+    "source": "f561965d"
+  },
+  "schreiben-a1-1-45/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-45/fields/1/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-45/fields/1/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 2. Mai 1971 geboren]].",
+    "source": "e0ee2654"
+  },
+  "schreiben-a1-1-45/fields/2/label": {
+    "text": "Driving licence (yes / no)",
+    "source": "ef22bf0f"
+  },
+  "schreiben-a1-1-45/fields/2/explanation": {
+    "text": "[[der Führerschein]] is the driving licence; [[kein]] means [[nein]]: [[hat einen Führerschein]].",
+    "source": "fca09064"
+  },
+  "schreiben-a1-1-45/fields/3/label": {
+    "text": "Where?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-45/fields/4/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-45/fields/4/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 16. September]].",
+    "source": "512683ae"
+  },
+  "schreiben-a1-1-45/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-45/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[braucht es drei Tage]].",
+    "source": "20b6e0c5"
+  },
+  "schreiben-a1-1-45/fields/6/label": {
+    "text": "Colour",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-45/fields/6/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case: [[sondern ein blaues Auto]].",
+    "source": "75aceec8"
+  },
+  "schreiben-a1-1-45/choices/0/prompt": {
+    "text": "What do you write in the box [[Führerschein]]?",
+    "source": "5c2e353e"
+  },
+  "schreiben-a1-1-45/choices/0/explanation": {
+    "text": "[[der Führerschein]] is the driving licence; [[kein]] means [[nein]].",
+    "source": "eddedf42"
+  },
+  "schreiben-a1-1-46/title": {
+    "text": "Babysitter wanted",
+    "source": "10883993"
+  },
+  "schreiben-a1-1-46/situation": {
+    "text": "Mrs [[Costa]] is looking for a babysitter for her sons [[Luis]] and [[Tomas]]. Luis is three and Tomas is six. The babysitter should come on Saturday evening from 6 to 11 p.m. The family speaks Portuguese at home. Mrs Costa lives at [[Sonnenstraße]] 14.",
+    "source": "248e8d9c"
+  },
+  "schreiben-a1-1-46/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-46/fields/1/label": {
+    "text": "Number of children",
+    "source": "921f3ebc"
+  },
+  "schreiben-a1-1-46/fields/1/explanation": {
+    "text": "[[Zahl]] means the number: count sons and daughters together: [[ihre Söhne Luis und Tomas]].",
+    "source": "fb0c1b80"
+  },
+  "schreiben-a1-1-46/fields/2/label": {
+    "text": "Day of the week",
+    "source": "82338161"
+  },
+  "schreiben-a1-1-46/fields/2/explanation": {
+    "text": "With days we use [[am]], but the name of the day is enough in the form: [[am Samstagabend kommen]].",
+    "source": "3dfa63d1"
+  },
+  "schreiben-a1-1-46/fields/3/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-46/fields/4/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-46/fields/4/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[von 18 bis 23 Uhr]].",
+    "source": "25761821"
+  },
+  "schreiben-a1-1-46/fields/5/label": {
+    "text": "Native language",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-46/fields/5/explanation": {
+    "text": "[[Muttersprache]] is the language spoken at home since childhood: [[spricht die Familie Portugiesisch]].",
+    "source": "01c1bfdf"
+  },
+  "schreiben-a1-1-46/fields/6/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-46/fields/6/explanation": {
+    "text": "In an address, the street comes before the house number: [[in der Sonnenstraße 14]].",
+    "source": "ed5575fb"
+  },
+  "schreiben-a1-1-46/choices/0/prompt": {
+    "text": "What do you write in the box [[Zahl der Kinder]]?",
+    "source": "7db87167"
+  },
+  "schreiben-a1-1-46/choices/0/explanation": {
+    "text": "[[Zahl]] means the number: count sons and daughters together.",
+    "source": "3b71d261"
+  },
+  "schreiben-a1-1-47/title": {
+    "text": "Painting competition",
+    "source": "5b0f38d9"
+  },
+  "schreiben-a1-1-47/situation": {
+    "text": "The library is holding a painting competition. Your niece [[Selin Kaya]] wants to take part. She is seven and is in class [[2c]]. She has painted a cat. The picture has to arrive by 31 May. Selin lives with her mother in [[Ulm]].",
+    "source": "f8cf530d"
+  },
+  "schreiben-a1-1-47/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-47/fields/0/explanation": {
+    "text": "[[Familienname]] is the surname; it comes after the first name: [[Selin Kaya]].",
+    "source": "a80275f7"
+  },
+  "schreiben-a1-1-47/fields/1/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-47/fields/2/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-47/fields/2/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[Sie ist sieben Jahre alt]].",
+    "source": "81519ce1"
+  },
+  "schreiben-a1-1-47/fields/3/label": {
+    "text": "Class",
+    "source": "7d1c304a"
+  },
+  "schreiben-a1-1-47/fields/3/explanation": {
+    "text": "At school, [[Klasse]] is the year group: [[geht in die Klasse 2c]].",
+    "source": "91a260ae"
+  },
+  "schreiben-a1-1-47/fields/4/label": {
+    "text": "Type of animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-47/fields/4/explanation": {
+    "text": "[[Tierart]] is the kind of animal, not its name: [[eine Katze gemalt]].",
+    "source": "3884c749"
+  },
+  "schreiben-a1-1-47/fields/5/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-47/fields/6/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-47/fields/6/explanation": {
+    "text": "[[Wohnort]] is the town where the person lives, from the verb [[wohnen]]: [[in Ulm]].",
+    "source": "ba98b76f"
+  },
+  "schreiben-a1-1-47/choices/0/prompt": {
+    "text": "What do you write in the box [[Wohnort]]?",
+    "source": "b7d145bb"
+  },
+  "schreiben-a1-1-47/choices/0/explanation": {
+    "text": "[[Wohnort]] is the town where the person lives, from the verb [[wohnen]].",
+    "source": "3cf7e7a8"
+  },
+  "schreiben-a1-1-48/title": {
+    "text": "Hiking in the Alps",
+    "source": "507f54d1"
+  },
+  "schreiben-a1-1-48/situation": {
+    "text": "Your friend [[Katrin Beer]] wants to go hiking with a group on 6 August. The group meets at 7.30 at the station and is back home in the evening. Katrin is 38. She doesn’t eat meat. Her sister [[Doris]] can be called in an emergency.",
+    "source": "c67d86ee"
+  },
+  "schreiben-a1-1-48/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-48/fields/1/label": {
+    "text": "Age",
+    "source": "f20cc6f7"
+  },
+  "schreiben-a1-1-48/fields/1/explanation": {
+    "text": "[[Alter]] is the age, expressed with [[sein]]: [[ist 38 Jahre alt]].",
+    "source": "a33514ef"
+  },
+  "schreiben-a1-1-48/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-48/fields/3/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-48/fields/3/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[um 7.30 Uhr am Bahnhof]].",
+    "source": "96a29f9f"
+  },
+  "schreiben-a1-1-48/fields/4/label": {
+    "text": "Overnight stay (yes / no)",
+    "source": "03a1eb62"
+  },
+  "schreiben-a1-1-48/fields/4/explanation": {
+    "text": "[[übernachten]] means staying the night; if someone goes home in the evening, write [[nein]]: [[am Abend wieder zu Hause]].",
+    "source": "c787fc6e"
+  },
+  "schreiben-a1-1-48/fields/5/label": {
+    "text": "Food (with meat / vegetarian)",
+    "source": "7db9e082"
+  },
+  "schreiben-a1-1-48/fields/5/explanation": {
+    "text": "[[vegetarisch]] means without meat: [[isst kein Fleisch]].",
+    "source": "ba739d2d"
+  },
+  "schreiben-a1-1-48/fields/6/label": {
+    "text": "Emergency contact",
+    "source": "ccf5f032"
+  },
+  "schreiben-a1-1-48/fields/6/explanation": {
+    "text": "[[im Notfall]] means in an emergency: write the name of the person to call: [[Ihre Schwester Doris]].",
+    "source": "3fa4e67a"
+  },
+  "schreiben-a1-1-48/choices/0/prompt": {
+    "text": "What do you write in the box [[Kontakt im Notfall]]?",
+    "source": "c4a25c38"
+  },
+  "schreiben-a1-1-48/choices/0/explanation": {
+    "text": "[[im Notfall]] means in an emergency: write the name of the person to call.",
+    "source": "b8059bed"
+  },
+  "schreiben-a1-1-49/title": {
+    "text": "The A1 exam",
+    "source": "6830e4be"
+  },
+  "schreiben-a1-1-49/situation": {
+    "text": "Your friend [[Tesfay Haile]] wants to take the [[A1]] exam. He was born on 12 June 1997 in Asmara. He comes from Eritrea and his native language is Tigrinya. The exam is on 24 January. His course was at the language school [[Brücke]]. He pays by card.",
+    "source": "c3f59c23"
+  },
+  "schreiben-a1-1-49/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-49/fields/0/explanation": {
+    "text": "[[Familienname]] is the surname; it comes after the first name: [[Tesfay Haile]].",
+    "source": "b7959a99"
+  },
+  "schreiben-a1-1-49/fields/1/label": {
+    "text": "First name",
+    "source": "12dca01b"
+  },
+  "schreiben-a1-1-49/fields/2/label": {
+    "text": "Date of birth",
+    "source": "94e23000"
+  },
+  "schreiben-a1-1-49/fields/2/explanation": {
+    "text": "[[geboren am]] comes before the date of birth: day, month, year: [[am 12. Juni 1997]].",
+    "source": "b7ad4508"
+  },
+  "schreiben-a1-1-49/fields/3/label": {
+    "text": "Place of birth",
+    "source": "2ab93d5f"
+  },
+  "schreiben-a1-1-49/fields/3/explanation": {
+    "text": "[[geboren in]] gives the place of birth, not the current home: [[in Asmara geboren]].",
+    "source": "b86dbfde"
+  },
+  "schreiben-a1-1-49/fields/4/label": {
+    "text": "Native language",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-49/fields/4/explanation": {
+    "text": "[[Muttersprache]] is the language spoken at home since childhood: [[seine Muttersprache ist Tigrinya]].",
+    "source": "1f577502"
+  },
+  "schreiben-a1-1-49/fields/5/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-49/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-49/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-49/choices/0/prompt": {
+    "text": "What do you write in the box [[Muttersprache]]?",
+    "source": "11f9839f"
+  },
+  "schreiben-a1-1-49/choices/0/explanation": {
+    "text": "[[Muttersprache]] is the language spoken at home since childhood.",
+    "source": "ca34b660"
+  },
+  "schreiben-a1-1-50/title": {
+    "text": "Helping at the summer party",
+    "source": "d4e12f61"
+  },
+  "schreiben-a1-1-50/situation": {
+    "text": "The school is having a summer party on 29 June. Your neighbour [[Magda Wozniak]] wants to help. She has time from 2 p.m. and can stay for three hours. She is bringing a cake. Her son [[Jakub]] is in class [[1a]]. Her phone number is 030 41 42 43.",
+    "source": "0cbdb82e"
+  },
+  "schreiben-a1-1-50/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-50/fields/1/label": {
+    "text": "Class",
+    "source": "7d1c304a"
+  },
+  "schreiben-a1-1-50/fields/1/explanation": {
+    "text": "At school, [[Klasse]] is the year group: [[geht in die Klasse 1a]].",
+    "source": "21e8e5d9"
+  },
+  "schreiben-a1-1-50/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-50/fields/2/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 29. Juni]].",
+    "source": "ab47f84f"
+  },
+  "schreiben-a1-1-50/fields/3/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-50/fields/3/explanation": {
+    "text": "With clock times we use [[um]], and in the afternoon we write 13 to 24: [[ab 14 Uhr Zeit]].",
+    "source": "5492b03d"
+  },
+  "schreiben-a1-1-50/fields/4/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-50/fields/4/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[kann drei Stunden bleiben]].",
+    "source": "6d06b25b"
+  },
+  "schreiben-a1-1-50/fields/5/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-50/fields/6/label": {
+    "text": "Contents",
+    "source": "c154127d"
+  },
+  "schreiben-a1-1-50/fields/6/explanation": {
+    "text": "[[Inhalt]] is what is inside: [[bringt einen Kuchen mit]].",
+    "source": "411b537d"
+  },
+  "schreiben-a1-1-50/choices/0/prompt": {
+    "text": "What do you write in the box [[Inhalt]]?",
+    "source": "88c2be7e"
+  },
+  "schreiben-a1-1-50/choices/0/explanation": {
+    "text": "[[Inhalt]] is what is inside.",
+    "source": "dc15f476"
+  },
+  "schreiben-a1-1-51/title": {
+    "text": "City tour for the group",
+    "source": "83efa546"
+  },
+  "schreiben-a1-1-51/situation": {
+    "text": "Your teacher Mrs [[Simon]] is planning a city tour in [[Dresden]]. There are 15 people in the course and Mrs Simon is coming too. The tour is on 8 May at eleven. It lasts two hours. The group is going by boat. Mrs Simon pays by card.",
+    "source": "f3211a68"
+  },
+  "schreiben-a1-1-51/fields/0/label": {
+    "text": "Surname",
+    "source": "b6ef7e3b"
+  },
+  "schreiben-a1-1-51/fields/1/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-51/fields/1/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[15 Personen und Frau Simon]].",
+    "source": "d5280326"
+  },
+  "schreiben-a1-1-51/fields/2/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-51/fields/2/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 8. Mai]].",
+    "source": "67d92307"
+  },
+  "schreiben-a1-1-51/fields/3/label": {
+    "text": "Time",
+    "source": "52147d45"
+  },
+  "schreiben-a1-1-51/fields/4/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-51/fields/4/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[dauert zwei Stunden]].",
+    "source": "f84dc884"
+  },
+  "schreiben-a1-1-51/fields/5/label": {
+    "text": "Means of transport",
+    "source": "70419141"
+  },
+  "schreiben-a1-1-51/fields/5/explanation": {
+    "text": "In the text transport comes with [[mit]]; in the form write only the noun: [[mit dem Schiff]].",
+    "source": "4a3ad3c8"
+  },
+  "schreiben-a1-1-51/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-51/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[bezahlt mit Karte]].",
+    "source": "82f92dfb"
+  },
+  "schreiben-a1-1-51/choices/0/prompt": {
+    "text": "What do you write in the box [[Anzahl der Personen]]?",
+    "source": "1ea5555d"
+  },
+  "schreiben-a1-1-51/choices/0/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking.",
+    "source": "2ca0a45d"
+  },
+  "schreiben-a1-1-52/title": {
+    "text": "Parking outside the house",
+    "source": "fe767bc5"
+  },
+  "schreiben-a1-1-52/situation": {
+    "text": "Your neighbour [[Dagmar Fuchs]] needs a parking permit. She lives in 65183 [[Wiesbaden]], [[Wilhelmsplatz]] 6. Her car is red. She works for the company [[Solaris]]. The permit should start on 1 July and be valid for a year. It costs 60 euros. Dagmar pays in cash.",
+    "source": "de897c21"
+  },
+  "schreiben-a1-1-52/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-52/fields/1/label": {
+    "text": "Postcode",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-52/fields/1/explanation": {
+    "text": "[[die Postleitzahl]] is five digits before the town: [[in 65183 Wiesbaden]].",
+    "source": "9d4a7094"
+  },
+  "schreiben-a1-1-52/fields/2/label": {
+    "text": "Colour",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-52/fields/2/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case: [[Ihr Auto ist rot]].",
+    "source": "7374f86f"
+  },
+  "schreiben-a1-1-52/fields/3/label": {
+    "text": "Company",
+    "source": "72d4ab35"
+  },
+  "schreiben-a1-1-52/fields/4/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-52/fields/4/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[am 1. Juli beginnen]].",
+    "source": "640d7e7a"
+  },
+  "schreiben-a1-1-52/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-52/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[ein Jahr gelten]].",
+    "source": "08ea2ea3"
+  },
+  "schreiben-a1-1-52/fields/6/label": {
+    "text": "Payment method (cash / card)",
+    "source": "ca341322"
+  },
+  "schreiben-a1-1-52/fields/6/explanation": {
+    "text": "[[bar]] means in cash, [[mit Karte]] by card: [[Dagmar bezahlt bar]].",
+    "source": "40f1ba39"
+  },
+  "schreiben-a1-1-52/choices/0/prompt": {
+    "text": "What do you write in the box [[Postleitzahl]]?",
+    "source": "059b824f"
+  },
+  "schreiben-a1-1-52/choices/0/explanation": {
+    "text": "[[die Postleitzahl]] is five digits before the town.",
+    "source": "f1698a60"
+  },
+  "schreiben-a1-1-53/title": {
+    "text": "A cat was found",
+    "source": "37058292"
+  },
+  "schreiben-a1-1-53/situation": {
+    "text": "Your acquaintance [[Ivo Marek]] found a cat on 5 December. It was in the park and was very hungry. The cat is white and still small. Ivo lives in [[Regensburg]] and can keep the cat for a week. His phone number is 0941 58 57 56.",
+    "source": "d41db66f"
+  },
+  "schreiben-a1-1-53/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-53/fields/1/label": {
+    "text": "Type of animal",
+    "source": "1536e09f"
+  },
+  "schreiben-a1-1-53/fields/2/label": {
+    "text": "Where?",
+    "source": "543d03e9"
+  },
+  "schreiben-a1-1-53/fields/2/explanation": {
+    "text": "[[wo]] asks about the place: [[Sie war im Park]].",
+    "source": "af2a86c3"
+  },
+  "schreiben-a1-1-53/fields/3/label": {
+    "text": "Date",
+    "source": "fa5c010c"
+  },
+  "schreiben-a1-1-53/fields/3/explanation": {
+    "text": "[[am]] comes before the date: day, then month: [[am 5. Dezember]].",
+    "source": "04eef4eb"
+  },
+  "schreiben-a1-1-53/fields/4/label": {
+    "text": "Colour",
+    "source": "2d9c2d9a"
+  },
+  "schreiben-a1-1-53/fields/4/explanation": {
+    "text": "Here the colour is an adjective without an ending, in lower case: [[Die Katze ist weiß]].",
+    "source": "bc5ac682"
+  },
+  "schreiben-a1-1-53/fields/5/label": {
+    "text": "Place of residence",
+    "source": "6178a3d9"
+  },
+  "schreiben-a1-1-53/fields/5/explanation": {
+    "text": "[[Wohnort]] is the town where the person lives, from the verb [[wohnen]]: [[wohnt in Regensburg]].",
+    "source": "23d862a5"
+  },
+  "schreiben-a1-1-53/fields/6/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-53/fields/6/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[eine Woche behalten]].",
+    "source": "cd073ead"
+  },
+  "schreiben-a1-1-53/choices/0/prompt": {
+    "text": "What do you write in the box [[Beginn]]?",
+    "source": "4e19a67b"
+  },
+  "schreiben-a1-1-53/choices/0/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date.",
+    "source": "fcb64ef1"
+  },
+  "schreiben-a1-1-54/title": {
+    "text": "There and back to Vienna",
+    "source": "1112c0c8"
+  },
+  "schreiben-a1-1-54/situation": {
+    "text": "Your brother Hamza Rezgui is travelling by train from [[Passau]] to Vienna. He goes on 27 March and returns on 31 March. His friend Ali is going too. In Vienna they need a room for two people. Hamza pays for the tickets by card.",
+    "source": "d45e9eca"
+  },
+  "schreiben-a1-1-54/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-54/fields/1/label": {
+    "text": "Departure from",
+    "source": "c522ff4f"
+  },
+  "schreiben-a1-1-54/fields/1/explanation": {
+    "text": "[[von … nach]]: the town after [[von]] is the departure: [[von Passau nach Wien]].",
+    "source": "e929f185"
+  },
+  "schreiben-a1-1-54/fields/2/label": {
+    "text": "Destination",
+    "source": "7712be45"
+  },
+  "schreiben-a1-1-54/fields/3/label": {
+    "text": "Number of people",
+    "source": "8d93b94f"
+  },
+  "schreiben-a1-1-54/fields/3/explanation": {
+    "text": "[[Anzahl der Personen]] is everybody, including the person booking: [[Sein Freund Ali fährt auch mit]].",
+    "source": "8d7fb35e"
+  },
+  "schreiben-a1-1-54/fields/4/label": {
+    "text": "Return ticket (yes / no)",
+    "source": "12f8d814"
+  },
+  "schreiben-a1-1-54/fields/4/explanation": {
+    "text": "If the person is also coming back, write [[ja]]: [[am 31. März zurück]].",
+    "source": "89edca6e"
+  },
+  "schreiben-a1-1-54/fields/5/label": {
+    "text": "Room (single / double)",
+    "source": "b8e5107b"
+  },
+  "schreiben-a1-1-54/fields/5/explanation": {
+    "text": "[[Einzelzimmer]] is for one person, [[Doppelzimmer]] for two: [[ein Zimmer für zwei Personen]].",
+    "source": "9709a1f3"
+  },
+  "schreiben-a1-1-54/fields/6/label": {
+    "text": "Means of transport",
+    "source": "70419141"
+  },
+  "schreiben-a1-1-54/fields/6/explanation": {
+    "text": "In the text transport comes with [[mit]]; in the form write only the noun: [[mit dem Zug]].",
+    "source": "aad38ec7"
+  },
+  "schreiben-a1-1-54/choices/0/prompt": {
+    "text": "What do you write in the box [[Abfahrt in]]?",
+    "source": "283c53f9"
+  },
+  "schreiben-a1-1-54/choices/0/explanation": {
+    "text": "[[von … nach]]: the town after [[von]] is the departure.",
+    "source": "c3420086"
+  },
+  "schreiben-a1-1-55/title": {
+    "text": "The newspaper every morning",
+    "source": "19ef2639"
+  },
+  "schreiben-a1-1-55/situation": {
+    "text": "Your grandad [[Friedrich Haas]] wants to read the [[Neue Stadtzeitung]] every Saturday. He lives in 87435 [[Kempten]], [[Bachweg]] 1. The first newspaper should arrive on 5 October. For now he wants to read it for three months. Grandad has no email address, but he has a phone: 0831 26 25 24. He pays in cash.",
+    "source": "6284c30b"
+  },
+  "schreiben-a1-1-55/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-55/fields/1/label": {
+    "text": "Postcode",
+    "source": "e8c6bad4"
+  },
+  "schreiben-a1-1-55/fields/1/explanation": {
+    "text": "[[die Postleitzahl]] is five digits before the town: [[in 87435 Kempten]].",
+    "source": "021c5b4e"
+  },
+  "schreiben-a1-1-55/fields/2/label": {
+    "text": "Street, house number",
+    "source": "ba9d222b"
+  },
+  "schreiben-a1-1-55/fields/3/label": {
+    "text": "Delivery day",
+    "source": "a9bde679"
+  },
+  "schreiben-a1-1-55/fields/3/explanation": {
+    "text": "[[liefern]] means deliver: choose the day when the person is at home: [[jeden Samstag]].",
+    "source": "f4963ea3"
+  },
+  "schreiben-a1-1-55/fields/4/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-55/fields/4/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[am 5. Oktober kommen]].",
+    "source": "d59225cf"
+  },
+  "schreiben-a1-1-55/fields/5/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-55/fields/5/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[drei Monate lesen]].",
+    "source": "f87b47c2"
+  },
+  "schreiben-a1-1-55/fields/6/label": {
+    "text": "Telephone",
+    "source": "d39292b8"
+  },
+  "schreiben-a1-1-55/fields/6/explanation": {
+    "text": "[[die Telefonnummer]] is the phone number: [[ein Telefon: 0831 26 25 24]].",
+    "source": "80a48074"
+  },
+  "schreiben-a1-1-55/choices/0/prompt": {
+    "text": "What do you write in the box [[Telefon]]?",
+    "source": "ecb479cf"
+  },
+  "schreiben-a1-1-55/choices/0/explanation": {
+    "text": "[[die Telefonnummer]] is the phone number.",
+    "source": "f02d7b74"
+  },
+  "schreiben-a1-1-56/title": {
+    "text": "Learning German in Austria",
+    "source": "d0721f05"
+  },
+  "schreiben-a1-1-56/situation": {
+    "text": "Your friend [[Beatriz Lopes]] is taking a German course in Salzburg in summer. She comes from Brazil and speaks Portuguese. The course starts on 14 July and lasts four weeks. Beatriz needs a room to herself. She studies in the morning. Her email is [[beatriz@post.example]].",
+    "source": "522ab352"
+  },
+  "schreiben-a1-1-56/fields/0/label": {
+    "text": "Name",
+    "source": "0b6da84f"
+  },
+  "schreiben-a1-1-56/fields/1/label": {
+    "text": "Home country",
+    "source": "1b337783"
+  },
+  "schreiben-a1-1-56/fields/1/explanation": {
+    "text": "[[kommen aus]] gives the home country: [[kommt aus Brasilien]].",
+    "source": "b461ffa7"
+  },
+  "schreiben-a1-1-56/fields/2/label": {
+    "text": "Native language",
+    "source": "ac83195c"
+  },
+  "schreiben-a1-1-56/fields/3/label": {
+    "text": "Start",
+    "source": "5994063d"
+  },
+  "schreiben-a1-1-56/fields/3/explanation": {
+    "text": "[[anfangen]] and [[beginnen]] mean the same; [[der Beginn]] is the start date: [[beginnt am 14. Juli]].",
+    "source": "a6dccf21"
+  },
+  "schreiben-a1-1-56/fields/4/label": {
+    "text": "Duration",
+    "source": "bb41c405"
+  },
+  "schreiben-a1-1-56/fields/4/explanation": {
+    "text": "[[Dauer]] is the length of time, from the verb [[dauern]]: [[dauert vier Wochen]].",
+    "source": "baac592e"
+  },
+  "schreiben-a1-1-56/fields/5/label": {
+    "text": "Room (single / double)",
+    "source": "b8e5107b"
+  },
+  "schreiben-a1-1-56/fields/5/explanation": {
+    "text": "[[Einzelzimmer]] is for one person, [[Doppelzimmer]] for two: [[ein Zimmer für sich allein]].",
+    "source": "a9b1e584"
+  },
+  "schreiben-a1-1-56/fields/6/label": {
+    "text": "Email",
+    "source": "d59e71ee"
+  },
+  "schreiben-a1-1-56/fields/6/explanation": {
+    "text": "An email address always contains the [[@]] sign: [[beatriz@post.example]].",
+    "source": "dcb8d510"
+  },
+  "schreiben-a1-1-56/choices/0/prompt": {
+    "text": "What do you write in the box [[E-Mail]]?",
+    "source": "48f6066b"
+  },
+  "schreiben-a1-1-56/choices/0/explanation": {
+    "text": "An email address always contains the [[@]] sign.",
+    "source": "9123858d"
+  }
+}

@@ -5,11 +5,22 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'support/exam_words.dart';
 
-/// عدد نصوص القراءة في كل مستوى.
-const readingsPerLevel = {'A0': 10, 'A1': 20, 'A2': 20, 'B1': 20, 'B2': 20, 'C1': 20};
+/// عدد نصوص القراءة في كل مستوى. من 21 لفوق: نصوص قصار متاع كل نهار
+/// (`docs/daily_content_plan.md`).
+const readingsPerLevel = {
+  'A0': 10,
+  'A1': 56,
+  'A2': 20,
+  'B1': 20,
+  'B2': 20,
+  'C1': 20,
+};
 
 String _normalize(String s) =>
     ' ${s.toLowerCase().replaceAll(RegExp(r"[^a-zäöüß0-9']+"), ' ').trim()} ';
+
+/// نص قصير متاع كل نهار: موش داخل في ترتيب الطول.
+bool _isShort(ReadingPassage r) => int.parse(r.id.split('-').last) > 20;
 
 /// كيف [_normalize]، أما الحروف الكبيرة تقعد: الاسم بالألماني ديما بحرف كبير.
 String _cased(String s) =>
@@ -98,13 +109,19 @@ void main() {
             greaterThanOrEqualTo(lessonIds.indexOf(a.afterLessonId)),
             reason: b.id,
           );
+        }
+        final long = readings.where((r) => !_isShort(r)).toList();
+        for (var i = 1; i < long.length; i++) {
           expect(
-            b.wordCount,
-            greaterThanOrEqualTo(a.wordCount),
+            long[i].wordCount,
+            greaterThanOrEqualTo(long[i - 1].wordCount),
             reason:
-                '${b.id} أقصر من ${a.id}: '
-                '${[for (final r in readings) r.wordCount]}',
+                '${long[i].id} أقصر من ${long[i - 1].id}: '
+                '${[for (final r in long) r.wordCount]}',
           );
+        }
+        for (final r in readings.where(_isShort)) {
+          expect(r.wordCount, inInclusiveRange(50, 130), reason: r.id);
         }
         // آخر نص يجي بعد آخر درس: الكلمات الكل تتغطّى.
         expect(readings.last.afterLessonId, lessonIds.last);
