@@ -3033,6 +3033,8 @@
   "listeningKindRadio": "من الراديو",
   "listeningKindWeek": "محادثة عن أيام الأسبوع",
   "listeningKindInterview": "مقابلة",
+  "listeningKindLecture": "محاضرة أو جولة",
+  "listeningKindDiscussion": "نقاش: من قال هذا؟",
   "listeningInstruction": "{count, plural, =1{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل مرة واحدة فقط، كما في الامتحان.} =2{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل مرتين، كما في الامتحان.} other{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل {count} مرات.}}",
   "@listeningInstruction": {
     "placeholders": {

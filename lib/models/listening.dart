@@ -5,14 +5,28 @@ import 'exam.dart';
 /// الأنواع وعدد مرّات السماع من صيغة Goethe، والخطة في
 /// `docs/listening_plan.md`.
 
-/// المستويات اللي فيها تمارين استماع (من B1 تستنّى قرار التسجيلات).
-const listeningLevels = ['A1', 'A2'];
+/// المستويات اللي فيها تمارين استماع، بصوت الهاتف (التسجيلات الحقيقية
+/// تتزاد بعد النشر).
+const listeningLevels = ['A1', 'A2', 'B1'];
 
 /// النجاح في تمرين: نفس نسبة الاستماع في الامتحانات التدريبية.
 const listeningPassPercent = examPassPercent;
 
 /// نوع التسجيل. الاسم في `ModelLabels.listeningKind`.
-enum ListeningKind { dialogue, announcement, message, radio, week, interview }
+enum ListeningKind {
+  dialogue,
+  announcement,
+  message,
+  radio,
+  week,
+  interview,
+
+  /// واحد يحكي وحدو: محاضرة ولا جولة (B1، Teil 2).
+  lecture,
+
+  /// زوز ضيوف، والسؤال «شكون قال هذا؟» (B1، Teil 4).
+  discussion,
+}
 
 /// سؤال على التسجيل، بالتفسير بعد التصحيح.
 class ListeningQuestion {

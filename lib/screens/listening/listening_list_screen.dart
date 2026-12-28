@@ -17,6 +17,8 @@ IconData listeningIcon(ListeningKind kind) => switch (kind) {
   ListeningKind.radio => Icons.radio,
   ListeningKind.week => Icons.date_range,
   ListeningKind.interview => Icons.mic_none,
+  ListeningKind.lecture => Icons.record_voice_over_outlined,
+  ListeningKind.discussion => Icons.groups_outlined,
 };
 
 /// تمارين الاستماع في مستوى: تمرين جديد كل نهار، واللي كمل يتعاود.

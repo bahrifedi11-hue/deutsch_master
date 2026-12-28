@@ -5486,6 +5486,18 @@ abstract class AppLocalizations {
   /// **'مقابلة'**
   String get listeningKindInterview;
 
+  /// No description provided for @listeningKindLecture.
+  ///
+  /// In ar, this message translates to:
+  /// **'محاضرة أو جولة'**
+  String get listeningKindLecture;
+
+  /// No description provided for @listeningKindDiscussion.
+  ///
+  /// In ar, this message translates to:
+  /// **'نقاش: من قال هذا؟'**
+  String get listeningKindDiscussion;
+
   /// No description provided for @listeningInstruction.
   ///
   /// In ar, this message translates to:

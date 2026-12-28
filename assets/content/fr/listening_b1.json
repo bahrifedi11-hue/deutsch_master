@@ -1,0 +1,4046 @@
+{
+  "hoeren-b1-01/title": {
+    "text": "Le rendez-vous chez le dermatologue",
+    "source": "bc689bd3"
+  },
+  "hoeren-b1-01/lines/0/translation": {
+    "text": "Bonjour, Madame Haddad, ici Petersen, du cabinet de dermatologie du docteur Lohmann.",
+    "source": "cb123f18"
+  },
+  "hoeren-b1-01/lines/1/translation": {
+    "text": "Malheureusement, nous devons annuler votre rendez-vous de mercredi, car le docteur Lohmann participe à une formation.",
+    "source": "c083ed22"
+  },
+  "hoeren-b1-01/lines/2/translation": {
+    "text": "Je pourrais vous proposer à la place vendredi à huit heures quinze ou le lundi suivant à seize heures.",
+    "source": "34d7f7e4"
+  },
+  "hoeren-b1-01/lines/3/translation": {
+    "text": "Merci de nous rappeler avant demain midi afin que nous puissions vous garder la place.",
+    "source": "e4eebc5d"
+  },
+  "hoeren-b1-01/lines/4/translation": {
+    "text": "Autre chose : le jour de l’examen, n’utilisez pas de crème, sinon le médecin ne pourra pas bien examiner la peau.",
+    "source": "1348ccee"
+  },
+  "hoeren-b1-01/questions/0/explanation": {
+    "text": "La raison : [[an einer Fortbildung teilnimmt]], une formation, pas une maladie.",
+    "source": "96cd0eb5"
+  },
+  "hoeren-b1-01/questions/1/explanation": {
+    "text": "[[den Freitag um acht Uhr fünfzehn]]. Le lundi, c’est à [[sechzehn Uhr]], donc l’après-midi.",
+    "source": "1dce3916"
+  },
+  "hoeren-b1-01/questions/2/explanation": {
+    "text": "[[rufen Sie uns bis morgen Mittag zurück]] : [[zurückrufen]], c’est rappeler le cabinet.",
+    "source": "10fae682"
+  },
+  "hoeren-b1-01/questions/3/explanation": {
+    "text": "[[bitte keine Creme]], car le médecin veut voir la peau telle quelle.",
+    "source": "6d73d068"
+  },
+  "hoeren-b1-02/title": {
+    "text": "Visite guidée du musée du chocolat",
+    "source": "36e9d4a5"
+  },
+  "hoeren-b1-02/lines/0/translation": {
+    "text": "Bienvenue au musée du chocolat ! Je m’appelle Verena Kolb et je vous accompagne pendant une heure dans notre maison.",
+    "source": "73db6d07"
+  },
+  "hoeren-b1-02/lines/1/translation": {
+    "text": "Le bâtiment n’a pas toujours été un musée. Jusqu’en 1975, on y fabriquait vraiment du chocolat, puis l’usine est restée vide vingt ans.",
+    "source": "4656a9bd"
+  },
+  "hoeren-b1-02/lines/2/translation": {
+    "text": "Nous commençons au rez-de-chaussée. Vous y verrez de vieilles machines qui marchent encore. Ne touchez à rien, car certaines pièces deviennent très chaudes.",
+    "source": "45c96f88"
+  },
+  "hoeren-b1-02/lines/3/translation": {
+    "text": "Au premier étage, il est question de l’histoire du cacao. Saviez-vous que les fèves servaient autrefois de monnaie ?",
+    "source": "0466115d"
+  },
+  "hoeren-b1-02/lines/4/translation": {
+    "text": "Vient ensuite la partie que la plupart attendent : dans notre atelier, vous fabriquez votre propre tablette, aux noix ou aux fruits.",
+    "source": "161de21e"
+  },
+  "hoeren-b1-02/lines/5/translation": {
+    "text": "Le chocolat doit toutefois refroidir une demi-heure. Pendant ce temps, vous pouvez découvrir tranquillement notre café.",
+    "source": "3493b702"
+  },
+  "hoeren-b1-02/lines/6/translation": {
+    "text": "Les photos sont autorisées partout, mais sans flash. Bien, s’il n’y a pas de questions, suivez-moi !",
+    "source": "46aa4de2"
+  },
+  "hoeren-b1-02/questions/0/explanation": {
+    "text": "[[wurde hier tatsächlich Schokolade produziert]], puis [[stand die Fabrik zwanzig Jahre leer]].",
+    "source": "7b57242f"
+  },
+  "hoeren-b1-02/questions/1/explanation": {
+    "text": "[[manche Teile werden sehr heiß]]. Elles sont vieilles, mais ce n’est pas la raison, et elles marchent : [[noch funktionieren]].",
+    "source": "0ddf66b0"
+  },
+  "hoeren-b1-02/questions/2/explanation": {
+    "text": "[[als Geld benutzt wurden]] : on payait avec.",
+    "source": "e6f86a97"
+  },
+  "hoeren-b1-02/questions/3/explanation": {
+    "text": "[[stellen Sie Ihre eigene Tafel her]] : [[herstellen]] veut dire fabriquer.",
+    "source": "fd841ab8"
+  },
+  "hoeren-b1-02/questions/4/explanation": {
+    "text": "[[Fotografieren ist überall erlaubt, nur bitte ohne Blitz]] : on peut photographier, mais sans flash.",
+    "source": "4d1a9983"
+  },
+  "hoeren-b1-03/title": {
+    "text": "Qui aide à déménager ?",
+    "source": "abaa8750"
+  },
+  "hoeren-b1-03/lines/0/translation": {
+    "text": "Salut Amira ! Tu as l’air fatiguée. Tu as mal dormi ?",
+    "source": "c8ee42bd"
+  },
+  "hoeren-b1-03/lines/1/translation": {
+    "text": "Non, j’ai fait des cartons jusqu’à minuit. Samedi, j’emménage dans mon nouvel appartement !",
+    "source": "44fd3653"
+  },
+  "hoeren-b1-03/lines/2/translation": {
+    "text": "C’est vrai, j’avais complètement oublié. As-tu déjà quelqu’un pour t’aider ?",
+    "source": "0c950773"
+  },
+  "hoeren-b1-03/lines/3/translation": {
+    "text": "Mon frère voulait venir, mais il s’est blessé au pied hier en jouant au foot.",
+    "source": "2af11731"
+  },
+  "hoeren-b1-03/lines/4/translation": {
+    "text": "Je suis désolé. Alors je viens, je dois seulement être rentré à cinq heures. As-tu loué une camionnette ?",
+    "source": "4755090c"
+  },
+  "hoeren-b1-03/lines/5/translation": {
+    "text": "Oui, pour toute la journée. Mais franchement, j’ai peur de conduire une si grosse voiture.",
+    "source": "4db8c289"
+  },
+  "hoeren-b1-03/lines/6/translation": {
+    "text": "Je m’en charge volontiers. Pendant mes études, j’ai livré des meubles pendant des années.",
+    "source": "f280af55"
+  },
+  "hoeren-b1-03/lines/7/translation": {
+    "text": "Tu es un amour ! Pour te remercier, je cuisinerai pour toi la semaine prochaine, dès que la cuisine sera montée.",
+    "source": "abb617ea"
+  },
+  "hoeren-b1-03/questions/0/explanation": {
+    "text": "[[ich habe bis Mitternacht Kisten gepackt]] : elle préparait le déménagement.",
+    "source": "de01524e"
+  },
+  "hoeren-b1-03/questions/1/explanation": {
+    "text": "Il ne peut pas parce qu’il est blessé : [[er hat sich gestern beim Fußball den Fuß verletzt]].",
+    "source": "78e8feb0"
+  },
+  "hoeren-b1-03/questions/2/explanation": {
+    "text": "Il doit rentrer à cinq heures : [[ich muss nur um fünf wieder zu Hause sein]].",
+    "source": "233aaf56"
+  },
+  "hoeren-b1-03/questions/3/explanation": {
+    "text": "[[habe ich jahrelang Möbel ausgeliefert]] : on livre des meubles en camionnette.",
+    "source": "9c6e9ce7"
+  },
+  "hoeren-b1-03/questions/4/explanation": {
+    "text": "L’invitation est pour la semaine suivante : [[koche ich nächste Woche für dich]].",
+    "source": "ad714153"
+  },
+  "hoeren-b1-04/title": {
+    "text": "Arrêt en pleine voie",
+    "source": "b76086ca"
+  },
+  "hoeren-b1-04/lines/0/translation": {
+    "text": "Mesdames et messieurs, comme vous l’avez sûrement remarqué, nous sommes arrêtés depuis quelques minutes en pleine voie.",
+    "source": "8d334b1c"
+  },
+  "hoeren-b1-04/lines/1/translation": {
+    "text": "La raison en est un arbre tombé sur les rails pendant la tempête. Les pompiers sont déjà en route.",
+    "source": "f7ebb518"
+  },
+  "hoeren-b1-04/lines/2/translation": {
+    "text": "Nous prévoyons un retard d’environ quarante minutes. Vous n’aurez donc malheureusement pas votre correspondance à Kassel.",
+    "source": "88ee5cd4"
+  },
+  "hoeren-b1-04/lines/3/translation": {
+    "text": "Nos collaborateurs vont passer dans les voitures et vous informer des autres liaisons.",
+    "source": "cc5210cd"
+  },
+  "hoeren-b1-04/lines/4/translation": {
+    "text": "En attendant, vous recevrez gratuitement de l’eau et du café au restaurant du train. N’ouvrez les portes en aucun cas !",
+    "source": "8bfb6cd0"
+  },
+  "hoeren-b1-04/questions/0/explanation": {
+    "text": "[[ein Baum, der beim Sturm auf die Gleise gefallen ist]] : [[Gleise]], ce sont les rails.",
+    "source": "ea2973d8"
+  },
+  "hoeren-b1-04/questions/1/explanation": {
+    "text": "[[Ihren Anschluss in Kassel werden Sie deshalb leider nicht erreichen]] : ils rateront la correspondance à cause du retard.",
+    "source": "89728e97"
+  },
+  "hoeren-b1-04/questions/2/explanation": {
+    "text": "[[Unsere Mitarbeiter gehen gleich durch die Wagen]] : le personnel passe dans les voitures.",
+    "source": "a72f51d8"
+  },
+  "hoeren-b1-04/questions/3/explanation": {
+    "text": "[[kostenlos Wasser und Kaffee]] : [[kostenlos]] veut dire gratuit.",
+    "source": "31746ae6"
+  },
+  "hoeren-b1-05/title": {
+    "text": "Débat : l’uniforme scolaire",
+    "source": "699e273d"
+  },
+  "hoeren-b1-05/lines/0/translation": {
+    "text": "Merci pour l’invitation. Je suis Monika Seidel et je dirige un collège-lycée depuis neuf ans. Chez nous, les enfants portent des pulls identiques depuis l’automne.",
+    "source": "874b0dcc"
+  },
+  "hoeren-b1-05/lines/1/translation": {
+    "text": "Et moi, je suis Kemal Yilmaz, père de deux filles. Au début, cette idée ne m’enthousiasmait pas du tout.",
+    "source": "ff18f686"
+  },
+  "hoeren-b1-05/lines/2/translation": {
+    "text": "Avant, on se moquait des enfants qui n’avaient pas de marques chères. Aujourd’hui, cela n’arrive presque plus chez nous.",
+    "source": "42523729"
+  },
+  "hoeren-b1-05/lines/3/translation": {
+    "text": "Mais alors, ils comparent leurs portables ou leurs chaussures ! Le conflit ne disparaît pas, il change seulement de sujet.",
+    "source": "d1e90aa3"
+  },
+  "hoeren-b1-05/lines/4/translation": {
+    "text": "C’est possible. Pourtant, nos enseignants remarquent que les classes se sentent plus unies.",
+    "source": "927be42a"
+  },
+  "hoeren-b1-05/lines/5/translation": {
+    "text": "Ma fille aînée dit qu’elle ne se sent pas elle-même dans ce pull. Pour les jeunes, les vêtements expriment aussi la personnalité.",
+    "source": "51e7e370"
+  },
+  "hoeren-b1-05/lines/6/translation": {
+    "text": "C’est pourquoi les plus grands peuvent choisir la couleur chez nous. Et ceux qui ne peuvent pas payer le pull le reçoivent de l’association de soutien.",
+    "source": "b24ed5d7"
+  },
+  "hoeren-b1-05/lines/7/translation": {
+    "text": "Je trouve cela juste. Et je l’avoue : le matin, tout va beaucoup plus vite chez nous, car plus personne ne réfléchit devant l’armoire.",
+    "source": "ff97622f"
+  },
+  "hoeren-b1-05/questions/0/explanation": {
+    "text": "Herr Yilmaz : [[Der Streit verschwindet nicht, er sucht sich nur ein neues Thema]].",
+    "source": "e7b4dfb2"
+  },
+  "hoeren-b1-05/questions/1/explanation": {
+    "text": "Frau Seidel : [[dass sich die Klassen stärker als Gemeinschaft fühlen]].",
+    "source": "95cb66b2"
+  },
+  "hoeren-b1-05/questions/2/explanation": {
+    "text": "Herr Yilmaz : [[ein Ausdruck der Persönlichkeit]].",
+    "source": "a2f34c4c"
+  },
+  "hoeren-b1-05/questions/3/explanation": {
+    "text": "Elle parle de l’esprit de groupe, et lui l’avoue : [[Morgens geht es bei uns zu Hause jetzt viel schneller]].",
+    "source": "65c24862"
+  },
+  "hoeren-b1-05/questions/4/explanation": {
+    "text": "Frau Seidel : [[wer den Pullover nicht bezahlen kann, bekommt ihn vom Förderverein]].",
+    "source": "cdba57ed"
+  },
+  "hoeren-b1-06/title": {
+    "text": "Idées de sorties pour le week-end",
+    "source": "e7d13c5f"
+  },
+  "hoeren-b1-06/lines/0/translation": {
+    "text": "Et maintenant, les idées de sorties de Radio Elbwelle pour tous ceux qui n’ont encore rien prévu ce week-end.",
+    "source": "405e881d"
+  },
+  "hoeren-b1-06/lines/1/translation": {
+    "text": "Samedi, le jardin botanique ouvre exceptionnellement jusqu’à minuit. De petits groupes jouent entre les arbres et l’entrée est à moitié prix.",
+    "source": "e91faaa9"
+  },
+  "hoeren-b1-06/lines/2/translation": {
+    "text": "Ceux qui préfèrent bouger iront dimanche à la course de la ville. On peut s’inscrire jusqu’à une heure avant le départ.",
+    "source": "e19a2671"
+  },
+  "hoeren-b1-06/lines/3/translation": {
+    "text": "Attention : la fête de rue de la Lindenallee est annulée à cause de l’orage annoncé et aura lieu en juin.",
+    "source": "15d710a6"
+  },
+  "hoeren-b1-06/lines/4/translation": {
+    "text": "Et un cadeau : les trois premiers à appeler recevront chacun deux places pour le théâtre pour enfants !",
+    "source": "47eb88d2"
+  },
+  "hoeren-b1-06/questions/0/explanation": {
+    "text": "[[öffnet der Botanische Garten ausnahmsweise bis Mitternacht]] : [[ausnahmsweise]], exceptionnellement.",
+    "source": "0508ec4a"
+  },
+  "hoeren-b1-06/questions/1/explanation": {
+    "text": "[[noch bis eine Stunde vor dem Start]] : l’inscription est possible le dimanche même, jusqu’à une heure avant.",
+    "source": "66532ecf"
+  },
+  "hoeren-b1-06/questions/2/explanation": {
+    "text": "[[fällt wegen des angekündigten Gewitters aus und wird im Juni nachgeholt]] : [[nachholen]], c’est faire plus tard ce qui a été annulé.",
+    "source": "b4411449"
+  },
+  "hoeren-b1-06/questions/3/explanation": {
+    "text": "[[je zwei Karten für das Kindertheater]] : les billets sont pour le théâtre pour enfants.",
+    "source": "8e391e47"
+  },
+  "hoeren-b1-07/title": {
+    "text": "Conférence : bien dormir",
+    "source": "7dbac54d"
+  },
+  "hoeren-b1-07/lines/0/translation": {
+    "text": "Bonsoir, mesdames et messieurs. Je me réjouis que vous soyez si nombreux à ma conférence sur le sommeil, malgré le beau temps.",
+    "source": "b1e486c7"
+  },
+  "hoeren-b1-07/lines/1/translation": {
+    "text": "Beaucoup de gens croient qu’il faut huit heures à chacun. C’est faux. Certains sont en forme après six heures, d’autres seulement après neuf.",
+    "source": "7a968399"
+  },
+  "hoeren-b1-07/lines/2/translation": {
+    "text": "Le rythme compte plus que le nombre d’heures. Qui se lève chaque jour à peu près à la même heure s’endort plus facilement le soir.",
+    "source": "7a82f135"
+  },
+  "hoeren-b1-07/lines/3/translation": {
+    "text": "Une erreur fréquente est de rester au lit alors qu’on est réveillé. Au bout de vingt minutes, levez-vous plutôt et lisez quelque chose d’ennuyeux.",
+    "source": "08ca750a"
+  },
+  "hoeren-b1-07/lines/4/translation": {
+    "text": "La chambre joue aussi un rôle. L’idéal est entre seize et dix-huit degrés, et les écrans n’y ont pas leur place.",
+    "source": "7a5d1d06"
+  },
+  "hoeren-b1-07/lines/5/translation": {
+    "text": "Et la sieste ? Elle est saine tant qu’elle ne dépasse pas une demi-heure.",
+    "source": "682f9cfe"
+  },
+  "hoeren-b1-07/lines/6/translation": {
+    "text": "Mais si vous dormez mal depuis plus d’un mois, parlez-en à votre médecin avant de prendre des comprimés.",
+    "source": "0bac0671"
+  },
+  "hoeren-b1-07/questions/0/explanation": {
+    "text": "[[Manche sind nach sechs Stunden fit, andere erst nach neun]] : le besoin de sommeil varie selon les personnes.",
+    "source": "d392ef17"
+  },
+  "hoeren-b1-07/questions/1/explanation": {
+    "text": "[[Wer jeden Tag ungefähr zur gleichen Zeit aufsteht, schläft abends leichter ein]] : se lever à heure fixe aide à s’endormir.",
+    "source": "6c515452"
+  },
+  "hoeren-b1-07/questions/2/explanation": {
+    "text": "[[Stehen Sie nach zwanzig Minuten lieber auf]]. Rester au lit est [[ein häufiger Fehler]].",
+    "source": "def09920"
+  },
+  "hoeren-b1-07/questions/3/explanation": {
+    "text": "[[Sechzehn bis achtzehn Grad sind ideal, und Bildschirme haben dort nichts zu suchen]] : c’est plutôt frais, et les écrans sont à éviter.",
+    "source": "dbfd2ca9"
+  },
+  "hoeren-b1-07/questions/4/explanation": {
+    "text": "[[länger als einen Monat schlecht schlafen]] : donc plus de quatre semaines.",
+    "source": "743cb4cd"
+  },
+  "hoeren-b1-08/title": {
+    "text": "Le sac à dos perdu",
+    "source": "111aa8b5"
+  },
+  "hoeren-b1-08/lines/0/translation": {
+    "text": "Tarek, tu ne vas pas croire ce qui m’est arrivé ce matin dans le tram !",
+    "source": "2080b3bc"
+  },
+  "hoeren-b1-08/lines/1/translation": {
+    "text": "Raconte ! Tu as encore pris la mauvaise direction ?",
+    "source": "42971c2d"
+  },
+  "hoeren-b1-08/lines/2/translation": {
+    "text": "Pire. J’étais au téléphone, je suis descendue et mon sac à dos a continué sans moi. Avec l’ordinateur !",
+    "source": "9f6f603d"
+  },
+  "hoeren-b1-08/lines/3/translation": {
+    "text": "Oh non ! Tu as tout de suite appelé les objets trouvés ?",
+    "source": "c2ceb6ed"
+  },
+  "hoeren-b1-08/lines/4/translation": {
+    "text": "Ils n’ouvrent qu’à dix heures. Alors je suis allée à vélo jusqu’au terminus, aussi vite que possible.",
+    "source": "1afd75b7"
+  },
+  "hoeren-b1-08/lines/5/translation": {
+    "text": "Et il y était encore ?",
+    "source": "e518a119"
+  },
+  "hoeren-b1-08/lines/6/translation": {
+    "text": "Oui ! Le conducteur l’avait déjà trouvé et était assis avec sur un banc. Il n’a même pas accepté d’argent.",
+    "source": "9b510342"
+  },
+  "hoeren-b1-08/lines/7/translation": {
+    "text": "Quelle chance ! Moi, il y a deux ans, on m’a volé ma veste sur la même ligne et je ne l’ai jamais revue.",
+    "source": "602fb14c"
+  },
+  "hoeren-b1-08/lines/8/translation": {
+    "text": "Demain, j’apporte un gâteau au conducteur. Et je ne téléphonerai plus jamais en descendant !",
+    "source": "9c5867e1"
+  },
+  "hoeren-b1-08/questions/0/explanation": {
+    "text": "Ce n’est que la question de Tarek. Elle répond [[Schlimmer]] : elle a oublié son sac.",
+    "source": "ed8f7ace"
+  },
+  "hoeren-b1-08/questions/1/explanation": {
+    "text": "[[Das macht erst um zehn auf]] : avant dix heures, c’était fermé.",
+    "source": "51d9d914"
+  },
+  "hoeren-b1-08/questions/2/explanation": {
+    "text": "[[mit dem Fahrrad bis zur Endstation gefahren]] : [[Endstation]], c’est le dernier arrêt de la ligne.",
+    "source": "3d987547"
+  },
+  "hoeren-b1-08/questions/3/explanation": {
+    "text": "[[Er hat nicht einmal Geld angenommen]] : le conducteur a refusé l’argent.",
+    "source": "ffc6a2ca"
+  },
+  "hoeren-b1-08/questions/4/explanation": {
+    "text": "[[ich habe sie nie wiedergesehen]] : il n’a jamais retrouvé la veste.",
+    "source": "91c7df34"
+  },
+  "hoeren-b1-09/title": {
+    "text": "Le garage appelle",
+    "source": "3f46853a"
+  },
+  "hoeren-b1-09/lines/0/translation": {
+    "text": "Bonjour, Monsieur Mansouri, Weigel, du garage Brückner. C’est au sujet de la voiture que vous nous avez laissée hier.",
+    "source": "c0fcda74"
+  },
+  "hoeren-b1-09/lines/1/translation": {
+    "text": "La vidange est déjà faite. Nous avons toutefois constaté que les freins avant sont presque usés.",
+    "source": "6681046b"
+  },
+  "hoeren-b1-09/lines/2/translation": {
+    "text": "Vous ne devriez surtout pas rouler longtemps ainsi. La réparation coûterait environ trois cent vingt euros.",
+    "source": "4cf10c9b"
+  },
+  "hoeren-b1-09/lines/3/translation": {
+    "text": "Si vous donnez votre accord aujourd’hui, la voiture sera prête demain soir. Sans votre autorisation, nous ne commencerons évidemment pas.",
+    "source": "eb91b57a"
+  },
+  "hoeren-b1-09/lines/4/translation": {
+    "text": "D’ici là, nous pourrions vous prêter une voiture contre une petite participation. Vous pouvez me joindre à ce numéro jusqu’à dix-huit heures.",
+    "source": "12dc7153"
+  },
+  "hoeren-b1-09/questions/0/explanation": {
+    "text": "[[dass die vorderen Bremsen fast abgenutzt sind]] : [[abgenutzt]] veut dire usé.",
+    "source": "e54c4de5"
+  },
+  "hoeren-b1-09/questions/1/explanation": {
+    "text": "[[Ohne Ihre Erlaubnis fangen wir natürlich nicht an]] : ils attendent son accord avant de commencer.",
+    "source": "415179c0"
+  },
+  "hoeren-b1-09/questions/2/explanation": {
+    "text": "[[ist das Auto morgen Abend fertig]], s’il accepte aujourd’hui.",
+    "source": "02f7cf9c"
+  },
+  "hoeren-b1-09/questions/3/explanation": {
+    "text": "[[gegen eine kleine Gebühr]] : [[Gebühr]], une somme à payer.",
+    "source": "c42acfc6"
+  },
+  "hoeren-b1-10/title": {
+    "text": "Débat : limiter la vitesse sur l’autoroute",
+    "source": "ce1b208a"
+  },
+  "hoeren-b1-10/lines/0/translation": {
+    "text": "Je suis médecin urgentiste depuis douze ans et je m’appelle Silke Albers. Pour moi, c’est clair : il faut une limite sur toutes les autoroutes.",
+    "source": "f2823319"
+  },
+  "hoeren-b1-10/lines/1/translation": {
+    "text": "Bonsoir, Jens Reuter. Comme représentant, je fais soixante mille kilomètres par an et je trouve qu’une interdiction générale est une erreur.",
+    "source": "86b8a3fc"
+  },
+  "hoeren-b1-10/lines/2/translation": {
+    "text": "À deux cents kilomètres à l’heure, on a à peine le temps de réagir. J’ai trop souvent vu les conséquences de tels accidents.",
+    "source": "1118483a"
+  },
+  "hoeren-b1-10/lines/3/translation": {
+    "text": "Mais la plupart des accidents graves ont lieu sur les routes de campagne, pas sur l’autoroute. C’est là qu’il faudrait agir d’abord.",
+    "source": "690feff1"
+  },
+  "hoeren-b1-10/lines/4/translation": {
+    "text": "De plus, à grande vitesse, une voiture consomme beaucoup plus d’essence. Une limite serait une mesure bon marché pour le climat.",
+    "source": "d4c39f92"
+  },
+  "hoeren-b1-10/lines/5/translation": {
+    "text": "Pour le climat, je vous donne raison, c’est pourquoi je viens de passer à l’électrique. Mais la nuit, quand la route est vide, je veux décider moi-même.",
+    "source": "2d1d0583"
+  },
+  "hoeren-b1-10/lines/6/translation": {
+    "text": "Dans tous les pays voisins, il y a une limite et personne ne s’en plaint.",
+    "source": "1c8d59eb"
+  },
+  "hoeren-b1-10/lines/7/translation": {
+    "text": "J’installerais plutôt des panneaux modernes qui adaptent la vitesse au trafic. Quatre-vingts sous la pluie, davantage quand la voie est libre.",
+    "source": "43c82699"
+  },
+  "hoeren-b1-10/questions/0/explanation": {
+    "text": "Herr Reuter : [[Die meisten schweren Unfälle passieren aber auf Landstraßen]].",
+    "source": "38e5085f"
+  },
+  "hoeren-b1-10/questions/1/explanation": {
+    "text": "Frau Albers : [[hat ein Mensch kaum Zeit zu reagieren]].",
+    "source": "a0629329"
+  },
+  "hoeren-b1-10/questions/2/explanation": {
+    "text": "Elle dit [[eine billige Maßnahme für das Klima]] et il approuve : [[Beim Klima gebe ich Ihnen recht]].",
+    "source": "8f6217c2"
+  },
+  "hoeren-b1-10/questions/3/explanation": {
+    "text": "Frau Albers : [[In allen Nachbarländern gibt es eine Grenze, und niemand beschwert sich darüber]].",
+    "source": "6871a967"
+  },
+  "hoeren-b1-10/questions/4/explanation": {
+    "text": "Herr Reuter veut des panneaux [[die das Tempo an den Verkehr anpassen]].",
+    "source": "57ccabf9"
+  },
+  "hoeren-b1-11/title": {
+    "text": "Dernier appel pour le vol 482",
+    "source": "ace40b54"
+  },
+  "hoeren-b1-11/lines/0/translation": {
+    "text": "Attention, une information importante pour tous les passagers à destination de Lisbonne !",
+    "source": "92fa510d"
+  },
+  "hoeren-b1-11/lines/1/translation": {
+    "text": "Votre vol ne part pas aujourd’hui de la porte B12, mais de la C3. Il faut environ dix minutes à pied pour s’y rendre.",
+    "source": "e71e62e5"
+  },
+  "hoeren-b1-11/lines/2/translation": {
+    "text": "Les familles avec de jeunes enfants et les personnes ayant besoin d’aide peuvent embarquer en premier.",
+    "source": "29e57fd8"
+  },
+  "hoeren-b1-11/lines/3/translation": {
+    "text": "L’avion étant complet, nous vous prions de déposer gratuitement les gros sacs au comptoir.",
+    "source": "fed9e1b9"
+  },
+  "hoeren-b1-11/lines/4/translation": {
+    "text": "La porte ferme à dix heures trente-cinq. Ensuite, l’embarquement n’est plus possible, même avec une carte valable.",
+    "source": "45a46a98"
+  },
+  "hoeren-b1-11/questions/0/explanation": {
+    "text": "[[nicht von Ausgang B zwölf, sondern von C drei]] : seule la porte a changé.",
+    "source": "521f98d4"
+  },
+  "hoeren-b1-11/questions/1/explanation": {
+    "text": "[[dürfen zuerst einsteigen]] : cela vaut pour les familles et ceux qui ont besoin d’aide.",
+    "source": "cab37427"
+  },
+  "hoeren-b1-11/questions/2/explanation": {
+    "text": "[[Da die Maschine vollständig ausgebucht ist]] : [[Maschine]] désigne ici l’avion ; [[ausgebucht]] : toutes les places sont prises.",
+    "source": "987e3c12"
+  },
+  "hoeren-b1-11/questions/3/explanation": {
+    "text": "[[auch nicht mit gültiger Bordkarte]] : après la fermeture, personne n’embarque.",
+    "source": "d122f7c2"
+  },
+  "hoeren-b1-12/title": {
+    "text": "Conférence : des abeilles en ville",
+    "source": "fb7cb2ae"
+  },
+  "hoeren-b1-12/lines/0/translation": {
+    "text": "Bonjour ! Je m’appelle Robert Falk et j’élève des abeilles depuis quinze ans, sur le toit d’un grand magasin.",
+    "source": "16ed43b0"
+  },
+  "hoeren-b1-12/lines/1/translation": {
+    "text": "La plupart des gens s’en étonnent. Pourtant, en ville, les abeilles trouvent souvent plus de nourriture qu’à la campagne, où d’immenses champs n’ont qu’une seule plante.",
+    "source": "59e6aa05"
+  },
+  "hoeren-b1-12/lines/2/translation": {
+    "text": "Dans les parcs et sur les balcons, au contraire, il y a toujours quelque chose en fleur du printemps à l’automne.",
+    "source": "82e35cb9"
+  },
+  "hoeren-b1-12/lines/3/translation": {
+    "text": "Une colonie compte jusqu’à cinquante mille abeilles en été. Pourtant, aucun client n’a jamais été piqué, car elles volent bien au-dessus des têtes.",
+    "source": "be37defc"
+  },
+  "hoeren-b1-12/lines/4/translation": {
+    "text": "Mon miel est analysé chaque année. Il est étonnamment propre, car les abeilles filtrent la pollution de l’air.",
+    "source": "c95b5f5a"
+  },
+  "hoeren-b1-12/lines/5/translation": {
+    "text": "Pour aider, inutile de devenir apiculteur. Plantez simplement des herbes sur le balcon et laissez-en fleurir quelques-unes.",
+    "source": "297441a0"
+  },
+  "hoeren-b1-12/questions/0/explanation": {
+    "text": "[[auf dem Dach eines Kaufhauses]] : [[Kaufhaus]] : un grand magasin.",
+    "source": "688eb7c4"
+  },
+  "hoeren-b1-12/questions/1/explanation": {
+    "text": "[[blüht dagegen vom Frühling bis zum Herbst immer etwas anderes]] : à la campagne, les grands champs n’ont qu’une plante.",
+    "source": "c1969941"
+  },
+  "hoeren-b1-12/questions/2/explanation": {
+    "text": "[[wurde bei uns noch nie ein Kunde gestochen]] : les abeilles volent bien au-dessus des clients.",
+    "source": "d79dfded"
+  },
+  "hoeren-b1-12/questions/3/explanation": {
+    "text": "[[Er ist überraschend sauber]] : le miel est analysé tous les ans.",
+    "source": "334dd46a"
+  },
+  "hoeren-b1-12/questions/4/explanation": {
+    "text": "[[Pflanzen Sie einfach Kräuter auf den Balkon]] : les abeilles y trouvent à manger, sans qu’il faille en élever.",
+    "source": "1135c429"
+  },
+  "hoeren-b1-13/title": {
+    "text": "Un week-end à Vienne",
+    "source": "b941d9da"
+  },
+  "hoeren-b1-13/lines/0/translation": {
+    "text": "Alors, Youssef, ce week-end à Vienne ? Vous avez pris le train de nuit, non ?",
+    "source": "683f1089"
+  },
+  "hoeren-b1-13/lines/1/translation": {
+    "text": "À l’aller oui, mais nous sommes rentrés en avion. Dans le train, je n’ai pas fermé l’œil, l’homme au-dessus de moi ronflait si fort.",
+    "source": "dc04d70b"
+  },
+  "hoeren-b1-13/lines/2/translation": {
+    "text": "Aïe ! Et l’hôtel ? Tu avais trouvé quelque chose de très central.",
+    "source": "c5d2667c"
+  },
+  "hoeren-b1-13/lines/3/translation": {
+    "text": "Petit mais propre, et le petit-déjeuner était fantastique. Seul l’ascenseur était en panne, et nous étions au cinquième !",
+    "source": "32baa66c"
+  },
+  "hoeren-b1-13/lines/4/translation": {
+    "text": "Alors vous avez bien mérité votre gâteau. Vous êtes allés à l’opéra aussi ?",
+    "source": "0efa3af8"
+  },
+  "hoeren-b1-13/lines/5/translation": {
+    "text": "On voulait, mais les billets étaient trop chers. À la place, nous avons écouté un concert gratuit au parc. C’était presque plus beau.",
+    "source": "c0ba57b2"
+  },
+  "hoeren-b1-13/lines/6/translation": {
+    "text": "Ça a l’air merveilleux. Tu y retournerais ?",
+    "source": "2e04acb2"
+  },
+  "hoeren-b1-13/lines/7/translation": {
+    "text": "Tout de suite ! Mais la prochaine fois, je prendrai une semaine entière, car nous n’avons vu que la moitié, au mieux.",
+    "source": "c778bb41"
+  },
+  "hoeren-b1-13/questions/0/explanation": {
+    "text": "[[zurück sind wir geflogen]] : le train de nuit, c’était seulement à l’aller.",
+    "source": "7eba5178"
+  },
+  "hoeren-b1-13/questions/1/explanation": {
+    "text": "[[Im Zug konnte ich kein Auge zumachen]] : [[kein Auge zumachen]], c’est ne pas dormir du tout.",
+    "source": "2be234d6"
+  },
+  "hoeren-b1-13/questions/2/explanation": {
+    "text": "[[der Aufzug war außer Betrieb]] : l’ascenseur était en panne, il ne restait que l’escalier.",
+    "source": "173c2a92"
+  },
+  "hoeren-b1-13/questions/3/explanation": {
+    "text": "[[die Karten waren uns zu teuer]] : ils ne sont pas allés à l’opéra, mais à un concert au parc.",
+    "source": "5714d37f"
+  },
+  "hoeren-b1-13/questions/4/explanation": {
+    "text": "[[das nächste Mal nehme ich mir eine ganze Woche Zeit]] : à la question de Clara, il répond [[Sofort!]].",
+    "source": "1268fbb4"
+  },
+  "hoeren-b1-14/title": {
+    "text": "L’info trafic du matin",
+    "source": "63658c96"
+  },
+  "hoeren-b1-14/lines/0/translation": {
+    "text": "Sept heures trente sur Antenne Mittelland, voici l’info trafic.",
+    "source": "900c2a42"
+  },
+  "hoeren-b1-14/lines/1/translation": {
+    "text": "Sur l’A7 en direction du sud, six kilomètres de bouchon : un camion a perdu des oranges. La voie de droite est fermée.",
+    "source": "c32e14e8"
+  },
+  "hoeren-b1-14/lines/2/translation": {
+    "text": "Pour aller à Göttingen, le mieux est de sortir dès Northeim et de prendre la départementale.",
+    "source": "f9dc7aa3"
+  },
+  "hoeren-b1-14/lines/3/translation": {
+    "text": "Au centre-ville, les bus circulent de nouveau normalement, la grève est terminée depuis minuit.",
+    "source": "7c989677"
+  },
+  "hoeren-b1-14/lines/4/translation": {
+    "text": "Et prudence près des écoles primaires : c’est la rentrée, et beaucoup d’enfants font le chemin seuls pour la première fois !",
+    "source": "0f3cf92d"
+  },
+  "hoeren-b1-14/questions/0/explanation": {
+    "text": "[[da ein Lastwagen Orangen verloren hat]] : les oranges sont des fruits, tombés sur la route.",
+    "source": "55b0e088"
+  },
+  "hoeren-b1-14/questions/1/explanation": {
+    "text": "[[fährt am besten schon in Northeim ab]] : [[abfahren]] signifie ici quitter l’autoroute.",
+    "source": "3bc91318"
+  },
+  "hoeren-b1-14/questions/2/explanation": {
+    "text": "[[der Streik ist seit Mitternacht vorbei]] : les bus roulent normalement.",
+    "source": "d1adb17c"
+  },
+  "hoeren-b1-14/questions/3/explanation": {
+    "text": "[[Heute ist der erste Schultag]] : beaucoup d’enfants y vont seuls pour la première fois.",
+    "source": "e6fd57be"
+  },
+  "hoeren-b1-15/title": {
+    "text": "Débat : le télétravail",
+    "source": "b720fc90"
+  },
+  "hoeren-b1-15/lines/0/translation": {
+    "text": "Je m’appelle Petra Winkler et je dirige une petite entreprise de logiciels. Depuis un an, j’exige à nouveau trois jours de présence au bureau.",
+    "source": "77701d89"
+  },
+  "hoeren-b1-15/lines/1/translation": {
+    "text": "Bonjour, Idris Osman. Je suis traducteur et je travaille presque uniquement chez moi depuis quatre ans. Je ne veux plus retourner au bureau.",
+    "source": "03d1174d"
+  },
+  "hoeren-b1-15/lines/2/translation": {
+    "text": "Les nouveaux apprennent beaucoup plus lentement s’ils ne peuvent rien demander rapidement à personne.",
+    "source": "3486d7be"
+  },
+  "hoeren-b1-15/lines/3/translation": {
+    "text": "C’est peut-être vrai pour les débutants. Moi, je me concentre mieux chez moi, sans téléphone qui sonne sans arrêt.",
+    "source": "6c94f046"
+  },
+  "hoeren-b1-15/lines/4/translation": {
+    "text": "Chez nous, pourtant, les meilleures idées naissent à la machine à café et pas devant l’écran.",
+    "source": "3d79df8a"
+  },
+  "hoeren-b1-15/lines/5/translation": {
+    "text": "En revanche, j’économise chaque jour quatre-vingt-dix minutes de trajet. Pendant ce temps, j’emmène mon fils à l’école maternelle.",
+    "source": "f4776101"
+  },
+  "hoeren-b1-15/lines/6/translation": {
+    "text": "Bien sûr, cela aide beaucoup les parents, c’est pourquoi j’autorise deux jours. Mais il faut veiller à s’arrêter vraiment le soir.",
+    "source": "12ff6415"
+  },
+  "hoeren-b1-15/lines/7/translation": {
+    "text": "C’est vrai, malheureusement. Au début, j’ai souvent travaillé jusqu’à dix heures du soir. Maintenant, j’éteins l’ordinateur à cinq heures, quoi qu’il arrive.",
+    "source": "2a71b299"
+  },
+  "hoeren-b1-15/questions/0/explanation": {
+    "text": "[[weil nicht dauernd ein Telefon klingelt]] : Herr Osman se concentre mieux chez lui.",
+    "source": "9e5df049"
+  },
+  "hoeren-b1-15/questions/1/explanation": {
+    "text": "[[Neue Mitarbeiter lernen viel langsamer]] : Frau Winkler parle des nouveaux qui n’ont personne à interroger.",
+    "source": "80f8b9d3"
+  },
+  "hoeren-b1-15/questions/2/explanation": {
+    "text": "[[dass man abends wirklich Schluss macht]] : Frau Winkler met en garde et Herr Osman confirme : [[oft bis zehn Uhr nachts gearbeitet]].",
+    "source": "e6a78a96"
+  },
+  "hoeren-b1-15/questions/3/explanation": {
+    "text": "[[Eltern hilft das sehr]] : elle le dit, et lui emmène son fils pendant le temps gagné.",
+    "source": "21f655f5"
+  },
+  "hoeren-b1-15/questions/4/explanation": {
+    "text": "[[Die besten Ideen entstehen bei uns allerdings in der Kaffeeküche]] : [[Einfall]] veut dire idée ; c’est Frau Winkler qui parle.",
+    "source": "776ad1ef"
+  },
+  "hoeren-b1-16/title": {
+    "text": "Le relevé des compteurs de chauffage",
+    "source": "08222cac"
+  },
+  "hoeren-b1-16/lines/0/translation": {
+    "text": "Bonjour, ici la gérance Krämer avec un message pour tous les locataires du quatorze, Rosenstraße.",
+    "source": "9f4b54dc"
+  },
+  "hoeren-b1-16/lines/1/translation": {
+    "text": "Mardi prochain, entre huit heures et midi, les compteurs des radiateurs seront relevés. Veillez à ce que quelqu’un soit présent.",
+    "source": "2b2fc9d6"
+  },
+  "hoeren-b1-16/lines/2/translation": {
+    "text": "En cas d’empêchement, vous pouvez laisser la clé chez un voisin ou nous envoyer une photo des chiffres.",
+    "source": "99085310"
+  },
+  "hoeren-b1-16/lines/3/translation": {
+    "text": "Merci de déplacer avant les meubles placés devant le radiateur, sinon tout prendra beaucoup plus de temps.",
+    "source": "1f7730df"
+  },
+  "hoeren-b1-16/lines/4/translation": {
+    "text": "Qui manque le rendez-vous sans prévenir devra payer lui-même une seconde visite. Merci de votre compréhension !",
+    "source": "fdb41c6a"
+  },
+  "hoeren-b1-16/questions/0/explanation": {
+    "text": "[[zwischen acht und zwölf Uhr]] : c’est entièrement le matin.",
+    "source": "3a95d321"
+  },
+  "hoeren-b1-16/questions/1/explanation": {
+    "text": "[[uns ein Foto der Zahlen schicken]] : ou laisser la clé chez un voisin, pas dans la boîte aux lettres.",
+    "source": "ff9211a3"
+  },
+  "hoeren-b1-16/questions/2/explanation": {
+    "text": "[[Stellen Sie bitte vorher Möbel zur Seite]] : il faut les écarter pour accéder au radiateur.",
+    "source": "3a6c23d9"
+  },
+  "hoeren-b1-16/questions/3/explanation": {
+    "text": "[[muss einen zweiten Besuch selbst bezahlen]] : c’est pour ceux qui n’ont pas prévenu.",
+    "source": "55100dc1"
+  },
+  "hoeren-b1-17/title": {
+    "text": "Tour du port en bateau",
+    "source": "923cd619"
+  },
+  "hoeren-b1-17/lines/0/translation": {
+    "text": "Bonjour et bienvenue à bord ! Je suis le capitaine Harms et nous allons naviguer une bonne heure dans l’un des plus grands ports d’Europe.",
+    "source": "19cb1528"
+  },
+  "hoeren-b1-17/lines/1/translation": {
+    "text": "Un mot de sécurité : restez assis quand nous passons sous les ponts. À marée haute, il n’y a pas beaucoup de place là-haut.",
+    "source": "253680a3"
+  },
+  "hoeren-b1-17/lines/2/translation": {
+    "text": "À gauche, les anciens entrepôts. On y stockait café, thé et tapis ; aujourd’hui, ce sont des bureaux et des appartements très chers.",
+    "source": "7e54c1f9"
+  },
+  "hoeren-b1-17/lines/3/translation": {
+    "text": "Le porte-conteneurs devant nous vient de Shanghai. Il est plus long que trois terrains de football, mais seules vingt-deux personnes y travaillent.",
+    "source": "ff34a63b"
+  },
+  "hoeren-b1-17/lines/4/translation": {
+    "text": "Quand j’ai commencé il y a trente ans, décharger un tel navire prenait une semaine. Aujourd’hui, les grues y arrivent en un jour et demi.",
+    "source": "9a7ffe93"
+  },
+  "hoeren-b1-17/lines/5/translation": {
+    "text": "Nous allons nous arrêter un instant au marché aux poissons. Qui veut y descendre pourra remonter plus tard avec le même billet.",
+    "source": "72d4cd71"
+  },
+  "hoeren-b1-17/questions/0/explanation": {
+    "text": "[[Bleiben Sie bitte sitzen]] : car il y a peu de place à marée haute.",
+    "source": "e2a392c4"
+  },
+  "hoeren-b1-17/questions/1/explanation": {
+    "text": "[[heute sind es Büros und sehr teure Wohnungen]] : le café et le thé, c’était avant ([[früher]]).",
+    "source": "c7b2680a"
+  },
+  "hoeren-b1-17/questions/2/explanation": {
+    "text": "[[an Bord arbeiten nur zweiundzwanzig Menschen]] : alors que le navire dépasse trois terrains de football.",
+    "source": "2a6f0709"
+  },
+  "hoeren-b1-17/questions/3/explanation": {
+    "text": "[[Heute schaffen die Kräne das in anderthalb Tagen]] : il y a trente ans, il fallait une semaine.",
+    "source": "334846f2"
+  },
+  "hoeren-b1-17/questions/4/explanation": {
+    "text": "[[kann mit derselben Fahrkarte später wieder zusteigen]] : [[zusteigen]], c’est monter en cours de route.",
+    "source": "9808676b"
+  },
+  "hoeren-b1-18/title": {
+    "text": "Avant l’entretien d’embauche",
+    "source": "0e6b4029"
+  },
+  "hoeren-b1-18/lines/0/translation": {
+    "text": "Oliver, tu travailles aux ressources humaines. Je peux te demander quelque chose ? J’ai un entretien demain.",
+    "source": "af777e96"
+  },
+  "hoeren-b1-18/lines/1/translation": {
+    "text": "Félicitations ! C’est le poste à la pharmacie dont tu m’avais parlé ?",
+    "source": "49d189e4"
+  },
+  "hoeren-b1-18/lines/2/translation": {
+    "text": "Non, là-bas, j’ai eu une réponse négative. C’est un laboratoire en périphérie, et les tâches me plaisent même davantage.",
+    "source": "d640d5bc"
+  },
+  "hoeren-b1-18/lines/3/translation": {
+    "text": "Tant mieux ! Lis en tout cas attentivement le site de l’entreprise. On pose presque toujours des questions dessus.",
+    "source": "eb0e2400"
+  },
+  "hoeren-b1-18/lines/4/translation": {
+    "text": "C’est déjà fait. Ce qui m’inquiète plus, c’est la question du salaire. Que dois-je répondre ?",
+    "source": "f9167d2f"
+  },
+  "hoeren-b1-18/lines/5/translation": {
+    "text": "Donne sans crainte un chiffre précis, mais renseigne-toi avant sur ce qui se pratique dans ce secteur. Et ne t’en excuse pas !",
+    "source": "37ef355c"
+  },
+  "hoeren-b1-18/lines/6/translation": {
+    "text": "D’accord. Et un tailleur-pantalon, c’est trop chic pour un laboratoire ?",
+    "source": "6ade0f6a"
+  },
+  "hoeren-b1-18/lines/7/translation": {
+    "text": "Un peu trop chic vaut mieux que trop décontracté. L’essentiel est que tu te sentes à l’aise. Appelle-moi dès que tu as fini !",
+    "source": "0ae1dcdc"
+  },
+  "hoeren-b1-18/questions/0/explanation": {
+    "text": "[[dort habe ich eine Absage bekommen]] : l’entretien est dans un laboratoire ; la pharmacie a refusé.",
+    "source": "24f0be51"
+  },
+  "hoeren-b1-18/questions/1/explanation": {
+    "text": "[[du arbeitest doch in der Personalabteilung]] : ce service recrute le personnel.",
+    "source": "bf7e409f"
+  },
+  "hoeren-b1-18/questions/2/explanation": {
+    "text": "[[Das habe ich schon gemacht]] : elle parle de la lecture du site de l’entreprise.",
+    "source": "869eb66e"
+  },
+  "hoeren-b1-18/questions/3/explanation": {
+    "text": "[[Nenne ruhig eine konkrete Zahl]] : il conseille le contraire.",
+    "source": "e6b6dc90"
+  },
+  "hoeren-b1-18/questions/4/explanation": {
+    "text": "[[Etwas zu schick ist besser als zu locker]] : [[schick]] veut dire élégant.",
+    "source": "3ecd8fce"
+  },
+  "hoeren-b1-19/title": {
+    "text": "La bibliothèque va fermer",
+    "source": "d1451406"
+  },
+  "hoeren-b1-19/lines/0/translation": {
+    "text": "Chers visiteurs, notre bibliothèque ferme dans un quart d’heure.",
+    "source": "13d608ef"
+  },
+  "hoeren-b1-19/lines/1/translation": {
+    "text": "Si vous voulez encore emprunter des livres, utilisez les automates près de l’entrée. Le guichet est déjà fermé.",
+    "source": "5192a715"
+  },
+  "hoeren-b1-19/lines/2/translation": {
+    "text": "Pensez aussi à vos affaires dans les casiers, car ils sont vidés chaque soir.",
+    "source": "e69e0480"
+  },
+  "hoeren-b1-19/lines/3/translation": {
+    "text": "À partir de la semaine prochaine, nous aurons d’ailleurs des horaires élargis : le jeudi, nous serons ouverts jusqu’à vingt-deux heures.",
+    "source": "85b8ef45"
+  },
+  "hoeren-b1-19/lines/4/translation": {
+    "text": "Pour notre soirée lecture avec une jeune autrice à la fin du mois, il reste des places. Vous pouvez vous inscrire en ligne.",
+    "source": "cae52691"
+  },
+  "hoeren-b1-19/questions/0/explanation": {
+    "text": "[[benutzen Sie bitte die Automaten neben dem Eingang]] : le guichet est fermé, mais les automates marchent.",
+    "source": "e71f9cd4"
+  },
+  "hoeren-b1-19/questions/1/explanation": {
+    "text": "[[diese werden jeden Abend geleert]] : [[leeren]] vient de [[leer]] : vider.",
+    "source": "daab61c0"
+  },
+  "hoeren-b1-19/questions/2/explanation": {
+    "text": "[[Donnerstags sind wir dann bis zweiundzwanzig Uhr für Sie da]] : c’est plus tard que d’habitude.",
+    "source": "77be7a7f"
+  },
+  "hoeren-b1-19/questions/3/explanation": {
+    "text": "[[gibt es noch freie Plätze]] : l’inscription se fait en ligne.",
+    "source": "e77b3b26"
+  },
+  "hoeren-b1-20/title": {
+    "text": "Débat : les portables au concert",
+    "source": "5fc0f2aa"
+  },
+  "hoeren-b1-20/lines/0/translation": {
+    "text": "Je m’appelle Lena Brandt, je suis chanteuse. À mes concerts, tout le monde doit déposer son téléphone à l’entrée.",
+    "source": "1ee842f3"
+  },
+  "hoeren-b1-20/lines/1/translation": {
+    "text": "Piotr Nowak, je vais à deux concerts par mois. Je trouve qu’une telle règle est infantilisante. Je ne suis plus un enfant !",
+    "source": "7587dcfa"
+  },
+  "hoeren-b1-20/lines/2/translation": {
+    "text": "Sinon, de la scène, je ne vois que de petites lumières au lieu de visages. C’est difficile d’entrer en contact avec le public.",
+    "source": "4d45c9ca"
+  },
+  "hoeren-b1-20/lines/3/translation": {
+    "text": "Filmer sans arrêt, c’est agaçant, je suis d’accord. Quand quelqu’un devant moi lève son portable, ça m’énerve.",
+    "source": "f8dfb8a7"
+  },
+  "hoeren-b1-20/lines/4/translation": {
+    "text": "De plus, de nouvelles chansons se retrouvent sur Internet avant même d’être terminées. Pour nous artistes, c’est un vrai problème.",
+    "source": "3499da94"
+  },
+  "hoeren-b1-20/lines/5/translation": {
+    "text": "Mais une courte vidéo est un beau souvenir pour moi. Mes amis ont découvert beaucoup de groupes comme ça.",
+    "source": "f6c16aaf"
+  },
+  "hoeren-b1-20/lines/6/translation": {
+    "text": "Après la soirée, beaucoup me disent qu’ils ont vraiment écouté la musique pour la première fois depuis des années.",
+    "source": "a11b7cd9"
+  },
+  "hoeren-b1-20/lines/7/translation": {
+    "text": "Et s’il arrive quelque chose aux enfants à la maison ? Je dois être joignable. On pourrait simplement autoriser à filmer la première chanson.",
+    "source": "5a6232b0"
+  },
+  "hoeren-b1-20/questions/0/explanation": {
+    "text": "[[Dass ständiges Filmen nervt, sehe ich auch so]] : les deux trouvent cela gênant, même si Herr Nowak est contre l’interdiction.",
+    "source": "f348b3b4"
+  },
+  "hoeren-b1-20/questions/1/explanation": {
+    "text": "[[Meine Freunde sind dadurch schon auf viele Bands aufmerksam geworden]] : Herr Nowak défend les courtes vidéos.",
+    "source": "4c91ae4d"
+  },
+  "hoeren-b1-20/questions/2/explanation": {
+    "text": "[[dass sie die Musik zum ersten Mal seit Jahren wirklich gehört haben]] : Frau Brandt rapporte les mots de son public.",
+    "source": "e2df40d7"
+  },
+  "hoeren-b1-20/questions/3/explanation": {
+    "text": "[[Ich muss erreichbar sein]] : Herr Nowak pense à ses enfants.",
+    "source": "c824100a"
+  },
+  "hoeren-b1-20/questions/4/explanation": {
+    "text": "[[bevor sie überhaupt fertig sind]] : Frau Brandt est artiste, et c’est un problème pour elle.",
+    "source": "242cf2df"
+  },
+  "hoeren-b1-21/title": {
+    "text": "L’astuce cuisine : le pain de la veille",
+    "source": "d7ddb051"
+  },
+  "hoeren-b1-21/lines/0/translation": {
+    "text": "Notre astuce cuisine porte aujourd’hui sur quelque chose que presque chaque foyer jette : le vieux pain.",
+    "source": "901b8b6f"
+  },
+  "hoeren-b1-21/lines/1/translation": {
+    "text": "Coupez-le en tranches et trempez-les un instant dans du lait mélangé avec deux œufs.",
+    "source": "814fa374"
+  },
+  "hoeren-b1-21/lines/2/translation": {
+    "text": "Faites ensuite dorer le tout à feu moyen dans un peu de beurre.",
+    "source": "e38ce065"
+  },
+  "hoeren-b1-21/lines/3/translation": {
+    "text": "Avec du sucre et de la compote, cela devient un dessert ; avec du fromage et des herbes, un dîner rapide.",
+    "source": "94c212bd"
+  },
+  "hoeren-b1-21/lines/4/translation": {
+    "text": "Mais attention : dès que vous voyez de la moisissure, jetez tout le pain. Couper seulement la partie abîmée ne suffit pas !",
+    "source": "985d48f0"
+  },
+  "hoeren-b1-21/questions/0/explanation": {
+    "text": "[[etwas, das in fast jedem Haushalt weggeworfen wird: altes Brot]] : la recette l’utilise au lieu de le jeter.",
+    "source": "0ca63c95"
+  },
+  "hoeren-b1-21/questions/1/explanation": {
+    "text": "[[braten Sie alles bei mittlerer Hitze in etwas Butter]] : [[braten]] : on fait cuire à la poêle.",
+    "source": "36784b92"
+  },
+  "hoeren-b1-21/questions/2/explanation": {
+    "text": "[[mit Käse und Kräutern ein schnelles Abendessen]] : il existe aussi en version salée.",
+    "source": "a45acd29"
+  },
+  "hoeren-b1-21/questions/3/explanation": {
+    "text": "[[gehört das ganze Brot in den Müll]] : enlever la partie moisie ne suffit pas.",
+    "source": "3768bf10"
+  },
+  "hoeren-b1-22/title": {
+    "text": "Soirée d’information : une année de volontariat",
+    "source": "bd21c64e"
+  },
+  "hoeren-b1-22/lines/0/translation": {
+    "text": "Bonsoir ! Contente de vous voir. Je suis Nadja et j’accompagne les jeunes qui font chez nous une année de volontariat social.",
+    "source": "bab4807c"
+  },
+  "hoeren-b1-22/lines/1/translation": {
+    "text": "Tous les jeunes de seize à vingt-six ans peuvent participer. Aucun diplôme n’est exigé, il faut juste aimer travailler avec des gens.",
+    "source": "0b8549c2"
+  },
+  "hoeren-b1-22/lines/2/translation": {
+    "text": "Vous aidez par exemple dans un hôpital, une crèche ou une maison de retraite. Vous pouvez dire où vous aimeriez aller, mais nous ne pouvons pas le garantir.",
+    "source": "5b4daa28"
+  },
+  "hoeren-b1-22/lines/3/translation": {
+    "text": "On ne devient pas riche : vous recevez environ quatre cents euros d’argent de poche par mois, plus un abonnement de transport gratuit.",
+    "source": "c65e55d4"
+  },
+  "hoeren-b1-22/lines/4/translation": {
+    "text": "Il y a en plus vingt-cinq jours de séminaire. Vous y rencontrez les autres volontaires et beaucoup d’amitiés durent encore.",
+    "source": "5bf74c54"
+  },
+  "hoeren-b1-22/lines/5/translation": {
+    "text": "Je l’ai fait moi-même il y a dix ans. Je voulais ensuite étudier le droit, mais je suis devenue infirmière !",
+    "source": "dd706391"
+  },
+  "hoeren-b1-22/lines/6/translation": {
+    "text": "Les candidatures sont ouvertes jusqu’à fin mars. Il y a des formulaires devant, mais vous pouvez aussi les remplir en ligne.",
+    "source": "9626e0ff"
+  },
+  "hoeren-b1-22/questions/0/explanation": {
+    "text": "[[Ein Schulabschluss ist nicht nötig]] : la condition est l’âge : de 16 à 26 ans.",
+    "source": "148a93cc"
+  },
+  "hoeren-b1-22/questions/1/explanation": {
+    "text": "[[Den Ort dürft ihr euch wünschen, garantieren können wir ihn aber nicht]] : on peut exprimer un souhait, sans garantie.",
+    "source": "bcb9ec20"
+  },
+  "hoeren-b1-22/questions/2/explanation": {
+    "text": "[[rund vierhundert Euro Taschengeld im Monat … kostenloses Ticket für Bus und Bahn]] : c’est de l’argent de poche, pas un salaire.",
+    "source": "f7370cee"
+  },
+  "hoeren-b1-22/questions/3/explanation": {
+    "text": "[[dann bin ich Krankenschwester geworden]] : elle voulait étudier le droit ([[Jura]]).",
+    "source": "e9f22edd"
+  },
+  "hoeren-b1-22/questions/4/explanation": {
+    "text": "[[Die Bewerbung läuft bis Ende März]] : le formulaire est sur papier ou en ligne.",
+    "source": "6aa0d671"
+  },
+  "hoeren-b1-23/title": {
+    "text": "Qui nettoie la salle de bains ?",
+    "source": "73780ea1"
+  },
+  "hoeren-b1-23/lines/0/translation": {
+    "text": "Karim, il faut qu’on parle. D’après le planning, c’était ton tour pour la salle de bains la semaine dernière, mais rien n’a été fait.",
+    "source": "c0a36d60"
+  },
+  "hoeren-b1-23/lines/1/translation": {
+    "text": "Je sais, et j’en suis gêné. J’avais deux examens et j’ai à peine dormi.",
+    "source": "e5be6fda"
+  },
+  "hoeren-b1-23/lines/2/translation": {
+    "text": "Je comprends. Mais dans ce cas, préviens ! On aurait pu échanger.",
+    "source": "cd19e473"
+  },
+  "hoeren-b1-23/lines/3/translation": {
+    "text": "Tu as raison. Je le fais aujourd’hui et, en plus, je prends la cuisine cette semaine. D’accord ?",
+    "source": "c9cc2326"
+  },
+  "hoeren-b1-23/lines/4/translation": {
+    "text": "Ça me semble juste. Et Finn, qu’est-ce qu’on fait ? Il n’a rien fait depuis un mois.",
+    "source": "ec993bae"
+  },
+  "hoeren-b1-23/lines/5/translation": {
+    "text": "Le planning ne nous convient peut-être plus. Que dirais-tu d’une aide ménagère ? À trois, cela ne ferait que vingt euros chacun.",
+    "source": "490e41f0"
+  },
+  "hoeren-b1-23/lines/6/translation": {
+    "text": "Franchement, je préfère dépenser mon argent autrement. Parlons-en d’abord tous ensemble.",
+    "source": "e06d7fd2"
+  },
+  "hoeren-b1-23/lines/7/translation": {
+    "text": "Bon, ce soir pendant le dîner alors. Je cuisine, comme ça Finn n’aura pas d’excuse !",
+    "source": "9da4ce6b"
+  },
+  "hoeren-b1-23/questions/0/explanation": {
+    "text": "[[Ich weiß, und es ist mir peinlich]] : il le savait, mais il avait des examens.",
+    "source": "5c61e82a"
+  },
+  "hoeren-b1-23/questions/1/explanation": {
+    "text": "[[dann sag doch einfach Bescheid]] : [[Bescheid sagen]], c’est prévenir quelqu’un.",
+    "source": "8a4f5e48"
+  },
+  "hoeren-b1-23/questions/2/explanation": {
+    "text": "[[zusätzlich übernehme ich diese Woche die Küche]] : [[zusätzlich]] veut dire en plus.",
+    "source": "3ff3cfb2"
+  },
+  "hoeren-b1-23/questions/3/explanation": {
+    "text": "[[gebe ich mein Geld lieber für andere Dinge aus]] : elle ne veut pas payer pour cela.",
+    "source": "122c1452"
+  },
+  "hoeren-b1-23/questions/4/explanation": {
+    "text": "[[dann heute Abend beim Essen]] : Karim cuisine et Finn sera là.",
+    "source": "38d49ba8"
+  },
+  "hoeren-b1-24/title": {
+    "text": "L’auto-école reporte la leçon",
+    "source": "25ed3786"
+  },
+  "hoeren-b1-24/lines/0/translation": {
+    "text": "Salut Bilal, c’est Kerstin, de l’auto-école. Je suis dans un bouchon et je ne serai pas chez toi à trois heures.",
+    "source": "e872b341"
+  },
+  "hoeren-b1-24/lines/1/translation": {
+    "text": "On décale la leçon d’une heure ? Comme ça, on s’entraînera à conduire de nuit, il te le faut de toute façon.",
+    "source": "961db310"
+  },
+  "hoeren-b1-24/lines/2/translation": {
+    "text": "Au fait, j’ai une bonne nouvelle : tu n’as fait qu’une faute à l’examen théorique. Félicitations !",
+    "source": "2e1eba3f"
+  },
+  "hoeren-b1-24/lines/3/translation": {
+    "text": "N’oublie pas tes lunettes aujourd’hui, la dernière fois on a dû faire demi-tour à cause d’elles.",
+    "source": "dd090eed"
+  },
+  "hoeren-b1-24/lines/4/translation": {
+    "text": "Écris-moi vite si seize heures te conviennent. Sinon, on trouvera un autre créneau jeudi.",
+    "source": "a998a0bf"
+  },
+  "hoeren-b1-24/questions/0/explanation": {
+    "text": "[[Ich stehe gerade im Stau]] : un [[Stau]] est un embouteillage.",
+    "source": "d23352d2"
+  },
+  "hoeren-b1-24/questions/1/explanation": {
+    "text": "[[Dann üben wir gleich das Fahren im Dunkeln]] : car la leçon aura lieu plus tard.",
+    "source": "61d4a6bd"
+  },
+  "hoeren-b1-24/questions/2/explanation": {
+    "text": "[[hattest du nur einen Fehler]] : elle lui dit [[Glückwunsch!]].",
+    "source": "463ef85f"
+  },
+  "hoeren-b1-24/questions/3/explanation": {
+    "text": "[[Vergiss heute bitte deine Brille nicht]] : la dernière fois, il les avait oubliées.",
+    "source": "a5d619f2"
+  },
+  "hoeren-b1-25/title": {
+    "text": "Débat : voyage scolaire à l’étranger",
+    "source": "b81ca599"
+  },
+  "hoeren-b1-25/lines/0/translation": {
+    "text": "Bonsoir, je suis Eva Lindner et j’enseigne l’anglais. Chaque année, je pars en Irlande avec ma classe de seconde.",
+    "source": "02833e10"
+  },
+  "hoeren-b1-25/lines/1/translation": {
+    "text": "Et je m’appelle Dariush Farahani. J’ai trois enfants et un tel voyage nous coûte à chaque fois presque six cents euros.",
+    "source": "9f4af2c9"
+  },
+  "hoeren-b1-25/lines/2/translation": {
+    "text": "En une semaine dans une famille d’accueil, les jeunes apprennent plus qu’en trois mois de cours.",
+    "source": "0ec8ddd3"
+  },
+  "hoeren-b1-25/lines/3/translation": {
+    "text": "Je vous crois tout de suite. Mais l’an dernier, mon fils a prétendu être malade pour que nous n’ayons pas à payer. Cela m’a fait mal.",
+    "source": "c91f36bd"
+  },
+  "hoeren-b1-25/lines/4/translation": {
+    "text": "C’est triste, car il existe des aides de l’administration. Malheureusement, beaucoup de parents l’ignorent ou ont honte de demander.",
+    "source": "72d693a2"
+  },
+  "hoeren-b1-25/lines/5/translation": {
+    "text": "On pourrait aussi rester en Allemagne. Un camping au bord d’un lac renforce tout autant la classe, pour un tiers du prix.",
+    "source": "c84d9bbb"
+  },
+  "hoeren-b1-25/lines/6/translation": {
+    "text": "Pour les plus jeunes, je trouve cela idéal. Mais à seize ans, il faudrait avoir vécu une fois l’expérience de se débrouiller à l’étranger.",
+    "source": "4463284b"
+  },
+  "hoeren-b1-25/lines/7/translation": {
+    "text": "Alors prévenez les familles une année entière à l’avance ! On peut ainsi mettre un peu de côté chaque mois.",
+    "source": "00b10cdc"
+  },
+  "hoeren-b1-25/questions/0/explanation": {
+    "text": "[[mehr als in drei Monaten Unterricht]] : elle le dit et il approuve : [[Das glaube ich Ihnen sofort]].",
+    "source": "8face060"
+  },
+  "hoeren-b1-25/questions/1/explanation": {
+    "text": "[[Ein Zeltlager am See stärkt die Klasse genauso]] : c’est son idée, et elle la trouve [[ideal]] pour les plus jeunes.",
+    "source": "5755a1b9"
+  },
+  "hoeren-b1-25/questions/2/explanation": {
+    "text": "[[hat letztes Jahr behauptet, er sei krank]] : Herr Farahani parle de son fils.",
+    "source": "066d51a2"
+  },
+  "hoeren-b1-25/questions/3/explanation": {
+    "text": "[[schämen sich zu fragen]] : Frau Lindner parle des aides publiques.",
+    "source": "be6b962b"
+  },
+  "hoeren-b1-25/questions/4/explanation": {
+    "text": "[[informieren Sie die Familien bitte ein ganzes Jahr vorher]] : Herr Farahani veut économiser chaque mois.",
+    "source": "339f415a"
+  },
+  "hoeren-b1-26/title": {
+    "text": "Annonce à la piscine en plein air",
+    "source": "a2cf454f"
+  },
+  "hoeren-b1-26/lines/0/translation": {
+    "text": "Chers baigneurs, veuillez tous sortir de l’eau maintenant ! Un orage arrive dans quelques minutes.",
+    "source": "2dadef3a"
+  },
+  "hoeren-b1-26/lines/1/translation": {
+    "text": "Ne vous mettez pas sous les arbres, venez plutôt dans le bâtiment principal ou les vestiaires.",
+    "source": "e11b11d6"
+  },
+  "hoeren-b1-26/lines/2/translation": {
+    "text": "Si cela dure plus d’une heure, nous fermerons plus tôt aujourd’hui. Dans ce cas, votre billet sera encore valable demain.",
+    "source": "a64b3843"
+  },
+  "hoeren-b1-26/lines/3/translation": {
+    "text": "Nous cherchons aussi les parents d’un petit garçon au maillot jaune. Il s’appelle Emil et attend chez nous, au kiosque.",
+    "source": "b9fccdd5"
+  },
+  "hoeren-b1-26/lines/4/translation": {
+    "text": "Il va bien, il mange sa deuxième glace !",
+    "source": "9c8bc476"
+  },
+  "hoeren-b1-26/questions/0/explanation": {
+    "text": "[[In wenigen Minuten erreicht uns ein Gewitter]] : rester dans l’eau est dangereux en cas d’éclairs.",
+    "source": "7da8839a"
+  },
+  "hoeren-b1-26/questions/1/explanation": {
+    "text": "[[Stellen Sie sich nicht unter die Bäume]] : c’est le bâtiment qui est sûr.",
+    "source": "7f6a8bb1"
+  },
+  "hoeren-b1-26/questions/2/explanation": {
+    "text": "[[ist Ihre Karte morgen noch einmal gültig]] : [[gültig]] veut dire valable.",
+    "source": "2b4f1f33"
+  },
+  "hoeren-b1-26/questions/3/explanation": {
+    "text": "[[Er heißt Emil und wartet bei uns am Kiosk]] : il a perdu ses parents, mais il va bien.",
+    "source": "aa8ed561"
+  },
+  "hoeren-b1-27/title": {
+    "text": "L’histoire du vélo",
+    "source": "2df7c270"
+  },
+  "hoeren-b1-27/lines/0/translation": {
+    "text": "Mesdames et messieurs, nous fêtons aujourd’hui l’ouverture de notre exposition sur le vélo, et je voudrais vous en dire quelques mots.",
+    "source": "f3c8f968"
+  },
+  "hoeren-b1-27/lines/1/translation": {
+    "text": "Tout a commencé en 1817 à Mannheim. Karl Drais a construit une machine à courir en bois, encore sans pédales. On se poussait avec les pieds.",
+    "source": "82804eed"
+  },
+  "hoeren-b1-27/lines/2/translation": {
+    "text": "Vinrent ensuite les grands-bis. Ils étaient rapides, mais dangereux : en freinant, on passait vite par-dessus le guidon.",
+    "source": "c223a8b0"
+  },
+  "hoeren-b1-27/lines/3/translation": {
+    "text": "Ce n’est que vers 1890 que le vélo a pris sa forme actuelle, avec deux roues égales et une chaîne. Il est alors devenu abordable.",
+    "source": "18186878"
+  },
+  "hoeren-b1-27/lines/4/translation": {
+    "text": "Pour les femmes, ce fut une petite révolution. Elles pouvaient soudain sortir seules, et même la mode a changé, car les longues robes n’étaient pas pratiques.",
+    "source": "b42492fb"
+  },
+  "hoeren-b1-27/lines/5/translation": {
+    "text": "Ma préférée se trouve juste ici à droite : un vélo de facteur de 1932, avec lequel quelqu’un allait encore au travail récemment !",
+    "source": "35b3882a"
+  },
+  "hoeren-b1-27/questions/0/explanation": {
+    "text": "[[die noch gar keine Pedale hatte]] : on avançait en poussant avec les pieds.",
+    "source": "c8b9f6f2"
+  },
+  "hoeren-b1-27/questions/1/explanation": {
+    "text": "[[flog leicht über den Lenker]] : c’est-à-dire qu’on tombait en avant en freinant.",
+    "source": "436d6747"
+  },
+  "hoeren-b1-27/questions/2/explanation": {
+    "text": "[[Erst um 1890 sah das Rad so aus wie heute]] : avec deux roues égales et une chaîne.",
+    "source": "0a28f9ff"
+  },
+  "hoeren-b1-27/questions/3/explanation": {
+    "text": "[[Sie konnten plötzlich allein ausfahren]] : elles n’avaient plus besoin d’être accompagnées.",
+    "source": "e1eba056"
+  },
+  "hoeren-b1-27/questions/4/explanation": {
+    "text": "[[mit dem bis vor kurzem noch jemand zur Arbeit gefahren ist]] : alors qu’il date de 1932.",
+    "source": "44fbfbf0"
+  },
+  "hoeren-b1-28/title": {
+    "text": "Un cadeau de mariage",
+    "source": "b516a877"
+  },
+  "hoeren-b1-28/lines/0/translation": {
+    "text": "Moritz, Lisa et Tom se marient dans deux semaines et nous n’avons toujours pas de cadeau !",
+    "source": "57adc915"
+  },
+  "hoeren-b1-28/lines/1/translation": {
+    "text": "Du calme. Dans l’invitation, ils disaient souhaiter de l’argent pour leur voyage au Japon.",
+    "source": "c892f10f"
+  },
+  "hoeren-b1-28/lines/2/translation": {
+    "text": "Mais donner simplement une enveloppe, je trouve ça ennuyeux. Il faudrait quelque chose de personnel.",
+    "source": "05ead143"
+  },
+  "hoeren-b1-28/lines/3/translation": {
+    "text": "On pourrait plier les billets, par exemple en petites grues. Il y a plein de tutoriels sur Internet.",
+    "source": "81a9e1a7"
+  },
+  "hoeren-b1-28/lines/4/translation": {
+    "text": "Mignon ! Et avec ça, un bocal de petits mots : chacun de nos amis écrit un conseil pour un mariage heureux.",
+    "source": "99ffbddc"
+  },
+  "hoeren-b1-28/lines/5/translation": {
+    "text": "Ça me plaît. Mais je ne suis pas marié. Que veux-tu que j’écrive, moi ?",
+    "source": "e6529d0f"
+  },
+  "hoeren-b1-28/lines/6/translation": {
+    "text": "Écris qu’il ne faut jamais se disputer le ventre vide. Tu me le répètes sans arrêt !",
+    "source": "e99e6282"
+  },
+  "hoeren-b1-28/lines/7/translation": {
+    "text": "C’est vrai ! Bon, je récupère les petits mots d’ici vendredi et tu t’occupes du beau bocal.",
+    "source": "1102b287"
+  },
+  "hoeren-b1-28/questions/0/explanation": {
+    "text": "[[Geld für ihre Reise nach Japan]] : c’était dans l’invitation.",
+    "source": "e6af8b9c"
+  },
+  "hoeren-b1-28/questions/1/explanation": {
+    "text": "[[Aber einfach einen Umschlag abzugeben, finde ich langweilig]] : elle veut quelque chose de personnel.",
+    "source": "84248663"
+  },
+  "hoeren-b1-28/questions/2/explanation": {
+    "text": "[[Wir könnten das Geld falten]] : il veut en faire des oiseaux.",
+    "source": "abc0234f"
+  },
+  "hoeren-b1-28/questions/3/explanation": {
+    "text": "[[Allerdings bin ich nicht verheiratet]] : c’est pourquoi il ne sait pas quoi écrire.",
+    "source": "c6df47d0"
+  },
+  "hoeren-b1-28/questions/4/explanation": {
+    "text": "[[du kümmerst dich um das schöne Glas]] : et Moritz récupère les petits mots.",
+    "source": "61441589"
+  },
+  "hoeren-b1-29/title": {
+    "text": "Alerte météo",
+    "source": "d14eeb13"
+  },
+  "hoeren-b1-29/lines/0/translation": {
+    "text": "Ici Bergland-Radio avec une alerte importante du service météo.",
+    "source": "fb7604d9"
+  },
+  "hoeren-b1-29/lines/1/translation": {
+    "text": "À partir de dix-sept heures, de violents orages traverseront tout le pays depuis l’ouest. Par endroits, il tombera en une heure autant de pluie qu’en un mois.",
+    "source": "9dddcd87"
+  },
+  "hoeren-b1-29/lines/2/translation": {
+    "text": "Gardez portes et fenêtres fermées et rentrez les meubles de jardin.",
+    "source": "1448f9fd"
+  },
+  "hoeren-b1-29/lines/3/translation": {
+    "text": "Dans les vallées surtout, les ruisseaux peuvent monter très vite. N’entrez donc en aucun cas dans les caves ou les passages souterrains !",
+    "source": "ba084207"
+  },
+  "hoeren-b1-29/lines/4/translation": {
+    "text": "N’appelez les pompiers qu’en cas de réelle urgence, afin que les lignes restent libres. La situation devrait se calmer vers minuit.",
+    "source": "cf648c8b"
+  },
+  "hoeren-b1-29/questions/0/explanation": {
+    "text": "[[über das ganze Land]] : toutes les régions sont concernées.",
+    "source": "bba29dd2"
+  },
+  "hoeren-b1-29/questions/1/explanation": {
+    "text": "[[holen Sie Gartenmöbel ins Haus]] : pour que le vent ne les emporte pas.",
+    "source": "1ea9faee"
+  },
+  "hoeren-b1-29/questions/2/explanation": {
+    "text": "[[Betreten Sie daher auf keinen Fall Keller oder Unterführungen]] : l’eau peut y entrer très vite.",
+    "source": "e01d7e6d"
+  },
+  "hoeren-b1-29/questions/3/explanation": {
+    "text": "[[Gegen Mitternacht soll sich die Lage beruhigen]] : [[soll]] indique ici une prévision.",
+    "source": "73f6921a"
+  },
+  "hoeren-b1-30/title": {
+    "text": "Débat : salle de sport ou forêt ?",
+    "source": "57b5b59d"
+  },
+  "hoeren-b1-30/lines/0/translation": {
+    "text": "Je suis Carla Moreno, coach dans une salle de sport. Mes clients ont entre quinze et quatre-vingt-dix ans.",
+    "source": "d1362212"
+  },
+  "hoeren-b1-30/lines/1/translation": {
+    "text": "Bonjour, Uwe Thiele. J’anime un groupe de course qui se retrouve par tous les temps dans la forêt municipale, et gratuitement.",
+    "source": "2425bcfa"
+  },
+  "hoeren-b1-30/lines/2/translation": {
+    "text": "L’avantage chez nous : quelqu’un veille à ce que les exercices soient bien faits. Seul, on prend vite de mauvaises habitudes.",
+    "source": "0b036949"
+  },
+  "hoeren-b1-30/lines/3/translation": {
+    "text": "Et pourtant, des milliers de gens paient chaque mois une salle où ils ne vont plus depuis janvier !",
+    "source": "b9a5f3a5"
+  },
+  "hoeren-b1-30/lines/4/translation": {
+    "text": "Cela me fait rire, car c’est vrai. C’est pourquoi, chez nous, on peut résilier chaque mois.",
+    "source": "5a691c73"
+  },
+  "hoeren-b1-30/lines/5/translation": {
+    "text": "Dans la nature, on respire l’air frais et on oublie le quotidien. Aucun tapis de course au monde n’y arrive.",
+    "source": "6d5acec8"
+  },
+  "hoeren-b1-30/lines/6/translation": {
+    "text": "Mais en hiver, quand il fait nuit à cinq heures, beaucoup de femmes n’osent pas aller seules en forêt.",
+    "source": "b42ab451"
+  },
+  "hoeren-b1-30/lines/7/translation": {
+    "text": "C’est justement pour ça que nous courons en groupe. Au fond, l’important, c’est de bouger, tout simplement.",
+    "source": "1e69a220"
+  },
+  "hoeren-b1-30/questions/0/explanation": {
+    "text": "[[dass man die Übungen richtig macht]] : Frau Moreno défend la salle.",
+    "source": "79e6fe47"
+  },
+  "hoeren-b1-30/questions/1/explanation": {
+    "text": "[[Da muss ich lachen, denn das stimmt]] : il le dit d’abord et elle l’approuve.",
+    "source": "159d36eb"
+  },
+  "hoeren-b1-30/questions/2/explanation": {
+    "text": "[[In der Natur atmet man frische Luft und vergisst den Alltag]] : Herr Thiele préfère la forêt.",
+    "source": "93f4f0ce"
+  },
+  "hoeren-b1-30/questions/3/explanation": {
+    "text": "[[trauen sich viele Frauen aber nicht allein in den Wald]] : [[sich trauen]], c’est oser.",
+    "source": "92a3aa8d"
+  },
+  "hoeren-b1-30/questions/4/explanation": {
+    "text": "[[wichtig ist am Ende doch nur, dass man sich überhaupt bewegt]] : c’est la conclusion de Herr Thiele.",
+    "source": "a57143d8"
+  },
+  "hoeren-b1-31/title": {
+    "text": "Une carte bancaire retrouvée",
+    "source": "3eb8d64e"
+  },
+  "hoeren-b1-31/lines/0/translation": {
+    "text": "Bonjour, Madame Aydin, ici la Sparbank, place du marché, je m’appelle Hoffmeister.",
+    "source": "629993a6"
+  },
+  "hoeren-b1-31/lines/1/translation": {
+    "text": "Ce matin, un client a trouvé votre carte dans le distributeur et nous l’a remise.",
+    "source": "c2fde2bb"
+  },
+  "hoeren-b1-31/lines/2/translation": {
+    "text": "Par sécurité, nous l’avons aussitôt bloquée. Aucun argent n’a été retiré, nous l’avons vérifié.",
+    "source": "96eeb5fe"
+  },
+  "hoeren-b1-31/lines/3/translation": {
+    "text": "Vous recevrez une nouvelle carte par courrier d’ici cinq jours ouvrés environ. Votre code reste le même.",
+    "source": "ff90e42f"
+  },
+  "hoeren-b1-31/lines/4/translation": {
+    "text": "Si vous avez besoin d’espèces avant, venez simplement au guichet avec votre pièce d’identité. Nous sommes ouverts jusqu’à seize heures trente.",
+    "source": "3d65ddea"
+  },
+  "hoeren-b1-31/questions/0/explanation": {
+    "text": "[[Ihre Karte im Automaten entdeckt]] : elle l’y avait oubliée, un autre client l’a trouvée.",
+    "source": "736c30cf"
+  },
+  "hoeren-b1-31/questions/1/explanation": {
+    "text": "[[Es ist kein Geld abgehoben worden]] : [[Geld abheben]], c’est retirer de l’argent.",
+    "source": "e7a05187"
+  },
+  "hoeren-b1-31/questions/2/explanation": {
+    "text": "[[Ihre Geheimzahl bleibt dieselbe]] : seule la carte est nouvelle.",
+    "source": "cbad3ef5"
+  },
+  "hoeren-b1-31/questions/3/explanation": {
+    "text": "[[kommen Sie einfach mit Ihrem Ausweis an den Schalter]] : l’ancienne carte est bloquée.",
+    "source": "b1b439f9"
+  },
+  "hoeren-b1-32/title": {
+    "text": "Visite des coulisses du zoo",
+    "source": "cd8e755f"
+  },
+  "hoeren-b1-32/lines/0/translation": {
+    "text": "Bonjour à tous ! Aujourd’hui, vous pouvez aller là où seuls les soigneurs travaillent d’habitude. Je m’appelle Wiebke et je m’occupe des manchots.",
+    "source": "04f66ee7"
+  },
+  "hoeren-b1-32/lines/1/translation": {
+    "text": "Ma journée commence à six heures dans la cuisine. Chaque animal a son propre régime, et les malades reçoivent leur médicament caché dans le poisson.",
+    "source": "b4d3df38"
+  },
+  "hoeren-b1-32/lines/2/translation": {
+    "text": "Beaucoup pensent que je câline des animaux toute la journée. En réalité, je nettoie environ cinq heures par jour !",
+    "source": "85cd9959"
+  },
+  "hoeren-b1-32/lines/3/translation": {
+    "text": "Les manchots sont d’ailleurs très fidèles. Notre couple Frieda et Oskar couve dans le même nid depuis onze ans.",
+    "source": "073933c4"
+  },
+  "hoeren-b1-32/lines/4/translation": {
+    "text": "Quand un petit n’est pas accepté par ses parents, nous l’élevons nous-mêmes. Mon réveil sonne alors aussi la nuit, toutes les trois heures.",
+    "source": "ea90e68b"
+  },
+  "hoeren-b1-32/lines/5/translation": {
+    "text": "Bon, enfilez maintenant les bottes en caoutchouc qui sont contre le mur. Et ne caressez pas les animaux : ils mordent plus vite qu’on ne le croit.",
+    "source": "60242541"
+  },
+  "hoeren-b1-32/questions/0/explanation": {
+    "text": "[[bekommen ihre Medizin im Fisch versteckt]] : [[versteckt]] veut dire caché : l’animal ne remarque rien.",
+    "source": "f67fc49e"
+  },
+  "hoeren-b1-32/questions/1/explanation": {
+    "text": "[[In Wirklichkeit putze ich etwa fünf Stunden täglich]] : les câlins, c’est seulement ce que les gens imaginent.",
+    "source": "1f91cf3b"
+  },
+  "hoeren-b1-32/questions/2/explanation": {
+    "text": "[[brütet seit elf Jahren im selben Nest]] : onze ans, c’est la durée de leur couple, pas leur âge.",
+    "source": "c98a33ba"
+  },
+  "hoeren-b1-32/questions/3/explanation": {
+    "text": "[[ziehen wir es selbst groß]] : [[großziehen]], c’est élever ; le petit mange toutes les trois heures.",
+    "source": "3f55fad1"
+  },
+  "hoeren-b1-32/questions/4/explanation": {
+    "text": "[[zieht bitte die Gummistiefel an]] : il ne faut pas caresser les animaux, ils mordent.",
+    "source": "41add7c1"
+  },
+  "hoeren-b1-33/title": {
+    "text": "En retard à l’entretien",
+    "source": "5750f520"
+  },
+  "hoeren-b1-33/lines/0/translation": {
+    "text": "Jakob ! Alors, tu as eu le poste à l’agence de voyages ?",
+    "source": "55d67980"
+  },
+  "hoeren-b1-33/lines/1/translation": {
+    "text": "Oh, ne m’en parle pas. Je suis arrivé avec vingt-cinq minutes de retard, parce que j’ai pris le mauvais bus.",
+    "source": "a441f550"
+  },
+  "hoeren-b1-33/lines/2/translation": {
+    "text": "Et ça pour une agence de voyages ! Tu as au moins appelé avant ?",
+    "source": "56cb1aa2"
+  },
+  "hoeren-b1-33/lines/3/translation": {
+    "text": "Ma batterie était vide. J’ai dû demander à un élève dans le bus de me prêter son téléphone.",
+    "source": "8c66e641"
+  },
+  "hoeren-b1-33/lines/4/translation": {
+    "text": "Et comment a réagi la patronne ?",
+    "source": "3a79cd62"
+  },
+  "hoeren-b1-33/lines/5/translation": {
+    "text": "Au début, elle était froide. Mais quand je lui ai raconté toute l’histoire, elle a dû rire. Ensuite, l’entretien s’est très bien passé.",
+    "source": "a05988d2"
+  },
+  "hoeren-b1-33/lines/6/translation": {
+    "text": "Tu vois ! Quand te donne-t-elle sa réponse ?",
+    "source": "477ff282"
+  },
+  "hoeren-b1-33/lines/7/translation": {
+    "text": "C’est déjà fait. Je peux faire trois jours d’essai la semaine prochaine. Et cette fois, je prends le vélo !",
+    "source": "5b9529b4"
+  },
+  "hoeren-b1-33/questions/0/explanation": {
+    "text": "[[weil ich in den falschen Bus gestiegen bin]] : le bus n’était pas en panne, c’était le mauvais bus.",
+    "source": "64d28ed9"
+  },
+  "hoeren-b1-33/questions/1/explanation": {
+    "text": "[[mir sein Telefon zu leihen]] : il a emprunté le téléphone d’un élève.",
+    "source": "681056c7"
+  },
+  "hoeren-b1-33/questions/2/explanation": {
+    "text": "[[musste sie lachen]] : alors qu’elle était froide au début.",
+    "source": "ccc1a109"
+  },
+  "hoeren-b1-33/questions/3/explanation": {
+    "text": "[[Schon passiert]] : il a déjà la réponse : trois jours d’essai.",
+    "source": "cb5b25e6"
+  },
+  "hoeren-b1-33/questions/4/explanation": {
+    "text": "[[dieses Mal nehme ich das Fahrrad]] : pour ne plus se tromper de bus.",
+    "source": "0e58da1a"
+  },
+  "hoeren-b1-34/title": {
+    "text": "Au salon professionnel",
+    "source": "4a4c3873"
+  },
+  "hoeren-b1-34/lines/0/translation": {
+    "text": "Chers visiteurs du salon « Maison et jardin », bienvenue au dernier jour de notre exposition.",
+    "source": "2723e9b0"
+  },
+  "hoeren-b1-34/lines/1/translation": {
+    "text": "À quatorze heures, la jardinière professionnelle Heike Sommer montre dans le hall trois comment tailler les arbres fruitiers.",
+    "source": "d2bfd5cb"
+  },
+  "hoeren-b1-34/lines/2/translation": {
+    "text": "En raison de la forte demande, la conférence sur les panneaux solaires a été déplacée dans la salle de congrès, au premier étage.",
+    "source": "b70d8430"
+  },
+  "hoeren-b1-34/lines/3/translation": {
+    "text": "À partir de seize heures, beaucoup d’exposants vendent leurs plantes à moitié prix pour ne pas avoir à les remporter.",
+    "source": "b88aa83e"
+  },
+  "hoeren-b1-34/lines/4/translation": {
+    "text": "Des bus gratuits pour la gare partent toutes les vingt minutes devant l’entrée ouest.",
+    "source": "454e733f"
+  },
+  "hoeren-b1-34/questions/0/explanation": {
+    "text": "[[zum letzten Tag unserer Ausstellung]] : le salon se termine aujourd’hui.",
+    "source": "2fa6e885"
+  },
+  "hoeren-b1-34/questions/1/explanation": {
+    "text": "[[wegen der großen Nachfrage]] : [[Nachfrage]] : beaucoup de gens veulent y assister.",
+    "source": "e5bc03bb"
+  },
+  "hoeren-b1-34/questions/2/explanation": {
+    "text": "[[ihre Pflanzen zum halben Preis]] : à partir de seize heures.",
+    "source": "28a9115c"
+  },
+  "hoeren-b1-34/questions/3/explanation": {
+    "text": "[[Kostenlose Busse zum Bahnhof]] : [[umsonst]] et [[kostenlos]] ont ici le même sens.",
+    "source": "cf7a6de0"
+  },
+  "hoeren-b1-35/title": {
+    "text": "Débat : aller seul à l’école",
+    "source": "e28a1cf2"
+  },
+  "hoeren-b1-35/lines/0/translation": {
+    "text": "Bonjour, je suis Ulla Kaiser et je travaille à la police, dans l’éducation routière. J’entraîne les élèves de CP au trajet de l’école.",
+    "source": "5c7ece58"
+  },
+  "hoeren-b1-35/lines/1/translation": {
+    "text": "Samir Benali. Ma fille a sept ans et je l’emmène chaque matin en voiture jusqu’au portail.",
+    "source": "c1045802"
+  },
+  "hoeren-b1-35/lines/2/translation": {
+    "text": "C’est justement là que naît le plus grand danger : des dizaines de voitures font demi-tour en même temps, avec des enfants au milieu.",
+    "source": "7d28b285"
+  },
+  "hoeren-b1-35/lines/3/translation": {
+    "text": "Le matin, c’est vraiment le chaos là-bas, je l’avoue. Mais sur notre chemin, il y a un carrefour sans feu.",
+    "source": "9944c9f9"
+  },
+  "hoeren-b1-35/lines/4/translation": {
+    "text": "Les enfants qui vont à pied sont plus éveillés en classe. Toutes les enseignantes nous le disent.",
+    "source": "8ba76e79"
+  },
+  "hoeren-b1-35/lines/5/translation": {
+    "text": "Dans la voiture, ma fille me parle de ses soucis. Ces dix minutes n’appartiennent qu’à nous deux et je veux les garder.",
+    "source": "ca15120b"
+  },
+  "hoeren-b1-35/lines/6/translation": {
+    "text": "Alors allez-y ensemble à pied ! Ou formez avec les voisins un groupe accompagné chaque jour par un autre adulte.",
+    "source": "e49f6155"
+  },
+  "hoeren-b1-35/lines/7/translation": {
+    "text": "Un tel groupe, pourquoi pas. Et à neuf ou dix ans, elle ira bien sûr sans aucun adulte.",
+    "source": "3b30ce50"
+  },
+  "hoeren-b1-35/questions/0/explanation": {
+    "text": "[[Morgens ist es dort tatsächlich chaotisch]] : Frau Kaiser y voit un danger et Herr Benali l’admet.",
+    "source": "3e6d9412"
+  },
+  "hoeren-b1-35/questions/1/explanation": {
+    "text": "[[Kinder, die zu Fuß gehen, sind im Unterricht wacher]] : Frau Kaiser cite les enseignantes.",
+    "source": "bc7ed794"
+  },
+  "hoeren-b1-35/questions/2/explanation": {
+    "text": "[[Meine Tochter erzählt mir im Auto von ihren Sorgen]] : Herr Benali aime ces minutes.",
+    "source": "19b44b2b"
+  },
+  "hoeren-b1-35/questions/3/explanation": {
+    "text": "[[bei der jeden Tag ein anderer Erwachsener mitläuft]] : c’est la proposition de Frau Kaiser.",
+    "source": "3ce3d4f1"
+  },
+  "hoeren-b1-35/questions/4/explanation": {
+    "text": "[[auf unserem Weg liegt eine Kreuzung ohne Ampel]] : Herr Benali craint ce carrefour pour sa fille.",
+    "source": "3a47fbc2"
+  },
+  "hoeren-b1-36/title": {
+    "text": "Sondage : qu’est-ce qui rend heureux ?",
+    "source": "d0552874"
+  },
+  "hoeren-b1-36/lines/0/translation": {
+    "text": "Qu’est-ce qui rend les gens heureux dans notre pays ? Radio Kompass a interrogé deux mille auditeurs.",
+    "source": "444ee856"
+  },
+  "hoeren-b1-36/lines/1/translation": {
+    "text": "En première place, on ne trouve pas l’argent, mais la santé, suivie des bons amis.",
+    "source": "f72bdcc3"
+  },
+  "hoeren-b1-36/lines/2/translation": {
+    "text": "Fait surprenant, les plus de soixante-dix ans se sentent plus satisfaits que les trentenaires.",
+    "source": "993e72d7"
+  },
+  "hoeren-b1-36/lines/3/translation": {
+    "text": "Les plus jeunes citent surtout le manque de temps : entre le travail et de jeunes enfants, il ne reste guère de minute tranquille.",
+    "source": "b6280a9b"
+  },
+  "hoeren-b1-36/lines/4/translation": {
+    "text": "Et vous ? Appelez-nous et racontez-nous votre plus beau moment de la semaine ! Nous nous réjouissons d’entendre vos histoires.",
+    "source": "2318c627"
+  },
+  "hoeren-b1-36/questions/0/explanation": {
+    "text": "[[nicht etwa Geld, sondern Gesundheit]] : les amis arrivent en deuxième.",
+    "source": "a001d069"
+  },
+  "hoeren-b1-36/questions/1/explanation": {
+    "text": "[[dass sich Menschen über siebzig zufriedener fühlen als Dreißigjährige]] : c’est le contraire.",
+    "source": "9d6a96c5"
+  },
+  "hoeren-b1-36/questions/2/explanation": {
+    "text": "[[nennen die Jüngeren vor allem Zeitdruck]] : à cause du travail et des enfants.",
+    "source": "43dee094"
+  },
+  "hoeren-b1-36/questions/3/explanation": {
+    "text": "[[erzählen Sie uns von Ihrem schönsten Moment]] : par téléphone : [[Rufen Sie uns an]].",
+    "source": "1f79cb7d"
+  },
+  "hoeren-b1-37/title": {
+    "text": "Conférence : ne plus craindre les examens",
+    "source": "8c2ebf5a"
+  },
+  "hoeren-b1-37/lines/0/translation": {
+    "text": "Bonjour et bienvenue ! Je m’appelle Philipp Arndt, je suis coach d’apprentissage et je vais vous avouer un secret : j’ai raté deux fois le bac.",
+    "source": "56f49498"
+  },
+  "hoeren-b1-37/lines/1/translation": {
+    "text": "Aujourd’hui, je sais pourquoi. Je commençais toujours trois jours avant et j’étudiais toute la nuit.",
+    "source": "c0e51547"
+  },
+  "hoeren-b1-37/lines/2/translation": {
+    "text": "Mieux vaut de petites doses : en étudiant trente minutes par jour pendant quatre semaines, on retient beaucoup plus.",
+    "source": "94f9dd7a"
+  },
+  "hoeren-b1-37/lines/3/translation": {
+    "text": "Dites la matière à voix haute ou expliquez-la à votre grand-mère. On n’a vraiment compris que ce qu’on peut expliquer.",
+    "source": "4db4f542"
+  },
+  "hoeren-b1-37/lines/4/translation": {
+    "text": "Et le jour même ? Un peu de nervosité est normal et fait même penser plus vite. Si votre cœur s’emballe, expirez lentement en comptant jusqu’à six.",
+    "source": "5601c751"
+  },
+  "hoeren-b1-37/lines/5/translation": {
+    "text": "Commencez par un exercice que vous maîtrisez, même s’il est à la dernière page. Cela donne confiance !",
+    "source": "80e20fb7"
+  },
+  "hoeren-b1-37/questions/0/explanation": {
+    "text": "[[Ich bin zweimal durchs Abitur gefallen]] : [[durchfallen]], c’est échouer.",
+    "source": "c83ce1e6"
+  },
+  "hoeren-b1-37/questions/1/explanation": {
+    "text": "[[täglich dreißig Minuten]] : de petites doses, pas une nuit entière.",
+    "source": "53be9712"
+  },
+  "hoeren-b1-37/questions/2/explanation": {
+    "text": "[[Nur was man erklären kann, hat man wirklich verstanden]] : expliquer, c’est se tester.",
+    "source": "12f07225"
+  },
+  "hoeren-b1-37/questions/3/explanation": {
+    "text": "[[macht sogar schneller im Denken]] : en cas d’excès, la respiration aide.",
+    "source": "3c3d594b"
+  },
+  "hoeren-b1-37/questions/4/explanation": {
+    "text": "[[Beginnt mit einer Aufgabe, die ihr sicher könnt]] : car cela donne confiance.",
+    "source": "fdb3f5ba"
+  },
+  "hoeren-b1-38/title": {
+    "text": "Du bruit la nuit",
+    "source": "fc83a18a"
+  },
+  "hoeren-b1-38/lines/0/translation": {
+    "text": "Bonjour, Monsieur Saidi. Excusez-moi de sonner si tôt, mais j’ai encore à peine dormi.",
+    "source": "83a1fa80"
+  },
+  "hoeren-b1-38/lines/1/translation": {
+    "text": "Bonjour, Madame Pohl. C’était à cause de nous ? J’en serais vraiment désolé.",
+    "source": "36ae1fb5"
+  },
+  "hoeren-b1-38/lines/2/translation": {
+    "text": "Après minuit, quelque chose ronronne chez vous pendant une heure environ. C’est le lave-linge ?",
+    "source": "761ebbd7"
+  },
+  "hoeren-b1-38/lines/3/translation": {
+    "text": "Non, le lave-vaisselle ! Je ne rentre qu’à onze heures du service du soir, puis nous mangeons et ensuite je le mets en marche.",
+    "source": "8d43095d"
+  },
+  "hoeren-b1-38/lines/4/translation": {
+    "text": "Ah bon ! Il est sans doute juste contre le mur de ma chambre.",
+    "source": "3058d331"
+  },
+  "hoeren-b1-38/lines/5/translation": {
+    "text": "Alors, à partir d’aujourd’hui, je ne le lancerai que le matin, quand les enfants seront à l’école. Cela vous va ?",
+    "source": "2141c0c4"
+  },
+  "hoeren-b1-38/lines/6/translation": {
+    "text": "Ce serait merveilleux. J’avais peur que vous vous fâchiez. Avec l’ancien locataire, ce n’étaient que des disputes.",
+    "source": "3582d853"
+  },
+  "hoeren-b1-38/lines/7/translation": {
+    "text": "Mais non ! Passez donc dimanche prendre un thé, ma femme prépare un gâteau aux dattes.",
+    "source": "30307adf"
+  },
+  "hoeren-b1-38/questions/0/explanation": {
+    "text": "[[Nein, die Spülmaschine]] : elle pensait au lave-linge ; c’est le lave-vaisselle.",
+    "source": "50f4b226"
+  },
+  "hoeren-b1-38/questions/1/explanation": {
+    "text": "[[Ich komme erst um elf von der Spätschicht]] : [[Spätschicht]] : le service du soir.",
+    "source": "d6a5c443"
+  },
+  "hoeren-b1-38/questions/2/explanation": {
+    "text": "[[Dann lasse ich sie ab heute erst am Morgen laufen]] : sa voisine ne l’entendra plus la nuit.",
+    "source": "cc3c3f7f"
+  },
+  "hoeren-b1-38/questions/3/explanation": {
+    "text": "[[Mit dem früheren Mieter gab es immer nur Streit]] : c’est pourquoi elle avait peur d’en parler.",
+    "source": "50b4f4b5"
+  },
+  "hoeren-b1-38/questions/4/explanation": {
+    "text": "[[Kommen Sie doch am Sonntag auf einen Tee herüber]] : une invitation pour dimanche.",
+    "source": "99cd88d5"
+  },
+  "hoeren-b1-39/title": {
+    "text": "Le cours à l’université populaire",
+    "source": "cff4c58c"
+  },
+  "hoeren-b1-39/lines/0/translation": {
+    "text": "Bonjour, ici Dagmar Fuchs, de l’université populaire. Vous vous êtes inscrite au cours « Couture pour débutants ».",
+    "source": "01642700"
+  },
+  "hoeren-b1-39/lines/1/translation": {
+    "text": "Malheureusement, nous n’avons que quatre participants et il en faut au moins sept pour que le cours ait lieu.",
+    "source": "92596a97"
+  },
+  "hoeren-b1-39/lines/2/translation": {
+    "text": "Si vous connaissez quelqu’un que cela tenterait, parlez-en autour de vous. À deux, il y a dix pour cent de réduction.",
+    "source": "d2bbc684"
+  },
+  "hoeren-b1-39/lines/3/translation": {
+    "text": "Nous déciderons lundi. Si le cours est annulé, vous serez bien sûr intégralement remboursée.",
+    "source": "5cca8c6e"
+  },
+  "hoeren-b1-39/lines/4/translation": {
+    "text": "Sinon, il reste une place dans le cours de tricot du mercredi. Contactez-nous si vous souhaitez changer !",
+    "source": "31b8e30c"
+  },
+  "hoeren-b1-39/questions/0/explanation": {
+    "text": "[[erst vier Teilnehmer, und wir brauchen mindestens sieben]] : il manque trois personnes.",
+    "source": "e9744861"
+  },
+  "hoeren-b1-39/questions/1/explanation": {
+    "text": "[[Für zwei Personen zusammen gibt es zehn Prozent Rabatt]] : [[Rabatt]] veut dire réduction.",
+    "source": "cd26aac9"
+  },
+  "hoeren-b1-39/questions/2/explanation": {
+    "text": "[[bekommen Sie Ihr Geld natürlich vollständig zurück]] : [[vollständig]] veut dire en totalité.",
+    "source": "702823ce"
+  },
+  "hoeren-b1-39/questions/3/explanation": {
+    "text": "[[im Strickkurs am Mittwoch noch ein Platz frei]] : il reste une place.",
+    "source": "e089ed28"
+  },
+  "hoeren-b1-40/title": {
+    "text": "Débat : acheter sur Internet",
+    "source": "7c24f471"
+  },
+  "hoeren-b1-40/lines/0/translation": {
+    "text": "Je suis Birgit Riedel, je possède un petit magasin de chaussures dans la vieille ville, que mon grand-père tenait déjà.",
+    "source": "27490cdb"
+  },
+  "hoeren-b1-40/lines/1/translation": {
+    "text": "Je m’appelle Diego Castro. J’habite un village et le grand magasin le plus proche est à quarante kilomètres. Je commande donc presque tout en ligne.",
+    "source": "7f8e7ebf"
+  },
+  "hoeren-b1-40/lines/2/translation": {
+    "text": "Des gens viennent, essaient dix paires, se font conseiller et les achètent ensuite sur Internet. Cela m’énerve.",
+    "source": "54b7c408"
+  },
+  "hoeren-b1-40/lines/3/translation": {
+    "text": "Moi non plus, je ne trouve pas ça correct. Qui veut des conseils devrait les payer en achetant en magasin.",
+    "source": "3afe4e0a"
+  },
+  "hoeren-b1-40/lines/4/translation": {
+    "text": "De plus, près de la moitié des vêtements commandés sont renvoyés. Imaginez ce que cela signifie pour l’environnement.",
+    "source": "3a30a243"
+  },
+  "hoeren-b1-40/lines/5/translation": {
+    "text": "En revanche, chez moi, une seule camionnette vient pour tout le village, au lieu de vingt voitures qui vont en ville.",
+    "source": "de6fecae"
+  },
+  "hoeren-b1-40/lines/6/translation": {
+    "text": "Mais si les petits magasins ferment, le centre-ville devient vide et triste. On ne s’en rend compte que trop tard.",
+    "source": "8940743a"
+  },
+  "hoeren-b1-40/lines/7/translation": {
+    "text": "Vous devriez peut-être ouvrir vous-même une boutique en ligne. Chez vous, je commanderais tout de suite si vous me conseillez au téléphone !",
+    "source": "fbf217e6"
+  },
+  "hoeren-b1-40/questions/0/explanation": {
+    "text": "[[So etwas finde ich auch nicht anständig]] : elle s’en plaint, et il est d’accord.",
+    "source": "a6e5e4f1"
+  },
+  "hoeren-b1-40/questions/1/explanation": {
+    "text": "[[wird die Innenstadt aber leer und traurig]] : Frau Riedel craint pour le centre-ville.",
+    "source": "61d163a1"
+  },
+  "hoeren-b1-40/questions/2/explanation": {
+    "text": "[[statt dass zwanzig Autos in die Stadt fahren]] : une seule camionnette suffit pour le village.",
+    "source": "0a522334"
+  },
+  "hoeren-b1-40/questions/3/explanation": {
+    "text": "[[fast die Hälfte der bestellten Kleidung zurückgeschickt]] : Frau Riedel pense à l’environnement.",
+    "source": "ce317692"
+  },
+  "hoeren-b1-40/questions/4/explanation": {
+    "text": "[[Vielleicht sollten Sie selbst einen Onlineshop eröffnen]] : c’est le conseil de Herr Castro.",
+    "source": "3b379d54"
+  },
+  "hoeren-b1-41/title": {
+    "text": "À bord du ferry",
+    "source": "27c2efa8"
+  },
+  "hoeren-b1-41/lines/0/translation": {
+    "text": "Bonsoir, chers passagers, ici votre commandante. Nous venons de quitter le port et arriverons à Trelleborg demain vers six heures.",
+    "source": "33df18ac"
+  },
+  "hoeren-b1-41/lines/1/translation": {
+    "text": "Le vent va forcir pendant la nuit. Si vous avez facilement le mal de mer, des comprimés gratuits sont à la réception.",
+    "source": "ec74ad40"
+  },
+  "hoeren-b1-41/lines/2/translation": {
+    "text": "Le pont des voitures est fermé pendant la traversée. Allez donc chercher dans les dix prochaines minutes tout ce qu’il vous faut pour la nuit.",
+    "source": "d01fb780"
+  },
+  "hoeren-b1-41/lines/3/translation": {
+    "text": "Le restaurant du pont sept est ouvert jusqu’à vingt-trois heures, le petit-déjeuner est servi dès cinq heures.",
+    "source": "0e96183b"
+  },
+  "hoeren-b1-41/lines/4/translation": {
+    "text": "Nous vous réveillerons par une annonce une demi-heure avant l’arrivée. Bonne nuit !",
+    "source": "a62e47a0"
+  },
+  "hoeren-b1-41/questions/0/explanation": {
+    "text": "[[In der Nacht nimmt der Wind zu]] : [[zunehmen]] veut dire augmenter.",
+    "source": "351c3cec"
+  },
+  "hoeren-b1-41/questions/1/explanation": {
+    "text": "[[Das Autodeck ist während der Fahrt geschlossen]] : ils n’ont que dix minutes pour prendre leurs affaires.",
+    "source": "c2cb4335"
+  },
+  "hoeren-b1-41/questions/2/explanation": {
+    "text": "[[Frühstück gibt es ab fünf]] : l’arrivée est vers six heures.",
+    "source": "2f5963a1"
+  },
+  "hoeren-b1-41/questions/3/explanation": {
+    "text": "[[wecken wir Sie mit einer Durchsage]] : une demi-heure avant l’arrivée.",
+    "source": "55b0182e"
+  },
+  "hoeren-b1-42/title": {
+    "text": "Le premier jour dans l’entreprise",
+    "source": "eedcbca9"
+  },
+  "hoeren-b1-42/lines/0/translation": {
+    "text": "Bienvenue chez Möbel Hansen ! C’est le premier jour de travail pour vous tous, et je vais vous expliquer l’essentiel.",
+    "source": "4072d29f"
+  },
+  "hoeren-b1-42/lines/1/translation": {
+    "text": "D’abord, chacun reçoit son badge. Il ouvre les portes et sert aussi à payer à la cantine. L’argent liquide n’y est pas accepté.",
+    "source": "d4a7cdff"
+  },
+  "hoeren-b1-42/lines/2/translation": {
+    "text": "Vous pouvez travailler entre six et vingt heures, quand vous voulez. Mais de dix à quinze heures, tout le monde doit être là.",
+    "source": "e764b0f7"
+  },
+  "hoeren-b1-42/lines/3/translation": {
+    "text": "En cas de maladie, appelez avant neuf heures. Nous n’avons besoin d’un certificat médical qu’à partir du troisième jour.",
+    "source": "15d3058e"
+  },
+  "hoeren-b1-42/lines/4/translation": {
+    "text": "Chacun de vous sera accompagné pendant trois mois par un collègue expérimenté. Demandez-lui tout, il n’y a pas de questions bêtes.",
+    "source": "a0083406"
+  },
+  "hoeren-b1-42/lines/5/translation": {
+    "text": "Pour finir, une bonne nouvelle : vous avez trente pour cent de réduction sur nos meubles. Et maintenant, je vous montre l’atelier.",
+    "source": "4d4d99ea"
+  },
+  "hoeren-b1-42/questions/0/explanation": {
+    "text": "[[Damit öffnen Sie die Türen und bezahlen auch in der Kantine]] : [[damit]] renvoie au badge.",
+    "source": "fd3ed39c"
+  },
+  "hoeren-b1-42/questions/1/explanation": {
+    "text": "[[Von zehn bis fünfzehn Uhr müssen aber alle da sein]] : en dehors de cela, chacun choisit ses heures.",
+    "source": "ebf2fd44"
+  },
+  "hoeren-b1-42/questions/2/explanation": {
+    "text": "[[erst ab dem dritten Tag]] : le premier jour, un appel suffit.",
+    "source": "18e450ae"
+  },
+  "hoeren-b1-42/questions/3/explanation": {
+    "text": "[[einen erfahrenen Kollegen an die Seite]] : pendant trois mois entiers.",
+    "source": "ea1ee28e"
+  },
+  "hoeren-b1-42/questions/4/explanation": {
+    "text": "[[dreißig Prozent günstiger]] : une réduction pour le personnel.",
+    "source": "deb8dcba"
+  },
+  "hoeren-b1-43/title": {
+    "text": "Un camping mouvementé",
+    "source": "9032e93b"
+  },
+  "hoeren-b1-43/lines/0/translation": {
+    "text": "Sabrina, te revoilà ! Comment étaient ces vacances au camping, au bord de la Baltique ?",
+    "source": "3cd690b9"
+  },
+  "hoeren-b1-43/lines/1/translation": {
+    "text": "La première nuit a été une catastrophe. J’avais oublié les piquets de la tente à la maison !",
+    "source": "99c70509"
+  },
+  "hoeren-b1-43/lines/2/translation": {
+    "text": "Non ! Et qu’est-ce que vous avez fait ?",
+    "source": "9de67b70"
+  },
+  "hoeren-b1-43/lines/3/translation": {
+    "text": "Nous avons dormi à quatre dans la voiture. Le lendemain matin, une famille danoise nous a prêté sa tente de rechange.",
+    "source": "70212af1"
+  },
+  "hoeren-b1-43/lines/4/translation": {
+    "text": "C’est vraiment gentil. Vous avez au moins eu beau temps ensuite ?",
+    "source": "0977f3e1"
+  },
+  "hoeren-b1-43/lines/5/translation": {
+    "text": "Franchement, il a plu cinq jours sur sept. Mais les enfants ont adoré, ils sautaient pieds nus dans les flaques.",
+    "source": "f9c6c8e6"
+  },
+  "hoeren-b1-43/lines/6/translation": {
+    "text": "Alors, finalement, ce n’étaient pas de mauvaises vacances ?",
+    "source": "d4dad902"
+  },
+  "hoeren-b1-43/lines/7/translation": {
+    "text": "Au contraire ! Nous avons joué aux cartes chaque soir avec les Danois. L’été prochain, nous irons les voir à Aarhus, mais à l’hôtel.",
+    "source": "2232b511"
+  },
+  "hoeren-b1-43/questions/0/explanation": {
+    "text": "[[die Stangen für das Zelt vergessen]] : sans piquets, la tente ne tient pas.",
+    "source": "791452fb"
+  },
+  "hoeren-b1-43/questions/1/explanation": {
+    "text": "[[Wir haben zu viert im Auto geschlafen]] : la famille danoise les a aidés le lendemain.",
+    "source": "347cdee6"
+  },
+  "hoeren-b1-43/questions/2/explanation": {
+    "text": "[[hat es fünf von sieben Tagen geregnet]] : cinq jours sur sept, c’est la plupart.",
+    "source": "50431c9c"
+  },
+  "hoeren-b1-43/questions/3/explanation": {
+    "text": "[[die Kinder fanden das herrlich]] : ils sautaient dans les flaques.",
+    "source": "b4e13098"
+  },
+  "hoeren-b1-43/questions/4/explanation": {
+    "text": "[[dann allerdings im Hotel]] : elle ira voir ses amis, mais sans tente.",
+    "source": "cac133cf"
+  },
+  "hoeren-b1-44/title": {
+    "text": "Le livre de la semaine",
+    "source": "f6a84bb4"
+  },
+  "hoeren-b1-44/lines/0/translation": {
+    "text": "Notre livre de la semaine s’intitule « La maison sans horloges » et il est de la jeune autrice Mina Falkner.",
+    "source": "d7634d10"
+  },
+  "hoeren-b1-44/lines/1/translation": {
+    "text": "C’est l’histoire d’un horloger à la retraite qui décide un jour de ne plus jamais se soucier de l’heure.",
+    "source": "1cd64df2"
+  },
+  "hoeren-b1-44/lines/2/translation": {
+    "text": "Ce qui commence comme une comédie devient une histoire grave sur la solitude et l’amitié.",
+    "source": "9e1a77cf"
+  },
+  "hoeren-b1-44/lines/3/translation": {
+    "text": "Bien que le livre compte plus de quatre cents pages, notre rédactrice n’a pas pu le lâcher.",
+    "source": "3d17fe0f"
+  },
+  "hoeren-b1-44/lines/4/translation": {
+    "text": "Seule la fin l’a un peu déçue. Le douze mai, l’autrice lira elle-même à la maison de la littérature ; billets en vente sur place le soir.",
+    "source": "0ac689b5"
+  },
+  "hoeren-b1-44/questions/0/explanation": {
+    "text": "[[von einem pensionierten Uhrmacher]] : [[pensioniert]] veut dire à la retraite.",
+    "source": "9c649c09"
+  },
+  "hoeren-b1-44/questions/1/explanation": {
+    "text": "[[wird zu einer ernsten Geschichte]] : seul le début est drôle.",
+    "source": "6aad6d67"
+  },
+  "hoeren-b1-44/questions/2/explanation": {
+    "text": "[[konnte unsere Redakteurin es nicht mehr aus der Hand legen]] : elle l’a lu sans s’arrêter ; c’est la fin qui l’a déçue.",
+    "source": "ebce69ba"
+  },
+  "hoeren-b1-44/questions/3/explanation": {
+    "text": "[[Am zwölften Mai liest die Autorin selbst im Literaturhaus]] : une soirée lecture avec elle.",
+    "source": "dedb129f"
+  },
+  "hoeren-b1-45/title": {
+    "text": "Débat : le journal papier ?",
+    "source": "da4ba773"
+  },
+  "hoeren-b1-45/lines/0/translation": {
+    "text": "Bonsoir. Je m’appelle Gerda Hartwig, j’ai été libraire pendant quarante ans et, sans mon journal du matin, rien ne va.",
+    "source": "24111f7a"
+  },
+  "hoeren-b1-45/lines/1/translation": {
+    "text": "Salut, je suis Emre Celik, étudiant en journalisme. La dernière fois que j’ai tenu un journal imprimé, c’était chez le dentiste.",
+    "source": "ea37ec0c"
+  },
+  "hoeren-b1-45/lines/2/translation": {
+    "text": "Sur papier, je lis aussi des articles que je n’ai pas cherchés. J’apprends ainsi chaque jour quelque chose d’inattendu.",
+    "source": "ae8e81bd"
+  },
+  "hoeren-b1-45/lines/3/translation": {
+    "text": "Il y a du vrai là-dedans. Internet ne me montre que ce qui m’intéresse déjà. C’est un vrai problème.",
+    "source": "90b502cf"
+  },
+  "hoeren-b1-45/lines/4/translation": {
+    "text": "De plus, je retiens mieux un texte quand je ne le lis pas sur un écran lumineux.",
+    "source": "0ba0fba2"
+  },
+  "hoeren-b1-45/lines/5/translation": {
+    "text": "En revanche, votre journal est déjà vieux quand il arrive dans la boîte aux lettres. Moi, je sais à la minute même ce qui se passe dans le monde.",
+    "source": "afb89400"
+  },
+  "hoeren-b1-45/lines/6/translation": {
+    "text": "Mais rapide ne veut pas dire exact ! Sur Internet, on affirme beaucoup de choses que personne n’a vérifiées.",
+    "source": "ff675a08"
+  },
+  "hoeren-b1-45/lines/7/translation": {
+    "text": "C’est pourquoi je paie chaque mois un site d’information sérieux. Le bon journalisme coûte de l’argent, sur papier comme en ligne.",
+    "source": "7644f6c3"
+  },
+  "hoeren-b1-45/questions/0/explanation": {
+    "text": "[[So erfahre ich jeden Tag etwas Unerwartetes]] : elle le dit et il approuve : [[Da ist etwas dran]].",
+    "source": "49ad4baa"
+  },
+  "hoeren-b1-45/questions/1/explanation": {
+    "text": "[[Ich weiß in derselben Minute, was in der Welt passiert]] : Herr Celik compare avec le journal, qui arrive plus tard.",
+    "source": "9db96be0"
+  },
+  "hoeren-b1-45/questions/2/explanation": {
+    "text": "[[kann ich den Text besser behalten]] : [[behalten]] signifie ici retenir.",
+    "source": "45da8dab"
+  },
+  "hoeren-b1-45/questions/3/explanation": {
+    "text": "[[Guter Journalismus kostet Geld]] : Herr Celik paie chaque mois.",
+    "source": "95869993"
+  },
+  "hoeren-b1-45/questions/4/explanation": {
+    "text": "[[was niemand geprüft hat]] : Frau Hartwig ne fait pas confiance à tout ce qui est en ligne.",
+    "source": "dae07b08"
+  },
+  "hoeren-b1-46/title": {
+    "text": "Message du vétérinaire",
+    "source": "76ceeae9"
+  },
+  "hoeren-b1-46/lines/0/translation": {
+    "text": "Bonjour, Madame Trabelsi, ici le docteur Engel, de la clinique vétérinaire. Votre chat Simba a bien supporté l’opération.",
+    "source": "a30e0def"
+  },
+  "hoeren-b1-46/lines/1/translation": {
+    "text": "Nous avons retiré un petit bouton de son estomac. Pas étonnant qu’il ne voulait plus manger !",
+    "source": "ee5e3207"
+  },
+  "hoeren-b1-46/lines/2/translation": {
+    "text": "Il dort encore et reste en observation chez nous jusqu’à demain. Vous pourrez venir le chercher dès onze heures.",
+    "source": "f157feed"
+  },
+  "hoeren-b1-46/lines/3/translation": {
+    "text": "Ensuite, ne lui donnez que de la nourriture molle pendant une semaine et ne le laissez pas sortir.",
+    "source": "e349ff9b"
+  },
+  "hoeren-b1-46/lines/4/translation": {
+    "text": "S’il vomit, appelez aussitôt, même la nuit. Je vous ai gardé le bouton !",
+    "source": "20992206"
+  },
+  "hoeren-b1-46/questions/0/explanation": {
+    "text": "[[hat die Operation gut überstanden]] : [[überstehen]], c’est surmonter une épreuve.",
+    "source": "7a50876c"
+  },
+  "hoeren-b1-46/questions/1/explanation": {
+    "text": "[[einen kleinen Knopf aus seinem Magen geholt]] : il avait avalé un bouton.",
+    "source": "08de5243"
+  },
+  "hoeren-b1-46/questions/2/explanation": {
+    "text": "[[bleibt zur Beobachtung bis morgen bei uns]] : demain, à partir de onze heures.",
+    "source": "25dcf7af"
+  },
+  "hoeren-b1-46/questions/3/explanation": {
+    "text": "[[lassen Sie ihn bitte nicht nach draußen]] : et seulement de la nourriture molle.",
+    "source": "9a7d071e"
+  },
+  "hoeren-b1-47/title": {
+    "text": "Visite du vieux château fort",
+    "source": "ea446751"
+  },
+  "hoeren-b1-47/lines/0/translation": {
+    "text": "Bienvenue au château de Falkenstein ! Avant d’entrer, regardez la tour. Vous remarquez quelque chose ? Exactement, elle penche !",
+    "source": "9c1fbf35"
+  },
+  "hoeren-b1-47/lines/1/translation": {
+    "text": "C’est la faute d’un tremblement de terre de 1348. Depuis, la tour n’a pourtant plus bougé d’un centimètre.",
+    "source": "a1d8044e"
+  },
+  "hoeren-b1-47/lines/2/translation": {
+    "text": "Dans la grande salle, on ne faisait pas que la fête, on y dormait aussi. Quarante personnes étaient couchées côte à côte sur de la paille, car il n’y avait de feu qu’ici.",
+    "source": "1445756d"
+  },
+  "hoeren-b1-47/lines/3/translation": {
+    "text": "Là-bas, c’est la cuisine. Les épices étaient si précieuses que la châtelaine en gardait toujours la clé sur elle.",
+    "source": "1876a702"
+  },
+  "hoeren-b1-47/lines/4/translation": {
+    "text": "On raconte que, certaines nuits, un cheval blanc traverse la cour. En vingt ans, je ne l’ai malheureusement jamais vu.",
+    "source": "8b8d6a9c"
+  },
+  "hoeren-b1-47/lines/5/translation": {
+    "text": "À la boutique, vous pouvez d’ailleurs acheter de la confiture préparée selon une recette de 1780. L’argent sert à réparer le toit.",
+    "source": "296229b2"
+  },
+  "hoeren-b1-47/questions/0/explanation": {
+    "text": "[[Schuld daran ist ein Erdbeben]] : [[schuld an]], c’est être la cause de quelque chose de mauvais.",
+    "source": "86c43265"
+  },
+  "hoeren-b1-47/questions/1/explanation": {
+    "text": "[[denn nur hier brannte ein Feuer]] : les autres pièces étaient froides.",
+    "source": "fefa1e16"
+  },
+  "hoeren-b1-47/questions/2/explanation": {
+    "text": "[[Gewürze waren so kostbar]] : [[kostbar]] et [[wertvoll]] veulent dire précieux.",
+    "source": "1f7b8323"
+  },
+  "hoeren-b1-47/questions/3/explanation": {
+    "text": "[[Es heißt, dass in manchen Nächten ein weißes Pferd über den Hof läuft]] : [[Es heißt]] signifie ici : on raconte. Lui ne l’a jamais vu.",
+    "source": "43dfd372"
+  },
+  "hoeren-b1-47/questions/4/explanation": {
+    "text": "[[Mit dem Geld wird das Dach repariert]] : c’est l’argent de la confiture.",
+    "source": "0634e2e4"
+  },
+  "hoeren-b1-48/title": {
+    "text": "Le bon cours de langue",
+    "source": "1961b2bf"
+  },
+  "hoeren-b1-48/lines/0/translation": {
+    "text": "Yasmin, ton allemand est devenu incroyablement bon ! Comment as-tu fait ?",
+    "source": "11370eab"
+  },
+  "hoeren-b1-48/lines/1/translation": {
+    "text": "Merci ! Le cours du soir m’a moins apporté que je ne pensais. Ce qui m’a vraiment aidée, c’est la chorale.",
+    "source": "1818c411"
+  },
+  "hoeren-b1-48/lines/2/translation": {
+    "text": "La chorale ? On apprend une langue en chantant ?",
+    "source": "ba63ade7"
+  },
+  "hoeren-b1-48/lines/3/translation": {
+    "text": "Et comment ! On répète chaque phrase vingt fois et ensuite, on s’assoit ensemble pour bavarder. Là, personne ne me parle lentement.",
+    "source": "bd8e0239"
+  },
+  "hoeren-b1-48/lines/4/translation": {
+    "text": "Je devrais peut-être essayer avec l’espagnol. Dans mon cours, on ne parle que de grammaire.",
+    "source": "6e10b069"
+  },
+  "hoeren-b1-48/lines/5/translation": {
+    "text": "Mais sans grammaire du tout, ça ne marche pas non plus. Chaque dimanche, je prenais une règle et j’écrivais mes propres phrases.",
+    "source": "46c14494"
+  },
+  "hoeren-b1-48/lines/6/translation": {
+    "text": "Je ne suis malheureusement pas aussi discipliné. Mais il y a un groupe de danse espagnole dans notre rue !",
+    "source": "60ecf891"
+  },
+  "hoeren-b1-48/lines/7/translation": {
+    "text": "Eh bien voilà ! Vas-y, même si tu ne sais pas danser. Tu devras parler d’autant plus !",
+    "source": "fd0965c3"
+  },
+  "hoeren-b1-48/questions/0/explanation": {
+    "text": "[[Wirklich geholfen hat mir der Chor]] : le cours l’a moins aidée que prévu.",
+    "source": "34cdc281"
+  },
+  "hoeren-b1-48/questions/1/explanation": {
+    "text": "[[Da spricht niemand langsam mit mir]] : ils parlent à leur vitesse habituelle.",
+    "source": "7763b883"
+  },
+  "hoeren-b1-48/questions/2/explanation": {
+    "text": "[[In meinem Kurs reden wir nur über Grammatik]] : et cela ne lui suffit pas.",
+    "source": "257cac47"
+  },
+  "hoeren-b1-48/questions/3/explanation": {
+    "text": "[[Ich habe mir jeden Sonntag eine Regel vorgenommen]] : elle écrivait des phrases sur chaque règle.",
+    "source": "1f1fd3a4"
+  },
+  "hoeren-b1-48/questions/4/explanation": {
+    "text": "[[es gibt in unserer Straße eine spanische Tanzgruppe]] : dans la rue où il habite.",
+    "source": "ad5b7f8d"
+  },
+  "hoeren-b1-49/title": {
+    "text": "Peu avant l’atterrissage",
+    "source": "8da5cc5c"
+  },
+  "hoeren-b1-49/lines/0/translation": {
+    "text": "Mesdames et messieurs, nous avons entamé notre descente vers Munich. Veuillez attacher vos ceintures et relever les tablettes.",
+    "source": "acae1f31"
+  },
+  "hoeren-b1-49/lines/1/translation": {
+    "text": "Grâce à un fort vent arrière, nous atterrirons vingt minutes plus tôt que prévu.",
+    "source": "0bec96cc"
+  },
+  "hoeren-b1-49/lines/2/translation": {
+    "text": "Il se peut toutefois que notre place de stationnement soit encore occupée. Restez alors assis jusqu’à l’extinction des signaux.",
+    "source": "661f427d"
+  },
+  "hoeren-b1-49/lines/3/translation": {
+    "text": "À Munich, il fait moins trois et il neige légèrement. J’espère que votre manteau n’est pas dans la valise !",
+    "source": "f6504a3b"
+  },
+  "hoeren-b1-49/lines/4/translation": {
+    "text": "Les passagers en correspondance pour Oslo seront pris en charge par un bus au pied de l’avion.",
+    "source": "d1857df9"
+  },
+  "hoeren-b1-49/questions/0/explanation": {
+    "text": "[[zwanzig Minuten früher als geplant]] : le vent les a aidés.",
+    "source": "2ddf1153"
+  },
+  "hoeren-b1-49/questions/1/explanation": {
+    "text": "[[dass unser Parkplatz noch besetzt ist]] : car ils arrivent en avance.",
+    "source": "2f981ab6"
+  },
+  "hoeren-b1-49/questions/2/explanation": {
+    "text": "[[minus drei Grad, und es schneit leicht]] : la température est négative.",
+    "source": "8a7b93ba"
+  },
+  "hoeren-b1-49/questions/3/explanation": {
+    "text": "[[werden direkt am Flugzeug von einem Bus abgeholt]] : pour attraper le vol suivant.",
+    "source": "ed510b6e"
+  },
+  "hoeren-b1-50/title": {
+    "text": "Débat : les pères en congé parental",
+    "source": "b1cd9f97"
+  },
+  "hoeren-b1-50/lines/0/translation": {
+    "text": "Je m’appelle Anja Voss, je dirige une menuiserie de onze salariés. Quand mon meilleur employé a demandé sept mois de congé parental, j’ai d’abord été choquée.",
+    "source": "722ed344"
+  },
+  "hoeren-b1-50/lines/1/translation": {
+    "text": "Et moi, Can Demir, infirmier. Après la naissance de nos jumeaux, je suis resté un an à la maison et ma femme est allée travailler.",
+    "source": "a2fb728c"
+  },
+  "hoeren-b1-50/lines/2/translation": {
+    "text": "Pour une petite entreprise, c’est une vraie charge. On trouve difficilement un remplaçant pour quelques mois seulement.",
+    "source": "0f724610"
+  },
+  "hoeren-b1-50/lines/3/translation": {
+    "text": "Mais avec les mères, on a toujours eu ce problème, et on a trouvé une solution à chaque fois.",
+    "source": "e2692af4"
+  },
+  "hoeren-b1-50/lines/4/translation": {
+    "text": "C’est vrai, j’ai changé d’avis là-dessus. Mon employé est d’ailleurs revenu bien plus motivé. On n’oublie pas ça à son patron.",
+    "source": "632d4c35"
+  },
+  "hoeren-b1-50/lines/5/translation": {
+    "text": "Ce n’est qu’à la maison que j’ai compris combien le ménage est fatigant. Depuis, ma femme et moi partageons tout équitablement.",
+    "source": "6f16ca31"
+  },
+  "hoeren-b1-50/lines/6/translation": {
+    "text": "Financièrement, c’est toutefois difficile pour beaucoup de couples, car l’État ne compense qu’une partie du salaire.",
+    "source": "22cf9ddf"
+  },
+  "hoeren-b1-50/lines/7/translation": {
+    "text": "Nous aussi, nous avons dû économiser, c’était dur. Mais je n’aurais manqué les premiers pas de mes enfants pour rien au monde.",
+    "source": "f06583d6"
+  },
+  "hoeren-b1-50/questions/0/explanation": {
+    "text": "[[Wir mussten auch sparen]] : elle dit que l’État ne compense pas tout, et lui l’a vécu.",
+    "source": "8dbe0a4c"
+  },
+  "hoeren-b1-50/questions/1/explanation": {
+    "text": "[[Man findet kaum jemanden, der nur für ein paar Monate einspringt]] : Frau Voss parle en tant que patronne.",
+    "source": "a1af7f67"
+  },
+  "hoeren-b1-50/questions/2/explanation": {
+    "text": "[[Ich habe erst zu Hause begriffen, wie anstrengend Hausarbeit ist]] : Herr Demir est resté un an à la maison.",
+    "source": "826e34ce"
+  },
+  "hoeren-b1-50/questions/3/explanation": {
+    "text": "[[kam übrigens viel motivierter zurück]] : Frau Voss parle de son employé.",
+    "source": "9cc5311a"
+  },
+  "hoeren-b1-50/questions/4/explanation": {
+    "text": "[[Bei Müttern hat man dieses Problem aber schon immer gehabt]] : c’est la réponse de Herr Demir à son objection.",
+    "source": "27a1ae1e"
+  },
+  "hoeren-b1-51/title": {
+    "text": "Le jeu du matin",
+    "source": "7f626124"
+  },
+  "hoeren-b1-51/lines/0/translation": {
+    "text": "Dix heures douze, c’est de nouveau l’heure de notre jeu ! À gagner aujourd’hui : un week-end pour deux en Forêt-Noire.",
+    "source": "fd9ae9fe"
+  },
+  "hoeren-b1-51/lines/1/translation": {
+    "text": "On cherche un animal. Il dort jusqu’à vingt heures par jour, ne mange que des feuilles et ne boit presque jamais.",
+    "source": "4133e64f"
+  },
+  "hoeren-b1-51/lines/2/translation": {
+    "text": "Un petit indice : beaucoup l’appellent un ours, alors que ce n’en est pas un.",
+    "source": "ca36e09b"
+  },
+  "hoeren-b1-51/lines/3/translation": {
+    "text": "N’appelez pas, les lignes sont en panne ! Envoyez-nous votre réponse par e-mail avant onze heures.",
+    "source": "e02abc0c"
+  },
+  "hoeren-b1-51/lines/4/translation": {
+    "text": "Le gagnant sera tiré au sort parmi toutes les bonnes réponses. Le personnel de la station et leurs familles ne peuvent malheureusement pas jouer.",
+    "source": "1f42bd49"
+  },
+  "hoeren-b1-51/questions/0/explanation": {
+    "text": "[[ein Wochenende für zwei Personen im Schwarzwald]] : un court voyage pour deux.",
+    "source": "718bb1e2"
+  },
+  "hoeren-b1-51/questions/1/explanation": {
+    "text": "[[obwohl es gar keiner ist]] : le nom que les gens utilisent est inexact.",
+    "source": "aab98a72"
+  },
+  "hoeren-b1-51/questions/2/explanation": {
+    "text": "[[Schicken Sie uns Ihre Antwort bitte bis elf Uhr per Mail]] : les lignes téléphoniques ne marchent pas.",
+    "source": "5403a363"
+  },
+  "hoeren-b1-51/questions/3/explanation": {
+    "text": "[[dürfen leider nicht mitspielen]] : le personnel et leurs familles sont exclus.",
+    "source": "ac13fb91"
+  },
+  "hoeren-b1-52/title": {
+    "text": "Conférence : économiser l’électricité à la maison",
+    "source": "8f635af7"
+  },
+  "hoeren-b1-52/lines/0/translation": {
+    "text": "Bonsoir ! Je suis conseiller en énergie et je m’appelle Matthias Kern. Je visite environ trois cents foyers par an et je trouve partout les mêmes erreurs.",
+    "source": "e801288a"
+  },
+  "hoeren-b1-52/lines/1/translation": {
+    "text": "Le plus gros consommateur est souvent le vieux réfrigérateur de la cave, qui ne contient que trois bouteilles de limonade. Débranchez-le !",
+    "source": "f325399f"
+  },
+  "hoeren-b1-52/lines/2/translation": {
+    "text": "Beaucoup d’appareils consomment même quand ils semblent éteints. Une multiprise à interrupteur coûte huit euros et en fait économiser quatre-vingts par an.",
+    "source": "c99d4383"
+  },
+  "hoeren-b1-52/lines/3/translation": {
+    "text": "Lavez à trente degrés au lieu de soixante. Avec les lessives modernes, le linge est tout aussi propre.",
+    "source": "991d8527"
+  },
+  "hoeren-b1-52/lines/4/translation": {
+    "text": "En cuisine, une astuce simple : mettez le couvercle ! Sans couvercle, vous consommez trois fois plus.",
+    "source": "a863e9c4"
+  },
+  "hoeren-b1-52/lines/5/translation": {
+    "text": "En revanche, acheter un nouveau lave-linge n’en vaut généralement pas la peine tant que l’ancien marche. Faites bien le calcul !",
+    "source": "b842265c"
+  },
+  "hoeren-b1-52/questions/0/explanation": {
+    "text": "[[in dem nur drei Flaschen Limonade stehen]] : un frigo presque vide qui consomme beaucoup.",
+    "source": "100004be"
+  },
+  "hoeren-b1-52/questions/1/explanation": {
+    "text": "[[wenn sie scheinbar aus sind]] : ils semblent éteints mais consomment ; l’interrupteur coupe tout.",
+    "source": "9fbaebb6"
+  },
+  "hoeren-b1-52/questions/2/explanation": {
+    "text": "[[Waschen Sie bei dreißig Grad statt bei sechzig]] : le linge reste propre.",
+    "source": "0760a95a"
+  },
+  "hoeren-b1-52/questions/3/explanation": {
+    "text": "[[Ohne Deckel verbrauchen Sie dreimal so viel]] : le couvercle fait donc économiser beaucoup.",
+    "source": "0c1896bb"
+  },
+  "hoeren-b1-52/questions/4/explanation": {
+    "text": "[[solange die alte noch läuft]] : tant que l’ancienne marche, inutile d’acheter.",
+    "source": "9a1a4b9e"
+  },
+  "hoeren-b1-53/title": {
+    "text": "Mamie et la tablette",
+    "source": "1a6da91b"
+  },
+  "hoeren-b1-53/lines/0/translation": {
+    "text": "Hatice, tu as l’air si joyeuse. Que s’est-il passé ?",
+    "source": "651e7620"
+  },
+  "hoeren-b1-53/lines/1/translation": {
+    "text": "Ma grand-mère vient de m’envoyer son premier message vidéo ! Elle a quatre-vingt-un ans et vit à Izmir.",
+    "source": "d55fd897"
+  },
+  "hoeren-b1-53/lines/2/translation": {
+    "text": "Chapeau ! Elle a appris ça toute seule ?",
+    "source": "683a8c3e"
+  },
+  "hoeren-b1-53/lines/3/translation": {
+    "text": "Non, c’est mon petit cousin. J’avais essayé l’été dernier, mais j’étais bien trop impatiente et, à la fin, on râlait toutes les deux.",
+    "source": "24330d38"
+  },
+  "hoeren-b1-53/lines/4/translation": {
+    "text": "Je connais ça avec mon père. Et comment ton cousin a-t-il réussi ?",
+    "source": "9f392f10"
+  },
+  "hoeren-b1-53/lines/5/translation": {
+    "text": "Il ne lui montrait qu’une seule chose par jour et dessinait tout sur des bouts de papier colorés. Ils sont maintenant accrochés à son placard de cuisine.",
+    "source": "421ea6a8"
+  },
+  "hoeren-b1-53/lines/6/translation": {
+    "text": "Quel garçon intelligent ! Vous pourrez donc vous voir plus souvent.",
+    "source": "39cd13cb"
+  },
+  "hoeren-b1-53/lines/7/translation": {
+    "text": "Oui, chaque dimanche. Avant, on se téléphonait seulement et elle me demandait sans cesse si j’avais maigri. Maintenant, elle le voit elle-même !",
+    "source": "c9176e39"
+  },
+  "hoeren-b1-53/questions/0/explanation": {
+    "text": "[[ich war viel zu ungeduldig]] : c’est son cousin qui a réussi.",
+    "source": "f8b5eb14"
+  },
+  "hoeren-b1-53/questions/1/explanation": {
+    "text": "[[Das kenne ich von meinem Vater]] : [[Das kenne ich]] : j’ai vécu la même chose.",
+    "source": "11999ff2"
+  },
+  "hoeren-b1-53/questions/2/explanation": {
+    "text": "[[jeden Tag nur eine einzige Sache]] : une chose après l’autre.",
+    "source": "29bfc198"
+  },
+  "hoeren-b1-53/questions/3/explanation": {
+    "text": "[[alles auf bunte Zettel gemalt]] : et les papiers sont sur le placard de cuisine.",
+    "source": "292b59d6"
+  },
+  "hoeren-b1-53/questions/4/explanation": {
+    "text": "[[Früher haben wir nur telefoniert]] : elles se parlaient, mais sans image.",
+    "source": "9d876987"
+  },
+  "hoeren-b1-54/title": {
+    "text": "Le livreur est passé",
+    "source": "d91d2ef9"
+  },
+  "hoeren-b1-54/lines/0/translation": {
+    "text": "Salut Leila, c’est Ole, d’en face. Le livreur a sonné chez moi ce midi, parce que personne n’ouvrait chez toi.",
+    "source": "8ad3a071"
+  },
+  "hoeren-b1-54/lines/1/translation": {
+    "text": "J’ai maintenant deux colis pour toi, dont un énorme. Tu as commandé un éléphant ?",
+    "source": "3931a6aa"
+  },
+  "hoeren-b1-54/lines/2/translation": {
+    "text": "Je suis à la maison jusqu’à sept heures, puis je vais à l’entraînement. De toute façon, tu ne pourras pas porter le gros toute seule.",
+    "source": "3da25ca6"
+  },
+  "hoeren-b1-54/lines/3/translation": {
+    "text": "Fais-moi donc signe avant, et je te les apporte vite fait tous les deux.",
+    "source": "86ffe972"
+  },
+  "hoeren-b1-54/lines/4/translation": {
+    "text": "Ah oui, pour le plus petit, j’ai dû payer douze euros de douane. Rends-moi l’argent quand tu peux !",
+    "source": "04807cf2"
+  },
+  "hoeren-b1-54/questions/0/explanation": {
+    "text": "[[weil bei dir keiner aufgemacht hat]] : le livreur a donc sonné chez le voisin.",
+    "source": "cd39ed33"
+  },
+  "hoeren-b1-54/questions/1/explanation": {
+    "text": "[[danach gehe ich zum Training]] : il n’est là que jusqu’à sept heures.",
+    "source": "543efb49"
+  },
+  "hoeren-b1-54/questions/2/explanation": {
+    "text": "[[dann bringe ich dir beide schnell rüber]] : [[rüber]] veut dire de l’autre côté, chez elle.",
+    "source": "0f6d9ee2"
+  },
+  "hoeren-b1-54/questions/3/explanation": {
+    "text": "[[für das kleinere musste ich zwölf Euro Zoll zahlen]] : [[Zoll]] : les droits de douane.",
+    "source": "bcacd445"
+  },
+  "hoeren-b1-55/title": {
+    "text": "Débat : les cadeaux de Noël",
+    "source": "a0d32b7a"
+  },
+  "hoeren-b1-55/lines/0/translation": {
+    "text": "Je m’appelle Sonja Engelke, nous sommes sept à la maison. L’an dernier, nous avons décidé : plus de cadeaux à Noël !",
+    "source": "2ed970ff"
+  },
+  "hoeren-b1-55/lines/1/translation": {
+    "text": "Je ne pourrais jamais. Lars Jansen, enchanté. Dès le mois d’août, je commence à réunir de petites choses pour ma famille.",
+    "source": "853c4353"
+  },
+  "hoeren-b1-55/lines/2/translation": {
+    "text": "Avant, en décembre, je ne faisais que courir dans des magasins bondés. Maintenant, pendant ce temps, nous faisons des gâteaux et chantons ensemble.",
+    "source": "99f9c94c"
+  },
+  "hoeren-b1-55/lines/3/translation": {
+    "text": "Moi aussi, je trouve affreux le stress juste avant la fête. C’est pour cela que je prévois si tôt.",
+    "source": "263ef403"
+  },
+  "hoeren-b1-55/lines/4/translation": {
+    "text": "Et franchement : combien de bougies et de chaussettes inutilisées avez-vous dans vos placards ?",
+    "source": "cd3dcb3d"
+  },
+  "hoeren-b1-55/lines/5/translation": {
+    "text": "Bon, quelques-unes ! Mais ce n’est pas l’objet qui compte. La dernière fois, mon neveu m’a offert un dessin fait par lui, il est maintenant accroché dans mon bureau.",
+    "source": "15afa867"
+  },
+  "hoeren-b1-55/lines/6/translation": {
+    "text": "Un cadeau fait main, c’est évidemment autre chose. Et chez nous, les enfants de moins de dix ans reçoivent toujours une petite chose.",
+    "source": "b08e03d9"
+  },
+  "hoeren-b1-55/lines/7/translation": {
+    "text": "Vous voyez ! On ne peut pas s’en passer complètement. Le visage d’un enfant qui ouvre un paquet, je ne veux pas manquer ça.",
+    "source": "257eace2"
+  },
+  "hoeren-b1-55/questions/0/explanation": {
+    "text": "[[Den Stress kurz vor dem Fest finde ich auch furchtbar]] : les deux veulent l’éviter, chacun à sa façon.",
+    "source": "c71e2c49"
+  },
+  "hoeren-b1-55/questions/1/explanation": {
+    "text": "[[liegen bei Ihnen unbenutzt im Schrank]] : c’est sa question, et il l’avoue : [[Gut, einige!]].",
+    "source": "b9cb66da"
+  },
+  "hoeren-b1-55/questions/2/explanation": {
+    "text": "[[Jetzt backen wir in dieser Zeit und singen zusammen]] : Frau Engelke ne court plus les magasins.",
+    "source": "ffd7d54e"
+  },
+  "hoeren-b1-55/questions/3/explanation": {
+    "text": "[[Ich fange schon im August an]] : Herr Jansen réunit ses cadeaux tôt.",
+    "source": "7b302895"
+  },
+  "hoeren-b1-55/questions/4/explanation": {
+    "text": "[[es geht nicht um den Gegenstand]] : son exemple : un dessin de son neveu.",
+    "source": "768d6e3a"
+  },
+  "hoeren-b1-56/title": {
+    "text": "Fromage et fraises en promotion",
+    "source": "96bb6cda"
+  },
+  "hoeren-b1-56/lines/0/translation": {
+    "text": "Chers clients, merci de faire vos courses chez nous aujourd’hui ! Nous avons quelque chose de spécial pour vous.",
+    "source": "fed4a0b4"
+  },
+  "hoeren-b1-56/lines/1/translation": {
+    "text": "À notre rayon fromage, vous pouvez goûter jusqu’à dix-huit heures cinq variétés de la région, sans aucune obligation d’achat.",
+    "source": "df54fc62"
+  },
+  "hoeren-b1-56/lines/2/translation": {
+    "text": "Au rayon fruits, les fraises ne coûtent aujourd’hui que quatre-vingt-dix-neuf centimes, dans la limite des stocks. Quatre barquettes au maximum par personne.",
+    "source": "33316919"
+  },
+  "hoeren-b1-56/lines/3/translation": {
+    "text": "Et une remarque pour la consigne : l’automate de l’entrée est malheureusement en panne. Apportez vos bouteilles vides directement à la caisse deux.",
+    "source": "814df980"
+  },
+  "hoeren-b1-56/lines/4/translation": {
+    "text": "Nous vous souhaitons de bonnes courses !",
+    "source": "06379639"
+  },
+  "hoeren-b1-56/questions/0/explanation": {
+    "text": "[[und zwar völlig unverbindlich]] : [[unverbindlich]] veut dire sans engagement.",
+    "source": "ea3c712c"
+  },
+  "hoeren-b1-56/questions/1/explanation": {
+    "text": "[[Pro Person geben wir höchstens vier Schalen ab]] : [[höchstens]] veut dire au maximum.",
+    "source": "b7381fee"
+  },
+  "hoeren-b1-56/questions/2/explanation": {
+    "text": "[[direkt zur Kasse zwei]] : car l’automate ne marche pas.",
+    "source": "6ed5bd36"
+  },
+  "hoeren-b1-56/questions/3/explanation": {
+    "text": "[[Der Automat am Eingang ist leider defekt]] : [[defekt]] veut dire en panne.",
+    "source": "eb640dc4"
+  },
+  "hoeren-b1-57/title": {
+    "text": "Conférence : ce que dit le corps",
+    "source": "66706580"
+  },
+  "hoeren-b1-57/lines/0/translation": {
+    "text": "Bonjour ! Avant même que je dise un seul mot, vous vous étiez fait une opinion sur moi. Cela prend moins d’une seconde.",
+    "source": "d5bf7a24"
+  },
+  "hoeren-b1-57/lines/1/translation": {
+    "text": "Je suis Tamara Roth et j’entraîne des gens qui parlent souvent en public. La plupart ne pensent qu’à leur texte et oublient leurs mains.",
+    "source": "7e537f69"
+  },
+  "hoeren-b1-57/lines/2/translation": {
+    "text": "Ne cachez jamais vos mains dans vos poches. Les montrer ouvertes donne l’air plus honnête.",
+    "source": "f1a180e2"
+  },
+  "hoeren-b1-57/lines/3/translation": {
+    "text": "Regardez une personne dans les yeux trois secondes, puis la suivante. Mais ne fixez personne, cela rend nerveux.",
+    "source": "19c82368"
+  },
+  "hoeren-b1-57/lines/4/translation": {
+    "text": "Attention à l’étranger : le pouce levé est amical chez nous, mais c’est une insulte dans certains pays.",
+    "source": "acafed56"
+  },
+  "hoeren-b1-57/lines/5/translation": {
+    "text": "Et maintenant, levez-vous tous ! Nous allons nous exercer à deux, car on n’apprend pas ça seulement en écoutant.",
+    "source": "08576cf7"
+  },
+  "hoeren-b1-57/questions/0/explanation": {
+    "text": "[[Das dauert nämlich weniger als eine Sekunde]] : avant même le premier mot.",
+    "source": "341e8cc2"
+  },
+  "hoeren-b1-57/questions/1/explanation": {
+    "text": "[[achten nur auf ihren Text und vergessen ihre Hände]] : or les mains en disent long.",
+    "source": "3c5f6162"
+  },
+  "hoeren-b1-57/questions/2/explanation": {
+    "text": "[[Schauen Sie einer Person drei Sekunden in die Augen und dann der nächsten]] : [[anstarren]], c’est fixer, et cela gêne.",
+    "source": "e58f1179"
+  },
+  "hoeren-b1-57/questions/3/explanation": {
+    "text": "[[in manchen Ländern jedoch eine Beleidigung]] : [[Beleidigung]] veut dire insulte.",
+    "source": "fccd9740"
+  },
+  "hoeren-b1-57/questions/4/explanation": {
+    "text": "[[Wir üben das gleich zu zweit]] : [[zu zweit]] veut dire à deux.",
+    "source": "93513ab5"
+  },
+  "hoeren-b1-58/title": {
+    "text": "Le nouveau chef",
+    "source": "780c13f1"
+  },
+  "hoeren-b1-58/lines/0/translation": {
+    "text": "Rachid, comment ça se passe avec votre nouveau chef ? On entend dire pas mal de choses.",
+    "source": "34c3cc16"
+  },
+  "hoeren-b1-58/lines/1/translation": {
+    "text": "Ne crois pas tout ! Il parle peu, alors beaucoup le trouvent arrogant. En vérité, il est seulement timide.",
+    "source": "e65fa0d9"
+  },
+  "hoeren-b1-58/lines/2/translation": {
+    "text": "Ah bon. Et c’est vrai qu’il a supprimé les longues réunions ?",
+    "source": "dd162e4a"
+  },
+  "hoeren-b1-58/lines/3/translation": {
+    "text": "Oui, heureusement ! Nous ne nous voyons plus que dix minutes le matin, et debout. Du coup, chacun est bref.",
+    "source": "a072de5d"
+  },
+  "hoeren-b1-58/lines/4/translation": {
+    "text": "J’aimerais bien proposer ça à mon service aussi. Il n’y a donc rien qui te dérange ?",
+    "source": "90d76212"
+  },
+  "hoeren-b1-58/lines/5/translation": {
+    "text": "Si. Il écrit parfois encore des e-mails à onze heures du soir. Il n’attend pas de réponse, mais j’y pense quand même.",
+    "source": "12b42c52"
+  },
+  "hoeren-b1-58/lines/6/translation": {
+    "text": "Alors dis-le-lui ! S’il est si gentil, il te comprendra.",
+    "source": "e32f17c5"
+  },
+  "hoeren-b1-58/lines/7/translation": {
+    "text": "Tu as raison. Demain, nous déjeunons ensemble de toute façon, j’en parlerai.",
+    "source": "b67a6588"
+  },
+  "hoeren-b1-58/questions/0/explanation": {
+    "text": "[[In Wahrheit ist er nur schüchtern]] : ce sont d’autres qui le trouvent arrogant.",
+    "source": "c76f8311"
+  },
+  "hoeren-b1-58/questions/1/explanation": {
+    "text": "[[nur noch zehn Minuten am Morgen]] : [[nur noch]] indique que c’était plus long avant.",
+    "source": "339a94cc"
+  },
+  "hoeren-b1-58/questions/2/explanation": {
+    "text": "[[Das würde ich meiner Abteilung auch gern vorschlagen]] : elle veut la même règle dans son service.",
+    "source": "754980f1"
+  },
+  "hoeren-b1-58/questions/3/explanation": {
+    "text": "[[Er erwartet zwar keine Antwort]] : mais ces e-mails le préoccupent.",
+    "source": "4eec817e"
+  },
+  "hoeren-b1-58/questions/4/explanation": {
+    "text": "[[da spreche ich es an]] : demain, pendant le déjeuner.",
+    "source": "c05f5297"
+  },
+  "hoeren-b1-59/title": {
+    "text": "La piscine couverte est sauvée",
+    "source": "d2b42ae5"
+  },
+  "hoeren-b1-59/lines/0/translation": {
+    "text": "Bonne nouvelle pour les nageurs : la vieille piscine couverte du quartier nord ne sera finalement pas démolie.",
+    "source": "62d15956"
+  },
+  "hoeren-b1-59/lines/1/translation": {
+    "text": "C’est ce qu’a décidé hier soir le conseil municipal après cinq heures de débat.",
+    "source": "d3301600"
+  },
+  "hoeren-b1-59/lines/2/translation": {
+    "text": "Plus de neuf mille citoyens avaient signé pour cela, dont beaucoup d’écoles qui, sinon, ne pourraient plus proposer de cours de natation.",
+    "source": "904f0352"
+  },
+  "hoeren-b1-59/lines/3/translation": {
+    "text": "La rénovation commencera à l’automne et coûtera six millions d’euros. Pendant les travaux, la piscine restera fermée un an et demi.",
+    "source": "c2db00dc"
+  },
+  "hoeren-b1-59/lines/4/translation": {
+    "text": "Toutefois, l’entrée augmentera ensuite d’un euro. Nous en parlons tout de suite avec la maire.",
+    "source": "151c468f"
+  },
+  "hoeren-b1-59/questions/0/explanation": {
+    "text": "[[wird nun doch nicht abgerissen]] : [[doch nicht]] indique que la décision a changé.",
+    "source": "608a721d"
+  },
+  "hoeren-b1-59/questions/1/explanation": {
+    "text": "[[Über neuntausend Bürger hatten dafür unterschrieben]] : dont beaucoup d’écoles.",
+    "source": "856186ce"
+  },
+  "hoeren-b1-59/questions/2/explanation": {
+    "text": "[[bleibt das Bad anderthalb Jahre geschlossen]] : [[anderthalb]] veut dire un et demi.",
+    "source": "496bfbff"
+  },
+  "hoeren-b1-59/questions/3/explanation": {
+    "text": "[[steigt danach der Eintrittspreis um einen Euro]] : [[steigen]] veut dire augmenter.",
+    "source": "a98c152a"
+  },
+  "hoeren-b1-60/title": {
+    "text": "Débat : les touristes dans un petit village",
+    "source": "54825362"
+  },
+  "hoeren-b1-60/lines/0/translation": {
+    "text": "Bonjour, je suis Resi Gruber. Je loue quatre chambres dans notre ferme et, sans les clients, nous aurions dû la vendre depuis longtemps.",
+    "source": "14684dbf"
+  },
+  "hoeren-b1-60/lines/1/translation": {
+    "text": "Nabil Amrani, je suis enseignant ici. En août, il y a dix touristes pour un habitant. C’est tout simplement trop.",
+    "source": "548836e4"
+  },
+  "hoeren-b1-60/lines/2/translation": {
+    "text": "Certains jours, je ne trouve moi-même plus de place pour me garer, je l’avoue. Mais ces gens apportent du travail à nos jeunes.",
+    "source": "4dd4246b"
+  },
+  "hoeren-b1-60/lines/3/translation": {
+    "text": "Du travail, oui, mais souvent pour trois mois seulement. Et les jeunes familles ne trouvent pas de logement, car tout est loué aux vacanciers.",
+    "source": "8870e174"
+  },
+  "hoeren-b1-60/lines/4/translation": {
+    "text": "Mais ce sont les entreprises de la ville qui achètent des maisons entières. Nous, les paysans, avons toujours vécu ici.",
+    "source": "61d02cd0"
+  },
+  "hoeren-b1-60/lines/5/translation": {
+    "text": "D’accord, votre ferme n’est pas le problème. Je suis pour une limite : qui achète un logement doit aussi y habiter.",
+    "source": "d2ba5f84"
+  },
+  "hoeren-b1-60/lines/6/translation": {
+    "text": "Et moi, j’aimerais que les clients viennent aussi en novembre. Ce serait mieux réparti.",
+    "source": "8a29dd99"
+  },
+  "hoeren-b1-60/lines/7/translation": {
+    "text": "Ils devraient surtout venir en train. En été, mes élèves respirent plus de gaz d’échappement que d’air des montagnes !",
+    "source": "4815a0ba"
+  },
+  "hoeren-b1-60/questions/0/explanation": {
+    "text": "[[finde ich selbst keinen Parkplatz mehr]] : elle l’avoue, et lui se plaint du nombre.",
+    "source": "1276ed25"
+  },
+  "hoeren-b1-60/questions/1/explanation": {
+    "text": "[[die Leute bringen Arbeit für unsere Jugend]] : Herr Amrani objecte : pour trois mois seulement.",
+    "source": "be48149f"
+  },
+  "hoeren-b1-60/questions/2/explanation": {
+    "text": "[[Wer eine Wohnung kauft, muss auch darin wohnen]] : c’est la limite que veut Herr Amrani.",
+    "source": "6f5bdb36"
+  },
+  "hoeren-b1-60/questions/3/explanation": {
+    "text": "[[dass die Gäste auch im November kommen]] : Frau Gruber veut une meilleure répartition.",
+    "source": "ab41f708"
+  },
+  "hoeren-b1-60/questions/4/explanation": {
+    "text": "[[Meine Schüler atmen im Sommer mehr Abgase ein als Bergluft]] : Herr Amrani propose donc le train.",
+    "source": "d4232547"
+  },
+  "hoeren-b1-61/title": {
+    "text": "La réservation au restaurant",
+    "source": "ed4a92ab"
+  },
+  "hoeren-b1-61/lines/0/translation": {
+    "text": "Bonjour, Madame Winter, ici Paolo, du restaurant Olivenhain. Vous avez réservé pour samedi une table de douze personnes en terrasse.",
+    "source": "4ccd49e0"
+  },
+  "hoeren-b1-61/lines/1/translation": {
+    "text": "Malheureusement, on annonce de la pluie. Je vous réserverais donc notre petite salle, vous y serez entre vous.",
+    "source": "8fed5596"
+  },
+  "hoeren-b1-61/lines/2/translation": {
+    "text": "La salle est sans supplément. Il faudrait toutefois choisir un menu d’ici jeudi, afin que nous achetions assez.",
+    "source": "a797f095"
+  },
+  "hoeren-b1-61/lines/3/translation": {
+    "text": "J’ai noté que deux de vos invités ne mangent pas de viande. Y a-t-il d’autres allergies ?",
+    "source": "42b8c0f2"
+  },
+  "hoeren-b1-61/lines/4/translation": {
+    "text": "Vous pouvez apporter le gâteau vous-même, nous le mettrons volontiers au frais. À samedi !",
+    "source": "02a13db9"
+  },
+  "hoeren-b1-61/questions/0/explanation": {
+    "text": "[[Ich würde Ihnen deshalb unseren kleinen Saal reservieren]] : car on annonce de la pluie et la terrasse est découverte.",
+    "source": "109514e9"
+  },
+  "hoeren-b1-61/questions/1/explanation": {
+    "text": "[[Der Saal kostet keinen Aufpreis]] : [[Aufpreis]] : un supplément.",
+    "source": "fca4b5ff"
+  },
+  "hoeren-b1-61/questions/2/explanation": {
+    "text": "[[bis Donnerstag für ein Menü entscheiden]] : pour que le restaurant achète assez.",
+    "source": "f95f30c1"
+  },
+  "hoeren-b1-61/questions/3/explanation": {
+    "text": "[[Die Torte dürfen Sie selbst mitbringen]] : le restaurant la gardera au frais.",
+    "source": "d2b56adc"
+  },
+  "hoeren-b1-62/title": {
+    "text": "Visite d’une ferme bio",
+    "source": "a43f7856"
+  },
+  "hoeren-b1-62/lines/0/translation": {
+    "text": "Bonjour et bienvenue au Lindenhof ! Je suis Theresa et j’ai repris l’exploitation de mes parents il y a six ans.",
+    "source": "01eacd95"
+  },
+  "hoeren-b1-62/lines/1/translation": {
+    "text": "À l’époque, nous avions quatre-vingts vaches, aujourd’hui plus que trente. En revanche, nous vendons le lait directement à un prix juste.",
+    "source": "3c24dfb1"
+  },
+  "hoeren-b1-62/lines/2/translation": {
+    "text": "Au début, mes parents secouaient la tête. Maintenant, mon père est lui-même chaque jour au magasin de la ferme et explique tout aux clients.",
+    "source": "8b1ab229"
+  },
+  "hoeren-b1-62/lines/3/translation": {
+    "text": "Nos veaux peuvent rester trois mois avec leur mère. Cela nous coûte du lait, mais les bêtes sont moins souvent malades.",
+    "source": "44ba55b3"
+  },
+  "hoeren-b1-62/lines/4/translation": {
+    "text": "Dans les champs, nous n’utilisons pas de poison. Contre les insectes, ce sont les poules qui nous aident ; nous les transportons de champ en champ dans une remorque !",
+    "source": "d5cd83f1"
+  },
+  "hoeren-b1-62/lines/5/translation": {
+    "text": "Qui le souhaite pourra ensuite aider à la traite. Mais mettez de vieux vêtements, les vaches ne sont pas toujours polies.",
+    "source": "96a99b61"
+  },
+  "hoeren-b1-62/questions/0/explanation": {
+    "text": "[[heute sind es nur noch dreißig]] : il y en avait quatre-vingts.",
+    "source": "1e2760b4"
+  },
+  "hoeren-b1-62/questions/1/explanation": {
+    "text": "[[Inzwischen steht mein Vater selbst jeden Tag im Hofladen]] : il secouait la tête seulement au début ([[anfangs]]).",
+    "source": "a97a8af5"
+  },
+  "hoeren-b1-62/questions/2/explanation": {
+    "text": "[[die Tiere werden seltener krank]] : même si la ferme y perd du lait.",
+    "source": "2cbe0f29"
+  },
+  "hoeren-b1-62/questions/3/explanation": {
+    "text": "[[Gegen Käfer helfen uns die Hühner]] : à la place du poison.",
+    "source": "f1568b5d"
+  },
+  "hoeren-b1-62/questions/4/explanation": {
+    "text": "[[Ziehen Sie aber bitte alte Kleidung an]] : elle pourrait se salir pendant la traite.",
+    "source": "c04dc577"
+  },
+  "hoeren-b1-63/title": {
+    "text": "Dispute avec la sœur",
+    "source": "6b45a325"
+  },
+  "hoeren-b1-63/lines/0/translation": {
+    "text": "Mehdi, tu as un instant ? Hier, je me suis terriblement disputée avec ma sœur.",
+    "source": "0de71337"
+  },
+  "hoeren-b1-63/lines/1/translation": {
+    "text": "Assieds-toi. C’était encore à propos de la voiture ?",
+    "source": "0cc1ad39"
+  },
+  "hoeren-b1-63/lines/2/translation": {
+    "text": "Pas cette fois. Elle a dit à nos parents que je veux arrêter mes études, alors que je lui avais demandé de se taire.",
+    "source": "f5dcfefe"
+  },
+  "hoeren-b1-63/lines/3/translation": {
+    "text": "Ce n’est vraiment pas correct. Tu lui as demandé pourquoi elle a fait ça ?",
+    "source": "256565fa"
+  },
+  "hoeren-b1-63/lines/4/translation": {
+    "text": "Elle dit qu’elle s’inquiétait. J’étais si en colère que j’ai raccroché.",
+    "source": "79bb9d97"
+  },
+  "hoeren-b1-63/lines/5/translation": {
+    "text": "Je comprends. Quand mon frère a un jour révélé un secret, nous ne nous sommes pas parlé pendant six mois. Je le regrette encore.",
+    "source": "395c209c"
+  },
+  "hoeren-b1-63/lines/6/translation": {
+    "text": "Je ne veux pas en arriver là. Je vais peut-être lui écrire une lettre ; au téléphone, je hausse tout de suite le ton.",
+    "source": "af615699"
+  },
+  "hoeren-b1-63/lines/7/translation": {
+    "text": "Bonne idée. Et que disent tes parents de ton projet ?",
+    "source": "6f84cb56"
+  },
+  "hoeren-b1-63/lines/8/translation": {
+    "text": "C’est ça le plus fou : ils trouvent ça bien, si je trouve d’abord une formation professionnelle !",
+    "source": "e980f7d5"
+  },
+  "hoeren-b1-63/questions/0/explanation": {
+    "text": "[[obwohl ich sie gebeten hatte zu schweigen]] : c’était un secret entre elles.",
+    "source": "9e4a242f"
+  },
+  "hoeren-b1-63/questions/1/explanation": {
+    "text": "[[dass ich einfach aufgelegt habe]] : [[auflegen]], c’est raccrocher.",
+    "source": "892b2e5c"
+  },
+  "hoeren-b1-63/questions/2/explanation": {
+    "text": "[[haben wir ein halbes Jahr nicht miteinander geredet]] : et il le regrette.",
+    "source": "724ecd05"
+  },
+  "hoeren-b1-63/questions/3/explanation": {
+    "text": "[[Vielleicht schreibe ich ihr einen Brief]] : au téléphone, elle hausse le ton.",
+    "source": "fc040a8c"
+  },
+  "hoeren-b1-63/questions/4/explanation": {
+    "text": "[[Sie finden es gut, wenn ich vorher eine Ausbildung finde]] : ils acceptent à une condition.",
+    "source": "ebb48f51"
+  },
+  "hoeren-b1-64/title": {
+    "text": "Avant le spectacle",
+    "source": "a243b013"
+  },
+  "hoeren-b1-64/lines/0/translation": {
+    "text": "Cher public, notre représentation commence dans cinq minutes. Veuillez prendre place.",
+    "source": "d8d0a618"
+  },
+  "hoeren-b1-64/lines/1/translation": {
+    "text": "En raison d’un rhume, Madame Lorenz ne peut pas jouer aujourd’hui. Le rôle principal sera tenu par Selma Aziz, qui ne répète la pièce que depuis hier.",
+    "source": "ec31368a"
+  },
+  "hoeren-b1-64/lines/2/translation": {
+    "text": "Si elle jette un œil au texte, nous vous demandons des applaudissements d’autant plus forts !",
+    "source": "5d9569b1"
+  },
+  "hoeren-b1-64/lines/3/translation": {
+    "text": "Le spectacle dure deux heures et demie, avec un entracte après le deuxième acte. Vous pouvez commander vos boissons dès maintenant.",
+    "source": "a6e7eb2a"
+  },
+  "hoeren-b1-64/lines/4/translation": {
+    "text": "Qui quitte la salle pendant la pièce ne pourra malheureusement y revenir qu’après l’entracte.",
+    "source": "43e324b3"
+  },
+  "hoeren-b1-64/questions/0/explanation": {
+    "text": "[[Die Hauptrolle übernimmt Selma Aziz]] : car l’autre actrice est malade.",
+    "source": "827fa365"
+  },
+  "hoeren-b1-64/questions/1/explanation": {
+    "text": "[[die das Stück erst seit gestern probt]] : [[proben]], c’est répéter une pièce.",
+    "source": "49d0a4ae"
+  },
+  "hoeren-b1-64/questions/2/explanation": {
+    "text": "[[Getränke können Sie schon jetzt vorbestellen]] : [[vorbestellen]], c’est commander à l’avance.",
+    "source": "f26ee473"
+  },
+  "hoeren-b1-64/questions/3/explanation": {
+    "text": "[[kann leider erst nach der Pause wieder hinein]] : pour ne pas déranger le public.",
+    "source": "769350f4"
+  },
+  "hoeren-b1-65/title": {
+    "text": "Débat : travailler après la retraite",
+    "source": "8cfe151e"
+  },
+  "hoeren-b1-65/lines/0/translation": {
+    "text": "Hannelore Lüders, bonsoir. J’ai soixante-douze ans et je suis encore trois fois par semaine dans ma boulangerie. Arrêter ? Jamais !",
+    "source": "de60cdeb"
+  },
+  "hoeren-b1-65/lines/1/translation": {
+    "text": "Je m’appelle Adel Mahmoud, je suis couvreur et j’ai cinquante-huit ans. Mon dos est fichu, je compte les jours jusqu’à la retraite.",
+    "source": "33882493"
+  },
+  "hoeren-b1-65/lines/2/translation": {
+    "text": "Avec votre métier, je le comprends parfaitement. Mais à la maison, les conversations avec les clients me manquent.",
+    "source": "fad28cb3"
+  },
+  "hoeren-b1-65/lines/3/translation": {
+    "text": "Des contacts, j’en ai assez dans mon jardin ouvrier. Je veux enfin du temps pour mes petits-enfants, car avec mes propres enfants, j’étais toujours sur un chantier.",
+    "source": "60009b82"
+  },
+  "hoeren-b1-65/lines/4/translation": {
+    "text": "À mes apprentis, je peux montrer des choses qui ne figurent dans aucun livre. Ce savoir ne doit pas se perdre.",
+    "source": "219995c8"
+  },
+  "hoeren-b1-65/lines/5/translation": {
+    "text": "Là, je suis tout à fait d’accord. Conseiller des jeunes une heure par semaine, je le ferais tout de suite, mais plus sur un toit !",
+    "source": "8c8c3d57"
+  },
+  "hoeren-b1-65/lines/6/translation": {
+    "text": "Malheureusement, beaucoup de personnes âgées travaillent aussi parce que leur pension ne suffit pas. C’est une honte pour un pays riche.",
+    "source": "ce8848ee"
+  },
+  "hoeren-b1-65/lines/7/translation": {
+    "text": "Exactement. Ma voisine distribue encore des journaux à soixante-quinze ans. À cet âge, on ne devrait travailler que si on en a envie.",
+    "source": "5031aa1b"
+  },
+  "hoeren-b1-65/questions/0/explanation": {
+    "text": "[[Mir fehlen zu Hause aber die Gespräche mit den Kunden]] : Frau Lüders aime parler avec les gens.",
+    "source": "c934707e"
+  },
+  "hoeren-b1-65/questions/1/explanation": {
+    "text": "[[Dieses Wissen darf nicht verloren gehen]] : Herr Mahmoud approuve : [[Da bin ich ganz bei Ihnen]].",
+    "source": "e357d440"
+  },
+  "hoeren-b1-65/questions/2/explanation": {
+    "text": "[[bei den eigenen Kindern war ich immer auf der Baustelle]] : Herr Mahmoud veut se rattraper avec ses petits-enfants.",
+    "source": "636b4331"
+  },
+  "hoeren-b1-65/questions/3/explanation": {
+    "text": "[[weil ihre Rente nicht reicht]] : Herr Mahmoud donne l’exemple de sa voisine.",
+    "source": "ed4fa1eb"
+  },
+  "hoeren-b1-65/questions/4/explanation": {
+    "text": "[[Mein Rücken ist kaputt]] : Herr Mahmoud travaille depuis longtemps sur les toits.",
+    "source": "37730f25"
+  },
+  "hoeren-b1-66/title": {
+    "text": "Vente aux enchères aux objets trouvés",
+    "source": "0f41447a"
+  },
+  "hoeren-b1-66/lines/0/translation": {
+    "text": "Votre prochain vélo vous attend peut-être déjà ! Samedi, les objets trouvés de la ville vendent de nouveau aux enchères tout ce que personne n’a réclamé.",
+    "source": "f9c478b0"
+  },
+  "hoeren-b1-66/lines/1/translation": {
+    "text": "Au programme : plus de cent vélos, beaucoup de parapluies et des curiosités, comme une robe de mariée et une trompette.",
+    "source": "b41ffafa"
+  },
+  "hoeren-b1-66/lines/2/translation": {
+    "text": "Les prix commencent à un euro. On paie immédiatement et uniquement en espèces.",
+    "source": "d5000c68"
+  },
+  "hoeren-b1-66/lines/3/translation": {
+    "text": "On peut voir les objets dès vendredi après-midi. Aucun échange n’est possible ensuite.",
+    "source": "1d5cdccd"
+  },
+  "hoeren-b1-66/lines/4/translation": {
+    "text": "Et rassurez-vous : qui reconnaît son parapluie perdu n’a évidemment pas à l’acheter !",
+    "source": "d974e472"
+  },
+  "hoeren-b1-66/questions/0/explanation": {
+    "text": "[[alles, was niemand abgeholt hat]] : des choses restées aux objets trouvés.",
+    "source": "1db15549"
+  },
+  "hoeren-b1-66/questions/1/explanation": {
+    "text": "[[nur in bar]] : [[bar]] veut dire en espèces.",
+    "source": "33b80683"
+  },
+  "hoeren-b1-66/questions/2/explanation": {
+    "text": "[[Ansehen kann man sich die Sachen schon am Freitagnachmittag]] : la vente a lieu samedi.",
+    "source": "72ea78d5"
+  },
+  "hoeren-b1-66/questions/3/explanation": {
+    "text": "[[Umtauschen ist später nicht mehr möglich]] : mieux vaut donc regarder avant.",
+    "source": "4034611a"
+  },
+  "hoeren-b1-67/title": {
+    "text": "Conférence : quand le stress est trop fort",
+    "source": "d2ffa117"
+  },
+  "hoeren-b1-67/lines/0/translation": {
+    "text": "Bonsoir. Je suis le docteur Simon Haller, psychologue. Levez la main si vous vous êtes sentis stressés cette semaine. Oh, presque tout le monde !",
+    "source": "394ec60a"
+  },
+  "hoeren-b1-67/lines/1/translation": {
+    "text": "Un stress bref n’a rien de mauvais. Il a aidé nos ancêtres à fuir devant l’ours. Il ne devient dangereux que s’il ne s’arrête jamais.",
+    "source": "d482079e"
+  },
+  "hoeren-b1-67/lines/2/translation": {
+    "text": "Soyez attentifs aux signaux : vous oubliez sans cesse des noms, avez souvent mal à la tête ou ne riez presque plus.",
+    "source": "43747de1"
+  },
+  "hoeren-b1-67/lines/3/translation": {
+    "text": "Que faire ? Le soir, notez trois choses accomplies, et pas seulement ce qui reste à faire.",
+    "source": "6d5b3306"
+  },
+  "hoeren-b1-67/lines/4/translation": {
+    "text": "Apprenez aussi à dire non. Un non aimable est plus honnête qu’un oui que vous regretterez.",
+    "source": "12de6846"
+  },
+  "hoeren-b1-67/lines/5/translation": {
+    "text": "Et prévoyez chaque jour une pause où vous n’avez rien à accomplir. Un quart d’heure sur un banc suffit à faire effet.",
+    "source": "41f551d0"
+  },
+  "hoeren-b1-67/questions/0/explanation": {
+    "text": "[[Er hat unseren Vorfahren geholfen]] : c’est le stress permanent qui est dangereux.",
+    "source": "fffb7b94"
+  },
+  "hoeren-b1-67/questions/1/explanation": {
+    "text": "[[lachen kaum noch]] : avec les maux de tête et l’oubli des noms.",
+    "source": "4aa31aa2"
+  },
+  "hoeren-b1-67/questions/2/explanation": {
+    "text": "[[drei Dinge auf, die erledigt sind]] : [[erledigt]] veut dire fait, terminé.",
+    "source": "bfd0b6b9"
+  },
+  "hoeren-b1-67/questions/3/explanation": {
+    "text": "[[Ein freundliches Nein ist ehrlicher als ein Ja, das Sie später bereuen]] : [[bereuen]] veut dire regretter.",
+    "source": "b91d5802"
+  },
+  "hoeren-b1-67/questions/4/explanation": {
+    "text": "[[in der Sie gar nichts leisten müssen]] : un quart d’heure suffit.",
+    "source": "d76d6cc5"
+  },
+  "hoeren-b1-68/title": {
+    "text": "Un piano d’occasion",
+    "source": "84fc9452"
+  },
+  "hoeren-b1-68/lines/0/translation": {
+    "text": "Albrecht, allô ?",
+    "source": "833dfa7a"
+  },
+  "hoeren-b1-68/lines/1/translation": {
+    "text": "Bonjour, je m’appelle Selim Kaya. J’appelle au sujet du piano que vous vendez sur Internet. Est-il encore disponible ?",
+    "source": "934f4846"
+  },
+  "hoeren-b1-68/lines/2/translation": {
+    "text": "Oui. Il appartenait à mon mari. Il en jouait tous les soirs, mais depuis sa mort, plus personne n’y touche.",
+    "source": "6034981c"
+  },
+  "hoeren-b1-68/lines/3/translation": {
+    "text": "J’en suis vraiment désolé. J’en cherche un pour ma fille. Elle s’exerce en ce moment sur un clavier aux touches cassées.",
+    "source": "67717257"
+  },
+  "hoeren-b1-68/lines/4/translation": {
+    "text": "Oh, comme c’est bien, une enfant ! Il faudrait toutefois l’accorder, cela n’a pas été fait depuis trois ans.",
+    "source": "02de6213"
+  },
+  "hoeren-b1-68/lines/5/translation": {
+    "text": "Pas de problème. L’annonce indique neuf cents euros. Le prix est-il négociable ?",
+    "source": "44a14f25"
+  },
+  "hoeren-b1-68/lines/6/translation": {
+    "text": "Vous savez quoi ? Donnez-moi six cents euros, si votre fille vient me jouer quelque chose un jour.",
+    "source": "449a2b2b"
+  },
+  "hoeren-b1-68/lines/7/translation": {
+    "text": "Elle le fera avec joie ! Pouvons-nous venir le voir mercredi vers cinq heures ?",
+    "source": "5f1a607b"
+  },
+  "hoeren-b1-68/questions/0/explanation": {
+    "text": "[[Es gehörte meinem Mann]] : c’est son mari qui jouait.",
+    "source": "ea76877e"
+  },
+  "hoeren-b1-68/questions/1/explanation": {
+    "text": "[[Sie übt zurzeit auf einem Keyboard mit kaputten Tasten]] : mais il est en mauvais état.",
+    "source": "30bdf112"
+  },
+  "hoeren-b1-68/questions/2/explanation": {
+    "text": "[[Es müsste allerdings gestimmt werden]] : il n’a pas été accordé depuis trois ans.",
+    "source": "eb5478ff"
+  },
+  "hoeren-b1-68/questions/3/explanation": {
+    "text": "[[Geben Sie mir sechshundert]] : au lieu des neuf cents de l’annonce.",
+    "source": "37061598"
+  },
+  "hoeren-b1-68/questions/4/explanation": {
+    "text": "[[Dürfen wir es uns am Mittwoch gegen fünf ansehen]] : il viendra avec sa fille.",
+    "source": "71de6325"
+  },
+  "hoeren-b1-69/title": {
+    "text": "Appel de la crèche",
+    "source": "c6e7f30e"
+  },
+  "hoeren-b1-69/lines/0/translation": {
+    "text": "Bonjour, Monsieur Rahmani, ici Silvia, de la crèche Sonnenkäfer. Ne vous inquiétez pas, ce n’est rien de grave.",
+    "source": "d01196c4"
+  },
+  "hoeren-b1-69/lines/1/translation": {
+    "text": "Depuis le déjeuner, Nora a un peu de fièvre et ne veut pas jouer. Elle est allongée sur le canapé avec son lapin.",
+    "source": "e4284491"
+  },
+  "hoeren-b1-69/lines/2/translation": {
+    "text": "Je n’ai pas pu joindre votre femme, elle est sans doute en cours. Pourriez-vous venir chercher la petite avant trois heures ?",
+    "source": "39210462"
+  },
+  "hoeren-b1-69/lines/3/translation": {
+    "text": "Si c’est votre père qui vient, qu’il ait sa pièce d’identité, car ma nouvelle collègue ne le connaît pas encore.",
+    "source": "a3c08e40"
+  },
+  "hoeren-b1-69/lines/4/translation": {
+    "text": "Et après la fièvre, Nora devra rester encore un jour à la maison sans symptômes, c’est notre règlement.",
+    "source": "83ef7ded"
+  },
+  "hoeren-b1-69/questions/0/explanation": {
+    "text": "[[es ist nichts Schlimmes]] : elle a seulement [[leichtes Fieber]].",
+    "source": "483f0119"
+  },
+  "hoeren-b1-69/questions/1/explanation": {
+    "text": "[[Ihre Frau habe ich nicht erreicht]] : la mère est sans doute en cours.",
+    "source": "dcbf461b"
+  },
+  "hoeren-b1-69/questions/2/explanation": {
+    "text": "[[soll er bitte seinen Ausweis dabeihaben]] : la nouvelle collègue ne le connaît pas.",
+    "source": "fca3602d"
+  },
+  "hoeren-b1-69/questions/3/explanation": {
+    "text": "[[muss Nora noch einen Tag gesund zu Hause bleiben]] : un jour de plus après la fin de la fièvre.",
+    "source": "139f4c47"
+  },
+  "hoeren-b1-70/title": {
+    "text": "Débat : université ou apprentissage ?",
+    "source": "5806be1e"
+  },
+  "hoeren-b1-70/lines/0/translation": {
+    "text": "Je suis Miriam Stein et je conseille des élèves de terminale dans un lycée. Neuf sur dix veulent aller à l’université, souvent sans savoir quoi étudier.",
+    "source": "0ebb1ca8"
+  },
+  "hoeren-b1-70/lines/1/translation": {
+    "text": "Bonjour à tous, Ivan Kovac, maître électricien. Je cherche en vain deux apprentis depuis un an !",
+    "source": "aa797a75"
+  },
+  "hoeren-b1-70/lines/2/translation": {
+    "text": "Beaucoup de parents pensent hélas encore que seules les études ont de la valeur. Je lutte contre cela chaque jour.",
+    "source": "7ed78b98"
+  },
+  "hoeren-b1-70/lines/3/translation": {
+    "text": "Pourtant, chez moi, on gagne son propre argent dès le premier jour, alors que les étudiants s’endettent.",
+    "source": "4f495710"
+  },
+  "hoeren-b1-70/lines/4/translation": {
+    "text": "À long terme, les diplômés du supérieur gagnent toutefois plus en moyenne. Il faut le dire aussi.",
+    "source": "8973e538"
+  },
+  "hoeren-b1-70/lines/5/translation": {
+    "text": "Peut-être, mais un bon artisan n’est jamais au chômage. Aucun ordinateur au monde ne répare un câble abîmé dans un mur.",
+    "source": "de2a6f79"
+  },
+  "hoeren-b1-70/lines/6/translation": {
+    "text": "C’est pourquoi j’envoie tous mes élèves deux semaines en entreprise. Ensuite, ils décident avec bien plus d’assurance.",
+    "source": "c18af3c7"
+  },
+  "hoeren-b1-70/lines/7/translation": {
+    "text": "Envoyez-les-moi ! Un tel stage en dit plus que toutes les brochures. Et on peut toujours étudier après.",
+    "source": "f31b6b19"
+  },
+  "hoeren-b1-70/questions/0/explanation": {
+    "text": "[[Danach entscheiden sie viel sicherer]] : Herr Kovac approuve : [[So ein Praktikum zeigt mehr als jede Broschüre]].",
+    "source": "414eb6fd"
+  },
+  "hoeren-b1-70/questions/1/explanation": {
+    "text": "[[ein guter Handwerker wird nie arbeitslos]] : Herr Kovac est maître électricien.",
+    "source": "86a7a7dd"
+  },
+  "hoeren-b1-70/questions/2/explanation": {
+    "text": "[[Langfristig verdienen Akademiker im Durchschnitt allerdings mehr]] : un [[Akademiker]] a un diplôme universitaire.",
+    "source": "9e58eeee"
+  },
+  "hoeren-b1-70/questions/3/explanation": {
+    "text": "[[dass nur ein Studium etwas wert ist]] : Frau Stein lutte contre cette idée.",
+    "source": "cea1ae50"
+  },
+  "hoeren-b1-70/questions/4/explanation": {
+    "text": "[[Ich suche seit einem Jahr vergeblich zwei Lehrlinge]] : [[vergeblich]] veut dire en vain.",
+    "source": "7d0cd88b"
+  },
+  "hoeren-b1-71/title": {
+    "text": "Au stade",
+    "source": "32380acc"
+  },
+  "hoeren-b1-71/lines/0/translation": {
+    "text": "Chers amis du football, avant le coup d’envoi, quelques consignes pour votre sécurité !",
+    "source": "8049b841"
+  },
+  "hoeren-b1-71/lines/1/translation": {
+    "text": "Les escaliers et les sorties doivent rester dégagés pendant tout le match. Ne vous asseyez pas sur les marches.",
+    "source": "04ef5487"
+  },
+  "hoeren-b1-71/lines/2/translation": {
+    "text": "Plus de quarante mille spectateurs sont là aujourd’hui, le parking est déjà saturé. Après le match, prenez plutôt le métro, votre billet d’entrée sert de titre de transport.",
+    "source": "973c860a"
+  },
+  "hoeren-b1-71/lines/3/translation": {
+    "text": "Pour éviter de longues files, nous ouvrons aussi aujourd’hui les portes nord.",
+    "source": "67eade33"
+  },
+  "hoeren-b1-71/lines/4/translation": {
+    "text": "Et maintenant, accueillez avec moi le plus jeune joueur à avoir jamais foulé la pelouse pour notre club !",
+    "source": "bcbb6d6e"
+  },
+  "hoeren-b1-71/questions/0/explanation": {
+    "text": "[[setzen Sie sich nicht auf die Stufen]] : [[Stufen]] : les marches de l’escalier.",
+    "source": "33538b2a"
+  },
+  "hoeren-b1-71/questions/1/explanation": {
+    "text": "[[Ihre Eintrittskarte gilt als Fahrschein]] : [[gelten als]] : elle sert de ticket de transport.",
+    "source": "ac5fdb53"
+  },
+  "hoeren-b1-71/questions/2/explanation": {
+    "text": "[[das Parkhaus ist schon überfüllt]] : il n’y a plus de place.",
+    "source": "d03e2a8b"
+  },
+  "hoeren-b1-71/questions/3/explanation": {
+    "text": "[[den jüngsten Spieler, der je für unseren Verein auf dem Platz stand]] : [[jüngste]] est le superlatif de [[jung]].",
+    "source": "dfa088e6"
+  },
+  "hoeren-b1-72/title": {
+    "text": "Promenade en forêt avec la garde forestière",
+    "source": "1fb1a433"
+  },
+  "hoeren-b1-72/lines/0/translation": {
+    "text": "Bonjour dans la forêt municipale ! Je suis Ronja Behrens, garde forestière, et ce chien brun s’appelle Muskat. Il ne fait rien, il ne veut que votre pain.",
+    "source": "25d8a6d5"
+  },
+  "hoeren-b1-72/lines/1/translation": {
+    "text": "Il y a cent ans, on n’a presque planté ici que des épicéas, car ils poussent vite. Lors des étés secs, ils sont malheureusement morts par milliers.",
+    "source": "2d1d2e30"
+  },
+  "hoeren-b1-72/lines/2/translation": {
+    "text": "C’est pourquoi nous mélangeons aujourd’hui beaucoup d’espèces. Si l’une tombe malade, les autres survivent.",
+    "source": "804c4342"
+  },
+  "hoeren-b1-72/lines/3/translation": {
+    "text": "Vous voyez ce tronc mort ? Beaucoup voudraient que je l’enlève. Pourtant, plus d’animaux y vivent que dans n’importe quel arbre vivant.",
+    "source": "b6db2ca6"
+  },
+  "hoeren-b1-72/lines/4/translation": {
+    "text": "Vous pouvez ramasser des champignons, mais seulement ce que vous mangez. Et laissez ceux que vous ne connaissez pas !",
+    "source": "441f7fff"
+  },
+  "hoeren-b1-72/lines/5/translation": {
+    "text": "Ce qui m’inquiète le plus, ce sont les cigarettes. Neuf incendies de forêt sur dix sont causés par l’homme et non par la foudre.",
+    "source": "28c6343c"
+  },
+  "hoeren-b1-72/questions/0/explanation": {
+    "text": "[[weil sie schnell wachsen]] : mais ils n’ont pas supporté la sécheresse.",
+    "source": "175f1a6c"
+  },
+  "hoeren-b1-72/questions/1/explanation": {
+    "text": "[[Deshalb mischen wir heute viele Baumarten]] : ainsi, la forêt survit si une espèce tombe malade.",
+    "source": "7ceb6b34"
+  },
+  "hoeren-b1-72/questions/2/explanation": {
+    "text": "[[wohnen darin mehr Tiere als in jedem lebenden Baum]] : c’est pourquoi elle le laisse.",
+    "source": "f529cbc9"
+  },
+  "hoeren-b1-72/questions/3/explanation": {
+    "text": "[[nur so viele, wie Sie selbst essen]] : et on laisse ceux qu’on ne connaît pas.",
+    "source": "b31a412c"
+  },
+  "hoeren-b1-72/questions/4/explanation": {
+    "text": "[[Neun von zehn Waldbränden entstehen durch Menschen]] : surtout à cause des cigarettes.",
+    "source": "5480f418"
+  },
+  "hoeren-b1-73/title": {
+    "text": "Une vie à la campagne",
+    "source": "15edccd6"
+  },
+  "hoeren-b1-73/lines/0/translation": {
+    "text": "Adam, la rumeur est vraie ? Vous partez vraiment vivre au village ?",
+    "source": "686f353b"
+  },
+  "hoeren-b1-73/lines/1/translation": {
+    "text": "C’est vrai. Nous avons trouvé une vieille ferme à soixante kilomètres d’ici. Le toit fuit, mais le jardin est un rêve.",
+    "source": "041f73e8"
+  },
+  "hoeren-b1-73/lines/2/translation": {
+    "text": "Et ton travail ? Tu ne vas pas faire toute cette route chaque jour !",
+    "source": "e0a9320d"
+  },
+  "hoeren-b1-73/lines/3/translation": {
+    "text": "Deux fois par semaine suffisent. Les autres jours, je travaillerai dans l’ancienne grange. Le village a l’internet rapide depuis l’an dernier.",
+    "source": "97bd7adc"
+  },
+  "hoeren-b1-73/lines/4/translation": {
+    "text": "Moi, je deviendrais folle au bout d’une semaine. Pas de cinéma, pas de café, que des vaches !",
+    "source": "8ffb3a3b"
+  },
+  "hoeren-b1-73/lines/5/translation": {
+    "text": "Ma femme aussi avait des doutes. Ce sont les enfants qui l’ont fait changer d’avis : là-bas, ils pourront enfin avoir un chien.",
+    "source": "fbd1787f"
+  },
+  "hoeren-b1-73/lines/6/translation": {
+    "text": "Et si ça ne vous plaît pas ?",
+    "source": "a68623df"
+  },
+  "hoeren-b1-73/lines/7/translation": {
+    "text": "Alors nous reviendrons. Nous ne vendons pas notre appartement en ville, nous le louons pour deux ans.",
+    "source": "9bc738f2"
+  },
+  "hoeren-b1-73/questions/0/explanation": {
+    "text": "[[Das Dach ist undicht]] : [[undicht]] : l’eau passe à travers.",
+    "source": "b1758152"
+  },
+  "hoeren-b1-73/questions/1/explanation": {
+    "text": "[[Zweimal pro Woche reicht]] : le reste du temps, il travaille chez lui.",
+    "source": "d66f9010"
+  },
+  "hoeren-b1-73/questions/2/explanation": {
+    "text": "[[Ich würde nach einer Woche verrückt werden]] : elle aime les cinémas et les cafés.",
+    "source": "ebb09439"
+  },
+  "hoeren-b1-73/questions/3/explanation": {
+    "text": "[[Meine Frau hatte auch Zweifel]] : [[Zweifel]] : des doutes.",
+    "source": "e44596ce"
+  },
+  "hoeren-b1-73/questions/4/explanation": {
+    "text": "[[Unsere Stadtwohnung verkaufen wir nicht]] : ils la louent seulement, pour pouvoir revenir.",
+    "source": "d9c7ffaa"
+  },
+  "hoeren-b1-74/title": {
+    "text": "Nouvelles règles pour les trottinettes électriques",
+    "source": "880be8f8"
+  },
+  "hoeren-b1-74/lines/0/translation": {
+    "text": "Radio Hansestadt, les nouvelles de la région. À partir du premier juillet, des règles plus strictes s’appliquent aux trottinettes électriques dans la vieille ville.",
+    "source": "4f7d31f3"
+  },
+  "hoeren-b1-74/lines/1/translation": {
+    "text": "On ne pourra plus les y garer que sur des emplacements marqués. Jusqu’ici, elles gisaient souvent en plein trottoir, ce qui était dangereux surtout pour les aveugles.",
+    "source": "a1d96182"
+  },
+  "hoeren-b1-74/lines/2/translation": {
+    "text": "Qui ne respecte pas la règle paiera vingt-cinq euros. Rouler à deux sur une trottinette reste également interdit.",
+    "source": "b4e3eafa"
+  },
+  "hoeren-b1-74/lines/3/translation": {
+    "text": "Le loueur « Flitz » a protesté et menace de quitter la ville.",
+    "source": "91b145d5"
+  },
+  "hoeren-b1-74/lines/4/translation": {
+    "text": "La plupart des riverains saluent la décision. Selon un sondage, les trois quarts sont agacés par les trottinettes.",
+    "source": "6460e551"
+  },
+  "hoeren-b1-74/questions/0/explanation": {
+    "text": "[[nur noch auf markierten Flächen abstellen]] : [[abstellen]] signifie ici garer.",
+    "source": "3771bbc8"
+  },
+  "hoeren-b1-74/questions/1/explanation": {
+    "text": "[[was besonders für Blinde gefährlich war]] : [[Blinde]] : les aveugles.",
+    "source": "b3397fc0"
+  },
+  "hoeren-b1-74/questions/2/explanation": {
+    "text": "[[hat dagegen protestiert]] : et elle menace de partir.",
+    "source": "04a6e085"
+  },
+  "hoeren-b1-74/questions/3/explanation": {
+    "text": "[[Die meisten Anwohner begrüßen die Entscheidung]] : [[begrüßen]] signifie ici approuver.",
+    "source": "4e4106ba"
+  },
+  "hoeren-b1-75/title": {
+    "text": "Débat : cuisiner ou se faire livrer ?",
+    "source": "f7b44840"
+  },
+  "hoeren-b1-75/lines/0/translation": {
+    "text": "Bonsoir, Regina Falk. Je donne des cours de cuisine pour débutants, et certains adultes ne savent pas faire un œuf au plat le premier jour.",
+    "source": "29e19514"
+  },
+  "hoeren-b1-75/lines/1/translation": {
+    "text": "Bonsoir, Minh Tran. Je suis programmeur, je vis seul et je commande mes repas par application cinq soirs par semaine.",
+    "source": "0314176f"
+  },
+  "hoeren-b1-75/lines/2/translation": {
+    "text": "Cinq fois ! Avez-vous déjà calculé ce que ça coûte par mois ?",
+    "source": "94c94484"
+  },
+  "hoeren-b1-75/lines/3/translation": {
+    "text": "Plus de quatre cents euros, c’est fou, je sais. Mais après dix heures devant l’écran, je n’ai plus la moindre énergie.",
+    "source": "0d907069"
+  },
+  "hoeren-b1-75/lines/4/translation": {
+    "text": "C’est justement là que ça fait du bien de faire quelque chose de ses mains ! Pour moi, couper des légumes est la meilleure détente.",
+    "source": "6b9dc766"
+  },
+  "hoeren-b1-75/lines/5/translation": {
+    "text": "Pour moi, c’est du travail. Et je découvre ainsi des plats du monde entier que je ne réussirais jamais moi-même.",
+    "source": "e5d5cea8"
+  },
+  "hoeren-b1-75/lines/6/translation": {
+    "text": "Mais regardez les déchets ! Chaque repas arrive dans trois boîtes en plastique et un sac.",
+    "source": "46fcb3ed"
+  },
+  "hoeren-b1-75/lines/7/translation": {
+    "text": "Cela me gêne aussi. Mon restaurant utilise donc maintenant des barquettes consignées. Et je pourrais jeter un œil à votre cours pour débutants.",
+    "source": "a117990f"
+  },
+  "hoeren-b1-75/questions/0/explanation": {
+    "text": "[[Das stört mich auch]] : les deux parlent des boîtes en plastique.",
+    "source": "d1835ee2"
+  },
+  "hoeren-b1-75/questions/1/explanation": {
+    "text": "[[habe ich einfach keine Kraft mehr]] : Herr Tran passe dix heures devant l’écran.",
+    "source": "f6197320"
+  },
+  "hoeren-b1-75/questions/2/explanation": {
+    "text": "[[Für mich ist Gemüse schneiden die beste Entspannung]] : [[Entspannung]] veut dire détente.",
+    "source": "c9d17a96"
+  },
+  "hoeren-b1-75/questions/3/explanation": {
+    "text": "[[entdecke ich so Gerichte aus aller Welt]] : c’est un avantage pour Herr Tran.",
+    "source": "59d1c5ab"
+  },
+  "hoeren-b1-75/questions/4/explanation": {
+    "text": "[[was das im Monat kostet]] : elle demande le prix, et il l’avoue : [[das ist verrückt, ich weiß]].",
+    "source": "7d3e9733"
+  },
+  "hoeren-b1-76/title": {
+    "text": "La répétition de la chorale",
+    "source": "05e7fa8f"
+  },
+  "hoeren-b1-76/lines/0/translation": {
+    "text": "Chère Fatma, c’est Gudrun, de la chorale. Tu nous as manqué lundi ! J’espère que ta voix va mieux.",
+    "source": "7ae74197"
+  },
+  "hoeren-b1-76/lines/1/translation": {
+    "text": "L’essentiel en bref : notre concert n’aura pas lieu à l’église, où le chauffage est en panne, mais dans la grande salle de l’école de musique.",
+    "source": "21f6fdb0"
+  },
+  "hoeren-b1-76/lines/2/translation": {
+    "text": "Dimanche, nous nous retrouvons dès trois heures et demie pour nous échauffer la voix ; le concert commence à cinq heures.",
+    "source": "e63d33ed"
+  },
+  "hoeren-b1-76/lines/3/translation": {
+    "text": "Tout le monde porte du noir avec quelque chose de rouge, une écharpe par exemple. Tu en as une ? Sinon, je te prête la mienne.",
+    "source": "66c7c33a"
+  },
+  "hoeren-b1-76/lines/4/translation": {
+    "text": "Encore une demande : pourrais-tu préparer tes délicieuses feuilles de vigne farcies pour le buffet ?",
+    "source": "bfecb8e1"
+  },
+  "hoeren-b1-76/questions/0/explanation": {
+    "text": "[[Wir haben dich am Montag vermisst]] : elle avait un problème de voix.",
+    "source": "58d1fa23"
+  },
+  "hoeren-b1-76/questions/1/explanation": {
+    "text": "[[dort ist die Heizung kaputt]] : il y fait donc froid.",
+    "source": "ccb8c838"
+  },
+  "hoeren-b1-76/questions/2/explanation": {
+    "text": "[[schon um halb vier zum Einsingen]] : cinq heures, c’est le début du concert.",
+    "source": "cec52565"
+  },
+  "hoeren-b1-76/questions/3/explanation": {
+    "text": "[[Könntest du für das Buffet deine köstlichen gefüllten Weinblätter machen]] : une demande polie avec [[könntest]].",
+    "source": "b636f89a"
+  },
+  "hoeren-b1-77/title": {
+    "text": "Soirée d’information : étudier à l’étranger",
+    "source": "02d99e5d"
+  },
+  "hoeren-b1-77/lines/0/translation": {
+    "text": "Bonsoir, chers étudiants ! Je suis Franka Möller, du bureau international, et j’ai moi-même passé un semestre en Finlande, en plein hiver.",
+    "source": "4e79420f"
+  },
+  "hoeren-b1-77/lines/1/translation": {
+    "text": "Notre université a cent vingt partenaires dans trente pays. Vous n’y payez pas de frais d’inscription, seulement le loyer et la nourriture.",
+    "source": "d9cb2b90"
+  },
+  "hoeren-b1-77/lines/2/translation": {
+    "text": "Commencez tôt ! Entre la candidature et le départ, il s’écoule généralement dix à douze mois.",
+    "source": "d75d0384"
+  },
+  "hoeren-b1-77/lines/3/translation": {
+    "text": "Un dossier parfait n’est pas décisif. Nous lisons surtout votre lettre, où vous expliquez pourquoi vous voulez aller précisément là-bas.",
+    "source": "a6bad8ec"
+  },
+  "hoeren-b1-77/lines/4/translation": {
+    "text": "Faites confirmer par écrit à l’avance quels cours seront reconnus chez nous. Sinon, vous perdrez une demi-année.",
+    "source": "7cb24529"
+  },
+  "hoeren-b1-77/lines/5/translation": {
+    "text": "Et si le mal du pays arrive ? Pour moi, le pire a été la troisième semaine. Ensuite, je ne voulais plus du tout rentrer !",
+    "source": "fb73717b"
+  },
+  "hoeren-b1-77/questions/0/explanation": {
+    "text": "[[Dort zahlen Sie keine Studiengebühren]] : le loyer et la nourriture restent à sa charge.",
+    "source": "dcc5619c"
+  },
+  "hoeren-b1-77/questions/1/explanation": {
+    "text": "[[Zwischen der Bewerbung und der Abreise liegen meistens zehn bis zwölf Monate]] : elle conseille donc de commencer tôt.",
+    "source": "c783eb2b"
+  },
+  "hoeren-b1-77/questions/2/explanation": {
+    "text": "[[Wir lesen vor allem Ihren Brief]] : [[vor allem]] veut dire surtout.",
+    "source": "a8482907"
+  },
+  "hoeren-b1-77/questions/3/explanation": {
+    "text": "[[welche Kurse bei uns anerkannt werden]] : [[anerkennen]] veut dire reconnaître, valider.",
+    "source": "03e3f203"
+  },
+  "hoeren-b1-77/questions/4/explanation": {
+    "text": "[[Danach wollte ich gar nicht mehr zurück]] : la troisième semaine a été la plus dure.",
+    "source": "fa3375a0"
+  },
+  "hoeren-b1-78/title": {
+    "text": "La vieille voiture",
+    "source": "729ac08e"
+  },
+  "hoeren-b1-78/lines/0/translation": {
+    "text": "Dunja, toi qui t’y connais en voitures. La mienne est encore au garage.",
+    "source": "343ee77a"
+  },
+  "hoeren-b1-78/lines/1/translation": {
+    "text": "Le break bleu ? Il a au moins quinze ans ! Qu’est-ce qu’il a ?",
+    "source": "7d7d274b"
+  },
+  "hoeren-b1-78/lines/2/translation": {
+    "text": "Dix-huit. L’embrayage est mort et cela coûterait mille deux cents euros. Est-ce que ça vaut encore la peine ?",
+    "source": "ab1c4230"
+  },
+  "hoeren-b1-78/lines/3/translation": {
+    "text": "Honnêtement : non. Vends-la à un bricoleur, tu en tireras sûrement encore cinq cents euros.",
+    "source": "15728d16"
+  },
+  "hoeren-b1-78/lines/4/translation": {
+    "text": "Ça me fait mal au cœur. Avec elle, nous sommes allés jusqu’en Sicile, et ma fille y a appris à marcher, enfin, à se tenir debout !",
+    "source": "8d102144"
+  },
+  "hoeren-b1-78/lines/5/translation": {
+    "text": "Tes souvenirs, tu les gardes. As-tu vraiment besoin d’une voiture tous les jours ?",
+    "source": "7b64d3e7"
+  },
+  "hoeren-b1-78/lines/6/translation": {
+    "text": "En fait, seulement pour les grosses courses et quand nous allons voir mes parents.",
+    "source": "ff92fe2b"
+  },
+  "hoeren-b1-78/lines/7/translation": {
+    "text": "Alors essaie l’autopartage ! Il y a deux voitures au coin de votre rue, je les utilise depuis trois ans et la mienne ne m’a jamais manqué.",
+    "source": "f324967a"
+  },
+  "hoeren-b1-78/questions/0/explanation": {
+    "text": "[[Ganz ehrlich: nein]] : elle lui conseille de la vendre.",
+    "source": "4404873f"
+  },
+  "hoeren-b1-78/questions/1/explanation": {
+    "text": "[[Mir fällt das schwer]] : à cause des souvenirs : la Sicile, sa fille.",
+    "source": "2ae2a586"
+  },
+  "hoeren-b1-78/questions/2/explanation": {
+    "text": "[[Eigentlich nur für den Großeinkauf]] : et pour aller voir ses parents.",
+    "source": "cc066c9c"
+  },
+  "hoeren-b1-78/questions/3/explanation": {
+    "text": "[[habe mein eigenes Auto nie vermisst]] : elle utilise l’autopartage depuis trois ans.",
+    "source": "1d95f265"
+  },
+  "hoeren-b1-78/questions/4/explanation": {
+    "text": "[[An eurer Ecke stehen zwei Wagen]] : juste au coin de la rue.",
+    "source": "b6186b6b"
+  },
+  "hoeren-b1-79/title": {
+    "text": "Au muséum d’histoire naturelle",
+    "source": "f52762a9"
+  },
+  "hoeren-b1-79/lines/0/translation": {
+    "text": "Chers visiteurs, notre visite guidée des dinosaures commence dans dix minutes dans la cour vitrée.",
+    "source": "e9f4f61e"
+  },
+  "hoeren-b1-79/lines/1/translation": {
+    "text": "Elle est comprise dans le prix d’entrée, mais le groupe est limité à vingt personnes. Premiers arrivés, premiers servis !",
+    "source": "877352ac"
+  },
+  "hoeren-b1-79/lines/2/translation": {
+    "text": "La salle des papillons reste malheureusement fermée aujourd’hui, car on y installe une nouvelle ventilation.",
+    "source": "cb91ed83"
+  },
+  "hoeren-b1-79/lines/3/translation": {
+    "text": "Pour les enfants, un livret d’énigmes est disponible au point d’information. Qui répond à tout reçoit une vraie petite dent de requin.",
+    "source": "cd2d34f5"
+  },
+  "hoeren-b1-79/lines/4/translation": {
+    "text": "Rappelez-vous que manger et boire n’est permis qu’au café du musée.",
+    "source": "4ec03662"
+  },
+  "hoeren-b1-79/questions/0/explanation": {
+    "text": "[[Sie ist im Eintrittspreis enthalten]] : [[enthalten]] veut dire inclus.",
+    "source": "2e5ffe3b"
+  },
+  "hoeren-b1-79/questions/1/explanation": {
+    "text": "[[Wer zuerst kommt, ist dabei]] : car il n’y a que vingt places.",
+    "source": "2852deca"
+  },
+  "hoeren-b1-79/questions/2/explanation": {
+    "text": "[[bleibt heute leider geschlossen]] : à cause de travaux.",
+    "source": "ed25da4b"
+  },
+  "hoeren-b1-79/questions/3/explanation": {
+    "text": "[[einen echten kleinen Haifischzahn]] : le livret, tout le monde le reçoit.",
+    "source": "be2ec1b8"
+  },
+  "hoeren-b1-80/title": {
+    "text": "Débat : des chiens au bureau",
+    "source": "67279455"
+  },
+  "hoeren-b1-80/lines/0/translation": {
+    "text": "Bonjour ! Je m’appelle Wencke Petersen et je viens chaque jour à l’agence de publicité avec mon teckel Bruno. Les clients demandent maintenant d’abord de ses nouvelles.",
+    "source": "72529599"
+  },
+  "hoeren-b1-80/lines/1/translation": {
+    "text": "Bonjour, Rami Haddad, comptable. Dans mon service, il y avait deux chiens, et je suis allergique. Ce n’était pas un plaisir.",
+    "source": "b2abbd49"
+  },
+  "hoeren-b1-80/lines/2/translation": {
+    "text": "Oh, j’en suis désolée. En cas d’allergie, le chien doit évidemment rester à la maison, cela ne se discute pas.",
+    "source": "40541f2e"
+  },
+  "hoeren-b1-80/lines/3/translation": {
+    "text": "Merci, mais j’ai quand même dû me justifier pendant des mois. Personne ne veut être celui qui interdit le gentil chien.",
+    "source": "f19a1f16"
+  },
+  "hoeren-b1-80/lines/4/translation": {
+    "text": "Le midi, je sors avec Bruno et des collègues viennent souvent. Sans lui, nous mangerions tous à notre bureau.",
+    "source": "93be2b3c"
+  },
+  "hoeren-b1-80/lines/5/translation": {
+    "text": "Que les animaux améliorent l’ambiance, je ne le conteste pas. Mais un chien couché huit heures sous une table n’est pas heureux !",
+    "source": "0c6217db"
+  },
+  "hoeren-b1-80/lines/6/translation": {
+    "text": "Seul dans l’appartement, il serait encore plus triste. Et nous avons des règles claires : pas d’aboiements, pas de cuisine, pas de réunions.",
+    "source": "79cc2c15"
+  },
+  "hoeren-b1-80/lines/7/translation": {
+    "text": "Avec de telles règles et une pièce sans chien, je pourrais l’accepter. L’important est de consulter tout le monde avant, et anonymement.",
+    "source": "8909c429"
+  },
+  "hoeren-b1-80/questions/0/explanation": {
+    "text": "[[Dass Tiere die Stimmung heben, will ich gar nicht bestreiten]] : Herr Haddad ne le nie pas, et Frau Petersen le vit chaque jour.",
+    "source": "51e6bfb9"
+  },
+  "hoeren-b1-80/questions/1/explanation": {
+    "text": "[[musste mich trotzdem monatelang rechtfertigen]] : Herr Haddad l’a vécu lui-même.",
+    "source": "5a01e4a8"
+  },
+  "hoeren-b1-80/questions/2/explanation": {
+    "text": "[[Ohne ihn würden wir alle am Schreibtisch essen]] : Frau Petersen sort avec son chien le midi.",
+    "source": "200fd006"
+  },
+  "hoeren-b1-80/questions/3/explanation": {
+    "text": "[[Mit solchen Regeln und einem Raum ohne Hunde könnte ich leben]] : elle cite les règles, et il les accepte.",
+    "source": "71c31e44"
+  },
+  "hoeren-b1-80/questions/4/explanation": {
+    "text": "[[ist doch nicht glücklich]] : Herr Haddad pense au chien lui-même.",
+    "source": "e29dbffe"
+  },
+  "hoeren-b1-81/title": {
+    "text": "La dernière émission",
+    "source": "5f0fa36d"
+  },
+  "hoeren-b1-81/lines/0/translation": {
+    "text": "Bonsoir, mes chers oiseaux de nuit. Vous m’entendez aujourd’hui pour la dernière fois, car après trente et un ans, je quitte la radio.",
+    "source": "9a797ea6"
+  },
+  "hoeren-b1-81/lines/1/translation": {
+    "text": "Ma première émission a d’ailleurs été un désastre : j’ai parlé pendant vingt minutes sans allumer le micro !",
+    "source": "cd210cfc"
+  },
+  "hoeren-b1-81/lines/2/translation": {
+    "text": "Le plus beau, c’étaient vos appels. Deux auditeurs se sont rencontrés grâce à cette émission et se sont mariés plus tard.",
+    "source": "e447bda8"
+  },
+  "hoeren-b1-81/lines/3/translation": {
+    "text": "Je ne vais pas m’ennuyer : je pars vivre chez ma sœur au Portugal et j’apprendrai enfin à surfer.",
+    "source": "9fe7e89c"
+  },
+  "hoeren-b1-81/lines/4/translation": {
+    "text": "Dès demain, c’est mon collègue Deniz qui vous accueillera ici. Soyez gentils avec lui ! Et maintenant, la chanson par laquelle tout a commencé.",
+    "source": "92fff80f"
+  },
+  "hoeren-b1-81/questions/0/explanation": {
+    "text": "[[ohne das Mikrofon einzuschalten]] : elle a parlé vingt minutes pour rien.",
+    "source": "e80b4cb9"
+  },
+  "hoeren-b1-81/questions/1/explanation": {
+    "text": "[[haben sich durch diese Sendung kennengelernt und später geheiratet]] : c’étaient deux auditeurs.",
+    "source": "eae974c4"
+  },
+  "hoeren-b1-81/questions/2/explanation": {
+    "text": "[[Ich ziehe zu meiner Schwester nach Portugal]] : et elle veut apprendre à surfer.",
+    "source": "4489b650"
+  },
+  "hoeren-b1-81/questions/3/explanation": {
+    "text": "[[Ab morgen begrüßt Sie hier mein Kollege Deniz]] : l’émission continue avec un autre animateur.",
+    "source": "78404710"
+  },
+  "hoeren-b1-82/title": {
+    "text": "Conférence : comment marche la mémoire",
+    "source": "999b1e0b"
+  },
+  "hoeren-b1-82/lines/0/translation": {
+    "text": "Bonjour ! Avant de commencer, retenez trois mots : citron, échelle, lune. Je vous les redemanderai plus tard.",
+    "source": "e6b3c908"
+  },
+  "hoeren-b1-82/lines/1/translation": {
+    "text": "Je suis chercheuse en neurosciences, je m’appelle Olga Brenner et oui, moi aussi, je cherche mes lunettes chaque matin. Oublier est tout à fait normal.",
+    "source": "2abcdee7"
+  },
+  "hoeren-b1-82/lines/2/translation": {
+    "text": "Notre cerveau jette ce qu’il juge sans importance. Sinon, au bout d’une semaine, trop d’informations nous rendraient fous.",
+    "source": "3256705e"
+  },
+  "hoeren-b1-82/lines/3/translation": {
+    "text": "On retient ce qui est lié à une émotion ou à une image. Imaginez donc un citron qui grimpe à l’échelle jusqu’à la lune !",
+    "source": "e4d1dd59"
+  },
+  "hoeren-b1-82/lines/4/translation": {
+    "text": "Pour les langues, cela veut dire : n’apprenez jamais les mots en liste, mais dans de petites histoires drôles.",
+    "source": "c203c977"
+  },
+  "hoeren-b1-82/lines/5/translation": {
+    "text": "Et dormez ensuite ! La nuit, le cerveau trie ce que vous avez appris le jour. Alors, quels étaient les trois mots ?",
+    "source": "6f191b68"
+  },
+  "hoeren-b1-82/questions/0/explanation": {
+    "text": "[[Vergessen ist nämlich völlig normal]] : elle aussi perd ses lunettes.",
+    "source": "cd3493eb"
+  },
+  "hoeren-b1-82/questions/1/explanation": {
+    "text": "[[Unser Gehirn wirft weg, was es für unwichtig hält]] : [[wegwerfen]] veut dire jeter.",
+    "source": "d8279e41"
+  },
+  "hoeren-b1-82/questions/2/explanation": {
+    "text": "[[was mit einem Gefühl oder einem Bild verbunden ist]] : l’image relie les trois mots.",
+    "source": "6620efdb"
+  },
+  "hoeren-b1-82/questions/3/explanation": {
+    "text": "[[in lustigen kleinen Geschichten]] : une simple liste ne suffit pas.",
+    "source": "0c6c7eec"
+  },
+  "hoeren-b1-82/questions/4/explanation": {
+    "text": "[[In der Nacht sortiert das Gehirn, was Sie am Tag gelernt haben]] : [[sortieren]] et [[ordnen]] : trier, ranger.",
+    "source": "2073ce61"
+  },
+  "hoeren-b1-83/title": {
+    "text": "Après l’examen d’allemand",
+    "source": "e19a2b8b"
+  },
+  "hoeren-b1-83/lines/0/translation": {
+    "text": "Bachir, te voilà enfin ! Alors, cet examen ?",
+    "source": "8cff25f3"
+  },
+  "hoeren-b1-83/lines/1/translation": {
+    "text": "Demande-moi dans quatre semaines, quand j’aurai le résultat. Mais j’ai un bon pressentiment, sauf pour l’écrit.",
+    "source": "adc67474"
+  },
+  "hoeren-b1-83/lines/2/translation": {
+    "text": "Pourquoi ? Tu t’es pourtant tellement entraîné.",
+    "source": "0c3a5ef5"
+  },
+  "hoeren-b1-83/lines/3/translation": {
+    "text": "J’ai manqué de temps. Il manque sûrement vingt mots au dernier texte.",
+    "source": "31f53171"
+  },
+  "hoeren-b1-83/lines/4/translation": {
+    "text": "Ce n’est pas si grave si le reste est juste. Et l’écoute ? C’est ce qui te faisait le plus peur.",
+    "source": "69989128"
+  },
+  "hoeren-b1-83/lines/5/translation": {
+    "text": "Étonnamment bien ! J’ai fait un exercice par jour pendant trois mois, et cela a payé.",
+    "source": "234239bc"
+  },
+  "hoeren-b1-83/lines/6/translation": {
+    "text": "Je suis fière de toi. Tu te souviens que, la première fois, tu ne savais dire que « bonjour » ?",
+    "source": "a4ad7d29"
+  },
+  "hoeren-b1-83/lines/7/translation": {
+    "text": "Et aujourd’hui, je parle trop ! Viens, je t’offre une part de gâteau, quel que soit le résultat.",
+    "source": "4f044dc4"
+  },
+  "hoeren-b1-83/questions/0/explanation": {
+    "text": "[[Frag mich in vier Wochen, dann kommt das Ergebnis]] : il doit attendre presque un mois.",
+    "source": "5fe9998b"
+  },
+  "hoeren-b1-83/questions/1/explanation": {
+    "text": "[[Mir ist die Zeit davongelaufen]] : c’est-à-dire que le temps n’a pas suffi.",
+    "source": "ae092d71"
+  },
+  "hoeren-b1-83/questions/2/explanation": {
+    "text": "[[Das lief überraschend gut]] : il en avait seulement peur avant.",
+    "source": "d51be564"
+  },
+  "hoeren-b1-83/questions/3/explanation": {
+    "text": "[[drei Monate lang jeden Tag eine Aufgabe]] : [[regelmäßig]] veut dire régulièrement.",
+    "source": "5608f005"
+  },
+  "hoeren-b1-83/questions/4/explanation": {
+    "text": "[[egal wie es ausgeht]] : c’est-à-dire quel que soit le résultat.",
+    "source": "4ada7e70"
+  },
+  "hoeren-b1-84/title": {
+    "text": "Chut, une surprise !",
+    "source": "dabc6f61"
+  },
+  "hoeren-b1-84/lines/0/translation": {
+    "text": "Salut Walid, c’est Annabell. Efface ce message dès que tu l’as écouté, Greta ne doit se douter de rien !",
+    "source": "f8a07396"
+  },
+  "hoeren-b1-84/lines/1/translation": {
+    "text": "Vendredi, elle a trente ans et nous organisons en secret une fête dans le jardin de ses parents.",
+    "source": "8d4b52f3"
+  },
+  "hoeren-b1-84/lines/2/translation": {
+    "text": "Tu es le seul dont elle ne se méfie jamais. Pourrais-tu passer la prendre à six heures sous un prétexte quelconque ? Dis par exemple que ton vélo est cassé.",
+    "source": "ba703f3e"
+  },
+  "hoeren-b1-84/lines/3/translation": {
+    "text": "Les autres invités arrivent dès cinq heures et se gareront dans la rue voisine pour qu’elle ne voie pas les voitures.",
+    "source": "a129dbc1"
+  },
+  "hoeren-b1-84/lines/4/translation": {
+    "text": "Pour le cadeau, nous nous cotisons, dix euros par personne suffisent. Écris-moi si tu viens, mais pas dans notre groupe commun !",
+    "source": "1a321905"
+  },
+  "hoeren-b1-84/questions/0/explanation": {
+    "text": "[[Greta darf nichts merken]] : la fête est une surprise.",
+    "source": "af1a5c03"
+  },
+  "hoeren-b1-84/questions/1/explanation": {
+    "text": "[[sie um sechs unter irgendeinem Vorwand abholen]] : [[Vorwand]] : un prétexte.",
+    "source": "d68d661f"
+  },
+  "hoeren-b1-84/questions/2/explanation": {
+    "text": "[[parken in der Nebenstraße]] : pour que Greta ne voie pas les voitures.",
+    "source": "f34a8053"
+  },
+  "hoeren-b1-84/questions/3/explanation": {
+    "text": "[[Für das Geschenk legen wir zusammen]] : [[zusammenlegen]] : se cotiser.",
+    "source": "e26878ca"
+  }
+}

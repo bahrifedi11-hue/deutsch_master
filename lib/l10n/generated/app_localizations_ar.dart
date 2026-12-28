@@ -3606,6 +3606,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get listeningKindInterview => 'مقابلة';
 
   @override
+  String get listeningKindLecture => 'محاضرة أو جولة';
+
+  @override
+  String get listeningKindDiscussion => 'نقاش: من قال هذا؟';
+
+  @override
   String listeningInstruction(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

@@ -3572,6 +3572,12 @@ class AppLocalizationsFr extends AppLocalizations {
   String get listeningKindInterview => 'Interview';
 
   @override
+  String get listeningKindLecture => 'Exposé ou visite guidée';
+
+  @override
+  String get listeningKindDiscussion => 'Débat : qui dit quoi ?';
+
+  @override
   String listeningInstruction(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

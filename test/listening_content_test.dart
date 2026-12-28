@@ -8,10 +8,10 @@ import 'package:deutsch_master/models/listening.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// تمرين لكل نهار في هدف المستوى.
-const _count = {'A1': 56, 'A2': 70};
+const _count = {'A1': 56, 'A2': 70, 'B1': 84};
 
 /// المدّة التقريبية بالثواني، قريبة من الصيغة الرسمية.
-const _seconds = {'A1': (20, 45), 'A2': (30, 90)};
+const _seconds = {'A1': (20, 45), 'A2': (30, 90), 'B1': (40, 150)};
 
 String _norm(String s) => s.toLowerCase().replaceAll(RegExp('[^a-zäöüß ]'), '');
 
@@ -67,6 +67,36 @@ void main() {
         ListeningKind.interview,
       },
     );
+    expect(
+      {for (final u in of('B1')) u.kind},
+      {
+        ListeningKind.message,
+        ListeningKind.announcement,
+        ListeningKind.radio,
+        ListeningKind.lecture,
+        ListeningKind.dialogue,
+        ListeningKind.discussion,
+      },
+    );
+  });
+
+  test('B1: السماع كيف الصيغة الرسمية، والنقاش بين زوز معروفين', () {
+    for (final u in of('B1')) {
+      final once =
+          u.kind == ListeningKind.lecture || u.kind == ListeningKind.dialogue;
+      expect(u.plays, once ? 1 : 2, reason: u.id);
+      if (u.kind != ListeningKind.discussion) continue;
+      final speakers = {for (final l in u.lines) l.speaker};
+      expect(speakers, hasLength(2), reason: u.id);
+      for (final q in u.questions) {
+        expect(q.options, [...speakers, 'Beide'], reason: u.id);
+      }
+      // الصوتين ينجمو يتشابهو: كل ضيف يقول اسمو في أوّل جملة ليه.
+      for (final s in speakers) {
+        final first = u.lines.firstWhere((l) => l.speaker == s).german;
+        expect(first, contains(s.split(' ').last), reason: '${u.id}: $s');
+      }
+    }
   });
 
   test('الأسئلة: العدد، الخيارات مختلفة، والتفسير بالعربية', () {

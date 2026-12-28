@@ -894,6 +894,8 @@
   "listeningKindRadio": "On the radio",
   "listeningKindWeek": "Conversation about the week",
   "listeningKindInterview": "Interview",
+  "listeningKindLecture": "Talk or guided tour",
+  "listeningKindDiscussion": "Discussion: who says what?",
   "listeningInstruction": "{count, plural, =1{Read the questions first. You can play the recording only once, as in the exam.} =2{Read the questions first. You can play the recording twice, as in the exam.} other{Read the questions first. You can play the recording {count} times.}}",
   "listeningPassed": "Excellent! {percent}% correct. Read the explanations, then go on to the text.",
   "listeningFailed": "{percent}% correct; you need {pass}%. Read the explanations and the text, then try again.",

@@ -110,6 +110,8 @@ extension ListeningLabels on AppLocalizations {
     ListeningKind.radio => listeningKindRadio,
     ListeningKind.week => listeningKindWeek,
     ListeningKind.interview => listeningKindInterview,
+    ListeningKind.lecture => listeningKindLecture,
+    ListeningKind.discussion => listeningKindDiscussion,
   };
 }
 
