@@ -3,6 +3,7 @@ import '../models/conversation.dart';
 import '../models/exam.dart';
 import '../models/exercise.dart';
 import '../models/lesson.dart';
+import '../models/listening.dart';
 import '../models/reading.dart';
 import '../models/word.dart';
 import '../models/writing.dart';
@@ -32,6 +33,7 @@ bool isSourceText(String text) => _arabic.hasMatch(text);
 /// - `level/<code>/title|description`
 /// - `<topicId>/title`،
 ///   `<topicId>/<level>/dialogue|phrases|questions/<i>/translation` (المحادثة)
+/// - `<unitId>/title|lines/<i>/translation|questions/<i>/explanation` (الاستماع)
 /// - `<partId>/opening|body|closing/<i>/translation`، `<partId>/checklist/<i>`،
 ///   و`<taskId>/title|situation|points/<i>/…` (الكتابة، [writingUnit])
 ///
@@ -187,6 +189,31 @@ class ContentWalker {
         phrases: _phrases('$key/phrases', u.phrases),
         questions: _phrases('$key/questions', u.questions),
       );
+
+  // ── الاستماع ─────────────────────────────────────────────────────────
+
+  ListeningUnit listeningUnit(ListeningUnit u) => ListeningUnit(
+    id: u.id,
+    levelCode: u.levelCode,
+    kind: u.kind,
+    plays: u.plays,
+    titleGerman: u.titleGerman,
+    title: _s('${u.id}/title', u.title),
+    lines: [
+      for (final (i, l) in u.lines.indexed)
+        DialogueLine(
+          l.speaker,
+          l.german,
+          _s('${u.id}/lines/$i/translation', l.translation),
+        ),
+    ],
+    questions: [
+      for (final (i, q) in u.questions.indexed)
+        q.withExplanation(
+          _s('${u.id}/questions/$i/explanation', q.explanation),
+        ),
+    ],
+  );
 
   // ── الكتابة ──────────────────────────────────────────────────────────
 

@@ -11,9 +11,12 @@ import '../../widgets/speak_button.dart';
 /// الحوار النموذجي بفقاعات: المتكلّم الأوّل أبيض والثاني أسود. يتسمع كامل
 /// بصوتين (والجملة اللي تتقرا بحدّ أحمر)، ولا جملة بالضغط عليها.
 class DialogueView extends StatefulWidget {
-  const DialogueView({super.key, required this.lines});
+  const DialogueView({super.key, required this.lines, this.playLabel});
 
   final List<DialogueLine> lines;
+
+  /// نص زرّ التشغيل؛ null: «استمع إلى الحوار».
+  final String? playLabel;
 
   @override
   State<DialogueView> createState() => _DialogueViewState();
@@ -91,7 +94,11 @@ class _DialogueViewState extends State<DialogueView> {
           ),
           onPressed: _playingAll ? _stop : () => _play(0, widget.lines.length),
           icon: Icon(_playingAll ? Icons.stop : Icons.play_arrow),
-          label: Text(_playingAll ? l10n.stop : l10n.conversationPlayAll),
+          label: Text(
+            _playingAll
+                ? l10n.stop
+                : widget.playLabel ?? l10n.conversationPlayAll,
+          ),
         ),
         SwitchListTile(
           key: const ValueKey('dialogue-translation'),

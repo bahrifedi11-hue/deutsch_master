@@ -19,6 +19,7 @@ import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/exam_catalog.dart';
+import 'package:deutsch_master/data/listening_catalog.dart';
 import 'package:deutsch_master/data/writing_catalog.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -32,6 +33,7 @@ void main() {
       practiceExams: ExamCatalog.all,
       conversations: ConversationCatalog.all,
       writing: WritingCatalog.all,
+      listening: ListeningCatalog.all,
     );
     final files = contentFiles(Course.levels, all);
 
@@ -82,10 +84,12 @@ void main() {
 }
 
 /// محتوى كل نهار مجمّع: مواضيع المحادثة متاع مستوى واحد في
-/// `conversations_<level>`، ومهام الكتابة من الرابعة في `<part>_daily`.
+/// `conversations_<level>`، والاستماع في `listening_<level>`، ومهام الكتابة من الرابعة في `<part>_daily`.
 String _groupFile(String id) {
   final conversation = RegExp(r'^conv-([abc]\d)-').firstMatch(id);
   if (conversation != null) return 'conversations_${conversation[1]}';
+  final listening = RegExp(r'^hoeren-([abc]\d)-').firstMatch(id);
+  if (listening != null) return 'listening_${listening[1]}';
   final task = RegExp(r'^(schreiben-[abc]\d-\d)-(\d+)$').firstMatch(id);
   if (task != null && int.parse(task[2]!) > 3) return '${task[1]}_daily';
   return id;

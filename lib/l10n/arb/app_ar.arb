@@ -3006,5 +3006,78 @@
         "type": "String"
       }
     }
-  }
+  },
+  "playedOnce": "استمعت إليه مرة واحدة",
+  "countExercisesOblique": "{count, plural, zero{{count} تمارين} =1{تمرين واحد} =2{تمرينين} few{{count} تمارين} many{{count} تمريناً} other{{count} تمرين}}",
+  "@countExercisesOblique": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "listeningName": "الاستماع",
+  "listeningTitle": "الاستماع {level}",
+  "@listeningTitle": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "listeningListIntro": "اقرأ الأسئلة أولاً، ثم استمع وأجب. بعد التصحيح ترى النص المكتوب وتستمع إليه جملة بجملة. يُفتح تمرين جديد كل يوم.",
+  "listeningAllDone": "أكملت كل تمارين الاستماع في هذا المستوى",
+  "listeningKindDialogue": "محادثة قصيرة",
+  "listeningKindAnnouncement": "إعلان في مكان عام",
+  "listeningKindMessage": "رسالة هاتفية",
+  "listeningKindRadio": "من الراديو",
+  "listeningKindWeek": "محادثة عن أيام الأسبوع",
+  "listeningKindInterview": "مقابلة",
+  "listeningInstruction": "{count, plural, =1{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل مرة واحدة فقط، كما في الامتحان.} =2{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل مرتين، كما في الامتحان.} other{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل {count} مرات.}}",
+  "@listeningInstruction": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "listeningPassed": "ممتاز! أجبت عن {percent}% بشكل صحيح. اقرأ التفسير، ثم انتقل إلى النص.",
+  "@listeningPassed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "listeningFailed": "أجبت عن {percent}% بشكل صحيح، والنجاح من {pass}%. اقرأ التفسير والنص، ثم أعد التمرين.",
+  "@listeningFailed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "pass": {
+        "type": "int"
+      }
+    }
+  },
+  "listeningToTranscript": "إلى النص المكتوب",
+  "listeningTranscriptHint": "استمع إلى النص كاملاً، أو اضغط على جملة لتسمعها وحدها.",
+  "listeningPlayTranscript": "استمع إلى النص",
+  "listeningFinished": "أحسنت! أكملت تمرين «{title}».",
+  "@listeningFinished": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "listeningNext": "التمرين التالي: {title}",
+  "@listeningNext": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "listeningBack": "العودة إلى التمارين"
 }

@@ -1,6 +1,7 @@
 import '../data/course.dart';
 import '../models/conversation.dart';
 import '../models/exam.dart';
+import '../models/listening.dart';
 import '../models/writing.dart';
 import 'content_translations.dart';
 import 'content_walker.dart';
@@ -13,6 +14,7 @@ class LocalizedContent {
     required this.practiceExams,
     this.conversations = const [],
     this.writing = const [],
+    this.listening = const [],
     this.untranslated = const {},
   });
 
@@ -22,6 +24,7 @@ class LocalizedContent {
     this.practiceExams, [
     this.conversations = const [],
     this.writing = const [],
+    this.listening = const [],
   ]) : untranslated = const {};
 
   final List<LevelDefinition> levels;
@@ -34,6 +37,9 @@ class LocalizedContent {
 
   /// أجزاء الكتابة ومهامها.
   final List<WritingPart> writing;
+
+  /// تمارين الاستماع.
+  final List<ListeningUnit> listening;
 
   /// معرّفات الدروس والامتحانات اللي فيها نص واحد على الأقل ما تترجمش
   /// (ولا ترجمتو قديمة). هاذم ما يتعرضوش بنص لغة: يتقفلو «قيد الترجمة».
@@ -48,7 +54,7 @@ class LocalizedContent {
 ///   كان نص واحد ناقص، يتسجّل في [LocalizedContent.untranslated] ونصوصو
 ///   تقعد بلغة المصدر (الواجهة تقفلو). عنوان الدرس يتعرض حتى وهو مقفول،
 ///   فيتترجم وحدو.
-/// - **موضوع المحادثة**: كيف الدرس، كامل ولا يتقفل.
+/// - **موضوع المحادثة وتمرين الاستماع**: كيف الدرس، كامل ولا يتقفل.
 /// - **مهمّة الكتابة**: نفس الشي؛ وكان الجمل الجاهزة متاع الجزء ناقصة،
 ///   مهامو الكل يتقفلو.
 /// - **أسماء المستويات وعناوين النصوص**: الناقص يقعد بلغة المصدر.
@@ -62,6 +68,7 @@ class ContentLocalizer {
     List<PracticeExam> practiceExams = const [],
     List<ConversationTopic> conversations = const [],
     List<WritingPart> writing = const [],
+    List<ListeningUnit> listening = const [],
   }) {
     final untranslated = <String>{};
     final missing = <String>{};
@@ -130,6 +137,10 @@ class ContentLocalizer {
           complete(t.id, t, () => walker.conversation(t)),
       ],
       writing: [for (final p in writing) writingPart(p)],
+      listening: [
+        for (final u in listening)
+          complete(u.id, u, () => walker.listeningUnit(u)),
+      ],
       untranslated: untranslated,
     );
   }

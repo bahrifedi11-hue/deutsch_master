@@ -3508,4 +3508,98 @@ class AppLocalizationsEn extends AppLocalizations {
   String leaderboardOvertaken(String name) {
     return '$name overtook you, come back!';
   }
+
+  @override
+  String get playedOnce => 'Played once';
+
+  @override
+  String countExercisesOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count exercises',
+      one: '$count exercise',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listeningName => 'Listening';
+
+  @override
+  String listeningTitle(String level) {
+    return 'Listening $level';
+  }
+
+  @override
+  String get listeningListIntro =>
+      'Read the questions first, then listen and answer. After the correction you see the text and can hear it sentence by sentence. A new exercise opens every day.';
+
+  @override
+  String get listeningAllDone =>
+      'You finished every listening exercise in this level';
+
+  @override
+  String get listeningKindDialogue => 'Short conversation';
+
+  @override
+  String get listeningKindAnnouncement => 'Public announcement';
+
+  @override
+  String get listeningKindMessage => 'Phone message';
+
+  @override
+  String get listeningKindRadio => 'On the radio';
+
+  @override
+  String get listeningKindWeek => 'Conversation about the week';
+
+  @override
+  String get listeningKindInterview => 'Interview';
+
+  @override
+  String listeningInstruction(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'Read the questions first. You can play the recording $count times.',
+      two: 'Read the questions first. You can play the recording twice, as in the exam.',
+      one: 'Read the questions first. You can play the recording only once, as in the exam.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listeningPassed(int percent) {
+    return 'Excellent! $percent% correct. Read the explanations, then go on to the text.';
+  }
+
+  @override
+  String listeningFailed(int percent, int pass) {
+    return '$percent% correct; you need $pass%. Read the explanations and the text, then try again.';
+  }
+
+  @override
+  String get listeningToTranscript => 'Go to the text';
+
+  @override
+  String get listeningTranscriptHint =>
+      'Listen to the whole text, or tap a sentence to hear it on its own.';
+
+  @override
+  String get listeningPlayTranscript => 'Listen to the text';
+
+  @override
+  String listeningFinished(String title) {
+    return 'Well done! You finished the exercise “$title”.';
+  }
+
+  @override
+  String listeningNext(String title) {
+    return 'Next exercise: $title';
+  }
+
+  @override
+  String get listeningBack => 'Back to the exercises';
 }

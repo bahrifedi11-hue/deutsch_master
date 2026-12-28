@@ -185,6 +185,7 @@ Json _mergeCore(Json base, Json local, Json remote) {
     'readingDone': union('readingDone', _earlier),
     'conversations': union('conversations', _earlier),
     'writingDone': union('writingDone', _earlier),
+    'listeningDone': union('listeningDone', _earlier),
     'placement': _mergeValue(
       null,
       local['placement'],
@@ -304,6 +305,7 @@ int _xpOf(String key) => switch (key.split(':').first) {
   'reading' => Xp.reading,
   'conversation' => Xp.conversation,
   'writing' => Xp.writing,
+  'listening' => Xp.listening,
   // `challenge:<اليوم>:<الرقم>:<XP>`، والمعارك `battle-<الرمز>` و`win-<الرمز>`
   // في بلاصة الرقم.
   'challenge' => int.tryParse(key.split(':').last) ?? 0,

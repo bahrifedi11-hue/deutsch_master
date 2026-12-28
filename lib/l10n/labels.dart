@@ -3,6 +3,7 @@
 library;
 
 import '../models/exam.dart';
+import '../models/listening.dart';
 import '../models/motivation.dart';
 import '../models/placement.dart';
 import '../models/study_plan.dart';
@@ -99,6 +100,17 @@ extension ModelLabels on AppLocalizations {
   String planDays(StudyPlan plan) =>
       [for (final d in plan.days.toList()..sort()) weekday(d)]
           .join(listSeparator);
+}
+
+extension ListeningLabels on AppLocalizations {
+  String listeningKind(ListeningKind kind) => switch (kind) {
+    ListeningKind.dialogue => listeningKindDialogue,
+    ListeningKind.announcement => listeningKindAnnouncement,
+    ListeningKind.message => listeningKindMessage,
+    ListeningKind.radio => listeningKindRadio,
+    ListeningKind.week => listeningKindWeek,
+    ListeningKind.interview => listeningKindInterview,
+  };
 }
 
 extension MotivationLabels on AppLocalizations {

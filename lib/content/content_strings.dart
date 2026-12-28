@@ -2,19 +2,21 @@ import '../data/course.dart';
 import '../models/conversation.dart';
 import '../models/exam.dart';
 import '../models/lesson.dart';
+import '../models/listening.dart';
 import '../models/writing.dart';
 import 'content_walker.dart';
 
 export 'content_walker.dart' show isSourceText;
 
 /// النصوص اللي تتترجم في المحتوى (الدروس، الكلمات، النصوص، الامتحانات،
-/// المحادثة، الكتابة، المستويات)، كل واحد بمفتاحو الثابت (الشكل في [ContentWalker]). نفس
-/// المرور اللي يعوّضهم بالترجمة، فالمفاتيح ديما نفسها.
+/// المحادثة، الكتابة، الاستماع، المستويات)، كل واحد بمفتاحو الثابت (الشكل
+/// في [ContentWalker]). نفس المرور اللي يعوّضهم بالترجمة، فالمفاتيح ديما نفسها.
 Map<String, String> courseStrings(
   List<LevelDefinition> levels, {
   List<Exam> practiceExams = const [],
   List<ConversationTopic> conversations = const [],
   List<WritingPart> writing = const [],
+  List<ListeningUnit> listening = const [],
 }) {
   final out = _Strings();
   final walker = ContentWalker(out.add);
@@ -32,6 +34,9 @@ Map<String, String> courseStrings(
       part,
       units: [for (final u in part.units) walker.writingUnit(u)],
     );
+  }
+  for (final unit in listening) {
+    walker.listeningUnit(unit);
   }
   return out.map;
 }

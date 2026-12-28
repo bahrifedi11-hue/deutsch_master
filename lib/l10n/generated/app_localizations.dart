@@ -5413,6 +5413,132 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'{name} فاتك، ارجع!'**
   String leaderboardOvertaken(String name);
+
+  /// No description provided for @playedOnce.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمعت إليه مرة واحدة'**
+  String get playedOnce;
+
+  /// No description provided for @countExercisesOblique.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, zero{{count} تمارين} =1{تمرين واحد} =2{تمرينين} few{{count} تمارين} many{{count} تمريناً} other{{count} تمرين}}'**
+  String countExercisesOblique(int count);
+
+  /// No description provided for @listeningName.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاستماع'**
+  String get listeningName;
+
+  /// No description provided for @listeningTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الاستماع {level}'**
+  String listeningTitle(String level);
+
+  /// No description provided for @listeningListIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقرأ الأسئلة أولاً، ثم استمع وأجب. بعد التصحيح ترى النص المكتوب وتستمع إليه جملة بجملة. يُفتح تمرين جديد كل يوم.'**
+  String get listeningListIntro;
+
+  /// No description provided for @listeningAllDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكملت كل تمارين الاستماع في هذا المستوى'**
+  String get listeningAllDone;
+
+  /// No description provided for @listeningKindDialogue.
+  ///
+  /// In ar, this message translates to:
+  /// **'محادثة قصيرة'**
+  String get listeningKindDialogue;
+
+  /// No description provided for @listeningKindAnnouncement.
+  ///
+  /// In ar, this message translates to:
+  /// **'إعلان في مكان عام'**
+  String get listeningKindAnnouncement;
+
+  /// No description provided for @listeningKindMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'رسالة هاتفية'**
+  String get listeningKindMessage;
+
+  /// No description provided for @listeningKindRadio.
+  ///
+  /// In ar, this message translates to:
+  /// **'من الراديو'**
+  String get listeningKindRadio;
+
+  /// No description provided for @listeningKindWeek.
+  ///
+  /// In ar, this message translates to:
+  /// **'محادثة عن أيام الأسبوع'**
+  String get listeningKindWeek;
+
+  /// No description provided for @listeningKindInterview.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقابلة'**
+  String get listeningKindInterview;
+
+  /// No description provided for @listeningInstruction.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, =1{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل مرة واحدة فقط، كما في الامتحان.} =2{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل مرتين، كما في الامتحان.} other{اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل {count} مرات.}}'**
+  String listeningInstruction(int count);
+
+  /// No description provided for @listeningPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'ممتاز! أجبت عن {percent}% بشكل صحيح. اقرأ التفسير، ثم انتقل إلى النص.'**
+  String listeningPassed(int percent);
+
+  /// No description provided for @listeningFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجبت عن {percent}% بشكل صحيح، والنجاح من {pass}%. اقرأ التفسير والنص، ثم أعد التمرين.'**
+  String listeningFailed(int percent, int pass);
+
+  /// No description provided for @listeningToTranscript.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى النص المكتوب'**
+  String get listeningToTranscript;
+
+  /// No description provided for @listeningTranscriptHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى النص كاملاً، أو اضغط على جملة لتسمعها وحدها.'**
+  String get listeningTranscriptHint;
+
+  /// No description provided for @listeningPlayTranscript.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى النص'**
+  String get listeningPlayTranscript;
+
+  /// No description provided for @listeningFinished.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! أكملت تمرين «{title}».'**
+  String listeningFinished(String title);
+
+  /// No description provided for @listeningNext.
+  ///
+  /// In ar, this message translates to:
+  /// **'التمرين التالي: {title}'**
+  String listeningNext(String title);
+
+  /// No description provided for @listeningBack.
+  ///
+  /// In ar, this message translates to:
+  /// **'العودة إلى التمارين'**
+  String get listeningBack;
 }
 
 class _AppLocalizationsDelegate

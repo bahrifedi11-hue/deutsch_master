@@ -9,14 +9,16 @@ import 'package:deutsch_master/content/content_localizer.dart';
 import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
+import 'package:deutsch_master/data/listening_catalog.dart';
 import 'package:deutsch_master/data/writing_catalog.dart';
 import 'package:deutsch_master/models/reading.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-const _conversations = ['conv-a1-bakery', 'conv-a1-dentist', 'conv-a1-late'];
-const _readings = ['a1-reading-22', 'a1-reading-35', 'a1-reading-53'];
+const _conversations = ['conv-a1-bakery', 'conv-a1-late'];
+const _readings = ['a1-reading-22', 'a1-reading-53'];
 const _forms = ['schreiben-a1-1-04', 'schreiben-a1-1-31'];
 const _messages = ['schreiben-a1-2-13', 'schreiben-a1-2-40'];
+const _listening = ['hoeren-a1-02', 'hoeren-a1-34'];
 
 LocalizedContent _load(String? lang) {
   final levels = [
@@ -29,6 +31,7 @@ LocalizedContent _load(String? lang) {
       const {},
       ConversationCatalog.all,
       WritingCatalog.all,
+      ListeningCatalog.all,
     );
   }
   final files = Directory(ContentTranslations.folder(lang))
@@ -41,6 +44,7 @@ LocalizedContent _load(String? lang) {
     levels,
     conversations: ConversationCatalog.all,
     writing: WritingCatalog.all,
+    listening: ListeningCatalog.all,
   );
 }
 
@@ -157,6 +161,33 @@ void main() {
           ReadingTrueFalse(:final statement, :final answer) =>
             '${i + 1}. $statement — ${answer ? 'Richtig ✓' : 'Falsch ✓'}',
         });
+      }
+      out.writeln();
+      verdict();
+    }
+
+    out
+      ..writeln('# الاستماع')
+      ..writeln();
+    for (final id in _listening) {
+      final all = [
+        for (final c in contents) c.listening.firstWhere((u) => u.id == id),
+      ];
+      final u = all.first;
+      topic(id, u.titleGerman, [for (final t in all) t.title]);
+      header('الألمانية');
+      for (final (i, line) in u.lines.indexed) {
+        row('جملة ${i + 1}', '**${line.speaker}:** ${line.german}', [
+          for (final t in all) t.lines[i].translation,
+        ]);
+      }
+      for (final (i, q) in u.questions.indexed) {
+        final options = [
+          for (final (k, o) in q.options.indexed) k == q.answer ? '$o ✓' : o,
+        ].join(' · ');
+        row('سؤال ${i + 1}', '${q.text}\n$options', [
+          for (final t in all) t.questions[i].explanation,
+        ]);
       }
       out.writeln();
       verdict();

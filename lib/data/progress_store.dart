@@ -33,6 +33,7 @@ class ProgressStore {
   static const _leaderboardAheadKey = 'leaderboard.ahead';
   static const _conversationsKey = 'conversations.done_on';
   static const _writingDoneKey = 'writing.done_on';
+  static const _listeningDoneKey = 'listening.done_on';
   static const _challengesKey = 'challenges.best';
   static const _placementResultKey = 'placement.result';
   static const _placementLevelKey = 'placement.level';
@@ -246,6 +247,17 @@ class ProgressStore {
   Future<void> saveWritingDone(Map<String, String> days) =>
       _writeJson(_writingDoneKey, days);
 
+  // ── الاستماع ──────────────────────────────────────────────────────────
+
+  /// يوم إكمال كل تمرين استماع، بمعرّفو.
+  Map<String, String> loadListeningDone() => {
+    for (final e in (_readJson(_listeningDoneKey) ?? const {}).entries)
+      e.key: '${e.value}',
+  };
+
+  Future<void> saveListeningDone(Map<String, String> days) =>
+      _writeJson(_listeningDoneKey, days);
+
   // ── التحدّي ضدّ الوقت (على الهاتف هذا برك، ما يتزامنش) ──────────────────
 
   /// أحسن نتيجة في كل مجموعة أسئلة، حسب الـ id.
@@ -413,6 +425,7 @@ class ProgressStore {
     'readingDone': _readingDoneKey,
     'conversations': _conversationsKey,
     'writingDone': _writingDoneKey,
+    'listeningDone': _listeningDoneKey,
     'placement': _placementResultKey,
     'plan': _studyPlanKey,
   };

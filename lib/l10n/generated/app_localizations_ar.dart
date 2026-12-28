@@ -3553,4 +3553,100 @@ class AppLocalizationsAr extends AppLocalizations {
   String leaderboardOvertaken(String name) {
     return '$name فاتك، ارجع!';
   }
+
+  @override
+  String get playedOnce => 'استمعت إليه مرة واحدة';
+
+  @override
+  String countExercisesOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count تمرين',
+      many: '$count تمريناً',
+      few: '$count تمارين',
+      two: 'تمرينين',
+      one: 'تمرين واحد',
+      zero: '$count تمارين',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listeningName => 'الاستماع';
+
+  @override
+  String listeningTitle(String level) {
+    return 'الاستماع $level';
+  }
+
+  @override
+  String get listeningListIntro =>
+      'اقرأ الأسئلة أولاً، ثم استمع وأجب. بعد التصحيح ترى النص المكتوب وتستمع إليه جملة بجملة. يُفتح تمرين جديد كل يوم.';
+
+  @override
+  String get listeningAllDone => 'أكملت كل تمارين الاستماع في هذا المستوى';
+
+  @override
+  String get listeningKindDialogue => 'محادثة قصيرة';
+
+  @override
+  String get listeningKindAnnouncement => 'إعلان في مكان عام';
+
+  @override
+  String get listeningKindMessage => 'رسالة هاتفية';
+
+  @override
+  String get listeningKindRadio => 'من الراديو';
+
+  @override
+  String get listeningKindWeek => 'محادثة عن أيام الأسبوع';
+
+  @override
+  String get listeningKindInterview => 'مقابلة';
+
+  @override
+  String listeningInstruction(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل $count مرات.',
+      two: 'اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل مرتين، كما في الامتحان.',
+      one: 'اقرأ الأسئلة أولاً. تستطيع أن تستمع إلى التسجيل مرة واحدة فقط، كما في الامتحان.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listeningPassed(int percent) {
+    return 'ممتاز! أجبت عن $percent% بشكل صحيح. اقرأ التفسير، ثم انتقل إلى النص.';
+  }
+
+  @override
+  String listeningFailed(int percent, int pass) {
+    return 'أجبت عن $percent% بشكل صحيح، والنجاح من $pass%. اقرأ التفسير والنص، ثم أعد التمرين.';
+  }
+
+  @override
+  String get listeningToTranscript => 'إلى النص المكتوب';
+
+  @override
+  String get listeningTranscriptHint =>
+      'استمع إلى النص كاملاً، أو اضغط على جملة لتسمعها وحدها.';
+
+  @override
+  String get listeningPlayTranscript => 'استمع إلى النص';
+
+  @override
+  String listeningFinished(String title) {
+    return 'أحسنت! أكملت تمرين «$title».';
+  }
+
+  @override
+  String listeningNext(String title) {
+    return 'التمرين التالي: $title';
+  }
+
+  @override
+  String get listeningBack => 'العودة إلى التمارين';
 }

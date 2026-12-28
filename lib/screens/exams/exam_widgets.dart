@@ -226,7 +226,7 @@ class ListeningPlayer extends StatelessWidget {
     final label = isPlaying
         ? context.l10n.playing
         : playsLeft == 0
-        ? context.l10n.playedTwice
+        ? (maxPlays == 1 ? context.l10n.playedOnce : context.l10n.playedTwice)
         : context.l10n.speakListen;
     // مشغّل الصوت: الزرّ أسود، وأحمر وقت التشغيل؛ المرّات الباقية نقاط
     // ذهبية.

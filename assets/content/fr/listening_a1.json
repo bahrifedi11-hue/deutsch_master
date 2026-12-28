@@ -1,0 +1,2146 @@
+{
+  "hoeren-a1-01/title": {
+    "text": "Quel appartement ?",
+    "source": "51913dec"
+  },
+  "hoeren-a1-01/lines/0/translation": {
+    "text": "Bonjour ! Je peux vous aider ?",
+    "source": "e4058216"
+  },
+  "hoeren-a1-01/lines/1/translation": {
+    "text": "Oui, s’il vous plaît. Je vais chez la famille Yildiz. Elle habite au troisième étage ?",
+    "source": "7b6f1f05"
+  },
+  "hoeren-a1-01/lines/2/translation": {
+    "text": "Non, au troisième, c’est moi. La famille Yildiz habite au quatrième.",
+    "source": "24e3ba12"
+  },
+  "hoeren-a1-01/lines/3/translation": {
+    "text": "Ah, d’accord. À gauche ou à droite ?",
+    "source": "eec922c2"
+  },
+  "hoeren-a1-01/lines/4/translation": {
+    "text": "À droite, l’appartement avec la porte rouge. Mais l’ascenseur est en panne aujourd’hui.",
+    "source": "32514ca9"
+  },
+  "hoeren-a1-01/lines/5/translation": {
+    "text": "Pas de problème, je prends l’escalier. Merci !",
+    "source": "cf0a529a"
+  },
+  "hoeren-a1-01/questions/0/explanation": {
+    "text": "[[Familie Yildiz wohnt im vierten]]. Au troisième, c’est Mme Lang qui habite.",
+    "source": "3d57954b"
+  },
+  "hoeren-a1-01/questions/1/explanation": {
+    "text": "Mme Lang dit : [[die Wohnung mit der roten Tür]], la porte est donc rouge.",
+    "source": "242bdb97"
+  },
+  "hoeren-a1-01/questions/2/explanation": {
+    "text": "L’ascenseur est en panne, il dit donc : [[dann nehme ich die Treppe]].",
+    "source": "dff5d659"
+  },
+  "hoeren-a1-02/title": {
+    "text": "Le train pour Hambourg",
+    "source": "f1f2b04a"
+  },
+  "hoeren-a1-02/lines/0/translation": {
+    "text": "Attention, voie sept !",
+    "source": "6bc29c73"
+  },
+  "hoeren-a1-02/lines/1/translation": {
+    "text": "Le train pour Hambourg a aujourd’hui vingt minutes de retard.",
+    "source": "24f8422b"
+  },
+  "hoeren-a1-02/lines/2/translation": {
+    "text": "Il ne part pas de la voie sept aujourd’hui, mais de la voie neuf.",
+    "source": "53634f79"
+  },
+  "hoeren-a1-02/lines/3/translation": {
+    "text": "Veuillez vous rendre maintenant à la voie neuf.",
+    "source": "f5cc13dd"
+  },
+  "hoeren-a1-02/lines/4/translation": {
+    "text": "Il n’y a malheureusement pas de restaurant dans le train aujourd’hui.",
+    "source": "a1c2aa1c"
+  },
+  "hoeren-a1-02/questions/0/explanation": {
+    "text": "Le train n’est pas à l’heure : [[zwanzig Minuten Verspätung]], vingt minutes de retard.",
+    "source": "d8a0edd3"
+  },
+  "hoeren-a1-02/questions/1/explanation": {
+    "text": "On le leur demande directement : [[Bitte gehen Sie jetzt zu Gleis neun]].",
+    "source": "9998b823"
+  },
+  "hoeren-a1-02/questions/2/explanation": {
+    "text": "[[kein Restaurant]] : [[kein]] nie le nom, il n’y a pas de restaurant.",
+    "source": "5cf85535"
+  },
+  "hoeren-a1-03/title": {
+    "text": "Le rendez-vous chez le docteur Vogt",
+    "source": "23f96e41"
+  },
+  "hoeren-a1-03/lines/0/translation": {
+    "text": "Bonjour monsieur Karimi, ici le cabinet du docteur Vogt.",
+    "source": "221ba1a8"
+  },
+  "hoeren-a1-03/lines/1/translation": {
+    "text": "Vous avez rendez-vous demain à neuf heures.",
+    "source": "a55cc618"
+  },
+  "hoeren-a1-03/lines/2/translation": {
+    "text": "Malheureusement, le docteur est malade demain.",
+    "source": "1bafaa61"
+  },
+  "hoeren-a1-03/lines/3/translation": {
+    "text": "Pouvez-vous venir jeudi à onze heures ?",
+    "source": "110dccb6"
+  },
+  "hoeren-a1-03/lines/4/translation": {
+    "text": "Appelez-nous aujourd’hui avant dix-sept heures, s’il vous plaît.",
+    "source": "938609b0"
+  },
+  "hoeren-a1-03/lines/5/translation": {
+    "text": "Et apportez votre carte, s’il vous plaît. Au revoir !",
+    "source": "d9f46f8a"
+  },
+  "hoeren-a1-03/questions/0/explanation": {
+    "text": "[[Leider ist der Doktor morgen krank]] : c’est le docteur qui est malade, pas M. Karimi.",
+    "source": "ec8de8b8"
+  },
+  "hoeren-a1-03/questions/1/explanation": {
+    "text": "Le nouveau rendez-vous : [[am Donnerstag um elf Uhr]]. Neuf heures, c’était l’ancien.",
+    "source": "29481be0"
+  },
+  "hoeren-a1-03/questions/2/explanation": {
+    "text": "[[rufen Sie uns heute … an]] : le verbe [[anrufen]] se sépare, [[an]] va à la fin.",
+    "source": "12b2f803"
+  },
+  "hoeren-a1-04/title": {
+    "text": "Commander au restaurant",
+    "source": "85a17aa4"
+  },
+  "hoeren-a1-04/lines/0/translation": {
+    "text": "Bonsoir ! Que désirez-vous manger ?",
+    "source": "f87be4e6"
+  },
+  "hoeren-a1-04/lines/1/translation": {
+    "text": "Je ne mange pas de viande. Vous avez du poisson ?",
+    "source": "3bfab865"
+  },
+  "hoeren-a1-04/lines/2/translation": {
+    "text": "Pas aujourd’hui, malheureusement. Mais la soupe de légumes est très bonne.",
+    "source": "7e2b78d8"
+  },
+  "hoeren-a1-04/lines/3/translation": {
+    "text": "Bien, alors je prends la soupe et une petite salade.",
+    "source": "9171be56"
+  },
+  "hoeren-a1-04/lines/4/translation": {
+    "text": "Et comme boisson ? De l’eau ?",
+    "source": "954f4c83"
+  },
+  "hoeren-a1-04/lines/5/translation": {
+    "text": "Non, plutôt un jus de pomme, s’il vous plaît.",
+    "source": "4106b45d"
+  },
+  "hoeren-a1-04/questions/0/explanation": {
+    "text": "Elle dit : [[dann nehme ich die Suppe und einen kleinen Salat]]. Il n’y a pas de poisson aujourd’hui.",
+    "source": "d3243efa"
+  },
+  "hoeren-a1-04/questions/1/explanation": {
+    "text": "Elle demande du poisson et le serveur répond : [[Heute leider nicht]].",
+    "source": "dcef3cf7"
+  },
+  "hoeren-a1-04/questions/2/explanation": {
+    "text": "[[lieber]] exprime la préférence : elle refuse l’eau et choisit [[einen Apfelsaft]].",
+    "source": "91df7ace"
+  },
+  "hoeren-a1-05/title": {
+    "text": "Les offres du supermarché",
+    "source": "f38a06d0"
+  },
+  "hoeren-a1-05/lines/0/translation": {
+    "text": "Chères clientes, chers clients !",
+    "source": "0a291e70"
+  },
+  "hoeren-a1-05/lines/1/translation": {
+    "text": "Aujourd’hui, les tomates sont très bon marché : le kilo ne coûte qu’un euro cinquante.",
+    "source": "2ae75844"
+  },
+  "hoeren-a1-05/lines/2/translation": {
+    "text": "Notre pain est frais. Vous le trouvez à côté de la caisse.",
+    "source": "3a9fefd5"
+  },
+  "hoeren-a1-05/lines/3/translation": {
+    "text": "Attention : nous fermons aujourd’hui dès dix-huit heures.",
+    "source": "88a0267e"
+  },
+  "hoeren-a1-05/lines/4/translation": {
+    "text": "Demain, nous sommes de nouveau là jusqu’à vingt heures.",
+    "source": "b2f258c7"
+  },
+  "hoeren-a1-05/questions/0/explanation": {
+    "text": "[[Ein Kilo kostet nur einen Euro fünfzig]] : un euro et cinquante centimes.",
+    "source": "b6f98507"
+  },
+  "hoeren-a1-05/questions/1/explanation": {
+    "text": "Le pain est [[neben der Kasse]], à côté de la caisse.",
+    "source": "39c8747a"
+  },
+  "hoeren-a1-05/questions/2/explanation": {
+    "text": "Aujourd’hui, on ferme [[um achtzehn Uhr]] ; vingt heures, c’est demain.",
+    "source": "5eeffe49"
+  },
+  "hoeren-a1-06/title": {
+    "text": "Mia arrive plus tard",
+    "source": "17f0bff8"
+  },
+  "hoeren-a1-06/lines/0/translation": {
+    "text": "Salut Jonas, c’est Mia.",
+    "source": "fc58b838"
+  },
+  "hoeren-a1-06/lines/1/translation": {
+    "text": "Écoute, je suis encore au bureau et j’arrive plus tard.",
+    "source": "172e80f6"
+  },
+  "hoeren-a1-06/lines/2/translation": {
+    "text": "Le film commence à huit heures, c’est ça ?",
+    "source": "b280b36b"
+  },
+  "hoeren-a1-06/lines/3/translation": {
+    "text": "Alors on ne se retrouve pas au café, mais directement devant le cinéma.",
+    "source": "98b795d3"
+  },
+  "hoeren-a1-06/lines/4/translation": {
+    "text": "Tu peux déjà acheter les billets, s’il te plaît ? Moi, je paie le coca.",
+    "source": "2a625cc7"
+  },
+  "hoeren-a1-06/lines/5/translation": {
+    "text": "À tout à l’heure !",
+    "source": "27efd28c"
+  },
+  "hoeren-a1-06/questions/0/explanation": {
+    "text": "Elle dit : [[ich bin noch im Büro]]. [[noch]] signifie « encore ».",
+    "source": "f4c5fbf8"
+  },
+  "hoeren-a1-06/questions/1/explanation": {
+    "text": "[[nicht im Café, sondern direkt vor dem Kino]] : ce qui suit [[sondern]] est la bonne réponse.",
+    "source": "776d1524"
+  },
+  "hoeren-a1-06/questions/2/explanation": {
+    "text": "Elle lui demande : [[Kannst du bitte schon die Karten kaufen?]] Le coca, c’est elle qui le paie.",
+    "source": "e06f79ed"
+  },
+  "hoeren-a1-07/title": {
+    "text": "Au guichet",
+    "source": "9e3fd7d3"
+  },
+  "hoeren-a1-07/lines/0/translation": {
+    "text": "Bonjour, un billet pour Cologne, s’il vous plaît.",
+    "source": "d012ed78"
+  },
+  "hoeren-a1-07/lines/1/translation": {
+    "text": "Aller simple ou aller-retour ?",
+    "source": "337147b1"
+  },
+  "hoeren-a1-07/lines/2/translation": {
+    "text": "Aller simple. Quand part le prochain train ?",
+    "source": "0ebc6f2b"
+  },
+  "hoeren-a1-07/lines/3/translation": {
+    "text": "À dix heures quinze. Mais vous devez changer à Bonn.",
+    "source": "1028d43d"
+  },
+  "hoeren-a1-07/lines/4/translation": {
+    "text": "Et sans changement ?",
+    "source": "797b8d78"
+  },
+  "hoeren-a1-07/lines/5/translation": {
+    "text": "À onze heures. Le train coûte vingt-neuf euros.",
+    "source": "3d5f0a56"
+  },
+  "hoeren-a1-07/lines/6/translation": {
+    "text": "Alors je prends le train de onze heures.",
+    "source": "d404bbaf"
+  },
+  "hoeren-a1-07/questions/0/explanation": {
+    "text": "Il demande [[eine Fahrkarte nach Köln]]. Bonn, c’est seulement le lieu du changement.",
+    "source": "8d3c253b"
+  },
+  "hoeren-a1-07/questions/1/explanation": {
+    "text": "Il choisit le train direct : [[Dann nehme ich den Zug um elf]].",
+    "source": "e30c46fe"
+  },
+  "hoeren-a1-07/questions/2/explanation": {
+    "text": "[[neunundzwanzig]] : en allemand, l’unité vient avant la dizaine, donc 29.",
+    "source": "52f6eaf7"
+  },
+  "hoeren-a1-08/title": {
+    "text": "À la piscine",
+    "source": "dd1d8ba0"
+  },
+  "hoeren-a1-08/lines/0/translation": {
+    "text": "Chers baigneurs, votre attention, s’il vous plaît.",
+    "source": "09e7b046"
+  },
+  "hoeren-a1-08/lines/1/translation": {
+    "text": "Le grand bassin est fermé aujourd’hui à partir de quinze heures.",
+    "source": "d3baf3f8"
+  },
+  "hoeren-a1-08/lines/2/translation": {
+    "text": "C’est là que commence le cours de natation pour enfants.",
+    "source": "c7d3d333"
+  },
+  "hoeren-a1-08/lines/3/translation": {
+    "text": "Le petit bassin est ouvert toute la journée.",
+    "source": "33d51c5c"
+  },
+  "hoeren-a1-08/lines/4/translation": {
+    "text": "Et encore une chose : ne courez pas ici, le sol est mouillé !",
+    "source": "2bd9f13f"
+  },
+  "hoeren-a1-08/questions/0/explanation": {
+    "text": "[[geschlossen]] et [[zu]] veulent dire la même chose ici : fermé, à partir de quinze heures.",
+    "source": "c07924c4"
+  },
+  "hoeren-a1-08/questions/1/explanation": {
+    "text": "Le cours a lieu dans le grand bassin : [[dort]] renvoie à celui-ci.",
+    "source": "b4e611a1"
+  },
+  "hoeren-a1-08/questions/2/explanation": {
+    "text": "[[Laufen Sie hier nicht]] est une demande négative ; la raison : [[der Boden ist nass]].",
+    "source": "5cf700a5"
+  },
+  "hoeren-a1-09/title": {
+    "text": "La voiture est prête",
+    "source": "490fca0a"
+  },
+  "hoeren-a1-09/lines/0/translation": {
+    "text": "Bonjour madame Nowak, ici le garage Brandt.",
+    "source": "ca63594c"
+  },
+  "hoeren-a1-09/lines/1/translation": {
+    "text": "Votre voiture est prête.",
+    "source": "a9248f28"
+  },
+  "hoeren-a1-09/lines/2/translation": {
+    "text": "La réparation coûte cent soixante euros.",
+    "source": "67218240"
+  },
+  "hoeren-a1-09/lines/3/translation": {
+    "text": "Vous pouvez venir la chercher aujourd’hui jusqu’à dix-huit heures.",
+    "source": "dc5179bf"
+  },
+  "hoeren-a1-09/lines/4/translation": {
+    "text": "Demain, c’est samedi, nous ne sommes ouverts que jusqu’à midi.",
+    "source": "67365e37"
+  },
+  "hoeren-a1-09/lines/5/translation": {
+    "text": "Merci beaucoup et au revoir !",
+    "source": "351d23ea"
+  },
+  "hoeren-a1-09/questions/0/explanation": {
+    "text": "[[hundertsechzig]] = [[hundert]] (cent) + [[sechzig]] (soixante).",
+    "source": "5e4834ed"
+  },
+  "hoeren-a1-09/questions/1/explanation": {
+    "text": "Aujourd’hui [[bis achtzehn Uhr]] ; midi, c’est pour samedi.",
+    "source": "c4f679f8"
+  },
+  "hoeren-a1-09/questions/2/explanation": {
+    "text": "[[Morgen ist Samstag]], donc aujourd’hui, c’est vendredi.",
+    "source": "7c5c365e"
+  },
+  "hoeren-a1-10/title": {
+    "text": "Acheter une veste",
+    "source": "cf91079f"
+  },
+  "hoeren-a1-10/lines/0/translation": {
+    "text": "Bonjour, vous cherchez quelque chose ?",
+    "source": "6b0880cc"
+  },
+  "hoeren-a1-10/lines/1/translation": {
+    "text": "Oui, une veste pour l’hiver. La bleue me plaît.",
+    "source": "a9bcf169"
+  },
+  "hoeren-a1-10/lines/2/translation": {
+    "text": "Quelle taille vous faut-il ?",
+    "source": "ae42dd13"
+  },
+  "hoeren-a1-10/lines/3/translation": {
+    "text": "Taille M. Oh, elle est trop petite. Vous l’avez aussi en L ?",
+    "source": "c26b60d8"
+  },
+  "hoeren-a1-10/lines/4/translation": {
+    "text": "En L, il ne nous reste que la noire.",
+    "source": "2497bf7f"
+  },
+  "hoeren-a1-10/lines/5/translation": {
+    "text": "Le noir, c’est joli aussi. Elle coûte combien ?",
+    "source": "4a03b718"
+  },
+  "hoeren-a1-10/lines/6/translation": {
+    "text": "Elle est en solde : soixante-dix euros.",
+    "source": "4585eba0"
+  },
+  "hoeren-a1-10/lines/7/translation": {
+    "text": "Super, je la prends.",
+    "source": "30a68bde"
+  },
+  "hoeren-a1-10/questions/0/explanation": {
+    "text": "Il l’essaie et dit : [[die ist zu klein]].",
+    "source": "0843f3e7"
+  },
+  "hoeren-a1-10/questions/1/explanation": {
+    "text": "En L, il n’y a que la noire, et à la fin il dit : [[die nehme ich]].",
+    "source": "d163f9df"
+  },
+  "hoeren-a1-10/questions/2/explanation": {
+    "text": "[[siebzig]], c’est 70, et [[siebzehn]], c’est 17 : écoute bien la fin du mot.",
+    "source": "33e722f0"
+  },
+  "hoeren-a1-11/title": {
+    "text": "À l’aéroport",
+    "source": "a174e1bd"
+  },
+  "hoeren-a1-11/lines/0/translation": {
+    "text": "Attention, une information pour les passagers à destination de Zurich.",
+    "source": "5eb07568"
+  },
+  "hoeren-a1-11/lines/1/translation": {
+    "text": "Votre vol est maintenant prêt pour l’embarquement.",
+    "source": "b6963244"
+  },
+  "hoeren-a1-11/lines/2/translation": {
+    "text": "Veuillez vous présenter à la porte B douze.",
+    "source": "50703d9a"
+  },
+  "hoeren-a1-11/lines/3/translation": {
+    "text": "Les familles avec de jeunes enfants embarquent en premier.",
+    "source": "6a69fb16"
+  },
+  "hoeren-a1-11/lines/4/translation": {
+    "text": "Tenez votre passeport et votre carte d’embarquement à la main.",
+    "source": "3f4e2dad"
+  },
+  "hoeren-a1-11/questions/0/explanation": {
+    "text": "L’embarquement commence maintenant : [[jetzt zum Einsteigen bereit]].",
+    "source": "9d224b7c"
+  },
+  "hoeren-a1-11/questions/1/explanation": {
+    "text": "[[steigen zuerst ein]] : [[zuerst]] veut dire « avant les autres ».",
+    "source": "41fa53fc"
+  },
+  "hoeren-a1-11/questions/2/explanation": {
+    "text": "Il faut deux choses : [[Ihren Pass und Ihre Bordkarte]].",
+    "source": "2e15568b"
+  },
+  "hoeren-a1-12/title": {
+    "text": "L’anniversaire de mamie",
+    "source": "14ed2bbe"
+  },
+  "hoeren-a1-12/lines/0/translation": {
+    "text": "Coucou Lea, c’est papa.",
+    "source": "3569abca"
+  },
+  "hoeren-a1-12/lines/1/translation": {
+    "text": "Tu sais que c’est l’anniversaire de mamie dimanche. Elle a quatre-vingts ans !",
+    "source": "5a271861"
+  },
+  "hoeren-a1-12/lines/2/translation": {
+    "text": "On fait la fête chez nous dans le jardin, à trois heures.",
+    "source": "b59c4fe1"
+  },
+  "hoeren-a1-12/lines/3/translation": {
+    "text": "Maman fait le gâteau. Tu peux apporter des fleurs ?",
+    "source": "ca5f54f7"
+  },
+  "hoeren-a1-12/lines/4/translation": {
+    "text": "Et viens en bus, s’il te plaît, nous n’avons pas de place de parking.",
+    "source": "4fc5f160"
+  },
+  "hoeren-a1-12/questions/0/explanation": {
+    "text": "[[Sie wird achtzig]] : la fin [[-zig]] marque les dizaines, 80.",
+    "source": "bd0378fd"
+  },
+  "hoeren-a1-12/questions/1/explanation": {
+    "text": "Le père dit : [[Wir feiern bei uns im Garten]]. [[bei uns]], c’est chez les parents.",
+    "source": "a995de91"
+  },
+  "hoeren-a1-12/questions/2/explanation": {
+    "text": "[[Kannst du Blumen mitbringen?]] Le gâteau, c’est la mère qui le fait.",
+    "source": "ffd3caae"
+  },
+  "hoeren-a1-13/title": {
+    "text": "Demander son chemin",
+    "source": "e0f1872e"
+  },
+  "hoeren-a1-13/lines/0/translation": {
+    "text": "Excusez-moi, où est la poste ?",
+    "source": "848972dd"
+  },
+  "hoeren-a1-13/lines/1/translation": {
+    "text": "La poste ? Allez tout droit jusqu’au feu.",
+    "source": "e622ded9"
+  },
+  "hoeren-a1-13/lines/2/translation": {
+    "text": "Et ensuite à gauche ?",
+    "source": "ac44e8a3"
+  },
+  "hoeren-a1-13/lines/3/translation": {
+    "text": "Non, au feu à droite. La poste est à côté de la boulangerie.",
+    "source": "92b85c5a"
+  },
+  "hoeren-a1-13/lines/4/translation": {
+    "text": "C’est loin ?",
+    "source": "c562e7f3"
+  },
+  "hoeren-a1-13/lines/5/translation": {
+    "text": "Non, seulement cinq minutes à pied. Mais elle ferme à midi !",
+    "source": "b2ba36bd"
+  },
+  "hoeren-a1-13/questions/0/explanation": {
+    "text": "Elle demande : [[Und dann links?]] et il corrige : [[Nein, an der Ampel rechts]].",
+    "source": "fbd6e2ea"
+  },
+  "hoeren-a1-13/questions/1/explanation": {
+    "text": "[[Die Post ist neben der Bäckerei]]. Le feu, c’est là où elle tourne.",
+    "source": "5ae31831"
+  },
+  "hoeren-a1-13/questions/2/explanation": {
+    "text": "[[nur fünf Minuten zu Fuß]]. [[um zwölf]], c’est l’heure de fermeture.",
+    "source": "06ee1ca2"
+  },
+  "hoeren-a1-14/title": {
+    "text": "Un enfant cherche sa mère",
+    "source": "73782233"
+  },
+  "hoeren-a1-14/lines/0/translation": {
+    "text": "Attention, une information importante !",
+    "source": "31e8b0b0"
+  },
+  "hoeren-a1-14/lines/1/translation": {
+    "text": "Le petit Emil cherche sa maman.",
+    "source": "b78dff23"
+  },
+  "hoeren-a1-14/lines/2/translation": {
+    "text": "Il a quatre ans et porte un pull jaune.",
+    "source": "8e0573fe"
+  },
+  "hoeren-a1-14/lines/3/translation": {
+    "text": "Il attend à l’accueil au rez-de-chaussée, juste à l’entrée.",
+    "source": "b36bde9a"
+  },
+  "hoeren-a1-14/lines/4/translation": {
+    "text": "La maman d’Emil est priée de venir tout de suite.",
+    "source": "998a7cb6"
+  },
+  "hoeren-a1-14/questions/0/explanation": {
+    "text": "[[Er ist vier Jahre alt]] : en allemand, l’âge se dit avec [[sein]], pas avec [[haben]].",
+    "source": "0921d5f2"
+  },
+  "hoeren-a1-14/questions/1/explanation": {
+    "text": "Le pull est jaune : [[einen gelben Pullover]].",
+    "source": "45129984"
+  },
+  "hoeren-a1-14/questions/2/explanation": {
+    "text": "[[an der Information im Erdgeschoss]], donc au rez-de-chaussée.",
+    "source": "1989a7ac"
+  },
+  "hoeren-a1-15/title": {
+    "text": "Le cours d’allemand commence",
+    "source": "0962a1d9"
+  },
+  "hoeren-a1-15/lines/0/translation": {
+    "text": "Bonjour madame Diallo, ici l’école de langues Lingua Nova.",
+    "source": "c88c7520"
+  },
+  "hoeren-a1-15/lines/1/translation": {
+    "text": "Votre cours d’allemand commence le lundi trois mars.",
+    "source": "58b892b7"
+  },
+  "hoeren-a1-15/lines/2/translation": {
+    "text": "Les cours ont toujours lieu de neuf heures à midi.",
+    "source": "56f4f692"
+  },
+  "hoeren-a1-15/lines/3/translation": {
+    "text": "Vous êtes en salle vingt, au deuxième étage.",
+    "source": "564e02a9"
+  },
+  "hoeren-a1-15/lines/4/translation": {
+    "text": "Vous recevrez le livre en cours. Apportez seulement un cahier et un stylo.",
+    "source": "b8d87a47"
+  },
+  "hoeren-a1-15/questions/0/explanation": {
+    "text": "[[am Montag, dem dritten März]] : [[dritten]] vient de [[drei]].",
+    "source": "388916fd"
+  },
+  "hoeren-a1-15/questions/1/explanation": {
+    "text": "[[in Raum zwanzig, im zweiten Stock]] : salle 20, 2e étage.",
+    "source": "5d73be81"
+  },
+  "hoeren-a1-15/questions/2/explanation": {
+    "text": "L’école donne le livre ; elle apporte [[nur ein Heft und einen Stift]].",
+    "source": "cfc5fe75"
+  },
+  "hoeren-a1-16/title": {
+    "text": "Projets pour samedi",
+    "source": "07c6aca0"
+  },
+  "hoeren-a1-16/lines/0/translation": {
+    "text": "Omar, qu’est-ce que tu fais samedi ?",
+    "source": "ade2dbbd"
+  },
+  "hoeren-a1-16/lines/1/translation": {
+    "text": "Le matin, je dois travailler. L’après-midi, je suis libre.",
+    "source": "4e0c7606"
+  },
+  "hoeren-a1-16/lines/2/translation": {
+    "text": "On va nager ?",
+    "source": "5168680c"
+  },
+  "hoeren-a1-16/lines/3/translation": {
+    "text": "Oh, il fait trop froid. Allons plutôt au musée !",
+    "source": "3152fb38"
+  },
+  "hoeren-a1-16/lines/4/translation": {
+    "text": "Bonne idée. À quelle heure ?",
+    "source": "1555e9fc"
+  },
+  "hoeren-a1-16/lines/5/translation": {
+    "text": "À deux heures et demie à l’entrée. Après, on peut prendre un café.",
+    "source": "939eb8b8"
+  },
+  "hoeren-a1-16/questions/0/explanation": {
+    "text": "[[Am Vormittag muss ich arbeiten]]. Il est libre l’après-midi.",
+    "source": "482c78ab"
+  },
+  "hoeren-a1-16/questions/1/explanation": {
+    "text": "Nager, c’est l’idée de Nele ; Omar propose autre chose : [[Gehen wir lieber ins Museum!]]",
+    "source": "bab6d624"
+  },
+  "hoeren-a1-16/questions/2/explanation": {
+    "text": "[[halb drei]], c’est une demi-heure avant trois heures : 14 h 30.",
+    "source": "a6e0c614"
+  },
+  "hoeren-a1-17/title": {
+    "text": "À la bibliothèque",
+    "source": "2042606a"
+  },
+  "hoeren-a1-17/lines/0/translation": {
+    "text": "Chers visiteurs, il est maintenant sept heures moins le quart.",
+    "source": "7a48e7e3"
+  },
+  "hoeren-a1-17/lines/1/translation": {
+    "text": "La bibliothèque ferme dans quinze minutes.",
+    "source": "e8cf39d5"
+  },
+  "hoeren-a1-17/lines/2/translation": {
+    "text": "Vous voulez encore emprunter des livres ? Allez maintenant au guichet du rez-de-chaussée.",
+    "source": "0d1a755e"
+  },
+  "hoeren-a1-17/lines/3/translation": {
+    "text": "Les ordinateurs sont déjà éteints.",
+    "source": "e1d7d961"
+  },
+  "hoeren-a1-17/lines/4/translation": {
+    "text": "Demain, c’est dimanche, nous ne sommes pas ouverts.",
+    "source": "55c755a1"
+  },
+  "hoeren-a1-17/questions/0/explanation": {
+    "text": "[[Viertel vor sieben]] plus [[fünfzehn Minuten]] = sept heures pile.",
+    "source": "81af80d0"
+  },
+  "hoeren-a1-17/questions/1/explanation": {
+    "text": "[[Die Computer sind schon aus]] : [[aus]] veut dire ici « éteint ».",
+    "source": "7c9e8163"
+  },
+  "hoeren-a1-17/questions/2/explanation": {
+    "text": "Demain, c’est dimanche : [[da haben wir nicht geöffnet]].",
+    "source": "c705a6bf"
+  },
+  "hoeren-a1-18/title": {
+    "text": "La clé oubliée",
+    "source": "3e74d0a2"
+  },
+  "hoeren-a1-18/lines/0/translation": {
+    "text": "Coucou chérie, c’est Paul. J’ai un problème.",
+    "source": "3fa217fd"
+  },
+  "hoeren-a1-18/lines/1/translation": {
+    "text": "Ma clé est à la maison, sur la table de la cuisine.",
+    "source": "027f7652"
+  },
+  "hoeren-a1-18/lines/2/translation": {
+    "text": "Tu rentres à quelle heure ?",
+    "source": "bc549020"
+  },
+  "hoeren-a1-18/lines/3/translation": {
+    "text": "J’attends chez notre voisine, Mme Weber. Elle prépare du thé.",
+    "source": "01772b61"
+  },
+  "hoeren-a1-18/lines/4/translation": {
+    "text": "Donc pas besoin de te dépêcher. Et rapporte du lait, s’il te plaît !",
+    "source": "1968502d"
+  },
+  "hoeren-a1-18/questions/0/explanation": {
+    "text": "[[zu Hause auf dem Küchentisch]], donc dans la cuisine.",
+    "source": "3054822b"
+  },
+  "hoeren-a1-18/questions/1/explanation": {
+    "text": "[[Ich warte bei unserer Nachbarin]] : [[bei]] veut dire « chez » quelqu’un.",
+    "source": "56041bc7"
+  },
+  "hoeren-a1-18/questions/2/explanation": {
+    "text": "À la fin : [[bring bitte Milch mit!]] Le thé, c’est la voisine qui le prépare.",
+    "source": "ecbdf0b9"
+  },
+  "hoeren-a1-19/title": {
+    "text": "Chez le médecin",
+    "source": "7fc0cd12"
+  },
+  "hoeren-a1-19/lines/0/translation": {
+    "text": "Bonjour monsieur Wolf. Qu’est-ce qui ne va pas ?",
+    "source": "cc601ba1"
+  },
+  "hoeren-a1-19/lines/1/translation": {
+    "text": "J’ai mal à la gorge et j’ai de la fièvre.",
+    "source": "9f028e65"
+  },
+  "hoeren-a1-19/lines/2/translation": {
+    "text": "Depuis quand ?",
+    "source": "915b4b31"
+  },
+  "hoeren-a1-19/lines/3/translation": {
+    "text": "Depuis trois jours.",
+    "source": "c69cc596"
+  },
+  "hoeren-a1-19/lines/4/translation": {
+    "text": "Prenez ces comprimés deux fois par jour, après le repas.",
+    "source": "02601f3e"
+  },
+  "hoeren-a1-19/lines/5/translation": {
+    "text": "Est-ce que je peux travailler ?",
+    "source": "161e0ccc"
+  },
+  "hoeren-a1-19/lines/6/translation": {
+    "text": "Non, restez au lit jusqu’à vendredi et buvez beaucoup de thé.",
+    "source": "6a3bc41a"
+  },
+  "hoeren-a1-19/questions/0/explanation": {
+    "text": "Il dit : [[Mein Hals tut weh]]. Le verbe [[wehtun]] se sépare : [[tut … weh]].",
+    "source": "8b7aa1e5"
+  },
+  "hoeren-a1-19/questions/1/explanation": {
+    "text": "[[zweimal am Tag]]. Trois, c’est le nombre de jours de maladie.",
+    "source": "04e94aa1"
+  },
+  "hoeren-a1-19/questions/2/explanation": {
+    "text": "La médecin lui interdit de travailler : [[bleiben Sie bis Freitag im Bett]].",
+    "source": "2f9e8cc8"
+  },
+  "hoeren-a1-20/title": {
+    "text": "Le bus ne circule pas",
+    "source": "5339f09c"
+  },
+  "hoeren-a1-20/lines/0/translation": {
+    "text": "Chers passagers, une information sur la ligne cinq.",
+    "source": "d89dcea8"
+  },
+  "hoeren-a1-20/lines/1/translation": {
+    "text": "Le bus numéro cinq ne va pas à la mairie aujourd’hui.",
+    "source": "75c5d6eb"
+  },
+  "hoeren-a1-20/lines/2/translation": {
+    "text": "Il y a une grande fête là-bas.",
+    "source": "e5d08a95"
+  },
+  "hoeren-a1-20/lines/3/translation": {
+    "text": "Veuillez prendre le tramway ligne deux.",
+    "source": "d00bc0c4"
+  },
+  "hoeren-a1-20/lines/4/translation": {
+    "text": "Il part de la gare toutes les dix minutes.",
+    "source": "5ddf479b"
+  },
+  "hoeren-a1-20/lines/5/translation": {
+    "text": "Votre ticket y est aussi valable.",
+    "source": "f926b11a"
+  },
+  "hoeren-a1-20/questions/0/explanation": {
+    "text": "[[Der Bus Nummer fünf fährt heute nicht zum Rathaus]] : [[nicht]] nie la phrase.",
+    "source": "a9ee8ac9"
+  },
+  "hoeren-a1-20/questions/1/explanation": {
+    "text": "[[alle zehn Minuten]] : toutes les dix minutes.",
+    "source": "e1264085"
+  },
+  "hoeren-a1-20/questions/2/explanation": {
+    "text": "Le même ticket est [[auch dort gültig]], valable aussi dans le tram.",
+    "source": "94f4d1e3"
+  },
+  "hoeren-a1-21/title": {
+    "text": "La visite de l’appartement",
+    "source": "a3983eb2"
+  },
+  "hoeren-a1-21/lines/0/translation": {
+    "text": "Bonsoir madame Petrova, Busch à l’appareil.",
+    "source": "38d7ec79"
+  },
+  "hoeren-a1-21/lines/1/translation": {
+    "text": "Vous souhaitez visiter l’appartement de la Lindenstraße.",
+    "source": "24c98c06"
+  },
+  "hoeren-a1-21/lines/2/translation": {
+    "text": "C’est possible mercredi à cinq heures et demie.",
+    "source": "871c3d3b"
+  },
+  "hoeren-a1-21/lines/3/translation": {
+    "text": "L’appartement a deux pièces et un balcon.",
+    "source": "84035151"
+  },
+  "hoeren-a1-21/lines/4/translation": {
+    "text": "Il coûte six cents euros par mois, chauffage compris.",
+    "source": "7b92796d"
+  },
+  "hoeren-a1-21/lines/5/translation": {
+    "text": "Les animaux ne sont malheureusement pas autorisés dans l’immeuble.",
+    "source": "90a0710e"
+  },
+  "hoeren-a1-21/questions/0/explanation": {
+    "text": "[[am Mittwoch um halb sechs]] : une demi-heure avant six heures, donc 17 h 30.",
+    "source": "287c71c5"
+  },
+  "hoeren-a1-21/questions/1/explanation": {
+    "text": "[[zwei Zimmer und einen Balkon]] : deux pièces, pas trois, et pas de jardin.",
+    "source": "f442e708"
+  },
+  "hoeren-a1-21/questions/2/explanation": {
+    "text": "[[Tiere sind im Haus leider nicht erlaubt]] : [[nicht erlaubt]] = interdit.",
+    "source": "afd81a98"
+  },
+  "hoeren-a1-22/title": {
+    "text": "À l’hôtel",
+    "source": "fb025d5f"
+  },
+  "hoeren-a1-22/lines/0/translation": {
+    "text": "Bonsoir, bienvenue à l’hôtel Seeblick !",
+    "source": "6f3a0903"
+  },
+  "hoeren-a1-22/lines/1/translation": {
+    "text": "Bonsoir, j’ai réservé une chambre au nom de Klein.",
+    "source": "4e68221d"
+  },
+  "hoeren-a1-22/lines/2/translation": {
+    "text": "Oui, une chambre simple pour trois nuits. Voici votre clé, chambre 214.",
+    "source": "0c87e482"
+  },
+  "hoeren-a1-22/lines/3/translation": {
+    "text": "Merci. Il y a Internet dans la chambre ?",
+    "source": "6eae3507"
+  },
+  "hoeren-a1-22/lines/4/translation": {
+    "text": "Oui, c’est gratuit. Et le petit déjeuner est servi à partir de sept heures.",
+    "source": "75282939"
+  },
+  "hoeren-a1-22/lines/5/translation": {
+    "text": "Dommage, je dois déjà partir à six heures.",
+    "source": "dc749325"
+  },
+  "hoeren-a1-22/questions/0/explanation": {
+    "text": "[[ein Einzelzimmer für drei Nächte]] : trois nuits.",
+    "source": "5f56cf3c"
+  },
+  "hoeren-a1-22/questions/1/explanation": {
+    "text": "[[kostenlos]] = gratuit : la fin [[-los]] veut dire « sans ».",
+    "source": "561ec9ad"
+  },
+  "hoeren-a1-22/questions/2/explanation": {
+    "text": "Le petit déjeuner est à sept heures, et elle dit : [[ich muss schon um sechs los]].",
+    "source": "590a4dcb"
+  },
+  "hoeren-a1-23/title": {
+    "text": "Dans le train",
+    "source": "1f7167b0"
+  },
+  "hoeren-a1-23/lines/0/translation": {
+    "text": "Mesdames et messieurs, bienvenue dans le train pour Berlin.",
+    "source": "bb4bb8ad"
+  },
+  "hoeren-a1-23/lines/1/translation": {
+    "text": "Dans quelques minutes, nous arrivons à Leipzig.",
+    "source": "c832eecf"
+  },
+  "hoeren-a1-23/lines/2/translation": {
+    "text": "La descente se fait à gauche dans le sens de la marche.",
+    "source": "a25167c4"
+  },
+  "hoeren-a1-23/lines/3/translation": {
+    "text": "Le bus pour le zoo attend devant la gare.",
+    "source": "eda4dade"
+  },
+  "hoeren-a1-23/lines/4/translation": {
+    "text": "Les voyageurs pour Berlin restent dans le train, s’il vous plaît.",
+    "source": "d77f43b2"
+  },
+  "hoeren-a1-23/questions/0/explanation": {
+    "text": "[[In wenigen Minuten sind wir in Leipzig]] : la prochaine gare est Leipzig.",
+    "source": "44dc0019"
+  },
+  "hoeren-a1-23/questions/1/explanation": {
+    "text": "On descend à gauche : [[in Fahrtrichtung links]].",
+    "source": "4ee07f6a"
+  },
+  "hoeren-a1-23/questions/2/explanation": {
+    "text": "Ils sont dans le bon train : [[Reisende nach Berlin bleiben bitte im Zug]].",
+    "source": "9f494bca"
+  },
+  "hoeren-a1-24/title": {
+    "text": "Le foot est annulé",
+    "source": "1594206f"
+  },
+  "hoeren-a1-24/lines/0/translation": {
+    "text": "Salut Yusuf, c’est Ben, ton entraîneur.",
+    "source": "d9b254dd"
+  },
+  "hoeren-a1-24/lines/1/translation": {
+    "text": "On ne joue pas aujourd’hui. Il pleut fort et le terrain est mouillé.",
+    "source": "2ccb5859"
+  },
+  "hoeren-a1-24/lines/2/translation": {
+    "text": "Le prochain entraînement est mardi à dix-sept heures au gymnase.",
+    "source": "82538a34"
+  },
+  "hoeren-a1-24/lines/3/translation": {
+    "text": "Apporte d’autres chaussures, s’il te plaît. Dans la salle, il faut des chaussures propres.",
+    "source": "e29ce706"
+  },
+  "hoeren-a1-24/lines/4/translation": {
+    "text": "Dis-le aussi à ton frère, s’il te plaît. Salut !",
+    "source": "403af0f8"
+  },
+  "hoeren-a1-24/questions/0/explanation": {
+    "text": "La raison, c’est la pluie : [[Es regnet stark und der Platz ist nass]].",
+    "source": "a08420da"
+  },
+  "hoeren-a1-24/questions/1/explanation": {
+    "text": "[[am Dienstag um siebzehn Uhr]]. Attention : [[Dienstag]] = mardi, [[Donnerstag]] = jeudi.",
+    "source": "776e2310"
+  },
+  "hoeren-a1-24/questions/2/explanation": {
+    "text": "[[In der Halle brauchst du saubere Schuhe]] : des chaussures propres.",
+    "source": "7a12c396"
+  },
+  "hoeren-a1-25/title": {
+    "text": "La nouvelle collègue",
+    "source": "8ce91a68"
+  },
+  "hoeren-a1-25/lines/0/translation": {
+    "text": "Bonjour ! C’est vous, la nouvelle collègue ?",
+    "source": "7272c86d"
+  },
+  "hoeren-a1-25/lines/1/translation": {
+    "text": "Oui, je m’appelle Elena Rossi. Je viens d’Italie.",
+    "source": "6770bf81"
+  },
+  "hoeren-a1-25/lines/2/translation": {
+    "text": "Bienvenue ! Depuis quand êtes-vous en Allemagne ?",
+    "source": "4c3de397"
+  },
+  "hoeren-a1-25/lines/3/translation": {
+    "text": "Depuis un an. Avant, j’ai vécu à Vienne.",
+    "source": "3b8408e2"
+  },
+  "hoeren-a1-25/lines/4/translation": {
+    "text": "Votre bureau est ici, à côté de la cuisine. Venez, on va prendre un café.",
+    "source": "08a5406f"
+  },
+  "hoeren-a1-25/lines/5/translation": {
+    "text": "Volontiers, mais du thé pour moi, s’il vous plaît.",
+    "source": "a2f82842"
+  },
+  "hoeren-a1-25/questions/0/explanation": {
+    "text": "[[Ich komme aus Italien]]. À Vienne, elle a seulement vécu : [[in Wien gelebt]].",
+    "source": "cf84fc5d"
+  },
+  "hoeren-a1-25/questions/1/explanation": {
+    "text": "[[Seit einem Jahr]] : après [[seit]], on met le [[Dativ]].",
+    "source": "37cf6747"
+  },
+  "hoeren-a1-25/questions/2/explanation": {
+    "text": "Le café, c’est l’idée de M. Arslan ; elle dit : [[aber für mich bitte Tee]].",
+    "source": "768adb4d"
+  },
+  "hoeren-a1-26/title": {
+    "text": "Au musée",
+    "source": "681f0785"
+  },
+  "hoeren-a1-26/lines/0/translation": {
+    "text": "Chers visiteurs, bienvenue au musée de la ville !",
+    "source": "9fc7394d"
+  },
+  "hoeren-a1-26/lines/1/translation": {
+    "text": "Notre visite guidée en allemand commence dans cinq minutes.",
+    "source": "8b2e2840"
+  },
+  "hoeren-a1-26/lines/2/translation": {
+    "text": "Le point de rencontre est la grande horloge à l’entrée.",
+    "source": "29360fca"
+  },
+  "hoeren-a1-26/lines/3/translation": {
+    "text": "La visite dure une heure et coûte quatre euros.",
+    "source": "85dc9ea4"
+  },
+  "hoeren-a1-26/lines/4/translation": {
+    "text": "Elle est gratuite pour les enfants.",
+    "source": "3dcd05a9"
+  },
+  "hoeren-a1-26/lines/5/translation": {
+    "text": "Merci de ne pas prendre de photos dans le musée.",
+    "source": "c54266b0"
+  },
+  "hoeren-a1-26/questions/0/explanation": {
+    "text": "Elle dure une heure : [[dauert eine Stunde]]. [[vier]], c’est le prix en euros.",
+    "source": "988f78bc"
+  },
+  "hoeren-a1-26/questions/1/explanation": {
+    "text": "[[Für Kinder ist sie kostenlos]] : les enfants ne paient rien.",
+    "source": "fa480525"
+  },
+  "hoeren-a1-26/questions/2/explanation": {
+    "text": "[[machen Sie im Museum keine Fotos]] : [[keine]] exprime la négation, les photos sont donc interdites.",
+    "source": "a559509a"
+  },
+  "hoeren-a1-27/title": {
+    "text": "Le colis chez le voisin",
+    "source": "5d25cf53"
+  },
+  "hoeren-a1-27/lines/0/translation": {
+    "text": "Bonjour monsieur Haddad, ici le service de colis Flitz.",
+    "source": "770ae75d"
+  },
+  "hoeren-a1-27/lines/1/translation": {
+    "text": "Je suis passé chez vous à dix heures, mais vous n’étiez pas là.",
+    "source": "c0428124"
+  },
+  "hoeren-a1-27/lines/2/translation": {
+    "text": "Votre colis est maintenant chez votre voisin, M. Otto.",
+    "source": "612374c2"
+  },
+  "hoeren-a1-27/lines/3/translation": {
+    "text": "Il habite en dessous de chez vous, au premier étage.",
+    "source": "eee0b09a"
+  },
+  "hoeren-a1-27/lines/4/translation": {
+    "text": "Il est chez lui aujourd’hui à partir de dix-sept heures. Bonne journée !",
+    "source": "b0e8d8d7"
+  },
+  "hoeren-a1-27/questions/0/explanation": {
+    "text": "[[Ihr Paket ist jetzt bei Ihrem Nachbarn]]. [[beim]] = [[bei]] + [[dem]].",
+    "source": "3e6c4840"
+  },
+  "hoeren-a1-27/questions/1/explanation": {
+    "text": "[[Er wohnt unter Ihnen, im ersten Stock]] : au premier.",
+    "source": "d22acd40"
+  },
+  "hoeren-a1-27/questions/2/explanation": {
+    "text": "[[ab siebzehn Uhr]] : [[ab]] = « à partir de ». Dix heures, c’est le passage du livreur.",
+    "source": "ac438e0c"
+  },
+  "hoeren-a1-28/title": {
+    "text": "Des fruits au marché",
+    "source": "01dbe9ff"
+  },
+  "hoeren-a1-28/lines/0/translation": {
+    "text": "Bonjour ! Les fraises sont très sucrées aujourd’hui.",
+    "source": "5122d2f6"
+  },
+  "hoeren-a1-28/lines/1/translation": {
+    "text": "Oh, super ! Combien coûte le kilo ?",
+    "source": "695b143a"
+  },
+  "hoeren-a1-28/lines/2/translation": {
+    "text": "Cinq euros.",
+    "source": "c2fbd389"
+  },
+  "hoeren-a1-28/lines/3/translation": {
+    "text": "C’est trop cher pour moi. Donnez-moi deux kilos de pommes, s’il vous plaît.",
+    "source": "090510f0"
+  },
+  "hoeren-a1-28/lines/4/translation": {
+    "text": "Volontiers. Les rouges ou les vertes ?",
+    "source": "3019fea7"
+  },
+  "hoeren-a1-28/lines/5/translation": {
+    "text": "Les vertes, je veux faire un gâteau.",
+    "source": "4c037aac"
+  },
+  "hoeren-a1-28/lines/6/translation": {
+    "text": "Voilà. Ça fait quatre euros vingt.",
+    "source": "fdee3a6d"
+  },
+  "hoeren-a1-28/questions/0/explanation": {
+    "text": "Les fraises sont trop chères, elle demande donc [[zwei Kilo Äpfel]].",
+    "source": "8eea53b0"
+  },
+  "hoeren-a1-28/questions/1/explanation": {
+    "text": "[[Das macht vier Euro zwanzig]] : 4,20 € en tout.",
+    "source": "164a5797"
+  },
+  "hoeren-a1-28/questions/2/explanation": {
+    "text": "[[ich möchte einen Kuchen backen]] : un gâteau.",
+    "source": "49133af9"
+  },
+  "hoeren-a1-29/title": {
+    "text": "Au grand magasin",
+    "source": "8f193f29"
+  },
+  "hoeren-a1-29/lines/0/translation": {
+    "text": "Chers clients, c’est la journée des enfants aujourd’hui au grand magasin Hansen !",
+    "source": "70f42ff7"
+  },
+  "hoeren-a1-29/lines/1/translation": {
+    "text": "Tous les jouets sont à moitié prix aujourd’hui.",
+    "source": "7898819a"
+  },
+  "hoeren-a1-29/lines/2/translation": {
+    "text": "Vous les trouverez au troisième étage.",
+    "source": "e1b51e17"
+  },
+  "hoeren-a1-29/lines/3/translation": {
+    "text": "À quatorze heures, un clown vient dans notre café.",
+    "source": "62283b64"
+  },
+  "hoeren-a1-29/lines/4/translation": {
+    "text": "Là, chaque enfant reçoit une glace.",
+    "source": "bf7bc691"
+  },
+  "hoeren-a1-29/lines/5/translation": {
+    "text": "Nous vous souhaitons beaucoup de plaisir !",
+    "source": "10cfbf90"
+  },
+  "hoeren-a1-29/questions/0/explanation": {
+    "text": "[[nur die Hälfte]] = la moitié du prix, c’est donc moins cher.",
+    "source": "3bb4cd25"
+  },
+  "hoeren-a1-29/questions/1/explanation": {
+    "text": "Au troisième, il y a les jouets ; le clown vient [[in unser Café]].",
+    "source": "0b63d57e"
+  },
+  "hoeren-a1-29/questions/2/explanation": {
+    "text": "[[Dort bekommt jedes Kind ein Eis]] : [[dort]] renvoie au café.",
+    "source": "f52e999e"
+  },
+  "hoeren-a1-30/title": {
+    "text": "De l’aide pour déménager",
+    "source": "6d9991a2"
+  },
+  "hoeren-a1-30/lines/0/translation": {
+    "text": "Salut Daniel, c’est Sofia. Vendredi, j’ai enfin mon nouvel appartement !",
+    "source": "1da935b7"
+  },
+  "hoeren-a1-30/lines/1/translation": {
+    "text": "Samedi, je déménage. Tu peux m’aider ?",
+    "source": "f68ac418"
+  },
+  "hoeren-a1-30/lines/2/translation": {
+    "text": "Mon frère a une grande voiture, mais l’armoire est très lourde.",
+    "source": "2a6f8cc0"
+  },
+  "hoeren-a1-30/lines/3/translation": {
+    "text": "On commence à huit heures.",
+    "source": "615aaa7b"
+  },
+  "hoeren-a1-30/lines/4/translation": {
+    "text": "Le soir, il y a de la pizza pour tout le monde !",
+    "source": "25dc40b5"
+  },
+  "hoeren-a1-30/questions/0/explanation": {
+    "text": "[[Am Samstag ziehe ich um]]. Vendredi, elle reçoit seulement l’appartement.",
+    "source": "72089fa6"
+  },
+  "hoeren-a1-30/questions/1/explanation": {
+    "text": "[[der Schrank ist sehr schwer]] : c’est pour cela qu’elle a besoin d’aide.",
+    "source": "93681a89"
+  },
+  "hoeren-a1-30/questions/2/explanation": {
+    "text": "[[Am Abend gibt es für alle Pizza!]] : de la pizza pour tous.",
+    "source": "86928325"
+  },
+  "hoeren-a1-31/title": {
+    "text": "Le nouveau portable",
+    "source": "3bb24077"
+  },
+  "hoeren-a1-31/lines/0/translation": {
+    "text": "Bonjour, que puis-je faire pour vous ?",
+    "source": "674a808b"
+  },
+  "hoeren-a1-31/lines/1/translation": {
+    "text": "Je cherche un portable pour mon père. Il doit être simple.",
+    "source": "f92e7b0d"
+  },
+  "hoeren-a1-31/lines/2/translation": {
+    "text": "Celui-ci a de grandes touches et coûte quatre-vingt-dix euros.",
+    "source": "bcbe975b"
+  },
+  "hoeren-a1-31/lines/3/translation": {
+    "text": "On peut aussi faire des photos avec ?",
+    "source": "4ce66578"
+  },
+  "hoeren-a1-31/lines/4/translation": {
+    "text": "Oui, mais les photos ne sont pas très bonnes.",
+    "source": "ba67a9e4"
+  },
+  "hoeren-a1-31/lines/5/translation": {
+    "text": "Ce n’est pas grave, il téléphone seulement. Je le prends.",
+    "source": "618d00d9"
+  },
+  "hoeren-a1-31/questions/0/explanation": {
+    "text": "[[ein Handy für meinen Vater]] : après [[für]], on met l’[[Akkusativ]].",
+    "source": "d77208a1"
+  },
+  "hoeren-a1-31/questions/1/explanation": {
+    "text": "Le vendeur dit : [[Dieses hier hat große Tasten]], et les photos ne sont pas très bonnes.",
+    "source": "a774cb51"
+  },
+  "hoeren-a1-31/questions/2/explanation": {
+    "text": "[[neunzig]] = 90 et [[neunzehn]] = 19.",
+    "source": "09786666"
+  },
+  "hoeren-a1-32/title": {
+    "text": "Sur le bateau",
+    "source": "630b1db3"
+  },
+  "hoeren-a1-32/lines/0/translation": {
+    "text": "Bonjour mesdames et messieurs ! Ici votre capitaine.",
+    "source": "099962a2"
+  },
+  "hoeren-a1-32/lines/1/translation": {
+    "text": "Notre trajet vers l’île dure quatre-vingt-dix minutes.",
+    "source": "95363ab4"
+  },
+  "hoeren-a1-32/lines/2/translation": {
+    "text": "Il fait beau, mais il y a beaucoup de vent.",
+    "source": "af3cf966"
+  },
+  "hoeren-a1-32/lines/3/translation": {
+    "text": "En haut, vous aurez donc besoin d’une veste.",
+    "source": "34b10a10"
+  },
+  "hoeren-a1-32/lines/4/translation": {
+    "text": "Vous trouverez à manger et à boire en bas, au restaurant.",
+    "source": "1e4e1b7f"
+  },
+  "hoeren-a1-32/questions/0/explanation": {
+    "text": "[[neunzig Minuten]] = une heure et demie.",
+    "source": "ed02bd19"
+  },
+  "hoeren-a1-32/questions/1/explanation": {
+    "text": "[[Das Wetter ist sonnig]] : pas de pluie, seulement du vent.",
+    "source": "a646e810"
+  },
+  "hoeren-a1-32/questions/2/explanation": {
+    "text": "[[unten im Restaurant]] : [[unten]] = en bas, [[oben]] = en haut.",
+    "source": "54b63de9"
+  },
+  "hoeren-a1-33/title": {
+    "text": "Un message de l’école",
+    "source": "eeea82a5"
+  },
+  "hoeren-a1-33/lines/0/translation": {
+    "text": "Bonjour madame Mansour, ici Mme Peters, de l’école primaire.",
+    "source": "1c37ca32"
+  },
+  "hoeren-a1-33/lines/1/translation": {
+    "text": "Votre fille Lina ne se sent pas bien. Elle a mal au ventre.",
+    "source": "8e23cca7"
+  },
+  "hoeren-a1-33/lines/2/translation": {
+    "text": "Pouvez-vous venir la chercher bientôt, s’il vous plaît ?",
+    "source": "b9e22d68"
+  },
+  "hoeren-a1-33/lines/3/translation": {
+    "text": "Elle attend avec moi dans la salle des professeurs.",
+    "source": "e852185d"
+  },
+  "hoeren-a1-33/lines/4/translation": {
+    "text": "Mon numéro est le zéro quatre zéro, vingt-deux, treize.",
+    "source": "83a7ed22"
+  },
+  "hoeren-a1-33/questions/0/explanation": {
+    "text": "[[Sie hat Bauchschmerzen]] : [[der Bauch]], c’est le ventre.",
+    "source": "3f774b5d"
+  },
+  "hoeren-a1-33/questions/1/explanation": {
+    "text": "La maîtresse demande : [[Können Sie sie bitte bald abholen?]]",
+    "source": "a7741b34"
+  },
+  "hoeren-a1-33/questions/2/explanation": {
+    "text": "[[Sie wartet bei mir im Lehrerzimmer]] : la salle des professeurs.",
+    "source": "44ba6992"
+  },
+  "hoeren-a1-34/title": {
+    "text": "Qui est-ce sur la photo ?",
+    "source": "eacb8a75"
+  },
+  "hoeren-a1-34/lines/0/translation": {
+    "text": "Karim, c’est ta famille ?",
+    "source": "2f6d670a"
+  },
+  "hoeren-a1-34/lines/1/translation": {
+    "text": "Oui, la photo date de l’été dernier. Là, ce sont mes parents.",
+    "source": "eb5f8bd4"
+  },
+  "hoeren-a1-34/lines/2/translation": {
+    "text": "Et la femme aux cheveux courts ? C’est ta sœur ?",
+    "source": "79084f55"
+  },
+  "hoeren-a1-34/lines/3/translation": {
+    "text": "Non, c’est ma tante Salma. Elle est médecin.",
+    "source": "d8f5f74e"
+  },
+  "hoeren-a1-34/lines/4/translation": {
+    "text": "Et toi, tu es où ?",
+    "source": "d871e0ee"
+  },
+  "hoeren-a1-34/lines/5/translation": {
+    "text": "Je ne suis pas sur la photo. C’est moi qui l’ai prise !",
+    "source": "b908dcf6"
+  },
+  "hoeren-a1-34/questions/0/explanation": {
+    "text": "Hannah pense à sa sœur, mais il corrige : [[das ist meine Tante Salma]].",
+    "source": "f908809f"
+  },
+  "hoeren-a1-34/questions/1/explanation": {
+    "text": "[[Sie ist Ärztin]] : devant un métier, pas d’article.",
+    "source": "140d9ca1"
+  },
+  "hoeren-a1-34/questions/2/explanation": {
+    "text": "C’est lui qui a pris la photo : [[Ich bin nicht auf dem Foto. Ich habe es gemacht!]]",
+    "source": "a8a2ffd0"
+  },
+  "hoeren-a1-35/title": {
+    "text": "Dans le métro",
+    "source": "829d14ae"
+  },
+  "hoeren-a1-35/lines/0/translation": {
+    "text": "Prochain arrêt : Theaterplatz.",
+    "source": "fb34843d"
+  },
+  "hoeren-a1-35/lines/1/translation": {
+    "text": "Ici, vous pouvez changer pour les lignes un et quatre.",
+    "source": "a7f044a2"
+  },
+  "hoeren-a1-35/lines/2/translation": {
+    "text": "Attention : la station Marktplatz est fermée aujourd’hui.",
+    "source": "429d8ae9"
+  },
+  "hoeren-a1-35/lines/3/translation": {
+    "text": "Le métro ne s’y arrête pas.",
+    "source": "599faeee"
+  },
+  "hoeren-a1-35/lines/4/translation": {
+    "text": "Vous allez au marché ? Descendez dès maintenant ici et marchez cinq minutes.",
+    "source": "976d95e2"
+  },
+  "hoeren-a1-35/questions/0/explanation": {
+    "text": "[[Hier können Sie in die Linien eins und vier umsteigen]] ; [[hier]], c’est Theaterplatz.",
+    "source": "0b81f2d9"
+  },
+  "hoeren-a1-35/questions/1/explanation": {
+    "text": "La station est fermée : [[Der Zug hält dort nicht]].",
+    "source": "e6a368a0"
+  },
+  "hoeren-a1-35/questions/2/explanation": {
+    "text": "[[gehen Sie fünf Minuten zu Fuß]] : c’est à cinq minutes à pied.",
+    "source": "add91452"
+  },
+  "hoeren-a1-36/title": {
+    "text": "Une table pour six",
+    "source": "15edfd34"
+  },
+  "hoeren-a1-36/lines/0/translation": {
+    "text": "Bonjour monsieur Fischer, ici le restaurant Adria.",
+    "source": "ccb011a9"
+  },
+  "hoeren-a1-36/lines/1/translation": {
+    "text": "Vous souhaitez une table pour six personnes samedi.",
+    "source": "01c27d67"
+  },
+  "hoeren-a1-36/lines/2/translation": {
+    "text": "À dix-neuf heures, tout est malheureusement complet.",
+    "source": "613cca95"
+  },
+  "hoeren-a1-36/lines/3/translation": {
+    "text": "Mais à vingt heures, nous avons une belle table près de la fenêtre.",
+    "source": "0b8ca5e1"
+  },
+  "hoeren-a1-36/lines/4/translation": {
+    "text": "Ça vous convient ? Alors envoyez-nous un message, s’il vous plaît.",
+    "source": "3da1366c"
+  },
+  "hoeren-a1-36/questions/0/explanation": {
+    "text": "[[einen Tisch für sechs Personen]] : six personnes.",
+    "source": "5a425660"
+  },
+  "hoeren-a1-36/questions/1/explanation": {
+    "text": "À 19 h, [[alles voll]], c’est complet ; il y a une table [[um zwanzig Uhr]].",
+    "source": "f861baf6"
+  },
+  "hoeren-a1-36/questions/2/explanation": {
+    "text": "[[schreiben Sie uns bitte eine Nachricht]] : écrire, pas téléphoner.",
+    "source": "835feb82"
+  },
+  "hoeren-a1-37/title": {
+    "text": "Comment étaient les vacances ?",
+    "source": "f7ebcdc6"
+  },
+  "hoeren-a1-37/lines/0/translation": {
+    "text": "Salut Marta ! Comment étaient tes vacances ?",
+    "source": "43b01c9e"
+  },
+  "hoeren-a1-37/lines/1/translation": {
+    "text": "Très bien ! On a passé dix jours en Espagne.",
+    "source": "0a73d8b0"
+  },
+  "hoeren-a1-37/lines/2/translation": {
+    "text": "À la mer ?",
+    "source": "85d95e0a"
+  },
+  "hoeren-a1-37/lines/3/translation": {
+    "text": "Non, à la montagne. On a fait de la randonnée tous les jours.",
+    "source": "3923be92"
+  },
+  "hoeren-a1-37/lines/4/translation": {
+    "text": "Et le temps ?",
+    "source": "3e9bf33a"
+  },
+  "hoeren-a1-37/lines/5/translation": {
+    "text": "Le premier jour, il a plu, ensuite il a fait chaud. Seul l’hôtel était bruyant.",
+    "source": "0b2d4990"
+  },
+  "hoeren-a1-37/questions/0/explanation": {
+    "text": "Jan parle de la mer, elle répond : [[Nein, in den Bergen]].",
+    "source": "28b137d8"
+  },
+  "hoeren-a1-37/questions/1/explanation": {
+    "text": "[[Wir sind jeden Tag gewandert]] : [[wandern]] forme son passé avec [[sein]].",
+    "source": "6284efe2"
+  },
+  "hoeren-a1-37/questions/2/explanation": {
+    "text": "[[Nur das Hotel war laut]] : l’hôtel était bruyant.",
+    "source": "0e065f2a"
+  },
+  "hoeren-a1-38/title": {
+    "text": "Au zoo",
+    "source": "90a4425c"
+  },
+  "hoeren-a1-38/lines/0/translation": {
+    "text": "Chers enfants, chers parents !",
+    "source": "e635d154"
+  },
+  "hoeren-a1-38/lines/1/translation": {
+    "text": "Dans dix minutes, nos singes reçoivent leur repas.",
+    "source": "2bbf0a48"
+  },
+  "hoeren-a1-38/lines/2/translation": {
+    "text": "Venez tous à la maison des singes et regardez !",
+    "source": "838ddcf6"
+  },
+  "hoeren-a1-38/lines/3/translation": {
+    "text": "Mais ne donnez pas de pain aux animaux, ça les rend malades.",
+    "source": "19b29f40"
+  },
+  "hoeren-a1-38/lines/4/translation": {
+    "text": "La maison des oiseaux est malheureusement fermée aujourd’hui.",
+    "source": "25aeffe7"
+  },
+  "hoeren-a1-38/questions/0/explanation": {
+    "text": "[[In zehn Minuten bekommen unsere Affen ihr Essen]]. Pour un animal, on dit [[fressen]].",
+    "source": "fb8d86e5"
+  },
+  "hoeren-a1-38/questions/1/explanation": {
+    "text": "[[gebt den Tieren kein Brot]] : le pain rend les animaux malades.",
+    "source": "48ac912b"
+  },
+  "hoeren-a1-38/questions/2/explanation": {
+    "text": "La maison des oiseaux est [[heute leider geschlossen]], on ne voit donc pas les oiseaux.",
+    "source": "e5947153"
+  },
+  "hoeren-a1-39/title": {
+    "text": "Le travail au café",
+    "source": "7665c2b1"
+  },
+  "hoeren-a1-39/lines/0/translation": {
+    "text": "Bonjour Bilal, ici Mme Engel, du café Morgenrot.",
+    "source": "5e7639a8"
+  },
+  "hoeren-a1-39/lines/1/translation": {
+    "text": "Nous avons une bonne nouvelle : vous pouvez travailler chez nous !",
+    "source": "9f47bab4"
+  },
+  "hoeren-a1-39/lines/2/translation": {
+    "text": "Vous commencez le premier mai.",
+    "source": "af36c3df"
+  },
+  "hoeren-a1-39/lines/3/translation": {
+    "text": "Vous travaillez le week-end, de huit heures à quatorze heures.",
+    "source": "22dba9ef"
+  },
+  "hoeren-a1-39/lines/4/translation": {
+    "text": "Mettez un pantalon noir, s’il vous plaît. Le T-shirt, c’est nous qui le donnons.",
+    "source": "5475fe79"
+  },
+  "hoeren-a1-39/questions/0/explanation": {
+    "text": "[[Sie fangen am ersten Mai an]] : [[anfangen]] = [[beginnen]].",
+    "source": "7f10467b"
+  },
+  "hoeren-a1-39/questions/1/explanation": {
+    "text": "[[am Wochenende]] : le samedi et le dimanche.",
+    "source": "7adaec2b"
+  },
+  "hoeren-a1-39/questions/2/explanation": {
+    "text": "Le T-shirt vient du café : [[Das T-Shirt bekommen Sie von uns]] ; le pantalon, c’est à lui de l’apporter.",
+    "source": "c0a900e7"
+  },
+  "hoeren-a1-40/title": {
+    "text": "Ma journée",
+    "source": "7eaecab6"
+  },
+  "hoeren-a1-40/lines/0/translation": {
+    "text": "Monsieur Lorenz, vous êtes boulanger. À quelle heure vous levez-vous ?",
+    "source": "83f883e2"
+  },
+  "hoeren-a1-40/lines/1/translation": {
+    "text": "À deux heures du matin. Mon travail commence à trois heures.",
+    "source": "bbc99aec"
+  },
+  "hoeren-a1-40/lines/2/translation": {
+    "text": "Oh, c’est tôt ! Et vous finissez quand ?",
+    "source": "2ebbd548"
+  },
+  "hoeren-a1-40/lines/3/translation": {
+    "text": "À onze heures. Ensuite, je mange avec ma femme.",
+    "source": "922e1a0f"
+  },
+  "hoeren-a1-40/lines/4/translation": {
+    "text": "Vous dormez l’après-midi ?",
+    "source": "106d8862"
+  },
+  "hoeren-a1-40/lines/5/translation": {
+    "text": "Non, je travaille au jardin. Je me couche à sept heures du soir.",
+    "source": "5e75ed3b"
+  },
+  "hoeren-a1-40/questions/0/explanation": {
+    "text": "[[Um zwei Uhr in der Nacht]]. À trois heures, il commence le travail.",
+    "source": "84c0ff02"
+  },
+  "hoeren-a1-40/questions/1/explanation": {
+    "text": "Il ne dort pas l’après-midi : [[da arbeite ich im Garten]].",
+    "source": "b16b2b85"
+  },
+  "hoeren-a1-40/questions/2/explanation": {
+    "text": "[[um sieben Uhr abends]], c’est 19 h, pas 7 h du matin.",
+    "source": "4dcaff08"
+  },
+  "hoeren-a1-41/title": {
+    "text": "Sur le parking",
+    "source": "a216f231"
+  },
+  "hoeren-a1-41/lines/0/translation": {
+    "text": "Attention, un message pour le conducteur d’une voiture blanche.",
+    "source": "3c6b5db7"
+  },
+  "hoeren-a1-41/lines/1/translation": {
+    "text": "La plaque est M K douze cinquante.",
+    "source": "153c29d7"
+  },
+  "hoeren-a1-41/lines/2/translation": {
+    "text": "Votre voiture est garée devant la sortie.",
+    "source": "cf1f1122"
+  },
+  "hoeren-a1-41/lines/3/translation": {
+    "text": "Les autres voitures ne peuvent pas partir.",
+    "source": "fd8b1969"
+  },
+  "hoeren-a1-41/lines/4/translation": {
+    "text": "Veuillez venir tout de suite au parking et déplacer votre voiture. Merci beaucoup !",
+    "source": "cc56d806"
+  },
+  "hoeren-a1-41/questions/0/explanation": {
+    "text": "Le message est [[für den Fahrer eines weißen Autos]].",
+    "source": "cd3f4d00"
+  },
+  "hoeren-a1-41/questions/1/explanation": {
+    "text": "La voiture marche, mais elle est mal garée : [[vor dem Ausgang]].",
+    "source": "bc8da66b"
+  },
+  "hoeren-a1-41/questions/2/explanation": {
+    "text": "[[Bitte kommen Sie sofort zum Parkplatz]] : [[sofort]] = tout de suite.",
+    "source": "b0feb359"
+  },
+  "hoeren-a1-42/title": {
+    "text": "Réviser ensemble",
+    "source": "63464e54"
+  },
+  "hoeren-a1-42/lines/0/translation": {
+    "text": "Salut Tom, c’est Aylin, du cours d’allemand.",
+    "source": "05548418"
+  },
+  "hoeren-a1-42/lines/1/translation": {
+    "text": "Mercredi, on a un test, et je ne comprends pas les articles.",
+    "source": "1d6bfe76"
+  },
+  "hoeren-a1-42/lines/2/translation": {
+    "text": "On peut réviser ensemble demain ?",
+    "source": "8452126c"
+  },
+  "hoeren-a1-42/lines/3/translation": {
+    "text": "La bibliothèque est fermée, mais tu peux venir chez moi.",
+    "source": "5798056b"
+  },
+  "hoeren-a1-42/lines/4/translation": {
+    "text": "Apporte ton dictionnaire, s’il te plaît. J’ai perdu le mien.",
+    "source": "e2e0a6ad"
+  },
+  "hoeren-a1-42/questions/0/explanation": {
+    "text": "[[Am Mittwoch haben wir einen Test]] : un test.",
+    "source": "bac212fe"
+  },
+  "hoeren-a1-42/questions/1/explanation": {
+    "text": "La bibliothèque est fermée, donc : [[du kannst zu mir kommen]].",
+    "source": "43ab3b5b"
+  },
+  "hoeren-a1-42/questions/2/explanation": {
+    "text": "[[Bring bitte dein Wörterbuch mit]], car elle a perdu le sien.",
+    "source": "8f6ed6ac"
+  },
+  "hoeren-a1-43/title": {
+    "text": "Un cadeau pour Ben",
+    "source": "8563cf5a"
+  },
+  "hoeren-a1-43/lines/0/translation": {
+    "text": "Mehdi, c’est l’anniversaire de Ben demain. Qu’est-ce qu’on lui offre ?",
+    "source": "58dbfcd3"
+  },
+  "hoeren-a1-43/lines/1/translation": {
+    "text": "Peut-être un livre ?",
+    "source": "83de6fd8"
+  },
+  "hoeren-a1-43/lines/2/translation": {
+    "text": "Il n’aime pas lire. Mais il cuisine tous les jours.",
+    "source": "90b18bad"
+  },
+  "hoeren-a1-43/lines/3/translation": {
+    "text": "Alors on achète une grande poêle !",
+    "source": "11c2a87a"
+  },
+  "hoeren-a1-43/lines/4/translation": {
+    "text": "Super ! Je vais en ville aujourd’hui. Chacun paie quinze euros, d’accord ?",
+    "source": "a7805d9e"
+  },
+  "hoeren-a1-43/lines/5/translation": {
+    "text": "D’accord. Et moi, j’écris la carte.",
+    "source": "1ee22f7b"
+  },
+  "hoeren-a1-43/questions/0/explanation": {
+    "text": "[[Er liest nicht gern. Aber er kocht jeden Tag]] : après [[aber]] vient ce qu’il aime.",
+    "source": "518658cb"
+  },
+  "hoeren-a1-43/questions/1/explanation": {
+    "text": "[[Dann kaufen wir eine große Pfanne!]] Le livre n’était que la première idée.",
+    "source": "0c82f9be"
+  },
+  "hoeren-a1-43/questions/2/explanation": {
+    "text": "[[Jeder bezahlt fünfzehn Euro]] : [[jeder]] = chacun.",
+    "source": "c2c2572a"
+  },
+  "hoeren-a1-44/title": {
+    "text": "Au cinéma",
+    "source": "eb5be57e"
+  },
+  "hoeren-a1-44/lines/0/translation": {
+    "text": "Bonsoir et bienvenue au cinéma Lichtblick !",
+    "source": "7d8f6108"
+  },
+  "hoeren-a1-44/lines/1/translation": {
+    "text": "Notre film commence aujourd’hui dix minutes plus tard.",
+    "source": "6e31e20b"
+  },
+  "hoeren-a1-44/lines/2/translation": {
+    "text": "En attendant, vous pouvez encore acheter du pop-corn et des boissons.",
+    "source": "3b8b95a8"
+  },
+  "hoeren-a1-44/lines/3/translation": {
+    "text": "Les toilettes sont en bas, à côté du vestiaire.",
+    "source": "32d646fe"
+  },
+  "hoeren-a1-44/lines/4/translation": {
+    "text": "Éteignez maintenant vos portables, s’il vous plaît.",
+    "source": "066647c8"
+  },
+  "hoeren-a1-44/questions/0/explanation": {
+    "text": "[[zehn Minuten später]] : le film a dix minutes de retard.",
+    "source": "21bfec08"
+  },
+  "hoeren-a1-44/questions/1/explanation": {
+    "text": "[[Sie können in dieser Zeit noch Popcorn und Getränke kaufen]]. [[Getränke]] = boissons.",
+    "source": "950a32a4"
+  },
+  "hoeren-a1-44/questions/2/explanation": {
+    "text": "[[machen Sie jetzt Ihre Handys aus]] : le verbe [[ausmachen]] se sépare.",
+    "source": "0e8b16e2"
+  },
+  "hoeren-a1-45/title": {
+    "text": "Le répondeur du cabinet",
+    "source": "4b2e53af"
+  },
+  "hoeren-a1-45/lines/0/translation": {
+    "text": "Bonjour, vous êtes au cabinet dentaire du docteur Sander.",
+    "source": "3326e242"
+  },
+  "hoeren-a1-45/lines/1/translation": {
+    "text": "Notre cabinet est actuellement fermé.",
+    "source": "fe411a08"
+  },
+  "hoeren-a1-45/lines/2/translation": {
+    "text": "Nous sommes là du lundi au jeudi, de huit heures à seize heures.",
+    "source": "318d2859"
+  },
+  "hoeren-a1-45/lines/3/translation": {
+    "text": "Le vendredi, nous travaillons seulement jusqu’à midi.",
+    "source": "75f43839"
+  },
+  "hoeren-a1-45/lines/4/translation": {
+    "text": "Vous avez très mal ? Appelez alors le numéro cent seize.",
+    "source": "a92e7499"
+  },
+  "hoeren-a1-45/questions/0/explanation": {
+    "text": "[[hier ist die Zahnarztpraxis Doktor Sander]] : [[der Zahnarzt]] = le dentiste.",
+    "source": "18e85184"
+  },
+  "hoeren-a1-45/questions/1/explanation": {
+    "text": "[[Am Freitag arbeiten wir nur bis zwölf Uhr]]. Seize heures, c’est pour les autres jours.",
+    "source": "706575d4"
+  },
+  "hoeren-a1-45/questions/2/explanation": {
+    "text": "[[rufen Sie die Nummer hundertsechzehn an]] : [[hundert]] + [[sechzehn]] = 116.",
+    "source": "ada7ba0e"
+  },
+  "hoeren-a1-46/title": {
+    "text": "Dans le taxi",
+    "source": "f9262ba0"
+  },
+  "hoeren-a1-46/lines/0/translation": {
+    "text": "Bonjour, où voulez-vous aller ?",
+    "source": "9df28247"
+  },
+  "hoeren-a1-46/lines/1/translation": {
+    "text": "À l’hôpital, s’il vous plaît. Mon amie a eu un bébé !",
+    "source": "8bc4ad85"
+  },
+  "hoeren-a1-46/lines/2/translation": {
+    "text": "Oh, c’est formidable ! Un garçon ou une fille ?",
+    "source": "ae874b0e"
+  },
+  "hoeren-a1-46/lines/3/translation": {
+    "text": "Une fille, elle s’appelle Ida. Vous pouvez vous arrêter un instant chez le fleuriste ?",
+    "source": "63d3eec5"
+  },
+  "hoeren-a1-46/lines/4/translation": {
+    "text": "Bien sûr. Ensuite, il reste dix minutes jusqu’à l’hôpital.",
+    "source": "ee64adaa"
+  },
+  "hoeren-a1-46/lines/5/translation": {
+    "text": "Parfait, j’ai le temps.",
+    "source": "7ddf6fe2"
+  },
+  "hoeren-a1-46/questions/0/explanation": {
+    "text": "[[Meine Freundin hat ein Baby bekommen!]] Elle va donc voir son amie.",
+    "source": "5328e929"
+  },
+  "hoeren-a1-46/questions/1/explanation": {
+    "text": "[[Ein Mädchen, es heißt Ida]] : on dit [[es]] à cause de [[das Mädchen]].",
+    "source": "a9233ba6"
+  },
+  "hoeren-a1-46/questions/2/explanation": {
+    "text": "[[Halten Sie bitte kurz am Blumenladen?]] Elle veut acheter des fleurs.",
+    "source": "3d39d050"
+  },
+  "hoeren-a1-47/title": {
+    "text": "À la fête du sport",
+    "source": "7d353141"
+  },
+  "hoeren-a1-47/lines/0/translation": {
+    "text": "Bonjour et bienvenue à la fête du sport !",
+    "source": "e5639423"
+  },
+  "hoeren-a1-47/lines/1/translation": {
+    "text": "À onze heures, course des enfants jusqu’à dix ans.",
+    "source": "e122b517"
+  },
+  "hoeren-a1-47/lines/2/translation": {
+    "text": "Les adultes partent à midi.",
+    "source": "1d138a83"
+  },
+  "hoeren-a1-47/lines/3/translation": {
+    "text": "L’eau et les fruits sont gratuits à la tente rouge.",
+    "source": "1fc720e0"
+  },
+  "hoeren-a1-47/lines/4/translation": {
+    "text": "Il fait très chaud aujourd’hui. Portez un chapeau, s’il vous plaît !",
+    "source": "1b20bbde"
+  },
+  "hoeren-a1-47/lines/5/translation": {
+    "text": "Bonne chance à tous !",
+    "source": "d97d59b5"
+  },
+  "hoeren-a1-47/questions/0/explanation": {
+    "text": "Les enfants courent à onze heures : [[Um elf Uhr laufen die Kinder]], les adultes à midi.",
+    "source": "e5f4497c"
+  },
+  "hoeren-a1-47/questions/1/explanation": {
+    "text": "[[Wasser und Obst gibt es kostenlos]] : c’est gratuit.",
+    "source": "c1ff5a8e"
+  },
+  "hoeren-a1-47/questions/2/explanation": {
+    "text": "[[Es ist heute sehr heiß]] : [[heiß]] est le contraire de [[kalt]].",
+    "source": "f948a9e4"
+  },
+  "hoeren-a1-48/title": {
+    "text": "Le sac perdu",
+    "source": "ed900c6a"
+  },
+  "hoeren-a1-48/lines/0/translation": {
+    "text": "Bonjour madame Schuster, ici le bureau des objets trouvés.",
+    "source": "288625ea"
+  },
+  "hoeren-a1-48/lines/1/translation": {
+    "text": "Nous avons retrouvé votre sac marron. Il était dans le bus.",
+    "source": "b2e0cafc"
+  },
+  "hoeren-a1-48/lines/2/translation": {
+    "text": "Le portable et les lunettes sont là, mais il n’y a pas d’argent dans le sac.",
+    "source": "be2a6655"
+  },
+  "hoeren-a1-48/lines/3/translation": {
+    "text": "Vous pouvez venir le chercher demain à partir de neuf heures.",
+    "source": "65d4ef3c"
+  },
+  "hoeren-a1-48/lines/4/translation": {
+    "text": "Apportez votre pièce d’identité, s’il vous plaît.",
+    "source": "a96aa563"
+  },
+  "hoeren-a1-48/questions/0/explanation": {
+    "text": "[[Sie war im Bus]]. [[sie]] renvoie à [[die Tasche]].",
+    "source": "81f046ea"
+  },
+  "hoeren-a1-48/questions/1/explanation": {
+    "text": "[[es ist kein Geld in der Tasche]]. Le portable et les lunettes [[sind da]], sont là.",
+    "source": "87438712"
+  },
+  "hoeren-a1-48/questions/2/explanation": {
+    "text": "[[Bringen Sie bitte Ihren Ausweis mit]] : la pièce d’identité.",
+    "source": "01d1ccb7"
+  },
+  "hoeren-a1-49/title": {
+    "text": "Le vélo en panne",
+    "source": "6de0f56b"
+  },
+  "hoeren-a1-49/lines/0/translation": {
+    "text": "Salut ! Qu’est-ce qu’il a, ton vélo ?",
+    "source": "cb384bb0"
+  },
+  "hoeren-a1-49/lines/1/translation": {
+    "text": "La lumière ne marche plus. Et le frein fait trop de bruit.",
+    "source": "540355a1"
+  },
+  "hoeren-a1-49/lines/2/translation": {
+    "text": "La lumière, je la répare tout de suite. Le frein prend plus de temps.",
+    "source": "9a00c12f"
+  },
+  "hoeren-a1-49/lines/3/translation": {
+    "text": "Quand est-ce que je peux venir chercher le vélo ?",
+    "source": "d1277b09"
+  },
+  "hoeren-a1-49/lines/4/translation": {
+    "text": "Après-demain, l’après-midi. Ça coûte trente-cinq euros.",
+    "source": "0413c696"
+  },
+  "hoeren-a1-49/lines/5/translation": {
+    "text": "D’accord. Alors je vais à l’école à pied aujourd’hui.",
+    "source": "fda45520"
+  },
+  "hoeren-a1-49/questions/0/explanation": {
+    "text": "[[Das Licht geht nicht mehr]] : ici [[geht nicht]] = ne marche pas.",
+    "source": "5e418315"
+  },
+  "hoeren-a1-49/questions/1/explanation": {
+    "text": "[[übermorgen]] = après-demain, dans deux jours.",
+    "source": "5260b7d3"
+  },
+  "hoeren-a1-49/questions/2/explanation": {
+    "text": "[[Dann gehe ich heute zu Fuß zur Schule]] : à pied.",
+    "source": "1a049c23"
+  },
+  "hoeren-a1-50/title": {
+    "text": "À la mairie",
+    "source": "4b7fed78"
+  },
+  "hoeren-a1-50/lines/0/translation": {
+    "text": "Bonjour, chères citoyennes, chers citoyens.",
+    "source": "96fca309"
+  },
+  "hoeren-a1-50/lines/1/translation": {
+    "text": "Notre système informatique ne fonctionne pas aujourd’hui.",
+    "source": "914e2851"
+  },
+  "hoeren-a1-50/lines/2/translation": {
+    "text": "Vous ne pouvez pas obtenir de nouveau passeport aujourd’hui.",
+    "source": "cddeba76"
+  },
+  "hoeren-a1-50/lines/3/translation": {
+    "text": "Vous trouverez les formulaires sur la table, dans le bureau trois.",
+    "source": "da539c6b"
+  },
+  "hoeren-a1-50/lines/4/translation": {
+    "text": "Revenez lundi à partir de neuf heures, s’il vous plaît. Merci beaucoup !",
+    "source": "a7540782"
+  },
+  "hoeren-a1-50/questions/0/explanation": {
+    "text": "[[Sie können heute keinen neuen Pass bekommen]] : [[keinen]] nie ; l’informatique est en panne.",
+    "source": "d0505e4d"
+  },
+  "hoeren-a1-50/questions/1/explanation": {
+    "text": "[[auf dem Tisch in Zimmer drei]] : sur la table, bureau 3.",
+    "source": "e1d9c2f2"
+  },
+  "hoeren-a1-50/questions/2/explanation": {
+    "text": "[[wieder]] et [[noch einmal]] = encore une fois : [[kommen Sie am Montag ab neun Uhr wieder]].",
+    "source": "c0c3ca7c"
+  },
+  "hoeren-a1-51/title": {
+    "text": "Un canapé à vendre",
+    "source": "cdd45ecf"
+  },
+  "hoeren-a1-51/lines/0/translation": {
+    "text": "Bonsoir, Jansen à l’appareil. Vous avez demandé des informations sur le canapé.",
+    "source": "261ef08a"
+  },
+  "hoeren-a1-51/lines/1/translation": {
+    "text": "Oui, il est encore là. Il a deux ans et il est gris.",
+    "source": "a444f39a"
+  },
+  "hoeren-a1-51/lines/2/translation": {
+    "text": "Neuf, il était très cher ; maintenant, il ne coûte que quatre-vingts euros.",
+    "source": "aa5dafb7"
+  },
+  "hoeren-a1-51/lines/3/translation": {
+    "text": "Mais vous devez venir le chercher vous-même, je n’ai pas de voiture.",
+    "source": "8e6702a0"
+  },
+  "hoeren-a1-51/lines/4/translation": {
+    "text": "Appelez-moi demain matin, s’il vous plaît.",
+    "source": "5509cb6f"
+  },
+  "hoeren-a1-51/questions/0/explanation": {
+    "text": "[[Es ist zwei Jahre alt und grau]] : [[grau]] = gris, [[grün]] = vert.",
+    "source": "6e9745f9"
+  },
+  "hoeren-a1-51/questions/1/explanation": {
+    "text": "[[jetzt kostet es nur achtzig Euro]]. Attention : [[achtzehn]], c’est 18.",
+    "source": "df18cce5"
+  },
+  "hoeren-a1-51/questions/2/explanation": {
+    "text": "[[Sie müssen es aber selbst abholen]] : [[selbst]] = soi-même.",
+    "source": "f11a92bb"
+  },
+  "hoeren-a1-52/title": {
+    "text": "Un repas pour les invités",
+    "source": "e0c1476a"
+  },
+  "hoeren-a1-52/lines/0/translation": {
+    "text": "Ce soir, oncle Rami et tante Lisa viennent. On cuisine quoi ?",
+    "source": "0f063b22"
+  },
+  "hoeren-a1-52/lines/1/translation": {
+    "text": "Des pâtes à la sauce tomate ?",
+    "source": "6ee3bba0"
+  },
+  "hoeren-a1-52/lines/2/translation": {
+    "text": "Non, on en a mangé hier. Je fais du poulet avec du riz.",
+    "source": "0084a840"
+  },
+  "hoeren-a1-52/lines/3/translation": {
+    "text": "Miam ! Je vais faire les courses ?",
+    "source": "fef47bd2"
+  },
+  "hoeren-a1-52/lines/4/translation": {
+    "text": "On a du riz. Il nous faut seulement des oignons.",
+    "source": "7e74d875"
+  },
+  "hoeren-a1-52/lines/5/translation": {
+    "text": "Bien, et moi, je fais une salade de fruits.",
+    "source": "1a705788"
+  },
+  "hoeren-a1-52/questions/0/explanation": {
+    "text": "[[Ich mache Hähnchen mit Reis]]. Les pâtes, c’était hier : [[das hatten wir gestern]].",
+    "source": "0a7b734e"
+  },
+  "hoeren-a1-52/questions/1/explanation": {
+    "text": "[[Wir brauchen nur noch Zwiebeln]] : il y a déjà du riz.",
+    "source": "d5eca077"
+  },
+  "hoeren-a1-52/questions/2/explanation": {
+    "text": "[[ich mache einen Obstsalat]] : une salade de fruits.",
+    "source": "ae9646cf"
+  },
+  "hoeren-a1-53/title": {
+    "text": "Au camping",
+    "source": "399aaa0b"
+  },
+  "hoeren-a1-53/lines/0/translation": {
+    "text": "Chers campeurs, bonjour !",
+    "source": "89392775"
+  },
+  "hoeren-a1-53/lines/1/translation": {
+    "text": "Ce soir, un fort orage arrive.",
+    "source": "03708943"
+  },
+  "hoeren-a1-53/lines/2/translation": {
+    "text": "Rangez vos tables et vos chaises dans votre tente avant dix-huit heures.",
+    "source": "55157616"
+  },
+  "hoeren-a1-53/lines/3/translation": {
+    "text": "La baignade dans le lac est interdite dès maintenant.",
+    "source": "7f853d80"
+  },
+  "hoeren-a1-53/lines/4/translation": {
+    "text": "Le barbecue au bord du lac aura lieu demain.",
+    "source": "f5802a6e"
+  },
+  "hoeren-a1-53/questions/0/explanation": {
+    "text": "[[Heute Abend kommt ein starkes Gewitter]] : [[das Gewitter]] = l’orage.",
+    "source": "d8e75e80"
+  },
+  "hoeren-a1-53/questions/1/explanation": {
+    "text": "La baignade est interdite tout de suite : [[ab jetzt verboten]]. Dix-huit heures, c’est pour ranger les chaises.",
+    "source": "e380f482"
+  },
+  "hoeren-a1-53/questions/2/explanation": {
+    "text": "[[Das Grillfest am See machen wir morgen]] : demain, pas ce soir.",
+    "source": "05e513b8"
+  },
+  "hoeren-a1-54/title": {
+    "text": "Un bonjour de Hambourg",
+    "source": "ae6d4eb4"
+  },
+  "hoeren-a1-54/lines/0/translation": {
+    "text": "Coucou Lilly, c’est papi. Je suis bien arrivé à Hambourg.",
+    "source": "0585514e"
+  },
+  "hoeren-a1-54/lines/1/translation": {
+    "text": "Le train était plein, mais j’avais une place près de la fenêtre.",
+    "source": "652118ee"
+  },
+  "hoeren-a1-54/lines/2/translation": {
+    "text": "Aujourd’hui, je suis allé au port et j’ai vu de grands bateaux.",
+    "source": "5080efe1"
+  },
+  "hoeren-a1-54/lines/3/translation": {
+    "text": "Je t’ai acheté une petite tasse.",
+    "source": "82599a93"
+  },
+  "hoeren-a1-54/lines/4/translation": {
+    "text": "Je rentre jeudi. Tu viens me chercher à la gare ?",
+    "source": "7670a9bd"
+  },
+  "hoeren-a1-54/questions/0/explanation": {
+    "text": "[[Der Zug war voll]] : il a pris le train. Les bateaux, il les a seulement vus au port.",
+    "source": "44a89825"
+  },
+  "hoeren-a1-54/questions/1/explanation": {
+    "text": "[[Ich habe dir eine kleine Tasse gekauft]] : [[Tasse]] = tasse, [[Tasche]] = sac.",
+    "source": "5082ba7a"
+  },
+  "hoeren-a1-54/questions/2/explanation": {
+    "text": "[[Holst du mich am Bahnhof ab?]] Le verbe [[abholen]] se sépare : [[ab]] à la fin.",
+    "source": "f2df6fa1"
+  },
+  "hoeren-a1-55/title": {
+    "text": "Au club de sport",
+    "source": "a06c78d0"
+  },
+  "hoeren-a1-55/lines/0/translation": {
+    "text": "Salut, tu veux faire du sport chez nous ?",
+    "source": "140a478d"
+  },
+  "hoeren-a1-55/lines/1/translation": {
+    "text": "Oui, peut-être. Ça coûte combien par mois ?",
+    "source": "45fd5cfa"
+  },
+  "hoeren-a1-55/lines/2/translation": {
+    "text": "Normalement trente euros. Les élèves et les étudiants paient vingt euros.",
+    "source": "b13b8601"
+  },
+  "hoeren-a1-55/lines/3/translation": {
+    "text": "Bien, je suis étudiant. Il y a aussi des cours ?",
+    "source": "0e80522a"
+  },
+  "hoeren-a1-55/lines/4/translation": {
+    "text": "Oui, yoga le mardi et danse le vendredi.",
+    "source": "bddb5968"
+  },
+  "hoeren-a1-55/lines/5/translation": {
+    "text": "Je ne sais pas danser. Mais je veux bien essayer le yoga !",
+    "source": "7b5bb179"
+  },
+  "hoeren-a1-55/questions/0/explanation": {
+    "text": "[[Schüler und Studenten zahlen zwanzig]], et il dit : [[ich bin Student]].",
+    "source": "a8a3e77a"
+  },
+  "hoeren-a1-55/questions/1/explanation": {
+    "text": "[[Aber Yoga probiere ich gern!]] Il ne sait pas danser.",
+    "source": "67ccd122"
+  },
+  "hoeren-a1-55/questions/2/explanation": {
+    "text": "[[Yoga am Dienstag und Tanzen am Freitag]] : le yoga a lieu le mardi.",
+    "source": "8d66bf1a"
+  },
+  "hoeren-a1-56/title": {
+    "text": "Le groupe de voyage",
+    "source": "e9aecbda"
+  },
+  "hoeren-a1-56/lines/0/translation": {
+    "text": "Bonjour ! Aujourd’hui, nous visitons la vieille ville.",
+    "source": "128b900a"
+  },
+  "hoeren-a1-56/lines/1/translation": {
+    "text": "Le bus attend à neuf heures trente devant l’hôtel.",
+    "source": "674b9d82"
+  },
+  "hoeren-a1-56/lines/2/translation": {
+    "text": "Nous mangeons ensemble dans un petit restaurant au bord de la rivière.",
+    "source": "79eed54a"
+  },
+  "hoeren-a1-56/lines/3/translation": {
+    "text": "L’après-midi, vous avez deux heures libres.",
+    "source": "95309500"
+  },
+  "hoeren-a1-56/lines/4/translation": {
+    "text": "Prenez des chaussures confortables, nous marchons beaucoup !",
+    "source": "566f9d20"
+  },
+  "hoeren-a1-56/questions/0/explanation": {
+    "text": "[[vor dem Hotel]] : devant l’hôtel, pas devant le restaurant.",
+    "source": "c2e0adc1"
+  },
+  "hoeren-a1-56/questions/1/explanation": {
+    "text": "[[Wir essen zusammen in einem kleinen Restaurant]] : [[zusammen]] = ensemble.",
+    "source": "bc3bdcd8"
+  },
+  "hoeren-a1-56/questions/2/explanation": {
+    "text": "[[haben Sie zwei Stunden frei]] : du temps libre, sans programme.",
+    "source": "4175b13b"
+  }
+}

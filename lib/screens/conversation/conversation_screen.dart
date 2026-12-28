@@ -12,6 +12,7 @@ import '../../widgets/german_text.dart';
 import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/step_layout.dart';
+import '../../widgets/task_finished.dart';
 import '../../widgets/translation_gate.dart';
 import '../subscription/plus_gate.dart';
 import 'dialogue_view.dart';
@@ -326,89 +327,20 @@ class _Finished extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final tasks = progress.dailyConversations(levelCode);
     final next = _next(tasks, progress.isTranslated);
-    final allDone = tasks.remaining == 0;
-    return SafeArea(
-      child: Padding(
-        padding: const EdgeInsets.all(20),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Expanded(
-              child: Center(
-                child: SingleChildScrollView(
-                  child: Column(
-                    children: [
-                      const IconBubble(
-                        icon: Icons.check,
-                        background: AppColors.gold,
-                        foreground: AppColors.black,
-                        size: 88,
-                      ),
-                      const SizedBox(height: 20),
-                      Text(
-                        l10n.conversationFinished(topic.title),
-                        key: const ValueKey('conversation-finished'),
-                        textAlign: TextAlign.center,
-                        style: textTheme.titleLarge,
-                      ),
-                      if (earnedXp > 0) ...[
-                        const SizedBox(height: 12),
-                        Text(
-                          l10n.conversationXp(earnedXp),
-                          key: const ValueKey('conversation-xp'),
-                          textDirection: TextDirection.ltr,
-                          style: textTheme.headlineSmall?.copyWith(
-                            color: AppColors.reward,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      ],
-                      if (allDone) ...[
-                        const SizedBox(height: 12),
-                        Text(
-                          l10n.conversationAllDone,
-                          textAlign: TextAlign.center,
-                          style: textTheme.bodyMedium,
-                        ),
-                      ] else if (next == null) ...[
-                        const SizedBox(height: 12),
-                        Text(
-                          l10n.dailyTomorrow,
-                          key: const ValueKey('daily-tomorrow'),
-                          textAlign: TextAlign.center,
-                          style: textTheme.bodyMedium,
-                        ),
-                      ],
-                    ],
-                  ),
-                ),
-              ),
-            ),
-            if (next == null)
-              StepButton(
-                label: l10n.conversationBack,
-                onPressed: () => Navigator.of(context).pop(),
-              )
-            else ...[
-              StepButton(
-                key: const ValueKey('conversation-next-topic'),
-                label: l10n.conversationNext(next.title),
-                onPressed: () =>
-                    ConversationScreen.replaceWith(context, next, levelCode),
-              ),
-              const SizedBox(height: 8),
-              TextButton(
-                onPressed: () => Navigator.of(context).pop(),
-                child: Text(l10n.conversationBack, textAlign: TextAlign.center),
-              ),
-            ],
-          ],
-        ),
-      ),
+    return TaskFinished(
+      name: 'conversation',
+      text: l10n.conversationFinished(topic.title),
+      earnedXp: earnedXp,
+      tasks: tasks,
+      allDone: l10n.conversationAllDone,
+      back: l10n.conversationBack,
+      next: next == null ? null : l10n.conversationNext(next.title),
+      onNext: next == null
+          ? null
+          : () => ConversationScreen.replaceWith(context, next, levelCode),
     );
   }
 }

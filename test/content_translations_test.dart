@@ -8,6 +8,7 @@ import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/exam_catalog.dart';
+import 'package:deutsch_master/data/listening_catalog.dart';
 import 'package:deutsch_master/data/writing_catalog.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:flutter/services.dart';
@@ -62,6 +63,7 @@ void main() {
       practiceExams: ExamCatalog.all,
       conversations: ConversationCatalog.all,
       writing: WritingCatalog.all,
+      listening: ListeningCatalog.all,
     );
     final languages = [
       for (final l in AppLanguage.values)

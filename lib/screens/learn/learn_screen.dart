@@ -5,17 +5,18 @@ import '../../data/course.dart';
 import '../../l10n/l10n.dart';
 import '../../models/challenge.dart';
 import '../../models/conversation.dart';
-import '../../models/writing.dart';
-import '../writing/writing_list_screen.dart';
 import '../../models/exam.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
+import '../../models/listening.dart';
+import '../../models/writing.dart';
 import '../../state/account_controller.dart';
 import '../../state/progress_controller.dart';
 import '../../state/subscription_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/daily_section.dart';
 import '../../widgets/dev_tools_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/tab_page.dart';
@@ -26,10 +27,11 @@ import '../challenge/challenge_screen.dart';
 import '../conversation/conversation_list_screen.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
-import '../../widgets/daily_section.dart';
+import '../listening/listening_list_screen.dart';
 import '../reading/reading_list_screen.dart';
 import '../subscription/plus_gate.dart';
 import '../vocabulary/vocabulary_screen.dart';
+import '../writing/writing_list_screen.dart';
 
 /// تبويب «تعلّم»: المستويات المفتوحة بدروسها ومفرداتها وامتحاناتها
 /// الشاملة، ومن بعدها المستويات المقفلة.
@@ -209,6 +211,10 @@ class _UnlockedLevel extends StatelessWidget {
           const SizedBox(height: 12),
           if (level.readings.isNotEmpty) ...[
             _ReadingsTile(level: level, progress: progress),
+            const SizedBox(height: 12),
+          ],
+          if (listeningLevels.contains(level.code)) ...[
+            _ListeningTile(levelCode: level.code, progress: progress),
             const SizedBox(height: 12),
           ],
           if (conversationLevels.contains(level.code)) ...[
@@ -540,6 +546,67 @@ class _ConversationTile extends StatelessWidget {
                     progress.dailyConversations(levelCode),
                     title: (t) => progress.isTranslated(t.id) ? t.title : null,
                     allDone: context.l10n.conversationAllDone,
+                  ),
+                  style: textTheme.bodySmall?.copyWith(
+                    color: AppColors.rewardOnDark,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const Icon(Icons.chevron_right),
+        ],
+      ),
+    );
+  }
+}
+
+class _ListeningTile extends StatelessWidget {
+  const _ListeningTile({required this.levelCode, required this.progress});
+
+  final String levelCode;
+  final ProgressController progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final textTheme = Theme.of(context).textTheme;
+    return AppCard(
+      key: ValueKey('listening-$levelCode'),
+      tone: CardTone.dark,
+      onTap: () => ListeningListScreen.open(context, levelCode),
+      child: Row(
+        children: [
+          const IconBubble(icon: Icons.headphones_outlined),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  l10n.listeningName,
+                  style: textTheme.titleMedium?.copyWith(
+                    color: AppColors.onDark,
+                  ),
+                ),
+                Text(
+                  l10n.conversationDoneOf(
+                    progress.listeningDone(levelCode),
+                    l10n.countExercisesOblique(
+                      progress.listeningFor(levelCode).length,
+                    ),
+                  ),
+                  style: textTheme.bodyMedium?.copyWith(
+                    color: AppColors.onDark,
+                  ),
+                ),
+                Text(
+                  dailySummary(
+                    context,
+                    progress.dailyListening(levelCode),
+                    title: (u) => progress.isTranslated(u.id) ? u.title : null,
+                    allDone: l10n.listeningAllDone,
                   ),
                   style: textTheme.bodySmall?.copyWith(
                     color: AppColors.rewardOnDark,

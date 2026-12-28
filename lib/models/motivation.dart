@@ -21,6 +21,7 @@ abstract final class Xp {
   static const reading = 40;
   static const conversation = 20;
   static const writing = 30;
+  static const listening = 20;
 
   /// «تحدّي ضدّ الوقت» ([challengeXp])، [challengeDailyCap] في النهار.
   static const challengeWon = 10;

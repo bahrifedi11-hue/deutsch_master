@@ -13,6 +13,7 @@ import '../../services/sentence_reading.dart';
 import '../../services/speech_recognizer.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/answer_option.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
@@ -757,7 +758,7 @@ class _QuestionCard extends StatelessWidget {
             for (var o = 0; o < options.length; o++)
               Padding(
                 padding: const EdgeInsets.only(top: 6),
-                child: _OptionButton(
+                child: AnswerOption(
                   key: ValueKey('reading-q$index-o$o'),
                   label: options[o],
                   selected: selected == o,
@@ -772,55 +773,6 @@ class _QuestionCard extends StatelessWidget {
                 ),
               ),
           ],
-        ),
-      ),
-    );
-  }
-}
-
-class _OptionButton extends StatelessWidget {
-  const _OptionButton({
-    super.key,
-    required this.label,
-    required this.selected,
-    required this.state,
-    required this.onTap,
-  });
-
-  final String label;
-  final bool selected;
-
-  /// true: الجواب الصحيح، false: اختيار غالط، null: عادي.
-  final bool? state;
-  final VoidCallback? onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final color = switch (state) {
-      true => AppColors.correct,
-      false => AppColors.wrong,
-      null => selected ? AppColors.selected : AppColors.divider,
-    };
-    final fill = switch (state) {
-      true => AppColors.correctSoft,
-      false => AppColors.wrongSoft,
-      null => selected ? AppColors.selectedSoft : AppColors.surface,
-    };
-    return Material(
-      color: fill,
-      shape: RoundedRectangleBorder(
-        side: BorderSide(color: color, width: selected ? 2 : 1),
-        borderRadius: BorderRadius.circular(12),
-      ),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-          child: GermanText(
-            label,
-            style: Theme.of(context).textTheme.bodyLarge,
-          ),
         ),
       ),
     );

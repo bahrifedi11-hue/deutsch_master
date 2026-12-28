@@ -63,16 +63,16 @@
 
 ### مهمّة اليوم (حاجة جديدة وحدة في النهار)
 
-- نص قراءة وموضوع محادثة ومهمّة كتابة جديدة في النهار، لكل مهارة وحدها ومشتركة بين المستويات (`DailyTasks`/`dailyAvailable` في `lib/models/daily_tasks.dart`؛ `ProgressController.dailyReadings/dailyConversations/dailyWriting`). أوّل نهار وحدة، وكل نهار يزيد وحدة، وزوز على الأكثر يستنّاو (`dailyMaxWaiting`). الحساب من تواريخ الإكمال، بلا عدّاد محفوظ. اللي كمل يتعاود بلا حدّ، ووضع المطوّر يفوّت الحدّ.
+- نص قراءة وموضوع محادثة وتمرين استماع ومهمّة كتابة جديدة في النهار، لكل مهارة وحدها ومشتركة بين المستويات (`DailyTasks`/`dailyAvailable` في `lib/models/daily_tasks.dart`؛ `ProgressController.dailyReadings/dailyConversations/dailyListening/dailyWriting`). أوّل نهار وحدة، وكل نهار يزيد وحدة، وزوز على الأكثر يستنّاو (`dailyMaxWaiting`). الحساب من تواريخ الإكمال، بلا عدّاد محفوظ. اللي كمل يتعاود بلا حدّ، ووضع المطوّر يفوّت الحدّ.
 - **القراءة**: أوّل نتيجة (حتى راسبة) هي اللي تستعمل نهارها (`reading.done_on`)، والنص يقعد مفتوح؛ النص الجديد يلزمو درسو كامل **ونهارو** (`isReadingOpen`). **الكتابة**: في A1 الاستمارة والرسالة مع بعضهم، ومن A2 مهمّة وحدة والأجزاء تتداول (`dailyWritingSets`).
 - القفل في القوائم وزرّ «التالي» (`dailySections` في `lib/widgets/daily_section.dart`: «مهمّة اليوم»، «الجديدة غدوة»، والعدّاد)، موش في `ConversationScreen.open` ولا `WritingScreen.open`.
 - **الساعة** (`lib/services/device_clock.dart`، القناة `deutsch_master/clock`): على Android التاريخ من وقت الشبكة ولا من مدّة التشغيل (`ClockAnchor`)، فتقديم ساعة الهاتف ما يحلّش مهمّة. بعد إعادة التشغيل بلا شبكة وعلى iOS: ساعة الهاتف.
-- قدّاش يلزم من موضوع لكل مستوى والحالة: `docs/daily_content_plan.md`. ترجمة المواضيع الجديدة مجمّعة في ملف لكل مستوى ومهارة (`conversations_a1.json`، `schreiben-a1-1_daily.json`، `a1_readings.json`؛ `_groupFile` في `tool/extract_content_test.dart`). قسم الاستماع ما فماش (خطة: `docs/listening_plan.md`).
+- قدّاش يلزم من موضوع لكل مستوى والحالة: `docs/daily_content_plan.md`. ترجمة المواضيع الجديدة مجمّعة في ملف لكل مستوى ومهارة (`conversations_a1.json`، `schreiben-a1-1_daily.json`، `a1_readings.json`؛ `_groupFile` في `tool/extract_content_test.dart`). الاستماع: A1 وA2 (تحت).
 
 ### التحفيز والتذكيرات
 
 - كل شي في `lib/models/motivation.dart` (`Motivation`، يتحفظ تحت `motivation`) والحسابات في `ProgressController` (`_activity`).
-- **XP** (`Xp`): درس 20، تمرين صحيح 5 (تمارين التعلّم والدعم والدفتر، موش أسئلة الاختبار)، اختبار ناجح 30، امتحان شامل ناجح 100، مراجعة البطاقات 15 (مرّة في النهار)، نص ناجح 40، موضوع محادثة 20، مهمّة كتابة 30. كل عنصر مرّة وحدة (`xpKeys`)، و**300 في النهار** على الأكثر.
+- **XP** (`Xp`): درس 20، تمرين صحيح 5 (تمارين التعلّم والدعم والدفتر، موش أسئلة الاختبار)، اختبار ناجح 30، امتحان شامل ناجح 100، مراجعة البطاقات 15 (مرّة في النهار)، نص ناجح 40، موضوع محادثة 20، تمرين استماع 20، مهمّة كتابة 30. كل عنصر مرّة وحدة (`xpKeys`)، و**300 في النهار** على الأكثر.
 - **السلسلة** (`streak`): الأيام المتتالية بنشاط حقيقي (جواب، دراسة، اختبار، مراجعة، قراءة)، موش فتح التطبيق. اليوم ما يقطعهاش قبل ما يفوت. أيام الراحة (موش في خطة الدراسة) ما تقطعهاش وما تزيدهاش؛ يوم دراسة فايت يرجّعها لـ0، والـXP ما يتنقصش أبداً. تبديل الأيام ما يبدّلش الماضي (`Motivation.studyDays`). **حماية السلسلة** (`streakState`): بعد 7 أيام متتالية (`streakShieldAfter`)، وحدة برك في المرّة، تغطّي نهار غياب واحد، ومن بعد يلزم 7 أخرى.
 - **الشارات** (`badgeCatalog`): أول درس، سلسلة 7 و30، 100 و500 كلمة (`learnedWordCount`)، كل مستوى ناجح، أول نص. تتسجّل بتاريخها وما تتنحّاش.
 - **دفتر الأخطاء** (`Mistake`، `mistakes`): كل جواب غالط في التمارين والاختبارات، وأسئلة القواعد في الامتحانات الشاملة (القراءة والاستماع لا، لأنهم يحتاجو النص)، مع الدرس. التمرين يتحفظ كامل (`exerciseToJson`)، والمفتاح ثابت من بلاصتو في الكورس، موش من النص العربي (`exerciseKey` في `lib/models/exercise_key.dart`، `ExerciseKeys` في `lib/data/exercise_keys.dart`): `<lessonId>/exercises|quiz|support/<i>` (تمرين جديد يتزاد في آخر القائمة)، `<lessonId>/word/<Word.key>/<نوع>`، `<examId>/<questionId>`. المفاتيح القديمة (من المحتوى) تتحوّل وحدها في الدفتر وXP التمارين؛ اللي ما يتلقاش تمرينو ياخو `legacy:`. يخرج بعد جوابين صحيحين في يومين مختلفين؛ غلطة جديدة ترجّع العدّ. `MistakesScreen` فيه تمارين.
@@ -98,6 +98,13 @@
 - الشاشات في `lib/screens/conversation/`: بطاقة سوداء في «تعلّم» لكل مستوى مفتوح من A1 لـB2 ← `ConversationListScreen` (موضوع جديد في النهار، والكاملين مفتوحين) ← `ConversationScreen`: الحوار (`DialogueView`: فقاعات بيضاء وسوداء، يتسمع كامل بصوتين ولا جملة بجملة، والترجمة تتخبّى)، الجمل (صوت و`PronunciationSheet.showSentence`)، الأسئلة (`QuestionView`: يجاوب بصوتو والتطبيق يكتب اللي سمعو **بلا تصحيح**؛ الجواب ما يتحفظش، والميكروفون موش لازم باش يكمّل) ← النهاية «أحسنت!» (`_Finished`): الـXP اللي خذاهم بالحق (ما يظهرش كي يعاود الموضوع ولا وصل للحدّ اليومي)، و«الموضوع التالي» (أوّل واحد ناقص بعد هذا، يفتح في بلاصتو)، والعودة للقائمة.
 - الإكمال (`completeConversation`، `conversations.done_on`، المفتاح `ConversationTopic.unitKey` = `conv-family/a1`) يتزامن ويتحسب نشاط في السلسلة، ويعطي 20 XP مرّة وحدة لكل موضوع في كل مستوى (`Xp.conversation`). `test/conversation_screen_test.dart`.
 - المعارك بين الطلبة مكتوبة (تحت)؛ المجموعات خطة على الورق برك في `docs/conversation_section_plan.md`، وقرارات صاحب المشروع في آخرها (الشاشات الفردية أوّلاً، بلا دردشة، أسئلة التحدّي من تمارين الدروس الموجودة بـ4 خيارات من نفس النوع، على أرباع المستوى، و30 XP في النهار على الأكثر). عيّنة الأسئلة `docs/battle_questions_sample.md` يكتبها `tool/battle_sample_test.dart`.
+
+### الاستماع (Hören)
+
+- 56 تمرين في A1 و70 في A2 (`ListeningCatalog` في `lib/data/listening_catalog.dart`، الـmodel في `lib/models/listening.dart`، `listeningLevels`)، المعرّفات `hoeren-a1-01` ما تتبدّلش. **بصوت الهاتف**؛ B1 لفوق يستنّى قرار التسجيلات. الأنواع وعدد مرّات السماع من الصيغة الرسمية (`docs/listening_plan.md`).
+- الشاشات في `lib/screens/listening/`: بطاقة في «تعلّم» ← `ListeningListScreen` (تمرين جديد في النهار) ← `ListeningScreen`: الأسئلة والسماع ← التصحيح بالتفسير ← النص (`DialogueView`؛ **ما يظهرش قبل الأجوبة**) ← النهاية كان 60%، وإلا يعاود. الأجوبة تتحسب في تقرير المهارات (`Skill.listening`)، وما تدخلش للدفتر (تحتاج النص).
+- الإكمال (`completeListening`، `listening.done_on`) يتزامن، و20 XP مرّة وحدة. الاقتباس في التفسير لازم يكون حرفياً من النص (`test/listening_content_test.dart`).
+- مشتركين: `AnswerOption` (`lib/widgets/answer_option.dart`، مع القراءة) و`TaskFinished` (`task_finished.dart`، مع المحادثة).
 
 ### الكتابة (Schreiben)
 
@@ -222,7 +229,6 @@
 - **الشاشات اللي مازالت ما تبناتش** (تتبنى بنفس الهوية):
   - **Speaking**: زرّ التسجيل أحمر، أزرار الصوت (تشغيل/إيقاف) سوداء، نتيجة التقييم بالذهبي، بطاقات الملاحظات بيضاء.
   - **AI Tutor**: محادثة بالأسود والأبيض (فقاعات الطالب سوداء بنص أبيض، فقاعات المعلّم بيضاء بحدّ رمادي)، الأزرار الرئيسية حمراء، الأداء والـ XP بالذهبي، النص الألماني بـ`GermanText` داخل الفقاعات والعربي RTL.
-  - **Listening** (مشغّل صوت مستقل كي يتبنى): أزرار سوداء، مؤشّر التشغيل النشط أحمر، التقدّم والـ XP بالذهبي.
 
 ## هيكل `lib/`
 
@@ -239,6 +245,7 @@ lib/
   data/words/               كلمات كل درس
   data/conversations/       مواضيع المحادثة (القائمة في conversation_catalog.dart)
   data/writing/             مهام الكتابة (القائمة في writing_catalog.dart)
+  data/listening/           تمارين الاستماع (القائمة في listening_catalog.dart)
   data/challenges/          أسئلة التحدّي ضدّ الوقت (challenge_catalog.dart)
   data/lesson_exercises.dart، vocabulary_exercises.dart  تمارين كل جزء (التعلّم، الاختبار، الدعم)
   data/exams/               ExamCatalog + محتوى كل امتحان تدريبي، والامتحانات الشاملة (ملف لكل امتحان)
@@ -248,7 +255,7 @@ lib/
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
     main_shell.dart         AppNavBar بـ4 تبويبات + IndexedStack
-    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/ challenge/ battle/ writing/
+    home/ learn/ exams/ profile/ placement/ onboarding/ motivation/ conversation/ listening/ challenge/ battle/ writing/
     lesson/                 lesson_screen (صفحة الدرس بمراحلو)، study_screen (شرح/كلمات/دعم)، quiz_screen
     vocabulary/             قائمة كلمات المستوى والمراجعة بالبطاقات
     reading/                قائمة نصوص المستوى وشاشة النص (سماع، فهم، قراءة بالصوت)

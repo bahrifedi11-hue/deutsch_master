@@ -3522,4 +3522,98 @@ class AppLocalizationsFr extends AppLocalizations {
   String leaderboardOvertaken(String name) {
     return '$name t’a dépassé, reviens !';
   }
+
+  @override
+  String get playedOnce => 'Écouté une fois';
+
+  @override
+  String countExercisesOblique(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count exercices',
+      one: '$count exercice',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listeningName => 'Écoute';
+
+  @override
+  String listeningTitle(String level) {
+    return 'Écoute $level';
+  }
+
+  @override
+  String get listeningListIntro =>
+      'Lis d’abord les questions, puis écoute et réponds. Après la correction, tu vois le texte et tu l’écoutes phrase par phrase. Un nouvel exercice s’ouvre chaque jour.';
+
+  @override
+  String get listeningAllDone =>
+      'Tu as terminé tous les exercices d’écoute de ce niveau';
+
+  @override
+  String get listeningKindDialogue => 'Conversation courte';
+
+  @override
+  String get listeningKindAnnouncement => 'Annonce dans un lieu public';
+
+  @override
+  String get listeningKindMessage => 'Message téléphonique';
+
+  @override
+  String get listeningKindRadio => 'À la radio';
+
+  @override
+  String get listeningKindWeek => 'Conversation sur la semaine';
+
+  @override
+  String get listeningKindInterview => 'Interview';
+
+  @override
+  String listeningInstruction(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'Lis d’abord les questions. Tu peux écouter l’enregistrement $count fois.',
+      two: 'Lis d’abord les questions. Tu peux écouter l’enregistrement deux fois, comme à l’examen.',
+      one: 'Lis d’abord les questions. Tu peux écouter l’enregistrement une seule fois, comme à l’examen.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listeningPassed(int percent) {
+    return 'Excellent ! $percent% de bonnes réponses. Lis les explications, puis passe au texte.';
+  }
+
+  @override
+  String listeningFailed(int percent, int pass) {
+    return '$percent% de bonnes réponses ; il en faut $pass%. Lis les explications et le texte, puis recommence.';
+  }
+
+  @override
+  String get listeningToTranscript => 'Voir le texte';
+
+  @override
+  String get listeningTranscriptHint =>
+      'Écoute le texte en entier ou appuie sur une phrase pour l’entendre seule.';
+
+  @override
+  String get listeningPlayTranscript => 'Écouter le texte';
+
+  @override
+  String listeningFinished(String title) {
+    return 'Bravo ! Tu as terminé l’exercice « $title ».';
+  }
+
+  @override
+  String listeningNext(String title) {
+    return 'Exercice suivant : $title';
+  }
+
+  @override
+  String get listeningBack => 'Retour aux exercices';
 }

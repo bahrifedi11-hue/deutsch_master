@@ -46,38 +46,7 @@
 - [ ] صحيح كما هو
 - [ ] يحتاج تصحيحاً: 
 
-## 2. Beim Zahnarzt
-
-`conv-a1-dentist` · عند طبيب الأسنان · Chez le dentiste · At the dentist’s
-
-| | الألمانية | العربية | الفرنسية | الإنجليزية |
-| --- | --- | --- | --- | --- |
-| حوار 1 | **Praxis Dr. Stein:** Praxis Doktor Stein, guten Morgen. | عيادة الدكتور شتاين، صباح الخير. | Cabinet du docteur Stein, bonjour. | Dr Stein’s surgery, good morning. |
-| حوار 2 | **Hedi:** Guten Morgen, ich habe starke Zahnschmerzen. | صباح الخير، عندي ألم شديد في أسناني. | Bonjour, j’ai très mal aux dents. | Good morning, I have a bad toothache. |
-| حوار 3 | **Praxis Dr. Stein:** Oh je! Können Sie heute um elf kommen? | يا إلهي! هل تستطيع أن تأتي اليوم في الحادية عشرة؟ | Oh là là ! Vous pouvez venir aujourd’hui à onze heures ? | Oh dear! Can you come at eleven today? |
-| حوار 4 | **Hedi:** Ja, das geht. Was muss ich mitbringen? | نعم، هذا ممكن. ماذا يجب أن أُحضر معي؟ | Oui, c’est possible. Que dois-je apporter ? | Yes, that works. What do I have to bring? |
-| حوار 5 | **Praxis Dr. Stein:** Nur Ihre Versicherungskarte. | بطاقة التأمين فقط. | Seulement votre carte d’assurance. | Only your insurance card. |
-| حوار 6 | **Hedi:** Alles klar, dann bis gleich! | واضح، إلى اللقاء بعد قليل! | Très bien, à tout à l’heure ! | All right, see you soon! |
-| جملة 1 | Ein Zahn tut mir weh. | أحد أسناني يؤلمني. | J’ai mal à une dent. | One of my teeth hurts. |
-| جملة 2 | Es ist hier oben rechts. | إنه هنا في الأعلى إلى اليمين. | C’est ici, en haut à droite. | It is here, at the top right. |
-| جملة 3 | Machen Sie den Mund bitte weit auf. | افتح فمك جيّداً من فضلك. | Ouvrez grand la bouche, s’il vous plaît. | Please open your mouth wide. |
-| جملة 4 | Bekomme ich eine Spritze? | هل سأُعطى حقنة؟ | Je vais avoir une piqûre ? | Will I get an injection? |
-| جملة 5 | Ich habe ein bisschen Angst. | أنا خائف قليلاً. | J’ai un peu peur. | I am a little scared. |
-| جملة 6 | Essen Sie bitte zwei Stunden nichts. | لا تأكل شيئاً لمدّة ساعتين من فضلك. | Ne mangez rien pendant deux heures, s’il vous plaît. | Please don’t eat anything for two hours. |
-| جملة 7 | Ich putze meine Zähne zweimal am Tag. | أنظّف أسناني مرّتين في اليوم. | Je me brosse les dents deux fois par jour. | I brush my teeth twice a day. |
-| جملة 8 | Ich brauche eine neue Zahnbürste. | أحتاج إلى فرشاة أسنان جديدة. | J’ai besoin d’une nouvelle brosse à dents. | I need a new toothbrush. |
-| جملة 9 | Der nächste Termin ist in sechs Monaten. | الموعد القادم بعد ستة أشهر. | Le prochain rendez-vous est dans six mois. | The next appointment is in six months. |
-| جملة 10 | Jetzt tut es nicht mehr weh. | لم يعد يؤلمني الآن. | Maintenant, ça ne fait plus mal. | It doesn’t hurt any more now. |
-| سؤال 1 | Gehst du regelmäßig zum Zahnarzt? | هل تذهب بانتظام إلى طبيب الأسنان؟ | Tu vas régulièrement chez le dentiste ? | Do you go to the dentist regularly? |
-| سؤال 2 | Hast du Angst vor dem Zahnarzt? | هل تخاف من طبيب الأسنان؟ | Tu as peur du dentiste ? | Are you afraid of the dentist? |
-| سؤال 3 | Isst du viel Zucker? | هل تأكل كثيراً من السكّر؟ | Tu manges beaucoup de sucre ? | Do you eat a lot of sugar? |
-| سؤال 4 | Wer bezahlt in deinem Land den Zahnarzt? | من يدفع لطبيب الأسنان في بلدك؟ | Qui paie le dentiste dans ton pays ? | Who pays for the dentist in your country? |
-| سؤال 5 | Wann warst du das letzte Mal beim Zahnarzt? | متى كنت آخر مرّة عند طبيب الأسنان؟ | Quand es-tu allé chez le dentiste pour la dernière fois ? | When did you last go to the dentist? |
-
-- [ ] صحيح كما هو
-- [ ] يحتاج تصحيحاً: 
-
-## 3. Zu spät kommen
+## 2. Zu spät kommen
 
 `conv-a1-late` · التأخّر · Être en retard · Being late
 
@@ -110,7 +79,7 @@
 
 # القراءة
 
-## 4. Ein Paket ist da
+## 3. Ein Paket ist da
 
 `a1-reading-22` · وصل طرد · Un colis est arrivé · A parcel is here
 
@@ -134,27 +103,7 @@
 - [ ] صحيح كما هو
 - [ ] يحتاج تصحيحاً: 
 
-## 5. Was esst ihr gern?
-
-`a1-reading-35` · ماذا تحبّون أن تأكلوا؟ · Qu’aimez-vous manger ? · What do you like to eat?
-
-> Sofia: Ich frühstücke jeden Morgen Brötchen mit Butter und Marmelade. Am Abend esse ich nur Salat.
-> 
-> Mehdi: Ich esse kein Schweinefleisch. Am liebsten mag ich Hähnchen mit Reis. Meine Mutter kocht das am Freitag.
-> 
-> Clara: Ich bin vegetarisch. Fleisch mag ich gar nicht. Ich esse viel Gemüse, Nudeln und Kartoffeln.
-> 
-> Jan: Ich habe am Morgen keinen Hunger. Aber zu Mittag esse ich Suppe, Fleisch und Obst!
-
-1. Wer isst kein Fleisch?<br>Sofia · Clara ✓ · Jan
-2. Was isst Mehdi am liebsten?<br>Hähnchen mit Reis ✓ · Nudeln · Salat
-3. Sofia isst am Abend viel. — Falsch ✓
-4. Jan isst am Morgen nichts. — Richtig ✓
-
-- [ ] صحيح كما هو
-- [ ] يحتاج تصحيحاً: 
-
-## 6. Wer hat was gemacht?
+## 4. Wer hat was gemacht?
 
 `a1-reading-53` · من فعل ماذا؟ · Qui a fait quoi ? · Who did what?
 
@@ -168,6 +117,45 @@
 2. Wer hat den Müll weggebracht?<br>Emil ✓ · Tante Ute · Mama
 3. Tante Ute hat das Geschirr gespült. — Falsch ✓
 4. Am Abend hat die Familie Musik gehört. — Richtig ✓
+
+- [ ] صحيح كما هو
+- [ ] يحتاج تصحيحاً: 
+
+# الاستماع
+
+## 5. Der Zug nach Hamburg
+
+`hoeren-a1-02` · القطار إلى هامبورغ · Le train pour Hambourg · The train to Hamburg
+
+| | الألمانية | العربية | الفرنسية | الإنجليزية |
+| --- | --- | --- | --- | --- |
+| جملة 1 | **Durchsage:** Achtung an Gleis sieben! | انتباه على الرصيف السابع! | Attention, voie sept ! | Attention on platform seven! |
+| جملة 2 | **Durchsage:** Der Zug nach Hamburg hat heute zwanzig Minuten Verspätung. | قطار هامبورغ متأخّر اليوم عشرين دقيقة. | Le train pour Hambourg a aujourd’hui vingt minutes de retard. | The train to Hamburg is twenty minutes late today. |
+| جملة 3 | **Durchsage:** Er fährt heute nicht von Gleis sieben, sondern von Gleis neun. | لا ينطلق اليوم من الرصيف السابع، بل من الرصيف التاسع. | Il ne part pas de la voie sept aujourd’hui, mais de la voie neuf. | Today it does not leave from platform seven but from platform nine. |
+| جملة 4 | **Durchsage:** Bitte gehen Sie jetzt zu Gleis neun. | اذهبوا الآن من فضلكم إلى الرصيف التاسع. | Veuillez vous rendre maintenant à la voie neuf. | Please go to platform nine now. |
+| جملة 5 | **Durchsage:** Im Zug gibt es heute leider kein Restaurant. | لا يوجد مطعم في القطار اليوم مع الأسف. | Il n’y a malheureusement pas de restaurant dans le train aujourd’hui. | Unfortunately there is no restaurant on the train today. |
+| سؤال 1 | Der Zug nach Hamburg ist pünktlich.<br>Richtig · Falsch ✓ | القطار ليس في موعده: zwanzig Minuten Verspätung تعني تأخيراً بعشرين دقيقة. | Le train n’est pas à l’heure : zwanzig Minuten Verspätung, vingt minutes de retard. | The train is not on time: zwanzig Minuten Verspätung means it is twenty minutes late. |
+| سؤال 2 | Die Reisenden sollen zu Gleis neun gehen.<br>Richtig ✓ · Falsch | يُطلب منهم ذلك مباشرة: Bitte gehen Sie jetzt zu Gleis neun. | On le leur demande directement : Bitte gehen Sie jetzt zu Gleis neun. | They are told so directly: Bitte gehen Sie jetzt zu Gleis neun. |
+| سؤال 3 | Im Zug kann man im Restaurant essen.<br>Richtig · Falsch ✓ | kein Restaurant تنفي وجود مطعم: kein تنفي الاسم. | kein Restaurant : kein nie le nom, il n’y a pas de restaurant. | kein Restaurant: kein negates the noun, so there is no restaurant. |
+
+- [ ] صحيح كما هو
+- [ ] يحتاج تصحيحاً: 
+
+## 6. Wer ist das auf dem Foto?
+
+`hoeren-a1-34` · من هذا في الصورة؟ · Qui est-ce sur la photo ? · Who is that in the photo?
+
+| | الألمانية | العربية | الفرنسية | الإنجليزية |
+| --- | --- | --- | --- | --- |
+| جملة 1 | **Hannah:** Karim, ist das deine Familie? | كريم، هل هذه عائلتك؟ | Karim, c’est ta famille ? | Karim, is that your family? |
+| جملة 2 | **Karim:** Ja, das Foto ist vom letzten Sommer. Hier sind meine Eltern. | نعم، الصورة من الصيف الماضي. هنا والداي. | Oui, la photo date de l’été dernier. Là, ce sont mes parents. | Yes, the photo is from last summer. Here are my parents. |
+| جملة 3 | **Hannah:** Und die Frau mit den kurzen Haaren? Ist das deine Schwester? | والمرأة ذات الشعر القصير؟ هل هي أختك؟ | Et la femme aux cheveux courts ? C’est ta sœur ? | And the woman with the short hair? Is that your sister? |
+| جملة 4 | **Karim:** Nein, das ist meine Tante Salma. Sie ist Ärztin. | لا، هذه خالتي سلمى. هي طبيبة. | Non, c’est ma tante Salma. Elle est médecin. | No, that’s my aunt Salma. She’s a doctor. |
+| جملة 5 | **Hannah:** Und wo bist du? | وأين أنت؟ | Et toi, tu es où ? | And where are you? |
+| جملة 6 | **Karim:** Ich bin nicht auf dem Foto. Ich habe es gemacht! | أنا لست في الصورة. أنا التقطتها! | Je ne suis pas sur la photo. C’est moi qui l’ai prise ! | I’m not in the photo. I took it! |
+| سؤال 1 | Wer ist die Frau mit den kurzen Haaren?<br>Karims Schwester. · Karims Mutter. · Karims Tante. ✓ | هانا تظنّ أنها أخته، فيصحّح لها: das ist meine Tante Salma. | Hannah pense à sa sœur, mais il corrige : das ist meine Tante Salma. | Hannah thinks it is his sister, but he corrects her: das ist meine Tante Salma. |
+| سؤال 2 | Was ist Salma von Beruf?<br>Ärztin. ✓ · Lehrerin. · Fotografin. | Sie ist Ärztin: مع المهنة لا نستعمل أداة. | Sie ist Ärztin : devant un métier, pas d’article. | Sie ist Ärztin: there is no article before a profession. |
+| سؤال 3 | Wo ist Karim auf dem Foto?<br>Neben den Eltern. · Er ist nicht auf dem Foto. ✓ · Neben der Tante. | هو الذي التقط الصورة: Ich bin nicht auf dem Foto. Ich habe es gemacht! | C’est lui qui a pris la photo : Ich bin nicht auf dem Foto. Ich habe es gemacht! | He took the photo himself: Ich bin nicht auf dem Foto. Ich habe es gemacht! |
 
 - [ ] صحيح كما هو
 - [ ] يحتاج تصحيحاً: 

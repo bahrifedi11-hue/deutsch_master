@@ -10,6 +10,7 @@ import 'package:deutsch_master/data/exams/exam_catalog.dart';
 import 'package:deutsch_master/data/placement_bank.dart';
 import 'package:deutsch_master/models/challenge.dart';
 import 'package:deutsch_master/models/conversation.dart';
+import 'package:deutsch_master/models/listening.dart';
 import 'package:deutsch_master/models/day.dart';
 import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/models/placement.dart';
@@ -21,6 +22,8 @@ import 'package:deutsch_master/screens/battle/battles_screen.dart';
 import 'package:deutsch_master/screens/challenge/challenge_screen.dart';
 import 'package:deutsch_master/screens/conversation/conversation_list_screen.dart';
 import 'package:deutsch_master/screens/conversation/conversation_screen.dart';
+import 'package:deutsch_master/screens/listening/listening_list_screen.dart';
+import 'package:deutsch_master/screens/listening/listening_screen.dart';
 import 'package:deutsch_master/screens/exams/exam_screen.dart';
 import 'package:deutsch_master/screens/lesson/lesson_screen.dart';
 import 'package:deutsch_master/screens/lesson/quiz_screen.dart';
@@ -90,6 +93,22 @@ final _doors = <String, (List<String>?, _Open)>{
       c,
       ProgressScope.of(c).conversations.first,
       l.code,
+    ),
+  ),
+  'تمارين الاستماع': (
+    listeningLevels,
+    (c, l) => ListeningListScreen.open(c, l.code),
+  ),
+  'تمرين استماع': (
+    listeningLevels,
+    (c, l) =>
+        ListeningScreen.open(c, ProgressScope.of(c).listeningFor(l.code).first),
+  ),
+  'تمرين الاستماع التالي': (
+    listeningLevels,
+    (c, l) async => ListeningScreen.replaceWith(
+      c,
+      ProgressScope.of(c).listeningFor(l.code).last,
     ),
   ),
   'مهام الكتابة': (writingLevels, (c, l) => WritingListScreen.open(c, l.code)),
@@ -187,6 +206,7 @@ void main() {
     expect(conversationLevels, isNot(contains('A0')));
     expect(challengeLevels, isNot(contains('A0')));
     expect(writingLevels, isNot(contains('A0')));
+    expect(listeningLevels, isNot(contains('A0')));
     expect(ExamCatalog.all.map((e) => e.levelCode), isNot(contains('A0')));
   });
 
@@ -196,7 +216,7 @@ void main() {
     );
     final content = RegExp(
       r'\b(Lesson|Exam|LevelDefinition|ReadingPassage|ConversationTopic|'
-      r'WritingPart|WritingUnit) \w+'
+      r'WritingPart|WritingUnit|ListeningUnit) \w+'
       r'|String (levelCode|level|battleId)\b',
     );
     var found = 0;

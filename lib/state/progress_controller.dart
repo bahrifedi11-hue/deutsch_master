@@ -9,35 +9,37 @@ import '../content/content_localizer.dart';
 import '../content/content_translations.dart';
 import '../data/challenge_catalog.dart';
 import '../data/conversation_catalog.dart';
-import '../data/writing_catalog.dart';
 import '../data/course.dart';
 import '../data/exams/exam_catalog.dart';
 import '../data/exercise_keys.dart';
+import '../data/listening_catalog.dart';
 import '../data/progress_store.dart';
+import '../data/writing_catalog.dart';
 import '../l10n/l10n.dart';
+import '../models/app_language.dart';
 import '../models/challenge.dart';
 import '../models/conversation.dart';
-import '../models/writing.dart';
 import '../models/daily_tasks.dart';
 import '../models/day.dart';
-import '../models/app_language.dart';
 import '../models/exam.dart';
-import '../models/lesson.dart';
 import '../models/exercise.dart';
 import '../models/exercise_key.dart';
+import '../models/lesson.dart';
 import '../models/lesson_status.dart';
-import '../models/motivation.dart';
-import '../models/reminder_plan.dart';
-import '../services/device_clock.dart';
-import '../services/reminders.dart';
 import '../models/level.dart';
-import '../models/quiz_track.dart';
+import '../models/listening.dart';
+import '../models/motivation.dart';
 import '../models/placement.dart';
 import '../models/progress_merge.dart';
+import '../models/quiz_track.dart';
 import '../models/reading.dart';
+import '../models/reminder_plan.dart';
 import '../models/study_plan.dart';
 import '../models/word.dart';
 import '../models/word_review.dart';
+import '../models/writing.dart';
+import '../services/device_clock.dart';
+import '../services/reminders.dart';
 
 export '../models/quiz_track.dart'
     show LessonPart, QuizResult, QuizTrack, maxAttempts;
@@ -113,6 +115,7 @@ class ProgressController extends ChangeNotifier {
          {for (final e in ExamCatalog.all) e.id: e},
          ConversationCatalog.all,
          WritingCatalog.all,
+         ListeningCatalog.all,
        ),
        _challengeResults = store.loadChallengeResults(),
        _accountOfferDismissed = store.loadAccountOfferDismissed(),
@@ -144,6 +147,7 @@ class ProgressController extends ChangeNotifier {
     fill(_readingDone, _store.loadReadingDone());
     fill(_conversationsDone, _store.loadConversationsDone());
     fill(_writingDone, _store.loadWritingDone());
+    fill(_listeningDone, _store.loadListeningDone());
     fill(_mistakes, _store.loadMistakes());
     fill(_legacyScores, {
       for (final level in _sourceLevels)
@@ -294,6 +298,7 @@ class ProgressController extends ChangeNotifier {
   final Map<String, String> _readingDone = {};
   final Map<String, String> _conversationsDone = {};
   final Map<String, String> _writingDone = {};
+  final Map<String, String> _listeningDone = {};
   final Map<String, ChallengeResult> _challengeResults;
   String? _lastChallenge;
   PlacementResult? _placementResult;
@@ -595,12 +600,14 @@ class ProgressController extends ChangeNotifier {
             {for (final e in practice) e.id: e},
             ConversationCatalog.all,
             WritingCatalog.all,
+            ListeningCatalog.all,
           )
         : ContentLocalizer(translations).localize(
             _sourceLevels,
             practiceExams: practice,
             conversations: ConversationCatalog.all,
             writing: WritingCatalog.all,
+            listening: ListeningCatalog.all,
           );
     ExerciseKeys.register(_levels);
     notifyListeners();
@@ -1334,6 +1341,13 @@ class ProgressController extends ChangeNotifier {
         canOpen: (t) => isTranslated(t.id),
       );
 
+  DailyTasks<ListeningUnit> dailyListening(String levelCode) => DailyTasks.of(
+    listeningFor(levelCode),
+    available: _dailyOpen(listeningLevels, _listeningDone.values),
+    isDone: isListeningDone,
+    canOpen: (u) => isTranslated(u.id),
+  );
+
   /// مهام الكتابة مجمّعة حسب النهار ([dailyWritingSets]): في A1 استمارة
   /// ورسالة مع بعضهم.
   DailyTasks<WritingSet> dailyWriting(String levelCode) {
@@ -1562,6 +1576,43 @@ class ProgressController extends ChangeNotifier {
       ...saves,
       _store.saveConversationsDone(_conversationsDone),
     ]);
+  }
+
+  // ── الاستماع ──────────────────────────────────────────────────────────
+
+  /// تمارين الاستماع بلغة الشرح.
+  List<ListeningUnit> get listeningUnits => _content.listening;
+
+  List<ListeningUnit> listeningFor(String levelCode) => [
+    for (final u in listeningUnits)
+      if (u.levelCode == levelCode) u,
+  ];
+
+  bool isListeningDone(ListeningUnit unit) =>
+      _listeningDone.containsKey(unit.id);
+
+  int listeningDone(String levelCode) =>
+      listeningFor(levelCode).where(isListeningDone).length;
+
+  /// تصحيح محاولة: نشاط في السلسلة ومهارة الاستماع في تقرير الأسبوع.
+  Future<void> recordListening(ListeningUnit unit, int percent) async {
+    final total = unit.questions.length;
+    _motivation.tally(
+      today,
+      Skill.listening,
+      Tally((percent * total / 100).round(), total),
+    );
+    final saves = _activity(const []);
+    notifyListeners();
+    await Future.wait(saves);
+  }
+
+  /// نجح في التمرين وكمّلو: [Xp.listening] مرّة وحدة.
+  Future<void> completeListening(ListeningUnit unit) async {
+    _listeningDone.putIfAbsent(unit.id, () => '$taskDay');
+    final saves = _activity([('listening:${unit.id}', Xp.listening)]);
+    notifyListeners();
+    await Future.wait([...saves, _store.saveListeningDone(_listeningDone)]);
   }
 
   // ── الكتابة ──────────────────────────────────────────────────────────

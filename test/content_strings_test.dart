@@ -4,6 +4,7 @@ import 'package:deutsch_master/content/content_strings.dart';
 import 'package:deutsch_master/data/conversation_catalog.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/data/exams/exam_catalog.dart';
+import 'package:deutsch_master/data/listening_catalog.dart';
 import 'package:deutsch_master/data/writing_catalog.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -15,6 +16,7 @@ const _contentDirs = [
   'lib/data/exams',
   'lib/data/conversations',
   'lib/data/writing',
+  'lib/data/listening',
 ];
 
 /// النصوص العربية المكتوبة في الكود (السلاسل، من غير التعليقات)، كل قطعة
@@ -41,6 +43,7 @@ void main() {
     practiceExams: ExamCatalog.all,
     conversations: ConversationCatalog.all,
     writing: WritingCatalog.all,
+    listening: ListeningCatalog.all,
   );
 
   test('المفاتيح ثابتة الشكل، والنصوص بلغة المصدر', () {

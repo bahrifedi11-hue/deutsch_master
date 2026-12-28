@@ -1,0 +1,2146 @@
+{
+  "hoeren-a1-01/title": {
+    "text": "Which flat?",
+    "source": "51913dec"
+  },
+  "hoeren-a1-01/lines/0/translation": {
+    "text": "Hello! Can I help you?",
+    "source": "e4058216"
+  },
+  "hoeren-a1-01/lines/1/translation": {
+    "text": "Yes, please. I’m going to the Yildiz family. Do they live on the third floor?",
+    "source": "7b6f1f05"
+  },
+  "hoeren-a1-01/lines/2/translation": {
+    "text": "No, I live on the third floor. The Yildiz family lives on the fourth.",
+    "source": "24e3ba12"
+  },
+  "hoeren-a1-01/lines/3/translation": {
+    "text": "I see. On the left or on the right?",
+    "source": "eec922c2"
+  },
+  "hoeren-a1-01/lines/4/translation": {
+    "text": "On the right, the flat with the red door. But the lift is broken today.",
+    "source": "32514ca9"
+  },
+  "hoeren-a1-01/lines/5/translation": {
+    "text": "No problem, I’ll take the stairs. Thanks!",
+    "source": "cf0a529a"
+  },
+  "hoeren-a1-01/questions/0/explanation": {
+    "text": "[[Familie Yildiz wohnt im vierten]]. Ms Lang is the one on the third floor.",
+    "source": "3d57954b"
+  },
+  "hoeren-a1-01/questions/1/explanation": {
+    "text": "Ms Lang says: [[die Wohnung mit der roten Tür]], so the door is red.",
+    "source": "242bdb97"
+  },
+  "hoeren-a1-01/questions/2/explanation": {
+    "text": "The lift is broken, so he says: [[dann nehme ich die Treppe]].",
+    "source": "dff5d659"
+  },
+  "hoeren-a1-02/title": {
+    "text": "The train to Hamburg",
+    "source": "f1f2b04a"
+  },
+  "hoeren-a1-02/lines/0/translation": {
+    "text": "Attention on platform seven!",
+    "source": "6bc29c73"
+  },
+  "hoeren-a1-02/lines/1/translation": {
+    "text": "The train to Hamburg is twenty minutes late today.",
+    "source": "24f8422b"
+  },
+  "hoeren-a1-02/lines/2/translation": {
+    "text": "Today it does not leave from platform seven but from platform nine.",
+    "source": "53634f79"
+  },
+  "hoeren-a1-02/lines/3/translation": {
+    "text": "Please go to platform nine now.",
+    "source": "f5cc13dd"
+  },
+  "hoeren-a1-02/lines/4/translation": {
+    "text": "Unfortunately there is no restaurant on the train today.",
+    "source": "a1c2aa1c"
+  },
+  "hoeren-a1-02/questions/0/explanation": {
+    "text": "The train is not on time: [[zwanzig Minuten Verspätung]] means it is twenty minutes late.",
+    "source": "d8a0edd3"
+  },
+  "hoeren-a1-02/questions/1/explanation": {
+    "text": "They are told so directly: [[Bitte gehen Sie jetzt zu Gleis neun]].",
+    "source": "9998b823"
+  },
+  "hoeren-a1-02/questions/2/explanation": {
+    "text": "[[kein Restaurant]]: [[kein]] negates the noun, so there is no restaurant.",
+    "source": "5cf85535"
+  },
+  "hoeren-a1-03/title": {
+    "text": "The appointment with Dr Vogt",
+    "source": "23f96e41"
+  },
+  "hoeren-a1-03/lines/0/translation": {
+    "text": "Hello Mr Karimi, this is Dr Vogt’s surgery.",
+    "source": "221ba1a8"
+  },
+  "hoeren-a1-03/lines/1/translation": {
+    "text": "You have an appointment tomorrow at nine o’clock.",
+    "source": "a55cc618"
+  },
+  "hoeren-a1-03/lines/2/translation": {
+    "text": "Unfortunately the doctor is ill tomorrow.",
+    "source": "1bafaa61"
+  },
+  "hoeren-a1-03/lines/3/translation": {
+    "text": "Can you come on Thursday at eleven o’clock?",
+    "source": "110dccb6"
+  },
+  "hoeren-a1-03/lines/4/translation": {
+    "text": "Please call us today by five p.m.",
+    "source": "938609b0"
+  },
+  "hoeren-a1-03/lines/5/translation": {
+    "text": "And please bring your card. Goodbye!",
+    "source": "d9f46f8a"
+  },
+  "hoeren-a1-03/questions/0/explanation": {
+    "text": "[[Leider ist der Doktor morgen krank]]: the doctor is ill, not Mr Karimi.",
+    "source": "ec8de8b8"
+  },
+  "hoeren-a1-03/questions/1/explanation": {
+    "text": "The new appointment is [[am Donnerstag um elf Uhr]]. Nine o’clock was the old one.",
+    "source": "29481be0"
+  },
+  "hoeren-a1-03/questions/2/explanation": {
+    "text": "[[rufen Sie uns heute … an]]: the verb [[anrufen]] is separable, and [[an]] goes to the end.",
+    "source": "12b2f803"
+  },
+  "hoeren-a1-04/title": {
+    "text": "Ordering in a restaurant",
+    "source": "85a17aa4"
+  },
+  "hoeren-a1-04/lines/0/translation": {
+    "text": "Good evening! What would you like to eat?",
+    "source": "f87be4e6"
+  },
+  "hoeren-a1-04/lines/1/translation": {
+    "text": "I don’t eat meat. Do you have fish?",
+    "source": "3bfab865"
+  },
+  "hoeren-a1-04/lines/2/translation": {
+    "text": "Not today, I’m afraid. But the vegetable soup is very good.",
+    "source": "7e2b78d8"
+  },
+  "hoeren-a1-04/lines/3/translation": {
+    "text": "All right, I’ll have the soup and a small salad.",
+    "source": "9171be56"
+  },
+  "hoeren-a1-04/lines/4/translation": {
+    "text": "And to drink? Some water?",
+    "source": "954f4c83"
+  },
+  "hoeren-a1-04/lines/5/translation": {
+    "text": "No, I’d rather have an apple juice, please.",
+    "source": "4106b45d"
+  },
+  "hoeren-a1-04/questions/0/explanation": {
+    "text": "She says: [[dann nehme ich die Suppe und einen kleinen Salat]]. There is no fish today.",
+    "source": "d3243efa"
+  },
+  "hoeren-a1-04/questions/1/explanation": {
+    "text": "She asks for fish and the waiter answers: [[Heute leider nicht]].",
+    "source": "dcef3cf7"
+  },
+  "hoeren-a1-04/questions/2/explanation": {
+    "text": "[[lieber]] expresses a preference: she refuses water and chooses [[einen Apfelsaft]].",
+    "source": "91df7ace"
+  },
+  "hoeren-a1-05/title": {
+    "text": "Offers at the supermarket",
+    "source": "f38a06d0"
+  },
+  "hoeren-a1-05/lines/0/translation": {
+    "text": "Dear customers!",
+    "source": "0a291e70"
+  },
+  "hoeren-a1-05/lines/1/translation": {
+    "text": "Tomatoes are especially cheap today: one kilo costs only one euro fifty.",
+    "source": "2ae75844"
+  },
+  "hoeren-a1-05/lines/2/translation": {
+    "text": "Our bread is fresh. You will find it next to the checkout.",
+    "source": "3a9fefd5"
+  },
+  "hoeren-a1-05/lines/3/translation": {
+    "text": "Please note: today we close as early as six p.m.",
+    "source": "88a0267e"
+  },
+  "hoeren-a1-05/lines/4/translation": {
+    "text": "Tomorrow we are here for you until eight p.m. again.",
+    "source": "b2f258c7"
+  },
+  "hoeren-a1-05/questions/0/explanation": {
+    "text": "[[Ein Kilo kostet nur einen Euro fünfzig]]: one euro and fifty cents.",
+    "source": "b6f98507"
+  },
+  "hoeren-a1-05/questions/1/explanation": {
+    "text": "The bread is [[neben der Kasse]], next to the checkout.",
+    "source": "39c8747a"
+  },
+  "hoeren-a1-05/questions/2/explanation": {
+    "text": "Today they close [[um achtzehn Uhr]]; eight p.m. is tomorrow.",
+    "source": "5eeffe49"
+  },
+  "hoeren-a1-06/title": {
+    "text": "Mia is coming later",
+    "source": "17f0bff8"
+  },
+  "hoeren-a1-06/lines/0/translation": {
+    "text": "Hi Jonas, it’s Mia.",
+    "source": "fc58b838"
+  },
+  "hoeren-a1-06/lines/1/translation": {
+    "text": "Listen, I’m still at the office and I’ll be late.",
+    "source": "172e80f6"
+  },
+  "hoeren-a1-06/lines/2/translation": {
+    "text": "The film starts at eight, right?",
+    "source": "b280b36b"
+  },
+  "hoeren-a1-06/lines/3/translation": {
+    "text": "Then let’s not meet at the café but right in front of the cinema.",
+    "source": "98b795d3"
+  },
+  "hoeren-a1-06/lines/4/translation": {
+    "text": "Can you buy the tickets already, please? Then I’ll pay for the cola.",
+    "source": "2a625cc7"
+  },
+  "hoeren-a1-06/lines/5/translation": {
+    "text": "See you soon!",
+    "source": "27efd28c"
+  },
+  "hoeren-a1-06/questions/0/explanation": {
+    "text": "She says: [[ich bin noch im Büro]]. [[noch]] means “still”.",
+    "source": "f4c5fbf8"
+  },
+  "hoeren-a1-06/questions/1/explanation": {
+    "text": "[[nicht im Café, sondern direkt vor dem Kino]]: what follows [[sondern]] is the correct information.",
+    "source": "776d1524"
+  },
+  "hoeren-a1-06/questions/2/explanation": {
+    "text": "She asks him: [[Kannst du bitte schon die Karten kaufen?]] She will pay for the cola herself.",
+    "source": "e06f79ed"
+  },
+  "hoeren-a1-07/title": {
+    "text": "At the ticket office",
+    "source": "9e3fd7d3"
+  },
+  "hoeren-a1-07/lines/0/translation": {
+    "text": "Good morning, a ticket to Cologne, please.",
+    "source": "d012ed78"
+  },
+  "hoeren-a1-07/lines/1/translation": {
+    "text": "Single or return?",
+    "source": "337147b1"
+  },
+  "hoeren-a1-07/lines/2/translation": {
+    "text": "Single. When does the next train leave?",
+    "source": "0ebc6f2b"
+  },
+  "hoeren-a1-07/lines/3/translation": {
+    "text": "At ten fifteen. But you have to change in Bonn.",
+    "source": "1028d43d"
+  },
+  "hoeren-a1-07/lines/4/translation": {
+    "text": "And without changing?",
+    "source": "797b8d78"
+  },
+  "hoeren-a1-07/lines/5/translation": {
+    "text": "At eleven o’clock. The train costs twenty-nine euros.",
+    "source": "3d5f0a56"
+  },
+  "hoeren-a1-07/lines/6/translation": {
+    "text": "Then I’ll take the train at eleven.",
+    "source": "d404bbaf"
+  },
+  "hoeren-a1-07/questions/0/explanation": {
+    "text": "He asks for [[eine Fahrkarte nach Köln]]. Bonn is only where you would change.",
+    "source": "8d3c253b"
+  },
+  "hoeren-a1-07/questions/1/explanation": {
+    "text": "He chooses the direct train: [[Dann nehme ich den Zug um elf]].",
+    "source": "e30c46fe"
+  },
+  "hoeren-a1-07/questions/2/explanation": {
+    "text": "[[neunundzwanzig]]: in German the units come before the tens, so 29.",
+    "source": "52f6eaf7"
+  },
+  "hoeren-a1-08/title": {
+    "text": "At the swimming pool",
+    "source": "dd1d8ba0"
+  },
+  "hoeren-a1-08/lines/0/translation": {
+    "text": "Dear swimmers, please listen for a moment.",
+    "source": "09e7b046"
+  },
+  "hoeren-a1-08/lines/1/translation": {
+    "text": "The large pool is closed today from three p.m.",
+    "source": "d3baf3f8"
+  },
+  "hoeren-a1-08/lines/2/translation": {
+    "text": "That is when the children’s swimming course starts there.",
+    "source": "c7d3d333"
+  },
+  "hoeren-a1-08/lines/3/translation": {
+    "text": "The small pool is open all day.",
+    "source": "33d51c5c"
+  },
+  "hoeren-a1-08/lines/4/translation": {
+    "text": "And one more request: do not run here, the floor is wet!",
+    "source": "2bd9f13f"
+  },
+  "hoeren-a1-08/questions/0/explanation": {
+    "text": "[[geschlossen]] and [[zu]] mean the same here: closed, from three p.m.",
+    "source": "c07924c4"
+  },
+  "hoeren-a1-08/questions/1/explanation": {
+    "text": "The course is in the large pool: [[dort]] refers to it.",
+    "source": "b4e611a1"
+  },
+  "hoeren-a1-08/questions/2/explanation": {
+    "text": "[[Laufen Sie hier nicht]] is a negative request; the reason: [[der Boden ist nass]].",
+    "source": "5cf700a5"
+  },
+  "hoeren-a1-09/title": {
+    "text": "The car is ready",
+    "source": "490fca0a"
+  },
+  "hoeren-a1-09/lines/0/translation": {
+    "text": "Hello Ms Nowak, this is Brandt’s garage.",
+    "source": "ca63594c"
+  },
+  "hoeren-a1-09/lines/1/translation": {
+    "text": "Your car is ready now.",
+    "source": "a9248f28"
+  },
+  "hoeren-a1-09/lines/2/translation": {
+    "text": "The repair costs one hundred and sixty euros.",
+    "source": "67218240"
+  },
+  "hoeren-a1-09/lines/3/translation": {
+    "text": "You can pick the car up today until six p.m.",
+    "source": "dc5179bf"
+  },
+  "hoeren-a1-09/lines/4/translation": {
+    "text": "Tomorrow is Saturday, so we are only open until twelve.",
+    "source": "67365e37"
+  },
+  "hoeren-a1-09/lines/5/translation": {
+    "text": "Thank you and goodbye!",
+    "source": "351d23ea"
+  },
+  "hoeren-a1-09/questions/0/explanation": {
+    "text": "[[hundertsechzig]] = [[hundert]] (a hundred) + [[sechzig]] (sixty).",
+    "source": "5e4834ed"
+  },
+  "hoeren-a1-09/questions/1/explanation": {
+    "text": "Today [[bis achtzehn Uhr]]; twelve o’clock is for Saturday.",
+    "source": "c4f679f8"
+  },
+  "hoeren-a1-09/questions/2/explanation": {
+    "text": "[[Morgen ist Samstag]], so today is Friday.",
+    "source": "7c5c365e"
+  },
+  "hoeren-a1-10/title": {
+    "text": "Buying a jacket",
+    "source": "cf91079f"
+  },
+  "hoeren-a1-10/lines/0/translation": {
+    "text": "Hello, are you looking for something?",
+    "source": "6b0880cc"
+  },
+  "hoeren-a1-10/lines/1/translation": {
+    "text": "Yes, a jacket for the winter. I like this blue one.",
+    "source": "a9bcf169"
+  },
+  "hoeren-a1-10/lines/2/translation": {
+    "text": "What size do you need?",
+    "source": "ae42dd13"
+  },
+  "hoeren-a1-10/lines/3/translation": {
+    "text": "Size M. Oh, it’s too small. Do you have it in L too?",
+    "source": "c26b60d8"
+  },
+  "hoeren-a1-10/lines/4/translation": {
+    "text": "In L we only have the black one left.",
+    "source": "2497bf7f"
+  },
+  "hoeren-a1-10/lines/5/translation": {
+    "text": "Black is nice too. How much is it?",
+    "source": "4a03b718"
+  },
+  "hoeren-a1-10/lines/6/translation": {
+    "text": "It’s reduced: seventy euros.",
+    "source": "4585eba0"
+  },
+  "hoeren-a1-10/lines/7/translation": {
+    "text": "Great, I’ll take it.",
+    "source": "30a68bde"
+  },
+  "hoeren-a1-10/questions/0/explanation": {
+    "text": "He tries it on and says: [[die ist zu klein]].",
+    "source": "0843f3e7"
+  },
+  "hoeren-a1-10/questions/1/explanation": {
+    "text": "In L there is only the black one, and at the end he says: [[die nehme ich]].",
+    "source": "d163f9df"
+  },
+  "hoeren-a1-10/questions/2/explanation": {
+    "text": "[[siebzig]] is 70 and [[siebzehn]] is 17: listen carefully to the ending.",
+    "source": "33e722f0"
+  },
+  "hoeren-a1-11/title": {
+    "text": "At the airport",
+    "source": "a174e1bd"
+  },
+  "hoeren-a1-11/lines/0/translation": {
+    "text": "Attention, information for passengers to Zurich.",
+    "source": "5eb07568"
+  },
+  "hoeren-a1-11/lines/1/translation": {
+    "text": "Your flight is now ready for boarding.",
+    "source": "b6963244"
+  },
+  "hoeren-a1-11/lines/2/translation": {
+    "text": "Please come to gate B twelve.",
+    "source": "50703d9a"
+  },
+  "hoeren-a1-11/lines/3/translation": {
+    "text": "Families with small children board first.",
+    "source": "6a69fb16"
+  },
+  "hoeren-a1-11/lines/4/translation": {
+    "text": "Please have your passport and boarding card in your hand.",
+    "source": "3f4e2dad"
+  },
+  "hoeren-a1-11/questions/0/explanation": {
+    "text": "Boarding starts now: [[jetzt zum Einsteigen bereit]].",
+    "source": "9d224b7c"
+  },
+  "hoeren-a1-11/questions/1/explanation": {
+    "text": "[[steigen zuerst ein]]: [[zuerst]] means “before the others”.",
+    "source": "41fa53fc"
+  },
+  "hoeren-a1-11/questions/2/explanation": {
+    "text": "You need two things: [[Ihren Pass und Ihre Bordkarte]].",
+    "source": "2e15568b"
+  },
+  "hoeren-a1-12/title": {
+    "text": "Grandma’s birthday",
+    "source": "14ed2bbe"
+  },
+  "hoeren-a1-12/lines/0/translation": {
+    "text": "Hi Lea, it’s Dad.",
+    "source": "3569abca"
+  },
+  "hoeren-a1-12/lines/1/translation": {
+    "text": "You know it’s Grandma’s birthday on Sunday. She’ll be eighty!",
+    "source": "5a271861"
+  },
+  "hoeren-a1-12/lines/2/translation": {
+    "text": "We’re celebrating in our garden at three o’clock.",
+    "source": "b59c4fe1"
+  },
+  "hoeren-a1-12/lines/3/translation": {
+    "text": "Mum is making the cake. Can you bring flowers?",
+    "source": "ca5f54f7"
+  },
+  "hoeren-a1-12/lines/4/translation": {
+    "text": "And please come by bus, we have no parking space.",
+    "source": "4fc5f160"
+  },
+  "hoeren-a1-12/questions/0/explanation": {
+    "text": "[[Sie wird achtzig]]: the ending [[-zig]] marks the tens, 80.",
+    "source": "bd0378fd"
+  },
+  "hoeren-a1-12/questions/1/explanation": {
+    "text": "The father says: [[Wir feiern bei uns im Garten]]. [[bei uns]] means at the parents’ home.",
+    "source": "a995de91"
+  },
+  "hoeren-a1-12/questions/2/explanation": {
+    "text": "[[Kannst du Blumen mitbringen?]] Her mother is making the cake.",
+    "source": "ffd3caae"
+  },
+  "hoeren-a1-13/title": {
+    "text": "Asking the way",
+    "source": "e0f1872e"
+  },
+  "hoeren-a1-13/lines/0/translation": {
+    "text": "Excuse me, where is the post office?",
+    "source": "848972dd"
+  },
+  "hoeren-a1-13/lines/1/translation": {
+    "text": "The post office? Go straight ahead to the traffic lights.",
+    "source": "e622ded9"
+  },
+  "hoeren-a1-13/lines/2/translation": {
+    "text": "And then left?",
+    "source": "ac44e8a3"
+  },
+  "hoeren-a1-13/lines/3/translation": {
+    "text": "No, right at the traffic lights. The post office is next to the bakery.",
+    "source": "92b85c5a"
+  },
+  "hoeren-a1-13/lines/4/translation": {
+    "text": "Is it far?",
+    "source": "c562e7f3"
+  },
+  "hoeren-a1-13/lines/5/translation": {
+    "text": "No, only five minutes on foot. But it closes at twelve!",
+    "source": "b2ba36bd"
+  },
+  "hoeren-a1-13/questions/0/explanation": {
+    "text": "She asks: [[Und dann links?]] and he corrects her: [[Nein, an der Ampel rechts]].",
+    "source": "fbd6e2ea"
+  },
+  "hoeren-a1-13/questions/1/explanation": {
+    "text": "[[Die Post ist neben der Bäckerei]]. The traffic lights are where she turns.",
+    "source": "5ae31831"
+  },
+  "hoeren-a1-13/questions/2/explanation": {
+    "text": "[[nur fünf Minuten zu Fuß]]. [[um zwölf]] is the closing time.",
+    "source": "06ee1ca2"
+  },
+  "hoeren-a1-14/title": {
+    "text": "A child is looking for his mother",
+    "source": "73782233"
+  },
+  "hoeren-a1-14/lines/0/translation": {
+    "text": "Attention, an important message!",
+    "source": "31e8b0b0"
+  },
+  "hoeren-a1-14/lines/1/translation": {
+    "text": "Little Emil is looking for his mother.",
+    "source": "b78dff23"
+  },
+  "hoeren-a1-14/lines/2/translation": {
+    "text": "He is four years old and is wearing a yellow jumper.",
+    "source": "8e0573fe"
+  },
+  "hoeren-a1-14/lines/3/translation": {
+    "text": "He is waiting at the information desk on the ground floor, right at the entrance.",
+    "source": "b36bde9a"
+  },
+  "hoeren-a1-14/lines/4/translation": {
+    "text": "Emil’s mother should please come immediately.",
+    "source": "998a7cb6"
+  },
+  "hoeren-a1-14/questions/0/explanation": {
+    "text": "[[Er ist vier Jahre alt]]: age is expressed with [[sein]], not [[haben]].",
+    "source": "0921d5f2"
+  },
+  "hoeren-a1-14/questions/1/explanation": {
+    "text": "The jumper is yellow: [[einen gelben Pullover]].",
+    "source": "45129984"
+  },
+  "hoeren-a1-14/questions/2/explanation": {
+    "text": "[[an der Information im Erdgeschoss]], on the ground floor.",
+    "source": "1989a7ac"
+  },
+  "hoeren-a1-15/title": {
+    "text": "The German course is starting",
+    "source": "0962a1d9"
+  },
+  "hoeren-a1-15/lines/0/translation": {
+    "text": "Hello Ms Diallo, this is the language school Lingua Nova.",
+    "source": "c88c7520"
+  },
+  "hoeren-a1-15/lines/1/translation": {
+    "text": "Your German course starts on Monday the third of March.",
+    "source": "58b892b7"
+  },
+  "hoeren-a1-15/lines/2/translation": {
+    "text": "Lessons are always from nine to twelve.",
+    "source": "56f4f692"
+  },
+  "hoeren-a1-15/lines/3/translation": {
+    "text": "You are in room twenty on the second floor.",
+    "source": "564e02a9"
+  },
+  "hoeren-a1-15/lines/4/translation": {
+    "text": "You will get the book in class. Just bring a notebook and a pen.",
+    "source": "b8d87a47"
+  },
+  "hoeren-a1-15/questions/0/explanation": {
+    "text": "[[am Montag, dem dritten März]]: [[dritten]] comes from [[drei]].",
+    "source": "388916fd"
+  },
+  "hoeren-a1-15/questions/1/explanation": {
+    "text": "[[in Raum zwanzig, im zweiten Stock]]: room 20, second floor.",
+    "source": "5d73be81"
+  },
+  "hoeren-a1-15/questions/2/explanation": {
+    "text": "The school provides the book; she brings [[nur ein Heft und einen Stift]].",
+    "source": "cfc5fe75"
+  },
+  "hoeren-a1-16/title": {
+    "text": "Plans for Saturday",
+    "source": "07c6aca0"
+  },
+  "hoeren-a1-16/lines/0/translation": {
+    "text": "Omar, what are you doing on Saturday?",
+    "source": "ade2dbbd"
+  },
+  "hoeren-a1-16/lines/1/translation": {
+    "text": "In the morning I have to work. In the afternoon I’m free.",
+    "source": "4e0c7606"
+  },
+  "hoeren-a1-16/lines/2/translation": {
+    "text": "Shall we go swimming?",
+    "source": "5168680c"
+  },
+  "hoeren-a1-16/lines/3/translation": {
+    "text": "Oh, it’s so cold. Let’s go to the museum instead!",
+    "source": "3152fb38"
+  },
+  "hoeren-a1-16/lines/4/translation": {
+    "text": "Good idea. What time?",
+    "source": "1555e9fc"
+  },
+  "hoeren-a1-16/lines/5/translation": {
+    "text": "At half past two at the entrance. After that we can have a coffee.",
+    "source": "939eb8b8"
+  },
+  "hoeren-a1-16/questions/0/explanation": {
+    "text": "[[Am Vormittag muss ich arbeiten]]. He is free in the afternoon.",
+    "source": "482c78ab"
+  },
+  "hoeren-a1-16/questions/1/explanation": {
+    "text": "Swimming is Nele’s idea; Omar suggests something else: [[Gehen wir lieber ins Museum!]]",
+    "source": "bab6d624"
+  },
+  "hoeren-a1-16/questions/2/explanation": {
+    "text": "[[halb drei]] is half an hour before three, so 14:30.",
+    "source": "a6e0c614"
+  },
+  "hoeren-a1-17/title": {
+    "text": "In the library",
+    "source": "2042606a"
+  },
+  "hoeren-a1-17/lines/0/translation": {
+    "text": "Dear visitors, it is now a quarter to seven.",
+    "source": "7a48e7e3"
+  },
+  "hoeren-a1-17/lines/1/translation": {
+    "text": "The library closes in fifteen minutes.",
+    "source": "e8cf39d5"
+  },
+  "hoeren-a1-17/lines/2/translation": {
+    "text": "Would you still like to borrow books? Then please go to the desk on the ground floor now.",
+    "source": "0d1a755e"
+  },
+  "hoeren-a1-17/lines/3/translation": {
+    "text": "The computers are already off.",
+    "source": "e1d7d961"
+  },
+  "hoeren-a1-17/lines/4/translation": {
+    "text": "Tomorrow is Sunday and we are not open.",
+    "source": "55c755a1"
+  },
+  "hoeren-a1-17/questions/0/explanation": {
+    "text": "[[Viertel vor sieben]] plus [[fünfzehn Minuten]] = seven o’clock exactly.",
+    "source": "81af80d0"
+  },
+  "hoeren-a1-17/questions/1/explanation": {
+    "text": "[[Die Computer sind schon aus]]: [[aus]] here means “off”.",
+    "source": "7c9e8163"
+  },
+  "hoeren-a1-17/questions/2/explanation": {
+    "text": "Tomorrow is Sunday: [[da haben wir nicht geöffnet]].",
+    "source": "c705a6bf"
+  },
+  "hoeren-a1-18/title": {
+    "text": "The forgotten key",
+    "source": "3e74d0a2"
+  },
+  "hoeren-a1-18/lines/0/translation": {
+    "text": "Hi darling, it’s Paul. I have a problem.",
+    "source": "3fa217fd"
+  },
+  "hoeren-a1-18/lines/1/translation": {
+    "text": "My key is at home on the kitchen table.",
+    "source": "027f7652"
+  },
+  "hoeren-a1-18/lines/2/translation": {
+    "text": "When are you coming home?",
+    "source": "bc549020"
+  },
+  "hoeren-a1-18/lines/3/translation": {
+    "text": "I’m waiting at our neighbour’s, Ms Weber. She’s making tea.",
+    "source": "01772b61"
+  },
+  "hoeren-a1-18/lines/4/translation": {
+    "text": "So you don’t have to hurry. And please bring some milk!",
+    "source": "1968502d"
+  },
+  "hoeren-a1-18/questions/0/explanation": {
+    "text": "[[zu Hause auf dem Küchentisch]], so in the kitchen.",
+    "source": "3054822b"
+  },
+  "hoeren-a1-18/questions/1/explanation": {
+    "text": "[[Ich warte bei unserer Nachbarin]]: [[bei]] means at someone’s home.",
+    "source": "56041bc7"
+  },
+  "hoeren-a1-18/questions/2/explanation": {
+    "text": "At the end: [[bring bitte Milch mit!]] The neighbour is making the tea.",
+    "source": "ecbdf0b9"
+  },
+  "hoeren-a1-19/title": {
+    "text": "At the doctor’s",
+    "source": "7fc0cd12"
+  },
+  "hoeren-a1-19/lines/0/translation": {
+    "text": "Hello Mr Wolf. What’s the matter?",
+    "source": "cc601ba1"
+  },
+  "hoeren-a1-19/lines/1/translation": {
+    "text": "My throat hurts and I have a temperature.",
+    "source": "9f028e65"
+  },
+  "hoeren-a1-19/lines/2/translation": {
+    "text": "How long have you had this?",
+    "source": "915b4b31"
+  },
+  "hoeren-a1-19/lines/3/translation": {
+    "text": "For three days.",
+    "source": "c69cc596"
+  },
+  "hoeren-a1-19/lines/4/translation": {
+    "text": "Take these tablets twice a day, after meals.",
+    "source": "02601f3e"
+  },
+  "hoeren-a1-19/lines/5/translation": {
+    "text": "May I work?",
+    "source": "161e0ccc"
+  },
+  "hoeren-a1-19/lines/6/translation": {
+    "text": "No, stay in bed until Friday and drink lots of tea.",
+    "source": "6a3bc41a"
+  },
+  "hoeren-a1-19/questions/0/explanation": {
+    "text": "He says: [[Mein Hals tut weh]]. The verb [[wehtun]] is separable: [[tut … weh]].",
+    "source": "8b7aa1e5"
+  },
+  "hoeren-a1-19/questions/1/explanation": {
+    "text": "[[zweimal am Tag]]. Three is the number of days he has been ill.",
+    "source": "04e94aa1"
+  },
+  "hoeren-a1-19/questions/2/explanation": {
+    "text": "The doctor tells him not to work: [[bleiben Sie bis Freitag im Bett]].",
+    "source": "2f9e8cc8"
+  },
+  "hoeren-a1-20/title": {
+    "text": "The bus is not running",
+    "source": "5339f09c"
+  },
+  "hoeren-a1-20/lines/0/translation": {
+    "text": "Dear passengers, information about line five.",
+    "source": "d89dcea8"
+  },
+  "hoeren-a1-20/lines/1/translation": {
+    "text": "Bus number five does not go to the town hall today.",
+    "source": "75c5d6eb"
+  },
+  "hoeren-a1-20/lines/2/translation": {
+    "text": "There is a big festival there.",
+    "source": "e5d08a95"
+  },
+  "hoeren-a1-20/lines/3/translation": {
+    "text": "Please take tram line two.",
+    "source": "d00bc0c4"
+  },
+  "hoeren-a1-20/lines/4/translation": {
+    "text": "It leaves from the station every ten minutes.",
+    "source": "5ddf479b"
+  },
+  "hoeren-a1-20/lines/5/translation": {
+    "text": "Your ticket is valid there too.",
+    "source": "f926b11a"
+  },
+  "hoeren-a1-20/questions/0/explanation": {
+    "text": "[[Der Bus Nummer fünf fährt heute nicht zum Rathaus]]: [[nicht]] negates the sentence.",
+    "source": "a9ee8ac9"
+  },
+  "hoeren-a1-20/questions/1/explanation": {
+    "text": "[[alle zehn Minuten]]: every ten minutes.",
+    "source": "e1264085"
+  },
+  "hoeren-a1-20/questions/2/explanation": {
+    "text": "The same ticket is [[auch dort gültig]], also valid on the tram.",
+    "source": "94f4d1e3"
+  },
+  "hoeren-a1-21/title": {
+    "text": "Viewing the flat",
+    "source": "a3983eb2"
+  },
+  "hoeren-a1-21/lines/0/translation": {
+    "text": "Good evening Ms Petrova, this is Busch speaking.",
+    "source": "38d7ec79"
+  },
+  "hoeren-a1-21/lines/1/translation": {
+    "text": "You would like to see the flat in Lindenstraße.",
+    "source": "24c98c06"
+  },
+  "hoeren-a1-21/lines/2/translation": {
+    "text": "That is possible on Wednesday at half past five.",
+    "source": "871c3d3b"
+  },
+  "hoeren-a1-21/lines/3/translation": {
+    "text": "The flat has two rooms and a balcony.",
+    "source": "84035151"
+  },
+  "hoeren-a1-21/lines/4/translation": {
+    "text": "It costs six hundred euros a month including heating.",
+    "source": "7b92796d"
+  },
+  "hoeren-a1-21/lines/5/translation": {
+    "text": "Unfortunately pets are not allowed in the building.",
+    "source": "90a0710e"
+  },
+  "hoeren-a1-21/questions/0/explanation": {
+    "text": "[[am Mittwoch um halb sechs]]: half an hour before six, so 17:30.",
+    "source": "287c71c5"
+  },
+  "hoeren-a1-21/questions/1/explanation": {
+    "text": "[[zwei Zimmer und einen Balkon]]: two rooms, not three, and no garden.",
+    "source": "f442e708"
+  },
+  "hoeren-a1-21/questions/2/explanation": {
+    "text": "[[Tiere sind im Haus leider nicht erlaubt]]: [[nicht erlaubt]] means forbidden.",
+    "source": "afd81a98"
+  },
+  "hoeren-a1-22/title": {
+    "text": "At the hotel",
+    "source": "fb025d5f"
+  },
+  "hoeren-a1-22/lines/0/translation": {
+    "text": "Good evening, welcome to Hotel Seeblick!",
+    "source": "6f3a0903"
+  },
+  "hoeren-a1-22/lines/1/translation": {
+    "text": "Good evening, I have reserved a room in the name of Klein.",
+    "source": "4e68221d"
+  },
+  "hoeren-a1-22/lines/2/translation": {
+    "text": "Yes, a single room for three nights. Here is your key, room 214.",
+    "source": "0c87e482"
+  },
+  "hoeren-a1-22/lines/3/translation": {
+    "text": "Thank you. Is there internet in the room?",
+    "source": "6eae3507"
+  },
+  "hoeren-a1-22/lines/4/translation": {
+    "text": "Yes, it’s free. And breakfast is from seven o’clock.",
+    "source": "75282939"
+  },
+  "hoeren-a1-22/lines/5/translation": {
+    "text": "What a pity, I have to leave at six.",
+    "source": "dc749325"
+  },
+  "hoeren-a1-22/questions/0/explanation": {
+    "text": "[[ein Einzelzimmer für drei Nächte]]: three nights.",
+    "source": "5f56cf3c"
+  },
+  "hoeren-a1-22/questions/1/explanation": {
+    "text": "[[kostenlos]] means free: the ending [[-los]] means “without”.",
+    "source": "561ec9ad"
+  },
+  "hoeren-a1-22/questions/2/explanation": {
+    "text": "Breakfast is from seven, and she says: [[ich muss schon um sechs los]].",
+    "source": "590a4dcb"
+  },
+  "hoeren-a1-23/title": {
+    "text": "On the train",
+    "source": "1f7167b0"
+  },
+  "hoeren-a1-23/lines/0/translation": {
+    "text": "Ladies and gentlemen, welcome to the train to Berlin.",
+    "source": "bb4bb8ad"
+  },
+  "hoeren-a1-23/lines/1/translation": {
+    "text": "In a few minutes we will be in Leipzig.",
+    "source": "c832eecf"
+  },
+  "hoeren-a1-23/lines/2/translation": {
+    "text": "The exit is on the left in the direction of travel.",
+    "source": "a25167c4"
+  },
+  "hoeren-a1-23/lines/3/translation": {
+    "text": "The bus to the zoo is waiting in front of the station.",
+    "source": "eda4dade"
+  },
+  "hoeren-a1-23/lines/4/translation": {
+    "text": "Passengers for Berlin please stay on the train.",
+    "source": "d77f43b2"
+  },
+  "hoeren-a1-23/questions/0/explanation": {
+    "text": "[[In wenigen Minuten sind wir in Leipzig]]: the next station is Leipzig.",
+    "source": "44dc0019"
+  },
+  "hoeren-a1-23/questions/1/explanation": {
+    "text": "You get off on the left: [[in Fahrtrichtung links]].",
+    "source": "4ee07f6a"
+  },
+  "hoeren-a1-23/questions/2/explanation": {
+    "text": "They are on the right train: [[Reisende nach Berlin bleiben bitte im Zug]].",
+    "source": "9f494bca"
+  },
+  "hoeren-a1-24/title": {
+    "text": "Football is cancelled",
+    "source": "1594206f"
+  },
+  "hoeren-a1-24/lines/0/translation": {
+    "text": "Hi Yusuf, this is Ben, your coach.",
+    "source": "d9b254dd"
+  },
+  "hoeren-a1-24/lines/1/translation": {
+    "text": "We’re not playing today. It’s raining hard and the pitch is wet.",
+    "source": "2ccb5859"
+  },
+  "hoeren-a1-24/lines/2/translation": {
+    "text": "The next training is on Tuesday at five p.m. in the sports hall.",
+    "source": "82538a34"
+  },
+  "hoeren-a1-24/lines/3/translation": {
+    "text": "Please bring other shoes. In the hall you need clean shoes.",
+    "source": "e29ce706"
+  },
+  "hoeren-a1-24/lines/4/translation": {
+    "text": "Please tell your brother too. Bye!",
+    "source": "403af0f8"
+  },
+  "hoeren-a1-24/questions/0/explanation": {
+    "text": "The reason is the rain: [[Es regnet stark und der Platz ist nass]].",
+    "source": "a08420da"
+  },
+  "hoeren-a1-24/questions/1/explanation": {
+    "text": "[[am Dienstag um siebzehn Uhr]]. Careful: [[Dienstag]] is Tuesday, [[Donnerstag]] is Thursday.",
+    "source": "776e2310"
+  },
+  "hoeren-a1-24/questions/2/explanation": {
+    "text": "[[In der Halle brauchst du saubere Schuhe]]: clean shoes.",
+    "source": "7a12c396"
+  },
+  "hoeren-a1-25/title": {
+    "text": "The new colleague",
+    "source": "8ce91a68"
+  },
+  "hoeren-a1-25/lines/0/translation": {
+    "text": "Good morning! Are you the new colleague?",
+    "source": "7272c86d"
+  },
+  "hoeren-a1-25/lines/1/translation": {
+    "text": "Yes, my name is Elena Rossi. I come from Italy.",
+    "source": "6770bf81"
+  },
+  "hoeren-a1-25/lines/2/translation": {
+    "text": "Welcome! How long have you been in Germany?",
+    "source": "4c3de397"
+  },
+  "hoeren-a1-25/lines/3/translation": {
+    "text": "For a year. Before that I lived in Vienna.",
+    "source": "3b8408e2"
+  },
+  "hoeren-a1-25/lines/4/translation": {
+    "text": "Your office is here, next to the kitchen. Come on, let’s have a coffee.",
+    "source": "08a5406f"
+  },
+  "hoeren-a1-25/lines/5/translation": {
+    "text": "I’d love to, but tea for me, please.",
+    "source": "a2f82842"
+  },
+  "hoeren-a1-25/questions/0/explanation": {
+    "text": "[[Ich komme aus Italien]]. She only lived in Vienna: [[in Wien gelebt]].",
+    "source": "cf84fc5d"
+  },
+  "hoeren-a1-25/questions/1/explanation": {
+    "text": "[[Seit einem Jahr]]: [[seit]] takes the [[Dativ]].",
+    "source": "37cf6747"
+  },
+  "hoeren-a1-25/questions/2/explanation": {
+    "text": "Coffee is Mr Arslan’s idea; she says: [[aber für mich bitte Tee]].",
+    "source": "768adb4d"
+  },
+  "hoeren-a1-26/title": {
+    "text": "At the museum",
+    "source": "681f0785"
+  },
+  "hoeren-a1-26/lines/0/translation": {
+    "text": "Dear guests, welcome to the city museum!",
+    "source": "9fc7394d"
+  },
+  "hoeren-a1-26/lines/1/translation": {
+    "text": "Our guided tour in German starts in five minutes.",
+    "source": "8b2e2840"
+  },
+  "hoeren-a1-26/lines/2/translation": {
+    "text": "The meeting point is the big clock at the entrance.",
+    "source": "29360fca"
+  },
+  "hoeren-a1-26/lines/3/translation": {
+    "text": "The tour takes one hour and costs four euros.",
+    "source": "85dc9ea4"
+  },
+  "hoeren-a1-26/lines/4/translation": {
+    "text": "It is free for children.",
+    "source": "3dcd05a9"
+  },
+  "hoeren-a1-26/lines/5/translation": {
+    "text": "Please do not take photos in the museum.",
+    "source": "c54266b0"
+  },
+  "hoeren-a1-26/questions/0/explanation": {
+    "text": "It takes one hour: [[dauert eine Stunde]]. [[vier]] is the price in euros.",
+    "source": "988f78bc"
+  },
+  "hoeren-a1-26/questions/1/explanation": {
+    "text": "[[Für Kinder ist sie kostenlos]]: children pay nothing.",
+    "source": "fa480525"
+  },
+  "hoeren-a1-26/questions/2/explanation": {
+    "text": "[[machen Sie im Museum keine Fotos]]: [[keine]] is the negation, so photos are not allowed.",
+    "source": "a559509a"
+  },
+  "hoeren-a1-27/title": {
+    "text": "The parcel at the neighbour’s",
+    "source": "5d25cf53"
+  },
+  "hoeren-a1-27/lines/0/translation": {
+    "text": "Hello Mr Haddad, this is the Flitz parcel service.",
+    "source": "770ae75d"
+  },
+  "hoeren-a1-27/lines/1/translation": {
+    "text": "I was at your place at ten today, but you were not in.",
+    "source": "c0428124"
+  },
+  "hoeren-a1-27/lines/2/translation": {
+    "text": "Your parcel is now with your neighbour, Mr Otto.",
+    "source": "612374c2"
+  },
+  "hoeren-a1-27/lines/3/translation": {
+    "text": "He lives below you on the first floor.",
+    "source": "eee0b09a"
+  },
+  "hoeren-a1-27/lines/4/translation": {
+    "text": "He is at home today from five p.m. Have a nice day!",
+    "source": "b0e8d8d7"
+  },
+  "hoeren-a1-27/questions/0/explanation": {
+    "text": "[[Ihr Paket ist jetzt bei Ihrem Nachbarn]]. [[beim]] = [[bei]] + [[dem]].",
+    "source": "3e6c4840"
+  },
+  "hoeren-a1-27/questions/1/explanation": {
+    "text": "[[Er wohnt unter Ihnen, im ersten Stock]]: on the first floor.",
+    "source": "d22acd40"
+  },
+  "hoeren-a1-27/questions/2/explanation": {
+    "text": "[[ab siebzehn Uhr]]: [[ab]] means “from”. Ten o’clock was when the courier came.",
+    "source": "ac438e0c"
+  },
+  "hoeren-a1-28/title": {
+    "text": "Fruit at the market",
+    "source": "01dbe9ff"
+  },
+  "hoeren-a1-28/lines/0/translation": {
+    "text": "Good morning! The strawberries are very sweet today.",
+    "source": "5122d2f6"
+  },
+  "hoeren-a1-28/lines/1/translation": {
+    "text": "Oh, lovely! How much is a kilo?",
+    "source": "695b143a"
+  },
+  "hoeren-a1-28/lines/2/translation": {
+    "text": "Five euros.",
+    "source": "c2fbd389"
+  },
+  "hoeren-a1-28/lines/3/translation": {
+    "text": "That’s too expensive for me. Please give me two kilos of apples.",
+    "source": "090510f0"
+  },
+  "hoeren-a1-28/lines/4/translation": {
+    "text": "Certainly. The red ones or the green ones?",
+    "source": "3019fea7"
+  },
+  "hoeren-a1-28/lines/5/translation": {
+    "text": "The green ones, I want to bake a cake.",
+    "source": "4c037aac"
+  },
+  "hoeren-a1-28/lines/6/translation": {
+    "text": "Here you are. That’s four euros twenty.",
+    "source": "fdee3a6d"
+  },
+  "hoeren-a1-28/questions/0/explanation": {
+    "text": "Strawberries are too expensive, so she asks for [[zwei Kilo Äpfel]].",
+    "source": "8eea53b0"
+  },
+  "hoeren-a1-28/questions/1/explanation": {
+    "text": "[[Das macht vier Euro zwanzig]]: €4.20 altogether.",
+    "source": "164a5797"
+  },
+  "hoeren-a1-28/questions/2/explanation": {
+    "text": "[[ich möchte einen Kuchen backen]]: a cake.",
+    "source": "49133af9"
+  },
+  "hoeren-a1-29/title": {
+    "text": "In the department store",
+    "source": "8f193f29"
+  },
+  "hoeren-a1-29/lines/0/translation": {
+    "text": "Dear customers, today is children’s day at Hansen’s department store!",
+    "source": "70f42ff7"
+  },
+  "hoeren-a1-29/lines/1/translation": {
+    "text": "All toys are half price today.",
+    "source": "7898819a"
+  },
+  "hoeren-a1-29/lines/2/translation": {
+    "text": "You will find them on the third floor.",
+    "source": "e1b51e17"
+  },
+  "hoeren-a1-29/lines/3/translation": {
+    "text": "At two p.m. a clown is coming to our café.",
+    "source": "62283b64"
+  },
+  "hoeren-a1-29/lines/4/translation": {
+    "text": "There every child gets an ice cream.",
+    "source": "bf7bc691"
+  },
+  "hoeren-a1-29/lines/5/translation": {
+    "text": "We hope you have lots of fun!",
+    "source": "10cfbf90"
+  },
+  "hoeren-a1-29/questions/0/explanation": {
+    "text": "[[nur die Hälfte]] means half the price, so they are cheaper.",
+    "source": "3bb4cd25"
+  },
+  "hoeren-a1-29/questions/1/explanation": {
+    "text": "The toys are on the third floor; the clown comes [[in unser Café]].",
+    "source": "0b63d57e"
+  },
+  "hoeren-a1-29/questions/2/explanation": {
+    "text": "[[Dort bekommt jedes Kind ein Eis]]: [[dort]] refers to the café.",
+    "source": "f52e999e"
+  },
+  "hoeren-a1-30/title": {
+    "text": "Help with moving",
+    "source": "6d9991a2"
+  },
+  "hoeren-a1-30/lines/0/translation": {
+    "text": "Hi Daniel, it’s Sofia. On Friday I’m finally getting my new flat!",
+    "source": "1da935b7"
+  },
+  "hoeren-a1-30/lines/1/translation": {
+    "text": "I’m moving on Saturday. Can you help me?",
+    "source": "f68ac418"
+  },
+  "hoeren-a1-30/lines/2/translation": {
+    "text": "My brother has a big car, but the wardrobe is very heavy.",
+    "source": "2a6f8cc0"
+  },
+  "hoeren-a1-30/lines/3/translation": {
+    "text": "We’re starting at eight o’clock.",
+    "source": "615aaa7b"
+  },
+  "hoeren-a1-30/lines/4/translation": {
+    "text": "In the evening there’s pizza for everyone!",
+    "source": "25dc40b5"
+  },
+  "hoeren-a1-30/questions/0/explanation": {
+    "text": "[[Am Samstag ziehe ich um]]. On Friday she only gets the flat.",
+    "source": "72089fa6"
+  },
+  "hoeren-a1-30/questions/1/explanation": {
+    "text": "[[der Schrank ist sehr schwer]]: that’s why she needs help.",
+    "source": "93681a89"
+  },
+  "hoeren-a1-30/questions/2/explanation": {
+    "text": "[[Am Abend gibt es für alle Pizza!]]: pizza for everyone.",
+    "source": "86928325"
+  },
+  "hoeren-a1-31/title": {
+    "text": "The new phone",
+    "source": "3bb24077"
+  },
+  "hoeren-a1-31/lines/0/translation": {
+    "text": "Hello, what can I do for you?",
+    "source": "674a808b"
+  },
+  "hoeren-a1-31/lines/1/translation": {
+    "text": "I’m looking for a phone for my father. It should be simple.",
+    "source": "f92e7b0d"
+  },
+  "hoeren-a1-31/lines/2/translation": {
+    "text": "This one has big buttons and costs ninety euros.",
+    "source": "bcbe975b"
+  },
+  "hoeren-a1-31/lines/3/translation": {
+    "text": "Can you take photos with it too?",
+    "source": "4ce66578"
+  },
+  "hoeren-a1-31/lines/4/translation": {
+    "text": "Yes, but the photos are not so good.",
+    "source": "ba67a9e4"
+  },
+  "hoeren-a1-31/lines/5/translation": {
+    "text": "That doesn’t matter, he only makes calls. I’ll take it.",
+    "source": "618d00d9"
+  },
+  "hoeren-a1-31/questions/0/explanation": {
+    "text": "[[ein Handy für meinen Vater]]: [[für]] takes the [[Akkusativ]].",
+    "source": "d77208a1"
+  },
+  "hoeren-a1-31/questions/1/explanation": {
+    "text": "The shop assistant says: [[Dieses hier hat große Tasten]], and the photos are not so good.",
+    "source": "a774cb51"
+  },
+  "hoeren-a1-31/questions/2/explanation": {
+    "text": "[[neunzig]] is 90 and [[neunzehn]] is 19.",
+    "source": "09786666"
+  },
+  "hoeren-a1-32/title": {
+    "text": "On the ship",
+    "source": "630b1db3"
+  },
+  "hoeren-a1-32/lines/0/translation": {
+    "text": "Good morning, ladies and gentlemen! This is your captain.",
+    "source": "099962a2"
+  },
+  "hoeren-a1-32/lines/1/translation": {
+    "text": "Our trip to the island takes ninety minutes.",
+    "source": "95363ab4"
+  },
+  "hoeren-a1-32/lines/2/translation": {
+    "text": "The weather is sunny, but it is very windy.",
+    "source": "af3cf966"
+  },
+  "hoeren-a1-32/lines/3/translation": {
+    "text": "So you will need a jacket upstairs.",
+    "source": "34b10a10"
+  },
+  "hoeren-a1-32/lines/4/translation": {
+    "text": "You can get food and drinks downstairs in the restaurant.",
+    "source": "1e4e1b7f"
+  },
+  "hoeren-a1-32/questions/0/explanation": {
+    "text": "[[neunzig Minuten]] = one and a half hours.",
+    "source": "ed02bd19"
+  },
+  "hoeren-a1-32/questions/1/explanation": {
+    "text": "[[Das Wetter ist sonnig]]: no rain, only wind.",
+    "source": "a646e810"
+  },
+  "hoeren-a1-32/questions/2/explanation": {
+    "text": "[[unten im Restaurant]]: [[unten]] is downstairs, [[oben]] is upstairs.",
+    "source": "54b63de9"
+  },
+  "hoeren-a1-33/title": {
+    "text": "A message from the school",
+    "source": "eeea82a5"
+  },
+  "hoeren-a1-33/lines/0/translation": {
+    "text": "Hello Ms Mansour, this is Ms Peters from the primary school.",
+    "source": "1c37ca32"
+  },
+  "hoeren-a1-33/lines/1/translation": {
+    "text": "Your daughter Lina isn’t well. She has a stomach ache.",
+    "source": "8e23cca7"
+  },
+  "hoeren-a1-33/lines/2/translation": {
+    "text": "Could you please pick her up soon?",
+    "source": "b9e22d68"
+  },
+  "hoeren-a1-33/lines/3/translation": {
+    "text": "She is waiting with me in the staff room.",
+    "source": "e852185d"
+  },
+  "hoeren-a1-33/lines/4/translation": {
+    "text": "My number is zero four zero, twenty-two, thirteen.",
+    "source": "83a7ed22"
+  },
+  "hoeren-a1-33/questions/0/explanation": {
+    "text": "[[Sie hat Bauchschmerzen]]: [[der Bauch]] is the stomach.",
+    "source": "3f774b5d"
+  },
+  "hoeren-a1-33/questions/1/explanation": {
+    "text": "The teacher asks: [[Können Sie sie bitte bald abholen?]]",
+    "source": "a7741b34"
+  },
+  "hoeren-a1-33/questions/2/explanation": {
+    "text": "[[Sie wartet bei mir im Lehrerzimmer]]: the staff room.",
+    "source": "44ba6992"
+  },
+  "hoeren-a1-34/title": {
+    "text": "Who is that in the photo?",
+    "source": "eacb8a75"
+  },
+  "hoeren-a1-34/lines/0/translation": {
+    "text": "Karim, is that your family?",
+    "source": "2f6d670a"
+  },
+  "hoeren-a1-34/lines/1/translation": {
+    "text": "Yes, the photo is from last summer. Here are my parents.",
+    "source": "eb5f8bd4"
+  },
+  "hoeren-a1-34/lines/2/translation": {
+    "text": "And the woman with the short hair? Is that your sister?",
+    "source": "79084f55"
+  },
+  "hoeren-a1-34/lines/3/translation": {
+    "text": "No, that’s my aunt Salma. She’s a doctor.",
+    "source": "d8f5f74e"
+  },
+  "hoeren-a1-34/lines/4/translation": {
+    "text": "And where are you?",
+    "source": "d871e0ee"
+  },
+  "hoeren-a1-34/lines/5/translation": {
+    "text": "I’m not in the photo. I took it!",
+    "source": "b908dcf6"
+  },
+  "hoeren-a1-34/questions/0/explanation": {
+    "text": "Hannah thinks it is his sister, but he corrects her: [[das ist meine Tante Salma]].",
+    "source": "f908809f"
+  },
+  "hoeren-a1-34/questions/1/explanation": {
+    "text": "[[Sie ist Ärztin]]: there is no article before a profession.",
+    "source": "140d9ca1"
+  },
+  "hoeren-a1-34/questions/2/explanation": {
+    "text": "He took the photo himself: [[Ich bin nicht auf dem Foto. Ich habe es gemacht!]]",
+    "source": "a8a2ffd0"
+  },
+  "hoeren-a1-35/title": {
+    "text": "In the underground",
+    "source": "829d14ae"
+  },
+  "hoeren-a1-35/lines/0/translation": {
+    "text": "Next stop: Theaterplatz.",
+    "source": "fb34843d"
+  },
+  "hoeren-a1-35/lines/1/translation": {
+    "text": "Here you can change to lines one and four.",
+    "source": "a7f044a2"
+  },
+  "hoeren-a1-35/lines/2/translation": {
+    "text": "Attention: Marktplatz station is closed today.",
+    "source": "429d8ae9"
+  },
+  "hoeren-a1-35/lines/3/translation": {
+    "text": "The train does not stop there.",
+    "source": "599faeee"
+  },
+  "hoeren-a1-35/lines/4/translation": {
+    "text": "Are you going to the market? Then please get off here and walk for five minutes.",
+    "source": "976d95e2"
+  },
+  "hoeren-a1-35/questions/0/explanation": {
+    "text": "[[Hier können Sie in die Linien eins und vier umsteigen]]; [[hier]] is Theaterplatz.",
+    "source": "0b81f2d9"
+  },
+  "hoeren-a1-35/questions/1/explanation": {
+    "text": "The station is closed: [[Der Zug hält dort nicht]].",
+    "source": "e6a368a0"
+  },
+  "hoeren-a1-35/questions/2/explanation": {
+    "text": "[[gehen Sie fünf Minuten zu Fuß]]: it is a five-minute walk.",
+    "source": "add91452"
+  },
+  "hoeren-a1-36/title": {
+    "text": "A table for six",
+    "source": "15edfd34"
+  },
+  "hoeren-a1-36/lines/0/translation": {
+    "text": "Hello Mr Fischer, this is the Adria restaurant.",
+    "source": "ccb011a9"
+  },
+  "hoeren-a1-36/lines/1/translation": {
+    "text": "You would like a table for six people on Saturday.",
+    "source": "01c27d67"
+  },
+  "hoeren-a1-36/lines/2/translation": {
+    "text": "Unfortunately everything is full at seven p.m.",
+    "source": "613cca95"
+  },
+  "hoeren-a1-36/lines/3/translation": {
+    "text": "But at eight p.m. we have a nice table by the window.",
+    "source": "0b8ca5e1"
+  },
+  "hoeren-a1-36/lines/4/translation": {
+    "text": "Is that all right? Then please send us a message.",
+    "source": "3da1366c"
+  },
+  "hoeren-a1-36/questions/0/explanation": {
+    "text": "[[einen Tisch für sechs Personen]]: six people.",
+    "source": "5a425660"
+  },
+  "hoeren-a1-36/questions/1/explanation": {
+    "text": "At 7 p.m. [[alles voll]], everything is full; there is a table [[um zwanzig Uhr]].",
+    "source": "f861baf6"
+  },
+  "hoeren-a1-36/questions/2/explanation": {
+    "text": "[[schreiben Sie uns bitte eine Nachricht]]: write, not call.",
+    "source": "835feb82"
+  },
+  "hoeren-a1-37/title": {
+    "text": "How was the holiday?",
+    "source": "f7ebcdc6"
+  },
+  "hoeren-a1-37/lines/0/translation": {
+    "text": "Hi Marta! How was your holiday?",
+    "source": "43b01c9e"
+  },
+  "hoeren-a1-37/lines/1/translation": {
+    "text": "Very nice! We were in Spain for ten days.",
+    "source": "0a73d8b0"
+  },
+  "hoeren-a1-37/lines/2/translation": {
+    "text": "At the seaside?",
+    "source": "85d95e0a"
+  },
+  "hoeren-a1-37/lines/3/translation": {
+    "text": "No, in the mountains. We went hiking every day.",
+    "source": "3923be92"
+  },
+  "hoeren-a1-37/lines/4/translation": {
+    "text": "And the weather?",
+    "source": "3e9bf33a"
+  },
+  "hoeren-a1-37/lines/5/translation": {
+    "text": "It rained on the first day, then it was warm. Only the hotel was noisy.",
+    "source": "0b2d4990"
+  },
+  "hoeren-a1-37/questions/0/explanation": {
+    "text": "Jan asks about the sea and she answers: [[Nein, in den Bergen]].",
+    "source": "28b137d8"
+  },
+  "hoeren-a1-37/questions/1/explanation": {
+    "text": "[[Wir sind jeden Tag gewandert]]: [[wandern]] forms its past with [[sein]].",
+    "source": "6284efe2"
+  },
+  "hoeren-a1-37/questions/2/explanation": {
+    "text": "[[Nur das Hotel war laut]]: the hotel was noisy.",
+    "source": "0e065f2a"
+  },
+  "hoeren-a1-38/title": {
+    "text": "At the zoo",
+    "source": "90a4425c"
+  },
+  "hoeren-a1-38/lines/0/translation": {
+    "text": "Dear children, dear parents!",
+    "source": "e635d154"
+  },
+  "hoeren-a1-38/lines/1/translation": {
+    "text": "In ten minutes our monkeys get their food.",
+    "source": "2bbf0a48"
+  },
+  "hoeren-a1-38/lines/2/translation": {
+    "text": "Come to the monkey house, everyone, and watch!",
+    "source": "838ddcf6"
+  },
+  "hoeren-a1-38/lines/3/translation": {
+    "text": "But please don’t give the animals bread, it makes them ill.",
+    "source": "19b29f40"
+  },
+  "hoeren-a1-38/lines/4/translation": {
+    "text": "Unfortunately the bird house is closed today.",
+    "source": "25aeffe7"
+  },
+  "hoeren-a1-38/questions/0/explanation": {
+    "text": "[[In zehn Minuten bekommen unsere Affen ihr Essen]]. For animals we say [[fressen]].",
+    "source": "fb8d86e5"
+  },
+  "hoeren-a1-38/questions/1/explanation": {
+    "text": "[[gebt den Tieren kein Brot]]: bread makes the animals ill.",
+    "source": "48ac912b"
+  },
+  "hoeren-a1-38/questions/2/explanation": {
+    "text": "The bird house is [[heute leider geschlossen]], so you can’t see the birds.",
+    "source": "e5947153"
+  },
+  "hoeren-a1-39/title": {
+    "text": "The job at the café",
+    "source": "7665c2b1"
+  },
+  "hoeren-a1-39/lines/0/translation": {
+    "text": "Hello Bilal, this is Ms Engel from Café Morgenrot.",
+    "source": "5e7639a8"
+  },
+  "hoeren-a1-39/lines/1/translation": {
+    "text": "We have good news: you can work for us!",
+    "source": "9f47bab4"
+  },
+  "hoeren-a1-39/lines/2/translation": {
+    "text": "You start on the first of May.",
+    "source": "af36c3df"
+  },
+  "hoeren-a1-39/lines/3/translation": {
+    "text": "You work at weekends from eight a.m. to two p.m.",
+    "source": "22dba9ef"
+  },
+  "hoeren-a1-39/lines/4/translation": {
+    "text": "Please wear black trousers. You will get the T-shirt from us.",
+    "source": "5475fe79"
+  },
+  "hoeren-a1-39/questions/0/explanation": {
+    "text": "[[Sie fangen am ersten Mai an]]: [[anfangen]] = [[beginnen]].",
+    "source": "7f10467b"
+  },
+  "hoeren-a1-39/questions/1/explanation": {
+    "text": "[[am Wochenende]] is Saturday and Sunday.",
+    "source": "7adaec2b"
+  },
+  "hoeren-a1-39/questions/2/explanation": {
+    "text": "The T-shirt comes from the café: [[Das T-Shirt bekommen Sie von uns]]; the trousers are his own.",
+    "source": "c0a900e7"
+  },
+  "hoeren-a1-40/title": {
+    "text": "My day",
+    "source": "7eaecab6"
+  },
+  "hoeren-a1-40/lines/0/translation": {
+    "text": "Mr Lorenz, you are a baker. When do you get up?",
+    "source": "83f883e2"
+  },
+  "hoeren-a1-40/lines/1/translation": {
+    "text": "At two in the morning. My work starts at three.",
+    "source": "bbc99aec"
+  },
+  "hoeren-a1-40/lines/2/translation": {
+    "text": "Oh, that’s early! And when do you finish?",
+    "source": "2ebbd548"
+  },
+  "hoeren-a1-40/lines/3/translation": {
+    "text": "At eleven. Then I eat with my wife.",
+    "source": "922e1a0f"
+  },
+  "hoeren-a1-40/lines/4/translation": {
+    "text": "Do you sleep in the afternoon?",
+    "source": "106d8862"
+  },
+  "hoeren-a1-40/lines/5/translation": {
+    "text": "No, I work in the garden then. I go to bed at seven in the evening.",
+    "source": "5e75ed3b"
+  },
+  "hoeren-a1-40/questions/0/explanation": {
+    "text": "[[Um zwei Uhr in der Nacht]]. Work starts at three.",
+    "source": "84c0ff02"
+  },
+  "hoeren-a1-40/questions/1/explanation": {
+    "text": "He doesn’t sleep in the afternoon: [[da arbeite ich im Garten]].",
+    "source": "b16b2b85"
+  },
+  "hoeren-a1-40/questions/2/explanation": {
+    "text": "[[um sieben Uhr abends]] is 7 p.m., not 7 a.m.",
+    "source": "4dcaff08"
+  },
+  "hoeren-a1-41/title": {
+    "text": "In the car park",
+    "source": "a216f231"
+  },
+  "hoeren-a1-41/lines/0/translation": {
+    "text": "Attention, a message for the driver of a white car.",
+    "source": "3c6b5db7"
+  },
+  "hoeren-a1-41/lines/1/translation": {
+    "text": "The number plate is M K twelve fifty.",
+    "source": "153c29d7"
+  },
+  "hoeren-a1-41/lines/2/translation": {
+    "text": "Your car is parked in front of the exit.",
+    "source": "cf1f1122"
+  },
+  "hoeren-a1-41/lines/3/translation": {
+    "text": "Other cars cannot leave.",
+    "source": "fd8b1969"
+  },
+  "hoeren-a1-41/lines/4/translation": {
+    "text": "Please come to the car park immediately and move your car. Thank you very much!",
+    "source": "cc56d806"
+  },
+  "hoeren-a1-41/questions/0/explanation": {
+    "text": "The message is [[für den Fahrer eines weißen Autos]].",
+    "source": "cd3f4d00"
+  },
+  "hoeren-a1-41/questions/1/explanation": {
+    "text": "The car works, but it is in the wrong place: [[vor dem Ausgang]].",
+    "source": "bc8da66b"
+  },
+  "hoeren-a1-41/questions/2/explanation": {
+    "text": "[[Bitte kommen Sie sofort zum Parkplatz]]: [[sofort]] means immediately.",
+    "source": "b0feb359"
+  },
+  "hoeren-a1-42/title": {
+    "text": "Studying together",
+    "source": "63464e54"
+  },
+  "hoeren-a1-42/lines/0/translation": {
+    "text": "Hi Tom, this is Aylin from the German course.",
+    "source": "05548418"
+  },
+  "hoeren-a1-42/lines/1/translation": {
+    "text": "We have a test on Wednesday and I don’t understand the articles.",
+    "source": "1d6bfe76"
+  },
+  "hoeren-a1-42/lines/2/translation": {
+    "text": "Can we study together tomorrow?",
+    "source": "8452126c"
+  },
+  "hoeren-a1-42/lines/3/translation": {
+    "text": "The library is closed, but you can come to my place.",
+    "source": "5798056b"
+  },
+  "hoeren-a1-42/lines/4/translation": {
+    "text": "Please bring your dictionary. I’ve lost mine.",
+    "source": "e2e0a6ad"
+  },
+  "hoeren-a1-42/questions/0/explanation": {
+    "text": "[[Am Mittwoch haben wir einen Test]]: a test.",
+    "source": "bac212fe"
+  },
+  "hoeren-a1-42/questions/1/explanation": {
+    "text": "The library is closed, so: [[du kannst zu mir kommen]].",
+    "source": "43ab3b5b"
+  },
+  "hoeren-a1-42/questions/2/explanation": {
+    "text": "[[Bring bitte dein Wörterbuch mit]], because she has lost hers.",
+    "source": "8f6ed6ac"
+  },
+  "hoeren-a1-43/title": {
+    "text": "A present for Ben",
+    "source": "8563cf5a"
+  },
+  "hoeren-a1-43/lines/0/translation": {
+    "text": "Mehdi, it’s Ben’s birthday tomorrow. What shall we give him?",
+    "source": "58dbfcd3"
+  },
+  "hoeren-a1-43/lines/1/translation": {
+    "text": "Maybe a book?",
+    "source": "83de6fd8"
+  },
+  "hoeren-a1-43/lines/2/translation": {
+    "text": "He doesn’t like reading. But he cooks every day.",
+    "source": "90b18bad"
+  },
+  "hoeren-a1-43/lines/3/translation": {
+    "text": "Then let’s buy a big frying pan!",
+    "source": "11c2a87a"
+  },
+  "hoeren-a1-43/lines/4/translation": {
+    "text": "Great! I’m going into town today. We each pay fifteen euros, OK?",
+    "source": "a7805d9e"
+  },
+  "hoeren-a1-43/lines/5/translation": {
+    "text": "Agreed. And I’ll write the card.",
+    "source": "1ee22f7b"
+  },
+  "hoeren-a1-43/questions/0/explanation": {
+    "text": "[[Er liest nicht gern. Aber er kocht jeden Tag]]: what he likes comes after [[aber]].",
+    "source": "518658cb"
+  },
+  "hoeren-a1-43/questions/1/explanation": {
+    "text": "[[Dann kaufen wir eine große Pfanne!]] The book was only the first idea.",
+    "source": "0c82f9be"
+  },
+  "hoeren-a1-43/questions/2/explanation": {
+    "text": "[[Jeder bezahlt fünfzehn Euro]]: [[jeder]] means each person.",
+    "source": "c2c2572a"
+  },
+  "hoeren-a1-44/title": {
+    "text": "At the cinema",
+    "source": "eb5be57e"
+  },
+  "hoeren-a1-44/lines/0/translation": {
+    "text": "Good evening and welcome to the Lichtblick cinema!",
+    "source": "7d8f6108"
+  },
+  "hoeren-a1-44/lines/1/translation": {
+    "text": "Our film starts ten minutes later today.",
+    "source": "6e31e20b"
+  },
+  "hoeren-a1-44/lines/2/translation": {
+    "text": "In the meantime you can still buy popcorn and drinks.",
+    "source": "3b8b95a8"
+  },
+  "hoeren-a1-44/lines/3/translation": {
+    "text": "The toilets are downstairs, next to the cloakroom.",
+    "source": "32d646fe"
+  },
+  "hoeren-a1-44/lines/4/translation": {
+    "text": "Please switch off your phones now.",
+    "source": "066647c8"
+  },
+  "hoeren-a1-44/questions/0/explanation": {
+    "text": "[[zehn Minuten später]]: the film starts ten minutes late.",
+    "source": "21bfec08"
+  },
+  "hoeren-a1-44/questions/1/explanation": {
+    "text": "[[Sie können in dieser Zeit noch Popcorn und Getränke kaufen]]. [[Getränke]] are drinks.",
+    "source": "950a32a4"
+  },
+  "hoeren-a1-44/questions/2/explanation": {
+    "text": "[[machen Sie jetzt Ihre Handys aus]]: the verb [[ausmachen]] is separable.",
+    "source": "0e8b16e2"
+  },
+  "hoeren-a1-45/title": {
+    "text": "The surgery’s recorded message",
+    "source": "4b2e53af"
+  },
+  "hoeren-a1-45/lines/0/translation": {
+    "text": "Hello, this is Dr Sander’s dental surgery.",
+    "source": "3326e242"
+  },
+  "hoeren-a1-45/lines/1/translation": {
+    "text": "Our surgery is closed at the moment.",
+    "source": "fe411a08"
+  },
+  "hoeren-a1-45/lines/2/translation": {
+    "text": "We are here for you Monday to Thursday from eight a.m. to four p.m.",
+    "source": "318d2859"
+  },
+  "hoeren-a1-45/lines/3/translation": {
+    "text": "On Fridays we only work until twelve.",
+    "source": "75f43839"
+  },
+  "hoeren-a1-45/lines/4/translation": {
+    "text": "Are you in severe pain? Then call the number one hundred and sixteen.",
+    "source": "a92e7499"
+  },
+  "hoeren-a1-45/questions/0/explanation": {
+    "text": "[[hier ist die Zahnarztpraxis Doktor Sander]]: [[der Zahnarzt]] is the dentist.",
+    "source": "18e85184"
+  },
+  "hoeren-a1-45/questions/1/explanation": {
+    "text": "[[Am Freitag arbeiten wir nur bis zwölf Uhr]]. Four p.m. is for the other days.",
+    "source": "706575d4"
+  },
+  "hoeren-a1-45/questions/2/explanation": {
+    "text": "[[rufen Sie die Nummer hundertsechzehn an]]: [[hundert]] + [[sechzehn]] = 116.",
+    "source": "ada7ba0e"
+  },
+  "hoeren-a1-46/title": {
+    "text": "In the taxi",
+    "source": "f9262ba0"
+  },
+  "hoeren-a1-46/lines/0/translation": {
+    "text": "Good morning, where would you like to go?",
+    "source": "9df28247"
+  },
+  "hoeren-a1-46/lines/1/translation": {
+    "text": "To the hospital, please. My friend has had a baby!",
+    "source": "8bc4ad85"
+  },
+  "hoeren-a1-46/lines/2/translation": {
+    "text": "Oh, how lovely! A boy or a girl?",
+    "source": "ae874b0e"
+  },
+  "hoeren-a1-46/lines/3/translation": {
+    "text": "A girl, her name is Ida. Could you stop at the flower shop for a moment?",
+    "source": "63d3eec5"
+  },
+  "hoeren-a1-46/lines/4/translation": {
+    "text": "Of course. After that it’s another ten minutes to the hospital.",
+    "source": "ee64adaa"
+  },
+  "hoeren-a1-46/lines/5/translation": {
+    "text": "Wonderful, I have time.",
+    "source": "7ddf6fe2"
+  },
+  "hoeren-a1-46/questions/0/explanation": {
+    "text": "[[Meine Freundin hat ein Baby bekommen!]] So she is visiting her friend.",
+    "source": "5328e929"
+  },
+  "hoeren-a1-46/questions/1/explanation": {
+    "text": "[[Ein Mädchen, es heißt Ida]]: [[es]] is used because of [[das Mädchen]].",
+    "source": "a9233ba6"
+  },
+  "hoeren-a1-46/questions/2/explanation": {
+    "text": "[[Halten Sie bitte kurz am Blumenladen?]] She wants to buy flowers.",
+    "source": "3d39d050"
+  },
+  "hoeren-a1-47/title": {
+    "text": "At the sports festival",
+    "source": "7d353141"
+  },
+  "hoeren-a1-47/lines/0/translation": {
+    "text": "Hello and welcome to the sports festival!",
+    "source": "e5639423"
+  },
+  "hoeren-a1-47/lines/1/translation": {
+    "text": "At eleven o’clock the children up to ten years old run.",
+    "source": "e122b517"
+  },
+  "hoeren-a1-47/lines/2/translation": {
+    "text": "The adults start at twelve.",
+    "source": "1d138a83"
+  },
+  "hoeren-a1-47/lines/3/translation": {
+    "text": "Water and fruit are free at the red tent.",
+    "source": "1fc720e0"
+  },
+  "hoeren-a1-47/lines/4/translation": {
+    "text": "It is very hot today. Please wear a hat!",
+    "source": "1b20bbde"
+  },
+  "hoeren-a1-47/lines/5/translation": {
+    "text": "Good luck, everyone!",
+    "source": "d97d59b5"
+  },
+  "hoeren-a1-47/questions/0/explanation": {
+    "text": "The children run at eleven: [[Um elf Uhr laufen die Kinder]]; the adults at twelve.",
+    "source": "e5f4497c"
+  },
+  "hoeren-a1-47/questions/1/explanation": {
+    "text": "[[Wasser und Obst gibt es kostenlos]]: they are free.",
+    "source": "c1ff5a8e"
+  },
+  "hoeren-a1-47/questions/2/explanation": {
+    "text": "[[Es ist heute sehr heiß]]: [[heiß]] is the opposite of [[kalt]].",
+    "source": "f948a9e4"
+  },
+  "hoeren-a1-48/title": {
+    "text": "The lost bag",
+    "source": "ed900c6a"
+  },
+  "hoeren-a1-48/lines/0/translation": {
+    "text": "Hello Ms Schuster, this is the lost property office.",
+    "source": "288625ea"
+  },
+  "hoeren-a1-48/lines/1/translation": {
+    "text": "We have found your brown bag. It was on the bus.",
+    "source": "b2e0cafc"
+  },
+  "hoeren-a1-48/lines/2/translation": {
+    "text": "The phone and the glasses are there, but there is no money in the bag.",
+    "source": "be2a6655"
+  },
+  "hoeren-a1-48/lines/3/translation": {
+    "text": "You can collect it tomorrow from nine o’clock.",
+    "source": "65d4ef3c"
+  },
+  "hoeren-a1-48/lines/4/translation": {
+    "text": "Please bring your ID.",
+    "source": "a96aa563"
+  },
+  "hoeren-a1-48/questions/0/explanation": {
+    "text": "[[Sie war im Bus]]. [[sie]] refers to [[die Tasche]].",
+    "source": "81f046ea"
+  },
+  "hoeren-a1-48/questions/1/explanation": {
+    "text": "[[es ist kein Geld in der Tasche]]. The phone and glasses [[sind da]], are there.",
+    "source": "87438712"
+  },
+  "hoeren-a1-48/questions/2/explanation": {
+    "text": "[[Bringen Sie bitte Ihren Ausweis mit]]: the ID card.",
+    "source": "01d1ccb7"
+  },
+  "hoeren-a1-49/title": {
+    "text": "The broken bicycle",
+    "source": "6de0f56b"
+  },
+  "hoeren-a1-49/lines/0/translation": {
+    "text": "Hi! What’s wrong with your bike?",
+    "source": "cb384bb0"
+  },
+  "hoeren-a1-49/lines/1/translation": {
+    "text": "The light doesn’t work any more. And the brake is too loud.",
+    "source": "540355a1"
+  },
+  "hoeren-a1-49/lines/2/translation": {
+    "text": "I’ll do the light right away. The brake takes longer.",
+    "source": "9a00c12f"
+  },
+  "hoeren-a1-49/lines/3/translation": {
+    "text": "When can I collect the bike?",
+    "source": "d1277b09"
+  },
+  "hoeren-a1-49/lines/4/translation": {
+    "text": "The day after tomorrow, in the afternoon. It costs thirty-five euros.",
+    "source": "0413c696"
+  },
+  "hoeren-a1-49/lines/5/translation": {
+    "text": "All right. Then I’ll walk to school today.",
+    "source": "fda45520"
+  },
+  "hoeren-a1-49/questions/0/explanation": {
+    "text": "[[Das Licht geht nicht mehr]]: here [[geht nicht]] means it doesn’t work.",
+    "source": "5e418315"
+  },
+  "hoeren-a1-49/questions/1/explanation": {
+    "text": "[[übermorgen]] means the day after tomorrow, in two days.",
+    "source": "5260b7d3"
+  },
+  "hoeren-a1-49/questions/2/explanation": {
+    "text": "[[Dann gehe ich heute zu Fuß zur Schule]]: on foot.",
+    "source": "1a049c23"
+  },
+  "hoeren-a1-50/title": {
+    "text": "At the town hall",
+    "source": "4b7fed78"
+  },
+  "hoeren-a1-50/lines/0/translation": {
+    "text": "Good morning, dear citizens.",
+    "source": "96fca309"
+  },
+  "hoeren-a1-50/lines/1/translation": {
+    "text": "Our computer system is not working today.",
+    "source": "914e2851"
+  },
+  "hoeren-a1-50/lines/2/translation": {
+    "text": "You cannot get a new passport today.",
+    "source": "cddeba76"
+  },
+  "hoeren-a1-50/lines/3/translation": {
+    "text": "You will find forms on the table in room three.",
+    "source": "da539c6b"
+  },
+  "hoeren-a1-50/lines/4/translation": {
+    "text": "Please come back on Monday from nine o’clock. Thank you very much!",
+    "source": "a7540782"
+  },
+  "hoeren-a1-50/questions/0/explanation": {
+    "text": "[[Sie können heute keinen neuen Pass bekommen]]: [[keinen]] is the negation; the computers are down.",
+    "source": "d0505e4d"
+  },
+  "hoeren-a1-50/questions/1/explanation": {
+    "text": "[[auf dem Tisch in Zimmer drei]]: on the table in room 3.",
+    "source": "e1d9c2f2"
+  },
+  "hoeren-a1-50/questions/2/explanation": {
+    "text": "[[wieder]] and [[noch einmal]] both mean “again”: [[kommen Sie am Montag ab neun Uhr wieder]].",
+    "source": "c0c3ca7c"
+  },
+  "hoeren-a1-51/title": {
+    "text": "A sofa for sale",
+    "source": "cdd45ecf"
+  },
+  "hoeren-a1-51/lines/0/translation": {
+    "text": "Good evening, this is Jansen speaking. You asked about the sofa.",
+    "source": "261ef08a"
+  },
+  "hoeren-a1-51/lines/1/translation": {
+    "text": "Yes, it’s still here. It is two years old and grey.",
+    "source": "a444f39a"
+  },
+  "hoeren-a1-51/lines/2/translation": {
+    "text": "It was very expensive new; now it costs only eighty euros.",
+    "source": "aa5dafb7"
+  },
+  "hoeren-a1-51/lines/3/translation": {
+    "text": "But you have to collect it yourself, I don’t have a car.",
+    "source": "8e6702a0"
+  },
+  "hoeren-a1-51/lines/4/translation": {
+    "text": "Please call me tomorrow morning.",
+    "source": "5509cb6f"
+  },
+  "hoeren-a1-51/questions/0/explanation": {
+    "text": "[[Es ist zwei Jahre alt und grau]]: [[grau]] is grey, [[grün]] is green.",
+    "source": "6e9745f9"
+  },
+  "hoeren-a1-51/questions/1/explanation": {
+    "text": "[[jetzt kostet es nur achtzig Euro]]. Careful: [[achtzehn]] is 18.",
+    "source": "df18cce5"
+  },
+  "hoeren-a1-51/questions/2/explanation": {
+    "text": "[[Sie müssen es aber selbst abholen]]: [[selbst]] means yourself.",
+    "source": "f11a92bb"
+  },
+  "hoeren-a1-52/title": {
+    "text": "Food for the guests",
+    "source": "e0c1476a"
+  },
+  "hoeren-a1-52/lines/0/translation": {
+    "text": "Uncle Rami and Aunt Lisa are coming this evening. What shall we cook?",
+    "source": "0f063b22"
+  },
+  "hoeren-a1-52/lines/1/translation": {
+    "text": "Pasta with tomato sauce?",
+    "source": "6ee3bba0"
+  },
+  "hoeren-a1-52/lines/2/translation": {
+    "text": "No, we had that yesterday. I’ll make chicken with rice.",
+    "source": "0084a840"
+  },
+  "hoeren-a1-52/lines/3/translation": {
+    "text": "Yummy! Shall I go shopping?",
+    "source": "fef47bd2"
+  },
+  "hoeren-a1-52/lines/4/translation": {
+    "text": "We have rice. We only need onions.",
+    "source": "7e74d875"
+  },
+  "hoeren-a1-52/lines/5/translation": {
+    "text": "Good, and I’ll make a fruit salad.",
+    "source": "1a705788"
+  },
+  "hoeren-a1-52/questions/0/explanation": {
+    "text": "[[Ich mache Hähnchen mit Reis]]. The pasta was yesterday: [[das hatten wir gestern]].",
+    "source": "0a7b734e"
+  },
+  "hoeren-a1-52/questions/1/explanation": {
+    "text": "[[Wir brauchen nur noch Zwiebeln]]: they already have rice.",
+    "source": "d5eca077"
+  },
+  "hoeren-a1-52/questions/2/explanation": {
+    "text": "[[ich mache einen Obstsalat]]: a fruit salad.",
+    "source": "ae9646cf"
+  },
+  "hoeren-a1-53/title": {
+    "text": "At the campsite",
+    "source": "399aaa0b"
+  },
+  "hoeren-a1-53/lines/0/translation": {
+    "text": "Dear campers, good morning!",
+    "source": "89392775"
+  },
+  "hoeren-a1-53/lines/1/translation": {
+    "text": "A heavy thunderstorm is coming this evening.",
+    "source": "03708943"
+  },
+  "hoeren-a1-53/lines/2/translation": {
+    "text": "Please put tables and chairs inside your tent by six p.m.",
+    "source": "55157616"
+  },
+  "hoeren-a1-53/lines/3/translation": {
+    "text": "Swimming in the lake is forbidden from now on.",
+    "source": "7f853d80"
+  },
+  "hoeren-a1-53/lines/4/translation": {
+    "text": "We will have the barbecue by the lake tomorrow.",
+    "source": "f5802a6e"
+  },
+  "hoeren-a1-53/questions/0/explanation": {
+    "text": "[[Heute Abend kommt ein starkes Gewitter]]: [[das Gewitter]] is a thunderstorm.",
+    "source": "d8e75e80"
+  },
+  "hoeren-a1-53/questions/1/explanation": {
+    "text": "Swimming is forbidden right away: [[ab jetzt verboten]]. Six p.m. is for putting the chairs away.",
+    "source": "e380f482"
+  },
+  "hoeren-a1-53/questions/2/explanation": {
+    "text": "[[Das Grillfest am See machen wir morgen]]: tomorrow, not tonight.",
+    "source": "05e513b8"
+  },
+  "hoeren-a1-54/title": {
+    "text": "Greetings from Hamburg",
+    "source": "ae6d4eb4"
+  },
+  "hoeren-a1-54/lines/0/translation": {
+    "text": "Hello Lilly, it’s Grandpa. I’ve arrived safely in Hamburg.",
+    "source": "0585514e"
+  },
+  "hoeren-a1-54/lines/1/translation": {
+    "text": "The train was full, but I had a seat by the window.",
+    "source": "652118ee"
+  },
+  "hoeren-a1-54/lines/2/translation": {
+    "text": "Today I was at the harbour and saw big ships.",
+    "source": "5080efe1"
+  },
+  "hoeren-a1-54/lines/3/translation": {
+    "text": "I bought you a little cup.",
+    "source": "82599a93"
+  },
+  "hoeren-a1-54/lines/4/translation": {
+    "text": "I’m coming back on Thursday. Will you pick me up at the station?",
+    "source": "7670a9bd"
+  },
+  "hoeren-a1-54/questions/0/explanation": {
+    "text": "[[Der Zug war voll]]: he took the train. He only saw the ships at the harbour.",
+    "source": "44a89825"
+  },
+  "hoeren-a1-54/questions/1/explanation": {
+    "text": "[[Ich habe dir eine kleine Tasse gekauft]]: [[Tasse]] is a cup, [[Tasche]] is a bag.",
+    "source": "5082ba7a"
+  },
+  "hoeren-a1-54/questions/2/explanation": {
+    "text": "[[Holst du mich am Bahnhof ab?]] The verb [[abholen]] is separable: [[ab]] goes to the end.",
+    "source": "f2df6fa1"
+  },
+  "hoeren-a1-55/title": {
+    "text": "At the gym",
+    "source": "a06c78d0"
+  },
+  "hoeren-a1-55/lines/0/translation": {
+    "text": "Hi, would you like to do sport with us?",
+    "source": "140a478d"
+  },
+  "hoeren-a1-55/lines/1/translation": {
+    "text": "Yes, maybe. What does it cost per month?",
+    "source": "45fd5cfa"
+  },
+  "hoeren-a1-55/lines/2/translation": {
+    "text": "Normally thirty euros. Pupils and students pay twenty.",
+    "source": "b13b8601"
+  },
+  "hoeren-a1-55/lines/3/translation": {
+    "text": "Good, I’m a student. Are there classes too?",
+    "source": "0e80522a"
+  },
+  "hoeren-a1-55/lines/4/translation": {
+    "text": "Yes, yoga on Tuesday and dancing on Friday.",
+    "source": "bddb5968"
+  },
+  "hoeren-a1-55/lines/5/translation": {
+    "text": "I can’t dance. But I’d love to try yoga!",
+    "source": "7b5bb179"
+  },
+  "hoeren-a1-55/questions/0/explanation": {
+    "text": "[[Schüler und Studenten zahlen zwanzig]], and he says: [[ich bin Student]].",
+    "source": "a8a3e77a"
+  },
+  "hoeren-a1-55/questions/1/explanation": {
+    "text": "[[Aber Yoga probiere ich gern!]] He can’t dance.",
+    "source": "67ccd122"
+  },
+  "hoeren-a1-55/questions/2/explanation": {
+    "text": "[[Yoga am Dienstag und Tanzen am Freitag]]: yoga is on Tuesday.",
+    "source": "8d66bf1a"
+  },
+  "hoeren-a1-56/title": {
+    "text": "The tour group",
+    "source": "e9aecbda"
+  },
+  "hoeren-a1-56/lines/0/translation": {
+    "text": "Good morning! Today we are visiting the old town.",
+    "source": "128b900a"
+  },
+  "hoeren-a1-56/lines/1/translation": {
+    "text": "The bus will be waiting in front of the hotel at nine thirty.",
+    "source": "674b9d82"
+  },
+  "hoeren-a1-56/lines/2/translation": {
+    "text": "We will eat together in a small restaurant by the river.",
+    "source": "79eed54a"
+  },
+  "hoeren-a1-56/lines/3/translation": {
+    "text": "In the afternoon you have two hours free.",
+    "source": "95309500"
+  },
+  "hoeren-a1-56/lines/4/translation": {
+    "text": "Take comfortable shoes with you, we will walk a lot!",
+    "source": "566f9d20"
+  },
+  "hoeren-a1-56/questions/0/explanation": {
+    "text": "[[vor dem Hotel]]: in front of the hotel, not the restaurant.",
+    "source": "c2e0adc1"
+  },
+  "hoeren-a1-56/questions/1/explanation": {
+    "text": "[[Wir essen zusammen in einem kleinen Restaurant]]: [[zusammen]] means together.",
+    "source": "bc3bdcd8"
+  },
+  "hoeren-a1-56/questions/2/explanation": {
+    "text": "[[haben Sie zwei Stunden frei]]: free time with nothing planned.",
+    "source": "4175b13b"
+  }
+}
