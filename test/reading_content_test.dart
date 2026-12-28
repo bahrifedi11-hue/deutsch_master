@@ -12,8 +12,8 @@ const readingsPerLevel = {
   'A1': 56,
   'A2': 70,
   'B1': 84,
-  'B2': 20,
-  'C1': 20,
+  'B2': 98,
+  'C1': 112,
 };
 
 String _normalize(String s) =>

@@ -1,8 +1,14 @@
 import '../../models/reading.dart';
+import 'c1_short_readings.dart';
 
-/// نصوص القراءة لمستوى C1: نص بعد كل درسين أو ثلاثة، من الأقصر للأطول.
+/// نصوص القراءة لمستوى C1 بترتيب الدروس: 20 نص طويل من الأقصر للأطول، وبيناتهم
+/// الـ92 القصار متاع كل نهار (`c1_short_readings.dart`).
 /// محتوى أصلي، والأسماء والأماكن خيالية.
 const c1Readings = <ReadingPassage>[
+  c1Reading21,
+  c1Reading22,
+  c1Reading23,
+  c1Reading24,
   ReadingPassage(
     id: 'c1-reading-01',
     levelCode: 'C1',
@@ -43,6 +49,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading25,
+  c1Reading26,
+  c1Reading27,
+  c1Reading28,
+  c1Reading29,
+  c1Reading30,
   ReadingPassage(
     id: 'c1-reading-02',
     levelCode: 'C1',
@@ -89,6 +101,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading31,
+  c1Reading32,
+  c1Reading33,
+  c1Reading34,
+  c1Reading35,
+  c1Reading36,
   ReadingPassage(
     id: 'c1-reading-03',
     levelCode: 'C1',
@@ -139,6 +157,10 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading37,
+  c1Reading38,
+  c1Reading39,
+  c1Reading40,
   ReadingPassage(
     id: 'c1-reading-04',
     levelCode: 'C1',
@@ -188,6 +210,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading41,
+  c1Reading42,
+  c1Reading43,
+  c1Reading44,
+  c1Reading45,
+  c1Reading46,
   ReadingPassage(
     id: 'c1-reading-05',
     levelCode: 'C1',
@@ -237,6 +265,10 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading47,
+  c1Reading48,
+  c1Reading49,
+  c1Reading50,
   ReadingPassage(
     id: 'c1-reading-06',
     levelCode: 'C1',
@@ -288,6 +320,10 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading51,
+  c1Reading52,
+  c1Reading53,
+  c1Reading54,
   ReadingPassage(
     id: 'c1-reading-07',
     levelCode: 'C1',
@@ -333,6 +369,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading55,
+  c1Reading56,
+  c1Reading57,
+  c1Reading58,
+  c1Reading59,
+  c1Reading60,
   ReadingPassage(
     id: 'c1-reading-08',
     levelCode: 'C1',
@@ -382,6 +424,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading61,
+  c1Reading62,
+  c1Reading63,
+  c1Reading64,
+  c1Reading65,
+  c1Reading66,
   ReadingPassage(
     id: 'c1-reading-09',
     levelCode: 'C1',
@@ -427,6 +475,10 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading67,
+  c1Reading68,
+  c1Reading69,
+  c1Reading70,
   ReadingPassage(
     id: 'c1-reading-10',
     levelCode: 'C1',
@@ -473,6 +525,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading71,
+  c1Reading72,
+  c1Reading73,
+  c1Reading74,
+  c1Reading75,
+  c1Reading76,
   ReadingPassage(
     id: 'c1-reading-11',
     levelCode: 'C1',
@@ -524,6 +582,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading77,
+  c1Reading78,
+  c1Reading79,
+  c1Reading80,
+  c1Reading81,
+  c1Reading82,
   ReadingPassage(
     id: 'c1-reading-12',
     levelCode: 'C1',
@@ -569,6 +633,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading83,
+  c1Reading84,
+  c1Reading85,
+  c1Reading86,
+  c1Reading87,
+  c1Reading88,
   ReadingPassage(
     id: 'c1-reading-13',
     levelCode: 'C1',
@@ -614,6 +684,12 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading89,
+  c1Reading90,
+  c1Reading91,
+  c1Reading92,
+  c1Reading93,
+  c1Reading94,
   ReadingPassage(
     id: 'c1-reading-14',
     levelCode: 'C1',
@@ -663,6 +739,9 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading95,
+  c1Reading96,
+  c1Reading97,
   ReadingPassage(
     id: 'c1-reading-15',
     levelCode: 'C1',
@@ -712,6 +791,9 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading98,
+  c1Reading99,
+  c1Reading100,
   ReadingPassage(
     id: 'c1-reading-16',
     levelCode: 'C1',
@@ -763,6 +845,9 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading101,
+  c1Reading102,
+  c1Reading103,
   ReadingPassage(
     id: 'c1-reading-17',
     levelCode: 'C1',
@@ -809,6 +894,9 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading104,
+  c1Reading105,
+  c1Reading106,
   ReadingPassage(
     id: 'c1-reading-18',
     levelCode: 'C1',
@@ -865,6 +953,9 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading107,
+  c1Reading108,
+  c1Reading109,
   ReadingPassage(
     id: 'c1-reading-19',
     levelCode: 'C1',
@@ -916,6 +1007,9 @@ const c1Readings = <ReadingPassage>[
       ),
     ],
   ),
+  c1Reading110,
+  c1Reading111,
+  c1Reading112,
   ReadingPassage(
     id: 'c1-reading-20',
     levelCode: 'C1',

@@ -1,8 +1,14 @@
 import '../../models/reading.dart';
+import 'b2_short_readings.dart';
 
-/// نصوص القراءة لمستوى B2: نص بعد كل درسين أو ثلاثة، من الأقصر للأطول.
+/// نصوص القراءة لمستوى B2 بترتيب الدروس: 20 نص طويل من الأقصر للأطول، وبيناتهم
+/// الـ78 القصار متاع كل نهار (`b2_short_readings.dart`).
 /// محتوى أصلي، والأسماء والأماكن خيالية.
 const b2Readings = <ReadingPassage>[
+  b2Reading21,
+  b2Reading22,
+  b2Reading23,
+  b2Reading24,
   ReadingPassage(
     id: 'b2-reading-01',
     levelCode: 'B2',
@@ -43,6 +49,12 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading25,
+  b2Reading26,
+  b2Reading27,
+  b2Reading28,
+  b2Reading29,
+  b2Reading30,
   ReadingPassage(
     id: 'b2-reading-02',
     levelCode: 'B2',
@@ -84,6 +96,12 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading31,
+  b2Reading32,
+  b2Reading33,
+  b2Reading34,
+  b2Reading35,
+  b2Reading36,
   ReadingPassage(
     id: 'b2-reading-03',
     levelCode: 'B2',
@@ -129,6 +147,12 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading37,
+  b2Reading38,
+  b2Reading39,
+  b2Reading40,
+  b2Reading41,
+  b2Reading42,
   ReadingPassage(
     id: 'b2-reading-04',
     levelCode: 'B2',
@@ -170,6 +194,10 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading43,
+  b2Reading44,
+  b2Reading45,
+  b2Reading46,
   ReadingPassage(
     id: 'b2-reading-05',
     levelCode: 'B2',
@@ -211,6 +239,12 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading47,
+  b2Reading48,
+  b2Reading49,
+  b2Reading50,
+  b2Reading51,
+  b2Reading52,
   ReadingPassage(
     id: 'b2-reading-06',
     levelCode: 'B2',
@@ -257,6 +291,11 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading53,
+  b2Reading54,
+  b2Reading55,
+  b2Reading56,
+  b2Reading57,
   ReadingPassage(
     id: 'b2-reading-07',
     levelCode: 'B2',
@@ -298,6 +337,11 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading58,
+  b2Reading59,
+  b2Reading60,
+  b2Reading61,
+  b2Reading62,
   ReadingPassage(
     id: 'b2-reading-08',
     levelCode: 'B2',
@@ -339,6 +383,9 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading63,
+  b2Reading64,
+  b2Reading65,
   ReadingPassage(
     id: 'b2-reading-09',
     levelCode: 'B2',
@@ -384,6 +431,10 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading66,
+  b2Reading67,
+  b2Reading68,
+  b2Reading69,
   ReadingPassage(
     id: 'b2-reading-10',
     levelCode: 'B2',
@@ -429,6 +480,9 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading70,
+  b2Reading71,
+  b2Reading72,
   ReadingPassage(
     id: 'b2-reading-11',
     levelCode: 'B2',
@@ -474,6 +528,11 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading73,
+  b2Reading74,
+  b2Reading75,
+  b2Reading76,
+  b2Reading77,
   ReadingPassage(
     id: 'b2-reading-12',
     levelCode: 'B2',
@@ -519,6 +578,8 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading78,
+  b2Reading79,
   ReadingPassage(
     id: 'b2-reading-13',
     levelCode: 'B2',
@@ -565,6 +626,9 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading80,
+  b2Reading81,
+  b2Reading82,
   ReadingPassage(
     id: 'b2-reading-14',
     levelCode: 'B2',
@@ -606,6 +670,9 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading83,
+  b2Reading84,
+  b2Reading85,
   ReadingPassage(
     id: 'b2-reading-15',
     levelCode: 'B2',
@@ -652,6 +719,8 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading86,
+  b2Reading87,
   ReadingPassage(
     id: 'b2-reading-16',
     levelCode: 'B2',
@@ -701,6 +770,8 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading88,
+  b2Reading89,
   ReadingPassage(
     id: 'b2-reading-17',
     levelCode: 'B2',
@@ -746,6 +817,9 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading90,
+  b2Reading91,
+  b2Reading92,
   ReadingPassage(
     id: 'b2-reading-18',
     levelCode: 'B2',
@@ -791,6 +865,9 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading93,
+  b2Reading94,
+  b2Reading95,
   ReadingPassage(
     id: 'b2-reading-19',
     levelCode: 'B2',
@@ -840,6 +917,9 @@ const b2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  b2Reading96,
+  b2Reading97,
+  b2Reading98,
   ReadingPassage(
     id: 'b2-reading-20',
     levelCode: 'B2',
