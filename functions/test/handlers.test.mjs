@@ -196,8 +196,8 @@ test("الكتابة: جدول النقاط الرسمي لكل مستوى", () 
   assert.equal(score("schreiben-a1-2-01", g("A", "A", "D", "D")).points, 10);
 });
 
-test("مهام الكتابة: 147، بلا استمارات", () => {
-  assert.equal(Object.keys(writingTasks).length, 147);
+test("مهام الكتابة: 222، بلا استمارات", () => {
+  assert.equal(Object.keys(writingTasks).length, 222);
   assert.equal(countWords("Am 3. Mai – um 9:30 Uhr!"), 6);
 });
 

@@ -526,6 +526,106 @@ export const writingTasks: Record<string, WritingTask> = {
     level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
     task: "Sie besuchen seit zwei Monaten einen Kochkurs. Ihre Freundin Helena sucht auch ein neues Hobby. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Was machen Sie im Kurs?\n- Begründen Sie: Warum haben Sie dieses Hobby gewählt?\n- Laden Sie Helena zu einer Kursstunde ein.",
   },
+  "schreiben-b1-1-04": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie sind letzte Woche in Ihre erste eigene Wohnung gezogen. Ihre Freundin Carolin konnte beim Umzug nicht helfen. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Wie sieht die Wohnung aus?\n- Begründen Sie: Was gefällt Ihnen am besten und warum?\n- Machen Sie einen Vorschlag für ein Treffen.",
+  },
+  "schreiben-b1-1-05": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie waren gestern auf einem Konzert im Stadtpark. Ihr Freund Jonas liebt Musik, konnte aber nicht dabei sein. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie: Wie war das Konzert?\n- Begründen Sie: Welches Lied hat Ihnen am besten gefallen und warum?\n- Schlagen Sie vor, zusammen ein Konzert zu besuchen.",
+  },
+  "schreiben-b1-1-06": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Ihre Familie hat seit einem Monat einen Hund. Ihre Freundin Emilia hat Sie gefragt, wie es mit ihm geht. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie den Hund.\n- Begründen Sie: Was hat sich in Ihrem Alltag geändert und warum?\n- Schlagen Sie einen gemeinsamen Spaziergang vor.",
+  },
+  "schreiben-b1-1-07": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben Ihre Deutschprüfung bestanden. Ihr Freund Fabian hat Ihnen beim Lernen geholfen. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie: Wie war der Prüfungstag?\n- Begründen Sie: Was war am schwierigsten und warum?\n- Laden Sie Fabian zu einer kleinen Feier ein.",
+  },
+  "schreiben-b1-1-08": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Gestern gab es in Ihrem Viertel den ganzen Tag keinen Strom. Erzählen Sie Ihrer Freundin Marlene davon. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Was haben Sie an diesem Tag gemacht?\n- Begründen Sie: Was war gut oder schlecht daran und warum?\n- Schlagen Sie einen gemeinsamen Abend ohne Handy vor.",
+  },
+  "schreiben-b1-1-09": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Ihre Eltern haben Sie zum ersten Mal in Deutschland besucht. Ihre Freundin Greta möchte wissen, wie es war. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Was haben Sie zusammen unternommen?\n- Begründen Sie: Was hat Ihre Eltern überrascht und warum?\n- Machen Sie einen Vorschlag für ein Treffen.",
+  },
+  "schreiben-b1-1-10": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Seit einem Monat fahren Sie mit dem Fahrrad zur Arbeit. Ihr Freund Sebastian steht jeden Morgen im Stau. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie Ihren neuen Weg zur Arbeit.\n- Begründen Sie: Warum haben Sie das geändert?\n- Schlagen Sie vor, es zusammen zu probieren.",
+  },
+  "schreiben-b1-1-11": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben am Wochenende für Freunde gekocht, und alles ging schief. Erzählen Sie Ihrer Freundin Klara davon. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Was ist passiert?\n- Begründen Sie: Warum war der Abend trotzdem schön?\n- Bitten Sie Klara, Ihnen das Kochen beizubringen.",
+  },
+  "schreiben-b1-1-12": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie besuchen seit zwei Wochen einen neuen Deutschkurs. Ihre frühere Mitschülerin Paula sucht auch einen Kurs. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Wie läuft der Unterricht?\n- Begründen Sie: Warum ist dieser Kurs besser als der alte?\n- Schlagen Sie Paula vor, einmal mitzukommen.",
+  },
+  "schreiben-b1-1-13": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Heute haben Sie zum ersten Mal in Ihrem Leben Schnee gesehen. Erzählen Sie Ihrem Freund Matteo davon. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie: Was haben Sie erlebt?\n- Begründen Sie: Wie haben Sie sich gefühlt und warum?\n- Schlagen Sie einen Ausflug in den Schnee vor.",
+  },
+  "schreiben-b1-1-14": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben bei der Arbeit ein deutsches Wort falsch verstanden. Es war sehr lustig. Schreiben Sie Ihrer Freundin Viktoria eine E-Mail.\n- Beschreiben Sie das Missverständnis.\n- Begründen Sie: Warum haben Sie das Wort falsch verstanden?\n- Schlagen Sie vor, zusammen Deutsch zu üben.",
+  },
+  "schreiben-b1-1-15": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie helfen seit Kurzem jeden Samstag in einem Tierheim. Ihr Freund Timo sucht eine sinnvolle Aufgabe. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie Ihre Aufgaben.\n- Begründen Sie: Warum machen Sie diese Arbeit gern?\n- Laden Sie Timo ein, einmal mitzukommen.",
+  },
+  "schreiben-b1-1-16": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Ihre Oma ist neunzig geworden, und die ganze Familie hat gefeiert. Ihre Freundin Luise konnte nicht kommen. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie das Fest.\n- Begründen Sie: Welches Geschenk war das schönste und warum?\n- Schlagen Sie Luise vor, Ihre Oma zu besuchen.",
+  },
+  "schreiben-b1-1-17": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben Ihr Handy verloren und eine Woche ohne Telefon gelebt. Ihr Freund Julius hat sich Sorgen gemacht. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie: Wie haben Sie das Handy verloren?\n- Begründen Sie: Was war ohne Handy besonders schwierig und warum?\n- Machen Sie einen Vorschlag für ein Treffen.",
+  },
+  "schreiben-b1-1-18": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben beim dritten Mal die Führerscheinprüfung bestanden. Ihre Freundin Mira hat immer an Sie geglaubt. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Wie war die Prüfung?\n- Begründen Sie: Warum hat es diesmal geklappt?\n- Schlagen Sie eine gemeinsame Fahrt vor.",
+  },
+  "schreiben-b1-1-19": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben mit Ihren Nachbarn einen kleinen Garten angelegt. Ihr Freund Konstantin interessiert sich für Pflanzen. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie den Garten.\n- Begründen Sie: Warum macht Ihnen die Gartenarbeit Spaß?\n- Bitten Sie Konstantin um Rat und laden Sie ihn ein.",
+  },
+  "schreiben-b1-1-20": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie waren zehn Tage im Krankenhaus. Ihre Kollegin und Freundin Annika hat Ihnen Blumen geschickt. Schreiben Sie ihr eine E-Mail.\n- Bedanken Sie sich und beschreiben Sie: Wie geht es Ihnen jetzt?\n- Begründen Sie: Was hat Ihnen im Krankenhaus gutgetan und warum?\n- Machen Sie einen Vorschlag für ein Treffen.",
+  },
+  "schreiben-b1-1-21": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben am Sonntag auf einem Flohmarkt alte Sachen verkauft. Ihre Freundin Sophie wollte auch kommen, hat aber verschlafen. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Was haben Sie verkauft?\n- Begründen Sie: Was war das Lustigste und warum?\n- Schlagen Sie vor, das nächste Mal zusammen zu verkaufen.",
+  },
+  "schreiben-b1-1-22": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie wollten übers Wochenende nach Prag fahren, aber die Reise lief anders als geplant. Schreiben Sie Ihrem Freund Laurenz eine E-Mail.\n- Beschreiben Sie: Was ist unterwegs passiert?\n- Begründen Sie: Warum hat Ihnen die Reise trotzdem gefallen?\n- Schlagen Sie eine gemeinsame Reise vor.",
+  },
+  "schreiben-b1-1-23": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben ein Buch gelesen, das Sie begeistert hat. Ihre Freundin Helene liest auch gern. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Worum geht es in dem Buch?\n- Begründen Sie: Warum hat es Ihnen so gut gefallen?\n- Schlagen Sie vor, das Buch zu tauschen und darüber zu sprechen.",
+  },
+  "schreiben-b1-1-24": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "In die Wohnung neben Ihnen ist eine Familie eingezogen. Ihre frühere Nachbarin Dagmar möchte wissen, wie die Leute sind. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie die neuen Nachbarn.\n- Begründen Sie: Warum verstehen Sie sich gut mit ihnen?\n- Laden Sie Dagmar ein.",
+  },
+  "schreiben-b1-1-25": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie treffen sich seit einem Monat mit einem Sprachpartner. Ihre Freundin Selina hat Ihnen diese Idee gegeben. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Wie laufen die Treffen ab?\n- Begründen Sie: Was hilft Ihnen am meisten und warum?\n- Schlagen Sie ein Treffen zu dritt vor.",
+  },
+  "schreiben-b1-1-26": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie werden in zwei Monaten für Ihre Arbeit nach Hannover ziehen. Ihr bester Freund Leonard weiß es noch nicht. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie Ihre neue Stelle.\n- Begründen Sie: Warum fällt Ihnen der Umzug schwer?\n- Schlagen Sie vor, wie Sie in Kontakt bleiben können.",
+  },
+  "schreiben-b1-1-27": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Seit drei Monaten spielen Sie in einer Volleyballgruppe für Anfänger. Ihr Freund Rainer sitzt den ganzen Tag am Schreibtisch. Schreiben Sie ihm eine E-Mail.\n- Beschreiben Sie das Training.\n- Begründen Sie: Warum tut Ihnen der Sport gut?\n- Laden Sie Rainer zum Training ein.",
+  },
+  "schreiben-b1-1-28": {
+    level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben nach zehn Jahren Ihre alte Schulklasse wiedergesehen. Ihre Schulfreundin Friederike war nicht da. Schreiben Sie ihr eine E-Mail.\n- Beschreiben Sie: Wie war das Treffen?\n- Begründen Sie: Wer hat Sie am meisten überrascht und warum?\n- Machen Sie einen Vorschlag für ein Treffen.",
+  },
   "schreiben-b1-2-01": {
     level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
     task: "Sie haben im Radio eine Diskussion zum Thema „Handyverbot in der Schule“ gehört. Auf der Internetseite der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung zum Thema.\nPatrick, 9:14 Uhr: Ich finde ein Verbot richtig. Die Kinder schauen in jeder Pause nur auf das Display und sprechen nicht mehr miteinander.\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie Gründe und ein Beispiel.",
@@ -538,6 +638,106 @@ export const writingTasks: Record<string, WritingTask> = {
     level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
     task: "Sie haben einen Artikel über die Arbeit zu Hause gelesen. Unter dem Artikel steht dieser Kommentar. Schreiben Sie nun Ihre Meinung zum Thema.\nOliver, 12:05 Uhr: Für mich gibt es nichts Besseres als die Arbeit zu Hause. Ich verstehe nicht, warum noch jemand ins Büro fährt!\n- Schreiben Sie, ob Sie Olivers Meinung teilen.\n- Begründen Sie Ihre Meinung und erzählen Sie von eigenen Erfahrungen.",
   },
+  "schreiben-b1-2-04": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben im Fernsehen eine Diskussion zum Thema „Hausaufgaben abschaffen?“ gesehen. Auf der Internetseite der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung zum Thema.\nMarion, 20:15 Uhr: Hausaufgaben sind sinnlos. Mein Sohn sitzt jeden Nachmittag drei Stunden am Schreibtisch und hat keine Zeit zum Spielen.\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie Gründe und ein Beispiel.",
+  },
+  "schreiben-b1-2-05": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Im Radio wurde über das Thema „Einkaufen am Sonntag“ diskutiert. Im Gästebuch der Sendung hat jemand diese Meinung geschrieben. Schreiben Sie nun Ihre Meinung zum Thema.\nDetlef, 11:30 Uhr: Ich arbeite die ganze Woche bis abends. Warum sind die Geschäfte am Sonntag zu? Das ist doch altmodisch!\n- Schreiben Sie, was Sie über das Thema denken.\n- Begründen Sie Ihre Meinung und vergleichen Sie mit Ihrer Heimat.",
+  },
+  "schreiben-b1-2-06": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "In einem Forum wird über das Thema „Haustiere in der Stadt“ gesprochen. Sie lesen diesen Beitrag. Schreiben Sie nun Ihre Meinung zum Thema.\nIngrid, 8:47 Uhr: Hunde gehören aufs Land! In einer kleinen Stadtwohnung können sie nicht glücklich sein.\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie Gründe und ein Beispiel.",
+  },
+  "schreiben-b1-2-07": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben einen Artikel zum Thema „Freizeitstress bei Kindern“ gelesen. Unter dem Artikel steht dieser Kommentar. Schreiben Sie nun Ihre Meinung zum Thema.\nCarsten, 13:22 Uhr: Meine Tochter hat montags Ballett, dienstags Klavier, donnerstags Tennis und samstags Chinesisch. So wird aus ihr etwas!\n- Schreiben Sie, was Sie über das Thema denken.\n- Begründen Sie Ihre Meinung und machen Sie einen Vorschlag.",
+  },
+  "schreiben-b1-2-08": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Im Radio wurde über das Thema „Bargeld oder Karte?“ diskutiert. Im Gästebuch der Sendung hat jemand diese Meinung geschrieben. Schreiben Sie nun Ihre Meinung zum Thema.\nHartmut, 7:55 Uhr: Bargeld sollte man abschaffen. Mit der Karte geht alles schneller, und niemand kann mir das Portemonnaie leeren.\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie einen Vorteil und einen Nachteil.",
+  },
+  "schreiben-b1-2-09": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben im Fernsehen eine Diskussion zum Thema „Weniger Fleisch essen“ gesehen. Auf der Internetseite der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung zum Thema.\nWolfgang, 19:40 Uhr: Ohne Fleisch werde ich nicht satt. Diese Diskussion geht mir auf die Nerven. Jeder soll essen, was er will!\n- Schreiben Sie, was Sie über das Thema denken.\n- Begründen Sie Ihre Meinung und erzählen Sie von eigenen Erfahrungen.",
+  },
+  "schreiben-b1-2-10": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "In einem Forum wird über das Thema „Jugendliche und Nebenjobs“ gesprochen. Sie lesen diesen Beitrag. Schreiben Sie nun Ihre Meinung zum Thema.\nBeate, 16:05 Uhr: Mein Sohn ist 16 und will im Supermarkt arbeiten. Ich finde, Schüler sollen lernen und nicht Regale füllen.\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie Gründe und ein Beispiel.",
+  },
+  "schreiben-b1-2-11": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben einen Artikel zum Thema „Fernsehen beim Abendessen“ gelesen. Unter dem Artikel steht dieser Kommentar. Schreiben Sie nun Ihre Meinung zum Thema.\nUlrike, 21:10 Uhr: Bei uns läuft beim Essen immer der Fernseher. So streitet sich wenigstens niemand!\n- Schreiben Sie, was Sie über das Thema denken.\n- Nennen Sie Gründe und ein Beispiel.",
+  },
+  "schreiben-b1-2-12": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben im Fernsehen eine Diskussion zum Thema „Fahrradhelm als Pflicht“ gesehen. Auf der Internetseite der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung zum Thema.\nBernd, 18:20 Uhr: Ein Helm sieht dumm aus und macht die Haare kaputt. Eine Pflicht wäre wirklich das Letzte!\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie Gründe und ein Beispiel.",
+  },
+  "schreiben-b1-2-13": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Im Radio wurde über das Thema „Großeltern als Babysitter“ diskutiert. Im Gästebuch der Sendung hat jemand diese Meinung geschrieben. Schreiben Sie nun Ihre Meinung zum Thema.\nGudrun, 10:32 Uhr: Ich bin 66 und liebe meine Enkel. Aber ich will nicht jeden Tag auf sie aufpassen. Ich habe mein Leben lang gearbeitet!\n- Schreiben Sie, was Sie über das Thema denken.\n- Begründen Sie Ihre Meinung und vergleichen Sie mit Ihrer Heimat.",
+  },
+  "schreiben-b1-2-14": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben einen Artikel zum Thema „Urlaub im eigenen Land“ gelesen. Unter dem Artikel steht dieser Kommentar. Schreiben Sie nun Ihre Meinung zum Thema.\nCornelia, 15:48 Uhr: Warum müssen alle nach Thailand fliegen? In Deutschland gibt es auch schöne Seen und Berge.\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie einen Vorteil und einen Nachteil.",
+  },
+  "schreiben-b1-2-15": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "In einem Forum wird über das Thema „Pünktlichkeit“ gesprochen. Sie lesen diesen Beitrag. Schreiben Sie nun Ihre Meinung zum Thema.\nSiegfried, 9:00 Uhr: Wer zu spät kommt, hat keinen Respekt vor anderen Menschen. Fünf Minuten sind schon zu viel!\n- Schreiben Sie, was Sie über das Thema denken.\n- Begründen Sie Ihre Meinung und vergleichen Sie mit Ihrer Heimat.",
+  },
+  "schreiben-b1-2-16": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben im Fernsehen eine Diskussion zum Thema „Taschengeld für Kinder“ gesehen. Auf der Internetseite der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung zum Thema.\nJutta, 17:12 Uhr: Meine Kinder bekommen kein Taschengeld. Wenn sie etwas brauchen, kaufe ich es ihnen. Sie würden doch nur Süßigkeiten holen!\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie Gründe und ein Beispiel.",
+  },
+  "schreiben-b1-2-17": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "In einem Forum wird über das Thema „Rauchen im Park“ gesprochen. Sie lesen diesen Beitrag. Schreiben Sie nun Ihre Meinung zum Thema.\nNorbert, 14:25 Uhr: Jetzt will die Stadt das Rauchen sogar im Park verbieten. Draußen stört es doch keinen Menschen!\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Begründen Sie Ihre Meinung und machen Sie einen Vorschlag.",
+  },
+  "schreiben-b1-2-18": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben einen Artikel zum Thema „Unterricht am Computer“ gelesen. Unter dem Artikel steht dieser Kommentar. Schreiben Sie nun Ihre Meinung zum Thema.\nAnke, 20:58 Uhr: Mein Englischkurs findet nur noch online statt. Perfekt! Ich lerne im Schlafanzug und spare die Fahrt.\n- Schreiben Sie, was Sie über das Thema denken.\n- Nennen Sie einen Vorteil und einen Nachteil.",
+  },
+  "schreiben-b1-2-19": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Im Radio wurde über das Thema „Tiere im Zoo“ diskutiert. Im Gästebuch der Sendung hat jemand diese Meinung geschrieben. Schreiben Sie nun Ihre Meinung zum Thema.\nManuela, 12:40 Uhr: Zoos sind Gefängnisse für Tiere. Man sollte sie alle schließen!\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Nennen Sie Gründe und ein Beispiel.",
+  },
+  "schreiben-b1-2-20": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben einen Artikel zum Thema „Kassen ohne Personal“ gelesen. Unter dem Artikel steht dieser Kommentar. Schreiben Sie nun Ihre Meinung zum Thema.\nDominik, 16:33 Uhr: Endlich kann man im Supermarkt selbst scannen und bezahlen. Kein Warten mehr und keine langweiligen Gespräche!\n- Schreiben Sie, was Sie über das Thema denken.\n- Nennen Sie einen Vorteil und einen Nachteil.",
+  },
+  "schreiben-b1-2-21": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben im Fernsehen eine Diskussion zum Thema „Plastik verbieten“ gesehen. Auf der Internetseite der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung zum Thema.\nTorsten, 22:03 Uhr: Erst die Tüten, dann die Strohhalme. Was wird als Nächstes verboten? Mein kleiner Becher ändert doch nichts an der Welt!\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Begründen Sie Ihre Meinung und erzählen Sie von eigenen Erfahrungen.",
+  },
+  "schreiben-b1-2-22": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Im Radio wurde über das Thema „Alte Menschen am Steuer“ diskutiert. Im Gästebuch der Sendung hat jemand diese Meinung geschrieben. Schreiben Sie nun Ihre Meinung zum Thema.\nYvonne, 8:15 Uhr: Mein Vater ist 84 und fährt noch Auto. Ich habe jedes Mal Angst! Ab 75 sollte jeder einen Test machen müssen.\n- Schreiben Sie, was Sie über das Thema denken.\n- Nennen Sie Gründe und ein Beispiel.",
+  },
+  "schreiben-b1-2-23": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "In einem Forum wird über das Thema „Du oder Sie im Büro?“ gesprochen. Sie lesen diesen Beitrag. Schreiben Sie nun Ihre Meinung zum Thema.\nEckhard, 10:18 Uhr: In unserer neuen Firma duzen sich alle, auch den Chef. Ich finde das respektlos. Ein „Sie“ schafft Ordnung.\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Begründen Sie Ihre Meinung und vergleichen Sie mit Ihrer Heimat.",
+  },
+  "schreiben-b1-2-24": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben einen Artikel zum Thema „Vier Tage arbeiten“ gelesen. Unter dem Artikel steht dieser Kommentar. Schreiben Sie nun Ihre Meinung zum Thema.\nKerstin, 7:20 Uhr: Vier Tage arbeiten und drei Tage frei, bei gleichem Lohn? Davon träume ich! Aber welcher Chef macht da mit?\n- Schreiben Sie, was Sie über das Thema denken.\n- Nennen Sie einen Vorteil und einen Nachteil.",
+  },
+  "schreiben-b1-2-25": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben im Fernsehen eine Diskussion zum Thema „Noten in der Schule“ gesehen. Auf der Internetseite der Sendung finden Sie diese Meinung. Schreiben Sie nun Ihre Meinung zum Thema.\nHeike, 19:25 Uhr: Kinder brauchen Noten. Ohne Noten strengt sich doch niemand an! Das Leben ist auch nicht immer nett.\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Begründen Sie Ihre Meinung und erzählen Sie von eigenen Erfahrungen.",
+  },
+  "schreiben-b1-2-26": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "In einem Forum wird über das Thema „Nachrichten lesen“ gesprochen. Sie lesen diesen Beitrag. Schreiben Sie nun Ihre Meinung zum Thema.\nVolker, 6:50 Uhr: Ich lese keine Nachrichten mehr. Es ist sowieso alles schlecht, und seitdem schlafe ich wunderbar.\n- Schreiben Sie, was Sie über das Thema denken.\n- Begründen Sie Ihre Meinung und erzählen Sie von eigenen Erfahrungen.",
+  },
+  "schreiben-b1-2-27": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Sie haben einen Artikel zum Thema „Alt und Jung unter einem Dach“ gelesen. Unter dem Artikel steht dieser Kommentar. Schreiben Sie nun Ihre Meinung zum Thema.\nRoswitha, 11:11 Uhr: Seit März wohnt eine Studentin bei mir. Sie zahlt keine Miete, dafür kauft sie ein und hilft mir im Garten. Wunderbar!\n- Schreiben Sie, was Sie über das Thema denken.\n- Nennen Sie einen Vorteil und einen Nachteil.",
+  },
+  "schreiben-b1-2-28": {
+    level: "B1", part: 2, minWords: 80, maxWords: 80, requiredWords: 40,
+    task: "Im Radio wurde über das Thema „Feuerwerk an Silvester“ diskutiert. Im Gästebuch der Sendung hat jemand diese Meinung geschrieben. Schreiben Sie nun Ihre Meinung zum Thema.\nJochen, 23:59 Uhr: Kein Feuerwerk an Silvester? Dann können wir auch gleich ins Bett gehen. Einmal im Jahr darf es doch laut sein!\n- Schreiben Sie, ob Sie die Meinung richtig finden.\n- Begründen Sie Ihre Meinung und machen Sie einen Vorschlag.",
+  },
   "schreiben-b1-3-01": {
     level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
     task: "Die Lehrerin Ihrer Tochter, Frau Hoffmann, hat Sie am Dienstag zu einem Gespräch eingeladen. Sie können nicht kommen. Schreiben Sie Frau Hoffmann eine E-Mail.\n- Entschuldigen Sie sich höflich.\n- Erklären Sie, warum Sie nicht kommen können.\n- Bitten Sie um einen anderen Termin.",
@@ -549,6 +749,106 @@ export const writingTasks: Record<string, WritingTask> = {
   "schreiben-b1-3-03": {
     level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
     task: "Ihr Trainer im Sportverein, Herr Schulte, sucht Helfer für ein Turnier am Samstag. Sie möchten helfen, haben aber nur am Vormittag Zeit. Schreiben Sie ihm eine E-Mail.\n- Schreiben Sie, dass Sie gern helfen.\n- Erklären Sie, warum Sie nur am Vormittag können.\n- Fragen Sie nach Ihrer Aufgabe.",
+  },
+  "schreiben-b1-3-04": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Der Bus fährt nur einmal pro Stunde. Deshalb werden Sie ab nächster Woche immer zehn Minuten zu spät zum Deutschkurs kommen. Schreiben Sie Ihrer Kursleiterin, Frau Albrecht.\n- Entschuldigen Sie sich höflich.\n- Erklären Sie den Grund.\n- Fragen Sie, ob das ein Problem ist.",
+  },
+  "schreiben-b1-3-05": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben am Mittwoch einen Termin beim Zahnarzt, Herrn Doktor Pfeiffer. Sie sind krank und können nicht kommen. Schreiben Sie an die Praxis.\n- Sagen Sie den Termin ab.\n- Erklären Sie den Grund.\n- Bitten Sie um einen anderen Termin.",
+  },
+  "schreiben-b1-3-06": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Ihre Chefin, Frau Lindemann, hat alle Mitarbeiter mit Partnern zur Betriebsfeier eingeladen. Sie kommen gern, aber Ihr Partner kann nicht. Schreiben Sie Frau Lindemann.\n- Bedanken Sie sich.\n- Erklären Sie, warum Sie allein kommen.\n- Fragen Sie, was Sie mitbringen können.",
+  },
+  "schreiben-b1-3-07": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "In Ihrer Wohnung ist seit dem Wochenende die Heizung kaputt. Schreiben Sie Ihrem Vermieter, Herrn Schuster.\n- Beschreiben Sie das Problem.\n- Bitten Sie um eine schnelle Reparatur.\n- Schreiben Sie, wann Sie zu Hause sind.",
+  },
+  "schreiben-b1-3-08": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Ihr Bruder heiratet im August in Ihrer Heimat. Sie brauchen dafür zwei Wochen Urlaub. Schreiben Sie an die Leiterin der Personalabteilung, Frau Sommer.\n- Bitten Sie höflich um Urlaub.\n- Erklären Sie den Grund.\n- Schreiben Sie, wer Ihre Arbeit übernimmt.",
+  },
+  "schreiben-b1-3-09": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben von Ihrem Fitnessstudio eine Rechnung über 90 Euro bekommen, aber Ihr Vertrag kostet nur 30 Euro. Schreiben Sie dem Leiter, Herrn Kaiser.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie den Fehler.\n- Bitten Sie um eine neue Rechnung.",
+  },
+  "schreiben-b1-3-10": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben vergessen, zwei Bücher in die Bibliothek zurückzubringen, und sind jetzt verreist. Schreiben Sie der Bibliothekarin, Frau Ziegler.\n- Entschuldigen Sie sich höflich.\n- Erklären Sie die Situation.\n- Fragen Sie, was Sie bezahlen müssen.",
+  },
+  "schreiben-b1-3-11": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Ihr Schreibtisch steht direkt neben dem Drucker. Es ist laut, und Sie können sich nicht konzentrieren. Schreiben Sie Ihrem Abteilungsleiter, Herrn Reuter.\n- Erklären Sie die Situation.\n- Machen Sie einen Vorschlag.\n- Bitten Sie um ein kurzes Gespräch.",
+  },
+  "schreiben-b1-3-12": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Ihr Sohn Adam ist krank und kann heute nicht in die Schule gehen. Schreiben Sie seinem Lehrer, Herrn Winkler.\n- Entschuldigen Sie Ihr Kind.\n- Schreiben Sie, wie lange es fehlt.\n- Fragen Sie nach den Hausaufgaben.",
+  },
+  "schreiben-b1-3-13": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben gestern Ihre Jacke im Restaurant „Linde“ vergessen. Schreiben Sie der Chefin des Restaurants, Frau Moser.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie die Jacke.\n- Schreiben Sie, wann Sie sie abholen können.",
+  },
+  "schreiben-b1-3-14": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Ihr Deutschkurs ist zu leicht für Sie. Sie möchten in einen höheren Kurs wechseln. Schreiben Sie dem Leiter der Sprachschule, Herrn Engel.\n- Schreiben Sie, was Sie möchten.\n- Erklären Sie den Grund.\n- Fragen Sie, ob Sie einen Test machen müssen.",
+  },
+  "schreiben-b1-3-15": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Ihr älterer Nachbar, Herr Brückner, hat während Ihres Urlaubs Ihre Blumen gegossen. Schreiben Sie ihm.\n- Bedanken Sie sich.\n- Schreiben Sie kurz, wie der Urlaub war.\n- Laden Sie ihn ein.",
+  },
+  "schreiben-b1-3-16": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben im Internet eine Anzeige für eine Dreizimmerwohnung gesehen. Schreiben Sie der Maklerin, Frau Stein.\n- Erklären Sie, warum Sie schreiben.\n- Stellen Sie zwei Fragen zur Wohnung.\n- Bitten Sie um einen Besichtigungstermin.",
+  },
+  "schreiben-b1-3-17": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Ihre Nachbarin, Frau Jansen, sucht jemanden, der ihren Hund zweimal pro Woche ausführt. Sie interessieren sich dafür. Schreiben Sie ihr.\n- Erklären Sie, warum Sie schreiben.\n- Schreiben Sie von Ihrer Erfahrung mit Hunden.\n- Schlagen Sie einen Termin vor.",
+  },
+  "schreiben-b1-3-18": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie ziehen am 1. Oktober um. Informieren Sie Ihre Versicherung. Schreiben Sie an Ihren Berater, Herrn Thiele.\n- Erklären Sie, warum Sie schreiben.\n- Nennen Sie Ihre neue Adresse.\n- Fragen Sie, ob sich der Preis ändert.",
+  },
+  "schreiben-b1-3-19": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben im Bus einen Schlüsselbund mit dem Namen „Dr. Heller“ gefunden. Sie kennen die Praxis. Schreiben Sie Frau Doktor Heller.\n- Schreiben Sie, was Sie gefunden haben.\n- Schreiben Sie, wo und wann das war.\n- Schlagen Sie vor, wie sie die Schlüssel zurückbekommt.",
+  },
+  "schreiben-b1-3-20": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie sollen am Montag im Deutschkurs ein Referat halten, sind aber noch nicht fertig. Schreiben Sie Ihrem Lehrer, Herrn Dietrich.\n- Entschuldigen Sie sich höflich.\n- Erklären Sie den Grund.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b1-3-21": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie möchten ein zweiwöchiges Praktikum in einer Tierarztpraxis machen. Schreiben Sie der Tierärztin, Frau Doktor Brehm.\n- Stellen Sie sich kurz vor.\n- Erklären Sie Ihr Interesse.\n- Fragen Sie, wann das Praktikum möglich ist.",
+  },
+  "schreiben-b1-3-22": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben am Samstag eine Sprachprüfung, aber Sie haben noch keine Informationen zum Ort bekommen. Schreiben Sie der Mitarbeiterin des Prüfungszentrums, Frau Noack.\n- Erklären Sie die Situation.\n- Fragen Sie nach Ort und Uhrzeit.\n- Bitten Sie um eine schnelle Antwort.",
+  },
+  "schreiben-b1-3-23": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben für nächste Woche ein Hotelzimmer gebucht. Sie schlafen schlecht und brauchen ein ruhiges Zimmer. Schreiben Sie dem Hotelchef, Herrn Aigner.\n- Erklären Sie die Situation.\n- Bitten Sie um ein ruhiges Zimmer.\n- Fragen Sie nach dem Frühstück.",
+  },
+  "schreiben-b1-3-24": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie möchten Ihre Mitgliedschaft im Sportverein beenden, weil Sie in eine andere Stadt ziehen. Schreiben Sie dem Vorsitzenden, Herrn Petri.\n- Kündigen Sie die Mitgliedschaft.\n- Erklären Sie den Grund.\n- Bedanken Sie sich.",
+  },
+  "schreiben-b1-3-25": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie spielen Klavier. Ihre Nachbarin, Frau Seidel, hat sich über den Lärm am Abend beschwert. Schreiben Sie ihr.\n- Entschuldigen Sie sich höflich.\n- Erklären Sie, warum Sie abends spielen.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b1-3-26": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie sind neu in der Stadt und möchten bei einer Bank ein Konto eröffnen. Schreiben Sie dem Bankberater, Herrn Lorentz.\n- Schreiben Sie, was Sie möchten.\n- Fragen Sie, welche Papiere Sie brauchen.\n- Bitten Sie um einen Termin.",
+  },
+  "schreiben-b1-3-27": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Die Schule Ihrer Kinder feiert ein Fest. Die Direktorin, Frau Vogel, bittet die Eltern um Hilfe. Schreiben Sie ihr.\n- Schreiben Sie, wobei Sie helfen können.\n- Erklären Sie, wann Sie keine Zeit haben.\n- Stellen Sie eine Frage zum Fest.",
+  },
+  "schreiben-b1-3-28": {
+    level: "B1", part: 3, minWords: 40, maxWords: 40, requiredWords: 20,
+    task: "Sie haben in einer Buchhandlung ein Wörterbuch bestellt. Es ist nach drei Wochen noch nicht da. Schreiben Sie dem Buchhändler, Herrn Ritter.\n- Erklären Sie die Situation.\n- Erklären Sie, warum Sie das Buch brauchen.\n- Bitten Sie um eine schnelle Antwort.",
   },
   "schreiben-b2-1-01": {
     level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,

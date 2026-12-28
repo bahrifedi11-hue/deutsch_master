@@ -1,0 +1,1102 @@
+{
+  "schreiben-b1-3-04/title": {
+    "text": "Late for class",
+    "source": "064caa69"
+  },
+  "schreiben-b1-3-04/situation": {
+    "text": "The bus only runs once an hour, so from next week you will always be ten minutes late for your German class. Write to your teacher, Ms [[Albrecht]].",
+    "source": "9d63468a"
+  },
+  "schreiben-b1-3-04/points/0/translation": {
+    "text": "Apologise politely.",
+    "source": "275a28f0"
+  },
+  "schreiben-b1-3-04/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b1-3-04/points/2/translation": {
+    "text": "Ask whether this is a problem.",
+    "source": "9665b13e"
+  },
+  "schreiben-b1-3-04/modelTranslation": {
+    "text": "Dear Ms Albrecht, from Monday I will unfortunately always be about ten minutes late for class. I am very sorry about that. My bus only runs once an hour and I work until 5 p.m. Is that all right with you? Kind regards, Hatem Jaziri",
+    "source": "6a08acbd"
+  },
+  "schreiben-b1-3-04/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-b1-3-04/choices/0/explanation": {
+    "text": "In a formal message we use [[Sie]] and ask with [[Können Sie …?]] or [[Ich möchte …]]: [[Ich bitte um Entschuldigung]].",
+    "source": "26e76586"
+  },
+  "schreiben-b1-3-04/gaps/0/explanation": {
+    "text": "[[leider]] expresses regret, and the verb follows: [[leider kann ich nicht kommen]].",
+    "source": "b6489647"
+  },
+  "schreiben-b1-3-04/gaps/1/explanation": {
+    "text": "[[wegen]] gives the cause, [[trotz]] the opposite of what is expected: [[wegen des Streiks]].",
+    "source": "222dad29"
+  },
+  "schreiben-b1-3-04/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Könnten Sie … schicken?]].",
+    "source": "18dae0ad"
+  },
+  "schreiben-b1-3-05/title": {
+    "text": "Cancelling the dentist",
+    "source": "a95fe2e7"
+  },
+  "schreiben-b1-3-05/situation": {
+    "text": "You have a dentist’s appointment on Wednesday with Dr [[Pfeiffer]]. You are ill and can’t come. Write to the practice.",
+    "source": "49036c57"
+  },
+  "schreiben-b1-3-05/points/0/translation": {
+    "text": "Cancel the appointment.",
+    "source": "8d3e21ff"
+  },
+  "schreiben-b1-3-05/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b1-3-05/points/2/translation": {
+    "text": "Ask for another appointment.",
+    "source": "71452653"
+  },
+  "schreiben-b1-3-05/modelTranslation": {
+    "text": "Dear Dr Pfeiffer, unfortunately I have to cancel my appointment on Wednesday at 9 a.m. I have had a high temperature since yesterday and have to stay in bed. Would it be possible to come next week? Afternoons suit me best. Thank you very much for your understanding. Kind regards, Olfa Trabelsi",
+    "source": "0304d562"
+  },
+  "schreiben-b1-3-05/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-05/choices/0/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[Es ist möglich, morgen zu kommen]].",
+    "source": "ce5776a4"
+  },
+  "schreiben-b1-3-05/gaps/0/explanation": {
+    "text": "Only this word fits the meaning and the article: [[starke Halsschmerzen]].",
+    "source": "40a331f8"
+  },
+  "schreiben-b1-3-05/gaps/1/explanation": {
+    "text": "This noun is used with one particular verb: [[einen Termin vereinbaren]].",
+    "source": "86fb2911"
+  },
+  "schreiben-b1-3-05/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Könnten Sie mich zurückrufen?]].",
+    "source": "a8f77854"
+  },
+  "schreiben-b1-3-06/title": {
+    "text": "Invitation to the staff party",
+    "source": "59d54f7b"
+  },
+  "schreiben-b1-3-06/situation": {
+    "text": "Your boss, Ms [[Lindemann]], has invited all staff and their partners to the company party. You are happy to come, but your partner can’t. Write to Ms [[Lindemann]].",
+    "source": "4d1fff8b"
+  },
+  "schreiben-b1-3-06/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-b1-3-06/points/1/translation": {
+    "text": "Explain why you are coming alone.",
+    "source": "9ec7f1e4"
+  },
+  "schreiben-b1-3-06/points/2/translation": {
+    "text": "Ask what you can bring.",
+    "source": "e3fae2eb"
+  },
+  "schreiben-b1-3-06/modelTranslation": {
+    "text": "Dear Ms Lindemann, many thanks for the invitation to the staff party. I would love to come! Unfortunately my husband can’t come with me because he has to work that evening. May I bring something to eat, a salad for example? Kind regards, Nadia Ferjani",
+    "source": "40d19e99"
+  },
+  "schreiben-b1-3-06/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-b1-3-06/choices/0/explanation": {
+    "text": "In a formal message we use [[Sie]] and ask with [[Können Sie …?]] or [[Ich möchte …]]: [[Ihre Einladung]].",
+    "source": "482c3d21"
+  },
+  "schreiben-b1-3-06/gaps/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[danken für]].",
+    "source": "baaeb2bb"
+  },
+  "schreiben-b1-3-06/gaps/1/explanation": {
+    "text": "After [[weil]] the conjugated verb goes to the end: [[weil ich in Wien bin]].",
+    "source": "f2b58edb"
+  },
+  "schreiben-b1-3-06/gaps/2/explanation": {
+    "text": "The verb form that matches the subject: [[ich wünsche Ihnen]].",
+    "source": "f04d85f4"
+  },
+  "schreiben-b1-3-07/title": {
+    "text": "Repairing the heating",
+    "source": "09a207bf"
+  },
+  "schreiben-b1-3-07/situation": {
+    "text": "The heating in your flat has been broken since the weekend. Write to your landlord, Mr [[Schuster]].",
+    "source": "7fe7f435"
+  },
+  "schreiben-b1-3-07/points/0/translation": {
+    "text": "Describe the problem.",
+    "source": "5280bcc2"
+  },
+  "schreiben-b1-3-07/points/1/translation": {
+    "text": "Ask for a quick repair.",
+    "source": "18d07ed6"
+  },
+  "schreiben-b1-3-07/points/2/translation": {
+    "text": "Write when you are at home.",
+    "source": "3fec5204"
+  },
+  "schreiben-b1-3-07/modelTranslation": {
+    "text": "Dear Mr Schuster, the heating in my flat hasn’t worked since Saturday. It is only 14 degrees in the bedroom. Could you please send a repairman as soon as possible? I am at home every day from 4 p.m. Many thanks in advance! Kind regards, Ridha Mabrouk",
+    "source": "aa445b28"
+  },
+  "schreiben-b1-3-07/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-07/choices/0/explanation": {
+    "text": "[[lassen]] + infinitive without [[zu]]: someone else does the work: [[Ich lasse die Heizung reparieren]].",
+    "source": "bbe961dc"
+  },
+  "schreiben-b1-3-07/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[Wasser tropft]].",
+    "source": "2b8e5f1b"
+  },
+  "schreiben-b1-3-07/gaps/1/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[habe … gestellt]].",
+    "source": "28aa5016"
+  },
+  "schreiben-b1-3-07/gaps/2/explanation": {
+    "text": "Purpose with a different subject: [[damit]], conjugated verb at the end: [[damit der Schaden nicht größer wird]].",
+    "source": "2ae2a67c"
+  },
+  "schreiben-b1-3-08/title": {
+    "text": "Requesting time off",
+    "source": "e9a0cb50"
+  },
+  "schreiben-b1-3-08/situation": {
+    "text": "Your brother is getting married in your home country in August. You need two weeks off for this. Write to the head of HR, Ms [[Sommer]].",
+    "source": "d451c11b"
+  },
+  "schreiben-b1-3-08/points/0/translation": {
+    "text": "Ask politely for time off.",
+    "source": "66623c25"
+  },
+  "schreiben-b1-3-08/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b1-3-08/points/2/translation": {
+    "text": "Write who will do your work.",
+    "source": "f1d1d6b4"
+  },
+  "schreiben-b1-3-08/modelTranslation": {
+    "text": "Dear Ms Sommer, I would like to ask you for two weeks’ leave, from 4 to 15 August. My brother is getting married and the celebration is in Morocco. My colleague Ms Yilmaz is willing to take over my duties during this time. Kind regards, Younes Alaoui",
+    "source": "9be938e7"
+  },
+  "schreiben-b1-3-08/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-08/choices/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[jemanden um etwas bitten]].",
+    "source": "9bb30129"
+  },
+  "schreiben-b1-3-08/gaps/0/explanation": {
+    "text": "The comparative: adjective + [[-er]], then [[als]]: [[zwei Stunden früher]].",
+    "source": "e86b23a0"
+  },
+  "schreiben-b1-3-08/gaps/1/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[sie tritt auf]].",
+    "source": "c9eb75a8"
+  },
+  "schreiben-b1-3-08/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich würde länger arbeiten]].",
+    "source": "d34347be"
+  },
+  "schreiben-b1-3-09/title": {
+    "text": "A wrong bill",
+    "source": "d0412470"
+  },
+  "schreiben-b1-3-09/situation": {
+    "text": "You have received a bill for 90 euros from your gym, but your contract only costs 30 euros. Write to the manager, Mr [[Kaiser]].",
+    "source": "d8e9c655"
+  },
+  "schreiben-b1-3-09/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-b1-3-09/points/1/translation": {
+    "text": "Describe the mistake.",
+    "source": "672179b4"
+  },
+  "schreiben-b1-3-09/points/2/translation": {
+    "text": "Ask for a new bill.",
+    "source": "8546a5ba"
+  },
+  "schreiben-b1-3-09/modelTranslation": {
+    "text": "Dear Mr Kaiser, yesterday I received your bill for the month of May. Unfortunately it is not correct. It says 90 euros, but my contract only costs 30 euros a month. Could you please check this and send me a new bill? Kind regards, Leila Mansour",
+    "source": "53c70117"
+  },
+  "schreiben-b1-3-09/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-b1-3-09/choices/0/explanation": {
+    "text": "In a formal message we use [[Sie]] and ask with [[Können Sie …?]] or [[Ich möchte …]]: [[In der Rechnung ist leider ein Fehler]].",
+    "source": "3b173d13"
+  },
+  "schreiben-b1-3-09/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[habe … überwiesen]].",
+    "source": "c95c71e5"
+  },
+  "schreiben-b1-3-09/gaps/1/explanation": {
+    "text": "The feminine article does not change in the [[Akkusativ]]: [[noch eine Rechnung]].",
+    "source": "68fbbf92"
+  },
+  "schreiben-b1-3-09/gaps/2/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[ob das Geld angekommen ist]].",
+    "source": "96380f3b"
+  },
+  "schreiben-b1-3-10/title": {
+    "text": "Books returned late",
+    "source": "82574139"
+  },
+  "schreiben-b1-3-10/situation": {
+    "text": "You forgot to return two books to the library and are now away. Write to the librarian, Ms [[Ziegler]].",
+    "source": "b933ac58"
+  },
+  "schreiben-b1-3-10/points/0/translation": {
+    "text": "Apologise politely.",
+    "source": "275a28f0"
+  },
+  "schreiben-b1-3-10/points/1/translation": {
+    "text": "Explain the situation.",
+    "source": "c06a800e"
+  },
+  "schreiben-b1-3-10/points/2/translation": {
+    "text": "Ask what you have to pay.",
+    "source": "32137ecc"
+  },
+  "schreiben-b1-3-10/modelTranslation": {
+    "text": "Dear Ms Ziegler, unfortunately I forgot to return two books. Please excuse me! At the moment I am at my parents’ in Algiers and won’t be back until 20 March. I will bring the books straight after that. How much do I have to pay? Kind regards, Amine Bensaid",
+    "source": "b67697e8"
+  },
+  "schreiben-b1-3-10/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-10/choices/0/explanation": {
+    "text": "With a separable verb, [[zu]] goes between the two parts: [[anzurufen]].",
+    "source": "b560c621"
+  },
+  "schreiben-b1-3-10/gaps/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[ein Buch, das ausgeliehen ist]].",
+    "source": "49ff7df2"
+  },
+  "schreiben-b1-3-10/gaps/1/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[es zu reservieren]].",
+    "source": "b0b48e86"
+  },
+  "schreiben-b1-3-10/gaps/2/explanation": {
+    "text": "[[als]] is for a single moment in the past, [[wenn]] for repeated or future events: [[wenn es wieder da ist]].",
+    "source": "0a9832bc"
+  },
+  "schreiben-b1-3-11/title": {
+    "text": "A new place in the office",
+    "source": "d088765b"
+  },
+  "schreiben-b1-3-11/situation": {
+    "text": "Your desk is right next to the printer. It is noisy and you can’t concentrate. Write to your head of department, Mr [[Reuter]].",
+    "source": "6b9c32f2"
+  },
+  "schreiben-b1-3-11/points/0/translation": {
+    "text": "Explain the situation.",
+    "source": "c06a800e"
+  },
+  "schreiben-b1-3-11/points/1/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b1-3-11/points/2/translation": {
+    "text": "Ask for a short talk.",
+    "source": "d8cd3be5"
+  },
+  "schreiben-b1-3-11/modelTranslation": {
+    "text": "Dear Mr Reuter, my desk is right next to the printer. Because it is very noisy there, I find it hard to concentrate. There has been a free place in room 12 since last week. Could I move there? Perhaps you have five minutes for me tomorrow? Kind regards, Dorra Hamza",
+    "source": "85b39dfa"
+  },
+  "schreiben-b1-3-11/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-b1-3-11/choices/0/explanation": {
+    "text": "A polite request uses [[könnte / würde / hätte]]: [[Hätten Sie …?]].",
+    "source": "d44cbd6a"
+  },
+  "schreiben-b1-3-11/gaps/0/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[es ist heiß]].",
+    "source": "8c102da0"
+  },
+  "schreiben-b1-3-11/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Könnten wir … anfangen?]].",
+    "source": "f9d208cc"
+  },
+  "schreiben-b1-3-11/gaps/2/explanation": {
+    "text": "For things we use [[da(r)-]] + preposition: [[ich bin dafür]].",
+    "source": "b6759582"
+  },
+  "schreiben-b1-3-12/title": {
+    "text": "The child is staying at home",
+    "source": "2c57e2b9"
+  },
+  "schreiben-b1-3-12/situation": {
+    "text": "Your son [[Adam]] is ill and can’t go to school today. Write to his teacher, Mr [[Winkler]].",
+    "source": "1e09adfd"
+  },
+  "schreiben-b1-3-12/points/0/translation": {
+    "text": "Excuse your child.",
+    "source": "aa22f25a"
+  },
+  "schreiben-b1-3-12/points/1/translation": {
+    "text": "Write how long he will be away.",
+    "source": "b105dccf"
+  },
+  "schreiben-b1-3-12/points/2/translation": {
+    "text": "Ask about the homework.",
+    "source": "5c2e3736"
+  },
+  "schreiben-b1-3-12/modelTranslation": {
+    "text": "Dear Mr Winkler, my son Adam from class 4b unfortunately can’t come to school today. He has stomach ache and, according to the doctor, has to stay at home until Thursday. Could you please give his friend Luca the homework for him? Many thanks! Kind regards, Houda Ziani",
+    "source": "602e722f"
+  },
+  "schreiben-b1-3-12/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-12/choices/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Er muss … bleiben]].",
+    "source": "0a252952"
+  },
+  "schreiben-b1-3-12/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[möchte … teilnehmen]].",
+    "source": "f7fa44f1"
+  },
+  "schreiben-b1-3-12/gaps/1/explanation": {
+    "text": "After [[weil]] the conjugated verb goes to the end: [[weil sie allergisch ist]].",
+    "source": "6a238967"
+  },
+  "schreiben-b1-3-12/gaps/2/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[sich wenden an + Akkusativ]].",
+    "source": "f2ce2736"
+  },
+  "schreiben-b1-3-13/title": {
+    "text": "A forgotten jacket",
+    "source": "c2577149"
+  },
+  "schreiben-b1-3-13/situation": {
+    "text": "You left your jacket at the restaurant [[Linde]] yesterday. Write to the owner of the restaurant, Ms [[Moser]].",
+    "source": "cced1f28"
+  },
+  "schreiben-b1-3-13/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-b1-3-13/points/1/translation": {
+    "text": "Describe the jacket.",
+    "source": "ecba225b"
+  },
+  "schreiben-b1-3-13/points/2/translation": {
+    "text": "Write when you can pick it up.",
+    "source": "aa264514"
+  },
+  "schreiben-b1-3-13/modelTranslation": {
+    "text": "Dear Ms Moser, I left my jacket at your restaurant yesterday evening. It is dark blue and has a red hood. It is probably still hanging next to the door. I could pick it up on Friday from 6 p.m. Many thanks for your trouble! Kind regards, Aymen Khalil",
+    "source": "bf324ef9"
+  },
+  "schreiben-b1-3-13/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-13/choices/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[die Tasche, die ich suche]].",
+    "source": "180b7d26"
+  },
+  "schreiben-b1-3-13/gaps/0/explanation": {
+    "text": "In the masculine, the article ends in [[-en]] in the [[Akkusativ]]: [[meinen Regenschirm]].",
+    "source": "abf19616"
+  },
+  "schreiben-b1-3-13/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[ein Griff aus Holz]].",
+    "source": "2a525cb5"
+  },
+  "schreiben-b1-3-13/gaps/2/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[ist abgegeben worden]].",
+    "source": "f54b3aef"
+  },
+  "schreiben-b1-3-14/title": {
+    "text": "Changing courses",
+    "source": "aaab2c3e"
+  },
+  "schreiben-b1-3-14/situation": {
+    "text": "Your German course is too easy for you. You would like to move to a higher course. Write to the head of the language school, Mr [[Engel]].",
+    "source": "4701b8ae"
+  },
+  "schreiben-b1-3-14/points/0/translation": {
+    "text": "Write what you would like.",
+    "source": "95bdc5bf"
+  },
+  "schreiben-b1-3-14/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b1-3-14/points/2/translation": {
+    "text": "Ask whether you have to take a test.",
+    "source": "b42e1e83"
+  },
+  "schreiben-b1-3-14/modelTranslation": {
+    "text": "Dear Mr Engel, I am currently attending Ms Kern’s A2 course and would like to move to a B1 course. The teacher is wonderful, but I already know almost all the topics. Do I have to take a test first? I would be free every morning. Kind regards, Sana Omrani",
+    "source": "778ea227"
+  },
+  "schreiben-b1-3-14/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-14/choices/0/explanation": {
+    "text": "The comparative: adjective + [[-er]], then [[als]]: [[leichter, als ich dachte]].",
+    "source": "9ceeac4b"
+  },
+  "schreiben-b1-3-14/gaps/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[sich interessieren für]].",
+    "source": "1c03a979"
+  },
+  "schreiben-b1-3-14/gaps/1/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[wie viel er kostet]].",
+    "source": "c0578850"
+  },
+  "schreiben-b1-3-14/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Könnten Sie mir … geben?]].",
+    "source": "54b2a110"
+  },
+  "schreiben-b1-3-15/title": {
+    "text": "Thanking a neighbour",
+    "source": "5b44eef4"
+  },
+  "schreiben-b1-3-15/situation": {
+    "text": "Your elderly neighbour, Mr [[Brückner]], watered your flowers during your holiday. Write to him.",
+    "source": "3a982066"
+  },
+  "schreiben-b1-3-15/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-b1-3-15/points/1/translation": {
+    "text": "Write briefly what the holiday was like.",
+    "source": "9c197bba"
+  },
+  "schreiben-b1-3-15/points/2/translation": {
+    "text": "Invite him.",
+    "source": "d9ce45d4"
+  },
+  "schreiben-b1-3-15/modelTranslation": {
+    "text": "Dear Mr Brückner, many thanks for looking after my flowers! They look more beautiful than before. Our holiday by the sea was very relaxing. As a small thank-you I would like to invite you for coffee and cake on Sunday at 3 p.m. Kind regards, Wafa Jebali",
+    "source": "8a39c304"
+  },
+  "schreiben-b1-3-15/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-15/choices/0/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[Ich danke Ihnen]].",
+    "source": "f4ef45c3"
+  },
+  "schreiben-b1-3-15/gaps/0/explanation": {
+    "text": "[[wegen]], [[trotz]] and [[während]] are followed by the [[Genitiv]]: [[während meines Umzugs]].",
+    "source": "391e212d"
+  },
+  "schreiben-b1-3-15/gaps/1/explanation": {
+    "text": "The formal imperative: infinitive + [[Sie]]: [[Seien Sie …]].",
+    "source": "142f86aa"
+  },
+  "schreiben-b1-3-15/gaps/2/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich lade Sie ein]].",
+    "source": "bd89facf"
+  },
+  "schreiben-b1-3-16/title": {
+    "text": "Questions about a flat",
+    "source": "b653b417"
+  },
+  "schreiben-b1-3-16/situation": {
+    "text": "You have seen an advert online for a three-room flat. Write to the estate agent, Ms [[Stein]].",
+    "source": "8cc3b5db"
+  },
+  "schreiben-b1-3-16/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-b1-3-16/points/1/translation": {
+    "text": "Ask two questions about the flat.",
+    "source": "8f16b5d2"
+  },
+  "schreiben-b1-3-16/points/2/translation": {
+    "text": "Ask for a viewing appointment.",
+    "source": "e55a1c0d"
+  },
+  "schreiben-b1-3-16/modelTranslation": {
+    "text": "Dear Ms Stein, I liked your advert for the three-room flat in Rosenstraße. I have two more questions: are the additional costs included in the price, and is a dog allowed? I would like to view the flat this week. When would suit you? Kind regards, Skander Toumi",
+    "source": "e130affd"
+  },
+  "schreiben-b1-3-16/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-16/choices/0/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[wann die Wohnung frei wird]].",
+    "source": "45ba540a"
+  },
+  "schreiben-b1-3-16/gaps/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[die Wohnung, die Sie gezeigt haben]].",
+    "source": "ce7170e6"
+  },
+  "schreiben-b1-3-16/gaps/1/explanation": {
+    "text": "[[zu]] before the adjective means too: [[zu klein]].",
+    "source": "2cbc4d9d"
+  },
+  "schreiben-b1-3-16/gaps/2/explanation": {
+    "text": "With more than one we use the plural: [[andere Angebote]].",
+    "source": "20ae909f"
+  },
+  "schreiben-b1-3-17/title": {
+    "text": "Walking a dog",
+    "source": "9d1f9e66"
+  },
+  "schreiben-b1-3-17/situation": {
+    "text": "Your neighbour, Ms [[Jansen]], is looking for someone to walk her dog twice a week. You are interested. Write to her.",
+    "source": "cfa3a68c"
+  },
+  "schreiben-b1-3-17/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-b1-3-17/points/1/translation": {
+    "text": "Write about your experience with dogs.",
+    "source": "f0d26860"
+  },
+  "schreiben-b1-3-17/points/2/translation": {
+    "text": "Suggest a time to meet.",
+    "source": "7399af27"
+  },
+  "schreiben-b1-3-17/modelTranslation": {
+    "text": "Dear Ms Jansen, I read your note on the stairs and would like to take your dog for walks. As a child I had two dogs myself, so I am not afraid. May I come by on Saturday morning so that we can get to know each other? Kind regards, Marwa Tlili",
+    "source": "c11e17ad"
+  },
+  "schreiben-b1-3-17/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-17/choices/0/explanation": {
+    "text": "[[als]] is for a single moment in the past, [[wenn]] for repeated or future events: [[als ich klein war]].",
+    "source": "e5cb14e8"
+  },
+  "schreiben-b1-3-17/gaps/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[jemanden, der hilft]].",
+    "source": "91249800"
+  },
+  "schreiben-b1-3-17/gaps/1/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[sich freuen auf]].",
+    "source": "0af1e13f"
+  },
+  "schreiben-b1-3-17/gaps/2/explanation": {
+    "text": "Only this word fits the meaning and the article: [[ich hätte Zeit]].",
+    "source": "dcb9db27"
+  },
+  "schreiben-b1-3-18/title": {
+    "text": "Moving: new address",
+    "source": "5727d7ce"
+  },
+  "schreiben-b1-3-18/situation": {
+    "text": "You are moving on 1 October. Inform your insurance company. Write to your adviser, Mr [[Thiele]].",
+    "source": "afad2d13"
+  },
+  "schreiben-b1-3-18/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-b1-3-18/points/1/translation": {
+    "text": "Give your new address.",
+    "source": "734209a1"
+  },
+  "schreiben-b1-3-18/points/2/translation": {
+    "text": "Ask whether the price will change.",
+    "source": "8f26a972"
+  },
+  "schreiben-b1-3-18/modelTranslation": {
+    "text": "Dear Mr Thiele, I am moving on 1 October. My new address will then be: Birkenweg 8, 50555 Neustadt. The new flat is 20 square metres bigger than the old one. Do I therefore have to pay more for the insurance? Please send me a short reply. Kind regards, Rym Chaouch",
+    "source": "7ab460de"
+  },
+  "schreiben-b1-3-18/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-18/choices/0/explanation": {
+    "text": "A place ([[wo?]]) takes the [[Dativ]], a direction ([[wohin?]]) the [[Akkusativ]]: [[in einer neuen Straße]].",
+    "source": "389545a2"
+  },
+  "schreiben-b1-3-18/gaps/0/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich teile Ihnen … mit]].",
+    "source": "2598b4c9"
+  },
+  "schreiben-b1-3-18/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[können … benutzen]].",
+    "source": "d4a249c2"
+  },
+  "schreiben-b1-3-18/gaps/2/explanation": {
+    "text": "The possessive depends on the owner, and its ending on the following noun: [[an meine Adresse]].",
+    "source": "4b9fe6fa"
+  },
+  "schreiben-b1-3-19/title": {
+    "text": "Something found on the bus",
+    "source": "7113e706"
+  },
+  "schreiben-b1-3-19/situation": {
+    "text": "On the bus you found a bunch of keys with the name [[Dr. Heller]]. You know her practice. Write to the doctor.",
+    "source": "fe8b7d6c"
+  },
+  "schreiben-b1-3-19/points/0/translation": {
+    "text": "Write what you have found.",
+    "source": "dc75450c"
+  },
+  "schreiben-b1-3-19/points/1/translation": {
+    "text": "Write where and when it was.",
+    "source": "d1399a1d"
+  },
+  "schreiben-b1-3-19/points/2/translation": {
+    "text": "Suggest how she can get the keys back.",
+    "source": "98b97390"
+  },
+  "schreiben-b1-3-19/modelTranslation": {
+    "text": "Dear Dr Heller, I have found your bunch of keys. There is a tag with your name on one of the keys. It was on the number 5 bus this morning at about eight o’clock. I can bring it to your practice tomorrow after work. Does that suit you? Kind regards, Ghassen Rekik",
+    "source": "f80e6f24"
+  },
+  "schreiben-b1-3-19/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-19/choices/0/explanation": {
+    "text": "A place ([[wo?]]) takes the [[Dativ]], a direction ([[wohin?]]) the [[Akkusativ]]: [[unter dem Sitz]].",
+    "source": "a21b42b8"
+  },
+  "schreiben-b1-3-19/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[hat … gefunden]].",
+    "source": "5d392a63"
+  },
+  "schreiben-b1-3-19/gaps/1/explanation": {
+    "text": "The connector has two parts, and each first part has its own second part: [[sowohl das Geld als auch die Karten]].",
+    "source": "06c71f96"
+  },
+  "schreiben-b1-3-19/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[können … abholen]].",
+    "source": "6c6e4e88"
+  },
+  "schreiben-b1-3-20/title": {
+    "text": "Postponing a presentation",
+    "source": "4d136cf2"
+  },
+  "schreiben-b1-3-20/situation": {
+    "text": "You are supposed to give a presentation in your German class on Monday, but you haven’t finished yet. Write to your teacher, Mr [[Dietrich]].",
+    "source": "73ef446e"
+  },
+  "schreiben-b1-3-20/points/0/translation": {
+    "text": "Apologise politely.",
+    "source": "275a28f0"
+  },
+  "schreiben-b1-3-20/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b1-3-20/points/2/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b1-3-20/modelTranslation": {
+    "text": "Dear Mr Dietrich, I am very sorry, but I can’t give my presentation on Monday yet. My computer crashed and all my texts are gone. I have to start again from the beginning. Would it be possible for me to speak on Thursday? Kind regards, Ikram Bouzid",
+    "source": "8ccc6e70"
+  },
+  "schreiben-b1-3-20/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-20/choices/0/explanation": {
+    "text": "This noun is used with one particular verb: [[ein Referat halten]].",
+    "source": "f4ef98c3"
+  },
+  "schreiben-b1-3-20/gaps/0/explanation": {
+    "text": "After [[weil]] the conjugated verb goes to the end: [[Weil ich krank war]].",
+    "source": "fcd01c5d"
+  },
+  "schreiben-b1-3-20/gaps/1/explanation": {
+    "text": "The comparative: adjective + [[-er]], then [[als]]: [[eine Woche später]].",
+    "source": "844229b4"
+  },
+  "schreiben-b1-3-20/gaps/2/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich lege … bei]].",
+    "source": "09d4632f"
+  },
+  "schreiben-b1-3-21/title": {
+    "text": "A work placement",
+    "source": "7dfb9668"
+  },
+  "schreiben-b1-3-21/situation": {
+    "text": "You would like to do a two-week placement at a vet’s practice. Write to the vet, Dr [[Brehm]].",
+    "source": "cca91cf2"
+  },
+  "schreiben-b1-3-21/points/0/translation": {
+    "text": "Introduce yourself briefly.",
+    "source": "8e5e9f17"
+  },
+  "schreiben-b1-3-21/points/1/translation": {
+    "text": "Explain your interest.",
+    "source": "bca325b4"
+  },
+  "schreiben-b1-3-21/points/2/translation": {
+    "text": "Ask when the placement is possible.",
+    "source": "f6734869"
+  },
+  "schreiben-b1-3-21/modelTranslation": {
+    "text": "Dear Dr Brehm, my name is Lina Ayoub, I am 19 years old and attend a B1 course. I am very interested in animals and would like to work in a vet’s practice later. Would a two-week placement be possible in July or August? Kind regards, Lina Ayoub",
+    "source": "184fc22d"
+  },
+  "schreiben-b1-3-21/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-b1-3-21/choices/0/explanation": {
+    "text": "A polite request uses [[könnte / würde / hätte]]: [[würde ich mich freuen]].",
+    "source": "afa4dc05"
+  },
+  "schreiben-b1-3-21/gaps/0/explanation": {
+    "text": "After [[dass]] the conjugated verb goes to the end: [[gehört, dass Sie … nehmen]].",
+    "source": "da658f73"
+  },
+  "schreiben-b1-3-21/gaps/1/explanation": {
+    "text": "The [[Genitiv]] expresses belonging: [[des / der]], plus [[-s]] in the masculine and neuter: [[die Arbeit eines Kochs]].",
+    "source": "dd38395b"
+  },
+  "schreiben-b1-3-21/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Darf ich … schicken?]].",
+    "source": "a9f35d8c"
+  },
+  "schreiben-b1-3-22/title": {
+    "text": "The language test",
+    "source": "b33c2ff6"
+  },
+  "schreiben-b1-3-22/situation": {
+    "text": "You have a language exam on Saturday, but you haven’t received any information about the place yet. Write to Ms [[Noack]], who works at the exam centre.",
+    "source": "d5a22297"
+  },
+  "schreiben-b1-3-22/points/0/translation": {
+    "text": "Explain the situation.",
+    "source": "c06a800e"
+  },
+  "schreiben-b1-3-22/points/1/translation": {
+    "text": "Ask about the place and time.",
+    "source": "a11ed2cc"
+  },
+  "schreiben-b1-3-22/points/2/translation": {
+    "text": "Ask for a quick answer.",
+    "source": "269943e2"
+  },
+  "schreiben-b1-3-22/modelTranslation": {
+    "text": "Dear Ms Noack, I registered in March for the exam on Saturday and have already paid. Unfortunately I have not received an invitation to this day. Where does the exam take place and when do I have to be there? Please reply as soon as possible. Kind regards, Firas Kacem",
+    "source": "4ab5a4c6"
+  },
+  "schreiben-b1-3-22/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-22/choices/0/explanation": {
+    "text": "The reflexive pronoun matches the subject: [[ich habe mich angemeldet]].",
+    "source": "b1eefdcb"
+  },
+  "schreiben-b1-3-22/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[habe … abgelegt]].",
+    "source": "cc3ba0c9"
+  },
+  "schreiben-b1-3-22/gaps/1/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[verschickt werden]].",
+    "source": "f93ec85f"
+  },
+  "schreiben-b1-3-22/gaps/2/explanation": {
+    "text": "Purpose with the same subject: [[um … zu]] + infinitive at the end: [[um mich anzumelden]].",
+    "source": "c622554b"
+  },
+  "schreiben-b1-3-23/title": {
+    "text": "Hotel: a quiet room",
+    "source": "0163716d"
+  },
+  "schreiben-b1-3-23/situation": {
+    "text": "You have booked a hotel room for next week. You sleep badly and need a quiet room. Write to the hotel manager, Mr [[Aigner]].",
+    "source": "acdf0190"
+  },
+  "schreiben-b1-3-23/points/0/translation": {
+    "text": "Explain the situation.",
+    "source": "c06a800e"
+  },
+  "schreiben-b1-3-23/points/1/translation": {
+    "text": "Ask for a quiet room.",
+    "source": "889f161d"
+  },
+  "schreiben-b1-3-23/points/2/translation": {
+    "text": "Ask about breakfast.",
+    "source": "58e0a39a"
+  },
+  "schreiben-b1-3-23/modelTranslation": {
+    "text": "Dear Mr Aigner, I have booked a single room with you from 12 to 14 May. Because I sleep badly, I would like a room that doesn’t face the street. I would also like to know what time breakfast starts, because my train leaves early. Kind regards, Sihem Zouari",
+    "source": "c6981d26"
+  },
+  "schreiben-b1-3-23/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-23/choices/0/explanation": {
+    "text": "A polite request uses [[könnte / würde / hätte]]: [[Ich hätte gern …]].",
+    "source": "09562690"
+  },
+  "schreiben-b1-3-23/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[hat uns gefallen]].",
+    "source": "aa521d49"
+  },
+  "schreiben-b1-3-23/gaps/1/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[haben … vergessen]].",
+    "source": "3e98038a"
+  },
+  "schreiben-b1-3-23/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Können Sie … nachschicken?]].",
+    "source": "2c3be2d3"
+  },
+  "schreiben-b1-3-24/title": {
+    "text": "Leaving the sports club",
+    "source": "c6c2e0db"
+  },
+  "schreiben-b1-3-24/situation": {
+    "text": "You want to end your membership of the sports club because you are moving to another town. Write to the chairman, Mr [[Petri]].",
+    "source": "6b4efbcf"
+  },
+  "schreiben-b1-3-24/points/0/translation": {
+    "text": "Cancel your membership.",
+    "source": "57db2538"
+  },
+  "schreiben-b1-3-24/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b1-3-24/points/2/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-b1-3-24/modelTranslation": {
+    "text": "Dear Mr Petri, I hereby cancel my membership of the sports club as of 31 December. I have found a job in Dresden and am moving in January. My sincere thanks to the whole team for the lovely time in the volleyball group. Please confirm the cancellation in writing. Kind regards, Achref Jlassi",
+    "source": "96d64193"
+  },
+  "schreiben-b1-3-24/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-b1-3-24/choices/0/explanation": {
+    "text": "In a formal message we use [[Sie]] and ask with [[Können Sie …?]] or [[Ich möchte …]]: [[Hiermit kündige ich]].",
+    "source": "ca403b9f"
+  },
+  "schreiben-b1-3-24/gaps/0/explanation": {
+    "text": "We negate a verb or a sentence with [[nicht]]: [[nicht mehr bekommen]].",
+    "source": "5ea63338"
+  },
+  "schreiben-b1-3-24/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[so bald wie möglich]].",
+    "source": "44ea9d4a"
+  },
+  "schreiben-b1-3-24/gaps/2/explanation": {
+    "text": "[[wegen]] gives the cause, [[trotz]] the opposite of what is expected: [[wegen meiner langen Reisen]].",
+    "source": "7605d733"
+  },
+  "schreiben-b1-3-25/title": {
+    "text": "Music in the evening",
+    "source": "5f5bd107"
+  },
+  "schreiben-b1-3-25/situation": {
+    "text": "You play the piano. Your neighbour, Ms [[Seidel]], has complained about the noise in the evening. Write to her.",
+    "source": "fbf951b2"
+  },
+  "schreiben-b1-3-25/points/0/translation": {
+    "text": "Apologise politely.",
+    "source": "275a28f0"
+  },
+  "schreiben-b1-3-25/points/1/translation": {
+    "text": "Explain why you play in the evening.",
+    "source": "235c51c9"
+  },
+  "schreiben-b1-3-25/points/2/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b1-3-25/modelTranslation": {
+    "text": "Dear Ms Seidel, I am sorry that my music disturbed you. I didn’t mean to. I don’t get home until 6 p.m. and am currently practising for a concert. From now on I will only play until 8 p.m. Would you agree to that? Kind regards, Meriem Hached",
+    "source": "0244945a"
+  },
+  "schreiben-b1-3-25/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-25/choices/0/explanation": {
+    "text": "After [[dass]] the conjugated verb goes to the end: [[dass ich so laut war]].",
+    "source": "4226beb4"
+  },
+  "schreiben-b1-3-25/gaps/0/explanation": {
+    "text": "[[mit]] is always followed by the [[Dativ]]: [[mit einigen Freunden]].",
+    "source": "050d1e21"
+  },
+  "schreiben-b1-3-25/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Es könnte lauter werden]].",
+    "source": "f9a15725"
+  },
+  "schreiben-b1-3-25/gaps/2/explanation": {
+    "text": "The formal imperative: infinitive + [[Sie]]: [[Klingeln Sie bitte!]].",
+    "source": "b625802f"
+  },
+  "schreiben-b1-3-26/title": {
+    "text": "Opening an account",
+    "source": "e14ecaa5"
+  },
+  "schreiben-b1-3-26/situation": {
+    "text": "You are new in town and would like to open a bank account. Write to the bank adviser, Mr [[Lorentz]].",
+    "source": "49e4f860"
+  },
+  "schreiben-b1-3-26/points/0/translation": {
+    "text": "Write what you would like.",
+    "source": "95bdc5bf"
+  },
+  "schreiben-b1-3-26/points/1/translation": {
+    "text": "Ask which papers you need.",
+    "source": "187dd85a"
+  },
+  "schreiben-b1-3-26/points/2/translation": {
+    "text": "Ask for an appointment.",
+    "source": "0b7adf2a"
+  },
+  "schreiben-b1-3-26/modelTranslation": {
+    "text": "Dear Mr Lorentz, I moved to Neustadt two weeks ago and would like to open an account at your bank. Could you please tell me which papers I have to bring? I would like an appointment in the morning because I attend a language course in the afternoon. Kind regards, Nour Haddad",
+    "source": "7e3fb145"
+  },
+  "schreiben-b1-3-26/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-26/choices/0/explanation": {
+    "text": "[[welch-]] takes the ending of the noun’s article: [[welchen Ausweis ich brauche]].",
+    "source": "5562a587"
+  },
+  "schreiben-b1-3-26/gaps/0/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[ist gestohlen worden]].",
+    "source": "604471b8"
+  },
+  "schreiben-b1-3-26/gaps/1/explanation": {
+    "text": "Purpose with a different subject: [[damit]], conjugated verb at the end: [[damit niemand bezahlen kann]].",
+    "source": "40ddcb3f"
+  },
+  "schreiben-b1-3-26/gaps/2/explanation": {
+    "text": "The verb form that matches the subject: [[Wie lange dauert es?]].",
+    "source": "1bb5fa0b"
+  },
+  "schreiben-b1-3-27/title": {
+    "text": "Helping at the school party",
+    "source": "f8f63185"
+  },
+  "schreiben-b1-3-27/situation": {
+    "text": "Your children’s school is having a party. The head teacher, Ms [[Vogel]], is asking parents for help. Write to her.",
+    "source": "fc18f5a1"
+  },
+  "schreiben-b1-3-27/points/0/translation": {
+    "text": "Write what you can help with.",
+    "source": "8c746f4a"
+  },
+  "schreiben-b1-3-27/points/1/translation": {
+    "text": "Explain when you are not available.",
+    "source": "17352271"
+  },
+  "schreiben-b1-3-27/points/2/translation": {
+    "text": "Ask a question about the party.",
+    "source": "bb0056af"
+  },
+  "schreiben-b1-3-27/modelTranslation": {
+    "text": "Dear Ms Vogel, I would be very happy to help at the school party. I could bake Arabic pastries and sell them at the stall. Between 2 and 3 p.m. is unfortunately not possible because my son is playing football then. Roughly how many guests are you expecting? Kind regards, Asma Belkacem",
+    "source": "a5998ea8"
+  },
+  "schreiben-b1-3-27/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-27/choices/0/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[Ich helfe Ihnen]].",
+    "source": "e1806d32"
+  },
+  "schreiben-b1-3-27/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[konnte … dabei sein]].",
+    "source": "76edce03"
+  },
+  "schreiben-b1-3-27/gaps/1/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[Worüber wurde gesprochen?]].",
+    "source": "46afbb36"
+  },
+  "schreiben-b1-3-27/gaps/2/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[ob ich … helfen soll]].",
+    "source": "c4259ecf"
+  },
+  "schreiben-b1-3-28/title": {
+    "text": "The ordered book is missing",
+    "source": "bbbc7591"
+  },
+  "schreiben-b1-3-28/situation": {
+    "text": "You ordered a dictionary from a bookshop. After three weeks it still hasn’t arrived. Write to the bookseller, Mr [[Ritter]].",
+    "source": "2949c863"
+  },
+  "schreiben-b1-3-28/points/0/translation": {
+    "text": "Explain the situation.",
+    "source": "c06a800e"
+  },
+  "schreiben-b1-3-28/points/1/translation": {
+    "text": "Explain why you need the book.",
+    "source": "0f16f452"
+  },
+  "schreiben-b1-3-28/points/2/translation": {
+    "text": "Ask for a quick answer.",
+    "source": "269943e2"
+  },
+  "schreiben-b1-3-28/modelTranslation": {
+    "text": "Dear Mr Ritter, three weeks ago I ordered a dictionary from you. Unfortunately I haven’t heard from you since then. I need it urgently because I have an exam in June. Please let me know quickly when I can pick it up. Kind regards, Wiem Gharbi",
+    "source": "885493ee"
+  },
+  "schreiben-b1-3-28/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-3-28/choices/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[warten auf]].",
+    "source": "4fa50036"
+  },
+  "schreiben-b1-3-28/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[die Lampe ist kaputt]].",
+    "source": "a50b2543"
+  },
+  "schreiben-b1-3-28/gaps/1/explanation": {
+    "text": "[[nachdem]] introduces the earlier action, in the [[Perfekt]] or [[Plusquamperfekt]]: [[Nachdem ich sie benutzt hatte]].",
+    "source": "86dd5c42"
+  },
+  "schreiben-b1-3-28/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Kann ich sie umtauschen?]].",
+    "source": "411a7e75"
+  }
+}

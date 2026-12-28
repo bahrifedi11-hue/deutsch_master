@@ -1,0 +1,1102 @@
+{
+  "schreiben-b1-1-04/title": {
+    "text": "My first flat",
+    "source": "5ff062e4"
+  },
+  "schreiben-b1-1-04/situation": {
+    "text": "Last week you moved into your first own flat. Your friend [[Carolin]] couldn’t help with the move. Write her an email.",
+    "source": "3dc34936"
+  },
+  "schreiben-b1-1-04/points/0/translation": {
+    "text": "Describe: what does the flat look like?",
+    "source": "8e5caf9a"
+  },
+  "schreiben-b1-1-04/points/1/translation": {
+    "text": "Give reasons: what do you like best and why?",
+    "source": "5e5ac65a"
+  },
+  "schreiben-b1-1-04/points/2/translation": {
+    "text": "Suggest a meeting.",
+    "source": "af5ee6e7"
+  },
+  "schreiben-b1-1-04/modelTranslation": {
+    "text": "Dear Carolin, at last I have my own flat! What a pity you were ill on Saturday. The flat is on the third floor and has two bright rooms, a small kitchen and a bathroom without a window. So far there is only a sofa and twelve boxes in the living room. I like the balcony best because I can have breakfast there in the sun. You can also hardly hear the street. Would you like to visit me next Sunday? Then I’ll cook something for us and you can help me hang up the pictures. Get in touch soon! Love, Ines",
+    "source": "4b352c74"
+  },
+  "schreiben-b1-1-04/choices/0/prompt": {
+    "text": "Which sentence is a suggestion?",
+    "source": "01132da2"
+  },
+  "schreiben-b1-1-04/choices/0/explanation": {
+    "text": "A polite request uses [[könnte / würde / hätte]]: [[Wie wäre es, wenn …?]].",
+    "source": "cc5cf9f9"
+  },
+  "schreiben-b1-1-04/gaps/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[ein Zimmer, das nicht zu teuer ist]].",
+    "source": "0fa66838"
+  },
+  "schreiben-b1-1-04/gaps/1/explanation": {
+    "text": "Here this preposition is followed by the [[Dativ]]: [[in der Nähe]].",
+    "source": "7502f923"
+  },
+  "schreiben-b1-1-04/gaps/2/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[helfen, die Möbel zu tragen]].",
+    "source": "d3e87332"
+  },
+  "schreiben-b1-1-05/title": {
+    "text": "An open-air concert",
+    "source": "22cfa609"
+  },
+  "schreiben-b1-1-05/situation": {
+    "text": "You were at a concert in the city park yesterday. Your friend [[Jonas]] loves music but couldn’t be there. Write him an email.",
+    "source": "b5f2b5b7"
+  },
+  "schreiben-b1-1-05/points/0/translation": {
+    "text": "Describe: what was the concert like?",
+    "source": "eec6ac75"
+  },
+  "schreiben-b1-1-05/points/1/translation": {
+    "text": "Give reasons: which song did you like best and why?",
+    "source": "98fe9602"
+  },
+  "schreiben-b1-1-05/points/2/translation": {
+    "text": "Suggest going to a concert together.",
+    "source": "c573e197"
+  },
+  "schreiben-b1-1-05/modelTranslation": {
+    "text": "Dear Jonas, I thought of you a lot yesterday because I was at a great concert in the city park! About a thousand people came. Everyone sat on blankets on the grass, and when it got dark many people switched on the lights on their phones. I liked the last song best because the whole audience sang along. Even me, although I can’t sing at all! In August the band is playing again in Freiburg. Would you like to go there with me? I could get the tickets. Write back quickly! Best wishes, Zied",
+    "source": "bbd3e8f8"
+  },
+  "schreiben-b1-1-05/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-05/choices/0/explanation": {
+    "text": "[[als]] is for a single moment in the past, [[wenn]] for repeated or future events: [[als es dunkel wurde]].",
+    "source": "6b129ba1"
+  },
+  "schreiben-b1-1-05/gaps/0/explanation": {
+    "text": "After [[dass]] the conjugated verb goes to the end: [[so spannend, dass ich nicht schlafen konnte]].",
+    "source": "9e092d9c"
+  },
+  "schreiben-b1-1-05/gaps/1/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[wer sie ist]].",
+    "source": "bb44a5c7"
+  },
+  "schreiben-b1-1-05/gaps/2/explanation": {
+    "text": "Advice uses the [[Konjunktiv II]]: [[sollte / könnte / würde]]: [[du solltest ihn sehen]].",
+    "source": "4a27f920"
+  },
+  "schreiben-b1-1-06/title": {
+    "text": "Our new dog",
+    "source": "e3ca7381"
+  },
+  "schreiben-b1-1-06/situation": {
+    "text": "Your family has had a dog for a month. Your friend [[Emilia]] has asked how it is going with him. Write her an email.",
+    "source": "24c0d449"
+  },
+  "schreiben-b1-1-06/points/0/translation": {
+    "text": "Describe the dog.",
+    "source": "e2b54c45"
+  },
+  "schreiben-b1-1-06/points/1/translation": {
+    "text": "Give reasons: what has changed in your daily life and why?",
+    "source": "f5ba5da1"
+  },
+  "schreiben-b1-1-06/points/2/translation": {
+    "text": "Suggest going for a walk together.",
+    "source": "8c4afaab"
+  },
+  "schreiben-b1-1-06/modelTranslation": {
+    "text": "Dear Emilia, thanks for your message! Yes, Oskar has been with us for four weeks now. He is a small brown dog with ears that are far too long. He is very friendly, but unfortunately he also eats shoes. My daily life has changed completely: I get up at six every day because that’s when Oskar wants to go for a walk. That makes me fitter than before and suddenly I know all the neighbours. Do come over at the weekend! We could walk to the lake with him and have an ice cream afterwards. See you soon and love, Siwar",
+    "source": "23e46d43"
+  },
+  "schreiben-b1-1-06/choices/0/prompt": {
+    "text": "Which sentence gives a reason?",
+    "source": "01007a00"
+  },
+  "schreiben-b1-1-06/choices/0/explanation": {
+    "text": "After [[weil]] the conjugated verb goes to the end: [[weil der Hund nachts bellt]].",
+    "source": "18dd21c2"
+  },
+  "schreiben-b1-1-06/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[hat … bekommen]].",
+    "source": "e60eacdd"
+  },
+  "schreiben-b1-1-06/gaps/1/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[ein Zuhause, in dem man sie gut behandelt]].",
+    "source": "d169c06e"
+  },
+  "schreiben-b1-1-06/gaps/2/explanation": {
+    "text": "The object pronoun in the [[Akkusativ]]: [[Kennst du jemanden?]].",
+    "source": "887ba94d"
+  },
+  "schreiben-b1-1-07/title": {
+    "text": "I passed the exam",
+    "source": "a3353b34"
+  },
+  "schreiben-b1-1-07/situation": {
+    "text": "You have passed your German exam. Your friend [[Fabian]] helped you study. Write him an email.",
+    "source": "473fb360"
+  },
+  "schreiben-b1-1-07/points/0/translation": {
+    "text": "Describe: what was the day of the exam like?",
+    "source": "c1fe7352"
+  },
+  "schreiben-b1-1-07/points/1/translation": {
+    "text": "Give reasons: what was the hardest part and why?",
+    "source": "8b5c6a01"
+  },
+  "schreiben-b1-1-07/points/2/translation": {
+    "text": "Invite [[Fabian]] to a small party.",
+    "source": "2e4d91ee"
+  },
+  "schreiben-b1-1-07/modelTranslation": {
+    "text": "Dear Fabian, I passed the exam! Without your help I would never have managed it. In the morning I was so nervous that I wanted to leave the house without shoes. But in the exam room I became quite calm. The listening was the hardest part because the people spoke very fast. In the speaking part, on the other hand, I was lucky: the topic was “cooking”! On Friday evening I am celebrating with a few friends at my place. Of course you have to come too. I’m making couscous. Please let me know by Wednesday. Warm wishes, Anouar",
+    "source": "ab08504a"
+  },
+  "schreiben-b1-1-07/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-07/choices/0/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[hätte … geschafft]].",
+    "source": "86fe6fb9"
+  },
+  "schreiben-b1-1-07/gaps/0/explanation": {
+    "text": "[[nachdem]] introduces the earlier action, in the [[Perfekt]] or [[Plusquamperfekt]]: [[Nachdem ich die Prüfung abgelegt hatte]].",
+    "source": "2795b535"
+  },
+  "schreiben-b1-1-07/gaps/1/explanation": {
+    "text": "Here this preposition is followed by the [[Dativ]]: [[in drei Wochen]].",
+    "source": "06ac3f92"
+  },
+  "schreiben-b1-1-07/gaps/2/explanation": {
+    "text": "The imperative for [[du]]: no pronoun and no [[-st]]: [[Drück mir die Daumen!]].",
+    "source": "c7c893ae"
+  },
+  "schreiben-b1-1-08/title": {
+    "text": "A day without electricity",
+    "source": "9ab6bf44"
+  },
+  "schreiben-b1-1-08/situation": {
+    "text": "Yesterday there was no electricity in your neighbourhood all day. Tell your friend [[Marlene]] about it. Write her an email.",
+    "source": "5bd047a4"
+  },
+  "schreiben-b1-1-08/points/0/translation": {
+    "text": "Describe: what did you do that day?",
+    "source": "d6f818f9"
+  },
+  "schreiben-b1-1-08/points/1/translation": {
+    "text": "Give reasons: what was good or bad about it and why?",
+    "source": "3792bdba"
+  },
+  "schreiben-b1-1-08/points/2/translation": {
+    "text": "Suggest an evening together without phones.",
+    "source": "ce3dd7e8"
+  },
+  "schreiben-b1-1-08/modelTranslation": {
+    "text": "Dear Marlene, something crazy happened yesterday: we had no electricity from eight in the morning until the evening! At first I was furious because I couldn’t make coffee. Then my neighbour rang the bell with a gas cooker, and suddenly six people from the building were sitting in my kitchen. The evening was the best part. We played cards by candlelight and nobody looked at their phone because all the batteries were dead. We should do it again! Are you free on Saturday for an evening without phones? I’ll bring candles and chocolate. Best wishes, Rihab",
+    "source": "18999e86"
+  },
+  "schreiben-b1-1-08/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-08/choices/0/explanation": {
+    "text": "The subject is in the [[Nominativ]]: [[niemand hat gesagt]].",
+    "source": "d5493dea"
+  },
+  "schreiben-b1-1-08/gaps/0/explanation": {
+    "text": "Only this word fits the meaning and the article: [[stecken bleiben]].",
+    "source": "ea1250c3"
+  },
+  "schreiben-b1-1-08/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[über zwanzig Minuten]].",
+    "source": "021b6d3d"
+  },
+  "schreiben-b1-1-08/gaps/2/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[haben … geredet]].",
+    "source": "18be92e0"
+  },
+  "schreiben-b1-1-09/title": {
+    "text": "Visitors from home",
+    "source": "8390d121"
+  },
+  "schreiben-b1-1-09/situation": {
+    "text": "Your parents visited you in Germany for the first time. Your friend [[Greta]] wants to know what it was like. Write her an email.",
+    "source": "1ad94bca"
+  },
+  "schreiben-b1-1-09/points/0/translation": {
+    "text": "Describe: what did you do together?",
+    "source": "02e625b9"
+  },
+  "schreiben-b1-1-09/points/1/translation": {
+    "text": "Give reasons: what surprised your parents and why?",
+    "source": "aa4bd848"
+  },
+  "schreiben-b1-1-09/points/2/translation": {
+    "text": "Suggest a meeting.",
+    "source": "af5ee6e7"
+  },
+  "schreiben-b1-1-09/modelTranslation": {
+    "text": "Dear Greta, my parents flew back yesterday and the flat is terribly quiet now. We did a lot: we went to the cathedral, took a boat trip and shopped at the market. My father even haggled over the price of the tomatoes there! What surprised them most was Sunday, because all the shops were closed. “Is it a public holiday today?” my mother asked. She cooked so much that my fridge is full. Do you want to come round to eat tomorrow? I’ll never manage it on my own! Love, Hiba",
+    "source": "08ff1286"
+  },
+  "schreiben-b1-1-09/choices/0/prompt": {
+    "text": "Which greeting is correct in this message?",
+    "source": "46a031ce"
+  },
+  "schreiben-b1-1-09/choices/0/explanation": {
+    "text": "We write [[Liebe]] to a woman and [[Lieber]] to a man, with a comma after the name.",
+    "source": "344f763a"
+  },
+  "schreiben-b1-1-09/gaps/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[sich freuen auf]].",
+    "source": "0af1e13f"
+  },
+  "schreiben-b1-1-09/gaps/1/explanation": {
+    "text": "In a question: question word, then verb, then subject: [[Was sollte ich ihm zeigen?]].",
+    "source": "3a580218"
+  },
+  "schreiben-b1-1-09/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[kannst … zeigen]].",
+    "source": "4e956dd7"
+  },
+  "schreiben-b1-1-10/title": {
+    "text": "Cycling to work",
+    "source": "8bd2a73d"
+  },
+  "schreiben-b1-1-10/situation": {
+    "text": "You have been cycling to work for a month. Your friend [[Sebastian]] is stuck in traffic every morning. Write him an email.",
+    "source": "6e081b1e"
+  },
+  "schreiben-b1-1-10/points/0/translation": {
+    "text": "Describe your new way to work.",
+    "source": "fcc4fd91"
+  },
+  "schreiben-b1-1-10/points/1/translation": {
+    "text": "Give reasons: why did you change this?",
+    "source": "fc161997"
+  },
+  "schreiben-b1-1-10/points/2/translation": {
+    "text": "Suggest trying it together.",
+    "source": "3d42b140"
+  },
+  "schreiben-b1-1-10/modelTranslation": {
+    "text": "Dear Sebastian, how are you? Are you still stuck in traffic every morning? I have been cycling to the office for a month. The route first follows the river and then goes through a small wood. I often see deer there! I left the car at home because parking was getting too expensive for me. My doctor also recommended more exercise. Now I sleep much better. We have almost the same route. Shall we ride together on Monday? I could pick you up at half past seven. Best regards, Nidhal",
+    "source": "87efb82e"
+  },
+  "schreiben-b1-1-10/choices/0/prompt": {
+    "text": "Which sentence is a suggestion?",
+    "source": "01132da2"
+  },
+  "schreiben-b1-1-10/choices/0/explanation": {
+    "text": "The imperative for [[du]]: no pronoun and no [[-st]]: [[Lass uns laufen gehen!]].",
+    "source": "d7efa25c"
+  },
+  "schreiben-b1-1-10/gaps/0/explanation": {
+    "text": "The comparative: adjective + [[-er]], then [[als]]: [[mehr als früher]].",
+    "source": "a01863e4"
+  },
+  "schreiben-b1-1-10/gaps/1/explanation": {
+    "text": "Verbs of movement form the Perfekt with [[sein]]: [[ich bin gefahren]].",
+    "source": "ed312232"
+  },
+  "schreiben-b1-1-10/gaps/2/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[mir empfehlen]].",
+    "source": "e20b74b8"
+  },
+  "schreiben-b1-1-11/title": {
+    "text": "A dinner gone wrong",
+    "source": "edf4c4c2"
+  },
+  "schreiben-b1-1-11/situation": {
+    "text": "At the weekend you cooked for friends and everything went wrong. Tell your friend [[Klara]] about it. Write her an email.",
+    "source": "b9509489"
+  },
+  "schreiben-b1-1-11/points/0/translation": {
+    "text": "Describe: what happened?",
+    "source": "3379d76a"
+  },
+  "schreiben-b1-1-11/points/1/translation": {
+    "text": "Give reasons: why was the evening nice all the same?",
+    "source": "1de2ad15"
+  },
+  "schreiben-b1-1-11/points/2/translation": {
+    "text": "Ask [[Klara]] to teach you to cook.",
+    "source": "e48a11b7"
+  },
+  "schreiben-b1-1-11/modelTranslation": {
+    "text": "Dear Klara, you are the best cook I know. I urgently need your advice! On Saturday I had invited five friends for dinner. While I was talking to them, the fish burnt in the oven. The potatoes were still hard, and salt went into the dessert instead of sugar. It was still a wonderful evening because we laughed so much. In the end we ordered six pizzas. Could you teach me a few simple dishes? Perhaps on Wednesday at my place? I’ll pay for the shopping, of course. Warm wishes, Mongi",
+    "source": "63d5c263"
+  },
+  "schreiben-b1-1-11/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-11/choices/0/explanation": {
+    "text": "The verb is in second position, even when the sentence starts with a time: [[klingelte das Telefon]].",
+    "source": "a2b0ada9"
+  },
+  "schreiben-b1-1-11/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[habe … vergessen]].",
+    "source": "4851f560"
+  },
+  "schreiben-b1-1-11/gaps/1/explanation": {
+    "text": "[[trotzdem]] marks a contrast, and the verb follows directly: [[Trotzdem hat sie geschmeckt]].",
+    "source": "fdb09ebe"
+  },
+  "schreiben-b1-1-11/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[Soll ich … schicken?]].",
+    "source": "a8d8e103"
+  },
+  "schreiben-b1-1-12/title": {
+    "text": "My new language course",
+    "source": "f9ba23e9"
+  },
+  "schreiben-b1-1-12/situation": {
+    "text": "You have been attending a new German course for two weeks. Your former classmate [[Paula]] is also looking for a course. Write her an email.",
+    "source": "52a6527c"
+  },
+  "schreiben-b1-1-12/points/0/translation": {
+    "text": "Describe: how do the lessons go?",
+    "source": "5252885d"
+  },
+  "schreiben-b1-1-12/points/1/translation": {
+    "text": "Give reasons: why is this course better than the old one?",
+    "source": "20cfc909"
+  },
+  "schreiben-b1-1-12/points/2/translation": {
+    "text": "Suggest that [[Paula]] come along once.",
+    "source": "ac642461"
+  },
+  "schreiben-b1-1-12/modelTranslation": {
+    "text": "Dear Paula, I heard that you are looking for a new German course. Perhaps I can help you. I have been learning at a small school by the harbour for two weeks. There are only eight of us and we speak almost all the time. Once a week we go to a café together and practise there. The course is better than the old one because the teacher explains every mistake kindly. We also laugh a lot. Just come along on Thursday! The first lesson costs nothing, and afterwards we could have a coffee. I’m looking forward to seeing you! Love, Sirine",
+    "source": "b1fc463a"
+  },
+  "schreiben-b1-1-12/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-12/choices/0/explanation": {
+    "text": "[[je]] + comparative, then [[desto]] + comparative: [[je mehr …, desto besser …]].",
+    "source": "ca497bea"
+  },
+  "schreiben-b1-1-12/gaps/0/explanation": {
+    "text": "After [[wenn]] the conjugated verb goes to the end: [[wenn ich im Bus lerne]].",
+    "source": "08b2a11c"
+  },
+  "schreiben-b1-1-12/gaps/1/explanation": {
+    "text": "In the masculine, the article ends in [[-en]] in the [[Akkusativ]]: [[unseren Lehrer]].",
+    "source": "de7079a1"
+  },
+  "schreiben-b1-1-12/gaps/2/explanation": {
+    "text": "Here this preposition is followed by the [[Dativ]]: [[nach dir]].",
+    "source": "a48138d6"
+  },
+  "schreiben-b1-1-13/title": {
+    "text": "The first snow",
+    "source": "9252e340"
+  },
+  "schreiben-b1-1-13/situation": {
+    "text": "Today you saw snow for the first time in your life. Tell your friend [[Matteo]] about it. Write him an email.",
+    "source": "fb2e571b"
+  },
+  "schreiben-b1-1-13/points/0/translation": {
+    "text": "Describe: what did you experience?",
+    "source": "275c0b18"
+  },
+  "schreiben-b1-1-13/points/1/translation": {
+    "text": "Give reasons: how did you feel and why?",
+    "source": "4066a686"
+  },
+  "schreiben-b1-1-13/points/2/translation": {
+    "text": "Suggest a trip in the snow.",
+    "source": "56d47d7c"
+  },
+  "schreiben-b1-1-13/modelTranslation": {
+    "text": "Dear Matteo, you won’t believe it: today I saw snow for the first time! When I opened the window in the morning, the whole street was white. I ran outside at once in my pyjamas. The children from the building showed me how to build a snowman. I was as happy as a little boy because I only knew snow from films. Only my feet were less happy! In the mountains it is supposed to snow until Sunday. Would you like to go sledging with me? I have bought warm shoes in the meantime. See you soon! Yours, Mokhtar",
+    "source": "d239aaec"
+  },
+  "schreiben-b1-1-13/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-13/choices/0/explanation": {
+    "text": "Only this word fits the meaning and the article: [[so froh wie noch nie]].",
+    "source": "88a003e1"
+  },
+  "schreiben-b1-1-13/gaps/0/explanation": {
+    "text": "[[sodass]] gives the result, with the verb at the end: [[sodass ich nur zu Hause sitze]].",
+    "source": "b4e80997"
+  },
+  "schreiben-b1-1-13/gaps/1/explanation": {
+    "text": "[[wegen]] gives the cause, [[trotz]] the opposite of what is expected: [[wegen des schlechten Wetters]].",
+    "source": "3623c5cb"
+  },
+  "schreiben-b1-1-13/gaps/2/explanation": {
+    "text": "The verb form that matches the subject: [[Wie ist das Wetter?]].",
+    "source": "063cd5ba"
+  },
+  "schreiben-b1-1-14/title": {
+    "text": "A misunderstanding at the office",
+    "source": "3707090d"
+  },
+  "schreiben-b1-1-14/situation": {
+    "text": "You misunderstood a German word at work. It was very funny. Write your friend [[Viktoria]] an email.",
+    "source": "9d775617"
+  },
+  "schreiben-b1-1-14/points/0/translation": {
+    "text": "Describe the misunderstanding.",
+    "source": "add59e29"
+  },
+  "schreiben-b1-1-14/points/1/translation": {
+    "text": "Give reasons: why did you misunderstand the word?",
+    "source": "47a97d1a"
+  },
+  "schreiben-b1-1-14/points/2/translation": {
+    "text": "Suggest practising German together.",
+    "source": "6ba65664"
+  },
+  "schreiben-b1-1-14/modelTranslation": {
+    "text": "Dear Viktoria, I have to tell you something funny today! This morning my boss said, “Today is our open-door day.” I took it literally and opened all the doors in the whole office, even the toilet door. It was January, and after ten minutes all my colleagues were freezing. I had never heard the expression before, so I didn’t know that it only meant visitors were coming. Luckily everyone laughed, even the boss. Shall we meet once a week and practise German together? Perhaps on Tuesdays after work? Love, Cyrine",
+    "source": "16604c4e"
+  },
+  "schreiben-b1-1-14/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-14/choices/0/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[was das Wort bedeutet]].",
+    "source": "84050e71"
+  },
+  "schreiben-b1-1-14/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[habe … geduzt]].",
+    "source": "0966db8b"
+  },
+  "schreiben-b1-1-14/gaps/1/explanation": {
+    "text": "This noun is used with one particular verb: [[das Du anbieten]].",
+    "source": "37ef788f"
+  },
+  "schreiben-b1-1-14/gaps/2/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[wie ich ihn ansprechen soll]].",
+    "source": "486a61c5"
+  },
+  "schreiben-b1-1-15/title": {
+    "text": "Volunteering at the animal shelter",
+    "source": "ce6893c8"
+  },
+  "schreiben-b1-1-15/situation": {
+    "text": "You have recently started helping at an animal shelter every Saturday. Your friend [[Timo]] is looking for something meaningful to do. Write him an email.",
+    "source": "5cfcaf0a"
+  },
+  "schreiben-b1-1-15/points/0/translation": {
+    "text": "Describe your tasks.",
+    "source": "c348492f"
+  },
+  "schreiben-b1-1-15/points/1/translation": {
+    "text": "Give reasons: why do you like doing this work?",
+    "source": "2b54aed2"
+  },
+  "schreiben-b1-1-15/points/2/translation": {
+    "text": "Invite [[Timo]] to come along once.",
+    "source": "6586c40d"
+  },
+  "schreiben-b1-1-15/modelTranslation": {
+    "text": "Dear Timo, you said that you are often bored at the weekend. I have an idea! Since April I have been helping at the animal shelter every Saturday. In the morning I feed the cats, then I take the dogs for a walk. Sometimes I have to clean too, that’s part of it. I like doing it because the animals are so grateful. I forget all my stress at work there. And one old dog is always waiting for me at the door! Come along next Saturday! We’ll meet at nine at the entrance. Best wishes, Seifeddine",
+    "source": "7db9b9d8"
+  },
+  "schreiben-b1-1-15/choices/0/prompt": {
+    "text": "Which sentence gives a reason?",
+    "source": "01007a00"
+  },
+  "schreiben-b1-1-15/choices/0/explanation": {
+    "text": "[[denn]] gives the reason without changing the word order: [[denn die Arbeit ist wichtig]].",
+    "source": "acf3bbbe"
+  },
+  "schreiben-b1-1-15/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[haben … gesammelt]].",
+    "source": "d94bb291"
+  },
+  "schreiben-b1-1-15/gaps/1/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[Leute, von denen ich zwei kannte]].",
+    "source": "d5bb60f6"
+  },
+  "schreiben-b1-1-15/gaps/2/explanation": {
+    "text": "The verb form that matches the subject: [[du musst mitkommen]].",
+    "source": "4302da2f"
+  },
+  "schreiben-b1-1-16/title": {
+    "text": "A big family party",
+    "source": "f822da77"
+  },
+  "schreiben-b1-1-16/situation": {
+    "text": "Your grandmother turned ninety and the whole family celebrated. Your friend [[Luise]] couldn’t come. Write her an email.",
+    "source": "2f9e7ec4"
+  },
+  "schreiben-b1-1-16/points/0/translation": {
+    "text": "Describe the party.",
+    "source": "848bb56a"
+  },
+  "schreiben-b1-1-16/points/1/translation": {
+    "text": "Give reasons: which present was the nicest and why?",
+    "source": "6de6b6d9"
+  },
+  "schreiben-b1-1-16/points/2/translation": {
+    "text": "Suggest that [[Luise]] visit your grandmother.",
+    "source": "b81245e8"
+  },
+  "schreiben-b1-1-16/modelTranslation": {
+    "text": "Dear Luise, we missed you a lot on Saturday! Grandma asked about you three times. There were over sixty guests, even a cousin from Canada. After the meal we danced until midnight, and Grandma was the last to go home. The nicest present was a book of old photos because everyone had written a story to go with them. Grandma laughed and cried. Would you like to visit her with me on Sunday? I’m sure she’ll be happy to show you the book, and there’s still some cake too. Love, Sarra",
+    "source": "11e84f4e"
+  },
+  "schreiben-b1-1-16/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-16/choices/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[alle, die gekommen sind]].",
+    "source": "9f390dbb"
+  },
+  "schreiben-b1-1-16/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[ich muss … halten]].",
+    "source": "e37c205b"
+  },
+  "schreiben-b1-1-16/gaps/1/explanation": {
+    "text": "For things we use [[da(r)-]] + preposition: [[Angst davor, dass …]].",
+    "source": "bcb8c137"
+  },
+  "schreiben-b1-1-16/gaps/2/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[helfen, etwas zu schreiben]].",
+    "source": "c2f326d1"
+  },
+  "schreiben-b1-1-17/title": {
+    "text": "My phone is gone",
+    "source": "ad367eed"
+  },
+  "schreiben-b1-1-17/situation": {
+    "text": "You lost your mobile and lived without a phone for a week. Your friend [[Julius]] was worried. Write him an email.",
+    "source": "9d64e23c"
+  },
+  "schreiben-b1-1-17/points/0/translation": {
+    "text": "Describe: how did you lose the phone?",
+    "source": "c15dfacd"
+  },
+  "schreiben-b1-1-17/points/1/translation": {
+    "text": "Give reasons: what was especially difficult without a phone and why?",
+    "source": "19bb5967"
+  },
+  "schreiben-b1-1-17/points/2/translation": {
+    "text": "Suggest a meeting.",
+    "source": "af5ee6e7"
+  },
+  "schreiben-b1-1-17/modelTranslation": {
+    "text": "Dear Julius, I’m sorry you were worried! I’m fine, it’s only my phone that’s gone. Last Monday I fell asleep on the bus. When I woke up I had to get off quickly, and the phone was left on the seat. Finding new addresses was the hardest part because I had no map. I asked so many people that I now know half the neighbourhood! Shall we meet on Thursday at six at Café Mokka? I’ll wait there the old-fashioned way, without a message. See you on Thursday! Yours, Ayoub",
+    "source": "3871b0f7"
+  },
+  "schreiben-b1-1-17/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-17/choices/0/explanation": {
+    "text": "This noun is used with one particular verb: [[sich Sorgen machen]].",
+    "source": "f328cc25"
+  },
+  "schreiben-b1-1-17/gaps/0/explanation": {
+    "text": "[[in + dem = im]] for a place: [[im Büro]].",
+    "source": "409f8349"
+  },
+  "schreiben-b1-1-17/gaps/1/explanation": {
+    "text": "[[bis]] marks the end point: [[bis mein Bruder kam]].",
+    "source": "ac92fe9a"
+  },
+  "schreiben-b1-1-17/gaps/2/explanation": {
+    "text": "[[lassen]] + infinitive without [[zu]]: someone else does the work: [[einen Schlüssel machen lassen]].",
+    "source": "78abdc8e"
+  },
+  "schreiben-b1-1-18/title": {
+    "text": "The driving licence at last",
+    "source": "f071d9a3"
+  },
+  "schreiben-b1-1-18/situation": {
+    "text": "You passed your driving test at the third attempt. Your friend [[Mira]] always believed in you. Write her an email.",
+    "source": "83fa92a9"
+  },
+  "schreiben-b1-1-18/points/0/translation": {
+    "text": "Describe: what was the test like?",
+    "source": "ab04059c"
+  },
+  "schreiben-b1-1-18/points/1/translation": {
+    "text": "Give reasons: why did it work this time?",
+    "source": "f39866ac"
+  },
+  "schreiben-b1-1-18/points/2/translation": {
+    "text": "Suggest a trip together by car.",
+    "source": "2028d9c4"
+  },
+  "schreiben-b1-1-18/modelTranslation": {
+    "text": "Dear Mira, you were right: third time lucky! I have had my driving licence since yesterday. The test took almost an hour. I had to drive through the city centre and park between two expensive cars. The examiner didn’t say a word the whole time. This time it worked because I had slept well and breathed slowly, just as you advised me. How about a trip to the seaside? My uncle is lending me his car on Saturday. You can choose the music. Thanks for everything! Yours, Emna",
+    "source": "3f9e22c3"
+  },
+  "schreiben-b1-1-18/choices/0/prompt": {
+    "text": "Which sentence is a suggestion?",
+    "source": "01132da2"
+  },
+  "schreiben-b1-1-18/choices/0/explanation": {
+    "text": "For things we use [[da(r)-]] + preposition: [[Was hältst du davon?]].",
+    "source": "3099f726"
+  },
+  "schreiben-b1-1-18/gaps/0/explanation": {
+    "text": "The comparative: adjective + [[-er]], then [[als]]: [[teurer, als ich gedacht habe]].",
+    "source": "1df340a9"
+  },
+  "schreiben-b1-1-18/gaps/1/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[ob ich es verkaufen soll]].",
+    "source": "6317bfc4"
+  },
+  "schreiben-b1-1-18/gaps/2/explanation": {
+    "text": "Advice uses the [[Konjunktiv II]]: [[sollte / könnte / würde]]: [[Was würdest du machen?]].",
+    "source": "3d55e8e4"
+  },
+  "schreiben-b1-1-19/title": {
+    "text": "Our vegetable garden",
+    "source": "79808d60"
+  },
+  "schreiben-b1-1-19/situation": {
+    "text": "You have made a small garden with your neighbours. Your friend [[Konstantin]] is interested in plants. Write him an email.",
+    "source": "3fbce117"
+  },
+  "schreiben-b1-1-19/points/0/translation": {
+    "text": "Describe the garden.",
+    "source": "191f11fd"
+  },
+  "schreiben-b1-1-19/points/1/translation": {
+    "text": "Give reasons: why do you enjoy gardening?",
+    "source": "4941022c"
+  },
+  "schreiben-b1-1-19/points/2/translation": {
+    "text": "Ask [[Konstantin]] for advice and invite him.",
+    "source": "ba854c97"
+  },
+  "schreiben-b1-1-19/modelTranslation": {
+    "text": "Dear Konstantin, do you remember the ugly yard behind our building? You wouldn’t recognise it! In March we made a garden there with five neighbours. Now tomatoes, lettuce and a great many courgettes are growing there. In the middle there is a bench made of old wood. I really enjoy it because I sit in the office all day and there I finally do something with my hands. Only our peppers aren’t turning red. Do you have a tip? Do come round on Sunday and take a look! Best wishes, Chokri",
+    "source": "1e81fb1d"
+  },
+  "schreiben-b1-1-19/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-19/choices/0/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[müssen gegossen werden]].",
+    "source": "a453d385"
+  },
+  "schreiben-b1-1-19/gaps/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[Kräuter, die ich brauche]].",
+    "source": "199bfd3c"
+  },
+  "schreiben-b1-1-19/gaps/1/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[Man muss sie regelmäßig gießen]].",
+    "source": "1f6ab7dc"
+  },
+  "schreiben-b1-1-19/gaps/2/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[ich bringe dir etwas mit]].",
+    "source": "9790daf0"
+  },
+  "schreiben-b1-1-20/title": {
+    "text": "Healthy again",
+    "source": "20a58d42"
+  },
+  "schreiben-b1-1-20/situation": {
+    "text": "You were in hospital for ten days. Your colleague and friend [[Annika]] sent you flowers. Write her an email.",
+    "source": "8365f1bb"
+  },
+  "schreiben-b1-1-20/points/0/translation": {
+    "text": "Thank her and describe: how are you now?",
+    "source": "41ee3e74"
+  },
+  "schreiben-b1-1-20/points/1/translation": {
+    "text": "Give reasons: what did you good in hospital and why?",
+    "source": "913c6059"
+  },
+  "schreiben-b1-1-20/points/2/translation": {
+    "text": "Suggest a meeting.",
+    "source": "af5ee6e7"
+  },
+  "schreiben-b1-1-20/modelTranslation": {
+    "text": "Dear Annika, many thanks for the beautiful flowers! They stood next to my bed and brightened up the whole room. I have been back home since yesterday. My leg hardly hurts any more, but I have to walk with crutches for another two weeks. What helped me most were the conversations with the man in my room, because he was always telling jokes. He is 84 and is learning Spanish! Are you free on Saturday afternoon? You could come to my place, because the stairs are still too tiring for me. I have tea and too much chocolate. Warm wishes, Nabil",
+    "source": "56d001e2"
+  },
+  "schreiben-b1-1-20/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-20/choices/0/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[mir geht es besser]].",
+    "source": "d16051cc"
+  },
+  "schreiben-b1-1-20/gaps/0/explanation": {
+    "text": "After [[dass]] the conjugated verb goes to the end: [[dass ich mich bewegen soll]].",
+    "source": "abda1ac0"
+  },
+  "schreiben-b1-1-20/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich gehe spazieren]].",
+    "source": "20a95836"
+  },
+  "schreiben-b1-1-20/gaps/2/explanation": {
+    "text": "Only this word fits the meaning and the article: [[mehr Spaß]].",
+    "source": "36a457ab"
+  },
+  "schreiben-b1-1-21/title": {
+    "text": "At the flea market",
+    "source": "65ec5287"
+  },
+  "schreiben-b1-1-21/situation": {
+    "text": "On Sunday you sold old things at a flea market. Your friend [[Sophie]] wanted to come too but overslept. Write her an email.",
+    "source": "775e9bd9"
+  },
+  "schreiben-b1-1-21/points/0/translation": {
+    "text": "Describe: what did you sell?",
+    "source": "b23b5914"
+  },
+  "schreiben-b1-1-21/points/1/translation": {
+    "text": "Give reasons: what was the funniest thing and why?",
+    "source": "e29bdbe6"
+  },
+  "schreiben-b1-1-21/points/2/translation": {
+    "text": "Suggest selling together next time.",
+    "source": "8b10b213"
+  },
+  "schreiben-b1-1-21/modelTranslation": {
+    "text": "Dear Sophie, so, have you finally had enough sleep? You missed a lot on Sunday! At seven o’clock my table was ready: books, dishes, three lamps and my old radio. By midday I had sold almost everything and made 85 euros. The funniest thing was an elderly gentleman. He bought my vase and came back an hour later because his wife already had exactly the same one at home! The next flea market is on 9 June. Shall we share a table? I’ll ring you too so that you wake up in time. Love, Aida",
+    "source": "504246e4"
+  },
+  "schreiben-b1-1-21/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-21/choices/0/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[findet … statt]].",
+    "source": "48ea18fa"
+  },
+  "schreiben-b1-1-21/gaps/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[Dinge, die ich vergessen hatte]].",
+    "source": "3f5b74c1"
+  },
+  "schreiben-b1-1-21/gaps/1/explanation": {
+    "text": "[[ohne … zu]] and [[statt … zu]] + infinitive when the subject is the same: [[statt sie wegzuwerfen]].",
+    "source": "0a762c9c"
+  },
+  "schreiben-b1-1-21/gaps/2/explanation": {
+    "text": "Only this word fits the meaning and the article: [[Interesse haben]].",
+    "source": "79082bfb"
+  },
+  "schreiben-b1-1-22/title": {
+    "text": "A journey with obstacles",
+    "source": "460f067b"
+  },
+  "schreiben-b1-1-22/situation": {
+    "text": "You wanted to go to Prague for the weekend, but the trip went differently than planned. Write your friend [[Laurenz]] an email.",
+    "source": "d9ab1a6c"
+  },
+  "schreiben-b1-1-22/points/0/translation": {
+    "text": "Describe: what happened on the way?",
+    "source": "ff3d4eab"
+  },
+  "schreiben-b1-1-22/points/1/translation": {
+    "text": "Give reasons: why did you like the trip all the same?",
+    "source": "85e68f04"
+  },
+  "schreiben-b1-1-22/points/2/translation": {
+    "text": "Suggest a trip together.",
+    "source": "6ebde527"
+  },
+  "schreiben-b1-1-22/modelTranslation": {
+    "text": "Dear Laurenz, greetings from … no, not from Prague! I never got there. Our train stopped in a tiny place because of a storm. There was no hotel, so we were allowed to sleep in the sports hall. The people from the village brought blankets and hot soup. It was a great weekend all the same because I met very nice people there. We even played volleyball together! But I still want to see Prague. Would you have time to come along in October? This time we’ll take the bus. Best regards, Khalil",
+    "source": "2bf58f79"
+  },
+  "schreiben-b1-1-22/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-22/choices/0/explanation": {
+    "text": "[[wegen]], [[trotz]] and [[während]] are followed by the [[Genitiv]]: [[wegen eines Unfalls]].",
+    "source": "5f4e8523"
+  },
+  "schreiben-b1-1-22/gaps/0/explanation": {
+    "text": "[[denn]] gives the reason without changing the word order: [[denn das Flugzeug hat Verspätung]].",
+    "source": "030f5ddf"
+  },
+  "schreiben-b1-1-22/gaps/1/explanation": {
+    "text": "With a separable verb, [[zu]] goes between the two parts: [[anzurufen]].",
+    "source": "b560c621"
+  },
+  "schreiben-b1-1-22/gaps/2/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[bist … gegangen]].",
+    "source": "a92ebe70"
+  },
+  "schreiben-b1-1-23/title": {
+    "text": "A book you have to read",
+    "source": "edfc416d"
+  },
+  "schreiben-b1-1-23/situation": {
+    "text": "You have read a book that you loved. Your friend [[Helene]] likes reading too. Write her an email.",
+    "source": "72cf6f4b"
+  },
+  "schreiben-b1-1-23/points/0/translation": {
+    "text": "Describe: what is the book about?",
+    "source": "cfdcd867"
+  },
+  "schreiben-b1-1-23/points/1/translation": {
+    "text": "Give reasons: why did you like it so much?",
+    "source": "c065225e"
+  },
+  "schreiben-b1-1-23/points/2/translation": {
+    "text": "Suggest swapping books and talking about them.",
+    "source": "188727dd"
+  },
+  "schreiben-b1-1-23/modelTranslation": {
+    "text": "Dear Helene, yesterday I read until three in the morning and was terribly tired at the office today. “The Garden by the River” is to blame! In the novel a young woman finds old letters in her grandmother’s house. She looks for the man who wrote them and gets to know her family anew. I liked the book so much because the characters seem real. The language is also simple, so I understood almost everything. Shall we swap? You read my novel, I’ll read yours, and next month we’ll talk about them over tea. Love, Jihen",
+    "source": "06bb1115"
+  },
+  "schreiben-b1-1-23/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-23/choices/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[der Film, von dem ich erzählt habe]].",
+    "source": "73812f44"
+  },
+  "schreiben-b1-1-23/gaps/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[eine Serie, deren Handlung …]].",
+    "source": "2bf8673c"
+  },
+  "schreiben-b1-1-23/gaps/1/explanation": {
+    "text": "[[je]] + comparative, then [[desto]] + comparative: [[je länger, desto spannender]].",
+    "source": "0310a9f9"
+  },
+  "schreiben-b1-1-23/gaps/2/explanation": {
+    "text": "Purpose with a different subject: [[damit]], conjugated verb at the end: [[damit wir darüber reden können]].",
+    "source": "6ff16ec4"
+  },
+  "schreiben-b1-1-24/title": {
+    "text": "New neighbours",
+    "source": "ab434d05"
+  },
+  "schreiben-b1-1-24/situation": {
+    "text": "A family has moved into the flat next to yours. Your former neighbour [[Dagmar]] wants to know what they are like. Write her an email.",
+    "source": "6078fa1f"
+  },
+  "schreiben-b1-1-24/points/0/translation": {
+    "text": "Describe the new neighbours.",
+    "source": "30d83a2c"
+  },
+  "schreiben-b1-1-24/points/1/translation": {
+    "text": "Give reasons: why do you get on well with them?",
+    "source": "ec44b349"
+  },
+  "schreiben-b1-1-24/points/2/translation": {
+    "text": "Invite [[Dagmar]].",
+    "source": "e1a2d21c"
+  },
+  "schreiben-b1-1-24/modelTranslation": {
+    "text": "Dear Dagmar, since you moved out it has been very quiet here. But that’s over now! A family from Portugal with four children and a parrot now lives in your flat. The parrot can already say “good morning” in German, at five o’clock in fact. I get on well with them all the same because they are always helpful. Last week they repaired my table without taking any money. On 20 May we’re having a party in the courtyard. Do come too! Then you’ll get to know everyone, even the parrot. Warm wishes, Latifa",
+    "source": "2f572f04"
+  },
+  "schreiben-b1-1-24/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-24/choices/0/explanation": {
+    "text": "[[ohne … zu]] and [[statt … zu]] + infinitive when the subject is the same: [[ohne mich anzusehen]].",
+    "source": "013cb494"
+  },
+  "schreiben-b1-1-24/gaps/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[was er auch nachts tut]].",
+    "source": "06cf1bc1"
+  },
+  "schreiben-b1-1-24/gaps/1/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[habe … gesprochen]].",
+    "source": "9f133d28"
+  },
+  "schreiben-b1-1-24/gaps/2/explanation": {
+    "text": "In a question: question word, then verb, then subject: [[Was soll ich machen?]].",
+    "source": "89c7a711"
+  },
+  "schreiben-b1-1-25/title": {
+    "text": "A language partner from Bremen",
+    "source": "087f55fc"
+  },
+  "schreiben-b1-1-25/situation": {
+    "text": "You have been meeting a language partner for a month. Your friend [[Selina]] gave you this idea. Write her an email.",
+    "source": "f89221d2"
+  },
+  "schreiben-b1-1-25/points/0/translation": {
+    "text": "Describe: what happens at the meetings?",
+    "source": "42284b44"
+  },
+  "schreiben-b1-1-25/points/1/translation": {
+    "text": "Give reasons: what helps you most and why?",
+    "source": "5d00927d"
+  },
+  "schreiben-b1-1-25/points/2/translation": {
+    "text": "Suggest a meeting for the three of you.",
+    "source": "305a5edb"
+  },
+  "schreiben-b1-1-25/modelTranslation": {
+    "text": "Dear Selina, your idea of a language partner was worth its weight in gold! For four weeks I have been meeting Henrik from Bremen every Tuesday. First we speak German for thirty minutes, then Arabic for thirty minutes. We talk about everything, even bad films. What helps me most is that he doesn’t interrupt me straight away. That way I’m less afraid of making mistakes and speak much more fluently. He would like to meet you. Shall the three of us go out to eat next Tuesday? I know a good Lebanese restaurant. Love, Basma",
+    "source": "f421917d"
+  },
+  "schreiben-b1-1-25/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-25/choices/0/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[keine Angst, Fehler zu machen]].",
+    "source": "d04a051f"
+  },
+  "schreiben-b1-1-25/gaps/0/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[den Wunsch, zu reisen]].",
+    "source": "8722a4f3"
+  },
+  "schreiben-b1-1-25/gaps/1/explanation": {
+    "text": "We negate a noun with [[kein]], which takes the article ending: [[es gibt kein Wort]].",
+    "source": "dddaa70d"
+  },
+  "schreiben-b1-1-25/gaps/2/explanation": {
+    "text": "The verb form that matches the subject: [[Kennst du …?]].",
+    "source": "d2cf7328"
+  },
+  "schreiben-b1-1-26/title": {
+    "text": "Moving to another town",
+    "source": "3205ef50"
+  },
+  "schreiben-b1-1-26/situation": {
+    "text": "In two months you will be moving to Hanover for work. Your best friend [[Leonard]] doesn’t know yet. Write him an email.",
+    "source": "a7021396"
+  },
+  "schreiben-b1-1-26/points/0/translation": {
+    "text": "Describe your new job.",
+    "source": "d764fcbb"
+  },
+  "schreiben-b1-1-26/points/1/translation": {
+    "text": "Give reasons: why is the move hard for you?",
+    "source": "624d31f5"
+  },
+  "schreiben-b1-1-26/points/2/translation": {
+    "text": "Suggest how you can stay in touch.",
+    "source": "bf812484"
+  },
+  "schreiben-b1-1-26/modelTranslation": {
+    "text": "Dear Leonard, I have to tell you something and you should be the first to know: in March I am moving to Hanover. I have got a job there in a big hospital. I will be running a small ward and earning a good deal more than now. The move is still hard for me because all my friends live here, especially you. Let’s make a deal: we visit each other once a month, taking turns at your place and mine. The train only takes two hours. What do you think? Your old friend, Mourad",
+    "source": "58b7eed7"
+  },
+  "schreiben-b1-1-26/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-26/choices/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[wir werden … wiedersehen]].",
+    "source": "2f6a4964"
+  },
+  "schreiben-b1-1-26/gaps/0/explanation": {
+    "text": "Here this preposition is followed by the [[Dativ]]: [[nach fünf Jahren]].",
+    "source": "c5d8e948"
+  },
+  "schreiben-b1-1-26/gaps/1/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[meinen Kollegen einen Kuchen backen]].",
+    "source": "39a8a0bc"
+  },
+  "schreiben-b1-1-26/gaps/2/explanation": {
+    "text": "[[welch-]] takes the ending of the noun’s article: [[welchen Kuchen sie mögen]].",
+    "source": "442b6279"
+  },
+  "schreiben-b1-1-27/title": {
+    "text": "Sport after work",
+    "source": "dc8c947f"
+  },
+  "schreiben-b1-1-27/situation": {
+    "text": "You have been playing in a volleyball group for beginners for three months. Your friend [[Rainer]] sits at his desk all day. Write him an email.",
+    "source": "a4abaab0"
+  },
+  "schreiben-b1-1-27/points/0/translation": {
+    "text": "Describe the training.",
+    "source": "76c47e57"
+  },
+  "schreiben-b1-1-27/points/1/translation": {
+    "text": "Give reasons: why is the sport good for you?",
+    "source": "a7a7d816"
+  },
+  "schreiben-b1-1-27/points/2/translation": {
+    "text": "Invite [[Rainer]] to a training session.",
+    "source": "5b6a492a"
+  },
+  "schreiben-b1-1-27/modelTranslation": {
+    "text": "Dear Rainer, how’s your back? Does it still hurt? Then I’ve got something for you! I’ve been playing volleyball every Wednesday for three months. First we warm up, then we play in two teams. We’re all beginners, so the ball often flies in the wrong direction. The sport does me good because I completely forget about work while playing. I also don’t have back pain any more. Come to the sports hall by the park next Wednesday at seven! All you need is trainers and a good mood. Sporty greetings, Lamine",
+    "source": "33d6fcca"
+  },
+  "schreiben-b1-1-27/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-27/choices/0/explanation": {
+    "text": "With a separable verb, [[zu]] goes between the two parts: [[mitzubringen]].",
+    "source": "94ca7b19"
+  },
+  "schreiben-b1-1-27/gaps/0/explanation": {
+    "text": "[[obwohl]] expresses the opposite of what is expected, with the verb at the end: [[obwohl ich schon vierzig bin]].",
+    "source": "2808b4db"
+  },
+  "schreiben-b1-1-27/gaps/1/explanation": {
+    "text": "With days and dates we use [[am]]: [[am Montag]].",
+    "source": "79d8dfb4"
+  },
+  "schreiben-b1-1-27/gaps/2/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[Lust, mich zu begleiten]].",
+    "source": "75a03bea"
+  },
+  "schreiben-b1-1-28/title": {
+    "text": "The class reunion",
+    "source": "7a2bfdda"
+  },
+  "schreiben-b1-1-28/situation": {
+    "text": "You saw your old school class again after ten years. Your school friend [[Friederike]] wasn’t there. Write her an email.",
+    "source": "fb72865f"
+  },
+  "schreiben-b1-1-28/points/0/translation": {
+    "text": "Describe: what was the reunion like?",
+    "source": "2cbc480c"
+  },
+  "schreiben-b1-1-28/points/1/translation": {
+    "text": "Give reasons: who surprised you most and why?",
+    "source": "799503c5"
+  },
+  "schreiben-b1-1-28/points/2/translation": {
+    "text": "Suggest a meeting.",
+    "source": "af5ee6e7"
+  },
+  "schreiben-b1-1-28/modelTranslation": {
+    "text": "Dear Friederike, why weren’t you at the class reunion on Friday? Everyone asked about you! There were eighteen of us and we sat in the garden of a restaurant. At first it was a bit stiff, but after an hour everyone was talking at once, just like in lessons in the old days. Boris surprised me most because he’s a teacher now. And he never did his homework! I took lots of photos for you. Can we see each other next week? Then I’ll tell you everything in peace. Love, Zeineb",
+    "source": "4541eb7d"
+  },
+  "schreiben-b1-1-28/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b1-1-28/choices/0/explanation": {
+    "text": "In the past, the modal verb is in the [[Präteritum]]: [[wir durften nicht sprechen]].",
+    "source": "8d433561"
+  },
+  "schreiben-b1-1-28/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[habe … gefunden]].",
+    "source": "76e46938"
+  },
+  "schreiben-b1-1-28/gaps/1/explanation": {
+    "text": "In the masculine [[Akkusativ]] the adjective ends in [[-en]]: [[einen roten Pullover]].",
+    "source": "f12e8547"
+  },
+  "schreiben-b1-1-28/gaps/2/explanation": {
+    "text": "Indirect question: question word or [[ob]] first, verb at the end: [[wie das Mädchen hieß]].",
+    "source": "480b33db"
+  }
+}
