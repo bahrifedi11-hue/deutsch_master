@@ -1,8 +1,12 @@
 import '../../models/reading.dart';
+import 'a2_short_readings.dart';
 
-/// نصوص القراءة لمستوى A2: نص بعد كل درس أو درسين، من الأقصر للأطول.
+/// نصوص القراءة لمستوى A2 بترتيب الدروس: 20 نص طويل من الأقصر للأطول، وبيناتهم
+/// الـ50 القصار متاع كل نهار (`a2_short_readings.dart`).
 /// محتوى أصلي، والأسماء والأماكن خيالية.
 const a2Readings = <ReadingPassage>[
+  a2Reading21,
+  a2Reading22,
   ReadingPassage(
     id: 'a2-reading-01',
     levelCode: 'A2',
@@ -62,6 +66,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading23,
+  a2Reading24,
+  a2Reading25,
   ReadingPassage(
     id: 'a2-reading-02',
     levelCode: 'A2',
@@ -117,6 +124,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading26,
+  a2Reading27,
+  a2Reading28,
   ReadingPassage(
     id: 'a2-reading-03',
     levelCode: 'A2',
@@ -171,6 +181,7 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading29,
   ReadingPassage(
     id: 'a2-reading-04',
     levelCode: 'A2',
@@ -233,6 +244,10 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading30,
+  a2Reading31,
+  a2Reading32,
+  a2Reading33,
   ReadingPassage(
     id: 'a2-reading-05',
     levelCode: 'A2',
@@ -291,6 +306,8 @@ const a2Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Die Firma bezahlt den Kurs.', answer: true),
     ],
   ),
+  a2Reading34,
+  a2Reading35,
   ReadingPassage(
     id: 'a2-reading-06',
     levelCode: 'A2',
@@ -346,6 +363,10 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading36,
+  a2Reading37,
+  a2Reading38,
+  a2Reading39,
   ReadingPassage(
     id: 'a2-reading-07',
     levelCode: 'A2',
@@ -407,6 +428,7 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading40,
   ReadingPassage(
     id: 'a2-reading-08',
     levelCode: 'A2',
@@ -459,6 +481,9 @@ const a2Readings = <ReadingPassage>[
       ReadingTrueFalse(statement: 'Ahmed gewinnt eine Reise.', answer: true),
     ],
   ),
+  a2Reading41,
+  a2Reading42,
+  a2Reading43,
   ReadingPassage(
     id: 'a2-reading-09',
     levelCode: 'A2',
@@ -522,6 +547,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading44,
+  a2Reading45,
+  a2Reading46,
   ReadingPassage(
     id: 'a2-reading-10',
     levelCode: 'A2',
@@ -582,6 +610,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading47,
+  a2Reading48,
+  a2Reading49,
   ReadingPassage(
     id: 'a2-reading-11',
     levelCode: 'A2',
@@ -646,6 +677,8 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading50,
+  a2Reading51,
   ReadingPassage(
     id: 'a2-reading-12',
     levelCode: 'A2',
@@ -710,6 +743,8 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading52,
+  a2Reading53,
   ReadingPassage(
     id: 'a2-reading-13',
     levelCode: 'A2',
@@ -771,6 +806,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading54,
+  a2Reading55,
+  a2Reading56,
   ReadingPassage(
     id: 'a2-reading-14',
     levelCode: 'A2',
@@ -838,6 +876,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading57,
+  a2Reading58,
+  a2Reading59,
   ReadingPassage(
     id: 'a2-reading-15',
     levelCode: 'A2',
@@ -899,6 +940,7 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading60,
   ReadingPassage(
     id: 'a2-reading-16',
     levelCode: 'A2',
@@ -958,6 +1000,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading61,
+  a2Reading62,
+  a2Reading63,
   ReadingPassage(
     id: 'a2-reading-17',
     levelCode: 'A2',
@@ -1024,6 +1069,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading64,
+  a2Reading65,
+  a2Reading66,
   ReadingPassage(
     id: 'a2-reading-18',
     levelCode: 'A2',
@@ -1091,6 +1139,9 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading67,
+  a2Reading68,
+  a2Reading69,
   ReadingPassage(
     id: 'a2-reading-19',
     levelCode: 'A2',
@@ -1162,6 +1213,7 @@ const a2Readings = <ReadingPassage>[
       ),
     ],
   ),
+  a2Reading70,
   ReadingPassage(
     id: 'a2-reading-20',
     levelCode: 'A2',

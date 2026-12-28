@@ -1,6 +1,7 @@
 import '../../models/exercise.dart';
 import '../../models/lesson.dart';
 import '../../models/writing.dart';
+import 'schreiben_a2_1_daily.dart';
 
 /// الكتابة A2، الجزء 1 (الشكل في `docs/schreiben_plan.md`).
 const schreibenA2Part1 = WritingPart(
@@ -207,5 +208,6 @@ const schreibenA2Part1 = WritingPart(
         ),
       ],
     ),
+    ...schreibenA2Part1Daily,
   ],
 );

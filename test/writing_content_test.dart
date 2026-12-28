@@ -26,7 +26,13 @@ const _official = {
 };
 
 /// مهمّة لكل نهار في المستوى (`docs/daily_content_plan.md`)؛ الباقي 3.
-const _unitCount = {'schreiben-a1-1': 56, 'schreiben-a1-2': 56};
+/// في A2 الأجزاء تتداول: 35 + 35 = 70 نهار.
+const _unitCount = {
+  'schreiben-a1-1': 56,
+  'schreiben-a1-2': 56,
+  'schreiben-a2-1': 35,
+  'schreiben-a2-2': 35,
+};
 
 void main() {
   const parts = WritingCatalog.all;

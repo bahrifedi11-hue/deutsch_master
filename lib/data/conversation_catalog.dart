@@ -1,5 +1,6 @@
 import '../models/conversation.dart';
 import 'conversations/a1_daily.dart';
+import 'conversations/a2_daily.dart';
 import 'conversations/appointments.dart';
 import 'conversations/doctor.dart';
 import 'conversations/family.dart';
@@ -30,5 +31,6 @@ abstract final class ConversationCatalog {
     jobInterviewConversation,
     // موضوع لكل نهار في المستوى (`docs/daily_content_plan.md`).
     ...a1DailyConversations,
+    ...a2DailyConversations,
   ];
 }

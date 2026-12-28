@@ -246,6 +246,134 @@ export const writingTasks: Record<string, WritingTask> = {
     level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
     task: "Sie haben zwei Karten für ein Konzert gewonnen. Schreiben Sie Ihrer Freundin Greta eine SMS.\n- Erzählen Sie von den Karten.\n- Laden Sie Greta ein.\n- Schlagen Sie vor, wo und wann Sie sich treffen.",
   },
+  "schreiben-a2-1-04": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie haben Ihren Schlüssel bei Ihrer Freundin Lea vergessen. Schreiben Sie ihr eine SMS.\n- Sagen Sie, was passiert ist.\n- Beschreiben Sie den Schlüssel.\n- Schlagen Sie ein Treffen vor.",
+  },
+  "schreiben-a2-1-05": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie ziehen am Samstag um. Schreiben Sie Ihrem Freund Jonas eine SMS.\n- Erzählen Sie von Ihrem Umzug.\n- Bitten Sie um Hilfe.\n- Laden Sie ihn danach zum Essen ein.",
+  },
+  "schreiben-a2-1-06": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihre Freundin Vera möchte am Freitag ins Kino gehen, aber Sie kennen den Film schon. Antworten Sie ihr.\n- Bedanken Sie sich für die Idee.\n- Sagen Sie, warum Sie den Film nicht sehen möchten.\n- Machen Sie einen anderen Vorschlag.",
+  },
+  "schreiben-a2-1-07": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie fahren übers Wochenende weg. Schreiben Sie Ihrer Nachbarin Karin eine SMS.\n- Sagen Sie, wohin Sie fahren.\n- Bitten Sie Karin um etwas.\n- Erklären Sie, wo der Schlüssel ist.",
+  },
+  "schreiben-a2-1-08": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihr Freund Mehmet hat die Prüfung bestanden. Schreiben Sie ihm eine SMS.\n- Gratulieren Sie ihm.\n- Fragen Sie nach der Prüfung.\n- Schlagen Sie eine kleine Feier vor.",
+  },
+  "schreiben-a2-1-09": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie wollten heute mit Ihrem Kollegen Ralf Sport machen, aber Sie sind krank. Schreiben Sie ihm.\n- Sagen Sie ab.\n- Erklären Sie, was Sie haben.\n- Schlagen Sie einen neuen Tag vor.",
+  },
+  "schreiben-a2-1-10": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihre Freundin Greta hat Ihnen ein Buch geliehen. Schreiben Sie ihr eine SMS.\n- Bedanken Sie sich.\n- Sagen Sie, wie Sie das Buch gefunden haben.\n- Schreiben Sie, wann Sie es zurückgeben.",
+  },
+  "schreiben-a2-1-11": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie haben ein neues Handy und eine neue Nummer. Schreiben Sie Ihrer Tante Ruth.\n- Sagen Sie, warum Sie schreiben.\n- Erklären Sie, was mit dem alten Handy war.\n- Bitten Sie um einen Anruf.",
+  },
+  "schreiben-a2-1-12": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie sind auf dem Weg zum Deutschkurs. Der Bus fährt heute nicht. Schreiben Sie Ihrer Lehrerin Anja.\n- Sagen Sie, wo Sie sind.\n- Erklären Sie das Problem.\n- Schreiben Sie, wann Sie kommen.",
+  },
+  "schreiben-a2-1-13": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie haben im Internet gelesen, dass Herr Ulrich einen Tisch verschenkt. Schreiben Sie ihm.\n- Sagen Sie, dass Sie den Tisch möchten.\n- Fragen Sie nach der Größe.\n- Schlagen Sie eine Zeit zum Abholen vor.",
+  },
+  "schreiben-a2-1-14": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihr Nachbar Willi hat gestern Ihren Computer repariert. Schreiben Sie ihm eine SMS.\n- Bedanken Sie sich bei ihm.\n- Sagen Sie, wie der Computer jetzt funktioniert.\n- Bieten Sie ihm auch etwas an.",
+  },
+  "schreiben-a2-1-15": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie warten am Theater auf Ihren Freund Ole. Er kommt nicht. Schreiben Sie ihm eine SMS.\n- Sagen Sie, wo Sie warten.\n- Fragen Sie, was los ist.\n- Schreiben Sie, was Sie jetzt machen.",
+  },
+  "schreiben-a2-1-16": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihre Freundin Frieda hat Sie zum Grillen eingeladen. Antworten Sie mit einer SMS.\n- Bedanken Sie sich und sagen Sie zu.\n- Fragen Sie, was Sie mitbringen können.\n- Schreiben Sie, was Sie nicht essen.",
+  },
+  "schreiben-a2-1-17": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie haben heute eine neue Arbeit bekommen. Schreiben Sie Ihrer Freundin Paula eine SMS.\n- Erzählen Sie die gute Nachricht.\n- Schreiben Sie, was Sie dort machen.\n- Laden Sie Paula ein.",
+  },
+  "schreiben-a2-1-18": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihre Oma wird achtzig. Sie suchen ein Geschenk. Schreiben Sie Ihrem Cousin Finn eine SMS.\n- Erinnern Sie Finn an den Geburtstag.\n- Schlagen Sie ein Geschenk vor.\n- Fragen Sie nach seiner Meinung.",
+  },
+  "schreiben-a2-1-19": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie machen gerade Urlaub in Wien. Schreiben Sie Ihrem Kollegen Bernd eine SMS.\n- Schreiben Sie, wie es Ihnen gefällt.\n- Erzählen Sie, was Sie gemacht haben.\n- Sagen Sie, wann Sie wieder im Büro sind.",
+  },
+  "schreiben-a2-1-20": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie haben nächste Woche eine Deutschprüfung. Schreiben Sie Ihrer Freundin Alma aus dem Kurs.\n- Schlagen Sie vor, zusammen zu lernen.\n- Schreiben Sie, was für Sie schwer ist.\n- Nennen Sie Ort und Zeit.",
+  },
+  "schreiben-a2-1-21": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihr Hund Balu ist weggelaufen. Schreiben Sie Ihrem Nachbarn Horst eine SMS.\n- Sagen Sie, was passiert ist.\n- Beschreiben Sie Ihren Hund.\n- Bitten Sie um Hilfe.",
+  },
+  "schreiben-a2-1-22": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie kommen heute später nach Hause. Schreiben Sie Ihrer Mitbewohnerin Resi eine SMS.\n- Sagen Sie, warum Sie später kommen.\n- Schreiben Sie etwas über das Abendessen.\n- Bitten Sie Resi um einen Gefallen.",
+  },
+  "schreiben-a2-1-23": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Morgen wird es sehr heiß. Schreiben Sie Ihrer Freundin Ella eine SMS.\n- Machen Sie einen Vorschlag für morgen.\n- Schreiben Sie, wie Sie dorthin kommen.\n- Sagen Sie, was Ella mitbringen soll.",
+  },
+  "schreiben-a2-1-24": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie sollten heute Ihren Freund Ludwig zum Arzt bringen, aber Ihr Auto ist kaputt. Schreiben Sie ihm.\n- Sagen Sie, was das Problem ist.\n- Machen Sie einen anderen Vorschlag.\n- Bieten Sie Hilfe an.",
+  },
+  "schreiben-a2-1-25": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie haben mit Ihrer Kollegin Tina einen Ausflug gemacht. Sie hat viele Fotos. Schreiben Sie ihr.\n- Schreiben Sie, wie der Tag für Sie war.\n- Bitten Sie um die Fotos.\n- Schlagen Sie den nächsten Ausflug vor.",
+  },
+  "schreiben-a2-1-26": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie brauchen ein neues Bett. Ihr Freund Rudi hat ein großes Auto. Schreiben Sie ihm eine SMS.\n- Sagen Sie, was Sie kaufen möchten.\n- Bitten Sie Rudi um Hilfe mit dem Auto.\n- Schreiben Sie, wann das Geschäft öffnet.",
+  },
+  "schreiben-a2-1-27": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "In Ihrer Wohnung gibt es keinen Strom. Schreiben Sie dem Hausmeister, Herrn Pohl.\n- Beschreiben Sie das Problem.\n- Fragen Sie, wann er kommen kann.\n- Sagen Sie, wo man Sie findet.",
+  },
+  "schreiben-a2-1-28": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihre Freundin Nele besucht Sie heute zum ersten Mal. Sie findet das Haus nicht. Schreiben Sie ihr.\n- Beschreiben Sie den Weg.\n- Beschreiben Sie Ihr Haus.\n- Sagen Sie, was Sie jetzt machen.",
+  },
+  "schreiben-a2-1-29": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie wollten morgen mit Ihrem Freund Erik in ein Konzert gehen. Es findet nicht statt. Schreiben Sie ihm.\n- Erklären Sie, was passiert ist.\n- Schreiben Sie etwas über das Geld für die Karten.\n- Schlagen Sie etwas anderes vor.",
+  },
+  "schreiben-a2-1-30": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Heute kommt ein Paket für Sie, aber Sie sind bei der Arbeit. Schreiben Sie Ihrer Nachbarin Ute.\n- Bitten Sie Ute, das Paket zu nehmen.\n- Schreiben Sie, was in dem Paket ist.\n- Sagen Sie, wann Sie es holen.",
+  },
+  "schreiben-a2-1-31": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie möchten am Freitagabend ausgehen und brauchen einen Babysitter. Schreiben Sie der Studentin Luisa.\n- Fragen Sie Luisa, ob sie Zeit hat.\n- Erzählen Sie von Ihrem Kind.\n- Schreiben Sie, wie viel Sie bezahlen.",
+  },
+  "schreiben-a2-1-32": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Ihr Deutschkurs macht am letzten Tag ein Fest. Schreiben Sie Ihrem Mitschüler Pawel.\n- Schreiben Sie, was Sie kochen.\n- Fragen Sie, was Pawel macht.\n- Erinnern Sie ihn an die Musik.",
+  },
+  "schreiben-a2-1-33": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie hatten gestern Streit mit Ihrer Schwester Dana. Jetzt tut es Ihnen leid. Schreiben Sie ihr.\n- Entschuldigen Sie sich.\n- Erklären Sie, warum Sie so reagiert haben.\n- Schlagen Sie ein Treffen vor.",
+  },
+  "schreiben-a2-1-34": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Sie sind neu in der Stadt und suchen einen Friseur. Schreiben Sie Ihrer Kollegin Heike eine SMS.\n- Sagen Sie, warum Sie schreiben.\n- Fragen Sie nach einem guten Friseur.\n- Fragen Sie nach dem Preis.",
+  },
+  "schreiben-a2-1-35": {
+    level: "A2", part: 1, minWords: 20, maxWords: 30, requiredWords: 10,
+    task: "Heute Abend spielt Ihre Lieblingsmannschaft. Schreiben Sie Ihrem Freund Volker eine SMS.\n- Laden Sie Volker zu sich ein.\n- Sagen Sie, wer noch kommt.\n- Schreiben Sie, was es zu essen gibt.",
+  },
   "schreiben-a2-2-01": {
     level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
     task: "Sie haben am Montag eine Prüfung in der Sprachschule. Sie müssen an diesem Tag aber arbeiten. Schreiben Sie eine E-Mail an Frau Keller von der Sprachschule.\n- Erklären Sie Ihr Problem.\n- Fragen Sie nach einem neuen Termin.\n- Schreiben Sie, wann Sie Zeit haben.",
@@ -257,6 +385,134 @@ export const writingTasks: Record<string, WritingTask> = {
   "schreiben-a2-2-03": {
     level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
     task: "Ihre Chefin, Frau Doktor Lindner, hat Sie zum Sommerfest der Firma eingeladen. Schreiben Sie ihr eine E-Mail.\n- Bedanken Sie sich und sagen Sie, dass Sie kommen.\n- Fragen Sie, ob Sie jemanden mitbringen können.\n- Fragen Sie nach dem Weg.",
+  },
+  "schreiben-a2-2-04": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie haben sich für einen Kochkurs angemeldet, aber Sie können nicht kommen. Schreiben Sie Frau Behrens eine E-Mail.\n- Sagen Sie, dass Sie nicht kommen können.\n- Erklären Sie den Grund.\n- Fragen Sie nach Ihrem Geld.",
+  },
+  "schreiben-a2-2-05": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "In der Wohnung über Ihnen ist es nachts sehr laut. Schreiben Sie der Hausverwaltung, Herrn Seifert.\n- Beschreiben Sie das Problem.\n- Schreiben Sie, was Sie schon gemacht haben.\n- Bitten Sie um Hilfe.",
+  },
+  "schreiben-a2-2-06": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie möchten im Sommer ein Praktikum im Hotel „Rosenhof“ machen. Schreiben Sie an die Chefin, Frau Adler.\n- Sagen Sie, wer Sie sind.\n- Erklären Sie, warum Sie das Praktikum möchten.\n- Fragen Sie nach den Arbeitszeiten.",
+  },
+  "schreiben-a2-2-07": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie haben im Internet einen Koffer gekauft, aber er ist kaputt. Schreiben Sie dem Geschäft „Reisewelt“.\n- Schreiben Sie, was Sie gekauft haben.\n- Beschreiben Sie das Problem.\n- Sagen Sie, was Sie möchten.",
+  },
+  "schreiben-a2-2-08": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihr Deutschkurs ist zu Ende. Schreiben Sie Ihrem Lehrer, Herrn Lorenz, eine E-Mail.\n- Bedanken Sie sich.\n- Schreiben Sie, was Ihnen besonders gefallen hat.\n- Fragen Sie nach dem nächsten Kurs.",
+  },
+  "schreiben-a2-2-09": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihre Eltern besuchen Sie im Mai. Schreiben Sie der Pension „Lindenhof“ eine E-Mail.\n- Sagen Sie, was für ein Zimmer Sie brauchen.\n- Schreiben Sie, wann Ihre Eltern kommen.\n- Fragen Sie nach dem Aufzug.",
+  },
+  "schreiben-a2-2-10": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie brauchen einen Termin beim Bürgeramt, weil Sie umgezogen sind. Schreiben Sie an Herrn Dietz.\n- Erklären Sie, warum Sie einen Termin brauchen.\n- Schreiben Sie, wann Sie Zeit haben.\n- Fragen Sie, was Sie mitbringen müssen.",
+  },
+  "schreiben-a2-2-11": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihr Chef, Herr Falk, wird fünfzig und lädt Sie ein. Sie können nur kurz kommen. Schreiben Sie ihm.\n- Bedanken Sie sich für die Einladung.\n- Erklären Sie, warum Sie früher gehen müssen.\n- Fragen Sie, wo gefeiert wird.",
+  },
+  "schreiben-a2-2-12": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihre Tochter Mila ist krank und kann nicht in die Schule gehen. Schreiben Sie ihrer Lehrerin, Frau Bach.\n- Sagen Sie, warum Mila nicht kommt.\n- Schreiben Sie, wann sie wieder kommt.\n- Fragen Sie nach den Hausaufgaben.",
+  },
+  "schreiben-a2-2-13": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie haben Ihre Tasche im Zug vergessen. Schreiben Sie an das Fundbüro am Bahnhof.\n- Schreiben Sie, wann und wo Sie die Tasche vergessen haben.\n- Beschreiben Sie die Tasche.\n- Sagen Sie, wie man Sie erreichen kann.",
+  },
+  "schreiben-a2-2-14": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie haben gelesen, dass Frau Ritter ein Fahrrad verkauft. Schreiben Sie ihr eine E-Mail.\n- Sagen Sie, wofür Sie das Fahrrad brauchen.\n- Fragen Sie nach dem Zustand.\n- Schlagen Sie einen Termin vor.",
+  },
+  "schreiben-a2-2-15": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie möchten schwimmen lernen. Schreiben Sie an die Schwimmschule „Delfin“.\n- Schreiben Sie, warum Sie schwimmen lernen möchten.\n- Sagen Sie, wann Sie Zeit haben.\n- Fragen Sie nach dem Preis.",
+  },
+  "schreiben-a2-2-16": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie ziehen am Ersten in eine neue Wohnung. Schreiben Sie Ihrem Kollegen Uwe eine E-Mail.\n- Erzählen Sie von der neuen Wohnung.\n- Bitten Sie um Hilfe.\n- Schreiben Sie, was Sie danach machen möchten.",
+  },
+  "schreiben-a2-2-17": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie möchten mit Ihrem Deutschkurs ins Museum gehen. Schreiben Sie an Frau Kunze vom Stadtmuseum.\n- Schreiben Sie, wie viele Personen kommen.\n- Fragen Sie nach einer Führung in einfachem Deutsch.\n- Fragen Sie nach dem Eintritt.",
+  },
+  "schreiben-a2-2-18": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihre Chefin, Frau Noll, möchte, dass Sie am Samstag arbeiten. Sie haben schon etwas vor. Antworten Sie ihr.\n- Sagen Sie, dass Sie nicht können.\n- Erklären Sie, was Sie vorhaben.\n- Schlagen Sie einen anderen Tag vor.",
+  },
+  "schreiben-a2-2-19": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihre Cousine Yasmin besucht Sie für eine Woche. Schreiben Sie Ihrer deutschen Freundin Greta.\n- Stellen Sie Ihre Cousine vor.\n- Schreiben Sie, was Sie zusammen machen wollen.\n- Fragen Sie Greta nach einem Tipp.",
+  },
+  "schreiben-a2-2-20": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Seit drei Tagen funktioniert Ihr Internet nicht. Schreiben Sie an die Firma „Blitznetz“.\n- Beschreiben Sie das Problem.\n- Schreiben Sie, warum das Internet wichtig für Sie ist.\n- Bitten Sie um einen schnellen Termin.",
+  },
+  "schreiben-a2-2-21": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie waren eine Woche bei Familie Brandt in Bremen. Jetzt sind Sie wieder zu Hause. Schreiben Sie eine E-Mail.\n- Bedanken Sie sich.\n- Schreiben Sie, was Ihnen am besten gefallen hat.\n- Laden Sie die Familie ein.",
+  },
+  "schreiben-a2-2-22": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihre Firma bietet einen Deutschkurs an. Schreiben Sie an Frau Vogt vom Personalbüro.\n- Sagen Sie, dass Sie mitmachen möchten.\n- Schreiben Sie, was Sie besser lernen wollen.\n- Fragen Sie, wann der Kurs stattfindet.",
+  },
+  "schreiben-a2-2-23": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihr Kollege Anton hatte einen Unfall und liegt im Krankenhaus. Schreiben Sie ihm eine E-Mail.\n- Fragen Sie, wie es ihm geht.\n- Schreiben Sie, wann Sie ihn besuchen.\n- Fragen Sie, was er braucht.",
+  },
+  "schreiben-a2-2-24": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Ihre alte Klasse trifft sich nach zehn Jahren wieder. Schreiben Sie Ihrer Schulfreundin Marlene.\n- Sagen Sie, ob Sie kommen.\n- Erzählen Sie von Ihrem Leben heute.\n- Fragen Sie nach der Übernachtung.",
+  },
+  "schreiben-a2-2-25": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie suchen eine kleine Wohnung in Leipzig. Schreiben Sie dem Vermieter, Herrn Engel.\n- Stellen Sie sich vor.\n- Schreiben Sie, was Ihnen wichtig ist.\n- Fragen Sie nach einem Besichtigungstermin.",
+  },
+  "schreiben-a2-2-26": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie möchten in einem Verein Volleyball spielen. Schreiben Sie dem Trainer, Herrn Busch.\n- Schreiben Sie, wie gut Sie spielen.\n- Fragen Sie, wann die Gruppe trainiert.\n- Fragen Sie, ob Sie einmal zusehen dürfen.",
+  },
+  "schreiben-a2-2-27": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "In der Schule Ihres Sohnes gibt es ein Sommerfest. Schreiben Sie Frau Albrecht vom Elternrat.\n- Sagen Sie, was Sie mitbringen.\n- Schreiben Sie, wann Sie helfen können.\n- Stellen Sie eine Frage zum Fest.",
+  },
+  "schreiben-a2-2-28": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie haben ein neues Hobby. Schreiben Sie Ihrem Brieffreund Klaus eine E-Mail.\n- Erzählen Sie, was Sie machen.\n- Schreiben Sie, warum es Ihnen gefällt.\n- Fragen Sie nach seinen Hobbys.",
+  },
+  "schreiben-a2-2-29": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie können Ihre Bücher nicht pünktlich zurückbringen. Schreiben Sie an die Bibliothek, Frau Stein.\n- Erklären Sie, warum es nicht geht.\n- Bitten Sie um mehr Zeit.\n- Fragen Sie, ob Sie etwas bezahlen müssen.",
+  },
+  "schreiben-a2-2-30": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie möchten Ihren Freunden Vera und Stefan tunesisches Essen kochen. Schreiben Sie ihnen.\n- Laden Sie die beiden ein.\n- Beschreiben Sie das Essen.\n- Fragen Sie, was die beiden nicht mögen.",
+  },
+  "schreiben-a2-2-31": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie waren im Hotel „Seeblick“. In der Rechnung ist ein Fehler. Schreiben Sie an das Hotel.\n- Sagen Sie, wann Sie im Hotel waren.\n- Erklären Sie den Fehler.\n- Schreiben Sie, was das Hotel machen soll.",
+  },
+  "schreiben-a2-2-32": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie möchten mit Ihrer Freundin Nora im Herbst verreisen. Schreiben Sie ihr eine E-Mail.\n- Schlagen Sie ein Ziel vor.\n- Erklären Sie, warum es Ihnen dort gefällt.\n- Schreiben Sie etwas über das Geld.",
+  },
+  "schreiben-a2-2-33": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie waren lange krank. Jetzt geht es Ihnen wieder gut. Schreiben Sie Ihrer Ärztin, Frau Doktor Mai.\n- Bedanken Sie sich.\n- Schreiben Sie, was Sie jetzt wieder machen können.\n- Fragen Sie nach einem Kontrolltermin.",
+  },
+  "schreiben-a2-2-34": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie suchen jemanden, der mit Ihnen Deutsch spricht. Schreiben Sie an die Studentin Katrin.\n- Schreiben Sie, warum Sie Hilfe brauchen.\n- Sagen Sie, was Sie Katrin dafür anbieten.\n- Schlagen Sie einen Ort vor.",
+  },
+  "schreiben-a2-2-35": {
+    level: "A2", part: 2, minWords: 30, maxWords: 40, requiredWords: 15,
+    task: "Sie haben den Schlüssel für die Haustür verloren. Schreiben Sie Ihrer Vermieterin, Frau Lang.\n- Schreiben Sie, was passiert ist.\n- Sagen Sie, wo Sie schon gesucht haben.\n- Fragen Sie nach einem neuen Schlüssel.",
   },
   "schreiben-b1-1-01": {
     level: "B1", part: 1, minWords: 80, maxWords: 80, requiredWords: 40,
