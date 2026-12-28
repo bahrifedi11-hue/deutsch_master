@@ -26,7 +26,7 @@ const _ids = [
 ];
 
 /// المواضيع في كل مستوى: واحد لكل نهار (`docs/daily_content_plan.md`).
-const _topicCount = {'A1': 56, 'A2': 70, 'B1': 84, 'B2': 12};
+const _topicCount = {'A1': 56, 'A2': 70, 'B1': 84, 'B2': 98};
 
 /// مستويات الموضوع: `conv-a1-bakery` في A1 برك.
 List<String> _levelsOf(ConversationTopic t) {
