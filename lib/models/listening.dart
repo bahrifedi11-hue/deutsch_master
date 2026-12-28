@@ -7,7 +7,7 @@ import 'exam.dart';
 
 /// المستويات اللي فيها تمارين استماع، بصوت الهاتف (التسجيلات الحقيقية
 /// تتزاد بعد النشر).
-const listeningLevels = ['A1', 'A2', 'B1'];
+const listeningLevels = ['A1', 'A2', 'B1', 'B2'];
 
 /// النجاح في تمرين: نفس نسبة الاستماع في الامتحانات التدريبية.
 const listeningPassPercent = examPassPercent;
@@ -21,10 +21,10 @@ enum ListeningKind {
   week,
   interview,
 
-  /// واحد يحكي وحدو: محاضرة ولا جولة (B1، Teil 2).
+  /// واحد يحكي وحدو: محاضرة ولا جولة (B1 Teil 2، B2 Teil 4).
   lecture,
 
-  /// زوز ضيوف، والسؤال «شكون قال هذا؟» (B1، Teil 4).
+  /// زوز ضيوف، والسؤال «شكون قال هذا؟» (B1 Teil 4، B2 Teil 3).
   discussion,
 }
 

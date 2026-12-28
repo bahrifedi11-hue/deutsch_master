@@ -8,10 +8,15 @@ import 'package:deutsch_master/models/listening.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// تمرين لكل نهار في هدف المستوى.
-const _count = {'A1': 56, 'A2': 70, 'B1': 84};
+const _count = {'A1': 56, 'A2': 70, 'B1': 84, 'B2': 98};
 
 /// المدّة التقريبية بالثواني، قريبة من الصيغة الرسمية.
-const _seconds = {'A1': (20, 45), 'A2': (30, 90), 'B1': (40, 150)};
+const _seconds = {
+  'A1': (20, 45),
+  'A2': (30, 90),
+  'B1': (40, 150),
+  'B2': (60, 150),
+};
 
 String _norm(String s) => s.toLowerCase().replaceAll(RegExp('[^a-zäöüß ]'), '');
 
@@ -78,12 +83,27 @@ void main() {
         ListeningKind.discussion,
       },
     );
+    expect(
+      {for (final u in of('B2')) u.kind},
+      {
+        ListeningKind.dialogue,
+        ListeningKind.message,
+        ListeningKind.announcement,
+        ListeningKind.radio,
+        ListeningKind.interview,
+        ListeningKind.discussion,
+        ListeningKind.lecture,
+      },
+    );
   });
 
-  test('B1: السماع كيف الصيغة الرسمية، والنقاش بين زوز معروفين', () {
-    for (final u in of('B1')) {
-      final once =
-          u.kind == ListeningKind.lecture || u.kind == ListeningKind.dialogue;
+  test('السماع كيف الصيغة الرسمية، والنقاش بين زوز معروفين', () {
+    for (final u in [...of('B1'), ...of('B2')]) {
+      // B1: Teil 2 و3 مرّة. B2: Teil 2 (مقابلة) و4 (محاضرة) مرّتين.
+      final once = u.levelCode == 'B1'
+          ? u.kind == ListeningKind.lecture || u.kind == ListeningKind.dialogue
+          : u.kind != ListeningKind.lecture &&
+                u.kind != ListeningKind.interview;
       expect(u.plays, once ? 1 : 2, reason: u.id);
       if (u.kind != ListeningKind.discussion) continue;
       final speakers = {for (final l in u.lines) l.speaker};

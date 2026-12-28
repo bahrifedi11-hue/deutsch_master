@@ -67,7 +67,7 @@
 - **القراءة**: أوّل نتيجة (حتى راسبة) هي اللي تستعمل نهارها (`reading.done_on`)، والنص يقعد مفتوح؛ النص الجديد يلزمو درسو كامل **ونهارو** (`isReadingOpen`). **الكتابة**: في A1 الاستمارة والرسالة مع بعضهم، ومن A2 مهمّة وحدة والأجزاء تتداول (`dailyWritingSets`).
 - القفل في القوائم وزرّ «التالي» (`dailySections` في `lib/widgets/daily_section.dart`: «مهمّة اليوم»، «الجديدة غدوة»، والعدّاد)، موش في `ConversationScreen.open` ولا `WritingScreen.open`.
 - **الساعة** (`lib/services/device_clock.dart`، القناة `deutsch_master/clock`): على Android التاريخ من وقت الشبكة ولا من مدّة التشغيل (`ClockAnchor`)، فتقديم ساعة الهاتف ما يحلّش مهمّة. بعد إعادة التشغيل بلا شبكة وعلى iOS: ساعة الهاتف.
-- قدّاش يلزم من موضوع لكل مستوى والحالة: `docs/daily_content_plan.md`. ترجمة المواضيع الجديدة مجمّعة في ملف لكل مستوى ومهارة (`conversations_a1.json`، `schreiben-a1-1_daily.json`، `a1_readings.json`؛ `_groupFile` في `tool/extract_content_test.dart`). الاستماع: A1 وA2 وB1 (تحت).
+- قدّاش يلزم من موضوع لكل مستوى والحالة: `docs/daily_content_plan.md`. ترجمة المواضيع الجديدة مجمّعة في ملف لكل مستوى ومهارة (`conversations_a1.json`، `schreiben-a1-1_daily.json`، `a1_readings.json`؛ `_groupFile` في `tool/extract_content_test.dart`). الاستماع: من A1 لـB2 (تحت).
 
 ### التحفيز والتذكيرات
 
@@ -101,7 +101,7 @@
 
 ### الاستماع (Hören)
 
-- 56 تمرين في A1 و70 في A2 و84 في B1 (`ListeningCatalog` في `lib/data/listening_catalog.dart`، الـmodel في `lib/models/listening.dart`، `listeningLevels`)، المعرّفات `hoeren-a1-01` ما تتبدّلش. **بصوت الهاتف** (التسجيلات الحقيقية بعد النشر)؛ B2 وC1 ما تكتبوش. في B1 زادة `lecture` (مرّة) و`discussion` (زوز ضيوف يقولو أساميهم، «شكون قال هذا؟»، الخيارات: الضيفين وBeide). الأنواع وعدد مرّات السماع من الصيغة الرسمية (`docs/listening_plan.md`).
+- 56 تمرين في A1 و70 في A2 و84 في B1 و98 في B2 (`ListeningCatalog` في `lib/data/listening_catalog.dart`، الـmodel في `lib/models/listening.dart`، `listeningLevels`)، المعرّفات `hoeren-a1-01` ما تتبدّلش. **بصوت الهاتف** (التسجيلات الحقيقية بعد النشر)؛ C1 ما كملش. في B1 زادة `lecture` (مرّة) و`discussion` (زوز ضيوف يقولو أساميهم، «شكون قال هذا؟»، الخيارات: الضيفين وBeide). الأنواع وعدد مرّات السماع من الصيغة الرسمية (`docs/listening_plan.md`).
 - الشاشات في `lib/screens/listening/`: بطاقة في «تعلّم» ← `ListeningListScreen` (تمرين جديد في النهار) ← `ListeningScreen`: الأسئلة والسماع ← التصحيح بالتفسير ← النص (`DialogueView`؛ **ما يظهرش قبل الأجوبة**) ← النهاية كان 60%، وإلا يعاود. الأجوبة تتحسب في تقرير المهارات (`Skill.listening`)، وما تدخلش للدفتر (تحتاج النص).
 - الإكمال (`completeListening`، `listening.done_on`) يتزامن، و20 XP مرّة وحدة. الاقتباس في التفسير لازم يكون حرفياً من النص (`test/listening_content_test.dart`).
 - مشتركين: `AnswerOption` (`lib/widgets/answer_option.dart`، مع القراءة) و`TaskFinished` (`task_finished.dart`، مع المحادثة).
