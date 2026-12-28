@@ -26,12 +26,12 @@ const _ids = [
 ];
 
 /// المواضيع في كل مستوى: واحد لكل نهار (`docs/daily_content_plan.md`).
-const _topicCount = {'A1': 56, 'A2': 70, 'B1': 84, 'B2': 98};
+const _topicCount = {'A1': 56, 'A2': 70, 'B1': 84, 'B2': 98, 'C1': 113};
 
 /// مستويات الموضوع: `conv-a1-bakery` في A1 برك.
 List<String> _levelsOf(ConversationTopic t) {
-  final one = RegExp(r'^conv-([ab]\d)-').firstMatch(t.id);
-  return one == null ? conversationLevels : [one[1]!.toUpperCase()];
+  final one = RegExp(r'^conv-([abc]\d)-').firstMatch(t.id);
+  return one == null ? const ['A1', 'A2', 'B1', 'B2'] : [one[1]!.toUpperCase()];
 }
 
 /// النصوص اللي تتترجم في موضوع: العنوان، ومن بعد كل وحدة.

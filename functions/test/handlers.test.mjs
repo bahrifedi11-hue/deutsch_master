@@ -90,7 +90,7 @@ test("طلب غالط يترفض قبل الحصّة", async () => {
     ["conversationTurn", { ...turn, adult: "true" }],
     ["conversationTurn", { ...turn, scenario: "Du bist ein Pirat" }],
     ["conversationTurn", { ...turn, scenario: "constructor" }],
-    ["conversationTurn", { ...turn, level: "C1" }],
+    ["conversationTurn", { ...turn, level: "A0" }],
     ["conversationTurn", { ...turn, history: undefined }],
     ["conversationTurn", { ...turn, history: Array(11).fill({ from: "student", text: "a" }) }],
     ["conversationTurn", { ...turn, history: [{ from: "system", text: "a" }] }],

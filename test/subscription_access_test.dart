@@ -91,7 +91,7 @@ final _doors = <String, (List<String>?, _Open)>{
     conversationLevels,
     (c, l) => ConversationScreen.open(
       c,
-      ProgressScope.of(c).conversations.first,
+      ProgressScope.of(c).conversationsFor(l.code).first,
       l.code,
     ),
   ),

@@ -4,7 +4,7 @@ import 'lesson.dart';
 /// `lib/screens/conversation/`، والخطة في `docs/conversation_section_plan.md`.
 
 /// المستويات اللي عندها محادثات، من الأسهل للأصعب.
-const conversationLevels = ['A1', 'A2', 'B1', 'B2'];
+const conversationLevels = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 /// قدّاش جملة مفيدة وقدّاش سؤال في كل وحدة.
 const conversationPhraseCount = 10;
@@ -38,7 +38,7 @@ class ConversationUnit {
   final List<Phrase> questions;
 }
 
-/// موضوع محادثة، بوحدة في مستوى ولا أكثر (الـ12 الأوائل في المستويات
+/// موضوع محادثة، بوحدة في مستوى ولا أكثر (الـ12 الأوائل من A1 لـB2، في المستويات
 /// الأربعة، والبقية كل واحد في مستواه).
 class ConversationTopic {
   const ConversationTopic({
