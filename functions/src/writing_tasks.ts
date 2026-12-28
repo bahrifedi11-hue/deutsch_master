@@ -862,6 +862,190 @@ export const writingTasks: Record<string, WritingTask> = {
     level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
     task: "Sie schreiben einen Forumsbeitrag zum Thema „Freiwillige Arbeit nach der Schule“.\n- Äußern Sie Ihre Meinung zu einem freiwilligen Jahr nach der Schule.\n- Nennen Sie Gründe, warum sich junge Menschen dafür entscheiden.\n- Nennen Sie mögliche Schwierigkeiten.\n- Schlagen Sie vor, wie man mehr junge Menschen gewinnen kann.",
   },
+  "schreiben-b2-1-04": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Bargeld abschaffen“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele Menschen lieber mit Karte zahlen.\n- Nennen Sie andere Möglichkeiten.\n- Nennen Sie Vorteile dieser anderen Möglichkeiten.",
+  },
+  "schreiben-b2-1-05": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Schulnoten“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele Eltern Noten wichtig finden.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-06": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Hausaufgaben“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Probleme, die zu Hause entstehen können.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-07": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Ein autofreies Stadtzentrum“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Personen, für die das schwierig wäre.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-08": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Selbstbedienungskassen“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum Supermärkte solche Kassen einführen.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-09": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Nachtzug statt Flugzeug“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum Nachtzüge wieder beliebt werden.\n- Nennen Sie Nachteile.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-10": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Unbezahlte Praktika“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum junge Leute trotzdem solche Praktika machen.\n- Nennen Sie mögliche Folgen.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-11": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Duzen am Arbeitsplatz“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Situationen, in denen das „Sie“ besser passt.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-12": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Mit Freunden alt werden“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum immer mehr ältere Menschen so wohnen möchten.\n- Nennen Sie Nachteile.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-13": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Elternzeit für Väter“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele Väter nur kurz zu Hause bleiben.\n- Nennen Sie mögliche Folgen.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-14": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Ein Tag ohne Handy“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum das vielen Menschen schwerfällt.\n- Berichten Sie von eigenen Erfahrungen.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-15": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Billige Mode“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum so viel billige Kleidung gekauft wird.\n- Nennen Sie mögliche Folgen.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-16": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „E-Scooter in der Stadt“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Probleme, die dadurch entstehen.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-17": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Geschäfte am Sonntag öffnen“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum sich manche Kunden das wünschen.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-18": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Haustiere im Büro“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Gründe, warum einige Kollegen dagegen sein könnten.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-19": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Brauchen wir noch Zoos?“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum Familien gern in den Zoo gehen.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-20": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Private Feuerwerke“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele Menschen daran festhalten.\n- Nennen Sie mögliche Folgen.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-21": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Essen vom Lieferdienst“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum so viele Menschen Essen bestellen.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-22": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Kochen als Schulfach“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Schwierigkeiten für die Schulen.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-23": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Tattoos im Beruf“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum manche Arbeitgeber sie ablehnen.\n- Nennen Sie mögliche Folgen.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-24": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Arzttermine per Video“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Situationen, in denen man persönlich zum Arzt gehen sollte.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-25": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Essen aus der Region“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Schwierigkeiten beim Einkaufen.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-26": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Kinderbilder im Netz“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum Eltern solche Bilder veröffentlichen.\n- Nennen Sie mögliche Folgen.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-27": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Ein Schuljahr im Ausland“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Gründe, warum viele Jugendliche darauf verzichten.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-28": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Oma und Opa als Babysitter“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Probleme, die dabei entstehen können.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-29": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Lernen mit kurzen Videos“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Schwächen dieser Methode.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-30": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Reparieren statt wegwerfen“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele Menschen Geräte nicht reparieren lassen.\n- Nennen Sie Vorteile.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-31": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Musik bei der Arbeit“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Tätigkeiten, bei denen Musik eher stört.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-32": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Fremdsprachen im Kindergarten“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele Eltern das wünschen.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-33": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Werbung für Kinder“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum Firmen sich an Kinder wenden.\n- Nennen Sie mögliche Folgen.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-34": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Ein Jahr Pause nach der Schule“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum sich viele Schulabgänger das wünschen.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-35": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Zum Arbeiten ins Ausland“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum Menschen diesen Schritt wagen.\n- Nennen Sie Nachteile.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-36": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Sport in der Arbeitszeit“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum Firmen solche Angebote machen.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-37": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Kinder im Restaurant“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum manche Lokale keine Kinder zulassen.\n- Nennen Sie mögliche Folgen.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-38": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Bibliotheken von heute“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum manche Menschen sie für überflüssig halten.\n- Nennen Sie Vorteile.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-39": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Gärten für alle“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Schwierigkeiten, die auftreten können.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-40": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Trinkgeld geben“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele Gäste Trinkgeld geben.\n- Nennen Sie Nachteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-41": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Fernbeziehungen“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Probleme, mit denen solche Paare leben müssen.\n- Nennen Sie Vorteile.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-42": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Gebrauchte Kleidung“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Gründe, warum manche Menschen keine gebrauchten Sachen tragen.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-43": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Leben ohne eigenes Auto“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Situationen, in denen ein Auto fehlt.\n- Nennen Sie Vorteile.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-44": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Ehrlichkeit bei Bewertungen“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele Menschen Bewertungen vertrauen.\n- Nennen Sie mögliche Folgen.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-45": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Leben auf kleiner Fläche“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Menschen, für die das nicht geeignet ist.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-46": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Handys am Esstisch“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum viele ihr Gerät nicht weglegen.\n- Nennen Sie mögliche Folgen.\n- Schlagen Sie sinnvolle Regeln vor.",
+  },
+  "schreiben-b2-1-47": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Nachbarschaftshilfe per App“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Risiken.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-b2-1-48": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Prüfungen am Computer“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Vorteile.\n- Nennen Sie Nachteile für bestimmte Personen.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-1-49": {
+    level: "B2", part: 1, minWords: 150, maxWords: 150, requiredWords: 75,
+    task: "Sie schreiben einen Forumsbeitrag zum Thema „Alte Bräuche bewahren“.\n- Äußern Sie Ihre Meinung zu diesem Thema.\n- Nennen Sie Gründe, warum manche Bräuche verschwinden.\n- Nennen Sie mögliche Folgen.\n- Schlagen Sie eine Lösung vor.",
+  },
   "schreiben-b2-2-01": {
     level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
     task: "Sie arbeiten in einem Reisebüro. Ihre Vorgesetzte, Frau Albrecht, hat Sie für nächste Woche zu einer Fortbildung angemeldet. Sie können aber nicht teilnehmen. Schreiben Sie ihr eine Nachricht.\n- Bitten Sie um Verständnis für Ihre Absage.\n- Beschreiben Sie, warum Sie nicht teilnehmen können.\n- Zeigen Sie, dass Ihnen die Fortbildung wichtig ist.\n- Machen Sie einen Vorschlag für einen späteren Zeitpunkt.",
@@ -873,6 +1057,190 @@ export const writingTasks: Record<string, WritingTask> = {
   "schreiben-b2-2-03": {
     level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
     task: "Sie sind Praktikantin oder Praktikant in einem Architekturbüro und sollen am Freitag eine Präsentation halten. Sie sind noch nicht fertig. Schreiben Sie eine Nachricht an Ihre Betreuerin, Frau Doktor Seidel.\n- Informieren Sie sie über das Problem.\n- Beschreiben Sie, was Sie schon gemacht haben.\n- Bitten Sie um konkrete Hilfe.\n- Schlagen Sie einen neuen Termin vor.",
+  },
+  "schreiben-b2-2-04": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einem Architekturbüro und haben für Mai Urlaub eingetragen. Nun möchten Sie ihn in den Juni verschieben. Schreiben Sie Ihrer Vorgesetzten, Frau Lindemann.\n- Bitten Sie um Verständnis für Ihre Situation.\n- Erklären Sie den Grund.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-05": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie teilen sich ein Büro mit fünf Kollegen und können sich wegen des Lärms kaum konzentrieren. Schreiben Sie Ihrem Abteilungsleiter, Herrn Seifert.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, wie sich der Lärm auf Ihre Arbeit auswirkt.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-06": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einem Forschungsinstitut. Sie sollten bis Freitag einen Bericht abgeben, schaffen es aber nicht rechtzeitig. Schreiben Sie Ihrer Chefin, Frau Doktor Engelhardt.\n- Entschuldigen Sie sich.\n- Erklären Sie den Grund.\n- Beschreiben Sie, was bereits fertig ist.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-07": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten seit drei Jahren in einem Hotel und haben inzwischen mehr Aufgaben. Schreiben Sie dem Hoteldirektor, Herrn Falkenberg, und bitten Sie um ein Gespräch.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, welche Aufgaben neu dazugekommen sind.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-08": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einer Druckerei. Durch Ihren Fehler hat ein Kunde zu wenige Einladungskarten bekommen. Schreiben Sie dem Kunden, Herrn Brückner.\n- Entschuldigen Sie sich.\n- Erklären Sie den Grund.\n- Zeigen Sie Verständnis für den Ärger des Kunden.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-09": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie möchten zwei Tage pro Woche von zu Hause arbeiten, weil Ihr Weg zur Arbeit sehr lang ist. Schreiben Sie Ihrer Teamleiterin, Frau Marquardt.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, welche Aufgaben Sie zu Hause erledigen können.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-10": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "In Ihrer Arztpraxis wurde ein neues Computerprogramm eingeführt, das viele Fehler hat. Schreiben Sie dem Praxisleiter, Herrn Doktor Winkler.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie zwei Probleme mit dem Programm.\n- Erklären Sie, welche Folgen das für die Patienten hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-11": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einem Pflegeheim. Wegen einer Prüfung möchten Sie Ihre Schicht mit einem Kollegen tauschen. Schreiben Sie der Pflegedienstleiterin, Frau Rosenthal.\n- Bitten Sie um Verständnis für Ihre Situation.\n- Erklären Sie den Grund.\n- Beschreiben Sie, mit wem und wann Sie tauschen möchten.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-b2-2-12": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Ihr Praktikum in einem Museum ist zu Ende. Ihr Betreuer, Herr Althaus, hat Sie sehr unterstützt. Schreiben Sie ihm.\n- Bedanken Sie sich.\n- Beschreiben Sie, was Sie gelernt haben.\n- Erklären Sie, welche Pläne Sie jetzt haben.\n- Bitten Sie um ein Arbeitszeugnis.",
+  },
+  "schreiben-b2-2-13": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "In der Kantine Ihrer Firma gibt es fast nur Pommes und Fleisch. Schreiben Sie an die Leiterin der Personalabteilung, Frau Oberländer.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie, was Ihnen und Ihren Kollegen fehlt.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-14": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einer Möbelfirma und möchten zu einer Fachmesse nach Mailand fahren. Schreiben Sie Ihrem Chef, Herrn Stadler.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, welchen Nutzen die Firma davon hat.\n- Zeigen Sie, dass Sie an die Kosten gedacht haben.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-15": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie besuchen einen Deutschkurs, der viel zu leicht für Sie ist. Schreiben Sie der Leiterin der Sprachschule, Frau Petersen.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie das Problem.\n- Erklären Sie, warum die Zeit für Sie knapp ist.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-16": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Der Spielplatz in Ihrer Straße ist verschmutzt und teilweise gefährlich. Schreiben Sie an die Stadtverwaltung, an Herrn Kleinschmidt.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie den Zustand des Platzes.\n- Erklären Sie, warum der Platz wichtig ist.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-17": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie haben zugesagt, auf dem Sommerfest Ihrer Firma eine Rede zu halten. Nun geht das nicht. Schreiben Sie der Organisatorin, Frau Wittmann.\n- Entschuldigen Sie sich.\n- Erklären Sie den Grund.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-18": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Vor dem Krankenhaus, in dem Sie arbeiten, gibt es kaum Platz für Fahrräder. Schreiben Sie dem Verwaltungsleiter, Herrn Overbeck.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, welche Probleme dadurch entstehen.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-19": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie haben einen Arbeitsvertrag bekommen, aber einige Angaben stimmen nicht mit dem Gespräch überein. Schreiben Sie der Personalchefin, Frau Neuhaus.\n- Bedanken Sie sich.\n- Beschreiben Sie, was im Vertrag anders steht.\n- Zeigen Sie, dass Sie die Stelle weiterhin möchten.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-b2-2-20": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einer Steuerkanzlei und möchten einen Englischkurs machen, weil immer mehr Kunden kein Deutsch sprechen. Schreiben Sie dem Inhaber, Herrn Mahler.\n- Erklären Sie, warum Sie schreiben.\n- Nennen Sie ein Beispiel aus Ihrem Arbeitsalltag.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-21": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Vor Ihrem Wohnhaus wird im Winter nicht gestreut, und Ihre Nachbarin ist gestürzt. Schreiben Sie der Hausverwalterin, Frau Eckert.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, was passiert ist.\n- Fragen Sie, wer für das Streuen zuständig ist.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-22": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "In der Bibliothek, in der Sie als Aushilfe arbeiten, beschweren sich viele Besucher über laute Gespräche. Schreiben Sie der Leiterin, Frau Sonntag.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, was die Besucher stört.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-23": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Ihre Chefin, Frau Baumgart, hat Sie gebeten, das Betriebsfest zu organisieren. Es gibt aber noch offene Fragen. Schreiben Sie ihr.\n- Bedanken Sie sich.\n- Beschreiben Sie, was Sie bereits vorbereitet haben.\n- Fragen Sie nach dem Geld, das Ihnen zur Verfügung steht.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-24": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie sollten morgen für Ihre Firma nach Zürich fahren, sind aber krank geworden. Schreiben Sie Ihrem Vorgesetzten, Herrn Ritter.\n- Bitten Sie um Verständnis für Ihre Situation.\n- Erklären Sie den Grund.\n- Beschreiben Sie, was für die Reise schon vorbereitet ist.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-25": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie betreuen seit Jahren die Kindermannschaft eines Handballvereins, haben aber keine Zeit mehr. Schreiben Sie dem Vorsitzenden, Herrn Drechsler.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie den Grund.\n- Zeigen Sie, dass Ihnen die Kinder wichtig sind.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-26": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Neue Mitarbeiter in Ihrer Logistikfirma bekommen kaum Hilfe. Schreiben Sie der Betriebsleiterin, Frau Hagemann.\n- Erklären Sie, warum Sie schreiben.\n- Berichten Sie von Ihrem eigenen Anfang in der Firma.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-27": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "In der Behörde, in der Sie arbeiten, wird sehr viel Papier verbraucht. Schreiben Sie dem Amtsleiter, Herrn Vollmer.\n- Erklären Sie, warum Sie schreiben.\n- Nennen Sie ein Beispiel.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-28": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Ihre Tochter hat seit fünf Wochen keinen Mathematikunterricht, weil der Lehrer krank ist. Schreiben Sie der Schulleiterin, Frau Kessler.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, warum Sie sich Sorgen machen.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-29": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie haben eine Ferienwohnung gemietet, die nicht dem Prospekt entsprach. Schreiben Sie dem Vermieter, Herrn Gerlach.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie, was anders war als im Prospekt.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-30": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie unterrichten an einer Berufsschule und möchten mit Ihrer Klasse eine Schokoladenfabrik besuchen. Schreiben Sie dem Besucherservice, an Frau Lorenz.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie Ihre Gruppe.\n- Stellen Sie zwei Fragen zum Ablauf.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-31": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Ihr Sohn kommt in die Schule, und Sie möchten morgens später anfangen. Schreiben Sie Ihrem Chef in der Wäscherei, Herrn Böttcher.\n- Bitten Sie um Verständnis für Ihre Situation.\n- Erklären Sie den Grund.\n- Zeigen Sie, dass die Arbeit nicht darunter leidet.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-32": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Ihre Stromrechnung ist doppelt so hoch wie im letzten Jahr. Schreiben Sie dem Kundenberater der Stadtwerke, Herrn Hübner.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, warum Ihnen die Rechnung falsch vorkommt.\n- Schlagen Sie vor, wie man die Sache klären kann.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-b2-2-33": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "In Ihrem Projektteam gibt es Streit über die Verteilung der Arbeit. Schreiben Sie der Projektleiterin, Frau Behrens.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie den Konflikt, ohne jemanden zu beleidigen.\n- Erklären Sie, welche Folgen er für das Projekt hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-34": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einem Kindergarten, in dem viele Spielsachen kaputt sind. Schreiben Sie der Trägerin der Einrichtung, Frau Steinbach.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, was die Kinder am dringendsten brauchen.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-35": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einem Restaurant. Der Gemüselieferant kommt ständig zu spät. Schreiben Sie dem Geschäftsführer des Lieferanten, Herrn Kaminski.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie, was in letzter Zeit passiert ist.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-b2-2-36": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Die Feuerwehr Ihres Ortes plant einen Tag der offenen Tür. Sie sind freiwilliges Mitglied und haben Ideen. Schreiben Sie dem Leiter, Herrn Schäfer.\n- Erklären Sie, warum Sie schreiben.\n- Stellen Sie zwei Ideen vor.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Bieten Sie Ihre Hilfe an.",
+  },
+  "schreiben-b2-2-37": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie bewerben sich um eine Stelle und möchten Ihren früheren Professor, Herrn Doktor Lindner, als Referenz angeben. Schreiben Sie ihm.\n- Erklären Sie, warum Sie schreiben.\n- Erinnern Sie ihn daran, woher er Sie kennt.\n- Beschreiben Sie die Stelle.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-b2-2-38": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie betreiben ein kleines Café. Vor der Tür wird seit Wochen gebaut, und die Gäste bleiben weg. Schreiben Sie dem Bauleiter, Herrn Petzold.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Beschreiben Sie, was Sie besonders stört.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-39": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie studieren Biologie und möchten im Sommer ein Praktikum in einem Naturpark machen. Schreiben Sie der Leiterin, Frau Wolters.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie Ihre bisherigen Erfahrungen.\n- Schlagen Sie einen Zeitraum vor.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-b2-2-40": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie haben beim Amt wichtige Unterlagen abgegeben, die nun verschwunden sind. Schreiben Sie der zuständigen Mitarbeiterin, Frau Radke.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, wann und wo Sie die Unterlagen abgegeben haben.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-41": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Ihre Großmutter wurde in einem Krankenhaus sehr gut betreut. Schreiben Sie der Klinikleiterin, Frau Doktor Sievers.\n- Bedanken Sie sich.\n- Beschreiben Sie eine Situation, die Sie beeindruckt hat.\n- Nennen Sie etwas, was man noch verbessern könnte.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-42": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Das Schwimmbad schließt seit Kurzem schon um 18 Uhr. Für Berufstätige ist das ungünstig. Schreiben Sie dem Betreiber, Herrn Hoffmeister.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Erklären Sie, wen die neue Regelung besonders trifft.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-43": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten in einer Buchhandlung, in die immer weniger junge Leute kommen. Schreiben Sie der Inhaberin, Frau Wegmann.\n- Erklären Sie, warum Sie schreiben.\n- Stellen Sie Ihre Idee vor.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Erläutern Sie den Nutzen für beide Seiten.",
+  },
+  "schreiben-b2-2-44": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie bekommen auch abends und am Wochenende dienstliche Nachrichten. Schreiben Sie Ihrer Chefin in der Werbeagentur, Frau Tillmann.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-45": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "In Ihrer Fabrik sollen die Pausen kürzer werden. Schreiben Sie der Vorsitzenden des Betriebsrats, Frau Schuster.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, warum die Pausen wichtig sind.\n- Fragen Sie nach der rechtlichen Situation.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-46": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Ihr Nachbar Herr Imhoff hat sich beschwert, weil Sie auf dem Balkon grillen. Schreiben Sie ihm einen höflichen Brief.\n- Entschuldigen Sie sich.\n- Zeigen Sie Verständnis für seinen Ärger.\n- Erklären Sie Ihre Sicht.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-47": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie sind Elternvertreter in einer Grundschule. Viele Eltern verstehen bei den Treffen nur wenig Deutsch. Schreiben Sie dem Schulleiter, Herrn Wiesner.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, was beim letzten Treffen passiert ist.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-48": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie sind vor vier Monaten ausgezogen und haben Ihre Kaution noch nicht zurückbekommen. Schreiben Sie Ihrem früheren Vermieter, Herrn Thoma.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie die Situation.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-b2-2-49": {
+    level: "B2", part: 2, minWords: 100, maxWords: 100, requiredWords: 50,
+    task: "Sie arbeiten bei einem ambulanten Pflegedienst und besuchen Ihre Patienten mit dem eigenen Auto. Schreiben Sie der Geschäftsführerin, Frau Mertens.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, welche Schwierigkeiten es gibt.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
   },
   "schreiben-c1-1-01": {
     level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
@@ -886,6 +1254,218 @@ export const writingTasks: Record<string, WritingTask> = {
     level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
     task: "Für das Internetforum „Medien im Gespräch“ verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Kann man sich allein über soziale Medien gut informieren?\n- Erklären Sie, weshalb viele Menschen Nachrichten nur noch dort lesen.\n- Beschreiben Sie anhand eines Beispiels einen Vorteil.\n- Nennen Sie Gefahren.\n- Erläutern Sie, wie man lernen kann, Quellen zu prüfen.",
   },
+  "schreiben-c1-1-04": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollte die Vier-Tage-Woche bei vollem Lohn zur Regel werden?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Erläutern Sie, welche Branchen davon profitieren könnten.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-05": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollte der Staat die Höhe der Mieten begrenzen?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche weiteren Maßnahmen sinnvoll wären.",
+  },
+  "schreiben-c1-1-06": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Soll der Staat stark gezuckerte Getränke durch eine Steuer verteuern?\n- Erläutern Sie, warum der hohe Zuckerkonsum problematisch ist.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-07": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten gedruckte Schulbücher vollständig durch digitale Medien ersetzt werden?\n- Nennen Sie Vorteile.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eigener Lernerfahrungen.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-08": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Ist es noch vertretbar, für einen kurzen Urlaub zu fliegen?\n- Erläutern Sie, warum Kurzreisen mit dem Flugzeug so beliebt sind.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-09": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Tragen bekannte Persönlichkeiten eine besondere Verantwortung für ihr Verhalten?\n- Erläutern Sie, welchen Einfluss Prominente auf junge Menschen haben.\n- Nennen Sie Risiken.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-10": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten mehr Kameras an öffentlichen Orten installiert werden?\n- Nennen Sie Vorteile.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-11": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Theater und Museen weiterhin mit öffentlichen Mitteln unterstützt werden?\n- Erläutern Sie, welche Aufgaben kulturelle Einrichtungen haben.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-12": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten alle jungen Menschen ein Jahr lang für die Gesellschaft arbeiten müssen?\n- Nennen Sie Vorteile.\n- Erläutern Sie, welche Schwierigkeiten bei der Umsetzung entstehen.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-13": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollte jeder Mensch automatisch als Organspender gelten, solange er nicht widerspricht?\n- Erläutern Sie, warum es zu wenige Spenderorgane gibt.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-14": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Schaden englische Wörter der deutschen Sprache?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-15": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Beschäftigte gesetzlich verpflichtet sein, sich regelmäßig weiterzubilden?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-16": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten beliebte Reiseziele die Zahl der Besucher begrenzen?\n- Erläutern Sie, wie Einheimische unter dem Massentourismus leiden.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-17": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Forscherinnen und Forscher sich stärker an öffentlichen Debatten beteiligen?\n- Erläutern Sie, warum manche Menschen der Wissenschaft misstrauen.\n- Nennen Sie Vorteile.\n- Nennen Sie Risiken.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-18": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Darf der Staat wichtige Aufgaben den Freiwilligen überlassen?\n- Erläutern Sie, was Menschen dazu bewegt, sich freiwillig zu engagieren.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-19": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten selbstfahrende Autos den Menschen am Steuer eines Tages ganz ersetzen?\n- Nennen Sie Vorteile.\n- Erläutern Sie, welche rechtlichen und moralischen Fragen offen sind.\n- Gehen Sie auf ein Gegenargument ein.\n- Geben Sie einen Ausblick auf die Zukunft.",
+  },
+  "schreiben-c1-1-20": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Werden Kinder heute zu viel gelobt?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eines Beispiels.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-21": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Bewerbungen künftig ohne Namen, Foto und Alter eingereicht werden?\n- Erläutern Sie, wie Vorurteile die Auswahl beeinflussen.\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-22": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Haben wir verlernt, Stille auszuhalten?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Erläutern Sie, welche Wirkung Stille auf den Menschen haben kann.\n- Argumentieren Sie anhand eines Beispiels.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-23": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollte man vor dem Kauf eines Hundes eine Prüfung ablegen müssen?\n- Erläutern Sie, welche Probleme durch unüberlegte Käufe entstehen.\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-24": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Kann ein von künstlicher Intelligenz erzeugtes Bild Kunst sein?\n- Erläutern Sie, was ein Kunstwerk Ihrer Meinung nach ausmacht.\n- Nennen Sie Risiken.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-25": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sind Versuche an Tieren für die medizinische Forschung noch zu rechtfertigen?\n- Erläutern Sie, wozu solche Versuche durchgeführt werden.\n- Gehen Sie auf ein Gegenargument ein.\n- Nennen Sie andere Möglichkeiten.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-26": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sind feste Quoten der richtige Weg zu mehr Gleichberechtigung?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche weiteren Veränderungen notwendig sind.",
+  },
+  "schreiben-c1-1-27": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Was kann eine Gesellschaft gegen die Einsamkeit älterer Menschen unternehmen?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Erläutern Sie, welche Folgen Einsamkeit haben kann.\n- Argumentieren Sie anhand eines Beispiels.\n- Schlagen Sie konkrete Maßnahmen vor.",
+  },
+  "schreiben-c1-1-28": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Dialekte in Schule und Beruf mehr Platz bekommen?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Nennen Sie Vorteile.\n- Argumentieren Sie anhand eigener Erlebnisse mit Dialekten.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-29": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Straßen umbenannt werden, die nach historisch belasteten Personen heißen?\n- Erläutern Sie, warum Straßennamen mehr sind als eine Adresse.\n- Gehen Sie auf ein Gegenargument ein.\n- Nennen Sie andere Möglichkeiten.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-30": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Kann ein reines Online-Studium die Universität vor Ort ersetzen?\n- Nennen Sie Vorteile.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eines Beispiels.\n- Geben Sie einen Ausblick auf die Zukunft.",
+  },
+  "schreiben-c1-1-31": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Müssen Anwohner den Bau von Windkraftanlagen hinnehmen?\n- Erläutern Sie, warum es Widerstand gegen Windräder gibt.\n- Gehen Sie auf ein Gegenargument ein.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-32": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollte das Wahlalter bei allen Wahlen auf sechzehn Jahre gesenkt werden?\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche Voraussetzungen dafür erfüllt sein müssten.",
+  },
+  "schreiben-c1-1-33": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Verschärfen private Schulen die soziale Ungleichheit?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Erläutern Sie, welche Auswirkungen das auf staatliche Schulen hat.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-34": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Brauchen wir einen anderen Umgang mit Fehlern?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Nennen Sie mögliche Folgen.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, wie Betriebe und Schulen offener mit Fehlern umgehen könnten.",
+  },
+  "schreiben-c1-1-35": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollte man im Internet nur noch unter seinem echten Namen schreiben dürfen?\n- Erläutern Sie, wie sich der Umgangston im Netz verändert hat.\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-36": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Supermärkte gesetzlich verpflichtet werden, unverkaufte Lebensmittel zu spenden?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, was jeder Einzelne beitragen kann.",
+  },
+  "schreiben-c1-1-37": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Muss das Rentenalter angesichts der steigenden Lebenserwartung weiter angehoben werden?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Gehen Sie auf ein Gegenargument ein.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche flexiblen Modelle denkbar wären.",
+  },
+  "schreiben-c1-1-38": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Können zufällig ausgewählte Bürgerräte die Demokratie stärken?\n- Erläutern Sie, warum sich viele Menschen von der Politik nicht vertreten fühlen.\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-39": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Lohnt es sich für eine Stadt, Olympische Spiele auszurichten?\n- Nennen Sie Vorteile.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, unter welchen Bedingungen Sie einer Bewerbung zustimmen würden.",
+  },
+  "schreiben-c1-1-40": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Gesundheitsdaten zentral gespeichert und der Forschung zur Verfügung gestellt werden?\n- Nennen Sie Vorteile.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-41": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten zugewanderte Eltern mit ihren Kindern zu Hause Deutsch sprechen?\n- Erläutern Sie, warum diese Frage so emotional diskutiert wird.\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-42": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Studieren in Deutschland zu viele junge Menschen?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Erläutern Sie, welche Folgen der Mangel an Handwerkern hat.\n- Argumentieren Sie anhand eines Beispiels.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-43": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollte der Wasserverbrauch in trockenen Sommern begrenzt werden?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-44": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten soziale Netzwerke für Kinder unter sechzehn verboten werden?\n- Nennen Sie Risiken.\n- Gehen Sie auf ein Gegenargument ein.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-45": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Macht weniger Besitz glücklicher?\n- Erklären Sie die Ursachen dieser Entwicklung.\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Argumentieren Sie anhand eines Beispiels.",
+  },
+  "schreiben-c1-1-46": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sind kostenlose Internetdienste in Wahrheit zu teuer?\n- Erläutern Sie, wie kostenlose Dienste Geld verdienen.\n- Nennen Sie Risiken.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-47": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Schülerinnen und Schüler noch jahrhundertealte Literatur lesen?\n- Erläutern Sie, warum viele Jugendliche ältere Texte ablehnen.\n- Nennen Sie Vorteile.\n- Argumentieren Sie anhand eines Beispiels.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-48": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sagt das Wirtschaftswachstum etwas über das Wohlergehen der Menschen aus?\n- Erläutern Sie, was bei der üblichen Berechnung unberücksichtigt bleibt.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Nennen Sie andere Möglichkeiten.",
+  },
+  "schreiben-c1-1-49": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sind die hohen Ausgaben für die Raumfahrt gerechtfertigt?\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Nehmen Sie Stellung zu privaten Unternehmen in der Raumfahrt.\n- Geben Sie einen Ausblick auf die Zukunft.",
+  },
+  "schreiben-c1-1-50": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Müssen nachträglich veränderte Fotos in der Werbung gekennzeichnet werden?\n- Erläutern Sie, welche Wirkung solche Bilder haben.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-51": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollte der Staat Menschen stärker ermutigen, ein eigenes Unternehmen zu gründen?\n- Erläutern Sie, was viele Menschen von einer Gründung abhält.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-52": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten in Städten Parkplätze in Grünflächen umgewandelt werden?\n- Nennen Sie Vorteile.\n- Gehen Sie auf ein Gegenargument ein.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, wie ein fairer Kompromiss aussehen könnte.",
+  },
+  "schreiben-c1-1-53": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Wie lässt sich Kinderarmut in wohlhabenden Gesellschaften wirksam bekämpfen?\n- Erläutern Sie, woran man Kinderarmut im Alltag erkennt.\n- Nennen Sie mögliche Folgen.\n- Gehen Sie auf ein Gegenargument ein.\n- Schlagen Sie konkrete Schritte vor.",
+  },
+  "schreiben-c1-1-54": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Sollten Patente auf lebenswichtige Arzneimittel zeitweise aufgehoben werden können?\n- Erläutern Sie, wozu Patente dienen.\n- Gehen Sie auf ein Gegenargument ein.\n- Argumentieren Sie anhand eines Beispiels.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
+  "schreiben-c1-1-55": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Dürfen Programme über Kredite, Stellen oder Strafen entscheiden?\n- Nennen Sie Vorteile.\n- Nennen Sie Risiken.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie, welche Regeln sinnvoll wären.",
+  },
+  "schreiben-c1-1-56": {
+    level: "C1", part: 1, minWords: 230, maxWords: 230, requiredWords: 115,
+    task: "Für ein Internetforum verfassen Sie einen Diskussionsbeitrag zu diesem Thema: Darf man über alles lachen?\n- Erläutern Sie, welche Funktion Humor in einer Gesellschaft erfüllt.\n- Argumentieren Sie anhand eines Beispiels.\n- Gehen Sie auf ein Gegenargument ein.\n- Äußern Sie Ihre Meinung zu diesem Thema.",
+  },
   "schreiben-c1-2-01": {
     level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
     task: "Sie haben für viel Geld an einem Wochenendseminar teilgenommen, das nicht der Beschreibung entsprach. Schreiben Sie eine Beschwerde an den Leiter des Instituts, Herrn Wegener.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie, was nicht der Ankündigung entsprach.\n- Erklären Sie, welche Folgen das für Sie hatte.\n- Schlagen Sie eine Lösung vor.",
@@ -897,5 +1477,217 @@ export const writingTasks: Record<string, WritingTask> = {
   "schreiben-c1-2-03": {
     level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
     task: "Sie leiten ein Projekt für einen wichtigen Kunden. Der vereinbarte Termin kann nicht eingehalten werden. Schreiben Sie an die Ansprechpartnerin des Kunden, Frau Doktor Brehm.\n- Informieren Sie sie über die Verzögerung und entschuldigen Sie sich.\n- Erklären Sie die Ursachen.\n- Beschreiben Sie, was Sie bereits unternommen haben.\n- Schlagen Sie einen neuen Zeitplan vor.",
+  },
+  "schreiben-c1-2-04": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie arbeiten als freie Übersetzerin oder freier Übersetzer. Ein guter Kunde, Herr Dorn, bietet Ihnen einen eiligen Auftrag an, den Sie nicht annehmen können. Schreiben Sie ihm.\n- Bedanken Sie sich.\n- Erklären Sie den Grund.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-05": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie haben eine schriftliche Beurteilung Ihrer Arbeit erhalten, die Sie teilweise ungerecht finden. Schreiben Sie der Personalleiterin, Frau Eisenberg.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Erklären Sie, mit welchem Punkt Sie nicht einverstanden sind.\n- Argumentieren Sie anhand eines Beispiels.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-06": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "An Ihrer Schule streiten sich zwei Gruppen von Lehrkräften über den Umgang mit Handys. Schreiben Sie dem Direktor, Herrn Falk.\n- Erklären Sie, warum Sie schreiben.\n- Stellen Sie beide Standpunkte sachlich dar.\n- Beschreiben Sie die Folgen für die Schüler.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-07": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "In Ihrem Schlafzimmer hat sich Schimmel gebildet, und die Vermieterin, Frau Tresser, reagiert nicht. Schreiben Sie ihr.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie den Schaden und was Sie bisher unternommen haben.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-08": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie organisieren die Vortragsreihe eines Kulturvereins und möchten die Historikerin Frau Doktor Amsel als Rednerin gewinnen. Schreiben Sie ihr.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, warum gerade diese Rednerin für Sie interessant ist.\n- Informieren Sie über Termin, Ort und Honorar.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-09": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihre Bildungsreise nach Prag wurde anders durchgeführt als angekündigt. Schreiben Sie dem Kundendienstleiter, Herrn Ostermann.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie zwei wesentliche Abweichungen vom Programm.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Schlagen Sie eine Lösung vor.",
+  },
+  "schreiben-c1-2-10": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie schreiben eine Masterarbeit und brauchen wegen einer Erkrankung mehr Zeit. Schreiben Sie dem Vorsitzenden des Prüfungsausschusses, Herrn Professor Gerstner.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie den Grund.\n- Beschreiben Sie den aktuellen Stand der Arbeit.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-11": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Die Stadt will die Unterstützung für Ihren Chor streichen. Schreiben Sie der Leiterin des Kulturamts, Frau Hennig.\n- Erklären Sie, warum Sie schreiben.\n- Erläutern Sie, was der Chor für die Stadt leistet.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-12": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Eine Autowerkstatt berechnet Ihnen Arbeiten, die Sie nicht in Auftrag gegeben haben. Schreiben Sie dem Inhaber, Herrn Krumm.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Erklären Sie, welche Punkte der Rechnung nicht stimmen.\n- Verweisen Sie auf das, was vereinbart war.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-13": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "In Ihrer Abteilung wird die Stelle der Teamleitung frei. Sie möchten sich dafür empfehlen. Schreiben Sie der Bereichsleiterin, Frau Doktor Kern.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, was Sie für die Aufgabe qualifiziert.\n- Skizzieren Sie eine Idee für das Team.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-14": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Durch Ihr Versehen wurde eine Mitgliederliste mit Adressen an Außenstehende verschickt. Schreiben Sie dem Vereinsvorsitzenden, Herrn Mattern.\n- Entschuldigen Sie sich.\n- Schildern Sie, wie es dazu gekommen ist.\n- Erklären Sie, was Sie bereits unternommen haben.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-15": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihr kleiner Verlag möchte den Vertrag mit einer Druckerei nicht verlängern. Schreiben Sie der Geschäftsführerin der Druckerei, Frau Albers.\n- Bedanken Sie sich.\n- Erklären Sie den Grund.\n- Zeigen Sie, dass Ihnen die Entscheidung schwerfällt.\n- Machen Sie einen Vorschlag für die Zeit bis zum Vertragsende.",
+  },
+  "schreiben-c1-2-16": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Die Volkshochschule, an der Sie unterrichten, ist für Menschen im Rollstuhl nicht zugänglich. Schreiben Sie dem Leiter, Herrn Sandmann.\n- Erklären Sie, warum Sie schreiben.\n- Schildern Sie einen konkreten Fall.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-17": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "In der Firmenzeitung wird ein Projekt gelobt, das hauptsächlich Ihre Kollegin entwickelt hat. Genannt werden nur Sie. Schreiben Sie dem Redaktionsleiter, Herrn Ullmann.\n- Bedanken Sie sich.\n- Stellen Sie richtig, wer woran gearbeitet hat.\n- Erklären Sie, warum Ihnen die Korrektur wichtig ist.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-18": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie möchten einen Schüleraustausch zwischen Ihrer Schule in Tunis und einem Gymnasium in Lübeck aufbauen. Schreiben Sie der dortigen Schulleiterin, Frau Petersdorf.\n- Erklären Sie, warum Sie schreiben.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Machen Sie einen Vorschlag für den Anfang.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-19": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Unter Ihrem Fenster hat ein Restaurant bis nach Mitternacht Tische im Freien. Schreiben Sie der Wirtin, Frau Castell.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie, wodurch Sie gestört werden.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-20": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie renovieren ein altes Haus und haben unter der Farbe Wandmalereien entdeckt. Schreiben Sie der Restauratorin Frau Lindwurm.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie Ihre Entdeckung.\n- Stellen Sie zwei konkrete Fragen.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-21": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihre Tischlerei kann eine Einbauküche nicht rechtzeitig liefern. Schreiben Sie dem Kunden, Herrn Rautenberg.\n- Entschuldigen Sie sich.\n- Erklären Sie den Grund.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-22": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Seit Monaten bekommen Sie von Ihrem Betreuer keine Rückmeldung zu Ihrer Doktorarbeit. Schreiben Sie der Leiterin des Graduiertenzentrums, Frau Doktor Vogler.\n- Erklären Sie, warum Sie schreiben.\n- Erläutern Sie, wie sich die Situation auf Ihre Arbeit auswirkt.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-23": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "In dem Krankenhaus, in dem Sie arbeiten, kündigen viele neue Pflegekräfte schon nach kurzer Zeit. Schreiben Sie der Pflegedirektorin, Frau Matthiesen.\n- Erklären Sie, warum Sie schreiben.\n- Nennen Sie die Gründe, die Ihnen bekannt sind.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-24": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie haben auf einem Flohmarkt ein Gemälde gekauft und erfahren, dass es einem Museum gestohlen wurde. Schreiben Sie der Direktorin, Frau Steglitz.\n- Erklären Sie, warum Sie schreiben.\n- Schildern Sie, wie Sie zu dem Bild gekommen sind.\n- Erklären Sie, woran Sie die Herkunft erkannt haben.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-25": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihre Firma will alle Beschäftigten an fünf Tagen ins Büro zurückholen. Sie vertreten Ihre Abteilung. Schreiben Sie dem Geschäftsführer, Herrn Landgraf.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Argumentieren Sie anhand eines Beispiels.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-26": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihre Hausarbeit an der Universität wurde schlecht bewertet, und die Begründung überzeugt Sie nicht. Schreiben Sie der Dozentin, Frau Doktor Imhof.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Räumen Sie eine eigene Schwäche ein.\n- Erklären Sie, welche Begründung Sie nicht überzeugt.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-27": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihr Antrag auf Anerkennung Ihres Berufsabschlusses wurde abgelehnt. Schreiben Sie dem zuständigen Referatsleiter, Herrn Bachmann.\n- Erklären Sie, warum Sie schreiben.\n- Begründen Sie, warum Sie die Entscheidung für falsch halten.\n- Schlagen Sie einen Weg vor, die fehlenden Nachweise zu erbringen.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-28": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Die Firma, bei der Sie arbeiten, plant eine Werbung, die ältere Menschen lächerlich macht. Schreiben Sie der Marketingleiterin, Frau Sperling.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Erklären Sie, was Sie an der Werbung stört.\n- Weisen Sie auf mögliche Folgen für die Firma hin.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-29": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie koordinieren Freiwillige in einer Kleiderkammer, die überlastet sind. Schreiben Sie dem Vorsitzenden des Trägervereins, Herrn Pastor Lüders.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie die Lage der Freiwilligen.\n- Erklären Sie, was ohne Veränderungen passieren würde.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-30": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihr Unternehmen zieht an den Stadtrand. Viele Kollegen sind beunruhigt. Schreiben Sie als Teamsprecher der Leiterin der Verwaltung, Frau Hollmann.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Geben Sie die Sorgen der Belegschaft wieder.\n- Stellen Sie zwei Fragen zur Planung.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-31": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "An einer Kreuzung nahe einer Grundschule kommt es immer wieder zu Unfällen. Schreiben Sie dem Verkehrsdezernenten, Herrn Asmus.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie die Gefahr anhand konkreter Beobachtungen.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-32": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihre Vorgesetzte, Frau Doktor Winter, bietet Ihnen die Leitung einer Filiale in Rostock an. Sie möchten nicht annehmen. Schreiben Sie ihr.\n- Bedanken Sie sich.\n- Erklären Sie den Grund.\n- Zeigen Sie, dass Sie weiterhin gern für die Firma arbeiten.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-33": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie leiten ein kleines Hotel. Eine Gästin, Frau Hallstein, hat sich über Sauberkeit und Personal beschwert, größtenteils zu Recht. Schreiben Sie ihr.\n- Entschuldigen Sie sich.\n- Gehen Sie auf die einzelnen Kritikpunkte ein.\n- Erklären Sie, was Sie bereits geändert haben.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-34": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie arbeiten an einem Projekt über Olivenbäume und Trockenheit und suchen ein Labor als Partner. Schreiben Sie der Institutsleiterin, Frau Professorin Eichler.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie das Projekt in wenigen Sätzen.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-35": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie sind Mitglied einer Bürgerinitiative, deren Ton Ihnen zu aggressiv geworden ist. Schreiben Sie der Sprecherin, Frau Ruprecht.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Begründen Sie, warum Sie Ihre Mitarbeit beenden.\n- Machen Sie deutlich, dass Sie das Ziel weiterhin unterstützen.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-36": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie haben für eine Agentur Fotos gemacht. Trotz einer Mahnung wurde Ihre Rechnung nicht bezahlt. Schreiben Sie dem Inhaber, Herrn Tesche.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Fassen Sie die bisherigen Ereignisse zusammen.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-37": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "In Ihrer Behörde häufen sich Konflikte mit verärgerten Bürgern. Schreiben Sie der Amtsleiterin, Frau Doktor Seidel.\n- Erklären Sie, warum Sie schreiben.\n- Nennen Sie ein Beispiel.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-38": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie leiten ein kleines Festival. Ein bereits ausverkauftes Konzert muss ausfallen. Schreiben Sie der wichtigsten Förderin, Frau Baronin Hohenfels.\n- Entschuldigen Sie sich.\n- Erklären Sie den Grund.\n- Erklären Sie, was mit den verkauften Karten geschieht.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-39": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie leiten eine Abteilung und möchten künftig nur noch vier Tage arbeiten. Schreiben Sie dem Vorstand, Herrn Doktor Behrendt.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie den Grund.\n- Entkräften Sie mögliche Bedenken.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-40": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Eine alte Schmiede in Ihrem Dorf soll für einen Parkplatz abgerissen werden. Schreiben Sie der Leiterin der Denkmalbehörde, Frau Doktor Ziegler.\n- Erklären Sie, warum Sie schreiben.\n- Erläutern Sie die Bedeutung des Gebäudes.\n- Gehen Sie auf die Argumente der Gemeinde ein.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-41": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Eine begabte Schülerin aus Ihrer Klasse kann sich das Musikinternat nicht leisten. Schreiben Sie der Vorsitzenden einer Stiftung, Frau von Rehden.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie die Fähigkeiten der Schülerin.\n- Schildern Sie ihre familiäre Situation mit Taktgefühl.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-42": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Eine Zeitung hat über Ihr Restaurant falsche Behauptungen veröffentlicht. Schreiben Sie dem Chefredakteur, Herrn Merten.\n- Erklären Sie, warum Sie schreiben.\n- Stellen Sie die Tatsachen richtig.\n- Erklären Sie, welche Folgen das für Sie hat.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-43": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihr kleiner Blumenladen kann eine Rate des Kredits nicht pünktlich zahlen. Schreiben Sie dem Kundenberater der Bank, Herrn Seidler.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie den Grund.\n- Zeigen Sie, dass sich die Lage bald bessern wird.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-44": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie möchten in Ihrem Stadtteil einen Ort einrichten, an dem man Werkzeug leihen kann. Schreiben Sie dem Leiter des Bürgerhauses, Herrn Kuhnert.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, wie das Angebot organisiert werden soll.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-45": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihr Lieferant für Stoffe lässt seine Ware offenbar unter schlechten Bedingungen herstellen. Schreiben Sie dem Exportleiter, Herrn Doktor Falkner.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Nennen Sie die Vorwürfe und Ihre Quelle.\n- Machen Sie Ihre Haltung deutlich.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-46": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Der Inhaber der Bäckerei, in der Sie arbeiten, Herr Kleiber, geht in Rente und hat keinen Nachfolger. Sie möchten den Betrieb übernehmen. Schreiben Sie ihm.\n- Bedanken Sie sich.\n- Erklären Sie, warum Sie den Betrieb übernehmen möchten.\n- Skizzieren Sie, wie die Übergabe ablaufen könnte.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-47": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Nach dem Stadtfest lagen überall Plastikbecher. Sie sind in einer Umweltgruppe aktiv. Schreiben Sie der Organisatorin, Frau Lemke.\n- Beginnen Sie höflich, indem Sie etwas Positives nennen.\n- Beschreiben Sie das Ausmaß des Problems.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-48": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Im Krankenhaus, in dem Sie arbeiten, übersetzen oft Kinder für ihre Eltern. Schreiben Sie dem ärztlichen Direktor, Herrn Professor Stein.\n- Erklären Sie, warum Sie schreiben.\n- Nennen Sie ein Beispiel.\n- Nennen Sie mögliche Folgen.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-49": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ein Schüler Ihrer Berufsschule soll abgeschoben werden. Schreiben Sie der Vorsitzenden der Härtefallkommission, Frau Doktor Reimann.\n- Erklären Sie, warum Sie schreiben.\n- Beschreiben Sie, wie sich der Schüler entwickelt hat.\n- Erklären Sie, welche Folgen eine Abschiebung hätte.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-50": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ein direktes Gespräch mit einem Kollegen, der ständig laut telefoniert und andere unterbricht, blieb erfolglos. Schreiben Sie Ihrer Vorgesetzten, Frau Adler.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, was Sie bereits versucht haben.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-51": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie wohnen in einem Haus mit vierzig Eigentumswohnungen und schlagen eine Solaranlage auf dem Dach vor. Schreiben Sie dem Verwalter, Herrn Reichelt.\n- Erklären Sie, warum Sie schreiben.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Gehen Sie auf die Bedenken einiger Eigentümer ein.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-52": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie waren drei Jahre lang Elternsprecher und möchten das Amt vorzeitig abgeben. Schreiben Sie der Schulleiterin, Frau Doktor Thielen.\n- Bedanken Sie sich.\n- Erklären Sie den Grund.\n- Sprechen Sie ein Thema an, das noch offen ist.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-53": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie haben eine einfache App entwickelt, die ältere Menschen an Medikamente erinnert. Schreiben Sie der Leiterin eines Seniorenheims, Frau Wiegand.\n- Erklären Sie, warum Sie schreiben.\n- Erläutern Sie den Nutzen für beide Seiten.\n- Entkräften Sie Bedenken zum Datenschutz.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-54": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Ihre Firma will Sie gegen Ihren Willen in eine andere Abteilung versetzen. Schreiben Sie dem Personalchef, Herrn Doktor Zeller.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, welche Nachteile die Versetzung hätte.\n- Zeigen Sie Verständnis für die Situation der anderen Seite.\n- Machen Sie einen Vorschlag.",
+  },
+  "schreiben-c1-2-55": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie forschen über tunesische Arbeiter im Ruhrgebiet und möchten das Archiv einer Zeche nutzen, das nicht öffentlich ist. Schreiben Sie dem Archivleiter, Herrn Doktor Wessling.\n- Erklären Sie, warum Sie schreiben.\n- Erklären Sie, welche Unterlagen Sie einsehen möchten.\n- Sichern Sie den Schutz persönlicher Daten zu.\n- Bitten Sie um eine Rückmeldung.",
+  },
+  "schreiben-c1-2-56": {
+    level: "C1", part: 2, minWords: 120, maxWords: 120, requiredWords: 60,
+    task: "Sie verlassen nach zwanzig Jahren Ihre Firma. Schreiben Sie der Gründerin, Frau Doktor Hellmer.\n- Bedanken Sie sich.\n- Erinnern Sie an ein gemeinsames Erlebnis.\n- Äußern Sie taktvoll eine Kritik.\n- Machen Sie einen Vorschlag.",
   },
 };

@@ -1,0 +1,2026 @@
+{
+  "schreiben-b2-2-04/title": {
+    "text": "Reporter ses congés au dernier moment",
+    "source": "e9e1ee4b"
+  },
+  "schreiben-b2-2-04/situation": {
+    "text": "Vous travaillez dans un cabinet d’architectes et avez posé des congés en mai. Vous voulez les reporter en juin. Écrivez à votre supérieure, Mme [[Lindemann]].",
+    "source": "533f9296"
+  },
+  "schreiben-b2-2-04/points/0/translation": {
+    "text": "Demandez de la compréhension pour votre situation.",
+    "source": "4a6bfb4e"
+  },
+  "schreiben-b2-2-04/points/1/translation": {
+    "text": "Expliquez la raison.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b2-2-04/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-04/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-04/choices/0/prompt": {
+    "text": "Quelle phrase convient à un message formel ?",
+    "source": "02f79782"
+  },
+  "schreiben-b2-2-04/choices/0/explanation": {
+    "text": "Dans un message formel, on vouvoie avec [[Sie]] et on demande avec [[Können Sie …?]] ou [[Ich möchte …]] : [[ich möchte Sie bitten]].",
+    "source": "f5a5298f"
+  },
+  "schreiben-b2-2-04/gaps/0/explanation": {
+    "text": "Ici, cette préposition est suivie du [[Dativ]] : [[aus familiären Gründen]].",
+    "source": "51d7bd5b"
+  },
+  "schreiben-b2-2-04/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[mir ist bewusst]].",
+    "source": "413a1c72"
+  },
+  "schreiben-b2-2-04/gaps/2/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[ich werde … erledigen]].",
+    "source": "379b4c55"
+  },
+  "schreiben-b2-2-05/title": {
+    "text": "Du bruit au bureau",
+    "source": "d31c880d"
+  },
+  "schreiben-b2-2-05/situation": {
+    "text": "Vous partagez un bureau avec cinq collègues et avez du mal à vous concentrer à cause du bruit. Écrivez à votre chef de service, M. [[Seifert]].",
+    "source": "b02f8f49"
+  },
+  "schreiben-b2-2-05/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-05/points/1/translation": {
+    "text": "Décrivez l’effet du bruit sur votre travail.",
+    "source": "f7d839f4"
+  },
+  "schreiben-b2-2-05/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-05/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-05/choices/0/prompt": {
+    "text": "Quelle phrase critique avec objectivité ?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-b2-2-05/choices/0/explanation": {
+    "text": "Une critique objective décrit les faits sans accuser : [[der Lärm erschwert die Arbeit]].",
+    "source": "66371681"
+  },
+  "schreiben-b2-2-05/gaps/0/explanation": {
+    "text": "[[sodass]] indique la conséquence, avec le verbe à la fin : [[so laut, dass]].",
+    "source": "65db19c8"
+  },
+  "schreiben-b2-2-05/gaps/1/explanation": {
+    "text": "Le verbe conjugué est en deuxième position, quel que soit le début de la phrase : [[vielleicht wäre es …]].",
+    "source": "1e12fe0c"
+  },
+  "schreiben-b2-2-05/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[würde … helfen]].",
+    "source": "3269883b"
+  },
+  "schreiben-b2-2-06/title": {
+    "text": "Un rapport en retard",
+    "source": "aedbaa2d"
+  },
+  "schreiben-b2-2-06/situation": {
+    "text": "Vous travaillez dans un institut de recherche. Vous deviez rendre un rapport avant vendredi, mais vous n’y arrivez pas. Écrivez à votre responsable, Mme [[Engelhardt]].",
+    "source": "1660e7f9"
+  },
+  "schreiben-b2-2-06/points/0/translation": {
+    "text": "Excusez-vous.",
+    "source": "07676d10"
+  },
+  "schreiben-b2-2-06/points/1/translation": {
+    "text": "Expliquez la raison.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b2-2-06/points/2/translation": {
+    "text": "Décrivez ce qui est déjà terminé.",
+    "source": "f3825e87"
+  },
+  "schreiben-b2-2-06/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-06/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-06/choices/0/explanation": {
+    "text": "Le verbe conjugué est en deuxième position, quel que soit le début de la phrase : [[den Bericht bekommen Sie]].",
+    "source": "050548a5"
+  },
+  "schreiben-b2-2-06/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Fertigstellung verzögert sich]].",
+    "source": "dbee2dff"
+  },
+  "schreiben-b2-2-06/gaps/1/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[Grund dafür]].",
+    "source": "281424a1"
+  },
+  "schreiben-b2-2-06/gaps/2/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[ich habe … überprüft]].",
+    "source": "c2e35df9"
+  },
+  "schreiben-b2-2-07/title": {
+    "text": "Demande d’augmentation",
+    "source": "68b3f96a"
+  },
+  "schreiben-b2-2-07/situation": {
+    "text": "Vous travaillez depuis trois ans dans un hôtel et avez désormais plus de tâches. Écrivez au directeur, M. [[Falkenberg]], et demandez un entretien.",
+    "source": "3c0fa2e0"
+  },
+  "schreiben-b2-2-07/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-07/points/1/translation": {
+    "text": "Décrivez les nouvelles tâches qui se sont ajoutées.",
+    "source": "f707dec8"
+  },
+  "schreiben-b2-2-07/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-07/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-07/choices/0/prompt": {
+    "text": "Quelle phrase convient à un message formel ?",
+    "source": "02f79782"
+  },
+  "schreiben-b2-2-07/choices/0/explanation": {
+    "text": "La demande polie se fait avec [[könnte / würde / hätte]] : [[ich würde gern … sprechen]].",
+    "source": "691b51cd"
+  },
+  "schreiben-b2-2-07/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[ich leite]].",
+    "source": "b23a18ec"
+  },
+  "schreiben-b2-2-07/gaps/1/explanation": {
+    "text": "Avec [[sprechen]], le sujet dont on parle prend [[über]] et l’[[Akkusativ]] : [[ein Gespräch über mein Gehalt]].",
+    "source": "1c2f6b35"
+  },
+  "schreiben-b2-2-07/gaps/2/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[bereit sein, … zu übernehmen]].",
+    "source": "66e5c349"
+  },
+  "schreiben-b2-2-08/title": {
+    "text": "Un malentendu avec un client",
+    "source": "8ee333cd"
+  },
+  "schreiben-b2-2-08/situation": {
+    "text": "Vous travaillez dans une imprimerie. Par votre faute, un client a reçu trop peu de cartons d’invitation. Écrivez au client, M. [[Brückner]].",
+    "source": "ea32445d"
+  },
+  "schreiben-b2-2-08/points/0/translation": {
+    "text": "Excusez-vous.",
+    "source": "07676d10"
+  },
+  "schreiben-b2-2-08/points/1/translation": {
+    "text": "Expliquez la raison.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b2-2-08/points/2/translation": {
+    "text": "Montrez que vous comprenez le mécontentement du client.",
+    "source": "6c2da649"
+  },
+  "schreiben-b2-2-08/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-08/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-08/choices/0/explanation": {
+    "text": "La condition sans [[wenn]] : le verbe vient en tête : [[sollte etwas fehlen, rufen Sie …]].",
+    "source": "671da0a3"
+  },
+  "schreiben-b2-2-08/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[wir bedauern]].",
+    "source": "0f0fa72b"
+  },
+  "schreiben-b2-2-08/gaps/1/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[wurde … verschickt]].",
+    "source": "71f13ad5"
+  },
+  "schreiben-b2-2-08/gaps/2/explanation": {
+    "text": "Ici, la personne est au [[Dativ]] : [[von uns]].",
+    "source": "935fb83d"
+  },
+  "schreiben-b2-2-09/title": {
+    "text": "Demander du télétravail",
+    "source": "47097e7a"
+  },
+  "schreiben-b2-2-09/situation": {
+    "text": "Vous voulez travailler deux jours par semaine à la maison, car votre trajet est très long. Écrivez à votre cheffe d’équipe, Mme [[Marquardt]].",
+    "source": "23c614a8"
+  },
+  "schreiben-b2-2-09/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-09/points/1/translation": {
+    "text": "Expliquez quelles tâches vous pouvez faire à la maison.",
+    "source": "c00bd0d1"
+  },
+  "schreiben-b2-2-09/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-09/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-09/choices/0/prompt": {
+    "text": "Quelle phrase est une proposition polie ?",
+    "source": "3a344784"
+  },
+  "schreiben-b2-2-09/choices/0/explanation": {
+    "text": "Le conseil s’exprime au [[Konjunktiv II]] : [[sollte / könnte / würde]] : [[wir könnten es ausprobieren]].",
+    "source": "24af1a33"
+  },
+  "schreiben-b2-2-09/gaps/0/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[lassen sich … erledigen]].",
+    "source": "08a199d0"
+  },
+  "schreiben-b2-2-09/gaps/1/explanation": {
+    "text": "Après [[sein]], l’adjectif ne prend pas de terminaison : [[ich bin erreichbar]].",
+    "source": "8784e320"
+  },
+  "schreiben-b2-2-09/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[ich werde … teilnehmen]].",
+    "source": "9dcfa5a6"
+  },
+  "schreiben-b2-2-10/title": {
+    "text": "Des problèmes avec le nouveau logiciel",
+    "source": "a4c829b4"
+  },
+  "schreiben-b2-2-10/situation": {
+    "text": "Votre cabinet médical a introduit un nouveau logiciel qui a beaucoup de défauts. Écrivez au responsable, M. [[Winkler]].",
+    "source": "9674df98"
+  },
+  "schreiben-b2-2-10/points/0/translation": {
+    "text": "Commencez poliment en citant un point positif.",
+    "source": "d8aa6246"
+  },
+  "schreiben-b2-2-10/points/1/translation": {
+    "text": "Décrivez deux problèmes du logiciel.",
+    "source": "364aca8d"
+  },
+  "schreiben-b2-2-10/points/2/translation": {
+    "text": "Expliquez les conséquences pour les patients.",
+    "source": "726a1bc4"
+  },
+  "schreiben-b2-2-10/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-10/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-10/choices/0/explanation": {
+    "text": "Le connecteur est double : chaque première partie a sa deuxième partie : [[zum einen …, zum anderen]].",
+    "source": "71760598"
+  },
+  "schreiben-b2-2-10/gaps/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[werden … ausgedruckt]].",
+    "source": "4bed83ff"
+  },
+  "schreiben-b2-2-10/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[führen zu]].",
+    "source": "15e2af5e"
+  },
+  "schreiben-b2-2-10/gaps/2/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[informieren über: darüber]].",
+    "source": "93159efa"
+  },
+  "schreiben-b2-2-11/title": {
+    "text": "Échanger son service avec un collègue",
+    "source": "c6e37880"
+  },
+  "schreiben-b2-2-11/situation": {
+    "text": "Vous travaillez dans une maison de retraite. À cause d’un examen, vous voulez échanger votre service avec un collègue. Écrivez à la responsable des soins, Mme [[Rosenthal]].",
+    "source": "0e29dda0"
+  },
+  "schreiben-b2-2-11/points/0/translation": {
+    "text": "Demandez de la compréhension pour votre situation.",
+    "source": "4a6bfb4e"
+  },
+  "schreiben-b2-2-11/points/1/translation": {
+    "text": "Expliquez la raison.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b2-2-11/points/2/translation": {
+    "text": "Décrivez avec qui et quand vous voulez échanger.",
+    "source": "9dc9883c"
+  },
+  "schreiben-b2-2-11/points/3/translation": {
+    "text": "Demandez une réponse.",
+    "source": "cef6e809"
+  },
+  "schreiben-b2-2-11/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-11/choices/0/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[bereit sein, … zu übernehmen]].",
+    "source": "66e5c349"
+  },
+  "schreiben-b2-2-11/gaps/0/explanation": {
+    "text": "[[zu + dem = zum]] au masculin et au neutre : [[zum Nachtdienst eingeteilt]].",
+    "source": "9991b092"
+  },
+  "schreiben-b2-2-11/gaps/1/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[sie hat sich bereit erklärt]].",
+    "source": "3c903e17"
+  },
+  "schreiben-b2-2-11/gaps/2/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[Bescheid geben, ob …]].",
+    "source": "b48291ab"
+  },
+  "schreiben-b2-2-12/title": {
+    "text": "Remercier un mentor",
+    "source": "10a89f67"
+  },
+  "schreiben-b2-2-12/situation": {
+    "text": "Votre stage dans un musée est terminé. Votre tuteur, M. [[Althaus]], vous a beaucoup soutenu. Écrivez-lui.",
+    "source": "70b8a530"
+  },
+  "schreiben-b2-2-12/points/0/translation": {
+    "text": "Remerciez.",
+    "source": "658a3eaa"
+  },
+  "schreiben-b2-2-12/points/1/translation": {
+    "text": "Décrivez ce que vous avez appris.",
+    "source": "5083481f"
+  },
+  "schreiben-b2-2-12/points/2/translation": {
+    "text": "Expliquez vos projets actuels.",
+    "source": "fd870673"
+  },
+  "schreiben-b2-2-12/points/3/translation": {
+    "text": "Demandez un certificat de travail.",
+    "source": "27e06561"
+  },
+  "schreiben-b2-2-12/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-12/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich bedanken für]].",
+    "source": "3448881d"
+  },
+  "schreiben-b2-2-12/gaps/0/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[ich verdanke Ihnen]].",
+    "source": "6686dd7d"
+  },
+  "schreiben-b2-2-12/gaps/1/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[die Zeit hat … bestätigt]].",
+    "source": "d562ba6e"
+  },
+  "schreiben-b2-2-12/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[darf ich … nennen]].",
+    "source": "dbb60073"
+  },
+  "schreiben-b2-2-13/title": {
+    "text": "Une cantine plus saine",
+    "source": "124f2c55"
+  },
+  "schreiben-b2-2-13/situation": {
+    "text": "La cantine de votre entreprise ne propose presque que des frites et de la viande. Écrivez à la responsable du personnel, Mme [[Oberländer]].",
+    "source": "ed0c07b7"
+  },
+  "schreiben-b2-2-13/points/0/translation": {
+    "text": "Commencez poliment en citant un point positif.",
+    "source": "d8aa6246"
+  },
+  "schreiben-b2-2-13/points/1/translation": {
+    "text": "Décrivez ce qui vous manque, à vous et à vos collègues.",
+    "source": "047e5315"
+  },
+  "schreiben-b2-2-13/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-13/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-13/choices/0/prompt": {
+    "text": "Quelle phrase est une proposition polie ?",
+    "source": "3a344784"
+  },
+  "schreiben-b2-2-13/choices/0/explanation": {
+    "text": "Le conseil s’exprime au [[Konjunktiv II]] : [[sollte / könnte / würde]] : [[man könnte … machen]].",
+    "source": "1fa71510"
+  },
+  "schreiben-b2-2-13/gaps/0/explanation": {
+    "text": "[[aber]] relie deux idées opposées : [[schmeckt gut, ist aber fett]].",
+    "source": "accf1844"
+  },
+  "schreiben-b2-2-13/gaps/1/explanation": {
+    "text": "Le verbe s’emploie avec le pronom réfléchi du sujet : [[sie wünschen sich]].",
+    "source": "bf958e5d"
+  },
+  "schreiben-b2-2-13/gaps/2/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[möglich sein, … zu erweitern]].",
+    "source": "e3f9805f"
+  },
+  "schreiben-b2-2-14/title": {
+    "text": "Participer à un salon",
+    "source": "71c0d681"
+  },
+  "schreiben-b2-2-14/situation": {
+    "text": "Vous travaillez dans une entreprise de meubles et voulez aller à un salon professionnel à Milan. Écrivez à votre chef, M. [[Stadler]].",
+    "source": "b34cf329"
+  },
+  "schreiben-b2-2-14/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-14/points/1/translation": {
+    "text": "Décrivez l’intérêt pour l’entreprise.",
+    "source": "314561c6"
+  },
+  "schreiben-b2-2-14/points/2/translation": {
+    "text": "Montrez que vous avez pensé aux frais.",
+    "source": "dd67f2f2"
+  },
+  "schreiben-b2-2-14/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-14/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-14/choices/0/explanation": {
+    "text": "Le but avec un autre sujet : [[damit]], verbe conjugué à la fin : [[damit nichts liegen bleibt]].",
+    "source": "144a2ff3"
+  },
+  "schreiben-b2-2-14/gaps/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[wir könnten … gewinnen]].",
+    "source": "51bc8c4e"
+  },
+  "schreiben-b2-2-14/gaps/1/explanation": {
+    "text": "Le verbe s’emploie avec le pronom réfléchi du sujet : [[die Kosten halten sich in Grenzen]].",
+    "source": "3632c2ad"
+  },
+  "schreiben-b2-2-14/gaps/2/explanation": {
+    "text": "La demande polie se fait avec [[könnte / würde / hätte]] : [[ich würde mich freuen]].",
+    "source": "fa5c6a45"
+  },
+  "schreiben-b2-2-15/title": {
+    "text": "Un cours qui ne convient pas",
+    "source": "ccdd60c9"
+  },
+  "schreiben-b2-2-15/situation": {
+    "text": "Vous suivez un cours d’allemand beaucoup trop facile pour vous. Écrivez à la directrice de l’école de langues, Mme [[Petersen]].",
+    "source": "0e275490"
+  },
+  "schreiben-b2-2-15/points/0/translation": {
+    "text": "Commencez poliment en citant un point positif.",
+    "source": "d8aa6246"
+  },
+  "schreiben-b2-2-15/points/1/translation": {
+    "text": "Décrivez le problème.",
+    "source": "5280bcc2"
+  },
+  "schreiben-b2-2-15/points/2/translation": {
+    "text": "Expliquez pourquoi le temps vous est compté.",
+    "source": "db692bc7"
+  },
+  "schreiben-b2-2-15/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-15/choices/0/prompt": {
+    "text": "Quelle phrase convient à un message formel ?",
+    "source": "02f79782"
+  },
+  "schreiben-b2-2-15/choices/0/explanation": {
+    "text": "La demande polie se fait avec [[könnte / würde / hätte]] : [[wäre es möglich, …]].",
+    "source": "05460a92"
+  },
+  "schreiben-b2-2-15/gaps/0/explanation": {
+    "text": "[[obwohl]] exprime une opposition, avec le verbe à la fin : [[obwohl ich mich … vorbereite]].",
+    "source": "482bbdbf"
+  },
+  "schreiben-b2-2-15/gaps/1/explanation": {
+    "text": "La demande polie se fait avec [[könnte / würde / hätte]] : [[ich würde … wechseln]].",
+    "source": "c3125516"
+  },
+  "schreiben-b2-2-15/gaps/2/explanation": {
+    "text": "À l’[[Akkusativ]] masculin, l’adjectif prend [[-en]] : [[einen freien Platz]].",
+    "source": "680a19da"
+  },
+  "schreiben-b2-2-16/title": {
+    "text": "Une aire de jeux sale",
+    "source": "36cbc476"
+  },
+  "schreiben-b2-2-16/situation": {
+    "text": "L’aire de jeux de votre rue est sale et en partie dangereuse. Écrivez à la mairie, à M. [[Kleinschmidt]].",
+    "source": "73560bea"
+  },
+  "schreiben-b2-2-16/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-16/points/1/translation": {
+    "text": "Décrivez l’état du lieu.",
+    "source": "e55b7fa2"
+  },
+  "schreiben-b2-2-16/points/2/translation": {
+    "text": "Expliquez pourquoi ce lieu est important.",
+    "source": "d2cd8a88"
+  },
+  "schreiben-b2-2-16/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-16/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-16/choices/0/explanation": {
+    "text": "[[lassen]] + infinitif sans [[zu]] : quelqu’un d’autre fait le travail : [[lassen Sie … reparieren]].",
+    "source": "281bb155"
+  },
+  "schreiben-b2-2-16/gaps/0/explanation": {
+    "text": "Après [[sein]], l’adjectif ne prend pas de terminaison : [[die Lampen sind defekt]].",
+    "source": "7be4dedc"
+  },
+  "schreiben-b2-2-16/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[sich dorthin trauen]].",
+    "source": "c2679fed"
+  },
+  "schreiben-b2-2-16/gaps/2/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[sich kümmern um: darum]].",
+    "source": "e77b7e0e"
+  },
+  "schreiben-b2-2-17/title": {
+    "text": "Se désister après avoir accepté",
+    "source": "49c3e889"
+  },
+  "schreiben-b2-2-17/situation": {
+    "text": "Vous aviez accepté de faire un discours à la fête d’été de votre entreprise. Ce n’est plus possible. Écrivez à l’organisatrice, Mme [[Wittmann]].",
+    "source": "03389a9d"
+  },
+  "schreiben-b2-2-17/points/0/translation": {
+    "text": "Excusez-vous.",
+    "source": "07676d10"
+  },
+  "schreiben-b2-2-17/points/1/translation": {
+    "text": "Expliquez la raison.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b2-2-17/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-17/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-17/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-17/choices/0/explanation": {
+    "text": "Le verbe conjugué est en deuxième position, quel que soit le début de la phrase : [[leider muss ich …]].",
+    "source": "53b79281"
+  },
+  "schreiben-b2-2-17/gaps/0/explanation": {
+    "text": "Ici, cette préposition est suivie du [[Dativ]] : [[zu meinem Bedauern]].",
+    "source": "57153e2d"
+  },
+  "schreiben-b2-2-17/gaps/1/explanation": {
+    "text": "Après [[dass]], le verbe conjugué va à la fin : [[dass Sie … finden]].",
+    "source": "ac4b9671"
+  },
+  "schreiben-b2-2-17/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[zur Verfügung stellen]].",
+    "source": "ec2faaf1"
+  },
+  "schreiben-b2-2-18/title": {
+    "text": "Trop peu de places pour vélos",
+    "source": "a405c423"
+  },
+  "schreiben-b2-2-18/situation": {
+    "text": "Devant l’hôpital où vous travaillez, il y a très peu de place pour les vélos. Écrivez au directeur administratif, M. [[Overbeck]].",
+    "source": "e544cc91"
+  },
+  "schreiben-b2-2-18/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-18/points/1/translation": {
+    "text": "Décrivez les problèmes que cela entraîne.",
+    "source": "4ec7fda4"
+  },
+  "schreiben-b2-2-18/points/2/translation": {
+    "text": "Expliquez l’intérêt pour les deux parties.",
+    "source": "211415c0"
+  },
+  "schreiben-b2-2-18/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-18/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-18/choices/0/explanation": {
+    "text": "Le pronom relatif prend le genre du nom qui précède, et son cas dépend de sa fonction dans la relative : [[eine Fläche, die … wird]].",
+    "source": "ccf56dac"
+  },
+  "schreiben-b2-2-18/gaps/0/explanation": {
+    "text": "[[mit]] est toujours suivi du [[Dativ]] : [[mit dem Fahrrad]].",
+    "source": "891ff4fd"
+  },
+  "schreiben-b2-2-18/gaps/1/explanation": {
+    "text": "Le pronom relatif prend le genre du nom qui précède, et son cas dépend de sa fonction dans la relative : [[Plätze, an denen]].",
+    "source": "be5cd453"
+  },
+  "schreiben-b2-2-18/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[würde … verbessern]].",
+    "source": "a2e8409e"
+  },
+  "schreiben-b2-2-19/title": {
+    "text": "Une question sur un contrat",
+    "source": "a8438889"
+  },
+  "schreiben-b2-2-19/situation": {
+    "text": "Vous avez reçu un contrat de travail, mais certaines indications ne correspondent pas à l’entretien. Écrivez à la responsable du personnel, Mme [[Neuhaus]].",
+    "source": "03bd0bf7"
+  },
+  "schreiben-b2-2-19/points/0/translation": {
+    "text": "Remerciez.",
+    "source": "658a3eaa"
+  },
+  "schreiben-b2-2-19/points/1/translation": {
+    "text": "Décrivez ce qui est différent dans le contrat.",
+    "source": "89534bb3"
+  },
+  "schreiben-b2-2-19/points/2/translation": {
+    "text": "Montrez que vous voulez toujours le poste.",
+    "source": "3ff3fa85"
+  },
+  "schreiben-b2-2-19/points/3/translation": {
+    "text": "Demandez une réponse.",
+    "source": "cef6e809"
+  },
+  "schreiben-b2-2-19/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-19/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[es handelt sich um]].",
+    "source": "70ac36e0"
+  },
+  "schreiben-b2-2-19/gaps/0/explanation": {
+    "text": "Les verbes de déplacement forment le Perfekt avec [[sein]] : [[mir ist … aufgefallen]].",
+    "source": "94a3b2ab"
+  },
+  "schreiben-b2-2-19/gaps/1/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[wurde … geschrieben]].",
+    "source": "8fbf9a14"
+  },
+  "schreiben-b2-2-19/gaps/2/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[bitten um]].",
+    "source": "fe5b1237"
+  },
+  "schreiben-b2-2-20/title": {
+    "text": "Proposer une formation",
+    "source": "1b1e0b87"
+  },
+  "schreiben-b2-2-20/situation": {
+    "text": "Vous travaillez dans un cabinet fiscal et voulez suivre un cours d’anglais, car de plus en plus de clients ne parlent pas allemand. Écrivez au propriétaire, M. [[Mahler]].",
+    "source": "32c28dfe"
+  },
+  "schreiben-b2-2-20/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-20/points/1/translation": {
+    "text": "Donnez un exemple de votre quotidien professionnel.",
+    "source": "db61422b"
+  },
+  "schreiben-b2-2-20/points/2/translation": {
+    "text": "Expliquez l’intérêt pour les deux parties.",
+    "source": "211415c0"
+  },
+  "schreiben-b2-2-20/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-20/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-20/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[profitieren von]].",
+    "source": "5f5f68b9"
+  },
+  "schreiben-b2-2-20/gaps/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich interessieren für]].",
+    "source": "1c03a979"
+  },
+  "schreiben-b2-2-20/gaps/1/explanation": {
+    "text": "Après [[sein]], l’adjectif ne prend pas de terminaison : [[die Kenntnisse sind gering]].",
+    "source": "d9abc770"
+  },
+  "schreiben-b2-2-20/gaps/2/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[findet … statt]].",
+    "source": "48ea18fa"
+  },
+  "schreiben-b2-2-21/title": {
+    "text": "Réclamation sur le déneigement",
+    "source": "ccf0e30d"
+  },
+  "schreiben-b2-2-21/situation": {
+    "text": "Devant votre immeuble, on ne sale pas en hiver et votre voisine est tombée. Écrivez à la gérante, Mme [[Eckert]].",
+    "source": "01a23e4a"
+  },
+  "schreiben-b2-2-21/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-21/points/1/translation": {
+    "text": "Décrivez ce qui s’est passé.",
+    "source": "ae6e483c"
+  },
+  "schreiben-b2-2-21/points/2/translation": {
+    "text": "Demandez qui est chargé du salage.",
+    "source": "b1eafe51"
+  },
+  "schreiben-b2-2-21/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-21/choices/0/prompt": {
+    "text": "Quelle phrase critique avec objectivité ?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-b2-2-21/choices/0/explanation": {
+    "text": "Une critique objective décrit les faits sans accuser : [[wurde nicht gestreut]].",
+    "source": "aaa5ea08"
+  },
+  "schreiben-b2-2-21/gaps/0/explanation": {
+    "text": "[[sodass]] indique la conséquence, avec le verbe à la fin : [[sodass Besucher … stehen bleiben]].",
+    "source": "2f3185e5"
+  },
+  "schreiben-b2-2-21/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[zuständig für]].",
+    "source": "c6438cf9"
+  },
+  "schreiben-b2-2-21/gaps/2/explanation": {
+    "text": "Ici, la personne est au [[Dativ]] : [[geben Sie mir Bescheid]].",
+    "source": "9c22539d"
+  },
+  "schreiben-b2-2-22/title": {
+    "text": "Une proposition pour plus de calme",
+    "source": "59dc8303"
+  },
+  "schreiben-b2-2-22/situation": {
+    "text": "Dans la bibliothèque où vous êtes auxiliaire, beaucoup de visiteurs se plaignent des conversations bruyantes. Écrivez à la directrice, Mme [[Sonntag]].",
+    "source": "7d906023"
+  },
+  "schreiben-b2-2-22/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-22/points/1/translation": {
+    "text": "Décrivez ce qui dérange les visiteurs.",
+    "source": "272e9314"
+  },
+  "schreiben-b2-2-22/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-22/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-22/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-22/choices/0/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[sich gestört fühlen]].",
+    "source": "be98f2f7"
+  },
+  "schreiben-b2-2-22/gaps/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[es wird … telefoniert]].",
+    "source": "6cef23cd"
+  },
+  "schreiben-b2-2-22/gaps/1/explanation": {
+    "text": "[[nach Hause]] pour la direction, [[zu Hause]] pour le lieu : [[nach Hause gehen]].",
+    "source": "4470b5d8"
+  },
+  "schreiben-b2-2-22/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnte … lösen]].",
+    "source": "975af64e"
+  },
+  "schreiben-b2-2-23/title": {
+    "text": "La fête d’entreprise prévue",
+    "source": "eeacf691"
+  },
+  "schreiben-b2-2-23/situation": {
+    "text": "Votre cheffe, Mme [[Baumgart]], vous a demandé d’organiser la fête de l’entreprise, mais des questions restent ouvertes. Écrivez-lui.",
+    "source": "6daa785f"
+  },
+  "schreiben-b2-2-23/points/0/translation": {
+    "text": "Remerciez.",
+    "source": "658a3eaa"
+  },
+  "schreiben-b2-2-23/points/1/translation": {
+    "text": "Décrivez ce que vous avez déjà préparé.",
+    "source": "396b8e33"
+  },
+  "schreiben-b2-2-23/points/2/translation": {
+    "text": "Demandez de quelle somme vous disposez.",
+    "source": "da7f1c9a"
+  },
+  "schreiben-b2-2-23/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-23/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-23/choices/0/explanation": {
+    "text": "[[bevor]] introduit l’action qui vient après, avec le verbe à la fin : [[bevor ich reserviere]].",
+    "source": "57905dd9"
+  },
+  "schreiben-b2-2-23/gaps/0/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[ich habe … gefunden]].",
+    "source": "1fc70a9c"
+  },
+  "schreiben-b2-2-23/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[Gäste erwarten]].",
+    "source": "273d9ce3"
+  },
+  "schreiben-b2-2-23/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[ich würde … bestellen]].",
+    "source": "8ae29de9"
+  },
+  "schreiben-b2-2-24/title": {
+    "text": "Malade avant un voyage important",
+    "source": "5bfd9bf2"
+  },
+  "schreiben-b2-2-24/situation": {
+    "text": "Vous deviez partir demain à Zurich pour votre entreprise, mais vous êtes tombé malade. Écrivez à votre supérieur, M. [[Ritter]].",
+    "source": "6c9c3098"
+  },
+  "schreiben-b2-2-24/points/0/translation": {
+    "text": "Demandez de la compréhension pour votre situation.",
+    "source": "4a6bfb4e"
+  },
+  "schreiben-b2-2-24/points/1/translation": {
+    "text": "Expliquez la raison.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b2-2-24/points/2/translation": {
+    "text": "Décrivez ce qui est déjà prêt pour le voyage.",
+    "source": "b6aad417"
+  },
+  "schreiben-b2-2-24/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-24/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-24/choices/0/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[lässt sich … durchführen]].",
+    "source": "f5b2aef8"
+  },
+  "schreiben-b2-2-24/gaps/0/explanation": {
+    "text": "Cette préposition est suivie du [[Genitiv]] : [[wegen einer starken Erkältung]].",
+    "source": "24d794dd"
+  },
+  "schreiben-b2-2-24/gaps/1/explanation": {
+    "text": "Le lieu ([[wo?]]) prend le [[Dativ]], la direction ([[wohin?]]) l’[[Akkusativ]] : [[auf meinem Schreibtisch]].",
+    "source": "f5e4a3c4"
+  },
+  "schreiben-b2-2-24/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnte mich … vertreten]].",
+    "source": "6442694d"
+  },
+  "schreiben-b2-2-25/title": {
+    "text": "Quitter une fonction associative",
+    "source": "f82efc6b"
+  },
+  "schreiben-b2-2-25/situation": {
+    "text": "Vous entraînez depuis des années l’équipe d’enfants d’un club de handball, mais vous n’avez plus le temps. Écrivez au président, M. [[Drechsler]].",
+    "source": "ea7a3cee"
+  },
+  "schreiben-b2-2-25/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-25/points/1/translation": {
+    "text": "Expliquez la raison.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b2-2-25/points/2/translation": {
+    "text": "Montrez que les enfants comptent pour vous.",
+    "source": "902d871c"
+  },
+  "schreiben-b2-2-25/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-25/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-25/choices/0/explanation": {
+    "text": "Les verbes de déplacement forment le Perfekt avec [[sein]] : [[ist mir schwergefallen]].",
+    "source": "2d6ee5a1"
+  },
+  "schreiben-b2-2-25/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[ich muss … abgeben]].",
+    "source": "f34ab479"
+  },
+  "schreiben-b2-2-25/gaps/1/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[ich habe … geordnet]].",
+    "source": "a096b87a"
+  },
+  "schreiben-b2-2-25/gaps/2/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[erklären, wie …]].",
+    "source": "460e43e1"
+  },
+  "schreiben-b2-2-26/title": {
+    "text": "L’accueil des nouveaux collègues",
+    "source": "adbc6aa5"
+  },
+  "schreiben-b2-2-26/situation": {
+    "text": "Dans votre entreprise de logistique, les nouveaux employés reçoivent peu d’aide. Écrivez à la directrice d’exploitation, Mme [[Hagemann]].",
+    "source": "b875c9f4"
+  },
+  "schreiben-b2-2-26/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-26/points/1/translation": {
+    "text": "Racontez vos propres débuts dans l’entreprise.",
+    "source": "ec355d36"
+  },
+  "schreiben-b2-2-26/points/2/translation": {
+    "text": "Expliquez l’intérêt pour les deux parties.",
+    "source": "211415c0"
+  },
+  "schreiben-b2-2-26/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-26/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-26/choices/0/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[wie man … ausfüllt]].",
+    "source": "8d0420f1"
+  },
+  "schreiben-b2-2-26/gaps/0/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[an wen sie sich wenden]].",
+    "source": "488842e2"
+  },
+  "schreiben-b2-2-26/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[würde … erleichtern]].",
+    "source": "2f634d86"
+  },
+  "schreiben-b2-2-26/gaps/2/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[bereit, … zu übernehmen]].",
+    "source": "942689a0"
+  },
+  "schreiben-b2-2-27/title": {
+    "text": "Économiser le papier au bureau",
+    "source": "6250c5f9"
+  },
+  "schreiben-b2-2-27/situation": {
+    "text": "L’administration où vous travaillez consomme énormément de papier. Écrivez au directeur, M. [[Vollmer]].",
+    "source": "8b0428fc"
+  },
+  "schreiben-b2-2-27/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-27/points/1/translation": {
+    "text": "Donnez un exemple.",
+    "source": "d527cc67"
+  },
+  "schreiben-b2-2-27/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-27/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-27/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-27/choices/0/explanation": {
+    "text": "[[obwohl]] exprime une opposition, avec le verbe à la fin : [[obwohl es … kam]].",
+    "source": "6b866122"
+  },
+  "schreiben-b2-2-27/gaps/0/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[das Licht bleibt an]].",
+    "source": "1c4df3fe"
+  },
+  "schreiben-b2-2-27/gaps/1/explanation": {
+    "text": "[[sofern]] et [[falls]] expriment la condition, avec le verbe à la fin : [[falls Sie einverstanden sind]].",
+    "source": "6be5c163"
+  },
+  "schreiben-b2-2-27/gaps/2/explanation": {
+    "text": "Au masculin, l’article prend [[-en]] à l’[[Akkusativ]] : [[ohne großen Aufwand]].",
+    "source": "06e1cfe6"
+  },
+  "schreiben-b2-2-28/title": {
+    "text": "L’absence d’un professeur",
+    "source": "9ef044e4"
+  },
+  "schreiben-b2-2-28/situation": {
+    "text": "Votre fille n’a pas de cours de mathématiques depuis cinq semaines, car le professeur est malade. Écrivez à la directrice, Mme [[Kessler]].",
+    "source": "3ae34288"
+  },
+  "schreiben-b2-2-28/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-28/points/1/translation": {
+    "text": "Expliquez pourquoi vous vous inquiétez.",
+    "source": "b145422c"
+  },
+  "schreiben-b2-2-28/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-28/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-28/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-28/choices/0/explanation": {
+    "text": "Le verbe s’emploie avec le pronom réfléchi du sujet : [[sich etwas beibringen]].",
+    "source": "35200a16"
+  },
+  "schreiben-b2-2-28/gaps/0/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[er hat große Schwierigkeiten]].",
+    "source": "c9ad0cc3"
+  },
+  "schreiben-b2-2-28/gaps/1/explanation": {
+    "text": "Après [[ein / eine]], le nom est au singulier : [[die Möglichkeit]].",
+    "source": "bc9d7975"
+  },
+  "schreiben-b2-2-28/gaps/2/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich richten nach]].",
+    "source": "7b5e912b"
+  },
+  "schreiben-b2-2-29/title": {
+    "text": "Erreurs dans une brochure",
+    "source": "0a823848"
+  },
+  "schreiben-b2-2-29/situation": {
+    "text": "Vous avez loué un appartement de vacances qui ne correspondait pas à la brochure. Écrivez au propriétaire, M. [[Gerlach]].",
+    "source": "04993da7"
+  },
+  "schreiben-b2-2-29/points/0/translation": {
+    "text": "Commencez poliment en citant un point positif.",
+    "source": "d8aa6246"
+  },
+  "schreiben-b2-2-29/points/1/translation": {
+    "text": "Décrivez ce qui différait de la brochure.",
+    "source": "4252e2c0"
+  },
+  "schreiben-b2-2-29/points/2/translation": {
+    "text": "Expliquez les conséquences pour vous.",
+    "source": "90036016"
+  },
+  "schreiben-b2-2-29/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-29/choices/0/prompt": {
+    "text": "Quelle phrase critique avec objectivité ?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-b2-2-29/choices/0/explanation": {
+    "text": "Une critique objective décrit les faits sans accuser : [[nur ein Schlafzimmer statt zwei]].",
+    "source": "b3d97f91"
+  },
+  "schreiben-b2-2-29/gaps/0/explanation": {
+    "text": "Le comparatif : adjectif + [[-er]], puis [[als]] : [[so ruhig, wie]].",
+    "source": "18110928"
+  },
+  "schreiben-b2-2-29/gaps/1/explanation": {
+    "text": "[[was]] reprend toute la phrase précédente : [[…, was uns den Schlaf raubte]].",
+    "source": "5b3b8a54"
+  },
+  "schreiben-b2-2-29/gaps/2/explanation": {
+    "text": "Au masculin, l’article prend [[-en]] à l’[[Akkusativ]] : [[einen Preisnachlass]].",
+    "source": "7dcbdb32"
+  },
+  "schreiben-b2-2-30/title": {
+    "text": "Une visite guidée pour la classe",
+    "source": "d00843ce"
+  },
+  "schreiben-b2-2-30/situation": {
+    "text": "Vous enseignez dans une école professionnelle et voulez visiter une chocolaterie avec votre classe. Écrivez au service des visites, à Mme [[Lorenz]].",
+    "source": "23af7130"
+  },
+  "schreiben-b2-2-30/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-30/points/1/translation": {
+    "text": "Décrivez votre groupe.",
+    "source": "3c8566ae"
+  },
+  "schreiben-b2-2-30/points/2/translation": {
+    "text": "Posez deux questions sur le déroulement.",
+    "source": "70eadab5"
+  },
+  "schreiben-b2-2-30/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-30/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-30/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich beschäftigen mit]].",
+    "source": "3181279b"
+  },
+  "schreiben-b2-2-30/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Gruppe besteht aus]].",
+    "source": "3f30bf44"
+  },
+  "schreiben-b2-2-30/gaps/1/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Führung dauert]].",
+    "source": "a05c59cd"
+  },
+  "schreiben-b2-2-30/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[kann … steigen]].",
+    "source": "7eb3583d"
+  },
+  "schreiben-b2-2-31/title": {
+    "text": "Demande d’horaires souples",
+    "source": "ead77366"
+  },
+  "schreiben-b2-2-31/situation": {
+    "text": "Votre fils entre à l’école et vous voulez commencer plus tard le matin. Écrivez à votre patron de la blanchisserie, M. [[Böttcher]].",
+    "source": "6e06673f"
+  },
+  "schreiben-b2-2-31/points/0/translation": {
+    "text": "Demandez de la compréhension pour votre situation.",
+    "source": "4a6bfb4e"
+  },
+  "schreiben-b2-2-31/points/1/translation": {
+    "text": "Expliquez la raison.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-b2-2-31/points/2/translation": {
+    "text": "Montrez que le travail n’en souffrira pas.",
+    "source": "e64124a8"
+  },
+  "schreiben-b2-2-31/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-31/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-31/choices/0/explanation": {
+    "text": "Le verbe conjugué est en deuxième position, quel que soit le début de la phrase : [[dafür würde ich …]].",
+    "source": "f3dd5537"
+  },
+  "schreiben-b2-2-31/gaps/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich kümmern um]].",
+    "source": "7eddc535"
+  },
+  "schreiben-b2-2-31/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[ich würde … verringern]].",
+    "source": "4cd91373"
+  },
+  "schreiben-b2-2-31/gaps/2/explanation": {
+    "text": "La demande polie se fait avec [[könnte / würde / hätte]] : [[ich könnte … arbeiten]].",
+    "source": "715ff1f5"
+  },
+  "schreiben-b2-2-32/title": {
+    "text": "Une facture d’électricité obscure",
+    "source": "3a0ef676"
+  },
+  "schreiben-b2-2-32/situation": {
+    "text": "Votre facture d’électricité est deux fois plus élevée que l’an dernier. Écrivez au conseiller clientèle, M. [[Hübner]].",
+    "source": "66db96cf"
+  },
+  "schreiben-b2-2-32/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-32/points/1/translation": {
+    "text": "Expliquez pourquoi la facture vous semble fausse.",
+    "source": "663a145f"
+  },
+  "schreiben-b2-2-32/points/2/translation": {
+    "text": "Proposez une façon d’éclaircir l’affaire.",
+    "source": "ba7596eb"
+  },
+  "schreiben-b2-2-32/points/3/translation": {
+    "text": "Demandez une réponse.",
+    "source": "cef6e809"
+  },
+  "schreiben-b2-2-32/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-32/choices/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[wurde … abgelesen]].",
+    "source": "5d38a5db"
+  },
+  "schreiben-b2-2-32/gaps/0/explanation": {
+    "text": "Le comparatif : adjectif + [[-er]], puis [[als]] : [[doppelt so hoch wie]].",
+    "source": "05a13fd5"
+  },
+  "schreiben-b2-2-32/gaps/1/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[ich habe … verbraucht]].",
+    "source": "f8618d48"
+  },
+  "schreiben-b2-2-32/gaps/2/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[ich bitte Sie, … zu prüfen]].",
+    "source": "7ccdab91"
+  },
+  "schreiben-b2-2-33/title": {
+    "text": "Un conflit dans l’équipe",
+    "source": "a1304eb6"
+  },
+  "schreiben-b2-2-33/situation": {
+    "text": "Dans votre équipe de projet, on se dispute sur la répartition du travail. Écrivez à la cheffe de projet, Mme [[Behrens]].",
+    "source": "bea011f7"
+  },
+  "schreiben-b2-2-33/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-33/points/1/translation": {
+    "text": "Décrivez le conflit sans offenser personne.",
+    "source": "d7499493"
+  },
+  "schreiben-b2-2-33/points/2/translation": {
+    "text": "Expliquez ses conséquences pour le projet.",
+    "source": "451436ed"
+  },
+  "schreiben-b2-2-33/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-33/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-33/choices/0/explanation": {
+    "text": "[[während]] pour deux actions simultanées, avec le verbe à la fin : [[während andere … arbeiten]].",
+    "source": "6f3a81be"
+  },
+  "schreiben-b2-2-33/gaps/0/explanation": {
+    "text": "Les verbes de déplacement forment le Perfekt avec [[sein]] : [[es ist … gekommen]].",
+    "source": "43d27548"
+  },
+  "schreiben-b2-2-33/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[miteinander reden]].",
+    "source": "faf71e59"
+  },
+  "schreiben-b2-2-33/gaps/2/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[ich bitte Sie, … zu vermitteln]].",
+    "source": "ff4df0a9"
+  },
+  "schreiben-b2-2-34/title": {
+    "text": "Du matériel pour la maternelle",
+    "source": "3cc10e9f"
+  },
+  "schreiben-b2-2-34/situation": {
+    "text": "Vous travaillez dans une maternelle où beaucoup de jouets sont cassés. Écrivez à la responsable de l’établissement, Mme [[Steinbach]].",
+    "source": "74b2af80"
+  },
+  "schreiben-b2-2-34/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-34/points/1/translation": {
+    "text": "Expliquez ce dont les enfants ont le plus besoin.",
+    "source": "d3826f46"
+  },
+  "schreiben-b2-2-34/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-34/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-34/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-34/choices/0/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[musste … repariert werden]].",
+    "source": "2ecc35ed"
+  },
+  "schreiben-b2-2-34/gaps/0/explanation": {
+    "text": "Le pronom relatif prend le genre du nom qui précède, et son cas dépend de sa fonction dans la relative : [[ein Raum, in dem]].",
+    "source": "c75c1034"
+  },
+  "schreiben-b2-2-34/gaps/1/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[zur Verfügung stehen]].",
+    "source": "4da1b711"
+  },
+  "schreiben-b2-2-34/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[wir würden … auftreten]].",
+    "source": "b66990b5"
+  },
+  "schreiben-b2-2-35/title": {
+    "text": "Des problèmes avec un fournisseur",
+    "source": "61fb7bf9"
+  },
+  "schreiben-b2-2-35/situation": {
+    "text": "Vous travaillez dans un restaurant. Le fournisseur de légumes arrive toujours en retard. Écrivez au gérant du fournisseur, M. [[Kaminski]].",
+    "source": "d49df696"
+  },
+  "schreiben-b2-2-35/points/0/translation": {
+    "text": "Commencez poliment en citant un point positif.",
+    "source": "d8aa6246"
+  },
+  "schreiben-b2-2-35/points/1/translation": {
+    "text": "Décrivez ce qui s’est passé ces derniers temps.",
+    "source": "d4e654a3"
+  },
+  "schreiben-b2-2-35/points/2/translation": {
+    "text": "Expliquez les conséquences pour vous.",
+    "source": "90036016"
+  },
+  "schreiben-b2-2-35/points/3/translation": {
+    "text": "Proposez une solution.",
+    "source": "f27e59c4"
+  },
+  "schreiben-b2-2-35/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-35/choices/0/explanation": {
+    "text": "La condition sans [[wenn]] : le verbe vient en tête : [[sollte sich nichts ändern, kündigen wir …]].",
+    "source": "3b9c1b9d"
+  },
+  "schreiben-b2-2-35/gaps/0/explanation": {
+    "text": "Les verbes de déplacement forment le Perfekt avec [[sein]] : [[sind … eingetroffen]].",
+    "source": "f6b6c81f"
+  },
+  "schreiben-b2-2-35/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[bereits in zehn Tagen]].",
+    "source": "daf2ca3c"
+  },
+  "schreiben-b2-2-35/gaps/2/explanation": {
+    "text": "À l’[[Akkusativ]] masculin, l’adjectif prend [[-en]] : [[einen verbindlichen Termin]].",
+    "source": "c6389318"
+  },
+  "schreiben-b2-2-36/title": {
+    "text": "La journée portes ouvertes",
+    "source": "1f6901d9"
+  },
+  "schreiben-b2-2-36/situation": {
+    "text": "Les pompiers de votre commune préparent une journée portes ouvertes. Vous êtes volontaire et avez des idées. Écrivez au chef, M. [[Schäfer]].",
+    "source": "a6eeb95b"
+  },
+  "schreiben-b2-2-36/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-36/points/1/translation": {
+    "text": "Présentez deux idées.",
+    "source": "bc184bc1"
+  },
+  "schreiben-b2-2-36/points/2/translation": {
+    "text": "Expliquez l’intérêt pour les deux parties.",
+    "source": "211415c0"
+  },
+  "schreiben-b2-2-36/points/3/translation": {
+    "text": "Proposez votre aide.",
+    "source": "acad5262"
+  },
+  "schreiben-b2-2-36/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-36/choices/0/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[ich stelle mir … vor]].",
+    "source": "cd5e8e7c"
+  },
+  "schreiben-b2-2-36/gaps/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[würde … aufbauen]].",
+    "source": "5f2d8a40"
+  },
+  "schreiben-b2-2-36/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[wir könnten … anbieten]].",
+    "source": "3aee083b"
+  },
+  "schreiben-b2-2-36/gaps/2/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[bis wann wir …]].",
+    "source": "3fcc2c00"
+  },
+  "schreiben-b2-2-37/title": {
+    "text": "Demande de référence",
+    "source": "32ba0e47"
+  },
+  "schreiben-b2-2-37/situation": {
+    "text": "Vous postulez à un emploi et voulez citer votre ancien professeur, M. [[Lindner]], comme référence. Écrivez-lui.",
+    "source": "75b0021c"
+  },
+  "schreiben-b2-2-37/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-37/points/1/translation": {
+    "text": "Rappelez-lui d’où il vous connaît.",
+    "source": "e317c85f"
+  },
+  "schreiben-b2-2-37/points/2/translation": {
+    "text": "Décrivez le poste.",
+    "source": "78093a3f"
+  },
+  "schreiben-b2-2-37/points/3/translation": {
+    "text": "Demandez une réponse.",
+    "source": "cef6e809"
+  },
+  "schreiben-b2-2-37/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-37/choices/0/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[fragen, ob ich … darf]].",
+    "source": "a417d58f"
+  },
+  "schreiben-b2-2-37/gaps/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich erinnern an]].",
+    "source": "6709c01c"
+  },
+  "schreiben-b2-2-37/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich bewerben um]].",
+    "source": "eb08eb04"
+  },
+  "schreiben-b2-2-37/gaps/2/explanation": {
+    "text": "Avec un verbe séparable, [[zu]] se place entre les deux parties : [[auszustellen]].",
+    "source": "475268da"
+  },
+  "schreiben-b2-2-38/title": {
+    "text": "Gêné par des travaux",
+    "source": "e947342e"
+  },
+  "schreiben-b2-2-38/situation": {
+    "text": "Vous tenez un petit café. Des travaux ont lieu devant la porte depuis des semaines et les clients ne viennent plus. Écrivez au chef de chantier, M. [[Petzold]].",
+    "source": "116518ee"
+  },
+  "schreiben-b2-2-38/points/0/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-38/points/1/translation": {
+    "text": "Décrivez ce qui vous gêne le plus.",
+    "source": "ddde87fc"
+  },
+  "schreiben-b2-2-38/points/2/translation": {
+    "text": "Expliquez les conséquences pour vous.",
+    "source": "90036016"
+  },
+  "schreiben-b2-2-38/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-38/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-38/choices/0/explanation": {
+    "text": "[[sein + zu + Infinitiv]] exprime ce qu’on doit ou peut faire : [[ist … nicht zu sehen]].",
+    "source": "67a9d49e"
+  },
+  "schreiben-b2-2-38/gaps/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[es wird … gebohrt]].",
+    "source": "5db5ee9d"
+  },
+  "schreiben-b2-2-38/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[dürfen … beginnen]].",
+    "source": "d9b30de0"
+  },
+  "schreiben-b2-2-38/gaps/2/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[ich bitte Sie, sich … zu halten]].",
+    "source": "2875cbf0"
+  },
+  "schreiben-b2-2-39/title": {
+    "text": "Un stage pour l’été",
+    "source": "e1a2852e"
+  },
+  "schreiben-b2-2-39/situation": {
+    "text": "Vous étudiez la biologie et voulez faire un stage d’été dans un parc naturel. Écrivez à la directrice, Mme [[Wolters]].",
+    "source": "2e408098"
+  },
+  "schreiben-b2-2-39/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-39/points/1/translation": {
+    "text": "Décrivez vos expériences précédentes.",
+    "source": "22403860"
+  },
+  "schreiben-b2-2-39/points/2/translation": {
+    "text": "Proposez une période.",
+    "source": "c88a6955"
+  },
+  "schreiben-b2-2-39/points/3/translation": {
+    "text": "Demandez une réponse.",
+    "source": "cef6e809"
+  },
+  "schreiben-b2-2-39/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-39/choices/0/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[es macht mir nichts aus]].",
+    "source": "f9cb97c1"
+  },
+  "schreiben-b2-2-39/gaps/0/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[ich habe … gelesen]].",
+    "source": "5432d565"
+  },
+  "schreiben-b2-2-39/gaps/1/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[Erfahrungen sammeln]].",
+    "source": "87a7c628"
+  },
+  "schreiben-b2-2-39/gaps/2/explanation": {
+    "text": "Ici, cette préposition est suivie du [[Dativ]] : [[zu Ihnen kommen]].",
+    "source": "1935cec1"
+  },
+  "schreiben-b2-2-40/title": {
+    "text": "Des documents égarés",
+    "source": "635cef5a"
+  },
+  "schreiben-b2-2-40/situation": {
+    "text": "Vous avez déposé des documents importants à l’administration, et ils ont disparu. Écrivez à l’employée responsable, Mme [[Radke]].",
+    "source": "c36c200c"
+  },
+  "schreiben-b2-2-40/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-40/points/1/translation": {
+    "text": "Décrivez quand et où vous avez déposé les documents.",
+    "source": "3f6a0dda"
+  },
+  "schreiben-b2-2-40/points/2/translation": {
+    "text": "Expliquez les conséquences pour vous.",
+    "source": "90036016"
+  },
+  "schreiben-b2-2-40/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-40/choices/0/prompt": {
+    "text": "Quelle phrase convient à un message formel ?",
+    "source": "02f79782"
+  },
+  "schreiben-b2-2-40/choices/0/explanation": {
+    "text": "Dans un message formel, on vouvoie avec [[Sie]] et on demande avec [[Können Sie …?]] ou [[Ich möchte …]] : [[könnten Sie bitte]].",
+    "source": "4372fca0"
+  },
+  "schreiben-b2-2-40/gaps/0/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[bereits am 4. Mai]].",
+    "source": "681dc7d8"
+  },
+  "schreiben-b2-2-40/gaps/1/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[ich habe … erhalten]].",
+    "source": "6e8c1be9"
+  },
+  "schreiben-b2-2-40/gaps/2/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[wie lange die Bearbeitung dauert]].",
+    "source": "cf70b1b9"
+  },
+  "schreiben-b2-2-41/title": {
+    "text": "Féliciter le personnel",
+    "source": "a66d9300"
+  },
+  "schreiben-b2-2-41/situation": {
+    "text": "Votre grand-mère a été très bien soignée dans un hôpital. Écrivez à la directrice, Mme [[Sievers]].",
+    "source": "b2f2fbd6"
+  },
+  "schreiben-b2-2-41/points/0/translation": {
+    "text": "Remerciez.",
+    "source": "658a3eaa"
+  },
+  "schreiben-b2-2-41/points/1/translation": {
+    "text": "Décrivez une situation qui vous a impressionné.",
+    "source": "620f3cf9"
+  },
+  "schreiben-b2-2-41/points/2/translation": {
+    "text": "Citez un point qu’on pourrait encore améliorer.",
+    "source": "91702813"
+  },
+  "schreiben-b2-2-41/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-41/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-41/choices/0/explanation": {
+    "text": "[[als]] pour un moment unique du passé, [[wenn]] pour ce qui se répète ou pour le futur : [[als sie Angst hatte]].",
+    "source": "d1997797"
+  },
+  "schreiben-b2-2-41/gaps/0/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[er hat mir … geholfen]].",
+    "source": "8fc36608"
+  },
+  "schreiben-b2-2-41/gaps/1/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[er brachte ihn … zurück]].",
+    "source": "d8dbd0b1"
+  },
+  "schreiben-b2-2-41/gaps/2/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[richten Sie … aus]].",
+    "source": "ae6c8409"
+  },
+  "schreiben-b2-2-42/title": {
+    "text": "Nouveaux horaires à la piscine",
+    "source": "4ae6fa91"
+  },
+  "schreiben-b2-2-42/situation": {
+    "text": "La piscine ferme depuis peu à 18 heures, ce qui n’arrange pas ceux qui travaillent. Écrivez au gérant, M. [[Hoffmeister]].",
+    "source": "dec84a44"
+  },
+  "schreiben-b2-2-42/points/0/translation": {
+    "text": "Commencez poliment en citant un point positif.",
+    "source": "d8aa6246"
+  },
+  "schreiben-b2-2-42/points/1/translation": {
+    "text": "Expliquez qui est le plus touché par la nouvelle règle.",
+    "source": "68007721"
+  },
+  "schreiben-b2-2-42/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-42/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-42/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-42/choices/0/explanation": {
+    "text": "Le pronom relatif prend le genre du nom qui précède, et son cas dépend de sa fonction dans la relative : [[alle, die … möchten]].",
+    "source": "89e50f6a"
+  },
+  "schreiben-b2-2-42/gaps/0/explanation": {
+    "text": "Après [[sein]], l’adjectif ne prend pas de terminaison : [[ist … geschlossen]].",
+    "source": "1243e8d6"
+  },
+  "schreiben-b2-2-42/gaps/1/explanation": {
+    "text": "[[zu + dem = zum]] au masculin et au neutre : [[Zeit zum Einkaufen]].",
+    "source": "ca0084c1"
+  },
+  "schreiben-b2-2-42/gaps/2/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[wenigstens einmal]].",
+    "source": "0af5f3ac"
+  },
+  "schreiben-b2-2-43/title": {
+    "text": "Une idée pour la vitrine",
+    "source": "40726806"
+  },
+  "schreiben-b2-2-43/situation": {
+    "text": "Vous travaillez dans une librairie où les jeunes viennent de moins en moins. Écrivez à la propriétaire, Mme [[Wegmann]].",
+    "source": "c7ae2edb"
+  },
+  "schreiben-b2-2-43/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-43/points/1/translation": {
+    "text": "Présentez votre idée.",
+    "source": "85e655a9"
+  },
+  "schreiben-b2-2-43/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-43/points/3/translation": {
+    "text": "Expliquez l’intérêt pour les deux parties.",
+    "source": "211415c0"
+  },
+  "schreiben-b2-2-43/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-43/choices/0/explanation": {
+    "text": "[[ohne … zu]] et [[statt … zu]] + infinitif quand le sujet est le même : [[ohne Geld auszugeben]].",
+    "source": "105b1f8d"
+  },
+  "schreiben-b2-2-43/gaps/0/explanation": {
+    "text": "Avec les jours et les dates, on emploie [[am]] : [[am Abend]].",
+    "source": "ac0aa232"
+  },
+  "schreiben-b2-2-43/gaps/1/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[sich freuen über: darüber]].",
+    "source": "58005ffa"
+  },
+  "schreiben-b2-2-43/gaps/2/explanation": {
+    "text": "Après [[sein]], l’adjectif ne prend pas de terminaison : [[die Kosten wären niedrig]].",
+    "source": "486d9d9f"
+  },
+  "schreiben-b2-2-44/title": {
+    "text": "Le portable de service après le travail",
+    "source": "93d40172"
+  },
+  "schreiben-b2-2-44/situation": {
+    "text": "Vous recevez des messages professionnels le soir et le week-end. Écrivez à votre cheffe à l’agence de publicité, Mme [[Tillmann]].",
+    "source": "b7f403de"
+  },
+  "schreiben-b2-2-44/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-44/points/1/translation": {
+    "text": "Expliquez les conséquences pour vous.",
+    "source": "90036016"
+  },
+  "schreiben-b2-2-44/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-44/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-44/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-44/choices/0/explanation": {
+    "text": "Ce connecteur ouvre une subordonnée, avec le verbe conjugué à la fin : [[seit wir den Chat haben]].",
+    "source": "f75941ae"
+  },
+  "schreiben-b2-2-44/gaps/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[ich möchte mich erholen]].",
+    "source": "b723d2ec"
+  },
+  "schreiben-b2-2-44/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[können … anrufen]].",
+    "source": "fe8f536a"
+  },
+  "schreiben-b2-2-44/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[Verständnis haben für]].",
+    "source": "c08e0334"
+  },
+  "schreiben-b2-2-45/title": {
+    "text": "S’adresser aux représentants du personnel",
+    "source": "a6749ba0"
+  },
+  "schreiben-b2-2-45/situation": {
+    "text": "Dans votre usine, les pauses vont être raccourcies. Écrivez à la présidente du comité d’entreprise, Mme [[Schuster]].",
+    "source": "79117340"
+  },
+  "schreiben-b2-2-45/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-45/points/1/translation": {
+    "text": "Expliquez pourquoi les pauses sont importantes.",
+    "source": "c9bb2c1c"
+  },
+  "schreiben-b2-2-45/points/2/translation": {
+    "text": "Renseignez-vous sur la situation juridique.",
+    "source": "9fa6b227"
+  },
+  "schreiben-b2-2-45/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-45/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-45/choices/0/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[wissen, ob … erlaubt ist]].",
+    "source": "179f9bb7"
+  },
+  "schreiben-b2-2-45/gaps/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollen … arbeiten]].",
+    "source": "de5b4a3b"
+  },
+  "schreiben-b2-2-45/gaps/1/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[davon ist die Rede]].",
+    "source": "f0622dc6"
+  },
+  "schreiben-b2-2-45/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[muss ich … zustimmen]].",
+    "source": "1f78f1ea"
+  },
+  "schreiben-b2-2-46/title": {
+    "text": "Voisins et fumée de barbecue",
+    "source": "3f55558c"
+  },
+  "schreiben-b2-2-46/situation": {
+    "text": "Votre voisin, M. [[Imhoff]], s’est plaint parce que vous faites des grillades sur le balcon. Écrivez-lui une lettre polie.",
+    "source": "2b650623"
+  },
+  "schreiben-b2-2-46/points/0/translation": {
+    "text": "Excusez-vous.",
+    "source": "07676d10"
+  },
+  "schreiben-b2-2-46/points/1/translation": {
+    "text": "Montrez que vous comprenez son irritation.",
+    "source": "c8e2a0d7"
+  },
+  "schreiben-b2-2-46/points/2/translation": {
+    "text": "Expliquez votre point de vue.",
+    "source": "1a83a398"
+  },
+  "schreiben-b2-2-46/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-46/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-46/choices/0/explanation": {
+    "text": "[[zumal]] ajoute une raison importante, avec le verbe à la fin : [[zumal Ihre Wäsche … hing]].",
+    "source": "0a6ff9eb"
+  },
+  "schreiben-b2-2-46/gaps/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich ärgern über]].",
+    "source": "5d7d7531"
+  },
+  "schreiben-b2-2-46/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[wir werden … schließen]].",
+    "source": "2da0335a"
+  },
+  "schreiben-b2-2-46/gaps/2/explanation": {
+    "text": "Ici, cette préposition est suivie du [[Dativ]] : [[bei uns klingeln]].",
+    "source": "eea60e8f"
+  },
+  "schreiben-b2-2-47/title": {
+    "text": "Un interprète pour une réunion",
+    "source": "5850094e"
+  },
+  "schreiben-b2-2-47/situation": {
+    "text": "Vous êtes délégué des parents dans une école primaire. Beaucoup de parents comprennent mal l’allemand pendant les réunions. Écrivez au directeur, M. [[Wiesner]].",
+    "source": "dbd896c2"
+  },
+  "schreiben-b2-2-47/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-47/points/1/translation": {
+    "text": "Décrivez ce qui s’est passé à la dernière réunion.",
+    "source": "ce845e71"
+  },
+  "schreiben-b2-2-47/points/2/translation": {
+    "text": "Expliquez l’intérêt pour les deux parties.",
+    "source": "211415c0"
+  },
+  "schreiben-b2-2-47/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-47/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-47/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[hinweisen auf]].",
+    "source": "ca77d313"
+  },
+  "schreiben-b2-2-47/gaps/0/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[sie haben … verstanden]].",
+    "source": "19f42f39"
+  },
+  "schreiben-b2-2-47/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[würden … erleichtern]].",
+    "source": "ad13ddda"
+  },
+  "schreiben-b2-2-47/gaps/2/explanation": {
+    "text": "[[bei + dem = beim]] au masculin et au neutre : [[beim Übersetzen]].",
+    "source": "2c8c7d4d"
+  },
+  "schreiben-b2-2-48/title": {
+    "text": "Récupérer sa caution",
+    "source": "58ceb46c"
+  },
+  "schreiben-b2-2-48/situation": {
+    "text": "Vous avez déménagé il y a quatre mois et n’avez pas encore récupéré votre caution. Écrivez à votre ancien propriétaire, M. [[Thoma]].",
+    "source": "94708cc6"
+  },
+  "schreiben-b2-2-48/points/0/translation": {
+    "text": "Commencez poliment en citant un point positif.",
+    "source": "d8aa6246"
+  },
+  "schreiben-b2-2-48/points/1/translation": {
+    "text": "Décrivez la situation.",
+    "source": "d14d958a"
+  },
+  "schreiben-b2-2-48/points/2/translation": {
+    "text": "Expliquez les conséquences pour vous.",
+    "source": "90036016"
+  },
+  "schreiben-b2-2-48/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-48/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-48/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich verlassen auf]].",
+    "source": "2c3a3715"
+  },
+  "schreiben-b2-2-48/gaps/0/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[ich habe … überwiesen]].",
+    "source": "331c43d1"
+  },
+  "schreiben-b2-2-48/gaps/1/explanation": {
+    "text": "Les verbes de déplacement forment le Perfekt avec [[sein]] : [[ist … angekommen]].",
+    "source": "6e7667eb"
+  },
+  "schreiben-b2-2-48/gaps/2/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[zahlen Sie … zurück]].",
+    "source": "f1587fa1"
+  },
+  "schreiben-b2-2-49/title": {
+    "text": "Une voiture pour les visites",
+    "source": "9cc58af2"
+  },
+  "schreiben-b2-2-49/situation": {
+    "text": "Vous travaillez pour un service de soins à domicile et visitez vos patients avec votre propre voiture. Écrivez à la directrice, Mme [[Mertens]].",
+    "source": "ab1b914a"
+  },
+  "schreiben-b2-2-49/points/0/translation": {
+    "text": "Expliquez pourquoi vous écrivez.",
+    "source": "587d08f1"
+  },
+  "schreiben-b2-2-49/points/1/translation": {
+    "text": "Décrivez les difficultés rencontrées.",
+    "source": "a9996ab4"
+  },
+  "schreiben-b2-2-49/points/2/translation": {
+    "text": "Montrez que vous comprenez la situation de l’autre.",
+    "source": "f8a63908"
+  },
+  "schreiben-b2-2-49/points/3/translation": {
+    "text": "Faites une proposition.",
+    "source": "8fd665bd"
+  },
+  "schreiben-b2-2-49/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-b2-2-49/choices/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnten sich … teilen]].",
+    "source": "e4aa08db"
+  },
+  "schreiben-b2-2-49/gaps/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[angewiesen sein auf]].",
+    "source": "c9c86c9a"
+  },
+  "schreiben-b2-2-49/gaps/1/explanation": {
+    "text": "Après [[sein]], l’adjectif ne prend pas de terminaison : [[ist kaputt gegangen]].",
+    "source": "c882487b"
+  },
+  "schreiben-b2-2-49/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnte ich … benutzen]].",
+    "source": "dba67282"
+  }
+}

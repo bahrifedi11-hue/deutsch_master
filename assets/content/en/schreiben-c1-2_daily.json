@@ -1,0 +1,2334 @@
+{
+  "schreiben-c1-2-04/title": {
+    "text": "Declining a client’s order",
+    "source": "61e46c8c"
+  },
+  "schreiben-c1-2-04/situation": {
+    "text": "You work as a freelance translator. A good client, Mr [[Dorn]], offers you an urgent job you cannot accept. Write to him.",
+    "source": "6d807cef"
+  },
+  "schreiben-c1-2-04/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-c1-2-04/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-04/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-04/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-04/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-04/choices/0/explanation": {
+    "text": "A condition without [[wenn]]: the verb comes first: [[sollte Ihnen das zusagen, stelle ich …]].",
+    "source": "031105c2"
+  },
+  "schreiben-c1-2-04/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[ausgelastet sein]].",
+    "source": "598f5061"
+  },
+  "schreiben-c1-2-04/gaps/1/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich stelle … her]].",
+    "source": "638dfb2c"
+  },
+  "schreiben-c1-2-04/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[würden … entstehen]].",
+    "source": "6a5bd867"
+  },
+  "schreiben-c1-2-05/title": {
+    "text": "Disagreeing with an appraisal",
+    "source": "6061e1ae"
+  },
+  "schreiben-c1-2-05/situation": {
+    "text": "You have received a written appraisal that you find partly unfair. Write to the head of personnel, Ms [[Eisenberg]].",
+    "source": "4bd5657a"
+  },
+  "schreiben-c1-2-05/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-05/points/1/translation": {
+    "text": "Explain which point you disagree with.",
+    "source": "9d6de34a"
+  },
+  "schreiben-c1-2-05/points/2/translation": {
+    "text": "Argue your case using an example.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-2-05/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-05/choices/0/prompt": {
+    "text": "Which sentence criticises objectively?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-c1-2-05/choices/0/explanation": {
+    "text": "Objective criticism describes the facts without accusing: [[nicht nachvollziehen können]].",
+    "source": "c7c21e9f"
+  },
+  "schreiben-c1-2-05/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[die Beurteilung entspricht]].",
+    "source": "2bec2a7b"
+  },
+  "schreiben-c1-2-05/gaps/1/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[gerichtet an]].",
+    "source": "ba06ad77"
+  },
+  "schreiben-c1-2-05/gaps/2/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[Ihnen dankbar sein]].",
+    "source": "18502ede"
+  },
+  "schreiben-c1-2-06/title": {
+    "text": "Mediating among teachers",
+    "source": "57ede051"
+  },
+  "schreiben-c1-2-06/situation": {
+    "text": "At your school two groups of teachers are arguing about how to deal with phones. Write to the headteacher, Mr [[Falk]].",
+    "source": "6e9f45ef"
+  },
+  "schreiben-c1-2-06/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-06/points/1/translation": {
+    "text": "Present both points of view objectively.",
+    "source": "fbfaa7df"
+  },
+  "schreiben-c1-2-06/points/2/translation": {
+    "text": "Describe the consequences for the pupils.",
+    "source": "e7d73f59"
+  },
+  "schreiben-c1-2-06/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-06/choices/0/prompt": {
+    "text": "Which sentence is a polite suggestion?",
+    "source": "3a344784"
+  },
+  "schreiben-c1-2-06/choices/0/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich rege an, …]].",
+    "source": "479d047e"
+  },
+  "schreiben-c1-2-06/gaps/0/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[die Standpunkte sind gut begründet]].",
+    "source": "c8e28ae1"
+  },
+  "schreiben-c1-2-06/gaps/1/explanation": {
+    "text": "The [[Konjunktiv II]] expresses a possibility or a hypothesis: [[eine Regel würde … erleichtern]].",
+    "source": "806a0405"
+  },
+  "schreiben-c1-2-06/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[sollte … gelten]].",
+    "source": "dcce1aaa"
+  },
+  "schreiben-c1-2-07/title": {
+    "text": "A rent reduction because of mould",
+    "source": "d34e83b9"
+  },
+  "schreiben-c1-2-07/situation": {
+    "text": "Mould has formed in your bedroom and your landlady, Ms [[Tresser]], does not react. Write to her.",
+    "source": "3c4f158f"
+  },
+  "schreiben-c1-2-07/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-07/points/1/translation": {
+    "text": "Describe the damage and what you have done so far.",
+    "source": "5f728f54"
+  },
+  "schreiben-c1-2-07/points/2/translation": {
+    "text": "Explain what consequences this has for you.",
+    "source": "90036016"
+  },
+  "schreiben-c1-2-07/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-07/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-07/choices/0/explanation": {
+    "text": "[[sein + zu + Infinitiv]] says what must or can be done: [[ist … zurückzuführen]].",
+    "source": "40da3887"
+  },
+  "schreiben-c1-2-07/gaps/0/explanation": {
+    "text": "This preposition is followed by the [[Genitiv]]: [[trotz mehrerer Anrufe]].",
+    "source": "fa0e5b79"
+  },
+  "schreiben-c1-2-07/gaps/1/explanation": {
+    "text": "[[lassen]] + infinitive without [[zu]]: someone else does the work: [[beheben lassen]].",
+    "source": "1c464682"
+  },
+  "schreiben-c1-2-07/gaps/2/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[sich gezwungen sehen]].",
+    "source": "77432a44"
+  },
+  "schreiben-c1-2-08/title": {
+    "text": "Inviting a speaker",
+    "source": "d293cf95"
+  },
+  "schreiben-c1-2-08/situation": {
+    "text": "You organise a cultural society’s lecture series and want to win the historian Dr [[Amsel]] as a speaker. Write to her.",
+    "source": "8c9b01be"
+  },
+  "schreiben-c1-2-08/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-08/points/1/translation": {
+    "text": "Explain why this speaker in particular interests you.",
+    "source": "4f2e5dfa"
+  },
+  "schreiben-c1-2-08/points/2/translation": {
+    "text": "Give information about date, place and fee.",
+    "source": "0a5cf2e1"
+  },
+  "schreiben-c1-2-08/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-08/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-c1-2-08/choices/0/explanation": {
+    "text": "A polite request uses [[könnte / würde / hätte]]: [[es wäre uns eine Ehre]].",
+    "source": "ae3f8084"
+  },
+  "schreiben-c1-2-08/gaps/0/explanation": {
+    "text": "Only this word fits the meaning and the article: [[als Redner]].",
+    "source": "13190675"
+  },
+  "schreiben-c1-2-08/gaps/1/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[werden … übernommen]].",
+    "source": "0fe8e2b3"
+  },
+  "schreiben-c1-2-08/gaps/2/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[rechnen mit]].",
+    "source": "eacf8d4c"
+  },
+  "schreiben-c1-2-09/title": {
+    "text": "Complaint to a tour operator",
+    "source": "b5ca067b"
+  },
+  "schreiben-c1-2-09/situation": {
+    "text": "Your study trip to Prague was not carried out as announced. Write to the head of customer service, Mr [[Ostermann]].",
+    "source": "0e8bc244"
+  },
+  "schreiben-c1-2-09/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-09/points/1/translation": {
+    "text": "Describe two significant departures from the programme.",
+    "source": "5d3e0c22"
+  },
+  "schreiben-c1-2-09/points/2/translation": {
+    "text": "Explain what consequences this has for you.",
+    "source": "90036016"
+  },
+  "schreiben-c1-2-09/points/3/translation": {
+    "text": "Suggest a solution.",
+    "source": "f27e59c4"
+  },
+  "schreiben-c1-2-09/choices/0/prompt": {
+    "text": "Which sentence criticises objectively?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-c1-2-09/choices/0/explanation": {
+    "text": "Objective criticism describes the facts without accusing: [[abweichen von]].",
+    "source": "5ed2e901"
+  },
+  "schreiben-c1-2-09/gaps/0/explanation": {
+    "text": "Verbs of movement form the Perfekt with [[sein]]: [[ist … entfallen]].",
+    "source": "cefe445c"
+  },
+  "schreiben-c1-2-09/gaps/1/explanation": {
+    "text": "The neuter article does not change in the [[Akkusativ]]: [[ein Vierbettzimmer]].",
+    "source": "94630410"
+  },
+  "schreiben-c1-2-09/gaps/2/explanation": {
+    "text": "Only this word fits the meaning and the article: [[als Ausgleich]].",
+    "source": "4d77dd6c"
+  },
+  "schreiben-c1-2-10/title": {
+    "text": "Extending a deadline",
+    "source": "41fdd94e"
+  },
+  "schreiben-c1-2-10/situation": {
+    "text": "You are writing a master’s thesis and need more time because of an illness. Write to the chair of the examination board, Professor [[Gerstner]].",
+    "source": "a57b54b9"
+  },
+  "schreiben-c1-2-10/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-10/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-10/points/2/translation": {
+    "text": "Describe the current state of the thesis.",
+    "source": "7b91deca"
+  },
+  "schreiben-c1-2-10/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-10/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-c1-2-10/choices/0/explanation": {
+    "text": "Only this word fits the meaning and the article: [[hiermit beantrage ich]].",
+    "source": "075e3a1e"
+  },
+  "schreiben-c1-2-10/gaps/0/explanation": {
+    "text": "This preposition is followed by the [[Genitiv]]: [[infolge einer Operation]].",
+    "source": "466372d5"
+  },
+  "schreiben-c1-2-10/gaps/1/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich füge … bei]].",
+    "source": "56b07d9d"
+  },
+  "schreiben-c1-2-10/gaps/2/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich reiche … nach]].",
+    "source": "2d5873a6"
+  },
+  "schreiben-c1-2-11/title": {
+    "text": "Funding cuts for the choir",
+    "source": "d97487f4"
+  },
+  "schreiben-c1-2-11/situation": {
+    "text": "The city wants to cut funding for your choir. Write to the head of the cultural office, Ms [[Hennig]].",
+    "source": "773e294b"
+  },
+  "schreiben-c1-2-11/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-11/points/1/translation": {
+    "text": "Explain what the choir does for the city.",
+    "source": "741413c5"
+  },
+  "schreiben-c1-2-11/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-11/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-11/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-11/choices/0/explanation": {
+    "text": "[[haben + zu + Infinitiv]] expresses an obligation: [[hat … zu treffen]].",
+    "source": "dc6583d1"
+  },
+  "schreiben-c1-2-11/gaps/0/explanation": {
+    "text": "The passive with a modal verb: [[Partizip II + werden]] at the end: [[müsste … aufgelöst werden]].",
+    "source": "f1608933"
+  },
+  "schreiben-c1-2-11/gaps/1/explanation": {
+    "text": "In the [[Genitiv]] plural without an article, the adjective ends in [[-er]]: [[sich einer Sache bewusst sein]].",
+    "source": "e646f030"
+  },
+  "schreiben-c1-2-11/gaps/2/explanation": {
+    "text": "[[sich lassen]] + infinitive means that something can be done: [[ließe sich … verteilen]].",
+    "source": "d9cc6d94"
+  },
+  "schreiben-c1-2-12/title": {
+    "text": "A garage’s incorrect invoice",
+    "source": "fa0fec82"
+  },
+  "schreiben-c1-2-12/situation": {
+    "text": "A garage is charging you for work you did not order. Write to the owner, Mr [[Krumm]].",
+    "source": "193d9cec"
+  },
+  "schreiben-c1-2-12/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-12/points/1/translation": {
+    "text": "Explain which items on the invoice are wrong.",
+    "source": "91f7baa6"
+  },
+  "schreiben-c1-2-12/points/2/translation": {
+    "text": "Refer to what had been agreed.",
+    "source": "946536ab"
+  },
+  "schreiben-c1-2-12/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-12/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-12/choices/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[verfügen über]].",
+    "source": "1b2300a3"
+  },
+  "schreiben-c1-2-12/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[die Rechnung enthält]].",
+    "source": "68ec180d"
+  },
+  "schreiben-c1-2-12/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[nach Rücksprache]].",
+    "source": "eee267e0"
+  },
+  "schreiben-c1-2-12/gaps/2/explanation": {
+    "text": "The feminine article does not change in the [[Akkusativ]]: [[eine Verwechslung]].",
+    "source": "4a814645"
+  },
+  "schreiben-c1-2-13/title": {
+    "text": "Taking on more responsibility",
+    "source": "493eeaaa"
+  },
+  "schreiben-c1-2-13/situation": {
+    "text": "The team leader post in your department is becoming vacant and you want to put yourself forward. Write to the division head, Dr [[Kern]].",
+    "source": "d670bd88"
+  },
+  "schreiben-c1-2-13/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-13/points/1/translation": {
+    "text": "Describe what qualifies you for the job.",
+    "source": "851db28b"
+  },
+  "schreiben-c1-2-13/points/2/translation": {
+    "text": "Outline one idea for the team.",
+    "source": "de785e29"
+  },
+  "schreiben-c1-2-13/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-13/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-13/choices/0/explanation": {
+    "text": "Verbs of movement form the Perfekt with [[sein]]: [[es ist uns gelungen]].",
+    "source": "66a51f38"
+  },
+  "schreiben-c1-2-13/gaps/0/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[tätig sein]].",
+    "source": "5f412b20"
+  },
+  "schreiben-c1-2-13/gaps/1/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[ich habe … vertreten]].",
+    "source": "ccf4544b"
+  },
+  "schreiben-c1-2-13/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich würde … erläutern]].",
+    "source": "bd7fe82f"
+  },
+  "schreiben-c1-2-14/title": {
+    "text": "Data breach in the club",
+    "source": "ce3abab1"
+  },
+  "schreiben-c1-2-14/situation": {
+    "text": "Through your mistake a membership list with addresses was sent to outsiders. Write to the club’s chairman, Mr [[Mattern]].",
+    "source": "102d7763"
+  },
+  "schreiben-c1-2-14/points/0/translation": {
+    "text": "Apologise.",
+    "source": "07676d10"
+  },
+  "schreiben-c1-2-14/points/1/translation": {
+    "text": "Describe how it happened.",
+    "source": "2f5ad825"
+  },
+  "schreiben-c1-2-14/points/2/translation": {
+    "text": "Explain what you have already done.",
+    "source": "ec48c373"
+  },
+  "schreiben-c1-2-14/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-14/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-14/choices/0/explanation": {
+    "text": "Verbs of movement form the Perfekt with [[sein]]: [[mir ist ein Fehler unterlaufen]].",
+    "source": "773e1e0e"
+  },
+  "schreiben-c1-2-14/gaps/0/explanation": {
+    "text": "Only this word fits the meaning and the article: [[versehentlich = aus Versehen]].",
+    "source": "4a2c2033"
+  },
+  "schreiben-c1-2-14/gaps/1/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[ich bitte Sie, … zu löschen]].",
+    "source": "152affa3"
+  },
+  "schreiben-c1-2-14/gaps/2/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[wird … geprüft]].",
+    "source": "6645e8fd"
+  },
+  "schreiben-c1-2-15/title": {
+    "text": "Ending a partnership",
+    "source": "a04aa563"
+  },
+  "schreiben-c1-2-15/situation": {
+    "text": "Your small publishing house does not want to renew its contract with a printer. Write to the printer’s managing director, Ms [[Albers]].",
+    "source": "ca9b8a9b"
+  },
+  "schreiben-c1-2-15/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-c1-2-15/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-15/points/2/translation": {
+    "text": "Show that the decision is difficult for you.",
+    "source": "741ffe48"
+  },
+  "schreiben-c1-2-15/points/3/translation": {
+    "text": "Make a suggestion for the period until the contract ends.",
+    "source": "18fa6889"
+  },
+  "schreiben-c1-2-15/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-c1-2-15/choices/0/explanation": {
+    "text": "An objective text argues calmly, without slang or insults: [[leichtgefallen ist uns das keineswegs]].",
+    "source": "706524e7"
+  },
+  "schreiben-c1-2-15/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[möchten … kündigen]].",
+    "source": "e773f3ef"
+  },
+  "schreiben-c1-2-15/gaps/1/explanation": {
+    "text": "This noun is used with one particular verb: [[nichts zu tun haben mit]].",
+    "source": "5074318f"
+  },
+  "schreiben-c1-2-15/gaps/2/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[werden … beglichen]].",
+    "source": "a73fc55e"
+  },
+  "schreiben-c1-2-16/title": {
+    "text": "Step-free entrance",
+    "source": "a059bad7"
+  },
+  "schreiben-c1-2-16/situation": {
+    "text": "The adult education centre where you teach is not accessible for wheelchair users. Write to the head, Mr [[Sandmann]].",
+    "source": "495f9185"
+  },
+  "schreiben-c1-2-16/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-16/points/1/translation": {
+    "text": "Describe a specific case.",
+    "source": "6ae5a8b0"
+  },
+  "schreiben-c1-2-16/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-16/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-16/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-16/choices/0/explanation": {
+    "text": "[[sich lassen]] + infinitive means that something can be done: [[ließe sich … anbringen]].",
+    "source": "f543fc5a"
+  },
+  "schreiben-c1-2-16/gaps/0/explanation": {
+    "text": "This noun is used with one particular verb: [[aufmerksam machen auf]].",
+    "source": "bd7f0992"
+  },
+  "schreiben-c1-2-16/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[können … entziffern]].",
+    "source": "f31893f8"
+  },
+  "schreiben-c1-2-16/gaps/2/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[die Tafeln wären machbar]].",
+    "source": "f1a58859"
+  },
+  "schreiben-c1-2-17/title": {
+    "text": "Credit given to the wrong person",
+    "source": "c71dea0c"
+  },
+  "schreiben-c1-2-17/situation": {
+    "text": "The company magazine praises a project mainly developed by your colleague, but only names you. Write to the editor, Mr [[Ullmann]].",
+    "source": "4b4a81fa"
+  },
+  "schreiben-c1-2-17/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-c1-2-17/points/1/translation": {
+    "text": "Set straight who worked on what.",
+    "source": "6369ac78"
+  },
+  "schreiben-c1-2-17/points/2/translation": {
+    "text": "Explain why the correction matters to you.",
+    "source": "815edeaa"
+  },
+  "schreiben-c1-2-17/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-17/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-17/choices/0/explanation": {
+    "text": "[[Meinung]] is in the [[Genitiv]] here without an article, so the adjective takes [[-er]]: [[bedürfen + Genitiv: bedarf einer Berichtigung]].",
+    "source": "4f47ba7a"
+  },
+  "schreiben-c1-2-17/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[ein Fehler hat sich eingeschlichen]].",
+    "source": "7f142287"
+  },
+  "schreiben-c1-2-17/gaps/1/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[stammen von]].",
+    "source": "42604a13"
+  },
+  "schreiben-c1-2-17/gaps/2/explanation": {
+    "text": "Only this word fits the meaning and the article: [[eine Richtigstellung = eine Korrektur]].",
+    "source": "0ed18337"
+  },
+  "schreiben-c1-2-18/title": {
+    "text": "Exchange with a partner school",
+    "source": "d7352f1e"
+  },
+  "schreiben-c1-2-18/situation": {
+    "text": "You want to set up a pupil exchange between your school in Tunis and a grammar school in Lübeck. Write to its headteacher, Ms [[Petersdorf]].",
+    "source": "97b0002f"
+  },
+  "schreiben-c1-2-18/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-18/points/1/translation": {
+    "text": "Explain the benefit for both sides.",
+    "source": "211415c0"
+  },
+  "schreiben-c1-2-18/points/2/translation": {
+    "text": "Make a suggestion for a start.",
+    "source": "289065eb"
+  },
+  "schreiben-c1-2-18/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-18/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-18/choices/0/explanation": {
+    "text": "A condition without [[wenn]]: the verb comes first: [[bewährt sich …, wird es …]].",
+    "source": "b55b0101"
+  },
+  "schreiben-c1-2-18/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[das Thema eignet sich]].",
+    "source": "59288b3b"
+  },
+  "schreiben-c1-2-18/gaps/1/explanation": {
+    "text": "Purpose with the same subject: [[um … zu]] + infinitive at the end: [[um … gering zu halten]].",
+    "source": "251cdcf2"
+  },
+  "schreiben-c1-2-18/gaps/2/explanation": {
+    "text": "Only this word fits the meaning and the article: [[bei Interesse]].",
+    "source": "54a31a2b"
+  },
+  "schreiben-c1-2-19/title": {
+    "text": "Noise from outdoor restaurants",
+    "source": "b24f813f"
+  },
+  "schreiben-c1-2-19/situation": {
+    "text": "Below your window a restaurant has tables outside until after midnight. Write to the owner, Ms [[Castell]].",
+    "source": "ed704949"
+  },
+  "schreiben-c1-2-19/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-19/points/1/translation": {
+    "text": "Describe what disturbs you.",
+    "source": "a934778b"
+  },
+  "schreiben-c1-2-19/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-19/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-19/choices/0/prompt": {
+    "text": "Which sentence is a polite suggestion?",
+    "source": "3a344784"
+  },
+  "schreiben-c1-2-19/choices/0/explanation": {
+    "text": "Advice uses the [[Konjunktiv II]]: [[sollte / könnte / würde]]: [[wäre es denkbar, …]].",
+    "source": "9bbd8d97"
+  },
+  "schreiben-c1-2-19/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[der Biergarten genießt]].",
+    "source": "f50c44f7"
+  },
+  "schreiben-c1-2-19/gaps/1/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[sich gestört fühlen]].",
+    "source": "be98f2f7"
+  },
+  "schreiben-c1-2-19/gaps/2/explanation": {
+    "text": "A polite request uses [[könnte / würde / hätte]]: [[wäre es möglich, …]].",
+    "source": "05460a92"
+  },
+  "schreiben-c1-2-20/title": {
+    "text": "Asking for expert advice",
+    "source": "223764e1"
+  },
+  "schreiben-c1-2-20/situation": {
+    "text": "You are renovating an old house and have discovered wall paintings under the paint. Write to the restorer, Ms [[Lindwurm]].",
+    "source": "35d2eaae"
+  },
+  "schreiben-c1-2-20/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-20/points/1/translation": {
+    "text": "Describe your discovery.",
+    "source": "73848b68"
+  },
+  "schreiben-c1-2-20/points/2/translation": {
+    "text": "Ask two specific questions.",
+    "source": "8e200d19"
+  },
+  "schreiben-c1-2-20/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-20/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-20/choices/0/explanation": {
+    "text": "This noun is used with one particular verb: [[zum Vorschein kommen]].",
+    "source": "961efb08"
+  },
+  "schreiben-c1-2-20/gaps/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[stoßen auf]].",
+    "source": "52308a58"
+  },
+  "schreiben-c1-2-20/gaps/1/explanation": {
+    "text": "[[sich lassen]] + infinitive means that something can be done: [[lassen sich … aufbewahren]].",
+    "source": "caf62a11"
+  },
+  "schreiben-c1-2-20/gaps/2/explanation": {
+    "text": "This noun is used with one particular verb: [[infrage kommen]].",
+    "source": "25be2767"
+  },
+  "schreiben-c1-2-21/title": {
+    "text": "Explaining a late delivery",
+    "source": "c09a2d92"
+  },
+  "schreiben-c1-2-21/situation": {
+    "text": "Your joinery cannot deliver a fitted kitchen on time. Write to the customer, Mr [[Rautenberg]].",
+    "source": "30da5fb0"
+  },
+  "schreiben-c1-2-21/points/0/translation": {
+    "text": "Apologise.",
+    "source": "07676d10"
+  },
+  "schreiben-c1-2-21/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-21/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-21/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-21/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-c1-2-21/choices/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[um Entschuldigung bitten]].",
+    "source": "b5848f55"
+  },
+  "schreiben-c1-2-21/gaps/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[sich verschieben um]].",
+    "source": "0e83fdd6"
+  },
+  "schreiben-c1-2-21/gaps/1/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[der Termin ist verbindlich]].",
+    "source": "5124c916"
+  },
+  "schreiben-c1-2-21/gaps/2/explanation": {
+    "text": "The verb form that matches the subject: [[wir gewähren Ihnen]].",
+    "source": "7654fbba"
+  },
+  "schreiben-c1-2-22/title": {
+    "text": "Lack of support at university",
+    "source": "5d5897e1"
+  },
+  "schreiben-c1-2-22/situation": {
+    "text": "For months you have had no feedback from your supervisor on your doctoral thesis. Write to the head of the graduate centre, Dr [[Vogler]].",
+    "source": "ae4435d8"
+  },
+  "schreiben-c1-2-22/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-22/points/1/translation": {
+    "text": "Explain how the situation affects your work.",
+    "source": "f549c9bc"
+  },
+  "schreiben-c1-2-22/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-22/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-22/choices/0/prompt": {
+    "text": "Which sentence criticises objectively?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-c1-2-22/choices/0/explanation": {
+    "text": "Objective criticism describes the facts without accusing: [[keine Rückmeldung erhalten]].",
+    "source": "584d4122"
+  },
+  "schreiben-c1-2-22/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[ich kann … abschließen]].",
+    "source": "6bda8995"
+  },
+  "schreiben-c1-2-22/gaps/1/explanation": {
+    "text": "The passive with a modal verb: [[Partizip II + werden]] at the end: [[muss … eingereicht sein]].",
+    "source": "a31bac51"
+  },
+  "schreiben-c1-2-22/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[könnten Sie … ermöglichen]].",
+    "source": "9fb417a7"
+  },
+  "schreiben-c1-2-23/title": {
+    "text": "Improving induction for new staff",
+    "source": "138bbdd1"
+  },
+  "schreiben-c1-2-23/situation": {
+    "text": "At the hospital where you work many new nurses resign after a short time. Write to the director of nursing, Ms [[Matthiesen]].",
+    "source": "d3eeb445"
+  },
+  "schreiben-c1-2-23/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-23/points/1/translation": {
+    "text": "Name the reasons you are aware of.",
+    "source": "0e8b05d4"
+  },
+  "schreiben-c1-2-23/points/2/translation": {
+    "text": "Explain the benefit for both sides.",
+    "source": "211415c0"
+  },
+  "schreiben-c1-2-23/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-23/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-23/choices/0/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[allen zugutekommen]].",
+    "source": "239a0c43"
+  },
+  "schreiben-c1-2-23/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[mussten … einspringen]].",
+    "source": "5589169d"
+  },
+  "schreiben-c1-2-23/gaps/1/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[führen zu]].",
+    "source": "15e2af5e"
+  },
+  "schreiben-c1-2-23/gaps/2/explanation": {
+    "text": "This noun is used with one particular verb: [[Abhilfe schaffen]].",
+    "source": "0adc843b"
+  },
+  "schreiben-c1-2-24/title": {
+    "text": "Returning a work of art",
+    "source": "18cd43f6"
+  },
+  "schreiben-c1-2-24/situation": {
+    "text": "You bought a painting at a flea market and learned it had been stolen from a museum. Write to the director, Ms [[Steglitz]].",
+    "source": "5da5cbbe"
+  },
+  "schreiben-c1-2-24/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-24/points/1/translation": {
+    "text": "Describe how you came by the picture.",
+    "source": "3bc0ea34"
+  },
+  "schreiben-c1-2-24/points/2/translation": {
+    "text": "Explain how you recognised its origin.",
+    "source": "1abcac4f"
+  },
+  "schreiben-c1-2-24/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-24/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-24/choices/0/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[hätte … machen müssen]].",
+    "source": "a5f5bcd5"
+  },
+  "schreiben-c1-2-24/gaps/0/explanation": {
+    "text": "Reported speech uses the [[Konjunktiv I]]: [[er gab an, das Rad stamme …]].",
+    "source": "52214778"
+  },
+  "schreiben-c1-2-24/gaps/1/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[fiel mir … auf]].",
+    "source": "3ad72326"
+  },
+  "schreiben-c1-2-24/gaps/2/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[bereit, … zu bestätigen]].",
+    "source": "0199216b"
+  },
+  "schreiben-c1-2-25/title": {
+    "text": "A proposal for hybrid work",
+    "source": "5d577056"
+  },
+  "schreiben-c1-2-25/situation": {
+    "text": "Your company wants everyone back in the office five days a week. You represent your department. Write to the managing director, Mr [[Landgraf]].",
+    "source": "0612b7c6"
+  },
+  "schreiben-c1-2-25/points/0/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-25/points/1/translation": {
+    "text": "Argue your case using an example.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-2-25/points/2/translation": {
+    "text": "Explain the benefit for both sides.",
+    "source": "211415c0"
+  },
+  "schreiben-c1-2-25/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-25/choices/0/prompt": {
+    "text": "Which sentence answers an argument objectively?",
+    "source": "9a17a3d0"
+  },
+  "schreiben-c1-2-25/choices/0/explanation": {
+    "text": "You name the opposing argument and then limit it: [[Ihre Sorge teilen wir, … jedoch]].",
+    "source": "76e5deb7"
+  },
+  "schreiben-c1-2-25/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[sie haben angedeutet]].",
+    "source": "91310eb9"
+  },
+  "schreiben-c1-2-25/gaps/1/explanation": {
+    "text": "Here this preposition is followed by the [[Dativ]]: [[in Ihrem Interesse]].",
+    "source": "48b094d3"
+  },
+  "schreiben-c1-2-25/gaps/2/explanation": {
+    "text": "[[sich lassen]] + infinitive means that something can be done: [[ließen sich … auswerten]].",
+    "source": "fc35aa0a"
+  },
+  "schreiben-c1-2-26/title": {
+    "text": "Unfair marking",
+    "source": "4967f168"
+  },
+  "schreiben-c1-2-26/situation": {
+    "text": "Your university paper was given a poor mark and the reasons don’t convince you. Write to the lecturer, Dr [[Imhof]].",
+    "source": "21bc539f"
+  },
+  "schreiben-c1-2-26/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-26/points/1/translation": {
+    "text": "Admit one weakness of your own.",
+    "source": "583fa168"
+  },
+  "schreiben-c1-2-26/points/2/translation": {
+    "text": "Explain which reason does not convince you.",
+    "source": "913992d3"
+  },
+  "schreiben-c1-2-26/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-26/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-26/choices/0/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[hätte … sein müssen]].",
+    "source": "ea16dbda"
+  },
+  "schreiben-c1-2-26/gaps/0/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich nehme … an]].",
+    "source": "ffa4f0a2"
+  },
+  "schreiben-c1-2-26/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[es fehlt an]].",
+    "source": "ca04408b"
+  },
+  "schreiben-c1-2-26/gaps/2/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[möglich sein, … zu prüfen]].",
+    "source": "c2a8e11a"
+  },
+  "schreiben-c1-2-27/title": {
+    "text": "Appealing against a decision",
+    "source": "3336272a"
+  },
+  "schreiben-c1-2-27/situation": {
+    "text": "Your application for recognition of your professional qualification has been rejected. Write to the head of section responsible, Mr [[Bachmann]].",
+    "source": "a12f6035"
+  },
+  "schreiben-c1-2-27/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-27/points/1/translation": {
+    "text": "Give reasons why you consider the decision wrong.",
+    "source": "86535295"
+  },
+  "schreiben-c1-2-27/points/2/translation": {
+    "text": "Suggest a way to provide the missing evidence.",
+    "source": "2ae1fde5"
+  },
+  "schreiben-c1-2-27/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-27/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-27/choices/0/explanation": {
+    "text": "This noun is used with one particular verb: [[Einspruch einlegen gegen]].",
+    "source": "5f7cedda"
+  },
+  "schreiben-c1-2-27/gaps/0/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[trifft … zu]].",
+    "source": "97e45dba"
+  },
+  "schreiben-c1-2-27/gaps/1/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[liegt … bei]].",
+    "source": "7a211515"
+  },
+  "schreiben-c1-2-27/gaps/2/explanation": {
+    "text": "With a separable verb, [[zu]] goes between the two parts: [[nachzuweisen]].",
+    "source": "e8a69db3"
+  },
+  "schreiben-c1-2-28/title": {
+    "text": "Criticising an advertising campaign",
+    "source": "9e602352"
+  },
+  "schreiben-c1-2-28/situation": {
+    "text": "The company you work for is planning an advert that ridicules older people. Write to the head of marketing, Ms [[Sperling]].",
+    "source": "a16f90e1"
+  },
+  "schreiben-c1-2-28/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-28/points/1/translation": {
+    "text": "Explain what bothers you about the advert.",
+    "source": "fb9cc653"
+  },
+  "schreiben-c1-2-28/points/2/translation": {
+    "text": "Point out possible consequences for the company.",
+    "source": "599b287c"
+  },
+  "schreiben-c1-2-28/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-28/choices/0/prompt": {
+    "text": "Which sentence criticises objectively?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-c1-2-28/choices/0/explanation": {
+    "text": "Objective criticism describes the facts without accusing: [[jemanden als hilflos darstellen]].",
+    "source": "49248a07"
+  },
+  "schreiben-c1-2-28/gaps/0/explanation": {
+    "text": "Only this word fits the meaning and the article: [[als dumm darstellen]].",
+    "source": "21028ba2"
+  },
+  "schreiben-c1-2-28/gaps/1/explanation": {
+    "text": "For things we use [[da(r)-]] + preposition: [[abgesehen davon, dass]].",
+    "source": "1a40f69c"
+  },
+  "schreiben-c1-2-28/gaps/2/explanation": {
+    "text": "[[sich lassen]] + infinitive means that something can be done: [[ließen sich … umkehren]].",
+    "source": "0a545e39"
+  },
+  "schreiben-c1-2-29/title": {
+    "text": "Reorganising volunteer work",
+    "source": "8571cf1e"
+  },
+  "schreiben-c1-2-29/situation": {
+    "text": "You coordinate overworked volunteers at a clothing bank. Write to the chairman of the association, Mr [[Lüders]].",
+    "source": "8be43e4c"
+  },
+  "schreiben-c1-2-29/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-29/points/1/translation": {
+    "text": "Describe the volunteers’ situation.",
+    "source": "91bcf975"
+  },
+  "schreiben-c1-2-29/points/2/translation": {
+    "text": "Explain what would happen without changes.",
+    "source": "d862a489"
+  },
+  "schreiben-c1-2-29/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-29/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-29/choices/0/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[bliebe …, müssten …]].",
+    "source": "9521eb12"
+  },
+  "schreiben-c1-2-29/gaps/0/explanation": {
+    "text": "[[seit]] is followed by the [[Dativ]], with the verb in the present: [[seit Januar]].",
+    "source": "2b364554"
+  },
+  "schreiben-c1-2-29/gaps/1/explanation": {
+    "text": "The [[Konjunktiv II]] expresses a possibility or a hypothesis: [[ohne Hilfe müssten wir …]].",
+    "source": "24421dda"
+  },
+  "schreiben-c1-2-29/gaps/2/explanation": {
+    "text": "The passive with a modal verb: [[Partizip II + werden]] at the end: [[müssen … beantragt werden]].",
+    "source": "d0945d19"
+  },
+  "schreiben-c1-2-30/title": {
+    "text": "The office move",
+    "source": "237cf936"
+  },
+  "schreiben-c1-2-30/situation": {
+    "text": "Your company is moving to the outskirts and many colleagues are worried. As team spokesperson, write to the head of administration, Ms [[Hollmann]].",
+    "source": "9979e735"
+  },
+  "schreiben-c1-2-30/points/0/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-30/points/1/translation": {
+    "text": "Convey the staff’s concerns.",
+    "source": "8e972b86"
+  },
+  "schreiben-c1-2-30/points/2/translation": {
+    "text": "Ask two questions about the planning.",
+    "source": "2f1cd2ad"
+  },
+  "schreiben-c1-2-30/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-30/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-30/choices/0/explanation": {
+    "text": "[[sein + zu + Infinitiv]] says what must or can be done: [[ist … zu erreichen]].",
+    "source": "b8b2055e"
+  },
+  "schreiben-c1-2-30/gaps/0/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[leuchten uns ein]].",
+    "source": "a9cc7482"
+  },
+  "schreiben-c1-2-30/gaps/1/explanation": {
+    "text": "The verb form that matches the subject: [[Unsicherheit herrscht]].",
+    "source": "d0c93fb1"
+  },
+  "schreiben-c1-2-30/gaps/2/explanation": {
+    "text": "With [[sprechen]], the topic takes [[über]] and the [[Akkusativ]]: [[informieren über]].",
+    "source": "de8fd6cc"
+  },
+  "schreiben-c1-2-31/title": {
+    "text": "A dangerous junction",
+    "source": "9579a32a"
+  },
+  "schreiben-c1-2-31/situation": {
+    "text": "Accidents keep happening at a junction near a primary school. Write to the head of traffic planning, Mr [[Asmus]].",
+    "source": "6ee4cb94"
+  },
+  "schreiben-c1-2-31/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-31/points/1/translation": {
+    "text": "Describe the danger using specific observations.",
+    "source": "fc69ff18"
+  },
+  "schreiben-c1-2-31/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-31/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-31/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-31/choices/0/explanation": {
+    "text": "A participle before a noun takes the adjective ending: [[parkende Wagen]].",
+    "source": "598487c1"
+  },
+  "schreiben-c1-2-31/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[es kommt zu Situationen]].",
+    "source": "1f58bab5"
+  },
+  "schreiben-c1-2-31/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[würde … bewirken]].",
+    "source": "ddfe91b2"
+  },
+  "schreiben-c1-2-31/gaps/2/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[rechnen mit]].",
+    "source": "eacf8d4c"
+  },
+  "schreiben-c1-2-32/title": {
+    "text": "Turning down a promotion",
+    "source": "bfb2c55c"
+  },
+  "schreiben-c1-2-32/situation": {
+    "text": "Your manager, Dr [[Winter]], offers you the job of running a branch in Rostock. You don’t want to accept. Write to her.",
+    "source": "a4032e4e"
+  },
+  "schreiben-c1-2-32/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-c1-2-32/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-32/points/2/translation": {
+    "text": "Show that you still like working for the company.",
+    "source": "5b13ae71"
+  },
+  "schreiben-c1-2-32/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-32/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-c1-2-32/choices/0/explanation": {
+    "text": "[[dennoch]] marks the opposite of what is expected, and the verb follows directly: [[dennoch muss ich …]].",
+    "source": "af70d6f6"
+  },
+  "schreiben-c1-2-32/gaps/0/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[ich habe es mir nicht leicht gemacht]].",
+    "source": "33658df2"
+  },
+  "schreiben-c1-2-32/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[kann … annehmen]].",
+    "source": "9edddafc"
+  },
+  "schreiben-c1-2-32/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich würde … mitwirken]].",
+    "source": "86f1da01"
+  },
+  "schreiben-c1-2-33/title": {
+    "text": "A justified complaint",
+    "source": "0d8045e3"
+  },
+  "schreiben-c1-2-33/situation": {
+    "text": "You run a small hotel. A guest, Ms [[Hallstein]], has complained about cleanliness and staff, mostly with good reason. Write to her.",
+    "source": "79f1450d"
+  },
+  "schreiben-c1-2-33/points/0/translation": {
+    "text": "Apologise.",
+    "source": "07676d10"
+  },
+  "schreiben-c1-2-33/points/1/translation": {
+    "text": "Respond to the individual points of criticism.",
+    "source": "11808932"
+  },
+  "schreiben-c1-2-33/points/2/translation": {
+    "text": "Explain what you have already changed.",
+    "source": "183db9eb"
+  },
+  "schreiben-c1-2-33/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-33/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-33/choices/0/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[hätte nicht vorkommen dürfen]].",
+    "source": "25a435ae"
+  },
+  "schreiben-c1-2-33/gaps/0/explanation": {
+    "text": "The passive: [[werden]] + [[Partizip II]] at the end: [[wurden … behoben]].",
+    "source": "565734b6"
+  },
+  "schreiben-c1-2-33/gaps/1/explanation": {
+    "text": "This noun is used with one particular verb: [[jemandem sind die Hände gebunden]].",
+    "source": "49b525cf"
+  },
+  "schreiben-c1-2-33/gaps/2/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[Sie erhalten … zurück]].",
+    "source": "2cbe6164"
+  },
+  "schreiben-c1-2-34/title": {
+    "text": "Seeking a research partner",
+    "source": "33dd6063"
+  },
+  "schreiben-c1-2-34/situation": {
+    "text": "You are working on a project on olive trees and drought and are looking for a partner laboratory. Write to the institute’s director, Professor [[Eichler]].",
+    "source": "b04c6600"
+  },
+  "schreiben-c1-2-34/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-34/points/1/translation": {
+    "text": "Describe the project in a few sentences.",
+    "source": "cae01c38"
+  },
+  "schreiben-c1-2-34/points/2/translation": {
+    "text": "Explain the benefit for both sides.",
+    "source": "211415c0"
+  },
+  "schreiben-c1-2-34/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-34/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-34/choices/0/explanation": {
+    "text": "The relative pronoun takes the gender of the noun before it, and its case from its role in its own clause: [[die Geräte, über die … verfügt]].",
+    "source": "04fe9437"
+  },
+  "schreiben-c1-2-34/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[könnten … profitieren]].",
+    "source": "6a2a3f00"
+  },
+  "schreiben-c1-2-34/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[wir würden uns … teilen]].",
+    "source": "ac2cb128"
+  },
+  "schreiben-c1-2-34/gaps/2/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[bereit sein zu]].",
+    "source": "bb0ec56a"
+  },
+  "schreiben-c1-2-35/title": {
+    "text": "Leaving a project",
+    "source": "1e0da378"
+  },
+  "schreiben-c1-2-35/situation": {
+    "text": "You belong to a citizens’ initiative whose tone has become too aggressive for you. Write to its spokesperson, Ms [[Ruprecht]].",
+    "source": "cdd64c6b"
+  },
+  "schreiben-c1-2-35/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-35/points/1/translation": {
+    "text": "Give reasons why you are ending your involvement.",
+    "source": "508f6e97"
+  },
+  "schreiben-c1-2-35/points/2/translation": {
+    "text": "Make clear that you still support the aim.",
+    "source": "7d330d84"
+  },
+  "schreiben-c1-2-35/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-35/choices/0/prompt": {
+    "text": "Which sentence criticises objectively?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-c1-2-35/choices/0/explanation": {
+    "text": "Objective criticism describes the facts without accusing: [[wird … herabgesetzt]].",
+    "source": "4b930cbe"
+  },
+  "schreiben-c1-2-35/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich möchte mich zurückziehen]].",
+    "source": "58110066"
+  },
+  "schreiben-c1-2-35/gaps/1/explanation": {
+    "text": "The verb form that matches the subject: [[das ändert nichts an]].",
+    "source": "1910491b"
+  },
+  "schreiben-c1-2-35/gaps/2/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[übergeben an]].",
+    "source": "ef2996ab"
+  },
+  "schreiben-c1-2-36/title": {
+    "text": "An unpaid fee",
+    "source": "8e6a864d"
+  },
+  "schreiben-c1-2-36/situation": {
+    "text": "You took photographs for an agency. Despite a reminder your invoice has not been paid. Write to the owner, Mr [[Tesche]].",
+    "source": "7b7e00f8"
+  },
+  "schreiben-c1-2-36/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-36/points/1/translation": {
+    "text": "Summarise events so far.",
+    "source": "3c6d76cd"
+  },
+  "schreiben-c1-2-36/points/2/translation": {
+    "text": "Explain what consequences this has for you.",
+    "source": "90036016"
+  },
+  "schreiben-c1-2-36/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-36/choices/0/prompt": {
+    "text": "Which sentence criticises objectively?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-c1-2-36/choices/0/explanation": {
+    "text": "Objective criticism describes the facts without accusing: [[keine Antwort erhalten]].",
+    "source": "67bc2c8c"
+  },
+  "schreiben-c1-2-36/gaps/0/explanation": {
+    "text": "Only this word fits the meaning and the article: [[eine offene Rechnung]].",
+    "source": "54067fdf"
+  },
+  "schreiben-c1-2-36/gaps/1/explanation": {
+    "text": "Verbs of movement form the Perfekt with [[sein]]: [[ist … ausgeblieben]].",
+    "source": "2f6b2a97"
+  },
+  "schreiben-c1-2-36/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[sollten … festhalten]].",
+    "source": "8674e401"
+  },
+  "schreiben-c1-2-37/title": {
+    "text": "Training for the whole department",
+    "source": "98ada6e9"
+  },
+  "schreiben-c1-2-37/situation": {
+    "text": "Conflicts with angry members of the public are increasing at your office. Write to the head of the office, Dr [[Seidel]].",
+    "source": "31dc82b7"
+  },
+  "schreiben-c1-2-37/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-37/points/1/translation": {
+    "text": "Give an example.",
+    "source": "d527cc67"
+  },
+  "schreiben-c1-2-37/points/2/translation": {
+    "text": "Explain the benefit for both sides.",
+    "source": "211415c0"
+  },
+  "schreiben-c1-2-37/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-37/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-37/choices/0/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[teilten wir uns auf, bliebe …]].",
+    "source": "f4dba730"
+  },
+  "schreiben-c1-2-37/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich möchte … unterbreiten]].",
+    "source": "5d301835"
+  },
+  "schreiben-c1-2-37/gaps/1/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[sich ernst genommen fühlen]].",
+    "source": "e0caedb5"
+  },
+  "schreiben-c1-2-37/gaps/2/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[ich habe … eingeholt]].",
+    "source": "d14de003"
+  },
+  "schreiben-c1-2-38/title": {
+    "text": "A cancelled concert",
+    "source": "3a788262"
+  },
+  "schreiben-c1-2-38/situation": {
+    "text": "You run a small festival. A sold-out concert has to be cancelled. Write to your main sponsor, Baroness [[Hohenfels]].",
+    "source": "73cbbd9b"
+  },
+  "schreiben-c1-2-38/points/0/translation": {
+    "text": "Apologise.",
+    "source": "07676d10"
+  },
+  "schreiben-c1-2-38/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-38/points/2/translation": {
+    "text": "Explain what will happen to the tickets already sold.",
+    "source": "39b32fb7"
+  },
+  "schreiben-c1-2-38/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-38/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-38/choices/0/explanation": {
+    "text": "[[sich lassen]] + infinitive means that something can be done: [[ließ sich nicht finden]].",
+    "source": "c45b89d3"
+  },
+  "schreiben-c1-2-38/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[muss … entfallen]].",
+    "source": "61e1e317"
+  },
+  "schreiben-c1-2-38/gaps/1/explanation": {
+    "text": "The verb form that matches the subject: [[die Karten behalten]].",
+    "source": "906a990f"
+  },
+  "schreiben-c1-2-38/gaps/2/explanation": {
+    "text": "The passive with a modal verb: [[Partizip II + werden]] at the end: [[soll … nachgeholt werden]].",
+    "source": "5eabc081"
+  },
+  "schreiben-c1-2-39/title": {
+    "text": "Leading a team part-time",
+    "source": "dcb59837"
+  },
+  "schreiben-c1-2-39/situation": {
+    "text": "You head a department and would like to work only four days in future. Write to the board member, Dr [[Behrendt]].",
+    "source": "fac8335b"
+  },
+  "schreiben-c1-2-39/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-39/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-39/points/2/translation": {
+    "text": "Answer possible concerns.",
+    "source": "cd36a9b0"
+  },
+  "schreiben-c1-2-39/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-39/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-39/choices/0/explanation": {
+    "text": "[[ohne … zu]] and [[statt … zu]] + infinitive when the subject is the same: [[ohne dass … liegen bleiben]].",
+    "source": "d147309e"
+  },
+  "schreiben-c1-2-39/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich möchte … darlegen]].",
+    "source": "f234e982"
+  },
+  "schreiben-c1-2-39/gaps/1/explanation": {
+    "text": "This noun is used with one particular verb: [[ernst nehmen]].",
+    "source": "729f1edb"
+  },
+  "schreiben-c1-2-39/gaps/2/explanation": {
+    "text": "The passive with a modal verb: [[Partizip II + werden]] at the end: [[sollte … vergütet werden]].",
+    "source": "8bebbeb9"
+  },
+  "schreiben-c1-2-40/title": {
+    "text": "A monument at risk",
+    "source": "0db78f27"
+  },
+  "schreiben-c1-2-40/situation": {
+    "text": "An old smithy in your village is to be demolished for a car park. Write to the head of the heritage authority, Dr [[Ziegler]].",
+    "source": "4b878ea3"
+  },
+  "schreiben-c1-2-40/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-40/points/1/translation": {
+    "text": "Explain the building’s significance.",
+    "source": "cf55d853"
+  },
+  "schreiben-c1-2-40/points/2/translation": {
+    "text": "Respond to the council’s arguments.",
+    "source": "dca0c1c5"
+  },
+  "schreiben-c1-2-40/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-40/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-40/choices/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[sich berufen auf]].",
+    "source": "931ece8f"
+  },
+  "schreiben-c1-2-40/gaps/0/explanation": {
+    "text": "After [[ein / mein / kein]] in the neuter, the adjective ends in [[-es]]: [[ein einzigartiges Zeugnis]].",
+    "source": "65fb10b4"
+  },
+  "schreiben-c1-2-40/gaps/1/explanation": {
+    "text": "The verb form that matches the subject: [[der Zustand rechtfertigt]].",
+    "source": "7fc0c5ec"
+  },
+  "schreiben-c1-2-40/gaps/2/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[bereit, … zu betreiben]].",
+    "source": "6c1b933d"
+  },
+  "schreiben-c1-2-41/title": {
+    "text": "Support for a pupil",
+    "source": "e6c15dff"
+  },
+  "schreiben-c1-2-41/situation": {
+    "text": "A gifted pupil in your class can’t afford music boarding school. Write to the chair of a foundation, Ms [[von Rehden]].",
+    "source": "544287f0"
+  },
+  "schreiben-c1-2-41/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-41/points/1/translation": {
+    "text": "Describe the pupil’s abilities.",
+    "source": "c87111ff"
+  },
+  "schreiben-c1-2-41/points/2/translation": {
+    "text": "Describe her family situation tactfully.",
+    "source": "20ff9aaf"
+  },
+  "schreiben-c1-2-41/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-41/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-41/choices/0/explanation": {
+    "text": "The verb form that matches the subject: [[die Kosten übersteigen]].",
+    "source": "a9d64ae0"
+  },
+  "schreiben-c1-2-41/gaps/0/explanation": {
+    "text": "Here this preposition is followed by the [[Dativ]]: [[mit dem Einverständnis]].",
+    "source": "da5cb116"
+  },
+  "schreiben-c1-2-41/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[als Bester bestehen]].",
+    "source": "68ae4ede"
+  },
+  "schreiben-c1-2-41/gaps/2/explanation": {
+    "text": "This noun is used with one particular verb: [[infrage kommen]].",
+    "source": "25be2767"
+  },
+  "schreiben-c1-2-42/title": {
+    "text": "Wrong information in the newspaper",
+    "source": "00011509"
+  },
+  "schreiben-c1-2-42/situation": {
+    "text": "A newspaper has published false claims about your restaurant. Write to the editor-in-chief, Mr [[Merten]].",
+    "source": "06d18e66"
+  },
+  "schreiben-c1-2-42/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-42/points/1/translation": {
+    "text": "Set the facts straight.",
+    "source": "e83aafb8"
+  },
+  "schreiben-c1-2-42/points/2/translation": {
+    "text": "Explain what consequences this has for you.",
+    "source": "90036016"
+  },
+  "schreiben-c1-2-42/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-42/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-42/choices/0/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[hätte … geklärt]].",
+    "source": "4b5947fa"
+  },
+  "schreiben-c1-2-42/gaps/0/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[ist nachweislich falsch]].",
+    "source": "dcfb3727"
+  },
+  "schreiben-c1-2-42/gaps/1/explanation": {
+    "text": "This noun is used with one particular verb: [[nichts zu tun haben mit]].",
+    "source": "5074318f"
+  },
+  "schreiben-c1-2-42/gaps/2/explanation": {
+    "text": "A place ([[wo?]]) takes the [[Dativ]], a direction ([[wohin?]]) the [[Akkusativ]]: [[an derselben Stelle]].",
+    "source": "b7c39cf8"
+  },
+  "schreiben-c1-2-43/title": {
+    "text": "Asking to defer a payment",
+    "source": "be7a9f05"
+  },
+  "schreiben-c1-2-43/situation": {
+    "text": "Your small flower shop can’t pay a loan instalment on time. Write to the bank’s adviser, Mr [[Seidler]].",
+    "source": "26f03269"
+  },
+  "schreiben-c1-2-43/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-43/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-43/points/2/translation": {
+    "text": "Show that the situation will soon improve.",
+    "source": "eebd75bc"
+  },
+  "schreiben-c1-2-43/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-43/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-c1-2-43/choices/0/explanation": {
+    "text": "For things we use [[da(r)-]] + preposition: [[mir liegt daran, … zu]].",
+    "source": "7505bcf7"
+  },
+  "schreiben-c1-2-43/gaps/0/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[die Rate wird fällig]].",
+    "source": "50ea09f1"
+  },
+  "schreiben-c1-2-43/gaps/1/explanation": {
+    "text": "[[lassen]] + infinitive without [[zu]]: someone else does the work: [[sie lässt auf sich warten]].",
+    "source": "50ce379d"
+  },
+  "schreiben-c1-2-43/gaps/2/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[möglich sein, … zu verschieben]].",
+    "source": "0aaabfd0"
+  },
+  "schreiben-c1-2-44/title": {
+    "text": "A tool-sharing scheme",
+    "source": "9cc430b2"
+  },
+  "schreiben-c1-2-44/situation": {
+    "text": "You want to set up a place in your district where people can borrow tools. Write to the head of the community centre, Mr [[Kuhnert]].",
+    "source": "54c031c3"
+  },
+  "schreiben-c1-2-44/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-44/points/1/translation": {
+    "text": "Explain how the scheme is to be organised.",
+    "source": "7c9bae6c"
+  },
+  "schreiben-c1-2-44/points/2/translation": {
+    "text": "Explain the benefit for both sides.",
+    "source": "211415c0"
+  },
+  "schreiben-c1-2-44/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-44/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-44/choices/0/explanation": {
+    "text": "[[was]] refers back to the whole previous clause: [[was uns fehlt, ist …]].",
+    "source": "8c56e5b2"
+  },
+  "schreiben-c1-2-44/gaps/0/explanation": {
+    "text": "The passive with a modal verb: [[Partizip II + werden]] at the end: [[soll … betreut werden]].",
+    "source": "b3a03cb3"
+  },
+  "schreiben-c1-2-44/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[es hätte Vorteile]].",
+    "source": "b02bdb8d"
+  },
+  "schreiben-c1-2-44/gaps/2/explanation": {
+    "text": "This noun is used with one particular verb: [[in Betracht kommen]].",
+    "source": "112bfccf"
+  },
+  "schreiben-c1-2-45/title": {
+    "text": "Plain words to a business partner",
+    "source": "f1d17419"
+  },
+  "schreiben-c1-2-45/situation": {
+    "text": "Your fabric supplier apparently has its goods made under poor conditions. Write to the export manager, Dr [[Falkner]].",
+    "source": "2710fa7b"
+  },
+  "schreiben-c1-2-45/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-45/points/1/translation": {
+    "text": "State the allegations and your source.",
+    "source": "09e53798"
+  },
+  "schreiben-c1-2-45/points/2/translation": {
+    "text": "Make your position clear.",
+    "source": "b209091f"
+  },
+  "schreiben-c1-2-45/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-45/choices/0/prompt": {
+    "text": "Which sentence criticises objectively?",
+    "source": "a50fcd5a"
+  },
+  "schreiben-c1-2-45/choices/0/explanation": {
+    "text": "Objective criticism describes the facts without accusing: [[in dem Bericht ist von … die Rede]].",
+    "source": "7e2c9de9"
+  },
+  "schreiben-c1-2-45/gaps/0/explanation": {
+    "text": "This noun is used with one particular verb: [[Schlüsse ziehen]].",
+    "source": "c6ddfb6b"
+  },
+  "schreiben-c1-2-45/gaps/1/explanation": {
+    "text": "This noun is used with one particular verb: [[die Rede sein von]].",
+    "source": "586f8380"
+  },
+  "schreiben-c1-2-45/gaps/2/explanation": {
+    "text": "This noun is used with one particular verb: [[mir ist an etwas gelegen]].",
+    "source": "a5bf2892"
+  },
+  "schreiben-c1-2-46/title": {
+    "text": "Succession in a family business",
+    "source": "dcc191ca"
+  },
+  "schreiben-c1-2-46/situation": {
+    "text": "The owner of the bakery where you work, Mr [[Kleiber]], is retiring and has no successor. You want to take over the business. Write to him.",
+    "source": "cdd43985"
+  },
+  "schreiben-c1-2-46/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-c1-2-46/points/1/translation": {
+    "text": "Explain why you want to take over the business.",
+    "source": "f460d141"
+  },
+  "schreiben-c1-2-46/points/2/translation": {
+    "text": "Outline how the handover could work.",
+    "source": "44e09db8"
+  },
+  "schreiben-c1-2-46/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-46/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-46/choices/0/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[führt … weiter]].",
+    "source": "6d9fdcf5"
+  },
+  "schreiben-c1-2-46/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich würde … weiterführen]].",
+    "source": "052cca5d"
+  },
+  "schreiben-c1-2-46/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich könnte … begleichen]].",
+    "source": "369cc645"
+  },
+  "schreiben-c1-2-46/gaps/2/explanation": {
+    "text": "After [[eine / die]] in the singular, the adjective ends in [[-e]]: [[eine große Hilfe]].",
+    "source": "5c8a81a7"
+  },
+  "schreiben-c1-2-47/title": {
+    "text": "Criticism of the city festival",
+    "source": "7f092909"
+  },
+  "schreiben-c1-2-47/situation": {
+    "text": "After the city festival there were plastic cups everywhere. You are active in an environmental group. Write to the organiser, Ms [[Lemke]].",
+    "source": "1e49fffb"
+  },
+  "schreiben-c1-2-47/points/0/translation": {
+    "text": "Begin politely by naming something positive.",
+    "source": "d8aa6246"
+  },
+  "schreiben-c1-2-47/points/1/translation": {
+    "text": "Describe the scale of the problem.",
+    "source": "0475ee2f"
+  },
+  "schreiben-c1-2-47/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-47/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-47/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-47/choices/0/explanation": {
+    "text": "This noun is used with one particular verb: [[zur Verfügung stehen]].",
+    "source": "4da1b711"
+  },
+  "schreiben-c1-2-47/gaps/0/explanation": {
+    "text": "When telling about the past in writing, we use the [[Präteritum]]: [[es bot sich ein Bild]].",
+    "source": "08245cdf"
+  },
+  "schreiben-c1-2-47/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[würden … erfordern]].",
+    "source": "053bc1dc"
+  },
+  "schreiben-c1-2-47/gaps/2/explanation": {
+    "text": "In the [[Perfekt]], the [[Partizip II]] comes at the end: [[hat … eingeholt]].",
+    "source": "27c6dd0a"
+  },
+  "schreiben-c1-2-48/title": {
+    "text": "Interpreters in hospital",
+    "source": "d5d12eaa"
+  },
+  "schreiben-c1-2-48/situation": {
+    "text": "At the hospital where you work, children often translate for their parents. Write to the medical director, Professor [[Stein]].",
+    "source": "abe352c4"
+  },
+  "schreiben-c1-2-48/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-48/points/1/translation": {
+    "text": "Give an example.",
+    "source": "d527cc67"
+  },
+  "schreiben-c1-2-48/points/2/translation": {
+    "text": "Name possible consequences.",
+    "source": "744fad5c"
+  },
+  "schreiben-c1-2-48/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-48/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-48/choices/0/explanation": {
+    "text": "The conjugated verb is in second position, whatever the sentence starts with: [[wer …, kann nicht einwilligen]].",
+    "source": "821f5431"
+  },
+  "schreiben-c1-2-48/gaps/0/explanation": {
+    "text": "The verb form that matches the subject: [[Gespräche überfordern Kinder]].",
+    "source": "440c43fc"
+  },
+  "schreiben-c1-2-48/gaps/1/explanation": {
+    "text": "The verb form that matches the subject: [[Missverständnisse drohen]].",
+    "source": "be9ddd2a"
+  },
+  "schreiben-c1-2-48/gaps/2/explanation": {
+    "text": "This noun is used with one particular verb: [[rund um die Uhr]].",
+    "source": "f775781c"
+  },
+  "schreiben-c1-2-49/title": {
+    "text": "A statement for an asylum case",
+    "source": "e57cea60"
+  },
+  "schreiben-c1-2-49/situation": {
+    "text": "A student at your vocational school is to be deported. Write to the chair of the hardship commission, Dr [[Reimann]].",
+    "source": "0ceafc37"
+  },
+  "schreiben-c1-2-49/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-49/points/1/translation": {
+    "text": "Describe how the student has developed.",
+    "source": "ff63ba2c"
+  },
+  "schreiben-c1-2-49/points/2/translation": {
+    "text": "Explain what consequences deportation would have.",
+    "source": "2080dc28"
+  },
+  "schreiben-c1-2-49/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-49/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-49/choices/0/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[müsste er …, verlöre er …]].",
+    "source": "3b489cbc"
+  },
+  "schreiben-c1-2-49/gaps/0/explanation": {
+    "text": "The verb takes the reflexive pronoun that matches the subject: [[sie hat sich entwickelt]].",
+    "source": "4932fe91"
+  },
+  "schreiben-c1-2-49/gaps/1/explanation": {
+    "text": "An unreal condition uses [[Konjunktiv II]] in both clauses: [[müsste sie …, bliebe …]].",
+    "source": "74049c4f"
+  },
+  "schreiben-c1-2-49/gaps/2/explanation": {
+    "text": "With a separable verb, [[zu]] goes between the two parts: [[auszusagen]].",
+    "source": "badcf1cf"
+  },
+  "schreiben-c1-2-50/title": {
+    "text": "The overly loud colleague",
+    "source": "7f404f37"
+  },
+  "schreiben-c1-2-50/situation": {
+    "text": "A direct talk with a colleague who is always loud on the phone and interrupts others was unsuccessful. Write to your manager, Ms [[Adler]].",
+    "source": "5e829972"
+  },
+  "schreiben-c1-2-50/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-50/points/1/translation": {
+    "text": "Explain what you have already tried.",
+    "source": "d02fa725"
+  },
+  "schreiben-c1-2-50/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-50/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-50/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-c1-2-50/choices/0/explanation": {
+    "text": "An objective text argues calmly, without slang or insults: [[es widerstrebt mir, …]].",
+    "source": "df9b96f6"
+  },
+  "schreiben-c1-2-50/gaps/0/explanation": {
+    "text": "This noun is used with one particular verb: [[unter vier Augen]].",
+    "source": "735a61f8"
+  },
+  "schreiben-c1-2-50/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[nichts hat sich geändert]].",
+    "source": "63603de4"
+  },
+  "schreiben-c1-2-50/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[soll sich … fühlen]].",
+    "source": "08e78abb"
+  },
+  "schreiben-c1-2-51/title": {
+    "text": "Switching to green electricity",
+    "source": "127ec998"
+  },
+  "schreiben-c1-2-51/situation": {
+    "text": "You live in a building of forty owner-occupied flats and suggest solar panels on the roof. Write to the manager, Mr [[Reichelt]].",
+    "source": "bc3b1b1d"
+  },
+  "schreiben-c1-2-51/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-51/points/1/translation": {
+    "text": "Explain the benefit for both sides.",
+    "source": "211415c0"
+  },
+  "schreiben-c1-2-51/points/2/translation": {
+    "text": "Respond to some owners’ concerns.",
+    "source": "dcb075fc"
+  },
+  "schreiben-c1-2-51/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-51/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-51/choices/0/explanation": {
+    "text": "[[sich lassen]] + infinitive means that something can be done: [[ließe sich … decken]].",
+    "source": "c6d1dfc2"
+  },
+  "schreiben-c1-2-51/gaps/0/explanation": {
+    "text": "This construction is followed by [[zu]] + infinitive: [[ich bitte Sie, … zu setzen]].",
+    "source": "ce1e6fd6"
+  },
+  "schreiben-c1-2-51/gaps/1/explanation": {
+    "text": "The verb form that matches the subject: [[die Kosten lohnen sich]].",
+    "source": "8ef9589c"
+  },
+  "schreiben-c1-2-51/gaps/2/explanation": {
+    "text": "This noun is used with one particular verb: [[zur Verfügung stehen]].",
+    "source": "4da1b711"
+  },
+  "schreiben-c1-2-52/title": {
+    "text": "Stepping down as parents’ spokesperson",
+    "source": "149f7d79"
+  },
+  "schreiben-c1-2-52/situation": {
+    "text": "You were the parents’ spokesperson for three years and want to give up the post early. Write to the headteacher, Dr [[Thielen]].",
+    "source": "0a0c50c4"
+  },
+  "schreiben-c1-2-52/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-c1-2-52/points/1/translation": {
+    "text": "Explain the reason.",
+    "source": "d69ae6dd"
+  },
+  "schreiben-c1-2-52/points/2/translation": {
+    "text": "Raise an issue that is still open.",
+    "source": "26039e05"
+  },
+  "schreiben-c1-2-52/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-52/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-52/choices/0/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[einer Sache gerecht werden]].",
+    "source": "5df769e8"
+  },
+  "schreiben-c1-2-52/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich möchte … niederlegen]].",
+    "source": "5a0e477a"
+  },
+  "schreiben-c1-2-52/gaps/1/explanation": {
+    "text": "After [[sein]] the adjective has no ending: [[vertraut sein mit]].",
+    "source": "9bc94534"
+  },
+  "schreiben-c1-2-52/gaps/2/explanation": {
+    "text": "The verb form that matches the subject: [[ich unterstütze Sie]].",
+    "source": "e2eb1ff5"
+  },
+  "schreiben-c1-2-53/title": {
+    "text": "Presenting an app for seniors",
+    "source": "8ae25663"
+  },
+  "schreiben-c1-2-53/situation": {
+    "text": "You have developed a simple app that reminds older people to take their medicine. Write to the head of a home for the elderly, Ms [[Wiegand]].",
+    "source": "9352543b"
+  },
+  "schreiben-c1-2-53/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-53/points/1/translation": {
+    "text": "Explain the benefit for both sides.",
+    "source": "211415c0"
+  },
+  "schreiben-c1-2-53/points/2/translation": {
+    "text": "Answer concerns about data protection.",
+    "source": "0d99585b"
+  },
+  "schreiben-c1-2-53/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-53/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-53/choices/0/explanation": {
+    "text": "[[sich lassen]] + infinitive means that something can be done: [[lässt sich … bedienen]].",
+    "source": "69da7886"
+  },
+  "schreiben-c1-2-53/gaps/0/explanation": {
+    "text": "[[sein + zu + Infinitiv]] says what must or can be done: [[ist … einzunehmen]].",
+    "source": "d88c1366"
+  },
+  "schreiben-c1-2-53/gaps/1/explanation": {
+    "text": "The connector has two parts, and each first part has its own second part: [[weder … noch]].",
+    "source": "06d5054f"
+  },
+  "schreiben-c1-2-53/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich würde … vorführen]].",
+    "source": "9fe4adb2"
+  },
+  "schreiben-c1-2-54/title": {
+    "text": "Objecting to a transfer",
+    "source": "2449289f"
+  },
+  "schreiben-c1-2-54/situation": {
+    "text": "Your company wants to transfer you to another department against your will. Write to the head of personnel, Dr [[Zeller]].",
+    "source": "8b0e3bbc"
+  },
+  "schreiben-c1-2-54/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-54/points/1/translation": {
+    "text": "Explain what disadvantages the transfer would have.",
+    "source": "f0843027"
+  },
+  "schreiben-c1-2-54/points/2/translation": {
+    "text": "Show understanding for the other side’s situation.",
+    "source": "f8a63908"
+  },
+  "schreiben-c1-2-54/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-54/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-54/choices/0/explanation": {
+    "text": "Each verb has its own preposition, learned together with it: [[einverstanden sein mit]].",
+    "source": "e36451d2"
+  },
+  "schreiben-c1-2-54/gaps/0/explanation": {
+    "text": "This preposition is followed by the [[Genitiv]]: [[laut meines Vertrags]].",
+    "source": "0b415376"
+  },
+  "schreiben-c1-2-54/gaps/1/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[würde … gefährden]].",
+    "source": "996196af"
+  },
+  "schreiben-c1-2-54/gaps/2/explanation": {
+    "text": "The verb is separable: its prefix goes to the end: [[ich biete … an]].",
+    "source": "92f5c83c"
+  },
+  "schreiben-c1-2-55/title": {
+    "text": "Access to an archive",
+    "source": "d0c2d44d"
+  },
+  "schreiben-c1-2-55/situation": {
+    "text": "You are researching Tunisian workers in the Ruhr area and want to use a mine’s private archive. Write to its head, Dr [[Wessling]].",
+    "source": "191ebff3"
+  },
+  "schreiben-c1-2-55/points/0/translation": {
+    "text": "Explain why you are writing.",
+    "source": "587d08f1"
+  },
+  "schreiben-c1-2-55/points/1/translation": {
+    "text": "Explain which documents you would like to see.",
+    "source": "1933a788"
+  },
+  "schreiben-c1-2-55/points/2/translation": {
+    "text": "Give an assurance that personal data will be protected.",
+    "source": "661134c4"
+  },
+  "schreiben-c1-2-55/points/3/translation": {
+    "text": "Ask for a reply.",
+    "source": "cef6e809"
+  },
+  "schreiben-c1-2-55/choices/0/prompt": {
+    "text": "Which sentence is correct?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-2-55/choices/0/explanation": {
+    "text": "The verb takes the reflexive pronoun that matches the subject: [[ich verpflichte mich]].",
+    "source": "5b4ba911"
+  },
+  "schreiben-c1-2-55/gaps/0/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich würde … einsehen]].",
+    "source": "6d8b6650"
+  },
+  "schreiben-c1-2-55/gaps/1/explanation": {
+    "text": "Only this word fits the meaning and the article: [[ohne Ihre Zustimmung]].",
+    "source": "3912738e"
+  },
+  "schreiben-c1-2-55/gaps/2/explanation": {
+    "text": "This noun is used with one particular verb: [[im Gegenzug]].",
+    "source": "f90f3536"
+  },
+  "schreiben-c1-2-56/title": {
+    "text": "A farewell after twenty years",
+    "source": "f68554aa"
+  },
+  "schreiben-c1-2-56/situation": {
+    "text": "You are leaving your company after twenty years. Write to its founder, Dr [[Hellmer]].",
+    "source": "cb3b6082"
+  },
+  "schreiben-c1-2-56/points/0/translation": {
+    "text": "Say thank you.",
+    "source": "658a3eaa"
+  },
+  "schreiben-c1-2-56/points/1/translation": {
+    "text": "Recall an experience you shared.",
+    "source": "7b2cbcbb"
+  },
+  "schreiben-c1-2-56/points/2/translation": {
+    "text": "Express a criticism tactfully.",
+    "source": "c8e5f940"
+  },
+  "schreiben-c1-2-56/points/3/translation": {
+    "text": "Make a suggestion.",
+    "source": "8fd665bd"
+  },
+  "schreiben-c1-2-56/choices/0/prompt": {
+    "text": "Which sentence suits a formal message?",
+    "source": "02f79782"
+  },
+  "schreiben-c1-2-56/choices/0/explanation": {
+    "text": "In a formal message we use [[Sie]] and ask with [[Können Sie …?]] or [[Ich möchte …]]: [[gestatten Sie mir …]].",
+    "source": "4bcea2ca"
+  },
+  "schreiben-c1-2-56/gaps/0/explanation": {
+    "text": "When telling about the past in writing, we use the [[Präteritum]]: [[ich durfte viel lernen]].",
+    "source": "0c8f3f5c"
+  },
+  "schreiben-c1-2-56/gaps/1/explanation": {
+    "text": "Here the person is in the [[Dativ]]: [[in Erinnerung bleibt mir]].",
+    "source": "9ab2ebf0"
+  },
+  "schreiben-c1-2-56/gaps/2/explanation": {
+    "text": "After a modal verb, the second verb is in the infinitive at the end: [[ich möchte … aufrechterhalten]].",
+    "source": "86f87f07"
+  }
+}

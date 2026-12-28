@@ -1,6 +1,7 @@
 import '../../models/exercise.dart';
 import '../../models/lesson.dart';
 import '../../models/writing.dart';
+import 'schreiben_c1_1_daily.dart';
 
 /// الكتابة C1، الجزء 1 (الشكل في `docs/schreiben_plan.md`).
 const schreibenC1Part1 = WritingPart(
@@ -254,5 +255,6 @@ const schreibenC1Part1 = WritingPart(
         ),
       ],
     ),
+    ...schreibenC1Part1Daily,
   ],
 );

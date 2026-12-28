@@ -1,0 +1,2334 @@
+{
+  "schreiben-c1-1-04/title": {
+    "text": "Quatre jours de travail, trois de repos",
+    "source": "dc40e077"
+  },
+  "schreiben-c1-1-04/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : La semaine de quatre jours à salaire égal devrait-elle devenir la règle ?",
+    "source": "c0395e1d"
+  },
+  "schreiben-c1-1-04/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-04/points/1/translation": {
+    "text": "Expliquez quels secteurs pourraient en profiter.",
+    "source": "18bf91d5"
+  },
+  "schreiben-c1-1-04/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-04/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-04/choices/0/prompt": {
+    "text": "Quelle phrase convient à une discussion objective ?",
+    "source": "82ae8e80"
+  },
+  "schreiben-c1-1-04/choices/0/explanation": {
+    "text": "Un texte objectif argumente calmement, sans familiarité ni insulte : [[eine starre Regel würde …]].",
+    "source": "c94673a1"
+  },
+  "schreiben-c1-1-04/gaps/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[wird … erprobt]].",
+    "source": "9c74af3c"
+  },
+  "schreiben-c1-1-04/gaps/1/explanation": {
+    "text": "Cette préposition est suivie du [[Genitiv]] : [[angesichts des Personalmangels]].",
+    "source": "e1628565"
+  },
+  "schreiben-c1-1-04/gaps/2/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[ließe sich … umsetzen]].",
+    "source": "20f0a419"
+  },
+  "schreiben-c1-1-05/title": {
+    "text": "Le logement dans les grandes villes",
+    "source": "b5478bf1"
+  },
+  "schreiben-c1-1-05/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : L’État devrait-il plafonner les loyers ?",
+    "source": "086cb63b"
+  },
+  "schreiben-c1-1-05/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-05/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-05/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-05/points/3/translation": {
+    "text": "Expliquez quelles autres mesures seraient utiles.",
+    "source": "139cec55"
+  },
+  "schreiben-c1-1-05/choices/0/prompt": {
+    "text": "Quelle phrase répond objectivement à un argument ?",
+    "source": "9a17a3d0"
+  },
+  "schreiben-c1-1-05/choices/0/explanation": {
+    "text": "On reprend l’argument contraire, puis on le limite : [[ernst zu nehmen, … jedoch]].",
+    "source": "2c8bd5e0"
+  },
+  "schreiben-c1-1-05/gaps/0/explanation": {
+    "text": "Au discours rapporté, on emploie le [[Konjunktiv I]] : [[der Bau lohne sich nicht]].",
+    "source": "b046bd0c"
+  },
+  "schreiben-c1-1-05/gaps/1/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[könnten … umgebaut werden]].",
+    "source": "0d36f5cb"
+  },
+  "schreiben-c1-1-05/gaps/2/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[angewiesen auf]].",
+    "source": "3de7f181"
+  },
+  "schreiben-c1-1-06/title": {
+    "text": "Une taxe sur les boissons sucrées",
+    "source": "2ed7b97b"
+  },
+  "schreiben-c1-1-06/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : L’État doit-il renchérir les boissons très sucrées par une taxe ?",
+    "source": "93e4e241"
+  },
+  "schreiben-c1-1-06/points/0/translation": {
+    "text": "Expliquez pourquoi la forte consommation de sucre pose problème.",
+    "source": "2e953382"
+  },
+  "schreiben-c1-1-06/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-06/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-06/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-06/choices/0/prompt": {
+    "text": "Quelle phrase introduit un exemple ?",
+    "source": "312b8f0c"
+  },
+  "schreiben-c1-1-06/choices/0/explanation": {
+    "text": "L’exemple illustre l’idée par un cas précis : [[das Beispiel Großbritannien]].",
+    "source": "77bb826c"
+  },
+  "schreiben-c1-1-06/gaps/0/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[gestaffelt sein]].",
+    "source": "d7cd21be"
+  },
+  "schreiben-c1-1-06/gaps/1/explanation": {
+    "text": "Le sujet est au [[Nominativ]] : [[bevormunden ← die Bevormundung]].",
+    "source": "58d2cdeb"
+  },
+  "schreiben-c1-1-06/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnten … fließen]].",
+    "source": "281634d6"
+  },
+  "schreiben-c1-1-07/title": {
+    "text": "Des manuels uniquement numériques",
+    "source": "9c10c499"
+  },
+  "schreiben-c1-1-07/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les manuels imprimés doivent-ils être entièrement remplacés par des supports numériques ?",
+    "source": "65438759"
+  },
+  "schreiben-c1-1-07/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-07/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-07/points/2/translation": {
+    "text": "Argumentez à partir de vos propres expériences d’apprentissage.",
+    "source": "d74c4bfe"
+  },
+  "schreiben-c1-1-07/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-07/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-07/choices/0/explanation": {
+    "text": "[[als]] pour un moment unique du passé, [[wenn]] pour ce qui se répète ou pour le futur : [[erst, als ich …]].",
+    "source": "8752a381"
+  },
+  "schreiben-c1-1-07/gaps/0/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[lassen sich … aktualisieren]].",
+    "source": "8abf9776"
+  },
+  "schreiben-c1-1-07/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[Untersuchungen zufolge]].",
+    "source": "d096e2c5"
+  },
+  "schreiben-c1-1-07/gaps/2/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[gestellt bekommen]].",
+    "source": "8855b06e"
+  },
+  "schreiben-c1-1-08/title": {
+    "text": "Voyager la conscience tranquille",
+    "source": "13646b6c"
+  },
+  "schreiben-c1-1-08/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Est-il encore défendable de prendre l’avion pour de courtes vacances ?",
+    "source": "a582ba76"
+  },
+  "schreiben-c1-1-08/points/0/translation": {
+    "text": "Expliquez pourquoi les courts séjours en avion sont si appréciés.",
+    "source": "47faa921"
+  },
+  "schreiben-c1-1-08/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-08/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-08/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-08/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-08/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich richten nach]].",
+    "source": "7b5e912b"
+  },
+  "schreiben-c1-1-08/gaps/0/explanation": {
+    "text": "[[dadurch, dass]] indique le moyen, avec le verbe à la fin : [[dadurch, dass]].",
+    "source": "db6ee916"
+  },
+  "schreiben-c1-1-08/gaps/1/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[zunichtemachen]].",
+    "source": "670a2e2e"
+  },
+  "schreiben-c1-1-08/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollten … gestrichen werden]].",
+    "source": "0ab1e753"
+  },
+  "schreiben-c1-1-09/title": {
+    "text": "Les célébrités comme modèles",
+    "source": "f4b9a59e"
+  },
+  "schreiben-c1-1-09/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les personnalités connues ont-elles une responsabilité particulière quant à leur comportement ?",
+    "source": "c94eb30a"
+  },
+  "schreiben-c1-1-09/points/0/translation": {
+    "text": "Expliquez l’influence des célébrités sur les jeunes.",
+    "source": "8fab1d12"
+  },
+  "schreiben-c1-1-09/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-09/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-09/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-09/choices/0/prompt": {
+    "text": "Quelle phrase répond objectivement à un argument ?",
+    "source": "9a17a3d0"
+  },
+  "schreiben-c1-1-09/choices/0/explanation": {
+    "text": "Le connecteur est double : chaque première partie a sa deuxième partie : [[zwar …, doch]].",
+    "source": "d200d396"
+  },
+  "schreiben-c1-1-09/gaps/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[Einfluss ausüben auf]].",
+    "source": "0948bfcf"
+  },
+  "schreiben-c1-1-09/gaps/1/explanation": {
+    "text": "[[ohne … zu]] et [[statt … zu]] + infinitif quand le sujet est le même : [[ohne … zu verfügen]].",
+    "source": "9c78e64b"
+  },
+  "schreiben-c1-1-09/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[kann sich … entziehen]].",
+    "source": "ed693b9d"
+  },
+  "schreiben-c1-1-10/title": {
+    "text": "La surveillance des lieux publics",
+    "source": "f640a3cf"
+  },
+  "schreiben-c1-1-10/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Faut-il installer davantage de caméras dans les lieux publics ?",
+    "source": "a0b1fe16"
+  },
+  "schreiben-c1-1-10/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-10/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-10/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-10/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-10/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-10/choices/0/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[müssten … gelöscht werden]].",
+    "source": "67303df4"
+  },
+  "schreiben-c1-1-10/gaps/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[können … beitragen]].",
+    "source": "a73c08f8"
+  },
+  "schreiben-c1-1-10/gaps/1/explanation": {
+    "text": "Au pluriel, après un article ou un possessif, l’adjectif prend [[-en]] : [[viele Unbeteiligte]].",
+    "source": "18c93a13"
+  },
+  "schreiben-c1-1-10/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollten … gespeichert werden]].",
+    "source": "4c48e9ee"
+  },
+  "schreiben-c1-1-11/title": {
+    "text": "Plus d’argent pour la culture",
+    "source": "d72b7428"
+  },
+  "schreiben-c1-1-11/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les théâtres et les musées doivent-ils continuer à recevoir des fonds publics ?",
+    "source": "b49a1950"
+  },
+  "schreiben-c1-1-11/points/0/translation": {
+    "text": "Expliquez les missions des institutions culturelles.",
+    "source": "25096374"
+  },
+  "schreiben-c1-1-11/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-11/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-11/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-11/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-11/choices/0/explanation": {
+    "text": "L’hypothèse irréelle : [[Konjunktiv II]] dans les deux propositions : [[würde man …, bliebe …]].",
+    "source": "06aba634"
+  },
+  "schreiben-c1-1-11/gaps/0/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollte … geknüpft werden]].",
+    "source": "2d692f47"
+  },
+  "schreiben-c1-1-11/gaps/1/explanation": {
+    "text": "[[zu + dem = zum]] au masculin et au neutre : [[zum ermäßigten Preis]].",
+    "source": "f6cb58f8"
+  },
+  "schreiben-c1-1-11/gaps/2/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Kritiker bemängeln]].",
+    "source": "6599eaa7"
+  },
+  "schreiben-c1-1-12/title": {
+    "text": "Une année sociale obligatoire",
+    "source": "e6f96368"
+  },
+  "schreiben-c1-1-12/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Tous les jeunes devraient-ils travailler un an pour la société ?",
+    "source": "2e728b9e"
+  },
+  "schreiben-c1-1-12/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-12/points/1/translation": {
+    "text": "Expliquez les difficultés de mise en œuvre.",
+    "source": "8cdd0920"
+  },
+  "schreiben-c1-1-12/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-12/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-12/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-12/choices/0/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[lässt sich wecken]].",
+    "source": "6b0eb457"
+  },
+  "schreiben-c1-1-12/gaps/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[in Berührung kommen]].",
+    "source": "8b5df7cc"
+  },
+  "schreiben-c1-1-12/gaps/1/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[der Zwang stellt … dar]].",
+    "source": "92745b18"
+  },
+  "schreiben-c1-1-12/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollte … angerechnet werden]].",
+    "source": "d12fa883"
+  },
+  "schreiben-c1-1-13/title": {
+    "text": "Le don d’organes",
+    "source": "4c8a4471"
+  },
+  "schreiben-c1-1-13/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Toute personne devrait-elle être considérée comme donneuse d’organes tant qu’elle ne s’y oppose pas ?",
+    "source": "37280e40"
+  },
+  "schreiben-c1-1-13/points/0/translation": {
+    "text": "Expliquez pourquoi les organes de donneurs manquent.",
+    "source": "e842c52d"
+  },
+  "schreiben-c1-1-13/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-13/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-13/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-13/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-13/choices/0/explanation": {
+    "text": "[[sofern]] et [[falls]] expriment la condition, avec le verbe à la fin : [[sofern alle … informiert werden]].",
+    "source": "38d80437"
+  },
+  "schreiben-c1-1-13/gaps/0/explanation": {
+    "text": "Après [[weil]], le verbe conjugué va à la fin : [[weil sie … nachdenken]].",
+    "source": "1aa7d506"
+  },
+  "schreiben-c1-1-13/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[einverstanden ← das Einverständnis]].",
+    "source": "8b88fa28"
+  },
+  "schreiben-c1-1-13/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[müsste möglich sein]].",
+    "source": "3399dbb7"
+  },
+  "schreiben-c1-1-14/title": {
+    "text": "Une langue qui change",
+    "source": "9b0568e7"
+  },
+  "schreiben-c1-1-14/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les mots anglais nuisent-ils à la langue allemande ?",
+    "source": "066190e2"
+  },
+  "schreiben-c1-1-14/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-14/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-14/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-14/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-14/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-14/choices/0/explanation": {
+    "text": "[[nicht … sondern]] corrige une information : [[nicht …, sondern]].",
+    "source": "726e5cb2"
+  },
+  "schreiben-c1-1-14/gaps/0/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[hängt … zusammen]].",
+    "source": "3c0239e2"
+  },
+  "schreiben-c1-1-14/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[zurückgreifen auf]].",
+    "source": "a7bfd539"
+  },
+  "schreiben-c1-1-14/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[nicht von der Hand zu weisen]].",
+    "source": "0729056d"
+  },
+  "schreiben-c1-1-15/title": {
+    "text": "Apprendre toute sa vie",
+    "source": "0b328f5c"
+  },
+  "schreiben-c1-1-15/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les salariés devraient-ils être légalement obligés de se former régulièrement ?",
+    "source": "be530448"
+  },
+  "schreiben-c1-1-15/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-15/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-15/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-15/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-15/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-15/choices/0/explanation": {
+    "text": "Après [[wenn]], le verbe conjugué va à la fin : [[wenn … davon abhängen]].",
+    "source": "d8048eae"
+  },
+  "schreiben-c1-1-15/gaps/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[müssen uns … verabschieden]].",
+    "source": "d6e9c206"
+  },
+  "schreiben-c1-1-15/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[es mangelt an]].",
+    "source": "cc8cac2a"
+  },
+  "schreiben-c1-1-15/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollte … aus dem Weg räumen]].",
+    "source": "27082b1d"
+  },
+  "schreiben-c1-1-16/title": {
+    "text": "Le tourisme et ses limites",
+    "source": "1580b080"
+  },
+  "schreiben-c1-1-16/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les destinations prisées devraient-elles limiter le nombre de visiteurs ?",
+    "source": "f2742a68"
+  },
+  "schreiben-c1-1-16/points/0/translation": {
+    "text": "Expliquez comment les habitants souffrent du tourisme de masse.",
+    "source": "03dd91dc"
+  },
+  "schreiben-c1-1-16/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-16/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-16/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-16/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-16/choices/0/explanation": {
+    "text": "[[bevor]] introduit l’action qui vient après, avec le verbe à la fin : [[bevor man … beschließt]].",
+    "source": "d472bdf2"
+  },
+  "schreiben-c1-1-16/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[viele Regionen leben]].",
+    "source": "042cc6a3"
+  },
+  "schreiben-c1-1-16/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollten … zugutekommen]].",
+    "source": "a256c240"
+  },
+  "schreiben-c1-1-16/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[aufs Spiel setzen]].",
+    "source": "d736266d"
+  },
+  "schreiben-c1-1-17/title": {
+    "text": "La science et la confiance",
+    "source": "c832d0f3"
+  },
+  "schreiben-c1-1-17/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les chercheurs devraient-ils participer davantage aux débats publics ?",
+    "source": "9769b85b"
+  },
+  "schreiben-c1-1-17/points/0/translation": {
+    "text": "Expliquez pourquoi certains se méfient de la science.",
+    "source": "c320750d"
+  },
+  "schreiben-c1-1-17/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-17/points/2/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-17/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-17/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-17/choices/0/explanation": {
+    "text": "[[anstatt]] et [[statt]] + [[zu]] + infinitif quand le sujet est le même : [[anstatt … zu zählen]].",
+    "source": "2139888b"
+  },
+  "schreiben-c1-1-17/gaps/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[sich zu Wort melden]].",
+    "source": "6d6abec3"
+  },
+  "schreiben-c1-1-17/gaps/1/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[wendet sich … zu]].",
+    "source": "3ba6bcb7"
+  },
+  "schreiben-c1-1-17/gaps/2/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[dass Aussagen verkürzt werden]].",
+    "source": "a6c26ba2"
+  },
+  "schreiben-c1-1-18/title": {
+    "text": "Le bénévolat",
+    "source": "e8776af3"
+  },
+  "schreiben-c1-1-18/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : L’État peut-il confier des missions importantes à des bénévoles ?",
+    "source": "9d2a1667"
+  },
+  "schreiben-c1-1-18/points/0/translation": {
+    "text": "Expliquez ce qui pousse les gens à s’engager bénévolement.",
+    "source": "a77ec8c3"
+  },
+  "schreiben-c1-1-18/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-18/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-18/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-18/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-18/choices/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[dürfen ergänzen]].",
+    "source": "ae05bf52"
+  },
+  "schreiben-c1-1-18/gaps/0/explanation": {
+    "text": "Ici, la personne est au [[Dativ]] : [[ihnen gewachsen sein]].",
+    "source": "5fd88cf0"
+  },
+  "schreiben-c1-1-18/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[muss … gewährleisten]].",
+    "source": "602976d8"
+  },
+  "schreiben-c1-1-18/gaps/2/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[eine Schulung sowie eine Versicherung]].",
+    "source": "ce402084"
+  },
+  "schreiben-c1-1-19/title": {
+    "text": "Les véhicules autonomes",
+    "source": "08fb8909"
+  },
+  "schreiben-c1-1-19/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les voitures autonomes devraient-elles un jour remplacer totalement l’humain au volant ?",
+    "source": "1856585b"
+  },
+  "schreiben-c1-1-19/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-19/points/1/translation": {
+    "text": "Expliquez les questions juridiques et morales en suspens.",
+    "source": "dd98622a"
+  },
+  "schreiben-c1-1-19/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-19/points/3/translation": {
+    "text": "Donnez une perspective pour l’avenir.",
+    "source": "191ad1c4"
+  },
+  "schreiben-c1-1-19/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-19/choices/0/explanation": {
+    "text": "[[sein + zu + Infinitiv]] exprime ce qu’on doit ou peut faire : [[sind … zurückzuführen]].",
+    "source": "67363029"
+  },
+  "schreiben-c1-1-19/gaps/0/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[wer im Schadensfall haftet]].",
+    "source": "eb2b2290"
+  },
+  "schreiben-c1-1-19/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnten … schließen]].",
+    "source": "8cd9352a"
+  },
+  "schreiben-c1-1-19/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[wird sich … durchsetzen]].",
+    "source": "2c61b4d2"
+  },
+  "schreiben-c1-1-20/title": {
+    "text": "Louer et réprimander les enfants",
+    "source": "3ddc377e"
+  },
+  "schreiben-c1-1-20/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Félicite-t-on trop les enfants aujourd’hui ?",
+    "source": "e89d6294"
+  },
+  "schreiben-c1-1-20/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-20/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-20/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-20/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-20/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-20/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[sich beziehen auf]].",
+    "source": "662d241a"
+  },
+  "schreiben-c1-1-20/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[ständiges Lob birgt]].",
+    "source": "167f5782"
+  },
+  "schreiben-c1-1-20/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[um des Beifalls willen]].",
+    "source": "bfc063a6"
+  },
+  "schreiben-c1-1-20/gaps/2/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[bleibt … aus]].",
+    "source": "2e960585"
+  },
+  "schreiben-c1-1-21/title": {
+    "text": "Les candidatures anonymes",
+    "source": "6e755af8"
+  },
+  "schreiben-c1-1-21/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les candidatures devraient-elles être envoyées sans nom, ni photo, ni âge ?",
+    "source": "88d3b301"
+  },
+  "schreiben-c1-1-21/points/0/translation": {
+    "text": "Expliquez comment les préjugés influencent la sélection.",
+    "source": "8915f605"
+  },
+  "schreiben-c1-1-21/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-21/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-21/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-21/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-21/choices/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollte … verbergen müssen]].",
+    "source": "1c103c1a"
+  },
+  "schreiben-c1-1-21/gaps/0/explanation": {
+    "text": "Cette préposition est suivie du [[Genitiv]] : [[innerhalb weniger Sekunden]].",
+    "source": "cae7a7f6"
+  },
+  "schreiben-c1-1-21/gaps/1/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[den Unternehmen entgehen Fachkräfte]].",
+    "source": "d37f6fda"
+  },
+  "schreiben-c1-1-21/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[müssten … begründet werden]].",
+    "source": "1a34dd37"
+  },
+  "schreiben-c1-1-22/title": {
+    "text": "Le silence au quotidien",
+    "source": "5e60bd2d"
+  },
+  "schreiben-c1-1-22/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Avons-nous désappris à supporter le silence ?",
+    "source": "36d94405"
+  },
+  "schreiben-c1-1-22/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-22/points/1/translation": {
+    "text": "Expliquez l’effet que peut avoir le silence.",
+    "source": "273b191c"
+  },
+  "schreiben-c1-1-22/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-22/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-22/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-22/choices/0/explanation": {
+    "text": "Le [[Konjunktiv II]] exprime une possibilité ou une hypothèse : [[würde genügen, wenn … wäre]].",
+    "source": "21ccc9a8"
+  },
+  "schreiben-c1-1-22/gaps/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[in Verdacht geraten]].",
+    "source": "7832bac6"
+  },
+  "schreiben-c1-1-22/gaps/1/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Konzentration nimmt zu]].",
+    "source": "b72e8169"
+  },
+  "schreiben-c1-1-22/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[aus dem Weg gehen]].",
+    "source": "137dbc91"
+  },
+  "schreiben-c1-1-23/title": {
+    "text": "Un examen pour les propriétaires de chien",
+    "source": "58738c99"
+  },
+  "schreiben-c1-1-23/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Faudrait-il passer un examen avant d’acheter un chien ?",
+    "source": "9536448e"
+  },
+  "schreiben-c1-1-23/points/0/translation": {
+    "text": "Expliquez les problèmes causés par des achats irréfléchis.",
+    "source": "232c532e"
+  },
+  "schreiben-c1-1-23/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-23/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-23/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-23/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-23/choices/0/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[darf … wiederholt werden]].",
+    "source": "fb23cb9a"
+  },
+  "schreiben-c1-1-23/gaps/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnte … vorbeugen]].",
+    "source": "cc9ca344"
+  },
+  "schreiben-c1-1-23/gaps/1/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[manche Wünsche erledigen sich]].",
+    "source": "a5c2f008"
+  },
+  "schreiben-c1-1-23/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[darf … werden]].",
+    "source": "986d9952"
+  },
+  "schreiben-c1-1-24/title": {
+    "text": "L’art produit par ordinateur",
+    "source": "2b5a0b1b"
+  },
+  "schreiben-c1-1-24/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Une image créée par une intelligence artificielle peut-elle être de l’art ?",
+    "source": "df1d1371"
+  },
+  "schreiben-c1-1-24/points/0/translation": {
+    "text": "Expliquez ce qui fait, selon vous, une œuvre d’art.",
+    "source": "041f1660"
+  },
+  "schreiben-c1-1-24/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-24/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-24/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-24/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-24/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[es handelt sich um]].",
+    "source": "70ac36e0"
+  },
+  "schreiben-c1-1-24/gaps/0/explanation": {
+    "text": "Le connecteur est double : chaque première partie a sa deuxième partie : [[weder … noch]].",
+    "source": "06d5054f"
+  },
+  "schreiben-c1-1-24/gaps/1/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollten … gekennzeichnet werden]].",
+    "source": "e402dd7b"
+  },
+  "schreiben-c1-1-24/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[müsste man … entschädigen]].",
+    "source": "4cd944ca"
+  },
+  "schreiben-c1-1-25/title": {
+    "text": "L’expérimentation animale",
+    "source": "874266cd"
+  },
+  "schreiben-c1-1-25/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : L’expérimentation animale à des fins médicales est-elle encore justifiable ?",
+    "source": "5adba961"
+  },
+  "schreiben-c1-1-25/points/0/translation": {
+    "text": "Expliquez à quoi servent ces expériences.",
+    "source": "4e297c9b"
+  },
+  "schreiben-c1-1-25/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-25/points/2/translation": {
+    "text": "Citez d’autres possibilités.",
+    "source": "eaf79b15"
+  },
+  "schreiben-c1-1-25/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-25/choices/0/prompt": {
+    "text": "Quelle phrase répond objectivement à un argument ?",
+    "source": "9a17a3d0"
+  },
+  "schreiben-c1-1-25/choices/0/explanation": {
+    "text": "On reprend l’argument contraire, puis on le limite : [[der Einwand ist berechtigt, … aber]].",
+    "source": "f93fb0d9"
+  },
+  "schreiben-c1-1-25/gaps/0/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[lassen sich … übertragen]].",
+    "source": "35195a9a"
+  },
+  "schreiben-c1-1-25/gaps/1/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[sagen … voraus]].",
+    "source": "63c681fa"
+  },
+  "schreiben-c1-1-25/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollten … veröffentlicht werden]].",
+    "source": "8dd43b0e"
+  },
+  "schreiben-c1-1-26/title": {
+    "text": "Les femmes aux postes de direction",
+    "source": "7888e51b"
+  },
+  "schreiben-c1-1-26/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les quotas fixes sont-ils la bonne voie vers plus d’égalité ?",
+    "source": "dfffbf35"
+  },
+  "schreiben-c1-1-26/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-26/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-26/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-26/points/3/translation": {
+    "text": "Expliquez quels autres changements sont nécessaires.",
+    "source": "4e73dafe"
+  },
+  "schreiben-c1-1-26/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-26/choices/0/explanation": {
+    "text": "[[je]] + comparatif, puis [[desto]] + comparatif : [[je höher …, desto seltener]].",
+    "source": "2afa3062"
+  },
+  "schreiben-c1-1-26/gaps/0/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[zwingen zu: dazu]].",
+    "source": "e114ebb8"
+  },
+  "schreiben-c1-1-26/gaps/1/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[wurde … ausgewählt]].",
+    "source": "184b4c2e"
+  },
+  "schreiben-c1-1-26/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[damit ist es nicht getan]].",
+    "source": "70f69cb8"
+  },
+  "schreiben-c1-1-27/title": {
+    "text": "La solitude des personnes âgées",
+    "source": "95f176af"
+  },
+  "schreiben-c1-1-27/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Que peut faire une société contre la solitude des personnes âgées ?",
+    "source": "46849caf"
+  },
+  "schreiben-c1-1-27/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-27/points/1/translation": {
+    "text": "Expliquez les conséquences possibles de la solitude.",
+    "source": "b1786bff"
+  },
+  "schreiben-c1-1-27/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-27/points/3/translation": {
+    "text": "Proposez des mesures concrètes.",
+    "source": "8901fbd8"
+  },
+  "schreiben-c1-1-27/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-27/choices/0/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[das Gefühl haben, … zu fallen]].",
+    "source": "30f03999"
+  },
+  "schreiben-c1-1-27/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Begegnungen fallen weg]].",
+    "source": "2326ced1"
+  },
+  "schreiben-c1-1-27/gaps/1/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[sie ziehen sich … zurück]].",
+    "source": "8a0b8f51"
+  },
+  "schreiben-c1-1-27/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollten … bereitstellen]].",
+    "source": "e8f67ca7"
+  },
+  "schreiben-c1-1-28/title": {
+    "text": "Dialecte ou allemand standard",
+    "source": "cdb16a26"
+  },
+  "schreiben-c1-1-28/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les dialectes devraient-ils avoir plus de place à l’école et au travail ?",
+    "source": "7bda3146"
+  },
+  "schreiben-c1-1-28/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-28/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-28/points/2/translation": {
+    "text": "Argumentez à partir de vos expériences avec les dialectes.",
+    "source": "03d1f3c9"
+  },
+  "schreiben-c1-1-28/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-28/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-28/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[halten für]].",
+    "source": "eb346668"
+  },
+  "schreiben-c1-1-28/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Dialekte gehen zurück]].",
+    "source": "abb96087"
+  },
+  "schreiben-c1-1-28/gaps/1/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[sich aussprechen für: dafür]].",
+    "source": "da662efa"
+  },
+  "schreiben-c1-1-28/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[Rücksicht nehmen auf]].",
+    "source": "272c14db"
+  },
+  "schreiben-c1-1-29/title": {
+    "text": "Des noms de rue contestés",
+    "source": "cdc02bfb"
+  },
+  "schreiben-c1-1-29/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Faut-il rebaptiser les rues portant le nom de personnages au passé condamnable ?",
+    "source": "4b6552da"
+  },
+  "schreiben-c1-1-29/points/0/translation": {
+    "text": "Expliquez pourquoi un nom de rue est plus qu’une adresse.",
+    "source": "5876a6cb"
+  },
+  "schreiben-c1-1-29/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-29/points/2/translation": {
+    "text": "Citez d’autres possibilités.",
+    "source": "eaf79b15"
+  },
+  "schreiben-c1-1-29/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-29/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-29/choices/0/explanation": {
+    "text": "Après [[dass]], le verbe conjugué va à la fin : [[dass er … begangen hatte]].",
+    "source": "1a404a3c"
+  },
+  "schreiben-c1-1-29/gaps/0/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[warnen vor: davor]].",
+    "source": "30b4174b"
+  },
+  "schreiben-c1-1-29/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnte … aufklären]].",
+    "source": "216bb166"
+  },
+  "schreiben-c1-1-29/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollte … übernehmen]].",
+    "source": "038816a2"
+  },
+  "schreiben-c1-1-30/title": {
+    "text": "Étudier depuis son canapé",
+    "source": "e330bb6a"
+  },
+  "schreiben-c1-1-30/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Des études entièrement en ligne peuvent-elles remplacer l’université ?",
+    "source": "8a6f9775"
+  },
+  "schreiben-c1-1-30/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-30/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-30/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-30/points/3/translation": {
+    "text": "Donnez une perspective pour l’avenir.",
+    "source": "191ad1c4"
+  },
+  "schreiben-c1-1-30/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-30/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[angewiesen sein auf]].",
+    "source": "c9c86c9a"
+  },
+  "schreiben-c1-1-30/gaps/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[kann sich … einteilen]].",
+    "source": "9797549c"
+  },
+  "schreiben-c1-1-30/gaps/1/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[werden … abgebrochen]].",
+    "source": "8ce60301"
+  },
+  "schreiben-c1-1-30/gaps/2/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Zeit dient der Diskussion]].",
+    "source": "371f7e5a"
+  },
+  "schreiben-c1-1-31/title": {
+    "text": "Des éoliennes devant chez soi",
+    "source": "b357aa45"
+  },
+  "schreiben-c1-1-31/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les riverains doivent-ils accepter la construction d’éoliennes ?",
+    "source": "e84e74f3"
+  },
+  "schreiben-c1-1-31/points/0/translation": {
+    "text": "Expliquez pourquoi les éoliennes suscitent de l’opposition.",
+    "source": "3f1e1490"
+  },
+  "schreiben-c1-1-31/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-31/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-31/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-31/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-31/choices/0/explanation": {
+    "text": "Au pluriel, après un article ou un possessif, l’adjectif prend [[-en]] : [[zu Beteiligten machen]].",
+    "source": "2c3e21fa"
+  },
+  "schreiben-c1-1-31/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Anwohner fürchten]].",
+    "source": "9716c04a"
+  },
+  "schreiben-c1-1-31/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[Anspruch auf]].",
+    "source": "a4257993"
+  },
+  "schreiben-c1-1-31/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[darf … blockiert werden]].",
+    "source": "f511f078"
+  },
+  "schreiben-c1-1-32/title": {
+    "text": "Voter à seize ans",
+    "source": "20c9e7a5"
+  },
+  "schreiben-c1-1-32/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : L’âge du droit de vote devrait-il être abaissé à seize ans pour toutes les élections ?",
+    "source": "2e0e1cf9"
+  },
+  "schreiben-c1-1-32/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-32/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-32/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-32/points/3/translation": {
+    "text": "Expliquez les conditions à remplir.",
+    "source": "f9053287"
+  },
+  "schreiben-c1-1-32/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-32/choices/0/explanation": {
+    "text": "Le connecteur est double : chaque première partie a sa deuxième partie : [[weder … noch]].",
+    "source": "06d5054f"
+  },
+  "schreiben-c1-1-32/gaps/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[aus dem Blick geraten]].",
+    "source": "6b91324e"
+  },
+  "schreiben-c1-1-32/gaps/1/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[deuten darauf hin]].",
+    "source": "4d0e526d"
+  },
+  "schreiben-c1-1-32/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[müsste … verankert werden]].",
+    "source": "dd6e687d"
+  },
+  "schreiben-c1-1-33/title": {
+    "text": "Les écoles privées",
+    "source": "8107cb1a"
+  },
+  "schreiben-c1-1-33/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les écoles privées aggravent-elles les inégalités sociales ?",
+    "source": "a4cdbb63"
+  },
+  "schreiben-c1-1-33/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-33/points/1/translation": {
+    "text": "Expliquez les effets sur les écoles publiques.",
+    "source": "031d1585"
+  },
+  "schreiben-c1-1-33/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-33/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-33/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-33/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[abhängen von]].",
+    "source": "535318b8"
+  },
+  "schreiben-c1-1-33/gaps/0/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[wirft … auf]].",
+    "source": "8db2623e"
+  },
+  "schreiben-c1-1-33/gaps/1/explanation": {
+    "text": "Le verbe s’emploie avec le pronom réfléchi du sujet : [[sie begegnen sich]].",
+    "source": "623eec75"
+  },
+  "schreiben-c1-1-33/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollte … gestaffelt werden]].",
+    "source": "d92eb4ba"
+  },
+  "schreiben-c1-1-34/title": {
+    "text": "L’art d’échouer",
+    "source": "e42c6469"
+  },
+  "schreiben-c1-1-34/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Devons-nous changer de rapport à l’erreur ?",
+    "source": "0772d5f9"
+  },
+  "schreiben-c1-1-34/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-34/points/1/translation": {
+    "text": "Citez des conséquences possibles.",
+    "source": "744fad5c"
+  },
+  "schreiben-c1-1-34/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-34/points/3/translation": {
+    "text": "Expliquez comment entreprises et écoles pourraient aborder les erreurs avec plus d’ouverture.",
+    "source": "b5999eb6"
+  },
+  "schreiben-c1-1-34/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-34/choices/0/explanation": {
+    "text": "Le verbe conjugué est en deuxième position, quel que soit le début de la phrase : [[wo …, werden sie vertuscht]].",
+    "source": "637ab08c"
+  },
+  "schreiben-c1-1-34/gaps/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[zur Sprache kommen]].",
+    "source": "813c2934"
+  },
+  "schreiben-c1-1-34/gaps/1/explanation": {
+    "text": "[[ohne … zu]] et [[statt … zu]] + infinitif quand le sujet est le même : [[ohne … befürchten zu müssen]].",
+    "source": "100e8d8a"
+  },
+  "schreiben-c1-1-34/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollten … vorangehen]].",
+    "source": "592f5a22"
+  },
+  "schreiben-c1-1-35/title": {
+    "text": "Le vrai nom sur Internet",
+    "source": "cb3ecab7"
+  },
+  "schreiben-c1-1-35/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Ne devrait-on pouvoir écrire sur Internet que sous son vrai nom ?",
+    "source": "b5344d06"
+  },
+  "schreiben-c1-1-35/points/0/translation": {
+    "text": "Expliquez comment le ton a changé en ligne.",
+    "source": "950cb45d"
+  },
+  "schreiben-c1-1-35/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-35/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-35/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-35/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-35/choices/0/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[dürften … herausgegeben werden]].",
+    "source": "b1264e7b"
+  },
+  "schreiben-c1-1-35/gaps/0/explanation": {
+    "text": "Les verbes de déplacement forment le Perfekt avec [[sein]] : [[ist rauer geworden]].",
+    "source": "a39694e1"
+  },
+  "schreiben-c1-1-35/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[angewiesen sein auf]].",
+    "source": "c9c86c9a"
+  },
+  "schreiben-c1-1-35/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[müssten … bearbeitet werden]].",
+    "source": "8d461788"
+  },
+  "schreiben-c1-1-36/title": {
+    "text": "De la nourriture à la poubelle",
+    "source": "f269fd26"
+  },
+  "schreiben-c1-1-36/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les supermarchés devraient-ils être légalement tenus de donner leurs invendus ?",
+    "source": "b17d0c32"
+  },
+  "schreiben-c1-1-36/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-36/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-36/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-36/points/3/translation": {
+    "text": "Expliquez ce que chacun peut faire.",
+    "source": "dbe28eb8"
+  },
+  "schreiben-c1-1-36/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-36/choices/0/explanation": {
+    "text": "Cette construction est suivie de [[zu]] + infinitif : [[verpflichtet sein, … zu spenden]].",
+    "source": "c92aadbe"
+  },
+  "schreiben-c1-1-36/gaps/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[wird … verwechselt]].",
+    "source": "d6e23a4e"
+  },
+  "schreiben-c1-1-36/gaps/1/explanation": {
+    "text": "Au masculin, l’article prend [[-en]] à l’[[Akkusativ]] : [[den Aufwand scheuen]].",
+    "source": "923f223f"
+  },
+  "schreiben-c1-1-36/gaps/2/explanation": {
+    "text": "Ici, cette préposition est suivie du [[Dativ]] : [[in privaten Haushalten]].",
+    "source": "9becc196"
+  },
+  "schreiben-c1-1-37/title": {
+    "text": "Travailler jusqu’à soixante-dix ans",
+    "source": "6aa420f6"
+  },
+  "schreiben-c1-1-37/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : L’âge de la retraite doit-il encore être relevé au vu de l’allongement de la vie ?",
+    "source": "6696cacf"
+  },
+  "schreiben-c1-1-37/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-37/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-37/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-37/points/3/translation": {
+    "text": "Expliquez quels modèles souples seraient envisageables.",
+    "source": "0aacd8e4"
+  },
+  "schreiben-c1-1-37/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-37/choices/0/explanation": {
+    "text": "Avec [[je … desto]] et [[immer]], on emploie le comparatif : [[immer weniger Beschäftigte]].",
+    "source": "5fc75cc3"
+  },
+  "schreiben-c1-1-37/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Beschäftigte scheiden aus]].",
+    "source": "19d57e66"
+  },
+  "schreiben-c1-1-37/gaps/1/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[darüber wird gestritten]].",
+    "source": "09d0aa4c"
+  },
+  "schreiben-c1-1-37/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[könnten … verringert werden]].",
+    "source": "1229c92d"
+  },
+  "schreiben-c1-1-38/title": {
+    "text": "Les citoyens participent aux décisions",
+    "source": "26b16a8b"
+  },
+  "schreiben-c1-1-38/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Des assemblées de citoyens tirés au sort peuvent-elles renforcer la démocratie ?",
+    "source": "35865c9e"
+  },
+  "schreiben-c1-1-38/points/0/translation": {
+    "text": "Expliquez pourquoi beaucoup ne se sentent pas représentés par la politique.",
+    "source": "0cbf5c8b"
+  },
+  "schreiben-c1-1-38/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-38/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-38/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-38/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-38/choices/0/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[an wen er sich wenden soll]].",
+    "source": "5f54fc56"
+  },
+  "schreiben-c1-1-38/gaps/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[werden … bestimmt]].",
+    "source": "a41fa9b8"
+  },
+  "schreiben-c1-1-38/gaps/1/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[Stellung nehmen]].",
+    "source": "663fbcf1"
+  },
+  "schreiben-c1-1-38/gaps/2/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[etwas erstattet bekommen]].",
+    "source": "be77b4c1"
+  },
+  "schreiben-c1-1-39/title": {
+    "text": "Les grands événements sportifs",
+    "source": "9d4d6ec6"
+  },
+  "schreiben-c1-1-39/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Une ville a-t-elle intérêt à organiser les Jeux olympiques ?",
+    "source": "00993f8c"
+  },
+  "schreiben-c1-1-39/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-39/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-39/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-39/points/3/translation": {
+    "text": "Expliquez à quelles conditions vous approuveriez une candidature.",
+    "source": "fa9d3a81"
+  },
+  "schreiben-c1-1-39/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-39/choices/0/explanation": {
+    "text": "Après [[wenn]], le verbe conjugué va à la fin : [[wenn eine Kostengrenze gilt]].",
+    "source": "d9eb873e"
+  },
+  "schreiben-c1-1-39/gaps/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[in Bewegung setzen]].",
+    "source": "fd0a5af8"
+  },
+  "schreiben-c1-1-39/gaps/1/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Kosten übersteigen]].",
+    "source": "a9d64ae0"
+  },
+  "schreiben-c1-1-39/gaps/2/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Stadien verfallen]].",
+    "source": "69cba16e"
+  },
+  "schreiben-c1-1-40/title": {
+    "text": "Le patient transparent",
+    "source": "96816cba"
+  },
+  "schreiben-c1-1-40/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les données de santé devraient-elles être centralisées et mises à disposition de la recherche ?",
+    "source": "71ae6932"
+  },
+  "schreiben-c1-1-40/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-40/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-40/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-40/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-40/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-40/choices/0/explanation": {
+    "text": "Question indirecte : mot interrogatif ou [[ob]] au début, verbe à la fin : [[wer die Daten sieht]].",
+    "source": "f204b0ef"
+  },
+  "schreiben-c1-1-40/gaps/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[zur Verfügung stellen]].",
+    "source": "ec2faaf1"
+  },
+  "schreiben-c1-1-40/gaps/1/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[lässt sich … ändern]].",
+    "source": "17e0e9c0"
+  },
+  "schreiben-c1-1-40/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[müsste … bestraft werden]].",
+    "source": "2d345478"
+  },
+  "schreiben-c1-1-41/title": {
+    "text": "Grandir avec plusieurs langues",
+    "source": "09b3c745"
+  },
+  "schreiben-c1-1-41/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les parents immigrés devraient-ils parler allemand avec leurs enfants à la maison ?",
+    "source": "c16bc359"
+  },
+  "schreiben-c1-1-41/points/0/translation": {
+    "text": "Expliquez pourquoi cette question suscite tant d’émotions.",
+    "source": "1febb372"
+  },
+  "schreiben-c1-1-41/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-41/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-41/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-41/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-41/choices/0/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[raten zu: dazu raten, … zu]].",
+    "source": "93c07abd"
+  },
+  "schreiben-c1-1-41/gaps/0/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[wachsen … auf]].",
+    "source": "2b72d43b"
+  },
+  "schreiben-c1-1-41/gaps/1/explanation": {
+    "text": "Le comparatif : adjectif + [[-er]], puis [[als]] : [[die zweite leichter lernen]].",
+    "source": "b5c75424"
+  },
+  "schreiben-c1-1-41/gaps/2/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[ich lehne … ab]].",
+    "source": "7a309ba8"
+  },
+  "schreiben-c1-1-42/title": {
+    "text": "Artisanat ou université",
+    "source": "e0aa7306"
+  },
+  "schreiben-c1-1-42/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Trop de jeunes font-ils des études supérieures en Allemagne ?",
+    "source": "908f7f19"
+  },
+  "schreiben-c1-1-42/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-42/points/1/translation": {
+    "text": "Expliquez les conséquences du manque d’artisans.",
+    "source": "b47ccddf"
+  },
+  "schreiben-c1-1-42/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-42/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-42/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-42/choices/0/explanation": {
+    "text": "Après [[weil]], le verbe conjugué va à la fin : [[weil niemand sie übernimmt]].",
+    "source": "9fb09f46"
+  },
+  "schreiben-c1-1-42/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Bauprojekte verzögern sich]].",
+    "source": "69be15ba"
+  },
+  "schreiben-c1-1-42/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[Garantie für]].",
+    "source": "24c5cfad"
+  },
+  "schreiben-c1-1-42/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollten … erleichtert werden]].",
+    "source": "2ce36dd0"
+  },
+  "schreiben-c1-1-43/title": {
+    "text": "L’eau est précieuse",
+    "source": "86d82224"
+  },
+  "schreiben-c1-1-43/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : La consommation d’eau devrait-elle être limitée lors des étés secs ?",
+    "source": "6e24b316"
+  },
+  "schreiben-c1-1-43/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-43/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-43/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-43/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-43/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-43/choices/0/explanation": {
+    "text": "[[anstatt]] et [[statt]] + [[zu]] + infinitif quand le sujet est le même : [[statt es wegzuleiten]].",
+    "source": "e9020fe0"
+  },
+  "schreiben-c1-1-43/gaps/0/explanation": {
+    "text": "Cette préposition est suivie du [[Genitiv]] : [[infolge des Klimawandels]].",
+    "source": "6b19dbfd"
+  },
+  "schreiben-c1-1-43/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollte … bezahlen]].",
+    "source": "6adefbb2"
+  },
+  "schreiben-c1-1-43/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[Vorrang haben]].",
+    "source": "08e98067"
+  },
+  "schreiben-c1-1-44/title": {
+    "text": "Une enfance sans écran",
+    "source": "796598af"
+  },
+  "schreiben-c1-1-44/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les réseaux sociaux devraient-ils être interdits aux moins de seize ans ?",
+    "source": "0db0c6b4"
+  },
+  "schreiben-c1-1-44/points/0/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-44/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-44/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-44/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-44/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-44/choices/0/explanation": {
+    "text": "Avec un verbe séparable, [[zu]] se place entre les deux parties : [[umzugehen]].",
+    "source": "bf2ae6a7"
+  },
+  "schreiben-c1-1-44/gaps/0/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[darauf angelegt sein]].",
+    "source": "74790953"
+  },
+  "schreiben-c1-1-44/gaps/1/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[ließe sich … umgehen]].",
+    "source": "082f737f"
+  },
+  "schreiben-c1-1-44/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[in die Pflicht nehmen]].",
+    "source": "b450a254"
+  },
+  "schreiben-c1-1-45/title": {
+    "text": "Vivre avec moins",
+    "source": "f3ddc05a"
+  },
+  "schreiben-c1-1-45/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Posséder moins rend-il plus heureux ?",
+    "source": "aa7fa4c2"
+  },
+  "schreiben-c1-1-45/points/0/translation": {
+    "text": "Expliquez les causes de cette évolution.",
+    "source": "d3c72171"
+  },
+  "schreiben-c1-1-45/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-45/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-45/points/3/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-45/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-45/choices/0/explanation": {
+    "text": "[[was]] reprend toute la phrase précédente : [[was man nicht besitzt, muss man …]].",
+    "source": "f7dc40b2"
+  },
+  "schreiben-c1-1-45/gaps/0/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[hängt … zusammen]].",
+    "source": "3c0239e2"
+  },
+  "schreiben-c1-1-45/gaps/1/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Verzicht setzt voraus]].",
+    "source": "4396bf5a"
+  },
+  "schreiben-c1-1-45/gaps/2/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[ankommen auf: darauf]].",
+    "source": "45f8d600"
+  },
+  "schreiben-c1-1-46/title": {
+    "text": "Payer avec ses données",
+    "source": "2c180185"
+  },
+  "schreiben-c1-1-46/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les services gratuits en ligne sont-ils en réalité trop chers ?",
+    "source": "250d9d63"
+  },
+  "schreiben-c1-1-46/points/0/translation": {
+    "text": "Expliquez comment les services gratuits gagnent de l’argent.",
+    "source": "2a2dd4d0"
+  },
+  "schreiben-c1-1-46/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-46/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-46/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-46/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-46/choices/0/explanation": {
+    "text": "[[je]] + comparatif, puis [[desto]] + comparatif : [[je länger …, desto genauer]].",
+    "source": "e944a8d6"
+  },
+  "schreiben-c1-1-46/gaps/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[werden … verdichtet]].",
+    "source": "8eb46765"
+  },
+  "schreiben-c1-1-46/gaps/1/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[möchte … zugreifen]].",
+    "source": "f22c91c5"
+  },
+  "schreiben-c1-1-46/gaps/2/explanation": {
+    "text": "Le comparatif : adjectif + [[-er]], puis [[als]] : [[ebenso einfach wie]].",
+    "source": "eb868d69"
+  },
+  "schreiben-c1-1-47/title": {
+    "text": "Les classiques en classe",
+    "source": "78b23372"
+  },
+  "schreiben-c1-1-47/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les élèves devraient-ils encore lire des œuvres vieilles de plusieurs siècles ?",
+    "source": "12ca6ef6"
+  },
+  "schreiben-c1-1-47/points/0/translation": {
+    "text": "Expliquez pourquoi beaucoup de jeunes rejettent les textes anciens.",
+    "source": "788fc577"
+  },
+  "schreiben-c1-1-47/points/1/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-47/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-47/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-47/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-47/choices/0/explanation": {
+    "text": "Le pronom relatif prend le genre du nom qui précède, et son cas dépend de sa fonction dans la relative : [[nur, wer … kennt]].",
+    "source": "d9b7b19d"
+  },
+  "schreiben-c1-1-47/gaps/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[es geht um]].",
+    "source": "1b70c763"
+  },
+  "schreiben-c1-1-47/gaps/1/explanation": {
+    "text": "[[lassen]] + infinitif sans [[zu]] : quelqu’un d’autre fait le travail : [[sie ließ … nachspielen]].",
+    "source": "02849d06"
+  },
+  "schreiben-c1-1-47/gaps/2/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[eintreten für]].",
+    "source": "5b65dc06"
+  },
+  "schreiben-c1-1-48/title": {
+    "text": "Mesurer autrement la prospérité",
+    "source": "a92983e3"
+  },
+  "schreiben-c1-1-48/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : La croissance économique dit-elle quelque chose du bien-être des gens ?",
+    "source": "602c2a1a"
+  },
+  "schreiben-c1-1-48/points/0/translation": {
+    "text": "Expliquez ce que le calcul habituel laisse de côté.",
+    "source": "12d81313"
+  },
+  "schreiben-c1-1-48/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-48/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-48/points/3/translation": {
+    "text": "Citez d’autres possibilités.",
+    "source": "eaf79b15"
+  },
+  "schreiben-c1-1-48/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-48/choices/0/explanation": {
+    "text": "La condition sans [[wenn]] : le verbe vient en tête : [[verdoppelt sich …, steigt …]].",
+    "source": "e7a6e785"
+  },
+  "schreiben-c1-1-48/gaps/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[außen vor bleiben]].",
+    "source": "b4ad2a0f"
+  },
+  "schreiben-c1-1-48/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[angewiesen auf]].",
+    "source": "3de7f181"
+  },
+  "schreiben-c1-1-48/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[dürfen … verschwinden]].",
+    "source": "90181c36"
+  },
+  "schreiben-c1-1-49/title": {
+    "text": "Le regard vers Mars",
+    "source": "990922dc"
+  },
+  "schreiben-c1-1-49/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les dépenses élevées pour l’espace sont-elles justifiées ?",
+    "source": "c0aadcfd"
+  },
+  "schreiben-c1-1-49/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-49/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-49/points/2/translation": {
+    "text": "Prenez position sur les entreprises privées dans le spatial.",
+    "source": "290618aa"
+  },
+  "schreiben-c1-1-49/points/3/translation": {
+    "text": "Donnez une perspective pour l’avenir.",
+    "source": "191ad1c4"
+  },
+  "schreiben-c1-1-49/choices/0/prompt": {
+    "text": "Quelle phrase répond objectivement à un argument ?",
+    "source": "9a17a3d0"
+  },
+  "schreiben-c1-1-49/choices/0/explanation": {
+    "text": "On reprend l’argument contraire, puis on le limite : [[berechtigt, … aber]].",
+    "source": "efee7538"
+  },
+  "schreiben-c1-1-49/gaps/0/explanation": {
+    "text": "Le [[Konjunktiv II]] exprime une possibilité ou une hypothèse : [[ohne … gäbe es]].",
+    "source": "df3a57d8"
+  },
+  "schreiben-c1-1-49/gaps/1/explanation": {
+    "text": "[[sich lassen]] + infinitif exprime une possibilité : [[ließe sich … lindern]].",
+    "source": "82fa14ec"
+  },
+  "schreiben-c1-1-49/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[darf nicht … werden]].",
+    "source": "1d82fbb0"
+  },
+  "schreiben-c1-1-50/title": {
+    "text": "La beauté retouchée",
+    "source": "0e54202d"
+  },
+  "schreiben-c1-1-50/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les photos retouchées doivent-elles être signalées dans la publicité ?",
+    "source": "436e8890"
+  },
+  "schreiben-c1-1-50/points/0/translation": {
+    "text": "Expliquez l’effet de ces images.",
+    "source": "5b4e6588"
+  },
+  "schreiben-c1-1-50/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-50/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-50/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-50/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-50/choices/0/explanation": {
+    "text": "[[ohne … zu]] et [[statt … zu]] + infinitif quand le sujet est le même : [[ohne dass es … auffällt]].",
+    "source": "cf698f54"
+  },
+  "schreiben-c1-1-50/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Studien deuten darauf hin]].",
+    "source": "5fb957ce"
+  },
+  "schreiben-c1-1-50/gaps/1/explanation": {
+    "text": "Après [[sein]], l’adjectif ne prend pas de terminaison : [[gut sichtbar sein]].",
+    "source": "38dca737"
+  },
+  "schreiben-c1-1-50/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[müsste … untersagt werden]].",
+    "source": "6426a5b0"
+  },
+  "schreiben-c1-1-51/title": {
+    "text": "Oser se mettre à son compte",
+    "source": "b00c4dda"
+  },
+  "schreiben-c1-1-51/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : L’État devrait-il encourager davantage la création d’entreprise ?",
+    "source": "694ce241"
+  },
+  "schreiben-c1-1-51/points/0/translation": {
+    "text": "Expliquez ce qui retient beaucoup de gens de créer une entreprise.",
+    "source": "d80f7311"
+  },
+  "schreiben-c1-1-51/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-51/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-51/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-51/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-51/choices/0/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[sollten sich … bemessen]].",
+    "source": "dcdefc84"
+  },
+  "schreiben-c1-1-51/gaps/0/explanation": {
+    "text": "[[lassen]] + infinitif sans [[zu]] : quelqu’un d’autre fait le travail : [[sie lassen sich … abschrecken]].",
+    "source": "a27764d6"
+  },
+  "schreiben-c1-1-51/gaps/1/explanation": {
+    "text": "L’hypothèse irréelle : [[Konjunktiv II]] dans les deux propositions : [[hätte es … gegeben]].",
+    "source": "18e15083"
+  },
+  "schreiben-c1-1-51/gaps/2/explanation": {
+    "text": "Après le verbe de modalité, le deuxième verbe est à l’infinitif en fin de phrase : [[könnte … erteilen]].",
+    "source": "39c63917"
+  },
+  "schreiben-c1-1-52/title": {
+    "text": "Du vert plutôt que du béton",
+    "source": "9e20afb4"
+  },
+  "schreiben-c1-1-52/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Les places de parking devraient-elles devenir des espaces verts ?",
+    "source": "862d22f2"
+  },
+  "schreiben-c1-1-52/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-52/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-52/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-52/points/3/translation": {
+    "text": "Expliquez à quoi ressemblerait un compromis équitable.",
+    "source": "2dc34b38"
+  },
+  "schreiben-c1-1-52/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-52/choices/0/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[wurden durch … ersetzt]].",
+    "source": "bf4858f0"
+  },
+  "schreiben-c1-1-52/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Bäume kühlen]].",
+    "source": "bb6bc3d8"
+  },
+  "schreiben-c1-1-52/gaps/1/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[fürchten um]].",
+    "source": "2c725fea"
+  },
+  "schreiben-c1-1-52/gaps/2/explanation": {
+    "text": "Au [[Perfekt]], le [[Partizip II]] est en fin de phrase : [[reserviert bleiben]].",
+    "source": "2a9300d6"
+  },
+  "schreiben-c1-1-53/title": {
+    "text": "Des enfants pauvres dans des pays riches",
+    "source": "34ad125d"
+  },
+  "schreiben-c1-1-53/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Comment lutter efficacement contre la pauvreté des enfants dans les sociétés riches ?",
+    "source": "ea8b5d1d"
+  },
+  "schreiben-c1-1-53/points/0/translation": {
+    "text": "Expliquez à quoi se reconnaît la pauvreté des enfants au quotidien.",
+    "source": "a77aec7b"
+  },
+  "schreiben-c1-1-53/points/1/translation": {
+    "text": "Citez des conséquences possibles.",
+    "source": "744fad5c"
+  },
+  "schreiben-c1-1-53/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-53/points/3/translation": {
+    "text": "Proposez des mesures concrètes.",
+    "source": "3d17c50c"
+  },
+  "schreiben-c1-1-53/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-53/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[erkennen an]].",
+    "source": "c3124daa"
+  },
+  "schreiben-c1-1-53/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[die Kinder trauen sich]].",
+    "source": "82b93fa6"
+  },
+  "schreiben-c1-1-53/gaps/1/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[verloren gehen]].",
+    "source": "6d2165f2"
+  },
+  "schreiben-c1-1-53/gaps/2/explanation": {
+    "text": "Le passif avec un verbe de modalité : [[Partizip II + werden]] à la fin : [[sollten … ausgezahlt werden]].",
+    "source": "b399bae7"
+  },
+  "schreiben-c1-1-54/title": {
+    "text": "Des médicaments pour tous",
+    "source": "ba1dfe6a"
+  },
+  "schreiben-c1-1-54/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Faut-il pouvoir suspendre les brevets sur les médicaments vitaux ?",
+    "source": "aab3ebf6"
+  },
+  "schreiben-c1-1-54/points/0/translation": {
+    "text": "Expliquez à quoi servent les brevets.",
+    "source": "629fae51"
+  },
+  "schreiben-c1-1-54/points/1/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-54/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-54/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-54/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-54/choices/0/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[im Sande verlaufen]].",
+    "source": "fa87ace7"
+  },
+  "schreiben-c1-1-54/gaps/0/explanation": {
+    "text": "La forme du verbe qui s’accorde avec le sujet : [[Patente dienen dem Schutz]].",
+    "source": "25875bfc"
+  },
+  "schreiben-c1-1-54/gaps/1/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[zu teuer]].",
+    "source": "cbb2ebff"
+  },
+  "schreiben-c1-1-54/gaps/2/explanation": {
+    "text": "Seul ce mot convient au sens et à l’article : [[im Voraus]].",
+    "source": "c50641f1"
+  },
+  "schreiben-c1-1-55/title": {
+    "text": "Des décisions prises par ordinateur",
+    "source": "ff4159da"
+  },
+  "schreiben-c1-1-55/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Des programmes peuvent-ils décider de crédits, d’emplois ou de peines ?",
+    "source": "14a03356"
+  },
+  "schreiben-c1-1-55/points/0/translation": {
+    "text": "Citez des avantages.",
+    "source": "5d074e4c"
+  },
+  "schreiben-c1-1-55/points/1/translation": {
+    "text": "Citez des risques.",
+    "source": "2a4b93a0"
+  },
+  "schreiben-c1-1-55/points/2/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-55/points/3/translation": {
+    "text": "Expliquez quelles règles seraient utiles.",
+    "source": "c20d6a0f"
+  },
+  "schreiben-c1-1-55/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-55/choices/0/explanation": {
+    "text": "Chaque verbe a sa préposition, à apprendre avec lui : [[Anspruch haben auf]].",
+    "source": "88d4db67"
+  },
+  "schreiben-c1-1-55/gaps/0/explanation": {
+    "text": "Le verbe est séparable : la particule se met à la fin : [[legt … an]].",
+    "source": "a37da7a7"
+  },
+  "schreiben-c1-1-55/gaps/1/explanation": {
+    "text": "Le passif : [[werden]] + [[Partizip II]] à la fin : [[wird … hinterfragt]].",
+    "source": "d093fcfe"
+  },
+  "schreiben-c1-1-55/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[die Verantwortung tragen]].",
+    "source": "16a8ba5b"
+  },
+  "schreiben-c1-1-56/title": {
+    "text": "L’humour et ses limites",
+    "source": "5947e275"
+  },
+  "schreiben-c1-1-56/situation": {
+    "text": "Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Peut-on rire de tout ?",
+    "source": "89fa5e1b"
+  },
+  "schreiben-c1-1-56/points/0/translation": {
+    "text": "Expliquez la fonction de l’humour dans une société.",
+    "source": "1fa169d2"
+  },
+  "schreiben-c1-1-56/points/1/translation": {
+    "text": "Argumentez à l’aide d’un exemple.",
+    "source": "b737da2a"
+  },
+  "schreiben-c1-1-56/points/2/translation": {
+    "text": "Répondez à un argument contraire.",
+    "source": "679042e6"
+  },
+  "schreiben-c1-1-56/points/3/translation": {
+    "text": "Donnez votre avis sur ce sujet.",
+    "source": "dcc58e0d"
+  },
+  "schreiben-c1-1-56/choices/0/prompt": {
+    "text": "Quelle phrase est correcte ?",
+    "source": "2bbbb483"
+  },
+  "schreiben-c1-1-56/choices/0/explanation": {
+    "text": "Pour les choses, on emploie [[da(r)-]] + préposition : [[es kommt darauf an, wer …]].",
+    "source": "8d516e55"
+  },
+  "schreiben-c1-1-56/gaps/0/explanation": {
+    "text": "Avec un verbe séparable, [[zu]] se place entre les deux parties : [[abzubauen]].",
+    "source": "ccecf7d6"
+  },
+  "schreiben-c1-1-56/gaps/1/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[davon kann keine Rede sein]].",
+    "source": "4c5e6eeb"
+  },
+  "schreiben-c1-1-56/gaps/2/explanation": {
+    "text": "Ce nom s’emploie avec un verbe précis : [[auf Kosten von]].",
+    "source": "7baf9c6f"
+  }
+}

@@ -35,6 +35,10 @@ const _unitCount = {
   'schreiben-b1-1': 28,
   'schreiben-b1-2': 28,
   'schreiben-b1-3': 28,
+  'schreiben-b2-1': 49,
+  'schreiben-b2-2': 49,
+  'schreiben-c1-1': 56,
+  'schreiben-c1-2': 56,
 };
 
 void main() {
