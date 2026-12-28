@@ -129,7 +129,12 @@ void main() {
 
       test('${lang.code}: الملفات تتحمّل من الـ assets', () async {
         final loaded = await ContentTranslations.load(rootBundle, lang.code);
-        expect(loaded.entries.keys.toSet(), translations.entries.keys.toSet());
+        // بالفرق في الاتجاهين: مقارنة زوز Set بـexpect تاخذ دقايق.
+        final inAssets = loaded.entries.keys.toSet();
+        final onDisk = translations.entries.keys.toSet();
+        expect(onDisk, isNotEmpty);
+        expect(inAssets.difference(onDisk), isEmpty);
+        expect(onDisk.difference(inAssets), isEmpty);
       });
     }
 

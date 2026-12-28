@@ -8,7 +8,7 @@ import 'package:deutsch_master/models/listening.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// تمرين لكل نهار في هدف المستوى.
-const _count = {'A1': 56, 'A2': 70, 'B1': 84, 'B2': 98};
+const _count = {'A1': 56, 'A2': 70, 'B1': 84, 'B2': 98, 'C1': 112};
 
 /// المدّة التقريبية بالثواني، قريبة من الصيغة الرسمية.
 const _seconds = {
@@ -16,6 +16,7 @@ const _seconds = {
   'A2': (30, 90),
   'B1': (40, 150),
   'B2': (60, 150),
+  'C1': (75, 210),
 };
 
 String _norm(String s) => s.toLowerCase().replaceAll(RegExp('[^a-zäöüß ]'), '');
@@ -95,11 +96,21 @@ void main() {
         ListeningKind.lecture,
       },
     );
+    // البودكاست (Teil 1) نوعو radio.
+    expect(
+      {for (final u in of('C1')) u.kind},
+      {
+        ListeningKind.radio,
+        ListeningKind.interview,
+        ListeningKind.discussion,
+        ListeningKind.lecture,
+      },
+    );
   });
 
   test('السماع كيف الصيغة الرسمية، والنقاش بين زوز معروفين', () {
-    for (final u in [...of('B1'), ...of('B2')]) {
-      // B1: Teil 2 و3 مرّة. B2: Teil 2 (مقابلة) و4 (محاضرة) مرّتين.
+    for (final u in [...of('B1'), ...of('B2'), ...of('C1')]) {
+      // B1: Teil 2 و3 مرّة. B2 وC1: Teil 2 (مقابلة) و4 (محاضرة) مرّتين.
       final once = u.levelCode == 'B1'
           ? u.kind == ListeningKind.lecture || u.kind == ListeningKind.dialogue
           : u.kind != ListeningKind.lecture &&
@@ -108,7 +119,8 @@ void main() {
       if (u.kind != ListeningKind.discussion) continue;
       final speakers = {for (final l in u.lines) l.speaker};
       expect(speakers, hasLength(2), reason: u.id);
-      for (final q in u.questions) {
+      // في C1 (Teil 3) الأسئلة a/b/c على المضمون، موش «شكون قال هذا؟».
+      for (final q in u.levelCode == 'C1' ? const [] : u.questions) {
         expect(q.options, [...speakers, 'Beide'], reason: u.id);
       }
       // الصوتين ينجمو يتشابهو: كل ضيف يقول اسمو في أوّل جملة ليه.
@@ -142,6 +154,11 @@ void main() {
         final group = questions
             .where((q) => q.isTrueFalse == trueFalse)
             .toList();
+        // C1 بلا richtig/falsch: المقابلة بثلاثة خيارات.
+        if (trueFalse && level == 'C1') {
+          expect(group, isEmpty);
+          continue;
+        }
         for (var o = 0; o < (trueFalse ? 2 : 3); o++) {
           final share = group.where((q) => q.answer == o).length / group.length;
           expect(
