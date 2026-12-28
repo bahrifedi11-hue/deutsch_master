@@ -265,9 +265,10 @@ test("config/ai ناقصة ولا غالطة = مطفي", () => {
 });
 
 // 12 لكل المستويات، والبقية متاع كل نهار في مستوى واحد (`conv-a1-…`).
-test("المواقف: 12، و44 في A1، و58 في A2", () => {
+test("المواقف: 12، و44 في A1، و58 في A2، و72 في B1", () => {
   const ids = Object.keys(scenarios);
   assert.equal(ids.filter((id) => !/^conv-[abc]\d-/.test(id)).length, 12);
   assert.equal(ids.filter((id) => id.startsWith("conv-a1-")).length, 44);
   assert.equal(ids.filter((id) => id.startsWith("conv-a2-")).length, 58);
+  assert.equal(ids.filter((id) => id.startsWith("conv-b1-")).length, 72);
 });
