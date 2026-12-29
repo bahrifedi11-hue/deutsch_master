@@ -38,8 +38,8 @@
 
 ## 3. الميكروفون (النطق والقراءة بالصوت)
 
-- يطلب التطبيق إذن الميكروفون فقط عندما تستعمل «تدرّب على النطق» أو تقرأ نصاً بصوتك أو تجيب بصوتك عن أسئلة المحادثة.
-- يُستعمل الصوت للتعرّف على الكلام الألماني ومقارنته بالنص المطلوب، أو كتابة جوابك على الشاشة في المحادثة (لا يُحفظ هذا الجواب). لا يحفظ التطبيق أي تسجيل صوتي، ولا يرسله إلينا.
+- يطلب التطبيق إذن الميكروفون فقط عندما تستعمل «تدرّب على النطق» أو تقرأ نصاً بصوتك أو تجيب بصوتك عن أسئلة المحادثة، أو تسجّل جوابك في قسم التحدّث من الامتحانات التدريبية.
+- يُستعمل الصوت للتعرّف على الكلام الألماني ومقارنته بالنص المطلوب، أو كتابة جوابك على الشاشة في المحادثة (لا يُحفظ هذا الجواب). في قسم التحدّث يبقى تسجيلك في ذاكرة الهاتف المؤقّتة لتستمع إليه، ويُمحى عند الخروج من الامتحان. لا يحفظ التطبيق أي تسجيل صوتي، ولا يرسله إلينا.
 - يتمّ التعرّف على الكلام عبر خدمة التعرّف على الكلام المثبّتة في هاتفك (على أغلب هواتف Android هي خدمة Google). قد تعالج هذه الخدمة الصوت على خوادمها حسب إعدادات هاتفك، وتخضع لسياسة خصوصية الجهة التي تقدّمها.
 - يمكنك رفض الإذن أو سحبه في أي وقت من إعدادات الهاتف؛ يبقى التطبيق يعمل، وتُتجاوز خطوة القراءة بالصوت.
 
@@ -103,8 +103,8 @@ Sans compte, ces données ne quittent pas ton téléphone ; si tu supprimes l’
 
 ## 3. Le micro (prononciation et lecture à voix haute)
 
-- L’application demande l’accès au micro seulement quand tu utilises « S’entraîner à la prononciation », quand tu lis un texte à voix haute ou quand tu réponds à voix haute aux questions de conversation.
-- Le son sert à reconnaître l’allemand parlé et à le comparer au texte demandé, ou à écrire ta réponse à l’écran dans les conversations (cette réponse n’est pas enregistrée). L’application ne garde aucun enregistrement audio et ne nous en envoie aucun.
+- L’application demande l’accès au micro seulement quand tu utilises « S’entraîner à la prononciation », quand tu lis un texte à voix haute ou quand tu réponds à voix haute aux questions de conversation, ou quand tu enregistres ta réponse dans la partie orale des examens d’entraînement.
+- Le son sert à reconnaître l’allemand parlé et à le comparer au texte demandé, ou à écrire ta réponse à l’écran dans les conversations (cette réponse n’est pas enregistrée). Dans la partie orale, ton enregistrement reste dans la mémoire temporaire du téléphone pour que tu puisses l’écouter ; il est effacé quand tu quittes l’examen. L’application ne garde aucun enregistrement audio et ne nous en envoie aucun.
 - La reconnaissance vocale passe par le service installé sur ton téléphone (sur la plupart des téléphones Android, celui de Google). Selon les réglages de ton téléphone, ce service peut traiter le son sur ses serveurs ; il est soumis à la politique de confidentialité de son fournisseur.
 - Tu peux refuser ou retirer cette autorisation à tout moment dans les réglages du téléphone : l’application continue de fonctionner, et l’étape de lecture à voix haute est passée.
 
