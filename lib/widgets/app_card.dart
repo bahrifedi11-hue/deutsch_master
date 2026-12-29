@@ -21,7 +21,7 @@ enum CardTone {
   locked,
 }
 
-/// بطاقة بالهوية الجديدة: زوايا مدوّرة وظلّ خفيف. كان [onTap] موجود
+/// بطاقة بزوايا مدوّرة وظلّ خفيف. كان [onTap] موجود
 /// تولّي تتنزل.
 class AppCard extends StatelessWidget {
   const AppCard({
@@ -62,9 +62,10 @@ class AppCard extends StatelessWidget {
         color: background(tone),
         shape: RoundedRectangleBorder(
           borderRadius: AppRadius.cardAll,
-          side: dark
-              ? BorderSide.none
-              : const BorderSide(color: AppColors.divider),
+          side: switch (tone) {
+            CardTone.dark || CardTone.white => BorderSide.none,
+            _ => const BorderSide(color: AppColors.divider),
+          },
         ),
         clipBehavior: Clip.antiAlias,
         child: dark
@@ -146,34 +147,48 @@ class LevelCodeBadge extends StatelessWidget {
   }
 }
 
-/// شريط تقدّم أحمر بزوايا مدوّرة.
+/// شريط تقدّم بزوايا مدوّرة: أحمر، وذهبي على الأسود (الأحمر ما يبانش
+/// مليح عليه).
 class AppProgressBar extends StatelessWidget {
   const AppProgressBar({
     super.key,
     required this.value,
     this.height = 8,
     this.onDark = false,
+    this.animate = true,
   });
 
   final double value;
   final double height;
   final bool onDark;
 
+  /// false: القيمة تتبدّل وحدها في كل لقطة (العدّ التنازلي).
+  final bool animate;
+
   @override
   Widget build(BuildContext context) {
     return ClipRRect(
       borderRadius: BorderRadius.circular(height),
-      child: LinearProgressIndicator(
-        value: value,
-        minHeight: height,
-        color: AppColors.red,
-        backgroundColor: onDark ? AppColors.onDarkFaint : AppColors.neutralGray,
+      child: TweenAnimationBuilder<double>(
+        tween: Tween(end: value),
+        duration: animate
+            ? AppMotion.of(context, AppMotion.slow)
+            : Duration.zero,
+        curve: AppMotion.curve,
+        builder: (context, value, _) => LinearProgressIndicator(
+          value: value,
+          minHeight: height,
+          color: onDark ? AppColors.gold : AppColors.red,
+          backgroundColor: onDark
+              ? AppColors.onDarkFaint
+              : AppColors.neutralGray,
+        ),
       ),
     );
   }
 }
 
-/// عنوان داخل البطاقة: أيقونة حمراء، والعنوان بالأسود، وسطر صغير تحتو.
+/// عنوان داخل البطاقة: أيقونة حمراء في مربّع فاتح، والعنوان بالأسود، وسطر صغير تحتو.
 class CardTitle extends StatelessWidget {
   const CardTitle({
     super.key,
@@ -193,7 +208,15 @@ class CardTitle extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
     return Row(
       children: [
-        Icon(icon, color: AppColors.red, size: 30),
+        Container(
+          width: 40,
+          height: 40,
+          decoration: BoxDecoration(
+            color: AppColors.redSoft,
+            borderRadius: BorderRadius.circular(12),
+          ),
+          child: Icon(icon, color: AppColors.red, size: 24),
+        ),
         const SizedBox(width: 12),
         Expanded(
           child: Column(
@@ -255,4 +278,45 @@ class ResultBanner extends StatelessWidget {
       ),
     );
   }
+}
+
+/// حلقة تقدّم (هدف اليوم): [child] في وسطها.
+class ProgressRing extends StatelessWidget {
+  const ProgressRing({
+    super.key,
+    required this.value,
+    required this.child,
+    this.size = 68,
+    this.strokeWidth = 7,
+  });
+
+  final double value;
+  final Widget child;
+  final double size;
+  final double strokeWidth;
+
+  @override
+  Widget build(BuildContext context) => SizedBox.square(
+    dimension: size,
+    child: Stack(
+      alignment: Alignment.center,
+      children: [
+        Positioned.fill(
+          child: TweenAnimationBuilder<double>(
+            tween: Tween(end: value),
+            duration: AppMotion.of(context, AppMotion.slow),
+            curve: AppMotion.curve,
+            builder: (context, value, _) => CircularProgressIndicator(
+              value: value,
+              strokeWidth: strokeWidth,
+              strokeCap: StrokeCap.round,
+              color: AppColors.gold,
+              backgroundColor: AppColors.neutralGray,
+            ),
+          ),
+        ),
+        child,
+      ],
+    ),
+  );
 }

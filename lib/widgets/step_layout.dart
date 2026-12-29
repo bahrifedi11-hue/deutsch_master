@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
+import '../theme/app_tokens.dart';
 
 /// هيكل خطوة في الدرس: عنوان صغير، محتوى يتسكرول، وزرّ تحت.
 ///
@@ -190,7 +191,7 @@ class StepButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final style = FilledButton.styleFrom(
       minimumSize: const Size.fromHeight(52),
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+      shape: RoundedRectangleBorder(borderRadius: AppRadius.buttonAll),
       textStyle: const TextStyle(
         fontFamily: 'Tajawal',
         fontSize: 17,

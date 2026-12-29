@@ -3,14 +3,18 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
+import '../theme/app_tokens.dart';
 
 /// لوغو «Deutsch Master» مرسوم بالكود: القبعة، والكتيبة «Deutsch» بالأسود
 /// و«Master» بالأحمر (بمسافة، كيف اسم التطبيق على الهاتف)، وتحتها خط ذهبي.
 class BrandLogo extends StatelessWidget {
-  const BrandLogo({super.key, this.size = 22});
+  const BrandLogo({super.key, this.size = 22, this.onDark = false});
 
   /// حجم الخط متاع الكتيبة؛ القبعة والخط الذهبي يتبعوه.
   final double size;
+
+  /// على خلفية سوداء: «Deutsch» بالأبيض و«Master» بالذهبي.
+  final bool onDark;
 
   @override
   Widget build(BuildContext context) {
@@ -49,11 +53,15 @@ class BrandLogo extends StatelessWidget {
                         children: [
                           TextSpan(
                             text: 'Deutsch ',
-                            style: style.copyWith(color: AppColors.black),
+                            style: style.copyWith(
+                              color: onDark ? AppColors.white : AppColors.black,
+                            ),
                           ),
                           TextSpan(
                             text: 'Master',
-                            style: style.copyWith(color: AppColors.red),
+                            style: style.copyWith(
+                              color: onDark ? AppColors.gold : AppColors.red,
+                            ),
                           ),
                         ],
                       ),
@@ -163,57 +171,101 @@ class _UnderlinePainter extends CustomPainter {
   bool shouldRepaint(_UnderlinePainter oldDelegate) => false;
 }
 
-/// شريط العلم (أسود، أحمر، ذهبي) في زاوية أعلى الشاشة. زخرفة برك.
-class FlagRibbon extends StatelessWidget {
-  const FlagRibbon({super.key, this.width = 150, this.height = 96});
-
-  final double width;
-  final double height;
+/// موجة العلم (أحمر وذهبي على الأسود)، كيف في أسفل اللوغو. زخرفة برك: تطلع
+/// في جهة النهاية، بعيد على بداية النص.
+class FlagWave extends StatelessWidget {
+  const FlagWave({super.key});
 
   @override
   Widget build(BuildContext context) {
-    // في الواجهة العربية يجي في زاوية البداية (اليمين).
     final rtl = Directionality.of(context) == TextDirection.rtl;
     return ExcludeSemantics(
       child: Transform.flip(
-        flipX: !rtl,
-        child: CustomPaint(
-          size: Size(width, height),
-          painter: const _RibbonPainter(),
-        ),
+        flipX: rtl,
+        child: const CustomPaint(size: Size.infinite, painter: _WavePainter()),
       ),
     );
   }
 }
 
-class _RibbonPainter extends CustomPainter {
-  const _RibbonPainter();
+class _WavePainter extends CustomPainter {
+  const _WavePainter();
 
   @override
   void paint(Canvas canvas, Size size) {
     final w = size.width;
     final h = size.height;
     final paint = Paint()..isAntiAlias = true;
-    const colors = [AppColors.black, AppColors.red, AppColors.gold];
-    // ثلاث خطوط عريضة تنزل من الزاوية الفوقانية لليمين وترقّ لليسار.
-    for (var i = 0; i < 3; i++) {
-      final top = h * (0.06 + i * 0.2);
-      final band = h * 0.2;
-      final path = Path()
-        ..moveTo(w, top)
-        ..lineTo(w, top + band)
-        ..quadraticBezierTo(
-          w * 0.55,
-          top + band + h * 0.28,
-          0,
-          h * (0.86 + i * 0.05),
-        )
-        ..quadraticBezierTo(w * 0.5, top + h * 0.3, w, top)
-        ..close();
-      canvas.drawPath(path, paint..color = colors[i]);
+    // من الأسفل لفوق: رمادي غامق، ومن بعد أحمر، ومن بعد ذهبي.
+    for (final (start, top, color) in [
+      (0.30, 0.0, AppColors.blackRaised),
+      (0.42, 0.34, AppColors.red),
+      (0.56, 0.68, AppColors.gold),
+    ]) {
+      canvas.drawPath(
+        Path()
+          ..moveTo(w * start, h)
+          ..cubicTo(
+            w * (start + 0.22),
+            h,
+            w * 0.80,
+            h * (top + 0.42),
+            w,
+            h * top,
+          )
+          ..lineTo(w, h)
+          ..close(),
+        paint..color = color,
+      );
     }
   }
 
   @override
-  bool shouldRepaint(_RibbonPainter oldDelegate) => false;
+  bool shouldRepaint(_WavePainter oldDelegate) => false;
+}
+
+/// لوحة سوداء بموجة العلم وزوايا مدوّرة من تحت: رأس التبويبات والترحيب.
+class BrandPanel extends StatelessWidget {
+  const BrandPanel({
+    super.key,
+    required this.child,
+    this.padding = const EdgeInsets.fromLTRB(20, 16, 20, 34),
+    this.waveHeight = 46,
+    this.borderRadius = const BorderRadius.vertical(
+      bottom: Radius.circular(AppRadius.hero),
+    ),
+  });
+
+  final Widget child;
+  final EdgeInsetsGeometry padding;
+  final double waveHeight;
+  final BorderRadius borderRadius;
+
+  @override
+  Widget build(BuildContext context) {
+    return ClipRRect(
+      borderRadius: borderRadius,
+      child: ColoredBox(
+        color: AppColors.darkCard,
+        child: Stack(
+          children: [
+            PositionedDirectional(
+              start: 0,
+              end: 0,
+              bottom: 0,
+              height: waveHeight,
+              child: const FlagWave(),
+            ),
+            Padding(
+              padding: padding,
+              child: DefaultTextStyle.merge(
+                style: const TextStyle(color: AppColors.onDark),
+                child: SizedBox(width: double.infinity, child: child),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
 }

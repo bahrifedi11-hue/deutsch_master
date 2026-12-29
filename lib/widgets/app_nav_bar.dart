@@ -16,8 +16,8 @@ class AppNavItem {
   final String label;
 }
 
-/// الشريط السفلي: خلفية بيضاء، العناصر بالأسود، والمختار في خانة حمراء
-/// مدوّرة بأيقونة ونص أبيض.
+/// الشريط السفلي: خلفية بيضاء، وأيقونة المختار بيضاء في خانة حمراء مدوّرة
+/// واسمو بالأحمر.
 class AppNavBar extends StatelessWidget {
   const AppNavBar({
     super.key,
@@ -47,7 +47,7 @@ class AppNavBar extends StatelessWidget {
       child: SafeArea(
         top: false,
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
+          padding: const EdgeInsets.fromLTRB(6, 8, 6, 6),
           child: Row(
             children: [
               for (var i = 0; i < items.length; i++)
@@ -79,30 +79,39 @@ class _NavButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = selected ? AppColors.white : AppColors.black;
+    final labelColor = selected ? AppColors.red : AppColors.textSecondary;
     return Semantics(
       button: true,
       selected: selected,
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 4),
+        padding: const EdgeInsets.symmetric(horizontal: 2),
         child: Material(
-          color: selected ? AppColors.red : AppColors.transparent,
+          color: AppColors.transparent,
           borderRadius: BorderRadius.circular(AppRadius.button),
           clipBehavior: Clip.antiAlias,
           child: InkWell(
             onTap: onTap,
-            child: AnimatedContainer(
-              duration: const Duration(milliseconds: 180),
-              padding: const EdgeInsets.symmetric(vertical: 8),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 4),
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Icon(
-                    selected ? item.selectedIcon : item.icon,
-                    color: color,
-                    size: 26,
+                  AnimatedContainer(
+                    duration: AppMotion.of(context, AppMotion.normal),
+                    curve: AppMotion.curve,
+                    width: selected ? 52 : 40,
+                    height: 32,
+                    decoration: BoxDecoration(
+                      color: selected ? AppColors.red : AppColors.transparent,
+                      borderRadius: BorderRadius.circular(AppRadius.pill),
+                    ),
+                    child: Icon(
+                      selected ? item.selectedIcon : item.icon,
+                      color: selected ? AppColors.white : AppColors.black,
+                      size: 24,
+                    ),
                   ),
-                  const SizedBox(height: 2),
+                  const SizedBox(height: 4),
                   // اسم طويل («Mon compte») في شاشة صغيرة: يصغر وما يتقصّش.
                   FittedBox(
                     fit: BoxFit.scaleDown,
@@ -111,11 +120,11 @@ class _NavButton extends StatelessWidget {
                       maxLines: 1,
                       style: TextStyle(
                         fontFamily: 'Tajawal',
-                        fontSize: 13,
+                        fontSize: AppFontSize.nav,
                         fontWeight: selected
                             ? FontWeight.w700
                             : FontWeight.w500,
-                        color: color,
+                        color: labelColor,
                       ),
                     ),
                   ),

@@ -48,7 +48,7 @@ abstract final class AppTheme {
 
   static const _buttonText = TextStyle(
     fontFamily: fontFamily,
-    fontSize: 16,
+    fontSize: AppFontSize.button,
     fontWeight: FontWeight.w700,
   );
 
@@ -85,12 +85,9 @@ abstract final class AppTheme {
         color: AppColors.surface,
         surfaceTintColor: AppColors.transparent,
         shadowColor: AppColors.shadow,
-        elevation: 3,
+        elevation: 2,
         margin: EdgeInsets.zero,
-        shape: RoundedRectangleBorder(
-          borderRadius: AppRadius.cardAll,
-          side: const BorderSide(color: AppColors.divider),
-        ),
+        shape: RoundedRectangleBorder(borderRadius: AppRadius.cardAll),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
@@ -98,6 +95,7 @@ abstract final class AppTheme {
           foregroundColor: AppColors.white,
           disabledBackgroundColor: AppColors.neutralGray,
           disabledForegroundColor: AppColors.textGray,
+          minimumSize: const Size(64, 48),
           shape: _buttonShape,
           textStyle: _buttonText,
         ),
@@ -114,6 +112,7 @@ abstract final class AppTheme {
         style: OutlinedButton.styleFrom(
           foregroundColor: AppColors.black,
           side: const BorderSide(color: AppColors.black, width: 1.2),
+          minimumSize: const Size(64, 46),
           shape: _buttonShape,
           textStyle: _buttonText,
         ),
@@ -173,7 +172,7 @@ abstract final class AppTheme {
           color: AppColors.white,
           fontWeight: FontWeight.w700,
         ),
-        shape: RoundedRectangleBorder(borderRadius: AppRadius.tileAll),
+        shape: const StadiumBorder(),
       ),
       segmentedButtonTheme: SegmentedButtonThemeData(
         style: SegmentedButton.styleFrom(
@@ -270,15 +269,23 @@ abstract final class AppTheme {
         ),
       ),
       textTheme: const TextTheme(
+        headlineMedium: TextStyle(
+          fontSize: AppFontSize.headline,
+          fontWeight: FontWeight.w700,
+          color: AppColors.textPrimary,
+        ),
         headlineSmall: TextStyle(
+          fontSize: AppFontSize.headlineSmall,
           fontWeight: FontWeight.w700,
           color: AppColors.textPrimary,
         ),
         titleLarge: TextStyle(
+          fontSize: AppFontSize.title,
           fontWeight: FontWeight.w700,
           color: AppColors.textPrimary,
         ),
         titleMedium: TextStyle(
+          fontSize: AppFontSize.subtitle,
           fontWeight: FontWeight.w700,
           color: AppColors.textPrimary,
         ),

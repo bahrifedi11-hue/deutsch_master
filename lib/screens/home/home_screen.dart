@@ -4,6 +4,7 @@ import '../../l10n/l10n.dart';
 import '../../state/account_controller.dart';
 import '../../state/progress_controller.dart';
 import '../../state/subscription_controller.dart';
+import '../../widgets/brand.dart';
 import '../../widgets/continue_card.dart';
 import '../../widgets/level_map.dart';
 import '../../widgets/tab_page.dart';
@@ -27,6 +28,9 @@ class HomeScreen extends StatelessWidget {
     final level = next?.lesson.levelCode ?? exam?.levelCode;
 
     return TabPage(
+      header: const BrandPanel(
+        child: Center(child: BrandLogo(size: 28, onDark: true)),
+      ),
       children: [
         const MotivationBar(),
         const SizedBox(height: 16),

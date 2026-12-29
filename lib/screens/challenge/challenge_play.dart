@@ -209,8 +209,11 @@ class _ClockBar extends StatelessWidget {
           const SizedBox(height: 8),
           AnimatedBuilder(
             animation: clock,
-            builder: (context, _) =>
-                AppProgressBar(value: 1 - clock.value, onDark: true),
+            builder: (context, _) => AppProgressBar(
+              value: 1 - clock.value,
+              onDark: true,
+              animate: false,
+            ),
           ),
         ],
       ),
