@@ -501,12 +501,34 @@ class _ReadingScreenState extends State<ReadingScreen> {
         icon: Icons.stop,
         onPressed: _stopListening,
       );
+    } else if (_paused && reading?.failure != null) {
+      // الرسالة ثابتة فوق الزرّ: تتشاف وين ما كان في النص.
+      bottom = Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Semantics(
+            liveRegion: true,
+            child: ResultBanner(
+              good: false,
+              text: context.l10n.readingSentenceWrong,
+              textKey: const ValueKey('reading-sentence-wrong'),
+            ),
+          ),
+          const SizedBox(height: 10),
+          StepButton(
+            key: const ValueKey('reading-resume'),
+            label: context.l10n.readingAgain,
+            icon: Icons.mic,
+            large: true,
+            onPressed: _resume,
+          ),
+        ],
+      );
     } else if (_paused) {
       bottom = StepButton(
         key: const ValueKey('reading-resume'),
-        label: reading?.failure != null
-            ? context.l10n.readingRedoSentence
-            : context.l10n.continueTitle,
+        label: context.l10n.continueTitle,
         icon: Icons.mic,
         onPressed: _resume,
       );

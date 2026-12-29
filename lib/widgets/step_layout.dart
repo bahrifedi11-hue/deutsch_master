@@ -179,6 +179,7 @@ class StepButton extends StatelessWidget {
     required this.label,
     required this.onPressed,
     this.icon,
+    this.large = false,
   });
 
   final String label;
@@ -187,14 +188,17 @@ class StepButton extends StatelessWidget {
   /// أيقونة قبل النص (مثلاً الميكروفون في القراءة بالصوت).
   final IconData? icon;
 
+  /// أكبر من العادي: الحاجة الوحيدة اللي يلزم يعملها توّا.
+  final bool large;
+
   @override
   Widget build(BuildContext context) {
     final style = FilledButton.styleFrom(
-      minimumSize: const Size.fromHeight(52),
+      minimumSize: Size.fromHeight(large ? 68 : 52),
       shape: RoundedRectangleBorder(borderRadius: AppRadius.buttonAll),
-      textStyle: const TextStyle(
+      textStyle: TextStyle(
         fontFamily: 'Tajawal',
-        fontSize: 17,
+        fontSize: large ? 21 : 17,
         fontWeight: FontWeight.w700,
       ),
     );
@@ -209,7 +213,7 @@ class StepButton extends StatelessWidget {
     return FilledButton.icon(
       onPressed: onPressed,
       style: style,
-      icon: Icon(icon, size: 24),
+      icon: Icon(icon, size: large ? 30 : 24),
       label: Text(label),
     );
   }

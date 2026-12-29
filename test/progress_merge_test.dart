@@ -156,6 +156,28 @@ void main() {
       expect(m['placementSkipped'], isTrue);
     });
 
+    test('الرجوع مستوى لتحت: المزامنة ما ترجّعوش لفوق', () {
+      final base = {'placementLevel': 'B1'};
+      final lowered = {
+        'placementLevel': 'A2',
+        'comeback': {
+          'on': '2026-12-20',
+          'review': ['a2-01'],
+          'cap': 'A2',
+        },
+      };
+      expect(core(lowered, base, base), lowered);
+      expect(core(base, lowered, base), lowered);
+
+      // كمّل المراجعة على هاتف: تتنحّى من الزوز.
+      final done = {
+        'comeback': {'on': '2026-12-20', 'review': <String>[]},
+      };
+      final open = {'comeback': lowered['comeback']};
+      expect(core(open, done, open), done);
+      expect(core(done, open), done);
+    });
+
     test('الخطة واللغة: اللي تبدّل من آخر مزامنة', () {
       expect(core({'language': 'fr'}, {'language': 'ar'}, {'language': 'ar'}), {
         'language': 'fr',

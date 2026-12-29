@@ -108,6 +108,9 @@ class SentenceReading {
   /// كلمات بعد الكلمات اللي يعاودها، تتحاذى معاها كي يعاود يقرا الجملة.
   static const _retryContext = 6;
 
+  /// كلام أقلّ من هكا بلا حتى كلمة صحيحة ينجم يكون ضجيج.
+  static const _minWrongWords = 2;
+
   final String text;
   final List<String> tokens;
 
@@ -303,6 +306,7 @@ class SentenceReading {
   /// والجلسة الجاية تبدا من أوّل كلمة ما تسمعتش.
   void endSession() {
     final heardSomething = _sessionText.trim().isNotEmpty;
+    final said = _sessionWords - _sessionOffset;
     if (heardSomething) _transcripts.add(_sessionText.trim());
     _sessionText = '';
     _sessionOffset = 0;
@@ -319,7 +323,15 @@ class SentenceReading {
       // شي للمجموعة هاذي ما تحسبش.
       if (_retryHeard) _commitRetry();
     } else {
+      final before = _resumeAt;
       _commitMain();
+      // سكت والجملة غالطة: نقولوها توّا، موش «تابع» من وسطها.
+      final sentence = !done && !retrying && _failure == null;
+      if (sentence &&
+          said >= _minWrongWords &&
+          (_resumeAt == before || !_canStillPass)) {
+        _scoreSentence();
+      }
     }
     _live = {};
     _liveLeading = {};
@@ -401,6 +413,24 @@ class SentenceReading {
       return;
     }
     _retryGroup = const [];
+    _scoreSentence();
+  }
+
+  /// الجملة الحالية مازالت تنجم تنجح كان الباقي الكل يتقرا صحيح.
+  bool get _canStillPass {
+    final words = _readable(_current);
+    final possible = words
+        .where(
+          (i) =>
+              _status[i] == ReadWordStatus.correct ||
+              _status[i] == ReadWordStatus.pending,
+        )
+        .length;
+    return possible * 100 >= passPercent * words.length;
+  }
+
+  /// يحسب الجملة الحالية: تنجح ونتعدّاو، ولا [failure] ويعاودها.
+  void _scoreSentence() {
     final words = _readable(_current);
     final correct = words
         .where((i) => _status[i] == ReadWordStatus.correct)

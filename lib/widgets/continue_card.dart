@@ -102,7 +102,9 @@ class ContinueCard extends StatelessWidget {
           else ...[
             if (next.isReview)
               Text(
-                l10n.continueReview,
+                next.afterBreak
+                    ? l10n.continueReviewBreak
+                    : l10n.continueReview,
                 key: const ValueKey('continue-review'),
                 style: textTheme.titleSmall?.copyWith(
                   color: AppColors.rewardOnDark,

@@ -311,6 +311,31 @@ void main() {
       expect(r.activeDays, 1);
       expect(r.weakestSkill, Skill.vocabulary);
 
+      // المهارات الكل من 80% لفوق: ما فماش مهارة ضعيفة.
+      WeeklyReport report(Map<Skill, Tally> skills) => WeeklyReport(
+        from: r.from,
+        to: r.to,
+        lessons: 1,
+        words: 0,
+        xp: 0,
+        activeDays: 1,
+        skills: skills,
+      );
+      expect(
+        report(const {
+          Skill.grammar: Tally(10, 10),
+          Skill.vocabulary: Tally(8, 10),
+        }).weakestSkill,
+        isNull,
+      );
+      expect(
+        report(const {
+          Skill.grammar: Tally(10, 10),
+          Skill.vocabulary: Tally(79, 100),
+        }).weakestSkill,
+        Skill.vocabulary,
+      );
+
       testNow = DateTime(2026, 12, 6, 23); // الأحد: نفس الأسبوع
       expect(c.weeklyReport.lessons, 1);
       testNow = DateTime(2026, 12, 7, 1); // الاثنين: من الصفر

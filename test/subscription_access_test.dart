@@ -367,7 +367,7 @@ void main() {
       FakeStore store, {
       required bool correct,
     }) async {
-      final progress = await pump(tester, store);
+      final progress = await pump(tester, store, saved: undecidedPlacement);
       // نفس الجلسة بنفس الـRandom: نعرفو الجواب.
       final levels = progress.levelDefinitions;
       final session = PlacementSession(

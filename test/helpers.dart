@@ -517,13 +517,23 @@ final AppLocalizations arL10n = lookupAppLocalizations(const Locale('ar'));
 const testStudyPlanJson =
     '{"goal":"learning","minutes":20,"days":[1,2,3,4,5],"time":"18:00"}';
 
+/// طالب بدا يتعلّم قبل ما يولّي اختبار تحديد المستوى إجباري: يتعرض عليه في
+/// الرئيسية. (الافتراضي في [makeController]: اختار «أنا مبتدئ تماماً».)
+const undecidedPlacement = <String, Object>{
+  'placement.skipped': false,
+  'motivation': '{"active":["2026-12-02"]}',
+};
+
 Future<ProgressController> makeController([
   Map<String, Object> saved = const {},
   bool onboarded = true,
 ]) async {
   testNow = DateTime(2026, 12, 3, 12);
   SharedPreferences.setMockInitialValues({
-    if (onboarded) 'onboarding.plan': testStudyPlanJson,
+    if (onboarded) ...{
+      'onboarding.plan': testStudyPlanJson,
+      'placement.skipped': true,
+    },
     ...saved,
   });
   return ProgressController.load(clock: testClock);

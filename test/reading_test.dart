@@ -191,7 +191,13 @@ void main() {
         findsOneWidget,
       );
       expect(find.text('الجملة 1 من $sentences'), findsOneWidget);
-      expect(find.text('أعد قراءة الجملة'), findsOneWidget);
+      expect(
+        find.text('لم تقرأ الجملة قراءة صحيحة. حاول مرّة أخرى.'),
+        findsOneWidget,
+      );
+      expect(find.text('أعد القراءة'), findsOneWidget);
+      final redo = find.byKey(const ValueKey('reading-resume'));
+      expect(tester.getSize(redo).height, greaterThanOrEqualTo(64));
       expect(find.byKey(const ValueKey('reading-colored')), findsNothing);
 
       // يتخطّى الجمل الكل: تتحسب خاطئة، والنتيجة راسبة.

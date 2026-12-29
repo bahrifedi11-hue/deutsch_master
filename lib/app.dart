@@ -3,9 +3,12 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'l10n/l10n.dart';
+import 'screens/comeback/comeback_screen.dart';
 import 'screens/main_shell.dart';
 import 'screens/onboarding/onboarding_screen.dart';
+import 'screens/placement/placement_screen.dart';
 import 'screens/splash/splash_screen.dart';
+import 'services/screen_guard.dart';
 import 'state/account_controller.dart';
 import 'state/progress_controller.dart';
 import 'state/subscription_controller.dart';
@@ -61,7 +64,8 @@ class DeutschMasterApp extends StatelessWidget {
   }
 }
 
-/// البداية (Onboarding) لطالب جديد، ومن بعد التبويبات.
+/// البداية (Onboarding) لطالب جديد، ومن بعد اختبار تحديد المستوى (إجباري)،
+/// ومن بعد التبويبات. بعد غياب: امتحان الرجوع قبل التبويبات.
 class _Home extends StatefulWidget {
   const _Home({required this.progress});
 
@@ -78,10 +82,20 @@ class _HomeState extends State<_Home> with WidgetsBindingObserver {
     WidgetsBinding.instance.addObserver(this);
   }
 
+  /// بدا الاختبار: الشاشة تقعد حتى يكمّل النتيجة، حتى كي التقدّم يتبدّل
+  /// تحتها (التسجيل، المزامنة).
+  bool _inPlacement = false;
+  int? _comebackDays;
+
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
       unawaited(widget.progress.refreshReminders());
+      // التطبيق قعد في الخلفية أيام: امتحان الرجوع قبل أي شاشة مفتوحة.
+      if (_comebackDays == null && widget.progress.comebackDays != null) {
+        Navigator.of(context).popUntil((route) => route.isFirst);
+        setState(() {});
+      }
     }
   }
 
@@ -92,7 +106,31 @@ class _HomeState extends State<_Home> with WidgetsBindingObserver {
   }
 
   @override
-  Widget build(BuildContext context) => ProgressScope.of(context).onboardingDone
-      ? const MainShell()
-      : const OnboardingScreen();
+  Widget build(BuildContext context) {
+    final progress = ProgressScope.of(context);
+    if (!progress.onboardingDone) return const OnboardingScreen();
+    if (_inPlacement || progress.placementRequired) {
+      return SecureScreen(
+        child: PlacementScreen(
+          onStarted: () => _inPlacement = true,
+          onDone: () => setState(() => _inPlacement = false),
+        ),
+      );
+    }
+    final days = _comebackDays ?? progress.comebackDays;
+    // مستوى يحتاج اشتراك مسكّر: ما نسألوش من دروسو.
+    if (days != null &&
+        (_comebackDays != null ||
+            SubscriptionScope.isLevelOpen(
+              context,
+              progress.comebackLessons.first.levelCode,
+            ))) {
+      return ComebackScreen(
+        days: days,
+        onStarted: () => _comebackDays = days,
+        onDone: () => setState(() => _comebackDays = null),
+      );
+    }
+    return const MainShell();
+  }
 }

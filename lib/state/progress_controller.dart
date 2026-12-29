@@ -18,6 +18,7 @@ import '../data/writing_catalog.dart';
 import '../l10n/l10n.dart';
 import '../models/app_language.dart';
 import '../models/challenge.dart';
+import '../models/comeback.dart';
 import '../models/conversation.dart';
 import '../models/daily_goal.dart';
 import '../models/daily_tasks.dart';
@@ -54,6 +55,7 @@ class NextLesson {
     required this.completedInLevel,
     this.availableToday = true,
     this.isReview = false,
+    this.afterBreak = false,
   });
 
   final Lesson lesson;
@@ -68,6 +70,9 @@ class NextLesson {
 
   /// درس مكتمل يرجعلو الطالب بعد 3 محاولات راسبة في امتحان شامل.
   final bool isReview;
+
+  /// المراجعة جات من امتحان الرجوع بعد غياب.
+  final bool afterBreak;
 
   double get levelProgress =>
       totalInLevel == 0 ? 0 : completedInLevel / totalInLevel;
@@ -170,6 +175,7 @@ class ProgressController extends ChangeNotifier {
     _placementResult = _store.loadPlacementResult();
     _placementLevel = _store.loadPlacementLevel();
     _placementSkipped = _store.loadPlacementSkipped();
+    _comeback = _store.loadComeback();
     _studyPlan = _store.loadStudyPlan();
     _language = AppLanguage.fromCode(_store.loadLanguage());
     _motivation = _store.loadMotivation();
@@ -305,6 +311,7 @@ class ProgressController extends ChangeNotifier {
   PlacementResult? _placementResult;
   String? _placementLevel;
   bool _placementSkipped = false;
+  ComebackState? _comeback;
   bool _accountOfferDismissed;
   ReminderSettings _reminderSettings;
   bool _reminderOfferDismissed;
@@ -442,12 +449,18 @@ class ProgressController extends ChangeNotifier {
     return LessonStatus.locked;
   }
 
-  /// درس مكتمل لازم يعاودو (بعد 3 محاولات راسبة في امتحان شامل) وما
-  /// كمّلوش بعد.
+  /// درس مكتمل لازم يعاودو (بعد 3 محاولات راسبة في امتحان شامل، ولا بعد
+  /// امتحان الرجوع) وما كمّلوش بعد.
   bool needsReview(Lesson lesson) =>
       isCompleted(lesson) &&
-      _examAttempts.values.any((a) => a.reviewLessonIds.contains(lesson.id)) &&
+      (_isComebackReview(lesson) ||
+          _examAttempts.values.any(
+            (a) => a.reviewLessonIds.contains(lesson.id),
+          )) &&
       !_bothPassed(lesson);
+
+  bool _isComebackReview(Lesson lesson) =>
+      _comeback?.reviewLessonIds.contains(lesson.id) ?? false;
 
   /// كمّل الشرح والتمارين (ولا كلمات الدرس).
   Future<void> recordStudy(Lesson lesson, LessonPart part) =>
@@ -547,6 +560,7 @@ class ProgressController extends ChangeNotifier {
             completedInLevel: level.lessons.where(isCompleted).length,
             availableToday: statusOf(lesson) != LessonStatus.tomorrow,
             isReview: review,
+            afterBreak: review && _isComebackReview(lesson),
           );
         }
       }
@@ -639,8 +653,16 @@ class ProgressController extends ChangeNotifier {
       levelStanding(level).levelPassed;
 
   /// مفتوح بالقواعد العادية: الأول، ولا اللي قبلو تعدّاه.
-  bool _isLevelEarned(int levelIndex) =>
-      levelIndex <= _placementIndex || _isLevelPassed(_levels[levelIndex - 1]);
+  /// بعد غياب طويل، المستويات فوق [ComebackState.levelCap] تتقفل حتى يكمّل
+  /// المراجعة.
+  bool _isLevelEarned(int levelIndex) {
+    if (_comeback case ComebackState(levelCap: final cap?)
+        when levelIndex > _levels.indexWhere((l) => l.code == cap)) {
+      return false;
+    }
+    return levelIndex <= _placementIndex ||
+        _isLevelPassed(_levels[levelIndex - 1]);
+  }
 
   /// مفتوح في الواجهة: كيف [_isLevelEarned]، ولا الكل في وضع المطوّر.
   bool _isLevelUnlocked(int levelIndex) =>
@@ -680,9 +702,13 @@ class ProgressController extends ChangeNotifier {
       ),
   ];
 
-  /// المستوى اللي الطالب يخدم فيه توّا: أول مستوى فيه دروس ما كملوش،
-  /// وإلا آخر مستوى فيه دروس.
+  /// المستوى اللي الطالب يخدم فيه توّا: متاع الدرس الجاي، ولا متاع الامتحان
+  /// الشامل اللي يستنّاه (نفس بطاقة «تابع»). كمّل كل شي: آخر مستوى.
   LevelDefinition get currentLevel {
+    final code = nextLesson?.lesson.levelCode ?? pendingLevelExam?.levelCode;
+    if (code != null) {
+      if (_level(code) case final level?) return level;
+    }
     final fromPlacement = _levels
         .skip(_placementIndex)
         .where((l) => l.lessons.isNotEmpty);
@@ -802,7 +828,8 @@ class ProgressController extends ChangeNotifier {
 
   /// الامتحان الشامل اللي يستنّى الطالب: دروسو كملت وما نجحش في المستوى بعد.
   LevelExam? get pendingLevelExam {
-    for (final level in _levels) {
+    // المستويات اللي قبل نتيجة تحديد المستوى للمراجعة برك.
+    for (final level in _levels.skip(_placementIndex)) {
       // بالقواعد العادية، حتى في وضع المطوّر: الرئيسية ما تقترحش امتحان
       // دروسو ما كملتش.
       if (level.levelExams.isEmpty ||
@@ -929,10 +956,18 @@ class ProgressController extends ChangeNotifier {
     }
     _examAttempts[exam.id] = attempts;
     final saves = [_store.saveLevelExamAttempts(exam.id, attempts)];
-    // الدروس الضعيفة ترجع من الأول (شرح، تمارين، اختبارات)، لكنها تقعد
-    // مكتملة.
+    saves.addAll(
+      _restartLessons(
+        lessons.where((l) => attempts.reviewLessonIds.contains(l.id)),
+      ),
+    );
+    return saves;
+  }
+
+  /// [lessons] ترجع من الأول (شرح، تمارين، اختبارات)، لكنها تقعد مكتملة.
+  List<Future<void>> _restartLessons(Iterable<Lesson> lessons) {
+    final saves = <Future<void>>[];
     for (final lesson in lessons) {
-      if (!attempts.reviewLessonIds.contains(lesson.id)) continue;
       for (final part in LessonPart.values) {
         final fresh = QuizTrack(bestPercent: track(lesson, part).bestPercent);
         final key = _trackKey(lesson, part);
@@ -943,9 +978,22 @@ class ProgressController extends ChangeNotifier {
     return saves;
   }
 
-  /// كي يكمّل الدروس الضعيفة متاع امتحان، ترجعلو 3 محاولات جداد.
+  /// كي يكمّل الدروس الضعيفة متاع امتحان، ترجعلو 3 محاولات جداد. ومراجعة
+  /// الرجوع بعد غياب تحلّ المستوى اللي تقفل.
   List<Future<void>> _resolveReviews() {
     final saves = <Future<void>>[];
+    final comeback = _comeback;
+    if (comeback != null &&
+        comeback.reviewLessonIds.isNotEmpty &&
+        comeback.reviewLessonIds.every((id) {
+          final lesson = _lessonById(id);
+          return lesson == null || _bothPassed(lesson);
+        })) {
+      final done = _comeback = ComebackState(on: comeback.on);
+      saves
+        ..add(_store.saveComeback(done))
+        ..addAll(_ensureLevelStarts());
+    }
     for (final level in _levels) {
       for (final exam in level.levelExams) {
         final a = examAttempts(exam);
@@ -972,8 +1020,12 @@ class ProgressController extends ChangeNotifier {
   /// كلمات المستوى اللي تعلّمهم الطالب (نجح في اختبار مفردات درسهم).
   List<Word> learnedWords(LevelDefinition level) => [
     for (final lesson in level.lessons)
-      if (track(lesson, LessonPart.vocabulary).passed) ...lesson.words,
+      if (_vocabularyLearned(lesson)) ...lesson.words,
   ];
+
+  /// درس مكتمل يراجعو: كلماتو تقعد محسوبة.
+  bool _vocabularyLearned(Lesson lesson) =>
+      isCompleted(lesson) || track(lesson, LessonPart.vocabulary).passed;
 
   WordReview? wordReview(Word word) => _wordReviews[word.key];
 
@@ -990,8 +1042,7 @@ class ProgressController extends ChangeNotifier {
     final t = today;
     final learned = [
       for (final lesson in level.lessons)
-        if (isTranslated(lesson.id) &&
-            track(lesson, LessonPart.vocabulary).passed)
+        if (isTranslated(lesson.id) && _vocabularyLearned(lesson))
           ...lesson.words,
     ];
     final due =
@@ -1517,6 +1568,14 @@ class ProgressController extends ChangeNotifier {
   /// قرّر في الاختبار (عداه ولا فوّتو): ما عادش يتعرض عليه في الأول.
   bool get placementDecided => _placementResult != null || _placementSkipped;
 
+  /// طالب جديد كمّل أسئلة البداية: الاختبار (ولا «أنا مبتدئ تماماً») قبل
+  /// التبويبات. اللي بدا يتعلّم قبل ما يولّي إجباري ما يتوقّفش.
+  bool get placementRequired =>
+      onboardingDone &&
+      !placementDecided &&
+      _completed.isEmpty &&
+      _motivation.activeDays.isEmpty;
+
   /// رقم المستوى اللي بدا منو بالاختبار (0 كان ما عداش).
   int get _placementIndex {
     final code = _placementLevel;
@@ -1546,6 +1605,20 @@ class ProgressController extends ChangeNotifier {
       _placementLevel = result.levelCode;
       saves.add(_store.savePlacementLevel(result.levelCode));
     }
+    // الاختبار يرجّعو لفوق بعد ما نزل: المستوى يتفتح، والمراجعة تقعد.
+    if (_comeback
+        case ComebackState(
+          :final on,
+          :final reviewLessonIds,
+          levelCap: final cap?,
+        )
+        when newIndex > _levels.indexWhere((l) => l.code == cap)) {
+      final open = _comeback = ComebackState(
+        on: on,
+        reviewLessonIds: reviewLessonIds,
+      );
+      saves.add(_store.saveComeback(open));
+    }
     saves.addAll(_ensureLevelStarts());
     notifyListeners();
     await Future.wait(saves);
@@ -1557,6 +1630,143 @@ class ProgressController extends ChangeNotifier {
     _placementSkipped = true;
     notifyListeners();
     await _store.savePlacementSkipped();
+  }
+
+  // ── الرجوع بعد غياب ───────────────────────────────────────────────────
+
+  /// الدروس اللي يتسأل منها: المكتملين في مستواه؛ وكان مازال ما كمّل فيه
+  /// حتى درس، في اللي قبلو.
+  List<Lesson> get comebackLessons {
+    final current = currentLevel.code;
+    for (
+      var i = _levels.indexWhere((l) => l.code == current);
+      i >= _placementIndex;
+      i--
+    ) {
+      final done = [
+        for (final l in _levels[i].lessons)
+          if (isCompleted(l) && isTranslated(l.id)) l,
+      ];
+      if (done.isNotEmpty) return done;
+    }
+    return const [];
+  }
+
+  /// قدّاش من يوم فات على آخر نشاط، كي امتحان الرجوع يلزم؛ وإلا null. يتحسب
+  /// من أيام النشاط برك: أي نشاط (والامتحان نفسو) ينحّيه.
+  int? get comebackDays {
+    final last = _motivation.lastActive(taskDay);
+    if (last == null) return null;
+    final days = taskDay.daysSince(last);
+    return days >= comebackAfterDays && comebackLessons.isNotEmpty
+        ? days
+        : null;
+  }
+
+  /// المستوى اللي ينزل ليه بعد [days] يوم غياب ونتيجة ضعيفة، ولا null.
+  String? comebackLowerLevel(int days) {
+    if (days < comebackLongDays) return null;
+    final code = currentLevel.code;
+    final i = _levels.indexWhere((l) => l.code == code);
+    return i > 0 && _isLevelEarned(i) ? _levels[i - 1].code : null;
+  }
+
+  /// نتيجة امتحان الرجوع، بلا ما تبدّل شي.
+  ComebackOutcome comebackOutcome(
+    int days,
+    List<(ComebackQuestion, bool)> answers,
+  ) {
+    final correct = answers.where((a) => a.$2).length;
+    final percent = answers.isEmpty ? 0 : correct * 100 ~/ answers.length;
+    if (percent >= comebackPassPercent) {
+      return ComebackOutcome(percent: percent);
+    }
+
+    final lower = comebackLowerLevel(days);
+    if (lower != null && percent < comebackLowerPercent) {
+      final target = _level(lower)!;
+      final lessons = target.lessons;
+      return ComebackOutcome(
+        percent: percent,
+        loweredFrom: currentLevel.code,
+        loweredTo: lower,
+        // مستوى نجح فيه قبل: يراجع آخر دروسو. وإلا يكمّلو عادي.
+        review: _isLevelPassed(target)
+            ? lessons.sublist(
+                max(0, lessons.length - comebackLowerReviewLessons),
+              )
+            : const [],
+      );
+    }
+
+    final scores = <String, LessonScore>{};
+    for (final (q, ok) in answers) {
+      scores[q.lesson.id] =
+          (scores[q.lesson.id] ?? const LessonScore(0, 0)) +
+          LessonScore(ok ? 1 : 0, 1);
+    }
+    final weak = [
+      for (final l in comebackLessons)
+        if (scores[l.id] case final s?
+            when s.correct * 100 <
+                LevelExamAttempts.weakLessonPercent * s.total)
+          l,
+    ];
+    return ComebackOutcome(
+      percent: percent,
+      review: weak.sublist(max(0, weak.length - comebackReviewLessons)),
+    );
+  }
+
+  /// يسجّل امتحان الرجوع ويطبّق النتيجة ([comebackOutcome]). الدروس
+  /// المكتملة وXP والشارات ما يتبدّلوش.
+  Future<ComebackOutcome> recordComeback(
+    int days,
+    List<(ComebackQuestion, bool)> answers,
+  ) async {
+    final outcome = comebackOutcome(days, answers);
+    for (final (q, ok) in answers) {
+      final skill = q.exercise is ListeningExercise
+          ? Skill.listening
+          : q.part == LessonPart.grammar
+          ? Skill.grammar
+          : Skill.vocabulary;
+      _motivation.tally(today, skill, Tally(ok ? 1 : 0, 1));
+      _noteAnswer(
+        q.lesson.id,
+        q.exercise,
+        grammar: q.part == LessonPart.grammar,
+        correct: ok,
+      );
+    }
+    final saves = <Future<void>>[_store.saveMistakes(_mistakes)];
+    if (outcome.lowered && _placementLevel == outcome.loweredFrom) {
+      _placementLevel = outcome.loweredTo;
+      saves.add(_store.savePlacementLevel(outcome.loweredTo!));
+    }
+    if (!outcome.passed) {
+      // مراجعة قديمة ما كملتش تقعد معاها (وقفل المستوى متاعها).
+      final old = outcome.lowered ? null : _comeback;
+      final state = _comeback = ComebackState(
+        on: today,
+        reviewLessonIds: {
+          ...?old?.reviewLessonIds,
+          for (final l in outcome.review) l.id,
+        }.toList(),
+        levelCap: outcome.lowered && outcome.review.isNotEmpty
+            ? outcome.loweredTo
+            : old?.levelCap,
+      );
+      saves
+        ..add(_store.saveComeback(state))
+        ..addAll(_restartLessons(outcome.review));
+    }
+    saves
+      ..addAll(_ensureLevelStarts())
+      ..addAll(_activity(const []));
+    notifyListeners();
+    await Future.wait(saves);
+    return outcome;
   }
 
   /// الدرس اللي يفتح [passage].

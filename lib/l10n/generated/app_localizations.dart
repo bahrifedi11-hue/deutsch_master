@@ -487,6 +487,12 @@ abstract class AppLocalizations {
   /// **'مراجعة قبل الامتحان الشامل'**
   String get continueReview;
 
+  /// No description provided for @continueReviewBreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'مراجعة بعد الغياب'**
+  String get continueReviewBreak;
+
   /// No description provided for @continueLesson.
   ///
   /// In ar, this message translates to:
@@ -739,18 +745,6 @@ abstract class AppLocalizations {
   /// **'الخطوة {step} من {total}'**
   String onboardingStep(int step, int total);
 
-  /// No description provided for @placementTestName.
-  ///
-  /// In ar, this message translates to:
-  /// **'اختبار تحديد المستوى'**
-  String get placementTestName;
-
-  /// No description provided for @onboardingStartA0.
-  ///
-  /// In ar, this message translates to:
-  /// **'أبدأ من الصفر ({level})'**
-  String onboardingStartA0(String level);
-
   /// No description provided for @onboardingWelcomeTitle.
   ///
   /// In ar, this message translates to:
@@ -864,18 +858,6 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'وقت الدراسة'**
   String get onboardingStudyTime;
-
-  /// No description provided for @onboardingStartQuestion.
-  ///
-  /// In ar, this message translates to:
-  /// **'من أين تبدأ؟'**
-  String get onboardingStartQuestion;
-
-  /// No description provided for @onboardingStartBody.
-  ///
-  /// In ar, this message translates to:
-  /// **'إذا كنت تعرف شيئاً من الألمانية، فاختبار تحديد المستوى ({questions}، نحو {minutes}) يقترح عليك المستوى المناسب. وإذا كنت مبتدئاً، فابدأ من الصفر.'**
-  String onboardingStartBody(String questions, String minutes);
 
   /// No description provided for @onboardingStartNote.
   ///
@@ -2161,6 +2143,18 @@ abstract class AppLocalizations {
   /// **'إكمال'**
   String get devComplete;
 
+  /// No description provided for @devComebackTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تجربة اختبار العودة'**
+  String get devComebackTitle;
+
+  /// No description provided for @devComebackSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'كأنّك غبت 7 أيام أو 30 يوماً. لا يُحفظ شيء.'**
+  String get devComebackSubtitle;
+
   /// No description provided for @weekOf.
   ///
   /// In ar, this message translates to:
@@ -2454,12 +2448,6 @@ abstract class AppLocalizations {
   /// **'توقّف'**
   String get stop;
 
-  /// No description provided for @readingRedoSentence.
-  ///
-  /// In ar, this message translates to:
-  /// **'أعد قراءة الجملة'**
-  String get readingRedoSentence;
-
   /// No description provided for @readingStart.
   ///
   /// In ar, this message translates to:
@@ -2489,6 +2477,12 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'لم تنجح الجملة {number}: قرأت {percent}% من كلماتها قراءة صحيحة، وتحتاج إلى {needed}%. أعد قراءتها من أوّلها، أو تخطَّها فتُحسب خاطئة.'**
   String readingSentenceFailed(int number, int percent, int needed);
+
+  /// No description provided for @readingSentenceWrong.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تقرأ الجملة قراءة صحيحة. حاول مرّة أخرى.'**
+  String get readingSentenceWrong;
 
   /// {word} بخطّ عريض.
   ///
@@ -3147,12 +3141,6 @@ abstract class AppLocalizations {
   /// **'أعد الاختبار'**
   String get placementRetake;
 
-  /// No description provided for @placementSkip.
-  ///
-  /// In ar, this message translates to:
-  /// **'أتخطّى الاختبار وأبدأ من {level}'**
-  String placementSkip(String level);
-
   /// No description provided for @placementIntro.
   ///
   /// In ar, this message translates to:
@@ -3171,11 +3159,89 @@ abstract class AppLocalizations {
   /// **'في النهاية تعرف مستواك وتبدأ منه. المستويات التي قبله تبقى مفتوحة للمراجعة، لكن دروسها لا تُحسب مكتملة. يمكنك إعادة الاختبار مرّة كل {days}.'**
   String placementOutcome(String days);
 
+  /// No description provided for @placementBeginner.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنا مبتدئ تماماً'**
+  String get placementBeginner;
+
   /// No description provided for @placementHonesty.
   ///
   /// In ar, this message translates to:
   /// **'أجب وحدك ومن غير مساعدة، حتى يكون المستوى مناسباً لك.'**
   String get placementHonesty;
+
+  /// No description provided for @comebackTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'أهلاً بعودتك!'**
+  String get comebackTitle;
+
+  /// No description provided for @comebackName.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختبار العودة'**
+  String get comebackName;
+
+  /// No description provided for @comebackIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرّ {days} على آخر نشاط لك. قبل أن تتابع، أجب عن {questions} من الدروس التي أكملتها في المستوى {level}، لنرى ما تتذكّره.'**
+  String comebackIntro(String days, String questions, String level);
+
+  /// No description provided for @comebackRule.
+  ///
+  /// In ar, this message translates to:
+  /// **'إذا حصلت على {percent}% أو أكثر، تتابع من حيث توقّفت. وإذا كانت نتيجتك أقلّ، تراجع آخر الدروس الضعيفة أولاً.'**
+  String comebackRule(int percent);
+
+  /// No description provided for @comebackRuleLower.
+  ///
+  /// In ar, this message translates to:
+  /// **'وإذا كانت أقلّ من {percent}%، ترجع إلى المستوى {level}.'**
+  String comebackRuleLower(int percent, String level);
+
+  /// No description provided for @comebackSafe.
+  ///
+  /// In ar, this message translates to:
+  /// **'دروسك المكتملة ونقاطك تبقى محفوظة مهما كانت النتيجة.'**
+  String get comebackSafe;
+
+  /// No description provided for @comebackPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! نتيجتك {percent}%. تابع من حيث توقّفت.'**
+  String comebackPassed(int percent);
+
+  /// No description provided for @comebackReview.
+  ///
+  /// In ar, this message translates to:
+  /// **'نتيجتك {percent}%. راجع هذه الدروس أولاً، ثم تابع:'**
+  String comebackReview(int percent);
+
+  /// No description provided for @comebackLowered.
+  ///
+  /// In ar, this message translates to:
+  /// **'نتيجتك {percent}%. ترجع الآن إلى المستوى {level} لتثبّت الأساس.'**
+  String comebackLowered(int percent, String level);
+
+  /// No description provided for @comebackReopenReview.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح المستوى {level} من جديد بعد مراجعة هذه الدروس:'**
+  String comebackReopenReview(String level);
+
+  /// No description provided for @comebackReopenExams.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُفتح المستوى {next} من جديد عندما تنجح في امتحانات المستوى {level}، أو إذا وضعك فيه اختبار تحديد المستوى.'**
+  String comebackReopenExams(String next, String level);
+
+  /// No description provided for @comebackPreview.
+  ///
+  /// In ar, this message translates to:
+  /// **'تجربة فقط: النتيجة لا تُحفظ.'**
+  String get comebackPreview;
 
   /// No description provided for @placementQuestionHeader.
   ///

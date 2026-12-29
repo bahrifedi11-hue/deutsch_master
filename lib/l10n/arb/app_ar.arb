@@ -265,6 +265,7 @@
   "continueStartExam": "ابدأ الامتحان",
   "continueAllDone": "أحسنت! أكملت جميع الدروس المتاحة، وستُضاف دروس جديدة قريباً.",
   "continueReview": "مراجعة قبل الامتحان الشامل",
+  "continueReviewBreak": "مراجعة بعد الغياب",
   "continueLesson": "الدرس {number}: {title}",
   "@continueLesson": {
     "placeholders": {
@@ -442,16 +443,6 @@
       }
     }
   },
-  "placementTestName": "اختبار تحديد المستوى",
-  "onboardingStartA0": "أبدأ من الصفر ({level})",
-  "@onboardingStartA0": {
-    "placeholders": {
-      "level": {
-        "type": "String",
-        "example": "A0"
-      }
-    }
-  },
   "onboardingWelcomeTitle": "أهلاً بك في Deutsch Master!",
   "onboardingWelcomeBody": "تتعلّم الألمانية هنا خطوة بخطوة، من الصفر حتى {level}: دروس قصيرة، ومفردات بالصوت، ونصوص للقراءة، وامتحانات.",
   "@onboardingWelcomeBody": {
@@ -479,18 +470,6 @@
   "onboardingScheduleNote": "اختر أيام الدراسة ووقتها. نذكّرك في هذه الأيام وهذا الوقت.",
   "onboardingPickDay": "اختر يوماً واحداً على الأقل.",
   "onboardingStudyTime": "وقت الدراسة",
-  "onboardingStartQuestion": "من أين تبدأ؟",
-  "onboardingStartBody": "إذا كنت تعرف شيئاً من الألمانية، فاختبار تحديد المستوى ({questions}، نحو {minutes}) يقترح عليك المستوى المناسب. وإذا كنت مبتدئاً، فابدأ من الصفر.",
-  "@onboardingStartBody": {
-    "placeholders": {
-      "questions": {
-        "type": "String"
-      },
-      "minutes": {
-        "type": "String"
-      }
-    }
-  },
   "onboardingStartNote": "يمكنك تغيير أهدافك ووقتك لاحقاً من «حسابي».",
   "skillGrammar": "القواعد",
   "skillVocabulary": "المفردات",
@@ -1305,6 +1284,8 @@
   },
   "devCompleteSubtitle": "يظهر في نسخة debug فقط، ويُحفظ كتقدّم عادي.",
   "devComplete": "إكمال",
+  "devComebackTitle": "تجربة اختبار العودة",
+  "devComebackSubtitle": "كأنّك غبت 7 أيام أو 30 يوماً. لا يُحفظ شيء.",
   "weekOf": "الأسبوع {week} من {total}",
   "@weekOf": {
     "placeholders": {
@@ -1549,7 +1530,6 @@
   "readingSkipNote": "إذا تجاوزت هذه الخطوة، يُحسب النص بنتيجة أسئلة الفهم.",
   "readingAloudTitle": "اقرأ بصوتك",
   "stop": "توقّف",
-  "readingRedoSentence": "أعد قراءة الجملة",
   "readingStart": "ابدأ القراءة",
   "finish": "إنهاء",
   "readingAgain": "أعد القراءة",
@@ -1576,6 +1556,7 @@
       }
     }
   },
+  "readingSentenceWrong": "لم تقرأ الجملة قراءة صحيحة. حاول مرّة أخرى.",
   "readingPaused": "توقّف التسجيل قبل نهاية النص. تابع القراءة من كلمة {word}.",
   "@readingPaused": {
     "description": "{word} بخطّ عريض.",
@@ -2008,14 +1989,6 @@
   "placementTitle": "اختبار تحديد المستوى",
   "placementStart": "ابدأ الاختبار",
   "placementRetake": "أعد الاختبار",
-  "placementSkip": "أتخطّى الاختبار وأبدأ من {level}",
-  "@placementSkip": {
-    "placeholders": {
-      "level": {
-        "type": "String"
-      }
-    }
-  },
   "placementIntro": "هل تعرف شيئاً من الألمانية؟ أجب عن {questions} في القواعد والمفردات والقراءة والاستماع (نحو 20 دقيقة).",
   "@placementIntro": {
     "placeholders": {
@@ -2040,7 +2013,91 @@
       }
     }
   },
+  "placementBeginner": "أنا مبتدئ تماماً",
   "placementHonesty": "أجب وحدك ومن غير مساعدة، حتى يكون المستوى مناسباً لك.",
+  "comebackTitle": "أهلاً بعودتك!",
+  "comebackName": "اختبار العودة",
+  "comebackIntro": "مرّ {days} على آخر نشاط لك. قبل أن تتابع، أجب عن {questions} من الدروس التي أكملتها في المستوى {level}، لنرى ما تتذكّره.",
+  "@comebackIntro": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "questions": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "comebackRule": "إذا حصلت على {percent}% أو أكثر، تتابع من حيث توقّفت. وإذا كانت نتيجتك أقلّ، تراجع آخر الدروس الضعيفة أولاً.",
+  "@comebackRule": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "comebackRuleLower": "وإذا كانت أقلّ من {percent}%، ترجع إلى المستوى {level}.",
+  "@comebackRuleLower": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "comebackSafe": "دروسك المكتملة ونقاطك تبقى محفوظة مهما كانت النتيجة.",
+  "comebackPassed": "أحسنت! نتيجتك {percent}%. تابع من حيث توقّفت.",
+  "@comebackPassed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "comebackReview": "نتيجتك {percent}%. راجع هذه الدروس أولاً، ثم تابع:",
+  "@comebackReview": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "comebackLowered": "نتيجتك {percent}%. ترجع الآن إلى المستوى {level} لتثبّت الأساس.",
+  "@comebackLowered": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "comebackReopenReview": "يُفتح المستوى {level} من جديد بعد مراجعة هذه الدروس:",
+  "@comebackReopenReview": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "comebackReopenExams": "يُفتح المستوى {next} من جديد عندما تنجح في امتحانات المستوى {level}، أو إذا وضعك فيه اختبار تحديد المستوى.",
+  "@comebackReopenExams": {
+    "placeholders": {
+      "next": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "comebackPreview": "تجربة فقط: النتيجة لا تُحفظ.",
   "placementQuestionHeader": "السؤال {number} من {total} · {skill}",
   "@placementQuestionHeader": {
     "placeholders": {

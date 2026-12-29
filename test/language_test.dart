@@ -94,7 +94,7 @@ void main() {
       final progress = await pumpApp(tester, const {}, false);
       expect(find.byKey(const ValueKey('onboarding-language')), findsOneWidget);
       expect(find.text('بأيّ لغة تريد الشرح؟'), findsOneWidget);
-      expect(find.textContaining('الخطوة 1 من 6'), findsOneWidget);
+      expect(find.textContaining('الخطوة 1 من 5'), findsOneWidget);
       expect(find.text('العربية'), findsOneWidget);
       expect(find.text('Français'), findsOneWidget);
       expect(find.text('Bientôt disponible'), findsOneWidget);

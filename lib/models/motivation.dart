@@ -475,11 +475,15 @@ class WeeklyReport {
   final int activeDays;
   final Map<Skill, Tally> skills;
 
-  /// أضعف مهارة (أقل نسبة، من 5 إجابات على الأقل)، ولا null.
+  /// مهارة من هالنسبة لفوق موش ضعيفة.
+  static const strongSkillPercent = 80;
+
+  /// أضعف مهارة (أقل نسبة، من 5 إجابات على الأقل)، ولا null كان المهارات
+  /// الكل من [strongSkillPercent] لفوق.
   Skill? get weakestSkill {
     Skill? weakest;
     for (final e in skills.entries) {
-      if (e.value.total < 5) continue;
+      if (e.value.total < 5 || e.value.percent >= strongSkillPercent) continue;
       if (weakest == null || e.value.percent < skills[weakest]!.percent) {
         weakest = e.key;
       }

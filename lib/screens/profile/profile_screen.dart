@@ -1,9 +1,11 @@
+import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../widgets/tab_page.dart';
 import '../account/account_tile.dart';
 import '../ai/ai_tiles.dart';
+import '../comeback/comeback_dev_card.dart';
 import '../onboarding/study_plan_tile.dart';
 import '../placement/placement_cards.dart';
 import '../subscription/paywall_screen.dart';
@@ -36,6 +38,7 @@ class ProfileScreen extends StatelessWidget {
         PlacementTile(),
         SizedBox(height: 12),
         AboutTile(),
+        if (kDebugMode) ...[SizedBox(height: 12), ComebackDevCard()],
       ],
     );
   }

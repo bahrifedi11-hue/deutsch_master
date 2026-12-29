@@ -1,9 +1,16 @@
+import 'dart:math';
+
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/exam.dart';
+import 'package:deutsch_master/models/placement.dart';
 import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/models/study_plan.dart';
+import 'package:deutsch_master/screens/exams/exam_screen.dart';
+import 'package:deutsch_master/screens/placement/placement_screen.dart';
 import 'package:deutsch_master/services/reminders.dart';
+import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
+import 'package:deutsch_master/widgets/app_nav_bar.dart';
 import 'package:deutsch_master/widgets/step_layout.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -72,7 +79,7 @@ void main() {
       final progress = await pumpApp(tester, const {}, false);
       expect(find.byKey(const ValueKey('onboarding-language')), findsOneWidget);
       await fillPlan(tester);
-      await tapKey(tester, 'onboarding-a0');
+      await tapKey(tester, 'placement-beginner');
 
       final plan = progress.studyPlan!;
       expect(plan.goal, StudyGoal.study);
@@ -107,7 +114,7 @@ void main() {
     ) async {
       final progress = await pumpApp(tester, const {}, false);
       await fillPlan(tester);
-      await tapKey(tester, 'onboarding-a0');
+      await tapKey(tester, 'placement-beginner');
       expect(progress.studentName, isNull);
 
       await tester.tap(find.text(arL10n.navProfile));
@@ -143,18 +150,50 @@ void main() {
       expect(find.byKey(const ValueKey('onboarding-schedule')), findsOneWidget);
       expect(find.textContaining('5 من'), findsOneWidget);
       await tapKey(tester, 'onboarding-next');
-      expect(find.byKey(const ValueKey('onboarding-start')), findsOneWidget);
-      await tapKey(tester, 'onboarding-a0');
+      expect(find.byKey(const ValueKey('placement-start')), findsOneWidget);
+      await tapKey(tester, 'placement-beginner');
       expect(reminders.permissionRequests, 0);
     });
 
-    testWidgets('البداية ← اختبار تحديد المستوى', (tester) async {
+    testWidgets('البداية ← اختبار تحديد المستوى إجباري حتى النتيجة', (
+      tester,
+    ) async {
+      PlacementScreen.createRandom = () => Random(5);
+      ExamScreen.createSpeaker = FakeSpeaker.new;
+      addTearDown(() {
+        PlacementScreen.createRandom = Random.new;
+        ExamScreen.createSpeaker = TtsSpeaker.new;
+      });
       final progress = await pumpApp(tester, const {}, false);
       await fillPlan(tester);
-      await tapKey(tester, 'onboarding-placement');
       expect(find.byKey(const ValueKey('placement-start')), findsOneWidget);
       expect(progress.onboardingDone, isTrue);
       expect(progress.placementSkipped, isFalse);
+      // ما فماش رجوع ولا تبويبات: الاختبار ولا «أنا مبتدئ تماماً».
+      expect(find.byType(AppNavBar), findsNothing);
+      expect(find.byType(BackButton), findsNothing);
+      expect(find.text('أنا مبتدئ تماماً'), findsOneWidget);
+
+      // سكّر التطبيق وعاود حلّو: مازال يلزمو.
+      final reloaded = await ProgressController.load(clock: testClock);
+      expect(reloaded.placementRequired, isTrue);
+
+      await tapKey(tester, 'placement-start');
+      for (var i = 0; i < placementQuestionCount; i++) {
+        await tapKey(tester, 'placement-o0');
+        await tapKey(tester, 'placement-next');
+      }
+      // النتيجة تتعرض قبل ما يدخل.
+      expect(find.byKey(const ValueKey('placement-level')), findsOneWidget);
+      expect(find.byType(AppNavBar), findsNothing);
+      await tapKey(tester, 'placement-done');
+      expect(find.byType(AppNavBar), findsOneWidget);
+      expect(progress.currentLevel.code, progress.placementResult!.levelCode);
+    });
+
+    test('طالب بدا يتعلّم قبل: الاختبار ما يوقّفوش', () async {
+      final c = await makeController(undecidedPlacement);
+      expect(c.placementRequired, isFalse);
     });
 
     testWidgets('التعديل من «حسابي»', (tester) async {

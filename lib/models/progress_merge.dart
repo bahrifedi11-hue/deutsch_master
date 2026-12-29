@@ -192,9 +192,10 @@ Json _mergeCore(Json base, Json local, Json remote) {
       remote['placement'],
       (l, r) => '${_map(r)['on']}'.compareTo('${_map(l)['on']}') > 0 ? r : l,
     ),
-    // A0 < A1 < … < C1.
+    // ينجم يهبط بعد غياب طويل: اللي تبدّل من آخر مزامنة، وإلا الأعلى
+    // (A0 < A1 < … < C1).
     'placementLevel': _mergeValue(
-      null,
+      base['placementLevel'],
       local['placementLevel'],
       remote['placementLevel'],
       _later,
@@ -203,6 +204,12 @@ Json _mergeCore(Json base, Json local, Json remote) {
         local['placementSkipped'] == true || remote['placementSkipped'] == true
         ? true
         : null,
+    'comeback': _mergeValue(
+      base['comeback'],
+      local['comeback'],
+      remote['comeback'],
+      _laterComeback,
+    ),
     // اختيار على الهاتف هذا ما تزامنش بعد هو الأحدث.
     'plan': _mergeValue(base['plan'], local['plan'], remote['plan'], _mine),
     'language': _mergeValue(
@@ -247,6 +254,16 @@ Object? _furtherTrack(Object? local, Object? remote) {
 Object? _moreFailures(Object? local, Object? remote) {
   num failures(Object? a) => _map(a)['failures'] as num? ?? 0;
   return failures(remote) > failures(local) ? remote : local;
+}
+
+/// آخر امتحان رجوع؛ في نفس اليوم، اللي كمّل المراجعة.
+Object? _laterComeback(Object? local, Object? remote) {
+  final (l, r) = (_map(local), _map(remote));
+  final byDay = '${r['on']}'.compareTo('${l['on']}');
+  if (byDay != 0) return byDay > 0 ? remote : local;
+  return _strings(r['review']).length < _strings(l['review']).length
+      ? remote
+      : local;
 }
 
 // ── التحفيز ─────────────────────────────────────────────────────────────

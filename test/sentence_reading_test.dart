@@ -388,4 +388,27 @@ void main() {
       expect(r.result.percent, 100);
     });
   });
+
+  test('جملة غالطة بالكامل: ما تنجحش وتتعاود، موش سكات', () {
+    final r = SentenceReading('Das Haus ist groß. Wir wohnen hier.')
+      ..hear('Banane Auto Fenster')
+      ..endSession();
+    expect(r.failure?.sentence, 0);
+    expect(r.failure?.percent, 0);
+    expect(r.needsNewSession, isFalse);
+
+    // يعاودها صحيحة: تتعدّى.
+    r
+      ..hear('Das Haus ist groß')
+      ..endSession();
+    expect(r.failure, isNull);
+    expect(r.current, 1);
+
+    // كلمة وحدة ما تفهمتش ينجم يكون ضجيج.
+    r
+      ..hear('Banane')
+      ..endSession();
+    expect(r.failure, isNull);
+    expect(r.current, 1);
+  });
 }

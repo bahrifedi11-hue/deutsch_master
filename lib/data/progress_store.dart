@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/challenge.dart';
+import '../models/comeback.dart';
 import '../models/exam.dart';
 import '../models/motivation.dart';
 import '../models/placement.dart';
@@ -43,6 +44,7 @@ class ProgressStore {
   static const _mistakesKey = 'mistakes';
   static const _languageKey = 'settings.explanationLanguage';
   static const _studentNameKey = 'profile.name';
+  static const _comebackKey = 'progress.comeback';
   static const _accountOfferKey = 'account.offer_dismissed';
   static const _reminderSettingsKey = 'reminders.settings';
   static const _reminderOfferKey = 'reminders.offer_dismissed';
@@ -354,6 +356,14 @@ class ProgressStore {
   Future<void> saveLanguage(String code) =>
       _saved(_prefs.setString(_languageKey, code));
 
+  // ── الرجوع بعد غياب ───────────────────────────────────────────────────
+
+  ComebackState? loadComeback() =>
+      ComebackState.tryParse(_readJson(_comebackKey));
+
+  Future<void> saveComeback(ComebackState state) =>
+      _writeJson(_comebackKey, state.toJson());
+
   // ── الاسم (على الهاتف هذا برك، ما يتزامنش) ───────────────────────────
 
   String? loadStudentName() => _prefs.getString(_studentNameKey);
@@ -437,6 +447,7 @@ class ProgressStore {
     'listeningDone': _listeningDoneKey,
     'placement': _placementResultKey,
     'plan': _studyPlanKey,
+    'comeback': _comebackKey,
   };
 
   /// كل المحفوظ في [part]، كـ JSON بلا القيم الفارغة.

@@ -3,7 +3,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../models/app_language.dart';
 import '../../models/exam.dart';
-import '../../models/placement.dart' show placementQuestionCount;
 import '../../models/study_plan.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
@@ -13,12 +12,11 @@ import '../../widgets/german_text.dart';
 import '../../widgets/language_options.dart';
 import '../../widgets/step_layout.dart';
 import '../profile/name_tile.dart';
-import '../placement/placement_screen.dart';
 
-enum _Page { language, welcome, goal, minutes, schedule, start }
+enum _Page { language, welcome, goal, minutes, schedule }
 
-/// البداية: لغة الشرح، ترحيب، الهدف، الوقت اليومي، أيام الدراسة ووقتها، ومن بعد
-/// اختبار تحديد المستوى ولا البداية من A0. في التعديل (من «حسابي») تتعرض
+/// البداية: لغة الشرح، ترحيب، الهدف، الوقت اليومي، أيام الدراسة ووقتها. ومن
+/// بعد اختبار تحديد المستوى (`_Home` في `app.dart`). في التعديل (من «حسابي») تتعرض
 /// الاختيارات برك.
 class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({
@@ -100,7 +98,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   _Page get _page => _pages[_index];
 
   bool get _valid => switch (_page) {
-    _Page.language || _Page.welcome || _Page.start => true,
+    _Page.language || _Page.welcome => true,
     _Page.goal =>
       _goal != null &&
           (_goal != StudyGoal.study || _country != null) &&
@@ -133,20 +131,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       setState(() => _index++);
       return;
     }
-    // آخر صفحة في التعديل: نحفظو ونرجعو.
+    // آخر صفحة: في البداية الحفظ وحدو يبدّل الشاشة، وفي التعديل نرجعو.
     final navigator = Navigator.of(context);
-    await ProgressScope.of(context).saveStudyPlan(_plan);
-    navigator.pop();
-  }
-
-  /// آخر خطوة في البداية: الاختبار ولا A0.
-  Future<void> _finish({required bool placement}) async {
-    final progress = ProgressScope.of(context);
-    final navigator = Navigator.of(context);
-    if (!placement) await progress.skipPlacement();
-    // الحفظ يبدّل الصفحة الرئيسية للتطبيق (البداية ← التبويبات).
     await progress.saveStudyPlan(_plan);
-    if (placement) await navigator.push(PlacementScreen.route());
+    if (widget.editing) navigator.pop();
   }
 
   @override
@@ -176,43 +164,19 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         header: widget.editing
             ? l10n.stepOf(_index + 1, _pages.length)
             : l10n.onboardingStep(_index + 1, _pages.length),
-        bottom: _page == _Page.start
-            ? Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  StepButton(
-                    key: const ValueKey('onboarding-placement'),
-                    label: l10n.placementTestName,
-                    onPressed: () => _finish(placement: true),
-                  ),
-                  const SizedBox(height: 8),
-                  OutlinedButton(
-                    key: const ValueKey('onboarding-a0'),
-                    onPressed: () => _finish(placement: false),
-                    style: OutlinedButton.styleFrom(
-                      minimumSize: const Size.fromHeight(48),
-                    ),
-                    child: Text(
-                      l10n.onboardingStartA0(GermanText.isolate('A0')),
-                    ),
-                  ),
-                ],
-              )
-            : StepButton(
-                key: const ValueKey('onboarding-next'),
-                label: widget.editing && _index == _pages.length - 1
-                    ? l10n.save
-                    : l10n.next,
-                onPressed: _valid ? _next : null,
-              ),
+        bottom: StepButton(
+          key: const ValueKey('onboarding-next'),
+          label: widget.editing && _index == _pages.length - 1
+              ? l10n.save
+              : l10n.next,
+          onPressed: _valid ? _next : null,
+        ),
         child: switch (_page) {
           _Page.language => _languagePage(context),
           _Page.welcome => _welcome(context),
           _Page.goal => _goalPage(context),
           _Page.minutes => _minutesPage(context),
           _Page.schedule => _schedulePage(context),
-          _Page.start => _startPage(context),
         },
       ),
     );
@@ -402,27 +366,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             },
           ),
         ),
-      ],
-    );
-  }
-
-  Widget _startPage(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
-    final l10n = context.l10n;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Text(l10n.onboardingStartQuestion, style: textTheme.titleLarge),
-        const SizedBox(height: 12),
-        Text(
-          l10n.onboardingStartBody(
-            l10n.countQuestions(placementQuestionCount),
-            l10n.countMinutes(20),
-          ),
-          style: textTheme.bodyLarge,
-        ),
-        const SizedBox(height: 12),
-        Text(l10n.onboardingStartNote, style: textTheme.bodySmall),
+        if (!widget.editing) ...[
+          const SizedBox(height: 12),
+          Text(l10n.onboardingStartNote, style: textTheme.bodySmall),
+        ],
       ],
     );
   }

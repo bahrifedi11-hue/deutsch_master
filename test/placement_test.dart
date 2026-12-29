@@ -239,7 +239,7 @@ void main() {
     });
 
     test('التخطّي: يبدا من A0', () async {
-      final progress = await makeController();
+      final progress = await makeController(undecidedPlacement);
       expect(progress.placementDecided, isFalse);
       await progress.skipPlacement();
       expect(progress.placementDecided, isTrue);
@@ -258,7 +258,7 @@ void main() {
     });
 
     testWidgets('العرض في الرئيسية ← 40 سؤال ← «مستواك …»', (tester) async {
-      final progress = await pumpApp(tester);
+      final progress = await pumpApp(tester, undecidedPlacement);
       expect(find.byKey(const ValueKey('placement-offer')), findsOneWidget);
       await tapVisible(
         tester,
@@ -285,7 +285,7 @@ void main() {
     });
 
     testWidgets('التخطّي من الرئيسية', (tester) async {
-      final progress = await pumpApp(tester);
+      final progress = await pumpApp(tester, undecidedPlacement);
       await tapVisible(
         tester,
         find.byKey(const ValueKey('placement-offer-skip')),

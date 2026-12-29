@@ -11,8 +11,14 @@ import 'dart:ui' as ui;
 
 import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/models/app_language.dart';
+import 'package:deutsch_master/models/comeback.dart';
 import 'package:deutsch_master/screens/account/account_screen.dart';
+import 'package:deutsch_master/screens/comeback/comeback_screen.dart';
+import 'package:deutsch_master/screens/exams/exam_screen.dart';
+import 'package:deutsch_master/screens/lesson/exercise_view.dart';
 import 'package:deutsch_master/screens/onboarding/onboarding_screen.dart';
+import 'package:deutsch_master/screens/placement/placement_screen.dart';
+import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:deutsch_master/widgets/app_nav_bar.dart';
 import 'package:flutter/rendering.dart';
@@ -152,12 +158,38 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      for (var i = 0; i < 6; i++) {
+      for (var i = 0; i < 5; i++) {
         await shoot(tester, 'start$i-$code');
-        if (i == 5) break;
+        if (i == 4) break;
         await tester.tap(find.byKey(const ValueKey('onboarding-next')));
         await tester.pumpAndSettle();
       }
+    });
+  }
+
+  for (final language in AppLanguage.values) {
+    _shot('gates-${language.code}', (tester) async {
+      ExamScreen.createSpeaker = FakeSpeaker.new;
+      addTearDown(() => ExamScreen.createSpeaker = TtsSpeaker.new);
+      final code = language.code;
+      await _open(tester, language: language);
+      final context = tester.element(find.byType(AppNavBar));
+      unawaited(PlacementScreen.open(context));
+      await tester.pumpAndSettle();
+      await shoot(tester, 'placement-$code');
+      Navigator.of(context).pop();
+      await tester.pumpAndSettle();
+      unawaited(ComebackScreen.openPreview(context, 30));
+      await tester.pumpAndSettle();
+      await shoot(tester, 'comeback0-$code');
+      await tester.tap(find.byKey(const ValueKey('comeback-start')));
+      await tester.pumpAndSettle();
+      for (var i = 0; i < comebackQuestionCount; i++) {
+        // 5 من 12: مراجعة، موش نزول.
+        tester.widget<ExerciseView>(find.byType(ExerciseView)).onDone(i < 5);
+        await tester.pumpAndSettle();
+      }
+      await shoot(tester, 'comeback1-$code');
     });
   }
 

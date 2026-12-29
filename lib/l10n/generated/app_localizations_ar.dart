@@ -482,6 +482,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get continueReview => 'مراجعة قبل الامتحان الشامل';
 
   @override
+  String get continueReviewBreak => 'مراجعة بعد الغياب';
+
+  @override
   String continueLesson(int number, String title) {
     return 'الدرس $number: $title';
   }
@@ -650,14 +653,6 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get placementTestName => 'اختبار تحديد المستوى';
-
-  @override
-  String onboardingStartA0(String level) {
-    return 'أبدأ من الصفر ($level)';
-  }
-
-  @override
   String get onboardingWelcomeTitle => 'أهلاً بك في Deutsch Master!';
 
   @override
@@ -716,14 +711,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get onboardingStudyTime => 'وقت الدراسة';
-
-  @override
-  String get onboardingStartQuestion => 'من أين تبدأ؟';
-
-  @override
-  String onboardingStartBody(String questions, String minutes) {
-    return 'إذا كنت تعرف شيئاً من الألمانية، فاختبار تحديد المستوى ($questions، نحو $minutes) يقترح عليك المستوى المناسب. وإذا كنت مبتدئاً، فابدأ من الصفر.';
-  }
 
   @override
   String get onboardingStartNote =>
@@ -1524,6 +1511,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get devComplete => 'إكمال';
 
   @override
+  String get devComebackTitle => 'تجربة اختبار العودة';
+
+  @override
+  String get devComebackSubtitle =>
+      'كأنّك غبت 7 أيام أو 30 يوماً. لا يُحفظ شيء.';
+
+  @override
   String weekOf(int week, int total) {
     return 'الأسبوع $week من $total';
   }
@@ -1718,9 +1712,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get stop => 'توقّف';
 
   @override
-  String get readingRedoSentence => 'أعد قراءة الجملة';
-
-  @override
   String get readingStart => 'ابدأ القراءة';
 
   @override
@@ -1738,6 +1729,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String readingSentenceFailed(int number, int percent, int needed) {
     return 'لم تنجح الجملة $number: قرأت $percent% من كلماتها قراءة صحيحة، وتحتاج إلى $needed%. أعد قراءتها من أوّلها، أو تخطَّها فتُحسب خاطئة.';
   }
+
+  @override
+  String get readingSentenceWrong =>
+      'لم تقرأ الجملة قراءة صحيحة. حاول مرّة أخرى.';
 
   @override
   String readingPaused(String word) {
@@ -2161,11 +2156,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get placementRetake => 'أعد الاختبار';
 
   @override
-  String placementSkip(String level) {
-    return 'أتخطّى الاختبار وأبدأ من $level';
-  }
-
-  @override
   String placementIntro(String questions) {
     return 'هل تعرف شيئاً من الألمانية؟ أجب عن $questions في القواعد والمفردات والقراءة والاستماع (نحو 20 دقيقة).';
   }
@@ -2181,8 +2171,64 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get placementBeginner => 'أنا مبتدئ تماماً';
+
+  @override
   String get placementHonesty =>
       'أجب وحدك ومن غير مساعدة، حتى يكون المستوى مناسباً لك.';
+
+  @override
+  String get comebackTitle => 'أهلاً بعودتك!';
+
+  @override
+  String get comebackName => 'اختبار العودة';
+
+  @override
+  String comebackIntro(String days, String questions, String level) {
+    return 'مرّ $days على آخر نشاط لك. قبل أن تتابع، أجب عن $questions من الدروس التي أكملتها في المستوى $level، لنرى ما تتذكّره.';
+  }
+
+  @override
+  String comebackRule(int percent) {
+    return 'إذا حصلت على $percent% أو أكثر، تتابع من حيث توقّفت. وإذا كانت نتيجتك أقلّ، تراجع آخر الدروس الضعيفة أولاً.';
+  }
+
+  @override
+  String comebackRuleLower(int percent, String level) {
+    return 'وإذا كانت أقلّ من $percent%، ترجع إلى المستوى $level.';
+  }
+
+  @override
+  String get comebackSafe =>
+      'دروسك المكتملة ونقاطك تبقى محفوظة مهما كانت النتيجة.';
+
+  @override
+  String comebackPassed(int percent) {
+    return 'أحسنت! نتيجتك $percent%. تابع من حيث توقّفت.';
+  }
+
+  @override
+  String comebackReview(int percent) {
+    return 'نتيجتك $percent%. راجع هذه الدروس أولاً، ثم تابع:';
+  }
+
+  @override
+  String comebackLowered(int percent, String level) {
+    return 'نتيجتك $percent%. ترجع الآن إلى المستوى $level لتثبّت الأساس.';
+  }
+
+  @override
+  String comebackReopenReview(String level) {
+    return 'يُفتح المستوى $level من جديد بعد مراجعة هذه الدروس:';
+  }
+
+  @override
+  String comebackReopenExams(String next, String level) {
+    return 'يُفتح المستوى $next من جديد عندما تنجح في امتحانات المستوى $level، أو إذا وضعك فيه اختبار تحديد المستوى.';
+  }
+
+  @override
+  String get comebackPreview => 'تجربة فقط: النتيجة لا تُحفظ.';
 
   @override
   String placementQuestionHeader(int number, int total, String skill) {

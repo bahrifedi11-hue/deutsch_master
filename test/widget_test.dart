@@ -12,7 +12,7 @@ void main() {
   testWidgets('الواجهة RTL وفيها الشريط السفلي والصفحة الرئيسية', (
     tester,
   ) async {
-    await pumpApp(tester);
+    await pumpApp(tester, undecidedPlacement);
 
     final direction = Directionality.of(
       tester.element(find.byType(Scaffold).first),
@@ -23,7 +23,7 @@ void main() {
       expect(find.text(label), findsOneWidget);
     }
     expect(find.text('تابع من حيث توقّفت'), findsOneWidget);
-    // طالب جديد: يتعرض عليه اختبار تحديد المستوى، وA0 على 0% والبقية
+    // ما قرّرش بعد: يتعرض عليه اختبار تحديد المستوى، وA0 على 0% والبقية
     // مقفولين.
     expect(find.byKey(const ValueKey('placement-offer')), findsOneWidget);
     await scrollTo(tester, find.text('0%'));

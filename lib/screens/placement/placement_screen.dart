@@ -17,7 +17,12 @@ import '../subscription/plus_gate.dart';
 
 /// اختبار تحديد المستوى: مقدّمة، 40 سؤال يتكيّفو، ومن بعد «مستواك …».
 class PlacementScreen extends StatefulWidget {
-  const PlacementScreen({super.key});
+  const PlacementScreen({super.key, this.onStarted, this.onDone});
+
+  /// في البداية (إجباري، بلاصة التبويبات): كي يبدا الأسئلة، وكي يكمّل ولا
+  /// يختار «أنا مبتدئ تماماً». null = شاشة عادية، تتسكّر وحدها.
+  final VoidCallback? onStarted;
+  final VoidCallback? onDone;
 
   /// في التستات يتعوّض بـ Random ثابت.
   static Random Function() createRandom = Random.new;
@@ -69,13 +74,19 @@ class _PlacementScreenState extends State<PlacementScreen> {
         random: PlacementScreen.createRandom(),
       );
     });
+    widget.onStarted?.call();
   }
 
   Future<void> _skip() async {
     final progress = ProgressScope.of(context);
     final navigator = Navigator.of(context);
     await progress.skipPlacement();
-    navigator.pop();
+    _close(navigator);
+  }
+
+  void _close(NavigatorState navigator) {
+    final onDone = widget.onDone;
+    onDone == null ? navigator.pop() : onDone();
   }
 
   Future<void> _next() async {
@@ -160,10 +171,10 @@ class _PlacementScreenState extends State<PlacementScreen> {
           ),
           if (!progress.placementDecided) ...[
             const SizedBox(height: 8),
-            TextButton(
-              key: const ValueKey('placement-skip'),
+            OutlinedButton(
+              key: const ValueKey('placement-beginner'),
               onPressed: _skip,
-              child: Text(l10n.placementSkip(GermanText.isolate('A0'))),
+              child: Text(l10n.placementBeginner, textAlign: TextAlign.center),
             ),
           ],
         ],
@@ -289,7 +300,8 @@ class _PlacementScreenState extends State<PlacementScreen> {
         label: l10n.placementStartLearning,
         // الاختبار مجاني؛ المستوى اللي طلعلو (من A1) بالاشتراك.
         onPressed: () {
-          final navigator = Navigator.of(context)..pop();
+          final navigator = Navigator.of(context);
+          _close(navigator);
           ensurePlus(navigator.context, result.levelCode);
         },
       ),
