@@ -524,6 +524,24 @@ class AppLocalizationsEn extends AppLocalizations {
       'Answer a few questions so that we can prepare your plan.';
 
   @override
+  String get nameLabel => 'Your name (optional)';
+
+  @override
+  String get nameNote => 'Only used to greet you. It stays on this phone.';
+
+  @override
+  String get nameTitle => 'My name';
+
+  @override
+  String get nameEmpty => 'You have not written a name.';
+
+  @override
+  String get accountOr => 'or';
+
+  @override
+  String get nameEdit => 'Edit name';
+
+  @override
   String get onboardingGoalQuestion => 'Why are you learning German?';
 
   @override

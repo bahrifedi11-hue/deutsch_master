@@ -7,10 +7,12 @@ import '../../models/placement.dart' show placementQuestionCount;
 import '../../models/study_plan.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/language_options.dart';
 import '../../widgets/step_layout.dart';
+import '../profile/name_tile.dart';
 import '../placement/placement_screen.dart';
 
 enum _Page { language, welcome, goal, minutes, schedule, start }
@@ -58,6 +60,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Set<int> _days = {1, 2, 3, 4, 5};
   TimeOfDay _time = const TimeOfDay(hour: 18, minute: 0);
   bool _loaded = false;
+  final _name = TextEditingController();
+
+  @override
+  void dispose() {
+    _name.dispose();
+    super.dispose();
+  }
 
   @override
   void didChangeDependencies() {
@@ -65,6 +74,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     if (_loaded) return;
     _loaded = true;
     final progress = ProgressScope.of(context);
+    _name.text = progress.studentName ?? '';
     // الاختيار الأوّل من لغات الهاتف (كان فيهم لغة متاحة).
     if (!widget.editing && !progress.languageChosen) {
       final device = AppLanguage.fromDevice(
@@ -116,6 +126,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       await progress.setLanguage(progress.language);
       if (!mounted) return;
     }
+    // الاسم اختياري: خانة فارغة ما تحفظ شي.
+    if (_page == _Page.welcome) await progress.setStudentName(_name.text);
+    if (!mounted) return;
     if (_index < _pages.length - 1) {
       setState(() => _index++);
       return;
@@ -151,6 +164,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         title: Text(widget.editing ? l10n.planTitle : l10n.onboardingTitle),
         leading: widget.editing && _index == 0 ? null : back,
         automaticallyImplyLeading: widget.editing && _index == 0,
+        bottom: _pages.length == 1
+            ? null
+            : PreferredSize(
+                preferredSize: const Size.fromHeight(14),
+                child: _StepBar(step: _index + 1, total: _pages.length),
+              ),
       ),
       body: StepLayout(
         key: ValueKey('onboarding-${_page.name}'),
@@ -220,8 +239,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        const SizedBox(height: 16),
-        const Center(child: BrandLogo(size: 30)),
+        const _WelcomePanel(),
         const SizedBox(height: 24),
         Text(
           l10n.onboardingWelcomeTitle,
@@ -240,6 +258,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           textAlign: TextAlign.center,
           style: textTheme.bodyMedium,
         ),
+        const SizedBox(height: 20),
+        StudentNameField(controller: _name),
       ],
     );
   }
@@ -408,6 +428,59 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   }
 }
 
+/// خطوات البداية: خانة لكل خطوة، والكاملين بالأحمر.
+class _StepBar extends StatelessWidget {
+  const _StepBar({required this.step, required this.total});
+
+  final int step;
+  final int total;
+
+  @override
+  Widget build(BuildContext context) => ExcludeSemantics(
+    // الرقم مكتوب تحت («الخطوة 2 من 6»).
+    child: Padding(
+      padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
+      child: Row(
+        children: [
+          for (var i = 0; i < total; i++)
+            Expanded(
+              child: AnimatedContainer(
+                duration: AppMotion.of(context, AppMotion.normal),
+                height: 6,
+                margin: const EdgeInsets.symmetric(horizontal: 3),
+                decoration: BoxDecoration(
+                  color: i < step ? AppColors.red : AppColors.neutralGray,
+                  borderRadius: BorderRadius.circular(AppRadius.pill),
+                ),
+              ),
+            ),
+        ],
+      ),
+    ),
+  );
+}
+
+/// بطاقة الترحيب السوداء: اللوغو والاسم و«Lerne Deutsch».
+class _WelcomePanel extends StatelessWidget {
+  const _WelcomePanel();
+
+  @override
+  Widget build(BuildContext context) => BrandPanel(
+    borderRadius: BorderRadius.circular(AppRadius.hero),
+    waveHeight: 60,
+    padding: const EdgeInsets.fromLTRB(20, 24, 20, 52),
+    child: const Column(
+      children: [
+        BrandMark(width: 168),
+        SizedBox(height: 16),
+        BrandLogo.name(size: 30),
+        SizedBox(height: 6),
+        BrandSlogan(size: 16),
+      ],
+    ),
+  );
+}
+
 class _ChoiceTile extends StatelessWidget {
   const _ChoiceTile({
     super.key,
@@ -433,12 +506,24 @@ class _ChoiceTile extends StatelessWidget {
           color: selected ? AppColors.primary : AppColors.divider,
           width: selected ? 2 : 1,
         ),
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: AppRadius.tileAll,
       ),
       clipBehavior: Clip.antiAlias,
       child: ListTile(
-        leading: Icon(icon, color: AppColors.primary),
-        title: Text(label),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
+        leading: Container(
+          width: 42,
+          height: 42,
+          decoration: BoxDecoration(
+            color: selected ? AppColors.primary : AppColors.primarySoft,
+            borderRadius: BorderRadius.circular(12),
+          ),
+          child: Icon(
+            icon,
+            color: selected ? AppColors.onPrimary : AppColors.primary,
+          ),
+        ),
+        title: Text(label, style: const TextStyle(fontWeight: FontWeight.w700)),
         subtitle: subtitle == null ? null : Text(subtitle!),
         trailing: selected
             ? const Icon(Icons.check_circle, color: AppColors.primary)

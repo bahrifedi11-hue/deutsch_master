@@ -4,11 +4,15 @@
 //   flutter test tool/design_preview_test.dart --plain-name home
 //
 // يكتب: build/preview/*.png (ما يدخلش لـ git).
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
 
+import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/models/app_language.dart';
+import 'package:deutsch_master/screens/account/account_screen.dart';
+import 'package:deutsch_master/screens/onboarding/onboarding_screen.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:deutsch_master/widgets/app_nav_bar.dart';
 import 'package:flutter/rendering.dart';
@@ -132,5 +136,49 @@ void main() {
         await shoot(tester, 'tab$i-$code-b');
       }
     });
+
+    _shot('start-$code', (tester) async {
+      final auth = FakeAuth();
+      await _open(tester, language: language, auth: auth);
+      final context = tester.element(find.byType(AppNavBar));
+      unawaited(AccountScreen.open(context));
+      await tester.pumpAndSettle();
+      await shoot(tester, 'account-$code');
+      Navigator.of(context).pop();
+      await tester.pumpAndSettle();
+      unawaited(
+        Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => const OnboardingScreen()),
+        ),
+      );
+      await tester.pumpAndSettle();
+      for (var i = 0; i < 6; i++) {
+        await shoot(tester, 'start$i-$code');
+        if (i == 5) break;
+        await tester.tap(find.byKey(const ValueKey('onboarding-next')));
+        await tester.pumpAndSettle();
+      }
+    });
   }
+
+  _shot('splash', (tester) async {
+    final progress = await makeController();
+    tester.view
+      ..physicalSize = const Size(1080, 2400)
+      ..devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      DeutschMasterApp(progress: progress, showSplash: true),
+    );
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 500)),
+    );
+    await tester.pump();
+    await shoot(tester, 'splash0');
+    await tester.pump(const Duration(milliseconds: 600));
+    await shoot(tester, 'splash1');
+    await tester.pump(const Duration(milliseconds: 750));
+    await shoot(tester, 'splash2');
+    await tester.pumpAndSettle();
+  });
 }

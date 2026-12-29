@@ -1430,6 +1430,24 @@ class ProgressController extends ChangeNotifier {
     ]);
   }
 
+  // ── الاسم ─────────────────────────────────────────────────────────────
+
+  static const maxNameLength = 30;
+
+  /// الاسم اللي كتبو الطالب للتحيّة، ولا null. على الهاتف هذا برك: ما
+  /// يتزامنش وما يظهرش في الترتيب ولا المعارك.
+  String? get studentName => _store.loadStudentName();
+
+  /// اسم فارغ ينحّيه.
+  Future<void> setStudentName(String name) async {
+    final clean = name.trim().replaceAll(RegExp(r'\s+'), ' ');
+    final saved = _store.saveStudentName(
+      clean.isEmpty ? null : clean.characters.take(maxNameLength).string,
+    );
+    notifyListeners();
+    await saved;
+  }
+
   // ── لغة الشرح ─────────────────────────────────────────────────────────
 
   /// لغة الشرح (الواجهة). الطالب اللي ما اختارش بعد (ولا الطالب القديم)

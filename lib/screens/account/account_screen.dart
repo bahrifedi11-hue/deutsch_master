@@ -3,7 +3,10 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../services/auth_service.dart';
 import '../../state/account_controller.dart';
+import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/brand.dart';
 import '../../widgets/step_layout.dart';
 import 'sync_card.dart';
 
@@ -119,28 +122,37 @@ class _AccountScreenState extends State<AccountScreen> {
     return Scaffold(
       appBar: AppBar(title: Text(context.l10n.accountTitle)),
       body: SafeArea(
-        child: ListView(
-          padding: const EdgeInsets.all(16),
+        child: Column(
           children: [
-            if (account != null)
-              ...(user == null
-                  ? _signedOut(context, account)
-                  : _signedIn(context, account, user)),
-            if (_busy) ...[
-              const SizedBox(height: 16),
-              const Center(child: CircularProgressIndicator()),
-            ],
-            if (message != null) ...[
-              const SizedBox(height: 16),
-              Semantics(
-                liveRegion: true,
-                child: ResultBanner(
-                  good: message.good,
-                  text: message.text,
-                  textKey: const ValueKey('account-message'),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(16),
+                children: [
+                  if (account != null)
+                    ...(user == null
+                        ? _signedOut(context, account)
+                        : _signedIn(context, account, user)),
+                ],
+              ),
+            ),
+            // ثابتة تحت القائمة: الطالب يشوفها وين ما كان في الصفحة.
+            if (_busy)
+              const Padding(
+                padding: EdgeInsets.all(12),
+                child: Center(child: CircularProgressIndicator()),
+              ),
+            if (message != null)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+                child: Semantics(
+                  liveRegion: true,
+                  child: ResultBanner(
+                    good: message.good,
+                    text: message.text,
+                    textKey: const ValueKey('account-message'),
+                  ),
                 ),
               ),
-            ],
           ],
         ),
       ),
@@ -151,18 +163,16 @@ class _AccountScreenState extends State<AccountScreen> {
     final l10n = context.l10n;
     final textTheme = Theme.of(context).textTheme;
     return [
-      Text(l10n.accountOptional, style: textTheme.bodyMedium),
+      _AccountPanel(
+        title: _registering ? l10n.accountRegister : l10n.accountSignIn,
+        body: l10n.accountOptional,
+      ),
       const SizedBox(height: 16),
       AppCard(
         child: AutofillGroup(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(
-                _registering ? l10n.accountRegister : l10n.accountSignIn,
-                style: textTheme.titleLarge,
-              ),
-              const SizedBox(height: 12),
               TextField(
                 key: const ValueKey('account-email'),
                 controller: _email,
@@ -172,7 +182,10 @@ class _AccountScreenState extends State<AccountScreen> {
                 textInputAction: TextInputAction.next,
                 autocorrect: false,
                 autofillHints: const [AutofillHints.email],
-                decoration: InputDecoration(labelText: l10n.accountEmail),
+                decoration: InputDecoration(
+                  labelText: l10n.accountEmail,
+                  prefixIcon: const Icon(Icons.mail_outline),
+                ),
               ),
               const SizedBox(height: 12),
               _PasswordField(
@@ -195,29 +208,41 @@ class _AccountScreenState extends State<AccountScreen> {
                   onPressed: _busy ? null : () => _forgot(account),
                   child: Text(l10n.accountForgot),
                 ),
-              TextButton(
-                key: const ValueKey('account-switch'),
-                onPressed: _busy
-                    ? null
-                    : () => setState(() {
-                        _registering = !_registering;
-                        _message = null;
-                      }),
-                child: Text(
-                  _registering ? l10n.accountHaveOne : l10n.accountHaveNone,
-                  textAlign: TextAlign.center,
-                ),
+              const SizedBox(height: 4),
+              Row(
+                children: [
+                  const Expanded(child: Divider()),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 12),
+                    child: Text(l10n.accountOr, style: textTheme.bodySmall),
+                  ),
+                  const Expanded(child: Divider()),
+                ],
+              ),
+              const SizedBox(height: 12),
+              OutlinedButton.icon(
+                key: const ValueKey('account-google'),
+                onPressed: _busy ? null : () => _run(account.signInWithGoogle),
+                icon: const Icon(Icons.login),
+                label: Text(l10n.accountGoogle),
               ),
             ],
           ),
         ),
       ),
-      const SizedBox(height: 12),
-      OutlinedButton.icon(
-        key: const ValueKey('account-google'),
-        onPressed: _busy ? null : () => _run(account.signInWithGoogle),
-        icon: const Icon(Icons.login),
-        label: Text(l10n.accountGoogle),
+      const SizedBox(height: 4),
+      TextButton(
+        key: const ValueKey('account-switch'),
+        onPressed: _busy
+            ? null
+            : () => setState(() {
+                _registering = !_registering;
+                _message = null;
+              }),
+        child: Text(
+          _registering ? l10n.accountHaveOne : l10n.accountHaveNone,
+          textAlign: TextAlign.center,
+        ),
       ),
       const SizedBox(height: 12),
       Text(l10n.accountPrivacy, style: textTheme.bodySmall),
@@ -232,25 +257,7 @@ class _AccountScreenState extends State<AccountScreen> {
     final l10n = context.l10n;
     final textTheme = Theme.of(context).textTheme;
     return [
-      AppCard(
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            CardTitle(
-              icon: Icons.account_circle_outlined,
-              title: l10n.accountSignedInAs,
-            ),
-            const SizedBox(height: 10),
-            Text(
-              user.email,
-              key: const ValueKey('account-user-email'),
-              textDirection: TextDirection.ltr,
-              textAlign: TextAlign.start,
-              style: textTheme.bodyLarge,
-            ),
-          ],
-        ),
-      ),
+      _AccountPanel(title: l10n.accountSignedInAs, email: user.email),
       if (account.sync case final sync?) ...[
         const SizedBox(height: 12),
         SyncCard(sync: sync),
@@ -263,8 +270,23 @@ class _AccountScreenState extends State<AccountScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(l10n.accountVerifyNote, style: textTheme.bodyMedium),
-              const SizedBox(height: 8),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Icon(
+                    Icons.mark_email_unread_outlined,
+                    color: AppColors.reward,
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      l10n.accountVerifyNote,
+                      style: textTheme.bodyMedium,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 12),
               OutlinedButton(
                 key: const ValueKey('account-verified'),
                 onPressed: _busy ? null : () => _checkVerified(account),
@@ -302,6 +324,57 @@ class _AccountScreenState extends State<AccountScreen> {
         label: Text(l10n.accountDelete),
       ),
     ];
+  }
+}
+
+/// أعلى الشاشة: بطاقة سوداء بالشعار، والعنوان، والشرح ولا بريد الحساب.
+class _AccountPanel extends StatelessWidget {
+  const _AccountPanel({required this.title, this.body, this.email});
+
+  final String title;
+  final String? body;
+  final String? email;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return BrandPanel(
+      borderRadius: BorderRadius.circular(AppRadius.hero),
+      padding: const EdgeInsets.fromLTRB(20, 20, 20, 44),
+      child: Column(
+        children: [
+          const BrandMark(width: 88),
+          const SizedBox(height: 12),
+          Text(
+            title,
+            textAlign: TextAlign.center,
+            style: textTheme.headlineSmall?.copyWith(color: AppColors.onDark),
+          ),
+          if (body case final body?) ...[
+            const SizedBox(height: 6),
+            Text(
+              body,
+              textAlign: TextAlign.center,
+              style: textTheme.bodyMedium?.copyWith(
+                color: AppColors.onDarkMuted,
+              ),
+            ),
+          ],
+          if (email case final email?) ...[
+            const SizedBox(height: 6),
+            Text(
+              email,
+              key: const ValueKey('account-user-email'),
+              textDirection: TextDirection.ltr,
+              textAlign: TextAlign.center,
+              style: textTheme.bodyLarge?.copyWith(
+                color: AppColors.rewardOnDark,
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
   }
 }
 
@@ -414,6 +487,7 @@ class _PasswordFieldState extends State<_PasswordField> {
       onSubmitted: (_) => widget.onSubmitted(),
       decoration: InputDecoration(
         labelText: l10n.accountPassword,
+        prefixIcon: const Icon(Icons.lock_outline),
         helperText: widget.helper,
         helperMaxLines: 3,
         suffixIcon: IconButton(

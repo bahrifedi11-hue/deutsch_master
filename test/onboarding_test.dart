@@ -1,5 +1,6 @@
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/exam.dart';
+import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/models/study_plan.dart';
 import 'package:deutsch_master/services/reminders.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
@@ -85,6 +86,46 @@ void main() {
 
       final reloaded = await ProgressController.load(clock: testClock);
       expect(arL10n.planGoal(reloaded.studyPlan!), 'الدراسة في النمسا');
+    });
+
+    testWidgets('الاسم اختياري: يتحفظ على الهاتف وما يتزامنش', (tester) async {
+      final progress = await pumpApp(tester, const {}, false);
+      await tapKey(tester, 'onboarding-next'); // اللغة
+      final field = find.byKey(const ValueKey('student-name'));
+      await tester.ensureVisible(field);
+      await tester.enterText(field, '  Lina   B ');
+      await tester.pumpAndSettle();
+      await tapKey(tester, 'onboarding-next');
+      expect(progress.studentName, 'Lina B');
+      for (final part in SyncPart.values) {
+        expect('${progress.store.exportPart(part)}', isNot(contains('Lina')));
+      }
+    });
+
+    testWidgets('بلا اسم: البداية تكمّل عادي، والاسم يتزاد من «حسابي»', (
+      tester,
+    ) async {
+      final progress = await pumpApp(tester, const {}, false);
+      await fillPlan(tester);
+      await tapKey(tester, 'onboarding-a0');
+      expect(progress.studentName, isNull);
+
+      await tester.tap(find.text(arL10n.navProfile));
+      await tester.pumpAndSettle();
+      await scrollTo(tester, find.byKey(const ValueKey('name-tile')));
+      await tapKey(tester, 'name-tile');
+      await tester.enterText(
+        find.byKey(const ValueKey('student-name')),
+        'لينا',
+      );
+      await tapKey(tester, 'name-save');
+      expect(progress.studentName, 'لينا');
+      expect(find.text('لينا'), findsOneWidget);
+
+      await tapKey(tester, 'name-tile');
+      await tester.enterText(find.byKey(const ValueKey('student-name')), ' ');
+      await tapKey(tester, 'name-save');
+      expect(progress.studentName, isNull);
     });
 
     testWidgets('إذن الإشعارات ما يتطلبش في البداية (أوّل فتحة)', (

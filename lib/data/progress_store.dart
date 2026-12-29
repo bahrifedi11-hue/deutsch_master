@@ -42,6 +42,7 @@ class ProgressStore {
   static const _motivationKey = 'motivation';
   static const _mistakesKey = 'mistakes';
   static const _languageKey = 'settings.explanationLanguage';
+  static const _studentNameKey = 'profile.name';
   static const _accountOfferKey = 'account.offer_dismissed';
   static const _reminderSettingsKey = 'reminders.settings';
   static const _reminderOfferKey = 'reminders.offer_dismissed';
@@ -352,6 +353,14 @@ class ProgressStore {
 
   Future<void> saveLanguage(String code) =>
       _saved(_prefs.setString(_languageKey, code));
+
+  // ── الاسم (على الهاتف هذا برك، ما يتزامنش) ───────────────────────────
+
+  String? loadStudentName() => _prefs.getString(_studentNameKey);
+
+  Future<void> saveStudentName(String? name) => name == null
+      ? _prefs.remove(_studentNameKey)
+      : _prefs.setString(_studentNameKey, name);
 
   // ── التحفيز ودفتر الأخطاء ─────────────────────────────────────────────
 

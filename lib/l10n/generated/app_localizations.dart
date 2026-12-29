@@ -673,6 +673,42 @@ abstract class AppLocalizations {
   /// **'أجب عن أسئلة قليلة حتى نجهّز لك خطّتك.'**
   String get onboardingWelcomeNote;
 
+  /// No description provided for @nameLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسمك (اختياري)'**
+  String get nameLabel;
+
+  /// No description provided for @nameNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'نستعمله في التحيّة فقط، ويبقى على هذا الهاتف.'**
+  String get nameNote;
+
+  /// No description provided for @nameTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسمي'**
+  String get nameTitle;
+
+  /// No description provided for @nameEmpty.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تكتب اسماً.'**
+  String get nameEmpty;
+
+  /// No description provided for @accountOr.
+  ///
+  /// In ar, this message translates to:
+  /// **'أو'**
+  String get accountOr;
+
+  /// No description provided for @nameEdit.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل الاسم'**
+  String get nameEdit;
+
   /// No description provided for @onboardingGoalQuestion.
   ///
   /// In ar, this message translates to:

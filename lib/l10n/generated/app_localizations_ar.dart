@@ -614,6 +614,24 @@ class AppLocalizationsAr extends AppLocalizations {
   String get onboardingWelcomeNote => 'أجب عن أسئلة قليلة حتى نجهّز لك خطّتك.';
 
   @override
+  String get nameLabel => 'اسمك (اختياري)';
+
+  @override
+  String get nameNote => 'نستعمله في التحيّة فقط، ويبقى على هذا الهاتف.';
+
+  @override
+  String get nameTitle => 'اسمي';
+
+  @override
+  String get nameEmpty => 'لم تكتب اسماً.';
+
+  @override
+  String get accountOr => 'أو';
+
+  @override
+  String get nameEdit => 'تعديل الاسم';
+
+  @override
   String get onboardingGoalQuestion => 'لماذا تتعلّم الألمانية؟';
 
   @override

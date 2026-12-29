@@ -523,6 +523,24 @@ class AppLocalizationsFr extends AppLocalizations {
       'Réponds à quelques questions pour que nous préparions ton plan.';
 
   @override
+  String get nameLabel => 'Ton prénom (facultatif)';
+
+  @override
+  String get nameNote => 'Seulement pour te saluer. Il reste sur ce téléphone.';
+
+  @override
+  String get nameTitle => 'Mon prénom';
+
+  @override
+  String get nameEmpty => 'Tu n’as pas écrit de prénom.';
+
+  @override
+  String get accountOr => 'ou';
+
+  @override
+  String get nameEdit => 'Modifier le prénom';
+
+  @override
   String get onboardingGoalQuestion => 'Pourquoi apprends-tu l’allemand ?';
 
   @override
