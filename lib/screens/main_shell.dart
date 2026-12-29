@@ -6,10 +6,16 @@ import 'exams/exams_screen.dart';
 import 'home/home_screen.dart';
 import 'learn/learn_screen.dart';
 import 'profile/profile_screen.dart';
+import 'progress/progress_screen.dart';
 
-/// الهيكل الرئيسي: الشريط السفلي بأربع تبويبات.
+/// الهيكل الرئيسي: الشريط السفلي بخمس تبويبات.
 class MainShell extends StatefulWidget {
   const MainShell({super.key});
+
+  /// يحلّ تبويب «حسابي» (من صورة الحساب في الرئيسية).
+  static void openProfile(BuildContext context) => context
+      .findAncestorStateOfType<_MainShellState>()
+      ?._select(_MainShellState._pages.length - 1);
 
   @override
   State<MainShell> createState() => _MainShellState();
@@ -18,10 +24,13 @@ class MainShell extends StatefulWidget {
 class _MainShellState extends State<MainShell> {
   int _index = 0;
 
+  void _select(int index) => setState(() => _index = index);
+
   static const _pages = <Widget>[
     HomeScreen(),
     LearnScreen(),
     ExamsScreen(),
+    ProgressScreen(),
     ProfileScreen(),
   ];
 
@@ -42,6 +51,11 @@ class _MainShellState extends State<MainShell> {
       label: l10n.navExams,
     ),
     AppNavItem(
+      icon: Icons.insights_outlined,
+      selectedIcon: Icons.insights,
+      label: l10n.navProgress,
+    ),
+    AppNavItem(
       icon: Icons.person_outline,
       selectedIcon: Icons.person,
       label: l10n.navProfile,
@@ -56,7 +70,7 @@ class _MainShellState extends State<MainShell> {
       bottomNavigationBar: AppNavBar(
         items: _items(context.l10n),
         selectedIndex: _index,
-        onSelected: (i) => setState(() => _index = i),
+        onSelected: _select,
       ),
     );
   }

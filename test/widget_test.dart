@@ -19,7 +19,7 @@ void main() {
     );
     expect(direction, TextDirection.rtl);
 
-    for (final label in ['الرئيسية', 'تعلّم', 'امتحانات', 'حسابي']) {
+    for (final label in ['الرئيسية', 'تعلّم', 'امتحانات', 'تقدّمي', 'حسابي']) {
       expect(find.text(label), findsOneWidget);
     }
     expect(find.text('تابع من حيث توقّفت'), findsOneWidget);
@@ -46,10 +46,11 @@ void main() {
     await pumpApp(tester, {
       'progress.completed_lessons': [a0Alphabet.id],
     });
-    // درس من 10.
-    expect(find.text('10%'), findsOneWidget);
     // بطاقة «كمّل» تورّي الدرس الثاني.
     expect(find.text(a0Greetings.titleGerman), findsOneWidget);
+    // درس من 10.
+    await scrollTo(tester, find.text('10%'));
+    expect(find.text('10%'), findsOneWidget);
   });
 
   testWidgets('الخريطة: دروس كاملة من غير امتحانات ما تورّيش 100%', (

@@ -19,6 +19,7 @@ import '../l10n/l10n.dart';
 import '../models/app_language.dart';
 import '../models/challenge.dart';
 import '../models/conversation.dart';
+import '../models/daily_goal.dart';
 import '../models/daily_tasks.dart';
 import '../models/day.dart';
 import '../models/exam.dart';
@@ -1026,6 +1027,44 @@ class ProgressController extends ChangeNotifier {
       }),
     ]);
   }
+
+  /// الكلمات اللي تستنّى المراجعة: في مستواه، وإلا في أوّل مستوى مفتوح فيه
+  /// كلمات. null كان ما فماش.
+  ({LevelDefinition level, List<Word> words})? get nextReview {
+    final current = currentLevel;
+    for (final level in [current, ..._levels]) {
+      if (!_isLevelUnlocked(_levels.indexWhere((l) => l.code == level.code))) {
+        continue;
+      }
+      final words = dueWords(level);
+      if (words.isNotEmpty) return (level: level, words: words);
+    }
+    return null;
+  }
+
+  /// هدف اليوم في الرئيسية، من الإكمال المحفوظ (بلا عدّاد جديد).
+  DailyGoal get dailyGoal {
+    final level = currentLevel;
+    final lesson = lessonsCompletedToday > 0;
+    final review = _motivation.xpKeys.contains('review:$today');
+    final task = [
+      _readingDone,
+      _conversationsDone,
+      _writingDone,
+      _listeningDone,
+    ].any((done) => done.containsValue('$taskDay'));
+    return DailyGoal([
+      if (lesson || nextLesson != null) (DailyGoalItem.lesson, lesson),
+      if (review || nextReview != null) (DailyGoalItem.review, review),
+      if (task ||
+          dailyReadings(level).today.isNotEmpty ||
+          dailyConversations(level.code).today.isNotEmpty ||
+          dailyListening(level.code).today.isNotEmpty ||
+          dailyWriting(level.code).today.isNotEmpty)
+        (DailyGoalItem.task, task),
+    ]);
+  }
+
   // ── التحفيز: XP، السلسلة، الشارات ────────────────────────────────────
 
   int get totalXp => _motivation.totalXp;

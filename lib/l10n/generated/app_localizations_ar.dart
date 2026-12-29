@@ -368,6 +368,61 @@ class AppLocalizationsAr extends AppLocalizations {
   String get navExams => 'امتحانات';
 
   @override
+  String get navProgress => 'تقدّمي';
+
+  @override
+  String get homeGreeting => 'مرحباً!';
+
+  @override
+  String homeGreetingNamed(String name) {
+    return 'مرحباً $name!';
+  }
+
+  @override
+  String get dailyGoalTitle => 'هدف اليوم';
+
+  @override
+  String dailyGoalPlan(String minutes) {
+    return 'خطّتك: $minutes في اليوم';
+  }
+
+  @override
+  String get dailyGoalLesson => 'أكمل درساً';
+
+  @override
+  String get dailyGoalReview => 'راجع بطاقات الكلمات';
+
+  @override
+  String get dailyGoalTask => 'أنجز نصاً أو استماعاً أو محادثة أو كتابة';
+
+  @override
+  String get dailyGoalAllDone => 'أحسنت! أكملت هدف اليوم.';
+
+  @override
+  String get dailyGoalItemDone => 'تمّ';
+
+  @override
+  String get dailyGoalItemOpen => 'لم يتمّ بعد';
+
+  @override
+  String get homeVocabularyTitle => 'مفردات اليوم';
+
+  @override
+  String get homeVocabularyEmpty =>
+      'تظهر كلماتك هنا بعد النجاح في أول اختبار مفردات.';
+
+  @override
+  String get homeVocabularyStart => 'ابدأ المراجعة';
+
+  @override
+  String get homeRecommendedTitle => 'تمارين مقترحة لك';
+
+  @override
+  String homeRecommendedSubtitle(String level) {
+    return 'من مهامّ اليوم في مستواك $level';
+  }
+
+  @override
   String get navProfile => 'حسابي';
 
   @override

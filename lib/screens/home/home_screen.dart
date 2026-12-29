@@ -4,7 +4,6 @@ import '../../l10n/l10n.dart';
 import '../../state/account_controller.dart';
 import '../../state/progress_controller.dart';
 import '../../state/subscription_controller.dart';
-import '../../widgets/brand.dart';
 import '../../widgets/continue_card.dart';
 import '../../widgets/level_map.dart';
 import '../../widgets/tab_page.dart';
@@ -12,8 +11,10 @@ import '../account/account_offer_card.dart';
 import '../exams/exam_screen.dart';
 import '../leaderboard/leaderboard_tile.dart';
 import '../lesson/lesson_screen.dart';
+import '../main_shell.dart';
 import '../motivation/motivation_cards.dart';
 import '../placement/placement_cards.dart';
+import 'home_cards.dart';
 import 'notifications_offer_card.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -28,9 +29,7 @@ class HomeScreen extends StatelessWidget {
     final level = next?.lesson.levelCode ?? exam?.levelCode;
 
     return TabPage(
-      header: const BrandPanel(
-        child: Center(child: BrandLogo(size: 28, onDark: true)),
-      ),
+      header: HomeHeader(onProfile: () => MainShell.openProfile(context)),
       children: [
         const MotivationBar(),
         const SizedBox(height: 16),
@@ -63,6 +62,11 @@ class HomeScreen extends StatelessWidget {
           const SizedBox(height: 16),
           const AccountOfferCard(),
         ],
+        const SizedBox(height: 16),
+        const DailyGoalCard(),
+        const SizedBox(height: 16),
+        const DailyVocabularyCard(),
+        const RecommendedExercises(),
         if (AccountScope.maybeOf(context)?.leaderboard != null) ...[
           const SizedBox(height: 16),
           const LeaderboardTile(),

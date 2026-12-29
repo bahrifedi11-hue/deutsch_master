@@ -192,7 +192,13 @@ void main() {
       expect(progress.language, AppLanguage.french);
 
       final fr = lookupAppLocalizations(const Locale('fr'));
-      for (final tab in [fr.navLearn, fr.navExams, fr.navProfile, fr.navHome]) {
+      for (final tab in [
+        fr.navLearn,
+        fr.navExams,
+        fr.navProgress,
+        fr.navProfile,
+        fr.navHome,
+      ]) {
         await tester.tap(find.text(tab).last);
         await tester.pumpAndSettle();
         expect(

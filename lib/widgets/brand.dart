@@ -70,6 +70,8 @@ class BrandLogo extends StatelessWidget {
     return FittedBox(
       fit: BoxFit.scaleDown,
       child: Semantics(
+        // وحدو: ما يندمجش مع التحيّة اللي بجنبو في قارئ الشاشة.
+        container: true,
         label: 'Deutsch Master',
         excludeSemantics: true,
         child: Directionality(

@@ -359,13 +359,13 @@ void main() {
       );
     });
 
-    testWidgets('«حسابي»: التقرير والشارات ودفتر الأخطاء', (tester) async {
+    testWidgets('«تقدّمي»: التقرير والشارات ودفتر الأخطاء', (tester) async {
       final c = await pumpApp(tester);
       final exercise = a0Alphabet.exercises.firstWhere(
         (e) => e is MultipleChoiceExercise,
       );
       await c.recordAnswer(a0Alphabet, grammar, exercise, correct: false);
-      await tester.tap(find.text('حسابي'));
+      await tester.tap(find.text(arL10n.navProgress));
       await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('weekly-report')), findsOneWidget);
       expect(find.byKey(const ValueKey('badges')), findsOneWidget);

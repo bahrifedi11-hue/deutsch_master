@@ -204,6 +204,43 @@
   "navHome": "الرئيسية",
   "navLearn": "تعلّم",
   "navExams": "امتحانات",
+  "navProgress": "تقدّمي",
+  "homeGreeting": "مرحباً!",
+  "homeGreetingNamed": "مرحباً {name}!",
+  "@homeGreetingNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyGoalTitle": "هدف اليوم",
+  "dailyGoalPlan": "خطّتك: {minutes} في اليوم",
+  "@dailyGoalPlan": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyGoalLesson": "أكمل درساً",
+  "dailyGoalReview": "راجع بطاقات الكلمات",
+  "dailyGoalTask": "أنجز نصاً أو استماعاً أو محادثة أو كتابة",
+  "dailyGoalAllDone": "أحسنت! أكملت هدف اليوم.",
+  "dailyGoalItemDone": "تمّ",
+  "dailyGoalItemOpen": "لم يتمّ بعد",
+  "homeVocabularyTitle": "مفردات اليوم",
+  "homeVocabularyEmpty": "تظهر كلماتك هنا بعد النجاح في أول اختبار مفردات.",
+  "homeVocabularyStart": "ابدأ المراجعة",
+  "homeRecommendedTitle": "تمارين مقترحة لك",
+  "homeRecommendedSubtitle": "من مهامّ اليوم في مستواك {level}",
+  "@homeRecommendedSubtitle": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
   "navProfile": "حسابي",
   "homeLevelMapTitle": "خريطة المستويات",
   "homeLevelMapSubtitle": "من الصفر حتى C1، خطوة بخطوة",

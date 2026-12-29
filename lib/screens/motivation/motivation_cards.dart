@@ -149,7 +149,7 @@ class _Stat extends StatelessWidget {
   }
 }
 
-/// في «حسابي»: تقرير الأسبوع الحالي (من الاثنين لليوم).
+/// في «تقدّمي»: تقرير الأسبوع الحالي (من الاثنين لليوم).
 class WeeklyReportCard extends StatelessWidget {
   const WeeklyReportCard({super.key});
 
@@ -259,7 +259,7 @@ class WeeklyReportCard extends StatelessWidget {
   }
 }
 
-/// في «حسابي»: الشارات في عمودين. المحصّلة بالأحمر والذهبي، والمقفولة
+/// في «تقدّمي»: الشارات في عمودين. المحصّلة بالأحمر والذهبي، والمقفولة
 /// بالرمادي مع قفل.
 class BadgesCard extends StatelessWidget {
   const BadgesCard({super.key});
@@ -419,7 +419,7 @@ class _BadgeTile extends StatelessWidget {
   }
 }
 
-/// في «حسابي»: مدخل دفتر الأخطاء.
+/// في «تقدّمي»: مدخل دفتر الأخطاء.
 class MistakesTile extends StatelessWidget {
   const MistakesTile({super.key});
 

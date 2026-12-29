@@ -104,6 +104,7 @@ void main() {
         arL10n.navHome,
         arL10n.navLearn,
         arL10n.navExams,
+        arL10n.navProgress,
         arL10n.navProfile,
       ]) {
         await openTab(tester, tab);
@@ -116,7 +117,13 @@ void main() {
 
     testWidgets('حتى نص ما يتقصّ: عرض $width، خط ×$scale', (tester) async {
       await pumpFrench(tester, width: width, textScale: scale);
-      for (final tab in [fr.navHome, fr.navLearn, fr.navExams, fr.navProfile]) {
+      for (final tab in [
+        fr.navHome,
+        fr.navLearn,
+        fr.navExams,
+        fr.navProgress,
+        fr.navProfile,
+      ]) {
         await openTab(tester, tab);
         await forEachScreenful(
           tester,
@@ -134,7 +141,13 @@ void main() {
         textScale: scale,
         language: AppLanguage.english,
       );
-      for (final tab in [en.navHome, en.navLearn, en.navExams, en.navProfile]) {
+      for (final tab in [
+        en.navHome,
+        en.navLearn,
+        en.navExams,
+        en.navProgress,
+        en.navProfile,
+      ]) {
         await openTab(tester, tab);
         await forEachScreenful(
           tester,
@@ -163,7 +176,7 @@ void main() {
           a0Alphabet.exercises.firstWhere((e) => e is MultipleChoiceExercise),
           correct: true,
         );
-        await openTab(tester, l10n.navProfile);
+        await openTab(tester, l10n.navProgress);
         final card = find.byKey(const ValueKey('weekly-report'));
         await scrollTo(tester, card);
         Finder inCard(String text) =>
@@ -233,8 +246,7 @@ void main() {
       inCard(find.textContaining('Le datif : les articles')),
       findsOneWidget,
     );
-    await tester.tap(card);
-    await tester.pumpAndSettle();
+    await tapVisible(tester, card);
     expect(find.byType(LessonScreen), findsNothing);
 
     // بالعربية: الزرّ يرجع.

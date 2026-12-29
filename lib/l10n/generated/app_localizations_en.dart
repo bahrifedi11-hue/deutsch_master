@@ -282,6 +282,62 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navExams => 'Exams';
 
   @override
+  String get navProgress => 'Progress';
+
+  @override
+  String get homeGreeting => 'Hello!';
+
+  @override
+  String homeGreetingNamed(String name) {
+    return 'Hello $name!';
+  }
+
+  @override
+  String get dailyGoalTitle => 'Today’s goal';
+
+  @override
+  String dailyGoalPlan(String minutes) {
+    return 'Your plan: $minutes a day';
+  }
+
+  @override
+  String get dailyGoalLesson => 'Finish a lesson';
+
+  @override
+  String get dailyGoalReview => 'Review your word cards';
+
+  @override
+  String get dailyGoalTask =>
+      'Do a reading, listening, conversation or writing task';
+
+  @override
+  String get dailyGoalAllDone => 'Well done! You reached today’s goal.';
+
+  @override
+  String get dailyGoalItemDone => 'Done';
+
+  @override
+  String get dailyGoalItemOpen => 'Not done yet';
+
+  @override
+  String get homeVocabularyTitle => 'Today’s vocabulary';
+
+  @override
+  String get homeVocabularyEmpty =>
+      'Your words appear here after you pass your first vocabulary quiz.';
+
+  @override
+  String get homeVocabularyStart => 'Start reviewing';
+
+  @override
+  String get homeRecommendedTitle => 'Recommended exercises';
+
+  @override
+  String homeRecommendedSubtitle(String level) {
+    return 'From today’s tasks at your level $level';
+  }
+
+  @override
   String get navProfile => 'Profile';
 
   @override

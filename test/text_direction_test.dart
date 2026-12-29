@@ -109,7 +109,7 @@ void main() {
       correct: true,
     );
     expect(c.weeklyReport.activeDays, 1);
-    await tester.tap(find.text(arL10n.navProfile));
+    await tester.tap(find.text(arL10n.navProgress));
     await tester.pumpAndSettle();
     final value = find.text(arL10n.weeklyActiveDaysValue(1, 7));
     await scrollTo(tester, value);
@@ -146,6 +146,7 @@ void main() {
       arL10n.navHome,
       arL10n.navLearn,
       arL10n.navExams,
+      arL10n.navProgress,
       arL10n.navProfile,
     ]) {
       await tester.tap(find.text(tab).last);

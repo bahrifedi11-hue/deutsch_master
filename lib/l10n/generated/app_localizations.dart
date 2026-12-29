@@ -283,6 +283,102 @@ abstract class AppLocalizations {
   /// **'امتحانات'**
   String get navExams;
 
+  /// No description provided for @navProgress.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقدّمي'**
+  String get navProgress;
+
+  /// No description provided for @homeGreeting.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرحباً!'**
+  String get homeGreeting;
+
+  /// No description provided for @homeGreetingNamed.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرحباً {name}!'**
+  String homeGreetingNamed(String name);
+
+  /// No description provided for @dailyGoalTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'هدف اليوم'**
+  String get dailyGoalTitle;
+
+  /// No description provided for @dailyGoalPlan.
+  ///
+  /// In ar, this message translates to:
+  /// **'خطّتك: {minutes} في اليوم'**
+  String dailyGoalPlan(String minutes);
+
+  /// No description provided for @dailyGoalLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكمل درساً'**
+  String get dailyGoalLesson;
+
+  /// No description provided for @dailyGoalReview.
+  ///
+  /// In ar, this message translates to:
+  /// **'راجع بطاقات الكلمات'**
+  String get dailyGoalReview;
+
+  /// No description provided for @dailyGoalTask.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنجز نصاً أو استماعاً أو محادثة أو كتابة'**
+  String get dailyGoalTask;
+
+  /// No description provided for @dailyGoalAllDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! أكملت هدف اليوم.'**
+  String get dailyGoalAllDone;
+
+  /// No description provided for @dailyGoalItemDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمّ'**
+  String get dailyGoalItemDone;
+
+  /// No description provided for @dailyGoalItemOpen.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يتمّ بعد'**
+  String get dailyGoalItemOpen;
+
+  /// No description provided for @homeVocabularyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'مفردات اليوم'**
+  String get homeVocabularyTitle;
+
+  /// No description provided for @homeVocabularyEmpty.
+  ///
+  /// In ar, this message translates to:
+  /// **'تظهر كلماتك هنا بعد النجاح في أول اختبار مفردات.'**
+  String get homeVocabularyEmpty;
+
+  /// No description provided for @homeVocabularyStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ المراجعة'**
+  String get homeVocabularyStart;
+
+  /// No description provided for @homeRecommendedTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمارين مقترحة لك'**
+  String get homeRecommendedTitle;
+
+  /// No description provided for @homeRecommendedSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'من مهامّ اليوم في مستواك {level}'**
+  String homeRecommendedSubtitle(String level);
+
   /// No description provided for @navProfile.
   ///
   /// In ar, this message translates to:
