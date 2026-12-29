@@ -388,10 +388,29 @@ class AppLocalizationsEn extends AppLocalizations {
       'The Brandenburg Gate is ahead of you, and success is close.';
 
   @override
-  String get homeLevelMapTitle => 'Level map';
+  String get journeyShowAll => 'Show the whole journey';
 
   @override
-  String get homeLevelMapSubtitle => 'From zero to C1, step by step';
+  String get journeyShowLess => 'Show only the current stage';
+
+  @override
+  String journeyExams(String level) {
+    return '$level exams';
+  }
+
+  @override
+  String get journeyDestination => 'Berlin: the end of the journey';
+
+  @override
+  String journeyDestinationBody(String level) {
+    return 'You get there after passing level $level.';
+  }
+
+  @override
+  String get homeLevelMapTitle => 'Journey map';
+
+  @override
+  String get homeLevelMapSubtitle => 'From the dream to Berlin, stage by stage';
 
   @override
   String get speakFailed => 'The audio can’t be played on this phone.';

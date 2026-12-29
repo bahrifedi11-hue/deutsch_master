@@ -10,12 +10,14 @@ import 'dart:io';
 import 'dart:ui' as ui;
 
 import 'package:deutsch_master/app.dart';
+import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/comeback.dart';
 import 'package:deutsch_master/screens/account/account_screen.dart';
 import 'package:deutsch_master/screens/comeback/comeback_screen.dart';
 import 'package:deutsch_master/screens/exams/exam_screen.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
+import 'package:deutsch_master/screens/lesson/lesson_screen.dart';
 import 'package:deutsch_master/screens/onboarding/onboarding_screen.dart';
 import 'package:deutsch_master/screens/placement/placement_screen.dart';
 import 'package:deutsch_master/services/speaker.dart';
@@ -190,6 +192,26 @@ void main() {
         await tester.pumpAndSettle();
       }
       await shoot(tester, 'comeback1-$code');
+    });
+  }
+
+  // خريطة الرحلة كاملة (هاتف طويل)، والدرس بخلفية المرحلة.
+  for (final language in [AppLanguage.arabic, AppLanguage.french]) {
+    _shot('journey-${language.code}', (tester) async {
+      final code = language.code;
+      await _open(tester, language: language);
+      tester.view.physicalSize = const Size(1080, 9000);
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('journey-toggle')));
+      await tester.pumpAndSettle();
+      await shoot(tester, 'journey-$code');
+      tester.view.physicalSize = const Size(1080, 2400);
+      final lesson = Course.levels[1].lessons[2];
+      unawaited(
+        LessonScreen.open(tester.element(find.byType(AppNavBar)), lesson),
+      );
+      await tester.pumpAndSettle();
+      await shoot(tester, 'journey-lesson-$code');
     });
   }
 

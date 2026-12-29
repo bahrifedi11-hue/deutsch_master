@@ -9,6 +9,8 @@ import 'package:deutsch_master/theme/app_colors.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'helpers.dart';
+
 double _contrast(Color a, Color b) {
   final x = a.computeLuminance() + 0.05, y = b.computeLuminance() + 0.05;
   return x > y ? x / y : y / x;
@@ -70,5 +72,48 @@ void main() {
         }
       }
     }
+  });
+
+  group('الخريطة', () {
+    Finder key(String k) => find.byKey(ValueKey(k));
+    List<String> done(int level, [int? count]) => [
+      for (final l in Course.levels[level].lessons.take(count ?? 99)) l.id,
+    ];
+
+    testWidgets('المرحلة الحالية وامتحاناتها والجاية، والزرّ يحلّ الكل', (
+      tester,
+    ) async {
+      await pumpApp(tester, {'progress.completed_lessons': done(0, 4)});
+      await scrollTo(tester, key('journey-toggle'));
+      expect(key('journey-level-A0'), findsOneWidget);
+      expect(key('journey-level-A2'), findsNothing);
+      await tapVisible(tester, key('journey-toggle'));
+      await scrollTo(tester, key('journey-destination-C1'));
+      expect(key('journey-destination-C1'), findsOneWidget);
+    });
+
+    testWidgets('الطالب يتقدّم مع الدروس، ومن بعد في الامتحانات', (
+      tester,
+    ) async {
+      Future<double> at(Map<String, Object> saved, String row) async {
+        await pumpApp(tester, saved);
+        await scrollTo(tester, key('journey-toggle'));
+        final student = find.descendant(
+          of: key(row),
+          matching: key('journey-student'),
+        );
+        expect(student, findsOneWidget);
+        return tester.getCenter(student).dy - tester.getTopLeft(key(row)).dy;
+      }
+
+      final start = await at({}, 'journey-level-A0');
+      await tester.pumpWidget(const SizedBox());
+      final half = await at({
+        'progress.completed_lessons': done(0, 5),
+      }, 'journey-level-A0');
+      expect(half, greaterThan(start + 20));
+      await tester.pumpWidget(const SizedBox());
+      await at({'progress.completed_lessons': done(0)}, 'journey-exams-A0');
+    });
   });
 }

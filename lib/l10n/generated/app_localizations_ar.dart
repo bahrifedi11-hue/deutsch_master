@@ -472,10 +472,29 @@ class AppLocalizationsAr extends AppLocalizations {
   String get journeyArrivalBody => 'بوابة براندنبورغ أمامك، والنجاح قريب.';
 
   @override
-  String get homeLevelMapTitle => 'خريطة المستويات';
+  String get journeyShowAll => 'اعرض الرحلة كاملة';
 
   @override
-  String get homeLevelMapSubtitle => 'من الصفر حتى C1، خطوة بخطوة';
+  String get journeyShowLess => 'اعرض المرحلة الحالية فقط';
+
+  @override
+  String journeyExams(String level) {
+    return 'امتحانات $level';
+  }
+
+  @override
+  String get journeyDestination => 'برلين: نهاية الرحلة';
+
+  @override
+  String journeyDestinationBody(String level) {
+    return 'تصل إليها بعد النجاح في مستوى $level.';
+  }
+
+  @override
+  String get homeLevelMapTitle => 'خريطة الرحلة';
+
+  @override
+  String get homeLevelMapSubtitle => 'من الحلم إلى برلين، مرحلة بعد مرحلة';
 
   @override
   String get speakFailed => 'تعذّر تشغيل الصوت على هذا الهاتف.';

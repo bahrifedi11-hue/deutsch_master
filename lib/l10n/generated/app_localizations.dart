@@ -463,16 +463,46 @@ abstract class AppLocalizations {
   /// **'بوابة براندنبورغ أمامك، والنجاح قريب.'**
   String get journeyArrivalBody;
 
+  /// No description provided for @journeyShowAll.
+  ///
+  /// In ar, this message translates to:
+  /// **'اعرض الرحلة كاملة'**
+  String get journeyShowAll;
+
+  /// No description provided for @journeyShowLess.
+  ///
+  /// In ar, this message translates to:
+  /// **'اعرض المرحلة الحالية فقط'**
+  String get journeyShowLess;
+
+  /// No description provided for @journeyExams.
+  ///
+  /// In ar, this message translates to:
+  /// **'امتحانات {level}'**
+  String journeyExams(String level);
+
+  /// No description provided for @journeyDestination.
+  ///
+  /// In ar, this message translates to:
+  /// **'برلين: نهاية الرحلة'**
+  String get journeyDestination;
+
+  /// No description provided for @journeyDestinationBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصل إليها بعد النجاح في مستوى {level}.'**
+  String journeyDestinationBody(String level);
+
   /// No description provided for @homeLevelMapTitle.
   ///
   /// In ar, this message translates to:
-  /// **'خريطة المستويات'**
+  /// **'خريطة الرحلة'**
   String get homeLevelMapTitle;
 
   /// No description provided for @homeLevelMapSubtitle.
   ///
   /// In ar, this message translates to:
-  /// **'من الصفر حتى C1، خطوة بخطوة'**
+  /// **'من الحلم إلى برلين، مرحلة بعد مرحلة'**
   String get homeLevelMapSubtitle;
 
   /// No description provided for @speakFailed.

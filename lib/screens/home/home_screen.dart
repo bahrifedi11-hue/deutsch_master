@@ -5,7 +5,7 @@ import '../../state/account_controller.dart';
 import '../../state/progress_controller.dart';
 import '../../state/subscription_controller.dart';
 import '../../widgets/continue_card.dart';
-import '../../widgets/level_map.dart';
+import '../../widgets/journey_map.dart';
 import '../../widgets/tab_page.dart';
 import '../account/account_offer_card.dart';
 import '../exams/exam_screen.dart';
@@ -62,7 +62,18 @@ class HomeScreen extends StatelessWidget {
           const SizedBox(height: 16),
           const AccountOfferCard(),
         ],
-        const SizedBox(height: 16),
+        const SizedBox(height: 24),
+        SectionHeading(
+          title: context.l10n.homeLevelMapTitle,
+          subtitle: context.l10n.homeLevelMapSubtitle,
+          icon: Icons.map_outlined,
+        ),
+        const SizedBox(height: 14),
+        JourneyMap(
+          levels: progress.levels,
+          current: progress.currentLevel.code,
+        ),
+        const SizedBox(height: 8),
         const DailyGoalCard(),
         const SizedBox(height: 16),
         const DailyVocabularyCard(),
@@ -71,14 +82,6 @@ class HomeScreen extends StatelessWidget {
           const SizedBox(height: 16),
           const LeaderboardTile(),
         ],
-        const SizedBox(height: 32),
-        SectionHeading(
-          title: context.l10n.homeLevelMapTitle,
-          subtitle: context.l10n.homeLevelMapSubtitle,
-          icon: Icons.map_outlined,
-        ),
-        const SizedBox(height: 14),
-        LevelMap(levels: progress.levels),
       ],
     );
   }

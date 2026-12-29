@@ -387,10 +387,29 @@ class AppLocalizationsFr extends AppLocalizations {
       'La porte de Brandebourg est devant toi, la réussite est proche.';
 
   @override
-  String get homeLevelMapTitle => 'Carte des niveaux';
+  String get journeyShowAll => 'Voir tout le voyage';
 
   @override
-  String get homeLevelMapSubtitle => 'De zéro jusqu’au C1, pas à pas';
+  String get journeyShowLess => 'Voir seulement l’étape actuelle';
+
+  @override
+  String journeyExams(String level) {
+    return 'Examens $level';
+  }
+
+  @override
+  String get journeyDestination => 'Berlin : la fin du voyage';
+
+  @override
+  String journeyDestinationBody(String level) {
+    return 'Tu y arrives après avoir réussi le niveau $level.';
+  }
+
+  @override
+  String get homeLevelMapTitle => 'La carte du voyage';
+
+  @override
+  String get homeLevelMapSubtitle => 'Du rêve à Berlin, étape par étape';
 
   @override
   String get speakFailed => 'Impossible de lire le son sur ce téléphone.';
