@@ -8,10 +8,11 @@ import 'challenges/a1_challenges.dart';
 import 'challenges/a2_challenges.dart';
 import 'challenges/b1_challenges.dart';
 import 'challenges/b2_challenges.dart';
+import 'challenges/c1_challenges.dart';
 import 'course.dart';
 import 'vocabulary_exercises.dart';
 
-/// مجموعات أسئلة التحدّي: 20 لكل مستوى من A1 لـB2، 5 لكل ربع، و7 قواعد و3
+/// مجموعات أسئلة التحدّي: 20 لكل مستوى من A1 لـC1، 5 لكل ربع، و7 قواعد و3
 /// كلمات في كل وحدة.
 ///
 /// الأسئلة من تمارين الشرح والدعم وتمارين الكلمات برك، ما فيهاش أسئلة
@@ -23,6 +24,7 @@ abstract final class ChallengeCatalog {
     ..._sets('A2', a2Challenges),
     ..._sets('B1', b1Challenges),
     ..._sets('B2', b2Challenges),
+    ..._sets('C1', c1Challenges),
   ];
 
   static List<ChallengeSet> forLevel(String levelCode) => [

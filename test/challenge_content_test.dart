@@ -57,8 +57,8 @@ void main() {
   };
 
   test('20 مجموعة لكل مستوى، 5 لكل ربع، ومن دروس الربع برك', () {
-    expect(ChallengeCatalog.all, hasLength(80));
-    expect(ChallengeCatalog.all.map((s) => s.id).toSet(), hasLength(80));
+    expect(ChallengeCatalog.all, hasLength(100));
+    expect(ChallengeCatalog.all.map((s) => s.id).toSet(), hasLength(100));
     for (final code in challengeLevels) {
       final sets = ChallengeCatalog.forLevel(code);
       expect(sets, hasLength(20));
@@ -162,7 +162,7 @@ void main() {
       }
     }
     for (final c in counts) {
-      expect(c, inInclusiveRange(150, 250), reason: '$counts');
+      expect(c, inInclusiveRange(200, 300), reason: '$counts');
     }
   });
 

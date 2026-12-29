@@ -225,13 +225,38 @@ service cloud.firestore {
         'b2-battle-20': '0,3,0,1,1,1,0,1,2,3'
       };
     }
+    function battleKeysC1() {
+      return {
+        'c1-battle-01': '0,1,2,1,3,0,3,0,2,0',
+        'c1-battle-02': '3,1,2,2,2,2,2,0,0,3',
+        'c1-battle-03': '0,3,2,1,3,3,3,0,0,1',
+        'c1-battle-04': '2,2,3,1,0,2,1,3,3,1',
+        'c1-battle-05': '3,2,3,0,3,0,1,1,3,1',
+        'c1-battle-06': '0,0,1,3,1,3,0,3,1,3',
+        'c1-battle-07': '3,1,1,3,2,1,2,3,1,0',
+        'c1-battle-08': '0,0,1,3,3,1,2,2,2,1',
+        'c1-battle-09': '1,1,2,2,3,1,0,0,3,1',
+        'c1-battle-10': '0,3,0,2,2,3,0,3,2,1',
+        'c1-battle-11': '1,2,2,2,3,1,3,3,2,2',
+        'c1-battle-12': '0,0,1,2,0,2,2,3,0,3',
+        'c1-battle-13': '2,2,2,1,0,1,1,2,0,1',
+        'c1-battle-14': '1,3,0,0,3,1,1,1,0,2',
+        'c1-battle-15': '1,3,0,3,0,0,0,0,0,1',
+        'c1-battle-16': '2,0,2,2,2,2,0,2,2,3',
+        'c1-battle-17': '0,2,0,0,2,0,0,2,3,0',
+        'c1-battle-18': '3,0,1,0,1,3,1,2,2,0',
+        'c1-battle-19': '2,0,0,3,2,0,0,1,2,3',
+        'c1-battle-20': '0,0,0,1,2,1,0,1,2,3'
+      };
+    }
     // </battle-keys>
 
     function battleKeys(level) {
       return level == 'A1' ? battleKeysA1()
         : level == 'A2' ? battleKeysA2()
         : level == 'B1' ? battleKeysB1()
-        : battleKeysB2();
+        : level == 'B2' ? battleKeysB2()
+        : battleKeysC1();
     }
 
     function verified() {
@@ -282,7 +307,7 @@ service cloud.firestore {
       return code.matches('^[A-HJ-NP-Z2-9]{8}$')
         && d.keys().hasOnly(fields)
         && d.keys().hasAll(fields)
-        && d.level in ['A1', 'A2', 'B1', 'B2']
+        && d.level in ['A1', 'A2', 'B1', 'B2', 'C1']
         && d.set in battleKeys(d.level)
         && d.quarter is int
         // المجموعات 1–5 للربع الأوّل، 6–10 للثاني…

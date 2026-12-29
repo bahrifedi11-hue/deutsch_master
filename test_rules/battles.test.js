@@ -125,7 +125,7 @@ test('معركة كاملة: إنشاء، دخول بالرمز، بداية و�
 });
 
 test('كل مستوى عندو مفاتيحو، وكل مجموعة 10 أجوبة', async () => {
-  for (const level of ['A1', 'A2', 'B1', 'B2']) {
+  for (const level of ['A1', 'A2', 'B1', 'B2', 'C1']) {
     for (let n = 1; n <= 20; n++) {
       const key = keyOf(`${level.toLowerCase()}-battle-${`${n}`.padStart(2, '0')}`);
       if (key.length !== 10 || key.some((k) => !(k >= 0 && k < 4))) {

@@ -8,7 +8,7 @@ import 'exercise.dart';
 import 'motivation.dart' show Xp;
 
 /// المستويات اللي عندها تحدّيات.
-const challengeLevels = ['A1', 'A2', 'B1', 'B2'];
+const challengeLevels = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 const challengeQuestionCount = 10;
 const challengeOptionCount = 4;

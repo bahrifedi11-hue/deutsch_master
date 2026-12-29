@@ -1,6 +1,6 @@
 # أسئلة التحدّي للمراجعة
 
-800 سؤال: 20 مجموعة لكل مستوى من A1 إلى B2، و5 مجموعات لكل ربع من دروس المستوى. الجواب الصحيح ✓، والخيار الذي كُتب للتحدّي (جديد): هو وحده لم يُراجَع من قبل. في أسئلة الكلمات اختيرت الخيارات الثلاثة الخاطئة من الدرس نفسه ومن النوع نفسه.
+1000 سؤال: 20 مجموعة لكل مستوى من A1 إلى C1، و5 مجموعات لكل ربع من دروس المستوى. الجواب الصحيح ✓، والخيار الذي كُتب للتحدّي (جديد): هو وحده لم يُراجَع من قبل. في أسئلة الكلمات اختيرت الخيارات الثلاثة الخاطئة من الدرس نفسه ومن النوع نفسه.
 
 ترجمة جملة الفراغ لا تظهر للطالب وقت اللعب، بل في النتيجة مع كل سؤال خاطئ. لذلك يجب أن يكون الجواب ✓ وحده صحيحاً **من غير الترجمة** أيضاً. في 25 سؤالاً تغيّرت الخيارات الثلاثة كلّها لهذا السبب (كلّها «جديد»).
 
@@ -1055,3 +1055,265 @@
 8. لا سكّر في هذا المشروب. هو خالٍ من السكّر. — **In diesem Getränk ist kein Zucker. Es ist \_\_\_.**<br>zuckerreich · zuckerfrei ✓ · zuckervoll (جديد) · zuckerarm<br>`b2-48-adjective-suffixes-two/exercises/1`
 9. ما جمع هذا الاسم؟ — **der Vortrag**<br>die Vortrags · die Vortragen · die Vorträge ✓ · die Vortrager<br>`b2-54-presentations/word/der Vortrag/plural`
 10. ما جمع هذا الاسم؟ — **der Egoist**<br>die Egoists · die Egoiste · die Egoister · die Egoisten ✓<br>`b2-47-foreign-suffixes/word/der Egoist/plural`
+
+## C1
+
+### c1-battle-01 · الربع 1
+
+1. تُؤخذ ملعقتا سكّر ويُحرَّك كل شيء جيّداً. — **Man \_\_\_ zwei Löffel Zucker und rühre alles gut um.**<br>nehme ✓ · nahm · genommen (جديد) · nehmen<br>`c1-06-konjunktiv-one-wish/exercises/0`
+2. كيف تقول «مقدّمة منطقية (افتراض)» بالألمانية؟<br>die Kontroverse · die Prämisse ✓ · der Trugschluss · der Diskurs<br>`c1-01-insofar-clauses/word/die Prämisse/translate`
+3. الخطّة فيها مخاطرة من حيث إنّها تكلّف مالاً كثيراً. — **Der Plan ist \_\_\_ riskant, als er viel Geld kostet.**<br>inwiefern · soweit · insofern ✓ · sofern (جديد)<br>`c1-01-insofar-clauses/support/2`
+4. أمور كثيرة تشير إلى أنّ اللوحة أصلية. — **Vieles deutet \_\_\_ hin, dass das Bild echt ist.**<br>damit · darauf ✓ · darüber (جديد) · daran<br>`c1-10-hedging/support/12`
+5. ما معنى هذه الكلمة؟ — **die Umverteilung**<br>تكافؤ الفرص · مشاركة (في المجتمع) · إعانة اجتماعية أساسية · إعادة توزيع الثروة ✓<br>`c1-02-let-alone/word/die Umverteilung/meaning`
+6. لو توقّعت ذلك لحذّرتك. — **\_\_\_ ich das geahnt, hätte ich dich gewarnt.**<br>Hätte ✓ · Wäre · Würde · Wenn (جديد)<br>`c1-04-zero-conditional-inversion/support/4`
+7. المصنع الذي أُغلق — **Die Fabrik, die geschlossen wurde, … → die \_\_\_ Fabrik**<br>geschlossenen (جديد) · schließende · geschlossen · geschlossene ✓<br>`c1-12-genitive-attribute-chains/support/6`
+8. إذا كان ممنوعاً فسيفعله من باب أولى! — **Wenn es verboten ist, macht er es \_\_\_!**<br>erst recht ✓ · ganz zu schweigen · geschweige denn · es sei denn (جديد)<br>`c1-02-let-alone/support/11`
+9. ما جمع هذا الاسم؟ — **die Existenzangst**<br>die Existenzangsten · die Existenzangste · die Existenzängste ✓ · die Existenzängsten<br>`c1-02-let-alone/word/die Existenzangst/plural`
+10. أقرّ السياسي بأنّه أخطأ. — **Der Politiker \_\_\_ ein, dass er sich geirrt hatte.**<br>räumte ✓ · dementierte (جديد) · bestritt · betonte<br>`c1-08-reported-speech-mixed/exercises/0`
+
+### c1-battle-02 · الربع 1
+
+1. لتكن لدينا نقطتان A و B. — **Gegeben \_\_\_ zwei Punkte A und B.**<br>sei · ist (جديد) · sein · seien ✓<br>`c1-06-konjunktiv-one-wish/support/9`
+2. كيف تقول «ضائقة» بالألمانية؟<br>die Eskalation · die Notlage ✓ · der Krisenstab · die Resilienz<br>`c1-04-zero-conditional-inversion/word/die Notlage/translate`
+3. من أيّ ناحية يختلف النصّان؟ — **\_\_\_ unterscheiden sich die beiden Texte?**<br>Insofern · Soweit · Inwiefern ✓ · Sofern (جديد)<br>`c1-01-insofar-clauses/support/5`
+4. اكتشاف الكوكب على يد طالبة — **die Entdeckung des Planeten \_\_\_ eine Studentin**<br>aus (جديد) · von der · durch ✓ · mit<br>`c1-11-nominal-style-complex/exercises/1`
+5. ما معنى هذه الكلمة؟ — **rechtskräftig**<br>مع العلم أنّ · بشرط موافقة (رهناً بـ) · نهائي (حكم لا يُطعن فيه) ✓ · على الأكثر (في أحسن الأحوال)<br>`c1-03-restrictive-connectors/word/rechtskräftig/meaning`
+6. احذف **wenn**: — **Wenn ich Zeit hätte, käme ich mit.**<br>Ich hätte Zeit, käme ich mit. · Hätte ich Zeit, ich käme mit wenn. · Hätte ich Zeit, käme ich mit. ✓ · Hätte ich Zeit, ich komme mit. (جديد)<br>`c1-04-zero-conditional-inversion/exercises/1`
+7. لم يكن هناك جواب من جانب البائع. — **\_\_\_ des Verkäufers gab es keine Antwort.**<br>Gemäß · Samt · Seitens ✓ · Binnen (جديد)<br>`c1-13-rare-genitive-prepositions/exercises/0`
+8. الشقّة جميلة، إلا أنّها في الطابق الخامس. — **Die Wohnung ist schön, nur \_\_\_ sie im fünften Stock liegt.**<br>dass ✓ · als (جديد) · damit (جديد) · ob (جديد)<br>`c1-03-restrictive-connectors/exercises/0`
+9. ما جمع هذا الاسم؟ — **der Gesetzentwurf**<br>die Gesetzentwürfe ✓ · die Gesetzentwürfer · die Gesetzentwurfe · die Gesetzentwurfen<br>`c1-03-restrictive-connectors/word/der Gesetzentwurf/plural`
+10. أي جملة صحيحة؟<br>Laut von der Lehrerin lernt er viel. (جديد) · Laut der Lehrerin er lernt viel. · Laut die Lehrerin lernt er viel. · Laut der Lehrerin lernt er viel. ✓<br>`c1-08-reported-speech-mixed/support/6`
+
+### c1-battle-03 · الربع 1
+
+1. هل من الممكن أن تجيبونا غداً؟ — **\_\_\_ es denkbar, dass Sie uns morgen antworten?**<br>Wäre ✓ · Würde · Hätte · Dürfte (جديد)<br>`c1-07-konjunktiv-two-polite/exercises/1`
+2. كيف تقول «هدنة» بالألمانية؟<br>der Unterhändler · das Embargo · die Sanktion · der Waffenstillstand ✓<br>`c1-07-konjunktiv-two-polite/word/der Waffenstillstand/translate`
+3. أي جملة صحيحة؟<br>Erklären Sie, inwieweit ist das möglich. · Erklären Sie, insoweit das möglich ist. · Erklären Sie, inwieweit das möglich ist. ✓ · Erklären Sie, inwieweit möglich ist das. (جديد)<br>`c1-01-insofar-clauses/support/7`
+4. ترجمة الرواية — **die Übersetzung \_\_\_ Romans**<br>den · des ✓ · der · dem (جديد)<br>`c1-11-nominal-style-complex/support/7`
+5. ما معنى هذه الكلمة؟ — **pointiert**<br>ويضاف إليه (في قائمة) · وفوق ذلك · وبهذا (نتيجة منطقية) · لاذع ومركّز (أسلوب) ✓<br>`c1-05-text-connectors/word/pointiert/meaning`
+6. لم يكن هناك ثلج، ونتيجة لذلك أُلغي السباق. — **Es gab keinen Schnee. \_\_\_ fiel das Rennen aus.**<br>Andernfalls (جديد) · Nichtsdestotrotz (جديد) · Gleichwohl (جديد) · Infolgedessen ✓<br>`c1-05-text-connectors/exercises/0`
+7. وفقاً للعقد هذا ممنوع. — **Gemäß \_\_\_ Vertrag ist das verboten.**<br>der (جديد) · den · des · dem ✓<br>`c1-13-rare-genitive-prepositions/exercises/2`
+8. أي جملة لها المعنى نفسه؟ — **Das dauert allenfalls eine Stunde.**<br>Das dauert höchstens eine Stunde. ✓ · Das dauert länger als eine Stunde. (جديد) · Das dauert genau eine Stunde. · Das dauert mindestens eine Stunde.<br>`c1-03-restrictive-connectors/exercises/4`
+9. ما جمع هذا الاسم؟ — **das Zugeständnis**<br>die Zugeständnisse ✓ · die Zugeständnise · die Zugeständnisses · die Zugeständnissen<br>`c1-07-konjunktiv-two-polite/word/das Zugeständnis/plural`
+10. يُقال إنّه غنيّ. — **Man sagt, dass er reich ist. Er \_\_\_ reich sein.**<br>muss · soll ✓ · darf (جديد) · will<br>`c1-09-subjective-modality-nuances/exercises/0`
+
+### c1-battle-04 · الربع 1
+
+1. عندي اقتراح صغير، لو سمحتم. — **Ich \_\_\_ einen kleinen Vorschlag.**<br>wäre · dürfte (جديد) · hätte ✓ · würde<br>`c1-07-konjunktiv-two-polite/support/0`
+2. كيف تقول «قرينة (دليل غير مباشر)» بالألمانية؟<br>die Festnahme · der Komplize · das Indiz ✓ · die Fahndung<br>`c1-09-subjective-modality-nuances/word/das Indiz/translate`
+3. ليس عنده شقّة، فضلاً عن بيت. — **Er hat keine Wohnung, \_\_\_ ein Haus.**<br>es sei denn (جديد) · ganz zu schweigen · erst recht nicht von · geschweige denn ✓<br>`c1-02-let-alone/exercises/0`
+4. أي جملة صحيحة؟<br>die Kontrolle das Gepäck · die Kontrolle des Gepäcks ✓ · die Kontrolle dem Gepäck · die Kontrolle den Gepäck (جديد)<br>`c1-11-nominal-style-complex/support/9`
+5. ما معنى هذه الكلمة؟ — **dementieren**<br>يكذّب (خبراً رسمياً) ✓ · يقتبس · يعترف (يُقرّ بـ) · يؤكّد بإلحاح<br>`c1-08-reported-speech-mixed/word/dementieren/meaning`
+6. كان الحساء بارداً، ومع ذلك أكله كلّه. — **Die Suppe war kalt, \_\_\_ aß er sie auf.**<br>infolgedessen · mithin · nichtsdestotrotz ✓ · demzufolge (جديد)<br>`c1-05-text-connectors/support/3`
+7. كونه شابّاً ساعده. — **Der \_\_\_, dass er jung war, half ihm.**<br>Zustand · Umstand ✓ · Anstand (جديد) · Abstand<br>`c1-14-verb-or-noun-balance/support/11`
+8. عمره 30 سنة على الأكثر، وبالتأكيد ليس أكبر. — **Er ist \_\_\_ 30 Jahre alt, sicher nicht älter.**<br>wenigstens (جديد) · zumindest · mindestens · höchstens ✓<br>`c1-03-restrictive-connectors/support/11`
+9. ما جمع هذا الاسم؟ — **der Absatzmarkt**<br>die Absatzmärkten · die Absatzmarkten · die Absatzmarkte · die Absatzmärkte ✓<br>`c1-12-genitive-attribute-chains/word/der Absatzmarkt/plural`
+10. يدّعي أنّه طبيب. — **Er behauptet, dass er Arzt ist. Er \_\_\_ Arzt sein.**<br>dürfte · will ✓ · darf (جديد) · soll<br>`c1-09-subjective-modality-nuances/exercises/1`
+
+### c1-battle-05 · الربع 1
+
+1. هل يمكنكم تصوّر العمل عندنا؟ — **Könnten Sie sich \_\_\_, bei uns zu arbeiten?**<br>vorstellt (جديد) · vorzustellen · vorgestellt · vorstellen ✓<br>`c1-07-konjunktiv-two-polite/support/4`
+2. كيف تقول «مدين» بالألمانية؟<br>die Vollmacht · der Gläubiger · der Schuldner ✓ · die Vereinbarung<br>`c1-13-rare-genitive-prepositions/word/der Schuldner/translate`
+3. الأجر منخفض، ناهيك عن أوقات العمل. — **Der Lohn ist niedrig, ganz zu schweigen \_\_\_ den Arbeitszeiten.**<br>aus (جديد) · über · mit · von ✓<br>`c1-02-let-alone/exercises/1`
+4. التقرير الذي نُشر أمس — **Der Bericht, der gestern veröffentlicht wurde, … → der gestern \_\_\_ Bericht**<br>veröffentlichte ✓ · veröffentlicht · veröffentlichende · veröffentlichten (جديد)<br>`c1-12-genitive-attribute-chains/exercises/1`
+5. ما معنى هذه الكلمة؟ — **die Patientenverfügung**<br>التبرّع بالأعضاء · تجربة على الحيوانات · القتل الرحيم · وصيّة طبّية (قرارات المريض مسبقاً) ✓<br>`c1-10-hedging/word/die Patientenverfügung/meaning`
+6. وعلاوة على ذلك تبحث الشركة عن موظّفين جدد. — **Des Weiteren \_\_\_ die Firma neue Mitarbeiter.**<br>sucht ✓ · suchend (جديد) · gesucht · suchen<br>`c1-05-text-connectors/support/11`
+7. حوّل إلى أسلوب اسمي: — **weil sie erfolgreich ist**<br>trotz ihres Erfolgs · wegen ihres Erfolgs ✓ · während ihres Erfolgs (جديد) · nach ihrem Erfolg<br>`c1-14-verb-or-noun-balance/support/6`
+8. إن احتجتم إلى مساعدة فاضغطوا هذا الزرّ. — **\_\_\_ Sie Hilfe brauchen, drücken Sie diesen Knopf.**<br>Hätten (جديد) · Sollten ✓ · Wären · Wenn sollten<br>`c1-04-zero-conditional-inversion/exercises/0`
+9. ما جمع هذا الاسم؟ — **der Umstand**<br>die Umständen · die Umstande · die Umständer · die Umstände ✓<br>`c1-14-verb-or-noun-balance/word/der Umstand/plural`
+10. تشير الأرقام إلى أنّ العلاج يفيد. — **Die Zahlen deuten darauf \_\_\_, dass die Therapie hilft.**<br>her (جديد) · hin ✓ · an · aus<br>`c1-10-hedging/exercises/0`
+
+### c1-battle-06 · الربع 2
+
+1. أي جملة صحيحة؟<br>Mein Bruder, ein guter Koch, lebt in Bern. ✓ · Mein Bruder ein guter Koch lebt, in Bern. (جديد) · Mein Bruder, ein guter Koch lebt in Bern. · Mein Bruder ein guter Koch, lebt in Bern.<br>`c1-20-apposition-complex/support/5`
+2. كيف تقول «عمود (في مبنى)» بالألمانية؟<br>die Säule ✓ · die Fassade · das Gewölbe · der Baustil<br>`c1-16-multi-part-attributes/word/die Säule/translate`
+3. انطلق الإصلاح سنة 2019. — **Die Reform \_\_\_ 2019 in Gang.**<br>setzte · kam ✓ · nahm · brachte (جديد)<br>`c1-15-functional-verb-advanced/exercises/0`
+4. مشجّع متعصّب منذ زمن — **ein \_\_\_ Fan**<br>ausgefleischter (جديد) · fleischiger · verfleischter · eingefleischter ✓<br>`c1-24-collocations/support/0`
+5. ما معنى هذه الكلمة؟ — **schlendern**<br>يُسرع (في الذهاب) · يتمشّى على مهل ✓ · يتسلّل · يترنّح<br>`c1-21-synonyms-nuance/word/schlendern/meaning`
+6. يزداد عدد الذين يطلبون المساعدة. — **Die Zahl \_\_\_, die Hilfe suchen, wächst.**<br>deren · denen (جديد) · dessen · derer ✓<br>`c1-18-rare-relatives/support/9`
+7. النبرة هي ما يزعجني. — **Es ist der Ton, \_\_\_ mich stört.**<br>der ✓ · den · dem (جديد) · was<br>`c1-26-word-order-emphasis/support/3`
+8. نجحت في الامتحان، وهو ما يسرّ الجميع. — **Sie hat die Prüfung bestanden, \_\_\_ alle freut.**<br>weshalb · das · wofür (جديد) · was ✓<br>`c1-17-relative-continuing/exercises/0`
+9. ما جمع هذا الاسم؟ — **der Meinungsumschwung**<br>die Meinungsumschwunge · die Meinungsumschwünge ✓ · die Meinungsumschwüngen · die Meinungsumschwungen<br>`c1-17-relative-continuing/word/der Meinungsumschwung/plural`
+10. المجلّد الأول من الموسوعة من A إلى C. — **Der erste \_\_\_ des Lexikons geht von A bis C.**<br>Bänder · Bände (جديد) · Bande · Band ✓<br>`c1-22-homonyms-false-friends/support/3`
+
+### c1-battle-07 · الربع 2
+
+1. الرضيع نائم، اهمسوا من فضلكم! — **Das Baby schläft, bitte \_\_\_ Sie!**<br>jammern · schreien (جديد) · brüllen · flüstern ✓<br>`c1-21-synonyms-nuance/exercises/0`
+2. كيف تقول «إنجاز (للمجتمع)» بالألمانية؟<br>die Dampfmaschine · die Errungenschaft ✓ · das Patent · die Revolution<br>`c1-17-relative-continuing/word/die Errungenschaft/translate`
+3. أدّى الإضراب إلى توقّف حركة المرور. — **Der Streik brachte den Verkehr zum \_\_\_.**<br>Erleben · Erliegen ✓ · Unterliegen · Erlernen (جديد)<br>`c1-15-functional-verb-advanced/exercises/1`
+4. قال الكلام الصحيح تماماً. أصاب كبد الحقيقة. — **Er sagte genau das Richtige. Er traf den \_\_\_ auf den Kopf.**<br>Stein · Hammer · Zahn (جديد) · Nagel ✓<br>`c1-25-idioms-advanced/exercises/0`
+5. ما معنى هذه الكلمة؟ — **der Nachlass**<br>وصيّ (على قاصر) · جدّ أعلى (سلف) · تركة ✓ · البحث في الأنساب<br>`c1-22-homonyms-false-friends/word/der Nachlass/meaning`
+6. ما إن وصل إلى البيت حتى نام. — **Kaum zu Hause \_\_\_, schlief er ein.**<br>anzukommen (جديد) · angekommen ✓ · ankam · ankommend<br>`c1-19-participial-clauses/exercises/0`
+7. فناجين القهوة وأكواب الشاي في الخزانة. — **Kaffee- und \_\_\_ stehen im Schrank.**<br>Tee · Tassen Tee · Teetassen ✓ · Tee- (جديد)<br>`c1-27-ellipsis/support/5`
+8. نزل مطر غزير، ولذلك أُلغي الحفل. — **Es regnete stark, \_\_\_ das Fest ausfiel.**<br>womit · was · worüber (جديد) · weshalb ✓<br>`c1-17-relative-continuing/exercises/1`
+9. ما جمع هذا الاسم؟ — **das Lebenswerk**<br>die Lebenswerken · die Lebenswerke ✓ · die Lebenswerker · die Lebenswerks<br>`c1-19-participial-clauses/word/das Lebenswerk/plural`
+10. شرحت كل شيء بكلام قليل. — **Mit wenigen \_\_\_ erklärte sie alles.**<br>Worten ✓ · Wort · Wörtern · Wörter (جديد)<br>`c1-22-homonyms-false-friends/support/8`
+
+### c1-battle-08 · الربع 2
+
+1. يرتكب خطأ (رسمي) — **einen Fehler \_\_\_ (formell)**<br>begehen ✓ · ausüben (جديد) · leisten · treiben<br>`c1-21-synonyms-nuance/support/11`
+2. كيف تقول «قائد أوركسترا» بالألمانية؟<br>der Dirigent ✓ · das Streichquartett · der Virtuose · die Partitur<br>`c1-20-apposition-complex/word/der Dirigent/translate`
+3. قوبلت الفكرة بالرفض. — **Die Idee stieß \_\_\_ Ablehnung.**<br>an · auf ✓ · in · über (جديد)<br>`c1-15-functional-verb-advanced/support/11`
+4. تكلّمت بلا تحضير، ارتجالاً. — **Sie sprach ohne Vorbereitung, aus dem \_\_\_.**<br>Stehplatz · Reifen · Steigbügel (جديد) · Stegreif ✓<br>`c1-25-idioms-advanced/exercises/2`
+5. ما معنى هذه الكلمة؟ — **hervorrufen**<br>يزدهر (يتفتّح) · يتقبّل (بلا اعتراض) · ينضج (مع الوقت) · يسبّب (ردّة فعل) ✓<br>`c1-23-verb-prefix-nuance/word/hervorrufen/meaning`
+6. بصراحة، أنا خائف. — **Offen \_\_\_, habe ich Angst.**<br>sagen · gesagt ✓ · sagend · sagte (جديد)<br>`c1-19-participial-clauses/support/9`
+7. أشكرك وأحبّك. — **Ich danke dir und liebe \_\_\_.**<br>dir · du · dich ✓ · dein (جديد)<br>`c1-27-ellipsis/support/9`
+8. نالت جائزة، وهي فخورة بذلك جدّاً. — **Sie bekam einen Preis, \_\_\_ sie sehr stolz ist.**<br>woran (جديد) · womit · worauf ✓ · worüber<br>`c1-17-relative-continuing/support/7`
+9. ما جمع هذا الاسم؟ — **der Taktstock**<br>die Taktstocken · die Taktstöcken · die Taktstöcke ✓ · die Taktstocke<br>`c1-20-apposition-complex/word/der Taktstock/plural`
+10. تخفّ الآلام ببطء. — **Die Schmerzen klingen langsam \_\_\_.**<br>hervor (جديد) · ab ✓ · hin · auf<br>`c1-23-verb-prefix-nuance/exercises/0`
+
+### c1-battle-09 · الربع 2
+
+1. ردّت بهدوء: «لي رأي آخر». — **„Ich bin anderer Meinung“, \_\_\_ sie ruhig.**<br>brüllte (جديد) · entgegnete ✓ · jammerte · stammelte<br>`c1-21-synonyms-nuance/support/0`
+2. كيف تقول «نداء (دعوة إلى فعل)» بالألمانية؟<br>das Plädoyer · der Appell ✓ · der Redner · das Charisma<br>`c1-26-word-order-emphasis/word/der Appell/translate`
+3. القصر الذي بُني سنة 1750 ثم دُمّر — **das 1750 \_\_\_, später zerstörte Schloss**<br>erbauende · erbaut · erbaute ✓ · erbauten (جديد)<br>`c1-16-multi-part-attributes/exercises/1`
+4. كانت النتيجة معلّقة. — **Das Ergebnis stand auf \_\_\_ Schneide.**<br>Nadels · Schwertes · Messers ✓ · Säbels (جديد)<br>`c1-25-idioms-advanced/support/4`
+5. ما معنى هذه الكلمة؟ — **einprägsam**<br>لافت جدّاً (يثير ضجّة) · مثير بشكل رخيص · مباشر وصارخ (في الإعلان) · سهل الحفظ (يعلق في الذاكرة) ✓<br>`c1-27-ellipsis/word/einprägsam/meaning`
+6. كتبت إلى السيّدة كليه، مديرة الجوقة. — **Ich schrieb Frau Klee, \_\_\_ Leiterin des Chors.**<br>den · der ✓ · dem (جديد) · die<br>`c1-20-apposition-complex/exercises/0`
+7. أعتقد أنّ الطفل الذي يبكي هناك يبحث عن أمّه. — **Ich glaube, dass das Kind, das dort weint, seine Mutter \_\_\_.**<br>sucht ✓ · sucht es · gesucht (جديد) · suchen<br>`c1-28-long-sentences/exercises/1`
+8. أساعد أولئك الذين يحتاجون إلى مساعدة. — **Ich helfe \_\_\_, die Hilfe brauchen.**<br>denjenigen ✓ · derjenige · diejenigen · desjenigen (جديد)<br>`c1-18-rare-relatives/exercises/1`
+9. ما جمع هذا الاسم؟ — **der Vertrauensbruch**<br>die Vertrauensbruche · die Vertrauensbruchen · die Vertrauensbrücher · die Vertrauensbrüche ✓<br>`c1-24-collocations/word/der Vertrauensbruch/plural`
+10. سبّب كلامه غضباً كبيراً. — **Seine Worte riefen großen Ärger \_\_\_.**<br>entlang (جديد) · hervor ✓ · zurecht · hinaus<br>`c1-23-verb-prefix-nuance/exercises/1`
+
+### c1-battle-10 · الربع 2
+
+1. تعزف الفرقة اليوم في النادي. — **\_\_\_ Band spielt heute im Klub.**<br>Die ✓ · Der · Den (جديد) · Das<br>`c1-22-homonyms-false-friends/exercises/1`
+2. كيف تقول «العقل (الحكمة)» بالألمانية؟<br>die Moral · das Unterbewusstsein · das Dasein · die Vernunft ✓<br>`c1-28-long-sentences/word/die Vernunft/translate`
+3. لوحة مرسومة باليد — **ein von Hand \_\_\_ Bild**<br>gemaltes ✓ · gemalt · gemaltem (جديد) · malendes<br>`c1-16-multi-part-attributes/support/1`
+4. أمّا بخصوص التكاليف فهناك أخبار جيّدة. — **\_\_\_ die Kosten betrifft, gibt es gute Nachrichten.**<br>Wer · Das · Was ✓ · Wie (جديد)<br>`c1-26-word-order-emphasis/exercises/0`
+5. ما معنى هذه الكلمة؟ — **entwurzelt**<br>متجذّر · مبتذل (مليء بالكليشيهات) · مقتلَع من جذوره ✓ · تابع له (ينتمي إليه)<br>`c1-18-rare-relatives/word/entwurzelt/meaning`
+6. ساعد صديقه، وهو عازف كمان شابّ. — **Er half seinem Freund, \_\_\_ jungen Geiger.**<br>eines (جديد) · ein · einen · einem ✓<br>`c1-20-apposition-complex/support/0`
+7. البيت الذي وُلد فيه خالٍ. — **Das Haus, in \_\_\_ er geboren wurde, steht leer.**<br>dem ✓ · den · der (جديد) · das<br>`c1-28-long-sentences/exercises/2`
+8. يقول الجملة نفسها منذ سنوات. — **Er sagt seit Jahren immer \_\_\_ Satz.**<br>derselbe · desselben (جديد) · demselben · denselben ✓<br>`c1-18-rare-relatives/support/4`
+9. ما جمع هذا الاسم؟ — **das Schlagwort**<br>die Schlagworter · die Schlagwörte · die Schlagwörter ✓ · die Schlagwörtern<br>`c1-27-ellipsis/word/das Schlagwort/plural`
+10. شكّ موظّف الجمارك في الأمر وفتح الحقيبة. — **Der Zöllner \_\_\_ Verdacht und öffnete den Koffer.**<br>trug · schöpfte ✓ · machte · hielt (جديد)<br>`c1-24-collocations/exercises/0`
+
+### c1-battle-11 · الربع 3
+
+1. عندي انطباع بأنّ شيئاً ليس على ما يرام. — **Ich habe den \_\_\_, dass etwas nicht stimmt.**<br>Ausdruck · Eindruck ✓ · Nachdruck (جديد) · Abdruck<br>`c1-35-politeness-conflict/exercises/1`
+2. كيف تقول «فقرة» بالألمانية؟<br>die Klammer · der Doppelpunkt · der Absatz ✓ · der Gedankenstrich<br>`c1-30-punctuation/word/der Absatz/translate`
+3. أريد أن أقول ما يلي: لقد فزنا! — **Ich möchte \_\_\_ sagen: Wir haben gewonnen!**<br>Derartiges (جديد) · Letzteres · Folgendes ✓ · Ersteres<br>`c1-29-text-reference/exercises/1`
+4. يعود الحادث إلى الجليد على الطريق. — **Der Unfall ist \_\_\_ Glatteis zurückzuführen.**<br>von (جديد) · aus · auf ✓ · zu<br>`c1-39-cause-effect-science/exercises/0`
+5. ما معنى هذه الكلمة؟ — **die Untertreibung**<br>مبالغة · فكاهة سوداء (في وضع يائس) · الكاباريه السياسي (عرض ساخر) · تهوين (قول أقلّ من الواقع) ✓<br>`c1-31-irony/word/die Untertreibung/meaning`
+6. بحثت أمس عن الاسم في غوغل. — **Gestern hat sie den Namen \_\_\_.**<br>googeln · gegoogelt ✓ · googelte (جديد) · googelt<br>`c1-33-register-youth-slang/exercises/1`
+7. تأخّر نصف الضيوف. — **Die \_\_\_ der Gäste kam zu spät.**<br>Halben (جديد) · Halbe · Halb · Hälfte ✓<br>`c1-40-numbers-data-language/support/10`
+8. أين الفاصلة صحيحة؟<br>Es ist verboten hier, zu parken. · Es ist, verboten hier zu parken. · Es ist verboten hier zu, parken. (جديد) · Es ist verboten, hier zu parken. ✓<br>`c1-30-punctuation/support/6`
+9. ما جمع هذا الاسم؟ — **das Feindbild**<br>die Feindbilds · die Feindbilden · die Feindbilder ✓ · die Feindbilde<br>`c1-32-euphemisms/word/das Feindbild/plural`
+10. يكتب كيرن أنّ الطريقة قديمة. — **Kern schreibt, die Methode \_\_\_ veraltet.**<br>wären (جديد) · sein · sei ✓ · seien<br>`c1-37-quoting-sources/exercises/0`
+
+### c1-battle-12 · الربع 3
+
+1. معكم حق، في هذا شيء من الصحّة. — **Sie haben recht, da ist etwas \_\_\_.**<br>dran ✓ · drüber (جديد) · drauf · drin<br>`c1-35-politeness-conflict/support/8`
+2. كيف تقول «كبش فداء» بالألمانية؟<br>der Sündenbock ✓ · der Schlichter · der Nörgler · der Dickkopf<br>`c1-34-particles-advanced/word/der Sündenbock/translate`
+3. البيت كبير. وعلاوة على ذلك له حديقة. — **Das Haus ist groß. \_\_\_ hat es einen Garten.**<br>Letzteres · Darüber hinaus ✓ · Demgegenüber · Andernfalls (جديد)<br>`c1-29-text-reference/support/6`
+4. نتجت عن المطر فيضانات. — **Der Regen hatte Hochwasser \_\_\_ Folge.**<br>von (جديد) · in (جديد) · zur ✓ · im (جديد)<br>`c1-39-cause-effect-science/exercises/1`
+5. ما معنى هذه الكلمة؟ — **diffamieren**<br>يشوّه سمعة ✓ · يروّج لـ (فكرة) · يجمّل (الواقع) · يتلاعب بـ<br>`c1-32-euphemisms/word/diffamieren/meaning`
+6. في رسالة إلى المصرف لا نكتب «Hi Leute» بل التحيّة الرسمية. — **In einem Brief an die Bank schreibt man nicht „Hi Leute“, sondern „Sehr \_\_\_ Damen und Herren“.**<br>nette · ehrliche (جديد) · geehrte ✓ · liebe<br>`c1-33-register-youth-slang/support/12`
+7. تستعمل الكاتبة لغة بسيطة. — **Die Autorin bedient sich \_\_\_ einfachen Sprache.**<br>einem · eine · einer ✓ · eines (جديد)<br>`c1-41-literary-analysis/exercises/0`
+8. رائع، والآن فرغت البطّارية أيضاً! — **Na \_\_\_, jetzt ist auch noch der Akku leer!**<br>schlecht · böse (جديد) · traurig · toll ✓<br>`c1-31-irony/exercises/2`
+9. ما جمع هذا الاسم؟ — **der Dickkopf**<br>die Dickköpfe ✓ · die Dickkopfe · die Dickköpfer · die Dickkopfen<br>`c1-34-particles-advanced/word/der Dickkopf/plural`
+10. حسب دراسة جديدة نشرب أقلّ من اللازم. — **\_\_\_ einer neuen Studie trinken wir zu wenig.**<br>Durch (جديد) · Für (جديد) · Ohne (جديد) · Laut ✓<br>`c1-37-quoting-sources/exercises/2`
+
+### c1-battle-13 · الربع 3
+
+1. تستند النظرية إلى بيانات قديمة. — **Die Theorie beruht \_\_\_ alten Daten.**<br>von · aus · auf ✓ · an (جديد)<br>`c1-36-academic-style/exercises/0`
+2. كيف تقول «تقرير خبير» بالألمانية؟<br>das Plagiat · das Urheberrecht · das Gutachten ✓ · die Fachzeitschrift<br>`c1-37-quoting-sources/word/das Gutachten/translate`
+3. بماذا نعوّض الجملة الأولى؟ — **Immer mehr junge Leute ziehen in die Stadt. \_\_\_ macht den Dörfern Sorgen.**<br>Dieses Gebäude (جديد) · Dieses Mädchen · Diese Entwicklung ✓ · Dieser Gegenstand<br>`c1-29-text-reference/exercises/2`
+4. تجعل الإشارة الجديدة الحوادث أقلّ. — **Die neue Ampel \_\_\_, dass weniger Unfälle passieren.**<br>beruht · bewirkt ✓ · erfolgt (جديد) · führt<br>`c1-39-cause-effect-science/support/6`
+5. ما معنى هذه الكلمة؟ — **umfassen**<br>يضمّ ✓ · يقسّم (إلى مجموعات) · يعرّف (مصطلحاً) · يصنّف<br>`c1-38-defining-classifying/word/umfassen/meaning`
+6. اتّصل في وقت ما إن كان عندك وقت! — **Ruf \_\_\_ mal an, wenn du Zeit hast!**<br>denn · doch ✓ · wohl (جديد) · etwa<br>`c1-34-particles-advanced/exercises/0`
+7. ترمز الصورة إلى الحرّية. — **Das Bild \_\_\_ für die Freiheit.**<br>setzt (جديد) · steht ✓ · liegt · stellt<br>`c1-41-literary-analysis/support/10`
+8. أي جملة لها المعنى نفسه؟ — **Das war keine schlechte Leistung.**<br>Das war eine schlechte Leistung. · Das war keine Leistung. · Das war eine gute Leistung. ✓ · Das war eine sehr schwache Leistung. (جديد)<br>`c1-31-irony/support/6`
+9. ما جمع هذا الاسم؟ — **die Führungskraft**<br>die Führungskräfte ✓ · die Führungskräften · die Führungskrafte · die Führungskraften<br>`c1-35-politeness-conflict/word/die Führungskraft/plural`
+10. الاقتباس خاطئ في نصّه، كلمة ناقصة. — **Das Zitat ist im \_\_\_ falsch, ein Wort fehlt.**<br>Wortwitz (جديد) · Wortlaut ✓ · Wortschatz · Wortspiel<br>`c1-37-quoting-sources/support/14`
+
+### c1-battle-14 · الربع 3
+
+1. يعرض الكاتب أسبابه بالتفصيل. — **Der Autor \_\_\_ seine Gründe ausführlich dar.**<br>setzt (جديد) · legt ✓ · stellt ab · liegt<br>`c1-36-academic-style/support/3`
+2. كيف تقول «انحراف (عن قيمة)» بالألمانية؟<br>die Wahrscheinlichkeit · der Mittelwert · die Fehlerquote · die Abweichung ✓<br>`c1-40-numbers-data-language/word/die Abweichung/translate`
+3. أعتقد أنّه نائم. — **Ich glaube, \_\_\_ er schläft.**<br>dass ✓ · daß es · das · was (جديد)<br>`c1-30-punctuation/exercises/0`
+4. ارتفعت النسبة من 20 إلى 25 بالمئة، أي بخمس نقاط مئوية. — **Die Quote stieg von 20 auf 25 Prozent, also um fünf \_\_\_.**<br>Prozentpunkte ✓ · Prozent · Prozentzahl (جديد) · Prozente mehr<br>`c1-40-numbers-data-language/exercises/1`
+5. ما معنى هذه الكلمة؟ — **der Energieträger**<br>انبعاث · نقطة تحوّل (لا رجوع بعدها) · شرارة (ما يبدأ الحدث) · مصدر طاقة (مادّة تحمل الطاقة) ✓<br>`c1-39-cause-effect-science/word/der Energieträger/meaning`
+6. إيّاك أن تلمس هذا، إنّه ساخن! — **Fass das \_\_\_ nicht an, es ist heiß!**<br>etwa · bloß ✓ · denn (جديد) · ruhig<br>`c1-34-particles-advanced/exercises/1`
+7. حلّ الظلام وسكتت الطيور. (صيغة قديمة) — **Es \_\_\_ dunkel, und die Vögel schwiegen. (alte Form)**<br>war gewesen · ward ✓ · ist · wird (جديد)<br>`c1-42-poetic-language/exercises/2`
+8. «يحرّر» أجمل وقعاً من «يسرّح». — **„Freisetzen“ klingt besser als „\_\_\_“.**<br>anstellen (جديد) · entlassen ✓ · befördern · einstellen<br>`c1-32-euphemisms/exercises/1`
+9. ما جمع هذا الاسم؟ — **das Literaturverzeichnis**<br>die Literaturverzeichnisse ✓ · die Literaturverzeichnissen · die Literaturverzeichnise · die Literaturverzeichnisses<br>`c1-37-quoting-sources/word/das Literaturverzeichnis/plural`
+10. نقصد بالزاحف حيواناً ذا جلد جافّ. — **Unter einem Reptil \_\_\_ man ein Tier mit trockener Haut.**<br>bezeichnet · gilt · versteht ✓ · nennt (جديد)<br>`c1-38-defining-classifying/exercises/0`
+
+### c1-battle-15 · الربع 3
+
+1. يمكن التمييز بين مجموعتين. — **\_\_\_ kann zwei Gruppen unterscheiden.**<br>Uns (جديد) · Man ✓ · Einen (جديد) · Dich (جديد)<br>`c1-36-academic-style/support/1`
+2. كيف تقول «مقطع (من قصيدة أو أغنية)» بالألمانية؟<br>der Vers · das Versmaß · der Reim · die Strophe ✓<br>`c1-42-poetic-language/word/die Strophe/translate`
+3. الفستان الذي تلبسه جديد. — **Das Kleid, \_\_\_ sie trägt, ist neu.**<br>das ✓ · was · dass · welche (جديد)<br>`c1-30-punctuation/exercises/1`
+4. المحرّك الجديد أقوى بمرّتين من القديم. — **Der neue Motor ist doppelt \_\_\_ stark wie der alte.**<br>zu · als · wie (جديد) · so ✓<br>`c1-40-numbers-data-language/support/6`
+5. ما معنى هذه الكلمة؟ — **das Lehnwort**<br>كلمة دخيلة (مقترضة) ✓ · لغة الاختصاص · كلمة على الموضة · اختصار<br>`c1-33-register-youth-slang/word/das Lehnwort/meaning`
+6. ماذا حدث هنا؟ (بدهشة) — **Was ist \_\_\_ hier passiert?**<br>denn ✓ · ruhig · bloß nicht · doch (جديد)<br>`c1-34-particles-advanced/support/5`
+7. أبحرت السفن نحو الشمال. (كلمة قديمة) — **Die Schiffe fuhren \_\_\_ Norden. (alte Form)**<br>gen ✓ · an (جديد) · zu · bei<br>`c1-42-poetic-language/support/8`
+8. نقول «إقامة كبار السنّ» بدل هذه الكلمة. — **„Seniorenresidenz“ sagt man statt „\_\_\_“.**<br>Altersheim ✓ · Kinderheim · Krankenhaus · Studentenheim (جديد)<br>`c1-32-euphemisms/support/1`
+9. ما جمع هذا الاسم؟ — **der Algorithmus**<br>die Algorithmen ✓ · die Algorithmus · die Algorithmi · die Algorithmusse<br>`c1-40-numbers-data-language/word/der Algorithmus/plural`
+10. تضمّ الدورة عشر وحدات. — **Der Kurs \_\_\_ zehn Einheiten.**<br>zählt zu · umfasst ✓ · besteht (جديد) · gehört<br>`c1-38-defining-classifying/support/5`
+
+### c1-battle-16 · الربع 4
+
+1. ألمانيا جمهورية مثلها مثل النمسا. — **Ebenso \_\_\_ Österreich ist auch Deutschland eine Republik.**<br>so · als · wie ✓ · dass (جديد)<br>`c1-48-political-system/support/11`
+2. كيف تقول «سيناريو» بالألمانية؟<br>das Drehbuch ✓ · die Besetzung · die Verfilmung · das Bühnenbild<br>`c1-44-film-theatre-review/word/das Drehbuch/translate`
+3. عندما وصلت كان القطار قد غادر. — **Als sie ankam, \_\_\_ der Zug schon abgefahren.**<br>hat (جديد) · hatte · war ✓ · ist<br>`c1-43-past-tenses-narrative/exercises/0`
+4. تختلف الآراء في هذه المسألة. — **In dieser Frage gehen die Meinungen \_\_\_.**<br>übereinander (جديد) · durcheinander · auseinander ✓ · zusammen<br>`c1-52-summarizing-multiple-sources/support/7`
+5. ما معنى هذه الكلمة؟ — **anpassungsfähig**<br>مضياف · معتاد (سائد) · سريع التأقلم ✓ · منفتح على العالم<br>`c1-45-culture-comparison/word/anpassungsfähig/meaning`
+6. ما المقابل في ألمانيا؟ — **der Paradeiser**<br>die Paprika · die Kartoffel (جديد) · die Tomate ✓ · das Paradies<br>`c1-46-austrian-swiss-german/exercises/0`
+7. كان الضوء ساطعاً لدرجة أنّه أغمض عينيه. — **Das Licht war so \_\_\_, dass er die Augen schloss.**<br>grell ✓ · dunkel · schummrig · matt (جديد)<br>`c1-54-creative-writing/support/5`
+8. في بعض العائلات من المعتاد أن يصلّوا قبل الأكل. — **In manchen Familien ist es \_\_\_, vor dem Essen zu beten.**<br>übel · übrig (جديد) · üblich ✓ · möglichst<br>`c1-45-culture-comparison/exercises/0`
+9. ما جمع هذا الاسم؟ — **die Siegermacht**<br>die Siegermachte · die Siegermachten · die Siegermächte ✓ · die Siegermächten<br>`c1-43-past-tenses-narrative/word/die Siegermacht/plural`
+10. أجيبوا من فضلكم حتى 8 أبريل. — **Bitte antworten Sie bis \_\_\_ 8. April.**<br>im · zur (جديد) · am · zum ✓<br>`c1-50-work-culture/support/13`
+
+### c1-battle-17 · الربع 4
+
+1. يتقدّم بطلب منحة. — **Er bewirbt sich \_\_\_ ein Stipendium.**<br>um ✓ · nach · an · über (جديد)<br>`c1-49-education-science-system/exercises/0`
+2. كيف تقول «استفتاء شعبي» بالألمانية؟<br>die Fraktion · die Gewaltenteilung · der Volksentscheid ✓ · der Wahlkampf<br>`c1-48-political-system/word/der Volksentscheid/translate`
+3. كان الشارع مبلّلاً. كانت قد أمطرت في الليل. — **Die Straße war nass. Es \_\_\_ in der Nacht geregnet.**<br>hatte ✓ · war (جديد) · würde (جديد) · wurde (جديد)<br>`c1-43-past-tenses-narrative/support/0`
+4. لنعد إلى الموضوع: كم يكلّف؟ — **Um \_\_\_ das Thema zurückzukommen: Was kostet es?**<br>auf ✓ · zu · über · an (جديد)<br>`c1-53-free-speech-discussion/exercises/0`
+5. ما معنى هذه الكلمة؟ — **die Exzellenz**<br>أهلية الدراسة الجامعية · إلزامية الحضور · التميّز (العلمي) ✓ · التأهيل للأستاذية<br>`c1-49-education-science-system/word/die Exzellenz/meaning`
+6. في هامبورغ يقولون هذه التحيّة طوال اليوم. — **In Hamburg sagt man den ganzen Tag „\_\_\_“.**<br>Moin ✓ · Grüß Gott · Grüezi · Servus (جديد)<br>`c1-47-regional-spoken/exercises/2`
+7. كانت يداه خشنتين كلحاء الشجر. — **Seine Hände waren \_\_\_ wie Baumrinde.**<br>rau ✓ · glatt · samtig · seidig (جديد)<br>`c1-54-creative-writing/support/6`
+8. حسب تجربتي كثيرون متحفّظون في البداية. — **Meiner Erfahrung \_\_\_ sind viele am Anfang zurückhaltend.**<br>mit · bei (جديد) · nach ✓ · aus<br>`c1-45-culture-comparison/exercises/2`
+9. ما جمع هذا الاسم؟ — **das Spital**<br>die Spitalen · die Spitälen · die Spitals · die Spitäler ✓<br>`c1-46-austrian-swiss-german/word/das Spital/plural`
+10. يُردّ على ذلك بأنّ الكاميرات تخطئ أيضاً. — **Dem ist \_\_\_, dass auch Kameras Fehler machen.**<br>entgegenzuhalten ✓ · entgegenzuhaltend (جديد) · entgegenhalten (جديد) · entgegenhält (جديد)<br>`c1-51-argumentative-text/exercises/0`
+
+### c1-battle-18 · الربع 4
+
+1. عليها أن تجتاز ثلاثة امتحانات في يوليو. — **Im Juli muss sie drei Prüfungen \_\_\_.**<br>auflegen · anlegen (جديد) · hinlegen · ablegen ✓<br>`c1-49-education-science-system/support/11`
+2. كيف تقول «صاحب مهنة حرّة» بالألمانية؟<br>der Freiberufler ✓ · der Strukturwandel · der Protokollant · die Digitalisierung<br>`c1-50-work-culture/word/der Freiberufler/translate`
+3. تعرّفت هناك إلى رجل ستتزوّجه لاحقاً. — **Sie lernte dort einen Mann kennen, den sie später heiraten \_\_\_.**<br>soll · sollte ✓ · hat · solle (جديد)<br>`c1-43-past-tenses-narrative/support/11`
+4. دعوني أكمل كلامي من فضلكم! — **Lassen Sie mich bitte \_\_\_!**<br>ausreden ✓ · überreden · bereden · verabreden (جديد)<br>`c1-53-free-speech-discussion/exercises/2`
+5. ما معنى هذه الكلمة؟ — **die Abwägung**<br>الحقوق المدنية · موازنة (بين أمرين) ✓ · مراقبة (من سلطة أو شركة) · مجال توتّر (بين قيمتين)<br>`c1-51-argumentative-text/word/die Abwägung/meaning`
+6. كتابةً: أبقى لأنّ المكان يعجبني. — **Schriftlich: Ich bleibe, weil es mir hier \_\_\_.**<br>gefallen · gefällst · gefalle (جديد) · gefällt ✓<br>`c1-47-regional-spoken/support/14`
+7. الرياض نوع من البيوت في وسطه فناء. — **Ein Riad ist eine \_\_\_ Stadthaus mit einem Hof in der Mitte.**<br>Weise (جديد) · Art ✓ · Typ (جديد) · Gattungen (جديد)<br>`c1-55-mediation-translation/exercises/1`
+8. لم يقل شيئاً. لم يكن صمته نعم بل لا مهذّبة. — **Er sagte nichts. Sein Schweigen war kein Ja, \_\_\_ ein höfliches Nein.**<br>oder · aber · sondern ✓ · denn (جديد)<br>`c1-45-culture-comparison/support/9`
+9. ما جمع هذا الاسم؟ — **der Schrebergarten**<br>die Schrebergarten · die Schrebergärter · die Schrebergärten ✓ · die Schrebergartens<br>`c1-47-regional-spoken/word/der Schrebergarten/plural`
+10. من المنطقي أن نسأل المواطنين أنفسهم. — **Es liegt \_\_\_, die Bürger selbst zu fragen.**<br>nahe ✓ · beinahe (جديد) · nahezu (جديد) · nebenan (جديد)<br>`c1-51-argumentative-text/exercises/2`
+
+### c1-battle-19 · الربع 4
+
+1. تقدّم بطلب منحة. — **Er hat sich um ein Stipendium \_\_\_.**<br>bewirbt (جديد) · geworben · beworben ✓ · bewerbt<br>`c1-49-education-science-system/support/10`
+2. كيف تقول «مسبّب المرض (جرثومة)» بالألمانية؟<br>der Erreger ✓ · die Immunität · die Epidemie · die Quarantäne<br>`c1-52-summarizing-multiple-sources/word/der Erreger/translate`
+3. مهما كان الكتاب مشوّقاً، فالفيلم ضعيف. — **\_\_\_ spannend das Buch auch ist, so schwach ist der Film.**<br>So ✓ · Zwar · Als (جديد) · Sehr<br>`c1-44-film-theatre-review/exercises/0`
+4. يتهرّب الوزير من السؤال. — **Der Minister \_\_\_ der Frage aus.**<br>wartet (جديد) · weint · weckt · weicht ✓<br>`c1-53-free-speech-discussion/support/12`
+5. ما معنى هذه الكلمة؟ — **abschweifen**<br>يعود إلى (موضوع) · يدير (نقاشاً أو برنامجاً) · يخرج عن الموضوع ✓ · يقاطع شخصاً (في كلامه)<br>`c1-53-free-speech-discussion/word/abschweifen/meaning`
+6. يُنتخب البوندستاغ لأربع سنوات. — **Der Bundestag wird \_\_\_ vier Jahre gewählt.**<br>auf ✓ · an (جديد) · seit · in<br>`c1-48-political-system/exercises/0`
+7. الكسكسي يشبه معكرونة دقيقة جدّاً. — **Couscous ist \_\_\_ mit sehr feinen Nudeln.**<br>vergleichbar ✓ · ungleich · verglichen · Vergleich (جديد)<br>`c1-55-mediation-translation/support/4`
+8. إنسبروك، النمسا: وقف ساعات تحت المطر. (الاستعمال في الجنوب) — **Innsbruck, Österreich: Er \_\_\_ stundenlang im Regen gestanden.**<br>wird · ist ✓ · hat · würde (جديد)<br>`c1-46-austrian-swiss-german/support/4`
+9. ما جمع هذا الاسم؟ — **der Auslandsaufenthalt**<br>die Auslandsaufenthalten · die Auslandsaufenthalts · die Auslandsaufenthalte ✓ · die Auslandsaufenthälte<br>`c1-49-education-science-system/word/der Auslandsaufenthalt/plural`
+10. وأخيراً لا آخراً تتأثّر البيئة أيضاً. — **Nicht \_\_\_ ist auch die Umwelt betroffen.**<br>schließlich (جديد) · zuerst · endlich · zuletzt ✓<br>`c1-51-argumentative-text/support/14`
+
+### c1-battle-20 · الربع 4
+
+1. إشارةً إلى طلبكم نرسل لكم الأسعار. — **Bezugnehmend \_\_\_ Ihre Anfrage senden wir Ihnen die Preise.**<br>auf ✓ · für (جديد) · zu · an<br>`c1-50-work-culture/exercises/0`
+2. كيف تقول «خاصّية (تميّز شخصاً أو مكاناً)» بالألمانية؟<br>die Eigenart ✓ · der Stammtisch · das Wirtshaus · der Plausch<br>`c1-47-regional-spoken/word/die Eigenart/translate`
+3. المسرحية قصيرة حقّاً، لكنّها تبقى في الذاكرة. — **Zwar ist das Stück kurz, \_\_\_ es bleibt im Kopf.**<br>doch ✓ · weil · sondern (جديد) · dass<br>`c1-44-film-theatre-review/exercises/1`
+4. كان الحطب اليابس يطقطق في النار. — **Das trockene Holz \_\_\_ im Feuer.**<br>miaute (جديد) · knisterte ✓ · murmelte (جديد) · flüsterte (جديد)<br>`c1-54-creative-writing/exercises/2`
+5. ما معنى هذه الكلمة؟ — **modrig**<br>خشن · ساطع (مزعج للعين) · عفن الرائحة (من الرطوبة) ✓ · مخمليّ (ناعم)<br>`c1-54-creative-writing/word/modrig/meaning`
+6. خلافاً لألمانيا فإنّ المجلس الاتّحادي في سويسرا هو الحكومة. — **\_\_\_ Unterschied zu Deutschland ist der Bundesrat in der Schweiz die Regierung.**<br>Beim · Im ✓ · Vom (جديد) · Am<br>`c1-48-political-system/exercises/2`
+7. يريد أن يعرف هل ما زال السعر ساري المفعول. — **Er möchte \_\_\_, ob der Preis noch gilt.**<br>wissen ✓ · können · kennen · erkennen (جديد)<br>`c1-55-mediation-translation/support/9`
+8. هامبورغ، شمال ألمانيا: بقيت طويلاً في السرير. — **Hamburg, Norddeutschland: Ich \_\_\_ lange im Bett gelegen.**<br>werde · habe ✓ · bin · würde (جديد)<br>`c1-46-austrian-swiss-german/support/5`
+9. ما جمع هذا الاسم؟ — **der Duft**<br>die Dufte · die Dufts · die Düfte ✓ · die Düften<br>`c1-54-creative-writing/word/der Duft/plural`
+10. يتّفق النصّان على أنّ الرياضة تفيد. — **Beide Texte stimmen \_\_\_ überein, dass Sport hilft.**<br>davon · dafür (جديد) · daran · darin ✓<br>`c1-52-summarizing-multiple-sources/exercises/1`
