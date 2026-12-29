@@ -44,6 +44,8 @@ abstract final class ExerciseKeys {
           distractors: [answer ? 'falsch' : 'richtig'],
           optionsAreGerman: true,
         ),
+      // في الامتحانات التدريبية برك.
+      LetterQuestion() || TextQuestion() => throw ArgumentError(q.id),
     };
     assignExerciseKey(exercise, '${exam.id}/${q.id}');
     return exercise;

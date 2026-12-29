@@ -1,34 +1,82 @@
 {
   "goethe-a1-01/listening/0/instruction": {
-    "text": "You will hear three short conversations. Choose the correct answer: a, b or c.",
-    "source": "2aed9b64"
+    "text": "Listen, then choose the correct answer: a, b or c.",
+    "source": "7dbdcc4d"
   },
   "goethe-a1-01/listening/1/instruction": {
-    "text": "You will hear three announcements. Is the sentence true (Richtig) or false (Falsch)?",
-    "source": "fe9e822f"
+    "text": "Listen. Is the sentence true (Richtig) or false (Falsch)?",
+    "source": "9eb10ae8"
   },
   "goethe-a1-01/listening/2/instruction": {
-    "text": "You will hear two phone messages. Choose the correct answer: a, b or c.",
-    "source": "7678986f"
+    "text": "Listen, then choose the correct answer: a, b or c.",
+    "source": "7dbdcc4d"
   },
   "goethe-a1-01/reading/0/instruction": {
-    "text": "Read the message. Is the sentence true (Richtig) or false (Falsch)?",
-    "source": "a94dc3b4"
+    "text": "Read. Is the sentence true (Richtig) or false (Falsch)?",
+    "source": "2b44a501"
   },
   "goethe-a1-01/reading/1/instruction": {
-    "text": "Read the short texts. Choose the correct answer: a, b or c.",
-    "source": "01d50af8"
+    "text": "Read the situation. Which advert fits: a or b?",
+    "source": "454f9756"
   },
   "goethe-a1-01/reading/2/instruction": {
-    "text": "Read the notice. Is the sentence true (Richtig) or false (Falsch)?",
-    "source": "901595da"
+    "text": "Read. Is the sentence true (Richtig) or false (Falsch)?",
+    "source": "2b44a501"
+  },
+  "goethe-a1-01/writing/form/instruction": {
+    "text": "Read about the person, then complete the five missing details in the form.",
+    "source": "d2910881"
   },
   "goethe-a1-01/writing/w1/instruction": {
-    "text": "It is your birthday on Saturday and you are having a party. Write an email to your friend Nina and talk about the three points.",
-    "source": "0fb68e65"
+    "text": "Write a short text and cover the three points.",
+    "source": "d68e320e"
   },
-  "goethe-a1-01/writing/w2/instruction": {
-    "text": "You can’t come to your language class tomorrow. Write a short message to your teacher, Mrs Klein, and talk about the three points.",
-    "source": "a5721700"
+  "goethe-a1-01/speaking/s1/instruction": {
+    "text": "Introduce yourself. The words on the card help you.",
+    "source": "0b67470e"
+  },
+  "goethe-a1-01/speaking/s1/checklist/0": {
+    "text": "I covered all the words on the card.",
+    "source": "9a033551"
+  },
+  "goethe-a1-01/speaking/s1/checklist/1": {
+    "text": "I used full sentences with the verb in second position.",
+    "source": "44a10ffb"
+  },
+  "goethe-a1-01/speaking/s1/checklist/2": {
+    "text": "I spelled my name or said a number clearly.",
+    "source": "a9589e37"
+  },
+  "goethe-a1-01/speaking/s2/instruction": {
+    "text": "For each word on the cards, ask a question and then answer it, as if talking to a partner.",
+    "source": "3521e048"
+  },
+  "goethe-a1-01/speaking/s2/checklist/0": {
+    "text": "I asked a question for each card.",
+    "source": "d35228a0"
+  },
+  "goethe-a1-01/speaking/s2/checklist/1": {
+    "text": "The verb is in the right place: first in yes/no questions, after the question word otherwise.",
+    "source": "f3443142"
+  },
+  "goethe-a1-01/speaking/s2/checklist/2": {
+    "text": "I answered each question with a full sentence.",
+    "source": "3103c7f9"
+  },
+  "goethe-a1-01/speaking/s3/instruction": {
+    "text": "For each card, make a polite request, then respond to it.",
+    "source": "0d8b6a84"
+  },
+  "goethe-a1-01/speaking/s3/checklist/0": {
+    "text": "I asked politely, with [[bitte]] or [[Können Sie …?]]",
+    "source": "1696a7a1"
+  },
+  "goethe-a1-01/speaking/s3/checklist/1": {
+    "text": "The article after the verb is correct: [[einen]] / [[eine]] / [[ein]].",
+    "source": "e746ab7c"
+  },
+  "goethe-a1-01/speaking/s3/checklist/2": {
+    "text": "I responded to each request.",
+    "source": "05f6859d"
   }
 }

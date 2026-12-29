@@ -4,6 +4,7 @@ import '../../l10n/l10n.dart';
 import '../../models/exam.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/step_layout.dart';
 import '../lesson/lesson_screen.dart';
@@ -17,11 +18,17 @@ class ExamResultView extends StatelessWidget {
     super.key,
     required this.exam,
     required this.result,
+    this.answers = const {},
+    this.writings = const {},
     required this.onRetry,
   });
 
   final Exam exam;
   final ExamResult result;
+
+  /// أجوبة المحاولة (للاستمارة)، ونصوص الكتابة بـ`id` المهمّة.
+  final Map<String, Object> answers;
+  final Map<String, String> writings;
   final VoidCallback onRetry;
 
   @override
@@ -100,6 +107,16 @@ class ExamResultView extends StatelessWidget {
           ] else if (exam.sections.any((s) => !s.isScored)) ...[
             const SizedBox(height: 12),
             Text(l10n.practiceUnscoredNote, style: textTheme.bodySmall),
+            for (final s in exam.sections.whereType<WritingSection>())
+              for (final task in s.tasks)
+                if (task.fields.isNotEmpty || task.model != null) ...[
+                  const SizedBox(height: 16),
+                  _WritingReview(
+                    task: task,
+                    answers: answers,
+                    text: writings[task.id]?.trim() ?? '',
+                  ),
+                ],
           ],
         ],
       ),
@@ -147,7 +164,9 @@ class ExamResultView extends StatelessWidget {
       );
     } else {
       trailing = Text(
-        context.l10n.savedUnscored,
+        section is SpeakingSection
+            ? context.l10n.speakingUnscored
+            : context.l10n.savedUnscored,
         textAlign: TextAlign.end,
         style: textTheme.bodySmall,
       );
@@ -418,6 +437,76 @@ class _TotalRow extends StatelessWidget {
             // ناجح ذهبي، راسب أحمر.
             style: textTheme.titleLarge?.copyWith(
               color: result.passed ? AppColors.correct : AppColors.wrong,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// الكتابة بعد الامتحان: الاستمارة مصحّحة، ونص الطالب جنب النموذج.
+class _WritingReview extends StatelessWidget {
+  const _WritingReview({
+    required this.task,
+    required this.answers,
+    required this.text,
+  });
+
+  final WritingTask task;
+  final Map<String, Object> answers;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
+    Widget label(String text) => Padding(
+      padding: const EdgeInsets.only(top: 12, bottom: 4),
+      child: Text(text, style: textTheme.titleSmall),
+    );
+    return AppCard(
+      key: ValueKey('writing-review-${task.id}'),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          GermanText('Schreiben · ${task.title}', style: textTheme.titleMedium),
+          for (final f in task.fields) _field(context, f),
+          if (task.model case final model?) ...[
+            if (text.isNotEmpty) ...[
+              label(l10n.writingYourText),
+              GermanText(text, style: textTheme.bodyMedium),
+            ],
+            label(l10n.modelAnswer),
+            GermanText(model, style: textTheme.bodyMedium),
+          ],
+        ],
+      ),
+    );
+  }
+
+  Widget _field(BuildContext context, TextQuestion f) {
+    final textTheme = Theme.of(context).textTheme;
+    final given = answers[f.id];
+    final right = f.isCorrect(given);
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
+      child: Row(
+        textDirection: TextDirection.ltr,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(
+            right ? Icons.check_circle : Icons.cancel,
+            color: right ? AppColors.correct : AppColors.wrong,
+            size: 20,
+          ),
+          const SizedBox(width: 8),
+          Expanded(
+            child: GermanText(
+              right || given is! String || given.trim().isEmpty
+                  ? '${f.question}: ${f.accepted.first}'
+                  : '${f.question}: $given → ${f.accepted.first}',
+              style: textTheme.bodyMedium,
             ),
           ),
         ],

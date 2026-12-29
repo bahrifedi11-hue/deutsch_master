@@ -2303,7 +2303,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get examRuleWriting =>
-      'Your writing is saved on your phone and is not marked yet.';
+      'Your writing is saved on your phone and is not marked automatically. After the exam you see a model answer.';
 
   @override
   String get levelExamHeader => 'Level exam';
@@ -2362,7 +2362,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get writingIntro =>
-      'Write in German. Your text is saved on your phone and is not marked yet.';
+      'Write in German. Your text is saved on your phone, and after the exam you compare it with a model answer.';
 
   @override
   String sectionHeader(String section, int number, int total) {
@@ -4141,4 +4141,52 @@ class AppLocalizationsEn extends AppLocalizations {
   String examLastFailed(int percent) {
     return 'Not passed yet · $percent%';
   }
+
+  @override
+  String listeningIntroPerPart(String button) {
+    return 'Tap “$button” to hear the recording in German. The number of plays left is shown next to each recording.';
+  }
+
+  @override
+  String get examRuleListeningPerPart =>
+      'In the listening section, the number of plays is limited and shown next to each recording.';
+
+  @override
+  String get examRuleSpeaking =>
+      'In the speaking section you record your answer, then you see a model answer and a checklist.';
+
+  @override
+  String get speakingIntro =>
+      'Prepare your answer, then record it and listen to yourself. After that, compare it with the model answer. The recording is not kept and never leaves your phone.';
+
+  @override
+  String get speakingPhrases => 'Useful phrases';
+
+  @override
+  String get speakingRecord => 'Record your answer';
+
+  @override
+  String get speakingRecordAgain => 'Record again';
+
+  @override
+  String get speakingStop => 'Stop recording';
+
+  @override
+  String get speakingListenBack => 'Listen to your recording';
+
+  @override
+  String get speakingShowModel => 'Show the model answer';
+
+  @override
+  String get speakingShowModelWithout =>
+      'Show the model answer without recording';
+
+  @override
+  String get speakingChecklist => 'Check your answer';
+
+  @override
+  String get speakingUnscored => 'You check it yourself';
+
+  @override
+  String get modelAnswer => 'Model answer';
 }

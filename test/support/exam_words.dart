@@ -16,6 +16,12 @@ String examText(Exam exam) {
         }
       case TrueFalseQuestion(:final statement):
         b.writeln(statement);
+      case LetterQuestion(:final question):
+        b.writeln(question);
+      case TextQuestion(:final question, :final accepted):
+        b
+          ..writeln(question)
+          ..writeln(accepted.first);
     }
   }
 
@@ -40,7 +46,7 @@ String examText(Exam exam) {
             for (final l in item.lines) {
               b.writeln(l.text);
             }
-            question(item.question);
+            item.questions.forEach(question);
           }
         }
       case WritingSection() || SpeakingSection():

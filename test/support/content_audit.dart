@@ -143,6 +143,8 @@ List<GermanLine> germanLines(LevelDefinition level) {
           if (!isSourceText(q.statement)) {
             add(e.id, '${q.id}/statement', q.statement);
           }
+        case LetterQuestion() || TextQuestion():
+          break;
       }
     }
 

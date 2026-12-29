@@ -30,7 +30,8 @@ bool isSourceText(String text) => _arabic.hasMatch(text);
 /// - `<readingId>/titleTranslation`
 /// - `<examId>/<section>/<part>/title|instruction`،
 ///   `<examId>/<section>/<part>/<questionId>/question|options/<j>|statement`،
-///   `<examId>/writing/<taskId>/title|instruction|prompt|points/<j>`
+///   `<examId>/writing/<taskId>/title|instruction|prompt|points/<j>`،
+///   `<examId>/speaking/<taskId>/title|instruction|checklist/<j>`
 /// - `level/<code>/title|description`
 /// - `<topicId>/title`،
 ///   `<topicId>/<level>/dialogue|phrases|questions/<i>/translation` (المحادثة)
@@ -316,6 +317,18 @@ class ContentWalker {
       question: _s('$key/${q.id}/question', q.question),
       options: _l('$key/${q.id}/options', q.options),
       answer: q.answer,
+      fixedOrder: q.fixedOrder,
+    ),
+    LetterQuestion() => LetterQuestion(
+      id: q.id,
+      question: _s('$key/${q.id}/question', q.question),
+      letters: q.letters,
+      answer: q.answer,
+    ),
+    TextQuestion() => TextQuestion(
+      id: q.id,
+      question: _s('$key/${q.id}/question', q.question),
+      accepted: q.accepted,
     ),
     TrueFalseQuestion() => TrueFalseQuestion(
       id: q.id,
@@ -333,6 +346,8 @@ class ContentWalker {
           QuestionPart(
             title: _s('$key/$i/title', p.title),
             instruction: _s('$key/$i/instruction', p.instruction),
+            texts: p.texts,
+            keepOrder: p.keepOrder,
             questions: [for (final q in p.questions) _question('$key/$i', q)],
           ),
       ],
@@ -345,6 +360,7 @@ class ContentWalker {
             title: _s('$key/$i/title', p.title),
             instruction: _s('$key/$i/instruction', p.instruction),
             texts: p.texts,
+            keepOrder: p.keepOrder,
             questions: [for (final q in p.questions) _question('$key/$i', q)],
           ),
       ],
@@ -357,11 +373,14 @@ class ContentWalker {
           ListeningPart(
             title: _s('$key/$i/title', p.title),
             instruction: _s('$key/$i/instruction', p.instruction),
+            texts: p.texts,
+            maxPlays: p.maxPlays,
             items: [
               for (final item in p.items)
                 ListeningItem(
                   lines: item.lines,
                   question: _question('$key/$i', item.question),
+                  more: [for (final q in item.more) _question('$key/$i', q)],
                 ),
             ],
           ),
@@ -378,9 +397,30 @@ class ContentWalker {
             prompt: _s('$key/${t.id}/prompt', t.prompt),
             points: _l('$key/${t.id}/points', t.points),
             targetWords: t.targetWords,
+            fields: [
+              for (final f in t.fields)
+                _question('$key/${t.id}', f) as TextQuestion,
+            ],
+            model: t.model,
           ),
       ],
     ),
-    SpeakingSection() => s,
+    SpeakingSection(:final tasks) => SpeakingSection(
+      timeLimit: s.fixedTimeLimit,
+      tasks: [
+        for (final t in tasks)
+          SpeakingTask(
+            id: t.id,
+            title: _s('$key/${t.id}/title', t.title),
+            instruction: _s('$key/${t.id}/instruction', t.instruction),
+            prompt: t.prompt,
+            points: t.points,
+            phrases: t.phrases,
+            model: t.model,
+            checklist: _l('$key/${t.id}/checklist', t.checklist),
+            answerTime: t.answerTime,
+          ),
+      ],
+    ),
   };
 }

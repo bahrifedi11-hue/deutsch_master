@@ -1,3 +1,4 @@
+import AVFoundation
 import AudioToolbox
 import Flutter
 import UIKit
@@ -5,6 +6,7 @@ import UIKit
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
   private let screenGuard = ScreenGuard()
+  private let playback = VoicePlayback()
 
   override func application(
     _ application: UIApplication,
@@ -27,6 +29,49 @@ import UIKit
           result(nil)
         }
     }
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "VoicePlayback") {
+      playback.attach(messenger: registrar.messenger())
+    }
+  }
+}
+
+/// يسمّع تسجيل الطالب (WAV) من الذاكرة. الجواب يرجع كي يوفى التسجيل.
+final class VoicePlayback: NSObject, AVAudioPlayerDelegate {
+  private var player: AVAudioPlayer?
+  private var pending: FlutterResult?
+
+  func attach(messenger: FlutterBinaryMessenger) {
+    FlutterMethodChannel(name: "deutsch_master/playback", binaryMessenger: messenger)
+      .setMethodCallHandler { [weak self] call, result in
+        guard let self else { return }
+        switch call.method {
+        case "play":
+          self.finish(true)
+          guard let wav = call.arguments as? FlutterStandardTypedData,
+            let player = try? AVAudioPlayer(data: wav.data)
+          else { return result(false) }
+          self.player = player
+          self.pending = result
+          player.delegate = self
+          if !player.play() { self.finish(false) }
+        case "stop":
+          self.finish(true)
+          result(nil)
+        default:
+          result(FlutterMethodNotImplemented)
+        }
+      }
+  }
+
+  func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+    finish(flag)
+  }
+
+  private func finish(_ ok: Bool) {
+    player?.stop()
+    player = nil
+    pending?(ok)
+    pending = nil
   }
 }
 

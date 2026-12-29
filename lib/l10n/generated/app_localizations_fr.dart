@@ -2306,7 +2306,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get examRuleWriting =>
-      'L’écriture est enregistrée sur ton téléphone et n’est pas encore corrigée.';
+      'L’expression écrite est enregistrée sur ton téléphone et n’est pas corrigée automatiquement. Après l’examen, tu vois une réponse modèle.';
 
   @override
   String get levelExamHeader => 'Examen de niveau';
@@ -2365,7 +2365,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get writingIntro =>
-      'Écris en allemand. Ton texte est enregistré sur ton téléphone et n’est pas encore corrigé.';
+      'Écris en allemand. Ton texte est enregistré sur ton téléphone ; après l’examen, tu le compares à une réponse modèle.';
 
   @override
   String sectionHeader(String section, int number, int total) {
@@ -4156,4 +4156,52 @@ class AppLocalizationsFr extends AppLocalizations {
   String examLastFailed(int percent) {
     return 'Pas encore réussi · $percent %';
   }
+
+  @override
+  String listeningIntroPerPart(String button) {
+    return 'Appuie sur « $button » pour écouter l’enregistrement en allemand. Le nombre d’écoutes restantes est indiqué à côté de chaque enregistrement.';
+  }
+
+  @override
+  String get examRuleListeningPerPart =>
+      'En écoute, le nombre d’écoutes est limité ; il est indiqué à côté de chaque enregistrement.';
+
+  @override
+  String get examRuleSpeaking =>
+      'En expression orale, tu enregistres ta réponse, puis tu vois une réponse modèle et une liste de vérification.';
+
+  @override
+  String get speakingIntro =>
+      'Prépare ta réponse, puis enregistre-la et écoute-toi. Compare-la ensuite à la réponse modèle. L’enregistrement n’est pas conservé et ne quitte pas ton téléphone.';
+
+  @override
+  String get speakingPhrases => 'Phrases utiles';
+
+  @override
+  String get speakingRecord => 'Enregistre ta réponse';
+
+  @override
+  String get speakingRecordAgain => 'Recommence l’enregistrement';
+
+  @override
+  String get speakingStop => 'Termine l’enregistrement';
+
+  @override
+  String get speakingListenBack => 'Écoute ton enregistrement';
+
+  @override
+  String get speakingShowModel => 'Affiche la réponse modèle';
+
+  @override
+  String get speakingShowModelWithout =>
+      'Affiche la réponse modèle sans enregistrer';
+
+  @override
+  String get speakingChecklist => 'Vérifie ta réponse';
+
+  @override
+  String get speakingUnscored => 'Tu l’évalues toi-même';
+
+  @override
+  String get modelAnswer => 'Réponse modèle';
 }

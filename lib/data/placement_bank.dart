@@ -49,6 +49,8 @@ List<PlacementItem> _levelItems(LevelDefinition level, AppLocalizations l10n) {
       _trueFalse,
       answer ? 0 : 1,
     ),
+    // في الامتحانات التدريبية برك.
+    LetterQuestion() || TextQuestion() => throw ArgumentError(q.id),
   };
 
   for (final exam in level.levelExams) {

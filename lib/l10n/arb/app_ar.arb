@@ -1857,7 +1857,7 @@
       }
     }
   },
-  "examRuleWriting": "الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.",
+  "examRuleWriting": "الكتابة تُحفظ على هاتفك ولا تُصحَّح آلياً. بعد الامتحان ترى إجابة نموذجية.",
   "levelExamHeader": "امتحان المستوى",
   "practiceHeader": "تدريب غير رسمي",
   "practiceStart": "ابدأ التدريب",
@@ -1922,7 +1922,7 @@
     }
   },
   "noGermanVoice": "لم نجد صوتاً ألمانياً على هاتفك. ثبّت اللغة الألمانية من إعدادات «تحويل النص إلى كلام» في الهاتف ثم ارجع.",
-  "writingIntro": "اكتب بالألمانية. يُحفظ نصّك على هاتفك، ولا يُصحَّح حالياً.",
+  "writingIntro": "اكتب بالألمانية. يُحفظ نصّك على هاتفك، وبعد الامتحان تقارنه بإجابة نموذجية.",
   "sectionHeader": "{section} · القسم {number} من {total}",
   "@sectionHeader": {
     "placeholders": {
@@ -3286,5 +3286,26 @@
         "type": "int"
       }
     }
-  }
+  },
+  "listeningIntroPerPart": "اضغط «{button}» لتسمع التسجيل بصوت ألماني. عدد المرّات المتبقية مكتوب بجانب كل تسجيل.",
+  "@listeningIntroPerPart": {
+    "placeholders": {
+      "button": {
+        "type": "String"
+      }
+    }
+  },
+  "examRuleListeningPerPart": "في الاستماع عدد المرّات محدود، ويظهر بجانب كل تسجيل.",
+  "examRuleSpeaking": "في المحادثة تسجّل إجابتك، ثم ترى إجابة نموذجية وقائمة مراجعة.",
+  "speakingIntro": "حضّر إجابتك، ثم سجّلها بصوتك واستمع إليها. بعد ذلك قارنها بالإجابة النموذجية. لا يُحفظ التسجيل ولا يخرج من هاتفك.",
+  "speakingPhrases": "جمل تساعدك",
+  "speakingRecord": "سجّل إجابتك",
+  "speakingRecordAgain": "سجّل من جديد",
+  "speakingStop": "أنهِ التسجيل",
+  "speakingListenBack": "استمع إلى تسجيلك",
+  "speakingShowModel": "أظهر الإجابة النموذجية",
+  "speakingShowModelWithout": "أظهر الإجابة النموذجية بلا تسجيل",
+  "speakingChecklist": "راجع إجابتك",
+  "speakingUnscored": "تراجعها بنفسك",
+  "modelAnswer": "إجابة نموذجية"
 }

@@ -65,7 +65,7 @@ class _RecorderState extends State<_Recorder> {
   }
 
   Future<void> _start() async {
-    final recorder = _recorder ??= createVoiceRecorder();
+    final recorder = _recorder ??= createVoiceRecorder(AiBackend.maxRecording);
     setState(() {
       _mic = _Mic.recording;
       _message = null;

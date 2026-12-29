@@ -550,7 +550,7 @@ void main() {
 
   testWidgets('النطق: كي تعرّف الهاتف ما يخدمش برك', (tester) async {
     final backend = FakeAi();
-    createVoiceRecorder = _FakeRecorder.new;
+    createVoiceRecorder = (_) => _FakeRecorder();
     addTearDown(() => createVoiceRecorder = MicRecorder.new);
     final recognizer = useFakeRecognizer();
     await pumpApp(

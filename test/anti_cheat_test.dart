@@ -199,17 +199,22 @@ void main() {
 
   testWidgets('ترتيب الأسئلة والخيارات يتبدّل من محاولة لأخرى', (tester) async {
     final reading = goetheA1Exam01.sections[1] as ReadingSection;
-    final choice = reading.questions.whereType<ChoiceQuestion>().first;
     final questionKeys = [
       for (final q in reading.questions)
         switch (q) {
           TrueFalseQuestion() => '${q.id}-true',
           ChoiceQuestion() => '${q.id}-0',
+          _ => throw StateError(q.id),
         },
     ];
     final optionKeys = [
-      for (var i = 0; i < choice.options.length; i++) '${choice.id}-$i',
+      for (final q in reading.questions.whereType<ChoiceQuestion>())
+        for (var i = 0; i < q.options.length; i++) '${q.id}-$i',
     ];
+
+    // ترتيب ثابت: يقارن السؤال برك، والخيارات تقعد كيف ظهرت.
+    int byQuestion(String a, String b) =>
+        a.split('-').first.compareTo(b.split('-').first);
 
     Future<(List<String>, List<String>)> attempt(int seed) async {
       ExamScreen.createRandom = () => Random(seed);
@@ -226,9 +231,8 @@ void main() {
         for (final k in visibleOrder(tester, questionKeys)) {
           if (!questions.contains(k)) questions.add(k);
         }
-        final shown = visibleOrder(tester, optionKeys);
-        if (shown.length == optionKeys.length && options.isEmpty) {
-          options.addAll(shown);
+        for (final k in visibleOrder(tester, optionKeys)) {
+          if (!options.contains(k)) options.add(k);
         }
         await tester.drag(find.byType(Scrollable).first, const Offset(0, -300));
         await tester.pumpAndSettle();
@@ -250,7 +254,8 @@ void main() {
     expect(o2.toSet(), optionKeys.toSet());
     // الزوز يتبدّلو: الأسئلة والخيارات.
     expect(q1, isNot(q2));
-    expect(o1, isNot(o2));
+    // الخيارات داخل كل سؤال، موش ترتيب الأسئلة برك.
+    expect(o1..sort(byQuestion), isNot(o2..sort(byQuestion)));
   });
 
   testWidgets('الامتحان الشامل: الأسئلة والخيارات يتبدّلو في الأقسام الثلاثة، '
@@ -383,19 +388,14 @@ void main() {
       final letters = <String>[];
       for (final (i, q) in reading.questions.indexed) {
         final right = i >= wrong;
-        final key = switch (q) {
-          TrueFalseQuestion(:final answer) =>
-            '${q.id}-${right ? answer : !answer}',
-          ChoiceQuestion(:final answer, :final options) =>
-            '${q.id}-${right ? answer : (answer + 1) % options.length}',
-        };
-        await tapVisible(tester, find.byKey(ValueKey(key)));
+        await answerExamQuestion(tester, q, right: right);
       }
       letters.addAll(correctLetters());
       await tapVisible(tester, find.text('إنهاء القسم'));
       await tapVisible(tester, find.text('ابدأ القسم'));
       await tapVisible(tester, find.text('إنهاء القسم'));
-      await tapVisible(tester, find.text('عرض النتيجة'));
+      await tapVisible(tester, find.text('ابدأ القسم'));
+      await tapVisible(tester, find.text('إنهاء القسم'));
       final max = reading.questions.length;
       expect(
         find.text('${max - wrong} / $max'),

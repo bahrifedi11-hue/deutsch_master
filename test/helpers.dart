@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
+import 'package:deutsch_master/models/exam.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/battle.dart';
 import 'package:deutsch_master/models/day.dart';
@@ -794,3 +795,27 @@ void useUntranslatedA2() {
 bool _isTitle(String key) =>
     key.split('/').length == 2 &&
     (key.endsWith('/title') || key.endsWith('/titleTranslation'));
+
+/// يجاوب على سؤال امتحان: الجواب الصحيح، ولا واحد غالط.
+Future<void> answerExamQuestion(
+  WidgetTester tester,
+  ExamQuestion q, {
+  bool right = true,
+}) async {
+  if (q is TextQuestion) {
+    final field = find.byKey(ValueKey('${q.id}-field'));
+    await tester.ensureVisible(field);
+    await tester.enterText(field, right ? q.accepted.first : 'falsch?');
+    await tester.pump();
+    return;
+  }
+  final key = switch (q) {
+    TrueFalseQuestion(:final answer) => '${q.id}-${right ? answer : !answer}',
+    ChoiceQuestion(:final answer, :final options) =>
+      '${q.id}-${right ? answer : (answer + 1) % options.length}',
+    LetterQuestion(:final answer, :final letters) =>
+      '${q.id}-${right ? answer : letters.replaceAll(answer, '')[0]}',
+    TextQuestion() => '',
+  };
+  await tapVisible(tester, find.byKey(ValueKey(key)));
+}

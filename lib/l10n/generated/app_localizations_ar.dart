@@ -2367,7 +2367,8 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get examRuleWriting => 'الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.';
+  String get examRuleWriting =>
+      'الكتابة تُحفظ على هاتفك ولا تُصحَّح آلياً. بعد الامتحان ترى إجابة نموذجية.';
 
   @override
   String get levelExamHeader => 'امتحان المستوى';
@@ -2426,7 +2427,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get writingIntro =>
-      'اكتب بالألمانية. يُحفظ نصّك على هاتفك، ولا يُصحَّح حالياً.';
+      'اكتب بالألمانية. يُحفظ نصّك على هاتفك، وبعد الامتحان تقارنه بإجابة نموذجية.';
 
   @override
   String sectionHeader(String section, int number, int total) {
@@ -4185,4 +4186,51 @@ class AppLocalizationsAr extends AppLocalizations {
   String examLastFailed(int percent) {
     return 'غير ناجح بعد · $percent%';
   }
+
+  @override
+  String listeningIntroPerPart(String button) {
+    return 'اضغط «$button» لتسمع التسجيل بصوت ألماني. عدد المرّات المتبقية مكتوب بجانب كل تسجيل.';
+  }
+
+  @override
+  String get examRuleListeningPerPart =>
+      'في الاستماع عدد المرّات محدود، ويظهر بجانب كل تسجيل.';
+
+  @override
+  String get examRuleSpeaking =>
+      'في المحادثة تسجّل إجابتك، ثم ترى إجابة نموذجية وقائمة مراجعة.';
+
+  @override
+  String get speakingIntro =>
+      'حضّر إجابتك، ثم سجّلها بصوتك واستمع إليها. بعد ذلك قارنها بالإجابة النموذجية. لا يُحفظ التسجيل ولا يخرج من هاتفك.';
+
+  @override
+  String get speakingPhrases => 'جمل تساعدك';
+
+  @override
+  String get speakingRecord => 'سجّل إجابتك';
+
+  @override
+  String get speakingRecordAgain => 'سجّل من جديد';
+
+  @override
+  String get speakingStop => 'أنهِ التسجيل';
+
+  @override
+  String get speakingListenBack => 'استمع إلى تسجيلك';
+
+  @override
+  String get speakingShowModel => 'أظهر الإجابة النموذجية';
+
+  @override
+  String get speakingShowModelWithout => 'أظهر الإجابة النموذجية بلا تسجيل';
+
+  @override
+  String get speakingChecklist => 'راجع إجابتك';
+
+  @override
+  String get speakingUnscored => 'تراجعها بنفسك';
+
+  @override
+  String get modelAnswer => 'إجابة نموذجية';
 }

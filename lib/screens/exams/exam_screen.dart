@@ -14,6 +14,7 @@ import '../../widgets/step_layout.dart';
 import '../../widgets/translation_gate.dart';
 import '../subscription/plus_gate.dart';
 import 'exam_result_view.dart';
+import 'exam_speaking.dart';
 import 'exam_widgets.dart';
 import '../journey/journey_arrival_screen.dart';
 
@@ -93,7 +94,9 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
         }
       }
     }
-    if (_exam.sections.any((s) => s is ListeningSection)) {
+    if (_exam.sections.any(
+      (s) => s is ListeningSection || s is SpeakingSection,
+    )) {
       _speaker.isGermanAvailable().then((ok) {
         if (mounted) setState(() => _germanVoiceAvailable = ok);
       });
@@ -108,7 +111,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
 
   void _shuffle(Random random) {
     void options(ExamQuestion q) {
-      if (q is ChoiceQuestion) {
+      if (q is ChoiceQuestion && !q.fixedOrder) {
         _optionOrder[q.id] = [for (var i = 0; i < q.options.length; i++) i]
           ..shuffle(random);
       }
@@ -118,10 +121,12 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
       switch (s) {
         case GrammarSection(:final parts):
           for (final p in parts) {
+            if (p.keepOrder) continue;
             _partOrder[p] = [...p.questions]..shuffle(random);
           }
         case ReadingSection(:final parts):
           for (final p in parts) {
+            if (p.keepOrder) continue;
             _partOrder[p] = [...p.questions]..shuffle(random);
           }
         case ListeningSection(:final parts):
@@ -142,7 +147,10 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
   void didChangeAppLifecycleState(AppLifecycleState state) {
     switch (state) {
       case AppLifecycleState.hidden || AppLifecycleState.paused:
-        if (_away || _phase != _Phase.running) return;
+        // في المحادثة ما فماش ما يتغشّ، ونافذة إذن الميكروفون موش خروج.
+        if (_away || _phase != _Phase.running || _section is SpeakingSection) {
+          return;
+        }
         _away = true;
         _leaves++;
         // المرّة الثانية: القسم يتسلّم وحدو، من غير ما يستنّى الرجوع.
@@ -411,6 +419,8 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
             _Phase.result => ExamResultView(
               exam: _exam,
               result: _result!,
+              answers: _answers,
+              writings: {for (final e in _writing.entries) e.key: e.value.text},
               onRetry: () => Navigator.of(context).pushReplacement(
                 MaterialPageRoute<void>(
                   builder: (_) => ExamScreen(exam: _exam),
@@ -436,7 +446,8 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
       l10n.examRuleTime,
       l10n.examRuleLeave,
       l10n.examRuleShuffle,
-      if (sections.any((s) => s is ListeningSection)) l10n.examRuleListening,
+      if (sections.any((s) => s is ListeningSection))
+        isLevelExam ? l10n.examRuleListening : l10n.examRuleListeningPerPart,
       if (isLevelExam) ...[
         l10n.examRulePassExam(levelExamPassPercent, examPassPercent),
         l10n.examRulePassLevel(levelAveragePercent),
@@ -447,6 +458,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
       ] else
         l10n.examRulePassPractice(examPassPercent),
       if (sections.any((s) => s is WritingSection)) l10n.examRuleWriting,
+      if (sections.any((s) => s is SpeakingSection)) l10n.examRuleSpeaking,
     ];
     return StepLayout(
       header: isLevelExam ? l10n.levelExamHeader : l10n.practiceHeader,
@@ -547,6 +559,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
 
     final count = switch (s) {
       WritingSection(:final tasks) => l10n.countWritingTasks(tasks.length),
+      SpeakingSection(:final tasks) => l10n.countTasks(tasks.length),
       _ => l10n.countQuestions(s.questions.length),
     };
     return StepLayout(
@@ -572,10 +585,12 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
           const SizedBox(height: 12),
           if (s is ListeningSection) ...[
             Text(
-              l10n.listeningIntro(
-                l10n.speakListen,
-                l10n.countTimesOblique(s.maxPlays),
-              ),
+              s.parts.any((p) => p.maxPlays != null)
+                  ? l10n.listeningIntroPerPart(l10n.speakListen)
+                  : l10n.listeningIntro(
+                      l10n.speakListen,
+                      l10n.countTimesOblique(s.maxPlays),
+                    ),
               textAlign: TextAlign.center,
               style: textTheme.bodyMedium,
             ),
@@ -590,6 +605,12 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
               textAlign: TextAlign.center,
               style: textTheme.bodyMedium,
             ),
+          if (s is SpeakingSection)
+            Text(
+              l10n.speakingIntro,
+              textAlign: TextAlign.center,
+              style: textTheme.bodyMedium,
+            ),
         ],
       ),
     );
@@ -598,29 +619,37 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
   Widget _buildRunningSection() {
     final s = _section;
     var n = 0;
+    // في التدريب، الترقيم يعاود من 1 في كل جزء، كيف أرقام الفراغات في النص.
+    void newPart() {
+      if (_exam is PracticeExam) n = 0;
+    }
+
+    List<Widget> texts(List<ReadingText> texts) => [
+      for (final text in texts) ...[
+        ReadingTextCard(text: text),
+        const SizedBox(height: 10),
+      ],
+      if (texts.isNotEmpty) const SizedBox(height: 8),
+    ];
     final List<Widget> children = switch (s) {
-      ListeningSection(:final parts, :final maxPlays) => [
+      ListeningSection(:final parts) => [
         for (final part in parts) ...[
-          ExamPartHeader(title: part.title, instruction: part.instruction),
+          _partHeader(part.title, part.instruction, newPart),
+          ...texts(part.texts),
           for (final item in _ordered(part, part.items)) ...[
-            ListeningPlayer(
-              key: ValueKey('play-${item.id}'),
-              playsLeft: maxPlays - (_plays[item.id] ?? 0),
-              maxPlays: maxPlays,
-              isPlaying: _playingId == item.id,
-              onPlay: _playingId != null || (_plays[item.id] ?? 0) >= maxPlays
-                  ? null
-                  : () => _play(item, maxPlays),
-            ),
+            _player(item, part.maxPlays ?? s.maxPlays),
             const SizedBox(height: 10),
-            _question(++n, item.question),
-            const SizedBox(height: 24),
+            for (final q in item.questions) ...[
+              _question(++n, q),
+              SizedBox(height: q == item.questions.last ? 24 : 18),
+            ],
           ],
         ],
       ],
       GrammarSection(:final parts) => [
         for (final part in parts) ...[
-          ExamPartHeader(title: part.title, instruction: part.instruction),
+          _partHeader(part.title, part.instruction, newPart),
+          ...texts(part.texts),
           for (final q in _ordered(part, part.questions)) ...[
             _question(++n, q),
             const SizedBox(height: 18),
@@ -629,12 +658,8 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
       ],
       ReadingSection(:final parts) => [
         for (final part in parts) ...[
-          ExamPartHeader(title: part.title, instruction: part.instruction),
-          for (final text in part.texts) ...[
-            ReadingTextCard(text: text),
-            const SizedBox(height: 10),
-          ],
-          const SizedBox(height: 8),
+          _partHeader(part.title, part.instruction, newPart),
+          ...texts(part.texts),
           for (final q in _ordered(part, part.questions)) ...[
             _question(++n, q),
             const SizedBox(height: 18),
@@ -643,11 +668,25 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
       ],
       WritingSection(:final tasks) => [
         for (final task in tasks) ...[
-          WritingTaskView(task: task, controller: _writing[task.id]!),
+          WritingTaskView(
+            task: task,
+            controller: _writing[task.id]!,
+            answers: _answers,
+            onField: (id, value) => _answers[id] = value,
+          ),
           const SizedBox(height: 28),
         ],
       ],
-      SpeakingSection() => const [],
+      SpeakingSection(:final tasks) => [
+        for (final task in tasks) ...[
+          SpeakingTaskView(
+            key: ValueKey('speaking-${task.id}'),
+            task: task,
+            speaker: _speaker,
+          ),
+          const SizedBox(height: 28),
+        ],
+      ],
     };
 
     return StepLayout(
@@ -668,12 +707,38 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     );
   }
 
+  Widget _partHeader(String title, String instruction, VoidCallback start) {
+    start();
+    return ExamPartHeader(title: title, instruction: instruction);
+  }
+
+  Widget _player(ListeningItem item, int maxPlays) {
+    final used = _plays[item.id] ?? 0;
+    return ListeningPlayer(
+      key: ValueKey('play-${item.id}'),
+      playsLeft: maxPlays - used,
+      maxPlays: maxPlays,
+      isPlaying: _playingId == item.id,
+      onPlay: _playingId != null || used >= maxPlays
+          ? null
+          : () => _play(item, maxPlays),
+    );
+  }
+
   Widget _question(int number, ExamQuestion q) => ExamQuestionView(
     number: number,
     question: q,
     optionOrder: _optionOrder[q.id],
     selected: _answers[q.id],
-    onChanged: (value) => setState(() => _answers[q.id] = value),
+    onChanged: (value) {
+      // خانة فارغة = بلا جواب.
+      if (value is String && value.trim().isEmpty) {
+        _answers.remove(q.id);
+      } else {
+        _answers[q.id] = value;
+      }
+      if (q is! TextQuestion) setState(() {});
+    },
   );
 }
 
@@ -696,7 +761,10 @@ class _SectionSummaryRow extends StatelessWidget {
     final s = section;
     final l10n = context.l10n;
     final detail = switch (s) {
-      SpeakingSection() => l10n.countMinutes(s.timeLimit.inMinutes),
+      SpeakingSection(:final tasks) => l10n.writingSectionInfo(
+        examDurationLabel(l10n, s.timeLimit),
+        l10n.countTasks(tasks.length),
+      ),
       WritingSection(:final tasks) => l10n.writingSectionInfo(
         examDurationLabel(l10n, s.timeLimit),
         l10n.countTasks(tasks.length),

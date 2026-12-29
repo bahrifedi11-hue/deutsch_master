@@ -68,16 +68,65 @@ class ChoiceQuestion extends ExamQuestion {
     required this.question,
     required this.options,
     required this.answer,
+    this.fixedOrder = false,
   });
 
   final String question;
   final List<String> options;
+
+  /// الخيارات ما تتخلّطش (Ja / Nein، أسماء المتكلّمين).
+  final bool fixedOrder;
 
   /// رقم الخيار الصحيح في [options].
   final int answer;
 
   @override
   bool isCorrect(Object? answer) => answer == this.answer;
+}
+
+/// مطابقة: الطالب يختار حرف الإعلان ولا العنوان ولا الجملة اللي معروضين
+/// فوق. الحروف بترتيب ثابت، و«x» ولا «0» = ما فماش حلّ.
+class LetterQuestion extends ExamQuestion {
+  const LetterQuestion({
+    required super.id,
+    required this.question,
+    required this.letters,
+    required this.answer,
+  });
+
+  final String question;
+
+  /// الحروف المتاحة: `abcdefx`.
+  final String letters;
+  final String answer;
+
+  @override
+  bool isCorrect(Object? answer) => answer == this.answer;
+}
+
+/// جواب قصير يكتبو الطالب (رقم، اسم، كلمة ناقصة).
+class TextQuestion extends ExamQuestion {
+  const TextQuestion({
+    required super.id,
+    required this.question,
+    required this.accepted,
+  });
+
+  final String question;
+
+  /// الأجوبة المقبولة؛ الأوّل هو اللي يتعرض.
+  final List<String> accepted;
+
+  @override
+  bool isCorrect(Object? answer) =>
+      answer is String && accepted.any((a) => _plain(a) == _plain(answer));
+
+  /// بلا ترقيم ولا فرق في الحروف الكبيرة ولا بين ß وss.
+  static String _plain(String s) => s
+      .toLowerCase()
+      .replaceAll('ß', 'ss')
+      .replaceAll(RegExp(r'[^a-z0-9äöü]+'), ' ')
+      .trim();
 }
 
 // ── الأقسام ─────────────────────────────────────────────────────────────
@@ -123,12 +172,21 @@ class ListeningLine {
   final int voice;
 }
 
-/// تسجيل واحد (يتقرا بـ TTS) والسؤال متاعو.
+/// تسجيل واحد (يتقرا بـ TTS) والسؤال متاعو، ولا أكثر من سؤال ([more]).
 class ListeningItem {
-  const ListeningItem({required this.lines, required this.question});
+  const ListeningItem({
+    required this.lines,
+    required this.question,
+    this.more = const [],
+  });
 
   final List<ListeningLine> lines;
   final ExamQuestion question;
+
+  /// بقيّة الأسئلة على نفس التسجيل.
+  final List<ExamQuestion> more;
+
+  List<ExamQuestion> get questions => [question, ...more];
 
   String get id => question.id;
 
@@ -148,6 +206,8 @@ class ListeningPart {
     required this.title,
     required this.instruction,
     required this.items,
+    this.texts = const [],
+    this.maxPlays,
   });
 
   /// مثلاً «Teil 1».
@@ -156,6 +216,12 @@ class ListeningPart {
   /// التعليمات بالعربية.
   final String instruction;
   final List<ListeningItem> items;
+
+  /// قائمة الأجوبة كي الجزء مطابقة.
+  final List<ReadingText> texts;
+
+  /// مرّات السماع في هذا الجزء (null = متاع القسم).
+  final int? maxPlays;
 }
 
 class ListeningSection extends ExamSection {
@@ -175,7 +241,9 @@ class ListeningSection extends ExamSection {
     var total = Duration.zero;
     for (final p in parts) {
       for (final i in p.items) {
-        total += i.estimatedDuration * maxPlays + listeningTimePerQuestion;
+        total +=
+            i.estimatedDuration * (p.maxPlays ?? maxPlays) +
+            listeningTimePerQuestion * i.questions.length;
       }
     }
     final seconds = (total.inMilliseconds / 1000).ceil();
@@ -193,7 +261,7 @@ class ListeningSection extends ExamSection {
   @override
   List<ExamQuestion> get questions => [
     for (final p in parts)
-      for (final i in p.items) i.question,
+      for (final i in p.items) ...i.questions,
   ];
 }
 
@@ -211,12 +279,16 @@ class ReadingPart {
     required this.instruction,
     required this.texts,
     required this.questions,
+    this.keepOrder = false,
   });
 
   final String title;
   final String instruction;
   final List<ReadingText> texts;
   final List<ExamQuestion> questions;
+
+  /// الفراغات مرقّمة في النص: الأسئلة ما تتخلّطش.
+  final bool keepOrder;
 }
 
 class ReadingSection extends ExamSection {
@@ -231,17 +303,22 @@ class ReadingSection extends ExamSection {
   List<ExamQuestion> get questions => [for (final p in parts) ...p.questions];
 }
 
-/// مجموعة أسئلة بلا نص (مثلاً في القواعد والمفردات).
+/// مجموعة أسئلة في القواعد والمفردات، بلا نص ولا بنص فيه فراغات
+/// (Sprachbausteine).
 class QuestionPart {
   const QuestionPart({
     required this.title,
     required this.instruction,
     required this.questions,
+    this.texts = const [],
+    this.keepOrder = false,
   });
 
   final String title;
   final String instruction;
   final List<ExamQuestion> questions;
+  final List<ReadingText> texts;
+  final bool keepOrder;
 }
 
 /// القواعد والمفردات: أسئلة قصيرة مباشرة.
@@ -265,6 +342,8 @@ class WritingTask {
     required this.prompt,
     required this.points,
     required this.targetWords,
+    this.fields = const [],
+    this.model,
   });
 
   final String id;
@@ -281,9 +360,15 @@ class WritingTask {
 
   /// عدد الكلمات التقريبي المطلوب.
   final int targetWords;
+
+  /// استمارة: خانات يتثبّت منها التطبيق (بلا نص حرّ).
+  final List<TextQuestion> fields;
+
+  /// نص نموذجي، يتعرض مع النتيجة.
+  final String? model;
 }
 
-/// الكتابة: تتحفظ وما تتصحّحش توّا.
+/// الكتابة: تتحفظ وما تتصحّحش؛ النموذج يظهر مع النتيجة.
 class WritingSection extends ExamSection {
   const WritingSection({required super.timeLimit, required this.tasks});
 
@@ -293,9 +378,48 @@ class WritingSection extends ExamSection {
   ExamSectionKind get kind => ExamSectionKind.writing;
 }
 
-/// المحادثة: قريباً.
+/// مهمّة محادثة: الطالب يسجّل جوابو، ومن بعد يشوف النموذج وقائمة التثبّت.
+class SpeakingTask {
+  const SpeakingTask({
+    required this.id,
+    required this.title,
+    required this.instruction,
+    required this.prompt,
+    this.points = const [],
+    this.phrases = const [],
+    required this.model,
+    required this.checklist,
+    required this.answerTime,
+  });
+
+  final String id;
+  final String title;
+
+  /// شرح المطلوب بلغة الشرح.
+  final String instruction;
+
+  /// المهمّة بالألماني، ونقاطها (ولا البطاقات).
+  final String prompt;
+  final List<String> points;
+
+  /// جمل تعاون.
+  final List<String> phrases;
+
+  /// الجواب النموذجي: متكلّم واحد ولا زوز.
+  final List<ListeningLine> model;
+
+  /// أسئلة يتثبّت بيها الطالب من جوابو.
+  final List<String> checklist;
+
+  /// أطول تسجيل.
+  final Duration answerTime;
+}
+
+/// المحادثة: تسجيل على الهاتف برك، بلا تصحيح آلي.
 class SpeakingSection extends ExamSection {
-  const SpeakingSection() : super(timeLimit: Duration.zero);
+  const SpeakingSection({required super.timeLimit, required this.tasks});
+
+  final List<SpeakingTask> tasks;
 
   @override
   ExamSectionKind get kind => ExamSectionKind.speaking;

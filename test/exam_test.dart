@@ -34,12 +34,7 @@ Future<void> answerSection(
   for (var i = 0; i < qs.length; i++) {
     final q = qs[i];
     final right = i < (correct ?? qs.length);
-    final key = switch (q) {
-      TrueFalseQuestion(:final answer) => '${q.id}-${right ? answer : !answer}',
-      ChoiceQuestion(:final answer, :final options) =>
-        '${q.id}-${right ? answer : (answer + 1) % options.length}',
-    };
-    await tapVisible(tester, find.byKey(ValueKey(key)));
+    await answerExamQuestion(tester, q, right: right);
   }
 }
 
@@ -54,6 +49,7 @@ void main() {
 
   final listening = goetheA1Exam01.sections[0] as ListeningSection;
   final reading = goetheA1Exam01.sections[1] as ReadingSection;
+  final form = (goetheA1Exam01.sections[2] as WritingSection).tasks.first;
 
   testWidgets('التبويب: 3 صيغ، والمستويات مقفلة حتى يُفتح وضع المطوّر', (
     tester,
@@ -141,9 +137,9 @@ void main() {
     await answerSection(tester, listening);
     await tapVisible(tester, find.text('إنهاء القسم'));
 
-    // Lesen: 6 من 8 = 75%.
+    // Lesen: 10 من 15 = 66%.
     await tapVisible(tester, find.text('ابدأ القسم'));
-    await answerSection(tester, reading, correct: 6);
+    await answerSection(tester, reading, correct: 10);
     await tapVisible(tester, find.text('إنهاء القسم'));
 
     // Schreiben
@@ -154,12 +150,34 @@ void main() {
     );
     await tester.pump();
     expect(find.textContaining('عدد الكلمات: 8'), findsOneWidget);
+    // الاستمارة: خانة صحيحة برك.
+    await answerExamQuestion(tester, form.fields.first);
+    await tapVisible(tester, find.text('إنهاء القسم'));
+
+    // Sprechen: ما تمنعش النتيجة.
+    await tapVisible(tester, find.text('ابدأ القسم'));
     await tapVisible(tester, find.text('إنهاء القسم'));
 
     expect(find.text('ناجح'), findsOneWidget);
-    expect(find.text('8 / 8'), findsOneWidget);
-    expect(find.text('6 / 8'), findsOneWidget);
-    expect(find.text('14 / 16'), findsOneWidget);
+    expect(find.text('15 / 15'), findsOneWidget);
+    expect(find.text('10 / 15'), findsOneWidget);
+    expect(find.text('25 / 30'), findsOneWidget);
+    expect(find.text('تراجعها بنفسك'), findsOneWidget);
+    // الكتابة: نص الطالب جنب النموذج، والاستمارة مصحّحة.
+    await scrollTo(tester, find.byKey(const ValueKey('writing-review-form')));
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('writing-review-form')),
+        matching: find.byIcon(Icons.check_circle),
+      ),
+      findsOneWidget,
+    );
+    await scrollTo(tester, find.byKey(const ValueKey('writing-review-w1')));
+    expect(
+      find.text('Liebe Nina, ich mache am Samstag eine Party.'),
+      findsOneWidget,
+    );
+    expect(find.text('إجابة نموذجية'), findsOneWidget);
 
     final result = progress.examResult(goetheA1Exam01.id)!;
     expect(result.passed, isTrue);
@@ -181,17 +199,19 @@ void main() {
     await answerSection(tester, listening);
     await tapVisible(tester, find.text('إنهاء القسم'));
 
-    // Lesen: 4 من 8 = 50%، والباقي بلا إجابة → حوار تأكيد.
+    // Lesen: 8 من 15 = 53%، والباقي بلا إجابة → حوار تأكيد.
     await tapVisible(tester, find.text('ابدأ القسم'));
-    await answerSection(tester, reading, correct: 4);
+    await answerSection(tester, reading, correct: 8);
     await tapVisible(tester, find.text('إنهاء القسم'));
 
-    await tapVisible(tester, find.text('ابدأ القسم'));
-    await tapVisible(tester, find.text('إنهاء القسم'));
+    for (var i = 0; i < 2; i++) {
+      await tapVisible(tester, find.text('ابدأ القسم'));
+      await tapVisible(tester, find.text('إنهاء القسم'));
+    }
 
     expect(find.text('غير ناجح بعد'), findsOneWidget);
     expect(progress.examResult(goetheA1Exam01.id)!.passed, isFalse);
-    expect(progress.examResult(goetheA1Exam01.id)!.percent, 75);
+    expect(progress.examResult(goetheA1Exam01.id)!.percent, 76);
   });
 
   testWidgets('انتهاء الوقت يسلّم القسم تلقائياً', (tester) async {
@@ -236,6 +256,7 @@ void main() {
       ExamSectionKind.listening,
       ExamSectionKind.reading,
       ExamSectionKind.writing,
+      ExamSectionKind.speaking,
     ]);
     final ids = [
       for (final s in goetheA1Exam01.sections) ...s.questions.map((q) => q.id),

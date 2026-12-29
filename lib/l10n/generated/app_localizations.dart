@@ -3189,7 +3189,7 @@ abstract class AppLocalizations {
   /// No description provided for @examRuleWriting.
   ///
   /// In ar, this message translates to:
-  /// **'الكتابة تُحفظ على هاتفك ولا تُصحَّح حالياً.'**
+  /// **'الكتابة تُحفظ على هاتفك ولا تُصحَّح آلياً. بعد الامتحان ترى إجابة نموذجية.'**
   String get examRuleWriting;
 
   /// No description provided for @levelExamHeader.
@@ -3279,7 +3279,7 @@ abstract class AppLocalizations {
   /// No description provided for @writingIntro.
   ///
   /// In ar, this message translates to:
-  /// **'اكتب بالألمانية. يُحفظ نصّك على هاتفك، ولا يُصحَّح حالياً.'**
+  /// **'اكتب بالألمانية. يُحفظ نصّك على هاتفك، وبعد الامتحان تقارنه بإجابة نموذجية.'**
   String get writingIntro;
 
   /// No description provided for @sectionHeader.
@@ -6085,6 +6085,90 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'غير ناجح بعد · {percent}%'**
   String examLastFailed(int percent);
+
+  /// No description provided for @listeningIntroPerPart.
+  ///
+  /// In ar, this message translates to:
+  /// **'اضغط «{button}» لتسمع التسجيل بصوت ألماني. عدد المرّات المتبقية مكتوب بجانب كل تسجيل.'**
+  String listeningIntroPerPart(String button);
+
+  /// No description provided for @examRuleListeningPerPart.
+  ///
+  /// In ar, this message translates to:
+  /// **'في الاستماع عدد المرّات محدود، ويظهر بجانب كل تسجيل.'**
+  String get examRuleListeningPerPart;
+
+  /// No description provided for @examRuleSpeaking.
+  ///
+  /// In ar, this message translates to:
+  /// **'في المحادثة تسجّل إجابتك، ثم ترى إجابة نموذجية وقائمة مراجعة.'**
+  String get examRuleSpeaking;
+
+  /// No description provided for @speakingIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'حضّر إجابتك، ثم سجّلها بصوتك واستمع إليها. بعد ذلك قارنها بالإجابة النموذجية. لا يُحفظ التسجيل ولا يخرج من هاتفك.'**
+  String get speakingIntro;
+
+  /// No description provided for @speakingPhrases.
+  ///
+  /// In ar, this message translates to:
+  /// **'جمل تساعدك'**
+  String get speakingPhrases;
+
+  /// No description provided for @speakingRecord.
+  ///
+  /// In ar, this message translates to:
+  /// **'سجّل إجابتك'**
+  String get speakingRecord;
+
+  /// No description provided for @speakingRecordAgain.
+  ///
+  /// In ar, this message translates to:
+  /// **'سجّل من جديد'**
+  String get speakingRecordAgain;
+
+  /// No description provided for @speakingStop.
+  ///
+  /// In ar, this message translates to:
+  /// **'أنهِ التسجيل'**
+  String get speakingStop;
+
+  /// No description provided for @speakingListenBack.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى تسجيلك'**
+  String get speakingListenBack;
+
+  /// No description provided for @speakingShowModel.
+  ///
+  /// In ar, this message translates to:
+  /// **'أظهر الإجابة النموذجية'**
+  String get speakingShowModel;
+
+  /// No description provided for @speakingShowModelWithout.
+  ///
+  /// In ar, this message translates to:
+  /// **'أظهر الإجابة النموذجية بلا تسجيل'**
+  String get speakingShowModelWithout;
+
+  /// No description provided for @speakingChecklist.
+  ///
+  /// In ar, this message translates to:
+  /// **'راجع إجابتك'**
+  String get speakingChecklist;
+
+  /// No description provided for @speakingUnscored.
+  ///
+  /// In ar, this message translates to:
+  /// **'تراجعها بنفسك'**
+  String get speakingUnscored;
+
+  /// No description provided for @modelAnswer.
+  ///
+  /// In ar, this message translates to:
+  /// **'إجابة نموذجية'**
+  String get modelAnswer;
 }
 
 class _AppLocalizationsDelegate

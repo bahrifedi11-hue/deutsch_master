@@ -1,9 +1,25 @@
 import '../../models/exam.dart';
 import 'goethe_a1_01.dart';
+import 'goethe_a1_02.dart';
+import 'goethe_a2_01.dart';
+import 'goethe_a2_02.dart';
+import 'telc_a1_01.dart';
+import 'telc_a2_01.dart';
+import 'osd_a1_01.dart';
+import 'osd_a2_01.dart';
 
 /// الامتحانات التدريبية. اللي ما تكتبش ما يتعرضش.
 abstract final class ExamCatalog {
-  static const all = <PracticeExam>[goetheA1Exam01];
+  static const all = <PracticeExam>[
+    goetheA1Exam01,
+    goetheA1Exam02,
+    goetheA2Exam01,
+    goetheA2Exam02,
+    telcA1Exam01,
+    telcA2Exam01,
+    osdA1Exam01,
+    osdA2Exam01,
+  ];
 
   /// الصيغ اللي عندها امتحان على الأقل.
   static final List<ExamFormat> formats = [

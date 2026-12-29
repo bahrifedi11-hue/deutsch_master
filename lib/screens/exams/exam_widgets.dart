@@ -76,7 +76,9 @@ class ExamQuestionView extends StatelessWidget {
     final q = question;
     final text = switch (q) {
       TrueFalseQuestion(:final statement) => statement,
-      ChoiceQuestion(:final question) => question,
+      ChoiceQuestion(:final question) ||
+      LetterQuestion(:final question) ||
+      TextQuestion(:final question) => question,
     };
 
     return Column(
@@ -85,6 +87,18 @@ class ExamQuestionView extends StatelessWidget {
         GermanText('$number. $text', style: textTheme.titleMedium),
         const SizedBox(height: 10),
         switch (q) {
+          LetterQuestion(:final letters) => _LetterRow(
+            id: q.id,
+            letters: letters,
+            selected: selected,
+            onChanged: onChanged,
+          ),
+          TextQuestion() => _ShortAnswer(
+            key: ValueKey('${q.id}-text'),
+            id: q.id,
+            initial: selected is String ? selected! as String : '',
+            onChanged: onChanged,
+          ),
           TrueFalseQuestion() => Row(
             textDirection: TextDirection.ltr,
             children: [
@@ -125,6 +139,100 @@ class ExamQuestionView extends StatelessWidget {
       ],
     );
   }
+}
+
+/// حروف المطابقة، بترتيب ثابت من اليسار.
+class _LetterRow extends StatelessWidget {
+  const _LetterRow({
+    required this.id,
+    required this.letters,
+    required this.selected,
+    required this.onChanged,
+  });
+
+  final String id;
+  final String letters;
+  final Object? selected;
+  final ValueChanged<Object>? onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Wrap(
+      textDirection: TextDirection.ltr,
+      spacing: 8,
+      runSpacing: 8,
+      children: [
+        for (final letter in letters.split(''))
+          Semantics(
+            selected: selected == letter,
+            button: true,
+            child: Material(
+              color: selected == letter
+                  ? AppColors.selected
+                  : AppColors.surface,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+                side: BorderSide(
+                  color: selected == letter
+                      ? AppColors.selected
+                      : AppColors.divider,
+                  width: 1.5,
+                ),
+              ),
+              clipBehavior: Clip.antiAlias,
+              child: InkWell(
+                key: ValueKey('$id-$letter'),
+                onTap: onChanged == null ? null : () => onChanged!(letter),
+                child: SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: Center(
+                    child: Text(
+                      letter == 'x' ? 'X' : letter,
+                      style: textTheme.titleMedium?.copyWith(
+                        color: selected == letter ? AppColors.white : null,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+/// خانة جواب قصير، بلا نسخ ولا لصق.
+class _ShortAnswer extends StatelessWidget {
+  const _ShortAnswer({
+    super.key,
+    required this.id,
+    required this.initial,
+    required this.onChanged,
+  });
+
+  final String id;
+  final String initial;
+  final ValueChanged<Object>? onChanged;
+
+  @override
+  Widget build(BuildContext context) => TextFormField(
+    key: ValueKey('$id-field'),
+    initialValue: initial,
+    enableInteractiveSelection: false,
+    autocorrect: false,
+    enableSuggestions: false,
+    textDirection: TextDirection.ltr,
+    onChanged: onChanged,
+    decoration: const InputDecoration(
+      hintText: 'Antwort',
+      hintTextDirection: TextDirection.ltr,
+      filled: true,
+      fillColor: AppColors.surface,
+    ),
+  );
 }
 
 class _AnswerTile extends StatelessWidget {
@@ -318,16 +426,22 @@ class ReadingTextCard extends StatelessWidget {
   }
 }
 
-/// مهمة كتابة: المطلوب + خانة كتابة + عدّاد كلمات.
+/// مهمة كتابة: المطلوب + خانة كتابة + عدّاد كلمات، ولا استمارة بخاناتها.
 class WritingTaskView extends StatelessWidget {
   const WritingTaskView({
     super.key,
     required this.task,
     required this.controller,
+    this.answers = const {},
+    this.onField,
   });
 
   final WritingTask task;
   final TextEditingController controller;
+
+  /// أجوبة الاستمارة، بـ`id` الخانة.
+  final Map<String, Object> answers;
+  final void Function(String id, Object value)? onField;
 
   static int countWords(String text) =>
       text.trim().isEmpty ? 0 : text.trim().split(RegExp(r'\s+')).length;
@@ -357,41 +471,53 @@ class WritingTaskView extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 12),
-        TextField(
-          key: ValueKey('writing-${task.id}'),
-          // ما فماش نسخ ولا لصق (ضدّ الغش).
-          enableInteractiveSelection: false,
-          controller: controller,
-          textDirection: TextDirection.ltr,
-          keyboardType: TextInputType.multiline,
-          minLines: 6,
-          maxLines: 12,
-          decoration: InputDecoration(
-            hintText: 'Schreiben Sie hier …',
-            hintTextDirection: TextDirection.ltr,
-            filled: true,
-            fillColor: AppColors.surface,
+        if (task.fields.isNotEmpty)
+          for (final (i, f) in task.fields.indexed) ...[
+            ExamQuestionView(
+              number: i + 1,
+              question: f,
+              selected: answers[f.id],
+              onChanged: (v) => onField?.call(f.id, v),
+            ),
+            const SizedBox(height: 14),
+          ]
+        else ...[
+          TextField(
+            key: ValueKey('writing-${task.id}'),
+            // ما فماش نسخ ولا لصق (ضدّ الغش).
+            enableInteractiveSelection: false,
+            controller: controller,
+            textDirection: TextDirection.ltr,
+            keyboardType: TextInputType.multiline,
+            minLines: 6,
+            maxLines: 12,
+            decoration: InputDecoration(
+              hintText: 'Schreiben Sie hier …',
+              hintTextDirection: TextDirection.ltr,
+              filled: true,
+              fillColor: AppColors.surface,
+            ),
           ),
-        ),
-        const SizedBox(height: 6),
-        ValueListenableBuilder(
-          valueListenable: controller,
-          builder: (context, value, _) {
-            final count = countWords(value.text);
-            // كي يوصل للعدد المطلوب يولّي ذهبي.
-            final reached = count >= task.targetWords;
-            return Text(
-              context.l10n.writingWordCount(
-                count,
-                context.l10n.countWords(task.targetWords),
-              ),
-              style: textTheme.bodySmall?.copyWith(
-                color: reached ? AppColors.reward : null,
-                fontWeight: reached ? FontWeight.w700 : null,
-              ),
-            );
-          },
-        ),
+          const SizedBox(height: 6),
+          ValueListenableBuilder(
+            valueListenable: controller,
+            builder: (context, value, _) {
+              final count = countWords(value.text);
+              // كي يوصل للعدد المطلوب يولّي ذهبي.
+              final reached = count >= task.targetWords;
+              return Text(
+                context.l10n.writingWordCount(
+                  count,
+                  context.l10n.countWords(task.targetWords),
+                ),
+                style: textTheme.bodySmall?.copyWith(
+                  color: reached ? AppColors.reward : null,
+                  fontWeight: reached ? FontWeight.w700 : null,
+                ),
+              );
+            },
+          ),
+        ],
       ],
     );
   }

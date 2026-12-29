@@ -3,31 +3,29 @@ import 'dart:typed_data';
 
 import 'package:record/record.dart';
 
-import 'ai_backend.dart';
-
 /// يسجّل صوت الطالب في الذاكرة برك (حتى ملف ما يتكتب على الهاتف).
 abstract interface class VoiceRecorder {
   /// يطلب الإذن ويبدا. false: الإذن مرفوض ولا الميكروفون ما يخدمش.
   Future<bool> start();
 
-  /// يوقف ويرجّع WAV بالشكل اللي يقبلو الخادم، ولا null كان ما تسجّل شي.
+  /// يوقف ويرجّع WAV (16 kHz، قناة وحدة)، ولا null كان ما تسجّل شي.
   Future<Uint8List?> stop();
 
   Future<void> dispose();
 }
 
-/// في التستات يتعوّض بمسجّل وهمي.
-VoiceRecorder Function() createVoiceRecorder = MicRecorder.new;
+/// [max]: أطول تسجيل، والباقي ما يتحفظش. في التستات يتعوّض بمسجّل وهمي.
+VoiceRecorder Function(Duration max) createVoiceRecorder = MicRecorder.new;
 
 const _rate = 16000;
 
 class MicRecorder implements VoiceRecorder {
+  MicRecorder(Duration max) : _maxBytes = max.inSeconds * _rate * 2;
+
+  final int _maxBytes;
   final _recorder = AudioRecorder();
   final _pcm = BytesBuilder();
   StreamSubscription<Uint8List>? _sub;
-
-  /// الخادم يرفض أكثر من 15 ثانية: الباقي ما يتحفظش.
-  static final _maxBytes = AiBackend.maxRecording.inSeconds * _rate * 2;
 
   @override
   Future<bool> start() async {

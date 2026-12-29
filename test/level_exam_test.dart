@@ -851,6 +851,8 @@ void main() {
               ChoiceQuestion(:final question, :final options) =>
                 '$question | ${options.join(' ; ')}',
               TrueFalseQuestion(:final statement) => statement,
+              LetterQuestion(:final question) ||
+              TextQuestion(:final question) => question,
             },
       ];
       for (final t in texts) {
@@ -969,13 +971,7 @@ void main() {
         await tapVisible(tester, find.text('ابدأ القسم'));
         for (final q in section.questions) {
           final right = q.lessonId != a0Family.id;
-          final key = switch (q) {
-            TrueFalseQuestion(:final answer) =>
-              '${q.id}-${right ? answer : !answer}',
-            ChoiceQuestion(:final answer, :final options) =>
-              '${q.id}-${right ? answer : (answer + 1) % options.length}',
-          };
-          await tapVisible(tester, find.byKey(ValueKey(key)));
+          await answerExamQuestion(tester, q, right: right);
         }
         await tapVisible(tester, find.text('إنهاء القسم'));
       }

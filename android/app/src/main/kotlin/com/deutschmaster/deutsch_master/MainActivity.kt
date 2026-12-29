@@ -12,6 +12,7 @@ import java.time.DateTimeException
 
 class MainActivity : FlutterActivity() {
     private var speech: SpeechBridge? = null
+    private val playback = VoicePlayback()
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
@@ -54,6 +55,9 @@ class MainActivity : FlutterActivity() {
                     result.notImplemented()
                 }
             }
+        // تسجيل الطالب في Sprechen (NativeVoicePlayer في Dart).
+        MethodChannel(messenger, "deutsch_master/playback")
+            .setMethodCallHandler(playback::handle)
         // وقت ما يتبدّلش مع ساعة الهاتف (DeviceClock في Dart).
         MethodChannel(messenger, "deutsch_master/clock")
             .setMethodCallHandler { call, result ->
@@ -97,6 +101,7 @@ class MainActivity : FlutterActivity() {
     }
 
     override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        playback.release()
         speech?.dispose()
         speech = null
         super.cleanUpFlutterEngine(flutterEngine)
