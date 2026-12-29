@@ -1,35 +1,24 @@
 import 'dart:ui' show Locale, TextDirection;
 
+import 'package:flutter/foundation.dart' show visibleForTesting;
+
+/// اللغات المفتوحة للطلبة. **فتح لغة = زيادتها هنا برك** (`french`،
+/// `english`)؛ شنوّة يلزم قبل: `docs/translation_coverage.md`.
+const openLanguages = {AppLanguage.arabic};
+
 /// لغة الشرح: الواجهة والشرح بيها. الألماني (اللغة اللي يتعلّمها) ما
 /// يتبدّلش. الاتجاه (RTL/LTR) يجي وحدو من [locale].
 ///
 /// [code] يتحفظ (`settings.explanationLanguage`): ما يتبدّلش.
 enum AppLanguage {
-  arabic(
-    'ar',
-    nativeName: 'العربية',
-    comingSoon: 'قريباً',
-    available: true,
-    rtl: true,
-  ),
-  french(
-    'fr',
-    nativeName: 'Français',
-    comingSoon: 'Bientôt disponible',
-    available: false,
-  ),
-  english(
-    'en',
-    nativeName: 'English',
-    comingSoon: 'Coming soon',
-    available: false,
-  );
+  arabic('ar', nativeName: 'العربية', comingSoon: 'قريباً', rtl: true),
+  french('fr', nativeName: 'Français', comingSoon: 'Bientôt disponible'),
+  english('en', nativeName: 'English', comingSoon: 'Coming soon');
 
   const AppLanguage(
     this.code, {
     required this.nativeName,
     required this.comingSoon,
-    required this.available,
     this.rtl = false,
   });
 
@@ -42,8 +31,13 @@ enum AppLanguage {
   /// «قريباً» بلغتها، للغة اللي ترجمتها مازالت ما كملتش.
   final String comingSoon;
 
-  /// الترجمة كاملة: الطالب ينجم يختارها.
-  final bool available;
+  /// مفتوحة: الطالب ينجم يختارها ([openLanguages]).
+  bool get available => (openForTesting ?? openLanguages).contains(this);
+
+  /// يعوّض [openLanguages] في تست واحد، باش التستات تتثبّت من الحالتين
+  /// (مفتوحة ومقفولة) مهما كان القرار.
+  @visibleForTesting
+  static Set<AppLanguage>? openForTesting;
 
   /// تتكتب من اليمين لليسار.
   final bool rtl;

@@ -108,9 +108,8 @@ void main() {
       fr.examUnanswered(3),
       startsWith('Tu n’as pas répondu à 3 questions.'),
     );
-    // الفرنسية مازالت مقفولة للطلبة («Bientôt disponible»).
-    expect(AppLanguage.french.available, isFalse);
-    expect(fr.comingSoon, 'Bientôt disponible');
+    // «قريباً» في قائمة اللغات هي نفسها في الواجهة.
+    expect(fr.comingSoon, AppLanguage.french.comingSoon);
   });
 
   test('الإنجليزية: نصوص الواجهة كاملة والجمع بقواعد الإنجليزي', () {
@@ -124,7 +123,6 @@ void main() {
       en.examUnanswered(1),
       startsWith('You haven’t answered 1 question.'),
     );
-    expect(AppLanguage.english.available, isFalse);
     expect(en.comingSoon, AppLanguage.english.comingSoon);
   });
 

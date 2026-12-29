@@ -136,7 +136,7 @@ flutter_launcher_icons:
   remove_alpha_ios: true
 
 # شاشة البداية: خلفية بيضاء، الشعار (القبعة والكتاب وخطوط العلم)، وتحتو
-# «Deutsch Master» و«من A0 إلى C1». الصور تتولّد بالكود، ومن بعد:
+# «Deutsch Master» و«A0 – C1». الصور تتولّد بالكود، ومن بعد:
 #   flutter test tool/brand_assets_test.dart
 #   dart run flutter_native_splash:create
 # Android 12+ ما يقبلش كان شعار في دائرة في الوسط: الاسم يجي تحت الشاشة

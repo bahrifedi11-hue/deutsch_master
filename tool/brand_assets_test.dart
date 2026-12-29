@@ -421,7 +421,9 @@ Size drawLine(
 }
 
 const brandParts = [('Deutsch ', AppColors.black), ('Master', AppColors.red)];
-const levelsParts = [('من A0 إلى C1', AppColors.textGray)];
+
+/// بلا كلمات: الصورة وحدة لكل لغات الشرح، وتظهر قبل ما نعرفو اللغة.
+const levelsParts = [('A0 – C1', AppColors.textGray)];
 
 /// 1d: 1b أصغر، وتحتها «Deutsch Master» و«A0–C1»، الكل في المنطقة الآمنة.
 const mark1dScale = 0.40;
@@ -827,7 +829,7 @@ void main() {
           );
           drawLine(
             c,
-            levelsParts,
+            [('من A0 إلى C1', AppColors.textGray)],
             top: 322,
             fontSize: 40,
             centerX: cx,
@@ -866,7 +868,6 @@ void main() {
             fontSize: 72,
             centerX: 500,
             weight: FontWeight.w500,
-            dir: TextDirection.rtl,
           );
         }),
         'assets/splash/splash.png',
@@ -882,7 +883,6 @@ void main() {
             fontSize: 76,
             centerX: 400,
             weight: FontWeight.w500,
-            dir: TextDirection.rtl,
           );
         }),
         'assets/splash/branding.png',

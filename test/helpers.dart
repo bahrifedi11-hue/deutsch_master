@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:deutsch_master/app.dart';
 import 'package:deutsch_master/content/content_translations.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
+import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/battle.dart';
 import 'package:deutsch_master/models/day.dart';
 import 'package:deutsch_master/models/exercise.dart';
@@ -528,7 +529,18 @@ Future<ProgressController> makeController([
   return ProgressController.load(clock: testClock);
 }
 
-/// يشغّل التطبيق على شاشة بحجم هاتف.
+/// لغات الهاتف في [pumpApp]: العربية، باش الطالب الجديد يبدا بالعربية حتى كي
+/// تتفتح الفرنسية والإنجليزية (`openLanguages`).
+const testDeviceLocales = [Locale('ar', 'TN')];
+
+/// يحدّد اللغات المفتوحة في التست الحالي، مهما كان القرار في
+/// `openLanguages`: التست يتثبّت من القفل ولا من الفتح في الحالتين.
+void useOpenLanguages(Set<AppLanguage> open) {
+  AppLanguage.openForTesting = open;
+  addTearDown(() => AppLanguage.openForTesting = null);
+}
+
+/// يشغّل التطبيق على شاشة بحجم هاتف لغاتو [locales].
 Future<ProgressController> pumpApp(
   WidgetTester tester, [
   Map<String, Object> saved = const {},
@@ -539,7 +551,10 @@ Future<ProgressController> pumpApp(
   BattleBackend? battles,
   AiBackend? ai,
   SubscriptionService? store,
+  List<Locale> locales = testDeviceLocales,
 ]) async {
+  tester.platformDispatcher.localesTestValue = locales;
+  addTearDown(tester.platformDispatcher.clearLocalesTestValue);
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);

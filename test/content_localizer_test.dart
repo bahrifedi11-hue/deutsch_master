@@ -150,6 +150,7 @@ void main() {
     });
 
     test('الفرنسية (وضع المطوّر): المحتوى يتبدّل ويرجع', () async {
+      useOpenLanguages({AppLanguage.arabic});
       final c = await makeController();
       c.developerMode = true;
       await c.setLanguage(AppLanguage.french);
