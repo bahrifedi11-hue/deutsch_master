@@ -16,6 +16,8 @@ import '../motivation/motivation_cards.dart';
 import '../placement/placement_cards.dart';
 import 'home_cards.dart';
 import 'notifications_offer_card.dart';
+import '../../models/journey.dart';
+import '../../widgets/cheer.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -32,6 +34,14 @@ class HomeScreen extends StatelessWidget {
       header: HomeHeader(onProfile: () => MainShell.openProfile(context)),
       children: [
         const MotivationBar(),
+        if (progress.activeToday && progress.streak >= 2) ...[
+          const SizedBox(height: 12),
+          CheerBanner(
+            levelCode: progress.currentLevel.code,
+            kind: CheerKind.streak,
+            seed: progress.streak,
+          ),
+        ],
         const SizedBox(height: 16),
         if (PlacementOfferCard.shouldShow(progress)) ...[
           const PlacementOfferCard(),

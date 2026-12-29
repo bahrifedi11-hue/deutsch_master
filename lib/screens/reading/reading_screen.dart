@@ -20,6 +20,8 @@ import '../../widgets/speak_button.dart';
 import '../../widgets/speech_problem.dart';
 import '../../widgets/step_layout.dart';
 import '../subscription/plus_gate.dart';
+import '../../models/journey.dart';
+import '../../widgets/cheer.dart';
 
 enum _Step { read, quiz, aloud, result }
 
@@ -723,6 +725,16 @@ class _ReadingScreenState extends State<ReadingScreen> {
             textAlign: TextAlign.center,
             style: textTheme.titleLarge,
           ),
+          if (result.passed) ...[
+            const SizedBox(height: 16),
+            CheerBanner(
+              levelCode:
+                  ProgressScope.of(context).readingLesson(passage)?.levelCode ??
+                  'A0',
+              kind: CheerKind.exercise,
+              seed: CheerBanner.seedOf(passage.id),
+            ),
+          ],
           const SizedBox(height: 16),
           Text(
             context.l10n.readingQuizPercent(result.quizPercent),

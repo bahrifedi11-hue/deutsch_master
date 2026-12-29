@@ -493,6 +493,174 @@ abstract class AppLocalizations {
   /// **'تصل إليها بعد النجاح في مستوى {level}.'**
   String journeyDestinationBody(String level);
 
+  /// No description provided for @arrivalPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'نجحت في كل امتحانات {level}!'**
+  String arrivalPassed(String level);
+
+  /// No description provided for @arrivalNewStage.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصلت إلى مرحلة جديدة: {stage}'**
+  String arrivalNewStage(String stage);
+
+  /// No description provided for @arrivalEndTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'وصلت إلى برلين!'**
+  String get arrivalEndTitle;
+
+  /// No description provided for @arrivalEndBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'من أول حرف إلى المستوى الأخير: أكملت الرحلة كلها.'**
+  String get arrivalEndBody;
+
+  /// No description provided for @cheerDreamLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {خطوة جديدة نحو ألمانيا!} 1 {وضعت درساً جديداً في حقيبتك.} 2 {حلمك يقترب، درساً بعد درس.} 3 {هكذا تبدأ كل رحلة كبيرة: بدرس صغير.} 4 {جواز سفرك اللغوي بدأ يمتلئ.} 5 {من بيتك إلى ألمانيا، والطريق مفتوح.} other {بداية قوية! الرحلة تستحقّ هذا الجهد.}}'**
+  String cheerDreamLesson(String n);
+
+  /// No description provided for @cheerDreamExercise.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {أحسنت! كلمة أخرى في حقيبتك.} 1 {إجابة جميلة، والحلم أوضح الآن.} 2 {ممتاز! أنت تجهّز رحلتك جيداً.} 3 {بداية موفّقة، واصل هكذا.} 4 {حقيبتك تمتلئ بالكلمات الألمانية.} 5 {رائع! ألمانيا أقرب ممّا تظنّ.} other {صحيح! خطوة صغيرة وأثر كبير.}}'**
+  String cheerDreamExercise(String n);
+
+  /// No description provided for @cheerDreamStreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {يوم آخر من التعلّم، والحلم يكبر.} 1 {المواظبة أفضل ما تحمله في حقيبتك.} other {كل يوم تتعلّم فيه يقرّب موعد السفر.}}'**
+  String cheerDreamStreak(String n);
+
+  /// No description provided for @cheerDreamExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {نجحت! ختم جديد في جواز سفرك.} 1 {امتحان ناجح، وتذكرة السفر تقترب.} 2 {أثبتّ أن الحلم خطة حقيقية.} other {نتيجة تفتح لك باب المطار.}}'**
+  String cheerDreamExam(String n);
+
+  /// No description provided for @cheerTravelLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {أقلعت طائرتك نحو درس جديد!} 1 {فرانكفورت تقترب مع كل درس.} 2 {اجتزت بوابة أخرى في المطار.} 3 {رحلة هادئة ودرس ناجح.} 4 {مقعدك محجوز في الدرس القادم.} 5 {من نافذة الطائرة، تبدو ألمانيا أقرب.} other {درس آخر، وتصبح جاهزاً للهبوط.}}'**
+  String cheerTravelLesson(String n);
+
+  /// No description provided for @cheerTravelExercise.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {إجابة صحيحة، والرحلة مستمرّة.} 1 {ممتاز! تحلّق عالياً اليوم.} 2 {أحسنت! ستفهم إعلانات المطار قريباً.} 3 {صحيح! لا مطبّات في هذه الرحلة.} 4 {رائع! بطاقة الصعود في يدك.} 5 {لغتك الألمانية ترتفع مع الطائرة.} other {إجابة موفّقة، واصل التحليق.}}'**
+  String cheerTravelExercise(String n);
+
+  /// No description provided for @cheerTravelStreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {يوم جديد على متن الرحلة، دون تأخير.} 1 {رحلتك منتظمة كل يوم، أحسنت!} other {بالمواظبة تصل الطائرة إلى وجهتها.}}'**
+  String cheerTravelStreak(String n);
+
+  /// No description provided for @cheerTravelExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {هبوط ناجح! اجتزت الامتحان.} 1 {ختم الدخول على جوازك: ناجح.} 2 {نجحت، وأضواء فرانكفورت ظهرت.} other {امتحان آخر خلفك، ومدينة جديدة أمامك.}}'**
+  String cheerTravelExam(String n);
+
+  /// No description provided for @cheerFirstDaysLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {درس جديد، والحيّ أصبح مألوفاً.} 1 {خطوة أخرى في حياتك الجديدة.} 2 {علّقت درساً جديداً على جدار بيتك.} 3 {القطار التالي: الدرس القادم!} 4 {أصبحت تعرف الطريق وحدك.} 5 {بيتك الجديد يمتلئ بالألمانية.} other {محطة أخرى وصلت إليها في موعدها.}}'**
+  String cheerFirstDaysLesson(String n);
+
+  /// No description provided for @cheerFirstDaysExercise.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {أحسنت! ضعها في سلّة المشتريات.} 1 {صحيح! هكذا تتحدّث مع الجيران.} 2 {ممتاز! لن تضيع في محطة القطار.} 3 {إجابة جيدة، والتسوّق صار أسهل.} 4 {رائع! الحياة اليومية بالألمانية تناسبك.} 5 {إجابة دقيقة مثل موعد القطار.} other {مفتاح جديد لبيتك الجديد.}}'**
+  String cheerFirstDaysExercise(String n);
+
+  /// No description provided for @cheerFirstDaysStreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {يوم آخر، والمدينة تعرفك أكثر.} 1 {عادة يومية جميلة، مثل خبز الصباح.} other {كل يوم في موعدك، مثل القطار.}}'**
+  String cheerFirstDaysStreak(String n);
+
+  /// No description provided for @cheerFirstDaysExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {نجحت! أصبحت من أهل الحيّ.} 1 {امتحان ناجح يستحقّ عشاءً في بيتك الجديد.} 2 {وصل قطار النجاح إلى محطتك.} other {اجتزت الامتحان، وأيامك الأولى ناجحة.}}'**
+  String cheerFirstDaysExam(String n);
+
+  /// No description provided for @cheerWorkLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {سطر جديد في سيرتك الذاتية.} 1 {درس آخر، ومقابلة العمل أسهل.} 2 {مهارة جديدة يقدّرها كل مدير.} 3 {أنهيت مهمّة اليوم بإتقان.} 4 {خطوة مهنية جديدة نحو هدفك.} 5 {زملاؤك الجدد سيلاحظون تقدّمك.} other {التكوين الجيد يبدأ بدرس مثل هذا.}}'**
+  String cheerWorkLesson(String n);
+
+  /// No description provided for @cheerWorkExercise.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {إجابة مهنية، أحسنت!} 1 {صحيح! هكذا تترك انطباعاً جيداً.} 2 {ممتاز! جوابك جاهز لمقابلة العمل.} 3 {عمل متقن، واصل بالتركيز نفسه.} 4 {رائع! خبرتك تزيد كل يوم.} 5 {أداة جديدة في حقيبة عملك.} other {إجابة واضحة يفهمها كل الزملاء.}}'**
+  String cheerWorkExercise(String n);
+
+  /// No description provided for @cheerWorkStreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {التزام يومي يعجب كل صاحب عمل.} 1 {يوم آخر من الجدّ، والنتائج تظهر.} other {الانضباط أقوى شهادة تملكها.}}'**
+  String cheerWorkStreak(String n);
+
+  /// No description provided for @cheerWorkExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {نجحت! العقد جاهز للتوقيع.} 1 {نتيجة ترفع رأسك في كل مقابلة.} 2 {اجتزت فترة التجربة بنجاح.} other {امتحان ناجح، وترقية مستحقّة.}}'**
+  String cheerWorkExam(String n);
+
+  /// No description provided for @cheerUniversityLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {محاضرة أخرى فهمتها حتى النهاية.} 1 {أضفت كتاباً جديداً إلى مكتبتك.} 2 {درس جديد، ونقاش أعمق مع الأصدقاء.} 3 {ملاحظاتك ممتازة، والفصل يسير جيداً.} 4 {خطوة أخرى نحو يوم التخرّج.} 5 {مقعدك في قاعة المحاضرات محجوز.} other {فكرة جديدة تستحقّ النقاش بالألمانية.}}'**
+  String cheerUniversityLesson(String n);
+
+  /// No description provided for @cheerUniversityExercise.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {حجّة قوية وإجابة صحيحة.} 1 {ممتاز! الأستاذ سيبتسم لهذا الجواب.} 2 {صحيح! ناقش أصدقاءك بثقة.} 3 {أحسنت! ملاحظة تستحقّ التسجيل.} 4 {رائع! تفكّر بالألمانية الآن.} 5 {إجابة من مستوى الجامعة.} other {دقّة في التفكير ودقّة في اللغة.}}'**
+  String cheerUniversityExercise(String n);
+
+  /// No description provided for @cheerUniversityStreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {حضورك كامل اليوم أيضاً.} 1 {المراجعة كل يوم سرّ الطلبة الناجحين.} other {يوم آخر في المكتبة، والمعرفة تكبر.}}'**
+  String cheerUniversityStreak(String n);
+
+  /// No description provided for @cheerUniversityExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {نجحت! أصدقاؤك يحتفلون معك.} 1 {علامة جميلة في سجلّك الجامعي.} 2 {اجتزت الامتحان، والقبّعة تقترب.} other {نتيجة تليق بطالب مجتهد.}}'**
+  String cheerUniversityExam(String n);
+
+  /// No description provided for @cheerArrivalLesson.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {خطوة جديدة نحو برلين!} 1 {بوابة براندنبورغ تظهر في الأفق.} 2 {درس آخر يقرّبك من خطّ الوصول.} 3 {لغتك أصبحت تليق بالعاصمة.} 4 {الأمتار الأخيرة أجمل ما في الرحلة.} 5 {من الحلم إلى برلين: أنت على وشك الوصول.} other {أضأت مصباحاً جديداً على طريق النجاح.}}'**
+  String cheerArrivalLesson(String n);
+
+  /// No description provided for @cheerArrivalExercise.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {إجابة رفيعة، أحسنت!} 1 {ممتاز! تعبير دقيق وطبيعي.} 2 {صحيح! التفاصيل لا تفوتك.} 3 {رائع! تتقن أدقّ الفروق.} 4 {برلين تصفّق لهذه الإجابة.} 5 {لمسة أخيرة من لغة متقنة.} other {بهذا المستوى تعبر البوابة بثقة.}}'**
+  String cheerArrivalExercise(String n);
+
+  /// No description provided for @cheerArrivalStreak.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {يوم آخر، وخطّ الوصول أقرب.} 1 {المواظبة أوصلتك إلى أبواب برلين.} other {لا تتوقّف الآن، المشهد من هنا رائع.}}'**
+  String cheerArrivalStreak(String n);
+
+  /// No description provided for @cheerArrivalExam.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n, select, 0 {نجحت! الأضواء تملأ سماء برلين.} 1 {امتحان رفيع المستوى، ونجاح مستحقّ.} 2 {خطوة واثقة تحت بوابة براندنبورغ.} other {اقتربت من نهاية الرحلة بنتيجة مشرّفة.}}'**
+  String cheerArrivalExam(String n);
+
   /// No description provided for @homeLevelMapTitle.
   ///
   /// In ar, this message translates to:

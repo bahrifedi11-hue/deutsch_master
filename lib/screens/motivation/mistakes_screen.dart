@@ -8,6 +8,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/step_layout.dart';
 import '../lesson/exercise_view.dart';
 import '../subscription/plus_gate.dart';
+import '../../models/journey.dart';
 
 /// دفتر الأخطاء: الأسئلة اللي غلط فيها، حسب الدرس. السؤال يخرج بعد جوابين
 /// صحيحين في يومين مختلفين.
@@ -159,6 +160,16 @@ class _MistakesPracticeState extends State<_MistakesPractice> {
               exercise: widget.mistakes[_index].exercise,
               header: context.l10n.questionOf(_index + 1, total),
               showExplanation: true,
+              cheer: context.l10n.cheer(
+                JourneyStage.of(
+                  ProgressScope.of(context)
+                          .mistakeLesson(widget.mistakes[_index])
+                          ?.levelCode ??
+                      'A0',
+                ),
+                CheerKind.exercise,
+                _index,
+              ),
               onDone: (correct) {
                 ProgressScope.of(context).recordMistakePractice(
                   widget.mistakes[_index],

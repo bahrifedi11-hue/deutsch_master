@@ -332,6 +332,8 @@ class _Finished extends StatelessWidget {
     final next = _next(tasks, progress.isTranslated);
     return TaskFinished(
       name: 'conversation',
+      levelCode: levelCode,
+      id: topic.id,
       text: l10n.conversationFinished(topic.title),
       earnedXp: earnedXp,
       tasks: tasks,

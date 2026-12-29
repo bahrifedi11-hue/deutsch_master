@@ -932,6 +932,12 @@ void main() {
       await openLearn(tester);
       await runExam(tester, wrong: 0);
 
+      // الاحتفال بالمرحلة الجديدة مرّة وحدة، والنتيجة تحتو.
+      await tester.pumpAndSettle();
+      expect(find.text('وصلت إلى مرحلة جديدة: السفر'), findsOneWidget);
+      await tapVisible(tester, find.byKey(const ValueKey('arrival-continue')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('cheer-exam')), findsOneWidget);
       expect(find.text('متفوّق'), findsOneWidget);
       expect(find.byKey(const ValueKey('next-level-unlocked')), findsOneWidget);
       expect(progress.isLevelUnlocked('A1'), isTrue);

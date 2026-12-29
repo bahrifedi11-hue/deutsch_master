@@ -17,6 +17,7 @@ import '../../widgets/step_layout.dart';
 import '../../widgets/word_image.dart';
 import '../subscription/plus_gate.dart';
 import 'exercise_view.dart';
+import '../../models/journey.dart';
 
 sealed class _Step {
   const _Step();
@@ -273,6 +274,11 @@ class _StudyScreenState extends State<StudyScreen> {
               exercise: exercise,
               header: header,
               showExplanation: true,
+              cheer: context.l10n.cheer(
+                JourneyStage.of(widget.lesson.levelCode),
+                CheerKind.exercise,
+                _index,
+              ),
               onDone: (correct) {
                 widget.onAnswer(ProgressScope.of(context), exercise, correct);
                 _next();

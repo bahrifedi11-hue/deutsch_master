@@ -5,6 +5,8 @@ import '../models/daily_tasks.dart';
 import '../theme/app_colors.dart';
 import 'app_card.dart';
 import 'step_layout.dart';
+import '../models/journey.dart';
+import 'cheer.dart';
 
 /// نهاية مهمّة يومية (محادثة، استماع): «أحسنت!»، الـXP اللي خذاهم بالحق،
 /// والمهمّة التالية كان مازالت وحدة مفتوحة اليوم.
@@ -12,6 +14,8 @@ class TaskFinished extends StatelessWidget {
   const TaskFinished({
     super.key,
     required this.name,
+    required this.levelCode,
+    required this.id,
     required this.text,
     required this.earnedXp,
     required this.tasks,
@@ -23,6 +27,10 @@ class TaskFinished extends StatelessWidget {
 
   /// بداية المفاتيح في التستات: `conversation`، `listening`.
   final String name;
+  final String levelCode;
+
+  /// معرّف المهمّة: يختار جملة التشجيع.
+  final String id;
   final String text;
 
   /// 0 كي يعاود المهمّة ولا وصل للحدّ اليومي: ما يظهرش.
@@ -80,6 +88,12 @@ class TaskFinished extends StatelessWidget {
                           ),
                         ),
                       ],
+                      const SizedBox(height: 16),
+                      CheerBanner(
+                        levelCode: levelCode,
+                        kind: CheerKind.exercise,
+                        seed: CheerBanner.seedOf(id),
+                      ),
                       if (tasks.remaining == 0) ...[
                         const SizedBox(height: 12),
                         Text(

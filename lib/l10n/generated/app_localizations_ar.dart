@@ -491,6 +491,317 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String arrivalPassed(String level) {
+    return 'نجحت في كل امتحانات $level!';
+  }
+
+  @override
+  String arrivalNewStage(String stage) {
+    return 'وصلت إلى مرحلة جديدة: $stage';
+  }
+
+  @override
+  String get arrivalEndTitle => 'وصلت إلى برلين!';
+
+  @override
+  String get arrivalEndBody =>
+      'من أول حرف إلى المستوى الأخير: أكملت الرحلة كلها.';
+
+  @override
+  String cheerDreamLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'خطوة جديدة نحو ألمانيا!',
+      '1': 'وضعت درساً جديداً في حقيبتك.',
+      '2': 'حلمك يقترب، درساً بعد درس.',
+      '3': 'هكذا تبدأ كل رحلة كبيرة: بدرس صغير.',
+      '4': 'جواز سفرك اللغوي بدأ يمتلئ.',
+      '5': 'من بيتك إلى ألمانيا، والطريق مفتوح.',
+      'other': 'بداية قوية! الرحلة تستحقّ هذا الجهد.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerDreamExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'أحسنت! كلمة أخرى في حقيبتك.',
+      '1': 'إجابة جميلة، والحلم أوضح الآن.',
+      '2': 'ممتاز! أنت تجهّز رحلتك جيداً.',
+      '3': 'بداية موفّقة، واصل هكذا.',
+      '4': 'حقيبتك تمتلئ بالكلمات الألمانية.',
+      '5': 'رائع! ألمانيا أقرب ممّا تظنّ.',
+      'other': 'صحيح! خطوة صغيرة وأثر كبير.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerDreamStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'يوم آخر من التعلّم، والحلم يكبر.',
+      '1': 'المواظبة أفضل ما تحمله في حقيبتك.',
+      'other': 'كل يوم تتعلّم فيه يقرّب موعد السفر.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerDreamExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'نجحت! ختم جديد في جواز سفرك.',
+      '1': 'امتحان ناجح، وتذكرة السفر تقترب.',
+      '2': 'أثبتّ أن الحلم خطة حقيقية.',
+      'other': 'نتيجة تفتح لك باب المطار.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerTravelLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'أقلعت طائرتك نحو درس جديد!',
+      '1': 'فرانكفورت تقترب مع كل درس.',
+      '2': 'اجتزت بوابة أخرى في المطار.',
+      '3': 'رحلة هادئة ودرس ناجح.',
+      '4': 'مقعدك محجوز في الدرس القادم.',
+      '5': 'من نافذة الطائرة، تبدو ألمانيا أقرب.',
+      'other': 'درس آخر، وتصبح جاهزاً للهبوط.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerTravelExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'إجابة صحيحة، والرحلة مستمرّة.',
+      '1': 'ممتاز! تحلّق عالياً اليوم.',
+      '2': 'أحسنت! ستفهم إعلانات المطار قريباً.',
+      '3': 'صحيح! لا مطبّات في هذه الرحلة.',
+      '4': 'رائع! بطاقة الصعود في يدك.',
+      '5': 'لغتك الألمانية ترتفع مع الطائرة.',
+      'other': 'إجابة موفّقة، واصل التحليق.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerTravelStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'يوم جديد على متن الرحلة، دون تأخير.',
+      '1': 'رحلتك منتظمة كل يوم، أحسنت!',
+      'other': 'بالمواظبة تصل الطائرة إلى وجهتها.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerTravelExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'هبوط ناجح! اجتزت الامتحان.',
+      '1': 'ختم الدخول على جوازك: ناجح.',
+      '2': 'نجحت، وأضواء فرانكفورت ظهرت.',
+      'other': 'امتحان آخر خلفك، ومدينة جديدة أمامك.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerFirstDaysLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'درس جديد، والحيّ أصبح مألوفاً.',
+      '1': 'خطوة أخرى في حياتك الجديدة.',
+      '2': 'علّقت درساً جديداً على جدار بيتك.',
+      '3': 'القطار التالي: الدرس القادم!',
+      '4': 'أصبحت تعرف الطريق وحدك.',
+      '5': 'بيتك الجديد يمتلئ بالألمانية.',
+      'other': 'محطة أخرى وصلت إليها في موعدها.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerFirstDaysExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'أحسنت! ضعها في سلّة المشتريات.',
+      '1': 'صحيح! هكذا تتحدّث مع الجيران.',
+      '2': 'ممتاز! لن تضيع في محطة القطار.',
+      '3': 'إجابة جيدة، والتسوّق صار أسهل.',
+      '4': 'رائع! الحياة اليومية بالألمانية تناسبك.',
+      '5': 'إجابة دقيقة مثل موعد القطار.',
+      'other': 'مفتاح جديد لبيتك الجديد.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerFirstDaysStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'يوم آخر، والمدينة تعرفك أكثر.',
+      '1': 'عادة يومية جميلة، مثل خبز الصباح.',
+      'other': 'كل يوم في موعدك، مثل القطار.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerFirstDaysExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'نجحت! أصبحت من أهل الحيّ.',
+      '1': 'امتحان ناجح يستحقّ عشاءً في بيتك الجديد.',
+      '2': 'وصل قطار النجاح إلى محطتك.',
+      'other': 'اجتزت الامتحان، وأيامك الأولى ناجحة.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerWorkLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'سطر جديد في سيرتك الذاتية.',
+      '1': 'درس آخر، ومقابلة العمل أسهل.',
+      '2': 'مهارة جديدة يقدّرها كل مدير.',
+      '3': 'أنهيت مهمّة اليوم بإتقان.',
+      '4': 'خطوة مهنية جديدة نحو هدفك.',
+      '5': 'زملاؤك الجدد سيلاحظون تقدّمك.',
+      'other': 'التكوين الجيد يبدأ بدرس مثل هذا.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerWorkExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'إجابة مهنية، أحسنت!',
+      '1': 'صحيح! هكذا تترك انطباعاً جيداً.',
+      '2': 'ممتاز! جوابك جاهز لمقابلة العمل.',
+      '3': 'عمل متقن، واصل بالتركيز نفسه.',
+      '4': 'رائع! خبرتك تزيد كل يوم.',
+      '5': 'أداة جديدة في حقيبة عملك.',
+      'other': 'إجابة واضحة يفهمها كل الزملاء.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerWorkStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'التزام يومي يعجب كل صاحب عمل.',
+      '1': 'يوم آخر من الجدّ، والنتائج تظهر.',
+      'other': 'الانضباط أقوى شهادة تملكها.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerWorkExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'نجحت! العقد جاهز للتوقيع.',
+      '1': 'نتيجة ترفع رأسك في كل مقابلة.',
+      '2': 'اجتزت فترة التجربة بنجاح.',
+      'other': 'امتحان ناجح، وترقية مستحقّة.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerUniversityLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'محاضرة أخرى فهمتها حتى النهاية.',
+      '1': 'أضفت كتاباً جديداً إلى مكتبتك.',
+      '2': 'درس جديد، ونقاش أعمق مع الأصدقاء.',
+      '3': 'ملاحظاتك ممتازة، والفصل يسير جيداً.',
+      '4': 'خطوة أخرى نحو يوم التخرّج.',
+      '5': 'مقعدك في قاعة المحاضرات محجوز.',
+      'other': 'فكرة جديدة تستحقّ النقاش بالألمانية.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerUniversityExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'حجّة قوية وإجابة صحيحة.',
+      '1': 'ممتاز! الأستاذ سيبتسم لهذا الجواب.',
+      '2': 'صحيح! ناقش أصدقاءك بثقة.',
+      '3': 'أحسنت! ملاحظة تستحقّ التسجيل.',
+      '4': 'رائع! تفكّر بالألمانية الآن.',
+      '5': 'إجابة من مستوى الجامعة.',
+      'other': 'دقّة في التفكير ودقّة في اللغة.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerUniversityStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'حضورك كامل اليوم أيضاً.',
+      '1': 'المراجعة كل يوم سرّ الطلبة الناجحين.',
+      'other': 'يوم آخر في المكتبة، والمعرفة تكبر.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerUniversityExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'نجحت! أصدقاؤك يحتفلون معك.',
+      '1': 'علامة جميلة في سجلّك الجامعي.',
+      '2': 'اجتزت الامتحان، والقبّعة تقترب.',
+      'other': 'نتيجة تليق بطالب مجتهد.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerArrivalLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'خطوة جديدة نحو برلين!',
+      '1': 'بوابة براندنبورغ تظهر في الأفق.',
+      '2': 'درس آخر يقرّبك من خطّ الوصول.',
+      '3': 'لغتك أصبحت تليق بالعاصمة.',
+      '4': 'الأمتار الأخيرة أجمل ما في الرحلة.',
+      '5': 'من الحلم إلى برلين: أنت على وشك الوصول.',
+      'other': 'أضأت مصباحاً جديداً على طريق النجاح.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerArrivalExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'إجابة رفيعة، أحسنت!',
+      '1': 'ممتاز! تعبير دقيق وطبيعي.',
+      '2': 'صحيح! التفاصيل لا تفوتك.',
+      '3': 'رائع! تتقن أدقّ الفروق.',
+      '4': 'برلين تصفّق لهذه الإجابة.',
+      '5': 'لمسة أخيرة من لغة متقنة.',
+      'other': 'بهذا المستوى تعبر البوابة بثقة.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerArrivalStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'يوم آخر، وخطّ الوصول أقرب.',
+      '1': 'المواظبة أوصلتك إلى أبواب برلين.',
+      'other': 'لا تتوقّف الآن، المشهد من هنا رائع.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerArrivalExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'نجحت! الأضواء تملأ سماء برلين.',
+      '1': 'امتحان رفيع المستوى، ونجاح مستحقّ.',
+      '2': 'خطوة واثقة تحت بوابة براندنبورغ.',
+      'other': 'اقتربت من نهاية الرحلة بنتيجة مشرّفة.',
+    });
+    return '$_temp0';
+  }
+
+  @override
   String get homeLevelMapTitle => 'خريطة الرحلة';
 
   @override

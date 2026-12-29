@@ -1,15 +1,20 @@
 // «الرحلة إلى ألمانيا»: المشاهد، الخلفيات، وأسماء المراحل.
+import 'dart:async';
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/journey.dart';
+import 'package:deutsch_master/screens/journey/journey_arrival_screen.dart';
 import 'package:deutsch_master/theme/app_colors.dart';
+import 'package:deutsch_master/widgets/app_nav_bar.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'helpers.dart';
+import 'support/arabic_review.dart';
 
 double _contrast(Color a, Color b) {
   final x = a.computeLuminance() + 0.05, y = b.computeLuminance() + 0.05;
@@ -115,5 +120,68 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await at({'progress.completed_lessons': done(0)}, 'journey-exams-A0');
     });
+  });
+
+  test('التشجيع: 20 جملة على الأقل لكل مرحلة، مختلفة، بالثلاث لغات', () {
+    for (final language in AppLanguage.values) {
+      final l10n = lookupAppLocalizations(language.locale);
+      final all = <String>{};
+      for (final stage in JourneyStage.values) {
+        final texts = {
+          for (final kind in CheerKind.values)
+            for (var i = 0; i < kind.count; i++) l10n.cheer(stage, kind, i),
+        };
+        expect(texts.length, greaterThanOrEqualTo(20), reason: '$stage');
+        for (final text in texts) {
+          expect(all.add(text), isTrue, reason: 'يتعاود: $text');
+          expect(text.length, inInclusiveRange(10, 75), reason: text);
+          expect(
+            RegExp('[\u0600-\u06FF]').hasMatch(text),
+            language == AppLanguage.arabic,
+            reason: text,
+          );
+          if (language == AppLanguage.arabic) {
+            expect(dialectIn(text), isEmpty, reason: text);
+          }
+          if (language == AppLanguage.french) {
+            expect(
+              RegExp(
+                r'\b(vous|votre|vos)\b',
+                caseSensitive: false,
+              ).hasMatch(text),
+              isFalse,
+              reason: text,
+            );
+          }
+        }
+      }
+    }
+  });
+
+  testWidgets('السلسلة: لافتة صغيرة في الرئيسية كي يتعلّم اليوم', (
+    tester,
+  ) async {
+    final cheer = find.byKey(const ValueKey('cheer-streak'));
+    await pumpApp(tester);
+    expect(cheer, findsNothing);
+    await tester.pumpWidget(const SizedBox());
+    await pumpApp(tester, {
+      'motivation': jsonEncode({
+        'active': ['2026-12-01', '2026-12-02', '2026-12-03'],
+      }),
+    });
+    expect(cheer, findsOneWidget);
+  });
+
+  testWidgets('آخر الرحلة: بعد C1 برلين', (tester) async {
+    await pumpApp(tester);
+    unawaited(
+      JourneyArrivalScreen.open(tester.element(find.byType(AppNavBar)), 'C1'),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('وصلت إلى برلين!'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('arrival-continue')));
+    await tester.pumpAndSettle();
+    expect(find.byType(AppNavBar), findsOneWidget);
   });
 }

@@ -19,6 +19,8 @@ import 'writing_editor.dart';
 import 'writing_exercises.dart';
 import 'writing_form.dart';
 import 'writing_list_screen.dart';
+import '../../models/journey.dart';
+import '../../widgets/cheer.dart';
 
 enum _Step { task, phrases, exercises, model, write }
 
@@ -234,6 +236,11 @@ class _WritingScreenState extends State<WritingScreen> {
         exercise: unit.choices[i],
         header: header,
         showExplanation: true,
+        cheer: context.l10n.cheer(
+          JourneyStage.of(part.levelCode),
+          CheerKind.exercise,
+          i,
+        ),
         onDone: (_) => next(),
       );
     }
@@ -453,6 +460,12 @@ class _Finished extends StatelessWidget {
                 textAlign: TextAlign.center,
               ),
             ],
+            const SizedBox(height: 16),
+            CheerBanner(
+              levelCode: part.levelCode,
+              kind: CheerKind.exercise,
+              seed: CheerBanner.seedOf(unit.id),
+            ),
             const SizedBox(height: 20),
             if (unit.model.isNotEmpty) ...[
               Text(l10n.writingYourText, style: textTheme.titleLarge),

@@ -407,6 +407,318 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String arrivalPassed(String level) {
+    return 'You passed all the $level exams!';
+  }
+
+  @override
+  String arrivalNewStage(String stage) {
+    return 'You reached a new stage: $stage';
+  }
+
+  @override
+  String get arrivalEndTitle => 'You made it to Berlin!';
+
+  @override
+  String get arrivalEndBody =>
+      'From the first letter to the last level: you completed the whole journey.';
+
+  @override
+  String cheerDreamLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'A new step towards Germany!',
+      '1': 'One more lesson packed in your suitcase.',
+      '2': 'Your dream gets closer, lesson by lesson.',
+      '3': 'Every great journey starts like this: with a small lesson.',
+      '4': 'Your language passport is starting to fill up.',
+      '5': 'From your home to Germany, the road is open.',
+      'other': 'A strong start! The journey is worth this effort.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerDreamExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Well done! Another word in your suitcase.',
+      '1': 'Nice answer, the dream is getting clearer.',
+      '2': 'Excellent! You are preparing your trip well.',
+      '3': 'A good start, keep it up.',
+      '4': 'Your suitcase is filling up with German words.',
+      '5': 'Great! Germany is closer than you think.',
+      'other': 'Correct! A small step with a big effect.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerDreamStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Another day of learning, and the dream grows.',
+      '1': 'Consistency is the best thing you can pack.',
+      'other': 'Every day you study brings departure closer.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerDreamExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'You passed! A new stamp in your passport.',
+      '1': 'Exam passed, your plane ticket is getting closer.',
+      '2': 'You proved that the dream is a real plan.',
+      'other': 'A result that opens the airport doors for you.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerTravelLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Your plane is taking off for a new lesson!',
+      '1': 'Frankfurt gets closer with every lesson.',
+      '2': 'You have passed another gate at the airport.',
+      '3': 'A smooth flight and a successful lesson.',
+      '4': 'Your seat is booked for the next lesson.',
+      '5': 'From the plane window, Germany looks closer.',
+      'other': 'One more lesson, and landing is getting near.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerTravelExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Right answer, the flight goes on.',
+      '1': 'Excellent! You are flying high today.',
+      '2': 'Well done! Soon you will understand airport announcements.',
+      '3': 'Correct! No turbulence on this flight.',
+      '4': 'Great! Your boarding pass is in your hand.',
+      '5': 'Your German is gaining altitude.',
+      'other': 'Good answer, keep flying.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerTravelStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Another day on board, with no delay.',
+      '1': 'Your flight is on schedule every day, well done!',
+      'other': 'Consistency takes the plane to its destination.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerTravelExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'A perfect landing! You passed the exam.',
+      '1': 'Entry stamp in your passport: passed.',
+      '2': 'You passed, and the lights of Frankfurt appear.',
+      'other': 'One more exam behind you, a new city ahead.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerFirstDaysLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'A new lesson, and the neighbourhood feels familiar.',
+      '1': 'One more step in your new life.',
+      '2': 'You hung a new lesson on the wall of your home.',
+      '3': 'Next train: the next lesson!',
+      '4': 'Now you know the way by yourself.',
+      '5': 'Your new home is filling up with German.',
+      'other': 'Another station reached on time.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerFirstDaysExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Well done! Put that one in your basket.',
+      '1': 'Correct! That is how you talk to the neighbours.',
+      '2': 'Excellent! You will not get lost at the station.',
+      '3': 'Good answer, shopping is getting easier.',
+      '4': 'Great! Everyday life in German suits you.',
+      '5': 'An answer as precise as a train timetable.',
+      'other': 'A new key for your new home.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerFirstDaysStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Another day, and the city knows you better.',
+      '1': 'A lovely daily habit, like fresh bread in the morning.',
+      'other': 'On time every day, like the train.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerFirstDaysExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'You passed! You are one of the locals now.',
+      '1': 'This exam deserves a dinner in your new home.',
+      '2': 'The train of success has reached your station.',
+      'other': 'Exam passed: your first days are a success.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerWorkLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'A new line in your CV.',
+      '1': 'One more lesson, and the interview gets easier.',
+      '2': 'A new skill that every employer values.',
+      '3': 'Today’s task completed with care.',
+      '4': 'A new professional step towards your goal.',
+      '5': 'Your new colleagues will notice your progress.',
+      'other': 'Good training starts with a lesson like this.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerWorkExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'A professional answer, well done!',
+      '1': 'Correct! That is how you make a good impression.',
+      '2': 'Excellent! Your answer is ready for the interview.',
+      '3': 'Careful work, keep the same focus.',
+      '4': 'Great! Your experience grows every day.',
+      '5': 'A new tool in your work bag.',
+      'other': 'A clear answer that every colleague understands.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerWorkStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Daily commitment that any employer would like.',
+      '1': 'Another day of hard work, and the results show.',
+      'other': 'Discipline is the best certificate you have.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerWorkExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'You passed! The contract is ready to sign.',
+      '1': 'A result to be proud of in every interview.',
+      '2': 'You passed your trial period.',
+      'other': 'Exam passed, promotion well deserved.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerUniversityLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Another lecture understood right to the end.',
+      '1': 'You added a new book to your library.',
+      '2': 'A new lesson, and deeper talks with friends.',
+      '3': 'Your notes are excellent, and the semester is going well.',
+      '4': 'One more step towards graduation day.',
+      '5': 'Your seat in the lecture hall is reserved.',
+      'other': 'A new idea worth discussing in German.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerUniversityExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'A strong argument and a correct answer.',
+      '1': 'Excellent! This answer would make your professor smile.',
+      '2': 'Correct! Debate with your friends with confidence.',
+      '3': 'Well done! A point worth writing down.',
+      '4': 'Great! You are thinking in German now.',
+      '5': 'A university-level answer.',
+      'other': 'Precise thinking and precise language.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerUniversityStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Full attendance again today.',
+      '1': 'Studying every day is the secret of successful students.',
+      'other': 'Another day at the library, and your knowledge grows.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerUniversityExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'You passed! Your friends are celebrating with you.',
+      '1': 'A fine mark on your university record.',
+      '2': 'Exam passed, and the graduation cap gets closer.',
+      'other': 'A result worthy of your hard work.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerArrivalLesson(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'A new step towards Berlin!',
+      '1': 'The Brandenburg Gate appears on the horizon.',
+      '2': 'Another lesson closer to the finish line.',
+      '3': 'Your German is worthy of the capital.',
+      '4': 'The last metres are the best part of the journey.',
+      '5': 'From the dream to Berlin: you are almost there.',
+      'other': 'You lit a new lamp on the road to success.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerArrivalExercise(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'A first-class answer, well done!',
+      '1': 'Excellent! A precise and natural expression.',
+      '2': 'Correct! No detail escapes you.',
+      '3': 'Great! You master the finest nuances.',
+      '4': 'Berlin applauds this answer.',
+      '5': 'The finishing touch of a well-mastered language.',
+      'other': 'At this level, you walk through the gate with confidence.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerArrivalStreak(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'Another day, and the finish line is closer.',
+      '1': 'Consistency has brought you to the gates of Berlin.',
+      'other': 'Do not stop now, the view from here is wonderful.',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String cheerArrivalExam(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '0': 'You passed! Lights fill the sky over Berlin.',
+      '1': 'A demanding exam, and a well-deserved success.',
+      '2': 'A confident step under the Brandenburg Gate.',
+      'other':
+          'You are near the end of the journey, with a result to be proud of.',
+    });
+    return '$_temp0';
+  }
+
+  @override
   String get homeLevelMapTitle => 'Journey map';
 
   @override

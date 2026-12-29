@@ -15,6 +15,7 @@ import '../../widgets/translation_gate.dart';
 import '../subscription/plus_gate.dart';
 import 'exam_result_view.dart';
 import 'exam_widgets.dart';
+import '../journey/journey_arrival_screen.dart';
 
 enum _Phase { overview, sectionIntro, running, result }
 
@@ -292,7 +293,14 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
       _result = result;
       _phase = _Phase.result;
     });
+    final exam = _exam;
+    final level = exam is LevelExam ? exam.levelCode : null;
+    final wasPassed = level != null && _progress.isLevelPassed(level);
     _progress.recordExamResult(_exam, result, answers: _answers);
+    // آخر امتحان ناجح في المستوى: احتفال، والنتيجة تحتو.
+    if (level != null && !wasPassed && _progress.isLevelPassed(level)) {
+      JourneyArrivalScreen.open(context, level);
+    }
   }
 
   void _saveWriting() {

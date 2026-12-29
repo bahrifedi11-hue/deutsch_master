@@ -17,6 +17,7 @@ import 'package:deutsch_master/screens/account/account_screen.dart';
 import 'package:deutsch_master/screens/comeback/comeback_screen.dart';
 import 'package:deutsch_master/screens/exams/exam_screen.dart';
 import 'package:deutsch_master/screens/lesson/exercise_view.dart';
+import 'package:deutsch_master/screens/journey/journey_arrival_screen.dart';
 import 'package:deutsch_master/screens/lesson/lesson_screen.dart';
 import 'package:deutsch_master/screens/onboarding/onboarding_screen.dart';
 import 'package:deutsch_master/screens/placement/placement_screen.dart';
@@ -212,6 +213,16 @@ void main() {
       );
       await tester.pumpAndSettle();
       await shoot(tester, 'journey-lesson-$code');
+      Navigator.of(tester.element(find.byType(LessonScreen))).pop();
+      await tester.pumpAndSettle();
+      unawaited(
+        JourneyArrivalScreen.open(tester.element(find.byType(AppNavBar)), 'A0'),
+      );
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      await tester.pump(const Duration(milliseconds: 1000));
+      await shoot(tester, 'journey-arrival-$code');
+      await tester.pumpAndSettle();
     });
   }
 

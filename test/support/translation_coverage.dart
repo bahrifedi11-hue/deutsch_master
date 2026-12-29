@@ -291,10 +291,7 @@ class TranslationCoverage {
           ? _arabicLetter.hasMatch(swift)
           : swift.contains('case "${l.code}"'),
     );
-    // صورة شاشة البداية وحدة لكل اللغات: لازم تكون بلا نص عربي.
-    final splash = RegExp(r"const levelsParts = \[\('(.+?)'")
-        .firstMatch(_read('tool/brand_assets_test.dart'))![1]!;
-    cell.add('شاشة البداية: «$splash»', (l) => isInLanguage(l, splash));
+    // صورة شاشة البداية فيها الشعار برك (المرحلة 3 من التصميم)، بلا نص.
   }
 
   static String _read(String path) {

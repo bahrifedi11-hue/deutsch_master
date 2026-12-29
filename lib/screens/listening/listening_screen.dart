@@ -263,6 +263,8 @@ class _ListeningScreenState extends State<ListeningScreen> {
         .firstOrNull;
     return TaskFinished(
       name: 'listening',
+      levelCode: unit.levelCode,
+      id: unit.id,
       text: l10n.listeningFinished(unit.title),
       earnedXp: _earnedXp,
       tasks: tasks,

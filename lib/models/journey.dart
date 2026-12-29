@@ -35,3 +35,15 @@ enum JourneyStage {
   static JourneyStage of(String levelCode) =>
       values.firstWhere((s) => s.levelCode == levelCode, orElse: () => dream);
 }
+
+/// وقت التشجيع. [count]: قدّاش من جملة مكتوبة لكل مرحلة (`cheer…` في ARB).
+enum CheerKind {
+  lesson(7),
+  exercise(7),
+  streak(3),
+  exam(4);
+
+  const CheerKind(this.count);
+
+  final int count;
+}

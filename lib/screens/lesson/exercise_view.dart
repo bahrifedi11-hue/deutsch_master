@@ -20,6 +20,7 @@ class ExerciseView extends StatefulWidget {
     required this.header,
     required this.onDone,
     this.showExplanation = false,
+    this.cheer,
   });
 
   final Exercise exercise;
@@ -30,6 +31,9 @@ class ExerciseView extends StatefulWidget {
 
   /// في التمارين: التفسير يطلع بعد الجواب. في الاختبار: لا.
   final bool showExplanation;
+
+  /// جملة تشجيع تحت «صحيح» (في التمارين برك).
+  final String? cheer;
 
   @override
   State<ExerciseView> createState() => _ExerciseViewState();
@@ -131,6 +135,7 @@ class _ExerciseViewState extends State<ExerciseView> {
               exercise: widget.exercise,
               given: _given,
               showExplanation: widget.showExplanation,
+              cheer: widget.cheer,
             ),
             const SizedBox(height: 12),
           ],
@@ -560,12 +565,14 @@ class _Feedback extends StatelessWidget {
     required this.exercise,
     required this.given,
     required this.showExplanation,
+    required this.cheer,
   });
 
   final bool correct;
   final Exercise exercise;
   final String given;
   final bool showExplanation;
+  final String? cheer;
 
   @override
   Widget build(BuildContext context) {
@@ -616,6 +623,14 @@ class _Feedback extends StatelessWidget {
                 ),
               ],
             ),
+            if (cheer case final cheer? when correct) ...[
+              const SizedBox(height: 4),
+              Text(
+                cheer,
+                key: const ValueKey('exercise-cheer'),
+                style: textTheme.bodyMedium,
+              ),
+            ],
             if (!correct) ...[
               if (showExplanation && given.isNotEmpty) ...[
                 const SizedBox(height: 6),

@@ -35,7 +35,7 @@
 - تتفتح كي تكمل دروس المستوى الكل. فيها Grammatik & Wortschatz وLesen وHören.
 - **النجاح في امتحان**: **70% في المجموع و60% في كل قسم** (الاثنين لازم؛ 85% مع قسم تحت 60% = راسب). **النجاح في المستوى**: ينجح في **الامتحانات العشرة الكل** والمعدّل (أحسن نتيجة في كل امتحان) ≥ **80%** (`LevelExamStanding.levelPassed`، يتحسب من النتائج). مستوى امتحاناتو العشرة مازالت ما تكتبتش ما يتعدّاش، واللي بعدو يقعد مقفول حتى كان كمّل الدروس الكل. امتحان نجح فيه في نسخة قديمة وتمسحت نتيجتو بمحاولة أضعف يقعد ناجح (`progress.passed_level_exams`)، أما المستوى يستنّى العشرة.
 - النجاح في المستوى يفتح اللي بعدو في «تعلّم» والخريطة و«امتحانات» (`isLevelUnlocked`).
-- **خريطة المستويات**: المستوى المقفول ما يورّيش نسبة. كي الدروس كملت وما نجحش في المستوى، تورّي «الدروس 35/35 · الامتحانات 3/10» (`levelCounts` في ARB) بدل 100%. ما يتنحّاش بمحاولة أضعف، لأنو يتحسب من أحسن النتائج.
+- **خريطة الرحلة** (`JourneyMap`، في الرئيسية): المستوى المقفول ما يورّيش نسبة. كي الدروس كملت وما نجحش في المستوى، تورّي «الدروس 35/35 · الامتحانات 3/10» (`levelCounts` في ARB) بدل 100%. ما يتنحّاش بمحاولة أضعف، لأنو يتحسب من أحسن النتائج.
 - **3 محاولات** لكل امتحان (`LevelExamAttempts`). بعد 3 رسوبات، التطبيق يحدّد الدروس الضعيفة من الأجوبة (`ExamQuestion.lessonId`، الدرس تحت 70% في مجموع المحاولات الراسبة) ويرجّعو ليهم برك (شرح، تمارين، اختبارين؛ يقعدو مكتملين). كي يكمّلهم ترجعلو 3 محاولات جداد. الامتحان الناجح يتعاود بلا حدّ لتحسين المعدّل.
 - التقييم (`LevelExamGuidance`): 90%+ متفوّق، 80–89% ناجح، 70–79% مقبول، وغير ناجح كي المجموع تحت 70% ولا قسم تحت 60%. النسب تتقرّب للأسفل (69.5% = 69%).
 - بطاقة الامتحانات في «تعلّم» تعرض: قدّاش نجح، المعدّل، المحاولات المتبقية، وقائمة الـ10.
@@ -89,6 +89,14 @@
 - Android: `flutter_local_notifications` يحتاج `compileSdk = 37` (مكتوب في `android/app/build.gradle.kts`) وcore library desugaring، والأذونات والـ receivers في `AndroidManifest.xml`.
 - **الرئيسية** (`home_cards.dart`): التحيّة والمستوى (`HomeHeader`)، السلسلة وXP (`MotivationBar`)، `DailyGoalCard`، المتابعة، `DailyVocabularyCard` (كلمات المراجعة الحقيقية، `nextReview`)، و`RecommendedExercises` (مهامّ اليوم اللي تستنّى، والدفتر). **هدف اليوم** (`ProgressController.dailyGoal`): درس، مراجعة، ومهمّة، من تواريخ الإكمال برك، واللي موش متاح ما يتحسبش؛ الدقايق نصّ من الخطة، ما نقيسوش الوقت. `test/home_test.dart`.
 - «تقدّمي»: التقرير، الدفتر، الشارات. الترتيب (Leaderboard) في «الحسابات» تحت.
+
+### الرحلة إلى ألمانيا
+
+- كل مستوى مرحلة (`JourneyStage` في `lib/models/journey.dart`): A0 الحلم، A1 السفر، A2 الأيام الأولى، B1 العمل أو التكوين المهني، B2 الجامعة والأصدقاء، C1 الوصول. المشاهد SVG أصلية في `assets/journey/`، بألوان الهوية برك وبلا نص ولا صور (`test/journey_test.dart`).
+- `lib/widgets/journey_art.dart`: `JourneyStageBanner` فوق كل مستوى في «تعلّم»، و`JourneyBackdrop` خلفية فاتحة لشاشات المستوى ودروسو (شاشة مستوى جديدة تتلفّ بيه). الألوان الفاتحة في `AppJourneyColors.faded`، والتباين متثبّت.
+- **الخريطة** (`JourneyMap` في `lib/widgets/journey_map.dart`): طريق فيه محطّة لكل مستوى ومحطّة لامتحاناتو، والطالب يتحرّك مع الدروس المكتملة ومن بعد الامتحانات الناجحة. مسكّرة تورّي المرحلة الحالية وامتحاناتها والجاية.
+- **التشجيع** (`CheerBanner`، `l10n.cheer(stage, CheerKind, seed)`): 21 جملة لكل مرحلة (درس 7، تمرين 7، سلسلة 3، امتحان 4) في ARB (`cheerDreamLesson` …). لافتة صغيرة في الصفحة، موش نافذة؛ وفي التمارين سطر تحت «صحيح» (`ExerciseView.cheer`)، موش في الاختبارات.
+- **الاحتفال** (`JourneyArrivalScreen`): مرّة وحدة، كي آخر امتحان شامل ينجّح المستوى (`ExamScreen._finishExam`)، والنتيجة تحتو. بعد C1: برلين.
 
 ### النطق
 
@@ -209,6 +217,7 @@
 - **كل نص يشوفو الطالب بلغة الشرح اللي اختارها؛ المصدر بالعربية الفصحى البسيطة**، موش باللهجة. نصوص الواجهة في `app_ar.arb` (ما تكتبش نص واجهة مباشرة في الـwidgets). محتوى الدروس والكلمات والنصوص والامتحانات مازال بالعربي في الكود ويتترجم بملفات المحتوى (تحت). قوالب تمارين المفردات (`vocab…` في ARB، `VocabularyExercises.practice/quiz/support(…, l10n)` من `LessonExercises` بـ`context.l10n`)، وجنس الاسم (`l10n.articleGender`)، وتعليمة المفردات في تحديد المستوى (`placementBank(l10n, …)`) في ARB؛ `allVariants` (تحويل المفاتيح القديمة) يقعد بالعربية، فالنص العربي المولّد ما يتبدّلش حرف. حقول المحتوى بأسماء محايدة (`Lesson.title`، `Word.meaning`/`exampleTranslation`، `Phrase.translation`، `ReadingPassage.titleTranslation`) وقيمتها بلغة المصدر. كل نص فيه مفتاح ثابت من بلاصتو (نفس شكل مفاتيح الدفتر): `ContentWalker` (`lib/content/content_walker.dart`) يمرّ على المحتوى مرّة وحدة، ومنو `courseStrings` (يجمع النصوص) والترجمة، فالمفاتيح ديما نفسها. `test/content_strings_test.dart` يتثبّت اللي حتى نص عربي في `lib/data/` ما طاح.
   - **الترجمة** في `assets/content/<lang>/<file>.json` (ملف لكل درس ولكل امتحان، و`<level>_readings` و`levels`؛ المجلّد مسجّل في `pubspec.yaml`): `{"key": {"text", "source"}}`، و`source` بصمة النص العربي (`sourceHash`، `ContentTranslations` في `lib/content/content_translations.dart`). كي يتبدّل النص العربي، الترجمة تولّي قديمة وما تتستعملش.
   - **الطريقة**: `flutter test tool/extract_content_test.dart` يكتب المرجع في `build/content/ar/` وفيشة لكل لغة في `build/content/<lang>/` (`source` و`text`، والتقرير في `<lang>_report.txt`)؛ المترجم يعمّر `text`؛ `flutter test tool/import_content_test.dart` يكتب `assets/content/<lang>/`. `test/content_translations_test.dart` يتثبّت: المفاتيح موجودة، ما فماش ترجمة قديمة، الألماني بين `[[ ]]` من النص الأصلي، والمعنى ما يتكرّرش في الدرس. الفرنسية والإنجليزية: المستويات الستّة (A0–C1) مترجمين كاملين (الدروس الكل، الامتحانات الشاملة العشرة لكل مستوى، عناوين النصوص، اسم المستوى ووصفو، والامتحان التدريبي `goethe-a1-01`؛ التستات تتثبّت اللي ما يرجعوش ناقصين، الخريطة `complete`: مستوى جديد كامل يتزاد فيها). درس جديد يتزاد عنوانو بالفرنسية والإنجليزية معاه، وإلا `french_layout_test` يرسب؛ التستات اللي تحتاج درس «ما تترجمش» تستعمل `useAlphabetOnlyFrench` ولا `useUntranslatedA2` (`test/helpers.dart`).
+  - **بلا دارجة**: `test/arabic_review_test.dart` يرسب على كلمة دارجة في أي نص عربي في التطبيق (القائمة في `test/support/arabic_review.dart`)، و`flutter test tool/arabic_review_test.dart` يكتب `docs/arabic_review.md`. قدّاش من محتوى في كل مستوى وشنوّة ناقص: `flutter test tool/content_coverage_test.dart` يكتب `docs/content_coverage.md`.
   - **تقرير التغطية**: `flutter test tool/translation_coverage_test.dart` يكتب `docs/translation_coverage.md` (لكل مستوى وقسم، والواجهة، ونصوص iOS؛ وشنوّة يلزم لفتح اللغتين)، و`test/translation_coverage_test.dart` يرسب على أي نص ناقص (الحساب في `test/support/translation_coverage.dart`). نص إذن جديد في `Info.plist` يتزاد في `ios/Runner/<lang>.lproj/InfoPlist.strings`.
   - **الفرنسية تخاطب الطالب بـ«tu» ديما** (قرار صاحب المشروع)، حتى كي الألماني «Sie» (مهامّ الكتابة، أسئلة المحادثة). «vous» برك للجمع، ولترجمة «Sie» في الحوارات والأمثلة والرسائل الرسمية. `test/content_translations_test.dart` يتثبّت.
   - **السهم**: «←» بين مقطعين في جملة عربية برك (نص مصدر، يتترجم «→»). بين كلمتين لاتينيتين بلا `[[ ]]`، ولا داخل `[[ ]]`: «→» حتى في العربي، لأنو يتعرض من اليسار.
@@ -267,12 +276,12 @@ lib/
   state/progress_controller.dart  ChangeNotifier يحسب الحالات والنسب + ProgressScope
   screens/
     main_shell.dart         AppNavBar بـ5 تبويبات + IndexedStack
-    home/ learn/ exams/ progress/ profile/ comeback/ placement/ onboarding/ motivation/ conversation/ listening/ challenge/ battle/ writing/
+    home/ learn/ exams/ journey/ progress/ profile/ comeback/ placement/ onboarding/ motivation/ conversation/ listening/ challenge/ battle/ writing/
     lesson/                 lesson_screen (صفحة الدرس بمراحلو)، study_screen (شرح/كلمات/دعم)، quiz_screen
     vocabulary/             قائمة كلمات المستوى والمراجعة بالبطاقات
     reading/                قائمة نصوص المستوى وشاشة النص (سماع، فهم، قراءة بالصوت)
   widgets/                  TabPage/BrandHeader/SectionHeading، AppNavBar، AppCard/CardTitle/IconBubble/ResultBanner، BrandLogo/FlagRibbon،
-                            DevToolsCard، ContinueCard، LevelMap، GermanText/MixedText، StepLayout/StepButton، SpeakButton
+                            DevToolsCard، ContinueCard، JourneyMap، JourneyArt، CheerBanner، GermanText/MixedText، StepLayout/StepButton، SpeakButton
 ```
 
 - كل شاشة في مجلّدها تحت `screens/`، والـ widgets المشتركة في `widgets/`.

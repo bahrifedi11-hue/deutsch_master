@@ -19,8 +19,7 @@ void main() {
         for (final l in AppLanguage.values)
           for (final key in c.missing[l]!) '${l.code} · $name: $key',
     ];
-    // صورة شاشة البداية تستنّى قرار صاحب المشروع (docs/translation_coverage.md).
-    expect(missing.where((m) => !m.contains('شاشة البداية: ')), isEmpty);
+    expect(missing, isEmpty);
   });
 
   test('كل نص في المحتوى محسوب في قسم', () {

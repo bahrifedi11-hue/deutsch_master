@@ -7,6 +7,8 @@ import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/step_layout.dart';
 import '../lesson/lesson_screen.dart';
+import '../../models/journey.dart';
+import '../../widgets/cheer.dart';
 
 /// شاشة النتيجة: نقاط كل قسم والمجموع، وفي الامتحان الشامل التوجيه حسب
 /// النتيجة.
@@ -58,6 +60,14 @@ class ExamResultView extends StatelessWidget {
         children: [
           if (exam is LevelExam) ...[
             _LevelVerdict(result: result),
+            if (result.passed) ...[
+              const SizedBox(height: 16),
+              CheerBanner(
+                levelCode: exam.levelCode,
+                kind: CheerKind.exam,
+                seed: exam.number,
+              ),
+            ],
             // النصيحة قبل الجدول باش الطالب يقراها من غير ما يسكرول.
             _Guidance(exam: exam, result: result),
           ] else

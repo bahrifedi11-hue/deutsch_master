@@ -218,6 +218,39 @@ extension ExamLabels on AppLocalizations {
     JourneyStage.arrival => journeyArrivalBody,
   };
 
+  /// جملة تشجيع من المرحلة، حسب [seed] (أي رقم).
+  String cheer(JourneyStage stage, CheerKind kind, int seed) {
+    final n = '${seed % kind.count}';
+    return switch ((stage, kind)) {
+      (JourneyStage.dream, CheerKind.lesson) => cheerDreamLesson(n),
+      (JourneyStage.dream, CheerKind.exercise) => cheerDreamExercise(n),
+      (JourneyStage.dream, CheerKind.streak) => cheerDreamStreak(n),
+      (JourneyStage.dream, CheerKind.exam) => cheerDreamExam(n),
+      (JourneyStage.travel, CheerKind.lesson) => cheerTravelLesson(n),
+      (JourneyStage.travel, CheerKind.exercise) => cheerTravelExercise(n),
+      (JourneyStage.travel, CheerKind.streak) => cheerTravelStreak(n),
+      (JourneyStage.travel, CheerKind.exam) => cheerTravelExam(n),
+      (JourneyStage.firstDays, CheerKind.lesson) => cheerFirstDaysLesson(n),
+      (JourneyStage.firstDays, CheerKind.exercise) => cheerFirstDaysExercise(n),
+      (JourneyStage.firstDays, CheerKind.streak) => cheerFirstDaysStreak(n),
+      (JourneyStage.firstDays, CheerKind.exam) => cheerFirstDaysExam(n),
+      (JourneyStage.work, CheerKind.lesson) => cheerWorkLesson(n),
+      (JourneyStage.work, CheerKind.exercise) => cheerWorkExercise(n),
+      (JourneyStage.work, CheerKind.streak) => cheerWorkStreak(n),
+      (JourneyStage.work, CheerKind.exam) => cheerWorkExam(n),
+      (JourneyStage.university, CheerKind.lesson) => cheerUniversityLesson(n),
+      (JourneyStage.university, CheerKind.exercise) => cheerUniversityExercise(
+        n,
+      ),
+      (JourneyStage.university, CheerKind.streak) => cheerUniversityStreak(n),
+      (JourneyStage.university, CheerKind.exam) => cheerUniversityExam(n),
+      (JourneyStage.arrival, CheerKind.lesson) => cheerArrivalLesson(n),
+      (JourneyStage.arrival, CheerKind.exercise) => cheerArrivalExercise(n),
+      (JourneyStage.arrival, CheerKind.streak) => cheerArrivalStreak(n),
+      (JourneyStage.arrival, CheerKind.exam) => cheerArrivalExam(n),
+    };
+  }
+
   /// تذكير وقت الدراسة (العنوان، النص)، حسب [variant].
   (String, String) studyReminder(int variant, String waiting) =>
       switch (variant % 7) {

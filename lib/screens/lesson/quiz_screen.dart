@@ -16,6 +16,8 @@ import '../subscription/plus_gate.dart';
 import 'exercise_view.dart';
 import 'lesson_screen.dart';
 import 'study_screen.dart';
+import '../../models/journey.dart';
+import '../../widgets/cheer.dart';
 
 /// اختبار جزء من درس (القواعد ولا المفردات): أسئلة من غير تفسير، ومن بعد
 /// النتيجة والخطوة الجاية حسب قاعدة الـ 3 محاولات.
@@ -314,6 +316,14 @@ class _QuizResultView extends StatelessWidget {
             textAlign: TextAlign.center,
             style: textTheme.titleMedium?.copyWith(color: color, height: 1.6),
           ),
+          if (passed && lessonDone) ...[
+            const SizedBox(height: 20),
+            CheerBanner(
+              levelCode: lesson.levelCode,
+              kind: CheerKind.lesson,
+              seed: CheerBanner.seedOf(lesson.id),
+            ),
+          ],
           if (passed && lessonDone && nextStatus == LessonStatus.tomorrow) ...[
             const SizedBox(height: 12),
             Text(
