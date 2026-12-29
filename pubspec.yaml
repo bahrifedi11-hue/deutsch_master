@@ -91,6 +91,7 @@ flutter:
   # صور المفردات (Microsoft Fluent Emoji، Flat، MIT) ونصّ الترخيص متاعها.
   # القائمة في lib/data/word_images.dart و docs/vocab_images.tsv.
   assets:
+    - assets/brand/
     - assets/word_images/
     - assets/licenses/
     # ترجمة المحتوى (ContentTranslations): مجلّد لكل لغة شرح غير العربية.
@@ -123,31 +124,30 @@ flutter:
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
 
-# أيقونة التطبيق (النسخة 1b في docs/design/icons): القبعة والكتاب وخطوط العلم
-# على الأبيض، من غير كتيبة. الصور تتولّد بالكود، ومن بعد:
+# أيقونة التطبيق: الشعار (القبعة والكتاب والفقاعة) على الأسود، كامل داخل
+# المنطقة الآمنة متاع Android (الـ inset صفر: الأداة تحسب الحجم). الصور
+# تتولّد من اللوغو الرسمي، ومن بعد:
 #   flutter test tool/brand_assets_test.dart
 #   dart run flutter_launcher_icons
 flutter_launcher_icons:
   android: true
   ios: true
   image_path: assets/icon/icon.png
-  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_background: "#0B0B0B"
   adaptive_icon_foreground: assets/icon/icon_foreground.png
+  adaptive_icon_foreground_inset: 0
   remove_alpha_ios: true
 
-# شاشة البداية: خلفية بيضاء، الشعار (القبعة والكتاب وخطوط العلم)، وتحتو
-# «Deutsch Master» و«A0 – C1». الصور تتولّد بالكود، ومن بعد:
+# صورة البداية متاع النظام: الشعار برك على الأسود، في الوسط، ومن بعد
+# `SplashScreen` تكمّلها باللوغو والاسم. الصور تتولّد، ومن بعد:
 #   flutter test tool/brand_assets_test.dart
 #   dart run flutter_native_splash:create
-# Android 12+ ما يقبلش كان شعار في دائرة في الوسط: الاسم يجي تحت الشاشة
-# (branding).
 flutter_native_splash:
-  color: "#FFFFFF"
+  color: "#0B0B0B"
   image: assets/splash/splash.png
   android_12:
-    color: "#FFFFFF"
+    color: "#0B0B0B"
     image: assets/splash/splash_android12.png
-    branding: assets/splash/branding.png
   android: true
   ios: true
   web: false

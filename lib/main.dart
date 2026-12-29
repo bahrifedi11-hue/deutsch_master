@@ -37,6 +37,7 @@ Future<void> main() async {
   runApp(
     DeutschMasterApp(
       progress: progress,
+      showSplash: true,
       account: auth == null
           ? null
           : AccountController(

@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'l10n/l10n.dart';
 import 'screens/main_shell.dart';
 import 'screens/onboarding/onboarding_screen.dart';
+import 'screens/splash/splash_screen.dart';
 import 'state/account_controller.dart';
 import 'state/progress_controller.dart';
 import 'state/subscription_controller.dart';
@@ -16,6 +17,7 @@ class DeutschMasterApp extends StatelessWidget {
     required this.progress,
     this.account,
     this.subscription,
+    this.showSplash = false,
   });
 
   final ProgressController progress;
@@ -25,6 +27,9 @@ class DeutschMasterApp extends StatelessWidget {
 
   /// null = الاشتراك مطفي (`AppFeatures.subscription`): كل شي مجاني.
   final SubscriptionController? subscription;
+
+  /// شاشة البداية المتحرّكة ( برك؛ التستات تبدا من التطبيق).
+  final bool showSplash;
 
   @override
   Widget build(BuildContext context) {
@@ -45,7 +50,9 @@ class DeutschMasterApp extends StatelessWidget {
               locale: progress.language.locale,
               supportedLocales: AppLocalizations.supportedLocales,
               localizationsDelegates: appLocalizationsDelegates,
-              home: _Home(progress: progress),
+              home: showSplash
+                  ? SplashScreen(child: _Home(progress: progress))
+                  : _Home(progress: progress),
             ),
           ),
         ),

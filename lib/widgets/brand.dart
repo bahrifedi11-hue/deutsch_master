@@ -1,20 +1,61 @@
-import 'dart:math' as math;
-
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
 import '../theme/app_tokens.dart';
 
-/// لوغو «Deutsch Master» مرسوم بالكود: القبعة، والكتيبة «Deutsch» بالأسود
-/// و«Master» بالأحمر (بمسافة، كيف اسم التطبيق على الهاتف)، وتحتها خط ذهبي.
+/// صور اللوغو، تتولّد من الملف الرسمي في `assets/Branding/`
+/// (`tool/brand_assets_test.dart`).
+abstract final class BrandAssets {
+  /// اللوغو كامل بالإطار الأصفر.
+  static const logo = 'assets/brand/logo.png';
+
+  /// الشعار وحدو (القبعة والكتاب والفقاعة) على شفّاف: على الأسود برك.
+  static const mark = 'assets/brand/mark.png';
+
+  /// بلاصة الشعار داخل اللوغو، نسبة من عرضو (الأداة تتثبّت منها).
+  static const markInLogo = Rect.fromLTRB(
+    0.1650390625,
+    0.13671875,
+    0.8623046875,
+    0.73046875,
+  );
+}
+
+/// الشعار: القبعة والكتاب والبوّابة وفقاعة العلم. على خلفية سوداء برك.
+class BrandMark extends StatelessWidget {
+  const BrandMark({super.key, required this.width});
+
+  final double width;
+
+  static double get aspectRatio =>
+      BrandAssets.markInLogo.width / BrandAssets.markInLogo.height;
+
+  @override
+  Widget build(BuildContext context) => Image.asset(
+    BrandAssets.mark,
+    width: width,
+    height: width / aspectRatio,
+    fit: BoxFit.fill,
+    excludeFromSemantics: true,
+    filterQuality: FilterQuality.medium,
+  );
+}
+
+/// كتيبة «Deutsch Master» (بمسافة، كيف اسم التطبيق على الهاتف) وقدّامها
+/// الشعار. على الأسود «Master» بالذهبي، وعلى الأبيض بالأحمر.
 class BrandLogo extends StatelessWidget {
-  const BrandLogo({super.key, this.size = 22, this.onDark = false});
+  const BrandLogo({super.key, this.size = 22, this.onDark = false})
+    : withMark = true;
 
-  /// حجم الخط متاع الكتيبة؛ القبعة والخط الذهبي يتبعوه.
+  /// الاسم وحدو على الأسود، تحت اللوغو الكبير.
+  const BrandLogo.name({super.key, this.size = 22})
+    : withMark = false,
+      onDark = true;
+
+  /// حجم خط الكتيبة؛ الشعار يتبعو.
   final double size;
-
-  /// على خلفية سوداء: «Deutsch» بالأبيض و«Master» بالذهبي.
   final bool onDark;
+  final bool withMark;
 
   @override
   Widget build(BuildContext context) {
@@ -36,39 +77,35 @@ class BrandLogo extends StatelessWidget {
           textDirection: TextDirection.ltr,
           child: Row(
             mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              CustomPaint(
-                size: Size(size * 1.7, size * 1.4),
-                painter: const _CapPainter(),
-              ),
-              SizedBox(width: size * 0.3),
-              IntrinsicWidth(
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
+              if (withMark) ...[
+                if (onDark)
+                  BrandMark(width: size * 2.1)
+                else
+                  // الشعار مرسوم للأسود: على الأبيض اللوغو بإطارو.
+                  Image.asset(
+                    BrandAssets.logo,
+                    width: size * 2.1,
+                    height: size * 2.1,
+                    excludeFromSemantics: true,
+                    filterQuality: FilterQuality.medium,
+                  ),
+                SizedBox(width: size * 0.45),
+              ],
+              Text.rich(
+                TextSpan(
                   children: [
-                    Text.rich(
-                      TextSpan(
-                        children: [
-                          TextSpan(
-                            text: 'Deutsch ',
-                            style: style.copyWith(
-                              color: onDark ? AppColors.white : AppColors.black,
-                            ),
-                          ),
-                          TextSpan(
-                            text: 'Master',
-                            style: style.copyWith(
-                              color: onDark ? AppColors.gold : AppColors.red,
-                            ),
-                          ),
-                        ],
+                    TextSpan(
+                      text: 'Deutsch ',
+                      style: style.copyWith(
+                        color: onDark ? AppColors.white : AppColors.black,
                       ),
                     ),
-                    CustomPaint(
-                      size: Size(0, size * 0.32),
-                      painter: const _UnderlinePainter(),
+                    TextSpan(
+                      text: 'Master',
+                      style: style.copyWith(
+                        color: onDark ? AppColors.gold : AppColors.red,
+                      ),
                     ),
                   ],
                 ),
@@ -81,94 +118,48 @@ class BrandLogo extends StatelessWidget {
   }
 }
 
-/// قبعة التخرّج: لوح أسود، وتحتو جسم بالأحمر والذهبي، وشرّابة ذهبية.
-class _CapPainter extends CustomPainter {
-  const _CapPainter();
+/// «Lerne Deutsch» على الأسود، بين زوز خطوط صغار أحمر وذهبي.
+class BrandSlogan extends StatelessWidget {
+  const BrandSlogan({super.key, this.size = 18});
+
+  static const text = 'Lerne Deutsch';
+
+  final double size;
 
   @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width;
-    final h = size.height;
-    final fill = Paint()..isAntiAlias = true;
-
-    // الجسم تحت اللوح: نصّو الفوقاني أحمر والتحتاني ذهبي.
-    final body = Path()
-      ..moveTo(w * 0.24, h * 0.42)
-      ..lineTo(w * 0.76, h * 0.42)
-      ..lineTo(w * 0.74, h * 0.86)
-      ..quadraticBezierTo(w * 0.5, h * 1.0, w * 0.26, h * 0.86)
-      ..close();
-    canvas.save();
-    canvas.clipPath(body);
-    canvas.drawRect(
-      Rect.fromLTWH(0, 0, w, h * 0.68),
-      fill..color = AppColors.red,
+  Widget build(BuildContext context) {
+    Widget dash(Color color) => Container(
+      width: 22,
+      height: 3,
+      decoration: BoxDecoration(
+        color: color,
+        borderRadius: BorderRadius.circular(AppRadius.pill),
+      ),
     );
-    canvas.drawRect(
-      Rect.fromLTWH(0, h * 0.68, w, h),
-      fill..color = AppColors.gold,
-    );
-    canvas.restore();
-
-    // اللوح.
-    final board = Path()
-      ..moveTo(w * 0.5, 0)
-      ..lineTo(w, h * 0.27)
-      ..lineTo(w * 0.5, h * 0.54)
-      ..lineTo(0, h * 0.27)
-      ..close();
-    canvas.drawPath(board, fill..color = AppColors.black);
-
-    // الشرّابة.
-    final cord = Paint()
-      ..color = AppColors.gold
-      ..strokeWidth = math.max(1.2, w * 0.045)
-      ..strokeCap = StrokeCap.round
-      ..style = PaintingStyle.stroke;
-    canvas.drawLine(
-      Offset(w * 0.5, h * 0.27),
-      Offset(w * 0.86, h * 0.36),
-      cord,
-    );
-    canvas.drawLine(
-      Offset(w * 0.86, h * 0.36),
-      Offset(w * 0.86, h * 0.66),
-      cord,
-    );
-    canvas.drawCircle(
-      Offset(w * 0.86, h * 0.72),
-      w * 0.06,
-      fill..color = AppColors.gold,
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        textDirection: TextDirection.ltr,
+        children: [
+          dash(AppColors.red),
+          const SizedBox(width: 10),
+          Text(
+            text,
+            textDirection: TextDirection.ltr,
+            style: TextStyle(
+              fontFamily: 'Tajawal',
+              fontSize: size,
+              fontWeight: FontWeight.w500,
+              color: AppColors.onDark,
+            ),
+          ),
+          const SizedBox(width: 10),
+          dash(AppColors.gold),
+        ],
+      ),
     );
   }
-
-  @override
-  bool shouldRepaint(_CapPainter oldDelegate) => false;
-}
-
-/// الخط الذهبي تحت الكتيبة: منحني شوية ويرقّ في الطرفين.
-class _UnderlinePainter extends CustomPainter {
-  const _UnderlinePainter();
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width;
-    final h = size.height;
-    final path = Path()
-      ..moveTo(w * 0.04, h * 0.75)
-      ..quadraticBezierTo(w * 0.5, h * 0.05, w * 0.96, h * 0.45)
-      ..quadraticBezierTo(w * 0.5, h * 0.45, w * 0.04, h * 0.75)
-      ..close();
-    canvas.drawPath(
-      path,
-      Paint()
-        ..color = AppColors.gold
-        ..isAntiAlias = true,
-    );
-  }
-
-  @override
-  bool shouldRepaint(_UnderlinePainter oldDelegate) => false;
 }
 
 /// موجة العلم (أحمر وذهبي على الأسود)، كيف في أسفل اللوغو. زخرفة برك: تطلع
