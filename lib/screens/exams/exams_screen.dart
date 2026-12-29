@@ -13,34 +13,30 @@ import '../../widgets/german_text.dart';
 import '../../widgets/tab_page.dart';
 import 'exam_screen.dart';
 
-/// تبويب «امتحانات»: اختيار الصيغة، ثم المستويات A1–C1، وفي كل مستوى
-/// [examsPerLevel] امتحانات تدريبية.
-class ExamsScreen extends StatefulWidget {
+/// تبويب «امتحانات»: الطالب يختار الامتحان اللي يستعدّ ليه (الاختيار
+/// يتحفظ)، ومن بعد المستويات اللي عندها امتحانات تدريبية جاهزة برك.
+class ExamsScreen extends StatelessWidget {
   const ExamsScreen({super.key});
-
-  @override
-  State<ExamsScreen> createState() => _ExamsScreenState();
-}
-
-class _ExamsScreenState extends State<ExamsScreen> {
-  ExamFormat _format = ExamFormat.goethe;
 
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
+    final format = progress.examFormat;
 
     return TabPage(
       title: context.l10n.navExams,
       icon: Icons.assignment_outlined,
       children: [
+        Text(context.l10n.examChooseTitle, style: textTheme.titleMedium),
+        const SizedBox(height: 10),
         SegmentedButton<ExamFormat>(
           style: SegmentedButton.styleFrom(
             shape: const StadiumBorder(),
             minimumSize: const Size.fromHeight(48),
           ),
           segments: [
-            for (final f in ExamFormat.values)
+            for (final f in ExamCatalog.formats)
               ButtonSegment(
                 value: f,
                 label: Text(
@@ -50,9 +46,9 @@ class _ExamsScreenState extends State<ExamsScreen> {
                 ),
               ),
           ],
-          selected: {_format},
+          selected: {format},
           showSelectedIcon: false,
-          onSelectionChanged: (s) => setState(() => _format = s.first),
+          onSelectionChanged: (s) => progress.setExamFormat(s.first),
         ),
         const SizedBox(height: 12),
         Text(context.l10n.examsDisclaimer, style: textTheme.bodySmall),
@@ -61,15 +57,17 @@ class _ExamsScreenState extends State<ExamsScreen> {
           _DeveloperCard(progress: progress),
         ],
         const SizedBox(height: 16),
-        for (final code in examLevelCodes) ...[
-          _ExamLevelCard(
-            format: _format,
-            levelCode: code,
-            unlocked: progress.isExamLevelUnlocked(code),
-            progress: progress,
-          ),
-          const SizedBox(height: 12),
-        ],
+        for (final code in examLevelCodes)
+          if (ExamCatalog.of(format, code) case final exams
+              when exams.isNotEmpty) ...[
+            _ExamLevelCard(
+              exams: exams,
+              levelCode: code,
+              unlocked: progress.isExamLevelUnlocked(code),
+              progress: progress,
+            ),
+            const SizedBox(height: 12),
+          ],
       ],
     );
   }
@@ -102,13 +100,13 @@ class _DeveloperCard extends StatelessWidget {
 
 class _ExamLevelCard extends StatelessWidget {
   const _ExamLevelCard({
-    required this.format,
+    required this.exams,
     required this.levelCode,
     required this.unlocked,
     required this.progress,
   });
 
-  final ExamFormat format;
+  final List<PracticeExam> exams;
   final String levelCode;
   final bool unlocked;
   final ProgressController progress;
@@ -120,15 +118,9 @@ class _ExamLevelCard extends StatelessWidget {
         .where((l) => l.code == levelCode)
         .map((l) => l.title)
         .firstOrNull;
-    final passedCount =
-        [
-              for (var n = 1; n <= examsPerLevel; n++)
-                ExamCatalog.find(format, levelCode, n),
-            ]
-            .where(
-              (e) => e != null && progress.examResult(e.id)?.passed == true,
-            )
-            .length;
+    final passedCount = exams
+        .where((e) => progress.examResult(e.id)?.passed == true)
+        .length;
 
     return AppCard(
       key: ValueKey('exam-level-$levelCode'),
@@ -158,7 +150,7 @@ class _ExamLevelCard extends StatelessWidget {
               ),
               if (unlocked)
                 Text(
-                  context.l10n.examsPassedOf(passedCount, examsPerLevel),
+                  context.l10n.examsPassedOf(passedCount, exams.length),
                   style: textTheme.bodySmall,
                 )
               else
@@ -180,82 +172,57 @@ class _ExamLevelCard extends StatelessWidget {
               style: textTheme.bodySmall?.copyWith(color: AppColors.locked),
             )
           else
-            GridView.count(
-              crossAxisCount: 5,
-              shrinkWrap: true,
-              physics: const NeverScrollableScrollPhysics(),
-              mainAxisSpacing: 8,
-              crossAxisSpacing: 8,
-              childAspectRatio: 0.85,
-              children: [
-                for (var n = 1; n <= examsPerLevel; n++)
-                  _ExamTile(
-                    key: ValueKey('exam-${format.name}-$levelCode-$n'),
-                    number: n,
-                    exam: ExamCatalog.find(format, levelCode, n),
-                    progress: progress,
-                  ),
-              ],
-            ),
+            for (final exam in exams) ...[
+              _ExamTile(
+                key: ValueKey(
+                  'exam-${exam.format.name}-$levelCode-${exam.number}',
+                ),
+                exam: exam,
+                progress: progress,
+              ),
+              if (exam != exams.last) const SizedBox(height: 8),
+            ],
         ],
       ),
     );
   }
 }
 
+/// امتحان واحد: جاهز أبيض بحدّ أحمر، ناجح ذهبي مع ✓، راسب أحمر مع ✗.
 class _ExamTile extends StatelessWidget {
-  const _ExamTile({
-    super.key,
-    required this.number,
-    required this.exam,
-    required this.progress,
-  });
+  const _ExamTile({super.key, required this.exam, required this.progress});
 
-  final int number;
-  final PracticeExam? exam;
+  final PracticeExam exam;
   final ProgressController progress;
 
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    final exam = this.exam;
-    final result = exam == null ? null : progress.examResult(exam.id);
-
-    // جاهز: أبيض بحدّ أحمر. ناجح: ذهبي مع ✓. راسب: أحمر مع ✗.
+    final l10n = context.l10n;
+    final result = progress.examResult(exam.id);
     final (
       Color bg,
       Color fg,
-      Color border,
-      IconData? mark,
+      IconData mark,
       String caption,
-    ) = switch ((exam, result)) {
-      (null, _) => (
-        AppColors.lockedSurface,
-        AppColors.locked,
-        AppColors.divider,
-        null,
-        context.l10n.comingSoonShort,
-      ),
-      (_, null) => (
+    ) = switch (result) {
+      null => (
         AppColors.surface,
         AppColors.red,
-        AppColors.red,
-        null,
-        context.l10n.ready,
+        Icons.play_circle_outline,
+        l10n.examNotTaken,
       ),
-      (_, final r?) when r.passed => (
+      final r when r.passed => (
         AppColors.correctSoft,
         AppColors.correct,
-        AppColors.correctBorder,
-        Icons.check,
-        '${r.percent}%',
+        Icons.check_circle,
+        l10n.examLastPassed(r.percent),
       ),
-      (_, final r?) => (
+      final r => (
         AppColors.wrongSoft,
         AppColors.wrong,
-        AppColors.wrong,
-        Icons.close,
-        '${r.percent}%',
+        Icons.cancel,
+        l10n.examLastFailed(r.percent),
       ),
     };
 
@@ -263,52 +230,33 @@ class _ExamTile extends StatelessWidget {
       color: bg,
       shape: RoundedRectangleBorder(
         borderRadius: AppRadius.tileAll,
-        side: BorderSide(color: border, width: 1.5),
+        side: BorderSide(color: fg, width: 1.5),
       ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
-        onTap: () {
-          if (exam == null) {
-            ScaffoldMessenger.of(context)
-              ..hideCurrentSnackBar()
-              ..showSnackBar(
-                SnackBar(content: Text(context.l10n.practiceExamComingSoon)),
-              );
-          } else {
-            ExamScreen.open(context, exam);
-          }
-        },
-        // المربّع ضيّق: كي الخط مكبّر في الهاتف، المحتوى يصغر وما يتقصّش.
+        onTap: () => ExamScreen.open(context, exam),
         child: Padding(
-          padding: const EdgeInsets.all(3),
-          child: FittedBox(
-            fit: BoxFit.scaleDown,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  '$number',
-                  style: textTheme.titleLarge?.copyWith(color: fg),
-                ),
-                Row(
-                  mainAxisSize: MainAxisSize.min,
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    if (mark != null) Icon(mark, size: 12, color: fg),
+                    Text(
+                      l10n.practiceExamNumber(exam.number),
+                      style: textTheme.titleMedium,
+                    ),
                     Text(
                       caption,
-                      textDirection: caption.endsWith('%')
-                          ? TextDirection.ltr
-                          : null,
-                      style: textTheme.bodySmall?.copyWith(
-                        color: fg,
-                        fontSize: 11,
-                        fontWeight: FontWeight.w700,
-                      ),
+                      style: textTheme.bodySmall?.copyWith(color: fg),
                     ),
                   ],
                 ),
-              ],
-            ),
+              ),
+              const SizedBox(width: 10),
+              Icon(mark, color: fg),
+            ],
           ),
         ),
       ),

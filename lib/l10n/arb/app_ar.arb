@@ -1402,15 +1402,6 @@
       }
     }
   },
-  "lessonsComingSoon": "دروس هذا المستوى قيد الإعداد، وستُضاف قريباً. ويمكنك الآن التدرّب على امتحانات {level} في تبويب «امتحانات».",
-  "@lessonsComingSoon": {
-    "placeholders": {
-      "level": {
-        "type": "String",
-        "example": "B1"
-      }
-    }
-  },
   "dailyReviewColon": "المراجعة اليومية: {cards}",
   "@dailyReviewColon": {
     "placeholders": {
@@ -1482,7 +1473,6 @@
   "examsPassedLabel": "نجحت في",
   "averageLabel": "المعدّل",
   "attemptsLeftLabel": "المحاولات المتبقية",
-  "comingSoon": "قريباً",
   "examPassedEarlierVersion": "ناجح (في نسخة سابقة من التطبيق)",
   "reviewFirst": "راجع أولاً: {lessons}",
   "@reviewFirst": {
@@ -1712,7 +1702,6 @@
   "readingNow": "اقرأ الآن",
   "readingWait": "انتظر…",
   "explainMistakesTitle": "شرح الأخطاء",
-  "explainMistakesSoon": "قريباً: شرح لكل خطأ في النطق بمساعدة الذكاء الاصطناعي.",
   "explainMistakes": "اشرح أخطائي",
   "sectionGrammar": "القواعد والمفردات",
   "sectionListening": "الاستماع",
@@ -1732,7 +1721,7 @@
       }
     }
   },
-  "practiceExamTitle": "تدريب بصيغة {format} – امتحان {number}",
+  "practiceExamTitle": "امتحان تدريبي على شكل {format} – رقم {number}",
   "@practiceExamTitle": {
     "description": "«تدريب بصيغة…»، موش «امتحان رسمي». {format}: «[[Goethe A1]]».",
     "placeholders": {
@@ -1805,8 +1794,6 @@
       }
     }
   },
-  "ready": "جاهز",
-  "practiceExamComingSoon": "هذا التدريب قيد الإعداد، وسيُضاف قريباً.",
   "examHonestyNote": "لا تستعن بمترجم أو بأيّ أداة خارجية: في الامتحان الرسمي ستكون وحدك، والاستعانة بها هنا تخفي عنك نقاط ضعفك وتضرّك يوم الامتحان.",
   "examLeftTitle": "خرجت من التطبيق أثناء القسم",
   "examLeftMessage": "لا تخرج من التطبيق أثناء الامتحان. إذا خرجت مرّة أخرى، يُسلَّم القسم تلقائياً بالإجابات التي أعطيتها.",
@@ -1900,7 +1887,6 @@
   },
   "showResult": "عرض النتيجة",
   "nextSection": "القسم التالي",
-  "speakingComingSoon": "قسم المحادثة قيد الإعداد، ولا يدخل في النتيجة حالياً.",
   "startSection": "ابدأ القسم",
   "sectionInfo": "{duration} · {count}",
   "@sectionInfo": {
@@ -1968,7 +1954,7 @@
       }
     }
   },
-  "practiceUnscoredNote": "الكتابة محفوظة على هاتفك ولا تُصحَّح حالياً، والمحادثة قريباً؛ لذلك لا تدخلان في المجموع.",
+  "practiceUnscoredNote": "الكتابة والمحادثة لا تُصحَّحان آلياً، لذلك لا تدخلان في المجموع.",
   "savedUnscored": "محفوظة\nبدون تصحيح",
   "notPassedYet": "غير ناجح بعد",
   "practicePassedNote": "حصلت على {percent}% أو أكثر في كل قسم.",
@@ -2361,7 +2347,6 @@
     }
   },
   "placementChooseMeaning": "اختر المعنى الصحيح.",
-  "comingSoonShort": "قريباً",
   "accountTitle": "الحساب",
   "accountOptional": "الحساب اختياري. تقدّمك محفوظ على هذا الهاتف دائماً، والحساب يحفظ نسخة منه لتجدها على هاتف آخر.",
   "accountSignInOrUp": "الدخول أو إنشاء حساب",
@@ -3275,5 +3260,31 @@
       }
     }
   },
-  "listeningBack": "العودة إلى التمارين"
+  "listeningBack": "العودة إلى التمارين",
+  "examChooseTitle": "ما الامتحان الذي تستعدّ له؟",
+  "practiceExamNumber": "امتحان تدريبي {number}",
+  "@practiceExamNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "examNotTaken": "لم تجرّبه بعد",
+  "examLastPassed": "ناجح · {percent}%",
+  "@examLastPassed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examLastFailed": "غير ناجح بعد · {percent}%",
+  "@examLastFailed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  }
 }

@@ -208,7 +208,8 @@ void main() {
         );
       }
       expect(find.byKey(const ValueKey('reading-colored')), findsOneWidget);
-      expect(find.byKey(const ValueKey('reading-explain')), findsOneWidget);
+      // بلا شرح مربوط: ما فماش بطاقة فارغة.
+      expect(find.byKey(const ValueKey('reading-explain')), findsNothing);
       expect(find.byKey(const ValueKey('reading-retry-aloud')), findsOneWidget);
 
       // قراءة كاملة من الأوّل: ناجح، والنص يكمل وحدو.

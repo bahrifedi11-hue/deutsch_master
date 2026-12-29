@@ -108,8 +108,6 @@ void main() {
       fr.examUnanswered(3),
       startsWith('Tu n’as pas répondu à 3 questions.'),
     );
-    // «قريباً» في قائمة اللغات هي نفسها في الواجهة.
-    expect(fr.comingSoon, AppLanguage.french.comingSoon);
   });
 
   test('الإنجليزية: نصوص الواجهة كاملة والجمع بقواعد الإنجليزي', () {
@@ -123,7 +121,6 @@ void main() {
       en.examUnanswered(1),
       startsWith('You haven’t answered 1 question.'),
     );
-    expect(en.comingSoon, AppLanguage.english.comingSoon);
   });
 
   test('تقرير الأسبوع: العنوان والأسماء، ويوم الجمعة اسم يوم برك', () {

@@ -201,24 +201,15 @@ void main() {
     testWidgets('مربّعات الامتحانات: عرض $width، خط ×$scale', (tester) async {
       await pumpFrench(tester, width: width, textScale: scale);
       await openTab(tester, fr.navExams);
-      final tile = find.byKey(const ValueKey('exam-goethe-A1-10'));
+      final tile = find.byKey(const ValueKey('exam-goethe-A1-1'));
       await scrollTo(tester, tile);
       await tester.ensureVisible(tile);
       await tester.pumpAndSettle();
-      final caption = find.descendant(
-        of: tile,
-        matching: find.text(fr.comingSoonShort),
+      expect(
+        find.descendant(of: tile, matching: find.text(fr.examNotTaken)),
+        findsOneWidget,
       );
-      expect(caption, findsOneWidget);
-      final text = tester.getRect(caption);
-      final box = tester.getRect(tile);
-      expect(text.left, greaterThan(box.left + 1.5));
-      expect(text.right, lessThan(box.right - 1.5));
-      expect(text.bottom, lessThan(box.bottom - 1.5));
-      // يقعد يتقرا: ما يصغرش تحت 9 نقاط.
-      final shrink =
-          text.width / tester.renderObject<RenderBox>(caption).size.width;
-      expect(11 * scale * shrink, greaterThanOrEqualTo(9));
+      expect(truncated(tester), isEmpty);
     });
 
     testWidgets('بطاقة المتابعة: عرض $width، خط ×$scale', (tester) async {

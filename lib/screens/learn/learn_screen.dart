@@ -202,15 +202,7 @@ class _UnlockedLevel extends StatelessWidget {
           ),
           const SizedBox(height: 12),
         ],
-        if (lessons.isEmpty)
-          AppCard(
-            tone: CardTone.red,
-            child: Text(
-              context.l10n.lessonsComingSoon(GermanText.isolate(level.code)),
-              style: textTheme.bodyMedium,
-            ),
-          )
-        else ...[
+        if (lessons.isNotEmpty) ...[
           _VocabularyTile(level: level, progress: progress),
           const SizedBox(height: 12),
           if (level.readings.isNotEmpty) ...[
@@ -876,11 +868,11 @@ class _LevelExamsCard extends StatelessWidget {
             ),
           ],
           const SizedBox(height: 10),
-          for (var n = 1; n <= levelExamsPerLevel; n++)
+          for (final exam in level.levelExams)
             _LevelExamRow(
               levelCode: level.code,
-              number: n,
-              exam: level.levelExams.where((e) => e.number == n).firstOrNull,
+              number: exam.number,
+              exam: exam,
               progress: progress,
               unlocked: unlocked,
             ),
@@ -928,7 +920,7 @@ class _Stat extends StatelessWidget {
   }
 }
 
-/// سطر امتحان شامل: جاهز / ناجح / مراجعة مطلوبة / قريباً.
+/// سطر امتحان شامل: جاهز / ناجح / مراجعة مطلوبة.
 class _LevelExamRow extends StatelessWidget {
   const _LevelExamRow({
     required this.levelCode,
@@ -940,7 +932,7 @@ class _LevelExamRow extends StatelessWidget {
 
   final String levelCode;
   final int number;
-  final LevelExam? exam;
+  final LevelExam exam;
   final ProgressController progress;
   final bool unlocked;
 
@@ -951,10 +943,7 @@ class _LevelExamRow extends StatelessWidget {
     final String label;
     Color color = AppColors.primary;
     var tappable = false;
-    if (exam == null) {
-      label = context.l10n.comingSoon;
-      color = AppColors.locked;
-    } else if (!unlocked) {
+    if (!unlocked) {
       label = context.l10n.locked;
       color = AppColors.locked;
     } else if (!progress.isTranslated(exam.id)) {
@@ -995,7 +984,7 @@ class _LevelExamRow extends StatelessWidget {
       color: AppColors.transparent,
       child: InkWell(
         borderRadius: BorderRadius.circular(10),
-        onTap: tappable ? () => ExamScreen.open(context, exam!) : null,
+        onTap: tappable ? () => ExamScreen.open(context, exam) : null,
         child: Padding(
           padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
           child: Row(

@@ -46,6 +46,7 @@ class ProgressStore {
   static const _studentNameKey = 'profile.name';
   static const _introEnabledKey = 'settings.intro';
   static const _introSeenKey = 'intro.seen';
+  static const _examFormatKey = 'exams.format';
   static const _soundsKey = 'settings.sounds';
   static const _comebackKey = 'progress.comeback';
   static const _accountOfferKey = 'account.offer_dismissed';
@@ -350,6 +351,12 @@ class ProgressStore {
 
   Future<void> saveReminderOfferDismissed() =>
       _prefs.setBool(_reminderOfferKey, true);
+
+  /// الامتحان اللي يستعدّ ليه الطالب، على الهاتف هذا برك.
+  String? loadExamFormat() => _prefs.getString(_examFormatKey);
+
+  Future<void> saveExamFormat(String name) =>
+      _prefs.setString(_examFormatKey, name);
 
   // ── المقدّمة المتحرّكة ────────────────────────────────────────────────
 

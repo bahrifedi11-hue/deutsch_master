@@ -1,23 +1,19 @@
 import '../../models/exam.dart';
 import 'goethe_a1_01.dart';
 
-/// كل الامتحانات التدريبية اللي محتواها جاهز. البقية تتعرض «قريباً».
+/// الامتحانات التدريبية. اللي ما تكتبش ما يتعرضش.
 abstract final class ExamCatalog {
-  static const _exams = <PracticeExam>[goetheA1Exam01];
+  static const all = <PracticeExam>[goetheA1Exam01];
 
-  /// الامتحانات الجاهزة الكل.
-  static List<PracticeExam> get all => _exams;
+  /// الصيغ اللي عندها امتحان على الأقل.
+  static final List<ExamFormat> formats = [
+    for (final f in ExamFormat.values)
+      if (all.any((e) => e.format == f)) f,
+  ];
 
-  /// الامتحان رقم [number] (من 1 لـ [examsPerLevel])، ولا null كان مازال
-  /// ما تكتبش.
-  static PracticeExam? find(ExamFormat format, String levelCode, int number) {
-    for (final e in _exams) {
-      if (e.format == format &&
-          e.levelCode == levelCode &&
-          e.number == number) {
-        return e;
-      }
-    }
-    return null;
-  }
+  /// امتحانات [format] في المستوى، بالترتيب.
+  static List<PracticeExam> of(ExamFormat format, String levelCode) => [
+    for (final e in all)
+      if (e.format == format && e.levelCode == levelCode) e,
+  ];
 }

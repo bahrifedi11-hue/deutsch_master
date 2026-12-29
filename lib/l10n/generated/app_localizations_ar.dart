@@ -1943,11 +1943,6 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String lessonsComingSoon(String level) {
-    return 'دروس هذا المستوى قيد الإعداد، وستُضاف قريباً. ويمكنك الآن التدرّب على امتحانات $level في تبويب «امتحانات».';
-  }
-
-  @override
   String dailyReviewColon(String cards) {
     return 'المراجعة اليومية: $cards';
   }
@@ -2002,9 +1997,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get attemptsLeftLabel => 'المحاولات المتبقية';
-
-  @override
-  String get comingSoon => 'قريباً';
 
   @override
   String get examPassedEarlierVersion => 'ناجح (في نسخة سابقة من التطبيق)';
@@ -2209,10 +2201,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get explainMistakesTitle => 'شرح الأخطاء';
 
   @override
-  String get explainMistakesSoon =>
-      'قريباً: شرح لكل خطأ في النطق بمساعدة الذكاء الاصطناعي.';
-
-  @override
   String get explainMistakes => 'اشرح أخطائي';
 
   @override
@@ -2237,7 +2225,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String practiceExamTitle(String format, int number) {
-    return 'تدريب بصيغة $format – امتحان $number';
+    return 'امتحان تدريبي على شكل $format – رقم $number';
   }
 
   @override
@@ -2296,13 +2284,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String practiceExamsLocked(String level) {
     return 'تُفتح بعد النجاح في الامتحان الشامل لمستوى $level في «تعلّم».';
   }
-
-  @override
-  String get ready => 'جاهز';
-
-  @override
-  String get practiceExamComingSoon =>
-      'هذا التدريب قيد الإعداد، وسيُضاف قريباً.';
 
   @override
   String get examHonestyNote =>
@@ -2422,10 +2403,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get nextSection => 'القسم التالي';
 
   @override
-  String get speakingComingSoon =>
-      'قسم المحادثة قيد الإعداد، ولا يدخل في النتيجة حالياً.';
-
-  @override
   String get startSection => 'ابدأ القسم';
 
   @override
@@ -2476,7 +2453,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get practiceUnscoredNote =>
-      'الكتابة محفوظة على هاتفك ولا تُصحَّح حالياً، والمحادثة قريباً؛ لذلك لا تدخلان في المجموع.';
+      'الكتابة والمحادثة لا تُصحَّحان آلياً، لذلك لا تدخلان في المجموع.';
 
   @override
   String get savedUnscored => 'محفوظة\nبدون تصحيح';
@@ -2765,9 +2742,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get placementChooseMeaning => 'اختر المعنى الصحيح.';
-
-  @override
-  String get comingSoonShort => 'قريباً';
 
   @override
   String get accountTitle => 'الحساب';
@@ -4190,4 +4164,25 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get listeningBack => 'العودة إلى التمارين';
+
+  @override
+  String get examChooseTitle => 'ما الامتحان الذي تستعدّ له؟';
+
+  @override
+  String practiceExamNumber(int number) {
+    return 'امتحان تدريبي $number';
+  }
+
+  @override
+  String get examNotTaken => 'لم تجرّبه بعد';
+
+  @override
+  String examLastPassed(int percent) {
+    return 'ناجح · $percent%';
+  }
+
+  @override
+  String examLastFailed(int percent) {
+    return 'غير ناجح بعد · $percent%';
+  }
 }

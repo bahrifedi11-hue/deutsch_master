@@ -2515,12 +2515,6 @@ abstract class AppLocalizations {
   /// **'درسان جديدان في اليوم على الأكثر · أكملت اليوم {done}'**
   String dailyLimitDone(int done);
 
-  /// No description provided for @lessonsComingSoon.
-  ///
-  /// In ar, this message translates to:
-  /// **'دروس هذا المستوى قيد الإعداد، وستُضاف قريباً. ويمكنك الآن التدرّب على امتحانات {level} في تبويب «امتحانات».'**
-  String lessonsComingSoon(String level);
-
   /// No description provided for @dailyReviewColon.
   ///
   /// In ar, this message translates to:
@@ -2603,12 +2597,6 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'المحاولات المتبقية'**
   String get attemptsLeftLabel;
-
-  /// No description provided for @comingSoon.
-  ///
-  /// In ar, this message translates to:
-  /// **'قريباً'**
-  String get comingSoon;
 
   /// No description provided for @examPassedEarlierVersion.
   ///
@@ -2928,12 +2916,6 @@ abstract class AppLocalizations {
   /// **'شرح الأخطاء'**
   String get explainMistakesTitle;
 
-  /// No description provided for @explainMistakesSoon.
-  ///
-  /// In ar, this message translates to:
-  /// **'قريباً: شرح لكل خطأ في النطق بمساعدة الذكاء الاصطناعي.'**
-  String get explainMistakesSoon;
-
   /// No description provided for @explainMistakes.
   ///
   /// In ar, this message translates to:
@@ -2979,7 +2961,7 @@ abstract class AppLocalizations {
   /// «تدريب بصيغة…»، موش «امتحان رسمي». {format}: «[[Goethe A1]]».
   ///
   /// In ar, this message translates to:
-  /// **'تدريب بصيغة {format} – امتحان {number}'**
+  /// **'امتحان تدريبي على شكل {format} – رقم {number}'**
   String practiceExamTitle(String format, int number);
 
   /// No description provided for @guidanceExcellent.
@@ -3071,18 +3053,6 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تُفتح بعد النجاح في الامتحان الشامل لمستوى {level} في «تعلّم».'**
   String practiceExamsLocked(String level);
-
-  /// No description provided for @ready.
-  ///
-  /// In ar, this message translates to:
-  /// **'جاهز'**
-  String get ready;
-
-  /// No description provided for @practiceExamComingSoon.
-  ///
-  /// In ar, this message translates to:
-  /// **'هذا التدريب قيد الإعداد، وسيُضاف قريباً.'**
-  String get practiceExamComingSoon;
 
   /// No description provided for @examHonestyNote.
   ///
@@ -3276,12 +3246,6 @@ abstract class AppLocalizations {
   /// **'القسم التالي'**
   String get nextSection;
 
-  /// No description provided for @speakingComingSoon.
-  ///
-  /// In ar, this message translates to:
-  /// **'قسم المحادثة قيد الإعداد، ولا يدخل في النتيجة حالياً.'**
-  String get speakingComingSoon;
-
   /// No description provided for @startSection.
   ///
   /// In ar, this message translates to:
@@ -3355,7 +3319,7 @@ abstract class AppLocalizations {
   /// No description provided for @practiceUnscoredNote.
   ///
   /// In ar, this message translates to:
-  /// **'الكتابة محفوظة على هاتفك ولا تُصحَّح حالياً، والمحادثة قريباً؛ لذلك لا تدخلان في المجموع.'**
+  /// **'الكتابة والمحادثة لا تُصحَّحان آلياً، لذلك لا تدخلان في المجموع.'**
   String get practiceUnscoredNote;
 
   /// No description provided for @savedUnscored.
@@ -3763,12 +3727,6 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'اختر المعنى الصحيح.'**
   String get placementChooseMeaning;
-
-  /// No description provided for @comingSoonShort.
-  ///
-  /// In ar, this message translates to:
-  /// **'قريباً'**
-  String get comingSoonShort;
 
   /// No description provided for @accountTitle.
   ///
@@ -6097,6 +6055,36 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'العودة إلى التمارين'**
   String get listeningBack;
+
+  /// No description provided for @examChooseTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما الامتحان الذي تستعدّ له؟'**
+  String get examChooseTitle;
+
+  /// No description provided for @practiceExamNumber.
+  ///
+  /// In ar, this message translates to:
+  /// **'امتحان تدريبي {number}'**
+  String practiceExamNumber(int number);
+
+  /// No description provided for @examNotTaken.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم تجرّبه بعد'**
+  String get examNotTaken;
+
+  /// No description provided for @examLastPassed.
+  ///
+  /// In ar, this message translates to:
+  /// **'ناجح · {percent}%'**
+  String examLastPassed(int percent);
+
+  /// No description provided for @examLastFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'غير ناجح بعد · {percent}%'**
+  String examLastFailed(int percent);
 }
 
 class _AppLocalizationsDelegate

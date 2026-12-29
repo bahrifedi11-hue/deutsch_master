@@ -1,6 +1,8 @@
 import 'package:deutsch_master/l10n/l10n.dart';
+import 'package:deutsch_master/data/exams/exam_catalog.dart';
 import 'package:deutsch_master/data/exams/goethe_a1_01.dart';
 import 'package:deutsch_master/models/exam.dart';
+import 'package:deutsch_master/models/study_plan.dart';
 import 'package:deutsch_master/screens/exams/exam_screen.dart';
 import 'package:deutsch_master/services/speaker.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -59,38 +61,58 @@ void main() {
     await pumpApp(tester);
     await openExamsTab(tester);
 
-    for (final f in ExamFormat.values) {
+    for (final f in ExamCatalog.formats) {
       expect(find.byKey(ValueKey('format-${f.name}')), findsOneWidget);
-    }
-    for (final code in examLevelCodes) {
-      await scrollTo(tester, find.byKey(ValueKey('exam-level-$code')));
-      expect(find.byKey(ValueKey('exam-level-$code')), findsOneWidget);
     }
     expect(find.byKey(const ValueKey('exam-goethe-A1-1')), findsNothing);
 
     await scrollTo(tester, find.byKey(const ValueKey('debug-unlock-exams')));
     await tapVisible(tester, find.byKey(const ValueKey('debug-unlock-exams')));
-    for (final code in examLevelCodes) {
-      for (var n = 1; n <= examsPerLevel; n++) {
-        await scrollTo(tester, find.byKey(ValueKey('exam-goethe-$code-$n')));
-        expect(find.byKey(ValueKey('exam-goethe-$code-$n')), findsOneWidget);
+    // كل صيغة: الامتحانات المكتوبة برك، بلا خانات فارغة.
+    for (final f in ExamCatalog.formats) {
+      final button = find.byKey(ValueKey('format-${f.name}'));
+      await scrollTo(tester, button);
+      await tapVisible(tester, button);
+      for (final code in examLevelCodes) {
+        final exams = ExamCatalog.of(f, code);
+        if (exams.isEmpty) {
+          expect(find.byKey(ValueKey('exam-level-$code')), findsNothing);
+          continue;
+        }
+        for (final e in exams) {
+          final tile = find.byKey(ValueKey('exam-${f.name}-$code-${e.number}'));
+          await scrollTo(tester, tile);
+          expect(tile, findsOneWidget);
+        }
+        expect(
+          find.byKey(ValueKey('exam-${f.name}-$code-${exams.length + 1}')),
+          findsNothing,
+        );
       }
     }
-    await scrollTo(tester, find.byKey(const ValueKey('exam-goethe-A1-2')));
-
-    // امتحان ما تكتبش بعد: رسالة «قريباً».
-    await tapVisible(tester, find.byKey(const ValueKey('exam-goethe-A1-2')));
-    expect(
-      find.text('هذا التدريب قيد الإعداد، وسيُضاف قريباً.'),
-      findsOneWidget,
-    );
-
-    // صيغة أخرى: نفس الشبكة.
-    await scrollTo(tester, find.byKey(const ValueKey('format-telc')));
-    await tapVisible(tester, find.byKey(const ValueKey('format-telc')));
-    await scrollTo(tester, find.byKey(const ValueKey('exam-telc-C1-10')));
-    expect(find.byKey(const ValueKey('exam-telc-C1-10')), findsOneWidget);
+    expect(find.textContaining('قريباً'), findsNothing);
   });
+
+  test(
+    'الامتحان اللي يستعدّ ليه: يتحفظ، والبداية تعطي الاختيار الأوّل',
+    () async {
+      final c = await makeController();
+      expect(c.examFormat, ExamFormat.goethe);
+      await c.setExamFormat(ExamFormat.telc);
+      expect(c.examFormat, ExamFormat.telc);
+      await c.saveStudyPlan(
+        const StudyPlan(
+          goal: StudyGoal.exam,
+          examFormat: ExamFormat.osd,
+          dailyMinutes: 20,
+          days: {1, 3},
+          hour: 18,
+          minute: 0,
+        ),
+      );
+      expect(c.examFormat, ExamFormat.osd);
+    },
+  );
 
   testWidgets('امتحان كامل: الاستماع مرتين فقط، الكتابة تُحفظ، والنتيجة', (
     tester,
@@ -134,10 +156,6 @@ void main() {
     expect(find.textContaining('عدد الكلمات: 8'), findsOneWidget);
     await tapVisible(tester, find.text('إنهاء القسم'));
 
-    // Sprechen: قريباً.
-    expect(find.text('قريباً'), findsOneWidget);
-    await tapVisible(tester, find.text('عرض النتيجة'));
-
     expect(find.text('ناجح'), findsOneWidget);
     expect(find.text('8 / 8'), findsOneWidget);
     expect(find.text('6 / 8'), findsOneWidget);
@@ -170,7 +188,6 @@ void main() {
 
     await tapVisible(tester, find.text('ابدأ القسم'));
     await tapVisible(tester, find.text('إنهاء القسم'));
-    await tapVisible(tester, find.text('عرض النتيجة'));
 
     expect(find.text('غير ناجح بعد'), findsOneWidget);
     expect(progress.examResult(goetheA1Exam01.id)!.passed, isFalse);
@@ -210,13 +227,15 @@ void main() {
     );
   });
 
-  test('الامتحان التدريبي: الأسماء «تدريب بصيغة» والأقسام الأربعة', () {
-    expect(arL10n.examTitle(goetheA1Exam01), startsWith('تدريب بصيغة'));
+  test('الامتحان التدريبي: الاسم «على شكل»، وأقسامو', () {
+    expect(
+      arL10n.examTitle(goetheA1Exam01),
+      startsWith('امتحان تدريبي على شكل'),
+    );
     expect(goetheA1Exam01.sections.map((s) => s.kind), [
       ExamSectionKind.listening,
       ExamSectionKind.reading,
       ExamSectionKind.writing,
-      ExamSectionKind.speaking,
     ]);
     final ids = [
       for (final s in goetheA1Exam01.sections) ...s.questions.map((q) => q.id),

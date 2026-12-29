@@ -13,9 +13,6 @@ enum ExamFormat {
 /// مستويات الامتحانات التدريبية (ما فماش A0).
 const examLevelCodes = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
-/// عدد الامتحانات التدريبية في كل مستوى ولكل صيغة.
-const examsPerLevel = 10;
-
 /// النسبة الدنيا للنجاح في كل قسم.
 const examPassPercent = 60;
 

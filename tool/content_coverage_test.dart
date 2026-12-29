@@ -91,13 +91,9 @@ class _Level {
   Iterable<PracticeExam> exams(ExamFormat format) =>
       ExamCatalog.all.where((e) => e.format == format && e.levelCode == code);
 
-  /// الامتحانات اللي فيها القسم [kind] بمحتوى. Sprechen توّا صفحة
-  /// «قريباً» برك، فما يتحسبش.
-  int goethe(ExamSectionKind kind) => exams(ExamFormat.goethe)
-      .where(
-        (e) => e.sections.any((s) => s.kind == kind && s is! SpeakingSection),
-      )
-      .length;
+  /// امتحانات [format] اللي فيها القسم [kind].
+  int withSection(ExamFormat format, ExamSectionKind kind) =>
+      exams(format).where((e) => e.sections.any((s) => s.kind == kind)).length;
 
   List<String> get missing {
     String daily(String name, int have) =>
@@ -122,14 +118,20 @@ class _Level {
         daily('الكتابة', writingDays),
       if (challengeSets == 0) '**التحدّي والمعارك:** لا توجد أسئلة.',
       if (hasExams) ...[
-        '**Goethe:** ينقص ${[for (final k in _sections) '${examsPerLevel - goethe(k)} ${k.germanName}'].join('، ')} (الهدف $examsPerLevel من كل قسم).',
-        for (final f in [ExamFormat.osd, ExamFormat.telc])
-          if (exams(f).length < examsPerLevel)
-            '**${f.label}:** ${exams(f).length} من $examsPerLevel امتحانات.',
+        for (final f in ExamFormat.values)
+          if (exams(f).length < _examTarget(f))
+            '**${f.label}:** ${exams(f).length} من ${_examTarget(f)} امتحانات.',
+        for (final f in ExamFormat.values)
+          for (final k in _sections)
+            if (withSection(f, k) < exams(f).length)
+              '**${f.label}:** ${k.germanName} ناقص في ${exams(f).length - withSection(f, k)}.',
       ],
     ];
   }
 }
+
+/// قرار صاحب المشروع: امتحانين Goethe وواحد لكل صيغة أخرى في كل مستوى.
+int _examTarget(ExamFormat f) => f == ExamFormat.goethe ? 2 : 1;
 
 void main() => test('content coverage', () {
   final levels = [for (final l in Course.levels) _Level(l)];
@@ -142,24 +144,17 @@ void main() => test('content coverage', () {
     out.writeln('| $name | ${values.join(' | ')} | $sum |');
   }
 
-  final examSlots =
-      ExamFormat.values.length * examLevelCodes.length * examsPerLevel;
-  final speaking = levels.fold(
-    0,
-    (n, l) => n + l.goethe(ExamSectionKind.speaking),
-  );
-  final needGoethe = _sum([
-    for (final l in levels)
-      if (l.hasExams) max(0, 2 - l.exams(ExamFormat.goethe).length),
-  ]);
-  final a0 = levels.first, c1 = levels.last;
+  final a0 = levels.first;
+  final examTarget =
+      examLevelCodes.length *
+      _sum([for (final f in ExamFormat.values) _examTarget(f)]);
 
   out.write('''
 # تغطية المحتوى
 
 ملف مولَّد: `flutter test tool/content_coverage_test.dart`. الأعداد محسوبة من ملفات التطبيق نفسها. لا تعدّله باليد.
 
-**الخلاصة:** الدروس والمفردات والامتحانات الشاملة كاملة في المستويات الستّة. النقص الكبير واحد: **الامتحانات التدريبية** (Goethe وÖSD وtelc)، جاهز منها ${ExamCatalog.all.length} من $examSlots، ولا يوجد فيها قسم Sprechen بعد ($speaking).
+**الخلاصة:** الدروس والمفردات والامتحانات الشاملة كاملة في المستويات الستّة. الامتحانات التدريبية (Goethe وtelc وÖSD): جاهز منها ${ExamCatalog.all.length} من $examTarget. التطبيق لا يعرض خانات فارغة.
 
 ## الجدول
 
@@ -174,16 +169,10 @@ void main() => test('content coverage', () {
   row('أسئلة اختبارات الدروس', (l) => l.quizQuestions);
   row('الامتحانات الشاملة', (l) => l.levelExams);
   row('أسئلة الامتحانات الشاملة', (l) => l.examQuestions);
-  for (final k in _sections) {
+  for (final f in ExamFormat.values) {
     row(
-      'Goethe: ${k.germanName}',
-      (l) => l.hasExams ? '${l.goethe(k)}/$examsPerLevel' : '—',
-    );
-  }
-  for (final f in [ExamFormat.osd, ExamFormat.telc]) {
-    row(
-      '${f.label} (امتحانات)',
-      (l) => l.hasExams ? '${l.exams(f).length}/$examsPerLevel' : '—',
+      'امتحانات تدريبية على شكل ${f.label}',
+      (l) => l.hasExams ? '${l.exams(f).length}/${_examTarget(f)}' : '—',
     );
   }
   row('المفردات', (l) => l.words);
@@ -202,7 +191,7 @@ void main() => test('content coverage', () {
 
 ## ما ينقص في كل مستوى
 
-الهدف: مهمّة جديدة كل يوم لكل مهارة طوال مدّة المستوى، و$levelExamsPerLevel امتحانات شاملة، و$examsPerLevel امتحانات تدريبية لكل صيغة (كما يعرضها التطبيق الآن).
+الهدف: مهمّة جديدة كل يوم لكل مهارة طوال مدّة المستوى، و$levelExamsPerLevel امتحانات شاملة، وفي كل مستوى من A1 إلى C1 امتحانان تدريبيان على شكل Goethe وواحد على شكل telc وواحد على شكل ÖSD.
 ''');
   for (final l in levels) {
     out.writeln('\n### ${l.code}\n');
@@ -212,22 +201,15 @@ void main() => test('content coverage', () {
   }
   out.write('''
 
-## ما أقترحه قبل النشر
+## قبل النشر
 
-لم يُضف شيء. هذه اقتراحات بالترتيب:
-
-1. **امتحانان بصيغة Goethe لكل مستوى** من A1 إلى C1 (Lesen وHören وSchreiben): $needGoethe امتحانات جديدة. الطالب الذي يفتح «امتحانات» في A2 أو أكثر يجد الآن كل شيء «قريباً».
-2. **إخفاء ما ليس جاهزاً**: ÖSD وtelc والأرقام الفارغة، بدل ${examSlots - ExamCatalog.all.length} خانة «قريباً» من $examSlots. هذا تغيير في الشاشة، لا في المحتوى.
-3. **Sprechen** في هذه الامتحانات: المهمّة، وجمل مفيدة، ونموذج مكتوب، وتسجيل بلا تصحيح آلي. مواضيع المحادثة الموجودة تساعد في كتابته.
-4. **مراجعة إنسان** للمحتوى المكتوب من B1 إلى C1: ما زال ينتظر مراجعة الشريك، وهذا أهمّ للنشر من زيادة محتوى جديد.
+- **مراجعة إنسان** للمحتوى المكتوب من B1 إلى C1 وللامتحانات التدريبية: ما زالت تنتظر مراجعة الشريك، وهذا أهمّ للنشر من زيادة محتوى جديد.
 
 ## ما يمكن أن ينتظر بعد النشر
 
 - **القراءة في A0** (${a0.readings} نصوص لـ${a0.days} يوماً): النصوص مرتبطة بالدروس العشرة، والطالب ينهيها في أسبوعين تقريباً.
 - **الاستماع والمحادثة في A0**: تمارين قصيرة جداً (تحية، أرقام). الدروس فيها تمارين سماع، فالنقص لا يوقف أحداً.
-- **التحدّي في ${c1.code}**: ${levels[4].challengeQuestions} سؤال مثل بقيّة المستويات.
 - **تسجيلات حقيقية** بدل صوت الهاتف في الاستماع (قرار سابق: بعد النشر).
-- بقيّة امتحانات Goethe حتى $examsPerLevel، ثم ÖSD وtelc.
 ''');
   File('docs/content_coverage.md').writeAsStringSync(out.toString());
 });

@@ -1513,7 +1513,10 @@ class ProgressController extends ChangeNotifier {
     days['$today'] = plan.days.toList()..sort();
     _studyPlan = plan;
     notifyListeners();
+    final exam = plan.examFormat;
     await Future.wait([
+      if (exam != null && exam != old?.examFormat)
+        _store.saveExamFormat(exam.name),
       _store.saveStudyPlan(plan),
       _store.saveMotivation(_motivation),
       rescheduleReminders(),
@@ -1534,6 +1537,20 @@ class ProgressController extends ChangeNotifier {
     final saved = _store.saveStudentName(
       clean.isEmpty ? null : clean.characters.take(maxNameLength).string,
     );
+    notifyListeners();
+    await saved;
+  }
+
+  // ── الامتحان اللي يستعدّ ليه ───────────────────────────────────────────
+
+  /// اختيارو في «امتحانات»، ولا اللي قالو في البداية، ولا Goethe.
+  ExamFormat get examFormat =>
+      ExamFormat.values.asNameMap()[_store.loadExamFormat()] ??
+      _studyPlan?.examFormat ??
+      ExamFormat.goethe;
+
+  Future<void> setExamFormat(ExamFormat format) async {
+    final saved = _store.saveExamFormat(format.name);
     notifyListeners();
     await saved;
   }

@@ -147,9 +147,7 @@ class ExamResultView extends StatelessWidget {
       );
     } else {
       trailing = Text(
-        section is SpeakingSection
-            ? context.l10n.comingSoon
-            : context.l10n.savedUnscored,
+        context.l10n.savedUnscored,
         textAlign: TextAlign.end,
         style: textTheme.bodySmall,
       );

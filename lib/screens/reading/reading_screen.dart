@@ -685,13 +685,15 @@ class _ReadingScreenState extends State<ReadingScreen> {
                   ),
                 ),
             ],
-            const SizedBox(height: 16),
-            _ExplainCard(
-              available: _explainer.isAvailable,
-              loading: _explaining,
-              explanation: _explanation,
-              onExplain: aloud.mistakes.isEmpty ? null : _explain,
-            ),
+            // بلا API مربوط، البطاقة ما تتعرضش.
+            if (_explainer.isAvailable) ...[
+              const SizedBox(height: 16),
+              _ExplainCard(
+                loading: _explaining,
+                explanation: _explanation,
+                onExplain: aloud.mistakes.isEmpty ? null : _explain,
+              ),
+            ],
           ],
         ],
       ),
@@ -953,13 +955,11 @@ class _ColoredPassage extends StatelessWidget {
 /// بلاصة شرح الأغلاط بالذكاء الاصطناعي.
 class _ExplainCard extends StatelessWidget {
   const _ExplainCard({
-    required this.available,
     required this.loading,
     required this.explanation,
     required this.onExplain,
   });
 
-  final bool available;
   final bool loading;
   final String? explanation;
   final VoidCallback? onExplain;
@@ -988,9 +988,7 @@ class _ExplainCard extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 6),
-            if (!available)
-              Text(context.l10n.explainMistakesSoon, style: textTheme.bodySmall)
-            else if (loading)
+            if (loading)
               const Center(child: CircularProgressIndicator())
             else if (explanation != null)
               Text(explanation!, style: textTheme.bodyMedium)

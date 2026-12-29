@@ -543,50 +543,7 @@ class _ExamScreenState extends State<ExamScreen> with WidgetsBindingObserver {
     final textTheme = Theme.of(context).textTheme;
     final l10n = context.l10n;
     final s = _section;
-    final isLast = _sectionIndex == _exam.sections.length - 1;
     final header = l10n.sectionOf(_sectionIndex + 1, _exam.sections.length);
-
-    if (s is SpeakingSection) {
-      return StepLayout(
-        key: ValueKey('intro-$_sectionIndex'),
-        header: header,
-        bottom: StepButton(
-          label: isLast ? l10n.showResult : l10n.nextSection,
-          onPressed: () => _finishSection(timedOut: false),
-        ),
-        child: Column(
-          children: [
-            const SizedBox(height: 24),
-            const Icon(
-              Icons.record_voice_over_outlined,
-              size: 64,
-              color: AppColors.locked,
-            ),
-            const SizedBox(height: 12),
-            OneLineGermanText(
-              s.kind.germanName,
-              style: textTheme.headlineSmall,
-              alignment: Alignment.center,
-            ),
-            Text(l10n.sectionKind(s.kind), style: textTheme.titleMedium),
-            const SizedBox(height: 16),
-            Text(
-              l10n.comingSoon,
-              style: textTheme.headlineMedium?.copyWith(
-                color: AppColors.reward,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-            const SizedBox(height: 8),
-            Text(
-              l10n.speakingComingSoon,
-              textAlign: TextAlign.center,
-              style: textTheme.bodyMedium,
-            ),
-          ],
-        ),
-      );
-    }
 
     final count = switch (s) {
       WritingSection(:final tasks) => l10n.countWritingTasks(tasks.length),
@@ -739,7 +696,7 @@ class _SectionSummaryRow extends StatelessWidget {
     final s = section;
     final l10n = context.l10n;
     final detail = switch (s) {
-      SpeakingSection() => l10n.comingSoon,
+      SpeakingSection() => l10n.countMinutes(s.timeLimit.inMinutes),
       WritingSection(:final tasks) => l10n.writingSectionInfo(
         examDurationLabel(l10n, s.timeLimit),
         l10n.countTasks(tasks.length),

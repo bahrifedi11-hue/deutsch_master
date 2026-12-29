@@ -1869,11 +1869,6 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String lessonsComingSoon(String level) {
-    return 'Les leçons de ce niveau sont en préparation et arrivent bientôt. Tu peux déjà t’entraîner aux examens $level dans l’onglet « Examens ».';
-  }
-
-  @override
   String dailyReviewColon(String cards) {
     return 'Révision du jour : $cards';
   }
@@ -1929,9 +1924,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get attemptsLeftLabel => 'Essais restants';
-
-  @override
-  String get comingSoon => 'Bientôt disponible';
 
   @override
   String get examPassedEarlierVersion =>
@@ -2138,10 +2130,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get explainMistakesTitle => 'Explication des erreurs';
 
   @override
-  String get explainMistakesSoon =>
-      'Bientôt : une explication de chaque erreur de prononciation, avec l’aide de l’intelligence artificielle.';
-
-  @override
   String get explainMistakes => 'Explique mes erreurs';
 
   @override
@@ -2166,7 +2154,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String practiceExamTitle(String format, int number) {
-    return 'Entraînement au format $format – examen $number';
+    return 'Examen d’entraînement au format $format – n° $number';
   }
 
   @override
@@ -2225,13 +2213,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String practiceExamsLocked(String level) {
     return 'Se débloquent après la réussite à l’examen de niveau $level dans « Apprendre ».';
   }
-
-  @override
-  String get ready => 'Prêt';
-
-  @override
-  String get practiceExamComingSoon =>
-      'Cet entraînement est en préparation et arrive bientôt.';
 
   @override
   String get examHonestyNote =>
@@ -2361,10 +2342,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get nextSection => 'Partie suivante';
 
   @override
-  String get speakingComingSoon =>
-      'La partie expression orale est en préparation et ne compte pas encore dans le résultat.';
-
-  @override
   String get startSection => 'Commencer la partie';
 
   @override
@@ -2415,7 +2392,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get practiceUnscoredNote =>
-      'L’écriture est enregistrée sur ton téléphone et n’est pas encore corrigée, et l’expression orale arrive bientôt ; elles ne comptent donc pas dans le total.';
+      'L’expression écrite et l’expression orale ne sont pas corrigées automatiquement ; elles ne comptent donc pas dans le total.';
 
   @override
   String get savedUnscored => 'Enregistrée\nsans correction';
@@ -2712,9 +2689,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get placementChooseMeaning => 'Choisis le bon sens.';
-
-  @override
-  String get comingSoonShort => 'Bientôt';
 
   @override
   String get accountTitle => 'Compte';
@@ -4161,4 +4135,25 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get listeningBack => 'Retour aux exercices';
+
+  @override
+  String get examChooseTitle => 'Quel examen prépares-tu ?';
+
+  @override
+  String practiceExamNumber(int number) {
+    return 'Examen d’entraînement $number';
+  }
+
+  @override
+  String get examNotTaken => 'Pas encore essayé';
+
+  @override
+  String examLastPassed(int percent) {
+    return 'Réussi · $percent %';
+  }
+
+  @override
+  String examLastFailed(int percent) {
+    return 'Pas encore réussi · $percent %';
+  }
 }

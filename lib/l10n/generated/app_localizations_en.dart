@@ -1868,11 +1868,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String lessonsComingSoon(String level) {
-    return 'The lessons for this level are being prepared and are coming soon. You can already practise with the $level exams in the “Exams” tab.';
-  }
-
-  @override
   String dailyReviewColon(String cards) {
     return 'Daily review: $cards';
   }
@@ -1927,9 +1922,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get attemptsLeftLabel => 'Attempts left';
-
-  @override
-  String get comingSoon => 'Coming soon';
 
   @override
   String get examPassedEarlierVersion =>
@@ -2135,10 +2127,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get explainMistakesTitle => 'Mistakes explained';
 
   @override
-  String get explainMistakesSoon =>
-      'Coming soon: an explanation of every pronunciation mistake, with the help of artificial intelligence.';
-
-  @override
   String get explainMistakes => 'Explain my mistakes';
 
   @override
@@ -2163,7 +2151,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String practiceExamTitle(String format, int number) {
-    return '$format-style practice – exam $number';
+    return '$format-style practice exam – no. $number';
   }
 
   @override
@@ -2222,13 +2210,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String practiceExamsLocked(String level) {
     return 'They unlock when you pass level $level in “Learn”.';
   }
-
-  @override
-  String get ready => 'Ready';
-
-  @override
-  String get practiceExamComingSoon =>
-      'This practice test is being prepared and is coming soon.';
 
   @override
   String get examHonestyNote =>
@@ -2358,10 +2339,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get nextSection => 'Next section';
 
   @override
-  String get speakingComingSoon =>
-      'The speaking section is being prepared and does not count towards the result yet.';
-
-  @override
   String get startSection => 'Start the section';
 
   @override
@@ -2412,7 +2389,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get practiceUnscoredNote =>
-      'Your writing is saved on your phone and is not marked yet, and speaking is coming soon, so they don’t count towards the total.';
+      'Writing and speaking are not marked automatically, so they don’t count towards the total.';
 
   @override
   String get savedUnscored => 'Saved\nnot marked';
@@ -2707,9 +2684,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get placementChooseMeaning => 'Choose the correct meaning.';
-
-  @override
-  String get comingSoonShort => 'Soon';
 
   @override
   String get accountTitle => 'Account';
@@ -4146,4 +4120,25 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get listeningBack => 'Back to the exercises';
+
+  @override
+  String get examChooseTitle => 'Which exam are you preparing for?';
+
+  @override
+  String practiceExamNumber(int number) {
+    return 'Practice exam $number';
+  }
+
+  @override
+  String get examNotTaken => 'Not tried yet';
+
+  @override
+  String examLastPassed(int percent) {
+    return 'Passed · $percent%';
+  }
+
+  @override
+  String examLastFailed(int percent) {
+    return 'Not passed yet · $percent%';
+  }
 }
