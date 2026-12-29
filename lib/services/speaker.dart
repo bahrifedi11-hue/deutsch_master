@@ -21,8 +21,8 @@ class TtsSpeaker implements Speaker {
 
   static const _language = 'de-DE';
 
-  /// طبقة الصوت لكل متكلّم (الأول عادي، الثاني أعلى شوية).
-  static const _pitches = [1.0, 1.35];
+  /// طبقة الصوت لكل متكلّم (الأول عادي، الثاني أعلى، الثالث أوطى).
+  static const _pitches = [1.0, 1.35, 0.78];
 
   Future<void> _ensureSetup() => _setup ??= () async {
     await _tts.setLanguage(_language);

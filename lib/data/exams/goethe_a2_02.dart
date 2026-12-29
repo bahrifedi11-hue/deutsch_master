@@ -411,7 +411,7 @@ const goetheA2Exam02 = PracticeExam(
                 ),
                 LetterQuestion(
                   id: 'h10',
-                  question: 'die Frau (Sprecherin 1)',
+                  question: 'die Person, die zuerst spricht',
                   letters: 'abcdefg',
                   answer: 'g',
                 ),

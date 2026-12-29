@@ -1,0 +1,86 @@
+{
+  "osd-b2-01/reading/0/instruction": {
+    "text": "Lis le texte, puis choisis la bonne réponse : a, b ou c.",
+    "source": "6aecf964"
+  },
+  "osd-b2-01/reading/1/instruction": {
+    "text": "Lis les textes et les titres. Quel titre convient à chaque texte ?",
+    "source": "accda267"
+  },
+  "osd-b2-01/reading/2/instruction": {
+    "text": "Dans le texte, la fin de certains mots manque. Écris le mot en entier.",
+    "source": "666359f6"
+  },
+  "osd-b2-01/reading/3/instruction": {
+    "text": "Écris un seul mot dans chaque trou.",
+    "source": "584ee871"
+  },
+  "osd-b2-01/listening/0/instruction": {
+    "text": "Écoute. La phrase est-elle vraie (Richtig) ou fausse (Falsch) ?",
+    "source": "9eb10ae8"
+  },
+  "osd-b2-01/listening/1/instruction": {
+    "text": "Écoute et écris l’information qui manque : un mot ou un nombre.",
+    "source": "a2f33f0e"
+  },
+  "osd-b2-01/writing/w1/instruction": {
+    "text": "Écris une lettre formelle et traite tous les points. Pense à une formule d’appel et une formule finale adaptées.",
+    "source": "dbdb9d16"
+  },
+  "osd-b2-01/writing/w2/instruction": {
+    "text": "Écris ton avis sur le sujet, avec tes raisons.",
+    "source": "281d4419"
+  },
+  "osd-b2-01/speaking/s1/instruction": {
+    "text": "Joue le rôle dans la situation. Si tu es seul, joue les deux rôles.",
+    "source": "56ec5e18"
+  },
+  "osd-b2-01/speaking/s1/checklist/0": {
+    "text": "J’ai commencé par saluer et fini par remercier.",
+    "source": "f93017b0"
+  },
+  "osd-b2-01/speaking/s1/checklist/1": {
+    "text": "J’ai dit clairement ce que je voulais.",
+    "source": "098de78a"
+  },
+  "osd-b2-01/speaking/s1/checklist/2": {
+    "text": "J’ai demandé le prix, l’heure ou le lieu.",
+    "source": "d705be07"
+  },
+  "osd-b2-01/speaking/s2/instruction": {
+    "text": "Décris l’image, puis interprète-la : que dit-elle du sujet, et qu’en penses-tu ?",
+    "source": "fe2d4cb8"
+  },
+  "osd-b2-01/speaking/s2/checklist/0": {
+    "text": "J’ai décrit l’image avant de l’interpréter.",
+    "source": "9352ae37"
+  },
+  "osd-b2-01/speaking/s2/checklist/1": {
+    "text": "Je l’ai reliée au sujet et à une expérience que je connais.",
+    "source": "23d2e22e"
+  },
+  "osd-b2-01/speaking/s2/checklist/2": {
+    "text": "J’ai exprimé la supposition : [[vermutlich]], [[es könnte sein, dass …]]",
+    "source": "721e170b"
+  },
+  "osd-b2-01/speaking/s3/instruction": {
+    "text": "Discute la question : ton avis, tes raisons, et une réponse à l’avis opposé.",
+    "source": "59b34b8d"
+  },
+  "osd-b2-01/speaking/s3/checklist/0": {
+    "text": "J’ai donné mon avis avec deux arguments.",
+    "source": "07a95319"
+  },
+  "osd-b2-01/speaking/s3/checklist/1": {
+    "text": "J’ai répondu poliment à un argument opposé.",
+    "source": "74acecf7"
+  },
+  "osd-b2-01/speaking/s3/checklist/2": {
+    "text": "J’ai utilisé des formules de discussion, comme [[Da bin ich anderer Meinung]].",
+    "source": "54dcef56"
+  },
+  "osd-b2-01/speaking/s3/checklist/3": {
+    "text": "J’ai résumé le résultat à la fin.",
+    "source": "eef2081f"
+  }
+}
