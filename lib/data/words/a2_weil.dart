@@ -122,9 +122,9 @@ const a2WeilWords = <Word>[
   ),
   Word(
     'sauer',
-    'زعلان / حامض',
+    'منزعج / حامض',
     'Sie ist sauer, weil ich zu spät gekommen bin.',
-    'هي زعلانة لأنّي تأخّرت.',
+    'هي منزعجة لأنّي تأخّرت.',
   ),
   Word(
     'lächeln',

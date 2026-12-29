@@ -99,7 +99,7 @@ abstract final class ChallengeCatalog {
       :final answer,
       :final distractors,
     ) => (answer, distractors),
-    _ => throw ArgumentError('سؤال التحدّي اختيار ولا فراغ برك'),
+    _ => throw ArgumentError('سؤال التحدّي اختيار أو فراغ فقط'),
   };
 
   /// نفس التمرين، مع الخيارات المزيودة [added]: خيار رابع واحد. ولا ثلاثة
@@ -126,7 +126,7 @@ abstract final class ChallengeCatalog {
       explanation: e.explanation,
       topic: e.topic,
     ),
-    _ => throw ArgumentError('سؤال التحدّي اختيار ولا فراغ برك'),
+    _ => throw ArgumentError('سؤال التحدّي اختيار أو فراغ فقط'),
   };
 
   /// ثابت بين الأجهزة (String.hashCode موش مضمون).

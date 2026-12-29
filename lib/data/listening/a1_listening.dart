@@ -2900,12 +2900,12 @@ const a1Listening = <ListeningUnit>[
     kind: ListeningKind.message,
     plays: 2,
     titleGerman: 'Das Sofa zu verkaufen',
-    title: 'كنبة للبيع',
+    title: 'أريكة للبيع',
     lines: [
       DialogueLine(
         'Herr Jansen',
         'Guten Abend, hier spricht Jansen. Sie haben nach dem Sofa gefragt.',
-        'مساء الخير، معك يانسن. سألتَ عن الكنبة.',
+        'مساء الخير، معك يانسن. سألتَ عن الأريكة.',
       ),
       DialogueLine(
         'Herr Jansen',

@@ -14,7 +14,7 @@ const b2Listening = <ListeningUnit>[
       DialogueLine(
         'Lena',
         'Na, Karim, wie war dein Praktikum im Tonstudio? Du wolltest doch unbedingt mit berühmten Musikern arbeiten.',
-        'إيه يا كريم، كيف كان تدريبك في استوديو الصوت؟ كنت تريد بشدّة أن تعمل مع موسيقيين مشهورين.',
+        'حسناً يا كريم، كيف كان تدريبك في استوديو الصوت؟ كنت تريد بشدّة أن تعمل مع موسيقيين مشهورين.',
       ),
       DialogueLine(
         'Karim',

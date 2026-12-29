@@ -235,7 +235,7 @@ class SyncController extends ChangeNotifier {
       if (sameJson(merged, remoteData)) return null;
       final text = jsonEncode(merged);
       if (utf8.encode(text).length > maxPartBytes) {
-        debugPrint('Sync ${part.name}: كبير برشا');
+        debugPrint('Sync ${part.name}: كبير جداً');
         problem = SyncStatus.failed;
         return null;
       }

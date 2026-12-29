@@ -603,7 +603,7 @@ class ProgressController extends ChangeNotifier {
       try {
         translations = await loadContent(lang.code);
       } on Object catch (e) {
-        debugPrint('ترجمة المحتوى ($lang) ما تحمّلتش: $e');
+        debugPrint('ترجمة المحتوى ($lang) لم تُحمَّل: $e');
       }
     }
     if (request != _contentRequest) return;
