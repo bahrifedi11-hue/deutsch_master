@@ -661,6 +661,36 @@ abstract class AppLocalizations {
   /// **'{n, select, 0 {نجحت! الأضواء تملأ سماء برلين.} 1 {امتحان رفيع المستوى، ونجاح مستحقّ.} 2 {خطوة واثقة تحت بوابة براندنبورغ.} other {اقتربت من نهاية الرحلة بنتيجة مشرّفة.}}'**
   String cheerArrivalExam(String n);
 
+  /// No description provided for @introTunisia.
+  ///
+  /// In ar, this message translates to:
+  /// **'تونس'**
+  String get introTunisia;
+
+  /// No description provided for @introGermany.
+  ///
+  /// In ar, this message translates to:
+  /// **'ألمانيا'**
+  String get introGermany;
+
+  /// No description provided for @introSkip.
+  ///
+  /// In ar, this message translates to:
+  /// **'تخطَّ'**
+  String get introSkip;
+
+  /// No description provided for @introTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقدّمة التطبيق'**
+  String get introTitle;
+
+  /// No description provided for @introSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حركة قصيرة عند فتح التطبيق.'**
+  String get introSubtitle;
+
   /// No description provided for @homeLevelMapTitle.
   ///
   /// In ar, this message translates to:

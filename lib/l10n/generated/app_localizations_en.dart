@@ -719,6 +719,21 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get introTunisia => 'Tunisia';
+
+  @override
+  String get introGermany => 'Germany';
+
+  @override
+  String get introSkip => 'Skip';
+
+  @override
+  String get introTitle => 'Opening animation';
+
+  @override
+  String get introSubtitle => 'A short animation when the app opens.';
+
+  @override
   String get homeLevelMapTitle => 'Journey map';
 
   @override

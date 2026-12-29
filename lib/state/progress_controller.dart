@@ -1538,6 +1538,22 @@ class ProgressController extends ChangeNotifier {
     await saved;
   }
 
+  // ── المقدّمة المتحرّكة ────────────────────────────────────────────────
+
+  /// المقدّمة عند فتح التطبيق؛ تتطفى من «حسابي». على الهاتف هذا برك.
+  bool get introEnabled => _store.loadIntroEnabled();
+
+  Future<void> setIntroEnabled(bool on) async {
+    final saved = _store.saveIntroEnabled(on);
+    notifyListeners();
+    await saved;
+  }
+
+  /// شاف المقدّمة الكاملة مرّة: الفتحات الجاية قصيرة.
+  bool get introSeen => _store.loadIntroSeen();
+
+  Future<void> markIntroSeen() => _store.saveIntroSeen();
+
   // ── لغة الشرح ─────────────────────────────────────────────────────────
 
   /// لغة الشرح (الواجهة). الطالب اللي ما اختارش بعد (ولا الطالب القديم)

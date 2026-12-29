@@ -717,6 +717,22 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String get introTunisia => 'Tunisie';
+
+  @override
+  String get introGermany => 'Allemagne';
+
+  @override
+  String get introSkip => 'Passer';
+
+  @override
+  String get introTitle => 'Animation d’ouverture';
+
+  @override
+  String get introSubtitle =>
+      'Une courte animation à l’ouverture de l’application.';
+
+  @override
   String get homeLevelMapTitle => 'La carte du voyage';
 
   @override

@@ -226,24 +226,31 @@ void main() {
     });
   }
 
-  _shot('splash', (tester) async {
-    final progress = await makeController();
-    tester.view
-      ..physicalSize = const Size(1080, 2400)
-      ..devicePixelRatio = 3;
-    addTearDown(tester.view.reset);
-    await tester.pumpWidget(
-      DeutschMasterApp(progress: progress, showSplash: true),
-    );
-    await tester.runAsync(
-      () => Future<void>.delayed(const Duration(milliseconds: 500)),
-    );
-    await tester.pump();
-    await shoot(tester, 'splash0');
-    await tester.pump(const Duration(milliseconds: 600));
-    await shoot(tester, 'splash1');
-    await tester.pump(const Duration(milliseconds: 750));
-    await shoot(tester, 'splash2');
-    await tester.pumpAndSettle();
-  });
+  for (final language in AppLanguage.values) {
+    _shot('splash-${language.code}', (tester) async {
+      final code = language.code;
+      useOpenLanguages(AppLanguage.values.toSet());
+      final progress = (await tester.runAsync(
+        () => makeController({'settings.explanationLanguage': code}),
+      ))!;
+      tester.view
+        ..physicalSize = const Size(1080, 2400)
+        ..devicePixelRatio = 3;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        DeutschMasterApp(progress: progress, showSplash: true),
+      );
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 500)),
+      );
+      await tester.pump();
+      var at = 0;
+      for (final ms in [0, 700, 1100, 1450, 1700, 2000, 2550]) {
+        await tester.pump(Duration(milliseconds: ms - at));
+        at = ms;
+        await shoot(tester, 'splash-$code-$ms');
+      }
+      await tester.pumpAndSettle();
+    });
+  }
 }

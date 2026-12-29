@@ -54,7 +54,15 @@ class DeutschMasterApp extends StatelessWidget {
               supportedLocales: AppLocalizations.supportedLocales,
               localizationsDelegates: appLocalizationsDelegates,
               home: showSplash
-                  ? SplashScreen(child: _Home(progress: progress))
+                  ? SplashScreen(
+                      mode: !progress.introEnabled
+                          ? SplashMode.off
+                          : progress.introSeen
+                          ? SplashMode.short
+                          : SplashMode.full,
+                      onFinished: progress.markIntroSeen,
+                      child: _Home(progress: progress),
+                    )
                   : _Home(progress: progress),
             ),
           ),

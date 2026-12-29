@@ -802,6 +802,21 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get introTunisia => 'تونس';
+
+  @override
+  String get introGermany => 'ألمانيا';
+
+  @override
+  String get introSkip => 'تخطَّ';
+
+  @override
+  String get introTitle => 'مقدّمة التطبيق';
+
+  @override
+  String get introSubtitle => 'حركة قصيرة عند فتح التطبيق.';
+
+  @override
   String get homeLevelMapTitle => 'خريطة الرحلة';
 
   @override
