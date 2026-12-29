@@ -186,7 +186,7 @@ const schreibenC1Part1Daily = [
         answer: 'Bevormundung',
         distractors: ['bevormundet zu', 'Vormund sein'],
         explanation:
-            'الفاعل في [[Nominativ]]: [[bevormunden ← die Bevormundung]].',
+            'الفاعل في [[Nominativ]]: [[bevormunden → die Bevormundung]].',
       ),
       WritingGap(
         answer: 'fließen',
@@ -620,7 +620,7 @@ const schreibenC1Part1Daily = [
       WritingGap(
         answer: 'Einverständnis',
         distractors: ['einverstanden sein', 'Verständigung'],
-        explanation: 'هذه الكلمة وحدها توافق المعنى والأداة: [[einverstanden ← das Einverständnis]].',
+        explanation: 'هذه الكلمة وحدها توافق المعنى والأداة: [[einverstanden → das Einverständnis]].',
       ),
       WritingGap(
         answer: 'sein',

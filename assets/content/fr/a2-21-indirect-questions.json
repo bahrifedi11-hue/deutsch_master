@@ -127,6 +127,10 @@
     "text": "Pouvez-vous me dire où je trouve le formulaire ?",
     "source": "3cd129be"
   },
+  "a2-21-indirect-questions/support/1/explanation": {
+    "text": "[[Wann kommt er?]] → [[…, wann er kommt.]]",
+    "source": "58a0735a"
+  },
   "a2-21-indirect-questions/support/1/prompt": {
     "text": "Que devient le verbe dans une question indirecte ?",
     "source": "352846aa"
@@ -190,6 +194,10 @@
   "a2-21-indirect-questions/support/7/translation": {
     "text": "Savez-vous s’il y a un distributeur ici ?",
     "source": "a61cd8ce"
+  },
+  "a2-21-indirect-questions/support/8/explanation": {
+    "text": "[[Ist er da?]] → [[…, ob er da ist.]]",
+    "source": "2244ff05"
   },
   "a2-21-indirect-questions/support/8/prompt": {
     "text": "Quand utilise-t-on [[ob]] ?",

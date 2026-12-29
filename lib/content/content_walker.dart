@@ -11,9 +11,10 @@ import '../models/writing.dart';
 /// تحويل نص من المحتوى: [key] مفتاحو الثابت و[text] النص بلغة المصدر.
 typedef ContentText = String Function(String key, String text);
 
-final _arabic = RegExp('[\u0600-\u06FF]');
+final _arabic = RegExp('[\u0600-\u06FF←]');
 
-/// النص [text] بلغة المصدر (فيه حرف عربي): الألماني ما يتترجمش.
+/// النص [text] بلغة المصدر (فيه حرف عربي): الألماني ما يتترجمش. السهم «←»
+/// كذلك من المصدر: يمشي مع اتجاه العربية، وفي الفرنسية والإنجليزية يلزمو «→».
 bool isSourceText(String text) => _arabic.hasMatch(text);
 
 /// يمرّ على المحتوى ويبني نسخة منو، كل نص بلغة المصدر يتعدّى على [text]
@@ -39,12 +40,19 @@ bool isSourceText(String text) => _arabic.hasMatch(text);
 ///
 /// المسار بالرقم: تمرين جديد يتزاد في آخر القائمة، كيف مفاتيح الدفتر.
 class ContentWalker {
-  const ContentWalker(this.text);
+  const ContentWalker(this.text, {this.onSkipped});
 
   final ContentText text;
 
-  String _s(String key, String value) =>
-      isSourceText(value) ? text(key, value) : value;
+  /// حقل ما فيهش نص بلغة المصدر (ألماني ولا رقم)، فما يتترجمش. للفحص برك
+  /// (تقرير تغطية الترجمة).
+  final void Function(String key, String text)? onSkipped;
+
+  String _s(String key, String value) {
+    if (isSourceText(value)) return text(key, value);
+    onSkipped?.call(key, value);
+    return value;
+  }
 
   String? _o(String key, String? value) =>
       value == null ? null : _s(key, value);

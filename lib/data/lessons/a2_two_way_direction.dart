@@ -9,7 +9,7 @@ const a2TwoWayDirection = Lesson(
   titleGerman: 'Wechselpräpositionen: Wohin?',
   sections: [
     ExplanationSection(
-      title: 'Wohin? ← Akkusativ',
+      title: 'Wohin? → Akkusativ',
       body:
           'الحروف التسعة نفسها ([[an, auf, hinter, in, neben, über, unter, '
           'vor, zwischen]]) تأخذ Akkusativ إذا كانت هناك حركة نحو مكان، '

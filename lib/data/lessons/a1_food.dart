@@ -19,7 +19,7 @@ const a1Food = Lesson(
       ],
     ),
     ExplanationSection(
-      title: 'gern ← lieber ← am liebsten',
+      title: 'gern → lieber → am liebsten',
       body:
           'مع فعل آخر نستعمل [[gern]] (بحبّ)، ثم [[lieber]] للتفضيل، و[[am liebsten]] '
           'لأكثر شيء:\n'

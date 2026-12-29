@@ -16,7 +16,7 @@ const a1PresentIrregular = Lesson(
           'النهايات نفسها التي تعلّمتها في الدرس السابق.',
     ),
     ExplanationSection(
-      title: 'e ← i',
+      title: 'e → i',
       body:
           'يصبح [[e]] حرف [[i]]: [[nehmen → du nimmst, er nimmt]]، '
           '[[geben → er gibt]]، [[helfen → er hilft]]، [[treffen → er trifft]].\n'
@@ -29,7 +29,7 @@ const a1PresentIrregular = Lesson(
       ],
     ),
     ExplanationSection(
-      title: 'e ← ie',
+      title: 'e → ie',
       body:
           'يصبح [[e]] حرفين [[ie]] (يُنطق «إي» طويلة): [[sehen → du siehst, er sieht]]، '
           '[[empfehlen → er empfiehlt]]، [[stehlen → er stiehlt]]، '
@@ -37,7 +37,7 @@ const a1PresentIrregular = Lesson(
       phrases: [Phrase('du siehst', 'أنت ترى'), Phrase('er sieht', 'هو يرى')],
     ),
     ExplanationSection(
-      title: 'a ← ä و au ← äu',
+      title: 'a → ä و au → äu',
       body:
           'يصبح [[a]] حرف [[ä]]: [[tragen → er trägt]]، [[waschen → er wäscht]]، '
           '[[fahren → er fährt]].\n'

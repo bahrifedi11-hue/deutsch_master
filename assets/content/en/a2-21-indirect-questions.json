@@ -127,6 +127,10 @@
     "text": "Can you tell me where I can find the form?",
     "source": "3cd129be"
   },
+  "a2-21-indirect-questions/support/1/explanation": {
+    "text": "[[Wann kommt er?]] → [[…, wann er kommt.]]",
+    "source": "58a0735a"
+  },
   "a2-21-indirect-questions/support/1/prompt": {
     "text": "What happens to the verb in an indirect question?",
     "source": "352846aa"
@@ -190,6 +194,10 @@
   "a2-21-indirect-questions/support/7/translation": {
     "text": "Do you know if there is a cash machine here?",
     "source": "a61cd8ce"
+  },
+  "a2-21-indirect-questions/support/8/explanation": {
+    "text": "[[Ist er da?]] → [[…, ob er da ist.]]",
+    "source": "2244ff05"
   },
   "a2-21-indirect-questions/support/8/prompt": {
     "text": "When do we use [[ob]]?",

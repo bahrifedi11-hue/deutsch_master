@@ -66,7 +66,7 @@ final class ScreenGuard {
         view.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         view.backgroundColor = .black
         let label = UILabel()
-        label.text = "تسجيل الشاشة غير مسموح أثناء الدروس والامتحانات."
+        label.text = ScreenRecordingText.current
         label.textColor = .white
         label.textAlignment = .center
         label.numberOfLines = 0
@@ -84,6 +84,21 @@ final class ScreenGuard {
     } else {
       cover?.removeFromSuperview()
       cover = nil
+    }
+  }
+}
+
+/// بلغة الشرح اللي اختارها الطالب (`settings.explanationLanguage` في
+/// `ProgressStore`؛ shared_preferences يزيد `flutter.`)، وإلا بالعربية.
+private enum ScreenRecordingText {
+  static var current: String {
+    switch UserDefaults.standard.string(forKey: "flutter.settings.explanationLanguage") {
+    case "fr":
+      return "L’enregistrement de l’écran n’est pas autorisé pendant les leçons et les examens."
+    case "en":
+      return "Screen recording is not allowed during lessons and exams."
+    default:
+      return "تسجيل الشاشة غير مسموح أثناء الدروس والامتحانات."
     }
   }
 }
