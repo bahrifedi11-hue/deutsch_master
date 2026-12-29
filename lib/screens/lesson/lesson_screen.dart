@@ -8,6 +8,7 @@ import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/journey_art.dart';
 import '../../widgets/translation_gate.dart';
 import '../subscription/plus_gate.dart';
 import 'quiz_screen.dart';
@@ -64,58 +65,63 @@ class LessonScreen extends StatelessWidget {
           // العنوان الكامل تحت: هنا يتقصّ على الشاشات الصغار.
           title: Text(l10n.lessonNumber(progress.lessonNumber(lesson))),
         ),
-        body: ListView(
-          // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
-          padding: EdgeInsets.fromLTRB(
-            20,
-            8,
-            20,
-            24 + MediaQuery.paddingOf(context).bottom,
-          ),
-          children: [
-            Text(lesson.title, style: textTheme.headlineSmall),
-            GermanText(
-              lesson.titleGerman,
-              style: textTheme.titleMedium?.copyWith(color: AppColors.primary),
+        body: JourneyBackdrop(
+          levelCode: lesson.levelCode,
+          child: ListView(
+            // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
+            padding: EdgeInsets.fromLTRB(
+              20,
+              8,
+              20,
+              24 + MediaQuery.paddingOf(context).bottom,
             ),
-            const SizedBox(height: 16),
-            if (review)
-              _Banner(
-                key: const ValueKey('lesson-review-banner'),
-                icon: Icons.replay,
-                color: AppColors.reward,
-                background: AppColors.goldSoft,
-                text: l10n.lessonReviewBanner,
-              ),
-            if (done) ...[
-              _Banner(
-                key: const ValueKey('lesson-done-banner'),
-                icon: Icons.check_circle,
-                color: AppColors.done,
-                background: AppColors.doneSoft,
-                text: l10n.lessonDoneBanner,
-              ),
-              if (nextStatus == LessonStatus.unlocked) ...[
-                FilledButton(
-                  key: const ValueKey('lesson-next'),
-                  onPressed: () => LessonScreen.replaceWith(context, next!),
-                  style: FilledButton.styleFrom(
-                    minimumSize: const Size.fromHeight(48),
-                  ),
-                  child: Text(l10n.lessonNext),
+            children: [
+              Text(lesson.title, style: textTheme.headlineSmall),
+              GermanText(
+                lesson.titleGerman,
+                style: textTheme.titleMedium?.copyWith(
+                  color: AppColors.primary,
                 ),
-                const SizedBox(height: 12),
-              ] else if (nextStatus == LessonStatus.tomorrow)
+              ),
+              const SizedBox(height: 16),
+              if (review)
                 _Banner(
-                  icon: Icons.bedtime_outlined,
-                  color: AppColors.locked,
-                  background: AppColors.lockedSurface,
-                  text: l10n.lessonNextTomorrow,
+                  key: const ValueKey('lesson-review-banner'),
+                  icon: Icons.replay,
+                  color: AppColors.reward,
+                  background: AppColors.goldSoft,
+                  text: l10n.lessonReviewBanner,
                 ),
+              if (done) ...[
+                _Banner(
+                  key: const ValueKey('lesson-done-banner'),
+                  icon: Icons.check_circle,
+                  color: AppColors.done,
+                  background: AppColors.doneSoft,
+                  text: l10n.lessonDoneBanner,
+                ),
+                if (nextStatus == LessonStatus.unlocked) ...[
+                  FilledButton(
+                    key: const ValueKey('lesson-next'),
+                    onPressed: () => LessonScreen.replaceWith(context, next!),
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size.fromHeight(48),
+                    ),
+                    child: Text(l10n.lessonNext),
+                  ),
+                  const SizedBox(height: 12),
+                ] else if (nextStatus == LessonStatus.tomorrow)
+                  _Banner(
+                    icon: Icons.bedtime_outlined,
+                    color: AppColors.locked,
+                    background: AppColors.lockedSurface,
+                    text: l10n.lessonNextTomorrow,
+                  ),
+              ],
+              for (final part in LessonPart.values)
+                _PartCard(lesson: lesson, part: part, progress: progress),
             ],
-            for (final part in LessonPart.values)
-              _PartCard(lesson: lesson, part: part, progress: progress),
-          ],
+          ),
         ),
       ),
     );

@@ -7,6 +7,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/journey_art.dart';
 import '../subscription/plus_gate.dart';
 import 'listening_screen.dart';
 
@@ -49,53 +50,56 @@ class ListeningListScreen extends StatelessWidget {
       appBar: AppBar(
         title: Text(l10n.listeningTitle(GermanText.isolate(levelCode))),
       ),
-      body: ListView(
-        padding: EdgeInsets.fromLTRB(
-          20,
-          8,
-          20,
-          24 + MediaQuery.paddingOf(context).bottom,
-        ),
-        children: [
-          AppCard(
-            tone: CardTone.dark,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Text(
-                  l10n.conversationDoneOf(
-                    done,
-                    l10n.countExercisesOblique(units.length),
+      body: JourneyBackdrop(
+        levelCode: levelCode,
+        child: ListView(
+          padding: EdgeInsets.fromLTRB(
+            20,
+            8,
+            20,
+            24 + MediaQuery.paddingOf(context).bottom,
+          ),
+          children: [
+            AppCard(
+              tone: CardTone.dark,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    l10n.conversationDoneOf(
+                      done,
+                      l10n.countExercisesOblique(units.length),
+                    ),
+                    key: const ValueKey('listening-done'),
+                    style: textTheme.titleLarge?.copyWith(
+                      color: AppColors.rewardOnDark,
+                    ),
                   ),
-                  key: const ValueKey('listening-done'),
-                  style: textTheme.titleLarge?.copyWith(
-                    color: AppColors.rewardOnDark,
+                  const SizedBox(height: 10),
+                  AppProgressBar(
+                    value: units.isEmpty ? 0 : done / units.length,
+                    onDark: true,
                   ),
-                ),
-                const SizedBox(height: 10),
-                AppProgressBar(
-                  value: units.isEmpty ? 0 : done / units.length,
-                  onDark: true,
-                ),
-                const SizedBox(height: 10),
-                DailyRemaining(tasks, color: AppColors.onDark),
-                const SizedBox(height: 4),
-                Text(
-                  l10n.listeningListIntro,
-                  style: textTheme.bodySmall?.copyWith(
-                    color: AppColors.onDarkMuted,
+                  const SizedBox(height: 10),
+                  DailyRemaining(tasks, color: AppColors.onDark),
+                  const SizedBox(height: 4),
+                  Text(
+                    l10n.listeningListIntro,
+                    style: textTheme.bodySmall?.copyWith(
+                      color: AppColors.onDarkMuted,
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
-          ),
-          ...dailySections(
-            context,
-            tasks: tasks,
-            tile: (unit, locked) =>
-                _UnitTile(unit: unit, progress: progress, locked: locked),
-          ),
-        ],
+            ...dailySections(
+              context,
+              tasks: tasks,
+              tile: (unit, locked) =>
+                  _UnitTile(unit: unit, progress: progress, locked: locked),
+            ),
+          ],
+        ),
       ),
     );
   }

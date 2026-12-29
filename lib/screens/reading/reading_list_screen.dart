@@ -8,6 +8,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/journey_art.dart';
 import '../subscription/plus_gate.dart';
 import 'reading_screen.dart';
 
@@ -46,54 +47,57 @@ class ReadingListScreen extends StatelessWidget {
       appBar: AppBar(
         title: Text(context.l10n.readingTitle(GermanText.isolate(level.code))),
       ),
-      body: ListView(
-        // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
-        padding: EdgeInsets.fromLTRB(
-          20,
-          8,
-          20,
-          24 + MediaQuery.paddingOf(context).bottom,
+      body: JourneyBackdrop(
+        levelCode: level.code,
+        child: ListView(
+          // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
+          padding: EdgeInsets.fromLTRB(
+            20,
+            8,
+            20,
+            24 + MediaQuery.paddingOf(context).bottom,
+          ),
+          children: [
+            // القراءة لونها ذهبي.
+            AppCard(
+              tone: CardTone.gold,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    context.l10n.readingsPassed(
+                      progress.passedReadings(level),
+                      context.l10n.countTextsOblique(readings.length),
+                    ),
+                    key: const ValueKey('readings-passed'),
+                    style: textTheme.titleLarge,
+                  ),
+                  const SizedBox(height: 4),
+                  DailyRemaining(tasks),
+                  const SizedBox(height: 4),
+                  Text(
+                    context.l10n.readingIntro(
+                      readingQuizPassPercent,
+                      readAloudPassPercent,
+                    ),
+                    style: textTheme.bodySmall,
+                  ),
+                ],
+              ),
+            ),
+            ...dailySections(
+              context,
+              tasks: tasks,
+              lockedBy: (r) => readingLockedBy(context, r),
+              tile: (passage, locked) => _ReadingTile(
+                passage: passage,
+                number: readings.indexOf(passage) + 1,
+                progress: progress,
+                locked: locked,
+              ),
+            ),
+          ],
         ),
-        children: [
-          // القراءة لونها ذهبي.
-          AppCard(
-            tone: CardTone.gold,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Text(
-                  context.l10n.readingsPassed(
-                    progress.passedReadings(level),
-                    context.l10n.countTextsOblique(readings.length),
-                  ),
-                  key: const ValueKey('readings-passed'),
-                  style: textTheme.titleLarge,
-                ),
-                const SizedBox(height: 4),
-                DailyRemaining(tasks),
-                const SizedBox(height: 4),
-                Text(
-                  context.l10n.readingIntro(
-                    readingQuizPassPercent,
-                    readAloudPassPercent,
-                  ),
-                  style: textTheme.bodySmall,
-                ),
-              ],
-            ),
-          ),
-          ...dailySections(
-            context,
-            tasks: tasks,
-            lockedBy: (r) => readingLockedBy(context, r),
-            tile: (passage, locked) => _ReadingTile(
-              passage: passage,
-              number: readings.indexOf(passage) + 1,
-              progress: progress,
-              locked: locked,
-            ),
-          ),
-        ],
       ),
     );
   }

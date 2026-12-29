@@ -426,6 +426,52 @@ class AppLocalizationsAr extends AppLocalizations {
   String get navProfile => 'حسابي';
 
   @override
+  String journeyStageOf(int number, int total) {
+    return 'المرحلة $number من $total';
+  }
+
+  @override
+  String get journeyDream => 'الحلم';
+
+  @override
+  String get journeyDreamBody =>
+      'حقيبتك وجواز سفرك جاهزان، والرحلة تبدأ من بيتك.';
+
+  @override
+  String get journeyTravel => 'السفر';
+
+  @override
+  String get journeyTravelBody =>
+      'من المطار إلى الطائرة، ثم الوصول إلى فرانكفورت.';
+
+  @override
+  String get journeyFirstDays => 'الأيام الأولى';
+
+  @override
+  String get journeyFirstDaysBody =>
+      'بيت جديد، والسوبرماركت، والقطار: الحياة اليومية تبدأ.';
+
+  @override
+  String get journeyWork => 'العمل أو التكوين المهني';
+
+  @override
+  String get journeyWorkBody =>
+      'مقابلة العمل، والتكوين المهني، والزملاء الجدد.';
+
+  @override
+  String get journeyUniversity => 'الجامعة والأصدقاء';
+
+  @override
+  String get journeyUniversityBody =>
+      'المحاضرات، والمكتبة، ونقاشات طويلة مع الأصدقاء.';
+
+  @override
+  String get journeyArrival => 'الوصول';
+
+  @override
+  String get journeyArrivalBody => 'بوابة براندنبورغ أمامك، والنجاح قريب.';
+
+  @override
   String get homeLevelMapTitle => 'خريطة المستويات';
 
   @override
@@ -2657,7 +2703,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get leaderboardInvite =>
-      'المنافسة أحلى مع الأصدقاء. ادعُ صديقاً وتنافسا هذا الأسبوع!';
+      'المنافسة أجمل مع الأصدقاء. ادعُ صديقاً وتنافسا هذا الأسبوع!';
 
   @override
   String get leaderboardOffline =>
@@ -3224,15 +3270,15 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get plusBenefitCorrection =>
-      'تصحيح جملك بالذكاء الاصطناعي مع شرح الأخطاء (يحتاج حساباً مجانياً)';
+      'تصحيح جملك بالذكاء الاصطناعي مع شرح الأخطاء (يحتاج إلى حساب مجاني)';
 
   @override
   String get plusBenefitPartner =>
-      'شريك محادثة بالذكاء الاصطناعي، من 18 سنة (يحتاج حساباً مجانياً)';
+      'شريك محادثة بالذكاء الاصطناعي، من 18 سنة (يحتاج إلى حساب مجاني)';
 
   @override
   String get plusBenefitPronunciation =>
-      'تقييم النطق عبر الإنترنت إذا لم يعمل التعرّف على الكلام في هاتفك (يحتاج حساباً مجانياً)';
+      'تقييم النطق عبر الإنترنت إذا لم يعمل التعرّف على الكلام في هاتفك (يحتاج إلى حساب مجاني)';
 
   @override
   String get plusFreeStays =>
@@ -3420,7 +3466,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get writingTimerDone => 'انتهى الوقت. يمكنك أن تكمل نصّك.';
 
   @override
-  String get writingChecklist => 'قائمة التثبّت';
+  String get writingChecklist => 'قائمة المراجعة';
 
   @override
   String writingCheckPoint(String point) {

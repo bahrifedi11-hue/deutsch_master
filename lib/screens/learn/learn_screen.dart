@@ -6,6 +6,7 @@ import '../../l10n/l10n.dart';
 import '../../models/challenge.dart';
 import '../../models/conversation.dart';
 import '../../models/exam.dart';
+import '../../models/journey.dart';
 import '../../models/lesson.dart';
 import '../../models/lesson_status.dart';
 import '../../models/listening.dart';
@@ -19,6 +20,7 @@ import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/dev_tools_card.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/journey_art.dart';
 import '../../widgets/tab_page.dart';
 import '../../widgets/translation_gate.dart';
 import '../ai/ai_tiles.dart';
@@ -125,6 +127,8 @@ class _UnlockedLevel extends StatelessWidget {
       key: ValueKey('level-${level.code}'),
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        JourneyStageBanner(levelCode: level.code),
+        const SizedBox(height: 16),
         Row(
           children: [
             Text(
@@ -718,6 +722,12 @@ class _LockedLevel extends StatelessWidget {
                 Text(
                   level.title,
                   style: textTheme.titleMedium?.copyWith(
+                    color: AppColors.locked,
+                  ),
+                ),
+                Text(
+                  context.l10n.journeyStage(JourneyStage.of(level.code)),
+                  style: textTheme.bodyMedium?.copyWith(
                     color: AppColors.locked,
                   ),
                 ),

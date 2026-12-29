@@ -80,6 +80,19 @@ abstract final class AppColors {
   static const transparent = Color(0x00000000);
 }
 
+/// ألوان مشاهد الرحلة كخلفية: كل لون في `assets/journey/` ونسختو الفاتحة.
+/// لازم كتيبة الصفحة (الحمراء والرمادية) تتقرا فوق كل وحدة.
+abstract final class AppJourneyColors {
+  static final faded = {
+    AppColors.black: const Color(0xFFFFF1C7),
+    AppColors.blackRaised: const Color(0xFFF0F0F0),
+    AppColors.red: const Color(0xFFFFEDED),
+    AppColors.gold: const Color(0xFFFFF6DA),
+    AppColors.white: AppColors.white,
+    AppColors.neutralGray: const Color(0xFFF0F0F0),
+  };
+}
+
 /// ألوان الوضع الليلي: **محضّرة برك**، ما تتستعمل في حتى شاشة. بنفس
 /// الأسماء الدلالية متاع [AppColors]، باش التحويل من بعد يكون تبديل أسماء.
 abstract final class AppDarkColors {

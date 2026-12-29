@@ -3,6 +3,7 @@
 library;
 
 import '../models/exam.dart';
+import '../models/journey.dart';
 import '../models/listening.dart';
 import '../models/motivation.dart';
 import '../models/placement.dart';
@@ -195,6 +196,26 @@ extension ExamLabels on AppLocalizations {
     LevelExamGuidance.passed => guidancePassed,
     LevelExamGuidance.acceptable => guidanceAcceptable,
     LevelExamGuidance.failed => guidanceFailed,
+  };
+
+  /// اسم مرحلة الرحلة.
+  String journeyStage(JourneyStage stage) => switch (stage) {
+    JourneyStage.dream => journeyDream,
+    JourneyStage.travel => journeyTravel,
+    JourneyStage.firstDays => journeyFirstDays,
+    JourneyStage.work => journeyWork,
+    JourneyStage.university => journeyUniversity,
+    JourneyStage.arrival => journeyArrival,
+  };
+
+  /// جملة قصيرة على المرحلة.
+  String journeyStageBody(JourneyStage stage) => switch (stage) {
+    JourneyStage.dream => journeyDreamBody,
+    JourneyStage.travel => journeyTravelBody,
+    JourneyStage.firstDays => journeyFirstDaysBody,
+    JourneyStage.work => journeyWorkBody,
+    JourneyStage.university => journeyUniversityBody,
+    JourneyStage.arrival => journeyArrivalBody,
   };
 
   /// تذكير وقت الدراسة (العنوان، النص)، حسب [variant].

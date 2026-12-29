@@ -10,6 +10,7 @@ import '../../models/lesson_status.dart';
 import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/journey_art.dart';
 import '../../widgets/step_layout.dart';
 import '../subscription/plus_gate.dart';
 import 'exercise_view.dart';
@@ -131,16 +132,19 @@ class _QuizScreenState extends State<QuizScreen> {
             ),
           ),
         ),
-        body: result != null
-            ? _QuizResultView(lesson: _lesson, part: _part, result: result)
-            : _index < 0
-            ? _intro(title, questions.length)
-            : ExerciseView(
-                key: ValueKey('quiz-$_index'),
-                exercise: questions[_index],
-                header: l10n.quizHeader(title, _index + 1, questions.length),
-                onDone: _onAnswered,
-              ),
+        body: JourneyBackdrop(
+          levelCode: _lesson.levelCode,
+          child: result != null
+              ? _QuizResultView(lesson: _lesson, part: _part, result: result)
+              : _index < 0
+              ? _intro(title, questions.length)
+              : ExerciseView(
+                  key: ValueKey('quiz-$_index'),
+                  exercise: questions[_index],
+                  header: l10n.quizHeader(title, _index + 1, questions.length),
+                  onDone: _onAnswered,
+                ),
+        ),
       ),
     );
   }

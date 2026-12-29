@@ -340,6 +340,53 @@ class AppLocalizationsFr extends AppLocalizations {
   String get navProfile => 'Mon compte';
 
   @override
+  String journeyStageOf(int number, int total) {
+    return 'Étape $number sur $total';
+  }
+
+  @override
+  String get journeyDream => 'Le rêve';
+
+  @override
+  String get journeyDreamBody =>
+      'Ta valise et ton passeport sont prêts : le voyage commence chez toi.';
+
+  @override
+  String get journeyTravel => 'Le voyage';
+
+  @override
+  String get journeyTravelBody =>
+      'De l’aéroport à l’avion, puis l’arrivée à Francfort.';
+
+  @override
+  String get journeyFirstDays => 'Les premiers jours';
+
+  @override
+  String get journeyFirstDaysBody =>
+      'Un nouveau logement, le supermarché, le train : la vie quotidienne commence.';
+
+  @override
+  String get journeyWork => 'Le travail ou la formation';
+
+  @override
+  String get journeyWorkBody =>
+      'L’entretien, la formation professionnelle et les nouveaux collègues.';
+
+  @override
+  String get journeyUniversity => 'L’université et les amis';
+
+  @override
+  String get journeyUniversityBody =>
+      'Les cours, la bibliothèque et de longues discussions entre amis.';
+
+  @override
+  String get journeyArrival => 'L’arrivée';
+
+  @override
+  String get journeyArrivalBody =>
+      'La porte de Brandebourg est devant toi, la réussite est proche.';
+
+  @override
   String get homeLevelMapTitle => 'Carte des niveaux';
 
   @override

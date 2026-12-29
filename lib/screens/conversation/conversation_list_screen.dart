@@ -7,6 +7,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/journey_art.dart';
 import '../subscription/plus_gate.dart';
 import 'conversation_screen.dart';
 
@@ -56,57 +57,60 @@ class ConversationListScreen extends StatelessWidget {
           context.l10n.conversationTitle(GermanText.isolate(levelCode)),
         ),
       ),
-      body: ListView(
-        padding: EdgeInsets.fromLTRB(
-          20,
-          8,
-          20,
-          24 + MediaQuery.paddingOf(context).bottom,
+      body: JourneyBackdrop(
+        levelCode: levelCode,
+        child: ListView(
+          padding: EdgeInsets.fromLTRB(
+            20,
+            8,
+            20,
+            24 + MediaQuery.paddingOf(context).bottom,
+          ),
+          children: [
+            AppCard(
+              tone: CardTone.dark,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    context.l10n.conversationDoneOf(
+                      done,
+                      context.l10n.countTopicsOblique(topics.length),
+                    ),
+                    key: const ValueKey('conversations-done'),
+                    style: textTheme.titleLarge?.copyWith(
+                      color: AppColors.rewardOnDark,
+                    ),
+                  ),
+                  const SizedBox(height: 10),
+                  AppProgressBar(
+                    value: topics.isEmpty ? 0 : done / topics.length,
+                    onDark: true,
+                  ),
+                  const SizedBox(height: 10),
+                  DailyRemaining(tasks, color: AppColors.onDark),
+                  const SizedBox(height: 4),
+                  Text(
+                    context.l10n.conversationIntro,
+                    style: textTheme.bodySmall?.copyWith(
+                      color: AppColors.onDarkMuted,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            ...dailySections(
+              context,
+              tasks: tasks,
+              tile: (topic, locked) => _TopicTile(
+                topic: topic,
+                levelCode: levelCode,
+                progress: progress,
+                locked: locked,
+              ),
+            ),
+          ],
         ),
-        children: [
-          AppCard(
-            tone: CardTone.dark,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Text(
-                  context.l10n.conversationDoneOf(
-                    done,
-                    context.l10n.countTopicsOblique(topics.length),
-                  ),
-                  key: const ValueKey('conversations-done'),
-                  style: textTheme.titleLarge?.copyWith(
-                    color: AppColors.rewardOnDark,
-                  ),
-                ),
-                const SizedBox(height: 10),
-                AppProgressBar(
-                  value: topics.isEmpty ? 0 : done / topics.length,
-                  onDark: true,
-                ),
-                const SizedBox(height: 10),
-                DailyRemaining(tasks, color: AppColors.onDark),
-                const SizedBox(height: 4),
-                Text(
-                  context.l10n.conversationIntro,
-                  style: textTheme.bodySmall?.copyWith(
-                    color: AppColors.onDarkMuted,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          ...dailySections(
-            context,
-            tasks: tasks,
-            tile: (topic, locked) => _TopicTile(
-              topic: topic,
-              levelCode: levelCode,
-              progress: progress,
-              locked: locked,
-            ),
-          ),
-        ],
       ),
     );
   }

@@ -7,6 +7,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/journey_art.dart';
 import '../subscription/plus_gate.dart';
 import 'writing_screen.dart';
 
@@ -64,62 +65,68 @@ class WritingListScreen extends StatelessWidget {
       appBar: AppBar(
         title: Text(l10n.writingTitle(GermanText.isolate(levelCode))),
       ),
-      body: ListView(
-        padding: EdgeInsets.fromLTRB(
-          20,
-          8,
-          20,
-          24 + MediaQuery.paddingOf(context).bottom,
-        ),
-        children: [
-          AppCard(
-            tone: CardTone.dark,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Text(
-                  l10n.conversationDoneOf(done, l10n.countTasksOblique(total)),
-                  key: const ValueKey('writing-done'),
-                  style: textTheme.titleLarge?.copyWith(
-                    color: AppColors.rewardOnDark,
-                  ),
-                ),
-                const SizedBox(height: 10),
-                AppProgressBar(
-                  value: total == 0 ? 0 : done / total,
-                  onDark: true,
-                ),
-                const SizedBox(height: 10),
-                DailyRemaining(tasks, color: AppColors.onDark),
-                const SizedBox(height: 4),
-                Text(
-                  l10n.writingListIntro,
-                  style: textTheme.bodySmall?.copyWith(
-                    color: AppColors.onDarkMuted,
-                  ),
-                ),
-              ],
-            ),
+      body: JourneyBackdrop(
+        levelCode: levelCode,
+        child: ListView(
+          padding: EdgeInsets.fromLTRB(
+            20,
+            8,
+            20,
+            24 + MediaQuery.paddingOf(context).bottom,
           ),
-          ...dailySections(
-            context,
-            tasks: tasks,
-            tile: (set, locked) => Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                for (final (i, (part, unit)) in set.indexed) ...[
-                  if (i > 0) const SizedBox(height: 10),
-                  _UnitTile(
-                    part: part,
-                    unit: unit,
-                    progress: progress,
-                    locked: locked,
+          children: [
+            AppCard(
+              tone: CardTone.dark,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    l10n.conversationDoneOf(
+                      done,
+                      l10n.countTasksOblique(total),
+                    ),
+                    key: const ValueKey('writing-done'),
+                    style: textTheme.titleLarge?.copyWith(
+                      color: AppColors.rewardOnDark,
+                    ),
+                  ),
+                  const SizedBox(height: 10),
+                  AppProgressBar(
+                    value: total == 0 ? 0 : done / total,
+                    onDark: true,
+                  ),
+                  const SizedBox(height: 10),
+                  DailyRemaining(tasks, color: AppColors.onDark),
+                  const SizedBox(height: 4),
+                  Text(
+                    l10n.writingListIntro,
+                    style: textTheme.bodySmall?.copyWith(
+                      color: AppColors.onDarkMuted,
+                    ),
                   ),
                 ],
-              ],
+              ),
             ),
-          ),
-        ],
+            ...dailySections(
+              context,
+              tasks: tasks,
+              tile: (set, locked) => Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (final (i, (part, unit)) in set.indexed) ...[
+                    if (i > 0) const SizedBox(height: 10),
+                    _UnitTile(
+                      part: part,
+                      unit: unit,
+                      progress: progress,
+                      locked: locked,
+                    ),
+                  ],
+                ],
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

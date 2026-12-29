@@ -7,6 +7,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/journey_art.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
@@ -75,9 +76,12 @@ class _ReviewScreenState extends State<ReviewScreen> {
           ),
         ),
       ),
-      body: finished
-          ? _summary(cards.length)
-          : _card(cards[_index], cards.length),
+      body: JourneyBackdrop(
+        levelCode: widget.level.code,
+        child: finished
+            ? _summary(cards.length)
+            : _card(cards[_index], cards.length),
+      ),
     );
   }
 

@@ -385,6 +385,84 @@ abstract class AppLocalizations {
   /// **'حسابي'**
   String get navProfile;
 
+  /// No description provided for @journeyStageOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'المرحلة {number} من {total}'**
+  String journeyStageOf(int number, int total);
+
+  /// No description provided for @journeyDream.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحلم'**
+  String get journeyDream;
+
+  /// No description provided for @journeyDreamBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'حقيبتك وجواز سفرك جاهزان، والرحلة تبدأ من بيتك.'**
+  String get journeyDreamBody;
+
+  /// No description provided for @journeyTravel.
+  ///
+  /// In ar, this message translates to:
+  /// **'السفر'**
+  String get journeyTravel;
+
+  /// No description provided for @journeyTravelBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'من المطار إلى الطائرة، ثم الوصول إلى فرانكفورت.'**
+  String get journeyTravelBody;
+
+  /// No description provided for @journeyFirstDays.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأيام الأولى'**
+  String get journeyFirstDays;
+
+  /// No description provided for @journeyFirstDaysBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'بيت جديد، والسوبرماركت، والقطار: الحياة اليومية تبدأ.'**
+  String get journeyFirstDaysBody;
+
+  /// No description provided for @journeyWork.
+  ///
+  /// In ar, this message translates to:
+  /// **'العمل أو التكوين المهني'**
+  String get journeyWork;
+
+  /// No description provided for @journeyWorkBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقابلة العمل، والتكوين المهني، والزملاء الجدد.'**
+  String get journeyWorkBody;
+
+  /// No description provided for @journeyUniversity.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجامعة والأصدقاء'**
+  String get journeyUniversity;
+
+  /// No description provided for @journeyUniversityBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحاضرات، والمكتبة، ونقاشات طويلة مع الأصدقاء.'**
+  String get journeyUniversityBody;
+
+  /// No description provided for @journeyArrival.
+  ///
+  /// In ar, this message translates to:
+  /// **'الوصول'**
+  String get journeyArrival;
+
+  /// No description provided for @journeyArrivalBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'بوابة براندنبورغ أمامك، والنجاح قريب.'**
+  String get journeyArrivalBody;
+
   /// No description provided for @homeLevelMapTitle.
   ///
   /// In ar, this message translates to:
@@ -3959,7 +4037,7 @@ abstract class AppLocalizations {
   /// No description provided for @leaderboardInvite.
   ///
   /// In ar, this message translates to:
-  /// **'المنافسة أحلى مع الأصدقاء. ادعُ صديقاً وتنافسا هذا الأسبوع!'**
+  /// **'المنافسة أجمل مع الأصدقاء. ادعُ صديقاً وتنافسا هذا الأسبوع!'**
   String get leaderboardInvite;
 
   /// No description provided for @leaderboardOffline.
@@ -4907,19 +4985,19 @@ abstract class AppLocalizations {
   /// No description provided for @plusBenefitCorrection.
   ///
   /// In ar, this message translates to:
-  /// **'تصحيح جملك بالذكاء الاصطناعي مع شرح الأخطاء (يحتاج حساباً مجانياً)'**
+  /// **'تصحيح جملك بالذكاء الاصطناعي مع شرح الأخطاء (يحتاج إلى حساب مجاني)'**
   String get plusBenefitCorrection;
 
   /// No description provided for @plusBenefitPartner.
   ///
   /// In ar, this message translates to:
-  /// **'شريك محادثة بالذكاء الاصطناعي، من 18 سنة (يحتاج حساباً مجانياً)'**
+  /// **'شريك محادثة بالذكاء الاصطناعي، من 18 سنة (يحتاج إلى حساب مجاني)'**
   String get plusBenefitPartner;
 
   /// No description provided for @plusBenefitPronunciation.
   ///
   /// In ar, this message translates to:
-  /// **'تقييم النطق عبر الإنترنت إذا لم يعمل التعرّف على الكلام في هاتفك (يحتاج حساباً مجانياً)'**
+  /// **'تقييم النطق عبر الإنترنت إذا لم يعمل التعرّف على الكلام في هاتفك (يحتاج إلى حساب مجاني)'**
   String get plusBenefitPronunciation;
 
   /// No description provided for @plusFreeStays.
@@ -5237,7 +5315,7 @@ abstract class AppLocalizations {
   /// No description provided for @writingChecklist.
   ///
   /// In ar, this message translates to:
-  /// **'قائمة التثبّت'**
+  /// **'قائمة المراجعة'**
   String get writingChecklist;
 
   /// No description provided for @writingCheckPoint.

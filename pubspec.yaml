@@ -93,6 +93,8 @@ flutter:
   assets:
     - assets/brand/
     - assets/word_images/
+    # رسومات الرحلة إلى ألمانيا (مرسومة للتطبيق): مشهد لكل مستوى.
+    - assets/journey/
     - assets/licenses/
     # ترجمة المحتوى (ContentTranslations): مجلّد لكل لغة شرح غير العربية.
     - assets/content/fr/

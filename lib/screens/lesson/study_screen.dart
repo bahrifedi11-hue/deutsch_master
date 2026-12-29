@@ -10,6 +10,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/journey_art.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
@@ -211,71 +212,74 @@ class _StudyScreenState extends State<StudyScreen> {
             ),
           ),
         ),
-        body: switch (step) {
-          _SectionStep(:final section, :final number, :final total) =>
-            StepLayout(
+        body: JourneyBackdrop(
+          levelCode: widget.lesson.levelCode,
+          child: switch (step) {
+            _SectionStep(:final section, :final number, :final total) =>
+              StepLayout(
+                key: ValueKey('study-$_index'),
+                header: l10n.explanationOf(number, total),
+                bottom: StepButton(label: buttonLabel, onPressed: _next),
+                child: SectionView(section: section),
+              ),
+            _ExamplesStep(:final examples) => StepLayout(
               key: ValueKey('study-$_index'),
-              header: l10n.explanationOf(number, total),
-              bottom: StepButton(label: buttonLabel, onPressed: _next),
-              child: SectionView(section: section),
+              header: l10n.examples,
+              bottom: StepButton(
+                label: _isLast ? buttonLabel : l10n.startExercises,
+                onPressed: _next,
+              ),
+              child: _ExamplesView(examples: examples),
             ),
-          _ExamplesStep(:final examples) => StepLayout(
-            key: ValueKey('study-$_index'),
-            header: l10n.examples,
-            bottom: StepButton(
-              label: _isLast ? buttonLabel : l10n.startExercises,
-              onPressed: _next,
+            _WordsStep(:final words) => StepLayout(
+              key: ValueKey('study-$_index'),
+              header: l10n.lessonWords(l10n.countWords(words.length)),
+              bottom: StepButton(
+                label: _isLast ? buttonLabel : l10n.startExercises,
+                onPressed: _next,
+              ),
+              child: _WordsView(words: words),
             ),
-            child: _ExamplesView(examples: examples),
-          ),
-          _WordsStep(:final words) => StepLayout(
-            key: ValueKey('study-$_index'),
-            header: l10n.lessonWords(l10n.countWords(words.length)),
-            bottom: StepButton(
-              label: _isLast ? buttonLabel : l10n.startExercises,
-              onPressed: _next,
-            ),
-            child: _WordsView(words: words),
-          ),
-          _IntroStep(:final title, :final message) => StepLayout(
-            key: ValueKey('study-$_index'),
-            header: title,
-            bottom: StepButton(label: l10n.start, onPressed: _next),
-            child: Column(
-              children: [
-                const SizedBox(height: 32),
-                const CircleAvatar(
-                  radius: 44,
-                  backgroundColor: AppColors.goldSoft,
-                  child: Icon(
-                    Icons.fitness_center,
-                    size: 40,
-                    color: AppColors.reward,
+            _IntroStep(:final title, :final message) => StepLayout(
+              key: ValueKey('study-$_index'),
+              header: title,
+              bottom: StepButton(label: l10n.start, onPressed: _next),
+              child: Column(
+                children: [
+                  const SizedBox(height: 32),
+                  const CircleAvatar(
+                    radius: 44,
+                    backgroundColor: AppColors.goldSoft,
+                    child: Icon(
+                      Icons.fitness_center,
+                      size: 40,
+                      color: AppColors.reward,
+                    ),
                   ),
-                ),
-                const SizedBox(height: 20),
-                Text(title, style: Theme.of(context).textTheme.headlineSmall),
-                const SizedBox(height: 10),
-                Text(
-                  message,
-                  textAlign: TextAlign.center,
-                  style: Theme.of(context).textTheme.bodyLarge
-                      ?.copyWith(height: 1.6),
-                ),
-              ],
+                  const SizedBox(height: 20),
+                  Text(title, style: Theme.of(context).textTheme.headlineSmall),
+                  const SizedBox(height: 10),
+                  Text(
+                    message,
+                    textAlign: TextAlign.center,
+                    style: Theme.of(context).textTheme.bodyLarge
+                        ?.copyWith(height: 1.6),
+                  ),
+                ],
+              ),
             ),
-          ),
-          _ExerciseStep(:final exercise, :final header) => ExerciseView(
-            key: ValueKey('study-$_index'),
-            exercise: exercise,
-            header: header,
-            showExplanation: true,
-            onDone: (correct) {
-              widget.onAnswer(ProgressScope.of(context), exercise, correct);
-              _next();
-            },
-          ),
-        },
+            _ExerciseStep(:final exercise, :final header) => ExerciseView(
+              key: ValueKey('study-$_index'),
+              exercise: exercise,
+              header: header,
+              showExplanation: true,
+              onDone: (correct) {
+                widget.onAnswer(ProgressScope.of(context), exercise, correct);
+                _next();
+              },
+            ),
+          },
+        ),
       ),
     );
   }
