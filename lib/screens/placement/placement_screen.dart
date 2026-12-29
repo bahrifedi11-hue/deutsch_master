@@ -12,6 +12,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/translation_gate.dart';
+import '../account/have_account_button.dart';
 import '../exams/exam_screen.dart';
 import '../subscription/plus_gate.dart';
 
@@ -177,6 +178,7 @@ class _PlacementScreenState extends State<PlacementScreen> {
               child: Text(l10n.placementBeginner, textAlign: TextAlign.center),
             ),
           ],
+          if (widget.onDone != null) const HaveAccountButton(),
         ],
       ),
       child: Column(

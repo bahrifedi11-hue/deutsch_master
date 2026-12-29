@@ -793,6 +793,24 @@ abstract class AppLocalizations {
   /// **'أو'**
   String get accountOr;
 
+  /// No description provided for @accountHaveProgress.
+  ///
+  /// In ar, this message translates to:
+  /// **'عندي حساب'**
+  String get accountHaveProgress;
+
+  /// No description provided for @accountRestored.
+  ///
+  /// In ar, this message translates to:
+  /// **'عاد تقدّمك من حسابك.'**
+  String get accountRestored;
+
+  /// No description provided for @accountNoProgress.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يوجد تقدّم محفوظ في هذا الحساب. ارجع وأكمل الخطوات.'**
+  String get accountNoProgress;
+
   /// No description provided for @nameEdit.
   ///
   /// In ar, this message translates to:

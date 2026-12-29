@@ -590,6 +590,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accountOr => 'or';
 
   @override
+  String get accountHaveProgress => 'I already have an account';
+
+  @override
+  String get accountRestored => 'Your progress is back.';
+
+  @override
+  String get accountNoProgress =>
+      'There is no saved progress in this account. Go back and continue the steps.';
+
+  @override
   String get nameEdit => 'Edit name';
 
   @override

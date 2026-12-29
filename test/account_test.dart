@@ -1,16 +1,20 @@
 // الحساب الاختياري: الدخول، التسجيل، Google، التأكيد، الخروج، والحذف؛
 // والتطبيق (والتقدّم) يخدم كيف كيف بلا حساب.
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
+import 'package:deutsch_master/models/progress_merge.dart';
 import 'package:deutsch_master/screens/account/account_screen.dart';
 import 'package:deutsch_master/services/auth_service.dart';
 import 'package:deutsch_master/services/firebase_auth_service.dart';
 import 'package:deutsch_master/services/firebase_config.dart';
+import 'package:deutsch_master/services/progress_backend.dart';
 import 'package:deutsch_master/state/account_controller.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
+import 'package:deutsch_master/widgets/app_nav_bar.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -265,6 +269,127 @@ void main() {
         p == AuthProblem.cancelled,
         reason: p.name,
       );
+    }
+  });
+
+  group('«عندي حساب» في البداية', () {
+    /// حساب فيه تقدّم من هاتف آخر: درس كامل وخطة.
+    Future<FakeBackend> account() async {
+      final backend = FakeBackend();
+      final old = await makeController({
+        'progress.completed_lessons': [_firstLesson],
+        'motivation': '{"active":["2026-12-02"]}',
+      });
+      for (final part in SyncPart.values) {
+        backend.docs[('u', part)] = RemotePart(
+          schema: progressSchema,
+          data: jsonEncode(old.store.exportPart(part)),
+        );
+      }
+      return backend;
+    }
+
+    FakeAuth auth() => FakeAuth()
+      ..passwords[_email] = 'geheim123'
+      ..nextUser = _user;
+
+    Future<void> signIn(WidgetTester tester) async {
+      await tapVisible(tester, _key('have-account'));
+      expect(find.byType(AccountScreen), findsOneWidget);
+      await _fill(tester, _email, 'geheim123');
+      await tapVisible(tester, _key('account-submit'));
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('أوّل شاشة: يدخل ويرجعلو تقدّمو بلا أسئلة وبلا اختبار', (
+      tester,
+    ) async {
+      final c = await pumpApp(tester, const {}, false, auth(), await account());
+      await signIn(tester);
+      expect(find.byType(AccountScreen), findsNothing);
+      expect(find.byType(AppNavBar), findsOneWidget);
+      expect(find.text(arL10n.accountRestored), findsOneWidget);
+      expect(c.onboardingDone, isTrue);
+      expect(c.placementRequired, isFalse);
+      expect(c.levels.first.completedLessons, 1);
+    });
+
+    testWidgets('من شاشة الاختبار الإجباري كذلك', (tester) async {
+      final c = await pumpApp(
+        tester,
+        const {'placement.skipped': false},
+        true,
+        auth(),
+        await account(),
+      );
+      expect(c.placementRequired, isTrue);
+      await signIn(tester);
+      expect(find.byType(AppNavBar), findsOneWidget);
+      expect(c.levels.first.completedLessons, 1);
+    });
+
+    testWidgets('حساب فارغ: يقولو، ويرجع يكمّل البداية', (tester) async {
+      await pumpApp(tester, const {}, false, auth(), FakeBackend());
+      await signIn(tester);
+      expect(_message(tester), arL10n.accountNoProgress);
+      await tester.tap(find.byType(BackButton));
+      await tester.pumpAndSettle();
+      expect(_key('onboarding-next'), findsOneWidget);
+    });
+
+    testWidgets('بلا شبكة: يستنّى، وكي ترجع يدخل وحدو', (tester) async {
+      final backend = await account()
+        ..failWith = SyncProblem.offline;
+      await pumpApp(tester, const {}, false, auth(), backend);
+      await signIn(tester);
+      expect(find.byType(AccountScreen), findsOneWidget);
+      expect(_key('account-message'), findsNothing);
+      backend.failWith = null;
+      await tester.pump(const Duration(minutes: 1));
+      await tester.pumpAndSettle();
+      expect(find.byType(AppNavBar), findsOneWidget);
+    });
+
+    testWidgets('الزرّ في أوّل خطوتين برك، وما يظهرش بلا حسابات', (
+      tester,
+    ) async {
+      await pumpApp(tester, const {}, false, auth(), FakeBackend());
+      for (final shown in [true, true, false]) {
+        expect(_key('have-account'), shown ? findsOneWidget : findsNothing);
+        await tapVisible(tester, _key('onboarding-next'));
+      }
+    });
+
+    testWidgets('نسخة بلا حسابات: ما فماش زرّ', (tester) async {
+      await pumpApp(tester, const {}, false);
+      expect(_key('have-account'), findsNothing);
+    });
+
+    for (final language in AppLanguage.values) {
+      testWidgets('شاشة صغيرة وخط كبير (${language.name})', (tester) async {
+        useOpenLanguages({...AppLanguage.values});
+        tester.platformDispatcher.textScaleFactorTestValue = 1.3;
+        addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+        final c = await pumpApp(
+          tester,
+          const {'placement.skipped': false},
+          true,
+          auth(),
+          FakeBackend(),
+        );
+        tester.view.physicalSize = const Size(960, 1920); // 320×640
+        await tester.runAsync(() => c.setLanguage(language));
+        await tester.pumpAndSettle();
+        // الاختبار، المبتدئ، والحساب: الثلاثة ظاهرين بلا تمرير.
+        for (final key in [
+          'placement-start',
+          'placement-beginner',
+          'have-account',
+        ]) {
+          expect(_key(key).hitTestable(), findsOneWidget, reason: key);
+        }
+        expect(tester.takeException(), isNull);
+      });
     }
   });
 }

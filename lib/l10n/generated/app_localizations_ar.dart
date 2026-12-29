@@ -679,6 +679,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get accountOr => 'أو';
 
   @override
+  String get accountHaveProgress => 'عندي حساب';
+
+  @override
+  String get accountRestored => 'عاد تقدّمك من حسابك.';
+
+  @override
+  String get accountNoProgress =>
+      'لا يوجد تقدّم محفوظ في هذا الحساب. ارجع وأكمل الخطوات.';
+
+  @override
   String get nameEdit => 'تعديل الاسم';
 
   @override

@@ -11,6 +11,7 @@ import '../../widgets/brand.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/language_options.dart';
 import '../../widgets/step_layout.dart';
+import '../account/have_account_button.dart';
 import '../profile/name_tile.dart';
 
 enum _Page { language, welcome, goal, minutes, schedule }
@@ -164,12 +165,20 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         header: widget.editing
             ? l10n.stepOf(_index + 1, _pages.length)
             : l10n.onboardingStep(_index + 1, _pages.length),
-        bottom: StepButton(
-          key: const ValueKey('onboarding-next'),
-          label: widget.editing && _index == _pages.length - 1
-              ? l10n.save
-              : l10n.next,
-          onPressed: _valid ? _next : null,
+        bottom: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            StepButton(
+              key: const ValueKey('onboarding-next'),
+              label: widget.editing && _index == _pages.length - 1
+                  ? l10n.save
+                  : l10n.next,
+              onPressed: _valid ? _next : null,
+            ),
+            if (_page == _Page.language || _page == _Page.welcome)
+              const HaveAccountButton(),
+          ],
         ),
         child: switch (_page) {
           _Page.language => _languagePage(context),

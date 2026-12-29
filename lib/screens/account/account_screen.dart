@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../services/auth_service.dart';
 import '../../state/account_controller.dart';
+import '../../state/progress_controller.dart';
+import '../../state/sync_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
@@ -13,11 +15,17 @@ import 'sync_card.dart';
 /// الحساب الاختياري: الدخول والتسجيل كان الطالب برّا، وإدارة الحساب
 /// (تأكيد البريد، الخروج، الحذف) كان داخل.
 class AccountScreen extends StatefulWidget {
-  const AccountScreen({super.key});
+  const AccountScreen({super.key, this.restoring = false});
 
-  static Future<void> open(BuildContext context) =>
-      Navigator.of(context)
-          .push(MaterialPageRoute<void>(builder: (_) => const AccountScreen()));
+  /// من البداية («عندي حساب»): كي يوصل تقدّم الحساب، الشاشة تتسكّر وحدها.
+  final bool restoring;
+
+  static Future<void> open(BuildContext context, {bool restoring = false}) =>
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) => AccountScreen(restoring: restoring),
+        ),
+      );
 
   @override
   State<AccountScreen> createState() => _AccountScreenState();
@@ -32,8 +40,45 @@ class _AccountScreenState extends State<AccountScreen> {
   /// آخر رسالة: نجاح ولا خطأ.
   ({bool good, String text})? _message;
 
+  SyncController? _sync;
+  bool _closing = false;
+
+  /// دخل والحساب ما فيهش تقدّم: يكمّل البداية عادي.
+  bool _noProgress = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (!widget.restoring) return;
+    final sync = AccountScope.maybeOf(context)?.sync;
+    if (sync == _sync) return;
+    _sync?.removeListener(_onSync);
+    _sync = sync?..addListener(_onSync);
+    // داخل من قبل (الشبكة كانت مقطوعة مثلاً): الحالة الحالية تتحسب زادة.
+    WidgetsBinding.instance.addPostFrameCallback((_) => _onSync());
+  }
+
+  void _onSync() {
+    if (!mounted || _closing) return;
+    if (_sync?.status != SyncStatus.synced) {
+      if (_noProgress) setState(() => _noProgress = false);
+      return;
+    }
+    final progress = ProgressScope.of(context);
+    if (!progress.onboardingDone || progress.placementRequired) {
+      setState(() => _noProgress = true);
+      return;
+    }
+    _closing = true;
+    final done = context.l10n.accountRestored;
+    final messenger = ScaffoldMessenger.of(context);
+    Navigator.of(context).popUntil((route) => route.isFirst);
+    messenger.showSnackBar(SnackBar(content: Text(done)));
+  }
+
   @override
   void dispose() {
+    _sync?.removeListener(_onSync);
     _email.dispose();
     _password.dispose();
     super.dispose();
@@ -118,7 +163,12 @@ class _AccountScreenState extends State<AccountScreen> {
   Widget build(BuildContext context) {
     final account = AccountScope.maybeOf(context);
     final user = account?.user;
-    final message = _message;
+    // حساب جديد تصنع توّا: ما فماش تقدّم نستنّاوه.
+    final message =
+        _message ??
+        (_noProgress && !_registering && user != null
+            ? (good: false, text: context.l10n.accountNoProgress)
+            : null);
     return Scaffold(
       appBar: AppBar(title: Text(context.l10n.accountTitle)),
       body: SafeArea(
