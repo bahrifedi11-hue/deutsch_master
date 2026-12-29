@@ -1554,6 +1554,15 @@ class ProgressController extends ChangeNotifier {
 
   Future<void> markIntroSeen() => _store.saveIntroSeen();
 
+  /// أصوات المكافآت؛ تتشعل من «حسابي»، على الهاتف هذا برك.
+  bool get soundsEnabled => _store.loadSoundsEnabled();
+
+  Future<void> setSoundsEnabled(bool on) async {
+    final saved = _store.saveSoundsEnabled(on);
+    notifyListeners();
+    await saved;
+  }
+
   // ── لغة الشرح ─────────────────────────────────────────────────────────
 
   /// لغة الشرح (الواجهة). الطالب اللي ما اختارش بعد (ولا الطالب القديم)

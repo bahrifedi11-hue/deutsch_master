@@ -4,6 +4,7 @@ import '../l10n/l10n.dart';
 import '../models/daily_tasks.dart';
 import '../theme/app_colors.dart';
 import 'app_card.dart';
+import 'reward_motion.dart';
 import 'step_layout.dart';
 import '../models/journey.dart';
 import 'cheer.dart';
@@ -78,10 +79,9 @@ class TaskFinished extends StatelessWidget {
                       ),
                       if (earnedXp > 0) ...[
                         const SizedBox(height: 12),
-                        Text(
-                          l10n.conversationXp(earnedXp),
+                        EarnedXp(
+                          xp: earnedXp,
                           key: ValueKey('$name-xp'),
-                          textDirection: TextDirection.ltr,
                           style: textTheme.headlineSmall?.copyWith(
                             color: AppColors.reward,
                             fontWeight: FontWeight.w700,

@@ -1,13 +1,13 @@
-import 'dart:math';
-
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../models/journey.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
+import '../../widgets/confetti.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/journey_art.dart';
+import '../../widgets/reward_motion.dart';
 import '../../widgets/step_layout.dart';
 
 /// الاحتفال الكبير: الطالب نجح في امتحانات المستوى الكل ووصل لمرحلة
@@ -47,12 +47,19 @@ class JourneyArrivalScreen extends StatelessWidget {
                       child: SingleChildScrollView(
                         child: Column(
                           children: [
-                            ClipRRect(
-                              borderRadius: AppRadius.cardAll,
-                              child: ColoredBox(
-                                color: AppColors.goldSoft,
-                                child: JourneyScene(
-                                  stage: next ?? JourneyStage.arrival,
+                            const WinCup(
+                              key: ValueKey('arrival-cup'),
+                              size: 84,
+                            ),
+                            const SizedBox(height: 24),
+                            _SceneReveal(
+                              child: ClipRRect(
+                                borderRadius: AppRadius.cardAll,
+                                child: ColoredBox(
+                                  color: AppColors.goldSoft,
+                                  child: JourneyScene(
+                                    stage: next ?? JourneyStage.arrival,
+                                  ),
                                 ),
                               ),
                             ),
@@ -105,60 +112,28 @@ class JourneyArrivalScreen extends StatelessWidget {
               ),
             ),
           ),
-          const IgnorePointer(child: ExcludeSemantics(child: _Confetti())),
+          const Confetti(pieces: 130),
         ],
       ),
     );
   }
 }
 
-/// قصاصات بألوان العلم تطيح مرّة وحدة وتوفى. بلا حركة: ما تظهرش.
-class _Confetti extends StatelessWidget {
-  const _Confetti();
+/// المرحلة الجديدة تكبر وتطلع بعد الكأس.
+class _SceneReveal extends StatelessWidget {
+  const _SceneReveal({required this.child});
+
+  final Widget child;
 
   @override
   Widget build(BuildContext context) => TweenAnimationBuilder<double>(
     tween: Tween(begin: 0, end: 1),
-    duration: AppMotion.of(context, const Duration(milliseconds: 3200)),
-    builder: (_, t, _) => CustomPaint(painter: _ConfettiPainter(t)),
+    duration: AppMotion.of(context, rewardMotion),
+    curve: const Interval(.25, 1, curve: Curves.easeOutBack),
+    builder: (_, t, child) => Opacity(
+      opacity: t.clamp(0, 1),
+      child: Transform.scale(scale: .7 + .3 * t, child: child),
+    ),
+    child: child,
   );
-}
-
-class _ConfettiPainter extends CustomPainter {
-  const _ConfettiPainter(this.t);
-
-  final double t;
-
-  static const _colors = [AppColors.gold, AppColors.red, AppColors.white];
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    if (t <= 0 || t >= 1) return;
-    // نفس الـ seed في كل صورة: كل قصاصة تكمّل طريقها.
-    final random = Random(7);
-    final paint = Paint();
-    for (var i = 0; i < 70; i++) {
-      final x = random.nextDouble();
-      final late = random.nextDouble() * .35;
-      final sway = random.nextDouble() * 2 * pi;
-      final spin = random.nextDouble() * 8;
-      final fall = (t - late) / (1 - .35);
-      if (fall <= 0 || fall >= 1) continue;
-      canvas
-        ..save()
-        ..translate(
-          x * size.width + sin(sway + fall * 6) * 18,
-          fall * (size.height + 40) - 20,
-        )
-        ..rotate(sway + spin * fall);
-      canvas.drawRect(
-        const Rect.fromLTWH(-4, -7, 8, 14),
-        paint..color = _colors[i % _colors.length],
-      );
-      canvas.restore();
-    }
-  }
-
-  @override
-  bool shouldRepaint(_ConfettiPainter old) => old.t != t;
 }

@@ -16,6 +16,8 @@ import '../../state/battle_controller.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/confetti.dart';
+import '../../widgets/reward_motion.dart';
 import '../../widgets/step_layout.dart';
 import '../challenge/challenge_play.dart';
 import '../subscription/plus_gate.dart';
@@ -78,9 +80,9 @@ BattleStatus battleStatus(
     BattleOutcome.draw => grey(l10n.battleDraw, Icons.balance),
     BattleOutcome.lost => (
       text: l10n.battleLost,
-      icon: Icons.close,
-      background: AppColors.redSoft,
-      foreground: AppColors.red,
+      icon: Icons.sentiment_satisfied_outlined,
+      background: AppColors.neutralGray,
+      foreground: AppColors.black,
     ),
   };
 }
@@ -592,7 +594,10 @@ class _Result extends StatelessWidget {
       for (final a in answers)
         if (a.choice != a.question.answer) a,
     ];
-    return SafeArea(
+    final won = opponents.any(
+      (o) => battle.outcome(uid, o, now) == BattleOutcome.won,
+    );
+    final result = SafeArea(
       child: ListView(
         key: const ValueKey('battle-result'),
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
@@ -632,10 +637,9 @@ class _Result extends StatelessWidget {
                     textAlign: TextAlign.center,
                   ),
                   if (earnedXp > 0)
-                    Text(
-                      l10n.conversationXp(earnedXp),
+                    EarnedXp(
+                      xp: earnedXp,
                       key: const ValueKey('battle-xp'),
-                      textDirection: TextDirection.ltr,
                       style: textTheme.titleLarge?.copyWith(
                         color: AppColors.reward,
                       ),
@@ -663,6 +667,12 @@ class _Result extends StatelessWidget {
         ],
       ),
     );
+    return Stack(
+      children: [
+        result,
+        if (won) const Positioned.fill(child: Confetti()),
+      ],
+    );
   }
 }
 
@@ -689,16 +699,22 @@ class _Versus extends StatelessWidget {
     final turn = battle.turnOf(uid, now);
     // نتيجة الخصم تظهر كي يكمل الطالب (ولا يفوتو الوقت).
     final showTheirs = turn != BattleTurn.play && turn != BattleTurn.running;
+    final outcome = opponent != null && turn == BattleTurn.done
+        ? battle.outcome(uid, opponent, now)
+        : null;
     return AppCard(
       tone: CardTone.dark,
       child: Column(
         children: [
-          IconBubble(
-            icon: status.icon,
-            background: status.background,
-            foreground: status.foreground,
-            size: 64,
-          ),
+          if (outcome == BattleOutcome.won)
+            const WinCup(key: ValueKey('battle-cup'))
+          else
+            IconBubble(
+              icon: status.icon,
+              background: status.background,
+              foreground: status.foreground,
+              size: 64,
+            ),
           const SizedBox(height: 10),
           Text(
             status.text,
@@ -708,6 +724,15 @@ class _Versus extends StatelessWidget {
               color: AppColors.rewardOnDark,
             ),
           ),
+          if (outcome == BattleOutcome.lost) ...[
+            const SizedBox(height: 6),
+            Text(
+              l10n.battleLostCheer,
+              key: const ValueKey('battle-lost-cheer'),
+              textAlign: TextAlign.center,
+              style: textTheme.bodyMedium?.copyWith(color: AppColors.onDark),
+            ),
+          ],
           const SizedBox(height: 14),
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,

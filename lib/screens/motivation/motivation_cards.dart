@@ -7,6 +7,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/reward_motion.dart';
 
 import '../reading/reading_list_screen.dart';
 import '../vocabulary/review_screen.dart';
@@ -39,10 +40,26 @@ class MotivationBar extends StatelessWidget {
           Expanded(
             child: _Stat(
               key: const ValueKey('home-streak'),
-              icon: Icons.local_fire_department,
-              // اللهب يشعل كي يتعلّم اليوم.
-              color: progress.activeToday ? AppColors.red : AppColors.locked,
-              value: '$streak',
+              // اللهب يشعل كي يتعلّم اليوم، ويكبر كي السلسلة تزيد.
+              icon: StreakFlame(
+                days: streak,
+                lit: progress.activeToday,
+                child: Icon(
+                  Icons.local_fire_department,
+                  color: progress.activeToday
+                      ? AppColors.red
+                      : AppColors.locked,
+                  size: 34,
+                ),
+              ),
+              color: progress.activeToday
+                  ? AppColors.red
+                  : AppColors.textPrimary,
+              value: (style) => Text(
+                '$streak',
+                textDirection: TextDirection.ltr,
+                style: style,
+              ),
               label: streak == 0
                   ? context.l10n.streakStart
                   : progress.activeToday
@@ -59,10 +76,15 @@ class MotivationBar extends StatelessWidget {
           Expanded(
             child: _Stat(
               key: const ValueKey('home-xp'),
-              icon: Icons.bolt,
+              icon: const Icon(
+                Icons.bolt,
+                color: AppColors.rewardOnDark,
+                size: 34,
+              ),
               color: AppColors.rewardOnDark,
               dark: true,
-              value: '${progress.xpToday}',
+              value: (style) =>
+                  XpCounter(value: progress.xpToday, style: style),
               // الجملة تبدا بالعربي باش «XP» والأرقام يقعدو في بلاصتهم
               // (ما فماش أقواس تتقلب)، والمجموع في سطر وحدو.
               label: context.l10n.xpToday(Xp.dailyCap, progress.totalXp),
@@ -85,9 +107,11 @@ class _Stat extends StatelessWidget {
     this.dark = false,
   });
 
-  final IconData icon;
+  final Widget icon;
+
+  /// لون الرقم.
   final Color color;
-  final String value;
+  final Widget Function(TextStyle? style) value;
   final String label;
 
   /// سطر حماية السلسلة، بأيقونة ذهبية.
@@ -102,22 +126,14 @@ class _Stat extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
       child: Row(
         children: [
-          Icon(icon, color: color, size: 34),
+          icon,
           const SizedBox(width: 10),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Text(
-                  value,
-                  textDirection: TextDirection.ltr,
-                  style: textTheme.headlineSmall?.copyWith(
-                    color: color == AppColors.locked
-                        ? AppColors.textPrimary
-                        : color,
-                  ),
-                ),
+                value(textTheme.headlineSmall?.copyWith(color: color)),
                 Text(
                   label,
                   style: textTheme.bodySmall?.copyWith(

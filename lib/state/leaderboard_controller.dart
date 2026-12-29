@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 
@@ -57,6 +58,9 @@ class LeaderboardController extends ChangeNotifier {
   LeaderboardEntry? _overtakenBy;
   String? _overtakenKey;
   DateTime? _overtakenAt;
+
+  /// قدّاش بلاصة طلع من آخر زيارة هذا الأسبوع.
+  int _climbed = 0;
   Future<void> _queue = Future.value();
   bool _erasing = false;
   bool _disposed = false;
@@ -78,6 +82,12 @@ class LeaderboardController extends ChangeNotifier {
   /// «طالب 4821 فاتك، ارجع!». الأقرب ليه.
   LeaderboardEntry? get overtakenBy =>
       _overtakenKey == _key ? _overtakenBy : null;
+
+  /// قدّاش بلاصة طلع من آخر زيارة هذا الأسبوع (0: ما طلعش): حركة الصعود.
+  int get climbed => _boardKey == _key ? _climbed : 0;
+
+  /// الشاشة تسكّرت: الصعود تشاف، ما يتعاودش.
+  void climbSeen() => _climbed = 0;
 
   /// اللي كانو قبلو في آخر زيارة هذا الأسبوع، ولا null.
   Set<String>? get _aheadBefore {
@@ -150,6 +160,7 @@ class LeaderboardController extends ChangeNotifier {
       _published = null;
       _overtakenBy = null;
       _overtakenAt = null;
+      _climbed = 0;
     }
     _user = user;
     _notify();
@@ -243,6 +254,10 @@ class LeaderboardController extends ChangeNotifier {
             for (final e in board.top.reversed)
               if (e.xp > me.xp) e,
           ];
+          final before = _aheadBefore?.length ?? ahead.length;
+          if (before != ahead.length) {
+            _climbed = max(0, before - ahead.length);
+          }
           _setOvertaken(ahead);
           _overtakenAt = _loadedAt;
           unawaited(

@@ -811,6 +811,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get introSkip => 'تخطَّ';
 
   @override
+  String get soundTitle => 'أصوات المكافآت';
+
+  @override
+  String get soundSubtitle => 'نغمة قصيرة عند ربح نقاط أو الفوز.';
+
+  @override
   String get introTitle => 'مقدّمة التطبيق';
 
   @override
@@ -3336,6 +3342,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get battleLost => 'خسرت';
 
   @override
+  String get battleLostCheer =>
+      'محاولة جيّدة! كل معركة تقوّي لغتك. العب مرّة أخرى.';
+
+  @override
   String get battleDraw => 'تعادل';
 
   @override
@@ -4068,6 +4078,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get dailyOpensTomorrow => 'تُفتح غداً';
+
+  @override
+  String leaderboardClimbed(int rank) {
+    return 'صعدت إلى المرتبة $rank!';
+  }
 
   @override
   String leaderboardOvertaken(String name) {

@@ -18,6 +18,7 @@ import 'package:deutsch_master/state/account_controller.dart';
 import 'package:deutsch_master/state/battle_controller.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:deutsch_master/widgets/app_nav_bar.dart';
+import 'package:deutsch_master/widgets/confetti.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -171,6 +172,36 @@ void main() {
     expect(byKey('battle-random'), findsNothing);
   });
 
+  testWidgets('خسارة: رسالة لطيفة، بلا كأس ولا قصاصات', (tester) async {
+    final server = FakeBattles();
+    final lost = _waiting('omar', 9);
+    server.battles['WAIT2345'] = Battle(
+      id: lost.id,
+      levelCode: lost.levelCode,
+      quarter: lost.quarter,
+      setId: lost.setId,
+      order: lost.order,
+      open: true,
+      host: lost.host,
+      guest: 'lina',
+      createdAt: lost.createdAt,
+      hostStartedAt: lost.hostStartedAt,
+      hostScore: lost.hostScore,
+      guestStartedAt: lost.hostStartedAt,
+      guestScore: BattleScore.of(
+        correct: 3,
+        elapsed: const Duration(seconds: 90),
+      ),
+    );
+    await _app(tester, server);
+    await _open(tester);
+    await tapVisible(tester, byKey('battle-WAIT2345'));
+    expect(find.text(arL10n.battleLost), findsOneWidget);
+    expect(find.text(arL10n.battleLostCheer), findsOneWidget);
+    expect(byKey('battle-cup'), findsNothing);
+    expect(find.byType(Confetti), findsNothing);
+  });
+
   testWidgets('عشوائية كاملة: نفس الترتيب، نتيجة الخصم بعد اللعب برك، وXP', (
     tester,
   ) async {
@@ -196,6 +227,8 @@ void main() {
     }
     await tester.pumpAndSettle();
     expect(find.text(arL10n.battleWon), findsOneWidget);
+    expect(byKey('battle-cup'), findsOneWidget);
+    expect(find.byType(Confetti), findsOneWidget);
     final battle = server.battles['WAIT2345']!;
     expect(battle.guestScore!.correct, 9);
     expect(server.answers['WAIT2345/lina'], hasLength(10));

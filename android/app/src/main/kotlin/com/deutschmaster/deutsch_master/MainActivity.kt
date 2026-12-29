@@ -45,6 +45,15 @@ class MainActivity : FlutterActivity() {
                     result.success(null)
                 }
             }
+        // أصوات المكافآت (playSfx في Dart).
+        MethodChannel(messenger, "deutsch_master/sfx")
+            .setMethodCallHandler { call, result ->
+                if (call.method == "play" && RewardSound.play(call.arguments as? String)) {
+                    result.success(null)
+                } else {
+                    result.notImplemented()
+                }
+            }
         // وقت ما يتبدّلش مع ساعة الهاتف (DeviceClock في Dart).
         MethodChannel(messenger, "deutsch_master/clock")
             .setMethodCallHandler { call, result ->

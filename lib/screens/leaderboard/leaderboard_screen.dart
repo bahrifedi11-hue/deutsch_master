@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
@@ -8,12 +9,14 @@ import '../../models/leaderboard.dart';
 import '../../models/motivation.dart' show weekStart;
 import '../../services/auth_service.dart';
 import '../../services/leaderboard_backend.dart' show SyncProblem;
+import '../../services/sfx.dart';
 import '../../state/account_controller.dart';
 import '../../state/leaderboard_controller.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/reward_motion.dart';
 import '../account/account_screen.dart';
 import 'nickname_dialog.dart';
 
@@ -69,7 +72,9 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
 
   @override
   void dispose() {
-    _controller?.removeListener(_loadIfNeeded);
+    _controller
+      ?..removeListener(_loadIfNeeded)
+      ..climbSeen();
     super.dispose();
   }
 
@@ -120,6 +125,11 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                   _MyCard(user: user, controller: controller)
                 else
                   const _GuestCard(),
+                if (controller.climbed > 0)
+                  if (controller.board?.myRank case final rank?) ...[
+                    const SizedBox(height: 12),
+                    _ClimbBanner(rank: rank),
+                  ],
                 if (controller.overtakenBy case final e?) ...[
                   const SizedBox(height: 12),
                   AppCard(
@@ -183,16 +193,7 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
           child: Text(l10n.leaderboardEmpty),
         )
       else
-        for (final entry in board.top)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: _EntryRow(
-              key: ValueKey('leaderboard-${entry.uid}'),
-              entry: entry,
-              rank: board.rankOf(entry),
-              mine: entry.uid == board.me?.uid,
-            ),
-          ),
+        _Rows(board: board, climbed: c.climbed),
       // وحدو ولا مع طلبة قلال: نشجّعوه يجيب أصحابو.
       if (board != null && board.top.length < leaderboardFewStudents) ...[
         const SizedBox(height: 8),
@@ -214,6 +215,107 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
         ),
       ],
     ];
+  }
+}
+
+/// «صعدت إلى المرتبة 3!» بسهم ذهبي.
+class _ClimbBanner extends StatefulWidget {
+  const _ClimbBanner({required this.rank});
+
+  final int rank;
+
+  @override
+  State<_ClimbBanner> createState() => _ClimbBannerState();
+}
+
+class _ClimbBannerState extends State<_ClimbBanner> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) playSfx(context, Sfx.reward);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => AppCard(
+    key: const ValueKey('leaderboard-climb'),
+    tone: CardTone.dark,
+    child: Row(
+      children: [
+        TweenAnimationBuilder<double>(
+          tween: Tween(begin: 1, end: 0),
+          duration: AppMotion.of(context, rewardMotion),
+          curve: Curves.easeOutBack,
+          builder: (_, t, child) =>
+              Transform.translate(offset: Offset(0, 22 * t), child: child),
+          child: const Icon(
+            Icons.arrow_upward,
+            color: AppColors.rewardOnDark,
+            size: 32,
+          ),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Text(
+            context.l10n.leaderboardClimbed(widget.rank),
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(color: AppColors.rewardOnDark),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+/// سطور الترتيب. كي الطالب طلع: سطرو يطلع لبلاصتو الجديدة، واللي فاتهم
+/// يهبطو بلاصة.
+class _Rows extends StatelessWidget {
+  const _Rows({required this.board, required this.climbed});
+
+  final Leaderboard board;
+  final int climbed;
+
+  /// أكثر من هكّا الحركة تولّي سريعة برشا.
+  static const _maxSteps = 5;
+
+  @override
+  Widget build(BuildContext context) {
+    final top = board.top;
+    final mine = top.indexWhere((e) => e.uid == board.me?.uid);
+    final steps = mine < 0
+        ? 0
+        : min(climbed, min(_maxSteps, top.length - 1 - mine));
+    Widget row(int i, double t) => FractionalTranslation(
+      translation: Offset(
+        0,
+        i == mine
+            ? steps * t
+            : i > mine && i <= mine + steps
+            ? -t
+            : 0,
+      ),
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: 8),
+        child: _EntryRow(
+          key: ValueKey('leaderboard-${top[i].uid}'),
+          entry: top[i],
+          rank: board.rankOf(top[i]),
+          mine: i == mine,
+        ),
+      ),
+    );
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: steps == 0 ? 0 : 1, end: 0),
+      duration: AppMotion.of(context, rewardMotion),
+      curve: Curves.easeInOutCubic,
+      // من لوطة لفوق: سطر الطالب يترسم فوق اللي يفوتهم.
+      builder: (_, t, _) => Column(
+        verticalDirection: VerticalDirection.up,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [for (var i = top.length - 1; i >= 0; i--) row(i, t)],
+      ),
+    );
   }
 }
 

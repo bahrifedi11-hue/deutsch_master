@@ -320,6 +320,8 @@
   "introTunisia": "تونس",
   "introGermany": "ألمانيا",
   "introSkip": "تخطَّ",
+  "soundTitle": "أصوات المكافآت",
+  "soundSubtitle": "نغمة قصيرة عند ربح نقاط أو الفوز.",
   "introTitle": "مقدّمة التطبيق",
   "introSubtitle": "حركة قصيرة عند فتح التطبيق.",
   "homeLevelMapTitle": "خريطة الرحلة",
@@ -2708,6 +2710,7 @@
   "battleWaitingPlay": "ننتظر أن يلعب خصمك",
   "battleWon": "ربحت!",
   "battleLost": "خسرت",
+  "battleLostCheer": "محاولة جيّدة! كل معركة تقوّي لغتك. العب مرّة أخرى.",
   "battleDraw": "تعادل",
   "battleRunning": "بدأت هذه المعركة، ووقتها ما زال يمرّ.",
   "battleForfeited": "لم تصل نتيجتك في الوقت",
@@ -3182,6 +3185,14 @@
   "dailyUpcoming": "القادمة",
   "dailyLocked": "تُفتح لاحقاً، واحدة كل يوم",
   "dailyOpensTomorrow": "تُفتح غداً",
+  "leaderboardClimbed": "صعدت إلى المرتبة {rank}!",
+  "@leaderboardClimbed": {
+    "placeholders": {
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
   "leaderboardOvertaken": "{name} فاتك، ارجع!",
   "@leaderboardOvertaken": {
     "placeholders": {

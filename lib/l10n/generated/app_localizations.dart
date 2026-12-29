@@ -679,6 +679,18 @@ abstract class AppLocalizations {
   /// **'تخطَّ'**
   String get introSkip;
 
+  /// No description provided for @soundTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'أصوات المكافآت'**
+  String get soundTitle;
+
+  /// No description provided for @soundSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'نغمة قصيرة عند ربح نقاط أو الفوز.'**
+  String get soundSubtitle;
+
   /// No description provided for @introTitle.
   ///
   /// In ar, this message translates to:
@@ -4712,6 +4724,12 @@ abstract class AppLocalizations {
   /// **'خسرت'**
   String get battleLost;
 
+  /// No description provided for @battleLostCheer.
+  ///
+  /// In ar, this message translates to:
+  /// **'محاولة جيّدة! كل معركة تقوّي لغتك. العب مرّة أخرى.'**
+  String get battleLostCheer;
+
   /// No description provided for @battleDraw.
   ///
   /// In ar, this message translates to:
@@ -5929,6 +5947,12 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تُفتح غداً'**
   String get dailyOpensTomorrow;
+
+  /// No description provided for @leaderboardClimbed.
+  ///
+  /// In ar, this message translates to:
+  /// **'صعدت إلى المرتبة {rank}!'**
+  String leaderboardClimbed(int rank);
 
   /// No description provided for @leaderboardOvertaken.
   ///

@@ -8,6 +8,7 @@ import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/reward_motion.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/step_layout.dart';
@@ -442,11 +443,9 @@ class _Finished extends StatelessWidget {
             ),
             if (earnedXp > 0) ...[
               const SizedBox(height: 8),
-              Text(
-                l10n.conversationXp(earnedXp),
+              EarnedXp(
+                xp: earnedXp,
                 key: const ValueKey('writing-xp'),
-                textAlign: TextAlign.center,
-                textDirection: TextDirection.ltr,
                 style: textTheme.headlineSmall?.copyWith(
                   color: AppColors.reward,
                   fontWeight: FontWeight.w700,

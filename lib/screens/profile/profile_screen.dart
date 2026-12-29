@@ -11,6 +11,7 @@ import '../placement/placement_cards.dart';
 import '../subscription/paywall_screen.dart';
 import 'about_screen.dart';
 import 'intro_tile.dart';
+import 'sound_tile.dart';
 import 'language_tile.dart';
 import 'name_tile.dart';
 import 'notifications_tile.dart';
@@ -37,6 +38,8 @@ class ProfileScreen extends StatelessWidget {
         LanguageTile(),
         SizedBox(height: 12),
         IntroTile(),
+        SizedBox(height: 12),
+        SoundTile(),
         SizedBox(height: 12),
         PlacementTile(),
         SizedBox(height: 12),

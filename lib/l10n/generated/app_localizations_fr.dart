@@ -726,6 +726,13 @@ class AppLocalizationsFr extends AppLocalizations {
   String get introSkip => 'Passer';
 
   @override
+  String get soundTitle => 'Sons de récompense';
+
+  @override
+  String get soundSubtitle =>
+      'Un court signal quand tu gagnes des points ou un duel.';
+
+  @override
   String get introTitle => 'Animation d’ouverture';
 
   @override
@@ -3292,6 +3299,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get battleLost => 'Perdu';
 
   @override
+  String get battleLostCheer =>
+      'Bien essayé ! Chaque duel améliore ton allemand. Rejoue quand tu veux.';
+
+  @override
   String get battleDraw => 'Égalité';
 
   @override
@@ -4040,6 +4051,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get dailyOpensTomorrow => 'S’ouvre demain';
+
+  @override
+  String leaderboardClimbed(int rank) {
+    return 'Tu es monté à la place $rank !';
+  }
 
   @override
   String leaderboardOvertaken(String name) {

@@ -728,6 +728,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get introSkip => 'Skip';
 
   @override
+  String get soundTitle => 'Reward sounds';
+
+  @override
+  String get soundSubtitle => 'A short tone when you earn points or win.';
+
+  @override
   String get introTitle => 'Opening animation';
 
   @override
@@ -3284,6 +3290,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get battleLost => 'You lost';
 
   @override
+  String get battleLostCheer =>
+      'Good try! Every battle makes your German stronger. Play again.';
+
+  @override
   String get battleDraw => 'Draw';
 
   @override
@@ -4026,6 +4036,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dailyOpensTomorrow => 'Opens tomorrow';
+
+  @override
+  String leaderboardClimbed(int rank) {
+    return 'You climbed to place $rank!';
+  }
 
   @override
   String leaderboardOvertaken(String name) {

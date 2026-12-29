@@ -46,6 +46,7 @@ class ProgressStore {
   static const _studentNameKey = 'profile.name';
   static const _introEnabledKey = 'settings.intro';
   static const _introSeenKey = 'intro.seen';
+  static const _soundsKey = 'settings.sounds';
   static const _comebackKey = 'progress.comeback';
   static const _accountOfferKey = 'account.offer_dismissed';
   static const _reminderSettingsKey = 'reminders.settings';
@@ -361,6 +362,11 @@ class ProgressStore {
   bool loadIntroSeen() => _prefs.getBool(_introSeenKey) ?? false;
 
   Future<void> saveIntroSeen() => _prefs.setBool(_introSeenKey, true);
+
+  /// أصوات المكافآت: مطفية من الأصل.
+  bool loadSoundsEnabled() => _prefs.getBool(_soundsKey) ?? false;
+
+  Future<void> saveSoundsEnabled(bool on) => _prefs.setBool(_soundsKey, on);
 
   // ── لغة الشرح ─────────────────────────────────────────────────────────
 

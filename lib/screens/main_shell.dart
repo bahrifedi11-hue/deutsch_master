@@ -66,7 +66,14 @@ class _MainShellState extends State<MainShell> {
   Widget build(BuildContext context) {
     return Scaffold(
       // IndexedStack يحافظ على حالة كل تبويب عند التنقّل.
-      body: IndexedStack(index: _index, children: _pages),
+      body: IndexedStack(
+        index: _index,
+        children: [
+          // التبويب المخبّي بلا حركة: المكافآت تستنّى حتى يشوفها الطالب.
+          for (final (i, page) in _pages.indexed)
+            TickerMode(enabled: i == _index, child: page),
+        ],
+      ),
       bottomNavigationBar: AppNavBar(
         items: _items(context.l10n),
         selectedIndex: _index,

@@ -11,6 +11,7 @@ import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/reward_motion.dart';
 import '../../widgets/step_layout.dart';
 import '../subscription/plus_gate.dart';
 import 'challenge_play.dart';
@@ -346,10 +347,9 @@ class _Result extends StatelessWidget {
                       Text(line, textAlign: TextAlign.center, style: onDark),
                     if (earnedXp > 0) ...[
                       const SizedBox(height: 12),
-                      Text(
-                        l10n.conversationXp(earnedXp),
+                      EarnedXp(
+                        xp: earnedXp,
                         key: const ValueKey('challenge-xp'),
-                        textDirection: TextDirection.ltr,
                         style: textTheme.titleLarge?.copyWith(
                           color: AppColors.rewardOnDark,
                         ),

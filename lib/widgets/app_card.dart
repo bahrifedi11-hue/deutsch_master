@@ -1,7 +1,10 @@
+import 'dart:math';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
 import '../theme/app_tokens.dart';
+import 'reward_motion.dart';
 
 /// نوع البطاقة.
 enum CardTone {
@@ -302,16 +305,19 @@ class ProgressRing extends StatelessWidget {
       alignment: Alignment.center,
       children: [
         Positioned.fill(
-          child: TweenAnimationBuilder<double>(
-            tween: Tween(end: value),
-            duration: AppMotion.of(context, AppMotion.slow),
-            curve: AppMotion.curve,
-            builder: (context, value, _) => CircularProgressIndicator(
-              value: value,
-              strokeWidth: strokeWidth,
-              strokeCap: StrokeCap.round,
-              color: AppColors.gold,
-              backgroundColor: AppColors.neutralGray,
+          // تتعمّر قدّام الطالب، موش وهو في شاشة أخرى.
+          child: SeenChange(
+            value: value,
+            builder: (context, from, to, t) => Transform.scale(
+              // هدف كامل: الحلقة تكبر شوية وترجع.
+              scale: to >= 1 ? 1 + .12 * sin(pi * t) : 1,
+              child: CircularProgressIndicator(
+                value: from + (to - from) * AppMotion.curve.transform(t),
+                strokeWidth: strokeWidth,
+                strokeCap: StrokeCap.round,
+                color: AppColors.gold,
+                backgroundColor: AppColors.neutralGray,
+              ),
             ),
           ),
         ),

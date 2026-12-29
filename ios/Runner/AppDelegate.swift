@@ -1,3 +1,4 @@
+import AudioToolbox
 import Flutter
 import UIKit
 
@@ -16,6 +17,15 @@ import UIKit
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "ScreenGuard") {
       screenGuard.attach(messenger: registrar.messenger())
+    }
+    // أصوات المكافآت (playSfx في Dart): أصوات النظام القصيرة.
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "RewardSound") {
+      FlutterMethodChannel(name: "deutsch_master/sfx", binaryMessenger: registrar.messenger())
+        .setMethodCallHandler { call, result in
+          guard call.method == "play" else { return result(FlutterMethodNotImplemented) }
+          AudioServicesPlaySystemSound(call.arguments as? String == "win" ? 1025 : 1057)
+          result(nil)
+        }
     }
   }
 }
