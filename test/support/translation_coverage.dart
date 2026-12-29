@@ -19,7 +19,6 @@ import 'package:deutsch_master/data/writing_catalog.dart';
 import 'package:deutsch_master/l10n/generated/app_localizations.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/challenge.dart';
-import 'package:deutsch_master/models/exam.dart';
 import 'package:deutsch_master/models/exercise.dart';
 import 'package:deutsch_master/models/placement.dart';
 
@@ -30,7 +29,7 @@ enum LevelPart {
   quizzes('اختبارات الدروس'),
   levelExams('الامتحانات الشاملة'),
   placement('اختبار تحديد المستوى'),
-  goethe('امتحانات Goethe'),
+  practice('الامتحانات التدريبية'),
   vocabulary('المفردات'),
   conversation('المحادثة'),
   reading('القراءة'),
@@ -96,8 +95,8 @@ class TranslationCoverage {
   /// حقول بلا نص عربي: ألماني ولا معادلة («für + Akkusativ»)، نفسها في كل لغة.
   int neutral = 0;
 
-  /// الامتحانات التدريبية الجاهزة بصيغة Goethe لكل مستوى.
-  final goetheReady = <String, int>{};
+  /// عدد الامتحانات التدريبية المكتوبة لكل مستوى.
+  final practiceReady = <String, int>{};
 
   Iterable<(String, Coverage)> get all sync* {
     for (final MapEntry(key: level, value: parts) in byLevel.entries) {
@@ -164,12 +163,12 @@ class TranslationCoverage {
         (_) => LevelPart.reading,
         (w) => level.readings.forEach(w.reading),
       );
-      final goethe = [
+      final practice = [
         for (final e in ExamCatalog.all)
-          if (e.levelCode == code && e.format == ExamFormat.goethe) e,
+          if (e.levelCode == code) e,
       ];
-      out.goetheReady[code] = goethe.length;
-      walk(code, (_) => LevelPart.goethe, (w) => goethe.forEach(w.exam));
+      out.practiceReady[code] = practice.length;
+      walk(code, (_) => LevelPart.practice, (w) => practice.forEach(w.exam));
       walk(code, (_) => LevelPart.writing, (w) {
         for (final p in WritingCatalog.all.where((p) => p.levelCode == code)) {
           w.writingPart(p, units: [for (final u in p.units) w.writingUnit(u)]);

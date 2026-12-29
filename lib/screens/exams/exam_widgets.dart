@@ -346,43 +346,51 @@ class ListeningPlayer extends StatelessWidget {
         border: Border.all(color: AppColors.divider),
         boxShadow: AppShadows.card,
       ),
-      child: Row(
+      // على شاشة صغيرة، المرّات الباقية تنزل تحت الزرّ.
+      child: Wrap(
+        alignment: WrapAlignment.spaceBetween,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: 8,
+        runSpacing: 8,
         children: [
-          Expanded(
-            child: Align(
-              alignment: AlignmentDirectional.centerStart,
-              child: FilledButton.icon(
-                onPressed: onPlay,
-                style: FilledButton.styleFrom(
-                  backgroundColor: isPlaying ? AppColors.red : AppColors.black,
-                  foregroundColor: AppColors.white,
-                  disabledBackgroundColor: isPlaying
-                      ? AppColors.red
-                      : AppColors.neutralGray,
-                  disabledForegroundColor: isPlaying
-                      ? AppColors.white
-                      : AppColors.textGray,
-                ),
-                icon: Icon(isPlaying ? Icons.graphic_eq : Icons.play_arrow),
-                label: Text(label, overflow: TextOverflow.ellipsis),
-              ),
+          FilledButton.icon(
+            onPressed: onPlay,
+            style: FilledButton.styleFrom(
+              backgroundColor: isPlaying ? AppColors.red : AppColors.black,
+              foregroundColor: AppColors.white,
+              disabledBackgroundColor: isPlaying
+                  ? AppColors.red
+                  : AppColors.neutralGray,
+              disabledForegroundColor: isPlaying
+                  ? AppColors.white
+                  : AppColors.textGray,
             ),
+            icon: Icon(isPlaying ? Icons.graphic_eq : Icons.play_arrow),
+            label: Text(label),
           ),
-          const SizedBox(width: 8),
-          for (var i = 0; i < maxPlays; i++)
-            Container(
-              width: 10,
-              height: 10,
-              margin: const EdgeInsetsDirectional.only(end: 4),
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: i < playsLeft ? AppColors.gold : AppColors.neutralGray,
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              for (var i = 0; i < maxPlays; i++)
+                Container(
+                  width: 10,
+                  height: 10,
+                  margin: const EdgeInsetsDirectional.only(end: 4),
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: i < playsLeft
+                        ? AppColors.gold
+                        : AppColors.neutralGray,
+                  ),
+                ),
+              const SizedBox(width: 4),
+              Text(
+                context.l10n.playsLeft(playsLeft),
+                style: textTheme.bodyMedium?.copyWith(
+                  fontWeight: FontWeight.w700,
+                ),
               ),
-            ),
-          const SizedBox(width: 4),
-          Text(
-            context.l10n.playsLeft(playsLeft),
-            style: textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
+            ],
           ),
         ],
       ),

@@ -7,14 +7,18 @@ import 'goethe_b1_01.dart';
 import 'goethe_b1_02.dart';
 import 'goethe_b2_01.dart';
 import 'goethe_b2_02.dart';
+import 'goethe_c1_01.dart';
+import 'goethe_c1_02.dart';
 import 'telc_a1_01.dart';
 import 'telc_a2_01.dart';
 import 'telc_b1_01.dart';
 import 'telc_b2_01.dart';
+import 'telc_c1_01.dart';
 import 'osd_a1_01.dart';
 import 'osd_a2_01.dart';
 import 'osd_b1_01.dart';
 import 'osd_b2_01.dart';
+import 'osd_c1_01.dart';
 
 /// الامتحانات التدريبية. اللي ما تكتبش ما يتعرضش.
 abstract final class ExamCatalog {
@@ -27,14 +31,18 @@ abstract final class ExamCatalog {
     goetheB1Exam02,
     goetheB2Exam01,
     goetheB2Exam02,
+    goetheC1Exam01,
+    goetheC1Exam02,
     telcA1Exam01,
     telcA2Exam01,
     telcB1Exam01,
     telcB2Exam01,
+    telcC1Exam01,
     osdA1Exam01,
     osdA2Exam01,
     osdB1Exam01,
     osdB2Exam01,
+    osdC1Exam01,
   ];
 
   /// الصيغ اللي عندها امتحان على الأقل.
