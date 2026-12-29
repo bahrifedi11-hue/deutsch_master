@@ -227,8 +227,10 @@ void main() {
     testWidgets('${lang.code}: الترجمة مخبّية وقت اللعب، وتظهر مع الأغلاط', (
       tester,
     ) async {
+      useOpenLanguages(AppLanguage.values.toSet());
       final c = await pumpApp(tester, _saved(9));
-      await c.setLanguage(lang);
+      await tester.runAsync(() => c.setLanguage(lang));
+      expect(c.language, lang);
       await tester.pumpAndSettle();
       await openChallenge(tester);
       await startChallenge(tester);
