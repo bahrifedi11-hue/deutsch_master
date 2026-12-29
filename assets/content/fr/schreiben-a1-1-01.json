@@ -4,7 +4,7 @@
     "source": "47c54661"
   },
   "schreiben-a1-1-01/situation": {
-    "text": "Votre ami Karim Haddad vient de Tunisie et habite depuis trois mois à [[Leipzig]], [[Gartenstraße]] 12. Il est né le 14 mai 1998 à Sousse et travaille comme cuisinier. Il veut suivre un cours d’allemand. Il travaille le matin, il veut donc apprendre le soir. Il paie par carte. Aidez-le et écrivez les cinq informations manquantes dans le formulaire.",
+    "text": "Ton ami Karim Haddad vient de Tunisie et habite depuis trois mois à [[Leipzig]], [[Gartenstraße]] 12. Il est né le 14 mai 1998 à Sousse et travaille comme cuisinier. Il veut suivre un cours d’allemand. Il travaille le matin, il veut donc apprendre le soir. Il paie par carte. Aide-le et écris les cinq informations manquantes dans le formulaire.",
     "source": "636c7088"
   },
   "schreiben-a1-1-01/fields/0/label": {
@@ -60,7 +60,7 @@
     "source": "e0598c2f"
   },
   "schreiben-a1-1-01/choices/0/prompt": {
-    "text": "Qu’écrivez-vous dans la case [[Geburtsort]] ?",
+    "text": "Qu’écris-tu dans la case [[Geburtsort]] ?",
     "source": "6af930a1"
   },
   "schreiben-a1-1-01/choices/1/explanation": {
@@ -68,7 +68,7 @@
     "source": "c2f6bf6f"
   },
   "schreiben-a1-1-01/choices/1/prompt": {
-    "text": "Qu’écrivez-vous dans la case [[Staatsangehörigkeit]] ?",
+    "text": "Qu’écris-tu dans la case [[Staatsangehörigkeit]] ?",
     "source": "db4c5a01"
   }
 }

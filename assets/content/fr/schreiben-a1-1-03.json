@@ -4,7 +4,7 @@
     "source": "7b732424"
   },
   "schreiben-a1-1-03/situation": {
-    "text": "Votre collègue [[Sara Winter]] va à [[Bremen]] avec son mari. Ils arrivent le vendredi 6 juin et restent deux nuits. Ils veulent une chambre double avec salle de bains. Mme [[Winter]] vient en voiture et a besoin d’une place de parking. Ils veulent prendre le petit-déjeuner à l’hôtel. Le soir, ils mangent en ville. Aidez Mme [[Winter]] et écrivez les cinq informations manquantes dans le formulaire.",
+    "text": "Ton collègue [[Sara Winter]] va à [[Bremen]] avec son mari. Ils arrivent le vendredi 6 juin et restent deux nuits. Ils veulent une chambre double avec salle de bains. Mme [[Winter]] vient en voiture et a besoin d’une place de parking. Ils veulent prendre le petit-déjeuner à l’hôtel. Le soir, ils mangent en ville. Aide Mme [[Winter]] et écris les cinq informations manquantes dans le formulaire.",
     "source": "2431a97e"
   },
   "schreiben-a1-1-03/fields/0/label": {
@@ -60,7 +60,7 @@
     "source": "8dc343e0"
   },
   "schreiben-a1-1-03/choices/0/prompt": {
-    "text": "Qu’écrivez-vous dans la case [[Abreise]] ?",
+    "text": "Qu’écris-tu dans la case [[Abreise]] ?",
     "source": "3d2f8a89"
   },
   "schreiben-a1-1-03/choices/1/explanation": {
@@ -68,7 +68,7 @@
     "source": "186d4c58"
   },
   "schreiben-a1-1-03/choices/1/prompt": {
-    "text": "Qu’écrivez-vous dans la case [[PLZ, Ort]] ?",
+    "text": "Qu’écris-tu dans la case [[PLZ, Ort]] ?",
     "source": "1c0a5fb3"
   }
 }

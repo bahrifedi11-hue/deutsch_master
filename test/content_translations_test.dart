@@ -1,6 +1,7 @@
 // ملفات ترجمة المحتوى (assets/content/<lang>/): كل مفتاح موجود في
 // المحتوى، كل ترجمة على آخر نص عربي (البصمة)، والألماني بين [[ ]] ما
 // يتبدّلش.
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:deutsch_master/content/content_strings.dart';
@@ -55,6 +56,45 @@ void main() {
         throwsFormatException,
       );
     });
+  });
+
+  test('الفرنسية تخاطب الطالب بـ«tu» في أسئلة المحادثة ومهامّ الكتابة', () {
+    // «vous» هنا جمع: الطالب مع صاحبو («Wo treffen Sie sich?»)، ولا
+    // سؤال بـihr في النص الألماني.
+    const plural = {
+      'conv-family/a1/questions/4/translation',
+      'conv-family/a2/questions/1/translation',
+      'schreiben-a1-2-05/points/2/translation',
+      'schreiben-a1-2-24/points/2/translation',
+      'schreiben-a1-2-38/points/1/translation',
+      'schreiben-a1-2-39/points/2/translation',
+      'schreiben-a2-2-19/points/1/translation',
+      'schreiben-b1-1-09/points/0/translation',
+    };
+    final toStudent = RegExp(
+      r'^conv-.*/questions/\d+/translation$|'
+      r'^schreiben-.*/(situation|orderRule|points/\d+/translation|choices/\d+/prompt)$',
+    );
+    final formal = RegExp(
+      r'(?<![\p{L}-])(vous|votre|vos)(?!\p{L})|'
+      r'(?<!\p{L})(?!chez|assez|nez)\p{L}{2,}ez(?!\p{L}|-vous)',
+      caseSensitive: false,
+      unicode: true,
+    );
+    final wrong = <String>[];
+    for (final f in Directory('assets/content/fr').listSync()) {
+      if (f is! File || !f.path.endsWith('.json')) continue;
+      final json = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+      json.forEach((key, value) {
+        final text = (value as Map)['text'] as String;
+        if (!toStudent.hasMatch(key) || plural.contains(key)) return;
+        // «chez vous» كي السؤال على البلاد (bei euch).
+        if (formal.hasMatch(text.replaceAll('chez vous', ''))) {
+          wrong.add('$key: $text');
+        }
+      });
+    }
+    expect(wrong, isEmpty);
   });
 
   group('ملفات assets/content', () {

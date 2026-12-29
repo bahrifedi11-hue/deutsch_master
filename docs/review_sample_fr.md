@@ -8,7 +8,7 @@
 2. هل الفرنسية صحيحة وطبيعية، أم تبدو مترجمة؟
 3. هل يفهم الطالب القاعدة من الفرنسية وحدها؟
 
-الكلمات بالخطّ العريض ألمانية في التطبيق وتبقى كما هي. التطبيق يخاطب الطالب بـ «tu»، ومهامّ الكتابة بـ «vous» مثل «Sie» في الألمانية.
+الكلمات بالخطّ العريض ألمانية في التطبيق وتبقى كما هي. التطبيق يخاطب الطالب بـ «tu» في كل مكان. «vous» تبقى فقط للجمع، ولترجمة «Sie» في الحوارات والرسائل الرسمية.
 
 اكتب الملاحظة تحت النصّ، أو أرسل رقمه فقط، مثلاً: «12: …». إذا تكرّر النوع نفسه من الخطأ، نبحث عنه في كل الترجمة لا في العيّنة فقط.
 
@@ -178,7 +178,7 @@
 
 **الفرنسية:**
 
-> L’école organise une fête d’été le 29 juin. Votre voisine **Magda Wozniak** veut aider. Elle a le temps à partir de 14 heures et peut rester trois heures. Elle apporte un gâteau. Son fils **Jakub** est en classe **1a**. Son numéro est le 030 41 42 43.
+> L’école organise une fête d’été le 29 juin. Ta voisine **Magda Wozniak** veut aider. Elle a le temps à partir de 14 heures et peut rester trois heures. Elle apporte un gâteau. Son fils **Jakub** est en classe **1a**. Son numéro est le 030 41 42 43.
 
 - [ ] صحيح — ملاحظة:
 
@@ -196,7 +196,7 @@
 
 **الفرنسية:**
 
-> À tout le datif, et au pluriel après **kein** ou **mein** : **-en** :
+> Toujours au datif, et au pluriel après **kein** ou **mein** : **-en** :
 > **mit einem netten Mann**, **mit einer netten Frau**
 > **meine neuen Freunde**, **keine guten Ideen**.
 
@@ -262,7 +262,7 @@
 
 **الفرنسية:**
 
-> **Mittags vor der Universität** : sa réponse à **wo**.
+> **Mittags vor der Universität** : c’est ce qu’il répond à la question **wo**.
 
 - [ ] صحيح — ملاحظة:
 
@@ -346,7 +346,7 @@
 
 **الفرنسية:**
 
-> Depuis un mois, vous allez au travail à vélo. Votre ami **Sebastian** est coincé tous les matins dans les bouchons. Écrivez-lui un e-mail.
+> Depuis un mois, tu vas au travail à vélo. Ton ami **Sebastian** est coincé tous les matins dans les bouchons. Écris-lui un e-mail.
 
 - [ ] صحيح — ملاحظة:
 
@@ -510,6 +510,6 @@
 
 **الفرنسية:**
 
-> Pour un forum en ligne, vous rédigez une contribution à la discussion sur ce thème : Des assemblées de citoyens tirés au sort peuvent-elles renforcer la démocratie ?
+> Pour un forum en ligne, tu rédiges une contribution à la discussion sur ce thème : Des assemblées de citoyens tirés au sort peuvent-elles renforcer la démocratie ?
 
 - [ ] صحيح — ملاحظة:
