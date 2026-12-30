@@ -1,10 +1,12 @@
 # سياسة الخصوصية لتطبيق Deutsch Master
 
-آخر تحديث: 27 ديسمبر 2026
+آخر تحديث: 30 ديسمبر 2026
 
 > **هذه النسخة للإصدار الذي فيه الحسابات** (branch ‏`firebase`). لا تنشرها قبل ذلك الإصدار: النسخة المنشورة في المتجر بلا حسابات.
 >
-> قبل النشر: أضف بريد التواصل في القسم الأخير (فارغ الآن)، وانشر هذه الصفحة على رابط عام (مثلاً GitHub Pages أو Google Sites)، ثم ضع الرابط في Play Console.
+> هذا الملف هو المصدر: بعد أيّ تعديل (في اللغات الثلاث) `flutter test tool/privacy_page_test.dart` يكتب `privacy.html` و`privacy_for_sites.txt` منه.
+>
+> قبل النشر: أضف بريد التواصل في القسم الأخير من كل لغة (فارغ الآن)، وانشر هذه الصفحة على رابط عام (مثلاً GitHub Pages أو Google Sites)، ثم ضع الرابط في Play Console.
 >
 > **لا تشمل هذه النسخة الذكاء الاصطناعي ولا الاشتراك:** الاثنان مكتوبان في الكود ومطفيان (`lib/app_features.dart`). قبل تشغيل أيّ منهما تُحدَّث هذه الصفحة.
 
@@ -33,8 +35,9 @@
 - خطة الدراسة التي اخترتها (الهدف، والوقت اليومي، وأيام الدراسة ووقتها).
 - نقاط XP والسلسلة والشارات ودفتر الأخطاء.
 - النصوص التي تكتبها في تمارين الكتابة، ولغة الشرح التي اخترتها.
+- اسمك إذا كتبته (اختياري، للتحيّة فقط)، وإعدادات التذكيرات والأصوات والحركات، وأحسن نتائجك في التحدّي. هذه تبقى على هاتفك حتى إذا دخلت إلى حسابك.
 
-من غير حساب، لا تخرج هذه البيانات من هاتفك، وعند حذف التطبيق أو مسح بياناته من إعدادات الهاتف تُحذف كلها نهائياً. إذا دخلت إلى حسابك، تُحفظ نسخة منها فيه (القسم 1) حتى تحذف الحساب. حذف الحساب يحذف هذه النسخة، ويبقى التقدّم على هاتفك.
+من غير حساب، لا نرسل هذه البيانات إلى أيّ خادم لنا، وعند حذف التطبيق أو مسح بياناته من إعدادات الهاتف تُحذف من الهاتف. إذا كان النسخ الاحتياطي في Android مفعّلاً على هاتفك، يمكن أن يحفظ النظام نسخة من بيانات التطبيق في حسابك على Google. هذه النسخة لك، ولا نصل إليها، وتوقفها أو تحذفها من إعدادات هاتفك. إذا دخلت إلى حسابك، تُحفظ نسخة منها فيه (القسم 1) حتى تحذف الحساب. حذف الحساب يحذف هذه النسخة، ويبقى التقدّم على هاتفك.
 
 ## 3. الميكروفون (النطق والقراءة بالصوت)
 
@@ -69,9 +72,9 @@
 
 # Politique de confidentialité de Deutsch Master
 
-Dernière mise à jour : 27 décembre 2026
+Dernière mise à jour : 30 décembre 2026
 
-> النسخة الفرنسية من السياسة نفسها. كل تعديل في العربية يُعدَّل هنا أيضاً، وفي `privacy.html` و`privacy_for_sites.txt`.
+> النسخة الفرنسية من السياسة نفسها. كل تعديل في العربية يُعدَّل هنا أيضاً، وفي الإنجليزية.
 
 L’application Deutsch Master (« l’application ») respecte ta vie privée. Cette page explique quelles données l’application utilise, où elles sont enregistrées et pourquoi.
 
@@ -97,9 +100,10 @@ L’application enregistre sur ton téléphone, dans son espace privé :
 - les mots que tu révises et les dates de révision ;
 - le plan d’étude que tu as choisi (l’objectif, le temps par jour, les jours et l’heure) ;
 - les points XP, la série, les badges et le cahier d’erreurs ;
-- les textes que tu écris dans les exercices d’écriture, et la langue d’explication choisie.
+- les textes que tu écris dans les exercices d’écriture, et la langue d’explication choisie ;
+- ton prénom si tu l’as écrit (facultatif, seulement pour te saluer), les réglages des rappels, des sons et des animations, et tes meilleurs scores au défi. Ces données restent sur ton téléphone, même si tu es connecté à ton compte.
 
-Sans compte, ces données ne quittent pas ton téléphone ; si tu supprimes l’application ou si tu effaces ses données dans les réglages du téléphone, elles sont toutes supprimées définitivement. Si tu es connecté à ton compte, une copie y est enregistrée (partie 1) jusqu’à ce que tu supprimes le compte. La suppression du compte supprime cette copie ; ta progression reste sur ton téléphone.
+Sans compte, nous n’envoyons ces données à aucun de nos serveurs ; si tu supprimes l’application ou si tu effaces ses données dans les réglages du téléphone, elles sont supprimées du téléphone. Si la sauvegarde Android est activée sur ton téléphone, le système peut garder une copie des données de l’application dans ton compte Google. Cette copie est à toi, nous n’y avons pas accès, et tu peux la désactiver ou la supprimer dans les réglages du téléphone. Si tu es connecté à ton compte, une copie y est enregistrée (partie 1) jusqu’à ce que tu supprimes le compte. La suppression du compte supprime cette copie ; ta progression reste sur ton téléphone.
 
 ## 3. Le micro (prononciation et lecture à voix haute)
 
@@ -129,3 +133,69 @@ Si de nouvelles fonctions nécessitent un jour d’autres données (par exemple 
 ## 8. Contact
 
 Pour toute question sur la confidentialité :
+
+---
+
+# Deutsch Master Privacy Policy
+
+Last updated: 30 December 2026
+
+> النسخة الإنجليزية من السياسة نفسها. كل تعديل في العربية يُعدَّل هنا أيضاً، وفي الفرنسية.
+
+The Deutsch Master app (“the app”) respects your privacy. This page explains which data the app uses, where it is stored, and why.
+
+## 1. The account (optional)
+
+- The account is optional. All lessons and exams work without an account, and without us knowing who you are.
+- If you create an account, Google’s Firebase Authentication service stores your email address, an account ID, the dates of creation and last sign-in, and the IP address used to sign in, to prevent abuse. Your password is stored in encrypted form and we never see it.
+- If you sign in with a Google account, Firebase also receives your basic Google profile data (your name and the link to your photo). The app does not show or use them.
+- We use the account data to sign you in, confirm your email and recover your password; your saved progress so that you find it on your phones; and your points for the weekly leaderboard. We do not sell this data or use it for advertising. Google may process it on servers outside your country.
+- If you are signed in, a copy of your progress (the data listed in section 2, including the texts you write) is saved in your account in Google’s Cloud Firestore service, on servers in the European Union (Paris). Within the app, only the account owner can read it, except what appears on the leaderboard (next point).
+- **The weekly leaderboard:** once you confirm your email, your points for the week appear on the “Weekly leaderboard” under a number given by the app, such as “Student 4821”, not under a name. Everyone who uses the app can see the leaderboard, even without an account. Your email and your Google name never appear on it.
+- For the leaderboard we store your points for each day of the week and your account ID (a code that does not reveal your name). The leaderboard starts again every Monday, and last week’s points are deleted when you earn your first points of a new week.
+- You can stop appearing at any time on the leaderboard screen (“Show me on the leaderboard”): your points are then deleted from it. Deleting your account deletes them too.
+- **Battles (optional):** if you play a battle against another student, we store your account ID, your points, your number of correct answers and your time on the server. Your opponent sees you as a number, such as “Student 4821”, with your points. In a random battle, your points may be shown to other students as a recorded score. Nobody else can read your answers, and we keep only the answers of your last battle. Students cannot send each other messages. A battle is deleted when either player opens the battles screen more than 30 days after it was created, and deleting your account removes your ID from all battles.
+- You can delete your account at any time from “Profile” → “Account” → “Delete account”, or by writing to the contact address in the last section if you no longer have the app.
+- The app contains no advertising and no analytics or tracking tools.
+
+## 2. Your learning progress
+
+The app stores on your phone, in its private storage:
+
+- Your progress in lessons, tests and exams, and your results.
+- The words you review and their review dates.
+- The study plan you chose (goal, daily time, study days and time).
+- XP points, your streak, badges and the mistake notebook.
+- The texts you write in the writing exercises, and the explanation language you chose.
+- Your name if you typed one (optional, only used to greet you), your reminder, sound and animation settings, and your best challenge scores. These stay on your phone even if you are signed in.
+
+Without an account, we do not send this data to any server of ours, and deleting the app or clearing its data in the phone settings removes it from the phone. If Android backup is turned on, the system may keep a copy of the app’s data in your own Google account. That copy is yours, we cannot access it, and you can turn it off or delete it in your phone settings. If you are signed in, a copy is saved in your account (section 1) until you delete the account. Deleting the account deletes that copy, and the progress stays on your phone.
+
+## 3. The microphone (pronunciation and reading aloud)
+
+- The app asks for the microphone only when you practise pronunciation, read a text aloud, answer conversation questions out loud, or record your answer in the speaking section of the practice exams.
+- The sound is used to recognise spoken German and compare it with the expected text, or to write your answer on the screen in conversations (that answer is not saved). In the speaking section, your recording stays in the phone’s temporary memory so that you can listen to it, and it is erased when you leave the exam. The app does not keep any audio recording and does not send any to us.
+- Speech recognition is done by the service installed on your phone (on most Android phones, Google’s). Depending on your phone settings, this service may process the sound on its servers, under the privacy policy of its provider.
+- You can refuse or withdraw this permission at any time in the phone settings: the app keeps working, and the read-aloud step is skipped.
+
+## 4. Notifications (reminders)
+
+- The app asks for permission to send notifications to remind you of your study time, your daily review and your streak.
+- Reminders are scheduled on your phone itself, according to the days and time you choose. No server sends them.
+- You can turn notifications off at any time from “Profile” in the app or in the phone settings.
+
+## 5. Word pronunciation
+
+The app uses your phone’s text-to-speech engine to pronounce German words and texts. The spoken text is only the content of the lessons.
+
+## 6. Children
+
+The app is meant for people learning German aged 13 and over. Without an account it collects no personal data. Children under 13 must not create an account, and nobody appears on the leaderboard without an account.
+
+## 7. Changes to this policy
+
+If future features need other data (such as correction by artificial intelligence), this page will be updated before they are launched, and the change will be mentioned in the update notes.
+
+## 8. Contact
+
+For any question about privacy:
