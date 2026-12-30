@@ -24,6 +24,9 @@ class _FakeVideo implements IntroVideo {
   bool disposed = false;
 
   @override
+  Size size = const Size(720, 1280);
+
+  @override
   Widget build() => const SizedBox.expand(key: ValueKey('video'));
 
   @override
@@ -201,6 +204,50 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     expect(video.disposed, isTrue);
   });
+
+  for (final (name, screen, padding) in [
+    ('20:9', const Size(360, 820), const EdgeInsets.fromLTRB(0, 34, 0, 48)),
+    ('قصيرة', const Size(320, 568), const EdgeInsets.only(top: 24)),
+    ('تابلات', const Size(800, 1280), const EdgeInsets.only(top: 24)),
+    ('بالعرض', const Size(740, 360), const EdgeInsets.only(top: 24)),
+  ]) {
+    testWidgets('الفيديو كامل و«تخطَّ» ما يغطّيهش: $name', (tester) async {
+      for (final size in const [
+        Size(720, 1280),
+        Size(1080, 2400),
+        Size(1920, 1080),
+      ]) {
+        final video = _useVideo()..size = size;
+        await _start(tester);
+        tester.platformDispatcher.textScaleFactorTestValue = 1.5;
+        addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+        tester.view
+          ..physicalSize = screen * 3
+          ..padding = FakeViewPadding(
+            top: padding.top * 3,
+            bottom: padding.bottom * 3,
+          );
+        await tester.pump();
+        await tester.pump();
+        final shown = tester.getRect(find.byKey(const ValueKey('video')));
+        final area = padding.deflateRect(Offset.zero & screen);
+        expect(area.expandToInclude(shown), area, reason: '$size: مقصوص');
+        expect(shown.width / shown.height, closeTo(size.aspectRatio, 0.01));
+        expect(shown.overlaps(tester.getRect(skip)), isFalse, reason: '$size');
+        // كبير قدّ ما تسمح الشاشة: العرض ولا الارتفاع معبّي.
+        final top = tester.getRect(skip).bottom;
+        expect(
+          (shown.width - area.width).abs() < 1 ||
+              (shown.height - (area.bottom - top)).abs() < 1,
+          isTrue,
+          reason: '$size: $shown',
+        );
+        video.ended.complete();
+        await tester.pumpAndSettle();
+        await tester.pumpWidget(const SizedBox());
+      }
+    });
+  }
 
   testWidgets('فيديو يتعطّل: الرحلة كاملة بلاصتو، موش شاشة فارغة', (
     tester,

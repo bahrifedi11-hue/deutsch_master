@@ -36,7 +36,9 @@ abstract interface class IntroVideo {
     }
   }
 
-  /// يعبّي الشاشة الكل.
+  /// حجم الصورة: الشاشة تعرضها كاملة بلا قصّ.
+  Size get size;
+
   Widget build();
 
   /// يشغّلو من الأوّل، ويكمل كي يوفى. يرمي كان تعطّل: الرحلة تاخذ
@@ -63,14 +65,10 @@ class _AssetVideo implements IntroVideo {
   }
 
   @override
-  Widget build() => FittedBox(
-    fit: BoxFit.cover,
-    clipBehavior: Clip.hardEdge,
-    child: SizedBox.fromSize(
-      size: _controller.value.size,
-      child: VideoPlayer(_controller),
-    ),
-  );
+  Size get size => _controller.value.size;
+
+  @override
+  Widget build() => VideoPlayer(_controller);
 
   @override
   Future<void> play({required bool sound}) async {

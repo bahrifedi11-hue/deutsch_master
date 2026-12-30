@@ -228,7 +228,7 @@ class _SplashScreenState extends State<SplashScreen>
             child: switch (_video) {
               final video? => _SplashFrame(
                 onSkip: _skip,
-                children: [Positioned.fill(child: video.build())],
+                children: [Positioned.fill(child: _VideoView(video))],
               ),
               null => _view,
             },
@@ -379,6 +379,55 @@ class _SplashView extends StatelessWidget {
   ];
 }
 
+/// الفيديو كامل، بلا قصّ في حتى شاشة، والباقي أسود. سطر «تخطَّ» محجوز
+/// فوقو، باش الزرّ ما يغطّي حتى حاجة منو مهما كان حجمو.
+class _VideoView extends StatelessWidget {
+  const _VideoView(this.video);
+
+  final IntroVideo video;
+
+  @override
+  Widget build(BuildContext context) => SafeArea(
+    child: Column(
+      children: [
+        // نفس ارتفاع الزرّ (يكبر مع الخط)، بلا ما يبان.
+        ExcludeSemantics(
+          child: Visibility.maintain(
+            visible: false,
+            child: _SkipButton(onPressed: () {}),
+          ),
+        ),
+        Expanded(
+          child: Center(
+            child: FittedBox(
+              child: SizedBox.fromSize(size: video.size, child: video.build()),
+            ),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+class _SkipButton extends StatelessWidget {
+  const _SkipButton({super.key, required this.onPressed});
+
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.all(8),
+    child: TextButton(
+      style: TextButton.styleFrom(
+        foregroundColor: AppColors.onDark,
+        minimumSize: const Size(64, 48),
+      ),
+      onPressed: onPressed,
+      child: Text(context.l10n.introSkip),
+    ),
+  );
+}
+
 /// الخلفية السوداء وزرّ «تخطَّ»، مشتركين بين الرحلة والفيديو.
 class _SplashFrame extends StatelessWidget {
   const _SplashFrame({required this.children, required this.onSkip});
@@ -406,17 +455,9 @@ class _SplashFrame extends StatelessWidget {
               top: 0,
               end: 0,
               child: SafeArea(
-                child: Padding(
-                  padding: const EdgeInsets.all(8),
-                  child: TextButton(
-                    key: const ValueKey('intro-skip'),
-                    style: TextButton.styleFrom(
-                      foregroundColor: AppColors.onDark,
-                      minimumSize: const Size(64, 48),
-                    ),
-                    onPressed: onSkip,
-                    child: Text(context.l10n.introSkip),
-                  ),
+                child: _SkipButton(
+                  key: const ValueKey('intro-skip'),
+                  onPressed: onSkip,
                 ),
               ),
             ),
