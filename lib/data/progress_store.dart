@@ -11,6 +11,7 @@ import '../models/progress_merge.dart';
 import '../models/reading.dart';
 import '../models/reminder_plan.dart';
 import '../models/study_plan.dart';
+import 'memory_preferences.dart';
 
 /// يحفظ تقدّم الطالب على الهاتف: الدروس المكتملة، حالة اختبارات كل درس،
 /// نتائج الامتحانات ومحاولاتها، نصوص الكتابة، ومراجعة الكلمات.
@@ -59,6 +60,9 @@ class ProgressStore {
 
   static Future<ProgressStore> open() async =>
       ProgressStore._(await SharedPreferences.getInstance());
+
+  /// فارغ وفي الذاكرة برك: تجربة البداية (`OnboardingPreview`).
+  ProgressStore.memory() : _prefs = MemoryPreferences();
 
   /// يتنادى مع كل كتابة لتقدّم الطالب (المزامنة تستنّى بيه).
   void Function()? onSaved;

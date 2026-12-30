@@ -1846,6 +1846,22 @@ class AppLocalizationsEn extends AppLocalizations {
   String get devComplete => 'Complete';
 
   @override
+  String get devPreviewTitle => 'Try the start as a new student';
+
+  @override
+  String get devPreviewSubtitle =>
+      'All the first screens, from the beginning. Your progress and account don’t change.';
+
+  @override
+  String get devPreviewStart => 'Try';
+
+  @override
+  String get devPreviewNote => 'Preview: nothing is saved or sent';
+
+  @override
+  String get devPreviewExit => 'Exit';
+
+  @override
   String get devComebackTitle => 'Try the comeback test';
 
   @override

@@ -125,14 +125,12 @@ void main() {
             .widget<GermanText>(find.byKey(const ValueKey('review-word')))
             .text!;
         final word = a0Alphabet.words.firstWhere((w) => w.display == shown);
-        expect(find.byType(SvgPicture), findsNothing, reason: 'قبل القلب');
+        // بالمفتاح: خلفية الرحلة SVG زادة.
+        final image = find.byKey(ValueKey('word-image-${word.key}'));
+        expect(image, findsNothing, reason: 'قبل القلب');
         await tapVisible(tester, find.text('اقلب البطاقة'));
         final pictured = WordImage.isPicturable(word);
-        expect(
-          find.byType(SvgPicture),
-          pictured ? findsOneWidget : findsNothing,
-          reason: shown,
-        );
+        expect(image, pictured ? findsOneWidget : findsNothing, reason: shown);
         withImage |= pictured;
         withoutImage |= !pictured;
         await tapVisible(

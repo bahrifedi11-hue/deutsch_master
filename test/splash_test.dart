@@ -202,6 +202,41 @@ void main() {
     expect(video.disposed, isTrue);
   });
 
+  testWidgets('فيديو يتعطّل: الرحلة كاملة بلاصتو، موش شاشة فارغة', (
+    tester,
+  ) async {
+    final video = _useVideo();
+    await _start(tester);
+    video.ended.completeError(StateError('codec'));
+    await tester.pump();
+    await tester.pump();
+    expect(find.byKey(const ValueKey('video')), findsNothing);
+    expect(journey, findsOneWidget);
+    expect(video.disposed, isTrue);
+    expect((await _untilGone(tester)).inMilliseconds, greaterThan(4000));
+    expect(find.byType(AppNavBar), findsOneWidget);
+  });
+
+  testWidgets('«شاهد المقدّمة» بلا intro.mp4 وبحركة منقّصة: الأنيميشن الكامل', (
+    tester,
+  ) async {
+    tester.platformDispatcher.accessibilityFeaturesTestValue =
+        const FakeAccessibilityFeatures(disableAnimations: true);
+    addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
+    await _start(tester, saved: _seen);
+    await tester.pump(SplashScreen.reducedDuration);
+    await _openAbout(tester);
+    // القراءة الحقيقية من ملفات التطبيق، موش الوهمية.
+    if (!File(IntroVideo.asset).existsSync()) {
+      expect(await tester.runAsync(IntroVideo.load), isNull);
+    }
+    await tester.tap(find.byKey(const ValueKey('about-intro')));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(journey, findsOneWidget);
+    expect((await _untilGone(tester)).inMilliseconds, greaterThan(4000));
+  });
+
   testWidgets('الفيديو يتخطّى، والفتحة العادية ما تحمّلوش', (tester) async {
     _useVideo();
     await _start(tester);

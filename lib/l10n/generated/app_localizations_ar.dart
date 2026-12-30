@@ -1921,6 +1921,22 @@ class AppLocalizationsAr extends AppLocalizations {
   String get devComplete => 'إكمال';
 
   @override
+  String get devPreviewTitle => 'جرّب البداية كطالب جديد';
+
+  @override
+  String get devPreviewSubtitle =>
+      'كل شاشات البداية من أوّلها. لا يتغيّر تقدّمك ولا حسابك.';
+
+  @override
+  String get devPreviewStart => 'جرّب';
+
+  @override
+  String get devPreviewNote => 'تجربة: لا يُحفظ ولا يُرسل شيء';
+
+  @override
+  String get devPreviewExit => 'خروج';
+
+  @override
   String get devComebackTitle => 'تجربة اختبار العودة';
 
   @override

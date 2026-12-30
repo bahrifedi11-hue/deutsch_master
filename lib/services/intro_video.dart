@@ -27,6 +27,7 @@ abstract interface class IntroVideo {
         videoPlayerOptions: VideoPlayerOptions(mixWithOthers: true),
       );
       await controller.initialize().timeout(loadLimit);
+      if (controller.value.size.isEmpty) throw StateError('no picture');
       return _AssetVideo(controller);
     } catch (error) {
       debugPrint('Intro video: $error');
@@ -38,8 +39,8 @@ abstract interface class IntroVideo {
   /// يعبّي الشاشة الكل.
   Widget build();
 
-  /// يشغّلو من الأوّل، ويكمل كي يوفى (ولا يتعطّل). [sound] مطفي عند فتح
-  /// التطبيق.
+  /// يشغّلو من الأوّل، ويكمل كي يوفى. يرمي كان تعطّل: الرحلة تاخذ
+  /// بلاصتو. [sound] مطفي عند فتح التطبيق.
   Future<void> play({required bool sound});
 
   Future<void> dispose();
@@ -53,7 +54,10 @@ class _AssetVideo implements IntroVideo {
 
   void _watch() {
     final value = _controller.value;
-    if ((value.isCompleted || value.hasError) && !_ended.isCompleted) {
+    if (_ended.isCompleted) return;
+    if (value.hasError) {
+      _ended.completeError(StateError('${value.errorDescription}'));
+    } else if (value.isCompleted) {
       _ended.complete();
     }
   }

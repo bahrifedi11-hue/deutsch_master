@@ -1847,6 +1847,22 @@ class AppLocalizationsFr extends AppLocalizations {
   String get devComplete => 'Terminer';
 
   @override
+  String get devPreviewTitle => 'Essayer le début comme nouvel élève';
+
+  @override
+  String get devPreviewSubtitle =>
+      'Tous les écrans de départ. Ta progression et ton compte ne changent pas.';
+
+  @override
+  String get devPreviewStart => 'Essayer';
+
+  @override
+  String get devPreviewNote => 'Essai : rien n’est enregistré ni envoyé';
+
+  @override
+  String get devPreviewExit => 'Quitter';
+
+  @override
   String get devComebackTitle => 'Essayer le test de retour';
 
   @override

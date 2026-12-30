@@ -30,6 +30,7 @@ import '../conversation/conversation_list_screen.dart';
 import '../exams/exam_screen.dart';
 import '../lesson/lesson_screen.dart';
 import '../listening/listening_list_screen.dart';
+import '../onboarding/onboarding_preview.dart';
 import '../reading/reading_list_screen.dart';
 import '../subscription/plus_gate.dart';
 import '../vocabulary/vocabulary_screen.dart';
@@ -103,6 +104,20 @@ class _DeveloperCard extends StatelessWidget {
             ),
             onPressed: done ? null : () => progress.completeAllLessons(code),
             child: Text(context.l10n.devComplete),
+          ),
+        ),
+        DevToolRow(
+          icon: Icons.person_add_alt_outlined,
+          title: context.l10n.devPreviewTitle,
+          subtitle: context.l10n.devPreviewSubtitle,
+          trailing: FilledButton(
+            key: const ValueKey('debug-onboarding'),
+            style: FilledButton.styleFrom(
+              backgroundColor: AppColors.gold,
+              foregroundColor: AppColors.black,
+            ),
+            onPressed: () => OnboardingPreview.open(context),
+            child: Text(context.l10n.devPreviewStart),
           ),
         ),
       ],

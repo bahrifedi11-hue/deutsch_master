@@ -95,6 +95,8 @@ class _SplashScreenState extends State<SplashScreen>
   late final _intro = AnimationController(
     vsync: this,
     duration: _mode.duration - AppMotion.normal,
+    // «شاهد المقدّمة» في هاتف منقّص الحركة: بلا هذا Flutter يعدّيها في لمحة.
+    animationBehavior: AnimationBehavior.preserve,
   );
   final _skipped = Completer<void>();
   IntroVideo? _video;
@@ -128,10 +130,22 @@ class _SplashScreenState extends State<SplashScreen>
     if (!mounted) return;
     if (_video case final video?) {
       setState(() {});
-      await Future.any([
-        video.play(sound: widget.child == null).catchError((_) {}),
-        _skipped.future,
-      ]);
+      try {
+        await Future.any([
+          video.play(sound: widget.child == null),
+          _skipped.future,
+        ]);
+      } on Object catch (error) {
+        // الفيديو تعطّل: الرحلة بلاصتو، موش شاشة فارغة.
+        debugPrint('Intro video: $error');
+        if (!mounted) return;
+        setState(() => _video = null);
+        unawaited(video.dispose());
+      }
+    }
+    if (!mounted) return;
+    if (_video != null || _skipped.isCompleted) {
+      // توفى ولا تخطّاه.
     } else if (reduced) {
       _intro.value = 1;
       await Future.any([

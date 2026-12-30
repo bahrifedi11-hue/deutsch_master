@@ -21,6 +21,8 @@ class DeutschMasterApp extends StatelessWidget {
     this.account,
     this.subscription,
     this.showSplash = false,
+    this.navigatorKey,
+    this.onSetupDone,
   });
 
   final ProgressController progress;
@@ -33,6 +35,11 @@ class DeutschMasterApp extends StatelessWidget {
 
   /// شاشة البداية المتحرّكة ( برك؛ التستات تبدا من التطبيق).
   final bool showSplash;
+
+  final GlobalKey<NavigatorState>? navigatorKey;
+
+  /// تجربة البداية (`OnboardingPreview`): كي توفى، هذا بلاصة التبويبات.
+  final VoidCallback? onSetupDone;
 
   @override
   Widget build(BuildContext context) {
@@ -47,6 +54,7 @@ class DeutschMasterApp extends StatelessWidget {
             listenable: progress,
             builder: (context, _) => MaterialApp(
               title: 'Deutsch Master',
+              navigatorKey: navigatorKey,
               debugShowCheckedModeBanner: false,
               theme: AppTheme.light,
               // لغة الشرح المختارة؛ الاتجاه (RTL/LTR) يجي منها وحدو.
@@ -61,9 +69,12 @@ class DeutschMasterApp extends StatelessWidget {
                           ? SplashMode.short
                           : SplashMode.full,
                       onFinished: progress.markIntroSeen,
-                      child: _Home(progress: progress),
+                      child: _Home(
+                        progress: progress,
+                        onSetupDone: onSetupDone,
+                      ),
                     )
-                  : _Home(progress: progress),
+                  : _Home(progress: progress, onSetupDone: onSetupDone),
             ),
           ),
         ),
@@ -75,9 +86,10 @@ class DeutschMasterApp extends StatelessWidget {
 /// البداية (Onboarding) لطالب جديد، ومن بعد اختبار تحديد المستوى (إجباري)،
 /// ومن بعد التبويبات. بعد غياب: امتحان الرجوع قبل التبويبات.
 class _Home extends StatefulWidget {
-  const _Home({required this.progress});
+  const _Home({required this.progress, this.onSetupDone});
 
   final ProgressController progress;
+  final VoidCallback? onSetupDone;
 
   @override
   State<_Home> createState() => _HomeState();
@@ -124,6 +136,10 @@ class _HomeState extends State<_Home> with WidgetsBindingObserver {
           onDone: () => setState(() => _inPlacement = false),
         ),
       );
+    }
+    if (widget.onSetupDone case final done?) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => done());
+      return const Scaffold();
     }
     final days = _comebackDays ?? progress.comebackDays;
     // مستوى يحتاج اشتراك مسكّر: ما نسألوش من دروسو.

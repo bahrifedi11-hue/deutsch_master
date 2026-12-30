@@ -2485,6 +2485,36 @@ abstract class AppLocalizations {
   /// **'إكمال'**
   String get devComplete;
 
+  /// No description provided for @devPreviewTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'جرّب البداية كطالب جديد'**
+  String get devPreviewTitle;
+
+  /// No description provided for @devPreviewSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل شاشات البداية من أوّلها. لا يتغيّر تقدّمك ولا حسابك.'**
+  String get devPreviewSubtitle;
+
+  /// No description provided for @devPreviewStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'جرّب'**
+  String get devPreviewStart;
+
+  /// No description provided for @devPreviewNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'تجربة: لا يُحفظ ولا يُرسل شيء'**
+  String get devPreviewNote;
+
+  /// No description provided for @devPreviewExit.
+  ///
+  /// In ar, this message translates to:
+  /// **'خروج'**
+  String get devPreviewExit;
+
   /// No description provided for @devComebackTitle.
   ///
   /// In ar, this message translates to:
