@@ -42,13 +42,13 @@
 
 ## 3. مشروع Firebase للإنتاج (قبل النسخة الأولى)
 
-`deutsch-master-dev` يبقى للتجربة، ولا يدخله طلبة حقيقيون.
+الخطوات بالتفصيل في `production_setup.md` (الجزء الأوّل). `deutsch-master-dev` يبقى للتجربة، ولا يدخله طلبة حقيقيون.
 
 | ✓ | الخطوة | من |
 |---|---|---|
 | [ ] | إكمال تجربة المزامنة والترتيب والمعارك بهاتف ثانٍ وحساب ثانٍ (`progress.md`) | أنت |
 | [ ] | مشروع جديد، وFirestore في **`europe-west9`** (المنطقة لا تتغيّر بعد الإنشاء) | أنت |
-| [ ] | Authentication: البريد وGoogle، واسم التطبيق في رسائل التأكيد، وقالب الرسائل بالعربية | أنت |
+| [ ] | Authentication: البريد وGoogle، واسم التطبيق في رسائل التأكيد. نصّ الرسائل لا يُغيَّر: التطبيق يطلبها بلغة الطالب | أنت |
 | [ ] | تسجيل تطبيق Android، وبصمات SHA-1 وSHA-256 لمفتاح الرفع **ومفتاح Play App Signing** (Play Console ← App integrity). بلا الثانية لا يعمل الدخول بـ Google في نسخة المتجر | أنت |
 | [ ] | إضافة المشروع في `FirebaseConfig.current` لنسخة release، بلا `google-services.json` | Claude |
 | [ ] | تستات القواعد في المحاكي (`test_rules/`) | Claude |
@@ -71,7 +71,7 @@
 
 ## 5. الاشتراك (تحديث وسط التجربة)
 
-مطفي (`AppFeatures.subscription = false`)، ولا متجر مربوط: `NoSubscriptions`.
+مطفي (`AppFeatures.subscription = false`)، ولا متجر مربوط: `NoSubscriptions`. حساب التاجر من تونس والوثائق: `production_setup.md` (الجزء الثاني).
 
 | ✓ | الخطوة | من |
 |---|---|---|

@@ -303,7 +303,7 @@ lib/
 
 ## النشر على Google Play
 
-- الخطوات الكل بالترتيب، وشكون يعمل كل وحدة: `docs/release_checklist.md`.
+- الخطوات الكل بالترتيب، وشكون يعمل كل وحدة: `docs/release_checklist.md`. تفصيل مشروع Firebase للإنتاج وحساب التاجر: `docs/production_setup.md`.
 - `flutter build appbundle --release` يعطي `build/app/outputs/bundle/release/app-release.aab`.
 - التوقيع: `android/key.properties` (كلمة السر، الاسم المستعار `upload`، مسار الـ keystore) و`android/upload-keystore.jks`. الزوز **ما يدخلوش لـ git** (`.gitignore`)، وكلمة السر ما تتكتبش في حتى ملف آخر. بلا `key.properties` نسخة release تتوقّع بمفتاح debug (ما تنفعش للمتجر).
 - `targetSdk = 36` (شرط Google Play من 31 أوت 2026)، `compileSdk = 37`. رقم النسخة من `version:` في `pubspec.yaml` (`1.0.0+1`): الرقم بعد `+` لازم يكبر في كل رفع، و`appRelease` يتبدّل مع الرقمين الأوائل.
