@@ -1,7 +1,11 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
+import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/brand.dart';
+import '../../widgets/skill_page.dart';
 import '../splash/splash_screen.dart';
 
 /// اسم التطبيق كيف يتعرض (بمسافة، كيف على الهاتف).
@@ -15,21 +19,15 @@ class AboutTile extends StatelessWidget {
   Widget build(BuildContext context) {
     return AppCard(
       key: const ValueKey('about-tile'),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          CardTitle(icon: Icons.info_outline, title: context.l10n.aboutTitle),
-          const SizedBox(height: 8),
-          Align(
-            alignment: AlignmentDirectional.centerStart,
-            child: OutlinedButton.icon(
-              key: const ValueKey('about-open'),
-              onPressed: () => AboutScreen.open(context),
-              icon: const Icon(Icons.chevron_left),
-              label: Text(context.l10n.aboutOpen),
-            ),
-          ),
-        ],
+      onTap: () => AboutScreen.open(context),
+      child: CardTitle(
+        icon: Icons.info_outline,
+        title: context.l10n.aboutTitle,
+        trailing: Icon(
+          Icons.chevron_right,
+          key: const ValueKey('about-open'),
+          semanticLabel: context.l10n.aboutOpen,
+        ),
       ),
     );
   }
@@ -47,28 +45,29 @@ class AboutScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: Text(context.l10n.aboutTitle)),
+      appBar: SkillAppBar(title: Text(context.l10n.aboutTitle)),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: EdgeInsets.only(
+          bottom: 24 + MediaQuery.paddingOf(context).bottom,
+        ),
         children: [
-          AppCard(
+          BrandPanel(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 48),
             child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(
-                  _appName,
-                  textDirection: TextDirection.ltr,
-                  textAlign: TextAlign.center,
-                  style: textTheme.titleLarge,
-                ),
-                const SizedBox(height: 6),
+                const BrandMark(width: 120),
+                const SizedBox(height: 12),
+                const BrandLogo.name(size: 26),
+                const SizedBox(height: 8),
                 Text(
                   context.l10n.aboutDescription,
                   textAlign: TextAlign.center,
-                  style: textTheme.bodyMedium,
+                  style: textTheme.bodyMedium?.copyWith(
+                    color: AppColors.onDarkMuted,
+                  ),
                 ),
-                const SizedBox(height: 14),
-                OutlinedButton.icon(
+                const SizedBox(height: 16),
+                FilledButton.icon(
                   key: const ValueKey('about-intro'),
                   onPressed: () => SplashScreen.openReplay(context),
                   icon: const Icon(Icons.play_circle_outline),
@@ -77,35 +76,40 @@ class AboutScreen extends StatelessWidget {
               ],
             ),
           ),
-          const SizedBox(height: 12),
-          AppCard(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                CardTitle(
-                  icon: Icons.image_outlined,
-                  title: context.l10n.aboutImagesTitle,
-                ),
-                const SizedBox(height: 8),
-                Text(
-                  context.l10n.aboutFluentEmojiCredit,
-                  key: const ValueKey('about-fluent-credit'),
-                  style: textTheme.bodyMedium,
-                ),
-                const SizedBox(height: 8),
-                Align(
-                  alignment: AlignmentDirectional.centerStart,
-                  child: OutlinedButton.icon(
-                    key: const ValueKey('about-licenses'),
-                    onPressed: () => showLicensePage(
-                      context: context,
-                      applicationName: _appName,
-                    ),
-                    icon: const Icon(Icons.description_outlined),
-                    label: Text(context.l10n.aboutLicenses),
+          const SizedBox(height: 16),
+          Padding(
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppSpacing.pageHorizontal,
+            ),
+            child: AppCard(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  CardTitle(
+                    icon: Icons.image_outlined,
+                    title: context.l10n.aboutImagesTitle,
                   ),
-                ),
-              ],
+                  const SizedBox(height: 8),
+                  Text(
+                    context.l10n.aboutFluentEmojiCredit,
+                    key: const ValueKey('about-fluent-credit'),
+                    style: textTheme.bodyMedium,
+                  ),
+                  const SizedBox(height: 8),
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: OutlinedButton.icon(
+                      key: const ValueKey('about-licenses'),
+                      onPressed: () => showLicensePage(
+                        context: context,
+                        applicationName: _appName,
+                      ),
+                      icon: const Icon(Icons.description_outlined),
+                      label: Text(context.l10n.aboutLicenses),
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
         ],

@@ -15,27 +15,16 @@ class LanguageTile extends StatelessWidget {
     final language = ProgressScope.of(context).language;
     return AppCard(
       key: const ValueKey('language-tile'),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          CardTitle(icon: Icons.translate, title: l10n.languageTitle),
-          const SizedBox(height: 10),
-          Text(
-            language.nativeName,
-            textDirection: language.direction,
-            style: Theme.of(context).textTheme.bodyLarge,
-          ),
-          const SizedBox(height: 8),
-          Align(
-            alignment: AlignmentDirectional.centerStart,
-            child: OutlinedButton.icon(
-              key: const ValueKey('language-change'),
-              onPressed: () => _pick(context),
-              icon: const Icon(Icons.edit_outlined),
-              label: Text(l10n.languageChange),
-            ),
-          ),
-        ],
+      onTap: () => _pick(context),
+      child: CardTitle(
+        icon: Icons.translate,
+        title: l10n.languageTitle,
+        subtitle: language.nativeName,
+        trailing: Icon(
+          Icons.edit_outlined,
+          key: const ValueKey('language-change'),
+          semanticLabel: l10n.languageChange,
+        ),
       ),
     );
   }

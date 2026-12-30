@@ -61,6 +61,18 @@ class DeutschMasterApp extends StatelessWidget {
               locale: progress.language.locale,
               supportedLocales: AppLocalizations.supportedLocales,
               localizationsDelegates: appLocalizationsDelegates,
+              // الحركات مطفية من «حسابي»: كيف «تقليل الحركة» في الهاتف
+              // (`AppMotion.of`).
+              builder: (context, child) {
+                final media = MediaQuery.of(context);
+                return MediaQuery(
+                  data: media.copyWith(
+                    disableAnimations:
+                        media.disableAnimations || !progress.motionEnabled,
+                  ),
+                  child: child!,
+                );
+              },
               home: showSplash
                   ? SplashScreen(
                       mode: !progress.introEnabled

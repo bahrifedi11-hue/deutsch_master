@@ -49,6 +49,7 @@ class ProgressStore {
   static const _introReleaseKey = 'intro.release';
   static const _examFormatKey = 'exams.format';
   static const _soundsKey = 'settings.sounds';
+  static const _motionKey = 'settings.motion';
   static const _comebackKey = 'progress.comeback';
   static const _accountOfferKey = 'account.offer_dismissed';
   static const _reminderSettingsKey = 'reminders.settings';
@@ -380,6 +381,11 @@ class ProgressStore {
   bool loadSoundsEnabled() => _prefs.getBool(_soundsKey) ?? false;
 
   Future<void> saveSoundsEnabled(bool on) => _prefs.setBool(_soundsKey, on);
+
+  /// حركات التطبيق: مشعولة من الأصل.
+  bool loadMotionEnabled() => _prefs.getBool(_motionKey) ?? true;
+
+  Future<void> saveMotionEnabled(bool on) => _prefs.setBool(_motionKey, on);
 
   // ── لغة الشرح ─────────────────────────────────────────────────────────
 

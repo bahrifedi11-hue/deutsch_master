@@ -226,6 +226,24 @@ void main() {
     expect(played, hasLength(1));
   });
 
+  testWidgets('«حسابي»: الحركات تتطفى في التطبيق الكل', (tester) async {
+    final c = await pumpApp(tester);
+    bool still() => MediaQuery.disableAnimationsOf(
+      tester.element(find.byType(Scaffold).last),
+    );
+    expect(c.motionEnabled, isTrue);
+    expect(still(), isFalse);
+    await tester.tap(find.text(arL10n.navProfile));
+    await tester.pumpAndSettle();
+    await scrollTo(tester, _key('motion-switch'));
+    await tapVisible(tester, _key('motion-switch'));
+    expect(c.motionEnabled, isFalse);
+    expect(still(), isTrue);
+    // المفتاح قعد في بلاصتو: الصفحة ما رجعتش لفوق.
+    await tapVisible(tester, _key('motion-switch'));
+    expect(still(), isFalse);
+  });
+
   test('النصوص بالثلاث لغات', () {
     final all = [
       for (final language in AppLanguage.values)
@@ -233,6 +251,8 @@ void main() {
     ];
     for (final read in <String Function(AppLocalizations)>[
       (l) => l.soundTitle,
+      (l) => l.motionSubtitle,
+      (l) => l.settingsTitle,
       (l) => l.soundSubtitle,
       (l) => l.leaderboardClimbed(3),
       (l) => l.battleLostCheer,

@@ -1646,6 +1646,16 @@ class ProgressController extends ChangeNotifier {
     await saved;
   }
 
+  /// حركات التطبيق؛ تتطفى من «حسابي»، على الهاتف هذا برك. إعداد الهاتف
+  /// («تقليل الحركة») يقعد يخدم وحدو.
+  bool get motionEnabled => _store.loadMotionEnabled();
+
+  Future<void> setMotionEnabled(bool on) async {
+    final saved = _store.saveMotionEnabled(on);
+    notifyListeners();
+    await saved;
+  }
+
   // ── لغة الشرح ─────────────────────────────────────────────────────────
 
   /// لغة الشرح (الواجهة). الطالب اللي ما اختارش بعد (ولا الطالب القديم)

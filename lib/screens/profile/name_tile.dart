@@ -1,7 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
+import '../../models/journey.dart';
 import '../../state/progress_controller.dart';
+import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 
 /// خانة الاسم (في البداية وفي «حسابي»): اختيارية، وتقول اللي الاسم يقعد على
@@ -40,22 +42,67 @@ class StudentNameField extends StatelessWidget {
   }
 }
 
-/// في «حسابي»: الاسم المستعمل في التحيّة، وتعديلو.
+/// فوق «حسابي»: بطاقة الطالب السوداء: الاسم (وتعديلو بضغطة)، المستوى،
+/// والمرحلة في الرحلة.
 class NameTile extends StatelessWidget {
   const NameTile({super.key});
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final name = ProgressScope.of(context).studentName;
+    final textTheme = Theme.of(context).textTheme;
+    final progress = ProgressScope.of(context);
+    final name = progress.studentName;
+    final level = progress.currentLevel.code;
+    final muted = textTheme.bodySmall?.copyWith(color: AppColors.onDarkMuted);
     return AppCard(
       key: const ValueKey('name-tile'),
+      tone: CardTone.dark,
       onTap: () => _edit(context),
-      child: CardTitle(
-        icon: Icons.badge_outlined,
-        title: l10n.nameTitle,
-        subtitle: name ?? l10n.nameEmpty,
-        trailing: Icon(Icons.edit_outlined, semanticLabel: l10n.nameEdit),
+      child: Row(
+        children: [
+          Container(
+            width: 60,
+            height: 60,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: AppColors.blackRaised,
+              shape: BoxShape.circle,
+              border: Border.all(color: AppColors.gold, width: 2),
+            ),
+            child: const Icon(Icons.person, color: AppColors.white, size: 32),
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(l10n.nameTitle, style: muted),
+                Text(
+                  name ?? l10n.nameEmpty,
+                  style: textTheme.titleLarge?.copyWith(
+                    color: AppColors.onDark,
+                  ),
+                ),
+                const SizedBox(height: 6),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 4,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  children: [
+                    LevelCodeBadge(code: level, onDark: true),
+                    Text(
+                      l10n.journeyStage(JourneyStage.of(level)),
+                      style: muted,
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(width: 8),
+          Icon(Icons.edit_outlined, semanticLabel: l10n.nameEdit),
+        ],
       ),
     );
   }
