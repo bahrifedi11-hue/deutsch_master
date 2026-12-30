@@ -114,14 +114,23 @@ class _Stat extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    // شاشة صغيرة ولا خط كبير: الأيقونة فوق، باش الكلمات ما تتقسمش.
+    final narrow =
+        MediaQuery.sizeOf(context).width <
+        MediaQuery.textScalerOf(context).scale(330);
     return AppCard(
       tone: dark ? CardTone.dark : CardTone.white,
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
-      child: Row(
+      child: Flex(
+        direction: narrow ? Axis.vertical : Axis.horizontal,
+        crossAxisAlignment: narrow
+            ? CrossAxisAlignment.start
+            : CrossAxisAlignment.center,
         children: [
           icon,
           const SizedBox(width: 10),
-          Expanded(
+          Flexible(
+            fit: narrow ? FlexFit.loose : FlexFit.tight,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisAlignment: MainAxisAlignment.center,

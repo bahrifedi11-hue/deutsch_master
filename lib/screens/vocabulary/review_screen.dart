@@ -14,6 +14,7 @@ import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/word_image.dart';
 import '../subscription/plus_gate.dart';
+import '../../widgets/whole_words.dart';
 
 /// المراجعة اليومية بالبطاقات: الكلمة بالألماني، ومن بعد قلب البطاقة
 /// (المعنى، الجمع، المثال)، والطالب يقول تذكّرها ولا لا.
@@ -115,7 +116,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                       foregroundColor: AppColors.black,
                     ),
                     icon: const Icon(Icons.check),
-                    label: Text(context.l10n.remembered),
+                    label: WholeWords(child: Text(context.l10n.remembered)),
                   ),
                 ),
               ],

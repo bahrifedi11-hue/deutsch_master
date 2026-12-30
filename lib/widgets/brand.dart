@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
 import '../theme/app_tokens.dart';
+import 'page_width.dart';
 
 /// صور اللوغو، تتولّد من الملف الرسمي في `assets/Branding/`
 /// (`tool/brand_assets_test.dart`).
@@ -250,7 +251,9 @@ class BrandPanel extends StatelessWidget {
               child: const FlagWave(),
             ),
             Padding(
-              padding: padding,
+              padding: padding.add(
+                EdgeInsets.symmetric(horizontal: PageWidth.side(context)),
+              ),
               child: DefaultTextStyle.merge(
                 style: const TextStyle(color: AppColors.onDark),
                 child: SizedBox(width: double.infinity, child: child),

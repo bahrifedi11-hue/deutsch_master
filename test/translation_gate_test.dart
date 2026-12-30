@@ -53,7 +53,7 @@ void main() {
       find.descendant(of: greetingsTile, matching: find.text(fr.inTranslation)),
       findsOneWidget,
     );
-    await tester.tap(greetingsTile);
+    await tapVisible(tester, greetingsTile);
     await tester.pumpAndSettle();
     expect(find.byType(LessonScreen), findsNothing);
     expect(find.text(fr.contentNotTranslated), findsOneWidget);

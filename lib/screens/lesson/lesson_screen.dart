@@ -19,6 +19,7 @@ import '../subscription/plus_gate.dart';
 import '../vocabulary/word_match_screen.dart';
 import 'quiz_screen.dart';
 import 'study_screen.dart';
+import '../../widgets/page_width.dart';
 
 /// صفحة الدرس: مراحلو بالترتيب وحالة كل وحدة.
 ///
@@ -96,10 +97,7 @@ class LessonScreen extends StatelessWidget {
                   ],
                 ),
               ),
-              Padding(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: AppSpacing.pageHorizontal,
-                ),
+              ContentWidth.page(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [

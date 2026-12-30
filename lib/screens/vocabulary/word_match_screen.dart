@@ -20,6 +20,7 @@ import '../../widgets/reward_motion.dart';
 import '../../widgets/skill_page.dart';
 import '../../widgets/step_layout.dart';
 import '../subscription/plus_gate.dart';
+import '../../widgets/whole_words.dart';
 
 /// «اربط الكلمات»: تمرين إضافي على كلمات الدرس، 5 كلمات في كل جولة. الكلمة
 /// الألمانية ومعناها: ضغطة على كل وحدة. **بلا نتيجة**: لا نسبة ولا
@@ -351,7 +352,13 @@ class _MatchCard extends StatelessWidget {
                             style: style,
                             textAlign: TextAlign.center,
                           )
-                        : Text(text, style: style, textAlign: TextAlign.center),
+                        : WholeWords(
+                            child: Text(
+                              text,
+                              style: style,
+                              textAlign: TextAlign.center,
+                            ),
+                          ),
                   ),
                   if (icon != null) ...[
                     const SizedBox(width: 6),

@@ -5,7 +5,6 @@ import '../../models/motivation.dart';
 import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
-import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/skill_page.dart';
@@ -13,6 +12,7 @@ import '../../widgets/step_layout.dart';
 import '../lesson/exercise_view.dart';
 import '../subscription/plus_gate.dart';
 import '../../models/journey.dart';
+import '../../widgets/page_width.dart';
 
 /// دفتر الأخطاء: الأسئلة اللي غلط فيها، حسب الدرس. السؤال يخرج بعد جوابين
 /// صحيحين في يومين مختلفين.
@@ -35,25 +35,27 @@ class MistakesScreen extends StatelessWidget {
     return Scaffold(
       appBar: SkillAppBar(title: Text(context.l10n.mistakesTitle)),
       body: mistakes.isEmpty && closed.isEmpty
-          ? Center(
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.all(32),
-                child: Column(
-                  children: [
-                    const IconBubble(
-                      icon: Icons.done_all,
-                      background: AppColors.correctSoft,
-                      foreground: AppColors.correct,
-                      size: 80,
-                    ),
-                    const SizedBox(height: 16),
-                    Text(
-                      context.l10n.mistakesEmpty,
-                      key: const ValueKey('mistakes-empty'),
-                      textAlign: TextAlign.center,
-                      style: textTheme.bodyLarge,
-                    ),
-                  ],
+          ? PageBody(
+              child: Center(
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.all(32),
+                  child: Column(
+                    children: [
+                      const IconBubble(
+                        icon: Icons.done_all,
+                        background: AppColors.correctSoft,
+                        foreground: AppColors.correct,
+                        size: 80,
+                      ),
+                      const SizedBox(height: 16),
+                      Text(
+                        context.l10n.mistakesEmpty,
+                        key: const ValueKey('mistakes-empty'),
+                        textAlign: TextAlign.center,
+                        style: textTheme.bodyLarge,
+                      ),
+                    ],
+                  ),
                 ),
               ),
             )
@@ -139,12 +141,7 @@ class MistakesScreen extends StatelessWidget {
                     ),
                   ],
                 ])
-                  Padding(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: AppSpacing.pageHorizontal,
-                    ),
-                    child: child,
-                  ),
+                  ContentWidth.page(child: child),
               ],
             ),
     );

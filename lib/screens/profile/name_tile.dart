@@ -32,7 +32,8 @@ class StudentNameField extends StatelessWidget {
       textInputAction: TextInputAction.done,
       onSubmitted: (_) => onSubmitted?.call(),
       decoration: InputDecoration(
-        labelText: l10n.nameLabel,
+        // عنوان طويل على شاشة صغيرة يصغر، ما يتقصّش بـ«…».
+        label: FittedBox(fit: BoxFit.scaleDown, child: Text(l10n.nameLabel)),
         helperText: l10n.nameNote,
         helperMaxLines: 3,
         counterText: '',

@@ -22,6 +22,7 @@ import '../../widgets/step_layout.dart';
 import '../challenge/challenge_play.dart';
 import '../subscription/plus_gate.dart';
 import 'battles_screen.dart';
+import '../../widgets/page_width.dart';
 
 typedef BattleStatus = ({
   String text,
@@ -534,32 +535,34 @@ class _Sending extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    return Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.all(24),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            if (error case final error? when !busy) ...[
-              ResultBanner(
-                good: false,
-                text: error,
-                textKey: const ValueKey('battle-send-error'),
-              ),
-              const SizedBox(height: 16),
-              StepButton(
-                key: const ValueKey('battle-send-again'),
-                label: l10n.tryAgain,
-                icon: Icons.refresh,
-                onPressed: onRetry,
-              ),
-            ] else ...[
-              const Center(child: CircularProgressIndicator()),
-              const SizedBox(height: 16),
-              Text(l10n.battleSending, textAlign: TextAlign.center),
+    return PageBody(
+      child: Center(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(24),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (error case final error? when !busy) ...[
+                ResultBanner(
+                  good: false,
+                  text: error,
+                  textKey: const ValueKey('battle-send-error'),
+                ),
+                const SizedBox(height: 16),
+                StepButton(
+                  key: const ValueKey('battle-send-again'),
+                  label: l10n.tryAgain,
+                  icon: Icons.refresh,
+                  onPressed: onRetry,
+                ),
+              ] else ...[
+                const Center(child: CircularProgressIndicator()),
+                const SizedBox(height: 16),
+                Text(l10n.battleSending, textAlign: TextAlign.center),
+              ],
             ],
-          ],
+          ),
         ),
       ),
     );
@@ -597,7 +600,7 @@ class _Result extends StatelessWidget {
     final won = opponents.any(
       (o) => battle.outcome(uid, o, now) == BattleOutcome.won,
     );
-    final result = SafeArea(
+    final result = PageBody(
       child: ListView(
         key: const ValueKey('battle-result'),
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),

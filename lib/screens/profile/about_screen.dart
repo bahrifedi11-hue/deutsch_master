@@ -2,11 +2,11 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../theme/app_colors.dart';
-import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/skill_page.dart';
 import '../splash/splash_screen.dart';
+import '../../widgets/page_width.dart';
 
 /// اسم التطبيق كيف يتعرض (بمسافة، كيف على الهاتف).
 const _appName = 'Deutsch Master';
@@ -77,10 +77,7 @@ class AboutScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 16),
-          Padding(
-            padding: const EdgeInsets.symmetric(
-              horizontal: AppSpacing.pageHorizontal,
-            ),
+          ContentWidth.page(
             child: AppCard(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,

@@ -13,6 +13,7 @@ import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/journey_art.dart';
 import '../../widgets/skill_page.dart';
+import '../../widgets/page_width.dart';
 
 /// في «حسابي»: الاشتراك. مطفي (`AppFeatures.subscription`) = ما يظهر شي.
 class SubscriptionTile extends StatelessWidget {
@@ -112,7 +113,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
     final controller = SubscriptionScope.maybeOf(context);
     return Scaffold(
       appBar: SkillAppBar(title: Text(l10n.plusName)),
-      body: SafeArea(
+      body: PageBody(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
           children: [

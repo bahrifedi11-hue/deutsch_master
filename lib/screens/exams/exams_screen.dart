@@ -12,6 +12,7 @@ import '../../widgets/dev_tools_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/tab_page.dart';
 import 'exam_screen.dart';
+import '../../widgets/whole_words.dart';
 
 /// تبويب «امتحانات»: الطالب يختار الامتحان اللي يستعدّ ليه (الاختيار
 /// يتحفظ)، ومن بعد المستويات اللي عندها امتحانات تدريبية جاهزة برك.
@@ -141,10 +142,12 @@ class _ExamLevelCard extends StatelessWidget {
               ),
               const SizedBox(width: 10),
               Expanded(
-                child: Text(
-                  title ?? '',
-                  style: textTheme.titleMedium?.copyWith(
-                    color: unlocked ? null : AppColors.locked,
+                child: WholeWords(
+                  child: Text(
+                    title ?? '',
+                    style: textTheme.titleMedium?.copyWith(
+                      color: unlocked ? null : AppColors.locked,
+                    ),
                   ),
                 ),
               ),

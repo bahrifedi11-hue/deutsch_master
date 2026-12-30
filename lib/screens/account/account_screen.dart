@@ -11,6 +11,7 @@ import '../../widgets/app_card.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/step_layout.dart';
 import 'sync_card.dart';
+import '../../widgets/page_width.dart';
 
 /// الحساب الاختياري: الدخول والتسجيل كان الطالب برّا، وإدارة الحساب
 /// (تأكيد البريد، الخروج، الحذف) كان داخل.
@@ -171,7 +172,7 @@ class _AccountScreenState extends State<AccountScreen> {
             : null);
     return Scaffold(
       appBar: AppBar(title: Text(context.l10n.accountTitle)),
-      body: SafeArea(
+      body: PageBody(
         child: Column(
           children: [
             Expanded(

@@ -62,7 +62,7 @@ Future<void> answerChallenge(
   final answer = challengeAnswer(c, currentChallengeKey(tester));
   await tester.pump(after);
   final option = correctly
-      ? byKey('option:$answer')
+      ? byKey('option:$answer', skip: false)
       : find
             .byWidgetPredicate(
               (w) => switch (w.key) {
@@ -70,9 +70,12 @@ Future<void> answerChallenge(
                   value.startsWith('option:') && value != 'option:$answer',
                 _ => false,
               },
+              // شاشة قصيرة: الخيار مبني تحت، وما يبانش بعد.
+              skipOffstage: false,
             )
             .first;
   await tester.ensureVisible(option);
+  await tester.pump();
   await tester.tap(option);
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 300));

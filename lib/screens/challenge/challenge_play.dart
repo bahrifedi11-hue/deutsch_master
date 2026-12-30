@@ -10,6 +10,7 @@ import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
+import '../../widgets/page_width.dart';
 
 /// سؤال فات: الخيار اللي اختارو، ولا null كي الوقت وفى.
 typedef ChallengeAnswer = ({ChallengeQuestion question, String? choice});
@@ -121,7 +122,7 @@ class ChallengePlayState extends State<ChallengePlay>
     // بعد آخر سؤال: يقعد هو حتى تبدّلو الشاشة.
     final number = min(_answers.length + 1, widget.questions.length);
     final question = widget.questions[number - 1];
-    return SafeArea(
+    return PageBody(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [

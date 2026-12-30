@@ -35,6 +35,7 @@ import '../reading/reading_list_screen.dart';
 import '../subscription/plus_gate.dart';
 import '../vocabulary/vocabulary_screen.dart';
 import '../writing/writing_list_screen.dart';
+import '../../widgets/whole_words.dart';
 
 /// تبويب «تعلّم»: المستويات المفتوحة بدروسها ومفرداتها وامتحاناتها
 /// الشاملة، ومن بعدها المستويات المقفلة.
@@ -928,7 +929,13 @@ class _Stat extends StatelessWidget {
               color: good ? AppColors.reward : AppColors.textPrimary,
             ),
           ),
-          Text(label, textAlign: TextAlign.center, style: textTheme.bodySmall),
+          WholeWords(
+            child: Text(
+              label,
+              textAlign: TextAlign.center,
+              style: textTheme.bodySmall,
+            ),
+          ),
         ],
       ),
     );

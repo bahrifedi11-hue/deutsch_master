@@ -8,6 +8,7 @@ import 'reward_motion.dart';
 import 'step_layout.dart';
 import '../models/journey.dart';
 import 'cheer.dart';
+import 'page_width.dart';
 
 /// نهاية مهمّة يومية (محادثة، استماع): «أحسنت!»، الـXP اللي خذاهم بالحق،
 /// والمهمّة التالية كان مازالت وحدة مفتوحة اليوم.
@@ -53,7 +54,7 @@ class TaskFinished extends StatelessWidget {
     final l10n = context.l10n;
     final textTheme = Theme.of(context).textTheme;
     void leave() => Navigator.of(context).pop();
-    return SafeArea(
+    return PageBody(
       child: Padding(
         padding: const EdgeInsets.all(20),
         child: Column(

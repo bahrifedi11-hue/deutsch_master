@@ -75,14 +75,14 @@ List<Widget> dailySections<T>(
 
 /// «المتبقّي: 44» في البطاقة الفوقانية.
 class DailyRemaining extends StatelessWidget {
-  const DailyRemaining(this.tasks, {super.key, this.color});
+  const DailyRemaining(this.remaining, {super.key, this.color});
 
-  final DailyTasks<Object?> tasks;
+  final int remaining;
   final Color? color;
 
   @override
   Widget build(BuildContext context) => Text(
-    context.l10n.dailyRemaining(tasks.remaining),
+    context.l10n.dailyRemaining(remaining),
     key: const ValueKey('daily-remaining'),
     style: Theme.of(context).textTheme.bodyMedium
         ?.copyWith(color: color, fontWeight: FontWeight.w700),

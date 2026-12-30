@@ -23,6 +23,7 @@ import 'writing_form.dart';
 import 'writing_list_screen.dart';
 import '../../models/journey.dart';
 import '../../widgets/cheer.dart';
+import '../../widgets/page_width.dart';
 
 enum _Step { task, phrases, exercises, model, write }
 
@@ -115,6 +116,9 @@ class _WritingScreenState extends State<WritingScreen> {
       for (final s in _Step.values)
         if (s != _Step.model || unit.model.isNotEmpty) s,
     ];
+    // الكلافيي في هاتف بالعرض: البلاصة الباقية للخانة، موش للخطوات.
+    MediaQuery.viewInsetsOf(context);
+    final typing = PageWidth.shortKeyboard(context);
     return Scaffold(
       appBar: SkillAppBar(title: Text(unit.title), levelCode: part.levelCode),
       body: _finishedText != null
@@ -127,12 +131,13 @@ class _WritingScreenState extends State<WritingScreen> {
             )
           : Column(
               children: [
-                SkillStepBar(
-                  iconsOnly: true,
-                  current: _step,
-                  onSelect: _go,
-                  steps: [for (final s in steps) _stepOf(context, s)],
-                ),
+                if (!typing)
+                  SkillStepBar(
+                    iconsOnly: true,
+                    current: _step,
+                    onSelect: _go,
+                    steps: [for (final s in steps) _stepOf(context, s)],
+                  ),
                 Expanded(child: _content(context, part, unit)),
               ],
             ),
@@ -353,7 +358,7 @@ class _Finished extends StatelessWidget {
     final progress = ProgressScope.of(context);
     final tasks = progress.dailyWriting(part.levelCode);
     final next = _next(tasks, progress);
-    return SafeArea(
+    return PageBody(
       // موش ListView: التصحيح ما يتمسحش كي يهبّط الطالب لتحت.
       child: SingleChildScrollView(
         key: const ValueKey('writing-finished'),
@@ -378,12 +383,14 @@ class _Finished extends StatelessWidget {
             ),
             if (earnedXp > 0) ...[
               const SizedBox(height: 8),
-              EarnedXp(
-                xp: earnedXp,
-                key: const ValueKey('writing-xp'),
-                style: textTheme.headlineSmall?.copyWith(
-                  color: AppColors.reward,
-                  fontWeight: FontWeight.w700,
+              Center(
+                child: EarnedXp(
+                  xp: earnedXp,
+                  key: const ValueKey('writing-xp'),
+                  style: textTheme.headlineSmall?.copyWith(
+                    color: AppColors.reward,
+                    fontWeight: FontWeight.w700,
+                  ),
                 ),
               ),
             ],

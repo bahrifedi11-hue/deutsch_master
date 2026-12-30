@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../theme/app_colors.dart';
 import '../theme/app_tokens.dart';
 import 'reward_motion.dart';
+import 'whole_words.dart';
 
 /// نوع البطاقة.
 enum CardTone {
@@ -225,7 +226,7 @@ class CardTitle extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: textTheme.titleLarge),
+              WholeWords(child: Text(title, style: textTheme.titleLarge)),
               if (subtitle != null) Text(subtitle!, style: textTheme.bodySmall),
             ],
           ),

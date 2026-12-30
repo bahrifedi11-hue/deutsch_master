@@ -66,6 +66,7 @@ class WritingListScreen extends StatelessWidget {
       summaryKey: const ValueKey('writing-done'),
       value: total == 0 ? 0 : done / total,
       tasks: tasks,
+      remaining: total - done,
       note: l10n.writingListIntro,
       children: dailySections(
         context,

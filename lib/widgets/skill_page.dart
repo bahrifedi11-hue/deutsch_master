@@ -9,6 +9,8 @@ import 'brand.dart';
 import 'daily_section.dart';
 import 'german_text.dart';
 import 'journey_art.dart';
+import 'page_width.dart';
+import 'whole_words.dart';
 
 /// الشريط الأسود فوق شاشات الدرس والمهارات: العنوان، رمز المستوى
 /// ([levelCode])، وشريط التقدّم الذهبي تحتو ([progress]).
@@ -87,6 +89,7 @@ class SkillListPage extends StatelessWidget {
     required this.summaryKey,
     required this.value,
     this.tasks,
+    this.remaining,
     this.note,
     this.action,
     required this.children,
@@ -105,6 +108,9 @@ class SkillListPage extends StatelessWidget {
 
   /// المهام اليومية: «المتبقّي: 44».
   final DailyTasks<Object?>? tasks;
+
+  /// كان النهار فيه أكثر من مهمّة (كتابة A1)، العدد بالمهام موش بالأيام.
+  final int? remaining;
   final String? note;
 
   /// زرّ في آخر اللوحة (المراجعة اليومية).
@@ -156,7 +162,10 @@ class SkillListPage extends StatelessWidget {
                   AppProgressBar(value: value, onDark: true),
                   if (tasks case final tasks?) ...[
                     const SizedBox(height: 12),
-                    DailyRemaining(tasks, color: AppColors.onDark),
+                    DailyRemaining(
+                      remaining ?? tasks.remaining,
+                      color: AppColors.onDark,
+                    ),
                   ],
                   if (note case final note?) ...[
                     const SizedBox(height: 4),
@@ -175,13 +184,7 @@ class SkillListPage extends StatelessWidget {
               ),
             ),
             // كل عنصر وحدو: القوائم الطويلة ما تتبناش مرّة وحدة.
-            for (final child in children)
-              Padding(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: AppSpacing.pageHorizontal,
-                ),
-                child: child,
-              ),
+            for (final child in children) ContentWidth.page(child: child),
           ],
         ),
       ),
@@ -261,7 +264,7 @@ class SkillTile extends StatelessWidget {
               children: [
                 GermanText(titleGerman, style: textTheme.titleMedium),
                 if (title case final title?)
-                  Text(title, style: textTheme.bodyMedium),
+                  WholeWords(child: Text(title, style: textTheme.bodyMedium)),
                 if (details case final details?)
                   Text(details, style: textTheme.bodySmall),
                 if (status case final status?)
@@ -303,7 +306,12 @@ class SkillStepBar<T> extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       color: AppColors.darkCard,
-      padding: const EdgeInsets.fromLTRB(20, 4, 20, 14),
+      padding: EdgeInsets.fromLTRB(
+        PageWidth.side(context, 20),
+        4,
+        PageWidth.side(context, 20),
+        14,
+      ),
       child: Row(
         children: [
           for (final (i, (step, key, icon, label)) in steps.indexed) ...[

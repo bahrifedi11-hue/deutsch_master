@@ -15,6 +15,7 @@ import '../../widgets/reward_motion.dart';
 import '../../widgets/step_layout.dart';
 import '../subscription/plus_gate.dart';
 import 'challenge_play.dart';
+import '../../widgets/page_width.dart';
 
 /// «التحدّي ضدّ الوقت»: القواعد، ومن بعد 10 أسئلة بـ15 ثانية لكل واحد، ومن
 /// بعد النتيجة والأجوبة الغالطة بالتفسير. بلا شبكة. القواعد والنقاط في
@@ -289,114 +290,119 @@ class _Result extends StatelessWidget {
     final capped =
         earnedXp == 0 && progress.challengeXpToday >= Xp.challengeDailyCap;
     final onDark = textTheme.bodyLarge?.copyWith(color: AppColors.onDark);
-    return Column(
-      children: [
-        Expanded(
-          child: ListView(
-            key: const ValueKey('challenge-result'),
-            padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-            children: [
-              AppCard(
-                tone: CardTone.dark,
-                child: Column(
-                  children: [
-                    const IconBubble(
-                      icon: Icons.emoji_events,
-                      background: AppColors.gold,
-                      foreground: AppColors.black,
-                      size: 64,
-                    ),
-                    const SizedBox(height: 12),
-                    Text(
-                      '${challengePoints(correct: correct, elapsed: elapsed)}'
-                      ' / $challengeMaxPoints',
-                      key: const ValueKey('challenge-points'),
-                      textDirection: TextDirection.ltr,
-                      style: textTheme.headlineMedium?.copyWith(
-                        color: AppColors.rewardOnDark,
-                        fontWeight: FontWeight.w700,
+    return ContentWidth(
+      child: Column(
+        children: [
+          Expanded(
+            child: ListView(
+              key: const ValueKey('challenge-result'),
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+              children: [
+                AppCard(
+                  tone: CardTone.dark,
+                  child: Column(
+                    children: [
+                      const IconBubble(
+                        icon: Icons.emoji_events,
+                        background: AppColors.gold,
+                        foreground: AppColors.black,
+                        size: 64,
                       ),
-                    ),
-                    const SizedBox(height: 4),
-                    if (newBest)
-                      Text(
-                        l10n.challengeNewBest,
-                        key: const ValueKey('challenge-new-best'),
-                        style: textTheme.titleMedium?.copyWith(
-                          color: AppColors.rewardOnDark,
-                        ),
-                      )
-                    else if (best != null)
-                      Text(
-                        l10n.challengeBest(best.points, challengeMaxPoints),
-                        style: onDark,
-                      ),
-                    const SizedBox(height: 12),
-                    for (final line in [
-                      l10n.challengeCorrect(correct, answers.length),
-                      l10n.challengeTime(
-                        // نفس الحدود متاع النقاط: 60.4 ثانية ما هيش 60.
-                        l10n.countSeconds(
-                          (elapsed.inMilliseconds / 1000).ceil(),
-                        ),
-                      ),
-                      l10n.challengeSpeed(
-                        challengeSpeedBonus(correct: correct, elapsed: elapsed),
-                      ),
-                    ])
-                      Text(line, textAlign: TextAlign.center, style: onDark),
-                    if (earnedXp > 0) ...[
                       const SizedBox(height: 12),
-                      EarnedXp(
-                        xp: earnedXp,
-                        key: const ValueKey('challenge-xp'),
-                        style: textTheme.titleLarge?.copyWith(
+                      Text(
+                        '${challengePoints(correct: correct, elapsed: elapsed)}'
+                        ' / $challengeMaxPoints',
+                        key: const ValueKey('challenge-points'),
+                        textDirection: TextDirection.ltr,
+                        style: textTheme.headlineMedium?.copyWith(
                           color: AppColors.rewardOnDark,
+                          fontWeight: FontWeight.w700,
                         ),
                       ),
+                      const SizedBox(height: 4),
+                      if (newBest)
+                        Text(
+                          l10n.challengeNewBest,
+                          key: const ValueKey('challenge-new-best'),
+                          style: textTheme.titleMedium?.copyWith(
+                            color: AppColors.rewardOnDark,
+                          ),
+                        )
+                      else if (best != null)
+                        Text(
+                          l10n.challengeBest(best.points, challengeMaxPoints),
+                          style: onDark,
+                        ),
+                      const SizedBox(height: 12),
+                      for (final line in [
+                        l10n.challengeCorrect(correct, answers.length),
+                        l10n.challengeTime(
+                          // نفس الحدود متاع النقاط: 60.4 ثانية ما هيش 60.
+                          l10n.countSeconds(
+                            (elapsed.inMilliseconds / 1000).ceil(),
+                          ),
+                        ),
+                        l10n.challengeSpeed(
+                          challengeSpeedBonus(
+                            correct: correct,
+                            elapsed: elapsed,
+                          ),
+                        ),
+                      ])
+                        Text(line, textAlign: TextAlign.center, style: onDark),
+                      if (earnedXp > 0) ...[
+                        const SizedBox(height: 12),
+                        EarnedXp(
+                          xp: earnedXp,
+                          key: const ValueKey('challenge-xp'),
+                          style: textTheme.titleLarge?.copyWith(
+                            color: AppColors.rewardOnDark,
+                          ),
+                        ),
+                      ],
                     ],
-                  ],
-                ),
-              ),
-              if (capped) ...[
-                const SizedBox(height: 12),
-                Text(
-                  l10n.challengeXpCapped(Xp.challengeDailyCap),
-                  key: const ValueKey('challenge-capped'),
-                  textAlign: TextAlign.center,
-                  style: textTheme.bodyMedium,
-                ),
-              ],
-              const SizedBox(height: 20),
-              if (wrong.isEmpty)
-                ResultBanner(good: true, text: l10n.challengeAllCorrect)
-              else ...[
-                Text(l10n.challengeWrongAnswers, style: textTheme.titleLarge),
-                const SizedBox(height: 10),
-                for (final a in wrong) ...[
-                  WrongAnswerCard(
-                    key: ValueKey('wrong-${a.question.key}'),
-                    answered: a,
                   ),
+                ),
+                if (capped) ...[
                   const SizedBox(height: 12),
+                  Text(
+                    l10n.challengeXpCapped(Xp.challengeDailyCap),
+                    key: const ValueKey('challenge-capped'),
+                    textAlign: TextAlign.center,
+                    style: textTheme.bodyMedium,
+                  ),
+                ],
+                const SizedBox(height: 20),
+                if (wrong.isEmpty)
+                  ResultBanner(good: true, text: l10n.challengeAllCorrect)
+                else ...[
+                  Text(l10n.challengeWrongAnswers, style: textTheme.titleLarge),
+                  const SizedBox(height: 10),
+                  for (final a in wrong) ...[
+                    WrongAnswerCard(
+                      key: ValueKey('wrong-${a.question.key}'),
+                      answered: a,
+                    ),
+                    const SizedBox(height: 12),
+                  ],
                 ],
               ],
-            ],
-          ),
-        ),
-        SafeArea(
-          top: false,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
-            child: StepButton(
-              key: const ValueKey('challenge-again'),
-              label: l10n.challengeAgain,
-              icon: Icons.replay,
-              onPressed: onAgain,
             ),
           ),
-        ),
-      ],
+          SafeArea(
+            top: false,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+              child: StepButton(
+                key: const ValueKey('challenge-again'),
+                label: l10n.challengeAgain,
+                icon: Icons.replay,
+                onPressed: onAgain,
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

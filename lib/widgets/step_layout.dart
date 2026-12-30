@@ -1,7 +1,9 @@
+import 'package:flutter/scheduler.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
 import '../theme/app_tokens.dart';
+import 'page_width.dart';
 
 /// هيكل خطوة في الدرس: عنوان صغير، محتوى يتسكرول، وزرّ تحت.
 ///
@@ -46,7 +48,12 @@ class _StepLayoutState extends State<StepLayout> {
     // كي المنطقة تصغر (مثلاً التفسير يطلع تحت بعد «تحقّق») والطالب كان
     // يشوف آخر المحتوى، نسكروليو للآخر باش ما يتغطّاش (الجواب الصحيح).
     final last = _lastViewport;
-    if (last != null && m.viewportDimension < last - 0.5 && _sawEnd) {
+    // الكلافيي موش من هنا: الخانة اللي يكتب فيها هي اللي تبان.
+    final keyboard = View.of(context).viewInsets.bottom > 0;
+    if (last != null &&
+        m.viewportDimension < last - 0.5 &&
+        _sawEnd &&
+        !keyboard) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!_scroll.hasClients) return;
         _scroll.animateTo(
@@ -58,13 +65,37 @@ class _StepLayoutState extends State<StepLayout> {
     }
     _lastViewport = m.viewportDimension;
     _sawEnd = m.extentAfter < 0.5;
-    _hiddenAbove.value = m.extentBefore > 0.5;
-    _hiddenBelow.value = m.extentAfter > 0.5;
+    final above = m.extentBefore > 0.5;
+    final below = m.extentAfter > 0.5;
+    void show() {
+      if (!mounted) return;
+      _hiddenAbove.value = above;
+      _hiddenBelow.value = below;
+    }
+
+    // إشعار جا وسط الـ layout: ما ينجمش يبني توّا.
+    if (WidgetsBinding.instance.schedulerPhase ==
+        SchedulerPhase.persistentCallbacks) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => show());
+    } else {
+      show();
+    }
     return false;
   }
 
+  /// تحت الطول هذا (الكلافيي محلول، هاتف بالعرض) الأزرار تدخل في السكرول:
+  /// ثابتة ما تخلّي شي للمحتوى.
+  static const _compactHeight = 300.0;
+
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) =>
+        _layout(context, compact: constraints.maxHeight < _compactHeight),
+  );
+
+  Widget _layout(BuildContext context, {required bool compact}) {
+    final side = PageWidth.side(context, 20);
+    final below = MediaQuery.paddingOf(context).bottom;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -79,7 +110,12 @@ class _StepLayoutState extends State<StepLayout> {
                   onNotification: (n) => _onMetrics(n.metrics),
                   child: ListView(
                     controller: _scroll,
-                    padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+                    padding: EdgeInsets.fromLTRB(
+                      side,
+                      16,
+                      side,
+                      compact ? 16 + below : 24,
+                    ),
                     children: [
                       Text(
                         widget.header,
@@ -90,6 +126,10 @@ class _StepLayoutState extends State<StepLayout> {
                       ),
                       const SizedBox(height: 8),
                       widget.child,
+                      if (compact) ...[
+                        const SizedBox(height: 16),
+                        widget.bottom,
+                      ],
                     ],
                   ),
                 ),
@@ -117,13 +157,11 @@ class _StepLayoutState extends State<StepLayout> {
             ],
           ),
         ),
-        SafeArea(
-          top: false,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+        if (!compact)
+          Padding(
+            padding: EdgeInsets.fromLTRB(side, 8, side, 16 + below),
             child: widget.bottom,
           ),
-        ),
       ],
     );
   }

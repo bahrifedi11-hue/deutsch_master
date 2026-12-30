@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
+import 'whole_words.dart';
 
 const _germanLocale = Locale('de');
 
@@ -44,26 +45,27 @@ class GermanText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (span != null) {
-      return Text.rich(
-        span!,
-        style: style,
-        textAlign: textAlign,
-        maxLines: maxLines,
-        overflow: overflow,
-        textDirection: TextDirection.ltr,
-        locale: _germanLocale,
-      );
-    }
-    return Text(
-      text!,
-      style: style,
-      textAlign: textAlign,
-      maxLines: maxLines,
-      overflow: overflow,
-      textDirection: TextDirection.ltr,
-      locale: _germanLocale,
-    );
+    final text = span != null
+        ? Text.rich(
+            span!,
+            style: style,
+            textAlign: textAlign,
+            maxLines: maxLines,
+            overflow: overflow,
+            textDirection: TextDirection.ltr,
+            locale: _germanLocale,
+          )
+        : Text(
+            this.text!,
+            style: style,
+            textAlign: textAlign,
+            maxLines: maxLines,
+            overflow: overflow,
+            textDirection: TextDirection.ltr,
+            locale: _germanLocale,
+          );
+    // سطر واحد برك: موش للكلمات اللي تتقسم.
+    return maxLines == 1 ? text : WholeWords(child: text);
   }
 }
 
@@ -141,11 +143,13 @@ class MixedText extends StatelessWidget {
     }
     if (last < text.length) spans.add(TextSpan(text: text.substring(last)));
 
-    return Text.rich(
-      TextSpan(children: spans),
-      style: style,
-      textAlign: textAlign,
-      semanticsLabel: plain(text),
+    return WholeWords(
+      child: Text.rich(
+        TextSpan(children: spans),
+        style: style,
+        textAlign: textAlign,
+        semanticsLabel: plain(text),
+      ),
     );
   }
 }

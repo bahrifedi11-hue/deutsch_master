@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
 import 'app_card.dart';
+import 'whole_words.dart';
 
 /// سطر في بطاقة أدوات المطوّر.
 class DevToolRow {
@@ -54,23 +55,25 @@ class DevToolsCard extends StatelessWidget {
                   ),
                   const SizedBox(width: 12),
                   Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          rows[i].title,
-                          style: textTheme.titleMedium?.copyWith(
-                            color: AppColors.onDark,
+                    child: WholeWords(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            rows[i].title,
+                            style: textTheme.titleMedium?.copyWith(
+                              color: AppColors.onDark,
+                            ),
                           ),
-                        ),
-                        const SizedBox(height: 2),
-                        Text(
-                          rows[i].subtitle,
-                          style: textTheme.bodySmall?.copyWith(
-                            color: AppColors.onDarkMuted,
+                          const SizedBox(height: 2),
+                          Text(
+                            rows[i].subtitle,
+                            style: textTheme.bodySmall?.copyWith(
+                              color: AppColors.onDarkMuted,
+                            ),
                           ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
                   const SizedBox(width: 12),

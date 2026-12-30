@@ -19,6 +19,7 @@ import '../account/account_screen.dart';
 import '../challenge/challenge_play.dart';
 import '../subscription/plus_gate.dart';
 import 'battle_screen.dart';
+import '../../widgets/page_width.dart';
 
 /// «طالب 4821»، نفس الرقم في الترتيب. ما فماش أسماء يكتبها الطالب.
 String battleStudent(AppLocalizations l10n, String uid) => uid == deletedStudent
@@ -150,7 +151,7 @@ class _BattlesScreenState extends State<BattlesScreen> {
             ),
           ],
         ),
-        body: SafeArea(
+        body: PageBody(
           child: RefreshIndicator(
             onRefresh: () => controller.refresh(force: true),
             child: ListView(

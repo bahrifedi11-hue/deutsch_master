@@ -19,6 +19,7 @@ import '../../widgets/app_card.dart';
 import '../../widgets/reward_motion.dart';
 import '../account/account_screen.dart';
 import 'nickname_dialog.dart';
+import '../../widgets/page_width.dart';
 
 /// الاسم اللي يظهر: «طالب 4821»، ولا المستعار كان [LeaderboardController.nicknames]
 /// مفتوحة. البريد ما يوصلش لهنا أصلاً.
@@ -105,7 +106,7 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
             ),
           ],
         ),
-        body: SafeArea(
+        body: PageBody(
           child: RefreshIndicator(
             onRefresh: () => controller.refresh(force: true),
             child: ListView(

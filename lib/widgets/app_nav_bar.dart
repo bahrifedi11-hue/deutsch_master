@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
 import '../theme/app_tokens.dart';
+import 'page_width.dart';
 
 /// عنصر في الشريط السفلي.
 class AppNavItem {
@@ -46,8 +47,15 @@ class AppNavBar extends StatelessWidget {
       ),
       child: SafeArea(
         top: false,
+        left: false,
+        right: false,
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(6, 8, 6, 6),
+          padding: EdgeInsets.fromLTRB(
+            PageWidth.side(context, 6),
+            8,
+            PageWidth.side(context, 6),
+            6,
+          ),
           child: Row(
             children: [
               for (var i = 0; i < items.length; i++)

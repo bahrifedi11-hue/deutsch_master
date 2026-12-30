@@ -11,6 +11,7 @@ import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import 'ai_errors.dart';
 import 'ai_gate.dart';
+import '../../widgets/page_width.dart';
 
 /// الطالب يكتب جملة، والخادم يصحّحها ويفسّر الأغلاط بلغة الشرح. ما
 /// تتحفظش وما تعطيش XP.
@@ -74,7 +75,7 @@ class _AiCorrectionScreenState extends State<AiCorrectionScreen> {
           child: Text(l10n.aiCorrectionTitle),
         ),
       ),
-      body: SafeArea(
+      body: PageBody(
         child: ListView(
           padding: AppSpacing.page,
           children: [

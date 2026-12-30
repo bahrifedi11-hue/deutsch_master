@@ -14,6 +14,7 @@ import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import '../conversation/conversation_list_screen.dart';
 import 'ai_gate.dart';
+import '../../widgets/page_width.dart';
 
 /// شريك المحادثة: الطالب يختار موقف ويكتب، والشريك يجاوب بمستوى [level].
 /// المحادثة ما تتحفظش: تتمسح مع الشاشة.
@@ -83,6 +84,8 @@ class _AiPartnerScreenState extends State<AiPartnerScreen> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final topic = _topic;
+    // يعاود يتبنى مع الكلافيي (PageWidth.shortKeyboard تحت).
+    MediaQuery.viewInsetsOf(context);
     return Scaffold(
       appBar: AppBar(
         title: FittedBox(
@@ -96,7 +99,7 @@ class _AiPartnerScreenState extends State<AiPartnerScreen> {
           ),
         ],
       ),
-      body: SafeArea(
+      body: PageBody(
         child: AiGateBody(
           feature: AiFeature.conversation,
           builder: (context, ai) =>
@@ -208,10 +211,12 @@ class _AiPartnerScreenState extends State<AiPartnerScreen> {
             ],
           ),
         ),
-        Padding(
-          padding: const EdgeInsetsDirectional.fromSTEB(20, 0, 20, 12),
-          child: AiNote(remaining: ai.remaining(AiFeature.conversation)),
-        ),
+        // الكلافيي في هاتف بالعرض: الخانة أهمّ من الملاحظة.
+        if (!PageWidth.shortKeyboard(context))
+          Padding(
+            padding: const EdgeInsetsDirectional.fromSTEB(20, 0, 20, 12),
+            child: AiNote(remaining: ai.remaining(AiFeature.conversation)),
+          ),
       ],
     );
   }

@@ -600,10 +600,12 @@ class _Feedback extends StatelessWidget {
         ? GermanText(text, style: textTheme.titleMedium)
         : MixedText(text, style: textTheme.titleMedium);
 
+    // شاشة قصيرة: التفسير ما ياكلش بلاصة السؤال (يتسكرول وحدو).
+    final maxHeight = min(320.0, MediaQuery.sizeOf(context).height * 0.42);
     return Container(
       key: const ValueKey('exercise-feedback'),
       padding: const EdgeInsets.all(14),
-      constraints: const BoxConstraints(maxHeight: 320),
+      constraints: BoxConstraints(maxHeight: maxHeight),
       decoration: BoxDecoration(
         color: correct ? AppColors.correctSoft : AppColors.wrongSoft,
         borderRadius: AppRadius.tileAll,

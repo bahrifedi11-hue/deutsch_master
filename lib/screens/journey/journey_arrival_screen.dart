@@ -9,6 +9,7 @@ import '../../widgets/german_text.dart';
 import '../../widgets/journey_art.dart';
 import '../../widgets/reward_motion.dart';
 import '../../widgets/step_layout.dart';
+import '../../widgets/page_width.dart';
 
 /// الاحتفال الكبير: الطالب نجح في امتحانات المستوى الكل ووصل لمرحلة
 /// جديدة (ولا لبرلين، بعد C1). يجي مرّة وحدة، فوق نتيجة الامتحان.
@@ -36,7 +37,7 @@ class JourneyArrivalScreen extends StatelessWidget {
       body: Stack(
         fit: StackFit.expand,
         children: [
-          SafeArea(
+          PageBody(
             child: Padding(
               padding: const EdgeInsets.all(20),
               child: Column(

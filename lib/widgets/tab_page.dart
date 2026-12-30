@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../theme/app_colors.dart';
 import '../theme/app_tokens.dart';
 import 'brand.dart';
+import 'page_width.dart';
 
 /// رأس التبويبات: لوحة سوداء بموجة العلم، فيها أيقونة الشاشة وعنوانها
 /// واللوغو.
@@ -92,13 +93,7 @@ class TabPage extends StatelessWidget {
                 children: [
                   header ?? BrandHeader(title: title!, icon: icon),
                   const SizedBox(height: 20),
-                  for (final child in children)
-                    Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: AppSpacing.pageHorizontal,
-                      ),
-                      child: child,
-                    ),
+                  for (final child in children) ContentWidth.page(child: child),
                 ],
               ),
             ),
