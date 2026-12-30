@@ -852,6 +852,9 @@ class AppLocalizationsAr extends AppLocalizations {
       'تعلّم اللغة الألمانية من المستوى A0 إلى C1، للناطقين بالعربية.';
 
   @override
+  String get aboutWatchIntro => 'شاهد المقدّمة';
+
+  @override
   String get aboutImagesTitle => 'الصور والتراخيص';
 
   @override

@@ -768,6 +768,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get aboutDescription => 'Apprends l’allemand du niveau A0 au C1.';
 
   @override
+  String get aboutWatchIntro => 'Voir l’introduction';
+
+  @override
   String get aboutImagesTitle => 'Images et licences';
 
   @override

@@ -245,7 +245,19 @@ void main() {
       );
       await tester.pump();
       var at = 0;
-      for (final ms in [0, 700, 1100, 1450, 1700, 2000, 2550]) {
+      for (final ms in [
+        0,
+        500,
+        1000,
+        1400,
+        1800,
+        2300,
+        2700,
+        3000,
+        3300,
+        3700,
+        4600,
+      ]) {
         await tester.pump(Duration(milliseconds: ms - at));
         at = ms;
         await shoot(tester, 'splash-$code-$ms');

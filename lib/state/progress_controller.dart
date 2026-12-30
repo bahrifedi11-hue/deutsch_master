@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:material_ui/material_ui.dart';
 
+import '../app_version.dart';
 import '../content/content_localizer.dart';
 import '../content/content_translations.dart';
 import '../data/challenge_catalog.dart';
@@ -1566,10 +1567,10 @@ class ProgressController extends ChangeNotifier {
     await saved;
   }
 
-  /// شاف المقدّمة الكاملة مرّة: الفتحات الجاية قصيرة.
-  bool get introSeen => _store.loadIntroSeen();
+  /// شاف المقدّمة الكاملة في النسخة الكبيرة هذي: الفتحات الجاية قصيرة.
+  bool get introSeen => _store.loadIntroRelease() == appRelease;
 
-  Future<void> markIntroSeen() => _store.saveIntroSeen();
+  Future<void> markIntroSeen() => _store.saveIntroRelease(appRelease);
 
   /// أصوات المكافآت؛ تتشعل من «حسابي»، على الهاتف هذا برك.
   bool get soundsEnabled => _store.loadSoundsEnabled();

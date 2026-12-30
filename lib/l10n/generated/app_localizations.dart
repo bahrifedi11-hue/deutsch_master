@@ -757,6 +757,12 @@ abstract class AppLocalizations {
   /// **'تعلّم اللغة الألمانية من المستوى A0 إلى C1، للناطقين بالعربية.'**
   String get aboutDescription;
 
+  /// No description provided for @aboutWatchIntro.
+  ///
+  /// In ar, this message translates to:
+  /// **'شاهد المقدّمة'**
+  String get aboutWatchIntro;
+
   /// No description provided for @aboutImagesTitle.
   ///
   /// In ar, this message translates to:

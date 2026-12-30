@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../widgets/app_card.dart';
+import '../splash/splash_screen.dart';
 
 /// اسم التطبيق كيف يتعرض (بمسافة، كيف على الهاتف).
 const _appName = 'Deutsch Master';
@@ -65,6 +66,13 @@ class AboutScreen extends StatelessWidget {
                   context.l10n.aboutDescription,
                   textAlign: TextAlign.center,
                   style: textTheme.bodyMedium,
+                ),
+                const SizedBox(height: 14),
+                OutlinedButton.icon(
+                  key: const ValueKey('about-intro'),
+                  onPressed: () => SplashScreen.openReplay(context),
+                  icon: const Icon(Icons.play_circle_outline),
+                  label: Text(context.l10n.aboutWatchIntro),
                 ),
               ],
             ),

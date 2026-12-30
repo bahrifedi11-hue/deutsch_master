@@ -53,6 +53,7 @@ dependencies:
   cloud_functions: ^7.2.0
   record: ^7.2.0
   firebase_app_check: ^0.5.3
+  video_player: ^2.14.1
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -92,6 +93,8 @@ flutter:
   # القائمة في lib/data/word_images.dart و docs/vocab_images.tsv.
   assets:
     - assets/brand/
+    # المجلّد كامل: intro.mp4 يتحطّ فيه وقتاش يكون جاهز (IntroVideo).
+    - assets/Branding/
     - assets/word_images/
     # رسومات الرحلة إلى ألمانيا (مرسومة للتطبيق): مشهد لكل مستوى.
     - assets/journey/

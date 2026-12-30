@@ -1,14 +1,13 @@
 import 'dart:math';
-import 'dart:ui' show PathMetric, Tangent;
+import 'dart:ui' show PathMetric;
 
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
 import '../../theme/app_colors.dart';
-import '../../theme/app_tokens.dart';
 
-/// مشهد أوّل فتحة: طيّارة من تونس لألمانيا، ومن بعد بوّابة براندنبورغ.
-/// مرسوم بالكود الكل: بلا صور ولا ملفات تتحمّل.
+/// مشهد المقدّمة الكاملة: طيّارة من تونس لألمانيا، ومن بعد بوّابة
+/// براندنبورغ. يعبّي الشاشة الكل، ومرسوم بالكود: بلا صور ولا ملفات.
 ///
 /// الخريطة ما تتقلبش في العربية: تونس في الجنوب وألمانيا في الشمال.
 class JourneyIntro extends StatelessWidget {
@@ -17,230 +16,367 @@ class JourneyIntro extends StatelessWidget {
   /// من 0 لـ1 على وقت المقدّمة الكل.
   final Animation<double> animation;
 
-  /// اللوغو يبدا يظهر هنا، والبوّابة تتنحّى.
-  static const logoFrom = 0.66;
+  /// اللوغو يبدا يظهر هنا، والكاميرا تعدّي من البوّابة.
+  static const logoFrom = 0.68;
 
-  static const _size = Size(360, 560);
-  static const _tunis = Offset(118, 452);
-  static const _germany = Offset(232, 118);
+  /// جزء من الوقت، بداية ونهاية ناعمة.
+  static Animation<double> part(
+    Animation<double> parent,
+    double from,
+    double to, {
+    Curve curve = Curves.easeInOutSine,
+  }) => parent.drive(CurveTween(curve: Interval(from, to, curve: curve)));
 
-  static double _part(double t, double from, double to) =>
-      AppMotion.curve.transform(((t - from) / (to - from)).clamp(0.0, 1.0));
+  /// يظهر بين [a] و[b]، ويتلاشى بين [c] و[d].
+  static Animation<double> _window(
+    Animation<double> parent,
+    double a,
+    double b,
+    double c,
+    double d,
+  ) => parent.drive(
+    TweenSequence([
+      if (a > 0) TweenSequenceItem(tween: ConstantTween(0.0), weight: a),
+      TweenSequenceItem(tween: _fade(0, 1), weight: b - a),
+      TweenSequenceItem(tween: ConstantTween(1.0), weight: c - b),
+      TweenSequenceItem(tween: _fade(1, 0), weight: d - c),
+      TweenSequenceItem(tween: ConstantTween(0.0), weight: 1 - d),
+    ]),
+  );
 
-  static double _routeOpacity(double t) =>
-      _part(t, 0.02, 0.1) * (1 - _part(t, 0.42, 0.52));
+  static Animatable<double> _fade(double from, double to) => Tween(
+    begin: from,
+    end: to,
+  ).chain(CurveTween(curve: Curves.easeInOutSine));
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    // تحت تونس وفوق ألمانيا: الطيّارة ما تعدّيش فوق الكتيبة.
-    Widget label(Offset at, double dy, String text) => Positioned(
-      left: at.dx - 90,
-      top: at.dy + dy,
-      width: 180,
-      child: Text(
-        text,
-        textAlign: TextAlign.center,
-        style: const TextStyle(
-          fontFamily: 'Tajawal',
-          fontSize: 18,
-          fontWeight: FontWeight.w700,
-          color: AppColors.onDark,
-        ),
-      ),
-    );
     return ExcludeSemantics(
       child: RepaintBoundary(
-        child: FittedBox(
-          child: SizedBox.fromSize(
-            size: _size,
-            child: Stack(
-              children: [
-                Positioned.fill(
-                  child: CustomPaint(painter: _IntroPainter(animation)),
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            final size = constraints.biggest;
+            final route = _Route(size);
+            Widget label(Offset at, double top, String text) => Positioned(
+              left: at.dx - size.width * 0.25,
+              top: top,
+              width: size.width * 0.5,
+              height: 44,
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  text,
+                  style: const TextStyle(
+                    fontFamily: 'Tajawal',
+                    fontSize: 28,
+                    fontWeight: FontWeight.w700,
+                    color: AppColors.onDark,
+                  ),
                 ),
-                Positioned.fill(
-                  child: FadeTransition(
-                    opacity: _RouteOpacity(animation),
-                    child: Stack(
-                      children: [
-                        label(_tunis, 14, l10n.introTunisia),
-                        label(_germany, -54, l10n.introGermany),
-                      ],
+              ),
+            );
+            return Stack(
+              fit: StackFit.expand,
+              children: [
+                FadeTransition(
+                  opacity: _window(animation, 0.02, 0.1, 0.42, 0.52),
+                  child: Stack(
+                    fit: StackFit.expand,
+                    children: [
+                      CustomPaint(
+                        painter: _RoutePainter(
+                          route,
+                          part(
+                            animation,
+                            0.06,
+                            0.43,
+                            curve: Curves.easeInOutCubic,
+                          ),
+                        ),
+                      ),
+                      // تحت تونس وفوق ألمانيا: الطيّارة ما تعدّيش فوقهم.
+                      label(
+                        route.tunis,
+                        route.tunis.dy + 48 * route.scale,
+                        l10n.introTunisia,
+                      ),
+                      label(
+                        route.germany,
+                        route.germany.dy - 48 * route.scale - 44,
+                        l10n.introGermany,
+                      ),
+                    ],
+                  ),
+                ),
+                FadeTransition(
+                  opacity: _window(animation, 0.43, 0.52, logoFrom, 0.78),
+                  // الكاميرا تقرّب بالشوية، ومن بعد تعدّي من تحت البوّابة.
+                  child: ScaleTransition(
+                    alignment: const Alignment(0, 0.3),
+                    scale: animation.drive(
+                      Tween(begin: 1.0, end: 2.6).chain(
+                        CurveTween(
+                          curve: const Interval(
+                            0.6,
+                            0.8,
+                            curve: Curves.easeInCubic,
+                          ),
+                        ),
+                      ),
+                    ),
+                    child: CustomPaint(
+                      painter: _GatePainter(
+                        part(animation, 0.44, 0.62, curve: Curves.easeOutCubic),
+                      ),
                     ),
                   ),
                 ),
               ],
-            ),
-          ),
+            );
+          },
         ),
       ),
     );
   }
 }
 
-class _RouteOpacity extends Animation<double>
-    with AnimationWithParentMixin<double> {
-  _RouteOpacity(this.parent);
+/// الطريق على قياس الشاشة، والشرطات محسوبة مرّة وحدة: الرسم يقعد خفيف.
+class _Route {
+  _Route(Size size)
+    : scale = min(size.width / 360, size.height / 640),
+      tunis = Offset(size.width * 0.27, size.height * 0.8),
+      germany = Offset(size.width * 0.72, size.height * 0.25) {
+    final w = size.width;
+    final h = size.height;
+    path = Path()
+      ..moveTo(tunis.dx, tunis.dy)
+      ..cubicTo(
+        w * -0.12,
+        h * 0.52,
+        w * 1.08,
+        h * 0.56,
+        germany.dx,
+        germany.dy,
+      );
+    metric = path.computeMetrics().first;
+    dashes = Path();
+    for (var d = 0.0; d < metric.length; d += 22) {
+      dashes.addPath(
+        metric.extractPath(d, min(d + 10, metric.length)),
+        Offset.zero,
+      );
+    }
+    final random = Random(7);
+    stars = [
+      for (var i = 0; i < 46; i++)
+        (
+          Offset(random.nextDouble() * w, random.nextDouble() * h),
+          0.6 + random.nextDouble() * 1.2,
+        ),
+    ];
+  }
 
-  @override
-  final Animation<double> parent;
-
-  @override
-  double get value => JourneyIntro._routeOpacity(parent.value);
+  final double scale;
+  final Offset tunis;
+  final Offset germany;
+  late final Path path;
+  late final PathMetric metric;
+  late final Path dashes;
+  late final List<(Offset, double)> stars;
 }
 
-class _IntroPainter extends CustomPainter {
-  _IntroPainter(this.animation) : super(repaint: animation);
+class _RoutePainter extends CustomPainter {
+  _RoutePainter(this.route, this.flight) : super(repaint: flight);
 
-  final Animation<double> animation;
+  final _Route route;
 
-  static final PathMetric _route =
-      (Path()
-            ..moveTo(JourneyIntro._tunis.dx, JourneyIntro._tunis.dy)
-            ..cubicTo(
-              40,
-              330,
-              300,
-              270,
-              JourneyIntro._germany.dx,
-              JourneyIntro._germany.dy,
-            ))
-          .computeMetrics()
-          .first;
+  /// من 0 (تونس) لـ1 (ألمانيا).
+  final Animation<double> flight;
+
+  static final _white = Paint()..color = AppColors.white;
+  static final _red = Paint()..color = AppColors.red;
+  static final _gold = Paint()..color = AppColors.gold;
+  static final _black = Paint()..color = AppColors.black;
+  static final _star = Paint()..color = AppColors.white.withValues(alpha: 0.35);
 
   @override
   void paint(Canvas canvas, Size size) {
-    final t = animation.value;
-    final route = JourneyIntro._routeOpacity(t);
-    if (route > 0) _paintRoute(canvas, t, route);
-    final gate =
-        JourneyIntro._part(t, 0.42, 0.58) *
-        (1 -
-            JourneyIntro._part(
-              t,
-              JourneyIntro.logoFrom,
-              JourneyIntro.logoFrom + 0.08,
-            ));
-    if (gate > 0) _paintGate(canvas, t, gate);
-  }
-
-  void _paintRoute(Canvas canvas, double t, double opacity) {
-    // الطيّارة تقلع وتهبط بالشوية.
-    final flight = Curves.easeInOutSine.transform(
-      ((t - 0.06) / 0.38).clamp(0.0, 1.0),
-    );
-    final done = _route.length * flight;
+    final t = flight.value;
+    for (final (at, radius) in route.stars) {
+      canvas.drawCircle(at, radius, _star);
+    }
     final line = Paint()
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round
-      ..strokeWidth = 3;
-    for (var d = 0.0; d < _route.length; d += 14) {
+      ..strokeWidth = 5 * route.scale;
+    canvas.drawPath(
+      route.dashes,
+      line..color = AppColors.white.withValues(alpha: 0.3),
+    );
+    final done = route.metric.length * t;
+    if (done > 0) {
       canvas.drawPath(
-        _route.extractPath(d, min(d + 6, _route.length)),
-        line
-          ..color = d < done
-              ? AppColors.gold.withValues(alpha: opacity)
-              : AppColors.white.withValues(alpha: opacity * 0.25),
+        route.metric.extractPath(0, done),
+        line..color = AppColors.gold,
       );
     }
-    void pin(Offset at, Color color) {
-      canvas
-        ..drawCircle(
-          at,
-          9,
-          Paint()..color = AppColors.white.withValues(alpha: opacity),
-        )
-        ..drawCircle(at, 6, Paint()..color = color.withValues(alpha: opacity));
-    }
+    void pin(Offset at, Paint color) => canvas
+      ..drawCircle(at, 15 * route.scale, _white)
+      ..drawCircle(at, 10 * route.scale, color);
+    pin(route.tunis, _red);
+    pin(route.germany, _gold);
 
-    pin(JourneyIntro._tunis, AppColors.red);
-    pin(JourneyIntro._germany, AppColors.gold);
-
-    final Tangent? at = _route.getTangentForOffset(done);
+    final at = route.metric.getTangentForOffset(done);
     if (at == null) return;
     canvas
       ..save()
       ..translate(at.position.dx, at.position.dy)
       // الطيّارة مرسومة طالعة لفوق.
       ..rotate(atan2(at.vector.dy, at.vector.dx) + pi / 2)
-      ..scale(1 + 0.35 * sin(pi * flight));
-    final white = Paint()..color = AppColors.white.withValues(alpha: opacity);
-    final red = Paint()..color = AppColors.red.withValues(alpha: opacity);
-    canvas
-      ..drawPath(_wings, white)
-      ..drawPath(_tail, red)
-      ..drawRRect(
-        RRect.fromRectAndRadius(
-          const Rect.fromLTRB(-4, -21, 4, 19),
-          const Radius.circular(4),
-        ),
-        white,
-      )
-      ..restore();
+      // تكبر كي تطلع، وترجع كي تهبط.
+      ..scale(route.scale * (0.7 + 0.7 * sin(pi * t)));
+    _plane(canvas);
+    canvas.restore();
   }
 
-  static final _wings = Path()
-    ..moveTo(0, -8)
-    ..lineTo(22, 7)
-    ..lineTo(22, 12)
-    ..lineTo(0, 5)
-    ..lineTo(-22, 12)
-    ..lineTo(-22, 7)
+  /// قرابة 120×130، والوسط في 0,0.
+  static void _plane(Canvas canvas) {
+    for (final x in const [-26.0, 26.0]) {
+      canvas.drawRRect(
+        RRect.fromRectAndRadius(
+          Rect.fromCenter(center: Offset(x, -2), width: 9, height: 20),
+          const Radius.circular(4),
+        ),
+        _gold,
+      );
+    }
+    canvas
+      ..drawPath(_wings, _white)
+      ..drawPath(_wingTips, _red)
+      ..drawPath(_tail, _red)
+      ..drawPath(_body, _white)
+      ..drawPath(_cockpit, _black);
+  }
+
+  static final _body = Path()
+    ..moveTo(0, -66)
+    ..cubicTo(7, -60, 9, -48, 9, -38)
+    ..lineTo(9, 26)
+    ..cubicTo(9, 42, 4, 56, 0, 64)
+    ..cubicTo(-4, 56, -9, 42, -9, 26)
+    ..lineTo(-9, -38)
+    ..cubicTo(-9, -48, -7, -60, 0, -66)
     ..close();
+
+  static final _cockpit = Path()
+    ..moveTo(-5.5, -49)
+    ..quadraticBezierTo(0, -57, 5.5, -49)
+    ..lineTo(4.5, -45)
+    ..quadraticBezierTo(0, -49, -4.5, -45)
+    ..close();
+
+  static final _wings = Path()
+    ..moveTo(0, -20)
+    ..lineTo(60, 18)
+    ..lineTo(60, 27)
+    ..lineTo(0, 11)
+    ..lineTo(-60, 27)
+    ..lineTo(-60, 18)
+    ..close();
+
+  static final _wingTips = Path()
+    ..addPolygon(const [
+      Offset(48, 10.4),
+      Offset(60, 18),
+      Offset(60, 27),
+      Offset(48, 23.8),
+    ], true)
+    ..addPolygon(const [
+      Offset(-48, 10.4),
+      Offset(-60, 18),
+      Offset(-60, 27),
+      Offset(-48, 23.8),
+    ], true);
 
   static final _tail = Path()
-    ..moveTo(0, 10)
-    ..lineTo(10, 18)
-    ..lineTo(10, 22)
-    ..lineTo(0, 19)
-    ..lineTo(-10, 22)
-    ..lineTo(-10, 18)
+    ..moveTo(0, 38)
+    ..lineTo(25, 56)
+    ..lineTo(25, 63)
+    ..lineTo(0, 56)
+    ..lineTo(-25, 63)
+    ..lineTo(-25, 56)
     ..close();
 
-  void _paintGate(Canvas canvas, double t, double opacity) {
-    final rise = JourneyIntro._part(t, 0.42, 0.6);
-    final white = Paint()..color = AppColors.white.withValues(alpha: opacity);
-    final gold = Paint()..color = AppColors.gold.withValues(alpha: opacity);
-    final red = Paint()..color = AppColors.red.withValues(alpha: opacity);
+  @override
+  bool shouldRepaint(_RoutePainter old) =>
+      old.route != route || old.flight != flight;
+}
+
+class _GatePainter extends CustomPainter {
+  _GatePainter(this.rise) : super(repaint: rise);
+
+  /// من 0 (تحت الأرض) لـ1 (واقفة).
+  final Animation<double> rise;
+
+  /// قياس الرسم: 120 عرض، و[_height] علوّ.
+  static const _height = 132.0;
+  static const _columns = 78.0;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final t = rise.value;
+    final white = Paint()..color = AppColors.white;
+    final gold = Paint()..color = AppColors.gold;
+    final red = Paint()..color = AppColors.red;
+    final shade = Paint()..color = AppColors.black.withValues(alpha: 0.18);
     void bar(double l, double top, double w, double h, Paint paint) =>
         canvas.drawRect(Rect.fromLTWH(l, top, w, h), paint);
 
+    // تعبّي العرض، وفي شاشة عريضة العلوّ هو اللي يحدّد.
+    final scale = min(size.width * 0.94 / 120, size.height * 0.62 / _height);
+    final half = size.width / 2 / scale;
     canvas
       ..save()
-      ..translate(180, 340)
-      ..scale(2);
-    // الأرض تتفتح من الوسط، والبوّابة تطلع منها.
-    bar(-74 * rise, 0, 148 * rise, 2, gold);
-    bar(-74 * rise, 3, 148 * rise, 2, red);
+      ..translate(size.width / 2, size.height / 2 + _height * scale * 0.52)
+      ..scale(scale);
+    // الأرض تتفتح من الوسط لطرفي الشاشة، والبوّابة تطلع منها.
+    bar(-half * t, 0, 2 * half * t, 3, gold);
+    bar(-half * t, 4.5, 2 * half * t, 3, red);
     canvas
-      ..clipRect(const Rect.fromLTRB(-80, -100, 80, 0))
-      ..translate(0, 90 * (1 - rise));
+      ..clipRect(Rect.fromLTRB(-half, -_height - 20, half, 0))
+      ..translate(0, (_height + 4) * (1 - t));
     bar(-59, -5, 118, 5, white);
-    for (final x in const [-52.0, -32.0, -14.0, 6.0, 24.0, 44.0]) {
-      bar(x, -42, 8, 37, white);
+    for (final x in const [-54.0, -34.0, -15.0, 6.0, 25.0, 45.0]) {
+      bar(x, -5 - _columns, 9, _columns, white);
+      bar(x + 6, -5 - _columns, 3, _columns, shade);
+      bar(x - 1.5, -5 - _columns, 12, 3, white);
+      bar(x - 1.5, -8, 12, 3, white);
     }
-    bar(-54, -52, 108, 9, white);
-    bar(-48, -49, 96, 3, gold);
-    bar(-60, -59, 120, 6, white);
-    bar(-44, -69, 88, 9, white);
+    canvas.translate(0, -5 - _columns);
+    bar(-57, -11, 114, 11, white);
+    bar(-51, -7.5, 102, 3.5, gold);
+    bar(-60, -17, 120, 6, white);
+    bar(-44, -28, 88, 11, white);
+    bar(-60, -11, 120, 1.2, shade);
+    bar(-44, -17, 88, 1.2, shade);
     // العربة والخيول فوقها، مبسّطة.
-    for (final x in const [-12.0, -6.0, 0.0, 6.0]) {
+    for (final x in const [-14.0, -7.0, 0.0, 7.0]) {
       canvas.drawRRect(
         RRect.fromRectAndCorners(
-          Rect.fromLTWH(x, -76, 5, 7),
-          topLeft: const Radius.circular(3),
-          topRight: const Radius.circular(3),
+          Rect.fromLTWH(x + 0.5, -37, 6, 9),
+          topLeft: const Radius.circular(3.5),
+          topRight: const Radius.circular(3.5),
         ),
         white,
       );
     }
-    bar(-0.5, -84, 2, 8, red);
+    bar(-1, -47, 2, 10, red);
     canvas
-      ..drawCircle(const Offset(0.5, -85), 2.6, red)
+      ..drawCircle(const Offset(0, -48), 3, red)
       ..restore();
   }
 
   @override
-  bool shouldRepaint(_IntroPainter old) => old.animation != animation;
+  bool shouldRepaint(_GatePainter old) => old.rise != rise;
 }

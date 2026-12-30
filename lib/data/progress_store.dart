@@ -45,7 +45,7 @@ class ProgressStore {
   static const _languageKey = 'settings.explanationLanguage';
   static const _studentNameKey = 'profile.name';
   static const _introEnabledKey = 'settings.intro';
-  static const _introSeenKey = 'intro.seen';
+  static const _introReleaseKey = 'intro.release';
   static const _examFormatKey = 'exams.format';
   static const _soundsKey = 'settings.sounds';
   static const _comebackKey = 'progress.comeback';
@@ -366,9 +366,11 @@ class ProgressStore {
   Future<void> saveIntroEnabled(bool on) =>
       _prefs.setBool(_introEnabledKey, on);
 
-  bool loadIntroSeen() => _prefs.getBool(_introSeenKey) ?? false;
+  /// آخر نسخة كبيرة (`appRelease`) شاف فيها المقدّمة الكاملة.
+  String? loadIntroRelease() => _prefs.getString(_introReleaseKey);
 
-  Future<void> saveIntroSeen() => _prefs.setBool(_introSeenKey, true);
+  Future<void> saveIntroRelease(String release) =>
+      _prefs.setString(_introReleaseKey, release);
 
   /// أصوات المكافآت: مطفية من الأصل.
   bool loadSoundsEnabled() => _prefs.getBool(_soundsKey) ?? false;

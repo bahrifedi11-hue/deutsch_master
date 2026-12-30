@@ -768,6 +768,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get aboutDescription => 'Learn German from level A0 to C1.';
 
   @override
+  String get aboutWatchIntro => 'Watch the intro';
+
+  @override
   String get aboutImagesTitle => 'Images and licences';
 
   @override

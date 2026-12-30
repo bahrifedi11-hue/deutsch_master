@@ -1,9 +1,14 @@
-// المقدّمة المتحرّكة: كاملة في أوّل فتحة، قصيرة من بعد، «تخطَّ» ديما،
-// وتتطفى من «حسابي».
+// المقدّمة المتحرّكة: كاملة في أوّل فتحة وبعد تحديث كبير، قصيرة من بعد،
+// «تخطَّ» ديما، تتطفى من «حسابي»، وتتعاود من «حول التطبيق».
+import 'dart:async';
+import 'dart:io';
+
 import 'package:deutsch_master/app.dart';
+import 'package:deutsch_master/app_version.dart';
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/screens/splash/journey_intro.dart';
 import 'package:deutsch_master/screens/splash/splash_screen.dart';
+import 'package:deutsch_master/services/intro_video.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:deutsch_master/widgets/app_nav_bar.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -11,7 +16,40 @@ import 'package:material_ui/material_ui.dart';
 
 import 'helpers.dart';
 
-const _seen = {'intro.seen': true};
+const _seen = {'intro.release': appRelease};
+
+class _FakeVideo implements IntroVideo {
+  final ended = Completer<void>();
+  bool? sound;
+  bool disposed = false;
+
+  @override
+  Widget build() => const SizedBox.expand(key: ValueKey('video'));
+
+  @override
+  Future<void> play({required bool sound}) {
+    this.sound = sound;
+    return ended.future;
+  }
+
+  @override
+  Future<void> dispose() async => disposed = true;
+}
+
+_FakeVideo _useVideo() {
+  final video = _FakeVideo();
+  SplashScreen.loadVideo = () async => video;
+  return video;
+}
+
+Future<void> _openAbout(WidgetTester tester) async {
+  await tester.pumpAndSettle();
+  await tester.tap(find.text('حسابي').last);
+  await tester.pumpAndSettle();
+  await scrollTo(tester, find.byKey(const ValueKey('about-open')));
+  await tapVisible(tester, find.byKey(const ValueKey('about-open')));
+  await tester.pumpAndSettle();
+}
 
 Future<ProgressController> _start(
   WidgetTester tester, {
@@ -42,17 +80,20 @@ Future<Duration> _untilGone(WidgetTester tester) async {
   while (find.byKey(const ValueKey('splash')).evaluate().isNotEmpty) {
     await tester.pump(step);
     time += step;
-    expect(time, lessThan(const Duration(seconds: 6)));
+    expect(time, lessThan(const Duration(seconds: 7)));
   }
   return time;
 }
 
 void main() {
+  // بلا فيديو: الرحلة، حتى كي intro.mp4 يتزاد من بعد.
+  setUp(() => SplashScreen.loadVideo = () async => null);
+
   final splash = find.byKey(const ValueKey('splash'));
   final skip = find.byKey(const ValueKey('intro-skip'));
   final journey = find.byType(JourneyIntro);
 
-  testWidgets('أوّل فتحة: الرحلة ومن بعد اللوغو، قرابة 3 ثواني', (
+  testWidgets('أوّل فتحة: الرحلة ومن بعد اللوغو، قرابة 5 ثواني', (
     tester,
   ) async {
     final progress = await _start(tester);
@@ -61,7 +102,7 @@ void main() {
     expect(find.text('ألمانيا'), findsOneWidget);
     expect(find.text('Lerne Deutsch'), findsOneWidget);
     expect(find.byType(AppNavBar), findsNothing);
-    await tester.pump(const Duration(milliseconds: 2500));
+    await tester.pump(const Duration(milliseconds: 4500));
     expect(find.bySemanticsLabel('Deutsch Master'), findsOneWidget);
     final time = await _untilGone(tester);
     expect(time.inMilliseconds, inInclusiveRange(400, 800));
@@ -90,6 +131,86 @@ void main() {
     expect(time, lessThan(const Duration(milliseconds: 500)));
     expect(find.byType(AppNavBar), findsOneWidget);
     expect(progress.introSeen, isTrue);
+  });
+
+  testWidgets('تحديث كبير: المقدّمة الكاملة ترجع مرّة', (tester) async {
+    final progress = await _start(tester, saved: {'intro.release': '0.9'});
+    expect(journey, findsOneWidget);
+    await _untilGone(tester);
+    expect(progress.introSeen, isTrue);
+  });
+
+  test('appRelease = الرقمين الأوائل من version في pubspec.yaml', () {
+    final version = RegExp(
+      r'^version: (\d+\.\d+)\.',
+      multiLine: true,
+    ).firstMatch(File('pubspec.yaml').readAsStringSync())![1];
+    expect(appRelease, version);
+  });
+
+  testWidgets('الرحلة تعبّي الشاشة، واللوغو على عرضها', (tester) async {
+    await _start(tester);
+    final screen = tester.getSize(splash);
+    expect(tester.getSize(journey), screen);
+    await tester.pump(const Duration(milliseconds: 4600));
+    final logo = tester.getSize(
+      find.descendant(of: splash, matching: find.byType(Image)).last,
+    );
+    expect(logo.width, greaterThan(screen.width * 0.85));
+    await _untilGone(tester);
+  });
+
+  testWidgets('«شاهد المقدّمة» تعاودها كاملة وترجع لـ«حول التطبيق»', (
+    tester,
+  ) async {
+    await _start(tester, saved: {'settings.intro': false});
+    await _openAbout(tester);
+    final watch = find.byKey(const ValueKey('about-intro'));
+    for (final skipIt in [false, true]) {
+      await tester.tap(watch);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(journey, findsOneWidget);
+      if (skipIt) await tester.tap(skip);
+      final time = await _untilGone(tester);
+      expect(time.inMilliseconds, skipIt ? lessThan(600) : greaterThan(4000));
+      expect(watch.hitTestable(), findsOneWidget);
+    }
+    // زرّ الرجوع وسطها يرجّع لنفس الصفحة، وما يسكّرهاش.
+    await tester.tap(watch);
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 4600));
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    expect(watch.hitTestable(), findsOneWidget);
+  });
+
+  testWidgets('كي الفيديو موجود: بلاصة الرحلة، بلا صوت عند الفتح', (
+    tester,
+  ) async {
+    final video = _useVideo();
+    final progress = await _start(tester);
+    expect(find.byKey(const ValueKey('video')), findsOneWidget);
+    expect(journey, findsNothing);
+    expect(skip, findsOneWidget);
+    expect(video.sound, isFalse);
+    video.ended.complete();
+    await _untilGone(tester);
+    expect(find.byType(AppNavBar), findsOneWidget);
+    expect(progress.introSeen, isTrue);
+    await tester.pumpWidget(const SizedBox());
+    expect(video.disposed, isTrue);
+  });
+
+  testWidgets('الفيديو يتخطّى، والفتحة العادية ما تحمّلوش', (tester) async {
+    _useVideo();
+    await _start(tester);
+    await tester.tap(skip);
+    expect(await _untilGone(tester), lessThan(const Duration(seconds: 1)));
+    await tester.pumpWidget(const SizedBox());
+    SplashScreen.loadVideo = () => fail('ما يلزمش يتحمّل');
+    await _start(tester, saved: _seen);
+    await _untilGone(tester);
   });
 
   testWidgets('مطفية: التطبيق في الحين', (tester) async {
