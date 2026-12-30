@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/l10n.dart';
+import '../../models/journey.dart';
 import '../../services/ai_backend.dart';
 import '../../services/subscription_service.dart';
 import '../../state/account_controller.dart';
@@ -10,6 +11,8 @@ import '../../state/subscription_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
+import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
 
 /// في «حسابي»: الاشتراك. مطفي (`AppFeatures.subscription`) = ما يظهر شي.
 class SubscriptionTile extends StatelessWidget {
@@ -108,13 +111,13 @@ class _PaywallScreenState extends State<PaywallScreen> {
     final l10n = context.l10n;
     final controller = SubscriptionScope.maybeOf(context);
     return Scaffold(
-      appBar: AppBar(
-        title: FittedBox(fit: BoxFit.scaleDown, child: Text(l10n.plusName)),
-      ),
+      appBar: SkillAppBar(title: Text(l10n.plusName)),
       body: SafeArea(
         child: ListView(
-          padding: AppSpacing.page,
+          padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
           children: [
+            const _Hero(),
+            const SizedBox(height: 12),
             const _Benefits(),
             const SizedBox(height: 16),
             if (controller != null)
@@ -123,10 +126,19 @@ class _PaywallScreenState extends State<PaywallScreen> {
               else
                 ..._plans(context, controller),
             const SizedBox(height: 16),
-            Text(
-              l10n.plusFreeStays,
+            Row(
               key: const ValueKey('plus-free'),
-              style: Theme.of(context).textTheme.bodyMedium,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Icon(Icons.lock_open_outlined, color: AppColors.reward),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Text(
+                    l10n.plusFreeStays,
+                    style: Theme.of(context).textTheme.bodyMedium,
+                  ),
+                ),
+              ],
             ),
           ],
         ),
@@ -202,6 +214,49 @@ class _PaywallScreenState extends State<PaywallScreen> {
   }
 }
 
+/// آخر الرحلة (برلين) والعنوان.
+class _Hero extends StatelessWidget {
+  const _Hero();
+
+  @override
+  Widget build(BuildContext context) {
+    return AppCard(
+      tone: CardTone.dark,
+      padding: EdgeInsets.zero,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          const ColoredBox(
+            color: AppColors.goldSoft,
+            child: JourneyScene(stage: JourneyStage.arrival),
+          ),
+          Padding(
+            padding: const EdgeInsets.all(18),
+            child: Row(
+              children: [
+                const IconBubble(
+                  icon: Icons.workspace_premium,
+                  background: AppColors.gold,
+                  foreground: AppColors.black,
+                  size: 48,
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Text(
+                    context.l10n.plusHeadline,
+                    style: Theme.of(context).textTheme.titleLarge
+                        ?.copyWith(color: AppColors.onDark),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 /// اللي يتباع برك: ميزة ذكاء اصطناعي مطفية ما تتذكرش.
 class _Benefits extends StatelessWidget {
   const _Benefits();
@@ -212,49 +267,27 @@ class _Benefits extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
     final ai = AccountScope.maybeOf(context)?.ai;
     bool offers(AiFeature f) => ai?.offers(f) ?? false;
+    final benefits = [
+      l10n.plusBenefitLessons,
+      l10n.plusBenefitPractice,
+      if (offers(AiFeature.sentence)) l10n.plusBenefitCorrection,
+      if (offers(AiFeature.writing)) l10n.plusBenefitWriting,
+      if (offers(AiFeature.conversation)) l10n.plusBenefitPartner,
+      if (offers(AiFeature.pronunciation)) l10n.plusBenefitPronunciation,
+    ];
     return AppCard(
-      tone: CardTone.dark,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const Center(
-            child: IconBubble(
-              icon: Icons.workspace_premium,
-              background: AppColors.gold,
-              foreground: AppColors.black,
-              size: 64,
-            ),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            l10n.plusHeadline,
-            textAlign: TextAlign.center,
-            style: textTheme.titleLarge?.copyWith(color: AppColors.onDark),
-          ),
-          const SizedBox(height: 14),
-          for (final text in [
-            l10n.plusBenefitLessons,
-            l10n.plusBenefitPractice,
-            if (offers(AiFeature.sentence)) l10n.plusBenefitCorrection,
-            if (offers(AiFeature.writing)) l10n.plusBenefitWriting,
-            if (offers(AiFeature.conversation)) l10n.plusBenefitPartner,
-            if (offers(AiFeature.pronunciation)) l10n.plusBenefitPronunciation,
-          ])
+          for (final (i, text) in benefits.indexed)
             Padding(
-              padding: const EdgeInsets.only(bottom: 10),
+              padding: EdgeInsets.only(top: i == 0 ? 0 : 12),
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Icon(Icons.check_circle, color: AppColors.rewardOnDark),
+                  const Icon(Icons.check_circle, color: AppColors.reward),
                   const SizedBox(width: 10),
-                  Expanded(
-                    child: Text(
-                      text,
-                      style: textTheme.bodyLarge?.copyWith(
-                        color: AppColors.onDark,
-                      ),
-                    ),
-                  ),
+                  Expanded(child: Text(text, style: textTheme.bodyLarge)),
                 ],
               ),
             ),
@@ -323,14 +356,25 @@ class _PlanCard extends StatelessWidget {
                             : l10n.plusPerMonth(offer.price),
                         style: textTheme.bodyMedium,
                       ),
-                      if (saving case final n?)
-                        Text(
-                          l10n.plusSaving(n),
-                          style: textTheme.bodyMedium?.copyWith(
-                            color: AppColors.reward,
-                            fontWeight: FontWeight.w700,
+                      if (saving case final n?) ...[
+                        const SizedBox(height: 6),
+                        DecoratedBox(
+                          decoration: BoxDecoration(
+                            color: AppColors.gold,
+                            borderRadius: AppRadius.tileAll,
+                          ),
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 10,
+                              vertical: 4,
+                            ),
+                            child: Text(
+                              l10n.plusSaving(n),
+                              style: textTheme.titleSmall,
+                            ),
                           ),
                         ),
+                      ],
                     ],
                   ),
                 ),

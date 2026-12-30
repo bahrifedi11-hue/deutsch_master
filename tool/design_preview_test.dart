@@ -31,6 +31,7 @@ import 'package:deutsch_master/screens/listening/listening_screen.dart';
 import 'package:deutsch_master/screens/profile/about_screen.dart';
 import 'package:deutsch_master/screens/reading/reading_list_screen.dart';
 import 'package:deutsch_master/screens/reading/reading_screen.dart';
+import 'package:deutsch_master/screens/subscription/paywall_screen.dart';
 import 'package:deutsch_master/screens/vocabulary/review_screen.dart';
 import 'package:deutsch_master/screens/vocabulary/vocabulary_screen.dart';
 import 'package:deutsch_master/screens/vocabulary/word_match_screen.dart';
@@ -45,6 +46,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../test/helpers.dart';
+import '../test/subscription_test.dart' show FakeStore;
 
 /// طالب في A1 بنشاط أسبوعين (مثال).
 final _student = <String, Object>{
@@ -111,8 +113,19 @@ Future<ProgressController> _open(
   bool onboarded = true,
   AppLanguage language = AppLanguage.arabic,
   FakeAuth? auth,
+  FakeStore? store,
 }) async {
-  final c = await pumpApp(tester, saved ?? _student, onboarded, auth);
+  final c = await pumpApp(
+    tester,
+    saved ?? _student,
+    onboarded,
+    auth,
+    null,
+    null,
+    null,
+    null,
+    store,
+  );
   // هاتف 360×800 بشريط فوقاني.
   tester.view
     ..physicalSize = const Size(1080, 2400)
@@ -273,7 +286,7 @@ void main() {
   for (final language in AppLanguage.values) {
     _shot('profile-${language.code}', (tester) async {
       final code = language.code;
-      final c = await _open(tester, language: language);
+      final c = await _open(tester, language: language, store: FakeStore());
       final lesson = c.levelDefinitions[1].lessons.first;
       for (final e in lesson.exercises.take(3)) {
         await c.recordAnswer(lesson, LessonPart.grammar, e, correct: false);
@@ -290,6 +303,7 @@ void main() {
       final screens = <String, Future<void> Function()>{
         'mistakes': () => MistakesScreen.open(context),
         'about': () => AboutScreen.open(context),
+        'plus': () => PaywallScreen.open(context),
       };
       for (final MapEntry(key: name, value: open) in screens.entries) {
         unawaited(open());
