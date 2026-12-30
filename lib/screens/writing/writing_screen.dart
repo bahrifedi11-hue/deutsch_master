@@ -11,6 +11,7 @@ import '../../widgets/app_card.dart';
 import '../../widgets/reward_motion.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
+import '../../widgets/skill_page.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/translation_gate.dart';
 import '../lesson/exercise_view.dart';
@@ -115,16 +116,7 @@ class _WritingScreenState extends State<WritingScreen> {
         if (s != _Step.model || unit.model.isNotEmpty) s,
     ];
     return Scaffold(
-      appBar: AppBar(
-        // عنوان طويل يصغر، ما يتقصّش بـ«…».
-        title: FittedBox(fit: BoxFit.scaleDown, child: Text(unit.title)),
-        actions: [
-          Padding(
-            padding: const EdgeInsetsDirectional.only(end: 16),
-            child: LevelCodeBadge(code: part.levelCode),
-          ),
-        ],
-      ),
+      appBar: SkillAppBar(title: Text(unit.title), levelCode: part.levelCode),
       body: _finishedText != null
           ? _Finished(
               part: part,
@@ -135,7 +127,12 @@ class _WritingScreenState extends State<WritingScreen> {
             )
           : Column(
               children: [
-                _StepBar(steps: steps, current: _step, onSelect: _go),
+                SkillStepBar(
+                  iconsOnly: true,
+                  current: _step,
+                  onSelect: _go,
+                  steps: [for (final s in steps) _stepOf(context, s)],
+                ),
                 Expanded(child: _content(context, part, unit)),
               ],
             ),
@@ -264,78 +261,16 @@ class _WritingScreenState extends State<WritingScreen> {
 
 /// الخطوات أيقونات (خمسة ما يتساوعوش بنصوصهم على شاشة صغيرة): الحالية
 /// بالأحمر، واسمها في رأس الخطوة.
-class _StepBar extends StatelessWidget {
-  const _StepBar({
-    required this.steps,
-    required this.current,
-    required this.onSelect,
-  });
-
-  final List<_Step> steps;
-  final _Step current;
-  final ValueChanged<_Step> onSelect;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 8, 20, 4),
-      child: Row(
-        children: [
-          for (final step in steps) ...[
-            if (step != steps.first) const SizedBox(width: 8),
-            Expanded(
-              child: Tooltip(
-                message: switch (step) {
-                  _Step.task => l10n.writingStepTask,
-                  _Step.phrases => l10n.writingStepPhrases,
-                  _Step.exercises => l10n.writingStepExercises,
-                  _Step.model => l10n.writingStepModel,
-                  _Step.write => l10n.writingStepWrite,
-                },
-                child: Semantics(
-                  button: true,
-                  selected: step == current,
-                  child: Material(
-                    color: step == current ? AppColors.red : AppColors.surface,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: AppRadius.tileAll,
-                      side: BorderSide(
-                        color: step == current
-                            ? AppColors.red
-                            : AppColors.divider,
-                      ),
-                    ),
-                    clipBehavior: Clip.antiAlias,
-                    child: InkWell(
-                      key: ValueKey('writing-step-${step.name}'),
-                      onTap: () => onSelect(step),
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(vertical: 11),
-                        child: Icon(
-                          switch (step) {
-                            _Step.task => Icons.assignment_outlined,
-                            _Step.phrases => Icons.format_quote,
-                            _Step.exercises => Icons.extension_outlined,
-                            _Step.model => Icons.article_outlined,
-                            _Step.write => Icons.edit_outlined,
-                          },
-                          size: 24,
-                          color: step == current
-                              ? AppColors.white
-                              : AppColors.textPrimary,
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ],
-        ],
-      ),
-    );
-  }
+(_Step, Key, IconData, String) _stepOf(BuildContext context, _Step step) {
+  final l10n = context.l10n;
+  final (icon, label) = switch (step) {
+    _Step.task => (Icons.assignment_outlined, l10n.writingStepTask),
+    _Step.phrases => (Icons.format_quote, l10n.writingStepPhrases),
+    _Step.exercises => (Icons.extension_outlined, l10n.writingStepExercises),
+    _Step.model => (Icons.article_outlined, l10n.writingStepModel),
+    _Step.write => (Icons.edit_outlined, l10n.writingStepWrite),
+  };
+  return (step, ValueKey('writing-step-${step.name}'), icon, label);
 }
 
 class _Phrases extends StatelessWidget {

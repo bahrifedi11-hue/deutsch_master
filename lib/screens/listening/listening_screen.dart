@@ -10,6 +10,7 @@ import '../../widgets/answer_option.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
+import '../../widgets/skill_page.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/task_finished.dart';
 import '../../widgets/translation_gate.dart';
@@ -139,16 +140,7 @@ class _ListeningScreenState extends State<ListeningScreen> {
     final unit = ProgressScope.of(context).listeningUnits
         .firstWhere((u) => u.id == widget.unitId);
     return Scaffold(
-      appBar: AppBar(
-        // عنوان طويل يصغر، ما يتقصّش بـ«…».
-        title: FittedBox(fit: BoxFit.scaleDown, child: Text(unit.title)),
-        actions: [
-          Padding(
-            padding: const EdgeInsetsDirectional.only(end: 16),
-            child: LevelCodeBadge(code: unit.levelCode),
-          ),
-        ],
-      ),
+      appBar: SkillAppBar(title: Text(unit.title), levelCode: unit.levelCode),
       body: KeyedSubtree(
         key: ValueKey((_step, _checked)),
         child: switch (_step) {

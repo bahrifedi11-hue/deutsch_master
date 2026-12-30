@@ -11,6 +11,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
@@ -188,30 +189,15 @@ class _StudyScreenState extends State<StudyScreen> {
     final buttonLabel = _isLast ? widget.finishLabel : l10n.next;
     return SecureScreen(
       child: Scaffold(
-        appBar: AppBar(
-          leading: IconButton(
-            icon: const Icon(Icons.close),
-            tooltip: l10n.close,
-            onPressed: () => Navigator.of(context).pop(),
-          ),
+        appBar: SkillAppBar(
+          closeTooltip: l10n.close,
+          levelCode: widget.lesson.levelCode,
           title: Text(
             l10n.lessonNumber(
               ProgressScope.of(context).lessonNumber(widget.lesson),
             ),
           ),
-          bottom: PreferredSize(
-            preferredSize: const Size.fromHeight(6),
-            child: Padding(
-              padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(4),
-                child: LinearProgressIndicator(
-                  value: _index / widget._steps.length,
-                  minHeight: 6,
-                ),
-              ),
-            ),
-          ),
+          progress: _index / widget._steps.length,
         ),
         body: JourneyBackdrop(
           levelCode: widget.lesson.levelCode,
@@ -248,14 +234,11 @@ class _StudyScreenState extends State<StudyScreen> {
               child: Column(
                 children: [
                   const SizedBox(height: 32),
-                  const CircleAvatar(
-                    radius: 44,
-                    backgroundColor: AppColors.goldSoft,
-                    child: Icon(
-                      Icons.fitness_center,
-                      size: 40,
-                      color: AppColors.reward,
-                    ),
+                  const IconBubble(
+                    icon: Icons.fitness_center,
+                    background: AppColors.gold,
+                    foreground: AppColors.black,
+                    size: 88,
                   ),
                   const SizedBox(height: 20),
                   Text(title, style: Theme.of(context).textTheme.headlineSmall),
@@ -305,11 +288,13 @@ class SectionView extends StatelessWidget {
       children: [
         MixedText(section.title, style: textTheme.headlineSmall),
         const SizedBox(height: 14),
-        MixedText(
-          section.body,
-          style: textTheme.bodyLarge?.copyWith(
-            height: 1.7,
-            color: AppColors.textPrimary,
+        AppCard(
+          child: MixedText(
+            section.body,
+            style: textTheme.bodyLarge?.copyWith(
+              height: 1.7,
+              color: AppColors.textPrimary,
+            ),
           ),
         ),
         if (section.phrases.isNotEmpty) ...[

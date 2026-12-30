@@ -10,7 +10,9 @@ import '../../models/lesson_status.dart';
 import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/app_card.dart';
 import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
 import '../../widgets/step_layout.dart';
 import '../subscription/plus_gate.dart';
 import 'exercise_view.dart';
@@ -111,28 +113,11 @@ class _QuizScreenState extends State<QuizScreen> {
         : l10n.vocabularyQuiz;
     return SecureScreen(
       child: Scaffold(
-        appBar: AppBar(
-          leading: IconButton(
-            icon: const Icon(Icons.close),
-            tooltip: l10n.close,
-            onPressed: () => Navigator.of(context).pop(),
-          ),
+        appBar: SkillAppBar(
+          closeTooltip: l10n.close,
+          levelCode: _lesson.levelCode,
           title: Text(title),
-          bottom: PreferredSize(
-            preferredSize: const Size.fromHeight(6),
-            child: Padding(
-              padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(4),
-                child: LinearProgressIndicator(
-                  value: result != null
-                      ? 1
-                      : (_index + 1) / (questions.length + 1),
-                  minHeight: 6,
-                ),
-              ),
-            ),
-          ),
+          progress: result != null ? 1 : (_index + 1) / (questions.length + 1),
         ),
         body: JourneyBackdrop(
           levelCode: _lesson.levelCode,
@@ -165,10 +150,11 @@ class _QuizScreenState extends State<QuizScreen> {
       child: Column(
         children: [
           const SizedBox(height: 32),
-          const CircleAvatar(
-            radius: 44,
-            backgroundColor: AppColors.goldSoft,
-            child: Icon(Icons.quiz_outlined, size: 44, color: AppColors.reward),
+          const IconBubble(
+            icon: Icons.quiz_outlined,
+            background: AppColors.gold,
+            foreground: AppColors.black,
+            size: 88,
           ),
           const SizedBox(height: 20),
           Text(title, style: textTheme.headlineSmall),
@@ -287,10 +273,11 @@ class _QuizResultView extends StatelessWidget {
       child: Column(
         children: [
           const SizedBox(height: 24),
-          Icon(
-            passed ? Icons.emoji_events_outlined : Icons.refresh,
-            size: 72,
-            color: passed ? AppColors.reward : AppColors.wrong,
+          IconBubble(
+            icon: passed ? Icons.emoji_events_outlined : Icons.refresh,
+            background: passed ? AppColors.gold : AppColors.wrongSoft,
+            foreground: passed ? AppColors.black : AppColors.wrong,
+            size: 88,
           ),
           const SizedBox(height: 12),
           Text(

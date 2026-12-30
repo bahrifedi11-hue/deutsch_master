@@ -12,7 +12,9 @@ import 'helpers.dart';
 Future<void> openFirstLesson(WidgetTester tester) async {
   await tester.tap(find.text('تعلّم'));
   await tester.pumpAndSettle();
-  await tapVisible(tester, find.byKey(ValueKey('lesson-${a0Alphabet.id}')));
+  final lesson = find.byKey(ValueKey('lesson-${a0Alphabet.id}'));
+  await scrollTo(tester, lesson);
+  await tapVisible(tester, lesson);
 }
 
 void main() {
@@ -21,12 +23,13 @@ void main() {
     await tester.tap(find.text('تعلّم'));
     await tester.pumpAndSettle();
 
+    final week = find.byKey(const ValueKey('level-week-A0'));
+    await scrollTo(tester, week);
+    expect(tester.widget<Text>(week).data, 'الأسبوع 1 من 3');
+    // الدروس تحت لافتة المرحلة.
+    await scrollTo(tester, find.text('متاح'));
     expect(find.text('متاح'), findsOneWidget);
     expect(find.text('مقفل · أكمل الدرس السابق'), findsWidgets);
-    expect(
-      tester.widget<Text>(find.byKey(const ValueKey('level-week-A0'))).data,
-      'الأسبوع 1 من 3',
-    );
   });
 
   testWidgets('بعد كل جواب في التمارين يظهر التفسير', (tester) async {

@@ -18,6 +18,7 @@ import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/speech_problem.dart';
+import '../../widgets/skill_page.dart';
 import '../../widgets/step_layout.dart';
 import '../subscription/plus_gate.dart';
 import '../../models/journey.dart';
@@ -303,7 +304,10 @@ class _ReadingScreenState extends State<ReadingScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: GermanText(passage.title)),
+      appBar: SkillAppBar(
+        title: GermanText(passage.title),
+        levelCode: passage.levelCode,
+      ),
       // مفتاح لكل مرحلة (ولنتيجة القراءة بالصوت): كل وحدة تبدا من فوق، موش
       // من بلاصة السكرول متاع اللي قبلها.
       body: KeyedSubtree(

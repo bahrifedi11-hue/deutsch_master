@@ -21,6 +21,19 @@ import 'package:deutsch_master/screens/journey/journey_arrival_screen.dart';
 import 'package:deutsch_master/screens/lesson/lesson_screen.dart';
 import 'package:deutsch_master/screens/onboarding/onboarding_screen.dart';
 import 'package:deutsch_master/screens/placement/placement_screen.dart';
+import 'package:deutsch_master/screens/conversation/conversation_list_screen.dart';
+import 'package:deutsch_master/screens/conversation/conversation_screen.dart';
+import 'package:deutsch_master/screens/lesson/quiz_screen.dart';
+import 'package:deutsch_master/screens/lesson/study_screen.dart';
+import 'package:deutsch_master/screens/listening/listening_list_screen.dart';
+import 'package:deutsch_master/screens/listening/listening_screen.dart';
+import 'package:deutsch_master/screens/reading/reading_list_screen.dart';
+import 'package:deutsch_master/screens/reading/reading_screen.dart';
+import 'package:deutsch_master/screens/vocabulary/review_screen.dart';
+import 'package:deutsch_master/screens/vocabulary/vocabulary_screen.dart';
+import 'package:deutsch_master/screens/vocabulary/word_match_screen.dart';
+import 'package:deutsch_master/screens/writing/writing_list_screen.dart';
+import 'package:deutsch_master/screens/writing/writing_screen.dart';
 import 'package:deutsch_master/services/speaker.dart';
 import 'package:deutsch_master/state/progress_controller.dart';
 import 'package:deutsch_master/widgets/app_nav_bar.dart';
@@ -193,6 +206,64 @@ void main() {
         await tester.pumpAndSettle();
       }
       await shoot(tester, 'comeback1-$code');
+    });
+  }
+
+  // الدروس والمهارات (المرحلة 7).
+  for (final language in [AppLanguage.arabic, AppLanguage.french]) {
+    _shot('skills-${language.code}', (tester) async {
+      useFakeSpeakButtons();
+      final c = await _open(tester, language: language);
+      final context = tester.element(find.byType(AppNavBar));
+      c.developerMode = true;
+      await tester.pumpAndSettle();
+      await tester.runAsync(c.refreshContent);
+      await tester.pumpAndSettle();
+      final level = c.levelDefinitions[1];
+      final lesson = level.lessons.first;
+      final part = c.writingParts('A1').last;
+      final screens = <String, Future<void> Function()>{
+        'lesson': () => LessonScreen.open(context, lesson),
+        'grammar': () =>
+            StudyScreen.openStudy(context, lesson, LessonPart.grammar),
+        'words': () =>
+            StudyScreen.openStudy(context, lesson, LessonPart.vocabulary),
+        'quiz': () => QuizScreen.open(context, lesson, LessonPart.grammar),
+        'match': () => WordMatchScreen.open(context, lesson),
+        'vocabulary': () => VocabularyScreen.open(context, level),
+        'review': () => ReviewScreen.open(context, level),
+        'listening-list': () => ListeningListScreen.open(context, 'A1'),
+        'listening': () =>
+            ListeningScreen.open(context, c.listeningFor('A1').first),
+        'reading-list': () => ReadingListScreen.open(context, level),
+        'reading': () => ReadingScreen.open(context, level.readings.first),
+        'conversation-list': () => ConversationListScreen.open(context, 'A1'),
+        'conversation': () => ConversationScreen.open(
+          context,
+          c.conversationsFor('A1').first,
+          'A1',
+        ),
+        'writing-list': () => WritingListScreen.open(context, 'A1'),
+        'writing': () => WritingScreen.open(context, part, part.units.first),
+      };
+      for (final MapEntry(key: name, value: open) in screens.entries) {
+        unawaited(open());
+        await tester.pumpAndSettle();
+        if (name == 'quiz') {
+          await tester.tap(find.byType(FilledButton));
+          await tester.pumpAndSettle();
+        }
+        if (name == 'match') {
+          await tester.tap(find.byKey(const ValueKey('match-word-0')));
+          await tester.tap(find.byKey(const ValueKey('match-meaning-0')));
+          await tester.tap(find.byKey(const ValueKey('match-word-2')));
+          await tester.pump(const Duration(milliseconds: 400));
+        }
+        await shoot(tester, 'p7-${language.code}-$name');
+        Navigator.of(context).popUntil((r) => r.isFirst);
+        await tester.pumpAndSettle();
+      }
+      c.developerMode = false;
     });
   }
 

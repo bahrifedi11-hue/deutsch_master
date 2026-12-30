@@ -3,11 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../models/writing.dart';
 import '../../state/progress_controller.dart';
-import '../../theme/app_colors.dart';
-import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
-import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
 import '../subscription/plus_gate.dart';
 import 'writing_screen.dart';
 
@@ -54,77 +52,36 @@ class WritingListScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final parts = progress.writingParts(levelCode);
     final total = parts.fold(0, (n, p) => n + p.units.length);
     final done = progress.writingDone(levelCode);
     final tasks = progress.dailyWriting(levelCode);
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(l10n.writingTitle(GermanText.isolate(levelCode))),
-      ),
-      body: JourneyBackdrop(
-        levelCode: levelCode,
-        child: ListView(
-          padding: EdgeInsets.fromLTRB(
-            20,
-            8,
-            20,
-            24 + MediaQuery.paddingOf(context).bottom,
-          ),
+    return SkillListPage(
+      title: l10n.writingTitle(GermanText.isolate(levelCode)),
+      levelCode: levelCode,
+      icon: Icons.edit_outlined,
+      summary: l10n.conversationDoneOf(done, l10n.countTasksOblique(total)),
+      summaryKey: const ValueKey('writing-done'),
+      value: total == 0 ? 0 : done / total,
+      tasks: tasks,
+      note: l10n.writingListIntro,
+      children: dailySections(
+        context,
+        tasks: tasks,
+        tile: (set, locked) => Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            AppCard(
-              tone: CardTone.dark,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    l10n.conversationDoneOf(
-                      done,
-                      l10n.countTasksOblique(total),
-                    ),
-                    key: const ValueKey('writing-done'),
-                    style: textTheme.titleLarge?.copyWith(
-                      color: AppColors.rewardOnDark,
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  AppProgressBar(
-                    value: total == 0 ? 0 : done / total,
-                    onDark: true,
-                  ),
-                  const SizedBox(height: 10),
-                  DailyRemaining(tasks, color: AppColors.onDark),
-                  const SizedBox(height: 4),
-                  Text(
-                    l10n.writingListIntro,
-                    style: textTheme.bodySmall?.copyWith(
-                      color: AppColors.onDarkMuted,
-                    ),
-                  ),
-                ],
+            for (final (i, (part, unit)) in set.indexed) ...[
+              if (i > 0) const SizedBox(height: 10),
+              _UnitTile(
+                part: part,
+                unit: unit,
+                progress: progress,
+                locked: locked,
               ),
-            ),
-            ...dailySections(
-              context,
-              tasks: tasks,
-              tile: (set, locked) => Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  for (final (i, (part, unit)) in set.indexed) ...[
-                    if (i > 0) const SizedBox(height: 10),
-                    _UnitTile(
-                      part: part,
-                      unit: unit,
-                      progress: progress,
-                      locked: locked,
-                    ),
-                  ],
-                ],
-              ),
-            ),
+            ],
           ],
         ),
       ),
@@ -149,7 +106,6 @@ class _UnitTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final translated = progress.isTranslated(unit.id);
     final done = progress.isWritingDone(unit);
     final open = translated && locked == null;
@@ -162,59 +118,22 @@ class _UnitTile extends StatelessWidget {
             ? context.l10n.conversationDone
             : null);
 
-    return AppCard(
+    return SkillTile(
       key: ValueKey('writing-${unit.id}'),
-      tone: open ? CardTone.white : CardTone.locked,
+      icon: writingIcon(part.kind),
+      titleGerman: unit.titleGerman,
+      title: translated ? unit.title : null,
+      details:
+          '${l10n.writingPart(part.number)} · '
+          '${l10n.writingKind(part.kind)} · '
+          '${writingTarget(context, part)}',
+      status: status,
+      open: open,
+      locked: locked != null,
+      done: done,
       onTap: locked != null
           ? null
           : () => WritingScreen.open(context, part, unit),
-      child: Row(
-        children: [
-          // المكتمل ✓ أحمر، والباقي أيقونة النوع.
-          IconBubble(
-            icon: locked != null
-                ? Icons.lock_outline
-                : done
-                ? Icons.check
-                : writingIcon(part.kind),
-            background: !open
-                ? AppColors.neutralGray
-                : done
-                ? AppColors.doneSoft
-                : AppColors.red,
-            foreground: !open
-                ? AppColors.locked
-                : done
-                ? AppColors.done
-                : AppColors.white,
-          ),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                GermanText(unit.titleGerman, style: textTheme.titleMedium),
-                if (translated) Text(unit.title, style: textTheme.bodyMedium),
-                Text(
-                  '${l10n.writingPart(part.number)} · '
-                  '${l10n.writingKind(part.kind)} · '
-                  '${writingTarget(context, part)}',
-                  style: textTheme.bodySmall,
-                ),
-                if (status != null)
-                  Text(
-                    status,
-                    style: textTheme.bodySmall?.copyWith(
-                      color: open ? AppColors.done : null,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-              ],
-            ),
-          ),
-          if (locked == null) const Icon(Icons.chevron_right),
-        ],
-      ),
     );
   }
 }

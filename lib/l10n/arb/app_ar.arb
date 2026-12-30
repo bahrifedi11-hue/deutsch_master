@@ -1057,6 +1057,29 @@
     }
   },
   "stageVocabularyStudyInfo": "الكلمات بالصوت والمثال، ثم تمارين مع التفسير",
+  "wordMatchTitle": "اربط الكلمات",
+  "wordMatchInfo": "تمرين إضافي بلا نتيجة",
+  "wordMatchPrompt": "اربط كل كلمة بمعناها",
+  "wordMatchRound": "الجولة {round} من {total}",
+  "@wordMatchRound": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "wordMatchDone": "أحسنت! ربطت {words} بمعانيها.",
+  "@wordMatchDone": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
+  "wordMatchAgain": "العب مرة أخرى",
   "stageSupport": "تمارين الدعم",
   "stageSupportInfo": "على ما أخطأت فيه، قبل المحاولة التالية",
   "grammarQuiz": "اختبار القواعد",

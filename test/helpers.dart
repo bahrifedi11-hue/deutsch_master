@@ -615,6 +615,8 @@ Future<void> scrollTo(WidgetTester tester, Finder finder) async {
 }
 
 Future<void> tapVisible(WidgetTester tester, Finder finder) async {
+  // عنصر بعيد في قائمة: ما يتبناش قبل السكرول.
+  if (finder.evaluate().isEmpty) await scrollTo(tester, finder);
   await tester.ensureVisible(finder);
   await tester.pumpAndSettle();
   await tester.tap(finder);

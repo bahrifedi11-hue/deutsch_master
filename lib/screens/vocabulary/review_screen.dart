@@ -8,6 +8,7 @@ import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/step_layout.dart';
@@ -60,21 +61,10 @@ class _ReviewScreenState extends State<ReviewScreen> {
     final cards = _cards!;
     final finished = _index >= cards.length;
     return Scaffold(
-      appBar: AppBar(
+      appBar: SkillAppBar(
         title: Text(context.l10n.dailyReview),
-        bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(6),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(horizontal: 20),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(4),
-              child: LinearProgressIndicator(
-                value: cards.isEmpty ? 1 : _index / cards.length,
-                minHeight: 6,
-              ),
-            ),
-          ),
-        ),
+        levelCode: widget.level.code,
+        progress: cards.isEmpty ? 1 : _index / cards.length,
       ),
       body: JourneyBackdrop(
         levelCode: widget.level.code,
@@ -213,7 +203,12 @@ class _ReviewScreenState extends State<ReviewScreen> {
       child: Column(
         children: [
           const SizedBox(height: 32),
-          const Icon(Icons.style_outlined, size: 64, color: AppColors.reward),
+          const IconBubble(
+            icon: Icons.style_outlined,
+            background: AppColors.gold,
+            foreground: AppColors.black,
+            size: 88,
+          ),
           const SizedBox(height: 16),
           Text(
             total == 0

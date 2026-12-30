@@ -3,11 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../models/listening.dart';
 import '../../state/progress_controller.dart';
-import '../../theme/app_colors.dart';
-import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
-import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
 import '../subscription/plus_gate.dart';
 import 'listening_screen.dart';
 
@@ -40,66 +38,28 @@ class ListeningListScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final units = progress.listeningFor(levelCode);
     final tasks = progress.dailyListening(levelCode);
     final done = progress.listeningDone(levelCode);
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(l10n.listeningTitle(GermanText.isolate(levelCode))),
+    return SkillListPage(
+      title: l10n.listeningTitle(GermanText.isolate(levelCode)),
+      levelCode: levelCode,
+      icon: Icons.headphones,
+      summary: l10n.conversationDoneOf(
+        done,
+        l10n.countExercisesOblique(units.length),
       ),
-      body: JourneyBackdrop(
-        levelCode: levelCode,
-        child: ListView(
-          padding: EdgeInsets.fromLTRB(
-            20,
-            8,
-            20,
-            24 + MediaQuery.paddingOf(context).bottom,
-          ),
-          children: [
-            AppCard(
-              tone: CardTone.dark,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    l10n.conversationDoneOf(
-                      done,
-                      l10n.countExercisesOblique(units.length),
-                    ),
-                    key: const ValueKey('listening-done'),
-                    style: textTheme.titleLarge?.copyWith(
-                      color: AppColors.rewardOnDark,
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  AppProgressBar(
-                    value: units.isEmpty ? 0 : done / units.length,
-                    onDark: true,
-                  ),
-                  const SizedBox(height: 10),
-                  DailyRemaining(tasks, color: AppColors.onDark),
-                  const SizedBox(height: 4),
-                  Text(
-                    l10n.listeningListIntro,
-                    style: textTheme.bodySmall?.copyWith(
-                      color: AppColors.onDarkMuted,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            ...dailySections(
-              context,
-              tasks: tasks,
-              tile: (unit, locked) =>
-                  _UnitTile(unit: unit, progress: progress, locked: locked),
-            ),
-          ],
-        ),
+      summaryKey: const ValueKey('listening-done'),
+      value: units.isEmpty ? 0 : done / units.length,
+      tasks: tasks,
+      note: l10n.listeningListIntro,
+      children: dailySections(
+        context,
+        tasks: tasks,
+        tile: (unit, locked) =>
+            _UnitTile(unit: unit, progress: progress, locked: locked),
       ),
     );
   }
@@ -117,7 +77,6 @@ class _UnitTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final textTheme = Theme.of(context).textTheme;
     final translated = progress.isTranslated(unit.id);
     final done = progress.isListeningDone(unit);
     final open = translated && locked == null;
@@ -128,51 +87,17 @@ class _UnitTile extends StatelessWidget {
             : done
             ? l10n.conversationDone
             : null);
-    return AppCard(
+    return SkillTile(
       key: ValueKey('listening-${unit.id}'),
-      tone: open ? CardTone.white : CardTone.locked,
+      icon: listeningIcon(unit.kind),
+      titleGerman: unit.titleGerman,
+      title: translated ? unit.title : null,
+      details: l10n.listeningKind(unit.kind),
+      status: status,
+      open: open,
+      locked: locked != null,
+      done: done,
       onTap: locked != null ? null : () => ListeningScreen.open(context, unit),
-      child: Row(
-        children: [
-          IconBubble(
-            icon: locked != null
-                ? Icons.lock_outline
-                : done
-                ? Icons.check
-                : listeningIcon(unit.kind),
-            background: !open
-                ? AppColors.neutralGray
-                : done
-                ? AppColors.doneSoft
-                : AppColors.red,
-            foreground: !open
-                ? AppColors.locked
-                : done
-                ? AppColors.done
-                : AppColors.white,
-          ),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                GermanText(unit.titleGerman, style: textTheme.titleMedium),
-                if (translated) Text(unit.title, style: textTheme.bodyMedium),
-                Text(l10n.listeningKind(unit.kind), style: textTheme.bodySmall),
-                if (status != null)
-                  Text(
-                    status,
-                    style: textTheme.bodySmall?.copyWith(
-                      color: open ? AppColors.done : null,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-              ],
-            ),
-          ),
-          if (locked == null) const Icon(Icons.chevron_right),
-        ],
-      ),
     );
   }
 }

@@ -35,6 +35,7 @@ import 'package:deutsch_master/screens/reading/reading_screen.dart';
 import 'package:deutsch_master/screens/subscription/paywall_screen.dart';
 import 'package:deutsch_master/screens/vocabulary/review_screen.dart';
 import 'package:deutsch_master/screens/vocabulary/vocabulary_screen.dart';
+import 'package:deutsch_master/screens/vocabulary/word_match_screen.dart';
 import 'package:deutsch_master/screens/writing/writing_list_screen.dart';
 import 'package:deutsch_master/screens/writing/writing_screen.dart';
 import 'package:deutsch_master/services/ai_backend.dart';
@@ -79,6 +80,7 @@ final _doors = <String, (List<String>?, _Open)>{
   ),
   'امتحان شامل': (null, (c, l) => ExamScreen.open(c, l.levelExams.first)),
   'آخر امتحان شامل': (null, (c, l) => ExamScreen.open(c, l.levelExams.last)),
+  'ربط الكلمات': (null, (c, l) => WordMatchScreen.open(c, l.lessons.first)),
   'قائمة الكلمات': (null, VocabularyScreen.open),
   'بطاقات المراجعة': (null, ReviewScreen.open),
   'قائمة النصوص': (null, ReadingListScreen.open),

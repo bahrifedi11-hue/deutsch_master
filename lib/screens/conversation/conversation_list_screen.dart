@@ -3,11 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../models/conversation.dart';
 import '../../state/progress_controller.dart';
-import '../../theme/app_colors.dart';
-import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
-import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
 import '../subscription/plus_gate.dart';
 import 'conversation_screen.dart';
 
@@ -45,71 +43,31 @@ class ConversationListScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final topics = progress.conversationsFor(levelCode);
     final tasks = progress.dailyConversations(levelCode);
     final done = progress.conversationsDone(levelCode);
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(
-          context.l10n.conversationTitle(GermanText.isolate(levelCode)),
-        ),
+    return SkillListPage(
+      title: context.l10n.conversationTitle(GermanText.isolate(levelCode)),
+      levelCode: levelCode,
+      icon: Icons.forum_outlined,
+      summary: context.l10n.conversationDoneOf(
+        done,
+        context.l10n.countTopicsOblique(topics.length),
       ),
-      body: JourneyBackdrop(
-        levelCode: levelCode,
-        child: ListView(
-          padding: EdgeInsets.fromLTRB(
-            20,
-            8,
-            20,
-            24 + MediaQuery.paddingOf(context).bottom,
-          ),
-          children: [
-            AppCard(
-              tone: CardTone.dark,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    context.l10n.conversationDoneOf(
-                      done,
-                      context.l10n.countTopicsOblique(topics.length),
-                    ),
-                    key: const ValueKey('conversations-done'),
-                    style: textTheme.titleLarge?.copyWith(
-                      color: AppColors.rewardOnDark,
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  AppProgressBar(
-                    value: topics.isEmpty ? 0 : done / topics.length,
-                    onDark: true,
-                  ),
-                  const SizedBox(height: 10),
-                  DailyRemaining(tasks, color: AppColors.onDark),
-                  const SizedBox(height: 4),
-                  Text(
-                    context.l10n.conversationIntro,
-                    style: textTheme.bodySmall?.copyWith(
-                      color: AppColors.onDarkMuted,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            ...dailySections(
-              context,
-              tasks: tasks,
-              tile: (topic, locked) => _TopicTile(
-                topic: topic,
-                levelCode: levelCode,
-                progress: progress,
-                locked: locked,
-              ),
-            ),
-          ],
+      summaryKey: const ValueKey('conversations-done'),
+      value: topics.isEmpty ? 0 : done / topics.length,
+      tasks: tasks,
+      note: context.l10n.conversationIntro,
+      children: dailySections(
+        context,
+        tasks: tasks,
+        tile: (topic, locked) => _TopicTile(
+          topic: topic,
+          levelCode: levelCode,
+          progress: progress,
+          locked: locked,
         ),
       ),
     );
@@ -133,7 +91,6 @@ class _TopicTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final translated = progress.isTranslated(topic.id);
     final done = progress.isConversationDone(topic, levelCode);
     final open = translated && locked == null;
@@ -145,53 +102,18 @@ class _TopicTile extends StatelessWidget {
             ? context.l10n.conversationDone
             : null);
 
-    return AppCard(
+    return SkillTile(
       key: ValueKey('topic-${topic.id}'),
-      tone: open ? CardTone.white : CardTone.locked,
+      icon: conversationIcon(topic.id),
+      titleGerman: topic.titleGerman,
+      title: translated ? topic.title : null,
+      status: status,
+      open: open,
+      locked: locked != null,
+      done: done,
       onTap: locked != null
           ? null
           : () => ConversationScreen.open(context, topic, levelCode),
-      child: Row(
-        children: [
-          // المكتمل ✓ أحمر، والباقي أيقونة الموضوع.
-          IconBubble(
-            icon: locked != null
-                ? Icons.lock_outline
-                : done
-                ? Icons.check
-                : conversationIcon(topic.id),
-            background: !open
-                ? AppColors.neutralGray
-                : done
-                ? AppColors.doneSoft
-                : AppColors.red,
-            foreground: !open
-                ? AppColors.locked
-                : done
-                ? AppColors.done
-                : AppColors.white,
-          ),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                GermanText(topic.titleGerman, style: textTheme.titleMedium),
-                if (translated) Text(topic.title, style: textTheme.bodyMedium),
-                if (status != null)
-                  Text(
-                    status,
-                    style: textTheme.bodySmall?.copyWith(
-                      color: open ? AppColors.done : null,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-              ],
-            ),
-          ),
-          if (locked == null) const Icon(Icons.chevron_right),
-        ],
-      ),
     );
   }
 }

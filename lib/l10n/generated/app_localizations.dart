@@ -1969,6 +1969,42 @@ abstract class AppLocalizations {
   /// **'الكلمات بالصوت والمثال، ثم تمارين مع التفسير'**
   String get stageVocabularyStudyInfo;
 
+  /// No description provided for @wordMatchTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اربط الكلمات'**
+  String get wordMatchTitle;
+
+  /// No description provided for @wordMatchInfo.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمرين إضافي بلا نتيجة'**
+  String get wordMatchInfo;
+
+  /// No description provided for @wordMatchPrompt.
+  ///
+  /// In ar, this message translates to:
+  /// **'اربط كل كلمة بمعناها'**
+  String get wordMatchPrompt;
+
+  /// No description provided for @wordMatchRound.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجولة {round} من {total}'**
+  String wordMatchRound(int round, int total);
+
+  /// No description provided for @wordMatchDone.
+  ///
+  /// In ar, this message translates to:
+  /// **'أحسنت! ربطت {words} بمعانيها.'**
+  String wordMatchDone(String words);
+
+  /// No description provided for @wordMatchAgain.
+  ///
+  /// In ar, this message translates to:
+  /// **'العب مرة أخرى'**
+  String get wordMatchAgain;
+
   /// No description provided for @stageSupport.
   ///
   /// In ar, this message translates to:

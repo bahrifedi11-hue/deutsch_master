@@ -1523,6 +1523,28 @@ class AppLocalizationsEn extends AppLocalizations {
       'Words with audio and an example, then exercises with feedback';
 
   @override
+  String get wordMatchTitle => 'Match the words';
+
+  @override
+  String get wordMatchInfo => 'Extra exercise, no score';
+
+  @override
+  String get wordMatchPrompt => 'Match each word with its meaning';
+
+  @override
+  String wordMatchRound(int round, int total) {
+    return 'Round $round of $total';
+  }
+
+  @override
+  String wordMatchDone(String words) {
+    return 'Well done! You matched $words with their meanings.';
+  }
+
+  @override
+  String get wordMatchAgain => 'Play again';
+
+  @override
   String get stageSupport => 'Support exercises';
 
   @override

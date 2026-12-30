@@ -1603,6 +1603,28 @@ class AppLocalizationsAr extends AppLocalizations {
       'الكلمات بالصوت والمثال، ثم تمارين مع التفسير';
 
   @override
+  String get wordMatchTitle => 'اربط الكلمات';
+
+  @override
+  String get wordMatchInfo => 'تمرين إضافي بلا نتيجة';
+
+  @override
+  String get wordMatchPrompt => 'اربط كل كلمة بمعناها';
+
+  @override
+  String wordMatchRound(int round, int total) {
+    return 'الجولة $round من $total';
+  }
+
+  @override
+  String wordMatchDone(String words) {
+    return 'أحسنت! ربطت $words بمعانيها.';
+  }
+
+  @override
+  String get wordMatchAgain => 'العب مرة أخرى';
+
+  @override
   String get stageSupport => 'تمارين الدعم';
 
   @override

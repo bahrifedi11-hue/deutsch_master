@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../models/exercise.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/speak_button.dart';
 import '../../widgets/step_layout.dart';
@@ -240,9 +241,9 @@ class _ExerciseViewState extends State<ExerciseView> {
             hintTextDirection: Directionality.of(context),
             filled: true,
             fillColor: AppColors.surface,
-            border: OutlineInputBorder(borderRadius: BorderRadius.circular(16)),
+            border: OutlineInputBorder(borderRadius: AppRadius.buttonAll),
             disabledBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(16),
+              borderRadius: AppRadius.buttonAll,
               borderSide: BorderSide(color: borderColor, width: 1.5),
             ),
           ),
@@ -282,7 +283,7 @@ class _ExerciseViewState extends State<ExerciseView> {
           padding: const EdgeInsets.all(18),
           decoration: BoxDecoration(
             color: AppColors.surface,
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: AppRadius.buttonAll,
             border: Border.all(color: AppColors.divider),
           ),
           child: Column(
@@ -352,7 +353,9 @@ class _ExerciseViewState extends State<ExerciseView> {
         const SizedBox(height: 8),
         MixedText(
           e.translation,
-          style: textTheme.titleMedium?.copyWith(color: AppColors.primary),
+          style: textTheme.titleMedium?.copyWith(
+            color: AppColors.textSecondary,
+          ),
         ),
         const SizedBox(height: 16),
         Container(
@@ -360,7 +363,7 @@ class _ExerciseViewState extends State<ExerciseView> {
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
             color: AppColors.surface,
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: AppRadius.buttonAll,
             border: Border.all(color: borderColor, width: 1.5),
           ),
           child: _GermanWrap(
@@ -410,14 +413,14 @@ class _GermanPromptBox extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 18, horizontal: 16),
       decoration: BoxDecoration(
-        color: AppColors.lightGray,
-        borderRadius: BorderRadius.circular(16),
+        color: AppColors.darkCard,
+        borderRadius: AppRadius.buttonAll,
       ),
       child: GermanText(
         text,
         textAlign: TextAlign.center,
         style: Theme.of(context).textTheme.headlineSmall
-            ?.copyWith(color: AppColors.black),
+            ?.copyWith(color: AppColors.onDark),
       ),
     );
   }
@@ -458,7 +461,7 @@ class _WordChip extends StatelessWidget {
     return Material(
       color: selected ? AppColors.selectedSoft : AppColors.surface,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: AppRadius.tileAll,
         side: BorderSide(
           color: selected ? AppColors.selected : AppColors.divider,
           width: 1.5,
@@ -520,7 +523,7 @@ class _OptionTile extends StatelessWidget {
     return Material(
       color: bg,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: AppRadius.tileAll,
         side: BorderSide(
           color: border,
           width: state == _OptionState.idle ? 1.5 : 2,
@@ -603,7 +606,7 @@ class _Feedback extends StatelessWidget {
       constraints: const BoxConstraints(maxHeight: 320),
       decoration: BoxDecoration(
         color: correct ? AppColors.correctSoft : AppColors.wrongSoft,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: AppRadius.tileAll,
       ),
       child: SingleChildScrollView(
         child: Column(

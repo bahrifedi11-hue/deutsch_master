@@ -4,11 +4,9 @@ import '../../data/course.dart';
 import '../../l10n/l10n.dart';
 import '../../models/reading.dart';
 import '../../state/progress_controller.dart';
-import '../../theme/app_colors.dart';
-import '../../widgets/app_card.dart';
 import '../../widgets/daily_section.dart';
 import '../../widgets/german_text.dart';
-import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
 import '../subscription/plus_gate.dart';
 import 'reading_screen.dart';
 
@@ -38,65 +36,35 @@ class ReadingListScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final progress = ProgressScope.of(context);
     final readings = level.readings;
     final tasks = progress.dailyReadings(level);
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(context.l10n.readingTitle(GermanText.isolate(level.code))),
+    final passed = progress.passedReadings(level);
+    return SkillListPage(
+      title: context.l10n.readingTitle(GermanText.isolate(level.code)),
+      levelCode: level.code,
+      icon: Icons.menu_book_outlined,
+      summary: context.l10n.readingsPassed(
+        passed,
+        context.l10n.countTextsOblique(readings.length),
       ),
-      body: JourneyBackdrop(
-        levelCode: level.code,
-        child: ListView(
-          // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
-          padding: EdgeInsets.fromLTRB(
-            20,
-            8,
-            20,
-            24 + MediaQuery.paddingOf(context).bottom,
-          ),
-          children: [
-            // القراءة لونها ذهبي.
-            AppCard(
-              tone: CardTone.gold,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    context.l10n.readingsPassed(
-                      progress.passedReadings(level),
-                      context.l10n.countTextsOblique(readings.length),
-                    ),
-                    key: const ValueKey('readings-passed'),
-                    style: textTheme.titleLarge,
-                  ),
-                  const SizedBox(height: 4),
-                  DailyRemaining(tasks),
-                  const SizedBox(height: 4),
-                  Text(
-                    context.l10n.readingIntro(
-                      readingQuizPassPercent,
-                      readAloudPassPercent,
-                    ),
-                    style: textTheme.bodySmall,
-                  ),
-                ],
-              ),
-            ),
-            ...dailySections(
-              context,
-              tasks: tasks,
-              lockedBy: (r) => readingLockedBy(context, r),
-              tile: (passage, locked) => _ReadingTile(
-                passage: passage,
-                number: readings.indexOf(passage) + 1,
-                progress: progress,
-                locked: locked,
-              ),
-            ),
-          ],
+      summaryKey: const ValueKey('readings-passed'),
+      value: readings.isEmpty ? 0 : passed / readings.length,
+      tasks: tasks,
+      note: context.l10n.readingIntro(
+        readingQuizPassPercent,
+        readAloudPassPercent,
+      ),
+      children: dailySections(
+        context,
+        tasks: tasks,
+        lockedBy: (r) => readingLockedBy(context, r),
+        tile: (passage, locked) => _ReadingTile(
+          passage: passage,
+          number: readings.indexOf(passage) + 1,
+          progress: progress,
+          locked: locked,
         ),
       ),
     );
@@ -120,7 +88,6 @@ class _ReadingTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final unlocked = locked == null;
     final result = progress.readingResult(passage);
     final passed = result?.passed ?? false;
@@ -137,52 +104,18 @@ class _ReadingTile extends StatelessWidget {
       status = context.l10n.readingStatus(result.quizPercent, aloud);
     }
 
-    return AppCard(
+    return SkillTile(
       key: ValueKey('reading-${passage.id}'),
-      tone: unlocked ? CardTone.white : CardTone.locked,
+      icon: Icons.menu_book_outlined,
+      number: number,
+      titleGerman: passage.title,
+      title: passage.titleTranslation,
+      details: passed ? null : status,
+      status: passed ? status : null,
+      open: unlocked,
+      locked: !unlocked,
+      done: passed,
       onTap: unlocked ? () => ReadingScreen.open(context, passage) : null,
-      child: Row(
-        children: [
-          // الناجح ✓ أحمر، المفتوح رقمو في دائرة حمراء، المقفول رمادي.
-          CircleAvatar(
-            radius: 22,
-            backgroundColor: passed
-                ? AppColors.doneSoft
-                : unlocked
-                ? AppColors.red
-                : AppColors.neutralGray,
-            child: passed
-                ? const Icon(Icons.check, color: AppColors.done)
-                : unlocked
-                ? Text(
-                    '$number',
-                    style: const TextStyle(
-                      color: AppColors.white,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  )
-                : const Icon(Icons.lock_outline, color: AppColors.locked),
-          ),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                GermanText(passage.title, style: textTheme.titleMedium),
-                Text(passage.titleTranslation, style: textTheme.bodyMedium),
-                Text(
-                  status,
-                  style: textTheme.bodySmall?.copyWith(
-                    color: passed ? AppColors.done : null,
-                    fontWeight: passed ? FontWeight.w700 : null,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          if (unlocked) const Icon(Icons.chevron_right),
-        ],
-      ),
     );
   }
 }

@@ -7,10 +7,16 @@ import '../../models/lesson_status.dart';
 import '../../services/screen_guard.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_tokens.dart';
+import '../../widgets/app_card.dart';
+import '../../widgets/brand.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/journey_art.dart';
+import '../../widgets/skill_page.dart';
+import '../../widgets/tab_page.dart';
 import '../../widgets/translation_gate.dart';
 import '../subscription/plus_gate.dart';
+import '../vocabulary/word_match_screen.dart';
 import 'quiz_screen.dart';
 import 'study_screen.dart';
 
@@ -56,70 +62,88 @@ class LessonScreen extends StatelessWidget {
 
     return SecureScreen(
       child: Scaffold(
-        appBar: AppBar(
-          leading: IconButton(
-            icon: const Icon(Icons.close),
-            tooltip: l10n.lessonClose,
-            onPressed: () => Navigator.of(context).pop(),
-          ),
-          // العنوان الكامل تحت: هنا يتقصّ على الشاشات الصغار.
+        appBar: SkillAppBar(
+          closeTooltip: l10n.lessonClose,
+          levelCode: lesson.levelCode,
+          // العنوان الكامل في اللوحة تحت: هنا يتقصّ على الشاشات الصغار.
           title: Text(l10n.lessonNumber(progress.lessonNumber(lesson))),
         ),
         body: JourneyBackdrop(
           levelCode: lesson.levelCode,
           child: ListView(
             // تحت: مسافة أزرار الهاتف، باش آخر عنصر ما يتغطّاش.
-            padding: EdgeInsets.fromLTRB(
-              20,
-              8,
-              20,
-              24 + MediaQuery.paddingOf(context).bottom,
+            padding: EdgeInsets.only(
+              bottom: 24 + MediaQuery.paddingOf(context).bottom,
             ),
             children: [
-              Text(lesson.title, style: textTheme.headlineSmall),
-              GermanText(
-                lesson.titleGerman,
-                style: textTheme.titleMedium?.copyWith(
-                  color: AppColors.primary,
+              BrandPanel(
+                padding: const EdgeInsets.fromLTRB(20, 8, 20, 40),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Text(
+                      lesson.title,
+                      style: textTheme.headlineSmall?.copyWith(
+                        color: AppColors.onDark,
+                      ),
+                    ),
+                    GermanText(
+                      lesson.titleGerman,
+                      style: textTheme.titleMedium?.copyWith(
+                        color: AppColors.rewardOnDark,
+                      ),
+                    ),
+                  ],
                 ),
               ),
-              const SizedBox(height: 16),
-              if (review)
-                _Banner(
-                  key: const ValueKey('lesson-review-banner'),
-                  icon: Icons.replay,
-                  color: AppColors.reward,
-                  background: AppColors.goldSoft,
-                  text: l10n.lessonReviewBanner,
+              Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.pageHorizontal,
                 ),
-              if (done) ...[
-                _Banner(
-                  key: const ValueKey('lesson-done-banner'),
-                  icon: Icons.check_circle,
-                  color: AppColors.done,
-                  background: AppColors.doneSoft,
-                  text: l10n.lessonDoneBanner,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    const SizedBox(height: 16),
+                    if (review)
+                      _Banner(
+                        key: const ValueKey('lesson-review-banner'),
+                        icon: Icons.replay,
+                        color: AppColors.reward,
+                        background: AppColors.goldSoft,
+                        text: l10n.lessonReviewBanner,
+                      ),
+                    if (done) ...[
+                      _Banner(
+                        key: const ValueKey('lesson-done-banner'),
+                        icon: Icons.check_circle,
+                        color: AppColors.done,
+                        background: AppColors.doneSoft,
+                        text: l10n.lessonDoneBanner,
+                      ),
+                      if (nextStatus == LessonStatus.unlocked) ...[
+                        FilledButton(
+                          key: const ValueKey('lesson-next'),
+                          onPressed: () =>
+                              LessonScreen.replaceWith(context, next!),
+                          style: FilledButton.styleFrom(
+                            minimumSize: const Size.fromHeight(48),
+                          ),
+                          child: Text(l10n.lessonNext),
+                        ),
+                        const SizedBox(height: 12),
+                      ] else if (nextStatus == LessonStatus.tomorrow)
+                        _Banner(
+                          icon: Icons.bedtime_outlined,
+                          color: AppColors.locked,
+                          background: AppColors.lockedSurface,
+                          text: l10n.lessonNextTomorrow,
+                        ),
+                    ],
+                    for (final part in LessonPart.values)
+                      _PartCard(lesson: lesson, part: part, progress: progress),
+                  ],
                 ),
-                if (nextStatus == LessonStatus.unlocked) ...[
-                  FilledButton(
-                    key: const ValueKey('lesson-next'),
-                    onPressed: () => LessonScreen.replaceWith(context, next!),
-                    style: FilledButton.styleFrom(
-                      minimumSize: const Size.fromHeight(48),
-                    ),
-                    child: Text(l10n.lessonNext),
-                  ),
-                  const SizedBox(height: 12),
-                ] else if (nextStatus == LessonStatus.tomorrow)
-                  _Banner(
-                    icon: Icons.bedtime_outlined,
-                    color: AppColors.locked,
-                    background: AppColors.lockedSurface,
-                    text: l10n.lessonNextTomorrow,
-                  ),
-              ],
-              for (final part in LessonPart.values)
-                _PartCard(lesson: lesson, part: part, progress: progress),
+              ),
             ],
           ),
         ),
@@ -144,20 +168,21 @@ class _Banner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Card(
-      color: background,
-      margin: const EdgeInsetsDirectional.only(bottom: 12),
-      child: Padding(
-        padding: const EdgeInsets.all(14),
-        child: Row(
-          children: [
-            Icon(icon, color: color),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Text(text, style: Theme.of(context).textTheme.bodyMedium),
-            ),
-          ],
-        ),
+    return Container(
+      margin: const EdgeInsets.only(bottom: 12),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: background,
+        borderRadius: AppRadius.tileAll,
+      ),
+      child: Row(
+        children: [
+          Icon(icon, color: color),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(text, style: Theme.of(context).textTheme.bodyMedium),
+          ),
+        ],
       ),
     );
   }
@@ -177,7 +202,6 @@ class _PartCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final textTheme = Theme.of(context).textTheme;
     final l10n = context.l10n;
     final track = progress.track(lesson, part);
     final grammar = part == LessonPart.grammar;
@@ -220,17 +244,14 @@ class _PartCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            grammar
+          SectionHeading(
+            title: grammar
                 ? l10n.lessonPartGrammar
                 : l10n.lessonPartVocabulary(
                     l10n.countWords(lesson.words.length),
                   ),
-            style: textTheme.titleLarge?.copyWith(
-              color: open ? null : AppColors.locked,
-            ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 10),
           if (track.mustRestudy)
             _Banner(
               key: ValueKey('restudy-$name'),
@@ -277,6 +298,15 @@ class _PartCard extends StatelessWidget {
                 ? () => QuizScreen.open(context, lesson, part)
                 : null,
           ),
+          // تمرين إضافي بلا نتيجة: يظهر بعد ما يتعلّم الكلمات.
+          if (!grammar && open && (track.studied || track.passed))
+            _StageTile(
+              key: const ValueKey('stage-word-match'),
+              icon: Icons.join_inner,
+              title: l10n.wordMatchTitle,
+              subtitle: l10n.wordMatchInfo,
+              onTap: () => WordMatchScreen.open(context, lesson),
+            ),
         ],
       ),
     );
@@ -308,49 +338,47 @@ class _StageTile extends StatelessWidget {
     final (Color bg, Color fg, IconData shown) = done
         ? (AppColors.doneSoft, AppColors.done, Icons.check)
         : !enabled
-        ? (AppColors.lockedSurface, AppColors.locked, Icons.lock_outline)
+        ? (AppColors.neutralGray, AppColors.locked, Icons.lock_outline)
         : highlight
         ? (AppColors.primary, AppColors.white, icon)
         : (AppColors.primarySoft, AppColors.primary, icon);
-    return Card(
-      color: enabled ? AppColors.surface : AppColors.lockedSurface,
-      margin: const EdgeInsetsDirectional.only(bottom: 10),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: AppCard(
+        tone: enabled ? CardTone.white : CardTone.locked,
+        padding: const EdgeInsets.all(14),
         onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(14),
-          child: Row(
-            children: [
-              CircleAvatar(
-                radius: 22,
-                backgroundColor: bg,
-                child: Icon(shown, color: fg),
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: textTheme.titleMedium?.copyWith(
-                        color: enabled ? null : AppColors.locked,
-                      ),
+        child: Row(
+          children: [
+            IconBubble(icon: shown, background: bg, foreground: fg, size: 48),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    title,
+                    style: textTheme.titleMedium?.copyWith(
+                      color: enabled ? null : AppColors.locked,
                     ),
-                    const SizedBox(height: 2),
-                    Text(
-                      subtitle,
-                      style: textTheme.bodySmall?.copyWith(
-                        color: enabled ? AppColors.primary : AppColors.locked,
-                        fontWeight: FontWeight.w700,
-                      ),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    subtitle,
+                    style: textTheme.bodySmall?.copyWith(
+                      color: done
+                          ? AppColors.done
+                          : highlight
+                          ? AppColors.primary
+                          : AppColors.textSecondary,
+                      fontWeight: FontWeight.w700,
                     ),
-                  ],
-                ),
+                  ),
+                ],
               ),
-            ],
-          ),
+            ),
+            if (enabled) const Icon(Icons.chevron_right),
+          ],
         ),
       ),
     );

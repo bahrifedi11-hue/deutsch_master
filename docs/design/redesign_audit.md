@@ -20,7 +20,7 @@
 | بطاقات المستويات الستّة | `level_map.dart`، `learn_screen.dart` | 6 |
 | القواعد، المفردات، الاختبارات | `lesson/`، `vocabulary/` | 7 |
 | الاستماع، القراءة، الكتابة، المحادثة | `listening/`، `reading/`، `writing/`، `conversation/` | 7 |
-| ربط الكلمات | **ما فماش** (يتزاد كتمرين إضافي بلا نتيجة) | 7 |
+| ربط الكلمات | `vocabulary/word_match_screen.dart` (تمرين إضافي بلا نتيجة) | 7 |
 | التقدّم والشارات | `motivation_cards.dart` (في «حسابي») | 5 نقل، 8 تصميم |
 | حسابي، الإعدادات، الإشعارات | `profile/` | 8 |
 | الاشتراك (مطفي) | `paywall_screen.dart` | 8 |

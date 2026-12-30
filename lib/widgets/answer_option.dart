@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
+import '../theme/app_tokens.dart';
 import 'german_text.dart';
 
 /// خيار جواب ألماني: أسود كي يتختار، وبعد التصحيح ذهبي ✓ ولا أحمر ✗.
@@ -35,8 +36,11 @@ class AnswerOption extends StatelessWidget {
     return Material(
       color: fill,
       shape: RoundedRectangleBorder(
-        side: BorderSide(color: color, width: selected ? 2 : 1),
-        borderRadius: BorderRadius.circular(12),
+        side: BorderSide(
+          color: color,
+          width: selected || state != null ? 2 : 1.5,
+        ),
+        borderRadius: AppRadius.tileAll,
       ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(

@@ -1525,6 +1525,28 @@ class AppLocalizationsFr extends AppLocalizations {
       'Les mots avec le son et un exemple, puis des exercices corrigés';
 
   @override
+  String get wordMatchTitle => 'Associe les mots';
+
+  @override
+  String get wordMatchInfo => 'Exercice en plus, sans note';
+
+  @override
+  String get wordMatchPrompt => 'Associe chaque mot à son sens';
+
+  @override
+  String wordMatchRound(int round, int total) {
+    return 'Tour $round sur $total';
+  }
+
+  @override
+  String wordMatchDone(String words) {
+    return 'Bravo ! Tu as associé $words à leur sens.';
+  }
+
+  @override
+  String get wordMatchAgain => 'Rejouer';
+
+  @override
   String get stageSupport => 'Exercices de soutien';
 
   @override

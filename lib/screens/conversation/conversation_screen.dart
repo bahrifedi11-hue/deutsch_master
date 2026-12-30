@@ -6,11 +6,11 @@ import '../../models/daily_tasks.dart';
 import '../../models/lesson.dart';
 import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
-import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/pronunciation_sheet.dart';
 import '../../widgets/speak_button.dart';
+import '../../widgets/skill_page.dart';
 import '../../widgets/step_layout.dart';
 import '../../widgets/task_finished.dart';
 import '../../widgets/translation_gate.dart';
@@ -101,15 +101,9 @@ class _ConversationScreenState extends State<ConversationScreen> {
         .firstWhere((t) => t.id == widget.topicId);
     final unit = topic.unit(widget.levelCode);
     return Scaffold(
-      appBar: AppBar(
-        // عنوان طويل يصغر، ما يتقصّش بـ«…».
-        title: FittedBox(fit: BoxFit.scaleDown, child: Text(topic.title)),
-        actions: [
-          Padding(
-            padding: const EdgeInsetsDirectional.only(end: 16),
-            child: LevelCodeBadge(code: widget.levelCode),
-          ),
-        ],
+      appBar: SkillAppBar(
+        title: Text(topic.title),
+        levelCode: widget.levelCode,
       ),
       body: _finished
           ? _Finished(
@@ -119,7 +113,35 @@ class _ConversationScreenState extends State<ConversationScreen> {
             )
           : Column(
               children: [
-                _StepBar(current: _step, onSelect: _go),
+                SkillStepBar(
+                  current: _step,
+                  onSelect: _go,
+                  steps: [
+                    for (final (step, icon, label) in [
+                      (
+                        _Step.dialogue,
+                        Icons.forum_outlined,
+                        context.l10n.conversationStepDialogue,
+                      ),
+                      (
+                        _Step.phrases,
+                        Icons.format_quote,
+                        context.l10n.conversationStepPhrases,
+                      ),
+                      (
+                        _Step.questions,
+                        Icons.mic_none,
+                        context.l10n.conversationStepQuestions,
+                      ),
+                    ])
+                      (
+                        step,
+                        ValueKey('conversation-step-${step.name}'),
+                        icon,
+                        label,
+                      ),
+                  ],
+                ),
                 Expanded(child: _content(context, topic, unit)),
               ],
             ),
@@ -199,72 +221,6 @@ class _ConversationScreenState extends State<ConversationScreen> {
 }
 
 /// الخطوات الثلاثة: الحالية بالأحمر، والأخرى بيضاء بحدّ رمادي.
-class _StepBar extends StatelessWidget {
-  const _StepBar({required this.current, required this.onSelect});
-
-  final _Step current;
-  final ValueChanged<_Step> onSelect;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 8, 20, 4),
-      child: Row(
-        children: [
-          for (final (step, label) in [
-            (_Step.dialogue, l10n.conversationStepDialogue),
-            (_Step.phrases, l10n.conversationStepPhrases),
-            (_Step.questions, l10n.conversationStepQuestions),
-          ]) ...[
-            if (step != _Step.dialogue) const SizedBox(width: 8),
-            Expanded(
-              child: Semantics(
-                button: true,
-                selected: step == current,
-                child: Material(
-                  color: step == current ? AppColors.red : AppColors.surface,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: AppRadius.tileAll,
-                    side: BorderSide(
-                      color: step == current
-                          ? AppColors.red
-                          : AppColors.divider,
-                    ),
-                  ),
-                  clipBehavior: Clip.antiAlias,
-                  child: InkWell(
-                    key: ValueKey('conversation-step-${step.name}'),
-                    onTap: () => onSelect(step),
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 6,
-                        vertical: 12,
-                      ),
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        child: Text(
-                          label,
-                          style: TextStyle(
-                            fontWeight: FontWeight.w700,
-                            color: step == current
-                                ? AppColors.white
-                                : AppColors.textPrimary,
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ],
-        ],
-      ),
-    );
-  }
-}
-
 /// جملة مفيدة: يسمعها، ويتدرّب على نطقها.
 class _PhraseCard extends StatelessWidget {
   const _PhraseCard({required this.index, required this.phrase});
