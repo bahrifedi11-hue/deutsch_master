@@ -1925,6 +1925,13 @@ class ProgressController extends ChangeNotifier {
     await Future.wait([...saves, _store.saveListeningDone(_listeningDone)]);
   }
 
+  /// كمّل جولات «اربط الكلمات» في درس: [Xp.wordMatch] مرّة وحدة لكل درس.
+  Future<void> completeWordMatch(Lesson lesson) async {
+    final saves = _activity([('match:${lesson.id}', Xp.wordMatch)]);
+    notifyListeners();
+    await Future.wait(saves);
+  }
+
   // ── الكتابة ──────────────────────────────────────────────────────────
 
   /// أجزاء الكتابة في [levelCode] بلغة الشرح.

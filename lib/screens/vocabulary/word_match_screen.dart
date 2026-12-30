@@ -6,21 +6,25 @@ import 'package:material_ui/material_ui.dart';
 import '../../l10n/l10n.dart';
 import '../../models/journey.dart';
 import '../../models/lesson.dart';
+import '../../models/motivation.dart';
 import '../../models/word.dart';
 import '../../services/screen_guard.dart';
+import '../../state/progress_controller.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_tokens.dart';
 import '../../widgets/app_card.dart';
 import '../../widgets/cheer.dart';
 import '../../widgets/german_text.dart';
 import '../../widgets/journey_art.dart';
+import '../../widgets/reward_motion.dart';
 import '../../widgets/skill_page.dart';
 import '../../widgets/step_layout.dart';
 import '../subscription/plus_gate.dart';
 
 /// «اربط الكلمات»: تمرين إضافي على كلمات الدرس، 5 كلمات في كل جولة. الكلمة
-/// الألمانية ومعناها: ضغطة على كل وحدة. **بلا نتيجة**: ما يتسجّل شي، لا XP
-/// ولا دفتر أخطاء، وما يقفل ما يفتح شي.
+/// الألمانية ومعناها: ضغطة على كل وحدة. **بلا نتيجة**: لا نسبة ولا
+/// دفتر أخطاء، وما يقفل ما يفتح شي. الجولات الكل: [Xp.wordMatch] مرّة وحدة
+/// لكل درس.
 class WordMatchScreen extends StatefulWidget {
   const WordMatchScreen({super.key, required this.lesson});
 
@@ -60,6 +64,9 @@ class _WordMatchScreenState extends State<WordMatchScreen> {
   int? _meaning;
   _Miss? _miss;
   Timer? _missTimer;
+
+  /// اللي خذاه بالحق: 0 كي يعاود الدرس نفسو ولا وصل للحدّ اليومي.
+  int _earnedXp = 0;
 
   static const _missTime = Duration(milliseconds: 700);
 
@@ -120,10 +127,19 @@ class _WordMatchScreenState extends State<WordMatchScreen> {
     });
   }
 
-  void _next() => setState(() {
-    _round++;
-    _deal();
-  });
+  void _next() {
+    if (_round == _rounds.length - 1) {
+      final progress = ProgressScope.of(context);
+      final before = progress.xpToday;
+      // الـ XP يتزاد في الحين، والحفظ وراه.
+      progress.completeWordMatch(widget.lesson).ignore();
+      _earnedXp = progress.xpToday - before;
+    }
+    setState(() {
+      _round++;
+      _deal();
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -251,6 +267,17 @@ class _WordMatchScreenState extends State<WordMatchScreen> {
             textAlign: TextAlign.center,
             style: textTheme.titleLarge,
           ),
+          if (_earnedXp > 0) ...[
+            const SizedBox(height: 12),
+            EarnedXp(
+              key: const ValueKey('match-xp'),
+              xp: _earnedXp,
+              style: textTheme.headlineSmall?.copyWith(
+                color: AppColors.reward,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ],
           const SizedBox(height: 16),
           CheerBanner(
             levelCode: widget.lesson.levelCode,

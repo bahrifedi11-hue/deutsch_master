@@ -1,9 +1,11 @@
 // «اربط الكلمات» (بلا نتيجة)، وقوائم المهارات بالشكل الجديد على شاشة صغيرة.
+import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
 
 import 'package:deutsch_master/models/app_language.dart';
 import 'package:deutsch_master/models/lesson.dart';
+import 'package:deutsch_master/models/motivation.dart';
 import 'package:deutsch_master/models/word.dart';
 import 'package:deutsch_master/screens/conversation/conversation_list_screen.dart';
 import 'package:deutsch_master/screens/conversation/conversation_screen.dart';
@@ -20,7 +22,6 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 import 'helpers.dart';
 
@@ -31,10 +32,14 @@ Future<void> _openMatch(WidgetTester tester, Lesson lesson) async {
   await tester.pumpAndSettle();
 }
 
-/// كل شي محفوظ على الهاتف.
-Future<Map<String, Object?>> _saved() async {
-  final prefs = await SharedPreferences.getInstance();
-  return {for (final k in prefs.getKeys()) k: prefs.get(k)};
+Future<void> _playRounds(WidgetTester tester, int rounds) async {
+  for (var round = 0; round < rounds; round++) {
+    for (var i = 0; i < WordMatchScreen.pairsPerRound; i++) {
+      await tapVisible(tester, _key('match-word-$i'));
+      await tapVisible(tester, _key('match-meaning-$i'));
+    }
+    await tapVisible(tester, _key('match-next'));
+  }
 }
 
 Icon? _icon(WidgetTester tester, Finder card) => tester
@@ -82,23 +87,36 @@ void main() {
     );
   });
 
-  testWidgets('التمرين كامل: ما يتسجّل شي، ويتعاود', (tester) async {
+  testWidgets('الجولات الكل: 5 XP مرّة وحدة للدرس', (tester) async {
     final c = await pumpApp(tester);
-    final before = await _saved();
     final xp = c.xpToday;
     await _openMatch(tester, c.levelDefinitions.first.lessons.first);
-    for (var round = 0; round < WordMatchScreen.maxRounds; round++) {
-      for (var i = 0; i < WordMatchScreen.pairsPerRound; i++) {
-        await tapVisible(tester, _key('match-word-$i'));
-        await tapVisible(tester, _key('match-meaning-$i'));
-      }
-      await tapVisible(tester, _key('match-next'));
-    }
+    await _playRounds(tester, WordMatchScreen.maxRounds - 1);
+    expect(c.xpToday, xp, reason: 'قبل آخر جولة');
+    await _playRounds(tester, 1);
     expect(_key('match-done'), findsOneWidget);
-    expect(await _saved(), before);
-    expect(c.xpToday, xp);
+    expect(_key('match-xp'), findsOneWidget);
+    expect(c.xpToday, xp + Xp.wordMatch);
+
     await tapVisible(tester, _key('match-again'));
-    expect(_key('match-word-0'), findsOneWidget);
+    await _playRounds(tester, WordMatchScreen.maxRounds);
+    expect(_key('match-done'), findsOneWidget);
+    expect(_key('match-xp'), findsNothing);
+    expect(c.xpToday, xp + Xp.wordMatch);
+  });
+
+  testWidgets('وصل لحدّ النهار: ما يزيد شي', (tester) async {
+    final c = await pumpApp(tester, {
+      'motivation': jsonEncode({
+        'xp': {'2026-12-03': Xp.dailyCap},
+      }),
+    });
+    expect(c.xpToday, Xp.dailyCap);
+    await _openMatch(tester, c.levelDefinitions.first.lessons.first);
+    await _playRounds(tester, WordMatchScreen.maxRounds);
+    expect(_key('match-done'), findsOneWidget);
+    expect(_key('match-xp'), findsNothing);
+    expect(c.xpToday, Xp.dailyCap);
   });
 
   testWidgets('في الدرس: يظهر بعد تعلّم الكلمات برك', (tester) async {

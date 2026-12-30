@@ -323,6 +323,7 @@ int _xpOf(String key) => switch (key.split(':').first) {
   'conversation' => Xp.conversation,
   'writing' => Xp.writing,
   'listening' => Xp.listening,
+  'match' => Xp.wordMatch,
   // `challenge:<اليوم>:<الرقم>:<XP>`، والمعارك `battle-<الرمز>` و`win-<الرمز>`
   // في بلاصة الرقم.
   'challenge' => int.tryParse(key.split(':').last) ?? 0,

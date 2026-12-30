@@ -23,6 +23,9 @@ abstract final class Xp {
   static const writing = 30;
   static const listening = 20;
 
+  /// «اربط الكلمات»: الجولات الكل، مرّة لكل درس.
+  static const wordMatch = 5;
+
   /// «تحدّي ضدّ الوقت» ([challengeXp])، [challengeDailyCap] في النهار.
   static const challengeWon = 10;
   static const challengeTried = 5;
