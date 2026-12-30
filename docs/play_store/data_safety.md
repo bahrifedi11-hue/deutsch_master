@@ -30,7 +30,7 @@
 | Does your app collect or share any of the required user data types? | **Yes** (الحساب الاختياري فقط) |
 | Is all of the user data collected by your app encrypted in transit? | **Yes** |
 | Which account creation methods does your app support? | Username and password (البريد)، وOAuth (Google) |
-| Delete account URL | الصفحة مكتوبة (`delete_account.html`)، **ناقص**: بريد التواصل ونشرها على رابط عام (شرط Google Play) |
+| Delete account URL | الصفحة مكتوبة (`delete_account.html`)، وفيها بريد التواصل؛ **ناقص**: نشرها على رابط عام (شرط Google Play) |
 | Do you provide a way for users to request that their data is deleted? | **Yes** (من داخل التطبيق، أو بالبريد) |
 
 ### البيانات المصرّح بها

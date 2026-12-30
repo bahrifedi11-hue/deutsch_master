@@ -781,6 +781,19 @@ class AppLocalizationsFr extends AppLocalizations {
   String get aboutLicenses => 'Textes des licences';
 
   @override
+  String get aboutContactTitle => 'Contact';
+
+  @override
+  String get aboutContactText =>
+      'Une question, un problème ou une remarque ? Écris-nous à :';
+
+  @override
+  String get aboutContactCopy => 'Copier l’adresse';
+
+  @override
+  String get aboutContactCopied => 'Adresse e-mail copiée.';
+
+  @override
   String get continueTitle => 'Reprendre là où tu en étais';
 
   @override

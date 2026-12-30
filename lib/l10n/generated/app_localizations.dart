@@ -781,6 +781,30 @@ abstract class AppLocalizations {
   /// **'نصوص التراخيص'**
   String get aboutLicenses;
 
+  /// No description provided for @aboutContactTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'التواصل'**
+  String get aboutContactTitle;
+
+  /// No description provided for @aboutContactText.
+  ///
+  /// In ar, this message translates to:
+  /// **'لأي سؤال أو مشكلة أو ملاحظة، راسلنا على:'**
+  String get aboutContactText;
+
+  /// No description provided for @aboutContactCopy.
+  ///
+  /// In ar, this message translates to:
+  /// **'نسخ البريد'**
+  String get aboutContactCopy;
+
+  /// No description provided for @aboutContactCopied.
+  ///
+  /// In ar, this message translates to:
+  /// **'نُسخ البريد الإلكتروني.'**
+  String get aboutContactCopied;
+
   /// No description provided for @continueTitle.
   ///
   /// In ar, this message translates to:

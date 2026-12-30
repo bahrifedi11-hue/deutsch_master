@@ -1,5 +1,7 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../contact.dart';
 import '../../l10n/l10n.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/app_card.dart';
@@ -7,6 +9,7 @@ import '../../widgets/brand.dart';
 import '../../widgets/skill_page.dart';
 import '../splash/splash_screen.dart';
 import '../../widgets/page_width.dart';
+import '../../widgets/whole_words.dart';
 
 /// اسم التطبيق كيف يتعرض (بمسافة، كيف على الهاتف).
 const _appName = 'Deutsch Master';
@@ -33,7 +36,7 @@ class AboutTile extends StatelessWidget {
   }
 }
 
-/// «حول التطبيق»: وصف قصير، صور المفردات وترخيصها، وتراخيص البرمجيات.
+/// «حول التطبيق»: وصف قصير، بريد التواصل، صور المفردات وترخيصها، وتراخيص البرمجيات.
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
@@ -77,6 +80,8 @@ class AboutScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 16),
+          ContentWidth.page(child: const _ContactCard()),
+          const SizedBox(height: 12),
           ContentWidth.page(
             child: AppCard(
               child: Column(
@@ -107,6 +112,57 @@ class AboutScreen extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// بريد التواصل، يتنسخ بضغطة.
+class _ContactCard extends StatefulWidget {
+  const _ContactCard();
+
+  @override
+  State<_ContactCard> createState() => _ContactCardState();
+}
+
+class _ContactCardState extends State<_ContactCard> {
+  bool _copied = false;
+
+  Future<void> _copy() async {
+    await Clipboard.setData(const ClipboardData(text: contactEmail));
+    if (mounted) setState(() => _copied = true);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final textTheme = Theme.of(context).textTheme;
+    return AppCard(
+      key: const ValueKey('about-contact'),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          CardTitle(icon: Icons.mail_outline, title: l10n.aboutContactTitle),
+          const SizedBox(height: 8),
+          Text(l10n.aboutContactText, style: textTheme.bodyMedium),
+          const SizedBox(height: 4),
+          WholeWords(
+            child: Text(
+              contactEmail,
+              textDirection: TextDirection.ltr,
+              style: textTheme.titleMedium,
+            ),
+          ),
+          const SizedBox(height: 8),
+          OutlinedButton.icon(
+            key: const ValueKey('about-contact-copy'),
+            onPressed: _copy,
+            icon: Icon(_copied ? Icons.check : Icons.copy),
+            label: Text(
+              _copied ? l10n.aboutContactCopied : l10n.aboutContactCopy,
             ),
           ),
         ],

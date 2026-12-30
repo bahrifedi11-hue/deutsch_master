@@ -3,6 +3,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:deutsch_master/contact.dart';
 import 'package:deutsch_master/data/course.dart';
 import 'package:deutsch_master/l10n/l10n.dart';
 import 'package:deutsch_master/models/app_language.dart';
@@ -71,6 +72,29 @@ void main() {
     expect(_key('about-tile'), findsOneWidget);
     expect(_key('account-tile'), findsNothing);
     expect(await FirebaseAuthService.start(null), isNull);
+  });
+
+  testWidgets('«حول التطبيق»: بريد التواصل يتنسخ', (tester) async {
+    String? copied;
+    final messenger = tester.binding.defaultBinaryMessenger;
+    messenger.setMockMethodCallHandler(SystemChannels.platform, (call) async {
+      if (call.method == 'Clipboard.setData') {
+        copied = (call.arguments as Map)['text'] as String;
+      }
+      return null;
+    });
+    addTearDown(
+      () => messenger.setMockMethodCallHandler(SystemChannels.platform, null),
+    );
+    await pumpApp(tester);
+    await tester.tap(find.text(arL10n.navProfile));
+    await tester.pumpAndSettle();
+    await scrollTo(tester, _key('about-tile'));
+    await tapVisible(tester, _key('about-tile'));
+    expect(find.text(contactEmail), findsOneWidget);
+    await tapVisible(tester, _key('about-contact-copy'));
+    expect(copied, contactEmail);
+    expect(find.text(arL10n.aboutContactCopied), findsOneWidget);
   });
 
   testWidgets('بلا حساب: الدروس مفتوحة وما فماش طلب دخول', (tester) async {

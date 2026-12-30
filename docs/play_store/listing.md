@@ -111,5 +111,6 @@ Deutsch Master تطبيق لتعلّم اللغة الألمانية، مكتو�
 | معرّف التطبيق | `com.deutschmaster.deutsch_master` |
 | الإعلانات | لا يحتوي على إعلانات |
 | المشتريات داخل التطبيق | لا |
+| بريد التواصل (Store settings ← Contact details، يظهر للجميع) | `bahrifedi11@gmail.com` |
 | سياسة الخصوصية | `privacy_policy.md` (تُنشر على رابط عام ويُوضع الرابط في Play Console) |
 | أمان البيانات | `data_safety.md` |

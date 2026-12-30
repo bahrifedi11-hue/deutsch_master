@@ -6,7 +6,7 @@
 >
 > هذا الملف هو المصدر: بعد أيّ تعديل (في اللغات الثلاث) `flutter test tool/privacy_page_test.dart` يكتب `privacy.html` و`privacy_for_sites.txt` منه.
 >
-> قبل النشر: أضف بريد التواصل في القسم الأخير من كل لغة (فارغ الآن)، وانشر هذه الصفحة على رابط عام (مثلاً GitHub Pages أو Google Sites)، ثم ضع الرابط في Play Console.
+> قبل النشر: انشر هذه الصفحة على رابط عام (مثلاً GitHub Pages أو Google Sites)، ثم ضع الرابط في Play Console.
 >
 > **لا تشمل هذه النسخة الذكاء الاصطناعي ولا الاشتراك:** الاثنان مكتوبان في الكود ومطفيان (`lib/app_features.dart`). قبل تشغيل أيّ منهما تُحدَّث هذه الصفحة.
 
@@ -66,7 +66,7 @@
 
 ## 8. التواصل
 
-لأي سؤال عن الخصوصية:
+لأي سؤال عن الخصوصية: bahrifedi11@gmail.com
 
 ---
 
@@ -132,7 +132,7 @@ Si de nouvelles fonctions nécessitent un jour d’autres données (par exemple 
 
 ## 8. Contact
 
-Pour toute question sur la confidentialité :
+Pour toute question sur la confidentialité : bahrifedi11@gmail.com
 
 ---
 
@@ -198,4 +198,4 @@ If future features need other data (such as correction by artificial intelligenc
 
 ## 8. Contact
 
-For any question about privacy:
+For any question about privacy: bahrifedi11@gmail.com

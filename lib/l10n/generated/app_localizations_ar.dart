@@ -865,6 +865,18 @@ class AppLocalizationsAr extends AppLocalizations {
   String get aboutLicenses => 'نصوص التراخيص';
 
   @override
+  String get aboutContactTitle => 'التواصل';
+
+  @override
+  String get aboutContactText => 'لأي سؤال أو مشكلة أو ملاحظة، راسلنا على:';
+
+  @override
+  String get aboutContactCopy => 'نسخ البريد';
+
+  @override
+  String get aboutContactCopied => 'نُسخ البريد الإلكتروني.';
+
+  @override
   String get continueTitle => 'تابع من حيث توقّفت';
 
   @override
